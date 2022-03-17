@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.mozilla.@browser@</id>
+  <project_license>MPL-2.0</project_license>
+  <metadata_license>CC0-1.0 or MPL-2.0</metadata_license>
+  <name>@Browser@</name>
+  <summary>@Browser@ Web Browser</summary>
+
+  <description>
+    <p>
+      @Browser@ is a powerful, extensible web browser with support for modern web application technologies.
+    </p>
+  </description>
+
+  <launchable type="desktop-id">@browser@.desktop</launchable>
+
+  <screenshots>
+    <screenshot type="default">
+      <image type="source" width="1281" height="709">https://screenshots.debian.net/shrine/screenshot/simage/large-ae27266f694d673c437e4c9b9f701bbb.png</image>
+    </screenshot>
+  </screenshots>
+
+  <url type="homepage">https://www.mozilla.org/firefox/</url>
+  <url type="donation">https://donate.mozilla.org/</url>
+  <url type="bugtracker">https://bugzilla.mozilla.org/</url>
+  <url type="help">https://support.mozilla.org/</url>
+  <url type="translate">https://wiki.mozilla.org/L10n:Starting_a_localization</url>
+
+  <provides>
+    <binary>firefox-esr</binary>
+    <mediatype>x-scheme-handler/http</mediatype>
+    <mediatype>x-scheme-handler/https</mediatype>
+  </provides>
+
+  <keywords>
+    <keyword>mozilla</keyword>
+    <keyword>internet</keyword>
+    <keyword>web</keyword>
+  </keywords>
+
+  <categories>
+    <category>Network</category>
+  </categories>
+
+  <content_rating type="oars-1.1" />
+
+  <recommends>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>touch</control>
+  </recommends>
+</component>

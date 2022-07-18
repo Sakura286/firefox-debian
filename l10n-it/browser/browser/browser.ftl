@@ -19,6 +19,11 @@ browser-main-window =
     .data-title-private = { -brand-full-name } (Navigazione anonima)
     .data-content-title-default = { $content-title } – { -brand-full-name }
     .data-content-title-private = { $content-title } – { -brand-full-name } (Navigazione anonima)
+browser-main-window-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = { -brand-full-name } Navigazione anonima
+    .data-content-title-default = { $content-title } – { -brand-full-name }
+    .data-content-title-private = { $content-title } – { -brand-full-name } Navigazione anonima
 
 # These are the default window titles on macOS. The first two are for use when
 # there is no content title:
@@ -39,12 +44,19 @@ browser-main-window-mac =
     .data-title-private = { -brand-full-name } – (Navigazione anonima)
     .data-content-title-default = { $content-title }
     .data-content-title-private = { $content-title } – (Navigazione anonima)
+browser-main-window-mac-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = { -brand-full-name } – Navigazione anonima
+    .data-content-title-default = { $content-title }
+    .data-content-title-private = { $content-title } – Navigazione anonima
 
 # This gets set as the initial title, and is overridden as soon as we start
 # updating the titlebar based on loaded tabs or private browsing state.
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
+
+private-browsing-shortcut-text = { -brand-short-name } – Navigazione anonima
 
 ##
 
@@ -122,6 +134,7 @@ urlbar-tabtosearch-onboard = Seleziona questa scorciatoia per trovare ciò che t
 urlbar-search-mode-bookmarks = Segnalibri
 urlbar-search-mode-tabs = Schede
 urlbar-search-mode-history = Cronologia
+urlbar-search-mode-actions = Azioni
 
 ##
 
@@ -228,6 +241,21 @@ search-one-offs-tabs =
     .tooltiptext = Schede ({ $restrict })
 search-one-offs-history =
     .tooltiptext = Cronologia ({ $restrict })
+search-one-offs-actions =
+    .tooltiptext = Azioni ({ $restrict })
+
+## QuickActions are shown in the urlbar as the user types a matching string
+
+quickactions-clear = Cancella cronologia
+quickactions-print = Stampa
+quickactions-screenshot = Cattura schermata
+quickactions-settings = Apri impostazioni
+quickactions-downloads = Apri download
+quickactions-viewsource = Visualizza sorgente
+quickactions-inspector = Apri analisi pagina
+quickactions-refresh = Ripristina { -brand-short-name }
+quickactions-restart = Riavvia { -brand-short-name }
+quickactions-update = Aggiorna { -brand-short-name }
 
 ## Bookmark Panel
 
@@ -455,6 +483,11 @@ urlbar-placeholder-search-mode-other-tabs =
     .placeholder = Immetti i termini di ricerca
     .aria-label = Cerca nelle schede
 
+# This placeholder is used when searching quick actions.
+urlbar-placeholder-search-mode-other-actions =
+  .placeholder = Immetti i termini di ricerca
+  .aria-label = Cerca nelle azioni
+
 # Variables
 #  $name (String): the name of the user's default search engine
 urlbar-placeholder-with-name =
@@ -547,6 +580,10 @@ urlbar-group-firefox-suggest =
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = Suggerimenti da { $engine }
+
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+  .label = Azioni rapide
 
 ## Full Screen and Pointer Lock UI
 
@@ -842,3 +879,5 @@ data-reporting-notification-message = Alcune informazioni vengono inviate automa
 data-reporting-notification-button =
     .label = Scegli cosa condividere
     .accesskey = S
+
+private-browsing-indicator-label = Navigazione anonima

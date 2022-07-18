@@ -293,6 +293,10 @@ theme-disabled-heading2 = Gespeicherte Themes
 theme-monochromatic-heading = Farbgebungen
 theme-monochromatic-subheading = Lebendige, neue Farbgebungen von { -brand-product-name }. Verfügbar für eine begrenzte Zeit.
 theme-colorways-button = Farbgebungen ausprobieren
+colorway-collection-independent-voices-subheading = Machen Sie { -brand-short-name } etwas persönlicher.
+# Variables:
+#   $expiryDate (string) - date on which the colorway collection expires.
+colorway-collection-expiry-date-span = Läuft am { DATETIME($expiryDate, month: "long", day: "numeric") } ab
 plugin-enabled-heading = Aktiviert
 plugin-disabled-heading = Deaktiviert
 dictionary-enabled-heading = Aktiviert
@@ -406,6 +410,7 @@ addon-page-options-button =
 # Variables:
 #   $version (String): application version.
 details-notification-incompatible = { $name } ist nicht kompatibel mit { -brand-short-name } { $version }.
+details-notification-incompatible-link = Weitere Informationen
 details-notification-unsigned-and-disabled = { $name } konnte nicht für die Verwendung in { -brand-short-name } verifiziert werden und wurde deaktiviert.
 details-notification-unsigned-and-disabled-link = Weitere Informationen
 details-notification-unsigned = { $name } konnte nicht für die Verwendung in { -brand-short-name } verifiziert werden. Fahren Sie mit Vorsicht fort.

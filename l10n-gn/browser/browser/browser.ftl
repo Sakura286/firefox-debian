@@ -19,7 +19,6 @@ browser-main-window =
     .data-title-private = { -brand-full-name } (Kundaha ñemi)
     .data-content-title-default = { $content-title } - { -brand-full-name }
     .data-content-title-private = { $content-title } - { -brand-full-name } (Kundaha ñemi)
-
 # These are the default window titles on macOS. The first two are for use when
 # there is no content title:
 #
@@ -39,12 +38,45 @@ browser-main-window-mac =
     .data-title-private = { -brand-full-name } - (Kundaha ñemi)
     .data-content-title-default = { $content-title }
     .data-content-title-private = { $content-title } - (Kundaha ñemi)
-
+# These are the default window titles everywhere except macOS. The first two
+# attributes are used when the web content opened has no title:
+#
+# default - "Mozilla Firefox"
+# private - "Mozilla Firefox (Private Browsing)"
+#
+# The last two are for use when there *is* a content title.
+# Variables:
+#  $content-title (String): the title of the web content.
+browser-main-window-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = { -brand-full-name } Ñeikundaha ñemi
+    .data-content-title-default = { $content-title } — { -brand-full-name }
+    .data-content-title-private = { $content-title } — { -brand-full-name } Ñeikundaha ñemi
+# These are the default window titles on macOS. The first two are for use when
+# there is no content title:
+#
+# "default" - "Mozilla Firefox"
+# "private" - "Mozilla Firefox — (Private Browsing)"
+#
+# The last two are for use when there *is* a content title.
+# Do not use the brand name in the last two attributes, as we do on non-macOS.
+#
+# Also note the other subtle difference here: we use a `-` to separate the
+# brand name from `(Private Browsing)`, which does not happen on other OSes.
+#
+# Variables:
+#  $content-title (String): the title of the web content.
+browser-main-window-mac-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = { -brand-full-name } — Ñeikundaha ñemi
+    .data-content-title-default = { $content-title }
+    .data-content-title-private = { $content-title } — Ñeikundaha ñemi
 # This gets set as the initial title, and is overridden as soon as we start
 # updating the titlebar based on loaded tabs or private browsing state.
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
+private-browsing-shortcut-text = Kundahára ñemigua { -brand-short-name } ndive
 
 ##
 
@@ -115,7 +147,6 @@ urlbar-tip-icon-description =
 
 urlbar-search-tips-onboard = Ehai sa’ive, ejuhuve: Eheka { $engineName } kundaharape rendaite guive.
 urlbar-search-tips-redirect-2 = Eñepyrũ eheka kundaharape rendápe ehecha hag̃ua { $engineName } ñe’ẽporã ha ikundaha rembiasakue.
-
 # Prompts users to use the Urlbar when they are typing in the domain of a
 # search engine, e.g. google.com or amazon.com.
 urlbar-tabtosearch-onboard = Eiporavo ko jeike pya’eha ejuhu pya’eve hag̃ua ehekáva.
@@ -125,6 +156,7 @@ urlbar-tabtosearch-onboard = Eiporavo ko jeike pya’eha ejuhu pya’eve hag̃ua
 urlbar-search-mode-bookmarks = Techaukahakuéra
 urlbar-search-mode-tabs = Tendaykekuéra
 urlbar-search-mode-history = Tembiasakue
+urlbar-search-mode-actions = Ñemongu’e
 
 ##
 
@@ -152,12 +184,10 @@ urlbar-midi-blocked =
     .tooltiptext = Ejokóma MIDI pe jeike ko ñanduti rendápe g̃uarã.
 urlbar-install-blocked =
     .tooltiptext = Ejokóma tembipuru’i ñemohenda ko ñandutípe g̃uarã.
-
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the edit bookmark command.
 urlbar-star-edit-bookmark =
     .tooltiptext = Ko techaukaha mbosako’i ({ $shortcut })
-
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
@@ -184,10 +214,8 @@ full-screen-exit =
 # This string prompts the user to use the list of search shortcuts in
 # the Urlbar and searchbar.
 search-one-offs-with-title = Ko’ág̃a, eheka hendive:
-
 search-one-offs-change-settings-compact-button =
     .tooltiptext = Jeheka mba’epytyvõrã moambue
-
 search-one-offs-context-open-new-tab =
     .label = Tendayke pyahúpe jeheka
     .accesskey = T
@@ -197,14 +225,12 @@ search-one-offs-context-set-as-default =
 search-one-offs-context-set-as-default-private =
     .label = Emoĩ jehekaha mongu’eha ijypykuévaramo ovetã ñemíme
     .accesskey = P
-
 # Search engine one-off buttons with an @alias shortcut/keyword.
 # Variables:
 #  $engineName (String): The name of the engine.
 #  $alias (String): The @alias shortcut/keyword.
 search-one-offs-engine-with-alias =
     .tooltiptext = { $engineName } ({ $alias })
-
 # Shown when adding new engines from the address bar shortcut buttons or context
 # menu, or from the search bar shortcut buttons.
 # Variables:
@@ -231,6 +257,21 @@ search-one-offs-tabs =
     .tooltiptext = Tendaykekuéra ({ $restrict })
 search-one-offs-history =
     .tooltiptext = Tebiasakue ({ $restrict })
+search-one-offs-actions =
+    .tooltiptext = Ñemongu’e ({ $restrict })
+
+## QuickActions are shown in the urlbar as the user types a matching string
+
+quickactions-clear = Embogue tembiasakue
+quickactions-print = Mbokuatia
+quickactions-screenshot = Ejapo mba’erechaha jejapyhy
+quickactions-settings = Embojuruja ñemboheko
+quickactions-downloads = Embojuruja ñemboguejy
+quickactions-viewsource = Ehecha ayvu reñoiha
+quickactions-inspector = Embojuruja Mbohekoha
+quickactions-refresh = Eguerujey { -brand-short-name }
+quickactions-restart = Emoñepyrũjey { -brand-short-name }
+quickactions-update = Embohekopyahu { -brand-short-name }
 
 ## Bookmark Panel
 
@@ -253,7 +294,6 @@ bookmark-panel-show-editor-checkbox =
     .accesskey = S
 bookmark-panel-save-button =
     .label = Ñongatu
-
 # Width of the bookmark panel.
 # Should be large enough to fully display the Done and
 # Cancel/Remove Bookmark buttons.
@@ -281,7 +321,6 @@ identity-passive-loaded = Ko kuatiarogue pehẽ heta hendápe nda’ijeroviapái
 identity-active-loaded = Ndereguerekói pa’ũ ko kuatiaroguépe g̃uarã.
 identity-weak-encryption = Ko kuatiarogue oipuru ñangarekoha ikangýva.
 identity-insecure-login-forms = Ojehaiva’ekue jeike hag̃ua ko kuatiaroguépe oñemondakuaa.
-
 identity-https-only-connection-upgraded = (HTTPS hekopyahupyre)
 identity-https-only-label = HTTPS ayvúpe año
 identity-https-only-dropdown-on =
@@ -293,11 +332,9 @@ identity-https-only-dropdown-off-temporarily =
 identity-https-only-info-turn-on2 = Emyandy HTTPS ayvu añoite ko tendápe g̃uarã eipotáramo { -brand-short-name } ombohekopyahu nde jeike ikatu vove.
 identity-https-only-info-turn-off2 = Pe tenda ndoikoporãirõ, ikatu emboguese pe HTTPS ayvu añoite emyanyhẽjey hag̃ua eipurúvo HTTP jeike hekorosã’ỹva.
 identity-https-only-info-no-upgrade = Ndaikatúi embohekopyahu jeike HTTP guive.
-
 identity-permissions-storage-access-header = Kookie tenda ojuasáva
 identity-permissions-storage-access-hint = Ko’ãva ikatu oipuru kookie ha tenda ojuasáva mba’ekuaarã eime aja ko tendápe.
 identity-permissions-storage-access-learn-more = Kuaave
-
 identity-permissions-reload-hint = Ikatu hína kuatiarogue emyanyhẽjey umi moambuepyre oñemboheko hag̃ua.
 identity-clear-site-data =
     .label = Emopotĩ kookie ha mba’ekuaarã tendágui…
@@ -361,14 +398,12 @@ browser-tab-mute =
         [one] EMOKIRIRĨ TENDAYKE
        *[other] EMOKIRIRĨ { $count } TENDAYKEKUÉRA
     }
-
 browser-tab-unmute =
     { $count ->
         [1] EMYANDY TENDAYKE
         [one] EMYANDY TENDAYKE
        *[other] EMYANDY { $count } TENDAYKEKUÉRA
     }
-
 browser-tab-unblock =
     { $count ->
         [1] EMBOPU TENDAYKE
@@ -381,7 +416,6 @@ browser-tab-unblock =
 browser-import-button2 =
     .label = Techaukaha jegueru…
     .tooltiptext = Egueru techaukaha ambue kundaháragui { -brand-short-name }-pe.
-
 bookmarks-toolbar-empty-message = Eike pya’e hag̃ua, emoĩ nde rechaukaha techaukaha rembipuru rendápe. <a data-l10n-name="manage-bookmarks">Eñangareko techaukaháre…</a>
 
 ## WebRTC Pop-up notifications
@@ -399,15 +433,12 @@ popup-select-microphone-icon =
 popup-select-speaker-icon =
     .tooltiptext = Ñe’ẽatãhakuéra
 popup-all-windows-shared = Oñemosarambíta opaite ovetã ojehecháva mba’erechahápe.
-
 popup-screen-sharing-block =
     .label = Joko
     .accesskey = B
-
 popup-screen-sharing-always-block =
     .label = Ejoko tapiaite
     .accesskey = w
-
 popup-mute-notifications-checkbox = Emokirirĩ ñanduti renda marandu’i emoherakuã aja
 
 ## WebRTC window or screen share tab switch warning
@@ -429,7 +460,6 @@ enable-devtools-popup-description = Eipurútarõ mbopya’eha F12 embojurujara�
 # engine is unknown.
 urlbar-placeholder =
     .placeholder = Ñe’ẽreka ýrõ kundaharape
-
 # This placeholder is used in search mode with search engines that search the
 # entire web.
 # Variables
@@ -438,7 +468,6 @@ urlbar-placeholder =
 urlbar-placeholder-search-mode-web-2 =
     .placeholder = Eheka ñandutípe
     .aria-label = Eheka { $name } ndive
-
 # This placeholder is used in search mode with search engines that search a
 # specific site (e.g., Amazon).
 # Variables
@@ -447,27 +476,22 @@ urlbar-placeholder-search-mode-web-2 =
 urlbar-placeholder-search-mode-other-engine =
     .placeholder = Emoinge ñe’ẽ ehekaséva
     .aria-label = Eheka { $name }
-
 # This placeholder is used when searching bookmarks.
 urlbar-placeholder-search-mode-other-bookmarks =
     .placeholder = Emoinge ñe’ẽ ehekaséva
     .aria-label = Eheka techaukahápe
-
 # This placeholder is used when searching history.
 urlbar-placeholder-search-mode-other-history =
     .placeholder = Emoinge ñe’ẽ ehekaséva
     .aria-label = Eheka tembiasakuépe
-
 # This placeholder is used when searching open tabs.
 urlbar-placeholder-search-mode-other-tabs =
     .placeholder = Emoinge ñe’ẽ ehekaséva
     .aria-label = Eheka tendayképe
-
 # Variables
 #  $name (String): the name of the user's default search engine
 urlbar-placeholder-with-name =
     .placeholder = Eheka { $name } ndive térã emoinge kundaharape
-
 # Variables
 #  $component (String): the name of the component which forces remote control.
 #    Example: "DevTools", "Marionette", "RemoteAgent".
@@ -477,11 +501,9 @@ urlbar-permissions-granted =
     .tooltiptext = Oñeme’ẽ ko ñanduti rendápe ñemoneĩ jo’a.
 urlbar-switch-to-tab =
     .value = Tendayképe jeguerova:
-
 # Used to indicate that a selected autocomplete entry is provided by an extension.
 urlbar-extension =
     .value = Jepysokue:
-
 urlbar-go-button =
     .tooltiptext = Kundaharape renda URL-pe jeho
 urlbar-page-action-button =
@@ -548,9 +570,8 @@ urlbar-result-action-search-tabs = Eheka tendayke
 # urlbar results.
 urlbar-group-firefox-suggest =
     .label = { -firefox-suggest-brand-name }
-
 # A label shown above the search suggestions group in the urlbar results. It
-# should use title case.
+# should use sentence case.
 # Variables
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
@@ -563,12 +584,9 @@ urlbar-group-search-suggestions =
 #  $domain (String): the domain that is full screen, e.g. "mozilla.org"
 fullscreen-warning-domain = <span data-l10n-name="domain">{ $domain }</span> ha’e mba’erechaha henyhẽva ko’ág̃a
 fullscreen-warning-no-domain = Ko kuatia oĩ hína ko’ág̃a mba’erechaha tuichavévape
-
-
 fullscreen-exit-button = Esẽ mba’erechaha tuichavévagui (Esc)
 # "esc" is lowercase on mac keyboards, but uppercase elsewhere.
 fullscreen-exit-mac-button = Esẽ mba’erechaha tuichavévagui (esc)
-
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
 # Variables
 #  $domain (String): the domain that is using pointer-lock, e.g. "mozilla.org"
@@ -578,7 +596,6 @@ pointerlock-warning-no-domain = Ko kuatia oñangareko nde hekaha rehe. Eikutu Es
 ## Subframe crash notification
 
 crashed-subframe-message = <strong>Peteĩva kuatiarogue pehẽ ndokói.</strong> Oikuaa hag̃ua { -brand-product-name } ko apañuãi ha omoĩporã pya’e hag̃ua, ikatúpa emondo marandu’i.
-
 # The string for crashed-subframe-title.title should match crashed-subframe-message,
 # but without any markup.
 crashed-subframe-title =
@@ -634,7 +651,6 @@ bookmarks-tools =
     .label = Techaukaha Rembipuru
 bookmarks-bookmark-edit-panel =
     .label = Ko techaukaha mbosako’i
-
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -648,7 +664,6 @@ bookmarks-toolbar-placeholder =
     .title = Techaukaha rembipuru renda remimoĩ
 bookmarks-toolbar-placeholder-button =
     .label = Techaukaha rembipuru renda remimoĩ
-
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = Embojuaju techaukaháre tendayke ag̃agua
@@ -679,7 +694,6 @@ repair-text-encoding-button =
 toolbar-addons-themes-button =
     .label = Moĩmbaha ha téma
     .tooltiptext = Eñangareko ne moĩmbaha ha téma ({ $shortcut })
-
 # Variables:
 #  $shortcut (String): keyboard shortcut to open settings (only on macOS)
 toolbar-settings-button =
@@ -689,33 +703,25 @@ toolbar-settings-button =
             [macos] Ñemboheko ijurujáva ({ $shortcut })
            *[other] Ñemboheko ijurujáva
         }
-
-## More items
-
 toolbar-overflow-customize-button =
     .label = Tembiporu rendáre ñemomba’e…
     .accesskey = T
-
 toolbar-button-email-link =
     .label = Joajuha mondo
     .tooltiptext = Peteĩ joajuha ko kuatiaroguépe mondo
-
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
     .label = Kuatiarogue ñongatu
     .tooltiptext = Ko kuatiarogue ñongatu ({ $shortcut })
-
 # Variables:
 #  $shortcut (String): keyboard shortcut to open a local file
 toolbar-button-open-file =
     .label = Marandurendápe jeike
     .tooltiptext = Marandurendápe jeike ({ $shortcut })
-
 toolbar-button-synced-tabs =
     .label = Tendayke oñembojuehepyre
     .tooltiptext = Ambue mba’e’oka rendaykekuéra jehechauka
-
 # Variables
 # $shortcut (string) - Keyboard shortcut to open a new private browsing window
 toolbar-button-new-private-window =
@@ -742,8 +748,6 @@ panel-save-update-password = Ñe’ẽñemi
 addon-removal-title = ¿Emboguete { $name }?
 addon-removal-abuse-report-checkbox = Emomarandu ko jepysokue rehegua { -vendor-short-name }-pe
 
-## Remote / Synced tabs
-
 ##
 
 # "More" item in macOS share menu
@@ -758,7 +762,6 @@ ui-tour-info-panel-close =
 popups-infobar-allow =
     .label = Ovetã apysẽ { $uriHost }-pe g̃uarã ñemoneĩ
     .accesskey = p
-
 popups-infobar-block =
     .label = Ovetã apysẽ { $uriHost }-pe g̃uarã joko
     .accesskey = p
@@ -768,11 +771,9 @@ popups-infobar-block =
 popups-infobar-dont-show-message =
     .label = Ani rehechauka ko ñe’ẽmondo ojejokóramo ovetã apysẽ
     .accesskey = D
-
 edit-popup-settings =
     .label = Eñangareko ovetã apysẽ ñembohekóre…
     .accesskey = M
-
 picture-in-picture-hide-toggle =
     .label = Emokañy votõ Picture-in-Picture (PIP)
     .accesskey = H
@@ -783,7 +784,6 @@ picture-in-picture-hide-toggle =
 picture-in-picture-move-toggle-right =
     .label = Emongu’e pe votõ Picture-in-Picture akatúa gotyo
     .accesskey = R
-
 picture-in-picture-move-toggle-left =
     .label = Emongu’e pe votõ Picture-in-Picture asu gotyo
     .accesskey = L
@@ -798,42 +798,32 @@ picture-in-picture-move-toggle-left =
 # this container is a toolbar. This avoids double-speaking.
 navbar-accessible =
     .aria-label = Ñekundaha
-
 navbar-downloads =
     .label = Ñemboguejy
-
 navbar-overflow =
     .tooltiptext = Tembipuruve…
-
 # Variables:
 #   $shortcut (String): keyboard shortcut to print the page
 navbar-print =
     .label = Mbokuatia
     .tooltiptext = Embokuatia ko kuatiarogue… ({ $shortcut })
-
 navbar-home =
     .label = Ñepyrũ
     .tooltiptext = Kuatiarogue ñepyrũ { -brand-short-name } mba’éva
-
 navbar-library =
     .label = Mba’erysýi
     .tooltiptext = Ehecha tembiasakue, ñongatupyre ha ambueve
-
 navbar-search =
     .title = Heka
-
 navbar-accessibility-indicator =
     .tooltiptext = Jeikekatu Reko Oñemyendýkuri
-
 # Name for the tabs toolbar as spoken by screen readers. The word
 # "toolbar" is appended automatically and should not be included in
 # in the string
 tabs-toolbar =
     .aria-label = Kundahára rendayke
-
 tabs-toolbar-new-tab =
     .label = Tendayke pyahu
-
 tabs-toolbar-list-all-tabs =
     .label = Opaite tendayke jehechauka
     .tooltiptext = Opaite tendayke jehechauka
@@ -850,3 +840,5 @@ data-reporting-notification-message = { -brand-short-name } oguerahauka ijehegui
 data-reporting-notification-button =
     .label = Aiporavo mba’etépa amoherakuãta
     .accesskey = C
+# Label for the indicator shown in the private browsing window titlebar.
+private-browsing-indicator-label = Kundaha ñemigua

@@ -38,11 +38,45 @@ browser-main-window-mac =
     .data-title-private = { -brand-full-name } - (Приватний перегляд)
     .data-content-title-default = { $content-title }
     .data-content-title-private = { $content-title } - (Приватний перегляд)
+# These are the default window titles everywhere except macOS. The first two
+# attributes are used when the web content opened has no title:
+#
+# default - "Mozilla Firefox"
+# private - "Mozilla Firefox (Private Browsing)"
+#
+# The last two are for use when there *is* a content title.
+# Variables:
+#  $content-title (String): the title of the web content.
+browser-main-window-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = Приватний перегляд { -brand-full-name }
+    .data-content-title-default = { $content-title } — { -brand-full-name }
+    .data-content-title-private = { $content-title } — Приватний перегляд { -brand-full-name }
+# These are the default window titles on macOS. The first two are for use when
+# there is no content title:
+#
+# "default" - "Mozilla Firefox"
+# "private" - "Mozilla Firefox — (Private Browsing)"
+#
+# The last two are for use when there *is* a content title.
+# Do not use the brand name in the last two attributes, as we do on non-macOS.
+#
+# Also note the other subtle difference here: we use a `-` to separate the
+# brand name from `(Private Browsing)`, which does not happen on other OSes.
+#
+# Variables:
+#  $content-title (String): the title of the web content.
+browser-main-window-mac-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = { -brand-full-name } — Приватний перегляд
+    .data-content-title-default = { $content-title }
+    .data-content-title-private = { $content-title } — Приватний перегляд
 # This gets set as the initial title, and is overridden as soon as we start
 # updating the titlebar based on loaded tabs or private browsing state.
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
+private-browsing-shortcut-text = Приватний перегляд { -brand-short-name }
 
 ##
 
@@ -122,6 +156,7 @@ urlbar-tabtosearch-onboard = Оберіть цей ярлик, щоб швидш
 urlbar-search-mode-bookmarks = Закладки
 urlbar-search-mode-tabs = Вкладки
 urlbar-search-mode-history = Історія
+urlbar-search-mode-actions = Дії
 
 ##
 
@@ -156,7 +191,7 @@ urlbar-star-edit-bookmark =
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
-    .tooltiptext = Закласти цю сторінку ({ $shortcut })
+    .tooltiptext = Додати сторінку до закладок ({ $shortcut })
 
 ## Page Action Context Menu
 
@@ -222,6 +257,21 @@ search-one-offs-tabs =
     .tooltiptext = Вкладки ({ $restrict })
 search-one-offs-history =
     .tooltiptext = Історія ({ $restrict })
+search-one-offs-actions =
+    .tooltiptext = Дії ({ $restrict })
+
+## QuickActions are shown in the urlbar as the user types a matching string
+
+quickactions-clear = Стерти історію
+quickactions-print = Друкувати
+quickactions-screenshot = Зробити знімок екрана
+quickactions-settings = Відкрити налаштування
+quickactions-downloads = Відкрити завантаження
+quickactions-viewsource = Переглянути джерело
+quickactions-inspector = Відкрити інспектор
+quickactions-refresh = Оновити { -brand-short-name }
+quickactions-restart = Перезапустити { -brand-short-name }
+quickactions-update = Оновити { -brand-short-name }
 
 ## Bookmark Panel
 
@@ -235,13 +285,13 @@ bookmark-panel-cancel =
 bookmark-panel-remove =
     .label =
         { $count ->
-            [one] Прибрати закладку
-            [few] Прибрати { $count } закладки
-           *[many] Прибрати { $count } закладок
+            [one] Вилучити закладку
+            [few] Вилучити { $count } закладки
+           *[many] Вилучити { $count } закладок
         }
-    .accesskey = П
+    .accesskey = ч
 bookmark-panel-show-editor-checkbox =
-    .label = Показати редактор при збереженні
+    .label = Показувати редактор під час збереження
     .accesskey = к
 bookmark-panel-save-button =
     .label = Зберегти
@@ -439,6 +489,10 @@ urlbar-placeholder-search-mode-other-history =
 urlbar-placeholder-search-mode-other-tabs =
     .placeholder = Введіть пошукові терміни
     .aria-label = Шукати у вкладках
+# This placeholder is used when searching quick actions.
+urlbar-placeholder-search-mode-other-actions =
+    .placeholder = Введіть пошукові терміни
+    .aria-label = Пошукові дії
 # Variables
 #  $name (String): the name of the user's default search engine
 urlbar-placeholder-with-name =
@@ -617,7 +671,7 @@ bookmarks-toolbar-placeholder-button =
     .label = Елементи панелі закладок
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
-    .label = Закласти поточну вкладку
+    .label = Додати цю вкладку до закладок
 
 ## Library Panel items
 
@@ -791,3 +845,5 @@ data-reporting-notification-message = { -brand-short-name } автоматичн
 data-reporting-notification-button =
     .label = Вибрати чим ділитись
     .accesskey = В
+# Label for the indicator shown in the private browsing window titlebar.
+private-browsing-indicator-label = Приватний перегляд

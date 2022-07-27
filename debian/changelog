@@ -1,3 +1,14 @@
+firefox (103.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2022-28, also known as:
+    CVE-2022-36319, CVE-2022-36318, CVE-2022-36315, CVE-2022-36316,
+    CVE-2022-36320, CVE-2022-2505.
+
+  * debian/control*: Bump cbindgen and nss build dependencies.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 27 Jul 2022 10:07:35 +0900
+
 firefox (102.0.1-3) unstable; urgency=medium
 
   * debian/rules: Fix the logic of the aarch64 test.

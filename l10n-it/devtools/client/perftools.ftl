@@ -86,6 +86,8 @@ perftools-thread-render-backend =
   .title = Il thread WebRender RenderBackend
 perftools-thread-paint-worker =
   .title = Quando è attivo il painting fuori dal thread principale (“off-main-thread”), il painting viene eseguito in questo thread
+perftools-thread-timer =
+  .title = Il thread che gestisce i timer (setTimeout, setInterval, nsITimer)  
 perftools-thread-style-thread =
   .title = Il calcolo degli stili viene eseguito in thread multipli
 pref-thread-stream-trans =
@@ -130,9 +132,6 @@ perftools-tools-threads-input-label =
 ## devtools.performance.new-panel-onboarding preference is true.
 
 perftools-onboarding-message = <b>Novità</b>: { -profiler-brand-name } ora è integrato negli strumenti di sviluppo. <a>Scopri altre informazioni</a> su questo potente strumento.
-
-# `options-context-advanced-settings` is defined in toolbox-options.ftl
-perftools-onboarding-reenable-old-panel = (per un periodo limitato di tempo sarà possibile accedere al pannello Prestazioni originale tramite <a>{ options-context-advanced-settings }</a>)
 
 perftools-onboarding-close-button =
   .aria-label = Chiudi il messaggio introduttivo

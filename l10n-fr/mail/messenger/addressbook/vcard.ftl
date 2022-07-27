@@ -81,13 +81,14 @@ vcard-date-year = Année
 vcard-adr-header = Adresses
 vcard-adr-add = Ajouter une adresse
 vcard-adr-label = Adresse
+vcard-adr-delivery-label = Étiquette de livraison
 vcard-adr-pobox = Boite postale
 vcard-adr-ext = Adresse étendue
 vcard-adr-street = Adresse postale
 # Or "Locality"
 vcard-adr-locality = Ville
 # Or "Region"
-vcard-adr-region = État
+vcard-adr-region = Département/région
 # The term "ZIP code" only applies in USA. Most locales should use "Postal code" only.
 vcard-adr-code = Code postal
 vcard-adr-country = Pays
@@ -99,6 +100,8 @@ vcard-note-add = Ajouter une note
 
 # TITLE, ROLE and ORGANIZATION vCard fields
 
+vcard-org-header = Propriétés organisationnelles
+vcard-org-add = Ajouter des propriétés organisationnelles
 vcard-org-title = Fonction
-vcard-org-role = Fonction
+vcard-org-role = Rôle
 vcard-org-org = Société

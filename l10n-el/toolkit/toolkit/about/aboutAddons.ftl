@@ -291,6 +291,10 @@ theme-disabled-heading2 = Αποθηκευμένα θέματα
 theme-monochromatic-heading = Χρωματικοί συνδυασμοί
 theme-monochromatic-subheading = Νέοι, δυναμικοί χρωματικοί συνδυασμοί από το { -brand-product-name }. Διαθέσιμοι για περιορισμένο χρονικό διάστημα.
 theme-colorways-button = Δοκιμή χρωματικών συνδυασμών
+colorway-collection-independent-voices-subheading = Φέρτε το { -brand-short-name } πιο κοντά στα μέτρα σας.
+# Variables:
+#   $expiryDate (string) - date on which the colorway collection expires.
+colorway-collection-expiry-date-span = Λήγει στις { DATETIME($expiryDate, month: "long", day: "numeric") }
 plugin-enabled-heading = Ενεργά
 plugin-disabled-heading = Ανενεργά
 dictionary-enabled-heading = Ενεργά
@@ -404,6 +408,7 @@ addon-page-options-button =
 # Variables:
 #   $version (String): application version.
 details-notification-incompatible = Το { $name } είναι ασύμβατο με τον { -brand-short-name } { $version }.
+details-notification-incompatible-link = Περισσότερες πληροφορίες
 details-notification-unsigned-and-disabled = Το { $name } δεν ήταν δυνατό να επαληθευτεί για χρήση από το { -brand-short-name } και έχει απενεργοποιηθεί.
 details-notification-unsigned-and-disabled-link = Περισσότερες πληροφορίες
 details-notification-unsigned = Το { $name } δεν ήταν δυνατό να επαληθευτεί για χρήση από το { -brand-short-name }. Συνεχίστε με προσοχή.

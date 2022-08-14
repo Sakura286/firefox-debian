@@ -1,3 +1,29 @@
+firefox (103.0.2-1) unstable; urgency=medium
+
+  * New upstream release.
+  * debian/rules:
+    - Use thinLTO for rust on armhf, to stay in the memory budget with an
+      armhf toolchain.
+    - Use MACH_BUILD_PYTHON_NATIVE_PACKAGE_SOURCE=none instead of
+      MACH_USE_SYSTEM_PYTHON=1.
+  * debian/rules, debian/watch, debian/watch.in: Generate debian/watch and
+    fix it.
+
+  * js/src/jit/mips-shared/CodeGenerator-mips-shared.cpp,
+    js/src/jit/mips-shared/SharedICHelpers-mips-shared-inl.h,
+    js/src/jit/mips-shared/SharedICHelpers-mips-shared.h,
+    js/src/jit/mips64/Assembler-mips64.h,
+    js/src/jit/mips64/MacroAssembler-mips64.cpp,
+    js/src/jit/mips64/Simulator-mips64.cpp,
+    js/src/jit/mips64/Trampoline-mips64.cpp,
+    js/src/jit/shared/Lowering-shared-inl.h,
+    js/src/wasm/WasmFrameIter.cpp: Fix FTBFS on mips64. bz#1776825.
+  * third_party/libwebrtc/moz.build: Work around bz#1775202 to fix FTBFS on
+    ppc64el.
+  * config/makefiles/rust.mk: Allow to override rust LTO flag.
+
+ -- Mike Hommey <glandium@debian.org>  Sun, 14 Aug 2022 15:28:01 +0900
+
 firefox (103.0-1) unstable; urgency=medium
 
   * New upstream release.

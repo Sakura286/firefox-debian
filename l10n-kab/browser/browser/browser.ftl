@@ -38,11 +38,45 @@ browser-main-window-mac =
     .data-title-private = { -brand-full-name } - (Tunigin Tusligt)
     .data-content-title-default = { $content-title }
     .data-content-title-private = { $content-title } - (Tunigin Tusligt)
+# These are the default window titles everywhere except macOS. The first two
+# attributes are used when the web content opened has no title:
+#
+# default - "Mozilla Firefox"
+# private - "Mozilla Firefox (Private Browsing)"
+#
+# The last two are for use when there *is* a content title.
+# Variables:
+#  $content-title (String): the title of the web content.
+browser-main-window-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = Inig uslig { -brand-full-name }
+    .data-content-title-default = { $content-title }—{ -brand-full-name }
+    .data-content-title-private = { $content-title }— Inig uslig { -brand-full-name }
+# These are the default window titles on macOS. The first two are for use when
+# there is no content title:
+#
+# "default" - "Mozilla Firefox"
+# "private" - "Mozilla Firefox — (Private Browsing)"
+#
+# The last two are for use when there *is* a content title.
+# Do not use the brand name in the last two attributes, as we do on non-macOS.
+#
+# Also note the other subtle difference here: we use a `-` to separate the
+# brand name from `(Private Browsing)`, which does not happen on other OSes.
+#
+# Variables:
+#  $content-title (String): the title of the web content.
+browser-main-window-mac-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = { -brand-full-name } — Tunigin tusligt
+    .data-content-title-default = { $content-title }
+    .data-content-title-private = { $content-title } — Tunigin tusligt
 # This gets set as the initial title, and is overridden as soon as we start
 # updating the titlebar based on loaded tabs or private browsing state.
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
+private-browsing-shortcut-text = { -brand-short-name } tunigin tusligt
 
 ##
 
@@ -165,6 +199,12 @@ page-action-manage-extension =
     .label = Sefrek aseɣzef…
 page-action-remove-extension =
     .label = Kkes asiɣzef
+page-action-manage-extension2 =
+    .label = Sefrek aseɣzef…
+    .accesskey = S
+page-action-remove-extension2 =
+    .label = Kkes asiɣzef
+    .accesskey = K
 
 ## Auto-hide Context Menu
 
@@ -223,13 +263,58 @@ search-one-offs-tabs =
     .tooltiptext = Accaren ({ $restrict })
 search-one-offs-history =
     .tooltiptext = Amazray ({ $restrict })
+search-one-offs-actions =
+    .tooltiptext = Tigawin ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 
-quickactions-clear = Sfeḍ amazray
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action.
+
+# Opens the about:addons page
+quickactions-addons = Sken izegrar
+quickactions-cmd-addons = izegrar, isiɣqzaf, isental
+# Opens the bookmarks library window
+quickactions-bookmarks = Sken ticraḍ n usebter
+quickactions-cmd-bookmarks = ticraḍ n isebtar
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = Sfeḍ azray
+quickactions-cmd-clearhistory = Sfeḍ azray
+# Opens about:downloads page
+quickactions-downloads = Ldi isadaren
+quickactions-cmd-downloads = isadaren
+# Opens the devtools web inspector
+quickactions-inspector = Ldi amaswaḍ
+quickactions-cmd-inspector = amaswaḍ, devtools
+# Opens about:logins
+quickactions-logins = Sken-d tuqniwin
+quickactions-cmd-logins = inekcam, awalen uffiren
+# Opens the print dialog
 quickactions-print = Siggez
+quickactions-cmd-print = siggez
+# Opens a new private browsing window
+quickactions-private = Ldi asfaylu n tunigin tusligt
+quickactions-cmd-private = tunigin tusligt
+# Opens a SUMO article explaining how to refresh
+quickactions-refresh = Smiren { -brand-short-name }
+quickactions-cmd-refresh = smiren
+# Restarts the browser
+quickactions-restart = Ales asenker n { -brand-short-name }
+quickactions-cmd-restart = Ales asenker
+# Opens the screenshot tool
+quickactions-screenshot2 = Eg tuṭṭfa n ugdil
+quickactions-cmd-screenshot = tuṭṭfa n ugdil
+# Opens about:preferences
 quickactions-settings = Ldi iɣewwaren
+quickactions-cmd-settings = iɣewwaren, ismenyifen, tixtiṛiyin
+# Opens a SUMO article explaining how to update the browser
+quickactions-update = Leqqem { -brand-short-name }
+quickactions-cmd-update = Leqqem
+# Opens the view-source UI with current pages source
 quickactions-viewsource = Sken aɣbalu
+quickactions-cmd-viewsource = sken aɣbalu, aɣbalu
 
 ## Bookmark Panel
 
@@ -446,6 +531,10 @@ urlbar-placeholder-search-mode-other-history =
 urlbar-placeholder-search-mode-other-tabs =
     .placeholder = Sekcem awalen n unadi
     .aria-label = Iccaren n unadi
+# This placeholder is used when searching quick actions.
+urlbar-placeholder-search-mode-other-actions =
+    .placeholder = Sekcem awalen n unadi
+    .aria-label = Nadi tigawin
 # Variables
 #  $name (String): the name of the user's default search engine
 urlbar-placeholder-with-name =
@@ -521,6 +610,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = Nadi ticraḍ n yisebtar
 urlbar-result-action-search-history = Nadi deg umazray
 urlbar-result-action-search-tabs = Nadi deg waccaren
+urlbar-result-action-search-actions = Nadi tigawin
 
 ## Labels shown above groups of urlbar results
 
@@ -534,6 +624,9 @@ urlbar-group-firefox-suggest =
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = Isumar { $engine }
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = Tigawin tiruradin
 
 ## Full Screen and Pointer Lock UI
 
@@ -609,6 +702,8 @@ bookmarks-tools =
     .label = Ifecka n tecraḍ n yisebtar
 bookmarks-bookmark-edit-panel =
     .label = Ẓreg tacreḍṭ n usebter-a
+bookmarks-subview-edit-bookmark =
+    .label = Ẓreg tacreḍt-a n usebter…
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -625,6 +720,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = Iccer amiran n tecreḍt n usebter
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = Creḍ iccer- amiran…
 
 ## Library Panel items
 
@@ -798,3 +896,11 @@ data-reporting-notification-message = { -brand-short-name } yettazen s wudem awu
 data-reporting-notification-button =
     .label = Fren ayen ara bḍuɣ
     .accesskey = F
+# Label for the indicator shown in the private browsing window titlebar.
+private-browsing-indicator-label = Tunigin tusligt
+
+## Unified extensions (toolbar) button
+
+unified-extensions-button =
+    .label = Isiɣzaf
+    .tooltiptext = Isiɣzaf

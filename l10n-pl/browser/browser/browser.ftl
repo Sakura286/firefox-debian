@@ -199,6 +199,12 @@ page-action-manage-extension =
     .label = Zarządzaj rozszerzeniem…
 page-action-remove-extension =
     .label = Usuń rozszerzenie
+page-action-manage-extension2 =
+    .label = Zarządzaj rozszerzeniem…
+    .accesskey = Z
+page-action-remove-extension2 =
+    .label = Usuń rozszerzenie
+    .accesskey = U
 
 ## Auto-hide Context Menu
 
@@ -262,16 +268,53 @@ search-one-offs-actions =
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 
-quickactions-clear = Wyczyść historię
-quickactions-print = Drukuj
-quickactions-screenshot = Wykonaj zrzut ekranu
-quickactions-settings = Otwórz ustawienia
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action.
+
+# Opens the about:addons page
+quickactions-addons = Wyświetl dodatki
+quickactions-cmd-addons = dodatki, rozszerzenia, motywy, wtyczki
+# Opens the bookmarks library window
+quickactions-bookmarks = Wyświetl zakładki
+quickactions-cmd-bookmarks = zakładki, ulubione
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = Wyczyść historię
+quickactions-cmd-clearhistory = wyczyść historię, usuń historię
+# Opens about:downloads page
 quickactions-downloads = Otwórz listę pobranych plików
-quickactions-viewsource = Wyświetl źródło
+quickactions-cmd-downloads = pobrane pliki, pobrane, pobierane, pobieranie
+# Opens the devtools web inspector
 quickactions-inspector = Otwórz inspektora
+quickactions-cmd-inspector = inspektor, narzędzia dla programistów, narzędzia dla deweloperów, devtools
+# Opens about:logins
+quickactions-logins = Wyświetl dane logowania
+quickactions-cmd-logins = dane logowania, loginy, hasła
+# Opens the print dialog
+quickactions-print = Drukuj
+quickactions-cmd-print = drukuj, wydrukuj
+# Opens a new private browsing window
+quickactions-private = Otwórz okno w trybie prywatnym
+quickactions-cmd-private = tryb prywatny, przeglądanie prywatne, incognito, tryb incognito
+# Opens a SUMO article explaining how to refresh
 quickactions-refresh = Odśwież przeglądarkę { -brand-short-name }
+quickactions-cmd-refresh = odśwież, odnów
+# Restarts the browser
 quickactions-restart = Uruchom przeglądarkę { -brand-short-name } ponownie
+quickactions-cmd-restart = uruchom ponownie, ponowne uruchomienie, zrestartuj, restart
+# Opens the screenshot tool
+quickactions-screenshot2 = Wykonaj zrzut ekranu
+quickactions-cmd-screenshot = zrzut ekranu, screenshot, skrin
+# Opens about:preferences
+quickactions-settings = Otwórz ustawienia
+quickactions-cmd-settings = ustawienia, preferencje, opcje
+# Opens a SUMO article explaining how to update the browser
 quickactions-update = Uaktualnij przeglądarkę { -brand-short-name }
+quickactions-cmd-update = uaktualnij, uaktualnienie, zaktualizuj, aktualizuj, aktualizacja, apdejt
+# Opens the view-source UI with current pages source
+quickactions-viewsource = Wyświetl źródło
+quickactions-cmd-viewsource = wyświetl źródło, źródło, pokaż źródło
 
 ## Bookmark Panel
 
@@ -571,6 +614,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = szukaj w zakładkach
 urlbar-result-action-search-history = szukaj w historii
 urlbar-result-action-search-tabs = szukaj w kartach
+urlbar-result-action-search-actions = szukaj w działaniach
 
 ## Labels shown above groups of urlbar results
 
@@ -584,6 +628,9 @@ urlbar-group-firefox-suggest =
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = Podpowiedzi { $engine }
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = Szybkie działania
 
 ## Full Screen and Pointer Lock UI
 
@@ -659,6 +706,8 @@ bookmarks-tools =
     .label = Narzędzia zakładek
 bookmarks-bookmark-edit-panel =
     .label = Edytuj zakładkę
+bookmarks-subview-edit-bookmark =
+    .label = Edytuj zakładkę…
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -675,6 +724,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = Dodaj zakładkę do tej karty
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = Dodaj zakładkę do tej karty…
 
 ## Library Panel items
 
@@ -850,3 +902,9 @@ data-reporting-notification-button =
     .accesskey = W
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = Tryb prywatny
+
+## Unified extensions (toolbar) button
+
+unified-extensions-button =
+    .label = Rozszerzenia
+    .tooltiptext = Rozszerzenia

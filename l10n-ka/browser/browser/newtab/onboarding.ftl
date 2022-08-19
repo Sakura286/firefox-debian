@@ -33,6 +33,14 @@ return-to-amo-add-theme-label = დაამატეთ გაფორმე�
 #   $total (Int) - Total number of pages
 onboarding-welcome-steps-indicator =
     .aria-label = დაწყება: ეკრანი { $current }, სულ { $total }
+
+# Aria-label to make the "steps" of multistage onboarding visible to screen readers.
+# Variables:
+#   $current (Int) - Number of the current page
+#   $total (Int) - Total number of pages
+
+onboarding-welcome-steps-indicator2 =
+    .aria-valuetext = წინსვლა: ნაბიჯი { $current }, სულ { $total }
 # "Hero Text" displayed on left side of welcome screen.
 # The "Fire" in "Fire starts here" plays on the "Fire" in "Firefox".
 # It also signals the passion users bring to Firefox, how they use
@@ -86,7 +94,7 @@ mr1-onboarding-sign-in-button-label = შესვლა
 ## when Firefox is not default browser
 
 mr1-onboarding-default-header = აქციეთ { -brand-short-name } ნაგულისხმევად
-mr1-onboarding-default-subtitle = გახადეთ სიჩქარე, უსაფრთხოება და პირადულობა, თავისთავადი.
+mr1-onboarding-default-subtitle = გახადეთ სიჩქარე, უსაფრთხოება და პირადულობა თავისთავადი.
 mr1-onboarding-default-primary-button-label = ნაგულისხმევ ბრაუზერად დაყენება
 
 ## Multistage MR1 onboarding strings (about:welcome pages)

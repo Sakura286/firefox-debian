@@ -30,7 +30,7 @@ perftools-description-intro =
     Записи запускають <a>profiler.firefox.com</a> у новій вкладці. Усі дані зберігаються
     локально, але ви можете вивантажити їх для оприлюднення.
 perftools-description-local-build =
-    Якщо ви профілюєте збірку, яку ви склали власноруч на цьому
+    Якщо ви профілюєте збірку, яку склали власноруч на цьому
     комп'ютері, додайте objdir своєї збірки до списку внизу,
     щоб можна було виявляти інформацію про символи.
 
@@ -140,6 +140,9 @@ perftools-presets-media-label = Медіа
 perftools-presets-media-description2 = Налаштування для виявлення помилок аудіо та відео в { -brand-shorter-name }.
 perftools-presets-networking-label = Мережа
 perftools-presets-networking-description = Налаштування для виявлення помилок мережі в { -brand-shorter-name }.
+# "Power" is used in the sense of energy (electricity used by the computer).
+perftools-presets-power-label = Потужність
+perftools-presets-power-description = Налаштування для виявлення помилок використання потужності { -brand-shorter-name } із низьким накладанням.
 perftools-presets-custom-label = Власні
 
 ##

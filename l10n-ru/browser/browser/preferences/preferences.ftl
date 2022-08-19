@@ -493,6 +493,8 @@ home-restore-defaults =
 # while "Home" and "(Default)" can be localized.
 home-mode-choice-default =
     .label = Домашняя страница Firefox (по умолчанию)
+home-mode-choice-default-fx =
+    .label = { -firefox-home-brand-name(case: "nominative") } (По умолчанию)
 home-mode-choice-custom =
     .label = Мой URL...
 home-mode-choice-blank =
@@ -518,6 +520,8 @@ choose-bookmark =
 
 home-prefs-content-header = Домашняя страница Firefox
 home-prefs-content-description = Выберите, какое содержимое вы хотите видеть на домашней странице Firefox.
+home-prefs-content-header2 = Содержимое { -firefox-home-brand-name(case: "genitive") }
+home-prefs-content-description2 = Выберите, какое содержимое вы хотите видеть на экране { -firefox-home-brand-name(case: "genitive") }.
 home-prefs-search-header =
     .label = Поиск в Интернете
 home-prefs-shortcuts-header =
@@ -538,6 +542,8 @@ home-prefs-recommended-by-description-new = Особый контент, кур�
 home-prefs-recommended-by-learn-more = Как это работает
 home-prefs-recommended-by-option-sponsored-stories =
     .label = Статьи спонсоров
+home-prefs-recommended-by-option-recent-saves =
+    .label = Отображать последние сохранения
 home-prefs-highlights-option-visited-pages =
     .label = Посещённые страницы
 home-prefs-highlights-options-bookmarks =

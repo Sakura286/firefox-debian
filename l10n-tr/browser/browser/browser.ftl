@@ -199,6 +199,12 @@ page-action-manage-extension =
     .label = Uzantıyı yönet…
 page-action-remove-extension =
     .label = Uzantıyı kaldır
+page-action-manage-extension2 =
+    .label = Uzantıyı yönet…
+    .accesskey = U
+page-action-remove-extension2 =
+    .label = Uzantıyı kaldır
+    .accesskey = k
 
 ## Auto-hide Context Menu
 
@@ -262,16 +268,53 @@ search-one-offs-actions =
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 
-quickactions-clear = Geçmişi temizle
-quickactions-print = Yazdır
-quickactions-screenshot = Ekran görüntüsü al
-quickactions-settings = Ayarları aç
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action.
+
+# Opens the about:addons page
+quickactions-addons = Eklentileri görüntüle
+quickactions-cmd-addons = eklentiler, uzantılar, temalar
+# Opens the bookmarks library window
+quickactions-bookmarks = Yer imlerini görüntüle
+quickactions-cmd-bookmarks = yer imleri
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = Geçmişi temizle
+quickactions-cmd-clearhistory = geçmişi temizle
+# Opens about:downloads page
 quickactions-downloads = İndirilenleri aç
-quickactions-viewsource = Kaynağı göster
+quickactions-cmd-downloads = indirilenler
+# Opens the devtools web inspector
 quickactions-inspector = Denetçiyi aç
+quickactions-cmd-inspector = denetçi, geliştirici araçları
+# Opens about:logins
+quickactions-logins = Hesapları göster
+quickactions-cmd-logins = hesaplar, parolalar
+# Opens the print dialog
+quickactions-print = Yazdır
+quickactions-cmd-print = yazdır
+# Opens a new private browsing window
+quickactions-private = Gizli gezinti penceresini aç
+quickactions-cmd-private = gizli gezinti
+# Opens a SUMO article explaining how to refresh
 quickactions-refresh = { -brand-short-name } tarayıcısını yenile
+quickactions-cmd-refresh = tazele
+# Restarts the browser
 quickactions-restart = { -brand-short-name } tarayıcısını yeniden başlat
+quickactions-cmd-restart = yeniden başlat
+# Opens the screenshot tool
+quickactions-screenshot2 = Ekran görüntüsü al
+quickactions-cmd-screenshot = ekran görüntüsü
+# Opens about:preferences
+quickactions-settings = Ayarları aç
+quickactions-cmd-settings = ayarlar, tercihler, seçenekler
+# Opens a SUMO article explaining how to update the browser
 quickactions-update = { -brand-short-name } tarayıcısını güncelle
+quickactions-cmd-update = güncelle
+# Opens the view-source UI with current pages source
+quickactions-viewsource = Kaynağı göster
+quickactions-cmd-viewsource = kaynağı görüntüle, kaynak
 
 ## Bookmark Panel
 
@@ -566,6 +609,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = Yer imlerinde ara
 urlbar-result-action-search-history = Geçmişte ara
 urlbar-result-action-search-tabs = Sekmelerde ara
+urlbar-result-action-search-actions = İşlemlerde ara
 
 ## Labels shown above groups of urlbar results
 
@@ -579,6 +623,9 @@ urlbar-group-firefox-suggest =
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = { $engine } Önerileri
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = Hızlı Eylemler
 
 ## Full Screen and Pointer Lock UI
 
@@ -654,6 +701,8 @@ bookmarks-tools =
     .label = Yer imi araçları
 bookmarks-bookmark-edit-panel =
     .label = Bu yer imini düzenle
+bookmarks-subview-edit-bookmark =
+    .label = Bu yer imini düzenle…
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -670,6 +719,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = Bu sekmeyi yer imlerine ekle
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = Bu sekmeyi yer imlerine ekle…
 
 ## Library Panel items
 
@@ -845,3 +897,9 @@ data-reporting-notification-button =
     .accesskey = N
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = Gizli gezinti
+
+## Unified extensions (toolbar) button
+
+unified-extensions-button =
+    .label = Uzantılar
+    .tooltiptext = Uzantılar

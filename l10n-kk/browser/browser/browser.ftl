@@ -199,6 +199,12 @@ page-action-manage-extension =
     .label = Кеңейтуді басқару…
 page-action-remove-extension =
     .label = Кеңейтуді өшіру
+page-action-manage-extension2 =
+    .label = Кеңейтуді басқару…
+    .accesskey = е
+page-action-remove-extension2 =
+    .label = Кеңейтуді өшіру
+    .accesskey = ш
 
 ## Auto-hide Context Menu
 
@@ -262,16 +268,53 @@ search-one-offs-actions =
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 
-quickactions-clear = Тарихты тазарту
-quickactions-print = Баспаға шығару
-quickactions-screenshot = Скриншотты түсіру
-quickactions-settings = Баптауларды ашу
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action.
+
+# Opens the about:addons page
+quickactions-addons = Қосымшаларды қарау
+quickactions-cmd-addons = қосымшалар, кеңейтулер, темалар
+# Opens the bookmarks library window
+quickactions-bookmarks = Бетбелгілерді қарау
+quickactions-cmd-bookmarks = бетбелгілер
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = Тарихты тазарту
+quickactions-cmd-clearhistory = тарихты тазарту
+# Opens about:downloads page
 quickactions-downloads = Жүктемелерді ашу
-quickactions-viewsource = Бастапқы кодын қарау
+quickactions-cmd-downloads = жүктемелер
+# Opens the devtools web inspector
 quickactions-inspector = Инспекторды ашу
+quickactions-cmd-inspector = бақылаушы, әзірлеуші құралдары
+# Opens about:logins
+quickactions-logins = Логиндерді қарау
+quickactions-cmd-logins = логиндер, парольдер
+# Opens the print dialog
+quickactions-print = Баспаға шығару
+quickactions-cmd-print = баспаға шығару
+# Opens a new private browsing window
+quickactions-private = Жекелік шолу терезесін ашу
+quickactions-cmd-private = жекелік шолу
+# Opens a SUMO article explaining how to refresh
 quickactions-refresh = { -brand-short-name } жаңғырту
+quickactions-cmd-refresh = жаңарту
+# Restarts the browser
 quickactions-restart = { -brand-short-name } қайта қосу
+quickactions-cmd-restart = қайта қосу
+# Opens the screenshot tool
+quickactions-screenshot2 = Скриншотты түсіру
+quickactions-cmd-screenshot = скриншот
+# Opens about:preferences
+quickactions-settings = Баптауларды ашу
+quickactions-cmd-settings = баптаулар, қалаулар, опциялар
+# Opens a SUMO article explaining how to update the browser
 quickactions-update = { -brand-short-name } жаңарту
+quickactions-cmd-update = жаңарту
+# Opens the view-source UI with current pages source
+quickactions-viewsource = Бастапқы кодын қарау
+quickactions-cmd-viewsource = бастапқы кодын қарау, бастапқы код
 
 ## Bookmark Panel
 
@@ -564,6 +607,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = Бетбелгілерден іздеу
 urlbar-result-action-search-history = Тарихтан іздеу
 urlbar-result-action-search-tabs = Беттерден іздеу
+urlbar-result-action-search-actions = Әрекеттерден іздеу
 
 ## Labels shown above groups of urlbar results
 
@@ -577,6 +621,9 @@ urlbar-group-firefox-suggest =
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = { $engine } ұсыныстары
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = Жылдам әрекеттер
 
 ## Full Screen and Pointer Lock UI
 
@@ -843,3 +890,9 @@ data-reporting-notification-button =
     .accesskey = М
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = Жекелік шолу
+
+## Unified extensions (toolbar) button
+
+unified-extensions-button =
+    .label = Кеңейтулер
+    .tooltiptext = Кеңейтулер

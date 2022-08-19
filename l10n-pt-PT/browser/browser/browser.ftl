@@ -199,6 +199,12 @@ page-action-manage-extension =
     .label = Gerir extensão…
 page-action-remove-extension =
     .label = Remover extensão
+page-action-manage-extension2 =
+    .label = Gerir Extensão…
+    .accesskey = E
+page-action-remove-extension2 =
+    .label = Remover Extensão
+    .accesskey = v
 
 ## Auto-hide Context Menu
 
@@ -262,16 +268,53 @@ search-one-offs-actions =
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 
-quickactions-clear = Limpar histórico
-quickactions-print = Imprimir
-quickactions-screenshot = Tirar uma captura de ecrã
-quickactions-settings = Abrir Definições
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action.
+
+# Opens the about:addons page
+quickactions-addons = Ver Extras
+quickactions-cmd-addons = extras, extensões, temas
+# Opens the bookmarks library window
+quickactions-bookmarks = Ver marcadores
+quickactions-cmd-bookmarks = marcadores
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = Limpar histórico
+quickactions-cmd-clearhistory = limpar histórico
+# Opens about:downloads page
 quickactions-downloads = Abrir transferências
-quickactions-viewsource = Ver fonte
+quickactions-cmd-downloads = transferências
+# Opens the devtools web inspector
 quickactions-inspector = Abrir Inspetor
+quickactions-cmd-inspector = inspetor, devtools
+# Opens about:logins
+quickactions-logins = Ver credenciais
+quickactions-cmd-logins = credenciais, palavras-passe
+# Opens the print dialog
+quickactions-print = Imprimir
+quickactions-cmd-print = imprimir
+# Opens a new private browsing window
+quickactions-private = Abrir Janela de Navegação Privada
+quickactions-cmd-private = navegação privada
+# Opens a SUMO article explaining how to refresh
 quickactions-refresh = Renovar o { -brand-short-name }
+quickactions-cmd-refresh = atualizar
+# Restarts the browser
 quickactions-restart = Reiniciar o { -brand-short-name }
+quickactions-cmd-restart = reiniciar
+# Opens the screenshot tool
+quickactions-screenshot2 = Tirar uma captura de ecrã
+quickactions-cmd-screenshot = captura de ecrã
+# Opens about:preferences
+quickactions-settings = Abrir Definições
+quickactions-cmd-settings = configurações, preferências, opções
+# Opens a SUMO article explaining how to update the browser
 quickactions-update = Atualizar o { -brand-short-name }
+quickactions-cmd-update = atualizar
+# Opens the view-source UI with current pages source
+quickactions-viewsource = Ver fonte
+quickactions-cmd-viewsource = ver fonte, fonte
 
 ## Bookmark Panel
 
@@ -567,6 +610,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = Pesquisar marcadores
 urlbar-result-action-search-history = Pesquisar histórico
 urlbar-result-action-search-tabs = Pesquisar separadores
+urlbar-result-action-search-actions = Ações de Pesquisa
 
 ## Labels shown above groups of urlbar results
 
@@ -580,6 +624,9 @@ urlbar-group-firefox-suggest =
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = Sugestões { $engine }
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = Ações rápidas
 
 ## Full Screen and Pointer Lock UI
 
@@ -846,3 +893,9 @@ data-reporting-notification-button =
     .accesskey = E
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = Navegação privada
+
+## Unified extensions (toolbar) button
+
+unified-extensions-button =
+    .label = Extensões
+    .tooltiptext = Extensões

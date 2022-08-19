@@ -199,6 +199,12 @@ page-action-manage-extension =
     .label = 管理扩展…
 page-action-remove-extension =
     .label = 移除扩展
+page-action-manage-extension2 =
+    .label = 管理扩展…
+    .accesskey = E
+page-action-remove-extension2 =
+    .label = 移除扩展
+    .accesskey = v
 
 ## Auto-hide Context Menu
 
@@ -262,16 +268,53 @@ search-one-offs-actions =
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 
-quickactions-clear = 清除历史记录
-quickactions-print = 打印
-quickactions-screenshot = 截图
-quickactions-settings = 打开设置
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action.
+
+# Opens the about:addons page
+quickactions-addons = 查看附加组件
+quickactions-cmd-addons = 附加组件, 扩展, 主题, add-ons, extensions, themes
+# Opens the bookmarks library window
+quickactions-bookmarks = 查看书签
+quickactions-cmd-bookmarks = 书签, bookmarks
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = 清除历史
+quickactions-cmd-clearhistory = 清除历史, clear history
+# Opens about:downloads page
 quickactions-downloads = 打开下载
-quickactions-viewsource = 查看源代码
-quickactions-inspector = 打开查看器
+quickactions-cmd-downloads = 下载, downloads
+# Opens the devtools web inspector
+quickactions-inspector = 查看源代码
+quickactions-cmd-inspector = 查看器, 开发工具, inspector, devtools
+# Opens about:logins
+quickactions-logins = 查看登录信息
+quickactions-cmd-logins = 登录信息, 密码, logins, passwords
+# Opens the print dialog
+quickactions-print = 打印
+quickactions-cmd-print = 打印, print
+# Opens a new private browsing window
+quickactions-private = 打开隐私浏览窗口
+quickactions-cmd-private = 隐私浏览, private browsing
+# Opens a SUMO article explaining how to refresh
 quickactions-refresh = 翻新 { -brand-short-name }
+quickactions-cmd-refresh = 刷新, refresh
+# Restarts the browser
 quickactions-restart = 重启 { -brand-short-name }
+quickactions-cmd-restart = 重新启动, 重启, restart
+# Opens the screenshot tool
+quickactions-screenshot2 = 截图
+quickactions-cmd-screenshot = 截图, screenshot
+# Opens about:preferences
+quickactions-settings = 打开设置
+quickactions-cmd-settings = 设置, 偏好设置, 选项, settings, preferences, options
+# Opens a SUMO article explaining how to update the browser
 quickactions-update = 更新 { -brand-short-name }
+quickactions-cmd-update = 更新, update
+# Opens the view-source UI with current pages source
+quickactions-viewsource = 查看源代码
+quickactions-cmd-viewsource = 查看源代码, 源代码, view source, source
 
 ## Bookmark Panel
 
@@ -560,6 +603,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = 搜索书签
 urlbar-result-action-search-history = 搜索历史记录
 urlbar-result-action-search-tabs = 搜索标签页
+urlbar-result-action-search-actions = 搜索操作
 
 ## Labels shown above groups of urlbar results
 
@@ -573,6 +617,9 @@ urlbar-group-firefox-suggest =
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = { $engine } 建议
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = 快捷操作
 
 ## Full Screen and Pointer Lock UI
 
@@ -648,6 +695,8 @@ bookmarks-tools =
     .label = 书签工具
 bookmarks-bookmark-edit-panel =
     .label = 编辑此书签
+bookmarks-subview-edit-bookmark =
+    .label = 编辑此书签…
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -664,6 +713,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = 将当前标签页加入书签
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = 将当前标签页加入书签…
 
 ## Library Panel items
 
@@ -839,3 +891,9 @@ data-reporting-notification-button =
     .accesskey = C
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = 隐私浏览
+
+## Unified extensions (toolbar) button
+
+unified-extensions-button =
+    .label = 扩展
+    .tooltiptext = 扩展

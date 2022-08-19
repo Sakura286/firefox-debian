@@ -199,6 +199,12 @@ page-action-manage-extension =
     .label = Hantera tillägg…
 page-action-remove-extension =
     .label = Ta bort tillägg
+page-action-manage-extension2 =
+    .label = Hantera tillägg…
+    .accesskey = H
+page-action-remove-extension2 =
+    .label = Ta bort tillägg
+    .accesskey = T
 
 ## Auto-hide Context Menu
 
@@ -262,16 +268,53 @@ search-one-offs-actions =
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 
-quickactions-clear = Rensa historik
-quickactions-print = Skriv ut
-quickactions-screenshot = Ta en skärmdump
-quickactions-settings = Öppna Inställningar
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action.
+
+# Opens the about:addons page
+quickactions-addons = Visa tillägg
+quickactions-cmd-addons = tillägg, teman
+# Opens the bookmarks library window
+quickactions-bookmarks = Visa bokmärken
+quickactions-cmd-bookmarks = bokmärken
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = Rensa historik
+quickactions-cmd-clearhistory = rensa historik
+# Opens about:downloads page
 quickactions-downloads = Öppna hämtningar
-quickactions-viewsource = Visa källa
+quickactions-cmd-downloads = hämtningar
+# Opens the devtools web inspector
 quickactions-inspector = Öppna inspektör
+quickactions-cmd-inspector = inspektör, utvecklarverktyg
+# Opens about:logins
+quickactions-logins = Visa inloggningar
+quickactions-cmd-logins = inloggningar, lösenord
+# Opens the print dialog
+quickactions-print = Skriv ut
+quickactions-cmd-print = skriva ut
+# Opens a new private browsing window
+quickactions-private = Öppna fönstret för privat surfning
+quickactions-cmd-private = privat surfning
+# Opens a SUMO article explaining how to refresh
 quickactions-refresh = Återställ { -brand-short-name }
+quickactions-cmd-refresh = uppdatera
+# Restarts the browser
 quickactions-restart = Starta om { -brand-short-name }
+quickactions-cmd-restart = omstart
+# Opens the screenshot tool
+quickactions-screenshot2 = Ta en skärmbild
+quickactions-cmd-screenshot = skärmbild
+# Opens about:preferences
+quickactions-settings = Öppna inställningar
+quickactions-cmd-settings = inställningar, alternativ
+# Opens a SUMO article explaining how to update the browser
 quickactions-update = Uppdatera { -brand-short-name }
+quickactions-cmd-update = uppdatera
+# Opens the view-source UI with current pages source
+quickactions-viewsource = Visa källa
+quickactions-cmd-viewsource = visa källa, källa
 
 ## Bookmark Panel
 
@@ -564,6 +607,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = Sök i bokmärken
 urlbar-result-action-search-history = Sök i historik
 urlbar-result-action-search-tabs = Sök i flikar
+urlbar-result-action-search-actions = Sökåtgärder
 
 ## Labels shown above groups of urlbar results
 
@@ -577,6 +621,9 @@ urlbar-group-firefox-suggest =
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = { $engine }-förslag
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = Snabbåtgärder
 
 ## Full Screen and Pointer Lock UI
 
@@ -652,6 +699,8 @@ bookmarks-tools =
     .label = Verktyg för bokmärken
 bookmarks-bookmark-edit-panel =
     .label = Redigera bokmärket
+bookmarks-subview-edit-bookmark =
+    .label = Redigera detta bokmärke…
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -668,6 +717,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = Bokmärk aktuell flik
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = Bokmärk aktuell flik…
 
 ## Library Panel items
 
@@ -843,3 +895,9 @@ data-reporting-notification-button =
     .accesskey = V
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = Privat surfning
+
+## Unified extensions (toolbar) button
+
+unified-extensions-button =
+    .label = Tillägg
+    .tooltiptext = Tillägg

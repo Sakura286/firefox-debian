@@ -199,6 +199,12 @@ page-action-manage-extension =
     .label = ניהול הרחבה…
 page-action-remove-extension =
     .label = הסרת הרחבה
+page-action-manage-extension2 =
+    .label = ניהול הרחבה…
+    .accesskey = נ
+page-action-remove-extension2 =
+    .label = הסרת הרחבה
+    .accesskey = ה
 
 ## Auto-hide Context Menu
 
@@ -262,16 +268,53 @@ search-one-offs-actions =
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 
-quickactions-clear = ניקוי היסטוריה
-quickactions-print = הדפסה
-quickactions-screenshot = צילום מסך
-quickactions-settings = פתיחת הגדרות
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action.
+
+# Opens the about:addons page
+quickactions-addons = הצגת תוספות
+quickactions-cmd-addons = תוספות, תוספים, הרחבות, ערכות נושא
+# Opens the bookmarks library window
+quickactions-bookmarks = הצגת סימניות
+quickactions-cmd-bookmarks = סימניות, מועדפים
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = מחיקת היסטוריה
+quickactions-cmd-clearhistory = מחיקת היסטוריה, ניקוי היסטוריה, מחק היסטוריה, נקה היסטוריה, למחוק היסטוריה, לנקות היסטוריה
+# Opens about:downloads page
 quickactions-downloads = פתיחת הורדות
-quickactions-viewsource = הצגת המקור
+quickactions-cmd-downloads = הורדות
+# Opens the devtools web inspector
 quickactions-inspector = פתיחת המפקח
+quickactions-cmd-inspector = מפקח, inspector, כלי פיתוח, כלי מפתח, devtools
+# Opens about:logins
+quickactions-logins = הצגת כניסות
+quickactions-cmd-logins = כניסות, פרטי התחברות, פרטי גישה, פרטי כניסה, ססמאות, סיסמאות
+# Opens the print dialog
+quickactions-print = הדפסה
+quickactions-cmd-print = הדפסה, הדפס, להדפיס
+# Opens a new private browsing window
+quickactions-private = פתיחת חלון במצב גלישה פרטית
+quickactions-cmd-private = גלישה פרטית, גלישה אנונימית
+# Opens a SUMO article explaining how to refresh
 quickactions-refresh = רענון { -brand-short-name }
+quickactions-cmd-refresh = רענון, רענן, לרענן
+# Restarts the browser
 quickactions-restart = הפעלת { -brand-short-name } מחדש
+quickactions-cmd-restart = הפעלה מחדש, הפעל מחדש, להפעיל מחדש
+# Opens the screenshot tool
+quickactions-screenshot2 = צילום מסך
+quickactions-cmd-screenshot = צילום מסך, צלם מסך, לצלם מסך, לצלם את המסך, לקחת צילום מסך
+# Opens about:preferences
+quickactions-settings = פתיחת הגדרות
+quickactions-cmd-settings = הגדרות, העדפות, אפשרויות
+# Opens a SUMO article explaining how to update the browser
 quickactions-update = עדכון { -brand-short-name }
+quickactions-cmd-update = עדכון, עדכן, לעדכן
+# Opens the view-source UI with current pages source
+quickactions-viewsource = הצגת המקור
+quickactions-cmd-viewsource = הצגת קוד מקור, הצג קוד מקור, להציג קוד מקור, קוד מקור, מקור
 
 ## Bookmark Panel
 
@@ -575,6 +618,9 @@ urlbar-group-firefox-suggest =
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = הצעות מ־{ $engine }
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = פעולות מהירות
 
 ## Full Screen and Pointer Lock UI
 
@@ -650,6 +696,8 @@ bookmarks-tools =
     .label = כלי סימניות
 bookmarks-bookmark-edit-panel =
     .label = עריכת סימנייה זו
+bookmarks-subview-edit-bookmark =
+    .label = עריכת סימנייה זו…
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -666,6 +714,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = יצירת סימנייה ללשונית הנוכחית
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = יצירת סימנייה ללשונית הנוכחית…
 
 ## Library Panel items
 
@@ -841,3 +892,9 @@ data-reporting-notification-button =
     .accesskey = ש
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = גלישה פרטית
+
+## Unified extensions (toolbar) button
+
+unified-extensions-button =
+    .label = הרחבות
+    .tooltiptext = הרחבות

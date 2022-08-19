@@ -478,6 +478,8 @@ home-restore-defaults =
 # while "Home" and "(Default)" can be localized.
 home-mode-choice-default =
     .label = Firefox 홈 (기본값)
+home-mode-choice-default-fx =
+    .label = { -firefox-home-brand-name } (기본값)
 home-mode-choice-custom =
     .label = 사용자 지정 URL…
 home-mode-choice-blank =
@@ -503,6 +505,8 @@ choose-bookmark =
 
 home-prefs-content-header = Firefox 홈 콘텐츠
 home-prefs-content-description = Firefox 홈 화면에서 원하는 콘텐츠를 선택하세요.
+home-prefs-content-header2 = { -firefox-home-brand-name } 콘텐츠
+home-prefs-content-description2 = { -firefox-home-brand-name } 화면에서 원하는 콘텐츠를 선택하세요.
 home-prefs-search-header =
     .label = 웹 검색
 home-prefs-shortcuts-header =
@@ -523,6 +527,8 @@ home-prefs-recommended-by-description-new = { -brand-product-name } 제품군의
 home-prefs-recommended-by-learn-more = 사용 방법
 home-prefs-recommended-by-option-sponsored-stories =
     .label = 스폰서 소식
+home-prefs-recommended-by-option-recent-saves =
+    .label = 최근 저장한 항목 표시
 home-prefs-highlights-option-visited-pages =
     .label = 방문한 페이지
 home-prefs-highlights-options-bookmarks =

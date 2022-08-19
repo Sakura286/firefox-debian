@@ -199,6 +199,12 @@ page-action-manage-extension =
     .label = Quản lý tiện ích mở rộng…
 page-action-remove-extension =
     .label = Xóa tiện ích mở rộng
+page-action-manage-extension2 =
+    .label = Quản lý tiện ích mở rộng…
+    .accesskey = E
+page-action-remove-extension2 =
+    .label = Xóa tiện ích mở rộng
+    .accesskey = v
 
 ## Auto-hide Context Menu
 
@@ -262,16 +268,53 @@ search-one-offs-actions =
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 
-quickactions-clear = Xóa lịch sử
-quickactions-print = In
-quickactions-screenshot = Chụp ảnh màn hình
-quickactions-settings = Mở Cài đặt
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action.
+
+# Opens the about:addons page
+quickactions-addons = Xem tiện tích
+quickactions-cmd-addons = tiện ích, tiện ích mở rộng, chủ đề, tien ich, tien ich mo rong, chu de
+# Opens the bookmarks library window
+quickactions-bookmarks = Xem dấu trang
+quickactions-cmd-bookmarks = dấu trang, dau trang
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = Xóa lịch sử
+quickactions-cmd-clearhistory = xóa lịch sử, xoa lich su
+# Opens about:downloads page
 quickactions-downloads = Mở Tải xuống
-quickactions-viewsource = Xem mã nguồn
+quickactions-cmd-downloads = tải xuống, tai xuong
+# Opens the devtools web inspector
 quickactions-inspector = Mở trình kiểm tra
+quickactions-cmd-inspector = trình kiểm tra, devtools, trinh kiem tra
+# Opens about:logins
+quickactions-logins = Xem thông tin đăng nhập
+quickactions-cmd-logins = đăng nhập, thông tin đăng nhập, mật khẩu, dang nhap, thong tin dang nhap, mat khau
+# Opens the print dialog
+quickactions-print = In
+quickactions-cmd-print = in
+# Opens a new private browsing window
+quickactions-private = Mở cửa sổ duyệt web riêng tư
+quickactions-cmd-private = duyệt web riêng tư, duyet web rieng tu
+# Opens a SUMO article explaining how to refresh
 quickactions-refresh = Làm mới { -brand-short-name }
+quickactions-cmd-refresh = làm mới, lam moi
+# Restarts the browser
 quickactions-restart = Khởi động lại { -brand-short-name }
+quickactions-cmd-restart = khởi động lại, khoi dong lai
+# Opens the screenshot tool
+quickactions-screenshot2 = Chụp ảnh màn hình
+quickactions-cmd-screenshot = chụp ảnh màn hình, chup anh man hinh
+# Opens about:preferences
+quickactions-settings = Mở Cài đặt
+quickactions-cmd-settings = cài đặt, tùy chọn, thiết lập, cai dat, tuy chon, thiet lap
+# Opens a SUMO article explaining how to update the browser
 quickactions-update = Cập nhật { -brand-short-name }
+quickactions-cmd-update = cập nhật, cap nhat
+# Opens the view-source UI with current pages source
+quickactions-viewsource = Xem mã nguồn
+quickactions-cmd-viewsource = xem mã nguồn, xem nguồn, nguồn, xem ma nguon, xem nguon, nguon
 
 ## Bookmark Panel
 
@@ -560,6 +603,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = Tìm kiếm dấu trang
 urlbar-result-action-search-history = Tìm kiếm lịch sử
 urlbar-result-action-search-tabs = Tìm kiếm thẻ
+urlbar-result-action-search-actions = Tìm kiếm hành động
 
 ## Labels shown above groups of urlbar results
 
@@ -573,6 +617,9 @@ urlbar-group-firefox-suggest =
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = Đề xuất của { $engine }
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = Hành động nhanh
 
 ## Full Screen and Pointer Lock UI
 
@@ -648,6 +695,8 @@ bookmarks-tools =
     .label = Công cụ đánh dấu trang
 bookmarks-bookmark-edit-panel =
     .label = Chỉnh sửa dấu trang này
+bookmarks-subview-edit-bookmark =
+    .label = Chỉnh sửa dấu trang này…
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -664,6 +713,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = Đánh dấu thẻ hiện tại
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = Đánh dấu thẻ hiện tại…
 
 ## Library Panel items
 
@@ -839,3 +891,9 @@ data-reporting-notification-button =
     .accesskey = C
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = Duyệt web riêng tư
+
+## Unified extensions (toolbar) button
+
+unified-extensions-button =
+    .label = Tiện ích mở rộng
+    .tooltiptext = Tiện ích mở rộng

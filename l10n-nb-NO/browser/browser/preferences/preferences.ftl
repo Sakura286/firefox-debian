@@ -490,6 +490,8 @@ home-restore-defaults =
 # while "Home" and "(Default)" can be localized.
 home-mode-choice-default =
     .label = Firefox-startside (standard)
+home-mode-choice-default-fx =
+    .label = { -firefox-home-brand-name } (standard)
 home-mode-choice-custom =
     .label = Tilpassede nettadresser…
 home-mode-choice-blank =
@@ -515,6 +517,8 @@ choose-bookmark =
 
 home-prefs-content-header = Innhold Firefox-startside
 home-prefs-content-description = Velg hvilket innhold som du vil ha på din Firefox-startside.
+home-prefs-content-header2 = { -firefox-home-brand-name } Innhold
+home-prefs-content-description2 = Velg hvilket innhold som du vil ha på din { -firefox-home-brand-name }-skjerm.
 home-prefs-search-header =
     .label = Nettsøk
 home-prefs-shortcuts-header =
@@ -535,6 +539,8 @@ home-prefs-recommended-by-description-new = Eksepsjonelt innhold satt sammen av 
 home-prefs-recommended-by-learn-more = Hvordan det virker
 home-prefs-recommended-by-option-sponsored-stories =
     .label = Sponsede historier
+home-prefs-recommended-by-option-recent-saves =
+    .label = Se sist lagrede
 home-prefs-highlights-option-visited-pages =
     .label = Besøkte nettsider
 home-prefs-highlights-options-bookmarks =

@@ -199,6 +199,12 @@ page-action-manage-extension =
     .label = Behandle utvidelser…
 page-action-remove-extension =
     .label = Fjern utvidelse
+page-action-manage-extension2 =
+    .label = Behandle utvidelse…
+    .accesskey = e
+page-action-remove-extension2 =
+    .label = Fjern utvidelse
+    .accesskey = u
 
 ## Auto-hide Context Menu
 
@@ -262,16 +268,53 @@ search-one-offs-actions =
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 
-quickactions-clear = Tøm historikk
-quickactions-print = Skriv ut
-quickactions-screenshot = Ta et skjermbilde
-quickactions-settings = Åpne innstillinger
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action.
+
+# Opens the about:addons page
+quickactions-addons = Vis tillegg
+quickactions-cmd-addons = tillegg, utvidelser, temaer
+# Opens the bookmarks library window
+quickactions-bookmarks = Vis bokmerker
+quickactions-cmd-bookmarks = bokmerker
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = Tøm historikk
+quickactions-cmd-clearhistory = tøm historikk
+# Opens about:downloads page
 quickactions-downloads = Åpne nedlastinger
-quickactions-viewsource = Vis kildekode
+quickactions-cmd-downloads = nedlastinger
+# Opens the devtools web inspector
 quickactions-inspector = Åpne inspeksjon
+quickactions-cmd-inspector = inspektør, utviklerverktøy
+# Opens about:logins
+quickactions-logins = Vis innlogginger
+quickactions-cmd-logins = innlogginger, passord
+# Opens the print dialog
+quickactions-print = Skriv ut
+quickactions-cmd-print = utskrift, skriv ut
+# Opens a new private browsing window
+quickactions-private = Åpne privat nettlesingsvindu
+quickactions-cmd-private = privat nettlesing
+# Opens a SUMO article explaining how to refresh
 quickactions-refresh = Tilbakestill { -brand-short-name }
+quickactions-cmd-refresh = oppdater
+# Restarts the browser
 quickactions-restart = Start { -brand-short-name } på nytt
+quickactions-cmd-restart = omstart, start på nytt
+# Opens the screenshot tool
+quickactions-screenshot2 = Ta et skjermbilde
+quickactions-cmd-screenshot = skjermbilde, skjermdump
+# Opens about:preferences
+quickactions-settings = Åpne innstillinger
+quickactions-cmd-settings = valg, innstillinger, alternativer
+# Opens a SUMO article explaining how to update the browser
 quickactions-update = Oppdater { -brand-short-name }
+quickactions-cmd-update = oppdater
+# Opens the view-source UI with current pages source
+quickactions-viewsource = Vis kildekode
+quickactions-cmd-viewsource = se kilde, kilde
 
 ## Bookmark Panel
 
@@ -564,6 +607,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = Søk i bokmerker
 urlbar-result-action-search-history = Søk i historikk
 urlbar-result-action-search-tabs = Søk i faner
+urlbar-result-action-search-actions = Søkehandlinger
 
 ## Labels shown above groups of urlbar results
 
@@ -577,6 +621,9 @@ urlbar-group-firefox-suggest =
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = { $engine }-forslag
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = Hurtige handlinger
 
 ## Full Screen and Pointer Lock UI
 
@@ -652,6 +699,8 @@ bookmarks-tools =
     .label = Verktøy for bokmerker
 bookmarks-bookmark-edit-panel =
     .label = Rediger dette bokmerket
+bookmarks-subview-edit-bookmark =
+    .label = Rediger dette bokmerket …
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -668,6 +717,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = Bokmerk gjeldende fane
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = Bokmerk gjeldende fane …
 
 ## Library Panel items
 
@@ -843,3 +895,9 @@ data-reporting-notification-button =
     .accesskey = V
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = Privat nettlesing
+
+## Unified extensions (toolbar) button
+
+unified-extensions-button =
+    .label = Utvidelser
+    .tooltiptext = Utvidelser

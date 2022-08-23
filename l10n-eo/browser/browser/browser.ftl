@@ -199,6 +199,12 @@ page-action-manage-extension =
     .label = Administri etendaĵon…
 page-action-remove-extension =
     .label = Forigi etendaĵon
+page-action-manage-extension2 =
+    .label = Administri etendaĵon…
+    .accesskey = A
+page-action-remove-extension2 =
+    .label = Forigi etendaĵon
+    .accesskey = f
 
 ## Auto-hide Context Menu
 
@@ -262,16 +268,53 @@ search-one-offs-actions =
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 
-quickactions-clear = Viŝi historion
-quickactions-print = Presi
-quickactions-screenshot = Fari ekrankopion
-quickactions-settings = Malfermi agordojn
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action.
+
+# Opens the about:addons page
+quickactions-addons = Vidi aldonaĵojn
+quickactions-cmd-addons = aldonaĵoj, etendaĵoj, etosoj
+# Opens the bookmarks library window
+quickactions-bookmarks = Vidi legosignojn
+quickactions-cmd-bookmarks = legosignojn
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = Viŝi historion
+quickactions-cmd-clearhistory = viŝi historion
+# Opens about:downloads page
 quickactions-downloads = Malfermi elŝutojn
-quickactions-viewsource = Montri fonton
+quickactions-cmd-downloads = elŝutojn
+# Opens the devtools web inspector
 quickactions-inspector = Malfermi la inspektilon
+quickactions-cmd-inspector = inspektilo, iloj por programistoj
+# Opens about:logins
+quickactions-logins = Vidi legitimilojn
+quickactions-cmd-logins = legitimiloj, pasvortoj
+# Opens the print dialog
+quickactions-print = Presi
+quickactions-cmd-print = presi
+# Opens a new private browsing window
+quickactions-private = Malfermi fenestron de privata retumo
+quickactions-cmd-private = privata retumo
+# Opens a SUMO article explaining how to refresh
 quickactions-refresh = Refreŝigi { -brand-short-name }
+quickactions-cmd-refresh = aktualigi
+# Restarts the browser
 quickactions-restart = Restartigi { -brand-short-name }
+quickactions-cmd-restart = restartigi
+# Opens the screenshot tool
+quickactions-screenshot2 = Fari ekrankopion
+quickactions-cmd-screenshot = ekrankopio
+# Opens about:preferences
+quickactions-settings = Malfermi agordojn
+quickactions-cmd-settings = agordoj, preferoj, elektebloj
+# Opens a SUMO article explaining how to update the browser
 quickactions-update = Ĝisdatigi { -brand-short-name }
+quickactions-cmd-update = ĝisdatigi
+# Opens the view-source UI with current pages source
+quickactions-viewsource = Montri fonton
+quickactions-cmd-viewsource = vidi fonton, fonton
 
 ## Bookmark Panel
 
@@ -564,6 +607,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = Serĉi en legosignoj
 urlbar-result-action-search-history = Serĉi en historio
 urlbar-result-action-search-tabs = Serĉi en la langetoj
+urlbar-result-action-search-actions = Serĉaj agoj
 
 ## Labels shown above groups of urlbar results
 
@@ -577,6 +621,9 @@ urlbar-group-firefox-suggest =
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = Sugestoj de { $engine }
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = Rapidaj agoj
 
 ## Full Screen and Pointer Lock UI
 
@@ -652,6 +699,8 @@ bookmarks-tools =
     .label = Iloj por legosignoj
 bookmarks-bookmark-edit-panel =
     .label = Redakti tiun ĉi legosignon
+bookmarks-subview-edit-bookmark =
+    .label = Modifi tiun ĉi legosignon…
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -668,6 +717,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = Aldoni legosignon por la nuna langeto
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = Aldoni nunan langeton al legosignoj…
 
 ## Library Panel items
 
@@ -843,3 +895,9 @@ data-reporting-notification-button =
     .accesskey = E
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = Privata retumo
+
+## Unified extensions (toolbar) button
+
+unified-extensions-button =
+    .label = Etendaĵoj
+    .tooltiptext = Etendaĵoj

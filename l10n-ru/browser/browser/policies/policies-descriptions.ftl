@@ -13,7 +13,7 @@
 policy-3rdparty = Устанавливает политики, по которым WebExtensions могут получать доступ через chrome.storage.managed.
 policy-AllowedDomainsForApps = Определяет домены, которым разрешен доступ к Google Workspace.
 policy-AppAutoUpdate = Включает или отключает автообновление приложения.
-policy-AppUpdatePin = Не даёт { -brand-short-name } обновляться выше указанной версии.
+policy-AppUpdatePin = Не позволяет { -brand-short-name } обновляться выше указанной версии.
 policy-AppUpdateURL = Устанавливает собственный URL обновления приложения.
 policy-Authentication = Настраивает интегрированную авторизацию для поддерживающих это веб-сайтов.
 policy-AutoLaunchProtocolsFromOrigins = Определяет список внешних протоколов, которые могут быть вызваны из указанных источников без запроса пользователя.
@@ -67,6 +67,7 @@ policy-Extensions = Устанавливает, удаляет или блоки
 policy-ExtensionSettings = Управляет всеми аспектами установки расширений.
 policy-ExtensionUpdate = Включает или отключает автоматические обновления расширений.
 policy-FirefoxHome = Настраивает домашнюю страницу Firefox.
+policy-FirefoxHome2 = Настройка { -firefox-home-brand-name(case: "genitive") }.
 policy-FlashPlugin = Разрешает или запрещает использование плагина Flash.
 policy-GoToIntranetSiteForSingleWordEntryInAddressBar = Принудительный прямой переход на сайт интрасети вместо поиска при вводе отдельных слов в адресной строке.
 policy-Handlers = Настраивает обработчики приложений по умолчанию.

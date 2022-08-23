@@ -51,7 +51,7 @@ inline void EmitBaselineLeaveStubFrame(MacroAssembler& masm) {
   masm.loadPtr(
       Address(FramePointer, BaselineStubFrameLayout::ICStubOffsetFromFP),
       ICStubReg);
-  masm.movePtr(FramePointer, BaselineStackReg);
+  masm.movePtr(FramePointer, StackPointer);
   masm.Pop(FramePointer);
 
   // Load the return address.

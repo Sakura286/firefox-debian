@@ -199,6 +199,12 @@ page-action-manage-extension =
     .label = Rozšěrjenje rjadować…
 page-action-remove-extension =
     .label = Rozšěrjenje wotstronić
+page-action-manage-extension2 =
+    .label = Rozšěrjenje rjadować…
+    .accesskey = R
+page-action-remove-extension2 =
+    .label = Rozšěrjenje wotstronić
+    .accesskey = s
 
 ## Auto-hide Context Menu
 
@@ -262,16 +268,53 @@ search-one-offs-actions =
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 
-quickactions-clear = Historiju zhašeć
-quickactions-print = Ćišćeć
-quickactions-screenshot = Foto wobrazowki činić
-quickactions-settings = Nastajenja wočinić
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action.
+
+# Opens the about:addons page
+quickactions-addons = Přidatki pokazać
+quickactions-cmd-addons = přidatki, rozšěrjenja, drasty
+# Opens the bookmarks library window
+quickactions-bookmarks = Zapołožki pokazać
+quickactions-cmd-bookmarks = zapołožki
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = Historiju zhašeć
+quickactions-cmd-clearhistory = historiju zhašeć
+# Opens about:downloads page
 quickactions-downloads = Sćehnjenja wočinić
-quickactions-viewsource = Žórłowy kod pokazać
+quickactions-cmd-downloads = sćehnjenja
+# Opens the devtools web inspector
 quickactions-inspector = Inspektor wočinić
+quickactions-cmd-inspector = inspektor, wuwiwarske nastroje
+# Opens about:logins
+quickactions-logins = Přizjewjenja pokazać
+quickactions-cmd-logins = přizjewjenja, hesła
+# Opens the print dialog
+quickactions-print = Ćišćeć
+quickactions-cmd-print = ćišćeć
+# Opens a new private browsing window
+quickactions-private = Priwatne wokno wočinić
+quickactions-cmd-private = priwatny modus
+# Opens a SUMO article explaining how to refresh
 quickactions-refresh = { -brand-short-name } wobnowić
+quickactions-cmd-refresh = aktualizować
+# Restarts the browser
 quickactions-restart = { -brand-short-name } znowa startować
+quickactions-cmd-restart = znowa startować
+# Opens the screenshot tool
+quickactions-screenshot2 = Foto wobrazowki činić
+quickactions-cmd-screenshot = foto wobrazowki
+# Opens about:preferences
+quickactions-settings = Nastajenja wočinić
+quickactions-cmd-settings = nastajenja
+# Opens a SUMO article explaining how to update the browser
 quickactions-update = { -brand-short-name } aktualizować
+quickactions-cmd-update = aktualizować
+# Opens the view-source UI with current pages source
+quickactions-viewsource = Žórłowy kod pokazać
+quickactions-cmd-viewsource = žórło pokazać, žórło
 
 ## Bookmark Panel
 
@@ -575,6 +618,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = Zapołožki přepytać
 urlbar-result-action-search-history = Historiju přepytać
 urlbar-result-action-search-tabs = Rajtarki přepytać
+urlbar-result-action-search-actions = W akcijach pytać
 
 ## Labels shown above groups of urlbar results
 
@@ -588,6 +632,9 @@ urlbar-group-firefox-suggest =
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = Namjety pytawy { $engine }
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = Spěšne akcije
 
 ## Full Screen and Pointer Lock UI
 
@@ -663,6 +710,8 @@ bookmarks-tools =
     .label = Nastroje za zapołožki
 bookmarks-bookmark-edit-panel =
     .label = Tutu zapołožku wobdźěłać
+bookmarks-subview-edit-bookmark =
+    .label = Tutu zapołožku wobdźěłać …
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -679,6 +728,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = Aktualny rajtark jako zapołožku składować
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = Aktualny rajtark jako zapołožku składować …
 
 ## Library Panel items
 
@@ -854,3 +906,9 @@ data-reporting-notification-button =
     .accesskey = u
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = Priwatny modus
+
+## Unified extensions (toolbar) button
+
+unified-extensions-button =
+    .label = Rozšěrjenja
+    .tooltiptext = Rozšěrjenja

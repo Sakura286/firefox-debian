@@ -179,6 +179,12 @@ page-action-manage-extension =
     .label = Gestisci estensione…
 page-action-remove-extension =
     .label = Rimuovi estensione
+page-action-manage-extension2 =
+    .label = Gestisci estensione…
+    .accesskey = G
+page-action-remove-extension2 =
+    .label = Rimuovi estensione
+    .accesskey = v
 
 ## Auto-hide Context Menu
 
@@ -246,16 +252,34 @@ search-one-offs-actions =
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 
-quickactions-clear = Cancella cronologia
-quickactions-print = Stampa
-quickactions-screenshot = Cattura schermata
-quickactions-settings = Apri impostazioni
+quickactions-addons = Visualizza componenti aggiuntivi
+quickactions-cmd-addons = componenti aggiuntivi, estensioni, temi
+quickactions-bookmarks = Visualizza segnalibri
+quickactions-cmd-bookmarks = segnalibri
+quickactions-clearhistory = Cancella cronologia
+quickactions-cmd-clearhistory = cancella cronologia
 quickactions-downloads = Apri download
-quickactions-viewsource = Visualizza sorgente
-quickactions-inspector = Apri analisi pagina
+quickactions-cmd-downloads = download
+quickactions-inspector = Apri Analisi pagina
+quickactions-cmd-inspector = analisi pagina, devtools, sviluppatori
+quickactions-logins = Visualizza credenziali
+quickactions-cmd-logins = credenziali, password
+quickactions-print = Stampa
+quickactions-cmd-print = stampa
+quickactions-private = Apri finestra in Navigazione anonima
+quickactions-cmd-private = navigazione anonima, incognito
 quickactions-refresh = Ripristina { -brand-short-name }
+quickactions-cmd-refresh = ripristina
 quickactions-restart = Riavvia { -brand-short-name }
+quickactions-cmd-restart = riavvia
+quickactions-screenshot2 = Cattura schermata
+quickactions-cmd-screenshot = schermata, screenshot
+quickactions-settings = Apri impostazioni
+quickactions-cmd-settings = impostazioni, preferenze, opzioni
 quickactions-update = Aggiorna { -brand-short-name }
+quickactions-cmd-update = aggiorna
+quickactions-viewsource = Visualizza sorgente
+quickactions-cmd-viewsource = visualizza sorgente, sorgente
 
 ## Bookmark Panel
 
@@ -566,6 +590,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = Cerca nei segnalibri
 urlbar-result-action-search-history = Cerca nella cronologia
 urlbar-result-action-search-tabs = Cerca nelle schede
+urlbar-result-action-search-actions = Cerca nelle azioni
 
 ## Labels shown above groups of urlbar results
 
@@ -663,6 +688,8 @@ bookmarks-tools =
     .label = Strumenti per i segnalibri
 bookmarks-bookmark-edit-panel =
     .label = Modifica segnalibro
+bookmarks-subview-edit-bookmark =
+    .label = Modifica segnalibro…
 
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
@@ -681,6 +708,8 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = Aggiungi scheda corrente ai segnalibri
+bookmarks-subview-bookmark-tab =
+    .label = Aggiungi scheda corrente ai segnalibri…
 
 ## Library Panel items
 
@@ -881,3 +910,9 @@ data-reporting-notification-button =
     .accesskey = S
 
 private-browsing-indicator-label = Navigazione anonima
+
+## Unified extensions (toolbar) button
+
+unified-extensions-button =
+    .label = Estensioni
+    .tooltiptext = Estensioni

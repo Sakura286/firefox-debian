@@ -199,6 +199,12 @@ page-action-manage-extension =
     .label = Керувати розширенням…
 page-action-remove-extension =
     .label = Вилучити розширення
+page-action-manage-extension2 =
+    .label = Керувати розширенням…
+    .accesskey = К
+page-action-remove-extension2 =
+    .label = Вилучити розширення
+    .accesskey = В
 
 ## Auto-hide Context Menu
 
@@ -262,16 +268,53 @@ search-one-offs-actions =
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 
-quickactions-clear = Стерти історію
-quickactions-print = Друкувати
-quickactions-screenshot = Зробити знімок екрана
-quickactions-settings = Відкрити налаштування
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action.
+
+# Opens the about:addons page
+quickactions-addons = Переглянути додатки
+quickactions-cmd-addons = додатки, розширення, теми
+# Opens the bookmarks library window
+quickactions-bookmarks = Переглянути закладки
+quickactions-cmd-bookmarks = закладки
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = Стерти історію
+quickactions-cmd-clearhistory = стерти історію
+# Opens about:downloads page
 quickactions-downloads = Відкрити завантаження
-quickactions-viewsource = Переглянути джерело
+quickactions-cmd-downloads = завантаження
+# Opens the devtools web inspector
 quickactions-inspector = Відкрити інспектор
+quickactions-cmd-inspector = інспектор, інструменти розробника
+# Opens about:logins
+quickactions-logins = Переглянути паролі
+quickactions-cmd-logins = входи, паролі
+# Opens the print dialog
+quickactions-print = Друкувати
+quickactions-cmd-print = друк
+# Opens a new private browsing window
+quickactions-private = Відкрити вікно приватного перегляду
+quickactions-cmd-private = приватний перегляд
+# Opens a SUMO article explaining how to refresh
 quickactions-refresh = Оновити { -brand-short-name }
+quickactions-cmd-refresh = оновити
+# Restarts the browser
 quickactions-restart = Перезапустити { -brand-short-name }
+quickactions-cmd-restart = перезапустити
+# Opens the screenshot tool
+quickactions-screenshot2 = Зробити знімок екрана
+quickactions-cmd-screenshot = знімок екрана
+# Opens about:preferences
+quickactions-settings = Відкрити налаштування
+quickactions-cmd-settings = налаштування, уподобання, параметри
+# Opens a SUMO article explaining how to update the browser
 quickactions-update = Оновити { -brand-short-name }
+quickactions-cmd-update = оновити
+# Opens the view-source UI with current pages source
+quickactions-viewsource = Переглянути джерело
+quickactions-cmd-viewsource = переглянути джерело, джерело
 
 ## Bookmark Panel
 
@@ -568,6 +611,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = Шукати в закладках
 urlbar-result-action-search-history = Шукати в історії
 urlbar-result-action-search-tabs = Шукати у вкладках
+urlbar-result-action-search-actions = Дії з пошуком
 
 ## Labels shown above groups of urlbar results
 
@@ -581,6 +625,9 @@ urlbar-group-firefox-suggest =
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = Пропозиції { $engine }
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = Швидкі дії
 
 ## Full Screen and Pointer Lock UI
 
@@ -656,6 +703,8 @@ bookmarks-tools =
     .label = Інструменти закладок
 bookmarks-bookmark-edit-panel =
     .label = Редагувати цю закладку
+bookmarks-subview-edit-bookmark =
+    .label = Редагувати цю закладку…
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -672,6 +721,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = Додати цю вкладку до закладок
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = Додати цю вкладку до закладок…
 
 ## Library Panel items
 
@@ -847,3 +899,9 @@ data-reporting-notification-button =
     .accesskey = В
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = Приватний перегляд
+
+## Unified extensions (toolbar) button
+
+unified-extensions-button =
+    .label = Розширення
+    .tooltiptext = Розширення

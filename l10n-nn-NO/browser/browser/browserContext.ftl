@@ -118,6 +118,38 @@ main-context-menu-bookmark-change-with-shortcut =
     .aria-label = Rediger dette bokmerket
     .accesskey = m
     .tooltiptext = Rediger dette bokmerket ({ $shortcut })
+main-context-menu-bookmark-page =
+    .aria-label = Bokmerk side…
+    .accesskey = m
+    .tooltiptext = Bokmerk side
+# This menuitem is only visible on macOS
+# Cannot be shown at the same time as main-context-menu-edit-bookmark-mac,
+# so should probably have the same access key if possible.
+main-context-menu-bookmark-page-mac =
+    .label = Bokmerk side …
+    .accesskey = m
+# This menuitem is only visible on macOS
+# Cannot be shown at the same time as main-context-menu-bookmark-page-mac,
+# so should probably have the same access key if possible.
+main-context-menu-edit-bookmark-mac =
+    .label = Rediger bokmerke…
+    .accesskey = m
+# Variables
+#   $shortcut (String) - A keyboard shortcut for the add bookmark command.
+main-context-menu-bookmark-page-with-shortcut =
+    .aria-label = Bokmerk side…
+    .accesskey = m
+    .tooltiptext = Bokmerk side ({ $shortcut })
+main-context-menu-edit-bookmark =
+    .aria-label = Rediger bokmerke…
+    .accesskey = m
+    .tooltiptext = Rediger bokmerke
+# Variables
+#   $shortcut (String) - A keyboard shortcut for the edit bookmark command.
+main-context-menu-edit-bookmark-with-shortcut =
+    .aria-label = Rediger bokmerke…
+    .accesskey = m
+    .tooltiptext = Rediger bokmerke ({ $shortcut })
 main-context-menu-open-link =
     .label = Opne lenke
     .accesskey = O
@@ -135,6 +167,9 @@ main-context-menu-open-link-new-private-window =
     .accesskey = p
 main-context-menu-bookmark-link =
     .label = Bokmerk lenke
+    .accesskey = B
+main-context-menu-bookmark-link-2 =
+    .label = Bokmerk lenke…
     .accesskey = B
 main-context-menu-save-link =
     .label = Lagre lenke som…
@@ -248,6 +283,9 @@ main-context-menu-image-email =
 main-context-menu-image-set-image-as-background =
     .label = Bruk bilde som skrivebordsbakgrunn…
     .accesskey = B
+main-context-menu-image-copy-text =
+    .label = Kopier tekst fra bilde
+    .accesskey = t
 main-context-menu-image-info =
     .label = Vis bildeinfo
     .accesskey = b
@@ -325,6 +363,9 @@ main-context-menu-frame-reload =
 main-context-menu-frame-bookmark =
     .label = Bokmerk denne ramma
     .accesskey = B
+main-context-menu-frame-add-bookmark =
+    .label = Bokmerk ramme…
+    .accesskey = e
 main-context-menu-frame-save-as =
     .label = Lagre ramma som…
     .accesskey = a
@@ -339,6 +380,9 @@ main-context-menu-frame-view-info =
     .accesskey = V
 main-context-menu-print-selection =
     .label = Skriv ut utval
+    .accesskey = r
+main-context-menu-print-selection-2 =
+    .label = Skriv ut utval…
     .accesskey = r
 main-context-menu-view-selection-source =
     .label = Vis kjeldekode for vald tekst

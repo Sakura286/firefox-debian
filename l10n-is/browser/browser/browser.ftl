@@ -199,6 +199,12 @@ page-action-manage-extension =
     .label = Sýsla með viðbót…
 page-action-remove-extension =
     .label = Fjarlægja viðbót
+page-action-manage-extension2 =
+    .label = Sýsla með viðbót…
+    .accesskey = e
+page-action-remove-extension2 =
+    .label = Fjarlægja viðbót
+    .accesskey = F
 
 ## Auto-hide Context Menu
 
@@ -262,16 +268,53 @@ search-one-offs-actions =
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 
-quickactions-clear = Hreinsa feril
-quickactions-print = Prenta
-quickactions-screenshot = Taka skjámynd
-quickactions-settings = Opna stillingar
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action.
+
+# Opens the about:addons page
+quickactions-addons = Skoða viðbætur
+quickactions-cmd-addons = viðbætur, forritsaukar, þemu
+# Opens the bookmarks library window
+quickactions-bookmarks = Skoða bókamerki
+quickactions-cmd-bookmarks = bókamerki
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = Hreinsa feril
+quickactions-cmd-clearhistory = hreinsa feril
+# Opens about:downloads page
 quickactions-downloads = Opna sóttar skrár
-quickactions-viewsource = Skoða frumkóða
+quickactions-cmd-downloads = sóttar skrár
+# Opens the devtools web inspector
 quickactions-inspector = Opna Inspector
+quickactions-cmd-inspector = inspector, devtools
+# Opens about:logins
+quickactions-logins = Skoða innskráningar
+quickactions-cmd-logins = innskráningar, lykilorð
+# Opens the print dialog
+quickactions-print = Prenta
+quickactions-cmd-print = prenta
+# Opens a new private browsing window
+quickactions-private = Opna huliðsglugga
+quickactions-cmd-private = huliðsvafur
+# Opens a SUMO article explaining how to refresh
 quickactions-refresh = Endurlesa { -brand-short-name }
+quickactions-cmd-refresh = endurlesa
+# Restarts the browser
 quickactions-restart = Endurræsa { -brand-short-name }
+quickactions-cmd-restart = endurræsa
+# Opens the screenshot tool
+quickactions-screenshot2 = Taka skjámynd
+quickactions-cmd-screenshot = skjámynd
+# Opens about:preferences
+quickactions-settings = Opna stillingar
+quickactions-cmd-settings = stillingar, kjörstillingar, valkostir
+# Opens a SUMO article explaining how to update the browser
 quickactions-update = Uppfæra { -brand-short-name }
+quickactions-cmd-update = uppfærsla
+# Opens the view-source UI with current pages source
+quickactions-viewsource = Skoða frumkóða
+quickactions-cmd-viewsource = skoða frumkóða, frumkóði
 
 ## Bookmark Panel
 
@@ -567,6 +610,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = Leita í bókamerkjum
 urlbar-result-action-search-history = Leita í vafurferli
 urlbar-result-action-search-tabs = Leita í flipum
+urlbar-result-action-search-actions = Leitaraðgerðir
 
 ## Labels shown above groups of urlbar results
 
@@ -580,6 +624,9 @@ urlbar-group-firefox-suggest =
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = { $engine } tillögur
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = Flýtiaðgerðir
 
 ## Full Screen and Pointer Lock UI
 
@@ -655,6 +702,8 @@ bookmarks-tools =
     .label = Verkfæri fyrir bókamerki
 bookmarks-bookmark-edit-panel =
     .label = Breyta bókamerki
+bookmarks-subview-edit-bookmark =
+    .label = Breyta þessu bókamerki…
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -671,6 +720,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = Bókamerkja núverandi flipa
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = Bókamerkja núverandi flipa…
 
 ## Library Panel items
 
@@ -846,3 +898,9 @@ data-reporting-notification-button =
     .accesskey = V
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = Huliðsvafur
+
+## Unified extensions (toolbar) button
+
+unified-extensions-button =
+    .label = Forritsaukar
+    .tooltiptext = Forritsaukar

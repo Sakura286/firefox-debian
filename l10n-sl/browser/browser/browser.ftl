@@ -38,6 +38,20 @@ browser-main-window-mac =
     .data-title-private = { -brand-full-name } - (Zasebno brskanje)
     .data-content-title-default = { $content-title }
     .data-content-title-private = { $content-title } - (Zasebno brskanje)
+# These are the default window titles everywhere except macOS. The first two
+# attributes are used when the web content opened has no title:
+#
+# default - "Mozilla Firefox"
+# private - "Mozilla Firefox (Private Browsing)"
+#
+# The last two are for use when there *is* a content title.
+# Variables:
+#  $content-title (String): the title of the web content.
+browser-main-window-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = { -brand-full-name } – Zasebno brskanje
+    .data-content-title-default = { $content-title } – { -brand-full-name }
+    .data-content-title-private = { $content-title } – { -brand-full-name } – Zasebno brskanje
 # These are the default window titles on macOS. The first two are for use when
 # there is no content title:
 #
@@ -62,6 +76,7 @@ browser-main-window-mac-window-titles =
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
+private-browsing-shortcut-text = { -brand-short-name } – Zasebno brskanje
 
 ##
 
@@ -184,6 +199,12 @@ page-action-manage-extension =
     .label = Upravljaj razširitev ...
 page-action-remove-extension =
     .label = Odstrani razširitev
+page-action-manage-extension2 =
+    .label = Upravljaj razširitev ...
+    .accesskey = U
+page-action-remove-extension2 =
+    .label = Odstrani razširitev
+    .accesskey = r
 
 ## Auto-hide Context Menu
 
@@ -247,16 +268,52 @@ search-one-offs-actions =
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 
-quickactions-clear = Počisti zgodovino
-quickactions-print = Natisni
-quickactions-screenshot = Zajemi posnetek zaslona
-quickactions-settings = Odpri nastavitve
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action.
+
+# Opens the about:addons page
+quickactions-addons = Prikaži dodatke
+quickactions-cmd-addons = dodatki, razširitve, teme
+# Opens the bookmarks library window
+quickactions-bookmarks = Prikaži zaznamke
+quickactions-cmd-bookmarks = zaznamki
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = Počisti zgodovino
+quickactions-cmd-clearhistory = počisti zgodovino
+# Opens about:downloads page
 quickactions-downloads = Odpri prenose
-quickactions-viewsource = Pokaži vir
+quickactions-cmd-downloads = prenosi
+# Opens the devtools web inspector
 quickactions-inspector = Odpri pregledovalnik
+quickactions-cmd-inspector = pregledovalnik, razvojna orodja
+# Opens about:logins
+quickactions-logins = Ogled prijav
+quickactions-cmd-logins = prijave, gesla
+# Opens the print dialog
+quickactions-print = Natisni
+quickactions-cmd-print = natisni, tiskanje, print
+# Opens a new private browsing window
+quickactions-private = Odpri okno zasebnega brskanja
+quickactions-cmd-private = zasebno brskanje
+# Opens a SUMO article explaining how to refresh
 quickactions-refresh = Osveži { -brand-short-name }
+quickactions-cmd-refresh = osveži
+# Restarts the browser
 quickactions-restart = Ponovno zaženi { -brand-short-name }
+quickactions-cmd-restart = ponovno zaženi, znova zaženi, zaženi znova
+# Opens the screenshot tool
+quickactions-screenshot2 = Zajemi posnetek zaslona
+quickactions-cmd-screenshot = posnetek zaslona
+# Opens about:preferences
+quickactions-settings = Odpri nastavitve
+quickactions-cmd-settings = nastavitve, možnosti
+# Opens a SUMO article explaining how to update the browser
 quickactions-update = Posodobi { -brand-short-name }
+quickactions-cmd-update = posodobi
+# Opens the view-source UI with current pages source
+quickactions-viewsource = Pokaži vir
 
 ## Bookmark Panel
 
@@ -481,6 +538,10 @@ urlbar-placeholder-search-mode-other-history =
 urlbar-placeholder-search-mode-other-tabs =
     .placeholder = Vnesite iskalni niz
     .aria-label = Iskanje po zavihkih
+# This placeholder is used when searching quick actions.
+urlbar-placeholder-search-mode-other-actions =
+    .placeholder = Vnesite iskalni niz
+    .aria-label = Iskanje dejanj
 # Variables
 #  $name (String): the name of the user's default search engine
 urlbar-placeholder-with-name =
@@ -569,6 +630,9 @@ urlbar-group-firefox-suggest =
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = Predlogi iskalnika { $engine }
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = Hitra dejanja
 
 ## Full Screen and Pointer Lock UI
 
@@ -644,6 +708,8 @@ bookmarks-tools =
     .label = Orodja zaznamkov
 bookmarks-bookmark-edit-panel =
     .label = Uredi ta zaznamek
+bookmarks-subview-edit-bookmark =
+    .label = Uredi ta zaznamek …
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -660,6 +726,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = Dodaj trenutni zavihek med zaznamke
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = Dodaj trenutni zavihek med zaznamke …
 
 ## Library Panel items
 
@@ -835,3 +904,9 @@ data-reporting-notification-button =
     .accesskey = I
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = Zasebno brskanje
+
+## Unified extensions (toolbar) button
+
+unified-extensions-button =
+    .label = Razširitve
+    .tooltiptext = Razširitve

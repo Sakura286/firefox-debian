@@ -199,6 +199,12 @@ page-action-manage-extension =
     .label = Кіраваць пашырэннямі…
 page-action-remove-extension =
     .label = Выдаліць пашырэнне
+page-action-manage-extension2 =
+    .label = Кіраваць пашырэннем…
+    .accesskey = К
+page-action-remove-extension2 =
+    .label = Выдаліць пашырэнне
+    .accesskey = В
 
 ## Auto-hide Context Menu
 
@@ -262,16 +268,53 @@ search-one-offs-actions =
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 
-quickactions-clear = Ачысціць гісторыю
-quickactions-print = Друкаваць
-quickactions-screenshot = Зрабіць здымак экрана
-quickactions-settings = Адкрыць налады
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action.
+
+# Opens the about:addons page
+quickactions-addons = Паглядзець дадаткі
+quickactions-cmd-addons = дадаткі, пашырэнні, тэмы
+# Opens the bookmarks library window
+quickactions-bookmarks = Паглядзець закладкі
+quickactions-cmd-bookmarks = закладкі
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = Ачысціць гісторыю
+quickactions-cmd-clearhistory = ачысціць гісторыю
+# Opens about:downloads page
 quickactions-downloads = Адкрыць сцягванні
-quickactions-viewsource = Праглядзець зыходнік
+quickactions-cmd-downloads = сцягванні
+# Opens the devtools web inspector
 quickactions-inspector = Адкрыць інспектар
+quickactions-cmd-inspector = інспектар, прылады распрацоўшчыка
+# Opens about:logins
+quickactions-logins = Прагляд лагінаў
+quickactions-cmd-logins = лагіны, паролі
+# Opens the print dialog
+quickactions-print = Друкаваць
+quickactions-cmd-print = друк
+# Opens a new private browsing window
+quickactions-private = Адкрыць акно прыватнага аглядання
+quickactions-cmd-private = прыватнае агляданне
+# Opens a SUMO article explaining how to refresh
 quickactions-refresh = Ачысціць { -brand-short-name }
+quickactions-cmd-refresh = абнавіць
+# Restarts the browser
 quickactions-restart = Перазапусціць { -brand-short-name }
+quickactions-cmd-restart = перазапусціць
+# Opens the screenshot tool
+quickactions-screenshot2 = Зрабіць здымак экрана
+quickactions-cmd-screenshot = здымак экрана
+# Opens about:preferences
+quickactions-settings = Адкрыць налады
+quickactions-cmd-settings = налады, перавагі, параметры
+# Opens a SUMO article explaining how to update the browser
 quickactions-update = Абнавіць { -brand-short-name }
+quickactions-cmd-update = абнавіць
+# Opens the view-source UI with current pages source
+quickactions-viewsource = Праглядзець зыходнік
+quickactions-cmd-viewsource = прагляд зыходнага тэксту, код
 
 ## Bookmark Panel
 
@@ -571,6 +614,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = Шукаць у закладках
 urlbar-result-action-search-history = Шукаць у гісторыі
 urlbar-result-action-search-tabs = Шукаць у картках
+urlbar-result-action-search-actions = Пошукавыя дзеянні
 
 ## Labels shown above groups of urlbar results
 
@@ -584,6 +628,9 @@ urlbar-group-firefox-suggest =
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = Прапановы { $engine }
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = Хуткія дзеянні
 
 ## Full Screen and Pointer Lock UI
 
@@ -659,6 +706,8 @@ bookmarks-tools =
     .label = Прылады закладак
 bookmarks-bookmark-edit-panel =
     .label = Правіць гэтую закладку
+bookmarks-subview-edit-bookmark =
+    .label = Правіць гэтую закладку…
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -675,6 +724,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = Зрабіць закладку на гэту картку
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = Зрабіць закладку на гэту картку…
 
 ## Library Panel items
 
@@ -850,3 +902,9 @@ data-reporting-notification-button =
     .accesskey = В
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = Прыватнае агляданне
+
+## Unified extensions (toolbar) button
+
+unified-extensions-button =
+    .label = Пашырэнні
+    .tooltiptext = Пашырэнні

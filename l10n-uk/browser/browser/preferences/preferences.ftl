@@ -493,6 +493,8 @@ home-restore-defaults =
 # while "Home" and "(Default)" can be localized.
 home-mode-choice-default =
     .label = Домівка Firefox (Типово)
+home-mode-choice-default-fx =
+    .label = { -firefox-home-brand-name } (Типово)
 home-mode-choice-custom =
     .label = Власні URL-адреси…
 home-mode-choice-blank =
@@ -518,6 +520,8 @@ choose-bookmark =
 
 home-prefs-content-header = Домівка Firefox
 home-prefs-content-description = Оберіть бажаний вміст для показу в домівці Firefox.
+home-prefs-content-header2 = Вміст { -firefox-home-brand-name(case: "gen", capitalization: "lower") }
+home-prefs-content-description2 = Оберіть вміст, який ви хочете бачити на своїй { -firefox-home-brand-name(case: "loc", capitalization: "lower") }
 home-prefs-search-header =
     .label = Пошук в Інтернеті
 home-prefs-shortcuts-header =
@@ -538,6 +542,8 @@ home-prefs-recommended-by-description-new = Добірні матеріали в
 home-prefs-recommended-by-learn-more = Як це працює
 home-prefs-recommended-by-option-sponsored-stories =
     .label = Матеріали від спонсорів
+home-prefs-recommended-by-option-recent-saves =
+    .label = Показати останні збереження
 home-prefs-highlights-option-visited-pages =
     .label = Відвідані сторінки
 home-prefs-highlights-options-bookmarks =

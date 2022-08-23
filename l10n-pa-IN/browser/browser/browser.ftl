@@ -199,6 +199,12 @@ page-action-manage-extension =
     .label = …ਇਕਸਟੈਨਸ਼ਨਾਂ ਦਾ ਬੰਦੋਬਸਤ ਕਰੋ
 page-action-remove-extension =
     .label = ਇਕਸਟੈਨਸ਼ਨ ਹਟਾਓ
+page-action-manage-extension2 =
+    .label = …ਇਕਸਟੈਨਸ਼ਨਾਂ ਦਾ ਬੰਦੋਬਸਤ
+    .accesskey = E
+page-action-remove-extension2 =
+    .label = ਇਕਸਟੈਨਸ਼ਨ ਹਟਾਓ
+    .accesskey = v
 
 ## Auto-hide Context Menu
 
@@ -262,16 +268,53 @@ search-one-offs-actions =
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 
-quickactions-clear = ਅਤੀਤ ਮਿਟਾਓ
-quickactions-print = ਪਰਿੰਟ ਕਰੋ
-quickactions-screenshot = ਸਕਰੀਨ-ਸ਼ਾਟ ਲਵੋ
-quickactions-settings = ਸੈਟਿੰਗਾਂ ਨੂੰ ਖੋਲ੍ਹੋ
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action.
+
+# Opens the about:addons page
+quickactions-addons = ਐਡ-ਆਨ ਨੂੰ ਦੇਖੋ
+quickactions-cmd-addons = ਐਡ-ਆਨ, ਇਕਸਟੈਨਸਨ, ਥੀਮ
+# Opens the bookmarks library window
+quickactions-bookmarks = ਬੁੱਕਮਾਰਕ ਵੇਖੋ
+quickactions-cmd-bookmarks = ਬੁੱਕਮਾਰਕ
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = ਅਤੀਤ ਮਿਟਾਓ
+quickactions-cmd-clearhistory = ਅਤੀਤ ਮਿਟਾਓ
+# Opens about:downloads page
 quickactions-downloads = ਡਾਊਨਲੋਡ ਨੂੰ ਖੋਲ੍ਹੋ
-quickactions-viewsource = ਸਰੋਤ ਵੇਖੋ
+quickactions-cmd-downloads = ਡਾਊਨਲੋਡ
+# Opens the devtools web inspector
 quickactions-inspector = ਇੰਸਪੈਸਕਟਰ ਖੋਲ੍ਹੋ
+quickactions-cmd-inspector = ਇੰਸਪੈਕਟਰ, ਡਿਵ-ਟੂਲ
+# Opens about:logins
+quickactions-logins = ਲਾਗਇਨ ਵੇਖੋ
+quickactions-cmd-logins = ਲਾਗਇਨ, ਪਾਸਵਰਡ
+# Opens the print dialog
+quickactions-print = ਪਰਿੰਟ ਕਰੋ
+quickactions-cmd-print = ਪਰਿੰਟ ਕਰੋ
+# Opens a new private browsing window
+quickactions-private = ਪ੍ਰਾਈਵੇਟ ਬਰਾਊਜ਼ਿੰਗ ਵਿੰਡੋ ਖੋਲ੍ਹੋ
+quickactions-cmd-private = ਪ੍ਰਾਈਵੇਟ ਬਰਾਊਜ਼ਿੰਗ
+# Opens a SUMO article explaining how to refresh
 quickactions-refresh = { -brand-short-name } ਨੂੰ ਤਾਜ਼ਾ ਕਰੋ
+quickactions-cmd-refresh = ਤਾਜਾ ਕਰੋ
+# Restarts the browser
 quickactions-restart = { -brand-short-name } ਨੂੰ ਮੁੜ-ਚਾਲੂ ਕਰੋ
+quickactions-cmd-restart = ਮੁੜ-ਸ਼ੁਰੂ ਕਰੋ
+# Opens the screenshot tool
+quickactions-screenshot2 = ਸਕਰੀਨ-ਸ਼ਾਟ ਲਵੋ
+quickactions-cmd-screenshot = ਸਕਰੀਨਸ਼ਾਟ
+# Opens about:preferences
+quickactions-settings = ਸੈਟਿੰਗਾਂ ਨੂੰ ਖੋਲ੍ਹੋ
+quickactions-cmd-settings = ਸੈਟਿੰਗਾਂ, ਮੇਰੀਆਂ ਪਸੰਦਾਂ, ਚੋਣਾਂ
+# Opens a SUMO article explaining how to update the browser
 quickactions-update = { -brand-short-name } ਨੂੰ ਅੱਪਡੇਟ ਕਰੋ
+quickactions-cmd-update = ਅੱਪਡੇਟ ਕਰੋ
+# Opens the view-source UI with current pages source
+quickactions-viewsource = ਸਰੋਤ ਵੇਖੋ
+quickactions-cmd-viewsource = ਸਰੋਤ ਵੇਖੋ, ਸਰੋਤ
 
 ## Bookmark Panel
 
@@ -572,6 +615,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = ਬੁੱਕਮਾਰਕ ਖੋਜੋ
 urlbar-result-action-search-history = ਅਤੀਤ ਖੋਜੋ
 urlbar-result-action-search-tabs = ਟੈਬਾਂ ਖੋਜੋ
+urlbar-result-action-search-actions = ਖੋਜ ਕਾਰਵਾਈਆਂ
 
 ## Labels shown above groups of urlbar results
 
@@ -585,6 +629,9 @@ urlbar-group-firefox-suggest =
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = { $engine } ਸੁਝਾਅ
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = ਫ਼ੌਰੀ ਕਾਰਵਾਈਆਂ
 
 ## Full Screen and Pointer Lock UI
 
@@ -660,6 +707,8 @@ bookmarks-tools =
     .label = ਬੁੱਕਮਾਰਕ ਬਣਾਉਣ ਵਾਲਾ ਟੂਲ
 bookmarks-bookmark-edit-panel =
     .label = ਇਹ ਬੁੱਕਮਾਰਕ ਨੂੰ ਸੋਧੋ
+bookmarks-subview-edit-bookmark =
+    .label = …ਇਸ ਬੁੱਕਮਾਰਕ ਨੂੰ ਸੋਧੋ
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -676,6 +725,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = ਬੁੱਕਮਾਰਕ ਮੌਜੂਦਾ ਟੈਬ
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = …ਮੌਜੂਦਾ ਟੈਬ ਨੂੰ ਬੁੱਕਮਾਰਕ ਕਰੋ
 
 ## Library Panel items
 
@@ -851,3 +903,9 @@ data-reporting-notification-button =
     .accesskey = C
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = ਪ੍ਰਾਈਵੇਟ ਬਰਾਊਜ਼ਿੰਗ
+
+## Unified extensions (toolbar) button
+
+unified-extensions-button =
+    .label = ਇਕਟੈਨਸ਼ਨਾਂ
+    .tooltiptext = ਇਕਟੈਨਸ਼ਨਾਂ

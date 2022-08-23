@@ -199,6 +199,12 @@ page-action-manage-extension =
     .label = Gerenciar extensão…
 page-action-remove-extension =
     .label = Remover extensão
+page-action-manage-extension2 =
+    .label = Gerenciar extensão…
+    .accesskey = e
+page-action-remove-extension2 =
+    .label = Remover extensão
+    .accesskey = v
 
 ## Auto-hide Context Menu
 
@@ -262,16 +268,53 @@ search-one-offs-actions =
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 
-quickactions-clear = Limpar histórico
-quickactions-print = Imprimir
-quickactions-screenshot = Capturar tela
-quickactions-settings = Abrir configurações
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action.
+
+# Opens the about:addons page
+quickactions-addons = Ver extensões
+quickactions-cmd-addons = extensões, temas
+# Opens the bookmarks library window
+quickactions-bookmarks = Ver favoritos
+quickactions-cmd-bookmarks = favoritos
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = Limpar histórico
+quickactions-cmd-clearhistory = limpar histórico
+# Opens about:downloads page
 quickactions-downloads = Abrir downloads
-quickactions-viewsource = Ver código-fonte
+quickactions-cmd-downloads = downloads
+# Opens the devtools web inspector
 quickactions-inspector = Abrir inspetor
+quickactions-cmd-inspector = inspetor, ferramentas de desenvolvimento
+# Opens about:logins
+quickactions-logins = Ver contas de acesso
+quickactions-cmd-logins = contas, senhas
+# Opens the print dialog
+quickactions-print = Imprimir
+quickactions-cmd-print = imprimir
+# Opens a new private browsing window
+quickactions-private = Abrir janela de navegação privativa
+quickactions-cmd-private = navegação privativa
+# Opens a SUMO article explaining how to refresh
 quickactions-refresh = Restaurar o { -brand-short-name }
+quickactions-cmd-refresh = atualizar
+# Restarts the browser
 quickactions-restart = Reiniciar o { -brand-short-name }
+quickactions-cmd-restart = reiniciar
+# Opens the screenshot tool
+quickactions-screenshot2 = Capturar tela
+quickactions-cmd-screenshot = capturar tela
+# Opens about:preferences
+quickactions-settings = Abrir configurações
+quickactions-cmd-settings = configurações, preferências, opções
+# Opens a SUMO article explaining how to update the browser
 quickactions-update = Atualizar o { -brand-short-name }
+quickactions-cmd-update = atualizar
+# Opens the view-source UI with current pages source
+quickactions-viewsource = Ver código-fonte
+quickactions-cmd-viewsource = ver fonte, fonte
 
 ## Bookmark Panel
 
@@ -564,6 +607,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = Procurar favoritos
 urlbar-result-action-search-history = Pesquisar no histórico
 urlbar-result-action-search-tabs = Pesquisar nas abas
+urlbar-result-action-search-actions = Ações de pesquisa
 
 ## Labels shown above groups of urlbar results
 
@@ -577,6 +621,9 @@ urlbar-group-firefox-suggest =
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = Sugestões do { $engine }
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = Ações rápidas
 
 ## Full Screen and Pointer Lock UI
 
@@ -652,6 +699,8 @@ bookmarks-tools =
     .label = Ferramentas de favoritos
 bookmarks-bookmark-edit-panel =
     .label = Editar este favorito
+bookmarks-subview-edit-bookmark =
+    .label = Editar este favorito…
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -668,6 +717,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = Adicionar aba atual aos favoritos
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = Adicionar aba atual aos favoritos…
 
 ## Library Panel items
 
@@ -843,3 +895,9 @@ data-reporting-notification-button =
     .accesskey = E
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = Navegação privativa
+
+## Unified extensions (toolbar) button
+
+unified-extensions-button =
+    .label = Extensões
+    .tooltiptext = Extensões

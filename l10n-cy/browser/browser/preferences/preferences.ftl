@@ -502,6 +502,8 @@ home-restore-defaults =
 # while "Home" and "(Default)" can be localized.
 home-mode-choice-default =
     .label = Cartref Firefox (Rhagosodiad)
+home-mode-choice-default-fx =
+    .label = { -firefox-home-brand-name } (Rhagosodedig)
 home-mode-choice-custom =
     .label = URLau Cyfaddas...
 home-mode-choice-blank =
@@ -527,6 +529,8 @@ choose-bookmark =
 
 home-prefs-content-header = Cynnwys Cartref Firefox
 home-prefs-content-description = Dewis pa gynnwys rydych eisiau ar eich sgrin Firefox Cartref.
+home-prefs-content-header2 = Cynnwys { -firefox-home-brand-name }
+home-prefs-content-description2 = Dewiswch pa gynnwys rydych chi ei eisiau ar eich sgrin { -firefox-home-brand-name }.
 home-prefs-search-header =
     .label = Chwilio'r We
 home-prefs-shortcuts-header =
@@ -547,6 +551,8 @@ home-prefs-recommended-by-description-new = Cynnwys eithriadol wedi'u curadu gan
 home-prefs-recommended-by-learn-more = Sut mae'n gweithio
 home-prefs-recommended-by-option-sponsored-stories =
     .label = Straeon wedi eu Noddi
+home-prefs-recommended-by-option-recent-saves =
+    .label = Dangos Eitemau wedi'u Cadw'n Diweddar
 home-prefs-highlights-option-visited-pages =
     .label = Tudalennau Ymwelwyd â Nhw
 home-prefs-highlights-options-bookmarks =

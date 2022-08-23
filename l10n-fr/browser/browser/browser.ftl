@@ -38,6 +38,20 @@ browser-main-window-mac =
     .data-title-private = { -brand-full-name } - (Navigation privée)
     .data-content-title-default = { $content-title }
     .data-content-title-private = { $content-title } - (Navigation privée)
+# These are the default window titles everywhere except macOS. The first two
+# attributes are used when the web content opened has no title:
+#
+# default - "Mozilla Firefox"
+# private - "Mozilla Firefox (Private Browsing)"
+#
+# The last two are for use when there *is* a content title.
+# Variables:
+#  $content-title (String): the title of the web content.
+browser-main-window-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = { -brand-full-name } (navigation privée)
+    .data-content-title-default = { $content-title } — { -brand-full-name }
+    .data-content-title-private = { $content-title } — { -brand-full-name }  (navigation privée)
 # These are the default window titles on macOS. The first two are for use when
 # there is no content title:
 #
@@ -185,6 +199,12 @@ page-action-manage-extension =
     .label = Gérer l’extension…
 page-action-remove-extension =
     .label = Supprimer l’extension
+page-action-manage-extension2 =
+    .label = Gérer l’extension…
+    .accesskey = G
+page-action-remove-extension2 =
+    .label = Supprimer l’extension
+    .accesskey = S
 
 ## Auto-hide Context Menu
 
@@ -248,16 +268,53 @@ search-one-offs-actions =
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 
-quickactions-clear = Effacer l’historique
-quickactions-print = Imprimer
-quickactions-screenshot = Effectuer une capture d’écran
-quickactions-settings = Ouvrir les paramètres
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action.
+
+# Opens the about:addons page
+quickactions-addons = Voir les modules
+quickactions-cmd-addons = modules complémentaires, extensions, thèmes
+# Opens the bookmarks library window
+quickactions-bookmarks = Afficher les marque-pages
+quickactions-cmd-bookmarks = marque-pages
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = Effacer l’historique
+quickactions-cmd-clearhistory = effacer l’historique
+# Opens about:downloads page
 quickactions-downloads = Ouvrir les téléchargements
-quickactions-viewsource = Afficher la source
+quickactions-cmd-downloads = téléchargements
+# Opens the devtools web inspector
 quickactions-inspector = Ouvrir l’inspecteur
+quickactions-cmd-inspector = inspecteur, outils de développement
+# Opens about:logins
+quickactions-logins = Afficher les identifiants
+quickactions-cmd-logins = identifiants, mots de passe
+# Opens the print dialog
+quickactions-print = Imprimer
+quickactions-cmd-print = imprimer
+# Opens a new private browsing window
+quickactions-private = Ouvrir une fenêtre de navigation privée
+quickactions-cmd-private = navigation privée
+# Opens a SUMO article explaining how to refresh
 quickactions-refresh = Réparer { -brand-short-name }
+quickactions-cmd-refresh = réparer
+# Restarts the browser
 quickactions-restart = Redémarrer { -brand-short-name }
+quickactions-cmd-restart = redémarrer
+# Opens the screenshot tool
+quickactions-screenshot2 = Effectuer une capture d’écran
+quickactions-cmd-screenshot = capture d’écran
+# Opens about:preferences
+quickactions-settings = Ouvrir les paramètres
+quickactions-cmd-settings = paramètres, préférences, options
+# Opens a SUMO article explaining how to update the browser
 quickactions-update = Mettre à jour { -brand-short-name }
+quickactions-cmd-update = mettre à jour
+# Opens the view-source UI with current pages source
+quickactions-viewsource = Afficher la source
+quickactions-cmd-viewsource = afficher la source, source
 
 ## Bookmark Panel
 
@@ -553,6 +610,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = Rechercher dans les marque-pages
 urlbar-result-action-search-history = Rechercher dans l’historique
 urlbar-result-action-search-tabs = Rechercher dans les onglets
+urlbar-result-action-search-actions = Actions de recherche
 
 ## Labels shown above groups of urlbar results
 
@@ -566,6 +624,9 @@ urlbar-group-firefox-suggest =
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = Suggestions de { $engine }
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = Actions rapides
 
 ## Full Screen and Pointer Lock UI
 
@@ -832,3 +893,9 @@ data-reporting-notification-button =
     .accesskey = C
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = Navigation privée
+
+## Unified extensions (toolbar) button
+
+unified-extensions-button =
+    .label = Extensions
+    .tooltiptext = Extensions

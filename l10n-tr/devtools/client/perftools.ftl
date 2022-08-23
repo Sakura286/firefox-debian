@@ -94,8 +94,14 @@ perftools-thread-jvm-gecko =
     .title = Ana Gecko JVM iş parçacığı
 perftools-thread-jvm-nimbus =
     .title = Nimbus deney SDK'inin ana iş parçacıkları
+perftools-thread-jvm-default-dispatcher =
+    .title = Kotlin eşyordam kitaplığı için varsayılan işlemci zamanlayıcısı
 perftools-thread-jvm-glean =
     .title = Glean telemetri SDK'inin ana iş parçacıkları
+perftools-thread-jvm-arch-disk-io =
+    .title = Kotlin eşyordam kitaplığı için G/Ç işlemci zamanlayıcısı
+perftools-thread-jvm-pool =
+    .title = Adsız bir iş parçacığı havuzunda oluşturulan iş parçacıkları
 
 ##
 
@@ -127,6 +133,9 @@ perftools-presets-media-label = Ortam
 perftools-presets-media-description2 = { -brand-shorter-name } tarayıcısında ses ve video hatalarını araştırma ayarı.
 perftools-presets-networking-label = Ağ
 perftools-presets-networking-description = { -brand-shorter-name } tarayıcısında ağ hatalarını araştırma ayarı.
+# "Power" is used in the sense of energy (electricity used by the computer).
+perftools-presets-power-label = Güç
+perftools-presets-power-description = { -brand-shorter-name } tarayıcısında güç tüketimi hatalarını araştırma ayarı, düşük ek yük.
 perftools-presets-custom-label = Özel
 
 ##

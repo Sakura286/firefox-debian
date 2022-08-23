@@ -490,6 +490,8 @@ home-restore-defaults =
 # while "Home" and "(Default)" can be localized.
 home-mode-choice-default =
     .label = Firefox ñepyrũ (Ypykuegua)
+home-mode-choice-default-fx =
+    .label = { -firefox-home-brand-name } (Ijypykue)
 home-mode-choice-custom =
     .label = URLs ñemomba’e…
 home-mode-choice-blank =
@@ -515,6 +517,7 @@ choose-bookmark =
 
 home-prefs-content-header = Kuatiarogue retepy Firefox ñepyrũháme
 home-prefs-content-description = Eiporavo mba’e retepýpa eipota Firefox mba’erechaha ñepyrũháme.
+home-prefs-content-header2 = { -firefox-home-brand-name } Retepy
 home-prefs-search-header =
     .label = Ñandutípe jeheka
 home-prefs-shortcuts-header =
@@ -535,6 +538,8 @@ home-prefs-recommended-by-description-new = Tetepy iporãva { $provider } oipora
 home-prefs-recommended-by-learn-more = Mba’éichapa omba’apo
 home-prefs-recommended-by-option-sponsored-stories =
     .label = Tembiasakue jehepyme’ẽguáva
+home-prefs-recommended-by-option-recent-saves =
+    .label = Ehechauka eñongaturamóva
 home-prefs-highlights-option-visited-pages =
     .label = Tenda jeikepyre
 home-prefs-highlights-options-bookmarks =

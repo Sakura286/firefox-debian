@@ -199,6 +199,12 @@ page-action-manage-extension =
     .label = Moĩmbaháre Ñangareko…
 page-action-remove-extension =
     .label = Emboguete jepysokue
+page-action-manage-extension2 =
+    .label = Eñangareko jepysokuére…
+    .accesskey = E
+page-action-remove-extension2 =
+    .label = Emboguete jepysokue
+    .accesskey = v
 
 ## Auto-hide Context Menu
 
@@ -262,16 +268,53 @@ search-one-offs-actions =
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 
-quickactions-clear = Embogue tembiasakue
-quickactions-print = Mbokuatia
-quickactions-screenshot = Ejapo mba’erechaha jejapyhy
-quickactions-settings = Embojuruja ñemboheko
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action.
+
+# Opens the about:addons page
+quickactions-addons = Ehecha Moĩmbaha
+quickactions-cmd-addons = moĩmbaha, jepysokue, téma
+# Opens the bookmarks library window
+quickactions-bookmarks = Ehecha Techaukaha
+quickactions-cmd-bookmarks = techaukaha
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = Embogue Tembiasakue
+quickactions-cmd-clearhistory = embogue tembiasakue
+# Opens about:downloads page
 quickactions-downloads = Embojuruja ñemboguejy
-quickactions-viewsource = Ehecha ayvu reñoiha
+quickactions-cmd-downloads = ñemboguejy
+# Opens the devtools web inspector
 quickactions-inspector = Embojuruja Mbohekoha
+quickactions-cmd-inspector = moambuekuaaha, ñemboguata rembipuru
+# Opens about:logins
+quickactions-logins = Ehecha tembiapo ñepyrũ
+quickactions-cmd-logins = tembiapo ñepyrũ, ñe’ẽñemi
+# Opens the print dialog
+quickactions-print = Mbokuatia
+quickactions-cmd-print = Mbokuatia
+# Opens a new private browsing window
+quickactions-private = Embojuruja ovetã kundaha ñemíme
+quickactions-cmd-private = kundaha ñemigua
+# Opens a SUMO article explaining how to refresh
 quickactions-refresh = Eguerujey { -brand-short-name }
+quickactions-cmd-refresh = Mbopiro’y
+# Restarts the browser
 quickactions-restart = Emoñepyrũjey { -brand-short-name }
+quickactions-cmd-restart = Moñepyrũjey
+# Opens the screenshot tool
+quickactions-screenshot2 = Ejapo mba’erechaha japyhypy
+quickactions-cmd-screenshot = Ta’ãnga japyhy
+# Opens about:preferences
+quickactions-settings = Embojuruja ñemboheko
+quickactions-cmd-settings = moĩporã, guerohoryvéva, poravorã
+# Opens a SUMO article explaining how to update the browser
 quickactions-update = Embohekopyahu { -brand-short-name }
+quickactions-cmd-update = mbohekopyahu
+# Opens the view-source UI with current pages source
+quickactions-viewsource = Ehecha ayvu reñoiha
+quickactions-cmd-viewsource = ehecha teñoiha, teñoiha
 
 ## Bookmark Panel
 
@@ -488,6 +531,10 @@ urlbar-placeholder-search-mode-other-history =
 urlbar-placeholder-search-mode-other-tabs =
     .placeholder = Emoinge ñe’ẽ ehekaséva
     .aria-label = Eheka tendayképe
+# This placeholder is used when searching quick actions.
+urlbar-placeholder-search-mode-other-actions =
+    .placeholder = Emoinge ñe’ẽ ehekaséva
+    .aria-label = Jeku’e jehekarã
 # Variables
 #  $name (String): the name of the user's default search engine
 urlbar-placeholder-with-name =
@@ -563,6 +610,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = Eheka techaukahápe
 urlbar-result-action-search-history = Eheka tembiasakuépe
 urlbar-result-action-search-tabs = Eheka tendayke
+urlbar-result-action-search-actions = Eheka tembiaporã
 
 ## Labels shown above groups of urlbar results
 
@@ -576,6 +624,9 @@ urlbar-group-firefox-suggest =
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = { $engine } Ñemoñe’ẽ
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = Jeku’e Pya’e
 
 ## Full Screen and Pointer Lock UI
 
@@ -651,6 +702,8 @@ bookmarks-tools =
     .label = Techaukaha Rembipuru
 bookmarks-bookmark-edit-panel =
     .label = Ko techaukaha mbosako’i
+bookmarks-subview-edit-bookmark =
+    .label = Embosako’i ko techaukaha…
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -842,3 +895,9 @@ data-reporting-notification-button =
     .accesskey = C
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = Kundaha ñemigua
+
+## Unified extensions (toolbar) button
+
+unified-extensions-button =
+    .label = Jepysokue
+    .tooltiptext = Jepysokuekuéra

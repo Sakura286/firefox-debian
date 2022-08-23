@@ -15,6 +15,40 @@ pictureinpicture-unpip =
     .aria-label = Send tilbake til fanen
 pictureinpicture-close =
     .aria-label = Lukk
+
+## Variables:
+##   $shortcut (String) - Keyboard shortcut to execute the command.
+
+pictureinpicture-pause-cmd =
+    .aria-label = Pause
+    .title = Pause (mellomrom)
+pictureinpicture-play-cmd =
+    .aria-label = Spill av
+    .title = Spill av (mellomrom)
+pictureinpicture-mute-cmd =
+    .aria-label = Lyd av
+    .title = Lyd av ({ $shortcut })
+pictureinpicture-unmute-cmd =
+    .aria-label = Lyd på
+    .title = Lyd på ({ $shortcut })
+pictureinpicture-unpip-cmd =
+    .aria-label = Send tilbake til fanen
+    .title = Tilbake til fanen
+pictureinpicture-close-cmd =
+    .aria-label = Lukk
+    .title = Lukk ({ $shortcut })
+pictureinpicture-subtitles-cmd =
+    .aria-label = Undertekster
+    .title = Undertekster
+
+##
+
+pictureinpicture-fullscreen-cmd =
+    .aria-label = Fullskjerm
+    .title = Fullskjerm (dobbeltklikk)
+pictureinpicture-exit-fullscreen-cmd =
+    .aria-label = Avslutt fullskjerm
+    .title = Avslutt fullskjerm (dobbeltklikk)
 pictureinpicture-subtitles-label = Undertekster
 pictureinpicture-font-size-label = Skriftstørrelse
 pictureinpicture-font-size-small = Liten

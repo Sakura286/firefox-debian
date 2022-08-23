@@ -336,17 +336,28 @@ android-em-7.0-x86_64-qr/debug:
     test-sets:
         - android-x86_64-tests
 
-android-em-7.0-x86_64-lite-qr/debug:
-    build-platform: android-x86_64-lite/debug
-    test-sets:
-        - android-x86_64-tests
-
 android-em-7.0-x86_64-qr/debug-isolated-process:
     build-platform: android-x86_64/debug-isolated-process
     test-sets:
         - android-x86_64-tests
 
 # android-hw test platforms execute on real devices attached to Autophone hosts.
+
+# android-hw-g5-7-0 Motorola Moto G5 Android 7.0
+
+android-hw-g5-7-0-arm7-qr/opt:
+    build-platform: android-arm/opt
+    test-sets:
+        - android-hw-browsertime-power
+        - android-hw-arm7-raptor-cpu-memory
+        - android-hw-arm7-raptor-cpu-memory-power
+
+android-hw-g5-7-0-arm7-shippable-qr/opt:
+    build-platform: android-arm-shippable/opt
+    test-sets:
+        - android-hw-browsertime-power
+        - android-hw-arm7-raptor-cpu-memory
+        - android-hw-arm7-raptor-cpu-memory-power
 
 # android-hw-a51-11-0 Samsung Galaxy A51 Android 11.0
 

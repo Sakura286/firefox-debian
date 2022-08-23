@@ -199,6 +199,12 @@ page-action-manage-extension =
     .label = Διαχείριση επέκτασης…
 page-action-remove-extension =
     .label = Αφαίρεση επέκτασης
+page-action-manage-extension2 =
+    .label = Διαχείριση επέκτασης…
+    .accesskey = ε
+page-action-remove-extension2 =
+    .label = Αφαίρεση επέκτασης
+    .accesskey = φ
 
 ## Auto-hide Context Menu
 
@@ -262,16 +268,53 @@ search-one-offs-actions =
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 
-quickactions-clear = Απαλοιφή ιστορικού
-quickactions-print = Εκτύπωση
-quickactions-screenshot = Λήψη στιγμιότυπου
-quickactions-settings = Άνοιγμα ρυθμίσεων
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action.
+
+# Opens the about:addons page
+quickactions-addons = Προβολή προσθέτων
+quickactions-cmd-addons = πρόσθετα, επεκτάσεις, θέματα
+# Opens the bookmarks library window
+quickactions-bookmarks = Προβολή σελιδοδεικτών
+quickactions-cmd-bookmarks = σελιδοδείκτες
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = Απαλοιφή ιστορικού
+quickactions-cmd-clearhistory = απαλοιφή ιστορικού, εκκαθάριση ιστορικού, διαγραφή ιστορικού
+# Opens about:downloads page
 quickactions-downloads = Άνοιγμα λήψεων
-quickactions-viewsource = Προβολή πηγής
+quickactions-cmd-downloads = λήψεις
+# Opens the devtools web inspector
 quickactions-inspector = Άνοιγμα επιθεώρησης
+quickactions-cmd-inspector = επιθεώρηση, εργαλεία προγραμματιστή, εργαλεία ανάπτυξης, devtools
+# Opens about:logins
+quickactions-logins = Προβολή συνδέσεων
+quickactions-cmd-logins = συνδέσεις, στοιχεία σύνδεσης, διαπιστευτήρια, κωδικοί πρόσβασης
+# Opens the print dialog
+quickactions-print = Εκτύπωση
+quickactions-cmd-print = εκτύπωση
+# Opens a new private browsing window
+quickactions-private = Άνοιγμα παραθύρου ιδιωτικής περιήγησης
+quickactions-cmd-private = ιδιωτική περιήγηση
+# Opens a SUMO article explaining how to refresh
 quickactions-refresh = Ανανέωση του { -brand-short-name }
+quickactions-cmd-refresh = ανανέωση, επαναφόρτωση
+# Restarts the browser
 quickactions-restart = Επανεκκίνηση του { -brand-short-name }
+quickactions-cmd-restart = επανεκκίνηση
+# Opens the screenshot tool
+quickactions-screenshot2 = Λήψη στιγμιότυπου
+quickactions-cmd-screenshot = στιγμιότυπο
+# Opens about:preferences
+quickactions-settings = Άνοιγμα ρυθμίσεων
+quickactions-cmd-settings = ρυθμίσεις, προτιμήσεις, επιλογές
+# Opens a SUMO article explaining how to update the browser
 quickactions-update = Ενημέρωση του { -brand-short-name }
+quickactions-cmd-update = ενημέρωση
+# Opens the view-source UI with current pages source
+quickactions-viewsource = Προβολή πηγής
+quickactions-cmd-viewsource = προβολή πηγής, πηγαίος κώδικας
 
 ## Bookmark Panel
 
@@ -564,6 +607,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = Αναζήτηση σελιδοδεικτών
 urlbar-result-action-search-history = Αναζήτηση ιστορικού
 urlbar-result-action-search-tabs = Αναζήτηση καρτελών
+urlbar-result-action-search-actions = Αναζήτηση ενεργειών
 
 ## Labels shown above groups of urlbar results
 
@@ -577,6 +621,9 @@ urlbar-group-firefox-suggest =
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = Προτάσεις { $engine }
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = Γρήγορες ενέργειες
 
 ## Full Screen and Pointer Lock UI
 
@@ -652,6 +699,8 @@ bookmarks-tools =
     .label = Εργαλεία σελιδοδεικτών
 bookmarks-bookmark-edit-panel =
     .label = Επεξεργασία σελιδοδείκτη
+bookmarks-subview-edit-bookmark =
+    .label = Επεξεργασία σελιδοδείκτη…
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -668,6 +717,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = Προσθήκη σελιδοδείκτη
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = Προσθήκη σελιδοδείκτη…
 
 ## Library Panel items
 
@@ -843,3 +895,9 @@ data-reporting-notification-button =
     .accesskey = ξ
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = Ιδιωτική περιήγηση
+
+## Unified extensions (toolbar) button
+
+unified-extensions-button =
+    .label = Επεκτάσεις
+    .tooltiptext = Επεκτάσεις

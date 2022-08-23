@@ -287,7 +287,7 @@
 <!-- Go Menu -->
 <!ENTITY goMenu.label "Źi">
 <!ENTITY goMenu.accesskey "i">
-<!ENTITY nextMenu.label "Pśiducy">
+<!ENTITY nextMenu.label "Dalej">
 <!ENTITY nextMenu.accesskey "d">
 <!ENTITY nextMsgCmd.label "Powěsć">
 <!ENTITY nextMsgCmd.accesskey "P">
@@ -519,9 +519,9 @@
 <!ENTITY fileButton.label "Dataja">
 <!ENTITY archiveButton.label "Archiw">
 <!ENTITY openConversationButton.label "Rozgrono">
-<!ENTITY nextButton.label "Pśidujuca">
+<!ENTITY nextButton.label "Dalej">
 <!ENTITY nextButtonToolbarItem.label "Pśidujuca njepśecytana">
-<!ENTITY nextMsgButton.label "Pśidujuca">
+<!ENTITY nextMsgButton.label "Dalej">
 <!ENTITY previousButton.label "Pjerwjejšna">
 <!ENTITY previousButtonToolbarItem.label "Pjerwjejšna njepśecytana">
 <!ENTITY previousMsgButton.label "Pjerwjejšna">

@@ -1,5 +1,4 @@
 fixes/Allow-.js-preference-files-to-set-locked-prefs-with-.patch
-fixes/Bug-1776825-mips64-Fix-undeclared-identifier-PoppedF.patch
 porting/Add-xptcall-support-for-SH4-processors.patch
 porting/NSS-Fix-FTBFS-on-Hurd-because-of-MAXPATHLEN.patch
 porting/Use-NEON_FLAGS-instead-of-VPX_ASFLAGS-for-libaom-neo.patch
@@ -15,7 +14,6 @@ debian-hacks/Don-t-build-image-gtests.patch
 debian-hacks/Use-the-Mozilla-Location-Service-key-when-the-Google.patch
 debian-hacks/Avoid-using-vmrs-vmsr-on-armel.patch
 debian-hacks/Use-build-id-as-langpack-version-for-reproducibility.patch
-debian-hacks/Allow-to-build-with-older-versions-of-nodejs-10.patch
 debian-hacks/Fix-math_private.h-for-i386-FTBFS.patch
 debian-hacks/Allow-to-build-with-cargo-in-Debian-unstable.patch
 debian-hacks/Work-around-bz-1775202-to-fix-FTBFS-on-ppc64el.patch

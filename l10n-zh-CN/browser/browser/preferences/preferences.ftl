@@ -486,6 +486,8 @@ home-restore-defaults =
 # while "Home" and "(Default)" can be localized.
 home-mode-choice-default =
     .label = Firefox 主页（默认）
+home-mode-choice-default-fx =
+    .label = { -firefox-home-brand-name }（默认）
 home-mode-choice-custom =
     .label = 自定义网址…
 home-mode-choice-blank =
@@ -511,6 +513,8 @@ choose-bookmark =
 
 home-prefs-content-header = Firefox 主页内容
 home-prefs-content-description = 选择要在您的 Firefox 主页上显示的版块。
+home-prefs-content-header2 = { -firefox-home-brand-name }内容
+home-prefs-content-description2 = 选择要在您的 { -firefox-home-brand-name }上显示的内容。
 home-prefs-search-header =
     .label = 网络搜索
 home-prefs-shortcuts-header =
@@ -531,6 +535,8 @@ home-prefs-recommended-by-description-new = 由 { -brand-product-name } 旗下 {
 home-prefs-recommended-by-learn-more = 使用方法
 home-prefs-recommended-by-option-sponsored-stories =
     .label = 赞助内容
+home-prefs-recommended-by-option-recent-saves =
+    .label = 显示近期保存内容
 home-prefs-highlights-option-visited-pages =
     .label = 访问过的页面
 home-prefs-highlights-options-bookmarks =

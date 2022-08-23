@@ -199,6 +199,12 @@ page-action-manage-extension =
     .label = 확장 기능 관리…
 page-action-remove-extension =
     .label = 확장 기능 제거
+page-action-manage-extension2 =
+    .label = 확장 기능 관리…
+    .accesskey = E
+page-action-remove-extension2 =
+    .label = 확장 기능 제거
+    .accesskey = v
 
 ## Auto-hide Context Menu
 
@@ -262,16 +268,53 @@ search-one-offs-actions =
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 
-quickactions-clear = 기록 지우기
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action.
+
+# Opens the about:addons page
+quickactions-addons = 부가 기능
+quickactions-cmd-addons = 부가 기능, 확장 기능, 테마
+# Opens the bookmarks library window
+quickactions-bookmarks = 북마크
+quickactions-cmd-bookmarks = 북마크
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = 기록 지우기
+quickactions-cmd-clearhistory = 기록 지우기
+# Opens about:downloads page
+quickactions-downloads = 다운로드
+quickactions-cmd-downloads = 다운로드
+# Opens the devtools web inspector
+quickactions-inspector = 검사기
+quickactions-cmd-inspector = 검사기, devtools
+# Opens about:logins
+quickactions-logins = 로그인
+quickactions-cmd-logins = 로그인, 비밀번호
+# Opens the print dialog
 quickactions-print = 인쇄
-quickactions-screenshot = 스크린샷 찍기
-quickactions-settings = 설정 열기
-quickactions-downloads = 다운로드 열기
-quickactions-viewsource = 소스 보기
-quickactions-inspector = 검사기 열기
+quickactions-cmd-print = 인쇄
+# Opens a new private browsing window
+quickactions-private = 사생활 보호 창
+quickactions-cmd-private = 사생활 보호 모드
+# Opens a SUMO article explaining how to refresh
 quickactions-refresh = { -brand-short-name } 새로 고침
+quickactions-cmd-refresh = 새로 고침
+# Restarts the browser
 quickactions-restart = { -brand-short-name } 다시 시작
+quickactions-cmd-restart = 다시 시작
+# Opens the screenshot tool
+quickactions-screenshot2 = 스크린샷 찍기
+quickactions-cmd-screenshot = 스크린샷
+# Opens about:preferences
+quickactions-settings = 설정
+quickactions-cmd-settings = 설정, 설정, 옵션
+# Opens a SUMO article explaining how to update the browser
 quickactions-update = { -brand-short-name } 업데이트
+quickactions-cmd-update = 업데이트
+# Opens the view-source UI with current pages source
+quickactions-viewsource = 소스
+quickactions-cmd-viewsource = 소스 보기, 소스
 
 ## Bookmark Panel
 
@@ -310,7 +353,7 @@ identity-connection-secure = 안전한 연결
 identity-connection-failure = 연결 실패
 identity-connection-internal = 안전한 { -brand-short-name } 페이지입니다.
 identity-connection-file = 이 페이지는 컴퓨터에 저장되어 있습니다.
-identity-extension-page = 이 페이지는 확장 기능으로부터 로드되었습니다.
+identity-extension-page = 이 페이지는 확장 기능이 로드했습니다.
 identity-active-blocked = { -brand-short-name }가 안전하지 않은 페이지의 일부를 차단했습니다.
 identity-custom-root = Mozilla에서 인식하지 못하는 인증서 발급자가 연결을 확인했습니다.
 identity-passive-loaded = 페이지의 일부(이미지 등)가 안전하지 않습니다.
@@ -560,6 +603,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = 북마크 검색
 urlbar-result-action-search-history = 기록 검색
 urlbar-result-action-search-tabs = 탭 검색
+urlbar-result-action-search-actions = 작업 검색
 
 ## Labels shown above groups of urlbar results
 
@@ -573,6 +617,9 @@ urlbar-group-firefox-suggest =
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = { $engine } 제안
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = 빠른 작업
 
 ## Full Screen and Pointer Lock UI
 
@@ -648,6 +695,8 @@ bookmarks-tools =
     .label = 북마크 도구
 bookmarks-bookmark-edit-panel =
     .label = 이 북마크 편집
+bookmarks-subview-edit-bookmark =
+    .label = 이 북마크 편집…
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -664,6 +713,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = 현재 탭 북마크
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = 현재 탭 북마크…
 
 ## Library Panel items
 
@@ -839,3 +891,9 @@ data-reporting-notification-button =
     .accesskey = C
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = 사생활 보호 모드
+
+## Unified extensions (toolbar) button
+
+unified-extensions-button =
+    .label = 확장 기능
+    .tooltiptext = 확장 기능

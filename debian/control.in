@@ -24,7 +24,7 @@ Build-Depends: autotools-dev,
                libnspr4-dev (>= 2:@NSPR_VERSION@~),
 %endif
 %if USE_SYSTEM_NSS
-%define NSS_VERSION 3.80
+%define NSS_VERSION 3.81
                libnss3-dev (>= 2:@NSS_VERSION@~),
 %endif
 %if USE_SYSTEM_VPX
@@ -67,9 +67,9 @@ Build-Depends: autotools-dev,
 %endif
                cbindgen (>= 0.24.3),
 %if DIST == stretch
-               nodejs-mozilla (>= 10),
+               nodejs-mozilla (>= 12.22.1),
 %else
-               nodejs (>= 10),
+               nodejs (>= 12.22.1),
 %endif
                zip,
                unzip,

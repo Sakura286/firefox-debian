@@ -271,7 +271,7 @@ quickactions-cmd-clearhistory = vymazat historii
 quickactions-downloads = Otevřít seznam stahování
 quickactions-cmd-downloads = stahování
 # Opens the devtools web inspector
-quickactions-inspector = Zobrazit průzkumník
+quickactions-inspector = Otevřít průzkumník
 quickactions-cmd-inspector = průzkumník, nástroje pro vývojáře, devtools
 # Opens about:logins
 quickactions-logins = Zobrazit přihlašovací údaje
@@ -282,14 +282,38 @@ quickactions-cmd-print = tisk
 # Opens a new private browsing window
 quickactions-private = Otevřít nové anonymní okno
 quickactions-cmd-private = anonymní prohlížení
-quickactions-cmd-refresh = obnovit
+# Opens a SUMO article explaining how to refresh
+quickactions-refresh =
+    { -brand-short-name.gender ->
+        [masculine] Obnova { -brand-short-name(case: "gen") }
+        [feminine] Obnova { -brand-short-name(case: "gen") }
+        [neuter] Obnova { -brand-short-name(case: "gen") }
+       *[other] Obnova aplikace { -brand-short-name }
+    }
+quickactions-cmd-refresh = obnova, obnovit
+# Restarts the browser
+quickactions-restart =
+    { -brand-short-name.gender ->
+        [masculine] Restartovat { -brand-short-name(case: "acc") }
+        [feminine] Restartovat { -brand-short-name(case: "acc") }
+        [neuter] Restartovat { -brand-short-name(case: "acc") }
+       *[other] Restartovat aplikaci { -brand-short-name }
+    }
 quickactions-cmd-restart = restart, restartovat
 # Opens the screenshot tool
 quickactions-screenshot2 = Pořídit snímek stránky
 quickactions-cmd-screenshot = snímek obrazovky, stránky
 # Opens about:preferences
-quickactions-settings = Otevřít Nastavení
+quickactions-settings = Otevřít nastavení
 quickactions-cmd-settings = nastavení, předvolby, možnosti
+# Opens a SUMO article explaining how to update the browser
+quickactions-update =
+    { -brand-short-name.gender ->
+        [masculine] Aktualizace { -brand-short-name(case: "gen") }
+        [feminine] Aktualizace { -brand-short-name(case: "gen") }
+        [neuter] Aktualizace { -brand-short-name(case: "gen") }
+       *[other] Aktualizace aplikace { -brand-short-name }
+    }
 quickactions-cmd-update = aktualizace, aktualizovat
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Zobrazit zdrojový kód
@@ -727,6 +751,8 @@ bookmarks-tools =
     .label = Nástroje pro práci se záložkami
 bookmarks-bookmark-edit-panel =
     .label = Upravit záložku
+bookmarks-subview-edit-bookmark =
+    .label = Upravit záložku…
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -743,6 +769,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = Přidat současný panel do záložek
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = Přidat současný panel do záložek…
 
 ## Library Panel items
 

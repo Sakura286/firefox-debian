@@ -172,12 +172,15 @@ preferences-web-appearance-header = 웹 사이트 모양
 preferences-web-appearance-description = 일부 웹 사이트는 사용자 설정에 따라 색 구성표를 조정합니다. 이러한 사이트에 사용할 색 구성표를 선택하세요.
 preferences-web-appearance-choice-browser = { -brand-short-name } 테마
 preferences-web-appearance-choice-system = 시스템 테마
+preferences-web-appearance-choice-auto = 자동
 preferences-web-appearance-choice-light = 밝게
 preferences-web-appearance-choice-dark = 어둡게
 preferences-web-appearance-choice-tooltip-browser =
     .title = 웹 사이트 배경 및 콘텐츠를 { -brand-short-name } 테마 설정과 일치시킵니다.
 preferences-web-appearance-choice-tooltip-system =
     .title = 웹 사이트 배경 및 콘텐츠를 시스템 설정과 일치시킵니다.
+preferences-web-appearance-choice-tooltip-auto =
+    .title = 시스템 설정 및 { -brand-short-name } 테마에 따라 웹 사이트 배경과 콘텐츠를 자동으로 변경합니다.
 preferences-web-appearance-choice-tooltip-light =
     .title = 웹 사이트 배경 및 콘텐츠에 밝은 화면 배색을 사용합니다.
 preferences-web-appearance-choice-tooltip-dark =
@@ -186,6 +189,8 @@ preferences-web-appearance-choice-input-browser =
     .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
 preferences-web-appearance-choice-input-system =
     .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
+preferences-web-appearance-choice-input-auto =
+    .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
     .aria-description = { preferences-web-appearance-choice-tooltip-light.title }
 preferences-web-appearance-choice-input-dark =
@@ -242,7 +247,7 @@ translate-exceptions =
 # Variables:
 #    $localeName (string) - Localized name of the locale to be used.
 use-system-locale =
-    .label = 날짜, 시간, 숫자 및 측정 단위 형식에 “{ $localeName }”에 대한 운영 체제 설정을 사용
+    .label = 날짜, 시간, 숫자 및 측정 단위에 운영 체제의 “{ $localeName }” 형식을 사용
 check-user-spelling =
     .label = 입력할 때 맞춤법 검사
     .accesskey = t
@@ -917,7 +922,11 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = 검색 엔진
     .accesskey = a
+addressbar-locbar-quickactions-option =
+    .label = 빠른 작업
+    .accesskey = Q
 addressbar-suggestions-settings = 검색 엔진 제안 설정 변경
+addressbar-quickactions-learn-more = 더 알아보기
 
 ## Privacy Section - Content Blocking
 
@@ -1075,6 +1084,12 @@ addon-recommendations-link = 더 알아보기
 collection-health-report-disabled = 이 빌드 설정에서는 데이터 보고가 비활성화 되어 있음
 collection-backlogged-crash-reports-with-link = { -brand-short-name }가 사용자를 대신하여 백로그된 충돌 보고서를 보내도록 허용 <a data-l10n-name="crash-reports-link">더 알아보기</a>
     .accesskey = c
+privacy-segmentation-section-header = 탐색을 향상시키는 새로운 기능
+privacy-segmentation-section-description = 더 개인적인 경험을 제공하기 위해 사용자의 데이터를 사용하는 기능을 제공하는 경우:
+privacy-segmentation-radio-off =
+    .label = { -brand-product-name } 추천 사용
+privacy-segmentation-radio-on =
+    .label = 자세한 정보 표시
 
 ## Privacy Section - Security
 ##

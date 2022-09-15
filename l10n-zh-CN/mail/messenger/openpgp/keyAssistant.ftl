@@ -10,12 +10,16 @@ openpgp-key-assistant-recipients-issue-header = 无法加密
 
 ## Resolve section
 
+openpgp-key-assistant-valid-description = 请选择您要接受的密钥
 openpgp-key-assistant-no-key-available = 无可用密钥。
 openpgp-key-assistant-multiple-keys = 多个密钥可用。
 # Variables:
 # $date (String) - The expiration date of the key.
 openpgp-key-assistant-key-accepted-expired = 一个接受的密钥已于 { $date } 过期。
 openpgp-key-assistant-keys-accepted-expired = 多个接受的密钥已过期。
+# Variables:
+# $date (String) - The expiration date of the key.
+openpgp-key-assistant-this-key-accepted-expired = 之前接受过此密钥，但已于 { $date } 过期。
 # Variables:
 # $date (String) - The expiration date of the key.
 openpgp-key-assistant-key-unaccepted-expired-one = 密钥已于 { $date } 过期。
@@ -25,7 +29,12 @@ openpgp-key-assistant-key-source =
     { $count ->
        *[other] 来源
     }
+openpgp-key-assistant-key-collected-attachment = 邮件附件
+# Autocrypt is the name of a standard.
+openpgp-key-assistant-key-collected-autocrypt = 自动加密头
 openpgp-key-assistant-key-collected-keyserver = 密钥服务器
+# Web Key Directory (WKD) is a concept.
+openpgp-key-assistant-key-collected-wkd = Web 密钥目录
 
 ## Discovery section
 
@@ -43,3 +52,7 @@ openpgp-key-assistant-back-button = 上一步
 openpgp-key-assistant-accept-button = 接受
 openpgp-key-assistant-close-button = 关闭
 openpgp-key-assistant-disable-button = 禁用加密
+openpgp-key-assistant-confirm-button = 加密发送
+# Variables:
+# $date (String) - The key creation date.
+openpgp-key-assistant-key-created = 创建于 { $date }

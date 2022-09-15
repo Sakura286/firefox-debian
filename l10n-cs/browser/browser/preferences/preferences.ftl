@@ -1104,7 +1104,11 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = Vyhledávače
     .accesskey = a
+addressbar-locbar-quickactions-option =
+    .label = Rychlé akce
+    .accesskey = R
 addressbar-suggestions-settings = Nastavit našeptávání dotazů pro vyhledávač
+addressbar-quickactions-learn-more = Zjistit více
 
 ## Privacy Section - Content Blocking
 
@@ -1342,7 +1346,7 @@ certs-devices =
     .label = Bezpečnostní zařízení…
     .accesskey = B
 space-alert-over-5gb-settings-button =
-    .label = Otevřít Nastavení
+    .label = Otevřít nastavení
     .accesskey = O
 space-alert-over-5gb-message2 =
     <strong>{ -brand-short-name.gender ->

@@ -187,12 +187,15 @@ preferences-web-appearance-header = Внешний вид сайтов
 preferences-web-appearance-description = Некоторые веб-сайты адаптируют свою цветовую схему в зависимости от ваших предпочтений. Выберите цветовую схему, которую вы хотите использовать для этих сайтов.
 preferences-web-appearance-choice-browser = Тема { -brand-short-name }
 preferences-web-appearance-choice-system = Системная тема
+preferences-web-appearance-choice-auto = Автоматически
 preferences-web-appearance-choice-light = Светлая
 preferences-web-appearance-choice-dark = Тёмная
 preferences-web-appearance-choice-tooltip-browser =
     .title = Применять настройки темы { -brand-short-name } к фону и содержимому веб-сайтов.
 preferences-web-appearance-choice-tooltip-system =
     .title = Применять системные настройки к фону и содержимому веб-сайтов.
+preferences-web-appearance-choice-tooltip-auto =
+    .title = Автоматически менять фон и содержимое веб-сайтов в зависимости от ваших системных настроек и темы { -brand-short-name }.
 preferences-web-appearance-choice-tooltip-light =
     .title = Использовать светлый вид для фона и содержимого веб-сайтов.
 preferences-web-appearance-choice-tooltip-dark =
@@ -201,6 +204,8 @@ preferences-web-appearance-choice-input-browser =
     .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
 preferences-web-appearance-choice-input-system =
     .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
+preferences-web-appearance-choice-input-auto =
+    .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
     .aria-description = { preferences-web-appearance-choice-tooltip-light.title }
 preferences-web-appearance-choice-input-dark =
@@ -937,7 +942,11 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = из поисковых систем
     .accesskey = ы
+addressbar-locbar-quickactions-option =
+    .label = Быстрые действия
+    .accesskey = ы
 addressbar-suggestions-settings = Изменить настройки для предложений поисковых систем
+addressbar-quickactions-learn-more = Подробнее
 
 ## Privacy Section - Content Blocking
 
@@ -1095,6 +1104,12 @@ addon-recommendations-link = Подробнее
 collection-health-report-disabled = Для этой конфигурации сборки отправка данных отключена
 collection-backlogged-crash-reports-with-link = Разрешить { -brand-short-name } отправлять от вашего имени накопившиеся сообщения о падениях <a data-l10n-name="crash-reports-link">Подробнее</a>
     .accesskey = ш
+privacy-segmentation-section-header = Новые функции, улучшающие ваш веб-сёрфинг
+privacy-segmentation-section-description = Когда мы предлагаем функции, которые используют ваши данные, чтобы улучшить персонализацию браузера:
+privacy-segmentation-radio-off =
+    .label = Использовать рекомендации { -brand-product-name }
+privacy-segmentation-radio-on =
+    .label = Показать подробную информацию
 
 ## Privacy Section - Security
 ##

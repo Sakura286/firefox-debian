@@ -187,12 +187,15 @@ preferences-web-appearance-header = Выгляд вэб-сайтаў
 preferences-web-appearance-description = Некаторыя вэб-сайты адаптуюць сваю колеравую схему ў залежнасці ад вашых пераваг. Выберыце, якую колеравую схему вы хочаце выкарыстоўваць для гэтых сайтаў.
 preferences-web-appearance-choice-browser = Тэма { -brand-short-name }
 preferences-web-appearance-choice-system = Сістэмная тэма
+preferences-web-appearance-choice-auto = Аўтаматычная
 preferences-web-appearance-choice-light = Светлая
 preferences-web-appearance-choice-dark = Цёмная
 preferences-web-appearance-choice-tooltip-browser =
     .title = Адпавядаць наладам тэмы { -brand-short-name } для фону і змесціва сайтаў.
 preferences-web-appearance-choice-tooltip-system =
     .title = Адпавядаць сістэмным наладам для фону і змесціва сайтаў.
+preferences-web-appearance-choice-tooltip-auto =
+    .title = Аўтаматычна змяняць фон і змесціва вэб-сайтаў у залежнасці ад налад сістэмы і тэмы { -brand-short-name }.
 preferences-web-appearance-choice-tooltip-light =
     .title = Выкарыстоўваць светлы выгляд для фону і змесціва сайтаў.
 preferences-web-appearance-choice-tooltip-dark =
@@ -201,6 +204,8 @@ preferences-web-appearance-choice-input-browser =
     .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
 preferences-web-appearance-choice-input-system =
     .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
+preferences-web-appearance-choice-input-auto =
+    .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
     .aria-description = { preferences-web-appearance-choice-tooltip-light.title }
 preferences-web-appearance-choice-input-dark =
@@ -937,7 +942,11 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = Пошукавыя сістэмы
     .accesskey = П
+addressbar-locbar-quickactions-option =
+    .label = Хуткія дзеянні
+    .accesskey = Х
 addressbar-suggestions-settings = Змяніць налады для падказак пашукавіка
+addressbar-quickactions-learn-more = Падрабязней
 
 ## Privacy Section - Content Blocking
 
@@ -1095,6 +1104,12 @@ addon-recommendations-link = Падрабязней
 collection-health-report-disabled = Адпраўка дадзеных адключана для гэтай канфігурацыі зборкі
 collection-backlogged-crash-reports-with-link = Дазволіць { -brand-short-name } адсылаць запісаныя справаздачы аб збоях ад вашага імя <a data-l10n-name="crash-reports-link">Падрабязней</a>
     .accesskey = с
+privacy-segmentation-section-header = Новыя функцыі, якія паляпшаюць ваша агляданне
+privacy-segmentation-section-description = Калі мы прапануем функцыі, якія выкарыстоўваюць вашы дадзеныя, каб даць вам больш персаналізаваны досвед:
+privacy-segmentation-radio-off =
+    .label = Выкарыстоўваць рэкамендацыі { -brand-product-name }
+privacy-segmentation-radio-on =
+    .label = Паказваць падрабязную інфармацыю
 
 ## Privacy Section - Security
 ##

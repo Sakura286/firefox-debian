@@ -50,18 +50,18 @@ perftools-devtools-settings-label = Ρυθμίσεις
 
 ## Various statuses that affect the current state of profiling, not typically displayed.
 
-perftools-status-recording-stopped-by-another-tool = Η εγγραφή τερματίστηκε από άλλο εργαλείο.
+perftools-status-recording-stopped-by-another-tool = Η καταγραφή τερματίστηκε από άλλο εργαλείο.
 perftools-status-restart-required = Θα πρέπει να επανεκκινήστε το πρόγραμμα περιήγησης για να ενεργοποιήσετε αυτή τη λειτουργία.
 
 ## These are shown briefly when the user is waiting for the profiler to respond.
 
-perftools-request-to-stop-profiler = Διακοπή εγγραφής
+perftools-request-to-stop-profiler = Διακοπή καταγραφής
 perftools-request-to-get-profile-and-stop-profiler = Καταγραφή προφίλ
 
 ##
 
-perftools-button-start-recording = Έναρξη εγγραφής
-perftools-button-capture-recording = Αποθήκευση εγγραφής
+perftools-button-start-recording = Έναρξη καταγραφής
+perftools-button-capture-recording = Αποθήκευση καταγραφής
 perftools-button-cancel-recording = Ακύρωση εγγραφής
 perftools-button-save-settings = Αποθήκευση ρυθμίσεων και επιστροφή
 perftools-button-restart = Επανεκκίνηση
@@ -83,6 +83,8 @@ perftools-thread-render-backend =
     .title = Το νήμα WebRender RenderBackend
 perftools-thread-paint-worker =
     .title = Το νήμα στο οποίο γίνεται ο χρωματισμός όταν είναι ενεργός ο χρωματισμός εκτός κύριου νήματος
+perftools-thread-timer =
+    .title = Τα χρονόμετρα χειρισμού νημάτων (setTimeout, setInterval, nsITimer)
 perftools-thread-style-thread =
     .title = Ο υπολογισμός στυλ διαχωρίζεται σε πολλά νήματα
 pref-thread-stream-trans =
@@ -99,8 +101,14 @@ perftools-thread-jvm-gecko =
     .title = Το κύριο νήμα Gecko JVM
 perftools-thread-jvm-nimbus =
     .title = Τα κύρια νήματα για το SDK πειραμάτων Nimbus
+perftools-thread-jvm-default-dispatcher =
+    .title = Ο προεπιλεγμένος αποστολέας για τη βιβλιοθήκη «coroutines» της Kotlin
 perftools-thread-jvm-glean =
     .title = Τα κύρια νήματα για το SDK τηλεμετρίας Glean
+perftools-thread-jvm-arch-disk-io =
+    .title = Ο αποστολέας IO για τη βιβλιοθήκη «coroutines» της Kotlin
+perftools-thread-jvm-pool =
+    .title = Νήματα που δημιουργήθηκαν σε μια ανώνυμη ομάδα νημάτων
 
 ##
 
@@ -134,6 +142,7 @@ perftools-presets-networking-label = Δικτύωση
 perftools-presets-networking-description = Προτεινόμενη προεπιλογή για τη διερεύνηση σφαλμάτων δικτύωσης στο { -brand-shorter-name }.
 # "Power" is used in the sense of energy (electricity used by the computer).
 perftools-presets-power-label = Ενέργεια
+perftools-presets-power-description = Προκαθορισμένη ρύθμιση για τη διερεύνηση σφαλμάτων χρήσης ενέργειας στο { -brand-shorter-name }, με μικρή επιβάρυνση.
 perftools-presets-custom-label = Προσαρμογή
 
 ##

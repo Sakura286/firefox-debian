@@ -273,9 +273,10 @@ search-one-offs-actions =
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
-# Opens the about:addons page
+# Opens the about:addons page in the home / recommendations section
 quickactions-addons = Kiegészítők megjelenítése
 quickactions-cmd-addons = kiegészítők, bővítmények, témák
+quickactions-cmd-addons2 = kiegészítők
 # Opens the bookmarks library window
 quickactions-bookmarks = Könyvjelzők megtekintése
 quickactions-cmd-bookmarks = könyvjelzők
@@ -285,12 +286,18 @@ quickactions-cmd-clearhistory = előzmények törlése
 # Opens about:downloads page
 quickactions-downloads = Letöltések megnyitása
 quickactions-cmd-downloads = letöltések
+# Opens about:addons page in the extensions section
+quickactions-extensions = Kiegészítők kezelése
+quickactions-cmd-extensions = kiegészítők
 # Opens the devtools web inspector
 quickactions-inspector = Vizsgáló megnyitása
 quickactions-cmd-inspector = vizsgáló, fejlesztői eszközök
 # Opens about:logins
 quickactions-logins = Bejelentkezések megtekintése
 quickactions-cmd-logins = bejelentkezések, jelszavak
+# Opens about:addons page in the plugins section
+quickactions-plugins = Bővítmények kezelése
+quickactions-cmd-plugins = bővítmények
 # Opens the print dialog
 quickactions-print = Nyomtatás
 quickactions-cmd-print = nyomtatás
@@ -309,6 +316,9 @@ quickactions-cmd-screenshot = képernyőkép
 # Opens about:preferences
 quickactions-settings = Beállítások megnyitása
 quickactions-cmd-settings = beállítások, lehetőségek, kapcsolók
+# Opens about:addons page in the themes section
+quickactions-themes = Témák kezelése
+quickactions-cmd-themes = témák
 # Opens a SUMO article explaining how to update the browser
 quickactions-update = A { -brand-short-name } frissítése
 quickactions-cmd-update = frissítés
@@ -486,7 +496,7 @@ popup-mute-notifications-checkbox = Webhely értesítéseinek elnémítása mego
 
 ## WebRTC window or screen share tab switch warning
 
-sharing-warning-window = Ön megosztja a { -brand-short-name }ot. Mások is láthatják, ha új lapra vált.
+sharing-warning-window = Ön megosztja a { -brand-short-name(case: "accusative") }. Mások is láthatják, ha új lapra vált.
 sharing-warning-screen = Ön megosztja a teljes képernyőjét. Mások is láthatják, ha új lapra vált.
 sharing-warning-proceed-to-tab =
     .label = Tovább a laphoz

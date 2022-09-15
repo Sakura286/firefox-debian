@@ -184,12 +184,15 @@ preferences-web-appearance-header = Webbplatsens utseende
 preferences-web-appearance-description = Vissa webbplatser anpassar sitt färgschema baserat på dina inställningar. Välj vilket färgschema du vill använda för dessa webbplatser.
 preferences-web-appearance-choice-browser = Tema för { -brand-short-name }
 preferences-web-appearance-choice-system = Systemtema
+preferences-web-appearance-choice-auto = Automatisk
 preferences-web-appearance-choice-light = Ljust
 preferences-web-appearance-choice-dark = Mörkt
 preferences-web-appearance-choice-tooltip-browser =
     .title = Matcha dina temainställningar för webbplatsbakgrunder och innehåll i { -brand-short-name }.
 preferences-web-appearance-choice-tooltip-system =
     .title = Matcha dina systeminställningar för webbplatsbakgrunder och innehåll.
+preferences-web-appearance-choice-tooltip-auto =
+    .title = Ändra automatiskt webbplatsbakgrunder och innehåll baserat på dina systeminställningar och { -brand-short-name } tema.
 preferences-web-appearance-choice-tooltip-light =
     .title = Använd ett ljust utseende för webbplatsbakgrunder och innehåll.
 preferences-web-appearance-choice-tooltip-dark =
@@ -198,6 +201,8 @@ preferences-web-appearance-choice-input-browser =
     .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
 preferences-web-appearance-choice-input-system =
     .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
+preferences-web-appearance-choice-input-auto =
+    .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
     .aria-description = { preferences-web-appearance-choice-tooltip-light.title }
 preferences-web-appearance-choice-input-dark =
@@ -933,7 +938,11 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = Sökmotorer
     .accesskey = m
+addressbar-locbar-quickactions-option =
+    .label = Snabbåtgärder
+    .accesskey = a
 addressbar-suggestions-settings = Ändra inställningar för förslag från sökmotorn
+addressbar-quickactions-learn-more = Läs mer
 
 ## Privacy Section - Content Blocking
 
@@ -1091,6 +1100,12 @@ addon-recommendations-link = Läs mer
 collection-health-report-disabled = Datarapportering är inaktiverad för den här byggkonfigurationen
 collection-backlogged-crash-reports-with-link = Tillåt { -brand-short-name } att skicka eftersläpande felrapporter för din räkning <a data-l10n-name="crash-reports-link">Läs mer</a>
     .accesskey = f
+privacy-segmentation-section-header = Nya funktioner som förbättrar din surfning
+privacy-segmentation-section-description = När vi erbjuder funktioner som använder din data för att ge dig en mer personlig upplevelse:
+privacy-segmentation-radio-off =
+    .label = Använd rekommendationer från { -brand-product-name }
+privacy-segmentation-radio-on =
+    .label = Visa detaljerad information
 
 ## Privacy Section - Security
 ##

@@ -12,6 +12,7 @@ import-start-title = 从应用程序或文件导入设置或数据。
 import-from-app = 从应用程序导入
 import-file = 从文件导入
 import-file-title = 选择文件以导入其内容。
+import-file-description = 选择导入以前备份的配置文件、通讯录或日历。
 import-address-book-title = 导入通讯录文件
 import-calendar-title = 导入日历文件
 export-profile = 导出
@@ -30,6 +31,8 @@ app-name-seamonkey = SeaMonkey
 app-name-outlook = Outlook
 app-name-becky = Becky! Internet Mail
 app-name-apple-mail = Apple 邮件
+source-thunderbird = 从另一个 { app-name-thunderbird } 安装导入
+source-thunderbird-description = 从 { app-name-thunderbird } 配置文件导入设置、过滤器、消息和其他数据。
 source-seamonkey = 从已安装的 { app-name-seamonkey } 导入
 source-seamonkey-description = 从 { app-name-seamonkey } 配置文件导入设置、过滤器、消息和其他数据。
 source-outlook = 从 { app-name-outlook } 导入
@@ -39,12 +42,14 @@ source-becky-description = 从 { app-name-becky }导入通讯录和消息。
 source-apple-mail = 从 { app-name-apple-mail } 导入
 source-apple-mail-description = 从 { app-name-apple-mail } 导入消息。
 source-file2 = 从文件导入
+source-file-description = 请选择文件导入通讯录、日历或配置文件备份（ZIP 文件）。
 
 ## Import from file selections
 
 file-profile2 = 导入备份配置文件
 file-profile-description = 选择以前备份的 Thunderbird 配置文件 (.zip)
 file-calendar = 导入日历
+file-calendar-description = 请选择包含导出日历或事件（.ics）的文件
 file-addressbook = 导入通讯录
 
 ## Import from app profile steps
@@ -65,11 +70,13 @@ profile-file-picker-archive = 选择 <strong>ZIP</strong> 文件
 profile-file-picker-archive-description = ZIP 文件必须小于 2GB。
 profile-file-picker-archive-title = 选择 ZIP 文件（小于 2GB）
 items-pane-title2 = 选择要导入的内容：
+items-pane-directory = 目录：
 items-pane-profile-name = 配置文件名称：
 items-pane-checkbox-accounts = 账户和设置
 items-pane-checkbox-address-books = 通讯录
 items-pane-checkbox-calendars = 日历
 items-pane-checkbox-mail-messages = 邮件消息
+items-pane-override = 任何现有或相同的数据都不会被覆盖。
 
 ## Import from address book file steps
 
@@ -82,6 +89,8 @@ addr-book-file-picker = 选择通讯录文件
 addr-book-csv-field-map-title = 匹配字段名称
 addr-book-csv-field-map-desc = 选择与来源字段对应的通讯录字段，可取消勾选不想导入的字段。
 addr-book-directories-pane-source = 源文件：
+# $addressBookName (string) - name of the address book to import into
+addr-book-summary-title = 将所选数据导入“{ $addressBookName }”目录
 
 ## Import from calendar file steps
 
@@ -101,6 +110,7 @@ progress-pane-importing2 = 导入中... { $progressPercent }
 progress-pane-exporting2 = 导出中… { $progressPercent }
 progress-pane-finished-desc2 = 完成。
 error-pane-title = 错误
+error-message-zip-file-too-big2 = 选择的 ZIP 文件大于 2GB。请先解压缩，然后从提取的文件夹中导入。
 error-message-failed = 导入意外失败，错误控制台中可能提供有更多信息。
 error-failed-to-parse-ics-file = 文件中未找到可导入项目。
 error-export-failed = 导入意外失败，错误控制台中可能提供更多信息。
@@ -116,6 +126,8 @@ csv-target-field = 通讯录字段
 
 ## Export tab
 
+export-profile-title = 将账户、消息、通讯录和设置导出为 ZIP 文件。
+export-profile-description = 若您当前的配置文件超过 2GB，建议手动备份。
 export-open-profile-folder = 打开配置文件夹
 export-file-picker2 = 导出为 ZIP 文件
 export-brand-name = { -brand-product-name }
@@ -124,6 +136,7 @@ export-brand-name = { -brand-product-name }
 
 summary-pane-title = 要导入的数据
 summary-pane-start = 开始导入
+summary-pane-warning = 导入完成后需重启 { -brand-product-name }。
 summary-pane-start-over = 重启导入工具
 
 ## Footer area

@@ -81,7 +81,7 @@ vcard-date-year = leto
 vcard-adr-header = Naslovi
 vcard-adr-add = Dodaj naslov
 vcard-adr-label = Naslov
-vcard-adr-pobox = Poštni nabiralnik
+vcard-adr-delivery-label = Oznaka za dostavo
 vcard-adr-street = Ulica
 # Or "Locality"
 vcard-adr-locality = Mesto
@@ -103,3 +103,8 @@ vcard-org-add = Dodaj podatke o organizaciji
 vcard-org-title = Naziv
 vcard-org-role = Funkcija
 vcard-org-org = Organizacija
+
+# Custom properties
+
+vcard-custom-header = Lastnosti po meri
+vcard-custom-add = Dodaj lastnosti po meri

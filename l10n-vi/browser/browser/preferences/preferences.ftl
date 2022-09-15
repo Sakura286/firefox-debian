@@ -172,12 +172,15 @@ preferences-web-appearance-header = Diện mạo trang web
 preferences-web-appearance-description = Một số trang web điều chỉnh bảng màu của họ dựa trên tùy chỉnh của bạn. Chọn bảng màu mà bạn muốn sử dụng cho các trang web đó.
 preferences-web-appearance-choice-browser = Chủ đề { -brand-short-name }
 preferences-web-appearance-choice-system = Chủ đề hệ thống
+preferences-web-appearance-choice-auto = Tự động
 preferences-web-appearance-choice-light = Sáng
 preferences-web-appearance-choice-dark = Tối
 preferences-web-appearance-choice-tooltip-browser =
     .title = Khớp cài đặt chủ đề { -brand-short-name } của bạn cho nền và nội dung trang web.
 preferences-web-appearance-choice-tooltip-system =
     .title = Phù hợp với cài đặt hệ thống của bạn cho hình nền và nội dung trang web.
+preferences-web-appearance-choice-tooltip-auto =
+    .title = Tự động thay đổi hình nền và nội dung trang web dựa trên cài đặt hệ thống và chủ đề { -brand-short-name } của bạn.
 preferences-web-appearance-choice-tooltip-light =
     .title = Sử dụng giao diện sáng cho hình nền và nội dung trang web.
 preferences-web-appearance-choice-tooltip-dark =
@@ -186,6 +189,8 @@ preferences-web-appearance-choice-input-browser =
     .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
 preferences-web-appearance-choice-input-system =
     .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
+preferences-web-appearance-choice-input-auto =
+    .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
     .aria-description = { preferences-web-appearance-choice-tooltip-light.title }
 preferences-web-appearance-choice-input-dark =
@@ -917,7 +922,11 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = Công cụ tìm kiếm
     .accesskey = t
+addressbar-locbar-quickactions-option =
+    .label = Hành động nhanh
+    .accesskey = Q
 addressbar-suggestions-settings = Thay đổi tùy chỉnh phần gợi ý của công cụ tìm kiếm
+addressbar-quickactions-learn-more = Tìm hiểu thêm
 
 ## Privacy Section - Content Blocking
 
@@ -1075,6 +1084,12 @@ addon-recommendations-link = Tìm hiểu thêm
 collection-health-report-disabled = Dữ liệu báo cáo bị vô hiệu hóa với cấu hình này
 collection-backlogged-crash-reports-with-link = Cho phép { -brand-short-name } thay mặt bạn gửi báo cáo sự cố tồn đọng <a data-l10n-name="crash-reports-link">Tìm hiểu thêm</a>
     .accesskey = c
+privacy-segmentation-section-header = Các tính năng mới nâng cao khả năng duyệt web của bạn
+privacy-segmentation-section-description = Khi chúng tôi cung cấp các tính năng sử dụng dữ liệu của bạn để mang lại cho bạn trải nghiệm cá nhân hơn:
+privacy-segmentation-radio-off =
+    .label = Sử dụng các đề xuất của { -brand-product-name }
+privacy-segmentation-radio-on =
+    .label = Hiển thị thông tin chi tiết
 
 ## Privacy Section - Security
 ##

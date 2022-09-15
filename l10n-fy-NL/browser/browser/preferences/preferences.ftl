@@ -490,6 +490,8 @@ home-restore-defaults =
 # while "Home" and "(Default)" can be localized.
 home-mode-choice-default =
     .label = Firefox-startside (Standert)
+home-mode-choice-default-fx =
+    .label = { -firefox-home-brand-name } (standert)
 home-mode-choice-custom =
     .label = Oanpaste URL’s
 home-mode-choice-blank =
@@ -515,6 +517,8 @@ choose-bookmark =
 
 home-prefs-content-header = Ynhâld fan Firefox-startside
 home-prefs-content-description = Kies hokker ynhâld jo op jo Firefox-startside werjaan wolle.
+home-prefs-content-header2 = { -firefox-home-brand-name }-ynhâld
+home-prefs-content-description2 = Kies hokker ynhâld jo op jo { -firefox-home-brand-name }-skerm werjaan wolle.
 home-prefs-search-header =
     .label = Sykje op it web
 home-prefs-shortcuts-header =
@@ -929,7 +933,11 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = Sykmasinen
     .accesskey = y
+addressbar-locbar-quickactions-option =
+    .label = Flugge aksjes
+    .accesskey = F
 addressbar-suggestions-settings = Foarkarren foar sykmasinesuggestjes wizigje
+addressbar-quickactions-learn-more = Mear ynfo
 
 ## Privacy Section - Content Blocking
 
@@ -1089,6 +1097,12 @@ addon-recommendations-link = Mear ynfo
 collection-health-report-disabled = Gegevensrapporten binne foar dizze build-konfiguraasje útskeakele
 collection-backlogged-crash-reports-with-link = { -brand-short-name } tastean om út jo namme efterstallige ûngelokrapporten te ferstjoeren. <a data-l10n-name="crash-reports-link">Mear ynfo</a>
     .accesskey = r
+privacy-segmentation-section-header = Nije funksjes dy’t jo sneupen ferbetterje
+privacy-segmentation-section-description = As wy funksjes oanbiede dy’t jo gegevens brûke om jo in mear persoanlike ûnderfining te jaan:
+privacy-segmentation-radio-off =
+    .label = { -brand-product-name }-oanrekommandaasjes brûke
+privacy-segmentation-radio-on =
+    .label = Detailynformaasje toane
 
 ## Privacy Section - Security
 ##

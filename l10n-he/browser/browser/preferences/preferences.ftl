@@ -184,12 +184,15 @@ preferences-web-appearance-header = מראה האתר
 preferences-web-appearance-description = חלק מהאתרים מתאימים את ערכת הצבעים שלהם בהתאם להעדפות שלך. ניתן לבחור באיזו ערכת צבעים ברצונך להשתמש עבור אתרים אלה.
 preferences-web-appearance-choice-browser = ערכת הנושא של { -brand-short-name }
 preferences-web-appearance-choice-system = ערכת הנושא של המערכת
+preferences-web-appearance-choice-auto = אוטומטי
 preferences-web-appearance-choice-light = בהיר
 preferences-web-appearance-choice-dark = כהה
 preferences-web-appearance-choice-tooltip-browser =
     .title = התאמת הגדרות ערכת הנושא של { -brand-short-name } עבור רקעים ותכנים של אתרים.
 preferences-web-appearance-choice-tooltip-system =
     .title = התאמת הגדרות המערכת שלך עבור רקעים ותכנים אחרים של אתרים.
+preferences-web-appearance-choice-tooltip-auto =
+    .title = שינוי אוטומטי של הרקעים והתכנים של אתרים בהתבסס על הגדרות המערכת שלך וערכת הנושא של { -brand-short-name }.
 preferences-web-appearance-choice-tooltip-light =
     .title = שימוש במראה בהיר עבור רקעים ותכנים של אתרים.
 preferences-web-appearance-choice-tooltip-dark =
@@ -198,6 +201,8 @@ preferences-web-appearance-choice-input-browser =
     .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
 preferences-web-appearance-choice-input-system =
     .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
+preferences-web-appearance-choice-input-auto =
+    .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
     .aria-description = { preferences-web-appearance-choice-tooltip-light.title }
 preferences-web-appearance-choice-input-dark =
@@ -889,6 +894,8 @@ sitedata-option-block-cross-site-trackers =
     .label = רכיבי מעקב חוצי אתרים
 sitedata-option-block-cross-site-tracking-cookies =
     .label = עוגיות מעקב חוצות אתרים
+sitedata-option-block-cross-site-cookies =
+    .label = עוגיות מעקב חוצות אתרים, ובידוד שאר עוגיות חוצות אתרים
 sitedata-option-block-unvisited =
     .label = עוגיות מאתרים שלא ביקרתי בהם
 sitedata-option-block-all-third-party =
@@ -928,7 +935,11 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = מנועי חיפוש
     .accesskey = מ
+addressbar-locbar-quickactions-option =
+    .label = פעולות מהירות
+    .accesskey = פ
 addressbar-suggestions-settings = שינוי העדפות של הצעות מנועי חיפוש
+addressbar-quickactions-learn-more = מידע נוסף
 
 ## Privacy Section - Content Blocking
 
@@ -962,6 +973,7 @@ content-blocking-cross-site-cookies-in-all-windows = עוגיות חוצות א�
 content-blocking-cross-site-cookies-in-all-windows2 = עוגיות חוצות אתרים בכל החלונות
 content-blocking-cross-site-tracking-cookies = עוגיות מעקב חוצות אתרים
 content-blocking-all-cross-site-cookies-private-windows = עוגיות חוצות אתרים בחלונות פרטיים
+content-blocking-cross-site-tracking-cookies-plus-isolate = עוגיות מעקב חוצות אתרים, ובידוד שאר העוגיות
 content-blocking-social-media-trackers = רכיבי מעקב של מדיה חברתית
 content-blocking-all-cookies = כל העוגיות
 content-blocking-unvisited-cookies = עוגיות מאתרים שלא ביקרתי בהם
@@ -975,7 +987,7 @@ content-blocking-etp-standard-tcp-rollout-checkbox =
     .label = נסו את תכונת הפרטיות העוצמתית ביותר שלנו אי פעם
     .accesskey = נ
 # "Contains" here means "isolates", "limits".
-content-blocking-etp-standard-tcp-rollout-description = הגנת עוגיות מלאה מגבילה עוגיות לאתר שבו אתה נמצא, כך שרכיבי מעקב לא יכולים להשתמש בהם כדי לעקוב אחרי בין אתרים.
+content-blocking-etp-standard-tcp-rollout-description = הגנת עוגיות מלאה מגבילה עוגיות לאתר שבו אתה נמצא, כך שרכיבי מעקב לא יכולים להשתמש בהן כדי לעקוב אחריך בין אתרים.
 content-blocking-etp-standard-tcp-rollout-learn-more = מידע נוסף
 content-blocking-etp-standard-tcp-title = כולל הגנת עוגיות מלאה, תכונת הפרטיות העוצמתית ביותר שלנו אי פעם
 content-blocking-warning-title = לתשומת לבך!
@@ -1084,6 +1096,12 @@ addon-recommendations-link = מידע נוסף
 collection-health-report-disabled = דיווח נתונים מנוטרל עבור תצורת בנייה זו
 collection-backlogged-crash-reports-with-link = לאפשר ל־{ -brand-short-name } לשלוח דיווחי קריסות שנשמרו בשמך <a data-l10n-name="crash-reports-link">מידע נוסף</a>
     .accesskey = ק
+privacy-segmentation-section-header = תכונות חדשות שמשפרות את הגלישה שלך
+privacy-segmentation-section-description = כשאנחנו מציעים תכונות המשתמשות בנתונים שלך כדי להעניק לך חוויה אישית יותר:
+privacy-segmentation-radio-off =
+    .label = שימוש בהצעות של { -brand-product-name }
+privacy-segmentation-radio-on =
+    .label = הצגת מידע מפורט
 
 ## Privacy Section - Security
 ##

@@ -10,9 +10,11 @@ colorway-intensity-soft = Leuna
 colorway-intensity-balanced = Orekatua
 # "Bold" is used in the sense of bravery or courage, not in the sense of
 # emphasized text.
-colorway-intensity-bold = Lodia
+colorway-intensity-bold = Ausarta
 # Label for the button to keep using the selected colorway in the browser
 colorway-closet-set-colorway-button = Ezarri kolore-konbinazioa
 colorway-closet-cancel-button = Utzi
+colorway-homepage-reset-prompt = Egizu { -firefox-home-brand-name } zure hasiera-orri koloretsua
+colorway-homepage-reset-success-message = { -firefox-home-brand-name } zure hasiera-orria da orain
 colorway-homepage-reset-apply-button = Aplikatu
 colorway-homepage-reset-undo-button = Desegin

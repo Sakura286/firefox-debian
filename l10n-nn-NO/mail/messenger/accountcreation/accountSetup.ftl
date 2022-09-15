@@ -6,6 +6,8 @@ account-setup-tab-title = Kontoinnstillingar
 
 ## Header
 
+account-setup-secondary-description = { -brand-product-name } vil automatiskt søkje etter ein fungerande og tilrådd serverkonfigurasjon.
+account-setup-success-title = Kontoen er oppretta
 
 ## Form fields
 
@@ -35,6 +37,8 @@ account-setup-password-toggle-show =
     .title = Vis passordet i klartekt
 account-setup-password-toggle-hide =
     .title = Gøym passordet
+account-setup-remember-password = Hugs passord
+    .accesskey = H
 account-setup-exchange-label = Di innlogging:
     .accesskey = D
 
@@ -58,6 +62,7 @@ account-setup-step2-image =
 account-setup-step5-image =
     .title = Konto opretta
 account-setup-selection-error = Treng du hjelp?
+account-setup-forum-help = Brukarstøtteforum
 account-setup-getting-started = Kom i gang
 
 ## Results area

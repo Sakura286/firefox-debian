@@ -184,12 +184,15 @@ preferences-web-appearance-header = Uiterlijk van de website
 preferences-web-appearance-description = Sommige websites passen hun kleurenschema aan op basis van uw voorkeuren. Kies welk kleurenschema u voor die websites wilt gebruiken.
 preferences-web-appearance-choice-browser = { -brand-short-name }-thema
 preferences-web-appearance-choice-system = Systeemthema
+preferences-web-appearance-choice-auto = Automatisch
 preferences-web-appearance-choice-light = Licht
 preferences-web-appearance-choice-dark = Donker
 preferences-web-appearance-choice-tooltip-browser =
     .title = Uw { -brand-short-name }-thema-instellingen toepassen op website-achtergronden en -inhoud.
 preferences-web-appearance-choice-tooltip-system =
     .title = Uw systeeminstellingen toepassen op website-achtergronden en -inhoud.
+preferences-web-appearance-choice-tooltip-auto =
+    .title = Automatisch website-achtergronden en -inhoud wijzigen op basis van uw systeeminstellingen en { -brand-short-name }-thema.
 preferences-web-appearance-choice-tooltip-light =
     .title = Een lichte uitstraling voor website-achtergronden en -inhoud gebruiken.
 preferences-web-appearance-choice-tooltip-dark =
@@ -198,6 +201,8 @@ preferences-web-appearance-choice-input-browser =
     .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
 preferences-web-appearance-choice-input-system =
     .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
+preferences-web-appearance-choice-input-auto =
+    .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
     .aria-description = { preferences-web-appearance-choice-tooltip-light.title }
 preferences-web-appearance-choice-input-dark =
@@ -933,7 +938,11 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = Zoekmachines
     .accesskey = o
+addressbar-locbar-quickactions-option =
+    .label = Snelle acties
+    .accesskey = S
 addressbar-suggestions-settings = Voorkeuren voor zoekmachinesuggesties wijzigen
+addressbar-quickactions-learn-more = Meer info
 
 ## Privacy Section - Content Blocking
 
@@ -1091,6 +1100,12 @@ addon-recommendations-link = Meer info
 collection-health-report-disabled = Gegevensrapportage is uitgeschakeld voor deze buildconfiguratie
 collection-backlogged-crash-reports-with-link = { -brand-short-name } toestaan om namens u achterstallige crashrapporten te verzenden. <a data-l10n-name="crash-reports-link">Meer info</a>
     .accesskey = c
+privacy-segmentation-section-header = Nieuwe functies die uw browsen verbeteren
+privacy-segmentation-section-description = Wanneer we functies aanbieden die uw gegevens gebruiken om u een meer persoonlijke ervaring te bieden:
+privacy-segmentation-radio-off =
+    .label = { -brand-product-name }-aanbevelingen gebruiken
+privacy-segmentation-radio-on =
+    .label = Detailinformatie tonen
 
 ## Privacy Section - Security
 ##

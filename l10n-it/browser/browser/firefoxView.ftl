@@ -30,7 +30,7 @@ firefoxview-tabpickup-recenttabs-description = Le schede recenti verranno visual
 firefoxview-tabpickup-progress-label = { $percentValue }% completato
 
 firefoxview-tabpickup-step-signin-header = Passa velocemente da un dispositivo all’altro
-firefoxview-tabpickup-step-signin-description = Per visualizzare le schede aperte sul tuo telefono, accedi o crea un account.
+firefoxview-tabpickup-step-signin-description = Per recuperare le schede aperte sul tuo telefono, accedi o crea un account.
 firefoxview-tabpickup-step-signin-primarybutton = Continua
 
 firefoxview-tabpickup-adddevice-header = Sincronizza { -brand-product-name } sul tuo telefono o tablet
@@ -51,21 +51,23 @@ firefoxview-tabpickup-network-offline-description = Se utilizzi un firewall o un
 firefoxview-tabpickup-network-offline-primarybutton = Riprova
 
 firefoxview-tabpickup-sync-error-header = Si è verificato un problema con la sincronizzazione
-firefoxview-tabpickup-sync-error-description = { -brand-short-name } non può raggiungere il servizio in questo momento. Riprova tra qualche istante.
+firefoxview-tabpickup-generic-sync-error-description = { -brand-short-name } non può raggiungere il servizio per la sincronizzazione in questo momento. Riprova tra qualche istante.
 firefoxview-tabpickup-sync-error-primarybutton = Riprova
+
+firefoxview-tabpickup-sync-disconnected-header = Attiva la sincronizzazione per continuare
+firefoxview-tabpickup-sync-disconnected-description = Per recuperare le tue schede è necessario attivare la sincronizzazione in { -brand-short-name }.
+firefoxview-tabpickup-sync-disconnected-primarybutton = Attiva la sincronizzazione nelle impostazioni
 
 firefoxview-tabpickup-syncing = Stiamo sincronizzando le tue schede, ci vorrà solo un attimo.
 
-firefoxview-mobile-promo-header = Accedi alle schede aperte sul tuo telefono o tablet
+firefoxview-mobile-promo-header = Recupera le schede aperte sul tuo telefono o tablet
 firefoxview-mobile-promo-description = Per visualizzare le ultime schede che hai aperto sul tuo telefono, accedi a { -brand-product-name } su iOS o Android.
 firefoxview-mobile-promo-primarybutton = Ottieni { -brand-product-name } per mobile
 
 firefoxview-mobile-confirmation-header = 🎉 Tutto pronto!
-firefoxview-mobile-confirmation-description = Ora puoi accedere alle schede di { -brand-product-name } aperte sul tuo telefono o tablet.
+firefoxview-mobile-confirmation-description = Ora puoi recuperare le schede di { -brand-product-name } aperte sul tuo telefono o tablet.
 
 firefoxview-closed-tabs-title = Chiuse di recente
-firefoxview-closed-tabs-collapse-button =
-  .title = Mostra o nascondi l’elenco delle schede chiuse di recente
 
 firefoxview-closed-tabs-description = Riapri pagine che hai chiuso su questo dispositivo.
 firefoxview-closed-tabs-placeholder = <strong>Nessuna pagina chiusa di recente</strong><br/>Non avrai più paura di perdere una scheda chiusa per errore, potrai sempre riaprirla qui.
@@ -88,3 +90,9 @@ firefoxview-change-colorway-button = Cambia tonalità
 firefoxview-colorway-description = { $intensity } · { $collection }
 
 firefoxview-synced-tabs-placeholder = <strong>Non c’è ancora nulla da mostrare</strong><br/>La prossima volta che apri una pagina in { -brand-product-name } su un altro dispositivo, la troverai qui.
+
+firefoxview-collapse-button-show =
+  .title = Mostra elenco
+
+firefoxview-collapse-button-hide =
+  .title = Nascondi elenco

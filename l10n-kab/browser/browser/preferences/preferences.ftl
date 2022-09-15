@@ -184,12 +184,15 @@ preferences-web-appearance-header = Arwes n usmel web
 preferences-web-appearance-description = Kra n yismal web ṭṭafaren aɣanib n yiniten yebnan ɣef yismenyifen-inek•inem. Fren anwa aɣanib n yiniten i tebɣiḍ ad t-tesqedceḍ i yismal-a.
 preferences-web-appearance-choice-browser = Asentel n { -brand-short-name }
 preferences-web-appearance-choice-system = Asentel n unagraw
+preferences-web-appearance-choice-auto = Awurman
 preferences-web-appearance-choice-light = Acaεlal
 preferences-web-appearance-choice-dark = Aberkan
 preferences-web-appearance-choice-tooltip-browser =
     .title = Semṣadi iɣewwaren n usentel-ik•im { -brand-short-name } i yigilalen d ugbur n yismal web.
 preferences-web-appearance-choice-tooltip-system =
     .title = Semṣadi iɣewwaren n unagraw i yigilalen akked ugbur n usmel web.
+preferences-web-appearance-choice-tooltip-auto =
+    .title = Senfel s wudem awurman igilalen n d ugbur n yismal web almend n yiɣewwaren-ik·im n unagraw d usentel n { -brand-short-name }.
 preferences-web-appearance-choice-tooltip-light =
     .title = Seqdec arwes aceɛlal i ugilal akked ugbur n yismal web.
 preferences-web-appearance-choice-tooltip-dark =
@@ -198,6 +201,8 @@ preferences-web-appearance-choice-input-browser =
     .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
 preferences-web-appearance-choice-input-system =
     .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
+preferences-web-appearance-choice-input-auto =
+    .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
     .aria-description = { preferences-web-appearance-choice-tooltip-light.title }
 preferences-web-appearance-choice-input-dark =
@@ -933,7 +938,11 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = Nadi imseddayen n unadi
     .accesskey = a
+addressbar-locbar-quickactions-option =
+    .label = Tigawin tiruradin
+    .accesskey = T
 addressbar-suggestions-settings = Snifel ismenyifen i yisumar n umsedday n unadi
+addressbar-quickactions-learn-more = Issin ugar
 
 ## Privacy Section - Content Blocking
 
@@ -1093,6 +1102,12 @@ addon-recommendations-link = Issin ugar
 collection-health-report-disabled = Aneqqis n isefka ur irmid ara i uswel-a n usefsu
 collection-backlogged-crash-reports-with-link = Sireg { -brand-short-name } ad yazen ineqqisen n uɣelluy deg ugilal s yisem-ik·im <a data-l10n-name="crash-reports-link">Issin ugar</a>
     .accesskey = g
+privacy-segmentation-section-header = Timahilin timaynutin ara isselhun tunigin
+privacy-segmentation-section-description = Mi ara d-nmudd timahilin ara isseqdacen isefka-k•m i wakken ad ak•am-nmudd ugar n tirmit tudmawat:
+privacy-segmentation-radio-off =
+    .label = Seqdec iwellihen n { -brand-product-name }
+privacy-segmentation-radio-on =
+    .label = Sken Talɣut leqqayen
 
 ## Privacy Section - Security
 ##

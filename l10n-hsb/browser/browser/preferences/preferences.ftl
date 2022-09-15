@@ -190,6 +190,7 @@ preferences-web-appearance-header = Napohlad websydła
 preferences-web-appearance-description = Někotre websydła swoju barbowu šemu na zakładźe wašich nastajenjow přiměrjeja. Wubjerće, kotru barbowu šemu chceće za te sydła wužiwać.
 preferences-web-appearance-choice-browser = Drasta { -brand-short-name }
 preferences-web-appearance-choice-system = Systemowa drasta
+preferences-web-appearance-choice-auto = Awtomatiski
 preferences-web-appearance-choice-light = Swětły
 preferences-web-appearance-choice-dark = Ćmowy
 preferences-web-appearance-choice-tooltip-browser =
@@ -204,6 +205,8 @@ preferences-web-appearance-choice-input-browser =
     .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
 preferences-web-appearance-choice-input-system =
     .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
+preferences-web-appearance-choice-input-auto =
+    .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
     .aria-description = { preferences-web-appearance-choice-tooltip-light.title }
 preferences-web-appearance-choice-input-dark =
@@ -941,7 +944,11 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = Pytawy
     .accesskey = P
+addressbar-locbar-quickactions-option =
+    .label = Spěšne akcije
+    .accesskey = S
 addressbar-suggestions-settings = Nastajenja za namjety pytawy změnić
+addressbar-quickactions-learn-more = Dalše informacije
 
 ## Privacy Section - Content Blocking
 
@@ -1099,6 +1106,11 @@ addon-recommendations-link = Dalše informacije
 collection-health-report-disabled = Datowe rozprawjenje je znjemóžnjene za tutu programowu konfiguraciju
 collection-backlogged-crash-reports-with-link = { -brand-short-name } dowolić, zo bychu so njepósłane spadowe rozprawy we wašim mjenje pósłali <a data-l10n-name="crash-reports-link">Dalše informacije</a>
     .accesskey = d
+privacy-segmentation-section-header = Nowe funkcije, kotrež waše přehladowanje polěpšeja
+privacy-segmentation-radio-off =
+    .label = Doporučenja { -brand-product-name } wužiwać
+privacy-segmentation-radio-on =
+    .label = Nadrobne informacije pokazać
 
 ## Privacy Section - Security
 ##

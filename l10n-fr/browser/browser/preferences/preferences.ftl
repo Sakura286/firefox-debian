@@ -184,12 +184,15 @@ preferences-web-appearance-header = Apparence des sites web
 preferences-web-appearance-description = Certains sites web adaptent leur jeu de couleurs en fonction de vos préférences. Choisissez le jeu de couleurs que vous souhaitez utiliser pour ces sites.
 preferences-web-appearance-choice-browser = Thème de { -brand-short-name }
 preferences-web-appearance-choice-system = Thème du système
+preferences-web-appearance-choice-auto = Automatique
 preferences-web-appearance-choice-light = Clair
 preferences-web-appearance-choice-dark = Sombre
 preferences-web-appearance-choice-tooltip-browser =
     .title = Accorder les arrières-plans et contenus des sites web aux paramètres du thème de { -brand-short-name }.
 preferences-web-appearance-choice-tooltip-system =
     .title = Accorder les arrières-plans et contenus des sites web aux paramètres de votre système.
+preferences-web-appearance-choice-tooltip-auto =
+    .title = Modifiez automatiquement les arrière-plans et le contenu des sites web en fonction de vos paramètres système et du thème de { -brand-short-name }.
 preferences-web-appearance-choice-tooltip-light =
     .title = Utiliser un thème clair pour les arrière-plans et le contenu des sites web.
 preferences-web-appearance-choice-tooltip-dark =
@@ -198,6 +201,8 @@ preferences-web-appearance-choice-input-browser =
     .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
 preferences-web-appearance-choice-input-system =
     .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
+preferences-web-appearance-choice-input-auto =
+    .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
     .aria-description = { preferences-web-appearance-choice-tooltip-light.title }
 preferences-web-appearance-choice-input-dark =
@@ -933,7 +938,11 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = Les moteurs de recherche
     .accesskey = r
+addressbar-locbar-quickactions-option =
+    .label = Les actions rapides
+    .accesskey = a
 addressbar-suggestions-settings = Modifier les préférences pour les suggestions de recherche
+addressbar-quickactions-learn-more = En savoir plus
 
 ## Privacy Section - Content Blocking
 
@@ -1091,6 +1100,12 @@ addon-recommendations-link = En savoir plus
 collection-health-report-disabled = L’envoi de données est désactivé pour cette configuration de compilation
 collection-backlogged-crash-reports-with-link = Autoriser { -brand-short-name } à envoyer des rapports de plantage en attente en votre nom <a data-l10n-name="crash-reports-link">En savoir plus</a>
     .accesskey = v
+privacy-segmentation-section-header = De nouvelles fonctionnalités qui améliorent votre navigation
+privacy-segmentation-section-description = Lorsque nous proposons des fonctionnalités qui utilisent vos données pour vous offrir une expérience plus personnelle :
+privacy-segmentation-radio-off =
+    .label = Utiliser les recommandations de { -brand-product-name }
+privacy-segmentation-radio-on =
+    .label = Afficher les informations détaillées
 
 ## Privacy Section - Security
 ##

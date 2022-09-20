@@ -1,3 +1,16 @@
+firefox (105.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2022-40, also known as:
+    CVE-2022-40959, CVE-2022-40960, CVE-2022-40958, CVE-2022-40956,
+    CVE-2022-40957, CVE-2022-40962.
+
+  * debian/control*: Bump rustc and nss build dependencies.
+
+  * python/mozbuild/mozbuild/nodeutil.py: Relax nodejs minimum version.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 21 Sep 2022 07:22:10 +0900
+
 firefox (104.0.2-1) unstable; urgency=medium
 
   * New upstream release.

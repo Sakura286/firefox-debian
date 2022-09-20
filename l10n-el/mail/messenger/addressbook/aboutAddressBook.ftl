@@ -161,7 +161,7 @@ about-addressbook-confirm-delete-contacts =
 
 about-addressbook-placeholder-empty-book = Καμία διαθέσιμη επαφή
 about-addressbook-placeholder-new-contact = Νέα επαφή
-about-addressbook-placeholder-search-only = Το βιβλίο διευθύνσεων εμφανίζει επαφές μόνο μετά από αναζήτηση
+about-addressbook-placeholder-search-only = Αυτό το ευρετήριο εμφανίζει επαφές μόνο μετά από αναζήτηση
 about-addressbook-placeholder-searching = Αναζήτηση…
 about-addressbook-placeholder-no-search-results = Δεν βρέθηκαν επαφές
 
@@ -180,6 +180,7 @@ about-addressbook-details-email-addresses-header = Διευθύνσεις email
 about-addressbook-details-phone-numbers-header = Αριθμοί τηλεφώνου
 about-addressbook-details-addresses-header = Διευθύνσεις
 about-addressbook-details-notes-header = Σημειώσεις
+about-addressbook-details-impp-header = Άμεσα μηνύματα
 about-addressbook-details-other-info-header = Άλλες πληροφορίες
 about-addressbook-entry-type-work = Εργασία
 about-addressbook-entry-type-home = Οικία

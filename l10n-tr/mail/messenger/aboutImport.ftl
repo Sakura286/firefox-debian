@@ -9,9 +9,11 @@ export-page-title = Dışa aktar
 
 import-start = İçe aktarma aracı
 import-start-title = Bir uygulamadan veya dosyadan ayarları veya verileri içe aktar.
+import-start-description = İçe aktarmak istediğiniz kaynağı seçin. Daha sonra hangi verilerin içe aktarılacağını seçmeniz istenecektir.
 import-from-app = Uygulamadan içe aktar
 import-file = Dosyadan içe aktar
 import-file-title = İçe aktarılacak dosyayı seçin.
+import-file-description = Yedeklenmiş bir profili, adres defterlerini veya takvimleri içe aktarın.
 import-address-book-title = Adres defteri dosyasını içe aktar
 import-calendar-title = Takvim dosyasını içe aktar
 export-profile = Dışa aktar
@@ -48,6 +50,7 @@ source-file-description = Adres defterlerini, takvimleri veya bir profil yedekle
 file-profile2 = Profil yedeğini içe aktar
 file-profile-description = Yedeklenmiş bir Thunderbird profili (.zip) seçin
 file-calendar = Takvimleri içe aktar
+file-calendar-description = Dışa aktarılan takvimleri veya etkinlikleri (.ics) içeren bir dosya seçin
 file-addressbook = Adres defterlerini içeri aktar
 file-addressbook-description = Dışa aktarılan adres defterlerini ve kişileri içeren bir dosya seçin
 
@@ -58,6 +61,10 @@ from-app-seamonkey = { app-name-seamonkey } profilinden içe aktar
 from-app-outlook = { app-name-outlook }'tan içe aktar
 from-app-becky = { app-name-becky }'den içe aktar
 from-app-apple-mail = { app-name-apple-mail }'den içe aktar
+profiles-pane-title-thunderbird = Ayarları ve verileri { app-name-thunderbird } profilinden içe aktar.
+profiles-pane-title-seamonkey = Ayarları ve verileri { app-name-seamonkey } profilinden içe aktar.
+profiles-pane-title-outlook = { app-name-outlook } verilerini içe aktar.
+profiles-pane-title-becky = { app-name-becky } verilerini içe aktar.
 profiles-pane-title-apple-mail = İletileri { app-name-apple-mail }'den içe aktar.
 profile-source = Profilden içe aktar
 # $profileName (string) - name of the profile
@@ -107,6 +114,13 @@ calendar-deselect-all-items = Seçimi temizle
 calendar-target-title = Seçilen öğelerin nereye aktarılacağını seçin.
 # $targetCalendar (string) - name of the new calendar that would be created
 calendar-import-into-new-calendar2 = <strong>"{ $targetCalendar }"</strong> adında yeni bir takvim oluştur
+# $itemCount (number) - count of selected items (tasks, events) that will be imported
+# $targetCalendar (string) - name of the calendar the items will be imported into
+calendar-summary-title =
+    { $itemCount ->
+        [one] 1 öğeyi "{ $targetCalendar }" takvimine aktar
+       *[other] { $itemCount } öğeyi "{ $targetCalendar }" takvimine aktar
+    }
 # $targetCalendar (string) - name of the calendar that will be created
 calendar-summary-description = "{ $targetCalendar }" adlı yeni bir takvim oluşturulacaktır.
 
@@ -133,6 +147,8 @@ csv-target-field = Adres defteri alanı
 
 ## Export tab
 
+export-profile-title = Hesapları, iletileri, adres defterlerini ve ayarları bir ZIP dosyasına aktar.
+export-profile-description = Mevcut profiliniz 2 GB'den büyükse manuel olarak yedeklemenizi öneririz.
 export-open-profile-folder = Profil klasörünü aç
 export-file-picker2 = ZIP dosyasına aktar
 export-brand-name = { -brand-product-name }

@@ -273,7 +273,7 @@ search-one-offs-actions =
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
-# Opens the about:addons page
+# Opens the about:addons page in the home / recommendations section
 quickactions-addons = Ver Extras
 quickactions-cmd-addons = extras, extensões, temas
 # Opens the bookmarks library window
@@ -285,12 +285,18 @@ quickactions-cmd-clearhistory = limpar histórico
 # Opens about:downloads page
 quickactions-downloads = Abrir transferências
 quickactions-cmd-downloads = transferências
+# Opens about:addons page in the extensions section
+quickactions-extensions = Gerir extensões
+quickactions-cmd-extensions = extensões
 # Opens the devtools web inspector
 quickactions-inspector = Abrir Inspetor
 quickactions-cmd-inspector = inspetor, devtools
 # Opens about:logins
 quickactions-logins = Ver credenciais
 quickactions-cmd-logins = credenciais, palavras-passe
+# Opens about:addons page in the plugins section
+quickactions-plugins = Gerir plugins
+quickactions-cmd-plugins = plugins
 # Opens the print dialog
 quickactions-print = Imprimir
 quickactions-cmd-print = imprimir
@@ -309,6 +315,9 @@ quickactions-cmd-screenshot = captura de ecrã
 # Opens about:preferences
 quickactions-settings = Abrir Definições
 quickactions-cmd-settings = configurações, preferências, opções
+# Opens about:addons page in the themes section
+quickactions-themes = Gerir temas
+quickactions-cmd-themes = temas
 # Opens a SUMO article explaining how to update the browser
 quickactions-update = Atualizar o { -brand-short-name }
 quickactions-cmd-update = atualizar

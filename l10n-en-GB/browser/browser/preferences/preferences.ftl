@@ -933,7 +933,11 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = Search engines
     .accesskey = a
+addressbar-locbar-quickactions-option =
+    .label = Quick actions
+    .accesskey = Q
 addressbar-suggestions-settings = Change preferences for search engine suggestions
+addressbar-quickactions-learn-more = Learn more
 
 ## Privacy Section - Content Blocking
 
@@ -1091,6 +1095,12 @@ addon-recommendations-link = Learn more
 collection-health-report-disabled = Data reporting is disabled for this build configuration
 collection-backlogged-crash-reports-with-link = Allow { -brand-short-name } to send backlogged crash reports on your behalf <a data-l10n-name="crash-reports-link">Learn more</a>
     .accesskey = c
+privacy-segmentation-section-header = New features that enhance your browsing
+privacy-segmentation-section-description = When we offer features that use your data to give you a more personal experience:
+privacy-segmentation-radio-off =
+    .label = Use { -brand-product-name } recommendations
+privacy-segmentation-radio-on =
+    .label = Show detailed information
 
 ## Privacy Section - Security
 ##

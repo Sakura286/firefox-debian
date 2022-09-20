@@ -184,12 +184,15 @@ preferences-web-appearance-header = Apparentia del sito web
 preferences-web-appearance-description = Alcun sitos web adapta lor schema de color in base a tu preferentias. Elige que schema de color tu amarea usar pro ille sitos.
 preferences-web-appearance-choice-browser = Thema de { -brand-short-name }
 preferences-web-appearance-choice-system = Thema del systema
+preferences-web-appearance-choice-auto = Automatic
 preferences-web-appearance-choice-light = Clar
 preferences-web-appearance-choice-dark = Obscur
 preferences-web-appearance-choice-tooltip-browser =
     .title = Concorda tu parametros de thema de { -brand-short-name } pro le fundos e contento del sito web.
 preferences-web-appearance-choice-tooltip-system =
     .title = Concorda tu parametros de systema pro fundos e contento del sito web.
+preferences-web-appearance-choice-tooltip-auto =
+    .title = Cambiar automaticamente fundos e contento del sito web in base a tu parametros de systema e al thema de { -brand-short-name }.
 preferences-web-appearance-choice-tooltip-light =
     .title = Usa un apparentia clar pro fundos e contento del sito web.
 preferences-web-appearance-choice-tooltip-dark =
@@ -198,6 +201,8 @@ preferences-web-appearance-choice-input-browser =
     .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
 preferences-web-appearance-choice-input-system =
     .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
+preferences-web-appearance-choice-input-auto =
+    .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
     .aria-description = { preferences-web-appearance-choice-tooltip-light.title }
 preferences-web-appearance-choice-input-dark =
@@ -933,7 +938,11 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = Motores de recerca
     .accesskey = o
+addressbar-locbar-quickactions-option =
+    .label = Actiones rapide
+    .accesskey = r
 addressbar-suggestions-settings = Cambiar le preferentias pro le suggestiones del motor de recerca
+addressbar-quickactions-learn-more = Pro saper plus
 
 ## Privacy Section - Content Blocking
 
@@ -1091,6 +1100,12 @@ addon-recommendations-link = Saper plus
 collection-health-report-disabled = Le reporto de datos es inactive pro iste configuration de compilation
 collection-backlogged-crash-reports-with-link = Permitter que { -brand-short-name } invia in tu nomine le reportos accumulate de crash <a data-l10n-name="crash-reports-link">saper plus</a>
     .accesskey = P
+privacy-segmentation-section-header = Nove functionalitates que meliora tu navigation
+privacy-segmentation-section-description = Quando nos offere functionalitates que usa tu datos pro dar te un experientia tu proprie:
+privacy-segmentation-radio-off =
+    .label = Usar recommendationes de { -brand-product-name }
+privacy-segmentation-radio-on =
+    .label = Monstrar informationes detaliate
 
 ## Privacy Section - Security
 ##

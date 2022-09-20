@@ -518,6 +518,7 @@ choose-bookmark =
 home-prefs-content-header = Kuatiarogue retepy Firefox ñepyrũháme
 home-prefs-content-description = Eiporavo mba’e retepýpa eipota Firefox mba’erechaha ñepyrũháme.
 home-prefs-content-header2 = { -firefox-home-brand-name } Retepy
+home-prefs-content-description2 = Eiporavo mba’e retepýpa eipota { -firefox-home-brand-name } mba’erechahápe.
 home-prefs-search-header =
     .label = Ñandutípe jeheka
 home-prefs-shortcuts-header =
@@ -932,7 +933,11 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = Hekaha mongu’eha
     .accesskey = a
+addressbar-locbar-quickactions-option =
+    .label = Jeku’e pya’e
+    .accesskey = Q
 addressbar-suggestions-settings = Jerohoryvéva jehekaha mongu’eha je’epyre moambue
+addressbar-quickactions-learn-more = Kuaave
 
 ## Privacy Section - Content Blocking
 
@@ -1090,6 +1095,11 @@ addon-recommendations-link = Kuaave
 collection-health-report-disabled = Pe mba’ekuaarã momarandu oñemboguéma ko ñemboheko guasúpe g̃uarã
 collection-backlogged-crash-reports-with-link = Emoneĩ { -brand-short-name } omomarandúvo jejavymeme nde rérape <a data-l10n-name="crash-reports-link">Eikuaave</a>
     .accesskey = c
+privacy-segmentation-section-header = Tembiapoite pyahu ombopya’evéva ne ñeikundaha
+privacy-segmentation-radio-off =
+    .label = Eipuru he’iháicha { -brand-product-name }
+privacy-segmentation-radio-on =
+    .label = Eike marandurenda hesa’ỹijopyrévape
 
 ## Privacy Section - Security
 ##

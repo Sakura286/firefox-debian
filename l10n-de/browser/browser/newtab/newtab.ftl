@@ -163,7 +163,7 @@ newtab-label-sponsored = { $sponsorOrSource } · Gesponsert
 # This string is used at the bottom of story cards to indicate sponsored content
 # Variables:
 #  $sponsor (String): This is the name of a sponsor
-newtab-label-sponsored-by = Gesponsert von { $sponsor }
+newtab-label-sponsored-by = Werbung von { $sponsor }
 # This string is used under the image of story cards to indicate source and time to read
 # Variables:
 #  $source (String): This is the name of a company or their domain
@@ -239,6 +239,9 @@ newtab-pocket-last-card-title = Alle Artikel gelesen
 newtab-pocket-last-card-desc = Öffnen Sie diese Seite später ein weiteres Mal, um mehr angezeigt zu bekommen.
 newtab-pocket-last-card-image =
     .alt = Alle Artikel gelesen
+# A save to Pocket button that shows over the card thumbnail on hover.
+newtab-pocket-save = Speichern
+newtab-pocket-saved = Gespeichert
 
 ## Error Fallback Content.
 ## This message and suggested action link are shown in each section of UI that fails to render.

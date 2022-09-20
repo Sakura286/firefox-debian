@@ -184,12 +184,15 @@ preferences-web-appearance-header = Weboldal megjelenése
 preferences-web-appearance-description = Egyes webhelyek az Ön beállításai alapján módosítják a színsémájukat. Válassza ki, hogy melyik színsémát szeretné használni ezeken a webhelyeken.
 preferences-web-appearance-choice-browser = A { -brand-short-name } témája
 preferences-web-appearance-choice-system = Rendszertéma
+preferences-web-appearance-choice-auto = Automatikus
 preferences-web-appearance-choice-light = Világos
 preferences-web-appearance-choice-dark = Sötét
 preferences-web-appearance-choice-tooltip-browser =
     .title = A { -brand-short-name } témabeállításainak a webhelyek hátteréhez és tartalmához igazítása.
 preferences-web-appearance-choice-tooltip-system =
     .title = A rendszerbeállítások a webhely hátteréhez és tartalmához igazítása.
+preferences-web-appearance-choice-tooltip-auto =
+    .title = Automatikusan módosíthatja a webhely hátterét és tartalmát a rendszerbeállítások és a { -brand-short-name } témája alapján.
 preferences-web-appearance-choice-tooltip-light =
     .title = Világos megjelenés használata a webhelyek hátteréhez és tartalmához.
 preferences-web-appearance-choice-tooltip-dark =
@@ -198,6 +201,8 @@ preferences-web-appearance-choice-input-browser =
     .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
 preferences-web-appearance-choice-input-system =
     .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
+preferences-web-appearance-choice-input-auto =
+    .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
     .aria-description = { preferences-web-appearance-choice-tooltip-light.title }
 preferences-web-appearance-choice-input-dark =
@@ -367,7 +372,7 @@ play-drm-content =
     .accesskey = l
 play-drm-content-learn-more = További tudnivalók
 update-application-title = { -brand-short-name } frissítések
-update-application-description = Tartsa naprakészen a { -brand-short-name }ot a legjobb teljesítmény, stabilitás és biztonság érdekében.
+update-application-description = Tartsa naprakészen a { -brand-short-name(case: "accusative") } a legjobb teljesítmény, stabilitás és biztonság érdekében.
 update-application-version = Verzió: { $version } <a data-l10n-name="learn-more">Újdonságok</a>
 update-history =
     .label = Frissítési előzmények megjelenítése…
@@ -933,7 +938,11 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = Keresőszolgáltatások
     .accesskey = K
+addressbar-locbar-quickactions-option =
+    .label = Gyors műveletek
+    .accesskey = r
 addressbar-suggestions-settings = Keresőszolgáltatás-javaslatok beállításainak módosítása
+addressbar-quickactions-learn-more = További tudnivalók
 
 ## Privacy Section - Content Blocking
 
@@ -1091,6 +1100,12 @@ addon-recommendations-link = További tudnivalók
 collection-health-report-disabled = Az adatjelentést letiltották ehhez a binárishoz
 collection-backlogged-crash-reports-with-link = Engedélyezés, hogy a { -brand-short-name } elküldje az elmaradt összeomlás-jelentéseket az Ön nevében <a data-l10n-name="crash-reports-link">További tudnivalók</a>
     .accesskey = o
+privacy-segmentation-section-header = Új funkciók, amelyek még jobbá teszik a böngészést
+privacy-segmentation-section-description = Amikor olyan funkciókat kínálunk, amelyek az Ön adatait használja, akkor a személyesebb élmény biztosítására használjuk fel:
+privacy-segmentation-radio-off =
+    .label = A{ -brand-product-name } javaslatainak használata
+privacy-segmentation-radio-on =
+    .label = Részletes információk megjelenítése
 
 ## Privacy Section - Security
 ##

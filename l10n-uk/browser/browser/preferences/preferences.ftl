@@ -187,12 +187,15 @@ preferences-web-appearance-header = Зовнішній вигляд сайту
 preferences-web-appearance-description = Деякі вебсайти адаптують свою колірну схему відповідно до ваших уподобань. Виберіть, яку колірну схему ви хочете використовувати для цих сайтів.
 preferences-web-appearance-choice-browser = Тема { -brand-short-name }
 preferences-web-appearance-choice-system = Системна тема
+preferences-web-appearance-choice-auto = Автоматично
 preferences-web-appearance-choice-light = Світла
 preferences-web-appearance-choice-dark = Темна
 preferences-web-appearance-choice-tooltip-browser =
     .title = Застосовувати налаштування теми { -brand-short-name } для тла та вмісту вебсайтів.
 preferences-web-appearance-choice-tooltip-system =
     .title = Застосовувати налаштування системи для тла та вмісту вебсайтів.
+preferences-web-appearance-choice-tooltip-auto =
+    .title = Автоматично змінювати тло і вміст вебсайту відповідно до системних налаштувань і теми { -brand-short-name }.
 preferences-web-appearance-choice-tooltip-light =
     .title = Використовувати світлий вигляд тла та вмісту вебсайтів.
 preferences-web-appearance-choice-tooltip-dark =
@@ -201,6 +204,8 @@ preferences-web-appearance-choice-input-browser =
     .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
 preferences-web-appearance-choice-input-system =
     .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
+preferences-web-appearance-choice-input-auto =
+    .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
     .aria-description = { preferences-web-appearance-choice-tooltip-light.title }
 preferences-web-appearance-choice-input-dark =
@@ -897,7 +902,7 @@ sitedata-option-block-cross-site-trackers =
 sitedata-option-block-cross-site-tracking-cookies =
     .label = Куки стеження між сайтами
 sitedata-option-block-cross-site-cookies =
-    .label = Куки стеження між сайтами та ізолювання інших кук
+    .label = Куки стеження між сайтами та ізолювання кук сторонніх сайтів
 sitedata-option-block-unvisited =
     .label = Куки з невідвіданих вебсайтів
 sitedata-option-block-all-third-party =
@@ -937,7 +942,11 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = Засоби пошуку
     .accesskey = ш
+addressbar-locbar-quickactions-option =
+    .label = Швидкі дії
+    .accesskey = Ш
 addressbar-suggestions-settings = Змінити налаштування пропозицій засобів пошуку
+addressbar-quickactions-learn-more = Докладніше
 
 ## Privacy Section - Content Blocking
 
@@ -967,11 +976,11 @@ content-blocking-etp-strict-desc = Надійніший захист, але м�
 content-blocking-etp-custom-desc = Оберіть тип стеження і скриптів для блокування.
 content-blocking-etp-blocking-desc = { -brand-short-name } блокує таке:
 content-blocking-private-windows = Стеження в приватних вікнах
-content-blocking-cross-site-cookies-in-all-windows = Куки стеження між сайтами в усіх вікнах (включно з куками стеження)
-content-blocking-cross-site-cookies-in-all-windows2 = Куки стеження між сайтами в усіх вікнах
+content-blocking-cross-site-cookies-in-all-windows = Куки сторонніх сайтів у всіх вікнах (включно з куками стеження)
+content-blocking-cross-site-cookies-in-all-windows2 = Куки сторонніх сайтів у всіх вікнах
 content-blocking-cross-site-tracking-cookies = Куки стеження між сайтами
-content-blocking-all-cross-site-cookies-private-windows = Куки стеження між сайтами у приватних вікнах
-content-blocking-cross-site-tracking-cookies-plus-isolate = Стеження між сайтами та ізолювання куків, що залишилися
+content-blocking-all-cross-site-cookies-private-windows = Куки сторонніх сайтів у приватних вікнах
+content-blocking-cross-site-tracking-cookies-plus-isolate = Куки стеження між сайтами та ізолювання решти куків
 content-blocking-social-media-trackers = Стеження соціальних мереж
 content-blocking-all-cookies = Усі куки
 content-blocking-unvisited-cookies = Куки з невідвіданих сайтів
@@ -1095,6 +1104,12 @@ addon-recommendations-link = Докладніше
 collection-health-report-disabled = Відправлення даних вимкнено для цієї конфігурації збірки
 collection-backlogged-crash-reports-with-link = Дозволити { -brand-short-name } надсилати звіти про збої від вашого імені <a data-l10n-name="crash-reports-link">Докладніше</a>
     .accesskey = м
+privacy-segmentation-section-header = Нові функції, які покращують ваш перегляд
+privacy-segmentation-section-description = Коли ми пропонуємо функції, які використовують ваші дані для кращої персоналізації браузера:
+privacy-segmentation-radio-off =
+    .label = Використовувати рекомендації { -brand-product-name }
+privacy-segmentation-radio-on =
+    .label = Показати подробиці
 
 ## Privacy Section - Security
 ##

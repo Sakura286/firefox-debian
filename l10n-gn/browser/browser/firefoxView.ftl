@@ -33,20 +33,25 @@ firefoxview-tabpickup-synctabs-description = Emoneĩ { -brand-short-name } omohe
 firefoxview-tabpickup-synctabs-learn-how = Mba’éichapa eikuaáta
 firefoxview-tabpickup-synctabs-primarybutton = Embojuehe tendayke ijurujáva
 firefoxview-tabpickup-fxa-admin-disabled-header = Nde atyguasu omboyke pe ñembojuehe
+firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } nombojuehekuaái tendayke mba’e’okakuéra pa’ũme ne ñangarekohára omboykégui ñembojuehe.
 firefoxview-tabpickup-network-offline-header = Ehecha og̃uahẽ porãpa ñanduti
+firefoxview-tabpickup-network-offline-description = Reipurúramo firewall térã proxy, ehechajey { -brand-short-name } oñemoneĩpa eikekuaa hag̃ua ñandutípe.
 firefoxview-tabpickup-network-offline-primarybutton = Eha’ãjey
 firefoxview-tabpickup-sync-error-header = Oreapañuãi rombojuehe hag̃ua
-firefoxview-tabpickup-sync-error-description = { -brand-short-name } noñe’ẽkuaái me’ẽhára ndive ko’ag̃aite. Eha’ãjey ag̃amieve.
+firefoxview-tabpickup-generic-sync-error-description = { -brand-short-name } noñe’ẽkuaái ñembojuehe me’ẽhára ndive ko’ag̃aite. Eha’ãjey ag̃amieve.
 firefoxview-tabpickup-sync-error-primarybutton = Eha’ãjey
+firefoxview-tabpickup-sync-disconnected-header = Emyandy ñembojuehe eku’ejey hag̃ua
+firefoxview-tabpickup-sync-disconnected-description = Eru hag̃ua tendayke, oñemoneĩva’erã ñembojuehe { -brand-short-name }-pe.
+firefoxview-tabpickup-sync-disconnected-primarybutton = Emyandy ñembojuehe mbohekohápe
 firefoxview-tabpickup-syncing = Eha’arõ tendayke toñembojuehe. Ndahi’aremo’ãi.
 firefoxview-mobile-promo-header = Ehecha tendayke ne pumbyry térã tabléta rupive
+firefoxview-mobile-promo-description = Ehecha hag̃ua tendayke eipuramovéva, emoñepyrũ tembiapo { -brand-product-name } iOS térã Android rupive.
 firefoxview-mobile-promo-primarybutton = Ereko { -brand-product-name } ne pumbyrýpe
 firefoxview-mobile-confirmation-header = 🎉 ¡Eguerahakuaáma!
 firefoxview-mobile-confirmation-description = Ko’ág̃a ikatu ehecha { -brand-product-name } rendayke nde tabléta térã pumbyry guive.
 firefoxview-closed-tabs-title = Oñembotyramovéva
-firefoxview-closed-tabs-collapse-button =
-    .title = Ehechauka térã eñomi tendayke rysýi embotyramóva
 firefoxview-closed-tabs-description = Embojurujajey kuatiarogue ko mba’e’okápe.
+firefoxview-closed-tabs-placeholder = <strong>Ndaipóri kuatiarogue oñembotyramóva</strong><br/>Ani ekyhyje tendayke oñembotyjeývagui. Eguerukuaajey ko’ápe.
 # refers to the last tab that was used
 firefoxview-pickup-tabs-badge = Hendyramovéva
 # Variables:
@@ -60,3 +65,8 @@ firefoxview-change-colorway-button = Emoambue sa’y ojueheguáva
 #  $intensity (String): Colorway intensity
 #  $collection (String): Colorway Collection name
 firefoxview-colorway-description = { $intensity } · { $collection }
+firefoxview-synced-tabs-placeholder = <strong>Ndaipóri gueteri jehecharã</strong><br/>Embojurujajeývo kuatiarogue { -brand-product-name } ndive ambue mba’e’okápe, ehecháta ko’ápe mba’eve’ỹre.
+firefoxview-collapse-button-show =
+    .title = Ehechauka tysýi
+firefoxview-collapse-button-hide =
+    .title = Emokañy tysýi

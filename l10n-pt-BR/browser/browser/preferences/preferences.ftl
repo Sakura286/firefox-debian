@@ -933,7 +933,11 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = Mecanismos de pesquisa
     .accesskey = a
+addressbar-locbar-quickactions-option =
+    .label = Ações rápidas
+    .accesskey = A
 addressbar-suggestions-settings = Alterar preferências de sugestões de mecanismos de pesquisa
+addressbar-quickactions-learn-more = Saiba mais
 
 ## Privacy Section - Content Blocking
 
@@ -962,7 +966,7 @@ content-blocking-etp-standard-desc = Balanceado entre proteção e desempenho. P
 content-blocking-etp-strict-desc = Proteção reforçada, mas pode atrapalhar alguns sites ou conteúdos.
 content-blocking-etp-custom-desc = Escolha que rastreadores e scripts bloquear.
 content-blocking-etp-blocking-desc = { -brand-short-name } bloqueia o seguinte:
-content-blocking-private-windows = Conteúdo de rastreamento em janelas privativas
+content-blocking-private-windows = Conteúdo com rastreamento em janelas privativas
 content-blocking-cross-site-cookies-in-all-windows = Cookies entre sites em todas as janelas (inclui cookies de rastreamento)
 content-blocking-cross-site-cookies-in-all-windows2 = Cookies entre sites em todas as janelas
 content-blocking-cross-site-tracking-cookies = Cookies de rastreamento entre sites
@@ -971,7 +975,7 @@ content-blocking-cross-site-tracking-cookies-plus-isolate = Cookies de rastreame
 content-blocking-social-media-trackers = Rastreadores de mídias sociais
 content-blocking-all-cookies = Todos os cookies
 content-blocking-unvisited-cookies = Cookies de sites não visitados
-content-blocking-all-windows-tracking-content = Conteúdo de rastreamento em todas as janelas
+content-blocking-all-windows-tracking-content = Conteúdo com rastreamento em todas as janelas
 content-blocking-all-third-party-cookies = Todos os cookies de terceiros
 content-blocking-cryptominers = Criptomineradores
 content-blocking-fingerprinters = Fingerprinters (rastreadores de identidade digital)
@@ -992,7 +996,7 @@ content-blocking-reload-tabs-button =
     .label = Recarregar todas as abas
     .accesskey = R
 content-blocking-tracking-content-label =
-    .label = Conteúdo de rastreamento
+    .label = Conteúdo com rastreamento
     .accesskey = C
 content-blocking-tracking-protection-option-all-windows =
     .label = Em todas as janelas
@@ -1091,6 +1095,12 @@ addon-recommendations-link = Saiba mais
 collection-health-report-disabled = O relatório de dados está desativado nesta configuração
 collection-backlogged-crash-reports-with-link = Permitir que o { -brand-short-name } envie, em seu nome, relatórios acumulados de falhas <a data-l10n-name="crash-reports-link">Saiba mais</a>
     .accesskey = f
+privacy-segmentation-section-header = Novos recursos que aprimoram sua navegação
+privacy-segmentation-section-description = Quando oferecemos recursos que usam seus dados para oferecer uma experiência de uso mais pessoal:
+privacy-segmentation-radio-off =
+    .label = Usar recomendações do { -brand-product-name }
+privacy-segmentation-radio-on =
+    .label = Mostrar informações detalhadas
 
 ## Privacy Section - Security
 ##

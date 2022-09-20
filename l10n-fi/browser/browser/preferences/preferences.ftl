@@ -184,12 +184,15 @@ preferences-web-appearance-header = Verkkosivuston ulkoasu
 preferences-web-appearance-description = Jotkin verkkosivustot mukauttavat värimaailmaansa valintasi mukaan. Valitse, mitä värimaailmaa haluat käyttää tällaisilla sivustoilla.
 preferences-web-appearance-choice-browser = { -brand-short-name }in teema
 preferences-web-appearance-choice-system = Järjestelmän teema
+preferences-web-appearance-choice-auto = Automaattinen
 preferences-web-appearance-choice-light = Vaalea
 preferences-web-appearance-choice-dark = Tumma
 preferences-web-appearance-choice-tooltip-browser =
     .title = Täsmää { -brand-short-name }in teema-asetukset verkkosivustojen taustalle ja sisällölle.
 preferences-web-appearance-choice-tooltip-system =
     .title = Täsmää järjestelmän asetukset verkkosivustojen taustalle ja sisällölle.
+preferences-web-appearance-choice-tooltip-auto =
+    .title = Muuta automaattisesti verkkosivustojen taustaa ja sisältöä järjestelmäasetustesi ja { -brand-short-name }-teeman perusteella.
 preferences-web-appearance-choice-tooltip-light =
     .title = Käytä vaaleaa ulkoasua verkkosivuston taustalle ja sisällölle.
 preferences-web-appearance-choice-tooltip-dark =
@@ -198,6 +201,8 @@ preferences-web-appearance-choice-input-browser =
     .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
 preferences-web-appearance-choice-input-system =
     .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
+preferences-web-appearance-choice-input-auto =
+    .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
     .aria-description = { preferences-web-appearance-choice-tooltip-light.title }
 preferences-web-appearance-choice-input-dark =
@@ -517,6 +522,7 @@ choose-bookmark =
 
 home-prefs-content-header = Firefox-aloitussivun sisältö
 home-prefs-content-description = Valitse Firefox-aloitussivulle haluamasi sisältö.
+home-prefs-content-description2 = Valitse mitä sisältöä haluat { -firefox-home-brand-name }in näytölle.
 home-prefs-search-header =
     .label = Verkkohaku
 home-prefs-shortcuts-header =
@@ -931,7 +937,11 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = hakukoneista
     .accesskey = h
+addressbar-locbar-quickactions-option =
+    .label = Pikatoiminnot
+    .accesskey = Q
 addressbar-suggestions-settings = Muuta hakukoneiden ehdotusten asetuksia
+addressbar-quickactions-learn-more = Lue lisää
 
 ## Privacy Section - Content Blocking
 
@@ -981,6 +991,7 @@ content-blocking-etp-standard-tcp-rollout-checkbox =
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Totaalinen evästesuoja eristää evästeet sivustolle, jolla olet, joten seuraimet eivät voi käyttää niitä seurantaan sivustojen välillä.
 content-blocking-etp-standard-tcp-rollout-learn-more = Lue lisää
+content-blocking-etp-standard-tcp-title = Sisältää totaalisen evästesuojan, kaikkien aikojen tehokkaimman tietosuojaominaisuuden
 content-blocking-warning-title = Huomio!
 content-blocking-and-isolating-etp-warning-description-2 = Tämä asetus saattaa aiheuttaa sen, että jotkin verkkosivustot eivät näytä sisältöä tai toimi oikein. Jos sivusto vaikuttaa rikkoutuneen, saatat haluta poistaa seurannan suojauksen käytöstä kyseisen sivuston kohdalta, jotta kaikki sisältö voidaan ladata.
 content-blocking-warning-learn-how = Lue lisää
@@ -1088,6 +1099,12 @@ addon-recommendations-link = Lue lisää
 collection-health-report-disabled = Tietojen kerääminen ei ole käytössä tässä koostamiskokoonpanossa
 collection-backlogged-crash-reports-with-link = Salli, että { -brand-short-name } lähettää lähettämättömät kaatumisraportit puolestasi <a data-l10n-name="crash-reports-link">Lue lisää</a>
     .accesskey = S
+privacy-segmentation-section-header = Uudet selaamista parantavat ominaisuudet
+privacy-segmentation-section-description = Kun tarjoamme ominaisuuksia, jotka käyttävät tietojasi aiempaa henkilökohtaisemman käyttökokemuksen tarjoamiseksi:
+privacy-segmentation-radio-off =
+    .label = Käytä { -brand-product-name }-suosituksia
+privacy-segmentation-radio-on =
+    .label = Näytä yksityiskohtaiset tiedot
 
 ## Privacy Section - Security
 ##

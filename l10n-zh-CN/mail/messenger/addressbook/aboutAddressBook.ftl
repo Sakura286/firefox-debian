@@ -91,6 +91,7 @@ about-addressbook-column-label-phonenumbers =
 about-addressbook-column-header-addresses = 地址
 about-addressbook-column-label-addresses =
     .label = { about-addressbook-column-header-addresses }
+about-addressbook-column-header-title = 职位
 about-addressbook-column-label-title =
     .label = { about-addressbook-column-header-title }
 about-addressbook-column-header-department = 部门
@@ -157,6 +158,7 @@ about-addressbook-confirm-delete-contacts =
 
 about-addressbook-placeholder-empty-book = 无联系人
 about-addressbook-placeholder-new-contact = 新建联系人
+about-addressbook-placeholder-search-only = 进行搜索后才会显示此通讯录的联系人
 about-addressbook-placeholder-searching = 正在搜索…
 about-addressbook-placeholder-no-search-results = 找不到联系人
 
@@ -170,16 +172,21 @@ about-addressbook-begin-edit-contact-button = 编辑
 about-addressbook-delete-edit-contact-button = 删除
 about-addressbook-cancel-edit-contact-button = 取消
 about-addressbook-save-edit-contact-button = 保存
+about-addressbook-add-contact-to = 添加到：
 about-addressbook-details-email-addresses-header = 电子邮件地址
 about-addressbook-details-phone-numbers-header = 手机号码
 about-addressbook-details-addresses-header = 地址
 about-addressbook-details-notes-header = 备注
 about-addressbook-details-other-info-header = 其他信息
 about-addressbook-entry-type-fax = 传真
+# Or "Mobile"
 about-addressbook-entry-type-cell = 手机
+about-addressbook-entry-type-pager = 传呼机
 about-addressbook-entry-name-birthday = 生日
 about-addressbook-entry-name-anniversary = 周年纪念
+about-addressbook-entry-name-title = 职位
 about-addressbook-entry-name-role = 角色
+about-addressbook-entry-name-organization = 公司
 about-addressbook-entry-name-website = 网站
 about-addressbook-entry-name-time-zone = 时区
 about-addressbook-unsaved-changes-prompt-title = 未保存更改

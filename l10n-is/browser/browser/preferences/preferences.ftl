@@ -184,12 +184,15 @@ preferences-web-appearance-header = Útlit vefsvæðis
 preferences-web-appearance-description = Sum vefsvæði aðlaga litastef sín að óskum þínum. Veldu hvaða litastef þú vilt nota fyrir þessi vefsvæði.
 preferences-web-appearance-choice-browser = { -brand-short-name } þema
 preferences-web-appearance-choice-system = Kerfisþema
+preferences-web-appearance-choice-auto = Sjálfvirkt
 preferences-web-appearance-choice-light = Ljóst
 preferences-web-appearance-choice-dark = Dökkt
 preferences-web-appearance-choice-tooltip-browser =
     .title = Láta bakgrunn og innihald vefsvæðisins samsvara þemastillingum { -brand-short-name }.
 preferences-web-appearance-choice-tooltip-system =
     .title = Láta bakgrunn og innihald vefsvæðisins samsvara kerfisstillingum þínum.
+preferences-web-appearance-choice-tooltip-auto =
+    .title = Breyta sjálfvirkt bakgrunni og útliti efnis á vefsvæðum byggt á kerfisstillingum þínum og { -brand-short-name } þema.
 preferences-web-appearance-choice-tooltip-light =
     .title = Nota ljóst útlit fyrir bakgrunn og efni vefsvæðisins.
 preferences-web-appearance-choice-tooltip-dark =
@@ -198,6 +201,8 @@ preferences-web-appearance-choice-input-browser =
     .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
 preferences-web-appearance-choice-input-system =
     .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
+preferences-web-appearance-choice-input-auto =
+    .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
     .aria-description = { preferences-web-appearance-choice-tooltip-light.title }
 preferences-web-appearance-choice-input-dark =
@@ -933,7 +938,11 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = Leitarvélar
     .accesskey = a
+addressbar-locbar-quickactions-option =
+    .label = Flýtiaðgerðir
+    .accesskey = g
 addressbar-suggestions-settings = Breyta stillingum fyrir ábendingar leitarvéla
+addressbar-quickactions-learn-more = Kanna nánar
 
 ## Privacy Section - Content Blocking
 
@@ -1091,6 +1100,12 @@ addon-recommendations-link = Fræðast meira
 collection-health-report-disabled = Gagnaskýrslur eru óvirkar í þessari útgáfu
 collection-backlogged-crash-reports-with-link = Leyfa { -brand-short-name } að senda bakraktar hrunskýrslur fyrir þína hönd <a data-l10n-name="crash-reports-link">Frekari upplýsingar</a>
     .accesskey = y
+privacy-segmentation-section-header = Nýir eiginleikar sem bæta vafrið þitt
+privacy-segmentation-section-description = Þegar við bjóðum upp á eiginleika sem nota gögnin þín til að veita þér persónulegri upplifun:
+privacy-segmentation-radio-off =
+    .label = Nota ráðleggingar frá { -brand-product-name }
+privacy-segmentation-radio-on =
+    .label = Sýna nánari upplýsingar
 
 ## Privacy Section - Security
 ##

@@ -243,7 +243,7 @@ preferences-zoom-text-only =
     .label = Chwyddo testun yn unig
     .accesskey = t
 language-header = Iaith
-choose-language-description = Dewis eich dewis iaith i ddangos tudalennau
+choose-language-description = Dewiswch eich dewis o iaith i ddangos tudalennau
 choose-button =
     .label = Dewis…
     .accesskey = D
@@ -292,7 +292,7 @@ download-always-ask-where =
     .label = Gofyn i mi lle i gadw ffeiliau
     .accesskey = G
 applications-header = Rhaglenni
-applications-description = Dewis sut mae { -brand-short-name } yn trin y ffeiliau rydych wedi eu llwytho i lawr o'r We neu'r rhaglenni rydych yn eu defnyddio wrth bori.
+applications-description = Dewiswch sut mae { -brand-short-name } yn trin y ffeiliau rydych wedi eu llwytho i lawr o'r we neu'r rhaglenni rydych yn eu defnyddio wrth bori.
 applications-filter =
     .placeholder = Chwilio'r mathau o ffeil neu raglenni
 applications-type-column =
@@ -379,7 +379,7 @@ play-drm-content =
     .accesskey = C
 play-drm-content-learn-more = Dysgu rhagor
 update-application-title = Diweddariadau { -brand-short-name }
-update-application-description = Cadw { -brand-short-name } yn gyfredol am y perfformiad, y sefydlogrwydd a'r diogelwch gorau.
+update-application-description = Cadwch { -brand-short-name } yn gyfredol am y perfformiad, y sefydlogrwydd a'r diogelwch gorau.
 update-application-version = Fersiwn { $version } <a data-l10n-name="learn-more">Beth sy'n newydd</a>
 update-history =
     .label = Dangos Hanes Diweddaru…
@@ -480,7 +480,7 @@ browsing-cfr-recommendations-learn-more = Dysgu Rhagor
 ## General Section - Proxy
 
 network-settings-title = Gosodiadau Rhwydwaith
-network-proxy-connection-description = Ffurfweddu sut mae { -brand-short-name } yn cysylltu â'r rhyngrwyd.
+network-proxy-connection-description = Ffurfweddwch sut mae { -brand-short-name } yn cysylltu â'r rhyngrwyd.
 network-proxy-connection-learn-more = Dysgu rhagor
 network-proxy-connection-settings =
     .label = Gosodiadau…
@@ -489,7 +489,7 @@ network-proxy-connection-settings =
 ## Home Section
 
 home-new-windows-tabs-header = Ffenestri a Thabiau Newydd
-home-new-windows-tabs-description2 = Dewis beth fyddwch yn ei weld wrth i chi agor eich tudalen cartref, ffenestri newydd a thabiau newydd.
+home-new-windows-tabs-description2 = Dewiswch beth fyddwch yn ei weld wrth i chi agor eich tudalen cartref, ffenestri newydd a thabiau newydd.
 
 ## Home Section - Home Page Customization
 
@@ -596,7 +596,7 @@ search-separate-default-engine =
     .label = Defnyddio'r peiriant chwilio hwn mewn Ffenestri Preifat
     .accesskey = D
 search-suggestions-header = Awgrymiadau Chwilio
-search-suggestions-desc = Dewis sut mae awgrymiadau gan beiriannau chwilio yn ymddangos.
+search-suggestions-desc = Dewiswch sut fydd awgrymiadau gan beiriannau chwilio yn ymddangos.
 search-suggestions-option =
     .label = Darparu awgrymiadau chwilio
     .accesskey = c
@@ -615,7 +615,7 @@ search-show-suggestions-private-windows =
 suggestions-addressbar-settings-generic2 = Newid dewisiadau awgrymiadau eraill y bar cyfeiriad
 search-suggestions-cant-show = Ni fydd awgrymiadau chwilio'n cael eu dangos yn y bar lleoliad gan eich bod wedi ffurfweddu { -brand-short-name } i byth cofio hanes.
 search-one-click-header2 = Chwilio'r Llwybrau Byr
-search-one-click-desc = Dewis peiriant chwilio arall sy'n ymddangos o dan y bar cyfeiriad a'r bar chwilio pan fyddwch yn cychwyn allweddair.
+search-one-click-desc = Dewiswch beiriant chwilio arall sy'n ymddangos o dan y bar cyfeiriad a'r bar chwilio pan fyddwch yn cychwyn allweddair.
 search-choose-engine-column =
     .label = Peiriannau Chwilio
 search-choose-keyword-column =
@@ -949,7 +949,11 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = Peiriannau chwilio
     .accesskey = P
+addressbar-locbar-quickactions-option =
+    .label = Gweithredoedd cyflym
+    .accesskey = c
 addressbar-suggestions-settings = Newid dewisiadau am awgrymiadau peiriannau chwilio
+addressbar-quickactions-learn-more = Dysgu rhagor
 
 ## Privacy Section - Content Blocking
 
@@ -1107,6 +1111,12 @@ addon-recommendations-link = Dysgu rhagor
 collection-health-report-disabled = Mae adrodd ar ddata wedi ei analluogi ar gyfer ffurfweddiad yr adeiledd hwn
 collection-backlogged-crash-reports-with-link = Caniatáu i { -brand-short-name } anfon adroddiadau chwalu sydd wedi'u crynhoi ar eich rhan <a data-l10n-name="crash-reports-link">Dysgu rhagor</a>
     .accesskey = C
+privacy-segmentation-section-header = Nodweddion newydd sy'n gwella eich pori
+privacy-segmentation-section-description = Pan fyddwn yn cynnig nodweddion sy'n defnyddio'ch data i roi profiad mwy personol i chi:
+privacy-segmentation-radio-off =
+    .label = Defnyddio argymhellion { -brand-product-name }
+privacy-segmentation-radio-on =
+    .label = Dangos gwybodaeth fanwl
 
 ## Privacy Section - Security
 ##

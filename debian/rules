@@ -24,7 +24,7 @@ SYSTEM_LIBS = zlib ffi
 ifeq (,$(filter stretch buster bullseye,$(DIST)))
 SYSTEM_LIBS += nspr nss
 endif
-ifeq (,$(filter stretch,$(DIST)))
+ifeq (,$(filter stretch buster,$(DIST)))
 SYSTEM_LIBS += libevent
 endif
 ifeq (,$(filter stretch buster,$(DIST)))

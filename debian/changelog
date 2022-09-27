@@ -1,3 +1,9 @@
+firefox (105.0.1-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 28 Sep 2022 07:40:44 +0900
+
 firefox (105.0-1) unstable; urgency=medium
 
   * New upstream release.

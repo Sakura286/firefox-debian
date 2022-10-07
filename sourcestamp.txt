@@ -1,2 +1,2 @@
-20221003135607
-https://hg.mozilla.org/releases/mozilla-release/rev/60bc76fb1d4221756c8e8d29c9b0d8e933372f8b
+20221007134813
+https://hg.mozilla.org/releases/mozilla-release/rev/5a2af3ed86a64618b34bde6f427f2132b13f6bed

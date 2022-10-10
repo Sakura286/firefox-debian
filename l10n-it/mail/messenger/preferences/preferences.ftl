@@ -467,6 +467,10 @@ mark-read-no-delay =
     .label = immediatamente dopo averlo mostrato
     .accesskey = o
 
+view-attachments-inline =
+    .label = Visualizza gli allegati in linea
+    .accesskey = e
+
 ## Note: This will concatenate to "After displaying for [___] seconds",
 ## using (mark-read-delay) and a number (seconds-label).
 
@@ -901,8 +905,6 @@ no-preview-description = Questo tema non è valido o in questo momento non è di
 chat-variant-label =
     .value = Variante:
     .accesskey = V
-
-## Preferences UI Search Results
 
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible

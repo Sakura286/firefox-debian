@@ -46,6 +46,10 @@ places-library =
     .title = Library
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = Library
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = सङ्गठित गर्नुहोस्
     .tooltiptext = आफ्नो पुस्तकचिनोहरू सङ्गठित गर्नुहोस्

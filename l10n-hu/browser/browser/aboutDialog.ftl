@@ -16,7 +16,7 @@ update-updateButton =
     .accesskey = R
 
 update-checkingForUpdates = Frissítések keresése…
-update-downloading = <img data-l10n-name="icon"/>Frissítés letöltése — <label data-l10n-name="download-status"/>
+update-downloading = <img data-l10n-name="icon"/>Frissítés letöltése – <label data-l10n-name="download-status"/>
 update-downloading-message = Frissítés letöltése – <label data-l10n-name="download-status"/>
 update-applying = Frissítés alkalmazása…
 

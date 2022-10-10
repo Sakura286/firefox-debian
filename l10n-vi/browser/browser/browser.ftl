@@ -77,6 +77,7 @@ browser-main-window-mac-window-titles =
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
 private-browsing-shortcut-text = { -brand-short-name } duyệt web riêng tư
+private-browsing-shortcut-text-2 = { -brand-shortcut-name } duyệt web riêng tư
 
 ##
 
@@ -267,9 +268,6 @@ search-one-offs-actions =
     .tooltiptext = Hành động ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -325,6 +323,9 @@ quickactions-cmd-update = cập nhật, cap nhat
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Xem mã nguồn
 quickactions-cmd-viewsource = xem mã nguồn, xem nguồn, nguồn, xem ma nguon, xem nguon, nguon
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Tìm hiểu thêm về Hành động nhanh
 
 ## Bookmark Panel
 
@@ -478,6 +479,9 @@ popup-select-microphone-icon =
     .tooltiptext = Micrô
 popup-select-speaker-icon =
     .tooltiptext = Loa
+popup-select-window-or-screen =
+    .label = Cửa sổ hoặc màn hình:
+    .accesskey = W
 popup-all-windows-shared = Tất cả các cửa sổ trên màn hình sẽ được chia sẻ.
 popup-screen-sharing-block =
     .label = Chặn
@@ -499,6 +503,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = Để sử dụng phím tắt F12, trước tiên hãy mở DevTools thông qua menu Nhà phát triển Web.
+enable-devtools-popup-description2 = Để sử dụng phím tắt F12, trước tiên hãy mở Công cụ phát triển web qua menu Công cụ trình duyệt.
 
 ## URL Bar
 

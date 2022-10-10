@@ -132,6 +132,10 @@ places-library =
     .title = Knihovna stránek
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = Knihovna stránek
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = Správa
     .tooltiptext = Umožní správu záložek

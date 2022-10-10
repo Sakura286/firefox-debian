@@ -220,7 +220,7 @@ about-debugging-browser-version-too-old = O navegador ligado tem uma versão ant
 
 # Dedicated message for a backward compatibility issue that occurs when connecting:
 # from Fx 70+ to the old Firefox for Android (aka Fennec) which uses Fx 68.
-about-debugging-browser-version-too-old-fennec = Esta versão do Firefox não pode depurar o Firefox para Android (68). Nós recomendamos a instalação do Firefox Nightly para Android no seu telefone para fazer testes. <a>Mais detalhes</a>
+about-debugging-browser-version-too-old-fennec = Esta versão do Firefox não pode depurar o Firefox para Android (68). Nós recomendamos a instalação do Firefox Nightly para Android no seu telemóvel para fazer testes. <a>Mais detalhes</a>
 
 # This string is displayed in the runtime page if the remote browser version is too recent.
 # "Troubleshooting" link points to https://firefox-source-docs.mozilla.org/devtools-user/about_colon_debugging/

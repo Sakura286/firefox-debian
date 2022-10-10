@@ -233,6 +233,7 @@ preferences-web-appearance-description = Niykere strōny przipasowujōm swoje sc
 
 preferences-web-appearance-choice-browser = Motyw aplikacyji { -brand-short-name }
 preferences-web-appearance-choice-system = Motyw systymu
+
 preferences-web-appearance-choice-light = Jasny
 preferences-web-appearance-choice-dark = Ćmawy
 
@@ -240,6 +241,7 @@ preferences-web-appearance-choice-tooltip-browser =
     .title = Przipasuj sztalōnki motywu aplikacyje { -brand-short-name } do zadku i zawartości strōny.
 preferences-web-appearance-choice-tooltip-system =
     .title = Przipasuj sztalōnki motywu aplikacyje do zadku i zawartości strōny.
+
 preferences-web-appearance-choice-tooltip-light =
     .title = Używej jasnego wyglōndu zadku i zawartości strōn.
 preferences-web-appearance-choice-tooltip-dark =
@@ -340,10 +342,6 @@ check-user-spelling =
 files-and-applications-title = Zbiory i aplikacyje
 
 download-header = Pobrania
-
-download-save-to =
-    .label = Spamiyntuj zbiory do
-    .accesskey = v
 
 download-save-where = Spamiyntuj zbiory do
     .accesskey = v
@@ -907,6 +905,14 @@ sync-choose-what-to-sync-dialog =
     .buttonlabelextra2 = Rozłōncz…
     .buttonaccesskeyextra2 = R
 
+sync-choose-what-to-sync-dialog2 =
+    .title = Ôbier, co synchrōnizować
+    .style = min-width: 36em; min-height: 35em;
+    .buttonlabelaccept = Spamiyntej zmiany
+    .buttonaccesskeyaccept = S
+    .buttonlabelextra2 = Rozłōncz…
+    .buttonaccesskeyextra2 = R
+
 sync-engine-bookmarks =
     .label = Zokłodki
     .accesskey = k
@@ -1422,8 +1428,3 @@ httpsonly-radio-disabled =
 desktop-folder-name = Biōrko
 downloads-folder-name = Pobrania
 choose-download-folder-title = Ôbier katalog na pobrane zbiory:
-
-# Variables:
-#   $service-name (String) - Name of a cloud storage provider like Dropbox, Google Drive, etc...
-save-files-to-cloud-storage =
-    .label = Spamiyntuj zbiory do { $service-name }

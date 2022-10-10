@@ -77,6 +77,7 @@ browser-main-window-mac-window-titles =
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
 private-browsing-shortcut-text = Huliðsvafur { -brand-short-name }
+private-browsing-shortcut-text-2 = Huliðsvafur { -brand-shortcut-name }
 
 ##
 
@@ -267,9 +268,6 @@ search-one-offs-actions =
     .tooltiptext = Aðgerðir ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -325,6 +323,9 @@ quickactions-cmd-update = uppfærsla
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Skoða frumkóða
 quickactions-cmd-viewsource = skoða frumkóða, frumkóði
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Fræðast meira um flýtiaðgerðir
 
 ## Bookmark Panel
 
@@ -485,6 +486,9 @@ popup-select-microphone-icon =
     .tooltiptext = Hljóðnemi
 popup-select-speaker-icon =
     .tooltiptext = Hátalarar
+popup-select-window-or-screen =
+    .label = Gluggi eða skjár:
+    .accesskey = W
 popup-all-windows-shared = Öllum sýnilegum gluggum á skjánum verður deilt.
 popup-screen-sharing-block =
     .label = Loka á
@@ -506,6 +510,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = Til að nota F12 flýtileiðina skaltu fyrst opna DevTools í gegnum valmyndina fyrir vefhönnuði.
+enable-devtools-popup-description2 = Til að nota F12 flýtileiðina skaltu fyrst opna DevTools í gegnum valmyndina fyrir vafraverkfærin.
 
 ## URL Bar
 

@@ -164,6 +164,7 @@ media-device-channels = Channels
 media-device-rate = Rate
 media-device-latency = Latency
 media-capabilities-title = Media Capabilities
+media-codec-support-info = Codec Support Information
 # List all the entries of the database.
 media-capabilities-enumerate = Enumerate database
 
@@ -352,7 +353,6 @@ fission-status-experiment-treatment = Enabled by experiment
 fission-status-disabled-by-e10s-env = Disabled by environment
 fission-status-enabled-by-env = Enabled by environment
 fission-status-disabled-by-env = Disabled by environment
-fission-status-disabled-by-safe-mode = Disabled by safe mode
 fission-status-enabled-by-default = Enabled by default
 fission-status-disabled-by-default = Disabled by default
 fission-status-enabled-by-user-pref = Enabled by user

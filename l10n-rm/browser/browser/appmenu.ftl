@@ -216,6 +216,11 @@ profiler-popup-presets-networking-description = Preselecziun per examinar sbagls
 profiler-popup-presets-networking-label =
     .label = Rait
 
+profiler-popup-presets-power-description = Preselecziun per examinar sbagls en connex cun il consum d'energia en { -brand-shorter-name }, cun pauc overhead.
+# "Power" is used in the sense of energy (electricity used by the computer).
+profiler-popup-presets-power-label =
+    .label = Energia
+
 profiler-popup-presets-custom-label =
     .label = Persunalisà
 

@@ -14,6 +14,10 @@ colors-dialog =
     .title = Colori
     .style = width: 42em
 
+colors-dialog2 =
+    .title = Colori
+    .style = min-width: 42em
+
 colors-close-key =
     .key = w
 

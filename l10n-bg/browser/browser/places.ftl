@@ -115,6 +115,10 @@ places-library =
     .title = Библиотека
     .style = width:800px; height:500px;
 
+places-library2 =
+    .title = Библиотека
+    .style = min-width:800px; min-height:500px;
+
 places-organize-button =
     .label = Подреждане
     .tooltiptext = Подреждане на отметки

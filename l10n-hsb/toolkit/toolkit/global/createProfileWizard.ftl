@@ -6,12 +6,22 @@ create-profile-window =
     .title = Asistent za založenje profilow
     .style = width: 45em; height: 32em;
 
+create-profile-window2 =
+    .title = Asistent za založenje profilow
+    .style = min-width: 45em; min-height: 32em;
+
 ## First wizard page
 
 create-profile-first-page-header =
     { PLATFORM() ->
         [macos] Zawod
        *[other] Witajće do { create-profile-window.title }
+    }
+
+create-profile-first-page-header2 =
+    { PLATFORM() ->
+        [macos] Zawod
+       *[other] Witajće do { create-profile-window2.title }
     }
 
 profile-creation-explanation-1 = { -brand-short-name } składuje informacije wo wašich nastajenjach a preferencach we wašim wosobinskim profilu.
@@ -32,6 +42,12 @@ create-profile-last-page-header =
     { PLATFORM() ->
         [macos] Zakónčenje
        *[other] { create-profile-window.title } dokónčić
+    }
+
+create-profile-last-page-header2 =
+    { PLATFORM() ->
+        [macos] Zakónčenje
+       *[other] { create-profile-window2.title } dokónčić
     }
 
 profile-creation-intro = Jeli wjacore profile založujeće, móžeće je z profilowymi mjenami rozeznawać. Móžeće tu podate abo swoje mjeno wužiwać.

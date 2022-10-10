@@ -77,6 +77,7 @@ browser-main-window-mac-window-titles =
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
 private-browsing-shortcut-text = { -brand-short-name } පෞද්. පිරික්සුම
+private-browsing-shortcut-text-2 = { -brand-shortcut-name } පෞද්. පිරික්සුම
 
 ##
 
@@ -117,6 +118,8 @@ urlbar-translated-notification-anchor =
     .tooltiptext = පිටු පරිවර්තනය කළමනාකරණය
 urlbar-plugins-notification-anchor =
     .tooltiptext = පේනු භාවිතය කළමනාකරණය
+urlbar-web-rtc-share-devices-notification-anchor =
+    .tooltiptext = අඩවිය සමඟ රූගතය හා/හෝ ශබ්දවාහිනිය බෙදා ගැනීම කළමනාකරණය
 # "Speakers" is used in a general sense that might include headphones or
 # another audio output connection.
 urlbar-web-rtc-share-speaker-notification-anchor =
@@ -162,6 +165,8 @@ urlbar-xr-blocked =
     .tooltiptext = ඔබ මෙම අඩවිය සඳහා අතථ්‍ය යථාර්ථ උපාංග ප්‍රවේශය අවහිර කර ඇත.
 urlbar-web-notifications-blocked =
     .tooltiptext = ඔබ මෙම අඩවිය සඳහා දැනුම්දීම් අවහිර කර ඇත.
+urlbar-camera-blocked =
+    .tooltiptext = ඔබ මෙම අඩවියට ඔබගේ රූගතය අවහිර කර ඇත.
 urlbar-microphone-blocked =
     .tooltiptext = ඔබ මෙම අඩවියට ඔබගේ ශබ්දවාහිනිය අවහිර කර ඇත.
 urlbar-screen-blocked =
@@ -259,9 +264,6 @@ search-one-offs-actions =
     .tooltiptext = ක්‍රියාමාර්ග ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -283,6 +285,7 @@ quickactions-extensions = දිගු කළමනාකරණය
 quickactions-cmd-extensions = දිගු
 # Opens the devtools web inspector
 quickactions-inspector = සෝදිසිය අරින්න
+quickactions-cmd-inspector = සෝදිසිකරු, සං.මෙවලම්
 # Opens about:logins
 quickactions-logins = පිවිසුම් බලන්න
 quickactions-cmd-logins = පිවිසුම්, මුරපද
@@ -316,6 +319,9 @@ quickactions-cmd-update = යාවත්කාල
 # Opens the view-source UI with current pages source
 quickactions-viewsource = මූලාශ්‍රය පෙන්වන්න
 quickactions-cmd-viewsource = මූලාශ්‍රය බලන්න, මූලාශ්‍රය
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = ඉක්මන් ක්‍රියාමාර්ග ගැන තව දැනගන්න
 
 ## Bookmark Panel
 
@@ -434,12 +440,28 @@ browser-tab-audio-pip = ඡායාරූපයෙන්-ඡායාරූප�
 ## Variables:
 ##  $count (number): number of affected tabs
 
+browser-tab-mute =
+    { $count ->
+        [1] පටිත්ත නිහඬව
+       *[other] පටිති { $count } ක් නිහඬව
+    }
+browser-tab-unmute =
+    { $count ->
+        [1] පටිත්ත නොනිහඬව
+       *[other] පටිති { $count } ක් නොනිහඬව
+    }
+browser-tab-unblock =
+    { $count ->
+        [1] පටිත්ත වාදනය
+       *[other] පටිති { $count } ක් වාදනය
+    }
 
 ## Bookmarks toolbar items
 
 browser-import-button2 =
     .label = පොත්යොමු ආයාතය...
     .tooltiptext = අන් අතිරික්සුවකින් පොත්යොමු { -brand-short-name } වෙත ආයාත කරන්න
+bookmarks-toolbar-empty-message = පොත්යොමු මෙවලම් තීරුවේ ඔබගේ පොත්යොමු තැබීමෙන් ඉක්මනින් ප්‍රවේශ වන්න. <a data-l10n-name="manage-bookmarks">පොත්යොමු කළමනාකරණය …</a>
 
 ## WebRTC Pop-up notifications
 
@@ -455,6 +477,9 @@ popup-select-microphone-icon =
     .tooltiptext = ශබ්දවාහිනිය
 popup-select-speaker-icon =
     .tooltiptext = විකාශක
+popup-select-window-or-screen =
+    .label = කවුළුව හෝ තිරය:
+    .accesskey = W
 popup-all-windows-shared = ඔබගේ තිරයේ දිස්වන සියළුම කවුළු බෙදා ගනු ඇත.
 popup-screen-sharing-block =
     .label = අවහිර
@@ -626,6 +651,11 @@ pointerlock-warning-no-domain = මෙම ලේඛනයට ඔබගේ ඊත
 
 ## Subframe crash notification
 
+crashed-subframe-message = <strong>මෙම පිටුවේ කොටසක් බිඳ වැටුණි.</strong> මෙම ගැටළුව පිළිබඳව { -brand-product-name } වෙත වාර්තාවක් යොමු කිරීමෙන් ඉක්මනින් විසඳා ගැනීමට හැකිවනු ඇත.
+# The string for crashed-subframe-title.title should match crashed-subframe-message,
+# but without any markup.
+crashed-subframe-title =
+    .title = මෙම පිටුවේ කොටසක් බිඳ වැටුණි. මෙම ගැටළුව පිළිබඳව { -brand-product-name } වෙත වාර්තාවක් යොමු කිරීමෙන් ඉක්මනින් විසඳා ගැනීමට හැකිවනු ඇත.
 crashed-subframe-learnmore-link =
     .value = තව දැනගන්න
 crashed-subframe-submit =
@@ -714,6 +744,9 @@ save-to-pocket-button =
 
 ## Repair text encoding toolbar button
 
+repair-text-encoding-button =
+    .label = පෙළ ආකේතනය අලුත්වැඩියාව
+    .tooltiptext = පිටුවේ අන්තර්ගතයෙන් නිවරදි පෙළ ආකේතනය අනුමාන කරන්න
 
 ## Customize Toolbar Buttons
 
@@ -755,6 +788,7 @@ toolbar-button-new-private-window =
 
 ## EME notification panel
 
+eme-notifications-drm-content-playing = මෙම වියමන අඩවියෙහි තිබෙන ඇතැම් හඬපට හෝ දෘශ්‍යක සඳහා DRM මෘදුකාංග භාවිතා කරන නිසා { -brand-short-name } හරහා ඔබට එය සමඟ කළ හැකි දෑ සීමා විය හැකිය.
 eme-notifications-drm-content-playing-manage = සැකසුම් අරින්න
 eme-notifications-drm-content-playing-manage-accesskey = M
 eme-notifications-drm-content-playing-dismiss = ඉවතලන්න

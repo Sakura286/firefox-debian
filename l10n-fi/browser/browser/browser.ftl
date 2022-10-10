@@ -77,6 +77,7 @@ browser-main-window-mac-window-titles =
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
 private-browsing-shortcut-text = { -brand-short-name } Yksityinen selaus
+private-browsing-shortcut-text-2 = { -brand-shortcut-name } - Yksityinen selaus
 
 ##
 
@@ -267,9 +268,6 @@ search-one-offs-actions =
     .tooltiptext = Toiminnot ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -289,6 +287,8 @@ quickactions-cmd-downloads = lataukset
 # Opens about:addons page in the extensions section
 quickactions-extensions = Hallitse laajennuksia
 quickactions-cmd-extensions = laajennukset
+# Opens the devtools web inspector
+quickactions-inspector = Avaa Inspector
 quickactions-cmd-inspector = tarkastaja, inspector, devtools
 # Opens about:logins
 quickactions-logins = Näytä kirjautumistiedot
@@ -302,8 +302,11 @@ quickactions-cmd-print = tulosta
 # Opens a new private browsing window
 quickactions-private = Avaa yksityinen selausikkuna
 quickactions-cmd-private = yksityinen selaus
+# Opens a SUMO article explaining how to refresh
+quickactions-refresh = Palauta { -brand-short-name } uudenveroiseksi
 # Restarts the browser
 quickactions-restart = Käynnistä { -brand-short-name } uudelleen
+quickactions-cmd-restart = käynnistä uudelleen
 # Opens the screenshot tool
 quickactions-screenshot2 = Ota kuvakaappaus
 quickactions-cmd-screenshot = kuvakaappaus
@@ -315,9 +318,13 @@ quickactions-themes = Hallitse teemoja
 quickactions-cmd-themes = teemat
 # Opens a SUMO article explaining how to update the browser
 quickactions-update = Päivitä { -brand-short-name }
+quickactions-cmd-update = päivitä
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Näytä lähdekoodi
 quickactions-cmd-viewsource = näytä lähde, lähdekoodi
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Lue lisää pikatoiminnoista
 
 ## Bookmark Panel
 
@@ -476,6 +483,9 @@ popup-select-microphone-icon =
     .tooltiptext = Mikrofoni
 popup-select-speaker-icon =
     .tooltiptext = Kaiuttimet
+popup-select-window-or-screen =
+    .label = Ikkuna tai näyttö:
+    .accesskey = I
 popup-all-windows-shared = Kaikki näkyvissä olevat ikkunat jaetaan.
 popup-screen-sharing-block =
     .label = Estä

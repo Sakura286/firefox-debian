@@ -77,6 +77,7 @@ browser-main-window-mac-window-titles =
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
 private-browsing-shortcut-text = Navegación privada con { -brand-short-name }
+private-browsing-shortcut-text-2 = Navegación privada con { -brand-shortcut-name }
 
 ##
 
@@ -267,9 +268,6 @@ search-one-offs-actions =
     .tooltiptext = Acciones ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -325,6 +323,9 @@ quickactions-cmd-update = actualización
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Ver fuente
 quickactions-cmd-viewsource = ver fuente, fuente
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Aprender más sobre las acciones rápidas
 
 ## Bookmark Panel
 
@@ -485,6 +486,9 @@ popup-select-microphone-icon =
     .tooltiptext = Micrófono
 popup-select-speaker-icon =
     .tooltiptext = Salida de audio
+popup-select-window-or-screen =
+    .label = Ventana o pantalla:
+    .accesskey = V
 popup-all-windows-shared = Todas las ventanas visibles en tu pantalla serán compartidas.
 popup-screen-sharing-block =
     .label = Bloquear
@@ -506,6 +510,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = Para usar el acceso directo F12, primero abre las herramientas de desarrollo a través del menú Desarrollador web.
+enable-devtools-popup-description2 = Para usar el atajo F12, primero abre las Herramientas de desarrollador a través del menú de herramientas del navegador.
 
 ## URL Bar
 

@@ -16,8 +16,6 @@ change-password-old = Şu anki parola:
 change-password-new = Yeni parola:
 change-password-reenter = Yeni parola (tekrar):
 
-## Reset Password dialog
-
 pippki-failed-pw-change = Parola değiştirilemedi.
 pippki-incorrect-pw = Mevcut parolanızı doğru şekilde girmediniz. Lütfen tekrar deneyin.
 pippki-pw-change-ok = Parola başarıyla değiştirildi.
@@ -33,9 +31,12 @@ pippki-pw-change2empty-in-fips-mode = Şu anda FIPS kipindesiniz. FIPS için bo�
 reset-primary-password-window =
     .title = Ana parolayı sıfırla
     .style = width: 40em
+
+reset-primary-password-window2 =
+    .title = Ana parolayı sıfırla
+    .style = min-width: 40em
 reset-password-button-label =
     .label = Sıfırla
-
 reset-primary-password-text = Ana parolanızı sıfırlarsanız tüm kayıtlı web ve e-posta parolalarınız, kişisel sertifikalarınız ve özel anahtarlarınız silinecektir. Ana parolanızı sıfırlamak istediğinizden emin misiniz?
 
 pippki-reset-password-confirmation-title = Ana Parolayı Sıfırla
@@ -46,6 +47,10 @@ pippki-reset-password-confirmation-message = Ana parolanız sıfırlandı.
 download-cert-window =
     .title = Sertifika indiriliyor
     .style = width: 46em
+
+download-cert-window2 =
+    .title = Sertifika indiriliyor
+    .style = min-width: 46em
 download-cert-message = Yeni bir Sertifika Makamına (CA) güvenmeniz istendi.
 download-cert-trust-ssl =
     .label = Web sitelerini tanımlamak için bu CA'ya güven.

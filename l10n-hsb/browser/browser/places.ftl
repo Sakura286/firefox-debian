@@ -134,6 +134,10 @@ places-library =
     .title = Biblioteka
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = Biblioteka
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = Organizować
     .tooltiptext = Waše zapołožki organizować

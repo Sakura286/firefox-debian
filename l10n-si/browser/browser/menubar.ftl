@@ -38,9 +38,11 @@ menu-quit =
             [windows] x
            *[other] Q
         }
+
 # This menu-quit-mac string is only used on macOS.
 menu-quit-mac =
     .label = { -brand-shorter-name } වෙතින් ඉවත් වන්න
+
 menu-about =
     .label = { -brand-shorter-name } පිළිබඳව
     .accesskey = A
@@ -53,6 +55,9 @@ menu-file =
 menu-file-new-tab =
     .label = නව පටිත්ත
     .accesskey = T
+menu-file-new-container-tab =
+    .label = නව පටිති අඩංගුව
+    .accesskey = b
 menu-file-new-window =
     .label = නව කවුළුව
     .accesskey = N
@@ -157,6 +162,9 @@ menu-view-page-style-no-style =
 menu-view-page-basic-style =
     .label = පිටුවේ මූලික ශෛලිය
     .accesskey = B
+menu-view-repair-text-encoding =
+    .label = පෙළ ආකේතනය අලුත්වැඩියාව
+    .accesskey = c
 
 ## These should match what Safari and other Apple applications
 ## use on macOS.
@@ -176,6 +184,9 @@ menu-view-full-screen =
 menu-view-show-all-tabs =
     .label = සියළු පටිති පෙන්වන්න
     .accesskey = A
+menu-view-bidi-switch-page-direction =
+    .label = පිටුවේ දිශාව මාරුව
+    .accesskey = D
 
 ## History Menu
 

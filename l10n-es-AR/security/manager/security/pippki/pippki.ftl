@@ -31,6 +31,10 @@ pippki-pw-change2empty-in-fips-mode = En este momento está en modo FIPS. FIPS r
 reset-primary-password-window =
     .title = Restablecer la contraseña maestra
     .style = width: 40em
+
+reset-primary-password-window2 =
+    .title = Restablecer la contraseña maestra
+    .style = min-width: 40em
 reset-password-button-label =
     .label = Restablecer
 reset-primary-password-text = Si restablece su contraseña maestra, todas las contraseñas de webs y de correo electrónico, certificados personales y llaves privadas almacenados serán olvidadas. ¿Está seguro de que quiere restablecer su contraseña maestra?
@@ -43,6 +47,10 @@ pippki-reset-password-confirmation-message = Se restableció su contraseña maes
 download-cert-window =
     .title = Descargar certificado
     .style = width: 46em
+
+download-cert-window2 =
+    .title = Descargar certificado
+    .style = min-width: 46em
 download-cert-message = Se le ha pedido que confíe en una nueva autoridad de certificación (CA).
 download-cert-trust-ssl =
     .label = Confiar en esta CA para identificar sitios web.

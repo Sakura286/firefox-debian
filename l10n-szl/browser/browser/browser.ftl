@@ -267,9 +267,6 @@ search-one-offs-actions =
     .tooltiptext = Akcyje ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -489,6 +486,9 @@ popup-select-microphone-icon =
     .tooltiptext = Mikrofōn
 popup-select-speaker-icon =
     .tooltiptext = Głośniki
+popup-select-window-or-screen =
+    .label = Ôkno abo ekran:
+    .accesskey = O
 popup-all-windows-shared = Wszyske ôkna widziane na ekranie bydōm udostympniōne.
 popup-screen-sharing-block =
     .label = Szperuj

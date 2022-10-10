@@ -12,25 +12,33 @@ cfr-doorhanger-feature-heading = תכונה מומלצת
 
 cfr-doorhanger-extension-sumo-link =
     .tooltiptext = למה אני רואה את זה
+
 cfr-doorhanger-extension-cancel-button = לא עכשיו
     .accesskey = ע
+
 cfr-doorhanger-extension-ok-button = הוספה כעת
     .accesskey = ס
+
 cfr-doorhanger-extension-manage-settings-button = ניהול הגדרות המלצות
     .accesskey = ג
+
 cfr-doorhanger-extension-never-show-recommendation = לא להציג לי המלצה זו
     .accesskey = ל
+
 cfr-doorhanger-extension-learn-more-link = מידע נוסף
+
 # This string is used on a new line below the add-on name
 # Variables:
 #   $name (String) - Add-on author name
 cfr-doorhanger-extension-author = מאת { $name }
+
 # This is a notification displayed in the address bar.
 # When clicked it opens a panel with a message for the user.
 cfr-doorhanger-extension-notification = המלצה
 cfr-doorhanger-extension-notification2 = המלצה
     .tooltiptext = המלצה על הרחבה
     .a11y-announcement = זמינה המלצה על הרחבה
+
 # This is a notification displayed in the address bar.
 # When clicked it opens a panel with a message for the user.
 cfr-doorhanger-feature-notification = המלצה
@@ -76,9 +84,11 @@ cfr-protections-panel-link-text = מידע נוסף
 # This string is used by screen readers to offer a text based alternative for
 # the notification icon
 cfr-badge-reader-label-newfeature = תכונה חדשה:
+
 cfr-whatsnew-button =
     .label = מה חדש
     .tooltiptext = מה חדש
+
 cfr-whatsnew-release-notes-link-text = קריאת הערור השחרור
 
 ## Enhanced Tracking Protection Milestones
@@ -152,6 +162,7 @@ spotlight-total-cookie-protection-body = הגנת עוגיות מלאה מונע
 spotlight-total-cookie-protection-expanded = ‏{ -brand-short-name } בונה גדר סביב עוגיות, ומבודד אותם לאתר שבו אתה נמצא, כך שעוגיות לא יכולות להשתמש בהן כדי לעקוב אחריך. הפעלת תכונה זו תסייע לנו לייעל אותה כדי שנוכל להמשיך לבנות אינטרנט טוב יותר עבור כולם.
 spotlight-total-cookie-protection-primary-button = הפעלת הגנת עוגיות מלאה
 spotlight-total-cookie-protection-secondary-button = לא כעת
+
 cfr-total-cookie-protection-header = הודות לך, { -brand-short-name } פרטי ומאובטח יותר מאי פעם
 # "Early access" for this feature rollout means it's a "feature preview" or
 # "soft launch". Only those who received it and accepted are shown this message.
@@ -161,9 +172,53 @@ cfr-total-cookie-protection-body = הגנת עוגיות מלאה היא הגנ�
 
 spotlight-better-internet-header = אינטרנט טוב יותר מתחיל בך
 spotlight-better-internet-body = הבחירה להשתמש ב־{ -brand-short-name } משמעה הצבעה עבור אינטרנט פתוח ונגיש שטוב יותר לכולם.
+spotlight-peace-mind-body = בכל חודש, { -brand-short-name } חוסם בממוצע למעלה מ־3,000 רכיבי מעקב למשתמש. כי שום דבר, במיוחד מטרדי פרטיות כמו רכיבי מעקב, לא צריך לעמוד בינך לבין האינטרנט הטוב.
 spotlight-pin-primary-button =
     { PLATFORM() ->
         [macos] שמירה ב־Dock
        *[other] הצמדה לשורת המשימות
     }
 spotlight-pin-secondary-button = לא כעת
+
+## MR2022 Background Update Windows native toast notification strings.
+##
+## These strings will be displayed by the Windows operating system in
+## a native toast, like:
+##
+## <b>multi-line title</b>
+## multi-line text
+## <img>
+## [ primary button ] [ secondary button ]
+##
+## The button labels are fitted into narrow fixed-width buttons by
+## Windows and therefore must be as narrow as possible.
+
+mr2022-background-update-toast-title = ‏{ -brand-short-name } חדש. יותר פרטיות. פחות רכיבי מעקב. ללא פשרות.
+mr2022-background-update-toast-text = נסו את { -brand-short-name } החדש ביותר כעת, משודרג עם ההגנה החזקה ביותר שלנו עד כה נגד מעקב.
+
+# This button label will be fitted into a narrow fixed-width button by
+# Windows. Try to not exceed the width of the English text (compare it
+# using a variable font like Arial): the button can only fit 1-2
+# additional characters, exceeding characters will be truncated.
+mr2022-background-update-toast-primary-button-label = פתיחת { -brand-shorter-name } כעת
+
+# This button label will be fitted into a narrow fixed-width button by
+# Windows. Try to not exceed the width of the English text (compare it using a
+# variable font like Arial): the button can only fit 1-2 additional characters,
+# exceeding characters will be truncated.
+mr2022-background-update-toast-secondary-button-label = להזכיר לי מאוחר יותר
+
+## Firefox View CFR
+
+firefoxview-cfr-secondarybutton = לא כעת
+    .accesskey = ל
+firefoxview-cfr-header = לקבל בחזרה לשוניות שנסגרו לאחרונה עם { -firefoxview-brand-name }
+
+## Firefox View Spotlight
+
+firefoxview-spotlight-promo-title = תגידו שלום ל־{ -firefoxview-brand-name }
+
+# “Poof” refers to the expression to convey when something or someone suddenly disappears, or in this case, reappears. For example, “Poof, it’s gone.”
+firefoxview-spotlight-promo-subtitle = רוצה את הלשונית הפתוחה הזאת שבטלפון שלך? קיבלת. יש לך צורך באתר שבדיוק עכשיו ביקרת? פוף, הנה הוא כאן ב־{ -firefoxview-brand-name }.
+firefoxview-spotlight-promo-primarybutton = כיצד זה עובד
+firefoxview-spotlight-promo-secondarybutton = דילוג

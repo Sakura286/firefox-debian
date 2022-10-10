@@ -77,6 +77,7 @@ browser-main-window-mac-window-titles =
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
 private-browsing-shortcut-text = Приватный просмотр { -brand-short-name }
+private-browsing-shortcut-text-2 = Приватный просмотр { -brand-shortcut-name }
 
 ##
 
@@ -267,9 +268,6 @@ search-one-offs-actions =
     .tooltiptext = Действия ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -325,6 +323,9 @@ quickactions-cmd-update = обновление
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Показать исходник
 quickactions-cmd-viewsource = просмотр исходного текста, кода
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Узнать больше о Быстрых действиях
 
 ## Bookmark Panel
 
@@ -487,6 +488,9 @@ popup-select-microphone-icon =
     .tooltiptext = Микрофон
 popup-select-speaker-icon =
     .tooltiptext = Динамики
+popup-select-window-or-screen =
+    .label = Окно или экран:
+    .accesskey = Н
 popup-all-windows-shared = Будет предоставлен доступ ко всем видимым окнам на вашем экране.
 popup-screen-sharing-block =
     .label = Блокировать
@@ -508,6 +512,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = Чтобы использовать клавишу F12, сначала откройте Инструменты разработчика через меню Веб-разработка.
+enable-devtools-popup-description2 = Чтобы использовать горячую клавишу F12, сначала откройте «Инструменты разработчика» в меню «Инструменты браузера».
 
 ## URL Bar
 
@@ -658,11 +663,11 @@ pointerlock-warning-no-domain = Этот документ контролируе
 
 ## Subframe crash notification
 
-crashed-subframe-message = <strong>Часть этой страницы потерпела сбой.</strong> Чтобы сообщить { -brand-product-name } об этой проблеме и ускорить её исправление, отправьте отчёт.
+crashed-subframe-message = <strong>В части этой страницы произошёл сбой.</strong> Чтобы сообщить { -brand-product-name } об этой проблеме и ускорить её исправление, отправьте сообщение.
 # The string for crashed-subframe-title.title should match crashed-subframe-message,
 # but without any markup.
 crashed-subframe-title =
-    .title = Часть этой страницы потерпела сбой. Чтобы сообщить { -brand-product-name } об этой проблеме и ускорить её исправление, отправьте отчёт.
+    .title = В части этой страницы произошёл сбой. Чтобы сообщить { -brand-product-name } об этой проблеме и ускорить её исправление, отправьте сообщение.
 crashed-subframe-learnmore-link =
     .value = Узнать больше
 crashed-subframe-submit =

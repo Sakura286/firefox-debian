@@ -122,6 +122,8 @@ urlbar-search-mode-bookmarks = Marcaje
 urlbar-search-mode-tabs = File
 urlbar-search-mode-history = Istoric
 
+urlbar-search-mode-actions = Acțiuni
+
 ##
 
 urlbar-geolocation-blocked =
@@ -228,6 +230,16 @@ search-one-offs-tabs =
 search-one-offs-history =
     .tooltiptext = Istoric ({ $restrict })
 
+search-one-offs-actions =
+    .tooltiptext = Acțiuni ({ $restrict })
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action.
+
+# Opens the about:addons page in the home / recommendations section
+quickactions-addons = Vezi suplimentele
+
 ## Bookmark Panel
 
 bookmarks-add-bookmark = Adaugă un marcaj
@@ -282,6 +294,7 @@ identity-insecure-login-forms = Datele de autentificare introduse pe această pa
 identity-https-only-label = Mod doar HTTPS
 identity-https-only-info-turn-on2 = Activează modul doar HTTPS pentru acest site dacă vrei ca { -brand-short-name } să actualizeze conexiunea atunci când este posibil.
 
+identity-permissions-storage-access-header = Cookie-uri inter-site-uri
 identity-permissions-storage-access-learn-more = Află mai multe
 
 identity-permissions-reload-hint = Ar putea fi nevoie să reîncarci pagina pentru a aplica modificările.
@@ -545,6 +558,10 @@ bookmarks-toolbar-placeholder-button =
 bookmarks-current-tab =
     .label = Marchează fila actuală
 
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = Marchează fila actuală…
+
 ## Library Panel items
 
 library-bookmarks-menu =
@@ -579,8 +596,6 @@ toolbar-settings-button =
             [macos] Deschide setările ({ $shortcut })
            *[other] Deschide setările
         }
-
-## More items
 
 toolbar-overflow-customize-button =
     .label = Personalizează bara de instrumente…
@@ -631,8 +646,6 @@ panel-save-update-password = Parolă
 addon-removal-title = Elimini { $name }?
 addon-removal-abuse-report-checkbox = Raportează această extensie la { -vendor-short-name }
 
-## Remote / Synced tabs
-
 ##
 
 ui-tour-info-panel-close =
@@ -654,6 +667,10 @@ popups-infobar-block =
 popups-infobar-dont-show-message =
     .label = Nu afișa acest mesaj când sunt blocate ferestre pop-up
     .accesskey = D
+
+edit-popup-settings =
+    .label = Gestionează setările ferestrelor pop-up…
+    .accesskey = M
 
 picture-in-picture-hide-toggle =
     .label = Ascunde comutatorul Picture-in-Picture
@@ -722,3 +739,6 @@ data-reporting-notification-message = { -brand-short-name } trimite automat anum
 data-reporting-notification-button =
     .label = Alege ce partajezi
     .accesskey = C
+
+## Unified extensions (toolbar) button
+

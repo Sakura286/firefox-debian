@@ -230,6 +230,8 @@ preferences-web-appearance-description = Tschertas websites adatteschan lur sche
 
 preferences-web-appearance-choice-browser = Design da { -brand-short-name }
 preferences-web-appearance-choice-system = Design dal sistem
+
+preferences-web-appearance-choice-auto = Automatic
 preferences-web-appearance-choice-light = Cler
 preferences-web-appearance-choice-dark = Stgir
 
@@ -237,6 +239,9 @@ preferences-web-appearance-choice-tooltip-browser =
     .title = Adattar il fund davos ed il cuntegn da websites als parameters da design da { -brand-short-name }.
 preferences-web-appearance-choice-tooltip-system =
     .title = Adattar il fund davos ed il cuntegn da websites als parameters dal sistem.
+
+preferences-web-appearance-choice-tooltip-auto =
+    .title = Adattar automaticamain ils funds davos da websites e cuntegn tenor ils parameters da tes sistem ed il design da { -brand-short-name }.
 preferences-web-appearance-choice-tooltip-light =
     .title = Utilisar ina apparientscha clera per il fund davos ed il cuntegn da websites.
 preferences-web-appearance-choice-tooltip-dark =
@@ -247,6 +252,9 @@ preferences-web-appearance-choice-input-browser =
 
 preferences-web-appearance-choice-input-system =
     .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
+
+preferences-web-appearance-choice-input-auto =
+    .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 
 preferences-web-appearance-choice-input-light =
     .aria-description = { preferences-web-appearance-choice-tooltip-light.title }
@@ -337,10 +345,6 @@ check-user-spelling =
 files-and-applications-title = Datotecas ed applicaziuns
 
 download-header = Telechargiadas
-
-download-save-to =
-    .label = Memorisar las datotecas en il suandant ordinatur:
-    .accesskey = o
 
 download-save-where = Memorisar las datotecas en il suandant ordinatur:
     .accesskey = o
@@ -641,6 +645,9 @@ home-restore-defaults =
 home-mode-choice-default =
     .label = Pagina da partenza da Firefox (predefinì)
 
+home-mode-choice-default-fx =
+    .label = { -firefox-home-brand-name } (predefinì)
+
 home-mode-choice-custom =
     .label = Adressas d'internet persunalisadas…
 
@@ -671,6 +678,9 @@ choose-bookmark =
 home-prefs-content-header = Cuntegn da la pagina da partenza da Firefox
 home-prefs-content-description = Tscherna il cuntegn che ti vuls vesair sin la pagina da partenza da Firefox.
 
+home-prefs-content-header2 = Cuntegn da { -firefox-home-brand-name }
+home-prefs-content-description2 = Tscherna il cuntegn che ti vuls vesair sin la { -firefox-home-brand-name }.
+
 home-prefs-search-header =
     .label = Tschertga web
 home-prefs-shortcuts-header =
@@ -691,6 +701,9 @@ home-prefs-recommended-by-description-new = Cuntegn spezial, tschernì da { $pro
 home-prefs-recommended-by-learn-more = Co ch'i funcziuna
 home-prefs-recommended-by-option-sponsored-stories =
     .label = Artitgels sponsurads
+
+home-prefs-recommended-by-option-recent-saves =
+    .label = Mussar ils elements memorisads dacurt
 
 home-prefs-highlights-option-visited-pages =
     .label = Paginas visitadas
@@ -896,6 +909,14 @@ sync-change-options =
 sync-choose-what-to-sync-dialog =
     .title = Decider tge sincronisar
     .style = width: 36em; min-height: 35em;
+    .buttonlabelaccept = Memorisar las midadas
+    .buttonaccesskeyaccept = M
+    .buttonlabelextra2 = Deconnectar…
+    .buttonaccesskeyextra2 = D
+
+sync-choose-what-to-sync-dialog2 =
+    .title = Decider tge sincronisar
+    .style = min-width: 36em; min-height: 35em;
     .buttonlabelaccept = Memorisar las midadas
     .buttonaccesskeyaccept = M
     .buttonlabelextra2 = Deconnectar…
@@ -1159,7 +1180,13 @@ addressbar-locbar-engines-option =
     .label = Maschinas da tschertgar
     .accesskey = a
 
+addressbar-locbar-quickactions-option =
+    .label = Acziuns sveltas
+    .accesskey = z
+
 addressbar-suggestions-settings = Midar las preferenzas per propostas da maschinas da tschertgar
+
+addressbar-quickactions-learn-more = Ulteriuras infurmaziuns
 
 ## Privacy Section - Content Blocking
 
@@ -1194,6 +1221,7 @@ content-blocking-etp-blocking-desc = { -brand-short-name } blochescha il suandan
 
 content-blocking-private-windows = Cuntegn che fastizescha en fanestras privatas
 content-blocking-cross-site-cookies-in-all-windows = Cookies interpaginals en tut las fanestras (inclus cookies che fastizeschan)
+content-blocking-cross-site-cookies-in-all-windows2 = Cookies interpaginals en tut las fanestras
 content-blocking-cross-site-tracking-cookies = Cookies che fastizeschan tranter websites
 content-blocking-all-cross-site-cookies-private-windows = Cookies interpaginals en fanestras privatas
 content-blocking-cross-site-tracking-cookies-plus-isolate = Cookies che fastizeschan tranter paginas ed isolar ils cookies restants
@@ -1216,6 +1244,8 @@ content-blocking-etp-standard-tcp-rollout-checkbox =
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = La protecziun totala cunter ils cookies limitescha ils cookies a la website sin la quala ti ta chattas. Uschia na pon fastizaders betg als utilisar per ta suandar sur pliras websites.
 content-blocking-etp-standard-tcp-rollout-learn-more = Ulteriuras infurmaziuns
+
+content-blocking-etp-standard-tcp-title = Includa la protecziun totala cunter cookies, nossa funcziunalitad la pli ferma per la protecziun da datas d'enfin qua
 
 content-blocking-warning-title = Attenziun!
 content-blocking-and-isolating-etp-warning-description-2 = Quest parameter po avair per consequenza che tschertas websites na mussan nagin cuntegn u ch'ellas na funcziunan betg endretg. Sche ina website para defecta, pos ti deactivar la protecziun cunter il fastizar per quella website per chargiar l'entir cuntegn.
@@ -1350,6 +1380,16 @@ collection-health-report-disabled = Rapports da datas èn deactivads per questa 
 collection-backlogged-crash-reports-with-link = Permetter a { -brand-short-name } da trametter tes rapports da collaps che spetgan <a data-l10n-name="crash-reports-link">Ulteriuras infurmaziuns</a>
     .accesskey = c
 
+privacy-segmentation-section-header = Novas funcziuns che megliereschan tia navigaziun
+
+privacy-segmentation-section-description = Cura che nus offrin funcziuns che utiliseschan tias datas per ta pussibilitar ina experientscha pli persunala:
+
+privacy-segmentation-radio-off =
+    .label = Utilisar recumandaziuns da { -brand-product-name }
+
+privacy-segmentation-radio-on =
+    .label = Mussar infurmaziuns detagliadas
+
 ## Privacy Section - Security
 ##
 ## It is important that wording follows the guidelines outlined on this page:
@@ -1418,8 +1458,3 @@ httpsonly-radio-disabled =
 desktop-folder-name = Desktop
 downloads-folder-name = Telechargiadas
 choose-download-folder-title = Tscherner l'ordinatur per telechargiar:
-
-# Variables:
-#   $service-name (String) - Name of a cloud storage provider like Dropbox, Google Drive, etc...
-save-files-to-cloud-storage =
-    .label = Memorisar las datotecas en { $service-name }

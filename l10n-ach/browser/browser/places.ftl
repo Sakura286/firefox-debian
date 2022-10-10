@@ -46,6 +46,10 @@ places-library =
     .title = Ot gwoko buk
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = Ot gwoko buk
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = Yubi
     .tooltiptext = Yub alama me pot buk mamegi

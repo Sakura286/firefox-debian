@@ -270,10 +270,6 @@ files-and-applications-title = پرونده‌ها و برنامه‌ها
 
 download-header = بارگیری‌ها
 
-download-save-to =
-    .label = ذخیره پرونده در
-    .accesskey = ذ
-
 download-save-where = ذخیره پرونده در
     .accesskey = ذ
 
@@ -815,6 +811,14 @@ sync-choose-what-to-sync-dialog =
     .buttonlabelextra2 = قطع ارتباط
     .buttonaccesskeyextra2 = D
 
+sync-choose-what-to-sync-dialog2 =
+    .title = چه چیزی را می‌خواهید همگام کنید
+    .style = min-width: 36em; min-height: 35em;
+    .buttonlabelaccept = ذخیره تغییرات
+    .buttonaccesskeyaccept = S
+    .buttonlabelextra2 = قطع ارتباط
+    .buttonaccesskeyextra2 = D
+
 sync-engine-bookmarks =
     .label = نشانک‌ها
     .accesskey = ن
@@ -1330,8 +1334,3 @@ httpsonly-radio-disabled =
 desktop-folder-name = رومیزی
 downloads-folder-name = بارگیری‌ها
 choose-download-folder-title = انتخاب پوشهٔ بارگیری:‏
-
-# Variables:
-#   $service-name (String) - Name of a cloud storage provider like Dropbox, Google Drive, etc...
-save-files-to-cloud-storage =
-    .label = ذخیره فایل‌ها در { $service-name }

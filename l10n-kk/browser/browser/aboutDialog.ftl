@@ -33,6 +33,8 @@ update-unsupported = Бұл жүйе үшін болашақ жаңартула�
 
 update-restarting = Қайта қосылуда…
 
+update-internal-error = Ішкі қатеге байланысты жаңартуларды тексеру мүмкін емес. Жаңартулар <label data-l10n-name="manual-link"/> адресі бойынша қолжетімді
+
 channel-description = Сіз <label data-l10n-name="current-channel"></label> жаңарту арнасындасыз.{ " " }
 
 warningDesc-version = { -brand-short-name } сынама түрі және тұрақсыз болуы мүмкін.

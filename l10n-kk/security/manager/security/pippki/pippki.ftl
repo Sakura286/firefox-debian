@@ -16,8 +16,6 @@ change-password-old = Ағымдағы пароль:
 change-password-new = Жаңа пароль:
 change-password-reenter = Жаңа пароль (қайтадан):
 
-## Reset Password dialog
-
 pippki-failed-pw-change = Парольді өзгерту мүмкін емес.
 pippki-incorrect-pw = Сіз ағымдағы парольді қате енгіздіңіз. Қайтадан енгізіп көріңіз.
 pippki-pw-change-ok = Пароль сәтті өзгертілді.
@@ -33,9 +31,12 @@ pippki-pw-change2empty-in-fips-mode = Сіз FIPS-ке сәйкестеу реж
 reset-primary-password-window =
     .title = Басты парольді қолдану
     .style = width: 40em
+
+reset-primary-password-window2 =
+    .title = Басты парольді қолдану
+    .style = min-width: 40em
 reset-password-button-label =
     .label = Тастау
-
 reset-primary-password-text = Басты пароліңізді тастасаңыз, сақталған электронды пошта парольдері, жеке сертификаттар және жеке кілттер жоғалып кетеді. Басты парольді тастауды шынымен қалайсыз ба?
 
 pippki-reset-password-confirmation-title = Басты парольді қалпына тастау
@@ -46,6 +47,10 @@ pippki-reset-password-confirmation-message = Сіздің басты парол�
 download-cert-window =
     .title = Сертификатты жүктеу
     .style = width: 46em
+
+download-cert-window2 =
+    .title = Сертификатты жүктеу
+    .style = min-width: 46em
 download-cert-message = Сізден жаңа Сертификаттау Орталығына (CA) сену сұранды.
 download-cert-trust-ssl =
     .label = Веб-сайттарды идентификациялауда осы CA сену.

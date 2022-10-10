@@ -16,8 +16,6 @@ change-password-old = Nuvarande lösenord:
 change-password-new = Nytt lösenord:
 change-password-reenter = Nytt lösenord (bekräftas):
 
-## Reset Password dialog
-
 pippki-failed-pw-change = Det går inte att ändra lösenord.
 pippki-incorrect-pw = Du angav inte rätt lösenord. Var god försök igen.
 pippki-pw-change-ok = Lösenordet har ändrats.
@@ -33,9 +31,12 @@ pippki-pw-change2empty-in-fips-mode = Du är för närvarande i FIPS-läge. FIPS
 reset-primary-password-window =
     .title = Återställ huvudlösenord
     .style = width: 40em
+
+reset-primary-password-window2 =
+    .title = Återställ huvudlösenord
+    .style = min-width: 40em
 reset-password-button-label =
     .label = Ta bort
-
 reset-primary-password-text = Om du återställer ditt huvudlösenord kommer alla dina lagrade webb- och e-postlösenord, personliga certifikat och privata nycklar att glömmas. Är du säker på att du vill återställa ditt huvudlösenord?
 
 pippki-reset-password-confirmation-title = Återställ huvudlösenord
@@ -46,6 +47,10 @@ pippki-reset-password-confirmation-message = Ditt huvudlösenord har återställ
 download-cert-window =
     .title = Hämtar certifikat
     .style = width: 46em
+
+download-cert-window2 =
+    .title = Hämtar certifikat
+    .style = min-width: 46em
 download-cert-message = En ny Certifikatutfärdare(CA) vill ha ditt godkännande.
 download-cert-trust-ssl =
     .label = Lita på denna CA för identifiering av webbplatser.

@@ -33,6 +33,8 @@ update-unsupported = Вы не можете производить дальне�
 
 update-restarting = Перезапуск…
 
+update-internal-error = Не удалось проверить наличие обновлений из-за внутренней ошибки. Обновления доступны по адресу <label data-l10n-name="manual-link"/>
+
 channel-description = Сейчас вы находитесь на канале обновлений <label data-l10n-name="current-channel"></label>.{ " " }
 
 warningDesc-version = { -brand-short-name } является экспериментальным и может быть нестабилен.

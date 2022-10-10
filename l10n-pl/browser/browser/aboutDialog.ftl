@@ -27,11 +27,13 @@ update-adminDisabled = Aktualizacje zablokowane przez administratora komputera.
 update-noUpdatesFound = { -brand-short-name } jest aktualny.
 update-otherInstanceHandlingUpdates = Inna instancja właśnie aktualizuje program { -brand-short-name }.
 
-update-manual = Aktualizacje dostępne na <label data-l10n-name="manual-link"/>.
+update-manual = Aktualizacje są dostępne na <label data-l10n-name="manual-link"/>.
 
 update-unsupported = Dalsze aktualizacje na tym systemie nie są możliwe. <label data-l10n-name="unsupported-link">Więcej informacji</label>.
 
 update-restarting = Ponowne uruchamianie…
+
+update-internal-error = Nie można sprawdzić dostępności aktualizacji z powodu błędu wewnętrznego. Aktualizacje są dostępne na <label data-l10n-name="manual-link"/>
 
 channel-description = Obecnie korzystasz z kanału aktualizacji „<label data-l10n-name="current-channel"></label>”.
 

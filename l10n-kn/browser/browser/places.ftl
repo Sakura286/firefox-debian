@@ -46,6 +46,10 @@ places-library =
     .title = ಲೈಬ್ರರಿ
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = ಲೈಬ್ರರಿ
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = ವ್ವವಸ್ಥಿತಗೊಳಿಸು
     .tooltiptext = ನಿಮ್ಮ ಬುಕ್‌ಮಾರ್ಕುಗಳನ್ನು ವ್ಯವಸ್ಥಿತವಾಗಿ ಇರಿಸಿಕೊಳ್ಳಿ

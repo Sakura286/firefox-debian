@@ -6,6 +6,10 @@ blocklist-window =
     .title = Списки блокировки
     .style = width: 58em
 
+blocklist-window2 =
+    .title = Списки блокировки
+    .style = min-width: 58em
+
 blocklist-description = Выберите список, который { -brand-short-name } будет использовать для блокировки онлайн-трекеров. Списки предоставлены <a data-l10n-name="disconnect-link" title="Disconnect">Disconnect</a>.
 blocklist-close-key =
     .key = w

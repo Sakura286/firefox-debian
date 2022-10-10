@@ -77,6 +77,7 @@ browser-main-window-mac-window-titles =
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
 private-browsing-shortcut-text = { -brand-short-name } Privat surfning
+private-browsing-shortcut-text-2 = { -brand-shortcut-name } Privat surfning
 
 ##
 
@@ -267,9 +268,6 @@ search-one-offs-actions =
     .tooltiptext = Åtgärder ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -325,6 +323,9 @@ quickactions-cmd-update = uppdatera
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Visa källa
 quickactions-cmd-viewsource = visa källa, källa
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Läs mer om snabbåtgärder
 
 ## Bookmark Panel
 
@@ -482,6 +483,9 @@ popup-select-microphone-icon =
     .tooltiptext = Mikrofon
 popup-select-speaker-icon =
     .tooltiptext = Ljudenhet
+popup-select-window-or-screen =
+    .label = Fönster eller skärm:
+    .accesskey = F
 popup-all-windows-shared = Alla synliga fönster på din skärm kommer att delas.
 popup-screen-sharing-block =
     .label = Blockera
@@ -503,6 +507,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = För att använda tangentbordskommandot F12, öppnar du först DevTools i Webbutvecklare-menyn.
+enable-devtools-popup-description2 = För att använda F12-genvägen, öppna först DevTools via menyn Webbläsarverktyg.
 
 ## URL Bar
 

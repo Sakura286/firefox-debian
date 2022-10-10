@@ -161,6 +161,7 @@ media-device-channels = Canales
 media-device-rate = Tasa
 media-device-latency = Latencia
 media-capabilities-title = Capacidades del contenido multimedia
+media-codec-support-info = Información de compatibilidad de códecs
 # List all the entries of the database.
 media-capabilities-enumerate = Enumerar base de datos
 
@@ -349,7 +350,6 @@ fission-status-experiment-treatment = Activado por el experimento
 fission-status-disabled-by-e10s-env = Desactivado por el entorno
 fission-status-enabled-by-env = Activado por el entorno
 fission-status-disabled-by-env = Desactivado por el entorno
-fission-status-disabled-by-safe-mode = Desactivado por el modo seguro
 fission-status-enabled-by-default = Activado de forma predeterminada
 fission-status-disabled-by-default = Desactivado de forma predeterminada
 fission-status-enabled-by-user-pref = Activado por el usuario

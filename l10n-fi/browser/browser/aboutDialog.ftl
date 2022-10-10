@@ -37,6 +37,8 @@ update-unsupported = Tälle järjestelmälle ei enää tarjota päivityksiä. <l
 
 update-restarting = Käynnistetään uudestaan…
 
+update-internal-error = Päivityksiä ei voi tarkistaa sisäisen virheen vuoksi. Päivitykset ovat saatavilla osoitteessa <label data-l10n-name="manual-link"/>
+
 channel-description = Ohjelman päivitykset ovat tyyppiä <label data-l10n-name="current-channel"></label>.
 
 warningDesc-version = { -brand-short-name } on kokeellinen versio ja voi olla epävakaa.

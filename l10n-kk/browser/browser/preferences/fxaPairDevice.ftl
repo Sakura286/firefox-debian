@@ -14,6 +14,8 @@ fxa-qrcode-heading-step3 = 3. <b>Мәзірді</b> ашып, (<img data-l10n-na
 
 fxa-qrcode-heading-step4 = 4. Кодты сканерлеңіз:
 
+fxa-qrcode-pair-title = Телефонда немесе планшетте { -brand-product-name } синхрондаңыз
+
 fxa-qrcode-error-title = Жұптау сәтсіз аяқталды.
 
 fxa-qrcode-error-body = Қайтадан көру.

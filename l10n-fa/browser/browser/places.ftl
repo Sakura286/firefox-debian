@@ -125,6 +125,10 @@ places-library =
     .title = مخزن
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = مخزن
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = سازمان‌دهی
     .tooltiptext = سازمان‌دهی نشانک‌ها

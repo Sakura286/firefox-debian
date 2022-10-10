@@ -6,6 +6,10 @@ permissions-window =
     .title = ข้อยกเว้น
     .style = width: 45em
 
+permissions-window2 =
+    .title = ข้อยกเว้น
+    .style = min-width: 45em
+
 permissions-close-key =
     .key = w
 
@@ -91,6 +95,10 @@ permissions-invalid-uri-label = โปรดป้อนชื่อโฮสต
 permissions-exceptions-etp-window =
     .title = ข้อยกเว้นสำหรับการป้องกันการติดตามที่มากขึ้น
     .style = { permissions-window.style }
+
+permissions-exceptions-etp-window2 =
+    .title = ข้อยกเว้นสำหรับการป้องกันการติดตามที่มากขึ้น
+    .style = { permissions-window2.style }
 permissions-exceptions-etp-desc = คุณได้ปิดการป้องกันของเว็บไซต์เหล่านี้
 
 ## Exceptions - Cookies
@@ -98,6 +106,10 @@ permissions-exceptions-etp-desc = คุณได้ปิดการป้อ�
 permissions-exceptions-cookie-window =
     .title = ข้อยกเว้น - คุกกี้และข้อมูลไซต์
     .style = { permissions-window.style }
+
+permissions-exceptions-cookie-window2 =
+    .title = ข้อยกเว้น - คุกกี้และข้อมูลไซต์
+    .style = { permissions-window2.style }
 permissions-exceptions-cookie-desc = คุณสามารถระบุเว็บไซต์ที่อนุญาตหรือไม่อนุญาตให้ใช้คุกกี้และข้อมูลไซต์เสมอ พิมพ์ที่อยู่ของไซต์ที่คุณต้องการจัดการแล้วคลิก ปิดกั้น, อนุญาตในวาระ หรืออนุญาต
 
 ## Exceptions - HTTPS-Only Mode
@@ -105,6 +117,10 @@ permissions-exceptions-cookie-desc = คุณสามารถระบุเ�
 permissions-exceptions-https-only-window =
     .title = ข้อยกเว้น - โหมด HTTPS-Only
     .style = { permissions-window.style }
+
+permissions-exceptions-https-only-window2 =
+    .title = ข้อยกเว้น - โหมด HTTPS-Only
+    .style = { permissions-window2.style }
 permissions-exceptions-https-only-desc = คุณสามารถปิดโหมด HTTPS-Only สำหรับแต่ละเว็บไซต์ได้ { -brand-short-name } จะไม่พยายามอัปเกรดการเชื่อมต่อเป็น HTTPS แบบปลอดภัยสำหรับไซต์เหล่านั้น ข้อยกเว้นจะไม่นำไปใช้กับหน้าต่างส่วนตัว
 
 ## Exceptions - Pop-ups
@@ -112,6 +128,10 @@ permissions-exceptions-https-only-desc = คุณสามารถปิดโ
 permissions-exceptions-popup-window =
     .title = เว็บไซต์ที่อนุญาต - ป๊อปอัป
     .style = { permissions-window.style }
+
+permissions-exceptions-popup-window2 =
+    .title = เว็บไซต์ที่อนุญาต - ป๊อปอัป
+    .style = { permissions-window2.style }
 permissions-exceptions-popup-desc = คุณสามารถระบุเว็บไซต์ที่อนุญาตให้เปิดหน้าต่างป๊อปอัป พิมพ์ที่อยู่ของไซต์ที่คุณต้องการอนุญาตแล้วคลิก อนุญาต
 
 ## Exceptions - Saved Logins
@@ -119,6 +139,10 @@ permissions-exceptions-popup-desc = คุณสามารถระบุเ�
 permissions-exceptions-saved-logins-window =
     .title = ข้อยกเว้น - การเข้าสู่ระบบที่บันทึกไว้
     .style = { permissions-window.style }
+
+permissions-exceptions-saved-logins-window2 =
+    .title = ข้อยกเว้น - การเข้าสู่ระบบที่บันทึกไว้
+    .style = { permissions-window2.style }
 permissions-exceptions-saved-logins-desc = การเข้าสู่ระบบสำหรับเว็บไซต์ต่อไปนี้จะไม่ถูกบันทึก
 
 ## Exceptions - Add-ons
@@ -126,6 +150,10 @@ permissions-exceptions-saved-logins-desc = การเข้าสู่ระ�
 permissions-exceptions-addons-window =
     .title = เว็บไซต์ที่อนุญาต - การติดตั้งส่วนเสริม
     .style = { permissions-window.style }
+
+permissions-exceptions-addons-window2 =
+    .title = เว็บไซต์ที่อนุญาต - การติดตั้งส่วนเสริม
+    .style = { permissions-window2.style }
 permissions-exceptions-addons-desc = คุณสามารถระบุเว็บไซต์ที่อนุญาตให้ติดตั้งส่วนเสริม พิมพ์ที่อยู่ของไซต์ที่คุณต้องการอนุญาตแล้วคลิก อนุญาต
 
 ## Site Permissions - Autoplay
@@ -133,6 +161,10 @@ permissions-exceptions-addons-desc = คุณสามารถระบุเ�
 permissions-site-autoplay-window =
     .title = การตั้งค่า - การเล่นอัตโนมัติ
     .style = { permissions-window.style }
+
+permissions-site-autoplay-window2 =
+    .title = การตั้งค่า - การเล่นอัตโนมัติ
+    .style = { permissions-window2.style }
 permissions-site-autoplay-desc = คุณสามารถจัดการเว็บไซต์ที่ไม่ทำงานตามการตั้งค่าเล่นอัตโนมัติเริ่มต้นที่นี่
 
 ## Site Permissions - Notifications
@@ -140,6 +172,10 @@ permissions-site-autoplay-desc = คุณสามารถจัดการ�
 permissions-site-notification-window =
     .title = การตั้งค่า - สิทธิอนุญาตการแจ้งเตือน
     .style = { permissions-window.style }
+
+permissions-site-notification-window2 =
+    .title = การตั้งค่า - สิทธิอนุญาตการแจ้งเตือน
+    .style = { permissions-window2.style }
 permissions-site-notification-desc = เว็บไซต์ดังต่อไปนี้ได้ขอส่งการแจ้งเตือนให้คุณ คุณสามารถระบุเว็บไซต์ที่อนุญาตให้ส่งการแจ้งเตือนให้คุณ คุณยังสามารถปิดกั้นคำขอใหม่ที่ขออนุญาตการแจ้งเตือน
 permissions-site-notification-disable-label =
     .label = ปิดกั้นคำขอใหม่ที่ขออนุญาตการแจ้งเตือน
@@ -150,6 +186,10 @@ permissions-site-notification-disable-desc = นี่จะป้องกั�
 permissions-site-location-window =
     .title = การตั้งค่า - สิทธิอนุญาตตำแหน่งที่ตั้ง
     .style = { permissions-window.style }
+
+permissions-site-location-window2 =
+    .title = การตั้งค่า - สิทธิอนุญาตตำแหน่งที่ตั้ง
+    .style = { permissions-window2.style }
 permissions-site-location-desc = เว็บไซต์ดังต่อไปนี้ได้ขอเข้าถึงตำแหน่งที่ตั้งของคุณ คุณสามารถระบุเว็บไซต์ที่อนุญาตให้เข้าถึงตำแหน่งที่ตั้งของคุณ คุณยังสามารถปิดกั้นคำขอใหม่ที่ขอเข้าถึงตำแหน่งที่ตั้งของคุณ
 permissions-site-location-disable-label =
     .label = ปิดกั้นคำขอใหม่ที่ขอเข้าถึงตำแหน่งที่ตั้งของคุณ
@@ -160,6 +200,10 @@ permissions-site-location-disable-desc = นี่จะป้องกันไ
 permissions-site-xr-window =
     .title = การตั้งค่า - สิทธิอนุญาตความจริงเสมือน
     .style = { permissions-window.style }
+
+permissions-site-xr-window2 =
+    .title = การตั้งค่า - สิทธิอนุญาตความจริงเสมือน
+    .style = { permissions-window2.style }
 permissions-site-xr-desc = เว็บไซต์ดังต่อไปนี้ได้ขอเข้าถึงอุปกรณ์ความจริงเสมือนของคุณ คุณสามารถระบุเว็บไซต์ที่อนุญาตให้เข้าถึงอุปกรณ์ความจริงเสมือนของคุณ คุณยังสามารถปิดกั้นคำขอใหม่ที่ขอเข้าถึงอุปกรณ์ความจริงเสมือนของคุณ
 permissions-site-xr-disable-label =
     .label = ปิดกั้นคำขอใหม่ที่ขอเข้าถึงอุปกรณ์ความจริงเสมือนของคุณ
@@ -170,6 +214,10 @@ permissions-site-xr-disable-desc = นี่จะป้องกันเว็
 permissions-site-camera-window =
     .title = การตั้งค่า - สิทธิอนุญาตกล้อง
     .style = { permissions-window.style }
+
+permissions-site-camera-window2 =
+    .title = การตั้งค่า - สิทธิอนุญาตกล้อง
+    .style = { permissions-window2.style }
 permissions-site-camera-desc = เว็บไซต์ดังต่อไปนี้ได้ขอเข้าถึงกล้องของคุณ คุณสามารถระบุเว็บไซต์ที่อนุญาตให้เข้าถึงกล้องของคุณ คุณยังสามารถปิดกั้นคำขอใหม่ที่ขอเข้าถึงกล้องของคุณ
 permissions-site-camera-disable-label =
     .label = ปิดกั้นคำขอใหม่ที่ขอเข้าถึงกล้องของคุณ
@@ -180,6 +228,10 @@ permissions-site-camera-disable-desc = นี่จะป้องกันไ�
 permissions-site-microphone-window =
     .title = การตั้งค่า - สิทธิอนุญาตไมโครโฟน
     .style = { permissions-window.style }
+
+permissions-site-microphone-window2 =
+    .title = การตั้งค่า - สิทธิอนุญาตไมโครโฟน
+    .style = { permissions-window2.style }
 permissions-site-microphone-desc = เว็บไซต์ดังต่อไปนี้ได้ขอเข้าถึงไมโครโฟนของคุณ คุณสามารถระบุเว็บไซต์ที่อนุญาตให้เข้าถึงไมโครโฟนของคุณ คุณยังสามารถปิดกั้นคำขอใหม่ที่ขอเข้าถึงไมโครโฟนของคุณ
 permissions-site-microphone-disable-label =
     .label = ปิดกั้นคำขอใหม่ที่ขอเข้าถึงไมโครโฟนของคุณ

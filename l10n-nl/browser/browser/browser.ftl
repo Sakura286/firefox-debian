@@ -77,6 +77,7 @@ browser-main-window-mac-window-titles =
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
 private-browsing-shortcut-text = { -brand-short-name }-privénavigatie
+private-browsing-shortcut-text-2 = { -brand-shortcut-name }-privénavigatie
 
 ##
 
@@ -267,9 +268,6 @@ search-one-offs-actions =
     .tooltiptext = Acties ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -325,6 +323,9 @@ quickactions-cmd-update = bijwerken
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Bron bekijken
 quickactions-cmd-viewsource = bron bekijken, bron
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Meer info over Snelle acties
 
 ## Bookmark Panel
 
@@ -485,6 +486,9 @@ popup-select-microphone-icon =
     .tooltiptext = Microfoon
 popup-select-speaker-icon =
     .tooltiptext = Luidsprekers
+popup-select-window-or-screen =
+    .label = Venster of scherm:
+    .accesskey = V
 popup-all-windows-shared = Alle zichtbare vensters op uw scherm worden gedeeld.
 popup-screen-sharing-block =
     .label = Blokkeren
@@ -506,6 +510,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = Open eerst DevTools in het menu Webontwikkelaar om de sneltoets F12 te gebruiken.
+enable-devtools-popup-description2 = Open eerst DevTools in het menu Extra van de browser om de sneltoets F12 te gebruiken.
 
 ## URL Bar
 

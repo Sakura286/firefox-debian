@@ -267,9 +267,6 @@ search-one-offs-actions =
     .tooltiptext = Ekintzak ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -482,6 +479,9 @@ popup-select-microphone-icon =
     .tooltiptext = Mikrofonoa
 popup-select-speaker-icon =
     .tooltiptext = Bozgorailuak
+popup-select-window-or-screen =
+    .label = Leiho edo pantaila:
+    .accesskey = L
 popup-all-windows-shared = Zure pantailan ikusgai dauden leiho guztiak partekatuko dira.
 popup-screen-sharing-block =
     .label = Blokeatu

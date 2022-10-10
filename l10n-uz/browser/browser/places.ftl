@@ -61,6 +61,10 @@ places-library =
     .title = Kutubxona
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = Kutubxona
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = Boshqarish
     .tooltiptext = Xatchoʻplarni boshqarish

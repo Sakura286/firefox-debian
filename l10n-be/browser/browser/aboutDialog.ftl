@@ -33,6 +33,8 @@ update-unsupported = Вы не можаце працягнуць абнаўле�
 
 update-restarting = Перазапуск…
 
+update-internal-error = Немагчыма праверыць наяўнасць абнаўленняў з-за ўнутранай памылкі. Абнаўленні даступныя па адрасе <label data-l10n-name="manual-link"/>
+
 channel-description = Зараз вы на <label data-l10n-name="current-channel"></label> канале абнаўленняў.
 
 warningDesc-version = { -brand-short-name } — эксперыментальны, і можа быць няўстойлівым.

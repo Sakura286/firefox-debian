@@ -128,6 +128,10 @@ places-library =
     .title = 我的足迹
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = 我的足迹
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = 管理
     .tooltiptext = 管理您的书签

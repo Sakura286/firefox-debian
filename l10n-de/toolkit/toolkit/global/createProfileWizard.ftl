@@ -6,12 +6,22 @@ create-profile-window =
     .title = Profil-Assistent
     .style = width: 45em; height: 36em;
 
+create-profile-window2 =
+    .title = Profil-Assistent
+    .style = min-width: 45em; min-height: 36em;
+
 ## First wizard page
 
 create-profile-first-page-header =
     { PLATFORM() ->
         [macos] Beginn
        *[other] { create-profile-window.title } - Willkommen
+    }
+
+create-profile-first-page-header2 =
+    { PLATFORM() ->
+        [macos] Beginn
+       *[other] { create-profile-window2.title } - Willkommen
     }
 
 profile-creation-explanation-1 = { -brand-short-name } speichert alle Einstellungen und Daten in Ihrem persönlichen Profil.
@@ -32,6 +42,12 @@ create-profile-last-page-header =
     { PLATFORM() ->
         [macos] Abschluss
        *[other] { create-profile-window.title } - Fertigstellen
+    }
+
+create-profile-last-page-header2 =
+    { PLATFORM() ->
+        [macos] Abschluss
+       *[other] { create-profile-window2.title } - Fertigstellen
     }
 
 profile-creation-intro = Verschiedene Profile können durch ihre Namen unterschieden werden. Sie können den vorgegebenen oder einen eigenen Namen verwenden.

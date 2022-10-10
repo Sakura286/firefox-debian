@@ -16,9 +16,9 @@
 #  $content-title (String): the title of the web content.
 browser-main-window =
     .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } (Privát böngészés)
-    .data-content-title-default = { $content-title } - { -brand-full-name }
-    .data-content-title-private = { $content-title } - { -brand-full-name } (Privát böngészés)
+    .data-title-private = { -brand-full-name } (privát böngészés)
+    .data-content-title-default = { $content-title } – { -brand-full-name }
+    .data-content-title-private = { $content-title } – { -brand-full-name } (privát böngészés)
 # These are the default window titles on macOS. The first two are for use when
 # there is no content title:
 #
@@ -35,9 +35,9 @@ browser-main-window =
 #  $content-title (String): the title of the web content.
 browser-main-window-mac =
     .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } - (Privát böngészés)
+    .data-title-private = { -brand-full-name } – (Privát böngészés)
     .data-content-title-default = { $content-title }
-    .data-content-title-private = { $content-title } - (Privát böngészés)
+    .data-content-title-private = { $content-title } – (Privát böngészés)
 # These are the default window titles everywhere except macOS. The first two
 # attributes are used when the web content opened has no title:
 #
@@ -77,6 +77,7 @@ browser-main-window-mac-window-titles =
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
 private-browsing-shortcut-text = { -brand-short-name } privát böngészés
+private-browsing-shortcut-text-2 = { -brand-shortcut-name } privát böngészés
 
 ##
 
@@ -267,9 +268,6 @@ search-one-offs-actions =
     .tooltiptext = Műveletek ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -325,6 +323,9 @@ quickactions-cmd-update = frissítés
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Forrás megtekintése
 quickactions-cmd-viewsource = forrás megtekintése, forrás, forráskód
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = További információ a gyors műveletekről
 
 ## Bookmark Panel
 
@@ -485,6 +486,9 @@ popup-select-microphone-icon =
     .tooltiptext = Mikrofon
 popup-select-speaker-icon =
     .tooltiptext = Hangeszközök
+popup-select-window-or-screen =
+    .label = Ablak vagy képernyő:
+    .accesskey = A
 popup-all-windows-shared = A képernyő minden látható ablaka meg lesz osztva.
 popup-screen-sharing-block =
     .label = Tiltás
@@ -506,6 +510,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = Az F12 gyorsbillentyű használatához először nyissa meg fejlesztői eszközöket a Webfejlesztő menüben.
+enable-devtools-popup-description2 = Az F12 gyorsbillentyű használatához először nyissa meg fejlesztői eszközöket a Böngészőeszközök menüből.
 
 ## URL Bar
 

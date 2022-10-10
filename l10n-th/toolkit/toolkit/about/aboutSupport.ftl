@@ -161,6 +161,7 @@ media-device-channels = ช่อง
 media-device-rate = อัตรา
 media-device-latency = เวลาแฝง
 media-capabilities-title = ความสามารถของสื่อ
+media-codec-support-info = ข้อมูลการสนับสนุนตัวแปลงสัญญาณ
 # List all the entries of the database.
 media-capabilities-enumerate = แจงนับฐานข้อมูล
 
@@ -329,7 +330,6 @@ fission-status-experiment-treatment = ถูกเปิดใช้งานโ
 fission-status-disabled-by-e10s-env = ถูกปิดใช้งานโดยสภาพแวดล้อม
 fission-status-enabled-by-env = ถูกเปิดใช้งานโดยสภาพแวดล้อม
 fission-status-disabled-by-env = ถูกปิดใช้งานโดยสภาพแวดล้อม
-fission-status-disabled-by-safe-mode = ถูกปิดใช้งานโดยโหมดปลอดภัย
 fission-status-enabled-by-default = ถูกเปิดใช้งานตามค่าเริ่มต้น
 fission-status-disabled-by-default = ถูกปิดใช้งานตามค่าเริ่มต้น
 fission-status-enabled-by-user-pref = ถูกเปิดใช้งานโดยผู้ใช้

@@ -36,6 +36,9 @@ vcard-n-suffix = Suffix
 vcard-n-add-suffix =
     .title = Agiuntar in suffix
 
+# Nickname
+
+
 # Email vCard field
 
 vcard-email-header = Adressas dad e-mail
@@ -62,9 +65,13 @@ vcard-tz-add = Agiuntar ina zona d'urari
 
 # IMPP vCard field
 
-vcard-impp-header = Contos da chat
+vcard-impp2-header = Messadis immediats
 vcard-impp-add = Agiuntar in conto da chat
 vcard-impp-label = Conto da chat
+vcard-impp-select = Protocol
+vcard-impp-option-other = Auter
+vcard-impp-input-label = URI
+vcard-impp-input-title = URI per messadis immediats
 
 # BDAY and ANNIVERSARY vCard field
 
@@ -82,8 +89,6 @@ vcard-adr-header = Adressas
 vcard-adr-add = Agiuntar ina adressa
 vcard-adr-label = Adressa
 vcard-adr-delivery-label = Etichetta da spediziun
-vcard-adr-pobox = Chascha postala
-vcard-adr-ext = Adressa extendida
 vcard-adr-street = Adressa postala
 # Or "Locality"
 vcard-adr-locality = Lieu
@@ -105,3 +110,8 @@ vcard-org-add = Agiuntar infurmaziuns da l'organisaziun
 vcard-org-title = Titel
 vcard-org-role = Rolla
 vcard-org-org = Organisaziun
+
+# Custom properties
+
+vcard-custom-header = Caracteristicas persunalisadas
+vcard-custom-add = Agiuntar caracteristicas persunalisadas

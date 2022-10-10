@@ -6,6 +6,10 @@ blocklist-window =
     .title = Listas de bloqueio
     .style = width: 50em
 
+blocklist-window2 =
+    .title = Listas de bloqueio
+    .style = min-width: 50em
+
 blocklist-description = Escolha a lista que o { -brand-short-name } deve usar para bloquear rastreadores online. Listas fornecidas por <a data-l10n-name="disconnect-link" title="Disconnect">Disconnect</a>.
 blocklist-close-key =
     .key = w

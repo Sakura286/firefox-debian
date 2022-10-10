@@ -128,6 +128,10 @@ places-library =
     .title = Βιβλιοθήκη
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = Βιβλιοθήκη
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = Οργάνωση
     .tooltiptext = Οργάνωση των σελιδοδεικτών σας

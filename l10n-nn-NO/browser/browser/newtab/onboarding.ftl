@@ -260,6 +260,11 @@ mr2022-onboarding-secondary-skip-button-label = Hopp over dette steget
 
 ## MR2022 New User Pin Firefox screen strings
 
+# Title used on about:welcome for new users when Firefox is not pinned.
+# In this context, open up is synonymous with "Discover".
+# The metaphor is that when they open their Firefox browser, it helps them discover an amazing internet.
+# If this translation does not make sense in your language, feel free to use the word "discover."
+mr2022-onboarding-welcome-pin-header = Opne opp for eit fantastisk internett
 # Primary button string used on welcome page for when Firefox is not pinned.
 mr2022-onboarding-pin-primary-button-label =
     { PLATFORM() ->
@@ -269,45 +274,74 @@ mr2022-onboarding-pin-primary-button-label =
 
 ## MR2022 Existing User Pin Firefox Screen Strings
 
+# Title used on multistage onboarding page for existing users when Firefox is not pinned
+mr2022-onboarding-existing-pin-header = Takk for at du likar { -brand-product-name }
+mr2022-onboarding-existing-pin-checkbox-label = Legg også til { -brand-short-name } privat nettlesing
 
 ## MR2022 New User Set Default screen strings
 
+# This string is the title used when the user already has pinned the browser, but has not set default.
+mr2022-onboarding-set-default-title = Gjere { -brand-short-name } til standardnettlesaren din?
+mr2022-onboarding-set-default-primary-button-label = Gjer { -brand-short-name } til standardnettleser
 
 ## MR2022 Get Started screen strings.
 ## These strings will be used on the welcome page
 ## when Firefox is already set to default and pinned.
 
+mr2022-onboarding-get-started-primary-button-label = Snøgg konfigurering
 
 ## MR2022 Import Settings screen strings
 
+mr2022-onboarding-import-header = Lynrask konfigurering
+mr2022-onboarding-import-subtitle = Konfiguer { -brand-short-name } slik du likar han. Legg til bokmerke, passord, og meir, frå den gamle nettlesaren din.
+mr2022-onboarding-import-primary-button-label-no-attribution = Importer frå tidlegare nettlesar
 
 ## If your language uses grammatical genders, in the description for the
 ## colorway feel free to switch from "You are a X. You…" (e.g. "You are a
 ## Playmaker. You create…") to "X: you…" ("Playmaker: You create…"). This might
 ## help creating a more inclusive translation.
 
+mr2022-onboarding-colorway-title = Vel fargen som inspirerer deg
+mr2022-onboarding-colorway-subtitle = Uavhengige røyster kan endre kultur.
 mr2022-onboarding-colorway-primary-button-label = Vel fargesamansetjing
+mr2022-onboarding-colorway-primary-button-label-continue = Still inn og hald fram
+mr2022-onboarding-existing-colorway-checkbox-label = Gjer { -firefox-home-brand-name } til di fargerike startside
 mr2022-onboarding-colorway-label-default = Standard
 mr2022-onboarding-colorway-tooltip-default =
     .title = Standard
+mr2022-onboarding-colorway-tooltip-default2 =
+    .title = Gjeldande { -brand-short-name }-fargar
+mr2022-onboarding-colorway-description-default = <b>Bruk dei gjeldande { -brand-short-name }-fargane mine.</b>
 mr2022-onboarding-colorway-label-playmaker = Spelar
 mr2022-onboarding-colorway-tooltip-playmaker =
     .title = Spelar
+mr2022-onboarding-colorway-tooltip-playmaker2 =
+    .title = Spelar (raud)
 mr2022-onboarding-colorway-label-expressionist = Ekspresjonistisk
 mr2022-onboarding-colorway-tooltip-expressionist =
     .title = Ekspresjonistisk
+mr2022-onboarding-colorway-tooltip-expressionist2 =
+    .title = Ekspresjonistisk (gul)
 mr2022-onboarding-colorway-label-visionary = Visjonær
 mr2022-onboarding-colorway-tooltip-visionary =
     .title = Visjonær
+mr2022-onboarding-colorway-tooltip-visionary2 =
+    .title = Visjonær (grøn)
 mr2022-onboarding-colorway-label-activist = Aktivist
 mr2022-onboarding-colorway-tooltip-activist =
     .title = Aktivist
+mr2022-onboarding-colorway-tooltip-activist2 =
+    .title = Aktivist (blå)
 mr2022-onboarding-colorway-label-dreamer = Drøymar
 mr2022-onboarding-colorway-tooltip-dreamer =
     .title = Drøymar
+mr2022-onboarding-colorway-tooltip-dreamer2 =
+    .title = Drøymar (lilla)
 mr2022-onboarding-colorway-label-innovator = Nyskapar
 mr2022-onboarding-colorway-tooltip-innovator =
     .title = Nyskapar
+mr2022-onboarding-colorway-tooltip-innovator2 =
+    .title = Innovatør (oransje)
 
 ## MR2022 Multistage Mobile Download screen strings
 
@@ -318,6 +352,9 @@ mr2022-onboarding-colorway-tooltip-innovator =
 
 ## MR2022 Privacy Segmentation screen strings
 
+mr2022-onboarding-privacy-segmentation-button-secondary-label = Vis detaljert informasjon
 
 ## MR2022 Multistage Gratitude screen strings
 
+mr2022-onboarding-gratitude-primary-button-label = Sjå kva som er nytt
+mr2022-onboarding-gratitude-secondary-button-label = Byrje å surfe

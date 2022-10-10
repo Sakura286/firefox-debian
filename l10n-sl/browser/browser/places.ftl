@@ -67,7 +67,7 @@ places-delete-domain-data =
     .label = Pozabi na to stran
     .accesskey = P
 places-sortby-name =
-    .label = Uredi po imenu
+    .label = Razvrsti po imenu
     .accesskey = r
 # places-edit-bookmark and places-edit-generic will show one or the other and can have the same access key.
 places-edit-bookmark =
@@ -131,6 +131,10 @@ places-forget-about-this-site-forget = Pozabi
 places-library =
     .title = Knjižnica
     .style = width:700px; height:500px;
+
+places-library2 =
+    .title = Knjižnica
+    .style = min-width:700px; min-height:500px;
 
 places-organize-button =
     .label = Organiziraj

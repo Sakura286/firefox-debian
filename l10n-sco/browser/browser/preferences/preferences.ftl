@@ -270,10 +270,6 @@ files-and-applications-title = Files and Applications
 
 download-header = Doonloads
 
-download-save-to =
-    .label = Save files tae
-    .accesskey = v
-
 download-save-where = Save files tae
     .accesskey = v
 
@@ -815,6 +811,14 @@ sync-choose-what-to-sync-dialog =
     .buttonlabelextra2 = Disconnect…
     .buttonaccesskeyextra2 = D
 
+sync-choose-what-to-sync-dialog2 =
+    .title = Wale Whit Tae Sync
+    .style = min-width: 36em; min-height: 35em;
+    .buttonlabelaccept = Save Chynges
+    .buttonaccesskeyaccept = S
+    .buttonlabelextra2 = Disconnect…
+    .buttonaccesskeyextra2 = D
+
 sync-engine-bookmarks =
     .label = Buikmerks
     .accesskey = m
@@ -1322,8 +1326,3 @@ httpsonly-radio-disabled =
 desktop-folder-name = Desktap
 downloads-folder-name = Doonloads
 choose-download-folder-title = Wale Doonload Folder:
-
-# Variables:
-#   $service-name (String) - Name of a cloud storage provider like Dropbox, Google Drive, etc...
-save-files-to-cloud-storage =
-    .label = Save files tae { $service-name }

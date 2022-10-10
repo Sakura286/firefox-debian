@@ -46,6 +46,10 @@ browser-main-window-mac =
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
 
+private-browsing-shortcut-text = { -brand-short-name } Maxfiy koʻrish
+
+private-browsing-shortcut-text-2 = { -brand-shortcut-name } Maxfiy koʻrish
+
 ##
 
 urlbar-identity-button =
@@ -118,6 +122,11 @@ urlbar-tabtosearch-onboard = Kerakli narsalarni tezroq topish uchun bu yorliq us
 
 ## Local search mode indicator labels in the urlbar
 
+urlbar-search-mode-bookmarks = Xatchoʻplar
+urlbar-search-mode-tabs = Varaqlar
+urlbar-search-mode-history = Tarix
+
+urlbar-search-mode-actions = Amallar
 
 ##
 
@@ -216,6 +225,41 @@ search-one-offs-add-engine-menu =
 ##    restrict their searches to certain sources (e.g., "*" to search only
 ##    bookmarks).
 
+search-one-offs-bookmarks =
+    .tooltiptext = Xatchoʻplar ({ $restrict })
+search-one-offs-tabs =
+    .tooltiptext = Tarix ({ $restrict })
+search-one-offs-history =
+    .tooltiptext = Tarix ({ $restrict })
+
+search-one-offs-actions =
+    .tooltiptext = Amallar ({ $restrict })
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action.
+
+# Opens the about:addons page in the home / recommendations section
+quickactions-addons = Qoʻshimchalarni koʻrish
+quickactions-cmd-addons = qoʻshimchalar,kengaytmalar, mavzular
+
+quickactions-cmd-addons2 = qoʻshimchalar
+
+# Opens the bookmarks library window
+quickactions-bookmarks = Xatchoʻplarni koʻrish
+quickactions-cmd-bookmarks = xatchoʻplar
+
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = Tarixni tozalash
+quickactions-cmd-clearhistory = tarixni tozalash
+
+# Opens about:downloads page
+quickactions-downloads = Yuklanmalarni ochish
+quickactions-cmd-downloads = yuklab olingan fayllar
+
+# Opens about:addons page in the extensions section
+quickactions-extensions = Kengaytmalarni boshqarish
+quickactions-cmd-extensions = kengaytmalar
 
 ## Bookmark Panel
 
@@ -314,6 +358,8 @@ popup-all-windows-shared = Ekraningizdagi barcha ko‘rinadigan oynalar bo‘lis
 
 ## WebRTC window or screen share tab switch warning
 
+sharing-warning-window = { -brand-short-name }ni ulashyapsiz. Boshqa odamlar yangi varaqqa oʻtganingizda koʻra olishadi.
+sharing-warning-screen = Toʻliq ekranni ulashyapsiz. Boshqa odamlar yangi varaqqa oʻtganingizda koʻra olishadi.
 
 ## DevTools F12 popup
 
@@ -527,8 +573,6 @@ toolbar-settings-button =
            *[other] Sozlamalarni ochish
         }
 
-## More items
-
 toolbar-overflow-customize-button =
     .label = Asboblar panelini sozlash…
     .accesskey = C
@@ -571,8 +615,6 @@ panel-save-update-password = Parol
 
 ## Add-on removal warning
 
-
-## Remote / Synced tabs
 
 ##
 
@@ -667,3 +709,6 @@ data-reporting-notification-message = { -brand-short-name } automatik tarzda bir
 data-reporting-notification-button =
     .label = Bo‘lishish kerak bo‘lganlarni tanlash
     .accesskey = t
+
+## Unified extensions (toolbar) button
+

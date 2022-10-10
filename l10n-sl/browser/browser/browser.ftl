@@ -17,8 +17,8 @@
 browser-main-window =
     .data-title-default = { -brand-full-name }
     .data-title-private = { -brand-full-name } (Zasebno brskanje)
-    .data-content-title-default = { $content-title } - { -brand-full-name }
-    .data-content-title-private = { $content-title } - { -brand-full-name } (Zasebno brskanje)
+    .data-content-title-default = { $content-title } – { -brand-full-name }
+    .data-content-title-private = { $content-title } – { -brand-full-name } (Zasebno brskanje)
 # These are the default window titles on macOS. The first two are for use when
 # there is no content title:
 #
@@ -35,9 +35,9 @@ browser-main-window =
 #  $content-title (String): the title of the web content.
 browser-main-window-mac =
     .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } - (Zasebno brskanje)
+    .data-title-private = { -brand-full-name } – (Zasebno brskanje)
     .data-content-title-default = { $content-title }
-    .data-content-title-private = { $content-title } - (Zasebno brskanje)
+    .data-content-title-private = { $content-title } – (Zasebno brskanje)
 # These are the default window titles everywhere except macOS. The first two
 # attributes are used when the web content opened has no title:
 #
@@ -77,6 +77,7 @@ browser-main-window-mac-window-titles =
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
 private-browsing-shortcut-text = { -brand-short-name } – Zasebno brskanje
+private-browsing-shortcut-text-2 = { -brand-shortcut-name } – Zasebno brskanje
 
 ##
 
@@ -267,9 +268,6 @@ search-one-offs-actions =
     .tooltiptext = Dejanja ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -325,6 +323,9 @@ quickactions-cmd-update = posodobi
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Pokaži vir
 quickactions-cmd-viewsource = pokaži vir, vir
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Več o hitrih dejanjih
 
 ## Bookmark Panel
 
@@ -493,6 +494,9 @@ popup-select-microphone-icon =
     .tooltiptext = Mikrofon
 popup-select-speaker-icon =
     .tooltiptext = Zvočniki
+popup-select-window-or-screen =
+    .label = Okno ali zaslon:
+    .accesskey = k
 popup-all-windows-shared = Vsa vidna okna na vašem zaslonu bodo v skupni rabi.
 popup-screen-sharing-block =
     .label = Zavrni
@@ -514,6 +518,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = Za uporabo bližnjice F12 prvič odprite razvojna orodja iz menija Spletni razvoj.
+enable-devtools-popup-description2 = Za uporabo bližnjice F12 prvič odprite razvojna orodja iz menija Orodja brskalnika.
 
 ## URL Bar
 

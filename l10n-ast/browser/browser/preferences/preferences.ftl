@@ -251,10 +251,6 @@ files-and-applications-title = Ficheros y aplicaciones
 
 download-header = Descargues
 
-download-save-to =
-    .label = Guardar los ficheros en
-    .accesskey = d
-
 download-save-where = Guardar los ficheros en
     .accesskey = d
 
@@ -772,6 +768,14 @@ sync-choose-what-to-sync-dialog =
     .buttonlabelextra2 = Desconectase...
     .buttonaccesskeyextra2 = D
 
+sync-choose-what-to-sync-dialog2 =
+    .title = Escoyeta de lo que compartir
+    .style = min-width: 36em; min-height: 35em;
+    .buttonlabelaccept = Guardar los cambeos
+    .buttonaccesskeyaccept = G
+    .buttonlabelextra2 = Desconectase...
+    .buttonaccesskeyextra2 = D
+
 sync-engine-bookmarks =
     .label = Marcadores
     .accesskey = m
@@ -1253,8 +1257,3 @@ httpsonly-radio-disabled =
 desktop-folder-name = Escritoriu
 downloads-folder-name = Descargues
 choose-download-folder-title = Escoyeta d'una carpeta de descarga
-
-# Variables:
-#   $service-name (String) - Name of a cloud storage provider like Dropbox, Google Drive, etc...
-save-files-to-cloud-storage =
-    .label = Guardar los ficheros en { $service-name }

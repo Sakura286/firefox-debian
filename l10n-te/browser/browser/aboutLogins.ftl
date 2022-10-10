@@ -68,6 +68,7 @@ about-logins-list-section-week = గత 7 రోజులు
 
 ## Introduction screen
 
+about-logins-login-intro-heading-logged-out2 = మీరు భద్రపరచుకున్న ప్రవేశాల కోసం చూస్తున్నారా? వాటిని దిగుమతి చేసుకోండి లేదా సింక్‌ను చేతనం చేసుకోండి.
 about-logins-login-intro-heading-logged-in = సింక్రనిత ప్రవేశాలేమీ కనబడలేదు.
 login-intro-description = మరో పరికరంలో మీ ప్రవేశాలను { -brand-product-name }‌లో భద్రపరచుకొని ఉంటే, వాటిని ఇక్కడకు తెచ్చుకోవడం ఇలా:
 
@@ -77,6 +78,7 @@ login-item-new-login-title = కొత్త ప్రవేశాన్ని �
 login-item-edit-button = మార్చు
 about-logins-login-item-remove-button = తొలగించు
 login-item-origin-label = వెబ్‌సైటు చిరునామా
+login-item-tooltip-message = ఇది మీరు ప్రవేశించే వెబ్‌సైటు చిరునామాకి ఖచ్చితంగా సరిపోలుతుందని నిర్ధారించుకోండి.
 login-item-origin =
     .placeholder = https://www.example.com
 login-item-username-label = వాడుకరి పేరు
@@ -104,6 +106,8 @@ about-logins-os-auth-dialog-caption = { -brand-full-name }
 ## and includes subtitle of "Enter password for the user "xxx" to allow this." These
 ## notes are only valid for English. Please test in your respected locale.
 
+# This message can be seen when attempting to edit a login in about:logins on Windows.
+about-logins-edit-login-os-auth-dialog-message-win = మీ ప్రవేశ వివరాలను మార్చడానికి, మీ విండోస్ ప్రవేశ వివరాలను ఇవ్వండి. ఇది మా ఖాతాల భద్రతను కాపాడడంలో ఉపయోగపడుతుంది.
 # This message can be seen when attempting to edit a login in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-edit-login-os-auth-dialog-message-macosx = భద్రపరచిన ప్రవేశాన్ని సవరించు
@@ -241,6 +245,7 @@ about-logins-import-dialog-title = దిగుమతి పూర్తయి�
 about-logins-import-dialog-done = పూర్తయింది
 
 about-logins-import-dialog-error-title = దిగుమతి లోపం
+about-logins-import-dialog-error-conflicting-values-description = ఉదాహరణకు: ఒకే ప్రవేశానికి పలు వాడుకరి పేర్లు, సంకేతపదాలు, చిరునామాలు, మొదలైనవి.
 about-logins-import-dialog-error-file-format-title = ఫైలు ఫార్మాటు సమస్య
 about-logins-import-dialog-error-file-permission-title = ఫైలును చదవలేకపోతున్నాం
 about-logins-import-dialog-error-no-logins-imported = ప్రవేశాలేమీ దిగుమతి కాలేదు
@@ -265,6 +270,10 @@ about-logins-import-report-row-description-added = కొత్త ప్రవ�
 ## Variables:
 ##  $count (number) - The number of affected elements
 
+about-logins-import-report-error =
+    { $count ->
+       *[other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">పొరపాట్లు</div> <div data-l10n-name="not-imported">(దిగుమతి చేయలేదు)</div>
+    }
 
 ## Logins import report page
 

@@ -253,10 +253,6 @@ files-and-applications-title = Taq Yakb'äl chuqa' taq Chokoy
 
 download-header = Taq qasanïk
 
-download-save-to =
-    .label = Keyak yakb'äl pa
-    .accesskey = y
-
 download-save-where = Keyak yakb'äl pa
     .accesskey = y
 
@@ -798,6 +794,14 @@ sync-choose-what-to-sync-dialog =
     .buttonlabelextra2 = Nichup…
     .buttonaccesskeyextra2 = c
 
+sync-choose-what-to-sync-dialog2 =
+    .title = Tacha' Achike Naxïm
+    .style = min-width: 36em; min-height: 35em;
+    .buttonlabelaccept = Keyak Jaloj
+    .buttonaccesskeyaccept = K
+    .buttonlabelextra2 = Nichup…
+    .buttonaccesskeyextra2 = c
+
 sync-engine-bookmarks =
     .label = Taq yaketal
     .accesskey = e
@@ -1291,8 +1295,3 @@ httpsonly-radio-disabled =
 desktop-folder-name = Kematz'ib'ab'äl
 downloads-folder-name = Taq qasanïk
 choose-download-folder-title = Ticha' yakwuj, ri xkeruyäk taq qasanïk:
-
-# Variables:
-#   $service-name (String) - Name of a cloud storage provider like Dropbox, Google Drive, etc...
-save-files-to-cloud-storage =
-    .label = Keyak taq yakb'äl pa { $service-name }

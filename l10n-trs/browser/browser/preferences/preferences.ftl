@@ -194,10 +194,6 @@ files-and-applications-title = Archivo ni aplikasion
 
 download-header = Nadunínj
 
-download-save-to =
-    .label = Na'ninj so' archivo riña
-    .accesskey = a
-
 download-save-where = Na'ninj so' archivo riña
     .accesskey = a
 
@@ -665,6 +661,14 @@ sync-choose-what-to-sync-dialog =
     .buttonlabelextra2 = Nitāj si 'iaj sunj…
     .buttonaccesskeyextra2 = D
 
+sync-choose-what-to-sync-dialog2 =
+    .title = Ni'iāj nùhuin si ruhuât nāgi'iaj nuguàn'ànt
+    .style = min-width: 36em; min-height: 35em;
+    .buttonlabelaccept = Na'nïnj sà' nej sa nadunât
+    .buttonaccesskeyaccept = S
+    .buttonlabelextra2 = Nitāj si 'iaj sunj…
+    .buttonaccesskeyextra2 = D
+
 sync-engine-bookmarks =
     .label = Sa raj sun nichrò' doj
     .accesskey = S
@@ -1072,8 +1076,3 @@ certs-devices =
 desktop-folder-name = Eskritorio
 downloads-folder-name = Nadunínj
 choose-download-folder-title = Ganahui dane' gima sa' sa naduninjt
-
-# Variables:
-#   $service-name (String) - Name of a cloud storage provider like Dropbox, Google Drive, etc...
-save-files-to-cloud-storage =
-    .label = Na'nïnj sà' archîbo riña { $service-name }

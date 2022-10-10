@@ -33,6 +33,8 @@ update-unsupported = U kunt op dit systeem geen updates meer installeren. <label
 
 update-restarting = Herstarten…
 
+update-internal-error = Kan niet controleren op updates vanwege een interne fout. Updates beschikbaar op <label data-l10n-name="manual-link"/>
+
 channel-description = U gebruikt momenteel het <label data-l10n-name="current-channel"></label>-updatekanaal.
 
 warningDesc-version = { -brand-short-name } is experimenteel en kan onstabiel zijn.

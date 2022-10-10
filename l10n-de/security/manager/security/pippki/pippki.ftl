@@ -16,8 +16,6 @@ change-password-old = Aktuelles Passwort:
 change-password-new = Neues Passwort:
 change-password-reenter = Neues Passwort (nochmals):
 
-## Reset Password dialog
-
 pippki-failed-pw-change = Passwort konnte nicht geändert werden.
 pippki-incorrect-pw = Sie haben nicht das richtige aktuelle Passwort eingegeben. Bitte versuchen Sie es erneut.
 pippki-pw-change-ok = Passwort erfolgreich geändert.
@@ -33,9 +31,12 @@ pippki-pw-change2empty-in-fips-mode = Sie sind derzeit im FIPS-Modus. FIPS benö
 reset-primary-password-window =
     .title = Hauptpasswort zurücksetzen
     .style = width: 40em
+
+reset-primary-password-window2 =
+    .title = Hauptpasswort zurücksetzen
+    .style = min-width: 40em
 reset-password-button-label =
     .label = Zurücksetzen
-
 reset-primary-password-text = Wenn Sie Ihr Hauptpasswort zurücksetzen, gehen all Ihre gespeicherten Web- und E-Mail-Passwörter, Formulardaten, persönlichen Zertifikate und privaten Schlüssel verloren. Soll Ihr Hauptpasswort trotzdem zurückgesetzt werden?
 
 pippki-reset-password-confirmation-title = Hauptpasswort zurücksetzen
@@ -46,6 +47,10 @@ pippki-reset-password-confirmation-message = Ihr Hauptpasswort wurde zurückgese
 download-cert-window =
     .title = Herunterladen des Zertifikats
     .style = width: 46em
+
+download-cert-window2 =
+    .title = Herunterladen des Zertifikats
+    .style = min-width: 46em
 download-cert-message = Sie wurden gebeten, einer neuen Zertifizierungsstelle (CA) zu vertrauen.
 download-cert-trust-ssl =
     .label = Dieser CA vertrauen, um Websites zu identifizieren.

@@ -6,6 +6,10 @@ blocklist-window =
     .title = Lokunarlistar
     .style = width: 55em
 
+blocklist-window2 =
+    .title = Lokunarlistar
+    .style = min-width: 55em
+
 blocklist-description = Veldu listann sem { -brand-short-name } notar til að loka á rekjara. Listar í boði <a data-l10n-name="disconnect-link" title="Discoonnect"> Aftengja </a>.
 blocklist-close-key =
     .key = w

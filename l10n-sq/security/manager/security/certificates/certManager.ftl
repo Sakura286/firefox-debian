@@ -30,6 +30,10 @@ certmgr-edit-ca-cert =
     .title = Përpunoni rregullime besueshmërie dëshmish AD-sh
     .style = width: 48em;
 
+certmgr-edit-ca-cert2 =
+    .title = Përpunoni rregullime besueshmërie dëshmish AD-sh
+    .style = min-width: 48em;
+
 certmgr-edit-cert-edit-trust = Përpunoni rregullime besueshmërie:
 
 certmgr-edit-cert-trust-ssl =
@@ -41,6 +45,10 @@ certmgr-edit-cert-trust-email =
 certmgr-delete-cert =
     .title = Fshini Dëshmi
     .style = width: 48em; height: 24em;
+
+certmgr-delete-cert2 =
+    .title = Fshini Dëshmi
+    .style = min-width: 48em; min-height: 24em;
 
 certmgr-cert-host =
     .label = Strehë

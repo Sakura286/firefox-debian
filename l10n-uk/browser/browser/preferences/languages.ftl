@@ -6,6 +6,10 @@ webpage-languages-window =
     .title = Налаштування мови вебсторінок
     .style = width: 40em
 
+webpage-languages-window2 =
+    .title = Налаштування мови вебсторінок
+    .style = min-width: 40em
+
 languages-close-key =
     .key = w
 
@@ -52,6 +56,10 @@ languages-active-code-format =
 browser-languages-window =
     .title = Налаштування мови { -brand-short-name }
     .style = width: 40em
+
+browser-languages-window2 =
+    .title = Налаштування мови { -brand-short-name }
+    .style = min-width: 40em
 
 browser-languages-description = { -brand-short-name } типово показуватиме сторінки першою мовою зі списку, а інші мови у вказаному порядку, за необхідності.
 

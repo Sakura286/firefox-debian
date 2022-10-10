@@ -33,6 +33,8 @@ update-unsupported = La dernière version n’est pas disponible pour votre syst
 
 update-restarting = Redémarrage…
 
+update-internal-error = Une erreur interne empêche la vérification des mises à jour. Elles sont disponibles sur <label data-l10n-name="manual-link"/>
+
 channel-description = Vous utilisez actuellement le canal de mise à jour <label data-l10n-name="current-channel"></label>.
 
 warningDesc-version = { -brand-short-name } est expérimental et peut être instable.

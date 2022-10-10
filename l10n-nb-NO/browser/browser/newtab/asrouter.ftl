@@ -12,25 +12,33 @@ cfr-doorhanger-feature-heading = Anbefalt funksjon
 
 cfr-doorhanger-extension-sumo-link =
     .tooltiptext = Hvorfor ser jeg dette
+
 cfr-doorhanger-extension-cancel-button = Ikke nå
     .accesskey = n
+
 cfr-doorhanger-extension-ok-button = Legg til nå
     .accesskey = e
+
 cfr-doorhanger-extension-manage-settings-button = Behandle anbefalingsinnstillinger
     .accesskey = B
+
 cfr-doorhanger-extension-never-show-recommendation = Ikke vis meg denne anbefalingen
     .accesskey = s
+
 cfr-doorhanger-extension-learn-more-link = Les mer
+
 # This string is used on a new line below the add-on name
 # Variables:
 #   $name (String) - Add-on author name
 cfr-doorhanger-extension-author = av { $name }
+
 # This is a notification displayed in the address bar.
 # When clicked it opens a panel with a message for the user.
 cfr-doorhanger-extension-notification = Anbefaling
 cfr-doorhanger-extension-notification2 = Anbefaling
     .tooltiptext = Utvidelsesanbefaling
     .a11y-announcement = Utvidelsesanbefaling tilgjengelig
+
 # This is a notification displayed in the address bar.
 # When clicked it opens a panel with a message for the user.
 cfr-doorhanger-feature-notification = Anbefaling
@@ -77,9 +85,11 @@ cfr-protections-panel-link-text = Les mer
 # This string is used by screen readers to offer a text based alternative for
 # the notification icon
 cfr-badge-reader-label-newfeature = Ny funksjon:
+
 cfr-whatsnew-button =
     .label = Hva er nytt
     .tooltiptext = Hva er nytt
+
 cfr-whatsnew-release-notes-link-text = Les utgivelsesnotatene
 
 ## Enhanced Tracking Protection Milestones
@@ -155,6 +165,7 @@ spotlight-total-cookie-protection-body = Total beskyttelse mot infokapsler stopp
 spotlight-total-cookie-protection-expanded = { -brand-short-name }bygger et gjerde rundt infokapsler, og begrenser dem til nettstedet du er på, slik at sporere ikke kan bruke dem til å følge deg. Med tidlig tilgang hjelper du med å optimalisere denne funksjonen slik at vi kan fortsette å bygge et bedre nett for alle.
 spotlight-total-cookie-protection-primary-button = Slå på total beskyttelse mot infokapsler
 spotlight-total-cookie-protection-secondary-button = Ikke nå
+
 cfr-total-cookie-protection-header = Takket være deg er { -brand-short-name } mer privat og sikrere enn noen gang
 # "Early access" for this feature rollout means it's a "feature preview" or
 # "soft launch". Only those who received it and accepted are shown this message.
@@ -172,3 +183,49 @@ spotlight-pin-primary-button =
        *[other] Fest til oppgavelinjen
     }
 spotlight-pin-secondary-button = Ikke nå
+
+## MR2022 Background Update Windows native toast notification strings.
+##
+## These strings will be displayed by the Windows operating system in
+## a native toast, like:
+##
+## <b>multi-line title</b>
+## multi-line text
+## <img>
+## [ primary button ] [ secondary button ]
+##
+## The button labels are fitted into narrow fixed-width buttons by
+## Windows and therefore must be as narrow as possible.
+
+mr2022-background-update-toast-title = Ny { -brand-short-name }. Mer privat. Færre sporere. Ingen kompromisser.
+mr2022-background-update-toast-text = Prøv den nyeste { -brand-short-name } nå, oppgradert med vår sterkeste anti-sporingsbeskyttelse hittil.
+
+# This button label will be fitted into a narrow fixed-width button by
+# Windows. Try to not exceed the width of the English text (compare it
+# using a variable font like Arial): the button can only fit 1-2
+# additional characters, exceeding characters will be truncated.
+mr2022-background-update-toast-primary-button-label = Åpne { -brand-shorter-name } nå
+
+# This button label will be fitted into a narrow fixed-width button by
+# Windows. Try to not exceed the width of the English text (compare it using a
+# variable font like Arial): the button can only fit 1-2 additional characters,
+# exceeding characters will be truncated.
+mr2022-background-update-toast-secondary-button-label = Påminn senere
+
+## Firefox View CFR
+
+firefoxview-cfr-primarybutton = Prøv det
+    .accesskey = t
+firefoxview-cfr-secondarybutton = Ikke nå
+    .accesskey = n
+firefoxview-cfr-header = Få tilbake nylig lukkede faner med { -firefoxview-brand-name }
+firefoxview-cfr-body = sømløst bytting mellom enheter og legg til en fargeklatt i nettleseren din.
+
+## Firefox View Spotlight
+
+firefoxview-spotlight-promo-title = Si hei til { -firefoxview-brand-name }
+
+# “Poof” refers to the expression to convey when something or someone suddenly disappears, or in this case, reappears. For example, “Poof, it’s gone.”
+firefoxview-spotlight-promo-subtitle = Vil du ha den åpne fanen på telefonen din? Hent den. Trenger du siden du nettopp har besøkt? Hent den tilbake med { -firefoxview-brand-name }.
+firefoxview-spotlight-promo-primarybutton = Se hvordan det virker
+firefoxview-spotlight-promo-secondarybutton = Hopp over

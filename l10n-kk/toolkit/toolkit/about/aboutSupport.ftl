@@ -161,6 +161,7 @@ media-device-channels = Арналар
 media-device-rate = Жиілігі
 media-device-latency = Кідірісі
 media-capabilities-title = Медиа мүмкіндіктері
+media-codec-support-info = Кодек қолдау ақпараты
 # List all the entries of the database.
 media-capabilities-enumerate = Дерекқор жазбаларын шығару
 
@@ -349,7 +350,6 @@ fission-status-experiment-treatment = Тәжірибемен іске қосыл
 fission-status-disabled-by-e10s-env = Қоршаммен сөндірілген
 fission-status-enabled-by-env = Қоршаммен іске қосылған
 fission-status-disabled-by-env = Қоршаммен сөндірілген
-fission-status-disabled-by-safe-mode = Қауіпсіз режиммен сөндірілген
 fission-status-enabled-by-default = Үнсіз келісім бойынша іске қосылған
 fission-status-disabled-by-default = Үнсіз келісім бойынша сөндірілген
 fission-status-enabled-by-user-pref = Пайдаланушымен іске қосылған

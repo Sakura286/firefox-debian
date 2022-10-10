@@ -128,6 +128,10 @@ places-library =
     .title = Biltegia
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = Biltegia
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = Antolatu
     .tooltiptext = Antolatu laster-markak

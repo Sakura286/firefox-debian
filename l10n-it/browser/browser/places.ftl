@@ -9,8 +9,8 @@ places-open-in-tab =
     .label = Apri in nuova scheda
     .accesskey = h
 places-open-in-container-tab =
-  .label = Apri in nuova scheda contenitore
-  .accesskey = o
+    .label = Apri in nuova scheda contenitore
+    .accesskey = o
 places-open-all-bookmarks =
     .label = Apri tutti i segnalibri
     .accesskey = u
@@ -99,8 +99,8 @@ other-bookmarks-folder =
     .label = Altri segnalibri
 
 places-show-in-folder =
-  .label = Mostra nella cartella
-  .accesskey = M
+    .label = Mostra nella cartella
+    .accesskey = M
 
 places-delete-bookmark =
     .label =
@@ -125,6 +125,10 @@ places-forget-about-this-site-forget = Dimentica
 places-library =
     .title = Libreria
     .style = width:700px; height:500px;
+
+places-library2 =
+    .title = Libreria
+    .style = min-width:700px; min-height:500px;
 
 places-organize-button =
     .label = Organizza

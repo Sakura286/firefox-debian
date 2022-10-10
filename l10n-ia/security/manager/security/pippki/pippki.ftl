@@ -31,6 +31,10 @@ pippki-pw-change2empty-in-fips-mode = Tu es actualmente in modo FIPS. FIPS requi
 reset-primary-password-window =
     .title = Reinitialisar contrasigno primari
     .style = width: 40em
+
+reset-primary-password-window2 =
+    .title = Reinitialisar contrasigno primari
+    .style = min-width: 40em
 reset-password-button-label =
     .label = Reinitialisar
 reset-primary-password-text = Si tu reinitialisa tu contrasigno primari, tote tu contrasignos web e email, tu certificatos personal e claves private essera oblidate. Desira tu vermente reinitialisar tu contrasigno primari?
@@ -43,6 +47,10 @@ pippki-reset-password-confirmation-message = Tu contrasigno primari ha essite re
 download-cert-window =
     .title = Discargante certificato
     .style = width: 46em
+
+download-cert-window2 =
+    .title = Discargante certificato
+    .style = min-width: 46em
 download-cert-message = On te ha demandate confider a un nove autoritate de certification (CA).
 download-cert-trust-ssl =
     .label = Confider a iste CA pro identificar sitos del web.

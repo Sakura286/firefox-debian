@@ -16,8 +16,6 @@ change-password-old = Ancien mot de passe
 change-password-new = Saisissez le nouveau mot de passe
 change-password-reenter = Saisissez-le à nouveau
 
-## Reset Password dialog
-
 pippki-failed-pw-change = Impossible de changer le mot de passe.
 pippki-incorrect-pw = Vous n’avez pas saisi correctement le mot de passe actuel. Veuillez réessayer.
 pippki-pw-change-ok = Le mot de passe a été changé.
@@ -33,9 +31,12 @@ pippki-pw-change2empty-in-fips-mode = Vous êtes actuellement en mode FIPS. Ce m
 reset-primary-password-window =
     .title = Effacer le mot de passe principal
     .style = width: 40em
+
+reset-primary-password-window2 =
+    .title = Effacer le mot de passe principal
+    .style = min-width: 40em
 reset-password-button-label =
     .label = Effacer
-
 reset-primary-password-text = Si vous effacez votre mot de passe principal, tous vos mots de passe web et courrier, vos certificats personnels et vos clés privées seront oubliés. Voulez-vous vraiment supprimer le mot de passe principal ?
 
 pippki-reset-password-confirmation-title = Effacer le mot de passe principal
@@ -46,6 +47,10 @@ pippki-reset-password-confirmation-message = Votre mot de passe principal a ét�
 download-cert-window =
     .title = Téléchargement du certificat
     .style = width: 46em
+
+download-cert-window2 =
+    .title = Téléchargement du certificat
+    .style = min-width: 46em
 download-cert-message = On vous a demandé de confirmer une nouvelle autorité de certification (AC).
 download-cert-trust-ssl =
     .label = Confirmer cette AC pour identifier des sites web.

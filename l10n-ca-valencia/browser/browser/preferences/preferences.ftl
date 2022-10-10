@@ -270,10 +270,6 @@ files-and-applications-title = Fitxers i aplicacions
 
 download-header = Baixades
 
-download-save-to =
-    .label = Guarda els fitxers a
-    .accesskey = s
-
 download-save-where = Guarda els fitxers a
     .accesskey = s
 
@@ -815,6 +811,14 @@ sync-choose-what-to-sync-dialog =
     .buttonlabelextra2 = Desconnecta…
     .buttonaccesskeyextra2 = D
 
+sync-choose-what-to-sync-dialog2 =
+    .title = Trieu què voleu sincronitzar
+    .style = min-width: 36em; min-height: 35em;
+    .buttonlabelaccept = Guarda els canvis
+    .buttonaccesskeyaccept = c
+    .buttonlabelextra2 = Desconnecta…
+    .buttonaccesskeyextra2 = D
+
 sync-engine-bookmarks =
     .label = Adreces d'interés
     .accesskey = d
@@ -1326,8 +1330,3 @@ httpsonly-radio-disabled =
 desktop-folder-name = Escriptori
 downloads-folder-name = Baixades
 choose-download-folder-title = Tria la carpeta de baixades:
-
-# Variables:
-#   $service-name (String) - Name of a cloud storage provider like Dropbox, Google Drive, etc...
-save-files-to-cloud-storage =
-    .label = Guarda els fitxers al { $service-name }

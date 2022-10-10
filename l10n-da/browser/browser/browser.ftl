@@ -77,6 +77,7 @@ browser-main-window-mac-window-titles =
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
 private-browsing-shortcut-text = Privat browsing med { -brand-short-name }
+private-browsing-shortcut-text-2 = Privat browsing med { -brand-shortcut-name }
 
 ##
 
@@ -267,9 +268,6 @@ search-one-offs-actions =
     .tooltiptext = Handlinger ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -325,6 +323,9 @@ quickactions-cmd-update = opdater
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Vis kildekode
 quickactions-cmd-viewsource = vis kildekode, kildekode
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Læs mere om Hurtige handlinger
 
 ## Bookmark Panel
 
@@ -485,6 +486,9 @@ popup-select-microphone-icon =
     .tooltiptext = Mikrofon
 popup-select-speaker-icon =
     .tooltiptext = Højttalere
+popup-select-window-or-screen =
+    .label = Vindue eller skærm:
+    .accesskey = V
 popup-all-windows-shared = Alle synlige vinduer på din skærm vil blive delt.
 popup-screen-sharing-block =
     .label = Bloker
@@ -506,6 +510,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = For at bruge F12 som genvej skal du først åbne udviklerværktøj fra menuen Webudvikler.
+enable-devtools-popup-description2 = For at bruge F12 som genvej skal du først åbne udviklerværktøj fra menuen Browser-værktøj.
 
 ## URL Bar
 

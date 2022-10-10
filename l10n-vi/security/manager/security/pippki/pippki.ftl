@@ -16,8 +16,6 @@ change-password-old = Mật khẩu hiện tại:
 change-password-new = Mật khẩu mới:
 change-password-reenter = Mật khẩu mới (nhập lại):
 
-## Reset Password dialog
-
 pippki-failed-pw-change = Không thể thay đổi mật khẩu.
 pippki-incorrect-pw = Bạn đã không nhập đúng mật khẩu hiện tại. Vui lòng thử lại.
 pippki-pw-change-ok = Đã thay đổi mật khẩu.
@@ -33,9 +31,12 @@ pippki-pw-change2empty-in-fips-mode = Bạn hiện đang ở chế độ FIPS. F
 reset-primary-password-window =
     .title = Đặt lại mật khẩu chính
     .style = width: 40em
+
+reset-primary-password-window2 =
+    .title = Đặt lại mật khẩu chính
+    .style = min-width: 40em
 reset-password-button-label =
     .label = Đặt lại
-
 reset-primary-password-text = Nếu bạn đặt lại mật khẩu chính, toàn bộ các mật khẩu web, email, dữ liệu biểu mẫu, chứng chỉ và khóa cá nhân đã lưu sẽ bị xóa. Bạn có chắc muốn đặt lại mật khẩu chính của mình không?
 
 pippki-reset-password-confirmation-title = Đặt lại mật khẩu chính
@@ -46,6 +47,10 @@ pippki-reset-password-confirmation-message = Đã đặt lại mật khẩu chí
 download-cert-window =
     .title = Đang tải Chứng chỉ
     .style = width: 46em
+
+download-cert-window2 =
+    .title = Đang tải Chứng chỉ
+    .style = min-width: 46em
 download-cert-message = Bạn được hỏi có tin tưởng một CA (Bên thẩm định Chứng chỉ) mới hay không.
 download-cert-trust-ssl =
     .label = Tin CA này để nhận diện các trang web.

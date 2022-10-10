@@ -218,10 +218,6 @@ files-and-applications-title = Fichers y aplicacions
 
 download-header = Descargas
 
-download-save-to =
-    .label = Alzar os fichers en
-    .accesskey = A
-
 download-save-where = Alzar os fichers en
     .accesskey = A
 
@@ -710,6 +706,14 @@ sync-choose-what-to-sync-dialog =
     .buttonlabelextra2 = Desconnectau…
     .buttonaccesskeyextra2 = D
 
+sync-choose-what-to-sync-dialog2 =
+    .title = Tría qué quiers sincronizar
+    .style = min-width: 36em; min-height: 35em;
+    .buttonlabelaccept = Alzar cambios
+    .buttonaccesskeyaccept = A
+    .buttonlabelextra2 = Desconnectau…
+    .buttonaccesskeyextra2 = D
+
 sync-engine-bookmarks =
     .label = Marcapachinas
     .accesskey = M
@@ -1171,8 +1175,3 @@ httpsonly-radio-disabled =
 desktop-folder-name = Escritorio
 downloads-folder-name = Descargas
 choose-download-folder-title = Trigar a carpeta de descargas:
-
-# Variables:
-#   $service-name (String) - Name of a cloud storage provider like Dropbox, Google Drive, etc...
-save-files-to-cloud-storage =
-    .label = Alzar fichers en { $service-name }

@@ -33,6 +33,8 @@ update-unsupported = לא ניתן לבצע עדכונים נוספים במער
 
 update-restarting = מתבצעת הפעלה מחדש…
 
+update-internal-error = לא ניתן היה לבדוק אחר עדכונים עקב שגיאה פנימית. עדכונים זמינים ב־<label data-l10n-name="manual-link"/>
+
 channel-description = כרגע על ערוץ העדכונים <label data-l10n-name="current-channel"></label>.{ "  " }
 
 warningDesc-version = תוכנת { -brand-short-name } היא נסיונית וייתכן שלא תהיה יציבה.

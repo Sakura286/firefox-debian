@@ -46,6 +46,10 @@ places-library =
     .title = Leabharlann
     .style = width:750px; height:500px;
 
+places-library2 =
+    .title = Leabharlann
+    .style = min-width:750px; min-height:500px;
+
 places-organize-button =
     .label = Eagraigh
     .tooltiptext = Eagraigh leabharmharcanna

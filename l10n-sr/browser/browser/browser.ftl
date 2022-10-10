@@ -267,9 +267,6 @@ search-one-offs-actions =
     .tooltiptext = Радње ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -498,6 +495,9 @@ popup-select-microphone-icon =
     .tooltiptext = Микрофон
 popup-select-speaker-icon =
     .tooltiptext = Звучници
+popup-select-window-or-screen =
+    .label = Прозор или екран:
+    .accesskey = П
 popup-all-windows-shared = Сви видљиви прозори на екрану ће бити подељени.
 popup-screen-sharing-block =
     .label = Блокирај

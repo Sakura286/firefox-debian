@@ -77,6 +77,7 @@ browser-main-window-mac-window-titles =
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
 private-browsing-shortcut-text = Kundahára ñemigua { -brand-short-name } ndive
+private-browsing-shortcut-text-2 = { -brand-shortcut-name } Ñeikundaha ñemi
 
 ##
 
@@ -265,9 +266,6 @@ search-one-offs-history =
     .tooltiptext = Tebiasakue ({ $restrict })
 search-one-offs-actions =
     .tooltiptext = Ñemongu’e ({ $restrict })
-
-## QuickActions are shown in the urlbar as the user types a matching string
-
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
@@ -485,6 +483,9 @@ popup-select-microphone-icon =
     .tooltiptext = Ñe’ẽatãha
 popup-select-speaker-icon =
     .tooltiptext = Ñe’ẽatãhakuéra
+popup-select-window-or-screen =
+    .label = Ovetã térã mba’erechaha:
+    .accesskey = W
 popup-all-windows-shared = Oñemosarambíta opaite ovetã ojehecháva mba’erechahápe.
 popup-screen-sharing-block =
     .label = Joko

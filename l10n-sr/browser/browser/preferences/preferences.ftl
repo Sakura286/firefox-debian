@@ -297,10 +297,6 @@ files-and-applications-title = Датотеке и програми
 
 download-header = Преузимања
 
-download-save-to =
-    .label = Локација за чување датотека:
-    .accesskey = Л
-
 download-save-where = Локација за чување датотека:
     .accesskey = Л
 
@@ -872,6 +868,14 @@ sync-choose-what-to-sync-dialog =
     .buttonlabelextra2 = Прекини везу…
     .buttonaccesskeyextra2 = П
 
+sync-choose-what-to-sync-dialog2 =
+    .title = Одаберите шта ће се синхронизовати
+    .style = min-width: 36em; min-height: 35em;
+    .buttonlabelaccept = Сачувај
+    .buttonaccesskeyaccept = С
+    .buttonlabelextra2 = Прекини везу…
+    .buttonaccesskeyextra2 = П
+
 sync-engine-bookmarks =
     .label = Обележивачи
     .accesskey = б
@@ -1409,8 +1413,3 @@ httpsonly-radio-disabled =
 desktop-folder-name = Радна површина
 downloads-folder-name = Преузимања
 choose-download-folder-title = Избор фасцикле за преузимања
-
-# Variables:
-#   $service-name (String) - Name of a cloud storage provider like Dropbox, Google Drive, etc...
-save-files-to-cloud-storage =
-    .label = Сачувајте датотеке у услузи { $service-name }

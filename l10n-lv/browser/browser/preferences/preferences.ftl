@@ -190,10 +190,6 @@ files-and-applications-title = Faili un programmas
 
 download-header = Lejupielādes
 
-download-save-to =
-    .label = Vieta, kur saglabāt failus:
-    .accesskey = k
-
 download-save-where = Vieta, kur saglabāt failus:
     .accesskey = k
 
@@ -915,8 +911,3 @@ certs-devices =
 desktop-folder-name = Darbvirsma
 downloads-folder-name = Lejupielādes
 choose-download-folder-title = Izvēlieties lejupielāžu mapi:
-
-# Variables:
-#   $service-name (String) - Name of a cloud storage provider like Dropbox, Google Drive, etc...
-save-files-to-cloud-storage =
-    .label = Saglabāt failus { $service-name }

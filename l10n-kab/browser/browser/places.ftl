@@ -130,6 +130,10 @@ places-library =
     .title = Tamkarḍit
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = Tamkarḍit
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = Suddes
     .tooltiptext = Suddes ticraḍ n isebtar

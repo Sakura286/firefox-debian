@@ -38,9 +38,11 @@ menu-quit =
             [windows] x
            *[other] Q
         }
+
 # This menu-quit-mac string is only used on macOS.
 menu-quit-mac =
     .label = Ieși din { -brand-shorter-name }
+
 menu-about =
     .label = Despre { -brand-shorter-name }
     .accesskey = A
@@ -210,6 +212,8 @@ menu-bookmark-current-tab =
     .label = Marchează fila actuală
 menu-bookmark-edit =
     .label = Editează acest marcaj
+menu-bookmark-tab =
+    .label = Marchează fila actuală…
 menu-bookmarks-all-tabs =
     .label = Marchează toate filele…
 menu-bookmarks-toolbar =

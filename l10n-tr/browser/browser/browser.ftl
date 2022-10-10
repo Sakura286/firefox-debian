@@ -77,6 +77,7 @@ browser-main-window-mac-window-titles =
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
 private-browsing-shortcut-text = { -brand-short-name } Gizli Gezinti
+private-browsing-shortcut-text-2 = { -brand-shortcut-name } Gizli Gezinti
 
 ##
 
@@ -267,9 +268,6 @@ search-one-offs-actions =
     .tooltiptext = Eylemler ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -325,6 +323,9 @@ quickactions-cmd-update = güncelle
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Kaynağı göster
 quickactions-cmd-viewsource = kaynağı görüntüle, kaynak
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Hızlı eylemler hakkında daha fazla bilgi alın
 
 ## Bookmark Panel
 
@@ -484,6 +485,9 @@ popup-select-microphone-icon =
     .tooltiptext = Mikrofon
 popup-select-speaker-icon =
     .tooltiptext = Hoparlör
+popup-select-window-or-screen =
+    .label = Pencere veya ekran:
+    .accesskey = P
 popup-all-windows-shared = Ekranınızdaki tüm görünür pencereler paylaşılacaktır.
 popup-screen-sharing-block =
     .label = Engelle
@@ -505,6 +509,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = F12 kısayolunu kullanmak için önce Web geliştirici menüsünden geliştirici araçlarını açın.
+enable-devtools-popup-description2 = F12 kısayolunu kullanmak için önce tarayıcı araçları menüsünden geliştirici araçlarını açın.
 
 ## URL Bar
 

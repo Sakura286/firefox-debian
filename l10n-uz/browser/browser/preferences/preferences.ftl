@@ -217,10 +217,6 @@ files-and-applications-title = Fayl va ilovalar
 
 download-header = Yuklab olishlar
 
-download-save-to =
-    .label = Fayllarni saqlash manzili:
-    .accesskey = s
-
 download-save-where = Fayllarni saqlash manzili:
     .accesskey = s
 
@@ -685,6 +681,14 @@ sync-choose-what-to-sync-dialog =
     .buttonlabelextra2 = Uzish…
     .buttonaccesskeyextra2 = D
 
+sync-choose-what-to-sync-dialog2 =
+    .title = Nimani sinxronlashni tanlang
+    .style = min-width: 36em; min-height: 35em;
+    .buttonlabelaccept = Oʻzgarishlarni saqlash
+    .buttonaccesskeyaccept = S
+    .buttonlabelextra2 = Uzish…
+    .buttonaccesskeyextra2 = D
+
 sync-engine-bookmarks =
     .label = Xatchoʻplar
     .accesskey = X
@@ -965,4 +969,3 @@ certs-devices =
 desktop-folder-name = Ish stoli
 downloads-folder-name = Yuklab olishlar
 choose-download-folder-title = Yuklanish jildini tanlang:
-

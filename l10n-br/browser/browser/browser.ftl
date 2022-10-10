@@ -40,11 +40,50 @@ browser-main-window-mac =
     .data-content-title-default = { $content-title }
     .data-content-title-private = { $content-title } - (Merdeiñ prevez)
 
+# These are the default window titles everywhere except macOS. The first two
+# attributes are used when the web content opened has no title:
+#
+# default - "Mozilla Firefox"
+# private - "Mozilla Firefox (Private Browsing)"
+#
+# The last two are for use when there *is* a content title.
+# Variables:
+#  $content-title (String): the title of the web content.
+browser-main-window-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = { -brand-full-name } Merdeiñ prevez
+    .data-content-title-default = { $content-title } — { -brand-full-name }
+    .data-content-title-private = { $content-title } — { -brand-full-name } Merdeiñ prevez
+
+# These are the default window titles on macOS. The first two are for use when
+# there is no content title:
+#
+# "default" - "Mozilla Firefox"
+# "private" - "Mozilla Firefox — (Private Browsing)"
+#
+# The last two are for use when there *is* a content title.
+# Do not use the brand name in the last two attributes, as we do on non-macOS.
+#
+# Also note the other subtle difference here: we use a `-` to separate the
+# brand name from `(Private Browsing)`, which does not happen on other OSes.
+#
+# Variables:
+#  $content-title (String): the title of the web content.
+browser-main-window-mac-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = { -brand-full-name } — Merdeiñ prevez
+    .data-content-title-default = { $content-title }
+    .data-content-title-private = { $content-title } — Merdeiñ prevez
+
 # This gets set as the initial title, and is overridden as soon as we start
 # updating the titlebar based on loaded tabs or private browsing state.
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
+
+private-browsing-shortcut-text = { -brand-short-name } Merdeiñ prevez
+
+private-browsing-shortcut-text-2 = { -brand-shortcut-name } Merdeiñ prevez
 
 ##
 
@@ -231,6 +270,32 @@ search-one-offs-tabs =
     .tooltiptext = Ivinelloù ({ $restrict })
 search-one-offs-history =
     .tooltiptext = Roll istor ({ $restrict })
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action.
+
+# Opens the about:addons page in the home / recommendations section
+quickactions-addons = Gwelout an askouezhioù
+quickactions-cmd-addons = adskouezhioù, astennadoù, neuzioù
+
+quickactions-cmd-addons2 = askouezhioù
+
+# Opens the bookmarks library window
+quickactions-bookmarks = Gwelout ar sinedoù
+quickactions-cmd-bookmarks = sinedoù
+
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = Skarzhañ ar roll istor
+quickactions-cmd-clearhistory = skarzhañ ar roll istor
+
+# Opens about:downloads page
+quickactions-downloads = Digeriñ ar pellgargadurioù
+quickactions-cmd-downloads = pellgargadurioù
+
+# Opens about:addons page in the extensions section
+quickactions-extensions = Merañ an askouezhioù
+quickactions-cmd-extensions = askouezhioù
 
 ## Bookmark Panel
 
@@ -562,7 +627,7 @@ urlbar-group-firefox-suggest =
     .label = { -firefox-suggest-brand-name }
 
 # A label shown above the search suggestions group in the urlbar results. It
-# should use title case.
+# should use sentence case.
 # Variables
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
@@ -702,8 +767,6 @@ toolbar-settings-button =
            *[other] Digeriñ an arventennoù
         }
 
-## More items
-
 toolbar-overflow-customize-button =
     .label = Personelaat ar varrenn ostilhoù…
     .accesskey = P
@@ -753,8 +816,6 @@ panel-save-update-password = Ger-tremen
 #  $name (String): The name of the addon that will be removed.
 addon-removal-title = Dilemel { $name }?
 addon-removal-abuse-report-checkbox = Disklêriañ an askouezh-mañ da { -vendor-short-name }
-
-## Remote / Synced tabs
 
 ##
 
@@ -862,3 +923,6 @@ data-reporting-notification-message = { -brand-short-name } a dreuzkas roadenno�
 data-reporting-notification-button =
     .label = Dibab ar pezh a zo rannet ganin
     .accesskey = D
+
+## Unified extensions (toolbar) button
+

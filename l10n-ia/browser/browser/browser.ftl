@@ -77,6 +77,7 @@ browser-main-window-mac-window-titles =
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
 private-browsing-shortcut-text = Navigation private de { -brand-short-name }
+private-browsing-shortcut-text-2 = Navigation private de { -brand-shortcut-name }
 
 ##
 
@@ -267,9 +268,6 @@ search-one-offs-actions =
     .tooltiptext = Actiones ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -325,6 +323,9 @@ quickactions-cmd-update = actualisar
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Vider le fonte
 quickactions-cmd-viewsource = vider fonte, fonte
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Saper plus sur le actiones rapide
 
 ## Bookmark Panel
 
@@ -482,6 +483,9 @@ popup-select-microphone-icon =
     .tooltiptext = Microphono
 popup-select-speaker-icon =
     .tooltiptext = Altoparlatores
+popup-select-window-or-screen =
+    .label = Fenestra o schermo:
+    .accesskey = F
 popup-all-windows-shared = Tote le fenestras visibile sur tu schermo essera compartite.
 popup-screen-sharing-block =
     .label = Blocar
@@ -503,6 +507,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = Pro usar le clave de accesso directe F12, aperi primo le instrumentos de disveloppamento per le menu “Disveloppamento Web”.
+enable-devtools-popup-description2 = Pro usar le clave de accesso directe F12, aperi primo le DevTools a partir del “Menu del utensiles de navigator”.
 
 ## URL Bar
 

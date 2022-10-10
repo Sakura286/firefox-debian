@@ -6,6 +6,10 @@ webpage-languages-window =
     .title = Настройки языка веб-страниц
     .style = width: 40em
 
+webpage-languages-window2 =
+    .title = Настройки языка веб-страниц
+    .style = min-width: 40em
+
 languages-close-key =
     .key = w
 
@@ -52,6 +56,10 @@ languages-active-code-format =
 browser-languages-window =
     .title = Настройки языка { -brand-short-name }
     .style = width: 40em
+
+browser-languages-window2 =
+    .title = Настройки языка { -brand-short-name }
+    .style = min-width: 40em
 
 browser-languages-description = { -brand-short-name } будет использовать первый язык из списка по умолчанию, а другие языки в указанном порядке, при необходимости.
 

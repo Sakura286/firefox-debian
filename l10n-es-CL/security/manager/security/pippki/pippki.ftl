@@ -31,6 +31,10 @@ pippki-pw-change2empty-in-fips-mode = Actualmente estás en modo FIPS. FIPS requ
 reset-primary-password-window =
     .title = Restablecer la contraseña primaria
     .style = width: 40em
+
+reset-primary-password-window2 =
+    .title = Restablecer la contraseña primaria
+    .style = min-width: 40em
 reset-password-button-label =
     .label = Restablecer
 reset-primary-password-text = Si restableces tu contraseña primaria, todas las contraseñas de webs y de correo electrónico, certificados personales y llaves privadas almacenados serán olvidados. ¿De verdad quieres restablecer tu contraseña primaria?
@@ -43,6 +47,10 @@ pippki-reset-password-confirmation-message = Tu contraseña primaria ha sido res
 download-cert-window =
     .title = Bajando certificado
     .style = width: 46em
+
+download-cert-window2 =
+    .title = Bajando certificado
+    .style = min-width: 46em
 download-cert-message = Se te ha pedido que confíes en una nueva autoridad de certificación (CA).
 download-cert-trust-ssl =
     .label = Confiar en esta CA para identificar sitios web.

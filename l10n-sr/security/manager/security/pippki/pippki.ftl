@@ -16,8 +16,6 @@ change-password-old = Тренутна лозинка:
 change-password-new = Нова лозинка:
 change-password-reenter = Нова лозинка (још једном):
 
-## Reset Password dialog
-
 pippki-failed-pw-change = Није могуће променити лозинку.
 pippki-incorrect-pw = Нисте унели тачну тренутну лозинку. Покушајте поново.
 pippki-pw-change-ok = Лозинка је успешно промењена.
@@ -33,9 +31,12 @@ pippki-pw-change2empty-in-fips-mode = Тренутно сте у FIPS режим
 reset-primary-password-window =
     .title = Ресетуј главну лозинку
     .style = width: 40em
+
+reset-primary-password-window2 =
+    .title = Ресетуј главну лозинку
+    .style = min-width: 40em
 reset-password-button-label =
     .label = Ресетуј
-
 reset-primary-password-text = Ако ресетујете главну лозинку, изгубиће се све сачуване лозинке са веб страница и е-поште, подаци образаца, лични сертификати и кључеви. Да ли и даље желите да ресетујете главну лозинку?
 
 pippki-reset-password-confirmation-title = Ресетуј главну лозинку
@@ -46,6 +47,10 @@ pippki-reset-password-confirmation-message = Ваша главна лозинк�
 download-cert-window =
     .title = Преузимање сертификата
     .style = width: 46em
+
+download-cert-window2 =
+    .title = Преузимање сертификата
+    .style = min-width: 46em
 download-cert-message = Тражено је да верујете новом сертификационом телу (СА).
 download-cert-trust-ssl =
     .label = Веруј овом сертификационом телу (CA) да идентификује веб сајтова.

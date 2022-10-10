@@ -6,6 +6,10 @@ add-engine-window =
     .title = Shtoni Motor Kërkim
     .style = width: 32em;
 
+add-engine-window2 =
+    .title = Shtoni Motor Kërkim
+    .style = min-width: 32em;
+
 add-engine-button = Shtoni Motor Vetjak
 
 add-engine-name = Emër motori kërkimesh

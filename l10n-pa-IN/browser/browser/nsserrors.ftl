@@ -12,16 +12,20 @@
 # $hostname (String) - Hostname of the website with SSL error.
 # $errorMessage (String) - Error message corresponding to the type of error we are experiencing.
 ssl-connection-error = { $hostname } ਨਾਲ ਕਨੈਕਟ ਕਰਨ ਦੌਰਾਨ ਗਲਤੀ ਆਈ। { $errorMessage }
+
 # Variables:
 # $error (string) - NSS error code string that specifies type of cert error. e.g. unknown issuer, invalid cert, etc.
 cert-error-code-prefix = ਗ਼ਲਤੀ ਕੋਡ: { $error }
+
 psmerr-ssl-disabled = ਸੁਰੱਖਿਅਤ ਢੰਗ ਨਾਲ ਕੁਨੈਕਟ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ, ਕਿਉਂਕਿ SSL ਪਰੋਟੋਕਾਲ ਬੰਦ ਕੀਤਾ ਹੋਇਆ ਹੈ।
 psmerr-ssl2-disabled = ਸੁਰੱਖਿਅਤ ਢੰਗ ਨਾਲ ਕੁਨੈਕਟ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ, ਕਿਉਂਕਿ ਸਾਇਟ SSL ਪਰੋਟੋਕਾਲ ਦਾ ਪੁਰਾਣਾ, ਗ਼ੈਰ-ਸੁਰੱਖਿਅਤ ਵਰਜਨ ਵਰਤ ਰਹੀ ਹੈ।
+
 # This is a multi-line message.
 psmerr-hostreusedissuerandserial =
     ਤੁਹਾਨੂੰ ਇੱਕ ਅਪ੍ਰਮਾਣਿਕ ਸਰਟੀਫਿਕੇਟ ਪ੍ਰਾਪਤ ਹੋਇਆ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਸਰਵਰ-ਪ੍ਰਬੰਧਕ ਜਾਂ ਈਮੇਲ ਪੱਤਰ-ਪ੍ਰੇਰਕ ਨਾਲ ਸੰਪਰਕ ਕਰੋ ਅਤੇ ਉਹਨਾਂ ਨੂੰ ਹੇਠ ਦਿੱਤੀ ਜਾਣਕਾਰੀ ਦਿਓ:
     
     ਤੁਹਾਡੇ ਸਰਟੀਫਿਕੇਟ ਵਿੱਚ ਉਹੀ ਸੀਰੀਅਲ ਨੰਬਰ ਹੈ ਜੋ ਸਰਟੀਫਿਕੇਟ ਅਥਾਰਟੀ ਦੁਆਰਾ ਜਾਰੀ ਕੀਤੇ ਗਏ ਇੱਕ ਹੋਰ ਸਰਟੀਫਿਕੇਟ ਵਾਂਗ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਵਿਲੱਖਣ ਸੀਰੀਅਲ ਨੰਬਰ ਵਾਲਾ ਨਵਾਂ ਸਰਟੀਫਿਕੇਟ ਪ੍ਰਾਪਤ ਕਰੋ।
+
 ssl-error-export-only-server = ਸੁਰੱਖਿਅਤ ਢੰਗ ਨਾਲ ਸੰਰਚਨਾ ਲਈ ਅਸਮਰੱਥ ਹੈ। ਪੀਅਰ ਹਾਈ-ਗਰੇਡ ਇੰਕ੍ਰਿਪਸ਼ਨ ਲਈ ਸਹਾਇਕ ਨਹੀਂ ਹੈ।
 ssl-error-us-only-server = ਸੁਰੱਖਿਅਤ ਢੰਗ ਨਾਲ ਕਮਿਊਨੀਕੇਟ ਕਰਨ ਲਈ ਅਸਮਰੱਥ ਹੈ। ਪੀਅਰ ਲਈ ਹਾਈ-ਗਰੇਡ ਇੰਕ੍ਰਿਪਸ਼ਨ ਦੀ ਲੋੜ ਹੈ, ਜੋ ਕਿ ਉਪਲੱਬਧ ਨਹੀਂ ਹੈ।
 ssl-error-no-cypher-overlap = ਪੀਅਰ ਨਾਲ ਸੁਰੱਖਿਅਤ ਢੰਗ ਨਾਲ ਕਮਿਊਨੀਕੇਟ ਕੀਤਾ ਨਹੀਂ ਜਾ ਸਕਦਾ ਹੈ: ਕੋਈ ਸਾਂਝਾ ਇੰਕ੍ਰਿਪਸ਼ਣ ਐਲਗੋਰਥਿਮ ਨਹੀਂ ਹੈ।
@@ -111,11 +115,11 @@ ssl-error-bad-handshake-hash-value = ਪੀਅਰ ਤੋਂ ਗਲਤ ਹੈਂ�
 ssl-error-cert-kea-mismatch = ਦਿੱਤੇ ਗਏ ਸਰਟੀਫਿਕੇਟ ਨੂੰ ਚੁਣੇ ਕੁੰਜੀ ਐਕਸਚੇਜ਼ ਐਲੋਗਰਿਥਮ ਨਾਲ ਵਰਤਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ ਹੈ।
 ssl-error-no-trusted-ssl-client-ca = SSL ਕਲਾਈਂਟ ਪਰਮਾਣਿਕਤਾ ਲਈ ਕੋਈ ਸਰਟੀਫਿਕੇਟ ਅਥਾਰਟਈ ਭਰੋਸੇਯੋਗ ਨਹੀਂ ਹੈ।
 ssl-error-session-not-found = ਕਲਾਈਂਟ ਦਾ SSL ਸ਼ੈਸ਼ਨ ID ਸਰਵਰ ਦੀ ਸ਼ੈਸ਼ਨ ਕੈਸ਼ ਵਿੱਚ ਨਹੀਂ ਲੱਭਿਆ।
-ssl-error-decryption-failed-alert = ਪੀਅਰ ਪ੍ਰਾਪਤ ਕੀਤੇ  SSL ਰਿਕਾਰਡ ਨੂੰ ਡੀਕ੍ਰਿਪਟ ਕਰਨ ਲਈ ਅਸਮਰੱਥ।
+ssl-error-decryption-failed-alert = ਪੀਅਰ ਪ੍ਰਾਪਤ ਕੀਤੇ SSL ਰਿਕਾਰਡ ਨੂੰ ਡੀਕ੍ਰਿਪਟ ਕਰਨ ਲਈ ਅਸਮਰੱਥ।
 ssl-error-record-overflow-alert = ਪੀਅਰ ਨੂੰ SSL ਰਿਕਾਰਡ ਮਿਲਿਆ, ਜੋ ਕਿ ਦਿੱਤੀ ਮਨਜ਼ੂਰੀ ਤੋਂ ਵੱਧ ਲੰਮਾ ਸੀ।
 ssl-error-unknown-ca-alert = ਪੀਅਰ CA ਦੀ ਪਛਾਣ ਤੇ ਭਰੋਸਾ ਨਹੀਂ ਕਰਦਾ ਹੈ, ਜਿਸ ਨੇ ਤੁਹਾਡਾ ਸਰਟੀਫਿਕੇਟ ਜਾਰੀ ਕੀਤਾ ਹੈ।
 ssl-error-access-denied-alert = ਪੀਅਰ ਨੂੰ ਵੈਧ ਸਰਟੀਫਿਕੇਟ ਮਿਲਿਆ, ਪਰ ਇਸ ਲਈ ਪਹੁੰਚ ਪਾਬੰਦੀ ਹੈ।
-ssl-error-decode-error-alert = ਪੀਅਰ  SSL ਹੈਡਸ਼ੇਕ ਸੁਨੇਹੇ ਨੂੰ ਡੀਕੋਡ ਕਰਨ ਲਈ ਅਸਮਰੱਥ।
+ssl-error-decode-error-alert = ਪੀਅਰ SSL ਹੈਡਸ਼ੇਕ ਸੁਨੇਹੇ ਨੂੰ ਡੀਕੋਡ ਕਰਨ ਲਈ ਅਸਮਰੱਥ।
 ssl-error-decrypt-error-alert = ਪੀਅਰ ਨੇ ਦਸਤਖਤ ਜਾਂਚ ਜਾਂ ਕੁੰਜੀ ਤਬਾਦਲੇ ਲਈ ਫੇਲ੍ਹ ਹੋਣ ਦੀ ਰਿਪੋਰਟ ਦਿੱਤੀ।
 ssl-error-export-restriction-alert = ਪੀਅਰ ਨੇ ਬਰਾਮਦ ਕੀਤੇ ਨਿਯਮਾਂ ਨਾਲ ਅਨੁਕੂਲਤਾ ਵਿੱਚ ਸਮਝੌਤੇ ਦੀ ਰਿਪੋਰਟ ਦਿੱਤੀ ਹੈ।
 ssl-error-protocol-version-alert = ਪੀਅਰ ਨੇ ਗ਼ੈਰ-ਅਨੁਕੂਲ ਜਾਂ ਗ਼ੈਰ-ਸਹਾਇਖ ਪਰੋਟੋਕਾਲ ਵਰਜ਼ਨ ਬਾਰੇ ਰਿਪੋਰਟ ਦਿੱਤੀ ਹੈ।
@@ -137,7 +141,7 @@ ssl-error-unsafe-negotiation = ਪੀਅਰ ਨੇ ਪੁਰਾਣੇ ਸਟਾ�
 ssl-error-rx-unexpected-uncompressed-record = SSL ਨੂੰ ਅਚਾਨਕ ਗ਼ੈਰ-ਕੰਪਰੈਸ ਰਿਕਾਰਡ ਮਿਲਿਆ।
 ssl-error-weak-server-ephemeral-dh-key = SSL ਨੂੰ ਸਰਵਰ ਕੀ ਐਕਸਚੇਂਜ ਹੈਂਡਸ਼ੇਕ ਸੁਨੇਹੇ ਵਿੱਚ ਕਮਜ਼ੋਰ ਐਫੀਮੇਰਲ ਡਿਫੀ-ਹੈੱਲਮੈਨ ਕੁੰਜੀ ਮਿਲੀ ਹੈ।
 ssl-error-next-protocol-data-invalid = SSL ਨੂੰ ਨਜਾਇਜ਼ NPN ਇਕਸਟੈਂਸ਼ਨ ਡਾਟਾ ਮਿਲਿਆ।
-ssl-error-feature-not-supported-for-ssl2 = SSL ਫੀਚਰ  SSL 2.0 ਕੁਨੈਕਸ਼ਨ ਲਈ ਸਹਾਇਕ ਨਹੀਂ ਹੈ।
+ssl-error-feature-not-supported-for-ssl2 = SSL ਫੀਚਰ SSL 2.0 ਕੁਨੈਕਸ਼ਨ ਲਈ ਸਹਾਇਕ ਨਹੀਂ ਹੈ।
 ssl-error-feature-not-supported-for-servers = SSL ਫੀਚਰ ਸਰਵਰਾਂ ਲਈ ਸਹਾਇਕ ਨਹੀਂ ਹੈ।
 ssl-error-feature-not-supported-for-clients = SSL ਫੀਚਰ ਕਲਾਇਟ ਲਈ ਸਹਾਇਕ ਨਹੀਂ ਹੈ।
 ssl-error-invalid-version-range = SSL ਵਰਜ਼ਨ ਹੱਦ ਜਾਇਜ਼ ਨਹੀਂ ਹੈ।
@@ -189,7 +193,7 @@ sec-error-cert-valid = ਇਹ ਸਰਟੀਫਿਕੇਟ ਵੈਧ ਨਹੀਂ
 sec-error-cert-not-valid = ਇਹ ਸਰਟੀਫਿਕੇਟ ਵੈਧ ਨਹੀਂ ਹੈ।
 sec-error-cert-no-response = ਸਰਟ (Cert) ਲਾਇਬਰੇਰੀ: ਕੋਈ ਜਵਾਬ ਨਹੀਂ
 sec-error-expired-issuer-certificate = ਸਰਟੀਫਿਕੇਟ ਜਾਰੀ ਕਰਤਾ ਦੇ ਸਰਟੀਫਿਕੇਟ ਦੀ ਮਿਆਦ ਪੁੱਗੀ ਹੈ। ਆਪਣੇ ਸਿਸਟਮ ਦਾ ਸਮਾਂ ਤੇ ਮਿਤੀ ਚੈੱਕ ਕਰੋ ਜੀ।
-sec-error-crl-expired = ਸਰਟੀਫਿਕੇਟ ਜਾਰੀ ਕਰਤਾ ਲਈ CRL  ਦੀ ਮਿਆਦ ਪੁੱਗ ਚੁੱਕੀ ਹੈ। ਇਹ ਚੈੱਕ ਕਰੋ ਜਾਂ ਆਪਣੇ ਸਿਸਟਮ ਦਾ ਸਮਾਂ ਤੇ ਮਿਤੀ ਚੈੱਕ ਕਰੋ।
+sec-error-crl-expired = ਸਰਟੀਫਿਕੇਟ ਜਾਰੀ ਕਰਤਾ ਲਈ CRL ਦੀ ਮਿਆਦ ਪੁੱਗ ਚੁੱਕੀ ਹੈ। ਇਹ ਚੈੱਕ ਕਰੋ ਜਾਂ ਆਪਣੇ ਸਿਸਟਮ ਦੀ ਤਾਰੀਖ ਅਤੇ ਸਮਾਂ ਚੈੱਕ ਕਰੋ।
 sec-error-crl-bad-signature = ਸਰਟੀਫਿਕੇਟ ਦੇ ਜਾਰੀ ਕਰਤਾ ਲਈ CRL ਲਈ ਗਲਤ ਦਸਤਖਤ ਹਨ।
 sec-error-crl-invalid = ਨਵੇਂ CRL ਦਾ ਗਲਤ ਫਾਰਮੈਟ ਹੈ।
 sec-error-extension-value-invalid = ਸਰਟੀਫਿਕੇਟ ਇਕਸਟੈਨਸ਼ਨ ਮੁੱਲ ਗਲਤ ਹੈ।
@@ -251,8 +255,8 @@ sec-error-message-send-aborted = ਸੁਨੇਹਾ ਭੇਜਿਆ ਨਹੀਂ
 sec-error-inadequate-key-usage = ਸਰਟੀਫਿਕੇਟ ਕੁੰਜੀ ਕੋਸ਼ਿਸ਼ ਕੀਤੀ ਗਈ ਕਾਰਵਾਈ ਲਈ ਨਾਕਾਫ਼ੀ ਹੈ।
 sec-error-inadequate-cert-type = ਐਪਲੀਕੇਸ਼ਨ ਲਈ ਸਰਟੀਫਿਕੇਟ ਟਾਈਪ ਮਨਜ਼ੂਰ ਨਹੀਂ ਹੈ।
 sec-error-cert-addr-mismatch = ਸਾਈਨ ਕੀਤੇ ਸਰਟੀਫਿਕੇਟ ਵਿੱਚ ਐਡਰੈੱਸ ਸੁਨੇਹਾ ਹੈੱਡਰ ਵਿੱਚ ਐਡਰੈੱਸ ਨਾਲ ਮਿਲਦਾ ਨਹੀਂ ਹੈ।
-sec-error-pkcs12-unable-to-import-key = ਇੰਪੋਰਟ ਕਰਨ ਲਈ ਅਸਮਰੱਥ ਹੈ।  ਪ੍ਰਾਈਵੇਟ ਕੀ ਇੰਪੋਰਟ ਕਰਨ ਦੌਰਾਨ ਗਲਤੀ
-sec-error-pkcs12-importing-cert-chain = ਇੰਪੋਰਟ ਕਰਨ ਲਈ ਅਸਮਰੱਥ ਹੈ।  ਸਰਟੀਫਿਕੇਟ ਚੇਨ ਇੰਪੋਰਟ ਕਰਨ ਦੌਰਾਨ ਗਲਤੀ ਹੈ।
+sec-error-pkcs12-unable-to-import-key = ਇੰਪੋਰਟ ਕਰਨ ਲਈ ਅਸਮਰੱਥ ਹੈ। ਪ੍ਰਾਈਵੇਟ ਕੁੰਜੀ ਇੰਪੋਰਟ ਕਰਨ ਦੌਰਾਨ ਗਲਤੀ
+sec-error-pkcs12-importing-cert-chain = ਇੰਪੋਰਟ ਕਰਨ ਲਈ ਅਸਮਰੱਥ ਹੈ। ਸਰਟੀਫਿਕੇਟ ਚੇਨ ਇੰਪੋਰਟ ਕਰਨ ਦੌਰਾਨ ਗਲਤੀ ਹੈ।
 sec-error-pkcs12-unable-to-locate-object-by-name = ਐਕਸਪੋਰਟ ਕਰਨ ਲਈ ਅਸਮਰੱਥ ਹੈ। ਨਾਂ ਨਾਲ ਸਰਟੀਫਿਕੇਟ ਜਾਂ ਕੀ ਲੱਭਣ ਲਈ ਅਸਮਰੱਥ ਹੈ।
 sec-error-pkcs12-unable-to-export-key = ਐਕਸਪੋਰਟ ਕਰਨ ਲਈ ਅਸਮਰੱਥ ਹੈ। ਪ੍ਰਾਈਵੇਟ ਕੀ ਲੱਭੀ ਅਤੇ ਐਕਸਪੋਰਟ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ।
 sec-error-pkcs12-unable-to-write = ਐਕਸਪੋਰਟ ਕਰਨ ਲਈ ਅਸਮਰੱਥ ਹੈ। ਐਕਸਪੋਰਟ ਫਾਈਲ ਪੜ੍ਹਨ ਲਈ ਅਸਮਰੱਥ ਹੈ।
@@ -268,8 +272,8 @@ sec-error-js-invalid-module-name = ਗਲਤ ਮੋਡੀਊਲ ਨਾਂ ਹੈ
 sec-error-js-invalid-dll = ਗਲਤ ਮੋਡੀਊਲ ਪਾਥ/ਫਾਈਲ ਨਾਂ
 sec-error-js-add-mod-failure = ਮੋਡੀਊਲ ਸ਼ਾਮਲ ਕਰਨ ਲਈ ਅਸਮਰੱਥ
 sec-error-js-del-mod-failure = ਮੋਡੀਊਲ ਹਟਾਉਣ ਲਈ ਅਸਮਰੱਥ
-sec-error-old-krl = ਨਵਾਂ KRL  ਮੌਜੂਦਾ ਨਾਲੋਂ ਪੁਰਾਣਾ ਨਹੀਂ ਹੈ।
-sec-error-ckl-conflict = New CKL has different issuer than current CKL.  Delete current CKL.
+sec-error-old-krl = ਨਵਾਂ KRL ਮੌਜੂਦਾ ਨਾਲੋਂ ਪੁਰਾਣਾ ਨਹੀਂ ਹੈ।
+sec-error-ckl-conflict = ਨਵੇਂ CKL ਲਈ ਜਾਰੀ ਕਰਤਾ ਮੌਜੂਦਾ CKL ਨਾਲੋਂ ਵੱਖਰਾ ਹੈ। ਮੌਜੂਦਾ CKL ਨੂੰ ਹਟਾਓ।
 sec-error-cert-not-in-name-space = ਇਹ ਸਰਟੀਫਿਕੇਟ ਲਈ ਸਰਟੀਫਿਕੇਟ ਅਥਾਰਟੀ ਇਸ ਨਾਂ ਨਾਲ ਸਰਟੀਫਿਕੇਟ ਦੇਣ ਦਾ ਅਧਿਕਾਰ ਨਹੀਂ ਦਿੰਦੀ ਹੈ।
 sec-error-krl-not-yet-valid = ਇਸ ਸਰਟੀਫਿਕੇਟ ਲਈ ਕੁੰਜੀ ਰੱਦ ਕਰਨ ਦੀ ਸੂਚੀ ਅਜੇ ਯੋਗ ਨਹੀਂ ਹੈ।
 sec-error-crl-not-yet-valid = ਇਸ ਸਰਟੀਫਿਕੇਟ ਲਈ ਸਰਟੀਫਿਕੇਟ ਰੱਦ ਕਰਨ ਦੀ ਸੂਚੀ ਅਜੇ ਵਾਜਬ ਨਹੀਂ ਹੈ।
@@ -298,17 +302,17 @@ sec-error-bad-template = ASN.1 ਡਾਟਾ ਡੀਕੋਡ ਨਹੀਂ ਹੋ 
 sec-error-crl-not-found = ਕੋਈ ਮਿਲਦਾ CRL ਨਹੀਂ ਮਿਲਿਆ ਸੀ।
 sec-error-reused-issuer-and-serial = ਤੁਸੀਂ ਮੌਜੂਦਾ ਸਰਟੀਫਿਕੇਟ ਦੇ ਇੱਕੋ ਜਾਰੀ ਕਰਤਾ/ਲੜੀ ਨਾਲ ਸਰਟੀਫਿਕੇਟ ਇੰਪੋਰਟ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕੀਤੀ ਹੈ, ਜੋ ਕਿ ਉਹੀ ਸਰਟੀਫਿਕੇਟ ਨਹੀਂ ਹੈ।
 sec-error-busy = NSS ਬੰਦ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ। ਆਬਜੈਕਟ ਹਾਲੇ ਵੀ ਵਰਤੋਂ ਅਧੀਨ ਨੇ।
-sec-error-extra-input = ਡੀ.ਈ.ਆਰ.-ਇਨਕੋਡ ਕੀਤੇ ਸੰਦੇਸ਼ ਵਿੱਚ ਵਾਧੂ ਅਣਵਰਤਿਆ ਡਾਟਾ ਸ਼ਾਮਲ ਹੈ।
+sec-error-extra-input = DER.-ਇਨਕੋਡ ਕੀਤੇ ਸੁਨੇਹੇ ਵਿੱਚ ਵਾਧੂ ਅਣਵਰਤਿਆ ਡਾਟਾ ਸ਼ਾਮਲ ਹੈ।
 sec-error-unsupported-elliptic-curve = ਗ਼ੈਰਸਹਾਇਕ ਅੰਡਾਕਾਰ ਕਰਵ ਹੈ।
 sec-error-unsupported-ec-point-form = ਗ਼ੈਰਸਹਾਇਕ ਅੰਡਾਕਾਰ ਕਰਵ ਬਿੰਦੂ ਫਾਰਮ ਹੈ।
 sec-error-unrecognized-oid = ਬੇਪਛਾਣ ਆਬਜੈਕਟਘ ਅਡੈਂਟੀਫਾਇਰ ਹੈ।
 sec-error-ocsp-invalid-signing-cert = OCSP ਜਵਾਬ ਵਿੱਚ ਗਲਤ OCSP ਦਸਤਖਤ ਪ੍ਰਮਾਣ ਪੱਤਰ।
-sec-error-revoked-certificate-crl = Certificate is revoked in issuer's certificate revocation list.
-sec-error-revoked-certificate-ocsp = Issuer's OCSP responder reports certificate is revoked.
-sec-error-crl-invalid-version = Issuer's Certificate Revocation List has an unknown version number.
-sec-error-crl-v1-critical-extension = Issuer's V1 Certificate Revocation List has a critical extension.
-sec-error-crl-unknown-critical-extension = Issuer's V2 Certificate Revocation List has an unknown critical extension.
-sec-error-unknown-object-type = ਅਣਜਾਣ ਆਬਜੈਕਟ ਟਾਈਪ ਦਿੱਤੀ।
+sec-error-revoked-certificate-crl = ਸਰਟੀਫਿਕੇਟ ਨੂੰ ਜਾਰੀ ਕਰਤਾ ਦੀ ਸਰਟੀਫਿਕੇਟ ਮਨਸੂਖ ਸੂਚੀ ਵਿੱਚ ਮਨਸੂਖ ਕੀਤਾ ਹੈ।
+sec-error-revoked-certificate-ocsp = ਜਾਰੀਕਰਤਾ ਦਾ OCSP ਜਵਾਬਦੇਹ ਨੇ ਰਿਪੋਰਟ ਕੀਤਾ ਹੈ ਕਿ ਸਰਟੀਫਿਕੇਟ ਮਨਸੂਖ ਕੀਤਾ ਹੈ।
+sec-error-crl-invalid-version = ਜਾਰੀਕਰਤਾ ਦੀ ਸਰਟੀਫਿਕੇਟ ਮਨਸੂਖ ਸੂਚੀ ਦਾ ਵਰਜ਼ਨ ਅਣਪਛਾਤਾ ਹੈ।
+sec-error-crl-v1-critical-extension = ਜਾਰੀਕਰਤਾ ਦੀ V1 ਸਰਟੀਫਿਕੇਟ ਮਨਸੂਖ ਸੂਚੀ ਲਈ ਗੰਭੀਰ ਇਕਸਟੈਨਸ਼ਨ ਹੈ।
+sec-error-crl-unknown-critical-extension = ਜਾਰੀਕਰਤਾ ਦੀ V2 ਸਰਟੀਫਿਕੇਟ ਮਨਸੂਖ ਸੂਚੀ ਦੀ ਅਣਪਛਾਤੀ ਗੰਭੀਰ ਇਕਸਟੈਨਸ਼ਨ ਹੈ।
+sec-error-unknown-object-type = ਅਣਜਾਣ ਆਬਜੈਕਟ ਕਿਸਮ ਦਿੱਤੀ।
 sec-error-incompatible-pkcs11 = PKCS #11 ਡਰਾਇਵ ਗ਼ੈਰ-ਅਨੁਕੂਲ ਢੰਗ ਨਾਲ ਹਦਾਇਤਾਂ ਦੀ ਉਲੰਘਣਾ ਕਰ ਰਿਹਾ ਹੈ।
 sec-error-no-event = ਇਸ ਸਮੇਂ ਕੋਈ ਨਵਾਂ ਸਲਾਟ ਈਵੈਂਟ ਨਹੀਂ ਹੈ।
 sec-error-crl-already-exists = CRL ਪਹਿਲਾਂ ਹੀ ਮੌਜੂਦ ਹੈ
@@ -343,8 +347,8 @@ mozilla-pkix-error-not-yet-valid-certificate = ਸਰਵਰ ਵਲੋਂ ਦਿ�
 mozilla-pkix-error-not-yet-valid-issuer-certificate = ਸਰਟੀਫਿਕੇਟ, ਜੋ ਕਿ ਹਾਲੇ ਜਾਇਜ਼ ਨਹੀਂ ਹੈ, ਨੂੰ ਸਰਵਰ ਸਰਟੀਫਿਕੇਟ ਜਾਰੀ ਕਰਨ ਲਈ ਵਰਤਿਆ ਗਿਆ ਸੀ।
 mozilla-pkix-error-signature-algorithm-mismatch = ਸਰਟੀਫਿਕੇਟ ਦੇ ਦਸਤਖਤ ਖੇਤਰ ਵਿੱਚ ਦਸਤਖਤ ਐਲਗੋਰਿਦਮ ਇਸਦੇ ਦਸਤਖਤ ਐਲਗੋਰਿਦਮ ਖੇਤਰ ਵਿੱਚ ਐਲਗੋਰਿਦਮ ਨਾਲ ਮੇਲ ਨਹੀਂ ਖਾਂਦਾ।
 mozilla-pkix-error-ocsp-response-for-cert-missing = OCSP ਜਵਾਬ ਵਿੱਚ ਪ੍ਰਮਾਣਿਤ ਹੋਣ ਵਾਲੇ ਸਰਟੀਫਿਕੇਟ ਦੀ ਸਥਿਤੀ ਸ਼ਾਮਲ ਨਹੀਂ ਹੁੰਦੀ।
-mozilla-pkix-error-validity-too-long = ਸਰਵਰ ਨੇ ਇੱਕ ਪ੍ਰਮਾਣ ਪੱਤਰ ਪੇਸ਼ ਕੀਤਾ ਜੋ ਬਹੁਤ ਲੰਬੇ ਸਮੇਂ ਲਈ ਯੋਗ ਹੈ।
-mozilla-pkix-error-required-tls-feature-missing = ਇੱਕ ਲੋੜੀਂਦੀ TLS ਵਿਸ਼ੇਸ਼ਤਾ ਗੁੰਮ ਹੈ।
+mozilla-pkix-error-validity-too-long = ਸਰਵਰ ਨੇ ਸਰਟੀਫਿਕੇਟ ਪੇਸ਼ ਕੀਤਾ, ਜੋ ਬਹੁਤ ਲੰਬੇ ਸਮੇਂ ਲਈ ਯੋਗ ਹੈ।
+mozilla-pkix-error-required-tls-feature-missing = ਲੋੜੀਂਦਾ TLS ਫ਼ੀਚਰ ਗੁੰਮ ਹੈ।
 mozilla-pkix-error-invalid-integer-encoding = ਸਰਵਰ ਨੇ ਸਰਟੀਫਿਕੇਟ ਪੇਸ਼ ਕੀਤਾ ਜਿਸ ਵਿੱਚ ਪੂਰਨ ਅੰਕ ਲਈ ਗ਼ੈਰਵਾਜਬ ਇਨਕੋਡਿੰਗ ਹੈ। ਆਮ ਕਾਰਨਾਂ ਵਿੱਚ ਨਕਾਰਾਤਮਕ ਸੀਰੀਅਲ ਨੰਬਰ, ਨਕਾਰਾਤਮਕ RSA ਮਾਡੁਲੀ, ਅਤੇ ਇੰਕੋਡਿੰਗ ਜੋ ਲੋੜ ਤੋਂ ਵੱਧ ਲੰਬੇ ਹਨ।
 mozilla-pkix-error-empty-issuer-name = ਸਰਵਰ ਨੇ ਇੱਕ ਖਾਲੀ ਜਾਰੀ ਕਰਨ ਵਾਲੇ ਵੱਖਰੇ ਨਾਂ ਦੇ ਨਾਲ ਸਰਟੀਫਿਕੇਟ ਪੇਸ਼ ਕੀਤਾ।
 mozilla-pkix-error-additional-policy-constraint-failed = ਇਸ ਸਰਟੀਫਿਕੇਟ ਨੂੰ ਪ੍ਰਮਾਣਿਤ ਕਰਨ ਵੇਲੇ ਇੱਕ ਵਾਧੂ ਨੀਤੀ ਰੁਕਾਵਟ ਅਸਫਲ ਹੋਈ।

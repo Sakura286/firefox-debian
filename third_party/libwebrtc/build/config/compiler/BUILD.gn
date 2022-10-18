@@ -882,7 +882,6 @@ config("compiler_cpu_abi") {
       cflags += [
         "-m64",
         "-march=$x64_arch",
-        "-msse3",
       ]
       ldflags += [ "-m64" ]
     } else if (target_cpu == "x86") {
@@ -891,7 +890,7 @@ config("compiler_cpu_abi") {
       if (!is_nacl) {
         cflags += [
           "-mfpmath=sse",
-          "-msse3",
+          "-msse2",
         ]
       }
     } else if (target_cpu == "arm") {

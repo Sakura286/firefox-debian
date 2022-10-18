@@ -37,7 +37,6 @@ typedef double      __double_t;
 #endif
 typedef __double_t  double_t;
 typedef float       __float_t;
-typedef __float_t   float_t;
 
 /*
  * The original fdlibm code used statements like:

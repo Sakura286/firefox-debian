@@ -1,0 +1,43 @@
+From: Tooru Fujisawa <arai_a@mac.com>
+Date: Tue, 11 Oct 2022 03:56:16 +0000
+Subject: Bug 1789560 - Do not define unused float_t type in fdlibm. r=glandium
+
+Differential Revision: https://phabricator.services.mozilla.com/D157540
+---
+ modules/fdlibm/patches/22_add_float_types.patch | 3 +--
+ modules/fdlibm/src/math_private.h               | 1 -
+ 2 files changed, 1 insertion(+), 3 deletions(-)
+
+diff --git a/modules/fdlibm/patches/22_add_float_types.patch b/modules/fdlibm/patches/22_add_float_types.patch
+index 800afba..428bcb5 100644
+--- a/modules/fdlibm/patches/22_add_float_types.patch
++++ b/modules/fdlibm/patches/22_add_float_types.patch
+@@ -1,7 +1,7 @@
+ diff --git a/modules/fdlibm/src/math_private.h b/modules/fdlibm/src/math_private.h
+ --- a/modules/fdlibm/src/math_private.h
+ +++ b/modules/fdlibm/src/math_private.h
+-@@ -27,16 +27,18 @@
++@@ -27,16 +27,17 @@
+  
+  /*
+   * Emulate FreeBSD internal double types.
+@@ -11,7 +11,6 @@ diff --git a/modules/fdlibm/src/math_private.h b/modules/fdlibm/src/math_private
+  typedef double      __double_t;
+  typedef __double_t  double_t;
+ +typedef float       __float_t;
+-+typedef __float_t   float_t;
+  
+  /*
+   * The original fdlibm code used statements like:
+diff --git a/modules/fdlibm/src/math_private.h b/modules/fdlibm/src/math_private.h
+index fde9dd3..165260f 100644
+--- a/modules/fdlibm/src/math_private.h
++++ b/modules/fdlibm/src/math_private.h
+@@ -33,7 +33,6 @@
+ typedef double      __double_t;
+ typedef __double_t  double_t;
+ typedef float       __float_t;
+-typedef __float_t   float_t;
+ 
+ /*
+  * The original fdlibm code used statements like:

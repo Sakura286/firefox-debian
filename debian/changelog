@@ -1,3 +1,25 @@
+firefox (106.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2022-44, also known as:
+    CVE-2022-42927, CVE-2022-42928, CVE-2022-42929, CVE-2022-42930,
+    CVE-2022-42931, CVE-2022-42932.
+
+  * debian/control*: Bump nss and libvpx build dependencies.
+  * debian/rules: Build with vendored libvpx on bullseye.
+
+  * mozglue/misc/SIMD.cpp, mozglue/misc/SIMD_avx2.cpp: Restrict SIMD_avx2 to
+    AMD64. bz#1792158.
+  * modules/fdlibm/src/math_private.h: Do not define unused float_t type in
+    fdlibm. bz#1789560.
+  * js/src/jit/GenerateAtomicOperations.py: Add missing includes to
+    AtomicOperationsGenerated.h. bz#1792159.
+  * third_party/libwebrtc/build/config/compiler/BUILD.gn,
+    third_party/libwebrtc/**/moz.build: Fix webrtc FTBFS from missing sse2
+    flags. bz#1795993.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 19 Oct 2022 05:59:30 +0900
+
 firefox (105.0.1-1) unstable; urgency=medium
 
   * New upstream release.

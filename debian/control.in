@@ -28,7 +28,7 @@ Build-Depends: autotools-dev,
                libnss3-dev (>= 2:@NSS_VERSION@~),
 %endif
 %if USE_SYSTEM_VPX
-               libvpx-dev (>= 1.8.0),
+               libvpx-dev (>= 1.10.0),
 %endif
                libdbus-glib-1-dev,
 %if USE_SYSTEM_FFI

@@ -93,6 +93,10 @@ places-library =
     .title = Библиотека
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = Библиотека
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = Управљање
     .tooltiptext = Организујте обележиваче

@@ -77,6 +77,7 @@ browser-main-window-mac-window-titles =
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
 private-browsing-shortcut-text = { -brand-short-name }-priveenavigaasje
+private-browsing-shortcut-text-2 = { -brand-shortcut-name }-priveenavigaasje
 
 ##
 
@@ -267,9 +268,6 @@ search-one-offs-actions =
     .tooltiptext = Aksjes ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -325,6 +323,9 @@ quickactions-cmd-update = bywurkje
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Boarne besjen
 quickactions-cmd-viewsource = boarne besjen, boarne
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Mear ynfo oer Flugge aksjes
 
 ## Bookmark Panel
 
@@ -485,6 +486,9 @@ popup-select-microphone-icon =
     .tooltiptext = Mikrofoan
 popup-select-speaker-icon =
     .tooltiptext = Lûdsprekkers
+popup-select-window-or-screen =
+    .label = Finster of skerm:
+    .accesskey = F
 popup-all-windows-shared = Alle sichtbere finsters op jo skerm sille dield wurde.
 popup-screen-sharing-block =
     .label = Blokkearje
@@ -506,6 +510,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = Iepenje earst DevTools yn it menu Webûntwikkeler om de fluchtoets F12 te brûken.
+enable-devtools-popup-description2 = Iepenje earst DevTools yn it menu Ekstra om de fluchtoets F12 te brûken.
 
 ## URL Bar
 

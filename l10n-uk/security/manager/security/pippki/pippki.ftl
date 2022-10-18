@@ -31,6 +31,10 @@ pippki-pw-change2empty-in-fips-mode = Зараз ви в режимі FIPS. Дл
 reset-primary-password-window =
     .title = Скинути головний пароль
     .style = width: 40em
+
+reset-primary-password-window2 =
+    .title = Скинути головний пароль
+    .style = min-width: 40em
 reset-password-button-label =
     .label = Скинути
 reset-primary-password-text = Якщо ви скинете свій головний пароль, усі збережені паролі для мережі та електронної пошти, особисті сертифікати та приватні ключі буде втрачено. Ви справді хочете скинути свій головний пароль?
@@ -43,6 +47,10 @@ pippki-reset-password-confirmation-message = Ваш головний парол�
 download-cert-window =
     .title = Завантаження сертифіката
     .style = width: 46em
+
+download-cert-window2 =
+    .title = Завантаження сертифіката
+    .style = min-width: 46em
 download-cert-message = Вас просять довіряти новому центру сертифікації (CA).
 download-cert-trust-ssl =
     .label = Довіряти при ідентифікації вебсайтів.

@@ -6,6 +6,10 @@ permissions-window =
     .title = Ta’ãnga ñangarekoha
     .style = width: 45em
 
+permissions-window2 =
+    .title = Ta’ãnga ñangarekoha
+    .style = min-width: 45em
+
 permissions-close-key =
     .key = w
 
@@ -91,6 +95,10 @@ permissions-invalid-uri-label = Emoinge peteĩ mohendahavusu oikóva réra
 permissions-exceptions-etp-window =
     .title = Ykepegua tapykuehoha mo’ãha iporãvévape g̃uarã
     .style = { permissions-window.style }
+
+permissions-exceptions-etp-window2 =
+    .title = Ykepegua tapykuehoha mo’ãha iporãvévape g̃uarã
+    .style = { permissions-window2.style }
 permissions-exceptions-etp-desc = Eipe’a mo’ãha ko’ã ñanduti renda pegua.
 
 ## Exceptions - Cookies
@@ -98,6 +106,10 @@ permissions-exceptions-etp-desc = Eipe’a mo’ãha ko’ã ñanduti renda pegu
 permissions-exceptions-cookie-window =
     .title = Ijykepeguáva: Kookie ha tenda mba’ekuaarã
     .style = { permissions-window.style }
+
+permissions-exceptions-cookie-window2 =
+    .title = Ijykepeguáva: Kookie ha tenda mba’ekuaarã
+    .style = { permissions-window2.style }
 permissions-exceptions-cookie-desc = Ikatu ere máva ñanduti rendápa akóinte oipuru térã araka’eve ndoipurúiva kookie ha mba’ekuaarã tendagua. Ehai ñandutirape tenda reisãmbyhyséva ha upéi ehesakutu Joko, emoneĩ tembiapo térã Emoneĩ.
 
 ## Exceptions - HTTPS-Only Mode
@@ -105,6 +117,10 @@ permissions-exceptions-cookie-desc = Ikatu ere máva ñanduti rendápa akóinte 
 permissions-exceptions-https-only-window =
     .title = Ykepegua – HTTPS ayvu añópe
     .style = { permissions-window.style }
+
+permissions-exceptions-https-only-window2 =
+    .title = Ykepegua – HTTPS ayvu añópe
+    .style = { permissions-window2.style }
 permissions-exceptions-https-only-desc = Ikatu eipe’a HTTPS ayvu añoite ñanduti rendaitépe. { -brand-short-name } nomoambuemo’ãi HTTPS jeike hekorosãva umi tendápe g̃uarã. Umi ykepegua ndoipurúi ovetãnguéra ñemiguáva.
 
 ## Exceptions - Pop-ups
@@ -112,6 +128,10 @@ permissions-exceptions-https-only-desc = Ikatu eipe’a HTTPS ayvu añoite ñand
 permissions-exceptions-popup-window =
     .title = Tenda ñemoneĩmbyre - Ovetã apysẽ
     .style = { permissions-window.style }
+
+permissions-exceptions-popup-window2 =
+    .title = Tenda ñemoneĩmbyre - Ovetã apysẽ
+    .style = { permissions-window2.style }
 permissions-exceptions-popup-desc = Ikatu rehechauka mba’e ñanduti renda guivépa ikatu reike ovetã apysẽme. Ehai kundaharape ha’etéva tenda remoneĩsévape ha ejopy Ñemoneĩ.
 
 ## Exceptions - Saved Logins
@@ -119,6 +139,10 @@ permissions-exceptions-popup-desc = Ikatu rehechauka mba’e ñanduti renda guiv
 permissions-exceptions-saved-logins-window =
     .title = Oĩ’ỹva - Emoñepyrũ tembiapo ñongatupyre
     .style = { permissions-window.style }
+
+permissions-exceptions-saved-logins-window2 =
+    .title = Oĩ’ỹva - Emoñepyrũ tembiapo ñongatupyre
+    .style = { permissions-window2.style }
 permissions-exceptions-saved-logins-desc = Tembiapo ñepyrũ ko’ã ñanduti renda noñeñongatumo’ãi
 
 ## Exceptions - Add-ons
@@ -126,6 +150,10 @@ permissions-exceptions-saved-logins-desc = Tembiapo ñepyrũ ko’ã ñanduti re
 permissions-exceptions-addons-window =
     .title = Tenda ñemoneĩmbyre - Moĩmbaha ñemohenda
     .style = { permissions-window.style }
+
+permissions-exceptions-addons-window2 =
+    .title = Tenda ñemoneĩmbyre - Moĩmbaha ñemohenda
+    .style = { permissions-window2.style }
 permissions-exceptions-addons-desc = Ikatu rehechauka mba’e ñanduti renda guivépa ikatu remohenda moĩmbaha. Ehai kundaharape ha’etéva tenda remoneĩséva ha ejopy Moneĩ.
 
 ## Site Permissions - Autoplay
@@ -133,6 +161,10 @@ permissions-exceptions-addons-desc = Ikatu rehechauka mba’e ñanduti renda gui
 permissions-site-autoplay-window =
     .title = Ñemboheko - Mbohetajehegui
     .style = { permissions-window.style }
+
+permissions-site-autoplay-window2 =
+    .title = Ñemboheko - Mbohetajehegui
+    .style = { permissions-window2.style }
 permissions-site-autoplay-desc = Ko’ápe ikatu eñangareko umi tenda ndohapykuehóiva iñemboheta ñemboheko jehegui ijypykuéva.
 
 ## Site Permissions - Notifications
@@ -140,6 +172,10 @@ permissions-site-autoplay-desc = Ko’ápe ikatu eñangareko umi tenda ndohapyku
 permissions-site-notification-window =
     .title = Ñemboheko - Momarandu ñemoneĩ
     .style = { permissions-window.style }
+
+permissions-site-notification-window2 =
+    .title = Ñemboheko - Momarandu ñemoneĩ
+    .style = { permissions-window2.style }
 permissions-site-notification-desc = Ko’ã ñanduti renda omba’ejerure ne momarandu hag̃ua. Ikatu emyesakã máva umi ñanduti renda ñemoneĩmbyre ne momarandukuaáva. Avéi ikatu ejoko mba’ejerure pyahu emoneĩ hag̃ua ñemomarandu.
 permissions-site-notification-disable-label =
     .label = Momarandu mba’ejerure pyahu rehegua jejoko
@@ -150,6 +186,10 @@ permissions-site-notification-disable-desc = Kóva omboykéta umi ñanduti renda
 permissions-site-location-window =
     .title = Ñangareko - Tenda Reimeha Rehegua
     .style = { permissions-window.style }
+
+permissions-site-location-window2 =
+    .title = Ñangareko - Tenda Reimeha Rehegua
+    .style = { permissions-window2.style }
 permissions-site-location-desc = Ko’ã ñanduti renda omba’ejerure ikatúpa oike nerendaitépe. Ikatu emyesakã ñanduti renda ñemoneĩmby oikekuaáva. Avéi ikatu ejoko mba’ejerure pyahu oikeséva nerendaitépe rehegua.
 permissions-site-location-disable-label =
     .label = Ejoko mba’ejerure pyahu oikeséva nerendaitépe rehegua
@@ -160,6 +200,10 @@ permissions-site-location-disable-desc = Ko’ãva omboykéta umi ñanduti renda
 permissions-site-xr-window =
     .title = Ñemboheko - Ñemoneĩ añetegua ñandutípe
     .style = { permissions-window.style }
+
+permissions-site-xr-window2 =
+    .title = Ñemboheko - Ñemoneĩ añetegua ñandutípe
+    .style = { permissions-window2.style }
 permissions-site-xr-desc = Ko’ã ñanduti renda omba’ejerure ikatúpa oike ne ñanduti añetegua mba’e’okápe. Ikatu emyesakã ñanduti renda ne ñanduti añeteguápe mba’e’okápe oikekuaáva. Avei ikatu ejoko mba’ejerure pyahu oikeséva ne ñanduti añetegua mba’e’okápe rehegua.
 permissions-site-xr-disable-label =
     .label = Ejoko mba’ejerure jeikeha pyahu ne ñanduti añetegua mba’e’okápe
@@ -170,6 +214,10 @@ permissions-site-xr-disable-desc = Kóva omboykéta umi ñanduti renda noĩriva 
 permissions-site-camera-window =
     .title = Ñangareko - Camara Jepuru
     .style = { permissions-window.style }
+
+permissions-site-camera-window2 =
+    .title = Ñangareko - Camara Jepuru
+    .style = { permissions-window2.style }
 permissions-site-camera-desc = Ko’ãva ñanduti renda ojejerure oike hag̃ua ta’ãngamýime. Ikatu ehechauka mab’e ñanduti rendápa oreko ñemoneĩ oipurúvo ta’angamýi. Ejokokuaa avei mba’ejerure pyahu oikeséva ta’ãngamýime.
 permissions-site-camera-disable-label =
     .label = Mba’ejerure pyahu joko ani hag̃ua ojepuru ta’ãngamýi
@@ -180,6 +228,10 @@ permissions-site-camera-disable-desc = Kóva omboykéta ñanduti renda noĩriva 
 permissions-site-microphone-window =
     .title = Ñangareko - Ñe’ẽmbotuichaha Jepuru
     .style = { permissions-window.style }
+
+permissions-site-microphone-window2 =
+    .title = Ñangareko - Ñe’ẽmbotuichaha Jepuru
+    .style = { permissions-window2.style }
 permissions-site-microphone-desc = Ko’ã ñanduti renda ojerure ikatúpa oike ñe’ẽ’atãhápe. Ikatu emyesakã mba’e ñanduti rendápa oguereko ñemoneĩ oipurúvo ñe’ẽ’atãha. Avéi ikatu ejoko mba’ejerure pyahu oikeséva ñe’ẽ’atãhápe rehegua.
 permissions-site-microphone-disable-label =
     .label = Mba’ejerure pyahu joko ani hag̃ua ojepuru ne ñe’ẽ’atãha

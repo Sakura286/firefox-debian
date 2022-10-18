@@ -49,6 +49,10 @@ places-library =
     .title = Շտեմարան
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = Շտեմարան
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = Ղեկավարում
     .tooltiptext = Կարգավորեք ձեր էջանիշները:

@@ -42,6 +42,10 @@ places-library =
     .title = Ilayibhrari
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = Ilayibhrari
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = Ququzelela
     .tooltiptext = Ququzelela iibhukhmakhi zakho

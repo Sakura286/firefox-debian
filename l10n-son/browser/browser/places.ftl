@@ -42,6 +42,10 @@ places-library =
     .title = Tiirahugu
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = Tiirahugu
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = Marga
     .tooltiptext = War doo-šilbawey marga

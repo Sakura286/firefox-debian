@@ -46,6 +46,10 @@ places-library =
     .title = បណ្ណាល័យ
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = បណ្ណាល័យ
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = រៀបចំ
     .tooltiptext = រៀបចំ​ចំណាំ​របស់​អ្នក

@@ -16,8 +16,6 @@ change-password-old = Senhal actual :
 change-password-new = Picatz lo senhal actual :
 change-password-reenter = Tornatz picatz lo senhal :
 
-## Reset Password dialog
-
 pippki-failed-pw-change = Cambiament del senhal impossible.
 pippki-incorrect-pw = Avètz pas picat lo senhal principal actual corrècte. Tornatz ensajar.
 pippki-pw-change-ok = Senhal corrèctament modificat.
@@ -33,6 +31,10 @@ pippki-pw-change2empty-in-fips-mode = Actualament, sètz en mòde FIPS. Lo mòde
 reset-primary-password-window =
     .title = Reïnicializar lo senhal principal
     .style = width: 40em
+
+reset-primary-password-window2 =
+    .title = Reïnicializar lo senhal principal
+    .style = min-width: 40em
 reset-password-button-label =
     .label = Escafar
 reset-primary-password-text = Se reïnicializatz vòstre senhal principal, totes vòstres senhals e email salvats, certificats personals e vòstras claus privadas seràn oblidats. Volètz vertadièrament suprimir lo senhal principal ?
@@ -45,6 +47,10 @@ pippki-reset-password-confirmation-message = Vòstre senhal es estat reïniciali
 download-cert-window =
     .title = Telecargament del certificat
     .style = width: 46em
+
+download-cert-window2 =
+    .title = Telecargament del certificat
+    .style = min-width: 46em
 download-cert-message = Se vos a demandat de confirmar una autoritat de certificacion novèla (AC).
 download-cert-trust-ssl =
     .label = Confirmar aquesta AC per identificar de sites Web.

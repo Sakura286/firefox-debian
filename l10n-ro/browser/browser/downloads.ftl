@@ -13,6 +13,12 @@ downloads-panel =
 
 ##
 
+# The style attribute has the width of the Downloads Panel expressed using
+# a CSS unit. The longest labels that should fit are usually those of
+# in-progress and blocked downloads.
+downloads-panel-items =
+    .style = width: 40em
+
 downloads-cmd-pause =
     .label = Pauză
     .accesskey = P
@@ -32,12 +38,30 @@ downloads-cmd-cancel-panel =
 downloads-cmd-use-system-default =
     .label = Deschide în lectorul de sistem
     .accesskey = V
+# This version is shown when the download's mime type has a valid file handler.
+downloads-cmd-use-system-default-named =
+    .label = Deschide în { $handler }
+    .accesskey = I
 
+# We can use the same accesskey as downloads-cmd-always-open-similar-files.
+# Both should not be visible in the downloads context menu at the same time.
 downloads-cmd-always-use-system-default =
     .label = Deschide întotdeauna în lectorul de sistem
     .accesskey = w
+# We can use the same accesskey as downloads-cmd-always-open-similar-files.
+# Both should not be visible in the downloads context menu at the same time.
+# This version is shown when the download's mime type has a valid file handler.
+downloads-cmd-always-use-system-default-named =
+    .label = Deschide întotdeauna în { $handler }
+    .accesskey = w
 
 ##
+
+# We can use the same accesskey as downloads-cmd-always-use-system-default.
+# Both should not be visible in the downloads context menu at the same time.
+downloads-cmd-always-open-similar-files =
+    .label = Deschide întotdeauna fișiere similare
+    .accesskey = w
 
 downloads-cmd-show-downloads =
     .label = Afișează dosarul cu descărcări
@@ -60,6 +84,9 @@ downloads-cmd-clear-list =
 downloads-cmd-clear-downloads =
     .label = Șterge descărcările
     .accesskey = d
+downloads-cmd-delete-file =
+    .label = Șterge
+    .accesskey = D
 
 # This command is shown in the context menu when downloads are blocked.
 downloads-cmd-unblock =
@@ -109,6 +136,7 @@ downloads-open-file =
 ##   $seconds (number) - Amount of seconds left till the file opens.
 ##   $minutes (number) - Amount of minutes till the file opens.
 
+
 ##
 
 # Displayed when hovering a download which is able to be retried by users,
@@ -138,6 +166,7 @@ downloads-details =
 ##   $num (number) - Number of blocked downloads.
 ##   $url (string) - The url of the suspicious site, stripped of http, https and www prefix.
 
+
 ##
 
 downloads-clear-downloads-button =
@@ -153,3 +182,13 @@ downloads-list-empty =
 downloads-panel-empty =
     .value = Nicio descărcare pentru această sesiune.
 
+# This is displayed in an item at the bottom of the Downloads Panel when there
+# are more downloads than can fit in the list in the panel.
+#   $count (number) - number of files being downloaded that are not shown in the
+#                     panel list.
+downloads-more-downloading =
+    { $count ->
+        [one] Încă { $count } fișier în descărcare
+        [few] Încă { $count } fișiere în descărcare
+       *[other] Încă { $count } de fișiere  în descărcare
+    }

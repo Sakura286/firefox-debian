@@ -180,10 +180,12 @@ about-addressbook-details-email-addresses-header = Adressas dad e-mail
 about-addressbook-details-phone-numbers-header = Numers da telefon
 about-addressbook-details-addresses-header = Adressas
 about-addressbook-details-notes-header = Notizias
+about-addressbook-details-impp-header = Messadis immediats
 about-addressbook-details-other-info-header = Autras infurmaziuns
 about-addressbook-entry-type-work = Lavur
 about-addressbook-entry-type-home = Privat
 about-addressbook-entry-type-fax = Fax
+# Or "Mobile"
 about-addressbook-entry-type-cell = Telefonin
 about-addressbook-entry-type-pager = Pager
 about-addressbook-entry-name-birthday = Di da naschientscha
@@ -205,3 +207,6 @@ about-addressbook-photo-filepicker-title = Tscherner ina datoteca da grafica
 about-addressbook-photo-discard = Sbittar la foto existenta
 about-addressbook-photo-cancel = Interrumper
 about-addressbook-photo-save = Memorisar
+
+# Keyboard shortcuts
+

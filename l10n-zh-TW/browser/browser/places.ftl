@@ -128,6 +128,10 @@ places-library =
     .title = 收藏庫
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = 收藏庫
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = 管理
     .tooltiptext = 管理您的書籤

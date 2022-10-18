@@ -33,6 +33,8 @@ update-unsupported = Ya no puedes seguir actualizando en este sistema.<label dat
 
 update-restarting = Reiniciando…
 
+update-internal-error = No se pueden buscar actualizaciones debido a un error interno. Actualizaciones disponibles en <label data-l10n-name="manual-link"/>
+
 channel-description = Estás en el canal de actualizaciones <label data-l10n-name="current-channel"></label>.
 
 warningDesc-version = { -brand-short-name } es experimental y puede ser inestable.

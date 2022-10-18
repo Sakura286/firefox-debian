@@ -130,6 +130,10 @@ places-library =
     .title = Biblioteko
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = Biblioteko
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = Organizi
     .tooltiptext = Organizi viajn legosignojn

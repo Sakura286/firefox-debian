@@ -128,6 +128,10 @@ places-library =
     .title = Bibliothèque
     .style = width:730px; height:500px;
 
+places-library2 =
+    .title = Bibliothèque
+    .style = min-width:730px; min-height:500px;
+
 places-organize-button =
     .label = Organiser
     .tooltiptext = Organiser les marque-pages

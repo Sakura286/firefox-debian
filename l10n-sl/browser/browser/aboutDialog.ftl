@@ -33,6 +33,8 @@ update-unsupported = Nadaljnje posodobitve niso več mogoče. <label data-l10n-n
 
 update-restarting = Ponovni zagon …
 
+update-internal-error = Iskanje posodobitev ni uspelo zaradi notranje napake. Posodobitve so na voljo na <label data-l10n-name="manual-link"/>
+
 channel-description = Uporabljate posodobitveni kanal <label data-l10n-name="current-channel"></label>.
 
 warningDesc-version = Izdaja { -brand-short-name } je poskusna in lahko deluje nezanesljivo.

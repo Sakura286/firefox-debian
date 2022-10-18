@@ -88,6 +88,10 @@ places-library =
     .title = लाइब्रे‌री
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = लाइब्रे‌री
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = व्यवस्थित करें
     .tooltiptext = अपने बुकमार्कों‌ को व्यवस्थित करें

@@ -77,6 +77,7 @@ browser-main-window-mac-window-titles =
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
 private-browsing-shortcut-text = Pori Preifat { -brand-short-name }
+private-browsing-shortcut-text-2 = Pori Preifat { -brand-shortcut-name }
 
 ##
 
@@ -267,9 +268,6 @@ search-one-offs-actions =
     .tooltiptext = Gweithredoedd ( { $restrict } )
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -325,6 +323,9 @@ quickactions-cmd-update = diweddaru
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Gweld y Ffynhonell
 quickactions-cmd-viewsource = gweld ffynhonnell, ffynhonnell
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Dysgu rhagor am weithredoedd Cyflym
 
 ## Bookmark Panel
 
@@ -501,6 +502,9 @@ popup-select-microphone-icon =
     .tooltiptext = Meicroffon
 popup-select-speaker-icon =
     .tooltiptext = Seinyddion
+popup-select-window-or-screen =
+    .label = Ffenestr neu sgrin:
+    .accesskey = F
 popup-all-windows-shared = Bydd pob ffenestr gweladwy ar eich sgrin yn cael eu rhannu.
 popup-screen-sharing-block =
     .label = Rhwystro
@@ -522,6 +526,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = I ddefnyddio llwybr byr F12 agorwch DevTools yn gyntaf trwy'r ddewislen Datblygwr Gwe.
+enable-devtools-popup-description2 = I ddefnyddio'r llwybr byr F12, agorwch DevTools yn gyntaf trwy'r ddewislen Offer Porwr.
 
 ## URL Bar
 

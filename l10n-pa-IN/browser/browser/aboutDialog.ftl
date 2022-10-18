@@ -33,6 +33,8 @@ update-unsupported = ਤੁਸੀਂ ਇਸ ਸਿਸਟਮ ਲਈ ਹੋਰ ਅ
 
 update-restarting = …ਮੁੜ-ਚਾਲੂ ਹੋ ਰਿਹਾ ਹੈ
 
+update-internal-error = ਅੰਦਰੂਨੀ ਗ਼ਲਤੀ ਕਰਕੇ ਅੱਪਡੇਟ ਦੀ ਜਾਂਚ ਲਈ ਅਸਮਰੱਥ। ਅੱਪਡੇਟ <label data-l10n-name="manual-link"/> ਉੱਤੇ ਮੌਜੂਦ ਹਨ।
+
 channel-description = ਇਸ ਸਮੇਂ ਤੁਸੀਂ <label data-l10n-name="current-channel"></label> ਅੱਪਡੇਟ ਚੈਨਲ ਵਰਤ ਰਹੇ ਹੋ।
 
 warningDesc-version = { -brand-short-name } ਤਜਰਬੇ ਅਧੀਨ ਹੈ ਅਤੇ ਅਸਥਿਰ ਹੋ ਸਕਦਾ ਹੈ।
@@ -46,8 +48,8 @@ community-2 = { -brand-short-name } ਨੂੰ  <label data-l10n-name="community-
 
 helpus = ਮਦਦ ਚਾਹੀਦੀ ਹੈ? <label data-l10n-name="helpus-donateLink">ਦਾਨ ਦਿਓ</label> ਜਾਂ <label data-l10n-name="helpus-getInvolvedLink">ਭਾਗ ਲਵੋ!</label>
 
-bottomLinks-license = ਕਾਨੂੰਨੀ ਜਾਣਕਾਰੀ
-bottomLinks-rights = ਵਰਤੋਂਕਾਰ ਦੇ ਹੱਕ
+bottomLinks-license = ਲਸੰਸ ਬਾਰੇ ਜਾਣਕਾਰੀ
+bottomLinks-rights = ਅੰਤਮ ਵਰਤੋਂਕਾਰ ਦੇ ਹੱਕ
 bottomLinks-privacy = ਪਰਦੇਦਾਰੀ ਨੀਤੀ
 
 # Example of resulting string: 66.0.1 (64-bit)

@@ -76,7 +76,8 @@ browser-main-window-mac-window-titles =
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
-private-browsing-shortcut-text = { -brand-short-name } Privat nettleseing
+private-browsing-shortcut-text = { -brand-short-name } Privat nettlesing
+private-browsing-shortcut-text-2 = { -brand-shortcut-name } Privat nettlesing
 
 ##
 
@@ -267,9 +268,6 @@ search-one-offs-actions =
     .tooltiptext = Handlingar ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -325,6 +323,9 @@ quickactions-cmd-update = oppdater
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Vis kjeldekode
 quickactions-cmd-viewsource = vis kjelde, kjelde
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Les meir om snøgghandlingar
 
 ## Bookmark Panel
 
@@ -482,6 +483,9 @@ popup-select-microphone-icon =
     .tooltiptext = Mikrofon
 popup-select-speaker-icon =
     .tooltiptext = Høgtalarar
+popup-select-window-or-screen =
+    .label = Vindauge eller skjerm:
+    .accesskey = V
 popup-all-windows-shared = Alle synlege vindauge på skjermen vil bli delte.
 popup-screen-sharing-block =
     .label = Blokker
@@ -503,6 +507,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = For å bruke F12-snarvegen, må du først opne DevTools via menyen for Nettsideutvikling
+enable-devtools-popup-description2 = For å bruke F12-snarvegen, må du først opne DevTools via menyen Nettlesarverktøy.
 
 ## URL Bar
 
@@ -545,7 +550,7 @@ urlbar-placeholder-search-mode-other-actions =
 # Variables
 #  $name (String): the name of the user's default search engine
 urlbar-placeholder-with-name =
-    .placeholder = Søk med { $name } eller skriv inn adresse
+    .placeholder = Søk med { $name } eller skriv inn ei adresse
 # Variables
 #  $component (String): the name of the component which forces remote control.
 #    Example: "DevTools", "Marionette", "RemoteAgent".
@@ -633,7 +638,7 @@ urlbar-group-search-suggestions =
     .label = { $engine }-forslag
 # A label shown above Quick Actions in the urlbar results.
 urlbar-group-quickactions =
-    .label = Hurtighandlingar
+    .label = Snøgghandlingar
 
 ## Full Screen and Pointer Lock UI
 

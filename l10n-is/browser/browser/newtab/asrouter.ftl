@@ -12,28 +12,36 @@ cfr-doorhanger-feature-heading = Eiginleiki sem mælt er með
 
 cfr-doorhanger-extension-sumo-link =
     .tooltiptext = Hvers vegna er ég að sjá þetta
+
 cfr-doorhanger-extension-cancel-button = Ekki núna
     .accesskey = E
+
 cfr-doorhanger-extension-ok-button = Bæta við núna
     .accesskey = B
+
 cfr-doorhanger-extension-manage-settings-button = Sýsla með ábendingastillingar
     .accesskey = s
+
 cfr-doorhanger-extension-never-show-recommendation = Ekki sýna mér þessar tillögur
     .accesskey = E
+
 cfr-doorhanger-extension-learn-more-link = Fræðast meira
+
 # This string is used on a new line below the add-on name
 # Variables:
 #   $name (String) - Add-on author name
 cfr-doorhanger-extension-author = eftir { $name }
+
 # This is a notification displayed in the address bar.
 # When clicked it opens a panel with a message for the user.
 cfr-doorhanger-extension-notification = Tillaga
 cfr-doorhanger-extension-notification2 = Tillaga
     .tooltiptext = Tillaga að viðbót
     .a11y-announcement = Fyrirliggjandi er tillaga að viðbót
+
 # This is a notification displayed in the address bar.
 # When clicked it opens a panel with a message for the user.
-cfr-doorhanger-feature-notification = Meðmæli
+cfr-doorhanger-feature-notification = Mælt með
     .tooltiptext = Eiginleiki sem mælt er með
     .a11y-announcement = Meðmæli með eiginleika eru tiltæk
 
@@ -77,9 +85,11 @@ cfr-protections-panel-link-text = Frekari upplýsingar
 # This string is used by screen readers to offer a text based alternative for
 # the notification icon
 cfr-badge-reader-label-newfeature = Nýr eiginleiki:
+
 cfr-whatsnew-button =
     .label = Hvað er nýtt
     .tooltiptext = Hvað er nýtt
+
 cfr-whatsnew-release-notes-link-text = Lesa útgáfuskýringarnar
 
 ## Enhanced Tracking Protection Milestones
@@ -156,6 +166,7 @@ spotlight-total-cookie-protection-body = Allsherjar-vefkökuvörn kemur í veg f
 spotlight-total-cookie-protection-expanded = { -brand-short-name } byggir girðingu utan um vefkökur og takmarkar þær við vefsvæðið sem þú ert á svo rekjarar geti ekki notað þær til að fylgjast með þér. Með snemmbærum aðgangi muntu hjálpa til við að fínstilla þennan eiginleika svo við getum haldið áfram að byggja betri vef fyrir alla.
 spotlight-total-cookie-protection-primary-button = Kveiktu á allsherjar-vefkökuvörnum
 spotlight-total-cookie-protection-secondary-button = Ekki núna
+
 cfr-total-cookie-protection-header = Þökk sé þér fer { -brand-short-name } betur með persónuleg gögn þín og er öruggari en nokkru sinni fyrr
 # "Early access" for this feature rollout means it's a "feature preview" or
 # "soft launch". Only those who received it and accepted are shown this message.
@@ -173,3 +184,49 @@ spotlight-pin-primary-button =
        *[other] Festa á verkefnastikuna
     }
 spotlight-pin-secondary-button = Ekki núna
+
+## MR2022 Background Update Windows native toast notification strings.
+##
+## These strings will be displayed by the Windows operating system in
+## a native toast, like:
+##
+## <b>multi-line title</b>
+## multi-line text
+## <img>
+## [ primary button ] [ secondary button ]
+##
+## The button labels are fitted into narrow fixed-width buttons by
+## Windows and therefore must be as narrow as possible.
+
+mr2022-background-update-toast-title = Nýr { -brand-short-name }. Meira einkamál. Færri rekjarar. Engar málamiðlanir.
+mr2022-background-update-toast-text = Prófaðu nýjasta { -brand-short-name } núna, uppfærður með sterkustu rakningarvörn okkar hingað til.
+
+# This button label will be fitted into a narrow fixed-width button by
+# Windows. Try to not exceed the width of the English text (compare it
+# using a variable font like Arial): the button can only fit 1-2
+# additional characters, exceeding characters will be truncated.
+mr2022-background-update-toast-primary-button-label = Opna { -brand-shorter-name } núna
+
+# This button label will be fitted into a narrow fixed-width button by
+# Windows. Try to not exceed the width of the English text (compare it using a
+# variable font like Arial): the button can only fit 1-2 additional characters,
+# exceeding characters will be truncated.
+mr2022-background-update-toast-secondary-button-label = Minna mig á seinna
+
+## Firefox View CFR
+
+firefoxview-cfr-primarybutton = Prófaðu það
+    .accesskey = P
+firefoxview-cfr-secondarybutton = Ekki núna
+    .accesskey = n
+firefoxview-cfr-header = Fáðu nýlega lokaða flipa aftur með { -firefoxview-brand-name }
+firefoxview-cfr-body = Auk þess geturðu hoppað hnökralaust á milli tækja og bætt litaskvettu í vafrann þinn.
+
+## Firefox View Spotlight
+
+firefoxview-spotlight-promo-title = Segðu hæ við { -firefoxview-brand-name }
+
+# “Poof” refers to the expression to convey when something or someone suddenly disappears, or in this case, reappears. For example, “Poof, it’s gone.”
+firefoxview-spotlight-promo-subtitle = Viltu þennan opna flipa á símann þinn? Gríptu það. Þarftu þessa vefsíðu sem þú heimsóttir nýlega? Bang, þetta er komið með { -firefoxview-brand-name }.
+firefoxview-spotlight-promo-primarybutton = Sjá hvernig þetta virkar
+firefoxview-spotlight-promo-secondarybutton = Sleppa

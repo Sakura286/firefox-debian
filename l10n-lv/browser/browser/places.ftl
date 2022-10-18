@@ -46,6 +46,10 @@ places-library =
     .title = Bibliotēka
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = Bibliotēka
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = Organizēt
     .tooltiptext = Organizēt grāmatzīmes

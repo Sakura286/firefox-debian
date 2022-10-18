@@ -16,8 +16,6 @@ change-password-old = Цяперашні пароль:
 change-password-new = Новы пароль:
 change-password-reenter = Новы пароль (ізноў):
 
-## Reset Password dialog
-
 pippki-failed-pw-change = Не ўдалося змяніць пароль.
 pippki-incorrect-pw = Вы няправільна ўвялі галоўны пароль. Паспрабуйце, калі ласка, ізноў.
 pippki-pw-change-ok = Пароль паспяхова зменены.
@@ -33,9 +31,12 @@ pippki-pw-change2empty-in-fips-mode = Зараз вы ў рэжыме FIPS. Дл
 reset-primary-password-window =
     .title = Скінуць галоўны пароль
     .style = width: 40em
+
+reset-primary-password-window2 =
+    .title = Скінуць галоўны пароль
+    .style = min-width: 40em
 reset-password-button-label =
     .label = Скінуць
-
 reset-primary-password-text = Калі вы скінеце свой галоўны пароль, згубяцца ўсе захаваныя паролі для сайтаў і электроннай пошты, асабістыя сертыфікаты і прыватныя ключы. Ці сапраўды хочаце скінуць свой галоўны пароль?
 
 pippki-reset-password-confirmation-title = Скінуць галоўны пароль
@@ -46,6 +47,10 @@ pippki-reset-password-confirmation-message = Ваш галоўны пароль 
 download-cert-window =
     .title = Сцягванне сертыфіката
     .style = width: 46em
+
+download-cert-window2 =
+    .title = Сцягванне сертыфіката
+    .style = min-width: 46em
 download-cert-message = Вас запыталі аб даверу да новага Цэнтра Сертыфікацыі (ЦС).
 download-cert-trust-ssl =
     .label = Давяраць гэтаму ЦС ідэнтыфікаваць вэб-сайты.

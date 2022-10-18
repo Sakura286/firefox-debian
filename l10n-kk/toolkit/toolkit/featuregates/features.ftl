@@ -56,3 +56,5 @@ experimental-features-js-warp =
     .label = JavaScript JIT: Warp
 experimental-features-js-warp-description = JavaScript өнімділігін және жады қолданылуын жақсартатын Warp жобасын іске қосады.
 
+experimental-features-accessibility-cache =
+    .label = Қолжетерлілік кэші

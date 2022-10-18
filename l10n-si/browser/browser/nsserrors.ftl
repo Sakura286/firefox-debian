@@ -12,16 +12,20 @@
 # $hostname (String) - Hostname of the website with SSL error.
 # $errorMessage (String) - Error message corresponding to the type of error we are experiencing.
 ssl-connection-error = { $hostname } වෙත සම්බන්ධතාවයක් අතරතුර දෝෂයක් සිදු විය. { $errorMessage }
+
 # Variables:
 # $error (string) - NSS error code string that specifies type of cert error. e.g. unknown issuer, invalid cert, etc.
 cert-error-code-prefix = දෝෂ කේතය: { $error }
+
 psmerr-ssl-disabled = SSL කෙටුම්පත අබල නිසා ආරක්‍ෂිතව සම්බන්ධ වීමට නොහැකිය.
 psmerr-ssl2-disabled = අඩවිය මගින් SSL කෙටුම්පතෙහි පරණ, අනාරක්‍ෂිත අනුවාදයක් භාවිතා කරන නිසා ආරක්‍ෂිතව සම්බන්ධ වීමට නොහැකිය.
+
 # This is a multi-line message.
 psmerr-hostreusedissuerandserial =
     ඔබට වලංගු නොවන සහතිකයක් ලැබී ඇත. සේවාදායක පරිපාලක හෝ ලියුම්කරු අමතා ඔවුන්ට පහත තොරතුරු සපයන්න:
     
     සහතික අධිකාරිය විසින් නිකුත් කරන ලද තවත් සහතිකයකට සමාන අනුක්‍රමික අංකයක් ඔබගේ සහතිකයේ අඩංගු වේ. අනන්‍ය අනුක්‍රමික අංකයක් අඩංගු නව සහතිකයක් ගන්න.
+
 ssl-error-no-certificate = සත්‍යාපනය සඳහා අවශ්‍ය සහතිකය හෝ යතුර සොයා ගැනීමට නොහැකි විය.
 ssl-error-bad-client = අනුග්‍රාහකයේ නරක දත්ත සේවාදායකයට සමාසදය වී ඇත.
 ssl-error-bad-server = අනුග්‍රාහකයේ නරක දත්ත සේවාදායකයට සමාසදය වී ඇත.
@@ -59,6 +63,7 @@ ssl-error-session-key-gen-failure = SSL වාරය සඳහා වාර ය�
 ssl-error-handshake-not-completed = වත්මන් අතට අත දීම සම්පූර්ණ වන තුරු තවත් SSL අතට අත දීමක් ඇරඹීමට නොහැකිය.
 ssl-error-session-not-found = අනුග්‍රාහකයේ SSL වාර හැඳු. සේවාදායකයේ වාර නිහිතයේ හමු නොවිණි.
 ssl-error-decryption-failed-alert = ලැබුණු SSL වාර්තාවක් විසංකේතනය කිරීමට සාමානයට නොහැකි විය.
+ssl-error-record-overflow-alert = අවසර ඇතිවාට වඩා දීර්ඝ වූ SSL වාර්තාවක් අග්‍රයට ලැබුණි.
 ssl-error-unknown-ca-alert = සාමානය ඔබගේ සහතිකය නිකුත් කළ CA නොහඳුනයි සහ විශ්වාස නොකරයි.
 ssl-error-decode-error-alert = SSL අතට අත දීමේ පණිවිඩයක් සාමානයට විකේතනය කළ නොහැකි විය.
 ssl-error-decrypt-error-alert = අත්සන සත්‍යාපනයට හෝ යතුර හුවමාරුවට අසමත් වූ බව සාමානය වාර්තා කරයි.

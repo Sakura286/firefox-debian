@@ -46,6 +46,10 @@ places-library =
     .title = Dukuâ ñanj
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = Dukuâ ñanj
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = Gi'iaj yugui'
     .tooltiptext = Gi'iaj yugui' nej markador

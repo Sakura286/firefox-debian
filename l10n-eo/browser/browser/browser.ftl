@@ -77,6 +77,7 @@ browser-main-window-mac-window-titles =
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
 private-browsing-shortcut-text = Privata retumo de { -brand-short-name }
+private-browsing-shortcut-text-2 = Privata retumo de { -brand-shortcut-name }
 
 ##
 
@@ -267,15 +268,13 @@ search-one-offs-actions =
     .tooltiptext = Agoj ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
-# Opens the about:addons page
+# Opens the about:addons page in the home / recommendations section
 quickactions-addons = Vidi aldonaĵojn
 quickactions-cmd-addons = aldonaĵoj, etendaĵoj, etosoj
+quickactions-cmd-addons2 = aldonaĵoj
 # Opens the bookmarks library window
 quickactions-bookmarks = Vidi legosignojn
 quickactions-cmd-bookmarks = legosignojn
@@ -285,12 +284,18 @@ quickactions-cmd-clearhistory = viŝi historion
 # Opens about:downloads page
 quickactions-downloads = Malfermi elŝutojn
 quickactions-cmd-downloads = elŝutojn
+# Opens about:addons page in the extensions section
+quickactions-extensions = Administri etendaĵojn
+quickactions-cmd-extensions = etendaĵoj
 # Opens the devtools web inspector
 quickactions-inspector = Malfermi la inspektilon
 quickactions-cmd-inspector = inspektilo, iloj por programistoj
 # Opens about:logins
 quickactions-logins = Vidi legitimilojn
 quickactions-cmd-logins = legitimiloj, pasvortoj
+# Opens about:addons page in the plugins section
+quickactions-plugins = Administri kromprogramojn
+quickactions-cmd-plugins = kromprogramoj
 # Opens the print dialog
 quickactions-print = Presi
 quickactions-cmd-print = presi
@@ -309,12 +314,18 @@ quickactions-cmd-screenshot = ekrankopio
 # Opens about:preferences
 quickactions-settings = Malfermi agordojn
 quickactions-cmd-settings = agordoj, preferoj, elektebloj
+# Opens about:addons page in the themes section
+quickactions-themes = Administri etosojn
+quickactions-cmd-themes = etosojn
 # Opens a SUMO article explaining how to update the browser
 quickactions-update = Ĝisdatigi { -brand-short-name }
 quickactions-cmd-update = ĝisdatigi
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Montri fonton
 quickactions-cmd-viewsource = vidi fonton, fonton
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Pli da informo pri rapidaj agoj
 
 ## Bookmark Panel
 
@@ -472,6 +483,9 @@ popup-select-microphone-icon =
     .tooltiptext = Mikrofono
 popup-select-speaker-icon =
     .tooltiptext = Laŭtparoliloj
+popup-select-window-or-screen =
+    .label = Fenestro aŭ ekrano:
+    .accesskey = F
 popup-all-windows-shared = Ĉiuj videblaj fenestroj en via ekrano estos dividitaj.
 popup-screen-sharing-block =
     .label = Bloki
@@ -493,6 +507,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = Por uzi la ŝparvojon F12, unue malfermu la ilojn por programistoj el la menuo Teksaĵa programisto.
+enable-devtools-popup-description2 = Por uzi la ŝparvojon F12, unue malfermu la ilojn por programistoj el la menuo Teksaĵa programisto.
 
 ## URL Bar
 

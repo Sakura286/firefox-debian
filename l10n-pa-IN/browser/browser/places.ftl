@@ -128,6 +128,10 @@ places-library =
     .title = ਲਾਇਬਰੇਰੀ
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = ਲਾਇਬਰੇਰੀ
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = ਪਰਬੰਧ
     .tooltiptext = ਆਪਣੇ ਬੁੱਕਮਾਰਕ ਦਾ ਪਰਬੰਧ ਕਰੋ
@@ -222,7 +226,7 @@ places-view-sort-col-visit-count =
     .label = ਖੋਲ੍ਹਣ ਗਿਣਤੀ
 
 places-view-sort-col-date-added =
-    .label = ਜੋੜਨ ਮਿਤੀ
+    .label = ਜੋੜਨ ਤਾਰੀਖ
 
 places-view-sort-col-last-modified =
     .label = ਆਖਰੀ ਸੋਧ

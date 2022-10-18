@@ -121,6 +121,10 @@ places-library =
     .title = Leebrar
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = Leebrar
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = Sort Oot
     .tooltiptext = Sort oot yer buikmerks

@@ -176,3 +176,39 @@ spotlight-pin-primary-button =
        *[other] ปักหมุดเข้ากับแถบงาน
     }
 spotlight-pin-secondary-button = ไม่ใช่ตอนนี้
+
+## MR2022 Background Update Windows native toast notification strings.
+##
+## These strings will be displayed by the Windows operating system in
+## a native toast, like:
+##
+## <b>multi-line title</b>
+## multi-line text
+## <img>
+## [ primary button ] [ secondary button ]
+##
+## The button labels are fitted into narrow fixed-width buttons by
+## Windows and therefore must be as narrow as possible.
+
+# This button label will be fitted into a narrow fixed-width button by
+# Windows. Try to not exceed the width of the English text (compare it
+# using a variable font like Arial): the button can only fit 1-2
+# additional characters, exceeding characters will be truncated.
+mr2022-background-update-toast-primary-button-label = เปิด { -brand-shorter-name } เลย
+
+# This button label will be fitted into a narrow fixed-width button by
+# Windows. Try to not exceed the width of the English text (compare it using a
+# variable font like Arial): the button can only fit 1-2 additional characters,
+# exceeding characters will be truncated.
+mr2022-background-update-toast-secondary-button-label = เตือนฉันภายหลัง
+
+## Firefox View CFR
+
+firefoxview-cfr-primarybutton = ลองดู
+    .accesskey = ล
+firefoxview-cfr-secondarybutton = ไม่ใช่ตอนนี้
+    .accesskey = ม
+
+## Firefox View Spotlight
+
+firefoxview-spotlight-promo-secondarybutton = ข้าม

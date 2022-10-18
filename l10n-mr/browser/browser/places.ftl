@@ -46,6 +46,10 @@ places-library =
     .title = लायब्ररी
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = लायब्ररी
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = आयोजन करा
     .tooltiptext = वाचनखूणा संगठीत करा

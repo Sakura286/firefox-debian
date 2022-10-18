@@ -38,9 +38,11 @@ menu-quit =
             [windows] A
            *[other] A
         }
+
 # This menu-quit-mac string is only used on macOS.
 menu-quit-mac =
     .label = Afslut { -brand-shorter-name }
+
 menu-about =
     .label = Om { -brand-shorter-name }
     .accesskey = O
@@ -82,13 +84,13 @@ menu-file-close-tab =
     .accesskey = L
 menu-file-close-window =
     .label = Luk vindue
-    .accesskey = k
+    .accesskey = n
 menu-file-save-page =
     .label = Gem side som…
     .accesskey = m
 menu-file-email-link =
     .label = Send link…
-    .accesskey = l
+    .accesskey = S
 menu-file-share-url =
     .label = Del
     .accesskey = D

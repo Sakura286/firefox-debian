@@ -117,6 +117,10 @@ places-library =
     .title = Wujb'äl
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = Wujb'äl
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = Ticholajïx
     .tooltiptext = Ke'acholajij ri taq yaketal

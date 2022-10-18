@@ -7,10 +7,10 @@ Subject: Add missing webrtc directory for ppc64el (bz#1775202)
  1 file changed, 1 insertion(+)
 
 diff --git a/third_party/libwebrtc/moz.build b/third_party/libwebrtc/moz.build
-index a754808..89232e3 100644
+index 94bf136..1724cba 100644
 --- a/third_party/libwebrtc/moz.build
 +++ b/third_party/libwebrtc/moz.build
-@@ -523,6 +523,7 @@ if CONFIG["CPU_ARCH"] == "ppc64" and CONFIG["OS_TARGET"] == "Linux":
+@@ -623,6 +623,7 @@ if CONFIG["CPU_ARCH"] == "ppc64" and CONFIG["OS_TARGET"] == "Linux":
          "/third_party/libwebrtc/modules/audio_coding/isac_gn",
          "/third_party/libwebrtc/modules/desktop_capture/desktop_capture_generic_gn",
          "/third_party/libwebrtc/modules/desktop_capture/desktop_capture_gn",

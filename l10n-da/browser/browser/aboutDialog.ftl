@@ -33,6 +33,8 @@ update-unsupported = Du kan ikke foretage yderligere opdateringer på dette syst
 
 update-restarting = Genstarter…
 
+update-internal-error = Kan ikke søge efter opdateringer på grund af en intern fejl. Opdateringer er tilgængelige på <label data-l10n-name="manual-link"/>
+
 channel-description = Du er i øjeblikket på opdateringskanalen: <label data-l10n-name="current-channel"></label>.
 
 warningDesc-version = { -brand-short-name } er eksperimentel og kan være ustabil.

@@ -6,6 +6,10 @@ permissions-window =
     .title = Exceções
     .style = width: 45em
 
+permissions-window2 =
+    .title = Exceções
+    .style = min-width: 45em
+
 permissions-close-key =
     .key = W
 
@@ -91,6 +95,10 @@ permissions-invalid-uri-label = Digite um nome de servidor válido
 permissions-exceptions-etp-window =
     .title = Exceções à proteção aprimorada contra rastreamento
     .style = { permissions-window.style }
+
+permissions-exceptions-etp-window2 =
+    .title = Exceções à proteção aprimorada contra rastreamento
+    .style = { permissions-window2.style }
 permissions-exceptions-etp-desc = Você desativou proteções nestes sites.
 
 ## Exceptions - Cookies
@@ -98,6 +106,10 @@ permissions-exceptions-etp-desc = Você desativou proteções nestes sites.
 permissions-exceptions-cookie-window =
     .title = Exceções - Cookies e dados de sites
     .style = { permissions-window.style }
+
+permissions-exceptions-cookie-window2 =
+    .title = Exceções - Cookies e dados de sites
+    .style = { permissions-window2.style }
 permissions-exceptions-cookie-desc = Você pode especificar alguns sites para sempre ou nunca ter permissão para armazenar cookies e dados no seu computador. Digite o endereço exato de um site e clique em Permitir, Bloquear ou Permitir nesta sessão.
 
 ## Exceptions - HTTPS-Only Mode
@@ -105,6 +117,10 @@ permissions-exceptions-cookie-desc = Você pode especificar alguns sites para se
 permissions-exceptions-https-only-window =
     .title = Exceções - Modo somente HTTPS
     .style = { permissions-window.style }
+
+permissions-exceptions-https-only-window2 =
+    .title = Exceções - Modo somente HTTPS
+    .style = { permissions-window2.style }
 permissions-exceptions-https-only-desc = Você pode desativar o modo somente HTTPS em sites específicos. O { -brand-short-name } não tenta mudar a conexão para HTTPS seguro nesses sites. As exceções não se aplicam em janelas privativas.
 
 ## Exceptions - Pop-ups
@@ -112,6 +128,10 @@ permissions-exceptions-https-only-desc = Você pode desativar o modo somente HTT
 permissions-exceptions-popup-window =
     .title = Sites permitidos - Abertura de janelas
     .style = { permissions-window.style }
+
+permissions-exceptions-popup-window2 =
+    .title = Sites permitidos - Abertura de janelas
+    .style = { permissions-window2.style }
 permissions-exceptions-popup-desc = Você pode especificar que sites têm permissão para abrir janelas. Digite o endereço exato de um site e clique em Permitir.
 
 ## Exceptions - Saved Logins
@@ -119,6 +139,10 @@ permissions-exceptions-popup-desc = Você pode especificar que sites têm permis
 permissions-exceptions-saved-logins-window =
     .title = Exceções - Contas de acesso salvas
     .style = { permissions-window.style }
+
+permissions-exceptions-saved-logins-window2 =
+    .title = Exceções - Contas de acesso salvas
+    .style = { permissions-window2.style }
 permissions-exceptions-saved-logins-desc = As contas de acesso dos seguintes sites não serão salvas
 
 ## Exceptions - Add-ons
@@ -126,6 +150,10 @@ permissions-exceptions-saved-logins-desc = As contas de acesso dos seguintes sit
 permissions-exceptions-addons-window =
     .title = Sites permitidos - Instalação de extensões
     .style = { permissions-window.style }
+
+permissions-exceptions-addons-window2 =
+    .title = Sites permitidos - Instalação de extensões
+    .style = { permissions-window2.style }
 permissions-exceptions-addons-desc = Você pode especificar que sites têm permissão para instalar extensões. Digite o endereço exato de um site e clique em Permitir.
 
 ## Site Permissions - Autoplay
@@ -133,6 +161,10 @@ permissions-exceptions-addons-desc = Você pode especificar que sites têm permi
 permissions-site-autoplay-window =
     .title = Configurações - Reprodução automática
     .style = { permissions-window.style }
+
+permissions-site-autoplay-window2 =
+    .title = Configurações - Reprodução automática
+    .style = { permissions-window2.style }
 permissions-site-autoplay-desc = Você pode gerenciar aqui os sites que não devem seguir sua configuração padrão de reprodução automática.
 
 ## Site Permissions - Notifications
@@ -140,6 +172,10 @@ permissions-site-autoplay-desc = Você pode gerenciar aqui os sites que não dev
 permissions-site-notification-window =
     .title = Configurações - Permissões de Notificações
     .style = { permissions-window.style }
+
+permissions-site-notification-window2 =
+    .title = Configurações - Permissões de Notificações
+    .style = { permissions-window2.style }
 permissions-site-notification-desc = Os seguintes sites solicitaram enviar notificações. Você pode especificar quais sites podem enviar notificações. Também pode bloquear novas solicitações de permissão para exibir notificações.
 permissions-site-notification-disable-label =
     .label = Bloquear novas solicitações de permissão para exibir notificações
@@ -150,6 +186,10 @@ permissions-site-notification-disable-desc = Isso impede que qualquer site solic
 permissions-site-location-window =
     .title = Configurações - Permissões de Localização
     .style = { permissions-window.style }
+
+permissions-site-location-window2 =
+    .title = Configurações - Permissões de Localização
+    .style = { permissions-window2.style }
 permissions-site-location-desc = Os seguintes sites solicitaram acessar sua localização. Você pode especificar quais sites podem acessar sua localização. Também pode bloquear novas solicitações de permissão de acesso à sua localização.
 permissions-site-location-disable-label =
     .label = Bloquear novas solicitações de permissão para acessar sua localização
@@ -160,6 +200,10 @@ permissions-site-location-disable-desc = Isso impede que qualquer site solicite 
 permissions-site-xr-window =
     .title = Configurações - Permissões de realidade virtual
     .style = { permissions-window.style }
+
+permissions-site-xr-window2 =
+    .title = Configurações - Permissões de realidade virtual
+    .style = { permissions-window2.style }
 permissions-site-xr-desc = Os seguintes sites solicitaram acesso a seus dispositivos de realidade virtual. Você pode especificar quais sites podem acessar seus dispositivos de realidade virtual. Também pode bloquear novas solicitações de permissão de acesso a seus dispositivos de realidade virtual.
 permissions-site-xr-disable-label =
     .label = Bloquear novas solicitações de permissão para acessar seus dispositivos de realidade virtual
@@ -170,6 +214,10 @@ permissions-site-xr-disable-desc = Isso impede que qualquer site solicite nova p
 permissions-site-camera-window =
     .title = Configurações - Permissões da Câmera
     .style = { permissions-window.style }
+
+permissions-site-camera-window2 =
+    .title = Configurações - Permissões da Câmera
+    .style = { permissions-window2.style }
 permissions-site-camera-desc = Os seguintes sites solicitaram acesso à sua câmera. Você pode especificar quais sites podem acessar sua câmera. Também pode bloquear novas solicitações de permissão de acesso à sua câmera.
 permissions-site-camera-disable-label =
     .label = Bloquear novas solicitações de permissão para acessar sua câmera
@@ -180,6 +228,10 @@ permissions-site-camera-disable-desc = Isso impede que qualquer site solicite no
 permissions-site-microphone-window =
     .title = Configurações - Permissões do Microfone
     .style = { permissions-window.style }
+
+permissions-site-microphone-window2 =
+    .title = Configurações - Permissões do Microfone
+    .style = { permissions-window2.style }
 permissions-site-microphone-desc = Os seguintes sites solicitaram acesso ao seu microfone. Você pode especificar quais sites podem acessar seu microfone. Também pode bloquear novas solicitações de permissão de acesso ao seu microfone.
 permissions-site-microphone-disable-label =
     .label = Bloquear novas solicitações de permissão para acessar seu microfone

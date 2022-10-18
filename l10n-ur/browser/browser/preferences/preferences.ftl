@@ -67,6 +67,7 @@ restart-later = بعد میں دوباره شروع کریں
 ## Variables:
 ##   $name (String): name of the extension
 
+
 ## Preferences UI Search Results
 
 search-results-header = تلاش کے نتائج
@@ -213,10 +214,6 @@ check-user-spelling =
 files-and-applications-title = فلیں اور ایپلی کیشن
 
 download-header = ڈاؤن لوڈ
-
-download-save-to =
-    .label = مسل محفوظ کریں بر
-    .accesskey = v
 
 download-save-where = مسل محفوظ کریں بر
     .accesskey = v
@@ -696,6 +693,14 @@ sync-choose-what-to-sync-dialog =
     .buttonlabelextra2 = منقطع کریں…
     .buttonaccesskeyextra2 = D
 
+sync-choose-what-to-sync-dialog2 =
+    .title = سنک کرنے کا طریقہ منتخب کریں
+    .style = min-width: 36em; min-height: 35em;
+    .buttonlabelaccept = تبدیلیاں  محفوظ  کریں
+    .buttonaccesskeyaccept = S
+    .buttonlabelextra2 = منقطع کریں…
+    .buttonaccesskeyextra2 = D
+
 sync-engine-bookmarks =
     .label = بک مارک
     .accesskey = m
@@ -1108,8 +1113,3 @@ httpsonly-learn-more = اورجانیے
 desktop-folder-name = ڈیسک ٹاپ
 downloads-folder-name = ڈاؤن لوڈ
 choose-download-folder-title = ڈاؤن لوڈ پوشہ انتخاب کریں:
-
-# Variables:
-#   $service-name (String) - Name of a cloud storage provider like Dropbox, Google Drive, etc...
-save-files-to-cloud-storage =
-    .label = { $service-name } میں فائلیں محفوظ کریںِ

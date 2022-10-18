@@ -6,6 +6,10 @@ blocklist-window =
     .title = Listas de bloqueyo
     .style = width: 55em
 
+blocklist-window2 =
+    .title = Listas de bloqueyo
+    .style = min-width: 55em
+
 blocklist-description = Tría la lista que { -brand-short-name } fa servir pa blocar los elementos que tos fan seguimiento. Estas listas son proporcionadas per <a data-l10n-name="disconnect-link" title="Disconnectar">Desconnectar</a>.
 blocklist-close-key =
     .key = w

@@ -6,6 +6,10 @@ webpage-languages-window =
     .title = Nastavitve jezikov spletnih strani
     .style = width: 40em
 
+webpage-languages-window2 =
+    .title = Nastavitve jezikov spletnih strani
+    .style = min-width: 40em
+
 languages-close-key =
     .key = w
 
@@ -52,6 +56,10 @@ languages-active-code-format =
 browser-languages-window =
     .title = Nastavitve jezikov { -brand-short-name(sklon: "rodilnik") }
     .style = width: 40em
+
+browser-languages-window2 =
+    .title = Nastavitve jezikov { -brand-short-name(sklon: "rodilnik") }
+    .style = min-width: 40em
 
 browser-languages-description = { -brand-short-name } bo privzeto prikazal prvi jezik, po potrebi pa pomožne jezike v navedenem vrstnem redu.
 

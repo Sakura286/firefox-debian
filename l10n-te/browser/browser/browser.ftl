@@ -40,11 +40,28 @@ browser-main-window-mac =
     .data-content-title-default = { $content-title }
     .data-content-title-private = { $content-title } - (అంతరంగిక విహారణ)
 
+# These are the default window titles everywhere except macOS. The first two
+# attributes are used when the web content opened has no title:
+#
+# default - "Mozilla Firefox"
+# private - "Mozilla Firefox (Private Browsing)"
+#
+# The last two are for use when there *is* a content title.
+# Variables:
+#  $content-title (String): the title of the web content.
+browser-main-window-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = { -brand-full-name } అంతరంగిక విహరణ
+    .data-content-title-default = { $content-title } — { -brand-full-name }
+    .data-content-title-private = { $content-title } — { -brand-full-name } అంతరంగిక విహరణ
+
 # This gets set as the initial title, and is overridden as soon as we start
 # updating the titlebar based on loaded tabs or private browsing state.
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
+
+private-browsing-shortcut-text = { -brand-short-name } అంతరంగిక విహరణ
 
 ##
 
@@ -116,6 +133,8 @@ urlbar-search-tips-onboard = తక్కువ టైపు చేసి, ఎ�
 urlbar-search-mode-bookmarks = ఇష్టాంశాలు
 urlbar-search-mode-tabs = ట్యాబులు
 urlbar-search-mode-history = చరిత్ర
+
+urlbar-search-mode-actions = చర్యలు
 
 ##
 
@@ -222,6 +241,31 @@ search-one-offs-tabs =
     .tooltiptext = ట్యాబులు ({ $restrict })
 search-one-offs-history =
     .tooltiptext = చరిత్ర ({ $restrict })
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action.
+
+# Opens the bookmarks library window
+quickactions-bookmarks = ఇష్టాంశాలను చూడండి
+quickactions-cmd-bookmarks = ఇష్టాంశాలు
+
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = చరిత్రను తుడిచివేయి
+
+# Opens about:downloads page
+quickactions-downloads = దింపుకోళ్ళను తెరువు
+quickactions-cmd-downloads = దింపుకోళ్ళు
+
+quickactions-cmd-private = అంతరంగిక విహారణ
+
+# Opens about:preferences
+quickactions-settings = అమరికలను తెరువు
+
+quickactions-cmd-themes = అలంకారాలు
+
+# Opens the view-source UI with current pages source
+quickactions-viewsource = మూలాన్ని చూడండి
 
 ## Bookmark Panel
 
@@ -501,6 +545,10 @@ urlbar-group-firefox-suggest =
 urlbar-group-search-suggestions =
     .label = { $engine } సూచనలు
 
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = త్వరిత చర్యలు
+
 ## Full Screen and Pointer Lock UI
 
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
@@ -608,8 +656,6 @@ toolbar-settings-button =
            *[other] అమరికలను తెరువు
         }
 
-## More items
-
 toolbar-overflow-customize-button =
     .label = పనిముట్లపట్టీని మలుచుకోండి…
     .accesskey = C
@@ -658,8 +704,6 @@ panel-save-update-password = సంకేతపదం
 # Variables:
 #  $name (String): The name of the addon that will be removed.
 addon-removal-title = { $name }‌ను తీసివేయారా?
-
-## Remote / Synced tabs
 
 ##
 
@@ -744,3 +788,9 @@ data-reporting-notification-message = { -brand-short-name } స్వయంచ�
 data-reporting-notification-button =
     .label = మీరు ఏమి పంచుకోవాలో ఎంచుకోండి
     .accesskey = C
+
+# Label for the indicator shown in the private browsing window titlebar.
+private-browsing-indicator-label = అంతరంగిక విహారణ
+
+## Unified extensions (toolbar) button
+

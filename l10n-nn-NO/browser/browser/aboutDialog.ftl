@@ -33,6 +33,8 @@ update-unsupported = Du kan ikkje utføre fleire oppdateringar på dette systeme
 
 update-restarting = Startar på nytt...
 
+update-internal-error = Klarte ikkje å sjå etter oppdateringar på grunn av intern feil. Oppdateringar tilgjengelege på <label data-l10n-name="manual-link"/>
+
 channel-description = Du brukar no oppdateringskanalen <label data-l10n-name="current-channel"></label>
 
 warningDesc-version = { -brand-short-name } er eksperimentell, og kan vere ustabil.

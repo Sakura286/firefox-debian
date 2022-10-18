@@ -6,6 +6,10 @@ permissions-window =
     .title = Unntak
     .style = width: 45em
 
+permissions-window2 =
+    .title = Unntak
+    .style = min-width: 45em
+
 permissions-close-key =
     .key = w
 
@@ -91,6 +95,10 @@ permissions-invalid-uri-label = Skriv inn et gyldig servernavn
 permissions-exceptions-etp-window =
     .title = Unntak for utvidet sporingsbeskyttelse
     .style = { permissions-window.style }
+
+permissions-exceptions-etp-window2 =
+    .title = Unntak for utvidet sporingsbeskyttelse
+    .style = { permissions-window2.style }
 permissions-exceptions-etp-desc = Du har slått av beskyttelsen på disse nettstedene.
 
 ## Exceptions - Cookies
@@ -98,6 +106,10 @@ permissions-exceptions-etp-desc = Du har slått av beskyttelsen på disse nettst
 permissions-exceptions-cookie-window =
     .title = Unntak - Infokapsler og nettstedsdata
     .style = { permissions-window.style }
+
+permissions-exceptions-cookie-window2 =
+    .title = Unntak - Infokapsler og nettstedsdata
+    .style = { permissions-window2.style }
 permissions-exceptions-cookie-desc = Du kan spesifisere hvilke nettsteder som alltid eller aldri får bruke infokapsler og nettsteddata.  Skriv inn den eksakte adressen til nettstedet du vil administrere, og klikk deretter Blokker, Tillat for økt, eller Tillat.
 
 ## Exceptions - HTTPS-Only Mode
@@ -105,6 +117,10 @@ permissions-exceptions-cookie-desc = Du kan spesifisere hvilke nettsteder som al
 permissions-exceptions-https-only-window =
     .title = Unntak - kun-HTTPS-modus
     .style = { permissions-window.style }
+
+permissions-exceptions-https-only-window2 =
+    .title = Unntak - kun-HTTPS-modus
+    .style = { permissions-window2.style }
 permissions-exceptions-https-only-desc = Du kan slå av kun-HTTPS-modus for bestemte nettsteder. { -brand-short-name } prøver ikke å oppgradere tilkoblingen for å sikre HTTPS for disse nettstedene. Unntak gjelder ikke private vinduer.
 
 ## Exceptions - Pop-ups
@@ -112,6 +128,10 @@ permissions-exceptions-https-only-desc = Du kan slå av kun-HTTPS-modus for best
 permissions-exceptions-popup-window =
     .title = Tillatte nettsteder - Sprettoppvinduer
     .style = { permissions-window.style }
+
+permissions-exceptions-popup-window2 =
+    .title = Tillatte nettsteder - Sprettoppvinduer
+    .style = { permissions-window2.style }
 permissions-exceptions-popup-desc = Du kan oppgi hvilke nettsted som har tillatelse til å åpne sprettoppvinduer. Skriv inn den eksakte adressen til nettstedet du vil tillate, og trykk «Tillat».
 
 ## Exceptions - Saved Logins
@@ -119,6 +139,10 @@ permissions-exceptions-popup-desc = Du kan oppgi hvilke nettsted som har tillate
 permissions-exceptions-saved-logins-window =
     .title = Unntak - lagrede innlogginger
     .style = { permissions-window.style }
+
+permissions-exceptions-saved-logins-window2 =
+    .title = Unntak - lagrede innlogginger
+    .style = { permissions-window2.style }
 permissions-exceptions-saved-logins-desc = Innlogginger fra følgende nettsteder vil ikke bli lagret
 
 ## Exceptions - Add-ons
@@ -126,6 +150,10 @@ permissions-exceptions-saved-logins-desc = Innlogginger fra følgende nettsteder
 permissions-exceptions-addons-window =
     .title = Tillatte nettsteder - Installering av utvidelser
     .style = { permissions-window.style }
+
+permissions-exceptions-addons-window2 =
+    .title = Tillatte nettsteder - Installering av utvidelser
+    .style = { permissions-window2.style }
 permissions-exceptions-addons-desc = Du kan oppgi hvilke nettsted som har tillatelse til å installere programtillegg. Skriv inn den eksakte adressen til nettstedet du vil tillate, og trykk «Tillat».
 
 ## Site Permissions - Autoplay
@@ -133,6 +161,10 @@ permissions-exceptions-addons-desc = Du kan oppgi hvilke nettsted som har tillat
 permissions-site-autoplay-window =
     .title = Innstillinger - Automatisk avspilling
     .style = { permissions-window.style }
+
+permissions-site-autoplay-window2 =
+    .title = Innstillinger - Automatisk avspilling
+    .style = { permissions-window2.style }
 permissions-site-autoplay-desc = Du kan håndtere de nettsteder som ikke følger dine standardinnstillinger for automatisk avspilling her.
 
 ## Site Permissions - Notifications
@@ -140,6 +172,10 @@ permissions-site-autoplay-desc = Du kan håndtere de nettsteder som ikke følger
 permissions-site-notification-window =
     .title = Innstillinger - Varslingstillatelser
     .style = { permissions-window.style }
+
+permissions-site-notification-window2 =
+    .title = Innstillinger - Varslingstillatelser
+    .style = { permissions-window2.style }
 permissions-site-notification-desc = Følgende nettsider har bedt om å få sende deg varsler. Du kan spesifisere hvilke nettsider som har tillatelse til å sende deg varsler. Du kan også blokkere nye forespørsler som ber om tillatelse til å sende varsel.
 permissions-site-notification-disable-label =
     .label = Blokkere nye forespørsler som ber om tillatelse til å sende varsel
@@ -150,6 +186,10 @@ permissions-site-notification-disable-desc = Dette forhindrer nettsteder som ikk
 permissions-site-location-window =
     .title = Innstillinger - Plasseringstillatelser
     .style = { permissions-window.style }
+
+permissions-site-location-window2 =
+    .title = Innstillinger - Plasseringstillatelser
+    .style = { permissions-window2.style }
 permissions-site-location-desc = Følgende nettsteder har bedt om tilgang til plasseringen din. Du kan spesifisere hvilke nettsteder som får tilgang til plasseringen din. Du kan også blokkere nye forespørsler som ber om tilgang til plasseringen din.
 permissions-site-location-disable-label =
     .label = Blokker nye forespørsler som ber om tilgang til plasseringen din
@@ -160,6 +200,10 @@ permissions-site-location-disable-desc = Dette forhindrer nettsteder som ikke er
 permissions-site-xr-window =
     .title = Innstillinger - Tillatelser for virtuell virkelighet
     .style = { permissions-window.style }
+
+permissions-site-xr-window2 =
+    .title = Innstillinger - Tillatelser for virtuell virkelighet
+    .style = { permissions-window2.style }
 permissions-site-xr-desc = Følgende nettsteder har bedt om tilgang til din virtuell virkelighetsenhet. Du kan spesifisere hvilke nettsteder som får tilgang til din virtuell virkelighetsenhet. Du kan også blokkere nye forespørsler som ber om tilgang til din virtuell virkelighetsenhet.
 permissions-site-xr-disable-label =
     .label = Blokker nye forespørsler som ber om tilgang til din virtuell virkelighetsenhet.
@@ -170,6 +214,10 @@ permissions-site-xr-disable-desc = Dette forhindrer nettsteder som ikke er oppf�
 permissions-site-camera-window =
     .title = Innstillinger - Kameratillatelser
     .style = { permissions-window.style }
+
+permissions-site-camera-window2 =
+    .title = Innstillinger - Kameratillatelser
+    .style = { permissions-window2.style }
 permissions-site-camera-desc = Følgende nettsteder har bedt om tilgang til kameraet ditt. Du kan spesifisere hvilke nettsteder som får tilgang til kameraet ditt. Du kan også blokkere nye forespørsler som ber om tilgang til kameraet ditt.
 permissions-site-camera-disable-label =
     .label = Blokker nye forespørsler som ber om tilgang til kameraet ditt
@@ -180,6 +228,10 @@ permissions-site-camera-disable-desc = Dette forhindrer nettsteder som ikke er o
 permissions-site-microphone-window =
     .title = Innstillinger - Mikrofontillatelser
     .style = { permissions-window.style }
+
+permissions-site-microphone-window2 =
+    .title = Innstillinger - Mikrofontillatelser
+    .style = { permissions-window2.style }
 permissions-site-microphone-desc = Følgende nettsteder har bedt om tilgang til mikrofonen din. Du kan spesifisere hvilke nettsteder som får tilgang til mikrofonen din. Du kan også blokkere nye forespørsler som ber om tilgang til mikrofonen din.
 permissions-site-microphone-disable-label =
     .label = Blokker nye forespørsler som ber om tilgang til mikrofonen din

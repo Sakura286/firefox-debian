@@ -192,10 +192,6 @@ files-and-applications-title = Comhaid agus Feidhmchláir
 
 download-header = Íoslódálacha
 
-download-save-to =
-    .label = Sábháil comhaid i
-    .accesskey = S
-
 download-save-where = Sábháil comhaid i
     .accesskey = S
 
@@ -418,6 +414,7 @@ choose-bookmark =
     .accesskey = L
 
 ## Home Section - Firefox Home Content Customization
+
 
 ## Variables:
 ##  $provider (String): Name of the corresponding content provider, e.g "Pocket".
@@ -798,4 +795,3 @@ certs-devices =
 desktop-folder-name = Deasc
 downloads-folder-name = Downloads
 choose-download-folder-title = Roghnaigh Fillteán Íoslódála:
-

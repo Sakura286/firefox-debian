@@ -90,6 +90,10 @@ places-library =
     .title = لائبریری
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = لائبریری
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = تنظیم کریں
     .tooltiptext = اپنی بک مارک تنظیم کریں

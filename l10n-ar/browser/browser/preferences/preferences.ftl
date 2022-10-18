@@ -279,10 +279,6 @@ files-and-applications-title = الملفات و التطبيقات
 
 download-header = التّنزيلات
 
-download-save-to =
-    .label = احفظ الملفّات في
-    .accesskey = ظ
-
 download-save-where = احفظ الملفّات في
     .accesskey = ظ
 
@@ -828,6 +824,14 @@ sync-choose-what-to-sync-dialog =
     .buttonlabelextra2 = اقطع الاتصال…
     .buttonaccesskeyextra2 = ق
 
+sync-choose-what-to-sync-dialog2 =
+    .title = اختر ما تريد مزامنته
+    .style = min-width: 36em; min-height: 35em;
+    .buttonlabelaccept = احفظ التغييرات
+    .buttonaccesskeyaccept = ح
+    .buttonlabelextra2 = اقطع الاتصال…
+    .buttonaccesskeyextra2 = ق
+
 sync-engine-bookmarks =
     .label = علاماتي
     .accesskey = م
@@ -1321,8 +1325,3 @@ httpsonly-radio-disabled =
 desktop-folder-name = سطح المكتب
 downloads-folder-name = التّنزيلات
 choose-download-folder-title = اختر مجلّد التّنزيلات:
-
-# Variables:
-#   $service-name (String) - Name of a cloud storage provider like Dropbox, Google Drive, etc...
-save-files-to-cloud-storage =
-    .label = احفظ الملفات في { $service-name }

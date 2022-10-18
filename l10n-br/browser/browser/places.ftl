@@ -136,6 +136,10 @@ places-library =
     .title = Levraoueg
     .style = width:700px; height:470px;
 
+places-library2 =
+    .title = Levraoueg
+    .style = min-width:700px; min-height:470px;
+
 places-organize-button =
     .label = Aozañ
     .tooltiptext = Aozañ ho sinedoù

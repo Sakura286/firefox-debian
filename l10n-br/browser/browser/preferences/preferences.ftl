@@ -283,10 +283,6 @@ files-and-applications-title = Restroù hag arloadoù
 
 download-header = Pellgargadurioù
 
-download-save-to =
-    .label = Enrollañ restroù e-barzh
-    .accesskey = o
-
 download-save-where = Enrollañ restroù e-barzh
     .accesskey = o
 
@@ -831,6 +827,14 @@ sync-choose-what-to-sync-dialog =
     .buttonlabelextra2 = Digennaskañ...
     .buttonaccesskeyextra2 = D
 
+sync-choose-what-to-sync-dialog2 =
+    .title = Dibabit petra goubredañ
+    .style = min-width: 36em; min-height: 35em;
+    .buttonlabelaccept = Enrollañ ar c'hemmoù
+    .buttonaccesskeyaccept = E
+    .buttonlabelextra2 = Digennaskañ...
+    .buttonaccesskeyextra2 = D
+
 sync-engine-bookmarks =
     .label = Sinedoù
     .accesskey = S
@@ -1346,8 +1350,3 @@ httpsonly-radio-disabled =
 desktop-folder-name = Burev
 downloads-folder-name = Pellgargadurioù
 choose-download-folder-title = Dibab un teuliad pellgargañ
-
-# Variables:
-#   $service-name (String) - Name of a cloud storage provider like Dropbox, Google Drive, etc...
-save-files-to-cloud-storage =
-    .label = Enrollañ ar restroù e-barzh { $service-name }

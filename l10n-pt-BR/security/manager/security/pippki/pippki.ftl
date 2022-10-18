@@ -16,8 +16,6 @@ change-password-old = Senha atual:
 change-password-new = Nova senha:
 change-password-reenter = Confirmar a nova senha:
 
-## Reset Password dialog
-
 pippki-failed-pw-change = Não foi possível alterar a senha.
 pippki-incorrect-pw = Você não digitou corretamente a senha atual. Tente novamente.
 pippki-pw-change-ok = Senha alterada com sucesso.
@@ -33,9 +31,12 @@ pippki-pw-change2empty-in-fips-mode = Você está no momento no modo FIPS. O mod
 reset-primary-password-window =
     .title = Redefinir senha principal
     .style = width: 40em
+
+reset-primary-password-window2 =
+    .title = Redefinir senha principal
+    .style = min-width: 40em
 reset-password-button-label =
     .label = Redefinir
-
 reset-primary-password-text = Se você redefinir a senha principal, todas as suas senhas de contas e emails, chaves privadas e certificados pessoais armazenados serão esquecidos. Tem certeza que quer redefinir sua senha principal?
 
 pippki-reset-password-confirmation-title = Redefinir senha principal
@@ -46,6 +47,10 @@ pippki-reset-password-confirmation-message = Sua senha principal foi redefinida.
 download-cert-window =
     .title = Baixando o certificado
     .style = width: 46em
+
+download-cert-window2 =
+    .title = Baixando o certificado
+    .style = min-width: 46em
 download-cert-message = Você foi solicitado a marcar como confiável uma nova Autoridade Certificadora (CA).
 download-cert-trust-ssl =
     .label = Confiar nesta CA para identificar sites.

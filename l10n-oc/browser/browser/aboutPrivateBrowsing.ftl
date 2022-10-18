@@ -56,3 +56,13 @@ about-private-browsing-search-banner-close-button =
 
 about-private-browsing-promo-close-button =
     .title = Tampar
+
+## Strings used in a “pin promotion” message, which prompts users to pin a private window
+
+about-private-browsing-pin-promo-header = La libertat d’una navegacion privada en un clic
+about-private-browsing-pin-promo-link-text =
+    { PLATFORM() ->
+        [macos] Penjar al Dock
+       *[other] Penjar a la barra de prètzfaches
+    }
+about-private-browsing-pin-promo-title = Cap de cookies o d’istoric pas enregistrat. Navegatz sens vos sentir observat.

@@ -77,6 +77,7 @@ browser-main-window-mac-window-titles =
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
 private-browsing-shortcut-text = Ιδιωτική περιήγηση { -brand-short-name }
+private-browsing-shortcut-text-2 = Ιδιωτική περιήγηση { -brand-shortcut-name }
 
 ##
 
@@ -267,9 +268,6 @@ search-one-offs-actions =
     .tooltiptext = Ενέργειες ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -325,6 +323,9 @@ quickactions-cmd-update = ενημέρωση
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Προβολή πηγής
 quickactions-cmd-viewsource = προβολή πηγής, πηγαίος κώδικας
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Μάθετε περισσότερα για τις γρήγορες ενέργειες
 
 ## Bookmark Panel
 
@@ -482,6 +483,9 @@ popup-select-microphone-icon =
     .tooltiptext = Μικρόφωνο
 popup-select-speaker-icon =
     .tooltiptext = Ηχεία
+popup-select-window-or-screen =
+    .label = Παράθυρο ή οθόνη:
+    .accesskey = Π
 popup-all-windows-shared = Όλα τα ορατά παράθυρα της οθόνης σας θα γίνουν κοινόχρηστα.
 popup-screen-sharing-block =
     .label = Φραγή
@@ -503,6 +507,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = Για να χρησιμοποιήσετε τη συντόμευση F12, ανοίξτε πρώτα τα DevTools μέσω του μενού προγραμματιστών ιστού.
+enable-devtools-popup-description2 = Για να χρησιμοποιήσετε τη συντόμευση F12, ανοίξτε πρώτα τα DevTools μέσω του μενού εργαλείων του προγράμματος περιήγησης.
 
 ## URL Bar
 

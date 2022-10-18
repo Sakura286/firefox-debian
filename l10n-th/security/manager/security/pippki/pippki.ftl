@@ -16,8 +16,6 @@ change-password-old = รหัสผ่านปัจจุบัน:
 change-password-new = รหัสผ่านใหม่:
 change-password-reenter = รหัสผ่านใหม่ (อีกครั้ง):
 
-## Reset Password dialog
-
 pippki-failed-pw-change = ไม่สามารถเปลี่ยนรหัสผ่านได้
 pippki-incorrect-pw = คุณใส่รหัสผ่านปัจจุบันไม่ถูกต้อง โปรดลองอีกครั้ง
 pippki-pw-change-ok = เปลี่ยนรหัสผ่านสำเร็จแล้ว
@@ -33,9 +31,12 @@ pippki-pw-change2empty-in-fips-mode = ขณะนี้คุณอยู่ใ
 reset-primary-password-window =
     .title = ตั้งรหัสผ่านหลักใหม่
     .style = width: 40em
+
+reset-primary-password-window2 =
+    .title = ตั้งรหัสผ่านหลักใหม่
+    .style = min-width: 40em
 reset-password-button-label =
     .label = ตั้งค่าใหม่
-
 reset-primary-password-text = หากคุณตั้งรหัสผ่านหลักของคุณใหม่ รหัสผ่านเว็บและอีเมล, ใบรับรองส่วนบุคคล, และกุญแจส่วนตัวทั้งหมดที่คุณจัดเก็บจะถูกลืม คุณแน่ใจหรือไม่ว่าต้องการตั้งรหัสผ่านหลักของคุณใหม่?
 
 pippki-reset-password-confirmation-title = ตั้งรหัสผ่านหลักใหม่
@@ -46,6 +47,10 @@ pippki-reset-password-confirmation-message = รหัสผ่านหลั�
 download-cert-window =
     .title = กำลังดาวน์โหลดใบรับรอง
     .style = width: 46em
+
+download-cert-window2 =
+    .title = กำลังดาวน์โหลดใบรับรอง
+    .style = min-width: 46em
 download-cert-message = คุณได้รับคำขอให้เชื่อถือผู้ออกใบรับรอง (CA) ใหม่
 download-cert-trust-ssl =
     .label = เชื่อถือ CA นี้เพื่อระบุเว็บไซต์

@@ -12,25 +12,33 @@ cfr-doorhanger-feature-heading = Ұсынылатын мүмкіндік
 
 cfr-doorhanger-extension-sumo-link =
     .tooltiptext = Мен бұны неге көріп отырмын
+
 cfr-doorhanger-extension-cancel-button = Қазір емес
     .accesskey = м
+
 cfr-doorhanger-extension-ok-button = Қазір қосу
     .accesskey = а
+
 cfr-doorhanger-extension-manage-settings-button = Ұсыныстар параметрлерін басқару
     .accesskey = б
+
 cfr-doorhanger-extension-never-show-recommendation = Бұл ұсынысты маған көрсетпеу
     .accesskey = к
+
 cfr-doorhanger-extension-learn-more-link = Көбірек білу
+
 # This string is used on a new line below the add-on name
 # Variables:
 #   $name (String) - Add-on author name
 cfr-doorhanger-extension-author = { $name } шығарған
+
 # This is a notification displayed in the address bar.
 # When clicked it opens a panel with a message for the user.
 cfr-doorhanger-extension-notification = Ұсыныс
 cfr-doorhanger-extension-notification2 = Ұсыныс
     .tooltiptext = Кеңейту ұсынысы
     .a11y-announcement = Кеңейту ұсынысы қолжетімді
+
 # This is a notification displayed in the address bar.
 # When clicked it opens a panel with a message for the user.
 cfr-doorhanger-feature-notification = Ұсыныс
@@ -75,9 +83,11 @@ cfr-protections-panel-link-text = Көбірек білу
 # This string is used by screen readers to offer a text based alternative for
 # the notification icon
 cfr-badge-reader-label-newfeature = Жаңа мүмкіндік:
+
 cfr-whatsnew-button =
     .label = Не жаңалық
     .tooltiptext = Не жаңалық
+
 cfr-whatsnew-release-notes-link-text = Шығарылым ескертпесін оқу
 
 ## Enhanced Tracking Protection Milestones
@@ -153,6 +163,7 @@ spotlight-total-cookie-protection-body = Cookie файлдарынан Толы�
 spotlight-total-cookie-protection-expanded = { -brand-short-name } cookie файлдарының айналасын қоршап, оларды сіз кіретін сайтпен шектейді, сондықтан трекерлер оларды сізді бақылау үшін пайдалана алмайды. Ертерек қолжетімділік арқылы сіз бұл мүмкіндікті оңтайландыруға көмектесесіз, осылайша біз барлығы үшін жақсырақ Интернетті жасауды жалғастыра аламыз.
 spotlight-total-cookie-protection-primary-button = Cookie файлдарынан Толық қорғанысты іске қосу
 spotlight-total-cookie-protection-secondary-button = Қазір емес
+
 cfr-total-cookie-protection-header = Сізге арқаңызда, { -brand-short-name } бұрынғыдан да жекелік және қауіпсіз
 # "Early access" for this feature rollout means it's a "feature preview" or
 # "soft launch". Only those who received it and accepted are shown this message.
@@ -170,3 +181,40 @@ spotlight-pin-primary-button =
        *[other] Тапсырмалар панеліне бекіту
     }
 spotlight-pin-secondary-button = Қазір емес
+
+## MR2022 Background Update Windows native toast notification strings.
+##
+## These strings will be displayed by the Windows operating system in
+## a native toast, like:
+##
+## <b>multi-line title</b>
+## multi-line text
+## <img>
+## [ primary button ] [ secondary button ]
+##
+## The button labels are fitted into narrow fixed-width buttons by
+## Windows and therefore must be as narrow as possible.
+
+# This button label will be fitted into a narrow fixed-width button by
+# Windows. Try to not exceed the width of the English text (compare it
+# using a variable font like Arial): the button can only fit 1-2
+# additional characters, exceeding characters will be truncated.
+mr2022-background-update-toast-primary-button-label = { -brand-shorter-name } қазір ашу
+
+# This button label will be fitted into a narrow fixed-width button by
+# Windows. Try to not exceed the width of the English text (compare it using a
+# variable font like Arial): the button can only fit 1-2 additional characters,
+# exceeding characters will be truncated.
+mr2022-background-update-toast-secondary-button-label = Кейінірек еске салу
+
+## Firefox View CFR
+
+firefoxview-cfr-primarybutton = Қолданып көріңіз
+    .accesskey = н
+firefoxview-cfr-secondarybutton = Қазір емес
+    .accesskey = е
+
+## Firefox View Spotlight
+
+firefoxview-spotlight-promo-primarybutton = Бұл қалай жұмыс жасайтынын қарау
+firefoxview-spotlight-promo-secondarybutton = Аттап кету

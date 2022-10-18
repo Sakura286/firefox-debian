@@ -77,6 +77,7 @@ browser-main-window-mac-window-titles =
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
 private-browsing-shortcut-text = Penjelajahan Pribadi { -brand-short-name }
+private-browsing-shortcut-text-2 = Penjelajahan Pribadi { -brand-shortcut-name }
 
 ##
 
@@ -267,9 +268,6 @@ search-one-offs-actions =
     .tooltiptext = Aksi ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -325,6 +323,9 @@ quickactions-cmd-update = versi baru
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Lihat Sumber
 quickactions-cmd-viewsource = lihat kode sumber, sumber
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Pelajari lebih lanjut tentang Tindakan Cepat
 
 ## Bookmark Panel
 
@@ -478,6 +479,9 @@ popup-select-microphone-icon =
     .tooltiptext = Mikrofon
 popup-select-speaker-icon =
     .tooltiptext = Pengeras suara
+popup-select-window-or-screen =
+    .label = Jendela atau layar:
+    .accesskey = J
 popup-all-windows-shared = Semua jendela yang terlihat pada layar Anda akan dibagikan.
 popup-screen-sharing-block =
     .label = Blokir
@@ -499,6 +503,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = Untuk menggunakan pintasan F12, pertama buka DevTools melalui menu Pengembang Web.
+enable-devtools-popup-description2 = Untuk menggunakan pintasan F12, buka DevTools pertama melalui menu Alat Peramban.
 
 ## URL Bar
 

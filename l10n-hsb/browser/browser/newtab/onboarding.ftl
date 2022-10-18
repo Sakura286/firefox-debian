@@ -41,6 +41,7 @@ onboarding-welcome-steps-indicator =
 
 onboarding-welcome-steps-indicator2 =
     .aria-valuetext = Postup: krok { $current } z { $total }
+
 # "Hero Text" displayed on left side of welcome screen.
 # The "Fire" in "Fire starts here" plays on the "Fire" in "Firefox".
 # It also signals the passion users bring to Firefox, how they use
@@ -49,11 +50,13 @@ onboarding-welcome-steps-indicator2 =
 # An alternative title for localization is: "It starts here".
 # This text can be formatted to span multiple lines as needed.
 mr1-welcome-screen-hero-text = Započinamy wottud
+
 # Caption for background image in about:welcome. "Soraya Osorio" is the name
 # of the person and shouldn't be translated.
 # In case your language needs to adapt the nouns to a gender, Soraya is a female name (she/her).
 # You can see the picture in about:welcome in Nightly 90.
 mr1-onboarding-welcome-image-caption = Soraya Osorio — Meblowa designerka, přiwisnica Firefox
+
 # This button will open system settings to turn on prefers-reduced-motion
 mr1-onboarding-reduce-motion-button-label = Animacije znjemóžnić
 
@@ -79,9 +82,11 @@ mr1-onboarding-pin-primary-button-label =
 # This string will be used on welcome page primary button label
 # when Firefox is both pinned and default
 mr1-onboarding-get-started-primary-button-label = Prěnje kroki
+
 mr1-onboarding-welcome-header = Witajće k { -brand-short-name }
 mr1-onboarding-set-default-pin-primary-button-label = { -brand-short-name } k primarnemu wobhladowakej činić
     .title = Nastaja { -brand-short-name } k primarnemu wobhladowakej a připina jón k nadawkowej lajsće
+
 # This string will be used on welcome page primary button label
 # when Firefox is not default but already pinned
 mr1-onboarding-set-default-only-primary-button-label = { -brand-short-name } k standardnemu wobhladowakej činić
@@ -99,13 +104,16 @@ mr1-onboarding-default-primary-button-label = Jako standardny wobhladowak nastaj
 
 mr1-onboarding-import-header = Wzmiće wšitko sobu
 mr1-onboarding-import-subtitle = Importujće swoje hesła, <br/>zapołožki a wjace.
+
 # The primary import button label will depend on whether we can detect which browser was used to download Firefox.
 # Variables:
 #   $previous (Str) - Previous browser name, such as Edge, Chrome
 mr1-onboarding-import-primary-button-label-attribution = Z { $previous } importować
+
 # This string will be used in cases where we can't detect the previous browser name.
 mr1-onboarding-import-primary-button-label-no-attribution = Z předchadneho wobhladowaka importować
 mr1-onboarding-import-secondary-button-label = Nic nětko
+
 mr2-onboarding-colorway-header = Žiwjenje w barbje
 mr2-onboarding-colorway-subtitle = Žiwe nowe barbowe kombinacije. Za wobmjezowany čas k dispoziciji.
 mr2-onboarding-colorway-primary-button-label = Barbowu kombinaciju składować
@@ -115,20 +123,26 @@ mr2-onboarding-colorway-label-balanced = Wurunany
 # "Bold" is used in the sense of bravery or courage, not in the sense of
 # emphasized text.
 mr2-onboarding-colorway-label-bold = Jaskrawy
+
 # Automatic theme uses operating system color settings
 mr2-onboarding-theme-label-auto = Awtomatiski
+
 # This string will be used for Default theme
 mr2-onboarding-theme-label-default = Standard
+
 mr1-onboarding-theme-header = Přiswojće sej jón
 mr1-onboarding-theme-subtitle = Personalizujće { -brand-short-name } z drastu.
 mr1-onboarding-theme-primary-button-label = Drastu składować
 mr1-onboarding-theme-secondary-button-label = Nic nětko
+
 # System theme uses operating system color settings
 mr1-onboarding-theme-label-system = Systemowa drasta
+
 mr1-onboarding-theme-label-light = Swětły
 mr1-onboarding-theme-label-dark = Ćmowy
 # "Alpenglow" here is the name of the theme, and should be kept in English.
 mr1-onboarding-theme-label-alpenglow = Alpenglow
+
 onboarding-theme-primary-button-label = Dokónčeny
 
 ## Please make sure to split the content of the title attribute into lines whose
@@ -141,61 +155,74 @@ mr1-onboarding-theme-tooltip-system =
     .title =
         Drastu dźěłoweho systema
         za tłóčatka, menije a wokna wužiwać.
+
 # Input description for system theme
 mr1-onboarding-theme-description-system =
     .aria-description =
         Drastu dźěłoweho systema
         za tłóčatka, menije a wokna wužiwać.
+
 # Tooltip displayed on hover of light theme
 mr1-onboarding-theme-tooltip-light =
     .title =
         Swětłu drastu za tłóčatka,
         menije a wokna wužiwać.
+
 # Input description for light theme
 mr1-onboarding-theme-description-light =
     .aria-description =
         Swětłu drastu za tłóčatka,
         menije a wokna wužiwać.
+
 # Tooltip displayed on hover of dark theme
 mr1-onboarding-theme-tooltip-dark =
     .title =
         Ćmowu drastu za tłóčatka,
         menije a wokna wužiwać.
+
 # Input description for dark theme
 mr1-onboarding-theme-description-dark =
     .aria-description =
         Ćmowu drastu za tłóčatka,
         menije a wokna wužiwać.
+
 # Tooltip displayed on hover of Alpenglow theme
 mr1-onboarding-theme-tooltip-alpenglow =
     .title =
         Dynamisku, barbojtu drastu za tłóčatka,
         menije a wokna wužiwać.
+
 # Input description for Alpenglow theme
 mr1-onboarding-theme-description-alpenglow =
     .aria-description =
         Dynamisku, barbojtu drastu za tłóčatka,
         menije a wokna wužiwać.
+
 # Tooltip displayed on hover of non-default colorway theme
 # variations e.g. soft, balanced, bold
 mr2-onboarding-theme-tooltip =
     .title = Tutu barbowu kombinaciju wužiwać.
+
 # Selector description for non-default colorway theme
 # variations e.g. soft, balanced, bold
 mr2-onboarding-theme-description =
     .aria-description = Tutu barbowu kombinaciju wužiwać.
+
 # Tooltip displayed on hover of colorway
 # Variables:
 #   $colorwayName (String) - Name of colorway
 mr2-onboarding-colorway-tooltip =
     .title = Wuslědźće barbowe kombinacije { $colorwayName }.
+
 # Selector description for colorway
 # Variables:
 #   $colorwayName (String) - Name of colorway
 mr2-onboarding-colorway-label = Wuslědźće barbowe kombinacije { $colorwayName }.
+
 # Tooltip displayed on hover of default themes
 mr2-onboarding-default-theme-tooltip =
     .title = Wuslědźće standardne drasty.
+
 # Selector description for default themes
 mr2-onboarding-default-theme-label = Wuslědźće standardne drasty.
 
@@ -223,13 +250,18 @@ mr2-onboarding-start-browsing-button-label = Přehladowanje započeć
 ##   $appLanguage (String) - The name of the language shipping in the browser build, e.g. "English (EN)"
 
 onboarding-live-language-header = Wubjerće swoju rěč
+
 mr2022-onboarding-live-language-text = { -brand-short-name } wašu rěč rěči
+
 mr2022-language-mismatch-subtitle = Dźak našemu zhromadźenstwu je { -brand-short-name } do wjace hač 90 rěčow přełoženy. Zda so, zo waš system { $systemLanguage } wužiwa, a { -brand-short-name } { $appLanguage }.
+
 onboarding-live-language-button-label-downloading = Rěčny pakćik za { $negotiatedLanguage } so sćahuje …
 onboarding-live-language-waiting-button = K dispoziciji stejace rěče so wobstaruja …
 onboarding-live-language-installing = Rěčny pakćik za { $negotiatedLanguage } so instaluje …
+
 mr2022-onboarding-live-language-switch-to = { $negotiatedLanguage } wužiwać
 mr2022-onboarding-live-language-continue-in = Z { $appLanguage } pokročować
+
 onboarding-live-language-secondary-cancel-download = Přetorhnyć
 onboarding-live-language-skip-button-label = Přeskočić
 
@@ -252,12 +284,14 @@ fx100-thank-you-pin-primary-button-label =
         [macos] Wobchowajće { -brand-short-name } w doku
        *[other] Připniće { -brand-short-name } k nadawkowej lajsće
     }
+
 fx100-upgrade-thanks-header = 100 króć wulki dźak
 # Message shown with a start-browsing button. Emphasis <em> should be for "you"
 # but "Thank" can be used instead if there's no "you" in the translation.
 fx100-upgrade-thank-you-body = Je naša 100. wersija { -brand-short-name }. Dźakujemy so <em>wam</em>, zo nam pomhaće, lěpši, strowši internet natwarić.
 # Message shown with either a pin-to-taskbar or set-default button.
 fx100-upgrade-thanks-keep-body = Je naša 100. wersija! Dźakujemy so wam, zo sće dźěl našeho zhromadźenstwa. Dźeržće { -brand-short-name } jenož jedne kliknjenje wot přichodnych 100 zdaleny.
+
 mr2022-onboarding-secondary-skip-button-label = Tutón krok přeskočić
 
 ## MR2022 New User Pin Firefox screen strings
@@ -310,6 +344,7 @@ mr2022-onboarding-get-started-primary-button-label = Instalacija za sekundy
 ## MR2022 Import Settings screen strings
 
 mr2022-onboarding-import-header = Błyskospěšna instalacija
+mr2022-onboarding-import-subtitle = Zarjadujće { -brand-short-name }, kak so wam spodoba. Přidajće swoje zapołožki, hesła a wjace ze swojeho stareho wobhladowaka.
 mr2022-onboarding-import-primary-button-label-no-attribution = Z předchadneho wobhladowaka importować
 
 ## If your language uses grammatical genders, in the description for the
@@ -320,39 +355,62 @@ mr2022-onboarding-import-primary-button-label-no-attribution = Z předchadneho w
 mr2022-onboarding-colorway-title = Wubjerće barbu, kotraž was inspiruje
 mr2022-onboarding-colorway-subtitle = Njewotwisne hłosy móža kulturu změnić.
 mr2022-onboarding-colorway-primary-button-label = Barbowu kombinaciju nastajić
+mr2022-onboarding-colorway-primary-button-label-continue = Nastajić a pokročować
 mr2022-onboarding-existing-colorway-checkbox-label = { -firefox-home-brand-name } k wašej barbnej startowej stronje činić
+
 mr2022-onboarding-colorway-label-default = Standard
 mr2022-onboarding-colorway-tooltip-default =
     .title = Standard
+mr2022-onboarding-colorway-tooltip-default2 =
+    .title = Aktualne barby { -brand-short-name }
 mr2022-onboarding-colorway-description-default = <b>Moje aktualne barby { -brand-short-name } wužiwać.</b>
+
 mr2022-onboarding-colorway-label-playmaker = Wodźacy hrajer
 mr2022-onboarding-colorway-tooltip-playmaker =
     .title = Wodźacy hrajer
+mr2022-onboarding-colorway-tooltip-playmaker2 =
+    .title = Wodźacy hrajer (čerwjeny)
 mr2022-onboarding-colorway-description-playmaker = <b>Sće wodźacy hrajer.</b> Wutworiće składnosće, zo byšće dobył a kóždemu wokoło was pomhał, jich hru polěpšić.
+
 mr2022-onboarding-colorway-label-expressionist = Ekspresionist
 mr2022-onboarding-colorway-tooltip-expressionist =
     .title = Ekspresionist
+mr2022-onboarding-colorway-tooltip-expressionist2 =
+    .title = Ekspresionist (žołty)
 mr2022-onboarding-colorway-description-expressionist = <b>Sće ekspresionist.</b> Widźiće swět hinak a waše dźěła začuća druhich wodźa.
+
 mr2022-onboarding-colorway-label-visionary = Wizionar
 mr2022-onboarding-colorway-tooltip-visionary =
     .title = Wizionar
+mr2022-onboarding-colorway-tooltip-visionary2 =
+    .title = Wizionar (zeleny)
 mr2022-onboarding-colorway-description-visionary = <b>Sće wizionar.</b> Stajeće status quo do prašenja a pohnuwaće druhich, sej lěpši přichod předstajić.
+
 mr2022-onboarding-colorway-label-activist = Aktiwist
 mr2022-onboarding-colorway-tooltip-activist =
     .title = Aktiwist
+mr2022-onboarding-colorway-tooltip-activist2 =
+    .title = Aktiwist (módry)
 mr2022-onboarding-colorway-description-activist = <b>Sće aktiwist.</b> Zawostajeće swět jako lěpše městno, hač sće jón namakał a wjedźeće druhich k wěrje.
+
 mr2022-onboarding-colorway-label-dreamer = Sonjer
 mr2022-onboarding-colorway-tooltip-dreamer =
     .title = Sonjer
+mr2022-onboarding-colorway-tooltip-dreamer2 =
+    .title = Sonjer (violetny)
 mr2022-onboarding-colorway-description-dreamer = <b>Sće sonjer.</b> Wěriće, zo zbožo zmužiteho preferuje a inspirujeće druhich, zo bychu zmužići byli.
+
 mr2022-onboarding-colorway-label-innovator = Inowator
 mr2022-onboarding-colorway-tooltip-innovator =
     .title = Inowator
+mr2022-onboarding-colorway-tooltip-innovator2 =
+    .title = Inowator (oranžowy)
 mr2022-onboarding-colorway-description-innovator = <b>Sće inowator.</b> Widźiće wšudźe šansy a wuskutkujeće so na žiwjenja wšěch wokoło was.
 
 ## MR2022 Multistage Mobile Download screen strings
 
 mr2022-onboarding-mobile-download-title = Skočće wot laptopa do šmóratka a zaso wróćo
+mr2022-onboarding-mobile-download-cta-text = Skennujće QR-kod, zo byšće { -brand-product-name } za swój mobilny grat dóstał abo <a data-l10n-name="download-label">sćelće sej sćehnjenski wotkaz.</a>
 mr2022-onboarding-no-mobile-download-cta-text = Skenujće QR-kod, zo byšće sej { -brand-product-name } za mobilny grat wobstarał.
 
 ## MR2022 Upgrade Dialog screens
@@ -369,6 +427,8 @@ mr2022-upgrade-onboarding-pin-private-window-primary-button-label =
 ## MR2022 Privacy Segmentation screen strings
 
 mr2022-onboarding-privacy-segmentation-title = Wašu priwatnosć přeco respektujemy.
+mr2022-onboarding-privacy-segmentation-subtitle = Wot inteligentnych namjetow do mudrišeho pytanja, dźěłamy stajnje , zo bychmy lěpši, bóle wosobinski { -brand-product-name } wutworili.
+mr2022-onboarding-privacy-segmentation-text-cta = Što chceće widźeć, hdyž nowe funkcije poskićamy, kotrež waše daty wužiwaja, zo by so waše přehladowanje polěpšiło?
 mr2022-onboarding-privacy-segmentation-button-primary-label = Doporučenja { -brand-product-name } wužiwać
 mr2022-onboarding-privacy-segmentation-button-secondary-label = Nadrobne informacije pokazać
 

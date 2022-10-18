@@ -222,7 +222,7 @@ profiler-popup-presets-custom-label =
 ## History panel
 
 appmenu-manage-history =
-    .label = Regiyruj historyjōm
+    .label = Regyruj historyjōm
 appmenu-reopen-all-tabs = Ôdewrzij nazod wszyskie karty
 appmenu-reopen-all-windows = Ôdewrzij nazod wszyskie ôkna
 appmenu-restore-session =

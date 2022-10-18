@@ -6,6 +6,10 @@ permissions-window =
     .title = Винятки
     .style = width: 36em
 
+permissions-window2 =
+    .title = Винятки
+    .style = min-width: 36em
+
 permissions-close-key =
     .key = w
 
@@ -91,6 +95,10 @@ permissions-invalid-uri-label = Введіть правильне мережев
 permissions-exceptions-etp-window =
     .title = Винятки для розширеного захисту від стеження
     .style = { permissions-window.style }
+
+permissions-exceptions-etp-window2 =
+    .title = Винятки для розширеного захисту від стеження
+    .style = { permissions-window2.style }
 permissions-exceptions-etp-desc = Ви вимкнули захист для цих вебсайтів.
 
 ## Exceptions - Cookies
@@ -98,6 +106,10 @@ permissions-exceptions-etp-desc = Ви вимкнули захист для ци
 permissions-exceptions-cookie-window =
     .title = Винятки - Куки і дані сайтів
     .style = { permissions-window.style }
+
+permissions-exceptions-cookie-window2 =
+    .title = Винятки - Куки і дані сайтів
+    .style = { permissions-window2.style }
 permissions-exceptions-cookie-desc = Ви можете вказати, яким вебсайтам завжди дозволяти, а яким ніколи не дозволяти використовувати куки і дані сайтів.  Введіть точну адресу сайту, який ви хочете додати, після чого натисніть Блокувати, Дозволити на сеанс чи Дозволити.
 
 ## Exceptions - HTTPS-Only Mode
@@ -105,6 +117,10 @@ permissions-exceptions-cookie-desc = Ви можете вказати, яким 
 permissions-exceptions-https-only-window =
     .title = Винятки — HTTPS-режим
     .style = { permissions-window.style }
+
+permissions-exceptions-https-only-window2 =
+    .title = Винятки — HTTPS-режим
+    .style = { permissions-window2.style }
 permissions-exceptions-https-only-desc = Ви можете вимкнути HTTPS-режим для певних вебсайтів. { -brand-short-name } не намагатиметься оновити з’єднання, щоб захистити ці сайти за допомогою HTTPS. Винятки не стосуються приватних вікон.
 
 ## Exceptions - Pop-ups
@@ -112,6 +128,10 @@ permissions-exceptions-https-only-desc = Ви можете вимкнути HTTP
 permissions-exceptions-popup-window =
     .title = Дозволені вебсайти - Спливні вікна
     .style = { permissions-window.style }
+
+permissions-exceptions-popup-window2 =
+    .title = Дозволені вебсайти - Спливні вікна
+    .style = { permissions-window2.style }
 permissions-exceptions-popup-desc = Ви можете вказати, яким сайтам дозволено відкривати спливні вікна. Введіть точну адресу для кожного сайту і натисніть кнопку Дозволити.
 
 ## Exceptions - Saved Logins
@@ -119,6 +139,10 @@ permissions-exceptions-popup-desc = Ви можете вказати, яким �
 permissions-exceptions-saved-logins-window =
     .title = Винятки - Збережені паролі
     .style = { permissions-window.style }
+
+permissions-exceptions-saved-logins-window2 =
+    .title = Винятки - Збережені паролі
+    .style = { permissions-window2.style }
 permissions-exceptions-saved-logins-desc = Паролі для таких вебсайтів не зберігатимуться
 
 ## Exceptions - Add-ons
@@ -126,6 +150,10 @@ permissions-exceptions-saved-logins-desc = Паролі для таких веб
 permissions-exceptions-addons-window =
     .title = Дозволені вебсайти - Встановлення додатків
     .style = { permissions-window.style }
+
+permissions-exceptions-addons-window2 =
+    .title = Дозволені вебсайти - Встановлення додатків
+    .style = { permissions-window2.style }
 permissions-exceptions-addons-desc = Ви можете вказати, яким сайтам дозволено встановлювати додатки. Введіть точну адресу кожного сайту і натисніть кнопку Дозволити.
 
 ## Site Permissions - Autoplay
@@ -133,6 +161,10 @@ permissions-exceptions-addons-desc = Ви можете вказати, яким 
 permissions-site-autoplay-window =
     .title = Налаштування - Автовідтворення
     .style = { permissions-window.style }
+
+permissions-site-autoplay-window2 =
+    .title = Налаштування - Автовідтворення
+    .style = { permissions-window2.style }
 permissions-site-autoplay-desc = Тут ви можете керувати сайтами, що не дотримуються ваших типових налаштувань автовідтворення.
 
 ## Site Permissions - Notifications
@@ -140,6 +172,10 @@ permissions-site-autoplay-desc = Тут ви можете керувати са�
 permissions-site-notification-window =
     .title = Налаштування - Дозволи сповіщень
     .style = { permissions-window.style }
+
+permissions-site-notification-window2 =
+    .title = Налаштування - Дозволи сповіщень
+    .style = { permissions-window2.style }
 permissions-site-notification-desc = Зазначені тут вебсайти запитували дозвіл надсилати вам сповіщення. Ви можете вказати, яким вебсайтам дозволяється надсилати вам сповіщення. Ви також можете блокувати нові запити про надсилання сповіщень.
 permissions-site-notification-disable-label =
     .label = Блокувати нові запити про отримання сповіщень
@@ -150,6 +186,10 @@ permissions-site-notification-disable-desc = Це не дозволить буд
 permissions-site-location-window =
     .title = Налаштування - Дозволи розташування
     .style = { permissions-window.style }
+
+permissions-site-location-window2 =
+    .title = Налаштування - Дозволи розташування
+    .style = { permissions-window2.style }
 permissions-site-location-desc = Зазначені тут вебсайти запитували дозвіл на доступ до вашого розташування. Ви можете вказати, яким вебсайтам дозволяється отримувати доступ до вашого розташування. Ви також можете блокувати нові запити на доступ до вашого розташування.
 permissions-site-location-disable-label =
     .label = Блокувати нові запити про отримання доступу до вашого розташування
@@ -160,6 +200,10 @@ permissions-site-location-disable-desc = Це не дозволить будь-�
 permissions-site-xr-window =
     .title = Налаштування - Дозволи віртуальної реальності
     .style = { permissions-window.style }
+
+permissions-site-xr-window2 =
+    .title = Налаштування - Дозволи віртуальної реальності
+    .style = { permissions-window2.style }
 permissions-site-xr-desc = Наступні вебсайти запитували дозвіл на доступ до ваших пристроїв віртуальної реальності. Ви можете вказати, яким вебсайтам дозволяється отримувати доступ до ваших пристроїв віртуальної реальності. Ви також можете блокувати нові запити на доступ до ваших пристроїв віртуальної реальності.
 permissions-site-xr-disable-label =
     .label = Блокувати нові запити про отримання доступу до ваших пристроїв віртуальної реальності
@@ -170,6 +214,10 @@ permissions-site-xr-disable-desc = Це не дозволить будь-яки�
 permissions-site-camera-window =
     .title = Налаштування - Дозволи камери
     .style = { permissions-window.style }
+
+permissions-site-camera-window2 =
+    .title = Налаштування - Дозволи камери
+    .style = { permissions-window2.style }
 permissions-site-camera-desc = Зазначені тут вебсайти запитували дозвіл на доступ до вашої камери. Ви можете вказати, яким вебсайтам дозволяється отримувати доступ до вашої камери. Ви також можете блокувати нові запити на доступ до вашої камери.
 permissions-site-camera-disable-label =
     .label = Блокувати нові запити про отримання доступу до вашої камери
@@ -180,6 +228,10 @@ permissions-site-camera-disable-desc = Це не дозволить будь-я�
 permissions-site-microphone-window =
     .title = Налаштування - Дозволи мікрофону
     .style = { permissions-window.style }
+
+permissions-site-microphone-window2 =
+    .title = Налаштування - Дозволи мікрофону
+    .style = { permissions-window2.style }
 permissions-site-microphone-desc = Зазначені тут вебсайти запитували дозвіл на доступ до вашого мікрофону. Ви можете вказати, яким вебсайтам дозволяється отримувати доступ до вашого мікрофону. Ви також можете блокувати нові запити на доступ до вашого мікрофону.
 permissions-site-microphone-disable-label =
     .label = Блокувати нові запити про отримання доступу до вашого мікрофону

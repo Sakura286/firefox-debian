@@ -43,6 +43,10 @@ videocontrols-picture-in-picture-toggle-label = Суреттегі сурет р
 # mouse hovers the toggle.
 videocontrols-picture-in-picture-explainer = { -brand-short-name } ішінде басқа нәрсені жасаған кезде, видеоларды фонда ойнатыңыз
 
+# This string is used as the label for a variation of the Picture-in-Picture video
+# toggle button when the mouse is hovering over the video.
+videocontrols-picture-in-picture-toggle-label2 = Бұл видеоны бөліп жіберу
+
 videocontrols-error-aborted = Видеоны жүктеу тоқтатылған.
 videocontrols-error-network = Видеоны жүктеу желілік қате салдарынан үзілді.
 videocontrols-error-decode = Видео файлын ойнату мүмкін емес, өйткені ол зақымдалған.

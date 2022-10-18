@@ -6,6 +6,10 @@ webpage-languages-window =
     .title = Websites - Spracheinstellungen
     .style = width: 40em
 
+webpage-languages-window2 =
+    .title = Websites - Spracheinstellungen
+    .style = min-width: 40em
+
 languages-close-key =
     .key = w
 
@@ -52,6 +56,10 @@ languages-active-code-format =
 browser-languages-window =
     .title = { -brand-short-name } - Spracheinstellungen
     .style = width: 40em
+
+browser-languages-window2 =
+    .title = { -brand-short-name } - Spracheinstellungen
+    .style = min-width: 40em
 
 browser-languages-description = { -brand-short-name } wird die erste Sprache als Standardsprache und die anderen Sprachen falls nötig als Alternativen in der aufgeführten Reihenfolge verwenden.
 

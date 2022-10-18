@@ -267,9 +267,6 @@ search-one-offs-actions =
     .tooltiptext = Gnìomhan ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -483,6 +480,9 @@ popup-select-microphone-icon =
     .tooltiptext = Micreofon
 popup-select-speaker-icon =
     .tooltiptext = Glaodhairean
+popup-select-window-or-screen =
+    .label = Uinneag no sgrìn:
+    .accesskey = U
 popup-all-windows-shared = Thèid gach uinneag a tha ri fhaicinn air an sgrìn agad a cho-roinneadh.
 popup-screen-sharing-block =
     .label = Bac

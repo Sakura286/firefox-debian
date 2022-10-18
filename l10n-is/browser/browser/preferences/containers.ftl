@@ -11,6 +11,15 @@ containers-window-update-settings =
     .title = Stillingar { $name } sérefnis
     .style = width: 45em
 
+containers-window-new2 =
+    .title = Bæta við nýju sérefni
+    .style = min-width: 45em
+# Variables
+#   $name (String) - Name of the container
+containers-window-update-settings2 =
+    .title = Stillingar { $name } sérefnis
+    .style = min-width: 45em
+
 containers-window-close =
     .key = w
 

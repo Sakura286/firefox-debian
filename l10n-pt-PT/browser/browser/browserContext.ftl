@@ -134,6 +134,44 @@ main-context-menu-bookmark-change-with-shortcut =
     .accesskey = m
     .tooltiptext = Editar este marcador ({ $shortcut })
 
+main-context-menu-bookmark-page =
+    .aria-label = Adicionar página aos marcadores…
+    .accesskey = m
+    .tooltiptext = Adicionar página aos marcadores
+
+# This menuitem is only visible on macOS
+# Cannot be shown at the same time as main-context-menu-edit-bookmark-mac,
+# so should probably have the same access key if possible.
+main-context-menu-bookmark-page-mac =
+    .label = Adicionar página aos marcadores…
+    .accesskey = m
+
+# This menuitem is only visible on macOS
+# Cannot be shown at the same time as main-context-menu-bookmark-page-mac,
+# so should probably have the same access key if possible.
+main-context-menu-edit-bookmark-mac =
+    .label = Editar marcador…
+    .accesskey = m
+
+# Variables
+#   $shortcut (String) - A keyboard shortcut for the add bookmark command.
+main-context-menu-bookmark-page-with-shortcut =
+    .aria-label = Adicionar página aos marcadores…
+    .accesskey = m
+    .tooltiptext = Adicionar página aos marcadores ({ $shortcut })
+
+main-context-menu-edit-bookmark =
+    .aria-label = Editar marcador…
+    .accesskey = m
+    .tooltiptext = Editar marcador…
+
+# Variables
+#   $shortcut (String) - A keyboard shortcut for the edit bookmark command.
+main-context-menu-edit-bookmark-with-shortcut =
+    .aria-label = Editar marcador…
+    .accesskey = m
+    .tooltiptext = Editar marcador…({ $shortcut })
+
 main-context-menu-open-link =
     .label = Abrir ligação
     .accesskey = A
@@ -157,6 +195,10 @@ main-context-menu-open-link-new-private-window =
 main-context-menu-bookmark-link =
     .label = Adicionar ligação aos marcadores
     .accesskey = o
+
+main-context-menu-bookmark-link-2 =
+    .label = Adicionar ligação aos marcadores…
+    .accesskey = B
 
 main-context-menu-save-link =
     .label = Guardar ligação como…
@@ -296,6 +338,10 @@ main-context-menu-image-set-image-as-background =
     .label = Definir como fundo do ambiente de trabalho…
     .accesskey = h
 
+main-context-menu-image-copy-text =
+    .label = Copiar texto da imagem
+    .accesskey = x
+
 main-context-menu-image-info =
     .label = Ver informação da imagem
     .accesskey = f
@@ -394,6 +440,10 @@ main-context-menu-frame-bookmark =
     .label = Adicionar este frame aos marcadores
     .accesskey = m
 
+main-context-menu-frame-add-bookmark =
+    .label = Adicionar frame aos marcadores…
+    .accesskey = m
+
 main-context-menu-frame-save-as =
     .label = Guardar frame como…
     .accesskey = f
@@ -412,6 +462,10 @@ main-context-menu-frame-view-info =
 
 main-context-menu-print-selection =
     .label = Imprimir seleção
+    .accesskey = r
+
+main-context-menu-print-selection-2 =
+    .label = Imprimir seleção…
     .accesskey = r
 
 main-context-menu-view-selection-source =

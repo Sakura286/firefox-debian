@@ -46,6 +46,10 @@ places-library =
     .title = စာကြည့်တိုက်
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = စာကြည့်တိုက်
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = ဖွဲ့စည်းပါ
     .tooltiptext = စာမှတ်များကို စုစည်းပါ

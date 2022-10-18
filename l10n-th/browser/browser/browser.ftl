@@ -38,11 +38,46 @@ browser-main-window-mac =
     .data-title-private = { -brand-full-name } - (การเรียกดูแบบส่วนตัว)
     .data-content-title-default = { $content-title }
     .data-content-title-private = { $content-title } - (การเรียกดูแบบส่วนตัว)
+# These are the default window titles everywhere except macOS. The first two
+# attributes are used when the web content opened has no title:
+#
+# default - "Mozilla Firefox"
+# private - "Mozilla Firefox (Private Browsing)"
+#
+# The last two are for use when there *is* a content title.
+# Variables:
+#  $content-title (String): the title of the web content.
+browser-main-window-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = การเรียกดูแบบส่วนตัวของ { -brand-full-name }
+    .data-content-title-default = { $content-title } — { -brand-full-name }
+    .data-content-title-private = { $content-title } — การเรียกดูแบบส่วนตัวของ { -brand-full-name }
+# These are the default window titles on macOS. The first two are for use when
+# there is no content title:
+#
+# "default" - "Mozilla Firefox"
+# "private" - "Mozilla Firefox — (Private Browsing)"
+#
+# The last two are for use when there *is* a content title.
+# Do not use the brand name in the last two attributes, as we do on non-macOS.
+#
+# Also note the other subtle difference here: we use a `-` to separate the
+# brand name from `(Private Browsing)`, which does not happen on other OSes.
+#
+# Variables:
+#  $content-title (String): the title of the web content.
+browser-main-window-mac-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = { -brand-full-name } — การเรียกดูแบบส่วนตัว
+    .data-content-title-default = { $content-title }
+    .data-content-title-private = { $content-title } — การเรียกดูแบบส่วนตัว
 # This gets set as the initial title, and is overridden as soon as we start
 # updating the titlebar based on loaded tabs or private browsing state.
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
+private-browsing-shortcut-text = การเรียกดูแบบส่วนตัวของ { -brand-short-name }
+private-browsing-shortcut-text-2 = การเรียกดูแบบส่วนตัวของ { -brand-shortcut-name }
 
 ##
 
@@ -229,16 +264,17 @@ search-one-offs-tabs =
     .tooltiptext = แท็บ ({ $restrict })
 search-one-offs-history =
     .tooltiptext = ประวัติ ({ $restrict })
-
-## QuickActions are shown in the urlbar as the user types a matching string
-
+search-one-offs-actions =
+    .tooltiptext = การกระทำ ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
-# Opens the about:addons page
+# Opens the about:addons page in the home / recommendations section
 quickactions-addons = ดูส่วนเสริม
+quickactions-cmd-addons = ส่วนเสริม, ส่วนขยาย, ชุดตกแต่ง
+quickactions-cmd-addons2 = ส่วนเสริม
 # Opens the bookmarks library window
 quickactions-bookmarks = ดูที่คั่นหน้า
 quickactions-cmd-bookmarks = ที่คั่นหน้าที่คั่นหน้า
@@ -248,10 +284,18 @@ quickactions-cmd-clearhistory = ล้างประวัติ
 # Opens about:downloads page
 quickactions-downloads = เปิกการดาวน์โหลด
 quickactions-cmd-downloads = ดาวน์โหลด
+# Opens about:addons page in the extensions section
+quickactions-extensions = จัดการส่วนขยาย
+quickactions-cmd-extensions = ส่วนขยาย
 # Opens the devtools web inspector
 quickactions-inspector = เปิดตัวตรวจสอบ
+quickactions-cmd-inspector = ตัวตรวจสอบ, devtools
 # Opens about:logins
 quickactions-logins = ดูการเข้าสู่ระบบ
+quickactions-cmd-logins = การเข้าสู่ระบบ, รหัสผ่าน
+# Opens about:addons page in the plugins section
+quickactions-plugins = จัดการปลั๊กอิน
+quickactions-cmd-plugins = ปลั๊กอิน
 # Opens the print dialog
 quickactions-print = พิมพ์
 quickactions-cmd-print = พิมพ์
@@ -270,11 +314,18 @@ quickactions-cmd-screenshot = ภาพหน้าจอ
 # Opens about:preferences
 quickactions-settings = เปิดการตั้งค่า
 quickactions-cmd-settings = การตั้งค่า ค่ากำหนด ตัวเลือก
+# Opens about:addons page in the themes section
+quickactions-themes = จัดการชุดตกแต่ง
+quickactions-cmd-themes = ชุดตกแต่ง
 # Opens a SUMO article explaining how to update the browser
 quickactions-update = ปรับปรุง { -brand-short-name }
 quickactions-cmd-update = อัปเดต
 # Opens the view-source UI with current pages source
 quickactions-viewsource = ดูต้นฉบับ
+quickactions-cmd-viewsource = ดูต้นฉบับ, ต้นฉบับ
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = เรียนรู้เพิ่มเติมเกี่ยวกับคำสั่งด่วน
 
 ## Bookmark Panel
 
@@ -428,6 +479,9 @@ popup-select-microphone-icon =
     .tooltiptext = ไมโครโฟน
 popup-select-speaker-icon =
     .tooltiptext = ลำโพง
+popup-select-window-or-screen =
+    .label = หน้าต่างหรือหน้าจอ:
+    .accesskey = ห
 popup-all-windows-shared = หน้าต่างที่ปรากฏอยู่ทั้งหมดบนหน้าจอของคุณจะถูกแบ่งปัน
 popup-screen-sharing-block =
     .label = ปิดกั้น
@@ -449,6 +503,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = หากต้องการใช้ทางลัด F12 ให้เปิด DevTools ก่อนผ่านเมนู Web Developer
+enable-devtools-popup-description2 = หากต้องการใช้ทางลัด F12 ให้เปิด DevTools ก่อนผ่านเมนู เครื่องมือสำหรับเบราว์เซอร์
 
 ## URL Bar
 
@@ -484,6 +539,10 @@ urlbar-placeholder-search-mode-other-history =
 urlbar-placeholder-search-mode-other-tabs =
     .placeholder = ป้อนคำค้นหา
     .aria-label = ค้นหาแท็บ
+# This placeholder is used when searching quick actions.
+urlbar-placeholder-search-mode-other-actions =
+    .placeholder = ใส่คำค้นหา
+    .aria-label = คำสั่งการค้นหา
 # Variables
 #  $name (String): the name of the user's default search engine
 urlbar-placeholder-with-name =
@@ -559,6 +618,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = ค้นหาที่คั่นหน้า
 urlbar-result-action-search-history = ค้นหาประวัติ
 urlbar-result-action-search-tabs = ค้นหาแท็บ
+urlbar-result-action-search-actions = คำสั่งการค้นหา
 
 ## Labels shown above groups of urlbar results
 
@@ -572,6 +632,9 @@ urlbar-group-firefox-suggest =
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = ข้อเสนอแนะ { $engine }
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = คำสั่งด่วน
 
 ## Full Screen and Pointer Lock UI
 
@@ -647,6 +710,8 @@ bookmarks-tools =
     .label = เครื่องมือที่คั่นหน้า
 bookmarks-bookmark-edit-panel =
     .label = แก้ไขที่คั่นหน้านี้
+bookmarks-subview-edit-bookmark =
+    .label = แก้ไขที่คั่นหน้านี้…
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -663,6 +728,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = เพิ่มที่คั่นหน้าแท็บปัจจุบัน
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = เพิ่มที่คั่นหน้าสำหรับแท็บปัจจุบัน…
 
 ## Library Panel items
 
@@ -841,3 +909,6 @@ private-browsing-indicator-label = การเรียกดูแบบส่
 
 ## Unified extensions (toolbar) button
 
+unified-extensions-button =
+    .label = ส่วนขยาย
+    .tooltiptext = ส่วนขยาย

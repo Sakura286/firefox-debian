@@ -46,6 +46,10 @@ places-library =
     .title = தரவகம்
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = தரவகம்
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = ஒழுங்குப்படுத்து
     .tooltiptext = உங்கள் புத்தகக்குறிகளை ஒழுங்குப்படுத்து

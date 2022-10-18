@@ -77,6 +77,7 @@ browser-main-window-mac-window-titles =
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
 private-browsing-shortcut-text = Navegacion privada de { -brand-short-name }
+private-browsing-shortcut-text-2 = Navegacion privada de { -brand-shortcut-name }
 
 ##
 
@@ -267,15 +268,13 @@ search-one-offs-actions =
     .tooltiptext = Accions ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = Veire los moduls
 quickactions-cmd-addons = moduls, extensions, tèmas
+quickactions-cmd-addons2 = Moduls complementaris
 # Opens the bookmarks library window
 quickactions-bookmarks = Veire los marcapaginas
 quickactions-cmd-bookmarks = marcapaginas
@@ -290,9 +289,18 @@ quickactions-extensions = Gerir las extensions
 quickactions-cmd-extensions = extensions
 # Opens the devtools web inspector
 quickactions-inspector = dobrir l’inspector
+quickactions-cmd-inspector = inspector, inspectar, examinar, devtools, aisinas, espleches, otisses, desvelopament, desvolopaires
+# Opens about:logins
+quickactions-logins = Veire los identificants
+quickactions-cmd-logins = identificants, identificacion, senhals, mot de passa, clau de santa, mot de gach
+# Opens about:addons page in the plugins section
+quickactions-plugins = Gerir los plugins
+quickactions-cmd-plugins = plugins
 # Opens the print dialog
 quickactions-print = Imprimir
 quickactions-cmd-print = imprimir
+# Opens a new private browsing window
+quickactions-private = Dobrir una fenèstra de navegacion privada
 quickactions-cmd-private = navegacion privada
 # Opens a SUMO article explaining how to refresh
 quickactions-refresh = Reïnicializar { -brand-short-name }
@@ -306,6 +314,8 @@ quickactions-cmd-screenshot = captura d’ecran
 # Opens about:preferences
 quickactions-settings = Dobrir los paramètres
 quickactions-cmd-settings = paramètres, preferéncias, opcions
+# Opens about:addons page in the themes section
+quickactions-themes = Gerir los tèmas
 quickactions-cmd-themes = tèmas
 # Opens a SUMO article explaining how to update the browser
 quickactions-update = Metre a jorn { -brand-short-name }
@@ -313,6 +323,9 @@ quickactions-cmd-update = mesa a jorn
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Afichar la font
 quickactions-cmd-viewsource = veire la font, font, sorga, còdi
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Ne saber mai sus las accions rapidas
 
 ## Bookmark Panel
 
@@ -473,6 +486,9 @@ popup-select-microphone-icon =
     .tooltiptext = Microfòn
 popup-select-speaker-icon =
     .tooltiptext = Naut-parlaires
+popup-select-window-or-screen =
+    .label = Fenèstra o ecran :
+    .accesskey = F
 popup-all-windows-shared = L'ensemble de las fenèstras visiblas sus vòstre ecran seràn partejadas.
 popup-screen-sharing-block =
     .label = Blocar
@@ -494,6 +510,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = Per utilizar l’acorchi F12, dobrissètz d’en primièr lo panèl d’aisinas de desvolopament via lo menú Desvolopaire Web.
+enable-devtools-popup-description2 = Per utilizar l’acorchi F12, dobrissètz d’en primièr lo panèl d’aisinas de desvolopament via lo menú Aisinas del navegador.
 
 ## URL Bar
 
@@ -608,6 +625,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = Cercar dins los marcapaginas
 urlbar-result-action-search-history = Cercar dins l’istoric
 urlbar-result-action-search-tabs = Cercar pels onglets
+urlbar-result-action-search-actions = Accions de recèrca
 
 ## Labels shown above groups of urlbar results
 
@@ -699,6 +717,8 @@ bookmarks-tools =
     .label = Aisinas dels marcapaginas
 bookmarks-bookmark-edit-panel =
     .label = Modificar aqueste marcapagina
+bookmarks-subview-edit-bookmark =
+    .label = Modificar aqueste marcapagina…
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -715,6 +735,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = Onglet marcapagina actual
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = Marcar l’onglet actual…
 
 ## Library Panel items
 

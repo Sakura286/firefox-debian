@@ -100,6 +100,10 @@ places-library =
     .title = المكتبة
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = المكتبة
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = نظّم
     .tooltiptext = نظّم علاماتك

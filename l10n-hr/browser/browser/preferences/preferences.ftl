@@ -260,10 +260,6 @@ files-and-applications-title = Datoteke i aplikacije
 
 download-header = Preuzimanja
 
-download-save-to =
-    .label = Spremi datoteke u
-    .accesskey = u
-
 download-save-where = Spremi datoteke u
     .accesskey = u
 
@@ -797,6 +793,14 @@ sync-choose-what-to-sync-dialog =
     .buttonlabelextra2 = Odspoji …
     .buttonaccesskeyextra2 = d
 
+sync-choose-what-to-sync-dialog2 =
+    .title = Odaberi što će se sinkronizirati
+    .style = min-width: 36em; min-height: 35em;
+    .buttonlabelaccept = Spremi izmjene
+    .buttonaccesskeyaccept = S
+    .buttonlabelextra2 = Odspoji …
+    .buttonaccesskeyextra2 = d
+
 sync-engine-bookmarks =
     .label = Zabilješke
     .accesskey = Z
@@ -1284,8 +1288,3 @@ httpsonly-radio-disabled =
 desktop-folder-name = Radna površina
 downloads-folder-name = Preuzimanja
 choose-download-folder-title = Izaberite mapu za preuzimanja:
-
-# Variables:
-#   $service-name (String) - Name of a cloud storage provider like Dropbox, Google Drive, etc...
-save-files-to-cloud-storage =
-    .label = Spremi datoteke u { $service-name }

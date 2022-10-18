@@ -6,12 +6,22 @@ create-profile-window =
     .title = Майстар стварэння профіляў
     .style = width: 55em; height: 34em;
 
+create-profile-window2 =
+    .title = Майстар стварэння профіляў
+    .style = min-width: 55em; min-height: 34em;
+
 ## First wizard page
 
 create-profile-first-page-header =
     { PLATFORM() ->
         [macos] Уступ
        *[other] Вас вітае { create-profile-window.title }
+    }
+
+create-profile-first-page-header2 =
+    { PLATFORM() ->
+        [macos] Уступ
+       *[other] Вас вітае { create-profile-window2.title }
     }
 
 profile-creation-explanation-1 = { -brand-short-name } захоўвае звесткі пра вашы налады і перавагі ў вашым асабістым профілі.
@@ -32,6 +42,12 @@ create-profile-last-page-header =
     { PLATFORM() ->
         [macos] Выснова
        *[other] Выкананне: { create-profile-window.title }
+    }
+
+create-profile-last-page-header2 =
+    { PLATFORM() ->
+        [macos] Выснова
+       *[other] Выкананне: { create-profile-window2.title }
     }
 
 profile-creation-intro = Калі вы ствараеце некалькі профіляў, яны будуць мець розныя назвы. Вы можаце карыстацца прапанаванаю назваю, ці выбраць сваю ўласную.

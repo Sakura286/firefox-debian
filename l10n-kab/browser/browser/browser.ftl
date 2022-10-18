@@ -77,6 +77,7 @@ browser-main-window-mac-window-titles =
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
 private-browsing-shortcut-text = { -brand-short-name } tunigin tusligt
+private-browsing-shortcut-text-2 = { -brand-shortcut-name } tunigin tusligt
 
 ##
 
@@ -267,9 +268,6 @@ search-one-offs-actions =
     .tooltiptext = Tigawin ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -325,6 +323,9 @@ quickactions-cmd-update = Leqqem
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Sken aɣbalu
 quickactions-cmd-viewsource = sken aɣbalu, aɣbalu
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Issin ugar ɣef tigawin tirurad
 
 ## Bookmark Panel
 
@@ -485,6 +486,9 @@ popup-select-microphone-icon =
     .tooltiptext = Asawaḍ
 popup-select-speaker-icon =
     .tooltiptext = Wid yettmeslayen
+popup-select-window-or-screen =
+    .label = Asfaylu neɣ agdil:
+    .accesskey = W
 popup-all-windows-shared = Akk isfuyla ibanen deg ugdil-ik ad ttwabḍun.
 popup-screen-sharing-block =
     .label = Sewḥel

@@ -6,6 +6,10 @@ permissions-window =
     .title = Осыдан бөлек
     .style = width: 55em
 
+permissions-window2 =
+    .title = Осыдан бөлек
+    .style = min-width: 55em
+
 permissions-close-key =
     .key = w
 
@@ -91,6 +95,10 @@ permissions-invalid-uri-label = Сервердің дұрыс атын енгі�
 permissions-exceptions-etp-window =
     .title = Бақылаудан кеңейтілген көріністен тыс ережелер
     .style = { permissions-window.style }
+
+permissions-exceptions-etp-window2 =
+    .title = Бақылаудан кеңейтілген көріністен тыс ережелер
+    .style = { permissions-window2.style }
 permissions-exceptions-etp-desc = Сіз осы веб-сайттарда қорғауды өшірдіңіз.
 
 ## Exceptions - Cookies
@@ -98,6 +106,10 @@ permissions-exceptions-etp-desc = Сіз осы веб-сайттарда қор
 permissions-exceptions-cookie-window =
     .title = Ережелерден тыс - Cookies файлдары және сайт деректері
     .style = { permissions-window.style }
+
+permissions-exceptions-cookie-window2 =
+    .title = Ережелерден тыс - Cookies файлдары және сайт деректері
+    .style = { permissions-window2.style }
 permissions-exceptions-cookie-desc = Қай веб-сайттарға cookies файлдарын және сайт деректерін сақтауға әрқашан немесе ешқашан рұқсат етілмегенін көрсете аласыз. Басқару үшін сайттың нақты адресін енгізіп, Бұғаттау, Тек осы сессияға рұқсат беру немесе Рұқсат етуді таңдаңыз.
 
 ## Exceptions - HTTPS-Only Mode
@@ -105,6 +117,10 @@ permissions-exceptions-cookie-desc = Қай веб-сайттарға cookies ф
 permissions-exceptions-https-only-window =
     .title = Ережеден тыс - тек-HTTPS режимі
     .style = { permissions-window.style }
+
+permissions-exceptions-https-only-window2 =
+    .title = Ережеден тыс - тек-HTTPS режимі
+    .style = { permissions-window2.style }
 permissions-exceptions-https-only-desc = Белгілі бір веб-сайттар үшін тек-HTTPS режимін сөндіруге болады. { -brand-short-name } бұл сайттар үшін байланысты қауіпсіз HTTPS байланысына дейін жаңартуға әрекет жасамайды. Ережеден тыс жағдайлар жекелік терезелерге қолданылмайды.
 
 ## Exceptions - Pop-ups
@@ -112,6 +128,10 @@ permissions-exceptions-https-only-desc = Белгілі бір веб-сайтт
 permissions-exceptions-popup-window =
     .title = Рұқсат етілген вебсайттар - "Атып шығатын" терезелер
     .style = { permissions-window.style }
+
+permissions-exceptions-popup-window2 =
+    .title = Рұқсат етілген вебсайттар - "Атып шығатын" терезелер
+    .style = { permissions-window2.style }
 permissions-exceptions-popup-desc = Қай сайттан "атып шығатын" терезелерді қабылдауды осында көрсете аласыз. Сайттың тура адресін енгізіп, «Рұқсат ету» батырмасын басыңыз.
 
 ## Exceptions - Saved Logins
@@ -119,6 +139,10 @@ permissions-exceptions-popup-desc = Қай сайттан "атып шығаты
 permissions-exceptions-saved-logins-window =
     .title = Ережеден тыс - Сақталған логиндер
     .style = { permissions-window.style }
+
+permissions-exceptions-saved-logins-window2 =
+    .title = Ережеден тыс - Сақталған логиндер
+    .style = { permissions-window2.style }
 permissions-exceptions-saved-logins-desc = Келесі сайттар үшін логиндер сақталмайды
 
 ## Exceptions - Add-ons
@@ -126,6 +150,10 @@ permissions-exceptions-saved-logins-desc = Келесі сайттар үшін 
 permissions-exceptions-addons-window =
     .title = Рұқсат етілген вебсайттар - Кеңейтулерді орнату
     .style = { permissions-window.style }
+
+permissions-exceptions-addons-window2 =
+    .title = Рұқсат етілген вебсайттар - Кеңейтулерді орнату
+    .style = { permissions-window2.style }
 permissions-exceptions-addons-desc = Қай сайт кеңейтулерді орната алатынынды осында көрсете аласыз. Сайттың тура адресін енгізіп, «Рұқсат ету» батырмасын басыңыз.
 
 ## Site Permissions - Autoplay
@@ -133,6 +161,10 @@ permissions-exceptions-addons-desc = Қай сайт кеңейтулерді о
 permissions-site-autoplay-window =
     .title = Баптаулар - Автоойнату
     .style = { permissions-window.style }
+
+permissions-site-autoplay-window2 =
+    .title = Баптаулар - Автоойнату
+    .style = { permissions-window2.style }
 permissions-site-autoplay-desc = Сіздің негізгі автоойнату баптауларын ұстанбайтын сайттарды осында басқара аласыз.
 
 ## Site Permissions - Notifications
@@ -140,6 +172,10 @@ permissions-site-autoplay-desc = Сіздің негізгі автоойнат�
 permissions-site-notification-window =
     .title = Баптаулар - Хабарламалар рұқсаттары
     .style = { permissions-window.style }
+
+permissions-site-notification-window2 =
+    .title = Баптаулар - Хабарламалар рұқсаттары
+    .style = { permissions-window2.style }
 permissions-site-notification-desc = Келесі веб-сайттар сізге хабарламаларды жіберуді сұраған. Сіз қай веб-сайттарға сізге хабарламалар жібере алатынын таңдай аласыз. Сонымен қатар, хабарламаларды рұқсат етуге жаңа сұранымдарды блоктай аласыз.
 permissions-site-notification-disable-label =
     .label = Хабарламаларды рұқсат етуге жаңа сұранымдарды блоктау
@@ -150,6 +186,10 @@ permissions-site-notification-disable-desc = Бұл төменде тізілм�
 permissions-site-location-window =
     .title = Баптаулар - Орналасулар рұқсаттары
     .style = { permissions-window.style }
+
+permissions-site-location-window2 =
+    .title = Баптаулар - Орналасулар рұқсаттары
+    .style = { permissions-window2.style }
 permissions-site-location-desc = Келесі веб-сайттар орналасуыңызға қатынау құқығын сұраған. Сіз қай веб-сайттарға орналасуыңызға қатынауға болатынын таңдай аласыз. Сонымен қатар, орналасуыңызды білуге жаңа сұранымдарды блоктай аласыз.
 permissions-site-location-disable-label =
     .label = Орналасуыңызды білуге жаңа сұранымдарды блоктау
@@ -160,6 +200,10 @@ permissions-site-location-disable-desc = Бұл төменде тізілмег�
 permissions-site-xr-window =
     .title = Баптаулар - виртуалды шынайылық рұқсаттары
     .style = { permissions-window.style }
+
+permissions-site-xr-window2 =
+    .title = Баптаулар - виртуалды шынайылық рұқсаттары
+    .style = { permissions-window2.style }
 permissions-site-xr-desc = Келесі веб-сайттар виртуалды шынайылық құрылғыларына қатынау құқығын сұраған. Сіз қай веб-сайттарға виртуалды шынайылық құрылғыларына қатынауға болатынын таңдай аласыз. Сонымен қатар, виртуалды шынайылық құрылғыларын қолдануға жаңа сұранымдарды блоктай аласыз.
 permissions-site-xr-disable-label =
     .label = Виртуалды шынайылық құрылғыларына қатынауға жаңа сұранымдарды блоктау
@@ -170,6 +214,10 @@ permissions-site-xr-disable-desc = Бұл төменде тізілмеген в
 permissions-site-camera-window =
     .title = Баптаулар - Камера рұқсаттары
     .style = { permissions-window.style }
+
+permissions-site-camera-window2 =
+    .title = Баптаулар - Камера рұқсаттары
+    .style = { permissions-window2.style }
 permissions-site-camera-desc = Келесі веб-сайттар камераңызға қатынау құқығын сұраған. Сіз қай веб-сайттарға камераңызға қатынауға болатынын таңдай аласыз. Сонымен қатар, камераңызға қатынауға жаңа сұранымдарды блоктай аласыз.
 permissions-site-camera-disable-label =
     .label = Камераңызға қатынауға жаңа сұранымдарды блоктау
@@ -180,6 +228,10 @@ permissions-site-camera-disable-desc = Бұл төменде тізілмеге�
 permissions-site-microphone-window =
     .title = Баптаулар - Микрофон рұқсаттары
     .style = { permissions-window.style }
+
+permissions-site-microphone-window2 =
+    .title = Баптаулар - Микрофон рұқсаттары
+    .style = { permissions-window2.style }
 permissions-site-microphone-desc = Келесі веб-сайттар микрофоныңызға қатынау құқығын сұраған. Сіз қай веб-сайттарға микрофоныңызға қатынауға болатынын таңдай аласыз. Сонымен қатар, микрофоныңызға қатынауға жаңа сұранымдарды блоктай аласыз.
 permissions-site-microphone-disable-label =
     .label = Микрофоныңызға қатынауға жаңа сұранымдарды блоктау

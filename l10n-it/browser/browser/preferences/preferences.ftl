@@ -211,6 +211,7 @@ preferences-web-appearance-description = Alcuni siti web possono adattare il pro
 
 preferences-web-appearance-choice-browser = Tema di { -brand-short-name }
 preferences-web-appearance-choice-system = Tema di sistema
+
 preferences-web-appearance-choice-auto = Automatico
 preferences-web-appearance-choice-light = Chiaro
 preferences-web-appearance-choice-dark = Scuro
@@ -219,21 +220,22 @@ preferences-web-appearance-choice-tooltip-browser =
     .title = Segui il tema di { -brand-short-name } per lo sfondo e i contenuti dei siti.
 preferences-web-appearance-choice-tooltip-system =
     .title = Segui le impostazioni del sistema per lo sfondo e i contenuti dei siti.
+
 preferences-web-appearance-choice-tooltip-auto =
-  .title = Cambia automaticamente i colori dello sfondo e dei contenuti dei siti in base alle impostazioni del sistema e del tema di { -brand-short-name }.
+    .title = Cambia automaticamente i colori dello sfondo e dei contenuti dei siti in base alle impostazioni del sistema e del tema di { -brand-short-name }.
 preferences-web-appearance-choice-tooltip-light =
     .title = Preferisci una combinazione di colori chiara per lo sfondo e i contenuti dei siti.
 preferences-web-appearance-choice-tooltip-dark =
     .title = Preferisci una combinazione di colori scura per lo sfondo e i contenuti dei siti.
-
-preferences-web-appearance-choice-input-auto =
-  .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 
 preferences-web-appearance-choice-input-browser =
     .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
 
 preferences-web-appearance-choice-input-system =
     .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
+
+preferences-web-appearance-choice-input-auto =
+    .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 
 preferences-web-appearance-choice-input-light =
     .aria-description = { preferences-web-appearance-choice-tooltip-light.title }
@@ -499,7 +501,7 @@ update-setting-write-failure-title2 = Errore durante il salvataggio delle impost
 
 update-setting-write-failure-message2 =
     Si è verificato un errore e questa modifica non è stata salvata. Per aggiornare le impostazioni è necessario avere i permessi di scrittura sul file indicato in seguito. Dovrebbe essere possibile correggere il problema assegnando al gruppo Utenti il pieno controllo di questo file.
-
+    
     Impossibile scrivere il file: { $path }
 
 update-in-progress-title = Aggiornamento in corso
@@ -617,6 +619,7 @@ home-restore-defaults =
 # while "Home" and "(Default)" can be localized.
 home-mode-choice-default =
     .label = Pagina iniziale di Firefox (predefinita)
+
 home-mode-choice-default-fx =
     .label = { -firefox-home-brand-name } (predefinita)
 
@@ -649,6 +652,7 @@ choose-bookmark =
 
 home-prefs-content-header = Pagina iniziale di Firefox
 home-prefs-content-description = Scegli i contenuti da visualizzare nella pagina iniziale di Firefox.
+
 home-prefs-content-header2 = Contenuti per { -firefox-home-brand-name }
 home-prefs-content-description2 = Scegli i contenuti da visualizzare in { -firefox-home-brand-name }.
 
@@ -672,6 +676,7 @@ home-prefs-recommended-by-description-new = Contenuti eccezionali a cura di { $p
 home-prefs-recommended-by-learn-more = Come funziona
 home-prefs-recommended-by-option-sponsored-stories =
     .label = Articoli sponsorizzati
+
 home-prefs-recommended-by-option-recent-saves =
     .label = Mostra elementi salvati di recente
 
@@ -879,6 +884,14 @@ sync-change-options =
 sync-choose-what-to-sync-dialog =
     .title = Scelta elementi da sincronizzare
     .style = width: 36em; min-height: 35em;
+    .buttonlabelaccept = Salva modifiche
+    .buttonaccesskeyaccept = S
+    .buttonlabelextra2 = Disconnetti…
+    .buttonaccesskeyextra2 = D
+
+sync-choose-what-to-sync-dialog2 =
+    .title = Scelta elementi da sincronizzare
+    .style = min-width: 36em; min-height: 35em;
     .buttonlabelaccept = Salva modifiche
     .buttonaccesskeyaccept = S
     .buttonlabelextra2 = Disconnetti…
@@ -1131,6 +1144,7 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = Motori di ricerca
     .accesskey = M
+
 addressbar-locbar-quickactions-option =
     .label = Azioni rapide
     .accesskey = z
@@ -1401,4 +1415,3 @@ httpsonly-radio-disabled =
 desktop-folder-name = Desktop
 downloads-folder-name = Download
 choose-download-folder-title = Selezionare la cartella di download:
-

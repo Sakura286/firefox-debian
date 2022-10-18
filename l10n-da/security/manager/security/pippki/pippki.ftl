@@ -16,8 +16,6 @@ change-password-old = Nuværende adgangskode:
 change-password-new = Ny adgangskode:
 change-password-reenter = Ny adgangskode (igen):
 
-## Reset Password dialog
-
 pippki-failed-pw-change = Kan ikke ændre adgangskode.
 pippki-incorrect-pw = Du indtastede ikke den nuværende adgangskode. Prøv igen.
 pippki-pw-change-ok = Adgangskoden blev ændret.
@@ -33,9 +31,12 @@ pippki-pw-change2empty-in-fips-mode = Du befinder dig for øjeblikket i FIPS-til
 reset-primary-password-window =
     .title = Nulstil hovedadgangskode
     .style = width: 40em
+
+reset-primary-password-window2 =
+    .title = Nulstil hovedadgangskode
+    .style = min-width: 40em
 reset-password-button-label =
     .label = Nulstil
-
 reset-primary-password-text = Hvis du nulstiller din hovedadgangskode, vil alle dine gemte websteds- og mail-adgangskoder, personlige certifikater og private nøgler blive glemt. Er du sikker på, at du vil nulstille din hovedadgangskode?
 
 pippki-reset-password-confirmation-title = Nulstil hovedadgangskode
@@ -46,6 +47,10 @@ pippki-reset-password-confirmation-message = Din hovedadgangskode er blevet nuls
 download-cert-window =
     .title = Henter certifikat
     .style = width: 46em
+
+download-cert-window2 =
+    .title = Henter certifikat
+    .style = min-width: 46em
 download-cert-message = Du er blevet bedt om at stole på en ny certifikatautoritet (CA).
 download-cert-trust-ssl =
     .label = Stol på denne CA til at identificere websteder.

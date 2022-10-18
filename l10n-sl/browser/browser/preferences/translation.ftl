@@ -6,6 +6,10 @@ translation-window =
     .title = Izjeme - Prevajanje
     .style = width: 36em
 
+translation-window2 =
+    .title = Izjeme - Prevajanje
+    .style = min-width: 36em
+
 translation-close-key =
     .key = w
 

@@ -267,9 +267,6 @@ search-one-offs-actions =
     .tooltiptext = Actions ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -482,6 +479,9 @@ popup-select-microphone-icon =
     .tooltiptext = Microphone
 popup-select-speaker-icon =
     .tooltiptext = Speakers
+popup-select-window-or-screen =
+    .label = Window or screen:
+    .accesskey = W
 popup-all-windows-shared = All visible windows on your screen will be shared.
 popup-screen-sharing-block =
     .label = Block
@@ -727,6 +727,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = Bookmark current tab
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = Bookmark current tab…
 
 ## Library Panel items
 
@@ -905,3 +908,6 @@ private-browsing-indicator-label = Private browsing
 
 ## Unified extensions (toolbar) button
 
+unified-extensions-button =
+    .label = Extensions
+    .tooltiptext = Extensions

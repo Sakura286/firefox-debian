@@ -16,8 +16,6 @@ change-password-old = Sandi lama:
 change-password-new = Sandi baru:
 change-password-reenter = Sandi baru (ulangi):
 
-## Reset Password dialog
-
 pippki-failed-pw-change = Gagal mengubah sandi.
 pippki-incorrect-pw = Anda tidak memasukkan sandi dengan benar. Silakan coba lagi.
 pippki-pw-change-ok = Sandi berhasil diubah.
@@ -33,9 +31,12 @@ pippki-pw-change2empty-in-fips-mode = Saat ini Anda berada pada mode FIPS. FIPS 
 reset-primary-password-window =
     .title = Setel Ulang Sandi Utama
     .style = width: 40em
+
+reset-primary-password-window2 =
+    .title = Setel Ulang Sandi Utama
+    .style = min-width: 40em
 reset-password-button-label =
     .label = Setel Ulang
-
 reset-primary-password-text = Jika Anda menyetel ulang sandi utama, semua sandi web dan email, data form, sertifikat pribadi, dan kunci pribadi akan hilang. Yakin akan menyetel ulang Sandi Utama?
 
 pippki-reset-password-confirmation-title = Setel Ulang Sandi Utama
@@ -46,6 +47,10 @@ pippki-reset-password-confirmation-message = Sandi Utama telah disetel ulang.
 download-cert-window =
     .title = Mengunduh Sertifikat
     .style = width: 46em
+
+download-cert-window2 =
+    .title = Mengunduh Sertifikat
+    .style = min-width: 46em
 download-cert-message = Anda diminta untuk mempercayai Otoritas Sertifikat (CA) yang baru.
 download-cert-trust-ssl =
     .label = Percayai CA ini untuk mengidentifikasi situs web.

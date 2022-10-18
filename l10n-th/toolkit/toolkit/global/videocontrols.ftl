@@ -43,6 +43,15 @@ videocontrols-picture-in-picture-toggle-label = ดูในแบบภาพ�
 # mouse hovers the toggle.
 videocontrols-picture-in-picture-explainer = เล่นวิดีโอในเบื้องหน้าขณะที่คุณทำอย่างอื่นใน { -brand-short-name }
 
+# This string is used as the label for a variation of the Picture-in-Picture video
+# toggle button when the mouse is hovering over the video.
+videocontrols-picture-in-picture-toggle-label2 = เปิดหน้าต่างใหม่สำหรับวิดีโอนี้
+
+# This string is used as part of a variation of the Picture-in-Picture video toggle
+# button. When using this variation, this string appears below the toggle when the
+# mouse hovers the toggle.
+videocontrols-picture-in-picture-explainer2 = สนุกได้มากขึ้นกับหน้าจอหลายจอ เล่นวิดีโอนี้ในโหมดภาพที่เล่นควบคู่ในขณะที่คุณท่องเว็บ
+
 videocontrols-error-aborted = วิดีโอหยุดโหลด
 videocontrols-error-network = การเล่นวิดีโอถูกยกเลิกเนื่องจากข้อผิดพลาดทางเครือข่าย
 videocontrols-error-decode = ไม่สามารถเล่นวิดีโอได้เนื่องจากไฟล์เสียหาย

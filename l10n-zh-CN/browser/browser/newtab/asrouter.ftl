@@ -12,25 +12,33 @@ cfr-doorhanger-feature-heading = 推荐功能
 
 cfr-doorhanger-extension-sumo-link =
     .tooltiptext = 为什么我会看到这个？
+
 cfr-doorhanger-extension-cancel-button = 暂时不要
     .accesskey = N
+
 cfr-doorhanger-extension-ok-button = 立刻添加
     .accesskey = A
+
 cfr-doorhanger-extension-manage-settings-button = 管理推荐设置
     .accesskey = M
+
 cfr-doorhanger-extension-never-show-recommendation = 不再显示此推荐
     .accesskey = S
+
 cfr-doorhanger-extension-learn-more-link = 详细了解
+
 # This string is used on a new line below the add-on name
 # Variables:
 #   $name (String) - Add-on author name
 cfr-doorhanger-extension-author = 由 { $name } 开发
+
 # This is a notification displayed in the address bar.
 # When clicked it opens a panel with a message for the user.
 cfr-doorhanger-extension-notification = 推荐
 cfr-doorhanger-extension-notification2 = 推荐
     .tooltiptext = 推荐扩展
     .a11y-announcement = 有推荐扩展可用
+
 # This is a notification displayed in the address bar.
 # When clicked it opens a panel with a message for the user.
 cfr-doorhanger-feature-notification = 推荐
@@ -75,9 +83,11 @@ cfr-protections-panel-link-text = 详细了解
 # This string is used by screen readers to offer a text based alternative for
 # the notification icon
 cfr-badge-reader-label-newfeature = 新功能
+
 cfr-whatsnew-button =
     .label = 新版变化
     .tooltiptext = 新版变化
+
 cfr-whatsnew-release-notes-link-text = 阅读发行说明
 
 ## Enhanced Tracking Protection Milestones
@@ -151,6 +161,7 @@ spotlight-total-cookie-protection-body = 全方位 Cookie 保护 - 阻止跟踪�
 spotlight-total-cookie-protection-expanded = { -brand-short-name } 可将每个网站的 Cookie 用“围栏”完全隔离，以阻止跟踪器借其实施跟踪。您可以通过抢先体验来帮助我们优化此功能，为每个人构建更好的网络环境。
 spotlight-total-cookie-protection-primary-button = 立即开启
 spotlight-total-cookie-protection-secondary-button = 暂时不要
+
 cfr-total-cookie-protection-header = 感谢有您，{ -brand-short-name } 的隐私保护能力和安全性比以往有亿点强
 # "Early access" for this feature rollout means it's a "feature preview" or
 # "soft launch". Only those who received it and accepted are shown this message.
@@ -168,3 +179,49 @@ spotlight-pin-primary-button =
        *[other] 固定到任务栏
     }
 spotlight-pin-secondary-button = 暂时不要
+
+## MR2022 Background Update Windows native toast notification strings.
+##
+## These strings will be displayed by the Windows operating system in
+## a native toast, like:
+##
+## <b>multi-line title</b>
+## multi-line text
+## <img>
+## [ primary button ] [ secondary button ]
+##
+## The button labels are fitted into narrow fixed-width buttons by
+## Windows and therefore must be as narrow as possible.
+
+mr2022-background-update-toast-title = { -brand-short-name } 新版本。更多隐私保护、更少跟踪骚扰。不将就，不妥协。
+mr2022-background-update-toast-text = 立即升级至最新版本的 { -brand-short-name }，获得我们迄今最为强大的反跟踪保护。
+
+# This button label will be fitted into a narrow fixed-width button by
+# Windows. Try to not exceed the width of the English text (compare it
+# using a variable font like Arial): the button can only fit 1-2
+# additional characters, exceeding characters will be truncated.
+mr2022-background-update-toast-primary-button-label = 立即打开 { -brand-shorter-name }
+
+# This button label will be fitted into a narrow fixed-width button by
+# Windows. Try to not exceed the width of the English text (compare it using a
+# variable font like Arial): the button can only fit 1-2 additional characters,
+# exceeding characters will be truncated.
+mr2022-background-update-toast-secondary-button-label = 稍后提醒我
+
+## Firefox View CFR
+
+firefoxview-cfr-primarybutton = 试试看
+    .accesskey = T
+firefoxview-cfr-secondarybutton = 暂时不要
+    .accesskey = N
+firefoxview-cfr-header = 通过 { -firefoxview-brand-name } 找回最近关闭的标签页
+firefoxview-cfr-body = 享受设备间无缝切换，还能为浏览器添一分色彩。
+
+## Firefox View Spotlight
+
+firefoxview-spotlight-promo-title = 邂逅 { -firefoxview-brand-name }
+
+# “Poof” refers to the expression to convey when something or someone suddenly disappears, or in this case, reappears. For example, “Poof, it’s gone.”
+firefoxview-spotlight-promo-subtitle = 想在这儿看到手机上打开的标签页？它出现了！需要再次访问刚关闭的网页？马上打开！ { -firefoxview-brand-name } 就是 YYDS。
+firefoxview-spotlight-promo-primarybutton = 看看怎么用
+firefoxview-spotlight-promo-secondarybutton = 跳过

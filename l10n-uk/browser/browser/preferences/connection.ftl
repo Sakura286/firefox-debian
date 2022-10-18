@@ -10,6 +10,14 @@ connection-window =
            *[other] width: 49em
         }
 
+connection-window2 =
+    .title = Параметри з’єднання
+    .style =
+        { PLATFORM() ->
+            [macos] min-width: 44em
+           *[other] min-width: 49em
+        }
+
 connection-close-key =
     .key = w
 
@@ -35,7 +43,6 @@ connection-proxy-http = Проксі по HTTP
     .accesskey = H
 connection-proxy-http-port = Порт
     .accesskey = о
-
 connection-proxy-https-sharing =
     .label = Також застосувати цей проксі для HTTPS
     .accesskey = с

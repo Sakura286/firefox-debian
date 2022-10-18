@@ -132,6 +132,10 @@ places-library =
     .title = Knižnica
     .style = width:760px; height:500px;
 
+places-library2 =
+    .title = Knižnica
+    .style = min-width:760px; min-height:500px;
+
 places-organize-button =
     .label = Usporiadať
     .tooltiptext = Usporiadať moje záložky

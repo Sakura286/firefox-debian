@@ -46,6 +46,10 @@ places-library =
     .title = Libraia
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = Libraia
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = Òrganizza
     .tooltiptext = Òrganizza i teu segnalibbri

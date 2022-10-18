@@ -6,6 +6,10 @@ webpage-languages-window =
     .title = Rregullime Gjuhe Faqeje
     .style = width: 40em
 
+webpage-languages-window2 =
+    .title = Rregullime Gjuhe Faqeje
+    .style = min-width: 40em
+
 languages-close-key =
     .key = w
 
@@ -52,6 +56,10 @@ languages-active-code-format =
 browser-languages-window =
     .title = Rregullime Gjuhe { -brand-short-name }-i
     .style = width: 40em
+
+browser-languages-window2 =
+    .title = Rregullime Gjuhe { -brand-short-name }-i
+    .style = min-width: 40em
 
 browser-languages-description = { -brand-short-name }-i do të shfaqë gjuhën e parë si parazgjedhjen tuaj dhe, në u dashtë,  do të shfaqë gjuhë alternative sipas radhës që shfaqen.
 

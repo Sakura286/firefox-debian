@@ -77,6 +77,7 @@ browser-main-window-mac-window-titles =
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
 private-browsing-shortcut-text = ‏{ -brand-short-name } במצב גלישה פרטית
+private-browsing-shortcut-text-2 = ‏{ -brand-shortcut-name } במצב גלישה פרטית
 
 ##
 
@@ -267,9 +268,6 @@ search-one-offs-actions =
     .tooltiptext = פעולות ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -325,6 +323,9 @@ quickactions-cmd-update = עדכון, עדכן, לעדכן
 # Opens the view-source UI with current pages source
 quickactions-viewsource = הצגת המקור
 quickactions-cmd-viewsource = הצגת קוד מקור, הצג קוד מקור, להציג קוד מקור, קוד מקור, מקור
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = מידע נוסף על פעולות מהירות
 
 ## Bookmark Panel
 
@@ -481,6 +482,9 @@ popup-select-microphone-icon =
     .tooltiptext = מיקרופון
 popup-select-speaker-icon =
     .tooltiptext = רמקולים
+popup-select-window-or-screen =
+    .label = חלון או מסך:
+    .accesskey = ח
 popup-all-windows-shared = ישותפו כל החלונות הגלויים על המסך.
 popup-screen-sharing-block =
     .label = לחסום
@@ -501,6 +505,7 @@ sharing-warning-disable-for-session =
 
 ## DevTools F12 popup
 
+enable-devtools-popup-description2 = כדי להשתמש בקיצור הדרך F12, יש קודם לפתוח את כלי הפיתוח דרך התפריט כלי דפדפן.
 
 ## URL Bar
 

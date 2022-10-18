@@ -10,6 +10,14 @@ connection-window =
            *[other] width: 49em
         }
 
+connection-window2 =
+    .title = ਕੁਨੈਕਸ਼ਨ ਸੈਟਿੰਗ
+    .style =
+        { PLATFORM() ->
+            [macos] min-width: 44em
+           *[other] min-width: 49em
+        }
+
 connection-close-key =
     .key = w
 
@@ -35,7 +43,6 @@ connection-proxy-http = HTTP ਪਰਾਕਸੀ
     .accesskey = x
 connection-proxy-http-port = ਪੋਰਟ
     .accesskey = p
-
 connection-proxy-https-sharing =
     .label = ਇਹੀ ਪਰਾਕਸੀ HTTPS ਲਈ ਵੀ ਵਰਤੋਂ
     .accesskey = s

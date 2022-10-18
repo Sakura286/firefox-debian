@@ -33,6 +33,8 @@ update-unsupported = Bạn không thể cập nhật thêm trên hệ thống n�
 
 update-restarting = Đang khởi động lại…
 
+update-internal-error = Không thể kiểm tra các bản cập nhật do lỗi nội bộ. Các bản cập nhật có sẵn tại <label data-l10n-name="manual-link"/>
+
 channel-description = Bạn hiện đang ở trên kênh cập nhật <label data-l10n-name="current-channel"></label>.
 
 warningDesc-version = { -brand-short-name } được thiết kế để thử nghiệm và có thể không ổn định.

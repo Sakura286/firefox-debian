@@ -224,9 +224,6 @@ search-one-offs-history =
     .tooltiptext = Historik ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -395,6 +392,9 @@ popup-select-microphone-icon =
     .tooltiptext = Mikrofon
 popup-select-speaker-icon =
     .tooltiptext = Altoparlantë
+popup-select-window-or-screen =
+    .label = Dritare ose skenë:
+    .accesskey = D
 popup-all-windows-shared = Do të ndahen me të tjerët krejt dritaret e dukshme në ekranin tuaj.
 popup-screen-sharing-block =
     .label = Bllokoje

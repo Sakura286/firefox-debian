@@ -130,6 +130,10 @@ places-library =
     .title = Biblioteek
     .style = width:700px; height:500px;
 
+places-library2 =
+    .title = Biblioteek
+    .style = min-width:700px; min-height:500px;
+
 places-organize-button =
     .label = Oarderje
     .tooltiptext = Jo blêdwizers oarderje

@@ -77,6 +77,7 @@ browser-main-window-mac-window-titles =
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
 private-browsing-shortcut-text = { -brand-short-name } 隐私浏览
+private-browsing-shortcut-text-2 = { -brand-shortcut-name } 隐私浏览
 
 ##
 
@@ -267,9 +268,6 @@ search-one-offs-actions =
     .tooltiptext = 操作（{ $restrict }）
 
 ## QuickActions are shown in the urlbar as the user types a matching string
-
-
-## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
@@ -325,6 +323,9 @@ quickactions-cmd-update = 更新, update
 # Opens the view-source UI with current pages source
 quickactions-viewsource = 查看源代码
 quickactions-cmd-viewsource = 查看源代码, 源代码, view source, source
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = 详细了解“快捷操作”
 
 ## Bookmark Panel
 
@@ -478,6 +479,9 @@ popup-select-microphone-icon =
     .tooltiptext = 麦克风
 popup-select-speaker-icon =
     .tooltiptext = 音频输出设备
+popup-select-window-or-screen =
+    .label = 窗口或屏幕：
+    .accesskey = W
 popup-all-windows-shared = 您的屏幕上的所有可见窗口都将被共享。
 popup-screen-sharing-block =
     .label = 阻止
@@ -499,6 +503,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = 请通过“Web 开发者”菜单打开开发者工具，才能使用 F12 快捷键。
+enable-devtools-popup-description2 = 要使用 F12 快捷键，请先由“浏览器工具”菜单打开开发者工具。
 
 ## URL Bar
 

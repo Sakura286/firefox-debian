@@ -128,6 +128,10 @@ places-library =
     .title = Biblioteka
     .style = width:1000px; height:500px;
 
+places-library2 =
+    .title = Biblioteka
+    .style = min-width:1000px; min-height:500px;
+
 places-organize-button =
     .label = Zarządzaj
     .tooltiptext = Zarządzaj zakładkami

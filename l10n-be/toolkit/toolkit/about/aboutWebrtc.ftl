@@ -62,8 +62,6 @@ about-webrtc-ice-pair-bytes-sent = Адпраўлена байтаў:
 about-webrtc-ice-pair-bytes-received = Атрымана байтаў:
 about-webrtc-ice-component-id = ID кампанента
 
-## "Avg." is an abbreviation for Average. These are used as data labels.
-
 ## These adjectives are used to label a line of statistics collected for a peer
 ## connection. The data represents either the local or remote end of the
 ## connection.
@@ -86,7 +84,7 @@ about-webrtc-save-page-label = Захаваць старонку
 about-webrtc-debug-mode-msg-label = Рэжым адладкі
 about-webrtc-debug-mode-off-state-label = Увайсці ў рэжым адладкі
 about-webrtc-debug-mode-on-state-label = Выйсці з рэжыма адладкі
-about-webrtc-stats-heading = Статыстыка сесіі
+about-webrtc-stats-heading = Статыстыка сеанса
 about-webrtc-stats-clear = Ачысціць гісторыю
 about-webrtc-log-heading = Лог злучэння
 about-webrtc-log-clear = Ачысціць лог

@@ -24,6 +24,13 @@ about-addressbook-toolbar-import =
 all-address-books-row =
     .title = Wšě adresniki
 all-address-books = Wšě adresniki
+# Variables:
+# $name (String) - The name of the selected book/list.
+# $count (Number) - The number of contacts in the selected book/list.
+about-addressbook-card-count = Cyłkowne kontakty w { $name }: { $count }
+# Variables:
+# $count (Number) - The number of contacts in all address books.
+about-addressbook-card-count-all = Cyłkowne kontakty we wšěch adresnikach: { $count }
 about-addressbook-books-context-properties =
     .label = Kajkosće
 about-addressbook-books-context-edit-list =
@@ -79,6 +86,8 @@ about-addressbook-horizontal-layout =
     .label = Do horicontalneho wuhotowanja přepinać
 about-addressbook-vertical-layout =
     .label = Do wertikalneho wuhotowanja přepinać
+about-addressbook-table-layout =
+    .label = Tabelowe wuhotowanje
 
 ## Card column headers
 ## Each string is listed here twice, and the values should match.

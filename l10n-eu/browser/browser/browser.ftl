@@ -76,7 +76,9 @@ browser-main-window-mac-window-titles =
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
-private-browsing-shortcut-text = { -brand-short-name } Nabigatze pribatua
+# The non-variable portion of this MUST match the translation of
+# "PRIVATE_BROWSING_SHORTCUT_TITLE" in custom.properties
+private-browsing-shortcut-text-2 = { -brand-shortcut-name } nabigatze pribatua
 
 ##
 
@@ -272,7 +274,6 @@ search-one-offs-actions =
 
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = Ikusi gehigarriak
-quickactions-cmd-addons = gehigarriak, hedapenak, itxurak
 quickactions-cmd-addons2 = gehigarriak
 # Opens the bookmarks library window
 quickactions-bookmarks = Ikusi laster-markak
@@ -322,6 +323,9 @@ quickactions-cmd-update = eguneratu
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Ikusi iturburua
 quickactions-cmd-viewsource = ikusi iturburua, iturburua
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Ekintza bizkorrei buruzko argibide gehiago
 
 ## Bookmark Panel
 
@@ -503,6 +507,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = F12 lasterbidea erabiltzeko, ireki lehenik garatzaile-tresnak 'Web garapena' menutik.
+enable-devtools-popup-description2 = F12 lasterbidea erabiltzeko, ireki lehenik garatzaile-tresnak 'Nabigatzailearen tresnak' menutik.
 
 ## URL Bar
 
@@ -634,6 +639,15 @@ urlbar-group-search-suggestions =
 # A label shown above Quick Actions in the urlbar results.
 urlbar-group-quickactions =
     .label = Ekintza bizkorrak
+
+## Reader View toolbar buttons
+
+# This should match menu-view-enter-readerview in menubar.ftl
+reader-view-enter-button =
+    .aria-label = Sartu irakurtzeko ikuspegian
+# This should match menu-view-close-readerview in menubar.ftl
+reader-view-close-button =
+    .aria-label = Irten irakurtzeko ikuspegitik
 
 ## Full Screen and Pointer Lock UI
 

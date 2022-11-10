@@ -76,7 +76,8 @@ browser-main-window-mac-window-titles =
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
-private-browsing-shortcut-text = Прыватнае агляданне { -brand-short-name }
+# The non-variable portion of this MUST match the translation of
+# "PRIVATE_BROWSING_SHORTCUT_TITLE" in custom.properties
 private-browsing-shortcut-text-2 = Прыватнае агляданне { -brand-shortcut-name }
 
 ##
@@ -210,7 +211,7 @@ page-action-remove-extension2 =
 ## Auto-hide Context Menu
 
 full-screen-autohide =
-    .label = Схаваць паліцы прылад
+    .label = Схаваць паліцы інструментаў
     .accesskey = х
 full-screen-exit =
     .label = Выйсці з поўнаэкраннага рэжыму
@@ -273,7 +274,6 @@ search-one-offs-actions =
 
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = Паглядзець дадаткі
-quickactions-cmd-addons = дадаткі, пашырэнні, тэмы
 quickactions-cmd-addons2 = дадаткі
 # Opens the bookmarks library window
 quickactions-bookmarks = Паглядзець закладкі
@@ -289,7 +289,7 @@ quickactions-extensions = Кіраваць пашырэннямі
 quickactions-cmd-extensions = пашырэнні
 # Opens the devtools web inspector
 quickactions-inspector = Адкрыць інспектар
-quickactions-cmd-inspector = інспектар, прылады распрацоўшчыка
+quickactions-cmd-inspector = інспектар, інструменты распрацоўкі
 # Opens about:logins
 quickactions-logins = Прагляд лагінаў
 quickactions-cmd-logins = лагіны, паролі
@@ -513,8 +513,8 @@ sharing-warning-disable-for-session =
 
 ## DevTools F12 popup
 
-enable-devtools-popup-description = Каб выкарыстаць клавішу F12, спачатку адкрыйце інструменты праз меню распрацоўшчыкаў сеціва.
-enable-devtools-popup-description2 = Каб выкарыстоўваць цэтлік F12, спачатку адкрыйце DevTools праз меню інструментаў браўзера.
+enable-devtools-popup-description = Каб выкарыстоўваць спалучэнне клавіш F12, спачатку адкрыйце інструменты вэб-распрацоўшчыка праз меню Вэб-распрацоўка.
+enable-devtools-popup-description2 = Каб выкарыстоўваць спалучэнне клавіш F12, спачатку адкрыйце інструменты вэб-распрацоўшчыка праз меню інструментаў браўзера.
 
 ## URL Bar
 
@@ -647,6 +647,15 @@ urlbar-group-search-suggestions =
 urlbar-group-quickactions =
     .label = Хуткія дзеянні
 
+## Reader View toolbar buttons
+
+# This should match menu-view-enter-readerview in menubar.ftl
+reader-view-enter-button =
+    .aria-label = Увайсці ў Рэжым чытання
+# This should match menu-view-close-readerview in menubar.ftl
+reader-view-close-button =
+    .aria-label = Закрыць Рэжым чытання
+
 ## Full Screen and Pointer Lock UI
 
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
@@ -712,13 +721,13 @@ bookmarks-tools-toolbar-visibility-panel =
 bookmarks-tools-menu-button-visibility =
     .label =
         { $isVisible ->
-            [true] Прыбраць меню закладак з паліцы прылад
-           *[other] Дадаць меню закладак на паліцу прылад
+            [true] Прыбраць меню закладак з паліцы інструментаў
+           *[other] Дадаць меню закладак на паліцу інструментаў
         }
 bookmarks-search =
     .label = Шукаць у закладках
 bookmarks-tools =
-    .label = Прылады закладак
+    .label = Інструменты закладак
 bookmarks-bookmark-edit-panel =
     .label = Правіць гэтую закладку
 bookmarks-subview-edit-bookmark =
@@ -779,8 +788,8 @@ toolbar-settings-button =
            *[other] Адкрыць налады
         }
 toolbar-overflow-customize-button =
-    .label = Уладкаванне паліцы прылад…
-    .accesskey = У
+    .label = Уладкаваць паліцу інструментаў…
+    .accesskey = у
 toolbar-button-email-link =
     .label = Даслаць спасылку эл.поштай
     .tooltiptext = Даслаць спасылку на гэту старонку эл.поштай
@@ -876,7 +885,7 @@ navbar-accessible =
 navbar-downloads =
     .label = Сцягванні
 navbar-overflow =
-    .tooltiptext = Іншыя прылады…
+    .tooltiptext = Іншыя інструменты…
 # Variables:
 #   $shortcut (String): keyboard shortcut to print the page
 navbar-print =

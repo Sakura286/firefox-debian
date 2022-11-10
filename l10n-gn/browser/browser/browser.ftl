@@ -76,7 +76,8 @@ browser-main-window-mac-window-titles =
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
-private-browsing-shortcut-text = Kundahára ñemigua { -brand-short-name } ndive
+# The non-variable portion of this MUST match the translation of
+# "PRIVATE_BROWSING_SHORTCUT_TITLE" in custom.properties
 private-browsing-shortcut-text-2 = { -brand-shortcut-name } Ñeikundaha ñemi
 
 ##
@@ -273,7 +274,6 @@ search-one-offs-actions =
 
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = Ehecha Moĩmbaha
-quickactions-cmd-addons = moĩmbaha, jepysokue, téma
 quickactions-cmd-addons2 = moĩmbaha
 # Opens the bookmarks library window
 quickactions-bookmarks = Ehecha Techaukaha
@@ -323,6 +323,9 @@ quickactions-cmd-update = mbohekopyahu
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Ehecha ayvu reñoiha
 quickactions-cmd-viewsource = ehecha teñoiha, teñoiha
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Eikuaave mbopya’eha rehegua
 
 ## Bookmark Panel
 
@@ -507,6 +510,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = Eipurútarõ mbopya’eha F12 embojurujaraẽ DevTools ñanduti Mboguatahára poravorãme.
+enable-devtools-popup-description2 = Eipurútarõ mbopya’eha F12, embojurujaraẽ DevTools kundahára rembipuru poravorã rupive.
 
 ## URL Bar
 
@@ -638,6 +642,15 @@ urlbar-group-search-suggestions =
 # A label shown above Quick Actions in the urlbar results.
 urlbar-group-quickactions =
     .label = Jeku’e Pya’e
+
+## Reader View toolbar buttons
+
+# This should match menu-view-enter-readerview in menubar.ftl
+reader-view-enter-button =
+    .aria-label = Moñe’ẽha jehechápe jeike
+# This should match menu-view-close-readerview in menubar.ftl
+reader-view-close-button =
+    .aria-label = Moñe’ẽha jehecha mboty
 
 ## Full Screen and Pointer Lock UI
 

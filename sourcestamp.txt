@@ -1,2 +1,2 @@
-20221010114559
-https://hg.mozilla.org/releases/mozilla-esr102/rev/52928ba6fd91414091326fe6339bc63e89b593a6
+20221107191025
+https://hg.mozilla.org/releases/mozilla-esr102/rev/28738f45597b736e5689c199131d5da9ae0a6cec

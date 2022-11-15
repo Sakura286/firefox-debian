@@ -12,10 +12,10 @@ Closes: #552426, #553453
  1 file changed, 2 insertions(+), 3 deletions(-)
 
 diff --git a/browser/components/sessionstore/SessionStore.jsm b/browser/components/sessionstore/SessionStore.jsm
-index 3e9617b..143c4c3 100644
+index 4d04522..769aa7b 100644
 --- a/browser/components/sessionstore/SessionStore.jsm
 +++ b/browser/components/sessionstore/SessionStore.jsm
-@@ -5161,7 +5161,7 @@ var SessionStoreInternal = {
+@@ -5164,7 +5164,7 @@ var SessionStoreInternal = {
          // _getWindowDimension.
          let desktopToCssScale =
            aWindow.desktopToDeviceScale / aWindow.devicePixelRatio;
@@ -24,7 +24,7 @@ index 3e9617b..143c4c3 100644
        }
        if (
          aWidth &&
-@@ -5190,9 +5190,8 @@ var SessionStoreInternal = {
+@@ -5193,9 +5193,8 @@ var SessionStoreInternal = {
            case "minimized":
              if (aSizeModeBeforeMinimized == "maximized") {
                aWindow.maximize();

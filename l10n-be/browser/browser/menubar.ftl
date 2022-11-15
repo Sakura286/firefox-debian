@@ -38,11 +38,9 @@ menu-quit =
             [windows] ы
            *[other] В
         }
-
 # This menu-quit-mac string is only used on macOS.
 menu-quit-mac =
     .label = Выйсці з { -brand-shorter-name }
-
 menu-about =
     .label = Пра { -brand-shorter-name }
     .accesskey = П
@@ -129,11 +127,11 @@ menu-view =
     .label = Прагляд
     .accesskey = П
 menu-view-toolbars-menu =
-    .label = Паліцы прылад
+    .label = Паліцы інструментаў
     .accesskey = л
 menu-view-customize-toolbar2 =
-    .label = Уладкаваць паліцы прылад…
-    .accesskey = У
+    .label = Уладкаваць паліцу інструментаў…
+    .accesskey = у
 menu-view-sidebar =
     .label = Бакавая панэль
     .accesskey = п
@@ -183,6 +181,17 @@ menu-view-exit-full-screen =
 menu-view-full-screen =
     .label = Увесь экран
     .accesskey = У
+
+## These menu items may use the same accesskey.
+
+# This should match reader-view-enter-button in browser.ftl
+menu-view-enter-readerview =
+    .label = Увайсці ў Рэжым чытання
+    .accesskey = Ч
+# This should match reader-view-close-button in browser.ftl
+menu-view-close-readerview =
+    .label = Закрыць Рэжым чытання
+    .accesskey = Ч
 
 ##
 
@@ -242,8 +251,8 @@ menu-bookmarks-mobile =
 ## Tools Menu
 
 menu-tools =
-    .label = Прылады
-    .accesskey = л
+    .label = Інструменты
+    .accesskey = е
 menu-tools-downloads =
     .label = Сцягванні
     .accesskey = С

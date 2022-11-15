@@ -6643,24 +6643,6 @@
       "last_modified": 1666727870147
     },
     {
-      "schema": 1666727350106,
-      "derHash": "MCQkQ/aJWpRWDkjk3/cgU26vUWPLQvXod0AqveL4Ynw=",
-      "subject": "CN=QuoVadis Global SSL ICA G3,O=QuoVadis Limited,C=BM",
-      "subjectDN": "ME0xCzAJBgNVBAYTAkJNMRkwFwYDVQQKExBRdW9WYWRpcyBMaW1pdGVkMSMwIQYDVQQDExpRdW9WYWRpcyBHbG9iYWwgU1NMIElDQSBHMw==",
-      "whitelist": false,
-      "attachment": {
-        "hash": "63f37d712386cb1b4ab3fb0368f861aeb7ba74ec9b9bc7ecdd247bcf94725693",
-        "size": 2373,
-        "filename": "KM3iZPSceB-hgYuNI-cSg4LRgTiUxCeGjrfXRQAY6Rs=.pem",
-        "location": "security-state-staging/intermediates/db9fba20-fdaf-4de6-a191-950a3e1a8f31.pem",
-        "mimetype": "application/x-pem-file"
-      },
-      "pubKeyHash": "KM3iZPSceB+hgYuNI+cSg4LRgTiUxCeGjrfXRQAY6Rs=",
-      "crlite_enrolled": false,
-      "id": "5acc97ab-aba9-4bba-95d2-b15d3a84f74c",
-      "last_modified": 1666727870133
-    },
-    {
       "schema": 1666727354016,
       "derHash": "DakU+3El9uZE63qiYd6euAncf5Jbayp9in7dhzY5i1s=",
       "subject": "CN=Staat der Nederlanden Domein Server CA 2020,O=Staat der Nederlanden,C=NL",
@@ -26803,5 +26785,5 @@
       "last_modified": 1559865863642
     }
   ],
-  "timestamp": 1667530623289
+  "timestamp": 1667750224254
 }

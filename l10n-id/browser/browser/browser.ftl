@@ -76,7 +76,6 @@ browser-main-window-mac-window-titles =
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
-private-browsing-shortcut-text = Penjelajahan Pribadi { -brand-short-name }
 private-browsing-shortcut-text-2 = Penjelajahan Pribadi { -brand-shortcut-name }
 
 ##
@@ -273,7 +272,6 @@ search-one-offs-actions =
 
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = Tampilkan Pengaya
-quickactions-cmd-addons = pengaya, ekstensi, tema
 quickactions-cmd-addons2 = pengaya
 # Opens the bookmarks library window
 quickactions-bookmarks = Tampilkan Markah
@@ -503,7 +501,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = Untuk menggunakan pintasan F12, pertama buka DevTools melalui menu Pengembang Web.
-enable-devtools-popup-description2 = Untuk menggunakan pintasan F12, buka DevTools pertama melalui menu Alat Peramban.
+enable-devtools-popup-description2 = Untuk menggunakan pintasan F12, pertama-tama, buka DevTools melalui menu Alat Peramban.
 
 ## URL Bar
 
@@ -635,6 +633,15 @@ urlbar-group-search-suggestions =
 # A label shown above Quick Actions in the urlbar results.
 urlbar-group-quickactions =
     .label = Tindakan Cepat
+
+## Reader View toolbar buttons
+
+# This should match menu-view-enter-readerview in menubar.ftl
+reader-view-enter-button =
+    .aria-label = Masuk ke Tampilan Baca
+# This should match menu-view-close-readerview in menubar.ftl
+reader-view-close-button =
+    .aria-label = Tutup Tampilan Pembaca
 
 ## Full Screen and Pointer Lock UI
 

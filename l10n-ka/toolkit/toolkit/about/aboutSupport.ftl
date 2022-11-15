@@ -4,7 +4,6 @@
 
 page-title = მონაცემები გაუმართაობის მოსაგვარებლად
 page-subtitle = ეს გვერდი შეიცავს ტექნიკურ მონაცემებს, რომლებიც შესაძლოა წარმოქმნილი ხარვეზის მოგვარებაში დაგეხმაროთ. თუ ხშირად დასმულ საკითხებზე ეძებთ პასუხს, რომლითაც შეგეძლებათ გამართოთ { -brand-short-name }, იხილეთ ჩვენი <a data-l10n-name="support-link">მხარდაჭერის გვერდი</a>.
-
 crashes-title = უეცარი გათიშვების მოხსენებები
 crashes-id = მოხსენების ID
 crashes-send-date = გადაიგზავნა
@@ -75,12 +74,10 @@ app-basics-key-mozilla = Mozilla მდებარეობის განს�
 app-basics-safe-mode = უსაფრთხო რეჟიმი
 app-basics-memory-size = მეხსიერების ზომა (RAM)
 app-basics-disk-available = ხელმისაწვდომი ადგილი დისკზე
-
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
 app-basics-data-size = { $value } { $unit }
-
 show-dir-label =
     { PLATFORM() ->
         [macos] ჩვენება Finder-ში
@@ -114,7 +111,16 @@ graphics-workarounds-title = შემოვლითი გზები
 graphics-window-protocol = ფანჯრის ოქმი
 # Desktop environment in use on Linux (e.g. GNOME, KDE, XFCE, etc).
 graphics-desktop-environment = სამუშაო მაგიდის გარსი
-place-database-title = Places მონაცემთა ბაზა
+place-database-title = Places – მონაცემთა ბაზა
+place-database-stats = სტატისტიკა
+place-database-stats-show = სტატისტიკის ჩვენება
+place-database-stats-hide = სტატისტიკის დამალვა
+place-database-stats-entity = ერთეული
+place-database-stats-count = ოდენობა
+place-database-stats-size-kib = მოცულობა (KiB)
+place-database-stats-size-perc = მოცულობა (%)
+place-database-stats-efficiency-perc = შედეგიანობა (%)
+place-database-stats-sequentiality-perc = თანმიმდევრულობა (%)
 place-database-integrity = მთლიანობა
 place-database-verify-integrity = მთლიანობის გადამოწმება
 a11y-title = დამხმარე საშუალებები
@@ -138,7 +144,7 @@ troubleshoot-mode-title = ხარვეზების დადგენა
 restart-in-troubleshoot-mode-label = ხარვეზის აღმოფხვრის რეჟიმი…
 clear-startup-cache-title = სცადეთ გაშვების მარაგის გასუფთავება
 clear-startup-cache-label = გაშვების მარაგის გასუფთავება…
-startup-cache-dialog-title2 = ახლიდან ჩაირთოს { -brand-short-name } ხელახლა, გაშვების მარაგის გასასუფთავებლად?
+startup-cache-dialog-title2 = ჩაირთოს { -brand-short-name } ახლიდან გაშვების მარაგის მოსაცილებლად?
 startup-cache-dialog-body2 = არ შეცვლის თქვენს პარამეტრებს და არ მოაცილებს გაფართოებებს.
 restart-button-label = ხელახლა გაშვება
 
@@ -199,7 +205,6 @@ report-crash-for-days =
         [one] უეცარი გათიშვების მოხსენებები, ბოლო ერთ დღეში
        *[other] უეცარი გათიშვების მოხსენებები, ბოლო { $days } დღეში
     }
-
 # Variables
 # $minutes (integer) - Number of minutes since crash
 crashes-time-minutes =
@@ -207,7 +212,6 @@ crashes-time-minutes =
         [one] { $minutes } წუთის წინ
        *[other] { $minutes } წუთის წინ
     }
-
 # Variables
 # $hours (integer) - Number of hours since crash
 crashes-time-hours =
@@ -215,7 +219,6 @@ crashes-time-hours =
         [one] { $hours } საათის წინ
        *[other] { $hours } საათის წინ
     }
-
 # Variables
 # $days (integer) - Number of days since crash
 crashes-time-days =
@@ -223,7 +226,6 @@ crashes-time-days =
         [one] { $days } დღის წინ
        *[other] { $days } დღის წინ
     }
-
 # Variables
 # $reports (integer) - Number of pending reports
 pending-reports =
@@ -231,7 +233,6 @@ pending-reports =
         [one] უეცარი გათიშვების მოხსენებები (მათ შორის ერთი გასაგზავნად გამზადებული, მოცემული დროის შუალედში)
        *[other] უეცარი გათიშვების მოხსენებები (მათ შორის { $reports } გასაგზავნად გამზადებული, მოცემული დროის შუალედში)
     }
-
 raw-data-copied = ნედლი მონაცემების ასლი აღებულია
 text-copied = ტექსტის ასლი აღებულია
 
@@ -244,11 +245,9 @@ blocked-mismatched-version = შეზღუდულია თქვენი �
 # Variables
 # $driverVersion - The graphics driver version string
 try-newer-driver = შეზღუდულია თქვენი გრაფიკული დრაივერის ვერსიითვის. სცადეთ დრაივერის განახლება { $driverVersion } ან უფრო ახალ ვერსიამდე.
-
 # "ClearType" is a proper noun and should not be translated. Feel free to leave English strings if
 # there are no good translations, these are only used in about:support
 clear-type-parameters = ClearType პარამეტრები
-
 compositing = გამოსახულების დამუშავება
 hardware-h264 = აპარატურული H264 გაშიფვრა
 main-thread-no-omtc = მთავარი ნაკადი, OMTC-ს გარეშე
@@ -263,7 +262,6 @@ virtual-monitor-disp = წარმოსახვითი ეკრანი�
 
 found = მოძიებულია
 missing = აკლია
-
 gpu-process-pid = GPUProcessPid
 gpu-process = GPUProcess
 gpu-description = აღწერა
@@ -286,19 +284,15 @@ webgl2-renderer = WebGL2 რენდერერი
 webgl2-version = WebGL 2 დრაივერის ვერსია
 webgl2-driver-extensions = WebGL 2 დრაივერის გაფართოებები
 webgl2-extensions = WebGL 2 გაფართოებები
-
 # Variables
 #   $bugNumber (string) - Bug number on Bugzilla
 support-blocklisted-bug = შეზღუდულთა სიაშია, შემდეგი მიზეზის გამო: <a data-l10n-name="bug-link">ხარვეზი { $bugNumber }</a>
-
 # Variables
 # $failureCode (string) - String that can be searched in the source tree.
 unknown-failure = დამატებულია შეზღუდულთა სიაში; შეცდომის კოდი { $failureCode }
-
 d3d11layers-crash-guard = ასოთამწყობი D3D11
 glcontext-crash-guard = OpenGL
 wmfvpxvideo-crash-guard = WMF VPX ვიდეოგამშიფრავი
-
 reset-on-next-restart = ჩამოყრა მომდევნო ჩართვისას
 gpu-process-kill-button = GPU პროცესის შეწყვეტა
 gpu-device-reset = მოწყობილობის ხელახალი გამართვა
@@ -308,35 +302,31 @@ content-uses-tiling = მოზაიკურად (შიგთავსი)
 off-main-thread-paint-enabled = გენერირება ძირითადი ნაკადის მიღმა, ჩართულია
 off-main-thread-paint-worker-count = ძირითადი ნაკადის მიღმა გენერირების ათვლა
 target-frame-rate = კადრის სასურველი სიხშირე
-
 min-lib-versions = მოსალოდნელი მინიმალური ვერსია
 loaded-lib-versions = მიმდინარე ვერსია
-
-has-seccomp-bpf = Seccomp-BPF (სისტემური ზარების გაფილტვრა)
+has-seccomp-bpf = Seccomp-BPF (სისტემური გამოძახების გაფილტვრა)
 has-seccomp-tsync = Seccomp ნაკადის სინქრონიზაცია
 has-user-namespaces = მომხმარებლის სახელის სივრცეები
 has-privileged-user-namespaces = მომხმარებლის სახელის სივრცეები პრივილეგირებული პროცესებისთვის
 can-sandbox-content = შიგთავსის პროცესის გამიჯვნა
-can-sandbox-media = მედია მოდულის გამიჯვნა
+can-sandbox-media = მედიამოდულის გამიჯვნა
 content-sandbox-level = შიგთავსის პროცესის გამიჯვნის დონე
 effective-content-sandbox-level = შიგთავსის პროცესის გამიჯვნის ეფექტიანი დონე
 content-win32k-lockdown-state = Win32k შეზღუდვის მდგომარეობა, შიგთავსის პროცესისთვის
+support-sandbox-gpu-level = გრაფიკული დამუშავების გამიჯვნის დონე
 sandbox-proc-type-content = შიგთავსი
 sandbox-proc-type-file = ფაილის შიგთავსი
 sandbox-proc-type-media-plugin = მედიის მოდული
 sandbox-proc-type-data-decoder = მონაცემთა გამშიფრავი
-
 startup-cache-title = გაშვების მარაგი
 startup-cache-disk-cache-path = დისკის მარაგის მისამართი
 startup-cache-ignore-disk-cache = დისკის მარაგის უგულებელყოფა
 startup-cache-found-disk-cache-on-init = ნაპოვნია დისკის მარაგი Init-ზე
 startup-cache-wrote-to-disk-cache = ჩაწერილია დისკის მარაგში
-
 launcher-process-status-0 = ჩართულია
 launcher-process-status-1 = გამორთულია ხარვეზის გამო
 launcher-process-status-2 = გამორთულია ძალით
 launcher-process-status-unknown = უცნობი მდგომარეობა
-
 # Variables
 # $remoteWindows (integer) - Number of remote windows
 # $totalWindows (integer) - Number of total windows
@@ -356,7 +346,6 @@ fission-status-enabled-by-user-pref = ჩართული მომხმა�
 fission-status-disabled-by-user-pref = გამორთული მომხმარებლის მიერ
 fission-status-disabled-by-e10s-other = E10s გამორთული
 fission-status-enabled-by-rollout = ჩართულია თანდათანობითი დანერგვით
-
 async-pan-zoom = ასინქრონული პანორამირება/ზომის ცვლილება
 apz-none = არაა
 wheel-enabled = რგოლით შეყვანა ჩართულია
@@ -382,7 +371,7 @@ policies-error = შეცდომა
 
 support-printing-title = ამობეჭდვა
 support-printing-troubleshoot = პრობლემის აღმოფხვრა
-support-printing-clear-settings-button = ამობეჭდვის შენახული პარამეტრების გასუფთავება
+support-printing-clear-settings-button = ამობეჭდვის დამახსოვრებული პარამეტრების გასუფთავება
 support-printing-modified-settings = ამობეჭდვის შეცვლილი პარამეტრები
 support-printing-prefs-name = სახელი
 support-printing-prefs-value = მნიშვნელობა
@@ -393,7 +382,6 @@ support-remote-experiments-title = დაშორებული კვლე�
 support-remote-experiments-name = სახელი
 support-remote-experiments-branch = კვლევის განშტოება
 support-remote-experiments-see-about-studies = ვრცლად იხილეთ <a data-l10n-name="support-about-studies-link">about:studies</a>, აგრეთვე გაეცანით, თუ როგორ შეგიძლიათ გამორთოთ ცალკეული კვლევა ან როგორ გამოთიშოთ { -brand-short-name } ამგვარი კვლევებიდან სამომავლოდ.
-
 support-remote-features-title = დაშორებული შესაძლებლობები
 support-remote-features-name = სახელი
 support-remote-features-status = მდგომარეობა

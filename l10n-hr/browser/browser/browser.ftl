@@ -38,11 +38,47 @@ browser-main-window-mac =
     .data-title-private = { -brand-full-name } - (Privatno pregledavanje)
     .data-content-title-default = { $content-title }
     .data-content-title-private = { $content-title } - (Privatno pregledavanje)
+# These are the default window titles everywhere except macOS. The first two
+# attributes are used when the web content opened has no title:
+#
+# default - "Mozilla Firefox"
+# private - "Mozilla Firefox (Private Browsing)"
+#
+# The last two are for use when there *is* a content title.
+# Variables:
+#  $content-title (String): the title of the web content.
+browser-main-window-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = { -brand-full-name } privatno pregledavanje
+    .data-content-title-default = { $content-title } – { -brand-full-name }
+    .data-content-title-private = { $content-title } – { -brand-full-name } privatno pregledavanje
+# These are the default window titles on macOS. The first two are for use when
+# there is no content title:
+#
+# "default" - "Mozilla Firefox"
+# "private" - "Mozilla Firefox — (Private Browsing)"
+#
+# The last two are for use when there *is* a content title.
+# Do not use the brand name in the last two attributes, as we do on non-macOS.
+#
+# Also note the other subtle difference here: we use a `-` to separate the
+# brand name from `(Private Browsing)`, which does not happen on other OSes.
+#
+# Variables:
+#  $content-title (String): the title of the web content.
+browser-main-window-mac-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = { -brand-full-name } – privatno pregledavanje
+    .data-content-title-default = { $content-title }
+    .data-content-title-private = { $content-title } – privatno pregledavanje
 # This gets set as the initial title, and is overridden as soon as we start
 # updating the titlebar based on loaded tabs or private browsing state.
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
+# The non-variable portion of this MUST match the translation of
+# "PRIVATE_BROWSING_SHORTCUT_TITLE" in custom.properties
+private-browsing-shortcut-text-2 = { -brand-shortcut-name } privatno pregledavanje
 
 ##
 
@@ -118,6 +154,7 @@ urlbar-tabtosearch-onboard = Odaberi ovaj prečac za brže pronalaženje onoga �
 urlbar-search-mode-bookmarks = Zabilješke
 urlbar-search-mode-tabs = Kartice
 urlbar-search-mode-history = Povijest
+urlbar-search-mode-actions = Radnje
 
 ##
 
@@ -160,6 +197,12 @@ page-action-manage-extension =
     .label = Upravljaj proširenjem …
 page-action-remove-extension =
     .label = Ukloni porširenje
+page-action-manage-extension2 =
+    .label = Upravljaj proširenjem …
+    .accesskey = e
+page-action-remove-extension2 =
+    .label = Ukloni proširenje
+    .accesskey = l
 
 ## Auto-hide Context Menu
 
@@ -218,11 +261,61 @@ search-one-offs-tabs =
     .tooltiptext = Kartice ({ $restrict })
 search-one-offs-history =
     .tooltiptext = Povijest ({ $restrict })
+search-one-offs-actions =
+    .tooltiptext = Radnje ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
+# Opens the about:addons page in the home / recommendations section
+quickactions-addons = Pregledaj dodatke
+quickactions-cmd-addons2 = dodaci
+# Opens the bookmarks library window
+quickactions-bookmarks = Pogledaj zabilješke
+quickactions-cmd-bookmarks = zabilješke
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = Obriši povijest
+quickactions-cmd-clearhistory = obriši povijest
+# Opens about:downloads page
+quickactions-downloads = Otvori preuzimanja
+quickactions-cmd-downloads = preuzimanja
+# Opens about:addons page in the extensions section
+quickactions-extensions = Upravljaj proširenjima
+quickactions-cmd-extensions = proširenja
+# Opens the devtools web inspector
+quickactions-inspector = Otvori inspektora
+quickactions-cmd-inspector = inspektor, programerski alati
+# Opens about:logins
+quickactions-logins = Pogledaj prijave
+quickactions-cmd-logins = prijave, lozinke
+# Opens about:addons page in the plugins section
+quickactions-plugins = Upravljaj priključcima
+quickactions-cmd-plugins = priključci
+# Opens the print dialog
+quickactions-print = Ispis
+quickactions-cmd-print = ispis
+# Restarts the browser
+quickactions-restart = Ponovo pokreni { -brand-short-name }
+quickactions-cmd-restart = ponovo pokreni
+# Opens the screenshot tool
+quickactions-screenshot2 = Snimi ekran
+quickactions-cmd-screenshot = snimka ekrana
+# Opens about:preferences
+quickactions-settings = Otvori postavke
+quickactions-cmd-settings = postavke, osobne postavke, opcije
+# Opens about:addons page in the themes section
+quickactions-themes = Upravljaj temama
+quickactions-cmd-themes = teme
+# Opens a SUMO article explaining how to update the browser
+quickactions-update = Aktualiziraj { -brand-short-name }
+quickactions-cmd-update = aktualiziraj
+# Opens the view-source UI with current pages source
+quickactions-viewsource = Pogledaj izvorni kod
+quickactions-cmd-viewsource = pogledaj izvorni kod, izvorni kod
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Saznaj više o brzim radnjama
 
 ## Bookmark Panel
 
@@ -411,6 +504,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = Kako biste koristili F12 prečicu, prvo otvorite DevTools putem izbornika Web Developer.
+enable-devtools-popup-description2 = Za korištenje prečaca F12 najprije otvori programerske alate putem izbornika „Alati”.
 
 ## URL Bar
 
@@ -446,6 +540,10 @@ urlbar-placeholder-search-mode-other-history =
 urlbar-placeholder-search-mode-other-tabs =
     .placeholder = Upiši tražene pojmove
     .aria-label = Pretraži kartice
+# This placeholder is used when searching quick actions.
+urlbar-placeholder-search-mode-other-actions =
+    .placeholder = Upiši tražene pojmove
+    .aria-label = Traži radnje
 # Variables
 #  $name (String): the name of the user's default search engine
 urlbar-placeholder-with-name =
@@ -521,6 +619,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = Pretraži zabilješke
 urlbar-result-action-search-history = Pretraži povijest
 urlbar-result-action-search-tabs = Pretraži kartice
+urlbar-result-action-search-actions = Traži radnje
 
 ## Labels shown above groups of urlbar results
 
@@ -534,6 +633,18 @@ urlbar-group-firefox-suggest =
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = { $engine } prijedlozi
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = Brze radnje
+
+## Reader View toolbar buttons
+
+# This should match menu-view-enter-readerview in menubar.ftl
+reader-view-enter-button =
+    .aria-label = Otvori prikaz čitača
+# This should match menu-view-close-readerview in menubar.ftl
+reader-view-close-button =
+    .aria-label = Zatvori prikaz čitača
 
 ## Full Screen and Pointer Lock UI
 
@@ -554,6 +665,10 @@ pointerlock-warning-no-domain = Ovaj dokument ima kontrolu nad pokazivačem. Pri
 ## Subframe crash notification
 
 crashed-subframe-message = <strong>Dio ove stranice se srušio.</strong> Da bi { -brand-product-name } znao za ovu grešku i ispravio je, pošalji izvješće.
+# The string for crashed-subframe-title.title should match crashed-subframe-message,
+# but without any markup.
+crashed-subframe-title =
+    .title = Dio ove stranice se ne može prikazati. Obavijesti { -brand-product-name } o ovom problemu i pošalji izvještaj kako bi se problem što brže ispravio.
 crashed-subframe-learnmore-link =
     .value = Saznaj više
 crashed-subframe-submit =
@@ -605,6 +720,8 @@ bookmarks-tools =
     .label = Alatna traka zabilješki
 bookmarks-bookmark-edit-panel =
     .label = Uredi ovu zabilješku
+bookmarks-subview-edit-bookmark =
+    .label = Uredi ovu zabilješku …
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -621,6 +738,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = Zabilježi trenutnu karticu
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = Zabilježi trenutačnu karticu …
 
 ## Library Panel items
 
@@ -725,6 +845,9 @@ popups-infobar-block =
 popups-infobar-dont-show-message =
     .label = Ne prikazuj ovu poruku kod blokiranja skočnih prozora
     .accesskey = v
+edit-popup-settings =
+    .label = Upravljaj postavkama skočnih prozora …
+    .accesskey = U
 picture-in-picture-hide-toggle =
     .label = Sakrij prekidač za slika-u-sliku
     .accesskey = S
@@ -732,6 +855,12 @@ picture-in-picture-hide-toggle =
 ## Since the default position for PiP controls does not change for RTL layout,
 ## right-to-left languages should use "Left" and "Right" as in the English strings,
 
+picture-in-picture-move-toggle-right =
+    .label = Premjesti preklopnik za slika-u-slici na desnu stranu
+    .accesskey = d
+picture-in-picture-move-toggle-left =
+    .label = Premjesti preklopnik za slika-u-slici na lijevu stranu
+    .accesskey = l
 
 ##
 

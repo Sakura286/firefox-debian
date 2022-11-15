@@ -1,9 +1,5 @@
 fixes/Allow-.js-preference-files-to-set-locked-prefs-with-.patch
-fixes/Bug-1792158-Restrict-SIMD_avx2-to-AMD64-r-stransky.patch
-fixes/Bug-1789560-Do-not-define-unused-float_t-type-in-fdl.patch
-fixes/Bug-1792159-Add-missing-includes-to-AtomicOperations.patch
 fixes/Bug-1795993-Fix-webrtc-FTBFS-from-missing-sse2-flags.patch
-fixes/Bug-1791275-Don-t-build-libav-with-sysctl-on-Unix-AA.patch
 porting/Add-xptcall-support-for-SH4-processors.patch
 porting/NSS-Fix-FTBFS-on-Hurd-because-of-MAXPATHLEN.patch
 porting/Use-NEON_FLAGS-instead-of-VPX_ASFLAGS-for-libaom-neo.patch

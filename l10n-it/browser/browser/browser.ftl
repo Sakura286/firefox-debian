@@ -53,7 +53,6 @@ browser-main-window-mac-window-titles =
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
-private-browsing-shortcut-text = { -brand-short-name } – Navigazione anonima
 private-browsing-shortcut-text-2 = { -brand-shortcut-name } – Navigazione anonima
 
 ##
@@ -111,7 +110,7 @@ urlbar-addons-notification-anchor =
     .tooltiptext = Apri il pannello con il messaggio di installazione componente aggiuntivo
 urlbar-tip-help-icon =
     .title = Ottieni assistenza
-urlbar-search-tips-confirm = OK, tutto chiaro
+urlbar-search-tips-confirm = OK
 urlbar-tip-icon-description =
     .alt = Suggerimento:
 
@@ -246,7 +245,6 @@ search-one-offs-actions =
 ## the action.
 
 quickactions-addons = Visualizza componenti aggiuntivi
-quickactions-cmd-addons = componenti aggiuntivi, estensioni, temi
 quickactions-cmd-addons2 = componenti aggiuntivi
 quickactions-bookmarks = Visualizza segnalibri
 quickactions-cmd-bookmarks = segnalibri
@@ -594,6 +592,15 @@ urlbar-group-search-suggestions =
 # A label shown above Quick Actions in the urlbar results.
 urlbar-group-quickactions =
     .label = Azioni rapide
+
+## Reader View toolbar buttons
+
+# This should match menu-view-enter-readerview in menubar.ftl
+reader-view-enter-button =
+    .aria-label = Attiva Modalità lettura
+# This should match menu-view-close-readerview in menubar.ftl
+reader-view-close-button =
+    .aria-label = Chiudi Modalità lettura
 
 ## Full Screen and Pointer Lock UI
 

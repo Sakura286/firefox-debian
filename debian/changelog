@@ -1,3 +1,20 @@
+firefox (107.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2022-47, also known as:
+    CVE-2022-45403, CVE-2022-45404, CVE-2022-45405, CVE-2022-45406,
+    CVE-2022-45407, CVE-2022-45408, CVE-2022-45409, CVE-2022-45410,
+    CVE-2022-45411, CVE-2022-45412, CVE-2022-40674, CVE-2022-45415,
+    CVE-2022-45416, CVE-2022-45417, CVE-2022-45418, CVE-2022-45419,
+    CVE-2022-45420, CVE-2022-45421.
+
+  * debian/rules:
+    - Use internal libevent on buster.
+    - Invoke python with PYTHONDONTWRITEBYTECODE instead of -B.
+  * debian/control*: Bump nss build dependency.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 16 Nov 2022 08:10:27 +0900
+
 firefox (106.0.5-1) unstable; urgency=medium
 
   * New upstream release.

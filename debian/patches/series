@@ -1,4 +1,6 @@
 fixes/Allow-.js-preference-files-to-set-locked-prefs-with-.patch
+fixes/Bug-1782988-Avoid-build-bustage-when-building-agains.patch
+fixes/Bug-1782988-Fix-use-of-arc4random_buf-use-in-ping.cp.patch
 porting/Add-xptcall-support-for-SH4-processors.patch
 porting/NSS-Fix-FTBFS-on-Hurd-because-of-MAXPATHLEN.patch
 porting/Use-NEON_FLAGS-instead-of-VPX_ASFLAGS-for-libaom-neo.patch

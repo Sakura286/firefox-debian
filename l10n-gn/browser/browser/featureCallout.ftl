@@ -30,3 +30,16 @@ callout-firefox-view-colorways-reminder-subtitle = Embosa’y ne kundahára ipor
 continuous-onboarding-firefox-view-tab-pickup-title = Emyatyrõve ne ñeikundaha tendayke poravopyrã ndive
 continuous-onboarding-firefox-view-tab-pickup-subtitle = Eike tendayke ijurujávape oimeraẽva mba’e’oka guive. Avei, embojuehe techaukaha, ñe’ẽñemi ha hetave.
 continuous-onboarding-firefox-view-tab-pickup-primary-button-label = Eñepyrũ
+
+## PDF.js Feature Tour Strings
+
+callout-pdfjs-edit-title = Embosako’i PDFs ore moñe’ẽrã rembipuru ndive
+callout-pdfjs-edit-body-a = Ahai myanyhẽhápe, embojuaju jehaipy térã eike { -brand-short-name }-pe.
+callout-pdfjs-edit-body-b = Anive eheka ñanduti reigua mbosako’ihápe. Ehai myanyhẽhápe, embojuaju ne remaiandu térã eñe’ẽ { -brand-short-name } ndivete.
+callout-pdfjs-edit-button = Upeigua
+callout-pdfjs-draw-title = Emboheraguapy kuatiaite ore ra’ãngaapoha rembipuru ndive
+# “Mark up” refers to the process of “annotating” or adding free hand text or diagramming to the document.
+callout-pdfjs-draw-body-a = Ehai PDFs marandurendápe ha eñongatu moambuepyre.
+# “Mark up” refers to the process of “annotating” or adding free hand text or diagramming to the document.
+callout-pdfjs-draw-body-b = Anive embokuatia ha emoha’ãnga. Ehai PDFs marandurendápe ha eñongatu moambuepyre.
+callout-pdfjs-draw-button = ¡Aikumby!

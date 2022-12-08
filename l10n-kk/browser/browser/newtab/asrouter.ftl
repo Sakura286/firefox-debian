@@ -205,6 +205,8 @@ firefoxview-cfr-secondarybutton = Қазір емес
     .accesskey = е
 firefoxview-cfr-header = Жақында жабылған беттерді { -firefoxview-brand-name } арқылы қайтарыңыз
 firefoxview-cfr-body = Сонымен қатар, құрылғылар арасында кедергісіз ауысып, браузеріңізге түрлі-түсті бояу қосыңыз.
+firefoxview-cfr-header-v2 = Тоқтаған жерден жылдам жалғастырыңыз
+firefoxview-cfr-body-v2 = Жақында жабылған беттерді қайтарып алыңыз, сонымен қатар { -firefoxview-brand-name } көмегімен құрылғылар арасында кедергісіз өтіңіз.
 
 ## Firefox View Spotlight
 
@@ -213,3 +215,14 @@ firefoxview-spotlight-promo-title = { -firefoxview-brand-name } өнімін қ�
 firefoxview-spotlight-promo-subtitle = Телефоныңыздағы ашық бетті қалайсыз ба? Оны алыңыз. Сізге жаңа ғана кірген сайт керек пе? Ол { -firefoxview-brand-name } арқылы қайта оралды.
 firefoxview-spotlight-promo-primarybutton = Бұл қалай жұмыс жасайтынын қарау
 firefoxview-spotlight-promo-secondarybutton = Аттап кету
+
+## Colorways expiry reminder CFR
+
+colorways-cfr-primarybutton = Түстер схемасын таңдау
+    .accesskey = т
+# "shades" refers to the different color options available to users in colorways.
+colorways-cfr-body = Браузеріңізді мәдениетті өзгерткен дауыстардан шабыттандырылған { -brand-short-name } эксклюзивті реңктермен бояңыз.
+colorways-cfr-header-28days = Тәуелсіз дауыстар түстер схемаларының мерзімі 16 қаңтарда аяқталады
+colorways-cfr-header-14days = Тәуелсіз дауыстар түстер схемаларының мерзімі екі аптадан кейін аяқталады
+colorways-cfr-header-7days = Тәуелсіз дауыстар түстер схемаларының мерзімі осы аптада аяқталады
+colorways-cfr-header-today = Тәуелсіз дауыстар түстер схемаларының мерзімі бүгін аяқталады

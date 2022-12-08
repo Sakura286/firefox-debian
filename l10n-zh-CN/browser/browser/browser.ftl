@@ -76,6 +76,8 @@ browser-main-window-mac-window-titles =
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
+# The non-variable portion of this MUST match the translation of
+# "PRIVATE_BROWSING_SHORTCUT_TITLE" in custom.properties
 private-browsing-shortcut-text-2 = { -brand-shortcut-name } 隐私浏览
 
 ##
@@ -134,11 +136,14 @@ urlbar-addons-notification-anchor =
 urlbar-tip-help-icon =
     .title = 获取帮助
 urlbar-search-tips-confirm = 好的，明白了
+urlbar-search-tips-confirm-short = 知道了
 # Read out before Urlbar Tip text content so screenreader users know the
 # subsequent text is a tip offered by the browser. It should end in a colon or
 # localized equivalent.
 urlbar-tip-icon-description =
     .alt = 提示：
+urlbar-result-menu-button =
+    .title = 打开菜单
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -147,6 +152,8 @@ urlbar-tip-icon-description =
 
 urlbar-search-tips-onboard = 输入寥寥，搜遍万千：在地址栏就能用 { $engineName } 搜索。
 urlbar-search-tips-redirect-2 = 在地址栏搜索，可以看到 { $engineName } 提供的建议，还有您的相关浏览历史。
+# Make sure to match the name of the Search panel in settings.
+urlbar-search-tips-persist = 搜索向简洁进化，让您的搜索在地址栏更直观。若要改回显示网址，可到设置中的“搜索”切换。
 # Prompts users to use the Urlbar when they are typing in the domain of a
 # search engine, e.g. google.com or amazon.com.
 urlbar-tabtosearch-onboard = 一键直达，高效搜索。
@@ -919,3 +926,18 @@ private-browsing-indicator-label = 隐私浏览
 unified-extensions-button =
     .label = 扩展
     .tooltiptext = 扩展
+
+## Unified extensions button when permission(s) are needed.
+## Note that the new line is intentionally part of the tooltip.
+
+unified-extensions-button-permissions-needed =
+    .label = 扩展
+    .tooltiptext = 扩展所需权限
+
+## Autorefresh blocker
+
+refresh-blocked-refresh-label = { -brand-short-name } 阻止了此页面自动重新载入。
+refresh-blocked-redirect-label = { -brand-short-name } 阻止了此页面自动重定向至其他页面。
+refresh-blocked-allow =
+    .label = 允许
+    .accesskey = A

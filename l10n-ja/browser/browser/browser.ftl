@@ -76,7 +76,6 @@ browser-main-window-mac-window-titles =
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
-
 # The non-variable portion of this MUST match the translation of
 # "PRIVATE_BROWSING_SHORTCUT_TITLE" in custom.properties
 private-browsing-shortcut-text-2 = { -brand-shortcut-name } プライベートブラウジング
@@ -137,11 +136,14 @@ urlbar-addons-notification-anchor =
 urlbar-tip-help-icon =
     .title = ヘルプを表示
 urlbar-search-tips-confirm = 了解しました
+urlbar-search-tips-confirm-short = 了解
 # Read out before Urlbar Tip text content so screenreader users know the
 # subsequent text is a tip offered by the browser. It should end in a colon or
 # localized equivalent.
 urlbar-tip-icon-description =
     .alt = ヒント:
+urlbar-result-menu-button =
+    .title = メニューを開く
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -150,6 +152,8 @@ urlbar-tip-icon-description =
 
 urlbar-search-tips-onboard = 少ない入力でたくさん見つかる: アドレスバーから { $engineName } ですぐ検索します。
 urlbar-search-tips-redirect-2 = アドレスバーで検索を始めると、{ $engineName } からの検索候補と閲覧履歴が表示されます。
+# Make sure to match the name of the Search panel in settings.
+urlbar-search-tips-persist = 検索がシンプルになりました。アドレスバーで具体的な語句を用いて検索してみてください。代わりに URL を表示するには、設定の検索パネルを開いてください。
 # Prompts users to use the Urlbar when they are typing in the domain of a
 # search engine, e.g. google.com or amazon.com.
 urlbar-tabtosearch-onboard = このショートカットを選択すると、より素早く検索できます。
@@ -922,3 +926,11 @@ private-browsing-indicator-label = プライベートブラウジング
 unified-extensions-button =
     .label = 拡張機能
     .tooltiptext = 拡張機能
+
+## Autorefresh blocker
+
+refresh-blocked-refresh-label = このページの自動再読み込みをブロックしました。
+refresh-blocked-redirect-label = このページから他のページへの自動転送をブロックしました。
+refresh-blocked-allow =
+    .label = 許可
+    .accesskey = A

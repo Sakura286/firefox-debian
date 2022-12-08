@@ -76,6 +76,9 @@ browser-main-window-mac-window-titles =
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
+# The non-variable portion of this MUST match the translation of
+# "PRIVATE_BROWSING_SHORTCUT_TITLE" in custom.properties
+private-browsing-shortcut-text-2 = { -brand-shortcut-name } приватно прегледање
 
 ##
 
@@ -133,11 +136,14 @@ urlbar-addons-notification-anchor =
 urlbar-tip-help-icon =
     .title = Потражи помоћ
 urlbar-search-tips-confirm = Разумем
+urlbar-search-tips-confirm-short = Важи
 # Read out before Urlbar Tip text content so screenreader users know the
 # subsequent text is a tip offered by the browser. It should end in a colon or
 # localized equivalent.
 urlbar-tip-icon-description =
     .alt = Савет:
+urlbar-result-menu-button =
+    .title = Отвори мени
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -146,6 +152,8 @@ urlbar-tip-icon-description =
 
 urlbar-search-tips-onboard = Куцајте мање, нађите више: користите претраживач { $engineName } директно из траке за адресу.
 urlbar-search-tips-redirect-2 = Почните да куцате у траци за адресу и приказаће вам се предлози које обезбеђује { $engineName } и историја прегледања.
+# Make sure to match the name of the Search panel in settings.
+urlbar-search-tips-persist = Претраживање је постало лакше. Покушајте да своју претрагу учините конкретнијом у адресној траци. Да прикажете веб адресу, отворите Претрага у подешавањима.
 # Prompts users to use the Urlbar when they are typing in the domain of a
 # search engine, e.g. google.com or amazon.com.
 urlbar-tabtosearch-onboard = Изаберите ову пречицу за бржу претраживање.
@@ -199,11 +207,11 @@ page-action-manage-extension =
 page-action-remove-extension =
     .label = Уклони додатак
 page-action-manage-extension2 =
-    .label = Управљај проширењем…
-    .accesskey = E
+    .label = Управљај додатком…
+    .accesskey = д
 page-action-remove-extension2 =
-    .label = Уклони проширење
-    .accesskey = v
+    .label = Уклони додатак
+    .accesskey = н
 
 ## Auto-hide Context Menu
 
@@ -212,7 +220,7 @@ full-screen-autohide =
     .accesskey = т
 full-screen-exit =
     .label = Обустави приказ преко целог екрана
-    .accesskey = F
+    .accesskey = ц
 
 ## Search Engine selection buttons (one-offs)
 
@@ -284,6 +292,9 @@ quickactions-cmd-downloads = преузимања
 # Opens about:addons page in the extensions section
 quickactions-extensions = Управљај проширењима
 quickactions-cmd-extensions = проширења
+# Opens the devtools web inspector
+quickactions-inspector = Отвори инспектор
+quickactions-cmd-inspector = инспектор, алати за програмере
 # Opens about:logins
 quickactions-logins = Прикажи пријаве
 quickactions-cmd-logins = пријаве, лозинке
@@ -317,6 +328,9 @@ quickactions-cmd-update = ажурирај
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Прикажи изворни код
 quickactions-cmd-viewsource = изворни код
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Сазнајте више о брзим радњама
 
 ## Bookmark Panel
 
@@ -391,7 +405,7 @@ identity-https-only-info-turn-on2 = Укључите режим „Само HTTP
 identity-https-only-info-turn-off2 = Ако страница делује неисправно, можете искључити режим „Само HTTPS” и поново је учитати преко небезбедног HTTP-а.
 identity-https-only-info-no-upgrade = Није могуће надоградити HTTP везу.
 identity-permissions-storage-access-header = Колачићи трећих страна
-identity-permissions-storage-access-hint = Ове стране могу користити вишестраничне колачиће и страничне податке током ваше посете страници.
+identity-permissions-storage-access-hint = Ове стране могу користити колачиће трећих страна и страничне податке током ваше посете страници.
 identity-permissions-storage-access-learn-more = Сазнајте више
 identity-permissions-reload-hint = Можда ћете морати поново учитати страницу да примените промене.
 identity-clear-site-data =
@@ -517,6 +531,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = Да бисте користили пречицу F12, из менија „За веб-програмере” отворите алатке за програмере.
+enable-devtools-popup-description2 = Да бисте користили пречицу F12, из менија „За веб-програмере” отворите алатке за програмере.
 
 ## URL Bar
 
@@ -867,6 +882,12 @@ picture-in-picture-hide-toggle =
 ## Since the default position for PiP controls does not change for RTL layout,
 ## right-to-left languages should use "Left" and "Right" as in the English strings,
 
+picture-in-picture-move-toggle-right =
+    .label = Помери „Слика у слици” прекидач удесно
+    .accesskey = д
+picture-in-picture-move-toggle-left =
+    .label = Помери „Слика у слици” прекидач улево
+    .accesskey = л
 
 ##
 
@@ -928,3 +949,20 @@ private-browsing-indicator-label = Приватно прегледање
 unified-extensions-button =
     .label = Проширења
     .tooltiptext = Проширења
+
+## Unified extensions button when permission(s) are needed.
+## Note that the new line is intentionally part of the tooltip.
+
+unified-extensions-button-permissions-needed =
+    .label = Додаци
+    .tooltiptext =
+        Додаци
+        Потребне су дозволе
+
+## Autorefresh blocker
+
+refresh-blocked-refresh-label = { -brand-short-name } је спречио ову страницу да се аутоматски освежи.
+refresh-blocked-redirect-label = { -brand-short-name } је спречио ову страницу да аутоматски проследи на другу страницу.
+refresh-blocked-allow =
+    .label = Дозволи
+    .accesskey = Д

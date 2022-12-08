@@ -136,11 +136,14 @@ urlbar-addons-notification-anchor =
 urlbar-tip-help-icon =
     .title = Pomoc wobstarać
 urlbar-search-tips-confirm = W porjadku, sym zrozumił
+urlbar-search-tips-confirm-short = Sym zrozumił
 # Read out before Urlbar Tip text content so screenreader users know the
 # subsequent text is a tip offered by the browser. It should end in a colon or
 # localized equivalent.
 urlbar-tip-icon-description =
     .alt = Pokiw:
+urlbar-result-menu-button =
+    .title = Meni wočinić
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -936,3 +939,11 @@ private-browsing-indicator-label = Priwatny modus
 unified-extensions-button =
     .label = Rozšěrjenja
     .tooltiptext = Rozšěrjenja
+
+## Autorefresh blocker
+
+refresh-blocked-refresh-label = { -brand-short-name } je tutu stronu při awtomatiskim znowačitanju haćił.
+refresh-blocked-redirect-label = { -brand-short-name } je tutu stronu při awtomatiskim dalesposrědkowanju k druhej stronje haćił.
+refresh-blocked-allow =
+    .label = Dowolić
+    .accesskey = l

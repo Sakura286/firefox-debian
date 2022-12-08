@@ -184,12 +184,15 @@ preferences-web-appearance-header = Dukje sajti
 preferences-web-appearance-description = Disa sajte e përshtatin skemën e ngjyrave të tyre bazuar në parapëlqimet tuaja. Zgjidhni cilën skemë ngjyre do të donit të përdoret për këto sajte.
 preferences-web-appearance-choice-browser = Temë { -brand-short-name }-i
 preferences-web-appearance-choice-system = Temë sistemi
+preferences-web-appearance-choice-auto = Vetvetiu
 preferences-web-appearance-choice-light = E çelët
 preferences-web-appearance-choice-dark = E errët
 preferences-web-appearance-choice-tooltip-browser =
     .title = Përputhini rregullimet tuaja të temës së { -brand-short-name }-it për sfonde dhe lëndë sajtesh.
 preferences-web-appearance-choice-tooltip-system =
     .title = Përputhini rregullimet tuaja të sistemit për sfonde dhe lëndë sajtesh.
+preferences-web-appearance-choice-tooltip-auto =
+    .title = Bëni të ndryshojnë vetvetiu sfonde dhe lëndë sajti, bazuar në rregullimet e sistemit tuaj dhe temën e { -brand-short-name }-it.
 preferences-web-appearance-choice-tooltip-light =
     .title = Përdorni një pamje të çelët për sfonde dhe lëndë sajtesh.
 preferences-web-appearance-choice-tooltip-dark =
@@ -198,6 +201,8 @@ preferences-web-appearance-choice-input-browser =
     .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
 preferences-web-appearance-choice-input-system =
     .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
+preferences-web-appearance-choice-input-auto =
+    .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
     .aria-description = { preferences-web-appearance-choice-tooltip-light.title }
 preferences-web-appearance-choice-input-dark =
@@ -354,6 +359,13 @@ applications-use-os-default-label =
 
 ##
 
+applications-handle-new-file-types-description = Ç'duhet të bëjë { -brand-short-name }-i me kartelat e tjera?
+applications-save-for-new-types =
+    .label = Ruaji kartelat
+    .accesskey = R
+applications-ask-before-handling =
+    .label = Pyet në të hapen apo të ruhen kartelat
+    .accesskey = P
 drm-content-header = Lëndë nën Digital Rights Management (DRM)
 play-drm-content =
     .label = Luaj lëndë të kontrolluar nga DRM
@@ -483,6 +495,8 @@ home-restore-defaults =
 # while "Home" and "(Default)" can be localized.
 home-mode-choice-default =
     .label = Kreu i Firefox-it (Parazgjedhje)
+home-mode-choice-default-fx =
+    .label = { -firefox-home-brand-name } (Parazgjedhje)
 home-mode-choice-custom =
     .label = URL Vetjake…
 home-mode-choice-blank =
@@ -508,6 +522,8 @@ choose-bookmark =
 
 home-prefs-content-header = Lëndë Firefox Home
 home-prefs-content-description = Zgjidhni ç’lëndë doni në skenën tuaj Firefox.
+home-prefs-content-header2 = Lëndë { -firefox-home-brand-name }
+home-prefs-content-description2 = Zgjidhni ç’lëndë doni në skenën tuaj { -firefox-home-brand-name }.
 home-prefs-search-header =
     .label = Kërkim Web
 home-prefs-shortcuts-header =
@@ -528,6 +544,8 @@ home-prefs-recommended-by-description-new = Lëndë e jashtëzakonshme, në kujd
 home-prefs-recommended-by-learn-more = Si funksionon
 home-prefs-recommended-by-option-sponsored-stories =
     .label = Histori të Sponsorizuara
+home-prefs-recommended-by-option-recent-saves =
+    .label = Shfaq të Ruajturat Së Fundi
 home-prefs-highlights-option-visited-pages =
     .label = Faqe të Vizituara
 home-prefs-highlights-options-bookmarks =
@@ -574,6 +592,11 @@ search-suggestions-option =
 search-show-suggestions-url-bar-option =
     .label = Shfaq sugjerime kërkimi te përfundimet në shtyllë adresash
     .accesskey = q
+# With this option enabled, on the search results page
+# the URL will be replaced by the search terms in the address bar
+# when using the current default search engine.
+search-show-search-term-option =
+    .label = Shfaq terma kërkimi, në vend se URL, te faqe përfundimesh nga motori parazgjedhje i kërkimeve
 # This string describes what the user will observe when the system
 # prioritizes search suggestions over browsing history in the results
 # that extend down from the address bar. In the original English string,
@@ -925,7 +948,11 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = Motorë kërkimesh
     .accesskey = k
+addressbar-locbar-quickactions-option =
+    .label = Veprime të shpejta
+    .accesskey = V
 addressbar-suggestions-settings = Ndryshoni parapëlqimet mbi sugjerime nga motorë kërkimi
+addressbar-quickactions-learn-more = Mësoni më tepër
 
 ## Privacy Section - Content Blocking
 
@@ -974,6 +1001,7 @@ content-blocking-etp-standard-tcp-rollout-checkbox =
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Mbrojtja Tërësore Nga Cookie-t i mban “cookies” te sajti ku gjendeni, që gjurmuesit të mos i përdorin dot për t’ju ndjekur nga një saj te tjetri.
 content-blocking-etp-standard-tcp-rollout-learn-more = Mësoni më tepër
+content-blocking-etp-standard-tcp-title = Përfshin Mbrojtje Tërësore Nga Cookie-t, veçoria jonë më e fuqishme ndonjëherë për mbrojtje
 content-blocking-warning-title = Kini mendjen!
 content-blocking-and-isolating-etp-warning-description-2 = Ky rregullim mund të sjellë mosshfaqje të lëndës ose funksionim jo të saktë në disa sajte. Nëse një sajt duket i dëmtuar, mund të doni të çaktivizoni mbrojtjen nga gjurmimet për atë saj, që të ngarkohet krejt lënda.
 content-blocking-warning-learn-how = Mësoni se si
@@ -1081,6 +1109,12 @@ addon-recommendations-link = Mësoni më tepër
 collection-health-report-disabled = Raportimi i të dhënave është i çaktivizuar për këtë formësim montimi
 collection-backlogged-crash-reports-with-link = Lejojeni { -brand-short-name }-in të dërgojë raporte vithisjesh të mëparshme në emrin tuaj <a data-l10n-name="crash-reports-link">Mësoni më tepër</a>
     .accesskey = c
+privacy-segmentation-section-header = Veçori të reja që thellojnë shfletimin tuaj
+privacy-segmentation-section-description = Kur ofrojmë veçori që përdorin të dhënat tuaja për t’ju dhënë ju një punim më personal:
+privacy-segmentation-radio-off =
+    .label = Përdorni rekomandime { -brand-product-name }-i
+privacy-segmentation-radio-on =
+    .label = Shfaq të dhëna të hollësishme
 
 ## Privacy Section - Security
 ##

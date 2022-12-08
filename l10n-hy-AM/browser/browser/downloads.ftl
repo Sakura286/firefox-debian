@@ -123,6 +123,8 @@ downloads-open-file =
 ##   $minutes (number) - Amount of minutes till the file opens.
 
 downloading-file-opens-in-some-time = Կբացի ավարտելուց հետո…
+downloading-file-opens-in-some-time-2 =
+    .value = Կբացի ավարտելուց հետո…
 downloading-file-click-to-open =
     .value = Բացել ավարտելուց հետո
 
@@ -165,3 +167,12 @@ downloads-list-empty =
 # This string is shown when there are no items in the Downloads Panel.
 downloads-panel-empty =
     .value = Չկան ներբեռնումներ այս աշխատաշրջանում:
+
+## Download errors
+
+downloads-error-alert-title = Բեռնման Սխալ
+# Line breaks in this message are meaningful, and should be maintained.
+downloads-error-generic =
+    Բեռնումը չի կարող պահպանվել անհայտ վթարի պատճառով:
+    
+    Կրկին փորձեք:

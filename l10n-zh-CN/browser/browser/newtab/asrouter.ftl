@@ -203,6 +203,8 @@ firefoxview-cfr-secondarybutton = 暂时不要
     .accesskey = N
 firefoxview-cfr-header = 通过 { -firefoxview-brand-name } 找回最近关闭的标签页
 firefoxview-cfr-body = 享受设备间无缝切换，还能为浏览器添一分色彩。
+firefoxview-cfr-header-v2 = 快速从上次看到的地方继续浏览
+firefoxview-cfr-body-v2 = 通过 { -firefoxview-brand-name } 重新打开最近关闭的标签页，还能在设备间无缝切换。
 
 ## Firefox View Spotlight
 
@@ -211,3 +213,14 @@ firefoxview-spotlight-promo-title = 邂逅 { -firefoxview-brand-name }
 firefoxview-spotlight-promo-subtitle = 想要把标签页传到手机上？嘿，接稳了！还想重新打开刚浏览过的那个网页？瞧，回来了！这就是 { -firefoxview-brand-name } 带来的精彩功能。
 firefoxview-spotlight-promo-primarybutton = 看看怎么用
 firefoxview-spotlight-promo-secondarybutton = 跳过
+
+## Colorways expiry reminder CFR
+
+colorways-cfr-primarybutton = 选择配色
+    .accesskey = C
+# "shades" refers to the different color options available to users in colorways.
+colorways-cfr-body = 换上灵感来自“凡人之声，文化之味”的 { -brand-short-name } 独家配色，焕新您的浏览器外观。
+colorways-cfr-header-28days = “凡人之声”配色有效期至1月16日
+colorways-cfr-header-14days = “凡人之声”配色两周后到期
+colorways-cfr-header-7days = “凡人之声”配色本周到期
+colorways-cfr-header-today = “凡人之声”配色今日到期

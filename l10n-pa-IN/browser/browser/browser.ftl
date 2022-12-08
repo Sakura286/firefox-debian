@@ -931,3 +931,11 @@ private-browsing-indicator-label = ਪ੍ਰਾਈਵੇਟ ਬਰਾਊਜ਼�
 unified-extensions-button =
     .label = ਇਕਟੈਨਸ਼ਨਾਂ
     .tooltiptext = ਇਕਟੈਨਸ਼ਨਾਂ
+
+## Autorefresh blocker
+
+refresh-blocked-refresh-label = { -brand-short-name } ਨੇ ਇਸ ਸਫ਼ੇ ਨੂੰ ਆਟੋਮੈਟਿਕ ਹੀ ਮੁੜ-ਲੋਡ ਕਰਨ ਤੋਂ ਰੋਕ ਦਿੱਤਾ ਹੈ।
+refresh-blocked-redirect-label = { -brand-short-name } ਨੇ ਇਸ ਸਫ਼ੇ ਨੂੰ ਹੋਰ ਸਫ਼ੇ ਲਈ ਆਟੋਮੈਟਿਕ ਹੀ ਮੁੜ-ਡਿਰੈਕਟ ਕਰਨ ਤੋਂ ਰੋਕ ਦਿੱਤਾ ਹੈ।
+refresh-blocked-allow =
+    .label = ਮਨਜ਼ੂਰ
+    .accesskey = A

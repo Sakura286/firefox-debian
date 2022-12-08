@@ -208,6 +208,8 @@ firefoxview-cfr-secondarybutton = Non ora
     .accesskey = N
 firefoxview-cfr-header = Re-obtene le schedas claudite recentemente con { -firefoxview-brand-name }
 firefoxview-cfr-body = In ultra, salta sin problemas inter apparatos e adde un tocco de color a tu navigator.
+firefoxview-cfr-header-v2 = Rapidemente reprende de ubi tu lassava
+firefoxview-cfr-body-v2 = Reobtene le schedas claudite recentemente, plus salta sin problemas inter apparatos con { -firefoxview-brand-name }.
 
 ## Firefox View Spotlight
 
@@ -216,3 +218,14 @@ firefoxview-spotlight-promo-title = Nos te presenta { -firefoxview-brand-name }
 firefoxview-spotlight-promo-subtitle = Vole tu transferer ille scheda aperte a tu telephono? Prende lo. Ha tu besonio de ille sito que tu ha justo ora visitate? Puf, es de retorno con { -firefoxview-brand-name }.
 firefoxview-spotlight-promo-primarybutton = Vider como functiona
 firefoxview-spotlight-promo-secondarybutton = Saltar
+
+## Colorways expiry reminder CFR
+
+colorways-cfr-primarybutton = Elige combination de colores
+    .accesskey = E
+# "shades" refers to the different color options available to users in colorways.
+colorways-cfr-body = Colora tu navigator con exclusive tonalitates de { -brand-short-name } inspirate per voces que cambiava le cultura.
+colorways-cfr-header-28days = Le combinationes de colores Independent Voices expira le 16 de januario
+colorways-cfr-header-14days = Le combinationes de colores Independent Voices expira in duo septimanas
+colorways-cfr-header-7days = Le combinationes de colores Independent Voices expira iste septimana
+colorways-cfr-header-today = Le combinationes de colores Independent Voices expira hodie

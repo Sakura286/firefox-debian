@@ -55,6 +55,8 @@ firefoxview-mobile-confirmation-description = ახლა კი შეგი�
 firefoxview-closed-tabs-title = ბოლოს დახურული
 firefoxview-closed-tabs-description2 = კვლავ გახსენით დახურული გვერდები ამ ფანჯრიდანვე.
 firefoxview-closed-tabs-placeholder = <strong>ბოლოს დახურული ჩანართები არაა</strong><br/>ნუ შეგეშინდებათ დახურული ჩანართების დაკარგვის. ყოველთვის შეძლებთ აღადგინოთ აქედან.
+firefoxview-closed-tabs-placeholder-header = ბოლოს დახურული ჩანართები არაა
+firefoxview-closed-tabs-placeholder-body = როდესაც დახურავთ ჩანართს ამ ფანჯარაში, შეგიძლიათ დააბრუნოთ აქედან.
 # refers to the last tab that was used
 firefoxview-pickup-tabs-badge = ბოლოს მოქმედი
 # Variables:
@@ -69,6 +71,8 @@ firefoxview-change-colorway-button = შეფერილობის შეც
 #  $collection (String): Colorway Collection name
 firefoxview-colorway-description = { $intensity } · { $collection }
 firefoxview-synced-tabs-placeholder = <strong>ჯერ არაფერია სანახავი</strong><br/>შემდეგ ჯერზე გამოიყენეთ { -brand-product-name } სხვა მოწყობილობაზე გვერდის მონასახულებლად და ჯადოსნურად გადმოვა აქაც.
+firefoxview-synced-tabs-placeholder-header = ჯერ არაფერია სანახავი
+firefoxview-synced-tabs-placeholder-body = შემდეგ ჯერზე, როცა { -brand-product-name } გახსნის რამე გვერდს სხვა მოწყობილობაზე, ჯადოსნურად გაჩნდება აქ.
 firefoxview-collapse-button-show =
     .title = გამოჩენა
 firefoxview-collapse-button-hide =

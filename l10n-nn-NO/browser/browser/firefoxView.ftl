@@ -55,6 +55,7 @@ firefoxview-mobile-confirmation-description = No kan du hente { -brand-product-n
 firefoxview-closed-tabs-title = Nyleg attlatne
 firefoxview-closed-tabs-description2 = Opne på nytt sider du har late att i dette vindauget.
 firefoxview-closed-tabs-placeholder = <strong>Ingen nylege attlatne sider</strong><br/>Frykt ikkje å miste ei attlaten fane igjen. Du kan alltids hente henne her.
+firefoxview-closed-tabs-placeholder-header = Ingen nyleg attlatne faner
 # refers to the last tab that was used
 firefoxview-pickup-tabs-badge = Sist aktiv
 # Variables:
@@ -69,6 +70,7 @@ firefoxview-change-colorway-button = Endre fargesamansetjing
 #  $collection (String): Colorway Collection name
 firefoxview-colorway-description = { $intensity } · { $collection }
 firefoxview-synced-tabs-placeholder = <strong>Ingenting å sjå enno</strong><br/>Neste gong du opnar ei side i { -brand-product-name } på ei anna eining, får du på magisk vis tilgang til henne her.
+firefoxview-synced-tabs-placeholder-header = Ingenting å sjå enno
 firefoxview-collapse-button-show =
     .title = Vis liste
 firefoxview-collapse-button-hide =

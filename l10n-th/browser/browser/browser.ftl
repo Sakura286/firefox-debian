@@ -76,6 +76,8 @@ browser-main-window-mac-window-titles =
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
+# The non-variable portion of this MUST match the translation of
+# "PRIVATE_BROWSING_SHORTCUT_TITLE" in custom.properties
 private-browsing-shortcut-text-2 = การเรียกดูแบบส่วนตัวของ { -brand-shortcut-name }
 
 ##
@@ -134,11 +136,14 @@ urlbar-addons-notification-anchor =
 urlbar-tip-help-icon =
     .title = รับความช่วยเหลือ
 urlbar-search-tips-confirm = ตกลง เข้าใจแล้ว
+urlbar-search-tips-confirm-short = เข้าใจแล้ว
 # Read out before Urlbar Tip text content so screenreader users know the
 # subsequent text is a tip offered by the browser. It should end in a colon or
 # localized equivalent.
 urlbar-tip-icon-description =
     .alt = เคล็ดลับ:
+urlbar-result-menu-button =
+    .title = เปิดเมนู
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -313,8 +318,8 @@ quickactions-cmd-screenshot = ภาพหน้าจอ
 quickactions-settings = เปิดการตั้งค่า
 quickactions-cmd-settings = การตั้งค่า ค่ากำหนด ตัวเลือก
 # Opens about:addons page in the themes section
-quickactions-themes = จัดการชุดตกแต่ง
-quickactions-cmd-themes = ชุดตกแต่ง
+quickactions-themes = จัดการธีม
+quickactions-cmd-themes = ธีม
 # Opens a SUMO article explaining how to update the browser
 quickactions-update = ปรับปรุง { -brand-short-name }
 quickactions-cmd-update = อัปเดต
@@ -763,8 +768,8 @@ repair-text-encoding-button =
 # Variables:
 #  $shortcut (String): keyboard shortcut to open the add-ons manager
 toolbar-addons-themes-button =
-    .label = ส่วนเสริมและชุดตกแต่ง
-    .tooltiptext = จัดการส่วนเสริมและชุดตกแต่งของคุณ ({ $shortcut })
+    .label = ส่วนเสริมและธีม
+    .tooltiptext = จัดการส่วนเสริมและธีมของคุณ ({ $shortcut })
 # Variables:
 #  $shortcut (String): keyboard shortcut to open settings (only on macOS)
 toolbar-settings-button =
@@ -919,3 +924,11 @@ private-browsing-indicator-label = การเรียกดูแบบส่
 unified-extensions-button =
     .label = ส่วนขยาย
     .tooltiptext = ส่วนขยาย
+
+## Autorefresh blocker
+
+refresh-blocked-refresh-label = { -brand-short-name } ได้ป้องกันไม่ให้หน้านี้โหลดใหม่โดยอัตโนมัติ
+refresh-blocked-redirect-label = { -brand-short-name } ได้ป้องกันไม่ให้หน้านี้เปลี่ยนเส้นทางไปยังหน้าอื่นโดยอัตโนมัติ
+refresh-blocked-allow =
+    .label = อนุญาต
+    .accesskey = อ

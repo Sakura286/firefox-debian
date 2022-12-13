@@ -38,11 +38,47 @@ browser-main-window-mac =
     .data-title-private = { -brand-full-name } - (Shfletim Privat)
     .data-content-title-default = { $content-title }
     .data-content-title-private = { $content-title } - (Shfletim Privat)
+# These are the default window titles everywhere except macOS. The first two
+# attributes are used when the web content opened has no title:
+#
+# default - "Mozilla Firefox"
+# private - "Mozilla Firefox (Private Browsing)"
+#
+# The last two are for use when there *is* a content title.
+# Variables:
+#  $content-title (String): the title of the web content.
+browser-main-window-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = Shfletim Privat { -brand-full-name }
+    .data-content-title-default = { $content-title } — { -brand-full-name }
+    .data-content-title-private = { $content-title } — Shfletim Privat { -brand-full-name }
+# These are the default window titles on macOS. The first two are for use when
+# there is no content title:
+#
+# "default" - "Mozilla Firefox"
+# "private" - "Mozilla Firefox — (Private Browsing)"
+#
+# The last two are for use when there *is* a content title.
+# Do not use the brand name in the last two attributes, as we do on non-macOS.
+#
+# Also note the other subtle difference here: we use a `-` to separate the
+# brand name from `(Private Browsing)`, which does not happen on other OSes.
+#
+# Variables:
+#  $content-title (String): the title of the web content.
+browser-main-window-mac-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = { -brand-full-name } — Shfletim Privat
+    .data-content-title-default = { $content-title }
+    .data-content-title-private = { $content-title } — Shfletim Privat
 # This gets set as the initial title, and is overridden as soon as we start
 # updating the titlebar based on loaded tabs or private browsing state.
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
+# The non-variable portion of this MUST match the translation of
+# "PRIVATE_BROWSING_SHORTCUT_TITLE" in custom.properties
+private-browsing-shortcut-text-2 = Shfletim Privat { -brand-shortcut-name }
 
 ##
 
@@ -100,11 +136,14 @@ urlbar-addons-notification-anchor =
 urlbar-tip-help-icon =
     .title = Merrni ndihmë
 urlbar-search-tips-confirm = OK, E mora vesh
+urlbar-search-tips-confirm-short = E mora vesh
 # Read out before Urlbar Tip text content so screenreader users know the
 # subsequent text is a tip offered by the browser. It should end in a colon or
 # localized equivalent.
 urlbar-tip-icon-description =
     .alt = Ndihmëz:
+urlbar-result-menu-button =
+    .title = Hape menunë
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -113,6 +152,8 @@ urlbar-tip-icon-description =
 
 urlbar-search-tips-onboard = Shtypni më pak, gjeni më shumë: Kërkoni me { $engineName } drejt e nga shtylla juaj e adresave.
 urlbar-search-tips-redirect-2 = Filloni kërkimin tuaj te shtylla e adresave që të shihni sugjerime nga { $engineName } dhe nga historiku juaj i shfletimit.
+# Make sure to match the name of the Search panel in settings.
+urlbar-search-tips-persist = Kërkimi sapo u bë më i thjeshtë. Provoni ta bëni kërkimin tuaj më specifik, këtu te shtylla e adresave. Që të shfaqet URL, vizitoni Kërkim, te rregullimet.
 # Prompts users to use the Urlbar when they are typing in the domain of a
 # search engine, e.g. google.com or amazon.com.
 urlbar-tabtosearch-onboard = Përzgjidhni këtë shkurtore, që të gjeni më shpejt ç’ju duhet.
@@ -122,6 +163,7 @@ urlbar-tabtosearch-onboard = Përzgjidhni këtë shkurtore, që të gjeni më sh
 urlbar-search-mode-bookmarks = Faqerojtës
 urlbar-search-mode-tabs = Skeda
 urlbar-search-mode-history = Historik
+urlbar-search-mode-actions = Veprime
 
 ##
 
@@ -164,6 +206,12 @@ page-action-manage-extension =
     .label = Administroni Zgjerime…
 page-action-remove-extension =
     .label = Hiqe Zgjerimin
+page-action-manage-extension2 =
+    .label = Administroni Zgjerime…
+    .accesskey = A
+page-action-remove-extension2 =
+    .label = Hiqe Zgjerimin
+    .accesskey = H
 
 ## Auto-hide Context Menu
 
@@ -222,18 +270,67 @@ search-one-offs-tabs =
     .tooltiptext = Skeda ({ $restrict })
 search-one-offs-history =
     .tooltiptext = Historik ({ $restrict })
+search-one-offs-actions =
+    .tooltiptext = Veprime ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
-# Opens the about:addons page
+# Opens the about:addons page in the home / recommendations section
 quickactions-addons = Shihini Shtesa
+quickactions-cmd-addons2 = shtesa
 # Opens the bookmarks library window
 quickactions-bookmarks = Shihni Faqerojtës
 quickactions-cmd-bookmarks = faqerojtës
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Spastro Historikun
+quickactions-cmd-clearhistory = spastroni historikun
+# Opens about:downloads page
+quickactions-downloads = Hap Shkarkimet
+quickactions-cmd-downloads = shkarkime
+# Opens about:addons page in the extensions section
+quickactions-extensions = Administroni zgjerime
+quickactions-cmd-extensions = zgjerime
+# Opens the devtools web inspector
+quickactions-inspector = Hap Mbikëqyrës
+quickactions-cmd-inspector = mbikëqyrës, mjete zhvilluesish
+# Opens about:logins
+quickactions-logins = Shihni Hyrjet
+quickactions-cmd-logins = kredenciale hyrjesh, fjalëkalime
+# Opens about:addons page in the plugins section
+quickactions-plugins = Administroni shtojca
+quickactions-cmd-plugins = shtojca
+# Opens the print dialog
+quickactions-print = Shtype
+quickactions-cmd-print = shtype
+# Opens a new private browsing window
+quickactions-private = Hap Dritare Shfletimi Privat
+quickactions-cmd-private = shfletim privat
+# Opens a SUMO article explaining how to refresh
+quickactions-refresh = Rifreskoni { -brand-short-name }-in
+quickactions-cmd-refresh = rifreskoje
+# Restarts the browser
+quickactions-restart = Riniseni { -brand-short-name }-in
+quickactions-cmd-restart = rinise
+# Opens the screenshot tool
+quickactions-screenshot2 = Bëni një Foto Ekrani
+quickactions-cmd-screenshot = foto ekrani
+# Opens about:preferences
+quickactions-settings = Hap Rregullimet
+quickactions-cmd-settings = rregullime, parapëlqime, mundësi
+# Opens about:addons page in the themes section
+quickactions-themes = Administroni tema
+quickactions-cmd-themes = tema
+# Opens a SUMO article explaining how to update the browser
+quickactions-update = Përditësoni { -brand-short-name }
+quickactions-cmd-update = përditësoje
+# Opens the view-source UI with current pages source
+quickactions-viewsource = Të shihet Burimi?
+quickactions-cmd-viewsource = shihni burimin, burim
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Mësoni më tepër rreth Veprimesh të shpejta
 
 ## Bookmark Panel
 
@@ -415,6 +512,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = Që të përdorni shkurtoren F12, së pari hapni DevTools që nga menuja Zhvillues Web.
+enable-devtools-popup-description2 = Që të përdorni shkurtoren F12, së pari hapni DevTools që nga menuja Mjete Shfletuesi.
 
 ## URL Bar
 
@@ -450,6 +548,10 @@ urlbar-placeholder-search-mode-other-history =
 urlbar-placeholder-search-mode-other-tabs =
     .placeholder = Jepni terma kërkimi
     .aria-label = Kërko në skeda
+# This placeholder is used when searching quick actions.
+urlbar-placeholder-search-mode-other-actions =
+    .placeholder = Jepni terma kërkimi
+    .aria-label = Veprime kërkimi
 # Variables
 #  $name (String): the name of the user's default search engine
 urlbar-placeholder-with-name =
@@ -525,6 +627,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = Kërkoni Te Faqerojtësit
 urlbar-result-action-search-history = Kërkoni te Historiku
 urlbar-result-action-search-tabs = Kërkoni Në Skeda
+urlbar-result-action-search-actions = Veprime Kërkimi
 
 ## Labels shown above groups of urlbar results
 
@@ -538,6 +641,9 @@ urlbar-group-firefox-suggest =
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = Sugjerime nga { $engine }
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = Veprime të Shpejta
 
 ## Reader View toolbar buttons
 
@@ -622,6 +728,8 @@ bookmarks-tools =
     .label = Mjete Faqeruajtjeje
 bookmarks-bookmark-edit-panel =
     .label = Përpunojeni Këtë Faqerojtës
+bookmarks-subview-edit-bookmark =
+    .label = Përpunojeni këtë faqerojtës…
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -638,6 +746,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = Faqeruaj Skedën e Tanishme
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = Faqeruani skedën e tanishme…
 
 ## Library Panel items
 
@@ -811,6 +922,19 @@ data-reporting-notification-message = { -brand-short-name } dërgon vetvetiu dis
 data-reporting-notification-button =
     .label = Zgjidhni Ç’Të Ndahet Me Të Tjerët
     .accesskey = Z
+# Label for the indicator shown in the private browsing window titlebar.
+private-browsing-indicator-label = Shfletim privat
 
 ## Unified extensions (toolbar) button
 
+unified-extensions-button =
+    .label = Zgjerime
+    .tooltiptext = Zgjerime
+
+## Autorefresh blocker
+
+refresh-blocked-refresh-label = { -brand-short-name }-i i pengoi kësaj faqeje ringarkimin e vetvetishëm.
+refresh-blocked-redirect-label = { -brand-short-name }-i i pengoi kësaj faqeje ridrejtimin e vetvetishëm te një faqe tjetër.
+refresh-blocked-allow =
+    .label = Lejoje
+    .accesskey = L

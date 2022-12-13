@@ -38,11 +38,47 @@ browser-main-window-mac =
     .data-title-private = { -brand-full-name } - (privatusis naršymas)
     .data-content-title-default = { $content-title }
     .data-content-title-private = { $content-title } - (privatusis naršymas)
+# These are the default window titles everywhere except macOS. The first two
+# attributes are used when the web content opened has no title:
+#
+# default - "Mozilla Firefox"
+# private - "Mozilla Firefox (Private Browsing)"
+#
+# The last two are for use when there *is* a content title.
+# Variables:
+#  $content-title (String): the title of the web content.
+browser-main-window-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = „{ -brand-full-name }“ privatusis naršymas
+    .data-content-title-default = { $content-title } – { -brand-full-name }
+    .data-content-title-private = { $content-title } – „{ -brand-full-name }“ privatusis naršymas
+# These are the default window titles on macOS. The first two are for use when
+# there is no content title:
+#
+# "default" - "Mozilla Firefox"
+# "private" - "Mozilla Firefox — (Private Browsing)"
+#
+# The last two are for use when there *is* a content title.
+# Do not use the brand name in the last two attributes, as we do on non-macOS.
+#
+# Also note the other subtle difference here: we use a `-` to separate the
+# brand name from `(Private Browsing)`, which does not happen on other OSes.
+#
+# Variables:
+#  $content-title (String): the title of the web content.
+browser-main-window-mac-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = { -brand-full-name } – privatusis naršymas
+    .data-content-title-default = { $content-title }
+    .data-content-title-private = { $content-title } – privatusis naršymas
 # This gets set as the initial title, and is overridden as soon as we start
 # updating the titlebar based on loaded tabs or private browsing state.
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
+# The non-variable portion of this MUST match the translation of
+# "PRIVATE_BROWSING_SHORTCUT_TITLE" in custom.properties
+private-browsing-shortcut-text-2 = „{ -brand-shortcut-name }“ privatusis naršymas
 
 ##
 
@@ -100,11 +136,14 @@ urlbar-addons-notification-anchor =
 urlbar-tip-help-icon =
     .title = Žinynas ir pagalba
 urlbar-search-tips-confirm = Gerai, supratau
+urlbar-search-tips-confirm-short = Supratau
 # Read out before Urlbar Tip text content so screenreader users know the
 # subsequent text is a tip offered by the browser. It should end in a colon or
 # localized equivalent.
 urlbar-tip-icon-description =
     .alt = Patarimas:
+urlbar-result-menu-button =
+    .title = Atverti meniu
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -113,6 +152,8 @@ urlbar-tip-icon-description =
 
 urlbar-search-tips-onboard = Rašykite mažiau, raskite daugiau: ieškokite per „{ $engineName }“ tiesiai iš savo adreso lauko.
 urlbar-search-tips-redirect-2 = Pradėkite savo paiešką adreso lauke, norėdami matyti žodžių siūlymus iš „{ $engineName }“ bei jūsų naršymo istorijos.
+# Make sure to match the name of the Search panel in settings.
+urlbar-search-tips-persist = Paieška dabar paprastesnė. Pabandykite konkretizuoti paiešką čia, adreso juostoje. Norėdami vietoj to matyti URL, eikite į paieškos nuostatas.
 # Prompts users to use the Urlbar when they are typing in the domain of a
 # search engine, e.g. google.com or amazon.com.
 urlbar-tabtosearch-onboard = Pasirinkite šį leistuką, norėdami greičiau rasti tai, ko ieškote.
@@ -122,6 +163,7 @@ urlbar-tabtosearch-onboard = Pasirinkite šį leistuką, norėdami greičiau ras
 urlbar-search-mode-bookmarks = Adresynas
 urlbar-search-mode-tabs = Kortelės
 urlbar-search-mode-history = Žurnalas
+urlbar-search-mode-actions = Veiksmai
 
 ##
 
@@ -164,6 +206,12 @@ page-action-manage-extension =
     .label = Tvarkyti priedą…
 page-action-remove-extension =
     .label = Pašalinti priedą
+page-action-manage-extension2 =
+    .label = Tvarkyti priedą…
+    .accesskey = e
+page-action-remove-extension2 =
+    .label = Pašalinti priedą
+    .accesskey = n
 
 ## Auto-hide Context Menu
 
@@ -222,11 +270,67 @@ search-one-offs-tabs =
     .tooltiptext = Kortelės ({ $restrict })
 search-one-offs-history =
     .tooltiptext = Žurnalas ({ $restrict })
+search-one-offs-actions =
+    .tooltiptext = Veiksmai ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
+# Opens the about:addons page in the home / recommendations section
+quickactions-addons = Peržiūrėti priedus
+quickactions-cmd-addons2 = priedai
+# Opens the bookmarks library window
+quickactions-bookmarks = Peržiūrėti adresyną
+quickactions-cmd-bookmarks = adresynas
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = Išvalyti žurnalą
+quickactions-cmd-clearhistory = išvalyti žurnalą
+# Opens about:downloads page
+quickactions-downloads = Atverti atsiuntimus
+quickactions-cmd-downloads = atsiuntimai
+# Opens about:addons page in the extensions section
+quickactions-extensions = Tvarkyti priedus
+quickactions-cmd-extensions = priedai
+# Opens the devtools web inspector
+quickactions-inspector = Atverti tyriklį
+quickactions-cmd-inspector = tyriklis, devtools
+# Opens about:logins
+quickactions-logins = Peržiūrėti prisijungimus
+quickactions-cmd-logins = prisijungimai, slaptažodžiai
+# Opens about:addons page in the plugins section
+quickactions-plugins = Tvarkyti papildinius
+quickactions-cmd-plugins = papildiniai
+# Opens the print dialog
+quickactions-print = Spausdinti
+quickactions-cmd-print = spausdinti
+# Opens a new private browsing window
+quickactions-private = Atverti privataus naršymo langą
+quickactions-cmd-private = privatusis naršymas
+# Opens a SUMO article explaining how to refresh
+quickactions-refresh = Atšviežinti „{ -brand-short-name }“
+quickactions-cmd-refresh = atšviežinti
+# Restarts the browser
+quickactions-restart = Paleisti „{ -brand-short-name }“ iš naujo
+quickactions-cmd-restart = paleisti iš naujo
+# Opens the screenshot tool
+quickactions-screenshot2 = Padaryti ekrano nuotrauką
+quickactions-cmd-screenshot = ekrano nuotrauka
+# Opens about:preferences
+quickactions-settings = Atverti nuostatas
+quickactions-cmd-settings = nustatymai, nuostatos, parinktys
+# Opens about:addons page in the themes section
+quickactions-themes = Tvarkyti apvalkalus
+quickactions-cmd-themes = grafiniai apvalkalai
+# Opens a SUMO article explaining how to update the browser
+quickactions-update = Atnaujinti „{ -brand-short-name }“
+quickactions-cmd-update = naujinti
+# Opens the view-source UI with current pages source
+quickactions-viewsource = Pirminis tekstas
+quickactions-cmd-viewsource = pirminis tekstas
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Sužinokite apie sparčiuosius veiksmus daugiau
 
 ## Bookmark Panel
 
@@ -415,6 +519,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = Norėdami naudoti spartųjį klavišą „F12“, pirma atverkite saityno kūrėjų priemones iš meniu „Saityno kūrėjams“.
+enable-devtools-popup-description2 = Norėdami naudoti spartųjį klavišą „F12“, pirma atverkite saityno kūrėjų priemones iš meniu „Saityno kūrėjams“.
 
 ## URL Bar
 
@@ -450,6 +555,10 @@ urlbar-placeholder-search-mode-other-history =
 urlbar-placeholder-search-mode-other-tabs =
     .placeholder = Įveskite ieškomą tekstą
     .aria-label = Ieškote kortelėse
+# This placeholder is used when searching quick actions.
+urlbar-placeholder-search-mode-other-actions =
+    .placeholder = Įveskite ieškomą tekstą
+    .aria-label = Paieškos veiksmai
 # Variables
 #  $name (String): the name of the user's default search engine
 urlbar-placeholder-with-name =
@@ -525,6 +634,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = Ieškoti adresyne
 urlbar-result-action-search-history = Ieškoti žurnale
 urlbar-result-action-search-tabs = Ieškoti kortelėse
+urlbar-result-action-search-actions = Paieškos veiksmai
 
 ## Labels shown above groups of urlbar results
 
@@ -533,11 +643,14 @@ urlbar-result-action-search-tabs = Ieškoti kortelėse
 urlbar-group-firefox-suggest =
     .label = { -firefox-suggest-brand-name }
 # A label shown above the search suggestions group in the urlbar results. It
-# should use title case.
+# should use sentence case.
 # Variables
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = „{ $engine }“ siūlymai
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = Spartieji veiksmai
 
 ## Reader View toolbar buttons
 
@@ -622,6 +735,8 @@ bookmarks-tools =
     .label = Adresyno priemonės
 bookmarks-bookmark-edit-panel =
     .label = Taisyti adresyno įrašą
+bookmarks-subview-edit-bookmark =
+    .label = Redaguoti šį adresyno įrašą…
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -638,6 +753,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = Įrašyti šią kortelę į adresyną
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = Įtraukti kortelę į adresyną…
 
 ## Library Panel items
 
@@ -811,6 +929,28 @@ data-reporting-notification-message = „{ -brand-short-name }“ automatiškai 
 data-reporting-notification-button =
     .label = Pasirinkti, kas bus siunčiama
     .accesskey = s
+# Label for the indicator shown in the private browsing window titlebar.
+private-browsing-indicator-label = Privatusis naršymas
 
 ## Unified extensions (toolbar) button
 
+unified-extensions-button =
+    .label = Priedai
+    .tooltiptext = Priedai
+
+## Unified extensions button when permission(s) are needed.
+## Note that the new line is intentionally part of the tooltip.
+
+unified-extensions-button-permissions-needed =
+    .label = Priedai
+    .tooltiptext =
+        Priedai
+        Reikia leidimų
+
+## Autorefresh blocker
+
+refresh-blocked-refresh-label = „{ -brand-short-name }“ neleido šiam tinklalapiui automatiškai būti automatiškai atsiųstam iš naujo.
+refresh-blocked-redirect-label = „{ -brand-short-name }“ neleido šiam tinklalapiui automatiškai jus nukreipti į kitą tinklalapį.
+refresh-blocked-allow =
+    .label = Leisti
+    .accesskey = L

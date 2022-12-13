@@ -592,13 +592,18 @@ search-suggestions-option =
 search-show-suggestions-url-bar-option =
     .label = Sýna leitartillögur í niðurstöðum veffangastikunnar
     .accesskey = l
+# With this option enabled, on the search results page
+# the URL will be replaced by the search terms in the address bar
+# when using the current default search engine.
+search-show-search-term-option =
+    .label = Sýna leitarorð í stað vefslóðar á niðurstöðusíðu sjálfgefnu leitarvélarinnar
 # This string describes what the user will observe when the system
 # prioritizes search suggestions over browsing history in the results
 # that extend down from the address bar. In the original English string,
 # "ahead" refers to location (appearing most proximate to), not time
 # (appearing before).
 search-show-suggestions-above-history-option =
-    .label = Sýna leitartillögur á undan vafraferli í niðurstöðum veffangastikunnar
+    .label = Sýna leitartillögur á undan vafurferli í niðurstöðum veffangastikunnar
 search-show-suggestions-private-windows =
     .label = Sýna leitartillögur í huliðsgluggum
 suggestions-addressbar-settings-generic2 = Breyta stillingum fyrir aðrar tillögur í veffangastiku
@@ -927,7 +932,7 @@ sitedata-cookies-exceptions =
 addressbar-header = Veffangastika
 addressbar-suggest = Þegar veffangastikuna er notuð skal stinga upp á
 addressbar-locbar-history-option =
-    .label = Vafraferill
+    .label = Vafurferill
     .accesskey = f
 addressbar-locbar-bookmarks-option =
     .label = Bókamerki

@@ -12,33 +12,25 @@ cfr-doorhanger-feature-heading = Odporúčaná funkcia
 
 cfr-doorhanger-extension-sumo-link =
     .tooltiptext = Prečo sa mi toto zobrazuje
-
 cfr-doorhanger-extension-cancel-button = Teraz nie
     .accesskey = n
-
 cfr-doorhanger-extension-ok-button = Pridať
     .accesskey = P
-
 cfr-doorhanger-extension-manage-settings-button = Nastavenia odporúčania
     .accesskey = d
-
 cfr-doorhanger-extension-never-show-recommendation = Toto odporúčanie už nezobrazovať
     .accesskey = n
-
 cfr-doorhanger-extension-learn-more-link = Ďalšie informácie
-
 # This string is used on a new line below the add-on name
 # Variables:
 #   $name (String) - Add-on author name
 cfr-doorhanger-extension-author = od vývojára { $name }
-
 # This is a notification displayed in the address bar.
 # When clicked it opens a panel with a message for the user.
 cfr-doorhanger-extension-notification = Odporúčanie
 cfr-doorhanger-extension-notification2 = Odporúčanie
     .tooltiptext = Odporúčanie rozšírenia
     .a11y-announcement = K dispozícii je odporúčané rozšírenie
-
 # This is a notification displayed in the address bar.
 # When clicked it opens a panel with a message for the user.
 cfr-doorhanger-feature-notification = Odporúčanie
@@ -87,11 +79,9 @@ cfr-protections-panel-link-text = Ďalšie informácie
 # This string is used by screen readers to offer a text based alternative for
 # the notification icon
 cfr-badge-reader-label-newfeature = Nová funkcia:
-
 cfr-whatsnew-button =
     .label = Čo je nové
     .tooltiptext = Čo je nové
-
 cfr-whatsnew-release-notes-link-text = Prečítajte si poznámky k vydaniu
 
 ## Enhanced Tracking Protection Milestones
@@ -169,7 +159,6 @@ spotlight-total-cookie-protection-body = Úplná ochrana súborov cookie bráni 
 spotlight-total-cookie-protection-expanded = { -brand-short-name } vytvára virtuálny plot okolo súborov cookie a obmedzuje ich na stránku, na ktorej sa nachádzate, takže sledovači ich nemôžu použiť na to, aby vás sledovali. Vďaka testovaciemu programu nám pomôžete optimalizovať túto funkciu, aby sme mohli naďalej vytvárať lepší web pre všetkých.
 spotlight-total-cookie-protection-primary-button = Zapnúť Úplnú ochranu súborov cookie
 spotlight-total-cookie-protection-secondary-button = Teraz nie
-
 cfr-total-cookie-protection-header = Vďaka vám je { -brand-short-name } bezpečnejší a zameraný na súkromie viac než kedykoľvek predtým
 # "Early access" for this feature rollout means it's a "feature preview" or
 # "soft launch". Only those who received it and accepted are shown this message.
@@ -203,13 +192,11 @@ spotlight-pin-secondary-button = Teraz nie
 
 mr2022-background-update-toast-title = Nový { -brand-short-name }. Ešte viac zameraný na súkromie. Menej sledovacích prvkov. Žiadne kompromisy.
 mr2022-background-update-toast-text = Vyskúšajte najnovší { -brand-short-name(case: "acc") }, inovovaný s našou doteraz najsilnejšou ochranou proti sledovaniu.
-
 # This button label will be fitted into a narrow fixed-width button by
 # Windows. Try to not exceed the width of the English text (compare it
 # using a variable font like Arial): the button can only fit 1-2
 # additional characters, exceeding characters will be truncated.
 mr2022-background-update-toast-primary-button-label = Spustiť { -brand-shorter-name(case: "acc") }
-
 # This button label will be fitted into a narrow fixed-width button by
 # Windows. Try to not exceed the width of the English text (compare it using a
 # variable font like Arial): the button can only fit 1-2 additional characters,
@@ -224,12 +211,24 @@ firefoxview-cfr-secondarybutton = Teraz nie
     .accesskey = T
 firefoxview-cfr-header = Získajte späť nedávno zatvorené karty vďaka { -firefoxview-brand-name(case: "dat") }
 firefoxview-cfr-body = Navyše plynulo preskakujte medzi zariadeniami a pridajte do svojho prehliadača nový farebný nádych.
+firefoxview-cfr-header-v2 = Rýchlo pokračujte tam, kde ste skončili
+firefoxview-cfr-body-v2 = Získajte späť nedávno zatvorené karty a navyše plynulo preskakujte medzi zariadeniami vďaka { -firefoxview-brand-name(case: "gen") }.
 
 ## Firefox View Spotlight
 
 firefoxview-spotlight-promo-title = Pozdravte { -firefoxview-brand-name(case: "acc") }
-
 # “Poof” refers to the expression to convey when something or someone suddenly disappears, or in this case, reappears. For example, “Poof, it’s gone.”
 firefoxview-spotlight-promo-subtitle = Chcete získať kartu otvorenú vo vašom telefóne? Vezmite si ju. Potrebujete opäť stránku, ktorú ste práve navštívili? Uf, sú späť vďaka funkcii { -firefoxview-brand-name }.
 firefoxview-spotlight-promo-primarybutton = Pozrite sa, ako to funguje
 firefoxview-spotlight-promo-secondarybutton = Preskočiť
+
+## Colorways expiry reminder CFR
+
+colorways-cfr-primarybutton = Zvoľte si farebnú tému
+    .accesskey = Z
+# "shades" refers to the different color options available to users in colorways.
+colorways-cfr-body = Vyfarbite svoj prehliadač { -brand-short-name } exkluzívne odtieňmi inšpirovanými hlasmi, ktoré zmenili kultúru.
+colorways-cfr-header-28days = Farebná téma Nezávislé hlasy je dostupná už len do 16. januára
+colorways-cfr-header-14days = Farebná téma Nezávislé hlasy je dostupná už len dva týždne
+colorways-cfr-header-7days = Farebná téma Nezávislé hlasy je dostupná už len týždeň
+colorways-cfr-header-today = Farebná téma Nezávislé hlasy je dostupná už len dnes

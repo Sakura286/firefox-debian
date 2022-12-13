@@ -25,6 +25,12 @@ return-to-amo-addon-title = Енді сізге <img data-l10n-name="icon"/> <b>
 return-to-amo-add-extension-label = Кеңейтуді қосу
 return-to-amo-add-theme-label = Теманы қосу
 
+##  Variables: $addon-name (String) - Name of the add-on to be installed
+
+mr1-return-to-amo-subtitle = { -brand-short-name } өніміне сәлем айтыңыз
+mr1-return-to-amo-addon-title = Сіздің қолыңызда жылдам, жеке браузер. Енді сіз <b>{ $addon-name }</b> қосып, { -brand-short-name } көмегімен одан да көп нәрсені жасай аласыз.
+mr1-return-to-amo-add-extension-label = { $addon-name } қосу
+
 ## Multistage onboarding strings (about:welcome pages)
 
 # Aria-label to make the "steps" of multistage onboarding visible to screen readers.
@@ -327,29 +333,33 @@ mr2022-onboarding-colorway-subtitle = Тәуелсіз дауыстар мәде
 mr2022-onboarding-colorway-primary-button-label-continue = Орнатып, жалғастыру
 mr2022-onboarding-existing-colorway-checkbox-label = { -firefox-home-brand-name } өнімін түрлі-түсті басты бетіңіз етіп жасаңыз
 mr2022-onboarding-colorway-label-default = Бастапқы
-mr2022-onboarding-colorway-tooltip-default =
-    .title = Бастапқы
 mr2022-onboarding-colorway-tooltip-default2 =
     .title = Ағымдағы { -brand-short-name } түстері
 mr2022-onboarding-colorway-description-default = <b>Менің ағымдағы { -brand-short-name } түстерін қолдану.</b>
 mr2022-onboarding-colorway-label-playmaker = Плеймейкер
-mr2022-onboarding-colorway-tooltip-playmaker =
-    .title = Плеймейкер
+mr2022-onboarding-colorway-tooltip-playmaker2 =
+    .title = Ойын жасаушысы (қызыл)
+mr2022-onboarding-colorway-description-playmaker = <b>Сіз ойын жасаушысыз.</b> Сіз жеңу мүмкіндігін жасайсыз және айналаңыздағы барлық адамдарға өз ойынын көтеруге көмектесесіз.
 mr2022-onboarding-colorway-label-expressionist = Экспрессионист
-mr2022-onboarding-colorway-tooltip-expressionist =
-    .title = Экспрессионист
+mr2022-onboarding-colorway-tooltip-expressionist2 =
+    .title = Экспрессионист (сары)
+mr2022-onboarding-colorway-description-expressionist = <b>Сіз экспрессионистсіз.</b> Сіз әлемді басқаша көресіз және сіздің туындыларыңыз басқалардың эмоцияларын қорғайды.
 mr2022-onboarding-colorway-label-visionary = Визионер
-mr2022-onboarding-colorway-tooltip-visionary =
-    .title = Визионер
+mr2022-onboarding-colorway-tooltip-visionary2 =
+    .title = Көреген (жасыл)
+mr2022-onboarding-colorway-description-visionary = <b>Сіз көрегенсіз.</b> Сіз статус-квоға күмән келтіресіз және басқаларды жақсы болашақты елестетуге итермелейсіз.
 mr2022-onboarding-colorway-label-activist = Активист
-mr2022-onboarding-colorway-tooltip-activist =
-    .title = Активист
+mr2022-onboarding-colorway-tooltip-activist2 =
+    .title = Белсенді (көк)
+mr2022-onboarding-colorway-description-activist = <b>Сіз белсендісіз.</b> Сіз әлемді өзіңіз тапқаннан да жақсы күйде қалдырып, басқаларды сенуге жетелейсіз.
 mr2022-onboarding-colorway-label-dreamer = Армандаушы
-mr2022-onboarding-colorway-tooltip-dreamer =
-    .title = Армандаушы
+mr2022-onboarding-colorway-tooltip-dreamer2 =
+    .title = Армандаушы (күлгін)
+mr2022-onboarding-colorway-description-dreamer = <b>Сіз армандаушысыз.</b> Сіз сәттілікке батылдар ұнайтынына сенесіз және басқаларды батыл болуға шабыттандырасыз.
 mr2022-onboarding-colorway-label-innovator = Жаңашыл
-mr2022-onboarding-colorway-tooltip-innovator =
-    .title = Жаңашыл
+mr2022-onboarding-colorway-tooltip-innovator2 =
+    .title = Жаңашыл (қызғылт сары)
+mr2022-onboarding-colorway-description-innovator = <b>Сіз жаңашылсыз.</b> Сіз барлық жерде мүмкіндіктерді көресіз және айналаңыздағы адамдардың өміріне әсер етесіз.
 
 ## MR2022 Multistage Mobile Download screen strings
 

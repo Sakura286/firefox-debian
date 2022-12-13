@@ -7,10 +7,10 @@ Subject: Allow to override rust LTO flag
  1 file changed, 3 insertions(+), 1 deletion(-)
 
 diff --git a/config/makefiles/rust.mk b/config/makefiles/rust.mk
-index 7c5efe7..c35d670 100644
+index 095569f..4ff2a91 100644
 --- a/config/makefiles/rust.mk
 +++ b/config/makefiles/rust.mk
-@@ -94,8 +94,9 @@ ifndef rustflags_sancov
+@@ -92,8 +92,9 @@ ifndef rustflags_sancov
  # Never enable when coverage is enabled to work around https://github.com/rust-lang/rust/issues/90045.
  ifndef MOZ_CODE_COVERAGE
  ifeq (,$(findstring gkrust_gtest,$(RUST_LIBRARY_FILE)))
@@ -21,7 +21,7 @@ index 7c5efe7..c35d670 100644
  # We need -Cembed-bitcode=yes for all crates when using -Clto.
  RUSTFLAGS += -Cembed-bitcode=yes
  endif
-@@ -103,6 +104,7 @@ endif
+@@ -101,6 +102,7 @@ endif
  endif
  endif
  endif

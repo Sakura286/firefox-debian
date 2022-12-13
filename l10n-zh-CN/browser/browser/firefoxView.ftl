@@ -55,6 +55,8 @@ firefoxview-mobile-confirmation-description = 您现在可以收到来自平板�
 firefoxview-closed-tabs-title = 最近关闭
 firefoxview-closed-tabs-description2 = 再次打开您在此窗口关闭的页面。
 firefoxview-closed-tabs-placeholder = <strong>没有最近关闭的页面</strong><br/>无惧误关标签页，您可随时在此处找回。
+firefoxview-closed-tabs-placeholder-header = 暂无最近关闭的标签页
+firefoxview-closed-tabs-placeholder-body = 此窗口中关闭的标签页，可在该处找回。
 # refers to the last tab that was used
 firefoxview-pickup-tabs-badge = 最后浏览
 # Variables:
@@ -69,6 +71,8 @@ firefoxview-change-colorway-button = 更改配色
 #  $collection (String): Colorway Collection name
 firefoxview-colorway-description = { $intensity } · { $collection }
 firefoxview-synced-tabs-placeholder = <strong>空空如也</strong><br/>下次您在其他设备上的 { -brand-product-name } 打开页面时，将可在此看到同步内容。
+firefoxview-synced-tabs-placeholder-header = 空空如也
+firefoxview-synced-tabs-placeholder-body = 下次您在其他设备上的 { -brand-product-name } 打开页面后，可在此处再次打开，接续浏览。
 firefoxview-collapse-button-show =
     .title = 显示列表
 firefoxview-collapse-button-hide =

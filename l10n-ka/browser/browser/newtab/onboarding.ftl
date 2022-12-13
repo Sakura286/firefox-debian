@@ -25,6 +25,12 @@ return-to-amo-addon-title = ახლა, მოდით დავამატ�
 return-to-amo-add-extension-label = გაფართოების დამატება
 return-to-amo-add-theme-label = დაამატეთ გაფორმება
 
+##  Variables: $addon-name (String) - Name of the add-on to be installed
+
+mr1-return-to-amo-subtitle = უკეთ გაიცანით { -brand-short-name }
+mr1-return-to-amo-addon-title = თქვენ ხელთაა მეტად სწრაფი და პირადი ბრაუზერი. შეგიძლიათ დაამატოთ <b>{ $addon-name }</b> და მეტად გაამრავალფეროვნოთ { -brand-short-name }.
+mr1-return-to-amo-add-extension-label = დაამატეთ { $addon-name }
+
 ## Multistage onboarding strings (about:welcome pages)
 
 # Aria-label to make the "steps" of multistage onboarding visible to screen readers.
@@ -328,44 +334,30 @@ mr2022-onboarding-colorway-subtitle = დამოუკიდებელი �
 mr2022-onboarding-colorway-primary-button-label-continue = დააყენეთ და განაგრძეთ
 mr2022-onboarding-existing-colorway-checkbox-label = გამოიყენეთ { -firefox-home-brand-name } ფერადოვან საწყის გვერდად
 mr2022-onboarding-colorway-label-default = ნაგულისხმევი
-mr2022-onboarding-colorway-tooltip-default =
-    .title = ნაგულისხმევი
 mr2022-onboarding-colorway-tooltip-default2 =
     .title = { -brand-short-name } – ამჟამინდელი ფერი
 mr2022-onboarding-colorway-description-default = <b>დარჩეს { -brand-short-name } ამ ფერებში.</b>
 mr2022-onboarding-colorway-label-playmaker = გამთამაშებელი
-mr2022-onboarding-colorway-tooltip-playmaker =
-    .title = გამთამაშებელი
 mr2022-onboarding-colorway-tooltip-playmaker2 =
     .title = გამთამაშებელი (წითელი)
 mr2022-onboarding-colorway-description-playmaker = <b>გამთამაშებელი.</b> ქმნით გამარჯვების ახალ შესაძლებლობებს და ირგვლივ მყოფთაც ხელს უწყობთ, რომ უკეთ გამოავლინონ საკუთარი უნარები.
 mr2022-onboarding-colorway-label-expressionist = გამომსახველობითი
-mr2022-onboarding-colorway-tooltip-expressionist =
-    .title = გამომსახველობითი
 mr2022-onboarding-colorway-tooltip-expressionist2 =
     .title = გამომსახველობითი (ყვითელი)
 mr2022-onboarding-colorway-description-expressionist = <b>გამომსახველობითი.</b> სამყაროს განსხვავებულად აღიქვამთ და თქვენი ნამუშევრები სხვებშიც ძლიერ განცდებს აღძრავს.
 mr2022-onboarding-colorway-label-visionary = შორსმჭვრეტელი
-mr2022-onboarding-colorway-tooltip-visionary =
-    .title = შორსმჭვრეტელი
 mr2022-onboarding-colorway-tooltip-visionary2 =
     .title = შორსმჭვრეტელი (მწვანე)
 mr2022-onboarding-colorway-description-visionary = <b>შორსმჭრეტელი.</b> არ ეგუებით არსებულ მდგომარეობას და სხვებსაც უღვივებთ უკეთესი მომავლის იმედს.
 mr2022-onboarding-colorway-label-activist = მებრძოლი
-mr2022-onboarding-colorway-tooltip-activist =
-    .title = მებრძოლი
 mr2022-onboarding-colorway-tooltip-activist2 =
     .title = მებრძოლი (ლურჯი)
 mr2022-onboarding-colorway-description-activist = <b>მებრძოლი.</b> სამყაროს ცვლით უკეთესობისკენ და სხვებსაც არწმუნებით ამის საჭიროებაში.
 mr2022-onboarding-colorway-label-dreamer = მეოცნებე
-mr2022-onboarding-colorway-tooltip-dreamer =
-    .title = მეოცნებე
 mr2022-onboarding-colorway-tooltip-dreamer2 =
     .title = მეოცნებე (იისფერი)
 mr2022-onboarding-colorway-description-dreamer = <b>მეოცნებე.</b> გჯერათ, რომ უმართლებთ მხოლოდ ძლიერებს და ყველას შთააგონებთ, იყვნენ მეტად გაბედულნი.
 mr2022-onboarding-colorway-label-innovator = განმაახლებელი
-mr2022-onboarding-colorway-tooltip-innovator =
-    .title = განმაახლებელი
 mr2022-onboarding-colorway-tooltip-innovator2 =
     .title = განმაახლებელი (ნარინჯისფერი)
 mr2022-onboarding-colorway-description-innovator = <b>სიახლის შემომტანი.</b> ყველაფრისადმი თქვენი ახლებური ხედვა უკეთესობისკენ ცვლის გარშემომყოფთა ცხოვრებას.
@@ -419,7 +411,7 @@ mr2022-onboarding-default-image-alt =
 mr2022-onboarding-import-image-alt =
     .aria-label = პიროვნება გორგოლაჭიანი დაფით მისრიალებს პროგრამული ხატულებით სავსე ყუთით ხელში
 mr2022-onboarding-mobile-download-image-alt =
-    .aria-label = ბაყაყები დახტუნავენ წყლის შროშანის მოტივტივე ფოთლებზე QR-კოდის ირგვლივ, რომლითაც შესაძლებელია ჩამოიტვირთოს { -brand-product-name } ტელეფონისთვის.
+    .aria-label = ბაყაყები დახტიან წყლის შროშანის მოტივტივე ფოთლებზე QR-კოდის ირგვლივ, რომლითაც შესაძლებელია ჩამოიტვირთოს { -brand-product-name } ტელეფონისთვის.
 mr2022-onboarding-pin-private-image-alt =
     .aria-label = ჯადოსნური ჯოხი აჩენს { -brand-product-name } პირადი თვალიერების ლოგოს ქუდიდან
 mr2022-onboarding-privacy-segmentation-image-alt =

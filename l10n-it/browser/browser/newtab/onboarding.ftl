@@ -30,6 +30,12 @@ return-to-amo-addon-title = Perché adesso non provi <img data-l10n-name="icon"/
 return-to-amo-add-extension-label = Aggiungi l’estensione
 return-to-amo-add-theme-label = Aggiungi il tema
 
+##  Variables: $addon-name (String) - Name of the add-on to be installed
+
+mr1-return-to-amo-subtitle = Ti presentiamo { -brand-short-name }
+mr1-return-to-amo-addon-title = Hai già un browser veloce e rispettoso della privacy a tua disposizione. Ora puoi aggiungere <b>{ $addon-name }</b> e fare ancora di più con { -brand-short-name }.
+mr1-return-to-amo-add-extension-label = Aggiungi { $addon-name }
+
 ## Multistage 3-screen onboarding flow strings (about:welcome pages)
 
 ## Multistage onboarding strings (about:welcome pages)
@@ -379,50 +385,36 @@ mr2022-onboarding-colorway-primary-button-label-continue = Imposta e continua
 mr2022-onboarding-existing-colorway-checkbox-label = Utilizza { -firefox-home-brand-name } per una pagina iniziale multicolore
 
 mr2022-onboarding-colorway-label-default = Predefinito
-mr2022-onboarding-colorway-tooltip-default =
-  .title = Predefinito
 mr2022-onboarding-colorway-tooltip-default2 =
   .title = Colori correnti di { -brand-short-name }
 mr2022-onboarding-colorway-description-default = <b>Continua a utilizzare i colori correnti di { -brand-short-name }.</b>
 
 mr2022-onboarding-colorway-label-playmaker = Regista
-mr2022-onboarding-colorway-tooltip-playmaker =
-  .title = Regista
 mr2022-onboarding-colorway-tooltip-playmaker2 =
   .title = Regista (rossa)
 mr2022-onboarding-colorway-description-playmaker = <b>Regista:</b> crei opportunità per vincere e aiuti le persone intorno a te a migliorare il loro gioco.
 
 mr2022-onboarding-colorway-label-expressionist = Espressionista
-mr2022-onboarding-colorway-tooltip-expressionist =
-  .title = Espressionista
 mr2022-onboarding-colorway-tooltip-expressionist2 =
   .title = Espressionista (gialla)
 mr2022-onboarding-colorway-description-expressionist = <b>Espressionista:</b> vedi il mondo in modo diverso e le tue creazioni suscitano emozioni negli altri.
 
 mr2022-onboarding-colorway-label-visionary = Visionaria
-mr2022-onboarding-colorway-tooltip-visionary =
-  .title = Visionaria
 mr2022-onboarding-colorway-tooltip-visionary2 =
   .title = Visionaria (verde)
 mr2022-onboarding-colorway-description-visionary = <b>Visionaria:</b> metti in dubbio lo status quo e spingi chi ti circonda a immaginare un mondo migliore.
 
 mr2022-onboarding-colorway-label-activist = Attivista
-mr2022-onboarding-colorway-tooltip-activist =
-  .title = Attivista
 mr2022-onboarding-colorway-tooltip-activist2 =
   .title = Attivista (blu)
 mr2022-onboarding-colorway-description-activist = <b>Attivista:</b> rendi il mondo migliore di come l’hai trovato e convinci le altre persone a credere nel cambiamento.
 
 mr2022-onboarding-colorway-label-dreamer = Sognatrice
-mr2022-onboarding-colorway-tooltip-dreamer =
-  .title = Sognatrice
 mr2022-onboarding-colorway-tooltip-dreamer2 =
   .title = Sognatrice (viola)
 mr2022-onboarding-colorway-description-dreamer = <b>Sognatrice:</b> credi che la fortuna aiuti gli audaci e ispiri gli altri a essere coraggiosi.
 
 mr2022-onboarding-colorway-label-innovator = Innovatrice
-mr2022-onboarding-colorway-tooltip-innovator =
-  .title = Innovatrice
 mr2022-onboarding-colorway-tooltip-innovator2 =
   .title = Innovatrice (arancio)
 mr2022-onboarding-colorway-description-innovator = <b>Innovatrice:</b> vedi opportunità ovunque e lasci un segno nella vita di chi ti circonda.
@@ -430,7 +422,7 @@ mr2022-onboarding-colorway-description-innovator = <b>Innovatrice:</b> vedi oppo
 ## MR2022 Multistage Mobile Download screen strings
 
 mr2022-onboarding-mobile-download-title = Passa dal computer al telefono, e viceversa
-mr2022-onboarding-mobile-download-subtitle = Recupera le schede da un altro dispositivo e riprendi esattamente da dove avevi interrotto. Inoltre, sincronizza i tuoi segnalibri e le tue password ovunque utilizzi { -brand-product-name }.
+mr2022-onboarding-mobile-download-subtitle = Recupera le schede da un altro dispositivo e riprendi esattamente da dove eri rimasto. Inoltre, sincronizza i tuoi segnalibri e le tue password ovunque utilizzi { -brand-product-name }.
 mr2022-onboarding-mobile-download-cta-text = Scansiona il codice QR per ottenere { -brand-product-name } per dispositivi mobili oppure <a data-l10n-name="download-label">inviati un link per il download.</a>
 mr2022-onboarding-no-mobile-download-cta-text = Scansiona il codice QR per ottenere { -brand-product-name } per dispositivi mobili.
 

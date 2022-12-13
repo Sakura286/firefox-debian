@@ -25,6 +25,12 @@ return-to-amo-addon-title = La oss nå hente <img data-l10n-name="icon"/><b>{ $a
 return-to-amo-add-extension-label = Legg til utvidelsen
 return-to-amo-add-theme-label = Legg til temaet
 
+##  Variables: $addon-name (String) - Name of the add-on to be installed
+
+mr1-return-to-amo-subtitle = Si hei til { -brand-short-name }
+mr1-return-to-amo-addon-title = Du har en rask nettleser, privat nettleser for hånden. Nå kan du legge til <b>{ $addon-name }</b> og gjøre enda mer med { -brand-short-name }.
+mr1-return-to-amo-add-extension-label = Legg til { $addon-name }
+
 ## Multistage onboarding strings (about:welcome pages)
 
 # Aria-label to make the "steps" of multistage onboarding visible to screen readers.
@@ -325,44 +331,30 @@ mr2022-onboarding-colorway-subtitle = Uavhengige stemmer kan endre kultur.
 mr2022-onboarding-colorway-primary-button-label-continue = Still inn og fortsett
 mr2022-onboarding-existing-colorway-checkbox-label = Gjør { -firefox-home-brand-name } til din fargerike startside
 mr2022-onboarding-colorway-label-default = Standard
-mr2022-onboarding-colorway-tooltip-default =
-    .title = Standard
 mr2022-onboarding-colorway-tooltip-default2 =
     .title = Gjeldende { -brand-short-name }-farger
 mr2022-onboarding-colorway-description-default = <b>Bruk mine nåværende { -brand-short-name }-farger.</b>
 mr2022-onboarding-colorway-label-playmaker = Spiller
-mr2022-onboarding-colorway-tooltip-playmaker =
-    .title = Spiller
 mr2022-onboarding-colorway-tooltip-playmaker2 =
     .title = Spiller (rød)
 mr2022-onboarding-colorway-description-playmaker = <b>Du er en spiller.</b> Du skaper muligheter til å vinne og hjelper alle rundt deg med å heve spillet sitt.
 mr2022-onboarding-colorway-label-expressionist = Ekspresjonistisk
-mr2022-onboarding-colorway-tooltip-expressionist =
-    .title = Ekspresjonistisk
 mr2022-onboarding-colorway-tooltip-expressionist2 =
     .title = Ekspresjonistisk (gul)
 mr2022-onboarding-colorway-description-expressionist = <b>Du er en ekspresjonist.</b> Du ser verden annerledes og kreasjonene dine vekker andres følelser.
 mr2022-onboarding-colorway-label-visionary = Visjonær
-mr2022-onboarding-colorway-tooltip-visionary =
-    .title = Visjonær
 mr2022-onboarding-colorway-tooltip-visionary2 =
     .title = Visjonær (grønn)
 mr2022-onboarding-colorway-description-visionary = <b>Du er en visjonær.</b> Du stiller spørsmål ved status quo og får andre til å forestille seg en bedre fremtid.
 mr2022-onboarding-colorway-label-activist = Aktivist
-mr2022-onboarding-colorway-tooltip-activist =
-    .title = Aktivist
 mr2022-onboarding-colorway-tooltip-activist2 =
     .title = Aktivist (blå)
 mr2022-onboarding-colorway-description-activist = <b>Du er en aktivist.</b> Du engasjerer deg for å gjøre verden bedre, og du får andre med deg.
 mr2022-onboarding-colorway-label-dreamer = Drømmer
-mr2022-onboarding-colorway-tooltip-dreamer =
-    .title = Drømmer
 mr2022-onboarding-colorway-tooltip-dreamer2 =
     .title = Drømmer (lilla)
 mr2022-onboarding-colorway-description-dreamer = <b>Du er en drømmer.</b> Du tror at formue favoriserer de dristige og inspirerer andre til å være modige.
 mr2022-onboarding-colorway-label-innovator = Innovatør
-mr2022-onboarding-colorway-tooltip-innovator =
-    .title = Innovatør
 mr2022-onboarding-colorway-tooltip-innovator2 =
     .title = Innovatør (oransje)
 mr2022-onboarding-colorway-description-innovator = <b>Du er en innovatør.</b> Du ser muligheter overalt og påvirker livene til alle rundt deg.
@@ -417,9 +409,11 @@ mr2022-onboarding-import-image-alt =
     .aria-label = Person som kjører på et skateboard med en boks med programvareikoner
 mr2022-onboarding-mobile-download-image-alt =
     .aria-label = Frosker som hopper over liljeblokker med en QR-kode i midten for å laste ned { -brand-product-name } for mobil
+mr2022-onboarding-pin-private-image-alt =
+    .aria-label = En tryllestav får logoen for { -brand-product-name } privat nettlesing til å komme ut av en hatt
 mr2022-onboarding-privacy-segmentation-image-alt =
     .aria-label = Lyshudede og mørkhudede hender gir hverandre en high five
 mr2022-onboarding-gratitude-image-alt =
     .aria-label = Utsikt over en solnedgang gjennom et vindu med en rev og en stueplante i en vinduskarm
 mr2022-onboarding-colorways-image-alt =
-    .aria-label = En hånd spraymaler maler en fargerik collage av et grønt øye, oransje sko, rød basketball, lilla hodetelefoner, blått hjerte og gul krone
+    .aria-label = En hånd spraymaler en fargerik collage av et grønt øye, oransje sko, rød basketball, lilla hodetelefoner, blått hjerte og gul krone

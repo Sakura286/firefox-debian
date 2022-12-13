@@ -136,11 +136,14 @@ urlbar-addons-notification-anchor =
 urlbar-tip-help-icon =
     .title = Дапамога
 urlbar-search-tips-confirm = Добра, зразумела
+urlbar-search-tips-confirm-short = Зразумела
 # Read out before Urlbar Tip text content so screenreader users know the
 # subsequent text is a tip offered by the browser. It should end in a colon or
 # localized equivalent.
 urlbar-tip-icon-description =
     .alt = Парада:
+urlbar-result-menu-button =
+    .title = Адкрыць меню
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -149,6 +152,8 @@ urlbar-tip-icon-description =
 
 urlbar-search-tips-onboard = Уводзьце менш, знаходзьце больш: Пошук { $engineName } наўпрост у адрасным радку.
 urlbar-search-tips-redirect-2 = Пачніце свой пошук у адрасным радку, каб пабачыць прапановы ад { $engineName } і з вашай гісторыі аглядання.
+# Make sure to match the name of the Search panel in settings.
+urlbar-search-tips-persist = Пошук стаў прасцейшым. Паспрабуйце ўдакладніць свой пошукавы запыт тут, у адрасным радку. Каб паказваць URL-адрас замест гэтага, наведайце раздзел «Пошук» у наладах.
 # Prompts users to use the Urlbar when they are typing in the domain of a
 # search engine, e.g. google.com or amazon.com.
 urlbar-tabtosearch-onboard = Выберыце гэты ярлык, каб хутчэй знайсці патрэбнае.
@@ -371,8 +376,8 @@ identity-connection-internal = Гэта бяспечная { -brand-short-name }
 identity-connection-file = Гэта старонка захоўваецца на вашым камп'ютары.
 identity-extension-page = Гэтая старонка загружана з пашырэння.
 identity-active-blocked = { -brand-short-name } заблакаваў небяспечныя часткі старонкі.
-identity-custom-root = Падключэнне пацверджана сертыфікатам эмітэнта, які не прызнаны Mozilla.
-identity-passive-loaded = Некаторыя часткі гэтай старонкі небяспечныя (напрыклад, выявы).
+identity-custom-root = Злучэнне пацверджана сертыфікатам эмітэнта, які не прызнаны Mozilla.
+identity-passive-loaded = Некаторыя часткі гэтай старонкі небяспечныя (напрыклад, відарысы).
 identity-active-loaded = Вы адключылі ахову на гэтай старонцы.
 identity-weak-encryption = Гэта старонка ўжывае слабы тып шыфравання.
 identity-insecure-login-forms = Лагіны, уведзеныя на гэтай старонцы, могуць быць скампраметаваны.
@@ -615,7 +620,7 @@ urlbar-result-action-tabtosearch-web = Шукайце з дапамогай { $e
 #  (e.g. Amazon).
 urlbar-result-action-tabtosearch-other-engine = Шукайце ў { $engine } наўпрост з адраснага радка
 # Action text for copying to clipboard.
-urlbar-result-action-copy-to-clipboard = Капіраваць
+urlbar-result-action-copy-to-clipboard = Капіяваць
 # Shows the result of a formula expression being calculated, the last = sign will be shown
 # as part of the result (e.g. "= 2").
 # Variables
@@ -932,3 +937,20 @@ private-browsing-indicator-label = Прыватнае агляданне
 unified-extensions-button =
     .label = Пашырэнні
     .tooltiptext = Пашырэнні
+
+## Unified extensions button when permission(s) are needed.
+## Note that the new line is intentionally part of the tooltip.
+
+unified-extensions-button-permissions-needed =
+    .label = Пашырэнні
+    .tooltiptext =
+        Пашырэнні
+        Неабходны дазвол
+
+## Autorefresh blocker
+
+refresh-blocked-refresh-label = { -brand-short-name } прадухіліў самастойнае абнаўленне старонкі.
+refresh-blocked-redirect-label = { -brand-short-name } прадухіліў аўтаматычнае перанакіраванне з гэтай старонкі на іншую.
+refresh-blocked-allow =
+    .label = Дазволіць
+    .accesskey = Д

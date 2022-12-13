@@ -154,6 +154,16 @@ downloading-file-opens-in-minutes = در { $minutes } دقیقه دیگر باز
 downloading-file-opens-in-minutes-and-seconds = در { $minutes } دقیقه و { $seconds } ثانیه دیگر باز خواهد شد…
 downloading-file-opens-in-seconds = در { $seconds } ثانیه دیگر باز خواهد شد…
 downloading-file-opens-in-some-time = پس از اتمام باز خواهد شد…
+downloading-file-opens-in-hours-and-minutes-2 =
+    .value = در { $hours } ساعت و { $minutes } دقیقه دیگر باز خواهد شد…
+downloading-file-opens-in-minutes-2 =
+    .value = در { $minutes } دقیقه دیگر باز خواهند شد…
+downloading-file-opens-in-minutes-and-seconds-2 =
+    .value = در { $minutes } دقیقه و { $seconds } ثانیه دیگر باز خواهد شد…
+downloading-file-opens-in-seconds-2 =
+    .value = در { $seconds } ثانیه دیگر باز خواهد شد…
+downloading-file-opens-in-some-time-2 =
+    .value = پس از اتمام باز خواهد شد…
 downloading-file-click-to-open =
     .value = پس از اتمام باز شود
 
@@ -212,3 +222,17 @@ downloads-more-downloading =
         [one] { $count } پروندهٔ بیشتر در حال دریافت هستند
        *[other] { $count } پروندهٔ بیشتر در حال دریافت هستند
     }
+
+## Download errors
+
+downloads-error-alert-title = خطای بارگیری
+# Variables:
+#   $extension (String): the name of the blocking extension.
+downloads-error-blocked-by = ذخیره بارگیری به دلیل مسدود بودن توسط { $extension } امکان‌پذیر نیست.
+# Used when the name of the blocking extension is unavailable.
+downloads-error-extension = بارگیری ذخیره نمی‌شود زیرا توسط یک برنامهٔ افزودنی مسدود شده است.
+# Line breaks in this message are meaningful, and should be maintained.
+downloads-error-generic =
+    ذخیرهٔ بارگیری به دلیل خطای نامعلومی شکست خورد.
+    
+    لطفاً دوباره تلاش کنید.

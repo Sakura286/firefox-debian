@@ -136,11 +136,14 @@ urlbar-addons-notification-anchor =
 urlbar-tip-help-icon =
     .title = 도움 받기
 urlbar-search-tips-confirm = 확인
+urlbar-search-tips-confirm-short = 확인
 # Read out before Urlbar Tip text content so screenreader users know the
 # subsequent text is a tip offered by the browser. It should end in a colon or
 # localized equivalent.
 urlbar-tip-icon-description =
     .alt = 팁:
+urlbar-result-menu-button =
+    .title = 메뉴 열기
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -149,6 +152,8 @@ urlbar-tip-icon-description =
 
 urlbar-search-tips-onboard = 입력은 더 적게하고 더 많이 찾기: 주소 표시줄에서 바로 { $engineName } 검색해 보세요.
 urlbar-search-tips-redirect-2 = 주소 표시줄에서 검색을 시작하여 { $engineName }의 제안 및 방문 기록을 확인하세요.
+# Make sure to match the name of the Search panel in settings.
+urlbar-search-tips-persist = 검색이 더욱 간편해졌습니다. 여기 주소 표시줄에서 더 구체적으로 검색해 보세요. URL을 대신 표시하려면 설정의 검색으로 이동하세요.
 # Prompts users to use the Urlbar when they are typing in the domain of a
 # search engine, e.g. google.com or amazon.com.
 urlbar-tabtosearch-onboard = 더 빨리 찾으려면 여기에서 하세요.
@@ -225,7 +230,7 @@ search-one-offs-with-title = 이번만 검색:
 search-one-offs-change-settings-compact-button =
     .tooltiptext = 검색 설정 변경
 search-one-offs-context-open-new-tab =
-    .label = 새 탭에 검색
+    .label = 새 탭에서 검색
     .accesskey = T
 search-one-offs-context-set-as-default =
     .label = 기본 검색 엔진으로 설정
@@ -921,3 +926,20 @@ private-browsing-indicator-label = 사생활 보호 모드
 unified-extensions-button =
     .label = 확장 기능
     .tooltiptext = 확장 기능
+
+## Unified extensions button when permission(s) are needed.
+## Note that the new line is intentionally part of the tooltip.
+
+unified-extensions-button-permissions-needed =
+    .label = 확장 기능
+    .tooltiptext =
+        확장 기능
+        권한 필요
+
+## Autorefresh blocker
+
+refresh-blocked-refresh-label = { -brand-short-name }가 이 페이지를 자동으로 다시 로드하지 못하도록 차단했습니다.
+refresh-blocked-redirect-label = { -brand-short-name }가 이 페이지에서 다른 페이지로 자동으로 바뀌는 것을 차단했습니다.
+refresh-blocked-allow =
+    .label = 허용
+    .accesskey = A

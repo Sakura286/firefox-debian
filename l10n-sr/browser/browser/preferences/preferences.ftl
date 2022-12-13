@@ -97,6 +97,21 @@ restart-later = Рестартуј касније
 ## Variables:
 ##   $name (String): name of the extension
 
+# This string is shown to notify the user that the password manager setting
+# is being controlled by an extension
+extension-controlling-password-saving = <img data-l10n-name="icon"/> <strong>{ $name }</strong> контролише ово подешавање.
+# This string is shown to notify the user that their notifications permission
+# is being controlled by an extension.
+extension-controlling-web-notifications = <img data-l10n-name="icon"/> <strong>{ $name }</strong> контролише ово подешавање.
+# This string is shown to notify the user that Container Tabs
+# are being enabled by an extension.
+extension-controlling-privacy-containers = <img data-l10n-name="icon"/> <strong>{ $name }</strong> захтева картице у контејнеру.
+# This string is shown to notify the user that their content blocking "All Detected Trackers"
+# preferences are being controlled by an extension.
+extension-controlling-websites-content-blocking-all-trackers = <img data-l10n-name="icon"/> <strong>{ $name }</strong> контролише ово подешавање.
+# This string is shown to notify the user that their proxy configuration preferences
+# are being controlled by an extension.
+extension-controlling-proxy-config = <img data-l10n-name ="icon"/> <strong>{ $name }</strong> контролише како се { -brand-short-name } повезује на интернет.
 # This string is shown after the user disables an extension to notify the user
 # how to enable an extension that they disabled.
 #
@@ -192,6 +207,45 @@ containers-remove-cancel-button = Не уклањај
 ## General Section - Language & Appearance
 
 language-and-appearance-header = Језик и изглед
+preferences-web-appearance-header = Изглед веб странице
+preferences-web-appearance-description = Неке веб странице прилагођавају своју шему боја према вашим жељама. Изаберите шему боја коју желите да користите за те сајтове.
+preferences-web-appearance-choice-browser = { -brand-short-name } тема
+preferences-web-appearance-choice-system = Системска тема
+preferences-web-appearance-choice-auto = Аутоматски
+preferences-web-appearance-choice-light = Светла
+preferences-web-appearance-choice-dark = Тамна
+preferences-web-appearance-choice-tooltip-browser =
+    .title = Ускладите позадину и садржај веб сајта са подешавањима { -brand-short-name } теме.
+preferences-web-appearance-choice-tooltip-system =
+    .title = Ускладите позадину и садржај веб сајта са подешавањима система.
+preferences-web-appearance-choice-tooltip-auto =
+    .title = Аутоматски промените позадину и садржај веб сајта на основу подешавања система и { -brand-short-name } теме.
+preferences-web-appearance-choice-tooltip-light =
+    .title = Користите светлу тему за позадину и садржај веб странице.
+preferences-web-appearance-choice-tooltip-dark =
+    .title = Користите тамну тему за позадину и садржај веб странице.
+preferences-web-appearance-choice-input-browser =
+    .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
+preferences-web-appearance-choice-input-system =
+    .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
+preferences-web-appearance-choice-input-auto =
+    .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
+preferences-web-appearance-choice-input-light =
+    .aria-description = { preferences-web-appearance-choice-tooltip-light.title }
+preferences-web-appearance-choice-input-dark =
+    .aria-description = { preferences-web-appearance-choice-tooltip-dark.title }
+# This can appear when using windows HCM or "Override colors: always" without
+# system colors.
+preferences-web-appearance-override-warning = Ваш избор боја мења изглед веб странице. <a data-l10n-name="colors-link">Управљајте бојама</a>
+# This message contains one link. It can be moved within the sentence as needed
+# to adapt to your language, but should not be changed.
+preferences-web-appearance-footer = Управљајте { -brand-short-name } темама у <a data-l10n-name="themes-link">Проширењима и темама</a>
+preferences-colors-header = Боје
+preferences-colors-description = Замените подразумеване { -brand-short-name } боје за текст, позадину веб сајта и везе.
+preferences-colors-manage-button =
+    .label = Управљајте бојама…
+    .accesskey = У
+preferences-fonts-header = Фонтови
 default-font = Фонт:
     .accesskey = ф
 default-font-size = Величина:
@@ -331,6 +385,13 @@ applications-use-os-default-label =
 
 ##
 
+applications-handle-new-file-types-description = Шта { -brand-short-name } треба да ради са другим датотекама?
+applications-save-for-new-types =
+    .label = Сачувај датотеке
+    .accesskey = С
+applications-ask-before-handling =
+    .label = Питај да отворите или сачувате датотеке
+    .accesskey = П
 drm-content-header = Садржај са заштитом ауторских права (DRM)
 play-drm-content =
     .label = Пуштај садржај заштићен DRM-ом
@@ -383,6 +444,9 @@ update-application-warning-cross-user-setting = Ово подешавање се
 update-application-use-service =
     .label = При инсталацији ажурирања користи позадинску услугу
     .accesskey = н
+update-application-suppress-prompts =
+    .label = Прикажи мање обавештења о ажурирању
+    .accesskey = П
 update-setting-write-failure-title2 = Грешка при чувању подешавања ажурирања
 # Variables:
 #   $path (String) - Path to the configuration file
@@ -428,6 +492,9 @@ browsing-use-autoscroll =
 browsing-use-smooth-scrolling =
     .label = Глатко померање
     .accesskey = Г
+browsing-gtk-use-non-overlay-scrollbars =
+    .label = Увек прикажи траке за померање
+    .accesskey = а
 browsing-use-onscreen-keyboard =
     .label = Прикажи тастатуру на екрану када је потребно
     .accesskey = т
@@ -478,6 +545,8 @@ home-restore-defaults =
 # while "Home" and "(Default)" can be localized.
 home-mode-choice-default =
     .label = почетна страница Firefox-а (подразумевано)
+home-mode-choice-default-fx =
+    .label = { -firefox-home-brand-name } (Подразумевано)
 home-mode-choice-custom =
     .label = прилагођена адреса…
 home-mode-choice-blank =
@@ -503,6 +572,8 @@ choose-bookmark =
 
 home-prefs-content-header = Почетна страница Firefox-а
 home-prefs-content-description = Одаберите садржај који желите на почетној страници Firefox-а.
+home-prefs-content-header2 = { -firefox-home-brand-name } садржај
+home-prefs-content-description2 = Изаберите какав садржај желите да видите на { -firefox-home-brand-name } екрану.
 home-prefs-search-header =
     .label = Веб-претрага
 home-prefs-shortcuts-header =
@@ -523,6 +594,8 @@ home-prefs-recommended-by-description-new = Изузетан садржај ко
 home-prefs-recommended-by-learn-more = Како ово ради
 home-prefs-recommended-by-option-sponsored-stories =
     .label = Спонзорисане приче
+home-prefs-recommended-by-option-recent-saves =
+    .label = Прикажи недавно сачувано
 home-prefs-highlights-option-visited-pages =
     .label = Посећене странице
 home-prefs-highlights-options-bookmarks =
@@ -576,6 +649,11 @@ search-suggestions-option =
 search-show-suggestions-url-bar-option =
     .label = У траци за адресу
     .accesskey = ц
+# With this option enabled, on the search results page
+# the URL will be replaced by the search terms in the address bar
+# when using the current default search engine.
+search-show-search-term-option =
+    .label = На страници резултата претраге подразумеваног претраживача, уместо веб адресе прикажи појмове за претрагу
 # This string describes what the user will observe when the system
 # prioritizes search suggestions over browsing history in the results
 # that extend down from the address bar. In the original English string,
@@ -904,6 +982,10 @@ sitedata-block-desc = Тип блокираних колачића
     .accesskey = Т
 sitedata-option-block-cross-site-trackers =
     .label = Елементи за праћење трећих страна
+sitedata-option-block-cross-site-tracking-cookies =
+    .label = Колачићи за праћење трећих страна
+sitedata-option-block-cross-site-cookies =
+    .label = Колачићи за праћење трећих страна и изолација преосталих колачића
 sitedata-option-block-unvisited =
     .label = Колачићи са непосећених веб сајтова
 sitedata-option-block-all-third-party =
@@ -943,7 +1025,11 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = Претраживачи
     .accesskey = ж
+addressbar-locbar-quickactions-option =
+    .label = Брзе радње
+    .accesskey = Б
 addressbar-suggestions-settings = Промени подешавања за предлоге претраживача
+addressbar-quickactions-learn-more = Сазнајте више
 
 ## Privacy Section - Content Blocking
 
@@ -974,9 +1060,10 @@ content-blocking-etp-custom-desc = Изаберите које елементе 
 content-blocking-etp-blocking-desc = { -brand-short-name } блокира следеће:
 content-blocking-private-windows = Садржај који прати у приватним прозорима
 content-blocking-cross-site-cookies-in-all-windows = Колачићи трећих страна у свим прозорима (укључујући колачиће за праћење)
+content-blocking-cross-site-cookies-in-all-windows2 = Колачићи трећих страна у свим прозорима
 content-blocking-cross-site-tracking-cookies = Колачићи за праћење трећих страна
 content-blocking-all-cross-site-cookies-private-windows = Колачићи трећих страна у приватним прозорима
-content-blocking-cross-site-tracking-cookies-plus-isolate = Пратиоци с унакрсних страница и изолација преосталих колачића
+content-blocking-cross-site-tracking-cookies-plus-isolate = Колачићи за праћење трећих страна и изолација преосталих колачића
 content-blocking-social-media-trackers = Елементи за праћење са друштвених мрежа
 content-blocking-all-cookies = Сви колачићи
 content-blocking-unvisited-cookies = Колачићи са непосећених сајтова
@@ -984,6 +1071,15 @@ content-blocking-all-windows-tracking-content = Садржај који прат
 content-blocking-all-third-party-cookies = Све колачиће треће стране
 content-blocking-cryptominers = Крипторудари
 content-blocking-fingerprinters = Сакупљачи дигиталних отисака
+# "Test pilot" is used as a verb. Possible alternatives:
+# "Be the first to try", "Join an early experiment".
+content-blocking-etp-standard-tcp-rollout-checkbox =
+    .label = Испробајте нашу најјачу функцију приватности до сада
+    .accesskey = И
+# "Contains" here means "isolates", "limits".
+content-blocking-etp-standard-tcp-rollout-description = Свеобухватна заштита од колачића везује колачиће за сајт на ком се тренутно налазите, тако да елементи за праћење не могу да их користе за даље праћење.
+content-blocking-etp-standard-tcp-rollout-learn-more = Сазнајте више
+content-blocking-etp-standard-tcp-title = Укључује свеобухватну заштиту од колачића, нашу најјачу функцију заштите приватности
 content-blocking-warning-title = Напомена!
 content-blocking-and-isolating-etp-warning-description-2 = Ово подешавање може довести до тога да неки сајтови не приказују садржај или не раде исправно. Ако се чини да неки сајт не ради исправно, покушајте да онемогућите заштиту од праћења да би онда учитао сав садржај.
 content-blocking-warning-learn-how = Научите како
@@ -1097,6 +1193,12 @@ addon-recommendations-link = Сазнајте више
 collection-health-report-disabled = У овој верзији је слање података онемогућено.
 collection-backlogged-crash-reports-with-link = Дозволи да { -brand-short-name } шаље заостале извештаје о отказивању у моје име <a data-l10n-name="crash-reports-link">Сазнајте више</a>
     .accesskey = љ
+privacy-segmentation-section-header = Нове функције које побољшавају ваше прегледање
+privacy-segmentation-section-description = Када нудимо функције које користе ваше податке да би вам пружиле личније искуство:
+privacy-segmentation-radio-off =
+    .label = Користите { -brand-product-name } препоруке
+privacy-segmentation-radio-on =
+    .label = Прикажи детаљне информације
 
 ## Privacy Section - Security
 ##

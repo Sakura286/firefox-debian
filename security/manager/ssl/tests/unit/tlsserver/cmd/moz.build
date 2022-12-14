@@ -9,15 +9,12 @@ GeckoSimplePrograms(
         "BadCertAndPinningServer",
         "DelegatedCredentialsServer",
         "EncryptedClientHelloServer",
-        "FaultyServer",
         "GenerateOCSPResponse",
         "OCSPStaplingServer",
         "SanctionsTestServer",
     ],
     linkage=None,
 )
-
-DEFINES["NSS_USE_STATIC_LIBS"] = True
 
 LOCAL_INCLUDES += [
     "../../../../../../nss/lib/ssl",

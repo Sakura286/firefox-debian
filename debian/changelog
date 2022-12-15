@@ -1,3 +1,15 @@
+firefox (108.0-2) unstable; urgency=medium
+
+  * security/manager/ssl/tests/unit/tlsserver/cmd/moz.build,
+    security/manager/ssl/tests/unit/tlsserver/lib/moz.build,
+    security/moz.build: Pseudo-revert bz#1754746 and bz#1799121.
+    Closes: #1026072.
+  * .cargo/config.in, Cargo.lock, Cargo.toml, third_party/rust/uniffi*,
+    third_party/rust/weedle2*: Make uniffi-bindgen more deterministic
+    across platforms.
+
+ -- Mike Hommey <glandium@debian.org>  Thu, 15 Dec 2022 17:42:19 +0900
+
 firefox (108.0-1) unstable; urgency=medium
 
   * New upstream release.

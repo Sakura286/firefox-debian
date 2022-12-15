@@ -5684,8 +5684,7 @@ checksum = "957e51f3646910546462e67d5f7599b9e4fb8acdd304b087a6494730f9eebf04"
 [[package]]
 name = "uniffi"
 version = "0.21.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f54af5ada67d1173457a99a7bb44a7917f63e7466764cb4714865c7a6678b830"
+source = "git+https://github.com/glandium/uniffi-rs?rev=8f889cf198ae7ffa9341423cb5a07ed39c07463a#8f889cf198ae7ffa9341423cb5a07ed39c07463a"
 dependencies = [
  "anyhow",
  "bytes 1.2.1",
@@ -5794,8 +5793,7 @@ dependencies = [
 [[package]]
 name = "uniffi_bindgen"
 version = "0.21.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "12cc4af3c0180c7e86c4a3acf2b6587af04ba2567b1e948993df10f421796621"
+source = "git+https://github.com/glandium/uniffi-rs?rev=8f889cf198ae7ffa9341423cb5a07ed39c07463a#8f889cf198ae7ffa9341423cb5a07ed39c07463a"
 dependencies = [
  "anyhow",
  "askama",
@@ -5817,8 +5815,7 @@ dependencies = [
 [[package]]
 name = "uniffi_build"
 version = "0.21.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "510287c368a9386eb731ebe824a6fc6c82a105e20d020af1aa20519c1c1561db"
+source = "git+https://github.com/glandium/uniffi-rs?rev=8f889cf198ae7ffa9341423cb5a07ed39c07463a#8f889cf198ae7ffa9341423cb5a07ed39c07463a"
 dependencies = [
  "anyhow",
  "camino",
@@ -5826,10 +5823,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "uniffi_checksum_derive"
+version = "0.21.0"
+source = "git+https://github.com/glandium/uniffi-rs?rev=8f889cf198ae7ffa9341423cb5a07ed39c07463a#8f889cf198ae7ffa9341423cb5a07ed39c07463a"
+dependencies = [
+ "quote",
+ "syn",
+]
+
+[[package]]
 name = "uniffi_macros"
 version = "0.21.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5c8604503caa2cbcf271578dc51ca236d40e3b22e1514ffa2e638e2c39f6ad10"
+source = "git+https://github.com/glandium/uniffi-rs?rev=8f889cf198ae7ffa9341423cb5a07ed39c07463a#8f889cf198ae7ffa9341423cb5a07ed39c07463a"
 dependencies = [
  "bincode",
  "camino",
@@ -5847,10 +5852,10 @@ dependencies = [
 [[package]]
 name = "uniffi_meta"
 version = "0.21.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cd9417cc653937681436b93838d8c5f97a5b8c58697813982ee8810bd1dc3b57"
+source = "git+https://github.com/glandium/uniffi-rs?rev=8f889cf198ae7ffa9341423cb5a07ed39c07463a#8f889cf198ae7ffa9341423cb5a07ed39c07463a"
 dependencies = [
  "serde",
+ "uniffi_checksum_derive",
 ]
 
 [[package]]
@@ -6179,6 +6184,7 @@ dependencies = [
  "num_cpus",
  "objc",
  "rayon",
+ "remove_dir_all",
  "swgl",
  "thin-vec",
  "tracy-rs",
@@ -6186,7 +6192,6 @@ dependencies = [
  "webrender",
  "winapi",
  "wr_malloc_size_of",
- "remove_dir_all",
 ]
 
 [[package]]
@@ -6211,8 +6216,7 @@ dependencies = [
 [[package]]
 name = "weedle2"
 version = "4.0.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2e79c5206e1f43a2306fd64bdb95025ee4228960f2e6c5a8b173f3caaf807741"
+source = "git+https://github.com/glandium/uniffi-rs?rev=8f889cf198ae7ffa9341423cb5a07ed39c07463a#8f889cf198ae7ffa9341423cb5a07ed39c07463a"
 dependencies = [
  "nom 7.1.1",
 ]

@@ -752,7 +752,7 @@ license file's hash.
             stdout=subprocess.PIPE,
             env=env,
         )
-        if False and res.returncode:
+        if res.returncode:
             vet = json.loads(res.stdout)
             logged_error = False
             for failure in vet.get("failures", []):

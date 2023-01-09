@@ -36,17 +36,11 @@ pub enum Literal {
 
 // Represent the radix of integer literal values.
 // We preserve the radix into the generated bindings for readability reasons.
-#[derive(Debug, Clone, Copy)]
+#[derive(Debug, Clone, Copy, Checksum)]
 pub enum Radix {
     Decimal = 10,
     Octal = 8,
     Hexadecimal = 16,
-}
-
-impl Checksum for Radix {
-    fn checksum<H: ::core::hash::Hasher>(&self, state: &mut H) {
-        state.write(&(*self as u64).to_le_bytes());
-    }
 }
 
 pub(super) fn convert_default_value(

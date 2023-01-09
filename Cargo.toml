@@ -165,12 +165,6 @@ tabs = { git = "https://github.com/mozilla/application-services", rev = "b09ffe2
 viaduct = { git = "https://github.com/mozilla/application-services", rev = "b09ffe23ee60a066176e5d7f9f2c6cd95c528ceb" }
 webext-storage = { git = "https://github.com/mozilla/application-services", rev = "b09ffe23ee60a066176e5d7f9f2c6cd95c528ceb" }
 
-uniffi = { git = "https://github.com/glandium/uniffi-rs", rev="8f889cf198ae7ffa9341423cb5a07ed39c07463a" }
-uniffi_bindgen = { git = "https://github.com/glandium/uniffi-rs", rev="8f889cf198ae7ffa9341423cb5a07ed39c07463a" }
-uniffi_build = { git = "https://github.com/glandium/uniffi-rs", rev="8f889cf198ae7ffa9341423cb5a07ed39c07463a" }
-uniffi_macros = { git = "https://github.com/glandium/uniffi-rs", rev="8f889cf198ae7ffa9341423cb5a07ed39c07463a" }
-uniffi_meta = { git = "https://github.com/glandium/uniffi-rs", rev="8f889cf198ae7ffa9341423cb5a07ed39c07463a" }
-
 # Patch mio 0.6 to use winapi 0.3 and miow 0.3, getting rid of winapi 0.2.
 # There is not going to be new version of mio 0.6, mio now being >= 0.7.11.
 [patch.crates-io.mio]
@@ -183,8 +177,12 @@ path = "third_party/rust/mio-0.6.23"
 # duplicate crates.
 
 [patch."https://github.com/mozilla/uniffi-rs.git"]
-uniffi = { git = "https://github.com/glandium/uniffi-rs", rev="8f889cf198ae7ffa9341423cb5a07ed39c07463a" }
-uniffi_bindgen = { git = "https://github.com/glandium/uniffi-rs", rev="8f889cf198ae7ffa9341423cb5a07ed39c07463a" }
-uniffi_build = { git = "https://github.com/glandium/uniffi-rs", rev="8f889cf198ae7ffa9341423cb5a07ed39c07463a" }
-uniffi_macros = { git = "https://github.com/glandium/uniffi-rs", rev="8f889cf198ae7ffa9341423cb5a07ed39c07463a" }
-#weedle2 = "=4.0.0"
+uniffi = "=0.21.1"
+#uniffi_bindgen = "=0.21.1"
+uniffi_build = "=0.21.1"
+uniffi_macros = "=0.21.1"
+weedle2 = "=4.0.0"
+
+# Patched to use uniffi_version = 0.21.0 for checksums.
+[patch.crates-io.uniffi_bindgen]
+path = "third_party/rust/uniffi_bindgen"

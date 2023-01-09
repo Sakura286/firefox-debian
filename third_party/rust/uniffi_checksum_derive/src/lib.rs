@@ -7,9 +7,22 @@
 
 use proc_macro::TokenStream;
 use quote::{format_ident, quote};
-use syn::{parse_macro_input, Data, DeriveInput, Fields, Index};
+use syn::{parse_macro_input, Attribute, Data, DeriveInput, Expr, ExprLit, Fields, Index, Lit};
 
-#[proc_macro_derive(Checksum)]
+fn has_ignore_attribute(attrs: &[Attribute]) -> bool {
+    attrs.iter().any(|attr| {
+        if attr.path.is_ident("checksum_ignore") {
+            if !attr.tokens.is_empty() {
+                panic!("#[checksum_ignore] doesn't accept extra information");
+            }
+            true
+        } else {
+            false
+        }
+    })
+}
+
+#[proc_macro_derive(Checksum, attributes(checksum_ignore))]
 pub fn checksum_derive(input: TokenStream) -> TokenStream {
     let input: DeriveInput = parse_macro_input!(input);
 
@@ -28,23 +41,32 @@ pub fn checksum_derive(input: TokenStream) -> TokenStream {
             quote!()
         }
         Data::Enum(enum_) => {
-            let match_inner = enum_.variants.iter().enumerate().map(|(num, variant)| {
-                let num = num as u64;
+            let mut next_discriminant = 0u64;
+            let match_inner = enum_.variants.iter().map(|variant| {
                 let ident = &variant.ident;
-                if variant.discriminant.is_some() {
-                    panic!("#[derive(Checksum)] doesn't support explicit discriminants in enums");
+                if has_ignore_attribute(&variant.attrs) {
+                    panic!("#[checksum_ignore] is not supported in enums");
                 }
-                let discriminant = quote! { state.write(&#num.to_le_bytes()) };
+                match &variant.discriminant {
+                    Some((_, Expr::Lit(ExprLit { lit: Lit::Int(value), .. }))) => {
+                        next_discriminant = value.base10_parse::<u64>().unwrap();
+                    }
+                    Some(_) => {
+                        panic!("#[derive(Checksum)] doesn't support non-numeric explicit discriminants in enums");
+                    }
+                    None => {}
+                }
+                let discriminant = quote! { state.write(&#next_discriminant.to_le_bytes()) };
+                next_discriminant += 1;
                 match &variant.fields {
                     Fields::Unnamed(fields) => {
                         let field_idents = fields
                             .unnamed
                             .iter()
                             .enumerate()
-                            .map(|(num, _)| format_ident!("__self_{}", num))
-                            .collect::<Vec<_>>();
+                            .map(|(num, _)| format_ident!("__self_{}", num));
                         let field_stmts = field_idents
-                            .iter()
+                            .clone()
                             .map(|ident| quote! { Checksum::checksum(#ident, state); });
                         quote! {
                             Self::#ident(#(#field_idents,)*) => {
@@ -57,10 +79,9 @@ pub fn checksum_derive(input: TokenStream) -> TokenStream {
                         let field_idents = fields
                             .named
                             .iter()
-                            .map(|field| field.ident.as_ref().unwrap())
-                            .collect::<Vec<_>>();
+                            .map(|field| field.ident.as_ref().unwrap());
                         let field_stmts = field_idents
-                            .iter()
+                            .clone()
                             .map(|ident| quote! { Checksum::checksum(#ident, state); });
                         quote! {
                             Self::#ident { #(#field_idents,)* } => {
@@ -79,18 +100,19 @@ pub fn checksum_derive(input: TokenStream) -> TokenStream {
             }
         }
         Data::Struct(struct_) => {
-            let stmts =
-                struct_
-                    .fields
-                    .iter()
-                    .enumerate()
-                    .map(|(num, field)| match field.ident.as_ref() {
+            let stmts = struct_
+                .fields
+                .iter()
+                .enumerate()
+                .filter_map(|(num, field)| {
+                    (!has_ignore_attribute(&field.attrs)).then(|| match field.ident.as_ref() {
                         Some(ident) => quote! { Checksum::checksum(&self.#ident, state); },
                         None => {
                             let i = Index::from(num);
                             quote! { Checksum::checksum(&self.#i, state); }
                         }
-                    });
+                    })
+                });
             quote! {
                 #(#stmts)*
             }
@@ -101,6 +123,7 @@ pub fn checksum_derive(input: TokenStream) -> TokenStream {
     };
 
     quote! {
+        #[automatically_derived]
         impl #impl_generics Checksum for #name #ty_generics #where_clause {
             fn checksum<__H: ::core::hash::Hasher>(&self, state: &mut __H) {
                 #code

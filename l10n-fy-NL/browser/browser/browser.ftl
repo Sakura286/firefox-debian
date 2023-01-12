@@ -144,6 +144,9 @@ urlbar-tip-icon-description =
     .alt = Tip:
 urlbar-result-menu-button =
     .title = Menu iepenje
+urlbar-result-menu-remove-from-history =
+    .label = Fuortsmite út skiednis
+    .accesskey = F
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -282,30 +285,42 @@ quickactions-addons = Add-ons besjen
 quickactions-cmd-addons2 = add-ons
 # Opens the bookmarks library window
 quickactions-bookmarks = Blêdwizers besjen
+# Opens the bookmarks library window
+quickactions-bookmarks2 = Blêdwizers beheare
 quickactions-cmd-bookmarks = blêdwizers
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Skiednis wiskje
 quickactions-cmd-clearhistory = skiednis wiskje
 # Opens about:downloads page
 quickactions-downloads = Downloads iepenje
+# Opens about:downloads page
+quickactions-downloads2 = Downloads besjen
 quickactions-cmd-downloads = downloads
 # Opens about:addons page in the extensions section
 quickactions-extensions = Utwreidingen beheare
 quickactions-cmd-extensions = útwreidingen
 # Opens the devtools web inspector
 quickactions-inspector = Inspector iepenje
+# Opens the devtools web inspector
+quickactions-inspector2 = Developer Tools iepenje
 quickactions-cmd-inspector = inspector, devtools
 # Opens about:logins
 quickactions-logins = Oanmeldingen werjaan
+# Opens about:logins
+quickactions-logins2 = Wachtwurden beheare
 quickactions-cmd-logins = oanmeldingen, wachtwurden
 # Opens about:addons page in the plugins section
 quickactions-plugins = Ynstekkers beheare…
 quickactions-cmd-plugins = ynstekkers
 # Opens the print dialog
 quickactions-print = Ofdrukke
+# Opens the print dialog
+quickactions-print2 = Side ôfdrukke
 quickactions-cmd-print = ôfdrukke
 # Opens a new private browsing window
 quickactions-private = Priveenavigaasjefinster iepenje
+# Opens a new private browsing window
+quickactions-private2 = Priveefinster iepenje
 quickactions-cmd-private = priveenavigaasje
 # Opens a SUMO article explaining how to refresh
 quickactions-refresh = { -brand-short-name } opfrisse
@@ -315,9 +330,13 @@ quickactions-restart = { -brand-short-name } opnij starte
 quickactions-cmd-restart = opnij starte
 # Opens the screenshot tool
 quickactions-screenshot2 = In skermôfdruk meitsje
+# Opens the screenshot tool
+quickactions-screenshot3 = In skermôfbylding meitsje
 quickactions-cmd-screenshot = skermôfdruk
 # Opens about:preferences
 quickactions-settings = Ynstellingen iepenje
+# Opens about:preferences
+quickactions-settings2 = Ynstellingen beheare
 quickactions-cmd-settings = ynstellingen, foarkarren, opsjes
 # Opens about:addons page in the themes section
 quickactions-themes = Tema’s beheare
@@ -327,6 +346,8 @@ quickactions-update = { -brand-short-name } bywurkje
 quickactions-cmd-update = bywurkje
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Boarne besjen
+# Opens the view-source UI with current pages source
+quickactions-viewsource2 = Sideboarne besjen
 quickactions-cmd-viewsource = boarne besjen, boarne
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -950,3 +971,12 @@ refresh-blocked-redirect-label = { -brand-short-name } hat opkeard dat dizze sid
 refresh-blocked-allow =
     .label = Tastean
     .accesskey = T
+
+## Firefox Relay integration
+
+firefox-relay-offer-why-relay = { -relay-brand-name } maskearret jo wiere e-mailadres om jo te beskermjen tsjin datalekken en spam.
+firefox-relay-offer-how-we-integrate = As jo trochgean, kinne jo nije { -relay-brand-short-name } e-mailmaskers streekrjocht fan jo { -brand-shorter-name }-wachtwurdenbehearder út oanmeitsje.
+# Variables:
+#  $sitename (String): name of the site where user enters their Relay mask
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-does = Wy stjoere alle e-mailberjochten fan <strong>{ $sitename }</strong> troch nei <strong>{ $useremail }</strong>.

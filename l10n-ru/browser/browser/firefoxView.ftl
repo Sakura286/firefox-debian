@@ -46,6 +46,9 @@ firefoxview-tabpickup-password-locked-header = Введите свой Осно�
 firefoxview-tabpickup-password-locked-description = Чтобы получить свои вкладки, вам потребуется ввести Основной пароль для { -brand-short-name }.
 firefoxview-tabpickup-password-locked-link = Подробнее
 firefoxview-tabpickup-password-locked-primarybutton = Введите Основной пароль
+firefoxview-tabpickup-signed-out-header = Войти, чтобы подключиться снова
+firefoxview-tabpickup-signed-out-description = Чтобы снова подключиться и получить свои вкладки, войдите в свой { -fxaccount-brand-name(case: "nominative") }.
+firefoxview-tabpickup-signed-out-primarybutton = Войти
 firefoxview-tabpickup-syncing = Подождите, пока вкладки синхронизируются. Это займёт одно мгновение.
 firefoxview-mobile-promo-header = Просматривайте вкладки со своего телефона или планшета
 firefoxview-mobile-promo-description = Чтобы просмотреть свои последние вкладки с мобильного устройства, войдите в { -brand-product-name } на iOS или Android.
@@ -54,9 +57,12 @@ firefoxview-mobile-confirmation-header = 🎉 Всё готово!
 firefoxview-mobile-confirmation-description = Теперь вы можете просматривать свои вкладки { -brand-product-name } с планшета или телефона.
 firefoxview-closed-tabs-title = Недавно закрытые
 firefoxview-closed-tabs-description2 = Заново открыть страницы, которые вы закрыли в этом окне.
-firefoxview-closed-tabs-placeholder = <strong>Нет недавно закрытых страниц</strong><br/>Не бойтесь снова потерять закрытую вкладку. Вы всегда сможете восстановить её здесь.
 firefoxview-closed-tabs-placeholder-header = Нет недавно закрытых вкладок
 firefoxview-closed-tabs-placeholder-body = Когда вы закрываете вкладку в этом окне, вы можете восстановить её здесь.
+# Variables:
+#   $tabTitle (string) - Title of tab being dismissed
+firefoxview-closed-tabs-dismiss-tab =
+    .title = Убрать { $tabTitle }
 # refers to the last tab that was used
 firefoxview-pickup-tabs-badge = Последняя активная
 # Variables:
@@ -70,7 +76,6 @@ firefoxview-change-colorway-button = Сменить расцветку
 #  $intensity (String): Colorway intensity
 #  $collection (String): Colorway Collection name
 firefoxview-colorway-description = { $intensity } · { $collection }
-firefoxview-synced-tabs-placeholder = <strong>Пока ничего нет</strong><br/>В следующий раз, когда вы откроете страницу в { -brand-product-name } на другом устройстве, она волшебным образом появится здесь.
 firefoxview-synced-tabs-placeholder-header = Здесь пока ничего нет
 firefoxview-synced-tabs-placeholder-body = В следующий раз, когда вы откроете страницу в { -brand-product-name } на другом устройстве, она появится здесь, как по волшебству.
 firefoxview-collapse-button-show =

@@ -8,24 +8,13 @@
 # gen_aboutneterror_codes.py . If we end up needing fluent attributes or
 # refactoring them in some way, the script will need updating.
 
-# Variables:
-# $hostname (String) - Hostname of the website with SSL error.
-# $errorMessage (String) - Error message corresponding to the type of error we are experiencing.
-ssl-connection-error = Здарылася памылка падчас злучэння з { $hostname }. { $errorMessage }
-
-# Variables:
-# $error (string) - NSS error code string that specifies type of cert error. e.g. unknown issuer, invalid cert, etc.
-cert-error-code-prefix = Код памылкі: { $error }
-
 psmerr-ssl-disabled = Немагчыма бяспечна злучыцца, бо пратакол SSL забаронены.
 psmerr-ssl2-disabled = Немагчыма бяспечна злучыцца, бо сайт карыстаецца састарэлай небяспечнай версіяй пратакола SSL.
-
 # This is a multi-line message.
 psmerr-hostreusedissuerandserial =
     Вы атрымалі няспраўны сертыфікат.  Звяжыцеся, калі ласка, з адміністратарам сервера ці з э-паштовым карэспандэнтам і паведаміце ім наступныя звесткі:
     
     Ваш сертыфікат змяшчае серыйны нумар, аднолькавы з нумарам іншага сертыфіката, выдадзенага цэнтрам сертыфікацыі.  Атрымайце, калі ласка, новы сертыфікат, які змяшчае ўнікальны серыйны нумар.
-
 ssl-error-export-only-server = Немагчыма бяспечна злучыцца. Пір не падтрымлівае высокаўзроўневае шыфраванне.
 ssl-error-us-only-server = Немагчыма бяспечна злучыцца. Пір патрабуе высокаўзроўневае шыфраванне, якое не падтрымліваецца.
 ssl-error-no-cypher-overlap = Немагчыма бяспечна злучыцца з пірам: няма агульнага алгарытму(-аў) шыфравання.
@@ -212,14 +201,6 @@ sec-error-pkcs7-keyalg-mismatch = Немагчыма дэшыфраваць: а�
 sec-error-pkcs7-bad-signature = Няўдача праверкі подпісу: ці не знойдзены падпісальнік, ці занадта многа падпісальнікаў, ці дадзеныя непрыдатныя або пашкоджаныя.
 sec-error-unsupported-keyalg = Алгарытм ключа ці невядомы, ці не падтрымліваецца.
 sec-error-decryption-disallowed = Немагчыма дэшыфраваць: зашыфравана з дапамогаю забароненага алгарытму ці памеру ключа.
-xp-sec-fortezza-bad-card = Картка Fortezza не была ініцыялізавана належным чынам. Выдаліце яе, калі ласка, і вярніце вашаму выдаўцу.
-xp-sec-fortezza-no-card = Не знойдзены карткі Fortezza
-xp-sec-fortezza-none-selected = Картка Fortezza не вылучана
-xp-sec-fortezza-more-info = Вылучыце, калі ласка, асобу, каб атрымаць падрабязныя звесткі пра яе
-xp-sec-fortezza-person-not-found = Асоба не знойдзена
-xp-sec-fortezza-no-more-info = Няма больш звестак пра гэтую асобу
-xp-sec-fortezza-bad-pin = Няспраўны ключ
-xp-sec-fortezza-person-error = Немагчыма прадвызначыць асобы Fortezza.
 sec-error-no-krl = Не знойдзены KRL для сертыфіката гэтага сайта.
 sec-error-krl-expired = KRL для сертыфіката гэтага сайта састарэў.
 sec-error-krl-bad-signature = KRL для сертыфіката гэтага сайта мае няспраўны подпіс.
@@ -234,9 +215,6 @@ sec-error-cert-nickname-collision = Сертыфікат з такой мяну�
 sec-error-key-nickname-collision = Ключ з такой мянушкаю ўжо існуе.
 sec-error-safe-not-created = памылка падчас стварэння бяспечнага аб'екта
 sec-error-baggage-not-created = памылка падчас стварэння паклажнага аб'екта
-xp-java-remove-principal-error = Немагчыма выдаліць галаўнік
-xp-java-delete-privilege-error = Немагчыма выдаліць прывілей
-xp-java-cert-not-exists-error = Гэты галаўнік не мае сертыфіката
 sec-error-bad-export-algorithm = Патрэбны алгарытм не дазволены.
 sec-error-exporting-certificates = Памылка падчас спробы экспарту сертыфікатаў.
 sec-error-importing-certificates = Памылка падчас спробы імпарту сертыфікатаў.
@@ -353,3 +331,14 @@ mozilla-pkix-error-invalid-integer-encoding = Сервер прадставіў 
 mozilla-pkix-error-empty-issuer-name = Сервер прадставіў сертыфікат з пустым адметным імем выдаўца.
 mozilla-pkix-error-additional-policy-constraint-failed = Пры праверцы гэтага сертыфіката выяўлена парушэнне абмежавання дадатковай палітыкі.
 mozilla-pkix-error-self-signed-cert = Сертыфікату нельга давяраць, бо ён самападпісаны.
+xp-java-remove-principal-error = Немагчыма выдаліць галаўнік
+xp-java-delete-privilege-error = Немагчыма выдаліць прывілей
+xp-java-cert-not-exists-error = Гэты галаўнік не мае сертыфіката
+xp-sec-fortezza-bad-card = Картка Fortezza не была ініцыялізавана належным чынам. Выдаліце яе, калі ласка, і вярніце вашаму выдаўцу.
+xp-sec-fortezza-no-card = Не знойдзены карткі Fortezza
+xp-sec-fortezza-none-selected = Картка Fortezza не вылучана
+xp-sec-fortezza-more-info = Вылучыце, калі ласка, асобу, каб атрымаць падрабязныя звесткі пра яе
+xp-sec-fortezza-person-not-found = Асоба не знойдзена
+xp-sec-fortezza-no-more-info = Няма больш звестак пра гэтую асобу
+xp-sec-fortezza-bad-pin = Няспраўны ключ
+xp-sec-fortezza-person-error = Немагчыма прадвызначыць асобы Fortezza.

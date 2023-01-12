@@ -46,6 +46,9 @@ firefoxview-tabpickup-password-locked-header = Enter your Primary Password to vi
 firefoxview-tabpickup-password-locked-description = To grab your tabs, you’ll need to enter the Primary Password for { -brand-short-name }.
 firefoxview-tabpickup-password-locked-link = Learn more
 firefoxview-tabpickup-password-locked-primarybutton = Enter Primary Password
+firefoxview-tabpickup-signed-out-header = Sign in to reconnect
+firefoxview-tabpickup-signed-out-description = To reconnect and grab your tabs, sign in to your { -fxaccount-brand-name }.
+firefoxview-tabpickup-signed-out-primarybutton = Sign in
 firefoxview-tabpickup-syncing = Sit tight while your tabs synchronise. It’ll be just a moment.
 firefoxview-mobile-promo-header = Grab tabs from your phone or tablet
 firefoxview-mobile-promo-description = To view your latest mobile tabs, sign in to { -brand-product-name } on iOS or Android.
@@ -54,9 +57,12 @@ firefoxview-mobile-confirmation-header = 🎉 Good to go!
 firefoxview-mobile-confirmation-description = Now you can grab your { -brand-product-name } tabs from your tablet or phone.
 firefoxview-closed-tabs-title = Recently closed
 firefoxview-closed-tabs-description2 = Reopen pages you’ve closed in this window.
-firefoxview-closed-tabs-placeholder = <strong>No recently closed pages</strong><br/>Never fear losing a closed tab again. You can always retrieve it here.
 firefoxview-closed-tabs-placeholder-header = No recently closed tabs
 firefoxview-closed-tabs-placeholder-body = When you close a tab in this window, you can fetch it from here.
+# Variables:
+#   $tabTitle (string) - Title of tab being dismissed
+firefoxview-closed-tabs-dismiss-tab =
+    .title = Dismiss { $tabTitle }
 # refers to the last tab that was used
 firefoxview-pickup-tabs-badge = Last active
 # Variables:
@@ -70,7 +76,6 @@ firefoxview-change-colorway-button = Change colourway
 #  $intensity (String): Colorway intensity
 #  $collection (String): Colorway Collection name
 firefoxview-colorway-description = { $intensity } · { $collection }
-firefoxview-synced-tabs-placeholder = <strong>Nothing to see yet</strong><br/>The next time you open a page in { -brand-product-name } on another device, grab it here like magic.
 firefoxview-synced-tabs-placeholder-header = Nothing to see yet
 firefoxview-synced-tabs-placeholder-body = The next time you open a page in { -brand-product-name } on another device, grab it here like magic.
 firefoxview-collapse-button-show =

@@ -144,6 +144,9 @@ urlbar-tip-icon-description =
     .alt = 提示：
 urlbar-result-menu-button =
     .title = 打开菜单
+urlbar-result-menu-remove-from-history =
+    .label = 从历史记录移除
+    .accesskey = R
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -282,30 +285,42 @@ quickactions-addons = 查看附加组件
 quickactions-cmd-addons2 = 附加组件
 # Opens the bookmarks library window
 quickactions-bookmarks = 查看书签
+# Opens the bookmarks library window
+quickactions-bookmarks2 = 管理书签
 quickactions-cmd-bookmarks = 书签, bookmarks
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = 清除历史
 quickactions-cmd-clearhistory = 清除历史, clear history
 # Opens about:downloads page
 quickactions-downloads = 打开下载
+# Opens about:downloads page
+quickactions-downloads2 = 查看下载
 quickactions-cmd-downloads = 下载, downloads
 # Opens about:addons page in the extensions section
 quickactions-extensions = 管理扩展
 quickactions-cmd-extensions = 扩展
 # Opens the devtools web inspector
 quickactions-inspector = 查看源代码
+# Opens the devtools web inspector
+quickactions-inspector2 = 打开开发者工具
 quickactions-cmd-inspector = 查看器, 开发工具, inspector, devtools
 # Opens about:logins
 quickactions-logins = 查看登录信息
+# Opens about:logins
+quickactions-logins2 = 管理密码
 quickactions-cmd-logins = 登录信息, 密码, logins, passwords
 # Opens about:addons page in the plugins section
 quickactions-plugins = 管理插件
 quickactions-cmd-plugins = 插件
 # Opens the print dialog
 quickactions-print = 打印
+# Opens the print dialog
+quickactions-print2 = 打印页面
 quickactions-cmd-print = 打印, print
 # Opens a new private browsing window
 quickactions-private = 打开隐私浏览窗口
+# Opens a new private browsing window
+quickactions-private2 = 打开隐私窗口
 quickactions-cmd-private = 隐私浏览, private browsing
 # Opens a SUMO article explaining how to refresh
 quickactions-refresh = 翻新 { -brand-short-name }
@@ -315,9 +330,13 @@ quickactions-restart = 重启 { -brand-short-name }
 quickactions-cmd-restart = 重新启动, 重启, restart
 # Opens the screenshot tool
 quickactions-screenshot2 = 截图
+# Opens the screenshot tool
+quickactions-screenshot3 = 截图
 quickactions-cmd-screenshot = 截图, screenshot
 # Opens about:preferences
 quickactions-settings = 打开设置
+# Opens about:preferences
+quickactions-settings2 = 管理设置
 quickactions-cmd-settings = 设置, 偏好设置, 选项, settings, preferences, options
 # Opens about:addons page in the themes section
 quickactions-themes = 管理主题
@@ -327,6 +346,8 @@ quickactions-update = 更新 { -brand-short-name }
 quickactions-cmd-update = 更新, update
 # Opens the view-source UI with current pages source
 quickactions-viewsource = 查看源代码
+# Opens the view-source UI with current pages source
+quickactions-viewsource2 = 查看页面源代码
 quickactions-cmd-viewsource = 查看源代码, 源代码, view source, source
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -941,3 +962,12 @@ refresh-blocked-redirect-label = { -brand-short-name } 阻止了此页面自动�
 refresh-blocked-allow =
     .label = 允许
     .accesskey = A
+
+## Firefox Relay integration
+
+firefox-relay-offer-why-relay = { -relay-brand-name } 可以掩藏真实邮箱地址，从而保护您免受数据外泄和垃圾邮件的侵扰。
+firefox-relay-offer-how-we-integrate = 若继续，您将能够直接从 { -brand-shorter-name } 密码管理器生成新的 { -relay-brand-short-name } 马甲。
+# Variables:
+#  $sitename (String): name of the site where user enters their Relay mask
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-does = 我们会将所有发送自“<strong>{ $sitename }</strong>”的邮件转发至 <strong>{ $useremail }</strong>。

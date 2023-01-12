@@ -46,6 +46,9 @@ firefoxview-tabpickup-password-locked-header = ป้อนรหัสผ่า
 firefoxview-tabpickup-password-locked-description = เมื่อต้องการนำแท็บของคุณมาที่นี่ คุณจะต้องป้อนรหัสผ่านหลักสำหรับ { -brand-short-name }
 firefoxview-tabpickup-password-locked-link = เรียนรู้เพิ่มเติม
 firefoxview-tabpickup-password-locked-primarybutton = ป้อนรหัสผ่านหลัก
+firefoxview-tabpickup-signed-out-header = ลงชื่อเข้าเพื่อเชื่อมต่ออีกครั้ง
+firefoxview-tabpickup-signed-out-description = หากต้องการเชื่อมต่อใหม่และนำแท็บของคุณมาที่นี่ ให้ลงชื่อเข้า { -fxaccount-brand-name } ของคุณ
+firefoxview-tabpickup-signed-out-primarybutton = ลงชื่อเข้า
 firefoxview-tabpickup-syncing = นั่งรอสักครู่ขณะที่กำลังซิงค์แท็บของคุณ ซึ่งจะใช้เวลาแค่ครู่เดียวเท่านั้น
 firefoxview-mobile-promo-header = นำแท็บจากโทรศัพท์หรือแท็บเล็ตของคุณเข้ามา
 firefoxview-mobile-promo-description = เมื่อต้องการดูแท็บบนมือถือล่าสุดของคุณ ให้ลงชื่อเข้า { -brand-product-name } บน iOS หรือ Android
@@ -54,8 +57,12 @@ firefoxview-mobile-confirmation-header = 🎉 เรียบร้อยแล�
 firefoxview-mobile-confirmation-description = ตอนนี้คุณสามารถนำแท็บ { -brand-product-name } จากแท็บเล็ตหรือโทรศัพท์ของคุณเข้ามาได้แล้ว
 firefoxview-closed-tabs-title = เพิ่งปิดล่าสุด
 firefoxview-closed-tabs-description2 = เปิดหน้าที่คุณปิดไปในหน้าต่างนี้ใหม่
-firefoxview-closed-tabs-placeholder = <strong>ไม่มีหน้าที่ปิดไปเมื่อเร็วๆ นี้</strong><br/>ไม่ต้องกลัวจะเสียแท็บที่ปิดไปแล้วอีกต่อไป คุณสามารถเรียกคืนได้จากที่นี่
 firefoxview-closed-tabs-placeholder-header = ไม่มีแท็บที่ปิดล่าสุด
+firefoxview-closed-tabs-placeholder-body = เมื่อคุณปิดแท็บในหน้าต่างนี้ คุณสามารถเรียกแท็บนั้นกลับมาได้จากที่นี่
+# Variables:
+#   $tabTitle (string) - Title of tab being dismissed
+firefoxview-closed-tabs-dismiss-tab =
+    .title = ปิด { $tabTitle }
 # refers to the last tab that was used
 firefoxview-pickup-tabs-badge = ใช้งานล่าสุด
 # Variables:
@@ -69,8 +76,8 @@ firefoxview-change-colorway-button = เปลี่ยนชุดรูปแ�
 #  $intensity (String): Colorway intensity
 #  $collection (String): Colorway Collection name
 firefoxview-colorway-description = { $intensity } · { $collection }
-firefoxview-synced-tabs-placeholder = <strong>ยังไม่มีอะไรให้ดู</strong><br/>เมื่อคุณเปิดหน้าใน { -brand-product-name } บนอุปกรณ์อื่นครั้งถัดไป ให้นำหน้านั้นเข้ามาไว้ในนี้ได้เลย
 firefoxview-synced-tabs-placeholder-header = ยังไม่มีอะไรให้ดู
+firefoxview-synced-tabs-placeholder-body = เมื่อคุณเปิดหน้าหนึ่งใน { -brand-product-name } บนอุปกรณ์อื่นในครั้งถัดไป คุณสามารถกลับมาเปิดหน้านั้นอีกได้ที่นี่ราวกับเวทมนตร์
 firefoxview-collapse-button-show =
     .title = แสดงรายการ
 firefoxview-collapse-button-hide =

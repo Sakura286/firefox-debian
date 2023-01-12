@@ -47,6 +47,8 @@ onboarding-welcome-steps-indicator =
 
 onboarding-welcome-steps-indicator2 =
     .aria-valuetext = Framvinda: skref { $current } af { $total }
+onboarding-welcome-steps-indicator-label =
+    .aria-label = Framvinda: skref { $current } af { $total }
 # "Hero Text" displayed on left side of welcome screen.
 # The "Fire" in "Fire starts here" plays on the "Fire" in "Firefox".
 # It also signals the passion users bring to Firefox, how they use
@@ -298,7 +300,7 @@ mr2022-onboarding-existing-pin-subtitle = Opnaðu internetið á heilbrigðari m
 # Subtitle will be used on the welcome screen for existing users
 # when they already have Firefox pinned but not set as default
 mr2022-onboarding-existing-set-default-only-subtitle = Notaðu vafra sem verndar friðhelgi þína á meðan þú vafrar um vefinn. Nýjasta uppfærslan okkar er stútfull af hlutum sem þú munt dýrka.
-mr2022-onboarding-existing-pin-checkbox-label = Bættu líka við { -brand-short-name } einkavafri
+mr2022-onboarding-existing-pin-checkbox-label = Bættu líka við { -brand-short-name } huliðsvafri
 
 ## MR2022 New User Set Default screen strings
 
@@ -376,8 +378,8 @@ mr2022-upgrade-onboarding-pin-private-window-header = Fáðu persónulegt frelsi
 mr2022-upgrade-onboarding-pin-private-window-subtitle = Engar vistaðar vefkökur eða ferilskráning, beint af skjáborðinu þínu. Vafraðu eins og enginn sé að horfa.
 mr2022-upgrade-onboarding-pin-private-window-primary-button-label =
     { PLATFORM() ->
-        [macos] Haltu { -brand-short-name } einkavafra í dokkunni
-       *[other] Festu { -brand-short-name } einkavafra við verkefnastikuna
+        [macos] Haltu { -brand-short-name } huliðsvafri í dokkunni
+       *[other] Festu { -brand-short-name } huliðsvafri við verkefnastikuna
     }
 
 ## MR2022 Privacy Segmentation screen strings
@@ -413,7 +415,7 @@ mr2022-onboarding-import-image-alt =
 mr2022-onboarding-mobile-download-image-alt =
     .aria-label = Froskar hoppa yfir liljublöð með QR kóða í miðjunni til að sækja { -brand-product-name } fyrir farsíma
 mr2022-onboarding-pin-private-image-alt =
-    .aria-label = Töfrasproti lætur merki { -brand-product-name } einkavafurs birtast upp úr hatti
+    .aria-label = Töfrasproti lætur merki { -brand-product-name } huliðsvafurs birtast upp úr hatti
 mr2022-onboarding-privacy-segmentation-image-alt =
     .aria-label = Ljósar og dökkar hendur gefa fimmu
 mr2022-onboarding-gratitude-image-alt =

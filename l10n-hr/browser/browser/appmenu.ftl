@@ -120,6 +120,12 @@ whatsnew-panel-footer-checkbox =
 profiler-popup-button-idle =
     .label = Alat za profiliranje
     .tooltiptext = Snimi profil performanse
+profiler-popup-button-recording =
+    .label = Alat za profiliranje
+    .tooltiptext = Alat za profiliranje zapisuje profil
+profiler-popup-button-capturing =
+    .label = Alat za profiliranje
+    .tooltiptext = Alat za profiliranje snima profil
 profiler-popup-title =
     .value = { -profiler-brand-name }
 profiler-popup-header-text = { -profiler-brand-name }
@@ -161,6 +167,26 @@ profiler-popup-capture-shortcut =
 # devtools/client/performance-new/popup/background.jsm.js
 # Please take care that the same values are also defined in devtools' perftools.ftl.
 
+profiler-popup-presets-web-developer-label =
+    .label = Web programer
+profiler-popup-presets-firefox-description = Preporučena zadana postavka za profiliranje { -brand-shorter-name }a.
+profiler-popup-presets-firefox-label =
+    .label = { -brand-shorter-name }
+profiler-popup-presets-graphics-description = Zadana postavka za istraživanje slikovnih grešaka u { -brand-shorter-name }u.
+profiler-popup-presets-graphics-label =
+    .label = Slike
+profiler-popup-presets-media-description2 = Zadana postavka za istraživanje audio i video grešaka u { -brand-shorter-name }u.
+profiler-popup-presets-media-label =
+    .label = Mediji
+profiler-popup-presets-networking-description = Zadana postavka za istraživanje grešaka mrežnog povezivanja u { -brand-shorter-name }u.
+profiler-popup-presets-networking-label =
+    .label = Mrežno povezivanje
+profiler-popup-presets-power-description = Zadana postavka za istraživanje grešaka struje u { -brand-shorter-name }u.
+# "Power" is used in the sense of energy (electricity used by the computer).
+profiler-popup-presets-power-label =
+    .label = Struja
+profiler-popup-presets-custom-label =
+    .label = Prilagođeno
 
 ## History panel
 
@@ -193,6 +219,9 @@ appmenu-help-more-troubleshooting-info =
     .accesskey = v
 appmenu-help-report-site-issue =
     .label = Prijavi problem sa stranicom …
+appmenu-help-share-ideas =
+    .label = Dijeli ideje i povratne informacije …
+    .accesskey = D
 
 ## appmenu-help-enter-troubleshoot-mode and appmenu-help-exit-troubleshoot-mode
 ## are mutually exclusive, so it's possible to use the same accesskey for both.

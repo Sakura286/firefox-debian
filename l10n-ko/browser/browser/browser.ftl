@@ -144,6 +144,9 @@ urlbar-tip-icon-description =
     .alt = 팁:
 urlbar-result-menu-button =
     .title = 메뉴 열기
+urlbar-result-menu-remove-from-history =
+    .label = 기록에서 삭제
+    .accesskey = R
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -282,30 +285,42 @@ quickactions-addons = 부가 기능
 quickactions-cmd-addons2 = 부가 기능, add-ons
 # Opens the bookmarks library window
 quickactions-bookmarks = 북마크
+# Opens the bookmarks library window
+quickactions-bookmarks2 = 북마크 관리
 quickactions-cmd-bookmarks = 북마크, bookmarks
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = 기록 지우기
 quickactions-cmd-clearhistory = 기록 지우기, clear history
 # Opens about:downloads page
 quickactions-downloads = 다운로드
+# Opens about:downloads page
+quickactions-downloads2 = 다운로드 보기
 quickactions-cmd-downloads = 다운로드, downloads
 # Opens about:addons page in the extensions section
 quickactions-extensions = 확장 기능 관리
 quickactions-cmd-extensions = 확장 기능, extensions
 # Opens the devtools web inspector
 quickactions-inspector = 검사기
+# Opens the devtools web inspector
+quickactions-inspector2 = 개발자 도구 열기
 quickactions-cmd-inspector = 검사기, inspector, devtools
 # Opens about:logins
 quickactions-logins = 로그인
+# Opens about:logins
+quickactions-logins2 = 비밀번호 관리
 quickactions-cmd-logins = 로그인, 비밀번호, logins, passwords
 # Opens about:addons page in the plugins section
 quickactions-plugins = 플러그인 관리
 quickactions-cmd-plugins = 플러그인, plugins
 # Opens the print dialog
 quickactions-print = 인쇄
+# Opens the print dialog
+quickactions-print2 = 페이지 인쇄
 quickactions-cmd-print = 인쇄, print
 # Opens a new private browsing window
 quickactions-private = 사생활 보호 창
+# Opens a new private browsing window
+quickactions-private2 = 사생활 보호 창 열기
 quickactions-cmd-private = 사생활 보호 모드, private browsing
 # Opens a SUMO article explaining how to refresh
 quickactions-refresh = { -brand-short-name } 새로 고침
@@ -315,9 +330,13 @@ quickactions-restart = { -brand-short-name } 다시 시작
 quickactions-cmd-restart = 다시 시작, restart
 # Opens the screenshot tool
 quickactions-screenshot2 = 스크린샷 찍기
+# Opens the screenshot tool
+quickactions-screenshot3 = 스크린샷 찍기
 quickactions-cmd-screenshot = 스크린샷, screenshot
 # Opens about:preferences
 quickactions-settings = 설정
+# Opens about:preferences
+quickactions-settings2 = 설정 관리
 quickactions-cmd-settings = 설정, 설정, 옵션, settings, preferences, options
 # Opens about:addons page in the themes section
 quickactions-themes = 테마 관리
@@ -327,6 +346,8 @@ quickactions-update = { -brand-short-name } 업데이트
 quickactions-cmd-update = 업데이트, update
 # Opens the view-source UI with current pages source
 quickactions-viewsource = 소스
+# Opens the view-source UI with current pages source
+quickactions-viewsource2 = 페이지 소스 보기
 quickactions-cmd-viewsource = 소스 보기, 소스, view source, source
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -943,3 +964,12 @@ refresh-blocked-redirect-label = { -brand-short-name }가 이 페이지에서 �
 refresh-blocked-allow =
     .label = 허용
     .accesskey = A
+
+## Firefox Relay integration
+
+firefox-relay-offer-why-relay = { -relay-brand-name }는 데이터 유출 및 스팸으로부터 사용자를 보호하기 위해 사용자의 실제 이메일 주소를 마스킹합니다.
+firefox-relay-offer-how-we-integrate = 계속하면 { -brand-shorter-name } 비밀번호 관리자에서 직접 새 { -relay-brand-short-name } 이메일 마스크를 생성할 수 있습니다.
+# Variables:
+#  $sitename (String): name of the site where user enters their Relay mask
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-does = <strong>{ $sitename }</strong>의 모든 이메일을 <strong>{ $useremail }</strong>로 전달합니다.

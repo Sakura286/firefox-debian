@@ -144,6 +144,9 @@ urlbar-tip-icon-description =
     .alt = Astúcia :
 urlbar-result-menu-button =
     .title = Dobrir lo menú
+urlbar-result-menu-remove-from-history =
+    .label = Tirar de l’istoric
+    .accesskey = T
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -182,7 +185,7 @@ urlbar-screen-blocked =
 urlbar-persistent-storage-blocked =
     .tooltiptext = Avètz empachat aquel site de gardar de biais persistent de donadas.
 urlbar-popup-blocked =
-    .tooltiptext = Avètz blocat las fenèstras surgentas per aqueste site.
+    .tooltiptext = Avètz blocat las fenèstras sorgissentas per aqueste site.
 urlbar-autoplay-media-blocked =
     .tooltiptext = Avètz blocat la lectura automatica dels mèdias amb son per aqueste site.
 urlbar-canvas-blocked =
@@ -282,30 +285,42 @@ quickactions-addons = Veire los moduls
 quickactions-cmd-addons2 = Moduls complementaris
 # Opens the bookmarks library window
 quickactions-bookmarks = Veire los marcapaginas
+# Opens the bookmarks library window
+quickactions-bookmarks2 = Gerir los marcapaginas
 quickactions-cmd-bookmarks = marcapaginas
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Escafar l'istoric
 quickactions-cmd-clearhistory = escafar l'istoric
 # Opens about:downloads page
 quickactions-downloads = Dobrir los telecargaments
+# Opens about:downloads page
+quickactions-downloads2 = Mostrar los telecargaments
 quickactions-cmd-downloads = telecargaments
 # Opens about:addons page in the extensions section
 quickactions-extensions = Gerir las extensions
 quickactions-cmd-extensions = extensions
 # Opens the devtools web inspector
 quickactions-inspector = dobrir l’inspector
+# Opens the devtools web inspector
+quickactions-inspector2 = Dobrir las aisinas de desvolopament
 quickactions-cmd-inspector = inspector, inspectar, examinar, devtools, aisinas, espleches, otisses, desvelopament, desvolopaires
 # Opens about:logins
 quickactions-logins = Veire los identificants
+# Opens about:logins
+quickactions-logins2 = Gerir los senhals
 quickactions-cmd-logins = identificants, identificacion, senhals, mot de passa, clau de santa, mot de gach
 # Opens about:addons page in the plugins section
 quickactions-plugins = Gerir los plugins
 quickactions-cmd-plugins = plugins
 # Opens the print dialog
 quickactions-print = Imprimir
+# Opens the print dialog
+quickactions-print2 = Imprimir la pagina
 quickactions-cmd-print = imprimir
 # Opens a new private browsing window
 quickactions-private = Dobrir una fenèstra de navegacion privada
+# Opens a new private browsing window
+quickactions-private2 = Dobrir una fenèstra privada
 quickactions-cmd-private = navegacion privada
 # Opens a SUMO article explaining how to refresh
 quickactions-refresh = Reïnicializar { -brand-short-name }
@@ -315,9 +330,13 @@ quickactions-restart = Reaviar { -brand-short-name }
 quickactions-cmd-restart = reaviar
 # Opens the screenshot tool
 quickactions-screenshot2 = Prendre una captura d’ecran
+# Opens the screenshot tool
+quickactions-screenshot3 = Prendre una captura d’ecran
 quickactions-cmd-screenshot = captura d’ecran
 # Opens about:preferences
 quickactions-settings = Dobrir los paramètres
+# Opens about:preferences
+quickactions-settings2 = Gerir los paramètres
 quickactions-cmd-settings = paramètres, preferéncias, opcions
 # Opens about:addons page in the themes section
 quickactions-themes = Gerir los tèmas
@@ -327,6 +346,8 @@ quickactions-update = Metre a jorn { -brand-short-name }
 quickactions-cmd-update = mesa a jorn
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Afichar la font
+# Opens the view-source UI with current pages source
+quickactions-viewsource2 = Veire lo còdi de la pagina
 quickactions-cmd-viewsource = veire la font, font, sorga, còdi
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -563,7 +584,7 @@ urlbar-placeholder-with-name =
 #  $component (String): the name of the component which forces remote control.
 #    Example: "DevTools", "Marionette", "RemoteAgent".
 urlbar-remote-control-notification-anchor2 =
-    .tooltiptext = Lo navigador es contrarotlat a distància (rason : { $component })
+    .tooltiptext = Lo navegador es contrarotlat a distància (rason : { $component })
 urlbar-permissions-granted =
     .tooltiptext = Avètz donat de permissions suplementàrias a aquel site.
 urlbar-switch-to-tab =
@@ -857,7 +878,7 @@ popups-infobar-dont-show-message =
     .label = Afichar pas aqueste messatge quand se blòcan de fenèstras sorgissentas
     .accesskey = p
 edit-popup-settings =
-    .label = Gerir los paramètres de las popups…
+    .label = Gerir los paramètres de las fenèstras sorgissentas…
     .accesskey = G
 picture-in-picture-hide-toggle =
     .label = Amagar lo boton Imatge incrustada
@@ -950,3 +971,12 @@ refresh-blocked-redirect-label = { -brand-short-name } a empachat la redireccion
 refresh-blocked-allow =
     .label = Autorizar
     .accesskey = A
+
+## Firefox Relay integration
+
+firefox-relay-offer-why-relay = { -relay-brand-name } agama vòstra adreça electronica vertadièra per ajudar a vos protegir contra las divulgacions de donadas e los messatges indesirables.
+firefox-relay-offer-how-we-integrate = En contunhant, poiretz generar un alias de messatjariá { -relay-brand-short-name } novèl dirèctament a partir del gestionari de senhals de { -brand-shorter-name }.
+# Variables:
+#  $sitename (String): name of the site where user enters their Relay mask
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-does = Transferirem totes los messatges de <strong>{ $sitename }</strong> a <strong>{ $useremail }</strong>.

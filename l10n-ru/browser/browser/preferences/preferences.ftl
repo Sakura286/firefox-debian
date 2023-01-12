@@ -577,11 +577,11 @@ home-prefs-sections-rows-option =
 
 ## Search Section
 
-search-bar-header = Панель поиска
+search-bar-header = Строка поиска
 search-bar-hidden =
     .label = Использовать адресную строку для поиска и навигации
 search-bar-shown =
-    .label = Добавить панель поиска на панель инструментов
+    .label = Добавить строку поиска на панель инструментов
 search-engine-default-header = Поисковая система по умолчанию
 search-engine-default-desc-2 = Это ваша поисковая система по умолчанию в адресной строке и панели поиска. Вы можете сменить её в любое время.
 search-engine-default-private-desc-2 = Выберите другую поисковую систему по умолчанию для использования только в приватных окнах
@@ -613,7 +613,7 @@ search-show-suggestions-private-windows =
 suggestions-addressbar-settings-generic2 = Изменить другие настройки предложений в адресной строке
 search-suggestions-cant-show = При использовании адресной строки поисковые предложения отображаться не будут, так как вы настроили { -brand-short-name } никогда не запоминать историю.
 search-one-click-header2 = Значки поисковых систем
-search-one-click-desc = Выберите иные поисковые системы, которые появятся под адресной строкой и панелью поиска, когда вы начнёте вводить ключевое слово.
+search-one-click-desc = Выберите иные поисковые системы, которые появятся под адресной строкой и строкой поиска, когда вы начнёте вводить ключевое слово.
 search-choose-engine-column =
     .label = Поисковая система
 search-choose-keyword-column =
@@ -803,6 +803,9 @@ forms-breach-alerts =
     .label = Показывать уведомления о паролях для взломанных сайтов
     .accesskey = ы
 forms-breach-alerts-learn-more-link = Подробнее
+relay-integration =
+    .label = Включите { -relay-brand-name } в вашем менеджере паролей { -brand-short-name }
+relay-integration-learn-more-link = Подробнее
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =
     .label = Автозаполнять логины и пароли
@@ -983,7 +986,7 @@ enhanced-tracking-protection-setting-custom =
 
 ##
 
-content-blocking-etp-standard-desc = Золотая середина: защита и производительность. Страницы будут загружаться приемлемо.
+content-blocking-etp-standard-desc = Золотая середина: защита и производительность. Страницы будут загружаться нормально.
 content-blocking-etp-strict-desc = Усиленная защита может вызывать проблемы с некоторыми сайтами и их содержимым.
 content-blocking-etp-custom-desc = Выберите, какие трекеры и скрипты необходимо блокировать.
 content-blocking-etp-blocking-desc = { -brand-short-name } блокирует следующее:
@@ -1005,6 +1008,9 @@ content-blocking-fingerprinters = Сборщики цифровых отпеча
 content-blocking-etp-standard-tcp-rollout-checkbox =
     .label = Испытайте нашу самую мощную за всё время функцию защиты приватности
     .accesskey = ы
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Полная защита от кук ограничивает работу кук сайтом, на котором вы находитесь, чтобы трекеры не могли использовать их для слежки за вами от сайта к сайту.
 content-blocking-etp-standard-tcp-rollout-learn-more = Подробнее

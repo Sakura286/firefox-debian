@@ -144,6 +144,9 @@ urlbar-tip-icon-description =
     .alt = Tips:
 urlbar-result-menu-button =
     .title = Öppna meny
+urlbar-result-menu-remove-from-history =
+    .label = Ta bort från historik
+    .accesskey = T
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -282,30 +285,42 @@ quickactions-addons = Visa tillägg
 quickactions-cmd-addons2 = tillägg
 # Opens the bookmarks library window
 quickactions-bookmarks = Visa bokmärken
+# Opens the bookmarks library window
+quickactions-bookmarks2 = Hantera bokmärken
 quickactions-cmd-bookmarks = bokmärken
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Rensa historik
 quickactions-cmd-clearhistory = rensa historik
 # Opens about:downloads page
 quickactions-downloads = Öppna hämtningar
+# Opens about:downloads page
+quickactions-downloads2 = Visa nedladdningar
 quickactions-cmd-downloads = hämtningar
 # Opens about:addons page in the extensions section
 quickactions-extensions = Hantera tillägg
 quickactions-cmd-extensions = tillägg
 # Opens the devtools web inspector
 quickactions-inspector = Öppna inspektör
+# Opens the devtools web inspector
+quickactions-inspector2 = Öppna utvecklarverktyg
 quickactions-cmd-inspector = inspektör, utvecklarverktyg
 # Opens about:logins
 quickactions-logins = Visa inloggningar
+# Opens about:logins
+quickactions-logins2 = Hantera lösenord
 quickactions-cmd-logins = inloggningar, lösenord
 # Opens about:addons page in the plugins section
 quickactions-plugins = Hantera insticksmoduler
 quickactions-cmd-plugins = insticksmoduler
 # Opens the print dialog
 quickactions-print = Skriv ut
+# Opens the print dialog
+quickactions-print2 = Skriv ut sida
 quickactions-cmd-print = skriva ut
 # Opens a new private browsing window
 quickactions-private = Öppna fönstret för privat surfning
+# Opens a new private browsing window
+quickactions-private2 = Öppna privat fönster
 quickactions-cmd-private = privat surfning
 # Opens a SUMO article explaining how to refresh
 quickactions-refresh = Återställ { -brand-short-name }
@@ -315,9 +330,13 @@ quickactions-restart = Starta om { -brand-short-name }
 quickactions-cmd-restart = omstart
 # Opens the screenshot tool
 quickactions-screenshot2 = Ta en skärmbild
+# Opens the screenshot tool
+quickactions-screenshot3 = Ta en skärmdump
 quickactions-cmd-screenshot = skärmbild
 # Opens about:preferences
 quickactions-settings = Öppna inställningar
+# Opens about:preferences
+quickactions-settings2 = Hantera inställningar
 quickactions-cmd-settings = inställningar, alternativ
 # Opens about:addons page in the themes section
 quickactions-themes = Hantera teman
@@ -327,6 +346,8 @@ quickactions-update = Uppdatera { -brand-short-name }
 quickactions-cmd-update = uppdatera
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Visa källa
+# Opens the view-source UI with current pages source
+quickactions-viewsource2 = Visa källkod
 quickactions-cmd-viewsource = visa källa, källa
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -947,3 +968,12 @@ refresh-blocked-redirect-label = { -brand-short-name } har förhindrat att den h
 refresh-blocked-allow =
     .label = Tillåt
     .accesskey = T
+
+## Firefox Relay integration
+
+firefox-relay-offer-why-relay = { -relay-brand-name } maskerar din riktiga e-postadress för att skydda dig från dataintrång och spam.
+firefox-relay-offer-how-we-integrate = Genom att fortsätta kommer du att kunna generera nya { -relay-brand-short-name } e-postalias direkt från din lösenordshanterare för { -brand-shorter-name }.
+# Variables:
+#  $sitename (String): name of the site where user enters their Relay mask
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-does = Vi vidarebefordrar alla e-postmeddelanden från <strong>{ $sitename }</strong> till <strong>{ $useremail }</strong>.

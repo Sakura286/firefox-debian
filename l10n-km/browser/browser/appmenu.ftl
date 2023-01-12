@@ -113,6 +113,12 @@ whatsnew-panel-footer-checkbox =
 ## performance profiles. To enable it go to profiler.firefox.com and click
 ## "Enable Profiler Menu Button".
 
+profiler-popup-button-idle =
+    .label = កម្រងព័ត៌មាន
+    .tooltiptext = ថត​កម្រងព័ត៌មាន​ប្រតិបត្តិការ
+profiler-popup-button-recording =
+    .label = កម្រងព័ត៌មាន
+    .tooltiptext = កម្រងព័ត៌មាន​កំពុងថត​ប្រវត្តិរូប
 profiler-popup-title =
     .value = { -profiler-brand-name }
 profiler-popup-header-text = { -profiler-brand-name }
@@ -120,6 +126,7 @@ profiler-popup-reveal-description-button =
     .aria-label = បង្ហាញព័ត៌មានបន្ថែម
 profiler-popup-description-title =
     .value = កាត់ត្រា វិភាគ ចែករំលែក
+profiler-popup-description = សហការ​ទាក់ទង​នឹង​បញ្ហា​ប្រតិបត្តិការ​ដោយ​ផ្សព្វផ្សាយ​កម្រងព័ត៌មាន​ដើម្បីចែករំលែក​ជាមួយ​ក្រុម​របស់អ្នក។
 profiler-popup-learn-more-button =
     .label = ស្វែងយល់បន្ថែម
 profiler-popup-settings =

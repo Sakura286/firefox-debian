@@ -117,6 +117,9 @@ places-forget-about-this-site-confirmation-title = Забыцца на гэты 
 # Variables:
 # $hostOrBaseDomain (string) - The base domain (or host in case there is no base domain) for which data is being removed
 places-forget-about-this-site-confirmation-message = Гэта дзеянне выдаліць усе дадзеныя, звязаныя з { $hostOrBaseDomain }, у тым ліку гісторыю, паролі, кукі, кэш і перавагі змесціва. Вы ўпэўнены, што хочаце працягнуць?
+# Variables:
+# $hostOrBaseDomain (string) - The base domain (or host in case there is no base domain) for which data is being removed
+places-forget-about-this-site-confirmation-msg = Гэта дзеянне выдаліць дадзеныя, звязаныя з { $hostOrBaseDomain }, у тым ліку гісторыю, кукі, кэш і налады змесціва. Звязаныя закладкі і паролі не будуць выдалены. Вы ўпэўнены, што хочаце працягнуць?
 places-forget-about-this-site-forget = Забыць
 places-library =
     .title = Бібліятэка
@@ -124,6 +127,8 @@ places-library =
 places-library2 =
     .title = Бібліятэка
     .style = min-width:700px; min-height:500px;
+places-library3 =
+    .title = Бібліятэка
 places-organize-button =
     .label = Уладкаваць
     .tooltiptext = Упарадкаваць вашы закладкі

@@ -76,6 +76,8 @@ browser-main-window-mac-window-titles =
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
+# The non-variable portion of this MUST match the translation of
+# "PRIVATE_BROWSING_SHORTCUT_TITLE" in custom.properties
 private-browsing-shortcut-text-2 = { -brand-shortcut-name } පෞද්. පිරික්සුම
 
 ##
@@ -132,11 +134,14 @@ urlbar-addons-notification-anchor =
 urlbar-tip-help-icon =
     .title = උදව් ගන්න
 urlbar-search-tips-confirm = හරි, තේරුණා
+urlbar-search-tips-confirm-short = තේරුණා
 # Read out before Urlbar Tip text content so screenreader users know the
 # subsequent text is a tip offered by the browser. It should end in a colon or
 # localized equivalent.
 urlbar-tip-icon-description =
     .alt = ඉඟිය:
+urlbar-result-menu-button =
+    .title = වට්ටෝරුව අරින්න
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -271,30 +276,42 @@ quickactions-addons = එක්කහු බලන්න
 quickactions-cmd-addons2 = එක්කහු
 # Opens the bookmarks library window
 quickactions-bookmarks = පොත්යොමු බලන්න
+# Opens the bookmarks library window
+quickactions-bookmarks2 = පොත්යොමු කළමනාකරණය
 quickactions-cmd-bookmarks = පොත්යොමු
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = ඉතිහාසය මකන්න
 quickactions-cmd-clearhistory = ඉතිහාසය මකන්න
 # Opens about:downloads page
 quickactions-downloads = බාගැනීම් අරින්න
+# Opens about:downloads page
+quickactions-downloads2 = බාගැනීම් බලන්න
 quickactions-cmd-downloads = බාගැනීම්
 # Opens about:addons page in the extensions section
 quickactions-extensions = දිගු කළමනාකරණය
 quickactions-cmd-extensions = දිගු
 # Opens the devtools web inspector
 quickactions-inspector = සෝදිසිය අරින්න
+# Opens the devtools web inspector
+quickactions-inspector2 = සංවර්ධක මෙවලම් අරින්න
 quickactions-cmd-inspector = සෝදිසිකරු, සං.මෙවලම්
 # Opens about:logins
 quickactions-logins = පිවිසුම් බලන්න
+# Opens about:logins
+quickactions-logins2 = මුරපද කළමනාකරණය
 quickactions-cmd-logins = පිවිසුම්, මුරපද
 # Opens about:addons page in the plugins section
 quickactions-plugins = පේනු කළමණාකරණය
 quickactions-cmd-plugins = පේනු
 # Opens the print dialog
 quickactions-print = මුද්‍රණය
+# Opens the print dialog
+quickactions-print2 = මුද්‍රණ පිටුව
 quickactions-cmd-print = මුද්‍රණය
 # Opens a new private browsing window
 quickactions-private = පෞද්. පිරික්සුම් කවුළුව අරින්න
+# Opens a new private browsing window
+quickactions-private2 = නව පෞද්. කවුළුව
 quickactions-cmd-private = පෞද්. පිරික්සුම
 # Opens a SUMO article explaining how to refresh
 quickactions-refresh = { -brand-short-name } නැවුම් කරන්න
@@ -304,9 +321,13 @@ quickactions-restart = { -brand-short-name } යළි අරඹන්න
 quickactions-cmd-restart = යළි අරඹන්න
 # Opens the screenshot tool
 quickactions-screenshot2 = තිර සේයාවක් ගන්න
+# Opens the screenshot tool
+quickactions-screenshot3 = තිර සේයාවක් ගන්න
 quickactions-cmd-screenshot = තිරසේයාව
 # Opens about:preferences
 quickactions-settings = සැකසුම් අරින්න
+# Opens about:preferences
+quickactions-settings2 = සැකසුම් කළමනාකරණය
 quickactions-cmd-settings = සැකසුම්, අභිප්‍රේත, විකල්ප
 # Opens about:addons page in the themes section
 quickactions-themes = තේමා කළමනාකරණය
@@ -316,6 +337,8 @@ quickactions-update = { -brand-short-name } යාවත්කාල
 quickactions-cmd-update = යාවත්කාල
 # Opens the view-source UI with current pages source
 quickactions-viewsource = මූලාශ්‍රය පෙන්වන්න
+# Opens the view-source UI with current pages source
+quickactions-viewsource2 = පිටුවේ මූලාශ්‍රය බලන්න
 quickactions-cmd-viewsource = මූලාශ්‍රය බලන්න, මූලාශ්‍රය
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -905,6 +928,15 @@ unified-extensions-button =
     .label = දිගු
     .tooltiptext = දිගු
 
+## Unified extensions button when permission(s) are needed.
+## Note that the new line is intentionally part of the tooltip.
+
+unified-extensions-button-permissions-needed =
+    .label = දිගු
+    .tooltiptext =
+        දිගු
+        අවසර අවශ්‍යයි
+
 ## Autorefresh blocker
 
 refresh-blocked-refresh-label = { -brand-short-name } මෙම පිටුව ස්වයංක්‍රීයව යළි පූරණය වීම වළක්වා ඇත.
@@ -912,3 +944,6 @@ refresh-blocked-redirect-label = { -brand-short-name } මෙම පිටුව
 refresh-blocked-allow =
     .label = ඉඩ දෙන්න
     .accesskey = A
+
+## Firefox Relay integration
+

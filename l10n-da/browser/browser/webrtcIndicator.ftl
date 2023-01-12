@@ -151,7 +151,7 @@ webrtc-allow-share-microphone = Tillad { $origin } at bruge din mikrofon?
 webrtc-allow-share-screen = Tillad { $origin } at se din skærm?
 # "Speakers" is used in a general sense that might include headphones or
 # another audio output connection.
-webrtc-allow-share-speaker = Tillad { $origin } at bruge andre højttalere?
+webrtc-allow-share-speaker = Tillad { $origin } at bruge andre højtalere?
 webrtc-allow-share-camera-and-microphone = Tillad { $origin } at bruge dit kamera og din mikrofon?
 webrtc-allow-share-camera-and-audio-capture = Tillad { $origin } at bruge dit kamera og lytte til lyd i dette faneblad?
 webrtc-allow-share-screen-and-microphone = Tillad { $origin } at bruge din mikrofon og se din skærm?
@@ -164,10 +164,11 @@ webrtc-allow-share-screen-and-audio-capture = Tillad { $origin } at lytte til ly
 webrtc-allow-share-audio-capture-unsafe-delegation = Tillad { $origin } at give { $thirdParty } tilladelse til at lytte til lyden i dette faneblad?
 webrtc-allow-share-camera-unsafe-delegation = Tillad { $origin } at give { $thirdParty } adgang til dit kamera?
 webrtc-allow-share-microphone-unsafe-delegations = Tillad { $origin } at give { $thirdParty } adgang til din mikrofon?
+webrtc-allow-share-microphone-unsafe-delegation = Tillad { $origin } at give { $thirdParty } adgang til din mikrofon?
 webrtc-allow-share-screen-unsafe-delegation = Tillad { $origin } at give { $thirdParty } tilladelse til at se din skærm?
 # "Speakers" is used in a general sense that might include headphones or
 # another audio output connection.
-webrtc-allow-share-speaker-unsafe-delegation = Tillad { $origin } at give { $thirdParty } adgang til andre højttalere?
+webrtc-allow-share-speaker-unsafe-delegation = Tillad { $origin } at give { $thirdParty } adgang til andre højtalere?
 webrtc-allow-share-camera-and-microphone-unsafe-delegation = Tillad { $origin } at give { $thirdParty } adgang til dit kamera og din mikrofon?
 webrtc-allow-share-camera-and-audio-capture-unsafe-delegation = Tillad { $origin } at give { $thirdParty } adgang til dit kamera og til at lytte til lyden i dette faneblad?
 webrtc-allow-share-screen-and-microphone-unsafe-delegation = Tillad { $origin } at give { $thirdParty } adgang til din mikrofon og til at se din skærm?

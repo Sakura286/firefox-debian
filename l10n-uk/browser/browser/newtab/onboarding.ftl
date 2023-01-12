@@ -47,6 +47,8 @@ onboarding-welcome-steps-indicator =
 
 onboarding-welcome-steps-indicator2 =
     .aria-valuetext = Перебіг: крок { $current } з { $total }
+onboarding-welcome-steps-indicator-label =
+    .aria-label = Перебіг: крок { $current } з { $total }
 # "Hero Text" displayed on left side of welcome screen.
 # The "Fire" in "Fire starts here" plays on the "Fire" in "Firefox".
 # It also signals the passion users bring to Firefox, how they use
@@ -396,7 +398,7 @@ mr2022-onboarding-gratitude-secondary-button-label = Почати перегля
 ## Onboarding spotlight for infrequent users
 
 onboarding-infrequent-import-title = Почувайтеся як вдома
-onboarding-infrequent-import-subtitle = Пам’ятайте, що ви можете імпортувати свої закладки, паролі та інші дані, незалежно від того, увійшли ви до синхронізації чи ні.
+onboarding-infrequent-import-subtitle = Пам'ятайте, що ви можете імпортувати свої закладки, паролі та інші дані, незалежно від того, увійшли ви до синхронізації чи ні.
 onboarding-infrequent-import-primary-button = Імпорт до { -brand-short-name }
 
 ## MR2022 Illustration alt tags

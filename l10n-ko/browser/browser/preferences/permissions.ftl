@@ -15,6 +15,9 @@ permissions-address = 웹 사이트 주소
 permissions-block =
     .label = 차단
     .accesskey = B
+permissions-disable-etp =
+    .label = 예외 추가
+    .accesskey = E
 permissions-session =
     .label = 세션 허용
     .accesskey = S
@@ -80,6 +83,7 @@ permissions-exceptions-etp-window2 =
     .title = 향상된 추적 방지 기능에 대한 예외
     .style = { permissions-window2.style }
 permissions-exceptions-etp-desc = 다음 웹 사이트에서 보호 기능을 껐습니다.
+permissions-exceptions-manage-etp-desc = 향상된 추적 방지 기능을 끌 웹사이트를 지정할 수 있습니다. 관리하려는 사이트의 정확한 주소를 입력하고 예외 추가를 누르세요.
 
 ## Exceptions - Cookies
 
@@ -177,7 +181,7 @@ permissions-site-xr-window2 =
     .style = { permissions-window2.style }
 permissions-site-xr-desc = 다음 웹 사이트에서 가상 현실 기기에 대한 접근을 요청했습니다. 가상 현실 기기에 접근할 수 있는 웹 사이트를 지정할 수 있습니다. 가상 현실 기기에 접근하도록 요청하는 새 요청을 차단할 수도 있습니다.
 permissions-site-xr-disable-label =
-    .label = 가상 현실 기기에 접근하도록 요청하는 새 요청을 차단
+    .label = 새 가상 현실 기기 접근 요청을 차단
 permissions-site-xr-disable-desc = 이렇게 하면 위에 나열되지 않은 웹 사이트가 가상 현실 기기에 대한 접근 권한을 요청하지 못하게됩니다. 가상 현실 기기에 대한 접근을 차단하면 일부 웹 사이트 기능이 손상될 수 있습니다.
 
 ## Site Permissions - Camera

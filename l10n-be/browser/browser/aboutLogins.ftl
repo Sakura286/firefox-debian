@@ -3,7 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 # NOTE: New strings should use the about-logins- prefix.
 
-about-logins-page-title = Лагіны & паролі
+about-logins-page-title = Лагіны і паролі
 login-filter =
     .placeholder = Шукаць лагіны
 create-login-button = Дадаць новы лагін
@@ -81,7 +81,7 @@ login-item-new-login-title = Дадаць новы лагін
 login-item-edit-button = Змяніць
 about-logins-login-item-remove-button = Выдаліць
 login-item-origin-label = Адрас сайта
-login-item-tooltip-message = Упэўніцеся, што гэта дакладны адрас вэб-сайта, на якім вы ўваходзіце ў сістэму.
+login-item-tooltip-message = Упэўніцеся, што гэта дакладны адрас сайта, на якім вы ўваходзіце ў сістэму.
 login-item-origin =
     .placeholder = https://www.example.com
 login-item-username-label = Імя карыстальніка

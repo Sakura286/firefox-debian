@@ -46,6 +46,9 @@ firefoxview-tabpickup-password-locked-header = Introduza a sua Palavra-passe pri
 firefoxview-tabpickup-password-locked-description = Para obter os seus separadores, terá de inserir a Palavra-passe principal no { -brand-short-name }.
 firefoxview-tabpickup-password-locked-link = Saber mais
 firefoxview-tabpickup-password-locked-primarybutton = Inserir a Palavra-passe principal
+firefoxview-tabpickup-signed-out-header = Iniciar sessão para restabelecer a ligação
+firefoxview-tabpickup-signed-out-description = Para reassociar e aceder aos seus separadores, inicie sessão na { -fxaccount-brand-name }.
+firefoxview-tabpickup-signed-out-primarybutton = Iniciar sessão
 firefoxview-tabpickup-syncing = Aguarde enquanto os seus separadores estão a ser sincronizados. Será apenas um momento.
 firefoxview-mobile-promo-header = Obter separadores do seu telemóvel ou tablet
 firefoxview-mobile-promo-description = Para ver os seus separadores móveis mais recentes, inicie sessão no { -brand-product-name } para iOS ou Android.
@@ -54,9 +57,12 @@ firefoxview-mobile-confirmation-header = 🎉 Tudo pronto!
 firefoxview-mobile-confirmation-description = Agora pode obter os seus separadores do { -brand-product-name } a partir do seu tablet ou telemóvel.
 firefoxview-closed-tabs-title = Fechados recentemente
 firefoxview-closed-tabs-description2 = Reabrir as páginas que fechou nesta janela.
-firefoxview-closed-tabs-placeholder = <strong>Nenhuma página fechada recentemente</strong><br/>Nunca mais tenha receio de perder um separador fechado. Pode sempre recuperar o mesmo aqui.
 firefoxview-closed-tabs-placeholder-header = Nenhum separador fechado recentemente
 firefoxview-closed-tabs-placeholder-body = Quando fecha um separador nesta janela, pode obtê-lo a partir daqui.
+# Variables:
+#   $tabTitle (string) - Title of tab being dismissed
+firefoxview-closed-tabs-dismiss-tab =
+    .title = Desativar { $tabTitle }
 # refers to the last tab that was used
 firefoxview-pickup-tabs-badge = Ativo pela última vez
 # Variables:
@@ -70,7 +76,6 @@ firefoxview-change-colorway-button = Alterar estilo de cor
 #  $intensity (String): Colorway intensity
 #  $collection (String): Colorway Collection name
 firefoxview-colorway-description = { $intensity } · { $collection }
-firefoxview-synced-tabs-placeholder = <strong>Ainda não há nada para ver</strong><br/>Da próxima vez que abrir uma página no { -brand-product-name } noutro dispositivo, obtenha-a aqui como por magia.
 firefoxview-synced-tabs-placeholder-header = Nada para ver ainda
 firefoxview-synced-tabs-placeholder-body = Da próxima vez que abrir uma página no { -brand-product-name } noutro dispositivo, obtenha-a aqui, como magia.
 firefoxview-collapse-button-show =

@@ -46,6 +46,9 @@ firefoxview-tabpickup-password-locked-header = A lapok megtekintéséhez adja me
 firefoxview-tabpickup-password-locked-description = A lapok átvételéhez meg kell adnia az elsődleges jelszót a { -brand-short-name }ban.
 firefoxview-tabpickup-password-locked-link = További tudnivalók
 firefoxview-tabpickup-password-locked-primarybutton = Írja be az elsődleges jelszót
+firefoxview-tabpickup-signed-out-header = Jelentkezzen be az újrakapcsolódáshoz
+firefoxview-tabpickup-signed-out-description = Az újbóli csatlakozáshoz és a lapok megszerzéséhez jelentkezzen be a { -fxaccount-brand-name } fiókjába.
+firefoxview-tabpickup-signed-out-primarybutton = Bejelentkezés
 firefoxview-tabpickup-syncing = Várjon amíg a lapjai szinkronizálódnak. Csak egy pillanat lesz.
 firefoxview-mobile-promo-header = Vegye át a lapjait a telefonjáról vagy táblagépéről
 firefoxview-mobile-promo-description = A legújabb mobillapok megtekintéséhez jelentkezzen be a { -brand-product-name }be iOS-en vagy Androidon.
@@ -54,9 +57,12 @@ firefoxview-mobile-confirmation-header = 🎉 Kész is van.
 firefoxview-mobile-confirmation-description = Most már átveheti a { -brand-product-name } lapjait a táblagépéről vagy telefonjáról.
 firefoxview-closed-tabs-title = Nemrég bezárt
 firefoxview-closed-tabs-description2 = Az ebben az ablakban bezárt oldalak újranyitása.
-firefoxview-closed-tabs-placeholder = <strong>Nincsenek nemrég bezárt oldalak</strong><br/>Soha többé ne féljen egy bezárt lap elvesztésétől. Itt bármikor visszakeresheti.
 firefoxview-closed-tabs-placeholder-header = Nincsenek nemrég bezárt lapok
 firefoxview-closed-tabs-placeholder-body = Ha bezár egy lapot ebben az ablakban, innen kérheti le.
+# Variables:
+#   $tabTitle (string) - Title of tab being dismissed
+firefoxview-closed-tabs-dismiss-tab =
+    .title = A(z) { $tabTitle } eltüntetése
 # refers to the last tab that was used
 firefoxview-pickup-tabs-badge = Utoljára aktív
 # Variables:
@@ -70,7 +76,6 @@ firefoxview-change-colorway-button = Színvilág módosítása
 #  $intensity (String): Colorway intensity
 #  $collection (String): Colorway Collection name
 firefoxview-colorway-description = { $intensity } · { $collection }
-firefoxview-synced-tabs-placeholder = <strong>Még nincs semmi látnivaló</strong><br/>Ha legközelebb kinyit egy oldalt a { -brand-product-name }ben vagy egy másik eszközön, akkor itt varázsütésre átveheti.
 firefoxview-synced-tabs-placeholder-header = Még nincs semmi látnivaló
 firefoxview-synced-tabs-placeholder-body = Amikor legközelebb megnyit egy oldalt a { -brand-product-name }ban egy másik eszközön, akkor itt varázsütésre megtalálja.
 firefoxview-collapse-button-show =

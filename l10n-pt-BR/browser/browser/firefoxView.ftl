@@ -46,6 +46,9 @@ firefoxview-tabpickup-password-locked-header = Digite sua senha principal para v
 firefoxview-tabpickup-password-locked-description = Para recuperar suas abas, precisa inserir a senha principal do { -brand-short-name }.
 firefoxview-tabpickup-password-locked-link = Saiba mais
 firefoxview-tabpickup-password-locked-primarybutton = Digite a senha principal
+firefoxview-tabpickup-signed-out-header = Entre na conta para reconectar
+firefoxview-tabpickup-signed-out-description = Para reconectar e acessar suas abas, entre na sua conta { -fxaccount-brand-name }.
+firefoxview-tabpickup-signed-out-primarybutton = Entrar
 firefoxview-tabpickup-syncing = Aguarde a sincronização de abas. É rápido.
 firefoxview-mobile-promo-header = Abra abas do seu celular ou tablet
 firefoxview-mobile-promo-description = Para ver suas abas mais recentes do celular, entre na sua conta no { -brand-product-name } no iOS ou Android.
@@ -54,9 +57,12 @@ firefoxview-mobile-confirmation-header = 🎉 Pronto!
 firefoxview-mobile-confirmation-description = Agora você pode abrir suas abas do { -brand-product-name } do seu tablet ou celular.
 firefoxview-closed-tabs-title = Fechado recentemente
 firefoxview-closed-tabs-description2 = Reabra páginas que você fechou neste computador.
-firefoxview-closed-tabs-placeholder = <strong>Nenhuma página fechada recentemente</strong><br/>Nunca mais tenha medo de perder uma aba fechada. Você sempre pode recuperar aqui.
 firefoxview-closed-tabs-placeholder-header = Nenhuma aba fechada recentemente
 firefoxview-closed-tabs-placeholder-body = Ao fechar uma aba nesta janela, você pode recuperar aqui.
+# Variables:
+#   $tabTitle (string) - Title of tab being dismissed
+firefoxview-closed-tabs-dismiss-tab =
+    .title = Descartar { $tabTitle }
 # refers to the last tab that was used
 firefoxview-pickup-tabs-badge = Última ativa
 # Variables:
@@ -70,7 +76,6 @@ firefoxview-change-colorway-button = Mudar esquema de cores
 #  $intensity (String): Colorway intensity
 #  $collection (String): Colorway Collection name
 firefoxview-colorway-description = { $intensity } · { $collection }
-firefoxview-synced-tabs-placeholder = <strong>Nada ainda</strong><br/>Na próxima vez que você abrir uma página no { -brand-product-name } em outro dispositivo, aparece aqui como mágica.
 firefoxview-synced-tabs-placeholder-header = Nada para mostrar ainda
 firefoxview-synced-tabs-placeholder-body = A próxima vez que você abrir uma página no { -brand-product-name } em outro dispositivo, ela aparece aqui como mágica.
 firefoxview-collapse-button-show =

@@ -21,7 +21,7 @@ webrtc-indicator-window =
 webrtc-item-camera = камера
 webrtc-item-microphone = мікрафон
 webrtc-item-audio-capture = аўдыё карткі
-webrtc-item-application = прыкладанне
+webrtc-item-application = праграма
 webrtc-item-screen = экран
 webrtc-item-window = акно
 webrtc-item-browser = картка
@@ -73,7 +73,7 @@ webrtc-indicator-sharing-camera =
 webrtc-indicator-sharing-microphone =
     .tooltiptext = Існуе сумесны доступ да вашага мікрафона. Націсніце для кантролю сумеснага доступу.
 webrtc-indicator-sharing-application =
-    .tooltiptext = Існуе сумесны доступ да прыкладання. Націсніце для кантролю сумеснага доступу.
+    .tooltiptext = Існуе сумесны доступ да праграмы. Націсніце для кантролю сумеснага доступу.
 webrtc-indicator-sharing-screen =
     .tooltiptext = Існуе сумесны доступ да вашага экрана. Націсніце для кантролю сумеснага доступу.
 webrtc-indicator-sharing-window =
@@ -170,6 +170,7 @@ webrtc-allow-share-screen-and-audio-capture = Дазволіць { $origin } с�
 webrtc-allow-share-audio-capture-unsafe-delegation = Дазволіць { $origin } даць { $thirdParty } доступ да праслухоўвання аўдыё з гэтай карткі?
 webrtc-allow-share-camera-unsafe-delegation = Дазволіць { $origin } даць { $thirdParty } доступ да вашай камеры?
 webrtc-allow-share-microphone-unsafe-delegations = Дазволіць { $origin } даць { $thirdParty } доступ да вашага мікрафона?
+webrtc-allow-share-microphone-unsafe-delegation = Дазволіць { $origin } даць { $thirdParty } доступ да вашага мікрафона?
 webrtc-allow-share-screen-unsafe-delegation = Дазволіць { $origin } даць { $thirdParty } доступ, каб бачыць ваш экран?
 # "Speakers" is used in a general sense that might include headphones or
 # another audio output connection.

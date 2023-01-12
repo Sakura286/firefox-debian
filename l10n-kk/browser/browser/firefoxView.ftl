@@ -46,6 +46,9 @@ firefoxview-tabpickup-password-locked-header = Беттерді көру үші�
 firefoxview-tabpickup-password-locked-description = Беттерді алу үшін { -brand-short-name } үшін басты пароліңізді енгізуіңіз керек.
 firefoxview-tabpickup-password-locked-link = Көбірек білу
 firefoxview-tabpickup-password-locked-primarybutton = Басты парольді енгізіңіз
+firefoxview-tabpickup-signed-out-header = Қайта байланысу үшін кіру
+firefoxview-tabpickup-signed-out-description = Қайта байланысу және беттерді алу үшін { -fxaccount-brand-name } ішіне кіріңіз.
+firefoxview-tabpickup-signed-out-primarybutton = Кіру
 firefoxview-tabpickup-syncing = Беттер синхрондалғанын күте тұрыңыз. Бұл жылдам болады.
 firefoxview-mobile-promo-header = Телефоннан немесе планшеттен беттерді алыңыз
 firefoxview-mobile-promo-description = Соңғы мобильді беттерді көру үшін iOS немесе Android жүйесінде { -brand-product-name } ішіне кіріңіз.
@@ -54,9 +57,12 @@ firefoxview-mobile-confirmation-header = 🎉 Ал, кеттік!
 firefoxview-mobile-confirmation-description = Енді сіз { -brand-product-name } беттерін планшеттен немесе телефоннан ала аласыз.
 firefoxview-closed-tabs-title = Жақында жабылған
 firefoxview-closed-tabs-description2 = Осы терезеде жабылған беттерді қайта ашыңыз.
-firefoxview-closed-tabs-placeholder = <strong>Жақында жабылған беттер жоқ</strong><br/>Жабылған бетті жоғалтудан енді қорықпаңыз. Оны әрқашан да осы жерден ала аласыз.
 firefoxview-closed-tabs-placeholder-header = Жақында жабылған беттер жоқ
 firefoxview-closed-tabs-placeholder-body = Осы терезеде бетті жапқанда, оны осы жерден алуға болады.
+# Variables:
+#   $tabTitle (string) - Title of tab being dismissed
+firefoxview-closed-tabs-dismiss-tab =
+    .title = { $tabTitle } елемеу
 # refers to the last tab that was used
 firefoxview-pickup-tabs-badge = Соңғы белсенді
 # Variables:
@@ -70,7 +76,6 @@ firefoxview-change-colorway-button = Түстер схемасын өзгерт�
 #  $intensity (String): Colorway intensity
 #  $collection (String): Colorway Collection name
 firefoxview-colorway-description = { $intensity } · { $collection }
-firefoxview-synced-tabs-placeholder = <strong>Әлі көретін ешнәрсе жоқ</strong><br/>Сіз келесі рет басқа құрылғыда { -brand-product-name } ішінде бетті ашқан кезде, ол сиқырлы түрде осында пайда болады.
 firefoxview-synced-tabs-placeholder-header = Әлі көретін ештеңе жоқ
 firefoxview-synced-tabs-placeholder-body = Басқа құрылғыда { -brand-product-name } ішінде бетті келесі рет ашқанда, оны сиқырлы түрде осы жерден алыңыз.
 firefoxview-collapse-button-show =

@@ -113,6 +113,9 @@ places-forget-about-this-site-confirmation-title = ลืมเกี่ยว�
 # Variables:
 # $hostOrBaseDomain (string) - The base domain (or host in case there is no base domain) for which data is being removed
 places-forget-about-this-site-confirmation-message = การดำเนินการนี้จะลบข้อมูลทั้งหมดที่เกี่ยวข้องกับ { $hostOrBaseDomain } รวมถึงประวัติ รหัสผ่าน คุกกี้ แคช และการตั้งค่าเนื้อหา คุณแน่ใจหรือไม่ว่าต้องการดำเนินการต่อ
+# Variables:
+# $hostOrBaseDomain (string) - The base domain (or host in case there is no base domain) for which data is being removed
+places-forget-about-this-site-confirmation-msg = การดำเนินการนี้จะลบข้อมูลที่เกี่ยวข้องกับ { $hostOrBaseDomain } รวมถึงประวัติ คุกกี้ แคช และการกำหนดลักษณะเนื้อหา ที่คั่นหน้าและรหัสผ่านที่เกี่ยวข้องจะไม่ถูกลบ คุณแน่ใจหรือไม่ว่าต้องการดำเนินการต่อ
 places-forget-about-this-site-forget = ลืม
 places-library =
     .title = ห้องสมุด
@@ -120,6 +123,8 @@ places-library =
 places-library2 =
     .title = ห้องสมุด
     .style = min-width:700px; min-height:500px;
+places-library3 =
+    .title = ห้องสมุด
 places-organize-button =
     .label = จัดระเบียบ
     .tooltiptext = จัดระเบียบที่คั่นหน้าของคุณ

@@ -142,6 +142,10 @@ addon-category-recent-updates-title =
 addon-category-sitepermission = สิทธิอนุญาตไซต์
 addon-category-sitepermission-title =
     .title = สิทธิอนุญาตไซต์
+# String displayed in about:addons in the Site Permissions section
+# Variables:
+#  $host (string): DNS host name for which the webextension enables permissions
+addon-sitepermission-host = สิทธิอนุญาตไซต์สำหรับ { $host }
 
 ## These are global warnings
 
@@ -253,7 +257,7 @@ created-by-author = โดย <a data-l10n-name="author">{ $author }</a>
 #   $dailyUsers (number) - The number of daily users.
 user-count = ผู้ใช้: { $dailyUsers }
 install-extension-button = เพิ่มลงใน { -brand-product-name }
-install-theme-button = ติดตั้งธีม
+install-theme-button = ติดตั้งชุดรูปแบบ
 # The label of the button that appears after installing an add-on. Upon click,
 # the detailed add-on view is opened, from where the add-on can be managed.
 manage-addon-button = จัดการ

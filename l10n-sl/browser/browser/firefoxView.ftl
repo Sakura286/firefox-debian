@@ -46,6 +46,9 @@ firefoxview-tabpickup-password-locked-header = Za ogled zavihkov vnesite glavno 
 firefoxview-tabpickup-password-locked-description = Za zajem zavihkov morate vnesti glavno geslo { -brand-short-name(sklon: "rodilnik") }.
 firefoxview-tabpickup-password-locked-link = Več o tem
 firefoxview-tabpickup-password-locked-primarybutton = Vnesite glavno geslo
+firefoxview-tabpickup-signed-out-header = Prijavite se, da se ponovno povežete
+firefoxview-tabpickup-signed-out-description = Za ponovno vzpostavitev povezave in zajem zavihkov se prijavite v { -fxaccount-brand-name }.
+firefoxview-tabpickup-signed-out-primarybutton = Prijava
 firefoxview-tabpickup-syncing = Počakajte, da se zavihki sinhronizirajo. Trajalo bo samo trenutek.
 firefoxview-mobile-promo-header = Zajemite zavihke s telefona ali tablice
 firefoxview-mobile-promo-description = Za ogled najnovejših mobilnih zavihkov se prijavite v { -brand-product-name(sklon: "tozilnik") } v sistemu iOS ali Android.
@@ -54,8 +57,12 @@ firefoxview-mobile-confirmation-header = 🎉 Opravljeno!
 firefoxview-mobile-confirmation-description = Zdaj lahko zajamete zavihke iz { -brand-product-name(sklon: "rodilnik") } na tablici ali telefonu.
 firefoxview-closed-tabs-title = Nedavno zaprto
 firefoxview-closed-tabs-description2 = Ponovno odprite strani, ki ste jih zaprli v tem oknu.
-firefoxview-closed-tabs-placeholder = <strong>Ni nedavno zaprtih strani</strong><br/>Nikoli več ne bodite v strahu pred izgubo zaprtega zavihka. Vedno ga lahko pridobite tukaj.
 firefoxview-closed-tabs-placeholder-header = Ni nedavno zaprtih zavihkov
+firefoxview-closed-tabs-placeholder-body = Tukaj lahko najdete zavihke, ki ste jih zaprli v tem oknu.
+# Variables:
+#   $tabTitle (string) - Title of tab being dismissed
+firefoxview-closed-tabs-dismiss-tab =
+    .title = Zapri { $tabTitle }
 # refers to the last tab that was used
 firefoxview-pickup-tabs-badge = Zadnja dejavnost
 # Variables:
@@ -69,7 +76,7 @@ firefoxview-change-colorway-button = Spremeni barvno kombinacijo
 #  $intensity (String): Colorway intensity
 #  $collection (String): Colorway Collection name
 firefoxview-colorway-description = { $intensity } · { $collection }
-firefoxview-synced-tabs-placeholder = <strong>Trenutno tukaj ni ničesar</strong><br/>Ko naslednjič odprete stran v { -brand-product-name(sklon: "mestnik") } na drugi napravi, jo lahko tukaj zajamete.
+firefoxview-synced-tabs-placeholder-header = Tu ni še ničesar
 firefoxview-collapse-button-show =
     .title = Prikaži seznam
 firefoxview-collapse-button-hide =

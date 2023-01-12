@@ -144,6 +144,9 @@ urlbar-tip-icon-description =
     .alt = Taxbalut:
 urlbar-result-menu-button =
     .title = Ldi umuɣ
+urlbar-result-menu-remove-from-history =
+    .label = Kkes seg uzray
+    .accesskey = K
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -280,30 +283,42 @@ quickactions-addons = Sken izegrar
 quickactions-cmd-addons2 = Izegrar
 # Opens the bookmarks library window
 quickactions-bookmarks = Sken ticraḍ n usebter
+# Opens the bookmarks library window
+quickactions-bookmarks2 = Sefrek ticraḍ n yisebtar
 quickactions-cmd-bookmarks = ticraḍ n isebtar
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Sfeḍ azray
 quickactions-cmd-clearhistory = Sfeḍ azray
 # Opens about:downloads page
 quickactions-downloads = Ldi isadaren
+# Opens about:downloads page
+quickactions-downloads2 = Sken isadaren
 quickactions-cmd-downloads = isadaren
 # Opens about:addons page in the extensions section
 quickactions-extensions = Sefrek isiɣzaf
 quickactions-cmd-extensions = Isiɣzaf
 # Opens the devtools web inspector
 quickactions-inspector = Ldi amaswaḍ
+# Opens the devtools web inspector
+quickactions-inspector2 = Ldi ifecka n tneflit
 quickactions-cmd-inspector = amaswaḍ, devtools
 # Opens about:logins
 quickactions-logins = Sken-d tuqniwin
+# Opens about:logins
+quickactions-logins2 = Sefrek awalen uffiren
 quickactions-cmd-logins = inekcam, awalen uffiren
 # Opens about:addons page in the plugins section
 quickactions-plugins = Sefrek izegrar
 quickactions-cmd-plugins = Izegrar
 # Opens the print dialog
 quickactions-print = Siggez
+# Opens the print dialog
+quickactions-print2 = Siggez asebter
 quickactions-cmd-print = siggez
 # Opens a new private browsing window
 quickactions-private = Ldi asfaylu n tunigin tusligt
+# Opens a new private browsing window
+quickactions-private2 = Ldi asfaylu uslig
 quickactions-cmd-private = tunigin tusligt
 # Opens a SUMO article explaining how to refresh
 quickactions-refresh = Smiren { -brand-short-name }
@@ -313,9 +328,13 @@ quickactions-restart = Ales asenker n { -brand-short-name }
 quickactions-cmd-restart = Ales asenker
 # Opens the screenshot tool
 quickactions-screenshot2 = Eg tuṭṭfa n ugdil
+# Opens the screenshot tool
+quickactions-screenshot3 = Eg tuṭṭfa n ugdil
 quickactions-cmd-screenshot = tuṭṭfa n ugdil
 # Opens about:preferences
 quickactions-settings = Ldi iɣewwaren
+# Opens about:preferences
+quickactions-settings2 = Sefrek iɣewwaren
 quickactions-cmd-settings = iɣewwaren, ismenyifen, tixtiṛiyin
 # Opens about:addons page in the themes section
 quickactions-themes = Sefrek isental
@@ -325,6 +344,8 @@ quickactions-update = Leqqem { -brand-short-name }
 quickactions-cmd-update = Leqqem
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Sken aɣbalu
+# Opens the view-source UI with current pages source
+quickactions-viewsource2 = Tangalt taɣbalut n usebter
 quickactions-cmd-viewsource = sken aɣbalu, aɣbalu
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -935,6 +956,9 @@ unified-extensions-button =
 ## Unified extensions button when permission(s) are needed.
 ## Note that the new line is intentionally part of the tooltip.
 
+unified-extensions-button-permissions-needed =
+    .label = Isiɣzaf
+    .tooltiptext = Isiɣzaf
 
 ## Autorefresh blocker
 
@@ -943,3 +967,10 @@ refresh-blocked-redirect-label = { -brand-short-name } issewḥel awehhi awurman
 refresh-blocked-allow =
     .label = Sireg
     .accesskey = A
+
+## Firefox Relay integration
+
+# Variables:
+#  $sitename (String): name of the site where user enters their Relay mask
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-does = Ad nwelleh meṛṛa imaylen seg <strong>{ $sitename }</strong> ɣer <strong>{ $useremail }</strong>.

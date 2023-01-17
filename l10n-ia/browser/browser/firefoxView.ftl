@@ -46,6 +46,9 @@ firefoxview-tabpickup-password-locked-header = Insere tu contrasigno primari pro
 firefoxview-tabpickup-password-locked-description = Pro colliger tu schedas, tu debera inserer le contrasigno primari pro { -brand-short-name }.
 firefoxview-tabpickup-password-locked-link = Pro saper plus
 firefoxview-tabpickup-password-locked-primarybutton = Insere le contrasigno primari
+firefoxview-tabpickup-signed-out-header = Accede pro reconnecter te
+firefoxview-tabpickup-signed-out-description = Pro reconnecter te e recuperar tu schedas, accede a tu { -fxaccount-brand-name }.
+firefoxview-tabpickup-signed-out-primarybutton = Acceder
 firefoxview-tabpickup-syncing = Sta sedite dum tu schedas se synchronisa. Il essera solo un momento.
 firefoxview-mobile-promo-header = Accede al schedas aperte ab tu telephono o tabletta
 firefoxview-mobile-promo-description = Pro vider tu ultime schedas mobile, accede a { -brand-product-name } sur iOS o Android.
@@ -54,9 +57,12 @@ firefoxview-mobile-confirmation-header = 🎉 Bon a ir!
 firefoxview-mobile-confirmation-description = Ora tu pote acceder tu schedas de { -brand-product-name } ab tu tabletta o telephono.
 firefoxview-closed-tabs-title = Recentemente claudite
 firefoxview-closed-tabs-description2 = Reaperi paginas que tu ha claudite in iste fenestra.
-firefoxview-closed-tabs-placeholder = <strong>Nulle pagina recentemente claudite</strong><br/>Jammais time ancora de perder un scheda claudite. Tu pote sempre recuperar lo ci.
 firefoxview-closed-tabs-placeholder-header = Nulle schedas recentemente claudite
 firefoxview-closed-tabs-placeholder-body = Quando tu claude un scheda in iste fenestra, tu pote cercar lo de ci.
+# Variables:
+#   $tabTitle (string) - Title of tab being dismissed
+firefoxview-closed-tabs-dismiss-tab =
+    .title = Dismitter { $tabTitle }
 # refers to the last tab that was used
 firefoxview-pickup-tabs-badge = Ultime active
 # Variables:
@@ -70,7 +76,6 @@ firefoxview-change-colorway-button = Cambiar combination de colores
 #  $intensity (String): Colorway intensity
 #  $collection (String): Colorway Collection name
 firefoxview-colorway-description = { $intensity } · { $collection }
-firefoxview-synced-tabs-placeholder = <strong>Nihil a vider ancora</strong><br/>Le le proxime vice que tu aperi un pagina in { -brand-product-name } sur un altere apparato, sasi lo ci magicamente.
 firefoxview-synced-tabs-placeholder-header = Nihil a vider ancora
 firefoxview-synced-tabs-placeholder-body = Le le proxime vice que tu aperi un pagina in { -brand-product-name } sur un altere apparato, sasi lo ci magicamente.
 firefoxview-collapse-button-show =

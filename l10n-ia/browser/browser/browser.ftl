@@ -144,6 +144,9 @@ urlbar-tip-icon-description =
     .alt = Suggestion:
 urlbar-result-menu-button =
     .title = Aperir le menu
+urlbar-result-menu-remove-from-history =
+    .label = Remover del chronologia
+    .accesskey = R
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -282,30 +285,42 @@ quickactions-addons = Vider le additivos
 quickactions-cmd-addons2 = additivos
 # Opens the bookmarks library window
 quickactions-bookmarks = Vider marcapaginas
+# Opens the bookmarks library window
+quickactions-bookmarks2 = Gerer marcapaginas
 quickactions-cmd-bookmarks = marcapaginas
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Vacuar le chronologia
 quickactions-cmd-clearhistory = vacuar chronologia
 # Opens about:downloads page
 quickactions-downloads = Aperir discargamentos
+# Opens about:downloads page
+quickactions-downloads2 = Vider discargamentos
 quickactions-cmd-downloads = discargamentos
 # Opens about:addons page in the extensions section
 quickactions-extensions = Gerer extensiones
 quickactions-cmd-extensions = extensiones
 # Opens the devtools web inspector
 quickactions-inspector = Aperir analysator
+# Opens the devtools web inspector
+quickactions-inspector2 = Aperir utensiles de disveloppator
 quickactions-cmd-inspector = analyse pagina, utensiles de disveloppatores
 # Opens about:logins
 quickactions-logins = Vider credentiales
+# Opens about:logins
+quickactions-logins2 = Gerer contrasignos
 quickactions-cmd-logins = contos, contrasignos
 # Opens about:addons page in the plugins section
 quickactions-plugins = Gerer le plugins
 quickactions-cmd-plugins = plugins
 # Opens the print dialog
 quickactions-print = Imprimer
+# Opens the print dialog
+quickactions-print2 = Imprimer pagina
 quickactions-cmd-print = imprimer
 # Opens a new private browsing window
 quickactions-private = Aperir fenestra de navigation private.
+# Opens a new private browsing window
+quickactions-private2 = Aperir fenestra private
 quickactions-cmd-private = navigation private
 # Opens a SUMO article explaining how to refresh
 quickactions-refresh = Refrescar { -brand-short-name }
@@ -315,9 +330,13 @@ quickactions-restart = Reinitiar { -brand-short-name }
 quickactions-cmd-restart = reinitiar
 # Opens the screenshot tool
 quickactions-screenshot2 = Capturar un instantaneo de schermo
+# Opens the screenshot tool
+quickactions-screenshot3 = Capturar un instantaneo
 quickactions-cmd-screenshot = instantaneo de schermo
 # Opens about:preferences
 quickactions-settings = Aperir parametros
+# Opens about:preferences
+quickactions-settings2 = Gerer parametros
 quickactions-cmd-settings = parametros
 # Opens about:addons page in the themes section
 quickactions-themes = Gerer themas
@@ -327,6 +346,8 @@ quickactions-update = Actualisar { -brand-short-name }
 quickactions-cmd-update = actualisar
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Vider le fonte
+# Opens the view-source UI with current pages source
+quickactions-viewsource2 = Vider le codice fonte del pagina
 quickactions-cmd-viewsource = vider fonte, fonte
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -947,3 +968,12 @@ refresh-blocked-redirect-label = { -brand-short-name } ha impedite a iste pagina
 refresh-blocked-allow =
     .label = Permitter
     .accesskey = P
+
+## Firefox Relay integration
+
+firefox-relay-offer-why-relay = { -relay-brand-name } masca tu ver adresse email pro adjutar te a proteger te de violationes de datos e spam.
+firefox-relay-offer-how-we-integrate = Continuante, tu potera generar nove mascas email de { -relay-brand-short-name } directemente ab tu gestor de contrasignos de { -brand-shorter-name }.
+# Variables:
+#  $sitename (String): name of the site where user enters their Relay mask
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-does = Nos inultrara tote le emails ab <strong>{ $sitename }</strong> a <strong>{ $useremail }</strong>.

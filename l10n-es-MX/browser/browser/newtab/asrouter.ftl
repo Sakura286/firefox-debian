@@ -16,7 +16,7 @@ cfr-doorhanger-extension-cancel-button = Ahora no
     .accesskey = N
 cfr-doorhanger-extension-ok-button = Agregar ahora
     .accesskey = A
-cfr-doorhanger-extension-manage-settings-button = Administrar configuraciones de recomendación
+cfr-doorhanger-extension-manage-settings-button = Administrar ajustes de recomendación
     .accesskey = m
 cfr-doorhanger-extension-never-show-recommendation = No mostrar esta recomendación
     .accesskey = N
@@ -208,6 +208,8 @@ firefoxview-cfr-secondarybutton = Ahora no
     .accesskey = n
 firefoxview-cfr-header = Recupera las pestañas cerradas recientemente con { -firefoxview-brand-name }
 firefoxview-cfr-body = Además, cambia sin problemas entre dispositivos y agrega un toque de color a tu navegador.
+firefoxview-cfr-header-v2 = Continúa rápidamente donde lo dejaste
+firefoxview-cfr-body-v2 = Recupera las pestañas cerradas recientemente y salta sin problemas entre dispositivos con { -firefoxview-brand-name }.
 
 ## Firefox View Spotlight
 
@@ -221,3 +223,9 @@ firefoxview-spotlight-promo-secondarybutton = Saltar
 
 colorways-cfr-primarybutton = Elegir combinación de colores
     .accesskey = E
+# "shades" refers to the different color options available to users in colorways.
+colorways-cfr-body = Colorea tu navegador con { -brand-short-name } tonos exclusivos inspirados en voces que cambiaron la cultura.
+colorways-cfr-header-28days = Las combinaciones de colores de Voces Independientes vencen el 16 de enero
+colorways-cfr-header-14days = Las combinaciones de colores de Voces Independientes caducan en dos semanas
+colorways-cfr-header-7days = Las combinaciones de colores de Voces Independientes expiran esta semana
+colorways-cfr-header-today = Las combinaciones de colores de Voces Independiente expiran hoy

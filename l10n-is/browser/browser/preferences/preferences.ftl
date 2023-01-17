@@ -587,8 +587,8 @@ search-separate-default-engine =
 search-suggestions-header = Leitartillögur
 search-suggestions-desc = Veldu hvernig tillögur frá leitarvélum birtast.
 search-suggestions-option =
-    .label = Birta uppástungur fyrir leit
-    .accesskey = s
+    .label = Birta tillögur í leit
+    .accesskey = B
 search-show-suggestions-url-bar-option =
     .label = Sýna leitartillögur í niðurstöðum veffangastikunnar
     .accesskey = l
@@ -607,7 +607,7 @@ search-show-suggestions-above-history-option =
 search-show-suggestions-private-windows =
     .label = Sýna leitartillögur í huliðsgluggum
 suggestions-addressbar-settings-generic2 = Breyta stillingum fyrir aðrar tillögur í veffangastiku
-search-suggestions-cant-show = Leitarábendingar verða ekki sýndar í staðsetningarslá þar sem þú hefur stillt { -brand-short-name } þannig að hann muni ekki neina leitarsögu.
+search-suggestions-cant-show = Leitartillögur verða ekki sýndar í staðsetningarslá þar sem þú hefur stillt { -brand-short-name } þannig að hann muni ekki neinn leitarferil.
 search-one-click-header2 = Flýtileiðir við leit
 search-one-click-desc = Veldu aðrar leitarvélar sem munu birtast fyrir neðan veffangastikuna og leitarstikuna þegar þú byrjar að slá inn leitarorð.
 search-choose-engine-column =
@@ -799,6 +799,9 @@ forms-breach-alerts =
     .label = Birta tilkynningar um lykilorð fyrir vefsvæði sem hafa orðið fyrir gagnaránum
     .accesskey = B
 forms-breach-alerts-learn-more-link = Frekari upplýsingar
+relay-integration =
+    .label = Virkjaðu { -relay-brand-name } í { -brand-short-name } lykilorðastjóranum þínum
+relay-integration-learn-more-link = Kanna nánar
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =
     .label = Sjálfvirk útfylling fyrir innskráningar og lykilorð
@@ -862,9 +865,9 @@ history-remember-option-never =
 history-remember-option-custom =
     .label = Nota sérsniðnar stillingar fyrir feril
 history-remember-description = { -brand-short-name } mun muna vafurferil, niðurhöl, innfyllingar- og leitarferil.
-history-dontremember-description = { -brand-short-name } mun nota sömu stillingar og í huliðsstillingu, og geyma ekki vafraferil.
+history-dontremember-description = { -brand-short-name } mun nota sömu stillingar og í huliðsvafri, og geyma ekki vafraferil.
 history-private-browsing-permanent =
-    .label = Nota alltaf huliðsvafur
+    .label = Nota alltaf huliðsvafursham
     .accesskey = k
 history-remember-browser-option =
     .label = Muna vafra- og niðurhalsferil
@@ -1001,6 +1004,9 @@ content-blocking-fingerprinters = Fingraför
 content-blocking-etp-standard-tcp-rollout-checkbox =
     .label = Prófaðu öflugasta persónuverndareiginleikann okkar frá upphafi
     .accesskey = P
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Allsherjar-vefkökuvörn inniheldur vefkökur á vefsvæðið sem þú ert á, þannig að rekjarar geta ekki notað þær til að fylgja þér á milli vefsvæða.
 content-blocking-etp-standard-tcp-rollout-learn-more = Frekari upplýsingar

@@ -107,6 +107,7 @@ graphics-gpu2-title = GPU #2
 graphics-decision-log-title = Registro de decisiones
 graphics-crash-guards-title = Características de protección contra fallos deshabilitadas
 graphics-workarounds-title = Soluciones
+graphics-device-pixel-ratios = Proporciones de píxeles de la ventana del dispositivo
 # Windowing system in use on Linux (e.g. X11, Wayland).
 graphics-window-protocol = Protocolo de ventanas
 # Desktop environment in use on Linux (e.g. GNOME, KDE, XFCE, etc).
@@ -116,6 +117,7 @@ place-database-stats = Estadísticas
 place-database-stats-show = Mostrar estadísticas
 place-database-stats-hide = Ocultar estadísticas
 place-database-stats-entity = Entidad
+place-database-stats-count = Recuento
 place-database-stats-size-kib = Tamaño (KB)
 place-database-stats-size-perc = Tamaño (%)
 place-database-stats-efficiency-perc = Eficiencia (%)

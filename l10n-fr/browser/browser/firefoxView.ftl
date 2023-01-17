@@ -46,6 +46,9 @@ firefoxview-tabpickup-password-locked-header = Saisissez votre mot de passe prin
 firefoxview-tabpickup-password-locked-description = Pour récupérer vos onglets, vous devez saisir le mot de passe principal de { -brand-short-name }.
 firefoxview-tabpickup-password-locked-link = En savoir plus
 firefoxview-tabpickup-password-locked-primarybutton = Saisir le mot de passe principal
+firefoxview-tabpickup-signed-out-header = Identifiez-vous pour vous reconnecter
+firefoxview-tabpickup-signed-out-description = Pour vous reconnecter et récupérer vos onglets, connectez-vous à votre { -fxaccount-brand-name }.
+firefoxview-tabpickup-signed-out-primarybutton = Se connecter
 firefoxview-tabpickup-syncing = Veuillez patienter pendant la synchronisation de vos onglets. Ce ne sera pas long.
 firefoxview-mobile-promo-header = Récupérez les onglets de votre téléphone ou de votre tablette
 firefoxview-mobile-promo-description = Pour afficher les derniers onglets de votre appareil mobile, connectez-vous à { -brand-product-name } sous iOS ou Android.
@@ -54,9 +57,12 @@ firefoxview-mobile-confirmation-header = 🎉 C’est parti !
 firefoxview-mobile-confirmation-description = Vous pouvez maintenant récupérer les onglets du { -brand-product-name } de votre tablette ou votre téléphone.
 firefoxview-closed-tabs-title = Récemment fermés
 firefoxview-closed-tabs-description2 = Rouvrez des pages que vous avez fermées dans cette fenêtre.
-firefoxview-closed-tabs-placeholder = <strong>Aucune page fermée récemment</strong><br/>Ne craignez plus de perdre encore un onglet fermé. Vous pouvez toujours le retrouver ici.
 firefoxview-closed-tabs-placeholder-header = Aucun onglet récemment fermé
 firefoxview-closed-tabs-placeholder-body = Si vous avez fermé un onglet de cette fenêtre, vous pouvez le récupérer ici.
+# Variables:
+#   $tabTitle (string) - Title of tab being dismissed
+firefoxview-closed-tabs-dismiss-tab =
+    .title = Retirer { $tabTitle }
 # refers to the last tab that was used
 firefoxview-pickup-tabs-badge = Dernier onglet actif
 # Variables:
@@ -70,7 +76,6 @@ firefoxview-change-colorway-button = Changer de coloris
 #  $intensity (String): Colorway intensity
 #  $collection (String): Colorway Collection name
 firefoxview-colorway-description = { $intensity } · { $collection }
-firefoxview-synced-tabs-placeholder = <strong>Rien à voir encore</strong><br/>La prochaine fois que vous ouvrirez une page dans { -brand-product-name } sur un autre appareil, récupérez-la ici comme par magie.
 firefoxview-synced-tabs-placeholder-header = Rien à voir pour l’instant
 firefoxview-synced-tabs-placeholder-body = La prochaine fois que vous ouvrez une page dans { -brand-product-name } sur un autre appareil, retrouvez-la ici comme par magie.
 firefoxview-collapse-button-show =

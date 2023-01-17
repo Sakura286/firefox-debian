@@ -10,11 +10,14 @@ permissions-window2 =
     .style = min-width: 38em
 permissions-close-key =
     .key = w
-permissions-address = Адрас вэб-сайта
+permissions-address = Адрас сайта
     .accesskey = д
 permissions-block =
     .label = Блакаваць
     .accesskey = Б
+permissions-disable-etp =
+    .label = Дадаць выключэнне
+    .accesskey = Д
 permissions-session =
     .label = Дазволіць на сеанс
     .accesskey = с
@@ -80,6 +83,7 @@ permissions-exceptions-etp-window2 =
     .title = Выключэнні для ўзмоцненай аховы ад сачэння
     .style = { permissions-window2.style }
 permissions-exceptions-etp-desc = Вы адключылі ахову на гэтых сайтах.
+permissions-exceptions-manage-etp-desc = Вы можаце вызначыць, на якіх вэб-сайтах узмоцненая ахова ад сачэння будзе выключана. Набярыце дакладны адрас сайта, а затым націсніце «Дадаць выключэнне».
 
 ## Exceptions - Cookies
 
@@ -109,7 +113,7 @@ permissions-exceptions-popup-window =
 permissions-exceptions-popup-window2 =
     .title = Дазволеныя вэб-сайты - Выплыўныя вокны
     .style = { permissions-window2.style }
-permissions-exceptions-popup-desc = Вы можаце вызначыць, якім вэб-сайтам дазволена адкрываць выплыўныя вокны. Набярыце дакладны адрас сайта, якому вы хочаце дазволіць гэта, і націсніце Дазволіць.
+permissions-exceptions-popup-desc = Вы можаце вызначыць, якім вэб-сайтам дазволена адкрываць выплыўныя вокны. Набярыце дакладны адрас сайта, якому вы хочаце дазволіць гэта, і пстрыкніце Дазволіць.
 
 ## Exceptions - Saved Logins
 

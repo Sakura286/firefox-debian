@@ -23,11 +23,12 @@ return-to-amo-subtitle = เยี่ยม คุณได้ติดตั้
 #   $addon-name (String) - Name of the add-on
 return-to-amo-addon-title = ตอนนี้มาติดตั้ง <img data-l10n-name="icon"/> <b>{ $addon-name }</b> กันเลย
 return-to-amo-add-extension-label = เพิ่มส่วนขยาย
-return-to-amo-add-theme-label = เพิ่มธีม
+return-to-amo-add-theme-label = เพิ่มชุดรูปแบบ
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
 mr1-return-to-amo-subtitle = พบกับ { -brand-short-name }
+mr1-return-to-amo-addon-title = คุณได้เบราว์เซอร์ที่รวดเร็วและเป็นส่วนตัวมาอยู่ในปลายนิ้วมือของคุณแล้ว ตอนนี้คุณสามารถเพิ่ม <b>{ $addon-name }</b> และทำสิ่งต่าง ๆ ได้มากขึ้นด้วย { -brand-short-name }
 mr1-return-to-amo-add-extension-label = เพิ่ม { $addon-name }
 
 ## Multistage onboarding strings (about:welcome pages)
@@ -46,6 +47,8 @@ onboarding-welcome-steps-indicator =
 
 onboarding-welcome-steps-indicator2 =
     .aria-valuetext = ความคืบหน้า: ขั้นตอนที่ { $current } จาก { $total }
+onboarding-welcome-steps-indicator-label =
+    .aria-label = ความคืบหน้า: ขั้นตอนที่ { $current } จาก { $total }
 # "Hero Text" displayed on left side of welcome screen.
 # The "Fire" in "Fire starts here" plays on the "Fire" in "Firefox".
 # It also signals the passion users bring to Firefox, how they use
@@ -127,11 +130,11 @@ mr2-onboarding-theme-label-auto = อัตโนมัติ
 # This string will be used for Default theme
 mr2-onboarding-theme-label-default = ค่าเริ่มต้น
 mr1-onboarding-theme-header = ทำให้เป็นของคุณเอง
-mr1-onboarding-theme-subtitle = ปรับแต่ง { -brand-short-name } ด้วยธีม
-mr1-onboarding-theme-primary-button-label = บันทึกธีม
+mr1-onboarding-theme-subtitle = ปรับแต่ง { -brand-short-name } ด้วยชุดรูปแบบ
+mr1-onboarding-theme-primary-button-label = บันทึกชุดรูปแบบ
 mr1-onboarding-theme-secondary-button-label = ไม่ใช่ตอนนี้
 # System theme uses operating system color settings
-mr1-onboarding-theme-label-system = ธีมของระบบ
+mr1-onboarding-theme-label-system = ชุดรูปแบบของระบบ
 mr1-onboarding-theme-label-light = สว่าง
 mr1-onboarding-theme-label-dark = มืด
 # "Alpenglow" here is the name of the theme, and should be kept in English.
@@ -397,8 +400,25 @@ mr2022-onboarding-gratitude-secondary-button-label = เริ่มเรีย
 ## Onboarding spotlight for infrequent users
 
 onboarding-infrequent-import-title = ทำตัวตามสบาย
+onboarding-infrequent-import-subtitle = ไม่ว่าคุณจะต้องการใช้งานไปตลอดหรือแค่แวะมาลองใช้เพียงนิดหน่อยก็ตาม โปรดทราบว่าคุณสามารถนำเข้าที่คั่นหน้า รหัสผ่าน และอื่นๆ ของคุณได้
 onboarding-infrequent-import-primary-button = นำเข้าไปยัง { -brand-short-name }
 
 ## MR2022 Illustration alt tags
 ## Descriptive tags for illustrations used by screen readers and other assistive tech
 
+mr2022-onboarding-pin-image-alt =
+    .aria-label = คนกำลังทำงานบนแล็ปท็อปล้อมรอบด้วยดาวและดอกไม้
+mr2022-onboarding-default-image-alt =
+    .aria-label = คนกำลังกอดโลโก้ { -brand-product-name }
+mr2022-onboarding-import-image-alt =
+    .aria-label = คนกำลังขี่สเก็ตบอร์ดพร้อมกล่องไอคอนซอฟต์แวร์
+mr2022-onboarding-mobile-download-image-alt =
+    .aria-label = กบกำลังกระโดดข้ามใบบัวไปมาพร้อมคิวอาร์โค้ดสำหรับดาวน์โหลด { -brand-product-name } สำหรับมือถืออยู่ตรงกลาง
+mr2022-onboarding-pin-private-image-alt =
+    .aria-label = ไม้กายสิทธิ์กำลังทำให้โลโก้การเรียกดูแบบส่วนตัวของ { -brand-product-name } ปรากฏออกมานอกหมวก
+mr2022-onboarding-privacy-segmentation-image-alt =
+    .aria-label = มือผิวอ่อนและผิวคล้ำไฮไฟฟ์กัน
+mr2022-onboarding-gratitude-image-alt =
+    .aria-label = ภาพวิวดวงอาทิตย์ตกที่หน้าต่างพร้อมสุนัขจิ้งจอกและพืชในบ้านบนขอบหน้าต่าง
+mr2022-onboarding-colorways-image-alt =
+    .aria-label = สเปรย์มือวาดภาพคอลลาจที่เต็มไปด้วยสีสันซึ่งประกอบด้วยดวงตาสีเขียว รองเท้าสีส้ม ลูกบาสเกตบอลสีแดง หูฟังสีม่วง หัวใจสีน้ำเงิน และมงกุฎสีเหลือง

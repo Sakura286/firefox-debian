@@ -126,7 +126,7 @@ urlbar-web-rtc-share-devices-notification-anchor =
 # "Speakers" is used in a general sense that might include headphones or
 # another audio output connection.
 urlbar-web-rtc-share-speaker-notification-anchor =
-    .tooltiptext = Håndter deling af andre højttalere med webstedet
+    .tooltiptext = Håndter deling af andre højtalere med webstedet
 urlbar-autoplay-notification-anchor =
     .tooltiptext = Åbn panelet for automatisk afspilning
 urlbar-persistent-storage-notification-anchor =
@@ -144,6 +144,9 @@ urlbar-tip-icon-description =
     .alt = Tip:
 urlbar-result-menu-button =
     .title = Åbn menu
+urlbar-result-menu-remove-from-history =
+    .label = Fjern fra historik
+    .accesskey = F
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -282,30 +285,42 @@ quickactions-addons = Vis tilføjelser
 quickactions-cmd-addons2 = tilføjelser
 # Opens the bookmarks library window
 quickactions-bookmarks = Vis bogmærker
+# Opens the bookmarks library window
+quickactions-bookmarks2 = Håndter bogmærker
 quickactions-cmd-bookmarks = bogmærker
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Ryd historik
 quickactions-cmd-clearhistory = ryd historik
 # Opens about:downloads page
 quickactions-downloads = Åbn Filhentninger
+# Opens about:downloads page
+quickactions-downloads2 = Vis filhentninger
 quickactions-cmd-downloads = hentede filer, filhentninger
 # Opens about:addons page in the extensions section
 quickactions-extensions = Håndter udvidelser
 quickactions-cmd-extensions = udvidelser
 # Opens the devtools web inspector
 quickactions-inspector = Åbn Inspektør
+# Opens the devtools web inspector
+quickactions-inspector2 = Åbn udviklerværktøj
 quickactions-cmd-inspector = inspektør, udviklerværktøj
 # Opens about:logins
 quickactions-logins = Vis logins
+# Opens about:logins
+quickactions-logins2 = Håndter adgangskoder
 quickactions-cmd-logins = logins, adgangskoder
 # Opens about:addons page in the plugins section
 quickactions-plugins = Håndter plugins
 quickactions-cmd-plugins = plugins
 # Opens the print dialog
 quickactions-print = Udskriv
+# Opens the print dialog
+quickactions-print2 = Udskriv side
 quickactions-cmd-print = udskriv
 # Opens a new private browsing window
 quickactions-private = Åbn privat browsing-vindue
+# Opens a new private browsing window
+quickactions-private2 = Åbn privat vindue
 quickactions-cmd-private = privat browsing
 # Opens a SUMO article explaining how to refresh
 quickactions-refresh = Nulstil { -brand-short-name }
@@ -315,9 +330,13 @@ quickactions-restart = Genstart { -brand-short-name }
 quickactions-cmd-restart = genstart
 # Opens the screenshot tool
 quickactions-screenshot2 = Tag et skærmbillede
+# Opens the screenshot tool
+quickactions-screenshot3 = Tag et skærmbillede
 quickactions-cmd-screenshot = skærmbillede
 # Opens about:preferences
 quickactions-settings = Åbn Indstillinger
+# Opens about:preferences
+quickactions-settings2 = Håndter indstillinger
 quickactions-cmd-settings = indstillinger
 # Opens about:addons page in the themes section
 quickactions-themes = Håndter temaer
@@ -327,6 +346,8 @@ quickactions-update = Opdater { -brand-short-name }
 quickactions-cmd-update = opdater
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Vis kildekode
+# Opens the view-source UI with current pages source
+quickactions-viewsource2 = Vis sidens kildekode
 quickactions-cmd-viewsource = vis kildekode, kildekode
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -490,7 +511,7 @@ popup-select-microphone-device =
 popup-select-microphone-icon =
     .tooltiptext = Mikrofon
 popup-select-speaker-icon =
-    .tooltiptext = Højttalere
+    .tooltiptext = Højtalere
 popup-select-window-or-screen =
     .label = Vindue eller skærm:
     .accesskey = V
@@ -934,6 +955,15 @@ unified-extensions-button =
     .label = Udvidelser
     .tooltiptext = Udvidelser
 
+## Unified extensions button when permission(s) are needed.
+## Note that the new line is intentionally part of the tooltip.
+
+unified-extensions-button-permissions-needed =
+    .label = Udvidelser
+    .tooltiptext =
+        Udvidelser
+        Tilladelser kræves
+
 ## Autorefresh blocker
 
 refresh-blocked-refresh-label = { -brand-short-name } forhindrede denne side i automatisk at foretage genindlæsning.
@@ -941,3 +971,12 @@ refresh-blocked-redirect-label = { -brand-short-name } forhindrede denne side i 
 refresh-blocked-allow =
     .label = Tillad
     .accesskey = T
+
+## Firefox Relay integration
+
+firefox-relay-offer-why-relay = { -relay-brand-name } skjuler din rigtige mailadresse for at beskytte dig mod datalæk og spam.
+firefox-relay-offer-how-we-integrate = Hvis du fortsætter, kan du oprette nye { -relay-brand-short-name }-mail-masker direkte fra adgangskode-håndteringen i din { -brand-shorter-name }.
+# Variables:
+#  $sitename (String): name of the site where user enters their Relay mask
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-does = Vi videresender alle mails fra <strong>{ $sitename }</strong> til <strong>{ $useremail }</strong>.

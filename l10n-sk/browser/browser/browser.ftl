@@ -17,8 +17,8 @@
 browser-main-window =
     .data-title-default = { -brand-full-name }
     .data-title-private = { -brand-full-name } (Súkromné prehliadanie)
-    .data-content-title-default = { $content-title } - { -brand-full-name }
-    .data-content-title-private = { $content-title } - { -brand-full-name } (Súkromné prehliadanie)
+    .data-content-title-default = { $content-title } — { -brand-full-name }
+    .data-content-title-private = { $content-title } — { -brand-full-name } (Súkromné prehliadanie)
 # These are the default window titles on macOS. The first two are for use when
 # there is no content title:
 #
@@ -35,9 +35,9 @@ browser-main-window =
 #  $content-title (String): the title of the web content.
 browser-main-window-mac =
     .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } - (Súkromné prehliadanie)
+    .data-title-private = { -brand-full-name } — (Súkromné prehliadanie)
     .data-content-title-default = { $content-title }
-    .data-content-title-private = { $content-title } - (Súkromné prehliadanie)
+    .data-content-title-private = { $content-title } — (Súkromné prehliadanie)
 # These are the default window titles everywhere except macOS. The first two
 # attributes are used when the web content opened has no title:
 #
@@ -144,6 +144,9 @@ urlbar-tip-icon-description =
     .alt = Tip:
 urlbar-result-menu-button =
     .title = Otvoriť ponuku
+urlbar-result-menu-remove-from-history =
+    .label = Odstrániť z histórie
+    .accesskey = h
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -282,30 +285,42 @@ quickactions-addons = Zobraziť doplnky
 quickactions-cmd-addons2 = doplnky
 # Opens the bookmarks library window
 quickactions-bookmarks = Zobraziť záložky
+# Opens the bookmarks library window
+quickactions-bookmarks2 = Spravovať záložky
 quickactions-cmd-bookmarks = záložky
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Vymazať históriu
 quickactions-cmd-clearhistory = vymazať históriu
 # Opens about:downloads page
 quickactions-downloads = Otvoriť Stiahnuté súbory
+# Opens about:downloads page
+quickactions-downloads2 = Zobraziť stiahnuté súbory
 quickactions-cmd-downloads = stiahnuté súbory
 # Opens about:addons page in the extensions section
 quickactions-extensions = Spravovať rozšírenia
 quickactions-cmd-extensions = rozšírenia
 # Opens the devtools web inspector
 quickactions-inspector = Otvoriť Prieskumníka
+# Opens the devtools web inspector
+quickactions-inspector2 = Otvoriť Nástroje pre vývojárov
 quickactions-cmd-inspector = prieskumník, vývojárske nástroje
 # Opens about:logins
 quickactions-logins = Zobraziť prihlasovacie údaje
+# Opens about:logins
+quickactions-logins2 = Spravovať heslá
 quickactions-cmd-logins = prihlasovacie údaje, heslá
 # Opens about:addons page in the plugins section
 quickactions-plugins = Spravovať zásuvné moduly
 quickactions-cmd-plugins = zásuvné moduly
 # Opens the print dialog
 quickactions-print = Tlačiť
+# Opens the print dialog
+quickactions-print2 = Tlačiť stránku
 quickactions-cmd-print = tlačiť
 # Opens a new private browsing window
 quickactions-private = Otvoriť Súkromné okno
+# Opens a new private browsing window
+quickactions-private2 = Otvoriť Súkromné okno
 quickactions-cmd-private = súkromné prehliadanie
 # Opens a SUMO article explaining how to refresh
 quickactions-refresh = Obnoviť { -brand-short-name }
@@ -315,9 +330,13 @@ quickactions-restart = Reštartovať { -brand-short-name }
 quickactions-cmd-restart = reštartovať
 # Opens the screenshot tool
 quickactions-screenshot2 = Urobiť snímku obrazovky
+# Opens the screenshot tool
+quickactions-screenshot3 = Urobiť snímku obrazovky
 quickactions-cmd-screenshot = snímka obrazovky
 # Opens about:preferences
 quickactions-settings = Otvoriť nastavenia
+# Opens about:preferences
+quickactions-settings2 = Spravovať nastavenia
 quickactions-cmd-settings = nastavenia, preferencie, možnosti
 # Opens about:addons page in the themes section
 quickactions-themes = Spravovať témy
@@ -327,6 +346,8 @@ quickactions-update = Aktualizovať { -brand-short-name }
 quickactions-cmd-update = aktualizovať
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Zobraziť zdrojový kód
+# Opens the view-source UI with current pages source
+quickactions-viewsource2 = Zobraziť zdrojový kód stránky
 quickactions-cmd-viewsource = zobraziť zdrojový kód, zdrojový kód
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -954,3 +975,12 @@ refresh-blocked-redirect-label = { -brand-short-name } neumožnil tejto stránke
 refresh-blocked-allow =
     .label = Povoliť
     .accesskey = v
+
+## Firefox Relay integration
+
+firefox-relay-offer-why-relay = Služba { -relay-brand-name } maskuje vašu skutočnú e-mailovú adresu, aby vás chránila pred narušením ochrany údajov a nevyžiadanou poštou.
+firefox-relay-offer-how-we-integrate = Ak budete pokračovať, môžete generovať nové e-mailové masky { -relay-brand-short-name } priamo zo Správcu hesiel svojho { -brand-shorter-name(case: "gen") }.
+# Variables:
+#  $sitename (String): name of the site where user enters their Relay mask
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-does = Všetky e-maily od používateľa <strong>{ $sitename }</strong> prepošleme na adresu <strong>{ $useremail }</strong>.

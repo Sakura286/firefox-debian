@@ -144,6 +144,9 @@ urlbar-tip-icon-description =
     .alt = Consejo:
 urlbar-result-menu-button =
     .title = Abrir menú
+urlbar-result-menu-remove-from-history =
+    .label = Eliminar del historial
+    .accesskey = R
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -282,30 +285,42 @@ quickactions-addons = Ver complementos
 quickactions-cmd-addons2 = complementos
 # Opens the bookmarks library window
 quickactions-bookmarks = Ver marcadores
+# Opens the bookmarks library window
+quickactions-bookmarks2 = Gestionar marcadores
 quickactions-cmd-bookmarks = marcadores
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Limpiar historial
 quickactions-cmd-clearhistory = limpiar historial
 # Opens about:downloads page
 quickactions-downloads = Abrir descargas
+# Opens about:downloads page
+quickactions-downloads2 = Ver descargas
 quickactions-cmd-downloads = descargas
 # Opens about:addons page in the extensions section
 quickactions-extensions = Gestionar extensiones
 quickactions-cmd-extensions = extensiones
 # Opens the devtools web inspector
 quickactions-inspector = Abrir inspector
+# Opens the devtools web inspector
+quickactions-inspector2 = Abrir herramientas de desarrollador
 quickactions-cmd-inspector = inspector, herramientas de desarrollo
 # Opens about:logins
 quickactions-logins = Ver credenciales
+# Opens about:logins
+quickactions-logins2 = Gestionar contraseñas
 quickactions-cmd-logins = Credenciales, contraseñas
 # Opens about:addons page in the plugins section
 quickactions-plugins = Gestionar complementos…
 quickactions-cmd-plugins = complementos
 # Opens the print dialog
 quickactions-print = Imprimir
+# Opens the print dialog
+quickactions-print2 = Imprimir página
 quickactions-cmd-print = imprimir
 # Opens a new private browsing window
 quickactions-private = Abrir ventana de navegación privada
+# Opens a new private browsing window
+quickactions-private2 = Abrir ventana privada
 quickactions-cmd-private = navegación privada
 # Opens a SUMO article explaining how to refresh
 quickactions-refresh = Refrescar { -brand-short-name }
@@ -315,9 +330,13 @@ quickactions-restart = Reiniciar { -brand-short-name }
 quickactions-cmd-restart = reiniciar
 # Opens the screenshot tool
 quickactions-screenshot2 = Tomar una captura de pantalla
+# Opens the screenshot tool
+quickactions-screenshot3 = Tomar una captura de pantalla
 quickactions-cmd-screenshot = captura de pantalla
 # Opens about:preferences
 quickactions-settings = Abrir Ajustes
+# Opens about:preferences
+quickactions-settings2 = Administrar ajustes
 quickactions-cmd-settings = ajustes, preferencias, opciones
 # Opens about:addons page in the themes section
 quickactions-themes = Gestionar temas
@@ -327,6 +346,8 @@ quickactions-update = Actualizar { -brand-short-name }
 quickactions-cmd-update = actualización
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Ver fuente
+# Opens the view-source UI with current pages source
+quickactions-viewsource2 = Ver código fuente de la página
 quickactions-cmd-viewsource = ver fuente, fuente
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -950,3 +971,12 @@ refresh-blocked-redirect-label = { -brand-short-name } ha evitado que esta pági
 refresh-blocked-allow =
     .label = Permitir
     .accesskey = P
+
+## Firefox Relay integration
+
+firefox-relay-offer-why-relay = { -relay-brand-name } enmascara tu verdadera dirección de correo electrónico para ayudar a protegerte de filtraciones de datos y spam.
+firefox-relay-offer-how-we-integrate = Al continuar, podrás generar nuevas máscaras de correo electrónico de { -relay-brand-short-name } directamente desde tu administrador de contraseñas de { -brand-shorter-name }.
+# Variables:
+#  $sitename (String): name of the site where user enters their Relay mask
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-does = Reenviaremos todos los correos electrónicos de <strong>{ $sitename }</strong> a <strong>{ $useremail }</strong>.

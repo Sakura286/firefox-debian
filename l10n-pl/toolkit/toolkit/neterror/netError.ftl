@@ -24,12 +24,14 @@ neterror-pref-reset-button = Przywróć
 neterror-return-to-previous-page-button = Wróć do poprzedniej strony
 neterror-return-to-previous-page-recommended-button = Wróć do poprzedniej strony (zalecane)
 neterror-try-again-button = Spróbuj ponownie
+neterror-add-exception-button = Zawsze kontynuuj na tej witrynie
+neterror-settings-button = Zmień ustawienia DNS
 neterror-view-certificate-link = Wyświetl certyfikat
 
 ##
 
 neterror-pref-reset = Może to być spowodowane zmienionymi ustawieniami przeglądarki dotyczącymi bezpieczeństwa sieci. Czy przywrócić domyślne ustawienia?
-neterror-error-reporting-automatic = Automatyczne zgłaszanie podobnych temu błędów (pomaga organizacji { -vendor-short-name } identyfikować i blokować niebezpieczne strony)
+neterror-error-reporting-automatic = Automatyczne zgłaszanie podobnych temu błędów (pomaga { -vendor-short-name(case: "dat") } identyfikować i blokować niebezpieczne strony)
 
 ## Specific error messages
 
@@ -45,6 +47,23 @@ neterror-dns-not-found-hint-header = <strong>Jeśli to właściwy adres, można:
 neterror-dns-not-found-hint-try-again = Spróbować ponownie później
 neterror-dns-not-found-hint-check-network = Sprawdzić połączenie z Internetem
 neterror-dns-not-found-hint-firewall = Upewnić się, że { -brand-short-name } może łączyć się z Internetem (zapora sieciowa może go blokować)
+
+## TRR-only specific messages
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
+
+neterror-dns-not-found-trr-only-reason = { -brand-short-name } nie może ochronić zapytania o adres tej witryny za pomocą naszego zaufanego serwera DNS, ponieważ:
+neterror-dns-not-found-trr-only-attackers = Kontynuacja spowoduje, że osoby trzecie będą mogły podejrzeć, jakie witryny otwierasz, lub przekierować Cię do niezaufanej witryny.
+neterror-dns-not-found-trr-only-could-not-connect = { -brand-short-name } nie mógł połączyć się z serwerem { $trrDomain }.
+neterror-dns-not-found-trr-only-timeout = Łączenie z serwerem { $trrDomain } trwało dłużej, niż powinno.
+neterror-dns-not-found-trr-offline = Nie ma połączenia z Internetem.
+neterror-dns-not-found-trr-unknown-host = Serwer { $trrDomain } nie odnalazł adresu tej witryny.
+neterror-dns-not-found-trr-server-problem = Wystąpił problem z serwerem { $trrDomain }.
+neterror-dns-not-found-trr-unknown-problem = Nieoczekiwany problem.
+
+##
+
 neterror-file-not-found-filename = Sprawdź wielkość liter oraz upewnij się, że nazwa pliku nie zawiera literówek lub innych błędów w pisowni.
 neterror-file-not-found-moved = Sprawdź, czy plik nie został przeniesiony, usunięty lub jego nazwa nie została zmieniona.
 neterror-access-denied = Plik mógł zostać usunięty, przeniesiony lub jego uprawnienia uniemożliwiają dostęp.

@@ -47,6 +47,8 @@ onboarding-welcome-steps-indicator =
 
 onboarding-welcome-steps-indicator2 =
     .aria-valuetext = წინსვლა: ნაბიჯი { $current }, სულ { $total }
+onboarding-welcome-steps-indicator-label =
+    .aria-label = წინსვლა: ნაბიჯი { $current }, სულ { $total }
 # "Hero Text" displayed on left side of welcome screen.
 # The "Fire" in "Fire starts here" plays on the "Fire" in "Firefox".
 # It also signals the passion users bring to Firefox, how they use
@@ -210,7 +212,7 @@ mr2-onboarding-default-theme-label = მოსინჯეთ ნაგული
 ## Strings for Thank You page
 
 mr2-onboarding-thank-you-header = გმადლობთ, რომ ჩვენ აგვირჩიეთ
-mr2-onboarding-thank-you-text = { -brand-short-name } დამოუკიდებელი ბრაუზერია, არამომგებიანი დაწესებულებისგან. ერთად, ჩვენ ვქმნით მეტად უსაფრთხო, ჯანსაღ და პირადულ ვებსამყაროს.
+mr2-onboarding-thank-you-text = { -brand-short-name } დამოუკიდებელი ბრაუზერია არამომგებიანი დაწესებულებისგან. ერთად, ჩვენ ვქმნით მეტად უსაფრთხო, ჯანსაღ და პირადულ ვებსამყაროს.
 mr2-onboarding-start-browsing-button-label = გვერდების მონახულება
 
 ## Multistage live language reloading onboarding strings (about:welcome pages)
@@ -391,7 +393,7 @@ mr2022-onboarding-privacy-segmentation-button-secondary-label = დაწვრ�
 ## MR2022 Multistage Gratitude screen strings
 
 mr2022-onboarding-gratitude-title = თქვენ გვეხმარებით უკეთესი ვებსამყაროს შექმნაში
-mr2022-onboarding-gratitude-subtitle = გმადლობთ, რომ აირჩიეთ { -brand-short-name }, არამომგებიანი Mozilla-ფონდისგან. თქვენი მხარდაჭერით შევძლებთ, რომ ინტერნეტი გავხადოთ მეტად ღია, უკეთესი და საყოველთაოდ ხელმისაწვდომი.
+mr2022-onboarding-gratitude-subtitle = გმადლობთ, რომ აირჩიეთ { -brand-short-name } არამომგებიანი Mozilla-ფონდისგან. თქვენი მხარდაჭერით შევძლებთ, რომ ინტერნეტი გავხადოთ მეტად ღია, უკეთესი და საყოველთაოდ ხელმისაწვდომი.
 mr2022-onboarding-gratitude-primary-button-label = გაეცანით სიახლეებს
 mr2022-onboarding-gratitude-secondary-button-label = დაიწყეთ მოგზაურობა ინტერნეტში
 

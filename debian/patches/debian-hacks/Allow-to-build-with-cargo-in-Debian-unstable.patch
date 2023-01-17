@@ -7,10 +7,10 @@ Subject: Allow to build with cargo in Debian unstable
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/build/moz.configure/rust.configure b/build/moz.configure/rust.configure
-index 6a2269a..355e6dc 100644
+index 91b5eb6..720c2a7 100644
 --- a/build/moz.configure/rust.configure
 +++ b/build/moz.configure/rust.configure
-@@ -179,7 +179,7 @@ def rust_compiler(rustc_info, cargo_info, target):
+@@ -180,7 +180,7 @@ def rust_compiler(rustc_info, cargo_info, target):
              )
          )
      rustc_min_version = Version(MINIMUM_RUST_VERSION)

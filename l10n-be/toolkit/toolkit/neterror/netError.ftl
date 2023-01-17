@@ -24,6 +24,8 @@ neterror-pref-reset-button = Скінуць да прадвызначаных
 neterror-return-to-previous-page-button = Вярнуцца
 neterror-return-to-previous-page-recommended-button = Вярнуцца (рэкамендуецца)
 neterror-try-again-button = Паспрабаваць ізноў
+neterror-add-exception-button = Заўсёды працягваць для гэтага сайта
+neterror-settings-button = Змяніць налады DNS
 neterror-view-certificate-link = Паказаць сертыфікаты
 
 ##
@@ -45,10 +47,27 @@ neterror-dns-not-found-hint-header = <strong>Калі вы ўвялі праві
 neterror-dns-not-found-hint-try-again = Паўтарыць спробу пазней
 neterror-dns-not-found-hint-check-network = Праверыць падлучэнне да сеткі
 neterror-dns-not-found-hint-firewall = Праверыць, ці мае { -brand-short-name } дазвол на доступ да Інтэрнэту (магчыма, вы падключаны, але за брандмаўарам)
+
+## TRR-only specific messages
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
+
+neterror-dns-not-found-trr-only-reason = { -brand-short-name } не можа абараніць ваш запыт на адрас гэтага сайта праз нашу давераную службу DNS. Вось чаму:
+neterror-dns-not-found-trr-only-attackers = Калі вы працягнеце, староннія асобы змогуць убачыць вэб-сайты, якія вы наведваеце, або адправіць вас на ненадзейны сайт.
+neterror-dns-not-found-trr-only-could-not-connect = { -brand-short-name } не змог злучыцца з { $trrDomain }.
+neterror-dns-not-found-trr-only-timeout = Злучэнне з { $trrDomain } заняло больш часу, чым чакалася.
+neterror-dns-not-found-trr-offline = Няма злучэння з Інтэрнэтам.
+neterror-dns-not-found-trr-unknown-host = { $trrDomain } не знайшоў адрас для гэтага сайта.
+neterror-dns-not-found-trr-server-problem = Узнікла праблема з { $trrDomain }.
+neterror-dns-not-found-trr-unknown-problem = Нечаканая праблема.
+
+##
+
 neterror-file-not-found-filename = Упэўніцеся, што няма ніякай памылкі ў назве файла, такой, як прапушчаная/лішняя літара або вялікая літара замест малой, або інакшай.
 neterror-file-not-found-moved = Упэўніцеся, што файл не быў перайменаваны, выдалены або перамешчаны.
 neterror-access-denied = Магчыма, што ён быў выдалены або перамешчаны, або дазволы на файл не даюць атрымаць да яго доступ.
-neterror-unknown-protocol = Магчыма, вы павінны ўсталяваць іншую праграму, каб адчыніць гэты адрас.
+neterror-unknown-protocol = Магчыма, вам спатрэбіцца ўсталяваць іншую праграму, каб адкрыць гэты адрас.
 neterror-redirect-loop = Гэтая праблема часам вынікае з адключэння або адмовы прыняць кукі.
 neterror-unknown-socket-type-psm-installed = Упэўніцеся, што Менеджар асабістай бяспекі ўсталяваны ў вашай сістэме.
 neterror-unknown-socket-type-server-config = Гэта звязана, магчыма, з незвычайнымі наладамі сервера.

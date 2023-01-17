@@ -144,6 +144,9 @@ urlbar-tip-icon-description =
     .alt = Dica:
 urlbar-result-menu-button =
     .title = Abrir menu
+urlbar-result-menu-remove-from-history =
+    .label = Remover do histórico
+    .accesskey = R
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -282,30 +285,42 @@ quickactions-addons = Ver extensões
 quickactions-cmd-addons2 = extensões
 # Opens the bookmarks library window
 quickactions-bookmarks = Ver favoritos
+# Opens the bookmarks library window
+quickactions-bookmarks2 = Gerenciar favoritos
 quickactions-cmd-bookmarks = favoritos
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Limpar histórico
 quickactions-cmd-clearhistory = limpar histórico
 # Opens about:downloads page
 quickactions-downloads = Abrir downloads
+# Opens about:downloads page
+quickactions-downloads2 = Ver arquivos baixados
 quickactions-cmd-downloads = downloads
 # Opens about:addons page in the extensions section
 quickactions-extensions = Gerenciar extensões
 quickactions-cmd-extensions = extensões
 # Opens the devtools web inspector
 quickactions-inspector = Abrir inspetor
+# Opens the devtools web inspector
+quickactions-inspector2 = Abrir ferramentas de desenvolvimento
 quickactions-cmd-inspector = inspetor, ferramentas de desenvolvimento
 # Opens about:logins
 quickactions-logins = Ver contas de acesso
+# Opens about:logins
+quickactions-logins2 = Gerenciar senhas
 quickactions-cmd-logins = contas, senhas
 # Opens about:addons page in the plugins section
 quickactions-plugins = Gerenciar plugins
 quickactions-cmd-plugins = plugins
 # Opens the print dialog
 quickactions-print = Imprimir
+# Opens the print dialog
+quickactions-print2 = Imprimir página
 quickactions-cmd-print = imprimir
 # Opens a new private browsing window
 quickactions-private = Abrir janela de navegação privativa
+# Opens a new private browsing window
+quickactions-private2 = Abrir janela privativa
 quickactions-cmd-private = navegação privativa
 # Opens a SUMO article explaining how to refresh
 quickactions-refresh = Restaurar o { -brand-short-name }
@@ -315,9 +330,13 @@ quickactions-restart = Reiniciar o { -brand-short-name }
 quickactions-cmd-restart = reiniciar
 # Opens the screenshot tool
 quickactions-screenshot2 = Capturar tela
+# Opens the screenshot tool
+quickactions-screenshot3 = Capturar tela
 quickactions-cmd-screenshot = capturar tela
 # Opens about:preferences
 quickactions-settings = Abrir configurações
+# Opens about:preferences
+quickactions-settings2 = Gerenciar configurações
 quickactions-cmd-settings = configurações, preferências, opções
 # Opens about:addons page in the themes section
 quickactions-themes = Gerenciar temas
@@ -327,6 +346,8 @@ quickactions-update = Atualizar o { -brand-short-name }
 quickactions-cmd-update = atualizar
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Ver código-fonte
+# Opens the view-source UI with current pages source
+quickactions-viewsource2 = Ver código-fonte da página
 quickactions-cmd-viewsource = ver fonte, fonte
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -367,7 +388,7 @@ identity-site-information = Informações do site { $host }
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 identity-header-security-with-host =
-    .title = Segurança da conexão de { $host }
+    .title = Segurança da conexão com { $host }
 identity-connection-not-secure = Conexão não segura
 identity-connection-secure = Conexão segura
 identity-connection-failure = Falha na conexão
@@ -947,3 +968,12 @@ refresh-blocked-redirect-label = O { -brand-short-name } impediu que esta págin
 refresh-blocked-allow =
     .label = Permitir
     .accesskey = P
+
+## Firefox Relay integration
+
+firefox-relay-offer-why-relay = O { -relay-brand-name } mascara seu endereço de email verdadeiro para ajudar a te proteger contra vazamentos de dados e spam.
+firefox-relay-offer-how-we-integrate = Ao continuar, você poderá gerar novas máscaras de email do { -relay-brand-short-name } diretamente no gerenciador de senhas do { -brand-shorter-name }.
+# Variables:
+#  $sitename (String): name of the site where user enters their Relay mask
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-does = Encaminharemos todos os emails de <strong>{ $sitename }</strong> para <strong>{ $useremail }</strong>.

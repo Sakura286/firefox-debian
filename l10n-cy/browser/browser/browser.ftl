@@ -144,6 +144,9 @@ urlbar-tip-icon-description =
     .alt = Awgrym:
 urlbar-result-menu-button =
     .title = Agor y ddewislen
+urlbar-result-menu-remove-from-history =
+    .label = Tynnu o'r hanes
+    .accesskey = T
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -282,30 +285,42 @@ quickactions-addons = Gweld Ychwanegion
 quickactions-cmd-addons2 = ychwanegion
 # Opens the bookmarks library window
 quickactions-bookmarks = Gweld Nodau Tudalen
+# Opens the bookmarks library window
+quickactions-bookmarks2 = Rheoli nodau tudalen
 quickactions-cmd-bookmarks = nodau tudalen
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Clirio Hanes
 quickactions-cmd-clearhistory = clirio hanes
 # Opens about:downloads page
 quickactions-downloads = Agor y Llwythi
+# Opens about:downloads page
+quickactions-downloads2 = Gweld llwythi
 quickactions-cmd-downloads = llwythi
 # Opens about:addons page in the extensions section
 quickactions-extensions = Rheoli estyniadau
 quickactions-cmd-extensions = estyniadau
 # Opens the devtools web inspector
 quickactions-inspector = Agor yr Archwilydd
+# Opens the devtools web inspector
+quickactions-inspector2 = Agor Offer Datblygwyr
 quickactions-cmd-inspector = arolygydd, devtools
 # Opens about:logins
 quickactions-logins = Gweld Mewngofnodion
+# Opens about:logins
+quickactions-logins2 = Rheoli cyfrineiriau
 quickactions-cmd-logins = mewngofnodion, cyfrineiriau
 # Opens about:addons page in the plugins section
 quickactions-plugins = Rheoli ategion
 quickactions-cmd-plugins = ategion
 # Opens the print dialog
 quickactions-print = Argraffu
+# Opens the print dialog
+quickactions-print2 = Argraffu tudalen
 quickactions-cmd-print = argraffu
 # Opens a new private browsing window
 quickactions-private = Agor Ffenestr Pori Preifat
+# Opens a new private browsing window
+quickactions-private2 = Agor ffenestr breifat
 quickactions-cmd-private = pori preifat
 # Opens a SUMO article explaining how to refresh
 quickactions-refresh = Adnewyddu { -brand-short-name }
@@ -315,9 +330,13 @@ quickactions-restart = Ailgychwyn { -brand-short-name }
 quickactions-cmd-restart = ailgychwyn
 # Opens the screenshot tool
 quickactions-screenshot2 = Cymryd Llun Sgrin
+# Opens the screenshot tool
+quickactions-screenshot3 = Cymryd llun sgrin
 quickactions-cmd-screenshot = llun sgrin
 # Opens about:preferences
 quickactions-settings = Agor y Gosodiadau
+# Opens about:preferences
+quickactions-settings2 = Rheoli gosodiadau
 quickactions-cmd-settings = gosodiadau, dewisiadau, opsiynau
 # Opens about:addons page in the themes section
 quickactions-themes = Rheoli themâu
@@ -327,6 +346,8 @@ quickactions-update = Diweddaru { -brand-short-name }
 quickactions-cmd-update = diweddaru
 # Opens the view-source UI with current pages source
 quickactions-viewsource = Gweld y Ffynhonell
+# Opens the view-source UI with current pages source
+quickactions-viewsource2 = Gweld Ffynhonnell Tudalen
 quickactions-cmd-viewsource = gweld ffynhonnell, ffynhonnell
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -966,3 +987,12 @@ refresh-blocked-redirect-label = Rhwystrodd { -brand-short-name } y dudalen hon 
 refresh-blocked-allow =
     .label = Caniatáu
     .accesskey = C
+
+## Firefox Relay integration
+
+firefox-relay-offer-why-relay = Mae { -relay-brand-name } yn cuddio'ch gwir gyfeiriad e-bost er mwyn helpu i'ch diogelu chi rhag tor-data a sbam.
+firefox-relay-offer-how-we-integrate = Trwy barhau, byddwch yn gallu cynhyrchu arallenwau e-bost { -relay-brand-short-name } newydd yn uniongyrchol o'ch rheolwr cyfrineiriau { -brand-shorter-name }.
+# Variables:
+#  $sitename (String): name of the site where user enters their Relay mask
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-does = Byddwn yn anfon pob e-bost o <strong>{ $sitename }</strong> ymlaen at <strong>{ $useremail }</strong>.

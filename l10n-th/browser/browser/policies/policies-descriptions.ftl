@@ -13,7 +13,8 @@
 policy-3rdparty = ตั้งนโยบายที่ WebExtensions สามารถเข้าถึงผ่าน chrome.storage.managed
 policy-AllowedDomainsForApps = กำหนดโดเมนที่อนุญาตให้เข้าถึง Google Workspace
 policy-AppAutoUpdate = เปิดใช้งานหรือปิดใช้งานการอัปเดตแอปพลิเคชันอัตโนมัติ
-policy-AppUpdateURL = ตั้ง URL อัปเดตแอปที่กำหนดเอง
+policy-AppUpdatePin = ป้องกันไม่ให้อัปเดต { -brand-short-name } เกินกว่ารุ่นที่ระบุ
+policy-AppUpdateURL = ตั้ง URL การอัปเดตแอปที่กำหนดเอง
 policy-Authentication = กำหนดค่าการตรวจสอบสิทธิ์แบบรวมสำหรับเว็บไซต์ที่รองรับ
 policy-AutoLaunchProtocolsFromOrigins = แสดงรายการของโปรโตคอลภายนอกที่สามารถใช้งานได้จากแหล่งที่มาที่แสดงในรายการโดยไม่ต้องถามผู้ใช้
 policy-BackgroundAppUpdate2 = เปิดใช้งานหรือปิดใช้งานตัวอัปเดตเบื้องหลัง
@@ -58,6 +59,7 @@ policy-DownloadDirectory = ตั้งและล็อคไดเรกท�
 policy-EnableTrackingProtection = เปิดหรือปิดใช้งานการปิดกั้นเนื้อหาโดยเลือกล็อกการตั้งค่านี้ได้
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = เปิดหรือปิดใช้งาน Encrypted Media Extensions โดยเลือกล็อกคุณลักษณะนี้ได้
+policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = ปิดใช้งานคำเตือนตามนามสกุลไฟล์สำหรับชนิดไฟล์ที่เจาะจงบนโดเมน
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.
@@ -65,7 +67,9 @@ policy-Extensions = ติดตั้ง ถอนการติดตั้�
 policy-ExtensionSettings = จัดการการติดตั้งส่วนขยายในทุกส่วน
 policy-ExtensionUpdate = เปิดใช้งานหรือปิดใช้งานการอัปเดตส่วนขยายอัตโนมัติ
 policy-FirefoxHome = กำหนดค่า Firefox Home
+policy-FirefoxHome2 = กำหนดค่า { -firefox-home-brand-name }
 policy-FlashPlugin = อนุญาตหรือปฏิเสธการใช้ปลั๊กอิน Flash
+policy-GoToIntranetSiteForSingleWordEntryInAddressBar = บังคับใช้การนำทางไซต์อินทราเน็ตโดยตรงแทนการค้นหาเมื่อพิมพ์รายการคำเดียวในแถบที่อยู่
 policy-Handlers = กำหนดค่าตัวจัดการแอปพลิเคชันเริ่มต้น
 policy-HardwareAcceleration = ถ้าค่าเป็นเท็จ ให้ปิดการเร่งด้วยฮาร์ดแวร์
 # “lock” means that the user won’t be able to change this setting
@@ -111,6 +115,7 @@ policy-SecurityDevices = ติดตั้งโมดูล PKCS #11
 policy-ShowHomeButton = แสดงปุ่มหน้าแรกบนแถบเครื่องมือ
 policy-SSLVersionMax = ตั้งรุ่น SSL สูงสุด
 policy-SSLVersionMin = ตั้งรุ่น SSL ต่ำสุด
+policy-StartDownloadsInTempDirectory = บังคับให้เริ่มดาวน์โหลดจากตำแหน่งที่ตั้งชั่วคราวภายในเครื่องแทนที่จะเป็นไดเรกทอรีดาวน์โหลดเริ่มต้น
 policy-SupportMenu = เพิ่มรายการเมนูการสนับสนุนที่กำหนดเองไปยังเมนูช่วยเหลือ
 policy-UserMessaging = ไม่ต้องแสดงข้อความบางส่วนถึงผู้ใช้
 policy-UseSystemPrintDialog = พิมพ์โดยใช้กล่องโต้ตอบระบบพิมพ์…

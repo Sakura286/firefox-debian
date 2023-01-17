@@ -116,6 +116,9 @@ urlbar-tip-icon-description =
     .alt = Suggerimento:
 urlbar-result-menu-button =
     .title = Apri menu
+urlbar-result-menu-remove-from-history =
+    .label = Rimuovi dalla cronologia
+    .accesskey = R
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -251,36 +254,45 @@ search-one-offs-actions =
 quickactions-addons = Visualizza componenti aggiuntivi
 quickactions-cmd-addons2 = componenti aggiuntivi
 quickactions-bookmarks = Visualizza segnalibri
+quickactions-bookmarks2 = Gestisci segnalibri
 quickactions-cmd-bookmarks = segnalibri
 quickactions-clearhistory = Cancella cronologia
 quickactions-cmd-clearhistory = cancella cronologia
 quickactions-downloads = Apri download
+quickactions-downloads2 = Mostra download
 quickactions-cmd-downloads = download
 quickactions-extensions = Gestisci estensioni
 quickactions-cmd-extensions = estensioni
 quickactions-inspector = Apri Analisi pagina
+quickactions-inspector2 = Apri strumenti di sviluppo
 quickactions-cmd-inspector = analisi pagina, devtools, sviluppatori
 quickactions-logins = Visualizza credenziali
+quickactions-logins2 = Gestisci password
 quickactions-cmd-logins = credenziali, password
 quickactions-plugins = Gestisci plugin
 quickactions-cmd-plugins = plugin
 quickactions-print = Stampa
+quickactions-print2 = Stampa pagina
 quickactions-cmd-print = stampa
 quickactions-private = Apri finestra in Navigazione anonima
+quickactions-private2 = Apri finestra anonima
 quickactions-cmd-private = navigazione anonima, incognito
 quickactions-refresh = Ripristina { -brand-short-name }
 quickactions-cmd-refresh = ripristina
 quickactions-restart = Riavvia { -brand-short-name }
 quickactions-cmd-restart = riavvia
 quickactions-screenshot2 = Cattura schermata
+quickactions-screenshot3 = Cattura schermata
 quickactions-cmd-screenshot = schermata, screenshot
 quickactions-settings = Apri impostazioni
+quickactions-settings2 = Gestisci impostazioni
 quickactions-cmd-settings = impostazioni, preferenze, opzioni
 quickactions-themes = Gestisci temi
 quickactions-cmd-themes = temi
 quickactions-update = Aggiorna { -brand-short-name }
 quickactions-cmd-update = aggiorna
 quickactions-viewsource = Visualizza sorgente
+quickactions-viewsource2 = Visualizza sorgente pagina
 quickactions-cmd-viewsource = visualizza sorgente, sorgente
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -897,3 +909,13 @@ refresh-blocked-redirect-label = { -brand-short-name } ha impedito a questa pagi
 refresh-blocked-allow =
     .label = Consenti
     .accesskey = C
+
+## Firefox Relay integration
+
+firefox-relay-offer-why-relay = { -relay-brand-name } nasconde il tuo indirizzo email reale per proteggerti da violazioni di dati e posta indesiderata.
+firefox-relay-offer-how-we-integrate = Se continui potrai generare nuovi alias di posta elettronica con { -relay-brand-short-name } direttamente dal gestore password di { -brand-shorter-name }.
+
+# Variables:
+#  $sitename (String): name of the site where user enters their Relay mask
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-does = Le email da <strong>{ $sitename }</strong> verranno inoltrate a <strong>{ $useremail }</strong>.

@@ -113,6 +113,9 @@ places-forget-about-this-site-confirmation-title = Esquecer este site
 # Variables:
 # $hostOrBaseDomain (string) - The base domain (or host in case there is no base domain) for which data is being removed
 places-forget-about-this-site-confirmation-message = Esta ação irá remover todos os dados relativos a { $hostOrBaseDomain } incluindo histórico, palavras-passe, cookies, cache e preferências de conteúdo. Tem a certeza que pretende continuar?
+# Variables:
+# $hostOrBaseDomain (string) - The base domain (or host in case there is no base domain) for which data is being removed
+places-forget-about-this-site-confirmation-msg = Esta ação irá remover todos os dados relativos a { $hostOrBaseDomain } incluindo o histórico, cookies, cache e preferências de conteúdo. Marcadores e palavras-passe relacionados não serão removidos. Tem a certeza que pretende continuar?
 places-forget-about-this-site-forget = Esquecer
 places-library =
     .title = Biblioteca
@@ -120,6 +123,8 @@ places-library =
 places-library2 =
     .title = Biblioteca
     .style = min-width:700px; min-height:500px;
+places-library3 =
+    .title = Biblioteca
 places-organize-button =
     .label = Organizar
     .tooltiptext = Organize os seus marcadores

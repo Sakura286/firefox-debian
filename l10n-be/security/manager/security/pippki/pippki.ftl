@@ -49,10 +49,10 @@ download-cert-trust-ssl =
     .label = Давяраць гэтаму ЦС ідэнтыфікаваць вэб-сайты.
 download-cert-trust-email =
     .label = Давяраць гэтаму ЦС апазнаваць э-паштовых карыстальнікаў.
-download-cert-message-desc = Перад тым, як даверыцца гэтаму ЦС з нейкай мэтай, вы мусіце даследаваць яго сертыфікат, яго палітыку і працэдуры (калі даступны).
+download-cert-message-desc = Перад тым, як даверыцца гэтаму ЦС з нейкай мэтай, вы мусіце праверыць яго сертыфікат, яго палітыку і працэдуры (калі даступны).
 download-cert-view-cert =
     .label = Прагляд
-download-cert-view-text = Даследаваць сертыфікат ЦС
+download-cert-view-text = Праверыць сертыфікат ЦС
 
 ## Client Authorization Ask dialog
 
@@ -77,5 +77,11 @@ set-password-reminder = Увага: Калі вы забудзеце ваш па
 
 protected-auth-window =
     .title = Аўтарызацыя з абароненай лексемай
-protected-auth-msg = Выканайце аўтэнтыфікацыю з выкарыстаннем токена. Метад аўтэнтыфікацыі залежыць ад тыпу вашага токена.
+protected-auth-msg = Аўтарызуйцеся, калі ласка, да токена. Метад аўтарызацыі залежыць ад тыпу вашай сістэмы.
 protected-auth-token = Лексема:
+
+## Protected authentication alert
+
+# Variables:
+# $tokenName (String) - The name of the token to authenticate to (for example, "OS Client Cert Token (Modern)")
+protected-auth-alert = Аўтэнтыфікуйце токен “{ $tokenName }”. Як гэта зрабіць, залежыць ад токена (напрыклад, з дапамогай сканера адбіткаў пальцаў або ўводу кода з клавіятуры).

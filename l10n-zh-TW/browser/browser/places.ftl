@@ -113,6 +113,9 @@ places-forget-about-this-site-confirmation-title = 刪除與此網站有關的�
 # Variables:
 # $hostOrBaseDomain (string) - The base domain (or host in case there is no base domain) for which data is being removed
 places-forget-about-this-site-confirmation-message = 此動作將清除與 { $hostOrBaseDomain } 有關的所有資料，包含瀏覽紀錄、密碼、Cookie、快取資料與內容偏好設定。您確定要繼續嗎？
+# Variables:
+# $hostOrBaseDomain (string) - The base domain (or host in case there is no base domain) for which data is being removed
+places-forget-about-this-site-confirmation-msg = 此動作將清除與 { $hostOrBaseDomain } 有關的所有資料，包含瀏覽紀錄、Cookie、快取資料與內容偏好設定。不會清除書籤與密碼。您確定要繼續嗎？
 places-forget-about-this-site-forget = 忘記
 places-library =
     .title = 收藏庫
@@ -120,6 +123,8 @@ places-library =
 places-library2 =
     .title = 收藏庫
     .style = min-width:700px; min-height:500px;
+places-library3 =
+    .title = 收藏庫
 places-organize-button =
     .label = 管理
     .tooltiptext = 管理您的書籤

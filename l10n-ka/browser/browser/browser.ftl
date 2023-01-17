@@ -144,6 +144,9 @@ urlbar-tip-icon-description =
     .alt = რჩევა:
 urlbar-result-menu-button =
     .title = მენიუს გახსნა
+urlbar-result-menu-remove-from-history =
+    .label = ისტორიიდან ამოშლა
+    .accesskey = მ
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -282,30 +285,42 @@ quickactions-addons = დამატებების ნახვა
 quickactions-cmd-addons2 = დამატებები
 # Opens the bookmarks library window
 quickactions-bookmarks = სანიშნების ნახვა
+# Opens the bookmarks library window
+quickactions-bookmarks2 = სანიშნების მართვა
 quickactions-cmd-bookmarks = სანიშნები
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = ისტორიის გასუფთავება
 quickactions-cmd-clearhistory = ისტორიის გასუფთავება
 # Opens about:downloads page
 quickactions-downloads = ჩამოტვირთვების გახსნა
+# Opens about:downloads page
+quickactions-downloads2 = ჩამოტვირთვების ჩვენება
 quickactions-cmd-downloads = ჩამოტვირთვები
 # Opens about:addons page in the extensions section
 quickactions-extensions = გაფართოებების მართვა
 quickactions-cmd-extensions = გაფართოებები
 # Opens the devtools web inspector
 quickactions-inspector = გვერდის გამოკვლევა
+# Opens the devtools web inspector
+quickactions-inspector2 = შემმუშავებლის ხელსაწყოების გახსნა
 quickactions-cmd-inspector = გამოკვლევა, შემუშავება
 # Opens about:logins
 quickactions-logins = ანგარიშების ნახვა
+# Opens about:logins
+quickactions-logins2 = პაროლების მართვა
 quickactions-cmd-logins = ანგარიშები და პაროლები
 # Opens about:addons page in the plugins section
 quickactions-plugins = მოდულების მართვა
 quickactions-cmd-plugins = მოდულები
 # Opens the print dialog
 quickactions-print = ამობეჭდვა
+# Opens the print dialog
+quickactions-print2 = გვერდის ამობეჭდვა
 quickactions-cmd-print = ამობეჭდვა
 # Opens a new private browsing window
 quickactions-private = პირადი ფანჯრის გახსნა
+# Opens a new private browsing window
+quickactions-private2 = პირადი ფანჯრის გახსნა
 quickactions-cmd-private = პირადი თვალიერება
 # Opens a SUMO article explaining how to refresh
 quickactions-refresh = შეკეთდეს { -brand-short-name }
@@ -315,9 +330,13 @@ quickactions-restart = ხელახლა გაეშვას { -brand-shor
 quickactions-cmd-restart = ხელახლა გაშვება
 # Opens the screenshot tool
 quickactions-screenshot2 = ეკრანის სურათის გადაღება
+# Opens the screenshot tool
+quickactions-screenshot3 = ეკრანის სურათის გადაღება
 quickactions-cmd-screenshot = ეკრანის ანაბეჭდი
 # Opens about:preferences
 quickactions-settings = პარამეტრების გახსნა
+# Opens about:preferences
+quickactions-settings2 = პარამეტრების მართვა
 quickactions-cmd-settings = პარამეტრები, მახასიათებლები, გამართვა
 # Opens about:addons page in the themes section
 quickactions-themes = თემების მართვა
@@ -327,6 +346,8 @@ quickactions-update = განახლდეს { -brand-short-name }
 quickactions-cmd-update = განახლება
 # Opens the view-source UI with current pages source
 quickactions-viewsource = წყაროს ჩვენება
+# Opens the view-source UI with current pages source
+quickactions-viewsource2 = გვერდის წყაროს ჩვენება
 quickactions-cmd-viewsource = წყაროს ნახვა, პირველწყარო
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -947,3 +968,12 @@ refresh-blocked-redirect-label = { -brand-short-name } ამ გვერდი
 refresh-blocked-allow =
     .label = ნებართვა
     .accesskey = ნ
+
+## Firefox Relay integration
+
+firefox-relay-offer-why-relay = { -relay-brand-name } ნიღბავს თქვენს ნამდვილ ელფოსტას, რომ დაგიცვათ მონაცემთა მიტაცების შემთხვევებისა და უსარგებლო წერილებისგან.
+firefox-relay-offer-how-we-integrate = თუ განაგრძობთ, ახალი { -relay-brand-short-name }-ნიღბების დამზადება ელფოსტისთვის პირდაპირ შეგეძლებათ თქვენი { -brand-shorter-name }-ის პაროლების მმართველიდან.
+# Variables:
+#  $sitename (String): name of the site where user enters their Relay mask
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-does = ყველა წერილი, რომელსაც მიიღებს <strong>{ $sitename }</strong> გადამისამართდება ელფოსტაზე <strong>{ $useremail }</strong>.

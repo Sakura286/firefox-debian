@@ -803,6 +803,9 @@ forms-breach-alerts =
     .label = Показувати сповіщення про паролі для зламаних вебсайтів
     .accesskey = з
 forms-breach-alerts-learn-more-link = Докладніше
+relay-integration =
+    .label = Увімкнути { -relay-brand-name } у менеджері паролів { -brand-short-name }
+relay-integration-learn-more-link = Докладніше
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =
     .label = Автозаповнення паролів
@@ -860,21 +863,21 @@ history-header = Історія відвідувань
 history-remember-label = Поведінка { -brand-short-name }
     .accesskey = П
 history-remember-option-all =
-    .label = Пам’ятати історію
+    .label = Пам'ятати історію
 history-remember-option-never =
-    .label = Ніколи не пам’ятати історії
+    .label = Ніколи не пам'ятати історії
 history-remember-option-custom =
     .label = Використовувати власні налаштування історії
 history-remember-description = { -brand-short-name } зберігатиме історію переглядів, завантажень, заповнених форм і пошукових запитів.
-history-dontremember-description = { -brand-short-name } використовуватиме такі самі налаштування, що й у приватному режимі, та не буде пам’ятати історію перегляду.
+history-dontremember-description = { -brand-short-name } використовуватиме такі самі налаштування, що й у приватному режимі, та не буде пам'ятати історію перегляду.
 history-private-browsing-permanent =
     .label = Завжди використовувати режим приватного перегляду
     .accesskey = п
 history-remember-browser-option =
-    .label = Пам’ятати історію переглядів та завантажень
+    .label = Пам'ятати історію переглядів та завантажень
     .accesskey = П
 history-remember-search-option =
-    .label = Пам’ятати історію пошуків та форм
+    .label = Пам'ятати історію пошуків та форм
     .accesskey = м
 history-clear-on-close-option =
     .label = Стирати історію при закритті { -brand-short-name }
@@ -1005,6 +1008,9 @@ content-blocking-fingerprinters = Зчитування цифрового від
 content-blocking-etp-standard-tcp-rollout-checkbox =
     .label = Випробуйте першими нашу найпотужнішу функцію приватності
     .accesskey = й
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Повний захист кук ізолює файли кук для відвідуваного сайту, тому елементи стеження не можуть використовувати їх для переслідування вас між сайтами.
 content-blocking-etp-standard-tcp-rollout-learn-more = Докладніше

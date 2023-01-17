@@ -23,6 +23,12 @@ return-to-amo-subtitle = Super, koristite { -brand-short-name }
 #   $addon-name (String) - Name of the add-on
 return-to-amo-addon-title = Dohvatimo ti sada <img data-l10n-name="icon"/> <b>{ $addon-name }</b>.
 return-to-amo-add-extension-label = Dodaj proširenje
+return-to-amo-add-theme-label = Dodaj temu
+
+##  Variables: $addon-name (String) - Name of the add-on to be installed
+
+mr1-return-to-amo-subtitle = Upoznaj { -brand-short-name }
+mr1-return-to-amo-add-extension-label = Dodaj { $addon-name }
 
 ## Multistage onboarding strings (about:welcome pages)
 
@@ -38,6 +44,10 @@ onboarding-welcome-steps-indicator =
 #   $current (Int) - Number of the current page
 #   $total (Int) - Total number of pages
 
+onboarding-welcome-steps-indicator2 =
+    .aria-valuetext = Napredak: korak { $current } od { $total }
+onboarding-welcome-steps-indicator-label =
+    .aria-label = Napredak: korak { $current } od { $total }
 # "Hero Text" displayed on left side of welcome screen.
 # The "Fire" in "Fire starts here" plays on the "Fire" in "Firefox".
 # It also signals the passion users bring to Firefox, how they use
@@ -126,6 +136,7 @@ mr1-onboarding-theme-label-light = Svijetla
 mr1-onboarding-theme-label-dark = Tamna
 # "Alpenglow" here is the name of the theme, and should be kept in English.
 mr1-onboarding-theme-label-alpenglow = Alpenglow
+onboarding-theme-primary-button-label = Gotovo
 
 ## Please make sure to split the content of the title attribute into lines whose
 ## width corresponds to about 40 Latin characters, to ensure that the tooltip
@@ -275,6 +286,7 @@ mr2022-onboarding-pin-primary-button-label =
 
 ## MR2022 New User Set Default screen strings
 
+mr2022-onboarding-set-default-primary-button-label = Postavi { -brand-short-name } kao standardni preglednik
 
 ## MR2022 Get Started screen strings.
 ## These strings will be used on the welcome page
@@ -283,12 +295,38 @@ mr2022-onboarding-pin-primary-button-label =
 
 ## MR2022 Import Settings screen strings
 
+mr2022-onboarding-import-primary-button-label-no-attribution = Uvezi iz prethodnog preglednika
 
 ## If your language uses grammatical genders, in the description for the
 ## colorway feel free to switch from "You are a X. You…" (e.g. "You are a
 ## Playmaker. You create…") to "X: you…" ("Playmaker: You create…"). This might
 ## help creating a more inclusive translation.
 
+mr2022-onboarding-colorway-title = Odaberi boju koja te inspirira
+mr2022-onboarding-colorway-subtitle = Neovisni glasovi mogu promijeniti kulturu.
+mr2022-onboarding-colorway-primary-button-label-continue = Postavi i nastavi
+mr2022-onboarding-colorway-label-default = Standardno
+mr2022-onboarding-colorway-tooltip-default2 =
+    .title = Aktualne { -brand-short-name } boje
+mr2022-onboarding-colorway-description-default = <b>Koristi moje aktualne { -brand-short-name } boje.</b>
+mr2022-onboarding-colorway-label-playmaker = Playmaker
+mr2022-onboarding-colorway-tooltip-playmaker2 =
+    .title = Playmaker (crvena)
+mr2022-onboarding-colorway-label-expressionist = Ekspresionist
+mr2022-onboarding-colorway-tooltip-expressionist2 =
+    .title = Ekspresionist (žuta)
+mr2022-onboarding-colorway-label-visionary = Vizionar
+mr2022-onboarding-colorway-tooltip-visionary2 =
+    .title = Vizionar (zelena)
+mr2022-onboarding-colorway-label-activist = Aktivist
+mr2022-onboarding-colorway-tooltip-activist2 =
+    .title = Aktivist (plava)
+mr2022-onboarding-colorway-label-dreamer = Sanjar
+mr2022-onboarding-colorway-tooltip-dreamer2 =
+    .title = Sanjar (ljubičasta)
+mr2022-onboarding-colorway-label-innovator = Inovator
+mr2022-onboarding-colorway-tooltip-innovator2 =
+    .title = Inovator (narančasta)
 
 ## MR2022 Multistage Mobile Download screen strings
 
@@ -299,12 +337,17 @@ mr2022-onboarding-pin-primary-button-label =
 
 ## MR2022 Privacy Segmentation screen strings
 
+mr2022-onboarding-privacy-segmentation-button-primary-label = Koristi { -brand-product-name } preporuke
+mr2022-onboarding-privacy-segmentation-button-secondary-label = Prikaži detaljne informacije
 
 ## MR2022 Multistage Gratitude screen strings
 
+mr2022-onboarding-gratitude-primary-button-label = Pogledaj novosti
+mr2022-onboarding-gratitude-secondary-button-label = Počni pregledavati
 
 ## Onboarding spotlight for infrequent users
 
+onboarding-infrequent-import-primary-button = Uvezi u { -brand-short-name }
 
 ## MR2022 Illustration alt tags
 ## Descriptive tags for illustrations used by screen readers and other assistive tech

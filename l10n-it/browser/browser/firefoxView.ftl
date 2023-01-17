@@ -61,6 +61,10 @@ firefoxview-tabpickup-password-locked-description = Per recuperare le tue schede
 firefoxview-tabpickup-password-locked-link = Ulteriori informazioni
 firefoxview-tabpickup-password-locked-primarybutton = Inserisci la password principale
 
+firefoxview-tabpickup-signed-out-header = Accedi per riconnetterti
+firefoxview-tabpickup-signed-out-description = Per riconnetterti e recuperare le tue schede, accedi al tuo { -fxaccount-brand-name }.
+firefoxview-tabpickup-signed-out-primarybutton = Accedi
+
 firefoxview-tabpickup-syncing = Stiamo sincronizzando le tue schede, ci vorrà solo un attimo.
 
 firefoxview-mobile-promo-header = Recupera le schede aperte sul tuo telefono o tablet
@@ -73,7 +77,6 @@ firefoxview-mobile-confirmation-description = Ora puoi recuperare le schede di {
 firefoxview-closed-tabs-title = Chiuse di recente
 
 firefoxview-closed-tabs-description2 = Riapri pagine che hai chiuso in questa finestra.
-firefoxview-closed-tabs-placeholder = <strong>Nessuna pagina chiusa di recente</strong><br/>Non avrai più paura di perdere una scheda chiusa per errore, potrai sempre riaprirla qui.
 firefoxview-closed-tabs-placeholder-header = Nessuna scheda chiusa di recente
 firefoxview-closed-tabs-placeholder-body = Quando chiudi una scheda in questa finestra potrai sempre recuperarla da qui.
 
@@ -99,7 +102,6 @@ firefoxview-change-colorway-button = Cambia tonalità
 #  $collection (String): Colorway Collection name
 firefoxview-colorway-description = { $intensity } · { $collection }
 
-firefoxview-synced-tabs-placeholder = <strong>Non c’è ancora nulla da mostrare</strong><br/>La prossima volta che apri una pagina in { -brand-product-name } su un altro dispositivo, la troverai qui.
 firefoxview-synced-tabs-placeholder-header = Non c’è ancora nulla da mostrare
 firefoxview-synced-tabs-placeholder-body = La prossima volta che apri una pagina in { -brand-product-name } su un altro dispositivo, la troverai qui.
 

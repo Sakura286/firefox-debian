@@ -98,7 +98,7 @@ urlbar-eme-notification-anchor =
 urlbar-web-authn-anchor =
     .tooltiptext = เปิดแผง ​Web Authentication
 urlbar-canvas-notification-anchor =
-    .tooltiptext = จัดการสิทธิอนุญาตการส่งออกผืนผ้าใบ
+    .tooltiptext = จัดการสิทธิ์อนุญาตการสกัดข้อมูลจาก canvas
 urlbar-web-rtc-share-microphone-notification-anchor =
     .tooltiptext = จัดการการแบ่งปันไมโครโฟนของคุณกับไซต์
 urlbar-default-notification-anchor =
@@ -118,7 +118,7 @@ urlbar-indexed-db-notification-anchor =
 urlbar-password-notification-anchor =
     .tooltiptext = เปิดแผงข้อความบันทึกรหัสผ่าน
 urlbar-translated-notification-anchor =
-    .tooltiptext = จัดการการแปลหน้านี้
+    .tooltiptext = จัดการการแปลหน้า
 urlbar-plugins-notification-anchor =
     .tooltiptext = จัดการการใช้ปลั๊กอิน
 urlbar-web-rtc-share-devices-notification-anchor =
@@ -144,6 +144,9 @@ urlbar-tip-icon-description =
     .alt = เคล็ดลับ:
 urlbar-result-menu-button =
     .title = เปิดเมนู
+urlbar-result-menu-remove-from-history =
+    .label = เอาออกจากประวัติ
+    .accesskey = อ
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -152,6 +155,8 @@ urlbar-result-menu-button =
 
 urlbar-search-tips-onboard = พิมพ์น้อยลง ค้นหามากขึ้น: ค้นหา { $engineName } โดยตรงจากแถบที่อยู่ของคุณ
 urlbar-search-tips-redirect-2 = เริ่มการค้นหาของคุณในแถบที่อยู่เพื่อดูข้อเสนอแนะจาก { $engineName } และประวัติการเรียกดูของคุณ
+# Make sure to match the name of the Search panel in settings.
+urlbar-search-tips-persist = ตอนนี้การค้นหาทำได้ง่ายขึ้นแล้ว ลองทำให้การค้นหาของคุณเจาะจงขึ้นที่นี่ในแถบที่อยู่ เมื่อต้องการแสดง URL แทน ให้ไปที่ การค้นหา ในการตั้งค่า
 # Prompts users to use the Urlbar when they are typing in the domain of a
 # search engine, e.g. google.com or amazon.com.
 urlbar-tabtosearch-onboard = เลือกทางลัดนี้เพื่อค้นหาสิ่งที่คุณต้องการได้เร็วขึ้น
@@ -280,30 +285,42 @@ quickactions-addons = ดูส่วนเสริม
 quickactions-cmd-addons2 = ส่วนเสริม
 # Opens the bookmarks library window
 quickactions-bookmarks = ดูที่คั่นหน้า
+# Opens the bookmarks library window
+quickactions-bookmarks2 = จัดการที่คั่นหน้า
 quickactions-cmd-bookmarks = ที่คั่นหน้าที่คั่นหน้า
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = ล้างประวัติ
 quickactions-cmd-clearhistory = ล้างประวัติ
 # Opens about:downloads page
 quickactions-downloads = เปิกการดาวน์โหลด
+# Opens about:downloads page
+quickactions-downloads2 = ดูการดาวน์โหลด
 quickactions-cmd-downloads = ดาวน์โหลด
 # Opens about:addons page in the extensions section
 quickactions-extensions = จัดการส่วนขยาย
 quickactions-cmd-extensions = ส่วนขยาย
 # Opens the devtools web inspector
 quickactions-inspector = เปิดตัวตรวจสอบ
+# Opens the devtools web inspector
+quickactions-inspector2 = เปิดเครื่องมือนักพัฒนา
 quickactions-cmd-inspector = ตัวตรวจสอบ, devtools
 # Opens about:logins
 quickactions-logins = ดูการเข้าสู่ระบบ
+# Opens about:logins
+quickactions-logins2 = จัดการรหัสผ่าน
 quickactions-cmd-logins = การเข้าสู่ระบบ, รหัสผ่าน
 # Opens about:addons page in the plugins section
 quickactions-plugins = จัดการปลั๊กอิน
 quickactions-cmd-plugins = ปลั๊กอิน
 # Opens the print dialog
 quickactions-print = พิมพ์
+# Opens the print dialog
+quickactions-print2 = พิมพ์หน้า
 quickactions-cmd-print = พิมพ์
 # Opens a new private browsing window
 quickactions-private = เปิดหน้าต่างการท่องเว็บแบบส่วนตัว
+# Opens a new private browsing window
+quickactions-private2 = เปิดหน้าต่างส่วนตัว
 quickactions-cmd-private = การเรียกดูแบบส่วนตัว
 # Opens a SUMO article explaining how to refresh
 quickactions-refresh = ล้าง { -brand-short-name } ใหม่
@@ -313,18 +330,24 @@ quickactions-restart = เริ่มการทำงาน { -brand-short-na
 quickactions-cmd-restart = เริ่มการทำงานใหม่
 # Opens the screenshot tool
 quickactions-screenshot2 = จับภาพหน้าจอ
+# Opens the screenshot tool
+quickactions-screenshot3 = จับภาพหน้าจอ
 quickactions-cmd-screenshot = ภาพหน้าจอ
 # Opens about:preferences
 quickactions-settings = เปิดการตั้งค่า
-quickactions-cmd-settings = การตั้งค่า ค่ากำหนด ตัวเลือก
+# Opens about:preferences
+quickactions-settings2 = จัดการการตั้งค่า
+quickactions-cmd-settings = การตั้งค่า, การกำหนดลักษณะ, ตัวเลือก
 # Opens about:addons page in the themes section
-quickactions-themes = จัดการธีม
-quickactions-cmd-themes = ธีม
+quickactions-themes = จัดการชุดรูปแบบ
+quickactions-cmd-themes = ชุดรูปแบบ
 # Opens a SUMO article explaining how to update the browser
-quickactions-update = ปรับปรุง { -brand-short-name }
+quickactions-update = อัปเดต { -brand-short-name }
 quickactions-cmd-update = อัปเดต
 # Opens the view-source UI with current pages source
 quickactions-viewsource = ดูต้นฉบับ
+# Opens the view-source UI with current pages source
+quickactions-viewsource2 = ดูต้นฉบับหน้า
 quickactions-cmd-viewsource = ดูต้นฉบับ, ต้นฉบับ
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -768,8 +791,8 @@ repair-text-encoding-button =
 # Variables:
 #  $shortcut (String): keyboard shortcut to open the add-ons manager
 toolbar-addons-themes-button =
-    .label = ส่วนเสริมและธีม
-    .tooltiptext = จัดการส่วนเสริมและธีมของคุณ ({ $shortcut })
+    .label = ส่วนเสริมและชุดรูปแบบ
+    .tooltiptext = จัดการส่วนเสริมและชุดรูปแบบของคุณ ({ $shortcut })
 # Variables:
 #  $shortcut (String): keyboard shortcut to open settings (only on macOS)
 toolbar-settings-button =
@@ -783,8 +806,8 @@ toolbar-overflow-customize-button =
     .label = ปรับแต่งแถบเครื่องมือ…
     .accesskey = ป
 toolbar-button-email-link =
-    .label = ส่งอีเมลลิงก์
-    .tooltiptext = ส่งอีเมลลิงก์ไปยังหน้านี้
+    .label = ส่งลิงก์ทางอีเมล
+    .tooltiptext = ส่งลิงก์ที่ไปยังหน้านี้ทางอีเมล
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
@@ -925,6 +948,15 @@ unified-extensions-button =
     .label = ส่วนขยาย
     .tooltiptext = ส่วนขยาย
 
+## Unified extensions button when permission(s) are needed.
+## Note that the new line is intentionally part of the tooltip.
+
+unified-extensions-button-permissions-needed =
+    .label = ส่วนขยาย
+    .tooltiptext =
+        ส่วนขยาย
+        ต้องการสิทธิอนุญาต
+
 ## Autorefresh blocker
 
 refresh-blocked-refresh-label = { -brand-short-name } ได้ป้องกันไม่ให้หน้านี้โหลดใหม่โดยอัตโนมัติ
@@ -932,3 +964,12 @@ refresh-blocked-redirect-label = { -brand-short-name } ได้ป้องก�
 refresh-blocked-allow =
     .label = อนุญาต
     .accesskey = อ
+
+## Firefox Relay integration
+
+firefox-relay-offer-why-relay = { -relay-brand-name } ปกปิดที่อยู่อีเมลที่แท้จริงของคุณเพื่อช่วยปกป้องคุณจากการรั่วไหลของข้อมูลและสแปม
+firefox-relay-offer-how-we-integrate = เมื่อดำเนินการต่อ คุณจะสามารถสร้างตัวปกปิดอีเมล { -relay-brand-short-name } ใหม่ได้โดยตรงจากตัวจัดการรหัสผ่าน { -brand-shorter-name } ของคุณ
+# Variables:
+#  $sitename (String): name of the site where user enters their Relay mask
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-does = เราจะส่งต่ออีเมลทั้งหมดจาก <strong>{ $sitename }</strong> ไปยัง <strong>{ $useremail }</strong>

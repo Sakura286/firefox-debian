@@ -37,6 +37,7 @@ Subject: Bug 1795993 - Fix webrtc FTBFS from missing sse2 flags.
  .../libwebrtc/api/rtp_headers_gn/moz.build    |  8 +++++
  .../api/rtp_packet_info_gn/moz.build          |  8 +++++
  .../libwebrtc/api/rtp_parameters_gn/moz.build |  8 +++++
+ .../pending_task_safety_flag_gn/moz.build     |  8 +++++
  .../api/task_queue/task_queue_gn/moz.build    |  8 +++++
  .../transport/bitrate_settings_gn/moz.build   |  8 +++++
  .../field_trial_based_config_gn/moz.build     |  8 +++++
@@ -63,6 +64,7 @@ Subject: Bug 1795993 - Fix webrtc FTBFS from missing sse2 flags.
  .../moz.build                                 |  8 +++++
  .../moz.build                                 |  8 +++++
  .../moz.build                                 |  8 +++++
+ .../scalability_mode_gn/moz.build             |  8 +++++
  .../video_codecs_api_gn/moz.build             |  8 +++++
  .../vp8_temporal_layers_factory_gn/moz.build  |  8 +++++
  .../libwebrtc/audio/audio_gn/moz.build        |  8 +++++
@@ -191,7 +193,7 @@ Subject: Bug 1795993 - Fix webrtc FTBFS from missing sse2 flags.
  .../rtp/control_handler_gn/moz.build          |  8 +++++
  .../rtp/transport_feedback_gn/moz.build       |  8 +++++
  .../desktop_capture_differ_sse2_gn/moz.build  | 17 +++++++---
- .../desktop_capture_generic_gn/moz.build      |  4 +++
+ .../desktop_capture_gn/moz.build              |  4 +++
  .../desktop_capture/primitives_gn/moz.build   |  4 +++
  .../pacing/interval_budget_gn/moz.build       |  8 +++++
  .../modules/pacing/pacing_gn/moz.build        |  8 +++++
@@ -202,27 +204,27 @@ Subject: Bug 1795993 - Fix webrtc FTBFS from missing sse2 flags.
  .../modules/third_party/fft/fft_gn/moz.build  |  8 +++++
  .../third_party/g711/g711_3p_gn/moz.build     |  8 +++++
  .../third_party/g722/g722_3p_gn/moz.build     |  8 +++++
- .../modules/utility/utility_gn/moz.build      |  8 +++++
+ .../modules/utility/utility_gn/moz.build      |  4 +++
  .../video_capture_internal_impl_gn/moz.build  |  4 +++
  .../video_capture_module_gn/moz.build         |  8 +++++
  .../chain_diff_calculator_gn/moz.build        |  8 +++++
  .../codecs/av1/av1_svc_config_gn/moz.build    |  8 +++++
  .../codecs/av1/dav1d_decoder_gn/moz.build     |  8 +++++
  .../av1/libaom_av1_decoder_gn/moz.build       |  8 +++++
- .../moz.build                                 |  8 +++++
  .../video_coding/encoded_frame_gn/moz.build   |  8 +++++
  .../moz.build                                 |  8 +++++
  .../video_coding/frame_helpers_gn/moz.build   |  8 +++++
- .../inter_frame_delay_gn/moz.build            |  8 +++++
- .../jitter_estimator_gn/moz.build             |  8 +++++
  .../video_coding/nack_requester_gn/moz.build  |  8 +++++
  .../video_coding/packet_buffer_gn/moz.build   |  8 +++++
- .../video_coding/rtt_filter_gn/moz.build      |  8 +++++
  .../svc/scalability_mode_util_gn/moz.build    |  8 +++++
  .../svc/scalability_structures_gn/moz.build   |  8 +++++
  .../scalable_video_controller_gn/moz.build    |  8 +++++
  .../svc/svc_rate_allocator_gn/moz.build       |  8 +++++
- .../modules/video_coding/timing_gn/moz.build  |  8 +++++
+ .../timing/codec_timer_gn/moz.build           |  8 +++++
+ .../timing/inter_frame_delay_gn/moz.build     |  8 +++++
+ .../timing/jitter_estimator_gn/moz.build      |  8 +++++
+ .../timing/rtt_filter_gn/moz.build            |  8 +++++
+ .../timing/timing_module_gn/moz.build         |  8 +++++
  .../video_codec_interface_gn/moz.build        |  8 +++++
  .../video_coding/video_coding_gn/moz.build    |  8 +++++
  .../video_coding_utility_gn/moz.build         |  8 +++++
@@ -292,7 +294,6 @@ Subject: Bug 1795993 - Fix webrtc FTBFS from missing sse2 flags.
  .../synchronization/yield_gn/moz.build        |  8 +++++
  .../synchronization/yield_policy_gn/moz.build |  8 +++++
  .../rtc_base/system/file_wrapper_gn/moz.build |  8 +++++
- .../pending_task_safety_flag_gn/moz.build     |  8 +++++
  .../task_utils/repeating_task_gn/moz.build    |  8 +++++
  .../third_party/base64/base64_gn/moz.build    |  8 +++++
  .../third_party/sigslot/sigslot_gn/moz.build  |  8 +++++
@@ -308,6 +309,7 @@ Subject: Bug 1795993 - Fix webrtc FTBFS from missing sse2 flags.
  .../system_wrappers_gn/moz.build              |  8 +++++
  .../absl/base/log_severity_gn/moz.build       |  8 +++++
  .../base/raw_logging_internal_gn/moz.build    |  8 +++++
+ .../absl/base/throw_delegate_gn/moz.build     |  8 +++++
  .../absl/numeric/int128_gn/moz.build          |  8 +++++
  .../absl/strings/internal_gn/moz.build        |  8 +++++
  .../absl/strings/strings_gn/moz.build         |  8 +++++
@@ -322,10 +324,11 @@ Subject: Bug 1795993 - Fix webrtc FTBFS from missing sse2 flags.
  .../video/frame_decode_timing_gn/moz.build    |  8 +++++
  .../video/frame_dumping_decoder_gn/moz.build  |  8 +++++
  .../moz.build                                 |  8 +++++
+ .../unique_timestamp_counter_gn/moz.build     |  8 +++++
  .../libwebrtc/video/video_gn/moz.build        |  8 +++++
  .../moz.build                                 |  8 +++++
  .../video_stream_encoder_impl_gn/moz.build    |  8 +++++
- 322 files changed, 2590 insertions(+), 22 deletions(-)
+ 325 files changed, 2610 insertions(+), 22 deletions(-)
 
 diff --git a/third_party/libwebrtc/api/adaptation/resource_adaptation_api_gn/moz.build b/third_party/libwebrtc/api/adaptation/resource_adaptation_api_gn/moz.build
 index 8fbfa68..85e236f 100644
@@ -1211,6 +1214,32 @@ index a9ad014..a573ed2 100644
      DEFINES["WEBRTC_ENABLE_AVX2"] = True
      DEFINES["_GNU_SOURCE"] = True
  
+diff --git a/third_party/libwebrtc/api/task_queue/pending_task_safety_flag_gn/moz.build b/third_party/libwebrtc/api/task_queue/pending_task_safety_flag_gn/moz.build
+index c3887b4..46e4e88 100644
+--- a/third_party/libwebrtc/api/task_queue/pending_task_safety_flag_gn/moz.build
++++ b/third_party/libwebrtc/api/task_queue/pending_task_safety_flag_gn/moz.build
+@@ -174,6 +174,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
+ 
+ if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Android":
+ 
++    CXXFLAGS += [
++        "-msse2"
++    ]
++
+     OS_LIBS += [
+         "android_support"
+     ]
+@@ -190,6 +194,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
+ 
+ if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Linux":
+ 
++    CXXFLAGS += [
++        "-msse2"
++    ]
++
+     DEFINES["WEBRTC_ENABLE_AVX2"] = True
+     DEFINES["_GNU_SOURCE"] = True
+ 
 diff --git a/third_party/libwebrtc/api/task_queue/task_queue_gn/moz.build b/third_party/libwebrtc/api/task_queue/task_queue_gn/moz.build
 index caf50afe..ef0e22b 100644
 --- a/third_party/libwebrtc/api/task_queue/task_queue_gn/moz.build
@@ -1732,10 +1761,10 @@ index 0eef21b..a39d88a 100644
      DEFINES["_GNU_SOURCE"] = True
  
 diff --git a/third_party/libwebrtc/api/video/video_frame_i010_gn/moz.build b/third_party/libwebrtc/api/video/video_frame_i010_gn/moz.build
-index ebe06a2..776acad 100644
+index 9c539a9..798e068 100644
 --- a/third_party/libwebrtc/api/video/video_frame_i010_gn/moz.build
 +++ b/third_party/libwebrtc/api/video/video_frame_i010_gn/moz.build
-@@ -189,6 +189,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
+@@ -193,6 +193,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
  
  if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Android":
  
@@ -1746,7 +1775,7 @@ index ebe06a2..776acad 100644
      OS_LIBS += [
          "android_support"
      ]
-@@ -205,6 +209,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
+@@ -209,6 +213,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
  
  if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Linux":
  
@@ -1887,11 +1916,11 @@ index 005c722..9355c66 100644
      DEFINES["WEBRTC_ENABLE_AVX2"] = True
      DEFINES["_GNU_SOURCE"] = True
  
-diff --git a/third_party/libwebrtc/api/video_codecs/video_codecs_api_gn/moz.build b/third_party/libwebrtc/api/video_codecs/video_codecs_api_gn/moz.build
-index 071f18c..10e6089 100644
---- a/third_party/libwebrtc/api/video_codecs/video_codecs_api_gn/moz.build
-+++ b/third_party/libwebrtc/api/video_codecs/video_codecs_api_gn/moz.build
-@@ -187,6 +187,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
+diff --git a/third_party/libwebrtc/api/video_codecs/scalability_mode_gn/moz.build b/third_party/libwebrtc/api/video_codecs/scalability_mode_gn/moz.build
+index 3a93583..80d3b263 100644
+--- a/third_party/libwebrtc/api/video_codecs/scalability_mode_gn/moz.build
++++ b/third_party/libwebrtc/api/video_codecs/scalability_mode_gn/moz.build
+@@ -174,6 +174,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
  
  if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Android":
  
@@ -1902,7 +1931,33 @@ index 071f18c..10e6089 100644
      OS_LIBS += [
          "android_support"
      ]
-@@ -203,6 +207,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
+@@ -190,6 +194,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
+ 
+ if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Linux":
+ 
++    CXXFLAGS += [
++        "-msse2"
++    ]
++
+     DEFINES["WEBRTC_ENABLE_AVX2"] = True
+     DEFINES["_GNU_SOURCE"] = True
+ 
+diff --git a/third_party/libwebrtc/api/video_codecs/video_codecs_api_gn/moz.build b/third_party/libwebrtc/api/video_codecs/video_codecs_api_gn/moz.build
+index 3a056cb..73c79ce 100644
+--- a/third_party/libwebrtc/api/video_codecs/video_codecs_api_gn/moz.build
++++ b/third_party/libwebrtc/api/video_codecs/video_codecs_api_gn/moz.build
+@@ -189,6 +189,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
+ 
+ if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Android":
+ 
++    CXXFLAGS += [
++        "-msse2"
++    ]
++
+     OS_LIBS += [
+         "android_support"
+     ]
+@@ -205,6 +209,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
  
  if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Linux":
  
@@ -3389,7 +3444,7 @@ index 81572e4..52330f7 100644
      DEFINES["_GNU_SOURCE"] = True
  
 diff --git a/third_party/libwebrtc/modules/audio_coding/neteq_gn/moz.build b/third_party/libwebrtc/modules/audio_coding/neteq_gn/moz.build
-index 50f2227..c2bb879 100644
+index 032a190..882516cc 100644
 --- a/third_party/libwebrtc/modules/audio_coding/neteq_gn/moz.build
 +++ b/third_party/libwebrtc/modules/audio_coding/neteq_gn/moz.build
 @@ -220,6 +220,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
@@ -5235,11 +5290,11 @@ index 1d9b39c..17e6b23 100644
 +    ]
 +
  Library("desktop_capture_differ_sse2_gn")
-diff --git a/third_party/libwebrtc/modules/desktop_capture/desktop_capture_generic_gn/moz.build b/third_party/libwebrtc/modules/desktop_capture/desktop_capture_generic_gn/moz.build
-index 809899a..a080358 100644
---- a/third_party/libwebrtc/modules/desktop_capture/desktop_capture_generic_gn/moz.build
-+++ b/third_party/libwebrtc/modules/desktop_capture/desktop_capture_generic_gn/moz.build
-@@ -300,6 +300,10 @@ if CONFIG["CPU_ARCH"] == "aarch64" and CONFIG["OS_TARGET"] == "Linux":
+diff --git a/third_party/libwebrtc/modules/desktop_capture/desktop_capture_gn/moz.build b/third_party/libwebrtc/modules/desktop_capture/desktop_capture_gn/moz.build
+index 8631744..99ff74f 100644
+--- a/third_party/libwebrtc/modules/desktop_capture/desktop_capture_gn/moz.build
++++ b/third_party/libwebrtc/modules/desktop_capture/desktop_capture_gn/moz.build
+@@ -302,6 +302,10 @@ if CONFIG["CPU_ARCH"] == "aarch64" and CONFIG["OS_TARGET"] == "Linux":
  
  if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Linux":
  
@@ -5292,10 +5347,10 @@ index f03ff5e..760775b 100644
      DEFINES["_GNU_SOURCE"] = True
  
 diff --git a/third_party/libwebrtc/modules/pacing/pacing_gn/moz.build b/third_party/libwebrtc/modules/pacing/pacing_gn/moz.build
-index d899917..da0a443 100644
+index eb2187e..e793fad 100644
 --- a/third_party/libwebrtc/modules/pacing/pacing_gn/moz.build
 +++ b/third_party/libwebrtc/modules/pacing/pacing_gn/moz.build
-@@ -196,6 +196,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
+@@ -195,6 +195,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
  
  if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Android":
  
@@ -5306,7 +5361,7 @@ index d899917..da0a443 100644
      OS_LIBS += [
          "android_support"
      ]
-@@ -212,6 +216,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
+@@ -211,6 +215,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
  
  if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Linux":
  
@@ -5500,10 +5555,10 @@ index 3657b2c..947b0b1 100644
      DEFINES["_GNU_SOURCE"] = True
  
 diff --git a/third_party/libwebrtc/modules/utility/utility_gn/moz.build b/third_party/libwebrtc/modules/utility/utility_gn/moz.build
-index 12447a4..f1d7b90 100644
+index 5b578af..222776d 100644
 --- a/third_party/libwebrtc/modules/utility/utility_gn/moz.build
 +++ b/third_party/libwebrtc/modules/utility/utility_gn/moz.build
-@@ -190,6 +190,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
+@@ -175,6 +175,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
  
  if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Android":
  
@@ -5514,17 +5569,6 @@ index 12447a4..f1d7b90 100644
      OS_LIBS += [
          "android_support"
      ]
-@@ -206,6 +210,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
- 
- if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Linux":
- 
-+    CXXFLAGS += [
-+        "-msse2"
-+    ]
-+
-     DEFINES["WEBRTC_ENABLE_AVX2"] = True
-     DEFINES["_GNU_SOURCE"] = True
- 
 diff --git a/third_party/libwebrtc/modules/video_capture/video_capture_internal_impl_gn/moz.build b/third_party/libwebrtc/modules/video_capture/video_capture_internal_impl_gn/moz.build
 index d7b98c3..a150b56 100644
 --- a/third_party/libwebrtc/modules/video_capture/video_capture_internal_impl_gn/moz.build
@@ -5670,32 +5714,6 @@ index 15ec27b..8add2b3 100644
      DEFINES["WEBRTC_ENABLE_AVX2"] = True
      DEFINES["_GNU_SOURCE"] = True
  
-diff --git a/third_party/libwebrtc/modules/video_coding/codecs/av1/libaom_av1_encoder_if_supported_gn/moz.build b/third_party/libwebrtc/modules/video_coding/codecs/av1/libaom_av1_encoder_if_supported_gn/moz.build
-index c0793ac..9bcb465 100644
---- a/third_party/libwebrtc/modules/video_coding/codecs/av1/libaom_av1_encoder_if_supported_gn/moz.build
-+++ b/third_party/libwebrtc/modules/video_coding/codecs/av1/libaom_av1_encoder_if_supported_gn/moz.build
-@@ -178,6 +178,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
- 
- if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Android":
- 
-+    CXXFLAGS += [
-+        "-msse2"
-+    ]
-+
-     OS_LIBS += [
-         "android_support"
-     ]
-@@ -194,6 +198,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
- 
- if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Linux":
- 
-+    CXXFLAGS += [
-+        "-msse2"
-+    ]
-+
-     DEFINES["WEBRTC_ENABLE_AVX2"] = True
-     DEFINES["_GNU_SOURCE"] = True
- 
 diff --git a/third_party/libwebrtc/modules/video_coding/encoded_frame_gn/moz.build b/third_party/libwebrtc/modules/video_coding/encoded_frame_gn/moz.build
 index 2c74aec1..88d3195 100644
 --- a/third_party/libwebrtc/modules/video_coding/encoded_frame_gn/moz.build
@@ -5774,58 +5792,6 @@ index 34db296..cf026bb 100644
      DEFINES["WEBRTC_ENABLE_AVX2"] = True
      DEFINES["_GNU_SOURCE"] = True
  
-diff --git a/third_party/libwebrtc/modules/video_coding/inter_frame_delay_gn/moz.build b/third_party/libwebrtc/modules/video_coding/inter_frame_delay_gn/moz.build
-index 39c9dc8..1b8bf8c 100644
---- a/third_party/libwebrtc/modules/video_coding/inter_frame_delay_gn/moz.build
-+++ b/third_party/libwebrtc/modules/video_coding/inter_frame_delay_gn/moz.build
-@@ -174,6 +174,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
- 
- if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Android":
- 
-+    CXXFLAGS += [
-+        "-msse2"
-+    ]
-+
-     OS_LIBS += [
-         "android_support"
-     ]
-@@ -190,6 +194,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
- 
- if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Linux":
- 
-+    CXXFLAGS += [
-+        "-msse2"
-+    ]
-+
-     DEFINES["WEBRTC_ENABLE_AVX2"] = True
-     DEFINES["_GNU_SOURCE"] = True
- 
-diff --git a/third_party/libwebrtc/modules/video_coding/jitter_estimator_gn/moz.build b/third_party/libwebrtc/modules/video_coding/jitter_estimator_gn/moz.build
-index cf593c3..eb8eca8 100644
---- a/third_party/libwebrtc/modules/video_coding/jitter_estimator_gn/moz.build
-+++ b/third_party/libwebrtc/modules/video_coding/jitter_estimator_gn/moz.build
-@@ -187,6 +187,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
- 
- if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Android":
- 
-+    CXXFLAGS += [
-+        "-msse2"
-+    ]
-+
-     OS_LIBS += [
-         "android_support"
-     ]
-@@ -203,6 +207,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
- 
- if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Linux":
- 
-+    CXXFLAGS += [
-+        "-msse2"
-+    ]
-+
-     DEFINES["WEBRTC_ENABLE_AVX2"] = True
-     DEFINES["_GNU_SOURCE"] = True
- 
 diff --git a/third_party/libwebrtc/modules/video_coding/nack_requester_gn/moz.build b/third_party/libwebrtc/modules/video_coding/nack_requester_gn/moz.build
 index 82f0c8e..0901362 100644
 --- a/third_party/libwebrtc/modules/video_coding/nack_requester_gn/moz.build
@@ -5878,37 +5844,11 @@ index 12ec6e5..846ee15 100644
      DEFINES["WEBRTC_ENABLE_AVX2"] = True
      DEFINES["_GNU_SOURCE"] = True
  
-diff --git a/third_party/libwebrtc/modules/video_coding/rtt_filter_gn/moz.build b/third_party/libwebrtc/modules/video_coding/rtt_filter_gn/moz.build
-index 6d5975d..5778131 100644
---- a/third_party/libwebrtc/modules/video_coding/rtt_filter_gn/moz.build
-+++ b/third_party/libwebrtc/modules/video_coding/rtt_filter_gn/moz.build
-@@ -174,6 +174,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
- 
- if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Android":
- 
-+    CXXFLAGS += [
-+        "-msse2"
-+    ]
-+
-     OS_LIBS += [
-         "android_support"
-     ]
-@@ -190,6 +194,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
- 
- if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Linux":
- 
-+    CXXFLAGS += [
-+        "-msse2"
-+    ]
-+
-     DEFINES["WEBRTC_ENABLE_AVX2"] = True
-     DEFINES["_GNU_SOURCE"] = True
- 
 diff --git a/third_party/libwebrtc/modules/video_coding/svc/scalability_mode_util_gn/moz.build b/third_party/libwebrtc/modules/video_coding/svc/scalability_mode_util_gn/moz.build
-index 08ac03f..4df0135 100644
+index 2c545af9..db1c3dd 100644
 --- a/third_party/libwebrtc/modules/video_coding/svc/scalability_mode_util_gn/moz.build
 +++ b/third_party/libwebrtc/modules/video_coding/svc/scalability_mode_util_gn/moz.build
-@@ -174,6 +174,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
+@@ -178,6 +178,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
  
  if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Android":
  
@@ -5919,7 +5859,7 @@ index 08ac03f..4df0135 100644
      OS_LIBS += [
          "android_support"
      ]
-@@ -190,6 +194,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
+@@ -194,6 +198,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
  
  if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Linux":
  
@@ -6008,11 +5948,11 @@ index cb5e4a4..93c76f5 100644
      DEFINES["WEBRTC_ENABLE_AVX2"] = True
      DEFINES["_GNU_SOURCE"] = True
  
-diff --git a/third_party/libwebrtc/modules/video_coding/timing_gn/moz.build b/third_party/libwebrtc/modules/video_coding/timing_gn/moz.build
-index 6d13257..157e4c5 100644
---- a/third_party/libwebrtc/modules/video_coding/timing_gn/moz.build
-+++ b/third_party/libwebrtc/modules/video_coding/timing_gn/moz.build
-@@ -186,6 +186,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
+diff --git a/third_party/libwebrtc/modules/video_coding/timing/codec_timer_gn/moz.build b/third_party/libwebrtc/modules/video_coding/timing/codec_timer_gn/moz.build
+index fe230f2..43dd17d 100644
+--- a/third_party/libwebrtc/modules/video_coding/timing/codec_timer_gn/moz.build
++++ b/third_party/libwebrtc/modules/video_coding/timing/codec_timer_gn/moz.build
+@@ -174,6 +174,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
  
  if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Android":
  
@@ -6023,7 +5963,111 @@ index 6d13257..157e4c5 100644
      OS_LIBS += [
          "android_support"
      ]
-@@ -202,6 +206,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
+@@ -190,6 +194,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
+ 
+ if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Linux":
+ 
++    CXXFLAGS += [
++        "-msse2"
++    ]
++
+     DEFINES["WEBRTC_ENABLE_AVX2"] = True
+     DEFINES["_GNU_SOURCE"] = True
+ 
+diff --git a/third_party/libwebrtc/modules/video_coding/timing/inter_frame_delay_gn/moz.build b/third_party/libwebrtc/modules/video_coding/timing/inter_frame_delay_gn/moz.build
+index 84a87f2..cffa97b 100644
+--- a/third_party/libwebrtc/modules/video_coding/timing/inter_frame_delay_gn/moz.build
++++ b/third_party/libwebrtc/modules/video_coding/timing/inter_frame_delay_gn/moz.build
+@@ -174,6 +174,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
+ 
+ if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Android":
+ 
++    CXXFLAGS += [
++        "-msse2"
++    ]
++
+     OS_LIBS += [
+         "android_support"
+     ]
+@@ -190,6 +194,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
+ 
+ if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Linux":
+ 
++    CXXFLAGS += [
++        "-msse2"
++    ]
++
+     DEFINES["WEBRTC_ENABLE_AVX2"] = True
+     DEFINES["_GNU_SOURCE"] = True
+ 
+diff --git a/third_party/libwebrtc/modules/video_coding/timing/jitter_estimator_gn/moz.build b/third_party/libwebrtc/modules/video_coding/timing/jitter_estimator_gn/moz.build
+index f45f6f0..cf5cb9b 100644
+--- a/third_party/libwebrtc/modules/video_coding/timing/jitter_estimator_gn/moz.build
++++ b/third_party/libwebrtc/modules/video_coding/timing/jitter_estimator_gn/moz.build
+@@ -187,6 +187,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
+ 
+ if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Android":
+ 
++    CXXFLAGS += [
++        "-msse2"
++    ]
++
+     OS_LIBS += [
+         "android_support"
+     ]
+@@ -203,6 +207,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
+ 
+ if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Linux":
+ 
++    CXXFLAGS += [
++        "-msse2"
++    ]
++
+     DEFINES["WEBRTC_ENABLE_AVX2"] = True
+     DEFINES["_GNU_SOURCE"] = True
+ 
+diff --git a/third_party/libwebrtc/modules/video_coding/timing/rtt_filter_gn/moz.build b/third_party/libwebrtc/modules/video_coding/timing/rtt_filter_gn/moz.build
+index 54c90f4..3501181 100644
+--- a/third_party/libwebrtc/modules/video_coding/timing/rtt_filter_gn/moz.build
++++ b/third_party/libwebrtc/modules/video_coding/timing/rtt_filter_gn/moz.build
+@@ -174,6 +174,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
+ 
+ if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Android":
+ 
++    CXXFLAGS += [
++        "-msse2"
++    ]
++
+     OS_LIBS += [
+         "android_support"
+     ]
+@@ -190,6 +194,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
+ 
+ if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Linux":
+ 
++    CXXFLAGS += [
++        "-msse2"
++    ]
++
+     DEFINES["WEBRTC_ENABLE_AVX2"] = True
+     DEFINES["_GNU_SOURCE"] = True
+ 
+diff --git a/third_party/libwebrtc/modules/video_coding/timing/timing_module_gn/moz.build b/third_party/libwebrtc/modules/video_coding/timing/timing_module_gn/moz.build
+index 7f4e361..fd78905 100644
+--- a/third_party/libwebrtc/modules/video_coding/timing/timing_module_gn/moz.build
++++ b/third_party/libwebrtc/modules/video_coding/timing/timing_module_gn/moz.build
+@@ -185,6 +185,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
+ 
+ if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Android":
+ 
++    CXXFLAGS += [
++        "-msse2"
++    ]
++
+     OS_LIBS += [
+         "android_support"
+     ]
+@@ -201,6 +205,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
  
  if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Linux":
  
@@ -6061,10 +6105,10 @@ index da29622..874eb3e1 100644
      DEFINES["_GNU_SOURCE"] = True
  
 diff --git a/third_party/libwebrtc/modules/video_coding/video_coding_gn/moz.build b/third_party/libwebrtc/modules/video_coding/video_coding_gn/moz.build
-index 2cb8a18..12f48b3 100644
+index 40d6c2f..b8404c0 100644
 --- a/third_party/libwebrtc/modules/video_coding/video_coding_gn/moz.build
 +++ b/third_party/libwebrtc/modules/video_coding/video_coding_gn/moz.build
-@@ -206,6 +206,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
+@@ -205,6 +205,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
  
  if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Android":
  
@@ -6075,7 +6119,7 @@ index 2cb8a18..12f48b3 100644
      OS_LIBS += [
          "android_support"
      ]
-@@ -222,6 +226,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
+@@ -221,6 +225,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
  
  if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Linux":
  
@@ -6217,10 +6261,10 @@ index d4a85cb..5b389c1 100644
      DEFINES["_GNU_SOURCE"] = True
  
 diff --git a/third_party/libwebrtc/modules/video_coding/webrtc_vp8_scalability_gn/moz.build b/third_party/libwebrtc/modules/video_coding/webrtc_vp8_scalability_gn/moz.build
-index 62a8f10..3d419cc 100644
+index 1e8317f..cfb48cb 100644
 --- a/third_party/libwebrtc/modules/video_coding/webrtc_vp8_scalability_gn/moz.build
 +++ b/third_party/libwebrtc/modules/video_coding/webrtc_vp8_scalability_gn/moz.build
-@@ -170,6 +170,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
+@@ -174,6 +174,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
  
  if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Android":
  
@@ -6231,7 +6275,7 @@ index 62a8f10..3d419cc 100644
      OS_LIBS += [
          "android_support"
      ]
-@@ -186,6 +190,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
+@@ -190,6 +194,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
  
  if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Linux":
  
@@ -7850,32 +7894,6 @@ index 7dcc5ec..37f1a04 100644
      DEFINES["WEBRTC_ENABLE_AVX2"] = True
      DEFINES["_GNU_SOURCE"] = True
  
-diff --git a/third_party/libwebrtc/rtc_base/task_utils/pending_task_safety_flag_gn/moz.build b/third_party/libwebrtc/rtc_base/task_utils/pending_task_safety_flag_gn/moz.build
-index f330b99..f016e88 100644
---- a/third_party/libwebrtc/rtc_base/task_utils/pending_task_safety_flag_gn/moz.build
-+++ b/third_party/libwebrtc/rtc_base/task_utils/pending_task_safety_flag_gn/moz.build
-@@ -174,6 +174,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
- 
- if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Android":
- 
-+    CXXFLAGS += [
-+        "-msse2"
-+    ]
-+
-     OS_LIBS += [
-         "android_support"
-     ]
-@@ -190,6 +194,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
- 
- if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Linux":
- 
-+    CXXFLAGS += [
-+        "-msse2"
-+    ]
-+
-     DEFINES["WEBRTC_ENABLE_AVX2"] = True
-     DEFINES["_GNU_SOURCE"] = True
- 
 diff --git a/third_party/libwebrtc/rtc_base/task_utils/repeating_task_gn/moz.build b/third_party/libwebrtc/rtc_base/task_utils/repeating_task_gn/moz.build
 index 46a6aca..9e5147f 100644
 --- a/third_party/libwebrtc/rtc_base/task_utils/repeating_task_gn/moz.build
@@ -8266,6 +8284,32 @@ index 5dc6a84..d1023ea 100644
      DEFINES["_GNU_SOURCE"] = True
  
  if CONFIG["CPU_ARCH"] == "x86_64" and CONFIG["OS_TARGET"] == "Linux":
+diff --git a/third_party/libwebrtc/third_party/abseil-cpp/absl/base/throw_delegate_gn/moz.build b/third_party/libwebrtc/third_party/abseil-cpp/absl/base/throw_delegate_gn/moz.build
+index a95db63..516cad6 100644
+--- a/third_party/libwebrtc/third_party/abseil-cpp/absl/base/throw_delegate_gn/moz.build
++++ b/third_party/libwebrtc/third_party/abseil-cpp/absl/base/throw_delegate_gn/moz.build
+@@ -133,6 +133,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
+ 
+ if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Android":
+ 
++    CXXFLAGS += [
++        "-msse2"
++    ]
++
+     OS_LIBS += [
+         "android_support"
+     ]
+@@ -147,6 +151,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
+ 
+ if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Linux":
+ 
++    CXXFLAGS += [
++        "-msse2"
++    ]
++
+     DEFINES["_GNU_SOURCE"] = True
+ 
+ if CONFIG["CPU_ARCH"] == "x86_64" and CONFIG["OS_TARGET"] == "Linux":
 diff --git a/third_party/libwebrtc/third_party/abseil-cpp/absl/numeric/int128_gn/moz.build b/third_party/libwebrtc/third_party/abseil-cpp/absl/numeric/int128_gn/moz.build
 index d927703..f9bc44e 100644
 --- a/third_party/libwebrtc/third_party/abseil-cpp/absl/numeric/int128_gn/moz.build
@@ -8620,6 +8664,32 @@ index 11be038..b3866f7 100644
          "android_support"
      ]
 @@ -201,6 +205,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
+ 
+ if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Linux":
+ 
++    CXXFLAGS += [
++        "-msse2"
++    ]
++
+     DEFINES["WEBRTC_ENABLE_AVX2"] = True
+     DEFINES["_GNU_SOURCE"] = True
+ 
+diff --git a/third_party/libwebrtc/video/unique_timestamp_counter_gn/moz.build b/third_party/libwebrtc/video/unique_timestamp_counter_gn/moz.build
+index e2984f7..7df52c0 100644
+--- a/third_party/libwebrtc/video/unique_timestamp_counter_gn/moz.build
++++ b/third_party/libwebrtc/video/unique_timestamp_counter_gn/moz.build
+@@ -170,6 +170,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Android":
+ 
+ if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Android":
+ 
++    CXXFLAGS += [
++        "-msse2"
++    ]
++
+     OS_LIBS += [
+         "android_support"
+     ]
+@@ -186,6 +190,10 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
  
  if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Linux":
  

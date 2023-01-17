@@ -117,6 +117,9 @@ places-forget-about-this-site-confirmation-title = Pozabi na to spletno mesto
 # Variables:
 # $hostOrBaseDomain (string) - The base domain (or host in case there is no base domain) for which data is being removed
 places-forget-about-this-site-confirmation-message = S tem boste odstranili vse podatke, povezane s spletnim mestom { $hostOrBaseDomain }, vključno z zgodovino, gesli, piškotki, predpomnilnikom in nastavitvami vsebine. Ali ste prepričani, da želite nadaljevati?
+# Variables:
+# $hostOrBaseDomain (string) - The base domain (or host in case there is no base domain) for which data is being removed
+places-forget-about-this-site-confirmation-msg = S tem boste odstranili podatke, povezane s spletnim mestom { $hostOrBaseDomain }, vključno z zgodovino, piškotki, predpomnilnikom in nastavitvami vsebine. Povezani zaznamki in gesla ne bodo shranjena. Ali ste prepričani, da želite nadaljevati?
 places-forget-about-this-site-forget = Pozabi
 places-library =
     .title = Knjižnica
@@ -124,6 +127,8 @@ places-library =
 places-library2 =
     .title = Knjižnica
     .style = min-width:700px; min-height:500px;
+places-library3 =
+    .title = Knjižnica
 places-organize-button =
     .label = Organiziraj
     .tooltiptext = Organizirajte svoje zaznamke

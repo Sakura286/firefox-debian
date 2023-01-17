@@ -8,14 +8,14 @@ and fixed (probably in xulrunner).
 
 Closes: #552426, #553453
 ---
- browser/components/sessionstore/SessionStore.jsm | 5 ++---
+ browser/components/sessionstore/SessionStore.sys.mjs | 5 ++---
  1 file changed, 2 insertions(+), 3 deletions(-)
 
-diff --git a/browser/components/sessionstore/SessionStore.jsm b/browser/components/sessionstore/SessionStore.jsm
-index d4abcb4..96abc82 100644
---- a/browser/components/sessionstore/SessionStore.jsm
-+++ b/browser/components/sessionstore/SessionStore.jsm
-@@ -5178,7 +5178,7 @@ var SessionStoreInternal = {
+diff --git a/browser/components/sessionstore/SessionStore.sys.mjs b/browser/components/sessionstore/SessionStore.sys.mjs
+index f193eea..66b0db0 100644
+--- a/browser/components/sessionstore/SessionStore.sys.mjs
++++ b/browser/components/sessionstore/SessionStore.sys.mjs
+@@ -5150,7 +5150,7 @@ var SessionStoreInternal = {
          // _getWindowDimension.
          let desktopToCssScale =
            aWindow.desktopToDeviceScale / aWindow.devicePixelRatio;
@@ -24,7 +24,7 @@ index d4abcb4..96abc82 100644
        }
        if (
          aWidth &&
-@@ -5207,9 +5207,8 @@ var SessionStoreInternal = {
+@@ -5179,9 +5179,8 @@ var SessionStoreInternal = {
            case "minimized":
              if (aSizeModeBeforeMinimized == "maximized") {
                aWindow.maximize();

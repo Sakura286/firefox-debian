@@ -1,3 +1,25 @@
+firefox (109.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2023-01, also known as:
+    CVE-2022-23597, CVE-2023-23598, CVE-2023-23601, CVE-2023-23602,
+    CVE-2023-23603, CVE-2023-23604, CVE-2023-23605, CVE-2023-23606.
+
+  * debian/control*:
+    - Bump nss build dependency.
+    - Bump cargo dependency back to what it's supposed to be.
+  * debian/browser.mozconfig.in, debian/control*: Enable wasm sandboxing
+    on bookworm.
+
+  * build/moz.configure/compilers-util.configure,
+    toolkit/moz.configure: Add more configure checks for the wasm toolchain
+    setup. bz#1747145.
+    toolkit/moz.configure: Allow to build without a wasi sysroot. bz#1810627
+  * build/moz.configure/rust.configure: Revert the relaxing of the cargo
+    dependency now that we have the right version in unstable.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 18 Jan 2023 06:27:19 +0900
+
 firefox (108.0.2-1) unstable; urgency=medium
 
   * New upstream release.

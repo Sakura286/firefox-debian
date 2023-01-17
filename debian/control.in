@@ -51,9 +51,9 @@ Build-Depends: autotools-dev,
                rustc (>= 1.63),
 %endif
 %if DIST == bullseye || DIST == buster || DIST == stretch
-               cargo-mozilla (>= 0.57),
+               cargo-mozilla (>= 0.64),
 %else
-               cargo (>= 0.57),
+               cargo (>= 0.64),
 %endif
 %if DIST == stretch
                gcc-mozilla (>= 7.1),

@@ -144,6 +144,12 @@ urlbar-tip-icon-description =
     .alt = Tip:
 urlbar-result-menu-button =
     .title = Otevře nabídku
+urlbar-result-menu-remove-from-history =
+    .label = Smazat z historie
+    .accesskey = r
+urlbar-result-menu-tip-get-help =
+    .label = Získat pomoc
+    .accesskey = Z
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -152,6 +158,8 @@ urlbar-result-menu-button =
 
 urlbar-search-tips-onboard = Méně psaní, více výsledků: používejte { $engineName } přímo z adresního řádku.
 urlbar-search-tips-redirect-2 = Zadejte do adresního řádku vyhledávaný text a uvidíte návrhy z vyhledávače { $engineName } a vaší historie prohlížení.
+# Make sure to match the name of the Search panel in settings.
+urlbar-search-tips-persist = Vyhledávání je nyní jednodušší. Zkuste své vyhledávání upřesnit zde v adresním řádku. Chcete-li místo toho zobrazit adresu URL, přejděte v nastavení do Vyhledávání.
 # Prompts users to use the Urlbar when they are typing in the domain of a
 # search engine, e.g. google.com or amazon.com.
 urlbar-tabtosearch-onboard = Klepněte na tuto zkratku, abyste rychleji našli, co potřebujete.
@@ -279,31 +287,31 @@ search-one-offs-actions =
 quickactions-addons = Zobrazit doplňky
 quickactions-cmd-addons2 = doplňky
 # Opens the bookmarks library window
-quickactions-bookmarks = Zobrazit záložky
+quickactions-bookmarks2 = Správa záložek
 quickactions-cmd-bookmarks = záložky
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Vymazat historii
 quickactions-cmd-clearhistory = vymazat historii
 # Opens about:downloads page
-quickactions-downloads = Otevřít seznam stahování
+quickactions-downloads2 = Zobrazit stahování
 quickactions-cmd-downloads = stahování
 # Opens about:addons page in the extensions section
 quickactions-extensions = Správa rozšíření
 quickactions-cmd-extensions = rozšíření
 # Opens the devtools web inspector
-quickactions-inspector = Otevřít průzkumník
+quickactions-inspector2 = Otevřít nástroje pro vývojáře
 quickactions-cmd-inspector = průzkumník, nástroje pro vývojáře, devtools
 # Opens about:logins
-quickactions-logins = Zobrazit přihlašovací údaje
+quickactions-logins2 = Správa přihlašovacích údajů
 quickactions-cmd-logins = přihlašovací údaje, hesla
 # Opens about:addons page in the plugins section
 quickactions-plugins = Správa zásuvných modulů
 quickactions-cmd-plugins = zásuvné moduly
 # Opens the print dialog
-quickactions-print = Tisk
+quickactions-print2 = Vytisknout stránku
 quickactions-cmd-print = tisk
 # Opens a new private browsing window
-quickactions-private = Otevřít nové anonymní okno
+quickactions-private2 = Otevřít anonymní okno
 quickactions-cmd-private = anonymní prohlížení
 # Opens a SUMO article explaining how to refresh
 quickactions-refresh =
@@ -324,10 +332,10 @@ quickactions-restart =
     }
 quickactions-cmd-restart = restart, restartovat
 # Opens the screenshot tool
-quickactions-screenshot2 = Pořídit snímek stránky
+quickactions-screenshot3 = Pořídit snímek stránky
 quickactions-cmd-screenshot = snímek obrazovky, stránky
 # Opens about:preferences
-quickactions-settings = Otevřít nastavení
+quickactions-settings2 = Nastavení
 quickactions-cmd-settings = nastavení, předvolby, možnosti
 # Opens about:addons page in the themes section
 quickactions-themes = Nastavení vzhledu
@@ -342,7 +350,7 @@ quickactions-update =
     }
 quickactions-cmd-update = aktualizace, aktualizovat
 # Opens the view-source UI with current pages source
-quickactions-viewsource = Zobrazit zdrojový kód
+quickactions-viewsource2 = Zobrazit zdrojový kód stránky
 quickactions-cmd-viewsource = zdrojový kód
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -726,22 +734,18 @@ pointerlock-warning-no-domain = Tento dokument má kontrolu nad vaším kurzorem
 ## Subframe crash notification
 
 crashed-subframe-message =
-    <strong>Část této stránky spadla.</strong> Pokud chcete autorům { -brand-shorter-name.gender ->
-        [masculine] { -brand-product-name(case: "gen") }
-        [feminine] { -brand-product-name(case: "gen") }
-        [neuter] { -brand-product-name(case: "gen") }
-       *[other] aplikace { -brand-product-name }
-    } tento problém nahlásit pro zrychlení opravy, odešlete prosím hlášení.
+    { -brand-shorter-name.case-status ->
+        [with-cases] <strong>Část této stránky spadla.</strong> Pokud chcete autorům { -brand-product-name(case: "gen") } tento problém nahlásit pro zrychlení opravy, odešlete prosím hlášení.
+       *[no-cases] <strong>Část této stránky spadla.</strong> Pokud chcete autorům aplikace { -brand-product-name } tento problém nahlásit pro zrychlení opravy, odešlete prosím hlášení.
+    }
 # The string for crashed-subframe-title.title should match crashed-subframe-message,
 # but without any markup.
 crashed-subframe-title =
     .title =
-        Část této stránky spadla. Pokud chcete autorům { -brand-product-name.gender ->
-            [masculine] { -brand-product-name(case: "gen") }
-            [feminine] { -brand-product-name(case: "gen") }
-            [neuter] { -brand-product-name(case: "gen") }
-           *[other] aplikace { -brand-product-name }
-        } tento problém nahlásit pro zrychlení opravy, odešlete prosím hlášení.
+        { -brand-product-name.case-status ->
+            [with-cases] Část této stránky spadla. Pokud chcete autorům { -brand-product-name(case: "gen") } tento problém nahlásit pro zrychlení opravy, odešlete prosím hlášení.
+           *[no-cases] Část této stránky spadla. Pokud chcete autorům aplikace { -brand-product-name } tento problém nahlásit pro zrychlení opravy, odešlete prosím hlášení.
+        }
 crashed-subframe-learnmore-link =
     .value = Zjistit více
 crashed-subframe-submit =
@@ -763,6 +767,11 @@ bookmarks-other-bookmarks-menu =
     .label = Ostatní záložky
 bookmarks-mobile-bookmarks-menu =
     .label = Záložky z mobilu
+
+## Variables:
+##   $isVisible (boolean): if the specific element (e.g. bookmarks sidebar,
+##                         bookmarks toolbar, etc.) is visible or not.
+
 bookmarks-tools-sidebar-visibility =
     .label =
         { $isVisible ->
@@ -787,6 +796,9 @@ bookmarks-tools-menu-button-visibility =
             [true] Odebrat nabídku záložek z lišty
            *[other] Přidat nabídku záložek na lištu
         }
+
+##
+
 bookmarks-search =
     .label = Hledat v záložkách
 bookmarks-tools =
@@ -900,11 +912,9 @@ panel-save-update-password = Heslo
 #  $name (String): The name of the addon that will be removed.
 addon-removal-title = Opravdu chcete odebrat rozšíření { $name }?
 addon-removal-abuse-report-checkbox =
-    Nahlásit toto rozšíření { -vendor-short-name.gender ->
-        [masculine] { -vendor-short-name(case: "dat") }
-        [feminine] { -vendor-short-name(case: "dat") }
-        [neuter] { -vendor-short-name(case: "dat") }
-       *[other] organizaci { -vendor-short-name }
+    { -vendor-short-name.case-status ->
+        [with-cases] Nahlásit toto rozšíření { -vendor-short-name(case: "dat") }
+       *[no-cases] Nahlásit toto rozšíření organizaci { -vendor-short-name }
     }
 
 ##
@@ -1008,11 +1018,9 @@ restore-session-startup-suggestion-button = Jak na to
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
 
 data-reporting-notification-message =
-    { -vendor-short-name.gender ->
-        [masculine] { -brand-short-name } automaticky odesílá některá data { -vendor-short-name(case: "dat") } z důvodu vylepšení vašeho prohlížení.
-        [feminine] { -brand-short-name } automaticky odesílá některá data { -vendor-short-name(case: "dat") } z důvodu vylepšení vašeho prohlížení.
-        [neuter] { -brand-short-name } automaticky odesílá některá data { -vendor-short-name(case: "dat") } z důvodu vylepšení vašeho prohlížení.
-       *[other] { -brand-short-name } automaticky odesílá některá data organizaci { -vendor-short-name } z důvodu vylepšení vašeho prohlížení.
+    { -vendor-short-name.case-status ->
+        [with-cases] { -brand-short-name } automaticky odesílá některá data { -vendor-short-name(case: "dat") } z důvodu vylepšení vašeho prohlížení.
+       *[no-cases] { -brand-short-name } automaticky odesílá některá data organizaci { -vendor-short-name } z důvodu vylepšení vašeho prohlížení.
     }
 data-reporting-notification-button =
     .label = Nastavit odesílaná data
@@ -1025,6 +1033,15 @@ private-browsing-indicator-label = Anonymní prohlížení
 unified-extensions-button =
     .label = Rozšíření
     .tooltiptext = Rozšíření
+
+## Unified extensions button when permission(s) are needed.
+## Note that the new line is intentionally part of the tooltip.
+
+unified-extensions-button-permissions-needed =
+    .label = Rozšíření
+    .tooltiptext =
+        Rozšíření
+        Vyžadována oprávnění
 
 ## Autorefresh blocker
 
@@ -1045,3 +1062,18 @@ refresh-blocked-redirect-label =
 refresh-blocked-allow =
     .label = Povolit
     .accesskey = P
+
+## Firefox Relay integration
+
+firefox-relay-offer-why-relay = { -relay-brand-name } skryje vaši skutečnou e-mailovou adresu, aby vás ochránila před úniky dat a nevyžádanou poštou.
+firefox-relay-offer-how-we-integrate =
+    { -brand-shorter-name.gender ->
+        [masculine] Budete-li pokračovat, budete moci generovat nové e-mailové masky služby { -relay-brand-short-name } přímo ze správce přihlašovacích údajů ve { -brand-shorter-name(case: "loc") }.
+        [feminine] Budete-li pokračovat, budete moci generovat nové e-mailové masky služby { -relay-brand-short-name } přímo ze správce přihlašovacích údajů v { -brand-shorter-name(case: "loc") }.
+        [neuter] Budete-li pokračovat, budete moci generovat nové e-mailové masky služby { -relay-brand-short-name } přímo ze správce přihlašovacích údajů v { -brand-shorter-name(case: "loc") }.
+       *[other] Budete-li pokračovat, budete moci generovat nové e-mailové masky služby { -relay-brand-short-name } přímo ze správce přihlašovacích údajů v aplikaci { -brand-shorter-name }.
+    }
+# Variables:
+#  $sitename (String): name of the site where user enters their Relay mask
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-does = Všechny e-maily z <strong>{ $sitename }</strong> přepošleme na <strong>{ $useremail }</strong>.

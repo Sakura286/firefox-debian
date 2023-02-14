@@ -57,6 +57,28 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } ਵਰਤੋਂਕਾਰ
     }
 
+## Cookie Banner Handling Onboarding
+
+# Simplified version of the headline if the original text doesn't work
+# in your language: `See fewer cookie requests`.
+cfr-cookie-banner-handling-header = ਕੂਕੀ ਬੈਨਰ ਕਰੋ ਰਵਾਨਾ!
+cfr-cookie-banner-handling-body = ਜਦੋਂ ਵੀ ਸੰਭਵ ਹੋਵੇ ਤਾਂ { -brand-short-name } ਨੂੰ ਆਪਣੇ-ਆਪ ਹੀ ਸਾਰੀਆਂ ਕੂਕੀ ਬੈਨਰ ਬੇਨਤੀਆਂ ਰੱਦ ਕਰਨ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ। ਨਹੀਂ ਤਾਂ ਹੋਰ ਬੈਨਰਾਂ ਨੂੰ ਖਾਰਜ ਕਰਨ ਵਾਸਤੇ ਸਾਰੇ ਕੂਕੀਜ਼ ਨੂੰ ਮਨਜ਼ੂਰ ਕੀਤਾ ਜਾਵੇਗਾ।
+cfr-cookie-banner-accept-button = ਬੇਨਤੀਆਂ ਖ਼ਾਰਜ ਕਰੋ
+    .accesskey = D
+cfr-cookie-banner-reject-button = ਹੁਣੇ ਨਹੀਂ
+    .accesskey = N
+cfr-cookie-banner-handling-header-variant-1 = ਹੋਰ ਘੱਟ ਕੂਕੀ ਪੌਪ-ਅੱਪ ਵੇਖੋ
+cfr-cookie-banner-accept-button-variant-1 = ਪੌਪ-ਅੱਪ ਖ਼ਾਰਜ ਕਰੋ
+    .accesskey = D
+cfr-cookie-banner-reject-button-variant-1 = ਨਹੀਂ, ਧੰਨਵਾਦ
+    .accesskey = N
+cfr-cookie-banner-handling-header-variant-2 = ਕੂਕੀ ਬੈਨਰ ਘਟਾਉਣਾ
+cfr-cookie-banner-handling-body-variant-2 = { -brand-short-name } ਨੂੰ ਜਦ ਵੀ ਮੌਕੇ ਹੋਵੇ ਤਾਂ ਸਾਈਟ ਦੇ ਕੂਕੀ ਸਹਿਮਤੀ ਬੇਨਤੀ ਲਈ ਰੱਦ ਕਰਨ ਜਾਂ ਜੇ ਨਾ ਹੋ ਸਕੇ ਤਾਂ ਕੂਕੀ ਪਹੁੰਚ ਨੂੰ ਮਨਜ਼ੂਰ ਕਰਨ ਦੀ ਇਜਾਜ਼ਤ ਦੇਣੀ ਹੈ?
+cfr-cookie-banner-accept-button-variant-2 = ਮਨਜ਼ੂਰ
+    .accesskey = A
+cfr-cookie-banner-reject-button-variant-2 = ਹੁਣੇ ਨਹੀਂ
+    .accesskey = N
+
 ## Firefox Accounts Message
 
 cfr-doorhanger-bookmark-fxa-header = ਆਪਣੇ ਬੁੱਕਮਾਰਕ ਹਰ ਥਾਂ ਉੱਤੇ ਸਿੰਕ ਕਰੋ।
@@ -153,10 +175,6 @@ spotlight-total-cookie-protection-body = ਪੂਰੀ ਕੂਕੀਜ਼ ਸੁਰ�
 spotlight-total-cookie-protection-expanded = { -brand-short-name } ਕੂਕੀਜ਼ ਦੇ ਦੁਆਲੇ ਵਾੜ ਲਾ ਦਿੰਦਾ ਹੈ, ਜਿਸ ਨਾਲ ਉਹ ਤੁਹਾਡੇ ਵਲੋਂ ਖੋਲ੍ਹੀ ਸਾਈਟ ਤੱਕ ਹੀ ਸੀਮਿਤ ਰਹਿ ਜਾਂਦੇ ਹਨ, ਇਸਕਰਕੇ ਟਰੈਕਰ ਉਹਨਾਂ ਨੂੰ ਤੁਹਾਡਾ ਪਿੱਛਾ ਕਰਨ ਲਈ ਨਹੀਂ ਵਰਤ ਸਕਦੇ ਹਨ। ਇਹ ਪਹਿਲਾਂ ਦੀ ਪਹੁੰਚ ਨਾਲ ਤੁਸੀਂ ਇਹ ਫ਼ੀਚਰ ਨੂੰ ਸੰਵਾਰਨ ਲਈ ਮਦਦ ਸਕਦੇ ਹੋ ਤਾ ਕਿ ਅਸੀਂ ਹਰ ਕਿਸੇ ਲਈ ਵੈੱਬ ਨੂੰ ਹੋਰ ਵੀ ਵਧੀਆ ਬਣਾ ਸਕੀੇਏ।
 spotlight-total-cookie-protection-primary-button = ਪੂਰੀ ਕੂਕੀ ਸੁਰੱਖਿਆ ਚਾਲੂ ਕਰੋ
 spotlight-total-cookie-protection-secondary-button = ਹੁਣੇ ਨਹੀਂ
-cfr-total-cookie-protection-header = ਤੁਹਾਡਾ ਧੰਨਵਾਦ ਹੈ, { -brand-short-name } ਪਹਿਲਾਂ ਤੋਂ ਵੱਧ ਪ੍ਰਾਈਵੇਟ ਤੇ ਸੁਰੱਖਿਅਤ ਹੈ
-# "Early access" for this feature rollout means it's a "feature preview" or
-# "soft launch". Only those who received it and accepted are shown this message.
-cfr-total-cookie-protection-body = ਸੰਪੂਰਨ ਕੂਕੀ ਸੁਰੱਖਿਆ ਸਾਡੀ ਹਾਲੇ ਤੱਕ ਦੀ ਸਭ ਤੋਂ ਮਜ਼ਬੂਤ ਪਰਦੇਦਾਰੀ ਸੁਰੱਖਿਆ ਹੈ – ਅਤੇ ਹੁਣ { -brand-short-name } ਵਰਤੋਂਕਾਰਾਂ ਲਈ ਹਰ ਵੇਲੇ ਮੂਲ ਸੈਟਿੰਗ ਹੈ। ਅਸੀਂ ਇਹ ਸਭ ਤੁਹਾਡੇ ਵਰਗੇ ਪਹਿਲਾਂ ਪਹੁੰਚ ਰੱਖਣ ਵਾਲੇ ਹਿੱਸੇਦਾਰਾਂ ਦੇ ਬਿਨਾਂ ਨਹੀਂ ਕਰ ਸਕਦੇ ਸੀ। ਸੋ ਇਸਕਰਕੇ ਹੋਰ ਵਧੀਆ, ਵੱਧ ਪ੍ਰਾਈਵੇਟ ਇੰਟਰਨੈੱਟ ਬਣਾਉਣ ਲਈ ਸਾਡੀ ਮਦਦ ਕਰਨ ਲਈ ਤੁਹਾਡਾ ਧੰਨਵਾਦ ਹੈ।
 
 ## Emotive Continuous Onboarding
 
@@ -203,8 +221,6 @@ firefoxview-cfr-primarybutton = ਅਜ਼ਮਾਓ
     .accesskey = T
 firefoxview-cfr-secondarybutton = ਹੁਣੇ ਨਹੀਂ
     .accesskey = N
-firefoxview-cfr-header = { -firefoxview-brand-name } ਨਾਲ ਸੱਜਰੀਆਂ ਬੰਦ ਕੀਤੀਆਂ ਟੈਬਾਂ ਲਵੋ
-firefoxview-cfr-body = ਨਾਲ ਹੀ ਡਿਵਾਈਸਾਂ ਵਿਚਾਲੇ ਬਦਲੋ ਅਤੇ ਆਪਣੇ ਬਰਾਊਜ਼ਰ ਲਈ ਰੰਗ ਬਦਲਦੇ ਜਾਓ।
 firefoxview-cfr-header-v2 = ਜਿੱਥੇ ਤੁਸੀਂ ਛੱਡਿਆ ਸੀ, ਉਥੋਂ ਫ਼ੌਰਨ ਖੋਲ੍ਹੋ
 firefoxview-cfr-body-v2 = ਹਾਲ ਵਿੱਚ ਖੋਲ੍ਹੀਆਂ ਟੈਬਾਂ ਲਵੋ, { -firefoxview-brand-name } ਨਾਲ ਡਿਵਾਈਸਾਂ ਤੋਂ ਵੀ ਲਵੋ।
 
@@ -226,3 +242,29 @@ colorways-cfr-header-28days = ਆਜ਼ਾਦ ਆਵਾਜ਼ ਰੰਗ=ਢੰਗ ਦ�
 colorways-cfr-header-14days = ਆਜ਼ਾਦ ਆਵਾਜ਼ ਰੰਗ=ਢੰਗ ਦੀ ਮਿਆਦ ਦੋ ਹਫ਼਼ਤਿਆਂ ਵਿੱਚ ਪੁੱਗੇਗੀ
 colorways-cfr-header-7days = ਆਜ਼ਾਦ ਆਵਾਜ਼ ਰੰਗ=ਢੰਗ ਦੀ ਮਿਆਦ ਇੱਕ ਹਫ਼਼ਤੇ ਵਿੱਚ ਪੁੱਗੇਗੀ
 colorways-cfr-header-today = ਆਜ਼ਾਦ ਆਵਾਜ਼ ਰੰਗ=ਢੰਗ ਦੀ ਮਿਆਦ ਅੱਜ ਪੁੱਗੇਗੀ
+
+## Cookie Banner Handling CFR
+
+# Alternate headline for localization: "See fewer cookie requests"
+cfr-cookiebanner-header = ਕੂਕੀ ਬੈਨਰ ਕਰੋ ਰਵਾਨਾ!
+cfr-cookiebanner-body = ਜਦੋਂ ਵੀ ਸੰਭਵ ਹੋਵੇ ਤਾਂ { -brand-short-name } ਨੂੰ ਸਾਰੀਆਂ ਕੂਕੀ ਬੈਨਰ ਬੇਨਤੀਆਂ ਨੂੰ ਆਪਣੇ-ਆਪ ਰੱਦ ਕਰਨ ਦਿਓ।
+cfr-cookiebanner-accept-button = ਬੈਨਰਾਂ ਨੂੰ ਖ਼ਾਰਜ ਕਰੋ
+    .accesskey = D
+cfr-cookiebanner-reject-button = ਹੁਣੇ ਨਹੀਂ
+    .accesskey = N
+cfr-cookiebanner-header-variant-1 = ਘੱਟ ਕੂਕੀ ਪੌਪ-ਅੱਪ ਵੇਖੋ
+cfr-cookiebanner-accept-button-variant-1 = ਪੌਪ-ਅੱਪ ਖ਼ਾਰਜ ਕਰੋ
+    .accesskey = D
+cfr-cookiebanner-reject-button-variant-1 = ਨਹੀਂ, ਧੰਨਵਾਦ
+    .accesskey = N
+cfr-cookiebanner-header-variant-2 = ਕੂਕੀ ਬੈਨਰ ਘਟਾਉਣਾ
+cfr-cookiebanner-accept-button-variant-2 = ਮਨਜ਼ੂਰ
+    .accesskey = A
+cfr-cookiebanner-reject-button-variant-2 = ਹੁਣੇ ਨਹੀਂ
+    .accesskey = N
+
+## These strings are used in the Fox doodle Pin/set default spotlights
+
+july-jam-headline = ਅਸੀਂ ਤੁਹਾਡੇ ਲਈ ਢਾਲ ਬਣ ਕੇ ਖੜ੍ਹੇ ਹਾਂ
+july-jam-body = ਹਰ ਮਹੀਨੇ { -brand-short-name } ਹਰ ਵਰਤੋਂਕਾਰ ਲਈ ਔਸਤਨ 3,000+  ਟਰੈਕਾਂ ਉੱਤੇ ਪਾਬੰਦੀ ਲਾ ਕੇ ਤੁਹਾਨੂੰ ਸੁਰੱਖਿਅਤ, ਤੇਜ਼ ਇੰਟਰਨੈੱਟ ਪਹੁੰਚਾਉਣ ਲਈ ਮਦਦ ਕਰਦਾ ਹੈ।
+july-jam-set-default-primary = ਮੇਰੇ ਲਿੰਕ { -brand-short-name } ਨਾਲ ਖੋਲ੍ਹੋ

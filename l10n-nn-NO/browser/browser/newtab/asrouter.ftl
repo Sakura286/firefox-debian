@@ -57,6 +57,29 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } brukarar
     }
 
+## Cookie Banner Handling Onboarding
+
+# Simplified version of the headline if the original text doesn't work
+# in your language: `See fewer cookie requests`.
+cfr-cookie-banner-handling-header = Fjern infoskapselbanner!
+cfr-cookie-banner-handling-body = Tillat at { -brand-short-name } automatisk avviser alle førespurnadar om infoskapselbanner, når det er muleg. Ellers vil alle infokapslar bli akseptert for å avvise endå fleire banner.
+cfr-cookie-banner-accept-button = Avvis førespurnadar
+    .accesskey = A
+cfr-cookie-banner-reject-button = Ikkje no
+    .accesskey = I
+cfr-cookie-banner-handling-header-variant-1 = Sjå færre sprettoppvindauge for infokapslar
+cfr-cookie-banner-handling-body-variant-1 = La { -brand-short-name } automatisk svare på sprettoppvindauge om infokapslar for deg slik at du kan gå tilbake til distraksjonsfri surfing. { -brand-short-name } vil avvise alle førespurnadar  dersom muleg, eller godta alle om ikkje.
+cfr-cookie-banner-accept-button-variant-1 = Avvis sprettoppvindauge
+    .accesskey = A
+cfr-cookie-banner-reject-button-variant-1 = Nei takk
+    .accesskey = N
+cfr-cookie-banner-handling-header-variant-2 = Redusering av infoskapselbanner
+cfr-cookie-banner-handling-body-variant-2 = Vil du tillate { -brand-short-name } å avslå førespurnaden til ein nettstad om samtykke for infokapslar dersom muleg, eller godta tilgang til infokapslar når det ikkje er muleg?
+cfr-cookie-banner-accept-button-variant-2 = Tillat
+    .accesskey = T
+cfr-cookie-banner-reject-button-variant-2 = Ikkje no
+    .accesskey = n
+
 ## Firefox Accounts Message
 
 cfr-doorhanger-bookmark-fxa-header = Synkroniser bokmerka dine overalt.
@@ -155,10 +178,6 @@ spotlight-total-cookie-protection-body = Totalt vern mot infokapslar stoppar spo
 spotlight-total-cookie-protection-expanded = { -brand-short-name }byggjer eit gjerde rundt infokapslar, og avgrensar dei til nettstaden du er på, slik at sporarar ikkje kan bruke dei til å følgje deg. Med tidleg tilgang hjelper du til med å optimalisere denne funksjonen slik at vi kan fortsetje å byggje eit betre nett for alle.
 spotlight-total-cookie-protection-primary-button = Slå på total vern mot infokapslar
 spotlight-total-cookie-protection-secondary-button = Ikkje no
-cfr-total-cookie-protection-header = Takka vere deg er { -brand-short-name } meir privat og sikrare enn nokon gong
-# "Early access" for this feature rollout means it's a "feature preview" or
-# "soft launch". Only those who received it and accepted are shown this message.
-cfr-total-cookie-protection-body = Totalt vern mot infokapslar er vårt sterkaste personvern til no – og det er no ei standardinnstilling for { -brand-short-name }-brukarar overalt. Vi kunne ikkje ha gjort det utan deltakarar med tidleg tilgang som deg. Så takk for at du hjelper oss med å skape eit betre, meir privat internett.
 
 ## Emotive Continuous Onboarding
 
@@ -205,8 +224,6 @@ firefoxview-cfr-primarybutton = Prøv det
     .accesskey = t
 firefoxview-cfr-secondarybutton = Ikkje no
     .accesskey = n
-firefoxview-cfr-header = Få tilbake nyleg attlatne faner med { -firefoxview-brand-name }
-firefoxview-cfr-body = Saumlaust byte mellom einingar. Legg óg til ein fargeklatt i nettlesaren din.
 firefoxview-cfr-header-v2 = Hald fram raskt der du slutta
 firefoxview-cfr-body-v2 = Få tilbake nyleg attlatne faner, og skift snøgt mellom einingar med { -firefoxview-brand-name }.
 
@@ -228,3 +245,29 @@ colorways-cfr-header-28days = Fargesamansetjinga «Uavhengige røyster» går ut
 colorways-cfr-header-14days = Fargesamansetjinga «Uavhengige røyster» går ut om to veker
 colorways-cfr-header-7days = Fargesamansetjinga «Uavhengige røyster» går ut om to veker
 colorways-cfr-header-today = Fargesamansetjinga «Uavhengige røyster» går ut i dag
+
+## Cookie Banner Handling CFR
+
+# Alternate headline for localization: "See fewer cookie requests"
+cfr-cookiebanner-header = Fjern infoskapselbanner!
+cfr-cookiebanner-body = Tillat at { -brand-short-name } automatisk avviser alle førespurnadar om infoskapselbanner når det er muleg.
+cfr-cookiebanner-accept-button = Avvis banner
+    .accesskey = A
+cfr-cookiebanner-reject-button = Ikkje no
+    .accesskey = I
+cfr-cookiebanner-header-variant-1 = Sjå færre sprettoppvindauge for infokapslar
+cfr-cookiebanner-body-variant-1 = La { -brand-short-name } automatisk svare på sprettoppvindauge om infokapslar for deg slik at du kan gå tilbake til distraksjonsfri surfing. { -brand-short-name } vil avvise alle førespurnadar dersom muleg.
+cfr-cookiebanner-accept-button-variant-1 = Avvis sprettoppvindauge
+    .accesskey = A
+cfr-cookiebanner-reject-button-variant-1 = Nei takk
+    .accesskey = N
+cfr-cookiebanner-header-variant-2 = Redusering av infoskapselbanner
+cfr-cookiebanner-accept-button-variant-2 = Tillat
+    .accesskey = T
+cfr-cookiebanner-reject-button-variant-2 = Ikkje no
+    .accesskey = k
+
+## These strings are used in the Fox doodle Pin/set default spotlights
+
+july-jam-headline = Vi beskyttar deg
+july-jam-set-default-primary = Opne lenkene mine med { -brand-short-name }

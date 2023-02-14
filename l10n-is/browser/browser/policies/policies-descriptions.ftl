@@ -49,7 +49,7 @@ policy-DisableSafeMode = Slökkva á endurræsa í Safe Mode. Athugið að aðei
 policy-DisableSecurityBypass = Forða notanda frá tilteknum öryggisviðvörunum.
 policy-DisableSetAsDesktopBackground = Slökkva á valmyndarskipuninni "Velja forsíðubakgrunn" fyrir myndir.
 policy-DisableSystemAddonUpdate = Forða því að vafrinn setji upp og uppfæri kerfisviðbætur.
-policy-DisableTelemetry = Slökkva á gagnasöfnun til að bæta Firefox (telemetry)
+policy-DisableTelemetry = Slökkva á gagnasöfnun (telemetry).
 policy-DisableThirdPartyModuleBlocking = Koma í veg fyrir að notandinn loki á einingar frá utanaðkomandi aðilum sem dælt er inn í { -brand-short-name }-ferlið.
 policy-DisplayBookmarksToolbar = Sýna bókamerkjastikuna sjálfgefið.
 policy-DisplayMenuBar = Birta valmyndarstikuna sjálfgefið.
@@ -113,7 +113,7 @@ policy-SearchEngines = Stilla leitarvélar. Þessi stefna er aðeins í boði í
 policy-SearchSuggestEnabled = Virkja eða slökkva á leitartillögum.
 # For more information, see https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS/PKCS11/Module_Installation
 policy-SecurityDevices = Setja inn PKCS #11 forritseiningar.
-policy-ShowHomeButton = Sýna upphafshnappinn á verkfæraslánni.
+policy-ShowHomeButton = Birta upphafshnappinn á verkfærastikunni.
 policy-SSLVersionMax = Stilltu hámarks SSL útgáfu.
 policy-SSLVersionMin = Stilltu lágmarks SSL útgáfuna.
 policy-StartDownloadsInTempDirectory = Þvinga niðurhal til að hefjast á staðbundinni, bráðabirgðastaðsetningu frekar en sjálfgefnu niðurhalsmöppunni.

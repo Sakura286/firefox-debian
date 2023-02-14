@@ -28,6 +28,7 @@ return-to-amo-add-theme-label = Drastu přidać
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
 mr1-return-to-amo-subtitle = Witajće k { -brand-short-name }
+mr1-return-to-amo-addon-title = Maće spěšny, priwatny wobhladowak k ruce. Nětko móžeće <b>{ $addon-name }</b> přidać a hišće wjace z { -brand-short-name } činić.
 mr1-return-to-amo-add-extension-label = { $addon-name } přidać
 
 ## Multistage onboarding strings (about:welcome pages)
@@ -312,6 +313,9 @@ mr2022-onboarding-set-default-subtitle = Wužiwajće wobhladowak, kotryž so wot
 ## These strings will be used on the welcome page
 ## when Firefox is already set to default and pinned.
 
+# When translating "zip", please feel free to pick a verb that signifies movement and/or exploration
+# and makes sense in the context of navigating the web.
+mr2022-onboarding-get-started-primary-subtitle = Naša najnowša wersija je wokoło was natwarjena, kotraž wam lóšo hdy do toho čini, web přehladować. Je połny funkcijow, wo kotrychž sej myslimy, zo so wam spodobaja.
 mr2022-onboarding-get-started-primary-button-label = Instalacija za sekundy
 
 ## MR2022 Import Settings screen strings
@@ -361,6 +365,7 @@ mr2022-onboarding-colorway-description-innovator = <b>Sće inowator.</b> Widźi�
 ## MR2022 Multistage Mobile Download screen strings
 
 mr2022-onboarding-mobile-download-title = Skočće wot laptopa do šmóratka a zaso wróćo
+mr2022-onboarding-mobile-download-subtitle = Wobstarajće sej rajtarki z jednoho grata a čińće tam dale, hdyž sće na drzhim graće přestał. Nimo toho móžeće swoje zapołožki a hesła synchronizować, hdźežkuli { -brand-product-name } wužiwaće.
 mr2022-onboarding-mobile-download-cta-text = Skennujće QR-kod, zo byšće { -brand-product-name } za swój mobilny grat dóstał abo <a data-l10n-name="download-label">sćelće sej sćehnjenski wotkaz.</a>
 mr2022-onboarding-no-mobile-download-cta-text = Skenujće QR-kod, zo byšće sej { -brand-product-name } za mobilny grat wobstarał.
 
@@ -386,18 +391,30 @@ mr2022-onboarding-privacy-segmentation-button-secondary-label = Nadrobne informa
 ## MR2022 Multistage Gratitude screen strings
 
 mr2022-onboarding-gratitude-title = Pomhaće nam lěpši web natwarić.
+mr2022-onboarding-gratitude-subtitle = Wulki dźak, zo sće { -brand-short-name } wužiwaće, kotryž so wot załožby Mozilla Foundation spěchuje. Z wašej pomocu dźěłamy na tym, internet bóle wotewrjeny, přistupny a lěpši za kóždeho činić.
 mr2022-onboarding-gratitude-primary-button-label = Čitajće, štož je nowe
 mr2022-onboarding-gratitude-secondary-button-label = Přehladowanje započeć
 
 ## Onboarding spotlight for infrequent users
 
 onboarding-infrequent-import-title = Čujće so kaž doma
+onboarding-infrequent-import-subtitle = Hač tam wostawaće abo jenož krótko pobywaće, njezabywajće, zo móžeće swoje zapołožki, hesła a wjace importować.
 onboarding-infrequent-import-primary-button = Do { -brand-short-name } importować
 
 ## MR2022 Illustration alt tags
 ## Descriptive tags for illustrations used by screen readers and other assistive tech
 
+mr2022-onboarding-pin-image-alt =
+    .aria-label = Wosoba, kotraž na laptopje dźěła, wobdata wot hwězdow a kwětkow
 mr2022-onboarding-default-image-alt =
     .aria-label = Wosoba, kotraž logo { -brand-product-name } wobjima
 mr2022-onboarding-import-image-alt =
     .aria-label = Wosoba, kotraž skateboard z tyzu softwarowych symbolow jězdźi
+mr2022-onboarding-mobile-download-image-alt =
+    .aria-label = Žaby přez Łopjena bónčawow z QR-kodom skakotaja, zo byšće { -brand-product-name } za mobilne graty wosrjedźa
+mr2022-onboarding-pin-private-image-alt =
+    .aria-label = Kuzłoprut da so logu priwatneho modusa { -brand-product-name } z kłobuka jewić
+mr2022-onboarding-privacy-segmentation-image-alt =
+    .aria-label = Swětłokóžne a ćěmnokóžne ruki hromadu kleskaja
+mr2022-onboarding-gratitude-image-alt =
+    .aria-label = Pohlad na chowanje słónca přez wokno z lišku a stwinej rostlinu na woknowym prohu

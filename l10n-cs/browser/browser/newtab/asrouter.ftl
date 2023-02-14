@@ -59,6 +59,9 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } uživatelů
     }
 
+## Cookie Banner Handling Onboarding
+
+
 ## Firefox Accounts Message
 
 cfr-doorhanger-bookmark-fxa-header = Mějte své záložky všude s sebou.
@@ -168,13 +171,7 @@ spotlight-learn-more-expanded = Zjistit více
 # This header text can be explicitly wrapped.
 spotlight-public-wifi-vpn-header = Zdá se, že používáte veřejnou Wi-Fi síť
 spotlight-public-wifi-vpn-body = Pokud chcete skrýt svou polohu a aktivity během prohlížení internetu, zvažte využití služby virtuální privátní sítě. Poskytne vám ochranu během prohlížení internetu na veřejných místech, v kavárně nebo na letišti.
-spotlight-public-wifi-vpn-primary-button =
-    Ochraňte své soukromí { -mozilla-vpn-brand-name.gender ->
-        [masculine] s { -mozilla-vpn-brand-name(case: "ins") }
-        [feminine] s { -mozilla-vpn-brand-name(case: "ins") }
-        [neuter] s { -mozilla-vpn-brand-name(case: "ins") }
-       *[other] se službou { -mozilla-vpn-brand-name }
-    }
+spotlight-public-wifi-vpn-primary-button = Ochraňte své soukromí s { -mozilla-vpn-brand-name(case: "ins") }
     .accesskey = s
 spotlight-public-wifi-vpn-link = Teď ne
     .accesskey = n
@@ -192,16 +189,6 @@ spotlight-total-cookie-protection-body = Úplná ochrana před cookies brání s
 spotlight-total-cookie-protection-expanded = { -brand-short-name } ochrání vaše cookies tak, že omezí jejich dostupnost pro konkrétní stránku, kterou prohlížíte, takže je sledovací prvky nemohou používat pro vaše sledování napříč stránkami. Vykoušením této funkce nám je pomůžete dále optimalizovat pro vás i všechny ostatní uživatele.
 spotlight-total-cookie-protection-primary-button = Zapnout úplnou ochranu před cookies
 spotlight-total-cookie-protection-secondary-button = Teď ne
-cfr-total-cookie-protection-header = Díky vám nabízí { -brand-short-name } více soukromí a bezpečí než kdy dříve
-# "Early access" for this feature rollout means it's a "feature preview" or
-# "soft launch". Only those who received it and accepted are shown this message.
-cfr-total-cookie-protection-body =
-    { -brand-short-name.gender ->
-        [masculine] Úplná ochrana před cookies je naší dosud nejsilnější ochranou soukromí – a je nyní výchozím nastavením pro všechny uživatele { -brand-short-name(case: "gen") }. Nezvládli bychom to bez účastníků našeho testovacího programu, jako jste vy. Děkujeme, že jste nám pomohli ve tvorbě lepšího a soukromějšího internetu.
-        [feminine] Úplná ochrana před cookies je naší dosud nejsilnější ochranou soukromí – a je nyní výchozím nastavením pro všechny uživatele { -brand-short-name(case: "gen") }. Nezvládli bychom to bez účastníků našeho testovacího programu, jako jste vy. Děkujeme, že jste nám pomohli ve tvorbě lepšího a soukromějšího internetu.
-        [neuter] Úplná ochrana před cookies je naší dosud nejsilnější ochranou soukromí – a je nyní výchozím nastavením pro všechny uživatele { -brand-short-name(case: "gen") }. Nezvládli bychom to bez účastníků našeho testovacího programu, jako jste vy. Děkujeme, že jste nám pomohli ve tvorbě lepšího a soukromějšího internetu.
-       *[other] Úplná ochrana před cookies je naší dosud nejsilnější ochranou soukromí – a je nyní výchozím nastavením pro všechny uživatele aplikace { -brand-short-name }. Nezvládli bychom to bez účastníků našeho testovacího programu, jako jste vy. Děkujeme, že jste nám pomohli ve tvorbě lepšího a soukromějšího internetu.
-    }
 
 ## Emotive Continuous Onboarding
 
@@ -243,18 +230,26 @@ mr2022-background-update-toast-secondary-button-label = Upozornit mě později
 
 ## Firefox View CFR
 
+firefoxview-cfr-primarybutton = Vyzkoušejte ho
+    .accesskey = t
 firefoxview-cfr-secondarybutton = Teď ne
     .accesskey = n
-firefoxview-cfr-header = Získejte zpět nedávno zavřené panely díky { -firefoxview-brand-name(case: "gen") }
-firefoxview-cfr-body = Navíc plynule přecházejte mezi zařízeními a přidejte si do prohlížeče nový barevný nádech.
 
 ## Firefox View Spotlight
 
 firefoxview-spotlight-promo-title = Přivítejte { -firefoxview-brand-name(case: "acc") }
 # “Poof” refers to the expression to convey when something or someone suddenly disappears, or in this case, reappears. For example, “Poof, it’s gone.”
-firefoxview-spotlight-promo-subtitle = Chcete zrovna ten panel otevřený v telefonu? Vezměte si ho. Potřebujete znovu tu stránku, co jste před chvílí navštívili? Hups, díky { -firefoxview-brand-name(case: "dat") } ji máte zpátky.
+firefoxview-spotlight-promo-subtitle = Chcete zrovna ten panel otevřený v telefonu? Vezměte si ho. Potřebujete znovu tu stránku, co jste před chvílí navštívili? Hups, díky { -firefoxview-brand-name(case: "dat", capitalization: "lower") } ji máte zpátky.
 firefoxview-spotlight-promo-primarybutton = Jak to funguje
 firefoxview-spotlight-promo-secondarybutton = Přeskočit
 
 ## Colorways expiry reminder CFR
+
+colorways-cfr-primarybutton = Zvolit baletu barev
+    .accesskey = Z
+
+## Cookie Banner Handling CFR
+
+
+## These strings are used in the Fox doodle Pin/set default spotlights
 

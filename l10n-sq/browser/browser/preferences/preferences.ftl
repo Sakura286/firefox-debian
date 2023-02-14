@@ -117,7 +117,7 @@ startup-restore-windows-and-tabs =
     .label = Hapni dritare dhe skeda të mëparshme
     .accesskey = H
 startup-restore-warn-on-quit =
-    .label = T’ju sinjalizojë kur dilni e mbyllni shfletuesin
+    .label = T’ju sinjalizojë, kur dilni e mbyllni shfletuesin
 disable-extension =
     .label = Çaktivizoje Zgjerimin
 tabs-group-header = Skeda
@@ -227,7 +227,7 @@ advanced-fonts =
     .label = Të mëtejshme…
     .accesskey = t
 # Zoom is a noun, and the message is used as header for a group of options
-preferences-zoom-header = Zoom
+preferences-zoom-header = Zmadhim/Zvogëlim
 preferences-default-zoom = Zoom parazgjedhje
     .accesskey = Z
 preferences-default-zoom-value =
@@ -240,7 +240,7 @@ choose-language-description = Zgjidhni gjuhën tuaj të parapëlqyer për shfaqj
 choose-button =
     .label = Zgjidhni…
     .accesskey = z
-choose-browser-language-description = Zgjidhni gjuhët e përdorura për shfaqje menush, mesazhesh, dhe njoftimesh nga { -brand-short-name }-i.
+choose-browser-language-description = Zgjidhni gjuhët e përdorura për shfaqje menush, mesazhesh dhe njoftimesh nga { -brand-short-name }-i.
 manage-browser-languages-button =
     .label = Caktoni Alternativa…
     .accesskey = C
@@ -426,7 +426,7 @@ performance-allow-hw-accel =
     .accesskey = u
 performance-limit-content-process-option = Kufi procesesh lënde
     .accesskey = P
-performance-limit-content-process-enabled-desc = Proceset shtesë për lëndën mund të përmirësojnë punimin kur përdoren shumë skeda njëherësh, por kështu do të përdoret më tepër kujtesë.
+performance-limit-content-process-enabled-desc = Proceset shtesë për lëndën mund të përmirësojnë punimin, kur përdoren shumë skeda njëherësh, por kështu do të përdoret më tepër kujtesë.
 performance-limit-content-process-blocked-desc = Ndryshimi i numrit të proceseve të lëndës është i mundur vetëm me { -brand-short-name }-in shumëprocesësh. <a data-l10n-name="learn-more">Mësoni se si të kontrolloni nëse mënyra shumëprocesëshe është e aktivizuar</a>
 # Variables:
 #   $num - default value of the `dom.ipc.processCount` pref.
@@ -452,7 +452,7 @@ browsing-use-cursor-navigation =
     .label = Përdor përherë taste kursori për lëvizje brenda faqesh
     .accesskey = u
 browsing-search-on-start-typing =
-    .label = Kërko për tekst kur niset të shtypet
+    .label = Kërko për tekst, kur niset të shtypet
     .accesskey = t
 browsing-picture-in-picture-toggle-enabled =
     .label = Aktivizoni kontrolle video për foto-në-foto
@@ -468,13 +468,13 @@ browsing-cfr-recommendations =
 browsing-cfr-features =
     .label = Rekomandim veçorish teksa shfletoni
     .accesskey = R
-browsing-cfr-recommendations-learn-more = Mësoni Më Tepër
+browsing-cfr-recommendations-learn-more = Mësoni më tepër
 
 ## General Section - Proxy
 
 network-settings-title = Rregullime Rrjeti
 network-proxy-connection-description = Formësoni se si lidhet në internet { -brand-short-name }-i.
-network-proxy-connection-learn-more = Mësoni Më Tepër
+network-proxy-connection-learn-more = Mësoni më tepër
 network-proxy-connection-settings =
     .label = Rregullime…
     .accesskey = R
@@ -482,7 +482,7 @@ network-proxy-connection-settings =
 ## Home Section
 
 home-new-windows-tabs-header = Dritare dhe Skeda të Reja
-home-new-windows-tabs-description2 = Zgjidhni çfarë shihni kur hapni faqen tuaj hyrëse, dritare të reja dhe skeda të reja.
+home-new-windows-tabs-description2 = Zgjidhni çfarë shihni, kur hapni faqen tuaj hyrëse, dritare të reja dhe skeda të reja.
 
 ## Home Section - Home Page Customization
 
@@ -575,7 +575,7 @@ home-prefs-sections-rows-option =
 
 search-bar-header = Shtyllë Kërkimesh
 search-bar-hidden =
-    .label = Përdoreni shtyllën e adresave për kërkime dhe lëvizje
+    .label = Përdorni shtyllën e adresave për kërkime dhe lëvizje
 search-bar-shown =
     .label = Shtoni te paneli shtyllë kërkimesh
 search-engine-default-header = Motor Parazgjedhje Kërkimesh
@@ -732,10 +732,10 @@ sync-choose-what-to-sync-dialog3 =
     .buttonlabelextra2 = Shkëputni…
     .buttonaccesskeyextra2 = u
 sync-engine-bookmarks =
-    .label = Faqerojtësit e Mi
+    .label = Faqerojtës
     .accesskey = F
 sync-engine-history =
-    .label = Historikun Tim
+    .label = Historik
     .accesskey = H
 sync-engine-tabs =
     .label = Skeda të hapura
@@ -754,12 +754,12 @@ sync-engine-creditcards =
     .tooltiptext = Emra, numra dhe data skadimi (vetëm për desktop)
     .accesskey = K
 sync-engine-addons =
-    .label = Shtesat e Mia
+    .label = Shtesa
     .tooltiptext = Zgjerime dhe tema për Firefox Desktop
     .accesskey = t
 sync-engine-settings =
     .label = Rregullime
-    .tooltiptext = Rregullime të Përgjithshme, Privatësie, dhe Sigurie që keni ndryshuar
+    .tooltiptext = Rregullime të Përgjithshme, Privatësie dhe Sigurie që keni ndryshuar
     .accesskey = R
 
 ## The device name controls.
@@ -861,11 +861,11 @@ history-remember-label = { -brand-short-name }-i
 history-remember-option-all =
     .label = Do ta mbajë mend historikun
 history-remember-option-never =
-    .label = Nuk do ta mbajë mend historikun
+    .label = S’do ta mbajë mend historikun
 history-remember-option-custom =
     .label = Do të përdorë rregullime vetjake për historikun
 history-remember-description = { -brand-short-name }-i do të mbajë mend historikun tuaj të shfletimeve, shkarkimeve, formularëve dhe kërkimeve.
-history-dontremember-description = { -brand-short-name }-i do të përdorë të njëjtat rregullime si të shfletimit privat, dhe nuk do të mbajë mend ndonjë historik, teksa shfletoni në Web.
+history-dontremember-description = { -brand-short-name }-i do të përdorë të njëjtat rregullime si të shfletimit privat dhe s’do të mbajë mend ndonjë historik, teksa shfletoni në Web.
 history-private-browsing-permanent =
     .label = Përdor përherë mënyrën shfletim privat
     .accesskey = v
@@ -988,7 +988,7 @@ content-blocking-private-windows = Lëndë gjurmimi në Dritare Private
 content-blocking-cross-site-cookies-in-all-windows = “Cross-site cookies” në krejt dritaret (përfshin cookies gjurmimi)
 content-blocking-cross-site-tracking-cookies = Cookies gjurmimi nga sajte në sajte
 content-blocking-all-cross-site-cookies-private-windows = “Cross-site cookies” në Dritare Private
-content-blocking-cross-site-tracking-cookies-plus-isolate = Cookie-t për gjurmim nga sajti në sajt, dhe izolo cookie-t e mbetura
+content-blocking-cross-site-tracking-cookies-plus-isolate = Cookie-t për gjurmim nga sajti në sajt dhe izolo cookie-t e mbetura
 content-blocking-social-media-trackers = Gjurmues prej mediash shoqërore
 content-blocking-all-cookies = Krejt cookie-t
 content-blocking-unvisited-cookies = Cookies nga sajte të pavizituar
@@ -1029,7 +1029,7 @@ content-blocking-cookies-label =
     .label = Cookies
     .accesskey = C
 content-blocking-expand-section =
-    .tooltiptext = Më tepër të dhëna
+    .tooltiptext = Më tepër hollësi
 # Cryptomining refers to using scripts on websites that can use a computer’s resources to mine cryptocurrency without a user’s knowledge.
 content-blocking-cryptominers-label =
     .label = Nxjerrës kriptomonedhash
@@ -1087,7 +1087,7 @@ permissions-block-popups-exceptions-button =
     .accesskey = P
     .searchkeywords = flluska
 permissions-addon-install-warning =
-    .label = Njofto kur sajte përpiqen të instalojnë shtesa
+    .label = Njofto, kur sajte përpiqen të instalojnë shtesa
     .accesskey = T
 permissions-addon-exceptions =
     .label = Përjashtime…
@@ -1161,7 +1161,7 @@ space-alert-under-5gb-message2 = <strong>{ -brand-short-name }-it po i mbarohet 
 ## Privacy Section - HTTPS-Only
 
 httpsonly-header = Mënyra Vetëm-HTTPS
-httpsonly-description = HTTPS-ja furnizon një lidhje të sigurt, të fshehtëzuar, mes { -brand-short-name }-it dhe sajtit që vizitoni. Shumica e sajteve e mbulojnë përdorimin e HTTPS-së, dhe nëse është aktivizuar mënyrë Vetëm-HTTPS, atëherë { -brand-short-name }-i do t’i kalojë krejt lidhjet nën mënyrën HTTPS.
+httpsonly-description = HTTPS-ja furnizon një lidhje të sigurt, të fshehtëzuar, mes { -brand-short-name }-it dhe sajtit që vizitoni. Shumica e sajteve e mbulojnë përdorimin e HTTPS-së dhe, nëse është aktivizuar mënyrë Vetëm-HTTPS, atëherë { -brand-short-name }-i do t’i kalojë krejt lidhjet nën mënyrën HTTPS.
 httpsonly-learn-more = Mësoni më tepër
 httpsonly-radio-enabled =
     .label = Aktivizoje Mënyrën Vetëm-HTTPS në krejt dritaret

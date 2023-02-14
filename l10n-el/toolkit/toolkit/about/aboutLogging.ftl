@@ -36,6 +36,8 @@ about-logging-info = Πληροφορίες:
 about-logging-log-modules-selection = Επιλογή μονάδας καταγραφής
 about-logging-new-log-modules = Νέες μονάδες καταγραφής:
 about-logging-logging-output-selection = Έξοδος καταγραφής
+about-logging-logging-to-file = Καταγραφή σε αρχείο
+about-logging-logging-to-profiler = Καταγραφή στο { -profiler-brand-name }
 about-logging-no-log-modules = Καμία
 about-logging-no-log-file = Κανένα
 
@@ -51,4 +53,5 @@ about-logging-error = Σφάλμα:
 ##   $v (String) - Variable value
 
 about-logging-invalid-output = Μη έγκυρη τιμή «{ $v }» για το κλειδί «{ $k }»
+about-logging-unknown-option = Άγνωστη επιλογή about:logging «{ $k }»
 about-logging-configured-via-url = Η επιλογή διαμορφώθηκε μέσω URL

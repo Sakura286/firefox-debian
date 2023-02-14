@@ -57,6 +57,29 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } usuarios
     }
 
+## Cookie Banner Handling Onboarding
+
+# Simplified version of the headline if the original text doesn't work
+# in your language: `See fewer cookie requests`.
+cfr-cookie-banner-handling-header = ¡Se acabaron los avisos de cookies!
+cfr-cookie-banner-handling-body = Permitir que { -brand-short-name } rechace automáticamente todas las solicitudes de avisos de cookies, cuando sea posible. De lo contrario, se aceptarán todas las cookies para descartar aún más avisos.
+cfr-cookie-banner-accept-button = Descartar solicitudes
+    .accesskey = D
+cfr-cookie-banner-reject-button = Ahora no
+    .accesskey = n
+cfr-cookie-banner-handling-header-variant-1 = Ver menos avisos emergentes de cookies
+cfr-cookie-banner-handling-body-variant-1 = Dejar que { -brand-short-name } responda automáticamente las ventanas emergentes de cookies para que pueda volver a navegar sin distracciones. { -brand-short-name } rechazará todas las solicitudes si es posible, o si no las aceptará todas.
+cfr-cookie-banner-accept-button-variant-1 = Descartar ventanas emergentes
+    .accesskey = D
+cfr-cookie-banner-reject-button-variant-1 = No, gracias
+    .accesskey = N
+cfr-cookie-banner-handling-header-variant-2 = Reducción de avisos de cookies
+cfr-cookie-banner-handling-body-variant-2 = ¿Permitir que { -brand-short-name } rechace la solicitud de consentimiento de cookies de un sitio si es posible o acepte el acceso de cookies cuando no sea posible?
+cfr-cookie-banner-accept-button-variant-2 = Permitir
+    .accesskey = P
+cfr-cookie-banner-reject-button-variant-2 = Ahora no
+    .accesskey = n
+
 ## Firefox Accounts Message
 
 cfr-doorhanger-bookmark-fxa-header = Sincronice sus marcadores esté donde esté.
@@ -155,10 +178,6 @@ spotlight-total-cookie-protection-body = La protección total contra las cookies
 spotlight-total-cookie-protection-expanded = { -brand-short-name } construye una valla alrededor de las cookies y las limita al sitio en el que se encuentra para que los rastreadores no puedan usarlas para seguirle. Con el acceso anticipado, ayudará a optimizar esta función para que podamos seguir construyendo una web mejor para todos.
 spotlight-total-cookie-protection-primary-button = Activar la protección total contra las cookies
 spotlight-total-cookie-protection-secondary-button = Ahora no
-cfr-total-cookie-protection-header = Gracias a usted, { -brand-short-name } es más privado y seguro que nunca
-# "Early access" for this feature rollout means it's a "feature preview" or
-# "soft launch". Only those who received it and accepted are shown this message.
-cfr-total-cookie-protection-body = La protección total contra cookies es nuestra protección de privacidad más robusta hasta la fecha y ahora es el ajuste predeterminado para los usuarios de { -brand-short-name }. No podríamos haberlo logrado sin participantes de acceso anticipado como usted. Por lo que le agradecemos su ayuda para crear un internet mejor y más privado.
 
 ## Emotive Continuous Onboarding
 
@@ -205,8 +224,6 @@ firefoxview-cfr-primarybutton = Inténtelo
     .accesskey = t
 firefoxview-cfr-secondarybutton = Ahora no
     .accesskey = n
-firefoxview-cfr-header = Recupere las pestañas cerradas recientemente con { -firefoxview-brand-name }
-firefoxview-cfr-body = Además, pase sin problemas de un dispositivo a otro y agregue un toque de color a tu navegador.
 firefoxview-cfr-header-v2 = Continúe rápidamente desde donde lo dejó.
 firefoxview-cfr-body-v2 = Recupere las pestañas cerradas recientemente y pase rápidamente entre dispositivos con { -firefoxview-brand-name }.
 
@@ -228,3 +245,31 @@ colorways-cfr-header-28days = Las combinaciones de colores de Independent Voices
 colorways-cfr-header-14days = Las combinaciones de colores de Independent Voices dejarán de estar disponibles en dos semanas
 colorways-cfr-header-7days = Las combinaciones de colores de Independent Voices dejarán de estar disponibles esta semana
 colorways-cfr-header-today = Las combinaciones de colores de Independent Voices dejarán de estar disponibles hoy
+
+## Cookie Banner Handling CFR
+
+# Alternate headline for localization: "See fewer cookie requests"
+cfr-cookiebanner-header = ¡Se acabaron los avisos de cookies!
+cfr-cookiebanner-body = Permitir que { -brand-short-name } rechace automáticamente todas las solicitudes de avisos de cookies cuando sea posible.
+cfr-cookiebanner-accept-button = Descartar avisos
+    .accesskey = D
+cfr-cookiebanner-reject-button = Ahora no
+    .accesskey = n
+cfr-cookiebanner-header-variant-1 = Ver menos avisos emergentes de cookies
+cfr-cookiebanner-body-variant-1 = Dejar que { -brand-short-name } responda automáticamente las ventanas emergentes de cookies para que pueda volver a navegar sin distracciones. { -brand-short-name } rechazará todas las solicitudes si es posible.
+cfr-cookiebanner-accept-button-variant-1 = Descartar emergentes
+    .accesskey = D
+cfr-cookiebanner-reject-button-variant-1 = No, gracias
+    .accesskey = N
+cfr-cookiebanner-header-variant-2 = Reducción de avisos de cookies
+cfr-cookiebanner-body-variant-2 = Reducir la cantidad de anuncios de cookies que ve al permitir que { -brand-short-name } rechace la solicitud de consentimiento de cookies de un sitio web, si es posible.
+cfr-cookiebanner-accept-button-variant-2 = Permitir
+    .accesskey = P
+cfr-cookiebanner-reject-button-variant-2 = Ahora no
+    .accesskey = n
+
+## These strings are used in the Fox doodle Pin/set default spotlights
+
+july-jam-headline = Siempre de tu parte
+july-jam-body = Cada mes, { -brand-short-name } bloquea un promedio de más de 3.000 rastreadores por usuario, lo que le brinda un acceso rápido y seguro a Internet.
+july-jam-set-default-primary = Abrir mis enlaces con { -brand-short-name }

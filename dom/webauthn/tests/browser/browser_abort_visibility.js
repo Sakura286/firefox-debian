@@ -7,6 +7,20 @@
 const TEST_URL =
   "https://example.com/browser/dom/webauthn/tests/browser/tab_webauthn_result.html";
 
+add_task(async function test_setup() {
+  return SpecialPowers.pushPrefEnv({
+    set: [
+      ["security.webauth.webauthn_enable_softtoken", false],
+      ["security.webauth.webauthn_enable_usbtoken", true],
+    ],
+  });
+});
+add_task(test_switch_tab);
+add_task(test_new_window_make);
+add_task(test_new_window_get);
+add_task(test_minimize_make);
+add_task(test_minimize_get);
+
 async function assertStatus(tab, expected) {
   let actual = await SpecialPowers.spawn(
     tab.linkedBrowser,
@@ -117,20 +131,9 @@ function startGetAssertionRequest(tab) {
   });
 }
 
-add_task(async function test_setup() {
-  await SpecialPowers.pushPrefEnv({
-    set: [
-      ["security.webauth.webauthn", true],
-      ["security.webauth.webauthn_enable_softtoken", false],
-      ["security.webauth.webauthn_enable_android_fido2", false],
-      ["security.webauth.webauthn_enable_usbtoken", true],
-    ],
-  });
-});
-
 // Test that MakeCredential() and GetAssertion() requests
 // are aborted when the current tab loses its focus.
-add_task(async function test_switch_tab() {
+async function test_switch_tab() {
   // Create a new tab for the MakeCredential() request.
   let tab_create = await BrowserTestUtils.openNewForegroundTab(
     gBrowser,
@@ -157,7 +160,7 @@ add_task(async function test_switch_tab() {
   // Close tabs.
   BrowserTestUtils.removeTab(tab_create);
   BrowserTestUtils.removeTab(tab_get);
-});
+}
 
 function waitForWindowActive(win, active) {
   return Promise.all([
@@ -166,7 +169,7 @@ function waitForWindowActive(win, active) {
   ]);
 }
 
-add_task(async function test_new_window_make() {
+async function test_new_window_make() {
   // Create a new tab for the MakeCredential() request.
   let tab = await BrowserTestUtils.openNewForegroundTab(gBrowser, TEST_URL);
 
@@ -186,9 +189,9 @@ add_task(async function test_new_window_make() {
 
   // Close tab.
   await BrowserTestUtils.removeTab(tab);
-});
+}
 
-add_task(async function test_new_window_get() {
+async function test_new_window_get() {
   // Create a new tab for the GetAssertion() request.
   let tab = await BrowserTestUtils.openNewForegroundTab(gBrowser, TEST_URL);
 
@@ -208,9 +211,9 @@ add_task(async function test_new_window_get() {
 
   // Close tab.
   BrowserTestUtils.removeTab(tab);
-});
+}
 
-add_task(async function test_minimize_make() {
+async function test_minimize_make() {
   // Minimizing windows doesn't supported in headless mode.
   if (Services.env.get("MOZ_HEADLESS")) {
     return;
@@ -238,9 +241,9 @@ add_task(async function test_minimize_make() {
   let windowBackPromise = waitForWindowActive(window, true);
   await BrowserTestUtils.closeWindow(win);
   await windowBackPromise;
-});
+}
 
-add_task(async function test_minimize_get() {
+async function test_minimize_get() {
   // Minimizing windows doesn't supported in headless mode.
   if (Services.env.get("MOZ_HEADLESS")) {
     return;
@@ -268,4 +271,4 @@ add_task(async function test_minimize_get() {
   let windowBackPromise = waitForWindowActive(window, true);
   await BrowserTestUtils.closeWindow(win);
   await windowBackPromise;
-});
+}

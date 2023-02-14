@@ -13,9 +13,14 @@ firefox-relay-get-reusable-masks-failed = Το { -relay-brand-name } δεν μπ
 
 ##
 
+firefox-relay-must-login-to-fxa = Πρέπει να συνδεθείτε στον { -fxaccount-brand-name(case: "acc", capitalization: "lower") } σας για να χρησιμοποιήσετε το { -relay-brand-name }.
 firefox-relay-get-unlimited-masks =
     .label = Διαχείριση μασκών
     .accesskey = Δ
+firefox-relay-opt-in-title = Προστασία διεύθυνσης email
+firefox-relay-opt-in-subtitle = Προσθήκη του { -relay-brand-name }
+firefox-relay-generate-mask-title = Προστασία διεύθυνσης email
+firefox-relay-generate-mask-subtitle = Δημιουργία μάσκας { -relay-brand-short-name }
 firefox-relay-opt-in-confirmation-enable =
     .label = Συνέχεια
     .accesskey = Σ

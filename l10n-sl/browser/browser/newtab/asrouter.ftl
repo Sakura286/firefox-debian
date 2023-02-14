@@ -61,6 +61,24 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } uporabnikov
     }
 
+## Cookie Banner Handling Onboarding
+
+# Simplified version of the headline if the original text doesn't work
+# in your language: `See fewer cookie requests`.
+cfr-cookie-banner-handling-header = Pasice s piškotki, izginite!
+cfr-cookie-banner-handling-body = Dovoli { -brand-short-name(sklon: "dajalnik") }, da samodejno zavrne vse zahteve za shranjevanje piškotkov, kadar je to mogoče. V nasprotnem primeru bo sprejel vse piškotke in zaprl pasico.
+cfr-cookie-banner-reject-button = Ne zdaj
+    .accesskey = N
+cfr-cookie-banner-handling-body-variant-1 = Naj { -brand-short-name } namesto vas odgovarja na zahteve za shranjevanje piškotkov, vam pa omogoči nemoteno brskanje. { -brand-short-name } bo poskušal zavrniti vse zahteve, če to ne bo mogoče, pa jih bo sprejel.
+cfr-cookie-banner-reject-button-variant-1 = Ne, hvala
+    .accesskey = N
+cfr-cookie-banner-handling-header-variant-2 = Zmanjšanje števila pasic s piškotki
+cfr-cookie-banner-handling-body-variant-2 = Dovolite { -brand-short-name(sklon: "dajalnik") }, da zavrača zahteve spletnih mest za shranjevanje piškotkov, če to ni mogoče, pa jih sprejme?
+cfr-cookie-banner-accept-button-variant-2 = Dovoli
+    .accesskey = D
+cfr-cookie-banner-reject-button-variant-2 = Ne zdaj
+    .accesskey = N
+
 ## Firefox Accounts Message
 
 cfr-doorhanger-bookmark-fxa-header = Sinhronizirajte zaznamke povsod.
@@ -162,10 +180,6 @@ spotlight-total-cookie-protection-body = Popolna zaščita pred piškotki prepre
 spotlight-total-cookie-protection-expanded = { -brand-short-name } ograjuje piškotke znotraj spletnega mesta, na katerem se nahajate, tako da jih sledilci ne morejo uporabiti, da bi vam sledili. Z zgodnjim dostopom boste pomagali izboljšati to zmogljivost, da bomo lahko še naprej gradili boljši splet za vse.
 spotlight-total-cookie-protection-primary-button = Vključi popolno zaščito pred piškotki
 spotlight-total-cookie-protection-secondary-button = Ne zdaj
-cfr-total-cookie-protection-header = Zahvaljujoč vam je { -brand-short-name } bolj zaseben in varen kot kdajkoli prej
-# "Early access" for this feature rollout means it's a "feature preview" or
-# "soft launch". Only those who received it and accepted are shown this message.
-cfr-total-cookie-protection-body = Popolna zaščita piškotkov je naša najmočnejša zaščita zasebnosti doslej – in je po novem privzeta nastavitev za vse uporabnike { -brand-short-name(sklon: "rodilnik") }. Tega ne bi zmogli brez udeležencev z zgodnjim dostopom, kot ste vi. Hvala, ker nam pomagate ustvarjati boljši in zasebnejši internet.
 
 ## Emotive Continuous Onboarding
 
@@ -212,9 +226,8 @@ firefoxview-cfr-primarybutton = Preizkusite ga
     .accesskey = P
 firefoxview-cfr-secondarybutton = Ne zdaj
     .accesskey = N
-firefoxview-cfr-header = Povrnite si nedavno zaprte zavihke s { -firefoxview-brand-name }
-firefoxview-cfr-body = Poleg tega brez težav preklapljajte med napravami in dodajte brskalniku kanček barve.
 firefoxview-cfr-header-v2 = Preprosto nadaljujte, kjer ste končali
+firefoxview-cfr-body-v2 = Obnovite nedavno zaprte zavihke in nemoteno preskakujte med napravami s { -firefoxview-brand-name }.
 
 ## Firefox View Spotlight
 
@@ -234,3 +247,24 @@ colorways-cfr-header-28days = Barvne kombinacije Neodvisni glasovi potečejo 16.
 colorways-cfr-header-14days = Barvne kombinacije Neodvisni glasovi potečejo čez dva tedna
 colorways-cfr-header-7days = Barvne kombinacije Neodvisni glasovi potečejo ta teden
 colorways-cfr-header-today = Barvne kombinacije Neodvisni glasovi potečejo danes
+
+## Cookie Banner Handling CFR
+
+# Alternate headline for localization: "See fewer cookie requests"
+cfr-cookiebanner-header = Pasice s piškotki, izginite!
+cfr-cookiebanner-reject-button = Ne zdaj
+    .accesskey = N
+cfr-cookiebanner-body-variant-1 = Naj { -brand-short-name } namesto vas odgovarja na zahteve za shranjevanje piškotkov, vam pa omogoči nemoteno brskanje. { -brand-short-name } bo poskušal zavrniti vse zahteve, če bo to mogoče.
+cfr-cookiebanner-reject-button-variant-1 = Ne, hvala
+    .accesskey = N
+cfr-cookiebanner-header-variant-2 = Zmanjšanje števila pasic s piškotki
+cfr-cookiebanner-accept-button-variant-2 = Dovoli
+    .accesskey = D
+cfr-cookiebanner-reject-button-variant-2 = Ne zdaj
+    .accesskey = N
+
+## These strings are used in the Fox doodle Pin/set default spotlights
+
+july-jam-headline = Stojimo vam ob strani
+july-jam-body = { -brand-short-name } vsak mesec v povprečju zavrne več kot 3000 sledilcev na uporabnika, s tem pa vam nudi varen in hiter dostop do najboljših mest na internetu.
+july-jam-set-default-primary = Odpiraj povezave v { -brand-short-name(sklon: "mestnik") }

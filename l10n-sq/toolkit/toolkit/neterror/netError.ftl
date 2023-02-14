@@ -38,7 +38,7 @@ neterror-error-reporting-automatic = Raportoni gabime si ky, që të ndihmoni { 
 neterror-generic-error = { -brand-short-name }-i, për ndonjë arsye, nuk mund ta ngarkojë këtë faqe.
 neterror-load-error-try-again = Sajti mund të jetë përkohësisht jashtë pune ose tepër i zënë. Riprovoni pas pak çastesh.
 neterror-load-error-connection = Nëse nuk arrini të ngarkoni qoftë edhe një faqe, kontrolloni lidhjen në rrjet për kompjuterin tuaj.
-neterror-load-error-firewall = Nëse kompjuteri apo rrjeti juaj mbrohet nga një "firewall" ose ndërmjetës, sigurohuni që { -brand-short-name }-it i është lejuar hyrja në Web.
+neterror-load-error-firewall = Nëse kompjuteri apo rrjeti juaj mbrohet nga një “firewall”, ose ndërmjetës, sigurohuni që { -brand-short-name }-it i është lejuar hyrja në Web.
 neterror-captive-portal = YouDuhet të bëni hyrjen në këtë rrjet, përpara se të hyni në Internet.
 # Variables:
 # $hostAndPath (String) - a suggested site (e.g. "www.example.com") that the user may have meant instead.
@@ -77,13 +77,13 @@ neterror-not-cached-try-again = Që ta rikërkoni dokumentin prej sajtit, klikon
 neterror-net-offline = Shtypni “Riprovoni” që të kalohet nën mënyrën në linjë dhe të ringarkohet faqja.
 neterror-proxy-resolve-failure-settings = Kontrolloni rregullimet për ndërmjetësin, për t'u siguruar që janë të sakta.
 neterror-proxy-resolve-failure-connection = Kontrolloni kompjuterin tuaj, për t'u siguruar që ka një lidhje rrjeti që punon.
-neterror-proxy-resolve-failure-firewall = Nëse kompjuteri apo rrjeti juaj mbrohet nga "firewall" apo ndërmjetës, sigurohuni që { -brand-short-name }-it i lejohet hyrja në Web.
+neterror-proxy-resolve-failure-firewall = Nëse kompjuteri apo rrjeti juaj mbrohet nga “firewall”, ose ndërmjetës, sigurohuni që { -brand-short-name }-it i lejohet hyrja në Web.
 neterror-proxy-connect-failure-settings = Kontrolloni rregullimet për ndërmjetësin, për t'u siguruar që janë të sakta.
 neterror-proxy-connect-failure-contact-admin = Lidhuni me përgjegjësin e rrjetit tuaj, për t'u siguruar që shërbyesi ndërmjetës po punon.
-neterror-content-encoding-error = Ju lutemi, lidhuni me të zotët e sajtit për t'u bërë të ditur këtë problem.
-neterror-unsafe-content-type = Ju lutemi, lidhuni me të zotët e sajtit për t'u bërë të ditur këtë problem.
+neterror-content-encoding-error = Ju lutemi, lidhuni me të zotët e sajtit, për t’u bërë të ditur këtë problem.
+neterror-unsafe-content-type = Ju lutemi, lidhuni me të zotët e sajtit për t’u bërë të ditur këtë problem.
 neterror-nss-failure-not-verified = Faqja që po provoni të shihni nuk shfaqet dot, ngaqë mirëfilltësia e të dhënave të marra nuk u vërtetua dot.
-neterror-nss-failure-contact-website = Ju lutemi, lidhuni me të zotët e sajtit për t'u bërë të ditur këtë problem.
+neterror-nss-failure-contact-website = Ju lutemi, lidhuni me të zotët e sajtit për t’u bërë të ditur këtë problem.
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-intro = { -brand-short-name }-i pikasi një kërcënim potencial sigurie dhe nuk vazhdoi për te <b>{ $hostname }</b>. Nëse e vizitoni këtë sajt, gjurmuesit mund të provojnë të vjedhin të dhëna tuajat të tilla si fjalëkalime, email-e, ose hollësi kartash krediti.
@@ -92,13 +92,13 @@ certerror-intro = { -brand-short-name }-i pikasi një kërcënim potencial sigur
 certerror-sts-intro = { -brand-short-name }-i pikasi një kërcënim potencial sigurie dhe nuk vazhdoi te <b>{ $hostname }</b>, ngaqë ky sajt lyp lidhje të sigurt.
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
-certerror-expired-cert-intro = { -brand-short-name }-i pikasi një problem dhe nuk vazhdoi te <b>{ $hostname }</b>. Ose sajti është i formësuar gabim, ose ora e kompjuterit tuaj është gabim.
+certerror-expired-cert-intro = { -brand-short-name }-i pikasi një problem dhe nuk vazhdoi te <b>{ $hostname }</b>. Ose sajti është i formësuar gabim, ose sahati i kompjuterit tuaj është gabim.
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 # $mitm (String) - The name of the software intercepting communications between you and the website (or “man in the middle”)
 certerror-mitm = <b>{ $hostname }</b> sipas shumicës së gjasave është sajt i parrezik, por s’u vendos dot një lidhje e sigurt. Ky problem shkaktohet nga <b>{ $mitm }</b>,që është ose software në kompjuterin tuaj, ose në rrjetin tuaj.
 neterror-corrupted-content-intro = Faqja që po rrekeni të shihni nuk mund të shfaqet, ngaqë u pikas një gabim në transmetimin e të dhënave.
-neterror-corrupted-content-contact-website = Ju lutemi, lidhuni me të zotët e sajtit që t'u njoftoni këtë problem.
+neterror-corrupted-content-contact-website = Ju lutemi, lidhuni me të zotët e sajtit që t’u njoftoni këtë problem.
 # Do not translate "SSL_ERROR_UNSUPPORTED_VERSION".
 neterror-sslv3-used = Të dhëna të mëtejshme: SSL_ERROR_UNSUPPORTED_VERSION
 # Variables:
@@ -109,20 +109,20 @@ neterror-inadequate-security-code = Kod gabimi: NS_ERROR_NET_INADEQUATE_SECURITY
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 # $now (Date) - The current datetime, to be formatted as a date
-neterror-clock-skew-error = Kompjuteri juaj mendon se është { DATETIME($now, dateStyle: "medium") }, gjë që pengon lidhjen e sigurt të { -brand-short-name }-it. Që të vizitoni <b>{ $hostname }</b>, përditësoni te rregullimet e sistemit tuaj orën e kompjuterin me datën, kohën dhe zonën e duhur kohore, dhe mandej rifreskoni <b>{ $hostname }</b>.
+neterror-clock-skew-error = Kompjuteri juaj mendon se është { DATETIME($now, dateStyle: "medium") }, gjë që pengon lidhjen e sigurt të { -brand-short-name }-it. Që të vizitoni <b>{ $hostname }</b>, përditësoni te rregullimet e sistemit tuaj sahatin e kompjuterin me datën, kohën dhe zonën e duhur kohore dhe mandej rifreskoni <b>{ $hostname }</b>.
 neterror-network-protocol-error-intro = Faqja që po rrekeni të shihni s'mund të shfaqet, ngaqë u pikas një gabim protokolli rrjeti.
-neterror-network-protocol-error-contact-website = Ju lutemi, lidhuni me të zotët e sajtit që t'u njoftoni këtë problem.
+neterror-network-protocol-error-contact-website = Ju lutemi, lidhuni me të zotët e sajtit që t’u njoftoni këtë problem.
 certerror-expired-cert-second-para = Gjasat janë që të ketë skaduar dëshmia e sajtit, gjë që e pengon lidhjen e sigurt të { -brand-short-name }-it. Nëse vizitoni këtë sajt, agresorët mund të rreken të vjedhin të dhëna të tilla si fjalëkalime, email-e, ose hollësi kartash krediti.
 certerror-expired-cert-sts-second-para = Gjasat janë që të ketë skaduar dëshmia e sajtit, gjë që e pengon lidhjen e sigurt të { -brand-short-name }-it.
 certerror-what-can-you-do-about-it-title = Ç’mund të bëni për të?
-certerror-unknown-issuer-what-can-you-do-about-it-website = Problemi ka shumë gjasa të jetë me sajtin, dhe s’bëni dot gjë për ta zgjidhur.
+certerror-unknown-issuer-what-can-you-do-about-it-website = Problemi ka shumë gjasa të jetë me sajtin dhe s’bëni dot gjë për ta zgjidhur.
 certerror-unknown-issuer-what-can-you-do-about-it-contact-admin = Nëse gjendeni nën një rrjet korporate ose përdorni software anti-virus, mund të lidheni për ndihmë me ekipin e asistencës. Mundeni edhe të njoftoni përgjegjësin e sajtit për problemin.
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 # $now (Date) - The current datetime, to be formatted as a date
-certerror-expired-cert-what-can-you-do-about-it-clock = Ora e kompjuterit tuaj është caktuar si { DATETIME($now, dateStyle: "medium") }. Sigurohuni që te rregullimet e sistemit për kompjuterin tuaj data, koha dhe zona kohore të jenë caktuar saktë dhe mandej rifreskoni <b>{ $hostname }</b>.
-certerror-expired-cert-what-can-you-do-about-it-contact-website = Nëse ora juaj është caktuar saktë, ka gjasa që sajti të jetë formësuar keq, dhe s’bëni dot gjë për ta zgjidhur problemin. Mundeni të njoftoni përgjegjësin e sajtit mbi problemin.
-certerror-bad-cert-domain-what-can-you-do-about-it = Gjasat janë që problemi të jetë i sajtit, dhe s’bëni dot gjë për ta zgjidhur. Mundeni të njoftoni përgjegjësin e sajtit mbi problemin.
+certerror-expired-cert-what-can-you-do-about-it-clock = Sahati i kompjuterit tuaj është ujdisur si { DATETIME($now, dateStyle: "medium") }. Sigurohuni që te rregullimet e sistemit për kompjuterin tuaj data, koha dhe zona kohore të jenë caktuar saktë dhe mandej rifreskoni <b>{ $hostname }</b>.
+certerror-expired-cert-what-can-you-do-about-it-contact-website = Nëse sahati juaj është ujdisur saktë, ka gjasa që sajti të jetë formësuar keq dhe s’bëni dot gjë për ta zgjidhur problemin. Mundeni të njoftoni përgjegjësin e sajtit mbi problemin.
+certerror-bad-cert-domain-what-can-you-do-about-it = Gjasat janë që problemi të jetë i sajtit dhe s’bëni dot gjë për ta zgjidhur. Mundeni të njoftoni përgjegjësin e sajtit mbi problemin.
 certerror-mitm-what-can-you-do-about-it-antivirus = Nëse software-i juaj antivirus përfshin një veçori që skanon lidhjet e fshehtëzuara (shpesh i quajtur “skanim web” ose “skanim https”), mund ta çaktivizoni këtë veçori. Nëse kjo nuk bën punë, mund ta hiqni dhe ta ri-instaloni software-in antivirus.
 certerror-mitm-what-can-you-do-about-it-corporate = Nëse gjendeni në një rrjet korporate, mund të lidheni me degën tuaj të TI-së.
 # Variables:
@@ -130,7 +130,7 @@ certerror-mitm-what-can-you-do-about-it-corporate = Nëse gjendeni në një rrje
 certerror-mitm-what-can-you-do-about-it-attack = Nëse nuk jeni i familjarizuar me <b>{ $mitm }</b>, atëherë ky mund të jetë një sulm dhe nuk duhet të vazhdoni për te sajti.
 # Variables:
 # $mitm (String) - The name of the software intercepting communications between you and the website (or “man in the middle”)
-certerror-mitm-what-can-you-do-about-it-attack-sts = Nëse nuk jeni i familjarizuar me <b>{ $mitm }</b>, atëherë ky mund të jetë një sulm, dhe s'bëni dot gjë për të hyrë te sajti.
+certerror-mitm-what-can-you-do-about-it-attack-sts = Nëse nuk jeni i familjarizuar me <b>{ $mitm }</b>, atëherë ky mund të jetë një sulm dhe s'bëni dot gjë për të hyrë te sajti.
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> përmban një rregull sigurie të quajtur HTTP Strict Transport Security (HSTS), që do të thotë se { -brand-short-name }-i mund të lidhet me të vetëm nën mënyrë të sigurt. S’shtoni dot një përjashtim për vizitimin e këtij sajti.

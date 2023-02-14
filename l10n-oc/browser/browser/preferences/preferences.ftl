@@ -403,7 +403,7 @@ update-setting-write-failure-title2 = Error en enregistrant los paramètres de m
 # The newlines between the main text and the line containing the path is
 # intentional so the path is easier to identify.
 update-setting-write-failure-message2 =
-    { -brand-short-name } a rencontrat una error e a pas enregistrat aquesta modificacion. Notatz que definir aqueste paramètre de mesa a jorn requerís la permission d’escriure sul fichièr çai-jos. Vosautres o un administrator sistèma podètz benlèu corregir aquò en donant al grop Users l’accès complet a aqueste fichièr.
+    { -brand-short-name } a rencontrat una error e a pas enregistrat aquesta modificacion. Notatz que definir aqueste paramètre de mesa a jorn requerís la permission d’escriure sul fichièr çai-jos. Vosautres o un administrator sistèma podètz benlèu corregir aquò en donant al grop Users l’accès complèt a aqueste fichièr.
     
     Escritura impossibla sul fichièr : { $path }
 update-in-progress-title = Actualizacion en cors
@@ -424,7 +424,7 @@ performance-settings-learn-more = Ne saber mai
 performance-allow-hw-accel =
     .label = Utilisar l'acceleracion grafica materiala se disponibla
     .accesskey = n
-performance-limit-content-process-option = Limita del procediment del contengut
+performance-limit-content-process-option = Limit del procediment del contengut
     .accesskey = L
 performance-limit-content-process-enabled-desc = De procediments de contengut suplementaris pòdon melhorar las performanças en utilizant d'onglets multiples, pasmens aquò utiliza mai de memòria.
 performance-limit-content-process-blocked-desc = Modificar lo nombre de procediments de contenguts es possible sonque amb la version multiprocediment de { -brand-short-name }. <a data-l10n-name="learn-more">Aprendre a verificar se de multiprocediments son activats</a>
@@ -437,13 +437,13 @@ performance-default-content-process-count =
 
 browsing-title = Navegacion
 browsing-use-autoscroll =
-    .label = Utilizar lo desfilament automatic
+    .label = Utilizar lo defilament automatic
     .accesskey = a
 browsing-use-smooth-scrolling =
-    .label = Utilizar lo desfilament doç
+    .label = Utilizar lo defilament doç
     .accesskey = d
 browsing-gtk-use-non-overlay-scrollbars =
-    .label = Totjorn afichar las barras de desfilaments
+    .label = Totjorn afichar las barras de defilaments
     .accesskey = o
 browsing-use-onscreen-keyboard =
     .label = Mostrar un clavièr tactil quand es necessari
@@ -918,6 +918,8 @@ sitedata-option-block-unvisited =
     .label = Cookies de sites pas visitats
 sitedata-option-block-all-third-party =
     .label = Totes los cookies tèrces (pòt arribar qu’unes sites quitan de foncionar)
+sitedata-option-block-all-cross-site-cookies =
+    .label = Totes los cookies intersites (unes sites pòdon quitar de foncionar)
 sitedata-option-block-all =
     .label = Totes los cookies (pòt arribar qu’unes sites quitan de foncionar)
 sitedata-clear =
@@ -997,6 +999,7 @@ content-blocking-all-cookies = Totes los cookies
 content-blocking-unvisited-cookies = Cookies dels sites pas visitats
 content-blocking-all-windows-tracking-content = Contengut utilizat per pistar totas las fenèstras
 content-blocking-all-third-party-cookies = Totes los cookies tèrces
+content-blocking-all-cross-site-cookies = Totes los cookies intersites
 content-blocking-cryptominers = Minaires de criptomonedas
 content-blocking-fingerprinters = Generadors d’emprentas numericas
 # "Test pilot" is used as a verb. Possible alternatives:

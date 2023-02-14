@@ -498,7 +498,7 @@ home-mode-choice-default =
 home-mode-choice-default-fx =
     .label = { -firefox-home-brand-name } (sjálfgefið)
 home-mode-choice-custom =
-    .label = Sérsniðin URL…
+    .label = Sérsniðin vefslóð…
 home-mode-choice-blank =
     .label = Tóm síða
 home-homepage-custom-url =
@@ -523,7 +523,7 @@ choose-bookmark =
 home-prefs-content-header = Efni á upphafssíðu Firefox
 home-prefs-content-description = Veldu hvaða efni þú vilt sjá á upphafssíðu Firefox.
 home-prefs-content-header2 = { -firefox-home-brand-name } efni
-home-prefs-content-description2 = Veldu hvaða efni þú vilt á { -firefox-home-brand-name } skjánum þínum.
+home-prefs-content-description2 = Veldu hvaða efni þú vilt á '{ -firefox-home-brand-name }'-skjánum þínum.
 home-prefs-search-header =
     .label = Vefleit
 home-prefs-shortcuts-header =
@@ -573,11 +573,11 @@ home-prefs-sections-rows-option =
 
 ## Search Section
 
-search-bar-header = Leitarslá
+search-bar-header = Leitarstika
 search-bar-hidden =
     .label = Nota veffangastikuna fyrir leit og flakk
 search-bar-shown =
-    .label = Bæta við leitarslá í verkfæraslá
+    .label = Bæta leitarstiku í verkfærastikuna
 search-engine-default-header = Sjálfgefin leitarvél
 search-engine-default-desc-2 = Þetta er sjálfgefna leitarvélin þín í veffangastikunni og leitarstikunni. Þú getur skipt um þetta hvenær sem er.
 search-engine-default-private-desc-2 = Velja aðra sjálfgefna leitarvél eingöngu fyrir huliðsglugga
@@ -918,6 +918,8 @@ sitedata-option-block-unvisited =
     .label = Vefkökur frá óheimsóttum vefsvæðum
 sitedata-option-block-all-third-party =
     .label = Allar vefkökur frá þriðja aðila (getur valdið því að vefsvæði hrynji)
+sitedata-option-block-all-cross-site-cookies =
+    .label = Allar milli-vefja vefkökur (geta valdið því að vefsíður hrynji)
 sitedata-option-block-all =
     .label = Allar vefkökur (mun valda því að vefsvæði hrynji)
 sitedata-clear =
@@ -997,6 +999,7 @@ content-blocking-all-cookies = Allar vefkökur
 content-blocking-unvisited-cookies = Vefkökur frá óheimsóttum vefsíðum
 content-blocking-all-windows-tracking-content = Rakningu efnis í öllum gluggum
 content-blocking-all-third-party-cookies = Allar vefkökur þriðja aðila
+content-blocking-all-cross-site-cookies = Allar milli-vefja vefkökur
 content-blocking-cryptominers = Rafmynt grafarar
 content-blocking-fingerprinters = Fingraför
 # "Test pilot" is used as a verb. Possible alternatives:
@@ -1098,7 +1101,7 @@ permissions-addon-exceptions =
 
 ## Privacy Section - Data Collection
 
-collection-header = Gagnasöfnun { -brand-short-name } og notkun
+collection-header = Söfnun og notkun gagna í { -brand-short-name }
 collection-description = Við reynum alltaf að bjóða upp á valkosti og söfnum aðeins þeim upplýsingum sem við þurfum til að endurbæta { -brand-short-name } fyrir alla. Við spyrjum alltaf um leyfi áður en við söfnum persónulegum upplýsingum.
 collection-privacy-notice = Meðferð persónuupplýsinga
 collection-health-report-telemetry-disabled = Þú leyfir { -vendor-short-name } ekki lengur að safna tækni- og samskiptagögnum. Öllum fyrri gögnum verður eytt innan 30 daga.

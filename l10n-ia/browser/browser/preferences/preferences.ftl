@@ -918,6 +918,8 @@ sitedata-option-block-unvisited =
     .label = Cookies de sitos web non visitate
 sitedata-option-block-all-third-party =
     .label = Tote le cookies de tertios (pote impedir alcun sitos web de functionar)
+sitedata-option-block-all-cross-site-cookies =
+    .label = Tote le cookies inter-sitos (pote causar que le sitos web collabe)
 sitedata-option-block-all =
     .label = Tote le cookies (impedira alcun sitos web de functionar)
 sitedata-clear =
@@ -997,6 +999,7 @@ content-blocking-all-cookies = Tote le cookies
 content-blocking-unvisited-cookies = Cookie de sitos web non visitate
 content-blocking-all-windows-tracking-content = Contento de traciamento in tote le fenestras
 content-blocking-all-third-party-cookies = Tote le cookies de tertios
+content-blocking-all-cross-site-cookies = Tote le cookies inter sitos
 content-blocking-cryptominers = Cryptominatores
 content-blocking-fingerprinters = Dactylogrammatores
 # "Test pilot" is used as a verb. Possible alternatives:

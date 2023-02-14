@@ -7,6 +7,8 @@ about-logins-page-title = Логины и пароли
 login-filter =
     .placeholder = Поиск логинов
 create-login-button = Создать новый логин
+create-new-login-button =
+    .title = Создать новый логин
 fxaccounts-sign-in-text = Получайте доступ к своим паролям на других устройствах
 fxaccounts-sign-in-sync-button = Войдите для синхронизации
 fxaccounts-avatar-button =
@@ -87,12 +89,12 @@ login-item-origin =
 login-item-username-label = Имя пользователя
 about-logins-login-item-username =
     .placeholder = (нет имени пользователя)
-login-item-copy-username-button-text = Копировать
+login-item-copy-username-button-text = Скопировать
 login-item-copied-username-button-text = Скопировано!
 login-item-password-label = Пароль
 login-item-password-reveal-checkbox =
     .aria-label = Показать пароль
-login-item-copy-password-button-text = Копировать
+login-item-copy-password-button-text = Скопировать
 login-item-copied-password-button-text = Скопировано!
 login-item-save-changes-button = Сохранить изменения
 login-item-save-new-button = Сохранить
@@ -100,6 +102,15 @@ login-item-cancel-button = Отмена
 login-item-time-changed = Последнее изменение: { DATETIME($timeChanged, day: "numeric", month: "long", year: "numeric") }
 login-item-time-created = Создан: { DATETIME($timeCreated, day: "numeric", month: "long", year: "numeric") }
 login-item-time-used = Последнее использование: { DATETIME($timeUsed, day: "numeric", month: "long", year: "numeric") }
+
+## The date is displayed in a timeline showing the password evolution.
+## A label is displayed under the date to describe the type of change.
+## (e.g. updated, created, etc.)
+
+login-item-timeline-point-date = { DATETIME($datetime, day: "numeric", month: "short", year: "numeric") }
+login-item-timeline-action-created = Создан
+login-item-timeline-action-updated = Обновлён
+login-item-timeline-action-used = Использован
 
 ## OS Authentication dialog
 

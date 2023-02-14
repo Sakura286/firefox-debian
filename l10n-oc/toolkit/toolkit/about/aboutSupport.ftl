@@ -82,7 +82,7 @@ show-dir-label =
     { PLATFORM() ->
         [macos] Mostrar dins lo Finder
         [windows] Dobrir lo dossièr
-       *[other] Dobrir lo dossièr correspondent
+       *[other] Dobrir lo repertòri
     }
 environment-variables-title = Variablas d’environament
 environment-variables-name = Nom
@@ -351,7 +351,7 @@ async-pan-zoom = Zoom/Panoramic asincròns
 apz-none = pas cap
 wheel-enabled = entrada rodeta activada
 touch-enabled = entrada tactila activada
-drag-enabled = limpada de barra de desfilament activada
+drag-enabled = limpada de barra de defilament activada
 keyboard-enabled = clavièr activat
 autoscroll-enabled = desfialament automatic activat
 zooming-enabled = zoom doç al det activat

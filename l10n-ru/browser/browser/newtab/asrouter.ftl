@@ -59,6 +59,29 @@ cfr-doorhanger-extension-total-users =
        *[many] { $total } пользователей
     }
 
+## Cookie Banner Handling Onboarding
+
+# Simplified version of the headline if the original text doesn't work
+# in your language: `See fewer cookie requests`.
+cfr-cookie-banner-handling-header = Уберите уведомления о куках!
+cfr-cookie-banner-handling-body = Разрешить { -brand-short-name } автоматически отклонять все запросы уведомлений о куках, когда это возможно. В противном случае будут приняты все куки, чтобы отклонить ещё больше уведомлений.
+cfr-cookie-banner-accept-button = Отклонять запросы
+    .accesskey = к
+cfr-cookie-banner-reject-button = Не сейчас
+    .accesskey = е
+cfr-cookie-banner-handling-header-variant-1 = Уменьшите число уведомлений о куках
+cfr-cookie-banner-handling-body-variant-1 = Разрешите { -brand-short-name } автоматически отвечать на уведомления о куках, чтобы не отвлекаться на них при работе в Интернете. { -brand-short-name } будет отклонять все запросы, если это возможно, или принимать все запросы в обратном случае.
+cfr-cookie-banner-accept-button-variant-1 = Скрывать уведомления
+    .accesskey = ы
+cfr-cookie-banner-reject-button-variant-1 = Нет, спасибо
+    .accesskey = е
+cfr-cookie-banner-handling-header-variant-2 = Уменьшите число уведомлений о куках
+cfr-cookie-banner-handling-body-variant-2 = Разрешить { -brand-short-name } отклонять запрос согласия сайта на использование кук, если это возможно, или разрешать доступ к кукам, когда это невозможно?
+cfr-cookie-banner-accept-button-variant-2 = Разрешить
+    .accesskey = з
+cfr-cookie-banner-reject-button-variant-2 = Не сейчас
+    .accesskey = е
+
 ## Firefox Accounts Message
 
 cfr-doorhanger-bookmark-fxa-header = Синхронизируйте свои закладки, где бы вы ни находились.
@@ -159,10 +182,6 @@ spotlight-total-cookie-protection-body = Полная защита от кук �
 spotlight-total-cookie-protection-expanded = { -brand-short-name } огораживает куки, ограничивая их только сайтом, на котором вы находитесь, чтобы трекеры не могли использовать их для слежки за вами. Благодаря раннему доступу вы помогаете оптимизировать эту функцию, чтобы мы продолжали создавать лучший Интернет для всех и каждого.
 spotlight-total-cookie-protection-primary-button = Включить Полную защиту от кук
 spotlight-total-cookie-protection-secondary-button = Не сейчас
-cfr-total-cookie-protection-header = Благодаря вам, { -brand-short-name } стал более приватным и безопасным, чем когда-либо.
-# "Early access" for this feature rollout means it's a "feature preview" or
-# "soft launch". Only those who received it and accepted are shown this message.
-cfr-total-cookie-protection-body = Полная защита от кук — это наше самое надёжное средство защиты приватности, и теперь оно по умолчанию включено для пользователей { -brand-short-name } во всём мире. Мы не смогли бы сделать это без таких как вы — участников раннего доступа. Спасибо за помощь в создании лучшего и более приватного Интернета.
 
 ## Emotive Continuous Onboarding
 
@@ -209,8 +228,6 @@ firefoxview-cfr-primarybutton = Попробовать его
     .accesskey = б
 firefoxview-cfr-secondarybutton = Не сейчас
     .accesskey = е
-firefoxview-cfr-header = Верните недавно закрытые вкладки с помощью { -firefoxview-brand-name }
-firefoxview-cfr-body = Кроме того, вы можете легко переключаться между устройствами и добавить ярких красок в свой браузер.
 firefoxview-cfr-header-v2 = Быстро вернитесь к месту, где остановились
 firefoxview-cfr-body-v2 = Верните недавно закрытые вкладки, а также легко переключайтесь между устройствами с помощью { -firefoxview-brand-name }.
 
@@ -232,3 +249,31 @@ colorways-cfr-header-28days = Срок действия расцветок не�
 colorways-cfr-header-14days = Срок действия расцветок независимых голосов истекает через две недели
 colorways-cfr-header-7days = Срок действия расцветок независимых голосов истекает на этой неделе
 colorways-cfr-header-today = Сегодня истекает срок действия расцветок независимых голосов
+
+## Cookie Banner Handling CFR
+
+# Alternate headline for localization: "See fewer cookie requests"
+cfr-cookiebanner-header = Уберите уведомления о куках!
+cfr-cookiebanner-body = Разрешить { -brand-short-name } по возможности автоматически отклонять все запросы показа уведомлений о куках.
+cfr-cookiebanner-accept-button = Скрывать уведомления
+    .accesskey = ы
+cfr-cookiebanner-reject-button = Не сейчас
+    .accesskey = е
+cfr-cookiebanner-header-variant-1 = Уменьшите число уведомлений о куках
+cfr-cookiebanner-body-variant-1 = Разрешите { -brand-short-name } автоматически отвечать на уведомления о куках, чтобы не отвлекаться на них при просмотре сети. { -brand-short-name } будет отклонять все запросы, если это возможно.
+cfr-cookiebanner-accept-button-variant-1 = Скрывать уведомления
+    .accesskey = ы
+cfr-cookiebanner-reject-button-variant-1 = Нет, спасибо
+    .accesskey = е
+cfr-cookiebanner-header-variant-2 = Уменьшите число уведомлений о куках
+cfr-cookiebanner-body-variant-2 = Уменьшите число показов уведомлений о куках, разрешив { -brand-short-name } по возможности отклонять запросы сайтов на согласие установки кук.
+cfr-cookiebanner-accept-button-variant-2 = Разрешить
+    .accesskey = а
+cfr-cookiebanner-reject-button-variant-2 = Не сейчас
+    .accesskey = е
+
+## These strings are used in the Fox doodle Pin/set default spotlights
+
+july-jam-headline = Мы заботимся о вас
+july-jam-body = Каждый месяц { -brand-short-name } блокирует в среднем более 3000 трекеров для каждого пользователя, предоставляя вам безопасный и быстрый доступ к хорошему Интернету.
+july-jam-set-default-primary = Открывать мои ссылки с помощью { -brand-short-name }

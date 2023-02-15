@@ -55,6 +55,29 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } ผู้ใช้
     }
 
+## Cookie Banner Handling Onboarding
+
+# Simplified version of the headline if the original text doesn't work
+# in your language: `See fewer cookie requests`.
+cfr-cookie-banner-handling-header = เอาแบนเนอร์คุกกี้ออกไปให้พ้น!
+cfr-cookie-banner-handling-body = อนุญาตให้ { -brand-short-name } ปฏิเสธคำขอแบนเนอร์คุกกี้ทั้งหมดโดยอัตโนมัติเมื่อเป็นไปได้ ไม่เช่นนั้นคุกกี้ทั้งหมดจะถูกยอมรับเพื่อปิดแบนเนอร์คุกกี้เพิ่มมากขึ้น
+cfr-cookie-banner-accept-button = ปิดคำขอ
+    .accesskey = ป
+cfr-cookie-banner-reject-button = ไม่ใช่ตอนนี้
+    .accesskey = ม
+cfr-cookie-banner-handling-header-variant-1 = เห็นป๊อปอัปคุกกี้น้อยลง
+cfr-cookie-banner-handling-body-variant-1 = ให้ { -brand-short-name } ตอบป๊อปอัปคุกกี้ให้คุณโดยอัตโนมัติเพื่อให้คุณท่องเว็บได้โดยปราศจากสิ่งรบกวน { -brand-short-name } จะปฏิเสธคำขอทั้งหมดเมื่อเป็นไปได้ หรือยอมรับทั้งหมดเมื่อเป็นไปไม่ได้
+cfr-cookie-banner-accept-button-variant-1 = ปิดป๊อปอัป
+    .accesskey = ป
+cfr-cookie-banner-reject-button-variant-1 = ไม่ ขอบคุณ
+    .accesskey = ม
+cfr-cookie-banner-handling-header-variant-2 = การลดแบนเนอร์คุกกี้
+cfr-cookie-banner-handling-body-variant-2 = อนุญาตให้ { -brand-short-name } ปฏิเสธคำขอยินยอมคุกกี้ของไซต์เมื่อเป็นไปได้ หรือยอมรับการเข้าถึงคุกกี้เมื่อเป็นไปไม่ได้หรือไม่?
+cfr-cookie-banner-accept-button-variant-2 = อนุญาต
+    .accesskey = อ
+cfr-cookie-banner-reject-button-variant-2 = ไม่ใช่ตอนนี้
+    .accesskey = ม
+
 ## Firefox Accounts Message
 
 cfr-doorhanger-bookmark-fxa-header = ซิงค์ที่คั่นหน้าของคุณได้ทุกที่
@@ -153,10 +176,6 @@ spotlight-total-cookie-protection-body = การป้องกันคุก
 spotlight-total-cookie-protection-expanded = { -brand-short-name } จะสร้างรั้วกั้นคุกกี้ต่าง ๆ โดยจำกัดเฉพาะไซต์ที่คุณใช้ เพื่อไม่ให้ตัวติดตามใช้คุกกี้ติดตามคุณได้ คุณสามารถเข้าถึงคุณลักษณะนี้ล่วงหน้าเพื่อช่วยปรับปรุงให้เราสร้างเว็บที่ดีขึ้นสำหรับทุกคนได้
 spotlight-total-cookie-protection-primary-button = เปิดการป้องกันคุกกี้ทั้งหมด
 spotlight-total-cookie-protection-secondary-button = ไม่ใช่ตอนนี้
-cfr-total-cookie-protection-header = ขอขอบคุณที่เป็นส่วนหนึ่งที่ทำให้ { -brand-short-name } เป็นส่วนตัวและปลอดภัยขึ้นกว่าเดิม
-# "Early access" for this feature rollout means it's a "feature preview" or
-# "soft launch". Only those who received it and accepted are shown this message.
-cfr-total-cookie-protection-body = การป้องกันคุกกี้ทั้งหมดคือการปกป้องความเป็นส่วนตัวที่แข็งแกร่งที่สุดของเรา และได้ถูกกำหนดเป็นการตั้งค่าเริ่มต้นสำหรับผู้ใช้ { -brand-short-name } ทุกที่ในขณะนี้ เราไม่อาจทำสิ่งนี้ได้หากไม่มีผู้เข้าร่วมที่ได้สิทธิ์เข้าถึงก่อนเปิดตัวเช่นคุณ จึงขอขอบคุณที่ช่วยเราสร้างอินเทอร์เน็ตที่ดีและเป็นส่วนตัวมากขึ้น
 
 ## Emotive Continuous Onboarding
 
@@ -203,8 +222,6 @@ firefoxview-cfr-primarybutton = ลองดู
     .accesskey = ล
 firefoxview-cfr-secondarybutton = ไม่ใช่ตอนนี้
     .accesskey = ม
-firefoxview-cfr-header = นำแท็บที่ปิดไปล่าสุดกลับมาด้วย { -firefoxview-brand-name }
-firefoxview-cfr-body = รวมทั้งสลับไปมาระหว่างอุปกรณ์ได้อย่างราบรื่นและเพิ่มสีสันให้กับเบราว์เซอร์ของคุณ
 firefoxview-cfr-header-v2 = ทำต่อจากจุดที่คุณค้างไว้อย่างรวดเร็ว
 firefoxview-cfr-body-v2 = นำแท็บที่ปิดไปล่าสุดกลับมา รวมทั้งสลับไปมาระหว่างอุปกรณ์ได้อย่างราบรื่นด้วย { -firefoxview-brand-name }
 
@@ -226,3 +243,31 @@ colorways-cfr-header-28days = ชุดรูปแบบสี “เสีย�
 colorways-cfr-header-14days = ชุดรูปแบบสี “เสียงแห่งอิสระ” หมดเขตในอีกสองสัปดาห์นี้
 colorways-cfr-header-7days = ชุดรูปแบบสี “เสียงแห่งอิสระ” หมดเขตสัปดาห์นี้
 colorways-cfr-header-today = ชุดรูปแบบสี “เสียงแห่งอิสระ” หมดเขตวันนี้
+
+## Cookie Banner Handling CFR
+
+# Alternate headline for localization: "See fewer cookie requests"
+cfr-cookiebanner-header = เอาแบนเนอร์คุกกี้ออกไปให้พ้น!
+cfr-cookiebanner-body = ให้ { -brand-short-name } ปฏิเสธคำขอแบนเนอร์คุกกี้ทั้งหมดโดยอัตโนมัติเมื่อเป็นไปได้
+cfr-cookiebanner-accept-button = ปิดแบนเนอร์
+    .accesskey = ป
+cfr-cookiebanner-reject-button = ไม่ใช่ตอนนี้
+    .accesskey = ม
+cfr-cookiebanner-header-variant-1 = เห็นป๊อปอัปคุกกี้น้อยลง
+cfr-cookiebanner-body-variant-1 = ให้ { -brand-short-name } ตอบป๊อปอัปคุกกี้ให้คุณโดยอัตโนมัติเพื่อให้คุณท่องเว็บได้โดยปราศจากสิ่งรบกวน { -brand-short-name } จะปฏิเสธคำขอทั้งหมดเมื่อเป็นไปได้
+cfr-cookiebanner-accept-button-variant-1 = ปิดป๊อปอัป
+    .accesskey = ป
+cfr-cookiebanner-reject-button-variant-1 = ไม่ ขอบคุณ
+    .accesskey = ม
+cfr-cookiebanner-header-variant-2 = การลดแบนเนอร์คุกกี้
+cfr-cookiebanner-body-variant-2 = ลดจำนวนแบนเนอร์คุกกี้ที่คุณเห็นโดยให้ { -brand-short-name } ปฏิเสธคำขอยินยอมคุกกี้ของเว็บไซต์หากเป็นไปได้
+cfr-cookiebanner-accept-button-variant-2 = อนุญาต
+    .accesskey = อ
+cfr-cookiebanner-reject-button-variant-2 = ไม่ใช่ตอนนี้
+    .accesskey = ม
+
+## These strings are used in the Fox doodle Pin/set default spotlights
+
+july-jam-headline = เราปกป้องคุณอย่างครอบคลุม
+july-jam-body = ทุกเดือน { -brand-short-name } ปิดกั้นตัวติดตามเฉลี่ย 3,000+ ตัวต่อผู้ใช้หนึ่งคน ทำให้คุณเข้าถึงอินเทอร์เน็ตที่ดีได้อย่างปลอดภัยและรวดเร็ว
+july-jam-set-default-primary = เปิดลิงก์ของฉันด้วย { -brand-short-name }

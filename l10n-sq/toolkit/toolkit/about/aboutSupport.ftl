@@ -4,7 +4,7 @@
 
 page-title = Të dhëna Diagnostikimi
 page-subtitle =
-    Kjo faqe përmban të dhëna teknike që mund të jenë të dobishme kur përpiqeni
+    Kjo faqe përmban të dhëna teknike që mund të jenë të dobishme, kur përpiqeni
     të zgjidhni një problem. Nëse po shihni për përgjigje për pyetje të rëndomta
     rreth { -brand-short-name }-it, shihni te <a data-l10n-name="support-link">sajti ynë i asistencës</a>.
 crashes-title = Njoftime Vithisjesh
@@ -22,7 +22,6 @@ security-software-title = Software Sigurie
 security-software-type = Lloj
 security-software-name = Emër
 security-software-antivirus = Antivirus
-security-software-antispyware = Antispyware
 security-software-firewall = Firewall
 features-title = Veçori { -brand-short-name }-i
 features-name = Emër
@@ -58,9 +57,6 @@ app-basics-build-config = Formësim Montimi
 app-basics-user-agent = Agjent Përdoruesi
 app-basics-os = OS
 app-basics-os-theme = Temë OS-i
-# Rosetta is Apple's translation process to run apps containing x86_64
-# instructions on Apple Silicon. This should remain in English.
-app-basics-rosetta = Rosetta Translated
 app-basics-memory-use = Përdorim Kujtese
 app-basics-performance = Punim
 app-basics-service-workers = Service Workers të Regjistruar
@@ -125,12 +121,12 @@ place-database-stats-size-perc = Madhësi (%)
 place-database-stats-efficiency-perc = Efikasitet (%)
 place-database-integrity = Integritet
 place-database-verify-integrity = Verifikoni Integritetin
-a11y-title = Përdorshmëri
+a11y-title = Përdorim nga persona me aftësi të kufizuara
 a11y-activated = E aktivizuar
-a11y-force-disabled = Parandaloje Përdorshmërinë
+a11y-force-disabled = Parandalo Përdorim Nga Persona Me Aftësi të Kufizuara
 library-version-title = Versione Librarish
 copy-text-to-clipboard-label = Kopjoje tekstin te e papastra
-copy-raw-data-to-clipboard-label = Kopjo të dhëna të papërpunuara te e papastra
+copy-raw-data-to-clipboard-label = Kopjo te e papastra të dhëna të papërpunuara
 sandbox-title = Bankëprovë
 sandbox-sys-call-log-title = Thirrje Sistemi të Hedhura Poshtë
 sandbox-sys-call-index = #
@@ -141,7 +137,7 @@ sandbox-sys-call-proc-type = Lloj Procesi
 sandbox-sys-call-number = Syscall
 sandbox-sys-call-args = Argumente
 troubleshoot-mode-title = Diagnostikoni probleme
-restart-in-troubleshoot-mode-label = Mënyrë Diagnostikim…
+restart-in-troubleshoot-mode-label = Mënyra Diagnostikim…
 clear-startup-cache-title = Provoni spastrimin e fshehtinës së nisjes
 clear-startup-cache-label = Spastroni fshehtinë nisjeje…
 startup-cache-dialog-title2 = Të riniset { -brand-short-name }-i për të spastruar fshehtinën e nisjes?
@@ -319,7 +315,7 @@ startup-cache-disk-cache-path = Shteg Fshehtine Disku
 startup-cache-ignore-disk-cache = Shpërfill Fshehtinë Disku
 startup-cache-found-disk-cache-on-init = U gjet Fshehtinë Disku në Init
 startup-cache-wrote-to-disk-cache = U shkrua në Fshehtinë Disku
-launcher-process-status-0 = E aktivizuar
+launcher-process-status-0 = I aktivizuar
 launcher-process-status-1 = Çaktivizuar për shkak dështimesh
 launcher-process-status-2 = Çaktivizuar forcërisht
 launcher-process-status-unknown = Gjendje e panjohur
@@ -366,7 +362,7 @@ policies-error = Gabim
 support-printing-title = Po shtypet
 support-printing-troubleshoot = Diagnostikim
 support-printing-clear-settings-button = Spastro rregullimet e ruajtura për shtypjet
-support-printing-modified-settings = U ndryshuan rregullime shtypjeje
+support-printing-modified-settings = Rregullime shtypjeje të ndryshuara
 support-printing-prefs-name = Emër
 support-printing-prefs-value = Vlerë
 

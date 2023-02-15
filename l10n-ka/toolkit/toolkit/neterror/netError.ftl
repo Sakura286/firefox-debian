@@ -27,6 +27,7 @@ neterror-try-again-button = სცადეთ ხელახლა
 neterror-add-exception-button = ყოველთვის განაგრძობს ამ საიტზე
 neterror-settings-button = DNS-პარამეტრების შეცვლა
 neterror-view-certificate-link = სერტიფიკატის ნახვა
+neterror-disable-native-feedback-warning = ყოველთვის გაგრძელება
 
 ##
 
@@ -61,6 +62,15 @@ neterror-dns-not-found-trr-offline = არ გაქვთ ინტერნ�
 neterror-dns-not-found-trr-unknown-host = მისამართს ამ ვებსაიტისთვის ვერ ნახულობს { $trrDomain }.
 neterror-dns-not-found-trr-server-problem = ხარვეზებით მუშაობს { $trrDomain }.
 neterror-dns-not-found-trr-unknown-problem = მოულოდნელი შეცდომა.
+
+## Native fallback specific messages
+## Variables:
+##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
+
+neterror-dns-not-found-native-fallback-reason = { -brand-short-name } ვერ ახერხებს თქვენი მოთხოვნის დაცვას ამ საიტის მისამართისთვის ჩვენი სანდო DNS-გადამყვანით. აი, რატომ:
+neterror-dns-not-found-native-fallback-attackers = შეგიძლიათ, განაგრძოთ დაუცველი DNS-გადამყვანის გამოყენება. თუმცაღა გარეშე პირებს ალბათ მაინც შეეძლებათ იხილონ, რომელ გვერდებს ეწვევით ან გადაგამისამართონ არასანდო საიტზე.
+neterror-dns-not-found-native-fallback-heuristic = DNS-თან HTTPS-კავშირი გათიშულია თქვენს ქსელში.
+neterror-dns-not-found-native-fallback-not-confirmed = { $trrDomain }-თან კავშირი ჯერ არაა მზად.
 
 ##
 

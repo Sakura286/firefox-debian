@@ -27,6 +27,14 @@ return-to-amo-add-theme-label = Přidat motiv vzhledu
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
+mr1-return-to-amo-subtitle =
+    { -brand-short-name.gender ->
+        [masculine] Přivítejte { -brand-short-name(case: "acc") }
+        [feminine] Přivítejte { -brand-short-name(case: "acc") }
+        [neuter] Přivítejte { -brand-short-name(case: "acc") }
+       *[other] Přivítejte aplikaci { -brand-short-name }
+    }
+mr1-return-to-amo-add-extension-label = Přidat doplněk { $addon-name }
 
 ## Multistage onboarding strings (about:welcome pages)
 
@@ -356,9 +364,22 @@ mr2022-onboarding-welcome-pin-header = Objevte úžasný internet
 
 ## MR2022 Existing User Pin Firefox Screen Strings
 
+# Title used on multistage onboarding page for existing users when Firefox is not pinned
+mr2022-onboarding-existing-pin-header =
+    { -brand-product-name.case-status ->
+        [with-cases] Děkujeme, že máte rádi { -brand-product-name(case: "acc") }
+       *[no-cases] Děkujeme, že máte rádi aplikaci { -brand-product-name }
+    }
 
 ## MR2022 New User Set Default screen strings
 
+mr2022-onboarding-set-default-primary-button-label =
+    { -brand-short-name.gender ->
+        [masculine] Nastavit { -brand-short-name(case: "acc") } jako výchozí prohlížeč
+        [feminine] Nastavit { -brand-short-name(case: "acc") } jako výchozí prohlížeč
+        [neuter] Nastavit { -brand-short-name(case: "acc") } jako výchozí prohlížeč
+       *[other] Nastavit aplikaci { -brand-short-name } jako výchozí prohlížeč
+    }
 
 ## MR2022 Get Started screen strings.
 ## These strings will be used on the welcome page
@@ -435,25 +456,19 @@ mr2022-onboarding-colorway-description-innovator = <b>Inovátor:</b> Všude vid�
 
 mr2022-onboarding-mobile-download-title = Přecházejte mezi notebookem a telefonem
 mr2022-onboarding-mobile-download-subtitle =
-    { -brand-short-name.gender ->
-        [masculine] Vezměte si panely z jednoho zařízení a pokračujte na jiném tam, kde jste skončili. Navíc můžete synchronizovat své záložky a hesla kdekoli, kde používáte { -brand-product-name(case: "acc") }.
-        [feminine] Vezměte si panely z jednoho zařízení a pokračujte na jiném tam, kde jste skončili. Navíc můžete synchronizovat své záložky a hesla kdekoli, kde používáte { -brand-product-name(case: "acc") }.
-        [neuter] Vezměte si panely z jednoho zařízení a pokračujte na jiném tam, kde jste skončili. Navíc můžete synchronizovat své záložky a hesla kdekoli, kde používáte { -brand-product-name(case: "acc") }.
-       *[other] Vezměte si panely z jednoho zařízení a pokračujte na jiném tam, kde jste skončili. Navíc můžete synchronizovat své záložky a hesla kdekoli, kde používáte aplikaci { -brand-product-name }.
+    { -brand-short-name.case-status ->
+        [with-cases] Vezměte si panely z jednoho zařízení a pokračujte na jiném tam, kde jste skončili. Navíc můžete synchronizovat své záložky a hesla kdekoli, kde používáte { -brand-product-name(case: "acc") }.
+       *[no-cases] Vezměte si panely z jednoho zařízení a pokračujte na jiném tam, kde jste skončili. Navíc můžete synchronizovat své záložky a hesla kdekoli, kde používáte aplikaci { -brand-product-name }.
     }
 mr2022-onboarding-mobile-download-cta-text =
-    { -brand-short-name.gender ->
-        [masculine] Naskenujte QR kód a získejte { -brand-product-name(case: "acc") } pro mobily nebo si <a data-l10n-name="download-label">pošlete odkaz ke stažení</a>.
-        [feminine] Naskenujte QR kód a získejte { -brand-product-name(case: "acc") } pro mobily nebo si <a data-l10n-name="download-label">pošlete odkaz ke stažení</a>.
-        [neuter] Naskenujte QR kód a získejte { -brand-product-name(case: "acc") } pro mobily nebo si <a data-l10n-name="download-label">pošlete odkaz ke stažení</a>.
-       *[other] Naskenujte QR kód a získejte aplikaci { -brand-product-name } pro mobily nebo si <a data-l10n-name="download-label">pošlete odkaz ke stažení</a>.
+    { -brand-short-name.case-status ->
+        [with-cases] Naskenujte QR kód a získejte { -brand-product-name(case: "acc") } pro mobily nebo si <a data-l10n-name="download-label">pošlete odkaz ke stažení</a>.
+       *[no-cases] Naskenujte QR kód a získejte aplikaci { -brand-product-name } pro mobily nebo si <a data-l10n-name="download-label">pošlete odkaz ke stažení</a>.
     }
 mr2022-onboarding-no-mobile-download-cta-text =
-    { -brand-short-name.gender ->
-        [masculine] Naskenujte QR kód a získejte { -brand-product-name(case: "acc") } pro mobily.
-        [feminine] Naskenujte QR kód a získejte { -brand-product-name(case: "acc") } pro mobily.
-        [neuter] Naskenujte QR kód a získejte { -brand-product-name(case: "acc") } pro mobily.
-       *[other] Naskenujte QR kód a získejte aplikaci { -brand-product-name } pro mobily.
+    { -brand-short-name.case-status ->
+        [with-cases] Naskenujte QR kód a získejte { -brand-product-name(case: "acc") } pro mobily.
+       *[no-cases] Naskenujte QR kód a získejte aplikaci { -brand-product-name } pro mobily.
     }
 
 ## MR2022 Upgrade Dialog screens
@@ -463,6 +478,8 @@ mr2022-upgrade-onboarding-pin-private-window-subtitle = Žádné uložené cooki
 
 ## MR2022 Privacy Segmentation screen strings
 
+mr2022-onboarding-privacy-segmentation-title = Vždy respektujeme vaše soukromí
+mr2022-onboarding-privacy-segmentation-button-secondary-label = Zobrazit podrobnosti
 
 ## MR2022 Multistage Gratitude screen strings
 
@@ -479,6 +496,14 @@ mr2022-onboarding-gratitude-secondary-button-label = Začít prohlížet
 
 ## Onboarding spotlight for infrequent users
 
+onboarding-infrequent-import-title = Ciťte se jako doma
+onboarding-infrequent-import-primary-button =
+    { -brand-short-name.gender ->
+        [masculine] Importovat do { -brand-short-name(case: "gen") }
+        [feminine] Importovat do { -brand-short-name(case: "gen") }
+        [neuter] Importovat do { -brand-short-name(case: "gen") }
+       *[other] Importovat do aplikace { -brand-short-name }
+    }
 
 ## MR2022 Illustration alt tags
 ## Descriptive tags for illustrations used by screen readers and other assistive tech

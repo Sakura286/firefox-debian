@@ -57,7 +57,7 @@ detail-private-browsing-label = Xhiroje në Dritare Private
 # Some add-ons may elect to not run in private windows by setting incognito: not_allowed in the manifest.  This
 # cannot be overridden by the user.
 detail-private-disallowed-label = Nuk Lejohet në Dritare Private
-detail-private-disallowed-description2 = Ky zgjerim nuk punon nën shfletim privat. <a data-l10n-name="learn-more">Mësoni më tepër</label>
+detail-private-disallowed-description2 = Ky zgjerim nuk punon nën shfletim privat. <a data-l10n-name="learn-more">Mësoni më tepër</a>
 # Some special add-ons are privileged, run in private windows automatically, and this permission can't be revoked
 detail-private-required-label = Lyp Hyrje në Dritare Private
 detail-private-required-description2 = Ky zgjerim ka hyrje te veprimtaritë tuaja internetore, teksa gjendeni nën shfletim privat. <a data-l10n-name="learn-more">Mësoni më tepër</a>
@@ -111,7 +111,7 @@ legacy-extensions =
 legacy-extensions-description = Këto zgjerime nuk i plotësojnë standardet e tanishme të { -brand-short-name }-it, ndaj janë çaktivizuar. <label data-l10n-name="legacy-learn-more">Mësoni mbi ndryshimet te shtesat</label>
 private-browsing-description2 =
     Në { -brand-short-name } po ndryshon mënyra se si funksionojnë zgjerimet nën shfletim privat. Çfarëdo zgjerimi i ri që shtoni te
-    { -brand-short-name } s’do të xhirohet në Dritare Private, si parazgjedhje. Veç në e lejofshi te rregullimet, zgjerimi s’do të funksionojë, teksa gjendeni nën shfletim privat, dhe s’do të mund të përdorë veprimtaritë tuaja internetore të atyshme. Këtë ndryshim e kemi bërë për ta mbajtur privat shfletimin tuaj privat.
+    { -brand-short-name } s’do të xhirohet në Dritare Private, si parazgjedhje. Veç në e lejofshi te rregullimet, zgjerimi s’do të funksionojë, teksa gjendeni nën shfletim privat dhe s’do të mund të përdorë veprimtaritë tuaja internetore të atyshme. Këtë ndryshim e kemi bërë për ta mbajtur privat shfletimin tuaj privat.
     <label data-l10n-name="private-browsing-learn-more">Mësoni si të administroni rregullime zgjerimi.</label>
 addon-category-discover = Rekomandime
 addon-category-discover-title =
@@ -236,7 +236,7 @@ header-back-button =
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
 discopane-intro =
-    Zgjerimet dhe temat janë si aplikacione për shfletuesin tuaj, dhe ju lejojnë
+    Zgjerimet dhe temat janë si aplikacione për shfletuesin tuaj dhe ju lejojnë
     të mbroni fjalëkalimet, të shkarkoni video, të gjeni pazare me leverdi,
     të bllokoni reklama bezdisëse, të ndryshoni pamjen e shfletuesit tuaj, etj.
     Këta programe të vegjël software shpesh krijohen nga një palë e tretë.
@@ -287,7 +287,7 @@ preferences-addon-button =
 details-addon-button = Hollësi
 release-notes-addon-button = Shënime Versioni
 permissions-addon-button = Leje
-extension-enabled-heading = E aktivizuar
+extension-enabled-heading = I aktivizuar
 extension-disabled-heading = E çaktivizuar
 theme-enabled-heading = E aktivizuar
 theme-disabled-heading = E çaktivizuar
@@ -416,11 +416,11 @@ addon-page-options-button =
 details-notification-incompatible = { $name } është e papërputhshme me { -brand-short-name } { $version }.
 details-notification-incompatible-link = Më Tepër Hollësi
 details-notification-unsigned-and-disabled = { $name } s’u verifikua dot për përdorim te { -brand-short-name } dhe u çaktivizua.
-details-notification-unsigned-and-disabled-link = Më Tepër të Dhëna
+details-notification-unsigned-and-disabled-link = Më Tepër Hollësi
 details-notification-unsigned = { $name } s’u verifikua dot për përdorim te { -brand-short-name }. Vazhdoni, por me kujdes.
-details-notification-unsigned-link = Më Tepër të Dhëna
+details-notification-unsigned-link = Më Tepër Hollësi
 details-notification-blocked = { $name } është çaktivizuar për shkak problemesh sigurie ose qëndrueshmërie.
-details-notification-blocked-link = Më Tepër të Dhëna
+details-notification-blocked-link = Më Tepër Hollësi
 details-notification-softblocked = { $name } njihet si shkaktare problemesh sigurie ose qëndrueshmërie.
-details-notification-softblocked-link = Më Tepër të Dhëna
+details-notification-softblocked-link = Më Tepër Hollësi
 details-notification-gmp-pending = { $name } do të instalohet pas pak.

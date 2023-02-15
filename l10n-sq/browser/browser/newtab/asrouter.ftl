@@ -57,6 +57,29 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } përdorues
     }
 
+## Cookie Banner Handling Onboarding
+
+# Simplified version of the headline if the original text doesn't work
+# in your language: `See fewer cookie requests`.
+cfr-cookie-banner-handling-header = Lamtumirë banderola cookie-sh!
+cfr-cookie-banner-handling-body = Lejojeni { -brand-short-name }-in të hedhë poshtë vetvetiu krejt kërkesat nga banderola cookiesh, kur është e mundur. Përndryshe, krejt cookie-t do të pranohen, për të hedhur tej edhe më tepër banderola.
+cfr-cookie-banner-accept-button = Hidhe Poshtë Kërkesën
+    .accesskey = H
+cfr-cookie-banner-reject-button = Jo Tani
+    .accesskey = J
+cfr-cookie-banner-handling-header-variant-1 = Shihni më pak flluska cookie-sh
+cfr-cookie-banner-handling-body-variant-1 = Lejojeni { -brand-short-name }-i t’u përgjigjet vetvetiu për ju flluskave për cookie, që të mund t’i ktheheni shfletimit pa shpërqendrim. { -brand-short-name }-i do të hedhë poshtë krejt kërkesat, kur është e mundur, ose pranojë të tëra, nëse s’është e mundur.
+cfr-cookie-banner-accept-button-variant-1 = Hidh tej Flluska
+    .accesskey = t
+cfr-cookie-banner-reject-button-variant-1 = Jo, faleminderit
+    .accesskey = J
+cfr-cookie-banner-handling-header-variant-2 = Reduktim Banderolash Për Cookie-t
+cfr-cookie-banner-handling-body-variant-2 = Të lejohet { -brand-short-name } të hedhë poshtë kërkesa pranimi cookie-sh nga një sajt, nëse është e mundur, apo të pranohen cookies kur s’është e mundur?
+cfr-cookie-banner-accept-button-variant-2 = Lejoje
+    .accesskey = L
+cfr-cookie-banner-reject-button-variant-2 = Jo tani
+    .accesskey = J
+
 ## Firefox Accounts Message
 
 cfr-doorhanger-bookmark-fxa-header = Njëkohësoni faqerojtësit tuaj kudo.
@@ -155,10 +178,6 @@ spotlight-total-cookie-protection-body = Mbrojtja Tërësore Nga Cookie-t i ndal
 spotlight-total-cookie-protection-expanded = { -brand-short-name }-i thur një gardh përreth cookie-ve, duke i kufizuar te sajti ku gjendeni, që kështu gjurmuesit s’mund t’i përdorin për t’ju ndjekur. Duke e provuar që herët, do të ndihmoni të optimizohet kjo veçori, që kështu të mund të vazhdojmë të ndërtojmë një internet më të mirë për këdo.
 spotlight-total-cookie-protection-primary-button = Aktivizo Mbrojtje Tërësore Nga Cookie-t
 spotlight-total-cookie-protection-secondary-button = Jo tani
-cfr-total-cookie-protection-header = Falë jush, { -brand-short-name }-i është më privat dhe më i sigurt se kurrë
-# "Early access" for this feature rollout means it's a "feature preview" or
-# "soft launch". Only those who received it and accepted are shown this message.
-cfr-total-cookie-protection-body = Mbrojtje Tërësore nga Cookie-t është mbrojtja jonë më e fuqishme ndonjëherë e privatësisë – dhe tanimë është një rregullim parazgjedhje për përdorues të { -brand-short-name }-i kudo. S’do ta kishim arritur pa pjesëmarrës të hershëm si ju në testim. Ndaj ju falënderojmë që na ndihmoni të krijojmë një internet më të mirë, më privat.
 
 ## Emotive Continuous Onboarding
 
@@ -205,8 +224,6 @@ firefoxview-cfr-primarybutton = Provojeni
     .accesskey = P
 firefoxview-cfr-secondarybutton = Jo tani
     .accesskey = J
-firefoxview-cfr-header = Rimerrni skeda të mbyllura së fundi, me { -firefoxview-brand-name }
-firefoxview-cfr-body = Plus kaloni si pa u kuptuar nga një pajisje në tjetrën, si dhe shtojini shfletuesit tuaj një stërkalë ngjyrimi.
 firefoxview-cfr-header-v2 = Vazhdoni pa humbur kohë atje ku e latë
 firefoxview-cfr-body-v2 = Rikthehuni te skeda të mbyllura së fundi, plus hidhuni rrjedhshëm sa në një pajisje në një tjetër, me { -firefoxview-brand-name }.
 
@@ -228,3 +245,31 @@ colorways-cfr-header-28days = Ngjyrimi “Zëra të Pavarur”  skadon më 16 ja
 colorways-cfr-header-14days = Ngjyrimi “Zëra të Pavarur”  skadon pas dy javësh
 colorways-cfr-header-7days = Ngjyrimi “Zëra të Pavarur”  skadon pas këtë javë
 colorways-cfr-header-today = Ngjyrimi “Zëra të Pavarur”  skadon sot
+
+## Cookie Banner Handling CFR
+
+# Alternate headline for localization: "See fewer cookie requests"
+cfr-cookiebanner-header = Lamtumirë banderola cookie-sh!
+cfr-cookiebanner-body = Lejojeni { -brand-short-name }-in të hedhë poshtë automatikisht krejt kërkesat për banderola cookie-sh, kur është e mundur.
+cfr-cookiebanner-accept-button = Hidh Tej Banderola
+    .accesskey = H
+cfr-cookiebanner-reject-button = Jo Tani
+    .accesskey = J
+cfr-cookiebanner-header-variant-1 = Shihni më pak flluska cookie-sh
+cfr-cookiebanner-body-variant-1 = Lejojeni { -brand-short-name }-i t’u përgjigjet vetvetiu për ju flluskave për cookie, që të mund t’i ktheheni shfletimit pa shpërqendrim. { -brand-short-name }-i do të hedhë poshtë krejt kërkesat, kur është e mundur.
+cfr-cookiebanner-accept-button-variant-1 = Hidh tej Flluska
+    .accesskey = H
+cfr-cookiebanner-reject-button-variant-1 = Jo, Faleminderit
+    .accesskey = J
+cfr-cookiebanner-header-variant-2 = Reduktim Banderolash Për Cookie-t
+cfr-cookiebanner-body-variant-2 = Reduktoni sasinë e banderolave që shihni për “cookies”, duke e lejuar { -brand-short-name }-in të hedhë poshtë një kërkesë pranimi cookie-sh nga një sajt, nëse është e mundur.
+cfr-cookiebanner-accept-button-variant-2 = Lejoje
+    .accesskey = L
+cfr-cookiebanner-reject-button-variant-2 = Jo Tani
+    .accesskey = J
+
+## These strings are used in the Fox doodle Pin/set default spotlights
+
+july-jam-headline = Mendojmë ne për ju
+july-jam-body = Çdo muaj { -brand-short-name }-i bllokon mesatarisht mbi 3 mijë gjurmues për përdorues, duke ju dhënë përdorim të parrezik, të shpejtë të internetit të mbarë.
+july-jam-set-default-primary = Hapi lidhjet e mia me { -brand-short-name }

@@ -21,6 +21,7 @@
 
 # This is the title of the page
 about-logging-title = Wo protokolowanju
+about-logging-page-title = Protokolowanski zrjadowak
 about-logging-current-log-file = Aktualna protokolowa dataja:
 about-logging-current-log-modules = Aktualne protokolowe module:
 about-logging-new-log-file = Nowa protokolowa dataja:
@@ -33,17 +34,22 @@ about-logging-set-log-modules = Protokolowe module postajić
 about-logging-start-logging = Protokolowanje započeć
 about-logging-stop-logging = Protokolowanje skónčić
 about-logging-info = Info:
-about-logging-log-modules-selection = Wuběr protokoloweho modula
+about-logging-log-modules-selection = Wuběr protokolowych modulow
 about-logging-new-log-modules = Nowe protokolowe module:
 about-logging-logging-output-selection = Wudaće protokolowanja
+about-logging-logging-to-file = Do dataje protokolować
+about-logging-logging-to-profiler = Do { -profiler-brand-name } protokolować
 about-logging-no-log-modules = Žadyn
 about-logging-no-log-file = Žadyn
+about-logging-logging-preset-selector-text = Přednastajenje za protokolowanje:
 
 ## Logging presets
 
 about-logging-preset-networking-label = Syć
+about-logging-preset-networking-description = Module za diagnosticěrowanje syćowych problemow protokolować
 about-logging-preset-media-playback-label = Wothraće medijow
 about-logging-preset-custom-label = Swójski
+about-logging-preset-custom-description = Protokolowe module manuelnje wubrane
 # Error handling
 about-logging-error = Zmylk:
 
@@ -52,3 +58,8 @@ about-logging-error = Zmylk:
 ##   $v (String) - Variable value
 
 about-logging-invalid-output = Njepłaćiwa hódnota “{ $v }“ za kluč “{ $k }“
+about-logging-unknown-logging-preset = Njeznate protokolowanske přednastajenje „{ $v }“
+about-logging-unknown-profiler-preset = Njeznate profilerowe přednastajenje „{ $v }“
+about-logging-unknown-option = Njeznate nastajenje about:logging „{ $k }“
+about-logging-configuration-url-ignored = Konfiguraciski URL ignorowany
+about-logging-configured-via-url = Přez URL skonfigurowane nastajenje

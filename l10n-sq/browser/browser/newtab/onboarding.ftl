@@ -124,7 +124,7 @@ mr2-onboarding-colorway-label-soft = I butë
 mr2-onboarding-colorway-label-balanced = I baraspeshuar
 # "Bold" is used in the sense of bravery or courage, not in the sense of
 # emphasized text.
-mr2-onboarding-colorway-label-bold = I guximshëm
+mr2-onboarding-colorway-label-bold = Guximtar
 # Automatic theme uses operating system color settings
 mr2-onboarding-theme-label-auto = Auto
 # This string will be used for Default theme
@@ -258,8 +258,8 @@ fx100-thank-you-hero-text =
 fx100-thank-you-subtitle = Është hedhja jonë e njëqindtë në qarkullim! Faleminderit që na ndihmoni të ndërtojmë një internet më të mirë, më të shëndetshëm.
 fx100-thank-you-pin-primary-button-label =
     { PLATFORM() ->
-        [macos] Mbaje { -brand-short-name } në Panel
-       *[other] Fiksoje { -brand-short-name } te paneli
+        [macos] Mbaje { -brand-short-name }-in në Panel
+       *[other] Fiksoje { -brand-short-name }-in te paneli
     }
 fx100-upgrade-thanks-header = 100 Falënderime
 # Message shown with a start-browsing button. Emphasis <em> should be for "you"
@@ -282,7 +282,7 @@ mr2022-onboarding-welcome-pin-subtitle = Niseni { -brand-short-name }-in prej ng
 mr2022-onboarding-pin-primary-button-label =
     { PLATFORM() ->
         [macos] Mbaje { -brand-short-name }-in në Panel
-       *[other] Fiksoje { -brand-short-name } te paneli
+       *[other] Fiksoje { -brand-short-name }-in te paneli
     }
 # Subtitle will be used when user already has Firefox pinned, but
 # has not set it as their default browser.
@@ -323,7 +323,7 @@ mr2022-onboarding-get-started-primary-button-label = Ujdiseni brenda pak sekonda
 
 mr2022-onboarding-import-header = Ujdisje e shpejtë si rrufe
 mr2022-onboarding-import-subtitle = Ujdiseni { -brand-short-name }-in si e doni. Shtoni faqerojtësit tuaj, fjalëkalimet, etj prej shfletuesit tuaj të mëparshëm.
-mr2022-onboarding-import-primary-button-label-no-attribution = Importoni prej shfletuesi të mëparshëm
+mr2022-onboarding-import-primary-button-label-no-attribution = Importo prej shfletuesi të mëparshëm
 
 ## If your language uses grammatical genders, in the description for the
 ## colorway feel free to switch from "You are a X. You…" (e.g. "You are a
@@ -338,7 +338,7 @@ mr2022-onboarding-colorway-label-default = Parazgjedhje
 mr2022-onboarding-colorway-tooltip-default2 =
     .title = Ngjyra të tanishme { -brand-short-name }
 mr2022-onboarding-colorway-description-default = <b>Përdor ngjyrat e mia { -brand-short-name } të tanishme.</b>
-mr2022-onboarding-colorway-label-playmaker = Playmaker
+mr2022-onboarding-colorway-label-playmaker = Mesfushor
 mr2022-onboarding-colorway-tooltip-playmaker2 =
     .title = Playmaker (e kuqe)
 mr2022-onboarding-colorway-description-playmaker = <b>Jeni një mesfushor.</b> Krijoni mundësi që të fitohet dhe ndihmoni këdo përreth jush të ngrenë cilësinë e lojës.

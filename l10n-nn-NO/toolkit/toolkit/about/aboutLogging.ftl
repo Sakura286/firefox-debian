@@ -21,6 +21,7 @@
 
 # This is the title of the page
 about-logging-title = Om logging
+about-logging-page-title = Logghandsamar
 about-logging-current-log-file = Gjeldande loggfil
 about-logging-current-log-modules = Gjeldande loggmodular:
 about-logging-new-log-file = Ny loggfil:
@@ -32,14 +33,23 @@ about-logging-set-log-modules = Vel loggmodular
 about-logging-start-logging = Start loggføring
 about-logging-stop-logging = Stopp loggføring
 about-logging-info = Info:
+about-logging-log-modules-selection = Loggmodulval
+about-logging-new-log-modules = Nye loggmodular
+about-logging-logging-output-selection = Loggresultat
+about-logging-logging-to-file = Loggar til ei fil
 about-logging-logging-to-profiler = Loggar til { -profiler-brand-name }
 about-logging-no-log-modules = Ingen
 about-logging-no-log-file = Ingen
+about-logging-logging-preset-selector-text = Førehandsval for logging:
 
 ## Logging presets
 
 about-logging-preset-networking-label = Nettverk
+about-logging-preset-networking-description = Loggmodular for å diagnostisere nettverksproblem
+about-logging-preset-media-playback-label = Medieavspeling
+about-logging-preset-media-playback-description = Loggmodular for å diagnostisere problem med medieavspeling (ikkje for problem med videokonferansar)
 about-logging-preset-custom-label = Tilpassa
+about-logging-preset-custom-description = Loggmodular valde manuelt
 # Error handling
 about-logging-error = Feil:
 
@@ -47,3 +57,10 @@ about-logging-error = Feil:
 ##   $k (String) - Variable name
 ##   $v (String) - Variable value
 
+about-logging-invalid-output = Ugyldig verdi «{ $v }» for nøkkel «{ $k }»
+about-logging-unknown-logging-preset = Ukjent førehandsval for logging «{ $v }»
+about-logging-unknown-profiler-preset = Ukjent førehandsval for profilering «{ $v }»
+about-logging-unknown-option = Ukjent alternativ for about:logging «{ $k }»
+about-logging-configuration-url-ignored = Konfigurasjons-URL ignorert
+about-logging-file-and-profiler-override = Kan ikkje tvinge utdata for fil og overstyre innstillingar for profilering samtidig
+about-logging-configured-via-url = Alternativ sett opp via URL

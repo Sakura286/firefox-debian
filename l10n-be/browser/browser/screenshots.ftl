@@ -44,3 +44,5 @@ screenshots-private-window-error-title = { -screenshots-brand-name } адклю�
 screenshots-private-window-error-details = Прабачце за нязручнасць. Мы працуем над даданнем гэтай магчымасці у будучыя выпускі.
 screenshots-generic-error-title = Вой! З { -screenshots-brand-name } нешта не так.
 screenshots-generic-error-details = Мы не ўпэўненыя, у чым праблема. Паспрабаваць яшчэ раз, ці зрабіць здымак іншай старонкі?
+screenshots-too-large-error-title = Ваш здымак экрана быў абрэзаны, бо ён занадта вялікі
+screenshots-too-large-error-details = Паспрабуйце выбраць вобласць, меншую за 32 700 пікселяў па самым доўгім баку, або 124 900 000 пікселяў агульнай плошчы.

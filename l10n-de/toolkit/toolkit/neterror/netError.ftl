@@ -27,6 +27,7 @@ neterror-try-again-button = Nochmals versuchen
 neterror-add-exception-button = Immer für diese Website fortfahren
 neterror-settings-button = DNS-Einstellungen ändern
 neterror-view-certificate-link = Zertifikat anzeigen
+neterror-disable-native-feedback-warning = Immer fortfahren
 
 ##
 
@@ -61,6 +62,15 @@ neterror-dns-not-found-trr-offline = Sie sind nicht mit dem Internet verbunden.
 neterror-dns-not-found-trr-unknown-host = Eine Adresse für diese Website wurde nicht von { $trrDomain } gefunden.
 neterror-dns-not-found-trr-server-problem = Es gab ein Problem mit { $trrDomain }.
 neterror-dns-not-found-trr-unknown-problem = Unerwartetes Problem.
+
+## Native fallback specific messages
+## Variables:
+##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
+
+neterror-dns-not-found-native-fallback-reason = { -brand-short-name } kann Ihre Anfrage für die Adresse dieser Website nicht durch unseren vertrauenswürdigen DNS-Resolver schützen. Der Grund ist:
+neterror-dns-not-found-native-fallback-attackers = Sie können mit einem nicht sicheren DNS-Resolver fortfahren. Ein Drittanbieter kann jedoch möglicherweise sehen, welche Websites Sie besuchen, oder Sie auf eine nicht vertrauenswürdige Website weiterleiten.
+neterror-dns-not-found-native-fallback-heuristic = DNS über HTTPS wurde in Ihrem Netzwerk deaktiviert.
+neterror-dns-not-found-native-fallback-not-confirmed = Die Verbindung zu { $trrDomain } ist noch nicht bereit.
 
 ##
 

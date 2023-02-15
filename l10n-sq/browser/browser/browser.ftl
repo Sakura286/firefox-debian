@@ -147,6 +147,9 @@ urlbar-result-menu-button =
 urlbar-result-menu-remove-from-history =
     .label = Hiqe prej historiku
     .accesskey = H
+urlbar-result-menu-tip-get-help =
+    .label = Merrni ndihmë
+    .accesskey = d
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -284,15 +287,11 @@ search-one-offs-actions =
 quickactions-addons = Shihini Shtesa
 quickactions-cmd-addons2 = shtesa
 # Opens the bookmarks library window
-quickactions-bookmarks = Shihni Faqerojtës
-# Opens the bookmarks library window
 quickactions-bookmarks2 = Administroni faqerojtës
 quickactions-cmd-bookmarks = faqerojtës
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Spastro Historikun
 quickactions-cmd-clearhistory = spastroni historikun
-# Opens about:downloads page
-quickactions-downloads = Hap Shkarkimet
 # Opens about:downloads page
 quickactions-downloads2 = Shihni shkarkime
 quickactions-cmd-downloads = shkarkime
@@ -300,12 +299,8 @@ quickactions-cmd-downloads = shkarkime
 quickactions-extensions = Administroni zgjerime
 quickactions-cmd-extensions = zgjerime
 # Opens the devtools web inspector
-quickactions-inspector = Hap Mbikëqyrës
-# Opens the devtools web inspector
 quickactions-inspector2 = Hap Mjete Zhvilluesish
 quickactions-cmd-inspector = mbikëqyrës, mjete zhvilluesish
-# Opens about:logins
-quickactions-logins = Shihni Hyrjet
 # Opens about:logins
 quickactions-logins2 = Administroni fjalëkalime
 quickactions-cmd-logins = kredenciale hyrjesh, fjalëkalime
@@ -313,12 +308,8 @@ quickactions-cmd-logins = kredenciale hyrjesh, fjalëkalime
 quickactions-plugins = Administroni shtojca
 quickactions-cmd-plugins = shtojca
 # Opens the print dialog
-quickactions-print = Shtype
-# Opens the print dialog
 quickactions-print2 = Shtypni faqe
 quickactions-cmd-print = shtype
-# Opens a new private browsing window
-quickactions-private = Hap Dritare Shfletimi Privat
 # Opens a new private browsing window
 quickactions-private2 = Hap dritare private
 quickactions-cmd-private = shfletim privat
@@ -329,12 +320,8 @@ quickactions-cmd-refresh = rifreskoje
 quickactions-restart = Riniseni { -brand-short-name }-in
 quickactions-cmd-restart = rinise
 # Opens the screenshot tool
-quickactions-screenshot2 = Bëni një Foto Ekrani
-# Opens the screenshot tool
 quickactions-screenshot3 = Bëni një foto ekrani
 quickactions-cmd-screenshot = foto ekrani
-# Opens about:preferences
-quickactions-settings = Hap Rregullimet
 # Opens about:preferences
 quickactions-settings2 = Administroni rregullime
 quickactions-cmd-settings = rregullime, parapëlqime, mundësi
@@ -345,8 +332,6 @@ quickactions-cmd-themes = tema
 quickactions-update = Përditësoni { -brand-short-name }
 quickactions-cmd-update = përditësoje
 # Opens the view-source UI with current pages source
-quickactions-viewsource = Të shihet Burimi?
-# Opens the view-source UI with current pages source
 quickactions-viewsource2 = Shihni Burim Faqeje
 quickactions-cmd-viewsource = shihni burimin, burim
 # Tooltip text for the help button shown in the result.
@@ -355,8 +340,8 @@ quickactions-learn-more =
 
 ## Bookmark Panel
 
-bookmarks-add-bookmark = Shto Faqerojtës
-bookmarks-edit-bookmark = Përpunoni Faqerojtësin
+bookmarks-add-bookmark = Shto faqerojtës
+bookmarks-edit-bookmark = Përpunoni faqerojtësin
 bookmark-panel-cancel =
     .label = Anuloje
     .accesskey = A
@@ -370,7 +355,7 @@ bookmark-panel-remove =
         }
     .accesskey = H
 bookmark-panel-show-editor-checkbox =
-    .label = Shfaqe përpunuesin kur bëhen ruajtje
+    .label = Shfaqe përpunuesin, kur bëhen ruajtje
     .accesskey = S
 bookmark-panel-save-button =
     .label = Ruaje
@@ -444,7 +429,7 @@ identity-enable-mixed-content-blocking =
     .label = Aktivizo mbrojtjen
     .accesskey = A
 identity-more-info-link-text =
-    .label = Më Tepër të Dhëna
+    .label = Më tepër hollësi
 
 ## Window controls
 
@@ -540,7 +525,7 @@ enable-devtools-popup-description2 = Që të përdorni shkurtoren F12, së pari 
 # This placeholder is used when not in search mode and the user's default search
 # engine is unknown.
 urlbar-placeholder =
-    .placeholder = Bëni kërkim ose jepni adresë
+    .placeholder = Bëni kërkim, ose jepni adresë
 # This placeholder is used in search mode with search engines that search the
 # entire web.
 # Variables
@@ -646,7 +631,7 @@ urlbar-result-action-calculator-result = = { $result }
 ## In these actions "Search" is a verb, followed by where the search is performed.
 
 urlbar-result-action-search-bookmarks = Kërkoni Te Faqerojtësit
-urlbar-result-action-search-history = Kërkoni te Historiku
+urlbar-result-action-search-history = Kërkoni Në Historik
 urlbar-result-action-search-tabs = Kërkoni Në Skeda
 urlbar-result-action-search-actions = Veprime Kërkimi
 
@@ -707,7 +692,7 @@ crashed-subframe-submit =
 ## Bookmarks panels, menus and toolbar
 
 bookmarks-manage-bookmarks =
-    .label = Administroni Faqerojtës
+    .label = Administroni faqerojtës
 bookmarks-recent-bookmarks-panel-subheader = Faqerojtës Së Fundi
 bookmarks-toolbar-chevron =
     .tooltiptext = Shfaqni më tepër faqerojtës
@@ -748,7 +733,7 @@ bookmarks-search =
 bookmarks-tools =
     .label = Mjete Faqeruajtjeje
 bookmarks-bookmark-edit-panel =
-    .label = Përpunojeni Këtë Faqerojtës
+    .label = Përpunojeni këtë faqerojtës
 bookmarks-subview-edit-bookmark =
     .label = Përpunojeni këtë faqerojtës…
 # The aria-label is a spoken label that should not include the word "toolbar" or
@@ -828,13 +813,13 @@ toolbar-button-synced-tabs =
 # Variables
 # $shortcut (string) - Keyboard shortcut to open a new private browsing window
 toolbar-button-new-private-window =
-    .label = Dritare e Re Private
-    .tooltiptext = Hapni një dritare të re Shfletimi Privat ({ $shortcut })
+    .label = Dritare e re private
+    .tooltiptext = Hapni një dritare të re shfletimi privat ({ $shortcut })
 
 ## EME notification panel
 
 eme-notifications-drm-content-playing = Audio ose video në këtë sajt përdor software DRM, çka mund të kufizojë ato që { -brand-short-name }-i mund t’ju lejojë të bëni me të.
-eme-notifications-drm-content-playing-manage = Administroni Rregullime
+eme-notifications-drm-content-playing-manage = Administroni rregullime
 eme-notifications-drm-content-playing-manage-accesskey = A
 eme-notifications-drm-content-playing-dismiss = Hidhe tej
 eme-notifications-drm-content-playing-dismiss-accesskey = H
@@ -873,7 +858,7 @@ popups-infobar-block =
 
 popups-infobar-dont-show-message =
     .label = Mos e shfaq këtë mesazh kur bllokohen flluska
-    .accesskey = D
+    .accesskey = M
 edit-popup-settings =
     .label = Administroni rregullime për flluskat…
     .accesskey = A
@@ -919,7 +904,7 @@ navbar-library =
 navbar-search =
     .title = Kërkoni
 navbar-accessibility-indicator =
-    .tooltiptext = Me Veçori Përdorshmërie të Aktivizuara
+    .tooltiptext = Me Veçori të Aktivizuara Përdorimi Nga Persona Me Aftësi të Kufizuara
 # Name for the tabs toolbar as spoken by screen readers. The word
 # "toolbar" is appended automatically and should not be included in
 # in the string

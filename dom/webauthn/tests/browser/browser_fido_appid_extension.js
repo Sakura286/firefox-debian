@@ -35,23 +35,11 @@ function promiseU2FRegister(tab, app_id_) {
   });
 }
 
-add_task(function test_setup() {
-  Services.prefs.setBoolPref("security.webauth.u2f", true);
-  Services.prefs.setBoolPref("security.webauth.webauthn", true);
-  Services.prefs.setBoolPref(
-    "security.webauth.webauthn_enable_android_fido2",
-    false
-  );
-  Services.prefs.setBoolPref(
-    "security.webauth.webauthn_enable_softtoken",
-    true
-  );
-  Services.prefs.setBoolPref(
-    "security.webauth.webauthn_enable_usbtoken",
-    false
-  );
+add_task(async function test_setup_u2f() {
+  return SpecialPowers.pushPrefEnv({
+    set: [["security.webauth.u2f", true]],
+  });
 });
-
 add_task(async function test_appid() {
   // Open a new tab.
   let tab = await BrowserTestUtils.openNewForegroundTab(gBrowser, TEST_URL);
@@ -162,11 +150,4 @@ add_task(async function test_appid_unused() {
 
   // Close tab.
   BrowserTestUtils.removeTab(tab);
-});
-
-add_task(function test_cleanup() {
-  Services.prefs.clearUserPref("security.webauth.u2f");
-  Services.prefs.clearUserPref("security.webauth.webauthn");
-  Services.prefs.clearUserPref("security.webauth.webauthn_enable_softtoken");
-  Services.prefs.clearUserPref("security.webauth.webauthn_enable_usbtoken");
 });

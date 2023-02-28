@@ -1,3 +1,28 @@
+firefox (110.0.1-1) unstable; urgency=medium
+
+  * New upstream release.
+
+  * debian/control*: Build depend on the rustc version we have in unstable.
+    Closes: #1031357.
+
+  * Cargo.lock, python/mozboot/mozboot/util.py,
+    servo/components/selectors/context.rs,
+    servo/components/selectors/parser.rs,
+    servo/components/style/gecko/selector_parser.rs,
+    servo/components/style/properties/gecko.mako.rs,
+    servo/components/style/style_resolver.rs,
+    servo/components/style/stylesheets/container_rule.rs,
+    servo/components/style/stylist.rs,
+    third_party/rust/cstr/.cargo-checksum.json,
+    third_party/rust/cstr/Cargo.toml,
+    third_party/rust/cstr/README.md,
+    third_party/rust/cstr/src/lib.rs: Relax minimum supported rust version
+    to 1.63.
+  * js/src/irregexp/moz.build: Suppress false positive error for GCC.
+    bz#1810584.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 01 Mar 2023 08:35:30 +0900
+
 firefox (110.0-1) unstable; urgency=medium
 
   * New upstream release.

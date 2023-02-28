@@ -46,9 +46,9 @@ Build-Depends: autotools-dev,
                nasm (>= 2.14) [amd64 i386],
 %endif
 %if DIST == bullseye || DIST == buster || DIST == stretch
-               rustc-mozilla (>= 1.65),
+               rustc-mozilla (>= 1.63),
 %else
-               rustc (>= 1.65),
+               rustc (>= 1.63),
 %endif
 %if DIST == bullseye || DIST == buster || DIST == stretch
                cargo-mozilla (>= 0.66),

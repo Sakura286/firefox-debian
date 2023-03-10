@@ -41,7 +41,7 @@ category-sync3 =
 pane-experimental-title = Arbrofion { -brand-short-name }
 category-experimental =
     .tooltiptext = Arbrofion { -brand-short-name }
-pane-experimental-subtitle = Gofal!
+pane-experimental-subtitle = Byddwch Ofalus
 pane-experimental-search-results-header = Arbrofion { -brand-short-name }: Byddwch yn Ofalus
 pane-experimental-description2 = Gall newid dewisiadau ffurfweddiad uwch effeithio ar berfformiad neu ddiogelwch { -brand-short-name }.
 pane-experimental-reset =
@@ -72,6 +72,17 @@ restart-later = Ailgychwyn Rhywbryd Eto
 ##
 ## Variables:
 ##   $name (String): name of the extension
+
+
+## Extension Control Notifications
+##
+## These strings are used to inform the user
+## about changes made by extensions to browser settings.
+##
+## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
+##
+## Variables:
+##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension
@@ -132,7 +143,7 @@ confirm-on-close-multiple-tabs =
     .accesskey = l
 # This string is used for the confirm before quitting preference.
 # Variables:
-#   $quitKey (String) - the quit keyboard shortcut, and formatted
+#   $quitKey (string) - the quit keyboard shortcut, and formatted
 #                       in the same manner as it would appear,
 #                       for example, in the File menu.
 confirm-on-quit-with-key =
@@ -155,6 +166,10 @@ browser-containers-settings =
     .label = Gosodiadau…
     .accesskey = G
 containers-disable-alert-title = Cau Tabiau Pob Cynhwysydd?
+
+## Variables:
+##   $tabCount (number) - Number of tabs
+
 containers-disable-alert-desc =
     { $tabCount ->
         [zero] Os fyddwch yn analluogi'r Tabiau Cynhwysydd, nid fydd tabiau cynhwysydd yn cael eu cau. Ydych chi'n siŵr eich bod am analluogi Tabiau Cynhwysyddion?
@@ -173,10 +188,13 @@ containers-disable-alert-ok-button =
         [many] Cau { $tabCount } Thab Cynhwysydd
        *[other] Cau { $tabCount } Tab Cynhwysydd
     }
+
+##
+
 containers-disable-alert-cancel-button = Cadw wedi ei alluogi
 containers-remove-alert-title = Tynnu'r Cynhwysydd Hwn?
 # Variables:
-#   $count (Number) - Number of tabs that will be closed.
+#   $count (number) - Number of tabs that will be closed.
 containers-remove-alert-msg =
     { $count ->
         [zero] Os fyddwch yn tynnu'r cynhwysydd hwn nawr, ni fydd tabiau yn cael eu cau. Ydych chi'n siŵr eich bod am dynnu'r Cynhwysydd hwn?
@@ -233,7 +251,7 @@ preferences-colors-manage-button =
 preferences-fonts-header = Ffontiau
 default-font = Ffont rhagosodedig:
     .accesskey = F
-default-font-size = Maint:
+default-font-size = Maint
     .accesskey = M
 advanced-fonts =
     .label = Uwch…
@@ -242,6 +260,8 @@ advanced-fonts =
 preferences-zoom-header = Chwyddo
 preferences-default-zoom = Chwyddo rhagosodedig
     .accesskey = C
+# Variables:
+#   $percentage (number) - Zoom percentage value
 preferences-default-zoom-value =
     .label = { $percentage }%
 preferences-zoom-text-only =
@@ -279,7 +299,7 @@ check-user-spelling =
 ## General Section - Files and Applications
 
 files-and-applications-title = Ffeiliau a Rhaglenni
-download-header = Llwytho i Lawr
+download-header = Llwythi i lawr
 download-save-where = Cadw ffeiliau yn
     .accesskey = a
 download-choose-folder =
@@ -334,15 +354,15 @@ applications-manage-app =
 applications-always-ask =
     .label = Gofyn bob tro
 # Variables:
-#   $type-description (String) - Description of the type (e.g "Portable Document Format")
-#   $type (String) - the MIME type (e.g application/binary)
+#   $type-description (string) - Description of the type (e.g "Portable Document Format")
+#   $type (string) - The MIME type (e.g application/binary)
 applications-type-description-with-type = { $type-description } ({ $type })
 # Variables:
-#   $extension (String) - file extension (e.g .TXT)
-#   $type (String) - the MIME type (e.g application/binary)
+#   $extension (string) - File extension (e.g .TXT)
+#   $type (string) - The MIME type (e.g application/binary)
 applications-file-ending-with-type = { applications-file-ending } ({ $type })
 # Variables:
-#   $plugin-name (String) - Name of a plugin (e.g Adobe Flash)
+#   $plugin-name (string) - Name of a plugin (e.g Adobe Flash)
 applications-use-plugin-in =
     .label = Defnyddio { $plugin-name } (yn { -brand-short-name })
 applications-open-inapp =
@@ -385,6 +405,8 @@ play-drm-content =
 play-drm-content-learn-more = Dysgu rhagor
 update-application-title = Diweddariadau { -brand-short-name }
 update-application-description = Cadwch { -brand-short-name } yn gyfredol am y perfformiad, y sefydlogrwydd a'r diogelwch gorau.
+# Variables:
+# $version (string) - Firefox version
 update-application-version = Fersiwn { $version } <a data-l10n-name="learn-more">Beth sy'n newydd</a>
 update-history =
     .label = Dangos Hanes Diweddaru…
@@ -411,7 +433,7 @@ update-application-suppress-prompts =
     .accesskey = D
 update-setting-write-failure-title2 = Gwall wrth gadw dewisiadau Diweddaru
 # Variables:
-#   $path (String) - Path to the configuration file
+#   $path (string) - Path to the configuration file
 # The newlines between the main text and the line containing the path is
 # intentional so the path is easier to identify.
 update-setting-write-failure-message2 =
@@ -441,7 +463,7 @@ performance-limit-content-process-option = Terfyn proses cynnwys
 performance-limit-content-process-enabled-desc = Mae rhagor o brosesau cynnwys yn gallu gwella perfformiad pan yn defnyddio tabiau lluosog, ond fydd hefyd yn defnyddio mwy o gof.
 performance-limit-content-process-blocked-desc = Dim ond yn y fersiwn amlbroses o { -brand-short-name } y mae newid y nifer o brosesau cynnwys yn bosib. <a data-l10n-name="learn-more">Dysgwch sut i weld os yw aml-brosesu wedi ei alluogi</a>
 # Variables:
-#   $num - default value of the `dom.ipc.processCount` pref.
+#   $num (number) - Default value of the `dom.ipc.processCount` pref.
 performance-default-content-process-count =
     .label = { $num } (rhagosodiad)
 
@@ -480,7 +502,7 @@ browsing-cfr-recommendations =
 browsing-cfr-features =
     .label = Argymell nodweddion wrth bori
     .accesskey = A
-browsing-cfr-recommendations-learn-more = Dysgu Rhagor
+browsing-cfr-recommendations-learn-more = Dysgu rhagor
 
 ## General Section - Proxy
 
@@ -501,7 +523,7 @@ home-new-windows-tabs-description2 = Dewiswch beth fyddwch yn ei weld wrth i chi
 home-homepage-mode-label = Tudalen cartref a ffenestri newydd
 home-newtabs-mode-label = Tabiau newydd
 home-restore-defaults =
-    .label = Adfer gosodiadau
+    .label = Adfer y Rhagosodiadau
     .accesskey = A
 # "Firefox" should be treated as a brand and kept in English,
 # while "Home" and "(Default)" can be localized.
@@ -547,6 +569,10 @@ home-prefs-shortcuts-by-option-sponsored =
 ## Variables:
 ##  $provider (String): Name of the corresponding content provider, e.g "Pocket".
 
+
+## Variables:
+##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
+
 home-prefs-recommended-by-header =
     .label = Argymhellwyd gan { $provider }
 home-prefs-recommended-by-description-new = Cynnwys eithriadol wedi'u curadu gan { $provider }, rhan o deulu { -brand-product-name }
@@ -576,12 +602,14 @@ home-prefs-recent-activity-description = Detholiad o wefannau a chynnwys diwedda
 home-prefs-snippets-header =
     .label = Pytiau
 home-prefs-snippets-description-new = Awgrymiadau a newyddion gan { -vendor-short-name } a { -brand-product-name }
+# Variables:
+#   $num (number) - Number of rows displayed
 home-prefs-sections-rows-option =
     .label =
         { $num ->
-            [zero] { $num } rhes
+            [zero] { $num } rhesi
             [one] { $num } rhes
-            [two] { $num } rhes
+            [two] { $num } res
             [few] { $num } rhes
             [many] { $num } rhes
            *[other] { $num } rhes
@@ -644,7 +672,7 @@ search-find-more-link = Ychwanegu peiriannau chwilio eraill
 # ('Duplicate' is an adjective)
 search-keyword-warning-title = Allweddair Dyblyg
 # Variables:
-#   $name (String) - Name of a search engine.
+#   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Rydych wedi defnyddio allweddair sy'n cael ei ddefnyddio gan "{ $name }". Dewiswch un arall.
 search-keyword-warning-bookmark = Rydych wedi defnyddio allweddair sy'n cael ei ddefnyddio gan nod tudalen. Dewiswch un arall.
 
@@ -691,8 +719,15 @@ sync-sign-out =
     .accesskey = A
 sync-manage-account = Rheoli cyfrif
     .accesskey = R
+
+## Variables
+## $email (string) - Email used for Firefox account
+
 sync-signedin-unverified = { $email } wedi ei wirio.
 sync-signedin-login-failure = Ail fewngofnodwch er mwyn ailgysylltu { $email }
+
+##
+
 sync-resend-verification =
     .label = Ail Anfon Dilysiad
     .accesskey = A
@@ -721,7 +756,7 @@ prefs-sync-now =
 sync-currently-syncing-heading = Rydych wrthi'n cydweddu'r eitemau hyn:
 sync-currently-syncing-bookmarks = Nodau Tudalen
 sync-currently-syncing-history = Hanes
-sync-currently-syncing-tabs = Tabiau agored
+sync-currently-syncing-tabs = Tabiau ar agor
 sync-currently-syncing-logins-passwords = Mewngofnodion a chyfrineiriau
 sync-currently-syncing-addresses = Cyfeiriadau
 sync-currently-syncing-creditcards = Cardiau Credyd
@@ -841,7 +876,7 @@ forms-primary-pw-change =
 # Leave this message empty if the translation for "Primary Password" matches
 # "Master Password" in your language. If you're editing the FTL file directly,
 # use { "" } as the value.
-forms-primary-pw-former-name = { "" }
+forms-primary-pw-former-name = Hysbys yn flaenorol fel y Prif Gyfrinair
 forms-primary-pw-fips-title = Rydych ym modd FIPS. Mae FIPS angen Prif Gyfrinair nad yw'n wag.
 forms-master-pw-fips-desc = Methu Newid eich Cyfrinair
 forms-windows-sso =
@@ -906,8 +941,8 @@ history-clear-button =
 sitedata-header = Cwcis a Data Gwefan
 sitedata-total-size-calculating = Cyfrifo maint data gwefan a storfa dros dro…
 # Variables:
-#   $value (Number) - Value of the unit (for example: 4.6, 500)
-#   $unit (String) - Name of the unit (for example: "bytes", "KB")
+#   $value (number) - Value of the unit (for example: 4.6, 500)
+#   $unit (string) - Name of the unit (for example: "bytes", "KB")
 sitedata-total-size = Mae'r cwcis, data gwefan a storfa dros dro yn defnyddio { $value } { $unit } o le ar ddisg ar hyn o bryd.
 sitedata-learn-more = Dysgu rhagor
 sitedata-delete-on-close =
@@ -959,7 +994,7 @@ addressbar-locbar-bookmarks-option =
     .label = Nodau Tudalen
     .accesskey = N
 addressbar-locbar-openpage-option =
-    .label = Tabiau agored
+    .label = Tabiau ar agor
     .accesskey = T
 # Shortcuts refers to the shortcut tiles on the new tab page, previously known as top sites. Translation should be consistent.
 addressbar-locbar-shortcuts-option =
@@ -981,7 +1016,7 @@ addressbar-quickactions-learn-more = Dysgu rhagor
 
 content-blocking-enhanced-tracking-protection = Diogelwch Uwch Rhag Tracio
 content-blocking-section-top-level-description = Mae tracwyr yn eich dilyn ar-lein i gasglu gwybodaeth am eich arferion pori a'ch diddordebau. Mae { -brand-short-name } yn rhwystro llawer o'r tracwyr hyn a sgriptiau maleisus eraill.
-content-blocking-learn-more = Dysgu Rhagor
+content-blocking-learn-more = Dysgu rhagor
 content-blocking-fpi-incompatibility-warning = Rydych yn defnyddio Ynysu Parti Cyntaf (FPI), sy’n gwrthwneud rhai o osodiadau cwci { -brand-short-name } ’.
 
 ## These strings are used to define the different levels of
@@ -995,7 +1030,7 @@ enhanced-tracking-protection-setting-strict =
     .label = Llym
     .accesskey = L
 enhanced-tracking-protection-setting-custom =
-    .label = Cyfaddasu
+    .label = Cyfaddas
     .accesskey = C
 
 ##
@@ -1032,7 +1067,7 @@ content-blocking-etp-standard-tcp-rollout-learn-more = Dysgu rhagor
 content-blocking-etp-standard-tcp-title = Yn cynnwys Diogelwch Cwcis Llwyr, ein nodwedd preifatrwydd mwyaf pwerus erioed
 content-blocking-warning-title = Rhybudd!
 content-blocking-and-isolating-etp-warning-description-2 = Gall y gosodiad hwn beri i rai gwefannau beidio a dangos cynnwys na gweithio'n iawn. Os yw gwefan yn ymddangos wedi torri, efallai yr hoffech chi ddiffodd diogelu rhag tracio i'r wefan honno lwytho'r holl gynnwys.
-content-blocking-warning-learn-how = Dysgu sut
+content-blocking-warning-learn-how = Sut mae gwneud
 content-blocking-reload-description = Bydd angen ail lwytho'ch tabiau i osod y newidiadau hyn.
 content-blocking-reload-tabs-button =
     .label = Ail lwytho Pob Tab
@@ -1119,7 +1154,7 @@ permissions-addon-exceptions =
 
 collection-header = Casglu Data a'r Defnydd o { -brand-short-name }
 collection-description = Rydym yn ceisio darparu dewisiadau i chi a chasglu dim ond beth sydd ei angen arnom i ddarparu a gwella { -brand-short-name } ar gyfer pawb. Rydym yn gofyn caniatâd bob tro cyn derbyn manylion personol.
-collection-privacy-notice = Rhybudd Preifatrwydd
+collection-privacy-notice = Hysbysiad Preifatrwydd
 collection-health-report-telemetry-disabled = Nid ydych bellach yn caniatáu i { -vendor-short-name } ddal data technegol a rhyngweithiol. Bydd holl ddata'r gorffennol yn cael ei ddileu cyn pen 30 diwrnod.
 collection-health-report-telemetry-disabled-link = Dysgu rhagor
 collection-health-report =
@@ -1195,5 +1230,5 @@ httpsonly-radio-disabled =
 ## The following strings are used in the Download section of settings
 
 desktop-folder-name = Bwrdd Gwaith
-downloads-folder-name = Llwythi
+downloads-folder-name = Llwythi i lawr
 choose-download-folder-title = Dewis Ffolder Llwytho i Lawr:

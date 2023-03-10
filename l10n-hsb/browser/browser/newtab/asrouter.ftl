@@ -257,8 +257,9 @@ colorways-cfr-header-today = Barbowe kombinacije „Njewotwisne hłosy“ dźens
 
 # Alternate headline for localization: "See fewer cookie requests"
 cfr-cookiebanner-header = Preč z plackowymi chorhojemi!
-cfr-cookiebanner-accept-button = Chorhoje zaćisnyć
-    .accesskey = C
+cfr-cookiebanner-body = { -brand-short-name } dowolić, wšě naprašowanja za plackowymi chorhojemi wotpokazać, jeli trjeba.
+cfr-cookiebanner-accept-button-v2 = Naprašowanja wotpokazać
+    .accesskey = N
 cfr-cookiebanner-reject-button = Nic nětko
     .accesskey = N
 cfr-cookiebanner-header-variant-1 = Mjenje plackowych wuskakowacych woknow widźeć
@@ -268,6 +269,7 @@ cfr-cookiebanner-accept-button-variant-1 = Wuskakowace wokna zaćisnyć
 cfr-cookiebanner-reject-button-variant-1 = Ně, dźakuju so
     .accesskey = N
 cfr-cookiebanner-header-variant-2 = Redukowanje plackowych chorhojow
+cfr-cookiebanner-body-variant-2 = Redukujće ličbu plackowych chorhojow, kotrež widźiće, hdyž { -brand-short-name } dowoleće, naprašowanje websydła za plackowym přizwolenjom wotpokazać, jeli trjeba.
 cfr-cookiebanner-accept-button-variant-2 = Dowolić
     .accesskey = D
 cfr-cookiebanner-reject-button-variant-2 = Nic nětko

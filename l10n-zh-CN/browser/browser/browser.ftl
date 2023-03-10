@@ -144,6 +144,9 @@ urlbar-tip-icon-description =
     .alt = 提示：
 urlbar-result-menu-button =
     .title = 打开菜单
+urlbar-result-menu-learn-more =
+    .label = 详细了解
+    .accesskey = L
 urlbar-result-menu-remove-from-history =
     .label = 从历史记录移除
     .accesskey = R
@@ -700,6 +703,11 @@ bookmarks-other-bookmarks-menu =
     .label = 其他书签
 bookmarks-mobile-bookmarks-menu =
     .label = 移动设备上的书签
+
+## Variables:
+##   $isVisible (boolean): if the specific element (e.g. bookmarks sidebar,
+##                         bookmarks toolbar, etc.) is visible or not.
+
 bookmarks-tools-sidebar-visibility =
     .label =
         { $isVisible ->
@@ -724,6 +732,9 @@ bookmarks-tools-menu-button-visibility =
             [true] 从工具栏移除书签菜单
            *[other] 添加书签菜单到工具栏
         }
+
+##
+
 bookmarks-search =
     .label = 搜索书签
 bookmarks-tools =

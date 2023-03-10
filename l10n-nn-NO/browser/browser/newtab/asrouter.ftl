@@ -251,7 +251,7 @@ colorways-cfr-header-today = Fargesamansetjinga «Uavhengige røyster» går ut 
 # Alternate headline for localization: "See fewer cookie requests"
 cfr-cookiebanner-header = Fjern infoskapselbanner!
 cfr-cookiebanner-body = Tillat at { -brand-short-name } automatisk avviser alle førespurnadar om infoskapselbanner når det er muleg.
-cfr-cookiebanner-accept-button = Avvis banner
+cfr-cookiebanner-accept-button-v2 = Avvis førespurnad
     .accesskey = A
 cfr-cookiebanner-reject-button = Ikkje no
     .accesskey = I
@@ -262,6 +262,7 @@ cfr-cookiebanner-accept-button-variant-1 = Avvis sprettoppvindauge
 cfr-cookiebanner-reject-button-variant-1 = Nei takk
     .accesskey = N
 cfr-cookiebanner-header-variant-2 = Redusering av infoskapselbanner
+cfr-cookiebanner-body-variant-2 = Reduser mengda infoskapselbanner du ser ved å la { -brand-short-name } avslå førespurnaden om samtykke frå ein nettstad om muleg.
 cfr-cookiebanner-accept-button-variant-2 = Tillat
     .accesskey = T
 cfr-cookiebanner-reject-button-variant-2 = Ikkje no
@@ -270,4 +271,5 @@ cfr-cookiebanner-reject-button-variant-2 = Ikkje no
 ## These strings are used in the Fox doodle Pin/set default spotlights
 
 july-jam-headline = Vi beskyttar deg
+july-jam-body = Kvar månad blokkerer { -brand-short-name } i gjennomsnitt over 3000 sporarar per brukar, noko som gir deg trygg og rask tilgang til eit bra internett.
 july-jam-set-default-primary = Opne lenkene mine med { -brand-short-name }

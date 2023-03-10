@@ -44,10 +44,6 @@ videocontrols-picture-in-picture-toggle-label2 = Ssef tavidyut-a seg usebter
 # This string is used as part of a variation of the Picture-in-Picture video toggle
 # button. When using this variation, this string appears below the toggle when the
 # mouse hovers the toggle.
-videocontrols-picture-in-picture-explainer2 = Ugar n yigdilen, ugar n usedhu. Ɣeṛ tavidyut-a deg tugna deg tugna mi ara tettinigeḍ.
-# This string is used as part of a variation of the Picture-in-Picture video toggle
-# button. When using this variation, this string appears below the toggle when the
-# mouse hovers the toggle.
 videocontrols-picture-in-picture-explainer3 = Ugar n yigdilen, acḥal igerrez. Ttwali tavidyut-a, kečč txeddmeḍ ayen-nniḍen.
 videocontrols-error-aborted = Asali n tvidyut yeḥbes
 videocontrols-error-network = Urar n tvidyutt yeḥbes acku tella tuccḍa deg uẓeṭṭa.
@@ -69,3 +65,12 @@ videocontrols-status-picture-in-picture = Tavidyut-a tattwaɣray akka tura deg u
 # duration video, $position would be "5:00" and the string which is
 # surrounded by <span> would be deleted, result string would be "5:00".
 videocontrols-position-and-duration-labels = { $position }<span data-l10n-name="position-duration-format"> / { $duration }</span>
+# This is a plain text version of the videocontrols-position-and-duration-labels
+# string, used by screenreaders.
+#
+# Variables:
+#   $position (String): The current media position
+#   $duration (String): The total video duration
+videocontrols-scrubber-position-and-duration =
+    .aria-label = Ideg
+    .aria-valuetext = { $position } / { $duration }

@@ -3,15 +3,15 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 screenshot-toolbarbutton =
-    .label = Ciplun
-    .tooltiptext = Cymryd ciplun
+    .label = Llun Sgrin
+    .tooltiptext = Cymryd llun sgrin
 screenshot-shortcut =
     .key = S
-screenshots-instructions = Llusgwch neu glicio ar y dudalen i ddewis adran. Pwyso ESC i ddiddymu.
+screenshots-instructions = Llusgwch neu glicio ar y dudalen i ddewis ardal. Pwyso ESC i ddiddymu.
 screenshots-cancel-button = Diddymu
 screenshots-save-visible-button = Cadw'r gweladwy
 screenshots-save-page-button = Cadw tudalen lawn
-screenshots-download-button = Llwytho i Lawr
+screenshots-download-button = Llwytho i lawr
 screenshots-download-button-tooltip = Llwytho i lawr llun sgrin
 screenshots-copy-button = Copïo
 screenshots-copy-button-tooltip = Copïo llun sgrin i'r clipfwrdd

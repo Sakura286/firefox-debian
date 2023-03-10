@@ -45,8 +45,6 @@ onboarding-welcome-steps-indicator =
 #   $current (Int) - Number of the current page
 #   $total (Int) - Total number of pages
 
-onboarding-welcome-steps-indicator2 =
-    .aria-valuetext = Cynnydd: cam { $current } o { $total }
 onboarding-welcome-steps-indicator-label =
     .aria-label = Cynnydd: cam { $current } o { $total }
 # "Hero Text" displayed on left side of welcome screen.
@@ -124,9 +122,9 @@ mr2-onboarding-colorway-label-balanced = Cytbwys
 # emphasized text.
 mr2-onboarding-colorway-label-bold = Beiddgar
 # Automatic theme uses operating system color settings
-mr2-onboarding-theme-label-auto = Awto
+mr2-onboarding-theme-label-auto = Awtomatig
 # This string will be used for Default theme
-mr2-onboarding-theme-label-default = Rhagosodedig
+mr2-onboarding-theme-label-default = Rhagosodiad
 mr1-onboarding-theme-header = Ei wneud eich un chi
 mr1-onboarding-theme-subtitle = Personoli { -brand-short-name } gyda thema.
 mr1-onboarding-theme-primary-button-label = Cadw'r thema
@@ -183,11 +181,11 @@ mr1-onboarding-theme-tooltip-alpenglow =
 mr1-onboarding-theme-description-alpenglow =
     .aria-description =
         Defnyddio thema ddeinamig, lliwgar ar gyfer botymau,
-        dewislenn a ffenestri.
+        dewislenni a ffenestri.
 # Tooltip displayed on hover of non-default colorway theme
 # variations e.g. soft, balanced, bold
 mr2-onboarding-theme-tooltip =
-    .title = Defnyddio'r cyfuniad lliw hwn.
+    .title = Defnyddio'r cyfuniad lliw yma.
 # Selector description for non-default colorway theme
 # variations e.g. soft, balanced, bold
 mr2-onboarding-theme-description =
@@ -268,6 +266,15 @@ fx100-upgrade-thank-you-body = Dyma ein 100fed fersiwn o { -brand-short-name }. 
 fx100-upgrade-thanks-keep-body = Dyma ein 100fed fersiwn! Diolch am fod yn rhan o'n cymuned. Cadwch { -brand-short-name } wrth law am y 100 nesaf.
 mr2022-onboarding-secondary-skip-button-label = Hepgor y cam hwn
 
+## MR2022 New User Easy Setup screen strings
+
+# Primary button string used on new user onboarding first screen showing multiple actions such as Set Default, Import from previous browser.
+mr2022-onboarding-easy-setup-primary-button-label = Cadw a pharhau
+# Set Default action checkbox label used on new user onboarding first screen
+mr2022-onboarding-easy-setup-set-default-checkbox-label = Gosod { -brand-short-name } fel y porwr rhagosodedig
+# Import action checkbox label used on new user onboarding first screen
+mr2022-onboarding-easy-setup-import-checkbox-label = Mewnforio o'r porwr blaenorol
+
 ## MR2022 New User Pin Firefox screen strings
 
 # Title used on about:welcome for new users when Firefox is not pinned.
@@ -304,7 +311,7 @@ mr2022-onboarding-existing-pin-checkbox-label = Hefyd, ychwanegu pori preifat { 
 
 # This string is the title used when the user already has pinned the browser, but has not set default.
 mr2022-onboarding-set-default-title = Gwnewch { -brand-short-name } eich hoff borwr
-mr2022-onboarding-set-default-primary-button-label = Gosod { -brand-short-name } fel eich porwr rhagosodedig
+mr2022-onboarding-set-default-primary-button-label = Gosod { -brand-short-name } fel y porwr rhagosodedig
 # When translating "zip", please feel free to pick a verb that signifies movement and/or exploration
 # and makes sense in the context of navigating the web.
 mr2022-onboarding-set-default-subtitle = Defnyddiwch borwr sy'n cael ei gefnogi gan gorff dim-er-elw. Rydym yn diogelu eich preifatrwydd tra byddwch yn teithio o amgylch y we.
@@ -322,7 +329,7 @@ mr2022-onboarding-get-started-primary-button-label = Ei osod mewn eiliadau
 
 mr2022-onboarding-import-header = Gosodiad chwim
 mr2022-onboarding-import-subtitle = Gosodwch { -brand-short-name } fel rydych chi'n ei hoffi. Ychwanegwch eich nodau tudalen, cyfrineiriau, a mwy o'ch hen borwr.
-mr2022-onboarding-import-primary-button-label-no-attribution = Mewnforiwch o'ch porwr blaenorol
+mr2022-onboarding-import-primary-button-label-no-attribution = Mewnforiwch o'r porwr blaenorol
 
 ## If your language uses grammatical genders, in the description for the
 ## colorway feel free to switch from "You are a X. You…" (e.g. "You are a

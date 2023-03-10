@@ -50,10 +50,21 @@ third-party-button-open =
 third-party-button-to-block =
     .title = Blokker denne modulen
     .aria-label = Blokker denne modulen
+third-party-button-to-unblock =
+    .title = For augneblinken blokkert. Klikk her for å oppheve blokkeringa.
+    .aria-label = For augneblinken blokkert. Klikk her for å oppheve blokkeringa.
+third-party-button-to-unblock-disabled =
+    .title =
+        For augneblinken merkt som blokkert, sjølv om blokkeringslista er deaktivert for denne køyringa
+        av { -brand-short-name }. Klikk for å oppheve blokkeringa.
+    .aria-label =
+        For augneblinken merkt som blokkert, sjølv om blokkeringslista er deaktivert for denne køyringa
+        av { -brand-short-name }. Klikk for å oppheve blokkeringa.
 third-party-button-expand =
     .title = Vis detaljert informasjon
 third-party-button-collapse =
     .title = Skjul detaljert informasjon
+third-party-requires-restart = { -brand-short-name } må starte på nytt for å endre kva for tredjepartsmodular som er blokkert.
 third-party-should-restart-title = Start { -brand-short-name } på nytt
 third-party-should-restart-ok = Start { -brand-short-name } på nytt no
 third-party-restart-later = Start på nytt seinare

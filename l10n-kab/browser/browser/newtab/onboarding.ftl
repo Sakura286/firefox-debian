@@ -28,6 +28,7 @@ return-to-amo-add-theme-label = Rnu asentel
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
 mr1-return-to-amo-subtitle = Ini azul i { -brand-short-name }
+mr1-return-to-amo-addon-title = Yettunefk-ak•am-d yiminig arurad uslig. Tura, tzemreḍ ad ternuḍ <b>{ $addon-name }</b> daɣen ad tafeḍ ugar akken { -brand-short-name }.
 mr1-return-to-amo-add-extension-label = Rnu { $addon-name }
 
 ## Multistage onboarding strings (about:welcome pages)
@@ -44,8 +45,6 @@ onboarding-welcome-steps-indicator =
 #   $current (Int) - Number of the current page
 #   $total (Int) - Total number of pages
 
-onboarding-welcome-steps-indicator2 =
-    .aria-valuetext = Asesfar:takkayt { $current } n { $total }
 onboarding-welcome-steps-indicator-label =
     .aria-label = Asesfar:takkayt { $current } n { $total }
 # "Hero Text" displayed on left side of welcome screen.
@@ -267,6 +266,15 @@ fx100-upgrade-thank-you-body = D lqem-nneɣ wis 100 n { -brand-short-name }. <em
 fx100-upgrade-thanks-keep-body = D lqem-nneɣ wis 100! Tanemmirt imi telliḍ d aεeggal deg tɣiwant-nneɣ. Eǧǧ { -brand-short-name } ɣef wafus i 100 i d-iteddun.
 mr2022-onboarding-secondary-skip-button-label = Zgel takkayt-a
 
+## MR2022 New User Easy Setup screen strings
+
+# Primary button string used on new user onboarding first screen showing multiple actions such as Set Default, Import from previous browser.
+mr2022-onboarding-easy-setup-primary-button-label = Sekles syen kemmel
+# Set Default action checkbox label used on new user onboarding first screen
+mr2022-onboarding-easy-setup-set-default-checkbox-label = Sbadu { -brand-short-name } d iminig amezwer
+# Import action checkbox label used on new user onboarding first screen
+mr2022-onboarding-easy-setup-import-checkbox-label = Kter seg yiminig yezrin
+
 ## MR2022 New User Pin Firefox screen strings
 
 # Title used on about:welcome for new users when Firefox is not pinned.
@@ -347,10 +355,16 @@ mr2022-onboarding-colorway-tooltip-visionary2 =
     .title = Visionary (azegzaw)
 mr2022-onboarding-colorway-description-visionary = <b>Kečč·Kemm d Visionary.</b> Tettcukkuteḍ aṭas deg tegnit-agi n tura, tettdeggireḍ wiyaḍ ad sugnen imal igerrzen ugar.
 mr2022-onboarding-colorway-label-activist = Ameɣnas
+mr2022-onboarding-colorway-tooltip-activist2 =
+    .title = Ameɣnas/Tameɣnast (anili)
 mr2022-onboarding-colorway-description-activist = <b>Kečč·Kemm d Ameqnas.</b> Tettaǧǧaḍ-d amaḍal igerrez ugar n wamek i t-id-tufiḍ, trennuḍ tgelluḍ s wiyaḍ ad amnen s waya.
 mr2022-onboarding-colorway-label-dreamer = Win·Tin yettargun
+mr2022-onboarding-colorway-tooltip-dreamer2 =
+    .title = Win/Tin yettargun (ajenjaṛ)
 mr2022-onboarding-colorway-description-dreamer = <b>Kečč·kemm d b·mmtirga.</b> Tumneḍ ssɛaya tetteg tissas, tettarra wiyaḍ sɛan tabɣest.
 mr2022-onboarding-colorway-label-innovator = Amesnulfu
+mr2022-onboarding-colorway-tooltip-innovator2 =
+    .title = Amesnulfu/Tamesnulfut (aččini)
 mr2022-onboarding-colorway-description-innovator = <b>Kečč·kemm d t·amesnulfuṭ.</b> Tettwaliḍ tignatin deg yal adeg, tettḥazeḍ ula d tudert n wid i ak·am-d-yezzin.
 
 ## MR2022 Multistage Mobile Download screen strings
@@ -394,3 +408,7 @@ onboarding-infrequent-import-primary-button = Kter ɣer { -brand-short-name }
 ## MR2022 Illustration alt tags
 ## Descriptive tags for illustrations used by screen readers and other assistive tech
 
+mr2022-onboarding-pin-image-alt =
+    .aria-label = Aman yettmahalen s uselkim gar yitran  yijeǧǧigen
+mr2022-onboarding-default-image-alt =
+    .aria-label = Aman yeṭṭef alugu n { -brand-product-name }

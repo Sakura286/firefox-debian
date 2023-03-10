@@ -7,7 +7,7 @@
 
 <!ENTITY loadError.label "Anhawster llwytho tudalen">
 <!ENTITY retry.label "Ceisiwch eto">
-<!ENTITY returnToPreviousPage.label "Ewch Nôl">
+<!ENTITY returnToPreviousPage.label "Mynd Nôl">
 <!ENTITY returnToPreviousPage1.label "Ewch Nôl (Argymell)">
 <!ENTITY advanced2.label "Uwch…">
 <!ENTITY viewCertificate.label "Darllen Tystysgrif">
@@ -43,7 +43,7 @@
 
 <!ENTITY netInterrupt.longDesc "&sharedLongDesc;">
 
-<!ENTITY notCached.longDesc "<p>Nid yw'r ddogfen gofynnwyd amdani ar gael yn storfa dros dro &brandShortName;.</p><ul><li>Fel cam i sicrhau diogelwch nid yw &brandShortName; yn gofyn eto am ddogfennau sensitif.</li><li>Cliciwch Ceisio Eto i ofyn eto am y ddogfen o'r wefan.</li></ul>">
+<!ENTITY notCached.longDesc "<p>Nid yw'r ddogfen gofynnwyd amdani ar gael yn storfa &brandShortName;.</p><ul><li>Fel cam i sicrhau diogelwch nid yw &brandShortName; yn gofyn eto am ddogfennau sensitif.</li><li>Cliciwch Ceisio Eto i ofyn eto am y ddogfen o'r wefan.</li></ul>">
 
 <!ENTITY netOffline.longDesc2 "<ul> <li>Clicio &quot;Ceisio newid eto&quot; i newid i&apos;r modd ar-lein ac ail lwytho'r dudalen.</li> </ul>">
 
@@ -95,7 +95,7 @@ was trying to connect. -->
 
 <!ENTITY corruptedContentErrorv2.longDesc "<p>Nid oes modd dangos y dudalen rydych yn ceisio ei gweld yn sgil canfod gwall trosglwyddo data.</p><ul><li>Cysylltwch â pherchnogion y wefan i'w hysbysu o'r anhawster.</li></ul>">
 
-<!ENTITY securityOverride.exceptionButton1Label "Derbyn y Bygythiad a Pharhau">
+<!ENTITY securityOverride.exceptionButton1Label "Derbyn y Perygl a Pharhau">
 
 <!ENTITY errorReporting.automatic2 "Mae adroddiadau gwall fel hyn y cynorthwyo Mozilla i adnabod a rhwystro gwefannau maleisus">
 <!ENTITY errorReporting.learnMore "Dysgu rhagor…">
@@ -105,7 +105,7 @@ was trying to connect. -->
 <!ENTITY sslv3Used.longDesc2 "Gwybodaeth uwch: SSL_ERROR_UNSUPPORTED_VERSION">
 
 <!ENTITY certerror.pagetitle2  "Rhybudd: Risg Diogelwch Posibl o'ch Blaen">
-<!ENTITY certerror.sts.pagetitle  "Peidiwch cysylltu: Mater Diogelwch Posib">
+<!ENTITY certerror.sts.pagetitle  "Peidiwch â Chysylltu: Mater Diogelwch Posib">
 <!ENTITY certerror.whatShouldIDo.badStsCertExplanation1 "Mae gan <span class='hostname'></span> bolisi diogelwch o'r enw HTTP Strict Transport Security (HSTS), sy'n golygu mai dim ond yn ddiogel mae modd i &brandShortName; gysylltu. Nid oes modd gosod eithriad er mwyn ymweld â'r wefan.">
 <!ENTITY certerror.copyToClipboard.label "Copïo testun i'r clipfwrdd">
 

@@ -45,8 +45,6 @@ onboarding-welcome-steps-indicator =
 #   $current (Int) - Number of the current page
 #   $total (Int) - Total number of pages
 
-onboarding-welcome-steps-indicator2 =
-    .aria-valuetext = 进度：步骤 { $current } / { $total }
 onboarding-welcome-steps-indicator-label =
     .aria-label = 进度：步骤 { $current } / { $total }
 # "Hero Text" displayed on left side of welcome screen.
@@ -250,6 +248,15 @@ fx100-upgrade-thank-you-body = { -brand-short-name } 的第 100 个版本如约�
 # Message shown with either a pin-to-taskbar or set-default button.
 fx100-upgrade-thanks-keep-body = 这是我们的第 100 个版本！一路相伴，感谢有您。{ -brand-short-name } 诚挚邀您共赴下个百版之约。
 mr2022-onboarding-secondary-skip-button-label = 跳过此步
+
+## MR2022 New User Easy Setup screen strings
+
+# Primary button string used on new user onboarding first screen showing multiple actions such as Set Default, Import from previous browser.
+mr2022-onboarding-easy-setup-primary-button-label = 保存并继续
+# Set Default action checkbox label used on new user onboarding first screen
+mr2022-onboarding-easy-setup-set-default-checkbox-label = 将 { -brand-short-name } 设为默认浏览器
+# Import action checkbox label used on new user onboarding first screen
+mr2022-onboarding-easy-setup-import-checkbox-label = 从先前所用浏览器导入
 
 ## MR2022 New User Pin Firefox screen strings
 

@@ -144,6 +144,9 @@ urlbar-tip-icon-description =
     .alt = Taxbalut:
 urlbar-result-menu-button =
     .title = Ldi umuɣ
+urlbar-result-menu-learn-more =
+    .label = Issin ugar
+    .accesskey = I
 urlbar-result-menu-remove-from-history =
     .label = Kkes seg uzray
     .accesskey = K
@@ -158,6 +161,8 @@ urlbar-result-menu-tip-get-help =
 
 urlbar-search-tips-onboard = Aru cwiṭ, af-d ugar : nadi s { $engineName } srid seg ufeggag n tensa.
 urlbar-search-tips-redirect-2 = Bdu anadi-ik deg ufeggag n tansiwin i wakken ad tsekneḍ isumar seg { $engineName } daɣen seg umuzruy-ik n tunigin.
+# Make sure to match the name of the Search panel in settings.
+urlbar-search-tips-persist = Anadi yuɣal yeshel ugar. Ɛreḍ ad terreḍ anadi-inek•inem d uzzig ugar deg ufeggag n tansiwin. Akken ad d-tessekneḍ tansa URL, ẓer Anadi, deg yiɣewwaṛen.
 # Prompts users to use the Urlbar when they are typing in the domain of a
 # search engine, e.g. google.com or amazon.com.
 urlbar-tabtosearch-onboard = Fren anegzum-a akken ad tafeḍ ayen tettnadiḍ s tɣawla.
@@ -705,6 +710,11 @@ bookmarks-other-bookmarks-menu =
     .label = Ticrad-nniḍen n yisebtar
 bookmarks-mobile-bookmarks-menu =
     .label = Ticraḍ n yisebtar n uziraz
+
+## Variables:
+##   $isVisible (boolean): if the specific element (e.g. bookmarks sidebar,
+##                         bookmarks toolbar, etc.) is visible or not.
+
 bookmarks-tools-sidebar-visibility =
     .label =
         { $isVisible ->
@@ -729,6 +739,9 @@ bookmarks-tools-menu-button-visibility =
             [true] Kkes umuγ n tecraḍ n yisebtar seg ufeggag
            *[other] Rnu umuγ n tecraḍ n yisebtar ɣer ufeggag
         }
+
+##
+
 bookmarks-search =
     .label = Nadi ticraḍ n yisebtar
 bookmarks-tools =
@@ -955,6 +968,8 @@ refresh-blocked-allow =
 
 ## Firefox Relay integration
 
+firefox-relay-offer-why-relay = { -relay-brand-name } yetteffer tansa-k•m n yimayl n tidet akken ad iɛawen deg ummesten-ik•im seg trewla n yisefka d yispamen.
+firefox-relay-offer-how-we-integrate = Ma tkemmleḍ, ad tuɣaleḍ ad tzemreḍ ad tessirweḍ { -relay-brand-short-name } meffer amaynut n yimayl srid seg { -brand-shorter-name } umsefrak-ik•im n wawal uffir.
 # Variables:
 #  $sitename (String): name of the site where user enters their Relay mask
 #  $useremail (String): user email that will receive messages

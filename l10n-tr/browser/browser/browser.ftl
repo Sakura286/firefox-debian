@@ -144,9 +144,15 @@ urlbar-tip-icon-description =
     .alt = İpucu:
 urlbar-result-menu-button =
     .title = Menüyü aç
+urlbar-result-menu-learn-more =
+    .label = Daha fazla bilgi al
+    .accesskey = D
 urlbar-result-menu-remove-from-history =
     .label = Geçmişten kaldır
     .accesskey = G
+urlbar-result-menu-tip-get-help =
+    .label = Yardım al
+    .accesskey = Y
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -395,7 +401,7 @@ identity-https-only-info-turn-on2 = Mümkün olduğunda { -brand-short-name } ta
 identity-https-only-info-turn-off2 = Sayfa düzgün çalışmazsa bu site için Yalnızca HTTPS modunu kapatarak siteyi güvensiz HTTP ile yüklemeyi deneyebilirsiniz.
 identity-https-only-info-no-upgrade = HTTP bağlantısı yükseltilemedi.
 identity-permissions-storage-access-header = Siteler arası çerezler
-identity-permissions-storage-access-hint = Bu siteler, siz bu sitedeyken siteler diğer sitelerdeki çerezleri ve site verilerini kullanabilir.
+identity-permissions-storage-access-hint = Aşağıdaki siteler, siz bu sitedeyken başka sitelerin çerezlerini ve site verilerini kullanabilir.
 identity-permissions-storage-access-learn-more = Daha fazla bilgi al
 identity-permissions-reload-hint = Değişikliklerin uygulanması için bu sayfayı tazelemeniz gerekebilir.
 identity-clear-site-data =
@@ -703,6 +709,11 @@ bookmarks-other-bookmarks-menu =
     .label = Diğer yer imleri
 bookmarks-mobile-bookmarks-menu =
     .label = Mobil yer imleri
+
+## Variables:
+##   $isVisible (boolean): if the specific element (e.g. bookmarks sidebar,
+##                         bookmarks toolbar, etc.) is visible or not.
+
 bookmarks-tools-sidebar-visibility =
     .label =
         { $isVisible ->
@@ -727,6 +738,9 @@ bookmarks-tools-menu-button-visibility =
             [true] Yer imleri menüsünü araç çubuğundan çıkar
            *[other] Yer imleri menüsünü araç çubuğuna ekle
         }
+
+##
+
 bookmarks-search =
     .label = Yer imlerinde ara
 bookmarks-tools =

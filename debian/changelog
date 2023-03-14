@@ -1,3 +1,18 @@
+firefox (111.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2023-09, also known as:
+    CVE-2023-25750, CVE-2023-25751, CVE-2023-28160, CVE-2023-28164,
+    CVE-2023-28161, CVE-2023-28162, CVE-2023-25752, CVE-2023-28176,
+    CVE-2023-28177.
+
+  * debian/control*: Bump nss build dependency.
+  * debian/control, debian/l10n/browser-l10n.control: Refresh locales.
+  * debian/browser.mozconfig.in: Disable wasm sandboxing on s390x for now.
+    It doesn't work at the moment.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 15 Mar 2023 07:56:18 +0900
+
 firefox (110.0.1-1) unstable; urgency=medium
 
   * New upstream release.

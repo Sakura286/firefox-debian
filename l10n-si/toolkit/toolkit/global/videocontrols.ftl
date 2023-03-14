@@ -10,7 +10,6 @@ videocontrols-scrubber =
 videocontrols-buffer-bar-label = පූරණය:
 videocontrols-volume-control =
     .aria-label = ශබ්දය
-
 videocontrols-play-button =
     .aria-label = වාදනය
 videocontrols-pause-button =
@@ -27,29 +26,19 @@ videocontrols-casting-button-label =
     .aria-label = තිරයට විකාශනය
 videocontrols-closed-caption-off =
     .offlabel = අක්‍රිය
-
 # This string is used as part of the Picture-in-Picture video toggle button when
 # the mouse is hovering it.
 videocontrols-picture-in-picture-label = රූපයෙන් රූපයට
-
 # This string is used as the label for a variation of the Picture-in-Picture video
 # toggle button when the mouse is hovering over the video.
 videocontrols-picture-in-picture-toggle-label = රූපයෙන් රූපයට නරඹන්න
-
 # This string is used as part of a variation of the Picture-in-Picture video toggle
 # button. When using this variation, this string appears below the toggle when the
 # mouse hovers the toggle.
 videocontrols-picture-in-picture-explainer = { -brand-short-name } හි ඔබ වෙනත් දෑ කරන අතරතුර පෙරබිමෙහි දෘශ්‍යක වාදනය කරන්න
-
 # This string is used as the label for a variation of the Picture-in-Picture video
 # toggle button when the mouse is hovering over the video.
 videocontrols-picture-in-picture-toggle-label2 = දෘශ්‍යකය පිටතට ගන්න
-
-# This string is used as part of a variation of the Picture-in-Picture video toggle
-# button. When using this variation, this string appears below the toggle when the
-# mouse hovers the toggle.
-videocontrols-picture-in-picture-explainer2 = බොහෝ තිර වඩා විනෝදජනකයි. ඔබ පිරික්සන අතරතුර මෙම දෘශ්‍යකය රූපයෙන් රූපයට වාදනය කරන්න.
-
 videocontrols-error-aborted = දෘශ්‍යකය පූරණය නැවතිණි.
 videocontrols-error-network = ජාලයේ දෝෂයක් නිසා දෘශ්‍යකය නැවත වාදනය නැවතිණි.
 videocontrols-error-decode = ගොනුව හානි වී තිබෙන නිසා දෘශ්‍යකය වාදනය කළ නොහැකිය.
@@ -57,7 +46,6 @@ videocontrols-error-src-not-supported = දෘශ්‍යක ආකෘතිය
 videocontrols-error-no-source = සහාය දක්වන ආකෘතිය සහ MIME වර්ගය සහිත දෘශ්‍යකයක් හමු නොවිණි.
 videocontrols-error-generic = නොදන්නා දෝෂයක් නිසා දෘශ්‍යකය නැවත වාදනය නැවතිණි.
 videocontrols-status-picture-in-picture = මෙම දෘශ්‍යකය රූපයෙන් රූපයට අකාරයෙන් වාදනය වේ.
-
 # This message shows the current position and total video duration
 #
 # Variables:
@@ -71,3 +59,12 @@ videocontrols-status-picture-in-picture = මෙම දෘශ්‍යකය ර
 # duration video, $position would be "5:00" and the string which is
 # surrounded by <span> would be deleted, result string would be "5:00".
 videocontrols-position-and-duration-labels = { $position }<span data-l10n-name="position-duration-format"> / { $duration }</span>
+# This is a plain text version of the videocontrols-position-and-duration-labels
+# string, used by screenreaders.
+#
+# Variables:
+#   $position (String): The current media position
+#   $duration (String): The total video duration
+videocontrols-scrubber-position-and-duration =
+    .aria-label = පිහිටීම
+    .aria-valuetext = { $position } / { $duration }

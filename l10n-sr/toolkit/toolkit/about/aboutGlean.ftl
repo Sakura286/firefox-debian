@@ -14,9 +14,62 @@ about-glean-warning =
         [neuter] { -brand-short-name(case: "gen") }
        *[other] програма { -brand-short-name }
     }.
-
 tag-pings-label = Додели ову ознаку свим послатим пинговима
 log-pings-label = Снимити пинг садржај пре слања?
 send-pings-label = Пошаљи именовани пинг
 controls-button-label = Пошаљи подешавања
+
+### "FOG", "Glean", and "Glean SDK" should remain in English.
+
+-fog-brand-name = FOG
+-glean-brand-name = Glean
+glean-sdk-brand-name = { -glean-brand-name } SDK
+glean-debug-ping-viewer-brand-name = { -glean-brand-name } Debug Ping Viewer
+about-glean-page-title2 = О { -glean-brand-name }-у
+about-glean-header = О { -glean-brand-name }-у
+about-glean-interface-description =
+    <a data-l10n-name="glean-sdk-doc-link">{ glean-sdk-brand-name }</a>
+    је библиотека за прикупљање података која се користи у { -vendor-short-name } пројектима.
+    Овај интерфејс је смишљен да га користе програмери и тестери за ручно
+    <a data-l10n-name="fog-link">тестирање</a>.
+about-glean-upload-enabled = Отпремање података је омогућено.
+about-glean-upload-disabled = Отпремање података је онемогућено.
+about-glean-upload-enabled-local = Отпремање података је омогућено само за слање на локални сервер.
+about-glean-upload-fake-enabled =
+    Отпремање података је онемогућено,
+    али ми лажемо и говоримо { glean-sdk-brand-name }-у да је омогућено
+    тако да се подаци и даље бележе локално.
+    Напомена: Ако поставите ознаку за отклањање грешака, пингови ће бити отпремљени у
+    <a data-l10n-name="glean-debug-ping-viewer">{ glean-debug-ping-viewer-brand-name }</a> без обзира на подешавања.
+# This message is followed by a bulleted list.
+about-glean-prefs-and-defines = Релевантне <a data-l10n-name="fog-prefs-and-defines-doc-link">опције и дефиниције</a> укључују:
+# Variables:
+#   $data-upload-pref-value (String): the value of the datareporting.healthreport.uploadEnabled pref. Typically "true", sometimes "false"
+# Do not translate strings between <code> </code> tags.
+about-glean-data-upload = <code>datareporting.healthreport.uploadEnabled</code>: { $data-upload-pref-value }
+# Variables:
+#   $local-port-pref-value (Integer): the value of the telemetry.fog.test.localhost_port pref. Typically 0. Can be negative.
+# Do not translate strings between <code> </code> tags.
+about-glean-local-port = <code>telemetry.fog.test.localhost_port</code>: { $local-port-pref-value }
+# Variables:
+#   $glean-android-define-value (Boolean): the value of the MOZ_GLEAN_ANDROID define. Typically "false", sometimes "true".
+# Do not translate strings between <code> </code> tags.
+about-glean-glean-android = <code>MOZ_GLEAN_ANDROID</code>: { $glean-android-define-value }
+# Variables:
+#   $moz-official-define-value (Boolean): the value of the MOZILLA_OFFICIAL define.
+# Do not translate strings between <code> </code> tags.
+about-glean-moz-official = <code>MOZILLA_OFFICIAL</code>: { $moz-official-define-value }
+about-glean-about-testing-header = О тестирању
+# This message is followed by a numbered list.
+about-glean-manual-testing =
+    Комплетна упутства су наведена у
+    <a data-l10n-name="fog-instrumentation-test-doc-link">{ -fog-brand-name } документима тестирања</a>
+    и у <a data-l10n-name="glean-sdk-doc-link">{ glean-sdk-brand-name } документацији</a>,
+    али укратко, да ручно проверите да ли ваш комплет алата ради:
+# This message is an option in a dropdown filled with untranslated names of pings.
+about-glean-no-ping-label = (немој слати пинг)
 controls-button-label-verbose = Примени подешавања и пошаљи пинг
+about-glean-about-data-header = О подацима
+about-glean-about-data-explanation =
+    За листу прикупљених података, погледајте
+    <a data-l10n-name="glean-dictionary-link">{ -glean-brand-name } речник</a>.

@@ -8,10 +8,10 @@ Subject: [NSS] Fix FTBFS on Hurd because of MAXPATHLEN
  2 files changed, 20 insertions(+), 5 deletions(-)
 
 diff --git a/security/nss/cmd/shlibsign/shlibsign.c b/security/nss/cmd/shlibsign/shlibsign.c
-index ad8f3b8..c33f2c9 100644
+index 5745426..64f6445 100644
 --- a/security/nss/cmd/shlibsign/shlibsign.c
 +++ b/security/nss/cmd/shlibsign/shlibsign.c
-@@ -725,7 +725,6 @@ main(int argc, char **argv)
+@@ -1260,7 +1260,6 @@ main(int argc, char **argv)
  #ifdef USES_LINKS
      int ret;
      struct stat stat_buf;
@@ -19,7 +19,7 @@ index ad8f3b8..c33f2c9 100644
      char *link_file = NULL;
  #endif
  
-@@ -1068,10 +1067,22 @@ main(int argc, char **argv)
+@@ -1511,10 +1510,22 @@ main(int argc, char **argv)
      }
      if (S_ISLNK(stat_buf.st_mode)) {
          char *dirpath, *dirend;

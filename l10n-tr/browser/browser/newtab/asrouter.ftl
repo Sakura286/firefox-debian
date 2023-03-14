@@ -68,6 +68,7 @@ cfr-cookie-banner-accept-button = İstekleri reddet
 cfr-cookie-banner-reject-button = Daha sonra
     .accesskey = D
 cfr-cookie-banner-handling-header-variant-1 = Daha az çerez bildirimi görün
+cfr-cookie-banner-handling-body-variant-1 = Dikkatiniz dağılmadan gezinmeniz için { -brand-short-name }, çerez bildirimlerini otomatik olarak yanıtlayabilir. { -brand-short-name }, reddedilmesi mümkün olan tüm istekleri reddedecek, mümkün olmayanları kabul edecektir.
 cfr-cookie-banner-accept-button-variant-1 = Bildirimleri kapat
     .accesskey = D
 cfr-cookie-banner-reject-button-variant-1 = Gerek yok
@@ -250,15 +251,26 @@ colorways-cfr-header-today = Bağımsız Sesler renk kuşakları bugün kullanı
 
 # Alternate headline for localization: "See fewer cookie requests"
 cfr-cookiebanner-header = Çerez bildirimlerine son!
-cfr-cookiebanner-accept-button = Bildirimleri kapat
-    .accesskey = B
+cfr-cookiebanner-body = { -brand-short-name } tarayıcınızın mümkün olduğunda tüm çerez bildirimi isteklerini otomatik reddetmesine izin verin.
+cfr-cookiebanner-accept-button-v2 = İstekleri reddet
+    .accesskey = R
 cfr-cookiebanner-reject-button = Daha sonra
     .accesskey = D
 cfr-cookiebanner-header-variant-1 = Daha az çerez bildirimi görün
+cfr-cookiebanner-body-variant-1 = Dikkatiniz dağılmadan gezinmeniz için { -brand-short-name }, çerez bildirimlerini otomatik olarak yanıtlayabilir. { -brand-short-name }, mümkün olduğu sürece tüm istekleri reddedecektir.
+cfr-cookiebanner-accept-button-variant-1 = Bildirimleri kapat
+    .accesskey = B
+cfr-cookiebanner-reject-button-variant-1 = Hayır, gerek yok
+    .accesskey = H
+cfr-cookiebanner-header-variant-2 = Çerez bildirimlerini azaltın
+cfr-cookiebanner-body-variant-2 = { -brand-short-name }, mümkün olduğunda web sitelerinin çerez onayı taleplerini reddederek, gördüğünüz çerez bildirimlerini azaltabilir.
 cfr-cookiebanner-accept-button-variant-2 = İzin ver
     .accesskey = z
+cfr-cookiebanner-reject-button-variant-2 = Daha sonra
+    .accesskey = D
 
 ## These strings are used in the Fox doodle Pin/set default spotlights
 
 july-jam-headline = Sizi koruyoruz
+july-jam-body = { -brand-short-name }, her ay kullanıcı başına ortalama 3.000 takip kodunu engelleyerek internete güvenli ve hızlı erişim sağlıyor.
 july-jam-set-default-primary = Bağlantılarımı { -brand-short-name } ile aç

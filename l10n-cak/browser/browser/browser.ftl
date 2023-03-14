@@ -38,11 +38,47 @@ browser-main-window-mac =
     .data-title-private = { -brand-full-name } - (Palaqinem Wichin)
     .data-content-title-default = { $content-title }
     .data-content-title-private = { $content-title } - (Palaqinem Wichin)
+# These are the default window titles everywhere except macOS. The first two
+# attributes are used when the web content opened has no title:
+#
+# default - "Mozilla Firefox"
+# private - "Mozilla Firefox (Private Browsing)"
+#
+# The last two are for use when there *is* a content title.
+# Variables:
+#  $content-title (String): the title of the web content.
+browser-main-window-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = { -brand-full-name } Ichinan Okem
+    .data-content-title-default = { $content-title } — { -brand-full-name }
+    .data-content-title-private = { $content-title } — { -brand-full-name } Ichinan Okem
+# These are the default window titles on macOS. The first two are for use when
+# there is no content title:
+#
+# "default" - "Mozilla Firefox"
+# "private" - "Mozilla Firefox — (Private Browsing)"
+#
+# The last two are for use when there *is* a content title.
+# Do not use the brand name in the last two attributes, as we do on non-macOS.
+#
+# Also note the other subtle difference here: we use a `-` to separate the
+# brand name from `(Private Browsing)`, which does not happen on other OSes.
+#
+# Variables:
+#  $content-title (String): the title of the web content.
+browser-main-window-mac-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = { -brand-full-name } — Ichinan Okem
+    .data-content-title-default = { $content-title }
+    .data-content-title-private = { $content-title } — Ichinan Okem
 # This gets set as the initial title, and is overridden as soon as we start
 # updating the titlebar based on loaded tabs or private browsing state.
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
+# The non-variable portion of this MUST match the translation of
+# "PRIVATE_BROWSING_SHORTCUT_TITLE" in custom.properties
+private-browsing-shortcut-text-2 = { -brand-shortcut-name } Ichinan Okem
 
 ##
 
@@ -87,6 +123,10 @@ urlbar-plugins-notification-anchor =
     .tooltiptext = Tinuk'samajïx rokisaxik nak'ab'äl
 urlbar-web-rtc-share-devices-notification-anchor =
     .tooltiptext = Tinuk'samajïx ri rukomonik elesäy awachib'äl chuqa' ri q'axäy atzij rik'in ri ruxaq k'amaya'l
+# "Speakers" is used in a general sense that might include headphones or
+# another audio output connection.
+urlbar-web-rtc-share-speaker-notification-anchor =
+    .tooltiptext = Tinuk'samajïx ri rukomonik q'axäy atzij rik'in ri ruxaq k'amaya'l
 urlbar-autoplay-notification-anchor =
     .tooltiptext = Tijaq ri rupas ruyonil tzijonem
 urlbar-persistent-storage-notification-anchor =
@@ -104,6 +144,15 @@ urlbar-tip-icon-description =
     .alt = Pixa':
 urlbar-result-menu-button =
     .title = Tijaq k'utsamaj
+urlbar-result-menu-learn-more =
+    .label = Tetamäx ch'aqa' chik
+    .accesskey = t
+urlbar-result-menu-remove-from-history =
+    .label = Tiyuj pa natab'äl
+    .accesskey = y
+urlbar-result-menu-tip-get-help =
+    .label = Tk'ul to'ïk
+    .accesskey = t
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -112,6 +161,8 @@ urlbar-result-menu-button =
 
 urlbar-search-tips-onboard = Jub'a' katz'ib'an, k'ïy tawila': Tikanöx { $engineName } choj pa rochoch etalib'äl.
 urlbar-search-tips-redirect-2 = Tatikirisaj kanoxïk pa ri rukajtz'ik ochochib'äl richin ye'atz'ët taq ruchilab'exik { $engineName } chuqa' runatab'al awokik'amaya'l.
+# Make sure to match the name of the Search panel in settings.
+urlbar-search-tips-persist = Wakami man k'ayew ta ri kanoxïk. Tatojtob'ej nakanoj ri nawajo' wawe' pa ri kikajtz'ik ochochib'äl. We nawajo' nak'üt ri URL, takanoj Tikanöx, pa ri runuk'ulem.
 # Prompts users to use the Urlbar when they are typing in the domain of a
 # search engine, e.g. google.com or amazon.com.
 urlbar-tabtosearch-onboard = Tacha' re chojokem richin anin nawïl ri nakanoj.
@@ -228,11 +279,67 @@ search-one-offs-tabs =
     .tooltiptext = Taq ruwi' ({ $restrict })
 search-one-offs-history =
     .tooltiptext = Natab'äl ({ $restrict })
+search-one-offs-actions =
+    .tooltiptext = Taq b'anoj ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
+# Opens the about:addons page in the home / recommendations section
+quickactions-addons = Ketz'et taq Tz'aqat
+quickactions-cmd-addons2 = taq tz'aqat
+# Opens the bookmarks library window
+quickactions-bookmarks2 = Kenuk'samajïx taq yaketal
+quickactions-cmd-bookmarks = taq yaketal
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = Tiyuj el ri natab'äl
+quickactions-cmd-clearhistory = tiyuj natab'äl
+# Opens about:downloads page
+quickactions-downloads2 = Ketz'et taq qasanïk
+quickactions-cmd-downloads = taq qasanïk
+# Opens about:addons page in the extensions section
+quickactions-extensions = Kinuk'samajixik taq k'amal
+quickactions-cmd-extensions = taq k'amal
+# Opens the devtools web inspector
+quickactions-inspector2 = Kejaq taq Rusamajib'al Nuk'unel
+quickactions-cmd-inspector = nik'onel, rusamajib'al nuk'unel
+# Opens about:logins
+quickactions-logins2 = Kenuk'samajïx ewan taq tzij
+quickactions-cmd-logins = Kitikirisaxik molojri'ïl, ewan taq tzij
+# Opens about:addons page in the plugins section
+quickactions-plugins = Tinuk'samajïx nak'ab'äl
+quickactions-cmd-plugins = taq nak'ab'äl
+# Opens the print dialog
+quickactions-print2 = Titz'ajb'äx ruxaq
+quickactions-cmd-print = titz'ajb'äx
+# Opens a new private browsing window
+quickactions-private2 = Tijaq ichinan tzuwäch
+quickactions-cmd-private = ichinan okem
+# Opens a SUMO article explaining how to refresh
+quickactions-refresh = Titzolïx { -brand-short-name }
+quickactions-cmd-refresh = titzolïx
+# Restarts the browser
+quickactions-restart = Titikirisäx chik { -brand-short-name }
+quickactions-cmd-restart = titikirisäx chik
+# Opens the screenshot tool
+quickactions-screenshot3 = Tichap jun chapoj wachib'äl
+quickactions-cmd-screenshot = chapoj ruwäch
+# Opens about:preferences
+quickactions-settings2 = Tinuk'samajïx runuk'ulem
+quickactions-cmd-settings = taq nuk'ulem, taq ajowab'äl, taq cha'oj
+# Opens about:addons page in the themes section
+quickactions-themes = Kenuk'samajïx taq wachinel
+quickactions-cmd-themes = wachinel
+# Opens a SUMO article explaining how to update the browser
+quickactions-update = Tik'ex { -brand-short-name }
+quickactions-cmd-update = tik'ex
+# Opens the view-source UI with current pages source
+quickactions-viewsource2 = Titz'et Ruxe'el Ruxaq
+quickactions-cmd-viewsource = titz'et ruxe'el, xe'el
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Tetamäx ch'aqa' chik chi kij ri Anin taq b'anoj
 
 ## Bookmark Panel
 
@@ -417,6 +524,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = Richin nokisäx ri F12 chojokem, nab'ey tajaqa' ri DevTools rik'in ri rucha'osamaj Web B'anonel.
+enable-devtools-popup-description2 = Richin nokisäx ri F12 chojokem, nab'ey tajaqa' ri DevTools rik'in ri rucha'osamaj rusamajib'al okik'amaya'l.
 
 ## URL Bar
 
@@ -452,6 +560,10 @@ urlbar-placeholder-search-mode-other-history =
 urlbar-placeholder-search-mode-other-tabs =
     .placeholder = Ketz'ib'äx tzij yekanöx
     .aria-label = Kekanöx ruwi'
+# This placeholder is used when searching quick actions.
+urlbar-placeholder-search-mode-other-actions =
+    .placeholder = Ketz'ib'äx tzij yekanöx
+    .aria-label = Kekanöx taq b'anoj
 # Variables
 #  $name (String): the name of the user's default search engine
 urlbar-placeholder-with-name =
@@ -527,6 +639,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = Kekanöx taq Yaketal
 urlbar-result-action-search-history = Tikanöx Natab'äl
 urlbar-result-action-search-tabs = Kekanöx taq Ruwi'
+urlbar-result-action-search-actions = Kekanöx taq b'anoj
 
 ## Labels shown above groups of urlbar results
 
@@ -534,6 +647,15 @@ urlbar-result-action-search-tabs = Kekanöx taq Ruwi'
 # urlbar results.
 urlbar-group-firefox-suggest =
     .label = { -firefox-suggest-brand-name }
+# A label shown above the search suggestions group in the urlbar results. It
+# should use sentence case.
+# Variables
+#  $engine (String): the name of the search engine providing the suggestions
+urlbar-group-search-suggestions =
+    .label = Taq ruchilab'exik { $engine }
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = Anin taq b'anoj
 
 ## Reader View toolbar buttons
 
@@ -588,6 +710,11 @@ bookmarks-other-bookmarks-menu =
     .label = Ch'aqa' chik taq Yaketal
 bookmarks-mobile-bookmarks-menu =
     .label = Taq ruyaketal oyonib'äl
+
+## Variables:
+##   $isVisible (boolean): if the specific element (e.g. bookmarks sidebar,
+##                         bookmarks toolbar, etc.) is visible or not.
+
 bookmarks-tools-sidebar-visibility =
     .label =
         { $isVisible ->
@@ -612,12 +739,17 @@ bookmarks-tools-menu-button-visibility =
             [true] Tiyuj el Kik'utsamaj taq Yaketal pa Molsamajib'äl
            *[other] Titz'aqatisäx Kik'utsamaj taq Yaketal pa Molsamajib'äl
         }
+
+##
+
 bookmarks-search =
     .label = Kekanöx Yaketal
 bookmarks-tools =
     .label = Taq kisamajib'al ri yakoj etal
 bookmarks-bookmark-edit-panel =
     .label = Tinuk' re yaketal re'
+bookmarks-subview-edit-bookmark =
+    .label = Tinuk' re yaketal re'…
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -634,6 +766,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = Titz'aqatisäx Ruwi' pa Yaketal
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = Titz'aqatisäx ruwi' pa yaketal…
 
 ## Library Panel items
 
@@ -738,6 +873,9 @@ popups-infobar-block =
 popups-infobar-dont-show-message =
     .label = Man tel pe re rutzijol re' toq xkeq'at taq silon wachib'äl
     .accesskey = N
+edit-popup-settings =
+    .label = Tinuk'samajïx kinuk'ulem elenel taq tzuwäch…
+    .accesskey = n
 picture-in-picture-hide-toggle =
     .label = Tewäx Rupitz'b'al Picture-in-Picture
     .accesskey = T
@@ -745,6 +883,12 @@ picture-in-picture-hide-toggle =
 ## Since the default position for PiP controls does not change for RTL layout,
 ## right-to-left languages should use "Left" and "Right" as in the English strings,
 
+picture-in-picture-move-toggle-right =
+    .label = Tisilöx rusamajib'al Picture-in-Picture pan ajkiq'a'
+    .accesskey = k
+picture-in-picture-move-toggle-left =
+    .label = Tisilöx rusamajib'al Picture-in-Picture pa xokon
+    .accesskey = k
 
 ##
 
@@ -788,6 +932,9 @@ tabs-toolbar-list-all-tabs =
 
 ## Infobar shown at startup to suggest session-restore
 
+# <img data-l10n-name="icon"/> will be replaced by the application menu icon
+restore-session-startup-suggestion-message = <strong> ¿La yejaq taq ruwi' xe'ik'o yan?</strong> Yatikïr natzolij ri amolojri'ïl pa ri rucha'ob'äl choköy{ -brand-short-name } <img data-l10n-name="icon"/>, pa Natab'äl.
+restore-session-startup-suggestion-button = Tik'ut achi'el
 
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
 
@@ -795,13 +942,23 @@ data-reporting-notification-message = { -brand-short-name } pa ruyonil yerutäq 
 data-reporting-notification-button =
     .label = Tincha' na ri ninkomonij
     .accesskey = T
+# Label for the indicator shown in the private browsing window titlebar.
+private-browsing-indicator-label = Ichinan okem
 
 ## Unified extensions (toolbar) button
 
+unified-extensions-button =
+    .label = Taq k'amal
+    .tooltiptext = Taq k'amal
 
 ## Unified extensions button when permission(s) are needed.
 ## Note that the new line is intentionally part of the tooltip.
 
+unified-extensions-button-permissions-needed =
+    .label = Taq k'amal
+    .tooltiptext =
+        Taq k'amal
+        Xe'ajowäx ya'oj q'ij
 
 ## Autorefresh blocker
 
@@ -810,3 +967,12 @@ refresh-blocked-redirect-label = { -brand-short-name } man xuya' ta q'ij chi re 
 refresh-blocked-allow =
     .label = Tiya' q'ij
     .accesskey = y
+
+## Firefox Relay integration
+
+firefox-relay-offer-why-relay = { -relay-brand-name } taya' ruk'oj ri qitzij rochochib'al ataqoya'l richin nato' nachajij chi kiwäch kichayuxik taq tzij chuqa' taq spam.
+firefox-relay-offer-how-we-integrate = Toq nawoqaj, yatikïr ye'atz'ük k'ak'a' taq ruk'oj rutaqoya'l { -relay-brand-short-name } chupam ri runuk'samajel ewan taq rutzij { -brand-shorter-name }.
+# Variables:
+#  $sitename (String): name of the site where user enters their Relay mask
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-does = Reenviaremos todos los correos electrónicos de <strong>{ $sitename }</strong> pa <strong>{ $useremail }</strong>.

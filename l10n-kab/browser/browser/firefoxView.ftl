@@ -47,6 +47,7 @@ firefoxview-tabpickup-password-locked-description = I ulqaḍ n waccaren-ik·im,
 firefoxview-tabpickup-password-locked-link = Issin ugar
 firefoxview-tabpickup-password-locked-primarybutton = Sekcem awal uffir agejdan
 firefoxview-tabpickup-signed-out-header = Kcem akken ad talseḍ tuqqna
+firefoxview-tabpickup-signed-out-description = I wakken a talseḍ tuqqna s tririt n waccaren-ik·im, qqen ɣer { -fxaccount-brand-name }.
 firefoxview-tabpickup-signed-out-primarybutton = Kcem
 firefoxview-tabpickup-syncing = Seqɛed tiɣimit mi ara tessemtawayeḍ accaren-ik·im. Ur yettɛeṭṭil ara.
 firefoxview-mobile-promo-header = Awi-d accaren seg tiliɣri-inek·inem neɣ seg tfelwit n uselken
@@ -69,13 +70,13 @@ firefoxview-pickup-tabs-badge = Armud aneggaru
 firefoxview-tabs-list-tab-button =
     .title = Ldi { $targetURI } deg yiccer amaynut
 firefoxview-try-colorways-button = Ɛreḍ afran n yiniten
-firefoxview-no-current-colorway-collection = Afran n yiniten amaynut la d-teddun
 firefoxview-change-colorway-button = Beddel afran n yiniten
 # Variables:
 #  $intensity (String): Colorway intensity
 #  $collection (String): Colorway Collection name
 firefoxview-colorway-description = { $intensity } · { $collection }
 firefoxview-synced-tabs-placeholder-header = Ulac acu ara twaliḍ akka tura
+firefoxview-synced-tabs-placeholder-body = Tikkelt-nniḍen mi ara teliḍ asebter deg { -brand-product-name } ɣef yibenk-nniḍen, a t-tafeḍ dagi ur tebniḍ fell-as.
 firefoxview-collapse-button-show =
     .title = Sken tabdart
 firefoxview-collapse-button-hide =

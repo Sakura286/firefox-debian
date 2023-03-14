@@ -7,7 +7,7 @@ Subject: Allow to override rust LTO flag
  1 file changed, 3 insertions(+), 1 deletion(-)
 
 diff --git a/config/makefiles/rust.mk b/config/makefiles/rust.mk
-index 9afd7e7..2848d04 100644
+index 602ba45..9b9db14 100644
 --- a/config/makefiles/rust.mk
 +++ b/config/makefiles/rust.mk
 @@ -92,8 +92,9 @@ ifndef rustflags_sancov

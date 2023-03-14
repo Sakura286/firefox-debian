@@ -144,6 +144,9 @@ urlbar-tip-icon-description =
     .alt = Patarimas:
 urlbar-result-menu-button =
     .title = Atverti meniu
+urlbar-result-menu-remove-from-history =
+    .label = Pašalinti iš žurnalo
+    .accesskey = P
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -249,7 +252,7 @@ search-one-offs-engine-with-alias =
 # Variables:
 #  $engineName (String): The name of the engine.
 search-one-offs-add-engine =
-    .label = Pirdėti „{ $engineName }“
+    .label = Pridėti „{ $engineName }“
     .tooltiptext = Pridėti ieškyklę „{ $engineName }“
     .aria-label = Pridėti ieškyklę „{ $engineName }“
 # When more than 5 engines are offered by a web page, they are grouped in a
@@ -281,31 +284,29 @@ search-one-offs-actions =
 quickactions-addons = Peržiūrėti priedus
 quickactions-cmd-addons2 = priedai
 # Opens the bookmarks library window
-quickactions-bookmarks = Peržiūrėti adresyną
+quickactions-bookmarks2 = Tvarkyti adresyną
 quickactions-cmd-bookmarks = adresynas
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Išvalyti žurnalą
 quickactions-cmd-clearhistory = išvalyti žurnalą
 # Opens about:downloads page
-quickactions-downloads = Atverti atsiuntimus
+quickactions-downloads2 = Žiūrėti atsiuntimus
 quickactions-cmd-downloads = atsiuntimai
 # Opens about:addons page in the extensions section
 quickactions-extensions = Tvarkyti priedus
 quickactions-cmd-extensions = priedai
 # Opens the devtools web inspector
-quickactions-inspector = Atverti tyriklį
+quickactions-inspector2 = Atverti programuotojų priemones
 quickactions-cmd-inspector = tyriklis, devtools
 # Opens about:logins
-quickactions-logins = Peržiūrėti prisijungimus
+quickactions-logins2 = Tvarkyti slaptažodžius
 quickactions-cmd-logins = prisijungimai, slaptažodžiai
 # Opens about:addons page in the plugins section
 quickactions-plugins = Tvarkyti papildinius
 quickactions-cmd-plugins = papildiniai
 # Opens the print dialog
-quickactions-print = Spausdinti
+quickactions-print2 = Spausdinti puslapį
 quickactions-cmd-print = spausdinti
-# Opens a new private browsing window
-quickactions-private = Atverti privataus naršymo langą
 quickactions-cmd-private = privatusis naršymas
 # Opens a SUMO article explaining how to refresh
 quickactions-refresh = Atšviežinti „{ -brand-short-name }“
@@ -314,10 +315,10 @@ quickactions-cmd-refresh = atšviežinti
 quickactions-restart = Paleisti „{ -brand-short-name }“ iš naujo
 quickactions-cmd-restart = paleisti iš naujo
 # Opens the screenshot tool
-quickactions-screenshot2 = Padaryti ekrano nuotrauką
+quickactions-screenshot3 = Padaryti ekrano nuotrauką
 quickactions-cmd-screenshot = ekrano nuotrauka
 # Opens about:preferences
-quickactions-settings = Atverti nuostatas
+quickactions-settings2 = Keisti nuostatas
 quickactions-cmd-settings = nustatymai, nuostatos, parinktys
 # Opens about:addons page in the themes section
 quickactions-themes = Tvarkyti apvalkalus
@@ -326,7 +327,7 @@ quickactions-cmd-themes = grafiniai apvalkalai
 quickactions-update = Atnaujinti „{ -brand-short-name }“
 quickactions-cmd-update = naujinti
 # Opens the view-source UI with current pages source
-quickactions-viewsource = Pirminis tekstas
+quickactions-viewsource2 = Pirminis tekstas
 quickactions-cmd-viewsource = pirminis tekstas
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -705,6 +706,11 @@ bookmarks-other-bookmarks-menu =
     .label = Kiti adresai
 bookmarks-mobile-bookmarks-menu =
     .label = Mobilusis adresynas
+
+## Variables:
+##   $isVisible (boolean): if the specific element (e.g. bookmarks sidebar,
+##                         bookmarks toolbar, etc.) is visible or not.
+
 bookmarks-tools-sidebar-visibility =
     .label =
         { $isVisible ->
@@ -729,6 +735,9 @@ bookmarks-tools-menu-button-visibility =
             [true] Išimti adresyno meniu iš priemonių juostos
            *[other] Pridėti adresyno meniu į priemonių juostą
         }
+
+##
+
 bookmarks-search =
     .label = Ieškoti adresyne
 bookmarks-tools =
@@ -954,3 +963,12 @@ refresh-blocked-redirect-label = „{ -brand-short-name }“ neleido šiam tinkl
 refresh-blocked-allow =
     .label = Leisti
     .accesskey = L
+
+## Firefox Relay integration
+
+firefox-relay-offer-why-relay = „{ -relay-brand-name }“ užmaskuoja jūsų tikrąjį el. pašto adresą, kad apsaugotų jus nuo duomenų nutekėjimų ir nepageidaujamų laiškų.
+firefox-relay-offer-how-we-integrate = Tęsdami galėsite generuoti naujas „{ -relay-brand-short-name }“ el. pašto kaukes tiesiai iš „{ -brand-shorter-name }“ slaptažodžių tvarkytuvės.
+# Variables:
+#  $sitename (String): name of the site where user enters their Relay mask
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-does = Visus el. laiškus iš <strong>{ $sitename }</strong> persiųsime į <strong>{ $useremail }</strong>.

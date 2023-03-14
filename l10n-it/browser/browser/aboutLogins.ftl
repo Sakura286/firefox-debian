@@ -14,6 +14,10 @@ about-logins-page-title = Credenziali e password
 login-filter =
     .placeholder = Cerca nelle credenziali
 
+about-logins-login-filter =
+   .placeholder = Cerca nelle credenziali
+   .key = F
+
 create-login-button = Inserisci nuove credenziali
 create-new-login-button =
   .title = Inserisci nuove credenziali
@@ -43,6 +47,13 @@ about-logins-menu-menuitem-help = Supporto
 login-list =
     .aria-label = Credenziali corrispondenti ai criteri di ricerca
 login-list-count = { $count } credenziali
+
+login-list-filtered-count =
+  { $total ->
+      [one] { $count } di { $total } credenziale
+     *[other] { $count } di { $total } credenziali
+  }
+
 login-list-sort-label-text = Ordina per:
 login-list-name-option = Nome (A-Z)
 login-list-name-reverse-option = Nome (Z-A)
@@ -114,7 +125,7 @@ login-item-time-used = Ultimo utilizzo: { DATETIME($timeUsed, day: "numeric", mo
 ## (e.g. updated, created, etc.)
 
 login-item-timeline-point-date = { DATETIME($datetime, day: "numeric", month: "short", year: "numeric") }
-login-item-timeline-action-created = Crezione
+login-item-timeline-action-created = Creazione
 login-item-timeline-action-updated = Aggiornamento
 login-item-timeline-action-used = Utilizzo
 

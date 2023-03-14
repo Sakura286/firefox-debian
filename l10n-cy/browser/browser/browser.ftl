@@ -17,8 +17,8 @@
 browser-main-window =
     .data-title-default = { -brand-full-name }
     .data-title-private = { -brand-full-name } (Pori Preifat)
-    .data-content-title-default = { $content-title } - { -brand-full-name }
-    .data-content-title-private = { $content-title } - { -brand-full-name } (Pori Preifat)
+    .data-content-title-default = { $content-title } — { -brand-full-name }
+    .data-content-title-private = { $content-title } — { -brand-full-name } (Pori Preifat)
 # These are the default window titles on macOS. The first two are for use when
 # there is no content title:
 #
@@ -35,9 +35,9 @@ browser-main-window =
 #  $content-title (String): the title of the web content.
 browser-main-window-mac =
     .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } - (Pori Preifat)
+    .data-title-private = { -brand-full-name } — (Pori Preifat)
     .data-content-title-default = { $content-title }
-    .data-content-title-private = { $content-title } - (Pori Preifat)
+    .data-content-title-private = { $content-title } — (Pori Preifat)
 # These are the default window titles everywhere except macOS. The first two
 # attributes are used when the web content opened has no title:
 #
@@ -143,7 +143,10 @@ urlbar-search-tips-confirm-short = Iawn
 urlbar-tip-icon-description =
     .alt = Awgrym:
 urlbar-result-menu-button =
-    .title = Agor y ddewislen
+    .title = Agor dewislen
+urlbar-result-menu-learn-more =
+    .label = Dysgu rhagor
+    .accesskey = D
 urlbar-result-menu-remove-from-history =
     .label = Tynnu o'r hanes
     .accesskey = T
@@ -166,7 +169,7 @@ urlbar-tabtosearch-onboard = Dewiswch y llwybr byr hwn i ddod o hyd i'r hyn sydd
 
 ## Local search mode indicator labels in the urlbar
 
-urlbar-search-mode-bookmarks = Nodau tudalen
+urlbar-search-mode-bookmarks = Nodau Tudalen
 urlbar-search-mode-tabs = Tabiau
 urlbar-search-mode-history = Hanes
 urlbar-search-mode-actions = Gweithredoedd
@@ -294,7 +297,7 @@ quickactions-clearhistory = Clirio Hanes
 quickactions-cmd-clearhistory = clirio hanes
 # Opens about:downloads page
 quickactions-downloads2 = Gweld llwythi
-quickactions-cmd-downloads = llwythi
+quickactions-cmd-downloads = llwythi i lawr
 # Opens about:addons page in the extensions section
 quickactions-extensions = Rheoli estyniadau
 quickactions-cmd-extensions = estyniadau
@@ -332,7 +335,7 @@ quickactions-cmd-themes = themâu
 quickactions-update = Diweddaru { -brand-short-name }
 quickactions-cmd-update = diweddaru
 # Opens the view-source UI with current pages source
-quickactions-viewsource2 = Gweld Ffynhonnell Tudalen
+quickactions-viewsource2 = Darllen Cod Gwreiddiol y Dudalen
 quickactions-cmd-viewsource = gweld ffynhonnell, ffynhonnell
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -340,8 +343,8 @@ quickactions-learn-more =
 
 ## Bookmark Panel
 
-bookmarks-add-bookmark = Ychwanegu Nod Tudalen
-bookmarks-edit-bookmark = Golygu Nod Tudalen
+bookmarks-add-bookmark = Ychwanegu nod tudalen
+bookmarks-edit-bookmark = Golygu nod tudalen
 bookmark-panel-cancel =
     .label = Diddymu
     .accesskey = D
@@ -425,7 +428,7 @@ identity-description-passive-loaded-mixed = Er bod { -brand-short-name } wedi rh
 identity-description-active-loaded = Mae'r wefan yn cynnwys yn deunydd nad yw'n ddiogel (megis sgriptiau) ac nid yw eich cysylltiad â nhw'n breifat.
 identity-description-active-loaded-insecure = Gall gwybodaeth fyddwch yn ei gyflwyno cael ei weld gan eraill (megis cyfrineiriau, negeseuon, cardiau credyd, ac ati.).
 identity-learn-more =
-    .value = Dysgu Rhagor
+    .value = Dysgu rhagor
 identity-disable-mixed-content-blocking =
     .label = Analluogi diogelu dros dro
     .accesskey = A
@@ -433,7 +436,7 @@ identity-enable-mixed-content-blocking =
     .label = Galluogi diogelu
     .accesskey = G
 identity-more-info-link-text =
-    .label = Rhagor o Wybodaeth
+    .label = Rhagor o wybodaeth
 
 ## Window controls
 
@@ -650,7 +653,7 @@ urlbar-result-action-calculator-result = = { $result }
 ## In these actions "Search" is a verb, followed by where the search is performed.
 
 urlbar-result-action-search-bookmarks = Chwilio'r Nodau Tudalen
-urlbar-result-action-search-history = Chwilio'r Hanes
+urlbar-result-action-search-history = Chwilio'ch Hanes
 urlbar-result-action-search-tabs = Chwilio'r Tabiau
 urlbar-result-action-search-actions = Gweithredoedd Chwilio
 
@@ -703,7 +706,7 @@ crashed-subframe-message = <strong>Mae rhan o'r dudalen hon wedi chwalu.</strong
 crashed-subframe-title =
     .title = <strong>Mae rhan o'r dudalen hon wedi chwalu.</strong> Er mwyn rhoi gwybod i { -brand-product-name } am y mater hwn a'i drwsio'n gynt, cyflwynwch adroddiad.
 crashed-subframe-learnmore-link =
-    .value = Dysgu Rhagor
+    .value = Dysgu rhagor
 crashed-subframe-submit =
     .label = Cyflwyno Adroddiad
     .accesskey = A
@@ -711,7 +714,7 @@ crashed-subframe-submit =
 ## Bookmarks panels, menus and toolbar
 
 bookmarks-manage-bookmarks =
-    .label = Rheoli Nodau Tudalen
+    .label = Rheoli nodau tudalen
 bookmarks-recent-bookmarks-panel-subheader = Nodau Tudalen Diweddar
 bookmarks-toolbar-chevron =
     .tooltiptext = Dangos pob ffolder nod tudalen
@@ -723,6 +726,11 @@ bookmarks-other-bookmarks-menu =
     .label = Nodau Tudalen Eraill
 bookmarks-mobile-bookmarks-menu =
     .label = Nodau Tudalen Symudol
+
+## Variables:
+##   $isVisible (boolean): if the specific element (e.g. bookmarks sidebar,
+##                         bookmarks toolbar, etc.) is visible or not.
+
 bookmarks-tools-sidebar-visibility =
     .label =
         { $isVisible ->
@@ -747,12 +755,15 @@ bookmarks-tools-menu-button-visibility =
             [true] Tynnu Dewislen Nodau Tudalen o'r Bar Offer
            *[other] Ychwanegu Dewislen Nodau Tudalen i'r Bar Offer
         }
+
+##
+
 bookmarks-search =
     .label = Chwilio'r Nodau Tudalen
 bookmarks-tools =
     .label = Offer Nodau Tudalen
 bookmarks-bookmark-edit-panel =
-    .label = Golygu'r Nod Tudalen
+    .label = Golygu'r nod tudalen
 bookmarks-subview-edit-bookmark =
     .label = Golygu'r nod tudalen…
 # The aria-label is a spoken label that should not include the word "toolbar" or
@@ -832,13 +843,13 @@ toolbar-button-synced-tabs =
 # Variables
 # $shortcut (string) - Keyboard shortcut to open a new private browsing window
 toolbar-button-new-private-window =
-    .label = Ffenestr Breifat Newydd
-    .tooltiptext = Agor ffenestr Pori Preifat newydd ({ $shortcut })
+    .label = Ffenestr breifat newydd
+    .tooltiptext = Agor ffenestr pori preifat newydd ({ $shortcut })
 
 ## EME notification panel
 
 eme-notifications-drm-content-playing = Mae peth sain a fideo ar y wefan yn defnyddio meddalwedd DRM, gall gyfyngu'r hyn y gall { -brand-short-name } ei wneud gydag ef.
-eme-notifications-drm-content-playing-manage = Rheoli Gosodiadau
+eme-notifications-drm-content-playing-manage = Rheoli gosodiadau
 eme-notifications-drm-content-playing-manage-accesskey = R
 eme-notifications-drm-content-playing-dismiss = Cau
 eme-notifications-drm-content-playing-dismiss-accesskey = C
@@ -906,7 +917,7 @@ picture-in-picture-move-toggle-left =
 navbar-accessible =
     .aria-label = Llywio
 navbar-downloads =
-    .label = Llwytho i Lawr
+    .label = Llwythi i lawr
 navbar-overflow =
     .tooltiptext = Rhagor o offer…
 # Variables:

@@ -59,10 +59,20 @@ cfr-doorhanger-extension-total-users =
 
 ## Cookie Banner Handling Onboarding
 
+# Simplified version of the headline if the original text doesn't work
+# in your language: `See fewer cookie requests`.
+cfr-cookie-banner-handling-header = Dayen iɣarracen n yinagan n tuqqna!
+cfr-cookie-banner-accept-button = Sefsex Tittriwin
+    .accesskey = f
 cfr-cookie-banner-reject-button = Mačči tura
     .accesskey = M
+cfr-cookie-banner-handling-header-variant-1 = Wali cwiṭ n yisfuyla udhimen n yinagan n tuqqna
+cfr-cookie-banner-accept-button-variant-1 = Mdel isfuyla udhimen
+    .accesskey = d
 cfr-cookie-banner-reject-button-variant-1 = Ala tanemmirt
     .accesskey = t
+cfr-cookie-banner-handling-header-variant-2 = Asenqes n yiɣarracen n yinagan n tuqqna
+cfr-cookie-banner-handling-body-variant-2 = Sireg { -brand-short-name }ad yagi asuter n uqbel n yinagan n tuqqna ma yella wamek neɣ ad yeqbel anekcum ɣer yinagan n tuqqna ma ulac amek?
 cfr-cookie-banner-accept-button-variant-2 = Sireg
     .accesskey = S
 cfr-cookie-banner-reject-button-variant-2 = Mačči tura
@@ -224,11 +234,23 @@ firefoxview-spotlight-promo-secondarybutton = Suref
 
 colorways-cfr-primarybutton = Fren afran n yiniten
     .accesskey = F
+colorways-cfr-header-28days = Afran n yiniten n tuɣac tilelliyin ad ifakk deg 16 deg yennayer
+colorways-cfr-header-14days = Afran n yiniten n tuɣac tilelliyin ad ifakk deg sin n yimalasen
+colorways-cfr-header-7days = Afran n yiniten n tuɣac tilelliyin ad ifakk deg yimalas-a.
+colorways-cfr-header-today = Afran n yiniten n tuɣac tilelliyin ad ifakk ass-a
 
 ## Cookie Banner Handling CFR
 
+# Alternate headline for localization: "See fewer cookie requests"
+cfr-cookiebanner-header = Dayen iɣarracen n yinagan n tuqqna!
+cfr-cookiebanner-body = Sireg { -brand-short-name } ad yagi s wudem awurman akk idurar n yiɣarracen n yinagan n tuqqna ma yella wamek.
+cfr-cookiebanner-accept-button-v2 = Aggi tuttriwin
+    .accesskey = g
 cfr-cookiebanner-reject-button = Mačči tura
     .accesskey = M
+cfr-cookiebanner-header-variant-1 = Wali cwiṭ n yisfuyla udhimen n yinagan n tuqqna
+cfr-cookiebanner-accept-button-variant-1 = Mdel isfuyla udhimen
+    .accesskey = d
 cfr-cookiebanner-reject-button-variant-1 = Ala, tanemmirt
     .accesskey = L
 cfr-cookiebanner-header-variant-2 = Asenqes n yiɣarracen n yinagan n tuqqna

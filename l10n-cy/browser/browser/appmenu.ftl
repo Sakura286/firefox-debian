@@ -16,15 +16,15 @@ appmenuitem-banner-update-unsupported =
 appmenuitem-banner-update-restart =
     .label = Mae diweddariad ar gael — ailgychwyn nawr
 appmenuitem-new-tab =
-    .label = Tab Newydd
+    .label = Tab newydd
 appmenuitem-new-window =
     .label = Ffenestr Newydd
 appmenuitem-new-private-window =
-    .label = Ffenestr Breifat Newydd
+    .label = Ffenestr breifat newydd
 appmenuitem-history =
     .label = Hanes
 appmenuitem-downloads =
-    .label = Llwythi
+    .label = Llwythi i lawr
 appmenuitem-passwords =
     .label = Cyfrineiriau
 appmenuitem-addons-and-themes =
@@ -90,7 +90,7 @@ appmenu-remote-tabs-welcome = Gweld rhestr o dabiau o'ch dyfeisiau eraill.
 appmenu-remote-tabs-unverified = Mae angen i'ch cyfrif cael ei gwirio.
 appmenuitem-fxa-toolbar-sync-now2 = Cydweddu Nawr
 appmenuitem-fxa-sign-in = Mewngofnodi i { -brand-product-name }
-appmenuitem-fxa-manage-account = Rheoli Cyfrif
+appmenuitem-fxa-manage-account = Rheoli cyfrif
 appmenu-fxa-header2 = { -fxaccount-brand-name }
 # Variables
 # $time (string) - Localized relative time since last sync (e.g. 1 second ago,
@@ -167,10 +167,15 @@ profiler-popup-capture-shortcut =
 # devtools/client/performance-new/popup/background.jsm.js
 # Please take care that the same values are also defined in devtools' perftools.ftl.
 
+
+# Presets and their l10n IDs are defined in the file
+# devtools/client/performance-new/shared/background.jsm.js
+# Please take care that the same values are also defined in devtools' perftools.ftl.
+
 profiler-popup-presets-web-developer-description = Y rhagosodiad sy'n cael ei argymell ar gyfer y rhan fwyaf o ddadfygio apiau gwe, gyda gorbenion isel.
 profiler-popup-presets-web-developer-label =
     .label = Datblygwr Gwe
-profiler-popup-presets-firefox-description = Rhagosodiad a argymhellir ar gyfer proffilio { -brand-shorter-name }.
+profiler-popup-presets-firefox-description = Y rhagosodiad a argymhellir ar gyfer proffilio { -brand-shorter-name }.
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
 profiler-popup-presets-graphics-description = Y rhagosodiad ar gyfer ymchwilio i wallau graffeg yn { -brand-shorter-name }.
@@ -178,7 +183,7 @@ profiler-popup-presets-graphics-label =
     .label = Graffigau
 profiler-popup-presets-media-description2 = Y rhagosodiad ar gyfer ymchwilio i wallau sain a fideo yn { -brand-shorter-name }.
 profiler-popup-presets-media-label =
-    .label = Cyfryngau
+    .label = Cyfrwng
 profiler-popup-presets-networking-description = Y rhagosodiad ar gyfer ymchwilio i wallau graffeg yn { -brand-shorter-name }
 profiler-popup-presets-networking-label =
     .label = Rhwydweithio
@@ -201,7 +206,7 @@ appmenu-clear-history =
     .label = Clirio Hanes Diweddar…
 appmenu-recent-history-subheader = Hanes Diweddar
 appmenu-recently-closed-tabs =
-    .label = Tabiau Wedi eu Cau'n Ddiweddar
+    .label = Tabiau Wedi'u Cau'n Ddiweddar
 appmenu-recently-closed-windows =
     .label = Ffenestri wedi eu Cau yn Ddiweddar
 
@@ -213,7 +218,7 @@ appmenu-about =
     .label = Ynghylch { -brand-shorter-name }
     .accesskey = n
 appmenu-get-help =
-    .label = Derbyn Cymorth
+    .label = Derbyn cymorth
     .accesskey = D
 appmenu-help-more-troubleshooting-info =
     .label = Rhagor o Wybodaeth Datrys Problemau

@@ -76,10 +76,10 @@ menu-file-close-tab =
     .label =
         { $tabCount ->
             [1] Cau Tab
-            [zero] Cau { $tabCount } Tab
+            [zero] Cau { $tabCount } Tabiau
             [one] Cau { $tabCount } Tab
             [two] Cau { $tabCount } Dab
-            [few] Cau { $tabCount } Thab
+            [few] Cau { $tabCount } Tab
             [many] Cau { $tabCount } Thab
            *[other] Cau { $tabCount } Tab
         }
@@ -179,7 +179,7 @@ menu-view-enter-full-screen =
     .label = Mynd i Sgrin Lawn
     .accesskey = S
 menu-view-exit-full-screen =
-    .label = Gadael Sgrin Lawn
+    .label = Gadael y Sgrin Lawn
     .accesskey = L
 menu-view-full-screen =
     .label = Sgrin Lawn
@@ -221,7 +221,7 @@ menu-history-restore-last-session =
 menu-history-hidden-tabs =
     .label = Tabiau Cudd
 menu-history-undo-menu =
-    .label = Tabiau Wedi eu Cau'n Ddiweddar
+    .label = Tabiau Wedi'u Cau'n Ddiweddar
 menu-history-undo-window-menu =
     .label = Ffenestri wedi eu Cau yn Ddiweddar
 menu-history-reopen-all-tabs = Ailagor Pob Tab
@@ -257,7 +257,7 @@ menu-tools =
     .label = Offer
     .accesskey = f
 menu-tools-downloads =
-    .label = Llwytho i Lawr
+    .label = Llwythi i lawr
     .accesskey = L
 menu-tools-addons-and-themes =
     .label = Ychwanegion a Themâu

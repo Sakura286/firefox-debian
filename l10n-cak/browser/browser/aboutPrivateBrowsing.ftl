@@ -27,10 +27,15 @@ about-private-browsing-get-privacy = Tak'ulu' ato'ik pa ruwi' ichinanem xab'akuc
 about-private-browsing-hide-activity-1 = Tawewaj ri asamaj pa ruwi' okem pa k'amaya'l chuqa' ri ak'ojlib'al rik'in { -mozilla-vpn-brand-name }. Jun pitz'oj nunük' jun jikïl okem, achi'el chuqa' pa winaqil Wi-Fi.
 about-private-browsing-prominent-cta = Tachajij ri awichinanem rik'in { -mozilla-vpn-brand-name }
 about-private-browsing-focus-promo-cta = Tiqasäx { -focus-brand-name }
+about-private-browsing-focus-promo-header = { -focus-brand-name }: Ichinan okem xab'akuchi'
+about-private-browsing-focus-promo-text = Ri ruchokoy qoyonib'al nusamajij ichinan okem junelik yeruyüj ri taq natab'äl chuqa' taq koki.
 
 ## The following strings will be used for experiments in Fx99 and Fx100
 
 about-private-browsing-focus-promo-header-b = Tak'waj ri ichinan okem pa k'amaya'l pan awoyonib'al
+about-private-browsing-focus-promo-text-b = Tawokisaj { -focus-brand-name } toq yakanon pan ewäl, ri man nawajo' ta chi nutzu' ri nab'ey awokik'amaya'l.
+about-private-browsing-focus-promo-header-c = Nïm runimilem ichinanem pa taq oyonib'äl
+about-private-browsing-focus-promo-text-c = { -focus-brand-name } jantape' yeruyüj ri taq anatab'al toq yeruq'ät taq rutzijol chuqa' taq ojqanela'.
 # This string is the title for the banner for search engine selection
 # in a private window.
 # Variables:
@@ -48,3 +53,18 @@ about-private-browsing-promo-close-button =
 
 ## Strings used in a “pin promotion” message, which prompts users to pin a private window
 
+about-private-browsing-pin-promo-header = Rucha'oj ichinam okem pa jun pitz'oj
+about-private-browsing-pin-promo-link-text =
+    { PLATFORM() ->
+        [macos] Tiya' pa Dock
+       *[other] Tiya' pa ri rukajtz'ik samajib'äl
+    }
+about-private-browsing-pin-promo-title = Majun kuki chuqa' natab'äl eyakon, jumul pan ach'atal. Katok achi'el majun nitz'eto awichin.
+
+## Strings used in a promotion message for cookie banner reduction
+
+# Simplified version of the headline if the original text doesn't work
+# in your language: `See fewer cookie requests`.
+about-private-browsing-cookie-banners-promo-header = Xek'is ri taq kib'aner koki!
+about-private-browsing-cookie-banners-promo-button = Kech'utinär ri taq kib'aner koki
+about-private-browsing-cookie-banners-promo-message = Tiya' q'ij chi ri { -brand-short-name } pa ruyonil tutzolij kitzij ri elenel taq kuki richin majun nimejo' ri awokem pa k'amaya'l.{ -brand-short-name } xkeruxutuj ronojel ri taq taqoj xkekik'utuj we k'amonel.

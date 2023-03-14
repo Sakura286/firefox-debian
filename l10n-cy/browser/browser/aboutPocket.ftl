@@ -26,7 +26,7 @@ pocket-panel-saved-removed-updated = Tudalen wedi'i thynnu o'r Cadw
 pocket-panel-saved-processing-tags = Ychwanegu tagiau…
 pocket-panel-saved-remove-page = Tynnu Tudalen
 pocket-panel-saved-save-tags = Cadw
-pocket-panel-saved-saving-tags = Cadw…
+pocket-panel-saved-saving-tags = Yn cadw…
 pocket-panel-saved-suggested-tags = Awgrymiadau o Dagiau
 pocket-panel-saved-tags-saved = Ychwanegwyd Tagiau
 pocket-panel-signup-view-list = Gweld Rhestr
@@ -36,7 +36,7 @@ pocket-panel-signup-add-tags = Ychwanegu Tagiau:
 ## about:pocket-signup panel
 
 pocket-panel-signup-already-have = Eisoes yn ddefnyddiwr { -pocket-brand-name }?
-pocket-panel-signup-learn-more = Dysgu Rhagor
+pocket-panel-signup-learn-more = Dysgu rhagor
 pocket-panel-signup-login = Mewngofnodi
 pocket-panel-signup-signup-email = Ymunwch drwy e-bost
 pocket-panel-signup-signup-cta = Ymunwch â { -pocket-brand-name }. Mae am ddim.
@@ -72,6 +72,6 @@ pocket-panel-header-sign-in = Mewngofnodi
 
 ## Pocket panel buttons
 
-pocket-panel-button-show-all = Dangos y Cyfan
+pocket-panel-button-show-all = Dangos Popeth
 pocket-panel-button-activate = Agor { -pocket-brand-name } yn { -brand-product-name }
 pocket-panel-button-remove = Tynnu

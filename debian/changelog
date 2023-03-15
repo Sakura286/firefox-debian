@@ -1,3 +1,9 @@
+firefox-esr (102.8.0esr-1~deb10u1) buster-security; urgency=medium
+
+  * Backport to buster.
+
+ -- Emilio Pozuelo Monfort <pochu@debian.org>  Wed, 15 Feb 2023 13:51:26 +0100
+
 firefox-esr (102.8.0esr-1) unstable; urgency=medium
 
   * New upstream release.
@@ -12,6 +18,12 @@ firefox-esr (102.8.0esr-1) unstable; urgency=medium
     endian.
 
  -- Mike Hommey <glandium@debian.org>  Wed, 15 Feb 2023 08:45:08 +0900
+
+firefox-esr (102.7.0esr-1~deb10u1) buster-security; urgency=medium
+
+  * Backport to buster.
+
+ -- Emilio Pozuelo Monfort <pochu@debian.org>  Wed, 18 Jan 2023 10:54:32 +0100
 
 firefox-esr (102.7.0esr-1) unstable; urgency=medium
 
@@ -38,6 +50,12 @@ firefox-esr (102.7.0esr-1) unstable; urgency=medium
 
  -- Mike Hommey <glandium@debian.org>  Wed, 18 Jan 2023 05:33:36 +0900
 
+firefox-esr (102.6.0esr-1~deb10u1) buster-security; urgency=medium
+
+  * Backport to buster.
+
+ -- Emilio Pozuelo Monfort <pochu@debian.org>  Wed, 14 Dec 2022 10:53:37 +0100
+
 firefox-esr (102.6.0esr-1) unstable; urgency=medium
 
   * New upstream release.
@@ -46,6 +64,12 @@ firefox-esr (102.6.0esr-1) unstable; urgency=medium
     CVE-2022-46882, CVE-2022-46878.
 
  -- Mike Hommey <glandium@debian.org>  Wed, 14 Dec 2022 07:48:39 +0900
+
+firefox-esr (102.5.0esr-1~deb10u1) buster-security; urgency=medium
+
+  * Backport to buster.
+
+ -- Emilio Pozuelo Monfort <pochu@debian.org>  Wed, 16 Nov 2022 09:39:25 +0100
 
 firefox-esr (102.5.0esr-1) unstable; urgency=medium
 
@@ -66,6 +90,15 @@ firefox-esr (102.5.0esr-1) unstable; urgency=medium
 
  -- Mike Hommey <glandium@debian.org>  Wed, 16 Nov 2022 06:20:30 +0900
 
+firefox-esr (102.4.0esr-1~deb10u1) buster-security; urgency=medium
+
+  * Backport to buster. Remaining changes:
+    - Use internal libevent, the system one is too old.
+    - Build swgl with -fno-inline on arm* and i386, due to ICEs with GCC 8.
+    - Fix build failure on at least i386 on TestCombinedStacks.cpp.
+
+ -- Emilio Pozuelo Monfort <pochu@debian.org>  Wed, 19 Oct 2022 16:25:38 +0200
+
 firefox-esr (102.4.0esr-1) unstable; urgency=medium
 
   * New upstream release.
@@ -73,6 +106,20 @@ firefox-esr (102.4.0esr-1) unstable; urgency=medium
     CVE-2022-42927, CVE-2022-42928, CVE-2022-42929, CVE-2022-42932.
 
  -- Mike Hommey <glandium@debian.org>  Wed, 19 Oct 2022 05:04:39 +0900
+
+firefox-esr (102.3.0esr-1~deb10u2) buster-security; urgency=medium
+
+  * Build swgl with -fno-inline on arm* and i386, due to ICEs with GCC 8.
+  * Fix build failure on at least i386 on TestCombinedStacks.cpp.
+
+ -- Emilio Pozuelo Monfort <pochu@debian.org>  Mon, 26 Sep 2022 13:14:57 +0200
+
+firefox-esr (102.3.0esr-1~deb10u1) buster-security; urgency=medium
+
+  * Backport to buster.
+  * Use internal libevent, the system one is too old.
+
+ -- Emilio Pozuelo Monfort <pochu@debian.org>  Fri, 23 Sep 2022 11:38:58 +0200
 
 firefox-esr (102.3.0esr-1) unstable; urgency=medium
 

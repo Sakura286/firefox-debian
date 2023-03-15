@@ -1,3 +1,15 @@
+firefox-esr (102.9.0esr-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2023-10, also known as:
+    CVE-2023-25751, CVE-2023-28164, CVE-2023-28162, CVE-2023-25752,
+    CVE-2023-28176.
+
+  * debian/browser.mozconfig.in: Disable wasm sandboxing on s390x for now.
+    It doesn't work at the moment.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 15 Mar 2023 07:26:00 +0900
+
 firefox-esr (102.8.0esr-1~deb10u1) buster-security; urgency=medium
 
   * Backport to buster.

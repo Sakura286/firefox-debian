@@ -1,3 +1,14 @@
+From: Emilio Pozuelo Monfort <pochu@debian.org>
+Date: Thu, 16 Mar 2023 11:50:28 +0100
+Subject: Explicitly declare arrays
+
+Otherwise this fails to compile on buster on i386.
+---
+ .../telemetry/tests/gtest/TestCombinedStacks.cpp     | 12 ++++++++----
+ 1 file changed, 8 insertions(+), 4 deletions(-)
+
+diff --git a/toolkit/components/telemetry/tests/gtest/TestCombinedStacks.cpp b/toolkit/components/telemetry/tests/gtest/TestCombinedStacks.cpp
+index 3e21c7378c3..284f35bda14 100644
 --- a/toolkit/components/telemetry/tests/gtest/TestCombinedStacks.cpp
 +++ b/toolkit/components/telemetry/tests/gtest/TestCombinedStacks.cpp
 @@ -86,11 +86,15 @@ TEST(CombinedStacks, Combine)

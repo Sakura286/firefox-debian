@@ -1,3 +1,10 @@
+firefox-esr (102.9.0esr-2) unstable; urgency=medium
+
+  * gfx/skia/generate_mozbuild.py, gfx/skia/moz.build: Remove explicit NEON
+    flags from skia build. Closes: #982794. Thanks Emanuele Rocca.
+
+ -- Mike Hommey <glandium@debian.org>  Sat, 18 Mar 2023 06:53:38 +0900
+
 firefox-esr (102.9.0esr-1) unstable; urgency=medium
 
   * New upstream release.

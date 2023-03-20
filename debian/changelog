@@ -1,3 +1,14 @@
+firefox (111.0-2) unstable; urgency=medium
+
+  * gfx/skia/generate_mozbuild.py, gfx/skia/moz.build: Remove explicit NEON
+    flags from skia build. Thanks Emanuele Rocca.
+  * dom/media/webaudio/AudioNodeEngineGeneric.h: Use fully specified xsimd::batch
+    type. bz#1821363.
+  * third_party/libwebrtc/moz.build: Add now removed desktop_capture_generic_gn
+    directory.
+
+ -- Mike Hommey <glandium@debian.org>  Tue, 21 Mar 2023 06:18:07 +0900
+
 firefox (111.0-1) unstable; urgency=medium
 
   * New upstream release.

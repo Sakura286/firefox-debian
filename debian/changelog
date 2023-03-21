@@ -1,3 +1,10 @@
+firefox (111.0-3) unstable; urgency=medium
+
+  * dom/media/webaudio/AudioNodeEngine*: Forward declare arch-specific xsimd
+    specialization. bz#1822901.
+
+ -- Mike Hommey <glandium@debian.org>  Tue, 21 Mar 2023 09:28:00 +0900
+
 firefox (111.0-2) unstable; urgency=medium
 
   * gfx/skia/generate_mozbuild.py, gfx/skia/moz.build: Remove explicit NEON

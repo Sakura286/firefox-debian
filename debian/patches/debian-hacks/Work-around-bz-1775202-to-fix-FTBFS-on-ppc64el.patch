@@ -7,7 +7,7 @@ Subject: Work around bz#1775202 to fix FTBFS on ppc64el
  1 file changed, 3 insertions(+), 1 deletion(-)
 
 diff --git a/third_party/libwebrtc/moz.build b/third_party/libwebrtc/moz.build
-index afeb96a..c22b45b 100644
+index afeb96a..d817542 100644
 --- a/third_party/libwebrtc/moz.build
 +++ b/third_party/libwebrtc/moz.build
 @@ -625,7 +625,9 @@ if CONFIG["CPU_ARCH"] == "ppc64" and CONFIG["OS_TARGET"] == "Linux":
@@ -16,8 +16,8 @@ index afeb96a..c22b45b 100644
          "/third_party/libwebrtc/modules/audio_coding/isac_c_gn",
 -        "/third_party/libwebrtc/modules/audio_coding/isac_gn"
 +        "/third_party/libwebrtc/modules/audio_coding/isac_gn",
-+        "/third_party/libwebrtc/modules/desktop_capture/desktop_capture_generic_gn",
 +        "/third_party/libwebrtc/modules/desktop_capture/desktop_capture_gn",
++        "/third_party/libwebrtc/modules/desktop_capture/primitives_gn",
      ]
  
  if CONFIG["CPU_ARCH"] == "x86" and CONFIG["OS_TARGET"] == "Linux":

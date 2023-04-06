@@ -131,6 +131,11 @@ startup-restore-warn-on-quit =
     .label = Avisarle cuando salgas del navegador.
 disable-extension =
     .label = Deshabilitar extensión
+preferences-data-migration-header = Importar datos del navegador
+preferences-data-migration-description = Importar marcadores, contraseñas, historial y datos de autocompletado a { -brand-short-name }.
+preferences-data-migration-button =
+    .label = Importar datos
+    .accesskey = m
 tabs-group-header = Pestañas
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab rota las pestañas según su uso reciente
@@ -967,6 +972,14 @@ sitedata-cookies-exceptions =
     .label = Administrar excepciones…
     .accesskey = x
 
+## Privacy Section - Cookie Banner Handling
+
+cookie-banner-handling-header = Reducción de mensajes de cookies
+cookie-banner-handling-description = { -brand-short-name } intenta rechazar automáticamente los pedidos de mensajes de cookies en los sitios compatibles.
+cookie-banner-learn-more = Conocer más
+forms-handle-cookie-banners =
+    .label = Reducir mensajes de cookies
+
 ## Privacy Section - Address Bar
 
 addressbar-header = Barra de direcciones
@@ -1108,6 +1121,11 @@ permissions-microphone = Micrófono
 permissions-microphone-settings =
     .label = Configuración…
     .accesskey = n
+# Short form for "the act of choosing sound output devices and redirecting audio to the chosen devices".
+permissions-speaker = Selección de parlante
+permissions-speaker-settings =
+    .label = Configuración…
+    .accesskey = f
 permissions-notification = Notificaciones
 permissions-notification-settings =
     .label = Configuración…

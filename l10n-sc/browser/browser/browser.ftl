@@ -144,6 +144,9 @@ urlbar-tip-icon-description =
     .alt = Cussìgiu:
 urlbar-result-menu-button =
     .title = Aberi su menù
+urlbar-result-menu-learn-more =
+    .label = Àteras informatziones
+    .accesskey = i
 urlbar-result-menu-remove-from-history =
     .label = Boga dae sa cronologia
     .accesskey = B
@@ -660,6 +663,9 @@ reader-view-enter-button =
 reader-view-close-button =
     .aria-label = Serra sa visualizatzione de letura
 
+## Picture-in-Picture urlbar button
+
+
 ## Full Screen and Pointer Lock UI
 
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
@@ -805,6 +811,9 @@ toolbar-overflow-customize-button =
 toolbar-button-email-link =
     .label = Imbia su ligòngiu cun posta eletrònica
     .tooltiptext = Imbia unu ligòngiu a custa pàgina cun posta eletrònica
+toolbar-button-logins =
+    .label = Craes
+    .tooltiptext = Ammustra e gesti is craes sarvadas tuas
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
@@ -970,3 +979,7 @@ firefox-relay-offer-how-we-integrate = Si sighis, as a pòdere generare àlias d
 #  $sitename (String): name of the site where user enters their Relay mask
 #  $useremail (String): user email that will receive messages
 firefox-relay-offer-what-relay-does = Totu is messàgios de posta eletrònica ant a èssere torrados a imbiare dae <strong>{ $sitename }</strong> a <strong>{ $useremail }</strong>.
+
+## Popup Notification
+
+popup-notification-xpinstall-prompt-learn-more = Àteras informatziones subra de s'installatzione segura de cumplementos

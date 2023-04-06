@@ -100,7 +100,7 @@ urlbar-web-authn-anchor =
 urlbar-canvas-notification-anchor =
     .tooltiptext = مدیریت مجوز بوم های استخراج شده
 urlbar-web-rtc-share-microphone-notification-anchor =
-    .tooltiptext = مدیریت به‌اشتراک‌گذاری میکروفن با این پایگاه
+    .tooltiptext = مدیریت هم‌رسانی صدابَر با این پایگاه
 urlbar-default-notification-anchor =
     .tooltiptext = باز کردن تابلو پیام‌ها
 urlbar-geolocation-notification-anchor =
@@ -122,7 +122,7 @@ urlbar-translated-notification-anchor =
 urlbar-plugins-notification-anchor =
     .tooltiptext = مدیریت استفاده از افزونه
 urlbar-web-rtc-share-devices-notification-anchor =
-    .tooltiptext = مدیریت اینکه آیا دوربین و/یا میکروفون خود را با این سایت به اشتراک می‌گذارید یا خیر
+    .tooltiptext = مدیریت این که آیا دوربین و/یا صدابَر خود را با این پایگاه هم‌رسانی می‌کنید یا خیر
 # "Speakers" is used in a general sense that might include headphones or
 # another audio output connection.
 urlbar-web-rtc-share-speaker-notification-anchor =
@@ -136,11 +136,23 @@ urlbar-addons-notification-anchor =
 urlbar-tip-help-icon =
     .title = کمک بگیرید
 urlbar-search-tips-confirm = باشه، فهمیدم
+urlbar-search-tips-confirm-short = گرفتم
 # Read out before Urlbar Tip text content so screenreader users know the
 # subsequent text is a tip offered by the browser. It should end in a colon or
 # localized equivalent.
 urlbar-tip-icon-description =
     .alt = نکات:
+urlbar-result-menu-button =
+    .title = گشودن فهرست
+urlbar-result-menu-learn-more =
+    .label = یادگیری بیش‌تر
+    .accesskey = L
+urlbar-result-menu-remove-from-history =
+    .label = برداشتن از تاریخچه
+    .accesskey = R
+urlbar-result-menu-tip-get-help =
+    .label = دریافت راهنما
+    .accesskey = h
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -171,7 +183,7 @@ urlbar-web-notifications-blocked =
 urlbar-camera-blocked =
     .tooltiptext = شما این پایگاه‌وب را برای دسترسی به دوربین مسدود کرده‌اید.
 urlbar-microphone-blocked =
-    .tooltiptext = شما این پایگاه‌وب را برای دسترسی به میکروفن مسدود کرده‌اید.
+    .tooltiptext = شما این وبگاه را برای دسترسی به صدابَر مسدود کرده‌اید.
 urlbar-screen-blocked =
     .tooltiptext = شما این پایگاه‌وب را برای اشتراک‌گذاری صفحهٔ خود مسدود کرده‌اید.
 urlbar-persistent-storage-blocked =
@@ -275,32 +287,20 @@ search-one-offs-actions =
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = نمایش افزونه‌ها
 quickactions-cmd-addons2 = افزونه‌ها
-# Opens the bookmarks library window
-quickactions-bookmarks = نمایش نشانک‌ها
 quickactions-cmd-bookmarks = نشانک‌ها
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = پاک کردن تاریخچه
 quickactions-cmd-clearhistory = پاک کردن تاریخچه
-# Opens about:downloads page
-quickactions-downloads = بازکردن بارگیری‌ها
 quickactions-cmd-downloads = بارگیری‌ها
 # Opens about:addons page in the extensions section
 quickactions-extensions = مدیریت افزونه‌ها
 quickactions-cmd-extensions = افزونه‌ها
-# Opens the devtools web inspector
-quickactions-inspector = گشودن بازرسی
 quickactions-cmd-inspector = بازرسی، ابزارهای توسعه
-# Opens about:logins
-quickactions-logins = مشاهده وروده ها
 quickactions-cmd-logins = ورودها، گذرواژه‌ها
 # Opens about:addons page in the plugins section
 quickactions-plugins = مدیریت افزایه‌ها
 quickactions-cmd-plugins = افزایه‌ها
-# Opens the print dialog
-quickactions-print = چاپ
 quickactions-cmd-print = چاپ
-# Opens a new private browsing window
-quickactions-private = گشودن پنجرهٔ مرور ناشناس
 quickactions-cmd-private = مرور ناشناس
 # Opens a SUMO article explaining how to refresh
 quickactions-refresh = نوسازی { -brand-short-name }
@@ -308,11 +308,7 @@ quickactions-cmd-refresh = نوسازی
 # Restarts the browser
 quickactions-restart = راه‌اندازی دوبارهٔ { -brand-short-name }
 quickactions-cmd-restart = راه اندازی دوباره
-# Opens the screenshot tool
-quickactions-screenshot2 = گرفتن نماگرفت
 quickactions-cmd-screenshot = نماگرفت
-# Opens about:preferences
-quickactions-settings = گشودن تنظیمات
 quickactions-cmd-settings = تنظیمات، ترجیحات، گزینه‌ها
 # Opens about:addons page in the themes section
 quickactions-themes = مدیریت زمینه‌ها
@@ -320,9 +316,7 @@ quickactions-cmd-themes = زمینه‌ها
 # Opens a SUMO article explaining how to update the browser
 quickactions-update = به‌روز رسانی { -brand-short-name }
 quickactions-cmd-update = به‌روز رسانی
-# Opens the view-source UI with current pages source
-quickactions-viewsource = مشاهده منبع
-quickactions-cmd-viewsource = مشاهده منبع، منبع
+quickactions-cmd-viewsource = مشاهدهٔ منبع، منبع
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
     .title = دربارهٔ کنش‌های سریع بیشتر بدانید
@@ -386,12 +380,12 @@ identity-https-only-dropdown-off-temporarily =
 identity-https-only-info-turn-on2 = اگر می‌خواهید در صورت امکان { -brand-short-name } اتصال را ارتقا دهد، حالت فقط HTTPS را برای این سایت روشن کنید.
 identity-https-only-info-turn-off2 = اگر صفحه خراب به نظر می‌رسد، ممکن است بخواهید حالت فقط HTTPS را برای این سایت خاموش کنید تا سایت در حال غیر امن HTTP بارگیری شود.
 identity-https-only-info-no-upgrade = ارتقا اتصال از HTTP امکان‌پذیر نبود.
-identity-permissions-storage-access-header = کوکی‌های بین‌پایگاهی
-identity-permissions-storage-access-hint = این سازمان‌ها می‌توانند از کوکی‌های بین‌پایگاهی و داده‌های سایت‌ها در حالی که شما در این سایت هستید استفاده کنند.
+identity-permissions-storage-access-header = کلوچک‌های میان‌پایگاهی
+identity-permissions-storage-access-hint = این سازمان‌ها می‌توانند از کلوچک‌های میان‌پایگاهی و داده‌های پایگاه‌ها در حالی که شما در این پایگاه هستید استفاده کنند.
 identity-permissions-storage-access-learn-more = اطلاعات بیشتر
 identity-permissions-reload-hint = ممکن است لازم باشد که صفحه را برای اعمال تغییرات دوباره بارگیری کنید.
 identity-clear-site-data =
-    .label = حذف کوکی‌ها و اطلاعات پایگاه‌ها…
+    .label = حذف کلوچک‌ها و داده‌های پایگاه…
 identity-connection-not-secure-security-view = شما بطور امن به این سایت متصل نشده‌اید.
 identity-connection-verified = شما بطور امن به این سایت متصل شده‌اید.
 identity-ev-owner-label = گواهی صادر شده برای:
@@ -477,10 +471,10 @@ popup-select-camera-device =
 popup-select-camera-icon =
     .tooltiptext = دوربین
 popup-select-microphone-device =
-    .value = میکروفون:
+    .value = صدابَر:
     .accesskey = M
 popup-select-microphone-icon =
-    .tooltiptext = میکروفون
+    .tooltiptext = صدابَر
 popup-select-speaker-icon =
     .tooltiptext = بلندگوها
 popup-select-window-or-screen =
@@ -649,6 +643,9 @@ reader-view-enter-button =
 reader-view-close-button =
     .aria-label = بستن نمای مطالعه
 
+## Picture-in-Picture urlbar button
+
+
 ## Full Screen and Pointer Lock UI
 
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
@@ -693,6 +690,11 @@ bookmarks-other-bookmarks-menu =
     .label = نشانک‌‌های دیگر
 bookmarks-mobile-bookmarks-menu =
     .label = نشانک‌های همراه
+
+## Variables:
+##   $isVisible (boolean): if the specific element (e.g. bookmarks sidebar,
+##                         bookmarks toolbar, etc.) is visible or not.
+
 bookmarks-tools-sidebar-visibility =
     .label =
         { $isVisible ->
@@ -717,6 +719,9 @@ bookmarks-tools-menu-button-visibility =
             [true] حذف منوی نشانک‌ها از نوار ابزار
            *[other] افزودن منوی نشانک‌ها را به نوار ابزار
         }
+
+##
+
 bookmarks-search =
     .label = جست‌وجوی نشانک‌ها
 bookmarks-tools =
@@ -926,6 +931,10 @@ unified-extensions-button =
     .label = افزونه‌ها
     .tooltiptext = افزونه‌ها
 
+## Unified extensions button when permission(s) are needed.
+## Note that the new line is intentionally part of the tooltip.
+
+
 ## Autorefresh blocker
 
 refresh-blocked-refresh-label = { -brand-short-name } از بار شدن مجدد این صفحه به صورت خودکار جلوگیری کرد.
@@ -933,3 +942,10 @@ refresh-blocked-redirect-label = { -brand-short-name } این صفحه را از
 refresh-blocked-allow =
     .label = اجازه دادن
     .accesskey = A
+
+## Firefox Relay integration
+
+
+## Popup Notification
+
+popup-notification-xpinstall-prompt-learn-more = در مورد نصبِ امنِ افزونه‌ها اطلاعات بیشتر بیاموزید

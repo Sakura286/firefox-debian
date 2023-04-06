@@ -663,6 +663,11 @@ reader-view-enter-button =
 reader-view-close-button =
     .aria-label = Clauder le vista de lectura
 
+## Picture-in-Picture urlbar button
+
+picture-in-picture-urlbar-button =
+    .tooltiptext = Activar/disactivar imagine-in-imagine
+
 ## Full Screen and Pointer Lock UI
 
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
@@ -808,6 +813,9 @@ toolbar-overflow-customize-button =
 toolbar-button-email-link =
     .label = Inviar le ligamine per email
     .tooltiptext = Inviar per email un ligamine a iste pagina
+toolbar-button-logins =
+    .label = Contrasignos
+    .tooltiptext = Vide e gere tu contrasignos salvate
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
@@ -973,3 +981,7 @@ firefox-relay-offer-how-we-integrate = Continuante, tu potera generar nove masca
 #  $sitename (String): name of the site where user enters their Relay mask
 #  $useremail (String): user email that will receive messages
 firefox-relay-offer-what-relay-does = Nos inultrara tote le emails ab <strong>{ $sitename }</strong> a <strong>{ $useremail }</strong>.
+
+## Popup Notification
+
+popup-notification-xpinstall-prompt-learn-more = Saper plus re le installation secur de additivos

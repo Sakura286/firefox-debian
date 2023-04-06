@@ -663,6 +663,11 @@ reader-view-enter-button =
 reader-view-close-button =
     .aria-label = კითხვის რეჟიმის დახურვა
 
+## Picture-in-Picture urlbar button
+
+picture-in-picture-urlbar-button =
+    .tooltiptext = ეკრანი-ეკრანში გადართვა
+
 ## Full Screen and Pointer Lock UI
 
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
@@ -808,6 +813,9 @@ toolbar-overflow-customize-button =
 toolbar-button-email-link =
     .label = ბმულის ელფოსტით გაგზავნა
     .tooltiptext = გვერდის ბმულის ელფოსტით გაგზავნა
+toolbar-button-logins =
+    .label = პაროლები
+    .tooltiptext = იხილეთ და მართეთ შენახული პაროლები
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
@@ -973,3 +981,7 @@ firefox-relay-offer-how-we-integrate = თუ განაგრძობთ, �
 #  $sitename (String): name of the site where user enters their Relay mask
 #  $useremail (String): user email that will receive messages
 firefox-relay-offer-what-relay-does = ყველა წერილი, რომელსაც მიიღებს <strong>{ $sitename }</strong> გადამისამართდება ელფოსტაზე <strong>{ $useremail }</strong>.
+
+## Popup Notification
+
+popup-notification-xpinstall-prompt-learn-more = იხილეთ ვრცლად დამატებების უსაფრთხოდ ჩადგმის შესახებ

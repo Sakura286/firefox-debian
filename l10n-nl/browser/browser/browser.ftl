@@ -666,6 +666,11 @@ reader-view-enter-button =
 reader-view-close-button =
     .aria-label = Lezerweergave sluiten
 
+## Picture-in-Picture urlbar button
+
+picture-in-picture-urlbar-button =
+    .tooltiptext = Picture-in-picture wisselen
+
 ## Full Screen and Pointer Lock UI
 
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
@@ -811,6 +816,9 @@ toolbar-overflow-customize-button =
 toolbar-button-email-link =
     .label = Koppeling e-mailen
     .tooltiptext = Een koppeling naar deze pagina e-mailen
+toolbar-button-logins =
+    .label = Wachtwoorden
+    .tooltiptext = Uw opgeslagen wachtwoorden bekijken en beheren
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
@@ -976,3 +984,7 @@ firefox-relay-offer-how-we-integrate = Als u doorgaat, kunt u nieuwe { -relay-br
 #  $sitename (String): name of the site where user enters their Relay mask
 #  $useremail (String): user email that will receive messages
 firefox-relay-offer-what-relay-does = We sturen alle e-mailberichten van <strong>{ $sitename }</strong> door naar <strong>{ $useremail }</strong>.
+
+## Popup Notification
+
+popup-notification-xpinstall-prompt-learn-more = Meer info over het veilig installeren van add-ons

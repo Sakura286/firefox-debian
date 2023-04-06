@@ -131,6 +131,11 @@ startup-restore-warn-on-quit =
     .label = เตือนคุณเมื่อออกจากเบราว์เซอร์
 disable-extension =
     .label = ปิดใช้งานส่วนขยาย
+preferences-data-migration-header = นำเข้าข้อมูลเบราว์เซอร์
+preferences-data-migration-description = นำเข้าที่คั่นหน้า รหัสผ่าน ประวัติ และข้อมูลกรอกอัตโนมัติใน { -brand-short-name }
+preferences-data-migration-button =
+    .label = นำเข้าข้อมูล
+    .accesskey = น
 tabs-group-header = แท็บ
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab เพื่อสลับเปลี่ยนแท็บตามลำดับที่ใช้ล่าสุด
@@ -951,6 +956,14 @@ sitedata-cookies-exceptions =
     .label = จัดการข้อยกเว้น…
     .accesskey = ข
 
+## Privacy Section - Cookie Banner Handling
+
+cookie-banner-handling-header = การลดแบนเนอร์คุกกี้
+cookie-banner-handling-description = { -brand-short-name } จะพยายามปฏิเสธคำขอคุกกี้บนไซต์ที่รองรับโดยอัตโนมัติ
+cookie-banner-learn-more = เรียนรู้เพิ่มเติม
+forms-handle-cookie-banners =
+    .label = ลดแบนเนอร์คุกกี้
+
 ## Privacy Section - Address Bar
 
 addressbar-header = แถบที่อยู่
@@ -982,7 +995,7 @@ addressbar-quickactions-learn-more = เรียนรู้เพิ่มเ�
 
 ## Privacy Section - Content Blocking
 
-content-blocking-enhanced-tracking-protection = การป้องกันการติดตามที่มากขึ้น
+content-blocking-enhanced-tracking-protection = การป้องกันการติดตามแบบพิเศษ
 content-blocking-section-top-level-description = ตัวติดตามจะติดตามคุณทางออนไลน์เพื่อรวบรวมข้อมูลเกี่ยวกับพฤติกรรมการค้นหาและความสนใจของคุณ { -brand-short-name } ปิดกั้นตัวติดตามและสคริปต์ที่เป็นอันตรายอื่น ๆ จำนวนมาก
 content-blocking-learn-more = เรียนรู้เพิ่มเติม
 content-blocking-fpi-incompatibility-warning = คุณกำลังใช้ First Party Isolation (FPI) ซึ่งจะเขียนทับการตั้งค่าคุกกี้บางอย่างของ { -brand-short-name }
@@ -1090,6 +1103,11 @@ permissions-microphone = ไมโครโฟน
 permissions-microphone-settings =
     .label = การตั้งค่า…
     .accesskey = ค
+# Short form for "the act of choosing sound output devices and redirecting audio to the chosen devices".
+permissions-speaker = การเลือกลำโพง
+permissions-speaker-settings =
+    .label = การตั้งค่า…
+    .accesskey = ต
 permissions-notification = การแจ้งเตือน
 permissions-notification-settings =
     .label = การตั้งค่า…

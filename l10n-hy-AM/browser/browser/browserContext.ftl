@@ -136,6 +136,9 @@ main-context-menu-open-link-new-private-window =
 main-context-menu-bookmark-link =
     .label = Էջանշել հղումը
     .accesskey = B
+main-context-menu-bookmark-link-2 =
+    .label = Էջանշել հղումը…
+    .accesskey = B
 main-context-menu-save-link =
     .label = Պահպանել Հղումը Որպես…
     .accesskey = ո
@@ -287,6 +290,12 @@ main-context-menu-use-saved-password =
 
 ##
 
+main-context-menu-suggest-strong-password =
+    .label = Առաջարկել ուժեղ գաղտնաբառ…
+    .accesskey = S
+main-context-menu-manage-logins2 =
+    .label = Կառավարել մուտքագրումները
+    .accesskey = M
 main-context-menu-keyword =
     .label = Ավելացնել Բանալի այս Որոնմանը…
     .accesskey = Բ
@@ -325,6 +334,9 @@ main-context-menu-frame-view-info =
     .accesskey = Տ
 main-context-menu-print-selection =
     .label = Տպել ընտրությունը
+    .accesskey = r
+main-context-menu-print-selection-2 =
+    .label = Տպել ընտրությունը…
     .accesskey = r
 main-context-menu-view-selection-source =
     .label = Դիտել Նշված Մասի Կոդը

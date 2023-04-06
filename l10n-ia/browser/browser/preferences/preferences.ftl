@@ -131,6 +131,11 @@ startup-restore-warn-on-quit =
     .label = Advertir te quando tu quita le navigator
 disable-extension =
     .label = Disactivar le extension
+preferences-data-migration-header = Importar datos de navigator
+preferences-data-migration-description = Importar datos de marcapaginas, contrasignos, chronologia, e plenamento automatic in { -brand-short-name }.
+preferences-data-migration-button =
+    .label = Importar datos
+    .accesskey = m
 tabs-group-header = Schedas
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab percurre le schedas in le ordine usate recentemente
@@ -156,7 +161,7 @@ switch-to-new-tabs =
     .label = Quando tu aperi un ligamine, imagine o medios in un nove scheda, passar a illo immediatemente
     .accesskey = c
 show-tabs-in-taskbar =
-    .label = Monstrar vistas preliminar del schedas in le barra de cargas de Windows
+    .label = Monstrar vistas preliminar del schedas in le barra de activitates de Windows
     .accesskey = v
 browser-containers-enabled =
     .label = Activar schedas contentor
@@ -967,6 +972,14 @@ sitedata-cookies-exceptions =
     .label = Gerer exceptiones…
     .accesskey = G
 
+## Privacy Section - Cookie Banner Handling
+
+cookie-banner-handling-header = Reduction de banner pro le cookies
+cookie-banner-handling-description = { -brand-short-name } automaticamente tenta rejectar requestas de cookies sur bandieras pro cookies, sur le sitos supportate.
+cookie-banner-learn-more = Pro saper plus
+forms-handle-cookie-banners =
+    .label = Reducer bandieras pro cookies
+
 ## Privacy Section - Address Bar
 
 addressbar-header = Barra de adresse
@@ -1104,6 +1117,11 @@ permissions-camera-settings =
     .accesskey = t
 permissions-microphone = Microphono
 permissions-microphone-settings =
+    .label = Parametros…
+    .accesskey = t
+# Short form for "the act of choosing sound output devices and redirecting audio to the chosen devices".
+permissions-speaker = Selection del altoparlator
+permissions-speaker-settings =
     .label = Parametros…
     .accesskey = t
 permissions-notification = Notificationes

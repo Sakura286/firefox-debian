@@ -27,6 +27,7 @@ neterror-try-again-button = Prøv igjen
 neterror-add-exception-button = Fortsett alltid for denne siden
 neterror-settings-button = Endre DNS-innstillinger.
 neterror-view-certificate-link = Vis sertifikat
+neterror-trr-continue-this-time = Fortsett denne gangen
 neterror-disable-native-feedback-warning = Fortsett alltid
 
 ##
@@ -72,6 +73,7 @@ neterror-dns-not-found-native-fallback-reason = { -brand-short-name } kan ikke b
 neterror-dns-not-found-native-fallback-attackers = Du kan fortsette med en DNS-løser som ikke er sikker. En tredjepart kan imidlertid være i stand til å se hvilke nettsteder du besøker eller sende deg til et uklarert nettsted.
 neterror-dns-not-found-native-fallback-heuristic = DNS-over-HTTPS er deaktivert på nettverket ditt.
 neterror-dns-not-found-native-fallback-not-confirmed = Tilkoblingen til { $trrDomain } er ikke klar ennå.
+neterror-dns-not-found-native-fallback-not-confirmed2 = { -brand-short-name } kunne ikke koble til { $trrDomain }.
 
 ##
 

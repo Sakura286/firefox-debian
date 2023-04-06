@@ -27,6 +27,7 @@ neterror-try-again-button = Попробовать снова
 neterror-add-exception-button = Всегда продолжать для этого сайта
 neterror-settings-button = Изменить настройки DNS
 neterror-view-certificate-link = Просмотреть сертификат
+neterror-trr-continue-this-time = Продолжить на этот раз
 neterror-disable-native-feedback-warning = Всегда продолжать
 
 ##
@@ -72,6 +73,7 @@ neterror-dns-not-found-native-fallback-reason = { -brand-short-name } не мо�
 neterror-dns-not-found-native-fallback-attackers = Вы можете продолжить работу с незащищённым разрешителем имён DNS. Однако третья сторона может увидеть, какие сайты вы посещаете, или отправить вас на недоверенный сайт.
 neterror-dns-not-found-native-fallback-heuristic = DNS через HTTPS отключён в вашей сети.
 neterror-dns-not-found-native-fallback-not-confirmed = Соединение с { $trrDomain } ещё не готово.
+neterror-dns-not-found-native-fallback-not-confirmed2 = { -brand-short-name } не удалось подключиться к { $trrDomain }.
 
 ##
 

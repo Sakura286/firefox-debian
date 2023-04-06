@@ -663,6 +663,11 @@ reader-view-enter-button =
 reader-view-close-button =
     .aria-label = 關閉閱讀模式
 
+## Picture-in-Picture urlbar button
+
+picture-in-picture-urlbar-button =
+    .tooltiptext = 切換子母畫面
+
 ## Full Screen and Pointer Lock UI
 
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
@@ -808,6 +813,9 @@ toolbar-overflow-customize-button =
 toolbar-button-email-link =
     .label = 寄送鏈結
     .tooltiptext = 寄出本頁面的鏈結
+toolbar-button-logins =
+    .label = 密碼
+    .tooltiptext = 檢視與管理您儲存的密碼
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
@@ -971,3 +979,7 @@ firefox-relay-offer-how-we-integrate = 若繼續，將可以直接從 { -brand-s
 #  $sitename (String): name of the site where user enters their Relay mask
 #  $useremail (String): user email that will receive messages
 firefox-relay-offer-what-relay-does = 我們會將所有 <strong>{ $sitename }</strong> 收到的電子郵件，轉寄到 <strong>{ $useremail }</strong>。
+
+## Popup Notification
+
+popup-notification-xpinstall-prompt-learn-more = 了解如何於安裝附加元件時確保安全的更多資訊

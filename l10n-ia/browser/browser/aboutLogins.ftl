@@ -22,8 +22,8 @@ fxaccounts-avatar-button =
 menu =
     .title = Aperir menu
 # This menuitem is only visible on Windows and macOS
-about-logins-menu-menuitem-import-from-another-browser = Importar ab un altere navigator…
-about-logins-menu-menuitem-import-from-a-file = Importar ab un file…
+about-logins-menu-menuitem-import-from-another-browser = Importar de un altere navigator…
+about-logins-menu-menuitem-import-from-a-file = Importar de un file…
 about-logins-menu-menuitem-export-logins = Exportar credentiales…
 about-logins-menu-menuitem-remove-all-logins = Remover tote le credentiales…
 menu-menuitem-preferences =
@@ -43,6 +43,14 @@ login-list-count =
     { $count ->
         [one] { $count } conto
        *[other] { $count } contos
+    }
+# Variables
+#   $count (number) - Number of filtered logins
+#   $total (number) - Total number of logins
+login-list-filtered-count =
+    { $total ->
+        [one] { $count } de { $total } credential
+       *[other] { $count } de { $total } credentiales
     }
 login-list-sort-label-text = Ordinar per:
 login-list-name-option = Nomine (A-Z)

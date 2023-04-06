@@ -663,6 +663,11 @@ reader-view-enter-button =
 reader-view-close-button =
     .aria-label = Desativar leitor
 
+## Picture-in-Picture urlbar button
+
+picture-in-picture-urlbar-button =
+    .tooltiptext = Alternar picture-in-picture
+
 ## Full Screen and Pointer Lock UI
 
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
@@ -808,6 +813,9 @@ toolbar-overflow-customize-button =
 toolbar-button-email-link =
     .label = Enviar link por email
     .tooltiptext = Enviar link desta página por email
+toolbar-button-logins =
+    .label = Senhas
+    .tooltiptext = Ver e gerenciar senhas salvas
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
@@ -973,3 +981,7 @@ firefox-relay-offer-how-we-integrate = Ao continuar, você poderá gerar novas m
 #  $sitename (String): name of the site where user enters their Relay mask
 #  $useremail (String): user email that will receive messages
 firefox-relay-offer-what-relay-does = Encaminharemos todos os emails de <strong>{ $sitename }</strong> para <strong>{ $useremail }</strong>.
+
+## Popup Notification
+
+popup-notification-xpinstall-prompt-learn-more = Saiba mais sobre instalação de extensões com segurança

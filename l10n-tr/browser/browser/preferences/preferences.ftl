@@ -131,6 +131,11 @@ startup-restore-warn-on-quit =
     .label = Tarayıcıdan çıkarken beni uyar
 disable-extension =
     .label = Uzantıyı etkisizleştir
+preferences-data-migration-header = Tarayıcı verilerini içe aktar
+preferences-data-migration-description = Yer imlerini, parolaları, gezinti geçmişini ve otomatik doldurma verilerini { -brand-short-name } tarayıcısına aktarın.
+preferences-data-migration-button =
+    .label = Verileri içe aktar
+    .accesskey = V
 tabs-group-header = Sekmeler
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab, sekmeler arasında son kullanıldıkları sırayla atlasın
@@ -967,6 +972,14 @@ sitedata-cookies-exceptions =
     .label = İstisnaları yönet…
     .accesskey = İ
 
+## Privacy Section - Cookie Banner Handling
+
+cookie-banner-handling-header = Çerez bildirimlerini azaltma
+cookie-banner-handling-description = { -brand-short-name }, desteklenen sitelerdeki çerez isteklerini otomatik olarak reddetmeye çalışır.
+cookie-banner-learn-more = Daha fazla bilgi al
+forms-handle-cookie-banners =
+    .label = Çerez bildirimlerini azalt
+
 ## Privacy Section - Address Bar
 
 addressbar-header = Adres çubuğu
@@ -1106,6 +1119,11 @@ permissions-microphone = Mikrofon
 permissions-microphone-settings =
     .label = Ayarlar…
     .accesskey = r
+# Short form for "the act of choosing sound output devices and redirecting audio to the chosen devices".
+permissions-speaker = Hoparlör seçimi
+permissions-speaker-settings =
+    .label = Ayarlar…
+    .accesskey = A
 permissions-notification = Bildirimler
 permissions-notification-settings =
     .label = Ayarlar…

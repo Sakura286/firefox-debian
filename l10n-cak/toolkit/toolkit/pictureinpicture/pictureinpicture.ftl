@@ -19,12 +19,21 @@ pictureinpicture-close =
 ## Variables:
 ##   $shortcut (String) - Keyboard shortcut to execute the command.
 
+pictureinpicture-unpip-btn =
+    .aria-label = Titaq chik ri ruwi'
+    .tooltip = Titzolïx pa ruwi'
 pictureinpicture-close-btn =
     .aria-label = Titz'apïx
     .tooltip = Titz'apïx ({ $shortcut })
 
 ##
 
+pictureinpicture-fullscreen-btn =
+    .aria-label = Chijun ruwa
+    .tooltip = Chijun ruwa (ka'i' pitz'oj)
+pictureinpicture-exit-fullscreen-btn =
+    .aria-label = Tel pa chijun ruwa
+    .tooltip = Tel pa chijun ruwa (ka'i' pitz'oj)
 pictureinpicture-seekforward-btn =
     .aria-label = Jun chik
     .tooltip = Jun chik (→)

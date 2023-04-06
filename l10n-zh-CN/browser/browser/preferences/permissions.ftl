@@ -79,10 +79,10 @@ permissions-invalid-uri-label = 请输入合法的主机名
 permissions-exceptions-etp-window =
     .title = 例外 - 增强型跟踪保护
     .style = { permissions-window.style }
+permissions-exceptions-etp-desc = 你已关闭对下列网站的保护。
 permissions-exceptions-etp-window2 =
     .title = 例外 - 增强型跟踪保护
     .style = { permissions-window2.style }
-permissions-exceptions-etp-desc = 你已关闭对下列网站的保护。
 permissions-exceptions-manage-etp-desc = 您可以指定为哪些网站关闭增强型跟踪保护。请输入需要管理的完整网址，然后点击“添加例外”。
 
 ## Exceptions - Cookies
@@ -153,7 +153,7 @@ permissions-site-notification-window =
 permissions-site-notification-window2 =
     .title = 设置 - 通知权限
     .style = { permissions-window2.style }
-permissions-site-notification-desc = 下列网站曾请求向您发送通知。您可选择允许哪些网站发送通知，还可禁止新的发送通知请求。
+permissions-site-notification-desc = 下列网站曾请求向您发送通知。您可指定允许哪些网站发送通知，还可禁止新的发送通知请求。
 permissions-site-notification-disable-label =
     .label = 禁止新的发送通知请求
 permissions-site-notification-disable-desc = 所有列表外的网站将无法请求获得发送通知的权限。禁止此权限可能会影响某些网站的功能。
@@ -166,7 +166,7 @@ permissions-site-location-window =
 permissions-site-location-window2 =
     .title = 设置 - 位置权限
     .style = { permissions-window2.style }
-permissions-site-location-desc = 下列网站曾请求获知您的位置。您可选择允许哪些网站获知您的位置，还可禁止新的获取位置请求。
+permissions-site-location-desc = 下列网站曾请求获知您的位置。您可指定允许哪些网站获知您的位置，还可禁止新的获取位置请求。
 permissions-site-location-disable-label =
     .label = 禁止新的获取位置请求
 permissions-site-location-disable-desc = 所有列表外的网站将无法请求获知您的位置。禁止此权限可能会影响某些网站的功能。
@@ -179,7 +179,7 @@ permissions-site-xr-window =
 permissions-site-xr-window2 =
     .title = 设置 - 虚拟现实权限
     .style = { permissions-window2.style }
-permissions-site-xr-desc = 下列网站曾请求使用您的虚拟现实设备。您可选择允许哪些网站使用您的虚拟现实设备，也可禁止提出对虚拟现实设备的权限请求。
+permissions-site-xr-desc = 下列网站曾请求使用您的虚拟现实设备。您可指定允许哪些网站使用您的虚拟现实设备，也可禁止提出对虚拟现实设备的权限请求。
 permissions-site-xr-disable-label =
     .label = 禁止网站提出虚拟现实设备使用请求
 permissions-site-xr-disable-desc = 将阻止上述之外的网站请求使用您的虚拟现实设备。不授予虚拟现实设备权限可能会影响某些网站的功能。
@@ -192,7 +192,7 @@ permissions-site-camera-window =
 permissions-site-camera-window2 =
     .title = 设置 - 摄像头权限
     .style = { permissions-window2.style }
-permissions-site-camera-desc = 下列网站曾请求操控您的摄像头。您可选择允许哪些网站操控您的摄像头，还可禁止新的操控摄像头请求。
+permissions-site-camera-desc = 下列网站曾请求操控您的摄像头。您可指定允许哪些网站操控您的摄像头，还可禁止新的操控摄像头请求。
 permissions-site-camera-disable-label =
     .label = 禁止新的操控摄像头请求
 permissions-site-camera-disable-desc = 所有列表外的网站将无法请求操控您的摄像头。禁止此权限可能会影响某些网站的功能。
@@ -205,7 +205,16 @@ permissions-site-microphone-window =
 permissions-site-microphone-window2 =
     .title = 设置 - 麦克风权限
     .style = { permissions-window2.style }
-permissions-site-microphone-desc = 下列网站曾请求操控您的麦克风。您可选择允许哪些网站操控您的麦克风，还可禁止新的操控麦克风请求。
+permissions-site-microphone-desc = 下列网站曾请求操控您的麦克风。您可指定允许哪些网站操控您的麦克风，还可禁止新的操控麦克风请求。
 permissions-site-microphone-disable-label =
     .label = 禁止新的操控麦克风请求
 permissions-site-microphone-disable-desc = 所有列表外的网站将无法请求操控您的麦克风。禁止此权限可能会影响某些网站的功能。
+
+## Site Permissions - Speaker
+##
+## "Speaker" refers to an audio output device.
+
+permissions-site-speaker-window =
+    .title = 设置 - 扬声器权限
+    .style = { permissions-window2.style }
+permissions-site-speaker-desc = 下列网站曾请求选择音频输出设备。您可指定允许哪些网站选择音频输出设备。

@@ -12,7 +12,7 @@ about-logins-login-filter =
     .key = F
 create-new-login-button =
     .title = 新建登录信息
-fxaccounts-sign-in-text = 取得您其他设备上的密码
+fxaccounts-sign-in-text = 跨设备使用已保存的密码
 fxaccounts-sign-in-sync-button = 登录同步服务
 fxaccounts-avatar-button =
     .title = 管理账户
@@ -43,6 +43,10 @@ login-list-count =
     { $count ->
        *[other] { $count } 条登录信息
     }
+# Variables
+#   $count (number) - Number of filtered logins
+#   $total (number) - Total number of logins
+login-list-filtered-count = { $count } 次/共 { $total } 次登录
 login-list-sort-label-text = 顺序：
 login-list-name-option = 名称（A-Z）
 login-list-name-reverse-option = 名称（Z-A）
@@ -113,9 +117,9 @@ login-item-time-used = 上次使用：{ DATETIME($timeUsed, day: "numeric", mont
 # Variables
 #   $datetime (date) - Event date
 login-item-timeline-point-date = { DATETIME($datetime, day: "numeric", month: "short", year: "numeric") }
-login-item-timeline-action-created = 已创建
-login-item-timeline-action-updated = 已更新
-login-item-timeline-action-used = 已使用
+login-item-timeline-action-created = 创建
+login-item-timeline-action-updated = 更新
+login-item-timeline-action-used = 用于登录
 
 ## OS Authentication dialog
 
@@ -129,22 +133,22 @@ about-logins-os-auth-dialog-caption = { -brand-full-name }
 about-logins-edit-login-os-auth-dialog-message-win = 请输入 Windows 登录凭据，以继续编辑登录信息。这有助于保护您的账户安全。
 # This message can be seen when attempting to edit a login in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
-about-logins-edit-login-os-auth-dialog-message-macosx = 编辑存放的登录信息
+about-logins-edit-login-os-auth-dialog-message-macosx = 编辑保存的登录信息
 # This message can be seen when attempting to reveal a password in about:logins on Windows.
 about-logins-reveal-password-os-auth-dialog-message-win = 请输入 Windows 登录凭据，以查看密码。这有助于保护您的账户安全。
 # This message can be seen when attempting to reveal a password in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
-about-logins-reveal-password-os-auth-dialog-message-macosx = 显示存放的密码
+about-logins-reveal-password-os-auth-dialog-message-macosx = 显示保存的密码
 # This message can be seen when attempting to copy a password in about:logins on Windows.
 about-logins-copy-password-os-auth-dialog-message-win = 请输入 Windows 登录凭据，以复制密码。这有助于保护您的账户安全。
 # This message can be seen when attempting to copy a password in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
-about-logins-copy-password-os-auth-dialog-message-macosx = 复制存放的密码
+about-logins-copy-password-os-auth-dialog-message-macosx = 复制保存的密码
 # This message can be seen when attempting to export a password in about:logins on Windows.
 about-logins-export-password-os-auth-dialog-message-win = 请输入 Windows 登录凭据，以继续导出登录信息。这有助于保护您的账户安全。
 # This message can be seen when attempting to export a password in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
-about-logins-export-password-os-auth-dialog-message-macosx = 导出存放的登录名和密码
+about-logins-export-password-os-auth-dialog-message-macosx = 导出保存的登录名和密码
 
 ## Primary Password notification
 
@@ -182,7 +186,7 @@ about-logins-confirm-remove-all-dialog-title =
     }
 about-logins-confirm-remove-all-dialog-message =
     { $count ->
-       *[other] 将移除您存放在 { -brand-short-name } 的登录信息，以及在此显示的任何数据外泄警报。此操作不可撤销。
+       *[other] 将移除您保存在 { -brand-short-name } 的登录信息，以及在此显示的任何数据外泄警报。此操作不可撤销。
     }
 about-logins-confirm-remove-all-sync-dialog-title =
     { $count ->
@@ -190,13 +194,13 @@ about-logins-confirm-remove-all-sync-dialog-title =
     }
 about-logins-confirm-remove-all-sync-dialog-message =
     { $count ->
-       *[other] 将在您所有与 { -fxaccount-brand-name }同步的设备上，移除存放在 { -brand-short-name } 的登录信息，以及在此显示的任何数据外泄警报。此操作不可撤销。
+       *[other] 将在您所有与 { -fxaccount-brand-name }同步的设备上，移除保存在 { -brand-short-name } 的登录信息，以及在此显示的任何数据外泄警报。此操作不可撤销。
     }
 
 ##
 
 about-logins-confirm-export-dialog-title = 导出登录名和密码
-about-logins-confirm-export-dialog-message = 您的密码将存为可读文本（如 BadP@ssw0rd），因此任何可以打开导出文件的人都可以进行查看。
+about-logins-confirm-export-dialog-message = 您的密码将存为可读文本（如 BadP@ssw0rd），因此任何可以打开导出文件的人都可以看到密码。
 about-logins-confirm-export-dialog-confirm-button = 导出…
 about-logins-alert-import-title = 导入完成
 about-logins-alert-import-message = 更多信息见：导入摘要报告

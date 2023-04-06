@@ -144,6 +144,9 @@ urlbar-tip-icon-description =
     .alt = Tips:
 urlbar-result-menu-button =
     .title = Åpne meny
+urlbar-result-menu-learn-more =
+    .label = Les mer
+    .accesskey = L
 urlbar-result-menu-remove-from-history =
     .label = Fjern fra historikk
     .accesskey = F
@@ -660,6 +663,11 @@ reader-view-enter-button =
 reader-view-close-button =
     .aria-label = Lukk lesevisning
 
+## Picture-in-Picture urlbar button
+
+picture-in-picture-urlbar-button =
+    .tooltiptext = Aktiver/deaktiver bilde-i-bilde
+
 ## Full Screen and Pointer Lock UI
 
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
@@ -704,6 +712,11 @@ bookmarks-other-bookmarks-menu =
     .label = Andre bokmerker
 bookmarks-mobile-bookmarks-menu =
     .label = Mobile bokmerker
+
+## Variables:
+##   $isVisible (boolean): if the specific element (e.g. bookmarks sidebar,
+##                         bookmarks toolbar, etc.) is visible or not.
+
 bookmarks-tools-sidebar-visibility =
     .label =
         { $isVisible ->
@@ -728,6 +741,9 @@ bookmarks-tools-menu-button-visibility =
             [true] Fjern bokmerkemeny fra verktøylinjen
            *[other] Legg til bokmerkemeny til verktøylinjen
         }
+
+##
+
 bookmarks-search =
     .label = Søk i bokmerker
 bookmarks-tools =
@@ -797,6 +813,9 @@ toolbar-overflow-customize-button =
 toolbar-button-email-link =
     .label = Send lenke med e-post
     .tooltiptext = Send en lenke til siden med e-post
+toolbar-button-logins =
+    .label = Passord
+    .tooltiptext = Se og behandle dine lagrede passord
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
@@ -962,3 +981,7 @@ firefox-relay-offer-how-we-integrate = Ved å fortsette kan du generere nye { -r
 #  $sitename (String): name of the site where user enters their Relay mask
 #  $useremail (String): user email that will receive messages
 firefox-relay-offer-what-relay-does = Vi videresender alle e-poster fra <strong>{ $sitename }</strong> til <strong>{ $useremail }</strong>.
+
+## Popup Notification
+
+popup-notification-xpinstall-prompt-learn-more = Les mer om sikker installering av utvidelser

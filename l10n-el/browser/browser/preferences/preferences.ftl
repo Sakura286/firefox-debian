@@ -131,6 +131,11 @@ startup-restore-warn-on-quit =
     .label = Προειδοποίηση κατά την έξοδο από το πρόγραμμα περιήγησης
 disable-extension =
     .label = Απενεργοποίηση επέκτασης
+preferences-data-migration-header = Εισαγωγή δεδομένων προγράμματος περιήγησης
+preferences-data-migration-description = Εισαγάγετε τους σελιδοδείκτες, τους κωδικούς πρόσβασης, το ιστορικό και τα δεδομένα αυτόματης συμπλήρωσης στο { -brand-short-name }.
+preferences-data-migration-button =
+    .label = Εισαγωγή δεδομένων
+    .accesskey = ι
 tabs-group-header = Καρτέλες
 ctrl-tab-recently-used-order =
     .label = Εναλλαγή καρτελών με το Ctrl+Tab σε σειρά πρόσφατης χρήσης
@@ -967,6 +972,14 @@ sitedata-cookies-exceptions =
     .label = Διαχείριση εξαιρέσεων…
     .accesskey = σ
 
+## Privacy Section - Cookie Banner Handling
+
+cookie-banner-handling-header = Μείωση μηνυμάτων για cookies
+cookie-banner-handling-description = Το { -brand-short-name } προσπαθεί να απορρίψει αυτόματα όλα τα μηνύματα αιτημάτων για cookies σε υποστηριζόμενους ιστότοπους.
+cookie-banner-learn-more = Μάθετε περισσότερα
+forms-handle-cookie-banners =
+    .label = Μείωση μηνυμάτων για cookies
+
 ## Privacy Section - Address Bar
 
 addressbar-header = Γραμμή διευθύνσεων
@@ -1104,6 +1117,11 @@ permissions-camera-settings =
     .accesskey = θ
 permissions-microphone = Μικρόφωνο
 permissions-microphone-settings =
+    .label = Ρυθμίσεις…
+    .accesskey = θ
+# Short form for "the act of choosing sound output devices and redirecting audio to the chosen devices".
+permissions-speaker = Επιλογή ηχείου
+permissions-speaker-settings =
     .label = Ρυθμίσεις…
     .accesskey = θ
 permissions-notification = Ειδοποιήσεις

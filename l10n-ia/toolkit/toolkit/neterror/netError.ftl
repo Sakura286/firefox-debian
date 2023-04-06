@@ -27,6 +27,7 @@ neterror-try-again-button = Retentar
 neterror-add-exception-button = Sempre continuar pro iste sito
 neterror-settings-button = Cambiar parametros de DNS
 neterror-view-certificate-link = Vider le certificato
+neterror-trr-continue-this-time = Continuar iste vice
 neterror-disable-native-feedback-warning = Sempre continuar
 
 ##
@@ -72,6 +73,7 @@ neterror-dns-not-found-native-fallback-reason = { -brand-short-name } non pote p
 neterror-dns-not-found-native-fallback-attackers = Tu pote continuar con un resolver de DNS que non es secur. Comocunque, un tertie-parte poterea vider le sitos web que tu visita o inviar te a un sito non fidabile.
 neterror-dns-not-found-native-fallback-heuristic = DNS super HTTPS ha essite disactivate sur tu rete.
 neterror-dns-not-found-native-fallback-not-confirmed = Le connexion a { $trrDomain } non es ancora preste.
+neterror-dns-not-found-native-fallback-not-confirmed2 = { -brand-short-name } non poteva connecter se a { $trrDomain }.
 
 ##
 

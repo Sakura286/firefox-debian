@@ -27,6 +27,7 @@ neterror-try-again-button = Tornar ensajar
 neterror-add-exception-button = Totjorn contunhar per aqueste site
 neterror-settings-button = Modificar los paramètres DNS
 neterror-view-certificate-link = Mostrar lo certificat
+neterror-trr-continue-this-time = Contunhar aqueste còp
 neterror-disable-native-feedback-warning = Totjorn contunhar
 
 ##
@@ -72,6 +73,7 @@ neterror-dns-not-found-native-fallback-reason = { -brand-short-name } pòt pas p
 neterror-dns-not-found-native-fallback-attackers = Podètz contunhar amb un resolvador DNS qu’es pas segur. Ça que la, una tèrça partida poiriá veire los sites web que consultatz o vos enviar cap a un site pas fisable.
 neterror-dns-not-found-native-fallback-heuristic = Lo DNS via HTTPS foguèt desactivar sus vòstre ret.
 neterror-dns-not-found-native-fallback-not-confirmed = La connexion a { $trrDomain } es pas encara prèsta.
+neterror-dns-not-found-native-fallback-not-confirmed2 = { -brand-short-name } a pas pogut se connectar a { $trrDomain }.
 
 ##
 
@@ -144,4 +146,4 @@ certerror-mitm-what-can-you-do-about-it-attack = Se coneissètz pas <b>{ $mitm }
 certerror-mitm-what-can-you-do-about-it-attack-sts = Se coneissètz pas <b>{ $mitm }</b>, alara poiriá èsser una ataca, e i a pas res de far per accedir al site.
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
-certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> utiliza una estrategia de seguretat HTTP Strict Transport Security (HSTS), una connexion securizada es obligatòria per i accedir. Podètz pas apondre d’excepcion per consultar aqueste site.
+certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> utiliza una estrategia de seguretat HTTP Strict Transport Security (HSTS), valent a dire que { -brand-short-name } per i accedir sonque amb una connexion securizada. Podètz pas apondre d’excepcion per consultar aqueste site.

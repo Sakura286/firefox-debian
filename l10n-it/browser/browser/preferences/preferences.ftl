@@ -101,6 +101,13 @@ startup-restore-warn-on-quit =
     .label = Avvisa quando si chiude il browser
 disable-extension =
     .label = Disattiva estensione
+
+preferences-data-migration-header = Importa dati del browser
+preferences-data-migration-description = Importa segnalibri, password, cronologia e dati per la compilazione automatica dei moduli in { -brand-short-name }.
+preferences-data-migration-button =
+    .label = Importa dati
+    .accesskey = m
+
 tabs-group-header = Schede
 ctrl-tab-recently-used-order =
     .label = Scorri le schede con Ctrl+Tab ordinandole in base all’utilizzo più recente
@@ -676,6 +683,7 @@ prefs-sync-now =
 ## The list of things currently syncing.
 
 sync-currently-syncing-heading = I seguenti elementi vengono attualmente sincronizzati:
+sync-syncing-across-devices-heading = I seguenti elementi vengono attualmente sincronizzati fra tutti i dispositivi connessi:
 sync-currently-syncing-bookmarks = Segnalibri
 sync-currently-syncing-history = Cronologia
 sync-currently-syncing-tabs = Schede aperte
@@ -704,6 +712,7 @@ sync-choose-what-to-sync-dialog3 =
     .buttonaccesskeyaccept = S
     .buttonlabelextra2 = Disconnetti…
     .buttonaccesskeyextra2 = D
+sync-choose-dialog-subtitle = Le modifiche all’elenco di elementi da sincronizzare verranno applicate a tutti i dispositivi connessi.
 sync-engine-bookmarks =
     .label = Segnalibri
     .accesskey = e
@@ -895,6 +904,14 @@ sitedata-cookies-exceptions =
     .label = Gestisci eccezioni…
     .accesskey = z
 
+## Privacy Section - Cookie Banner Handling
+
+cookie-banner-handling-header = Riduzione banner per i cookie
+cookie-banner-handling-description = { -brand-short-name } cerca di rifiutare automaticamente le richieste dei banner per i cookie nei siti supportati.
+cookie-banner-learn-more = Ulteriori informazioni
+forms-handle-cookie-banners =
+    .label = Riduci banner per i cookie
+
 ## Privacy Section - Address Bar
 
 addressbar-header = Barra degli indirizzi
@@ -1027,6 +1044,11 @@ permissions-microphone = Microfono
 permissions-microphone-settings =
     .label = Impostazioni…
     .accesskey = t
+# Short form for "the act of choosing sound output devices and redirecting audio to the chosen devices".
+permissions-speaker = Selezione altoparlanti
+permissions-speaker-settings =
+    .label = Impostazioni…
+    .accesskey = t
 permissions-notification = Notifiche
 permissions-notification-settings =
     .label = Impostazioni…
@@ -1135,3 +1157,4 @@ httpsonly-radio-disabled =
 desktop-folder-name = Desktop
 downloads-folder-name = Download
 choose-download-folder-title = Selezionare la cartella di download:
+

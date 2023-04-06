@@ -27,6 +27,7 @@ neterror-try-again-button = 다시 시도
 neterror-add-exception-button = 이 사이트는 항상 계속 진행
 neterror-settings-button = DNS 설정 변경
 neterror-view-certificate-link = 인증서 보기
+neterror-trr-continue-this-time = 이번만 계속
 neterror-disable-native-feedback-warning = 항상 계속
 
 ##
@@ -57,7 +58,7 @@ neterror-dns-not-found-hint-firewall = { -brand-short-name }에 웹 액세스 �
 neterror-dns-not-found-trr-only-reason = { -brand-short-name }는 신뢰할 수 있는 DNS 확인자를 통해 이 사이트 주소에 대한 요청을 보호할 수 없습니다. 이유:
 neterror-dns-not-found-trr-only-attackers = 계속 진행하면, 제3자가 사용자가 방문하는 웹 사이트를 보거나 신뢰할 수 없는 사이트로 사용자를 보낼 수 있습니다.
 neterror-dns-not-found-trr-third-party-warning = 안전하지 않은 DNS 확인자를 사용하여 계속할 수 있습니다. 그러나 제3자가 사용자가 방문하는 웹사이트를 볼 수 있습니다.
-neterror-dns-not-found-trr-only-could-not-connect = { -brand-short-name } 사이트가 { $trrDomain }에 연결할 수 없습니다.
+neterror-dns-not-found-trr-only-could-not-connect = { -brand-short-name }가 { $trrDomain }에 연결할 수 없습니다.
 neterror-dns-not-found-trr-only-timeout = { $trrDomain }에 대한 연결이 예상보다 오래 걸렸습니다.
 neterror-dns-not-found-trr-offline = 인터넷에 연결되어 있지 않습니다.
 neterror-dns-not-found-trr-unknown-host = { $trrDomain } 사이트가 이 웹사이트의 주소를 찾지 못했습니다.
@@ -72,6 +73,7 @@ neterror-dns-not-found-native-fallback-reason = { -brand-short-name }는 신뢰�
 neterror-dns-not-found-native-fallback-attackers = 안전하지 않은 DNS 확인자를 사용하여 계속할 수 있습니다. 그러나 제3자가 사용자가 방문하는 웹사이트를 보거나 신뢰할 수 없는 사이트로 사용자를 보낼 수 있습니다.
 neterror-dns-not-found-native-fallback-heuristic = 네트워크에서 DNS over HTTP (HTTPS를 통한 DNS)가 비활성화되었습니다.
 neterror-dns-not-found-native-fallback-not-confirmed = { $trrDomain }에 대한 연결이 아직 준비되지 않았습니다.
+neterror-dns-not-found-native-fallback-not-confirmed2 = { -brand-short-name }가 { $trrDomain }에 연결할 수 없습니다.
 
 ##
 

@@ -131,6 +131,11 @@ startup-restore-warn-on-quit =
     .label = Rhybuddio wrth adael y porwr
 disable-extension =
     .label = Analluogi Estyniad
+preferences-data-migration-header = Mewnforio Data Porwr
+preferences-data-migration-description = Mewnforio nodau tudalen, cyfrineiriau, hanes, a data awtolenwi i { -brand-short-name }.
+preferences-data-migration-button =
+    .label = Mewnforio Data
+    .accesskey = M
 tabs-group-header = Tabiau
 ctrl-tab-recently-used-order =
     .label = Mae Ctrl+Tab yn cylchdroi drwy dabiau yn y drefn y'u defnyddiwyd yn ddiweddar
@@ -983,6 +988,14 @@ sitedata-cookies-exceptions =
     .label = Rheoli Eithriadau…
     .accesskey = R
 
+## Privacy Section - Cookie Banner Handling
+
+cookie-banner-handling-header = Cyfyngu Baneri Cwcis
+cookie-banner-handling-description = Mae { -brand-short-name } yn ceisio gwrthod yn awtomatig pob cais cwci ar wefannau sy’n cael eu cefnogi.
+cookie-banner-learn-more = Dysgu Rhagor
+forms-handle-cookie-banners =
+    .label = Cyfyngu Baneri Cwcis
+
 ## Privacy Section - Address Bar
 
 addressbar-header = Bar Cyfeiriadau
@@ -1122,6 +1135,11 @@ permissions-microphone = Meicroffon
 permissions-microphone-settings =
     .label = Gosodiadau…
     .accesskey = o
+# Short form for "the act of choosing sound output devices and redirecting audio to the chosen devices".
+permissions-speaker = Dewis Seinydd
+permissions-speaker-settings =
+    .label = Gosodiadau…
+    .accesskey = G
 permissions-notification = Hysbysiadau
 permissions-notification-settings =
     .label = Gosodiadau…

@@ -682,6 +682,11 @@ reader-view-enter-button =
 reader-view-close-button =
     .aria-label = Cau'r Golwg Darllen
 
+## Picture-in-Picture urlbar button
+
+picture-in-picture-urlbar-button =
+    .tooltiptext = Toglo Llun-mewn-Llun
+
 ## Full Screen and Pointer Lock UI
 
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
@@ -827,6 +832,9 @@ toolbar-overflow-customize-button =
 toolbar-button-email-link =
     .label = E-bostio'r Ddolen
     .tooltiptext = E-bostio dolen i'r dudalen hon
+toolbar-button-logins =
+    .label = Cyfrineiriau
+    .tooltiptext = Gweld a rheoli eich cyfrineiriau ar gadw
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
@@ -992,3 +1000,7 @@ firefox-relay-offer-how-we-integrate = Trwy barhau, byddwch yn gallu cynhyrchu a
 #  $sitename (String): name of the site where user enters their Relay mask
 #  $useremail (String): user email that will receive messages
 firefox-relay-offer-what-relay-does = Byddwn yn anfon pob e-bost o <strong>{ $sitename }</strong> ymlaen at <strong>{ $useremail }</strong>.
+
+## Popup Notification
+
+popup-notification-xpinstall-prompt-learn-more = Dysgwch ragor am osod ategion yn ddiogel

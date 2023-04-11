@@ -670,6 +670,11 @@ reader-view-enter-button =
 reader-view-close-button =
     .aria-label = Zavrieť zobrazenie Čítačka
 
+## Picture-in-Picture urlbar button
+
+picture-in-picture-urlbar-button =
+    .tooltiptext = Prepnúť režim Obraz v obraze
+
 ## Full Screen and Pointer Lock UI
 
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
@@ -815,6 +820,9 @@ toolbar-overflow-customize-button =
 toolbar-button-email-link =
     .label = Odoslať odkaz
     .tooltiptext = Umožní odoslať odkaz na túto stránku
+toolbar-button-logins =
+    .label = Heslá
+    .tooltiptext = Zobrazte a spravujte svoje uložené heslá
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
@@ -881,17 +889,17 @@ edit-popup-settings =
     .label = Spravovať nastavenia pre vyskakovacie okná…
     .accesskey = S
 picture-in-picture-hide-toggle =
-    .label = Skryť prepínanie obrazu v obraze
+    .label = Skryť prepínanie režimu Obraz v obraze
     .accesskey = S
 
 ## Since the default position for PiP controls does not change for RTL layout,
 ## right-to-left languages should use "Left" and "Right" as in the English strings,
 
 picture-in-picture-move-toggle-right =
-    .label = Presunúť prepínač obrazu v obraze na pravú stranu
+    .label = Presunúť prepínač Obrazu v obraze na pravú stranu
     .accesskey = r
 picture-in-picture-move-toggle-left =
-    .label = Presunúť prepínač obrazu v obraze na ľavú stranu
+    .label = Presunúť prepínač Obrazu v obraze na ľavú stranu
     .accesskey = u
 
 ##
@@ -980,3 +988,7 @@ firefox-relay-offer-how-we-integrate = Ak budete pokračovať, môžete generova
 #  $sitename (String): name of the site where user enters their Relay mask
 #  $useremail (String): user email that will receive messages
 firefox-relay-offer-what-relay-does = Všetky e-maily od používateľa <strong>{ $sitename }</strong> prepošleme na adresu <strong>{ $useremail }</strong>.
+
+## Popup Notification
+
+popup-notification-xpinstall-prompt-learn-more = Ďalšie informácie o bezpečnej inštalácii doplnkov

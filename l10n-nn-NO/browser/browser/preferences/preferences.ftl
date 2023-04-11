@@ -131,6 +131,11 @@ startup-restore-warn-on-quit =
     .label = Åtvar meg når eg avsluttar nettlesaren
 disable-extension =
     .label = Slå av utviding
+preferences-data-migration-header = Importer nettlesardata
+preferences-data-migration-description = Importer bokmerke, passord, historikk og autofylldata til { -brand-short-name }.
+preferences-data-migration-button =
+    .label = Importer data
+    .accesskey = m
 tabs-group-header = Faner
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab vekslar mellom faner i nyleg brukt-rekkjefølgje
@@ -967,6 +972,14 @@ sitedata-cookies-exceptions =
     .label = Handsam unntak…
     .accesskey = H
 
+## Privacy Section - Cookie Banner Handling
+
+cookie-banner-handling-header = Redusering av infokapselbanner
+cookie-banner-handling-description = { -brand-short-name } prøver automatisk å avvise infokapselførespurnadar på infokapselbanner på støtta nettstadar.
+cookie-banner-learn-more = Les meir
+forms-handle-cookie-banners =
+    .label = Reduser infokapselbanner
+
 ## Privacy Section - Address Bar
 
 addressbar-header = Adresselinje
@@ -1106,6 +1119,11 @@ permissions-microphone = Mikrofon
 permissions-microphone-settings =
     .label = Innstillingar…
     .accesskey = t
+# Short form for "the act of choosing sound output devices and redirecting audio to the chosen devices".
+permissions-speaker = Høgtalarval
+permissions-speaker-settings =
+    .label = Innstillingar
+    .accesskey = s
 permissions-notification = Varsel
 permissions-notification-settings =
     .label = Innstillingar…

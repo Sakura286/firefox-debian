@@ -22,7 +22,7 @@ This reverts:
  13 files changed, 33 insertions(+), 48 deletions(-)
 
 diff --git a/Cargo.lock b/Cargo.lock
-index 5dde1f1..41a55bd 100644
+index 27d732b..c2bd160 100644
 --- a/Cargo.lock
 +++ b/Cargo.lock
 @@ -1127,9 +1127,9 @@ dependencies = [
@@ -38,10 +38,10 @@ index 5dde1f1..41a55bd 100644
   "proc-macro2",
   "quote",
 diff --git a/python/mozboot/mozboot/util.py b/python/mozboot/mozboot/util.py
-index 667df3b..bdb5ac1 100644
+index 50af258..a15cae2 100644
 --- a/python/mozboot/mozboot/util.py
 +++ b/python/mozboot/mozboot/util.py
-@@ -10,7 +10,7 @@ from urllib.request import urlopen
+@@ -11,7 +11,7 @@ import certifi
  from mach.site import PythonVirtualenv
  from mach.util import get_state_dir
  
@@ -51,7 +51,7 @@ index 667df3b..bdb5ac1 100644
  
  def get_tools_dir(srcdir=False):
 diff --git a/servo/components/selectors/context.rs b/servo/components/selectors/context.rs
-index ffb97c9..f9f0c2d 100644
+index 1bdad18..677e897 100644
 --- a/servo/components/selectors/context.rs
 +++ b/servo/components/selectors/context.rs
 @@ -145,7 +145,7 @@ where
@@ -61,10 +61,10 @@ index ffb97c9..f9f0c2d 100644
 -    pub extra_data: Impl::ExtraMatchingData<'a>,
 +    pub extra_data: Impl::ExtraMatchingData,
  
-     quirks_mode: QuirksMode,
-     needs_selector_flags: NeedsSelectorFlags,
+     /// The current element we're anchoring on for evaluating the relative selector.
+     current_relative_selector_anchor: Option<OpaqueElement>,
 diff --git a/servo/components/selectors/parser.rs b/servo/components/selectors/parser.rs
-index 771ae29..2880eb7 100644
+index c02b094c..2a0bfff 100644
 --- a/servo/components/selectors/parser.rs
 +++ b/servo/components/selectors/parser.rs
 @@ -197,7 +197,7 @@ macro_rules! with_all_bounds {
@@ -76,7 +76,7 @@ index 771ae29..2880eb7 100644
              type AttrValue: $($InSelector)*;
              type Identifier: $($InSelector)*;
              type LocalName: $($InSelector)* + Borrow<Self::BorrowedLocalName>;
-@@ -2985,7 +2985,7 @@ pub mod tests {
+@@ -3077,7 +3077,7 @@ pub mod tests {
      }
  
      impl SelectorImpl for DummySelectorImpl {
@@ -86,7 +86,7 @@ index 771ae29..2880eb7 100644
          type Identifier = DummyAtom;
          type LocalName = DummyAtom;
 diff --git a/servo/components/style/gecko/selector_parser.rs b/servo/components/style/gecko/selector_parser.rs
-index 5085854..17d52af 100644
+index f599861..6e50b3e 100644
 --- a/servo/components/style/gecko/selector_parser.rs
 +++ b/servo/components/style/gecko/selector_parser.rs
 @@ -18,6 +18,7 @@ use cssparser::{CowRcStr, SourceLocation, ToCss, Token};
@@ -97,7 +97,7 @@ index 5085854..17d52af 100644
  use std::fmt;
  use style_traits::{CssWriter, ParseError, StyleParseErrorKind, ToCss as ToCss_};
  
-@@ -235,7 +236,7 @@ pub struct SelectorImpl;
+@@ -238,7 +239,7 @@ pub struct SelectorImpl;
  /// A set of extra data to carry along with the matching context, either for
  /// selector-matching or invalidation.
  #[derive(Default)]
@@ -106,7 +106,7 @@ index 5085854..17d52af 100644
      /// The invalidation data to invalidate doc-state pseudo-classes correctly.
      pub invalidation_data: InvalidationMatchingData,
  
-@@ -245,11 +246,11 @@ pub struct ExtraMatchingData<'a> {
+@@ -248,11 +249,11 @@ pub struct ExtraMatchingData<'a> {
  
      /// The style of the originating element in order to evaluate @container
      /// size queries affecting pseudo-elements.
@@ -121,7 +121,7 @@ index 5085854..17d52af 100644
      type Identifier = AtomIdent;
      type LocalName = AtomIdent;
 diff --git a/servo/components/style/properties/gecko.mako.rs b/servo/components/style/properties/gecko.mako.rs
-index 116ed00..bbf986c 100644
+index ebd58d3..af63665 100644
 --- a/servo/components/style/properties/gecko.mako.rs
 +++ b/servo/components/style/properties/gecko.mako.rs
 @@ -102,15 +102,6 @@ impl ComputedValues {

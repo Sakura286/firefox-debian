@@ -144,6 +144,9 @@ urlbar-tip-icon-description =
     .alt = Tip:
 urlbar-result-menu-button =
     .title = Avrir il menu
+urlbar-result-menu-learn-more =
+    .label = Ulteriuras infurmaziuns
+    .accesskey = U
 urlbar-result-menu-remove-from-history =
     .label = Allontanar da la cronologia
     .accesskey = A
@@ -660,6 +663,11 @@ reader-view-enter-button =
 reader-view-close-button =
     .aria-label = Serrar la vista da lectura
 
+## Picture-in-Picture urlbar button
+
+picture-in-picture-urlbar-button =
+    .tooltiptext = Activar/deactivar maletg-en-maletg
+
 ## Full Screen and Pointer Lock UI
 
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
@@ -805,6 +813,9 @@ toolbar-overflow-customize-button =
 toolbar-button-email-link =
     .label = Trametter la colliaziun via e-mail
     .tooltiptext = Trametter la colliaziun via e-mail
+toolbar-button-logins =
+    .label = Pleds-clav
+    .tooltiptext = Consultar ed administrar tes pleds-clav memorisads
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
@@ -970,3 +981,7 @@ firefox-relay-offer-how-we-integrate = Sche ti cuntinueschas vegns ti a pudair g
 #  $sitename (String): name of the site where user enters their Relay mask
 #  $useremail (String): user email that will receive messages
 firefox-relay-offer-what-relay-does = Nus vegnin a renviar tut ils e-mails da <strong>{ $sitename }</strong> a <strong>{ $useremail }</strong>.
+
+## Popup Notification
+
+popup-notification-xpinstall-prompt-learn-more = Vegnir a savair dapli davart l'installaziun da supplements a moda segira

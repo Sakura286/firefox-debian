@@ -6,10 +6,10 @@ migration-wizard =
     .title = Sprievodca importom
 import-from =
     { PLATFORM() ->
-        [windows] Importovať nastavenia, záložky, históriu, heslá a ostatné údaje z aplikácie:
-       *[other] Importovať nastavenia, záložky, históriu, heslá a ostatné údaje z aplikácie:
+        [windows] Importovať nastavenia, záložky, históriu, heslá a ostatné údaje z prehliadača:
+       *[other] Importovať nastavenia, záložky, históriu, heslá a ostatné údaje z prehliadača:
     }
-import-from-bookmarks = Importovať záložky z aplikácie:
+import-from-bookmarks = Importovať záložky z prehliadača:
 import-from-ie =
     .label = Microsoft Internet Explorer
     .accesskey = M
@@ -68,6 +68,8 @@ import-items-description = Vyberte položky, ktoré chcete importovať:
 import-permissions-page-title = Prosím, udeľte povolenia aplikácii { -brand-short-name }
 # Do not translate "Bookmarks.plist"; the file name is the same everywhere.
 import-permissions-description = macOS vyžaduje, aby ste aplikácii { -brand-short-name } výslovne povolili prístup k záložkám zo Safari. Kliknite na “Pokračovať” a v zobrazenom paneli vyberte súbor “Bookmarks.plist”.
+# Do not translate "Safari" (the name of the browser on Apple devices)
+import-safari-permissions-string = macOS vyžaduje, aby ste { -brand-short-name(case: "dat") } explicitne povolili prístup k údajom prehliadača Safari. Kliknite na „Pokračovať“, v zobrazenom dialógovom okne Finder vyberte priečinok “Safari“ a potom kliknite na tlačidlo „Otvoriť“.
 import-migrating-page-title = Importuje sa…
 import-migrating-description = Práve sa importujú tieto položky…
 import-select-profile-page-title = Výber profilu

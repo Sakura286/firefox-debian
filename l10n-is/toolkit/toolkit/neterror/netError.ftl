@@ -27,6 +27,7 @@ neterror-try-again-button = Reyna aftur
 neterror-add-exception-button = Alltaf halda áfram fyrir þetta vefsvæði
 neterror-settings-button = Breyta DNS-stillingum
 neterror-view-certificate-link = Skoða skilríki
+neterror-trr-continue-this-time = Halda áfram að þessu sinni
 neterror-disable-native-feedback-warning = Halda alltaf áfram
 
 ##
@@ -72,6 +73,7 @@ neterror-dns-not-found-native-fallback-reason = { -brand-short-name } getur ekki
 neterror-dns-not-found-native-fallback-attackers = Þú getur haldið áfram með DNS-leysara sem er ekki öruggt. Hins vegar gæti utanaðkomandi aðili getað séð hvaða vefsvæði þú skoðar eða sent þig á ótreyst vefsvæði.
 neterror-dns-not-found-native-fallback-heuristic = DNS í gegnum HTTPS hefur verið gert óvirkt á netkerfinu þínu.
 neterror-dns-not-found-native-fallback-not-confirmed = Tengingin við { $trrDomain } er ekki tilbúin ennþá.
+neterror-dns-not-found-native-fallback-not-confirmed2 = { -brand-short-name } gat ekki tengst { $trrDomain }.
 
 ##
 

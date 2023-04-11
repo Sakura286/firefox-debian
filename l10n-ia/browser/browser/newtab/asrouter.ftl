@@ -57,29 +57,6 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } usatores
     }
 
-## Cookie Banner Handling Onboarding
-
-# Simplified version of the headline if the original text doesn't work
-# in your language: `See fewer cookie requests`.
-cfr-cookie-banner-handling-header = Bandieras pro cookies adeo!
-cfr-cookie-banner-handling-body = Permitter a { -brand-short-name } de rejectar automaticamente tote le requestas de bandieras pro cookie, quando possibile. Alteremente, tote le cookies sera acceptate pro dimitter ancora plus bandieras.
-cfr-cookie-banner-accept-button = Dimitter le requestas
-    .accesskey = D
-cfr-cookie-banner-reject-button = Non ora
-    .accesskey = N
-cfr-cookie-banner-handling-header-variant-1 = Vider minus quadros resaltante de cookies
-cfr-cookie-banner-handling-body-variant-1 = Lassa que { -brand-short-name } responde automaticamente al quadros resaltante de cookies pro te, assi que tu pote navigar de novo libere de distractiones. { -brand-short-name } rejectara tote le requestas si possibile o, si non, los acceptara tote.
-cfr-cookie-banner-accept-button-variant-1 = Dimitter le quadros resaltante
-    .accesskey = D
-cfr-cookie-banner-reject-button-variant-1 = No, gratias
-    .accesskey = N
-cfr-cookie-banner-handling-header-variant-2 = Reduction de banner pro le cookie
-cfr-cookie-banner-handling-body-variant-2 = Permitter a { -brand-short-name } de refusar le requesta de consenso al cookies de un sito, si possibile, o acceptar le accesso de cookies quando impossibile?
-cfr-cookie-banner-accept-button-variant-2 = Permitter
-    .accesskey = P
-cfr-cookie-banner-reject-button-variant-2 = Non ora
-    .accesskey = N
-
 ## Firefox Accounts Message
 
 cfr-doorhanger-bookmark-fxa-header = Synchronisa tu marcapaginas ubique.
@@ -188,8 +165,8 @@ spotlight-peace-mind-header = Nos te mantene secur
 spotlight-peace-mind-body = Cata mense, { -brand-short-name } bloca un media de ultra 3000 traciatores per usator. Perque nihil deberea poner se inter te e le bon internet, specialmente enoios pro tu confidentialitate como le traciatores.
 spotlight-pin-primary-button =
     { PLATFORM() ->
-        [macos] Mantener in le Bassino
-       *[other] Appunctar al barra del activitates
+        [macos] Mantener in Dock
+       *[other] Clavar al barra del activitates
     }
 spotlight-pin-secondary-button = Non ora
 
@@ -268,9 +245,20 @@ cfr-cookiebanner-accept-button-variant-2 = Permitter
     .accesskey = P
 cfr-cookiebanner-reject-button-variant-2 = Non ora
     .accesskey = N
+cfr-cbh-header = Permitter a { -brand-short-name } de rejectar bandieras pro cookies?
+cfr-cbh-body = { -brand-short-name } pote rejectar automaticamente multe requestas de bandieras pro cookie.
+cfr-cbh-confirm-button = Rejectar bandieras pro cookies
+    .accesskey = R
+cfr-cbh-dismiss-button = Non ora
+    .accesskey = N
 
 ## These strings are used in the Fox doodle Pin/set default spotlights
 
 july-jam-headline = Nos te mantene secur
 july-jam-body = Cata mense, { -brand-short-name } bloca un media de plus de 3000 traciatores per usator pro dar te accesso secur e veloce al bon internet.
 july-jam-set-default-primary = Aperir mi ligamines con { -brand-short-name }
+
+## These strings are used in the Set Firefox as Default PDF Handler for Existing Users experiment
+
+set-default-pdf-handler-headline = <strong>Tu files pdf ora se aperi in { -brand-short-name }.</strong> Redige o firma formularios directemente in tu navigator. Pro configurar lo, cerca “PDF” in parametros.
+set-default-pdf-handler-primary = Comprendite

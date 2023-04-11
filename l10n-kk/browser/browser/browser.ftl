@@ -663,6 +663,11 @@ reader-view-enter-button =
 reader-view-close-button =
     .aria-label = Оқу режимін жабу
 
+## Picture-in-Picture urlbar button
+
+picture-in-picture-urlbar-button =
+    .tooltiptext = Суреттегі сурет режимін іске қосу/сөндіру
+
 ## Full Screen and Pointer Lock UI
 
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
@@ -808,6 +813,9 @@ toolbar-overflow-customize-button =
 toolbar-button-email-link =
     .label = Сілтемені эл. поштамен жіберу
     .tooltiptext = Бұл парақ сілтемесін эл. поштамен жіберу
+toolbar-button-logins =
+    .label = Парольдер
+    .tooltiptext = Сақталған парольдеріңізді қарау және басқару
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
@@ -973,3 +981,7 @@ firefox-relay-offer-how-we-integrate = Жалғастыру арқылы жаң�
 #  $sitename (String): name of the site where user enters their Relay mask
 #  $useremail (String): user email that will receive messages
 firefox-relay-offer-what-relay-does = Біз <strong>{ $sitename }</strong> адресінен барлық электрондық хаттарды <strong>{ $useremail }</strong> адресіне қайта бағдарлаймыз.
+
+## Popup Notification
+
+popup-notification-xpinstall-prompt-learn-more = Қосымшаларды қауіпсіз орнату туралы көбірек біліңіз

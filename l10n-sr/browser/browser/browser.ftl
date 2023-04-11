@@ -320,7 +320,7 @@ quickactions-cmd-private = приватно прегледање
 quickactions-refresh = Освежи { -brand-short-name }
 quickactions-cmd-refresh = освежи
 # Restarts the browser
-quickactions-restart = Рестартуј { -brand-short-name }
+quickactions-restart = Поново покрени { -brand-short-name }
 quickactions-cmd-restart = рестартуј
 # Opens the screenshot tool
 quickactions-screenshot3 = Направи снимак екрана
@@ -682,6 +682,9 @@ reader-view-enter-button =
 reader-view-close-button =
     .aria-label = Затвори приказ читача
 
+## Picture-in-Picture urlbar button
+
+
 ## Full Screen and Pointer Lock UI
 
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
@@ -827,6 +830,9 @@ toolbar-overflow-customize-button =
 toolbar-button-email-link =
     .label = Пошаљи везу имејлом
     .tooltiptext = Пошаљи имејлом везу до ове странице
+toolbar-button-logins =
+    .label = Лозинке
+    .tooltiptext = Прегледај и управљај сачуваним лозинкама
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
@@ -992,3 +998,7 @@ firefox-relay-offer-how-we-integrate = Ако наставите, моћи ће�
 #  $sitename (String): name of the site where user enters their Relay mask
 #  $useremail (String): user email that will receive messages
 firefox-relay-offer-what-relay-does = Проследићемо све е-поруке са <strong>{ $sitename }</strong> на <strong>{ $useremail }</strong>.
+
+## Popup Notification
+
+popup-notification-xpinstall-prompt-learn-more = Сазнајте више о безбедном инсталирању додатака

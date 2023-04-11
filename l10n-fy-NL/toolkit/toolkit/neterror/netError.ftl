@@ -27,6 +27,7 @@ neterror-try-again-button = Probearje it opnij
 neterror-add-exception-button = Altyd trochgean foar dizze website
 neterror-settings-button = DNS-ynstellingen wizigje
 neterror-view-certificate-link = Sertifikaat besjen
+neterror-trr-continue-this-time = Dizze kear trochgean
 neterror-disable-native-feedback-warning = Altyd trochgean
 
 ##
@@ -72,6 +73,7 @@ neterror-dns-not-found-native-fallback-reason = { -brand-short-name } kin jo oan
 neterror-dns-not-found-native-fallback-attackers = Jo kinne trochgean mei in DNS-resolver dy’t net feilich is. In tredde partij kin lykwols mooglik sjen hokker websites jo besykje of jo nei in net-fertroude side stjoere.
 neterror-dns-not-found-native-fallback-heuristic = DNS oer HTTPS is útskeakele op jo netwurk.
 neterror-dns-not-found-native-fallback-not-confirmed = De ferbining mei { $trrDomain } is noch net klear.
+neterror-dns-not-found-native-fallback-not-confirmed2 = { -brand-short-name } koe gjin ferbining meitsje mei { $trrDomain }.
 
 ##
 

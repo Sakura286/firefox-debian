@@ -65,29 +65,6 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } defnyddiwr
     }
 
-## Cookie Banner Handling Onboarding
-
-# Simplified version of the headline if the original text doesn't work
-# in your language: `See fewer cookie requests`.
-cfr-cookie-banner-handling-header = Gwaredu baneri cwcis!
-cfr-cookie-banner-handling-body = Caniatáu i { -brand-short-name } wrthod pob cais baner cwci yn awtomatig, pan fo modd. Fel arall, bydd pob cwci yn cael ei dderbyn i gau mwy fyth o faneri.
-cfr-cookie-banner-accept-button = Gwrthod Ceisiadau
-    .accesskey = G
-cfr-cookie-banner-reject-button = Nid Nawr
-    .accesskey = N
-cfr-cookie-banner-handling-header-variant-1 = Gweld llai o lamlenni cwcis
-cfr-cookie-banner-handling-body-variant-1 = Gadael i { -brand-short-name } ateb ffenestri llamlenni cwcis yn awtomatig er mwyn i chi fod yn rhydd i bori. Bydd { -brand-short-name } yn gwrthod pob cais os yn bosib, neu'n derbyn pob cais os nad.
-cfr-cookie-banner-accept-button-variant-1 = Cau Llamlenni
-    .accesskey = C
-cfr-cookie-banner-reject-button-variant-1 = Dim diolch
-    .accesskey = D
-cfr-cookie-banner-handling-header-variant-2 = Llai o Faneri Cwcis
-cfr-cookie-banner-handling-body-variant-2 = Caniatáu i { -brand-short-name } wrthod cais caniatâd cwci gwefan os yn bosibl neu dderbyn mynediad cwcis pan nad yw’n bosibl?
-cfr-cookie-banner-accept-button-variant-2 = Caniatáu
-    .accesskey = C
-cfr-cookie-banner-reject-button-variant-2 = Nid nawr
-    .accesskey = N
-
 ## Firefox Accounts Message
 
 cfr-doorhanger-bookmark-fxa-header = Cydweddu eich nodau tudalen ym mhob man
@@ -281,8 +258,22 @@ cfr-cookiebanner-accept-button-variant-2 = Caniatáu
 cfr-cookiebanner-reject-button-variant-2 = Nid Nawr
     .accesskey = N
 
+## Cookie Banner Handling CFR
+
+cfr-cbh-header = Caniatáu i { -brand-short-name } wrthod baneri cwci?
+cfr-cbh-body = Gall { -brand-short-name } wrthod llawer o geisiadau baner cwci yn awtomatig.
+cfr-cbh-confirm-button = Gwrthod baneri cwci
+    .accesskey = G
+cfr-cbh-dismiss-button = Nid nawr
+    .accesskey = N
+
 ## These strings are used in the Fox doodle Pin/set default spotlights
 
 july-jam-headline = Rydyn ni yn eich cefnogi chi
 july-jam-body = Bob mis, mae { -brand-short-name } yn rhwystro 3,000+ o dracwyr fesul defnyddiwr ar gyfartaledd, gan roi mynediad diogel a chyflym i'r rhyngrwyd da i chi.
 july-jam-set-default-primary = Agor fy nolenni gyda { -brand-short-name }
+
+## These strings are used in the Set Firefox as Default PDF Handler for Existing Users experiment
+
+set-default-pdf-handler-headline = <strong>Mae'ch ffeiliau PDF nawr yn agor yn { -brand-short-name }.</strong> Golygwch neu llofnodwch ffurflenni o fewn eich porwr. I newid, chwiliwch am "PDF" yn y gosodiadau.
+set-default-pdf-handler-primary = Iawn

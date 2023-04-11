@@ -659,6 +659,11 @@ reader-view-enter-button =
 reader-view-close-button =
     .aria-label = 리더뷰 닫기
 
+## Picture-in-Picture urlbar button
+
+picture-in-picture-urlbar-button =
+    .tooltiptext = 화면 속 화면 전환
+
 ## Full Screen and Pointer Lock UI
 
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
@@ -804,6 +809,9 @@ toolbar-overflow-customize-button =
 toolbar-button-email-link =
     .label = 메일로 링크 보내기
     .tooltiptext = 메일로 이 페이지의 링크 보내기
+toolbar-button-logins =
+    .label = 비밀번호
+    .tooltiptext = 저장된 비밀번호 보기 및 관리
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
@@ -969,3 +977,7 @@ firefox-relay-offer-how-we-integrate = 계속하면 { -brand-shorter-name } 비�
 #  $sitename (String): name of the site where user enters their Relay mask
 #  $useremail (String): user email that will receive messages
 firefox-relay-offer-what-relay-does = <strong>{ $sitename }</strong>의 모든 이메일을 <strong>{ $useremail }</strong>로 전달합니다.
+
+## Popup Notification
+
+popup-notification-xpinstall-prompt-learn-more = 부가 기능을 안전하게 설치하는 방법에 대해 더 알아보기

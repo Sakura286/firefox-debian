@@ -57,29 +57,6 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } brukere
     }
 
-## Cookie Banner Handling Onboarding
-
-# Simplified version of the headline if the original text doesn't work
-# in your language: `See fewer cookie requests`.
-cfr-cookie-banner-handling-header = Fjern infoskapselbannere!
-cfr-cookie-banner-handling-body = Tillat at { -brand-short-name } automatisk avviser alle forespørsler om infoskapselbanner, når det er mulig. Ellers vil alle infokapsler bli akseptert for å avvise enda flere bannere.
-cfr-cookie-banner-accept-button = Avvis forespørsler
-    .accesskey = A
-cfr-cookie-banner-reject-button = Ikke nå
-    .accesskey = I
-cfr-cookie-banner-handling-header-variant-1 = Se færre sprettoppvinduer for infokapsler
-cfr-cookie-banner-handling-body-variant-1 = La { -brand-short-name } automatisk svare på sprettoppvinduer om infokapsler for deg slik at du kan gå tilbake til distraksjonsfri surfing. { -brand-short-name } vil avvise alle forespørsler hvis mulig, eller godta alle hvis ikke.
-cfr-cookie-banner-accept-button-variant-1 = Avvis sprettoppvinduer
-    .accesskey = A
-cfr-cookie-banner-reject-button-variant-1 = Nei takk
-    .accesskey = N
-cfr-cookie-banner-handling-header-variant-2 = Redusering av infoskapselbannere
-cfr-cookie-banner-handling-body-variant-2 = Vil du tillate { -brand-short-name } å avslå et nettsteds forespørsel om samtykke for infokapsler hvis mulig, eller godta tilgang til infokapsler når det ikke er mulig?
-cfr-cookie-banner-accept-button-variant-2 = Tillat
-    .accesskey = T
-cfr-cookie-banner-reject-button-variant-2 = Ikke nå
-    .accesskey = I
-
 ## Firefox Accounts Message
 
 cfr-doorhanger-bookmark-fxa-header = Synkroniser bokmerkene dine overalt.
@@ -249,9 +226,9 @@ colorways-cfr-header-today = Fargesammensettingen «Uavhengige stemmer» utløpe
 ## Cookie Banner Handling CFR
 
 # Alternate headline for localization: "See fewer cookie requests"
-cfr-cookiebanner-header = Fjern infoskapselbannere!
-cfr-cookiebanner-body = Tillat at { -brand-short-name } automatisk avviser alle forespørsler om infoskapselbanner når det er mulig.
-cfr-cookiebanner-accept-button = Avvis bannere
+cfr-cookiebanner-header = Fjern infokapselbannere!
+cfr-cookiebanner-body = Tillat at { -brand-short-name } automatisk avviser alle forespørsler om infokapselbanner når det er mulig.
+cfr-cookiebanner-accept-button-v2 = Avvis forespørsler
     .accesskey = A
 cfr-cookiebanner-reject-button = Ikke nå
     .accesskey = k
@@ -261,11 +238,17 @@ cfr-cookiebanner-accept-button-variant-1 = Avvis sprettoppvinduer
     .accesskey = A
 cfr-cookiebanner-reject-button-variant-1 = Nei takk
     .accesskey = N
-cfr-cookiebanner-header-variant-2 = Redusering av infoskapselbannere
-cfr-cookiebanner-body-variant-2 = Reduser mengden infoskapselbannere du ser ved å la { -brand-short-name } avslå forespørselen om samtykke fra et nettsted om mulig.
+cfr-cookiebanner-header-variant-2 = Redusering av infokapselbannere
+cfr-cookiebanner-body-variant-2 = Reduser mengden infokapselbannere du ser ved å la { -brand-short-name } avslå forespørselen om samtykke fra et nettsted om mulig.
 cfr-cookiebanner-accept-button-variant-2 = Tillat
     .accesskey = T
 cfr-cookiebanner-reject-button-variant-2 = Ikke nå
+    .accesskey = k
+cfr-cbh-header = Tillate at { -brand-short-name } avviser infokapselbannere?
+cfr-cbh-body = { -brand-short-name } kan automatisk avvise mange infokapselbanner-forespørsler.
+cfr-cbh-confirm-button = Avvis infokapselbannere
+    .accesskey = A
+cfr-cbh-dismiss-button = Ikke nå
     .accesskey = k
 
 ## These strings are used in the Fox doodle Pin/set default spotlights
@@ -273,3 +256,8 @@ cfr-cookiebanner-reject-button-variant-2 = Ikke nå
 july-jam-headline = Vi beskytter deg
 july-jam-body = Hver måned blokkerer { -brand-short-name } i gjennomsnitt over 3000 sporere per bruker, noe som gir deg trygg og rask tilgang til et bra internett.
 july-jam-set-default-primary = Åpne lenkene mine med { -brand-short-name }
+
+## These strings are used in the Set Firefox as Default PDF Handler for Existing Users experiment
+
+set-default-pdf-handler-headline = <strong>PDF-filene dine åpnes nå i { -brand-short-name }.</strong> Rediger eller fyll ut skjemaer direkte i nettleseren din. For å endre, søk etter «PDF» i innstillingene.
+set-default-pdf-handler-primary = Jeg forstår

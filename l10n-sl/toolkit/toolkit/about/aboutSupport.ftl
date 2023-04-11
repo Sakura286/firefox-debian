@@ -298,6 +298,8 @@ webgl2-renderer = Izrisovalnik gonilnika WebGL 2
 webgl2-version = Različica gonilnika WebGL 2
 webgl2-driver-extensions = Razširitve gonilnika WebGL 2
 webgl2-extensions = Razširitve WebGL 2
+webgpu-default-adapter = Privzeta vmesniška kartica za WebGPU
+webgpu-fallback-adapter = Pomožna vmesniška kartica za WebGPU
 # Variables
 #   $bugNumber (string) - Bug number on Bugzilla
 support-blocklisted-bug = Dodano na seznam zavrnjenih zaradi znanih težav: <a data-l10n-name="bug-link">hrošč { $bugNumber }</a>
@@ -313,8 +315,8 @@ gpu-device-reset = Ponastavitev naprave
 gpu-device-reset-button = Sproži ponastavitev naprave
 uses-tiling = Uporablja razpostavljanje
 content-uses-tiling = Uporablja razpostavljanje (vsebina)
-off-main-thread-paint-enabled = Izrisovanje izven glavne niti je omogočeno
-off-main-thread-paint-worker-count = Število workerjev za izrisovanje izven glavne niti
+off-main-thread-paint-enabled = Slikanje izven glavne niti je omogočeno
+off-main-thread-paint-worker-count = Število workerjev za slikanje izven glavne niti
 target-frame-rate = Ciljna hitrost sličic
 min-lib-versions = Najnižja podprta različica
 loaded-lib-versions = Trenutna različica

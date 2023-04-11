@@ -131,6 +131,11 @@ startup-restore-warn-on-quit =
     .label = Предупреждать при выходе из браузера
 disable-extension =
     .label = Отключить расширение
+preferences-data-migration-header = Импорт данных браузера
+preferences-data-migration-description = Импорт закладок, паролей, истории и данных автозаполнения в { -brand-short-name }.
+preferences-data-migration-button =
+    .label = Импорт данных
+    .accesskey = м
 tabs-group-header = Вкладки
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab переключает между вкладками в порядке недавнего использования
@@ -971,6 +976,14 @@ sitedata-cookies-exceptions =
     .label = Управление исключениями…
     .accesskey = ю
 
+## Privacy Section - Cookie Banner Handling
+
+cookie-banner-handling-header = Уменьшение числа уведомлений о куках
+cookie-banner-handling-description = { -brand-short-name } автоматически пытается отклонить запросы кук на уведомлениях о куках на поддерживаемых сайтах.
+cookie-banner-learn-more = Подробнее
+forms-handle-cookie-banners =
+    .label = Уменьшение числа уведомлений о куках
+
 ## Privacy Section - Address Bar
 
 addressbar-header = Адресная строка
@@ -1110,6 +1123,11 @@ permissions-microphone = Микрофон
 permissions-microphone-settings =
     .label = Параметры…
     .accesskey = ы
+# Short form for "the act of choosing sound output devices and redirecting audio to the chosen devices".
+permissions-speaker = Выбор динамика
+permissions-speaker-settings =
+    .label = Параметры…
+    .accesskey = м
 permissions-notification = Уведомления
 permissions-notification-settings =
     .label = Параметры…

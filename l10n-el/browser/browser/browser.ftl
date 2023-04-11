@@ -663,6 +663,9 @@ reader-view-enter-button =
 reader-view-close-button =
     .aria-label = Κλείσιμο προβολής ανάγνωσης
 
+## Picture-in-Picture urlbar button
+
+
 ## Full Screen and Pointer Lock UI
 
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
@@ -808,6 +811,9 @@ toolbar-overflow-customize-button =
 toolbar-button-email-link =
     .label = Αποστολή συνδέσμου
     .tooltiptext = Αποστολή συνδέσμου σελίδας
+toolbar-button-logins =
+    .label = Κωδικοί πρόσβασης
+    .tooltiptext = Προβολή και διαχείριση των αποθηκευμένων κωδικών πρόσβασης
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
@@ -973,3 +979,7 @@ firefox-relay-offer-how-we-integrate = Αν συνεχίσετε, θα μπορ�
 #  $sitename (String): name of the site where user enters their Relay mask
 #  $useremail (String): user email that will receive messages
 firefox-relay-offer-what-relay-does = Θα προωθήσουμε όλα τα email από το <strong>{ $sitename }</strong> στο <strong>{ $useremail }</strong>.
+
+## Popup Notification
+
+popup-notification-xpinstall-prompt-learn-more = Μάθετε περισσότερα σχετικά με την ασφαλή εγκατάσταση πρόσθετων

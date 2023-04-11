@@ -665,6 +665,11 @@ reader-view-enter-button =
 reader-view-close-button =
     .aria-label = Okuyucu Görünümü'nü kapat
 
+## Picture-in-Picture urlbar button
+
+picture-in-picture-urlbar-button =
+    .tooltiptext = Görüntü içinde görüntüyü aç/kapat
+
 ## Full Screen and Pointer Lock UI
 
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
@@ -810,6 +815,9 @@ toolbar-overflow-customize-button =
 toolbar-button-email-link =
     .label = Bağlantıyı e-postala
     .tooltiptext = Bu sayfanın linkini e-postayla gönder
+toolbar-button-logins =
+    .label = Parolalar
+    .tooltiptext = Kayıtlı parolalarımı görüntüle ve yönet
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
@@ -975,3 +983,7 @@ firefox-relay-offer-how-we-integrate = Devam ettiğinizde doğrudan { -brand-sho
 #  $sitename (String): name of the site where user enters their Relay mask
 #  $useremail (String): user email that will receive messages
 firefox-relay-offer-what-relay-does = <strong>{ $sitename }</strong> adresinden gelen tüm e-postaları <strong>{ $useremail }</strong> adresine yönlendireceğiz.
+
+## Popup Notification
+
+popup-notification-xpinstall-prompt-learn-more = Eklentileri güvenle yükleme hakkında daha fazla bilgi alın

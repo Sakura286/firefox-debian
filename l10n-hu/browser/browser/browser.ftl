@@ -666,6 +666,11 @@ reader-view-enter-button =
 reader-view-close-button =
     .aria-label = Olvasó nézet bezárása
 
+## Picture-in-Picture urlbar button
+
+picture-in-picture-urlbar-button =
+    .tooltiptext = Kép a képben be/ki
+
 ## Full Screen and Pointer Lock UI
 
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
@@ -811,6 +816,9 @@ toolbar-overflow-customize-button =
 toolbar-button-email-link =
     .label = Hivatkozás küldése
     .tooltiptext = Az oldalra mutató hivatkozás küldése e-mailben
+toolbar-button-logins =
+    .label = Jelszavak
+    .tooltiptext = A mentett jelszavak megtekintése és kezelése
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
@@ -976,3 +984,7 @@ firefox-relay-offer-how-we-integrate = Ha folytatja, új { -relay-brand-short-na
 #  $sitename (String): name of the site where user enters their Relay mask
 #  $useremail (String): user email that will receive messages
 firefox-relay-offer-what-relay-does = Minden e-mailt továbbítunk a(z) <strong>{ $sitename }</strong> címről a(z) <strong>{ $useremail }</strong> címre.
+
+## Popup Notification
+
+popup-notification-xpinstall-prompt-learn-more = Tudjon meg többet a bővítmények biztonságos telepítéséről

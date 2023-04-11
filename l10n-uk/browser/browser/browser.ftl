@@ -126,7 +126,7 @@ urlbar-web-rtc-share-devices-notification-anchor =
 # "Speakers" is used in a general sense that might include headphones or
 # another audio output connection.
 urlbar-web-rtc-share-speaker-notification-anchor =
-    .tooltiptext = Керувати доступом сайту до інших динаміків
+    .tooltiptext = Керувати доступом сайту до інших гучномовців
 urlbar-autoplay-notification-anchor =
     .tooltiptext = Відкрити панель автовідтворення
 urlbar-persistent-storage-notification-anchor =
@@ -500,7 +500,7 @@ popup-select-microphone-device =
 popup-select-microphone-icon =
     .tooltiptext = Мікрофон
 popup-select-speaker-icon =
-    .tooltiptext = Динаміки
+    .tooltiptext = Гучномовці
 popup-select-window-or-screen =
     .label = Вікно або екран:
     .accesskey = В
@@ -667,6 +667,11 @@ reader-view-enter-button =
 reader-view-close-button =
     .aria-label = Закрити режим читача
 
+## Picture-in-Picture urlbar button
+
+picture-in-picture-urlbar-button =
+    .tooltiptext = Перемкнути зображення в зображенні
+
 ## Full Screen and Pointer Lock UI
 
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
@@ -812,6 +817,9 @@ toolbar-overflow-customize-button =
 toolbar-button-email-link =
     .label = Надіслати посилання
     .tooltiptext = Надіслати посилання на цю сторінку е-поштою
+toolbar-button-logins =
+    .label = Паролі
+    .tooltiptext = Переглядайте і керуйте збереженими паролями
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
@@ -977,3 +985,7 @@ firefox-relay-offer-how-we-integrate = Продовживши, ви зможет
 #  $sitename (String): name of the site where user enters their Relay mask
 #  $useremail (String): user email that will receive messages
 firefox-relay-offer-what-relay-does = Ми пересилатимемо всі електронні листи з <strong>{ $sitename }</strong> на <strong>{ $useremail }</strong>.
+
+## Popup Notification
+
+popup-notification-xpinstall-prompt-learn-more = Дізнайтеся більше про безпечне встановлення додатків

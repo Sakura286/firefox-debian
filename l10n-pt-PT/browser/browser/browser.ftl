@@ -398,7 +398,7 @@ identity-https-only-dropdown-off =
 identity-https-only-dropdown-off-temporarily =
     .label = Temporariamente desligado
 identity-https-only-info-turn-on2 = Ative o modo Apenas HTTPS para este site se quiser que o { -brand-short-name } atualize para uma ligação segura sempre que for possível.
-identity-https-only-info-turn-off2 = Se o site parecer estragado, pode querer desativar o modo Apenas HTTPS para este site para recarregar utilizando o HTTP não-seguro.
+identity-https-only-info-turn-off2 = Se o site parecer com problemas, pode querer desativar o modo Apenas HTTPS para este site para recarregar, utilizando HTTP inseguro.
 identity-https-only-info-no-upgrade = Não foi possível atualizar a ligação de HTTP.
 identity-permissions-storage-access-header = Cookies inter-sites
 identity-permissions-storage-access-hint = Estas entidades podem utilizar cookies inter-sites e dados do site enquanto estiver neste site.
@@ -666,6 +666,11 @@ reader-view-enter-button =
 reader-view-close-button =
     .aria-label = Fechar vista de leitura
 
+## Picture-in-Picture urlbar button
+
+picture-in-picture-urlbar-button =
+    .tooltiptext = Ativar vídeo em janela flutuante
+
 ## Full Screen and Pointer Lock UI
 
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
@@ -811,6 +816,9 @@ toolbar-overflow-customize-button =
 toolbar-button-email-link =
     .label = Enviar por email
     .tooltiptext = Enviar ligação para esta página
+toolbar-button-logins =
+    .label = Palavras-passe
+    .tooltiptext = Ver e gerir as suas palavras-passe
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
@@ -976,3 +984,7 @@ firefox-relay-offer-how-we-integrate = Ao continuar, poderá gerar novas máscar
 #  $sitename (String): name of the site where user enters their Relay mask
 #  $useremail (String): user email that will receive messages
 firefox-relay-offer-what-relay-does = Iremos reencaminhar todos os e-mails de <strong>{ $sitename }</strong> para <strong>{ $useremail }</strong>.
+
+## Popup Notification
+
+popup-notification-xpinstall-prompt-learn-more = Saber mais acerca de instalar extras com segurança

@@ -666,6 +666,9 @@ reader-view-enter-button =
 reader-view-close-button =
     .aria-label = Moñe’ẽha jehecha mboty
 
+## Picture-in-Picture urlbar button
+
+
 ## Full Screen and Pointer Lock UI
 
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
@@ -811,6 +814,9 @@ toolbar-overflow-customize-button =
 toolbar-button-email-link =
     .label = Joajuha mondo
     .tooltiptext = Peteĩ joajuha ko kuatiaroguépe mondo
+toolbar-button-logins =
+    .label = Ñe’ẽñemi
+    .tooltiptext = Ehecha ha eñangareko ne ñe’ẽñemi ñongatupyrére
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
@@ -974,3 +980,7 @@ firefox-relay-offer-how-we-integrate = Eku’ejeývo, emoheñoikuaa { -relay-bra
 #  $sitename (String): name of the site where user enters their Relay mask
 #  $useremail (String): user email that will receive messages
 firefox-relay-offer-what-relay-does = Romondojeýta opaite ñanduti veve <strong>{ $sitename }</strong> <strong>{ $useremail }</strong>-pe.
+
+## Popup Notification
+
+popup-notification-xpinstall-prompt-learn-more = Eñemomaranduve mba’éichapa emohendáta moĩmbaha tekorosãkuápe

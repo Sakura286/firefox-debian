@@ -27,6 +27,7 @@ neterror-try-again-button = Hišće raz spytać
 neterror-add-exception-button = Za tute sydło přeco pokročować
 neterror-settings-button = DNS-nastajenja změnić
 neterror-view-certificate-link = Certifikat pokazać
+neterror-trr-continue-this-time = Tutón raz pokročować
 neterror-disable-native-feedback-warning = Přeco pokročować
 
 ##
@@ -68,6 +69,7 @@ neterror-dns-not-found-trr-unknown-problem = Njewočakowany problem.
 
 neterror-dns-not-found-native-fallback-heuristic = DNS přez HTTPS je so we wašej syći znjemóžnił.
 neterror-dns-not-found-native-fallback-not-confirmed = Zwisk z { $trrDomain } hišće hotowy njeje.
+neterror-dns-not-found-native-fallback-not-confirmed2 = { -brand-short-name } njemóžeše z { $trrDomain } zwjazać.
 
 ##
 

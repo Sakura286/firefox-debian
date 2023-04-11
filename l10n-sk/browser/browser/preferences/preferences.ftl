@@ -120,7 +120,7 @@ always-check-default =
     .label = Vždy kontrolovať, či je { -brand-short-name } predvoleným prehliadačom
     .accesskey = r
 is-default = { -brand-short-name } je nastavený ako predvolený prehliadač
-is-not-default = { -brand-short-name } nie je vašim predvoleným prehliadačom
+is-not-default = { -brand-short-name } nie je vaším predvoleným prehliadačom
 set-as-my-default-browser =
     .label = Nastaviť ako predvolený…
     .accesskey = d
@@ -131,6 +131,11 @@ startup-restore-warn-on-quit =
     .label = Upozorniť pri ukončení prehliadača
 disable-extension =
     .label = Zakázať rozšírenie
+preferences-data-migration-header = Import údajov prehliadača
+preferences-data-migration-description = Importujte záložky, heslá, históriu a údaje automatického dopĺňania formulárov do svojho { -brand-short-name(case: "gen") }.
+preferences-data-migration-button =
+    .label = Importovať údaje
+    .accesskey = m
 tabs-group-header = Karty
 ctrl-tab-recently-used-order =
     .label = Prepínať karty pomocou Ctrl+Tab v poradí podľa posledného otvorenia
@@ -480,7 +485,7 @@ browsing-search-on-start-typing =
     .label = Povoliť vyhľadávanie textu počas písania
     .accesskey = x
 browsing-picture-in-picture-toggle-enabled =
-    .label = Povoliť ovládanie videa v režime obraz v obraze
+    .label = Povoliť ovládanie videa v režime Obraz v obraze
     .accesskey = o
 browsing-picture-in-picture-learn-more = Ďalšie informácie
 browsing-media-control =
@@ -971,6 +976,14 @@ sitedata-cookies-exceptions =
     .label = Spravovať výnimky…
     .accesskey = v
 
+## Privacy Section - Cookie Banner Handling
+
+cookie-banner-handling-header = Zníženie počtu bannerov k súborom cookie
+cookie-banner-handling-description = { -brand-short-name } sa pokúsi automaticky odmietnuť žiadosti o povolenie súborov cookie na podporovaných stránkach.
+cookie-banner-learn-more = Ďalšie informácie
+forms-handle-cookie-banners =
+    .label = Znižovať počet bannerov k súborom cookie
+
 ## Privacy Section - Address Bar
 
 addressbar-header = Panel s adresou
@@ -1110,6 +1123,11 @@ permissions-microphone = Mikrofón
 permissions-microphone-settings =
     .label = Nastavenia…
     .accesskey = s
+# Short form for "the act of choosing sound output devices and redirecting audio to the chosen devices".
+permissions-speaker = Voľba reproduktora
+permissions-speaker-settings =
+    .label = Nastavenia…
+    .accesskey = N
 permissions-notification = Upozornenia
 permissions-notification-settings =
     .label = Nastavenia…

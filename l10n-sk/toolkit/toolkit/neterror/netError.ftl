@@ -27,6 +27,7 @@ neterror-try-again-button = Skúsiť znova
 neterror-add-exception-button = Vždy pokračovať pre túto stránku
 neterror-settings-button = Zmeniť nastavenia DNS
 neterror-view-certificate-link = Zobraziť certifikát
+neterror-trr-continue-this-time = Tentoraz pokračovať
 neterror-disable-native-feedback-warning = Vždy pokračovať
 
 ##
@@ -72,6 +73,7 @@ neterror-dns-not-found-native-fallback-reason = { -brand-short-name } nedokáže
 neterror-dns-not-found-native-fallback-attackers = Môžete pokračovať s DNS resolverom, ktorý nie je bezpečný. Tretia strana však môže vidieť, aké webové stránky navštevujete, alebo vás môže poslať na nedôveryhodnú stránku.
 neterror-dns-not-found-native-fallback-heuristic = DNS cez HTTPS bol vo vašej sieti zakázaný.
 neterror-dns-not-found-native-fallback-not-confirmed = Pripojenie k { $trrDomain } ešte nie je pripravené.
+neterror-dns-not-found-native-fallback-not-confirmed2 = { -brand-short-name(case: "dat") } sa nepodarilo pripojiť k { $trrDomain }.
 
 ##
 

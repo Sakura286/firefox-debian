@@ -27,6 +27,7 @@ neterror-try-again-button = Паспрабаваць ізноў
 neterror-add-exception-button = Заўсёды працягваць для гэтага сайта
 neterror-settings-button = Змяніць налады DNS
 neterror-view-certificate-link = Паказаць сертыфікаты
+neterror-trr-continue-this-time = Працягваць на гэты раз
 neterror-disable-native-feedback-warning = Заўсёды працягваць
 
 ##
@@ -72,6 +73,7 @@ neterror-dns-not-found-native-fallback-reason = { -brand-short-name } не мо�
 neterror-dns-not-found-native-fallback-attackers = Вы можаце працягнуць са службай DNS, якая не ёсць бяспечнай. Аднак, трэці бок можа ўбачыць, якія сайты вы наведваеце, або адправіць вас на недавераны сайт.
 neterror-dns-not-found-native-fallback-heuristic = DNS па HTTPS быў адключаны ў вашай сетцы.
 neterror-dns-not-found-native-fallback-not-confirmed = Злучэнне з { $trrDomain } яшчэ не гатова.
+neterror-dns-not-found-native-fallback-not-confirmed2 = { -brand-short-name } не змог злучыцца з { $trrDomain }.
 
 ##
 

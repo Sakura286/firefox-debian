@@ -126,7 +126,7 @@ urlbar-web-rtc-share-devices-notification-anchor =
 # "Speakers" is used in a general sense that might include headphones or
 # another audio output connection.
 urlbar-web-rtc-share-speaker-notification-anchor =
-    .tooltiptext = Administri dividon de viaj aliaj laŭtparoliloj kun la retejo
+    .tooltiptext = Administri dividon de viaj aliaj soneligiloj kun la retejo
 urlbar-autoplay-notification-anchor =
     .tooltiptext = Malfermi panelon de aŭtomata ludado
 urlbar-persistent-storage-notification-anchor =
@@ -496,7 +496,7 @@ popup-select-microphone-device =
 popup-select-microphone-icon =
     .tooltiptext = Mikrofono
 popup-select-speaker-icon =
-    .tooltiptext = Laŭtparoliloj
+    .tooltiptext = Soneligiloj
 popup-select-window-or-screen =
     .label = Fenestro aŭ ekrano:
     .accesskey = F
@@ -663,6 +663,11 @@ reader-view-enter-button =
 reader-view-close-button =
     .aria-label = Fermi legilan vidon
 
+## Picture-in-Picture urlbar button
+
+picture-in-picture-urlbar-button =
+    .tooltiptext = Ŝalti/malŝalti inkrustitan videon
+
 ## Full Screen and Pointer Lock UI
 
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
@@ -808,6 +813,9 @@ toolbar-overflow-customize-button =
 toolbar-button-email-link =
     .label = Sendi ligilon retpoŝte
     .tooltiptext = Retpoŝte sendi ligilon al tiu ĉi paĝo
+toolbar-button-logins =
+    .label = Pasvortoj
+    .tooltiptext = Vidi kaj administri viajn konservitajn pasvortojn
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
@@ -973,3 +981,7 @@ firefox-relay-offer-how-we-integrate = Se vi daŭrigas, vi povos krei novajn ret
 #  $sitename (String): name of the site where user enters their Relay mask
 #  $useremail (String): user email that will receive messages
 firefox-relay-offer-what-relay-does = Ni plusendos ĉiujn retpoŝtajn mesaĝojn el <strong>{ $sitename }</strong> al <strong>{ $useremail }</strong>.
+
+## Popup Notification
+
+popup-notification-xpinstall-prompt-learn-more = Pli da informo pri sekura instalo de aldonaĵoj

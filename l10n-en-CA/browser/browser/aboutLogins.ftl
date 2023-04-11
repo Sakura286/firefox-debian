@@ -7,6 +7,9 @@ about-logins-page-title = Logins & Passwords
 login-filter =
     .placeholder = Search Logins
 create-login-button = Create New Login
+about-logins-login-filter =
+    .placeholder = Search Logins
+    .key = F
 create-new-login-button =
     .title = Create new login
 fxaccounts-sign-in-text = Get your passwords on your other devices
@@ -40,6 +43,14 @@ login-list-count =
     { $count ->
         [one] { $count } login
        *[other] { $count } logins
+    }
+# Variables
+#   $count (number) - Number of filtered logins
+#   $total (number) - Total number of logins
+login-list-filtered-count =
+    { $total ->
+        [one] { $count } of { $total } login
+       *[other] { $count } of { $total } logins
     }
 login-list-sort-label-text = Sort by:
 login-list-name-option = Name (A-Z)

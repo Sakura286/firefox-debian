@@ -57,29 +57,6 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } okisanela'
     }
 
-## Cookie Banner Handling Onboarding
-
-# Simplified version of the headline if the original text doesn't work
-# in your language: `See fewer cookie requests`.
-cfr-cookie-banner-handling-header = Xek'is ri taq kib'aner koki!
-cfr-cookie-banner-handling-body = Tiya' q'ij chi ri { -brand-short-name } pa ruyonil keruxutuj ronojel ri taq ruk'utuxik kitzijol taq kuki, toq k'amonel. We mani xek'ulutäj ronojel ri taq kuki richin yexutüx ch'aqa' chik taq rutzijol.
-cfr-cookie-banner-accept-button = Tixutüx K'utuxïk
-    .accesskey = x
-cfr-cookie-banner-reject-button = Wakami mani
-    .accesskey = n
-cfr-cookie-banner-handling-header-variant-1 = Ketz'et jub'a' elenel taq kuki
-cfr-cookie-banner-handling-body-variant-1 = Tiya' q'ij chi ri { -brand-short-name } pa ruyonil tutzolij kitzij ri elenel taq kuki richin majun nimejo' ri awokem pa k'amaya'l.{ -brand-short-name } xkeruxutuj ronojel ri taq taqoj xkekik'utuj we k'amonel, o xkek'ulutäj ronojel.
-cfr-cookie-banner-accept-button-variant-1 = Kexutüx elenel taq tzuwäch
-    .accesskey = x
-cfr-cookie-banner-reject-button-variant-1 = Mani matyox
-    .accesskey = M
-cfr-cookie-banner-handling-header-variant-2 = Kech'utinirisäx kitzijol kuki
-cfr-cookie-banner-handling-body-variant-2 = ¿La niya' q'ij chi ri { -brand-short-name } yeruxutuj taq ruk'utuxik kitaqoj rukuki jun ruxaq, we k'a ütz o tok pa ri taq kuki toq man tikirel ta?
-cfr-cookie-banner-accept-button-variant-2 = Tiya' q'ij
-    .accesskey = y
-cfr-cookie-banner-reject-button-variant-2 = Wakami mani
-    .accesskey = n
-
 ## Firefox Accounts Message
 
 cfr-doorhanger-bookmark-fxa-header = Xab'akuchi' Ke'axima' ri taq ayaketal.
@@ -160,6 +137,7 @@ spotlight-learn-more-expanded = Tetamäx ch'aqa' chik
 
 # This header text can be explicitly wrapped.
 spotlight-public-wifi-vpn-header = Achi'el nawokisaj jun ajwinäq Wi-Fi k'amaya'l
+spotlight-public-wifi-vpn-body = Tewäx ri k'ojlib'äl chuqa' ri  rusamajixik okem pa k'amaya'l, tawokisaj jun kematz'ib'il ichinan k'amab'ey. Xkaruto' richin yachajïx toq yatok pa k'amaya'l pa winaqil taq k'ojlib'äl achi'el xik'ab'äl chuqa' kik'ojlib'al kape'.
 spotlight-public-wifi-vpn-primary-button = Tachajij ri awichinanem rik'in { -mozilla-vpn-brand-name }
     .accesskey = h
 spotlight-public-wifi-vpn-link = Wakami Mani
@@ -172,10 +150,15 @@ spotlight-public-wifi-vpn-link = Wakami Mani
 spotlight-total-cookie-protection-header =
     Tatojtob'ej ri qana'ob'al richin
     ichinanem, ri nimaläj pa qab'anob'al
+spotlight-total-cookie-protection-body = Chijun Kichajixik Kuki man nuya' ta q'ij chi ri taq ojqanela' yekokisaj taq kuki richin yenachäx pa k'amab'ey.
+spotlight-total-cookie-protection-primary-button = Titzij Kichajixik Chijun Kuki
 spotlight-total-cookie-protection-secondary-button = Wakami mani
 
 ## Emotive Continuous Onboarding
 
+spotlight-better-internet-header = Jun utziläj k'amaya'l nitikïr awik'in
+spotlight-better-internet-body = Toq nokisäx { -brand-short-name } ütz nikitz'ët ri jaqäl, okel k'amaya'l, ri yalan ütz chi qe qonojel.
+spotlight-peace-mind-header = Röj yatqachajij
 spotlight-pin-primary-button =
     { PLATFORM() ->
         [macos] Tik'oje' pa Dock
@@ -223,11 +206,15 @@ firefoxview-spotlight-promo-secondarybutton = Tik'o'
 
 ## Colorways expiry reminder CFR
 
+colorways-cfr-primarybutton = Ticha' tunun b'onil
+    .accesskey = c
 
 ## Cookie Banner Handling CFR
 
 # Alternate headline for localization: "See fewer cookie requests"
 cfr-cookiebanner-header = Xek'is ri taq kib'aner koki!
+cfr-cookiebanner-accept-button-v2 = Kexutüx taq k'utuj
+    .accesskey = x
 cfr-cookiebanner-reject-button = Wakami mani
     .accesskey = n
 cfr-cookiebanner-header-variant-1 = Ketz'et jub'a' elenel taq kuki
@@ -241,7 +228,16 @@ cfr-cookiebanner-accept-button-variant-2 = Tiya' q'ij
     .accesskey = y
 cfr-cookiebanner-reject-button-variant-2 = Wakami mani
     .accesskey = n
+cfr-cbh-confirm-button = Kexutüx kitzijol kuki
+    .accesskey = x
+cfr-cbh-dismiss-button = Wakami mani
+    .accesskey = n
 
 ## These strings are used in the Fox doodle Pin/set default spotlights
 
+july-jam-headline = Röj yatqachajij
 july-jam-set-default-primary = Kejaq taq nuximöy rik'in { -brand-short-name }
+
+## These strings are used in the Set Firefox as Default PDF Handler for Existing Users experiment
+
+set-default-pdf-handler-primary = Xik'o pa nuwi'

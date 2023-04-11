@@ -40,6 +40,14 @@ login-list-count =
         [one] { $count } kirjautumistieto
        *[other] { $count } kirjautumistietoa
     }
+# Variables
+#   $count (number) - Number of filtered logins
+#   $total (number) - Total number of logins
+login-list-filtered-count =
+    { $total ->
+        [one] { $count }/{ $total } kirjautumistieto
+       *[other] { $count }/{ $total } kirjautumistietoa
+    }
 login-list-sort-label-text = Järjestys:
 login-list-name-option = Nimi (A–Ö)
 login-list-name-reverse-option = Nimi (Ö–A)
@@ -107,6 +115,9 @@ login-item-time-used = Viimeksi käytetty: { DATETIME($timeUsed, day: "numeric",
 ## A label is displayed under the date to describe the type of change.
 ## (e.g. updated, created, etc.)
 
+# Variables
+#   $datetime (date) - Event date
+login-item-timeline-point-date = { DATETIME($datetime, day: "numeric", month: "numeric", year: "numeric") }
 login-item-timeline-action-created = Luotu
 login-item-timeline-action-updated = Päivitetty
 login-item-timeline-action-used = Käytetty

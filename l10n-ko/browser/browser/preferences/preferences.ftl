@@ -131,6 +131,11 @@ startup-restore-warn-on-quit =
     .label = 브라우저 종료시 경고
 disable-extension =
     .label = 확장 기능 사용 안 함
+preferences-data-migration-header = 브라우저 데이터 가져오기
+preferences-data-migration-description = 북마크, 비밀번호, 기록 및 자동 채우기 데이터를 { -brand-short-name }로 가져옵니다.
+preferences-data-migration-button =
+    .label = 데이터 가져오기
+    .accesskey = m
 tabs-group-header = 탭
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab 단축키로 최근 사용한 순서대로 탭 순환
@@ -951,6 +956,14 @@ sitedata-cookies-exceptions =
     .label = 예외 관리…
     .accesskey = x
 
+## Privacy Section - Cookie Banner Handling
+
+cookie-banner-handling-header = 쿠키 배너 감소
+cookie-banner-handling-description = { -brand-short-name }는 지원되는 사이트의 쿠키 배너에서 쿠키 요청을 자동으로 거부하려고 시도합니다.
+cookie-banner-learn-more = 더 알아보기
+forms-handle-cookie-banners =
+    .label = 쿠키 배너 줄이기
+
 ## Privacy Section - Address Bar
 
 addressbar-header = 주소 표시줄
@@ -1090,6 +1103,11 @@ permissions-microphone = 마이크
 permissions-microphone-settings =
     .label = 설정…
     .accesskey = m
+# Short form for "the act of choosing sound output devices and redirecting audio to the chosen devices".
+permissions-speaker = 스피커 선택
+permissions-speaker-settings =
+    .label = 설정…
+    .accesskey = t
 permissions-notification = 알림
 permissions-notification-settings =
     .label = 설정…

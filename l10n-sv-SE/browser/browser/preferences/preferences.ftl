@@ -131,6 +131,11 @@ startup-restore-warn-on-quit =
     .label = Varna när du avslutar webbläsaren
 disable-extension =
     .label = Inaktivera tillägg
+preferences-data-migration-header = Importera webbläsardata
+preferences-data-migration-description = Importera bokmärken, lösenord, historik och autofylldata till { -brand-short-name }.
+preferences-data-migration-button =
+    .label = Importera data
+    .accesskey = m
 tabs-group-header = Flikar
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab växlar mellan flikarna i nyligen använd ordning
@@ -967,6 +972,14 @@ sitedata-cookies-exceptions =
     .label = Hantera undantag…
     .accesskey = u
 
+## Privacy Section - Cookie Banner Handling
+
+cookie-banner-handling-header = Reducering av kakbanners
+cookie-banner-handling-description = { -brand-short-name } försöker automatiskt avvisa kakförfrågningar på kakbanners på webbplatser som stöds.
+cookie-banner-learn-more = Läs mer
+forms-handle-cookie-banners =
+    .label = Reducera kakbanners
+
 ## Privacy Section - Address Bar
 
 addressbar-header = Adressfält
@@ -1104,6 +1117,11 @@ permissions-camera-settings =
     .accesskey = t
 permissions-microphone = Mikrofon
 permissions-microphone-settings =
+    .label = Inställningar…
+    .accesskey = t
+# Short form for "the act of choosing sound output devices and redirecting audio to the chosen devices".
+permissions-speaker = Högtalarval
+permissions-speaker-settings =
     .label = Inställningar…
     .accesskey = t
 permissions-notification = Aviseringar

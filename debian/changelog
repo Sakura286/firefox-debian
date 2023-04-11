@@ -1,3 +1,12 @@
+firefox-esr (102.10.0esr-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2023-14, also known as:
+    CVE-2023-29533, CVE-2023-29535, CVE-2023-29536, CVE-2023-29539,
+    CVE-2023-29541, CVE-2023-1945, CVE-2023-29548, CVE-2023-29550.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 12 Apr 2023 06:37:17 +0900
+
 firefox-esr (102.9.0esr-2) unstable; urgency=medium
 
   * gfx/skia/generate_mozbuild.py, gfx/skia/moz.build: Remove explicit NEON

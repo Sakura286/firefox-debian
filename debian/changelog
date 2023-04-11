@@ -1,3 +1,21 @@
+firefox (112.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2023-13, also known as:
+    CVE-2023-29533, CVE-2023-29535, CVE-2023-29536, CVE-2023-29537,
+    CVE-2023-29538, CVE-2023-29539, CVE-2023-29540, CVE-2023-29541,
+    CVE-2023-29543, CVE-2023-29544, CVE-2023-29547, CVE-2023-29548,
+    CVE-2023-29549, CVE-2023-29550, CVE-2023-29551.
+
+  * debian/control*: Bump nss build dependency.
+  * debian/control: Add libavcodec60 recommendation.
+
+  * security/manager/ssl/builtins/build.rs,
+    security/manager/ssl/builtins/src/certdata.rs: Revert upstream change to
+    preserve compatibility with rustc 1.63.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 12 Apr 2023 09:53:55 +0900
+
 firefox (111.0.1-1) unstable; urgency=medium
 
   * New upstream release.

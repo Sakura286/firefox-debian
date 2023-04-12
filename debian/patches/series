@@ -22,3 +22,4 @@ debian-hacks/Allow-to-override-rust-LTO-flag.patch
 debian-hacks/Remove-workaround-for-old-libstdc-problem-which-now-.patch
 debian-hacks/Relax-nodejs-minimum-version.patch
 debian-hacks/Relax-minimum-supporter-rust-version-to-1.63.patch
+debian-hacks/Revert-https-phabricator.services.mozilla.com-D17179.patch

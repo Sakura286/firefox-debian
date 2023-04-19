@@ -1,3 +1,13 @@
+firefox (112.0.1-1) unstable; urgency=medium
+
+  * New upstream release.
+
+  * gfx/thebes/gfxFont.cpp, gfx/thebes/gfxFontEntry.cpp: Don't attempt
+    to use font extents if we didn't get a valid 'head' table, or if
+    it's not an sfnt resource. bz#1827950. Closes: #1034363.
+
+ -- Mike Hommey <glandium@debian.org>  Thu, 20 Apr 2023 06:12:33 +0900
+
 firefox (112.0-1) unstable; urgency=medium
 
   * New upstream release.

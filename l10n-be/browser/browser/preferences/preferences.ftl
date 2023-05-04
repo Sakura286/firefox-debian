@@ -245,8 +245,8 @@ preferences-colors-manage-button =
     .label = Кіраваць колерамі…
     .accesskey = К
 preferences-fonts-header = Шрыфты
-default-font = Прадвызначаны шрыфт
-    .accesskey = П
+default-font = Тыповы шрыфт
+    .accesskey = в
 default-font-size = Памер
     .accesskey = П
 advanced-fonts =
@@ -747,6 +747,7 @@ prefs-sync-now =
 ## The list of things currently syncing.
 
 sync-currently-syncing-heading = Вы зараз сінхранізуеце гэтыя элементы:
+sync-syncing-across-devices-heading = Вы сінхранізуеце гэтыя рэчы на ўсіх сваіх падлучаных прыладах:
 sync-currently-syncing-bookmarks = Закладкі
 sync-currently-syncing-history = Гісторыю
 sync-currently-syncing-tabs = Адкрытыя карткі
@@ -775,6 +776,7 @@ sync-choose-what-to-sync-dialog3 =
     .buttonaccesskeyaccept = ы
     .buttonlabelextra2 = Адлучыць…
     .buttonaccesskeyextra2 = А
+sync-choose-dialog-subtitle = Змены ў спісе элементаў для сінхранізацыі будуць адлюстраваны на ўсіх вашых падлучаных прыладах.
 sync-engine-bookmarks =
     .label = Закладкі
     .accesskey = З
@@ -1232,6 +1234,63 @@ httpsonly-radio-enabled-pbm =
     .label = Уключыць рэжым толькі HTTPS толькі ў прыватных вокнах
 httpsonly-radio-disabled =
     .label = Не ўключаць рэжым толькі HTTPS
+
+## DoH Section
+
+preferences-doh-header = DNS праз HTTPS
+preferences-doh-description = Сістэма даменных імёнаў (DNS) праз HTTPS адпраўляе ваш запыт на даменнае імя праз зашыфраванае злучэнне, ствараючы бяспечны DNS і ўскладняючы для іншых бачыць, да якога сайта вы збіраецеся атрымаць доступ.
+# Variables:
+#   $status (string) - The status of the DoH connection
+preferences-doh-status = Статус: { $status }
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = Правайдар: { $name }
+# This is displayed instead of $name in preferences-doh-resolver
+# when the DoH URL is not a valid URL
+preferences-doh-bad-url = Несапраўдны URL
+preferences-doh-steering-status = З дапамогай мясцовага правайдара
+preferences-doh-status-active = Дзейны
+preferences-doh-status-disabled = Адключаны
+# Variables:
+#   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
+preferences-doh-status-not-active = Неактыўны ({ $reason })
+preferences-doh-group-message = Уключыць бяспечны DNS з дапамогай:
+preferences-doh-expand-section =
+    .tooltiptext = Дадатковая інфармацыя
+preferences-doh-setting-default =
+    .label = Прадвызначаная ахова
+    .accesskey = в
+preferences-doh-default-desc = { -brand-short-name } вырашае, калі выкарыстоўваць бяспечны DNS для абароны вашай прыватнасці.
+preferences-doh-default-detailed-desc-1 = Выкарыстоўваць бяспечны DNS у рэгіёнах, дзе ён даступны
+preferences-doh-default-detailed-desc-2 = Калі ёсць праблема з бяспечным пастаўшчыком DNS, выкарыстоўваць стандартны правайдар DNS
+preferences-doh-default-detailed-desc-3 = Карыстацца мясцовым правайдарам, калі гэта магчыма
+preferences-doh-default-detailed-desc-4 = Адключаць, калі актыўныя палітыкі VPN, бацькоўскі кантроль або карпаратыўныя палітыкі
+preferences-doh-default-detailed-desc-5 = Адключаць, калі сетка паведамляе { -brand-short-name }, што ён не павінен выкарыстоўваць бяспечны DNS
+preferences-doh-setting-enabled =
+    .label = Павышаная ахова
+    .accesskey = ш
+preferences-doh-enabled-desc = Вы вызначаеце, калі выкарыстоўваць бяспечны DNS, і выбіраеце свайго правайдара.
+preferences-doh-enabled-detailed-desc-1 = Выкарыстоўваць абранага вамі правайдара
+preferences-doh-enabled-detailed-desc-2 = Выкарыстоўваць стандартны правайдар DNS толькі калі ёсць праблемы з бяспечным DNS
+preferences-doh-setting-strict =
+    .label = Максімальная ахова
+    .accesskey = ь
+preferences-doh-strict-desc = { -brand-short-name } заўсёды будзе выкарыстоўваць бяспечны DNS. Вы ўбачыце папярэджанне аб рызыцы бяспекі, перш чым мы будзем выкарыстоўваць DNS вашай сістэмы.
+preferences-doh-strict-detailed-desc-1 = Выкарыстоўваць толькі абранага вамі правайдара
+preferences-doh-strict-detailed-desc-2 = Заўсёды папярэджваць, калі бяспечны DNS недаступны
+preferences-doh-strict-detailed-desc-3 = Калі абаронены DNS недаступны, сайты не будуць загружацца або працаваць належным чынам
+preferences-doh-setting-off =
+    .label = Адключана
+    .accesskey = д
+preferences-doh-off-desc = Выкарыстоўваць стандартны правайдар DNS
+preferences-doh-checkbox-warn =
+    .label = Папярэджваць, калі трэці бок актыўна перашкаджае бяспечнаму DNS
+    .accesskey = ц
+preferences-doh-select-resolver = Абраць правайдара:
+preferences-doh-exceptions-description = { -brand-short-name } не будзе выкарыстоўваць бяспечны DNS на гэтых сайтах
+preferences-doh-manage-exceptions =
+    .label = Кіраваць выключэннямі…
+    .accesskey = ч
 
 ## The following strings are used in the Download section of settings
 

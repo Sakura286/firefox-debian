@@ -679,7 +679,7 @@ containers-add-button =
     .accesskey = P
 containers-new-tab-check =
     .label = Zobraziť výber kontajnera pri otvorení novej karty
-    .accesskey = z
+    .accesskey = Z
 containers-settings-button =
     .label = Nastavenia
 containers-remove-button =
@@ -717,7 +717,7 @@ sync-manage-account = Spravovať účet
 ## $email (string) - Email used for Firefox account
 
 sync-signedin-unverified = Adresa { $email } nie je overená.
-sync-signedin-login-failure = Ak sa chcete pripojiť k { $email } , musíte sa prihlásiť.
+sync-signedin-login-failure = Ak sa chcete pripojiť k účtu { $email }, musíte sa prihlásiť.
 
 ##
 
@@ -747,6 +747,7 @@ prefs-sync-now =
 ## The list of things currently syncing.
 
 sync-currently-syncing-heading = Máte zapnutú synchronizáciu týchto položiek:
+sync-syncing-across-devices-heading = Synchronizujete tieto položky vo všetkých pripojených zariadeniach:
 sync-currently-syncing-bookmarks = Záložky
 sync-currently-syncing-history = História
 sync-currently-syncing-tabs = Otvorené karty
@@ -775,6 +776,7 @@ sync-choose-what-to-sync-dialog3 =
     .buttonaccesskeyaccept = U
     .buttonlabelextra2 = Odpojiť…
     .buttonaccesskeyextra2 = O
+sync-choose-dialog-subtitle = Zmeny v zozname položiek na synchronizáciu sa prejavia na všetkých vašich pripojených zariadeniach.
 sync-engine-bookmarks =
     .label = Záložky
     .accesskey = Z
@@ -1232,6 +1234,63 @@ httpsonly-radio-enabled-pbm =
     .label = Povoliť režim "Len HTTPS" iba v súkromných oknách
 httpsonly-radio-disabled =
     .label = Nezapínať režim "Len HTTPS"
+
+## DoH Section
+
+preferences-doh-header = DNS cez HTTPS
+preferences-doh-description = Systém názvov domén (Domain Name System, skr. DNS) cez HTTPS odošle vašu požiadavku na názov domény cez šifrované pripojenie, čím vytvorí zabezpečené DNS a sťaží tým ostatným, aby videli, na ktorú webovú stránku sa chystáte vstúpiť.
+# Variables:
+#   $status (string) - The status of the DoH connection
+preferences-doh-status = Stav: { $status }
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = Poskytovateľ: { $name }
+# This is displayed instead of $name in preferences-doh-resolver
+# when the DoH URL is not a valid URL
+preferences-doh-bad-url = Neplatná adresa URL
+preferences-doh-steering-status = Pomocou lokálneho poskytovateľa
+preferences-doh-status-active = Aktívne
+preferences-doh-status-disabled = Vypnuté
+# Variables:
+#   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
+preferences-doh-status-not-active = Neaktívne ({ $reason })
+preferences-doh-group-message = Povoliť zabezpečené DNS pomocou:
+preferences-doh-expand-section =
+    .tooltiptext = Ďalšie informácie
+preferences-doh-setting-default =
+    .label = Predvolená ochrana
+    .accesskey = P
+preferences-doh-default-desc = { -brand-short-name } rozhoduje o tom, kedy sa použije zabezpečené DNS na ochranu vášho súkromia.
+preferences-doh-default-detailed-desc-1 = Zabezpečené DNS sa použije v regiónoch, kde je dostupné
+preferences-doh-default-detailed-desc-2 = Ak sa vyskytne problém so zabezpečeným DNS, použije sa predvolený nástroj na prekladanie DNS
+preferences-doh-default-detailed-desc-3 = Použije sa lokálny poskytovateľ, ak je to možné
+preferences-doh-default-detailed-desc-4 = Vypne sa, ak je aktívna VPN, rodičovská kontrola alebo podnikové zásady
+preferences-doh-default-detailed-desc-5 = Vypne sa, keď sieť oznámi { -brand-short-name(case: "dat") }, že nemá používať zabezpečené DNS
+preferences-doh-setting-enabled =
+    .label = Zvýšená ochrana
+    .accesskey = Z
+preferences-doh-enabled-desc = Vy určujete, kedy sa použije zabezpečené DNS, a vyberáte si svojho poskytovateľa.
+preferences-doh-enabled-detailed-desc-1 = Použije sa poskytovateľ, ktorého ste si vybrali
+preferences-doh-enabled-detailed-desc-2 = Predvolený nástroj na prekladanie DNS sa použije iba v prípade, že sa vyskytne problém so zabezpečeným DNS
+preferences-doh-setting-strict =
+    .label = Maximálna ochrana
+    .accesskey = M
+preferences-doh-strict-desc = { -brand-short-name } bude vždy používať zabezpečené DNS. Pred použitím vášho systému DNS sa zobrazí upozornenie na bezpečnostné riziko.
+preferences-doh-strict-detailed-desc-1 = Použije sa iba poskytovateľ, ktorého ste si vybrali
+preferences-doh-strict-detailed-desc-2 = Vždy dostanete upozornenie, ak zabezpečené DNS nie je k dispozícii
+preferences-doh-strict-detailed-desc-3 = Ak zabezpečené DNS nie je k dispozícii, stránky sa nenačítajú alebo nebudú fungovať správne
+preferences-doh-setting-off =
+    .label = Vypnuté
+    .accesskey = V
+preferences-doh-off-desc = Použije sa predvolený prekladač DNS.
+preferences-doh-checkbox-warn =
+    .label = Upozorniť, ak tretia strana aktívne bráni použitiu zabezpečeného DNS
+    .accesskey = U
+preferences-doh-select-resolver = Zvoľte poskytovateľa:
+preferences-doh-exceptions-description = { -brand-short-name } nebude používať zabezpečené DNS na týchto stránkach
+preferences-doh-manage-exceptions =
+    .label = Spravovať výnimky…
+    .accesskey = S
 
 ## The following strings are used in the Download section of settings
 

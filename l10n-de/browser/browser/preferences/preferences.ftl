@@ -743,6 +743,7 @@ prefs-sync-now =
 ## The list of things currently syncing.
 
 sync-currently-syncing-heading = Derzeit werden folgende Elemente synchronisiert:
+sync-syncing-across-devices-heading = Sie synchronisieren diese Elemente mit allen Ihren verbundenen Geräten:
 sync-currently-syncing-bookmarks = Lesezeichen
 sync-currently-syncing-history = Chronik
 sync-currently-syncing-tabs = Offene Tabs
@@ -771,6 +772,7 @@ sync-choose-what-to-sync-dialog3 =
     .buttonaccesskeyaccept = s
     .buttonlabelextra2 = Trennen…
     .buttonaccesskeyextra2 = T
+sync-choose-dialog-subtitle = Änderungen an der Liste der zu synchronisierenden Elemente werden auf alle Ihre verbundenen Geräte angewendet.
 sync-engine-bookmarks =
     .label = Lesezeichen
     .accesskey = L
@@ -1228,6 +1230,63 @@ httpsonly-radio-enabled-pbm =
     .label = Nur-HTTPS-Modus nur in privaten Fenstern aktivieren
 httpsonly-radio-disabled =
     .label = Nur-HTTPS-Modus nicht aktivieren
+
+## DoH Section
+
+preferences-doh-header = DNS über HTTPS
+preferences-doh-description = Domain Name System (DNS) über HTTPS sendet Ihre Anfrage für einen Domainnamen über eine verschlüsselte Verbindung, wodurch ein sicheres DNS geschaffen wird. Dies erschwert es anderen, zu sehen, welche Website Sie gerade besuchen.
+# Variables:
+#   $status (string) - The status of the DoH connection
+preferences-doh-status = Status: { $status }
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = Anbieter: { $name }
+# This is displayed instead of $name in preferences-doh-resolver
+# when the DoH URL is not a valid URL
+preferences-doh-bad-url = Ungültige Adresse
+preferences-doh-steering-status = Lokaler Anbieter wird verwendet
+preferences-doh-status-active = Aktiv
+preferences-doh-status-disabled = Aus
+# Variables:
+#   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
+preferences-doh-status-not-active = Nicht aktiv ({ $reason })
+preferences-doh-group-message = Sicheres DNS aktivieren mit:
+preferences-doh-expand-section =
+    .tooltiptext = Weitere Informationen
+preferences-doh-setting-default =
+    .label = Standardschutz
+    .accesskey = S
+preferences-doh-default-desc = { -brand-short-name } entscheidet, wann sicheres DNS verwendet wird, um Ihre Privatsphäre zu schützen.
+preferences-doh-default-detailed-desc-1 = Sicheres DNS in Regionen verwenden, in denen es verfügbar ist
+preferences-doh-default-detailed-desc-2 = Ihren Standard-DNS-Resolver verwenden, wenn ein Problem mit dem sicheren DNS-Anbieter auftritt
+preferences-doh-default-detailed-desc-3 = Lokalen Anbieter verwenden, wenn möglich
+preferences-doh-default-detailed-desc-4 = Deaktivieren, wenn VPN, Jugendschutz oder Unternehmensrichtlinien aktiv sind
+preferences-doh-default-detailed-desc-5 = Deaktivieren, wenn ein Netzwerk { -brand-short-name } sagt, dass es kein sicheres DNS verwenden sollte
+preferences-doh-setting-enabled =
+    .label = Erhöhter Schutz
+    .accesskey = E
+preferences-doh-enabled-desc = Sie kontrollieren, wann Sie sicheres DNS verwenden, und wählen Ihren Anbieter.
+preferences-doh-enabled-detailed-desc-1 = Ausgewählten Anbieter verwenden
+preferences-doh-enabled-detailed-desc-2 = Ihren Standard-DNS-Resolver nur verwenden, wenn ein Problem mit sicherem DNS auftritt
+preferences-doh-setting-strict =
+    .label = Maximaler Schutz
+    .accesskey = M
+preferences-doh-strict-desc = { -brand-short-name } wird immer sicheres DNS verwenden. Es wird eine Warnung zu einem Sicherheitsrisiko angezeigt, bevor wir Ihr System-DNS verwenden.
+preferences-doh-strict-detailed-desc-1 = Nur ausgewählten Anbieter verwenden
+preferences-doh-strict-detailed-desc-2 = Immer warnen, wenn kein sicheres DNS verfügbar ist
+preferences-doh-strict-detailed-desc-3 = Wenn sicheres DNS nicht verfügbar ist, werden Websites nicht laden oder funktionieren nicht richtig
+preferences-doh-setting-off =
+    .label = Aus
+    .accesskey = A
+preferences-doh-off-desc = Ihren Standard-DNS-Resolver verwenden
+preferences-doh-checkbox-warn =
+    .label = Warnen, wenn ein Drittanbieter sicheres DNS aktiv verhindert
+    .accesskey = W
+preferences-doh-select-resolver = Anbieter auswählen:
+preferences-doh-exceptions-description = { -brand-short-name } verwendet auf diesen Websites kein sicheres DNS
+preferences-doh-manage-exceptions =
+    .label = Ausnahmen verwalten…
+    .accesskey = u
 
 ## The following strings are used in the Download section of settings
 

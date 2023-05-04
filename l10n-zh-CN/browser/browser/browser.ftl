@@ -144,6 +144,8 @@ urlbar-tip-icon-description =
     .alt = 提示：
 urlbar-result-menu-button =
     .title = 打开菜单
+urlbar-result-menu-button-feedback = 意见反馈
+    .title = 打开菜单
 urlbar-result-menu-learn-more =
     .label = 详细了解
     .accesskey = L
@@ -394,18 +396,19 @@ identity-https-only-dropdown-off =
 identity-https-only-dropdown-off-temporarily =
     .label = 暂时关闭
 identity-https-only-info-turn-on2 = 若想要 { -brand-short-name } 尽可能升级为安全连接，请为此网站开启 HTTPS-Only 模式。
-identity-https-only-info-turn-off2 = 若页面看起来不正常，则可能需要为此网站关闭 HTTPS-Only 模式，使用不安全的 HTTP 重新载入。
+identity-https-only-info-turn-off2 = 若页面看起来不正常，则可能需要为此网站关闭 HTTPS-Only 模式，使用不安全的 HTTP 重新加载。
 identity-https-only-info-no-upgrade = 无法将网站连接从 HTTP 升级。
 identity-permissions-storage-access-header = 跨站 Cookie
 identity-permissions-storage-access-hint = 当您在此网站上时，以下各方可以使用跨站 Cookie 和网站数据。
 identity-permissions-storage-access-learn-more = 详细了解
-identity-permissions-reload-hint = 您可能需要重新载入此页面以应用更改。
+identity-permissions-reload-hint = 您可能需要重新加载此页面以应用更改。
 identity-clear-site-data =
     .label = 清除 Cookie 和网站数据…
 identity-connection-not-secure-security-view = 您并未安全地连接至此网站。
 identity-connection-verified = 您已安全地连接至此网站。
 identity-ev-owner-label = 证书颁发给：
 identity-description-custom-root = Mozilla 不认识此证书颁发者。它可能是由您的操作系统或管理员身份添加。 <label data-l10n-name="link">详细了解</label>
+identity-description-custom-root2 = Mozilla 不认识此证书颁发者。它可能是由您的操作系统或管理员身份添加。
 identity-remove-cert-exception =
     .label = 移除例外
     .accesskey = R
@@ -414,9 +417,12 @@ identity-description-insecure-login-forms = 在此页面输入您的登录信息
 identity-description-weak-cipher-intro = 您与此网站的连接使用了较弱的加密，并不私密。
 identity-description-weak-cipher-risk = 其他人可能查看您的信息或修改该网站的行为。
 identity-description-active-blocked = { -brand-short-name } 已拦截此页面上不安全的内容。 <label data-l10n-name="link">详细了解</label>
+identity-description-active-blocked2 = { -brand-short-name } 已拦截此页面上不安全的内容。
 identity-description-passive-loaded = 您的连接并不私密，您提供给此网站的信息可能会被其他人看到。
 identity-description-passive-loaded-insecure = 此网站包含不安全的内容（例如图像）。 <label data-l10n-name="link">详细了解</label>
 identity-description-passive-loaded-mixed = 尽管 { -brand-short-name } 已拦截部分内容，但页面上仍有内容不安全（例如图像）。 <label data-l10n-name="link">详细了解</label>
+identity-description-passive-loaded-insecure2 = 此网站包含不安全的内容（例如图像）。
+identity-description-passive-loaded-mixed2 = 尽管 { -brand-short-name } 已拦截部分内容，但页面上仍有内容不安全（例如图像）。
 identity-description-active-loaded = 此网站包含的内容不安全（例如脚本），并且您至它的连接非私密。
 identity-description-active-loaded-insecure = 您提供给此网站的信息（例如密码、聊天消息、信用卡等）可能会被其他人看到。
 identity-learn-more =
@@ -660,9 +666,13 @@ reader-view-close-button =
     .aria-label = 关闭阅读模式
 
 ## Picture-in-Picture urlbar button
+## Variables:
+##   $shortcut (String) - Keyboard shortcut to execute the command.
 
-picture-in-picture-urlbar-button =
-    .tooltiptext = 切换画中画
+picture-in-picture-urlbar-button-open =
+    .tooltiptext = 打开画中画（{ $shortcut }）
+picture-in-picture-urlbar-button-close =
+    .tooltiptext = 关闭画中画（{ $shortcut }）
 
 ## Full Screen and Pointer Lock UI
 
@@ -961,7 +971,7 @@ unified-extensions-button-permissions-needed =
 
 ## Autorefresh blocker
 
-refresh-blocked-refresh-label = { -brand-short-name } 阻止了此页面自动重新载入。
+refresh-blocked-refresh-label = { -brand-short-name } 阻止了此页面自动重新加载。
 refresh-blocked-redirect-label = { -brand-short-name } 阻止了此页面自动重定向至其他页面。
 refresh-blocked-allow =
     .label = 允许

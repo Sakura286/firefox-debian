@@ -30,9 +30,11 @@ menu-application-touch-bar =
 menu-quit =
     .label = Esci
     .accesskey = E
+
 # This menu-quit-mac string is only used on macOS.
 menu-quit-mac =
     .label = Esci da { -brand-shorter-name }
+
 menu-about =
     .label = Informazioni su { -brand-shorter-name }
     .accesskey = I
@@ -322,6 +324,9 @@ menu-help-enter-troubleshoot-mode2 =
 menu-help-exit-troubleshoot-mode =
     .label = Disattiva Modalità risoluzione problemi
     .accesskey = m
+menu-help-switch-device =
+    .label = Passaggio a un nuovo dispositivo
+    .accesskey = P
 # Label of the Help menu item. Either this or
 # safeb.palm.notdeceptive.label from
 # phishing-afterload-warning-message.dtd is shown.
@@ -331,3 +336,4 @@ menu-help-report-deceptive-site =
 menu-help-not-deceptive =
     .label = Non è un sito ingannevole…
     .accesskey = e
+

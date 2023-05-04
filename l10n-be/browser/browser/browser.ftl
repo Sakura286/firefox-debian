@@ -144,6 +144,8 @@ urlbar-tip-icon-description =
     .alt = Парада:
 urlbar-result-menu-button =
     .title = Адкрыць меню
+urlbar-result-menu-button-feedback = Водгук
+    .title = Адкрыць меню
 urlbar-result-menu-learn-more =
     .label = Падрабязней
     .accesskey = д
@@ -411,6 +413,7 @@ identity-connection-not-secure-security-view = Вы не злучаны бясп
 identity-connection-verified = Вы бяспечна злучаны з гэтым сайтам.
 identity-ev-owner-label = Сертыфікат выдадзены:
 identity-description-custom-root = Mozilla не прызнае гэтага выдаўца сертыфікатаў. Магчыма, ён дададзены з вашай аперацыйнай сістэмы ці адміністратарам. <label data-l10n-name="link">Даведацца больш</label>
+identity-description-custom-root2 = Mozilla не прызнае гэтага выдаўца сертыфікатаў. Магчыма, ён дададзены з вашай аперацыйнай сістэмы ці адміністратарам.
 identity-remove-cert-exception =
     .label = Выдаліць выключэнне
     .accesskey = В
@@ -419,9 +422,12 @@ identity-description-insecure-login-forms = Ідэнтыфікацыйная і�
 identity-description-weak-cipher-intro = Вашае злучэнне з гэтым сайтам ўжывае слабы тып шыфравання і не з'яўляецца прыватным.
 identity-description-weak-cipher-risk = Іншыя людзі могуць праглядаць вашу асабістую інфармацыю або змяніць паводзіны сайта.
 identity-description-active-blocked = { -brand-short-name } заблакаваў небяспечныя часткі старонкі. <label data-l10n-name="link">Даведацца больш</label>
+identity-description-active-blocked2 = { -brand-short-name } заблакаваў небяспечныя часткі старонкі.
 identity-description-passive-loaded = Ваша злучэнне не з'яўляецца прыватным і інфармацыя, якую вы ўводзіце, можа быць бачная для іншых.
 identity-description-passive-loaded-insecure = Гэты сайт мае небяспечны змест (напрыклад, выявы). <label data-l10n-name="link">Даведацца больш</label>
 identity-description-passive-loaded-mixed = { -brand-short-name } заблакаваў некаторае змесціва, але яно яшчэ застаецца на гэтай старонцы (напрыклад, выявы). <label data-l10n-name="link">Даведацца больш</label>
+identity-description-passive-loaded-insecure2 = Гэты сайт мае небяспечны змест (напрыклад, выявы).
+identity-description-passive-loaded-mixed2 = { -brand-short-name } заблакаваў некаторае змесціва, але яно яшчэ застаецца на гэтай старонцы (напрыклад, выявы).
 identity-description-active-loaded = Гэты сайт змяшчае неабароненае змесціва (такое, як сцэнарыі) і ваша злучэнне з ім не з'яўляецца прыватным.
 identity-description-active-loaded-insecure = Інфармацыя, якую вы ўводзіце на гэтым сайце, можа быць бачная для іншых (напрыклад, паролі, паведамленні, нумары крэдытных карт і г.д.).
 identity-learn-more =
@@ -671,9 +677,13 @@ reader-view-close-button =
     .aria-label = Закрыць Рэжым чытання
 
 ## Picture-in-Picture urlbar button
+## Variables:
+##   $shortcut (String) - Keyboard shortcut to execute the command.
 
-picture-in-picture-urlbar-button =
-    .tooltiptext = Пераключыць рэжым "Выява ў выяве"
+picture-in-picture-urlbar-button-open =
+    .tooltiptext = Адкрыць "выяву ў выяве" ({ $shortcut })
+picture-in-picture-urlbar-button-close =
+    .tooltiptext = Закрыць "выяву ў выяве" ({ $shortcut })
 
 ## Full Screen and Pointer Lock UI
 

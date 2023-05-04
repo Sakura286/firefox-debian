@@ -132,7 +132,7 @@ startup-restore-warn-on-quit =
 disable-extension =
     .label = Rozšěrjenje znjemóžnić
 preferences-data-migration-header = Daty wobhladowaka importować
-preferences-data-migration-description = Zapołožki, hesła , historiju a daty za awtomatiske wupjelnjenje do { -brand-short-name } importować.
+preferences-data-migration-description = Zapołožki, hesła, historiju a daty za awtomatiske wupjelnjenje do { -brand-short-name } importować.
 preferences-data-migration-button =
     .label = Daty importować
     .accesskey = m
@@ -751,6 +751,7 @@ prefs-sync-now =
 ## The list of things currently syncing.
 
 sync-currently-syncing-heading = Synchronizujeće tuchwilu slědowace zapiski:
+sync-syncing-across-devices-heading = Synchronizujeće tute zapiski přez wšě waše zwjazane graty:
 sync-currently-syncing-bookmarks = Zapołožki
 sync-currently-syncing-history = Historija
 sync-currently-syncing-tabs = Wočinjene rajtarki
@@ -779,6 +780,7 @@ sync-choose-what-to-sync-dialog3 =
     .buttonaccesskeyaccept = S
     .buttonlabelextra2 = Dźělić
     .buttonaccesskeyextra2 = D
+sync-choose-dialog-subtitle = Změny na lisćinje zapiskow, kotrež so maja synchronizować, so na wšěch wašich zwjazanych gratach wotbłyšćuja.
 sync-engine-bookmarks =
     .label = Zapołožki
     .accesskey = Z
@@ -1128,7 +1130,7 @@ permissions-microphone-settings =
     .label = Nastajenja…
     .accesskey = t
 # Short form for "the act of choosing sound output devices and redirecting audio to the chosen devices".
-permissions-speaker = Wuběr wótřerěčaka
+permissions-speaker = Wuběr wótřerěčakow
 permissions-speaker-settings =
     .label = Nastajenja…
     .accesskey = t
@@ -1236,6 +1238,63 @@ httpsonly-radio-enabled-pbm =
     .label = Modus Jenož-HTTPS jenož w priwatnych woknach zmóžnić
 httpsonly-radio-disabled =
     .label = Modus Jenož-HTTPS njezmóžnić
+
+## DoH Section
+
+preferences-doh-header = DNS přez HTTPS
+preferences-doh-description = System domenowych mjenow (DNS) přez HTTPS waše naprašowanje za domenowym mjenom přez zaklučowane zwisk sćele, wutworja wěsty DNS a poćežuje druhim wosobam widźeć, kotre websydła wopytujeće.
+# Variables:
+#   $status (string) - The status of the DoH connection
+preferences-doh-status = Status: { $status }
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = Poskićowar: { $name }
+# This is displayed instead of $name in preferences-doh-resolver
+# when the DoH URL is not a valid URL
+preferences-doh-bad-url = Njepłaćiwy URL
+preferences-doh-steering-status = Lokalneho poskićowarja wužiwać
+preferences-doh-status-active = Aktiwny
+preferences-doh-status-disabled = Wupinjeny
+# Variables:
+#   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
+preferences-doh-status-not-active = Njeaktiwny ({ $reason })
+preferences-doh-group-message = Wěsty DNS zmóžnić z pomocu:
+preferences-doh-expand-section =
+    .tooltiptext = Dalše informacije
+preferences-doh-setting-default =
+    .label = Standardny škit
+    .accesskey = S
+preferences-doh-default-desc = { -brand-short-name } rozsudźa, hdy wy měł wěsty DNS wužiwać, zo byšće swoju priwatnosć škitał.
+preferences-doh-default-detailed-desc-1 = Wužiwajće wěsty DNS w regionach, hdźež je k dispoziciji
+preferences-doh-default-detailed-desc-2 = Wužiwajće swój standardny DNS-resolwer, jeli je problem z poskićowarjom za wěsty DNS
+preferences-doh-default-detailed-desc-3 = Wužiwajće lokalneho poskićowarja, jeli móžno
+preferences-doh-default-detailed-desc-4 = Znjemóžńće, hdyž VPN, staršiska kontrola abo předewzaćelske směrnicy su aktiwne
+preferences-doh-default-detailed-desc-5 = Znjemóžńće, hdyž syć { -brand-short-name } zdźěla, zo wón nima wěsty DNS wužiwać
+preferences-doh-setting-enabled =
+    .label = Powyšeny škit
+    .accesskey = P
+preferences-doh-enabled-desc = Kontrolujeće, hdyž so ma wěsty DNS wužiwać a wuběraće swojeho poskićowarja.
+preferences-doh-enabled-detailed-desc-1 = Poskićowarja wužiwać, kotrehož sće wubrał
+preferences-doh-enabled-detailed-desc-2 = Wužiwajće jenož swój standardny DNS-resolwer, jeli je problem z wěstym DNS
+preferences-doh-setting-strict =
+    .label = Maksimalny škit
+    .accesskey = M
+preferences-doh-strict-desc = { -brand-short-name } budźe přeco wěsty DNS wužiwać. Budźeće warnowanje wěstotneho rizika widźiće, prjedy hač waš systemowy DNS wužiwamy.
+preferences-doh-strict-detailed-desc-1 = Jenož poskićowarja wužiwać, kotrehož sće wubrał
+preferences-doh-strict-detailed-desc-2 = Přeco warnować, jeli wěsty DNS k dispoziciji njeje
+preferences-doh-strict-detailed-desc-3 = Jeli wěsty DNS k dispoziciji njeje, so sydła njezačitaja abo porjadnje njefunguja
+preferences-doh-setting-off =
+    .label = Wupinjeny
+    .accesskey = u
+preferences-doh-off-desc = Wužiwajće swój standardny DNS-resolwer
+preferences-doh-checkbox-warn =
+    .label = Warnować, jeli třeći poskićowar wěstemu DNS aktiwnje zadźěwa
+    .accesskey = W
+preferences-doh-select-resolver = Wubjerće poskićowarja:
+preferences-doh-exceptions-description = { -brand-short-name } njebudźe wěsty DNS na tutych sydłach wužiwać
+preferences-doh-manage-exceptions =
+    .label = Wuwzaća rjadować…
+    .accesskey = z
 
 ## The following strings are used in the Download section of settings
 

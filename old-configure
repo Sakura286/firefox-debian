@@ -688,10 +688,10 @@ if test "$COMPILE_ENVIRONMENT"; then
 
 case "$target" in
 *-android*|*-linuxandroid*)
-        LDFLAGS="$extra_android_flags $LDFLAGS"
+            LDFLAGS="$extra_android_flags -L$_topsrcdir/build/android $LDFLAGS"
     CPPFLAGS="$extra_android_flags $CPPFLAGS"
     CFLAGS="-fno-short-enums $CFLAGS"
-    CXXFLAGS="-fno-short-enums $CXXFLAGS $stlport_cppflags"
+    CXXFLAGS="-fno-short-enums $CXXFLAGS"
     ASFLAGS="$extra_android_flags -DANDROID $ASFLAGS"
     ;;
 esac

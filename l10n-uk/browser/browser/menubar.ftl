@@ -291,8 +291,8 @@ menu-settings =
            *[other] ш
         }
 menu-tools-layout-debugger =
-    .label = Зневаджувач шаблона
-    .accesskey = ш
+    .label = Налагоджувач макета
+    .accesskey = м
 
 ## Window Menu
 
@@ -332,6 +332,9 @@ menu-help-enter-troubleshoot-mode2 =
 menu-help-exit-troubleshoot-mode =
     .label = Вимкнути режим усунення проблем
     .accesskey = В
+menu-help-switch-device =
+    .label = Перехід на новий пристрій
+    .accesskey = х
 # Label of the Help menu item. Either this or
 # menu-help-notdeceptive is shown.
 menu-help-report-deceptive-site =

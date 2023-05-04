@@ -57,29 +57,6 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } ਵਰਤੋਂਕਾਰ
     }
 
-## Cookie Banner Handling Onboarding
-
-# Simplified version of the headline if the original text doesn't work
-# in your language: `See fewer cookie requests`.
-cfr-cookie-banner-handling-header = ਕੂਕੀ ਬੈਨਰ ਕਰੋ ਰਵਾਨਾ!
-cfr-cookie-banner-handling-body = ਜਦੋਂ ਵੀ ਸੰਭਵ ਹੋਵੇ ਤਾਂ { -brand-short-name } ਨੂੰ ਆਪਣੇ-ਆਪ ਹੀ ਸਾਰੀਆਂ ਕੂਕੀ ਬੈਨਰ ਬੇਨਤੀਆਂ ਰੱਦ ਕਰਨ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ। ਨਹੀਂ ਤਾਂ ਹੋਰ ਬੈਨਰਾਂ ਨੂੰ ਖਾਰਜ ਕਰਨ ਵਾਸਤੇ ਸਾਰੇ ਕੂਕੀਜ਼ ਨੂੰ ਮਨਜ਼ੂਰ ਕੀਤਾ ਜਾਵੇਗਾ।
-cfr-cookie-banner-accept-button = ਬੇਨਤੀਆਂ ਖ਼ਾਰਜ ਕਰੋ
-    .accesskey = D
-cfr-cookie-banner-reject-button = ਹੁਣੇ ਨਹੀਂ
-    .accesskey = N
-cfr-cookie-banner-handling-header-variant-1 = ਹੋਰ ਘੱਟ ਕੂਕੀ ਪੌਪ-ਅੱਪ ਵੇਖੋ
-cfr-cookie-banner-handling-body-variant-1 = { -brand-short-name } ਨੂੰ ਤੁਹਾਡੇ ਲਈ ਆਪਣੇ-ਆਪ ਹੀ ਕੂਕੀ ਪੌਪ-ਅੱਪ ਲਈ ਕਾਰਵਾਈ ਕਰਨ ਦਿਓ ਤਾਂ ਕਿ ਤੁਸੀਂ ਬਿਨਾਂ ਰੁਕਾਵਟ ਦੇ ਬਰਾਊਜ਼ ਕਰ ਸਕੋ। ਜਦੋਂ ਵੀ ਸੰਭਵ ਹੁੰਦਾ ਹੈ ਤਾਂ { -brand-short-name } ਸਭ ਬੇਨਤੀਆਂ ਨੂੰ ਰੱਦ ਕਰੇਗਾ, ਜੇ ਨਾ ਸਕੇ ਤਾਂ ਮਨਜ਼ੂਰ ਕਰਦਾ ਹੈ।
-cfr-cookie-banner-accept-button-variant-1 = ਪੌਪ-ਅੱਪ ਖ਼ਾਰਜ ਕਰੋ
-    .accesskey = D
-cfr-cookie-banner-reject-button-variant-1 = ਨਹੀਂ, ਧੰਨਵਾਦ
-    .accesskey = N
-cfr-cookie-banner-handling-header-variant-2 = ਕੂਕੀ ਬੈਨਰ ਘਟਾਉਣਾ
-cfr-cookie-banner-handling-body-variant-2 = { -brand-short-name } ਨੂੰ ਜਦ ਵੀ ਮੌਕੇ ਹੋਵੇ ਤਾਂ ਸਾਈਟ ਦੇ ਕੂਕੀ ਸਹਿਮਤੀ ਬੇਨਤੀ ਲਈ ਰੱਦ ਕਰਨ ਜਾਂ ਜੇ ਨਾ ਹੋ ਸਕੇ ਤਾਂ ਕੂਕੀ ਪਹੁੰਚ ਨੂੰ ਮਨਜ਼ੂਰ ਕਰਨ ਦੀ ਇਜਾਜ਼ਤ ਦੇਣੀ ਹੈ?
-cfr-cookie-banner-accept-button-variant-2 = ਮਨਜ਼ੂਰ
-    .accesskey = A
-cfr-cookie-banner-reject-button-variant-2 = ਹੁਣੇ ਨਹੀਂ
-    .accesskey = N
-
 ## Firefox Accounts Message
 
 cfr-doorhanger-bookmark-fxa-header = ਆਪਣੇ ਬੁੱਕਮਾਰਕ ਹਰ ਥਾਂ ਉੱਤੇ ਸਿੰਕ ਕਰੋ।
@@ -246,24 +223,11 @@ colorways-cfr-header-today = ਆਜ਼ਾਦ ਆਵਾਜ਼ ਰੰਗ=ਢੰਗ ਦ�
 
 ## Cookie Banner Handling CFR
 
-# Alternate headline for localization: "See fewer cookie requests"
-cfr-cookiebanner-header = ਕੂਕੀ ਬੈਨਰ ਕਰੋ ਰਵਾਨਾ!
-cfr-cookiebanner-body = ਜਦੋਂ ਵੀ ਸੰਭਵ ਹੋਵੇ ਤਾਂ { -brand-short-name } ਨੂੰ ਸਾਰੀਆਂ ਕੂਕੀ ਬੈਨਰ ਬੇਨਤੀਆਂ ਨੂੰ ਆਪਣੇ-ਆਪ ਰੱਦ ਕਰਨ ਦਿਓ।
-cfr-cookiebanner-accept-button-v2 = ਬੇਨਤੀਆਂ ਰੱਦ ਕਰੋ
+cfr-cbh-header = { -brand-short-name } ਨੂੰ ਕੂਕੀਜ਼ ਬੈਨਰ ਖ਼ਾਰਜ ਕਰਨ ਦੀ ਇਜਾਜ਼ਤ ਦੇਣੀ ਹੈ?
+cfr-cbh-body = { -brand-short-name } ਆਪਣੇ-ਆਪ ਹੀ ਕਈ ਕੂਕੀਜ਼ ਬੈਨਰ ਬੇਨਤੀਆਂ ਨੂੰ ਰੱਦ ਕਰ ਸਕਦਾ ਹੈ।
+cfr-cbh-confirm-button = ਕੂਕੀਜ਼ ਬੈਨਰ ਖ਼ਾਰਜ ਕਰੋ
     .accesskey = R
-cfr-cookiebanner-reject-button = ਹੁਣੇ ਨਹੀਂ
-    .accesskey = N
-cfr-cookiebanner-header-variant-1 = ਘੱਟ ਕੂਕੀ ਪੌਪ-ਅੱਪ ਵੇਖੋ
-cfr-cookiebanner-body-variant-1 = { -brand-short-name } ਨੂੰ ਤੁਹਾਡੇ ਲਈ ਆਪਣੇ-ਆਪ ਹੀ ਕੂਕੀ ਪੌਪ-ਅੱਪ ਲਈ ਕਾਰਵਾਈ ਕਰਨ ਦਿਓ ਤਾਂ ਕਿ ਤੁਸੀਂ ਬਿਨਾਂ ਰੁਕਾਵਟ ਦੇ ਬਰਾਊਜ਼ ਕਰ ਸਕੋ। ਜਦੋਂ ਵੀ ਸੰਭਵ ਹੁੰਦਾ ਹੈ ਤਾਂ { -brand-short-name } ਸਭ ਬੇਨਤੀਆਂ ਨੂੰ ਰੱਦ ਕਰੇਗਾ।
-cfr-cookiebanner-accept-button-variant-1 = ਪੌਪ-ਅੱਪ ਖ਼ਾਰਜ ਕਰੋ
-    .accesskey = D
-cfr-cookiebanner-reject-button-variant-1 = ਨਹੀਂ, ਧੰਨਵਾਦ
-    .accesskey = N
-cfr-cookiebanner-header-variant-2 = ਕੂਕੀ ਬੈਨਰ ਘਟਾਉਣਾ
-cfr-cookiebanner-body-variant-2 = ਜਦ ਵੀ ਸੰਭਵ ਹੋਵੇ ਤਾਂ { -brand-short-name } ਨੂੰ ਵੈਬਸਾਈਟ ਦੀ ਕੂਕੀ ਸਹਿਮਤੀ ਬੇਨਤੀ ਨੂੰ ਨਾਂਹ ਕਰਨ ਨਾਲ ਤੁਹਾਨੂੰ ਦਿਸਣ ਵਾਲੇ ਕੂਕੀ ਬੈਨਰਾਂ ਦੀ ਗਿਣਤੀ ਘੱਟਦੀ ਹੈ।
-cfr-cookiebanner-accept-button-variant-2 = ਮਨਜ਼ੂਰ
-    .accesskey = A
-cfr-cookiebanner-reject-button-variant-2 = ਹੁਣੇ ਨਹੀਂ
+cfr-cbh-dismiss-button = ਹੁਣੇ ਨਹੀਂ
     .accesskey = N
 
 ## These strings are used in the Fox doodle Pin/set default spotlights
@@ -271,3 +235,14 @@ cfr-cookiebanner-reject-button-variant-2 = ਹੁਣੇ ਨਹੀਂ
 july-jam-headline = ਅਸੀਂ ਤੁਹਾਡੇ ਲਈ ਢਾਲ ਬਣ ਕੇ ਖੜ੍ਹੇ ਹਾਂ
 july-jam-body = ਹਰ ਮਹੀਨੇ { -brand-short-name } ਹਰ ਵਰਤੋਂਕਾਰ ਲਈ ਔਸਤਨ 3,000+  ਟਰੈਕਾਂ ਉੱਤੇ ਪਾਬੰਦੀ ਲਾ ਕੇ ਤੁਹਾਨੂੰ ਸੁਰੱਖਿਅਤ, ਤੇਜ਼ ਇੰਟਰਨੈੱਟ ਪਹੁੰਚਾਉਣ ਲਈ ਮਦਦ ਕਰਦਾ ਹੈ।
 july-jam-set-default-primary = ਮੇਰੇ ਲਿੰਕ { -brand-short-name } ਨਾਲ ਖੋਲ੍ਹੋ
+fox-doodle-pin-headline = ਫਿਰ ਜੀ ਆਇਆਂ ਨੂੰ
+# “indie” is short for the term “independent”.
+# In this instance, free from outside influence or control.
+fox-doodle-pin-body = ਤੁਹਾਨੂੰ ਯਾਦ ਕਰਵਾਉਣਾ ਚਾਹੁੰਦੇ ਹਾਂ ਕਿ ਤੁੁਹਾਡਾ ਆਜ਼ਾਦ ਬਰਾਊਜ਼ਰ ਸਿਰਫ਼ ਇੱਕ ਕਲਿੱਕ ਜਿੰਨੀ ਦੂਰ ਹੈ।
+fox-doodle-pin-primary = ਮੇਰੇ ਲਿੰਕ { -brand-short-name } ਨਾਲ ਖੋਲ੍ਹੋ
+fox-doodle-pin-secondary = ਹੁਣੇ ਨਹੀਂ
+
+## These strings are used in the Set Firefox as Default PDF Handler for Existing Users experiment
+
+set-default-pdf-handler-headline = <strong>ਤੁਹਾਡੇ PDF ਹੁਣ { -brand-short-name } ਵਿੱਚ ਖੁੱਲ੍ਹਦੇ ਹਨ।</strong> ਫ਼ਾਰਮਾਂ ਨੂੰ ਸਿੱਧਾ ਆਪਣੇ ਬਰਾਊਜ਼ਰ ਵਿੱਚ ਸੋਧੋ ਜਾਂ ਉਹਨਾਂ ਉੱਤੇ ਦਸਤਖਤ ਕਰੋ। ਬਦਲਣ ਲਈ ਸੈਟਿੰਗਾਂ ਵਿੱਚ “PDF” ਖੋਜੋ।
+set-default-pdf-handler-primary = ਸਮਝੇ

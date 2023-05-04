@@ -747,6 +747,7 @@ prefs-sync-now =
 ## The list of things currently syncing.
 
 sync-currently-syncing-heading = Зараз ви синхронізуєте такі елементи:
+sync-syncing-across-devices-heading = Ви синхронізуєте ці елементи на всіх під'єднаних пристроях:
 sync-currently-syncing-bookmarks = Закладки
 sync-currently-syncing-history = Історія
 sync-currently-syncing-tabs = Відкриті вкладки
@@ -775,6 +776,7 @@ sync-choose-what-to-sync-dialog3 =
     .buttonaccesskeyaccept = З
     .buttonlabelextra2 = Від'єднатися…
     .buttonaccesskeyextra2 = є
+sync-choose-dialog-subtitle = Зміни у списку елементів для синхронізації застосуються до всіх під'єднаних пристроїв.
 sync-engine-bookmarks =
     .label = Закладки
     .accesskey = З
@@ -1232,6 +1234,63 @@ httpsonly-radio-enabled-pbm =
     .label = Увімкнути HTTPS-режим лише у приватних вікнах
 httpsonly-radio-disabled =
     .label = Не вмикати HTTPS-режим
+
+## DoH Section
+
+preferences-doh-header = DNS через HTTPS
+preferences-doh-description = Система доменних імен (DNS) через HTTPS надсилає ваш запит на доменне ім'я через зашифроване з'єднання, створюючи захищену DNS і ускладнюючи іншим користувачам можливість переглянути, до якого вебсайту ви збираєтеся отримати доступ.
+# Variables:
+#   $status (string) - The status of the DoH connection
+preferences-doh-status = Стан: { $status }
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = Постачальник: { $name }
+# This is displayed instead of $name in preferences-doh-resolver
+# when the DoH URL is not a valid URL
+preferences-doh-bad-url = Неправильний URL
+preferences-doh-steering-status = За допомогою локального постачальника
+preferences-doh-status-active = Активна
+preferences-doh-status-disabled = Вимкнено
+# Variables:
+#   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
+preferences-doh-status-not-active = Неактивна ({ $reason })
+preferences-doh-group-message = Увімкнути захищену DNS використовуючи:
+preferences-doh-expand-section =
+    .tooltiptext = Докладніше
+preferences-doh-setting-default =
+    .label = Типовий захист
+    .accesskey = Т
+preferences-doh-default-desc = { -brand-short-name } вирішує, коли використовувати захищену DNS для захисту вашої приватності.
+preferences-doh-default-detailed-desc-1 = Використовувати захищену DNS у регіонах, де вона доступна
+preferences-doh-default-detailed-desc-2 = Використовувати ваш типовий DNS-перетворювач, якщо виникла проблема з захищеним постачальником DNS
+preferences-doh-default-detailed-desc-3 = Використовувати локального постачальника, якщо це можливо
+preferences-doh-default-detailed-desc-4 = Вимикати, якщо є активні політики VPN, батьківський контроль або корпоративні політики
+preferences-doh-default-detailed-desc-5 = Вимикати, якщо мережа повідомляє { -brand-short-name }, що вона не повинна використовувати безпечну DNS
+preferences-doh-setting-enabled =
+    .label = Підвищений захист
+    .accesskey = П
+preferences-doh-enabled-desc = Ви визначаєте, коли використовувати захищену DNS, і обираєте свого постачальника.
+preferences-doh-enabled-detailed-desc-1 = Використовувати обраного вами постачальника
+preferences-doh-enabled-detailed-desc-2 = Ваш типовий DNS-перетворювач використовується, лише якщо є проблема з захищеною DNS
+preferences-doh-setting-strict =
+    .label = Максимальний захист
+    .accesskey = М
+preferences-doh-strict-desc = { -brand-short-name } завжди використовуватиме захищену DNS. Ви побачите попередження про загрозу безпеці, перш ніж ми використаємо DNS вашої системи.
+preferences-doh-strict-detailed-desc-1 = Використовувати лише обраного вами постачальника
+preferences-doh-strict-detailed-desc-2 = Завжди попереджати, якщо захищена DNS недоступна
+preferences-doh-strict-detailed-desc-3 = Якщо захищена DNS недоступна, сайти не завантажуватимуться або не працюватимуть належним чином
+preferences-doh-setting-off =
+    .label = Вимкнено
+    .accesskey = В
+preferences-doh-off-desc = Використовувати ваш типовий DNS-перетворювач
+preferences-doh-checkbox-warn =
+    .label = Попереджати, якщо третя сторона активно блокує захищену DNS
+    .accesskey = П
+preferences-doh-select-resolver = Обрати постачальника:
+preferences-doh-exceptions-description = { -brand-short-name } не використовуватиме захищену DNS на цих сайтах
+preferences-doh-manage-exceptions =
+    .label = Керувати винятками…
+    .accesskey = н
 
 ## The following strings are used in the Download section of settings
 

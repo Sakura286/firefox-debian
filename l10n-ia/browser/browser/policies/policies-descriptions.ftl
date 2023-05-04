@@ -26,6 +26,8 @@ policy-Bookmarks = Crear marcapaginas in le barra de marcapaginas, in le menu de
 policy-CaptivePortal = Activar o disactivar supporto pro portal captive.
 policy-CertificatesDescription = Adde certificatos o usa certificatos integrate.
 policy-Cookies = Permitter o refusar al sitos web de deponer cookies.
+# Containers in this context is referring to container tabs in Firefox.
+policy-Containers = Predefinir criterios re le contentores.
 policy-DisabledCiphers = Disactivar cryptographias.
 policy-DefaultDownloadDirectory = Configurar le directorio predefinite pro discargamentos.
 policy-DisableAppUpdate = Impedir le actualisation del navigator.
@@ -42,6 +44,7 @@ policy-DisableFormHistory = Non rememorar le chronologia de recercas e formulari
 policy-DisablePrimaryPasswordCreation = Si ver, non pote esser create un contrasigno primari.
 policy-DisablePasswordReveal = Non permitter de monstrar le contrasignos in le credentiales salvate.
 policy-DisablePocket = Disactivar le function pro salvar paginas web in Pocket.
+policy-DisablePocket2 = Disactivar le function pro salvar paginas web in { -pocket-brand-name }.
 policy-DisablePrivateBrowsing = Disactivar le Navigation private.
 policy-DisableProfileImport = Disactivar le commando del menu pro importar datos ab un altere navigator.
 policy-DisableProfileRefresh = Disactivar le button Refrescar { -brand-short-name } in le pagina about:support.
@@ -113,6 +116,8 @@ policy-SearchEngines = Configurar le parametros del motores de recerca. Iste cri
 policy-SearchSuggestEnabled = Activar o disactivar suggestiones de recerca.
 # For more information, see https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS/PKCS11/Module_Installation
 policy-SecurityDevices = Installar modulos PKCS #11.
+# For more information, see https://wikipedia.org/wiki/PKCS_11
+policy-SecurityDevices2 = Adder o deler modulos PKCS #11.
 policy-ShowHomeButton = Monstrar le button casa sur le barra de utensiles.
 policy-SSLVersionMax = Stabilir le version SSL maxime.
 policy-SSLVersionMin = Stabilir le version SSL minime.

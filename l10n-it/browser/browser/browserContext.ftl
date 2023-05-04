@@ -391,6 +391,10 @@ main-context-menu-use-saved-password =
     .label = Utilizza password salvata
     .accesskey = U
 
+main-context-menu-use-relay-mask =
+    .label = Utilizza un alias di posta elettronica { -relay-brand-short-name }
+    .accesskey = e
+
 ##
 
 main-context-menu-suggest-strong-password =
@@ -505,3 +509,4 @@ main-context-menu-open-link-in-container-tab =
 main-context-menu-reveal-password =
     .label = Rivela password
     .accesskey = v
+

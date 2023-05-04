@@ -209,3 +209,29 @@ permissions-site-microphone-desc = Els llocs web següents han sol·licitat acc�
 permissions-site-microphone-disable-label =
     .label = Bloca les noves sol·licituds d'accés al micròfon
 permissions-site-microphone-disable-desc = Això impedirà que els llocs web que no estiguin en aquesta llista us sol·licitin permís per accedir al micròfon. Blocar l'accés al micròfon podria fer que algunes funcions dels llocs web no funcionin correctament.
+
+## Site Permissions - Speaker
+##
+## "Speaker" refers to an audio output device.
+
+permissions-site-speaker-window =
+    .title = Paràmetres - Permisos d'altaveu
+    .style = { permissions-window2.style }
+permissions-site-speaker-desc = Els llocs web següents han sol·licitat accés per a seleccionar un dispositiu de sortida d'àudio. Podeu indicar quins llocs web tenen permís per a seleccionar un dispositiu de sortida d'àudio.
+permissions-exceptions-doh-window =
+    .title = Excepcions de llocs web per a DNS sobre HTTPS
+    .style = { permissions-window2.style }
+permissions-exceptions-manage-doh-desc = El { -brand-short-name } no utilitzarà el DNS segur en aquests llocs ni en llurs subdominis.
+permissions-doh-entry-field = Introduïu el nom de domini del lloc web
+    .accesskey = d
+permissions-doh-add-exception =
+    .label = Afegeix
+    .accesskey = A
+permissions-doh-col =
+    .label = Domini
+permissions-doh-remove =
+    .label = Elimina
+    .accesskey = m
+permissions-doh-remove-all =
+    .label = Elimina-ho tot
+    .accesskey = t

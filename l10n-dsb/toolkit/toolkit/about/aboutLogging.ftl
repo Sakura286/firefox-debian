@@ -23,7 +23,6 @@
 about-logging-title = Wó protokolěrowanju
 about-logging-page-title = Protokolěrowański zastojnik
 about-logging-current-log-file = Aktualna protokolowa dataja:
-about-logging-current-log-modules = Aktualne protokolowe module:
 about-logging-new-log-file = Nowa protokolowa dataja:
 about-logging-currently-enabled-log-modules = Tuchylu zmóžnjone protokolowe module:
 about-logging-log-tutorial = Glejśo <a data-l10n-name="logging">HTTP-protokolěrowanje</a> za instrukcije wó tom, kak se toś ten rěd wužywa.
@@ -33,6 +32,8 @@ about-logging-set-log-file = Protokolowu dataju póstajiś
 about-logging-set-log-modules = Protokolowe module póstajiś
 about-logging-start-logging = Protokolěrowanje zachopiś
 about-logging-stop-logging = Protokolěrowanje skóńcyś
+about-logging-buttons-disabled = Protokolěrowanje jo pśez wariable wokoliny konfigurěrowane, dynamiska konfiguracija njejo k dispoziciji.
+about-logging-some-elements-disabled = Protokolěrowanje jo pśez URL konfigurěrowane, někotare konfiguraciske nastajenja njejsu k dispoziciji
 about-logging-info = Info:
 about-logging-log-modules-selection = Wuběrk protokolowych modulow
 about-logging-new-log-modules = Nowe protokolowe module:
@@ -48,6 +49,7 @@ about-logging-logging-preset-selector-text = sednastajenje za protokolěrowanje:
 about-logging-preset-networking-label = Seś
 about-logging-preset-networking-description = Module za diagnosticěrowanje seśowych problemow protokolěrowaś
 about-logging-preset-media-playback-label = Wótgraśe medijow
+about-logging-preset-media-playback-description = Module konfigurěrowaś, aby problemy medijowego wótgraśa diagnosticěrował (nic problemy z wideokonferencami)
 about-logging-preset-custom-label = Swójski
 about-logging-preset-custom-description = Protokolowe module manuelnje wubrane
 # Error handling
@@ -62,4 +64,5 @@ about-logging-unknown-logging-preset = Njeznate protokolěrowańske pśednastaje
 about-logging-unknown-profiler-preset = Njeznate profilerowe pśednastajenje „{ $v }“
 about-logging-unknown-option = Njeznate nastajenje about:logging „{ $k }“
 about-logging-configuration-url-ignored = Konfiguraciski URL ignorěrowany
+about-logging-file-and-profiler-override = Wudawanje a pśepisowanje nastajenjow wugbaśoweje analyze njedatej se naraz wunuźiś
 about-logging-configured-via-url = Pśez URL skonfigurěrowane nastajenje

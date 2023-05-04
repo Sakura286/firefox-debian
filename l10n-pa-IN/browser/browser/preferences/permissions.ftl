@@ -79,10 +79,10 @@ permissions-invalid-uri-label = ਠੀਕ ਹੋਸਟ ਨਾਂ ਦਿਓ ਜ�
 permissions-exceptions-etp-window =
     .title = ਵਧੇਰੇ ਟਰੈਕਿੰਗ ਸੁਰੱਖਿਆ ਲਈ ਛੋਟਾਂ
     .style = { permissions-window.style }
+permissions-exceptions-etp-desc = ਤੁਸੀਂ ਇਹਨਾਂ ਵੈੱਬਸਾਈਟਾਂ ਲਈ ਸੁਰੱਖਿਆ ਨੂੰ ਬੰਦ ਕਰ ਚੁੱਕੇ ਹੋ।
 permissions-exceptions-etp-window2 =
     .title = ਵਧੇਰੇ ਟਰੈਕਿੰਗ ਸੁਰੱਖਿਆ ਲਈ ਛੋਟਾਂ
     .style = { permissions-window2.style }
-permissions-exceptions-etp-desc = ਤੁਸੀਂ ਇਹਨਾਂ ਵੈੱਬਸਾਈਟਾਂ ਲਈ ਸੁਰੱਖਿਆ ਨੂੰ ਬੰਦ ਕਰ ਚੁੱਕੇ ਹੋ।
 permissions-exceptions-manage-etp-desc = ਤੁਸੀਂ ਵੈੱਬਸਾਈਟਾਂ ਦੀ ਚੋਣ ਕਰ ਸਕਦੇ ਹੋ, ਜਿੰਨ੍ਹਾਂ ਲਈ ਵਧਾਈ ਟਰੈਕਿੰਗ ਸੁਰੱਖਿਆ ਨੂੰ ਬੰਦ ਕਰਨਾ ਹੈ। ਜਿਸ ਸਾਈਟ ਦਾ ਤੁਸੀਂ ਇੰਤਜ਼ਾਮ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ, ਦਾ ਸਹੀ ਸਿਰਨਾਵਾਂ ਲਿਖੋ ਅਤੇ ਛੋਟ ਜੋੜੋ ਨੂੰ ਕਲਿੱਕ ਕਰੋ।
 
 ## Exceptions - Cookies
@@ -209,3 +209,29 @@ permissions-site-microphone-desc = ਹੇਠਲੀਆਂ ਵੈਬਸਾਈਟ�
 permissions-site-microphone-disable-label =
     .label = ਤੁਹਾਡੇ ਮਾਈਕਰੋਫ਼ੋਨ ਲਈ ਪਹੁੰਚ ਵਾਸਤੇ ਪੁੱਛਣ ਦੀਆਂ ਨਵੀਆਂ ਬੇਨਤੀਆਂ ਉੱਤੇ ਰੋਕ ਲਗਾਓ
 permissions-site-microphone-disable-desc = ਇਹ ਉੱਤੇ ਸੂਚੀਬੱਧ ਨਾ ਹੋਣ ਵਾਲੀਆਂ ਕਿਸੇ ਵੀ ਵੈਬਸਾਈਟ ਨੂੰ ਤੁਹਾਡੇ ਮਾਈਕਰੋਫ਼ੋਨ ਦੀ ਵਰਤੋਂ ਕਰਨ ਦੀ ਇਜਾਜ਼ਤ ਦੀ ਬੇਨਤੀ ਕਰਨ ਤੋਂ ਰੋਕੇਗਾ। ਤੁਹਾਡੇ ਮਾਈਕਰੋਫ਼ੋਨ ਤੱਕ ਪਹੁੰਚ ਉੱਤੇ ਪਾਬੰਦੀ ਲਾਉਣ ਲਈ ਕੁਝ ਵੈਬਸਾਈਟ ਫੀਚਰ ਠੀਕ ਤਰ੍ਹਾਂ ਕੰਮ ਨਹੀਂ ਕਰ ਸਕਦੇ ਹਨ।
+
+## Site Permissions - Speaker
+##
+## "Speaker" refers to an audio output device.
+
+permissions-site-speaker-window =
+    .title = ਸੈਟਿੰਗਾਂ - ਸਪੀਕਰ ਇਜਾਜ਼ਤਾਂ
+    .style = { permissions-window2.style }
+permissions-site-speaker-desc = ਅੱਗੇ ਦਿੱਤੀਆਂ ਵੈੱਬਸਾਈਟਾਂ ਨੇ ਆਡੀਓ ਆਉਟਪੁੱਟ ਡਿਵਾਈਸ ਚੁਣਨ ਦੀ ਬੇਨਤੀ ਕੀਤੀ ਹੈ। ਤੁਸੀਂ ਚੁਣ ਸਕਦੇ ਹੋ ਕਿ ਕਿਹੜੀ ਵੈੱਬਸਾਈਟ ਨੂੰ ਕਿਹੜਾ ਆਡੀਓ ਆਉਟਪੁੱਟ ਡਿਵਾਈਸ ਚੁਣਨ ਦੀ ਇਜਾਜ਼ਤ ਦੇਣੀ ਹੈ।
+permissions-exceptions-doh-window =
+    .title = HTTPS ਰਾਹੀਂ DNS ਲਈ ਵੈੱਬਸਾਈਟ ਛੋਟਾਂ
+    .style = { permissions-window2.style }
+permissions-exceptions-manage-doh-desc = { -brand-short-name } ਇਹਨਾਂ ਸਾਈਟਾਂ ਤੇ ਸਬ-ਡੋਮੇਨਾਂ ਲਈ ਸੁਰੱਖਿਅਤ DNS ਨਹੀਂ ਵਰਤੇਗਾ।
+permissions-doh-entry-field = ਵੈੱਬਸਾਈਟ ਡੋਮੇਨ ਨਾਂ ਦਿਓ
+    .accesskey = d
+permissions-doh-add-exception =
+    .label = ਜੋੜੋ
+    .accesskey = A
+permissions-doh-col =
+    .label = ਡੋਮੇਨ
+permissions-doh-remove =
+    .label = ਹਟਾਓ
+    .accesskey = R
+permissions-doh-remove-all =
+    .label = ਸਭ ਹਟਾਓ
+    .accesskey = e

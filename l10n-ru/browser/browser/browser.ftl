@@ -144,6 +144,8 @@ urlbar-tip-icon-description =
     .alt = Совет:
 urlbar-result-menu-button =
     .title = Открыть меню
+urlbar-result-menu-button-feedback = Обратная связь
+    .title = Открыть меню
 urlbar-result-menu-learn-more =
     .label = Узнать больше
     .accesskey = б
@@ -411,6 +413,7 @@ identity-connection-not-secure-security-view = Вы подключились к 
 identity-connection-verified = Вы подключились к этому сайту по защищённому соединению.
 identity-ev-owner-label = Сертификат выдан:
 identity-description-custom-root = Mozilla не может распознать этого издателя сертификатов. Возможно, он был добавлен из вашей операционной системы или администратором. <label data-l10n-name="link">Подробнее</label>
+identity-description-custom-root2 = Mozilla не может распознать этого издателя сертификатов. Возможно, он был добавлен из вашей операционной системы или администратором.
 identity-remove-cert-exception =
     .label = Удалить исключение
     .accesskey = л
@@ -419,9 +422,12 @@ identity-description-insecure-login-forms = Учётные данные, вво�
 identity-description-weak-cipher-intro = Ваше соединение с этим веб-сайтом использует слабое шифрование и не защищено.
 identity-description-weak-cipher-risk = Посторонние лица могут просматривать вашу информацию или изменять поведение веб-сайта.
 identity-description-active-blocked = { -brand-short-name } заблокировал незащищённые части этой страницы. <label data-l10n-name="link">Подробнее</label>
+identity-description-active-blocked2 = { -brand-short-name } заблокировал незащищённые части этой страницы.
 identity-description-passive-loaded = Ваше соединение не является защищённым и информация, вводимая вами на этом сайте, может быть видна посторонним.
 identity-description-passive-loaded-insecure = Этот веб-сайт содержит незащищённое содержимое (такое как изображения). <label data-l10n-name="link">Подробнее</label>
 identity-description-passive-loaded-mixed = Хотя { -brand-short-name } заблокировал некоторое содержимое, на этой странице всё ещё имеется незащищённое содержимое (такое как изображения). <label data-l10n-name="link">Подробнее</label>
+identity-description-passive-loaded-insecure2 = Этот веб-сайт содержит незащищённое содержимое (такое как изображения).
+identity-description-passive-loaded-mixed2 = Хотя { -brand-short-name } заблокировал некоторое содержимое, на этой странице всё ещё имеется незащищённое содержимое (такое как изображения).
 identity-description-active-loaded = Этот веб-сайт содержит незащищённое содержимое (такое как сценарии) и ваше соединение с ним является незащищённым.
 identity-description-active-loaded-insecure = Информация, вводимая вами на этом сайте (например, пароли, сообщения, номера банковских карт и т.д.), может быть видна посторонним.
 identity-learn-more =
@@ -669,9 +675,13 @@ reader-view-close-button =
     .aria-label = Закрыть режим чтения
 
 ## Picture-in-Picture urlbar button
+## Variables:
+##   $shortcut (String) - Keyboard shortcut to execute the command.
 
-picture-in-picture-urlbar-button =
-    .tooltiptext = Переключить «Картинку в картинке»
+picture-in-picture-urlbar-button-open =
+    .tooltiptext = Открыть «Картинку в картинке» ({ $shortcut })
+picture-in-picture-urlbar-button-close =
+    .tooltiptext = Закрыть «Картинку в картинке» ({ $shortcut })
 
 ## Full Screen and Pointer Lock UI
 

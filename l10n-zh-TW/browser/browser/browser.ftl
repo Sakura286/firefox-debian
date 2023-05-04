@@ -144,6 +144,8 @@ urlbar-tip-icon-description =
     .alt = 秘訣:
 urlbar-result-menu-button =
     .title = 開啟選單
+urlbar-result-menu-button-feedback = 意見回饋
+    .title = 開啟選單
 urlbar-result-menu-learn-more =
     .label = 了解更多
     .accesskey = L
@@ -410,6 +412,7 @@ identity-connection-not-secure-security-view = 您並未安全地連線至此網
 identity-connection-verified = 您正安全地連線至此網站。
 identity-ev-owner-label = 憑證簽發給:
 identity-description-custom-root = Mozilla 不認識此憑證簽發者，可能是由您的作業系統或網路管理員所加入的。<label data-l10n-name="link">了解更多</label>
+identity-description-custom-root2 = Mozilla 不認識此憑證簽發者，可能是由您的作業系統或網路管理員所加入的。
 identity-remove-cert-exception =
     .label = 移除例外
     .accesskey = R
@@ -418,9 +421,12 @@ identity-description-insecure-login-forms = 此頁面並不安全，您的登入
 identity-description-weak-cipher-intro = 您與此網站間的連線使用了弱強度的加密，並不私密。
 identity-description-weak-cipher-risk = 其他人可以看到您的資訊，或修改網站的行為。
 identity-description-active-blocked = { -brand-short-name } 已經封鎖此頁面中不安全的部分。<label data-l10n-name="link">了解更多</label>
+identity-description-active-blocked2 = { -brand-short-name } 已經封鎖此頁面中不安全的部分。
 identity-description-passive-loaded = 您的連線並不私密，提供給此網站的資訊可能會被其他人看到。
 identity-description-passive-loaded-insecure = 此網站包含不安全的內容（例如圖片）。<label data-l10n-name="link">了解更多</label>
 identity-description-passive-loaded-mixed = 雖然 { -brand-short-name } 已經封鎖部分內容，但頁面中還是有不安全的內容（例如圖片）。<label data-l10n-name="link">了解更多</label>
+identity-description-passive-loaded-insecure2 = 此網站包含不安全的內容（例如圖片）。
+identity-description-passive-loaded-mixed2 = 雖然 { -brand-short-name } 已經封鎖部分內容，但頁面中還是有不安全的內容（例如圖片）。
 identity-description-active-loaded = 此網站包含不安全的內容（例如指令碼），與其之間的連線並不私密。
 identity-description-active-loaded-insecure = 您提供給此網站的資訊（例如密碼、訊息、信用卡號等等）可能會被其他人看到。
 identity-learn-more =
@@ -664,9 +670,13 @@ reader-view-close-button =
     .aria-label = 關閉閱讀模式
 
 ## Picture-in-Picture urlbar button
+## Variables:
+##   $shortcut (String) - Keyboard shortcut to execute the command.
 
-picture-in-picture-urlbar-button =
-    .tooltiptext = 切換子母畫面
+picture-in-picture-urlbar-button-open =
+    .tooltiptext = 開啟子母畫面（{ $shortcut }）
+picture-in-picture-urlbar-button-close =
+    .tooltiptext = 關閉子母畫面（{ $shortcut }）
 
 ## Full Screen and Pointer Lock UI
 

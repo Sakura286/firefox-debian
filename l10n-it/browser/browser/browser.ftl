@@ -116,6 +116,8 @@ urlbar-tip-icon-description =
     .alt = Suggerimento:
 urlbar-result-menu-button =
     .title = Apri menu
+urlbar-result-menu-button-feedback = Feedback
+        .title = Apri menu
 urlbar-result-menu-learn-more =
     .label = Ulteriori informazioni
     .accesskey = U
@@ -364,6 +366,7 @@ identity-connection-not-secure-security-view = La connessione con questo sito no
 identity-connection-verified = La connessione con questo sito è sicura.
 identity-ev-owner-label = Certificato rilasciato a:
 identity-description-custom-root = Mozilla non riconosce il soggetto che ha emesso questo certificato. Potrebbe essere stato aggiunto dal sistema operativo o da un amministratore. <label data-l10n-name="link">Ulteriori informazioni</label>
+identity-description-custom-root2 = Mozilla non riconosce il soggetto che ha emesso questo certificato. Potrebbe essere stato aggiunto dal sistema operativo o da un amministratore.
 identity-remove-cert-exception =
     .label = Elimina eccezione
     .accesskey = E
@@ -372,9 +375,12 @@ identity-description-insecure-login-forms = Le credenziali di accesso inserite i
 identity-description-weak-cipher-intro = La connessione con questo sito web utilizza una crittografia debole e non è privata.
 identity-description-weak-cipher-risk = Altri soggetti potrebbero visualizzare le informazioni trasmesse o modificare il comportamento del sito.
 identity-description-active-blocked = Alcuni elementi non sicuri di questa pagina sono stati bloccati da { -brand-short-name }. <label data-l10n-name="link">Ulteriori informazioni</label>
+identity-description-active-blocked2 = Alcuni elementi non sicuri di questa pagina sono stati bloccati da { -brand-short-name }.
 identity-description-passive-loaded = La connessione non è privata e le informazioni trasmesse al sito potrebbero essere visibili ad altri soggetti.
 identity-description-passive-loaded-insecure = Alcuni elementi di questo sito web non sono sicuri (ad esempio immagini). <label data-l10n-name="link">Ulteriori informazioni</label>
 identity-description-passive-loaded-mixed = Nonostante alcuni elementi siano stati bloccati da { -brand-short-name }, in questa pagina sono ancora presenti elementi non sicuri (ad esempio immagini). <label data-l10n-name="link">Ulteriori informazioni</label>
+identity-description-passive-loaded-insecure2 = Alcuni elementi di questo sito web non sono sicuri (ad esempio immagini).
+identity-description-passive-loaded-mixed2 = Nonostante alcuni elementi siano stati bloccati da { -brand-short-name }, in questa pagina sono ancora presenti elementi non sicuri (ad esempio immagini).
 identity-description-active-loaded = La connessione con questo sito web non è sicura in quanto presenta contenuti non sicuri (ad esempio script).
 identity-description-active-loaded-insecure = Le informazioni inviate, come ad esempio password, messaggi, dati delle carte di credito, ecc. potrebbero essere visibili ad altri soggetti.
 identity-learn-more =
@@ -616,9 +622,13 @@ reader-view-close-button =
     .aria-label = Chiudi Modalità lettura
 
 ## Picture-in-Picture urlbar button
+## Variables:
+##   $shortcut (String) - Keyboard shortcut to execute the command.
 
-picture-in-picture-urlbar-button =
-    .tooltiptext = Attiva/disattiva Picture-in-Picture
+picture-in-picture-urlbar-button-open =
+    .tooltiptext = Apri Picture-in-Picture ({ $shortcut })
+picture-in-picture-urlbar-button-close =
+    .tooltiptext = Chiudi Picture-in-Picture ({ $shortcut })
 
 ## Full Screen and Pointer Lock UI
 
@@ -935,3 +945,5 @@ firefox-relay-offer-what-relay-does = Le email da <strong>{ $sitename }</strong>
 ## Popup Notification
 
 popup-notification-xpinstall-prompt-learn-more = Scopri come installare componenti aggiuntivi in completa sicurezza
+
+

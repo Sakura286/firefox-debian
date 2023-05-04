@@ -131,6 +131,11 @@ startup-restore-warn-on-quit =
     .label = Opozori ob zapiranju brskalnika
 disable-extension =
     .label = Onemogoči razširitev
+preferences-data-migration-header = Uvoz podatkov brskalnika
+preferences-data-migration-description = Uvozite zaznamke, gesla, zgodovino in podatke za samodejno izpolnjevanje v { -brand-short-name(sklon: "tozilnik") }.
+preferences-data-migration-button =
+    .label = Uvozi podatke
+    .accesskey = U
 tabs-group-header = Zavihki
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab kroži med zavihki po vrsti, kot so bili nazadnje uporabljeni
@@ -746,14 +751,15 @@ prefs-sync-now =
 ## The list of things currently syncing.
 
 sync-currently-syncing-heading = Trenutno se sinhronizirajo naslednji podatki:
-sync-currently-syncing-bookmarks = Zaznamki
-sync-currently-syncing-history = Zgodovina
-sync-currently-syncing-tabs = Odprti zavihki
-sync-currently-syncing-logins-passwords = Prijave in gesla
-sync-currently-syncing-addresses = Naslovi
-sync-currently-syncing-creditcards = Kreditne kartice
-sync-currently-syncing-addons = Dodatki
-sync-currently-syncing-settings = Nastavitve
+sync-syncing-across-devices-heading = Naslednji podatki se sinhronizirajo med vsemi povezanimi napravami:
+sync-currently-syncing-bookmarks = zaznamki
+sync-currently-syncing-history = zgodovina
+sync-currently-syncing-tabs = odprti zavihki
+sync-currently-syncing-logins-passwords = prijave in gesla
+sync-currently-syncing-addresses = naslovi
+sync-currently-syncing-creditcards = kreditne kartice
+sync-currently-syncing-addons = dodatki
+sync-currently-syncing-settings = nastavitve
 sync-change-options =
     .label = Spremeni …
     .accesskey = S
@@ -774,34 +780,35 @@ sync-choose-what-to-sync-dialog3 =
     .buttonaccesskeyaccept = S
     .buttonlabelextra2 = Odklopi …
     .buttonaccesskeyextra2 = d
+sync-choose-dialog-subtitle = Sprememba seznama, kaj želite sinhronizirati, se bo odrazila v vseh povezanih napravah.
 sync-engine-bookmarks =
-    .label = Zaznamke
+    .label = zaznamke
     .accesskey = m
 sync-engine-history =
-    .label = Zgodovino
+    .label = zgodovino
     .accesskey = d
 sync-engine-tabs =
-    .label = Odprte zavihke
+    .label = odprte zavihke
     .tooltiptext = Seznam odprtih stvari na vseh sinhroniziranih napravah
     .accesskey = Z
 sync-engine-logins-passwords =
-    .label = Prijave in gesla
+    .label = prijave in gesla
     .tooltiptext = Uporabniška imena in gesla, ki ste jih shranili
     .accesskey = P
 sync-engine-addresses =
-    .label = Naslove
+    .label = naslove
     .tooltiptext = Shranjene poštne naslove (samo računalniki)
     .accesskey = s
 sync-engine-creditcards =
-    .label = Kreditne kartice
+    .label = kreditne kartice
     .tooltiptext = Imena, številke in datume veljavnosti (samo računalniki)
     .accesskey = K
 sync-engine-addons =
-    .label = Dodatke
+    .label = dodatke
     .tooltiptext = Razširitve in teme Firefoxa za računalnike
     .accesskey = A
 sync-engine-settings =
-    .label = Nastavitve
+    .label = nastavitve
     .tooltiptext = Splošne nastavitve ter nastavitve zasebnosti in varnosti, ki ste jih spremenili
     .accesskey = s
 
@@ -1122,6 +1129,8 @@ permissions-microphone = Mikrofon
 permissions-microphone-settings =
     .label = Nastavitve …
     .accesskey = t
+# Short form for "the act of choosing sound output devices and redirecting audio to the chosen devices".
+permissions-speaker = Izbira zvočnika
 permissions-speaker-settings =
     .label = Nastavitve …
     .accesskey = t
@@ -1229,6 +1238,37 @@ httpsonly-radio-enabled-pbm =
     .label = Omogoči način "samo HTTPS" samo v zasebnih oknih
 httpsonly-radio-disabled =
     .label = Ne omogoči načina "samo HTTPS"
+
+## DoH Section
+
+preferences-doh-header = DNS prek HTTPS
+# Variables:
+#   $status (string) - The status of the DoH connection
+preferences-doh-status = Stanje: { $status }
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = Ponudnik: { $name }
+# This is displayed instead of $name in preferences-doh-resolver
+# when the DoH URL is not a valid URL
+preferences-doh-bad-url = Neveljaven spletni naslov
+preferences-doh-status-active = dejavno
+preferences-doh-status-disabled = izključeno
+# Variables:
+#   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
+preferences-doh-status-not-active = nedejavno ({ $reason })
+preferences-doh-expand-section =
+    .tooltiptext = Več informacij
+preferences-doh-default-desc = { -brand-short-name } naj odloči, kdaj naj zaščiti vašo zasebnost z uporabo zavarovanega DNS.
+preferences-doh-enabled-desc = Odločajte sami, kdaj uporabiti zavarovan DNS, in izberite ponudnika.
+preferences-doh-strict-desc = { -brand-short-name } naj vedno uporablja zavarovan DNS. Preden se uporabi sistemski DNS, naj se prikaže opozorilo.
+preferences-doh-checkbox-warn =
+    .label = Opozori, če tretja oseba aktivno preprečuje uporabo zavarovanega DNS
+    .accesskey = O
+preferences-doh-select-resolver = Izberite ponudnika:
+preferences-doh-exceptions-description = Na naslednjih spletnih mestih { -brand-short-name } ne bo uporabljal varnega DNS
+preferences-doh-manage-exceptions =
+    .label = Upravljanje izjem ...
+    .accesskey = z
 
 ## The following strings are used in the Download section of settings
 

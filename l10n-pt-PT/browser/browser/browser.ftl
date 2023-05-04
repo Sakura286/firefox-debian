@@ -410,6 +410,7 @@ identity-connection-not-secure-security-view = A sua ligação a este site não 
 identity-connection-verified = Está ligado(a) de forma segura a este site.
 identity-ev-owner-label = Certificado emitido para:
 identity-description-custom-root = A Mozilla não reconhece este emissor de certificados. Este pode ter sido adicionado a partir do seu sistema operativo ou por um administrador. <label data-l10n-name="link">Saber mais</label>
+identity-description-custom-root2 = A Mozilla não reconhece este emissor de certificados. Este pode ter sido adicionado a partir do seu sistema operativo ou por um administrador.
 identity-remove-cert-exception =
     .label = Remover exceção
     .accesskey = R
@@ -418,9 +419,12 @@ identity-description-insecure-login-forms = As credenciais que introduzir nesta 
 identity-description-weak-cipher-intro = A sua ligação a este site utiliza uma encriptação fraca e não é privada.
 identity-description-weak-cipher-risk = Outras pessoas podem ver a sua informação ou modificar o comportamento do site.
 identity-description-active-blocked = O { -brand-short-name } bloqueou partes desta página que não são seguras. <label data-l10n-name="link">Saber mais</label>
+identity-description-active-blocked2 = O { -brand-short-name } bloqueou partes desta página que não são seguras.
 identity-description-passive-loaded = A sua ligação não é privada e a informação que partilha com o site pode ser vista por outros.
 identity-description-passive-loaded-insecure = Este site contém conteúdo que não é seguro (tais como imagens). <label data-l10n-name="link">Saber mais</label>
 identity-description-passive-loaded-mixed = Embora o { -brand-short-name } tenha bloqueado algum conteúdo, ainda há conteúdo na página que não é seguro (tal como imagens). <label data-l10n-name="link">Saber mais</label>
+identity-description-passive-loaded-insecure2 = Este site contém conteúdo que não é seguro (tais como imagens).
+identity-description-passive-loaded-mixed2 = Embora o { -brand-short-name } tenha bloqueado algum conteúdo, ainda há conteúdo na página que não é seguro (tal como imagens).
 identity-description-active-loaded = Este site contém conteúdo que não é seguro (tal como scripts) e a sua ligação ao mesmo não é privada.
 identity-description-active-loaded-insecure = A informação que partilhar com este site pode ser vista por outros (tal como palavras-passe, mensagens, cartões de crédito, etc.).
 identity-learn-more =
@@ -667,9 +671,13 @@ reader-view-close-button =
     .aria-label = Fechar vista de leitura
 
 ## Picture-in-Picture urlbar button
+## Variables:
+##   $shortcut (String) - Keyboard shortcut to execute the command.
 
-picture-in-picture-urlbar-button =
-    .tooltiptext = Ativar vídeo em janela flutuante
+picture-in-picture-urlbar-button-open =
+    .tooltiptext = Abrir Imagem na Imagem ({ $shortcut })
+picture-in-picture-urlbar-button-close =
+    .tooltiptext = Fechar Imagem na Imagem ({ $shortcut })
 
 ## Full Screen and Pointer Lock UI
 

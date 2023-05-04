@@ -26,6 +26,8 @@ policy-Bookmarks = Направи забелешку у траци са забе
 policy-CaptivePortal = Омогући или онемогући подршку за каптивне портале.
 policy-CertificatesDescription = Додај сертификате или користи уграђене сертификате.
 policy-Cookies = Дозволи или забрани сајтовима да остављају колачиће.
+# Containers in this context is referring to container tabs in Firefox.
+policy-Containers = Подесите правила у вези са контејнерима.
 policy-DisabledCiphers = Онемогућите алгоритам шифровања.
 policy-DefaultDownloadDirectory = Поставите подразумевану фасциклу за преузимања.
 policy-DisableAppUpdate = Спречи ажурирање прегледача.
@@ -42,6 +44,7 @@ policy-DisableFormHistory = Не памти историју претражив�
 policy-DisablePrimaryPasswordCreation = Ако је тачно, главна лозинка се не може направити.
 policy-DisablePasswordReveal = Не дозволите приказивање лозинке у сачуваним подацима за пријаву.
 policy-DisablePocket = Онемогућава чување веб-страница у Pocket-у.
+policy-DisablePocket2 = Онемогућава чување веб-страница у { -pocket-brand-name }-у.
 policy-DisablePrivateBrowsing = Онемогући приватно прегледање.
 policy-DisableProfileImport = Онемогући наредбу у менију за увоз података из других прегледача.
 policy-DisableProfileRefresh = Онемогући дугме за освежавање програма { -brand-short-name } на страни about:support.

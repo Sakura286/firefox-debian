@@ -144,6 +144,8 @@ urlbar-tip-icon-description =
     .alt = Suggestion:
 urlbar-result-menu-button =
     .title = Aperir le menu
+urlbar-result-menu-button-feedback = Commentarios
+    .title = Aperir menu
 urlbar-result-menu-learn-more =
     .label = Pro saper plus
     .accesskey = s
@@ -162,7 +164,7 @@ urlbar-result-menu-tip-get-help =
 urlbar-search-tips-onboard = Scribe minus, trova plus: cerca con { $engineName } directemente in le barra de adresse.
 urlbar-search-tips-redirect-2 = Comencia tu recerca in le barra de adresse pro vider suggestiones de { $engineName } e de tu chronologia de navigation.
 # Make sure to match the name of the Search panel in settings.
-urlbar-search-tips-persist = Cercar justo deveniva plus simple. Prova a facer tu cerca plus specific ci in le barra de adresse. Pro monstrar le URL in vice, visita le quadro Cercar, in parametros.
+urlbar-search-tips-persist = Cercar ha devenite ancora plus simple. Tenta facer tu recerca plus specific ci in le barra de adresse. Pro monstrar le URL in vice, visita le pannello Recerca in le Parametros.
 # Prompts users to use the Urlbar when they are typing in the domain of a
 # search engine, e.g. google.com or amazon.com.
 urlbar-tabtosearch-onboard = Selige iste accesso directe pro trovar lo que tu cerca plus rapidemente.
@@ -410,6 +412,7 @@ identity-connection-not-secure-security-view = Tu non es connectite con securita
 identity-connection-verified = Tu es connectite con securitate a iste sito.
 identity-ev-owner-label = Certificato emittite a:
 identity-description-custom-root = Mozilla non recognosce iste emissor de certificatos. Illo poterea provenir de tu systema de operation, o forsan un administrator lo ha addite. <label data-l10n-name="link">Saper plus</label>
+identity-description-custom-root2 = Mozilla non recognosce iste emissor de certificatos. Illo poterea provenir de tu systema de operation, o forsan un administrator lo ha addite.
 identity-remove-cert-exception =
     .label = Remover le exception
     .accesskey = R
@@ -418,9 +421,12 @@ identity-description-insecure-login-forms = Le credentiales que tu insere sur is
 identity-description-weak-cipher-intro = Tu connexion a iste sito web usa cryptation debile e non es private.
 identity-description-weak-cipher-risk = Altere personas pote vider tu information o modificar le comportamento del sito web.
 identity-description-active-blocked = { -brand-short-name } ha blocate partes de iste pagina que non es secur. <label data-l10n-name="link">Saper plus</label>
+identity-description-active-blocked2 = { -brand-short-name } ha blocate partes de iste pagina que non es secur.
 identity-description-passive-loaded = Tu connexion non es private e informationes que tu insere sur iste sito poterea esser vidite per alteres.
 identity-description-passive-loaded-insecure = Iste sito web ha contento non secur (per exemplo, imagines). <label data-l10n-name="link">Saper plus</label>
 identity-description-passive-loaded-mixed = Ben que { -brand-short-name } ha blocate alcun contento, il ha ancora contento non secur sur le pagina (per exemplo, imagines). <label data-l10n-name="link">Saper plus</label>
+identity-description-passive-loaded-insecure2 = Iste sito web ha contento non secur (per exemplo, imagines).
+identity-description-passive-loaded-mixed2 = Ben que { -brand-short-name } ha blocate alcun contento, il ha ancora contento non secur sur le pagina (per exemplo, imagines).
 identity-description-active-loaded = Iste sito web ha contento non secur (per exemplo, scripts) e tu connexion a illo non es private.
 identity-description-active-loaded-insecure = Le informationes que tu insere sur iste sito poterea esser vidite per alteres (per exemplo, contrasignos, messages, cartas de credito, etc.).
 identity-learn-more =
@@ -664,9 +670,13 @@ reader-view-close-button =
     .aria-label = Clauder le vista de lectura
 
 ## Picture-in-Picture urlbar button
+## Variables:
+##   $shortcut (String) - Keyboard shortcut to execute the command.
 
-picture-in-picture-urlbar-button =
-    .tooltiptext = Activar/disactivar imagine-in-imagine
+picture-in-picture-urlbar-button-open =
+    .tooltiptext = Aperir Imagine annidate ({ $shortcut })
+picture-in-picture-urlbar-button-close =
+    .tooltiptext = Clauder Imagine annidate ({ $shortcut })
 
 ## Full Screen and Pointer Lock UI
 

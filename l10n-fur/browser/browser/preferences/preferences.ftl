@@ -743,6 +743,7 @@ prefs-sync-now =
 ## The list of things currently syncing.
 
 sync-currently-syncing-heading = In chest moment tu stâs sincronizant chescj elements:
+sync-syncing-across-devices-heading = Tu stâs sincronizant chescj elements su ducj i dispositîfs conetûts:
 sync-currently-syncing-bookmarks = Segnelibris
 sync-currently-syncing-history = Cronologjie
 sync-currently-syncing-tabs = Schedis viertis
@@ -771,6 +772,7 @@ sync-choose-what-to-sync-dialog3 =
     .buttonaccesskeyaccept = S
     .buttonlabelextra2 = Disconet…
     .buttonaccesskeyextra2 = D
+sync-choose-dialog-subtitle = Lis modifichis ae liste di elements di sincronizâ a vignaran rifletûts su ducj i tiei dispositîfs conetûts.
 sync-engine-bookmarks =
     .label = Segnelibris
     .accesskey = l
@@ -1228,6 +1230,63 @@ httpsonly-radio-enabled-pbm =
     .label = Abilite la modalitât Dome-HTTPS dome intai barcons privâts
 httpsonly-radio-disabled =
     .label = No sta abilitâ la modalitât Dome-HTTPS
+
+## DoH Section
+
+preferences-doh-header = DNS sore HTTPS
+preferences-doh-description = La risoluzion dai nons di domini (DNS) sore HTTPS e mande lis richiestis pai nons dai dominis midiant une conession cifrade, creant un DNS sigûr e fasint in mût che al sedi plui dificil par altris sogjets viodi i sîts che tu stâs par visitâ.
+# Variables:
+#   $status (string) - The status of the DoH connection
+preferences-doh-status = Stât: { $status }
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = Furnidôr: { $name }
+# This is displayed instead of $name in preferences-doh-resolver
+# when the DoH URL is not a valid URL
+preferences-doh-bad-url = URL no valit
+preferences-doh-steering-status = Daûr a doprâ il furnidôr locâl
+preferences-doh-status-active = Atîf
+preferences-doh-status-disabled = Disativât
+# Variables:
+#   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
+preferences-doh-status-not-active = No atîf ({ $reason })
+preferences-doh-group-message = Ative il DNS sigûr doprant:
+preferences-doh-expand-section =
+    .tooltiptext = Altris informazions
+preferences-doh-setting-default =
+    .label = Protezion predefinide
+    .accesskey = d
+preferences-doh-default-desc = { -brand-short-name } al decît cuant doprâ un DNS sigûr par protezi la tô riservatece.
+preferences-doh-default-detailed-desc-1 = Dopre un DNS sigur tes regjons dulà che al è disponibil
+preferences-doh-default-detailed-desc-2 = Dopre il to risolvidôr di DNS predefinît se al capite un probleme cul furnidôr di DNS sigûr
+preferences-doh-default-detailed-desc-3 = Dopre un furnidôr locâl, se pussibil
+preferences-doh-default-detailed-desc-4 = Disative se daûr di VPN o se a son atîfs controi parentâi o politichis di aziende
+preferences-doh-default-detailed-desc-5 = Disative se une rêt e domande a { -brand-short-name } di no doprâ un DNS sigûr
+preferences-doh-setting-enabled =
+    .label = Protezion aumentade
+    .accesskey = I
+preferences-doh-enabled-desc = Tu puedis decidi se doprâ un DNS sigûr e sielzi il furnidôr.
+preferences-doh-enabled-detailed-desc-1 = Dopre il furnidôr che tu âs sielt
+preferences-doh-enabled-detailed-desc-2 = Dopre il to risolvidôr di DNS predefinît dome se a vegnin fûr problemis cul DNS sigûr
+preferences-doh-setting-strict =
+    .label = Protezion massime
+    .accesskey = m
+preferences-doh-strict-desc = { -brand-short-name } al doprarà simpri un DNS sigûr. Tu viodarâs un avîs sui risis di sigurece prime di doprâ il to DNS di sisteme.
+preferences-doh-strict-detailed-desc-1 = Dopre dome il furnidôr che tu âs selezionât
+preferences-doh-strict-detailed-desc-2 = Vise simpri se il DNS sigûr nol è disponibil
+preferences-doh-strict-detailed-desc-3 = Se il DNS sigûr nol è disponibil i sîts no si cjariaran o no funzionaran ben
+preferences-doh-setting-off =
+    .label = Disativât
+    .accesskey = O
+preferences-doh-off-desc = Dopre il to risolvidôr DNS predefinît
+preferences-doh-checkbox-warn =
+    .label = Vise se une tierce part e impedìs di doprâ il DNS sigûr
+    .accesskey = W
+preferences-doh-select-resolver = Sielç il furnidôr:
+preferences-doh-exceptions-description = { -brand-short-name } nol doprarà il DNS sigûr su chescj sîts
+preferences-doh-manage-exceptions =
+    .label = Gjestìs ecezions…
+    .accesskey = x
 
 ## The following strings are used in the Download section of settings
 

@@ -90,6 +90,9 @@ extension-controlling-password-saving = <img data-l10n-name="icon"/> <strong>{ $
 # This string is shown to notify the user that their notifications permission
 # is being controlled by an extension.
 extension-controlling-web-notifications = <img data-l10n-name="icon"/> <strong>{ $name }</strong> tasamajij re runuk'ulem re'.
+# This string is shown to notify the user that Container Tabs
+# are being enabled by an extension.
+extension-controlling-privacy-containers = <img data-l10n-name="icon"/> <strong>{ $name }</strong> nik'atzin K'wayöl Ruwi' chi re.
 # This string is shown to notify the user that their content blocking "All Detected Trackers"
 # preferences are being controlled by an extension.
 extension-controlling-websites-content-blocking-all-trackers = <img data-l10n-name="icon"/> <strong>{ $name }</strong> tasamajij re runuk'ulem re'.
@@ -125,6 +128,10 @@ startup-restore-warn-on-quit =
     .label = Tiya' rutzijol toq yatel pa okik'amaya'l
 disable-extension =
     .label = Tichup ri K'amal
+preferences-data-migration-header = Ke'ajik'a' Rutzij Okik'amaya'l
+preferences-data-migration-button =
+    .label = Tijik' Tzij
+    .accesskey = j
 tabs-group-header = Taq ruwi'
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab mejaj pa taq ruwi' pa k'ak'a' kokisaxik kicholajem
@@ -132,6 +139,17 @@ ctrl-tab-recently-used-order =
 open-new-link-as-tabs =
     .label = Kejaq taq ximonel pa taq ruwi' pa ruk'exel kik'in k'ak'a' taq tzuwäch
     .accesskey = z
+confirm-on-close-multiple-tabs =
+    .label = Nab'ey tijikib'äx toq yetz'apïx jalajöj taq ruwi'
+    .accesskey = j
+# This string is used for the confirm before quitting preference.
+# Variables:
+#   $quitKey (string) - the quit keyboard shortcut, and formatted
+#                       in the same manner as it would appear,
+#                       for example, in the File menu.
+confirm-on-quit-with-key =
+    .label = Nab'ey tijikib'äx richin nel rik'in { $quitKey }
+    .accesskey = b
 warn-on-open-many-tabs =
     .label = Taya' pe rutzijol we { -brand-short-name } yalan eqal xtisamäj toq xkerujäq k'ïy taq ruwi'
     .accesskey = e
@@ -343,6 +361,7 @@ applications-use-os-default-label =
 
 ##
 
+applications-handle-new-file-types-description = ¿Achike k'o chi nub'än { -brand-short-name } rik'in ch'aqa' chik yakb'äl?
 applications-save-for-new-types =
     .label = Tiyak yakb'äl
     .accesskey = y
@@ -378,6 +397,9 @@ update-application-background-enabled =
 update-application-warning-cross-user-setting = Re runuk'ulem re' xtisamajïx pa ronojel taq rub'i' kitaqoya'l Windows chuqa' ri taq ruwäch rub'i' { -brand-short-name } rik'in rokisaxik re ruyakoj { -brand-short-name }.
 update-application-use-service =
     .label = Tokisäx jun samaj pa ruka'n b'ey richin yeyak ri taq k'exoj ruwäch
+    .accesskey = r
+update-application-suppress-prompts =
+    .label = Tik'ut jub'a' taq rutzijol richin k'exoj
     .accesskey = r
 update-setting-write-failure-title2 = Xsach toq xyak ri Ruk'exoj taq runuk'ulem
 # Variables:
@@ -424,6 +446,9 @@ browsing-use-autoscroll =
 browsing-use-smooth-scrolling =
     .label = Tokisäx jeb'ël q'axanïk
     .accesskey = e
+browsing-gtk-use-non-overlay-scrollbars =
+    .label = Jantape' tik'ut ri ruche'el silonem
+    .accesskey = k
 browsing-use-onscreen-keyboard =
     .label = Tik'ut pe ri na'onel pitzb'äl toq xtik'atzin
     .accesskey = p
@@ -786,6 +811,8 @@ forms-breach-alerts =
     .label = Kek'ut pe rutzijol taq k'ayewal chi kij ewan taq tzij kichin tz'ilan ajk'amaya'l ruxaq.
     .accesskey = n
 forms-breach-alerts-learn-more-link = Tetamäx ch'aqa' chik
+relay-integration =
+    .label = Titzij { -relay-brand-name } pa ri runuk'samajel ewan taq rutzij { -brand-short-name }
 relay-integration-learn-more-link = Tetamäx ch'aqa' chik
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =
@@ -816,6 +843,7 @@ forms-master-pw-fips-desc = Xsach toq Nijal ri Ewan Tzij
 forms-windows-sso =
     .label = Xa xe tiya' q'ij chi re jun rutikirib'al rumolojri'ïl Windows pa Microsoft, retal samaj chuqa' tijob'äl.
 forms-windows-sso-learn-more-link = Tetamäx ch'aqa' chik
+forms-windows-sso-desc = Kenuk'samajïx taq rub'i' taqoya'l pa runuk'ulem okisaxel
 
 ## OS Authentication dialog
 
@@ -896,6 +924,8 @@ sitedata-option-block-cross-site-trackers =
     .label = Kojqanela' xoch'in taq ruxaq
 sitedata-option-block-cross-site-tracking-cookies =
     .label = kikuki kojqanik xoch'in taq ruxaq
+sitedata-option-block-cross-site-cookies =
+    .label = Taq kikuki kojqanem xoch'in taq ruxaq chuqa' kijech'unik ch'aqa' chik taq kikuki xoch'in taq ruxaq.
 sitedata-option-block-unvisited =
     .label = Taq kuki man etz'eton ta ajkamaya'l taq ruxaq
 sitedata-option-block-all-third-party =
@@ -1163,6 +1193,42 @@ httpsonly-radio-enabled-pbm =
     .label = Titzij HTTPS-Only B'anikil xa xe pa jun ichinan taq tzuwäch
 httpsonly-radio-disabled =
     .label = Man titzij HTTPS-Only B'anikil
+
+## DoH Section
+
+preferences-doh-header = DNS chi rij HTTPS
+# Variables:
+#   $status (string) - The status of the DoH connection
+preferences-doh-status = B'anikil: { $status }
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = Ya'öl samaj: { $name }
+# This is displayed instead of $name in preferences-doh-resolver
+# when the DoH URL is not a valid URL
+preferences-doh-bad-url = Me'okel URL
+preferences-doh-steering-status = Nokisäx jun ya'öl samaj ajwawe'
+preferences-doh-status-active = Tzijïl
+preferences-doh-status-disabled = Tichup
+# Variables:
+#   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
+preferences-doh-status-not-active = Man tzijïlta ({ $reason })
+preferences-doh-group-message = Tatzij ri jikïl DNS rik'in rokisaxik:
+preferences-doh-expand-section =
+    .tooltiptext = Ch'aqa' chik rutzijol
+preferences-doh-setting-default =
+    .label = Chajinïk K'o Wi
+    .accesskey = a
+preferences-doh-enabled-detailed-desc-1 = Tawokisaj ri ya'öl samaj xacha'
+preferences-doh-strict-detailed-desc-1 = Xa xe tawokisaj ri ya'öl samaj xacha'
+preferences-doh-setting-off =
+    .label = Tichup
+    .accesskey = u
+preferences-doh-off-desc = Tawokisaj ri ruchojmirisaxel DNS k'o wi
+preferences-doh-select-resolver = Ticha' ya'öl samaj:
+preferences-doh-exceptions-description = { -brand-short-name } man xtrokisaj ta jikïl DNS pa re taq ruxaq re'
+preferences-doh-manage-exceptions =
+    .label = Kenuk'samajïx taq Man Relik Ta...
+    .accesskey = R
 
 ## The following strings are used in the Download section of settings
 

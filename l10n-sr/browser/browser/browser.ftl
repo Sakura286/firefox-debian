@@ -144,6 +144,8 @@ urlbar-tip-icon-description =
     .alt = Савет:
 urlbar-result-menu-button =
     .title = Отвори мени
+urlbar-result-menu-button-feedback = Повратне информације
+    .title = Отвори мени
 urlbar-result-menu-learn-more =
     .label = Сазнајте више
     .accesskey = С
@@ -423,6 +425,7 @@ identity-connection-not-secure-security-view = Веза са овим сајто
 identity-connection-verified = Веза са овим сајтом је безбедна.
 identity-ev-owner-label = Сертификат издан за:
 identity-description-custom-root = Mozilla не препознаје издавача овог сертификата. Можда је додат из вашег оперативног система или од стране администратора. <label data-l10n-name="link">Сазнајте више</label>
+identity-description-custom-root2 = Mozilla не препознаје издавача овог сертификата. Можда је додат из вашег оперативног система или од стране администратора.
 identity-remove-cert-exception =
     .label = Уклони изузетак
     .accesskey = У
@@ -431,9 +434,12 @@ identity-description-insecure-login-forms = Информације за приј
 identity-description-weak-cipher-intro = Веза са овим сајтом користи слабо шифровање и није приватна.
 identity-description-weak-cipher-risk = Друге особе могу да виде ваше информације или да модификују понашање веб сајта.
 identity-description-active-blocked = { -brand-short-name } је лоцирао делове сајта који нису сигурни. <label data-l10n-name="link">Сазнајте више</label>
+identity-description-active-blocked2 = { -brand-short-name } је лоцирао делове сајта који нису сигурни.
 identity-description-passive-loaded = Веза са овим сајтом није приватна и информације које делите са њим могу видети други.
 identity-description-passive-loaded-insecure = Сајт садржи садржај који није безбедан (као што су слике). <label data-l10n-name="link">Сазнајте више</label>
 identity-description-passive-loaded-mixed = Иако је { -brand-short-name } блокирао неки садржај, још увек има садржаја на странци који није безбедан (као што су слике). <label data-l10n-name="link">Сазнајте више</label>
+identity-description-passive-loaded-insecure2 = Сајт садржи садржај који није безбедан (као што су слике).
+identity-description-passive-loaded-mixed2 = Иако је { -brand-short-name } блокирао неки садржај, још увек има садржаја на странци који није безбедан (као што су слике).
 identity-description-active-loaded = Овај сајт има садржај који није безбедан (попут скрипти) и веза са њим није приватна.
 identity-description-active-loaded-insecure = Информације које делите могу бити виђене од стране осталих (као што су лозинке, поруке, кредитне картице, итд.).
 identity-learn-more =
@@ -683,7 +689,13 @@ reader-view-close-button =
     .aria-label = Затвори приказ читача
 
 ## Picture-in-Picture urlbar button
+## Variables:
+##   $shortcut (String) - Keyboard shortcut to execute the command.
 
+picture-in-picture-urlbar-button-open =
+    .tooltiptext = Отвори слика у слици ({ $shortcut })
+picture-in-picture-urlbar-button-close =
+    .tooltiptext = Затвори слика у слици ({ $shortcut })
 
 ## Full Screen and Pointer Lock UI
 

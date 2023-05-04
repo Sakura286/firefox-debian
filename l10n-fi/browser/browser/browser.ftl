@@ -144,6 +144,8 @@ urlbar-tip-icon-description =
     .alt = Vinkki:
 urlbar-result-menu-button =
     .title = Avaa valikko
+urlbar-result-menu-button-feedback = Palaute
+    .title = Avaa valikko
 urlbar-result-menu-learn-more =
     .label = Lue lisää
     .accesskey = L
@@ -318,6 +320,7 @@ quickactions-private2 = Avaa yksityinen ikkuna
 quickactions-cmd-private = yksityinen selaus
 # Opens a SUMO article explaining how to refresh
 quickactions-refresh = Palauta { -brand-short-name } uudenveroiseksi
+quickactions-cmd-refresh = päivitä
 # Restarts the browser
 quickactions-restart = Käynnistä { -brand-short-name } uudelleen
 quickactions-cmd-restart = käynnistä uudelleen
@@ -409,6 +412,7 @@ identity-connection-not-secure-security-view = Yhteytesi tähän sivustoon ei ol
 identity-connection-verified = Yhteytesi tähän sivustoon on suojattu.
 identity-ev-owner-label = Varmenne myönnetty taholle:
 identity-description-custom-root = Mozilla ei tunnista tämän varmenteen myöntäjää. Se on voitu lisätä käyttöjärjestelmästä tai järjestelmänvalvojan toimesta. <label data-l10n-name="link">Lue lisää</label>
+identity-description-custom-root2 = Mozilla ei tunnista tämän varmenteen myöntäjää. Se on voitu lisätä käyttöjärjestelmästä tai järjestelmänvalvojan toimesta.
 identity-remove-cert-exception =
     .label = Poista poikkeus
     .accesskey = s
@@ -417,9 +421,12 @@ identity-description-insecure-login-forms = Kirjautumistiedot, jotka kirjoitat t
 identity-description-weak-cipher-intro = Yhteytesi verkkosivustoon käyttää heikkoa salausta eikä sen takia ole yksityinen.
 identity-description-weak-cipher-risk = Sivullisten on mahdollista tarkastella antamiasi tietoja tai vaikuttaa sivuston toimintaan.
 identity-description-active-blocked = { -brand-short-name } on estänyt suojaamattoman sisällön näyttämisen. <label data-l10n-name="link">Lue lisää</label>
+identity-description-active-blocked2 = { -brand-short-name } on estänyt suojaamattoman sisällön näyttämisen.
 identity-description-passive-loaded = Yhteytesi verkkosivustoon ei ole yksityinen ja sivullisten on mahdollista tarkastella tietoja, joita lähetät sivustolle.
 identity-description-passive-loaded-insecure = Tällä sivulla on suojaamatonta sisältöä (kuten kuvia). <label data-l10n-name="link">Lue lisää</label>
 identity-description-passive-loaded-mixed = Vaikka { -brand-short-name } on osittain estänyt suojaamattoman sisällön, osa näkyvästä sisällöstä on edelleen suojaamatonta (kuten kuvat). <label data-l10n-name="link">Lue lisää</label>
+identity-description-passive-loaded-insecure2 = Tällä sivulla on suojaamatonta sisältöä (kuten kuvia).
+identity-description-passive-loaded-mixed2 = Vaikka { -brand-short-name } on osittain estänyt suojaamattoman sisällön, osa näkyvästä sisällöstä on edelleen suojaamatonta (kuten kuvat).
 identity-description-active-loaded = Tällä sivulla on suojaamatonta sisältöä (kuten komentosarjoja) eikä yhteytesi sivustoon ei ole yksityinen.
 identity-description-active-loaded-insecure = Sivullisten on mahdollista tarkastella antamiasi tietoja (esim. salasanoja, viestejä, luottokorttitietoja).
 identity-learn-more =
@@ -663,9 +670,13 @@ reader-view-close-button =
     .aria-label = Sulje lukunäkymä
 
 ## Picture-in-Picture urlbar button
+## Variables:
+##   $shortcut (String) - Keyboard shortcut to execute the command.
 
-picture-in-picture-urlbar-button =
-    .tooltiptext = Kuva kuvassa päällä/pois
+picture-in-picture-urlbar-button-open =
+    .tooltiptext = Avaa kuva kuvassa ({ $shortcut })
+picture-in-picture-urlbar-button-close =
+    .tooltiptext = Sulje kuva kuvassa ({ $shortcut })
 
 ## Full Screen and Pointer Lock UI
 

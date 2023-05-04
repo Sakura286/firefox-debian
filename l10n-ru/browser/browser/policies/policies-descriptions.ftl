@@ -26,6 +26,8 @@ policy-Bookmarks = Создаёт закладки в панели заклад�
 policy-CaptivePortal = Включает или отключает поддержку перехватывающего портала.
 policy-CertificatesDescription = Добавляет сертификаты или использует встроенные сертификаты.
 policy-Cookies = Разрешает или запрещает веб-сайтам устанавливать куки.
+# Containers in this context is referring to container tabs in Firefox.
+policy-Containers = Устанавливает политики, связанные с контейнерами.
 policy-DisabledCiphers = Отключает шифры.
 policy-DefaultDownloadDirectory = Устанавливает каталог для загрузок по умолчанию.
 policy-DisableAppUpdate = Запрещает обновление браузера.
@@ -42,6 +44,7 @@ policy-DisableFormHistory = Отключает запоминание истор
 policy-DisablePrimaryPasswordCreation = Не позволяет устанавливать основной пароль, если установлено значение true.
 policy-DisablePasswordReveal = Не позволяет просматривать пароли у сохранённых логинов.
 policy-DisablePocket = Отключает сохранение страниц в Pocket.
+policy-DisablePocket2 = Отключает сохранение страниц в { -pocket-brand-name }.
 policy-DisablePrivateBrowsing = Отключает приватный режим.
 policy-DisableProfileImport = Отключает команду меню для импорта данных из другого браузера.
 policy-DisableProfileRefresh = Отключает кнопку Обновить { -brand-short-name } на странице about:support.
@@ -113,6 +116,8 @@ policy-SearchEngines = Настраивает параметры поисков�
 policy-SearchSuggestEnabled = Включает или отключает поисковые предложения.
 # For more information, see https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS/PKCS11/Module_Installation
 policy-SecurityDevices = Устанавливает модули PKCS #11.
+# For more information, see https://wikipedia.org/wiki/PKCS_11
+policy-SecurityDevices2 = Добавляет или удаляет модули PKCS #11.
 policy-ShowHomeButton = Включает кнопку «Домой» на панели инструментов.
 policy-SSLVersionMax = Устанавливает максимальную версию SSL.
 policy-SSLVersionMin = Устанавливает минимальную версию SSL.

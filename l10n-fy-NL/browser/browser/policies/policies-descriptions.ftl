@@ -26,6 +26,8 @@ policy-Bookmarks = Blêdwizers meitsje yn de Blêdwizerakbalke, it menu Blêdwiz
 policy-CaptivePortal = Stipe foar hotspot-oanmeldingsside ynskeakelje of útskeakelje.
 policy-CertificatesDescription = Sertifikaten tafoegje of ynboude sertifikaten brûke.
 policy-Cookies = Tastean of wegerje dat websites cookies ynstelle.
+# Containers in this context is referring to container tabs in Firefox.
+policy-Containers = Belied oangeande konteners ynstelle.
 policy-DisabledCiphers = Kodearringssuites útskeakelje.
 policy-DefaultDownloadDirectory = Standert downloadmap ynstellen
 policy-DisableAppUpdate = Foarkomme dat de browser fernijd wurdt.
@@ -42,6 +44,7 @@ policy-DisableFormHistory = Gjin syk- en formulierskiednis ûnthâlde.
 policy-DisablePrimaryPasswordCreation = Wannear true, kin gjin haadwachtwurd oanmakke wurde.
 policy-DisablePasswordReveal = Net tastean dat wachtwurden te sjen binne yn bewarre oanmeldingen.
 policy-DisablePocket = De funksje foar it bewarjen fan websiden nei Pocket útskeakelje.
+policy-DisablePocket2 = De funksje foar it bewarjen fan websiden nei { -pocket-brand-name } útskeakelje.
 policy-DisablePrivateBrowsing = Priveenavigaasje útskeakelje.
 policy-DisableProfileImport = De menuopdracht foar it ymportearjen fan gegevens fan in oare browser út útskeakelje.
 policy-DisableProfileRefresh = De knop { -brand-short-name } opfrisse yn de about:support-side útskeakelje.

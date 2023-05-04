@@ -212,7 +212,7 @@ menu-history-clear-recent-history =
 menu-history-synced-tabs =
     .label = Schedis sincronizadis
 menu-history-restore-last-session =
-    .label = Ripristine la session precedente
+    .label = Ripristine la session di prime
 menu-history-hidden-tabs =
     .label = Schedis platadis
 menu-history-undo-menu =
@@ -330,6 +330,9 @@ menu-help-enter-troubleshoot-mode2 =
 menu-help-exit-troubleshoot-mode =
     .label = Distude modalitât risoluzion problemis
     .accesskey = m
+menu-help-switch-device =
+    .label = Passaç suntun gnûf dispositîf
+    .accesskey = N
 # Label of the Help menu item. Either this or
 # menu-help-notdeceptive is shown.
 menu-help-report-deceptive-site =

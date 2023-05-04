@@ -179,6 +179,8 @@ spotlight-pin-secondary-button = Wakami mani
 ## The button labels are fitted into narrow fixed-width buttons by
 ## Windows and therefore must be as narrow as possible.
 
+mr2022-background-update-toast-title = K'ak'a' { -brand-short-name }. Yalan ichinan. Jub'a' ojqanela'. Majun rojqan.
+mr2022-background-update-toast-text = Tatojtob'ej ri k'ak'a' { -brand-short-name }, k'exon rik'in ri nïm chajixïk chuwäch ojqanem k'o wakami.
 # This button label will be fitted into a narrow fixed-width button by
 # Windows. Try to not exceed the width of the English text (compare it
 # using a variable font like Arial): the button can only fit 1-2
@@ -197,10 +199,13 @@ firefoxview-cfr-primarybutton = Tatojtob'ej
 firefoxview-cfr-secondarybutton = Wakami mani
     .accesskey = n
 firefoxview-cfr-header-v2 = Tasamajij el akuchi' xya' wi kan
+firefoxview-cfr-body-v2 = Kekakolo' ri tz'apin taq ruwi' chuqa' katok chi kipam ri okisaxel pa { -firefoxview-brand-name }.
 
 ## Firefox View Spotlight
 
 firefoxview-spotlight-promo-title = Taq'ejelaj { -firefoxview-brand-name }
+# “Poof” refers to the expression to convey when something or someone suddenly disappears, or in this case, reappears. For example, “Poof, it’s gone.”
+firefoxview-spotlight-promo-subtitle = ¿La nawajo' ri jaqon ruwi' pan awoyonib'al? Tachapa'. ¿La nik'atzin ri ruxaq k'a b'a' tatz'ët? Xtzolin rik'in { -firefoxview-brand-name }.
 firefoxview-spotlight-promo-primarybutton = Tatz'eta' rub'eyal nisamäj
 firefoxview-spotlight-promo-secondarybutton = Tik'o'
 
@@ -208,26 +213,15 @@ firefoxview-spotlight-promo-secondarybutton = Tik'o'
 
 colorways-cfr-primarybutton = Ticha' tunun b'onil
     .accesskey = c
+colorways-cfr-header-28days = Ri rub'onil Independent Voice xtik'is ruq'ijul ri 16 ruq'ij nab'ey ik'
+colorways-cfr-header-14days = Ri rub'onil Independent Voice xtik'is ruq'ijul pa ka'i' wuqq'ij
+colorways-cfr-header-7days = Ri rub'onil Independent Voice xtik'is ruq'ijul re wuqq'ij re'
+colorways-cfr-header-today = Ri rub'onil Independent Voice xtik'is ruq'ijul wakami
 
 ## Cookie Banner Handling CFR
 
-# Alternate headline for localization: "See fewer cookie requests"
-cfr-cookiebanner-header = Xek'is ri taq kib'aner koki!
-cfr-cookiebanner-accept-button-v2 = Kexutüx taq k'utuj
-    .accesskey = x
-cfr-cookiebanner-reject-button = Wakami mani
-    .accesskey = n
-cfr-cookiebanner-header-variant-1 = Ketz'et jub'a' elenel taq kuki
-cfr-cookiebanner-body-variant-1 = Tiya' q'ij chi ri { -brand-short-name } pa ruyonil tutzolij kitzij ri elenel taq kuki richin majun nimejo' ri awokem pa k'amaya'l.{ -brand-short-name } xkeruxutuj ronojel ri taq taqoj xkekik'utuj we k'amonel.
-cfr-cookiebanner-accept-button-variant-1 = Kexutüx elenel taq tzuwäch
-    .accesskey = x
-cfr-cookiebanner-reject-button-variant-1 = Mani matyox
-    .accesskey = n
-cfr-cookiebanner-header-variant-2 = Kech'utinirisäx kitzijol kuki
-cfr-cookiebanner-accept-button-variant-2 = Tiya' q'ij
-    .accesskey = y
-cfr-cookiebanner-reject-button-variant-2 = Wakami mani
-    .accesskey = n
+cfr-cbh-header = ¿La niya' q'ij chi ri { -brand-short-name } keruxutuj kitzijol taq kuki?
+cfr-cbh-body = { -brand-short-name } nitikïr yeruxutuj pa ruyonil k\'ïy kik\'utuxik taq kuki.
 cfr-cbh-confirm-button = Kexutüx kitzijol kuki
     .accesskey = x
 cfr-cbh-dismiss-button = Wakami mani
@@ -237,6 +231,9 @@ cfr-cbh-dismiss-button = Wakami mani
 
 july-jam-headline = Röj yatqachajij
 july-jam-set-default-primary = Kejaq taq nuximöy rik'in { -brand-short-name }
+fox-doodle-pin-headline = Ütz apetik jumul chik
+fox-doodle-pin-primary = Kejaq taq nuximöy rik'in { -brand-short-name }
+fox-doodle-pin-secondary = Wakami mani
 
 ## These strings are used in the Set Firefox as Default PDF Handler for Existing Users experiment
 

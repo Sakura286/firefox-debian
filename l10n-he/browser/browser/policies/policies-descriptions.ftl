@@ -26,6 +26,8 @@ policy-Bookmarks = יצירת סימניות בסרגל הסימניות, תפר
 policy-CaptivePortal = הפעלה או השבתה של תמיכה ב־Captive Portal.
 policy-CertificatesDescription = הוספת אישורים או שימוש באישורים מובנים.
 policy-Cookies = לאשר או לסרב להגדרת עוגיות מאתרים.
+# Containers in this context is referring to container tabs in Firefox.
+policy-Containers = הגדרת מדיניות הקשורה למגירות לשוניות.
 policy-DisabledCiphers = השבתת צפנים.
 policy-DefaultDownloadDirectory = הגדרת תיקיית ההורדות ברירת המחדל.
 policy-DisableAppUpdate = מניעת עדכון הדפדפן.
@@ -42,6 +44,7 @@ policy-DisableFormHistory = לא לזכור היסטוריית חיפוש וטפ
 policy-DisablePrimaryPasswordCreation = אם true, לא ניתן ליצור ססמה ראשית.
 policy-DisablePasswordReveal = לא לאפשר לחשוף ססמאות בכניסות השמורות.
 policy-DisablePocket = השבתת התכונה לשמירת דפי אינטרנט ב־Pocket.
+policy-DisablePocket2 = השבתת התכונה לשמירת דפי אינטרנט ב־{ -pocket-brand-name }.
 policy-DisablePrivateBrowsing = השבתת גלישה פרטית.
 policy-DisableProfileImport = השבתת פקודת התפריט לייבוא נתונים מדפדפן אחר.
 policy-DisableProfileRefresh = השבתת הכפתור 'רענון { -brand-short-name }' בעמוד about:support.
@@ -111,6 +114,8 @@ policy-SearchEngines = הגדרת תצורת מנועי החיפוש. מדיני
 policy-SearchSuggestEnabled = הפעלה או השבתה של הצעות חיפוש.
 # For more information, see https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS/PKCS11/Module_Installation
 policy-SecurityDevices = התקנת מודולי PKCS #11.
+# For more information, see https://wikipedia.org/wiki/PKCS_11
+policy-SecurityDevices2 = הוספה או מחיקת מודולי PKCS #11.
 policy-ShowHomeButton = הצגת כפתור הבית בסרגל הכלים.
 policy-SSLVersionMax = הגדרת גרסת ה־SSL המקסימלית.
 policy-SSLVersionMin = הגדרת גרסת ה־SSL המינימלית.

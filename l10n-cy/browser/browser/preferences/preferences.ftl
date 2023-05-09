@@ -537,7 +537,7 @@ home-mode-choice-default =
 home-mode-choice-default-fx =
     .label = { -firefox-home-brand-name } (Rhagosodedig)
 home-mode-choice-custom =
-    .label = URLau Cyfaddas...
+    .label = URLau Cyfaddasu...
 home-mode-choice-blank =
     .label = Tudalen Wag
 home-homepage-custom-url =
@@ -759,6 +759,7 @@ prefs-sync-now =
 ## The list of things currently syncing.
 
 sync-currently-syncing-heading = Rydych wrthi'n cydweddu'r eitemau hyn:
+sync-syncing-across-devices-heading = Rydych yn cydweddu'r eitemau hyn i'ch holl ddyfeisiau cysylltiedig:
 sync-currently-syncing-bookmarks = Nodau Tudalen
 sync-currently-syncing-history = Hanes
 sync-currently-syncing-tabs = Tabiau ar agor
@@ -787,6 +788,7 @@ sync-choose-what-to-sync-dialog3 =
     .buttonaccesskeyaccept = N
     .buttonlabelextra2 = Datgysylltu…
     .buttonaccesskeyextra2 = D
+sync-choose-dialog-subtitle = Bydd y newidiadau i'r rhestr o eitemau i'w cydweddu'n i'w gweld ar eich holl ddyfeisiau cysylltiedig.
 sync-engine-bookmarks =
     .label = Nodau Tudalen
     .accesskey = T
@@ -1244,6 +1246,63 @@ httpsonly-radio-enabled-pbm =
     .label = Galluogi Modd HTTPS-yn-Unig mewn ffenestri preifat yn unig
 httpsonly-radio-disabled =
     .label = Peidio â galluogi Modd HTTPS-yn-Unig
+
+## DoH Section
+
+preferences-doh-header = DNS dros HTTPS
+preferences-doh-description = Mae System Enw Parth (DNS) dros HTTPS yn anfon eich cais am enw parth trwy gysylltiad wedi'i amgryptio, gan greu DNS diogel a'i gwneud hi'n anoddach i eraill weld pa wefan rydych chi ar fin mynd iddi.
+# Variables:
+#   $status (string) - The status of the DoH connection
+preferences-doh-status = Statws: { $status }
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = Darparwr: { $name }
+# This is displayed instead of $name in preferences-doh-resolver
+# when the DoH URL is not a valid URL
+preferences-doh-bad-url = URL annilys
+preferences-doh-steering-status = Yn defnyddio darparwr lleol
+preferences-doh-status-active = Gweithredol
+preferences-doh-status-disabled = Diffodd
+# Variables:
+#   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
+preferences-doh-status-not-active = Ddim yn weithredol ( { $reason } )
+preferences-doh-group-message = Galluogi DNS diogel gan ddefnyddio:
+preferences-doh-expand-section =
+    .tooltiptext = Rhagor o wybodaeth
+preferences-doh-setting-default =
+    .label = Diogelu Rhagosodedig
+    .accesskey = D
+preferences-doh-default-desc = Mae { -brand-short-name } yn penderfynu pryd i ddefnyddio DNS diogel i ddiogelu eich preifatrwydd.
+preferences-doh-default-detailed-desc-1 = Defnyddio DNS diogel mewn ardaloedd lle mae ar gael
+preferences-doh-default-detailed-desc-2 = Defnyddio'ch datrysiad DNS rhagosodedig os oes problem gyda'r darparwr DNS diogel
+preferences-doh-default-detailed-desc-3 = Defnyddio darparwr lleol, os yn bosibl
+preferences-doh-default-detailed-desc-4 = Diffodd pan fydd VPN, rheolaeth rhieni, neu bolisïau menter yn weithredol
+preferences-doh-default-detailed-desc-5 = Diffodd pan fydd rhwydwaith yn dweud wrth { -brand-short-name } na ddylai ddefnyddio DNS diogel
+preferences-doh-setting-enabled =
+    .label = Rhagor o Ddiogelwch
+    .accesskey = R
+preferences-doh-enabled-desc = Chi sy'n rheoli pryd i ddefnyddio DNS diogel a dewis eich darparwr.
+preferences-doh-enabled-detailed-desc-1 = Defnyddiwch y darparwr rydych chi'n ei ddewis
+preferences-doh-enabled-detailed-desc-2 = Defnyddio'ch datrysiad DNS rhagosodedig dim ond os oes problem gyda DNS diogel
+preferences-doh-setting-strict =
+    .label = Y Diogelwch Eithaf
+    .accesskey = Y
+preferences-doh-strict-desc = Bydd { -brand-short-name } bob tro'n defnyddio DNS diogel. Fe welwch rybudd risg diogelwch cyn i ni ddefnyddio DNS eich system.
+preferences-doh-strict-detailed-desc-1 = Defnyddio dim ond y darparwr rydych chi'n ei ddewis
+preferences-doh-strict-detailed-desc-2 = Rhybuddio bob tro os nad yw DNS diogel ar gael
+preferences-doh-strict-detailed-desc-3 = Os nad yw DNS diogel ar gael ni fydd gwefannau'n llwytho nac yn gweithio'n iawn
+preferences-doh-setting-off =
+    .label = Diffodd
+    .accesskey = D
+preferences-doh-off-desc = Defnyddio'ch datrysydd DNS rhagosodedig
+preferences-doh-checkbox-warn =
+    .label = Rhybuddio os yw trydydd parti yn atal DNS diogel yn weithredol
+    .accesskey = a
+preferences-doh-select-resolver = Dewis darparwr:
+preferences-doh-exceptions-description = Ni fydd { -brand-short-name } yn defnyddio DNS diogel ar y gwefannau hyn
+preferences-doh-manage-exceptions =
+    .label = Rheoli Eithriadau…
+    .accesskey = E
 
 ## The following strings are used in the Download section of settings
 

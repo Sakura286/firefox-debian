@@ -26,6 +26,8 @@ policy-Bookmarks = Бетбелгілерді Бетбелгілер панел�
 policy-CaptivePortal = Ұстайтын портаға қолдауды іске қосу немесе сөндіру.
 policy-CertificatesDescription = Сертификаттарды қосу немесе құрамындағы сертификаттарды пайдалану.
 policy-Cookies = Веб-сайттарға cookies файлдарын орнатуды рұқсат ету немесе тыйым салу.
+# Containers in this context is referring to container tabs in Firefox.
+policy-Containers = Контейнерлерге қатысты саясаттарды орнату.
 policy-DisabledCiphers = Шифрлерді сөндіру.
 policy-DefaultDownloadDirectory = Негізгі жүктеп алулар бумасын орнату.
 policy-DisableAppUpdate = Браузерге жаңартылуға тыйым салу.
@@ -42,6 +44,7 @@ policy-DisableFormHistory = Іздеу және формалар тарихын 
 policy-DisablePrimaryPasswordCreation = Мәні true болса, басты парольді орнату мүмкін болмайды.
 policy-DisablePasswordReveal = Сақталған логиндерде парольдердің ашылуына жол бермеу.
 policy-DisablePocket = Веб-парақтары Pocket-ке сақтау мүмкіндігін сөндіру.
+policy-DisablePocket2 = Веб-парақтары { -pocket-brand-name }-ке сақтау мүмкіндігін сөндіру.
 policy-DisablePrivateBrowsing = Жекелік шолуды сөндіру
 policy-DisableProfileImport = Басқа браузерден деректерді импорттау мәзір командасын сөндіру.
 policy-DisableProfileRefresh = about:support бетінде { -brand-short-name } жаңғырту батырмасын сөндіру.

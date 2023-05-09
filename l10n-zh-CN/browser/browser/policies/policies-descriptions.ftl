@@ -26,6 +26,8 @@ policy-Bookmarks = 在书签工具栏，书签菜单或特定文件夹中创建�
 policy-CaptivePortal = 启用或禁用强制门户支持。
 policy-CertificatesDescription = 添加证书或使用内置的证书。
 policy-Cookies = 允许或拒绝网站设置 Cookie。
+# Containers in this context is referring to container tabs in Firefox.
+policy-Containers = 设置身份标签页相关策略。
 policy-DisabledCiphers = 禁用加密算法。
 policy-DefaultDownloadDirectory = 设置默认下载目录。
 policy-DisableAppUpdate = 阻止浏览器更新。
@@ -42,6 +44,7 @@ policy-DisableFormHistory = 不要记住搜索和表单的历史记录。
 policy-DisablePrimaryPasswordCreation = 若为 true，将无法创建主密码。
 policy-DisablePasswordReveal = 阻止密码在列表中明文显示
 policy-DisablePocket = 禁用保存网页到 Pocket 的功能。
+policy-DisablePocket2 = 禁用保存网页到 { -pocket-brand-name } 的功能。
 policy-DisablePrivateBrowsing = 禁用隐私浏览功能。
 policy-DisableProfileImport = 禁用自其他浏览器导入数据的菜单命令。
 policy-DisableProfileRefresh = 禁用 about:support 页面中的“翻新 { -brand-short-name }”按钮。
@@ -113,6 +116,8 @@ policy-SearchEngines = 配置搜索引擎设置。此策略仅适用于延长支
 policy-SearchSuggestEnabled = 启用或禁用搜索建议。
 # For more information, see https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS/PKCS11/Module_Installation
 policy-SecurityDevices = 安装 PKCS #11 模块。
+# For more information, see https://wikipedia.org/wiki/PKCS_11
+policy-SecurityDevices2 = 添加或删除 PKCS #11 模块。
 policy-ShowHomeButton = 在工具栏显示“主页”按钮
 policy-SSLVersionMax = 设置最高 SSL 版本。
 policy-SSLVersionMin = 设置最低 SSL 版本。

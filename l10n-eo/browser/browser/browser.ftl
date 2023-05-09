@@ -144,6 +144,8 @@ urlbar-tip-icon-description =
     .alt = Konsileto:
 urlbar-result-menu-button =
     .title = Malfermi menuon
+urlbar-result-menu-button-feedback = Komentoj
+    .title = Malfermi menuon
 urlbar-result-menu-learn-more =
     .label = Pli da informo
     .accesskey = i
@@ -410,6 +412,7 @@ identity-connection-not-secure-security-view = Vi ne estas sekure konektita al t
 identity-connection-verified = Vi estas sekure konektita al tiu ĉi retejo.
 identity-ev-owner-label = Atestilo eldonita por:
 identity-description-custom-root = Mozilla ne rekonas tiun ĉi eldoninton de atestiloj. Ĝi eble estis aldonita de via mastruma sistemo aŭ de administranto. <label data-l10n-name="link">Pli da informo</label>
+identity-description-custom-root2 = Mozilla ne rekonas tiun ĉi eldoninton de atestiloj. Ĝi eble estis aldonita de via mastruma sistemo aŭ de administranto.
 identity-remove-cert-exception =
     .label = Forigi escepton
     .accesskey = F
@@ -418,9 +421,12 @@ identity-description-insecure-login-forms = La akreditiloj, kiujn vi tajpas en t
 identity-description-weak-cipher-intro = Via konekto al tiu ĉi retejo uzas malfortan ĉifradon kaj ne estas privata.
 identity-description-weak-cipher-risk = Aliaj personoj povus vidi viajn datumojn aŭ modifi la konduton de la retejo.
 identity-description-active-blocked = { -brand-short-name } blokis partojn de tiu paĝo, kiuj ne estas sekuraj. <label data-l10n-name="link">Pli da informo</label>
+identity-description-active-blocked2 = { -brand-short-name } blokis partojn de tiu paĝo, kiuj ne estas sekuraj.
 identity-description-passive-loaded = Via konekto ne estas privata kaj la datumoj, kiujn vi dividas kun la retejo, povus esti viditaj de aliaj.
 identity-description-passive-loaded-insecure = Tiu ĉi retejo enhavas nesekurajn elementojn (bildoj, ekzemple). <label data-l10n-name="link">Pli da informo</label>
 identity-description-passive-loaded-mixed = Kvankam { -brand-short-name } blokis iom de la enhavo, ankoraŭ estas nesekuraj elementoj en la paĝo (bildoj, ekzemple). <label data-l10n-name="link">Pli da informo</label>
+identity-description-passive-loaded-insecure2 = Tiu ĉi retejo enhavas nesekurajn elementojn (bildoj, ekzemple).
+identity-description-passive-loaded-mixed2 = Kvankam { -brand-short-name } blokis iom de la enhavo, ankoraŭ estas nesekuraj elementoj en la paĝo (bildoj, ekzemple).
 identity-description-active-loaded = Tiu ĉi retejo enhavas nesekurajn elementojn (skriptojn, ekzemple) kaj via konekto al ĝi ne estas privata.
 identity-description-active-loaded-insecure = Datumoj, kiujn vi dividas kun tiu ĉi retejo, povus esti viditaj de aliaj (ekzemple pasvortoj, mesaĝoj, kreditkartoj, ktp.
 identity-learn-more =
@@ -664,9 +670,13 @@ reader-view-close-button =
     .aria-label = Fermi legilan vidon
 
 ## Picture-in-Picture urlbar button
+## Variables:
+##   $shortcut (String) - Keyboard shortcut to execute the command.
 
-picture-in-picture-urlbar-button =
-    .tooltiptext = Ŝalti/malŝalti inkrustitan videon
+picture-in-picture-urlbar-button-open =
+    .tooltiptext = Malfermi inkrustitan videon ({ $shortcut })
+picture-in-picture-urlbar-button-close =
+    .tooltiptext = Fermi inkrustitan videon ({ $shortcut })
 
 ## Full Screen and Pointer Lock UI
 

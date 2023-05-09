@@ -410,6 +410,7 @@ identity-connection-not-secure-security-view = Din forbindelse til webstedet er 
 identity-connection-verified = Din forbindelse til dette websted er sikker.
 identity-ev-owner-label = Certifikatet er udstedt til:
 identity-description-custom-root = Mozilla kender ikke udstederen af dette certifikat. Det kan være tilføjet af dit styresystem eller en administrator. <label data-l10n-name="link">Læs mere</label>
+identity-description-custom-root2 = Mozilla kender ikke udstederen af dette certifikat. Det kan være tilføjet af dit styresystem eller en administrator.
 identity-remove-cert-exception =
     .label = Fjern undtagelser
     .accesskey = F
@@ -418,9 +419,12 @@ identity-description-insecure-login-forms = Login-information, du indtaster på 
 identity-description-weak-cipher-intro = Din forbindelse til dette websted anvender svag kryptering og er ikke privat.
 identity-description-weak-cipher-risk = Andre kan se dine informationer eller ændre webstedets opførsel.
 identity-description-active-blocked = { -brand-short-name } har blokeret usikre dele af denne side. <label data-l10n-name="link">Læs mere</label>
+identity-description-active-blocked2 = { -brand-short-name } har blokeret usikre dele af denne side.
 identity-description-passive-loaded = Din forbindelse er ikke privat og de informationer, du deler, kan ses af andre.
 identity-description-passive-loaded-insecure = Noget af dette websteds indhold (fx billeder) er usikkert. <label data-l10n-name="link">Læs mere</label>
 identity-description-passive-loaded-mixed = Selvom { -brand-short-name } har blokeret noget af indholdet, så findes der stadig usikkert indhold på siden (fx billeder). <label data-l10n-name="link">Læs mere</label>
+identity-description-passive-loaded-insecure2 = Noget af dette websteds indhold (fx billeder) er usikkert.
+identity-description-passive-loaded-mixed2 = Selvom { -brand-short-name } har blokeret noget af indholdet, så findes der stadig usikkert indhold på siden (fx billeder).
 identity-description-active-loaded = Dette websted indeholder usikkert indhold (fx scripts), og din forbindelse til det er ikke privat.
 identity-description-active-loaded-insecure = Information, du deler med dette websted (fx adgangskoder, beskeder og oplysninger om betalingskort) kan ses af andre.
 identity-learn-more =
@@ -667,7 +671,13 @@ reader-view-close-button =
     .aria-label = Luk læsevisning
 
 ## Picture-in-Picture urlbar button
+## Variables:
+##   $shortcut (String) - Keyboard shortcut to execute the command.
 
+picture-in-picture-urlbar-button-open =
+    .tooltiptext = Åbn billede-i-billede ({ $shortcut })
+picture-in-picture-urlbar-button-close =
+    .tooltiptext = Luk billede-i-billede ({ $shortcut })
 
 ## Full Screen and Pointer Lock UI
 

@@ -12,23 +12,24 @@ experimental-features-css-masonry-description = მხარდაჭერი�
 experimental-features-web-gpu2 =
     .label = Web API: WebGPU
 experimental-features-web-gpu-description2 = ახალი API უზრუნველყოფს ქვედა დონის მხარდაჭერას გამოთვლისა და გრაფიკული გამოსახვისთვის, <a data-l10n-name="wikipedia">ვიდეო პროცესორის (GPU)</a> გამოყენებით, მომხმარებლის მოწყობილობიდან. <a data-l10n-name="spec">მახასიათებლები</a> ჯერ კიდევ მუშავდება. ვრცლად იხილეთ <a data-l10n-name="bugzilla">საკითხი 1602129</a>.
+experimental-features-web-gpu-description3 = <a data-l10n-name="wikipedia-webgpu">WebGPU API</a> უზრუნველყოფს ქვედა დონის მხარდაჭერას გამოთვლისა და გრაფიკული გამოსახვისთვის მომხმარებლის მოწყობილობის <a data-l10n-name="wikipedia-gpu">ვიდეოპროცესორის (GPU)</a> მეშვეობით. <a data-l10n-name="spec">მახასიათებლების</a> პირველი ვერსიის დამუშავება დასასრულს უახლოვდება. ვრცლად, იხილეთ განხილვა <a data-l10n-name="bugzilla">ხარვეზისა 1616739</a>.
 # The title of the experiment should be kept in English as it may be referenced
 # by various online articles and is technical in nature.
 experimental-features-media-jxl =
     .label = Media: JPEG XL
-experimental-features-media-jxl-description = ამ შესაძლებლობის ჩართვით, { -brand-short-name } მხარს დაუჭერს JPEG XL (JXL) სახეობას. ესაა გაუმჯობესებული სახის სურათი, რომელიც უდანარკარგო შემცვლელია, ძველებური JPEG-ფაილების. ვრცლად იხილეთ <a data-l10n-name="bugzilla">საკითხი 1539075</a>.
+experimental-features-media-jxl-description = ამ შესაძლებლობის ჩართვით { -brand-short-name } შეძლებს გამოიყენოს JPEG XL (JXL). ესაა გაუმჯობესებული სახის სურათი, რომელიც უდანარკარგო შემცვლელია ძველებური JPEG-ფაილებისა. ვრცლად იხილეთ <a data-l10n-name="bugzilla">საკითხი 1539075</a>.
 # The title of the experiment should be kept in English as it may be referenced
 # by various online articles and is technical in nature.
 experimental-features-css-constructable-stylesheets =
     .label = CSS: Constructable Stylesheets
-experimental-features-css-constructable-stylesheets-description = აგებულების შემსწორებლის დამატება <a data-l10n-name="mdn-cssstylesheet">CSSStyleSheet</a>-გარსზე, აგრეთვე მასთან დაკავშირებული სხვა მრავალი ცვლილება, შესაძლებელს ხდის პირდაპირ შეიქმნას სტილის ახალი ცხრილები, HTML-ზე დართვის გარეშე. რაც მეტად გააადვილებს, მრავალჯერადი გამოყენების სტილის ცხრილების შექმნას, <a data-l10n-name="mdn-shadowdom">Shadow DOM</a>-თან გამოსაყენებლად. ვრცლად იხილეთ <a data-l10n-name="bugzilla">საკითხი 1520690</a>.
+experimental-features-css-constructable-stylesheets-description = აგებულების შემსწორებლის დამატება <a data-l10n-name="mdn-cssstylesheet">CSSStyleSheet</a>-გარსზე, აგრეთვე, მასთან დაკავშირებული სხვა მრავალი ცვლილება შესაძლებელს ხდის პირდაპირ შეიქმნას სტილის ახალი ცხრილები HTML-ზე დართვის გარეშე. ეს კი მეტად გააადვილებს, მრავალჯერადი გამოყენების სტილის ცხრილების შექმნას <a data-l10n-name="mdn-shadowdom">Shadow-DOM</a>-თან გამოსაყენებლად. ვრცლად იხილეთ <a data-l10n-name="bugzilla">საკითხი 1520690</a>.
 experimental-features-devtools-compatibility-panel =
     .label = Developer Tools: Compatibility Panel
 experimental-features-devtools-compatibility-panel-description = საიტის გამოკვლევის ხელსაწყოს გვერდითი არე, რომელიც დაწვრილებით აჩვენებს აპლიკაციის სხვადასხვა ბრაუზერთან თავსებადობის მდგომარეობას. ვრცლად იხილეთ <a data-l10n-name="bugzilla">საკითხი 1584464</a>.
 # Do not translate 'SameSite', 'Lax' and 'None'.
 experimental-features-cookie-samesite-lax-by-default2 =
     .label = ფუნთუშები: SameSite=Lax ნაგულისხმევად
-experimental-features-cookie-samesite-lax-by-default2-description = განესაზღვროს ფუნთუშებს „SameSite=Lax“ ნაგულისხმევად თუ არცერთი „SameSite” თვისება არაა მინიჭებული. შემმუშავებლებს თუ სურთ არსებული შეუზღუდავი გამოყენების შენარჩუნება, მკაცრად უნდა მიუთითონ „SameSite=None“.
+experimental-features-cookie-samesite-lax-by-default2-description = განესაზღვროს ფუნთუშებს „SameSite=Lax“ ნაგულისხმევად თუ მინიჭებული არ აქვს თვისება „SameSite”. შემმუშავებლებს თუ სურთ არსებული შეუზღუდავი გამოყენების შენარჩუნება, მკაცრად უნდა მიუთითონ „SameSite=None“.
 # Do not translate 'SameSite', 'Lax' and 'None'.
 experimental-features-cookie-samesite-none-requires-secure2 =
     .label = ფუნთუშები: SameSite=none საჭიროებს დაცულ თვისებას

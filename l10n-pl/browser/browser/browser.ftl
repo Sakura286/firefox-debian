@@ -144,6 +144,8 @@ urlbar-tip-icon-description =
     .alt = Wskazówka:
 urlbar-result-menu-button =
     .title = Otwórz menu
+urlbar-result-menu-button-feedback = Opinia
+    .title = Otwórz menu
 urlbar-result-menu-learn-more =
     .label = Więcej informacji
     .accesskey = W
@@ -411,6 +413,7 @@ identity-connection-not-secure-security-view = Połączenie z tą witryną nie 
 identity-connection-verified = Połączenie z tą witryną jest zabezpieczone.
 identity-ev-owner-label = Certyfikat wystawiony dla:
 identity-description-custom-root = Mozilla nie rozpoznaje tego wystawcy certyfikatu. Mógł zostać dodany przez system operacyjny lub administratora. <label data-l10n-name="link">Więcej informacji</label>
+identity-description-custom-root2 = Mozilla nie rozpoznaje tego wystawcy certyfikatu. Mógł zostać dodany przez system operacyjny lub administratora.
 identity-remove-cert-exception =
     .label = Usuń wyjątek
     .accesskey = U
@@ -419,9 +422,12 @@ identity-description-insecure-login-forms = Dane logowania wprowadzone na tej st
 identity-description-weak-cipher-intro = Połączenie z tą witryną nie zapewnia prywatności, ponieważ szyfrowanie nie jest wystarczające.
 identity-description-weak-cipher-risk = Informacje na witrynie mogą być dostępne dla innych, a jej działanie modyfikowane.
 identity-description-active-blocked = { -brand-short-name } zablokował elementy tej strony, które nie były przesłane w sposób bezpieczny. <label data-l10n-name="link">Więcej informacji</label>
+identity-description-active-blocked2 = { -brand-short-name } zablokował elementy tej strony, które nie były przesłane w sposób bezpieczny.
 identity-description-passive-loaded = Połączenie z tą witryną nie zapewnia prywatności, a przesyłane informacje mogą być dostępne dla innych.
 identity-description-passive-loaded-insecure = Niektóre elementy tej witryny (np. obrazy) nie były przesłane w sposób bezpieczny. <label data-l10n-name="link">Więcej informacji</label>
 identity-description-passive-loaded-mixed = { -brand-short-name } zablokował niektóre elementy strony, mimo to nie wszystkie pozostałe elementy były przesłane w sposób bezpieczny (np. obrazy). <label data-l10n-name="link">Więcej informacji</label>
+identity-description-passive-loaded-insecure2 = Niektóre elementy tej witryny (np. obrazy) nie były przesłane w sposób bezpieczny.
+identity-description-passive-loaded-mixed2 = { -brand-short-name } zablokował niektóre elementy strony, mimo to nie wszystkie pozostałe elementy były przesłane w sposób bezpieczny (np. obrazy).
 identity-description-active-loaded = Witryna zawiera elementy, które nie były przesłane w sposób bezpieczny (np. skrypty) i połączenie z nią nie zapewnia prywatności.
 identity-description-active-loaded-insecure = Przesyłane informacje (np. hasła, wiadomości, numery kart) mogą być dostępne dla innych.
 identity-learn-more =
@@ -671,9 +677,13 @@ reader-view-close-button =
     .aria-label = Wygląd oryginalny
 
 ## Picture-in-Picture urlbar button
+## Variables:
+##   $shortcut (String) - Keyboard shortcut to execute the command.
 
-picture-in-picture-urlbar-button =
-    .tooltiptext = Przełącz „Obraz w obrazie”
+picture-in-picture-urlbar-button-open =
+    .tooltiptext = Otwórz „Obraz w obrazie” ({ $shortcut })
+picture-in-picture-urlbar-button-close =
+    .tooltiptext = Zamknij „Obraz w obrazie” ({ $shortcut })
 
 ## Full Screen and Pointer Lock UI
 

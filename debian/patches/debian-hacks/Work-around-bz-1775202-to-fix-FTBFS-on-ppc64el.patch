@@ -7,10 +7,10 @@ Subject: Work around bz#1775202 to fix FTBFS on ppc64el
  1 file changed, 3 insertions(+), 1 deletion(-)
 
 diff --git a/third_party/libwebrtc/moz.build b/third_party/libwebrtc/moz.build
-index 8e76376..47c7c2f 100644
+index 08c1b1e..f80812a 100644
 --- a/third_party/libwebrtc/moz.build
 +++ b/third_party/libwebrtc/moz.build
-@@ -600,7 +600,9 @@ if CONFIG["CPU_ARCH"] == "ppc64" and CONFIG["OS_TARGET"] == "Linux":
+@@ -613,7 +613,9 @@ if CONFIG["CPU_ARCH"] == "ppc64" and CONFIG["OS_TARGET"] == "Linux":
          "/third_party/libwebrtc/api/audio_codecs/isac/audio_decoder_isac_float_gn",
          "/third_party/libwebrtc/api/audio_codecs/isac/audio_encoder_isac_float_gn",
          "/third_party/libwebrtc/modules/audio_coding/isac_c_gn",

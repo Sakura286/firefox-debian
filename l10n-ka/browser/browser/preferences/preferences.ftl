@@ -743,6 +743,7 @@ prefs-sync-now =
 ## The list of things currently syncing.
 
 sync-currently-syncing-heading = ამჟამად დასინქრონებულია:
+sync-syncing-across-devices-heading = ეს ერთეულები დასინქრონებული გაქვთ ყველა დაკავშირებულ მოწყობილობაში:
 sync-currently-syncing-bookmarks = სანიშნები
 sync-currently-syncing-history = ისტორია
 sync-currently-syncing-tabs = გახსნილი ჩანართები
@@ -771,6 +772,7 @@ sync-choose-what-to-sync-dialog3 =
     .buttonaccesskeyaccept = ხ
     .buttonlabelextra2 = გამოთიშვა...
     .buttonaccesskeyextra2 = შ
+sync-choose-dialog-subtitle = დასინქრონებული ერთეულების სიაში ცვლილებები აისახება თქვენს ყველა დაკავშირებულ მოწყობილობაზე.
 sync-engine-bookmarks =
     .label = სანიშნები
     .accesskey = ს
@@ -1230,6 +1232,14 @@ httpsonly-radio-enabled-pbm =
     .label = მხოლოდ-HTTPS-რეჟიმი პირად ფანჯრებში
 httpsonly-radio-disabled =
     .label = მხოლოდ-HTTPS-რეჟიმის გარეშე
+
+## DoH Section
+
+preferences-doh-header = DNS-ის HTTPS-ით გადაცემა
+preferences-doh-description = საიტთა სახელების გადამყვანის (DNS) HTTPS-ით გადაცემისას საიტის მისამართის მოთხოვნები იგზავნება დაშიფრული კავშირით, შედეგად იქმნება დაცული DNS და გარეშე პირებს უძნელდებათ გაარკვიონ, რომელ ვებსაიტებთან ცდილობთ წვდომას.
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = მომწოდებელი: { $name }
 
 ## The following strings are used in the Download section of settings
 

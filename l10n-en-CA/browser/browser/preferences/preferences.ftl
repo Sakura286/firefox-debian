@@ -132,6 +132,7 @@ startup-restore-warn-on-quit =
 disable-extension =
     .label = Disable Extension
 preferences-data-migration-header = Import Browser Data
+preferences-data-migration-description = Import bookmarks, passwords, history, and autofill data into { -brand-short-name }.
 preferences-data-migration-button =
     .label = Import Data
     .accesskey = m
@@ -742,6 +743,7 @@ prefs-sync-now =
 ## The list of things currently syncing.
 
 sync-currently-syncing-heading = You are currently syncing these items:
+sync-syncing-across-devices-heading = You are syncing these items across all your connected devices:
 sync-currently-syncing-bookmarks = Bookmarks
 sync-currently-syncing-history = History
 sync-currently-syncing-tabs = Open tabs
@@ -770,6 +772,7 @@ sync-choose-what-to-sync-dialog3 =
     .buttonaccesskeyaccept = S
     .buttonlabelextra2 = Disconnect…
     .buttonaccesskeyextra2 = D
+sync-choose-dialog-subtitle = Changes to the list of items to sync will be reflected across all your connected devices.
 sync-engine-bookmarks =
     .label = Bookmarks
     .accesskey = m
@@ -1227,6 +1230,9 @@ httpsonly-radio-enabled-pbm =
     .label = Enable HTTPS-Only Mode in private windows only
 httpsonly-radio-disabled =
     .label = Don’t enable HTTPS-Only Mode
+
+## DoH Section
+
 
 ## The following strings are used in the Download section of settings
 

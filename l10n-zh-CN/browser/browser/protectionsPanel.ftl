@@ -34,7 +34,7 @@ protections-panel-site-not-working-view =
 
 protections-panel-not-blocking-why-label = 为什么？
 protections-panel-not-blocking-why-etp-on-tooltip = 拦截这些内容可能导致某些网站上的元素异常。若无跟踪器，某些按钮、表单、登录栏可能无法正常工作。
-protections-panel-not-blocking-why-etp-off-tooltip = 隐私保护处于关闭状态，已载入此网站的所有跟踪器。
+protections-panel-not-blocking-why-etp-off-tooltip = 隐私保护处于关闭状态，已加载此网站的所有跟踪器。
 
 ##
 
@@ -70,6 +70,7 @@ protections-panel-site-not-working-view-issue-list-forms = 表单
 protections-panel-site-not-working-view-issue-list-payments = 支付
 protections-panel-site-not-working-view-issue-list-comments = 评论
 protections-panel-site-not-working-view-issue-list-videos = 视频
+protections-panel-site-not-working-view-issue-list-fonts = 字体
 protections-panel-site-not-working-view-send-report = 发送反馈
 
 ##

@@ -144,6 +144,8 @@ urlbar-tip-icon-description =
     .alt = İpucu:
 urlbar-result-menu-button =
     .title = Menüyü aç
+urlbar-result-menu-button-feedback = Görüş bildir
+    .title = Menüyü aç
 urlbar-result-menu-learn-more =
     .label = Daha fazla bilgi al
     .accesskey = D
@@ -410,6 +412,7 @@ identity-connection-not-secure-security-view = Bu siteye güvenli bir şekilde b
 identity-connection-verified = Bu siteye güvenli bir şekilde bağlandınız.
 identity-ev-owner-label = Sertifika sahibi:
 identity-description-custom-root = Mozilla bu sertifika yayıncısını tanımıyor. İşletim sisteminiz üzerinden veya sistem yöneticiniz tarafından eklenmiş olabilir. <label data-l10n-name="link">Daha fazla bilgi al</label>
+identity-description-custom-root2 = Mozilla bu sertifika yayıncısını tanımıyor. İşletim sisteminiz üzerinden veya sistem yöneticiniz tarafından eklenmiş olabilir.
 identity-remove-cert-exception =
     .label = Ayrıcalığı kaldır
     .accesskey = k
@@ -418,9 +421,12 @@ identity-description-insecure-login-forms = Bu sayfaya yazdığınız hesap bilg
 identity-description-weak-cipher-intro = Bu siteye bağlatnınız zayıf bir şifreleme kullanıyor ve size özel değil.
 identity-description-weak-cipher-risk = Başkaları bilgilerinizi görebilir veya web sitesinin davranışını değiştirebilir.
 identity-description-active-blocked = { -brand-short-name } bu sayfanın güvenli olmayan kısımlarını engelledi. <label data-l10n-name="link">Daha fazla bilgi al</label>
+identity-description-active-blocked2 = { -brand-short-name } bu sayfanın güvenli olmayan kısımlarını engelledi.
 identity-description-passive-loaded = Bağlantınız size özel değil ve bu siteyle paylaştığınız bilgiler başkaları tarafından görülebilir.
 identity-description-passive-loaded-insecure = Bu sitede güvenli olmayan içerikler (resimler vb.) var. <label data-l10n-name="link">Daha fazla bilgi al</label>
 identity-description-passive-loaded-mixed = { -brand-short-name } bazı içerikleri engellemiş olmasına rağmen bu sayfada hâlâ güvenli olmayan içerikler (örn. resimler) var. <label data-l10n-name="link">Daha fazla bilgi al</label>
+identity-description-passive-loaded-insecure2 = Bu sitede güvenli olmayan içerikler (resimler vb.) var.
+identity-description-passive-loaded-mixed2 = { -brand-short-name } bazı içerikleri engellemiş olmasına rağmen bu sayfada hâlâ güvenli olmayan içerikler (örn. resimler) var.
 identity-description-active-loaded = Bu web sitesinde güvenli olmayan içerikler var (örn. betikler) ve siteye olan bağlantınız gizli değil.
 identity-description-active-loaded-insecure = Bu siteyle paylaştığınız bilgiler (örn. parolalar, mesajlar, kredi kartı bilgileri vb.) başkaları tarafından görülebilir.
 identity-learn-more =
@@ -666,9 +672,13 @@ reader-view-close-button =
     .aria-label = Okuyucu Görünümü'nü kapat
 
 ## Picture-in-Picture urlbar button
+## Variables:
+##   $shortcut (String) - Keyboard shortcut to execute the command.
 
-picture-in-picture-urlbar-button =
-    .tooltiptext = Görüntü içinde görüntüyü aç/kapat
+picture-in-picture-urlbar-button-open =
+    .tooltiptext = Görüntü içinde görüntüyü aç ({ $shortcut })
+picture-in-picture-urlbar-button-close =
+    .tooltiptext = Görüntü içinde görüntüyü kapat ({ $shortcut })
 
 ## Full Screen and Pointer Lock UI
 

@@ -144,6 +144,8 @@ urlbar-tip-icon-description =
     .alt = Ábending:
 urlbar-result-menu-button =
     .title = Opna valmynd
+urlbar-result-menu-button-feedback = Viðbrögð
+    .title = Opna valmynd
 urlbar-result-menu-learn-more =
     .label = Kanna nánar
     .accesskey = K
@@ -410,6 +412,7 @@ identity-connection-not-secure-security-view = Þú ert ekki með örugga tengin
 identity-connection-verified = Þú ert með örugga tengingu við þetta vefsvæði.
 identity-ev-owner-label = Skilríki útgefið til:
 identity-description-custom-root = Mozilla viðurkennir ekki þennan skilríkisútgefanda. Það kann að hafa verið bætt við af hálfu stýrikerfisins þíns eða af stjórnanda. <label data-l10n-name="link">Frekari upplýsingar</label>
+identity-description-custom-root2 = Mozilla viðurkennir ekki þennan skilríkisútgefanda. Það kann að hafa verið bætt við af hálfu stýrikerfisins þíns eða af stjórnanda.
 identity-remove-cert-exception =
     .label = Fjarlægja undantekningu
     .accesskey = r
@@ -418,9 +421,12 @@ identity-description-insecure-login-forms = Upplýsingarnar sem þú setur inn �
 identity-description-weak-cipher-intro = Tengingin við þetta vefsvæði notar lélega dulkóðun og er ekki lokuð.
 identity-description-weak-cipher-risk = Aðrir geta skoðað þessar upplýsingar eða breytt virkni vefsvæðisins.
 identity-description-active-blocked = { -brand-short-name } hefur lokað á suma hluta á þessari síðu sem eru ekki öruggir. <label data-l10n-name="link">Fræðast meira</label>
+identity-description-active-blocked2 = { -brand-short-name } hefur lokað á suma hluta á þessari síðu sem eru ekki öruggir.
 identity-description-passive-loaded = Tengingin við þetta vefsvæði er ekki lokuð og upplýsingar sem þú sendir gætu aðrir skoðað.
 identity-description-passive-loaded-insecure = Þetta vefsvæði inniheldur gögn sem eru ekki örugg (eins og myndir). <label data-l10n-name="link">Fræðast meira</label>
 identity-description-passive-loaded-mixed = Þótt { -brand-short-name } hafi lokað á sumt efni, er ennþá efni á síðunni sem er ekki öruggt (eins og t.d. myndir). <label data-l10n-name="link">Fræðast meira</label>
+identity-description-passive-loaded-insecure2 = Þetta vefsvæði inniheldur gögn sem eru ekki örugg (eins og myndir).
+identity-description-passive-loaded-mixed2 = Þótt { -brand-short-name } hafi lokað á sumt efni, er ennþá efni á síðunni sem er ekki öruggt (eins og t.d. myndir).
 identity-description-active-loaded = Þetta vefsvæði inniheldur gögn sem eru ekki örugg (eins og skriftur) og tengingin er ekki lokuð.
 identity-description-active-loaded-insecure = Þær upplýsingar sem þú gefur upp á þessu vefsvæði gætu aðrir skoðað (til dæmis lykilorð, skilaboð, greiðslukort, og fleira).
 identity-learn-more =
@@ -667,9 +673,13 @@ reader-view-close-button =
     .aria-label = Loka lesham
 
 ## Picture-in-Picture urlbar button
+## Variables:
+##   $shortcut (String) - Keyboard shortcut to execute the command.
 
-picture-in-picture-urlbar-button =
-    .tooltiptext = Víxla mynd-í-mynd af/á
+picture-in-picture-urlbar-button-open =
+    .tooltiptext = Opna mynd-í-mynd ({ $shortcut })
+picture-in-picture-urlbar-button-close =
+    .tooltiptext = Loka mynd-í-mynd ({ $shortcut })
 
 ## Full Screen and Pointer Lock UI
 

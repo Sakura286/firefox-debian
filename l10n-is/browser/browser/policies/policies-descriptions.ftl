@@ -26,6 +26,8 @@ policy-Bookmarks = Búa til bókamerki í bókamerkjastiku, bókamerkjalistanum 
 policy-CaptivePortal = Virkja eða slökkva á þjónustuaðgangi.
 policy-CertificatesDescription = Bæta við skilríki eða nota innbyggða skilríkið.
 policy-Cookies = Leyfa eða neita vefsvæðum um að setja vefkökur.
+# Containers in this context is referring to container tabs in Firefox.
+policy-Containers = Stilltu reglur sem tengjast gagnagámum.
 policy-DisabledCiphers = Gera dulritun óvirka.
 policy-DefaultDownloadDirectory = Stilltu sjálfgefna möppu fyrir niðurhal.
 policy-DisableAppUpdate = Koma í veg fyrir að vafrinn uppfærist.
@@ -42,6 +44,7 @@ policy-DisableFormHistory = Ekki muna leitar- og innfyllingarferil.
 policy-DisablePrimaryPasswordCreation = Ef satt, er ekki hægt að búa til aðallykilorð.
 policy-DisablePasswordReveal = Ekki leyfa birtingu lykilorða í vistuðum innskráningum.
 policy-DisablePocket = Slökkva á valkostinum til að geyma vefsíður í Pocket.
+policy-DisablePocket2 = Slökkva á valkostinum til að geyma vefsíður í { -pocket-brand-name }.
 policy-DisablePrivateBrowsing = Gera huliðsvafur óvirkt.
 policy-DisableProfileImport = Slökkva á valmyndinni til að flytja inn gögn úr öðrum vafra.
 policy-DisableProfileRefresh = Slökkva á Endurhlaða { -brand-short-name } takkanum á about:support siðunni.
@@ -113,6 +116,8 @@ policy-SearchEngines = Stilla leitarvélar. Þessi stefna er aðeins í boði í
 policy-SearchSuggestEnabled = Virkja eða slökkva á leitartillögum.
 # For more information, see https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS/PKCS11/Module_Installation
 policy-SecurityDevices = Setja inn PKCS #11 forritseiningar.
+# For more information, see https://wikipedia.org/wiki/PKCS_11
+policy-SecurityDevices2 = Bæta við eða eyða PKCS #11 einingum.
 policy-ShowHomeButton = Birta upphafshnappinn á verkfærastikunni.
 policy-SSLVersionMax = Stilltu hámarks SSL útgáfu.
 policy-SSLVersionMin = Stilltu lágmarks SSL útgáfuna.

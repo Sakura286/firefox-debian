@@ -12,33 +12,25 @@ cfr-doorhanger-feature-heading = Gleus a mholamaid
 
 cfr-doorhanger-extension-sumo-link =
     .tooltiptext = Carson a tha mi a’ faicinn seo?
-
 cfr-doorhanger-extension-cancel-button = Chan ann an-dràsta
     .accesskey = d
-
 cfr-doorhanger-extension-ok-button = Cuir ris an-dràsta
     .accesskey = C
-
 cfr-doorhanger-extension-manage-settings-button = Stiùirich roghainnean nam molaidhean
     .accesskey = m
-
 cfr-doorhanger-extension-never-show-recommendation = Na seall am moladh seo dhomh
     .accesskey = s
-
 cfr-doorhanger-extension-learn-more-link = Barrachd fiosrachaidh
-
 # This string is used on a new line below the add-on name
 # Variables:
 #   $name (String) - Add-on author name
 cfr-doorhanger-extension-author = le { $name }
-
 # This is a notification displayed in the address bar.
 # When clicked it opens a panel with a message for the user.
 cfr-doorhanger-extension-notification = Moladh
 cfr-doorhanger-extension-notification2 = Moladh
     .tooltiptext = Leudachan a mholamaid
     .a11y-announcement = Tha moladh leudachain ann
-
 # This is a notification displayed in the address bar.
 # When clicked it opens a panel with a message for the user.
 cfr-doorhanger-feature-notification = Moladh
@@ -89,11 +81,9 @@ cfr-protections-panel-link-text = Barrachd fiosrachaidh
 # This string is used by screen readers to offer a text based alternative for
 # the notification icon
 cfr-badge-reader-label-newfeature = Gleus ùr:
-
 cfr-whatsnew-button =
     .label = Na tha ùr
     .tooltiptext = Na tha ùr
-
 cfr-whatsnew-release-notes-link-text = Leugh na nòtaichean sgaoilidh
 
 ## Enhanced Tracking Protection Milestones
@@ -171,11 +161,6 @@ spotlight-total-cookie-protection-expanded = Togaidh { -brand-short-name } feans
 spotlight-total-cookie-protection-primary-button = Cuir an làn-dìon o bhriosgaidean air
 spotlight-total-cookie-protection-secondary-button = Chan ann an-dràsta
 
-cfr-total-cookie-protection-header = Taing dhut-sa, tha { -brand-short-name } nas prìobhaidiche agus nas tèarainte na bha e a-riamh roimhe
-# "Early access" for this feature rollout means it's a "feature preview" or
-# "soft launch". Only those who received it and accepted are shown this message.
-cfr-total-cookie-protection-body = ’S e gleus an làn-dìon o bhriosgaidean an dìon prìobhaideachd as treasa a bh’ againn a-riamh – agus tha e an sàs ann am { -brand-short-name } dhan a h-uile duine o thùs a-nis. Tha sinn fada an comain dhaoine mar thu fhèin a chur fo dheuchainn e tràth. Mòran taing airson eadar-lìon nas fheàrr, nas prìobhaidiche a thogail còmhla rinn.
-
 ## Emotive Continuous Onboarding
 
 spotlight-better-internet-header = Is tusa ceann-toisich eadar-lìn nas fheàrr
@@ -202,7 +187,59 @@ spotlight-pin-secondary-button = Chan ann an-dràsta
 ## The button labels are fitted into narrow fixed-width buttons by
 ## Windows and therefore must be as narrow as possible.
 
+mr2022-background-update-toast-title = { -brand-short-name } ùr. Nas prìobhaidiche. Na lugha de thracaichean. Gun mhura-bhith.
+mr2022-background-update-toast-text = Feuch am { -brand-short-name } as ùire, le dìon o thracadh a tha nas treasa na bha e a-riamh roimhe.
+# This button label will be fitted into a narrow fixed-width button by
+# Windows. Try to not exceed the width of the English text (compare it
+# using a variable font like Arial): the button can only fit 1-2
+# additional characters, exceeding characters will be truncated.
+mr2022-background-update-toast-primary-button-label = Fosgail { -brand-shorter-name } an-dràsta
+# This button label will be fitted into a narrow fixed-width button by
+# Windows. Try to not exceed the width of the English text (compare it using a
+# variable font like Arial): the button can only fit 1-2 additional characters,
+# exceeding characters will be truncated.
+mr2022-background-update-toast-secondary-button-label = Cuir nam chuimhne an ceann tamaill
+
 ## Firefox View CFR
 
+firefoxview-cfr-primarybutton = Feuch e
+    .accesskey = F
+firefoxview-cfr-secondarybutton = Chan ann an-dràsta
+    .accesskey = C
+firefoxview-cfr-header-v2 = Lean ort far an do stad thu roimhe gun dàil
+firefoxview-cfr-body-v2 = Faigh greim a-rithist air tabaichean a dhùin thu o chionn goirid is leum eadar uidheaman gun chnap-starra le { -firefoxview-brand-name }.
+
 ## Firefox View Spotlight
+
+firefoxview-spotlight-promo-title = Cuir fàilte air { -firefoxview-brand-name }
+# “Poof” refers to the expression to convey when something or someone suddenly disappears, or in this case, reappears. For example, “Poof, it’s gone.”
+firefoxview-spotlight-promo-subtitle = Ag iarradh an taba ud a tha fosgailte air an fhòn agad? Faigh greim air. An làrach air an do thadhail thu an-dràsta fhèin a dhìth ort? Fruis, seo dhut e le { -firefoxview-brand-name }.
+firefoxview-spotlight-promo-primarybutton = Seo mar a dh’obraicheas e
+firefoxview-spotlight-promo-secondarybutton = Leum seachad
+
+## Colorways expiry reminder CFR
+
+colorways-cfr-primarybutton = Tagh sgeama dhathan
+    .accesskey = T
+# "shades" refers to the different color options available to users in colorways.
+colorways-cfr-body = Cuir dathan air a’ bhrabhsair agad le tuaran dhathan nach fhaigh thu ach ann am { -brand-short-name } stèidhichte air guthan aig an robh buaidh mhòr air cultar.
+colorways-cfr-header-28days = Falbhaidh an ùine air sgeamannan dhathan nan guthan neo-eisimeileach 16 dhen Fhaoilleach
+colorways-cfr-header-14days = Falbhaidh an ùine air sgeamannan dhathan nan guthan neo-eisimeileach ann an cola-deug
+colorways-cfr-header-7days = Falbhaidh an ùine air sgeamannan dhathan nan guthan neo-eisimeileach an t-seachdain-sa
+colorways-cfr-header-today = Falbhaidh an ùine air sgeamannan dhathan nan guthan neo-eisimeileach an-diugh
+
+## Cookie Banner Handling CFR
+
+cfr-cbh-header = A bheil thu airson cead a thoirt dha { -brand-short-name } brataichean bhriosgaidean a dhiùltadh?
+cfr-cbh-body = ’S urrainn dha { -brand-short-name } iomadh iarrtas airson briosgaidean a dhiùltadh gu fèin-obrachail.
+cfr-cbh-confirm-button = Diùlt brataichean bhriosgaidean
+    .accesskey = D
+cfr-cbh-dismiss-button = Chan ann an-dràsta
+    .accesskey = C
+
+## These strings are used in the Fox doodle Pin/set default spotlights
+
+july-jam-headline = Tha sinn ri do thaobh
+
+## These strings are used in the Set Firefox as Default PDF Handler for Existing Users experiment
 

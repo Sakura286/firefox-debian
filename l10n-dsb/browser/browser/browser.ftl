@@ -144,6 +144,8 @@ urlbar-tip-icon-description =
     .alt = Tip:
 urlbar-result-menu-button =
     .title = Meni wócyniś
+urlbar-result-menu-button-feedback = Komentar
+    .title = Meni wócyniś
 urlbar-result-menu-learn-more =
     .label = Dalšne informacije
     .accesskey = D
@@ -161,6 +163,8 @@ urlbar-result-menu-tip-get-help =
 
 urlbar-search-tips-onboard = Pišćo mjenjej, namakajśo wěcej: Pytajśo z { $engineName } direktnje ze swójogo adresowego póla.
 urlbar-search-tips-redirect-2 = Zachopśo swójo pytanje w adresowem pólu, aby naraźenja wót { $engineName } a ze swójeje pśeglědowańskeje historije wiźeł.
+# Make sure to match the name of the Search panel in settings.
+urlbar-search-tips-persist = Pytanje jo něnto lažčejše. Cyńśo swójo pytanje wěcej specifiske w adresowem pólu. Aby město togo URL pokazał, źiśo k pytańskim nastajenjam.
 # Prompts users to use the Urlbar when they are typing in the domain of a
 # search engine, e.g. google.com or amazon.com.
 urlbar-tabtosearch-onboard = Wubjeŕśo toś to zwězanje, aby malsnjej namakał, což trjebaśo.
@@ -410,6 +414,7 @@ identity-connection-not-secure-security-view = Njejsćo wěsće zwězany z toś 
 identity-connection-verified = Sćo wěsće zwězany z toś tym sedłom.
 identity-ev-owner-label = Certifikat wudany na:
 identity-description-custom-root = Mozilla toś togo certifikatowego wudawarja njepśipóznawa. Jo se snaź pśidał pśez waš źěłowy system abo wót administratora. <label data-l10n-name="link">Dalšne informacije</label>
+identity-description-custom-root2 = Mozilla toś togo certifikatowego wudawarja njepśipóznawa. Jo se snaź pśidał pśez waš źěłowy system abo wót administratora.
 identity-remove-cert-exception =
     .label = Wuwześe wótpóraś
     .accesskey = W
@@ -418,9 +423,12 @@ identity-description-insecure-login-forms = Pśizjawjeńske informacije, kótare
 identity-description-weak-cipher-intro = Waš zwisk z websedłom wužywa słabe koděrowanje a njejo priwatny.
 identity-description-weak-cipher-risk = Druge luźe mógu se waše informacije woglědaś abo zaźaržanje websedła změniś.
 identity-description-active-blocked = { -brand-short-name } jo źěle toś togo boka blokěrował, kótarež njejsu wěste. <label data-l10n-name="link">Dalšne informacije</label>
+identity-description-active-blocked2 = { -brand-short-name } jo źěle toś togo boka blokěrował, kótarež njejsu wěste.
 identity-description-passive-loaded = Waš zwisk njejo priwatny a druge mógli informacije wiźeś, kótarež źěliśo ze sedłom.
 identity-description-passive-loaded-insecure = Websedło wopśimujo wopśimjeśe, kótarež njejo wěste (ako na pśikład wobraze). <label data-l10n-name="link">Dalšne informacije</label>
 identity-description-passive-loaded-mixed = Lěcrownož { -brand-short-name } jo wopśimjeśe blokěrował, jo hyšći wopśimjeśe na boku, kótarež njejo wěste (na pśikład wobraze). <label data-l10n-name="link">Dalšne informacije</label>
+identity-description-passive-loaded-insecure2 = Websedło wopśimujo wopśimjeśe, kótarež njejo wěste (ako na pśikład wobraze).
+identity-description-passive-loaded-mixed2 = Lěcrownož { -brand-short-name } jo wopśimjeśe blokěrował, jo hyšći wopśimjeśe na boku, kótarež njejo wěste (na pśikład wobraze).
 identity-description-active-loaded = Toś to websedło wopśimujo wopśimjeśe, kótarež njejo wěste (na pśikład skripty) a waš zwisk z nim njejo priwatny.
 identity-description-active-loaded-insecure = Druge luźe mógu informacije wiźeś, kótarež źěliśo z toś tym sedłom (na pśikład gronidła, powěsći, kreditne kórty atd.).
 identity-learn-more =
@@ -673,7 +681,13 @@ reader-view-close-button =
     .aria-label = Cytański naglěd zacyniś
 
 ## Picture-in-Picture urlbar button
+## Variables:
+##   $shortcut (String) - Keyboard shortcut to execute the command.
 
+picture-in-picture-urlbar-button-open =
+    .tooltiptext = Wobraz we wobrazu wócyniś ({ $shortcut })
+picture-in-picture-urlbar-button-close =
+    .tooltiptext = Wobraz we wobrazu zacyniś ({ $shortcut })
 
 ## Full Screen and Pointer Lock UI
 
@@ -820,6 +834,9 @@ toolbar-overflow-customize-button =
 toolbar-button-email-link =
     .label = Wótkaz e-mailowaś
     .tooltiptext = Wótkaz na toś ten bok e-mailowaś
+toolbar-button-logins =
+    .label = Gronidła
+    .tooltiptext = Waše skłaźone gronidła pokazaś a zastojaś
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
@@ -979,6 +996,12 @@ refresh-blocked-allow =
 
 ## Firefox Relay integration
 
+firefox-relay-offer-why-relay = { -relay-brand-name } wašu napšawdnu e-mailowu adresu maskěrujo, aby was pśed datowymi źěrami a spamom šćitał.
+firefox-relay-offer-how-we-integrate = Gaž pókšacujośo, móžośo nowe e-mailowe maski { -relay-brand-short-name } direktnje ze swójogo zastojnika gronidłow { -brand-shorter-name } generěrowaś.
+# Variables:
+#  $sitename (String): name of the site where user enters their Relay mask
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-does = Pósrědnjamy wšykne mejlki wót <strong>{ $sitename }</strong> do <strong>{ $useremail }</strong> dalej.
 
 ## Popup Notification
 

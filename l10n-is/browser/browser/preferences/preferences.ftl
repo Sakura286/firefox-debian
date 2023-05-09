@@ -743,6 +743,7 @@ prefs-sync-now =
 ## The list of things currently syncing.
 
 sync-currently-syncing-heading = Þú ert núna að samstilla þessi atriði:
+sync-syncing-across-devices-heading = Þú ert að samstilla þessi atriði á öllum tengdum tækjum:
 sync-currently-syncing-bookmarks = Bókamerki
 sync-currently-syncing-history = Ferill
 sync-currently-syncing-tabs = Opnir flipar
@@ -771,6 +772,7 @@ sync-choose-what-to-sync-dialog3 =
     .buttonaccesskeyaccept = S
     .buttonlabelextra2 = Aftengjast…
     .buttonaccesskeyextra2 = A
+sync-choose-dialog-subtitle = Breytingar á listanum yfir atriði sem á að samstilla munu endurspeglast í öllum tengdum tækjum þínum.
 sync-engine-bookmarks =
     .label = Bókamerki
     .accesskey = m
@@ -1228,6 +1230,63 @@ httpsonly-radio-enabled-pbm =
     .label = Virkja Einungis-HTTPS-ham aðeins í huliðsgluggum
 httpsonly-radio-disabled =
     .label = Ekki virkja Einungis-HTTPS-ham
+
+## DoH Section
+
+preferences-doh-header = DNS yfir HTTPS
+preferences-doh-description = DNS yfir HTTPS (Domain Name System) sendir beiðni þína um lén í gegnum dulritaða tengingu, útbýr öruggt DNS og gerir erfiðara fyrir aðra að sjá hvaða vefsvæði þú ert að fara að fara á.
+# Variables:
+#   $status (string) - The status of the DoH connection
+preferences-doh-status = Staða: { $status }
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = Veita: { $name }
+# This is displayed instead of $name in preferences-doh-resolver
+# when the DoH URL is not a valid URL
+preferences-doh-bad-url = Ógild vefslóð
+preferences-doh-steering-status = Nota staðbundna þjónustuveitu
+preferences-doh-status-active = Virkt
+preferences-doh-status-disabled = Óvirkt
+# Variables:
+#   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
+preferences-doh-status-not-active = Ekki virkt ({ $reason })
+preferences-doh-group-message = Virkja öruggt DNS með því að nota:
+preferences-doh-expand-section =
+    .tooltiptext = Nánari upplýsingar
+preferences-doh-setting-default =
+    .label = Sjálfgefin vernd
+    .accesskey = d
+preferences-doh-default-desc = { -brand-short-name } ákveður hvenær ætti að nota öruggt DNS til að vernda friðhelgi þína.
+preferences-doh-default-detailed-desc-1 = Nota öruggt DNS á svæðum þar sem það er tiltækt
+preferences-doh-default-detailed-desc-2 = Nota sjálfgefna DNS-leysarann þinn ef vandamál er með öruggu DNS-veituna
+preferences-doh-default-detailed-desc-3 = Nota staðbundna þjónustuveitu, ef mögulegt er
+preferences-doh-default-detailed-desc-4 = Slökktu á þessu þegar VPN, foreldrastýringar eða fyrirtækjareglur eru virkar
+preferences-doh-default-detailed-desc-5 = Slökktu á þessu þegar netkerfi segir { -brand-short-name } að það ætti ekki að nota öruggt DNS
+preferences-doh-setting-enabled =
+    .label = Aukin vernd
+    .accesskey = i
+preferences-doh-enabled-desc = Þú stjórnar hvenær á að nota öruggt DNS og velur þjónustuveituna þína.
+preferences-doh-enabled-detailed-desc-1 = Nota þjónustuveituna sem þú velur
+preferences-doh-enabled-detailed-desc-2 = Aðeins nota sjálfgefna DNS-leysarann þinn ef vandamál er með öruggu DNS-veituna
+preferences-doh-setting-strict =
+    .label = Hámarksvörn
+    .accesskey = m
+preferences-doh-strict-desc = { -brand-short-name } mun alltaf nota öruggt DNS. Þú munt sjá öryggisáhættuviðvörun áður en við notum DNS kerfisins þíns.
+preferences-doh-strict-detailed-desc-1 = Aðeins nota þjónustuveituna sem þú velur
+preferences-doh-strict-detailed-desc-2 = Alltaf að vara við ef öruggt DNS er ekki tiltækt
+preferences-doh-strict-detailed-desc-3 = Ef öruggt DNS er ekki tiltækt munu vefsvæði ekki hlaðast inn eða virka rétt
+preferences-doh-setting-off =
+    .label = Óvirkt
+    .accesskey = k
+preferences-doh-off-desc = Nota sjálfgefna DNS-leysarann þinn
+preferences-doh-checkbox-warn =
+    .label = Viðvörun ef utanaðkomandi aðili er virkur í að koma í veg fyrir öruggt DNS
+    .accesskey = V
+preferences-doh-select-resolver = Veldu þjónustuveitu:
+preferences-doh-exceptions-description = { -brand-short-name } mun ekki nota öruggt DNS á þessum vefsvæðum
+preferences-doh-manage-exceptions =
+    .label = Sýsla með undantekningar
+    .accesskey = k
 
 ## The following strings are used in the Download section of settings
 

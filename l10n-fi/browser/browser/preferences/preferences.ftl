@@ -131,7 +131,11 @@ startup-restore-warn-on-quit =
     .label = Varoita, kun selainta ollaan sulkemassa
 disable-extension =
     .label = Poista laajennus käytöstä
+preferences-data-migration-header = Tuo selaimen tiedot
 preferences-data-migration-description = Tuo kirjanmerkit, salasanat, historia ja automaattisen täytön tiedot { -brand-short-name }iin.
+preferences-data-migration-button =
+    .label = Tuo tietoja
+    .accesskey = T
 tabs-group-header = Välilehdet
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab selaa välilehtiä käyttöjärjestyksessä alkaen viimeisimmästä
@@ -739,6 +743,7 @@ prefs-sync-now =
 ## The list of things currently syncing.
 
 sync-currently-syncing-heading = Näitä synkronoidaan parhaillaan:
+sync-syncing-across-devices-heading = Synkronoit nämä tietoja kaikkien yhdistettyjen laitteiden välillä:
 sync-currently-syncing-bookmarks = Kirjanmerkit
 sync-currently-syncing-history = Historia
 sync-currently-syncing-tabs = Avoimet välilehdet
@@ -767,6 +772,7 @@ sync-choose-what-to-sync-dialog3 =
     .buttonaccesskeyaccept = T
     .buttonlabelextra2 = Katkaise yhteys…
     .buttonaccesskeyextra2 = K
+sync-choose-dialog-subtitle = Muutokset synkronoitavien kohteiden luetteloon vaikuttavat kaikkiin yhdistämiisi laitteisiin.
 sync-engine-bookmarks =
     .label = Kirjanmerkit
     .accesskey = K
@@ -1224,6 +1230,63 @@ httpsonly-radio-enabled-pbm =
     .label = Käytä ”Vain HTTPS”-tilaa vain yksityisissä ikkunoissa
 httpsonly-radio-disabled =
     .label = Älä käytä ”Vain HTTPS”-tilaa
+
+## DoH Section
+
+preferences-doh-header = DNS HTTPS:n kautta
+preferences-doh-description = DNS (Domain Name System eli nimipalvelujärjestelmä) HTTPS:n kautta lähettää verkkotunnuksen nimeä koskevan pyyntösi salatun yhteyden kautta, luoden suojatun DNS:n ja vaikeuttaen muiden nähdä, mihin verkkosivustoon olet siirtymässä.
+# Variables:
+#   $status (string) - The status of the DoH connection
+preferences-doh-status = Tila: { $status }
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = Palveluntarjoaja: { $name }
+# This is displayed instead of $name in preferences-doh-resolver
+# when the DoH URL is not a valid URL
+preferences-doh-bad-url = Virheellinen osoite
+preferences-doh-steering-status = Käytetään paikallista palveluntarjoajaa
+preferences-doh-status-active = Käytössä
+preferences-doh-status-disabled = Ei käytössä
+# Variables:
+#   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
+preferences-doh-status-not-active = Ei aktiivinen ({ $reason })
+preferences-doh-group-message = Aseta suojattu DNS päälle käyttämällä:
+preferences-doh-expand-section =
+    .tooltiptext = Lisätietoja
+preferences-doh-setting-default =
+    .label = Oletussuojaus
+    .accesskey = O
+preferences-doh-default-desc = { -brand-short-name } päättää, milloin suojattua DNS:ää käytetään yksityisyytesi suojaamiseksi.
+preferences-doh-default-detailed-desc-1 = Käytä suojattua DNS:ää alueilla, joilla se on saatavilla
+preferences-doh-default-detailed-desc-2 = Käytä oletusarvoista DNS-selvittäjää, jos suojatussa DNS:ssä on ongelma
+preferences-doh-default-detailed-desc-3 = Käytä paikallista palveluntarjoajaa, jos mahdollista
+preferences-doh-default-detailed-desc-4 = Sammuta, kun VPN, vanhempien käytönvalvonta tai yrityskäytännöt ovat aktiivisia
+preferences-doh-default-detailed-desc-5 = Sammuta, kun verkko kertoo { -brand-short-name }ille, ettei sen pitäisi käyttää suojattua DNS:ää
+preferences-doh-setting-enabled =
+    .label = Lisätty suojaus
+    .accesskey = i
+preferences-doh-enabled-desc = Sinä hallitset, milloin suojattua DNS:ää käytetään ja valitset palveluntarjoajan.
+preferences-doh-enabled-detailed-desc-1 = Käytä valitsemaani palveluntarjoajaa
+preferences-doh-enabled-detailed-desc-2 = Käytä oletusarvoista DNS-selvittäjää vain, jos suojatussa DNS:ssä on ongelma
+preferences-doh-setting-strict =
+    .label = Täysi suojaus
+    .accesskey = ä
+preferences-doh-strict-desc = { -brand-short-name } käyttää aina suojattua DNS:ää. Näet turvallisuusriskivaroituksen, ennen kuin käytämme järjestelmäsi DNS:ää.
+preferences-doh-strict-detailed-desc-1 = Käytä vain valitsemaani palveluntarjoajaa
+preferences-doh-strict-detailed-desc-2 = Varoita aina, jos suojattu DNS ei ole käytettävissä
+preferences-doh-strict-detailed-desc-3 = Jos suojattu DNS ei ole käytettävissä, sivustot eivät lataudu tai toimi oikein
+preferences-doh-setting-off =
+    .label = Pois
+    .accesskey = o
+preferences-doh-off-desc = Käytä oletusarvoista DNS-selvittäjää
+preferences-doh-checkbox-warn =
+    .label = Varoita, jos kolmas osapuoli aktiivisesti estää suojatun DNS:n
+    .accesskey = V
+preferences-doh-select-resolver = Valitse palveluntarjoaja:
+preferences-doh-exceptions-description = { -brand-short-name } ei käytä suojattua DNS:ää näillä sivustoilla
+preferences-doh-manage-exceptions =
+    .label = Hallitse poikkeuksia…
+    .accesskey = H
 
 ## The following strings are used in the Download section of settings
 

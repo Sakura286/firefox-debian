@@ -743,6 +743,7 @@ prefs-sync-now =
 ## The list of things currently syncing.
 
 sync-currently-syncing-heading = Αυτή τη στιγμή, συγχρονίζονται τα εξής στοιχεία:
+sync-syncing-across-devices-heading = Μπορείτε να συγχρονίσετε αυτά τα στοιχεία σε όλες τις συνδεδεμένες συσκευές σας:
 sync-currently-syncing-bookmarks = Σελιδοδείκτες
 sync-currently-syncing-history = Ιστορικό
 sync-currently-syncing-tabs = Ανοικτές καρτέλες
@@ -771,6 +772,7 @@ sync-choose-what-to-sync-dialog3 =
     .buttonaccesskeyaccept = π
     .buttonlabelextra2 = Αποσύνδεση…
     .buttonaccesskeyextra2 = Α
+sync-choose-dialog-subtitle = Οι αλλαγές στη λίστα των στοιχείων προς συγχρονισμό θα αντικατοπτρίζονται σε όλες τις συνδεδεμένες συσκευές σας.
 sync-engine-bookmarks =
     .label = Σελιδοδείκτες
     .accesskey = δ
@@ -1228,6 +1230,40 @@ httpsonly-radio-enabled-pbm =
     .label = Ενεργοποίηση λειτουργίας «Μόνο HTTPS» μόνο σε ιδιωτικά παράθυρα
 httpsonly-radio-disabled =
     .label = Να μην ενεργοποιηθεί η λειτουργία «Μόνο HTTPS»
+
+## DoH Section
+
+preferences-doh-header = DNS over HTTPS
+# Variables:
+#   $status (string) - The status of the DoH connection
+preferences-doh-status = Κατάσταση: { $status }
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = Πάροχος: { $name }
+# This is displayed instead of $name in preferences-doh-resolver
+# when the DoH URL is not a valid URL
+preferences-doh-bad-url = Μη έγκυρο URL
+preferences-doh-steering-status = Χρήση τοπικού παρόχου
+preferences-doh-status-active = Ενεργό
+preferences-doh-status-disabled = Ανενεργό
+# Variables:
+#   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
+preferences-doh-status-not-active = Μη ενεργό ({ $reason })
+preferences-doh-expand-section =
+    .tooltiptext = Περισσότερες πληροφορίες
+preferences-doh-setting-default =
+    .label = Προεπιλεγμένη προστασία
+    .accesskey = Π
+preferences-doh-setting-enabled =
+    .label = Αυξημένη προστασία
+    .accesskey = Α
+preferences-doh-setting-strict =
+    .label = Μέγιστη προστασία
+    .accesskey = Μ
+preferences-doh-select-resolver = Επιλογή παρόχου:
+preferences-doh-manage-exceptions =
+    .label = Διαχείριση εξαιρέσεων…
+    .accesskey = χ
 
 ## The following strings are used in the Download section of settings
 

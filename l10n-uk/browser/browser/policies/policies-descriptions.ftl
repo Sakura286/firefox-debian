@@ -26,6 +26,8 @@ policy-Bookmarks = Створювати закладки в панелі зак�
 policy-CaptivePortal = Увімкнути чи вимкнути підтримку порталу перехоплення.
 policy-CertificatesDescription = Додавати сертифікати або використовувати вбудовані.
 policy-Cookies = Дозволити або заборонити вебсайтам встановлювати куки.
+# Containers in this context is referring to container tabs in Firefox.
+policy-Containers = Налаштуйте політики щодо контейнерів.
 policy-DisabledCiphers = Вимкнути шифрування.
 policy-DefaultDownloadDirectory = Встановити типову теку для завантажень.
 policy-DisableAppUpdate = Заборонити оновлення браузера.
@@ -42,6 +44,7 @@ policy-DisableFormHistory = Не пам'ятати історію пошуку �
 policy-DisablePrimaryPasswordCreation = Значення true не дозволяє встановлювати головний пароль.
 policy-DisablePasswordReveal = Не дозволяти показ паролів у збережених записах.
 policy-DisablePocket = Вимкнути функцію збереження вебсторінок у Pocket.
+policy-DisablePocket2 = Вимкнути функцію збереження вебсторінок у { -pocket-brand-name }.
 policy-DisablePrivateBrowsing = Вимкнути приватний перегляд.
 policy-DisableProfileImport = Вимкнути команду меню імпорту даних з іншого браузера.
 policy-DisableProfileRefresh = Вимкнути кнопку Відновити { -brand-short-name } на сторінці about:support.
@@ -113,6 +116,8 @@ policy-SearchEngines = Налаштувати засіб пошуку. Ця по
 policy-SearchSuggestEnabled = Увімкнути чи вимкнути пропозиції пошуку.
 # For more information, see https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS/PKCS11/Module_Installation
 policy-SecurityDevices = Встановити модулі PKCS #11.
+# For more information, see https://wikipedia.org/wiki/PKCS_11
+policy-SecurityDevices2 = Додати або видалити модулі PKCS #11.
 policy-ShowHomeButton = Показувати кнопку домівки на панелі інструментів.
 policy-SSLVersionMax = Встановити максимальну версію SSL.
 policy-SSLVersionMin = Встановити мінімальну версію SSL.

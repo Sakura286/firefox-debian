@@ -9,6 +9,14 @@ do-not-track-option-default-content-blocking-known =
 do-not-track-option-always =
     .label = Sempre
 settings-page-title = Impostazioni
+# This is used to determine the width of the search field in about:preferences,
+# in order to make the entire placeholder string visible
+#
+# Please keep the placeholder string short to avoid truncation.
+#
+# Notice: The value of the `.style` attribute is a CSS string, and the `width`
+# is the name of the CSS property. It is intended only to adjust the element's width.
+# Do not translate.
 search-input-box2 =
     .style = width: 16em
     .placeholder = Cerca nelle impostazioni
@@ -65,10 +73,31 @@ restart-later = Riavvia in seguito
 ## Variables:
 ##   $name (String): name of the extension
 
+
+## Extension Control Notifications
+##
+## These strings are used to inform the user
+## about changes made by extensions to browser settings.
+##
+## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
+##
+## Variables:
+##   $name (string) - Name of the extension
+
+# This string is shown to notify the user that the password manager setting
+# is being controlled by an extension
 extension-controlling-password-saving = Questa impostazione è attualmente gestita da <img data-l10n-name="icon"/> <strong>{ $name }</strong>.
+# This string is shown to notify the user that their notifications permission
+# is being controlled by an extension.
 extension-controlling-web-notifications = Questa impostazione è attualmente gestita da <img data-l10n-name="icon"/> <strong>{ $name }</strong>.
+# This string is shown to notify the user that Container Tabs
+# are being enabled by an extension.
 extension-controlling-privacy-containers = Le schede contenitore sono necessarie per il funzionamento di <img data-l10n-name="icon"/> <strong>{ $name }</strong>.
+# This string is shown to notify the user that their content blocking "All Detected Trackers"
+# preferences are being controlled by an extension.
 extension-controlling-websites-content-blocking-all-trackers = Questa impostazione è attualmente gestita da <img data-l10n-name="icon"/> <strong>{ $name }</strong>.
+# This string is shown to notify the user that their proxy configuration preferences
+# are being controlled by an extension.
 extension-controlling-proxy-config = Le impostazioni di { -brand-short-name } relative alla connessione a Internet sono attualmente gestite da <img data-l10n-name="icon"/> <strong>{ $name }</strong>.
 # This string is shown after the user disables an extension to notify the user
 # how to enable an extension that they disabled.
@@ -80,6 +109,7 @@ extension-controlled-enable = Per attivare questa estensione aprire Componenti a
 ## Preferences UI Search Results
 
 search-results-header = Risultati della ricerca
+# `<span data-l10n-name="query"></span>` will be replaced by the search term.
 search-results-empty-message2 = Siamo spiacenti, nessun risultato trovato per “<span data-l10n-name="query"></span>” nelle impostazioni.
 search-results-help-link = Hai bisogno di aiuto? Visita <a data-l10n-name="url">il sito web di supporto per { -brand-short-name }</a>.
 
@@ -101,13 +131,11 @@ startup-restore-warn-on-quit =
     .label = Avvisa quando si chiude il browser
 disable-extension =
     .label = Disattiva estensione
-
 preferences-data-migration-header = Importa dati del browser
 preferences-data-migration-description = Importa segnalibri, password, cronologia e dati per la compilazione automatica dei moduli in { -brand-short-name }.
 preferences-data-migration-button =
     .label = Importa dati
     .accesskey = m
-
 tabs-group-header = Schede
 ctrl-tab-recently-used-order =
     .label = Scorri le schede con Ctrl+Tab ordinandole in base all’utilizzo più recente
@@ -120,7 +148,7 @@ confirm-on-close-multiple-tabs =
     .accesskey = d
 # This string is used for the confirm before quitting preference.
 # Variables:
-#   $quitKey (String) - the quit keyboard shortcut, and formatted
+#   $quitKey (string) - the quit keyboard shortcut, and formatted
 #                       in the same manner as it would appear,
 #                       for example, in the File menu.
 confirm-on-quit-with-key =
@@ -143,6 +171,10 @@ browser-containers-settings =
     .label = Impostazioni…
     .accesskey = o
 containers-disable-alert-title = Chiudere tutte le schede contenitore?
+
+## Variables:
+##   $tabCount (number) - Number of tabs
+
 containers-disable-alert-desc =
     { $tabCount ->
         [one] Disattivando questa funzione verrà chiusa { $tabCount } scheda contenitore. Continuare?
@@ -153,10 +185,13 @@ containers-disable-alert-ok-button =
         [one] Chiudi { $tabCount } scheda contenitore
        *[other] Chiudi { $tabCount } schede contenitore
     }
+
+##
+
 containers-disable-alert-cancel-button = Non disattivare
 containers-remove-alert-title = Rimuovere questo contenitore?
 # Variables:
-#   $count (Number) - Number of tabs that will be closed.
+#   $count (number) - Number of tabs that will be closed.
 containers-remove-alert-msg =
     { $count ->
         [one] Rimuovendo questo contenitore verrà chiusa { $count } scheda contenitore. Continuare?
@@ -218,6 +253,8 @@ advanced-fonts =
 preferences-zoom-header = Zoom
 preferences-default-zoom = Ingrandimento predefinito
     .accesskey = n
+# Variables:
+#   $percentage (number) - Zoom percentage value
 preferences-default-zoom-value =
     .label = { $percentage }%
 preferences-zoom-text-only =
@@ -310,15 +347,15 @@ applications-manage-app =
 applications-always-ask =
     .label = Chiedi sempre
 # Variables:
-#   $type-description (String) - Description of the type (e.g "Portable Document Format")
-#   $type (String) - the MIME type (e.g application/binary)
+#   $type-description (string) - Description of the type (e.g "Portable Document Format")
+#   $type (string) - The MIME type (e.g application/binary)
 applications-type-description-with-type = { $type-description } ({ $type })
 # Variables:
-#   $extension (String) - file extension (e.g .TXT)
-#   $type (String) - the MIME type (e.g application/binary)
+#   $extension (string) - File extension (e.g .TXT)
+#   $type (string) - The MIME type (e.g application/binary)
 applications-file-ending-with-type = { applications-file-ending } ({ $type })
 # Variables:
-#   $plugin-name (String) - Name of a plugin (e.g Adobe Flash)
+#   $plugin-name (string) - Name of a plugin (e.g Adobe Flash)
 applications-use-plugin-in =
     .label = Usa { $plugin-name } (in { -brand-short-name })
 applications-open-inapp =
@@ -361,6 +398,8 @@ play-drm-content =
 play-drm-content-learn-more = Ulteriori informazioni
 update-application-title = Aggiornamenti di { -brand-short-name }
 update-application-description = Mantieni { -brand-short-name } aggiornato per garantire il massimo in termini di prestazioni, stabilità e sicurezza.
+# Variables:
+# $version (string) - Firefox version
 update-application-version = Versione { $version } <a data-l10n-name="learn-more">Novità</a>
 update-history =
     .label = Mostra cronologia aggiornamenti…
@@ -386,13 +425,19 @@ update-application-suppress-prompts =
     .label = Visualizza meno notifiche per gli aggiornamenti
     .accesskey = n
 update-setting-write-failure-title2 = Errore durante il salvataggio delle impostazioni
+# Variables:
+#   $path (string) - Path to the configuration file
+# The newlines between the main text and the line containing the path is
+# intentional so the path is easier to identify.
 update-setting-write-failure-message2 =
     Si è verificato un errore e questa modifica non è stata salvata. Per aggiornare le impostazioni è necessario avere i permessi di scrittura sul file indicato in seguito. Dovrebbe essere possibile correggere il problema assegnando al gruppo Utenti il pieno controllo di questo file.
-
+    
     Impossibile scrivere il file: { $path }
 update-in-progress-title = Aggiornamento in corso
 update-in-progress-message = Consentire a { -brand-short-name } di completare l’aggiornamento?
 update-in-progress-ok-button = I&nterrompi
+# Continue is the cancel button so pressing escape or using a platform standard
+# method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Continua
 
 ## General Section - Performance
@@ -411,7 +456,7 @@ performance-limit-content-process-option = Numero massimo di processi per i cont
 performance-limit-content-process-enabled-desc = Un numero maggiore di processi per la gestione dei contenuti può migliorare le prestazioni quando si utilizzano molte schede, comportando però un maggiore utilizzo di memoria.
 performance-limit-content-process-blocked-desc = È possibile modificare il numero di processi per i contenuti solo se è attiva la modalità multiprocesso di { -brand-short-name }. <a data-l10n-name="learn-more">Scopri come verificare se la modalità multiprocesso è attiva</a>
 # Variables:
-#   $num - default value of the `dom.ipc.processCount` pref.
+#   $num (number) - Default value of the `dom.ipc.processCount` pref.
 performance-default-content-process-count =
     .label = { $num } (predefinito)
 
@@ -517,6 +562,10 @@ home-prefs-shortcuts-by-option-sponsored =
 ## Variables:
 ##  $provider (String): Name of the corresponding content provider, e.g "Pocket".
 
+
+## Variables:
+##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
+
 home-prefs-recommended-by-header =
     .label = Consigliati da { $provider }
 home-prefs-recommended-by-description-new = Contenuti eccezionali a cura di { $provider }, un membro della famiglia { -brand-product-name }
@@ -546,6 +595,8 @@ home-prefs-recent-activity-description = Una selezione di siti e contenuti visua
 home-prefs-snippets-header =
     .label = Snippet
 home-prefs-snippets-description-new = Consigli e notizie da { -vendor-short-name } e { -brand-product-name }
+# Variables:
+#   $num (number) - Number of rows displayed
 home-prefs-sections-rows-option =
     .label =
         { $num ->
@@ -574,7 +625,9 @@ search-suggestions-option =
 search-show-suggestions-url-bar-option =
     .label = Visualizza suggerimenti di ricerca tra i risultati della barra degli indirizzi
     .accesskey = i
-
+# With this option enabled, on the search results page
+# the URL will be replaced by the search terms in the address bar
+# when using the current default search engine.
 search-show-search-term-option =
     .label = Mostra i termini di ricerca invece dell’indirizzo nella pagina dei risultati del motore di ricerca predefinito
 # This string describes what the user will observe when the system
@@ -608,7 +661,7 @@ search-find-more-link = Trova altri motori di ricerca
 # ('Duplicate' is an adjective)
 search-keyword-warning-title = Parola chiave duplicata
 # Variables:
-#   $name (String) - Name of a search engine.
+#   $name (string) - Name of a search engine.
 search-keyword-warning-engine = La parola chiave scelta è già utilizzata da “{ $name }”. Selezionarne una diversa.
 search-keyword-warning-bookmark = La parola chiave scelta è già utilizzata da un segnalibro. Selezionarne una diversa.
 
@@ -655,8 +708,15 @@ sync-sign-out =
     .accesskey = t
 sync-manage-account = Gestisci account
     .accesskey = G
+
+## Variables
+## $email (string) - Email used for Firefox account
+
 sync-signedin-unverified = { $email } non è verificato.
 sync-signedin-login-failure = Accedi per riattivare la connessione con { $email }
+
+##
+
 sync-resend-verification =
     .label = Invia di nuovo email di verifica
     .accesskey = n
@@ -767,6 +827,7 @@ privacy-header = Privacy del browser
 # The search keyword isn't shown to users but is used to find relevant settings in about:preferences.
 pane-privacy-logins-and-passwords-header = Credenziali e password
     .searchkeywords = { -lockwise-brand-short-name }
+# Checkbox to control whether UI is shown to users to save or fill logins/passwords.
 forms-ask-to-save-logins =
     .label = Chiedi se salvare le credenziali di accesso ai siti web
     .accesskey = C
@@ -783,6 +844,7 @@ forms-breach-alerts-learn-more-link = Ulteriori informazioni
 relay-integration =
     .label = Attiva { -relay-brand-name } nel gestore password di { -brand-short-name }
 relay-integration-learn-more-link = Ulteriori informazioni
+# Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =
     .label = Compila automaticamente le credenziali di accesso
     .accesskey = i
@@ -793,6 +855,9 @@ forms-primary-pw-use =
     .label = Utilizza una password principale
     .accesskey = U
 forms-primary-pw-learn-more-link = Ulteriori informazioni
+# This string uses the former name of the Primary Password feature
+# ("Master Password" in English) so that the preferences can be found
+# when searching for the old name. The accesskey is unused.
 forms-master-pw-change =
     .label = Cambia la password principale…
     .accesskey = w
@@ -812,7 +877,12 @@ forms-windows-sso-desc = Gestisci account nelle impostazioni del dispositivo
 
 ## OS Authentication dialog
 
+# This message can be seen by trying to add a Primary Password.
 primary-password-os-auth-dialog-message-win = Per creare una password principale, inserire le credenziali di accesso a Windows. Questo aiuta a garantire la sicurezza dei tuoi account.
+# This message can be seen by trying to add a Primary Password.
+# The macOS strings are preceded by the operating system with "Firefox is trying to "
+# and includes subtitle of "Enter password for the user "xxx" to allow this." These
+# notes are only valid for English. Please test in your locale.
 primary-password-os-auth-dialog-message-macosx = creare una password principale
 master-password-os-auth-dialog-caption = { -brand-full-name }
 
@@ -862,8 +932,8 @@ history-clear-button =
 sitedata-header = Cookie e dati dei siti web
 sitedata-total-size-calculating = Calcolo dimensioni…
 # Variables:
-#   $value (Number) - Value of the unit (for example: 4.6, 500)
-#   $unit (String) - Name of the unit (for example: "bytes", "KB")
+#   $value (number) - Value of the unit (for example: 4.6, 500)
+#   $unit (string) - Name of the unit (for example: "bytes", "KB")
 sitedata-total-size = I cookie, i dati salvati dai siti web e la cache stanno utilizzando { $value } { $unit } di spazio su disco
 sitedata-learn-more = Ulteriori informazioni
 sitedata-delete-on-close =
@@ -951,6 +1021,7 @@ content-blocking-fpi-incompatibility-warning = La funzione First Party Isolation
 ## These strings are used to define the different levels of
 ## Enhanced Tracking Protection.
 
+# "Standard" in this case is an adjective, meaning "default" or "normal".
 enhanced-tracking-protection-setting-standard =
     .label = Normale
     .accesskey = N
@@ -986,6 +1057,9 @@ content-blocking-fingerprinters = Fingerprinter
 content-blocking-etp-standard-tcp-rollout-checkbox =
     .label = Prova in anteprima la nuova potente funzione per la privacy
     .accesskey = P
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = La Protezione totale per i cookie isola i cookie del sito in cui ti trovi. In questo modo non è possibile utilizzarli per seguirti da un sito all’altro.
 content-blocking-etp-standard-tcp-rollout-learn-more = Ulteriori informazioni
@@ -1012,9 +1086,12 @@ content-blocking-cookies-label =
     .accesskey = C
 content-blocking-expand-section =
     .tooltiptext = Ulteriori informazioni
+# Cryptomining refers to using scripts on websites that can use a computer’s resources to mine cryptocurrency without a user’s knowledge.
 content-blocking-cryptominers-label =
     .label = Cryptominer
     .accesskey = y
+# Browser fingerprinting is a method of tracking users by the configuration and settings information (their "digital fingerprint")
+# that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
 content-blocking-fingerprinters-label =
     .label = Fingerprinter
     .accesskey = F
@@ -1064,6 +1141,8 @@ permissions-autoplay-settings =
 permissions-block-popups =
     .label = Blocca le finestre pop-up
     .accesskey = B
+# "popup" is a misspelling that is more popular than the correct spelling of
+# "pop-up" so it's included as a search keyword, not displayed in the UI.
 permissions-block-popups-exceptions-button =
     .label = Eccezioni…
     .accesskey = o
@@ -1152,9 +1231,65 @@ httpsonly-radio-enabled-pbm =
 httpsonly-radio-disabled =
     .label = Non attivare
 
+## DoH Section
+
+preferences-doh-header = DNS su HTTPS
+preferences-doh-description = Il meccanismo di risoluzione dei nomi di dominio tramite HTTPS (DNS su HTTPS) invia le richieste per i nomi di dominio tramite una connessione crittata, creando un sistema sicuro che rende più difficile ad altri soggetti scoprire quali siti stai per visitare.
+# Variables:
+#   $status (string) - The status of the DoH connection
+preferences-doh-status = Stato: { $status }
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = Fornitore: { $name }
+# This is displayed instead of $name in preferences-doh-resolver
+# when the DoH URL is not a valid URL
+preferences-doh-bad-url = URL non valido
+preferences-doh-steering-status = Fornitore locale in uso
+preferences-doh-status-active = Attivo
+preferences-doh-status-disabled = Disattivato
+# Variables:
+#   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
+preferences-doh-status-not-active = Non attivo ({ $reason })
+preferences-doh-group-message = Attiva DNS sicuro utilizzando:
+preferences-doh-expand-section =
+    .tooltiptext = Ulteriori informazioni
+preferences-doh-setting-default =
+    .label = Protezione predefinita
+    .accesskey = d
+preferences-doh-default-desc = { -brand-short-name } decide quando utilizzare un DNS sicuro per proteggere la tua privacy.
+preferences-doh-default-detailed-desc-1 = Utilizza un DNS sicuro nei Paesi in cui è disponibile
+preferences-doh-default-detailed-desc-2 = Utilizza il sistema predefinito di risoluzione dei nomi se si verifica un problema con il fornitore di DNS sicuro
+preferences-doh-default-detailed-desc-3 = Utilizza un fornitore locale dove possibile
+preferences-doh-default-detailed-desc-4 = Disattiva in presenza di VPN, controllo parentale o criteri a livello aziendale
+preferences-doh-default-detailed-desc-5 = Disattiva nel caso in cui la rete richieda a { -brand-short-name } di non utilizzare un DNS sicuro
+preferences-doh-setting-enabled =
+    .label = Protezione maggiore
+    .accesskey = o
+preferences-doh-enabled-desc = Puoi decidere quando utilizzare un DNS sicuro e scegliere il fornitore.
+preferences-doh-enabled-detailed-desc-1 = Utilizza il fornitore che hai selezionato
+preferences-doh-enabled-detailed-desc-2 = Utilizza il sistema predefinito di risoluzione dei nomi solo se si verifica un problema con il DNS sicuro
+preferences-doh-setting-strict =
+    .label = Protezione massima
+    .accesskey = m
+preferences-doh-strict-desc = { -brand-short-name } utilizzerà sempre un DNS sicuro. Verrà visualizzato un avviso prima di utilizzare il DNS di sistema.
+preferences-doh-strict-detailed-desc-1 = Utilizza solo il fornitore che hai selezionato
+preferences-doh-strict-detailed-desc-2 = Avvisa sempre se il DNS sicuro non è disponibile
+preferences-doh-strict-detailed-desc-3 = Se il DNS sicuro non è disponibile, i siti potrebbero non caricarsi o non funzionare correttamente
+preferences-doh-setting-off =
+    .label = Disattivato
+    .accesskey = O
+preferences-doh-off-desc = Utilizza il sistema predefinito di risoluzione dei nomi
+preferences-doh-checkbox-warn =
+    .label = Avvisa se un soggetto di terze parti impedisce l’utilizzo del DNS sicuro
+    .accesskey = A
+preferences-doh-select-resolver = Scegli il fornitore:
+preferences-doh-exceptions-description = { -brand-short-name } non utilizzerà il DNS sicuro in questi siti
+preferences-doh-manage-exceptions =
+    .label = Gestisci eccezioni…
+    .accesskey = z
+
 ## The following strings are used in the Download section of settings
 
 desktop-folder-name = Desktop
 downloads-folder-name = Download
 choose-download-folder-title = Selezionare la cartella di download:
-

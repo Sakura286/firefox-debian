@@ -144,6 +144,8 @@ urlbar-tip-icon-description =
     .alt = Tip:
 urlbar-result-menu-button =
     .title = Otvoriť ponuku
+urlbar-result-menu-button-feedback = Spätná väzba
+    .title = Otvoriť ponuku
 urlbar-result-menu-learn-more =
     .label = Ďalšie informácie
     .accesskey = a
@@ -411,6 +413,7 @@ identity-connection-not-secure-security-view = Pripojenie k tejto stránke nie j
 identity-connection-verified = Pripojenie k tejto stránke je zabezpečené.
 identity-ev-owner-label = Certifikát bol vydaný pre:
 identity-description-custom-root = Mozilla tohto vydavateľa certifikátov nepozná. Mohol byť pridaný operačným systémom alebo správcom vášho počítača. <label data-l10n-name="link">Ďalšie informácie</label>
+identity-description-custom-root2 = Mozilla tohto vydavateľa certifikátov nepozná. Mohol byť pridaný operačným systémom alebo správcom vášho počítača.
 identity-remove-cert-exception =
     .label = Odstrániť výnimku
     .accesskey = d
@@ -419,9 +422,12 @@ identity-description-insecure-login-forms = Prihlasovacie údaje zadané na tejt
 identity-description-weak-cipher-intro = Pripojenie k tejto webovej stránke používa slabé zabezpečenie a nie je súkromné.
 identity-description-weak-cipher-risk = Iní ľudia môžu zobraziť vaše údaje alebo zmeniť správanie stránky.
 identity-description-active-blocked = { -brand-short-name } zablokoval nezabezpečené časti tejto stránky. <label data-l10n-name="link">Ďalšie informácie</label>
+identity-description-active-blocked2 = { -brand-short-name } zablokoval nezabezpečené časti tejto stránky.
 identity-description-passive-loaded = Vaše pripojenie nie je súkromné a informácie, ktoré zadáte na stránke, môžu byť viditeľné pre iných ľudí.
 identity-description-passive-loaded-insecure = Táto stránka obsahuje súčasti, ktoré nie sú bezpečné (ako napr. obrázky). <label data-l10n-name="link">Ďalšie informácie</label>
 identity-description-passive-loaded-mixed = Hoci { -brand-short-name } zablokoval niektoré súčasti, stále je na stránke dostupný obsah, ktorý nie je bezpečný (ako napr. obrázky). <label data-l10n-name="link">Ďalšie informácie</label>
+identity-description-passive-loaded-insecure2 = Táto stránka obsahuje súčasti, ktoré nie sú bezpečné (ako napr. obrázky).
+identity-description-passive-loaded-mixed2 = Hoci { -brand-short-name } zablokoval niektoré súčasti, stále je na stránke dostupný obsah, ktorý nie je bezpečný (ako napr. obrázky).
 identity-description-active-loaded = Táto stránka obsahuje súčasti, ktoré nie sú bezpečné (ako napr. skripty) a vaše pripojenie k nej nie je súkromné.
 identity-description-active-loaded-insecure = Informácie zadané na tejto stránke (ako heslá, správy, informácie o platobných kartách, atď.) môžu byť viditeľné pre iných ľudí.
 identity-learn-more =
@@ -671,9 +677,13 @@ reader-view-close-button =
     .aria-label = Zavrieť zobrazenie Čítačka
 
 ## Picture-in-Picture urlbar button
+## Variables:
+##   $shortcut (String) - Keyboard shortcut to execute the command.
 
-picture-in-picture-urlbar-button =
-    .tooltiptext = Prepnúť režim Obraz v obraze
+picture-in-picture-urlbar-button-open =
+    .tooltiptext = Spustiť režim Obraz v obraze ({ $shortcut })
+picture-in-picture-urlbar-button-close =
+    .tooltiptext = Ukončiť režim Obraz v obraze ({ $shortcut })
 
 ## Full Screen and Pointer Lock UI
 

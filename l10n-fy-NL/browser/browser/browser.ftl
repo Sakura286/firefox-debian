@@ -410,6 +410,7 @@ identity-connection-not-secure-security-view = Jo hawwe in ûnbefeilige ferbinin
 identity-connection-verified = Jo hawwe in befeilige ferbining mei dizze website.
 identity-ev-owner-label = Sertifikaat útjûn oan:
 identity-description-custom-root = Mozilla werkent dizze sertifikaatútjouwer net. Hy is mooglik fan jo bestjoeringssysteem út of troch in behearder tafoege. <label data-l10n-name="link">Mear ynfo</label>
+identity-description-custom-root2 = Mozilla werkent dizze sertifikaatútjouwer net. Hy is mooglik fan jo bestjoeringssysteem út of troch in behearder tafoege.
 identity-remove-cert-exception =
     .label = Utsûndering fuortsmite
     .accesskey = f
@@ -418,9 +419,12 @@ identity-description-insecure-login-forms = De oanmeldingsgegevens dy’t jo op 
 identity-description-weak-cipher-intro = Jo ferbining mei dizze website brûkt swakke fersifering en is net privee.
 identity-description-weak-cipher-risk = Oare persoanen kinne jo gegevens besjen of it gedrach fan de website oanpasse.
 identity-description-active-blocked = { -brand-short-name } hat ûnderdielen fan dizze side dy’t net befeilige binne blokkearre. <label data-l10n-name="link">Mear ynfo</label>
+identity-description-active-blocked2 = { -brand-short-name } hat ûnderdielen fan dizze side dy’t net befeilige binne blokkearre.
 identity-description-passive-loaded = Jo ferbining is net privee en gegevens dy’t jo mei de website diele soene troch oaren besjoen wurde kinne.
 identity-description-passive-loaded-insecure = Dizze website befettet ynhâld dy’t net befeilige is (lykas ôfbyldingen). <label data-l10n-name="link">Mear ynfo</label>
 identity-description-passive-loaded-mixed = Hoewol { -brand-short-name } bepaalde ynhâld blokkearre hat, is der noch hieltyd ynhâld op de side dy’t net befeilige is (lykas ôfbyldingen). <label data-l10n-name="link">Mear ynfo</label>
+identity-description-passive-loaded-insecure2 = Dizze website befettet ynhâld dy’t net befeilige is (lykas ôfbyldingen).
+identity-description-passive-loaded-mixed2 = Hoewol { -brand-short-name } bepaalde ynhâld blokkearre hat, is der noch hieltyd ynhâld op de side dy’t net befeilige is (lykas ôfbyldingen).
 identity-description-active-loaded = Dizze website befettet ynhâld dy’t net befeilige is (lykas scripts) en jo ferbining dêrmei is net privee.
 identity-description-active-loaded-insecure = Gegevens dy’t jo mei dizze website diele, soene troch oaren besjoen wurde kinne (lykas wachtwurden, berjochten, creditcardgegevens, ensfh.).
 identity-learn-more =
@@ -667,9 +671,13 @@ reader-view-close-button =
     .aria-label = Lêzerwerjefte slute
 
 ## Picture-in-Picture urlbar button
+## Variables:
+##   $shortcut (String) - Keyboard shortcut to execute the command.
 
-picture-in-picture-urlbar-button =
-    .tooltiptext = Picture-in-picture wikselje
+picture-in-picture-urlbar-button-open =
+    .tooltiptext = Picture-in-picture iepenje ({ $shortcut })
+picture-in-picture-urlbar-button-close =
+    .tooltiptext = Picture-in-picture slute ({ $shortcut })
 
 ## Full Screen and Pointer Lock UI
 

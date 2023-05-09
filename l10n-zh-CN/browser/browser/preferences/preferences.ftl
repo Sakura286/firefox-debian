@@ -303,7 +303,7 @@ download-choose-folder =
            *[other] o
         }
 download-always-ask-where =
-    .label = 每次都问您要存到何处
+    .label = 总是询问保存至何处
     .accesskey = A
 applications-header = 应用程序
 applications-description = 选择 { -brand-short-name } 如何处理这些文件。
@@ -735,6 +735,7 @@ prefs-sync-now =
 ## The list of things currently syncing.
 
 sync-currently-syncing-heading = 您当前正在同步以下项目：
+sync-syncing-across-devices-heading = 您目前与已连接的设备同步以下项目：
 sync-currently-syncing-bookmarks = 书签
 sync-currently-syncing-history = 历史记录
 sync-currently-syncing-tabs = 打开的标签页
@@ -763,6 +764,7 @@ sync-choose-what-to-sync-dialog3 =
     .buttonaccesskeyaccept = S
     .buttonlabelextra2 = 断开连接…
     .buttonaccesskeyextra2 = D
+sync-choose-dialog-subtitle = 对同步项目的更改会同步到所有已连接的设备上。
 sync-engine-bookmarks =
     .label = 书签
     .accesskey = m
@@ -1057,9 +1059,9 @@ content-blocking-etp-standard-tcp-title = 包含我们迄今最强大的隐私�
 content-blocking-warning-title = 注意！
 content-blocking-and-isolating-etp-warning-description-2 = 此设置可能会导致某些网站无法显示内容或正常工作。若网站异常，则可能需要关闭该网站的跟踪保护功能，以加载全部内容。
 content-blocking-warning-learn-how = 了解要如何做
-content-blocking-reload-description = 需要重新载入标签页才能应用变更。
+content-blocking-reload-description = 需要重新加载标签页才能应用变更。
 content-blocking-reload-tabs-button =
-    .label = 重新载入所有标签页
+    .label = 重新加载所有标签页
     .accesskey = R
 content-blocking-tracking-content-label =
     .label = 跟踪性内容
@@ -1112,7 +1114,7 @@ permissions-microphone-settings =
     .label = 设置…
     .accesskey = m
 # Short form for "the act of choosing sound output devices and redirecting audio to the chosen devices".
-permissions-speaker = 选择扬声器
+permissions-speaker = 扬声器
 permissions-speaker-settings =
     .label = 设置…
     .accesskey = t
@@ -1220,6 +1222,63 @@ httpsonly-radio-enabled-pbm =
     .label = 仅在隐私窗口启用 HTTPS-Only 模式
 httpsonly-radio-disabled =
     .label = 不启用 HTTPS-Only 模式
+
+## DoH Section
+
+preferences-doh-header = 基于 HTTPS 的 DNS
+preferences-doh-description = 基于 DNS 的 HTTPS 会加密发送您对域名的请求，从而建立安全 DNS，使他人更难得知您要访问的网站。
+# Variables:
+#   $status (string) - The status of the DoH connection
+preferences-doh-status = 状态：{ $status }
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = 提供商：{ $name }
+# This is displayed instead of $name in preferences-doh-resolver
+# when the DoH URL is not a valid URL
+preferences-doh-bad-url = 无效网址
+preferences-doh-steering-status = 使用本地提供商
+preferences-doh-status-active = 启用
+preferences-doh-status-disabled = 关闭
+# Variables:
+#   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
+preferences-doh-status-not-active = 未启用（{ $reason }）
+preferences-doh-group-message = 安全 DNS 启用策略：
+preferences-doh-expand-section =
+    .tooltiptext = 更多信息
+preferences-doh-setting-default =
+    .label = 默认保护
+    .accesskey = D
+preferences-doh-default-desc = 由 { -brand-short-name } 决定何时使用安全 DNS 来保护您的隐私。
+preferences-doh-default-detailed-desc-1 = 位于安全 DNS 可用的地区则使用
+preferences-doh-default-detailed-desc-2 = 若安全 DNS 提供商出现问题则使用默认 DNS 解析器
+preferences-doh-default-detailed-desc-3 = 尽可能使用本地提供商
+preferences-doh-default-detailed-desc-4 = 当 VPN、家长控制或企业策略生效时关闭
+preferences-doh-default-detailed-desc-5 = 当网络设备告知 { -brand-short-name } 不应使用安全 DNS 时关闭
+preferences-doh-setting-enabled =
+    .label = 增强保护
+    .accesskey = I
+preferences-doh-enabled-desc = 由您选择安全 DNS 的提供商并决定何时使用。
+preferences-doh-enabled-detailed-desc-1 = 使用您选择的提供商
+preferences-doh-enabled-detailed-desc-2 = 只在安全 DNS 出现问题时使用默认 DNS 解析器
+preferences-doh-setting-strict =
+    .label = 最大保护
+    .accesskey = M
+preferences-doh-strict-desc = { -brand-short-name } 只会使用安全 DNS。如确实需要使用系统 DNS，您将预先收到安全风险警告。
+preferences-doh-strict-detailed-desc-1 = 只使用您选择的提供商
+preferences-doh-strict-detailed-desc-2 = 安全 DNS 不可用时发出警告
+preferences-doh-strict-detailed-desc-3 = 在无法使用安全 DNS 的情况下，某些网站可能无法加载或功能异常
+preferences-doh-setting-off =
+    .label = 关闭
+    .accesskey = O
+preferences-doh-off-desc = 使用默认 DNS 解析器
+preferences-doh-checkbox-warn =
+    .label = 如果第三方主动阻止安全 DNS，则发出警告
+    .accesskey = W
+preferences-doh-select-resolver = 选择提供商：
+preferences-doh-exceptions-description = { -brand-short-name } 将不再使用安全 DNS 解析这些网站
+preferences-doh-manage-exceptions =
+    .label = 管理例外…
+    .accesskey = x
 
 ## The following strings are used in the Download section of settings
 

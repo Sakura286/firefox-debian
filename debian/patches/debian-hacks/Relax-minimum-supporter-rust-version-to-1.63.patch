@@ -22,10 +22,10 @@ This reverts:
  13 files changed, 33 insertions(+), 48 deletions(-)
 
 diff --git a/Cargo.lock b/Cargo.lock
-index 27d732b..c2bd160 100644
+index f036e69..dc2d9f4 100644
 --- a/Cargo.lock
 +++ b/Cargo.lock
-@@ -1127,9 +1127,9 @@ dependencies = [
+@@ -1032,9 +1032,9 @@ dependencies = [
  
  [[package]]
  name = "cstr"
@@ -64,10 +64,10 @@ index 1bdad18..677e897 100644
      /// The current element we're anchoring on for evaluating the relative selector.
      current_relative_selector_anchor: Option<OpaqueElement>,
 diff --git a/servo/components/selectors/parser.rs b/servo/components/selectors/parser.rs
-index c02b094c..2a0bfff 100644
+index 442a23e..952360a 100644
 --- a/servo/components/selectors/parser.rs
 +++ b/servo/components/selectors/parser.rs
-@@ -197,7 +197,7 @@ macro_rules! with_all_bounds {
+@@ -198,7 +198,7 @@ macro_rules! with_all_bounds {
          /// are parameterized on SelectorImpl. See
          /// <https://github.com/rust-lang/rust/issues/26925>
          pub trait SelectorImpl: Clone + Debug + Sized + 'static {
@@ -76,7 +76,7 @@ index c02b094c..2a0bfff 100644
              type AttrValue: $($InSelector)*;
              type Identifier: $($InSelector)*;
              type LocalName: $($InSelector)* + Borrow<Self::BorrowedLocalName>;
-@@ -3077,7 +3077,7 @@ pub mod tests {
+@@ -3300,7 +3300,7 @@ pub mod tests {
      }
  
      impl SelectorImpl for DummySelectorImpl {
@@ -152,7 +152,7 @@ index ebd58d3..af63665 100644
              UniqueArc::assume_init(arc).shareable()
          }
 diff --git a/servo/components/style/style_resolver.rs b/servo/components/style/style_resolver.rs
-index dbd4ccb..e71d665 100644
+index ee69329..550acf7 100644
 --- a/servo/components/style/style_resolver.rs
 +++ b/servo/components/style/style_resolver.rs
 @@ -507,7 +507,7 @@ where
@@ -241,7 +241,7 @@ index f9d488b..74ea7c5 100644
      ) -> KleeneValue
      where
 diff --git a/servo/components/style/stylist.rs b/servo/components/style/stylist.rs
-index 85caf59..1ab405d 100644
+index 06f5714..70bc780 100644
 --- a/servo/components/style/stylist.rs
 +++ b/servo/components/style/stylist.rs
 @@ -966,7 +966,7 @@ impl Stylist {
@@ -280,7 +280,7 @@ index 85caf59..1ab405d 100644
  
              self.push_applicable_declarations(
                  element,
-@@ -2388,7 +2388,7 @@ impl CascadeData {
+@@ -2499,7 +2499,7 @@ impl CascadeData {
                  .matches(
                      stylist.device(),
                      element,

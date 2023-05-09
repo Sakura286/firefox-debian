@@ -59,23 +59,6 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } uživatelů
     }
 
-## Cookie Banner Handling Onboarding
-
-# Simplified version of the headline if the original text doesn't work
-# in your language: `See fewer cookie requests`.
-cfr-cookie-banner-handling-header = Cookie lišty jsou fuč!
-cfr-cookie-banner-accept-button = Zamítnout požadavky
-    .accesskey = Z
-cfr-cookie-banner-reject-button = Teď ne
-    .accesskey = n
-cfr-cookie-banner-reject-button-variant-1 = Ne, děkuji
-    .accesskey = N
-cfr-cookie-banner-handling-header-variant-2 = Omezení cookie lišt
-cfr-cookie-banner-accept-button-variant-2 = Povolit
-    .accesskey = P
-cfr-cookie-banner-reject-button-variant-2 = Teď ne
-    .accesskey = n
-
 ## Firefox Accounts Message
 
 cfr-doorhanger-bookmark-fxa-header = Mějte své záložky všude s sebou.
@@ -148,17 +131,10 @@ cfr-doorhanger-fission-secondary-button = Zjistit více
 ## Full Video Support CFR message
 
 cfr-doorhanger-video-support-body =
-    V této verzi { -brand-short-name.gender ->
-        [masculine] { -brand-short-name(case: "gen") }
-        [feminine] { -brand-short-name(case: "gen") }
-        [neuter] { -brand-short-name(case: "gen") }
-       *[other] aplikace { -brand-short-name }
-    } se videa na tomto serveru nemusí přehrávat správně. Pro plnou podporu videí { -brand-short-name.gender ->
-        [masculine] svůj { -brand-short-name(case: "acc") }
-        [feminine] svou { -brand-short-name(case: "acc") }
-        [neuter] své { -brand-short-name(case: "acc") }
-       *[other] aplikaci { -brand-short-name }
-    } aktualizujte.
+    { -brand-short-name.case-status ->
+        [with-cases] V této verzi { -brand-short-name(case: "gen") } se videa na tomto serveru nemusí přehrávat správně. Pro plnou podporu videí svůj { -brand-short-name(case: "acc") } aktualizujte.
+       *[no-cases] V této verzi aplikace { -brand-short-name } se videa na tomto serveru nemusí přehrávat správně. Pro plnou podporu videí aplikaci { -brand-short-name } aktualizujte.
+    }
 cfr-doorhanger-video-support-header =
     Pro přehrání videa aktualizujte { -brand-short-name.gender ->
         [masculine] svůj { -brand-short-name(case: "acc") }
@@ -208,11 +184,9 @@ spotlight-total-cookie-protection-secondary-button = Teď ne
 
 spotlight-better-internet-header = Lepší internet začíná u vás
 spotlight-better-internet-body =
-    { -brand-short-name.gender ->
-        [masculine] Používáním { -brand-short-name(case: "gen") } vyjadřujete svou podporu otevřenému webu, který je přístupný a lepší pro všechny.
-        [feminine] Používáním { -brand-short-name(case: "gen") } vyjadřujete svou podporu otevřenému webu, který je přístupný a lepší pro všechny.
-        [neuter] Používáním { -brand-short-name(case: "gen") } vyjadřujete svou podporu otevřenému webu, který je přístupný a lepší pro všechny.
-       *[other] Používáním aplikace { -brand-short-name } vyjadřujete svou podporu otevřenému webu, který je přístupný a lepší pro všechny.
+    { -brand-short-name.case-status ->
+        [with-cases] Používáním { -brand-short-name(case: "gen") } vyjadřujete svou podporu otevřenému webu, který je přístupný a lepší pro všechny.
+       *[no-cases] Používáním aplikace { -brand-short-name } vyjadřujete svou podporu otevřenému webu, který je přístupný a lepší pro všechny.
     }
 spotlight-peace-mind-header = Všechno, co potřebujete
 spotlight-peace-mind-body = Každý měsíc zablokuje { -brand-short-name } pro každého uživatele v průměru přes 3000 sledovacích prvků. A to proto, aby vám nic nesnižovalo kvalitu internetu, tím méně sledovací prvky porušující vaše soukromí.
@@ -236,6 +210,15 @@ spotlight-pin-secondary-button = Teď ne
 ## The button labels are fitted into narrow fixed-width buttons by
 ## Windows and therefore must be as narrow as possible.
 
+# This button label will be fitted into a narrow fixed-width button by
+# Windows. Try to not exceed the width of the English text (compare it
+# using a variable font like Arial): the button can only fit 1-2
+# additional characters, exceeding characters will be truncated.
+mr2022-background-update-toast-primary-button-label =
+    { -brand-shorter-name.case-status ->
+        [with-cases] Spustit { -brand-shorter-name(case: "acc") }
+       *[no-cases] Spustit aplikaci { -brand-shorter-name }
+    }
 # This button label will be fitted into a narrow fixed-width button by
 # Windows. Try to not exceed the width of the English text (compare it using a
 # variable font like Arial): the button can only fit 1-2 additional characters,
@@ -264,18 +247,12 @@ colorways-cfr-primarybutton = Zvolit baletu barev
 
 ## Cookie Banner Handling CFR
 
-# Alternate headline for localization: "See fewer cookie requests"
-cfr-cookiebanner-header = Cookie lišty jsou fuč!
-cfr-cookiebanner-reject-button = Teď ne
-    .accesskey = n
-cfr-cookiebanner-header-variant-1 = Zobrazovat méně cookie lišt
-cfr-cookiebanner-reject-button-variant-1 = Ne, děkuji
-    .accesskey = N
-cfr-cookiebanner-header-variant-2 = Omezení cookie lišt
-cfr-cookiebanner-accept-button-variant-2 = Povolit
-    .accesskey = P
-cfr-cookiebanner-reject-button-variant-2 = Teď ne
+cfr-cbh-dismiss-button = Teď ne
     .accesskey = n
 
 ## These strings are used in the Fox doodle Pin/set default spotlights
 
+
+## These strings are used in the Set Firefox as Default PDF Handler for Existing Users experiment
+
+set-default-pdf-handler-primary = Rozumím

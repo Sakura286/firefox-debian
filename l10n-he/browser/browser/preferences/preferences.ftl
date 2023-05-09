@@ -743,6 +743,7 @@ prefs-sync-now =
 ## The list of things currently syncing.
 
 sync-currently-syncing-heading = כרגע בסנכרון הפריטים הבאים:
+sync-syncing-across-devices-heading = הפריטים הבאים מסונכרנים על פני כל המכשירים המחוברים שלך:
 sync-currently-syncing-bookmarks = סימניות
 sync-currently-syncing-history = היסטוריה
 sync-currently-syncing-tabs = לשוניות פתוחות
@@ -771,6 +772,7 @@ sync-choose-what-to-sync-dialog3 =
     .buttonaccesskeyaccept = ש
     .buttonlabelextra2 = התנתקות…
     .buttonaccesskeyextra2 = ה
+sync-choose-dialog-subtitle = שינויים לרשימת הפריטים לסנכרון יבואו לידי ביטוי בכל המכשירים המחוברים שלך.
 sync-engine-bookmarks =
     .label = סימניות
     .accesskey = ס
@@ -1220,6 +1222,63 @@ httpsonly-radio-enabled-pbm =
     .label = הפעלת מצב HTTPS בלבד אך ורק בחלונות פרטיים
 httpsonly-radio-disabled =
     .label = לא להפעיל מצב HTTPS בלבד
+
+## DoH Section
+
+preferences-doh-header = ‏DNS על גבי HTTPS
+preferences-doh-description = מערכת שמות מתחם (DNS) על גבי HTTPS שולחת את הבקשה שלך לשם מתחם דרך חיבור מוצפן, יוצרת DNS מאובטח ומקשה על אחרים לראות לאיזה אתר הדפדפן עומד לגשת.
+# Variables:
+#   $status (string) - The status of the DoH connection
+preferences-doh-status = מצב: { $status }
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = ספק: { $name }
+# This is displayed instead of $name in preferences-doh-resolver
+# when the DoH URL is not a valid URL
+preferences-doh-bad-url = כתובת לא תקנית
+preferences-doh-steering-status = שימוש בספק מקומי
+preferences-doh-status-active = פעיל
+preferences-doh-status-disabled = כבוי
+# Variables:
+#   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
+preferences-doh-status-not-active = לא פעיל ({ $reason })
+preferences-doh-group-message = הפעלת DNS מאובטח באמצעות:
+preferences-doh-expand-section =
+    .tooltiptext = מידע נוסף
+preferences-doh-setting-default =
+    .label = הגנה ברירת מחדל
+    .accesskey = ב
+preferences-doh-default-desc = ‏{ -brand-short-name } מחליט מתי להשתמש ב־DNS מאובטח כדי להגן על הפרטיות שלך.
+preferences-doh-default-detailed-desc-1 = שימוש ב־DNS מאובטח באזורים שבהם הוא זמין
+preferences-doh-default-detailed-desc-2 = שימוש במפענח ה־DNS ברירת המחדל אם יש בעיה עם ספק ה־DNS המאובטח
+preferences-doh-default-detailed-desc-3 = שימוש בספק מקומי, אם ניתן
+preferences-doh-default-detailed-desc-4 = כבוי כאשר VPN, בקרת הורים או מדיניות ארגונית פעילים
+preferences-doh-default-detailed-desc-5 = כבוי כאשר הרשת אומרת ל־{ -brand-short-name } שעליו לא להשתמש ב־DNS מאובטח
+preferences-doh-setting-enabled =
+    .label = הגנה מוגברת
+    .accesskey = מ
+preferences-doh-enabled-desc = באפשרותך לשלוט מתי להשתמש ב־DNS מאובטח ולבחור בספק שלך.
+preferences-doh-enabled-detailed-desc-1 = שימוש בספק שייבחר על ידך
+preferences-doh-enabled-detailed-desc-2 = שימוש במפענח ה־DNS ברירת המחדל רק אם יש בעיה עם ה־DNS המאובטח
+preferences-doh-setting-strict =
+    .label = הגנה מירבית
+    .accesskey = ר
+preferences-doh-strict-desc = ‏{ -brand-short-name } תמיד ישתמש ב־DNS מאובטח. תוצג אזהרת סיכון אבטחה לפני שנשתמש ב־DNS של המערכת שלך.
+preferences-doh-strict-detailed-desc-1 = שימוש רק בספק שייבחר על ידך
+preferences-doh-strict-detailed-desc-2 = תוצג אזהרה אם DNS מאובטח אינו זמין
+preferences-doh-strict-detailed-desc-3 = אם DNS מאובטח אינו זמין, האתרים לא ייטענו או יפעלו כראוי
+preferences-doh-setting-off =
+    .label = כבוי
+    .accesskey = כ
+preferences-doh-off-desc = שימוש במפענח ה־DNS ברירת המחדל שלך
+preferences-doh-checkbox-warn =
+    .label = הצגת אזהרה אם גורם צד שלישי מונע באופן פעיל שימוש ב־DNS מאובטח
+    .accesskey = ה
+preferences-doh-select-resolver = בחירת ספק:
+preferences-doh-exceptions-description = ‏{ -brand-short-name } לא ישתמש ב־DNS מאובטח על גבי אתרים אלו
+preferences-doh-manage-exceptions =
+    .label = ניהול חריגות…
+    .accesskey = ח
 
 ## The following strings are used in the Download section of settings
 

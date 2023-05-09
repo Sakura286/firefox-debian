@@ -144,6 +144,8 @@ urlbar-tip-icon-description =
     .alt = Taxbalut:
 urlbar-result-menu-button =
     .title = Ldi umuɣ
+urlbar-result-menu-button-feedback = Feedback
+    .title = Ldi umuɣ
 urlbar-result-menu-learn-more =
     .label = Issin ugar
     .accesskey = I
@@ -410,6 +412,7 @@ identity-connection-not-secure-security-view = Aqli-k ur teqqineḍ ara s wudem 
 identity-connection-verified = Aqli-k teqqneḍ s wudem aɣelsan ɣeṛ usmel-a.
 identity-ev-owner-label = Aselkin yeffeɣ-d i:
 identity-description-custom-root = Mozilla ur teɛqil ara amazan-a n uselkin. Ahat yezmer yettwarn seg unagraw-ik n wammud neɣ anedbal. <label data-l10n-name="link">Issin ugar</label>
+identity-description-custom-root2 = Mozilla ur teɛqil ara amazan-a n uselkin. Ahat yezmer yettwarn seg unagraw-ik n wammud neɣ anedbal.
 identity-remove-cert-exception =
     .label = Kkes tasureft
     .accesskey = K
@@ -418,9 +421,12 @@ identity-description-insecure-login-forms = Talɣut n yisem n useqdac i d-tefki�
 identity-description-weak-cipher-intro = Tuqqna-inek ɣeṛ usmel-a tesseqdac awgelhen fessusen u mačči d tusligt.
 identity-description-weak-cipher-risk = Zemren imdanen-nniḍen ad walin talɣut-ik neɣ ad beddlen tikli n usmel web.
 identity-description-active-blocked = { -brand-short-name } issewḥel kra n yiḥricen n usebter-a ur nelli ara d iɣelsanen. <label data-l10n-name="link">Issin ugar</label>
+identity-description-active-blocked2 = { -brand-short-name } issewḥel kra n yiḥricen n usebter-a ur nelli ara d iɣelsanen.
 identity-description-passive-loaded = Zemren wiyaḍ ad walin talɣut ara tebḍuḍ d usmel-a acku tuqqna-k mačči d tusligt.
 identity-description-passive-loaded-insecure = Asmel-a isεa agbur araɣelsan (am tugniwin). <label data-l10n-name="link">Issin ugar</label>
 identity-description-passive-loaded-mixed = Ɣas akken { -brand-short-name } issewḥel kra n ugbur, mazal yella kra n ugbur ur nelli d aɣelsan deg usebter (am tugniwin). <label data-l10n-name="link">Issin ugar</label>
+identity-description-passive-loaded-insecure2 = Asmel-a isεa agbur araɣelsan (am tugniwin).
+identity-description-passive-loaded-mixed2 = Ɣas akken { -brand-short-name } issewḥel kra n ugbur, mazal yella kra n ugbur ur nelli d aɣelsan deg usebter (am tugniwin).
 identity-description-active-loaded = Asmel-a isεa agbur araɣelsan (am iskripten) u tuqqna-inek ɣur-s mačči d tusligt.
 identity-description-active-loaded-insecure = Zemren wiyaḍ ad walin talɣut ara tebḍuḍ d usmel-a (am wawalen uffiren, iznan, atg.).
 identity-learn-more =
@@ -667,7 +673,13 @@ reader-view-close-button =
     .aria-label = Mdel timeẓri n tɣuṛi
 
 ## Picture-in-Picture urlbar button
+## Variables:
+##   $shortcut (String) - Keyboard shortcut to execute the command.
 
+picture-in-picture-urlbar-button-open =
+    .tooltiptext = Ldi tugna-deg-tugnz ({ $shortcut })
+picture-in-picture-urlbar-button-close =
+    .tooltiptext = Mdel tugna-deg-tugnz ({ $shortcut })
 
 ## Full Screen and Pointer Lock UI
 

@@ -26,6 +26,8 @@ policy-Bookmarks = Ствараць закладкі ў паліцы закла�
 policy-CaptivePortal = Уключае або выключае падтрымку партала перахаплення.
 policy-CertificatesDescription = Дадаць сертыфікаты або выкарыстоўваць убудаваныя сертыфікаты.
 policy-Cookies = Дазволіць або забараніць вэб-сайтам устанаўліваць кукі.
+# Containers in this context is referring to container tabs in Firefox.
+policy-Containers = Устанавіць палітыку ў дачыненні да кантэйнераў.
 policy-DisabledCiphers = Адключыць шыфраванне.
 policy-DefaultDownloadDirectory = Устанавіць прадвызначаны каталог сцягванняў.
 policy-DisableAppUpdate = Забараніць абнаўленне браўзера.
@@ -42,6 +44,7 @@ policy-DisableFormHistory = Не запамінаць гісторыю пошу�
 policy-DisablePrimaryPasswordCreation = Значэнне true не дазваляе стварыць галоўны пароль.
 policy-DisablePasswordReveal = Не дазваляйце паказваць паролі ў захаваных лагінах.
 policy-DisablePocket = Адключыць магчымасць захавання вэб-старонак у Pocket.
+policy-DisablePocket2 = Адключыць магчымасць захавання вэб-старонак у { -pocket-brand-name }.
 policy-DisablePrivateBrowsing = Адключыць прыватнае агляданне.
 policy-DisableProfileImport = Адключыць каманду меню для імпарту даных з іншага браўзера.
 policy-DisableProfileRefresh = Адключыць кнопку «Абнавіць { -brand-short-name }» на старонцы «about:support».
@@ -113,6 +116,8 @@ policy-SearchEngines = Наладзіць параметры пошукаваг�
 policy-SearchSuggestEnabled = Уключыць або выключыць пошукавыя прапановы.
 # For more information, see https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS/PKCS11/Module_Installation
 policy-SecurityDevices = Усталяваць модулі PKCS #11.
+# For more information, see https://wikipedia.org/wiki/PKCS_11
+policy-SecurityDevices2 = Дадаць або выдаліць модулі PKCS #11.
 policy-ShowHomeButton = Паказваць кнопку "Дадому" на паліцы прылад.
 policy-SSLVersionMax = Устанаўляе максімальную версію SSL.
 policy-SSLVersionMin = Устанаўляе мінімальную версію SSL.

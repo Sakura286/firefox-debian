@@ -26,6 +26,8 @@ policy-Bookmarks = Criar favoritos na barra de favoritos, no menu de favoritos o
 policy-CaptivePortal = Ativar ou desativar suporte a portal cativo.
 policy-CertificatesDescription = Adicionar certificados ou usar certificados integrados.
 policy-Cookies = Permitir ou impedir que sites criem cookies.
+# Containers in this context is referring to container tabs in Firefox.
+policy-Containers = Definir diretivas relacionadas a contêineres.
 policy-DisabledCiphers = Desativar criptografia.
 policy-DefaultDownloadDirectory = Definir o diretório de download padrão.
 policy-DisableAppUpdate = Impedir a atualização do navegador.
@@ -42,6 +44,7 @@ policy-DisableFormHistory = Não memorizar o histórico de pesquisas e formulár
 policy-DisablePrimaryPasswordCreation = Se for true, não pode ser criada uma senha principal.
 policy-DisablePasswordReveal = Não permitir que senhas sejam reveladas em contas salvas.
 policy-DisablePocket = Desativar o recurso de salvar páginas no Pocket.
+policy-DisablePocket2 = Desativar o recurso de salvar páginas no { -pocket-brand-name }.
 policy-DisablePrivateBrowsing = Desativar a navegação privativa.
 policy-DisableProfileImport = Desativar o comando do menu para importar dados de outro navegador.
 policy-DisableProfileRefresh = Desativar o botão "Restaurar o { -brand-short-name }" na página about:support.
@@ -113,6 +116,8 @@ policy-SearchEngines = Definir configurações de mecanismos de pesquisa. Esta d
 policy-SearchSuggestEnabled = Ativar ou desativar sugestões de pesquisa.
 # For more information, see https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS/PKCS11/Module_Installation
 policy-SecurityDevices = Instalar módulos PKCS #11.
+# For more information, see https://wikipedia.org/wiki/PKCS_11
+policy-SecurityDevices2 = Adicionar ou excluir módulos PKCS #11.
 policy-ShowHomeButton = Mostrar o botão de página inicial na barra de ferramentas.
 policy-SSLVersionMax = Definir a versão SSL máxima.
 policy-SSLVersionMin = Definir a versão SSL mínima.

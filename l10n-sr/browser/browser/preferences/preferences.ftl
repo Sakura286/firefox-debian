@@ -155,6 +155,11 @@ startup-restore-warn-on-quit =
     .label = Упозори ме при изласку из прегледача
 disable-extension =
     .label = Онемогући додатак
+preferences-data-migration-header = Увези податке прегледача
+preferences-data-migration-description = Увези обележиваче, лозинке, историју и податке о аутоматском попуњавању образаца у { -brand-short-name }.
+preferences-data-migration-button =
+    .label = Увези податке
+    .accesskey = в
 tabs-group-header = Картице
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab пролази кроз картице према редоследу коришћења
@@ -765,7 +770,7 @@ sync-manage-account = Управљај налогом
 ## $email (string) - Email used for Firefox account
 
 sync-signedin-unverified = { $email } није потврђен.
-sync-signedin-login-failure = Пријавите се да бисте се поново повезали са { $email }
+sync-signedin-login-failure = Пријавите се да поново повежете { $email }
 
 ##
 
@@ -795,6 +800,7 @@ prefs-sync-now =
 ## The list of things currently syncing.
 
 sync-currently-syncing-heading = Тренутно синхронизујете следеће ставке:
+sync-syncing-across-devices-heading = Ове ставке синхронизујете на свим повезаним уређајима:
 sync-currently-syncing-bookmarks = Обележивачи
 sync-currently-syncing-history = Историја
 sync-currently-syncing-tabs = Отворене картице
@@ -823,6 +829,7 @@ sync-choose-what-to-sync-dialog3 =
     .buttonaccesskeyaccept = С
     .buttonlabelextra2 = Прекини везу…
     .buttonaccesskeyextra2 = П
+sync-choose-dialog-subtitle = Промене на листи ставки за синхронизацију биће примењене за све повезане уређаје.
 sync-engine-bookmarks =
     .label = Обележивачи
     .accesskey = б
@@ -1189,6 +1196,11 @@ permissions-microphone = Микрофон
 permissions-microphone-settings =
     .label = Подешавања…
     .accesskey = П
+# Short form for "the act of choosing sound output devices and redirecting audio to the chosen devices".
+permissions-speaker = Одабир звучника
+permissions-speaker-settings =
+    .label = Подешавања…
+    .accesskey = д
 permissions-notification = Обавештења
 permissions-notification-settings =
     .label = Подешавања…
@@ -1311,6 +1323,63 @@ httpsonly-radio-enabled-pbm =
     .label = Омогући само у приватним прозорима
 httpsonly-radio-disabled =
     .label = Онемогући
+
+## DoH Section
+
+preferences-doh-header = DNS преко HTTPS-а
+preferences-doh-description = Систем доменских имена (DNS) преко HTTPS-а шаље ваше захтеве за име домена путем шифроване везе и тако ствара безбедан DNS, што отежава другима да сазнају који сајт желите да отворите.
+# Variables:
+#   $status (string) - The status of the DoH connection
+preferences-doh-status = Статус: { $status }
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = Добављач: { $name }
+# This is displayed instead of $name in preferences-doh-resolver
+# when the DoH URL is not a valid URL
+preferences-doh-bad-url = Неважећи URL
+preferences-doh-steering-status = Користи се локални добављач
+preferences-doh-status-active = Активно
+preferences-doh-status-disabled = Искључено
+# Variables:
+#   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
+preferences-doh-status-not-active = Није активно ({ $reason })
+preferences-doh-group-message = Омогућите безбедни DNS преко:
+preferences-doh-expand-section =
+    .tooltiptext = Више информација
+preferences-doh-setting-default =
+    .label = Подразумевана заштита
+    .accesskey = П
+preferences-doh-default-desc = { -brand-short-name } одређује када треба користити DNS да би заштитио вашу приватност.
+preferences-doh-default-detailed-desc-1 = Користите безбедни DNS у регијама где је доступан
+preferences-doh-default-detailed-desc-2 = Користи подразумевани DNS разрешивач ако постоји проблем са добављачем безбедног DNS-а
+preferences-doh-default-detailed-desc-3 = Користите локалног добављача ако је могуће
+preferences-doh-default-detailed-desc-4 = Искључи када су активни VPN, родитељски надзор или корпоративне политике
+preferences-doh-default-detailed-desc-5 = Искључи када мрежа каже { -brand-short-name }-у да не користи безбедни DNS
+preferences-doh-setting-enabled =
+    .label = Појачана заштита
+    .accesskey = о
+preferences-doh-enabled-desc = Ви одлучујете када треба користити безбедни DNS и сами бирате добављача.
+preferences-doh-enabled-detailed-desc-1 = Користите провајдера по свом избору
+preferences-doh-enabled-detailed-desc-2 = Користите подразумеваног DNS добављача само ако постоји проблем са безбедним DNS-ом
+preferences-doh-setting-strict =
+    .label = Максимална заштита
+    .accesskey = М
+preferences-doh-strict-desc = { -brand-short-name } ће увек користити безбедни DNS. Видећете безбедносно упозорење пре него што употребимо DNS вашег система.
+preferences-doh-strict-detailed-desc-1 = Користите само провајдера по свом избору
+preferences-doh-strict-detailed-desc-2 = Увек упозори ако је безбедни DNS недоступан
+preferences-doh-strict-detailed-desc-3 = Ако безбедни DNS није доступан, сајт се неће отворити нити правилно радити
+preferences-doh-setting-off =
+    .label = Искључено
+    .accesskey = И
+preferences-doh-off-desc = Користи подразумевани DNS разрешивач
+preferences-doh-checkbox-warn =
+    .label = Упозори ако трећа страна активно блокира безбедни DNS
+    .accesskey = У
+preferences-doh-select-resolver = Изаберите добављача:
+preferences-doh-exceptions-description = { -brand-short-name } неће користити безбедни DNS на овим сајтовима
+preferences-doh-manage-exceptions =
+    .label = Управљај изузецима…
+    .accesskey = з
 
 ## The following strings are used in the Download section of settings
 

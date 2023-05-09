@@ -266,28 +266,6 @@ colorways-cfr-header-today = Le tonalità Voci indipendenti scadono oggi
 
 ## Cookie Banner Handling CFR
 
-# Alternate headline for localization: "See fewer cookie requests"
-cfr-cookiebanner-header = Stop ai banner per i cookie
-cfr-cookiebanner-body = Consenti a { -brand-short-name }, se possibile, di rifiutare automaticamente tutte le richieste per i cookie.
-cfr-cookiebanner-accept-button-v2 = Rifiuta richieste
-  .accesskey = R
-cfr-cookiebanner-reject-button = Non adesso
-  .accesskey = N
-
-cfr-cookiebanner-header-variant-1 = Liberati dei pop-up per i cookie
-cfr-cookiebanner-body-variant-1 = Consenti a { -brand-short-name } di rispondere automaticamente alle richieste nei pop-up per i cookie, così potrai ritornare a navigare senza distrazioni. Dove possibile, { -brand-short-name } rifiuterà tutte le richieste.
-cfr-cookiebanner-accept-button-variant-1 = Elimina pop-up
-  .accesskey = E
-cfr-cookiebanner-reject-button-variant-1 = No grazie
-  .accesskey = N
-
-cfr-cookiebanner-header-variant-2 = Riduzione banner per i cookie
-cfr-cookiebanner-body-variant-2 = Riduci il numero di banner visualizzati consentendo a { -brand-short-name }, se possibile, di rifiutare la richiesta di consenso per i cookie da parte di un sito.
-cfr-cookiebanner-accept-button-variant-2 = Consenti
-  .accesskey = C
-cfr-cookiebanner-reject-button-variant-2 = Non adesso
-  .accesskey = N
-
 ## Cookie Banner Handling CFR
 
 cfr-cbh-header = Consentire a { -brand-short-name } di rifiutare automaticamente i banner per i cookie?
@@ -303,7 +281,16 @@ july-jam-headline = Sempre dalla tua parte
 july-jam-body = Ogni mese { -brand-short-name } blocca in media oltre 3.000 elementi traccianti per ciascun utente, offrendoti un accesso sicuro e veloce alla parte migliore di Internet.
 july-jam-set-default-primary = Apri i miei link con { -brand-short-name }
 
+fox-doodle-pin-headline = Bentornato
+
+# “indie” is short for the term “independent”.
+# In this instance, free from outside influence or control.
+fox-doodle-pin-body = Un promemoria al volo: puoi tenere il tuo browser indipendente preferito sempre a portata di clic.
+fox-doodle-pin-primary = Apri i miei link con { -brand-short-name }
+fox-doodle-pin-secondary = Non adesso
+
 ## These strings are used in the Set Firefox as Default PDF Handler for Existing Users experiment
 
 set-default-pdf-handler-headline = <strong>Ora puoi aprire i tuoi PDF in { -brand-short-name }.</strong> Modifica o firma i moduli direttamente nel tuo browser. Per iniziare, cerca “PDF” nelle impostazioni.
 set-default-pdf-handler-primary = OK
+

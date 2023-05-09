@@ -743,6 +743,7 @@ prefs-sync-now =
 ## The list of things currently syncing.
 
 sync-currently-syncing-heading = Atualmente, está a sincronizar estes itens:
+sync-syncing-across-devices-heading = Está a sincronizar estes itens em todos os seus dispositivos associados:
 sync-currently-syncing-bookmarks = Marcadores
 sync-currently-syncing-history = Histórico
 sync-currently-syncing-tabs = Separadores abertos
@@ -771,6 +772,7 @@ sync-choose-what-to-sync-dialog3 =
     .buttonaccesskeyaccept = G
     .buttonlabelextra2 = Desligar...
     .buttonaccesskeyextra2 = D
+sync-choose-dialog-subtitle = As alterações à lista de itens a sincronizar serão refletidas em todos os seus dispositivos associados.
 sync-engine-bookmarks =
     .label = Marcadores
     .accesskey = M
@@ -1014,7 +1016,7 @@ addressbar-quickactions-learn-more = Saber mais
 content-blocking-enhanced-tracking-protection = Proteção melhorada contra a monitorização
 content-blocking-section-top-level-description = Os rastreadores seguem-no na Internet para recolher informação sobre os seus hábitos e interesses de navegação. O { -brand-short-name } bloqueia muitos destes rastreadores e outros scripts maliciosos.
 content-blocking-learn-more = Saber mais
-content-blocking-fpi-incompatibility-warning = Está a utilizar o isolamento primário (FPI), que substitui algumas das configurações de cookies do { -brand-short-name }.
+content-blocking-fpi-incompatibility-warning = Está a utilizar o isolamento primário (FPI), que substitui algumas das definições de cookies do { -brand-short-name }.
 
 ## These strings are used to define the different levels of
 ## Enhanced Tracking Protection.
@@ -1230,6 +1232,63 @@ httpsonly-radio-enabled-pbm =
     .label = Ativar o modo Apenas HTTPS somente em janelas privadas
 httpsonly-radio-disabled =
     .label = Não ativar o modo apenas HTTPS
+
+## DoH Section
+
+preferences-doh-header = DNS sobre HTTPS
+preferences-doh-description = O Domain Name System (DNS) sobre HTTPS envia o seu pedido de nome de domínio através de uma ligação encriptada, criando um DNS seguro e tornando mais difícil para os outros verem qual o site que está prestes a aceder.
+# Variables:
+#   $status (string) - The status of the DoH connection
+preferences-doh-status = Estado: { $status }
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = Fornecedor: { $name }
+# This is displayed instead of $name in preferences-doh-resolver
+# when the DoH URL is not a valid URL
+preferences-doh-bad-url = URL inválido
+preferences-doh-steering-status = A utilizar um fornecedor local
+preferences-doh-status-active = Ativo
+preferences-doh-status-disabled = Desligado
+# Variables:
+#   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
+preferences-doh-status-not-active = Inativo ({ $reason })
+preferences-doh-group-message = Ative o DNS seguro usando:
+preferences-doh-expand-section =
+    .tooltiptext = Mais informação
+preferences-doh-setting-default =
+    .label = Proteção padrão
+    .accesskey = P
+preferences-doh-default-desc = O { -brand-short-name } decide quando usar DNS seguro para proteger a sua privacidade.
+preferences-doh-default-detailed-desc-1 = Use DNS seguro em regiões onde está disponível
+preferences-doh-default-detailed-desc-2 = Utilize o seu tradutor de DNS padrão se houver um problema com o fornecedor de DNS seguro
+preferences-doh-default-detailed-desc-3 = Utilizar um forncedor local, se possível
+preferences-doh-default-detailed-desc-4 = Desligar quando a VPN, controlo parental ou as políticas empresariais estiverem ativas
+preferences-doh-default-detailed-desc-5 = Desativar quando uma rede informar que o { -brand-short-name } não deve usar DNS seguro
+preferences-doh-setting-enabled =
+    .label = Maior Proteção
+    .accesskey = M
+preferences-doh-enabled-desc = Você controla quando deve utilizar DNS seguro e escolhe o seu fornecedor.
+preferences-doh-enabled-detailed-desc-1 = Usar o fornecedor que selecionar
+preferences-doh-enabled-detailed-desc-2 = Utilize o seu tradutor de DNS padrão apenas se existir um problema com o DNS seguro
+preferences-doh-setting-strict =
+    .label = Proteção Máxima
+    .accesskey = m
+preferences-doh-strict-desc = O { -brand-short-name } utilizará sempre DNS seguro. Irá ver um aviso de risco de segurança antes de utilizarmos o DNS do seu sistema.
+preferences-doh-strict-detailed-desc-1 = Usar apenas o fornecedor que selecionar
+preferences-doh-strict-detailed-desc-2 = Avisar sempre que o DNS seguro não estiver disponível
+preferences-doh-strict-detailed-desc-3 = Se o DNS seguro não estiver disponível, os sites não serão carregados ou não funcionarão corretamente
+preferences-doh-setting-off =
+    .label = Desligado
+    .accesskey = D
+preferences-doh-off-desc = Utilize o seu tradutor de DNS padrão
+preferences-doh-checkbox-warn =
+    .label = Avisar se um terceiro impede ativamente a segurança do DNS
+    .accesskey = A
+preferences-doh-select-resolver = Escolha o fornecedor:
+preferences-doh-exceptions-description = O { -brand-short-name } não utilizará DNS seguro nestes sites
+preferences-doh-manage-exceptions =
+    .label = Gerir exceções…
+    .accesskey = G
 
 ## The following strings are used in the Download section of settings
 

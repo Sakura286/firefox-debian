@@ -1,12 +1,10 @@
 fixes/Allow-.js-preference-files-to-set-locked-prefs-with-.patch
-fixes/Bug-1827950-Don-t-attempt-to-use-font-extents-if-we-.patch
 porting/Add-xptcall-support-for-SH4-processors.patch
 porting/NSS-Fix-FTBFS-on-Hurd-because-of-MAXPATHLEN.patch
 porting/Use-NEON_FLAGS-instead-of-VPX_ASFLAGS-for-libaom-neo.patch
 porting/Work-around-GCC-ICE-on-mips-i386-and-s390x.patch
 porting/Work-around-another-GCC-ICE-on-arm.patch
 porting/Use-compiler-macros-to-detect-big-endian.patch
-porting/Bug-1822827-Remove-explicit-NEON-flags-from-skia-bui.patch
 prefs/Set-DPI-to-system-settings.patch
 prefs/Don-t-auto-disable-extensions-in-system-directories.patch
 debian-hacks/Avoid-wrong-sessionstore-data-to-keep-windows-out-of.patch
@@ -16,7 +14,6 @@ debian-hacks/Add-debian-extra-stuff-to-upstream-build-system-dire.patch
 debian-hacks/Don-t-build-image-gtests.patch
 debian-hacks/Use-the-Mozilla-Location-Service-key-when-the-Google.patch
 debian-hacks/Avoid-using-vmrs-vmsr-on-armel.patch
-debian-hacks/Use-build-id-as-langpack-version-for-reproducibility.patch
 debian-hacks/Fix-math_private.h-for-i386-FTBFS.patch
 debian-hacks/Work-around-bz-1775202-to-fix-FTBFS-on-ppc64el.patch
 debian-hacks/Allow-to-override-rust-LTO-flag.patch

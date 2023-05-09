@@ -219,6 +219,7 @@ newtab-discovery-empty-section-topstories-timed-out = ¡Uy! B'ama nisamajïx re 
 
 # This is shown at the bottom of the trending stories section and precedes a list of links to popular topics.
 newtab-pocket-read-more = Nima'q taq Na'oj:
+newtab-pocket-new-topics-title = ¿La ye'awajo' ch'aqa' chik natab'äl? Ke'atz'eta' re taq ruwachinel { -pocket-brand-name }
 newtab-pocket-more-recommendations = Ch'aqa' chik taq Chilab'enïk
 newtab-pocket-learn-more = Tetamäx ch'aqa' chik
 newtab-pocket-cta-button = Tik'ul { -pocket-brand-name }
@@ -240,6 +241,10 @@ newtab-pocket-last-card-image =
 # A save to Pocket button that shows over the card thumbnail on hover.
 newtab-pocket-save = Tiyak
 newtab-pocket-saved = Xyak
+
+## Pocket content onboarding experience dialog and modal for new users seeing the Pocket section for the first time, shown as the first item in the Pocket section.
+
+newtab-pocket-onboarding-discover = Tawila' ri rutzil ajk'amaya'l
 
 ## Error Fallback Content.
 ## This message and suggested action link are shown in each section of UI that fails to render.

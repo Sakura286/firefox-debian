@@ -410,6 +410,7 @@ identity-connection-not-secure-security-view = No esteu connectat de forma segur
 identity-connection-verified = Esteu connectat de forma segura a aquest lloc.
 identity-ev-owner-label = Certificat emès per a:
 identity-description-custom-root = Mozilla no reconeix aquest emissor de certificats. És possible que l'hagi afegit el vostre sistema operatiu o un administrador. <label data-l10n-name="link">Més informació</label>
+identity-description-custom-root2 = Mozilla no reconeix aquest emissor de certificats. És possible que l'hagi afegit el vostre sistema operatiu o un administrador.
 identity-remove-cert-exception =
     .label = Elimina l'excepció
     .accesskey = x
@@ -418,9 +419,12 @@ identity-description-insecure-login-forms = La informació d'inici de sessió qu
 identity-description-weak-cipher-intro = La connexió a aquest lloc web utilitza un xifratge feble i no és privada.
 identity-description-weak-cipher-risk = Altres persones podrien visualitzar la informació o modificar el comportament del lloc web.
 identity-description-active-blocked = El { -brand-short-name } ha blocat parts d'aquesta pàgina que no són segures. <label data-l10n-name="link">Més informació</label>
+identity-description-active-blocked2 = El { -brand-short-name } ha blocat parts d'aquesta pàgina que no són segures.
 identity-description-passive-loaded = La connexió no és privada i la informació que compartiu amb el lloc podria ser visualitzada per altres persones.
 identity-description-passive-loaded-insecure = Aquest lloc web inclou contingut que no és segur (com les imatges). <label data-l10n-name="link">Més informació</label>
 identity-description-passive-loaded-mixed = Malgrat que el { -brand-short-name } ha blocat parts del contingut, encara hi ha contingut de la pàgina que no és segur (such as images). <label data-l10n-name="link">Més informació</label>
+identity-description-passive-loaded-insecure2 = Aquest lloc web inclou contingut que no és segur (com les imatges).
+identity-description-passive-loaded-mixed2 = Malgrat que el { -brand-short-name } ha blocat parts del contingut, encara hi ha contingut de la pàgina que no és segur (such as images).
 identity-description-active-loaded = Aquest lloc web inclou contingut que no és segur (com els scripts) i la connexió no és privada.
 identity-description-active-loaded-insecure = La informació que compartiu amb aquest lloc podria ser visualitzada per altres persones (com contrasenyes, missatges, targetes de crèdit, etc.).
 identity-learn-more =
@@ -664,7 +668,13 @@ reader-view-close-button =
     .aria-label = Tanca la vista de lectura
 
 ## Picture-in-Picture urlbar button
+## Variables:
+##   $shortcut (String) - Keyboard shortcut to execute the command.
 
+picture-in-picture-urlbar-button-open =
+    .tooltiptext = Obre en mode d'Imatge sobre imatge ({ $shortcut })
+picture-in-picture-urlbar-button-close =
+    .tooltiptext = Tanca el mode d'Imatge sobre imatge ({ $shortcut })
 
 ## Full Screen and Pointer Lock UI
 
@@ -811,6 +821,9 @@ toolbar-overflow-customize-button =
 toolbar-button-email-link =
     .label = Envia l'enllaç per correu
     .tooltiptext = Envia per correu un enllaç a aquesta pàgina
+toolbar-button-logins =
+    .label = Contrasenyes
+    .tooltiptext = Vegeu i gestioneu les contrasenyes que heu desat
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =

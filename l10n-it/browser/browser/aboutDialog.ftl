@@ -22,6 +22,7 @@ update-noUpdatesFound = { -brand-short-name } è aggiornato
 aboutdialog-update-checking-failed = Impossibile controllare la disponibilità di aggiornamenti.
 update-otherInstanceHandlingUpdates = Aggiornamento di { -brand-short-name } in corso in un’altra istanza
 update-manual = Aggiornamenti disponibili su <label data-l10n-name="manual-link"/>
+aboutdialog-update-manual = Aggiornamenti disponibili su <a data-l10n-name="manual-link"/>
 update-unsupported = Non è possibile installare ulteriori aggiornamenti su questo sistema. <label data-l10n-name="unsupported-link">Ulteriori informazioni</label>
 update-restarting = Riavvio…
 update-internal-error = Impossibile verificare la disponibilità di aggiornamenti a causa di un errore interno. Aggiornamenti disponibili a <label data-l10n-name="manual-link"/>
@@ -40,3 +41,4 @@ bottomLinks-rights = Diritti dell’utente finale
 bottomLinks-privacy = Informativa sulla privacy
 aboutDialog-version = { $version } ({ $bits } bit)
 aboutDialog-version-nightly = { $version } ({ $isodate }) ({ $bits } bit)
+

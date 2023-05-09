@@ -61,26 +61,6 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } wužywarjow
     }
 
-## Cookie Banner Handling Onboarding
-
-# Simplified version of the headline if the original text doesn't work
-# in your language: `See fewer cookie requests`.
-cfr-cookie-banner-handling-header = Pšec z cookiejowymi chórgojami!
-cfr-cookie-banner-accept-button = Napšašowanja zachyśiś
-    .accesskey = N
-cfr-cookie-banner-reject-button = Nic něnto
-    .accesskey = N
-cfr-cookie-banner-handling-header-variant-1 = Mjenjej cookiejowych wuskokujucych woknow wiźeś
-cfr-cookie-banner-accept-button-variant-1 = Wuskokujuce wokna zachyśiś
-    .accesskey = u
-cfr-cookie-banner-reject-button-variant-1 = Ně, źěkujom se
-    .accesskey = N
-cfr-cookie-banner-handling-header-variant-2 = Reducěrowanje cookiejowych chórgojow
-cfr-cookie-banner-accept-button-variant-2 = Dowóliś
-    .accesskey = D
-cfr-cookie-banner-reject-button-variant-2 = Nic něnto
-    .accesskey = N
-
 ## Firefox Accounts Message
 
 cfr-doorhanger-bookmark-fxa-header = Synchronizěrujśo swóje cytańske znamjenja wšuźi.
@@ -229,6 +209,7 @@ firefoxview-cfr-primarybutton = Wopytajśo jen
 firefoxview-cfr-secondarybutton = Nic něnto
     .accesskey = N
 firefoxview-cfr-header-v2 = Cyńśo tam malsnje dalej, źož sćo pśestał
+firefoxview-cfr-body-v2 = Wobstarajśo se zacynjone rejtariki slědk a pśejźćo mjazy rědami z { -firefoxview-brand-name }.
 
 ## Firefox View Spotlight
 
@@ -242,27 +223,35 @@ firefoxview-spotlight-promo-secondarybutton = Pśeskócyś
 
 colorways-cfr-primarybutton = Barwowu kombinaciju wubraś
     .accesskey = B
+# "shades" refers to the different color options available to users in colorways.
+colorways-cfr-body = Zabarwiśo swój wobglědowak z ekskluziwnymi barwowymi wósnjami { -brand-short-name }, kótarež su wót głosow inspirěrowane, kótarež su změnili kulturu.
+colorways-cfr-header-28days = Barwowe kombinacije „Njewótwisne głose“  16. januara spadnu
+colorways-cfr-header-14days = Barwowe kombinacije „Njewótwisne głose“  za dwa tyźenja spadnu
+colorways-cfr-header-7days = Barwowe kombinacije „Njewótwisne głose“  w toś tom tyźenju spadnu
+colorways-cfr-header-today = Barwowe kombinacije „Njewótwisne głose“ źinsa spadnu
 
 ## Cookie Banner Handling CFR
 
-# Alternate headline for localization: "See fewer cookie requests"
-cfr-cookiebanner-header = Pšec z cookiejowymi chórgojami!
-cfr-cookiebanner-accept-button-v2 = Napšašowanja wótpokazaś
-    .accesskey = N
-cfr-cookiebanner-reject-button = Nic něnto
-    .accesskey = N
-cfr-cookiebanner-header-variant-1 = Mjenjej cookiejowych wuskokujucych woknow wiźeś
-cfr-cookiebanner-accept-button-variant-1 = Wuskokujuce wokna zachyśiś
-    .accesskey = u
-cfr-cookiebanner-reject-button-variant-1 = Ně, źěkujom se
-    .accesskey = N
-cfr-cookiebanner-header-variant-2 = Reducěrowanje cookiejowych chórgojow
-cfr-cookiebanner-accept-button-variant-2 = Dowóliś
-    .accesskey = D
-cfr-cookiebanner-reject-button-variant-2 = Nic něnto
+cfr-cbh-header = { -brand-short-name } dowóliś cookiejowe chórgoji wótpokazaś?
+cfr-cbh-body = { -brand-short-name } móžo awtomatiski wjele napšašowanjow cookiejowych chórgojow wótpokazaś.
+cfr-cbh-confirm-button = Cookiejowe chórgoji reducěrowaś
+    .accesskey = C
+cfr-cbh-dismiss-button = Nic něnto
     .accesskey = N
 
 ## These strings are used in the Fox doodle Pin/set default spotlights
 
 july-jam-headline = Smy was zapśimjeli
+july-jam-body = Kuždy mjasec { -brand-short-name } w pśerězku wěcej ako 3000 pśeslědowakow na wužywarja blokěrujo a dawa wam wěsty, malsny pśistup k dobremu internetoju.
 july-jam-set-default-primary = Móje wótkaze z { -brand-short-name } wócyniś
+fox-doodle-pin-headline = Witajśo slědk
+# “indie” is short for the term “independent”.
+# In this instance, free from outside influence or control.
+fox-doodle-pin-body = How jo krotke dopomnjeśe, až móžośo swój nejlubšy njewótwisny wobglědowak jano kliknjenje pśec měś.
+fox-doodle-pin-primary = Móje wótkaze z { -brand-short-name } wócyniś
+fox-doodle-pin-secondary = Nic něnto
+
+## These strings are used in the Set Firefox as Default PDF Handler for Existing Users experiment
+
+set-default-pdf-handler-headline = <strong>Waše PDF se něnto w { -brand-short-name } wócynjaju.</strong> Wobźěłajśo abo signěrujćśoformulary direktnje w swójom wobglědowaku. Aby to změnił, pytajśo za „PDF“ w swójich nastajenjach.
+set-default-pdf-handler-primary = Som zrozměł

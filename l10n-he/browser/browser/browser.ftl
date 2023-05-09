@@ -144,6 +144,8 @@ urlbar-tip-icon-description =
     .alt = עצה:
 urlbar-result-menu-button =
     .title = פתיחת תפריט
+urlbar-result-menu-button-feedback = משוב
+    .title = פתיחת תפריט
 urlbar-result-menu-learn-more =
     .label = מידע נוסף
     .accesskey = מ
@@ -410,6 +412,7 @@ identity-connection-not-secure-security-view = החיבור שלך לאתר זה
 identity-connection-verified = החיבור שלך לאתר זה מאובטח.
 identity-ev-owner-label = האישור הונפק עבור:
 identity-description-custom-root = ‏Mozilla אינה מזהה את מנפיק האישורים הזה. ייתכן שהוא נוסף ממערכת ההפעלה שלך או על־ידי מנהל מערכת. <label data-l10n-name="link">מידע נוסף</label>
+identity-description-custom-root2 = ‏Mozilla אינה מזהה את מנפיק האישורים הזה. ייתכן שהוא נוסף ממערכת ההפעלה שלך או על־ידי מנהל מערכת.
 identity-remove-cert-exception =
     .label = הסרת חריגה
     .accesskey = ס
@@ -418,9 +421,12 @@ identity-description-insecure-login-forms = פרטי ההתחברות שיוכנ
 identity-description-weak-cipher-intro = החיבור שלך לאתר זה משתמש בהצפנה חלשה ואינו פרטי.
 identity-description-weak-cipher-risk = אנשים אחרים יכולים לצפות במידע שלך או לשנות את התנהגות האתר.
 identity-description-active-blocked = { -brand-short-name } חסם חלקים שאינם בטוחים בדף זה. <label data-l10n-name="link">מידע נוסף</label>
+identity-description-active-blocked2 = { -brand-short-name } חסם חלקים שאינם בטוחים בדף זה.
 identity-description-passive-loaded = החיבור שלך לאתר זה אינו פרטי, ומידע שישותף עם האתר עשוי להיות נגיש לאחרים.
 identity-description-passive-loaded-insecure = אתר זה מכיל תוכן שאינו מאובטח (כגון תמונות). <label data-l10n-name="link">מידע נוסף</label>
 identity-description-passive-loaded-mixed = למרות ש־{ -brand-short-name } חסם חלק מהתוכן, עדיין קיים בדף תוכן שאינו מאובטח (כגון תמונות). <label data-l10n-name="link">מידע נוסף</label>
+identity-description-passive-loaded-insecure2 = אתר זה מכיל תוכן שאינו מאובטח (כגון תמונות).
+identity-description-passive-loaded-mixed2 = למרות ש־{ -brand-short-name } חסם חלק מהתוכן, עדיין קיים בדף תוכן שאינו מאובטח (כגון תמונות).
 identity-description-active-loaded = אתר זה מכיל תוכן שאינו מאובטח (כגון תסריטים) והחיבור שלך אליו אינו פרטי.
 identity-description-active-loaded-insecure = מידע שישותף עם אתר זה, כגון ססמאות, הודעות, פרטי כרטיס האשראי וכדומה, עשוי להיות נגיש לאחרים.
 identity-learn-more =
@@ -663,9 +669,13 @@ reader-view-close-button =
     .aria-label = סגירת תצוגת הקריאה
 
 ## Picture-in-Picture urlbar button
+## Variables:
+##   $shortcut (String) - Keyboard shortcut to execute the command.
 
-picture-in-picture-urlbar-button =
-    .tooltiptext = הפעלה או כיבוי מצב תמונה בתוך תמונה
+picture-in-picture-urlbar-button-open =
+    .tooltiptext = פתיחת תמונה בתוך תמונה ({ $shortcut })
+picture-in-picture-urlbar-button-close =
+    .tooltiptext = סגירת תמונה בתוך תמונה ({ $shortcut })
 
 ## Full Screen and Pointer Lock UI
 

@@ -132,6 +132,7 @@ startup-restore-warn-on-quit =
 disable-extension =
     .label = Moĩmbaha Monge
 preferences-data-migration-header = Emba’egueru kundahára mba’ekuaarãgui
+preferences-data-migration-description = Egueru techaukaha, ñe’ẽñemi, tembiasakue ha mba’ekuaarã henyhẽva ijehegui { -brand-short-name }-pe.
 preferences-data-migration-button =
     .label = Mba’ekuaarã Mba’egueru
     .accesskey = m
@@ -742,6 +743,7 @@ prefs-sync-now =
 ## The list of things currently syncing.
 
 sync-currently-syncing-heading = Ko’ág̃aite oñembojuehe ko’ã mba’epuru:
+sync-syncing-across-devices-heading = Oñembojuehepa ko’ã kyta opavavete ne mba’e’oka omba’apóvape:
 sync-currently-syncing-bookmarks = Techaukaha
 sync-currently-syncing-history = Tembiasakue
 sync-currently-syncing-tabs = Tendayke ijurujáva
@@ -770,6 +772,7 @@ sync-choose-what-to-sync-dialog3 =
     .buttonaccesskeyaccept = S
     .buttonlabelextra2 = Emboty tembiapo…
     .buttonaccesskeyextra2 = D
+sync-choose-dialog-subtitle = Umi moambuepy kyta rysýigua oñembojuehétava ojehecháta opaite ne mba’e’oka omba’apóvape.
 sync-engine-bookmarks =
     .label = Techaukaha
     .accesskey = m
@@ -974,6 +977,7 @@ sitedata-cookies-exceptions =
 ## Privacy Section - Cookie Banner Handling
 
 cookie-banner-handling-header = Kookie Banner Ñemomichĩ
+cookie-banner-handling-description = { -brand-short-name } omboykese ijehegui opaite kookie mba’ejerure umi tenda ojokupytývape.
 cookie-banner-learn-more = Kuaave
 forms-handle-cookie-banners =
     .label = Emomichĩ kookie banner
@@ -1226,6 +1230,63 @@ httpsonly-radio-enabled-pbm =
     .label = Embojuruja HTTPS año ayvu opaite ovetãme
 httpsonly-radio-disabled =
     .label = Ani embojuruja HTTPS año ayvu
+
+## DoH Section
+
+preferences-doh-header = DNS HTTPS reheguáva
+preferences-doh-description = Pe apopyvusu rendatee réra (DNS) HTTPS rehegua omondo mba’ejerure tendatee réra jeike ipapapýva rupive, omoheñóiva peteĩ DNS hekorosãva ha ombohasyve ambuépe ohechávo mba’ete ñanduti rendápe ojeike.
+# Variables:
+#   $status (string) - The status of the DoH connection
+preferences-doh-status = Tekotee: { $status }
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = Me’ẽhára: { $name }
+# This is displayed instead of $name in preferences-doh-resolver
+# when the DoH URL is not a valid URL
+preferences-doh-bad-url = URL ndoikóiva
+preferences-doh-steering-status = Eipurúvo me’ẽhára pepeteguáva
+preferences-doh-status-active = Myandy
+preferences-doh-status-disabled = Mboguepyre
+# Variables:
+#   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
+preferences-doh-status-not-active = Oku’e’ỹva ({ $reason })
+preferences-doh-group-message = Embojuruja DNS hekorosãva eipurúvo:
+preferences-doh-expand-section =
+    .tooltiptext = Maranduve
+preferences-doh-setting-default =
+    .label = Ñemoã ijypyguáva
+    .accesskey = D
+preferences-doh-default-desc = { -brand-short-name } oikuaa oipurúta vove DNS hekorosãva omo’ã hag̃ua nde rekoñemi.
+preferences-doh-default-detailed-desc-1 = Eipuru DNS hekorosãva tendaguasu ikatuhápe
+preferences-doh-default-detailed-desc-2 = Eipuru DNS rechaporãha ijypykuéva oĩramo apañuãi DNS hekorosãva me’ẽhára ndive
+preferences-doh-default-detailed-desc-3 = Eipuru me’ẽhara ag̃uigua ikatúramo
+preferences-doh-default-detailed-desc-4 = Eipe’a pe VPN, pehẽngue jehecharã térã mba’apohaguasu oñemyandývo
+preferences-doh-default-detailed-desc-5 = Eipe’a pe pyha he’ívo { -brand-short-name }-pe ani hag̃ua oipuru DNS hekorosãva
+preferences-doh-setting-enabled =
+    .label = Ñemo’ã Tuichavéva
+    .accesskey = I
+preferences-doh-enabled-desc = Nde eikuaáta araka’e eipurúta DNS hekorosãva ha eiporavo me’ẽhára.
+preferences-doh-enabled-detailed-desc-1 = Eipuru me’ẽhára poravopyre
+preferences-doh-enabled-detailed-desc-2 = Eipuru DNS rechaporãha ijypykuéva oĩramo apañuãi DNS hekorosãva me’ẽhára ndive
+preferences-doh-setting-strict =
+    .label = Ñemo’ã tuichavéva
+    .accesskey = M
+preferences-doh-strict-desc = { -brand-short-name } oipurumeméta DNS hekorosãva. Ojehecháta kyhyjerã tekorosã marãkuaáva roipuru mboyve DNS apopyvusugua.
+preferences-doh-strict-detailed-desc-1 = Eipuru me’ẽhára poravopyre añoite
+preferences-doh-strict-detailed-desc-2 = Emombe’úke pe DNS hekorosãva ndoikóiramo
+preferences-doh-strict-detailed-desc-3 = Pe DNS hekorosãva ndojepurukuaáiramo tenda nahenyhẽi ha ndoikoporãmo’ãi.
+preferences-doh-setting-off =
+    .label = Mboguepyre
+    .accesskey = O
+preferences-doh-off-desc = Eipuru DNS rekochaukaha ijypykuéva
+preferences-doh-checkbox-warn =
+    .label = Ehecháke ambuéva ojokoséramo DNS hekorosãva
+    .accesskey = W
+preferences-doh-select-resolver = Eiporavo me’ẽha:
+preferences-doh-exceptions-description = { -brand-short-name } ndoipurumo’ãi DNS hekorosãva ko’ã tendápe
+preferences-doh-manage-exceptions =
+    .label = Eñangareko oĩ’ỹva…
+    .accesskey = x
 
 ## The following strings are used in the Download section of settings
 

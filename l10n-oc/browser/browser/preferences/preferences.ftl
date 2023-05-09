@@ -1229,6 +1229,50 @@ httpsonly-radio-enabled-pbm =
 httpsonly-radio-disabled =
     .label = Activar pas lo mòde HTTPS solament
 
+## DoH Section
+
+preferences-doh-header = DNS sus HTTPS
+# Variables:
+#   $status (string) - The status of the DoH connection
+preferences-doh-status = Estat : { $status }
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = Provesidor : { $name }
+# This is displayed instead of $name in preferences-doh-resolver
+# when the DoH URL is not a valid URL
+preferences-doh-bad-url = URL invalida
+preferences-doh-steering-status = En utilizant un provesidor local
+preferences-doh-status-active = Actiu
+preferences-doh-status-disabled = Desactivat
+# Variables:
+#   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
+preferences-doh-status-not-active = Inactiu ({ $reason })
+preferences-doh-group-message = Activar lo DNS segur amb :
+preferences-doh-expand-section =
+    .tooltiptext = Mai d’informacions
+preferences-doh-setting-default =
+    .label = Proteccion per defaut
+    .accesskey = d
+preferences-doh-default-desc = { -brand-short-name } decidís quant utilizar lo DNS segur per protegir vòstra vida privada.
+preferences-doh-default-detailed-desc-1 = Utilizar lo DNS segur dins las regions ont es disponible
+preferences-doh-setting-enabled =
+    .label = Proteccion espandida
+    .accesskey = e
+preferences-doh-enabled-desc = Contrarotlatz quand volètz utilizar lo DNS segur e causissètz vòstre provesidor.
+preferences-doh-enabled-detailed-desc-1 = Utilizar lo provesidor qu’avètz seleccionat
+preferences-doh-setting-strict =
+    .label = Proteccion maximala
+    .accesskey = m
+preferences-doh-off-desc = Utilizar lo servidor de resolucion DNS per defaut
+preferences-doh-checkbox-warn =
+    .label = Avertir se un tèrç empacha d’utilizar lo DNS segur
+    .accesskey = A
+preferences-doh-select-resolver = Causir lo provesidor :
+preferences-doh-exceptions-description = { -brand-short-name } utilizarà pas lo DNS segur per aquestes sites
+preferences-doh-manage-exceptions =
+    .label = Gerir las excepcions…
+    .accesskey = x
+
 ## The following strings are used in the Download section of settings
 
 desktop-folder-name = Burèu

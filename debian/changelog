@@ -1,3 +1,9 @@
+firefox-esr (102.11.0esr-1~deb10u1) buster-security; urgency=medium
+
+  * Backport to buster.
+
+ -- Emilio Pozuelo Monfort <pochu@debian.org>  Wed, 10 May 2023 10:18:11 +0200
+
 firefox-esr (102.11.0esr-1) unstable; urgency=medium
 
   * New upstream release.

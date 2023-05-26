@@ -1,2 +1,2 @@
-20230504192738
-https://hg.mozilla.org/releases/mozilla-release/rev/484eaf4a955245421f5b6a29a4f7cf28a2a2dc1d
+20230522134052
+https://hg.mozilla.org/releases/mozilla-release/rev/f33c60c4ff99d5beed15c73b80250287090e2861

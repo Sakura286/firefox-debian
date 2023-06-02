@@ -140,6 +140,17 @@ urlbar-tip-icon-description =
     .alt = Savjet:
 urlbar-result-menu-button =
     .title = Otvori izbornik
+urlbar-result-menu-button-feedback = Povratne informacije
+    .title = Otvori izbornik
+urlbar-result-menu-learn-more =
+    .label = Saznaj više
+    .accesskey = S
+urlbar-result-menu-remove-from-history =
+    .label = Ukloni iz povijesti
+    .accesskey = U
+urlbar-result-menu-tip-get-help =
+    .label = Zatraži pomoć
+    .accesskey = Z
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -665,6 +676,10 @@ reader-view-close-button =
 ## Variables:
 ##   $shortcut (String) - Keyboard shortcut to execute the command.
 
+picture-in-picture-urlbar-button-open =
+    .tooltiptext = Otvori sliku u slici ({ $shortcut })
+picture-in-picture-urlbar-button-close =
+    .tooltiptext = Zatvori sliku u slici ({ $shortcut })
 
 ## Full Screen and Pointer Lock UI
 
@@ -811,6 +826,9 @@ toolbar-overflow-customize-button =
 toolbar-button-email-link =
     .label = Pošalji poveznicu e-poštom
     .tooltiptext = Pošalji e-poštom poveznicu na ovu stranicu
+toolbar-button-logins =
+    .label = Lozinke
+    .tooltiptext = Pogledaj i upravljaj tvojim lozinkama
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
@@ -971,4 +989,44 @@ refresh-blocked-allow =
 
 ## Popup Notification
 
+
+## Add-on Pop-up Notifications
+
+popup-notification-addon-install-unsigned =
+    .value = (Nepotvrđeno)
 popup-notification-xpinstall-prompt-learn-more = Naučite više o sigurnom instaliranju dodataka
+
+## Pop-up warning
+
+# Variables:
+#   $popupCount (Number): the number of pop-ups blocked.
+popup-warning-message =
+    { $popupCount ->
+        [one] { -brand-short-name } je spriječio otvaranje skočnog prozora na ovoj stranici.
+        [few] { -brand-short-name } je spriječio otvaranje { $popupCount } skočna prozora na ovoj stranici.
+       *[other] { -brand-short-name } je spriječio otvaranje { $popupCount } skočnih prozora na ovoj stranici.
+    }
+# The singular form is left out for English, since the number of blocked pop-ups is always greater than 1.
+# Variables:
+#   $popupCount (Number): the number of pop-ups blocked.
+popup-warning-exceeded-message =
+    { $popupCount ->
+        [one] { -brand-short-name } je spriječio ovu stranicu da otvori više od { $popupCount } skočnog prozora.
+        [few] { -brand-short-name } je spriječio ovu stranicu da otvori više od { $popupCount } skočna prozora.
+       *[other] { -brand-short-name } je spriječio ovu stranicu da otvori više od { $popupCount } skočnih prozora.
+    }
+popup-warning-button =
+    .label =
+        { PLATFORM() ->
+            [windows] Mogućnosti
+           *[other] Postavke
+        }
+    .accesskey =
+        { PLATFORM() ->
+            [windows] o
+           *[other] P
+        }
+# Variables:
+#   $popupURI (String): the URI for the pop-up window
+popup-show-popup-menuitem =
+    .label = Prikaži '{ $popupURI }'

@@ -144,6 +144,8 @@ urlbar-tip-icon-description =
     .alt = Dica:
 urlbar-result-menu-button =
     .title = Abrir menu
+urlbar-result-menu-button-feedback = Feedback
+    .title = Abrir menu
 urlbar-result-menu-learn-more =
     .label = Saber mais
     .accesskey = S
@@ -995,4 +997,47 @@ firefox-relay-offer-what-relay-does = Iremos reencaminhar todos os e-mails de <s
 
 ## Popup Notification
 
+firefox-relay-offer-why-to-use-relay = As nossas máscaras seguras e simples de utilizar protegem a sua identidade e evitam spam, ao ocultar o seu endereço de e-mail.
+# Variables:
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-provides = Todos os e-mails enviados para as suas máscaras de e-mail serão encaminhados para <strong>{ $useremail }</strong> (a menos que decida bloqueá-los).
+firefox-relay-offer-legal-notice = Ao clicar em “Usar máscara de e-mail”, concorda com os <label data-l10n-name="tos-url">Termos do Serviço</label> e <label data-l10n-name="privacy-url">Informações de Privacidade</label>.
+
+## Add-on Pop-up Notifications
+
+popup-notification-addon-install-unsigned =
+    .value = (Não verificado)
 popup-notification-xpinstall-prompt-learn-more = Saber mais acerca de instalar extras com segurança
+
+## Pop-up warning
+
+# Variables:
+#   $popupCount (Number): the number of pop-ups blocked.
+popup-warning-message =
+    { $popupCount ->
+        [one] O { -brand-short-name } impediu este site de abrir janelas pop-up.
+       *[other] O { -brand-short-name } impediu este site de abrir { $popupCount } janelas pop-up.
+    }
+# The singular form is left out for English, since the number of blocked pop-ups is always greater than 1.
+# Variables:
+#   $popupCount (Number): the number of pop-ups blocked.
+popup-warning-exceeded-message =
+    { $popupCount ->
+        [one] O
+       *[other] { -brand-short-name } impediu este site de abrir mais de { $popupCount } janelas pop-up.
+    }
+popup-warning-button =
+    .label =
+        { PLATFORM() ->
+            [windows] Opções
+           *[other] Preferências
+        }
+    .accesskey =
+        { PLATFORM() ->
+            [windows] O
+           *[other] P
+        }
+# Variables:
+#   $popupURI (String): the URI for the pop-up window
+popup-show-popup-menuitem =
+    .label = Mostrar “{ $popupURI }”

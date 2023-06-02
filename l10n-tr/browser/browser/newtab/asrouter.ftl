@@ -249,3 +249,19 @@ fox-doodle-pin-secondary = Şimdi değil
 
 set-default-pdf-handler-headline = <strong>PDF’leriniz artık { -brand-short-name } ile açılıyor.</strong> Formları doğrudan tarayıcınızda düzenleyebilir ve imzalayabilirsiniz. Varsayılan ayarları değiştirmek isterseniz ayarlarda “PDF” araması yapabilirsiniz.
 set-default-pdf-handler-primary = Anladım
+
+## FxA sync CFR
+
+fxa-sync-cfr-header = Yeni bir cihaza geçmeyi düşünüyor musunuz?
+fxa-sync-cfr-body = { -brand-product-name } tarayıcısını yüklediğiniz her yere yer imleriniz, parolalarınız ve sekmeleriniz de sizinle birlikte gelsin.
+fxa-sync-cfr-primary = Bilgi al
+    .accesskey = D
+fxa-sync-cfr-secondary = Daha sonra hatırlat
+    .accesskey = D
+
+## Device Migration FxA Spotlight
+
+device-migration-fxa-spotlight-header = Eski bir cihaz mı kullanıyorsunuz?
+device-migration-fxa-spotlight-body = Yeni bir cihaza geçiş yaparken yer imleri ve parolalar gibi önemli bilgilerinizin kaybolmaması için için verilerinizi yedekleyin.
+device-migration-fxa-spotlight-primary-button = Verilerimi nasıl yedekleyebilirim?
+device-migration-fxa-spotlight-link = Daha sonra hatırlat

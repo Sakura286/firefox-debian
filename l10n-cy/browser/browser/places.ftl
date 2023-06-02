@@ -23,6 +23,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = Agor mewn Ffenestr Breifat Newydd
     .accesskey = B
+places-empty-bookmarks-folder =
+    .label = (Gwag)
 places-add-bookmark =
     .label = Ychwanegu Nod Tudalen…
     .accesskey = N
@@ -89,6 +91,15 @@ places-delete-folder =
            *[other] Dileu Ffolder
         }
     .accesskey = D
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] Dileu Tudalen
+           *[other] Dileu Tudalennau
+        }
+    .accesskey = D
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = Nodau Tudalen wedi'u rheoli
@@ -115,6 +126,15 @@ places-delete-bookmark =
            *[other] Dileu Nod Tudalen
         }
     .accesskey = D
+# Variables:
+#   $count (number) - The number of bookmarks being added.
+places-create-bookmark =
+    .label =
+        { $count ->
+            [1] Gosod Nod i Dudalen…
+           *[other] Gosod Nod i Dudalennau…
+        }
+    .accesskey = N
 places-untag-bookmark =
     .label = Tynnu Tag
     .accesskey = T
@@ -207,6 +227,27 @@ places-view-sort-col-date-added =
     .label = Ychwanegwyd
 places-view-sort-col-last-modified =
     .label = Newidiwyd Diwethaf
+places-view-sortby-name =
+    .label = Trefnu yn ôl Enw
+    .accesskey = E
+places-view-sortby-url =
+    .label = Trefnu yn ôl Lleoliad
+    .accesskey = L
+places-view-sortby-date =
+    .label = Trefnu yn ôl yr Ymweliad Diweddaraf
+    .accesskey = Y
+places-view-sortby-visit-count =
+    .label = Trefnu yn ôl Cyfrif Ymweliadau
+    .accesskey = C
+places-view-sortby-date-added =
+    .label = Trefnu yn ôl Ychwanegwyd
+    .accesskey = Y
+places-view-sortby-last-modified =
+    .label = Trefnu yn ôl Newid Diwethaf
+    .accesskey = N
+places-view-sortby-tags =
+    .label = Trefnu yn ôl Tagiau
+    .accesskey = T
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -214,3 +255,31 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Mynd ymlaen
 places-details-pane-select-an-item-description = Dewis eitem i'w gweld a golygu ei phriodweddau
+places-details-pane-no-items =
+    .value = Dim eitemau
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [zero] Dim eitemau
+            [one] { $count }eitem
+            [two] { $count }eitem
+            [few] { $count }eitem
+            [many] { $count }eitem
+           *[other] { $count }eitem
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Chwilio'r Nodau Tudalen
+places-search-history =
+    .placeholder = Hanes Chwilio
+places-search-downloads =
+    .placeholder = Chwilio'r Llwytho i Lawr
+
+##
+
+places-locked-prompt = Ni fydd y system nodau tudalen a hanes yn weithredol gan fod un o ffeiliau { -brand-short-name } yn cael ei defnyddio gan raglen arall. Mae rhai meddalwedd diogelwch yn gallu achosi'r broblem yma.

@@ -144,6 +144,8 @@ urlbar-tip-icon-description =
     .alt = Namig:
 urlbar-result-menu-button =
     .title = Odpri meni
+urlbar-result-menu-button-feedback = Povratne informacije
+    .title = Odpri meni
 urlbar-result-menu-learn-more =
     .label = Več o tem
     .accesskey = V
@@ -682,6 +684,10 @@ reader-view-close-button =
 ## Variables:
 ##   $shortcut (String) - Keyboard shortcut to execute the command.
 
+picture-in-picture-urlbar-button-open =
+    .tooltiptext = Odpri sliko v sliki ({ $shortcut })
+picture-in-picture-urlbar-button-close =
+    .tooltiptext = Zapri sliko v sliki ({ $shortcut })
 
 ## Full Screen and Pointer Lock UI
 
@@ -999,4 +1005,49 @@ firefox-relay-offer-what-relay-does = Vsa sporočila spletnega mesta <strong>{ $
 
 ## Popup Notification
 
+# Variables:
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-provides = Vsa e-pošta, ki prispe na vaše maske, se posreduje na <strong>{ $useremail }</strong> (razen če se jo odločite blokirati).
+firefox-relay-offer-legal-notice = S klikom na "Uporabi e-poštno masko" se strinjate s <label data-l10n-name="tos-url">pogoji uporabe</label> in z <label data-l10n-name="privacy-url">obvestilom o zasebnosti</label>.
+
+## Add-on Pop-up Notifications
+
+popup-notification-addon-install-unsigned =
+    .value = (Nepotrjeno)
 popup-notification-xpinstall-prompt-learn-more = Več o varni namestitvi dodatkov
+
+## Pop-up warning
+
+# Variables:
+#   $popupCount (Number): the number of pop-ups blocked.
+popup-warning-message =
+    { $popupCount ->
+        [one] { -brand-short-name } je strani preprečil, da bi odprla pojavno okno.
+        [two] { -brand-short-name } je strani preprečil, da bi odprla { $popupCount } pojavni okni.
+        [few] { -brand-short-name } je strani preprečil, da bi odprla { $popupCount } pojavna okna.
+       *[other] { -brand-short-name } je strani preprečil, da bi odprla { $popupCount } pojavnih oken.
+    }
+# The singular form is left out for English, since the number of blocked pop-ups is always greater than 1.
+# Variables:
+#   $popupCount (Number): the number of pop-ups blocked.
+popup-warning-exceeded-message =
+    { $popupCount ->
+        [two] { -brand-short-name } je strani preprečil, da bi odprla več kot { $popupCount } pojavni okni.
+        [few] { -brand-short-name } je strani preprečil, da bi odprla več kot { $popupCount } pojavna okna.
+       *[other] { -brand-short-name } je strani preprečil, da bi odprla več kot { $popupCount } pojavnih oken.
+    }
+popup-warning-button =
+    .label =
+        { PLATFORM() ->
+            [windows] Možnosti
+           *[other] Nastavitve
+        }
+    .accesskey =
+        { PLATFORM() ->
+            [windows] M
+           *[other] N
+        }
+# Variables:
+#   $popupURI (String): the URI for the pop-up window
+popup-show-popup-menuitem =
+    .label = Pokaži '{ $popupURI }'

@@ -135,7 +135,7 @@ profiler-popup-description-title =
     .value = Grava, analiza, comparte
 profiler-popup-description = Colabore coas incidencias de rendemento publicando perfís para compartir co teu equipo.
 profiler-popup-learn-more-button =
-    .label = Saber máis
+    .label = Máis información
 profiler-popup-settings =
     .value = Configuración
 # This link takes the user to about:profiling, and is only visible with the Custom preset.
@@ -167,6 +167,11 @@ profiler-popup-capture-shortcut =
 # devtools/client/performance-new/popup/background.jsm.js
 # Please take care that the same values are also defined in devtools' perftools.ftl.
 
+
+# Presets and their l10n IDs are defined in the file
+# devtools/client/performance-new/shared/background.jsm.js
+# Please take care that the same values are also defined in devtools' perftools.ftl.
+
 profiler-popup-presets-web-developer-description = Predefinido recomendado para a maioría da depuración de aplicacións web, con sobrecarga baixa.
 profiler-popup-presets-web-developer-label =
     .label = Desenvolvedor web
@@ -182,6 +187,10 @@ profiler-popup-presets-media-label =
 profiler-popup-presets-networking-description = Predefinido para investigar erros de rede en { -brand-shorter-name }.
 profiler-popup-presets-networking-label =
     .label = Rede
+profiler-popup-presets-power-description = Preestablecido para investigar erros no consumo eléctrico en { -brand-shorter-name }, con pouca sobrecarga.
+# "Power" is used in the sense of energy (electricity used by the computer).
+profiler-popup-presets-power-label =
+    .label = Enerxía
 profiler-popup-presets-custom-label =
     .label = Personalizado
 
@@ -200,6 +209,9 @@ appmenu-recently-closed-tabs =
     .label = Lapelas pechadas recentemente
 appmenu-recently-closed-windows =
     .label = Xanelas pechadas recentemente
+# This allows to search through the browser's history.
+appmenu-search-history =
+    .label = Buscar no historial
 
 ## Help panel
 
@@ -216,6 +228,11 @@ appmenu-help-more-troubleshooting-info =
     .accesskey = p
 appmenu-help-report-site-issue =
     .label = Informar dunha incidencia no sitio…
+appmenu-help-share-ideas =
+    .label = Compartir ideas e comentarios…
+    .accesskey = s
+appmenu-help-switch-device =
+    .label = Cambiando a un dispositivo novo
 
 ## appmenu-help-enter-troubleshoot-mode and appmenu-help-exit-troubleshoot-mode
 ## are mutually exclusive, so it's possible to use the same accesskey for both.

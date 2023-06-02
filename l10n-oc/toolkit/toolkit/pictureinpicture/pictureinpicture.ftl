@@ -38,8 +38,8 @@ pictureinpicture-close-btn =
     .aria-label = Tampar
     .tooltip = Tampar ({ $shortcut })
 pictureinpicture-subtitles-btn =
-    .aria-label = Sostitoles
-    .tooltip = Sostitoles
+    .aria-label = Sostítols
+    .tooltip = Sostítols
 
 ##
 
@@ -50,16 +50,16 @@ pictureinpicture-exit-fullscreen-btn =
     .aria-label = Quitar l’ecran complèt
     .tooltip = Quitar l’ecran complèt (clic doble)
 pictureinpicture-seekbackward-btn =
-    .aria-label = Retorn arrièr
-    .tooltip = Retorn arrièr (←)
+    .aria-label = Recular
+    .tooltip = Recular (←)
 pictureinpicture-seekforward-btn =
-    .aria-label = Avança
-    .tooltip = Avança (→)
+    .aria-label = Avançar
+    .tooltip = Avançar (→)
 # This string is never displayed on the window. Is intended to be announced by
 # a screen reader whenever a user opens the subtitles settings panel
 # after selecting the subtitles button.
 pictureinpicture-subtitles-panel-accessible = Paramètres de jos títols
-pictureinpicture-subtitles-label = Sostitoles
+pictureinpicture-subtitles-label = Sostítols
 pictureinpicture-font-size-label = Talha de polissa
 pictureinpicture-font-size-small = Pichona
 pictureinpicture-font-size-medium = Mejana

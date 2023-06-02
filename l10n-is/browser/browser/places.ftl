@@ -23,6 +23,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = Opna í nýjum huliðsglugga
     .accesskey = p
+places-empty-bookmarks-folder =
+    .label = (Tómt)
 places-add-bookmark =
     .label = Bæta við bókamerki…
     .accesskey = B
@@ -83,6 +85,15 @@ places-delete-folder =
            *[other] Eyða möppum
         }
     .accesskey = p
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] Eyða síðu
+           *[other] Eyða síðum
+        }
+    .accesskey = ð
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = Stýrð bókamerki
@@ -105,6 +116,15 @@ places-delete-bookmark =
            *[other] Eyða bókamerkjum
         }
     .accesskey = y
+# Variables:
+#   $count (number) - The number of bookmarks being added.
+places-create-bookmark =
+    .label =
+        { $count ->
+            [1] Bókamerkja síðu…
+           *[other] Bókamerkja síður…
+        }
+    .accesskey = B
 places-untag-bookmark =
     .label = Fjarlægja merki
     .accesskey = r
@@ -122,9 +142,6 @@ places-forget-about-this-site-forget = Gleyma
 places-library =
     .title = Safn
     .style = width:700px; height:500px;
-places-library2 =
-    .title = Safn
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = Safn
 places-organize-button =
@@ -200,6 +217,27 @@ places-view-sort-col-date-added =
     .label = Bætt við
 places-view-sort-col-last-modified =
     .label = Síðast breytt
+places-view-sortby-name =
+    .label = Raða eftir nafni
+    .accesskey = n
+places-view-sortby-url =
+    .label = Raða eftir staðsetningu
+    .accesskey = R
+places-view-sortby-date =
+    .label = Raða eftir nýjustu heimsókn
+    .accesskey = R
+places-view-sortby-visit-count =
+    .label = Raða eftir fjölda heimsókna
+    .accesskey = R
+places-view-sortby-date-added =
+    .label = Raða eftir hvenær bætt við
+    .accesskey = R
+places-view-sortby-last-modified =
+    .label = Raða eftir seinast breytt
+    .accesskey = R
+places-view-sortby-tags =
+    .label = Raða eftir merkjum
+    .accesskey = t
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -207,3 +245,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Fara áfram
 places-details-pane-select-an-item-description = Veldu hlut til að skoða og breyta
+places-details-pane-no-items =
+    .value = Engin atriði
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] Eitt atriði
+           *[other] { $count } atriði
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Leita í bókamerkjum
+places-search-history =
+    .placeholder = Leitarsaga
+places-search-downloads =
+    .placeholder = Leita í niðurhali
+
+##
+
+places-locked-prompt = Bókamerki og ferill eru ekki aðgengilegar því einhverjar skrár fyrir { -brand-short-name } eru þegar í notkun af öðru forriti. Stundum getur öryggishugbúnaður valdið þessum vandræðum.

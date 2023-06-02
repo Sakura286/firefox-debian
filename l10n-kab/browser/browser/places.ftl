@@ -23,6 +23,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = Ldi deg usfaylu uslig amaynut
     .accesskey = d
+places-empty-bookmarks-folder =
+    .label = (Ilem)
 places-add-bookmark =
     .label = Rnu tacreṭ n usebter…
     .accesskey = T
@@ -85,6 +87,15 @@ places-delete-folder =
            *[other] Kkes ikaramen
         }
     .accesskey = K
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] Kkes asebter
+           *[other] Kkes isebtar
+        }
+    .accesskey = D
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = Ticraḍ n yisebtar yettusefraken
@@ -107,6 +118,15 @@ places-delete-bookmark =
            *[other] Kkes ticraḍ n yisebtar
         }
     .accesskey = K
+# Variables:
+#   $count (number) - The number of bookmarks being added.
+places-create-bookmark =
+    .label =
+        { $count ->
+            [1] Creḍ asebter…
+           *[other] Ticraḍ n isebtar…
+        }
+    .accesskey = B
 places-untag-bookmark =
     .label = Kkes tabzimt
     .accesskey = K
@@ -199,6 +219,27 @@ places-view-sort-col-date-added =
     .label = Azem n tmerna
 places-view-sort-col-last-modified =
     .label = Asnifel aneggaru
+places-view-sortby-name =
+    .label = Asmizzwer s yisem
+    .accesskey = z
+places-view-sortby-url =
+    .label = Smizzwer s tansa
+    .accesskey = S
+places-view-sortby-date =
+    .label = Smizzwer s timerziwt n melmi kan
+    .accesskey = m
+places-view-sortby-visit-count =
+    .label = Smizzwer s umḍan n tirza
+    .accesskey = w
+places-view-sortby-date-added =
+    .label = Smizzwer s wazemz n tmerna
+    .accesskey = m
+places-view-sortby-last-modified =
+    .label = Smizzwer s wazemz n usnifel aneggaru
+    .accesskey = g
+places-view-sortby-tags =
+    .label = Smizzwer s tebzimt
+    .accesskey = m
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -206,3 +247,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Ddu ɣer zdat
 places-details-pane-select-an-item-description = Fren aferdis akken ad twaliḍ udiɣ ad tesnifleḍ taɣaṛa-yines
+places-details-pane-no-items =
+    .value = Ulac iferdisen
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] Aferdis
+           *[other] { $count } iferdisen
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Nadi ticraḍ n isebtar
+places-search-history =
+    .placeholder = Nadi deg umazray
+places-search-downloads =
+    .placeholder = Nadi deg isadaren
+
+##
+
+places-locked-prompt = Anagraw n tecraḍ n isebtar d umazray ur itteddu ara acku yiwen seg ifuyla n { -brand-short-name } iseqdac-it yakan yiwen n usnas. Kra n iseɣẓanen n tɣellist zemren ad sirwen ugur-a.

@@ -23,6 +23,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = Abrir en una nueva ventana privada
     .accesskey = P
+places-empty-bookmarks-folder =
+    .label = (Vacío)
 places-add-bookmark =
     .label = Añadir marcador…
     .accesskey = B
@@ -83,6 +85,15 @@ places-delete-folder =
            *[other] Eliminar carpetas
         }
     .accesskey = D
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] Eliminar página
+           *[other] Eliminar páginas
+        }
+    .accesskey = D
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = Marcadores administrados
@@ -105,6 +116,15 @@ places-delete-bookmark =
            *[other] Eliminar marcadores
         }
     .accesskey = D
+# Variables:
+#   $count (number) - The number of bookmarks being added.
+places-create-bookmark =
+    .label =
+        { $count ->
+            [1] Marcar página…
+           *[other] Marcar páginas…
+        }
+    .accesskey = B
 places-untag-bookmark =
     .label = Eliminar etiqueta
     .accesskey = R
@@ -122,9 +142,6 @@ places-forget-about-this-site-forget = Olvidar
 places-library =
     .title = Biblioteca
     .style = width:700px; height:500px;
-places-library2 =
-    .title = Biblioteca
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = Biblioteca
 places-organize-button =
@@ -200,6 +217,27 @@ places-view-sort-col-date-added =
     .label = Añadido
 places-view-sort-col-last-modified =
     .label = Última modificación
+places-view-sortby-name =
+    .label = Ordenar por nombre
+    .accesskey = N
+places-view-sortby-url =
+    .label = Ordenar por ubicación
+    .accesskey = L
+places-view-sortby-date =
+    .label = Ordenar por visita más reciente
+    .accesskey = V
+places-view-sortby-visit-count =
+    .label = Ordenar por contador de visitas
+    .accesskey = C
+places-view-sortby-date-added =
+    .label = Ordenar por fecha de adición
+    .accesskey = e
+places-view-sortby-last-modified =
+    .label = Ordenar por última modificación
+    .accesskey = M
+places-view-sortby-tags =
+    .label = Ordenar por etiquetas
+    .accesskey = T
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -207,3 +245,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Ir adelante
 places-details-pane-select-an-item-description = Selecciona un elemento para ver y editar sus propiedades
+places-details-pane-no-items =
+    .value = No hay elementos
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] Un elemento
+           *[other] { $count } elementos
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Buscar en marcadores
+places-search-history =
+    .placeholder = Buscar en historial
+places-search-downloads =
+    .placeholder = Buscar en descargas
+
+##
+
+places-locked-prompt = El sistema de marcadores e historial no serán funcionales debido a que uno de los archivos de { -brand-short-name } está siendo ocupado por otra aplicación. Algunos programas de seguridad pueden causar este problema.

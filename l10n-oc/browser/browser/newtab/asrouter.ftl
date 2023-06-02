@@ -99,7 +99,7 @@ cfr-doorhanger-milestone-close-button = Tampar
 
 ## DOH Message
 
-cfr-doorhanger-doh-body = Vòstra vida privada es importanta. Ara { -brand-short-name } encamina de forma segura vòstras requèstas DNS tant coma se pòt via un servici partenari per vos protegir pendent la navegacion.
+cfr-doorhanger-doh-body = Vòstra vida privada es importanta. Ara { -brand-short-name } encamina de fòrma segura vòstras requèstas DNS tant coma se pòt via un servici partenari per vos protegir pendent la navegacion.
 cfr-doorhanger-doh-header = Requèstas DNS mai seguras e chifradas
 cfr-doorhanger-doh-primary-button-2 = OK
     .accesskey = O
@@ -249,3 +249,18 @@ fox-doodle-pin-secondary = Pas ara
 
 set-default-pdf-handler-headline = <strong>Vòstres fichièrs PDF se dobrisson d’ara enlà dins { -brand-short-name }.</strong> Modificatz o signatz de formularis dirèctament del navegador estant. Per modificar aqueste compòrtament, cercatz « PDF » als paramètres.
 set-default-pdf-handler-primary = Comprés !
+
+## FxA sync CFR
+
+fxa-sync-cfr-header = Sètz per aver un aparelh novèl lèu ?
+fxa-sync-cfr-body = Asseguratz-vos que vòstres darrièrs marcapaginas, senhals e onglets vengan amb vos cada còp que dobrissètz un navegador { -brand-product-name } novèl.
+fxa-sync-cfr-primary = Ne saber mai
+    .accesskey = N
+fxa-sync-cfr-secondary = Lo me remembrar mai tard
+    .accesskey = r
+
+## Device Migration FxA Spotlight
+
+device-migration-fxa-spotlight-header = Utilizatz un aparelh mai ancian ?
+device-migration-fxa-spotlight-primary-button = Cossí salvagardar las donadas
+device-migration-fxa-spotlight-link = Lo me remembrar mai tard

@@ -23,6 +23,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = Yeni gizli pencerede aç
     .accesskey = z
+places-empty-bookmarks-folder =
+    .label = (Boş)
 places-add-bookmark =
     .label = Yer imi ekle…
     .accesskey = m
@@ -83,6 +85,15 @@ places-delete-folder =
            *[other] Klasörleri sil
         }
     .accesskey = s
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] Sayfayı sil
+           *[other] Sayfaları sil
+        }
+    .accesskey = S
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = Yönetilen yer imleri
@@ -105,6 +116,15 @@ places-delete-bookmark =
            *[other] Yer imlerini sil
         }
     .accesskey = s
+# Variables:
+#   $count (number) - The number of bookmarks being added.
+places-create-bookmark =
+    .label =
+        { $count ->
+            [1] Yer imlerine ekle…
+           *[other] Yer imlerine ekle…
+        }
+    .accesskey = m
 places-untag-bookmark =
     .label = Etiketi kaldır
     .accesskey = K
@@ -122,9 +142,6 @@ places-forget-about-this-site-forget = Unut
 places-library =
     .title = Arşiv
     .style = width:700px; height:500px;
-places-library2 =
-    .title = Arşiv
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = Arşiv
 places-organize-button =
@@ -200,6 +217,27 @@ places-view-sort-col-date-added =
     .label = Ekleme tarihi
 places-view-sort-col-last-modified =
     .label = Son değişiklik
+places-view-sortby-name =
+    .label = İsme göre sırala
+    .accesskey = s
+places-view-sortby-url =
+    .label = Konuma göre sırala
+    .accesskey = K
+places-view-sortby-date =
+    .label = Son ziyarete göre sırala
+    .accesskey = z
+places-view-sortby-visit-count =
+    .label = Ziyaret sayısına göre sırala
+    .accesskey = a
+places-view-sortby-date-added =
+    .label = Ekleme tarihine göre sırala
+    .accesskey = E
+places-view-sortby-last-modified =
+    .label = Son değişiklik tarihine göre sırala
+    .accesskey = d
+places-view-sortby-tags =
+    .label = Etiketlere göre sırala
+    .accesskey = t
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -207,3 +245,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = İleriye gider
 places-details-pane-select-an-item-description = Özelliklerini görmek ve değiştirmek için bir öğe seçin
+places-details-pane-no-items =
+    .value = Öğe yok
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] { $count } öğe
+           *[other] { $count } öğe
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Yer imlerinde ara
+places-search-history =
+    .placeholder = Geçmişte ara
+places-search-downloads =
+    .placeholder = İndirilenlerde ara
+
+##
+
+places-locked-prompt = { -brand-short-name } uygulamasına ait dosyalardan biri başka bir uygulama tarafından kullanılmakta olduğundan, yer imi ve geçmiş sistemi çalışmayacak. Bazı güvenlik yazılımları bu soruna sebep olabilir.

@@ -144,6 +144,8 @@ urlbar-tip-icon-description =
     .alt = Кеңес:
 urlbar-result-menu-button =
     .title = Мәзірді ашу
+urlbar-result-menu-button-feedback = Кері байланыс
+    .title = Мәзірді ашу
 urlbar-result-menu-learn-more =
     .label = Көбірек білу
     .accesskey = л
@@ -992,4 +994,38 @@ firefox-relay-offer-what-relay-does = Біз <strong>{ $sitename }</strong> ад
 
 ## Popup Notification
 
+
+## Add-on Pop-up Notifications
+
+popup-notification-addon-install-unsigned =
+    .value = (Тексерілмеген)
 popup-notification-xpinstall-prompt-learn-more = Қосымшаларды қауіпсіз орнату туралы көбірек біліңіз
+
+## Pop-up warning
+
+# Variables:
+#   $popupCount (Number): the number of pop-ups blocked.
+popup-warning-message =
+    { $popupCount ->
+        [one] { -brand-short-name } бұл веб сайттан атып шығатын терезені болдырмады.
+       *[other] { -brand-short-name } бұл веб сайттан атып шығатын { $popupCount } терезені болдырмады.
+    }
+# The singular form is left out for English, since the number of blocked pop-ups is always greater than 1.
+# Variables:
+#   $popupCount (Number): the number of pop-ups blocked.
+popup-warning-exceeded-message = { -brand-short-name } бұл сайтқа { $popupCount } көп атып шығатын терезені ашуға жол бермеген.
+popup-warning-button =
+    .label =
+        { PLATFORM() ->
+            [windows] Баптаулар
+           *[other] Баптаулар
+        }
+    .accesskey =
+        { PLATFORM() ->
+            [windows] Б
+           *[other] П
+        }
+# Variables:
+#   $popupURI (String): the URI for the pop-up window
+popup-show-popup-menuitem =
+    .label = "{ $popupURI }" көрсету

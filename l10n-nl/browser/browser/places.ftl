@@ -23,6 +23,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = Openen in nieuw privévenster
     .accesskey = v
+places-empty-bookmarks-folder =
+    .label = (Leeg)
 places-add-bookmark =
     .label = Bladwijzer toevoegen…
     .accesskey = B
@@ -83,6 +85,15 @@ places-delete-folder =
            *[other] Mappen verwijderen
         }
     .accesskey = v
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] Pagina verwijderen
+           *[other] Pagina’s verwijderen
+        }
+    .accesskey = w
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = Beheerde bladwijzers
@@ -105,6 +116,15 @@ places-delete-bookmark =
            *[other] Bladwijzers verwijderen
         }
     .accesskey = v
+# Variables:
+#   $count (number) - The number of bookmarks being added.
+places-create-bookmark =
+    .label =
+        { $count ->
+            [1] Bladwijzer voor pagina maken…
+           *[other] Bladwijzers voor pagina’s maken…
+        }
+    .accesskey = B
 places-untag-bookmark =
     .label = Tag verwijderen
     .accesskey = v
@@ -122,9 +142,6 @@ places-forget-about-this-site-forget = Vergeten
 places-library =
     .title = Bibliotheek
     .style = width:700px; height:500px;
-places-library2 =
-    .title = Bibliotheek
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = Bibliotheek
 places-organize-button =
@@ -200,6 +217,27 @@ places-view-sort-col-date-added =
     .label = Toegevoegd
 places-view-sort-col-last-modified =
     .label = Laatst gewijzigd
+places-view-sortby-name =
+    .label = Sorteren op Naam
+    .accesskey = N
+places-view-sortby-url =
+    .label = Sorteren op Locatie
+    .accesskey = c
+places-view-sortby-date =
+    .label = Sorteren op Meest recente bezoek
+    .accesskey = M
+places-view-sortby-visit-count =
+    .label = Sorteren op Bezoekteller
+    .accesskey = B
+places-view-sortby-date-added =
+    .label = Sorteren op Toegevoegd
+    .accesskey = T
+places-view-sortby-last-modified =
+    .label = Sorteren op Laatst gewijzigd
+    .accesskey = w
+places-view-sortby-tags =
+    .label = Sorteren op Labels
+    .accesskey = L
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -207,3 +245,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Vooruit gaan
 places-details-pane-select-an-item-description = Selecteer een item om de eigenschappen ervan te bekijken en te wijzigen
+places-details-pane-no-items =
+    .value = Geen items
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] Eén item
+           *[other] { $count } items
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Bladwijzers doorzoeken
+places-search-history =
+    .placeholder = Geschiedenis doorzoeken
+places-search-downloads =
+    .placeholder = Downloads doorzoeken
+
+##
+
+places-locked-prompt = Het bladwijzer- en geschiedenissysteem zal niet werken, omdat een van de bestanden van { -brand-short-name } in gebruik is door een andere toepassing. Sommige beveiligingssoftware kan dit probleem veroorzaken.

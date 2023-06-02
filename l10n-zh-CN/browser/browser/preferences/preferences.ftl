@@ -676,6 +676,10 @@ containers-remove-button =
 ## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
+
+## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
+## more discrete ("signed in" no longer means "and sync is connected").
+
 sync-signedout-caption = 让您个性化的网络体验随身相伴
 sync-signedout-description2 = 在您的各种设备间同步您的书签、历史记录、标签页、密码、附加组件与设置。
 sync-signedout-account-signin3 =
@@ -689,9 +693,12 @@ sync-signedout-account-signin3 =
 #
 # They can be moved within the sentence as needed to adapt
 # to your language, but should not be changed or translated.
-sync-mobile-promo = 在 <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> 或者 <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a> 上安装 Firefox，让您的个性体验随身相伴。
+sync-mobile-promo = 在 <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> 和 <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a> 设备上安装 Firefox，让您的个性体验随身相伴。
 
 ## Firefox Account - Signed in
+
+
+## Firefox account - Signed in
 
 sync-profile-picture =
     .tooltiptext = 更改头像
@@ -810,6 +817,16 @@ sync-device-name-save =
     .accesskey = v
 sync-connect-another-device = 连接其他设备
 
+## These strings are shown in a desktop notification after the
+## user requests we resend a verification email.
+
+sync-verification-sent-title = 已发出验证邮件
+# Variables:
+#   $email (String): Email address of user's Firefox account.
+sync-verification-sent-body = 验证链接已发送到 { $email }。
+sync-verification-not-sent-title = 无法发送验证邮件
+sync-verification-not-sent-body = 我们目前无法发送验证邮件，请稍后再试。
+
 ## Privacy Section
 
 privacy-header = 浏览器隐私
@@ -835,6 +852,8 @@ forms-breach-alerts =
 forms-breach-alerts-learn-more-link = 详细了解
 relay-integration =
     .label = 启用 { -brand-short-name } 密码管理器的 { -relay-brand-name } 服务
+preferences-relay-integration-checkbox =
+    .label = 建议使用 { -relay-brand-name } 马甲邮箱以保护您的电子邮箱
 relay-integration-learn-more-link = 详细了解
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =

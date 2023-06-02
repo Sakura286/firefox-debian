@@ -20,6 +20,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = Deschide într-o fereastră privată nouă
     .accesskey = P
+places-empty-bookmarks-folder =
+    .label = (Gol)
 places-add-bookmark =
     .label = Adaugă un marcaj…
     .accesskey = B
@@ -69,6 +71,15 @@ places-edit-bookmark =
 places-edit-generic =
     .label = Editează…
     .accesskey = i
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] Șterge pagina
+           *[other] Șterge paginile
+        }
+    .accesskey = D
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = Marcaje gestionate
@@ -87,9 +98,6 @@ places-manage-bookmarks =
 places-library =
     .title = Bibliotecă
     .style = width:700px; height:500px;
-places-library2 =
-    .title = Bibliotecă
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = Bibliotecă
 places-organize-button =
@@ -165,6 +173,27 @@ places-view-sort-col-date-added =
     .label = Adăugat
 places-view-sort-col-last-modified =
     .label = Ultima modificare
+places-view-sortby-name =
+    .label = Sortează după nume
+    .accesskey = n
+places-view-sortby-url =
+    .label = Sortează după locație
+    .accesskey = l
+places-view-sortby-date =
+    .label = Sortează după cele mai recente vizite
+    .accesskey = v
+places-view-sortby-visit-count =
+    .label = Sortează după numărul de vizite
+    .accesskey = v
+places-view-sortby-date-added =
+    .label = Sortează după adăugare
+    .accesskey = e
+places-view-sortby-last-modified =
+    .label = Sortează după ultima modificare
+    .accesskey = m
+places-view-sortby-tags =
+    .label = Sortează după etichete
+    .accesskey = t
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -172,3 +201,28 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Navighează înainte
 places-details-pane-select-an-item-description = Selectează un element pentru a-l vedea și a-i edita proprietățile
+places-details-pane-no-items =
+    .value = Niciun element
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] Un element
+            [few] { $count } elemente
+           *[other] { $count } de elemente
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Caută în marcaje
+places-search-history =
+    .placeholder = Caută în istoric
+places-search-downloads =
+    .placeholder = Caută descărcări
+
+##
+
+places-locked-prompt = Marcajele și istoricul nu vor funcționa pentru că unul dintre fișierele { -brand-short-name } este folosit de altă aplicație. Problema ar putea fi cauzată de un program de securitate.

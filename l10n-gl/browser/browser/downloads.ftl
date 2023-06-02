@@ -44,10 +44,20 @@ downloads-cmd-show-menuitem-2 =
 downloads-cmd-use-system-default =
     .label = Abrir no visor do sistema
     .accesskey = A
+# This version is shown when the download's mime type has a valid file handler.
+downloads-cmd-use-system-default-named =
+    .label = Abrir en { $handler }
+    .accesskey = I
 # We can use the same accesskey as downloads-cmd-always-open-similar-files.
 # Both should not be visible in the downloads context menu at the same time.
 downloads-cmd-always-use-system-default =
     .label = Abrir sempre no visor do sistema
+    .accesskey = s
+# We can use the same accesskey as downloads-cmd-always-open-similar-files.
+# Both should not be visible in the downloads context menu at the same time.
+# This version is shown when the download's mime type has a valid file handler.
+downloads-cmd-always-use-system-default-named =
+    .label = Abrir sempre en { $handler }
     .accesskey = s
 
 ##
@@ -96,6 +106,9 @@ downloads-cmd-clear-list =
 downloads-cmd-clear-downloads =
     .label = Borrar as descargas
     .accesskey = d
+downloads-cmd-delete-file =
+    .label = Eliminar
+    .accesskey = E
 # This command is shown in the context menu when downloads are blocked.
 downloads-cmd-unblock =
     .label = Permitir a descarga
@@ -170,7 +183,7 @@ downloads-cancel-download =
 downloads-history =
     .label = Amosar todas as descargas
     .accesskey = s
-# This string is shown at the top of the Download Details Panel, to indicate
+# This string is shown at the top of the download details sub-panel to indicate
 # that we are showing the details of a single download.
 downloads-details =
     .title = Detalles da descarga

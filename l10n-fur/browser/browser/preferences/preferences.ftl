@@ -684,6 +684,10 @@ containers-remove-button =
 ## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
+
+## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
+## more discrete ("signed in" no longer means "and sync is connected").
+
 sync-signedout-caption = Puartiti daûr il to Web
 sync-signedout-description2 = Sincronize segnelibris, cronologjie, schedis, passwords, components adizionâi e impostazions tra ducj i tiei dispositîfs.
 sync-signedout-account-signin3 =
@@ -700,6 +704,9 @@ sync-signedout-account-signin3 =
 sync-mobile-promo = Discjame Firefox par <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> o <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a> par sincronizâ cul to dispositîf mobil.
 
 ## Firefox Account - Signed in
+
+
+## Firefox account - Signed in
 
 sync-profile-picture =
     .tooltiptext = Cambie la imagjin dal profîl
@@ -818,6 +825,16 @@ sync-device-name-save =
     .accesskey = v
 sync-connect-another-device = Conet un altri dispositîf
 
+## These strings are shown in a desktop notification after the
+## user requests we resend a verification email.
+
+sync-verification-sent-title = Verifiche mandade
+# Variables:
+#   $email (String): Email address of user's Firefox account.
+sync-verification-sent-body = Al è stât inviât a { $email } un colegament pe verifiche.
+sync-verification-not-sent-title = Impussibil mandâ la verifiche
+sync-verification-not-sent-body = No sin rivâts a mandâ une mail di verifiche in chest moment, par plasê torne prove plui indenant.
+
 ## Privacy Section
 
 privacy-header = Riservatece dal navigadôr
@@ -843,6 +860,8 @@ forms-breach-alerts =
 forms-breach-alerts-learn-more-link = Plui informazions
 relay-integration =
     .label = Ative { -relay-brand-name } sul to gjestôr des passwords di { -brand-short-name }
+preferences-relay-integration-checkbox =
+    .label = Sugjerìs mascaris di pueste eletroniche { -relay-brand-name } par protezi la tô direzion e-mail
 relay-integration-learn-more-link = Plui informazions
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =

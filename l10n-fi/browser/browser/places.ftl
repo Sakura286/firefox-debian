@@ -23,6 +23,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = Avaa uuteen yksityiseen ikkunaan
     .accesskey = y
+places-empty-bookmarks-folder =
+    .label = (Tyhjä)
 places-add-bookmark =
     .label = Lisää kirjanmerkki…
     .accesskey = r
@@ -82,6 +84,15 @@ places-delete-folder =
            *[other] Poista kansiot
         }
     .accesskey = P
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] Poista sivu
+           *[other] Poista sivut
+        }
+    .accesskey = P
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = Hallinnoidut kirjanmerkit
@@ -103,6 +114,15 @@ places-delete-bookmark =
            *[other] Poista kirjanmerkit
         }
     .accesskey = r
+# Variables:
+#   $count (number) - The number of bookmarks being added.
+places-create-bookmark =
+    .label =
+        { $count ->
+            [1] Lisää sivu kirjanmerkkeihin…
+           *[other] Lisää sivut kirjanmerkkeihin…
+        }
+    .accesskey = L
 places-untag-bookmark =
     .label = Poista avainsana
     .accesskey = P
@@ -120,9 +140,6 @@ places-forget-about-this-site-forget = Unohda
 places-library =
     .title = Kirjasto
     .style = width:700px; height:500px;
-places-library2 =
-    .title = Kirjasto
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = Kirjasto
 places-organize-button =
@@ -198,6 +215,27 @@ places-view-sort-col-date-added =
     .label = Lisäyspäivä
 places-view-sort-col-last-modified =
     .label = Viimeisin muokkaus
+places-view-sortby-name =
+    .label = Nimi
+    .accesskey = N
+places-view-sortby-url =
+    .label = Osoite
+    .accesskey = O
+places-view-sortby-date =
+    .label = Vierailupäivä
+    .accesskey = V
+places-view-sortby-visit-count =
+    .label = Vierailukerrat
+    .accesskey = i
+places-view-sortby-date-added =
+    .label = Lisäyspäivä
+    .accesskey = L
+places-view-sortby-last-modified =
+    .label = Muokkauspäivä
+    .accesskey = M
+places-view-sortby-tags =
+    .label = Avainsanat
+    .accesskey = s
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -205,3 +243,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Siirry seuraavaan
 places-details-pane-select-an-item-description = Valitse kohde, jonka ominaisuuksia muokataan tai näytetään
+places-details-pane-no-items =
+    .value = Ei osumia
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] Yksi osuma
+           *[other] { $count } osumaa
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Etsi kirjanmerkeistä
+places-search-history =
+    .placeholder = Etsi sivuhistoriasta
+places-search-downloads =
+    .placeholder = Etsi latauksista
+
+##
+
+places-locked-prompt = Selaimen kirjanmerkki- ja sivuhistoriatoiminnot eivät ole käytössä, koska jokin { -brand-short-name }in tiedostoista on toisen ohjelman käytössä. Jotkin tietoturvallisuusohjelmat voivat aiheuttaa tämän ongelman.

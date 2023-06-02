@@ -144,6 +144,8 @@ urlbar-tip-icon-description =
     .alt = Tip:
 urlbar-result-menu-button =
     .title = Otevře nabídku
+urlbar-result-menu-button-feedback = Zpětná vazba
+    .title = Otevřít nabídku
 urlbar-result-menu-learn-more =
     .label = Zjistit více
     .accesskey = Z
@@ -738,6 +740,10 @@ reader-view-close-button =
 ## Variables:
 ##   $shortcut (String) - Keyboard shortcut to execute the command.
 
+picture-in-picture-urlbar-button-open =
+    .tooltiptext = Otevřít obraz v obraze ({ $shortcut })
+picture-in-picture-urlbar-button-close =
+    .tooltiptext = Zavřít obraz v obraze ({ $shortcut })
 
 ## Full Screen and Pointer Lock UI
 
@@ -1099,4 +1105,70 @@ firefox-relay-offer-what-relay-does = Všechny e-maily z <strong>{ $sitename }</
 
 ## Popup Notification
 
+firefox-relay-offer-why-to-use-relay = Naše bezpečné, snadno použitelné masky chrání vaši identitu a předchází nevyžádané poště tím, že skrývají vaši e-mailovou adresu.
+# Variables:
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-provides = Všechny e-maily odeslané na vaše e-mailové masky budou přeposlány na adresu <strong>{ $useremail }</strong> (dokud se nerozhodnete je zablokovat).
+firefox-relay-offer-legal-notice = Klepnutím na „Použít e-mailovou masku“ souhlasíte s <label data-l10n-name="tos-url">podmínkami poskytování služby</label> a <label data-l10n-name="privacy-url">zásadami ochrany osobních údajů</label>.
+
+## Add-on Pop-up Notifications
+
+popup-notification-addon-install-unsigned =
+    .value = (Neověřeno)
 popup-notification-xpinstall-prompt-learn-more = Zjistit více o bezpečné instalaci doplňků
+
+## Pop-up warning
+
+# Variables:
+#   $popupCount (Number): the number of pop-ups blocked.
+popup-warning-message =
+    { -brand-short-name.gender ->
+        [masculine]
+            { $popupCount ->
+                [one] { -brand-short-name } zabránil stránce otevřít vyskakovací okno.
+                [few] { -brand-short-name } zabránil stránce otevřít { $popupCount } vyskakovací okna
+               *[other] { -brand-short-name } zabránil stránce otevřít { $popupCount } vyskakovacích oken.
+            }
+        [feminine]
+            { $popupCount ->
+                [one] { -brand-short-name } zabránila stránce otevřít vyskakovací okno.
+                [few] { -brand-short-name } zabránila stránce otevřít { $popupCount } vyskakovací okna
+               *[other] { -brand-short-name } zabránila stránce otevřít { $popupCount } vyskakovacích oken.
+            }
+        [neuter]
+            { $popupCount ->
+                [one] { -brand-short-name } zabránilo stránce otevřít vyskakovací okno.
+                [few] { -brand-short-name } zabránilo stránce otevřít { $popupCount } vyskakovací okna
+               *[other] { -brand-short-name } zabránilo stránce otevřít { $popupCount } vyskakovacích oken.
+            }
+       *[other]
+            { $popupCount ->
+                [one] Aplikace { -brand-short-name } zabránila stránce otevřít vyskakovací okno.
+                [few] Aplikace { -brand-short-name } zabránila stránce otevřít { $popupCount } vyskakovací okna
+               *[other] Aplikace { -brand-short-name } zabránila stránce otevřít { $popupCount } vyskakovacích oken.
+            }
+    }
+# The singular form is left out for English, since the number of blocked pop-ups is always greater than 1.
+# Variables:
+#   $popupCount (Number): the number of pop-ups blocked.
+popup-warning-exceeded-message =
+    { $popupCount ->
+        [one] Aplikace { -brand-short-name } zabránila stránce otevřít více než jedno vyskakovací okno.
+        [few] Aplikace { -brand-short-name } zabránila stránce otevřít více než { $popupCount } vyskakovací okna
+       *[other] Aplikace { -brand-short-name } zabránila stránce otevřít více než { $popupCount } vyskakovacích oken.
+    }
+popup-warning-button =
+    .label =
+        { PLATFORM() ->
+            [windows] Možnosti
+           *[other] Předvolby
+        }
+    .accesskey =
+        { PLATFORM() ->
+            [windows] M
+           *[other] P
+        }
+# Variables:
+#   $popupURI (String): the URI for the pop-up window
+popup-show-popup-menuitem =
+    .label = Zobrazit „{ $popupURI }“

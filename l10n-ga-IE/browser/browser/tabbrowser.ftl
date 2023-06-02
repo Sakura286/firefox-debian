@@ -12,10 +12,6 @@ tabbrowser-menuitem-close =
 #   $title (String): the title of the current tab.
 #   $containerName (String): the name of the current container.
 tabbrowser-container-tab-title = { $title } - { $containerName }
-# Variables:
-#   $title (String): the title of the current tab.
-tabbrowser-tab-tooltip =
-    .label = { $title }
 
 ## Tooltips for tab audio control
 ## Variables:
@@ -52,3 +48,16 @@ tabbrowser-context-mute-tab =
 tabbrowser-context-unmute-tab =
     .label = Díbhalbhaigh an Cluaisín
     .accesskey = b
+
+## Ctrl-Tab dialog
+
+# Variables:
+#   $tabCount (Number): The number of tabs in the current browser window. It will always be 2 at least.
+tabbrowser-ctrl-tab-list-all-tabs =
+    .label =
+        { $tabCount ->
+            [two] Liostaigh an dá Chluaisín
+            [few] Liostaigh na { $tabCount } Chluaisín
+            [many] Liostaigh na { $tabCount } gCluaisín
+           *[other] Liostaigh na { $tabCount } Cluaisín
+        }

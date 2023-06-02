@@ -8,6 +8,8 @@ places-open =
 places-open-all-in-tabs =
     .label = ಎಲ್ಲಾ ಹಾಳೆಗಳಲ್ಲೂ ತೆರೆ
     .accesskey = O
+places-empty-bookmarks-folder =
+    .label = (ಖಾಲಿ)
 places-view =
     .label = ನೋಟ
     .accesskey = w
@@ -38,12 +40,18 @@ places-delete-domain-data =
 places-sortby-name =
     .label = ಹೆಸರಿನಿಂದ ವಿಂಗಡಿಸು
     .accesskey = r
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] ಪುಟವನ್ನು ಅಳಿಸು
+           *[other] ಪುಟಗಳನ್ನು ಅಳಿಸು
+        }
+    .accesskey = D
 places-library =
     .title = ಲೈಬ್ರರಿ
     .style = width:700px; height:500px;
-places-library2 =
-    .title = ಲೈಬ್ರರಿ
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = ಲೈಬ್ರರಿ
 places-organize-button =
@@ -119,6 +127,27 @@ places-view-sort-col-date-added =
     .label = ಸೇರ್ಪಡಿಸಲಾದ
 places-view-sort-col-last-modified =
     .label = ಕೊನೆಯ ಬಾರಿಗೆ ಮಾರ್ಪಡಿಸಲಾದ
+places-view-sortby-name =
+    .label = ಹೆಸರಿನ ಆಧಾರದಲ್ಲಿ ವಿಂಗಡಿಸು
+    .accesskey = N
+places-view-sortby-url =
+    .label = ಸ್ಥಳದ ಆಧಾರದಲ್ಲಿ ವಿಂಗಡಿಸು
+    .accesskey = L
+places-view-sortby-date =
+    .label = ಅತ್ಯಂತ ಇತ್ತೀಚಿನ ಭೇಟಿಯ ಆಧಾರದಲ್ಲಿ ವಿಂಗಡಿಸು
+    .accesskey = V
+places-view-sortby-visit-count =
+    .label = ಭೇಟಿಯ ಎಣಿಕೆಯ ಆಧಾರದಲ್ಲಿ ವಿಂಗಡಿಸು
+    .accesskey = C
+places-view-sortby-date-added =
+    .label = ಸೇರಿಸಿದುದರ ಆಧಾರದಲ್ಲಿ ವಿಂಗಡಿಸು
+    .accesskey = e
+places-view-sortby-last-modified =
+    .label = ಕೊನೆಯದಾಗಿ ಮಾರ್ಪಡಿಸಲಾದುದರ ಮೇರೆಗೆ ವಿಂಗಡಿಸು
+    .accesskey = M
+places-view-sortby-tags =
+    .label = ಟ್ಯಾಗ್‌ಗಳ ಆಧಾರದಲ್ಲಿ ವಿಂಗಡಿಸು
+    .accesskey = T
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -126,3 +155,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = ಮುಂದಕ್ಕೆ ತೆರಳು
 places-details-pane-select-an-item-description = ಒಂದು ಅಂಶದ ಗುಣಲಕ್ಷಣಗಳನ್ನು  ನೋಡಲು ಹಾಗು ಸಂಪಾದಿಸಲು ಒಂದು ಅಂಶವನ್ನು ಆರಿಸಿ
+places-details-pane-no-items =
+    .value = ಯಾವುದೇ ಅಂಶವಿಲ್ಲ
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] ಒಂದು ಅಂಶ
+           *[other] { $count } ಅಂಶಗಳು
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = ಬುಕ್‌ಮಾರ್ಕುಗಳಿಗಾಗಿ ಹುಡುಕು
+places-search-history =
+    .placeholder = ಇತಿಹಾಸವನ್ನು ಹುಡುಕು
+places-search-downloads =
+    .placeholder = ಇಳಿಕೆಗಳನ್ನು ಹುಡುಕು
+
+##
+
+places-locked-prompt = ಬುಕ್‌ಮಾರ್ಕುಗಳ ಹಾಗು ಇತಿಹಾಸ ವ್ಯವಸ್ಥೆಯು ಕಾರ್ಯನಿರ್ವಹಿಸುವುದಿಲ್ಲ ಏಕೆಂದರೆ { -brand-short-name } ಕಡತಗಳಲ್ಲಿ ಒಂದು ಬೇರೆ ಅನ್ವಯಗಳಿಂದ ಬಳಸಲ್ಪಡುತ್ತಿದೆ. ಕೆಲವು ಸುರಕ್ಷತಾ ತಂತ್ರಾಂಶವು ಈ ತೊಂದರೆ ಕಾರಣವಾಗಿರಬಹುದು.

@@ -684,6 +684,10 @@ containers-remove-button =
 ## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
+
+## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
+## more discrete ("signed in" no longer means "and sync is connected").
+
 sync-signedout-caption = Emportatz vòstre Web pertot
 sync-signedout-description2 = Sincronizar vòstres marcapaginas, istoric, onglets, senhals, moduls, e paramètres per totes vòstres periferics.
 sync-signedout-account-signin3 =
@@ -700,6 +704,9 @@ sync-signedout-account-signin3 =
 sync-mobile-promo = Telecargatz Firefox per <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> o <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a> per sincronizar vòstre periferic mobil.
 
 ## Firefox Account - Signed in
+
+
+## Firefox account - Signed in
 
 sync-profile-picture =
     .tooltiptext = Cambiar la fòto de perfil de l'utilizaire
@@ -743,6 +750,7 @@ prefs-sync-now =
 ## The list of things currently syncing.
 
 sync-currently-syncing-heading = Los elements seguents son actualament sincronizats :
+sync-syncing-across-devices-heading = Actualament sincronizatz aquestes elements entre totes vòstres aparelhs connectats :
 sync-currently-syncing-bookmarks = Marcapaginas
 sync-currently-syncing-history = Istoric
 sync-currently-syncing-tabs = Onglets dobèrts
@@ -815,6 +823,16 @@ sync-device-name-save =
     .label = Enregistrar
     .accesskey = g
 sync-connect-another-device = Connectar un periferic de mai
+
+## These strings are shown in a desktop notification after the
+## user requests we resend a verification email.
+
+sync-verification-sent-title = Ligam de verificacion mandat
+# Variables:
+#   $email (String): Email address of user's Firefox account.
+sync-verification-sent-body = Un ligam de verificacion es estat mandat a { $email }
+sync-verification-not-sent-title = Impossible de mandar lo ligam de verificacion
+sync-verification-not-sent-body = Sèm pas en capacitat d'enviar un corrièl de verificacion en aqueste moment, mercés de tornar ensajar mai tard.
 
 ## Privacy Section
 
@@ -1021,13 +1039,13 @@ content-blocking-fpi-incompatibility-warning = Utilizatz l’isolacion First-Par
 
 # "Standard" in this case is an adjective, meaning "default" or "normal".
 enhanced-tracking-protection-setting-standard =
-    .label = Estandard
+    .label = Estandarda
     .accesskey = d
 enhanced-tracking-protection-setting-strict =
-    .label = Estricte
+    .label = Estricta
     .accesskey = r
 enhanced-tracking-protection-setting-custom =
-    .label = Personalizat
+    .label = Personalizada
     .accesskey = P
 
 ##
@@ -1255,6 +1273,7 @@ preferences-doh-setting-default =
     .accesskey = d
 preferences-doh-default-desc = { -brand-short-name } decidís quant utilizar lo DNS segur per protegir vòstra vida privada.
 preferences-doh-default-detailed-desc-1 = Utilizar lo DNS segur dins las regions ont es disponible
+preferences-doh-default-detailed-desc-3 = Utilizar un provesidor local, se possible
 preferences-doh-setting-enabled =
     .label = Proteccion espandida
     .accesskey = e
@@ -1263,6 +1282,7 @@ preferences-doh-enabled-detailed-desc-1 = Utilizar lo provesidor qu’avètz sel
 preferences-doh-setting-strict =
     .label = Proteccion maximala
     .accesskey = m
+preferences-doh-strict-detailed-desc-1 = Utilizar sonque lo prevesidor que seleccionèretz
 preferences-doh-off-desc = Utilizar lo servidor de resolucion DNS per defaut
 preferences-doh-checkbox-warn =
     .label = Avertir se un tèrç empacha d’utilizar lo DNS segur

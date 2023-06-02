@@ -8,6 +8,8 @@ places-open =
 places-open-all-in-tabs =
     .label = Arvi tutto inti feuggi
     .accesskey = o
+places-empty-bookmarks-folder =
+    .label = (veuo)
 places-view =
     .label = Fanni vedde
     .accesskey = F
@@ -38,12 +40,18 @@ places-delete-domain-data =
 places-sortby-name =
     .label = Ordina pe nomme
     .accesskey = r
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] Scancella pagina
+           *[other] Scancella pagine
+        }
+    .accesskey = S
 places-library =
     .title = Libraia
     .style = width:700px; height:500px;
-places-library2 =
-    .title = Libraia
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = Libraia
 places-organize-button =
@@ -119,6 +127,27 @@ places-view-sort-col-date-added =
     .label = Azonto
 places-view-sort-col-last-modified =
     .label = Cangiou o
+places-view-sortby-name =
+    .label = Nomme
+    .accesskey = N
+places-view-sortby-url =
+    .label = Indirisso
+    .accesskey = I
+places-view-sortby-date =
+    .label = vixita ciù recente
+    .accesskey = r
+places-view-sortby-visit-count =
+    .label = Numero de vixite
+    .accesskey = v
+places-view-sortby-date-added =
+    .label = Dæta de inserimento
+    .accesskey = a
+places-view-sortby-last-modified =
+    .label = Urtimo cangiamento
+    .accesskey = U
+places-view-sortby-tags =
+    .label = Etichette
+    .accesskey = e
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -126,3 +155,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Vanni avanti
 places-details-pane-select-an-item-description = Seleçionn-a un ògetto pe vedde e modificâ e propietæ
+places-details-pane-no-items =
+    .value = No ògetti
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] 'N ògetto
+           *[other] { $count } ògetti
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Çerca inti segnalibbri
+places-search-history =
+    .placeholder = Çerca inta stöia
+places-search-downloads =
+    .placeholder = Çerca descaregamenti
+
+##
+
+places-locked-prompt = I segnalibbri e a stöia a no fonçioniâ perché un schedaio de { -brand-short-name } l'é uzou da 'n'atra aplicaçion. Quarche aplicaçion de seguessa peu caozâ sto problema.

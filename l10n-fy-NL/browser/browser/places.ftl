@@ -23,6 +23,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = Iepenje yn nij priveefinster
     .accesskey = p
+places-empty-bookmarks-folder =
+    .label = (Leech)
 places-add-bookmark =
     .label = Blêdwizer tafoegje…
     .accesskey = B
@@ -83,6 +85,15 @@ places-delete-folder =
            *[other] Mappen fuortsmite
         }
     .accesskey = f
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] Side fuortsmite
+           *[other] Siden fuortsmite
+        }
+    .accesskey = S
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = Behearde blêdwizers
@@ -105,6 +116,15 @@ places-delete-bookmark =
            *[other] Blêdwizers fuortsmite
         }
     .accesskey = f
+# Variables:
+#   $count (number) - The number of bookmarks being added.
+places-create-bookmark =
+    .label =
+        { $count ->
+            [1] Blêdwizer foar side meitsje…
+           *[other] Blêdwizer foar siden meitsje…
+        }
+    .accesskey = B
 places-untag-bookmark =
     .label = Tag fuortsmite
     .accesskey = f
@@ -122,9 +142,6 @@ places-forget-about-this-site-forget = Ferjitte
 places-library =
     .title = Biblioteek
     .style = width:700px; height:500px;
-places-library2 =
-    .title = Biblioteek
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = Biblioteek
 places-organize-button =
@@ -200,6 +217,27 @@ places-view-sort-col-date-added =
     .label = Tafoege
 places-view-sort-col-last-modified =
     .label = Lêst wizige
+places-view-sortby-name =
+    .label = Sortearje op Namme
+    .accesskey = N
+places-view-sortby-url =
+    .label = Sortearje op Lokaasje
+    .accesskey = L
+places-view-sortby-date =
+    .label = Sortearje op Meast resinte besite
+    .accesskey = B
+places-view-sortby-visit-count =
+    .label = Sortearje op Besykteller
+    .accesskey = b
+places-view-sortby-date-added =
+    .label = Sortearje op Tafoege
+    .accesskey = T
+places-view-sortby-last-modified =
+    .label = Sortearje op Lêst wizige
+    .accesskey = a
+places-view-sortby-tags =
+    .label = Sortearje op Labels
+    .accesskey = e
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -207,3 +245,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Gean foarút
 places-details-pane-select-an-item-description = Selektearje in item om te besjen en de eigenskippen te bewurkjen
+places-details-pane-no-items =
+    .value = Gjin items
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] Ien item
+           *[other] { $count } items
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Blêdwizers trochsykje
+places-search-history =
+    .placeholder = Skiednis trochsykje
+places-search-downloads =
+    .placeholder = Downloads trochsykje
+
+##
+
+places-locked-prompt = It blêdwizer- en skiednissysteem sil net funksjoneel wêze, omdat ien de bestannen fan { -brand-short-name } yn gebrûk is troch in oare applikaasje. Guon feilichheidsprogramma's kinne dit feroarsaakje.

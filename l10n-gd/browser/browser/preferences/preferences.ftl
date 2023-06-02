@@ -73,6 +73,17 @@ restart-later = Ath-thòisich uaireigin eile
 ## Variables:
 ##   $name (String): name of the extension
 
+
+## Extension Control Notifications
+##
+## These strings are used to inform the user
+## about changes made by extensions to browser settings.
+##
+## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
+##
+## Variables:
+##   $name (string) - Name of the extension
+
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension
 extension-controlling-password-saving = Tha an roghainn seo fo stiùireadh <img data-l10n-name="icon"/> <strong>{ $name }</strong>.
@@ -120,6 +131,11 @@ startup-restore-warn-on-quit =
     .label = Thoir rabhadh nuair a dh’fhàgas tu am brabhsair
 disable-extension =
     .label = Cuir an leudachan à comas
+preferences-data-migration-header = Ion-phortaich dàta a’ bhrabhsair
+preferences-data-migration-description = Ion-phortaich comharran-lìn, faclan-faire, an eachdraidh is dàta fèin-lìonaidh gu { -brand-short-name }.
+preferences-data-migration-button =
+    .label = Ion-phortaich an dàta
+    .accesskey = o
 tabs-group-header = Tabaichean
 ctrl-tab-recently-used-order =
     .label = Cuairtichidh Ctrl+Tab thu tro na tabaichean san robh iad agad o chionn goirid
@@ -132,7 +148,7 @@ confirm-on-close-multiple-tabs =
     .accesskey = m
 # This string is used for the confirm before quitting preference.
 # Variables:
-#   $quitKey (String) - the quit keyboard shortcut, and formatted
+#   $quitKey (string) - the quit keyboard shortcut, and formatted
 #                       in the same manner as it would appear,
 #                       for example, in the File menu.
 confirm-on-quit-with-key =
@@ -155,6 +171,10 @@ browser-containers-settings =
     .label = Roghainnean…
     .accesskey = i
 containers-disable-alert-title = A bheil thu airson gach taba soithich a dhùnadh?
+
+## Variables:
+##   $tabCount (number) - Number of tabs
+
 containers-disable-alert-desc =
     { $tabCount ->
         [one] Ma chuireas tu tabaichean soithich à comas an-dràsta, thèid { $tabCount } taba soithich a dhùnadh an-dràsta. A bheil thu cinnteach gu bheil thu airson na tabaichean soithich a chur à comas?
@@ -169,10 +189,13 @@ containers-disable-alert-ok-button =
         [few] Dùin { $tabCount } tabaichean soithich
        *[other] Dùin { $tabCount } taba soithich
     }
+
+##
+
 containers-disable-alert-cancel-button = Cum an comas
 containers-remove-alert-title = A bheil thu airson an soitheach seo a thoirt air falbh?
 # Variables:
-#   $count (Number) - Number of tabs that will be closed.
+#   $count (number) - Number of tabs that will be closed.
 containers-remove-alert-msg =
     { $count ->
         [one] Ma bheir thu air falbh an soitheach seo an-dràsta, thèid { $count } taba soithich a dhùnadh. A bheil thu cinnteach gu bheil thu airson an soitheach seo a thoirt air falbh?
@@ -190,12 +213,15 @@ preferences-web-appearance-header = Coltas nan làrach
 preferences-web-appearance-description = Cuiridh cuid a làraichean-lìn gleus air sgeama an dathan a-rèir nan roghainnean agad-sa. Tagh an sgeama dhathan a bu mhiann leat dha na làraichean ud.
 preferences-web-appearance-choice-browser = Ùrlar { -brand-short-name }
 preferences-web-appearance-choice-system = Ùrlar an t-siostaim
+preferences-web-appearance-choice-auto = Fèin-obrachail
 preferences-web-appearance-choice-light = Soilleir
 preferences-web-appearance-choice-dark = Dorcha
 preferences-web-appearance-choice-tooltip-browser =
     .title = Cuir cùlaibh is susbaint na làraich-lìn a-rèir roghainnean ùrlar { -brand-short-name } agad.
 preferences-web-appearance-choice-tooltip-system =
     .title = Cuir cùlaibh is susbaint na làraich-lìn a-rèir roghainnean an t-siostaim agad.
+preferences-web-appearance-choice-tooltip-auto =
+    .title = Cuir na cùlaibhean aig làraichean-lìn is aig susbaint air gleus a-rèir roghainnean an t-siostaim agad agus an ùrlair aig { -brand-short-name }.
 preferences-web-appearance-choice-tooltip-light =
     .title = Cleachd coltas soilleir airson cùlaibhean is susbaint làraichean-lìn.
 preferences-web-appearance-choice-tooltip-dark =
@@ -204,6 +230,8 @@ preferences-web-appearance-choice-input-browser =
     .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
 preferences-web-appearance-choice-input-system =
     .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
+preferences-web-appearance-choice-input-auto =
+    .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
     .aria-description = { preferences-web-appearance-choice-tooltip-light.title }
 preferences-web-appearance-choice-input-dark =
@@ -231,6 +259,8 @@ advanced-fonts =
 preferences-zoom-header = Sùm
 preferences-default-zoom = An sùm bunaiteach
     .accesskey = s
+# Variables:
+#   $percentage (number) - Zoom percentage value
 preferences-default-zoom-value =
     .label = { $percentage }%
 preferences-zoom-text-only =
@@ -323,15 +353,15 @@ applications-manage-app =
 applications-always-ask =
     .label = Faighnich dhìom gach turas
 # Variables:
-#   $type-description (String) - Description of the type (e.g "Portable Document Format")
-#   $type (String) - the MIME type (e.g application/binary)
+#   $type-description (string) - Description of the type (e.g "Portable Document Format")
+#   $type (string) - The MIME type (e.g application/binary)
 applications-type-description-with-type = { $type-description } ({ $type })
 # Variables:
-#   $extension (String) - file extension (e.g .TXT)
-#   $type (String) - the MIME type (e.g application/binary)
+#   $extension (string) - File extension (e.g .TXT)
+#   $type (string) - The MIME type (e.g application/binary)
 applications-file-ending-with-type = { applications-file-ending } ({ $type })
 # Variables:
-#   $plugin-name (String) - Name of a plugin (e.g Adobe Flash)
+#   $plugin-name (string) - Name of a plugin (e.g Adobe Flash)
 applications-use-plugin-in =
     .label = Cleachd { $plugin-name } (ann an { -brand-short-name })
 applications-open-inapp =
@@ -374,6 +404,8 @@ play-drm-content =
 play-drm-content-learn-more = Barrachd fiosrachaidh
 update-application-title = Ùrachaidhean { -brand-short-name }
 update-application-description = Cum { -brand-short-name } ùraichte airson dèanadas, seasmhachd is tèarainteachd as fhearr.
+# Variables:
+# $version (string) - Firefox version
 update-application-version = Tionndadh { $version } <a data-l10n-name="learn-more">Na tha ùr</a>
 update-history =
     .label = Seall eachdraidh nan ùrachaidhean…
@@ -400,7 +432,7 @@ update-application-suppress-prompts =
     .accesskey = n
 update-setting-write-failure-title2 = Mearachd le sàbhaladh roghainnean an ùrachaidh
 # Variables:
-#   $path (String) - Path to the configuration file
+#   $path (string) - Path to the configuration file
 # The newlines between the main text and the line containing the path is
 # intentional so the path is easier to identify.
 update-setting-write-failure-message2 =
@@ -430,7 +462,7 @@ performance-limit-content-process-option = Crìoch pròiseasadh na susbaint
 performance-limit-content-process-enabled-desc = Ma cheadaicheas tu pròiseasan susbaint a bharrachd, dh﻿﻿’fhaoidte gum faigh thu dèanadas nas fhearr ach feumaidh e barrachd cuimhne aig an aon àm.
 performance-limit-content-process-blocked-desc = Chan urrainn dhut àireamh nam pròiseasan susbaint atharrachadh ach ann am { -brand-short-name } ioma-phròiseasach. <a data-l10n-name="learn-more">Mar a dh’fhiosraicheas tu a bheil ioma-phròiseasadh an comas</a>
 # Variables:
-#   $num - default value of the `dom.ipc.processCount` pref.
+#   $num (number) - Default value of the `dom.ipc.processCount` pref.
 performance-default-content-process-count =
     .label = { $num } (bun-roghainn)
 
@@ -536,6 +568,10 @@ home-prefs-shortcuts-by-option-sponsored =
 ## Variables:
 ##  $provider (String): Name of the corresponding content provider, e.g "Pocket".
 
+
+## Variables:
+##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
+
 home-prefs-recommended-by-header =
     .label = ’Ga mholadh le { $provider }
 home-prefs-recommended-by-description-new = Sàr-shusbaint ’ga thasgadh le { $provider } mar phàirt de theaghlach { -brand-product-name }
@@ -565,6 +601,8 @@ home-prefs-recent-activity-description = Roghainn de làraichean is susbaint fai
 home-prefs-snippets-header =
     .label = Snippets
 home-prefs-snippets-description-new = Gliocasan is naidheachdan o { -vendor-short-name } is { -brand-product-name }
+# Variables:
+#   $num (number) - Number of rows displayed
 home-prefs-sections-rows-option =
     .label =
         { $num ->
@@ -595,6 +633,11 @@ search-suggestions-option =
 search-show-suggestions-url-bar-option =
     .label = Seall molaidhean luirg ann an toraidhean bàr an t-seòlaidh
     .accesskey = l
+# With this option enabled, on the search results page
+# the URL will be replaced by the search terms in the address bar
+# when using the current default search engine.
+search-show-search-term-option =
+    .label = Seall na briathran luirg an àite an URL air duilleag nan toraidhean on einnsean-luirg bhunaiteach
 # This string describes what the user will observe when the system
 # prioritizes search suggestions over browsing history in the results
 # that extend down from the address bar. In the original English string,
@@ -626,7 +669,7 @@ search-find-more-link = Faigh barrachd einnseanan-luirg
 # ('Duplicate' is an adjective)
 search-keyword-warning-title = Facal-luirg dùbailte
 # Variables:
-#   $name (String) - Name of a search engine.
+#   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Thagh thu facal-luirg a tha ’ga chleachdadh le “{ $name }” mu thràth. An tagh thu fear eile?
 search-keyword-warning-bookmark = Tagh thu facal-luirg a tha 'ga chleachdadh ann an comharra-lìn mu thràth. An tagh thu fear eile?
 
@@ -649,6 +692,10 @@ containers-remove-button =
 ## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
+
+## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
+## more discrete ("signed in" no longer means "and sync is connected").
+
 sync-signedout-caption = Thoir leat an lìon
 sync-signedout-description2 = Sioncronaich na comharran-lìn, an eachdraidh, na tabaichean, na faclan-faire, na tuilleadain ’s na roghainnean agad thar nan uidheaman agad uile.
 sync-signedout-account-signin3 =
@@ -666,6 +713,9 @@ sync-mobile-promo = Luchdaich a-nuas Firefox airson <img data-l10n-name="android
 
 ## Firefox Account - Signed in
 
+
+## Firefox account - Signed in
+
 sync-profile-picture =
     .tooltiptext = Atharraich dealbh na pròifil
 sync-sign-out =
@@ -673,8 +723,15 @@ sync-sign-out =
     .accesskey = C
 sync-manage-account = Stiùirich an cunntas
     .accesskey = n
+
+## Variables
+## $email (string) - Email used for Firefox account
+
 sync-signedin-unverified = Cha deach { $email } a dhearbhadh
 sync-signedin-login-failure = Clàraich a-steach airson ceangal ris a-rithist { $email }
+
+##
+
 sync-resend-verification =
     .label = Cuir an dearbhadh às ùr
     .accesskey = d
@@ -701,6 +758,7 @@ prefs-sync-now =
 ## The list of things currently syncing.
 
 sync-currently-syncing-heading = Tha thu a’ sioncronachadh nan nithean seo an-dràsta:
+sync-syncing-across-devices-heading = Tha thu a’ sioncronachadh na leanas air feadh nan uidheaman ceangailte air fad agad:
 sync-currently-syncing-bookmarks = Comharran-lìn
 sync-currently-syncing-history = Eachdraidh
 sync-currently-syncing-tabs = Tabaichean fosgailte
@@ -729,6 +787,7 @@ sync-choose-what-to-sync-dialog3 =
     .buttonaccesskeyaccept = S
     .buttonlabelextra2 = Dì-cheangail…
     .buttonaccesskeyextra2 = D
+sync-choose-dialog-subtitle = Ma dh’atharraicheas tu liosta nan nithean a nì sioncronachadh, bidh buaidh aige sin air na h-uidheaman ceangailte air fad agad.
 sync-engine-bookmarks =
     .label = na comharran-lìn agam
     .accesskey = m
@@ -774,6 +833,16 @@ sync-device-name-save =
     .accesskey = b
 sync-connect-another-device = Ceangail uidheam eile ris
 
+## These strings are shown in a desktop notification after the
+## user requests we resend a verification email.
+
+sync-verification-sent-title = Chaidh an dearbhadh a chur
+# Variables:
+#   $email (String): Email address of user's Firefox account.
+sync-verification-sent-body = Chaidh ceangal dearbhaidh a chur gu { $email }.
+sync-verification-not-sent-title = Chan urrainn dhuinn an dearbhadh a chur
+sync-verification-not-sent-body = Chan urrainn dhuinn post-d dearbhaidh a chur an-dràsta fhèin, feuch ris a-rithist às a dhèidh seo.
+
 ## Privacy Section
 
 privacy-header = Prìobhaideachd a’ bhrabhsair
@@ -797,6 +866,9 @@ forms-breach-alerts =
     .label = Seall caismeachdan mu fhaclan-faire do làraichean-lìn air an deach briseadh a-steach
     .accesskey = b
 forms-breach-alerts-learn-more-link = Barrachd fiosrachaidh
+relay-integration =
+    .label = Cuir { -relay-brand-name } an comas ann am manaidsear fhaclan-faire { -brand-short-name } agad
+relay-integration-learn-more-link = Barrachd fiosrachaidh
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =
     .label = Lìon clàraidhean a-steach is faclan-faire gu fèin-obrachail
@@ -885,8 +957,8 @@ history-clear-button =
 sitedata-header = Briosgaidean is dàta làraichean
 sitedata-total-size-calculating = Ag àireamhachadh meud dàta na làraich is an tasgadain...
 # Variables:
-#   $value (Number) - Value of the unit (for example: 4.6, 500)
-#   $unit (String) - Name of the unit (for example: "bytes", "KB")
+#   $value (number) - Value of the unit (for example: 4.6, 500)
+#   $unit (string) - Name of the unit (for example: "bytes", "KB")
 sitedata-total-size = Tha na tha de bhriosgaidean, dàta làraichean is an tasgadan a’ cleachdadh { $value } { $unit } de dh’àite air an diosg an-dràsta.
 sitedata-learn-more = Barrachd fiosrachaidh
 sitedata-delete-on-close =
@@ -913,6 +985,8 @@ sitedata-option-block-unvisited =
     .label = Briosgaidean o làraichean air nach deach tadhal
 sitedata-option-block-all-third-party =
     .label = Gach briosgaid treas-phàrtaidh (dh’fhaoidte gum bris seo làraichean-lìn)
+sitedata-option-block-all-cross-site-cookies =
+    .label = Gach briosgaid thar-làraich (dh’fhaoidte nach obraich cuid a làraichean ri linn)
 sitedata-option-block-all =
     .label = Gach briosgaid (brisidh làraichean-lìn ri linn seo)
 sitedata-clear =
@@ -924,6 +998,14 @@ sitedata-settings =
 sitedata-cookies-exceptions =
     .label = Stiùirich na h-eisgeachdan…
     .accesskey = e
+
+## Privacy Section - Cookie Banner Handling
+
+cookie-banner-handling-header = Nas lugha de bhrataichean bhriosgaidean
+cookie-banner-handling-description = Feuchaidh { -brand-short-name } ri iarrtasan bhriosgaidean a dhiùltadh air brataichean bhriosgaidean air làraichean ris a bheil taic.
+cookie-banner-learn-more = Barrachd fiosrachaidh
+forms-handle-cookie-banners =
+    .label = Nas lugha de bhrataichean bhriosgaidean
 
 ## Privacy Section - Address Bar
 
@@ -948,7 +1030,11 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = Einnseanan-luirg
     .accesskey = a
+addressbar-locbar-quickactions-option =
+    .label = Grad-ghnìomhan
+    .accesskey = G
 addressbar-suggestions-settings = Atharraich na roghainnean a thaobh mholaidhean o einnseanan-luirg
+addressbar-quickactions-learn-more = Barrachd fiosrachaidh
 
 ## Privacy Section - Content Blocking
 
@@ -988,6 +1074,7 @@ content-blocking-all-cookies = Gach briosgaid
 content-blocking-unvisited-cookies = Briosgaidean o làraichean air nach deach tadhal
 content-blocking-all-windows-tracking-content = Susbaint tracaidh air uinneag sam bith
 content-blocking-all-third-party-cookies = Gach briosgaid le treas-phàrtaidh
+content-blocking-all-cross-site-cookies = Gach briosgaid thar-làraich
 content-blocking-cryptominers = Criopto-mhèinneadairean
 content-blocking-fingerprinters = Lorgaichean-meur
 # "Test pilot" is used as a verb. Possible alternatives:
@@ -995,6 +1082,9 @@ content-blocking-fingerprinters = Lorgaichean-meur
 content-blocking-etp-standard-tcp-rollout-checkbox =
     .label = Cuir an gleus prìobhaideachd as cumhachdaiche againn a-riamh fo dheuchainn
     .accesskey = C
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Tha na briosgaidean a bhuineas dhan làrach air a bheil thu ann an gleus làn-dìon nam briosgaidean airson ’s nach fhaigh tracaichean cothrom orra gus do leantainn mun cuairt.
 content-blocking-etp-standard-tcp-rollout-learn-more = Barrachd fiosrachaidh
@@ -1056,6 +1146,11 @@ permissions-microphone = Micreofon
 permissions-microphone-settings =
     .label = Roghainnean...
     .accesskey = t
+# Short form for "the act of choosing sound output devices and redirecting audio to the chosen devices".
+permissions-speaker = Taghadh a’ ghlaodhaire
+permissions-speaker-settings =
+    .label = Roghainnean…
+    .accesskey = R
 permissions-notification = Brathan
 permissions-notification-settings =
     .label = Roghainnean...
@@ -1106,6 +1201,12 @@ addon-recommendations-link = Barrachd fiosrachaidh
 collection-health-report-disabled = Tha aithriseadh dàta à comas airson rèiteachadh a’ bhuild seo
 collection-backlogged-crash-reports-with-link = Leig le { -brand-short-name } aithisgean tuislidh a chàirn roimhe a chur às do leth <a data-l10n-name="crash-reports-link">Barrachd fiosrachaidh</a>
     .accesskey = c
+privacy-segmentation-section-header = Gleusan ùra a leasaicheas am brabhsadh a nì thu
+privacy-segmentation-section-description = Ma bhios gleusan againn a chleachdas an dàta agad airson àrainneachd nas pearsantaiche:
+privacy-segmentation-radio-off =
+    .label = Cleachd molaidhean { -brand-product-name }
+privacy-segmentation-radio-on =
+    .label = Seall am mion-fhiosrachadh
 
 ## Privacy Section - Security
 ##
@@ -1154,6 +1255,63 @@ httpsonly-radio-enabled-pbm =
     .label = Cuir am modh HTTPS a-mhàin an comas air uinneagan prìobhaideach a-mhàin
 httpsonly-radio-disabled =
     .label = Na cuir an comas am modh HTTPS a-mhàin
+
+## DoH Section
+
+preferences-doh-header = DNS thar HTTPS
+preferences-doh-description = Cuiridh Domain Name System (DNS) thar HTTPS d’ iarrtas airson ainm àrainn air ceangal crioptaichte, a’ cruthachadh DNS tèarainte agus bidh e nas dorra do dhaoine eile na làraichean-lìn a tha thu ag inntrigeadh fhaicinn.
+# Variables:
+#   $status (string) - The status of the DoH connection
+preferences-doh-status = Staid: { $status }
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = Solaraiche: { $name }
+# This is displayed instead of $name in preferences-doh-resolver
+# when the DoH URL is not a valid URL
+preferences-doh-bad-url = URL mì-dhligheach
+preferences-doh-steering-status = A’ cleachdadh solaraiche ionadail
+preferences-doh-status-active = Gnìomhach
+preferences-doh-status-disabled = Dheth
+# Variables:
+#   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
+preferences-doh-status-not-active = Neo-ghnìomhach ({ $reason })
+preferences-doh-group-message = Cuir an DNS tèarainte an comas le:
+preferences-doh-expand-section =
+    .tooltiptext = Barrachd fiosrachaidh
+preferences-doh-setting-default =
+    .label = Dìon bunaiteach
+    .accesskey = D
+preferences-doh-default-desc = Co-dhùinidh { -brand-short-name } cuin a thèid DNS tèarainte a chleachdadh gus do phrìobhaideachd a dhìon.
+preferences-doh-default-detailed-desc-1 = Cleachdaidh sinn DNS tèarainte ann an àitichean far a bheil sin ri fhaighinn
+preferences-doh-default-detailed-desc-2 = Cleachd am fuasglaiche DNS bunaiteach agad ma bhios duilgheadas le solaraiche an DNS tèarainte
+preferences-doh-default-detailed-desc-3 = Cleachd solaraiche ionadail, ma ghabhas sin a dhèanamh
+preferences-doh-default-detailed-desc-4 = Cuir dheth e nuair a bhios VPN, gleus smachd nam pàrant no poileasaidhean enterprise an gnìomh
+preferences-doh-default-detailed-desc-5 = Cuir dheth e ma dh’innseas lìonra dha { -brand-short-name } nach bu chòir dha DNS tèarainte a chleachdadh
+preferences-doh-setting-enabled =
+    .label = Dìon leasaichte
+    .accesskey = D
+preferences-doh-enabled-desc = ’S ann agad-sa a tha smachd air cuin a thèid DNS tèarainte a chleachdadh agus is urrainn dhut fhèin solaraiche a thaghadh.
+preferences-doh-enabled-detailed-desc-1 = Cleachd an solaraichte a thaghas tusa
+preferences-doh-enabled-detailed-desc-2 = Na cleachd am fuasglaiche DNS bunaiteach agad-sa ach ma bhios duilgheadas le solaraiche an DNS tèarainte
+preferences-doh-setting-strict =
+    .label = An dìon as treasa
+    .accesskey = A
+preferences-doh-strict-desc = Cleachdaidh { -brand-short-name } DNS tèarainte an-còmhnaidh. Chì thu rabhadh tèaraineachd mus cleachd sinn DNS an t-siostaim agad.
+preferences-doh-strict-detailed-desc-1 = Na cleachd ach an solaraichte a thaghas tusa
+preferences-doh-strict-detailed-desc-2 = Thoir dhomh rabhadh an-còmhnaidh mur eil DNS tèarainte ri fhaighinn
+preferences-doh-strict-detailed-desc-3 = Mur eil DNS tèarainte ri fhaighinn, cha tèid làraichean a luchdadh no chan obraich iad mar bu chòir
+preferences-doh-setting-off =
+    .label = Dheth
+    .accesskey = D
+preferences-doh-off-desc = Cleachd am fuasglaiche DNS bunaiteach agad
+preferences-doh-checkbox-warn =
+    .label = Thoir dhomh rabhadh ma tha treas-phàrtaidh a’ bacadh DNS tèarainte a dh’aona-ghnothaich
+    .accesskey = h
+preferences-doh-select-resolver = Tagh solaraiche:
+preferences-doh-exceptions-description = Cha chleachd { -brand-short-name } DNS tèarainte air na làraichean seo
+preferences-doh-manage-exceptions =
+    .label = Stiùirich na h-eisgeachdan…
+    .accesskey = S
 
 ## The following strings are used in the Download section of settings
 

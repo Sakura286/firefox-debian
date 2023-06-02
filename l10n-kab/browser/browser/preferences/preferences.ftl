@@ -678,6 +678,10 @@ containers-remove-button =
 ## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
+
+## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
+## more discrete ("signed in" no longer means "and sync is connected").
+
 sync-signedout-caption = Awi web-inek yid-k
 sync-signedout-description2 = Semtawi ticraḍ-inek n isebtar, amazray, awalen uffiren, izegrar, d yiɣewwaren akked ibenkan-inek akk.
 sync-signedout-account-signin3 =
@@ -694,6 +698,9 @@ sync-signedout-account-signin3 =
 sync-mobile-promo = Sader Firefox i <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> neɣ <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOs</a> akken ad temtawiḍ d yibenkan-ik aziraz.
 
 ## Firefox Account - Signed in
+
+
+## Firefox account - Signed in
 
 sync-profile-picture =
     .tooltiptext = Beddel tugna n umaɣnu
@@ -809,6 +816,16 @@ sync-device-name-save =
     .label = Sekles
     .accesskey = l
 sync-connect-another-device = Qqen ibenk-nniḍen
+
+## These strings are shown in a desktop notification after the
+## user requests we resend a verification email.
+
+sync-verification-sent-title = Asenqed yettwazen
+# Variables:
+#   $email (String): Email address of user's Firefox account.
+sync-verification-sent-body = Aseɣwen n usenqed ittwazen i { $email }.
+sync-verification-not-sent-title = Ulamek tuzna n useɣwen n usenqed
+sync-verification-not-sent-body = Ur nezmir ara ad nazen imayl n usenqed akka tura, ma ulac aɣilif ɛreḍ i tikelt-nniḍen ticki.
 
 ## Privacy Section
 
@@ -952,6 +969,8 @@ sitedata-option-block-unvisited =
     .label = Inagan n tuqqna seg ismal web ur yettwarzan ara
 sitedata-option-block-all-third-party =
     .label = Akk inagan n tuqqna n wis kraḍ (zemren ad rẓen isaml web)
+sitedata-option-block-all-cross-site-cookies =
+    .label = Akk inagan n tuqna gar yismal (izmer ad yiṛeẓ ismal web)
 sitedata-option-block-all =
     .label = Akk inagan n tuqqna (ad rẓen isaml web)
 sitedata-clear =
@@ -1222,16 +1241,41 @@ httpsonly-radio-disabled =
 
 ## DoH Section
 
+preferences-doh-header = DNS s HTTPS
 # Variables:
 #   $status (string) - The status of the DoH connection
 preferences-doh-status = Addad: { $status }
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = Asaǧǧăw: { $name }
+# This is displayed instead of $name in preferences-doh-resolver
+# when the DoH URL is not a valid URL
+preferences-doh-bad-url = URL d arameɣtu
+preferences-doh-steering-status = Aseqdec n usaǧǧaw adigan
 preferences-doh-status-active = Urmid
 preferences-doh-status-disabled = Yensa
+# Variables:
+#   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
+preferences-doh-status-not-active = D arurmid ({ $reason })
+preferences-doh-group-message = Rmed DNS n tɣellist s:
 preferences-doh-expand-section =
     .tooltiptext = Ugar n telɣut
+preferences-doh-setting-default =
+    .label = Ammesten s wudem amezwer
+    .accesskey = A
+preferences-doh-setting-enabled =
+    .label = Ammesten yettwasghden
+    .accesskey = A
+preferences-doh-enabled-detailed-desc-1 = Seqdec asaǧǧaw i tferneḍ
+preferences-doh-setting-strict =
+    .label = Ammesten unnig
+    .accesskey = U
+preferences-doh-strict-detailed-desc-1 = Seqdec kan asaǧǧaw i tferneḍ
 preferences-doh-setting-off =
     .label = Yensa
     .accesskey = s
+preferences-doh-select-resolver = Fren asaǧǧaw:
+preferences-doh-exceptions-description = { -brand-short-name } ur isseqdac ara DNS n tɣellist ɣef usmel-a
 preferences-doh-manage-exceptions =
     .label = Sefrek tisuraf
     .accesskey = f

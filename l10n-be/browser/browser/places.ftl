@@ -23,6 +23,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = Адкрыць у новым прыватным акне
     .accesskey = п
+places-empty-bookmarks-folder =
+    .label = (Пуста)
 places-add-bookmark =
     .label = Дадаць закладку…
     .accesskey = з
@@ -84,6 +86,15 @@ places-delete-folder =
            *[many] Выдаленне папак
         }
     .accesskey = В
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] Выдаліць старонку
+           *[other] Выдаліць старонкі
+        }
+    .accesskey = В
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = Кіраваныя закладкі
@@ -107,6 +118,15 @@ places-delete-bookmark =
            *[many] Выдаленне закладак
         }
     .accesskey = В
+# Variables:
+#   $count (number) - The number of bookmarks being added.
+places-create-bookmark =
+    .label =
+        { $count ->
+            [1] Зрабіць закладку…
+           *[other] Зрабіць закладкі на старонкі…
+        }
+    .accesskey = і
 places-untag-bookmark =
     .label = Выдаліць тэг
     .accesskey = В
@@ -124,9 +144,6 @@ places-forget-about-this-site-forget = Забыць
 places-library =
     .title = Бібліятэка
     .style = width:700px; height:500px;
-places-library2 =
-    .title = Бібліятэка
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = Бібліятэка
 places-organize-button =
@@ -202,6 +219,27 @@ places-view-sort-col-date-added =
     .label = Дададзена
 places-view-sort-col-last-modified =
     .label = Апошняе змяненне
+places-view-sortby-name =
+    .label = Сартаваць па назве
+    .accesskey = Н
+places-view-sortby-url =
+    .label = Сартаваць па месцазнаходжанні
+    .accesskey = м
+places-view-sortby-date =
+    .label = Сартаваць па апошніх наведваннях
+    .accesskey = н
+places-view-sortby-visit-count =
+    .label = Сартаваць па колькасці наведванняў
+    .accesskey = к
+places-view-sortby-date-added =
+    .label = Сартаваць па даце дадання
+    .accesskey = д
+places-view-sortby-last-modified =
+    .label = Сартаваць па даце апошняй змены
+    .accesskey = з
+places-view-sortby-tags =
+    .label = Сартаваць па тэгах
+    .accesskey = т
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -209,3 +247,28 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Пайсці наперад
 places-details-pane-select-an-item-description = Абярыце элемент для прагляду і праўкі яго ўласцівасцяў
+places-details-pane-no-items =
+    .value = Няма элементаў
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] { $count } элемент
+            [few] { $count } элементы
+           *[many] { $count } элементаў
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Пошук закладак
+places-search-history =
+    .placeholder = Шукаць у гісторыі
+places-search-downloads =
+    .placeholder = Пошук сцягванняў
+
+##
+
+places-locked-prompt = Сістэма гісторыі і закладак не дзейнічае, бо адзін з файлаў { -brand-short-name } скарыстоўваецца іншай праграмай. Гэтую праблему могуць выклікаць асобныя праграмы бяспекі.

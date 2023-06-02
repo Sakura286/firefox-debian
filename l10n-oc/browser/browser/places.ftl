@@ -23,6 +23,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = Dobrir dins una fenèstra privada
     .accesskey = p
+places-empty-bookmarks-folder =
+    .label = (Void)
 places-add-bookmark =
     .label = Apondre un marcapagina…
     .accesskey = A
@@ -83,6 +85,15 @@ places-delete-folder =
            *[other] Suprimir los dossièrs
         }
     .accesskey = S
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] Suprimir la pagina
+           *[other] Suprimir la pagina
+        }
+    .accesskey = u
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = Marcapaginas constrenches
@@ -105,6 +116,15 @@ places-delete-bookmark =
            *[other] Suprimir los marcapaginas
         }
     .accesskey = S
+# Variables:
+#   $count (number) - The number of bookmarks being added.
+places-create-bookmark =
+    .label =
+        { $count ->
+            [1] Apondre la pagina als marcapaginas…
+           *[other] Apondre las paginas als marcapaginas…
+        }
+    .accesskey = A
 places-untag-bookmark =
     .label = Tirar l’etiqueta
     .accesskey = T
@@ -122,9 +142,6 @@ places-forget-about-this-site-forget = Oblidar
 places-library =
     .title = Bibliotèca
     .style = width:700px; height:500px;
-places-library2 =
-    .title = Bibliotèca
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = Bibliotèca
 places-organize-button =
@@ -200,6 +217,27 @@ places-view-sort-col-date-added =
     .label = Data d'apondon
 places-view-sort-col-last-modified =
     .label = Darrièra modificacion
+places-view-sortby-name =
+    .label = Triar per nom
+    .accesskey = n
+places-view-sortby-url =
+    .label = Triar per emplaçament
+    .accesskey = e
+places-view-sortby-date =
+    .label = Triat de la darrièra visita
+    .accesskey = v
+places-view-sortby-visit-count =
+    .label = Triar per nombre de visitas
+    .accesskey = n
+places-view-sortby-date-added =
+    .label = Triada per data d'apondon
+    .accesskey = a
+places-view-sortby-last-modified =
+    .label = Triar per data de darrièra modificacion
+    .accesskey = m
+places-view-sortby-tags =
+    .label = Triar per balisas
+    .accesskey = b
 places-cmd-find-key =
     .key = F
 places-back-button =
@@ -207,3 +245,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Avançar d'una pagina
 places-details-pane-select-an-item-description = Seleccionatz un element per visualizar e modificar sas proprietats
+places-details-pane-no-items =
+    .value = Pas cap d'element
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] Un element
+           *[other] { $count } elements
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Recercar dins los marcapaginas
+places-search-history =
+    .placeholder = Recercar dins l'istoric
+places-search-downloads =
+    .placeholder = Recercar dins los telecargaments
+
+##
+
+places-locked-prompt = Los marcapaginas e l'istoric del sistèma foncionaràn pas per çò que un dels fichièrs de { -brand-short-name } es utilizat per un autre programa. Lo problèma pòt venir d'un logicial de seguretat.

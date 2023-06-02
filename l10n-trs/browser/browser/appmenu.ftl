@@ -15,12 +15,26 @@ appmenuitem-history =
     .label = Sa gini’iājt
 appmenuitem-downloads =
     .label = Nadunïnj
+appmenuitem-passwords =
+    .label = Nej da\'nga\' huìi
+appmenuitem-addons-and-themes =
+    .label = Nej sa nūtò’ nī nej têma
 appmenuitem-print =
     .label = Nari' ña du'ua
+appmenuitem-find-in-page =
+    .label = Nānà’huì’ riña pâgina…
 appmenuitem-zoom =
     .value = Soom
+appmenuitem-more-tools =
+    .label = Doj sa gā’hue gārasun’
 appmenuitem-help =
     .label = Sa ruguñu'unj un
+appmenuitem-exit2 =
+    .label =
+        { PLATFORM() ->
+            [linux] Dūnâj
+           *[other] Ña gāhui’
+        }
 
 ## Zoom and Fullscreen Controls
 
@@ -94,6 +108,11 @@ profiler-popup-discard-button =
 
 # Presets and their l10n IDs are defined in the file
 # devtools/client/performance-new/popup/background.jsm.js
+# Please take care that the same values are also defined in devtools' perftools.ftl.
+
+
+# Presets and their l10n IDs are defined in the file
+# devtools/client/performance-new/shared/background.jsm.js
 # Please take care that the same values are also defined in devtools' perftools.ftl.
 
 

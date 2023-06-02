@@ -23,6 +23,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = פתיחה בחלון פרטי חדש
     .accesskey = ט
+places-empty-bookmarks-folder =
+    .label = (ריק)
 places-add-bookmark =
     .label = הוספת סימנייה…
     .accesskey = מ
@@ -83,6 +85,15 @@ places-delete-folder =
            *[other] מחיקת תיקיות
         }
     .accesskey = מ
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] מחיקת עמוד
+           *[other] מחיקת עמודים
+        }
+    .accesskey = ח
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = סימניות מנוהלות
@@ -105,6 +116,15 @@ places-delete-bookmark =
            *[other] מחיקת סימניות
         }
     .accesskey = מ
+# Variables:
+#   $count (number) - The number of bookmarks being added.
+places-create-bookmark =
+    .label =
+        { $count ->
+            [1] הוספת העמוד לסימניות…
+           *[other] הוספת העמודים לסימניות…
+        }
+    .accesskey = ע
 places-untag-bookmark =
     .label = הסרת תגית
     .accesskey = ת
@@ -122,9 +142,6 @@ places-forget-about-this-site-forget = לשכוח
 places-library =
     .title = ספרייה
     .style = width:700px; height:500px;
-places-library2 =
-    .title = ספרייה
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = ספרייה
 places-organize-button =
@@ -200,6 +217,27 @@ places-view-sort-col-date-added =
     .label = תאריך הוספה
 places-view-sort-col-last-modified =
     .label = שינוי אחרון
+places-view-sortby-name =
+    .label = מיון לפי שם
+    .accesskey = ש
+places-view-sortby-url =
+    .label = מיון לפי מיקום
+    .accesskey = מ
+places-view-sortby-date =
+    .label = מיון לפי מועד ביקור אחרון
+    .accesskey = ב
+places-view-sortby-visit-count =
+    .label = מיון לפי מספר ביקורים
+    .accesskey = ס
+places-view-sortby-date-added =
+    .label = מיון לפי הוספה
+    .accesskey = ה
+places-view-sortby-last-modified =
+    .label = מיון לפי שינוי אחרון
+    .accesskey = נ
+places-view-sortby-tags =
+    .label = מיון לפי תגיות
+    .accesskey = ג
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -207,3 +245,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = המשך קדימה
 places-details-pane-select-an-item-description = נא לבחור פריט כדי לצפות ולערוך את המאפיינים שלו
+places-details-pane-no-items =
+    .value = אין פריטים
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] פריט אחד
+           *[other] { $count } פריטים
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = חיפוש בסימניות
+places-search-history =
+    .placeholder = חיפוש בהיסטוריה
+places-search-downloads =
+    .placeholder = חיפוש בהורדות
+
+##
+
+places-locked-prompt = מערכת הסימניות וההיסטוריה לא מתפקדת מאחר שאחד הקבצים של { -brand-short-name } נמצא בשימוש על־ידי יישום אחר. בעיה זו נגרמת לעתים על־ידי תכניות אבטחה.

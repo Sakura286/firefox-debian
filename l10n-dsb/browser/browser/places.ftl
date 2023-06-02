@@ -23,6 +23,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = W nowem priwatnem woknje wócyniś
     .accesskey = i
+places-empty-bookmarks-folder =
+    .label = (Prozny)
 places-add-bookmark =
     .label = Cytańske znamje pśidaś…
     .accesskey = C
@@ -87,6 +89,15 @@ places-delete-folder =
            *[other] Zarědniki lašowaś
         }
     .accesskey = l
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] Bok lašowaś
+           *[other] Boki lašowaś
+        }
+    .accesskey = B
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = Zastojane cytańske znamjenja
@@ -111,6 +122,15 @@ places-delete-bookmark =
            *[other] Cytańske znamjenja lašowaś
         }
     .accesskey = l
+# Variables:
+#   $count (number) - The number of bookmarks being added.
+places-create-bookmark =
+    .label =
+        { $count ->
+            [1] Bok ako cytańske znamje składowaś …
+           *[other] Boki ako cytańske znamje składowaś …
+        }
+    .accesskey = B
 places-untag-bookmark =
     .label = Wobznamjenje wótwónoźeś
     .accesskey = W
@@ -203,6 +223,27 @@ places-view-sort-col-date-added =
     .label = Pśidany
 places-view-sort-col-last-modified =
     .label = Slědna změna
+places-view-sortby-name =
+    .label = Pó mjenje sortěrowaś
+    .accesskey = m
+places-view-sortby-url =
+    .label = Pó městnje sortěrowaś
+    .accesskey = t
+places-view-sortby-date =
+    .label = Pó nejnowšem woglěźe sortěrowaś
+    .accesskey = l
+places-view-sortby-visit-count =
+    .label = Po licbje woglědow sortěrowaś
+    .accesskey = c
+places-view-sortby-date-added =
+    .label = Pó dodanych sortěrowaś
+    .accesskey = d
+places-view-sortby-last-modified =
+    .label = Pó slědnjej změnje sortěrowaś
+    .accesskey = s
+places-view-sortby-tags =
+    .label = Pó wobznamjenjach sortěrowaś
+    .accesskey = z
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -210,3 +251,29 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Doprědka hyś
 places-details-pane-select-an-item-description = Zapisk wubraś, aby se jogo kakosći woglědali a wobźěłali
+places-details-pane-no-items =
+    .value = Žedne zapiski
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] Jaden zapisk
+            [two] { $count } zapiska
+            [few] { $count } zapiski
+           *[other] { $count } zapiskow
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Cytańske znamjenja pśepytaś
+places-search-history =
+    .placeholder = Historiju pśepytaś
+places-search-downloads =
+    .placeholder = Ześěgnjenja přepytaś
+
+##
+
+places-locked-prompt = System cytańskich znamjenjow a historije njebuźo funkcioněrowaś, dokulaž wužywa se jadna z datajow { -brand-short-name } pśez druge nałoženje. Někaka wěstotna softwara móžo toś ten problem zawinowaś.

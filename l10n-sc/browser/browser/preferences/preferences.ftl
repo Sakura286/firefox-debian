@@ -131,6 +131,7 @@ startup-restore-warn-on-quit =
     .label = Faghe ischire cando essis dae su navigadore
 disable-extension =
     .label = Disativa estensione
+preferences-data-migration-header = Importa datos de su navigadore
 tabs-group-header = Ischedas
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab cuncàmbia ischedas in s'òrdine de impreu reghente
@@ -680,6 +681,10 @@ containers-remove-button =
 ## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
+
+## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
+## more discrete ("signed in" no longer means "and sync is connected").
+
 sync-signedout-caption = Bati·ti·nche·ddu in ònnia logu, su web tuo
 sync-signedout-description2 = Sincroniza is sinnalibros tuos, sa cronologia, is ischedas, is craes, is cumplementos e sa cunfiguratzione in totu is dispositivos tuos.
 sync-signedout-account-signin3 =
@@ -696,6 +701,9 @@ sync-signedout-account-signin3 =
 sync-mobile-promo = Iscàrriga Firefox pro <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> o pro <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a> pro sincronizare cun su dispositivu mòbile tuo.
 
 ## Firefox Account - Signed in
+
+
+## Firefox account - Signed in
 
 sync-profile-picture =
     .tooltiptext = Muda s'immàgine de su profilu
@@ -811,6 +819,16 @@ sync-device-name-save =
     .label = Sarva
     .accesskey = v
 sync-connect-another-device = Connete un'àteru dispositivu
+
+## These strings are shown in a desktop notification after the
+## user requests we resend a verification email.
+
+sync-verification-sent-title = Verìfica imbiada
+# Variables:
+#   $email (String): Email address of user's Firefox account.
+sync-verification-sent-body = Ligòngiu de verìfica imbiadu a { $email }.
+sync-verification-not-sent-title = Impossìbile imbiare sa verìfica
+sync-verification-not-sent-body = Impossìbile imbiare sa verìfica in custu momentu; torra·bi a proare a pustis.
 
 ## Privacy Section
 
@@ -1117,6 +1135,9 @@ permissions-microphone = Micròfonu
 permissions-microphone-settings =
     .label = Cunfiguratzione…
     .accesskey = t
+permissions-speaker-settings =
+    .label = Cunfiguratzione…
+    .accesskey = c
 permissions-notification = Notìficas
 permissions-notification-settings =
     .label = Cunfiguratzione…
@@ -1221,6 +1242,11 @@ httpsonly-radio-enabled-pbm =
     .label = Ativa sa modalidade HTTPS ebbia isceti in is ventanas privadas
 httpsonly-radio-disabled =
     .label = No atives sa modalidade HTTPS ebbia
+
+## DoH Section
+
+preferences-doh-expand-section =
+    .tooltiptext = Àteras informatziones
 
 ## The following strings are used in the Download section of settings
 

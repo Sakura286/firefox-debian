@@ -38,11 +38,47 @@ browser-main-window-mac =
     .data-title-private = { -brand-full-name } - (Navegación privada)
     .data-content-title-default = { $content-title }
     .data-content-title-private = { $content-title } - (Navegación privada)
+# These are the default window titles everywhere except macOS. The first two
+# attributes are used when the web content opened has no title:
+#
+# default - "Mozilla Firefox"
+# private - "Mozilla Firefox (Private Browsing)"
+#
+# The last two are for use when there *is* a content title.
+# Variables:
+#  $content-title (String): the title of the web content.
+browser-main-window-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = Navegación privada de { -brand-full-name }
+    .data-content-title-default = { $content-title } — { -brand-full-name }
+    .data-content-title-private = { $content-title } — Navegación privada de { -brand-full-name }
+# These are the default window titles on macOS. The first two are for use when
+# there is no content title:
+#
+# "default" - "Mozilla Firefox"
+# "private" - "Mozilla Firefox — (Private Browsing)"
+#
+# The last two are for use when there *is* a content title.
+# Do not use the brand name in the last two attributes, as we do on non-macOS.
+#
+# Also note the other subtle difference here: we use a `-` to separate the
+# brand name from `(Private Browsing)`, which does not happen on other OSes.
+#
+# Variables:
+#  $content-title (String): the title of the web content.
+browser-main-window-mac-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = { -brand-full-name } — Navegación privada
+    .data-content-title-default = { $content-title }
+    .data-content-title-private = { $content-title } — Navegación privada
 # This gets set as the initial title, and is overridden as soon as we start
 # updating the titlebar based on loaded tabs or private browsing state.
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
+# The non-variable portion of this MUST match the translation of
+# "PRIVATE_BROWSING_SHORTCUT_TITLE" in custom.properties
+private-browsing-shortcut-text-2 = Navegación privada de { -brand-shortcut-name }
 
 ##
 
@@ -99,12 +135,26 @@ urlbar-addons-notification-anchor =
     .tooltiptext = Abre o panel da mensaxe de instalación do complemento
 urlbar-tip-help-icon =
     .title = Obter axuda
-urlbar-search-tips-confirm = Entendín
+urlbar-search-tips-confirm = Entendido
+urlbar-search-tips-confirm-short = Entendido
 # Read out before Urlbar Tip text content so screenreader users know the
 # subsequent text is a tip offered by the browser. It should end in a colon or
 # localized equivalent.
 urlbar-tip-icon-description =
     .alt = Consello:
+urlbar-result-menu-button =
+    .title = Abrir o menú
+urlbar-result-menu-button-feedback = Opinión
+    .title = Abrir menú
+urlbar-result-menu-learn-more =
+    .label = Máis información
+    .accesskey = i
+urlbar-result-menu-remove-from-history =
+    .label = Retirar do historial
+    .accesskey = R
+urlbar-result-menu-tip-get-help =
+    .label = Obter axuda
+    .accesskey = x
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -113,6 +163,8 @@ urlbar-tip-icon-description =
 
 urlbar-search-tips-onboard = Escriba menos e atope máis: Busque con { $engineName } directamente dende súa barra de enderezos.
 urlbar-search-tips-redirect-2 = Inicie a busca na barra de enderezos para ver suxestións de { $engineName } e o seu historial de navegación.
+# Make sure to match the name of the Search panel in settings.
+urlbar-search-tips-persist = Agora buscar é máis doado. Probe a usar buscas máis específicas na barra de enderezos. Para mostrar o URL no seu lugar, visite a sección de «Busca» na configuración.
 # Prompts users to use the Urlbar when they are typing in the domain of a
 # search engine, e.g. google.com or amazon.com.
 urlbar-tabtosearch-onboard = Seleccione este atallo para atopar o que precise máis rápido.
@@ -122,6 +174,7 @@ urlbar-tabtosearch-onboard = Seleccione este atallo para atopar o que precise m�
 urlbar-search-mode-bookmarks = Marcadores
 urlbar-search-mode-tabs = Lapelas
 urlbar-search-mode-history = Historial
+urlbar-search-mode-actions = Accións
 
 ##
 
@@ -164,6 +217,12 @@ page-action-manage-extension =
     .label = Xestionar extensión…
 page-action-remove-extension =
     .label = Eliminar extensión
+page-action-manage-extension2 =
+    .label = Xestionar as extensións…
+    .accesskey = e
+page-action-remove-extension2 =
+    .label = Retirar a extensión
+    .accesskey = R
 
 ## Auto-hide Context Menu
 
@@ -222,11 +281,67 @@ search-one-offs-tabs =
     .tooltiptext = Lapelas ({ $restrict })
 search-one-offs-history =
     .tooltiptext = Historial ({ $restrict })
+search-one-offs-actions =
+    .tooltiptext = Accións ({ $restrict })
 
 ## QuickActions are shown in the urlbar as the user types a matching string
 ## The -cmd- strings are comma separated list of keywords that will match
 ## the action.
 
+# Opens the about:addons page in the home / recommendations section
+quickactions-addons = Ver os complementos
+quickactions-cmd-addons2 = complementos
+# Opens the bookmarks library window
+quickactions-bookmarks2 = Xestionar os marcadores
+quickactions-cmd-bookmarks = marcadores
+# Opens a SUMO article explaining how to clear history
+quickactions-clearhistory = Borrar o historial
+quickactions-cmd-clearhistory = borrar o historial
+# Opens about:downloads page
+quickactions-downloads2 = Ver as descargas
+quickactions-cmd-downloads = descargas
+# Opens about:addons page in the extensions section
+quickactions-extensions = Xestionar as extensións
+quickactions-cmd-extensions = extensións
+# Opens the devtools web inspector
+quickactions-inspector2 = Abrir as ferramentas de desenvolvemento
+quickactions-cmd-inspector = inspector, desenvolvemento
+# Opens about:logins
+quickactions-logins2 = Xestionar os contrasinais
+quickactions-cmd-logins = credenciais, contrasinais
+# Opens about:addons page in the plugins section
+quickactions-plugins = Xestionar os engadidos
+quickactions-cmd-plugins = engadidos
+# Opens the print dialog
+quickactions-print2 = Imprimir a páxina
+quickactions-cmd-print = imprimir
+# Opens a new private browsing window
+quickactions-private2 = Abrir unha xanela privada
+quickactions-cmd-private = navegación privada
+# Opens a SUMO article explaining how to refresh
+quickactions-refresh = Actualizar { -brand-short-name }
+quickactions-cmd-refresh = actualizar
+# Restarts the browser
+quickactions-restart = Reiniciar { -brand-short-name }
+quickactions-cmd-restart = reiniciar
+# Opens the screenshot tool
+quickactions-screenshot3 = Facer unha captura de pantalla
+quickactions-cmd-screenshot = captura de pantalla
+# Opens about:preferences
+quickactions-settings2 = Xestionar a configuración
+quickactions-cmd-settings = configuración, preferencias, opcións
+# Opens about:addons page in the themes section
+quickactions-themes = Xestionar os temas
+quickactions-cmd-themes = temas
+# Opens a SUMO article explaining how to update the browser
+quickactions-update = Actualizar { -brand-short-name }
+quickactions-cmd-update = actualizar
+# Opens the view-source UI with current pages source
+quickactions-viewsource2 = Ver o código da páxina
+quickactions-cmd-viewsource = ver o código, código
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Máis información sobre as accións rápidas
 
 ## Bookmark Panel
 
@@ -315,7 +430,7 @@ identity-description-passive-loaded-mixed2 = Aínda que { -brand-short-name } bl
 identity-description-active-loaded = Este sitio web contén contido que non é seguro (como os scripts) e a súa conexión non é privada.
 identity-description-active-loaded-insecure = A información que comparte con este sitio podería ser visíbel por outros (como contrasinais, mensaxes, tarxetas de crédito, etc.).
 identity-learn-more =
-    .value = Obteña máis información
+    .value = Máis información
 identity-disable-mixed-content-blocking =
     .label = Desactivar a protección por agora
     .accesskey = D
@@ -415,6 +530,7 @@ sharing-warning-disable-for-session =
 ## DevTools F12 popup
 
 enable-devtools-popup-description = Para usar o atallo F12, primeiro abra DevTools a través do menú Desenvolvedor Web.
+enable-devtools-popup-description2 = Para usar o atallo F12 abra primeiro as ferramentas de desenvolvemento mediante o menú de ferramentas do navegador.
 
 ## URL Bar
 
@@ -429,7 +545,7 @@ urlbar-placeholder =
 #  (e.g. Google).
 urlbar-placeholder-search-mode-web-2 =
     .placeholder = Buscar na Rede
-    .aria-label = Buscar con { $name }
+    .aria-label = Buscar en { $name }
 # This placeholder is used in search mode with search engines that search a
 # specific site (e.g., Amazon).
 # Variables
@@ -450,6 +566,10 @@ urlbar-placeholder-search-mode-other-history =
 urlbar-placeholder-search-mode-other-tabs =
     .placeholder = Introduza os termos de busca
     .aria-label = Buscar nas lapelas
+# This placeholder is used when searching quick actions.
+urlbar-placeholder-search-mode-other-actions =
+    .placeholder = Introduza os termos de busca
+    .aria-label = Accións de busca
 # Variables
 #  $name (String): the name of the user's default search engine
 urlbar-placeholder-with-name =
@@ -525,6 +645,7 @@ urlbar-result-action-calculator-result = = { $result }
 urlbar-result-action-search-bookmarks = Buscar nos marcadores
 urlbar-result-action-search-history = Buscar no historial
 urlbar-result-action-search-tabs = Buscar nas lapelas
+urlbar-result-action-search-actions = Accións de busca
 
 ## Labels shown above groups of urlbar results
 
@@ -533,11 +654,14 @@ urlbar-result-action-search-tabs = Buscar nas lapelas
 urlbar-group-firefox-suggest =
     .label = { -firefox-suggest-brand-name }
 # A label shown above the search suggestions group in the urlbar results. It
-# should use title case.
+# should use sentence case.
 # Variables
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = Sexestións de { $engine }
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = Accións rápidas
 
 ## Reader View toolbar buttons
 
@@ -552,6 +676,10 @@ reader-view-close-button =
 ## Variables:
 ##   $shortcut (String) - Keyboard shortcut to execute the command.
 
+picture-in-picture-urlbar-button-open =
+    .tooltiptext = Abrir imaxe sobre imaxe ({ $shortcut })
+picture-in-picture-urlbar-button-close =
+    .tooltiptext = Pechar imaxe sobre imaxe ({ $shortcut })
 
 ## Full Screen and Pointer Lock UI
 
@@ -635,6 +763,8 @@ bookmarks-tools =
     .label = Ferramentas dos marcadores
 bookmarks-bookmark-edit-panel =
     .label = Editar este marcador
+bookmarks-subview-edit-bookmark =
+    .label = Editar este marcador…
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -651,6 +781,9 @@ bookmarks-toolbar-placeholder-button =
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-current-tab =
     .label = Engadir a marcadores a lapela actual
+# "Bookmark" is a verb, as in "Add current tab to bookmarks".
+bookmarks-subview-bookmark-tab =
+    .label = Engadir a marcadores a lapela actual…
 
 ## Library Panel items
 
@@ -693,6 +826,9 @@ toolbar-overflow-customize-button =
 toolbar-button-email-link =
     .label = Enviar ligazón
     .tooltiptext = Enviar por correo unha ligazón a esta páxina
+toolbar-button-logins =
+    .label = Contrasinais
+    .tooltiptext = Ver e xestionar os teus contrasinais gardados
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
@@ -765,6 +901,12 @@ picture-in-picture-hide-toggle =
 ## Since the default position for PiP controls does not change for RTL layout,
 ## right-to-left languages should use "Left" and "Right" as in the English strings,
 
+picture-in-picture-move-toggle-right =
+    .label = Mover o alternador de imaxe en imaxe ao lado dereito
+    .accesskey = r
+picture-in-picture-move-toggle-left =
+    .label = Mover o alternador de imaxe en imaxe ao lado esquerdo
+    .accesskey = l
 
 ##
 
@@ -818,13 +960,23 @@ data-reporting-notification-message = { -brand-short-name } envía automaticamen
 data-reporting-notification-button =
     .label = Escolla que desexa compartir
     .accesskey = c
+# Label for the indicator shown in the private browsing window titlebar.
+private-browsing-indicator-label = Navegación privada
 
 ## Unified extensions (toolbar) button
 
+unified-extensions-button =
+    .label = Extensións
+    .tooltiptext = Extensións
 
 ## Unified extensions button when permission(s) are needed.
 ## Note that the new line is intentionally part of the tooltip.
 
+unified-extensions-button-permissions-needed =
+    .label = Extensións
+    .tooltiptext =
+        Extensións
+        Necesítanse permisos
 
 ## Autorefresh blocker
 
@@ -836,7 +988,52 @@ refresh-blocked-allow =
 
 ## Firefox Relay integration
 
+firefox-relay-offer-why-relay = { -relay-brand-name } enmascara o seu verdadeiro enderezo de correo electrónico para axudar a protexelo de violacións de datos e correo non desexado.
+firefox-relay-offer-how-we-integrate = Ao continuar, poderás xerar novas máscaras de correo electrónico de { -relay-brand-short-name } directamente desde o seu xestor de contrasinais de { -brand-shorter-name }.
+# Variables:
+#  $sitename (String): name of the site where user enters their Relay mask
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-does = Reenviaremos todos os correos electrónicos de <strong>{ $sitename }</strong> a <strong>{ $useremail }</strong>.
 
 ## Popup Notification
 
+firefox-relay-offer-why-to-use-relay = As nosas máscaras, seguras e fáciles de usar, protexen a súa identidade e evitan o spam ocultando o seu enderezo de correo electrónico.
+# Variables:
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-provides = Todos os correos electrónicos enviados ás súas máscaras de correo electrónico serán reenviados a <strong>{ $useremail }</strong> (a non ser que decida bloquealos).
+firefox-relay-offer-legal-notice = Ao premer en “Usar máscara de correo”, vostede acepta as <label data-l10n-name="tos-url">Condicións do servizo</label> e o <label data-l10n-name="privacy-url">Aviso de privacidade</label>.
+
+## Add-on Pop-up Notifications
+
+popup-notification-addon-install-unsigned =
+    .value = (Sen comprobar)
 popup-notification-xpinstall-prompt-learn-more = Aprenda máis sobre a instalación de complementos de forma segura
+
+## Pop-up warning
+
+# Variables:
+#   $popupCount (Number): the number of pop-ups blocked.
+popup-warning-message =
+    { $popupCount ->
+        [one] { -brand-short-name } evitou que este sitio abrira unha xanela emerxente.
+       *[other] { -brand-short-name } evitou que este sitio abrira { $popupCount } xanelas emerxentes.
+    }
+# The singular form is left out for English, since the number of blocked pop-ups is always greater than 1.
+# Variables:
+#   $popupCount (Number): the number of pop-ups blocked.
+popup-warning-exceeded-message = { -brand-short-name } evitou que este sitio abrira máis de { $popupCount } xanelas emerxentes.
+popup-warning-button =
+    .label =
+        { PLATFORM() ->
+            [windows] Opcións
+           *[other] Preferencias
+        }
+    .accesskey =
+        { PLATFORM() ->
+            [windows] O
+           *[other] P
+        }
+# Variables:
+#   $popupURI (String): the URI for the pop-up window
+popup-show-popup-menuitem =
+    .label = Amosar "{ $popupURI }"

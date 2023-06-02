@@ -183,6 +183,22 @@ containers-remove-cancel-button = این حامل حذف نشود
 ## General Section - Language & Appearance
 
 language-and-appearance-header = زبان و ظاهر
+preferences-web-appearance-choice-system = زمینهٔ سامانه
+preferences-web-appearance-choice-auto = خودکار
+preferences-web-appearance-choice-light = روشن
+preferences-web-appearance-choice-dark = تاریک
+preferences-web-appearance-choice-input-browser =
+    .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
+preferences-web-appearance-choice-input-system =
+    .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
+preferences-web-appearance-choice-input-auto =
+    .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
+preferences-web-appearance-choice-input-light =
+    .aria-description = { preferences-web-appearance-choice-tooltip-light.title }
+preferences-web-appearance-choice-input-dark =
+    .aria-description = { preferences-web-appearance-choice-tooltip-dark.title }
+preferences-colors-header = رنگ‌ها
+preferences-fonts-header = قلم‌ها
 default-font = قلم پیش‌فرض
     .accesskey = D
 default-font-size = اندازه
@@ -325,6 +341,10 @@ applications-use-os-default-label =
 
 ##
 
+applications-handle-new-file-types-description = ‏{ -brand-short-name } با دیگر پرونده‌ها چه کند؟
+applications-save-for-new-types =
+    .label = ذخیرهٔ پرونده‌ها
+    .accesskey = ذ
 drm-content-header = محتوا مدیریت حقوق دیجیتال(DRM)
 play-drm-content =
     .label = پخش محتوا کنترل شده-DRM
@@ -499,6 +519,8 @@ home-prefs-recommended-by-description-new = محتوای استثنایی که �
 home-prefs-recommended-by-learn-more = این چجوری کار میکنه
 home-prefs-recommended-by-option-sponsored-stories =
     .label = محتوایی از حامیان مالی
+home-prefs-recommended-by-option-recent-saves =
+    .label = نمایش ذخیره‌های اخیر
 home-prefs-highlights-option-visited-pages =
     .label = صفحات بازدید شده
 home-prefs-highlights-options-bookmarks =
@@ -601,6 +623,10 @@ containers-remove-button =
 ## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
+
+## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
+## more discrete ("signed in" no longer means "and sync is connected").
+
 sync-signedout-caption = وب را با خودتان همراه کنید
 sync-signedout-description2 = نشانک‌ها، تاریخچه، زبانه‌ها، گذرواژه‌ها، افزونه‌ها و ترجیحات خود را در تمام دستگاه‌هایتان همگام کنید.
 sync-signedout-account-signin3 =
@@ -617,6 +643,9 @@ sync-signedout-account-signin3 =
 sync-mobile-promo = بارگیری فایرفاکس برای <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">اندروید</a> یا <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a> جهت همگام‌سازی با دستگاه همراه شما.
 
 ## Firefox Account - Signed in
+
+
+## Firefox account - Signed in
 
 sync-profile-picture =
     .tooltiptext = تغییرتصویر نمایه
@@ -733,6 +762,16 @@ sync-device-name-save =
     .accesskey = ذ
 sync-connect-another-device = اتصال یک دستگاه دیگر
 
+## These strings are shown in a desktop notification after the
+## user requests we resend a verification email.
+
+sync-verification-sent-title = تایید ارسال
+# Variables:
+#   $email (String): Email address of user's Firefox account.
+sync-verification-sent-body = یک لینک تایید برای { $email } ارسال شد.
+sync-verification-not-sent-title = قادر به ارسال ایمیل تاییدیه نیست
+sync-verification-not-sent-body = در حال حاضر امکان ارسال پشت‌الکترونیکی تایید را نداریم، لطفا بعدا دوباره تلاش کنید.
+
 ## Privacy Section
 
 privacy-header = حریم خصوصی مرورگر
@@ -756,6 +795,7 @@ forms-breach-alerts =
     .label = هشدارهای مربوط به گذرواژه‌ها در خصوص سایت‌های هک شده را نمایش بده
     .accesskey = b
 forms-breach-alerts-learn-more-link = بیشتر بدانید
+relay-integration-learn-more-link = بیشتر بدانید
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =
     .label = پُر کردن خودکار ورودها و گذرواژه‌ها
@@ -911,6 +951,7 @@ addressbar-locbar-engines-option =
     .label = موتورهای جستجو
     .accesskey = a
 addressbar-suggestions-settings = تغییر ترجیحات مربوط به پیشنهادهای موتورهای جستجو
+addressbar-quickactions-learn-more = بیشتر بدانید
 
 ## Privacy Section - Content Blocking
 

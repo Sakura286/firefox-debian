@@ -248,3 +248,19 @@ fox-doodle-pin-secondary = Ei nyt
 
 set-default-pdf-handler-headline = <strong>PDF-tiedostot avataan nyt { -brand-short-name }issa.</strong> Muokkaa tai allekirjoita lomakkeita suoraan selaimessa. Muuttaksesi toimintaa, etsi asetuksista “PDF”.
 set-default-pdf-handler-primary = Selvä
+
+## FxA sync CFR
+
+fxa-sync-cfr-header = Uusi laite tulevaisuudessa?
+fxa-sync-cfr-body = Varmista, että uusimmat kirjanmerkkisi, salasanasi ja välilehdet tulevat mukanasi aina, kun avaat uuden { -brand-product-name }-selaimen.
+fxa-sync-cfr-primary = Lue lisää
+    .accesskey = L
+fxa-sync-cfr-secondary = Muistuta myöhemmin
+    .accesskey = y
+
+## Device Migration FxA Spotlight
+
+device-migration-fxa-spotlight-header = Käytätkö vanhempaa laitetta?
+device-migration-fxa-spotlight-body = Varmuuskopioi tietosi varmistaaksesi, ettet menetä tärkeitä tietoja, kuten kirjanmerkkejä ja salasanoja – varsinkin jos vaihdat uuteen laitteeseen.
+device-migration-fxa-spotlight-primary-button = Kuinka varmuuskopioida omat tiedot
+device-migration-fxa-spotlight-link = Muistuta myöhemmin

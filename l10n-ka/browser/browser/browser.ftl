@@ -92,7 +92,7 @@ urlbar-services-notification-anchor =
 urlbar-web-notification-anchor =
     .tooltiptext = აირჩიეთ მიიღოთ თუ არა შეტყობინებები ამ საიტისგან
 urlbar-midi-notification-anchor =
-    .tooltiptext = MIDI დაფის გახსნა
+    .tooltiptext = MIDI-არეს გახსნა
 urlbar-eme-notification-anchor =
     .tooltiptext = DRM-პროგრამით სარგებლობის გამართვა
 urlbar-web-authn-anchor =
@@ -143,6 +143,8 @@ urlbar-search-tips-confirm-short = გასაგებია
 urlbar-tip-icon-description =
     .alt = რჩევა:
 urlbar-result-menu-button =
+    .title = მენიუს გახსნა
+urlbar-result-menu-button-feedback = გამოხმაურება
     .title = მენიუს გახსნა
 urlbar-result-menu-learn-more =
     .label = ვრცლად
@@ -671,6 +673,10 @@ reader-view-close-button =
 ## Variables:
 ##   $shortcut (String) - Keyboard shortcut to execute the command.
 
+picture-in-picture-urlbar-button-open =
+    .tooltiptext = გაიხსნას ეკრანი-ეკრანში ({ $shortcut })
+picture-in-picture-urlbar-button-close =
+    .tooltiptext = დაიხუროს ეკრანი-ეკრანში ({ $shortcut })
 
 ## Full Screen and Pointer Lock UI
 
@@ -988,4 +994,43 @@ firefox-relay-offer-what-relay-does = ყველა წერილი, რო
 
 ## Popup Notification
 
+firefox-relay-offer-why-to-use-relay = ჩვენი დაცული, ადვილად გამოსაყენებელი შესაძლებლობა დაგეხმარებათ, დაფაროთ ვინაობა და აირიდოთ უსარგებლო წერილები ელფოსტის მისამართის შენიღბვით.
+# Variables:
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-provides = თქვენი ელფოსტის ნიღბებზე შემოსული ყველა წერილი გადამისამართდება <strong>{ $useremail }</strong>-ზე (თუ თავად არ შეზღუდავთ).
+firefox-relay-offer-legal-notice = „ელფოსტის ნიღბის გამოყენებაზე“ დაწკაპებით ეთანხმებით <label data-l10n-name="tos-url">მომსახურების პირობებსა</label> და <label data-l10n-name="privacy-url">პირადულობის განაცხადს</label>.
+
+## Add-on Pop-up Notifications
+
+popup-notification-addon-install-unsigned =
+    .value = (შეუმოწმებელი)
 popup-notification-xpinstall-prompt-learn-more = იხილეთ ვრცლად დამატებების უსაფრთხოდ ჩადგმის შესახებ
+
+## Pop-up warning
+
+# Variables:
+#   $popupCount (Number): the number of pop-ups blocked.
+popup-warning-message =
+    { $popupCount ->
+        [one] { -brand-short-name } ზღუდავს საიტზე ამომხტარი ფანჯრის გახსნას.
+       *[other] { -brand-short-name } ზღუდავს საიტზე ამომხტარი { $popupCount } ფანჯრის გახსნას.
+    }
+# The singular form is left out for English, since the number of blocked pop-ups is always greater than 1.
+# Variables:
+#   $popupCount (Number): the number of pop-ups blocked.
+popup-warning-exceeded-message = { -brand-short-name } ზღუდავს საიტზე ამომხტარი { $popupCount }-ზე მეტი ფანჯრის გახსნას.
+popup-warning-button =
+    .label =
+        { PLATFORM() ->
+            [windows] პარამეტრები
+           *[other] პარამეტრები
+        }
+    .accesskey =
+        { PLATFORM() ->
+            [windows] პ
+           *[other] პ
+        }
+# Variables:
+#   $popupURI (String): the URI for the pop-up window
+popup-show-popup-menuitem =
+    .label = გაიხსნას „{ $popupURI }“

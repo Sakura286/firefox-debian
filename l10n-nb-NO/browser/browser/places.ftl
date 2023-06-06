@@ -23,6 +23,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = Åpne i nytt privat vindu
     .accesskey = r
+places-empty-bookmarks-folder =
+    .label = (Tom)
 places-add-bookmark =
     .label = Legg til bokmerke …
     .accesskey = b
@@ -82,6 +84,15 @@ places-delete-folder =
            *[other] Slett mapper
         }
     .accesskey = S
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] Slett side
+           *[other] Slett sidene
+        }
+    .accesskey = S
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = Administrerte bokmerker
@@ -103,6 +114,15 @@ places-delete-bookmark =
            *[other] Slett bokmerker
         }
     .accesskey = S
+# Variables:
+#   $count (number) - The number of bookmarks being added.
+places-create-bookmark =
+    .label =
+        { $count ->
+            [1] Bokmerk side …
+           *[other] Bokmerk sider …
+        }
+    .accesskey = B
 places-untag-bookmark =
     .label = Fjern tagg
     .accesskey = F
@@ -120,9 +140,6 @@ places-forget-about-this-site-forget = Glem
 places-library =
     .title = Arkiv
     .style = width:700px; height:500px;
-places-library2 =
-    .title = Arkiv
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = Arkiv
 places-organize-button =
@@ -198,6 +215,27 @@ places-view-sort-col-date-added =
     .label = Lagt til
 places-view-sort-col-last-modified =
     .label = Sist endret
+places-view-sortby-name =
+    .label = Sorter etter navn
+    .accesskey = n
+places-view-sortby-url =
+    .label = Sorter etter plassering
+    .accesskey = p
+places-view-sortby-date =
+    .label = Sorter etter sist besøkt
+    .accesskey = B
+places-view-sortby-visit-count =
+    .label = Sorter etter besøksantall
+    .accesskey = a
+places-view-sortby-date-added =
+    .label = Sorter etter lagt til
+    .accesskey = l
+places-view-sortby-last-modified =
+    .label = Sorter etter sist oppdatert
+    .accesskey = o
+places-view-sortby-tags =
+    .label = Sorter etter etiketter
+    .accesskey = e
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -205,3 +243,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Gå frem
 places-details-pane-select-an-item-description = Velg elementet du vil vise og redigere
+places-details-pane-no-items =
+    .value = Ingen elementer
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] Ett element
+           *[other] { $count } elementer
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Søk i bokmerker
+places-search-history =
+    .placeholder = Søk i historikk
+places-search-downloads =
+    .placeholder = Søk i nedlastinger
+
+##
+
+places-locked-prompt = Bokmerke- og historikksystemet vil ikke virke fordi en av { -brand-short-name } sine filer er i bruk av et annet program. Noen sikkerhetsprogrammer kan forårsake dette problemet.

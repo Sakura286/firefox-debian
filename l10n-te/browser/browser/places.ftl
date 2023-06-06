@@ -11,6 +11,8 @@ places-open-in-tab =
 places-open-all-in-tabs =
     .label = అన్నింటినీ ట్యాబులలో తెరువు
     .accesskey = O
+places-empty-bookmarks-folder =
+    .label = (ఖాళి)
 places-view =
     .label = చూడండి
     .accesskey = w
@@ -49,15 +51,21 @@ places-delete-folder =
            *[other] సంచయాలను తొలగించు
         }
     .accesskey = D
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] పేజీని తొలగించు
+           *[other] పేజీలను తొలగించు
+        }
+    .accesskey = D
 # This label is used for the "Other Bookmarks" folder that appears in the bookmarks toolbar.
 other-bookmarks-folder =
     .label = ఇతర ఇష్టాంశాలు
 places-library =
     .title = లైబ్రరీ
     .style = width:700px; height:500px;
-places-library2 =
-    .title = లైబ్రరీ
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = లైబ్రరీ
 places-organize-button =
@@ -133,6 +141,27 @@ places-view-sort-col-date-added =
     .label = జతచేయబడింది
 places-view-sort-col-last-modified =
     .label = చివరిగా సవరించిన
+places-view-sortby-name =
+    .label = పేరుతో క్రమపరచు
+    .accesskey = N
+places-view-sortby-url =
+    .label = స్థానం ప్రకారం క్రమపరచు
+    .accesskey = L
+places-view-sortby-date =
+    .label = ఇటీవల దర్శించిన వాటి ప్రకారం క్రమపరచు
+    .accesskey = V
+places-view-sortby-visit-count =
+    .label = దర్శించిన లెక్క ప్రకారం క్రమపరచు
+    .accesskey = C
+places-view-sortby-date-added =
+    .label = జతచేసిన వాటి ప్రకారం క్రమపరచు
+    .accesskey = e
+places-view-sortby-last-modified =
+    .label = చివరిగా సవరించిన ప్రకారం క్రమపరచు
+    .accesskey = M
+places-view-sortby-tags =
+    .label = ట్యాగుల క్రమంలో అమర్చు
+    .accesskey = T
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -140,3 +169,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = ముందుకు వెళ్ళు
 places-details-pane-select-an-item-description = ఒక అంశము యొక్క లక్షణములను చూసుటకు మరియు సరిచేయుటకు ఎంపికచేయి
+places-details-pane-no-items =
+    .value = ఏ అంశాలు లేవు
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] ఒక అంశం
+           *[other] { $count } అంశాలు
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = ఇష్టాంశాలను వెతకండి
+places-search-history =
+    .placeholder = చరిత్రలో వెతకండి
+places-search-downloads =
+    .placeholder = దింపుకోళ్ళలో వెతకండి
+
+##
+
+places-locked-prompt = { -brand-short-name } యొక్క ఫైళ్లు ఇతర అనువర్తనంచే ఉపయోగించబడుచున్నాయి కాబట్టి ఇష్టాంశములు, చరిత్ర భాగము పనిచెయ్యదు. కొన్ని రక్షణ సాఫ్ట్వేరు ఈ సమస్యని లగచేయవచ్చు.

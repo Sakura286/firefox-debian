@@ -23,6 +23,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = Odpri v novem zasebnem oknu
     .accesskey = s
+places-empty-bookmarks-folder =
+    .label = (Prazno)
 places-add-bookmark =
     .label = Dodaj zaznamek …
     .accesskey = D
@@ -54,7 +56,7 @@ places-by-day-and-site =
     .label = Po datumu in strani
     .accesskey = t
 places-history-search =
-    .placeholder = Zgodovina iskanja
+    .placeholder = Iskanje po zgodovini
 places-history =
     .aria-label = Zgodovina
 places-bookmarks-search =
@@ -75,6 +77,8 @@ places-edit-generic =
 places-edit-folder2 =
     .label = Uredi mapo …
     .accesskey = U
+# Variables
+#   $count (number) - Number of folders to delete
 places-delete-folder =
     .label =
         { $count ->
@@ -82,6 +86,15 @@ places-delete-folder =
             [two] Izbriši mapi
             [few] Izbriši mape
            *[other] Izbriši mape
+        }
+    .accesskey = b
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] Izbriši stran
+           *[other] Izbriši strani
         }
     .accesskey = b
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
@@ -107,6 +120,15 @@ places-delete-bookmark =
            *[other] Izbriši zaznamke
         }
     .accesskey = b
+# Variables:
+#   $count (number) - The number of bookmarks being added.
+places-create-bookmark =
+    .label =
+        { $count ->
+            [1] Dodaj stran med zaznamke …
+           *[other] Dodaj strani med zaznamke …
+        }
+    .accesskey = Z
 places-untag-bookmark =
     .label = Odstrani oznako
     .accesskey = O
@@ -124,9 +146,6 @@ places-forget-about-this-site-forget = Pozabi
 places-library =
     .title = Knjižnica
     .style = width:700px; height:500px;
-places-library2 =
-    .title = Knjižnica
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = Knjižnica
 places-organize-button =
@@ -202,6 +221,27 @@ places-view-sort-col-date-added =
     .label = Dodano
 places-view-sort-col-last-modified =
     .label = Zadnja sprememba
+places-view-sortby-name =
+    .label = Razvrsti po imenu
+    .accesskey = N
+places-view-sortby-url =
+    .label = Razvrsti po naslovu
+    .accesskey = L
+places-view-sortby-date =
+    .label = Razvrsti po datumu zadnjega obiska
+    .accesskey = V
+places-view-sortby-visit-count =
+    .label = Razvrsti po številu obiskov
+    .accesskey = z
+places-view-sortby-date-added =
+    .label = Razvrsti po datumu dodajanja
+    .accesskey = a
+places-view-sortby-last-modified =
+    .label = Razvrsti po datumu zadnje spremembe
+    .accesskey = M
+places-view-sortby-tags =
+    .label = Razvrsti po oznakah
+    .accesskey = T
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -209,3 +249,29 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Pojdi naprej
 places-details-pane-select-an-item-description = Izberi predmet za prikaz in urejanje njegovih lastnosti
+places-details-pane-no-items =
+    .value = Brez predmetov
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] En predmet
+            [two] { $count } predmeta
+            [few] { $count } predmeti
+           *[other] { $count } predmetov
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Iskanje po zaznamkih
+places-search-history =
+    .placeholder = Iskanje po zgodovini
+places-search-downloads =
+    .placeholder = Iskanje po prenosih
+
+##
+
+places-locked-prompt = Zaznamki in zgodovina ne bodo delovali, ker eno izmed datotek programa { -brand-short-name } uporablja nek drug program. Napako lahko povzroča katero izmed varnostnih orodij.

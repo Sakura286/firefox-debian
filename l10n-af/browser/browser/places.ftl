@@ -8,6 +8,8 @@ places-open =
 places-open-all-in-tabs =
     .label = Open almal in oortjies
     .accesskey = O
+places-empty-bookmarks-folder =
+    .label = (Leeg)
 places-view =
     .label = Bekyk
     .accesskey = k
@@ -37,9 +39,6 @@ places-sortby-name =
 places-library =
     .title = Biblioteek
     .style = width:700px; height:500px;
-places-library2 =
-    .title = Biblioteek
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = Biblioteek
 places-organize-button =
@@ -115,6 +114,27 @@ places-view-sort-col-date-added =
     .label = Bygevoeg
 places-view-sort-col-last-modified =
     .label = Laas gewysig
+places-view-sortby-name =
+    .label = Rangskik volgens naam
+    .accesskey = n
+places-view-sortby-url =
+    .label = Rangskik volgens ligging
+    .accesskey = l
+places-view-sortby-date =
+    .label = Rangskik volgens onlangsste besoek
+    .accesskey = b
+places-view-sortby-visit-count =
+    .label = Rangskik volgens besoekertelling
+    .accesskey = t
+places-view-sortby-date-added =
+    .label = Rangskik volgens byvoegdatum
+    .accesskey = d
+places-view-sortby-last-modified =
+    .label = Rangskik volgens laas gewysig
+    .accesskey = w
+places-view-sortby-tags =
+    .label = Rangskik volgens merkers
+    .accesskey = m
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -122,3 +142,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Gaan vorentoe
 places-details-pane-select-an-item-description = Kies 'n item om sy eienskappe te kyk en te redigeer
+places-details-pane-no-items =
+    .value = Geen items nie
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] Een item
+           *[other] { $count } items
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Deursoek boekmerke
+places-search-history =
+    .placeholder = Deursoek geskiedenis
+places-search-downloads =
+    .placeholder = Deursoek aflaaie
+
+##
+
+places-locked-prompt = Die boekmerk-en-geskiedenisstelsel sal nie werk nie want een van { -brand-short-name } se lêers word deur 'n ander toepassing gebruik. Party sekuriteitsprogramme kan dit veroorsaak.

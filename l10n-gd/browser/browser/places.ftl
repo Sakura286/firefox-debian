@@ -23,6 +23,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = Fosgail ann an uinneag phrìobhaideach ùr
     .accesskey = p
+places-empty-bookmarks-folder =
+    .label = (Falamh)
 places-add-bookmark =
     .label = Cuir comharra-lìn ris…
     .accesskey = c
@@ -75,6 +77,8 @@ places-edit-generic =
 places-edit-folder2 =
     .label = Deasaich am pasgan…
     .accesskey = D
+# Variables
+#   $count (number) - Number of folders to delete
 places-delete-folder =
     .label =
         { $count ->
@@ -85,6 +89,15 @@ places-delete-folder =
            *[other] Sguab na pasganan às
         }
     .accesskey = S
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] Sguab an duilleag às
+           *[other] Sguab na duilleagan às
+        }
+    .accesskey = D
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = Comharran-lìn fo stiùireadh
@@ -109,6 +122,18 @@ places-delete-bookmark =
            *[other] Sguab às an comharran-lìn
         }
     .accesskey = S
+# Variables:
+#   $count (number) - The number of bookmarks being added.
+places-create-bookmark =
+    .label =
+        { $count ->
+            [1] Dèan comharra-lìn dhen duilleag…
+           *[other] Dèan comharra-lìn dhe na duilleagan…
+        }
+    .accesskey = B
+places-untag-bookmark =
+    .label = Thoir an taga air falbh
+    .accesskey = T
 places-manage-bookmarks =
     .label = Stiùirich na comharran-lìn
     .accesskey = m
@@ -116,13 +141,13 @@ places-forget-about-this-site-confirmation-title = A’ dìochuimhneachadh na l�
 # Variables:
 # $hostOrBaseDomain (string) - The base domain (or host in case there is no base domain) for which data is being removed
 places-forget-about-this-site-confirmation-message = Bheir seo air falbh an dàta air fad co-cheangailte ri { $hostOrBaseDomain }, a’ gabhail a-staigh na h-eachdraidh, nam faclan-faire, briosgaidean, an tasgadain is roghainnean na susbainte. A bheil thu cinnteach?
+# Variables:
+# $hostOrBaseDomain (string) - The base domain (or host in case there is no base domain) for which data is being removed
+places-forget-about-this-site-confirmation-msg = Bheir seo air falbh an dàta air fad co-cheangailte ri { $hostOrBaseDomain }, a’ gabhail a-staigh na h-eachdraidh, nam briosgaidean, an tasgadain is roghainnean na susbainte. Cha tèid comharran-lìn is faclan-faire co-cheangailte a thoirt air falbh. A bheil thu cinnteach?
 places-forget-about-this-site-forget = Dìochuimhnich
 places-library =
     .title = Leabhar-lann
     .style = width:800px; height:500px;
-places-library2 =
-    .title = Leabhar-lann
-    .style = min-width:800px; min-height:500px;
 places-library3 =
     .title = Leabhar-lann
 places-organize-button =
@@ -198,6 +223,27 @@ places-view-sort-col-date-added =
     .label = Air a chruthachadh
 places-view-sort-col-last-modified =
     .label = Atharrachadh mu dheireadh
+places-view-sortby-name =
+    .label = Seòrsaich a-rèir ainm
+    .accesskey = n
+places-view-sortby-url =
+    .label = Seòrsaich a-rèir seòlaidh
+    .accesskey = l
+places-view-sortby-date =
+    .label = Seòrsaich a-rèir an tadhail as ùire
+    .accesskey = t
+places-view-sortby-visit-count =
+    .label = Seòrsaich a-rèir uiread nan tadhal
+    .accesskey = u
+places-view-sortby-date-added =
+    .label = Seòrsaich a-rèir latha cruthachaidh
+    .accesskey = l
+places-view-sortby-last-modified =
+    .label = Seòrsaich a-rèir atharrachaidh mu dheireadh
+    .accesskey = m
+places-view-sortby-tags =
+    .label = Seòrsaich a-rèir taga
+    .accesskey = g
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -205,3 +251,29 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Air adhart
 places-details-pane-select-an-item-description = Tagh rud gus fheartan fhaicinn agus an deasachadh
+places-details-pane-no-items =
+    .value = Chan eil càil
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] Aon nì
+            [two] { $count } nì
+            [few] { $count } nithean
+           *[other] { $count } nì
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Lorg sna comharran-lìn
+places-search-history =
+    .placeholder = Eachdraidh nan lorg
+places-search-downloads =
+    .placeholder = Lorg sna chaidh a luchdadh a-nuas
+
+##
+
+places-locked-prompt = Chan obraich na comharran-lìn is an eachdraidh a chionn ’s gu bheil aon dhe na faidhlichean aig { -brand-short-name } ’ga chleachdadh aig aplacaid eile. Èirigh an duilgheadas seo le cuid dhen bhathar-bhog tèarainteachd.

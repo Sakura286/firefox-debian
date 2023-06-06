@@ -998,4 +998,49 @@ firefox-relay-offer-what-relay-does = Ми пересилатимемо всі �
 
 ## Popup Notification
 
+firefox-relay-offer-why-to-use-relay = Наші захищені та прості у користуванні маски захищають вашу особу та запобігають спаму, приховуючи вашу електронну адресу.
+# Variables:
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-provides = Усі електронні листи, надіслані на ваші маски електронної пошти, будуть перенаправлені на <strong>{ $useremail }</strong> (якщо ви не вирішите їх заблокувати).
+firefox-relay-offer-legal-notice = Натискаючи “Використовувати маску електронної пошти”, ви погоджуєтеся із <label data-l10n-name="tos-url">Загальними положеннями та умовами</label> й <label data-l10n-name="privacy-url">Положенням про приватність</label>.
+
+## Add-on Pop-up Notifications
+
+popup-notification-addon-install-unsigned =
+    .value = (Не перевірено)
 popup-notification-xpinstall-prompt-learn-more = Дізнайтеся більше про безпечне встановлення додатків
+
+## Pop-up warning
+
+# Variables:
+#   $popupCount (Number): the number of pop-ups blocked.
+popup-warning-message =
+    { $popupCount ->
+        [one] { -brand-short-name } заблокував спливне вікно з цього сайту.
+        [few] { -brand-short-name } заблокував { $popupCount } спливні вікна з цього сайту.
+       *[many] { -brand-short-name } заблокував { $popupCount } спливних вікон з цього сайту.
+    }
+# The singular form is left out for English, since the number of blocked pop-ups is always greater than 1.
+# Variables:
+#   $popupCount (Number): the number of pop-ups blocked.
+popup-warning-exceeded-message =
+    { $popupCount ->
+        [one] { -brand-short-name } заблокував більше { $popupCount } спливного вікна з цього сайту.
+        [few] { -brand-short-name } заблокував більше { $popupCount } спливних вікон з цього сайту.
+       *[many] { -brand-short-name } заблокував більше { $popupCount } спливних вікон з цього сайту.
+    }
+popup-warning-button =
+    .label =
+        { PLATFORM() ->
+            [windows] Налаштування
+           *[other] Налаштування
+        }
+    .accesskey =
+        { PLATFORM() ->
+            [windows] Н
+           *[other] Н
+        }
+# Variables:
+#   $popupURI (String): the URI for the pop-up window
+popup-show-popup-menuitem =
+    .label = Показати '{ $popupURI }'

@@ -151,6 +151,9 @@ spotlight-total-cookie-protection-header =
     Tatojtob'ej ri qana'ob'al richin
     ichinanem, ri nimaläj pa qab'anob'al
 spotlight-total-cookie-protection-body = Chijun Kichajixik Kuki man nuya' ta q'ij chi ri taq ojqanela' yekokisaj taq kuki richin yenachäx pa k'amab'ey.
+# "Early access" for this feature rollout means it's a "feature preview" or
+# "soft launch" as not everybody will get it yet.
+spotlight-total-cookie-protection-expanded = { -brand-short-name } nunük' jun kokal chi kij ri taq kuki, yerujech'uj chwa ri ruxaq okinäq richin man tikokisaj richin nikoqaj. Rik'in ri etaman ruwäch okem, xtito'on richin nutziläx re samaj re' richin ninuk' jun ütz ajk'amaya'l qichin qonojel.
 spotlight-total-cookie-protection-primary-button = Titzij Kichajixik Chijun Kuki
 spotlight-total-cookie-protection-secondary-button = Wakami mani
 
@@ -159,6 +162,7 @@ spotlight-total-cookie-protection-secondary-button = Wakami mani
 spotlight-better-internet-header = Jun utziläj k'amaya'l nitikïr awik'in
 spotlight-better-internet-body = Toq nokisäx { -brand-short-name } ütz nikitz'ët ri jaqäl, okel k'amaya'l, ri yalan ütz chi qe qonojel.
 spotlight-peace-mind-header = Röj yatqachajij
+spotlight-peace-mind-body = Ik' ik' { -brand-short-name } yeruq'ät jub'a' chi re ri 3,000 ojqanela' chi kijujunal okisanel. Ruma majun k'o chin ninaqo ri awichinanem achi'el ri ojqanela', ri man ta nikiju' ki' chi ikojol rat chuqa' ri k'amaya'l.
 spotlight-pin-primary-button =
     { PLATFORM() ->
         [macos] Tik'oje' pa Dock
@@ -238,3 +242,15 @@ fox-doodle-pin-secondary = Wakami mani
 ## These strings are used in the Set Firefox as Default PDF Handler for Existing Users experiment
 
 set-default-pdf-handler-primary = Xik'o pa nuwi'
+
+## FxA sync CFR
+
+fxa-sync-cfr-primary = Tetamäx ch'aqa' chik
+    .accesskey = t
+fxa-sync-cfr-secondary = Tinatäx pe chwe
+    .accesskey = n
+
+## Device Migration FxA Spotlight
+
+device-migration-fxa-spotlight-header = ¿La nokisäx jun rij okisaxel?
+device-migration-fxa-spotlight-link = Tinatäx pe chwe

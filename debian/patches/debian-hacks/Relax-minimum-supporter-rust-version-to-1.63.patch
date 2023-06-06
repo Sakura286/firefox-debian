@@ -22,10 +22,10 @@ This reverts:
  13 files changed, 33 insertions(+), 48 deletions(-)
 
 diff --git a/Cargo.lock b/Cargo.lock
-index f036e69..dc2d9f4 100644
+index 02d4575..e9bfda4 100644
 --- a/Cargo.lock
 +++ b/Cargo.lock
-@@ -1032,9 +1032,9 @@ dependencies = [
+@@ -1038,9 +1038,9 @@ dependencies = [
  
  [[package]]
  name = "cstr"
@@ -51,10 +51,10 @@ index 50af258..a15cae2 100644
  
  def get_tools_dir(srcdir=False):
 diff --git a/servo/components/selectors/context.rs b/servo/components/selectors/context.rs
-index 1bdad18..677e897 100644
+index 8abfebb..3cd6a87 100644
 --- a/servo/components/selectors/context.rs
 +++ b/servo/components/selectors/context.rs
-@@ -145,7 +145,7 @@ where
+@@ -142,7 +142,7 @@ where
      pub pseudo_element_matching_fn: Option<&'a dyn Fn(&Impl::PseudoElement) -> bool>,
  
      /// Extra implementation-dependent matching data.
@@ -64,7 +64,7 @@ index 1bdad18..677e897 100644
      /// The current element we're anchoring on for evaluating the relative selector.
      current_relative_selector_anchor: Option<OpaqueElement>,
 diff --git a/servo/components/selectors/parser.rs b/servo/components/selectors/parser.rs
-index 442a23e..952360a 100644
+index ec31a1c..8110719 100644
 --- a/servo/components/selectors/parser.rs
 +++ b/servo/components/selectors/parser.rs
 @@ -198,7 +198,7 @@ macro_rules! with_all_bounds {
@@ -76,7 +76,7 @@ index 442a23e..952360a 100644
              type AttrValue: $($InSelector)*;
              type Identifier: $($InSelector)*;
              type LocalName: $($InSelector)* + Borrow<Self::BorrowedLocalName>;
-@@ -3300,7 +3300,7 @@ pub mod tests {
+@@ -3309,7 +3309,7 @@ pub mod tests {
      }
  
      impl SelectorImpl for DummySelectorImpl {
@@ -86,7 +86,7 @@ index 442a23e..952360a 100644
          type Identifier = DummyAtom;
          type LocalName = DummyAtom;
 diff --git a/servo/components/style/gecko/selector_parser.rs b/servo/components/style/gecko/selector_parser.rs
-index f599861..6e50b3e 100644
+index 7c182ac..568b47c 100644
 --- a/servo/components/style/gecko/selector_parser.rs
 +++ b/servo/components/style/gecko/selector_parser.rs
 @@ -18,6 +18,7 @@ use cssparser::{CowRcStr, SourceLocation, ToCss, Token};
@@ -96,8 +96,8 @@ index f599861..6e50b3e 100644
 +use servo_arc::Arc;
  use std::fmt;
  use style_traits::{CssWriter, ParseError, StyleParseErrorKind, ToCss as ToCss_};
- 
-@@ -238,7 +239,7 @@ pub struct SelectorImpl;
+ use thin_vec::ThinVec;
+@@ -241,7 +242,7 @@ pub struct SelectorImpl;
  /// A set of extra data to carry along with the matching context, either for
  /// selector-matching or invalidation.
  #[derive(Default)]
@@ -106,7 +106,7 @@ index f599861..6e50b3e 100644
      /// The invalidation data to invalidate doc-state pseudo-classes correctly.
      pub invalidation_data: InvalidationMatchingData,
  
-@@ -248,11 +249,11 @@ pub struct ExtraMatchingData<'a> {
+@@ -251,11 +252,11 @@ pub struct ExtraMatchingData<'a> {
  
      /// The style of the originating element in order to evaluate @container
      /// size queries affecting pseudo-elements.
@@ -121,7 +121,7 @@ index f599861..6e50b3e 100644
      type Identifier = AtomIdent;
      type LocalName = AtomIdent;
 diff --git a/servo/components/style/properties/gecko.mako.rs b/servo/components/style/properties/gecko.mako.rs
-index ebd58d3..af63665 100644
+index 6391b35..a48a102 100644
 --- a/servo/components/style/properties/gecko.mako.rs
 +++ b/servo/components/style/properties/gecko.mako.rs
 @@ -102,15 +102,6 @@ impl ComputedValues {
@@ -241,10 +241,10 @@ index f9d488b..74ea7c5 100644
      ) -> KleeneValue
      where
 diff --git a/servo/components/style/stylist.rs b/servo/components/style/stylist.rs
-index 06f5714..70bc780 100644
+index 11b461d..b6e7267 100644
 --- a/servo/components/style/stylist.rs
 +++ b/servo/components/style/stylist.rs
-@@ -966,7 +966,7 @@ impl Stylist {
+@@ -976,7 +976,7 @@ impl Stylist {
          element: E,
          pseudo: &PseudoElement,
          rule_inclusion: RuleInclusion,
@@ -253,7 +253,7 @@ index 06f5714..70bc780 100644
          parent_style: &Arc<ComputedValues>,
          is_probe: bool,
          matching_fn: Option<&dyn Fn(&PseudoElement) -> bool>,
-@@ -1112,7 +1112,7 @@ impl Stylist {
+@@ -1122,7 +1122,7 @@ impl Stylist {
          &self,
          guards: &StylesheetGuards,
          element: E,
@@ -262,7 +262,7 @@ index 06f5714..70bc780 100644
          parent_style: &Arc<ComputedValues>,
          pseudo: &PseudoElement,
          is_probe: bool,
-@@ -1144,7 +1144,7 @@ impl Stylist {
+@@ -1154,7 +1154,7 @@ impl Stylist {
  
          matching_context.pseudo_element_matching_fn = matching_fn;
          matching_context.extra_data.originating_element_style =
@@ -271,7 +271,7 @@ index 06f5714..70bc780 100644
  
          self.push_applicable_declarations(
              element,
-@@ -1178,7 +1178,7 @@ impl Stylist {
+@@ -1188,7 +1188,7 @@ impl Stylist {
              );
              matching_context.pseudo_element_matching_fn = matching_fn;
              matching_context.extra_data.originating_element_style =
@@ -280,7 +280,7 @@ index 06f5714..70bc780 100644
  
              self.push_applicable_declarations(
                  element,
-@@ -2499,7 +2499,7 @@ impl CascadeData {
+@@ -2509,7 +2509,7 @@ impl CascadeData {
                  .matches(
                      stylist.device(),
                      element,

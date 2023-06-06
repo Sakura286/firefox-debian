@@ -23,6 +23,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = باز کردن در پنجرهٔ ناشناس جدید
     .accesskey = P
+places-empty-bookmarks-folder =
+    .label = (خالی)
 places-add-bookmark =
     .label = اضافه کردن نشانک…
     .accesskey = B
@@ -84,6 +86,15 @@ places-delete-folder =
            *[other] حذف پوشه‌ها
         }
     .accesskey = ح
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] حذف صفحه
+           *[other] حذف صفحات
+        }
+    .accesskey = D
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = نشانک‌های مدیریت شده
@@ -191,6 +202,27 @@ places-view-sort-col-date-added =
     .label = تاریخ افزوده شدن
 places-view-sort-col-last-modified =
     .label = زمان آخرین تغییر
+places-view-sortby-name =
+    .label = مرتب‌سازی بر حسب نام
+    .accesskey = ن
+places-view-sortby-url =
+    .label = مرتب‌سازی بر حسب مکان
+    .accesskey = م
+places-view-sortby-date =
+    .label = مرتب‌سازی بر حسب تازه‌ترین بازدید
+    .accesskey = ب
+places-view-sortby-visit-count =
+    .label = مرتب‌سازی بر حسب تعداد بازدید
+    .accesskey = ت
+places-view-sortby-date-added =
+    .label = مرتب کردن بر اساس اضافه شدن
+    .accesskey = ش
+places-view-sortby-last-modified =
+    .label = مرتب کردن بر اساس آخرین تغییر
+    .accesskey = ت
+places-view-sortby-tags =
+    .label = مرتب‌سازی بر اساس برچسبها
+    .accesskey = ب
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -198,3 +230,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = جلو رفتن
 places-details-pane-select-an-item-description = یک مورد را برای مشاهده و ویرایش انتخاب کنید
+places-details-pane-no-items =
+    .value = موردی وجود ندارد
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] یک مورد
+           *[other] { $count } مورد
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = جست‌وجو در نشانک‌ها
+places-search-history =
+    .placeholder = جست‌وجو در تاریخچه
+places-search-downloads =
+    .placeholder = جستجوی بارگیری‌ها
+
+##
+
+places-locked-prompt = به دلیل این که یکی از پرونده‌های { -brand-short-name } در حال استفاده توسط برنامهٔ دیگری است، سیستم نشانک‌ها و تاریخچه عمل نخواهد کرد. امکان دارد برخی نرم‌افزارهای امنیتی باعث ایجاد این مشکل شوند.

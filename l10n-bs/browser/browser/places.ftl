@@ -8,6 +8,8 @@ places-open =
 places-open-all-in-tabs =
     .label = Otvori sve u tabovima
     .accesskey = O
+places-empty-bookmarks-folder =
+    .label = (prazno)
 places-view =
     .label = Prikaži
     .accesskey = w
@@ -41,9 +43,6 @@ places-sortby-name =
 places-library =
     .title = Biblioteka
     .style = width:700px; height:500px;
-places-library2 =
-    .title = Biblioteka
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = Biblioteka
 places-organize-button =
@@ -119,6 +118,27 @@ places-view-sort-col-date-added =
     .label = Dodato
 places-view-sort-col-last-modified =
     .label = Zadnja izmjena
+places-view-sortby-name =
+    .label = Sortiraj po nazivu
+    .accesskey = n
+places-view-sortby-url =
+    .label = Sortiraj po lokaciji
+    .accesskey = l
+places-view-sortby-date =
+    .label = Sortiraj po posljednjim posjetama
+    .accesskey = j
+places-view-sortby-visit-count =
+    .label = Sortiraj po broju posjeta
+    .accesskey = b
+places-view-sortby-date-added =
+    .label = Sortiraj prema dodanom
+    .accesskey = e
+places-view-sortby-last-modified =
+    .label = Sortiraj po zadnje uređenom
+    .accesskey = m
+places-view-sortby-tags =
+    .label = Sortiraj po oznakama
+    .accesskey = o
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -126,3 +146,28 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Idi naprijed
 places-details-pane-select-an-item-description = Odaberite stavku za pregled i podešavanje
+places-details-pane-no-items =
+    .value = Nema stavki
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] Jedna stavka
+            [few] { $count } stavki
+           *[other] { $count } stavki
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Pretraži Zabilješke
+places-search-history =
+    .placeholder = Pretraži Historiju
+places-search-downloads =
+    .placeholder = Pretraži preuzimanja
+
+##
+
+places-locked-prompt = Sistem zabilješki i historije neće funkcionisati zato što jedan od { -brand-short-name } fajlova koristi druga aplikacija. Neki sigurnosni softveri mogu uzrokovati ovakve probleme.

@@ -19,27 +19,6 @@ pictureinpicture-close =
 ## Variables:
 ##   $shortcut (String) - Keyboard shortcut to execute the command.
 
-pictureinpicture-pause-cmd =
-    .aria-label = შეჩერება
-    .title = შეჩერება (ჰარი)
-pictureinpicture-play-cmd =
-    .aria-label = გაშვება
-    .title = გაშვება (ჰარი)
-pictureinpicture-mute-cmd =
-    .aria-label = დადუმება
-    .title = დადუმება ({ $shortcut })
-pictureinpicture-unmute-cmd =
-    .aria-label = ახმოვანება
-    .title = ახმოვანება ({ $shortcut })
-pictureinpicture-unpip-cmd =
-    .aria-label = დაბრუნება ჩანართში
-    .title = დაბრუნება ჩანართში
-pictureinpicture-close-cmd =
-    .aria-label = დახურვა
-    .title = დახურვა ({ $shortcut })
-pictureinpicture-subtitles-cmd =
-    .aria-label = ზედწარწერები
-    .title = სუბტიტრები
 pictureinpicture-pause-btn =
     .aria-label = შეჩერება
     .tooltip = შეჩერება (ჰარი)
@@ -61,33 +40,34 @@ pictureinpicture-close-btn =
 pictureinpicture-subtitles-btn =
     .aria-label = ზედწარწერები
     .tooltip = სუბტიტრები
+pictureinpicture-fullscreen-btn2 =
+    .aria-label = სრულ ეკრანზე
+    .tooltip = სრულ ეკრანზე (ორმაგი წკაპი ან { $shortcut })
+pictureinpicture-exit-fullscreen-btn2 =
+    .aria-label = სრული ეკრანიდან გამოსვლა
+    .tooltip = სრული ეკრანიდან გამოსვლა (ორმაგი წკაპი ან { $shortcut })
 
 ##
 
-pictureinpicture-fullscreen-cmd =
-    .aria-label = სრულ ეკრანზე
-    .title = სრულეკრანიანი (ორმაგი წკაპი)
-pictureinpicture-exit-fullscreen-cmd =
-    .aria-label = გამოსვლა სრული ეკრანიდან
-    .title = სრულეკრანიანიდან გამოსვლა (ორმაგი წკაპი)
-pictureinpicture-seekbackward-cmd =
-    .aria-label = უკუსვლა
-    .title = უკან გადახვევა (←)
-pictureinpicture-seekforward-cmd =
-    .aria-label = წინსვლა
-    .title = წინ გადახვევა (→)
 pictureinpicture-fullscreen-btn =
     .aria-label = სრულ ეკრანზე
     .tooltip = სრულეკრანიანი (ორმაგი წკაპი)
 pictureinpicture-exit-fullscreen-btn =
     .aria-label = გამოსვლა სრული ეკრანიდან
     .tooltip = სრულეკრანიანიდან გამოსვლა (ორმაგი წკაპი)
+# Keyboard shortcut to toggle fullscreen mode when Picture-in-Picture is open.
+pictureinpicture-toggle-fullscreen-shortcut =
+    .key = F
 pictureinpicture-seekbackward-btn =
     .aria-label = უკუსვლა
     .tooltip = უკან გადახვევა (←)
 pictureinpicture-seekforward-btn =
     .aria-label = წინსვლა
     .tooltip = წინ გადახვევა (→)
+# This string is never displayed on the window. Is intended to be announced by
+# a screen reader whenever a user opens the subtitles settings panel
+# after selecting the subtitles button.
+pictureinpicture-subtitles-panel-accessible = ქვეწარწერების პარამეტრები
 pictureinpicture-subtitles-label = ზედწარწერა
 pictureinpicture-font-size-label = შრიფტის ზომა
 pictureinpicture-font-size-small = მცირე

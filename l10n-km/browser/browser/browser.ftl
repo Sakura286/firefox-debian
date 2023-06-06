@@ -519,3 +519,29 @@ refresh-blocked-allow =
 
 ## Popup Notification
 
+
+## Add-on Pop-up Notifications
+
+popup-notification-addon-install-unsigned =
+    .value = (មិន​បាន​បញ្ជាក់)
+
+## Pop-up warning
+
+# Variables:
+#   $popupCount (Number): the number of pop-ups blocked.
+popup-warning-message = { -brand-short-name } បាន​ការពារ​ទំព័រ​​នេះមិន​ឲ្យ​​​បើក​បង្អួច​លេចឡើង { $popupCount }។
+popup-warning-button =
+    .label =
+        { PLATFORM() ->
+            [windows] ជម្រើស
+           *[other] ចំណូលចិត្ត
+        }
+    .accesskey =
+        { PLATFORM() ->
+            [windows] O
+           *[other] P
+        }
+# Variables:
+#   $popupURI (String): the URI for the pop-up window
+popup-show-popup-menuitem =
+    .label = បង្ហាញ '{ $popupURI }'

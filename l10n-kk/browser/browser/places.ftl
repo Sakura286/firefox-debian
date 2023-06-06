@@ -23,6 +23,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = Жаңа жекелік терезесінде ашу
     .accesskey = к
+places-empty-bookmarks-folder =
+    .label = (Бос)
 places-add-bookmark =
     .label = Бетбелгіні қосу…
     .accesskey = б
@@ -82,6 +84,15 @@ places-delete-folder =
            *[other] Бумаларды өшіру
         }
     .accesskey = ш
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] Бетті өшіру
+           *[other] Беттерді өшіру
+        }
+    .accesskey = ш
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = Басқарылатын бетбелгілер
@@ -103,6 +114,15 @@ places-delete-bookmark =
            *[other] Бетбелгілерді өшіру
         }
     .accesskey = ш
+# Variables:
+#   $count (number) - The number of bookmarks being added.
+places-create-bookmark =
+    .label =
+        { $count ->
+            [1] Бетті бетбелгілерге қосу…
+           *[other] Беттерді бетбелгілерге қосу…
+        }
+    .accesskey = б
 places-untag-bookmark =
     .label = Тегті өшіру
     .accesskey = р
@@ -120,9 +140,6 @@ places-forget-about-this-site-forget = Ұмыту
 places-library =
     .title = Жинақталған
     .style = width:700px; height:500px;
-places-library2 =
-    .title = Жинақталған
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = Жинақталған
 places-organize-button =
@@ -198,6 +215,27 @@ places-view-sort-col-date-added =
     .label = Қосылған
 places-view-sort-col-last-modified =
     .label = Соңғы рет өзгертілген
+places-view-sortby-name =
+    .label = Аты бойынша сұрыптау
+    .accesskey = А
+places-view-sortby-url =
+    .label = Орналасуы бойынша сұрыптау
+    .accesskey = л
+places-view-sortby-date =
+    .label = Соңғы шолу бойынша сұрыптау
+    .accesskey = ш
+places-view-sortby-visit-count =
+    .label = Шолулар саны бойынша сұрыптау
+    .accesskey = с
+places-view-sortby-date-added =
+    .label = Қосылған күні бойынша сұрыптау
+    .accesskey = ы
+places-view-sortby-last-modified =
+    .label = Соңғы өзгерістер күні бойынша сұрыптау
+    .accesskey = з
+places-view-sortby-tags =
+    .label = Тегтер бойынша сұрыптау
+    .accesskey = Т
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -205,3 +243,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Келесі бетке өту
 places-details-pane-select-an-item-description = Қарап шығу мен қасиеттерін түзету үшін элементті таңдаңыз
+places-details-pane-no-items =
+    .value = Мүшелері жоқ
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] Бір нәрсе
+           *[other] { $count } нәрсе
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Бетбелгілер ішінен іздеу
+places-search-history =
+    .placeholder = Тарихтың ішінен іздеу
+places-search-downloads =
+    .placeholder = Жүктемелер ішінен іздеу
+
+##
+
+places-locked-prompt = Бетбелгілер мен тарих қазір қолжетімсіз, өйткені { -brand-short-name } кейбір файлдарын басқа бағдарлама қолданып тұр. Кейбір қауіпсіздік бағдарламалар осындай мәселені туғызуы мүмкін.

@@ -23,6 +23,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = Aberi in una ventana privada noa
     .accesskey = p
+places-empty-bookmarks-folder =
+    .label = (Bòidu)
 places-add-bookmark =
     .label = Agiunghe unu sinnalibru...
     .accesskey = s
@@ -82,6 +84,15 @@ places-delete-folder =
            *[other] Cantzella is cartellas
         }
     .accesskey = C
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] Cantzella sa pàgina
+           *[other] Cantzella is pàginas
+        }
+    .accesskey = z
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = Sinnalibros gestidos
@@ -103,6 +114,15 @@ places-delete-bookmark =
            *[other] Cantzella is sinnalibros
         }
     .accesskey = C
+# Variables:
+#   $count (number) - The number of bookmarks being added.
+places-create-bookmark =
+    .label =
+        { $count ->
+            [1] Agiunghe a is sinnalibros…
+           *[other] Agiunghe is pàginas a is sinnalibros…
+        }
+    .accesskey = S
 places-untag-bookmark =
     .label = Boga·nche s'eticheta
     .accesskey = B
@@ -120,9 +140,6 @@ places-forget-about-this-site-forget = Iscaressi
 places-library =
     .title = Biblioteca
     .style = width:700px; height:500px;
-places-library2 =
-    .title = Biblioteca
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = Biblioteca
 places-organize-button =
@@ -198,6 +215,27 @@ places-view-sort-col-date-added =
     .label = Agiuntu
 places-view-sort-col-last-modified =
     .label = Ùrtima modìfica
+places-view-sortby-name =
+    .label = Assenta dae su nòmine
+    .accesskey = n
+places-view-sortby-url =
+    .label = Assenta dae sa positzione
+    .accesskey = p
+places-view-sortby-date =
+    .label = Assenta dae sa bìsita prus reghente
+    .accesskey = b
+places-view-sortby-visit-count =
+    .label = Assenta dae su nùmeru de bìsitas
+    .accesskey = n
+places-view-sortby-date-added =
+    .label = Assenta dae sa data de agiunta
+    .accesskey = u
+places-view-sortby-last-modified =
+    .label = Assenta dae s'ùrtima modìfica
+    .accesskey = M
+places-view-sortby-tags =
+    .label = Assenta dae is etichetas
+    .accesskey = E
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -205,3 +243,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = In antis
 places-details-pane-select-an-item-description = Sèbera un'elementu pro dd'ammustrare e nde modificare is propiedades
+places-details-pane-no-items =
+    .value = Nissunu elementu
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] Un'elementu
+           *[other] { $count } elementos
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Chirca in sinnalibros
+places-search-history =
+    .placeholder = Chirca in sa cronologia
+places-search-downloads =
+    .placeholder = Chirca in iscarrigamentos
+
+##
+
+places-locked-prompt = Is sinnalibros e sa cronologia no ant a funtzionare dae chi unu de is archìvios de { -brand-short-name } est impreadu dae un'àtera aplicatzione. Sa faddina diat pòdere èssere istada generada dae calicunu programma de seguresa.

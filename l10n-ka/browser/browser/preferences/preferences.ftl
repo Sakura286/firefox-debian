@@ -684,6 +684,10 @@ containers-remove-button =
 ## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
+
+## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
+## more discrete ("signed in" no longer means "and sync is connected").
+
 sync-signedout-caption = წაიყოლეთ თქვენი მონაცემები თან
 sync-signedout-description2 = დაასინქრონეთ თქვენი სანიშნები, ისტორია, ჩანართები, პაროლები, დამატებები და პარამეტრები ყველა მოწყობილობაზე.
 sync-signedout-account-signin3 =
@@ -700,6 +704,9 @@ sync-signedout-account-signin3 =
 sync-mobile-promo = Firefox ჩამოტვირთეთ <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android-ისთვის</a> ან <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS-ისთვის</a> თქვენს მობილურ მოწყობილობასთან სინქრონიზაციისთვის.
 
 ## Firefox Account - Signed in
+
+
+## Firefox account - Signed in
 
 sync-profile-picture =
     .tooltiptext = პროფილის სურათის შეცვლა
@@ -818,6 +825,16 @@ sync-device-name-save =
     .accesskey = ე
 sync-connect-another-device = სხვა მოწყობილობასთან დაკავშირება
 
+## These strings are shown in a desktop notification after the
+## user requests we resend a verification email.
+
+sync-verification-sent-title = დასტური გაიგზავნა
+# Variables:
+#   $email (String): Email address of user's Firefox account.
+sync-verification-sent-body = დადასტურების ბმული გაიგზავნა { $email }-ზე
+sync-verification-not-sent-title = დასტურის გაგზავნა ვერ მოხერხდა
+sync-verification-not-sent-body = ჩვენ ამჟამად ვერ შევძელით დასტურის ელფოსტის გაგზავნა, გთხოვთ, ცადეთ მოგვიანებით.
+
 ## Privacy Section
 
 privacy-header = ბრაუზერის პირადულობა
@@ -843,6 +860,8 @@ forms-breach-alerts =
 forms-breach-alerts-learn-more-link = ვრცლად
 relay-integration =
     .label = ამოქმედდეს { -relay-brand-name } თქვენი { -brand-short-name }-ის პაროლთა მმართველში
+preferences-relay-integration-checkbox =
+    .label = { -relay-brand-name } ელფოსტის ნიღბების შემოთავაზება საკუთარი მისამართის დასაცავად
 relay-integration-learn-more-link = ვრცლად
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =
@@ -1161,22 +1180,22 @@ permissions-addon-exceptions =
 collection-header = { -brand-short-name } – მონაცემთა აღრიცხვა და გამოყენება
 collection-description = ჩვენ ვცდილობთ მოგცეთ არჩევანის უფლება და აღვრიცხოთ მხოლოდ ის მონაცემები, რომლებიც დაგვეხმარება, გავაუმჯობესოთ { -brand-short-name }. ყოველთვის დაგეკითხებით პირადი ინფორმაციის მიღებამდე.
 collection-privacy-notice = პირადი მონაცემების დაცვის განაცხადი
-collection-health-report-telemetry-disabled = თქვენ გააუქმეთ ნებართვა და შედეგად, { -vendor-short-name } ვეღარ შეძლებს ტექნიკური და გამოყენების მონაცემების აღრიცხვას. აქამდე შეგროვებული ყველა მონაცემი, წაიშლება 30 დღეში.
+collection-health-report-telemetry-disabled = თქვენ გააუქმეთ ნებართვა და შედეგად { -vendor-short-name } ვეღარ შეძლებს ტექნიკური და გამოყენების მონაცემების აღრიცხვას. აქამდე შეგროვებული ყველა მონაცემი წაიშლება 30 დღეში.
 collection-health-report-telemetry-disabled-link = ვრცლად
 collection-health-report =
-    .label = ნებართვა, რომ { -brand-short-name } შეძლებს, გადაუგზავნოს ტექნიკური და გამოყენების მონაცემები { -vendor-short-name }-ს
+    .label = ნებართვა, რომ { -brand-short-name } მიაწვდის ტექნიკურ და გამოყენების მონაცემებს { -vendor-short-name }-ს
     .accesskey = რ
 collection-health-report-link = ვრცლად
 collection-studies =
-    .label = ნებართვა, რომ { -brand-short-name } შეძლებს კვლევების დაყენებასა და გაშვებას
+    .label = ნებართვა, რომ { -brand-short-name } დააყენებს და გაუშვებს კვლევებს
 collection-studies-link = იხილეთ { -brand-short-name } – კვლევები
 addon-recommendations =
-    .label = ნებართვა, რომ { -brand-short-name } შეძლებს მორგებული გაფართოებების შემოთავაზებას
+    .label = ნებართვა, რომ { -brand-short-name } შემოგთავაზებთ მორგებულ გაფართოებებს
 addon-recommendations-link = ვრცლად
 # This message is displayed above disabled data sharing options in developer builds
 # or builds with no Telemetry support available.
 collection-health-report-disabled = მოხსენებები გამორთულია ანაწყობის ამ კონფიგურაციისთვის
-collection-backlogged-crash-reports-with-link = ნებართვა, რომ { -brand-short-name } შეძლებს გაგზავნოს უეცარი გათიშვების დაგროვილი მოხსენებები თქვენს ნაცვლად <a data-l10n-name="crash-reports-link">ვრცლად</a>
+collection-backlogged-crash-reports-with-link = ნებართვა, რომ { -brand-short-name } თავადვე გაგზავნის უეცარი გათიშვების მოხსენებებს <a data-l10n-name="crash-reports-link">ვრცლად</a>
     .accesskey = უ
 privacy-segmentation-section-header = ახალი შესაძლებლობები მოხერხებულად სარგებლობისთვის
 privacy-segmentation-section-description = როცა გთზავაზობთ შესაძლებლობებს თქვენი მონაცემების საფუძველზე მეტად მორგებული მომსახურებისთვის:
@@ -1207,7 +1226,7 @@ security-block-uncommon-software =
 
 certs-header = სერტიფიკატები
 certs-enable-ocsp =
-    .label = OCSP სერვერებისთვის სერტიფიკატების დამოწმების მოთხოვნა
+    .label = სერტიფიკატების დამოწმება OCSP-მოთხოვნით
     .accesskey = O
 certs-view =
     .label = სერტიფიკატების ნახვა…
@@ -1236,10 +1255,59 @@ httpsonly-radio-disabled =
 ## DoH Section
 
 preferences-doh-header = DNS-ის HTTPS-ით გადაცემა
-preferences-doh-description = საიტთა სახელების გადამყვანის (DNS) HTTPS-ით გადაცემისას საიტის მისამართის მოთხოვნები იგზავნება დაშიფრული კავშირით, შედეგად იქმნება დაცული DNS და გარეშე პირებს უძნელდებათ გაარკვიონ, რომელ ვებსაიტებთან ცდილობთ წვდომას.
+preferences-doh-description = საიტთა სახელების (DNS) მომსახურების HTTPS-ით გატარებისას საიტის მისამართის მოთხოვნები იგზავნება დაშიფრული არხით, შედეგად იქმნება დაცული DNS და გარეშე პირებს უძნელდებათ გაარკვიონ, რომელ ვებსაიტებთან ცდილობთ წვდომას.
+# Variables:
+#   $status (string) - The status of the DoH connection
+preferences-doh-status = მდგომარეობა: { $status }
 # Variables:
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
 preferences-doh-resolver = მომწოდებელი: { $name }
+# This is displayed instead of $name in preferences-doh-resolver
+# when the DoH URL is not a valid URL
+preferences-doh-bad-url = არამართებული ბმული
+preferences-doh-steering-status = ადგილობრივი მომწოდებლის გამოყენებით
+preferences-doh-status-active = მოქმედი
+preferences-doh-status-disabled = გამორთ.
+# Variables:
+#   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
+preferences-doh-status-not-active = უქმი ({ $reason })
+preferences-doh-group-message = დაცული DNS:
+preferences-doh-expand-section =
+    .tooltiptext = ვრცლად
+preferences-doh-setting-default =
+    .label = ნაგულისხმევი უსაფრთხოება
+    .accesskey = ნ
+preferences-doh-default-desc = { -brand-short-name } წყვეტს, როდის გამოიყენოს დაცული DNS თქვენი პირადულობისთვის.
+preferences-doh-default-detailed-desc-1 = გამოიყენება DNS იმ მხარეში, სადაც ხელმისაწვდომია
+preferences-doh-default-detailed-desc-2 = გამოიყენება ნაგულისხმევი DNS-გადამყვანი, თუ ხარვეზითაა დაცული DNS-ის მომწოდებელი
+preferences-doh-default-detailed-desc-3 = ადგილობრივი მომწოდებელი, როცა კი შესაძლებელია
+preferences-doh-default-detailed-desc-4 = გამოირთვება, როცა VPN, მშობლის ზედამხედველობა ან დაწესებულების დებულებებია ამოქმედებული
+preferences-doh-default-detailed-desc-5 = გამოირთვება, როცა ქსელშია მითითება, რომ { -brand-short-name } არ იყენებდეს დაცულ DNS-ს.
+preferences-doh-setting-enabled =
+    .label = გაზრდილი უსაფრთხოება
+    .accesskey = გ
+preferences-doh-enabled-desc = თავად საზღვრავთ, როდის გამოიყენოთ დაცული DNS და ირჩევთ მომწოდებელს.
+preferences-doh-enabled-detailed-desc-1 = გამოიყენება თქვენი შერჩეული მომწოდებელი
+preferences-doh-enabled-detailed-desc-2 = გამოიყენება ნაგულისხმევი DNS-გადამყვანი მხოლოდ მაშინ, თუ ხარვეზითაა დაცული DNS-ის მომწოდებელი
+preferences-doh-setting-strict =
+    .label = უმაღლესი უსაფრთხოება
+    .accesskey = უ
+preferences-doh-strict-desc = { -brand-short-name } ყოველთვის გამოიყენებს დაცულ DNS-ს. იხილავთ საშიშროების შესახებ გაფრთხილებას სისტემის DNS-ის გამოყენებამდე.
+preferences-doh-strict-detailed-desc-1 = გამოიყენება მხოლოდ თქვენი შერჩეული მომწოდებელი
+preferences-doh-strict-detailed-desc-2 = ყოველთვის გამოჩნდება გაფრთხილება, როცა დაცული DNS მიუწვდომელია
+preferences-doh-strict-detailed-desc-3 = თუ დაცული DNS მიუწვდომელია, საიტები არ ჩაიტვირთება ან სათანადოდ ვერ იმუშავებს
+preferences-doh-setting-off =
+    .label = გამორთ.
+    .accesskey = ო
+preferences-doh-off-desc = გამოიყენება თქვენი ნაგულისხმევი DNS-გადამყვანი
+preferences-doh-checkbox-warn =
+    .label = გაფრთხილება, თუ გარეშე მხარე ხელს უშლის დაცულ DNS-ს
+    .accesskey = ფ
+preferences-doh-select-resolver = მომწოდებლის არჩევა:
+preferences-doh-exceptions-description = { -brand-short-name } არ გამოიყენებს დაცულ DNS-ს ამ საიტებზე
+preferences-doh-manage-exceptions =
+    .label = გამონაკლისების მართვა…
+    .accesskey = კ
 
 ## The following strings are used in the Download section of settings
 

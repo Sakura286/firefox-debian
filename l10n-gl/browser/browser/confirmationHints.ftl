@@ -12,3 +12,7 @@ confirmation-hint-password-saved = Contrasinal gardado!
 confirmation-hint-pin-tab = Ancorado!
 confirmation-hint-pin-tab-description = Prema co botón dereito do rato na lapela para desancorala.
 confirmation-hint-send-to-device = Enviouse!
+confirmation-hint-firefox-relay-mask-generated = Xerouse unha nova máscara de { -relay-brand-short-name }!
+confirmation-hint-firefox-relay-mask-created = Nova máscara creada!
+confirmation-hint-firefox-relay-mask-reused = Máscara existente reutilizada!
+confirmation-hint-screenshot-copied = Captura de pantalla copiada!

@@ -8,6 +8,8 @@ places-open =
 places-open-all-in-tabs =
     .label = Kul feeri nor lokey ra
     .accesskey = f
+places-empty-bookmarks-folder =
+    .label = (Koonu)
 places-view =
     .label = Guna
     .accesskey = G
@@ -37,9 +39,6 @@ places-sortby-name =
 places-library =
     .title = Tiirahugu
     .style = width:700px; height:500px;
-places-library2 =
-    .title = Tiirahugu
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = Tiirahugu
 places-organize-button =
@@ -115,6 +114,27 @@ places-view-sort-col-date-added =
     .label = Tontonyan han
 places-view-sort-col-last-modified =
     .label = Barmay cee koraa
+places-view-sortby-name =
+    .label = Fay maa bande
+    .accesskey = m
+places-view-sortby-url =
+    .label = Fay doo bande
+    .accesskey = d
+places-view-sortby-date =
+    .label = Fay naarumi kokorante bande
+    .accesskey = n
+places-view-sortby-visit-count =
+    .label = Fay narumi kabu bande
+    .accesskey = k
+places-view-sortby-date-added =
+    .label = Fay tontoni bande
+    .accesskey = o
+places-view-sortby-last-modified =
+    .label = Fay barmay koraw bande
+    .accesskey = m
+places-view-sortby-tags =
+    .label = Fay kanji bande
+    .accesskey = j
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -122,3 +142,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Koy jine
 places-details-pane-select-an-item-description = Hayiize suuba k'a guna nda ka nga mayrawey fasal.
+places-details-pane-no-items =
+    .value = Hayiize kul ši
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] Haya-ize foo
+           *[other] haya-ize { $count }
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Doo-šilbawey ceeci
+places-search-history =
+    .placeholder = Taariki ceeci
+places-search-downloads =
+    .placeholder = Zumandey ceeci
+
+##
+
+places-locked-prompt = Doo-šilbawey nda taariki dabariɲaŋoo ši hin ka goy zama { -brand-short-name } tukey affoo goo goy ra porogaram foo da ra. A ga hin ka tee kaŋ saajaw goyjinay ti šendaa woo aššiloo.

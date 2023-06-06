@@ -565,3 +565,37 @@ refresh-blocked-allow =
 
 ## Popup Notification
 
+
+## Add-on Pop-up Notifications
+
+popup-notification-addon-install-unsigned =
+    .value = (Ƴeewtaaka)
+
+## Pop-up warning
+
+# Variables:
+#   $popupCount (Number): the number of pop-ups blocked.
+popup-warning-message =
+    { $popupCount ->
+        [one] { -brand-short-name } haɗii ndee lowre udditde henorde suppitere.
+       *[other] { -brand-short-name } haɗii ndee lowre udditde kenorɗe cuppitte { $popupCount }.
+    }
+# The singular form is left out for English, since the number of blocked pop-ups is always greater than 1.
+# Variables:
+#   $popupCount (Number): the number of pop-ups blocked.
+popup-warning-exceeded-message = { -brand-short-name } haɗii ndee lowre udditde kenorɗe { $popupCount } ngonkeeje.
+popup-warning-button =
+    .label =
+        { PLATFORM() ->
+            [windows] Cuɓe
+           *[other] Cuɓoraaɗe
+        }
+    .accesskey =
+        { PLATFORM() ->
+            [windows] O
+           *[other] P
+        }
+# Variables:
+#   $popupURI (String): the URI for the pop-up window
+popup-show-popup-menuitem =
+    .label = Hollir '{ $popupURI }'

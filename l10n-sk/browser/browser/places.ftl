@@ -23,6 +23,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = Otvoriť v novom súkromnom okne
     .accesskey = s
+places-empty-bookmarks-folder =
+    .label = (prázdne)
 places-add-bookmark =
     .label = Pridať záložku…
     .accesskey = z
@@ -84,6 +86,15 @@ places-delete-folder =
            *[other] Odstrániť priečinky
         }
     .accesskey = d
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] Odstrániť stránku
+           *[other] Odstrániť stránky
+        }
+    .accesskey = d
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = Záložky spravované správcom
@@ -107,6 +118,15 @@ places-delete-bookmark =
            *[other] Odstrániť záložky
         }
     .accesskey = d
+# Variables:
+#   $count (number) - The number of bookmarks being added.
+places-create-bookmark =
+    .label =
+        { $count ->
+            [1] Pridať stránku medzi záložky…
+           *[other] Pridať stránky medzi záložky…
+        }
+    .accesskey = r
 places-untag-bookmark =
     .label = Odstrániť značku
     .accesskey = d
@@ -124,9 +144,6 @@ places-forget-about-this-site-forget = Zabudnúť
 places-library =
     .title = Knižnica
     .style = width:760px; height:500px;
-places-library2 =
-    .title = Knižnica
-    .style = min-width:760px; min-height:500px;
 places-library3 =
     .title = Knižnica
 places-organize-button =
@@ -202,6 +219,27 @@ places-view-sort-col-date-added =
     .label = Pridané
 places-view-sort-col-last-modified =
     .label = Posledná úprava
+places-view-sortby-name =
+    .label = Usporiadať podľa názvu
+    .accesskey = n
+places-view-sortby-url =
+    .label = Usporiadať podľa stránky
+    .accesskey = s
+places-view-sortby-date =
+    .label = Usporiadať podľa času poslednej návštevy
+    .accesskey = d
+places-view-sortby-visit-count =
+    .label = Usporiadať podľa počtu návštev
+    .accesskey = t
+places-view-sortby-date-added =
+    .label = Usporiadať podľa času pridania
+    .accesskey = r
+places-view-sortby-last-modified =
+    .label = Usporiadať podľa času poslednej úpravy
+    .accesskey = v
+places-view-sortby-tags =
+    .label = Usporiadať podľa značiek
+    .accesskey = U
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -209,3 +247,28 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Prejsť dopredu
 places-details-pane-select-an-item-description = Vyberte položku, ktorej vlastnosti chcete zobraziť alebo upraviť
+places-details-pane-no-items =
+    .value = Žiadne položky
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] Jedna položka
+            [few] { $count } položky
+           *[other] { $count } položiek
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Hľadať v záložkách
+places-search-history =
+    .placeholder = Hľadať v histórii
+places-search-downloads =
+    .placeholder = Hľadať v stiahnutých súboroch
+
+##
+
+places-locked-prompt = Systém záložiek a histórie nebude funkčný, pretože jeden zo súborov prehliadača { -brand-short-name } je používaný inou aplikáciou. Tento problém môžu spôsobovať niektoré bezpečnostné aplikácie.

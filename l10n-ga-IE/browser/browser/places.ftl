@@ -8,6 +8,8 @@ places-open =
 places-open-all-in-tabs =
     .label = Oscail gach rud i gcluaisíní
     .accesskey = O
+places-empty-bookmarks-folder =
+    .label = (Gan Sonrú)
 places-view =
     .label = Amharc
     .accesskey = m
@@ -44,9 +46,6 @@ places-manage-bookmarks =
 places-library =
     .title = Leabharlann
     .style = width:750px; height:500px;
-places-library2 =
-    .title = Leabharlann
-    .style = min-width:750px; min-height:500px;
 places-library3 =
     .title = Leabharlann
 places-organize-button =
@@ -122,6 +121,27 @@ places-view-sort-col-date-added =
     .label = Cruthaithe
 places-view-sort-col-last-modified =
     .label = Athraithe
+places-view-sortby-name =
+    .label = Sórtáil de réir Ainm
+    .accesskey = n
+places-view-sortby-url =
+    .label = Sórtáil de réir Suímh
+    .accesskey = l
+places-view-sortby-date =
+    .label = Sórtáil de réir Cuairt is Déanaí
+    .accesskey = C
+places-view-sortby-visit-count =
+    .label = Sórtáil de réir Líon Cuairteanna
+    .accesskey = u
+places-view-sortby-date-added =
+    .label = Sórtáil de réir Dáta Curtha Leis
+    .accesskey = e
+places-view-sortby-last-modified =
+    .label = Sórtáil de réir Dáta Athraithe
+    .accesskey = A
+places-view-sortby-tags =
+    .label = Sórtáil de réir Clibeanna
+    .accesskey = b
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -129,3 +149,30 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Ar Aghaidh
 places-details-pane-select-an-item-description = Roghnaigh mír le taispeáint agus cuir a hairíonna in eagar
+places-details-pane-no-items =
+    .value = Dada
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] Rud amháin
+            [two] { $count } rud
+            [few] { $count } rud
+            [many] { $count } rud
+           *[other] { $count } rud
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Cuardaigh Leabharmharcanna
+places-search-history =
+    .placeholder = Stair an Chuardaigh
+places-search-downloads =
+    .placeholder = Cuardaigh Íoslódálacha
+
+##
+
+places-locked-prompt = Ní bheidh na leabharmharcanna nó an córas staire ag obair toisc go bhfuil comhad de chuid { -brand-short-name } in úsáid ag feidhmchlár eile. Is féidir le roinnt bogearraí slándála a bheith freagrach as an bhfadhb seo.

@@ -1013,4 +1013,54 @@ firefox-relay-offer-what-relay-does = Byddwn yn anfon pob e-bost o <strong>{ $si
 
 ## Popup Notification
 
+firefox-relay-offer-why-to-use-relay = Mae ein arallenwau diogel, hawdd eu defnyddio yn diogelu eich hunaniaeth ac yn atal sbam trwy guddio'ch cyfeiriad e-bost.
+# Variables:
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-provides = Bydd pob e-bost sy'n cael eu hanfon at eich arallenwau e-bost yn cael eu hanfon ymlaen at <strong>{ $useremail }</strong> (oni bai eich bod yn penderfynu eu rhwystro).
+firefox-relay-offer-legal-notice = Drwy glicio “Defnyddio arallenw e-bost”, rydych yn cytuno i'r <label data-l10n-name="tos-url">Amodau Gwasanaeth</label> a <label data-l10n-name="privacy-url">Hysbysiad Preifatrwydd </label>.
+
+## Add-on Pop-up Notifications
+
+popup-notification-addon-install-unsigned =
+    .value = (Heb eu gwirio)
 popup-notification-xpinstall-prompt-learn-more = Dysgwch ragor am osod ategion yn ddiogel
+
+## Pop-up warning
+
+# Variables:
+#   $popupCount (Number): the number of pop-ups blocked.
+popup-warning-message =
+    { $popupCount ->
+        [zero] Nid yw gwefan { -brand-short-name } wedi rhwystro rhag agor llamlenni.
+        [one] Rhwystrodd { -brand-short-name } y wefan rhag agor { $popupCount } llamlen.
+        [two] Rhwystrodd { -brand-short-name } y wefan rhag agor { $popupCount } llamlen.
+        [few] Rhwystrodd { -brand-short-name } y wefan rhag agor { $popupCount } llamlen.
+        [many] Rhwystrodd { -brand-short-name } y wefan rhag agor { $popupCount } llamlen.
+       *[other] Rhwystrodd { -brand-short-name } y wefan rhag agor { $popupCount } llamlen.
+    }
+# The singular form is left out for English, since the number of blocked pop-ups is always greater than 1.
+# Variables:
+#   $popupCount (Number): the number of pop-ups blocked.
+popup-warning-exceeded-message =
+    { $popupCount ->
+        [one] Rhwystrodd { -brand-short-name } y wefan hon rhag agor mwy na { $popupCount } llamlen.
+        [two] Rhwystrodd { -brand-short-name } y wefan hon rhag agor mwy na { $popupCount } llamlen.
+        [few] Rhwystrodd { -brand-short-name } y wefan hon rhag agor mwy na { $popupCount } llamlen.
+        [many] Rhwystrodd { -brand-short-name } y wefan hon rhag agor mwy na { $popupCount } llamlen.
+       *[other] Rhwystrodd { -brand-short-name } y wefan hon rhag agor mwy na { $popupCount } llamlen.
+    }
+popup-warning-button =
+    .label =
+        { PLATFORM() ->
+            [windows] Opsiynau
+           *[other] Dewisiadau
+        }
+    .accesskey =
+        { PLATFORM() ->
+            [windows] O
+           *[other] D
+        }
+# Variables:
+#   $popupURI (String): the URI for the pop-up window
+popup-show-popup-menuitem =
+    .label = Dangos '{ $popupURI }'

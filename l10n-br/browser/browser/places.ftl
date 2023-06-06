@@ -23,6 +23,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = Digeriñ e-barzh ur prenestr merdeiñ prevez nevez
     .accesskey = p
+places-empty-bookmarks-folder =
+    .label = (Goullo)
 places-add-bookmark =
     .label = Ouzhpennañ ur sined…
     .accesskey = s
@@ -86,6 +88,15 @@ places-delete-folder =
            *[other] Dilemel an teuliadoù
         }
     .accesskey = D
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] Dilemel ar bajenn
+           *[other] Dilemel pajennoù
+        }
+    .accesskey = D
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = Sinedoù meret
@@ -122,9 +133,6 @@ places-forget-about-this-site-forget = Ankouaat
 places-library =
     .title = Levraoueg
     .style = width:700px; height:470px;
-places-library2 =
-    .title = Levraoueg
-    .style = min-width:700px; min-height:470px;
 places-library3 =
     .title = Levraoueg
 places-organize-button =
@@ -200,6 +208,27 @@ places-view-sort-col-date-added =
     .label = Ouzhpennet
 places-view-sort-col-last-modified =
     .label = An hini kemmet diwezhañ
+places-view-sortby-name =
+    .label = Rummañ dre anv
+    .accesskey = a
+places-view-sortby-url =
+    .label = Rummañ dre lec'hiadur
+    .accesskey = l
+places-view-sortby-date =
+    .label = Rummañ dre weladenn nevesañ
+    .accesskey = w
+places-view-sortby-visit-count =
+    .label = Rummañ dre gont ar gweladenniñ
+    .accesskey = g
+places-view-sortby-date-added =
+    .label = Rummañ dre ar re ouzhpennet
+    .accesskey = o
+places-view-sortby-last-modified =
+    .label = Rummañ dre an hini diwezhañ kemmet
+    .accesskey = k
+places-view-sortby-tags =
+    .label = Rummañ dre glavioù
+    .accesskey = a
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -207,3 +236,30 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Mont war-raok
 places-details-pane-select-an-item-description = Diuzañ an ergorenn evit gwelout he ferzhioù
+places-details-pane-no-items =
+    .value = Ergorenn ebet
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] Un ergorenn
+            [two] { $count } ergorenn
+            [few] { $count } ergorenn
+            [many] { $count } a ergorennoù
+           *[other] { $count } ergorenn
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Klask er sinedoù
+places-search-history =
+    .placeholder = Klask er roll istor
+places-search-downloads =
+    .placeholder = Klask er pellgargadurioù
+
+##
+
+places-locked-prompt = Ar reizhiad sinedoù hag istor ne vo ket arc’hwelel rak ur restr eus { -brand-short-name } zo implijet gant un arload all. Ul lod eus ar meziantoù diogelroez a c'hell bezañ kaoz d'ar gudenn-mañ.

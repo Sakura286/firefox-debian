@@ -8,6 +8,8 @@ places-open =
 places-open-all-in-tabs =
     .label = Отвори во јазичиња
     .accesskey = т
+places-empty-bookmarks-folder =
+    .label = (Празно)
 places-view =
     .label = Поглед
     .accesskey = П
@@ -41,9 +43,6 @@ places-sortby-name =
 places-library =
     .title = Библиотека
     .style = width:700px; height:500px;
-places-library2 =
-    .title = Библиотека
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = Библиотека
 places-organize-button =
@@ -119,6 +118,9 @@ places-view-sort-col-date-added =
     .label = Додадено
 places-view-sort-col-last-modified =
     .label = Последна промена
+places-view-sortby-tags =
+    .label = Подреди по етикети
+    .accesskey = T
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -126,3 +128,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Оди напред
 places-details-pane-select-an-item-description = Одберете ставка за преглед и уредете ги нејзините својства
+places-details-pane-no-items =
+    .value = Нема ставки
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] Една ставка
+           *[other] { $count } ставки
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Барај во обележувачите
+places-search-history =
+    .placeholder = Барај во историјата
+places-search-downloads =
+    .placeholder = Пребарај ги преземањата
+
+##
+
+places-locked-prompt = Системите за обележувачи и историја нема да функционираат, бидејќи некоја друга програма користи една од датотеките на { -brand-short-name }. Некои програми за безбедност можат да го предизвикаат овој проблем.

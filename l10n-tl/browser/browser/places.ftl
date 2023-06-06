@@ -20,6 +20,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = Buksan sa Bagong Private Window
     .accesskey = P
+places-empty-bookmarks-folder =
+    .label = (Walang laman)
 places-add-bookmark =
     .label = Magdagdag ng Bookmark…
     .accesskey = B
@@ -69,6 +71,15 @@ places-edit-bookmark =
 places-edit-generic =
     .label = I-edit…
     .accesskey = i
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] Tanggalin ang Pahina
+           *[other] Tanggalin ang mga Pahina
+        }
+    .accesskey = D
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = Mga naka-manage na bookmark
@@ -84,9 +95,6 @@ places-manage-bookmarks =
 places-library =
     .title = Library
     .style = width:700px; height:500px;
-places-library2 =
-    .title = Library
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = Library
 places-organize-button =
@@ -162,6 +170,27 @@ places-view-sort-col-date-added =
     .label = Idinagdag
 places-view-sort-col-last-modified =
     .label = Huling Binago
+places-view-sortby-name =
+    .label = Pagsunud-sunurin ayon sa Pangalan
+    .accesskey = N
+places-view-sortby-url =
+    .label = Pagsunud-sunurin ayon sa Lokasyon
+    .accesskey = L
+places-view-sortby-date =
+    .label = Pagsunud-sunurin ayon sa Pinakahuling Pagbisita
+    .accesskey = V
+places-view-sortby-visit-count =
+    .label = Isalansan ayon sa Bilang ng Pagbisita
+    .accesskey = C
+places-view-sortby-date-added =
+    .label = Isalansan ayon sa Araw ng Pag-dagdag
+    .accesskey = e
+places-view-sortby-last-modified =
+    .label = Isalansan ayon sa Araw na may Huling Iniba
+    .accesskey = M
+places-view-sortby-tags =
+    .label = Isalansan ayon sa mga Tag
+    .accesskey = T
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -169,3 +198,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Sulong
 places-details-pane-select-an-item-description = Pumili ng item na titingnan at i-edit ang mga properties nito
+places-details-pane-no-items =
+    .value = Walang mga item
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] Isang item
+           *[other] { $count } na mga item
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Hanapin sa mga Bookmark
+places-search-history =
+    .placeholder = Hanapin sa Kasaysayan
+places-search-downloads =
+    .placeholder = Hanapin sa mga Download
+
+##
+
+places-locked-prompt = Hindi gumagana ang system ng bookmark at history dahil ginagamit ng ibang application ang isa sa mga file ng { -brand-short-name }. Maaaring isang security software ang sanhi nito.

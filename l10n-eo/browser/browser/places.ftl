@@ -23,6 +23,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = Malfermi en nova privata fenestro
     .accesskey = p
+places-empty-bookmarks-folder =
+    .label = (Malplena)
 places-add-bookmark =
     .label = Aldoni legosignon…
     .accesskey = A
@@ -83,6 +85,15 @@ places-delete-folder =
            *[other] Forigi dosierujojn
         }
     .accesskey = F
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] Forigi paĝon
+           *[other] Forigi paĝojn
+        }
+    .accesskey = F
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = Administrataj legosignoj
@@ -105,6 +116,15 @@ places-delete-bookmark =
            *[other] Forigi legosignojn
         }
     .accesskey = l
+# Variables:
+#   $count (number) - The number of bookmarks being added.
+places-create-bookmark =
+    .label =
+        { $count ->
+            [1] Aldoni paĝon al legosignoj…
+           *[other] Aldoni paĝojn al legosignoj…
+        }
+    .accesskey = p
 places-untag-bookmark =
     .label = Forigi etikedon
     .accesskey = F
@@ -122,9 +142,6 @@ places-forget-about-this-site-forget = Forgesi
 places-library =
     .title = Biblioteko
     .style = width:700px; height:500px;
-places-library2 =
-    .title = Biblioteko
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = Biblioteko
 places-organize-button =
@@ -200,6 +217,27 @@ places-view-sort-col-date-added =
     .label = Aldonita
 places-view-sort-col-last-modified =
     .label = Laste modifita
+places-view-sortby-name =
+    .label = Ordigi laŭ nomo
+    .accesskey = o
+places-view-sortby-url =
+    .label = Ordigi laŭ retadreso
+    .accesskey = r
+places-view-sortby-date =
+    .label = Origi laŭ plej ĵusa vizito
+    .accesskey = v
+places-view-sortby-visit-count =
+    .label = Ordigi laŭ nombro de vizitoj
+    .accesskey = n
+places-view-sortby-date-added =
+    .label = Ordigi laŭ dato de aldono
+    .accesskey = d
+places-view-sortby-last-modified =
+    .label = Ordigi laŭ dato de lasta modifo
+    .accesskey = m
+places-view-sortby-tags =
+    .label = Ordigi laŭ etikedoj
+    .accesskey = e
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -207,3 +245,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Antaŭen
 places-details-pane-select-an-item-description = Elekti elementon por vidi kaj modifi ĝiajn atributojn
+places-details-pane-no-items =
+    .value = Neniu elemento
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] Unu elemento
+           *[other] { $count } elementoj
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Serĉi legosignojn
+places-search-history =
+    .placeholder = Serĉi en historio
+places-search-downloads =
+    .placeholder = Serĉi en elŝutoj
+
+##
+
+places-locked-prompt = La paĝosigna kaj historia sistemo ne estos aktiva ĉar unu el la dosieroj de { -brand-short-name } estas uzata de alia programo. Tiun problemon povas okazigi sekureca programo.

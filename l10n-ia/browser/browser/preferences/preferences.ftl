@@ -684,6 +684,10 @@ containers-remove-button =
 ## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
+
+## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
+## more discrete ("signed in" no longer means "and sync is connected").
+
 sync-signedout-caption = Porta le web con te
 sync-signedout-description2 = Synchronisa tu marcapaginas, chronologia, contrasignos, additivos, e parametros inter tote tu apparatos.
 sync-signedout-account-signin3 =
@@ -700,6 +704,9 @@ sync-signedout-account-signin3 =
 sync-mobile-promo = Discarga Firefox pro <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> o <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a> pro synchronisar te con tu apparato mobile.
 
 ## Firefox Account - Signed in
+
+
+## Firefox account - Signed in
 
 sync-profile-picture =
     .tooltiptext = Cambiar le imagine del profilo
@@ -818,6 +825,16 @@ sync-device-name-save =
     .accesskey = v
 sync-connect-another-device = Connecter un altere apparato
 
+## These strings are shown in a desktop notification after the
+## user requests we resend a verification email.
+
+sync-verification-sent-title = Verification inviate
+# Variables:
+#   $email (String): Email address of user's Firefox account.
+sync-verification-sent-body = Un ligamine de verification ha essite inviate a { $email }.
+sync-verification-not-sent-title = Incapace de inviar le verification
+sync-verification-not-sent-body = Nos es incapace de inviar un message de verification in iste momento, per favor retenta plus tarde.
+
 ## Privacy Section
 
 privacy-header = Confidentialitate del navigator
@@ -843,6 +860,8 @@ forms-breach-alerts =
 forms-breach-alerts-learn-more-link = Saper plus
 relay-integration =
     .label = Activar { -relay-brand-name } in le gestor de contrasignos de { -brand-short-name }
+preferences-relay-integration-checkbox =
+    .label = Suggerer mascas email { -relay-brand-name } pro proteger tu adresse email
 relay-integration-learn-more-link = Pro saper plus
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =

@@ -8,6 +8,8 @@ places-open =
 places-open-all-in-tabs =
     .label = બધું ટૅબ્સમાં ખોલો
     .accesskey = O
+places-empty-bookmarks-folder =
+    .label = (ખાલી)
 places-view =
     .label = દૃશ્ય
     .accesskey = w
@@ -38,12 +40,18 @@ places-delete-domain-data =
 places-sortby-name =
     .label = નામ પ્રમાણે ક્રમમાં ગોઠવો
     .accesskey = r
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] પૃષ્ઠ કાઢી નાખો
+           *[other] પૃષ્ઠ કાઢી નાખો
+        }
+    .accesskey = D
 places-library =
     .title = લાઈબ્રેરી
     .style = width:700px; height:500px;
-places-library2 =
-    .title = લાઈબ્રેરી
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = લાઈબ્રેરી
 places-organize-button =
@@ -119,6 +127,27 @@ places-view-sort-col-date-added =
     .label = એડ-ઓનયું
 places-view-sort-col-last-modified =
     .label = છેલ્લે સુધારાયું
+places-view-sortby-name =
+    .label = નામ દ્વારા વર્ગીકરણ કરો
+    .accesskey = N
+places-view-sortby-url =
+    .label = લોકેશન દ્વારા વર્ગીકરણ કરો
+    .accesskey = L
+places-view-sortby-date =
+    .label = સૌથી તાજેતરની મુલાકાત દ્વારા વર્ગીકરણ કરો
+    .accesskey = V
+places-view-sortby-visit-count =
+    .label = મુલાકાત ગણક દ્વારા વર્ગીકરણ કરો
+    .accesskey = C
+places-view-sortby-date-added =
+    .label = ઉમેરાયેલ દ્વારા વર્ગીકરણ કરો
+    .accesskey = e
+places-view-sortby-last-modified =
+    .label = છેલ્લે સંશોધિત દ્વારા વર્ગીકરણ કરો
+    .accesskey = M
+places-view-sortby-tags =
+    .label = ટૅગ્સ દ્વારા વર્ગીકરણ કરો
+    .accesskey = T
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -126,3 +155,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = આગળ જાવ
 places-details-pane-select-an-item-description = વસ્તુના ગુણધર્મો જોવા અને તેમાં ફેરફાર કરવા માટે તેને પસંદ કરો
+places-details-pane-no-items =
+    .value = કોઈ વસ્તુઓ નથી
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] એક વસ્તુ
+           *[other] { $count } વસ્તુઓ
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = બુકમાર્કોમાં શોધો
+places-search-history =
+    .placeholder = શોધ ઇતિહાસ
+places-search-downloads =
+    .placeholder = ડાઉનલોડમાં શોધો
+
+##
+
+places-locked-prompt = બુકમાર્કો અને ઇતિહાસ સિસ્ટમ કામ આપશે નહિં કારણ કે { -brand-short-name } ની ફાઈલોમાંની કોઈક અન્ય કાર્યક્રમ દ્વારા વપરાશમાં છે. અમુક સુરક્ષા સોફ્ટવેર આ સમસ્યા સર્જી શકે છે.

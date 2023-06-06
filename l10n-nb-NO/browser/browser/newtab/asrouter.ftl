@@ -225,25 +225,6 @@ colorways-cfr-header-today = Fargesammensettingen «Uavhengige stemmer» utløpe
 
 ## Cookie Banner Handling CFR
 
-# Alternate headline for localization: "See fewer cookie requests"
-cfr-cookiebanner-header = Fjern infokapselbannere!
-cfr-cookiebanner-body = Tillat at { -brand-short-name } automatisk avviser alle forespørsler om infokapselbanner når det er mulig.
-cfr-cookiebanner-accept-button-v2 = Avvis forespørsler
-    .accesskey = A
-cfr-cookiebanner-reject-button = Ikke nå
-    .accesskey = k
-cfr-cookiebanner-header-variant-1 = Se færre sprettoppvinduer for infokapsler
-cfr-cookiebanner-body-variant-1 = La { -brand-short-name } automatisk svare på sprettoppvinduer om infokapsler for deg slik at du kan gå tilbake til distraksjonsfri surfing. { -brand-short-name } vil avvise alle forespørsler hvis mulig.
-cfr-cookiebanner-accept-button-variant-1 = Avvis sprettoppvinduer
-    .accesskey = A
-cfr-cookiebanner-reject-button-variant-1 = Nei takk
-    .accesskey = N
-cfr-cookiebanner-header-variant-2 = Redusering av infokapselbannere
-cfr-cookiebanner-body-variant-2 = Reduser mengden infokapselbannere du ser ved å la { -brand-short-name } avslå forespørselen om samtykke fra et nettsted om mulig.
-cfr-cookiebanner-accept-button-variant-2 = Tillat
-    .accesskey = T
-cfr-cookiebanner-reject-button-variant-2 = Ikke nå
-    .accesskey = k
 cfr-cbh-header = Tillate at { -brand-short-name } avviser infokapselbannere?
 cfr-cbh-body = { -brand-short-name } kan automatisk avvise mange infokapselbanner-forespørsler.
 cfr-cbh-confirm-button = Avvis infokapselbannere
@@ -256,8 +237,30 @@ cfr-cbh-dismiss-button = Ikke nå
 july-jam-headline = Vi beskytter deg
 july-jam-body = Hver måned blokkerer { -brand-short-name } i gjennomsnitt over 3000 sporere per bruker, noe som gir deg trygg og rask tilgang til et bra internett.
 july-jam-set-default-primary = Åpne lenkene mine med { -brand-short-name }
+fox-doodle-pin-headline = Velkommen tilbake
+# “indie” is short for the term “independent”.
+# In this instance, free from outside influence or control.
+fox-doodle-pin-body = Her er en rask påminnelse om at du kan ha din uavhengige favoritt-nettleser bare ett klikk unna.
+fox-doodle-pin-primary = Åpne lenkene mine med { -brand-short-name }
+fox-doodle-pin-secondary = Ikke nå
 
 ## These strings are used in the Set Firefox as Default PDF Handler for Existing Users experiment
 
 set-default-pdf-handler-headline = <strong>PDF-filene dine åpnes nå i { -brand-short-name }.</strong> Rediger eller fyll ut skjemaer direkte i nettleseren din. For å endre, søk etter «PDF» i innstillingene.
 set-default-pdf-handler-primary = Jeg forstår
+
+## FxA sync CFR
+
+fxa-sync-cfr-header = Planlegger du å kjøpe en ny enhet i fremtiden?
+fxa-sync-cfr-body = Sørg for at de nyeste bokmerkene, passordene og fanene dine følger med deg hver gang du åpner en ny { -brand-product-name }-nettleser.
+fxa-sync-cfr-primary = Les mer
+    .accesskey = L
+fxa-sync-cfr-secondary = Påminn senere
+    .accesskey = P
+
+## Device Migration FxA Spotlight
+
+device-migration-fxa-spotlight-header = Bruker du en eldre enhet?
+device-migration-fxa-spotlight-body = Sikkerhetskopier dine data for å sikre at du ikke mister viktig informasjon som bokmerker og passord –– spesielt hvis du bytter til en ny enhet.
+device-migration-fxa-spotlight-primary-button = Hvordan sikkerhetskopiere mine data
+device-migration-fxa-spotlight-link = Påminn senere

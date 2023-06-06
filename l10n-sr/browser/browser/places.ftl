@@ -23,6 +23,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = Отвори у новом приватном прозору
     .accesskey = в
+places-empty-bookmarks-folder =
+    .label = (празно)
 places-add-bookmark =
     .label = Додај обележивач…
     .accesskey = б
@@ -84,6 +86,15 @@ places-delete-folder =
            *[other] Обриши фасцикли
         }
     .accesskey = О
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] Избриши страницу
+           *[other] Избриши странице
+        }
+    .accesskey = И
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = Управљај обележивачима
@@ -107,6 +118,15 @@ places-delete-bookmark =
            *[other] Обриши обележивача
         }
     .accesskey = О
+# Variables:
+#   $count (number) - The number of bookmarks being added.
+places-create-bookmark =
+    .label =
+        { $count ->
+            [1] Обележи страницу…
+           *[other] Обележи странице…
+        }
+    .accesskey = B
 places-untag-bookmark =
     .label = Уклони ознаку
     .accesskey = У
@@ -124,9 +144,6 @@ places-forget-about-this-site-forget = Заборави
 places-library =
     .title = Библиотека
     .style = width:700px; height:500px;
-places-library2 =
-    .title = Библиотека
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = Библиотека
 places-organize-button =
@@ -202,6 +219,27 @@ places-view-sort-col-date-added =
     .label = Додато
 places-view-sort-col-last-modified =
     .label = Последња измена
+places-view-sortby-name =
+    .label = По називу
+    .accesskey = н
+places-view-sortby-url =
+    .label = По адреси
+    .accesskey = а
+places-view-sortby-date =
+    .label = По датуму последње посете
+    .accesskey = п
+places-view-sortby-visit-count =
+    .label = По броју посета
+    .accesskey = б
+places-view-sortby-date-added =
+    .label = По датуму додавања
+    .accesskey = д
+places-view-sortby-last-modified =
+    .label = По датуму последње измене
+    .accesskey = и
+places-view-sortby-tags =
+    .label = По ознакама
+    .accesskey = о
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -209,3 +247,28 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Напред
 places-details-pane-select-an-item-description = Изаберите ставку да бисте прегледали и уредили њена својства
+places-details-pane-no-items =
+    .value = Нема ставки
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] { $count } ставка
+            [few] { $count } ставке
+           *[other] { $count } ставки
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Претражите обележиваче
+places-search-history =
+    .placeholder = Претражите историју
+places-search-downloads =
+    .placeholder = Претражите преузимања
+
+##
+
+places-locked-prompt = Обележивачи и историја неће функционисати јер неку од датотека програма { -brand-short-name } користи други програм. Неки безбедносни програми могу да проузрокују овај проблем.

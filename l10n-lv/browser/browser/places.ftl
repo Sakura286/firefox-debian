@@ -8,6 +8,8 @@ places-open =
 places-open-all-in-tabs =
     .label = Atvērt visas cilnēs
     .accesskey = A
+places-empty-bookmarks-folder =
+    .label = (Tukšs)
 places-view =
     .label = Skats
     .accesskey = t
@@ -38,12 +40,18 @@ places-delete-domain-data =
 places-sortby-name =
     .label = Kārtot pēc nosaukuma
     .accesskey = r
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] Dzēst lapu
+           *[other] Dzēst lapas
+        }
+    .accesskey = D
 places-library =
     .title = Bibliotēka
     .style = width:700px; height:500px;
-places-library2 =
-    .title = Bibliotēka
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = Bibliotēka
 places-organize-button =
@@ -119,6 +127,27 @@ places-view-sort-col-date-added =
     .label = Pievienota
 places-view-sort-col-last-modified =
     .label = Pēdējo reizi labota
+places-view-sortby-name =
+    .label = Kārtot pēc nosaukuma
+    .accesskey = n
+places-view-sortby-url =
+    .label = Kārtot pēc vietas
+    .accesskey = v
+places-view-sortby-date =
+    .label = Kārtot pēc apmeklējuma laika
+    .accesskey = a
+places-view-sortby-visit-count =
+    .label = Kārtot pēc apmeklējumu skaita
+    .accesskey = s
+places-view-sortby-date-added =
+    .label = Kārtot pēc pievienošanas
+    .accesskey = c
+places-view-sortby-last-modified =
+    .label = Kārtot pēc izmaiņu datuma
+    .accesskey = i
+places-view-sortby-tags =
+    .label = Kārtot pēc birkām
+    .accesskey = b
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -126,3 +155,28 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Iet uz priekšu
 places-details-pane-select-an-item-description = Izvēlieties elementu, ko aplūkot vai rediģēt
+places-details-pane-no-items =
+    .value = Nav nevienas vienības
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [zero] { $count } vienības
+            [one] { $count } vienība
+           *[other] { $count } vienības
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Meklēt grāmatzīmes
+places-search-history =
+    .placeholder = Meklēt vēsturē
+places-search-downloads =
+    .placeholder = Meklēt lejupielādēs
+
+##
+
+places-locked-prompt = Grāmatzīmju un pārlūkošanas vēstures funkcijas nebūs pieejamas, jo { -brand-short-name } failus izmanto kāda cita programma. Dažas drošības programmas var radīt šo problēmu.

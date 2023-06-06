@@ -8,6 +8,8 @@ places-open =
 places-open-all-in-tabs =
     .label = Vula zonke iithebhu
     .accesskey = V
+places-empty-bookmarks-folder =
+    .label = (Okungenanto)
 places-view =
     .label = Jonga
     .accesskey = g
@@ -37,9 +39,6 @@ places-sortby-name =
 places-library =
     .title = Ilayibhrari
     .style = width:700px; height:500px;
-places-library2 =
-    .title = Ilayibhrari
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = Ilayibhrari
 places-organize-button =
@@ -115,6 +114,27 @@ places-view-sort-col-date-added =
     .label = Okongeziweyo
 places-view-sort-col-last-modified =
     .label = Ihlengahlengiswe Okokugqibela
+places-view-sortby-name =
+    .label = Hlela ngokwegama
+    .accesskey = g
+places-view-sortby-url =
+    .label = Hlela ngokwendawo
+    .accesskey = n
+places-view-sortby-date =
+    .label = Hlela ngokolona tyelelo lwakutshanje
+    .accesskey = t
+places-view-sortby-visit-count =
+    .label = Hlela ngokobalo lotyelelo
+    .accesskey = b
+places-view-sortby-date-added =
+    .label = Hlela ngokongeziweyo
+    .accesskey = w
+places-view-sortby-last-modified =
+    .label = Hlela ngokwelungiswe mva
+    .accesskey = l
+places-view-sortby-tags =
+    .label = Hlela ngokweethegi
+    .accesskey = t
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -122,3 +142,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Yiya phambili
 places-details-pane-select-an-item-description = Khetha iayithem uyijonge uze uhlele iipropati zayo
+places-details-pane-no-items =
+    .value = Akukho zinto
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] Into enye
+           *[other] { $count } izinto
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Khangela iibhukhmakhi
+places-search-history =
+    .placeholder = Khangela imbali
+places-search-downloads =
+    .placeholder = Khangela ngokuKhutshelwayo
+
+##
+
+places-locked-prompt = Izalathisi eziphawulayo kunye nesistim yembali aziyi kusebenza ngenxa yokuba enye yeefayile ze-{ -brand-short-name } isetyenziswa yenye iaplikheshini. Enye isoftwe yokhuseleko ingayibangela le ngxaki.

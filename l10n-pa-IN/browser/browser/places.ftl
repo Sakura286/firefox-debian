@@ -23,6 +23,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = ਨਵੀਂ ਪ੍ਰਾਈਵੇਟ ਵਿੰਡੋ ਵਿੱਚ ਖੋਲ੍ਹੋ
     .accesskey = P
+places-empty-bookmarks-folder =
+    .label = (ਖਾਲੀ)
 places-add-bookmark =
     .label = …ਬੁੱਕਮਾਰਕ ਜੋੜੋ
     .accesskey = B
@@ -82,6 +84,15 @@ places-delete-folder =
            *[other] ਫੋਲਡਰ ਹਟਾਓ
         }
     .accesskey = D
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] ਸਫ਼ੇ ਨੂੰ ਹਟਾਓ
+           *[other] ਸਫ਼ਿਆਂ ਨੂੰ ਹਟਾਓ
+        }
+    .accesskey = D
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = ਇੰਤਜ਼ਾਮ ਕੀਤੇ ਬੁੱਕਮਾਰਕਾਂ
@@ -103,6 +114,15 @@ places-delete-bookmark =
            *[other] ਬੁੱਕਮਾਰਕ ਹਟਾਓ
         }
     .accesskey = D
+# Variables:
+#   $count (number) - The number of bookmarks being added.
+places-create-bookmark =
+    .label =
+        { $count ->
+            [1] …ਸਫ਼ੇ ਨੂੰ ਬੁੱਕਮਾਰਕ ਕਰੋ
+           *[other] …ਸਫ਼ਿਆਂ ਨੂੰ ਬੁੱਕਮਾਰਕ ਕਰੋ
+        }
+    .accesskey = B
 places-untag-bookmark =
     .label = ਟੈਗ ਹਟਾਓ
     .accesskey = R
@@ -120,9 +140,6 @@ places-forget-about-this-site-forget = ਭੁੱਲੋ
 places-library =
     .title = ਲਾਇਬਰੇਰੀ
     .style = width:700px; height:500px;
-places-library2 =
-    .title = ਲਾਇਬਰੇਰੀ
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = ਲਾਇਬਰੇਰੀ
 places-organize-button =
@@ -198,6 +215,27 @@ places-view-sort-col-date-added =
     .label = ਜੋੜਨ ਤਾਰੀਖ
 places-view-sort-col-last-modified =
     .label = ਆਖਰੀ ਸੋਧ
+places-view-sortby-name =
+    .label = ਨਾਂ ਰਾਹੀਂ ਲੜੀਬੱਧ
+    .accesskey = N
+places-view-sortby-url =
+    .label = ਟਿਕਾਣੇ ਰਾਹੀਂ ਲੜੀਬੱਧ
+    .accesskey = L
+places-view-sortby-date =
+    .label = ਸਭ ਤੋਂ ਵੱਧ ਤਾਜ਼ਾ ਖੋਲ੍ਹਣ  ਰਾਹੀਂ ਲੜੀਬੱਧ
+    .accesskey = V
+places-view-sortby-visit-count =
+    .label = ਖੋਲ੍ਹਣ ਗਿਣਤੀ ਰਾਹੀਂ ਲੜੀਬੱਧ
+    .accesskey = C
+places-view-sortby-date-added =
+    .label = ਜੋੜਨ ਰਾਹੀਂ ਲੜੀਬੱਧ
+    .accesskey = e
+places-view-sortby-last-modified =
+    .label = ਆਖਰੀ ਸੋਧ ਰਾਹੀਂ ਲੜੀਬੱਧ
+    .accesskey = M
+places-view-sortby-tags =
+    .label = ਟੈਗ ਰਾਹੀਂ ਲੜੀਬੱਧ
+    .accesskey = T
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -205,3 +243,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = ਅੱਗੇ ਚੱਲੋ
 places-details-pane-select-an-item-description = ਕਿਸੇ ਆਈਟਮ ਨੂੰ ਵੇਖਣ ਤੇ ਉਸਦੀ ਵਿਸ਼ੇਸ਼ਤਾ ਸੋਧਣ ਲਈ ਚੁਣੋ
+places-details-pane-no-items =
+    .value = ਕੋਈ ਆਈਟਮ ਨਹੀਂ
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] ਇੱਕ ਆਈਟਮ
+           *[other] { $count } ਆਈਟਮਾਂ
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = ਬੁੱਕਮਾਰਕਾਂ ਵਿੱਚ ਖੋਜ
+places-search-history =
+    .placeholder = ਖੋਜ ਅਤੀਤ
+places-search-downloads =
+    .placeholder = ਡਾਊਨਲੋਡ ਖੋਜ
+
+##
+
+places-locked-prompt = ਬੁੱਕਮਾਰਕ ਅਤੇ ਅਤੀਤ ਸਿਸਟਮ ਕੰਮ ਨਹੀਂ ਕਰਨਗੇ, ਕਿਉਂਕਿ { -brand-short-name } ਦੀ ਇੱਕ ਫਾਈਲ ਨੂੰ ਹੋਰ ਐਪਲੀਕੇਸ਼ਨ ਵਜੋਂ ਵਰਤਿਆ ਜਾ ਰਿਹਾ ਹੈ। ਕੁਝ ਸੁਰੱਖਿਆ ਸਾਫਟਵੇਅਰ ਇਸ ਸਮੱਸਿਆ ਪੈਦਾ ਕਰ ਸਕਦੇ ਹਨ।

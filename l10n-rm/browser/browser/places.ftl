@@ -23,6 +23,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = Avrir en ina nova fanestra privata
     .accesskey = p
+places-empty-bookmarks-folder =
+    .label = (vid)
 places-add-bookmark =
     .label = Agiuntar in segnapagina…
     .accesskey = s
@@ -82,6 +84,15 @@ places-delete-folder =
            *[other] Stizzar ils ordinaturs
         }
     .accesskey = d
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] Stizzar la pagina
+           *[other] Stizzar las paginas
+        }
+    .accesskey = z
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = Segnapaginas administrads
@@ -103,6 +114,15 @@ places-delete-bookmark =
            *[other] Stizzar ils segnapaginas
         }
     .accesskey = S
+# Variables:
+#   $count (number) - The number of bookmarks being added.
+places-create-bookmark =
+    .label =
+        { $count ->
+            [1] Agiuntar in segnapagina per la pagina…
+           *[other] Agiuntar segnapaginas per las paginas…
+        }
+    .accesskey = A
 places-untag-bookmark =
     .label = Allontanar il chavazzin
     .accesskey = A
@@ -195,6 +215,27 @@ places-view-sort-col-date-added =
     .label = Agiuntà
 places-view-sort-col-last-modified =
     .label = Midà la davosa giada
+places-view-sortby-name =
+    .label = Zavrar tenor il num
+    .accesskey = n
+places-view-sortby-url =
+    .label = Zavrar tenor l'adressa
+    .accesskey = a
+places-view-sortby-date =
+    .label = Zavrar tenor l'ultima visita
+    .accesskey = Z
+places-view-sortby-visit-count =
+    .label = Zavrar tenor il dumber da visitas
+    .accesskey = o
+places-view-sortby-date-added =
+    .label = Zavrar tenor la data d'agiunta
+    .accesskey = Z
+places-view-sortby-last-modified =
+    .label = Zavrar tenor la data da l'ultima midada
+    .accesskey = Z
+places-view-sortby-tags =
+    .label = Zavrar tenor ils chavazzins
+    .accesskey = Z
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -202,3 +243,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = A la proxima pagina
 places-details-pane-select-an-item-description = Tscherna in'endataziun per vesair e modifitgar sias caracteristicas
+places-details-pane-no-items =
+    .value = Naginas endataziuns
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] In'endataziun
+           *[other] { $count } endataziuns
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Tschertgar en ils segnapaginas
+places-search-history =
+    .placeholder = Tschertgar en la cronologia
+places-search-downloads =
+    .placeholder = Tschertgar en las telechargiadas
+
+##
+
+places-locked-prompt = Il sistem da segnapaginas e la cronologia na funcziunan betg, perquai che ina da las datotecas { -brand-short-name } vegn utilisada dad in'autra applicaziun. Tscherts programs da segirezza (antivirus etc.) pon chaschunar quest problem.

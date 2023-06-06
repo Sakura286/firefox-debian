@@ -8,6 +8,8 @@ places-open =
 places-open-all-in-tabs =
     .label = ট্যাবে সব খুলুন
     .accesskey = O
+places-empty-bookmarks-folder =
+    .label = (ফাঁকা)
 places-add-bookmark =
     .label = বুকমার্ক যোগ করুন…
     .accesskey = B
@@ -41,12 +43,18 @@ places-delete-domain-data =
 places-sortby-name =
     .label = নাম অনুসারে সাজান
     .accesskey = r
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] পাতাটি মুছুন
+           *[other] পাতাগুলি মুছুন
+        }
+    .accesskey = D
 places-library =
     .title = লাইব্রেরি
     .style = width:700px; height:500px;
-places-library2 =
-    .title = লাইব্রেরি
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = লাইব্রেরি
 places-organize-button =
@@ -122,6 +130,27 @@ places-view-sort-col-date-added =
     .label = যোগ হয়েছে
 places-view-sort-col-last-modified =
     .label = সর্বশেষ পরিবর্তন
+places-view-sortby-name =
+    .label = নাম অনুসারে সাজানো N
+    .accesskey = N
+places-view-sortby-url =
+    .label = অবস্থান অনুসারে সাজান L
+    .accesskey = L
+places-view-sortby-date =
+    .label = সাম্প্রতিক ভিজিট অনুসারে সাজান V
+    .accesskey = V
+places-view-sortby-visit-count =
+    .label = ভিজিট সংখ্যা অনুসারে সাজান C
+    .accesskey = C
+places-view-sortby-date-added =
+    .label = যোগের ক্রমানুসারে সাজানো e
+    .accesskey = e
+places-view-sortby-last-modified =
+    .label = সর্বশেষ পরিবর্তন অনুসারে সাজান M
+    .accesskey = M
+places-view-sortby-tags =
+    .label = ট্যাগ অনুসারে সাজান T
+    .accesskey = T
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -129,3 +158,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = পরবর্তী অংশে যাও
 places-details-pane-select-an-item-description = একটি আইটেম নির্বাচন করে তার বৈশিষ্ট্য প্রদর্শন ও পরিবর্তন
+places-details-pane-no-items =
+    .value = কোন আইটেম নেই
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] একটি আইটেম
+           *[other] { $count } আইটেম
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = বুকমার্ক অনুসন্ধান
+places-search-history =
+    .placeholder = ইতিহাস অনুসন্ধান
+places-search-downloads =
+    .placeholder = ডাউনলোড অনুসন্ধান করুন
+
+##
+
+places-locked-prompt = বুকমার্ক ও ইতিহাস সক্রিয় করা সম্ভব নয় কারণ { -brand-short-name } এর একটি ফাইল অন্য একটি অ্যাপ্লিকেশন ব্যবহার করছে। কিছু নিরাপত্তা সফটওয়্যার এই সমস্যার কারণ হতে পারে।

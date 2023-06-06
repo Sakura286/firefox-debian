@@ -231,6 +231,20 @@ quickactions-addons = Vezi suplimentele
 # Opens about:addons page in the extensions section
 quickactions-extensions = Gestionează extensiile
 quickactions-cmd-extensions = extensii
+quickactions-cmd-refresh = reîmprospătează
+# Restarts the browser
+quickactions-restart = Repornește { -brand-short-name }
+quickactions-cmd-restart = repornește
+# Opens the screenshot tool
+quickactions-screenshot3 = Realizează o captură de ecran
+# Opens about:addons page in the themes section
+quickactions-themes = Gestionează temele
+quickactions-cmd-themes = teme
+# Opens the view-source UI with current pages source
+quickactions-viewsource2 = Vezi sursa paginii
+# Tooltip text for the help button shown in the result.
+quickactions-learn-more =
+    .title = Află mai multe despre acțiunile rapide
 
 ## Bookmark Panel
 
@@ -452,6 +466,9 @@ urlbar-result-action-search-tabs = Caută file
 
 ## Labels shown above groups of urlbar results
 
+# A label shown above Quick Actions in the urlbar results.
+urlbar-group-quickactions =
+    .label = Acțiuni rapide
 
 ## Reader View toolbar buttons
 
@@ -747,4 +764,43 @@ refresh-blocked-allow =
 
 ## Popup Notification
 
+
+## Add-on Pop-up Notifications
+
+popup-notification-addon-install-unsigned =
+    .value = (Neverificat)
 popup-notification-xpinstall-prompt-learn-more = Află mai multe despre instalarea în siguranță a suplimentelor
+
+## Pop-up warning
+
+# Variables:
+#   $popupCount (Number): the number of pop-ups blocked.
+popup-warning-message =
+    { $popupCount ->
+        [one] { -brand-short-name } a împiedicat acest site să deschidă o fereastră pop-up.
+        [few] { -brand-short-name } a împiedicat acest site să deschidă { $popupCount } ferestre pop-up.
+       *[other] { -brand-short-name } a împiedicat acest site să deschidă { $popupCount } de ferestre pop-up.
+    }
+# The singular form is left out for English, since the number of blocked pop-ups is always greater than 1.
+# Variables:
+#   $popupCount (Number): the number of pop-ups blocked.
+popup-warning-exceeded-message =
+    { $popupCount ->
+        [few] { -brand-short-name } a împiedicat acest site să deschidă mai mult de { $popupCount } ferestre pop-up.
+       *[other] { -brand-short-name } a împiedicat acest site să deschidă mai mult de { $popupCount } de ferestre pop-up.
+    }
+popup-warning-button =
+    .label =
+        { PLATFORM() ->
+            [windows] Opțiuni
+           *[other] Preferințe
+        }
+    .accesskey =
+        { PLATFORM() ->
+            [windows] O
+           *[other] P
+        }
+# Variables:
+#   $popupURI (String): the URI for the pop-up window
+popup-show-popup-menuitem =
+    .label = Afișează „{ $popupURI }”

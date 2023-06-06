@@ -220,6 +220,7 @@ colorways-cfr-header-today = Afran n yiniten n tuɣac tilelliyin ad ifakk ass-a
 
 ## Cookie Banner Handling CFR
 
+cfr-cbh-header = Sireg { -brand-short-name } ad yegdel iɣarracen n yinagan n tuqqna?
 cfr-cbh-body = { -brand-short-name } yezmer ad yagi aṭas yissutar n yiɣarracen n yinagan n tuqqna s wudem awurman.
 cfr-cbh-confirm-button = Agi iɣarracen n yinagan n tuqqna
     .accesskey = A
@@ -237,3 +238,15 @@ fox-doodle-pin-secondary = Mačči tura
 ## These strings are used in the Set Firefox as Default PDF Handler for Existing Users experiment
 
 set-default-pdf-handler-primary = Awi-t
+
+## FxA sync CFR
+
+fxa-sync-cfr-primary = Issin ugar
+    .accesskey = I
+fxa-sync-cfr-secondary = Smekti-y-id ticki
+    .accesskey = S
+
+## Device Migration FxA Spotlight
+
+device-migration-fxa-spotlight-header = Aseqdec n yibenk aqbur?
+device-migration-fxa-spotlight-link = Smekti-y-id ticki

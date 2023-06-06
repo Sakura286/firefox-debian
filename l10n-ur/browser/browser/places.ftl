@@ -20,6 +20,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = نئے نجی دریچے میں کھولیں
     .accesskey = P
+places-empty-bookmarks-folder =
+    .label = (خالی)
 places-add-bookmark =
     .label = بک مارک شامل کریں…
     .accesskey = B
@@ -60,6 +62,15 @@ places-edit-bookmark =
 places-edit-generic =
     .label = تدوین کریں…
     .accesskey = i
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] صفحہ حذف کریں
+           *[other] صفحات حذف کریں
+        }
+    .accesskey = D
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = بک مارکس منظم کریں
@@ -79,9 +90,6 @@ places-forget-about-this-site-forget = بھول جائیں
 places-library =
     .title = لائبریری
     .style = width:700px; height:500px;
-places-library2 =
-    .title = لائبریری
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = لائبریری
 places-organize-button =
@@ -157,6 +165,27 @@ places-view-sort-col-date-added =
     .label = اضافہ شدہ
 places-view-sort-col-last-modified =
     .label = آخری بار ترمیم کردہ
+places-view-sortby-name =
+    .label = بمطابق نام چھانٹیں
+    .accesskey = ن
+places-view-sortby-url =
+    .label = بمطابق محل وقوع چھانٹیں
+    .accesskey = و
+places-view-sortby-date =
+    .label = بطور حالیہ مصاحبہ چھانٹیں
+    .accesskey = ح
+places-view-sortby-visit-count =
+    .label = بمطابق ملاحظہ شماری چھانٹیں
+    .accesskey = ش
+places-view-sortby-date-added =
+    .label = بمطابق اضافہ شدہ چھانٹیں
+    .accesskey = ض
+places-view-sortby-last-modified =
+    .label = بمطابق آخری ترمیم کردہ چھانٹیں
+    .accesskey = خ
+places-view-sortby-tags =
+    .label = بمطابق ٹیگ چھانٹیں
+    .accesskey = ٹ
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -164,3 +193,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = آگے بڑھیں
 places-details-pane-select-an-item-description = شے کے خواص نظارہ اور تدوین کرنے کے لیے اسے منتخب کریں
+places-details-pane-no-items =
+    .value = کوئی اشیا نہیں
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] ایک شے
+           *[other] { $count } اشیا
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = بک مارک تلاش کریں
+places-search-history =
+    .placeholder = سابقات تلاش کریں
+places-search-downloads =
+    .placeholder = ڈاؤن لوڈ تلاش کریں
+
+##
+
+places-locked-prompt = بک مارک و سابقات نظام فعل نہیں ہو گا کیونکہ { -brand-short-name } کی ایک مسل کسی اور ایپلی کیشن کے استعمال میں ہے۔ کچھ سلامتی سافٹ ویئر یہ مسلہ پیدا کر سکتا۔

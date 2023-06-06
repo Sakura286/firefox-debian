@@ -23,6 +23,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = Ireki lotura leiho pribatu berrian
     .accesskey = t
+places-empty-bookmarks-folder =
+    .label = (Hutsa)
 places-add-bookmark =
     .label = Gehitu laster-marka…
     .accesskey = G
@@ -82,6 +84,15 @@ places-delete-folder =
            *[other] Ezabatu karpetak
         }
     .accesskey = z
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] Ezabatu orria
+           *[other] Ezabatu orriak
+        }
+    .accesskey = E
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = Kudeatutako laster-markak
@@ -103,6 +114,15 @@ places-delete-bookmark =
            *[other] Ezabatu-laster-markak
         }
     .accesskey = E
+# Variables:
+#   $count (number) - The number of bookmarks being added.
+places-create-bookmark =
+    .label =
+        { $count ->
+            [1] Egin orriaren laster-marka…
+           *[other] Egin orrien laster-markak…
+        }
+    .accesskey = m
 places-untag-bookmark =
     .label = Kendu etiketa
     .accesskey = K
@@ -120,9 +140,6 @@ places-forget-about-this-site-forget = Ahaztu
 places-library =
     .title = Biltegia
     .style = width:700px; height:500px;
-places-library2 =
-    .title = Biltegia
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = Biltegia
 places-organize-button =
@@ -198,6 +215,27 @@ places-view-sort-col-date-added =
     .label = Gehituta
 places-view-sort-col-last-modified =
     .label = Azken aldaketa
+places-view-sortby-name =
+    .label = Ordenatu izenaren arabera
+    .accesskey = i
+places-view-sortby-url =
+    .label = Ordenatu helbidearen arabera
+    .accesskey = l
+places-view-sortby-date =
+    .label = Ordenatu azken bisitaren arabera
+    .accesskey = b
+places-view-sortby-visit-count =
+    .label = Ordenatu bisita kopuruen arabera
+    .accesskey = k
+places-view-sortby-date-added =
+    .label = Ordenatu gehitutako dataren arabera
+    .accesskey = d
+places-view-sortby-last-modified =
+    .label = Ordenatu azken aldaketa-dataren arabera
+    .accesskey = a
+places-view-sortby-tags =
+    .label = Ordenatu etiketen arabera
+    .accesskey = e
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -205,3 +243,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = Joan aurrera
 places-details-pane-select-an-item-description = Hautatu elementu bat bere propietateak ikusi eta editatzeko
+places-details-pane-no-items =
+    .value = Elementurik ez
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] Elementu bat
+           *[other] { $count } elementu
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = Bilatu laster-markak
+places-search-history =
+    .placeholder = Bilatu historia
+places-search-downloads =
+    .placeholder = Bilatu deskargak
+
+##
+
+places-locked-prompt = Laster-marken eta historiaren sistema ezingo da erabili beste aplikazio bat ari delako erabiltzen { -brand-short-name }(r)en fitxategietako bat. Zenbait segurtasun-softwarek arazo hau sor dezakete.

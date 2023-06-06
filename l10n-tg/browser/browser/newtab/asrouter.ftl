@@ -238,6 +238,9 @@ july-jam-headline = Мо шуморо бо ғамхорӣ фаро гирифт�
 july-jam-body = Ҳар моҳ «{ -brand-short-name }» танҳо нисбат ба як корбар ба ҳисоби миёна зиёда аз 3000 воситаи пайгириро манъ мекунад ва ба шумо дастрасии бехатар ва босуръат ба Интернети хуб медиҳад.
 july-jam-set-default-primary = Кушодани пайвандҳои ман ба воситаи «{ -brand-short-name }»
 fox-doodle-pin-headline = Бозгаштатон муборак
+# “indie” is short for the term “independent”.
+# In this instance, free from outside influence or control.
+fox-doodle-pin-body = Ин хотиррасонии фаврӣ дар бораи он аст, ки шумо ҳамеша метавонед браузери дӯстдоштаю мустақилонаи худро ба даст оварда, истифода баред.
 fox-doodle-pin-primary = Кушодани пайвандҳои ман ба воситаи «{ -brand-short-name }»
 fox-doodle-pin-secondary = Ҳоло не
 
@@ -245,3 +248,19 @@ fox-doodle-pin-secondary = Ҳоло не
 
 set-default-pdf-handler-headline = <strong>Акнун файлҳои PDF-и шумо дар «{ -brand-short-name }» кушода мешаванд.</strong> Шаклҳоро мустақиман дар браузери худ таҳрир кунед ё ба онҳо имзо гузоред. Барои тағйир додани ин имкон, калимаи «PDF»-ро дар танзимот пайдо кунед.
 set-default-pdf-handler-primary = Фаҳмидам
+
+## FxA sync CFR
+
+fxa-sync-cfr-header = Шумо мехоҳед, ки дар оянда аз дастгоҳи дигари нав истифода баред?
+fxa-sync-cfr-body = Мутмаин шавед, ки ҳар вақте ки шумо аз браузери нави «{ -brand-product-name }» истифода мебаред, хатбаракҳо, ниҳонвожаҳо ва варақаҳои охирин ҳамеша бо шумо меоянд.
+fxa-sync-cfr-primary = Маълумоти бештар
+    .accesskey = М
+fxa-sync-cfr-secondary = Баъдтар ёдоварӣ кунед
+    .accesskey = Б
+
+## Device Migration FxA Spotlight
+
+device-migration-fxa-spotlight-header = Аз дастгоҳи куҳна истифода мебаред?
+device-migration-fxa-spotlight-body = Барои мутмаин шудан, ки шумо маълумоти муҳимро ба монанди хатбаракҳо ва ниҳонвожаҳо гум намекунед, нусхаи эҳтиётии маълумоти худро таҳия намоед, хусусан агар шумо ба дастгоҳи нав гузаронед.
+device-migration-fxa-spotlight-primary-button = Тарзи таҳия кардани нусхаи эҳтиётии маълумоти ман
+device-migration-fxa-spotlight-link = Баъдтар ёдоварӣ кунед

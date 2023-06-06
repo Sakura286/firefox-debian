@@ -995,4 +995,38 @@ firefox-relay-offer-what-relay-does = Ad nwelleh meṛṛa imaylen seg <strong>{
 
 ## Popup Notification
 
+
+## Add-on Pop-up Notifications
+
+popup-notification-addon-install-unsigned =
+    .value = (Ur ittusenqed ara)
 popup-notification-xpinstall-prompt-learn-more = Issin ugar ɣef usbeddi n yizegrar s tɣellist
+
+## Pop-up warning
+
+# Variables:
+#   $popupCount (Number): the number of pop-ups blocked.
+popup-warning-message =
+    { $popupCount ->
+        [one] { -brand-short-name } isewḥel asmel-a akken ad yeldi asfaylu udhim.
+       *[other] { -brand-short-name } isewḥel asmel-a akken ad yeldi { $popupCount } isfuyla udhimen.
+    }
+# The singular form is left out for English, since the number of blocked pop-ups is always greater than 1.
+# Variables:
+#   $popupCount (Number): the number of pop-ups blocked.
+popup-warning-exceeded-message = { -brand-short-name } yessewḥel asmel-a akken ad d-yeldi ugar n { $popupCount } n yisfuyla udhimen.
+popup-warning-button =
+    .label =
+        { PLATFORM() ->
+            [windows] Iɣewwaṛen
+           *[other] Ismenyifen…
+        }
+    .accesskey =
+        { PLATFORM() ->
+            [windows] O
+           *[other] P
+        }
+# Variables:
+#   $popupURI (String): the URI for the pop-up window
+popup-show-popup-menuitem =
+    .label = Sken '{ $popupURI }'

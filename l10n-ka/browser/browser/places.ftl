@@ -23,6 +23,8 @@ places-open-in-window =
 places-open-in-private-window =
     .label = გახსნა ახალ პირად ფანჯარაში
     .accesskey = პ
+places-empty-bookmarks-folder =
+    .label = (ცარიელი)
 places-add-bookmark =
     .label = სანიშნის დამატება
     .accesskey = ს
@@ -82,6 +84,15 @@ places-delete-folder =
            *[other] საქაღალდეების წაშლა
         }
     .accesskey = წ
+# Variables:
+#   $count (number) - The number of pages selected for removal.
+places-delete-page =
+    .label =
+        { $count ->
+            [1] გვერდის წაშლა
+           *[other] გვერდების წაშლა
+        }
+    .accesskey = წ
 # Managed bookmarks are created by an administrator and cannot be changed by the user.
 managed-bookmarks =
     .label = გამართული სანიშნები
@@ -103,6 +114,15 @@ places-delete-bookmark =
            *[other] სანიშნების წაშლა
         }
     .accesskey = წ
+# Variables:
+#   $count (number) - The number of bookmarks being added.
+places-create-bookmark =
+    .label =
+        { $count ->
+            [1] გვერდის ჩანიშვნა…
+           *[other] გვერდების ჩანიშვნა…
+        }
+    .accesskey = ნ
 places-untag-bookmark =
     .label = ჭდის მოცილება
     .accesskey = ც
@@ -120,9 +140,6 @@ places-forget-about-this-site-forget = დავიწყება
 places-library =
     .title = ბიბლიოთეკა
     .style = width:700px; height:500px;
-places-library2 =
-    .title = ბიბლიოთეკა
-    .style = min-width:700px; min-height:500px;
 places-library3 =
     .title = ბიბლიოთეკა
 places-organize-button =
@@ -198,6 +215,27 @@ places-view-sort-col-date-added =
     .label = დამატების თარიღი
 places-view-sort-col-last-modified =
     .label = ბოლო ცვლილება
+places-view-sortby-name =
+    .label = სახელით დალაგება
+    .accesskey = ს
+places-view-sortby-url =
+    .label = მისამართით დალაგება
+    .accesskey = მ
+places-view-sortby-date =
+    .label = ბოლოს მონახულებული
+    .accesskey = ბ
+places-view-sortby-visit-count =
+    .label = ნახვების რაოდენობით დალაგება
+    .accesskey = რ
+places-view-sortby-date-added =
+    .label = დამატების თარიღით დალაგება
+    .accesskey = დ
+places-view-sortby-last-modified =
+    .label = ბოლო ცვლილებებით დალაგება
+    .accesskey = ც
+places-view-sortby-tags =
+    .label = ჭდეებით დალაგება
+    .accesskey = ჭ
 places-cmd-find-key =
     .key = f
 places-back-button =
@@ -205,3 +243,27 @@ places-back-button =
 places-forward-button =
     .tooltiptext = მომდევნოზე გადასვლა
 places-details-pane-select-an-item-description = შეარჩიეთ ერთეული მისი პარამეტრების სანახავად და ჩასასწორებლად
+places-details-pane-no-items =
+    .value = ელემენტები არაა
+# Variables:
+#   $count (Number): number of items
+places-details-pane-items-count =
+    .value =
+        { $count ->
+            [one] ერთი ცალი
+           *[other] { $count } ცალი
+        }
+
+## Strings used as a placeholder in the Library search field. For example,
+## "Search History" stands for "Search through the browser's history".
+
+places-search-bookmarks =
+    .placeholder = სანიშნების ძიება
+places-search-history =
+    .placeholder = ძიება ისტორიაში
+places-search-downloads =
+    .placeholder = ჩამოტვირთვების ძიება
+
+##
+
+places-locked-prompt = სანიშნებისა და ისტორიის სიტემა ვერ იმუშავებს, რადგან ერთ-ერთი { -brand-short-name } ფაილი სხვა პროგრამის მიერ გამოიყენება. ამის მიზეზი შესაძლოა უსაფრთხოების ზოგიერთი პროგრამა იყოს.

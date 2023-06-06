@@ -119,6 +119,11 @@ startup-restore-warn-on-quit =
     .label = Avertizează la închiderea browserului
 disable-extension =
     .label = Dezactivează extensia
+preferences-data-migration-header = Importă date dintr-un browser
+preferences-data-migration-description = Importă marcajele, parolele, istoricul și date de completare automată în { -brand-short-name }.
+preferences-data-migration-button =
+    .label = Importă date
+    .accesskey = m
 tabs-group-header = File
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab parcurge filele în ordinea celor mai recent folosite
@@ -632,6 +637,10 @@ containers-remove-button =
 ## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
+
+## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
+## more discrete ("signed in" no longer means "and sync is connected").
+
 sync-signedout-caption = Ia webul cu tine
 sync-signedout-description2 = Sincronizează marcajele, istoricul, filele, parolele, suplimentele și setările pe toate dispozitivele.
 sync-signedout-account-signin3 =
@@ -648,6 +657,9 @@ sync-signedout-account-signin3 =
 sync-mobile-promo = Descarcă Firefox pentru <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> sau <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a> ca să sincronizezi datele cu dispozitivul mobil.
 
 ## Firefox Account - Signed in
+
+
+## Firefox account - Signed in
 
 sync-profile-picture =
     .tooltiptext = Schimbă fotografia de profil
@@ -760,6 +772,16 @@ sync-device-name-save =
     .label = Salvează
     .accesskey = v
 sync-connect-another-device = Conectează alt dispozitiv
+
+## These strings are shown in a desktop notification after the
+## user requests we resend a verification email.
+
+sync-verification-sent-title = Verificare trimisă
+# Variables:
+#   $email (String): Email address of user's Firefox account.
+sync-verification-sent-body = Un link de verificare a fost trimis la { $email }.
+sync-verification-not-sent-title = Nu se poate trimite verificarea
+sync-verification-not-sent-body = Nu putem să trimitem un e-mail de verificare în acest moment, te rugăm să încerci din nou mai târziu.
 
 ## Privacy Section
 
@@ -912,6 +934,9 @@ sitedata-cookies-exceptions =
     .label = Gestionează excepțiile…
     .accesskey = x
 
+## Privacy Section - Cookie Banner Handling
+
+
 ## Privacy Section - Address Bar
 
 addressbar-header = Bară de adresă
@@ -935,6 +960,9 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = Motoare de căutare
     .accesskey = a
+addressbar-locbar-quickactions-option =
+    .label = Acțiuni rapide
+    .accesskey = Q
 addressbar-suggestions-settings = Schimbă preferințele pentru sugestiile motoarelor de căutare…
 addressbar-quickactions-learn-more = Află mai multe
 
@@ -1142,6 +1170,14 @@ httpsonly-radio-enabled-pbm =
     .label = Activează modul numai HTTPS doar în ferestrele private
 httpsonly-radio-disabled =
     .label = Nu activa modul numai HTTPS
+
+## DoH Section
+
+preferences-doh-header = DNS prin HTTPS
+preferences-doh-description = Sistemul de nume de domeniu (DNS) prin HTTPS îți trimite cerere pentru un nume de domeniu printr-o conexiune criptată, creând un DNS securizat și făcând mai dificil pentru alții să vadă ce site web urmează să accesezi.
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = Furnizor: { $name }
 
 ## The following strings are used in the Download section of settings
 

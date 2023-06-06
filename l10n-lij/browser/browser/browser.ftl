@@ -551,3 +551,33 @@ refresh-blocked-allow =
 
 ## Popup Notification
 
+
+## Add-on Pop-up Notifications
+
+popup-notification-addon-install-unsigned =
+    .value = (no verificou)
+
+## Pop-up warning
+
+# Variables:
+#   $popupCount (Number): the number of pop-ups blocked.
+popup-warning-message =
+    { $popupCount ->
+        [one] { -brand-short-name } o l'à inpedio a sto scito d'arvî un barcon de pop-up.
+       *[other] { -brand-short-name } o l'à inpedio a sto scito d'arvî { $popupCount } barcoin de pop-up.
+    }
+popup-warning-button =
+    .label =
+        { PLATFORM() ->
+            [windows] Inpostaçioin
+           *[other] Preferense
+        }
+    .accesskey =
+        { PLATFORM() ->
+            [windows] I
+           *[other] P
+        }
+# Variables:
+#   $popupURI (String): the URI for the pop-up window
+popup-show-popup-menuitem =
+    .label = Fanni vedde '{ $popupURI }'

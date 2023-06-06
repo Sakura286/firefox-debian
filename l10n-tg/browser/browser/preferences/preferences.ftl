@@ -683,6 +683,10 @@ containers-remove-button =
 ## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
+
+## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
+## more discrete ("signed in" no longer means "and sync is connected").
+
 sync-signedout-caption = Сомонаҳои худро бо худ гиред
 sync-signedout-description2 = Хатбаракҳо, таърих, варақаҳо, ниҳонвожаҳо, ҷузъҳои иловагӣ ва танзимоти худро дар ҳамаи дастгоҳҳои худ ҳамоҳанг созед.
 sync-signedout-account-signin3 =
@@ -699,6 +703,9 @@ sync-signedout-account-signin3 =
 sync-mobile-promo = «Firefox»-ро барои <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> ё <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a> боргирӣ кунед ва бо дастгоҳи мобилии худ ҳамоҳанг созед.
 
 ## Firefox Account - Signed in
+
+
+## Firefox account - Signed in
 
 sync-profile-picture =
     .tooltiptext = Иваз кардани расми профил
@@ -742,6 +749,7 @@ prefs-sync-now =
 ## The list of things currently syncing.
 
 sync-currently-syncing-heading = Шумо маводи зеринро ҳамоҳанг карда истодаед:
+sync-syncing-across-devices-heading = Шумо маводи зеринро дар ҳамаи дастгоҳҳои пайвастшудаи худ ҳамоҳанг карда истодаед:
 sync-currently-syncing-bookmarks = Хатбаракҳо
 sync-currently-syncing-history = Таърих
 sync-currently-syncing-tabs = Варақаҳои кушодашуда
@@ -770,6 +778,7 @@ sync-choose-what-to-sync-dialog3 =
     .buttonaccesskeyaccept = Н
     .buttonlabelextra2 = Қатъ кардани пайваст…
     .buttonaccesskeyextra2 = П
+sync-choose-dialog-subtitle = Тағйирот дар рӯйхати унсурҳои ҳамоҳангсозӣ ба ҳамаи дастгоҳҳои пайвастшудаи шумо ворид карда мешавад.
 sync-engine-bookmarks =
     .label = Хатбаракҳо
     .accesskey = Х
@@ -815,6 +824,16 @@ sync-device-name-save =
     .accesskey = Н
 sync-connect-another-device = Пайваст кардани дастгоҳи дигар
 
+## These strings are shown in a desktop notification after the
+## user requests we resend a verification email.
+
+sync-verification-sent-title = Паёми тасдиқӣ фиристода шуд
+# Variables:
+#   $email (String): Email address of user's Firefox account.
+sync-verification-sent-body = Пайванди тасдиқӣ ба { $email } фиристода шуд.
+sync-verification-not-sent-title = Паёми тасдиқӣ фиристода намешавад
+sync-verification-not-sent-body = Дар айни ҳол, мо паёми тасдиқиро фиристода наметавонем, лутфан, дертар аз нав кӯшиш кунед.
+
 ## Privacy Section
 
 privacy-header = Махфияти тамошокунӣ
@@ -840,6 +859,8 @@ forms-breach-alerts =
 forms-breach-alerts-learn-more-link = Маълумоти бештар
 relay-integration =
     .label = «{ -relay-brand-name }»-ро дар мудири ниҳонвожаҳои «{ -brand-short-name }» фаъол созед
+preferences-relay-integration-checkbox =
+    .label = Барои муҳофизат кардани нишонии почтаи электронии шумо, ниқобҳои муҳофизатии почтаи электронии { -relay-brand-name } пешниҳод карда мешаванд
 relay-integration-learn-more-link = Маълумоти бештар
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =
@@ -1253,17 +1274,34 @@ preferences-doh-expand-section =
 preferences-doh-setting-default =
     .label = Муҳофизати пешфарз
     .accesskey = М
+preferences-doh-default-desc = Барои муҳофизат кардани махфияти шумо, «{ -brand-short-name }» муайян мекунад, ки кадом вақт DNS-и бехатар истифода мешавад.
+preferences-doh-default-detailed-desc-1 = Аз DNS-и бехатар дар он минтақаҳое, ки он дастрас аст, истифода баред
+preferences-doh-default-detailed-desc-2 = Ҳалкунандаи DNS-и пешфарз истифода бурда шавад, агар ҳангоми истифодаи таъминкунандаи DNS-и бехатар мушкилӣ пайдо шавад
 preferences-doh-default-detailed-desc-3 = Истифодаи таъминкунандаи маҳаллӣ, агар имконпазир бошад
+preferences-doh-default-detailed-desc-4 = Хомӯш кунед, агар VPN, назорати волидайн ё сиёсатҳои корхона фаъоланд
+preferences-doh-default-detailed-desc-5 = Хомӯш карда шавад, вақте ки шабака ба «{ -brand-short-name }» хабар медиҳад, ки он бояд аз DNS-и бехатар истифода набарад
 preferences-doh-setting-enabled =
     .label = Муҳофизати тақвиятёфта
     .accesskey = М
+preferences-doh-enabled-desc = Шумо худатон идора мекунед, ки кадом вақт DNS-и бехатар истифода мешавад ва низ таъминкунандаи худро интихоб мекунед.
+preferences-doh-enabled-detailed-desc-1 = Аз таъминкунандаи интихобшуда истифода мебарад
+preferences-doh-enabled-detailed-desc-2 = Танҳо ҳалкунандаи DNS-и пешфарз истифода бурда шавад, агар ҳангоми истифодаи DNS-и бехатар мушкилӣ пайдо шавад
 preferences-doh-setting-strict =
     .label = Муҳофизати комил
     .accesskey = М
+preferences-doh-strict-desc = «{ -brand-short-name }» ҳамеша аз DNS-и бехатар истифода мебарад. Шумо огоҳномаро дар бораи хатари амният мебинед, пеш аз он ки мо аз DNS-и низоми шумо истифода мебарем.
+preferences-doh-strict-detailed-desc-1 = Танҳо аз таъминкунандаи интихобкардаи шумо истифода мебарад
+preferences-doh-strict-detailed-desc-2 = Ҳамеша огоҳ кунед, агар DNS-и бехатар дастнорас бошад
+preferences-doh-strict-detailed-desc-3 = Агар DNS-и бехатар дастнорас бошад, сомонаҳо кушода намешаванд ё ба таври дуруст кор намекунанд
 preferences-doh-setting-off =
     .label = Ғайрифаъол
     .accesskey = Ғ
+preferences-doh-off-desc = Истифода кардани ҳалкунандаи DNS-и пешфарз
+preferences-doh-checkbox-warn =
+    .label = Огоҳ кунед, агар тарафи сеюм ба DNS-и бехатар фаъолона халал расонад
+    .accesskey = О
 preferences-doh-select-resolver = Интихоби таъминкунанда:
+preferences-doh-exceptions-description = «{ -brand-short-name }» дар ин сомонаҳо аз DNS-и бехатар истифода намебарад
 preferences-doh-manage-exceptions =
     .label = Идоракунии истисноҳо…
     .accesskey = И

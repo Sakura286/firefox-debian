@@ -40,6 +40,12 @@ pictureinpicture-close-btn =
 pictureinpicture-subtitles-btn =
     .aria-label = Teratee’i
     .tooltip = Teratee’i
+pictureinpicture-fullscreen-btn2 =
+    .aria-label = Mba’erechaha tuichakue
+    .tooltip = Mba’erechaha tuichakue (kutu jo’a térã { $shortcut })
+pictureinpicture-exit-fullscreen-btn2 =
+    .aria-label = Esẽ mba’erechaha tuichavévagui
+    .tooltip = Esẽ mba’erechaha tuichavévagui (kutu jo’a térã { $shortcut })
 
 ##
 
@@ -49,6 +55,9 @@ pictureinpicture-fullscreen-btn =
 pictureinpicture-exit-fullscreen-btn =
     .aria-label = Esẽ mba’erechaha tuichavévagui
     .tooltip = Esẽ mba’erechaha tuichavévagui (mokõi jekutu)
+# Keyboard shortcut to toggle fullscreen mode when Picture-in-Picture is open.
+pictureinpicture-toggle-fullscreen-shortcut =
+    .key = F
 pictureinpicture-seekbackward-btn =
     .aria-label = Tapykue
     .tooltip = Tapykue (←)

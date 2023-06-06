@@ -1,3 +1,13 @@
+firefox (114.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2023-20, also known as:
+    CVE-2023-34414, CVE-2023-34415, CVE-2023-34416, CVE-2023-34417.
+
+  * debian/browser.install.in: Install gfxtest and vaapitest.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 07 Jun 2023 05:52:21 +0900
+
 firefox (113.0.2-1) unstable; urgency=medium
 
   * New upstream release.

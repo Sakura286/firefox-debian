@@ -1,2 +1,2 @@
-20230504124523
-https://hg.mozilla.org/releases/mozilla-esr102/rev/77dd215a134a9002bc9058de25328caf37baf636
+20230529170948
+https://hg.mozilla.org/releases/mozilla-esr102/rev/436a2ee5bfc7c4e70c0d6bc14bf1946e66c1a231

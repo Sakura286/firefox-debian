@@ -22,7 +22,10 @@ include debian/upstream.mk
 
 SYSTEM_LIBS = zlib ffi
 ifeq (,$(filter stretch buster bullseye,$(DIST)))
-SYSTEM_LIBS += nspr nss vpx
+SYSTEM_LIBS += nspr vpx
+endif
+ifeq (,$(filter stretch buster bullseye bookworm,$(DIST)))
+SYSTEM_LIBS += nss
 endif
 ifeq (,$(filter stretch buster,$(DIST)))
 SYSTEM_LIBS += libevent

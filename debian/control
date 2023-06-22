@@ -726,11 +726,11 @@ Architecture: all
 Section: localization
 Depends: ${misc:Depends},
          firefox (>= ${source:Version}), firefox (<< ${source:Version}.1~)
-Description: Central Khmer language package for Firefox
+Description: Khmer language package for Firefox
  Firefox is a powerful, extensible web browser with support for modern
  web application technologies.
  .
- This package contains the localization of Firefox in Central Khmer.
+ This package contains the localization of Firefox in Khmer.
 
 Package: firefox-l10n-kn
 Architecture: all

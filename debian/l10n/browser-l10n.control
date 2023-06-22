@@ -324,7 +324,7 @@
 %include @PRODUCT@-l10n.control.in
 
 %define L10N_LANG km
-%define L10N_LANGUAGE Central Khmer
+%define L10N_LANGUAGE Khmer
 %undef L10N_RECOMMENDS
 %define L10N_TRANSITION 1
 %include @PRODUCT@-l10n.control.in

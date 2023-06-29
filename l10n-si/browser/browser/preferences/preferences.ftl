@@ -692,13 +692,13 @@ sync-manage-account = ගිණුම කළමනාකරණය
 ## Variables
 ## $email (string) - Email used for Firefox account
 
-sync-signedin-unverified = { $email } තහවුරු කර නැත
+sync-signedin-unverified = { $email } සත්‍යාපනය කර නැත
 sync-signedin-login-failure = නැවත සබැඳීමට පිවිසෙන්න { $email }
 
 ##
 
 sync-resend-verification =
-    .label = තහවුරු කිරීම නැවත එවන්න
+    .label = සත්‍යාපනය නැවත එවන්න
     .accesskey = d
 sync-remove-account =
     .label = ගිණුම ඉවත් කරන්න
@@ -719,6 +719,11 @@ prefs-sync-now =
     .labelnotsyncing = සමමුහූර්ත කරන්න
     .accesskeynotsyncing = N
     .labelsyncing = සමමුහූර්ත වෙමින්
+prefs-sync-now-button =
+    .label = සමමුහූර්ත කරන්න
+    .accesskey = N
+prefs-syncing-button =
+    .label = සමමුහූර්ත වෙමින්
 
 ## The list of things currently syncing.
 
@@ -799,12 +804,12 @@ sync-connect-another-device = අන් උපාංගයක් සබඳින
 ## These strings are shown in a desktop notification after the
 ## user requests we resend a verification email.
 
-sync-verification-sent-title = තහවුරු කිරීම යැවිණි
+sync-verification-sent-title = සත්‍යාපනය යැවිණි
 # Variables:
 #   $email (String): Email address of user's Firefox account.
-sync-verification-sent-body = තහවුරු කිරීමේ සබැඳිය { $email } වෙත යවා ඇත.
-sync-verification-not-sent-title = තහවුරු කිරීම යැවීමට නොහැකි විය
-sync-verification-not-sent-body = තහවුරු කිරීමේ වි-තැපෑල මේ මොහොතේ යැවීමට නොහැකිය, පසුව උත්සාහ කරන්න.
+sync-verification-sent-body = සත්‍යාපන සබැඳිය { $email } වෙත යවා ඇත.
+sync-verification-not-sent-title = සත්‍යාපනය යැවීමට නොහැකි විය
+sync-verification-not-sent-body = සත්‍යාපන වි-තැපෑල මේ මොහොතේ යැවීමට නොහැකිය, පසුව උත්සාහ කරන්න.
 
 ## Privacy Section
 
@@ -956,6 +961,7 @@ sitedata-cookies-exceptions =
 ## Privacy Section - Cookie Banner Handling
 
 cookie-banner-handling-header = දත්තකඩ පතාක අවකරණය
+cookie-banner-handling-description = { -brand-short-name } සහාය දක්වන අඩවි මත දත්තකඩ පතාකවල දත්තකඩ ඉල්ලීම් ස්වයංක්‍රීයව ප්‍රතික්‍ෂේප කිරීමට උත්සාහ කරයි.
 cookie-banner-learn-more = තව දැනගන්න
 
 ## Privacy Section - Address Bar
@@ -1192,6 +1198,27 @@ httpsonly-radio-disabled =
 
 ## DoH Section
 
+# Variables:
+#   $status (string) - The status of the DoH connection
+preferences-doh-status = තත්‍වය: { $status }
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = ප්‍රතිපාදක: { $name }
+# This is displayed instead of $name in preferences-doh-resolver
+# when the DoH URL is not a valid URL
+preferences-doh-bad-url = ඒ.ස.නි. වැරදිය
+preferences-doh-status-disabled = අක්‍රියයි
+preferences-doh-expand-section =
+    .tooltiptext = තවත් තොරතුරු
+preferences-doh-setting-default =
+    .label = පෙරනිමි රැකවරණය
+    .accesskey = D
+preferences-doh-setting-strict =
+    .label = උපරිම රැකවරණය
+    .accesskey = M
+preferences-doh-setting-off =
+    .label = අක්‍රියයි
+    .accesskey = O
 
 ## The following strings are used in the Download section of settings
 

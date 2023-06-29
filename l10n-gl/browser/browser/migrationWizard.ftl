@@ -36,6 +36,7 @@ migration-wizard-migrator-display-name-chromium-edge-beta = A beta do Edge da Mi
 migration-wizard-migrator-display-name-edge-legacy = Edge da Microsoft antigo
 migration-wizard-migrator-display-name-firefox = Firefox
 migration-wizard-migrator-display-name-file-password-csv = Contrasinais do ficheiro CSV
+migration-wizard-migrator-display-name-file-bookmarks = Marcadores do ficheiro HTML
 migration-wizard-migrator-display-name-ie = Microsoft Internet Explorer
 migration-wizard-migrator-display-name-opera = Opera
 migration-wizard-migrator-display-name-opera-gx = Opera GX
@@ -59,6 +60,9 @@ migration-logins-and-passwords-option-label = Accesos e contrasinais gardados
 migration-history-option-label = Historial de navegación
 migration-form-autofill-option-label = Datos de autocompletado de formularios
 migration-payment-methods-option-label = Métodos de pagamento
+migration-cookies-option-label = Cookies
+migration-session-option-label = Xanelas e lapelas
+migration-otherdata-option-label = Outros datos
 migration-passwords-from-file-progress-header = Importar ficheiros de contrasinais
 migration-passwords-from-file-success-header = Contrasinais importados correctamente
 migration-passwords-from-file = Verificando contrasinais no arquivo
@@ -98,6 +102,31 @@ migration-wizard-progress-success-updated-passwords =
     { $updatedEntries ->
         [one] { $updatedEntries } actualizada
        *[other] { $updatedEntries } actualizadas
+    }
+migration-bookmarks-from-file-picker-title = Importar ficheiro de marcadores
+migration-bookmarks-from-file-progress-header = Importando marcadores
+migration-bookmarks-from-file = Marcadores
+migration-bookmarks-from-file-success-header = Marcadores importados correctamente
+migration-bookmarks-from-file-no-valid-data = O ficheiro non inclúe ningún dato de marcador. Escolla outro ficheiro.
+# A description for the .html file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-html-filter-title =
+    { PLATFORM() ->
+        [macos] Documento HTML
+       *[other] Ficheiro HTML
+    }
+# A description for the .json file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-json-filter-title = Ficheiro JSON
+# Shown in the migration wizard after importing bookmarks from a file
+# has completed.
+#
+# Variables:
+#  $newEntries (Number): the number of imported bookmarks.
+migration-wizard-progress-success-new-bookmarks =
+    { $newEntries ->
+        [one] { $newEntries } marcador
+       *[other] { $newEntries } marcadores
     }
 migration-import-button-label = Importar
 migration-choose-to-import-from-file-button-label = Importar do ficheiro
@@ -195,4 +224,3 @@ migration-wizard-progress-success-payment-methods =
 migration-wizard-safari-permissions-sub-header = Para importar os marcadores de Safari e o historial de navegación:
 migration-wizard-safari-instructions-continue = Seleccione «Continuar»
 migration-wizard-safari-instructions-folder = Seleccione o cartafol de Safari na lista e escolla «Abrir»
-migration-wizard-safari-select-button = Seleccionar un ficheiro

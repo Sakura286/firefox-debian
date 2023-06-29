@@ -46,6 +46,8 @@ perftools-devtools-settings-label = Nastavení
 
 ## Various statuses that affect the current state of profiling, not typically displayed.
 
+perftools-status-recording-stopped-by-another-tool = Nahrávání bylo zastaveno jiným nástrojem.
+perftools-status-restart-required = Pro povolení této funkce je potřeba prohlížeč restartovat.
 
 ## These are shown briefly when the user is waiting for the profiler to respond.
 
@@ -54,6 +56,7 @@ perftools-request-to-stop-profiler = Ukončuje se nahrávání
 ##
 
 perftools-button-start-recording = Spustit nahrávání
+perftools-button-cancel-recording = Zrušit nahrávání
 perftools-button-save-settings = Uložit nastavení a přejít zpět
 perftools-button-restart = Restartovat
 perftools-button-add-directory = Přidat adresář
@@ -62,16 +65,39 @@ perftools-button-edit-settings = Upravit nastavení…
 
 ## These messages are descriptions of the threads that can be enabled for the profiler.
 
+perftools-thread-gecko-main =
+    .title = Hlavní procesy pro nadřazený proces a procesy obsahu
+perftools-thread-compositor =
+    .title = Skládá dohromady různé vykreslené prvky na stránce
+perftools-thread-renderer =
+    .title = Pokud je WebRender povolen, jde o vlákno, které vykonává volání OpenGL
+perftools-thread-render-backend =
+    .title = Vlákno WebRender RenderBackend
+perftools-thread-paint-worker =
+    .title = Pokud je povoleno vykreslování mimo hlavní vlákno, pak se jedná o vlákno, v kterém se vykreslování uskutečňuje
+perftools-thread-timer =
+    .title = Časovače zpracování vláken (setTimeout, setInterval, nsITimer)
+perftools-thread-style-thread =
+    .title = Výpočty pro styly jsou rozdělené do více vláken
+perftools-thread-img-decoder =
+    .title = Vlákna pro dekódování obrázků
 perftools-thread-dns-resolver =
     .title = V tomto vklákně probíhá překlad DNS
+perftools-thread-jvm-gecko =
+    .title = Hlavní vlákno Gecko JVM
+perftools-thread-jvm-glean =
+    .title = Hlavní vlákna pro Glean telemetry SDK
 
 ##
 
+perftools-record-all-registered-threads = Neuvažovat výše uvedené výběry a zaznamenávat všechna registrovaná vlákna
 
 ## Onboarding UI labels. These labels are displayed in the new performance panel UI, when
 ## devtools.performance.new-panel-onboarding preference is true.
 
 perftools-onboarding-message = <b>Novinka</b>: { -profiler-brand-name } je teď integrovaný do nástrojů pro webové vývojáře. <a>Zjistěte více</a> o tomto novém výkonném nástroji.
+perftools-onboarding-close-button =
+    .aria-label = Zavřít informační zprávu
 
 ## Profiler presets
 
@@ -86,7 +112,13 @@ perftools-onboarding-message = <b>Novinka</b>: { -profiler-brand-name } je teď 
 # The same labels and descriptions are also defined in appmenu.ftl.
 
 perftools-presets-web-developer-label = Vývoj webu
+perftools-presets-web-developer-description = Doporučené nastavení s minimální režií pro ladění většiny webových aplikací.
 perftools-presets-firefox-label = { -brand-shorter-name }
+perftools-presets-firefox-description =
+    { -brand-shorter-name.case-status ->
+        [with-cases] Doporučené nastavení pro profilování { -brand-shorter-name(case: "gen") }.
+       *[no-cases] Doporučené nastavení pro profilování aplikace { -brand-shorter-name }.
+    }
 perftools-presets-graphics-label = Grafika
 perftools-presets-graphics-description =
     { -brand-shorter-name.case-status ->

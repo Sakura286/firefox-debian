@@ -70,7 +70,6 @@ firefoxview-pickup-tabs-badge = Darrera activa
 firefoxview-tabs-list-tab-button =
     .title = Obre { $targetURI } en una pestanya nova
 firefoxview-try-colorways-button = Proveu les combinacions de colors
-firefoxview-no-current-colorway-collection = Aviat hi haurà noves combinacions de colors diponibles
 firefoxview-change-colorway-button = Canvia la combinació de colors
 # Variables:
 #  $intensity (String): Colorway intensity
@@ -82,3 +81,28 @@ firefoxview-collapse-button-show =
     .title = Mostra la llista
 firefoxview-collapse-button-hide =
     .title = Amaga la llista
+firefoxview-overview-nav = Navegació recent
+    .title = Navegació recent
+
+## History in this context refers to browser history
+
+firefoxview-history-nav = Historial
+    .title = Historial
+firefoxview-history-header = Historial
+
+## Open Tabs in this context refers to all open tabs in the browser
+
+firefoxview-opentabs-nav = Pestanyes obertes
+    .title = Pestanyes obertes
+firefoxview-opentabs-header = Pestanyes obertes
+
+## Recently closed tabs in this context refers to recently closed tabs from all windows
+
+
+## Tabs from other devices refers in this context refers to synced tabs from other devices
+
+
+##
+
+# Used for a link in collapsible cards, in the 'Recent browsing' page of Firefox View
+firefoxview-view-all-link = Mostra-ho tot

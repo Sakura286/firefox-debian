@@ -36,6 +36,7 @@ migration-wizard-migrator-display-name-chromium-edge-beta = Microsoft Edge Beta
 migration-wizard-migrator-display-name-edge-legacy = Microsoft Edge Legacy
 migration-wizard-migrator-display-name-firefox = Firefox
 migration-wizard-migrator-display-name-file-password-csv = Heslá zo súboru CSV
+migration-wizard-migrator-display-name-file-bookmarks = Záložky zo súboru HTML
 migration-wizard-migrator-display-name-ie = Microsoft Internet Explorer
 migration-wizard-migrator-display-name-opera = Opera
 migration-wizard-migrator-display-name-opera-gx = Opera GX
@@ -58,6 +59,10 @@ migration-favorites-option-label = Obľúbené položky
 migration-logins-and-passwords-option-label = Uložené prihlasovacie údaje a heslá
 migration-history-option-label = História prehliadania
 migration-form-autofill-option-label = Údaje automatického dopĺňania formulárov
+migration-payment-methods-option-label = Spôsoby platby
+migration-cookies-option-label = Cookies
+migration-session-option-label = Okná a karty
+migration-otherdata-option-label = Iné údaje
 migration-passwords-from-file-progress-header = Import súboru s heslami
 migration-passwords-from-file-success-header = Heslá boli úspešne importované
 migration-passwords-from-file = Vyhľadávajú sa heslá v súbore
@@ -102,6 +107,33 @@ migration-wizard-progress-success-updated-passwords =
         [many] { $updatedEntries } aktualizovaných
        *[other] { $updatedEntries } aktualizovaných
     }
+migration-bookmarks-from-file-picker-title = Import súboru záložiek
+migration-bookmarks-from-file-progress-header = Prebieha import záložiek
+migration-bookmarks-from-file = Záložky
+migration-bookmarks-from-file-success-header = Záložky boli úspešne importované
+migration-bookmarks-from-file-no-valid-data = Súbor neobsahuje žiadne údaje o záložkách. Vyberte iný súbor.
+# A description for the .html file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-html-filter-title =
+    { PLATFORM() ->
+        [macos] Dokument HTML
+       *[other] Súbor HTML
+    }
+# A description for the .json file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-json-filter-title = Súbor JSON
+# Shown in the migration wizard after importing bookmarks from a file
+# has completed.
+#
+# Variables:
+#  $newEntries (Number): the number of imported bookmarks.
+migration-wizard-progress-success-new-bookmarks =
+    { $newEntries ->
+        [one] { $newEntries } záložka
+        [few] { $newEntries } záložky
+        [many] { $newEntries } záložiek
+       *[other] { $newEntries } záložiek
+    }
 migration-import-button-label = Importovať
 migration-choose-to-import-from-file-button-label = Importovať zo súboru
 migration-import-from-file-button-label = Vybrať súbor
@@ -124,6 +156,7 @@ migration-list-favorites-label = obľúbené položky
 migration-list-password-label = heslá
 migration-list-history-label = história
 migration-list-autofill-label = údaje automatického dopĺňania
+migration-list-payment-methods-label = spôsoby platby
 
 ##
 
@@ -192,7 +225,18 @@ migration-wizard-progress-success-history =
        *[other] Za posledných { $maxAgeInDays } dní
     }
 migration-wizard-progress-success-formdata = Údaje zadané do formulárov
+# Shown in the migration wizard after importing payment methods from another
+# browser has completed.
+#
+# Variables:
+#  $quantity (Number): the number of successfully imported payment methods
+migration-wizard-progress-success-payment-methods =
+    { $quantity ->
+        [one] { $quantity } spôsob platby
+        [few] { $quantity } spôsoby platby
+        [many] { $quantity } spôsobov platby
+       *[other] { $quantity } spôsobov platby
+    }
 migration-wizard-safari-permissions-sub-header = Ak chcete importovať záložky a históriu prehliadania zo Safari:
 migration-wizard-safari-instructions-continue = Zvoľte tlačidlo “Pokračovať”
 migration-wizard-safari-instructions-folder = V zozname vyberte priečinok Safari a zvoľte “Otvoriť”
-migration-wizard-safari-select-button = Vybrať súbor

@@ -36,6 +36,7 @@ migration-wizard-migrator-display-name-chromium-edge-beta = Microsoft Edge Beta
 migration-wizard-migrator-display-name-edge-legacy = Microsoft Edge Legacy
 migration-wizard-migrator-display-name-firefox = Firefox
 migration-wizard-migrator-display-name-file-password-csv = CSV marandurenda ñe’ẽñemi
+migration-wizard-migrator-display-name-file-bookmarks = HTML marandurenda rechaukaha
 migration-wizard-migrator-display-name-ie = Microsoft Internet Explorer
 migration-wizard-migrator-display-name-opera = Opera
 migration-wizard-migrator-display-name-opera-gx = Opera GX
@@ -98,6 +99,30 @@ migration-wizard-progress-success-updated-passwords =
     { $updatedEntries ->
         [one] { $updatedEntries } hekopyahupyre
        *[other] { $updatedEntries } hekopyahupyre
+    }
+migration-bookmarks-from-file-picker-title = Techaukaha marandurenda jegueru
+migration-bookmarks-from-file-progress-header = Techaukaha mba’egueru
+migration-bookmarks-from-file = Techaukaha
+migration-bookmarks-from-file-success-header = Mba’ekuaarã mba’egueru porã
+# A description for the .html file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-html-filter-title =
+    { PLATFORM() ->
+        [macos] HTML Kuatiaite
+       *[other] HTML Marandurenda
+    }
+# A description for the .json file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-json-filter-title = JSON Marandurenda
+# Shown in the migration wizard after importing bookmarks from a file
+# has completed.
+#
+# Variables:
+#  $newEntries (Number): the number of imported bookmarks.
+migration-wizard-progress-success-new-bookmarks =
+    { $newEntries ->
+        [one] { $newEntries } techaukaha
+       *[other] { $newEntries } techaukahakuéra
     }
 migration-import-button-label = Mba’egueru
 migration-choose-to-import-from-file-button-label = Marandurendágui jegueru
@@ -195,4 +220,3 @@ migration-wizard-progress-success-payment-methods =
 migration-wizard-safari-permissions-sub-header = Emba’egueru hag̃ua Safari kundahára rechaukaha ha rembiasakue:
 migration-wizard-safari-instructions-continue = Eiporavo “Ku’ejey”
 migration-wizard-safari-instructions-folder = Eiporavo Safari marandurenda rysýipe ha eiporavo “Mbojuruja”
-migration-wizard-safari-select-button = Eiporavo Marandurenda

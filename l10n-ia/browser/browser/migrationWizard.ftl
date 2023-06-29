@@ -36,6 +36,7 @@ migration-wizard-migrator-display-name-chromium-edge-beta = Microsoft Edge Beta
 migration-wizard-migrator-display-name-edge-legacy = Microsoft Edge (ancian versiones)
 migration-wizard-migrator-display-name-firefox = Firefox
 migration-wizard-migrator-display-name-file-password-csv = Contrasignos ab file CSV
+migration-wizard-migrator-display-name-file-bookmarks = Marcapaginas de file HTML
 migration-wizard-migrator-display-name-ie = Microsoft Internet Explorer
 migration-wizard-migrator-display-name-opera = Opera
 migration-wizard-migrator-display-name-opera-gx = Opera GX
@@ -59,6 +60,9 @@ migration-logins-and-passwords-option-label = Salvate credentiales e contrasigno
 migration-history-option-label = Chronologia de navigation
 migration-form-autofill-option-label = Completion automatic datos de formularios
 migration-payment-methods-option-label = Methodos de pagamento
+migration-cookies-option-label = Cookies
+migration-session-option-label = Fenestras e schedas
+migration-otherdata-option-label = Altere datos
 migration-passwords-from-file-progress-header = Importar file de contrasignos
 migration-passwords-from-file-success-header = File de contrasignos importate con successo
 migration-passwords-from-file = Verificar file pro contrasignos
@@ -98,6 +102,30 @@ migration-wizard-progress-success-updated-passwords =
     { $updatedEntries ->
         [one] { $updatedEntries } actualisate
        *[other] { $updatedEntries } actualisate
+    }
+migration-bookmarks-from-file-picker-title = Importar file de marcapaginas
+migration-bookmarks-from-file-progress-header = Importation de marcapaginas…
+migration-bookmarks-from-file = Marcapaginas
+migration-bookmarks-from-file-success-header = Marcapaginas importate con successo
+# A description for the .html file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-html-filter-title =
+    { PLATFORM() ->
+        [macos] Documento HTML
+       *[other] File HTML
+    }
+# A description for the .json file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-json-filter-title = File JSON
+# Shown in the migration wizard after importing bookmarks from a file
+# has completed.
+#
+# Variables:
+#  $newEntries (Number): the number of imported bookmarks.
+migration-wizard-progress-success-new-bookmarks =
+    { $newEntries ->
+        [one] { $newEntries } marcapagina
+       *[other] { $newEntries } marcapaginas
     }
 migration-import-button-label = Importar
 migration-choose-to-import-from-file-button-label = Importar ab file
@@ -195,4 +223,3 @@ migration-wizard-progress-success-payment-methods =
 migration-wizard-safari-permissions-sub-header = Pro importar marcapaginas e chronologia de navigation ab Safari
 migration-wizard-safari-instructions-continue = Elige “Continuar”
 migration-wizard-safari-instructions-folder = Selige le plica Safari in le lista e “Open”
-migration-wizard-safari-select-button = Elige file

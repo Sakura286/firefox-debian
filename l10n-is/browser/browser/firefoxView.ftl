@@ -81,19 +81,46 @@ firefoxview-collapse-button-show =
     .title = Birta lista
 firefoxview-collapse-button-hide =
     .title = Fela lista
-firefoxview-overview-navigation = Nýlegt vafur
+firefoxview-overview-nav = Nýlegt vafur
+    .title = Nýlegt vafur
 
 ## History in this context refers to browser history
 
-firefoxview-history-navigation = Ferill
+firefoxview-history-nav = Ferill
+    .title = Ferill
 firefoxview-history-header = Ferill
 
 ## Open Tabs in this context refers to all open tabs in the browser
 
-firefoxview-opentabs-navigation = Opna flipa
+firefoxview-opentabs-nav = Opna flipa
+    .title = Opna flipa
 firefoxview-opentabs-header = Opna flipa
+
+## Recently closed tabs in this context refers to recently closed tabs from all windows
+
+firefoxview-recently-closed-nav = Nýlega lokaðir flipar
+    .title = Nýlega lokaðir flipar
+firefoxview-recently-closed-header = Nýlega lokaðir flipar
+
+## Tabs from other devices refers in this context refers to synced tabs from other devices
+
+firefoxview-synced-tabs-nav = Flipar frá öðrum tækjum
+    .title = Flipar frá öðrum tækjum
+firefoxview-synced-tabs-header = Flipar frá öðrum tækjum
 
 ##
 
 # Used for a link in collapsible cards, in the 'Recent browsing' page of Firefox View
 firefoxview-view-all-link = Skoða allt
+# Variables:
+#   $winID (Number) - The index of the owner window for this set of tabs
+firefoxview-opentabs-window-header =
+    .title = Gluggi { $winID }
+# Variables:
+#   $winID (Number) - The index of the owner window (which is currently focused) for this set of tabs
+firefoxview-opentabs-current-window-header =
+    .title = Gluggi { $winID } (núverandi)
+firefoxview-opentabs-focus-tab =
+    .title = Skipta yfir á þennan flipa
+firefoxview-show-more = Sýna meira
+firefoxview-show-less = Sýna minna

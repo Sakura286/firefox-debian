@@ -176,6 +176,14 @@ media-codec-support-info = Маълумоти дастгирии кодек
 # List all the entries of the database.
 media-capabilities-enumerate = Ҳисоббарории пойгоҳи иттилоотӣ
 
+## Codec support table
+
+media-codec-support-sw-decoding = Рамзкушоии нармафзорӣ
+media-codec-support-hw-decoding = Рамзкушоии сахтафзорӣ
+media-codec-support-codec-name = Номи кодек
+media-codec-support-supported = Дастгирӣ мешавад
+media-codec-support-unsupported = Дастгирӣ намешавад
+
 ##
 
 intl-title = Байналмилалисозӣ ва маҳаллисозӣ

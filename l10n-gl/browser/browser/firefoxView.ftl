@@ -81,19 +81,46 @@ firefoxview-collapse-button-show =
     .title = Mostrar a lista
 firefoxview-collapse-button-hide =
     .title = Agochar a lista
-firefoxview-overview-navigation = Navegación recente
+firefoxview-overview-nav = Navegación recente
+    .title = Navegación recente
 
 ## History in this context refers to browser history
 
-firefoxview-history-navigation = Historial
+firefoxview-history-nav = Historial
+    .title = Historial
 firefoxview-history-header = Historial
 
 ## Open Tabs in this context refers to all open tabs in the browser
 
-firefoxview-opentabs-navigation = Lapelas abertas
+firefoxview-opentabs-nav = Lapelas abertas
+    .title = Lapelas abertas
 firefoxview-opentabs-header = Lapelas abertas
+
+## Recently closed tabs in this context refers to recently closed tabs from all windows
+
+firefoxview-recently-closed-nav = Lapelas pechadas recentemente
+    .title = Lapelas pechadas recentemente
+firefoxview-recently-closed-header = Lapelas pechadas recentemente
+
+## Tabs from other devices refers in this context refers to synced tabs from other devices
+
+firefoxview-synced-tabs-nav = As lapelas doutros dispositivos
+    .title = As lapelas doutros dispositivos
+firefoxview-synced-tabs-header = As lapelas doutros dispositivos
 
 ##
 
 # Used for a link in collapsible cards, in the 'Recent browsing' page of Firefox View
 firefoxview-view-all-link = Ver todas
+# Variables:
+#   $winID (Number) - The index of the owner window for this set of tabs
+firefoxview-opentabs-window-header =
+    .title = Fiestra { $winID }
+# Variables:
+#   $winID (Number) - The index of the owner window (which is currently focused) for this set of tabs
+firefoxview-opentabs-current-window-header =
+    .title = Fiestra { $winID } (Actual)
+firefoxview-opentabs-focus-tab =
+    .title = Cambiar a esta lapela
+firefoxview-show-more = Amosar máis
+firefoxview-show-less = Amosar menos

@@ -385,7 +385,7 @@ play-drm-content =
     .accesskey = P
 play-drm-content-learn-more = 더 알아보기
 update-application-title = { -brand-short-name } 업데이트
-update-application-description = { -brand-short-name }가 최상의 성능, 안정성, 보안을 유지할 수 있도록 최신 버전으로 유지합니다.
+update-application-description = { -brand-short-name }가 최상의 성능, 안정성, 보안을 유지할 수 있도록 최신 버전으로 유지하세요.
 # Variables:
 # $version (string) - Firefox version
 update-application-version = 버전 { $version } <a data-l10n-name="learn-more">새 기능</a>
@@ -730,6 +730,11 @@ prefs-sync-now =
     .labelnotsyncing = 지금 동기화
     .accesskeynotsyncing = N
     .labelsyncing = 동기화중…
+prefs-sync-now-button =
+    .label = 지금 동기화
+    .accesskey = N
+prefs-syncing-button =
+    .label = 동기화중…
 
 ## The list of things currently syncing.
 
@@ -1160,19 +1165,19 @@ permissions-addon-exceptions =
 ## Privacy Section - Data Collection
 
 collection-header = { -brand-short-name } 데이터 수집과 사용
-collection-description = { -brand-short-name }를 모두를 위해 제공하고 개선하기 위해서 필요한 것만 수집하고 선택권을 제공하기 위해 노력합니다. 개인 정보를 전송하기 전에 항상 허가여부를 묻습니다.
+collection-description = 저희는 사용자에게 선택권을 제공하고 모두를 위해 { -brand-short-name }를 제공하고 개선하는 데 필요한 정보만 수집하기 위해 노력합니다. 개인정보를 전송하기 전에 항상 사용자의 동의를 구합니다.
 collection-privacy-notice = 개인정보처리방침
 collection-health-report-telemetry-disabled = { -vendor-short-name }에서 더 이상 기술 및 상호 작용 데이터를 캡처할 수 없습니다. 모든 과거 데이터는 30일 이내에 삭제됩니다.
 collection-health-report-telemetry-disabled-link = 더 알아보기
 collection-health-report =
-    .label = { -brand-short-name }가 기술과 상호 작용 정보를 { -vendor-short-name }에 전송하도록 허용
+    .label = { -brand-short-name }가 기술 및 상호 작용 데이터를 { -vendor-short-name }에 전송하도록 허용
     .accesskey = r
 collection-health-report-link = 더 알아보기
 collection-studies =
     .label = { -brand-short-name }가 연구를 설치하고 실행하도록 허용
 collection-studies-link = { -brand-short-name } 연구 보기
 addon-recommendations =
-    .label = { -brand-short-name }가 개인화된 확장 기능 추천을 하도록 허용
+    .label = { -brand-short-name }가 개인화된 확장 기능 추천을 할 수 있도록 허용
 addon-recommendations-link = 더 알아보기
 # This message is displayed above disabled data sharing options in developer builds
 # or builds with no Telemetry support available.

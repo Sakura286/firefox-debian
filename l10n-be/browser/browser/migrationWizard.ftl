@@ -36,6 +36,7 @@ migration-wizard-migrator-display-name-chromium-edge-beta = Microsoft Edge Beta
 migration-wizard-migrator-display-name-edge-legacy = Microsoft Edge старой версіі
 migration-wizard-migrator-display-name-firefox = Firefox
 migration-wizard-migrator-display-name-file-password-csv = Паролі з файла CSV
+migration-wizard-migrator-display-name-file-bookmarks = Закладкі з файла HTML
 migration-wizard-migrator-display-name-ie = Microsoft Internet Explorer
 migration-wizard-migrator-display-name-opera = Opera
 migration-wizard-migrator-display-name-opera-gx = Opera GX
@@ -59,6 +60,9 @@ migration-logins-and-passwords-option-label = Захаваныя лагіны і
 migration-history-option-label = Гісторыя аглядання
 migration-form-autofill-option-label = Звесткі аўтазапаўнення формаў
 migration-payment-methods-option-label = Спосабы аплаты
+migration-cookies-option-label = Кукі
+migration-session-option-label = Вокны і карткі
+migration-otherdata-option-label = Іншыя дадзеныя
 migration-passwords-from-file-progress-header = Імпарт файла пароляў
 migration-passwords-from-file-success-header = Паролі паспяхова імпартаваны
 migration-passwords-from-file = Праверка файла на наяўнасць пароляў
@@ -100,6 +104,32 @@ migration-wizard-progress-success-updated-passwords =
         [one] { $updatedEntries } абноўлены
         [few] { $updatedEntries } абноўлены
        *[many] { $updatedEntries } абноўлена
+    }
+migration-bookmarks-from-file-picker-title = Імпарт файла закладак
+migration-bookmarks-from-file-progress-header = Імпарт закладак
+migration-bookmarks-from-file = Закладкі
+migration-bookmarks-from-file-success-header = Закладкі паспяхова імпартаваны
+migration-bookmarks-from-file-no-valid-data = Файл не змяшчае дадзеных закладак. Выберыце іншы файл.
+# A description for the .html file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-html-filter-title =
+    { PLATFORM() ->
+        [macos] Дакумент HTML
+       *[other] Файл HTML
+    }
+# A description for the .json file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-json-filter-title = Файл JSON
+# Shown in the migration wizard after importing bookmarks from a file
+# has completed.
+#
+# Variables:
+#  $newEntries (Number): the number of imported bookmarks.
+migration-wizard-progress-success-new-bookmarks =
+    { $newEntries ->
+        [one] { $newEntries } закладка
+        [few] { $newEntries } закладкі
+       *[many] { $newEntries } закладак
     }
 migration-import-button-label = Імпартаваць
 migration-choose-to-import-from-file-button-label = Імпартаваць з файла
@@ -202,4 +232,3 @@ migration-wizard-progress-success-payment-methods =
 migration-wizard-safari-permissions-sub-header = Каб імпартаваць закладкі Safari і гісторыю аглядання:
 migration-wizard-safari-instructions-continue = Выберыце «Працягнуць»
 migration-wizard-safari-instructions-folder = Вылучыце ў спісе папку Safari і абярыце «Адкрыць»
-migration-wizard-safari-select-button = Выбраць файл

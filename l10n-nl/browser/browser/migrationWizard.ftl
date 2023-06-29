@@ -36,6 +36,7 @@ migration-wizard-migrator-display-name-chromium-edge-beta = Microsoft Edge Beta
 migration-wizard-migrator-display-name-edge-legacy = Microsoft Edge Legacy
 migration-wizard-migrator-display-name-firefox = Firefox
 migration-wizard-migrator-display-name-file-password-csv = Wachtwoorden uit CSV-bestand
+migration-wizard-migrator-display-name-file-bookmarks = Bladwijzers uit HTML-bestand
 migration-wizard-migrator-display-name-ie = Microsoft Internet Explorer
 migration-wizard-migrator-display-name-opera = Opera
 migration-wizard-migrator-display-name-opera-gx = Opera GX
@@ -58,6 +59,10 @@ migration-favorites-option-label = Favorieten
 migration-logins-and-passwords-option-label = Opgeslagen aanmeldingen en wachtwoorden
 migration-history-option-label = Navigatiegeschiedenis
 migration-form-autofill-option-label = Gegevens voor automatisch invullen van formulieren
+migration-payment-methods-option-label = Betalingsmethoden
+migration-cookies-option-label = Cookies
+migration-session-option-label = Vensters en tabbladen
+migration-otherdata-option-label = Andere gegevens
 migration-passwords-from-file-progress-header = Wachtwoordenbestand importeren
 migration-passwords-from-file-success-header = Wachtwoorden met succes geïmporteerd
 migration-passwords-from-file = Bestand wordt gecontroleerd op wachtwoorden
@@ -98,6 +103,31 @@ migration-wizard-progress-success-updated-passwords =
         [one] { $updatedEntries } bijgewerkt
        *[other] { $updatedEntries } bijgewerkt
     }
+migration-bookmarks-from-file-picker-title = Bladwijzerbestand importeren
+migration-bookmarks-from-file-progress-header = Bladwijzers importeren
+migration-bookmarks-from-file = Bladwijzers
+migration-bookmarks-from-file-success-header = Bladwijzers met succes geïmporteerd
+migration-bookmarks-from-file-no-valid-data = Het bestand bevat geen bladwijzergegevens. Kies een ander bestand.
+# A description for the .html file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-html-filter-title =
+    { PLATFORM() ->
+        [macos] HTML-document
+       *[other] HTML-bestand
+    }
+# A description for the .json file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-json-filter-title = JSON-bestand
+# Shown in the migration wizard after importing bookmarks from a file
+# has completed.
+#
+# Variables:
+#  $newEntries (Number): the number of imported bookmarks.
+migration-wizard-progress-success-new-bookmarks =
+    { $newEntries ->
+        [one] { $newEntries } bladwijzer
+       *[other] { $newEntries } bladwijzers
+    }
 migration-import-button-label = Importeren
 migration-choose-to-import-from-file-button-label = Uit bestand importeren
 migration-import-from-file-button-label = Bestand selecteren
@@ -120,6 +150,7 @@ migration-list-favorites-label = favorieten
 migration-list-password-label = wachtwoorden
 migration-list-history-label = geschiedenis
 migration-list-autofill-label = gegevens automatisch invullen
+migration-list-payment-methods-label = betalingsmethoden
 
 ##
 
@@ -180,7 +211,16 @@ migration-wizard-progress-success-history =
        *[other] Van de afgelopen { $maxAgeInDays } dagen
     }
 migration-wizard-progress-success-formdata = Formuliergeschiedenis
+# Shown in the migration wizard after importing payment methods from another
+# browser has completed.
+#
+# Variables:
+#  $quantity (Number): the number of successfully imported payment methods
+migration-wizard-progress-success-payment-methods =
+    { $quantity ->
+        [one] { $quantity } betalingsmethode
+       *[other] { $quantity } betalingsmethoden
+    }
 migration-wizard-safari-permissions-sub-header = Safari-bladwijzers en navigatiegeschiedenis importeren:
 migration-wizard-safari-instructions-continue = Selecteer ‘Doorgaan’
 migration-wizard-safari-instructions-folder = Selecteer de map Safari in de lijst en kies ‘Openen’
-migration-wizard-safari-select-button = Bestand selecteren

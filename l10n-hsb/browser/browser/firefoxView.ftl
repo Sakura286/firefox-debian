@@ -81,19 +81,46 @@ firefoxview-collapse-button-show =
     .title = Lisćinu pokazać
 firefoxview-collapse-button-hide =
     .title = Lisćinu schować
-firefoxview-overview-navigation = Njedawno wopytane
+firefoxview-overview-nav = Njedawno wopytane
+    .title = Njedawno wopytane
 
 ## History in this context refers to browser history
 
-firefoxview-history-navigation = Historija
+firefoxview-history-nav = Historija
+    .title = Historija
 firefoxview-history-header = Historija
 
 ## Open Tabs in this context refers to all open tabs in the browser
 
-firefoxview-opentabs-navigation = Wočinjene rajtarki
+firefoxview-opentabs-nav = Wočinjene rajtarki
+    .title = Wočinjene rajtarki
 firefoxview-opentabs-header = Wočinjene rajtarki
+
+## Recently closed tabs in this context refers to recently closed tabs from all windows
+
+firefoxview-recently-closed-nav = Runje začinjene rajtarki
+    .title = Runje začinjene rajtarki
+firefoxview-recently-closed-header = Runje začinjene rajtarki
+
+## Tabs from other devices refers in this context refers to synced tabs from other devices
+
+firefoxview-synced-tabs-nav = Rajtarki z druhich gratow
+    .title = Rajtarki z druhich gratow
+firefoxview-synced-tabs-header = Rajtarki z druhich gratow
 
 ##
 
 # Used for a link in collapsible cards, in the 'Recent browsing' page of Firefox View
 firefoxview-view-all-link = Wšě pokazać
+# Variables:
+#   $winID (Number) - The index of the owner window for this set of tabs
+firefoxview-opentabs-window-header =
+    .title = Wokno { $winID }
+# Variables:
+#   $winID (Number) - The index of the owner window (which is currently focused) for this set of tabs
+firefoxview-opentabs-current-window-header =
+    .title = Wokno { $winID } (aktualne)
+firefoxview-opentabs-focus-tab =
+    .title = K tutomu rajtarkej přeńć
+firefoxview-show-more = Wjace pokazać
+firefoxview-show-less = Mjenje pokazać

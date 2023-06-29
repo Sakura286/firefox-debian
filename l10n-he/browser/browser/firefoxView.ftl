@@ -74,19 +74,46 @@ firefoxview-collapse-button-show =
     .title = הצגת רשימה
 firefoxview-collapse-button-hide =
     .title = הסתרת רשימה
-firefoxview-overview-navigation = גלישה אחרונה
+firefoxview-overview-nav = גלישה אחרונה
+    .title = גלישה אחרונה
 
 ## History in this context refers to browser history
 
-firefoxview-history-navigation = היסטוריה
+firefoxview-history-nav = היסטוריה
+    .title = היסטוריה
 firefoxview-history-header = היסטוריה
 
 ## Open Tabs in this context refers to all open tabs in the browser
 
-firefoxview-opentabs-navigation = לשוניות פתוחות
+firefoxview-opentabs-nav = לשוניות פתוחות
+    .title = לשוניות פתוחות
 firefoxview-opentabs-header = לשוניות פתוחות
+
+## Recently closed tabs in this context refers to recently closed tabs from all windows
+
+firefoxview-recently-closed-nav = לשוניות שנסגרו לאחרונה
+    .title = לשוניות שנסגרו לאחרונה
+firefoxview-recently-closed-header = לשוניות שנסגרו לאחרונה
+
+## Tabs from other devices refers in this context refers to synced tabs from other devices
+
+firefoxview-synced-tabs-nav = לשוניות ממכשירים אחרים
+    .title = לשוניות ממכשירים אחרים
+firefoxview-synced-tabs-header = לשוניות ממכשירים אחרים
 
 ##
 
 # Used for a link in collapsible cards, in the 'Recent browsing' page of Firefox View
 firefoxview-view-all-link = הצגת הכל
+# Variables:
+#   $winID (Number) - The index of the owner window for this set of tabs
+firefoxview-opentabs-window-header =
+    .title = חלון { $winID }
+# Variables:
+#   $winID (Number) - The index of the owner window (which is currently focused) for this set of tabs
+firefoxview-opentabs-current-window-header =
+    .title = חלון { $winID } (נוכחי)
+firefoxview-opentabs-focus-tab =
+    .title = מעבר ללשונית זו
+firefoxview-show-more = להציג יותר
+firefoxview-show-less = להציג פחות

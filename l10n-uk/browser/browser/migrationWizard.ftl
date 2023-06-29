@@ -36,6 +36,7 @@ migration-wizard-migrator-display-name-chromium-edge-beta = Microsoft Edge Beta
 migration-wizard-migrator-display-name-edge-legacy = Microsoft Edge (застарілий)
 migration-wizard-migrator-display-name-firefox = Firefox
 migration-wizard-migrator-display-name-file-password-csv = Паролі з файлу CSV
+migration-wizard-migrator-display-name-file-bookmarks = Закладки з файлу HTML
 migration-wizard-migrator-display-name-ie = Microsoft Internet Explorer
 migration-wizard-migrator-display-name-opera = Opera
 migration-wizard-migrator-display-name-opera-gx = Opera GX
@@ -58,6 +59,10 @@ migration-favorites-option-label = Обране
 migration-logins-and-passwords-option-label = Збережені паролі
 migration-history-option-label = Історія перегляду
 migration-form-autofill-option-label = Дані автозаповнення форм
+migration-payment-methods-option-label = Способи оплати
+migration-cookies-option-label = Куки
+migration-session-option-label = Вікна та вкладки
+migration-otherdata-option-label = Інші дані
 migration-passwords-from-file-progress-header = Імпортувати паролі з файлу
 migration-passwords-from-file-success-header = Паролі успішно імпортовано
 migration-passwords-from-file = Перевірка файлу на наявність паролів
@@ -100,6 +105,32 @@ migration-wizard-progress-success-updated-passwords =
         [few] Оновлено { $updatedEntries }
        *[many] Оновлено { $updatedEntries }
     }
+migration-bookmarks-from-file-picker-title = Імпортувати файл закладок
+migration-bookmarks-from-file-progress-header = Імпортування закладок
+migration-bookmarks-from-file = Закладки
+migration-bookmarks-from-file-success-header = Закладки успішно імпортовано
+migration-bookmarks-from-file-no-valid-data = Файл не містить даних закладок. Виберіть інший файл.
+# A description for the .html file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-html-filter-title =
+    { PLATFORM() ->
+        [macos] HTML-документ
+       *[other] HTML-файл
+    }
+# A description for the .json file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-json-filter-title = Файл JSON
+# Shown in the migration wizard after importing bookmarks from a file
+# has completed.
+#
+# Variables:
+#  $newEntries (Number): the number of imported bookmarks.
+migration-wizard-progress-success-new-bookmarks =
+    { $newEntries ->
+        [one] { $newEntries } закладка
+        [few] { $newEntries } закладки
+       *[many] { $newEntries } закладок
+    }
 migration-import-button-label = Імпорт
 migration-choose-to-import-from-file-button-label = Імпортувати з файлу
 migration-import-from-file-button-label = Вибрати файл
@@ -122,6 +153,7 @@ migration-list-favorites-label = обране
 migration-list-password-label = паролі
 migration-list-history-label = історія
 migration-list-autofill-label = дані автозаповнення
+migration-list-payment-methods-label = способи оплати
 
 ##
 
@@ -186,7 +218,17 @@ migration-wizard-progress-success-history =
        *[many] За останні { $maxAgeInDays } днів
     }
 migration-wizard-progress-success-formdata = Історія форм
+# Shown in the migration wizard after importing payment methods from another
+# browser has completed.
+#
+# Variables:
+#  $quantity (Number): the number of successfully imported payment methods
+migration-wizard-progress-success-payment-methods =
+    { $quantity ->
+        [one] { $quantity } спосіб оплати
+        [few] { $quantity } способи оплати
+       *[many] { $quantity } способів оплати
+    }
 migration-wizard-safari-permissions-sub-header = Щоб імпортувати закладки з Safari та історію перегляду:
 migration-wizard-safari-instructions-continue = Виберіть “Продовжити”
 migration-wizard-safari-instructions-folder = Виберіть теку Safari у списку та виберіть “Відкрити”
-migration-wizard-safari-select-button = Вибрати файл

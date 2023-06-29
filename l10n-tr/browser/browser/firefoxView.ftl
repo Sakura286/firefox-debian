@@ -81,19 +81,46 @@ firefoxview-collapse-button-show =
     .title = Listeyi göster
 firefoxview-collapse-button-hide =
     .title = Listeyi gizle
-firefoxview-overview-navigation = Son bakılanlar
+firefoxview-overview-nav = Son bakılanlar
+    .title = Son bakılanlar
 
 ## History in this context refers to browser history
 
-firefoxview-history-navigation = Geçmiş
+firefoxview-history-nav = Geçmiş
+    .title = Geçmiş
 firefoxview-history-header = Geçmiş
 
 ## Open Tabs in this context refers to all open tabs in the browser
 
-firefoxview-opentabs-navigation = Açık sekmeler
+firefoxview-opentabs-nav = Açık sekmeler
+    .title = Açık sekmeler
 firefoxview-opentabs-header = Açık sekmeler
+
+## Recently closed tabs in this context refers to recently closed tabs from all windows
+
+firefoxview-recently-closed-nav = Son kapatılan sekmeler
+    .title = Son kapatılan sekmeler
+firefoxview-recently-closed-header = Son kapatılan sekmeler
+
+## Tabs from other devices refers in this context refers to synced tabs from other devices
+
+firefoxview-synced-tabs-nav = Diğer cihazlardaki sekmeler
+    .title = Diğer cihazlardaki sekmeler
+firefoxview-synced-tabs-header = Diğer cihazlardaki sekmeler
 
 ##
 
 # Used for a link in collapsible cards, in the 'Recent browsing' page of Firefox View
 firefoxview-view-all-link = Tümünü göster
+# Variables:
+#   $winID (Number) - The index of the owner window for this set of tabs
+firefoxview-opentabs-window-header =
+    .title = Pencere { $winID }
+# Variables:
+#   $winID (Number) - The index of the owner window (which is currently focused) for this set of tabs
+firefoxview-opentabs-current-window-header =
+    .title = Pencere { $winID } (Geçerli)
+firefoxview-opentabs-focus-tab =
+    .title = Bu sekmeye geç
+firefoxview-show-more = Daha fazla göster
+firefoxview-show-less = Daha az göster

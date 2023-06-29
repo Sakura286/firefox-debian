@@ -39,7 +39,7 @@
 
 <!ENTITY openPortalLoginPage.label2 "ජාල පිවිසුම් පිටුව අරින්න">
 
-<!ENTITY malformedURI.pageTitle "වැරදි ඒ.ස.නි.">
+<!ENTITY malformedURI.pageTitle "ඒ.ස.නි. වැරදිය">
 
 <!ENTITY netInterrupt.longDesc "&sharedLongDesc;">
 
@@ -92,7 +92,7 @@
 
 <!ENTITY nssFailure2.longDesc2 "
 <ul>
-  <li>ලැබුණු දත්තවල සත්‍යතාව තහවුරු කිරීමට නොහැකි නිසා ඔබ දැකීමට උත්සාහ කරන පිටුව පෙන්වීමට නොහැකිය.</li>
+  <li>ලැබුණු දත්ත සත්‍යාපනය කිරීමට නොහැකි නිසා ඔබ දැකීමට උත්සාහ කරන පිටුව පෙන්වීමට නොහැකිය.</li>
   <li>දේශීය සේවාවක් නම් මෙම ගැටළුව අඩවියෙහි හිමිකරුවන්ට දන්වන්න.</li>
 </ul>
 ">

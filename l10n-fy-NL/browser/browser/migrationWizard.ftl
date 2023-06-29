@@ -36,6 +36,7 @@ migration-wizard-migrator-display-name-chromium-edge-beta = Microsoft Edge Beta
 migration-wizard-migrator-display-name-edge-legacy = Microsoft Edge Legacy
 migration-wizard-migrator-display-name-firefox = Firefox
 migration-wizard-migrator-display-name-file-password-csv = Wachtwurden út CSV-bestân
+migration-wizard-migrator-display-name-file-bookmarks = Blêdwizers út HTML-bestân
 migration-wizard-migrator-display-name-ie = Microsoft Internet Explorer
 migration-wizard-migrator-display-name-opera = Opera
 migration-wizard-migrator-display-name-opera-gx = Opera GX
@@ -58,6 +59,10 @@ migration-favorites-option-label = Favoriten
 migration-logins-and-passwords-option-label = Bewarre oanmeldingen en wachtwurden
 migration-history-option-label = Navigaasjeskiednis
 migration-form-autofill-option-label = Gegevens foar automatysk ynfoljen fan formulieren
+migration-payment-methods-option-label = Betellingsmetoaden
+migration-cookies-option-label = Cookies
+migration-session-option-label = Finsters en ljepblêden
+migration-otherdata-option-label = Oare gegevens
 migration-passwords-from-file-progress-header = Wachtwurden ymportearje
 migration-passwords-from-file-success-header = Wachtwurden mei sukses ymportearre
 migration-passwords-from-file = Bestân wurdt kontrolearre op wachtwurden
@@ -98,6 +103,31 @@ migration-wizard-progress-success-updated-passwords =
         [one] { $updatedEntries } bywurke
        *[other] { $updatedEntries } bywurke
     }
+migration-bookmarks-from-file-picker-title = Blêdwizerbestân ymportearje
+migration-bookmarks-from-file-progress-header = Blêdwizers ymportearje
+migration-bookmarks-from-file = Blêdwizers
+migration-bookmarks-from-file-success-header = Blêdwizers mei sukses ymportearre
+migration-bookmarks-from-file-no-valid-data = It bestân befettet gjin blêdwizergegevens. Kies in oar bestân.
+# A description for the .html file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-html-filter-title =
+    { PLATFORM() ->
+        [macos] HTML-dokumint
+       *[other] HTML-bestân
+    }
+# A description for the .json file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-json-filter-title = JSON-bestân
+# Shown in the migration wizard after importing bookmarks from a file
+# has completed.
+#
+# Variables:
+#  $newEntries (Number): the number of imported bookmarks.
+migration-wizard-progress-success-new-bookmarks =
+    { $newEntries ->
+        [one] { $newEntries } blêdwizer
+       *[other] { $newEntries } blêdwizers
+    }
 migration-import-button-label = Ymportearje
 migration-choose-to-import-from-file-button-label = Ut bestân ymportearje
 migration-import-from-file-button-label = Bestân selektearje
@@ -120,6 +150,7 @@ migration-list-favorites-label = favoriten
 migration-list-password-label = wachtwurden
 migration-list-history-label = skiednis
 migration-list-autofill-label = gegevens automatysk ynfolje
+migration-list-payment-methods-label = betellingsmetoaden
 
 ##
 
@@ -180,7 +211,16 @@ migration-wizard-progress-success-history =
        *[other] Fan de lêste { $maxAgeInDays } dagen
     }
 migration-wizard-progress-success-formdata = Formulierskiednis
+# Shown in the migration wizard after importing payment methods from another
+# browser has completed.
+#
+# Variables:
+#  $quantity (Number): the number of successfully imported payment methods
+migration-wizard-progress-success-payment-methods =
+    { $quantity ->
+        [one] { $quantity } betellingsmetoade
+       *[other] { $quantity } betellingsmetoaden
+    }
 migration-wizard-safari-permissions-sub-header = Safari-blêdwizers en navigaasjeskiednis ymportearje:
 migration-wizard-safari-instructions-continue = Selektearje ‘Trochgean’
 migration-wizard-safari-instructions-folder = Selektearje de map Safari yn de list en kies ‘Iepenje’
-migration-wizard-safari-select-button = Bestân selektearje

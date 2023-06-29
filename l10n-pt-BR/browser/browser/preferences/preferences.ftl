@@ -132,7 +132,7 @@ startup-restore-warn-on-quit =
 disable-extension =
     .label = Desativar extensão
 preferences-data-migration-header = Importar dados de navegador
-preferences-data-migration-description = Importe favoritos, senhas, histórico e dados de preenchimento automático para o { -brand-short-name }.
+preferences-data-migration-description = Importar favoritos, senhas, histórico e dados de preenchimento automático para o { -brand-short-name }.
 preferences-data-migration-button =
     .label = Importar dados
     .accesskey = m
@@ -746,6 +746,11 @@ prefs-sync-now =
     .labelnotsyncing = Sincronizar agora
     .accesskeynotsyncing = n
     .labelsyncing = Sincronizando…
+prefs-sync-now-button =
+    .label = Sincronizar agora
+    .accesskey = n
+prefs-syncing-button =
+    .label = Sincronizando…
 
 ## The list of things currently syncing.
 

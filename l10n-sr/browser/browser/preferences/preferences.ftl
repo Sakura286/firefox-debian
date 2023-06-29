@@ -71,11 +71,11 @@ close-button =
 feature-enable-requires-restart = { -brand-short-name } се мора поново покренути да би се омогућила ова функционалност.
 feature-disable-requires-restart = { -brand-short-name } се мора поново покренути да би се онемогућила ова функционалност.
 should-restart-title =
-    Рестартовање { -brand-short-name.gender ->
-        [masculine] { -brand-short-name(case: "gen") }
-        [feminine] { -brand-short-name(case: "gen") }
-        [neuter] { -brand-short-name(case: "gen") }
-       *[other] програма { -brand-short-name }
+    { -brand-short-name.gender ->
+        [masculine] Поново покрени { -brand-short-name(case: "gen") }
+        [feminine] Поново покрени { -brand-short-name(case: "gen") }
+        [neuter] Поново покрени { -brand-short-name(case: "gen") }
+       *[other] Поново покрени програм { -brand-short-name }
     }
 should-restart-ok =
     { -brand-short-name.gender ->
@@ -803,6 +803,11 @@ prefs-sync-now =
     .labelnotsyncing = Синхронизуј
     .accesskeynotsyncing = С
     .labelsyncing = Синхронизовање…
+prefs-sync-now-button =
+    .label = Синхронизуј
+    .accesskey = С
+prefs-syncing-button =
+    .label = Синхронизовање…
 
 ## The list of things currently syncing.
 
@@ -885,10 +890,10 @@ sync-connect-another-device = Повежи други уређај
 ## These strings are shown in a desktop notification after the
 ## user requests we resend a verification email.
 
-sync-verification-sent-title = Верификација је послата
+sync-verification-sent-title = Потврда је послата
 # Variables:
 #   $email (String): Email address of user's Firefox account.
-sync-verification-sent-body = Потврдна веза је послат на { $email }.
+sync-verification-sent-body = Веза за потврду је послана на { $email }.
 sync-verification-not-sent-title = Не могу да пошаљем потврду
 sync-verification-not-sent-body = Не можемо да пошаљемо е-пошту за потврду, покушајте касније.
 
@@ -917,6 +922,8 @@ forms-breach-alerts =
 forms-breach-alerts-learn-more-link = Сазнајте више
 relay-integration =
     .label = Омогућите { -relay-brand-name } у вашем { -brand-short-name } управљачу лозинкама
+preferences-relay-integration-checkbox =
+    .label = Предложите { -relay-brand-name } маске за е-пошту да заштитите своју адресу е-поште
 relay-integration-learn-more-link = Сазнајте више
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =

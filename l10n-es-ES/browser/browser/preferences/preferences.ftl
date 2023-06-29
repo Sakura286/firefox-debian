@@ -746,6 +746,11 @@ prefs-sync-now =
     .labelnotsyncing = Sincronizar ahora
     .accesskeynotsyncing = N
     .labelsyncing = Sincronizando…
+prefs-sync-now-button =
+    .label = Sincronizar ahora
+    .accesskey = N
+prefs-syncing-button =
+    .label = Sincronizando…
 
 ## The list of things currently syncing.
 
@@ -860,6 +865,8 @@ forms-breach-alerts =
 forms-breach-alerts-learn-more-link = Saber más
 relay-integration =
     .label = Active { -relay-brand-name } en el administrador de contraseñas de { -brand-short-name }
+preferences-relay-integration-checkbox =
+    .label = Sugerir alias de correo electrónico { -relay-brand-name } para proteger su dirección de correo electrónico
 relay-integration-learn-more-link = Saber más
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =

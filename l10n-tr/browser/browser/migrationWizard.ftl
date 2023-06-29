@@ -36,6 +36,7 @@ migration-wizard-migrator-display-name-chromium-edge-beta = Microsoft Edge Beta
 migration-wizard-migrator-display-name-edge-legacy = Microsoft Edge (Eski Sürüm)
 migration-wizard-migrator-display-name-firefox = Firefox
 migration-wizard-migrator-display-name-file-password-csv = CSV dosyasındaki parolalar
+migration-wizard-migrator-display-name-file-bookmarks = HTML dosyasından yer imleri
 migration-wizard-migrator-display-name-ie = Microsoft Internet Explorer
 migration-wizard-migrator-display-name-opera = Opera
 migration-wizard-migrator-display-name-opera-gx = Opera GX
@@ -59,6 +60,9 @@ migration-logins-and-passwords-option-label = Kayıtlı hesaplar ve parolalar
 migration-history-option-label = Gezinti geçmişi
 migration-form-autofill-option-label = Otomatik form doldurma verileri
 migration-payment-methods-option-label = Ödeme yöntemleri
+migration-cookies-option-label = Çerezler
+migration-session-option-label = Pencereler ve sekmeler
+migration-otherdata-option-label = Diğer veriler
 migration-passwords-from-file-progress-header = Parola dosyasını içe aktar
 migration-passwords-from-file-success-header = Parolalar başarıyla içe aktarıldı
 migration-passwords-from-file = Dosyadaki parolalar kontrol ediliyor
@@ -98,6 +102,31 @@ migration-wizard-progress-success-updated-passwords =
     { $updatedEntries ->
         [one] { $updatedEntries } parola güncellendi
        *[other] { $updatedEntries } parola güncellendi
+    }
+migration-bookmarks-from-file-picker-title = Yer İmi Dosyasını İçe Aktar
+migration-bookmarks-from-file-progress-header = Yer imleri içe aktarılıyor
+migration-bookmarks-from-file = Yer imleri
+migration-bookmarks-from-file-success-header = Yer imleri başarıyla içe aktarıldı
+migration-bookmarks-from-file-no-valid-data = Bu dosya hiç yer imi verisi içermiyor. Başka bir dosya seçin.
+# A description for the .html file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-html-filter-title =
+    { PLATFORM() ->
+        [macos] HTML belgesi
+       *[other] HTML dosyası
+    }
+# A description for the .json file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-json-filter-title = JSON dosyası
+# Shown in the migration wizard after importing bookmarks from a file
+# has completed.
+#
+# Variables:
+#  $newEntries (Number): the number of imported bookmarks.
+migration-wizard-progress-success-new-bookmarks =
+    { $newEntries ->
+        [one] { $newEntries } yer imi
+       *[other] { $newEntries } yer imi
     }
 migration-import-button-label = İçe aktar
 migration-choose-to-import-from-file-button-label = Dosyadan içe aktar
@@ -195,4 +224,3 @@ migration-wizard-progress-success-payment-methods =
 migration-wizard-safari-permissions-sub-header = Safari yer işaretlerini ve gezinti geçmişini içe aktarmak için:
 migration-wizard-safari-instructions-continue = “Devam Et”i seçin
 migration-wizard-safari-instructions-folder = Listeden Safari klasörünü seçip “Aç”ı seçin
-migration-wizard-safari-select-button = Dosya seç

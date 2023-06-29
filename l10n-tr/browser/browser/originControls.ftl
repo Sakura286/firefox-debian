@@ -10,6 +10,8 @@
 
 origin-controls-no-access =
     .label = Uzantı verileri okuyamaz ve değiştiremez
+origin-controls-quarantined =
+    .label = Uzantının verileri okumasına ve değiştirmesine izin verilmiyor
 origin-controls-options =
     .label = Uzantı şu verileri okuyabilir ve değiştirebilir:
 origin-controls-option-all-domains =
@@ -27,6 +29,7 @@ origin-controls-option-always-on =
 ## messages. They currently appear in the unified extensions panel.
 
 origin-controls-state-no-access = Bu sitedeki verileri okuyamaz ve değiştiremez
+origin-controls-state-quarantined = { -vendor-short-name } bu sitede izin vermiyor
 origin-controls-state-always-on = Bu sitedeki verileri her zaman okuyabilir ve değiştirebilir
 origin-controls-state-when-clicked = Verileri okumak ve değiştirmek için izin gerekli
 origin-controls-state-hover-run-visit-only = Yalnızca bu ziyaret boyunca çalıştır
@@ -48,3 +51,10 @@ origin-controls-toolbar-button-permission-needed =
     .tooltiptext =
         { $extensionTitle }
         İzin gerekli
+# Extension's toolbar button when quarantined.
+# Note that the new line is intentionally part of the tooltip.
+origin-controls-toolbar-button-quarantined =
+    .label = { $extensionTitle }
+    .tooltiptext =
+        { $extensionTitle }
+        Bu sitede { -vendor-short-name } tarafından izin verilmiyor

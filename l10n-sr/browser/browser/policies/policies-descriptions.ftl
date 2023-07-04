@@ -96,7 +96,7 @@ policy-NetworkPrediction = Омогући или онемогући предви
 policy-NewTabPage = Омогућава или онемогућава страницу нове картице.
 policy-NoDefaultBookmarks = Онемогући стварање подразумеваних белешки упакованих уз програм { -brand-short-name } и стварање паметних белешки (најчешће посећене, недавне ознаке). Напомена: ова полиса је делотворна само ако се искористи пре првог покретања профила.
 policy-OfferToSaveLogins = Наметни подешавање да би дозволили програму { -brand-short-name } да понуди чување пријава и лозинки. Дозвољене вредности су тачно или нетачно.
-policy-OfferToSaveLoginsDefault = Дефинишите да ли би, подразумевано, { -brand-short-name } требало да нуди чување пријава и лозинки. И истинске и лажне вредности су прихваћене.
+policy-OfferToSaveLoginsDefault = Дефинишите да ли би, подразумевано, { -brand-short-name } требало да нуди чување пријава и лозинки. И истинске и лажне вредности се прихватају.
 policy-OverrideFirstRunPage = Премости подешавање странице првог покретања. Испразните ову полису уколико желите да онемогућите страницу за прво покретање програма.
 policy-OverridePostUpdatePage = Премости страницу „Шта је ново“ која се појављује након ажурирања. Испразните ову полису уколико желите да онемогућите ову страницу након ажурирања.
 policy-PasswordManagerEnabled = Омогућите снимање лозинки у менаџеру лозинки.
@@ -114,8 +114,8 @@ policy-SanitizeOnShutdown2 = Очистити навигационе подат�
 policy-SearchBar = Подеси подразумевано место приказа траке за претраживање. Кориснику је и даље дозвољено прилагођавање.
 policy-SearchEngines = Подеси поставке претраживача. Ова полиса је доступна само у издањима са продуженом подршком (ткз. ESR издања).
 policy-SearchSuggestEnabled = Омогућите или онемогућите предлоге за претрагу.
-# For more information, see https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS/PKCS11/Module_Installation
-policy-SecurityDevices = Инсталирај PKCS #11 модуле.
+# For more information, see https://wikipedia.org/wiki/PKCS_11
+policy-SecurityDevices2 = Додај или избриши PKCS #11 модуле.
 policy-ShowHomeButton = Приказује дугме „Почетна” на траци са алаткама.
 policy-SSLVersionMax = Поставља максималну верзију SSL-a.
 policy-SSLVersionMin = Поставља минималну верзију SSL-a.

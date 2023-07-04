@@ -81,19 +81,46 @@ firefoxview-collapse-button-show =
     .title = Намоиш додани рӯйхат
 firefoxview-collapse-button-hide =
     .title = Пинҳон кардани рӯйхат
-firefoxview-overview-navigation = Тамошокунии охирин
+firefoxview-overview-nav = Тамошокунии охирин
+    .title = Тамошокунии охирин
 
 ## History in this context refers to browser history
 
-firefoxview-history-navigation = Таърих
+firefoxview-history-nav = Таърих
+    .title = Таърих
 firefoxview-history-header = Таърих
 
 ## Open Tabs in this context refers to all open tabs in the browser
 
-firefoxview-opentabs-navigation = Варақаҳои кушодашуда
+firefoxview-opentabs-nav = Варақаҳои кушодашуда
+    .title = Варақаҳои кушодашуда
 firefoxview-opentabs-header = Варақаҳои кушодашуда
+
+## Recently closed tabs in this context refers to recently closed tabs from all windows
+
+firefoxview-recently-closed-nav = Варақаҳои ба наздикӣ пӯшидашуда
+    .title = Варақаҳои ба наздикӣ пӯшидашуда
+firefoxview-recently-closed-header = Варақаҳои ба наздикӣ пӯшидашуда
+
+## Tabs from other devices refers in this context refers to synced tabs from other devices
+
+firefoxview-synced-tabs-nav = Варақаҳо аз дастгоҳҳои дигар
+    .title = Варақаҳо аз дастгоҳҳои дигар
+firefoxview-synced-tabs-header = Варақаҳо аз дастгоҳҳои дигар
 
 ##
 
 # Used for a link in collapsible cards, in the 'Recent browsing' page of Firefox View
 firefoxview-view-all-link = Ҳамаро дидан
+# Variables:
+#   $winID (Number) - The index of the owner window for this set of tabs
+firefoxview-opentabs-window-header =
+    .title = Равзанаи { $winID }
+# Variables:
+#   $winID (Number) - The index of the owner window (which is currently focused) for this set of tabs
+firefoxview-opentabs-current-window-header =
+    .title = Равзанаи { $winID } (Ҷорӣ)
+firefoxview-opentabs-focus-tab =
+    .title = Ба ин варақа гузаштан
+firefoxview-show-more = Бештар нишон диҳед
+firefoxview-show-less = Камтар нишон диҳед

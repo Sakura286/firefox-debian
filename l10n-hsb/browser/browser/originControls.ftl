@@ -10,6 +10,8 @@
 
 origin-controls-no-access =
     .label = Rozšěrjenje njemóže daty čitać a změnić
+origin-controls-quarantined =
+    .label = Rozšěrjenje njesmě daty čitać a změnić
 origin-controls-options =
     .label = Rozšěrjenje móže daty čitać a změnić:
 origin-controls-option-all-domains =
@@ -27,6 +29,7 @@ origin-controls-option-always-on =
 ## messages. They currently appear in the unified extensions panel.
 
 origin-controls-state-no-access = Daty njedadźa so na tutym sydle čitać a změnić
+origin-controls-state-quarantined = Wot { -vendor-short-name } na tutym sydle njedowoleny
 origin-controls-state-always-on = Daty dadźa so přeco na tutym sydle čitać a změnić
 origin-controls-state-when-clicked = Prawo trěbne, zo byšće móhł daty čitać a změnić
 origin-controls-state-hover-run-visit-only = Jenož za tutón wopyt wuwjesć
@@ -48,3 +51,10 @@ origin-controls-toolbar-button-permission-needed =
     .tooltiptext =
         { $extensionTitle }
         Prawo trěbne
+# Extension's toolbar button when quarantined.
+# Note that the new line is intentionally part of the tooltip.
+origin-controls-toolbar-button-quarantined =
+    .label = { $extensionTitle }
+    .tooltiptext =
+        { $extensionTitle }
+        Wot { -vendor-short-name } na tutym sydle njedowoleny

@@ -235,7 +235,7 @@ preferences-web-appearance-choice-input-dark =
 preferences-web-appearance-override-warning = Fargevala dine overstyrer utsjånaden til nettstaden. <a data-l10n-name="colors-link">Handsam fargar</a>
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
-preferences-web-appearance-footer = Handsam { -brand-short-name }-tema i <a data-l10n-name="themes-link">Tillegg og tema</a>
+preferences-web-appearance-footer = Handsam { -brand-short-name }-tema i <a data-l10n-name="themes-link">Utvidingar og tema</a>
 preferences-colors-header = Fargar
 preferences-colors-description = Overstyr { -brand-short-name } sine standardfargar for tekst, nettsidebakgrunnar og lenker.
 preferences-colors-manage-button =
@@ -746,6 +746,11 @@ prefs-sync-now =
     .labelnotsyncing = Synkroniser no
     .accesskeynotsyncing = n
     .labelsyncing = Synkroniserer…
+prefs-sync-now-button =
+    .label = Synkroniser no
+    .accesskey = n
+prefs-syncing-button =
+    .label = Synkroniserer…
 
 ## The list of things currently syncing.
 
@@ -804,7 +809,7 @@ sync-engine-creditcards =
     .accesskey = K
 sync-engine-addons =
     .label = Tillegg
-    .tooltiptext = Tillegg og tema for Firefox desktop
+    .tooltiptext = Utvidingar og tema for Firefox desktop
     .accesskey = T
 sync-engine-settings =
     .label = Innstillingar
@@ -860,6 +865,8 @@ forms-breach-alerts =
 forms-breach-alerts-learn-more-link = Les meir
 relay-integration =
     .label = Slå på { -relay-brand-name } i passordhandsamaren for { -brand-short-name }
+preferences-relay-integration-checkbox =
+    .label = Foreslå { -relay-brand-name } e-postalias for å beskytte e-postadressa di
 relay-integration-learn-more-link = Les meir
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =

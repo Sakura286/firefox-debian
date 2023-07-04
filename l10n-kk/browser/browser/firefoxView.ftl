@@ -81,19 +81,46 @@ firefoxview-collapse-button-show =
     .title = Тізімді көрсету
 firefoxview-collapse-button-hide =
     .title = Тізімді жасыру
-firefoxview-overview-navigation = Жуырдағы шолу
+firefoxview-overview-nav = Жуырдағы шолу
+    .title = Жуырдағы шолу
 
 ## History in this context refers to browser history
 
-firefoxview-history-navigation = Тарих
+firefoxview-history-nav = Тарих
+    .title = Тарих
 firefoxview-history-header = Тарих
 
 ## Open Tabs in this context refers to all open tabs in the browser
 
-firefoxview-opentabs-navigation = Ашық беттер
+firefoxview-opentabs-nav = Ашық беттер
+    .title = Ашық беттер
 firefoxview-opentabs-header = Ашық беттер
+
+## Recently closed tabs in this context refers to recently closed tabs from all windows
+
+firefoxview-recently-closed-nav = Жақында жабылған беттер
+    .title = Жақында жабылған беттер
+firefoxview-recently-closed-header = Жақында жабылған беттер
+
+## Tabs from other devices refers in this context refers to synced tabs from other devices
+
+firefoxview-synced-tabs-nav = Басқа құрылғылардан беттер
+    .title = Басқа құрылғылардан беттер
+firefoxview-synced-tabs-header = Басқа құрылғылардан беттер
 
 ##
 
 # Used for a link in collapsible cards, in the 'Recent browsing' page of Firefox View
 firefoxview-view-all-link = Барлығын қарау
+# Variables:
+#   $winID (Number) - The index of the owner window for this set of tabs
+firefoxview-opentabs-window-header =
+    .title = Терезе { $winID }
+# Variables:
+#   $winID (Number) - The index of the owner window (which is currently focused) for this set of tabs
+firefoxview-opentabs-current-window-header =
+    .title = Терезе { $winID } (Ағымдағы)
+firefoxview-opentabs-focus-tab =
+    .title = Бұл бетке ауысу
+firefoxview-show-more = Көбірек көрсету
+firefoxview-show-less = Азырақ көрсету

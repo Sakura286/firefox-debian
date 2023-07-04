@@ -36,3 +36,8 @@ unified-extensions-context-menu-move-widget-up =
     .label = Yukarı taşı
 unified-extensions-context-menu-move-widget-down =
     .label = Aşağı taşı
+
+## Notifications
+
+unified-extensions-mb-quarantined-domain-title = Bazı uzantılara izin verilmiyor
+unified-extensions-mb-quarantined-domain-message = Verilerinizi korumak amacıyla, bu sitede yalnızca { -vendor-short-name } onaylı bazı uzantılara izin verilir.

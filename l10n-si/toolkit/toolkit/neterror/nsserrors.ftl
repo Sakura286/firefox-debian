@@ -8,24 +8,13 @@
 # gen_aboutneterror_codes.py . If we end up needing fluent attributes or
 # refactoring them in some way, the script will need updating.
 
-# Variables:
-# $hostname (String) - Hostname of the website with SSL error.
-# $errorMessage (String) - Error message corresponding to the type of error we are experiencing.
-ssl-connection-error = { $hostname } වෙත සම්බන්ධතාවයක් අතරතුර දෝෂයක් සිදු විය. { $errorMessage }
-
-# Variables:
-# $error (string) - NSS error code string that specifies type of cert error. e.g. unknown issuer, invalid cert, etc.
-cert-error-code-prefix = දෝෂ කේතය: { $error }
-
 psmerr-ssl-disabled = SSL කෙටුම්පත අබල නිසා ආරක්‍ෂිතව සම්බන්ධ වීමට නොහැකිය.
 psmerr-ssl2-disabled = අඩවිය මගින් SSL කෙටුම්පතෙහි පරණ, අනාරක්‍ෂිත අනුවාදයක් භාවිතා කරන නිසා ආරක්‍ෂිතව සම්බන්ධ වීමට නොහැකිය.
-
 # This is a multi-line message.
 psmerr-hostreusedissuerandserial =
     ඔබට වලංගු නොවන සහතිකයක් ලැබී ඇත. සේවාදායක පරිපාලක හෝ ලියුම්කරු අමතා ඔවුන්ට පහත තොරතුරු සපයන්න:
     
     සහතික අධිකාරිය විසින් නිකුත් කරන ලද තවත් සහතිකයකට සමාන අනුක්‍රමික අංකයක් ඔබගේ සහතිකයේ අඩංගු වේ. අනන්‍ය අනුක්‍රමික අංකයක් අඩංගු නව සහතිකයක් ගන්න.
-
 ssl-error-no-certificate = සත්‍යාපනය සඳහා අවශ්‍ය සහතිකය හෝ යතුර සොයා ගැනීමට නොහැකි විය.
 ssl-error-bad-client = අනුග්‍රාහකයේ නරක දත්ත සේවාදායකයට සමාසදය වී ඇත.
 ssl-error-bad-server = අනුග්‍රාහකයේ නරක දත්ත සේවාදායකයට සමාසදය වී ඇත.
@@ -34,6 +23,7 @@ ssl-error-unsupported-version = සහාය නොදක්වන ආරක්�
 ssl-error-wrong-certificate = අනුග්‍රාහකය සත්‍යාපනයට අසමත් විය: ප්‍රධාන දත්ත ගබඩාවේ පෞද්ගලික යතුර සහතික දත්ත ගබඩාවේ පොදු යතුර සමඟ නොගැළපේ.
 ssl-error-post-warning = හඳුනා නොගත් SSL දෝෂ කේතයකි.
 ssl-error-bad-mac-read = SSL වෙත වැරදි පණිවිඩ සත්‍යාපන කේතයක් සහිත වාර්තාවක් ලැබුණි.
+ssl-error-bad-cert-alert = SSL සමානයට ඔබගේ සහතිකය සත්‍යාපනයට නොහැකිය.
 ssl-error-expired-cert-alert = SSL සමානය ඔබගේ සහතිකය කල් ඉකුත් ලෙස ප්‍රතික්‍ෂේප කෙරිණි.
 ssl-error-ssl-disabled = සබැඳීමට නොහැකිය: SSL අබල කර ඇත.
 ssl-error-fortezza-pqg = සබැඳීමට නොහැකිය: SSL සාමානය වෙනත් ෆෝර්ටෙසා වසමක ඇත.
@@ -57,7 +47,7 @@ ssl-error-rx-unknown-handshake = නොදන්නා පණිවිඩ වර
 ssl-error-rx-unknown-alert = නොදන්නා ඇඟවීම් විස්තරයක් සහිත ඇඟවීම් වාර්තාවක් SSL වෙත ලැබුණි.
 ssl-error-close-notify-alert = SSL සාමානය මෙම සම්බන්ධතාවය වසා ඇත.
 ssl-error-unsupported-cert-alert = ලැබුණු වර්ගයේ සහතික සඳහා SSL සාමානය සහාය නොදක්වයි.
-ssl-error-sign-hashes-failure = ඔබගේ සහතිකය තහවුරු කිරීමට අවශ්‍ය දත්ත අංකිතව අත්සන් කළ නොහැකිය.
+ssl-error-sign-hashes-failure = ඔබගේ සහතිකය සත්‍යාපනයට අවශ්‍ය දත්ත අංකිතව අත්සන් කිරීමට නොහැකිය.
 ssl-error-mac-computation-failure = මා.ප්‍ර.පා. ආගණනයට අසමත් විය.
 ssl-error-session-key-gen-failure = SSL වාරය සඳහා වාර යතුරු උත්පාදනයට සේවාදායකය අසමත් විය.
 ssl-error-handshake-not-completed = වත්මන් අතට අත දීම සම්පූර්ණ වන තුරු තවත් SSL අතට අත දීමක් ඇරඹීමට නොහැකිය.
@@ -82,7 +72,7 @@ ssl-error-feature-not-supported-for-servers = සේවාදායක සඳහ
 ssl-error-feature-not-supported-for-clients = අනුග්‍රාහක සඳහා SSL විශේෂාංගය සහාය නොදක්වයි.
 ssl-error-invalid-version-range = SSL අනුවාද පරාසය වලංගු නොවේ.
 ssl-error-cipher-disallowed-for-version = SSL සාමානය තෝරාගත් කෙටුම්පත් අනුවාදය සඳහා ඉඩ නොදුන් කේතාංක කට්ටලයක් තෝරා ඇත.
-ssl-error-rx-unexpected-hello-verify-request = අතට අත දෙන ආයුබෝවන් තහවුරු කිරීමේ අනපේක්‍ෂිත පණිවිඩයක් SSL වෙත ලැබුණි.
+ssl-error-rx-unexpected-hello-verify-request = අතට අත දෙන අනපේක්‍ෂිත ආයුබෝවන් සත්‍යාපන පණිවිඩයක් SSL වෙත ලැබුණි.
 ssl-error-feature-not-supported-for-version = කෙටුම්පත් අනුවාදය සඳහා SSL විශේෂාංගය සහාය නොදක්වයි.
 ssl-error-rx-unexpected-cert-status = අතට අත දීමේ සහතික තත්‍වයක අනපේක්‍ෂිත පණිවිඩයක් SSL වෙත ලැබුණි.
 sec-error-bad-data = ආරක්‍ෂණ පුස්තකාලය: නරක දත්ත ලැබුණි.
@@ -118,10 +108,7 @@ sec-error-old-crl = නව CRL දැනට පවතින එකට වඩා 
 sec-error-no-email-cert = සංකේතනය හෝ අත්සන් කර නැත: ඔබට තවමත් වි-තැපැල් සහතිකයක් නැත.
 sec-error-no-recipient-certs-query = සංකේතනය කර නැත: ඔබ සතුව එක් එක් ලබන්නන් සඳහා සහතික නැත.
 sec-error-not-a-recipient = විසංකේතනය කළ නොහැකිය: ඔබ ලබන්නෙකු නොවේ, හෝ ගැළපෙන සහතිකය හා පෞද්. යතුර හමු නොවිණි.
-sec-error-pkcs7-bad-signature = අත්සන තහවුරු කිරීමට අසමත්: අත්සන්කරු හමු නොවුණි, බොහෝ අත්සන්කරුවන් හමු වුණි, හෝ අවිධිමත් හෝ හානි වූ දත්ත.
-xp-sec-fortezza-no-card = ෆෝර්ටෙසා පත් හමු නොවුණි
-xp-sec-fortezza-none-selected = ෆෝර්ටෙසා පත් තෝරා නැත
-xp-sec-fortezza-bad-pin = වැරදි අංකයකි
+sec-error-pkcs7-bad-signature = අත්සන සත්‍යාපනයට අසමත් විය: අත්සන්කරු හමු නොවුණි, බොහෝ අත්සන්කරුවන් හමු වුණි, හෝ අවිධිමත් හෝ හානි වූ දත්ත.
 sec-error-no-krl = මෙම අඩවියේ සහතිකය සඳහා KRL හමු නොවිණි.
 sec-error-krl-expired = මෙම අඩවියේ සහතිකය සඳහා KRL කල් ඉකුත් වී ඇත.
 sec-error-krl-bad-signature = මෙම අඩවියේ සහතිකය සඳහා වන KRL හි වලංගු නොවන අත්සනක් ඇත.
@@ -134,7 +121,6 @@ sec-error-cert-nickname-collision = සමාන අප නාමයක් ස�
 sec-error-key-nickname-collision = සමාන අප නාමයක් සහිත යතුරක් දැනටමත් පවතී.
 sec-error-safe-not-created = ආරක්‍ෂිත වස්තුව සෑදීමේදී දෝෂයකි
 sec-error-baggage-not-created = ආම්පන්න වස්තුව සෑදීමේදී දෝෂයකි
-xp-java-delete-privilege-error = වරප්‍රසාදය ඉවත් කිරීමට නොහැකි විය
 sec-error-exporting-certificates = සහතික නිර්යාතයට තැත් කිරීමේ දී දෝෂයකි.
 sec-error-importing-certificates = සහතික ආයාතයට තැත් කිරීමේ දී දෝෂයකි.
 sec-error-pkcs12-decoding-pfx = ආයාත කළ නොහැකිය. විකේතන දෝෂයකි. ගොනුව වලංගු නැත.
@@ -218,3 +204,7 @@ mozilla-pkix-error-not-yet-valid-certificate = සේවාදායකය ත�
 mozilla-pkix-error-validity-too-long = සේවාදායකය දිගු කාලයකට වලංගු සහතිකයක් ඉදිරිපත් කෙරිණි.
 mozilla-pkix-error-required-tls-feature-missing = අවශ්‍ය TLS විශේෂාංගයක් මඟහැරී ඇත.
 mozilla-pkix-error-self-signed-cert = සහතිකය ස්වයංව අත්සන් කර ඇති නිසා එය විශ්වාස නැත.
+xp-java-delete-privilege-error = වරප්‍රසාදය ඉවත් කිරීමට නොහැකි විය
+xp-sec-fortezza-no-card = ෆෝර්ටෙසා පත් හමු නොවුණි
+xp-sec-fortezza-none-selected = ෆෝර්ටෙසා පත් තෝරා නැත
+xp-sec-fortezza-bad-pin = වැරදි අංකයකි

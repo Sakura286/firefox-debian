@@ -730,6 +730,11 @@ prefs-sync-now =
     .labelnotsyncing = 今すぐ同期
     .accesskeynotsyncing = N
     .labelsyncing = 同期中...
+prefs-sync-now-button =
+    .label = 今すぐ同期
+    .accesskey = N
+prefs-syncing-button =
+    .label = 同期中...
 
 ## The list of things currently syncing.
 
@@ -844,6 +849,8 @@ forms-breach-alerts =
 forms-breach-alerts-learn-more-link = 詳細情報
 relay-integration =
     .label = { -brand-short-name } のパスワードマネージャーで { -relay-brand-name } を有効にする
+preferences-relay-integration-checkbox =
+    .label = { -relay-brand-name } メールマスクによるメールアドレスの保護を提案する
 relay-integration-learn-more-link = 詳細情報
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =

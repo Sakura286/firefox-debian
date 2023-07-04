@@ -96,6 +96,7 @@ protections-panel-content-blocking-manage-settings =
 protections-panel-content-blocking-breakage-report-view =
     .title = Пријавите неисправан сајт
 protections-panel-content-blocking-breakage-report-view-description = Блокирање неких елемената за праћење може проузроковати проблеме са појединим веб-сајтовима. Пријавите овакве проблеме како бисте побољшали { -brand-short-name } (организацији Mozilla ће се послати URL сајта и подаци о подешавањима прегледача). <label data-l10n-name="learn-more">Сазнајте више</label>
+protections-panel-content-blocking-breakage-report-view-description2 = Блокирање неких елемената за праћење може проузроковати проблеме са појединим веб-сајтовима. Пријавите овакве проблеме како бисте побољшали { -brand-short-name } (организацији { -vendor-short-name } ће се послати URL сајта и подаци о подешавањима прегледача).
 protections-panel-content-blocking-breakage-report-view-collection-url = URL
 protections-panel-content-blocking-breakage-report-view-collection-url-label =
     .aria-label = URL
@@ -115,8 +116,6 @@ protections-panel-cookie-banner-handling-disabled = Искључено за ов
 protections-panel-cookie-banner-handling-undetected = Сајт тренутно није подржан
 protections-panel-cookie-banner-view-title =
     .title = Смањење банера колачића
-protections-panel-cookie-banner-view-go-back =
-    .aria-label = Назад
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 protections-panel-cookie-banner-view-turn-off-for-site = Искључити смањење банера колачића за { $host }?

@@ -81,17 +81,26 @@ firefoxview-collapse-button-show =
     .title = Mostrar lista
 firefoxview-collapse-button-hide =
     .title = Esconder lista
-firefoxview-overview-navigation = Navegação recente
+firefoxview-overview-nav = Navegação recente
+    .title = Navegação recente
 
 ## History in this context refers to browser history
 
-firefoxview-history-navigation = Histórico
+firefoxview-history-nav = Histórico
+    .title = Histórico
 firefoxview-history-header = Histórico
 
 ## Open Tabs in this context refers to all open tabs in the browser
 
-firefoxview-opentabs-navigation = Separadores abertos
+firefoxview-opentabs-nav = Separadores abertos
+    .title = Separadores abertos
 firefoxview-opentabs-header = Separadores abertos
+
+## Recently closed tabs in this context refers to recently closed tabs from all windows
+
+
+## Tabs from other devices refers in this context refers to synced tabs from other devices
+
 
 ##
 

@@ -36,6 +36,7 @@ migration-wizard-migrator-display-name-chromium-edge-beta = Microsoft Edge Beta
 migration-wizard-migrator-display-name-edge-legacy = Microsoft Edge (Legado)
 migration-wizard-migrator-display-name-firefox = Firefox
 migration-wizard-migrator-display-name-file-password-csv = Senhas de arquivo CSV
+migration-wizard-migrator-display-name-file-bookmarks = Favoritos de arquivo HTML
 migration-wizard-migrator-display-name-ie = Internet Explorer
 migration-wizard-migrator-display-name-opera = Opera
 migration-wizard-migrator-display-name-opera-gx = Opera GX
@@ -59,6 +60,9 @@ migration-logins-and-passwords-option-label = Contas e senhas salvas
 migration-history-option-label = Histórico de navegação
 migration-form-autofill-option-label = Dados de preenchimento automático de formulários
 migration-payment-methods-option-label = Métodos de pagamento
+migration-cookies-option-label = Cookies
+migration-session-option-label = Janelas e abas
+migration-otherdata-option-label = Outros dados
 migration-passwords-from-file-progress-header = Importar arquivo de senhas
 migration-passwords-from-file-success-header = Senhas importadas com sucesso
 migration-passwords-from-file = Verificando senhas no arquivo
@@ -98,6 +102,31 @@ migration-wizard-progress-success-updated-passwords =
     { $updatedEntries ->
         [one] { $updatedEntries } atualizada
        *[other] { $updatedEntries } atualizadas
+    }
+migration-bookmarks-from-file-picker-title = Importar arquivo de favoritos
+migration-bookmarks-from-file-progress-header = Importando favoritos
+migration-bookmarks-from-file = Favoritos
+migration-bookmarks-from-file-success-header = Favoritos importados com sucesso
+migration-bookmarks-from-file-no-valid-data = O arquivo não tem nenhuma informação de favoritos. Escolha outro arquivo.
+# A description for the .html file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-html-filter-title =
+    { PLATFORM() ->
+        [macos] Documento HTML
+       *[other] Arquivo HTML
+    }
+# A description for the .json file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-json-filter-title = Arquivo JSON
+# Shown in the migration wizard after importing bookmarks from a file
+# has completed.
+#
+# Variables:
+#  $newEntries (Number): the number of imported bookmarks.
+migration-wizard-progress-success-new-bookmarks =
+    { $newEntries ->
+        [one] { $newEntries } favorito
+       *[other] { $newEntries } favoritos
     }
 migration-import-button-label = Importar
 migration-choose-to-import-from-file-button-label = Importar de arquivo
@@ -195,4 +224,3 @@ migration-wizard-progress-success-payment-methods =
 migration-wizard-safari-permissions-sub-header = Para importar favoritos e histórico de navegação do Safari:
 migration-wizard-safari-instructions-continue = Selecione “Avançar”
 migration-wizard-safari-instructions-folder = Selecione a pasta Safari na lista e escolha “Abrir”
-migration-wizard-safari-select-button = Selecionar arquivo

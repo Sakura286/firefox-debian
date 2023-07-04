@@ -36,6 +36,7 @@ migration-wizard-migrator-display-name-chromium-edge-beta = Microsoft Edge Beta
 migration-wizard-migrator-display-name-edge-legacy = Yr Hen Microsoft Edge
 migration-wizard-migrator-display-name-firefox = Firefox
 migration-wizard-migrator-display-name-file-password-csv = Cyfrineiriau o ffeil CSV
+migration-wizard-migrator-display-name-file-bookmarks = Nodau tudalen o ffeil HTML
 migration-wizard-migrator-display-name-ie = Microsoft Internet Explorer
 migration-wizard-migrator-display-name-opera = Opera
 migration-wizard-migrator-display-name-opera-gx = Opera GX
@@ -58,6 +59,10 @@ migration-favorites-option-label = Ffefrynnau
 migration-logins-and-passwords-option-label = Mewngofnodion a chyfrineiriau a gadwyd
 migration-history-option-label = Hanes pori
 migration-form-autofill-option-label = Data awtolenwi ffurflenni
+migration-payment-methods-option-label = Dulliau talu
+migration-cookies-option-label = Cwcis
+migration-session-option-label = Ffenestri a thabiau
+migration-otherdata-option-label = Data arall
 migration-passwords-from-file-progress-header = Mewnforio Ffeil Cyfrineiriau
 migration-passwords-from-file-success-header = Cyfrineiriau wedi'u Mewnforio'n Llwyddiannus
 migration-passwords-from-file = Yn gwirio ffeil am gyfrineiriau
@@ -106,6 +111,35 @@ migration-wizard-progress-success-updated-passwords =
         [many] { $updatedEntries } wedi'u diweddaru
        *[other] { $updatedEntries } wedi'u diweddaru
     }
+migration-bookmarks-from-file-picker-title = Mewnforio Ffeil Nodau Tudalen
+migration-bookmarks-from-file-progress-header = Yn Mewnforio Nodau Tudalen
+migration-bookmarks-from-file = Nodau Tudalen
+migration-bookmarks-from-file-success-header = Nodau Tudalen wedi'u Mewnforio'n Llwyddiannus
+migration-bookmarks-from-file-no-valid-data = Nid yw'r ffeil yn cynnwys unrhyw ddata nod tudalen. Dewiswch ffeil arall.
+# A description for the .html file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-html-filter-title =
+    { PLATFORM() ->
+        [macos] Dogfen HTML
+       *[other] Ffeil HTML
+    }
+# A description for the .json file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-json-filter-title = Ffeil JSON
+# Shown in the migration wizard after importing bookmarks from a file
+# has completed.
+#
+# Variables:
+#  $newEntries (Number): the number of imported bookmarks.
+migration-wizard-progress-success-new-bookmarks =
+    { $newEntries ->
+        [zero] { $newEntries } nodau tudalen
+        [one] { $newEntries } nod tudalen
+        [two] { $newEntries } nod tudalen
+        [few] { $newEntries } nod tudalen
+        [many] { $newEntries } nod tudalen
+       *[other] { $newEntries } nod tudalen
+    }
 migration-import-button-label = Mewnforio
 migration-choose-to-import-from-file-button-label = Mewnforio o Ffeil
 migration-import-from-file-button-label = Dewis Ffeil
@@ -128,6 +162,7 @@ migration-list-favorites-label = ffefrynnau
 migration-list-password-label = cyfrineiriau
 migration-list-history-label = hanes
 migration-list-autofill-label = data awtolenwi
+migration-list-payment-methods-label = dulliau talu
 
 ##
 
@@ -204,7 +239,20 @@ migration-wizard-progress-success-history =
        *[other] O'r { $maxAgeInDays } diwrnod diwethaf
     }
 migration-wizard-progress-success-formdata = Hanes ffurflen
+# Shown in the migration wizard after importing payment methods from another
+# browser has completed.
+#
+# Variables:
+#  $quantity (Number): the number of successfully imported payment methods
+migration-wizard-progress-success-payment-methods =
+    { $quantity ->
+        [zero] { $quantity } dulliau talu
+        [one] { $quantity } dull talu
+        [two] { $quantity } ddull talu
+        [few] { $quantity } dull talu
+        [many] { $quantity } dull talu
+       *[other] { $quantity } dull talu
+    }
 migration-wizard-safari-permissions-sub-header = I fewnforio nodau tudalen a hanes pori Safari:
 migration-wizard-safari-instructions-continue = Dewis “Continue”
 migration-wizard-safari-instructions-folder = Dewiswch ffolder Safari yn y rhestr a dewis “Open”
-migration-wizard-safari-select-button = Dewis Ffeil

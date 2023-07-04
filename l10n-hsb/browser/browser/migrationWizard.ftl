@@ -36,6 +36,7 @@ migration-wizard-migrator-display-name-chromium-edge-beta = Microsoft Edge Beta
 migration-wizard-migrator-display-name-edge-legacy = Microsoft Edge Legacy
 migration-wizard-migrator-display-name-firefox = Firefox
 migration-wizard-migrator-display-name-file-password-csv = Hesła z CSV-dataje
+migration-wizard-migrator-display-name-file-bookmarks = Zapołožki z HTML-dataje
 migration-wizard-migrator-display-name-ie = Microsoft Internet Explorer
 migration-wizard-migrator-display-name-opera = Opera
 migration-wizard-migrator-display-name-opera-gx = Opera GX
@@ -59,6 +60,9 @@ migration-logins-and-passwords-option-label = Składowane přizjewjenja a hesła
 migration-history-option-label = Přehladowanska historija
 migration-form-autofill-option-label = Daty za awtomatiske wupjelnjenje formularow
 migration-payment-methods-option-label = Płaćenske metody
+migration-cookies-option-label = Placki
+migration-session-option-label = Wokna a rajtarki
+migration-otherdata-option-label = Druhe daty
 migration-passwords-from-file-progress-header = Dataju hesłow importować
 migration-passwords-from-file-success-header = Hesła su so wuspěšnje importowali
 migration-passwords-from-file = Dataja za hesła so přepruwuje
@@ -102,6 +106,33 @@ migration-wizard-progress-success-updated-passwords =
         [two] { $updatedEntries } stej so zaktualizowałoj
         [few] { $updatedEntries } su so zaktualizowali
        *[other] { $updatedEntries } je so zaktualizowało
+    }
+migration-bookmarks-from-file-picker-title = Dataju zapołožkow importować
+migration-bookmarks-from-file-progress-header = Zapołožki importować
+migration-bookmarks-from-file = Zapołožki
+migration-bookmarks-from-file-success-header = Zapołožki su so wuspěšnje importowali
+migration-bookmarks-from-file-no-valid-data = Dataje daty zapołožkow njewobsahuje. Wubjerće druhu dataju.
+# A description for the .html file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-html-filter-title =
+    { PLATFORM() ->
+        [macos] HTML-dokument
+       *[other] HTML-dataja
+    }
+# A description for the .json file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-json-filter-title = JSON-dataja
+# Shown in the migration wizard after importing bookmarks from a file
+# has completed.
+#
+# Variables:
+#  $newEntries (Number): the number of imported bookmarks.
+migration-wizard-progress-success-new-bookmarks =
+    { $newEntries ->
+        [one] { $newEntries } zapołožka
+        [two] { $newEntries } zapołožce
+        [few] { $newEntries } zapołožki
+       *[other] { $newEntries } zapołožkow
     }
 migration-import-button-label = Importować
 migration-choose-to-import-from-file-button-label = Z dataje importować
@@ -209,4 +240,3 @@ migration-wizard-progress-success-payment-methods =
 migration-wizard-safari-permissions-sub-header = Zo byšće zapołožki a přehladowansku historiju Safari importował:
 migration-wizard-safari-instructions-continue = Wubjerće „Pokročować“
 migration-wizard-safari-instructions-folder = Wubjerće rjadowak Safari w lisćinje a potom „Wočinić“
-migration-wizard-safari-select-button = Dataju wubrać

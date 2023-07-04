@@ -36,6 +36,7 @@ migration-wizard-migrator-display-name-chromium-edge-beta = Microsoft Edge Beta
 migration-wizard-migrator-display-name-edge-legacy = Microsoft Edge Legacy
 migration-wizard-migrator-display-name-firefox = Firefox
 migration-wizard-migrator-display-name-file-password-csv = รหัสผ่านจากไฟล์ CSV
+migration-wizard-migrator-display-name-file-bookmarks = ที่คั่นหน้าจากไฟล์ HTML
 migration-wizard-migrator-display-name-ie = Microsoft Internet Explorer
 migration-wizard-migrator-display-name-opera = Opera
 migration-wizard-migrator-display-name-opera-gx = Opera GX
@@ -58,6 +59,10 @@ migration-favorites-option-label = รายการโปรด
 migration-logins-and-passwords-option-label = การเข้าสู่ระบบและรหัสผ่านที่บันทึกไว้
 migration-history-option-label = ประวัติการเรียกดู
 migration-form-autofill-option-label = ข้อมูลกรอกแบบฟอร์มอัตโนมัติ
+migration-payment-methods-option-label = วิธีการชำระเงิน
+migration-cookies-option-label = คุกกี้
+migration-session-option-label = หน้าต่างและแท็บ
+migration-otherdata-option-label = ข้อมูลอื่น ๆ
 migration-passwords-from-file-progress-header = นำเข้าไฟล์รหัสผ่าน
 migration-passwords-from-file-success-header = นำเข้ารหัสผ่านสำเร็จแล้ว
 migration-passwords-from-file = กำลังตรวจสอบหารหัสผ่านในไฟล์
@@ -98,6 +103,13 @@ migration-wizard-progress-success-updated-passwords =
         [one] ปรับปรุงแล้ว { $updatedEntries }
        *[other] ปรับปรุงแล้ว { $updatedEntries }
     }
+migration-bookmarks-from-file-picker-title = นำเข้าไฟล์ที่คั่นหน้า
+migration-bookmarks-from-file-progress-header = นำเข้าที่คั่นหน้า
+migration-bookmarks-from-file = ที่คั่นหน้า
+migration-bookmarks-from-file-success-header = นำเข้าที่คั่นหน้าสำเร็จแล้ว
+# A description for the .json file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-json-filter-title = ไฟล์ JSON
 migration-import-button-label = นำเข้า
 migration-choose-to-import-from-file-button-label = นำเข้าจากไฟล์
 migration-import-from-file-button-label = เลือกไฟล์
@@ -120,6 +132,7 @@ migration-list-favorites-label = รายการโปรด
 migration-list-password-label = รหัสผ่าน
 migration-list-history-label = ประวัติ
 migration-list-autofill-label = ข้อมูลกรอกอัตโนมัติ
+migration-list-payment-methods-label = วิธีการชำระเงิน
 
 ##
 
@@ -183,4 +196,3 @@ migration-wizard-progress-success-formdata = ประวัติแบบฟ�
 migration-wizard-safari-permissions-sub-header = หากต้องการนำเข้าที่คั่นหน้าและประวัติการเรียกดูจาก Safari:
 migration-wizard-safari-instructions-continue = ให้เลือก “ดำเนินการต่อ”
 migration-wizard-safari-instructions-folder = เลือกโฟลเดอร์ Safari จากในรายการ แล้วเลือก “เปิด”
-migration-wizard-safari-select-button = เลือกไฟล์

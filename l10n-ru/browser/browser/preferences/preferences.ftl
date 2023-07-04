@@ -750,6 +750,11 @@ prefs-sync-now =
     .labelnotsyncing = Синхронизировать
     .accesskeynotsyncing = х
     .labelsyncing = Синхронизирую…
+prefs-sync-now-button =
+    .label = Синхронизировать
+    .accesskey = т
+prefs-syncing-button =
+    .label = Синхронизирую…
 
 ## The list of things currently syncing.
 
@@ -865,7 +870,7 @@ forms-breach-alerts-learn-more-link = Подробнее
 relay-integration =
     .label = Включить { -relay-brand-name } в вашем менеджере паролей { -brand-short-name }
 preferences-relay-integration-checkbox =
-    .label = Предложить псевдонимы электронной почты { -relay-brand-name } для защиты вашего адреса электронной почты
+    .label = Предлагать псевдонимы электронной почты { -relay-brand-name } для защиты вашего адреса электронной почты
 relay-integration-learn-more-link = Подробнее
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =
@@ -953,11 +958,11 @@ history-clear-button =
 ## Privacy Section - Site Data
 
 sitedata-header = Куки и данные сайтов
-sitedata-total-size-calculating = Вычисление объема данных сайтов и кэша…
+sitedata-total-size-calculating = Вычисление объема данных сайтов и кеша…
 # Variables:
 #   $value (number) - Value of the unit (for example: 4.6, 500)
 #   $unit (string) - Name of the unit (for example: "bytes", "KB")
-sitedata-total-size = Ваши сохранённые куки, данные сайтов и кэш сейчас занимают на диске { $value } { $unit }.
+sitedata-total-size = Ваши сохранённые куки, данные сайтов и кеш сейчас занимают на диске { $value } { $unit }.
 sitedata-learn-more = Подробнее
 sitedata-delete-on-close =
     .label = Удалять куки и данные сайтов при закрытии { -brand-short-name }

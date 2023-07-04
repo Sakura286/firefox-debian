@@ -12,20 +12,20 @@ This reverts:
  servo/components/selectors/parser.rs             |  4 ++--
  servo/components/style/gecko/selector_parser.rs  |  7 ++++---
  servo/components/style/properties/gecko.mako.rs  | 13 ++-----------
- servo/components/style/style_resolver.rs         |  4 ++--
+ servo/components/style/style_resolver.rs         |  5 +++--
  .../style/stylesheets/container_rule.rs          | 16 ++++++++--------
- servo/components/style/stylist.rs                | 10 +++++-----
+ servo/components/style/stylist.rs                | 12 +++++++-----
  third_party/rust/cstr/.cargo-checksum.json       |  2 +-
  third_party/rust/cstr/Cargo.toml                 | 11 ++---------
  third_party/rust/cstr/README.md                  |  2 +-
  third_party/rust/cstr/src/lib.rs                 |  4 ++--
- 13 files changed, 33 insertions(+), 48 deletions(-)
+ 13 files changed, 36 insertions(+), 48 deletions(-)
 
 diff --git a/Cargo.lock b/Cargo.lock
-index 02d4575..e9bfda4 100644
+index 88645ca..2e8b667 100644
 --- a/Cargo.lock
 +++ b/Cargo.lock
-@@ -1038,9 +1038,9 @@ dependencies = [
+@@ -1040,9 +1040,9 @@ dependencies = [
  
  [[package]]
  name = "cstr"
@@ -38,20 +38,20 @@ index 02d4575..e9bfda4 100644
   "proc-macro2",
   "quote",
 diff --git a/python/mozboot/mozboot/util.py b/python/mozboot/mozboot/util.py
-index 50af258..a15cae2 100644
+index 583c08b..a15cae2 100644
 --- a/python/mozboot/mozboot/util.py
 +++ b/python/mozboot/mozboot/util.py
 @@ -11,7 +11,7 @@ import certifi
  from mach.site import PythonVirtualenv
  from mach.util import get_state_dir
  
--MINIMUM_RUST_VERSION = "1.65.0"
+-MINIMUM_RUST_VERSION = "1.66.0"
 +MINIMUM_RUST_VERSION = "1.63.0"
  
  
  def get_tools_dir(srcdir=False):
 diff --git a/servo/components/selectors/context.rs b/servo/components/selectors/context.rs
-index 8abfebb..3cd6a87 100644
+index fc620ba..bc1a68d 100644
 --- a/servo/components/selectors/context.rs
 +++ b/servo/components/selectors/context.rs
 @@ -142,7 +142,7 @@ where
@@ -64,10 +64,10 @@ index 8abfebb..3cd6a87 100644
      /// The current element we're anchoring on for evaluating the relative selector.
      current_relative_selector_anchor: Option<OpaqueElement>,
 diff --git a/servo/components/selectors/parser.rs b/servo/components/selectors/parser.rs
-index ec31a1c..8110719 100644
+index e1b075c..5a55eee 100644
 --- a/servo/components/selectors/parser.rs
 +++ b/servo/components/selectors/parser.rs
-@@ -198,7 +198,7 @@ macro_rules! with_all_bounds {
+@@ -202,7 +202,7 @@ macro_rules! with_all_bounds {
          /// are parameterized on SelectorImpl. See
          /// <https://github.com/rust-lang/rust/issues/26925>
          pub trait SelectorImpl: Clone + Debug + Sized + 'static {
@@ -76,7 +76,7 @@ index ec31a1c..8110719 100644
              type AttrValue: $($InSelector)*;
              type Identifier: $($InSelector)*;
              type LocalName: $($InSelector)* + Borrow<Self::BorrowedLocalName>;
-@@ -3309,7 +3309,7 @@ pub mod tests {
+@@ -3346,7 +3346,7 @@ pub mod tests {
      }
  
      impl SelectorImpl for DummySelectorImpl {
@@ -86,18 +86,18 @@ index ec31a1c..8110719 100644
          type Identifier = DummyAtom;
          type LocalName = DummyAtom;
 diff --git a/servo/components/style/gecko/selector_parser.rs b/servo/components/style/gecko/selector_parser.rs
-index 7c182ac..568b47c 100644
+index 6bf527b..08018fd 100644
 --- a/servo/components/style/gecko/selector_parser.rs
 +++ b/servo/components/style/gecko/selector_parser.rs
-@@ -18,6 +18,7 @@ use cssparser::{CowRcStr, SourceLocation, ToCss, Token};
+@@ -15,6 +15,7 @@ use cssparser::{BasicParseError, BasicParseErrorKind, Parser};
+ use cssparser::{CowRcStr, SourceLocation, ToCss, Token};
  use dom::{DocumentState, ElementState};
  use selectors::parser::SelectorParseErrorKind;
- use selectors::SelectorList;
 +use servo_arc::Arc;
  use std::fmt;
  use style_traits::{CssWriter, ParseError, StyleParseErrorKind, ToCss as ToCss_};
  use thin_vec::ThinVec;
-@@ -241,7 +242,7 @@ pub struct SelectorImpl;
+@@ -239,7 +240,7 @@ pub struct SelectorImpl;
  /// A set of extra data to carry along with the matching context, either for
  /// selector-matching or invalidation.
  #[derive(Default)]
@@ -106,7 +106,7 @@ index 7c182ac..568b47c 100644
      /// The invalidation data to invalidate doc-state pseudo-classes correctly.
      pub invalidation_data: InvalidationMatchingData,
  
-@@ -251,11 +252,11 @@ pub struct ExtraMatchingData<'a> {
+@@ -249,11 +250,11 @@ pub struct ExtraMatchingData<'a> {
  
      /// The style of the originating element in order to evaluate @container
      /// size queries affecting pseudo-elements.
@@ -121,10 +121,10 @@ index 7c182ac..568b47c 100644
      type Identifier = AtomIdent;
      type LocalName = AtomIdent;
 diff --git a/servo/components/style/properties/gecko.mako.rs b/servo/components/style/properties/gecko.mako.rs
-index 6391b35..a48a102 100644
+index 4fe29098..01f41bb 100644
 --- a/servo/components/style/properties/gecko.mako.rs
 +++ b/servo/components/style/properties/gecko.mako.rs
-@@ -102,15 +102,6 @@ impl ComputedValues {
+@@ -99,15 +99,6 @@ impl ComputedValues {
          ).to_outer(None)
      }
  
@@ -140,7 +140,7 @@ index 6391b35..a48a102 100644
      #[inline]
      pub fn is_pseudo_style(&self) -> bool {
          self.0.mPseudoType != PseudoStyleType::NotPseudo
-@@ -216,8 +207,8 @@ impl ComputedValuesInner {
+@@ -228,8 +219,8 @@ impl ComputedValuesInner {
                  &self,
                  pseudo_ty,
              );
@@ -152,10 +152,10 @@ index 6391b35..a48a102 100644
              UniqueArc::assume_init(arc).shareable()
          }
 diff --git a/servo/components/style/style_resolver.rs b/servo/components/style/style_resolver.rs
-index ee69329..550acf7 100644
+index a082b2c..bc96fb7 100644
 --- a/servo/components/style/style_resolver.rs
 +++ b/servo/components/style/style_resolver.rs
-@@ -507,7 +507,7 @@ where
+@@ -522,7 +522,7 @@ where
  
      fn match_pseudo(
          &mut self,
@@ -164,11 +164,12 @@ index ee69329..550acf7 100644
          pseudo_element: &PseudoElement,
          visited_handling: VisitedHandlingMode,
      ) -> Option<MatchingResults> {
-@@ -544,7 +544,7 @@ where
+@@ -558,7 +558,8 @@ where
+             self.context.shared.quirks_mode(),
              NeedsSelectorFlags::Yes,
          );
-         matching_context.extra_data.originating_element_style =
--            Some(originating_element_style);
+-        matching_context.extra_data.originating_element_style = Some(originating_element_style);
++        matching_context.extra_data.originating_element_style =
 +            Some(originating_element_style.clone());
  
          // NB: We handle animation rules for ::before and ::after when
@@ -241,10 +242,10 @@ index f9d488b..74ea7c5 100644
      ) -> KleeneValue
      where
 diff --git a/servo/components/style/stylist.rs b/servo/components/style/stylist.rs
-index 11b461d..b6e7267 100644
+index 81f30ee..bbb80e9 100644
 --- a/servo/components/style/stylist.rs
 +++ b/servo/components/style/stylist.rs
-@@ -976,7 +976,7 @@ impl Stylist {
+@@ -979,7 +979,7 @@ impl Stylist {
          element: E,
          pseudo: &PseudoElement,
          rule_inclusion: RuleInclusion,
@@ -253,7 +254,7 @@ index 11b461d..b6e7267 100644
          parent_style: &Arc<ComputedValues>,
          is_probe: bool,
          matching_fn: Option<&dyn Fn(&PseudoElement) -> bool>,
-@@ -1122,7 +1122,7 @@ impl Stylist {
+@@ -1125,7 +1125,7 @@ impl Stylist {
          &self,
          guards: &StylesheetGuards,
          element: E,
@@ -262,25 +263,27 @@ index 11b461d..b6e7267 100644
          parent_style: &Arc<ComputedValues>,
          pseudo: &PseudoElement,
          is_probe: bool,
-@@ -1154,7 +1154,7 @@ impl Stylist {
+@@ -1156,7 +1156,8 @@ impl Stylist {
+         );
  
          matching_context.pseudo_element_matching_fn = matching_fn;
-         matching_context.extra_data.originating_element_style =
--            Some(originating_element_style);
+-        matching_context.extra_data.originating_element_style = Some(originating_element_style);
++        matching_context.extra_data.originating_element_style =
 +            Some(originating_element_style.clone());
  
          self.push_applicable_declarations(
              element,
-@@ -1188,7 +1188,7 @@ impl Stylist {
+@@ -1189,7 +1190,8 @@ impl Stylist {
+                 needs_selector_flags,
              );
              matching_context.pseudo_element_matching_fn = matching_fn;
-             matching_context.extra_data.originating_element_style =
--                Some(originating_element_style);
+-            matching_context.extra_data.originating_element_style = Some(originating_element_style);
++            matching_context.extra_data.originating_element_style =
 +                Some(originating_element_style.clone());
  
              self.push_applicable_declarations(
                  element,
-@@ -2509,7 +2509,7 @@ impl CascadeData {
+@@ -2502,7 +2504,7 @@ impl CascadeData {
                  .matches(
                      stylist.device(),
                      element,

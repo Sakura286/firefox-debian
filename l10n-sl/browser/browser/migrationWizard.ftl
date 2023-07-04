@@ -35,6 +35,8 @@ migration-wizard-migrator-display-name-chromium-edge = Microsoft Edga
 migration-wizard-migrator-display-name-chromium-edge-beta = Microsoft Edge Beta
 migration-wizard-migrator-display-name-edge-legacy = Microsoft Edga (starejše različice)
 migration-wizard-migrator-display-name-firefox = Firefoxa
+migration-wizard-migrator-display-name-file-password-csv = datoteke CSV z zaznamki
+migration-wizard-migrator-display-name-file-bookmarks = datoteke HTML z zaznamki
 migration-wizard-migrator-display-name-ie = Microsoft Internet Explorerja
 migration-wizard-migrator-display-name-opera = Opere
 migration-wizard-migrator-display-name-opera-gx = Opere GX
@@ -57,10 +59,13 @@ migration-favorites-option-label = priljubljene
 migration-logins-and-passwords-option-label = shranjene prijave in gesla
 migration-history-option-label = zgodovina brskanja
 migration-form-autofill-option-label = podatki za izpolnjevanje obrazcev
+migration-payment-methods-option-label = Načini plačila
+migration-passwords-from-file-progress-header = Uvozi datoteko z gesli
 migration-passwords-from-file-success-header = Gesla so uspešno uvožena
 migration-passwords-from-file = Iskanje gesel v datoteki
 migration-passwords-new = Nova gesla
 migration-passwords-updated = Obstoječa gesla
+migration-passwords-from-file-picker-title = Uvozi datoteko z gesli
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
 migration-passwords-from-file-csv-filter-title =
@@ -99,6 +104,32 @@ migration-wizard-progress-success-updated-passwords =
         [few] { $updatedEntries } posodobljena
        *[other] { $updatedEntries } posodobljenih
     }
+migration-bookmarks-from-file-picker-title = Uvozi datoteko z zaznamki
+migration-bookmarks-from-file-progress-header = Uvažanje zaznamkov
+migration-bookmarks-from-file-success-header = Zaznamki so uspešno uvoženi
+migration-bookmarks-from-file-no-valid-data = Datoteka ne vsebuje podatkov o zaznamkih. Izberite drugo datoteko.
+# A description for the .html file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-html-filter-title =
+    { PLATFORM() ->
+        [macos] Dokument HTML
+       *[other] Datoteka HTML
+    }
+# A description for the .json file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-json-filter-title = Datoteka JSON
+# Shown in the migration wizard after importing bookmarks from a file
+# has completed.
+#
+# Variables:
+#  $newEntries (Number): the number of imported bookmarks.
+migration-wizard-progress-success-new-bookmarks =
+    { $newEntries ->
+        [one] { $newEntries } zaznamek
+        [two] { $newEntries } zaznamka
+        [few] { $newEntries } zaznamki
+       *[other] { $newEntries } zaznamkov
+    }
 migration-import-button-label = Uvozi
 migration-choose-to-import-from-file-button-label = Uvozi iz datoteke
 migration-import-from-file-button-label = Izberi datoteko
@@ -121,6 +152,7 @@ migration-list-favorites-label = priljubljene
 migration-list-password-label = gesla
 migration-list-history-label = zgodovino
 migration-list-autofill-label = podatke za samodejno izpolnjevanje
+migration-list-payment-methods-label = načine plačil
 
 ##
 
@@ -189,5 +221,16 @@ migration-wizard-progress-success-history =
        *[other] zadnjih { $maxAgeInDays } dni
     }
 migration-wizard-progress-success-formdata = zgodovina obrazcev
+# Shown in the migration wizard after importing payment methods from another
+# browser has completed.
+#
+# Variables:
+#  $quantity (Number): the number of successfully imported payment methods
+migration-wizard-progress-success-payment-methods =
+    { $quantity ->
+        [one] { $quantity } način plačila
+        [two] { $quantity } načina plačil
+        [few] { $quantity } načini plačil
+       *[other] { $quantity } načinov plačil
+    }
 migration-wizard-safari-permissions-sub-header = Za uvoz zaznamkov in zgodovine iz brskalnika Safari:
-migration-wizard-safari-select-button = Izberi datoteko

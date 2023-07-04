@@ -38,6 +38,11 @@ options-collapse-attrs-tooltip =
 options-inspector-draggable-properties-label = Зер карда, кашед, то ки қиматҳои андоза иваз карда шаванд
 options-inspector-draggable-properties-tooltip =
     .title = Зер карда, кашед, то ки қиматҳои андоза дар намоиши қоидаҳои тафтишкунанда иваз карда шаванд.
+# The label for the checkbox option to enable simplified highlighting on page elements
+# within the inspector for users who enabled prefers-reduced-motion = reduce
+options-inspector-simplified-highlighters-label = Истифодаи ҷудокунандаҳои содатар бо «prefers-reduced-motion»
+options-inspector-simplified-highlighters-tooltip =
+    .title = Вақте ки «prefers-reduced-motion» фаъол аст, ҷудокунандаҳои содакардашуда фаъол мешаванд. Барои истисно кардани таъсирҳои дурахш, ба ивази росткунҷаҳои рангшуда дар атрофи унсурҳои ҷудокардашуда хатҳо кашида мешаванд.
 
 ## "Default Color Unit" options for the Inspector
 
@@ -108,6 +113,10 @@ options-enable-chrome-tooltip =
 options-enable-remote-label = Фаъол кардани ислоҳи хатоҳо ба таври дурдаст
 options-enable-remote-tooltip2 =
     .title = Фаъолсозии ин имкон ба шумо имкон медиҳад, ки тавонед хатоҳои намунаи ин браузерро ба таври дурдаст ислоҳ кунед
+# The label for checkbox that enables F12 as a shortcut to open DevTools
+options-enable-f12-label = Истифода кардани тугмаи «F12» барои кушодан ва пӯшидани «DevTools»
+options-enable-f12-tooltip =
+    .title = Агар шумо ин имконро фаъол созед, тугмаи «F12» барои кушодан ва пӯшидани қуттии абзорҳои «DevTools» истифода мешавад
 # The label for checkbox that toggles custom formatters for objects
 options-enable-custom-formatters-label = Фаъол кардани воситаҳои шаклсозии фармоишӣ
 options-enable-custom-formatters-tooltip =

@@ -70,7 +70,6 @@ firefoxview-pickup-tabs-badge = Последња активност
 firefoxview-tabs-list-tab-button =
     .title = Отворите { $targetURI } у новом језичку
 firefoxview-try-colorways-button = Испробајте комбинације боја
-firefoxview-no-current-colorway-collection = Стижу нове комбинације боја
 firefoxview-change-colorway-button = Промените комбинације боја
 # Variables:
 #  $intensity (String): Colorway intensity
@@ -82,3 +81,46 @@ firefoxview-collapse-button-show =
     .title = Прикажи листу
 firefoxview-collapse-button-hide =
     .title = Сакриј листу
+firefoxview-overview-nav = Недавно прегледање
+    .title = Недавно прегледање
+
+## History in this context refers to browser history
+
+firefoxview-history-nav = Историја
+    .title = Историја
+firefoxview-history-header = Историја
+
+## Open Tabs in this context refers to all open tabs in the browser
+
+firefoxview-opentabs-nav = Отворене картице
+    .title = Отворене картице
+firefoxview-opentabs-header = Отворене картице
+
+## Recently closed tabs in this context refers to recently closed tabs from all windows
+
+firefoxview-recently-closed-nav = Недавно затворене картице
+    .title = Недавно затворене картице
+firefoxview-recently-closed-header = Недавно затворени језичци
+
+## Tabs from other devices refers in this context refers to synced tabs from other devices
+
+firefoxview-synced-tabs-nav = Картице са других уређаја
+    .title = Картице са других уређаја
+firefoxview-synced-tabs-header = Картице са других уређаја
+
+##
+
+# Used for a link in collapsible cards, in the 'Recent browsing' page of Firefox View
+firefoxview-view-all-link = Прикажи све
+# Variables:
+#   $winID (Number) - The index of the owner window for this set of tabs
+firefoxview-opentabs-window-header =
+    .title = Прозор { $winID }
+# Variables:
+#   $winID (Number) - The index of the owner window (which is currently focused) for this set of tabs
+firefoxview-opentabs-current-window-header =
+    .title = Прозор { $winID } (тренутни)
+firefoxview-opentabs-focus-tab =
+    .title = Пређи на ову картицу
+firefoxview-show-more = Прикажи више
+firefoxview-show-less = Прикажи мање

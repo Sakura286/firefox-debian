@@ -10,6 +10,8 @@
 
 origin-controls-no-access =
     .label = L’extension pòt pas legir nimai modificar las donadas
+origin-controls-quarantined =
+    .label = L’extension pas autorizada a legir nimai modificar las donadas
 origin-controls-options =
     .label = L’extension pòt legir e modificar las donadas :
 origin-controls-option-all-domains =
@@ -27,6 +29,7 @@ origin-controls-option-always-on =
 ## messages. They currently appear in the unified extensions panel.
 
 origin-controls-state-no-access = Pòt pas legir nimai modificar las donadas d’aqueste site
+origin-controls-state-quarantined = Non autorizat per { -vendor-short-name } sus aqueste site
 origin-controls-state-always-on = Pòt totjorn legir e modificar las donadas d’aqueste site
 origin-controls-state-when-clicked = Autorizacion requerida per legir e modificar las donadas
 origin-controls-state-hover-run-visit-only = Autorizar aqueste còp sonque
@@ -48,3 +51,10 @@ origin-controls-toolbar-button-permission-needed =
     .tooltiptext =
         { $extensionTitle }
         Autorizacion requerida
+# Extension's toolbar button when quarantined.
+# Note that the new line is intentionally part of the tooltip.
+origin-controls-toolbar-button-quarantined =
+    .label = { $extensionTitle }
+    .tooltiptext =
+        { $extensionTitle }
+        { -vendor-short-name } la permet pas sus aqueste site

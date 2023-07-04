@@ -7,10 +7,10 @@ Subject: Work around bz#1775202 to fix FTBFS on ppc64el
  1 file changed, 7 insertions(+)
 
 diff --git a/third_party/libwebrtc/moz.build b/third_party/libwebrtc/moz.build
-index 976cf373..311519c 100644
+index 09cc976..e9808da 100644
 --- a/third_party/libwebrtc/moz.build
 +++ b/third_party/libwebrtc/moz.build
-@@ -566,6 +566,13 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
+@@ -574,6 +574,13 @@ if CONFIG["CPU_ARCH"] == "arm" and CONFIG["OS_TARGET"] == "Linux":
          "/third_party/libwebrtc/third_party/pipewire/pipewire_gn"
      ]
  

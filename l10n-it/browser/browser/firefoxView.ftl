@@ -81,19 +81,51 @@ firefoxview-collapse-button-show =
     .title = Mostra elenco
 firefoxview-collapse-button-hide =
     .title = Nascondi elenco
-firefoxview-overview-navigation = Navigazione recente
+firefoxview-overview-nav = Navigazione recente
+    .title = Navigazione recente
 
 ## History in this context refers to browser history
 
-firefoxview-history-navigation = Cronologia
+firefoxview-history-nav = Cronologia
+    .title = Cronologia
 firefoxview-history-header = Cronologia
 
 ## Open Tabs in this context refers to all open tabs in the browser
 
-firefoxview-opentabs-navigation = Schede aperte
+firefoxview-opentabs-nav = Schede aperte
+    .title = Schede aperte
 firefoxview-opentabs-header = Schede aperte
+
+## Recently closed tabs in this context refers to recently closed tabs from all windows
+
+firefoxview-recently-closed-nav = Schede chiuse di recente
+  .title = Schede chiuse di recente
+firefoxview-recently-closed-header = Schede chiuse di recente
+
+## Tabs from other devices refers in this context refers to synced tabs from other devices
+
+firefoxview-synced-tabs-nav = Schede da altri dispositivi
+  .title = Schede da altri dispositivi
+firefoxview-synced-tabs-header = Schede da altri dispositivi
 
 ##
 
 # Used for a link in collapsible cards, in the 'Recent browsing' page of Firefox View
 firefoxview-view-all-link = Mostra tutto
+
+# Variables:
+#   $winID (Number) - The index of the owner window for this set of tabs
+firefoxview-opentabs-window-header =
+  .title = Finestra { $winID }
+
+# Variables:
+#   $winID (Number) - The index of the owner window (which is currently focused) for this set of tabs
+firefoxview-opentabs-current-window-header =
+  .title = Finestra { $winID } (attuale)
+
+firefoxview-opentabs-focus-tab =
+  .title = Passa a questa scheda
+
+firefoxview-show-more = Mostra altro
+firefoxview-show-less = Mostra meno
+

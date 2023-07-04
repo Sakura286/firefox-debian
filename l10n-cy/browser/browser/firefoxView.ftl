@@ -81,3 +81,46 @@ firefoxview-collapse-button-show =
     .title = Dangos rhestr
 firefoxview-collapse-button-hide =
     .title = Cuddio rhestr
+firefoxview-overview-nav = Pori diweddar
+    .title = Pori diweddar
+
+## History in this context refers to browser history
+
+firefoxview-history-nav = Hanes
+    .title = Hanes
+firefoxview-history-header = Hanes
+
+## Open Tabs in this context refers to all open tabs in the browser
+
+firefoxview-opentabs-nav = Agor tabiau
+    .title = Agor tabiau
+firefoxview-opentabs-header = Agor tabiau
+
+## Recently closed tabs in this context refers to recently closed tabs from all windows
+
+firefoxview-recently-closed-nav = Tabiau wedi’u cau’n ddiweddar
+    .title = Tabiau wedi’u cau’n ddiweddar
+firefoxview-recently-closed-header = Tabiau Wedi'u Cau'n Ddiweddar
+
+## Tabs from other devices refers in this context refers to synced tabs from other devices
+
+firefoxview-synced-tabs-nav = Tabiau o ddyfeisiau eraill
+    .title = Tabiau o ddyfeisiau eraill
+firefoxview-synced-tabs-header = Tabiau o ddyfeisiau eraill
+
+##
+
+# Used for a link in collapsible cards, in the 'Recent browsing' page of Firefox View
+firefoxview-view-all-link = Gweld y cyfan
+# Variables:
+#   $winID (Number) - The index of the owner window for this set of tabs
+firefoxview-opentabs-window-header =
+    .title = Window { $winID }
+# Variables:
+#   $winID (Number) - The index of the owner window (which is currently focused) for this set of tabs
+firefoxview-opentabs-current-window-header =
+    .title = Window { $winID } (Cyfredol)
+firefoxview-opentabs-focus-tab =
+    .title = Symud i'r tab hwn
+firefoxview-show-more = Dangos rhagor
+firefoxview-show-less = Dangos llai

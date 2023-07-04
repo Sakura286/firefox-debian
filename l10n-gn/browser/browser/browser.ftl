@@ -680,6 +680,11 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Embojuruja Picture-in-Picture ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Emboty Picture-in-Picture ({ $shortcut })
+picture-in-picture-panel-header = Picture-in-picture
+picture-in-picture-panel-headline = Ko ñanduti renda noikuave’ẽi Picture-in-Picture
+picture-in-picture-panel-body = Ikatuhína ta’ãngamýi ndojehechái mboguatahára oipotaháicha Picture-in-Picture hendy aja.
+picture-in-picture-enable-toggle =
+    .label = Emyandy katuete
 
 ## Full Screen and Pointer Lock UI
 
@@ -995,6 +1000,11 @@ firefox-relay-offer-what-relay-does = Romondojeýta opaite ñanduti veve <strong
 
 ## Popup Notification
 
+firefox-relay-offer-why-to-use-relay = Ore rovamo’ãha hekorosã ha hasy’ỹva ijepuru omo’ã nde reraite ha omboyke ñandutiveve eipota’ỹva oñomívo ne ñanduti veve kundaharape.
+# Variables:
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-provides = Opaite ñanduti veve emondóva nde rovamo’ãha ñanduti vevépe oñemondojeýta <strong>{ $useremail }</strong> (nderejokói mba’éramo).
+firefox-relay-offer-legal-notice = Eikutúvo “Eipuru ñanduti veve rovamo’ãha”, emoneĩ ko’ã <label data-l10n-name="tos-url">Mba’epytyvõrã ñemboguata</label> ha <label data-l10n-name="privacy-url">Ñemigua marandu’i</label>.
 
 ## Add-on Pop-up Notifications
 

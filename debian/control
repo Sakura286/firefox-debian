@@ -715,11 +715,11 @@ Architecture: all
 Section: localization
 Depends: ${misc:Depends},
          firefox-esr (>= ${source:Version}), firefox-esr (<< ${source:Version}.1~)
-Description: Central Khmer language package for Firefox ESR
+Description: Khmer language package for Firefox ESR
  Firefox ESR is a powerful, extensible web browser with support for modern
  web application technologies.
  .
- This package contains the localization of Firefox ESR in Central Khmer.
+ This package contains the localization of Firefox ESR in Khmer.
 
 Package: firefox-esr-l10n-kn
 Architecture: all

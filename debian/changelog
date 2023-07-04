@@ -1,3 +1,20 @@
+firefox (115.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2023-22, also known as:
+    CVE-2023-3482, CVE-2023-37201, CVE-2023-37202, CVE-2023-37203,
+    CVE-2023-37204, CVE-2023-37205, CVE-2023-37206, CVE-2023-37207,
+    CVE-2023-37208, CVE-2023-37209, CVE-2023-37210, CVE-2023-37211,
+    CVE-2023-37212.
+
+  * debian/rules, media/ffvpx/config_unix64.h: Work around
+    https://sourceware.org/bugzilla/show_bug.cgi?id=30578. Closes: #1040328.
+
+  * gfx/skia/moz.build: Undefine the mips builtin macro on mips in skia.
+    bz#1841197.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 05 Jul 2023 06:46:25 +0900
+
 firefox (114.0.2-1) unstable; urgency=medium
 
   * New upstream release.

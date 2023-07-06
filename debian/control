@@ -1302,7 +1302,7 @@ Architecture: all
 Priority: extra
 Section: oldlibs
 Depends: firefox-esr-l10n-km, ${misc:Depends}
-Description: Central Khmer language package for Iceweasel - Transitional package
+Description: Khmer language package for Iceweasel - Transitional package
  This is a transitional package, it can be safely removed.
 
 Package: firefox-esr-l10n-kn

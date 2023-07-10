@@ -1,3 +1,20 @@
+firefox (115.0.1-1) unstable; urgency=medium
+
+  * New upstream release.
+
+  * debian/patches: Consolidate patches in two categories instead of four.
+    Also remove some unuseful patches:
+    + xpcom/reflect/xptcall/md/unix/moz.build,
+      xpcom/reflect/xptcall/src/md/unix/xptcinvoke_linux_sh.cpp,
+      xpcom/reflect/xptcall/src/md/unix/xptcstubs_linux_sh.cpp: Remove xptcall
+      support for SH4. We don't have rustc on SH4 anyways.
+    + media/libaom/moz.build: libaom neon flags are better set as of bz#1791482
+      and shouldn't require a patch.
+
+  * gfx/skia/moz.build: Work around GCC ICE on ppc64el.
+
+ -- Mike Hommey <glandium@debian.org>  Tue, 11 Jul 2023 06:39:31 +0900
+
 firefox (115.0-1) unstable; urgency=medium
 
   * New upstream release.

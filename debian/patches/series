@@ -17,3 +17,4 @@ debian-hacks/Work-around-https-sourceware.org-bugzilla-show_bug.c.patch
 debian-hacks/Allow-.js-preference-files-to-set-locked-prefs-with-.patch
 debian-hacks/Set-DPI-to-system-settings.patch
 debian-hacks/Don-t-auto-disable-extensions-in-system-directories.patch
+debian-hacks/Work-around-GCC-ICE-on-ppc64el.patch

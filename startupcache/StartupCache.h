@@ -213,12 +213,12 @@ class StartupCache : public nsIMemoryReporter {
   Result<Ok, nsresult> WriteToDisk() MOZ_REQUIRES(mTableLock);
 
   void WaitOnPrefetch();
-  void StartPrefetchMemory() MOZ_REQUIRES(mTableLock);
+  void StartPrefetchMemory();
 
   static nsresult InitSingleton();
   static void WriteTimeout(nsITimer* aTimer, void* aClosure);
   void MaybeWriteOffMainThread();
-  void ThreadedPrefetch(uint8_t* aStart, size_t aSize);
+  void ThreadedPrefetch();
 
   Monitor mPrefetchComplete{"StartupCachePrefetch"};
   bool mPrefetchInProgress MOZ_GUARDED_BY(mPrefetchComplete){false};

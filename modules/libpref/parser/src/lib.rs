@@ -11,9 +11,8 @@
 //! ```text
 //! <pref-file>   = <pref>*
 //! <pref>        = <pref-spec> "(" <pref-name> "," <pref-value> <pref-attrs> ")" ";"
-//! <pref-spec>   = "user_pref" | "pref" | "sticky_pref" | "lockPref" // in default pref files
+//! <pref-spec>   = "user_pref" | "pref" | "sticky_pref" // in default pref files
 //! <pref-spec>   = "user_pref"                          // in user pref files
-//! <pref-spec>   = "user_pref" | "pref" | "sticky_pref | lockPref"
 //! <pref-name>   = <string-literal>
 //! <pref-value>  = <string-literal> | "true" | "false" | <int-value>
 //! <int-value>   = <sign>? <int-literal>
@@ -170,7 +169,6 @@ enum Token {
     // Keywords
     Pref,       // pref
     StickyPref, // sticky_pref
-    LockPref,   // lockPref
     UserPref,   // user_pref
     True,       // true
     False,      // false
@@ -293,7 +291,7 @@ struct KeywordInfo {
     token: Token,
 }
 
-const KEYWORD_INFOS: [KeywordInfo; 8] = [
+const KEYWORD_INFOS: [KeywordInfo; 7] = [
     // These are ordered by frequency.
     KeywordInfo {
         string: b"pref",
@@ -322,10 +320,6 @@ const KEYWORD_INFOS: [KeywordInfo; 8] = [
     KeywordInfo {
         string: b"sticky_pref",
         token: Token::StickyPref,
-    },
-    KeywordInfo {
-        string: b"lockPref",
-        token: Token::LockPref,
     },
 ];
 
@@ -379,15 +373,14 @@ impl<'t> Parser<'t> {
         // this will be either the first token of a new pref, or EOF.
         loop {
             // <pref-spec>
-            let (pref_value_kind, mut is_sticky, mut is_locked) = match token {
+            let (pref_value_kind, mut is_sticky) = match token {
                 Token::Pref if self.kind == PrefValueKind::Default => {
-                    (PrefValueKind::Default, false, false)
+                    (PrefValueKind::Default, false)
                 }
                 Token::StickyPref if self.kind == PrefValueKind::Default => {
-                    (PrefValueKind::Default, true, false)
+                    (PrefValueKind::Default, true)
                 }
-                Token::LockPref => (PrefValueKind::Default, false, true),
-                Token::UserPref => (PrefValueKind::User, false, false),
+                Token::UserPref => (PrefValueKind::User, false),
                 Token::SingleChar(EOF) => return !self.has_errors,
                 _ => {
                     token = self.error_and_recover(
@@ -497,6 +490,7 @@ impl<'t> Parser<'t> {
             };
 
             // ("," <pref-attr>)*   // default pref files only
+            let mut is_locked = false;
             let mut has_attrs = false;
             if self.kind == PrefValueKind::Default {
                 let ok = loop {

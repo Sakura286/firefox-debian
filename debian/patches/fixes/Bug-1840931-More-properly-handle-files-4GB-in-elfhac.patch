@@ -1,0 +1,100 @@
+From: Mike Hommey <mh+mozilla@glandium.org>
+Date: Thu, 29 Jun 2023 19:56:20 +0000
+Subject: Bug 1840931 - More properly handle files > 4GB in elfhack. r=gsvelto
+
+I'm pretty sure there are other theoretical problems in the code,
+notably when a single section is larger than 4GB, but by the time
+we reach that limit, bug 1839740 will have been fixed.
+
+Differential Revision: https://phabricator.services.mozilla.com/D182447
+---
+ build/unix/elfhack/elf.cpp     | 8 ++++----
+ build/unix/elfhack/elfhack.cpp | 4 ++--
+ build/unix/elfhack/elfxx.h     | 8 ++++----
+ 3 files changed, 10 insertions(+), 10 deletions(-)
+
+diff --git a/build/unix/elfhack/elf.cpp b/build/unix/elfhack/elf.cpp
+index 8a759e8..b2a21e4 100644
+--- a/build/unix/elfhack/elf.cpp
++++ b/build/unix/elfhack/elf.cpp
+@@ -349,7 +349,7 @@ ElfSection* Elf::getSection(int index) {
+   return sections[index];
+ }
+ 
+-ElfSection* Elf::getSectionAt(unsigned int offset) {
++ElfSection* Elf::getSectionAt(Elf64_Off offset) {
+   for (int i = 1; i < ehdr->e_shnum; i++) {
+     ElfSection* section = getSection(i);
+     if ((section != nullptr) && (section->getFlags() & SHF_ALLOC) &&
+@@ -534,7 +534,7 @@ ElfSection::ElfSection(Elf_Shdr& s, std::ifstream* file, Elf* parent)
+     info.index = shdr.sh_info;
+ }
+ 
+-unsigned int ElfSection::getAddr() {
++Elf64_Addr ElfSection::getAddr() {
+   if (shdr.sh_addr != (Elf64_Addr)-1) return shdr.sh_addr;
+ 
+   // It should be safe to adjust sh_addr for all allocated sections that
+@@ -550,12 +550,12 @@ unsigned int ElfSection::getAddr() {
+   return shdr.sh_addr;
+ }
+ 
+-unsigned int ElfSection::getOffset() {
++Elf64_Off ElfSection::getOffset() {
+   if (shdr.sh_offset != (Elf64_Off)-1) return shdr.sh_offset;
+ 
+   if (previous == nullptr) return (shdr.sh_offset = 0);
+ 
+-  unsigned int offset = previous->getOffset();
++  Elf64_Off offset = previous->getOffset();
+ 
+   ElfSegment* ptload = getSegmentByType(PT_LOAD);
+   ElfSegment* prev_ptload = previous->getSegmentByType(PT_LOAD);
+diff --git a/build/unix/elfhack/elfhack.cpp b/build/unix/elfhack/elfhack.cpp
+index 6771cff..0a056ee 100644
+--- a/build/unix/elfhack/elfhack.cpp
++++ b/build/unix/elfhack/elfhack.cpp
+@@ -1252,8 +1252,8 @@ int do_relocation_section(Elf* elf, unsigned int rel_type,
+     // eh_frame_hdr contains relative offsets to eh_frame. Well, they could be
+     // relocated too, but it's not worth the effort for the few number of bytes
+     // this would save.
+-    unsigned int distance = second->getAddr() - first->getAddr();
+-    unsigned int origAddr = eh_frame->getAddr();
++    Elf64_Off distance = second->getAddr() - first->getAddr();
++    Elf64_Addr origAddr = eh_frame->getAddr();
+     ElfSection* previous = first->getPrevious();
+     first->getShdr().sh_addr = (previous->getAddr() + previous->getSize() +
+                                 first->getAddrAlign() - 1) &
+diff --git a/build/unix/elfhack/elfxx.h b/build/unix/elfhack/elfxx.h
+index 15488a7..9497ab1f 100644
+--- a/build/unix/elfhack/elfxx.h
++++ b/build/unix/elfhack/elfxx.h
+@@ -285,7 +285,7 @@ class Elf {
+   /* index == -1 is treated as index == ehdr.e_shstrndx */
+   ElfSection* getSection(int index);
+ 
+-  ElfSection* getSectionAt(unsigned int offset);
++  ElfSection* getSectionAt(Elf64_Off offset);
+ 
+   ElfSegment* getSegmentByType(unsigned int type, ElfSegment* last = nullptr);
+ 
+@@ -334,8 +334,8 @@ class ElfSection {
+   const char* getName() { return name; }
+   unsigned int getType() { return shdr.sh_type; }
+   unsigned int getFlags() { return shdr.sh_flags; }
+-  unsigned int getAddr();
+-  unsigned int getSize() { return shdr.sh_size; }
++  Elf64_Addr getAddr();
++  Elf64_Off getSize() { return shdr.sh_size; }
+   unsigned int getAddrAlign() { return shdr.sh_addralign; }
+   unsigned int getEntSize() { return shdr.sh_entsize; }
+   const char* getData() { return data; }
+@@ -358,7 +358,7 @@ class ElfSection {
+     }
+   }
+ 
+-  unsigned int getOffset();
++  Elf64_Off getOffset();
+   int getIndex();
+   Elf_Shdr& getShdr();
+ 

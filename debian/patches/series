@@ -1,5 +1,6 @@
 fixes/Bug-1841197-Undefine-the-mips-builtin-macro-on-mips-.patch
 fixes/NSS-Fix-FTBFS-on-Hurd-because-of-MAXPATHLEN.patch
+fixes/Bug-1840931-More-properly-handle-files-4GB-in-elfhac.patch
 debian-hacks/Avoid-wrong-sessionstore-data-to-keep-windows-out-of.patch
 debian-hacks/Add-another-preferences-directory-for-applications-p.patch
 debian-hacks/Add-a-2-minutes-timeout-on-xpcshell-tests.patch

@@ -4,7 +4,7 @@ Priority: optional
 Maintainer: Maintainers of Mozilla-related packages <team+pkg-mozilla@tracker.debian.org>
 Uploaders: Mike Hommey <glandium@debian.org>
 Build-Depends: autotools-dev,
-               debhelper (>= 9.20160114),
+               debhelper-compat (= 12),
                libx11-dev,
                libx11-xcb-dev,
                libxt-dev,

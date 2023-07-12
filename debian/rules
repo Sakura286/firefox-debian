@@ -332,6 +332,10 @@ stamps/dh_install:: debian/noinstall debian/$($(PRODUCT))-symbolic.svg
 override_dh_install-arch: stamps/dh_install
 override_dh_install-indep: stamps/dh_install-l10n
 
+# dwz trips on libxul, after using a lot of memory.
+override_dh_dwz:
+	dh_dwz -X libxul
+
 override_dh_strip:
 	dh_strip --dbgsym-migration='$($(PRODUCT))-dbg (<< 49.0-4~)'
 

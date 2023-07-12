@@ -1,3 +1,34 @@
+firefox (115.0.2-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2023-26, also known as CVE-2023-3600.
+
+  * debian/control*, debian/compat: Bump debhelper compat level to 12.
+  * debian/rules:
+    - Stop compressing debug info at link time.
+    - Use dh_missing.
+    - Disable dwz for libxul.
+    - Disable debug symbols on riscv64, because linking takes so long that
+      buildds kill the build after 420 minutes of "inactivity".
+    - Remove libgtk2 exclusion in dh_shlibdeps call. The dependency is long
+      gone.
+    - Stop cleaning up configure. It is unnecessary nowadays.
+    - Rely on dh_update_autotools_config instead of manual grunt work.
+    - Stop overriding dh_clean.
+  * debian/browser.mozconfig.in, debian/control.in, debian/rules,
+    debian/upstream.mk: Remove support for stretch.
+  * debian/symbols.apt.conf, debian/symbols.mk, debian/symbols.sources.list:
+    Remove symbol dumping scripts. They haven't been used to upload symbols
+    for a long time, and Mozilla now pulls the symbols rather than us
+    uploading them.
+
+  * build/unix/elfhack/elf.cpp, build/unix/elfhack/elfhack.cpp,
+    build/unix/elfhack/elfxx.h: More properly handle files > 4GB in elfhack.
+    bz#1840931.
+  * media/libaom/moz.build: After all, we did need that patch. bz#1842933.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 12 Jul 2023 09:16:06 +0900
+
 firefox (115.0.1-1) unstable; urgency=medium
 
   * New upstream release.

@@ -105,6 +105,11 @@ LDFLAGS += -Wl,--as-needed
 ifneq (64,$(DEB_BUILD_ARCH_BITS))
 	CONFIGURE_FLAGS += --disable-debug-symbols
 endif
+# Also disable them on riscv64, because linking takes so long that buildds
+# kill the build after 420 minutes of "inactivity".
+ifeq (riscv64,$(DEB_BUILD_ARCH))
+	CONFIGURE_FLAGS += --disable-debug-symbols
+endif
 
 # Reduce memory usage of the linker at the expense of processing time
 # This should help on lower-end architectures like arm and mips, which

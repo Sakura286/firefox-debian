@@ -109,8 +109,6 @@ LDFLAGS += -Wl,--no-keep-memory
 # Also add execution time and memory usage stats in the logs
 LDFLAGS += -Wl,--stats
 
-AUTOCONF_DIRS := build/autoconf
-
 CONFIGURE_FLAGS += --enable-update-channel=$(CHANNEL)
 
 ifneq (,$(filter noopt,$(DEB_BUILD_OPTIONS)))
@@ -194,13 +192,6 @@ endif
 
 override_dh_auto_configure:
 
-stamps/prepare-configure:: stamps/dummy
-	for dir in $(AUTOCONF_DIRS); do \
-		for file in config.guess config.sub; do \
-			sed -i '2!b;/^#/ i\exec "/usr/share/misc/'$$file'" "$$@"' $$dir/$$file; \
-		done; \
-	done
-
 stamps/configure-check-$(PRODUCT):: stamps/configure-$(PRODUCT)
 # Ensure --{with,enable}-system options properly set expected variables
 # according to the definitions in the mozconfig file.
@@ -222,7 +213,7 @@ stamps/configure-check-$(PRODUCT):: stamps/configure-$(PRODUCT)
 	} \
 	END { if (error) { exit 1 }}' debian/$($(PRODUCT)).mozconfig
 
-stamps/configure-$(PRODUCT):: stamps/prepare-configure debian/$($(PRODUCT)).mozconfig
+stamps/configure-$(PRODUCT):: debian/$($(PRODUCT)).mozconfig
 ifeq (armhf,$(DEB_BUILD_ARCH))
 ifeq (,$(shell grep -l cpu:type:aarch64 /sys/devices/system/cpu/modalias))
 	# There is not enough memory in armhf userspace with a 32-bits kernel.
@@ -254,7 +245,7 @@ stamps/build-$(PRODUCT):: stamps/configure-check-$(PRODUCT)
 L10N_BUILD_STAMPS = $(foreach lang,$(L10N_LANGS),stamps/build-l10n-$(lang))
 stamps/build-l10n:: $(L10N_BUILD_STAMPS)
 
-$(L10N_BUILD_STAMPS):: stamps/build-l10n-%: stamps/prepare-configure
+$(L10N_BUILD_STAMPS):: stamps/build-l10n-%:
 	$(if $(wildcard build-l10n/$*),,mkdir -p build-l10n/$*)
 	$(if $(wildcard l10n),,mkdir -p l10n)
 	cd build-l10n/$* && \
@@ -291,11 +282,6 @@ override_dh_auto_clean::
 
 override_dh_clean:
 	dh_clean -XCargo.toml.orig
-	for dir in $(AUTOCONF_DIRS); do \
-		for file in config.guess config.sub; do \
-			sed -i '2!b;/^exec "/ d' $$dir/$$file; \
-		done; \
-	done
 
 override_dh_auto_install-arch: stamps/install-$(PRODUCT)
 override_dh_auto_install-indep:
@@ -340,9 +326,6 @@ override_dh_gencontrol-indep:
 	dh_gencontrol$(foreach pkg,$(subst $($(PRODUCT)),iceweasel,$(L10N_PACKAGES)) iceweasel-l10n-all, -N$(pkg))
 endif
 
-# We're dealing with this manually and we don't want config.* files being touched under third_party/rust.
-override_dh_update_autotools_config:
-
 install binary binary-arch binary-indep: $(filter-out %.pc,$(GENERATED_FILES))
 
 binary binary-arch binary-indep build build-arch build-indep clean install:
@@ -350,7 +333,7 @@ binary binary-arch binary-indep build build-arch build-indep clean install:
 
 .PHONY: build clean binary-indep binary-arch binary install
 
-$(eval ALL_STAMPS := $(shell awk -F:: '$$1 ~ /^stamps\// && !/%/ { print $$1 }' debian/rules) stamps/dummy $(L10N_BUILD_STAMPS) $(L10N_DH_INSTALL_STAMPS))
+$(eval ALL_STAMPS := $(shell awk -F:: '$$1 ~ /^stamps\// && !/%/ { print $$1 }' debian/rules) $(L10N_BUILD_STAMPS) $(L10N_DH_INSTALL_STAMPS))
 $(ALL_STAMPS)::
 	@mkdir -p stamps
 	$(if $(wildcard $@),,touch $@)

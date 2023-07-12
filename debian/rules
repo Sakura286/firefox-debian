@@ -21,13 +21,13 @@ PRODUCT := browser
 include debian/upstream.mk
 
 SYSTEM_LIBS = zlib ffi
-ifeq (,$(filter stretch buster bullseye,$(DIST)))
+ifeq (,$(filter buster bullseye,$(DIST)))
 SYSTEM_LIBS += nspr vpx
 endif
-ifeq (,$(filter stretch buster bullseye bookworm,$(DIST)))
+ifeq (,$(filter buster bullseye bookworm,$(DIST)))
 SYSTEM_LIBS += nss
 endif
-ifeq (,$(filter stretch buster,$(DIST)))
+ifeq (,$(filter buster,$(DIST)))
 SYSTEM_LIBS += libevent
 endif
 
@@ -55,7 +55,7 @@ endif
 endif
 
 ifeq (firefox-esr,$(DEBIAN_SOURCE))
-ifneq (,$(filter stretch buster,$(DIST)))
+ifneq (,$(filter buster,$(DIST)))
 TRANSITION = 1
 endif
 endif
@@ -85,16 +85,6 @@ SHARE_DIR := /usr/share/$($(PRODUCT))
 export CARGO_HOME=$(CURDIR)/debian/.cargo
 
 export MOZBUILD_STATE_PATH = $(CURDIR)/debian/.mozbuild
-
-ifneq (,$(filter stretch,$(DIST)))
-ifneq (,$(filter amd64 i386,$(DEB_HOST_ARCH)))
-export NASM=/usr/lib/nasm-mozilla/bin/nasm
-endif
-export NODEJS=/usr/lib/nodejs-mozilla/bin/node
-export PATH := /usr/lib/llvm-7/bin/:$(PATH)
-export PATH := /usr/lib/gcc-mozilla/bin/:$(PATH)
-LDFLAGS += -static-libstdc++
-endif
 
 LDFLAGS += -Wl,--as-needed
 

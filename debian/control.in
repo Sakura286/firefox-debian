@@ -40,42 +40,27 @@ Build-Depends: autotools-dev,
                libpulse-dev,
                libasound2-dev,
                yasm,
-%if DIST == stretch
-               nasm-mozilla (>= 2.14) [amd64 i386],
-%else
                nasm (>= 2.14) [amd64 i386],
-%endif
-%if DIST == bullseye || DIST == buster || DIST == stretch
+%if DIST == bullseye || DIST == buster
                rustc-mozilla (>= 1.63),
 %else
                rustc (>= 1.63),
 %endif
-%if DIST == bullseye || DIST == buster || DIST == stretch
+%if DIST == bullseye || DIST == buster
                cargo-mozilla (>= 0.66),
 %else
                cargo (>= 0.66),
 %endif
-%if DIST == stretch
-               gcc-mozilla (>= 7.1),
-               llvm-7-dev,
-               libclang-7-dev,
-               clang-7,
-%else
                llvm-dev,
                libclang-dev,
                clang,
-%if DIST != bullseye && DIST != buster && DIST != stretch
+%if DIST != bullseye && DIST != buster
                libc++-dev-wasm32,
                libclang-rt-dev-wasm32,
                lld,
 %endif
-%endif
                cbindgen (>= 0.24.3),
-%if DIST == stretch
-               nodejs-mozilla (>= 12.22.1),
-%else
                nodejs (>= 12.22.1),
-%endif
                zip,
                unzip,
                locales,

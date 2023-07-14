@@ -1,8 +1,12 @@
-firefox-esr (115.0.2esr-1) UNRELEASED; urgency=medium
+firefox-esr (115.0.2esr-1) unstable; urgency=medium
 
   * New upstream release.
 
- -- Mike Hommey <glandium@debian.org>  Fri, 14 Jul 2023 12:43:29 +0900
+  * security/nss/lib/freebl/unix_rand.c,
+    security/nss/cmd/shlibsign/shlibsign.c: Unapply changes for Hurd, as
+    there is no rustc there.
+
+ -- Mike Hommey <glandium@debian.org>  Fri, 14 Jul 2023 13:40:53 +0900
 
 firefox (115.0.2-1) unstable; urgency=medium
 

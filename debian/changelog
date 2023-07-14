@@ -1,3 +1,9 @@
+firefox-esr (115.0.2esr-1) UNRELEASED; urgency=medium
+
+  * New upstream release.
+
+ -- Mike Hommey <glandium@debian.org>  Fri, 14 Jul 2023 12:43:29 +0900
+
 firefox (115.0.2-1) unstable; urgency=medium
 
   * New upstream release.

@@ -220,8 +220,6 @@ menu-history-undo-menu =
     .label = Koartlyn sluten ljepblêden
 menu-history-undo-window-menu =
     .label = Koartlyn sluten skermen
-menu-history-reopen-all-tabs = Alle ljepblêden opnij iepenje
-menu-history-reopen-all-windows = Alle finsters opnij iepenje
 
 ## Bookmarks Menu
 
@@ -230,14 +228,13 @@ menu-bookmarks-menu =
     .accesskey = D
 menu-bookmarks-manage =
     .label = Blêdwizers beheare
-menu-bookmark-current-tab =
-    .label = Blêdwizer foar aktuele ljepblêd meitsje
-menu-bookmark-edit =
-    .label = Dizze blêdwizer bewurkje
 menu-bookmark-tab =
     .label = Blêdwizer foar aktuele ljepblêd meitsje…
 menu-edit-bookmark =
     .label = Dizze blêdwizer bewurkje…
+# "Search" is a verb, as in "Search in bookmarks"
+menu-bookmarks-search =
+    .label = Blêdwizers trochsykje
 menu-bookmarks-all-tabs =
     .label = Blêdwizer foar alle ljepblêden meitsje…
 menu-bookmarks-toolbar =

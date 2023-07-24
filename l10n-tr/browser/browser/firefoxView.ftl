@@ -83,6 +83,8 @@ firefoxview-collapse-button-hide =
     .title = Listeyi gizle
 firefoxview-overview-nav = Son bakılanlar
     .title = Son bakılanlar
+firefoxview-overview-header = Son bakılanlar
+    .title = Son bakılanlar
 
 ## History in this context refers to browser history
 
@@ -124,3 +126,17 @@ firefoxview-opentabs-focus-tab =
     .title = Bu sekmeye geç
 firefoxview-show-more = Daha fazla göster
 firefoxview-show-less = Daha az göster
+firefoxview-sort-history-by-date-label = Tarihe göre sırala
+firefoxview-sort-history-by-site-label = Siteye göre sırala
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-history-date-today = Bugün - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-yesterday = Dün - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+##
+
+firefoxview-show-all-history = Tüm geçmişi göster

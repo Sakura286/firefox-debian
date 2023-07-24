@@ -18,6 +18,8 @@ abuse-report-addon-authored-by = gan <a data-l10n-name="author-name">{ $author-n
 abuse-report-learnmore =
     Ddim yn siŵr pa fater i'w ddewis?
     <a data-l10n-name="learnmore-link">Dysgwch fwy am adrodd ar estyniadau a themâu</a>
+abuse-report-learnmore-intro = Ddim yn siŵr pa fater i'w ddewis?
+abuse-report-learnmore-link = Dysgwch fwy am adrodd ar estyniadau a themâu
 abuse-report-submit-description = Disgrifiwch y broblem (dewisol)
 abuse-report-textarea =
     .placeholder = Mae'n haws i ni fynd i'r afael â phroblem os oes gennym fanylion penodol. Disgrifiwch yr hyn rydych chi'n ei brofi. Diolch i chi am ein helpu i gadw'r we'n iach.

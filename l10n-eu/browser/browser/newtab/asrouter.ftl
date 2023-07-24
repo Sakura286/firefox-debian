@@ -28,11 +28,13 @@ cfr-doorhanger-extension-author = egilea: { $name }
 # This is a notification displayed in the address bar.
 # When clicked it opens a panel with a message for the user.
 cfr-doorhanger-extension-notification = Gomendioa
+# .a11y-announcement is extracted in JS and announced via A11y.announce.
 cfr-doorhanger-extension-notification2 = Gomendioa
     .tooltiptext = Hedapenaren gomendioa
     .a11y-announcement = Hedapenaren gomendioa erabilgarri dago
 # This is a notification displayed in the address bar.
 # When clicked it opens a panel with a message for the user.
+# .a11y-announcement is extracted in JS and announced via A11y.announce.
 cfr-doorhanger-feature-notification = Gomendioa
     .tooltiptext = Eginbidearen gomendioa
     .a11y-announcement = Eginbidearen gomendioa erabilgarri dago
@@ -105,28 +107,12 @@ cfr-doorhanger-doh-primary-button-2 = Ados
 cfr-doorhanger-doh-secondary-button = Desgaitu
     .accesskey = D
 
-## Fission Experiment Message
-
-cfr-doorhanger-fission-body-approved = Zure pribatutasuna garrantzitsua da. { -brand-short-name }(e)k webguneak bata bestearengandik isolatzen ditu eta horrela zailagoa da pasahitzak, kreditu-txartel zenbakiak eta bestelako kontuzko informazioa ostea.
-cfr-doorhanger-fission-header = Guneen isolazioa
-cfr-doorhanger-fission-primary-button = Ados, ulertuta
-    .accesskey = A
-cfr-doorhanger-fission-secondary-button = Argibide gehiago
-    .accesskey = A
-
 ## Full Video Support CFR message
 
 cfr-doorhanger-video-support-body = Gune honetako bideoak agian ez dira ondo erreproduzituko { -brand-short-name } bertsio honetan. Bideo-euskarri osorako, eguneratu { -brand-short-name } orain.
 cfr-doorhanger-video-support-header = Eguneratu { -brand-short-name } bideoa erreproduzitzeko
 cfr-doorhanger-video-support-primary-button = Eguneratu orain
     .accesskey = E
-
-## Spotlight modal shared strings
-
-spotlight-learn-more-collapsed = Argibide gehiago
-    .title = Zabaldu eginbideari buruz gehiago jakiteko
-spotlight-learn-more-expanded = Argibide gehiago
-    .title = Itxi
 
 ## VPN promotion dialog for public Wi-Fi users
 ##
@@ -141,20 +127,6 @@ spotlight-public-wifi-vpn-primary-button = Mantendu pribatu { -mozilla-vpn-brand
     .accesskey = M
 spotlight-public-wifi-vpn-link = Une honetan ez
     .accesskey = z
-
-## Total Cookie Protection Rollout
-
-# "Test pilot" is used as a verb. Possible alternatives: "Be the first to try",
-# "Join an early experiment". This header text can be explicitly wrapped.
-spotlight-total-cookie-protection-header =
-    Hartu parte gure orainoko
-    proba pilotu boteretsuenean
-spotlight-total-cookie-protection-body = Cookien erabateko babesarekin jarraipen-elementuek ezingo dituzte webean zehar zelatatzen zaituzten cookieak erabili.
-# "Early access" for this feature rollout means it's a "feature preview" or
-# "soft launch" as not everybody will get it yet.
-spotlight-total-cookie-protection-expanded = { -brand-short-name }(e)k hesi bat sortzen du cookien inguruan eta zauden gunera mugatzen ditu, hauek zure jarraipena egiteko erabiltzea galarazteko. Sarbide esklusiboarekin, eginbide hau optimizatzen lagunduko duzu, guztiontzat hobea den weba eraikitzen jarraitzeko.
-spotlight-total-cookie-protection-primary-button = Gaitu cookien erabateko babesa
-spotlight-total-cookie-protection-secondary-button = Orain ez
 
 ## Emotive Continuous Onboarding
 
@@ -248,3 +220,14 @@ fox-doodle-pin-secondary = Une honetan ez
 
 set-default-pdf-handler-headline = <strong>Zure PDFak orain { -brand-short-name }(e)n irekitzen dira.</strong> Editatu edo sinatu inprimakiak zuzenean nabigatzailetik. Aldatzeko, bilatu "PDF" ezarpenetan.
 set-default-pdf-handler-primary = Ulertuta
+
+## FxA sync CFR
+
+fxa-sync-cfr-primary = Argibide gehiago
+    .accesskey = A
+fxa-sync-cfr-secondary = Gogora iezadazu geroago
+    .accesskey = G
+
+## Device Migration FxA Spotlight
+
+device-migration-fxa-spotlight-link = Gogora iezadazu geroago

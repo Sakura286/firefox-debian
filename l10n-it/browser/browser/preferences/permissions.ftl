@@ -2,68 +2,84 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-permissions-window =
-    .title = Eccezioni
-    .style = width: 45em
 permissions-window2 =
     .title = Eccezioni
     .style = min-width: 45em
+
 permissions-close-key =
     .key = w
+
 permissions-address = Indirizzo del sito web
     .accesskey = n
+
 permissions-block =
     .label = Blocca
     .accesskey = B
+
 permissions-disable-etp =
     .label = Aggiungi eccezione
     .accesskey = A
+
 permissions-session =
     .label = Consenti per la sessione
     .accesskey = e
+
 permissions-allow =
     .label = Consenti
     .accesskey = C
+
 permissions-button-off =
     .label = Disattiva
     .accesskey = D
+
 permissions-button-off-temporarily =
     .label = Disattiva temporaneamente
     .accesskey = m
+
 permissions-site-name =
     .label = Sito web
+
 permissions-status =
     .label = Stato
+
 permissions-remove =
     .label = Rimuovi sito web
     .accesskey = R
+
 permissions-remove-all =
     .label = Rimuovi tutti i siti web
     .accesskey = t
+
 permission-dialog =
     .buttonlabelaccept = Salva modifiche
     .buttonaccesskeyaccept = S
+
 permissions-autoplay-menu = Impostazione predefinita per tutti i siti web:
+
 permissions-searchbox =
     .placeholder = Cerca sito web
+
 permissions-capabilities-autoplay-allow =
     .label = Consenti audio e video
 permissions-capabilities-autoplay-block =
     .label = Blocca audio
 permissions-capabilities-autoplay-blockall =
     .label = Blocca audio e video
+
 permissions-capabilities-allow =
     .label = Consenti
 permissions-capabilities-block =
     .label = Blocca
 permissions-capabilities-prompt =
     .label = Chiedi sempre
+
 permissions-capabilities-listitem-allow =
     .value = Consenti
 permissions-capabilities-listitem-block =
     .value = Blocca
 permissions-capabilities-listitem-allow-session =
     .value = Consenti per la sessione
+
 permissions-capabilities-listitem-off =
     .value = Disattivato
 permissions-capabilities-listitem-off-temporarily =
@@ -76,10 +92,6 @@ permissions-invalid-uri-label = Inserire un nome valido per il server
 
 ## Exceptions - Tracking Protection
 
-permissions-exceptions-etp-window =
-    .title = Eccezioni per protezione antitracciamento avanzata
-    .style = { permissions-window.style }
-permissions-exceptions-etp-desc = La protezione è stata disattivata per i seguenti siti web.
 permissions-exceptions-etp-window2 =
     .title = Eccezioni per protezione antitracciamento avanzata
     .style = { permissions-window2.style }
@@ -87,9 +99,6 @@ permissions-exceptions-manage-etp-desc = È possibile specificare per quali siti
 
 ## Exceptions - Cookies
 
-permissions-exceptions-cookie-window =
-    .title = Eccezioni - Cookie e dati dei siti web
-    .style = { permissions-window.style }
 permissions-exceptions-cookie-window2 =
     .title = Eccezioni - Cookie e dati dei siti web
     .style = { permissions-window2.style }
@@ -97,9 +106,6 @@ permissions-exceptions-cookie-desc = È possibile specificare quali siti web pot
 
 ## Exceptions - HTTPS-Only Mode
 
-permissions-exceptions-https-only-window =
-    .title = Eccezioni - Modalità solo HTTPS
-    .style = { permissions-window.style }
 permissions-exceptions-https-only-window2 =
     .title = Eccezioni - Modalità solo HTTPS
     .style = { permissions-window2.style }
@@ -107,9 +113,6 @@ permissions-exceptions-https-only-desc = È possibile disattivare la modalità s
 
 ## Exceptions - Pop-ups
 
-permissions-exceptions-popup-window =
-    .title = Siti web con permesso - Finestre pop-up
-    .style = { permissions-window.style }
 permissions-exceptions-popup-window2 =
     .title = Siti web con permesso - Finestre pop-up
     .style = { permissions-window2.style }
@@ -117,9 +120,6 @@ permissions-exceptions-popup-desc = È possibile specificare quali siti web potr
 
 ## Exceptions - Saved Logins
 
-permissions-exceptions-saved-logins-window =
-    .title = Eccezioni - Credenziali salvate
-    .style = { permissions-window.style }
 permissions-exceptions-saved-logins-window2 =
     .title = Eccezioni - Credenziali salvate
     .style = { permissions-window2.style }
@@ -127,9 +127,6 @@ permissions-exceptions-saved-logins-desc = Non verranno salvate le credenziali d
 
 ## Exceptions - Add-ons
 
-permissions-exceptions-addons-window =
-    .title = Siti web con permesso - Installazione componenti
-    .style = { permissions-window.style }
 permissions-exceptions-addons-window2 =
     .title = Siti web con permesso - Installazione componenti
     .style = { permissions-window2.style }
@@ -137,9 +134,6 @@ permissions-exceptions-addons-desc = È possibile specificare quali siti web avr
 
 ## Site Permissions - Autoplay
 
-permissions-site-autoplay-window =
-    .title = Impostazioni - Riproduzione automatica
-    .style = { permissions-window.style }
 permissions-site-autoplay-window2 =
     .title = Impostazioni - Riproduzione automatica
     .style = { permissions-window2.style }
@@ -147,9 +141,6 @@ permissions-site-autoplay-desc = È possibile specificare quali siti web non seg
 
 ## Site Permissions - Notifications
 
-permissions-site-notification-window =
-    .title = Impostazioni - Permessi notifiche
-    .style = { permissions-window.style }
 permissions-site-notification-window2 =
     .title = Impostazioni - Permessi notifiche
     .style = { permissions-window2.style }
@@ -160,9 +151,6 @@ permissions-site-notification-disable-desc = Verrà impedito a qualunque sito we
 
 ## Site Permissions - Location
 
-permissions-site-location-window =
-    .title = Impostazioni - Permessi posizione
-    .style = { permissions-window.style }
 permissions-site-location-window2 =
     .title = Impostazioni - Permessi posizione
     .style = { permissions-window2.style }
@@ -173,9 +161,6 @@ permissions-site-location-disable-desc = Verrà impedito a qualunque sito web no
 
 ## Site Permissions - Virtual Reality
 
-permissions-site-xr-window =
-    .title = Impostazioni - Permessi per la realtà virtuale
-    .style = { permissions-window.style }
 permissions-site-xr-window2 =
     .title = Impostazioni - Permessi per la realtà virtuale
     .style = { permissions-window2.style }
@@ -186,9 +171,6 @@ permissions-site-xr-disable-desc = Verrà impedito a qualunque sito web non pres
 
 ## Site Permissions - Camera
 
-permissions-site-camera-window =
-    .title = Impostazioni - Permessi fotocamera
-    .style = { permissions-window.style }
 permissions-site-camera-window2 =
     .title = Impostazioni - Permessi fotocamera
     .style = { permissions-window2.style }
@@ -199,9 +181,6 @@ permissions-site-camera-disable-desc = Verrà impedito a qualunque sito web non 
 
 ## Site Permissions - Microphone
 
-permissions-site-microphone-window =
-    .title = Impostazioni - Permessi microfono
-    .style = { permissions-window.style }
 permissions-site-microphone-window2 =
     .title = Impostazioni - Permessi microfono
     .style = { permissions-window2.style }
@@ -218,20 +197,26 @@ permissions-site-speaker-window =
     .title = Impostazioni - Permessi altoparlanti
     .style = { permissions-window2.style }
 permissions-site-speaker-desc = I seguenti siti web hanno richiesto il permesso di selezionare un dispositivo di uscita audio. È possibile specificare quali siti web potranno effettuare questa selezione.
+
 permissions-exceptions-doh-window =
     .title = Eccezioni per DNS su HTTPS
     .style = { permissions-window2.style }
 permissions-exceptions-manage-doh-desc = { -brand-short-name } non utilizzerà un DNS sicuro per questi siti e i relativi sottodomini.
+
 permissions-doh-entry-field = Inserire il nome di dominio del sito web
     .accesskey = d
+
 permissions-doh-add-exception =
     .label = Aggiungi
     .accesskey = A
+
 permissions-doh-col =
     .label = Dominio
+
 permissions-doh-remove =
     .label = Rimuovi
     .accesskey = R
+
 permissions-doh-remove-all =
     .label = Rimuovi tutti
     .accesskey = u

@@ -179,6 +179,7 @@ media-codec-support-hw-decoding = Decodificación por hardware
 media-codec-support-codec-name = Nome do códec
 media-codec-support-supported = Compatible
 media-codec-support-unsupported = Non compatible
+media-codec-support-error = A información de soporte do códec non está dispoñible. Ténteo de novo despois de reproducir un ficheiro multimedia.
 
 ##
 

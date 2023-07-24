@@ -6,11 +6,16 @@ addons-page-title = Gjestôr dai components adizionâi
 search-header =
     .placeholder = Cîr in addons.mozilla.org
     .searchbuttonlabel = Cîr
-search-header-shortcut =
-    .key = f
+
+## Variables
+##   $domain - Domain name where add-ons are available (e.g. addons.mozilla.org)
+
 list-empty-get-extensions-message = Oten estensions e temis su <a data-l10n-name="get-extensions">{ $domain }</a>
 list-empty-get-dictionaries-message = Oten i dizionaris su <a data-l10n-name="get-extensions">{ $domain }</a>
 list-empty-get-language-packs-message = Oten i pachets pe lenghe su <a data-l10n-name="get-extensions">{ $domain }</a>
+
+##
+
 list-empty-installed =
     .value = Nol risulte instalât nissun component adizionâl di chest gjenar
 list-empty-available-updates =
@@ -148,7 +153,7 @@ addon-category-sitepermission-title =
     .title = Permès sîts
 # String displayed in about:addons in the Site Permissions section
 # Variables:
-#  $host (string): DNS host name for which the webextension enables permissions
+#  $host (string) - DNS host name for which the webextension enables permissions
 addon-sitepermission-host = Permès sîts par { $host }
 
 ## These are global warnings
@@ -160,6 +165,8 @@ extensions-warning-check-compatibility-button = Ative
 extensions-warning-update-security = Il control de sigurece dai inzornaments des zontis al è disativât. Tu podaressis vê problemis di sigurece par vie dai inzornaments.
 extensions-warning-update-security-button = Ative
     .title = Ative il control di sigurece dal inzornament dal component adizionâl
+extensions-warning-imported-addons = Finìs la instalazion des estensions impuartadis su { -brand-short-name }.
+extensions-warning-imported-addons-button = Instale estensions
 
 ## Strings connected to add-on updates
 
@@ -228,6 +235,8 @@ shortcuts-duplicate-warning-message = La cumbinazion { $shortcut } e je doprade 
 # Variables:
 #   $addon (string) - Name of the add-on
 shortcuts-exists = Za doprade di { $addon }
+# Variables:
+#   $numberToShow (number) - Number of other elements available to show
 shortcuts-card-expand-button =
     { $numberToShow ->
         [one] Mostre { $numberToShow } altre
@@ -297,17 +306,7 @@ permissions-addon-button = Permès
 extension-enabled-heading = Ativadis
 extension-disabled-heading = Disativadis
 theme-enabled-heading = Ativâts
-theme-disabled-heading = Disativâts
 theme-disabled-heading2 = Temis salvâts
-theme-monochromatic-heading = Tonalitâts
-theme-monochromatic-subheading = Gnûfs colôrs vîfs di { -brand-product-name }. Disponibil par un timp limitât.
-# Refers to the button label for the colorways card when a user does not have a colorway theme enabled.
-theme-colorways-button = Prove lis tonalitâts
-# Refers to the button label for the colorways card when a user has a colorway theme enabled.
-theme-colorways-button-colorway-enabled = Cambie tonalitât
-# Variables:
-#   $expiryDate (string) - date on which the colorway collection expires. When formatting this, you may omit the year, only exposing the month and day, as colorway collections will always expire within a year.
-colorway-collection-expiry-label = E scjât ai { DATETIME($expiryDate, month: "long", day: "numeric") }
 plugin-enabled-heading = Ativâts
 plugin-disabled-heading = Disativâts
 dictionary-enabled-heading = Ativâts
@@ -356,6 +355,10 @@ addon-detail-updates-radio-on = Atîf
 addon-detail-updates-radio-off = Disativât
 addon-detail-update-check-label = Controle inzornaments
 install-update-button = Inzorne
+# aria-label associated to the updates row to help screen readers to announce the group
+# of input controls being entered.
+addon-detail-group-label-updates =
+    .aria-label = { addon-detail-updates-label }
 # This is the tooltip text for the private browsing badge in about:addons. The
 # badge is the private browsing icon included next to the extension's name.
 addon-badge-private-browsing-allowed2 =
@@ -364,6 +367,24 @@ addon-badge-private-browsing-allowed2 =
 addon-detail-private-browsing-help = Se e à il permès, la estension e varà l'acès aes tôs ativitâts in rêt te navigazion privade. <a data-l10n-name="learn-more">Plui informazions</a>
 addon-detail-private-browsing-allow = Permet
 addon-detail-private-browsing-disallow = No sta permeti
+# aria-label associated to the private browsing row to help screen readers to announce the group
+# of input controls being entered.
+addon-detail-group-label-private-browsing =
+    .aria-label = { detail-private-browsing-label }
+
+## "sites with restrictions" (internally called "quarantined") are special domains
+## where add-ons are normally blocked for security reasons.
+
+# Used as a description for the option to allow or block an add-on on quarantined domains.
+addon-detail-quarantined-domains-label = Funzionament su sîts cun limitazions
+# Used as help text part of the quarantined domains UI controls row.
+addon-detail-quarantined-domains-help = Se al ven permetût, la estension e varà acès ai sîts cun limitazions identificâts di { -vendor-short-name }. Permet dome se tu ti fidis di cheste estension.
+# Used as label and tooltip text on the radio inputs associated to the quarantined domains UI controls.
+addon-detail-quarantined-domains-allow = Permet
+addon-detail-quarantined-domains-disallow = No sta permeti
+# aria-label associated to the quarantined domains exempt row to help screen readers to announce the group.
+addon-detail-group-label-quarantined-domains =
+    .aria-label = { addon-detail-quarantined-domains-label }
 
 ## This is the tooltip text for the recommended badges for an extension in about:addons. The
 ## badge is a small icon displayed next to an extension when it is recommended on AMO.
@@ -392,6 +413,8 @@ addon-permissions-optional = Permès facoltatîfs pes funzionalitâts adizionâl
 addon-permissions-learnmore = Plui informazions sui permès
 recommended-extensions-heading = Estensions conseadis
 recommended-themes-heading = Temis conseâts
+# Variables:
+#   $hostname (string) - Host where the permissions are granted
 addon-sitepermissions-required = Al da chestis funzionalitâts a <span data-l10n-name="hostname">{ $hostname }</span>:
 # A recommendation for the Firefox Color theme shown at the bottom of the theme
 # list view. The "Firefox Color" name itself should not be translated.
@@ -416,10 +439,10 @@ addon-page-options-button =
 
 ## Detail notifications
 ## Variables:
-##   $name (String): name of the add-on.
+##   $name (string) - Name of the add-on.
 
 # Variables:
-#   $version (String): application version.
+#   $version (string) - Application version.
 details-notification-incompatible = { $name } nol è compatibil cun { -brand-short-name } { $version }.
 details-notification-incompatible-link = Altris informazions
 details-notification-unsigned-and-disabled = Nol è stât pussibil verificâ { $name } pe utilizazion in { -brand-short-name } e duncje al è stât disativât.

@@ -58,6 +58,10 @@ webext-perms-sideload-menu-item = { $addonName } 已添加到 { -brand-short-nam
 # Variables:
 #   $addonName (String): the localized name of the extension which has been updated.
 webext-perms-update-menu-item = { $addonName } 需要新的权限
+# This message is shown when one or more extensions have been imported from a
+# different browser into Firefox, and the user needs to complete the import to
+# start these extensions. This message is shown in the appmenu.
+webext-imported-addons = 正在完成安装已导入 { -brand-short-name } 的扩展
 
 ## Add-on removal warning
 

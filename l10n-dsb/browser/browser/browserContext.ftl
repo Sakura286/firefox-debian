@@ -86,38 +86,6 @@ main-context-menu-page-save =
 
 ## Simple menu items
 
-main-context-menu-bookmark-add =
-    .aria-label = Toś ten bok ako cytańske znamje składowaś
-    .accesskey = c
-    .tooltiptext = Toś ten bok ako cytańske znamje składowaś
-# This menuitem is only visible on macOS
-# Cannot be shown at the same time as main-context-menu-bookmark-edit-mac,
-# so should probably have the same access key if possible.
-main-context-menu-bookmark-add-mac =
-    .label = Bok ako cytańske znamje składowaś
-    .accesskey = B
-# This menuitem is only visible on macOS
-# Cannot be shown at the same time as main-context-menu-bookmark-add-mac,
-# so should probably have the same access key if possible.
-main-context-menu-bookmark-edit-mac =
-    .label = Cytańske znamje wobźěłaś
-    .accesskey = C
-# Variables
-#   $shortcut (String) - A keyboard shortcut for the add bookmark command.
-main-context-menu-bookmark-add-with-shortcut =
-    .aria-label = Toś ten bok ako cytańske znamje składowaś
-    .accesskey = c
-    .tooltiptext = Toś ten bok ({ $shortcut }) ako cytańske znamje składowaś
-main-context-menu-bookmark-change =
-    .aria-label = Toś to cytańske znamje wobźěłaś
-    .accesskey = c
-    .tooltiptext = Toś to cytańske znamje wobźěłaś
-# Variables
-#   $shortcut (String) - A keyboard shortcut for the edit bookmark command.
-main-context-menu-bookmark-change-with-shortcut =
-    .aria-label = Toś to cytańske znamje wobźěłaś
-    .accesskey = c
-    .tooltiptext = Toś to cytańske znamje ({ $shortcut }) wobźěłaś
 main-context-menu-bookmark-page =
     .aria-label = Bok ako cytańske znamje składowaś …
     .accesskey = c
@@ -165,9 +133,6 @@ main-context-menu-open-link-new-window =
 main-context-menu-open-link-new-private-window =
     .label = Wótkaz w nowem priwatnem woknje wócyniś
     .accesskey = r
-main-context-menu-bookmark-link =
-    .label = Wótkaz ako cytańske znamje składowaś
-    .accesskey = c
 main-context-menu-bookmark-link-2 =
     .label = Wótkaz ako cytańske znamje składowaś …
     .accesskey = W
@@ -191,6 +156,11 @@ main-context-menu-copy-phone =
 main-context-menu-copy-link-simple =
     .label = Wótkaz kopěrowaś
     .accesskey = z
+# This command copies the link, removing additional
+# query parameters used to track users across sites.
+main-context-menu-strip-on-share-link =
+    .label = Wótkaz bźez slědowanja sedła kopěrowaś
+    .accesskey = k
 
 ## Media (video/audio) controls
 ##
@@ -307,12 +277,6 @@ main-context-menu-video-email =
 main-context-menu-audio-email =
     .label = Awdiodataju e-mailowaś…
     .accesskey = i
-main-context-menu-plugin-play =
-    .label = Toś ten tykac aktiwěrowaś
-    .accesskey = t
-main-context-menu-plugin-hide =
-    .label = Toś ten tykac schowaś
-    .accesskey = h
 main-context-menu-save-to-pocket =
     .label = Bok do { -pocket-brand-name } składowaś
     .accesskey = k
@@ -363,9 +327,6 @@ main-context-menu-frame-open-window =
 main-context-menu-frame-reload =
     .label = Wobłuk znowego zacytaś
     .accesskey = z
-main-context-menu-frame-bookmark =
-    .label = Toś ten wobłuk ako cytańske znamje skladowaś
-    .accesskey = b
 main-context-menu-frame-add-bookmark =
     .label = Wobłuk ako cytańske znamje składowaś …
     .accesskey = b
@@ -381,9 +342,6 @@ main-context-menu-frame-view-source =
 main-context-menu-frame-view-info =
     .label = Info wó wobłuku pokazaś
     .accesskey = f
-main-context-menu-print-selection =
-    .label = Wuběrk śišćaś
-    .accesskey = r
 main-context-menu-print-selection-2 =
     .label = Wuběrk śišćaś …
     .accesskey = r

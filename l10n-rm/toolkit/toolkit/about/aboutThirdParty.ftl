@@ -29,10 +29,6 @@ third-party-tag-background = Davos las culissas
     .title =
         Quest tip da modul n'ha betg bloccà l'applicaziun perquai ch'el è vegnì
         chargià davos las culissas.
-third-party-unsigned-icon =
-    .title = Quest modul n'è betg signà
-third-party-warning-icon =
-    .title = { -brand-short-name } è collabà en code da quest modul
 third-party-icon-unsigned =
     .title = Quest modul n'è betg signà
     .alt = Quest modul n'è betg signà
@@ -63,14 +59,25 @@ third-party-button-to-unblock-disabled =
     .aria-label =
         Actualmain marcà sco bloccà, malgrà che la glista da bloccada è deactivada per questa execuziun
          da { -brand-short-name }. Cliccar per debloccar.
+third-party-button-to-block-module = Bloccar quest modul
+    .title = Bloccar quest modul
+    .aria-label = Bloccar quest modul
+third-party-button-to-unblock-module = Debloccar quest modul
+    .title = Actualmain bloccà. Cliccar per debloccar.
+    .aria-label = Actualmain bloccà. Cliccar per debloccar.
+third-party-button-to-unblock-module-disabled = Debloccar quest modul (glista da bloccada actualmain deactivada)
+    .title =
+        Actualmain marcà sco bloccà, la glista da bloccada è dentant deactivada per questa execuziun
+        da { -brand-short-name }. Cliccar per al debloccar.
+    .aria-label =
+        Actualmain marcà sco bloccà, la glista da bloccada è dentant deactivada per questa execuziun
+        da { -brand-short-name }. Cliccar per al debloccar.
 third-party-button-expand =
     .title = Mussar infurmaziuns detagliadas
 third-party-button-collapse =
     .title = Reducir las infurmaziuns detagliadas
-third-party-requires-restart = { -brand-short-name } sto vegnir reavià per midar ils moduls da terzas partidas bloccads.
 third-party-blocking-requires-restart = Per pudair bloccar in modul dad ina terza partida sto { -brand-short-name } reaviar.
 third-party-should-restart-title = Reaviar { -brand-short-name }
-third-party-should-restart-ok = Reaviar ussa { -brand-short-name }
 third-party-restart-now = Reaviar ussa
 third-party-restart-later = Reaviar pli tard
 third-party-blocked-by-builtin =

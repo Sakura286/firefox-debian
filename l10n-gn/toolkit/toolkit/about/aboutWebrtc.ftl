@@ -12,21 +12,36 @@ about-webrtc-document-title = WebRTC pypeguáva
 # translated. This string is used as a title for a file save dialog box.
 about-webrtc-save-page-dialog-title = about:webrtc ñongatu pyahu
 
+## These labels are for a disclosure which contains the information for closed PeerConnection sections
+
+about-webrtc-closed-peerconnection-disclosure-show-msg = Ehechauka PeerConnections mbotypyre
+about-webrtc-closed-peerconnection-disclosure-hide-msg = Eñomi PeerConnections mbotypyre
+
 ## AEC is an abbreviation for Acoustic Echo Cancellation.
 
 about-webrtc-aec-logging-msg-label = AEC Haipy
 about-webrtc-aec-logging-off-state-label = AEC haipy moñepyrũ
 about-webrtc-aec-logging-on-state-label = AEC haipy jejoko
 about-webrtc-aec-logging-on-state-msg = Haipy AEC japyhypyre (eñe’ẽ pe tapicha ohenóiva sapy’aitemi ndive ha upéi opytáma pe japyhypyre)
-# The autorefresh checkbox causes the page to autorefresh its content when checked
-about-webrtc-auto-refresh-label = Henyhẽjey ijehegui
+about-webrtc-aec-logging-toggled-on-state-msg = Haipy AEC japyhypyre (eñe’ẽ pe tapicha ohenóiva sapy’aitemi ndive ha upéi opytáma pe japyhypyre)
+# Variables:
+#  $path (String) - The path to which the aec log file is saved.
+about-webrtc-aec-logging-toggled-off-state-msg = Marandurenda haipy japyhypyréva ikatu ejuhu amo: { $path }
 
 ##
 
+# The autorefresh checkbox causes a stats section to autorefresh its content when checked
+about-webrtc-auto-refresh-label = Henyhẽjey ijehegui
+# A button which forces a refresh of displayed statistics
+about-webrtc-force-refresh-button = Mbopiro’y
 # "PeerConnection" is a proper noun associated with the WebRTC module. "ID" is
 # an abbreviation for Identifier. This string should not normally be translated
 # and is used as a data label.
 about-webrtc-peerconnection-id-label = ID jeikekõiha:
+# The number of DataChannels that a PeerConnection has opened
+about-webrtc-data-channels-opened-label = Mba’ekuaarã mbohapeha ijurujáva:
+# The number of once open DataChannels that a PeerConnection has closed
+about-webrtc-data-channels-closed-label = Mba’ekuaarã mbohapeha mbotytpyre:
 
 ## "SDP" is an abbreviation for Session Description Protocol, an IETF standard.
 ## See http://wikipedia.org/wiki/Session_Description_Protocol
@@ -88,6 +103,12 @@ about-webrtc-log-show-msg = Haipy jehechauka
     .title = eikutu emyasãi hag̃ua ko pehẽ’i
 about-webrtc-log-hide-msg = haipy mokañy
     .title = eikutu embopaha hag̃ua ko tembiapo
+about-webrtc-log-section-show-msg = Haipy jehechauka
+    .title = Eikutu emyasãi hag̃ua ko pehẽ’i
+about-webrtc-log-section-hide-msg = Haipy mokañy
+    .title = Eikutu embopaha hag̃ua ko tembiapo
+about-webrtc-copy-report-button = Emonguatia marandu’i
+about-webrtc-copy-report-history-button = Emonguatia marandu’i rembiasakue
 
 ## These are used to display a header for a PeerConnection.
 ## Variables:
@@ -98,6 +119,13 @@ about-webrtc-log-hide-msg = haipy mokañy
 
 about-webrtc-connection-open = [ { $browser-id } | { $id } ] { $url } { $now }
 about-webrtc-connection-closed = [ { $browser-id } | { $id } ] { $url } (oñemboty) { $now }
+
+## These are used to indicate what direction media is flowing.
+## Variables:
+##  $codecs - a list of media codecs
+
+about-webrtc-short-send-direction = Mondo: { $codecs }
+about-webrtc-short-receive-direction = Jejapyhy: { $codecs }
 
 ##
 
@@ -110,11 +138,19 @@ about-webrtc-raw-cand-show-msg = ehechauka oikoséva pe oĩháicha
     .title = eikutu emyasãi hag̃ua ko pehẽ’i
 about-webrtc-raw-cand-hide-msg = Eñomi oikoséva ojy’ỹre
     .title = eikutu embopaha hag̃ua ko tembiapo
+about-webrtc-raw-cand-section-show-msg = Ehechauka oikoséva pe oĩháicha
+    .title = Eikutu emyasãi hag̃ua ko pehẽ’i
+about-webrtc-raw-cand-section-hide-msg = Eñomi oikoséva ojy’ỹre
+    .title = Eikutu embopaha hag̃ua ko tembiapo
 about-webrtc-priority = Peteĩháva
 about-webrtc-fold-show-msg = mba’emimi jehechauka
     .title = eikutu emyasãi hag̃ua ko pehẽ’i
 about-webrtc-fold-hide-msg = mba’emimi moñemi
     .title = eikutu embopaha hag̃ua ko tembiapo
+about-webrtc-fold-default-show-msg = Mba’emimi jehechauka
+    .title = Eikutu emyasãi hag̃ua ko pehẽ’i
+about-webrtc-fold-default-hide-msg = Mba’emimi moñemi
+    .title = Eikutu embopaha hag̃ua ko tembiapo
 about-webrtc-dropped-frames-label = Kora ho’apyréva:
 about-webrtc-discarded-packets-label = Ñapytĩmby mboykepyre:
 about-webrtc-decoder-label = Mbopapapy’oha
@@ -183,6 +219,9 @@ about-webrtc-save-page-msg = Kuatiarogue ñeñongatuha: { $path }
 about-webrtc-debug-mode-off-state-msg = Tapykueho jehaipy ikatu ejuhu amo: { $path }
 about-webrtc-debug-mode-on-state-msg = mopotĩha hendýva reko, haipy jehapykueho ápe: { $path }
 about-webrtc-aec-logging-off-state-msg = marandurenda haipy japyhypyréva ikatu ejuhu amo: { $path }
+about-webrtc-save-page-complete-msg = Kuatiarogue ñeñongatuha: { $path }
+about-webrtc-debug-mode-toggled-off-state-msg = Tapykueho jehaipy ikatu ejuhu amo: { $path }
+about-webrtc-debug-mode-toggled-on-state-msg = Mopotĩha hendýva reko, haipy jehapykueho ápe: { $path }
 
 ##
 
@@ -257,6 +296,14 @@ about-webrtc-sdp-set-timestamp = Aravochaukaha { NUMBER($timestamp, useGrouping:
 
 about-webrtc-show-msg-sdp = Ehechauka SDP
 about-webrtc-hide-msg-sdp = Eñomi SDP
+
+## These are displayed on the button that shows or hides the Media Context information disclosure.
+## The Media Context is the set of preferences and detected capabilities that informs
+## the negotiated CODEC settings.
+
+about-webrtc-media-context-show-msg = Ehechauka momaranduhára rehegua
+about-webrtc-media-context-hide-msg = Eñomi momaranduhára rehegua
+about-webrtc-media-context-heading = Momaranduhára rehegua
 
 ##
 

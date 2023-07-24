@@ -6,8 +6,6 @@ addons-page-title = Lisäosien hallinta
 search-header =
     .placeholder = Etsi addons.mozilla.orgista
     .searchbuttonlabel = Etsi
-search-header-shortcut =
-    .key = f
 
 ## Variables
 ##   $domain - Domain name where add-ons are available (e.g. addons.mozilla.org)
@@ -160,6 +158,7 @@ extensions-warning-check-compatibility-button = Ota käyttöön
 extensions-warning-update-security = Lisäosien päivitysten turvallisuustarkistus ei ole käytössä. Päivitykset voivat saastuttaa koneesi.
 extensions-warning-update-security-button = Ota käyttöön
     .title = Ota lisäosien päivitysten turvallisuustarkistus käyttöön
+extensions-warning-imported-addons-button = Asenna laajennukset
 
 ## Strings connected to add-on updates
 
@@ -295,17 +294,7 @@ permissions-addon-button = Oikeudet
 extension-enabled-heading = Käytössä
 extension-disabled-heading = Ei käytössä
 theme-enabled-heading = Käytössä
-theme-disabled-heading = Ei käytössä
 theme-disabled-heading2 = Tallennetut teemat
-theme-monochromatic-heading = Väriteemat
-theme-monochromatic-subheading = Eloisat uudet väriteemat { -brand-product-name }ilta. Saatavilla rajoitetun ajan.
-# Refers to the button label for the colorways card when a user does not have a colorway theme enabled.
-theme-colorways-button = Kokeile väriteemoja
-# Refers to the button label for the colorways card when a user has a colorway theme enabled.
-theme-colorways-button-colorway-enabled = Vaihda väriteemaa
-# Variables:
-#   $expiryDate (string) - Date on which the colorway collection expires. When formatting this, you may omit the year, only exposing the month and day, as colorway collections will always expire within a year.
-colorway-collection-expiry-label = Vanhenee { DATETIME($expiryDate, month: "long", day: "numeric") }
 plugin-enabled-heading = Käytössä
 plugin-disabled-heading = Ei käytössä
 dictionary-enabled-heading = Käytössä
@@ -363,6 +352,13 @@ addon-detail-private-browsing-help = Kun sallittu, laajennus voi seurata, mitä 
 addon-detail-private-browsing-allow = Salli
 addon-detail-private-browsing-disallow = Älä salli
 
+## "sites with restrictions" (internally called "quarantined") are special domains
+## where add-ons are normally blocked for security reasons.
+
+# Used as label and tooltip text on the radio inputs associated to the quarantined domains UI controls.
+addon-detail-quarantined-domains-allow = Salli
+addon-detail-quarantined-domains-disallow = Älä salli
+
 ## This is the tooltip text for the recommended badges for an extension in about:addons. The
 ## badge is a small icon displayed next to an extension when it is recommended on AMO.
 
@@ -413,11 +409,6 @@ addons-heading-search-input =
     .placeholder = Etsi addons.mozilla.org-sivustolta
 addon-page-options-button =
     .title = Työkaluja kaikille lisäosille
-
-## Detail notifications
-## Variables:
-##   $name (String): name of the add-on.
-
 
 ## Detail notifications
 ## Variables:

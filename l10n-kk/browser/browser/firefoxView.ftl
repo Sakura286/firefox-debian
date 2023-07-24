@@ -59,6 +59,7 @@ firefoxview-closed-tabs-title = Жақында жабылған
 firefoxview-closed-tabs-description2 = Осы терезеде жабылған беттерді қайта ашыңыз.
 firefoxview-closed-tabs-placeholder-header = Жақында жабылған беттер жоқ
 firefoxview-closed-tabs-placeholder-body = Осы терезеде бетті жапқанда, оны осы жерден алуға болады.
+firefoxview-closed-tabs-placeholder-body2 = Бетті жапқанда, оны осы жерден алуға болады.
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 firefoxview-closed-tabs-dismiss-tab =
@@ -82,6 +83,8 @@ firefoxview-collapse-button-show =
 firefoxview-collapse-button-hide =
     .title = Тізімді жасыру
 firefoxview-overview-nav = Жуырдағы шолу
+    .title = Жуырдағы шолу
+firefoxview-overview-header = Жуырдағы шолу
     .title = Жуырдағы шолу
 
 ## History in this context refers to browser history
@@ -124,3 +127,17 @@ firefoxview-opentabs-focus-tab =
     .title = Бұл бетке ауысу
 firefoxview-show-more = Көбірек көрсету
 firefoxview-show-less = Азырақ көрсету
+firefoxview-sort-history-by-date-label = Күні бойынша сұрыптау
+firefoxview-sort-history-by-site-label = Сайт бойынша сұрыптау
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-history-date-today = Бүгін - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-yesterday = Кеше - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+##
+
+firefoxview-show-all-history = Бүкіл тарихты көрсету

@@ -113,6 +113,10 @@ options-enable-chrome-tooltip =
 options-enable-remote-label = Ativar depuração remota
 options-enable-remote-tooltip2 =
     .title = Ao ativar esta opção irá permitir a depuração remota desta instância do navegador
+# The label for checkbox that enables F12 as a shortcut to open DevTools
+options-enable-f12-label = Utilize a tecla F12 para abrir ou fechar as DevTools
+options-enable-f12-tooltip =
+    .title = Ao ativar esta opção irá vincular a tecla F12 para abrir ou fechar a caixa de ferramentas de DevTools
 # The label for checkbox that toggles custom formatters for objects
 options-enable-custom-formatters-label = Ativar formatadores personalizados
 options-enable-custom-formatters-tooltip =

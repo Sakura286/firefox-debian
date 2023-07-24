@@ -59,6 +59,7 @@ firefoxview-closed-tabs-title = Fechado recentemente
 firefoxview-closed-tabs-description2 = Reabra páginas que você fechou neste computador.
 firefoxview-closed-tabs-placeholder-header = Nenhuma aba fechada recentemente
 firefoxview-closed-tabs-placeholder-body = Ao fechar uma aba nesta janela, você pode recuperar aqui.
+firefoxview-closed-tabs-placeholder-body2 = Ao fechar uma aba, você pode recuperar aqui.
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 firefoxview-closed-tabs-dismiss-tab =
@@ -82,6 +83,8 @@ firefoxview-collapse-button-show =
 firefoxview-collapse-button-hide =
     .title = Ocultar lista
 firefoxview-overview-nav = Navegação recente
+    .title = Navegação recente
+firefoxview-overview-header = Navegação recente
     .title = Navegação recente
 
 ## History in this context refers to browser history
@@ -124,3 +127,18 @@ firefoxview-opentabs-focus-tab =
     .title = Mudar para esta aba
 firefoxview-show-more = Mostrar mais
 firefoxview-show-less = Mostrar menos
+firefoxview-sort-history-by-date-label = Ordenar por data
+firefoxview-sort-history-by-site-label = Ordenar por site
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-history-date-today = Hoje - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-yesterday = Ontem - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+##
+
+firefoxview-show-all-history = Mostrar todo o histórico
+firefoxview-view-more-browsing-history = Ver mais histórico de navegação

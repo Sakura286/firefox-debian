@@ -30,6 +30,10 @@ abuse-report-addon-authored-by = od <a data-l10n-name="author-name">{ $author-na
 abuse-report-learnmore =
     Nevíte, který problém vybrat?
     Podívejte se na <a data-l10n-name="learnmore-link">informace o hlášení rozšíření a doplňků</a>
+abuse-report-learnmore-intro =
+    Nevíte, který problém vybrat?
+    Podívejte se na
+abuse-report-learnmore-link = informace o hlášení rozšíření a doplňků
 abuse-report-submit-description = Popis problému (nepovinný)
 abuse-report-textarea =
     .placeholder = Pokud podrobně popíšete, jaký problém pozorujete, je pro nás snazší ho vyřešit. Děkujeme vám za hlášení a pomoc.

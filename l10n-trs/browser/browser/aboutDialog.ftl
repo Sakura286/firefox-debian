@@ -12,8 +12,6 @@ update-updateButton =
     .label = Duna'àj ni nachrun ñûnt da' nahuin nàkaj { -brand-shorter-name }
     .accesskey = R
 update-checkingForUpdates = Nana’uij sa naka doj…
-update-downloading = <img data-l10n-name="icon"/>Hìaj naninj sa nakàa<label data-l10n-name="download-status"/>
-update-downloading-message = Hìaj nadunin sa nākà doj — <label data-l10n-name="download-status"/>
 
 ## Variables:
 ##   $transfer (string) - Transfer progress.
@@ -28,9 +26,8 @@ update-failed = Guire’ sa nagui’iaj naka. <label data-l10n-name="failed-link
 update-failed-main = Guire’ sa nagui’iaj naka. <a data-l10n-name="failed-link-main">Naduninj sa naka doj</a>
 update-adminDisabled = Su' 'nïnj ra'a aga' sikà' rà na ni duyichin' si daran' sa nahuin nakàa
 update-noUpdatesFound = { -brand-short-name } nga ganahuin naka
+aboutdialog-update-checking-failed = Gire’ guendâ nana’huij nej sa nahuin nākàa.
 update-otherInstanceHandlingUpdates = { -brand-short-name } nahui nakà ma 'iaj a'ngo ña achín nì'iô'
-update-manual = Gà' hua sa nakà doj riña <label data-l10n-name="manual-link"/>
-aboutdialog-update-manual = Gà' hua sa nakà doj riña <a data-l10n-name="manual-link"/>
 
 ## Variables:
 ##   $displayUrl (String): URL to page with download instructions. Example: www.mozilla.org/firefox/nightly/
@@ -39,7 +36,7 @@ aboutdialog-update-manual-with-link = Gà' hua sa nakà doj riña <label data-l1
 settings-update-manual-with-link = Gà' hua sa nakà doj riña <a data-l10n-name="manual-link">{ $displayUrl }</a>
 update-unsupported = Si ga'ue nagi'iaj nakà rè' doj riña aga' na gà' rû' huaj<label data-l10n-name="unsupported-link">Gahuin chrun doj</label>
 update-restarting = Nayi'ì ñûn
-channel-description = Riñan man sa naka doj huin <label data-l10n-name="current-channel"></label> nan.
+update-internal-error2 = Na’hue gā’nïn nānà’huij sa nāhuin nākàa dadin’ huā ‘ngō sa huā a’nan’. Si ruhuât nārì’t sa nāhuin nākàa nī guīj hiūj nan <label data-l10n-name="manual-link">{ $displayUrl }</label>
 
 ##
 

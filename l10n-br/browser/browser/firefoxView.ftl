@@ -27,6 +27,7 @@ firefoxview-tabpickup-adddevice-header = Goubredit { -brand-product-name } war h
 firefoxview-tabpickup-adddevice-description = Pellgargit { -brand-product-name } evit pellgomz hezoug ha kevreit amañ
 firefoxview-tabpickup-adddevice-learn-how = Gouzout penaos
 firefoxview-tabpickup-adddevice-primarybutton = Ho pezet { -brand-product-name } evit pellgomz hezoug.
+firefoxview-tabpickup-synctabs-header = Gweredekaat goubredañ an ivinelloù
 firefoxview-tabpickup-synctabs-description = Aotren { -brand-short-name } da rannañ ivinelloù etre an trevnadoù.
 firefoxview-tabpickup-synctabs-learn-how = Gouzout penaos
 firefoxview-tabpickup-synctabs-primarybutton = Goubredañ an ivinelloù digor
@@ -41,6 +42,8 @@ firefoxview-tabpickup-sync-error-primarybutton = Klask en-dro
 firefoxview-tabpickup-sync-disconnected-header = Gweredekaat ar c'houbredañ evit kenderc'hel
 firefoxview-tabpickup-sync-disconnected-description = Evit kaout hoc'h ivinelloù e vo dav deoc'h aotren ar c'houbredañ e { -brand-short-name }.
 firefoxview-tabpickup-sync-disconnected-primarybutton = Gweredekaat ar c'houbredañ en arventennoù
+firefoxview-tabpickup-password-locked-link = Gouzout muioc'h
+firefoxview-tabpickup-signed-out-primarybutton = Kennaskañ
 firefoxview-tabpickup-syncing = Gortozit e-pad ma vez goubredet hoc'h ivinelloù. Ne bado ket pell.
 firefoxview-mobile-promo-header = Adtapit ivinelloù ho pellgomz pe dablezenn
 firefoxview-mobile-promo-description = Evit gwelout ivinelloù diwezhañ ho pellgomz hezoug e rankit kevreañ ouzh { -brand-product-name } war iOS pe Android.
@@ -48,6 +51,11 @@ firefoxview-mobile-promo-primarybutton = Ho pezet { -brand-product-name } evit p
 firefoxview-mobile-confirmation-header = 🎉 Deomp de'i !
 firefoxview-closed-tabs-title = Ivinelloù serret nevez zo
 firefoxview-closed-tabs-description2 = Digeriñ en-dro ar pajennoù bet serret nevez zo er prenestr-mañ.
+firefoxview-closed-tabs-placeholder-header = N’eus ivinell nevez serret ebet
+# Variables:
+#   $tabTitle (string) - Title of tab being dismissed
+firefoxview-closed-tabs-dismiss-tab =
+    .title = Skarzhañ { $tabTitle }
 # Variables:
 #   $targetURI (string) - URL that will be opened in the new tab
 firefoxview-tabs-list-tab-button =
@@ -65,15 +73,52 @@ firefoxview-collapse-button-hide =
 
 ## History in this context refers to browser history
 
+firefoxview-history-nav = Roll istor
+    .title = Roll istor
+firefoxview-history-header = Roll istor
 
 ## Open Tabs in this context refers to all open tabs in the browser
 
+firefoxview-opentabs-nav = Ivinelloù digor
+    .title = Ivinelloù digor
+firefoxview-opentabs-header = Ivinelloù digor
 
 ## Recently closed tabs in this context refers to recently closed tabs from all windows
 
+firefoxview-recently-closed-nav = Ivinelloù serret nevez zo
+    .title = Ivinelloù serret nevez zo
+firefoxview-recently-closed-header = Ivinelloù serret nevez zo
 
 ## Tabs from other devices refers in this context refers to synced tabs from other devices
 
+firefoxview-synced-tabs-nav = Ivinelloù an trevnadoù all
+    .title = Ivinelloù an trevnadoù all
+firefoxview-synced-tabs-header = Ivinelloù an trevnadoù all
+
+##
+
+# Used for a link in collapsible cards, in the 'Recent browsing' page of Firefox View
+firefoxview-view-all-link = Gwelout pep tra
+# Variables:
+#   $winID (Number) - The index of the owner window for this set of tabs
+firefoxview-opentabs-window-header =
+    .title = Prenestr { $winID }
+# Variables:
+#   $winID (Number) - The index of the owner window (which is currently focused) for this set of tabs
+firefoxview-opentabs-current-window-header =
+    .title = Prenestr { $winID } (Bremanel)
+firefoxview-opentabs-focus-tab =
+    .title = Mont d'an ivinell-mañ
+firefoxview-show-more = Diskouez muioc’h
+firefoxview-show-less = Diskouez nebeutoc’h
+firefoxview-sort-history-by-date-label = Rummañ dre zeiziad
+firefoxview-sort-history-by-site-label = Rummañ dre lec'hienn
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-history-date-today = Hiziv - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-yesterday = Dec'h - { DATETIME($date, dateStyle: "full") }
 
 ##
 

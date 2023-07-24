@@ -71,17 +71,6 @@ restart-later = Reinicia més tard
 ## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
 ##
 ## Variables:
-##   $name (String): name of the extension
-
-
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
@@ -205,25 +194,15 @@ containers-remove-cancel-button = No eliminis aquest contenidor
 language-and-appearance-header = Llengua i aparença
 preferences-web-appearance-header = Aparença dels llocs web
 preferences-web-appearance-description = Alguns llocs web adapten l'esquema de colors d'acord amb les vostres preferències. Trieu quin esquema de colors voleu per aquests llocs.
-preferences-web-appearance-choice-browser = Tema del { -brand-short-name }
-preferences-web-appearance-choice-system = Tema del sistema
 preferences-web-appearance-choice-auto = Automàtic
 preferences-web-appearance-choice-light = Clar
 preferences-web-appearance-choice-dark = Fosc
-preferences-web-appearance-choice-tooltip-browser =
-    .title = Fa que el fons i el contingut dels llocs web coincideixin amb del tema del { -brand-short-name }.
-preferences-web-appearance-choice-tooltip-system =
-    .title = Fa que el fons i el contingut dels llocs web coincideixin amb del tema del del sistema.
 preferences-web-appearance-choice-tooltip-auto =
     .title = Canvia automàticament els fons i el contingut dels llocs web en funció dels vostres paràmetres del sistema i del tema del { -brand-short-name }.
 preferences-web-appearance-choice-tooltip-light =
     .title = Usa un aspecte clar per al fons i el contingut dels llocs web.
 preferences-web-appearance-choice-tooltip-dark =
     .title = Usa un aspecte fosc per al fons i el contingut dels llocs web.
-preferences-web-appearance-choice-input-browser =
-    .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
-preferences-web-appearance-choice-input-system =
-    .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
 preferences-web-appearance-choice-input-auto =
     .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
@@ -518,10 +497,6 @@ home-newtabs-mode-label = Pestanyes noves
 home-restore-defaults =
     .label = Restaura els valors per defecte
     .accesskey = R
-# "Firefox" should be treated as a brand and kept in English,
-# while "Home" and "(Default)" can be localized.
-home-mode-choice-default =
-    .label = Inici del Firefox (per defecte)
 home-mode-choice-default-fx =
     .label = { -firefox-home-brand-name } (Per defecte)
 home-mode-choice-custom =
@@ -547,8 +522,6 @@ choose-bookmark =
 
 ## Home Section - Firefox Home Content Customization
 
-home-prefs-content-header = Contingut d'inici del Firefox
-home-prefs-content-description = Trieu el contingut que voleu a la pantalla d'inici del Firefox.
 home-prefs-content-header2 = Contingut de l'{ -firefox-home-brand-name }
 home-prefs-content-description2 = Trieu el contingut que voleu en la pantalla d'{ -firefox-home-brand-name }.
 home-prefs-search-header =
@@ -558,10 +531,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Llocs que deseu o visiteu
 home-prefs-shortcuts-by-option-sponsored =
     .label = Dreceres patrocinades
-
-## Variables:
-##  $provider (String): Name of the corresponding content provider, e.g "Pocket".
-
 
 ## Variables:
 ##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
@@ -681,10 +650,6 @@ containers-settings-button =
 containers-remove-button =
     .label = Elimina
 
-## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
-## more discrete ("signed in" no longer means "and sync is connected").
-
-
 ## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
@@ -702,9 +667,6 @@ sync-signedout-account-signin3 =
 # They can be moved within the sentence as needed to adapt
 # to your language, but should not be changed or translated.
 sync-mobile-promo = Baixeu el Firefox per a l'<img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> o per a l'<img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a> per sincronitzar amb el vostre dispositiu mòbil.
-
-## Firefox Account - Signed in
-
 
 ## Firefox account - Signed in
 
@@ -754,7 +716,6 @@ prefs-syncing-button =
 
 ## The list of things currently syncing.
 
-sync-currently-syncing-heading = Actualment se sincronitzen aquests elements:
 sync-syncing-across-devices-heading = Actualment, sincronitzeu aquests elements en tots els vostres dispositius connectats:
 sync-currently-syncing-bookmarks = Adreces d'interès
 sync-currently-syncing-history = Historial
@@ -770,13 +731,6 @@ sync-change-options =
 
 ## The "Choose what to sync" dialog.
 
-sync-choose-what-to-sync-dialog =
-    .title = Trieu què voleu sincronitzar
-    .style = width: 36em; min-height: 35em;
-    .buttonlabelaccept = Desa els canvis
-    .buttonaccesskeyaccept = c
-    .buttonlabelextra2 = Desconnecta…
-    .buttonaccesskeyextra2 = D
 sync-choose-what-to-sync-dialog3 =
     .title = Trieu què voleu sincronitzar
     .style = min-width: 36em;
@@ -863,8 +817,8 @@ forms-breach-alerts =
     .label = Mostra alertes sobre contrasenyes per als llocs web relacionats amb filtracions de dades
     .accesskey = b
 forms-breach-alerts-learn-more-link = Més informació
-relay-integration =
-    .label = Activa el { -relay-brand-name } en el gestor de contrasenyes del { -brand-short-name }
+preferences-relay-integration-checkbox =
+    .label = Suggereix màscares de correu electrònic del { -relay-brand-name } per a protegir l'adreça electrònica
 relay-integration-learn-more-link = Més informació
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =
@@ -980,8 +934,6 @@ sitedata-option-block-cross-site-cookies =
     .label = Galetes de seguiment entre llocs, i aïlla les altres galetes entre llocs
 sitedata-option-block-unvisited =
     .label = Galetes de llocs web no visitats
-sitedata-option-block-all-third-party =
-    .label = Totes les galetes de tercers (pot fer que alguns llocs web no funcionin)
 sitedata-option-block-all-cross-site-cookies =
     .label = Totes les galetes entre llocs (pot fer que alguns llocs web no funcionin)
 sitedata-option-block-all =
@@ -1061,7 +1013,6 @@ content-blocking-etp-strict-desc = Més protecció, però pot fer que alguns llo
 content-blocking-etp-custom-desc = Trieu quins elements de seguiment i scripts cal blocar.
 content-blocking-etp-blocking-desc = El { -brand-short-name } bloca el següent:
 content-blocking-private-windows = Contingut que fa seguiment en finestres privades
-content-blocking-cross-site-cookies-in-all-windows = Galetes entre llocs en totes les finestres (inclou galetes de seguiment)
 content-blocking-cross-site-cookies-in-all-windows2 = Galetes entre llocs en totes les finestres
 content-blocking-cross-site-tracking-cookies = Galetes de seguiment entre llocs
 content-blocking-all-cross-site-cookies-private-windows = Galetes entre llocs en finestres privades
@@ -1070,15 +1021,9 @@ content-blocking-social-media-trackers = Elements de seguiment de xarxes socials
 content-blocking-all-cookies = Totes les galetes
 content-blocking-unvisited-cookies = Galetes de llocs no visitats
 content-blocking-all-windows-tracking-content = Contingut que fa seguiment en totes les finestres
-content-blocking-all-third-party-cookies = Totes les galetes de tercers
 content-blocking-all-cross-site-cookies = Totes les galetes entre llocs
 content-blocking-cryptominers = Miners de criptomonedes
 content-blocking-fingerprinters = Generadors d'empremtes digitals
-# "Test pilot" is used as a verb. Possible alternatives:
-# "Be the first to try", "Join an early experiment".
-content-blocking-etp-standard-tcp-rollout-checkbox =
-    .label = Sigueu dels primers de provar les funcions de privadesa més potents que existeixen
-    .accesskey = S
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 

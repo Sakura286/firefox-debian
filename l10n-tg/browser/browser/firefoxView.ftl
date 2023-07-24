@@ -59,6 +59,7 @@ firefoxview-closed-tabs-title = Пӯшидашудаи охирин
 firefoxview-closed-tabs-description2 = Аз нав кушодани ҳамаи варақаҳое, ки шумо дар ин равзана маҳкам кардед.
 firefoxview-closed-tabs-placeholder-header = Ягон варақаи ба наздикӣ пӯшидашуда нест
 firefoxview-closed-tabs-placeholder-body = Вақте ки шумо варақаеро дар ин равзана мепӯшед, шумо метавонед онро аз ин ҷо барқарор кунед.
+firefoxview-closed-tabs-placeholder-body2 = Вақте ки шумо варақаеро мепӯшед, шумо метавонед онро аз ин ҷо барқарор кунед.
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 firefoxview-closed-tabs-dismiss-tab =
@@ -82,6 +83,8 @@ firefoxview-collapse-button-show =
 firefoxview-collapse-button-hide =
     .title = Пинҳон кардани рӯйхат
 firefoxview-overview-nav = Тамошокунии охирин
+    .title = Тамошокунии охирин
+firefoxview-overview-header = Тамошокунии охирин
     .title = Тамошокунии охирин
 
 ## History in this context refers to browser history
@@ -124,3 +127,17 @@ firefoxview-opentabs-focus-tab =
     .title = Ба ин варақа гузаштан
 firefoxview-show-more = Бештар нишон диҳед
 firefoxview-show-less = Камтар нишон диҳед
+firefoxview-sort-history-by-date-label = Мураттаб кардан аз рӯи ном
+firefoxview-sort-history-by-site-label = Мураттаб кардан аз рӯи сомона
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-history-date-today = Имрӯз - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-yesterday = Дирӯз - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+##
+
+firefoxview-show-all-history = Намоиш додани таърихи пурра

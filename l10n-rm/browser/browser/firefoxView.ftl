@@ -59,6 +59,7 @@ firefoxview-closed-tabs-title = Serrà dacurt
 firefoxview-closed-tabs-description2 = Avra danovamain paginas che ti has serrà en questa fanestra.
 firefoxview-closed-tabs-placeholder-header = Nagins tabs serrads dacurt
 firefoxview-closed-tabs-placeholder-body = Sche ti serras in tab en questa fanestra, al pos ti adina recuperar da qua.
+firefoxview-closed-tabs-placeholder-body2 = Sche ti serras in tab, al pos ti recuperar da qua.
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 firefoxview-closed-tabs-dismiss-tab =
@@ -82,6 +83,8 @@ firefoxview-collapse-button-show =
 firefoxview-collapse-button-hide =
     .title = Zuppentar la glista
 firefoxview-overview-nav = Navigaziun recenta
+    .title = Navigaziun recenta
+firefoxview-overview-header = Navigaziun recenta
     .title = Navigaziun recenta
 
 ## History in this context refers to browser history
@@ -124,3 +127,17 @@ firefoxview-opentabs-focus-tab =
     .title = Midar a quest tab
 firefoxview-show-more = Mussar dapli
 firefoxview-show-less = Mussar damain
+firefoxview-sort-history-by-date-label = Zavrar tenor data
+firefoxview-sort-history-by-site-label = Zavrar tenor website
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-history-date-today = Oz - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-yesterday = Ier - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+##
+
+firefoxview-show-all-history = Mussar l'entira cronologia

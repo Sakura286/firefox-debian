@@ -59,6 +59,7 @@ firefoxview-closed-tabs-title = Caewyd yn ddiweddar
 firefoxview-closed-tabs-description2 = Ail-agorwch dudalennau rydych wedi'u cau yn y ffenestr hon.
 firefoxview-closed-tabs-placeholder-header = Dim tabiau sydd wedi'u cau yn ddiweddar
 firefoxview-closed-tabs-placeholder-body = Pan fyddwch yn cau tab yn y ffenestr hon, gallwch chi ei nôl o'r fan hon.
+firefoxview-closed-tabs-placeholder-body2 = Pan fyddwch chi'n cau tab, gallwch chi ei nôl o fan hyn.
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 firefoxview-closed-tabs-dismiss-tab =
@@ -82,6 +83,8 @@ firefoxview-collapse-button-show =
 firefoxview-collapse-button-hide =
     .title = Cuddio rhestr
 firefoxview-overview-nav = Pori diweddar
+    .title = Pori diweddar
+firefoxview-overview-header = Pori diweddar
     .title = Pori diweddar
 
 ## History in this context refers to browser history
@@ -124,3 +127,17 @@ firefoxview-opentabs-focus-tab =
     .title = Symud i'r tab hwn
 firefoxview-show-more = Dangos rhagor
 firefoxview-show-less = Dangos llai
+firefoxview-sort-history-by-date-label = Trefnu yn ôl dyddiad
+firefoxview-sort-history-by-site-label = Trefnu yn ôl gwefan
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-history-date-today = Heddiw - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-yesterday = Ddoe - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+##
+
+firefoxview-show-all-history = Dangos yr holl hanes

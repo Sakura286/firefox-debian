@@ -32,10 +32,19 @@ about-logging-with-profiler-stacks-checkbox = Activar le traciamento del pila pr
 
 about-logging-preset-networking-label = Rete
 about-logging-preset-networking-description = Modulos de registro pro diagnosticar problemas de rete
+about-logging-preset-networking-cookie-label = Cookies
+about-logging-preset-networking-cookie-description = Modulos de registration pro diagnosticar problemas de cookies
+about-logging-preset-networking-websocket-label = WebSockets
+about-logging-preset-networking-websocket-description = Modulos de registration pro diagnosticar problemas de WebSocket
+about-logging-preset-networking-http3-label = HTTP/3
+about-logging-preset-networking-http3-description = Modulos de registration pro diagnosticar problemas de HTTP/3 e QUIC
 about-logging-preset-media-playback-label = Reproduction de medios
 about-logging-preset-media-playback-description = Modulos de registro pro diagnosticar problemas de reproduction de medios (non problemas de video-conferentias)
+about-logging-preset-webrtc-label = WebRTC
+about-logging-preset-webrtc-description = Modulos de registration pro diagnosticar appellos WebRTC
 about-logging-preset-custom-label = Personalisate
 about-logging-preset-custom-description = Modulos de registro seligite manualmente
+
 # Error handling
 about-logging-error = Error:
 
@@ -49,4 +58,5 @@ about-logging-unknown-profiler-preset = Pre-configuration del profilator “{ $v
 about-logging-unknown-option = Option de about:logging “{ $k }“ incognite
 about-logging-configuration-url-ignored = Configuration URL ignorate
 about-logging-file-and-profiler-override = Impossibile fortiar un file de exito e al mesme tempore supplantar le optiones del profilator
+
 about-logging-configured-via-url = Option configurate per URL

@@ -59,6 +59,7 @@ firefoxview-closed-tabs-title = Đã đóng gần đây
 firefoxview-closed-tabs-description2 = Mở lại các trang bạn đã đóng trong cửa sổ này.
 firefoxview-closed-tabs-placeholder-header = Không có thẻ nào đã đóng gần đây
 firefoxview-closed-tabs-placeholder-body = Khi bạn đóng một thẻ trong cửa sổ này, bạn có thể lấy nó từ đây.
+firefoxview-closed-tabs-placeholder-body2 = Khi bạn đóng một thẻ, bạn có thể tìm thấy nó từ đây.
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 firefoxview-closed-tabs-dismiss-tab =
@@ -82,6 +83,8 @@ firefoxview-collapse-button-show =
 firefoxview-collapse-button-hide =
     .title = Ẩn danh sách
 firefoxview-overview-nav = Duyệt web gần đây
+    .title = Duyệt web gần đây
+firefoxview-overview-header = Duyệt web gần đây
     .title = Duyệt web gần đây
 
 ## History in this context refers to browser history
@@ -124,3 +127,17 @@ firefoxview-opentabs-focus-tab =
     .title = Chuyển sang thẻ này
 firefoxview-show-more = Hiện thêm
 firefoxview-show-less = Hiện ít hơn
+firefoxview-sort-history-by-date-label = Sắp xếp theo ngày
+firefoxview-sort-history-by-site-label = Sắp xếp theo trang web
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-history-date-today = Hôm nay - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-yesterday = Hôm qua - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+##
+
+firefoxview-show-all-history = Xem tất cả lịch sử

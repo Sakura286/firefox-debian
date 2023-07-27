@@ -12,21 +12,38 @@ about-webrtc-document-title = Útroby WebRTC
 # translated. This string is used as a title for a file save dialog box.
 about-webrtc-save-page-dialog-title = uložiť about:webrtc ako
 
+## These labels are for a disclosure which contains the information for closed PeerConnection sections
+
+about-webrtc-closed-peerconnection-disclosure-show-msg = Zobraziť uzavreté PeerConnections
+about-webrtc-closed-peerconnection-disclosure-hide-msg = Skryť uzavreté PeerConnections
+
 ## AEC is an abbreviation for Acoustic Echo Cancellation.
 
 about-webrtc-aec-logging-msg-label = Záznam AEC
 about-webrtc-aec-logging-off-state-label = Spustiť záznam AEC
 about-webrtc-aec-logging-on-state-label = Zastaviť záznam AEC
 about-webrtc-aec-logging-on-state-msg = Záznam AEC je aktivovaný (rozprávajte sa niekoľko minút s volajúcim a potom zastavte záznam)
-# The autorefresh checkbox causes the page to autorefresh its content when checked
-about-webrtc-auto-refresh-label = Automatické obnovovanie
+about-webrtc-aec-logging-toggled-on-state-msg = Záznam AEC je aktivovaný (rozprávajte sa niekoľko minút s volajúcim a potom zastavte záznam)
+# Variables:
+#  $path (String) - The path to which the aec log file is saved.
+about-webrtc-aec-logging-toggled-off-state-msg = Zachytené záznamy je možné nájsť tu: { $path }
 
 ##
 
+# The autorefresh checkbox causes a stats section to autorefresh its content when checked
+about-webrtc-auto-refresh-label = Automatické obnovovanie
+# Determines the default state of the Auto Refresh check boxes
+about-webrtc-auto-refresh-default-label = Automaticky obnovovať
+# A button which forces a refresh of displayed statistics
+about-webrtc-force-refresh-button = Obnoviť
 # "PeerConnection" is a proper noun associated with the WebRTC module. "ID" is
 # an abbreviation for Identifier. This string should not normally be translated
 # and is used as a data label.
 about-webrtc-peerconnection-id-label = PeerConnection ID:
+# The number of DataChannels that a PeerConnection has opened
+about-webrtc-data-channels-opened-label = Otvorené dátové kanály:
+# The number of once open DataChannels that a PeerConnection has closed
+about-webrtc-data-channels-closed-label = Zatvorené dátové kanály:
 
 ## "SDP" is an abbreviation for Session Description Protocol, an IETF standard.
 ## See http://wikipedia.org/wiki/Session_Description_Protocol
@@ -80,6 +97,7 @@ about-webrtc-save-page-label = Uložiť stránku
 about-webrtc-debug-mode-msg-label = Režim ladenia
 about-webrtc-debug-mode-off-state-label = Spustiť režim ladenia
 about-webrtc-debug-mode-on-state-label = Zastaviť režim ladenia
+about-webrtc-enable-logging-label = Povoliť protokolovanie WebRTC
 about-webrtc-stats-heading = Štatistiky relácie
 about-webrtc-stats-clear = Vymazať históriu
 about-webrtc-log-heading = Denník pripojenia
@@ -88,7 +106,12 @@ about-webrtc-log-show-msg = zobraziť záznamy
     .title = kliknutím rozbalíte túto sekciu
 about-webrtc-log-hide-msg = skryť záznamy
     .title = kliknutím skryjete túto sekciu
+about-webrtc-log-section-show-msg = Zobraziť záznamy
+    .title = Kliknutím rozbalíte túto sekciu
+about-webrtc-log-section-hide-msg = Skryť záznamy
+    .title = Kliknutím skryjete túto sekciu
 about-webrtc-copy-report-button = Kopírovať správu
+about-webrtc-copy-report-history-button = Kopírovať históriu záznamov
 
 ## These are used to display a header for a PeerConnection.
 ## Variables:
@@ -99,6 +122,14 @@ about-webrtc-copy-report-button = Kopírovať správu
 
 about-webrtc-connection-open = [ { $browser-id } | { $id } ] { $url } { $now }
 about-webrtc-connection-closed = [ { $browser-id } | { $id } ] { $url } (ukončené) { $now }
+
+## These are used to indicate what direction media is flowing.
+## Variables:
+##  $codecs - a list of media codecs
+
+about-webrtc-short-send-receive-direction = Odosielanie/prijímanie: { $codecs }
+about-webrtc-short-send-direction = Odosielanie: { $codecs }
+about-webrtc-short-receive-direction = Prijímanie: { $codecs }
 
 ##
 
@@ -111,11 +142,19 @@ about-webrtc-raw-cand-show-msg = zobraziť raw candidates
     .title = kliknutím rozbalíte túto sekciu
 about-webrtc-raw-cand-hide-msg = skryť raw candidates
     .title = kliknutím skryjete túto sekciu
+about-webrtc-raw-cand-section-show-msg = Zobraziť raw candidates
+    .title = Kliknutím rozbalíte túto sekciu
+about-webrtc-raw-cand-section-hide-msg = Skryť raw candidates
+    .title = Kliknutím skryjete túto sekciu
 about-webrtc-priority = Priorita
 about-webrtc-fold-show-msg = zobraziť podrobnosti
     .title = kliknutím rozbalíte túto sekciu
 about-webrtc-fold-hide-msg = skryť podrobnosti
     .title = kliknutím skryjete túto sekciu
+about-webrtc-fold-default-show-msg = Zobraziť podrobnosti
+    .title = Kliknutím rozbalíte túto sekciu
+about-webrtc-fold-default-hide-msg = Skryť podrobnosti
+    .title = Kliknutím skryjete túto sekciu
 about-webrtc-dropped-frames-label = Vynechané snímky:
 about-webrtc-discarded-packets-label = Zahodené pakety:
 about-webrtc-decoder-label = Dekodér
@@ -184,9 +223,13 @@ about-webrtc-save-page-msg = stránka uložená do: { $path }
 about-webrtc-debug-mode-off-state-msg = denník sledovania je možné nájsť tu: { $path }
 about-webrtc-debug-mode-on-state-msg = režim ladenia je aktivovaný, denník sledovania tu: { $path }
 about-webrtc-aec-logging-off-state-msg = zachytené záznamy je možné nájsť tu: { $path }
-
-##
-
+# This path is used for saving the about:webrtc page so it can be attached to
+# bug reports.
+# Variables:
+#  $path (String) - The path to which the file is saved.
+about-webrtc-save-page-complete-msg = Stránka uložená do: { $path }
+about-webrtc-debug-mode-toggled-off-state-msg = Denník sledovania je možné nájsť tu: { $path }
+about-webrtc-debug-mode-toggled-on-state-msg = Režim ladenia je aktivovaný, denník sledovania tu: { $path }
 # This is the total number of frames encoded or decoded over an RTP stream.
 # Variables:
 #  $frames (Number) - The number of frames encoded or decoded.
@@ -263,6 +306,17 @@ about-webrtc-sdp-set-timestamp = Časová známka { NUMBER($timestamp, useGroupi
 
 about-webrtc-show-msg-sdp = Zobraziť SDP
 about-webrtc-hide-msg-sdp = Skryť SDP
+
+## These are displayed on the button that shows or hides the Media Context information disclosure.
+## The Media Context is the set of preferences and detected capabilities that informs
+## the negotiated CODEC settings.
+
+about-webrtc-media-context-show-msg = Zobraziť kontext médií
+about-webrtc-media-context-hide-msg = Skryť kontext médií
+about-webrtc-media-context-heading = Informácie o kontexte médií
+
+##
+
 
 ##
 

@@ -5,46 +5,15 @@
 
 ## The main browser window's title
 
-# These are the default window titles everywhere except macOS. The first two
-# attributes are used when the web content opened has no title:
+# These are the default window titles everywhere except macOS.
+# .data-title-default and .data-title-private are used when the web content
+# opened has no title:
 #
 # default - "Mozilla Firefox"
 # private - "Mozilla Firefox (Private Browsing)"
 #
-# The last two are for use when there *is* a content title.
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } (Priwatny modus)
-    .data-content-title-default = { $content-title } - { -brand-full-name }
-    .data-content-title-private = { $content-title } - { -brand-full-name } (Priwatny modus)
-# These are the default window titles on macOS. The first two are for use when
-# there is no content title:
-#
-# "default" - "Mozilla Firefox"
-# "private" - "Mozilla Firefox — (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Do not use the brand name in the last two attributes, as we do on non-macOS.
-#
-# Also note the other subtle difference here: we use a `-` to separate the
-# brand name from `(Private Browsing)`, which does not happen on other OSes.
-#
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window-mac =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } - (Priwatny modus)
-    .data-content-title-default = { $content-title }
-    .data-content-title-private = { $content-title } - (Priwatny modus)
-# These are the default window titles everywhere except macOS. The first two
-# attributes are used when the web content opened has no title:
-#
-# default - "Mozilla Firefox"
-# private - "Mozilla Firefox (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
+# .data-content-title-default and .data-content-title-private are for use when
+# there *is* a content title.
 # Variables:
 #  $content-title (String): the title of the web content.
 browser-main-window-window-titles =
@@ -52,14 +21,17 @@ browser-main-window-window-titles =
     .data-title-private = Priwatny modus { -brand-full-name }
     .data-content-title-default = { $content-title } – { -brand-full-name }
     .data-content-title-private = Priwatny modus { $content-title } – { -brand-full-name }
-# These are the default window titles on macOS. The first two are for use when
-# there is no content title:
+# These are the default window titles on macOS.
+# .data-title-default and .data-title-private are used when the web content
+# opened has no title:
+#
 #
 # "default" - "Mozilla Firefox"
 # "private" - "Mozilla Firefox — (Private Browsing)"
 #
-# The last two are for use when there *is* a content title.
-# Do not use the brand name in the last two attributes, as we do on non-macOS.
+# .data-content-title-default and .data-content-title-private are for use when
+# there *is* a content title.
+# Do not use the brand name in these, as we do on non-macOS.
 #
 # Also note the other subtle difference here: we use a `-` to separate the
 # brand name from `(Private Browsing)`, which does not happen on other OSes.
@@ -109,16 +81,12 @@ urlbar-xr-notification-anchor =
     .tooltiptext = Dialog za pšawa wirtuelneje reality wócyniś
 urlbar-storage-access-anchor =
     .tooltiptext = Dialog za pšawa pśeglědowańskeje aktiwity wócyniś
-urlbar-translate-notification-anchor =
-    .tooltiptext = Toś ten bok pśełožowaś
 urlbar-web-rtc-share-screen-notification-anchor =
     .tooltiptext = Źělenje wašych woknow abo wašeje wobrazowki ze sedłom zastojaś
 urlbar-indexed-db-notification-anchor =
     .tooltiptext = Wobceŕk powěźeńki składowanja offline wócyniś
 urlbar-password-notification-anchor =
     .tooltiptext = Wobceŕk powěźeńki składowanja gronidła wócyniś
-urlbar-translated-notification-anchor =
-    .tooltiptext = Pśełožowanje boka zastojaś
 urlbar-plugins-notification-anchor =
     .tooltiptext = Wužywanje tykacow zastojaś
 urlbar-web-rtc-share-devices-notification-anchor =
@@ -213,10 +181,6 @@ urlbar-star-add-bookmark =
 
 ## Page Action Context Menu
 
-page-action-manage-extension =
-    .label = Rozšyrjenje zastojaś…
-page-action-remove-extension =
-    .label = Rozšyrjenje wótwónoźeś
 page-action-manage-extension2 =
     .label = Rozšyrjenje zastojaś…
     .accesskey = R
@@ -395,6 +359,7 @@ identity-weak-encryption = Toś ten bok wužywa słabe koděrowanje.
 identity-insecure-login-forms = Pśizjawjenja, kótarež zapódawaju se na toś tom boku, by mógli wobgrozone byś.
 identity-https-only-connection-upgraded = (na HTTPS zaktualizěrowany)
 identity-https-only-label = Modus jano-HTTPS
+identity-https-only-label2 = Toś to sedło awtomatiski na wěsty zwisk aktualizěrowaś
 identity-https-only-dropdown-on =
     .label = Zašaltowany
 identity-https-only-dropdown-off =
@@ -403,6 +368,8 @@ identity-https-only-dropdown-off-temporarily =
     .label = Nachylu wušaltowany
 identity-https-only-info-turn-on2 = Zmóžniśo modus Jano-HTTPS, jolic cośo, až { -brand-short-name } zwisk aktualizěrujo, jolic móžno.
 identity-https-only-info-turn-off2 = Jolic se zda, až bok jo wobškóźony, cośo snaź  modus Jano-HTTPS za toś to sedło znjemóžniś. aby zasej njewěsty HTTP wužywał.
+identity-https-only-info-turn-on3 = Zmóžniśo aktualizacije HTTPS za toś to sedło, jolic cośo, až { -brand-short-name } zwisk aktualizěrujo, jolic móžno.
+identity-https-only-info-turn-off3 = Jolic se zda, až bok jo wobškóźony, cośo snaź  aktualizacije HTTPS za toś to sedło znjemóžniś. aby zasej njewěsty HTTP wužywał.
 identity-https-only-info-no-upgrade = Zwisk njedajo se z HTTP aktualizěrowaś.
 identity-permissions-storage-access-header = Sedła pśesegajuce cookieje
 identity-permissions-storage-access-hint = Toś te wobźělone mógu sedła pśesegajuce cookieje a sedłowe daty wužywaś, mjaztym až sćo na toś tom sedle.
@@ -413,7 +380,6 @@ identity-clear-site-data =
 identity-connection-not-secure-security-view = Njejsćo wěsće zwězany z toś tym sedłom.
 identity-connection-verified = Sćo wěsće zwězany z toś tym sedłom.
 identity-ev-owner-label = Certifikat wudany na:
-identity-description-custom-root = Mozilla toś togo certifikatowego wudawarja njepśipóznawa. Jo se snaź pśidał pśez waš źěłowy system abo wót administratora. <label data-l10n-name="link">Dalšne informacije</label>
 identity-description-custom-root2 = Mozilla toś togo certifikatowego wudawarja njepśipóznawa. Jo se snaź pśidał pśez waš źěłowy system abo wót administratora.
 identity-remove-cert-exception =
     .label = Wuwześe wótpóraś
@@ -422,17 +388,12 @@ identity-description-insecure = Waš zwisk z toś tym sedłom njejo priwatny. Dr
 identity-description-insecure-login-forms = Pśizjawjeńske informacije, kótarež zapódawaśo na toś tom boku, njejsu wěste a by mógli se wobgrozyś.
 identity-description-weak-cipher-intro = Waš zwisk z websedłom wužywa słabe koděrowanje a njejo priwatny.
 identity-description-weak-cipher-risk = Druge luźe mógu se waše informacije woglědaś abo zaźaržanje websedła změniś.
-identity-description-active-blocked = { -brand-short-name } jo źěle toś togo boka blokěrował, kótarež njejsu wěste. <label data-l10n-name="link">Dalšne informacije</label>
 identity-description-active-blocked2 = { -brand-short-name } jo źěle toś togo boka blokěrował, kótarež njejsu wěste.
 identity-description-passive-loaded = Waš zwisk njejo priwatny a druge mógli informacije wiźeś, kótarež źěliśo ze sedłom.
-identity-description-passive-loaded-insecure = Websedło wopśimujo wopśimjeśe, kótarež njejo wěste (ako na pśikład wobraze). <label data-l10n-name="link">Dalšne informacije</label>
-identity-description-passive-loaded-mixed = Lěcrownož { -brand-short-name } jo wopśimjeśe blokěrował, jo hyšći wopśimjeśe na boku, kótarež njejo wěste (na pśikład wobraze). <label data-l10n-name="link">Dalšne informacije</label>
 identity-description-passive-loaded-insecure2 = Websedło wopśimujo wopśimjeśe, kótarež njejo wěste (ako na pśikład wobraze).
 identity-description-passive-loaded-mixed2 = Lěcrownož { -brand-short-name } jo wopśimjeśe blokěrował, jo hyšći wopśimjeśe na boku, kótarež njejo wěste (na pśikład wobraze).
 identity-description-active-loaded = Toś to websedło wopśimujo wopśimjeśe, kótarež njejo wěste (na pśikład skripty) a waš zwisk z nim njejo priwatny.
 identity-description-active-loaded-insecure = Druge luźe mógu informacije wiźeś, kótarež źěliśo z toś tym sedłom (na pśikład gronidła, powěsći, kreditne kórty atd.).
-identity-learn-more =
-    .value = Dalšne informacije
 identity-disable-mixed-content-blocking =
     .label = Šćit nachylnje znjemóžniś
     .accesskey = z
@@ -518,13 +479,6 @@ popup-select-window-or-screen =
     .label = Wokno abo wobrazowka:
     .accesskey = W
 popup-all-windows-shared = Wšykne widobne wokna na wašej wobrazowce budu se źěliś.
-popup-screen-sharing-block =
-    .label = Blokěrowaś
-    .accesskey = B
-popup-screen-sharing-always-block =
-    .label = Pśecej blokěrowaś
-    .accesskey = P
-popup-mute-notifications-checkbox = Powěźeńki websedła pśi źělenju pódušyś
 
 ## WebRTC window or screen share tab switch warning
 
@@ -537,7 +491,6 @@ sharing-warning-disable-for-session =
 
 ## DevTools F12 popup
 
-enable-devtools-popup-description = Aby tastu F12 wužywał, wócyńśo nejpjerwjej DevTools pśez meni Webwuwijaŕ.
 enable-devtools-popup-description2 = Aby tastu F12 wužywał, wócyńśo nejpjerwjej DevTools pśez meni Rědy wobglědowaka.
 
 ## URL Bar
@@ -688,6 +641,11 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Wobraz we wobrazu wócyniś ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Wobraz we wobrazu zacyniś ({ $shortcut })
+picture-in-picture-panel-header = Wobraz-we-wobrazu
+picture-in-picture-panel-headline = Toś to websedło wobraz-we-wobrazu njepśiraźujo
+picture-in-picture-panel-body = Wideo se snaź ako wót wuwijarja wótglědane njepokazuju, mjaztym až Wobraz-we-wobrazu jo zmóžnjony.
+picture-in-picture-enable-toggle =
+    .label = Weto zmóžniś
 
 ## Full Screen and Pointer Lock UI
 
@@ -704,19 +662,6 @@ fullscreen-exit-mac-button = Połnu wobrazowku (esc) skóńcyś
 #  $domain (String): the domain that is using pointer-lock, e.g. "mozilla.org"
 pointerlock-warning-domain = <span data-l10n-name="domain">{ $domain }</span> ma kontrolu nad wašeju špěrku. Tłocćo Esc, aby kontrolu slědk dostał.
 pointerlock-warning-no-domain = Toś ten dokument ma kontrolu nad wašeju špěrku. Tłocćo Esc, aby kontrolu slědk dostał.
-
-## Subframe crash notification
-
-crashed-subframe-message = <strong>Źěl toś togo boka jo wowalił.</strong> Aby { -brand-product-name } wó toś tom problemje informěrował a jen malsnjej rozwězował, pósćelśo pšosyym wowaleńsku rozpšawu.
-# The string for crashed-subframe-title.title should match crashed-subframe-message,
-# but without any markup.
-crashed-subframe-title =
-    .title = Źěl toś togo boka jo wowalił. Aby { -brand-product-name } wó toś tom problemje informěrował a jen malsnjej rozwězował, pósćelśo pšosyym wowaleńsku rozpšawu.
-crashed-subframe-learnmore-link =
-    .value = Dalšne informacije
-crashed-subframe-submit =
-    .label = Rozpšawu wótpósłaś
-    .accesskey = R
 
 ## Bookmarks panels, menus and toolbar
 
@@ -769,8 +714,6 @@ bookmarks-search =
     .label = Cytańske znamjenja pytaś
 bookmarks-tools =
     .label = Rědy za cytańske znamjenja
-bookmarks-bookmark-edit-panel =
-    .label = Toś to cytańske znamje wobźěłaś
 bookmarks-subview-edit-bookmark =
     .label = Toś to cytańske znamje wobźěłaś …
 # The aria-label is a spoken label that should not include the word "toolbar" or
@@ -786,9 +729,6 @@ bookmarks-toolbar-placeholder =
     .title = Zapiski rědki cytańskich znamjenjow
 bookmarks-toolbar-placeholder-button =
     .label = Zapiski rědki cytańskich znamjenjow
-# "Bookmark" is a verb, as in "Add current tab to bookmarks".
-bookmarks-current-tab =
-    .label = Aktualny rejtarik ako cytańske znamje składowaś
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-subview-bookmark-tab =
     .label = Aktualny rejtarik ako cytańske znamje składowaś …
@@ -814,11 +754,6 @@ repair-text-encoding-button =
 
 ## Customize Toolbar Buttons
 
-# Variables:
-#  $shortcut (String): keyboard shortcut to open the add-ons manager
-toolbar-addons-themes-button =
-    .label = Dodanki a drastwy
-    .tooltiptext = Zastojśo swóje dodanki a drastwy ({ $shortcut })
 # Variables:
 #  $shortcut (String): keyboard shortcut to open settings (only on macOS)
 toolbar-settings-button =
@@ -868,13 +803,6 @@ eme-notifications-drm-content-playing-dismiss-accesskey = Z
 
 panel-save-update-username = Wužywarske mě
 panel-save-update-password = Gronidło
-
-## Add-on removal warning
-
-# Variables:
-#  $name (String): The name of the addon that will be removed.
-addon-removal-title = { $name } wótwónoźeś?
-addon-removal-abuse-report-checkbox = { -vendor-short-name } toś to rozšyrjenje k wěsći daś
 
 ##
 
@@ -943,8 +871,6 @@ navbar-library =
     .tooltiptext = Historiju, skłaźone cytańske znamjenja a wěcej pokazaś
 navbar-search =
     .title = Pytaś
-navbar-accessibility-indicator =
-    .tooltiptext = Funkcije bźezbariernošći zmóžnjone
 # Name for the tabs toolbar as spoken by screen readers. The word
 # "toolbar" is appended automatically and should not be included in
 # in the string
@@ -986,6 +912,15 @@ unified-extensions-button-permissions-needed =
         Rozšyrjenja
         Pšawa trjebne
 
+## Unified extensions button when some extensions are quarantined.
+## Note that the new line is intentionally part of the tooltip.
+
+unified-extensions-button-quarantined =
+    .label = Rozšyrjenja
+    .tooltiptext =
+        Rozšyrjenja
+        Někotare rozšyrjenja njejsu dowólone
+
 ## Autorefresh blocker
 
 refresh-blocked-refresh-label = { -brand-short-name } jo toś ten bok pśi awtomatiskem znowegocytanju zajźował.
@@ -996,15 +931,10 @@ refresh-blocked-allow =
 
 ## Firefox Relay integration
 
-firefox-relay-offer-why-relay = { -relay-brand-name } wašu napšawdnu e-mailowu adresu maskěrujo, aby was pśed datowymi źěrami a spamom šćitał.
-firefox-relay-offer-how-we-integrate = Gaž pókšacujośo, móžośo nowe e-mailowe maski { -relay-brand-short-name } direktnje ze swójogo zastojnika gronidłow { -brand-shorter-name } generěrowaś.
+firefox-relay-offer-why-to-use-relay = Naše wěste, lažko wužywajobne maski wašu identitu šćitaju a chowaju wašu e-mailowu adresu, aby spamoju zajźowali.
 # Variables:
-#  $sitename (String): name of the site where user enters their Relay mask
 #  $useremail (String): user email that will receive messages
-firefox-relay-offer-what-relay-does = Pósrědnjamy wšykne mejlki wót <strong>{ $sitename }</strong> do <strong>{ $useremail }</strong> dalej.
-
-## Popup Notification
-
+firefox-relay-offer-what-relay-provides = Wšykne mejlki, kótarež se na waše e-mailowe maski sćelu, se do <strong>{ $useremail }</strong> dalej pósrědnjaju (snaźkuli rozsuźujośo je blokěrowaś).
 firefox-relay-offer-legal-notice = Gaž na „E-mailowu masku wužywaś“ klikaśo, zwolijośo do <label data-l10n-name="tos-url">wužywańskich wuměnjenjow</label>> a <label data-l10n-name="privacy-url">powěźeńki priwatnosći</label>.
 
 ## Add-on Pop-up Notifications

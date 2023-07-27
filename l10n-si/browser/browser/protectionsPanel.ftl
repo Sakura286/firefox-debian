@@ -64,7 +64,7 @@ protections-panel-site-not-working-view-issue-list-forms = ආකෘති
 protections-panel-site-not-working-view-issue-list-payments = ගෙවීම්
 protections-panel-site-not-working-view-issue-list-comments = අදහස්
 protections-panel-site-not-working-view-issue-list-videos = දෘශ්‍යක
-protections-panel-site-not-working-view-issue-list-fonts = අකුරු
+protections-panel-site-not-working-view-issue-list-fonts = රුවකුරු
 protections-panel-site-not-working-view-send-report = වාර්තාවක් යවන්න
 
 ##
@@ -97,6 +97,11 @@ protections-panel-cookie-banner-handling-disabled = මෙම අඩවියට
 protections-panel-cookie-banner-handling-undetected = අඩවියට සහාය නොදක්වයි
 protections-panel-cookie-banner-view-title =
     .title = දත්තකඩ පතාක අවකරණය
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+protections-panel-cookie-banner-view-turn-off-for-site = { $host } සඳහා දත්තකඩ පතාක අවකරණය අක්‍රිය කරන්නද?
+protections-panel-cookie-banner-view-turn-on-for-site = මෙම අඩවියට දත්තකඩ පතාක අවකරණය සක්‍රිය කරන්නද?
+protections-panel-cookie-banner-view-cookie-clear-warning = { -brand-short-name } මෙම අඩවියේ දත්තකඩ ඉවත් කර පිටුව නැවුම් කරයි. සියළුම දත්තකඩ මැකීමෙන් බඩු කරත්ත හිස් වීමට හෝ ඔබව නික්මවීමට ඉඩ ඇත.
 protections-panel-cookie-banner-view-turn-on-description = { -brand-short-name } සහාය දක්වන අඩවිවල තිබෙන සියළුම දත්තකඩ ඉල්ලීම් ස්වයංක්‍රීයව ප්‍රතික්‍ෂේප කිරීමට උත්සාහ කරයි.
 protections-panel-cookie-banner-view-cancel = අවලංගු
 protections-panel-cookie-banner-view-turn-off = අක්‍රිය කරන්න

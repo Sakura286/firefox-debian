@@ -128,8 +128,6 @@ profiler-popup-button-recording =
 profiler-popup-button-capturing =
     .label = Profilerare
     .tooltiptext = Profileraren fångar en profil
-profiler-popup-title =
-    .value = { -profiler-brand-name }
 profiler-popup-header-text = { -profiler-brand-name }
 profiler-popup-reveal-description-button =
     .aria-label = Avslöja mer information
@@ -166,11 +164,6 @@ profiler-popup-capture-shortcut =
 
 
 # Presets and their l10n IDs are defined in the file
-# devtools/client/performance-new/popup/background.jsm.js
-# Please take care that the same values are also defined in devtools' perftools.ftl.
-
-
-# Presets and their l10n IDs are defined in the file
 # devtools/client/performance-new/shared/background.jsm.js
 # Please take care that the same values are also defined in devtools' perftools.ftl.
 
@@ -200,8 +193,6 @@ profiler-popup-presets-custom-label =
 
 appmenu-manage-history =
     .label = Hantera historik
-appmenu-reopen-all-tabs = Återöppna alla flikar
-appmenu-reopen-all-windows = Återöppna alla fönster
 appmenu-restore-session =
     .label = Återställ föregående session
 appmenu-clear-history =
@@ -234,7 +225,7 @@ appmenu-help-share-ideas =
     .label = Dela idéer och feedback...
     .accesskey = D
 appmenu-help-switch-device =
-    .label = Byter till en ny enhet
+    .label = Byta till en ny enhet
 
 ## appmenu-help-enter-troubleshoot-mode and appmenu-help-exit-troubleshoot-mode
 ## are mutually exclusive, so it's possible to use the same accesskey for both.

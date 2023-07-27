@@ -18,6 +18,10 @@ support-addons-type = Tipo
 support-addons-enabled = Activado
 support-addons-version = Versión
 support-addons-id = ID
+legacy-user-stylesheets-title = Hojas de estilo de usuario heredadas
+legacy-user-stylesheets-enabled = Activa
+legacy-user-stylesheets-stylesheet-types = Hojas de estilo
+legacy-user-stylesheets-no-stylesheets-found = No se encontraron hojas de estilo
 security-software-title = Software de seguridad
 security-software-type = Tipo
 security-software-name = Nombre
@@ -182,6 +186,7 @@ media-codec-support-hw-decoding = Decodificación por hardware
 media-codec-support-codec-name = Nombre del códec
 media-codec-support-supported = Soportado
 media-codec-support-unsupported = No soportado
+media-codec-support-error = Información de soporte de códec no disponible. Vuelve a intentarlo después de reproducir un archivo multimedia.
 
 ##
 

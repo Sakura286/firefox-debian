@@ -19,6 +19,7 @@ support-addons-type = Навъ
 support-addons-enabled = Фаъол аст
 support-addons-version = Силсила
 support-addons-id = Рақами мушаххас
+legacy-user-stylesheets-enabled = Фаъол
 security-software-title = Нармафзори амният
 security-software-type = Навъ
 security-software-name = Ном
@@ -183,6 +184,7 @@ media-codec-support-hw-decoding = Рамзкушоии сахтафзорӣ
 media-codec-support-codec-name = Номи кодек
 media-codec-support-supported = Дастгирӣ мешавад
 media-codec-support-unsupported = Дастгирӣ намешавад
+media-codec-support-error = Маълумоти дастгирии кодек дастнорас аст. Пас аз пахш кардани файли расона аз нав кӯшиш кунед.
 
 ##
 

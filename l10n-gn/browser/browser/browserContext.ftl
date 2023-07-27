@@ -86,38 +86,6 @@ main-context-menu-page-save =
 
 ## Simple menu items
 
-main-context-menu-bookmark-add =
-    .aria-label = Kuatiarogue mbojoapy
-    .accesskey = m
-    .tooltiptext = Kuatiarogue mbojoapy
-# This menuitem is only visible on macOS
-# Cannot be shown at the same time as main-context-menu-bookmark-edit-mac,
-# so should probably have the same access key if possible.
-main-context-menu-bookmark-add-mac =
-    .label = Kuatiarogue rechaukaha
-    .accesskey = m
-# This menuitem is only visible on macOS
-# Cannot be shown at the same time as main-context-menu-bookmark-add-mac,
-# so should probably have the same access key if possible.
-main-context-menu-bookmark-edit-mac =
-    .label = Techaukaha mbosako’i
-    .accesskey = m
-# Variables
-#   $shortcut (String) - A keyboard shortcut for the add bookmark command.
-main-context-menu-bookmark-add-with-shortcut =
-    .aria-label = Kuatiarogue mbojoapy
-    .accesskey = m
-    .tooltiptext = Kuatiarogue ({ $shortcut }) mbojoapy
-main-context-menu-bookmark-change =
-    .aria-label = Ko techaukaha mbosako’i
-    .accesskey = m
-    .tooltiptext = Ko techaukaha mbosako’i
-# Variables
-#   $shortcut (String) - A keyboard shortcut for the edit bookmark command.
-main-context-menu-bookmark-change-with-shortcut =
-    .aria-label = Ko techaukaha mbosako’i
-    .accesskey = m
-    .tooltiptext = Ko techaukaha mbosako’i ({ $shortcut })
 main-context-menu-bookmark-page =
     .aria-label = Embojuaju kuatiarogue rechaukaháre…
     .accesskey = m
@@ -165,9 +133,6 @@ main-context-menu-open-link-new-window =
 main-context-menu-open-link-new-private-window =
     .label = Ovetã ñemi pyahu joajuhápe jeike
     .accesskey = P
-main-context-menu-bookmark-link =
-    .label = Embojuapy joajuha techaukaháre
-    .accesskey = B
 main-context-menu-bookmark-link-2 =
     .label = Embojuaju joajuha techaukaháre…
     .accesskey = B
@@ -191,6 +156,11 @@ main-context-menu-copy-phone =
 main-context-menu-copy-link-simple =
     .label = Emonguatia juajuha
     .accesskey = L
+# This command copies the link, removing additional
+# query parameters used to track users across sites.
+main-context-menu-strip-on-share-link =
+    .label = Emonguatia juajuha tenda rapykueho’ỹre
+    .accesskey = y
 
 ## Media (video/audio) controls
 ##
@@ -307,12 +277,6 @@ main-context-menu-video-email =
 main-context-menu-audio-email =
     .label = Mba’epu mondo…
     .accesskey = a
-main-context-menu-plugin-play =
-    .label = Mba’ejoajurã myendy
-    .accesskey = c
-main-context-menu-plugin-hide =
-    .label = Mba’ejoajurã moñemi
-    .accesskey = H
 main-context-menu-save-to-pocket =
     .label = Eñongatu kuatiarogue { -pocket-brand-name }-pe
     .accesskey = k
@@ -363,9 +327,6 @@ main-context-menu-frame-open-window =
 main-context-menu-frame-reload =
     .label = Kora myenyhẽjey
     .accesskey = R
-main-context-menu-frame-bookmark =
-    .label = Ko ovetã’i techaukaháre mbojoapy
-    .accesskey = m
 main-context-menu-frame-add-bookmark =
     .label = Embojuaju kora techaukaháre…
     .accesskey = m
@@ -381,9 +342,6 @@ main-context-menu-frame-view-source =
 main-context-menu-frame-view-info =
     .label = Kora marandu jehecha
     .accesskey = I
-main-context-menu-print-selection =
-    .label = Embokuatia jeporavopy
-    .accesskey = r
 main-context-menu-print-selection-2 =
     .label = Embokuatia jeporavopy…
     .accesskey = r

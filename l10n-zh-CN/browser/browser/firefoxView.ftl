@@ -23,14 +23,20 @@ firefoxview-tabpickup-progress-label = 完成 { $percentValue }%
 firefoxview-tabpickup-step-signin-header = 无缝切换设备
 firefoxview-tabpickup-step-signin-description = 请先登录或创建账户，即可在此处接收手机上的标签页。
 firefoxview-tabpickup-step-signin-primarybutton = 继续
+firefoxview-syncedtabs-signin-primarybutton = 登录或注册
 firefoxview-tabpickup-adddevice-header = 与您的手机或平板电脑同步 { -brand-product-name }
 firefoxview-tabpickup-adddevice-description = 下载移动版 { -brand-product-name } 并登录。
 firefoxview-tabpickup-adddevice-learn-how = 了解要如何做
 firefoxview-tabpickup-adddevice-primarybutton = 下载 { -brand-product-name } 移动版
+firefoxview-syncedtabs-adddevice-header = 在您的其他设备上登录 { -brand-product-name }
+firefoxview-syncedtabs-adddevice-primarybutton = 试试 { -brand-product-name } 移动版
 firefoxview-tabpickup-synctabs-header = 开启标签页同步
 firefoxview-tabpickup-synctabs-description = 允许 { -brand-short-name } 跨设备共享标签页。
 firefoxview-tabpickup-synctabs-learn-how = 了解要如何做
 firefoxview-tabpickup-synctabs-primarybutton = 同步打开的标签页
+firefoxview-syncedtabs-synctabs-header = 更新您的同步设置
+firefoxview-syncedtabs-synctabs-description = 要查看来自其他设备的标签页，您需要同步打开的标签页。
+firefoxview-syncedtabs-synctabs-checkbox = 允许同步打开的标签页
 firefoxview-tabpickup-fxa-admin-disabled-header = 您的组织已禁用同步服务
 firefoxview-tabpickup-fxa-admin-disabled-description = 由于您的管理员已禁用同步服务，{ -brand-short-name } 无法跨设备同步标签页。
 firefoxview-tabpickup-network-offline-header = 请检查您的互联网连接
@@ -46,6 +52,7 @@ firefoxview-tabpickup-password-locked-header = 请输入您的主密码以查看
 firefoxview-tabpickup-password-locked-description = 若要接收您的标签页，需先输入 { -brand-short-name } 的主密码。
 firefoxview-tabpickup-password-locked-link = 详细了解
 firefoxview-tabpickup-password-locked-primarybutton = 请输入主密码
+firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">了解更多</a>
 firefoxview-tabpickup-signed-out-header = 登录以重新连接
 firefoxview-tabpickup-signed-out-description = 登录 { -fxaccount-brand-name }即可重新连接并取回标签页。
 firefoxview-tabpickup-signed-out-primarybutton = 登录
@@ -59,6 +66,7 @@ firefoxview-closed-tabs-title = 最近关闭
 firefoxview-closed-tabs-description2 = 再次打开您在此窗口关闭的页面。
 firefoxview-closed-tabs-placeholder-header = 暂无最近关闭的标签页
 firefoxview-closed-tabs-placeholder-body = 此窗口中关闭的标签页，可在该处找回。
+firefoxview-closed-tabs-placeholder-body2 = 关闭选项卡后，您可以在此处找回。
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 firefoxview-closed-tabs-dismiss-tab =
@@ -83,12 +91,16 @@ firefoxview-collapse-button-hide =
     .title = 隐藏列表
 firefoxview-overview-nav = 近期浏览
     .title = 近期浏览
+firefoxview-overview-header = 近期浏览
+    .title = 近期浏览
 
 ## History in this context refers to browser history
 
 firefoxview-history-nav = 历史记录
     .title = 历史记录
 firefoxview-history-header = 历史记录
+firefoxview-history-context-delete = 从历史记录中删除
+    .accesskey = D
 
 ## Open Tabs in this context refers to all open tabs in the browser
 
@@ -110,7 +122,7 @@ firefoxview-synced-tabs-header = 来自其他设备的标签页
 
 ##
 
-# Used for a link in collapsible cards, in the 'Recent browsing' page of Firefox View
+# Used for a link in collapsible cards, in the ’Recent browsing’ page of Firefox View
 firefoxview-view-all-link = 查看所有
 # Variables:
 #   $winID (Number) - The index of the owner window for this set of tabs
@@ -124,3 +136,50 @@ firefoxview-opentabs-focus-tab =
     .title = 切换到此标签页
 firefoxview-show-more = 展开
 firefoxview-show-less = 折叠
+firefoxview-sort-history-by-date-label = 按日期排序
+firefoxview-sort-history-by-site-label = 按网站排序
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-history-date-today = 今天 - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-yesterday = 昨天 - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+firefoxview-history-site-localhost = （本地文件）
+
+##
+
+firefoxview-show-all-history = 显示所有历史
+firefoxview-view-more-browsing-history = 查看更多浏览历史
+
+## Message displayed in Firefox View when the user has no history data
+
+
+##
+
+# Button text for choosing a browser within the ’Import history from another browser’ banner
+firefoxview-choose-browser-button = 选择浏览器
+    .title = 选择浏览器
+
+## Message displayed in Firefox View when the user has chosen to never remember History
+
+
+##
+
+# This label is read by screen readers when focusing the close button for the "Import history from another browser" banner in Firefox View
+firefoxview-import-history-close-button =
+    .aria-label = 关闭
+    .title = 关闭
+
+## Text displayed in a dismissable banner to import bookmarks/history from another browser
+
+
+## Message displayed in Firefox View when the user has no recently closed tabs data
+
+
+##
+

@@ -71,17 +71,6 @@ restart-later = Restart Later
 ## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
 ##
 ## Variables:
-##   $name (String): name of the extension
-
-
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
@@ -205,25 +194,15 @@ containers-remove-cancel-button = Don’t remove this Container
 language-and-appearance-header = Language and Appearance
 preferences-web-appearance-header = Web site appearance
 preferences-web-appearance-description = Some web sites adapt their colour scheme based on your preferences. Choose which colour scheme you’d like to use for those sites.
-preferences-web-appearance-choice-browser = { -brand-short-name } theme
-preferences-web-appearance-choice-system = System theme
 preferences-web-appearance-choice-auto = Automatic
 preferences-web-appearance-choice-light = Light
 preferences-web-appearance-choice-dark = Dark
-preferences-web-appearance-choice-tooltip-browser =
-    .title = Match your { -brand-short-name } theme settings for web site backgrounds and content.
-preferences-web-appearance-choice-tooltip-system =
-    .title = Match your system settings for web site backgrounds and content.
 preferences-web-appearance-choice-tooltip-auto =
     .title = Automatically change web site backgrounds and content based on your system settings and { -brand-short-name } theme.
 preferences-web-appearance-choice-tooltip-light =
     .title = Use a light appearance for web site backgrounds and content.
 preferences-web-appearance-choice-tooltip-dark =
     .title = Use a dark appearance for web site backgrounds and content.
-preferences-web-appearance-choice-input-browser =
-    .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
-preferences-web-appearance-choice-input-system =
-    .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
 preferences-web-appearance-choice-input-auto =
     .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
@@ -478,6 +457,9 @@ browsing-use-onscreen-keyboard =
 browsing-use-cursor-navigation =
     .label = Always use the cursor keys to navigate within pages
     .accesskey = k
+browsing-use-full-keyboard-navigation =
+    .label = Use the tab key to move focus between form controls and links
+    .accesskey = t
 browsing-search-on-start-typing =
     .label = Search for text when you start typing
     .accesskey = x
@@ -518,10 +500,6 @@ home-newtabs-mode-label = New tabs
 home-restore-defaults =
     .label = Restore Defaults
     .accesskey = R
-# "Firefox" should be treated as a brand and kept in English,
-# while "Home" and "(Default)" can be localized.
-home-mode-choice-default =
-    .label = Firefox Home (Default)
 home-mode-choice-default-fx =
     .label = { -firefox-home-brand-name } (Default)
 home-mode-choice-custom =
@@ -547,8 +525,6 @@ choose-bookmark =
 
 ## Home Section - Firefox Home Content Customization
 
-home-prefs-content-header = Firefox Home Content
-home-prefs-content-description = Choose what content you want on your Firefox Home screen.
 home-prefs-content-header2 = { -firefox-home-brand-name } Content
 home-prefs-content-description2 = Choose what content you want on your { -firefox-home-brand-name } screen.
 home-prefs-search-header =
@@ -558,10 +534,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Sites you save or visit
 home-prefs-shortcuts-by-option-sponsored =
     .label = Sponsored shortcuts
-
-## Variables:
-##  $provider (String): Name of the corresponding content provider, e.g "Pocket".
-
 
 ## Variables:
 ##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
@@ -681,10 +653,6 @@ containers-settings-button =
 containers-remove-button =
     .label = Remove
 
-## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
-## more discrete ("signed in" no longer means "and sync is connected").
-
-
 ## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
@@ -702,9 +670,6 @@ sync-signedout-account-signin3 =
 # They can be moved within the sentence as needed to adapt
 # to your language, but should not be changed or translated.
 sync-mobile-promo = Download Firefox for <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> or <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a> to synchronise with your mobile device.
-
-## Firefox Account - Signed in
-
 
 ## Firefox account - Signed in
 
@@ -754,7 +719,6 @@ prefs-syncing-button =
 
 ## The list of things currently syncing.
 
-sync-currently-syncing-heading = You are currently synchronising these items:
 sync-syncing-across-devices-heading = You are synchronising these items across all your connected devices:
 sync-currently-syncing-bookmarks = Bookmarks
 sync-currently-syncing-history = History
@@ -770,13 +734,6 @@ sync-change-options =
 
 ## The "Choose what to sync" dialog.
 
-sync-choose-what-to-sync-dialog =
-    .title = Choose What To Synchronise
-    .style = width: 36em; min-height: 35em;
-    .buttonlabelaccept = Save Changes
-    .buttonaccesskeyaccept = S
-    .buttonlabelextra2 = Disconnect…
-    .buttonaccesskeyextra2 = D
 sync-choose-what-to-sync-dialog3 =
     .title = Choose What To Synchronise
     .style = min-width: 36em;
@@ -863,8 +820,6 @@ forms-breach-alerts =
     .label = Show alerts about passwords for breached web sites
     .accesskey = b
 forms-breach-alerts-learn-more-link = Learn more
-relay-integration =
-    .label = Enable { -relay-brand-name } in your { -brand-short-name } password manager
 preferences-relay-integration-checkbox =
     .label = Suggest { -relay-brand-name } email masks to protect your email address
 relay-integration-learn-more-link = Learn more
@@ -982,8 +937,6 @@ sitedata-option-block-cross-site-cookies =
     .label = Cross-site tracking cookies, and isolate other cross-site cookies
 sitedata-option-block-unvisited =
     .label = Cookies from unvisited web sites
-sitedata-option-block-all-third-party =
-    .label = All third-party cookies (may cause web sites to break)
 sitedata-option-block-all-cross-site-cookies =
     .label = All cross-site cookies (may cause web sites to break)
 sitedata-option-block-all =
@@ -1002,7 +955,7 @@ sitedata-cookies-exceptions =
 
 cookie-banner-handling-header = Cookie Banner Reduction
 cookie-banner-handling-description = { -brand-short-name } automatically tries to reject cookie requests on cookie banners on supported sites.
-cookie-banner-learn-more = Learn more
+cookie-banner-learn-more = Learn More
 forms-handle-cookie-banners =
     .label = Reduce Cookie Banners
 
@@ -1063,7 +1016,6 @@ content-blocking-etp-strict-desc = Stronger protection, but may cause some sites
 content-blocking-etp-custom-desc = Choose which trackers and scripts to block.
 content-blocking-etp-blocking-desc = { -brand-short-name } blocks the following:
 content-blocking-private-windows = Tracking content in Private Windows
-content-blocking-cross-site-cookies-in-all-windows = Cross-site cookies in all windows (includes tracking cookies)
 content-blocking-cross-site-cookies-in-all-windows2 = Cross-site cookies in all windows
 content-blocking-cross-site-tracking-cookies = Cross-site tracking cookies
 content-blocking-all-cross-site-cookies-private-windows = Cross-site cookies in Private Windows
@@ -1072,15 +1024,9 @@ content-blocking-social-media-trackers = Social media trackers
 content-blocking-all-cookies = All cookies
 content-blocking-unvisited-cookies = Cookies from unvisited sites
 content-blocking-all-windows-tracking-content = Tracking content in all windows
-content-blocking-all-third-party-cookies = All third-party cookies
 content-blocking-all-cross-site-cookies = All cross-site cookies
 content-blocking-cryptominers = Cryptominers
 content-blocking-fingerprinters = Fingerprinters
-# "Test pilot" is used as a verb. Possible alternatives:
-# "Be the first to try", "Join an early experiment".
-content-blocking-etp-standard-tcp-rollout-checkbox =
-    .label = Test pilot our most powerful privacy feature ever
-    .accesskey = T
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 

@@ -71,17 +71,6 @@ restart-later = Reiniciar más tarde
 ## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
 ##
 ## Variables:
-##   $name (String): name of the extension
-
-
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
@@ -205,25 +194,15 @@ containers-remove-cancel-button = No remover este contenedor
 language-and-appearance-header = Idioma y apariencia
 preferences-web-appearance-header = Apariencia del sitio web
 preferences-web-appearance-description = Algunos sitios web adaptan su combinación de colores según tus preferencias. Elige qué combinación de colores te gustaría usar para esos sitios.
-preferences-web-appearance-choice-browser = Tema de { -brand-short-name }
-preferences-web-appearance-choice-system = Tema del sistema
 preferences-web-appearance-choice-auto = Automático
 preferences-web-appearance-choice-light = Claro
 preferences-web-appearance-choice-dark = Oscuro
-preferences-web-appearance-choice-tooltip-browser =
-    .title = Haz coincidir la configuración de tu tema de { -brand-short-name } con los fondos y el contenido de los sitios web.
-preferences-web-appearance-choice-tooltip-system =
-    .title = Haz coincidir la configuración de tu sistema con los fondos y el contenido de los sitios web.
 preferences-web-appearance-choice-tooltip-auto =
     .title = Cambia automáticamente los fondos y el contenido del sitio web según los ajustes de tu sistema y el tema de { -brand-short-name }.
 preferences-web-appearance-choice-tooltip-light =
     .title = Usa una apariencia clara para los fondos y el contenido de los sitios web.
 preferences-web-appearance-choice-tooltip-dark =
     .title = Usa una apariencia oscura para los fondos y el contenido de los sitios web.
-preferences-web-appearance-choice-input-browser =
-    .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
-preferences-web-appearance-choice-input-system =
-    .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
 preferences-web-appearance-choice-input-auto =
     .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
@@ -478,6 +457,9 @@ browsing-use-onscreen-keyboard =
 browsing-use-cursor-navigation =
     .label = Usar siempre las teclas del cursor para navegar dentro de las páginas
     .accesskey = c
+browsing-use-full-keyboard-navigation =
+    .label = Usa la tecla de tabulación para mover el foco entre los controles de formulario y los enlaces
+    .accesskey = t
 browsing-search-on-start-typing =
     .label = Buscar texto al empezar a escribir
     .accesskey = x
@@ -518,10 +500,6 @@ home-newtabs-mode-label = Nuevas pestañas
 home-restore-defaults =
     .label = Restaurar predeterminados
     .accesskey = R
-# "Firefox" should be treated as a brand and kept in English,
-# while "Home" and "(Default)" can be localized.
-home-mode-choice-default =
-    .label = Inicio de Firefox (por defecto)
 home-mode-choice-default-fx =
     .label = { -firefox-home-brand-name } (predeterminado)
 home-mode-choice-custom =
@@ -547,8 +525,6 @@ choose-bookmark =
 
 ## Home Section - Firefox Home Content Customization
 
-home-prefs-content-header = Contenido de la página de inicio de Firefox
-home-prefs-content-description = Elige qué contenido quieres en tu pantalla de inicio de Firefox.
 home-prefs-content-header2 = Contenido de { -firefox-home-brand-name }
 home-prefs-content-description2 = Elige qué contenido quieres en tu pantalla de { -firefox-home-brand-name }.
 home-prefs-search-header =
@@ -558,10 +534,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Sitios que guardas o visitas
 home-prefs-shortcuts-by-option-sponsored =
     .label = Atajos patrocinados
-
-## Variables:
-##  $provider (String): Name of the corresponding content provider, e.g "Pocket".
-
 
 ## Variables:
 ##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
@@ -681,10 +653,6 @@ containers-settings-button =
 containers-remove-button =
     .label = Remover
 
-## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
-## more discrete ("signed in" no longer means "and sync is connected").
-
-
 ## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
@@ -702,9 +670,6 @@ sync-signedout-account-signin3 =
 # They can be moved within the sentence as needed to adapt
 # to your language, but should not be changed or translated.
 sync-mobile-promo = Descarga Firefox para <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> o <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a> para sincronizar con tu dispositivo móvil.
-
-## Firefox Account - Signed in
-
 
 ## Firefox account - Signed in
 
@@ -754,7 +719,6 @@ prefs-syncing-button =
 
 ## The list of things currently syncing.
 
-sync-currently-syncing-heading = Actualmente estás sincronizando estos elementos:
 sync-syncing-across-devices-heading = Estás sincronizando estos elementos entre todos tus dispositivos conectados:
 sync-currently-syncing-bookmarks = Marcadores
 sync-currently-syncing-history = Historial
@@ -770,13 +734,6 @@ sync-change-options =
 
 ## The "Choose what to sync" dialog.
 
-sync-choose-what-to-sync-dialog =
-    .title = Elije que sincronizar
-    .style = width: 36em; min-height: 35em;
-    .buttonlabelaccept = Guardar cambios
-    .buttonaccesskeyaccept = S
-    .buttonlabelextra2 = Desconectar…
-    .buttonaccesskeyextra2 = D
 sync-choose-what-to-sync-dialog3 =
     .title = Elije que sincronizar
     .style = min-width: 36em;
@@ -863,8 +820,6 @@ forms-breach-alerts =
     .label = Mostrar alertas para las contraseñas de sitios vulnerados
     .accesskey = b
 forms-breach-alerts-learn-more-link = Aprender más
-relay-integration =
-    .label = Habilita { -relay-brand-name } en tu administrador de contraseñas de { -brand-short-name }
 preferences-relay-integration-checkbox =
     .label = Sugerir máscaras de correo { -relay-brand-name } para proteger tu dirección de correo electrónico
 relay-integration-learn-more-link = Aprender más
@@ -982,8 +937,6 @@ sitedata-option-block-cross-site-cookies =
     .label = Cookies de rastreo de sitios cruzados, y aislación otras cookies de sitios cruzados
 sitedata-option-block-unvisited =
     .label = Cookies de sitios web no visitados
-sitedata-option-block-all-third-party =
-    .label = Todas las cookies de terceros (puede hacer que algunos sitios fallen)
 sitedata-option-block-all-cross-site-cookies =
     .label = Todas las cookies de sitios cruzados (puede causar errores en los sitios web)
 sitedata-option-block-all =
@@ -1063,7 +1016,6 @@ content-blocking-etp-strict-desc = Mayor protección, pero puede hacer que algun
 content-blocking-etp-custom-desc = Elige qué rastreadores y scripts bloquear.
 content-blocking-etp-blocking-desc = { -brand-short-name } bloquea lo siguiente:
 content-blocking-private-windows = Contenido de rastreo en ventanas privadas
-content-blocking-cross-site-cookies-in-all-windows = Cookies de sitios cruzados en todas las ventanas (incluye cookies de rastreo)
 content-blocking-cross-site-cookies-in-all-windows2 = Cookies de sitios cruzados en todas las ventanas
 content-blocking-cross-site-tracking-cookies = Cookies de rastreo de sitios cruzados
 content-blocking-all-cross-site-cookies-private-windows = Cookies de sitios cruzados en ventanas privadas
@@ -1072,15 +1024,9 @@ content-blocking-social-media-trackers = Rastreadores de redes sociales
 content-blocking-all-cookies = Todas las cookies
 content-blocking-unvisited-cookies = Cookies de sitios no visitados
 content-blocking-all-windows-tracking-content = Contenido de rastreo en todas las ventanas
-content-blocking-all-third-party-cookies = Todas las cookies de terceros
 content-blocking-all-cross-site-cookies = Todas las cookies de sitios cruzados
 content-blocking-cryptominers = Criptomineros
 content-blocking-fingerprinters = Creadores de huellas (Fingerprinters)
-# "Test pilot" is used as a verb. Possible alternatives:
-# "Be the first to try", "Join an early experiment".
-content-blocking-etp-standard-tcp-rollout-checkbox =
-    .label = Pruebe nuestra funcionalidad de privacidad más poderosa de la historia
-    .accesskey = T
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 

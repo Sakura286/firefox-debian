@@ -72,3 +72,9 @@ account-single-tab-arriving-truncated-url = { $url }…
 ##   $tabCount (Number): the number of tabs received
 
 account-multiple-tabs-arriving-title = පටිත්ත ලැබුණි
+# This version is used when we don't know any device names.
+account-multiple-tabs-arriving-from-unknown-device =
+    { $tabCount ->
+        [one] පටිති { $tabCount } ක් ලැබිණි
+       *[other] පටිති { $tabCount } ක් ලැබිණි
+    }

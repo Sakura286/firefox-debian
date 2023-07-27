@@ -71,17 +71,6 @@ restart-later = הפעלה מחדש מאוחר יותר
 ## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
 ##
 ## Variables:
-##   $name (String): name of the extension
-
-
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
@@ -205,25 +194,15 @@ containers-remove-cancel-button = לא להסיר מגירה זו
 language-and-appearance-header = שפה ותצוגה
 preferences-web-appearance-header = מראה האתר
 preferences-web-appearance-description = חלק מהאתרים מתאימים את ערכת הצבעים שלהם בהתאם להעדפות שלך. ניתן לבחור באיזו ערכת צבעים ברצונך להשתמש עבור אתרים אלה.
-preferences-web-appearance-choice-browser = ערכת הנושא של { -brand-short-name }
-preferences-web-appearance-choice-system = ערכת הנושא של המערכת
 preferences-web-appearance-choice-auto = אוטומטי
 preferences-web-appearance-choice-light = בהיר
 preferences-web-appearance-choice-dark = כהה
-preferences-web-appearance-choice-tooltip-browser =
-    .title = התאמת הגדרות ערכת הנושא של { -brand-short-name } עבור רקעים ותכנים של אתרים.
-preferences-web-appearance-choice-tooltip-system =
-    .title = התאמת הגדרות המערכת שלך עבור רקעים ותכנים אחרים של אתרים.
 preferences-web-appearance-choice-tooltip-auto =
     .title = שינוי אוטומטי של הרקעים והתכנים של אתרים בהתבסס על הגדרות המערכת שלך וערכת הנושא של { -brand-short-name }.
 preferences-web-appearance-choice-tooltip-light =
     .title = שימוש במראה בהיר עבור רקעים ותכנים של אתרים.
 preferences-web-appearance-choice-tooltip-dark =
     .title = שימוש במראה כהה עבור רקעים ותכנים של אתרים.
-preferences-web-appearance-choice-input-browser =
-    .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
-preferences-web-appearance-choice-input-system =
-    .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
 preferences-web-appearance-choice-input-auto =
     .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
@@ -478,6 +457,9 @@ browsing-use-onscreen-keyboard =
 browsing-use-cursor-navigation =
     .label = תמיד להשתמש במקשי הסמן לניווט בתוך דפים
     .accesskey = ס
+browsing-use-full-keyboard-navigation =
+    .label = שימוש במקש ה־Tab כדי להעביר את המיקוד בין פקדי טפסים וקישורים
+    .accesskey = T
 browsing-search-on-start-typing =
     .label = חיפוש מלל עם תחילת הקלדה
     .accesskey = מ
@@ -518,10 +500,6 @@ home-newtabs-mode-label = לשוניות חדשות
 home-restore-defaults =
     .label = שחזור ברירות מחדל
     .accesskey = ש
-# "Firefox" should be treated as a brand and kept in English,
-# while "Home" and "(Default)" can be localized.
-home-mode-choice-default =
-    .label = מסך הבית של Firefox (ברירת מחדל)
 home-mode-choice-default-fx =
     .label = { -firefox-home-brand-name } (ברירת מחדל)
 home-mode-choice-custom =
@@ -547,8 +525,6 @@ choose-bookmark =
 
 ## Home Section - Firefox Home Content Customization
 
-home-prefs-content-header = תוכן מסך הבית של Firefox
-home-prefs-content-description = בחירת התוכן שיוצג במסך הבית של Firefox.
 home-prefs-content-header2 = תוכן { -firefox-home-brand-name }
 home-prefs-content-description2 = בחירת התוכן שיוצג ב{ -firefox-home-brand-name }.
 home-prefs-search-header =
@@ -558,10 +534,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = אתרים ששמרת או ביקרת בהם
 home-prefs-shortcuts-by-option-sponsored =
     .label = קיצורי דרך ממומנים
-
-## Variables:
-##  $provider (String): Name of the corresponding content provider, e.g "Pocket".
-
 
 ## Variables:
 ##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
@@ -681,10 +653,6 @@ containers-settings-button =
 containers-remove-button =
     .label = הסרה
 
-## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
-## more discrete ("signed in" no longer means "and sync is connected").
-
-
 ## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
@@ -702,9 +670,6 @@ sync-signedout-account-signin3 =
 # They can be moved within the sentence as needed to adapt
 # to your language, but should not be changed or translated.
 sync-mobile-promo = הורידו את Firefox עבור <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> או <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a> כדי להסתנכרן עם המכשירים הניידים שלכם.
-
-## Firefox Account - Signed in
-
 
 ## Firefox account - Signed in
 
@@ -754,7 +719,6 @@ prefs-syncing-button =
 
 ## The list of things currently syncing.
 
-sync-currently-syncing-heading = כרגע בסנכרון הפריטים הבאים:
 sync-syncing-across-devices-heading = הפריטים הבאים מסונכרנים על פני כל המכשירים המחוברים שלך:
 sync-currently-syncing-bookmarks = סימניות
 sync-currently-syncing-history = היסטוריה
@@ -770,13 +734,6 @@ sync-change-options =
 
 ## The "Choose what to sync" dialog.
 
-sync-choose-what-to-sync-dialog =
-    .title = בחירת הפריטים לסנכרון
-    .style = width: 36em; min-height: 35em;
-    .buttonlabelaccept = שמירת השינויים
-    .buttonaccesskeyaccept = ש
-    .buttonlabelextra2 = התנתקות…
-    .buttonaccesskeyextra2 = ה
 sync-choose-what-to-sync-dialog3 =
     .title = בחירת הפריטים לסנכרון
     .style = min-width: 36em;
@@ -863,8 +820,6 @@ forms-breach-alerts =
     .label = הצגת התרעות על ססמאות עבור אתרים שנפרצו
     .accesskey = ס
 forms-breach-alerts-learn-more-link = מידע נוסף
-relay-integration =
-    .label = הפעלת { -relay-brand-name } במנהל הססמאות של { -brand-short-name } שלך
 preferences-relay-integration-checkbox =
     .label = הצעת מסיכות דוא״ל של { -relay-brand-name } כדי להגן על כתובת הדוא״ל שלך
 relay-integration-learn-more-link = מידע נוסף
@@ -979,8 +934,6 @@ sitedata-option-block-cross-site-cookies =
     .label = עוגיות מעקב חוצות אתרים, ובידוד שאר עוגיות חוצות אתרים
 sitedata-option-block-unvisited =
     .label = עוגיות מאתרים שלא ביקרתי בהם
-sitedata-option-block-all-third-party =
-    .label = כל העוגיות צד־שלישי (עשוי לשבש פעילות של חלק מהאתרים)
 sitedata-option-block-all-cross-site-cookies =
     .label = כל העוגיות חוצות האתרים (עשוי לשבש פעילות של חלק מהאתרים)
 sitedata-option-block-all =
@@ -1056,7 +1009,6 @@ content-blocking-etp-strict-desc = הגנה חזקה יותר, אך עשויה �
 content-blocking-etp-custom-desc = בחירה באילו רכיבי מעקב ותסריטים יש לחסום.
 content-blocking-etp-blocking-desc = ‏{ -brand-short-name } חוסם את הפריטים הבאים:
 content-blocking-private-windows = תוכן מעקב בחלונות פרטיים
-content-blocking-cross-site-cookies-in-all-windows = עוגיות חוצות אתרים בכל החלונות (כולל עוגיות מעקב)
 content-blocking-cross-site-cookies-in-all-windows2 = עוגיות חוצות אתרים בכל החלונות
 content-blocking-cross-site-tracking-cookies = עוגיות מעקב חוצות אתרים
 content-blocking-all-cross-site-cookies-private-windows = עוגיות חוצות אתרים בחלונות פרטיים
@@ -1065,15 +1017,9 @@ content-blocking-social-media-trackers = רכיבי מעקב של מדיה חב�
 content-blocking-all-cookies = כל העוגיות
 content-blocking-unvisited-cookies = עוגיות מאתרים שלא ביקרתי בהם
 content-blocking-all-windows-tracking-content = תוכן מעקב בכל החלונות
-content-blocking-all-third-party-cookies = כל העוגיות צד־שלישי
 content-blocking-all-cross-site-cookies = כל העוגיות חוצות האתרים
 content-blocking-cryptominers = כורי מטבעות דיגיטליים
 content-blocking-fingerprinters = רכיבי זהות דיגיטלית
-# "Test pilot" is used as a verb. Possible alternatives:
-# "Be the first to try", "Join an early experiment".
-content-blocking-etp-standard-tcp-rollout-checkbox =
-    .label = נסו את תכונת הפרטיות העוצמתית ביותר שלנו אי פעם
-    .accesskey = נ
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 

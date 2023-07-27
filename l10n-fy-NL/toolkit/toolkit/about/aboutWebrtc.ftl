@@ -12,21 +12,38 @@ about-webrtc-document-title = Ynterne wurking fan WebRTC
 # translated. This string is used as a title for a file save dialog box.
 about-webrtc-save-page-dialog-title = about:webrtc bewarje as
 
+## These labels are for a disclosure which contains the information for closed PeerConnection sections
+
+about-webrtc-closed-peerconnection-disclosure-show-msg = Sluten PeerConnections toane
+about-webrtc-closed-peerconnection-disclosure-hide-msg = Sluten PeerConnections ferstopje
+
 ## AEC is an abbreviation for Acoustic Echo Cancellation.
 
 about-webrtc-aec-logging-msg-label = AEC-registraasje
 about-webrtc-aec-logging-off-state-label = AEC-registraasje starte
 about-webrtc-aec-logging-on-state-label = AEC-registraasje stopje
 about-webrtc-aec-logging-on-state-msg = AEC-registraasje aktyf (sprek inkelde minuten mei de beller en stopje dêrnei it fêstlizzen)
-# The autorefresh checkbox causes the page to autorefresh its content when checked
-about-webrtc-auto-refresh-label = Automatysk fernije
+about-webrtc-aec-logging-toggled-on-state-msg = AEC-registraasje aktyf (sprek inkelde minuten mei de beller en stopje dêrnei it fêstlizzen)
+# Variables:
+#  $path (String) - The path to which the aec log file is saved.
+about-webrtc-aec-logging-toggled-off-state-msg = Fêstleine lochbestannen binne te finen yn: { $path }
 
 ##
 
+# The autorefresh checkbox causes a stats section to autorefresh its content when checked
+about-webrtc-auto-refresh-label = Automatysk fernije
+# Determines the default state of the Auto Refresh check boxes
+about-webrtc-auto-refresh-default-label = Standert automatysk fernije
+# A button which forces a refresh of displayed statistics
+about-webrtc-force-refresh-button = Fernije
 # "PeerConnection" is a proper noun associated with the WebRTC module. "ID" is
 # an abbreviation for Identifier. This string should not normally be translated
 # and is used as a data label.
 about-webrtc-peerconnection-id-label = PeerConnection-ID:
+# The number of DataChannels that a PeerConnection has opened
+about-webrtc-data-channels-opened-label = Gegevenskanalen iepene:
+# The number of once open DataChannels that a PeerConnection has closed
+about-webrtc-data-channels-closed-label = Gegevenskanalen sluten:
 
 ## "SDP" is an abbreviation for Session Description Protocol, an IETF standard.
 ## See http://wikipedia.org/wiki/Session_Description_Protocol
@@ -80,6 +97,7 @@ about-webrtc-save-page-label = Side bewarre
 about-webrtc-debug-mode-msg-label = Debugmodus
 about-webrtc-debug-mode-off-state-label = Debugmodus starte
 about-webrtc-debug-mode-on-state-label = Debugmodus stopje
+about-webrtc-enable-logging-label = WebRTC-lochboekfoarynstelling ynskeakelje
 about-webrtc-stats-heading = Sesjestatistiken
 about-webrtc-stats-clear = Skiednis wiskje
 about-webrtc-log-heading = Ferbiningslochboek
@@ -88,7 +106,12 @@ about-webrtc-log-show-msg = lochboek toane
     .title = klik om dizze seksje út te klappen
 about-webrtc-log-hide-msg = lochboek ferstopje
     .title = klik om dizze seksje yn te klappen
+about-webrtc-log-section-show-msg = Lochboek toane
+    .title = Klik om dizze seksje út te klappen
+about-webrtc-log-section-hide-msg = Lochboek ferstopje
+    .title = Klik om dizze seksje yn te klappen
 about-webrtc-copy-report-button = Rapport kopiearje
+about-webrtc-copy-report-history-button = Rapportskiednis kopiearje
 
 ## These are used to display a header for a PeerConnection.
 ## Variables:
@@ -99,6 +122,14 @@ about-webrtc-copy-report-button = Rapport kopiearje
 
 about-webrtc-connection-open = [ { $browser-id } | { $id } ] { $url } { $now }
 about-webrtc-connection-closed = [ { $browser-id } | { $id } ] { $url } (sluten) { $now }
+
+## These are used to indicate what direction media is flowing.
+## Variables:
+##  $codecs - a list of media codecs
+
+about-webrtc-short-send-receive-direction = Ferstjoere / ûntfange: { $codecs }
+about-webrtc-short-send-direction = Ferstjoere: { $codecs }
+about-webrtc-short-receive-direction = Untfange: { $codecs }
 
 ##
 
@@ -111,11 +142,19 @@ about-webrtc-raw-cand-show-msg = rûge kandidaten toane
     .title = klik om dizze seksje út te klappen
 about-webrtc-raw-cand-hide-msg = rûge kandidaten ferstopje
     .title = klik om dizze seksje yn te klappen
+about-webrtc-raw-cand-section-show-msg = Rûge kandidaten toane
+    .title = Klik om dizze seksje út te klappen
+about-webrtc-raw-cand-section-hide-msg = Rûge kandidaten ferstopje
+    .title = Klik om dizze seksje yn te klappen
 about-webrtc-priority = Prioriteit
 about-webrtc-fold-show-msg = details toane
     .title = klik om dizze seksje út te klappen
 about-webrtc-fold-hide-msg = details ferstopje
     .title = klik om dizze seksje yn te klappen
+about-webrtc-fold-default-show-msg = Details toane
+    .title = Klik om dizze seksje út te klappen
+about-webrtc-fold-default-hide-msg = Details ferstopje
+    .title = Klik om dizze seksje yn te klappen
 about-webrtc-dropped-frames-label = Ferlerne frames:
 about-webrtc-discarded-packets-label = Fuortsmiten pakketten:
 about-webrtc-decoder-label = Decoder
@@ -184,9 +223,13 @@ about-webrtc-save-page-msg = side bewarre yn: { $path }
 about-webrtc-debug-mode-off-state-msg = trasearlochboek is te finen yn: { $path }
 about-webrtc-debug-mode-on-state-msg = debugmodus aktyf, trasearlochboek yn: { $path }
 about-webrtc-aec-logging-off-state-msg = fêstleine lochbestannen binne te finen yn: { $path }
-
-##
-
+# This path is used for saving the about:webrtc page so it can be attached to
+# bug reports.
+# Variables:
+#  $path (String) - The path to which the file is saved.
+about-webrtc-save-page-complete-msg = Side bewarre yn: { $path }
+about-webrtc-debug-mode-toggled-off-state-msg = Trasearlochboek is te finen yn: { $path }
+about-webrtc-debug-mode-toggled-on-state-msg = Debugmodus aktyf, trasearlochboek yn: { $path }
 # This is the total number of frames encoded or decoded over an RTP stream.
 # Variables:
 #  $frames (Number) - The number of frames encoded or decoded.
@@ -258,6 +301,17 @@ about-webrtc-sdp-set-timestamp = Tiidstimpel { NUMBER($timestamp, useGrouping: "
 
 about-webrtc-show-msg-sdp = SDP toane
 about-webrtc-hide-msg-sdp = SDP ferstopje
+
+## These are displayed on the button that shows or hides the Media Context information disclosure.
+## The Media Context is the set of preferences and detected capabilities that informs
+## the negotiated CODEC settings.
+
+about-webrtc-media-context-show-msg = Mediakontekst toane
+about-webrtc-media-context-hide-msg = Mediakontekst ferstopje
+about-webrtc-media-context-heading = Mediakontekst
+
+##
+
 
 ##
 

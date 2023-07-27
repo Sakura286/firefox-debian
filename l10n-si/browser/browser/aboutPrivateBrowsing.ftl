@@ -67,3 +67,4 @@ about-private-browsing-pin-promo-title = සුරකින ලද දත්ත�
 # in your language: `See fewer cookie requests`.
 about-private-browsing-cookie-banners-promo-header = දත්තකඩ පතාක ඉවරයි!
 about-private-browsing-cookie-banners-promo-button = දත්තකඩ පතාක අවම කරන්න
+about-private-browsing-cookie-banners-promo-message = { -brand-short-name } සඳහා ඔබ වෙනුවෙන් දත්තකඩ උත්පතන වලට ස්වයංක්‍රීයව පිළිතුරු දීමට ඉඩ දෙන්න. එවිට, අවධානය වෙනතකට යොමු නොකර දිගටම පිරික්සීමට හැකිය. { -brand-short-name } හැකි නම් සියළුම ඉල්ලීම් ප්‍රතික්‍ෂේප කරයි.

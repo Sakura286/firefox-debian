@@ -15,6 +15,7 @@ support-addons-type = Peteĩchagua
 support-addons-enabled = Myandypyre
 support-addons-version = Peteĩchagua
 support-addons-id = ID
+legacy-user-stylesheets-enabled = Myandy
 security-software-title = Tekorosãrã rembiaporape
 security-software-type = Peteĩchagua
 security-software-name = Téra

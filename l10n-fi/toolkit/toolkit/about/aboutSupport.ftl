@@ -18,6 +18,10 @@ support-addons-type = Tyyppi
 support-addons-enabled = Käytössä
 support-addons-version = Versio
 support-addons-id = ID
+legacy-user-stylesheets-title = Vanhennetut käyttäjien tyylimäärittelyt
+legacy-user-stylesheets-enabled = Aktiivinen
+legacy-user-stylesheets-stylesheet-types = Tyylimäärittelyt
+legacy-user-stylesheets-no-stylesheets-found = Tyylimäärittelyjä ei löytynyt
 security-software-title = Tietoturvaohjelmat
 security-software-type = Tyyppi
 security-software-name = Nimi
@@ -178,6 +182,7 @@ media-codec-support-hw-decoding = Laitteistopohjainen purku
 media-codec-support-codec-name = Koodekin nimi
 media-codec-support-supported = Tuettu
 media-codec-support-unsupported = Ei tuettu
+media-codec-support-error = Koodekkitukitietoja ei ole saatavilla. Yritä uudelleen mediatiedoston toiston jälkeen.
 
 ##
 

@@ -4,9 +4,9 @@
 # NOTE: New strings should use the about-logins- prefix.
 
 about-logins-page-title = පිවිසුම් හා මුරපද
-login-filter =
+about-logins-login-filter =
     .placeholder = පිවිසුම් සොයන්න
-create-login-button = නව පිවිසුමක් සාදන්න
+    .key = F
 create-new-login-button =
     .title = නව පිවිසුමක් සාදන්න
 fxaccounts-sign-in-text = ඔබගේ වෙනත් උපාංගවල තිබෙන මුරපද ගන්න
@@ -41,6 +41,14 @@ login-list-count =
         [one] පිවිසුම් { $count }
        *[other] පිවිසුම් { $count }
     }
+# Variables
+#   $count (number) - Number of filtered logins
+#   $total (number) - Total number of logins
+login-list-filtered-count =
+    { $total ->
+        [one] පිවිසුම් { $count } / { $total }
+       *[other] පිවිසුම් { $count } / { $total }
+    }
 login-list-sort-label-text = වර්ග කරන්න:
 login-list-name-option = නම (අ-ෆ)
 login-list-name-reverse-option = නම (ෆ-අ)
@@ -72,7 +80,7 @@ login-intro-description = වෙනත් උපාංගවල { -brand-product
 login-intro-instructions-fxa = ඔබගේ පිවිසුම් සුරකින ලද උපාංගයෙන් { -fxaccount-brand-name } වෙත පිවිසෙන්න.
 login-intro-instructions-fxa-settings = සැකසුම් > සමමුහූර්තය > සමමුහූර්තය සක්‍රිය කරන්න... වෙත ගොස් පිවිසුම් හා මුරපද කොටුව තෝරන්න.
 login-intro-instructions-fxa-passwords-help = උපකාර සඳහා <a data-l10n-name="passwords-help-link">මුරපද සහාය</a> වෙත ගොඩවදින්න.
-about-logins-intro-browser-only-import = ඔබගේ පිවිසුම් වෙනත් අතිරික්සුවක සුරකින ලද්දේ නම්, ඒවා <a data-l10n-name="import-link">{ -brand-product-name } වෙත ආයාත</a> කළ හැකිය.
+about-logins-intro-browser-only-import = ඔබගේ පිවිසුම් වෙනත් අතිරික්සුවක සුරකින ලද්දේ නම්, ඒවා <a data-l10n-name="import-link">{ -brand-product-name } වෙත ආයාත</a> කිරීමට හැකිය.
 
 ## Login
 
@@ -96,14 +104,14 @@ login-item-copied-password-button-text = පිටපත් විය!
 login-item-save-changes-button = වෙනස්කම් සුරකින්න
 login-item-save-new-button = සුරකින්න
 login-item-cancel-button = අවලංගු
-login-item-time-changed = අවසාන යාවත්කාලය: { DATETIME($timeChanged, day: "numeric", month: "long", year: "numeric") }
-login-item-time-created = සෑදුවේ: { DATETIME($timeCreated, day: "numeric", month: "long", year: "numeric") }
-login-item-time-used = අවසාන භාවිතය: { DATETIME($timeUsed, day: "numeric", month: "long", year: "numeric") }
 
 ## The date is displayed in a timeline showing the password evolution.
 ## A label is displayed under the date to describe the type of change.
 ## (e.g. updated, created, etc.)
 
+# Variables
+#   $datetime (date) - Event date
+login-item-timeline-point-date = { DATETIME($datetime, day: "numeric", month: "short", year: "numeric") }
 login-item-timeline-action-created = සෑදිණි
 login-item-timeline-action-updated = යාවත්කාලීනයි
 login-item-timeline-action-used = භාවිතයි
@@ -131,6 +139,8 @@ about-logins-copy-password-os-auth-dialog-message-win = ඔබගේ මුර�
 # This message can be seen when attempting to copy a password in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-copy-password-os-auth-dialog-message-macosx = සුරකින ලද මුරපදය පෙන්වන්න
+# This message can be seen when attempting to export a password in about:logins on Windows.
+about-logins-export-password-os-auth-dialog-message-win = ඔබගේ පිවිසුම් නිර්යාතයට, ඔබගේ වින්ඩෝස් පිවිසුම් අක්තපත්‍ර යොදන්න. මෙය ඔබගේ ගිණුම්වල සුරක්‍ෂිත බව රැක දීමට උපකාරී වේ.
 # This message can be seen when attempting to export a password in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-export-password-os-auth-dialog-message-macosx = සුරැකි පිවිසුම් හා මුරපද නිර්යාත කරන්න
@@ -199,7 +209,6 @@ about-logins-breach-alert-date = මෙම උල්ලංඝනය සිදු
 # Variables:
 #   $hostname (String) - The hostname of the website associated with the login, e.g. "example.com"
 about-logins-breach-alert-link = { $hostname } වෙත යන්න
-about-logins-breach-alert-learn-more-link = තව දැනගන්න
 
 ## Vulnerable Password notification
 

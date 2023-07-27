@@ -14,13 +14,6 @@ onboarding-welcome-header = { -brand-short-name } වෙත පිළිගන�
 onboarding-start-browsing-button-label = පිරික්සීම අරඹන්න
 onboarding-not-now-button-label = දැන් නොවේ
 mr1-onboarding-get-started-primary-button-label = පටන් ගන්න
-mr1-onboarding-welcome-header = { -brand-short-name } වෙත පිළිගනිමු
-mr1-onboarding-set-default-pin-primary-button-label = { -brand-short-name } ප්‍රාථමික අතිරික්සුව කරන්න
-    .title = මූලික අතිරික්සුව ලෙස { -brand-short-name } සකසයි හා කාර්ය තීරුවට අමුණයි
-# This string will be used on welcome page primary button label
-# when Firefox is not default but already pinned
-mr1-onboarding-set-default-only-primary-button-label = { -brand-short-name } පෙරනිමි අතිරික්සුව කරන්න
-mr1-onboarding-set-default-secondary-button-label = දැන් නොවේ
 
 ## Custom Return To AMO onboarding strings
 
@@ -30,31 +23,11 @@ return-to-amo-add-theme-label = තේමාව එක් කරන්න
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
+mr1-return-to-amo-subtitle = { -brand-short-name } පිළිගන්න
 mr1-return-to-amo-add-extension-label = { $addon-name } එක් කරන්න
 
 ## Multistage onboarding strings (about:welcome pages)
 
-# Aria-label to make the "steps" of multistage onboarding visible to screen readers.
-# Variables:
-#   $current (Int) - Number of the current page
-#   $total (Int) - Total number of pages
-onboarding-welcome-steps-indicator =
-    .aria-label = පටන් ගැනීම: { $total } න් { $current } වන තිරය
-# "Hero Text" displayed on left side of welcome screen.
-# The "Fire" in "Fire starts here" plays on the "Fire" in "Firefox".
-# It also signals the passion users bring to Firefox, how they use
-# Firefox to pursue those passions, as well as the boldness in their
-# choice to use Firefox over a larger competitor browser.
-# An alternative title for localization is: "It starts here".
-# This text can be formatted to span multiple lines as needed.
-mr1-welcome-screen-hero-text =
-    මෙතැනින්
-    ගින්න ඇරඹෙයි
-# Caption for background image in about:welcome. "Soraya Osorio" is the name
-# of the person and shouldn't be translated.
-# In case your language needs to adapt the nouns to a gender, Soraya is a female name (she/her).
-# You can see the picture in about:welcome in Nightly 90.
-mr1-onboarding-welcome-image-caption = සොරායා ඔසෝරියෝ — ගෘහ භාණ්ඩ නිර්මාණකරුගේ තේරීම ෆයර්ෆොක්ස්
 
 # Aria-label to make the "steps" of multistage onboarding visible to screen readers.
 # Variables:
@@ -65,63 +38,14 @@ onboarding-welcome-steps-indicator-label =
     .aria-label = ප්‍රගතිය: { $total } න් { $current } වන පියවර
 # This button will open system settings to turn on prefers-reduced-motion
 mr1-onboarding-reduce-motion-button-label = සජීවිකරණ අක්‍රිය කරන්න
-
-## Title and primary button strings differ between platforms as they
-## match the OS' application context menu item action where Windows uses "pin"
-## and "taskbar" while macOS "keep" and "Dock" (proper noun).
-
-# Title used on welcome page when Firefox is not pinned
-mr1-onboarding-pin-header =
-    { PLATFORM() ->
-        [macos] පහසුවෙන් ප්‍රවේශයට { -brand-short-name } තැටියෙහි තබාගන්න
-       *[other] පහසුවෙන් ප්‍රවේශයට { -brand-short-name } කාර්ය තීරුවට අමුණන්න
-    }
-# Primary button string used on welcome page when Firefox is not pinned.
-mr1-onboarding-pin-primary-button-label =
-    { PLATFORM() ->
-        [macos] තැටියෙහි තබන්න
-       *[other] කාර්ය තීරුවට අමුණන්න
-    }
-
-## Multistage MR1 onboarding strings (about:welcome pages)
-
 # String for the Firefox Accounts button
 mr1-onboarding-sign-in-button-label = පිවිසෙන්න
-
-## Title, subtitle and primary button string used on set default onboarding screen
-## when Firefox is not default browser
-
-mr1-onboarding-default-header = { -brand-short-name } පෙරනිමි ලෙස සකසන්න
-mr1-onboarding-default-subtitle = වේගය, ආරක්‍ෂාව හා පෞද්ගලිකත්‍වය ස්වයංක්‍රීයව.
-mr1-onboarding-default-primary-button-label = පෙරනිමි අතිරික්සුව කරන්න
-
-## Multistage MR1 onboarding strings (about:welcome pages)
-
-mr1-onboarding-import-header = සියළු දෑ ඔබ සමඟම
-mr1-onboarding-import-subtitle = ඔබගේ මුරපද, <br/>පොත්යොමු හා තවත් දෑ ආයාත කරන්න.
 # The primary import button label will depend on whether we can detect which browser was used to download Firefox.
 # Variables:
 #   $previous (Str) - Previous browser name, such as Edge, Chrome
 mr1-onboarding-import-primary-button-label-attribution = { $previous } වෙතින් ආයාතය
-# This string will be used in cases where we can't detect the previous browser name.
-mr1-onboarding-import-primary-button-label-no-attribution = කලින් අතිරික්සුවෙන් ආයාත කරන්න
-mr1-onboarding-import-secondary-button-label = දැන් නොවේ
-mr2-onboarding-colorway-header = ජීවිතය වර්ණයෙන්
-mr2-onboarding-colorway-subtitle = උද්දීප්ත නව වර්ණ පරාස. සීමිත කාලයක් සඳහා තිබේ.
-mr2-onboarding-colorway-primary-button-label = වර්ණ පරාසය සුරකින්න
-mr2-onboarding-colorway-secondary-button-label = දැන් නොවේ
-mr2-onboarding-colorway-label-soft = මෘදු
-mr2-onboarding-colorway-label-balanced = සංතුලිත
-# "Bold" is used in the sense of bravery or courage, not in the sense of
-# emphasized text.
-mr2-onboarding-colorway-label-bold = තද
-# Automatic theme uses operating system color settings
-mr2-onboarding-theme-label-auto = ස්වයං
-# This string will be used for Default theme
-mr2-onboarding-theme-label-default = පෙරනිමි
 mr1-onboarding-theme-header = ඔබගේම කරගන්න
 mr1-onboarding-theme-subtitle = තේමාවකින් { -brand-short-name } පුද්ගලීකරණය කරන්න.
-mr1-onboarding-theme-primary-button-label = තේමාව සුරකින්න
 mr1-onboarding-theme-secondary-button-label = දැන් නොවේ
 # System theme uses operating system color settings
 mr1-onboarding-theme-label-system = පද්ධතියේ තේමාව
@@ -176,26 +100,6 @@ mr1-onboarding-theme-description-alpenglow =
     .aria-description =
         බොත්තම්, වට්ටෝරු හා කවුළු සඳහා
         අහඹු, වර්ණවත් තේමාවක් යොදා ගන්න.
-# Tooltip displayed on hover of non-default colorway theme
-# variations e.g. soft, balanced, bold
-mr2-onboarding-theme-tooltip =
-    .title = මෙම වර්ණ පරාසය යොදාගන්න.
-# Selector description for non-default colorway theme
-# variations e.g. soft, balanced, bold
-mr2-onboarding-theme-description =
-    .aria-description = මෙම වර්ණ පරාසය යොදාගන්න.
-# Tooltip displayed on hover of colorway
-# Variables:
-#   $colorwayName (String) - Name of colorway
-mr2-onboarding-colorway-tooltip =
-    .title = { $colorwayName } වර්ණ පරාස ගවේශනය.
-# Selector description for colorway
-# Variables:
-#   $colorwayName (String) - Name of colorway
-mr2-onboarding-colorway-label = { $colorwayName } වර්ණ පරාස ගවේශනය.
-# Tooltip displayed on hover of default themes
-mr2-onboarding-default-theme-tooltip =
-    .title = පෙරනිමි තේමා ගවේශනය.
 # Selector description for default themes
 mr2-onboarding-default-theme-label = පෙරනිමි තේමා ගවේශනය.
 
@@ -204,14 +108,6 @@ mr2-onboarding-default-theme-label = පෙරනිමි තේමා ගව�
 mr2-onboarding-thank-you-header = අපිව තෝරා ගැනීමට තුති
 mr2-onboarding-thank-you-text = { -brand-short-name } යනු ලාභ නොලබන ස්වාධීන අතිරික්සුවකි. අපි වියමන ආරක්‍ෂිත, යහපත් හා වඩාත් පෞද්ගලික කරන්නෙමු.
 mr2-onboarding-start-browsing-button-label = පිරික්සුම අරඹන්න
-
-## Multistage live language reloading onboarding strings (about:welcome pages)
-##
-## The following language names are generated by the browser's Intl.DisplayNames API.
-##
-## Variables:
-##   $negotiatedLanguage (String) - The name of the langpack's language, e.g. "Español (ES)"
-
 
 ## Multistage live language reloading onboarding strings (about:welcome pages)
 ##
@@ -311,7 +207,7 @@ mr2022-onboarding-import-primary-button-label-no-attribution = කලින් �
 ## help creating a more inclusive translation.
 
 mr2022-onboarding-colorway-title = ප්‍රබෝධමත් වර්ණයක් තෝරන්න
-mr2022-onboarding-colorway-subtitle = ස්වාධීන හඬ සංස්කෘතියට බලපායි.
+mr2022-onboarding-colorway-subtitle = ස්වාධීන හඬ අභිවර්ධනයට බලපායි.
 mr2022-onboarding-colorway-primary-button-label-continue = සකස් කර ඉදිරියට
 mr2022-onboarding-existing-colorway-checkbox-label = { -firefox-home-brand-name } ඔබගේ වර්ණවත් මුල්පිටුව ලෙස යොදන්න
 mr2022-onboarding-colorway-label-default = පෙරනිමි

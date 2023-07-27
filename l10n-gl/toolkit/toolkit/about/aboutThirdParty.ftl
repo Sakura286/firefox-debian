@@ -27,10 +27,6 @@ third-party-tag-shellex = Extensión de shell
     .title = Este tipo de módulo cárgase ao abrir a caixa de diálogo de ficheiros do sistema.
 third-party-tag-background = Fondo
     .title = Este módulo non bloqueou a aplicación porque se cargou no fondo.
-third-party-unsigned-icon =
-    .title = Este módulo non está asinado
-third-party-warning-icon =
-    .title = { -brand-short-name } fallou no código deste módulo
 third-party-icon-unsigned =
     .title = Este módulo non está asinado
     .alt = Este módulo non está asinado
@@ -63,14 +59,25 @@ third-party-button-to-unblock-disabled =
         Marcado actualmente como bloqueado, aínda que a lista de bloqueos está 
         desactivada para esta execución de { -brand-short-name }. Preme para 
         desbloquealo.
+third-party-button-to-block-module = Bloquear este módulo
+    .title = Bloquear este módulo
+    .aria-label = Bloquear este módulo
+third-party-button-to-unblock-module = Desbloquear este módulo
+    .title = Actualmente bloqueado. Faga clic para desbloquealo.
+    .aria-label = Actualmente bloqueado. Faga clic para desbloquealo.
+third-party-button-to-unblock-module-disabled = Desbloquear este módulo (lista de bloqueo actualmente desactivada)
+    .title =
+        Actualmente marcada como bloqueada, anque a lista de bloqueo está desactivada para esta execución
+        de { -brand-short-name }. Faga click para desbloquear
+    .aria-label =
+        Actualmente marcada como bloqueada, anque a lista de bloqueo está desactivada para esta execución
+        de { -brand-short-name }. Faga click para desbloquear
 third-party-button-expand =
     .title = Mostrar información detallada
 third-party-button-collapse =
     .title = Contraer información detallada
-third-party-requires-restart = { -brand-short-name } debe reiniciarse para cambiar os módulos de terceiras partes que están bloqueados.
 third-party-blocking-requires-restart = Para bloquear un módulo de terceiros, { -brand-short-name } debe reiniciarse.
 third-party-should-restart-title = Reiniciar { -brand-short-name }
-third-party-should-restart-ok = Reiniciar { -brand-short-name } agora
 third-party-restart-now = Reiniciar agora
 third-party-restart-later = Reiniciar máis tarde
 third-party-blocked-by-builtin =

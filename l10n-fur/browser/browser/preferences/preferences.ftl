@@ -71,17 +71,6 @@ restart-later = Torne invie plui indenant
 ## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
 ##
 ## Variables:
-##   $name (String): name of the extension
-
-
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
@@ -205,25 +194,15 @@ containers-remove-cancel-button = No sta gjavâ chest contignidôr
 language-and-appearance-header = Lenghe e aspiet
 preferences-web-appearance-header = Aspiet dai sîts web
 preferences-web-appearance-description = Cualchi sît web al adate il so scheme di colôrs in base aes tôs preferencis. Sielç cuâl scheme di colôrs doprâ par chei sîts.
-preferences-web-appearance-choice-browser = Teme di { -brand-short-name }
-preferences-web-appearance-choice-system = Teme di sisteme
 preferences-web-appearance-choice-auto = Automatic
 preferences-web-appearance-choice-light = Clâr
 preferences-web-appearance-choice-dark = Scûr
-preferences-web-appearance-choice-tooltip-browser =
-    .title = Va daûr dal teme di { -brand-short-name } pal fonts e pai contignûts dai sîts.
-preferences-web-appearance-choice-tooltip-system =
-    .title = Va daûr des impostazions di sisteme pal fonts e pai contignûts dai sîts.
 preferences-web-appearance-choice-tooltip-auto =
     .title = Cambie in automatic i fonts e il contignût in base aes impostazions dal sisteme e al teme di { -brand-short-name }.
 preferences-web-appearance-choice-tooltip-light =
     .title = Dopre un aspiet clâr pal fonts e pai contignûts dai sîts.
 preferences-web-appearance-choice-tooltip-dark =
     .title = Dopre un aspiet scûr pal fonts e pai contignûts dai sîts.
-preferences-web-appearance-choice-input-browser =
-    .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
-preferences-web-appearance-choice-input-system =
-    .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
 preferences-web-appearance-choice-input-auto =
     .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
@@ -478,6 +457,9 @@ browsing-use-onscreen-keyboard =
 browsing-use-cursor-navigation =
     .label = Dopre simpri i tascj di direzion de tastiere par navigâ intes pagjinis
     .accesskey = D
+browsing-use-full-keyboard-navigation =
+    .label = Dopre il tast di tabulazion (Tab) par spostâ la selezion tra i controi dai modui e i colegaments
+    .accesskey = t
 browsing-search-on-start-typing =
     .label = Cîr tal test cuant che tu scrivis alc
     .accesskey = s
@@ -518,10 +500,6 @@ home-newtabs-mode-label = Gnovis schedis
 home-restore-defaults =
     .label = Ripristine predefinîts
     .accesskey = R
-# "Firefox" should be treated as a brand and kept in English,
-# while "Home" and "(Default)" can be localized.
-home-mode-choice-default =
-    .label = Pagjine iniziâl di Firefox (predefinide)
 home-mode-choice-default-fx =
     .label = { -firefox-home-brand-name } (predefinît)
 home-mode-choice-custom =
@@ -547,8 +525,6 @@ choose-bookmark =
 
 ## Home Section - Firefox Home Content Customization
 
-home-prefs-content-header = Contignût de pagjine iniziâl di Firefox
-home-prefs-content-description = Sielç il contignût che tu desideris pe tô videade iniziâl di Firefox.
 home-prefs-content-header2 = Contignûts par { -firefox-home-brand-name }
 home-prefs-content-description2 = Sielç cuai contignûts vê su la tô videade di { -firefox-home-brand-name }.
 home-prefs-search-header =
@@ -558,10 +534,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Sîts che tu salvis o visitis
 home-prefs-shortcuts-by-option-sponsored =
     .label = Scurtis sponsorizadis
-
-## Variables:
-##  $provider (String): Name of the corresponding content provider, e.g "Pocket".
-
 
 ## Variables:
 ##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
@@ -681,10 +653,6 @@ containers-settings-button =
 containers-remove-button =
     .label = Gjave
 
-## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
-## more discrete ("signed in" no longer means "and sync is connected").
-
-
 ## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
@@ -702,9 +670,6 @@ sync-signedout-account-signin3 =
 # They can be moved within the sentence as needed to adapt
 # to your language, but should not be changed or translated.
 sync-mobile-promo = Discjame Firefox par <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> o <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a> par sincronizâ cul to dispositîf mobil.
-
-## Firefox Account - Signed in
-
 
 ## Firefox account - Signed in
 
@@ -754,7 +719,6 @@ prefs-syncing-button =
 
 ## The list of things currently syncing.
 
-sync-currently-syncing-heading = In chest moment tu stâs sincronizant chescj elements:
 sync-syncing-across-devices-heading = Tu stâs sincronizant chescj elements su ducj i dispositîfs conetûts:
 sync-currently-syncing-bookmarks = Segnelibris
 sync-currently-syncing-history = Cronologjie
@@ -770,13 +734,6 @@ sync-change-options =
 
 ## The "Choose what to sync" dialog.
 
-sync-choose-what-to-sync-dialog =
-    .title = Sielç ce sincronizâ
-    .style = width: 36em; min-height: 35em;
-    .buttonlabelaccept = Salve modifichis
-    .buttonaccesskeyaccept = S
-    .buttonlabelextra2 = Disconet…
-    .buttonaccesskeyextra2 = D
 sync-choose-what-to-sync-dialog3 =
     .title = Sielç ce sincronizâ
     .style = min-width: 36em;
@@ -857,14 +814,12 @@ forms-exceptions =
     .label = Ecezions…
     .accesskey = z
 forms-generate-passwords =
-    .label = Sugjerìs e gjenere passwords complicadis
+    .label = Sugjerìs e gjenere passwords complessis
     .accesskey = u
 forms-breach-alerts =
     .label = Mostre avîs pes passwords di sîts cjapadis dentri di violazions di dâts
     .accesskey = t
 forms-breach-alerts-learn-more-link = Plui informazions
-relay-integration =
-    .label = Ative { -relay-brand-name } sul to gjestôr des passwords di { -brand-short-name }
 preferences-relay-integration-checkbox =
     .label = Sugjerìs mascaris di pueste eletroniche { -relay-brand-name } par protezi la tô direzion e-mail
 relay-integration-learn-more-link = Plui informazions
@@ -982,8 +937,6 @@ sitedata-option-block-cross-site-cookies =
     .label = Cookies inter-sît che a spiin e isole altris cookies inter-sît
 sitedata-option-block-unvisited =
     .label = Cookies dai sîts web no visitâts
-sitedata-option-block-all-third-party =
-    .label = Ducj i cookies di tiercis parts (al pues causâ malfunzionaments dai sîts web)
 sitedata-option-block-all-cross-site-cookies =
     .label = Ducj i cookies inter-sît (cualchi sît al podarès funzionâ mâl)
 sitedata-option-block-all =
@@ -1063,7 +1016,6 @@ content-blocking-etp-strict-desc = Protezion miorade, ma cualchi sît o contign�
 content-blocking-etp-custom-desc = Sielç cualis spiis (trackers) e scripts blocâ.
 content-blocking-etp-blocking-desc = { -brand-short-name } al bloche chescj:
 content-blocking-private-windows = Contignûts che a spiin tai barcons privâts
-content-blocking-cross-site-cookies-in-all-windows = Cookies inter-sît in ducj i barcons (al inclût i cookies che a spiin)
 content-blocking-cross-site-cookies-in-all-windows2 = Cookies inter-sît in ducj i barcons
 content-blocking-cross-site-tracking-cookies = Cookies inter-sît che a spiin
 content-blocking-all-cross-site-cookies-private-windows = Cookies inter-sît tai barcons privâts
@@ -1072,15 +1024,9 @@ content-blocking-social-media-trackers = Spiis (trackers) dai social media
 content-blocking-all-cookies = Ducj i cookies
 content-blocking-unvisited-cookies = Cookies dai sîts no visitâts
 content-blocking-all-windows-tracking-content = Contignûts che a spiin in ducj i barcons
-content-blocking-all-third-party-cookies = Ducj i cookies di tiercis parts
 content-blocking-all-cross-site-cookies = Ducj i cookies inter-sît
 content-blocking-cryptominers = Minadôrs di criptomonede
 content-blocking-fingerprinters = Rilevadôrs di stamp numeric (fingerprinters)
-# "Test pilot" is used as a verb. Possible alternatives:
-# "Be the first to try", "Join an early experiment".
-content-blocking-etp-standard-tcp-rollout-checkbox =
-    .label = Prove in anteprime la miôr funzionalitât pal massim de riservatece
-    .accesskey = P
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 

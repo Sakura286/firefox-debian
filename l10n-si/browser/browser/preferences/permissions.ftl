@@ -2,65 +2,84 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-permissions-window =
-    .title = හැරදැමීම්
-    .style = width: 45em
 permissions-window2 =
     .title = හැරදැමීම්
     .style = min-width: 45em
+
 permissions-close-key =
     .key = w
+
 permissions-address = අඩවියේ ලිපිනය
     .accesskey = d
+
 permissions-block =
     .label = අවහිර
     .accesskey = B
+
+permissions-disable-etp =
+    .label = හැරදැමීමක් යොදන්න
+    .accesskey = E
+
 permissions-session =
     .label = වාරයට ඉඩදෙන්න
     .accesskey = S
+
 permissions-allow =
     .label = ඉඩ දෙන්න
     .accesskey = A
+
 permissions-button-off =
     .label = අක්‍රිය කරන්න
     .accesskey = O
+
 permissions-button-off-temporarily =
     .label = තාවකාලිකව අක්‍රිය කරන්න
     .accesskey = T
+
 permissions-site-name =
     .label = අඩවිය
+
 permissions-status =
     .label = තත්‍වය
+
 permissions-remove =
     .label = අඩවිය ඉවත් කරන්න
     .accesskey = R
+
 permissions-remove-all =
     .label = සියළු අඩවි ඉවත් කරන්න
     .accesskey = e
+
 permission-dialog =
     .buttonlabelaccept = වෙනස්කම් සුරකින්න
     .buttonaccesskeyaccept = S
+
 permissions-autoplay-menu = සියළුම අඩවි සඳහා මකන්න:
+
 permissions-searchbox =
     .placeholder = අඩවිය සොයන්න
+
 permissions-capabilities-autoplay-allow =
     .label = ශ්‍රව්‍ය හා දෘශ්‍ය සඳහා ඉඩදෙන්න
 permissions-capabilities-autoplay-block =
     .label = හඬ අවහිර කරන්න
 permissions-capabilities-autoplay-blockall =
     .label = ශ්‍රව්‍ය හා දෘශ්‍ය අවහිර කරන්න
+
 permissions-capabilities-allow =
     .label = ඉඩ දෙන්න
 permissions-capabilities-block =
     .label = අවහිර
 permissions-capabilities-prompt =
     .label = සැමවිට අසන්න
+
 permissions-capabilities-listitem-allow =
     .value = ඉඩ දෙන්න
 permissions-capabilities-listitem-block =
     .value = අවහිර
 permissions-capabilities-listitem-allow-session =
     .value = වාරයට ඉඩදෙන්න
+
 permissions-capabilities-listitem-off =
     .value = අක්‍රිය
 permissions-capabilities-listitem-off-temporarily =
@@ -73,19 +92,12 @@ permissions-invalid-uri-label = වලංගු සත්කාරක නාම�
 
 ## Exceptions - Tracking Protection
 
-permissions-exceptions-etp-window =
-    .title = දියුණු කළ ලුහුබැඳීමේ රැකවරණය හැරදැමීම්
-    .style = { permissions-window.style }
-permissions-exceptions-etp-desc = ඔබ මෙම අඩවිවලට රැකවරණය අක්‍රිය කර ඇත.
 permissions-exceptions-etp-window2 =
     .title = දියුණු කළ ලුහුබැඳීමේ රැකවරණය හැරදැමීම්
     .style = { permissions-window2.style }
 
 ## Exceptions - Cookies
 
-permissions-exceptions-cookie-window =
-    .title = හැරදැමීම් - දත්තකඩ හා අඩවි දත්ත
-    .style = { permissions-window.style }
 permissions-exceptions-cookie-window2 =
     .title = හැරදැමීම් - දත්තකඩ හා අඩවි දත්ත
     .style = { permissions-window2.style }
@@ -93,9 +105,6 @@ permissions-exceptions-cookie-desc = දත්තකඩ හා අඩවි ද�
 
 ## Exceptions - HTTPS-Only Mode
 
-permissions-exceptions-https-only-window =
-    .title = හැරදැමීම් - HTTPS-පමණි ප්‍රකාරය
-    .style = { permissions-window.style }
 permissions-exceptions-https-only-window2 =
     .title = හැරදැමීම් - HTTPS-පමණි ප්‍රකාරය
     .style = { permissions-window2.style }
@@ -103,9 +112,6 @@ permissions-exceptions-https-only-desc = ඔබට නිශ්චිත වි�
 
 ## Exceptions - Pop-ups
 
-permissions-exceptions-popup-window =
-    .title = අවසර දුන් අඩවි - උත්පතන
-    .style = { permissions-window.style }
 permissions-exceptions-popup-window2 =
     .title = අවසර දුන් අඩවි - උත්පතන
     .style = { permissions-window2.style }
@@ -113,9 +119,6 @@ permissions-exceptions-popup-desc = උපත්තන කවුළු විව
 
 ## Exceptions - Saved Logins
 
-permissions-exceptions-saved-logins-window =
-    .title = හැරදැමීම් - සුරැකි පිවිසුම්
-    .style = { permissions-window.style }
 permissions-exceptions-saved-logins-window2 =
     .title = හැරදැමීම් - සුරැකි පිවිසුම්
     .style = { permissions-window2.style }
@@ -123,9 +126,6 @@ permissions-exceptions-saved-logins-desc = පහත වියමන අඩව�
 
 ## Exceptions - Add-ons
 
-permissions-exceptions-addons-window =
-    .title = ඉඩ දුන් වියමන අඩවි - එක්කහු ස්ථාපනය
-    .style = { permissions-window.style }
 permissions-exceptions-addons-window2 =
     .title = ඉඩ දුන් වියමන අඩවි - එක්කහු ස්ථාපනය
     .style = { permissions-window2.style }
@@ -133,9 +133,6 @@ permissions-exceptions-addons-desc = එක්කහු ස්ථාපනය �
 
 ## Site Permissions - Autoplay
 
-permissions-site-autoplay-window =
-    .title = සැකසුම් - ස්වයං වාදනය
-    .style = { permissions-window.style }
 permissions-site-autoplay-window2 =
     .title = සැකසුම් - ස්වයං වාදනය
     .style = { permissions-window2.style }
@@ -143,9 +140,6 @@ permissions-site-autoplay-desc = පෙරනිමි ස්වයං වාද
 
 ## Site Permissions - Notifications
 
-permissions-site-notification-window =
-    .title = සැකසුම් - දැනුම්දීමේ අවසර
-    .style = { permissions-window.style }
 permissions-site-notification-window2 =
     .title = සැකසුම් - දැනුම්දීමේ අවසර
     .style = { permissions-window2.style }
@@ -156,9 +150,6 @@ permissions-site-notification-disable-desc = ඉහත ලේඛනගත කර
 
 ## Site Permissions - Location
 
-permissions-site-location-window =
-    .title = සැකසුම් - ස්ථාන අවසර
-    .style = { permissions-window.style }
 permissions-site-location-window2 =
     .title = සැකසුම් - ස්ථාන අවසර
     .style = { permissions-window2.style }
@@ -169,9 +160,6 @@ permissions-site-location-disable-desc = ඉහත ලේඛනගත කර න
 
 ## Site Permissions - Virtual Reality
 
-permissions-site-xr-window =
-    .title = සැකසුම් - අතථ්‍ය යථාර්ථය අවසර
-    .style = { permissions-window.style }
 permissions-site-xr-window2 =
     .title = සැකසුම් - අතථ්‍ය යථාර්ථය අවසර
     .style = { permissions-window2.style }
@@ -182,9 +170,6 @@ permissions-site-xr-disable-desc = ඉහත ලේඛනගත කර නැත
 
 ## Site Permissions - Camera
 
-permissions-site-camera-window =
-    .title = සැකසුම් - රූගතයට අවසර
-    .style = { permissions-window.style }
 permissions-site-camera-window2 =
     .title = සැකසුම් - රූගතයට අවසර
     .style = { permissions-window2.style }
@@ -195,9 +180,6 @@ permissions-site-camera-disable-desc = ඉහත ලේඛනගත කර න�
 
 ## Site Permissions - Microphone
 
-permissions-site-microphone-window =
-    .title = සැකසුම් - ශබ්දවාහිනියේ අවසර
-    .style = { permissions-window.style }
 permissions-site-microphone-window2 =
     .title = සැකසුම් - ශබ්දවාහිනියේ අවසර
     .style = { permissions-window2.style }
@@ -210,16 +192,24 @@ permissions-site-microphone-disable-desc = ඉහත ලේඛනගත කර �
 ##
 ## "Speaker" refers to an audio output device.
 
+permissions-site-speaker-window =
+    .title = සැකසුම් - විකාශකයේ අවසර
+    .style = { permissions-window2.style }
+
 permissions-doh-entry-field = අඩවියේ වසම් නාමය යොදන්න
     .accesskey = d
+
 permissions-doh-add-exception =
     .label = එකතු
     .accesskey = A
+
 permissions-doh-col =
     .label = වසම
+
 permissions-doh-remove =
     .label = ඉවත් කරන්න
     .accesskey = R
+
 permissions-doh-remove-all =
     .label = සියල්ල ඉවත් කරන්න
     .accesskey = e

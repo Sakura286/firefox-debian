@@ -6,8 +6,6 @@ addons-page-title = Správce doplňků
 search-header =
     .placeholder = Vyhledat na addons.mozilla.org
     .searchbuttonlabel = Hledat
-search-header-shortcut =
-    .key = f
 
 ## Variables
 ##   $domain - Domain name where add-ons are available (e.g. addons.mozilla.org)
@@ -176,6 +174,12 @@ extensions-warning-check-compatibility-button = Povolit
 extensions-warning-update-security = Kontrola bezpečné aktualizace doplňků je zakázána. Aplikace může být pomocí aktualizací napadena.
 extensions-warning-update-security-button = Povolit
     .title = Povolí kontrolu bezpečné aktualizace doplňků
+extensions-warning-imported-addons =
+    { -brand-short-name.case-status ->
+        [with-cases] Dokončete instalaci rozšíření importovaných do { -brand-short-name(case: "gen") }.
+       *[no-cases] Dokončete instalaci rozšíření importovaných do aplikace { -brand-short-name }.
+    }
+extensions-warning-imported-addons-button = Nainstalovat rozšření
 
 ## Strings connected to add-on updates
 
@@ -332,21 +336,7 @@ permissions-addon-button = Oprávnění
 extension-enabled-heading = Povolená rozšíření
 extension-disabled-heading = Zakázaná rozšíření
 theme-enabled-heading = Aktivní vzhled
-theme-disabled-heading = Zakázané vzhledy
 theme-disabled-heading2 = Uložené vzhledy
-theme-monochromatic-heading = Palety barev
-theme-monochromatic-subheading =
-    { -brand-product-name.case-status ->
-        [with-cases] Nové palety barev pro { -brand-product-name(case: "acc") } dostupné po omezenou dobu.
-       *[no-cases] Nové palety barev pro aplikaci { -brand-product-name } dostupné po omezenou dobu.
-    }
-# Refers to the button label for the colorways card when a user does not have a colorway theme enabled.
-theme-colorways-button = Vyzkoušet palety barev
-# Refers to the button label for the colorways card when a user has a colorway theme enabled.
-theme-colorways-button-colorway-enabled = Změnit paletu barev
-# Variables:
-#   $expiryDate (string) - Date on which the colorway collection expires. When formatting this, you may omit the year, only exposing the month and day, as colorway collections will always expire within a year.
-colorway-collection-expiry-label = Skončí { DATETIME($expiryDate, month: "long", day: "numeric") }
 plugin-enabled-heading = Povolené moduly
 plugin-disabled-heading = Zakázané moduly
 dictionary-enabled-heading = Povolené slovníky
@@ -400,6 +390,10 @@ addon-detail-updates-radio-on = Zapnuty
 addon-detail-updates-radio-off = Vypnuty
 addon-detail-update-check-label = Zkontrolovat aktualizace
 install-update-button = Aktualizovat
+# aria-label associated to the updates row to help screen readers to announce the group
+# of input controls being entered.
+addon-detail-group-label-updates =
+    .aria-label = { addon-detail-updates-label }
 # This is the tooltip text for the private browsing badge in about:addons. The
 # badge is the private browsing icon included next to the extension's name.
 addon-badge-private-browsing-allowed2 =
@@ -408,6 +402,28 @@ addon-badge-private-browsing-allowed2 =
 addon-detail-private-browsing-help = Povolená rozšíření mají přístup k vašim online aktivitám i v anonymních oknech. <a data-l10n-name="learn-more">Zjistit více</a>
 addon-detail-private-browsing-allow = Povolit
 addon-detail-private-browsing-disallow = Nepovolit
+# aria-label associated to the private browsing row to help screen readers to announce the group
+# of input controls being entered.
+addon-detail-group-label-private-browsing =
+    .aria-label = { detail-private-browsing-label }
+
+## "sites with restrictions" (internally called "quarantined") are special domains
+## where add-ons are normally blocked for security reasons.
+
+# Used as a description for the option to allow or block an add-on on quarantined domains.
+addon-detail-quarantined-domains-label = Spouštět na stránkách s omezeními
+# Used as help text part of the quarantined domains UI controls row.
+addon-detail-quarantined-domains-help =
+    { -vendor-short-name.case-status ->
+        [with-cases] Pokud je to povoleno, bude mít rozšíření přístup k webům omezeným { -vendor-short-name(case: "ins") }. Povolte pouze v případě, že tomuto rozšíření důvěřujete.
+       *[no-cases] Pokud je to povoleno, bude mít rozšíření přístup k webům omezeným organizací { -vendor-short-name }. Povolte pouze v případě, že tomuto rozšíření důvěřujete.
+    }
+# Used as label and tooltip text on the radio inputs associated to the quarantined domains UI controls.
+addon-detail-quarantined-domains-allow = Povolit
+addon-detail-quarantined-domains-disallow = Nepovolit
+# aria-label associated to the quarantined domains exempt row to help screen readers to announce the group.
+addon-detail-group-label-quarantined-domains =
+    .aria-label = { addon-detail-quarantined-domains-label }
 
 ## This is the tooltip text for the recommended badges for an extension in about:addons. The
 ## badge is a small icon displayed next to an extension when it is recommended on AMO.
@@ -463,11 +479,6 @@ addons-heading-search-input =
     .placeholder = Vyhledat na addons.mozilla.org
 addon-page-options-button =
     .title = Nástroje doplňků
-
-## Detail notifications
-## Variables:
-##   $name (String): name of the add-on.
-
 
 ## Detail notifications
 ## Variables:

@@ -71,17 +71,6 @@ restart-later = Starta om senare
 ## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
 ##
 ## Variables:
-##   $name (String): name of the extension
-
-
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
@@ -205,25 +194,15 @@ containers-remove-cancel-button = Ta inte bort denna behållare
 language-and-appearance-header = Språk och utseende
 preferences-web-appearance-header = Webbplatsens utseende
 preferences-web-appearance-description = Vissa webbplatser anpassar sitt färgschema baserat på dina inställningar. Välj vilket färgschema du vill använda för dessa webbplatser.
-preferences-web-appearance-choice-browser = Tema för { -brand-short-name }
-preferences-web-appearance-choice-system = Systemtema
 preferences-web-appearance-choice-auto = Automatisk
 preferences-web-appearance-choice-light = Ljust
 preferences-web-appearance-choice-dark = Mörkt
-preferences-web-appearance-choice-tooltip-browser =
-    .title = Matcha dina temainställningar för webbplatsbakgrunder och innehåll i { -brand-short-name }.
-preferences-web-appearance-choice-tooltip-system =
-    .title = Matcha dina systeminställningar för webbplatsbakgrunder och innehåll.
 preferences-web-appearance-choice-tooltip-auto =
     .title = Ändra automatiskt webbplatsbakgrunder och innehåll baserat på dina systeminställningar och { -brand-short-name }-tema.
 preferences-web-appearance-choice-tooltip-light =
     .title = Använd ett ljust utseende för webbplatsbakgrunder och innehåll.
 preferences-web-appearance-choice-tooltip-dark =
     .title = Använd ett mörkt utseende för webbplatsbakgrunder och innehåll.
-preferences-web-appearance-choice-input-browser =
-    .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
-preferences-web-appearance-choice-input-system =
-    .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
 preferences-web-appearance-choice-input-auto =
     .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
@@ -478,6 +457,9 @@ browsing-use-onscreen-keyboard =
 browsing-use-cursor-navigation =
     .label = Använd alltid piltangenterna för att navigera i sidor
     .accesskey = A
+browsing-use-full-keyboard-navigation =
+    .label = Använd tabbtangenten för att flytta fokus mellan formulärkontroller och länkar
+    .accesskey = t
 browsing-search-on-start-typing =
     .label = Sök efter text när jag börjar skriva
     .accesskey = x
@@ -518,10 +500,6 @@ home-newtabs-mode-label = Nya flikar
 home-restore-defaults =
     .label = Återställ standard
     .accesskey = t
-# "Firefox" should be treated as a brand and kept in English,
-# while "Home" and "(Default)" can be localized.
-home-mode-choice-default =
-    .label = Firefox startsida (standard)
 home-mode-choice-default-fx =
     .label = { -firefox-home-brand-name } (Standard)
 home-mode-choice-custom =
@@ -547,8 +525,6 @@ choose-bookmark =
 
 ## Home Section - Firefox Home Content Customization
 
-home-prefs-content-header = Innehåll Firefox-startsida
-home-prefs-content-description = Välj vilket innehåll du vill ha på din startsida i Firefox.
 home-prefs-content-header2 = { -firefox-home-brand-name } Innehåll
 home-prefs-content-description2 = Välj vilket innehåll du vill ha på din startskärm i { -firefox-home-brand-name }.
 home-prefs-search-header =
@@ -558,10 +534,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Webbplatser du sparar eller besöker
 home-prefs-shortcuts-by-option-sponsored =
     .label = Sponsrade genvägar
-
-## Variables:
-##  $provider (String): Name of the corresponding content provider, e.g "Pocket".
-
 
 ## Variables:
 ##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
@@ -681,10 +653,6 @@ containers-settings-button =
 containers-remove-button =
     .label = Ta bort
 
-## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
-## more discrete ("signed in" no longer means "and sync is connected").
-
-
 ## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
@@ -702,9 +670,6 @@ sync-signedout-account-signin3 =
 # They can be moved within the sentence as needed to adapt
 # to your language, but should not be changed or translated.
 sync-mobile-promo = Hämta Firefox för <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> eller <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a> för att synkronisera med din mobila enhet.
-
-## Firefox Account - Signed in
-
 
 ## Firefox account - Signed in
 
@@ -754,7 +719,6 @@ prefs-syncing-button =
 
 ## The list of things currently syncing.
 
-sync-currently-syncing-heading = Du synkroniserar för närvarande dessa objekt:
 sync-syncing-across-devices-heading = Du synkroniserar dessa objekt mellan alla dina anslutna enheter:
 sync-currently-syncing-bookmarks = Bokmärken
 sync-currently-syncing-history = Historik
@@ -770,13 +734,6 @@ sync-change-options =
 
 ## The "Choose what to sync" dialog.
 
-sync-choose-what-to-sync-dialog =
-    .title = Välj vad som ska synkas
-    .style = width: 36em; min-height: 35em;
-    .buttonlabelaccept = Spara ändringar
-    .buttonaccesskeyaccept = S
-    .buttonlabelextra2 = Koppla ner…
-    .buttonaccesskeyextra2 = K
 sync-choose-what-to-sync-dialog3 =
     .title = Välj vad som ska synkroniseras
     .style = min-width: 36em;
@@ -863,8 +820,6 @@ forms-breach-alerts =
     .label = Visa varningar om lösenord för webbplatser med intrång
     .accesskey = V
 forms-breach-alerts-learn-more-link = Läs mer
-relay-integration =
-    .label = Aktivera { -relay-brand-name } i lösenordshanteraren för { -brand-short-name }
 preferences-relay-integration-checkbox =
     .label = Föreslå { -relay-brand-name } e-postalias för att skydda din e-postadress
 relay-integration-learn-more-link = Läs mer
@@ -982,8 +937,6 @@ sitedata-option-block-cross-site-cookies =
     .label = Globala spårningskakor och isolera andra globala kakor
 sitedata-option-block-unvisited =
     .label = Kakor från obesökta webbplatser
-sitedata-option-block-all-third-party =
-    .label = Alla tredjepartskakor (kan orsaka fel på webbplatser)
 sitedata-option-block-all-cross-site-cookies =
     .label = Alla globala kakor (kan orsaka fel på webbplatser)
 sitedata-option-block-all =
@@ -1063,7 +1016,6 @@ content-blocking-etp-strict-desc = Starkare skydd, men kan leda till att vissa w
 content-blocking-etp-custom-desc = Välj vilka spårare och skript som ska blockeras.
 content-blocking-etp-blocking-desc = { -brand-short-name } blockerar följande:
 content-blocking-private-windows = Spårningsinnehåll i privata fönster
-content-blocking-cross-site-cookies-in-all-windows = Globala kakor i alla fönster (inkluderar spårningskakor)
 content-blocking-cross-site-cookies-in-all-windows2 = Globala kakor i alla fönster
 content-blocking-cross-site-tracking-cookies = Globala spårningskakor
 content-blocking-all-cross-site-cookies-private-windows = Globala kakor i privata fönster
@@ -1072,15 +1024,9 @@ content-blocking-social-media-trackers = Sociala media-spårare
 content-blocking-all-cookies = Alla kakor
 content-blocking-unvisited-cookies = Kakor från obesökta webbplatser
 content-blocking-all-windows-tracking-content = Spårningsinnehåll i alla fönster
-content-blocking-all-third-party-cookies = Alla kakor från tredje part
 content-blocking-all-cross-site-cookies = Alla globala kakor
 content-blocking-cryptominers = Kryptogrävare
 content-blocking-fingerprinters = Fingeravtrycksspårare
-# "Test pilot" is used as a verb. Possible alternatives:
-# "Be the first to try", "Join an early experiment".
-content-blocking-etp-standard-tcp-rollout-checkbox =
-    .label = Förhandstesta vår mest kraftfulla sekretessfunktion någonsin
-    .accesskey = F
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 

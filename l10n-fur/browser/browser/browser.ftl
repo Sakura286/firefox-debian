@@ -5,46 +5,15 @@
 
 ## The main browser window's title
 
-# These are the default window titles everywhere except macOS. The first two
-# attributes are used when the web content opened has no title:
+# These are the default window titles everywhere except macOS.
+# .data-title-default and .data-title-private are used when the web content
+# opened has no title:
 #
 # default - "Mozilla Firefox"
 # private - "Mozilla Firefox (Private Browsing)"
 #
-# The last two are for use when there *is* a content title.
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } (Navigazion privade)
-    .data-content-title-default = { $content-title } - { -brand-full-name }
-    .data-content-title-private = { $content-title } - { -brand-full-name } (Navigazion privade)
-# These are the default window titles on macOS. The first two are for use when
-# there is no content title:
-#
-# "default" - "Mozilla Firefox"
-# "private" - "Mozilla Firefox — (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Do not use the brand name in the last two attributes, as we do on non-macOS.
-#
-# Also note the other subtle difference here: we use a `-` to separate the
-# brand name from `(Private Browsing)`, which does not happen on other OSes.
-#
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window-mac =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } - (Navigazion privade)
-    .data-content-title-default = { $content-title }
-    .data-content-title-private = { $content-title } - (Navigazion privade)
-# These are the default window titles everywhere except macOS. The first two
-# attributes are used when the web content opened has no title:
-#
-# default - "Mozilla Firefox"
-# private - "Mozilla Firefox (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
+# .data-content-title-default and .data-content-title-private are for use when
+# there *is* a content title.
 # Variables:
 #  $content-title (String): the title of the web content.
 browser-main-window-window-titles =
@@ -52,14 +21,17 @@ browser-main-window-window-titles =
     .data-title-private = { -brand-full-name } Navigazion privade
     .data-content-title-default = { $content-title } — { -brand-full-name }
     .data-content-title-private = { $content-title } — { -brand-full-name } Navigazion privade
-# These are the default window titles on macOS. The first two are for use when
-# there is no content title:
+# These are the default window titles on macOS.
+# .data-title-default and .data-title-private are used when the web content
+# opened has no title:
+#
 #
 # "default" - "Mozilla Firefox"
 # "private" - "Mozilla Firefox — (Private Browsing)"
 #
-# The last two are for use when there *is* a content title.
-# Do not use the brand name in the last two attributes, as we do on non-macOS.
+# .data-content-title-default and .data-content-title-private are for use when
+# there *is* a content title.
+# Do not use the brand name in these, as we do on non-macOS.
 #
 # Also note the other subtle difference here: we use a `-` to separate the
 # brand name from `(Private Browsing)`, which does not happen on other OSes.
@@ -109,16 +81,12 @@ urlbar-xr-notification-anchor =
     .tooltiptext = Vierç il panel dai permès pe realtât virtuâl
 urlbar-storage-access-anchor =
     .tooltiptext = Vierç il panel dai permès pes ativitâts di navigazion
-urlbar-translate-notification-anchor =
-    .tooltiptext = Tradûs cheste pagjine
 urlbar-web-rtc-share-screen-notification-anchor =
     .tooltiptext = Gjestìs la condivision dai barcons o dal schermi cul sît
 urlbar-indexed-db-notification-anchor =
     .tooltiptext = Vierç il panel dai messaçs pe archiviazion fûr rêt
 urlbar-password-notification-anchor =
     .tooltiptext = Vierç il panel dai messaçs pal salvament des passwords
-urlbar-translated-notification-anchor =
-    .tooltiptext = Gjestìs la traduzion des pagjinis
 urlbar-plugins-notification-anchor =
     .tooltiptext = Gjestìs l'ûs dai plugins
 urlbar-web-rtc-share-devices-notification-anchor =
@@ -213,10 +181,6 @@ urlbar-star-add-bookmark =
 
 ## Page Action Context Menu
 
-page-action-manage-extension =
-    .label = Gjestìs estension…
-page-action-remove-extension =
-    .label = Gjave estension
 page-action-manage-extension2 =
     .label = Gjestìs estension…
     .accesskey = e
@@ -393,6 +357,7 @@ identity-weak-encryption = Cheste pagjine e dopre une cifradure debile.
 identity-insecure-login-forms = Lis credenziâls inseridis in cheste pagjine a podaressin jessi comprometudis.
 identity-https-only-connection-upgraded = (inzornât a HTTPS)
 identity-https-only-label = Modalitât Dome-HTTPS
+identity-https-only-label2 = Inzorne in automatic chest sît suntune conession sigure
 identity-https-only-dropdown-on =
     .label = Ative
 identity-https-only-dropdown-off =
@@ -401,6 +366,8 @@ identity-https-only-dropdown-off-temporarily =
     .label = Disativade in mût temporani
 identity-https-only-info-turn-on2 = Impie la modalitât Dome-HTTPS par chest sît se tu desideris che { -brand-short-name } al inzorni a pene pussibil la conession.
 identity-https-only-info-turn-off2 = Se la pagjine e somee ruvinade, tu podaressisdisativâ la modalitât Dome-HTTPS par chest sît cussì di podê tornâ a cjariâ ichest sît doprant il HTTP malsigûr.
+identity-https-only-info-turn-on3 = Ative l’inzornament su HTTPS par chest sît se tu desideris che { -brand-short-name } al inzorni la conession se pussibil.
+identity-https-only-info-turn-off3 = Se al somee che la pagjine no funzioni ben, prove a disativâ l’inzornament su HTTPS par chest sît, par tornâ a cjariâ il sît doprant une conession HTTP no sigure.
 identity-https-only-info-no-upgrade = No si rive a inzornâ la conession dal HTTP.
 identity-permissions-storage-access-header = Cookies inter-sîts
 identity-permissions-storage-access-hint = Chestis parts a puedin doprâ cookies inter-sît e dâts di sît intant che tu stâs su chest sît.
@@ -411,7 +378,6 @@ identity-clear-site-data =
 identity-connection-not-secure-security-view = La conession cun chest sît no je sigure.
 identity-connection-verified = La conession cun chest sît e je sigure.
 identity-ev-owner-label = Certificât dât fûr a:
-identity-description-custom-root = Mozilla nol ricognòs il sogjet che al à dât fûr chest certificât. Il sisteme operatîf o un aministradôr lu podarès vê zontât. <label data-l10n-name="link">Par savê di plui</label>
 identity-description-custom-root2 = Mozilla nol ricognòs il sogjet che al à dât fûr chest certificât. Il sisteme operatîf o un aministradôr lu podarès vê zontât.
 identity-remove-cert-exception =
     .label = Gjave ecezion
@@ -420,17 +386,12 @@ identity-description-insecure = La conession a chest sît no je privade. Altris 
 identity-description-insecure-login-forms = Lis credenziâls di acès che tu âs inserît su cheste pagjine no son siguris e a podaressin jessi comprometudis.
 identity-description-weak-cipher-intro = La conession a chest sît web e dopre une cifradure debile e no je privade.
 identity-description-weak-cipher-risk = Altris personis a puedin viodi lis tôs informazions o modificâ il compuartament dal sît web.
-identity-description-active-blocked = { -brand-short-name } al à blocât parts di cheste pagjine che no son siguris. <label data-l10n-name="link">Par savê di plui</label>
 identity-description-active-blocked2 = { -brand-short-name } al à blocât parts di cheste pagjine che no son siguris.
 identity-description-passive-loaded = La tô conession no je privade e altris a puedin viodi lis informazions che tu condividis cul sît.
-identity-description-passive-loaded-insecure = Chest sît web al conten contignûts che no son sigûrs (come lis imagjins). <label data-l10n-name="link">Plui informazions</label>
-identity-description-passive-loaded-mixed = Ancje se { -brand-short-name } al à blocât cualchi contignût, a'nd è ancjemò cualchidun su la pagjine che nol è sigûr (come lis imagjins). <label data-l10n-name="link">Plui informazions</label>
 identity-description-passive-loaded-insecure2 = Chest sît web al conten contignûts che no son sigûrs (come lis imagjins).
 identity-description-passive-loaded-mixed2 = Ancje se { -brand-short-name } al à blocât cualchi contignût, a'nd è ancjemò cualchidun su la pagjine che nol è sigûr (come lis imagjins).
 identity-description-active-loaded = Chest sît web al conten contignûts che no son sigûrs (come i scripts) e la relative conession no je privade.
 identity-description-active-loaded-insecure = Altris a puedin viodi lis informazions che tu condividis cun chest sît (tant che passwords, messaçs, cjartis di credit e v.i.).
-identity-learn-more =
-    .value = Plui informazions
 identity-disable-mixed-content-blocking =
     .label = Pal moment disabilite la protezion
     .accesskey = d
@@ -508,13 +469,6 @@ popup-select-window-or-screen =
     .label = Barcon o schermi:
     .accesskey = B
 popup-all-windows-shared = A vignaran condividûts ducj i barcons visibii sul to schermi.
-popup-screen-sharing-block =
-    .label = Bloche
-    .accesskey = B
-popup-screen-sharing-always-block =
-    .label = Bloche simpri
-    .accesskey = s
-popup-mute-notifications-checkbox = Cidine lis notifichis dal sît web intant che tu condividis
 
 ## WebRTC window or screen share tab switch warning
 
@@ -527,7 +481,6 @@ sharing-warning-disable-for-session =
 
 ## DevTools F12 popup
 
-enable-devtools-popup-description = Par doprâ lis scurtis F12, vierç prime i struments di disvilup cul menù “Svilupadôr Web”.
 enable-devtools-popup-description2 = Par doprâ la scurte F12, prime vierç DevTools midiant il menù Struments dal navigadôr.
 
 ## URL Bar
@@ -700,19 +653,6 @@ fullscreen-exit-mac-button = Jes de modalitât plen visôr (esc)
 pointerlock-warning-domain = <span data-l10n-name="domain">{ $domain }</span> al à il control dal to pontadôr. Frache Esc par tornâ a vê il control.
 pointerlock-warning-no-domain = Chest document al à il control dal to pontadôr. Frache Esc par tornâ a vê il control.
 
-## Subframe crash notification
-
-crashed-subframe-message = <strong>Part di cheste pagjine e je colassade.</strong> Par permeti a { -brand-product-name } di cognossi il motîf di chest probleme e vê risolt prime il probleme, par plasê invie une segnalazion.
-# The string for crashed-subframe-title.title should match crashed-subframe-message,
-# but without any markup.
-crashed-subframe-title =
-    .title = Part di cheste pagjine e je colassade. Par permeti a { -brand-product-name } di cognossi in merit a chest probleme e fâ in mût che al vegni comedât plui di corse, par plasê invie une segnalazion.
-crashed-subframe-learnmore-link =
-    .value = Plui informazions
-crashed-subframe-submit =
-    .label = Invie segnalazion
-    .accesskey = s
-
 ## Bookmarks panels, menus and toolbar
 
 bookmarks-manage-bookmarks =
@@ -764,8 +704,6 @@ bookmarks-search =
     .label = Cîr tai segnelibris
 bookmarks-tools =
     .label = Struments par meti tai segnelibris
-bookmarks-bookmark-edit-panel =
-    .label = Modifiche chest segnelibri
 bookmarks-subview-edit-bookmark =
     .label = Modifiche chest segnelibri…
 # The aria-label is a spoken label that should not include the word "toolbar" or
@@ -781,9 +719,6 @@ bookmarks-toolbar-placeholder =
     .title = Elements de sbare dai Segnelibris
 bookmarks-toolbar-placeholder-button =
     .label = Elements de sbare dai segnelibris
-# "Bookmark" is a verb, as in "Add current tab to bookmarks".
-bookmarks-current-tab =
-    .label = Met tai segnelibris cheste schede
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-subview-bookmark-tab =
     .label = Met tai segnelibris cheste schede…
@@ -809,11 +744,6 @@ repair-text-encoding-button =
 
 ## Customize Toolbar Buttons
 
-# Variables:
-#  $shortcut (String): keyboard shortcut to open the add-ons manager
-toolbar-addons-themes-button =
-    .label = Components adizionâi e temis
-    .tooltiptext = Gjestìs i tiei components adizionâi e i tiei temis ({ $shortcut })
 # Variables:
 #  $shortcut (String): keyboard shortcut to open settings (only on macOS)
 toolbar-settings-button =
@@ -863,13 +793,6 @@ eme-notifications-drm-content-playing-dismiss-accesskey = D
 
 panel-save-update-username = Non utent
 panel-save-update-password = Password
-
-## Add-on removal warning
-
-# Variables:
-#  $name (String): The name of the addon that will be removed.
-addon-removal-title = Gjavâ { $name }?
-addon-removal-abuse-report-checkbox = Segnale cheste estension a { -vendor-short-name }
 
 ##
 
@@ -938,8 +861,6 @@ navbar-library =
     .tooltiptext = Visualize la cronologjie, i segnelibris salvâts e altri
 navbar-search =
     .title = Cîr
-navbar-accessibility-indicator =
-    .tooltiptext = Funzionalitâts di acessibilitât ativadis
 # Name for the tabs toolbar as spoken by screen readers. The word
 # "toolbar" is appended automatically and should not be included in
 # in the string
@@ -981,6 +902,15 @@ unified-extensions-button-permissions-needed =
         Estensions
         Permès necessaris
 
+## Unified extensions button when some extensions are quarantined.
+## Note that the new line is intentionally part of the tooltip.
+
+unified-extensions-button-quarantined =
+    .label = Estensions
+    .tooltiptext =
+        Estensions
+        Cualchi estension no je consintude
+
 ## Autorefresh blocker
 
 refresh-blocked-refresh-label = { -brand-short-name } al à impedît a cheste pagjine di tornâ a cjamâsi in automatic.
@@ -990,15 +920,6 @@ refresh-blocked-allow =
     .accesskey = P
 
 ## Firefox Relay integration
-
-firefox-relay-offer-why-relay = { -relay-brand-name } al plate la tô direzion e-mail reâl par proteziti da lis violazions di dâts e pueste malvolude.
-firefox-relay-offer-how-we-integrate = Se tu continuis tu podarâs gjenerâ gnovis mascaris di pueste eletroniche cun { -relay-brand-short-name } dret dal to gjestôr di passwords di { -brand-shorter-name }.
-# Variables:
-#  $sitename (String): name of the site where user enters their Relay mask
-#  $useremail (String): user email that will receive messages
-firefox-relay-offer-what-relay-does = O mandarìn indenant dutis lis e-mails di <strong>{ $sitename }</strong> a <strong>{ $useremail }</strong>.
-
-## Popup Notification
 
 firefox-relay-offer-why-to-use-relay = Lis nestris mascaris di pueste eletroniche, facilis di doprâ e siguris, a protezin la tô identitât e a blochin la pueste malvolude (spam) platant la tô direzion reâl di pueste eletroniche.
 # Variables:

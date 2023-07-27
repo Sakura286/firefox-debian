@@ -34,6 +34,7 @@ xpinstall-prompt-install =
 
 # These messages are shown when a website invokes navigator.requestMIDIAccess.
 
+site-permission-install-first-prompt-midi-header = Aqueste site demanda l’accès a vòstre periferics MIDI (Musical Instrument Digital Interface). Se pòt donar l’accès en installant un modul complementari.
 site-permission-install-first-prompt-midi-message = La seguretat d’aqueste accès es pas garantida. Continuatz sonque se vos fisatz d’aqueste site.
 
 ##
@@ -57,6 +58,10 @@ webext-perms-sideload-menu-item = { $addonName } es estat apondut a { -brand-sho
 # Variables:
 #   $addonName (String): the localized name of the extension which has been updated.
 webext-perms-update-menu-item = { $addonName } demanda de permissions novèlas
+# This message is shown when one or more extensions have been imported from a
+# different browser into Firefox, and the user needs to complete the import to
+# start these extensions. This message is shown in the appmenu.
+webext-imported-addons = Finalizar l’installacion de las extensions importadas dins { -brand-short-name }
 
 ## Add-on removal warning
 

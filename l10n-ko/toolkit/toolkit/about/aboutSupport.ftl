@@ -15,6 +15,10 @@ support-addons-type = 유형
 support-addons-enabled = 사용
 support-addons-version = 버전
 support-addons-id = ID
+legacy-user-stylesheets-title = 레거시 사용자 스타일시트
+legacy-user-stylesheets-enabled = 활성화
+legacy-user-stylesheets-stylesheet-types = 스타일시트
+legacy-user-stylesheets-no-stylesheets-found = 스타일시트를 찾을 수 없음
 security-software-title = 보안 소프트웨어
 security-software-type = 유형
 security-software-name = 이름
@@ -179,6 +183,7 @@ media-codec-support-hw-decoding = 하드웨어 디코딩
 media-codec-support-codec-name = 코덱 이름
 media-codec-support-supported = 지원됨
 media-codec-support-unsupported = 지원 안 됨
+media-codec-support-error = 코덱 지원 정보를 사용할 수 없습니다. 미디어 파일 재생 후 다시 시도하세요.
 
 ##
 

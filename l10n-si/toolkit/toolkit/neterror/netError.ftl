@@ -24,10 +24,16 @@ neterror-pref-reset-button = පෙරනිමි සැකසුම් ප්�
 neterror-return-to-previous-page-button = ආපසු යන්න
 neterror-return-to-previous-page-recommended-button = ආපසු යන්න (නිර්දේශිතයි)
 neterror-try-again-button = නැවත උත්සාහ කරන්න
+neterror-add-exception-button = සැමවිට මෙම අඩවියෙහි ඉදිරියට යන්න
+neterror-settings-button = ව.නා.ප. සැකසුම් වෙනස් කරන්න
 neterror-view-certificate-link = සහතිකය පෙන්වන්න
+neterror-trr-continue-this-time = මෙවර ඉදිරියට යන්න
+neterror-disable-native-feedback-warning = සැමවිට ඉදිරියට යන්න
 
 ##
 
+neterror-pref-reset = ඔබගේ ජාලයේ ආරක්‍ෂණ සැකසුම් මෙයට හේතු විය හැකි බව පෙනෙයි. ඔබට පෙරනිමි සැකසුම් ප්‍රත්‍යර්පණය කිරීමට වුවමනා ද?
+neterror-error-reporting-automatic = { -vendor-short-name } මගින් අනිෂ්ට අඩවි හඳුනාගෙන අවහිර කිරීමට මෙවැනි දෝෂ වාර්තා කරන්න
 
 ## Specific error messages
 
@@ -35,6 +41,7 @@ neterror-generic-error = යම් හේතුවක් මත { -brand-short-n
 neterror-load-error-try-again = අඩවිය තාවකාලිකව නොතිබේ හෝ ඉතා කාර්ය බහුලයි. මොහොතකින් නැවත බලන්න.
 neterror-load-error-connection = කිසිදු පිටුවක් පූරණය නොවේ නම්, පරිගණකයේ ජාල සම්බන්ධතාවය පරීක්‍ෂා කරන්න.
 neterror-load-error-firewall = පරිගණකය හෝ ජාලය ගිනිපවුරකින් හෝ ප්‍රතියුක්තයකින් ආරක්‍ෂා කර ඇත්නම්, { -brand-short-name } සඳහා වියමන වෙත ප්‍රවේශ වීමට අවසර තිබේදැයි බලන්න
+neterror-captive-portal = අන්තර්ජාලයට ප්‍රවේශ වීමට පෙර මෙම ජාලයට පිවිසීමට වුවමනාය.
 # Variables:
 # $hostAndPath (String) - a suggested site (e.g. "www.example.com") that the user may have meant instead.
 neterror-dns-not-found-with-suggestion = ඔබ අදහස් කළේ <a data-l10n-name="website">{ $hostAndPath }</a> වෙත යාමටද?
@@ -48,11 +55,16 @@ neterror-dns-not-found-hint-firewall = { -brand-short-name } සඳහා වි
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
 ##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
 
+neterror-dns-not-found-trr-only-reason = මෙම අඩවියේ ලිපිනයට අපගේ විශ්වාසදායක ව.නා.ප. පිළිවිසඳුව හරහා { -brand-short-name } මගින් ඔබගේ ඉල්ලීම රැකීමට නොහැකිය. හේතුව:
+neterror-dns-not-found-trr-third-party-warning2 = ඔබගේ පෙරනිමි ව.නා.ප. පිළිවිසඳුව සමඟ ඉදිරියට යාමට හැකිය. කෙසේ වෙතත්, තෙවන පාර්ශ්වයකට ඔබ ගොඩවදින අඩවි මොනවාදැයි බැලීමට හැකිය.
+neterror-dns-not-found-trr-offline = ඔබ අන්තර්ජාලයට සම්බන්ධ වී නැත.
+neterror-dns-not-found-trr-unknown-problem = අනපේක්‍ෂිත ගැටළුවකි.
 
 ## Native fallback specific messages
 ## Variables:
 ##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
 
+neterror-dns-not-found-native-fallback-reason = මෙම අඩවියේ ලිපිනයට අපගේ විශ්වාසදායක ව.නා.ප. පිළිවිසඳුව හරහා { -brand-short-name } මගින් ඔබගේ ඉල්ලීම රැකීමට නොහැකිය. හේතුව:
 
 ##
 

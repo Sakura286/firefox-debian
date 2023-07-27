@@ -12,21 +12,38 @@ about-webrtc-document-title = Materion Mewnol WebRTC
 # translated. This string is used as a title for a file save dialog box.
 about-webrtc-save-page-dialog-title = cadw about:webrtc fel
 
+## These labels are for a disclosure which contains the information for closed PeerConnection sections
+
+about-webrtc-closed-peerconnection-disclosure-show-msg = Dangos PeerConnections Caeedig
+about-webrtc-closed-peerconnection-disclosure-hide-msg = Cuddio PeerConnections Caeedig
+
 ## AEC is an abbreviation for Acoustic Echo Cancellation.
 
 about-webrtc-aec-logging-msg-label = Cofnodi AEC
 about-webrtc-aec-logging-off-state-label = Cychwyn Cofnodi AEC
 about-webrtc-aec-logging-on-state-label = Atal Cofnodi AEC
 about-webrtc-aec-logging-on-state-msg = Cofnodi AEC yn weithredol (siarad gyda'r galwr am ychydig funudau ac yna atal y cipio)
-# The autorefresh checkbox causes the page to autorefresh its content when checked
-about-webrtc-auto-refresh-label = Auto Adnewyddu
+about-webrtc-aec-logging-toggled-on-state-msg = Cofnodi AEC yn weithredol (siarad gyda'r galwr am ychydig funudau ac yna atal y cipio)
+# Variables:
+#  $path (String) - The path to which the aec log file is saved.
+about-webrtc-aec-logging-toggled-off-state-msg = Mae'r ffeiliau cofnod y cipio yn: { $path }
 
 ##
 
+# The autorefresh checkbox causes a stats section to autorefresh its content when checked
+about-webrtc-auto-refresh-label = Auto Adnewyddu
+# Determines the default state of the Auto Refresh check boxes
+about-webrtc-auto-refresh-default-label = Awto Adnewyddu Rhagosodedig
+# A button which forces a refresh of displayed statistics
+about-webrtc-force-refresh-button = Adnewyddu
 # "PeerConnection" is a proper noun associated with the WebRTC module. "ID" is
 # an abbreviation for Identifier. This string should not normally be translated
 # and is used as a data label.
 about-webrtc-peerconnection-id-label = Dynodiad PeerConnection:
+# The number of DataChannels that a PeerConnection has opened
+about-webrtc-data-channels-opened-label = Sianeli Data Agorwyd:
+# The number of once open DataChannels that a PeerConnection has closed
+about-webrtc-data-channels-closed-label = Sianeli Data Caewyd:
 
 ## "SDP" is an abbreviation for Session Description Protocol, an IETF standard.
 ## See http://wikipedia.org/wiki/Session_Description_Protocol
@@ -80,6 +97,7 @@ about-webrtc-save-page-label = Cadw Tudalen
 about-webrtc-debug-mode-msg-label = Modd Dadfygio
 about-webrtc-debug-mode-off-state-label = Cychwyn y Modd Dadfygio
 about-webrtc-debug-mode-on-state-label = Atal y Modd Dadfygio
+about-webrtc-enable-logging-label = Galluogi Rhagosodiad Cofnod WebRTC
 about-webrtc-stats-heading = Ystadegau'r Sesiwn
 about-webrtc-stats-clear = Clirio Hanes
 about-webrtc-log-heading = Cofnod Cysylltu
@@ -88,7 +106,12 @@ about-webrtc-log-show-msg = dangos cofnod
     .title = cliciwch i ehangu'r adran
 about-webrtc-log-hide-msg = cuddio cofnod
     .title = cliciwch i gau'r adran
+about-webrtc-log-section-show-msg = Dangos cofnod
+    .title = Cliciwch i ehangu'r adran
+about-webrtc-log-section-hide-msg = Cuddio cofnod
+    .title = Cliciwch i gau'r adran
 about-webrtc-copy-report-button = Copïo Adroddiad
+about-webrtc-copy-report-history-button = Copïo Hanes Adroddiad
 
 ## These are used to display a header for a PeerConnection.
 ## Variables:
@@ -99,6 +122,14 @@ about-webrtc-copy-report-button = Copïo Adroddiad
 
 about-webrtc-connection-open = [ { $browser-id } | { $id } ] { $url } { $now }
 about-webrtc-connection-closed = [ { $browser-id } | { $id } ] { $url } (cau) { $now }
+
+## These are used to indicate what direction media is flowing.
+## Variables:
+##  $codecs - a list of media codecs
+
+about-webrtc-short-send-receive-direction = Anfon / Derbyn: { $codecs }
+about-webrtc-short-send-direction = Anfon: { $codecs }
+about-webrtc-short-receive-direction = Derbyn: { $codecs }
 
 ##
 
@@ -111,11 +142,19 @@ about-webrtc-raw-cand-show-msg = dangos ymgeiswyr bras
     .title = cliciwch i ehangu'r adran
 about-webrtc-raw-cand-hide-msg = cuddio ymgeiswyr bras
     .title = cliciwch i gau'r adran
+about-webrtc-raw-cand-section-show-msg = Dangos ymgeiswyr bras
+    .title = Cliciwch i ehangu'r adran
+about-webrtc-raw-cand-section-hide-msg = Cuddio ymgeiswyr bras
+    .title = Cliciwch i gau'r adran
 about-webrtc-priority = Blaenoriaeth
 about-webrtc-fold-show-msg = dangos manylion
     .title = cliciwch i ehangu'r adran
 about-webrtc-fold-hide-msg = cuddio manylion
     .title = cliciwch i gau'r adran
+about-webrtc-fold-default-show-msg = Dangos manylion
+    .title = Cliciwch i ehangu'r adran
+about-webrtc-fold-default-hide-msg = Cuddio manylion
+    .title = Cliciwch i gau'r adran
 about-webrtc-dropped-frames-label = Fframiau wedi'u gollwng:
 about-webrtc-discarded-packets-label = Pecynnau wedi'u hepgor:
 about-webrtc-decoder-label = Datgodwyr
@@ -184,9 +223,13 @@ about-webrtc-save-page-msg = cadwyd y dudalen i: { $path }
 about-webrtc-debug-mode-off-state-msg = mae modd canfod y cofnod olrhain yn: { $path }
 about-webrtc-debug-mode-on-state-msg = modd dadfygio'n weithredol, cofnod olrhain yn { $path }
 about-webrtc-aec-logging-off-state-msg = mae'r ffeiliau cofnod y cipio yn: { $path }
-
-##
-
+# This path is used for saving the about:webrtc page so it can be attached to
+# bug reports.
+# Variables:
+#  $path (String) - The path to which the file is saved.
+about-webrtc-save-page-complete-msg = Cadwyd y dudalen i: { $path }
+about-webrtc-debug-mode-toggled-off-state-msg = Mae modd canfod y cofnod olrhain yn: { $path }
+about-webrtc-debug-mode-toggled-on-state-msg = Modd dadfygio'n weithredol, cofnod olrhain yn { $path }
 # This is the total number of frames encoded or decoded over an RTP stream.
 # Variables:
 #  $frames (Number) - The number of frames encoded or decoded.
@@ -278,6 +321,17 @@ about-webrtc-sdp-set-timestamp = Stamp amser { NUMBER($timestamp, useGrouping: "
 
 about-webrtc-show-msg-sdp = Dangos SDP
 about-webrtc-hide-msg-sdp = Cuddio SDP
+
+## These are displayed on the button that shows or hides the Media Context information disclosure.
+## The Media Context is the set of preferences and detected capabilities that informs
+## the negotiated CODEC settings.
+
+about-webrtc-media-context-show-msg = Dangos Cyd-destun Cyfryngau
+about-webrtc-media-context-hide-msg = Cuddio Cyd-destun Cyfryngau
+about-webrtc-media-context-heading = Cyd-destun Cyfryngau
+
+##
+
 
 ##
 

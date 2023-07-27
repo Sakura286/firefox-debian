@@ -18,6 +18,9 @@ support-addons-type = Тып
 support-addons-enabled = Уключаны
 support-addons-version = Версія
 support-addons-id = ID
+legacy-user-stylesheets-enabled = Дзейны
+legacy-user-stylesheets-stylesheet-types = Табліцы стыляў
+legacy-user-stylesheets-no-stylesheets-found = Табліцы стыляў не знойдзены
 security-software-title = Праграмы для бяспекі
 security-software-type = Тып
 security-software-name = Назва
@@ -182,6 +185,7 @@ media-codec-support-hw-decoding = Апаратнае дэкадаванне
 media-codec-support-codec-name = Назва кодэка
 media-codec-support-supported = Падтрымліваецца
 media-codec-support-unsupported = Не падтрымліваецца
+media-codec-support-error = Інфармацыя аб падтрымцы кодэкаў недаступная. Паўтарыце спробу пасля прайгравання мультымедыйнага файла.
 
 ##
 

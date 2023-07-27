@@ -58,13 +58,18 @@ migration-bookmarks-option-label = Techaukaha
 migration-favorites-option-label = Takate’ỹha
 migration-logins-and-passwords-option-label = Puruhára ha ñe’ẽñemi ñongatupyre
 migration-history-option-label = Kundaha rembiasakue
+migration-extensions-option-label = Jepysokue
 migration-form-autofill-option-label = Myanyhẽha henyhẽjeheguíva
 migration-payment-methods-option-label = Mba’éicha ehepyme’ẽta
+migration-cookies-option-label = Kookie
+migration-session-option-label = Ovetã ha tendayke
+migration-otherdata-option-label = Ambue mba’ekuaarã
 migration-passwords-from-file-progress-header = Marandurenda ñemba’egueru ñe’ẽñemi
 migration-passwords-from-file-success-header = Ñe’ẽñemi Ñemba’egueru Porã
 migration-passwords-from-file = Aheka ñe’ẽñemi marandurendápe
 migration-passwords-new = Ñe’ẽñemi pyahu
 migration-passwords-updated = Ñe’ẽñemi oĩmavavoi
+migration-passwords-from-file-no-valid-data = Pe marandurenda ndogueroikéi ñe’ẽñemi mba’ekuaarã. Eiporavo ambue marandurenda.
 migration-passwords-from-file-picker-title = Marandurenda ñemba’egueru ñe’ẽñemi
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
@@ -104,6 +109,7 @@ migration-bookmarks-from-file-picker-title = Techaukaha marandurenda jegueru
 migration-bookmarks-from-file-progress-header = Techaukaha mba’egueru
 migration-bookmarks-from-file = Techaukaha
 migration-bookmarks-from-file-success-header = Mba’ekuaarã mba’egueru porã
+migration-bookmarks-from-file-no-valid-data = Pe marandurenda ndogueroikéi ñe’ẽñemi rechaukaha. Eiporavo ambue marandurenda.
 # A description for the .html file format that may be shown as the file type
 # filter by the operating system.
 migration-bookmarks-from-file-html-filter-title =
@@ -145,13 +151,21 @@ migration-list-bookmark-label = techaukaha
 migration-list-favorites-label = Takate’ỹha
 migration-list-password-label = Ñe’ẽñemi
 migration-list-history-label = Tembiasakue
+migration-list-extensions-label = jepysokue
 migration-list-autofill-label = Mba’ekuaarã henyhẽjeheguíva
 migration-list-payment-methods-label = mba’éicha ehepyme’ẽta
 
 ##
 
 migration-wizard-progress-header = Mba’ekuaarã Mba’egueru
+# This header appears in the final page of the migration wizard only if
+# all resources were imported successfully.
 migration-wizard-progress-done-header = Mba’ekuaarã jegueru porã
+# This header appears in the final page of the migration wizard if only
+# some of the resources were imported successfully. This is meant to be
+# distinct from migration-wizard-progress-done-header, which is only shown
+# if all resources were imported successfully.
+migration-wizard-progress-done-with-warnings-header = Opáma mba’ekuaarã jegueru
 migration-wizard-progress-icon-in-progress =
     .aria-label = Mba’egueruha…
 migration-wizard-progress-icon-completed =
@@ -186,6 +200,36 @@ migration-wizard-progress-success-favorites =
         [one] { $quantity } rakate’ỹha
        *[other] { $quantity } rakate’ỹha
     }
+
+## The import process identifies extensions installed in other supported
+## browsers and installs the corresponding (matching) extensions compatible
+## with Firefox, if available.
+
+# Shown in the migration wizard after importing all matched extensions
+# from supported browsers.
+#
+# Variables:
+#   $quantity (Number): the number of successfully imported extensions
+migration-wizard-progress-success-extensions =
+    { $quantity ->
+        [one] { $quantity } jepysokue
+       *[other] { $quantity } jepysokuekuéra
+    }
+# Shown in the migration wizard after importing a partial amount of
+# matched extensions from supported browsers.
+#
+# Variables:
+#   $matched (Number): the number of matched imported extensions
+#   $quantity (Number): the number of total extensions found during import
+migration-wizard-progress-partial-success-extensions = { $matched } { $quantity } jepysokue
+migration-wizard-progress-extensions-support-link = Ehecha mba’éichapa { -brand-product-name } ojokupyty jepysokue ndive
+# Shown in the migration wizard if there are no matched extensions
+# on import from supported browsers.
+migration-wizard-progress-no-matched-extensions = Ndaipóri jepysokue ojokupytýva
+migration-wizard-progress-extensions-addons-link = Eheka jepysokue { -brand-short-name }-pe g̃uarã
+
+##
+
 # Shown in the migration wizard after importing passwords from another
 # browser has completed.
 #

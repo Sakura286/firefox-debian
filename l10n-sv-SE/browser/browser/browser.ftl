@@ -5,39 +5,6 @@
 
 ## The main browser window's title
 
-# These are the default window titles everywhere except macOS. The first two
-# attributes are used when the web content opened has no title:
-#
-# default - "Mozilla Firefox"
-# private - "Mozilla Firefox (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } (Privat surfning)
-    .data-content-title-default = { $content-title } - { -brand-full-name }
-    .data-content-title-private = { $content-title } - { -brand-full-name } (Privat surfning)
-# These are the default window titles on macOS. The first two are for use when
-# there is no content title:
-#
-# "default" - "Mozilla Firefox"
-# "private" - "Mozilla Firefox — (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Do not use the brand name in the last two attributes, as we do on non-macOS.
-#
-# Also note the other subtle difference here: we use a `-` to separate the
-# brand name from `(Private Browsing)`, which does not happen on other OSes.
-#
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window-mac =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } - (Privat surfning)
-    .data-content-title-default = { $content-title }
-    .data-content-title-private = { $content-title } - (Privat surfning)
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -114,16 +81,12 @@ urlbar-xr-notification-anchor =
     .tooltiptext = Öppna behörighetspanelen för virtuell verklighet
 urlbar-storage-access-anchor =
     .tooltiptext = Öppna behörighetspanelen för surfaktivitet
-urlbar-translate-notification-anchor =
-    .tooltiptext = Översätt denna sida
 urlbar-web-rtc-share-screen-notification-anchor =
     .tooltiptext = Hantera delning av dina fönster eller skärm med webbplatsen
 urlbar-indexed-db-notification-anchor =
     .tooltiptext = Öppna meddelandepanel för lagring offline
 urlbar-password-notification-anchor =
     .tooltiptext = Öppna meddelandepanel för sparade lösenord
-urlbar-translated-notification-anchor =
-    .tooltiptext = Hantera sidöversättning
 urlbar-plugins-notification-anchor =
     .tooltiptext = Hantera insticksmoduler som används
 urlbar-web-rtc-share-devices-notification-anchor =
@@ -218,10 +181,6 @@ urlbar-star-add-bookmark =
 
 ## Page Action Context Menu
 
-page-action-manage-extension =
-    .label = Hantera tillägg…
-page-action-remove-extension =
-    .label = Ta bort tillägg
 page-action-manage-extension2 =
     .label = Hantera tillägg…
     .accesskey = H
@@ -398,6 +357,7 @@ identity-weak-encryption = Den här sidan använder en svag kryptering.
 identity-insecure-login-forms = Inloggningar som anges på den här sidan kan äventyras.
 identity-https-only-connection-upgraded = (uppgraderad till HTTPS)
 identity-https-only-label = Endast HTTPS-läge
+identity-https-only-label2 = Uppgradera denna webbplats automatiskt till en säker anslutning
 identity-https-only-dropdown-on =
     .label = På
 identity-https-only-dropdown-off =
@@ -406,6 +366,8 @@ identity-https-only-dropdown-off-temporarily =
     .label = Tillfälligt av
 identity-https-only-info-turn-on2 = Aktivera endast HTTPS-läge för den här webbplatsen om du vill att { -brand-short-name } ska uppgradera anslutningen när det är möjligt.
 identity-https-only-info-turn-off2 = Om sidan verkar trasig kanske du vill stänga av endast HTTPS-läge för att den här webbplatsen ska laddas om med osäker HTTP.
+identity-https-only-info-turn-on3 = Aktivera HTTPS-uppgraderingar för den här webbplatsen om du vill att { -brand-short-name } ska uppgradera anslutningen när det är möjligt.
+identity-https-only-info-turn-off3 = Om sidan verkar trasig kanske du vill stänga av HTTPS-uppgraderingar för att den här webbplatsen ska laddas om med osäker HTTP.
 identity-https-only-info-no-upgrade = Det gick inte att uppgradera anslutningen från HTTP.
 identity-permissions-storage-access-header = Globala kakor
 identity-permissions-storage-access-hint = Dessa parter kan använda global kakor och webbplatsinformation medan du är på denna webbplats.
@@ -416,7 +378,6 @@ identity-clear-site-data =
 identity-connection-not-secure-security-view = Du är inte säkert ansluten till den här webbplatsen.
 identity-connection-verified = Du är säkert ansluten till den här webbplatsen.
 identity-ev-owner-label = Certifikat utfärdat till:
-identity-description-custom-root = Mozilla känner inte igen denna certifikatutgivare. Den kan ha lagts till från ditt operativsystem eller av en administratör. <label data-l10n-name="link">Lär dig mer</label>
 identity-description-custom-root2 = Mozilla känner inte igen denna certifikatutgivare. Den kan ha lagts till från ditt operativsystem eller av en administratör.
 identity-remove-cert-exception =
     .label = Ta bort undantag
@@ -425,17 +386,12 @@ identity-description-insecure = Din anslutning till den här sidan är inte priv
 identity-description-insecure-login-forms = Inloggningsinformation du anger på denna sida är inte säker och kan äventyras.
 identity-description-weak-cipher-intro = Din anslutning till den här webbsidan använder en svag kryptering och är inte privat.
 identity-description-weak-cipher-risk = Andra personer kan se din information eller ändra webbplatsens beteende.
-identity-description-active-blocked = { -brand-short-name } har blockerat några osäkra komponenter på sidan. <label data-l10n-name="link">Lär dig mer</label>
 identity-description-active-blocked2 = { -brand-short-name } har blockerat några osäkra komponenter på sidan.
 identity-description-passive-loaded = Anslutningen till denna webbplats är inte privat och andra personer kan se din information.
-identity-description-passive-loaded-insecure = Den här webbplatsen har innehåll som inte är säkert (t.ex. bilder). <label data-l10n-name="link">Lär dig mer</label>
-identity-description-passive-loaded-mixed = { -brand-short-name } har blockerat några osäkra komponenter på sidan, men det finns fortfarande osäkra komponenter (såsom bilder). <label data-l10n-name="link">Lär dig mer</label>
 identity-description-passive-loaded-insecure2 = Den här webbplatsen har innehåll som inte är säkert (t.ex. bilder).
 identity-description-passive-loaded-mixed2 = { -brand-short-name } har blockerat några osäkra komponenter på sidan, men det finns fortfarande osäkra komponenter (såsom bilder).
 identity-description-active-loaded = Den här webbplatsen innehåller material som inte är säkra (såsom skript) och din anslutning till det är inte privat.
 identity-description-active-loaded-insecure = Information du delar med den här webbplatsen kan ses av andra (som lösenord, meddelanden, kreditkort, etc.).
-identity-learn-more =
-    .value = Lär dig mer
 identity-disable-mixed-content-blocking =
     .label = Inaktivera skydd tillfälligt
     .accesskey = D
@@ -512,13 +468,6 @@ popup-select-window-or-screen =
     .label = Fönster eller skärm:
     .accesskey = F
 popup-all-windows-shared = Alla synliga fönster på din skärm kommer att delas.
-popup-screen-sharing-block =
-    .label = Blockera
-    .accesskey = B
-popup-screen-sharing-always-block =
-    .label = Blockera alltid
-    .accesskey = a
-popup-mute-notifications-checkbox = Stäng av webbplatsaviseringar när du delar
 
 ## WebRTC window or screen share tab switch warning
 
@@ -531,7 +480,6 @@ sharing-warning-disable-for-session =
 
 ## DevTools F12 popup
 
-enable-devtools-popup-description = För att använda tangentbordskommandot F12, öppnar du först DevTools i Webbutvecklare-menyn.
 enable-devtools-popup-description2 = För att använda F12-genvägen, öppna först DevTools via menyn Webbläsarverktyg.
 
 ## URL Bar
@@ -704,19 +652,6 @@ fullscreen-exit-mac-button = Avsluta helskärm (esc)
 pointerlock-warning-domain = <span data-l10n-name="domain">{ $domain }</span> har kontroll över pekaren. Tryck på Esc för att ta tillbaka kontrollen.
 pointerlock-warning-no-domain = Detta dokument har kontroll över pekaren. Tryck på Esc för att ta tillbaka kontrollen.
 
-## Subframe crash notification
-
-crashed-subframe-message = <strong>En del av den här sidan kraschade.</strong> Skicka en rapport om du vill meddela { -brand-product-name } om problemet och få det åtgärdat snabbare.
-# The string for crashed-subframe-title.title should match crashed-subframe-message,
-# but without any markup.
-crashed-subframe-title =
-    .title = En del av denna sida kraschade. Skicka in en rapport om du vill informera { -brand-product-name } om problemet och åtgärda det snabbare.
-crashed-subframe-learnmore-link =
-    .value = Läs mer
-crashed-subframe-submit =
-    .label = Skicka in rapport
-    .accesskey = S
-
 ## Bookmarks panels, menus and toolbar
 
 bookmarks-manage-bookmarks =
@@ -768,8 +703,6 @@ bookmarks-search =
     .label = Sök bokmärken
 bookmarks-tools =
     .label = Verktyg för bokmärken
-bookmarks-bookmark-edit-panel =
-    .label = Redigera bokmärket
 bookmarks-subview-edit-bookmark =
     .label = Redigera detta bokmärke…
 # The aria-label is a spoken label that should not include the word "toolbar" or
@@ -785,9 +718,6 @@ bookmarks-toolbar-placeholder =
     .title = Bokmärkesfältsposter
 bookmarks-toolbar-placeholder-button =
     .label = Bokmärkesfältsposter
-# "Bookmark" is a verb, as in "Add current tab to bookmarks".
-bookmarks-current-tab =
-    .label = Bokmärk aktuell flik
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-subview-bookmark-tab =
     .label = Bokmärk aktuell flik…
@@ -813,11 +743,6 @@ repair-text-encoding-button =
 
 ## Customize Toolbar Buttons
 
-# Variables:
-#  $shortcut (String): keyboard shortcut to open the add-ons manager
-toolbar-addons-themes-button =
-    .label = Tillägg och teman
-    .tooltiptext = Hantera dina tillägg och teman ({ $shortcut })
 # Variables:
 #  $shortcut (String): keyboard shortcut to open settings (only on macOS)
 toolbar-settings-button =
@@ -867,13 +792,6 @@ eme-notifications-drm-content-playing-dismiss-accesskey = g
 
 panel-save-update-username = Användarnamn
 panel-save-update-password = Lösenord
-
-## Add-on removal warning
-
-# Variables:
-#  $name (String): The name of the addon that will be removed.
-addon-removal-title = Ta bort { $name }?
-addon-removal-abuse-report-checkbox = Rapportera detta tillägg till { -vendor-short-name }
 
 ##
 
@@ -942,8 +860,6 @@ navbar-library =
     .tooltiptext = Visa historik, sparade bokmärken och mer
 navbar-search =
     .title = Sök
-navbar-accessibility-indicator =
-    .tooltiptext = Tillgänglighetsfunktioner aktiverade
 # Name for the tabs toolbar as spoken by screen readers. The word
 # "toolbar" is appended automatically and should not be included in
 # in the string
@@ -1003,15 +919,6 @@ refresh-blocked-allow =
     .accesskey = T
 
 ## Firefox Relay integration
-
-firefox-relay-offer-why-relay = { -relay-brand-name } maskerar din riktiga e-postadress för att skydda dig från dataintrång och spam.
-firefox-relay-offer-how-we-integrate = Genom att fortsätta kommer du att kunna generera nya { -relay-brand-short-name } e-postalias direkt från din lösenordshanterare för { -brand-shorter-name }.
-# Variables:
-#  $sitename (String): name of the site where user enters their Relay mask
-#  $useremail (String): user email that will receive messages
-firefox-relay-offer-what-relay-does = Vi vidarebefordrar alla e-postmeddelanden från <strong>{ $sitename }</strong> till <strong>{ $useremail }</strong>.
-
-## Popup Notification
 
 firefox-relay-offer-why-to-use-relay = Våra säkra, lättanvända alias skyddar din identitet och förhindrar skräppost genom att dölja din e-postadress.
 # Variables:

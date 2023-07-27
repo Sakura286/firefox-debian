@@ -46,6 +46,7 @@ firefoxview-tabpickup-password-locked-header = Ak chcete zobraziť karty, zadajt
 firefoxview-tabpickup-password-locked-description = Ak chcete získať svoje karty, budete musieť zadať vaše hlavné heslo pre { -brand-short-name }.
 firefoxview-tabpickup-password-locked-link = Ďalšie informácie
 firefoxview-tabpickup-password-locked-primarybutton = Zadajte hlavné heslo
+firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">Ďalšie informácie</a>
 firefoxview-tabpickup-signed-out-header = Pre opätovné pripojenie sa prihláste
 firefoxview-tabpickup-signed-out-description = Ak sa chcete znova pripojiť a prevziať svoje karty, prihláste sa do svojho { -fxaccount-brand-name(case: "gen", capitalization: "lower") }.
 firefoxview-tabpickup-signed-out-primarybutton = Prihlásiť sa
@@ -59,6 +60,7 @@ firefoxview-closed-tabs-title = Nedávno zatvorené
 firefoxview-closed-tabs-description2 = V tomto okne znova otvorte stránky, ktoré ste zatvorili.
 firefoxview-closed-tabs-placeholder-header = Žiadne nedávno zatvorené karty
 firefoxview-closed-tabs-placeholder-body = Keď zatvoríte kartu v tomto okne, môžete ju opätovne získať tu.
+firefoxview-closed-tabs-placeholder-body2 = Keď kartu zatvoríte, môžete ju odtiaľto opätovne načítať.
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 firefoxview-closed-tabs-dismiss-tab =
@@ -83,12 +85,16 @@ firefoxview-collapse-button-hide =
     .title = Skryť zoznam
 firefoxview-overview-nav = Nedávne prehliadanie
     .title = Nedávne prehliadanie
+firefoxview-overview-header = Nedávne prehliadanie
+    .title = Nedávne prehliadanie
 
 ## History in this context refers to browser history
 
 firefoxview-history-nav = História
     .title = História
 firefoxview-history-header = História
+firefoxview-history-context-delete = Odstrániť z histórie
+    .accesskey = d
 
 ## Open Tabs in this context refers to all open tabs in the browser
 
@@ -110,7 +116,7 @@ firefoxview-synced-tabs-header = Karty z ďalších zariadení
 
 ##
 
-# Used for a link in collapsible cards, in the 'Recent browsing' page of Firefox View
+# Used for a link in collapsible cards, in the ’Recent browsing’ page of Firefox View
 firefoxview-view-all-link = Zobraziť všetky
 # Variables:
 #   $winID (Number) - The index of the owner window for this set of tabs
@@ -124,3 +130,54 @@ firefoxview-opentabs-focus-tab =
     .title = Prepnúť na túto kartu
 firefoxview-show-more = Zobraziť viac
 firefoxview-show-less = Zobraziť menej
+firefoxview-sort-history-by-date-label = Usporiadať podľa dátumu
+firefoxview-sort-history-by-site-label = Usporiadať podľa lokality
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-history-date-today = Dnes – { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-yesterday = Včera – { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+firefoxview-history-site-localhost = (lokálne súbory)
+
+##
+
+firefoxview-show-all-history = Zobraziť celú históriu
+firefoxview-view-more-browsing-history = Zobraziť ďalšiu históriu prehliadania
+
+## Message displayed in Firefox View when the user has no history data
+
+firefoxview-history-empty-header = Vráťte sa tam, kde ste boli
+firefoxview-history-empty-description = Počas prehliadania sa tu zobrazia stránky, ktoré navštívite.
+
+##
+
+
+## Message displayed in Firefox View when the user has chosen to never remember History
+
+
+##
+
+# This label is read by screen readers when focusing the close button for the "Import history from another browser" banner in Firefox View
+firefoxview-import-history-close-button =
+    .aria-label = Zavrieť
+    .title = Zavrieť
+
+## Text displayed in a dismissable banner to import bookmarks/history from another browser
+
+firefoxview-import-history-header = Import histórie z iného prehliadača
+firefoxview-import-history-description = Urobte si z { -brand-short-name(case: "gen") } svoj prehliadač. Importujte si históriu prehliadania, záložky a ďalšie položky.
+
+## Message displayed in Firefox View when the user has no recently closed tabs data
+
+firefoxview-recentlyclosed-empty-header = Zavreli ste kartu príliš skoro?
+firefoxview-recentlyclosed-empty-description = Tu nájdete karty, ktoré ste nedávno zatvorili, takže ktorúkoľvek z nich môžete rýchlo znova otvoriť.
+firefoxview-recentlyclosed-empty-description-two = Ak chcete nájsť karty z minulosti, nájdete ich v <a data-l10n-name="history-url">histórii prehliadania</a>.
+
+##
+

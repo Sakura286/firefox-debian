@@ -16,6 +16,8 @@ abuse-report-subtitle = Cale est su problema?
 #   $author-name (string) - Name of the add-on author
 abuse-report-addon-authored-by = dae <a data-l10n-name="author-name">{ $author-name }</a>
 abuse-report-learnmore = No ischis ite depes seletzionare? <a data-l10n-name="learnmore-link">Leghe àteru in pitzus de is informes de estensiones e temas</a>
+abuse-report-learnmore-intro = No ischis ite depes seletzionare?
+abuse-report-learnmore-link = Leghe àteru in pitzus de is informes de estensiones e temas
 abuse-report-submit-description = Descrie su problema (optzionale)
 abuse-report-textarea =
     .placeholder = Est prus fàtzile pro nois acontzare unu problema si nde tenimus is detàllios. Descrie ite ti sutzedet. Gràtzias de nos agiudare a mantènnere internet in salude.

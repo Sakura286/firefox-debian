@@ -2,22 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-sanitize-prefs =
-    .title = Definições para limpar histórico
-    .style = width: 34em
 sanitize-prefs2 =
     .title = Definições para limpar histórico
     .style = min-width: 34em
 sanitize-prefs-style =
     .style = width: 17em
-dialog-title =
-    .title = Limpar histórico
-    .style = width: 34em
-# When "Time range to clear" is set to "Everything", this message is used for the
-# title instead of dialog-title.
-dialog-title-everything =
-    .title = Limpar todo o histórico
-    .style = width: 34em
 sanitize-dialog-title =
     .title = Limpar histórico
     .style = min-width: 34em
@@ -40,13 +29,13 @@ clear-time-duration-prefix =
     .value = Intervalo de tempo a limpar:{ " " }
     .accesskey = t
 clear-time-duration-value-last-hour =
-    .label = da última hora
+    .label = Última hora
 clear-time-duration-value-last-2-hours =
-    .label = das últimas 2 horas
+    .label = Últimas 2 horas
 clear-time-duration-value-last-4-hours =
-    .label = das últimas 4 horas
+    .label = Últimas 4 horas
 clear-time-duration-value-today =
-    .label = de hoje
+    .label = Hoje
 clear-time-duration-value-everything =
     .label = Tudo
 clear-time-duration-suffix =

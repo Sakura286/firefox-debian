@@ -71,17 +71,6 @@ restart-later = 稍后重启浏览器
 ## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
 ##
 ## Variables:
-##   $name (String): name of the extension
-
-
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
@@ -201,25 +190,15 @@ containers-remove-cancel-button = 不移除此身份
 language-and-appearance-header = 语言与外观
 preferences-web-appearance-header = 网站外观
 preferences-web-appearance-description = 某些网站可依照您的偏好调整自身配色，您可在下方选择要使用的网站配色方案。
-preferences-web-appearance-choice-browser = { -brand-short-name } 主题
-preferences-web-appearance-choice-system = 系统主题
 preferences-web-appearance-choice-auto = 自动
 preferences-web-appearance-choice-light = 浅色
 preferences-web-appearance-choice-dark = 深色
-preferences-web-appearance-choice-tooltip-browser =
-    .title = 在网站背景和内容使用遵循您 { -brand-short-name } 主题的配色。
-preferences-web-appearance-choice-tooltip-system =
-    .title = 在网站背景和内容使用遵循您系统设置的配色。
 preferences-web-appearance-choice-tooltip-auto =
     .title = 依照系统设置和 { -brand-short-name } 主题，自动更改网站背景和内容外观。
 preferences-web-appearance-choice-tooltip-light =
     .title = 在网站背景和内容使用浅色外观。
 preferences-web-appearance-choice-tooltip-dark =
     .title = 在网站背景和内容使用深色外观。
-preferences-web-appearance-choice-input-browser =
-    .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
-preferences-web-appearance-choice-input-system =
-    .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
 preferences-web-appearance-choice-input-auto =
     .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
@@ -474,6 +453,9 @@ browsing-use-onscreen-keyboard =
 browsing-use-cursor-navigation =
     .label = 一律使用键盘方向键浏览网页（键盘浏览模式）
     .accesskey = c
+browsing-use-full-keyboard-navigation =
+    .label = 使用 Tab 键在表单控件和链接只见移动焦点
+    .accesskey = t
 browsing-search-on-start-typing =
     .label = 若在文本框外输入，则在页面中查找文本
     .accesskey = x
@@ -514,10 +496,6 @@ home-newtabs-mode-label = 新标签页
 home-restore-defaults =
     .label = 恢复默认设置
     .accesskey = R
-# "Firefox" should be treated as a brand and kept in English,
-# while "Home" and "(Default)" can be localized.
-home-mode-choice-default =
-    .label = Firefox 主页（默认）
 home-mode-choice-default-fx =
     .label = { -firefox-home-brand-name }（默认）
 home-mode-choice-custom =
@@ -543,8 +521,6 @@ choose-bookmark =
 
 ## Home Section - Firefox Home Content Customization
 
-home-prefs-content-header = Firefox 主页内容
-home-prefs-content-description = 选择要在您的 Firefox 主页上显示的版块。
 home-prefs-content-header2 = { -firefox-home-brand-name }内容
 home-prefs-content-description2 = 选择要在您的 { -firefox-home-brand-name }上显示的内容。
 home-prefs-search-header =
@@ -554,10 +530,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = 您保存或访问过的网站
 home-prefs-shortcuts-by-option-sponsored =
     .label = 赞助商网站
-
-## Variables:
-##  $provider (String): Name of the corresponding content provider, e.g "Pocket".
-
 
 ## Variables:
 ##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
@@ -673,10 +645,6 @@ containers-settings-button =
 containers-remove-button =
     .label = 移除
 
-## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
-## more discrete ("signed in" no longer means "and sync is connected").
-
-
 ## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
@@ -694,9 +662,6 @@ sync-signedout-account-signin3 =
 # They can be moved within the sentence as needed to adapt
 # to your language, but should not be changed or translated.
 sync-mobile-promo = 在 <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> 和 <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a> 设备上安装 Firefox，让您的个性体验随身相伴。
-
-## Firefox Account - Signed in
-
 
 ## Firefox account - Signed in
 
@@ -746,7 +711,6 @@ prefs-syncing-button =
 
 ## The list of things currently syncing.
 
-sync-currently-syncing-heading = 您当前正在同步以下项目：
 sync-syncing-across-devices-heading = 您目前与已连接的设备同步以下项目：
 sync-currently-syncing-bookmarks = 书签
 sync-currently-syncing-history = 历史记录
@@ -762,13 +726,6 @@ sync-change-options =
 
 ## The "Choose what to sync" dialog.
 
-sync-choose-what-to-sync-dialog =
-    .title = 选择要同步的项目
-    .style = width: 36em; min-height: 35em;
-    .buttonlabelaccept = 保存更改
-    .buttonaccesskeyaccept = S
-    .buttonlabelextra2 = 断开连接…
-    .buttonaccesskeyextra2 = D
 sync-choose-what-to-sync-dialog3 =
     .title = 选择要同步的项目
     .style = min-width: 36em;
@@ -855,8 +812,6 @@ forms-breach-alerts =
     .label = 显示有关网站密码外泄的提醒
     .accesskey = b
 forms-breach-alerts-learn-more-link = 详细了解
-relay-integration =
-    .label = 启用 { -brand-short-name } 密码管理器的 { -relay-brand-name } 服务
 preferences-relay-integration-checkbox =
     .label = 建议使用 { -relay-brand-name } 马甲邮箱以保护您的电子邮箱
 relay-integration-learn-more-link = 详细了解
@@ -974,8 +929,6 @@ sitedata-option-block-cross-site-cookies =
     .label = 跨站跟踪性 Cookie，并隔离其余跨站 Cookie
 sitedata-option-block-unvisited =
     .label = 未访问网站的 Cookie
-sitedata-option-block-all-third-party =
-    .label = 所有第三方 Cookie（可能导致网站异常）
 sitedata-option-block-all-cross-site-cookies =
     .label = 所有跨站 Cookie（可能导致网站异常）
 sitedata-option-block-all =
@@ -1055,7 +1008,6 @@ content-blocking-etp-strict-desc = 更强大的保护，但可能导致某些网
 content-blocking-etp-custom-desc = 选择要拦截的跟踪器和脚本。
 content-blocking-etp-blocking-desc = { -brand-short-name } 拦截下列项目：
 content-blocking-private-windows = 隐私窗口中的跟踪性内容
-content-blocking-cross-site-cookies-in-all-windows = 所有窗口中的跨站 Cookie（包括跟踪性 Cookie）
 content-blocking-cross-site-cookies-in-all-windows2 = 所有窗口中的跨站 Cookie
 content-blocking-cross-site-tracking-cookies = 跨站跟踪性 Cookie
 content-blocking-all-cross-site-cookies-private-windows = 隐私窗口中的跨站 Cookie
@@ -1064,15 +1016,9 @@ content-blocking-social-media-trackers = 社交媒体跟踪器
 content-blocking-all-cookies = 所有 Cookie
 content-blocking-unvisited-cookies = 未访问网站的 Cookie
 content-blocking-all-windows-tracking-content = 所有窗口中的跟踪性内容
-content-blocking-all-third-party-cookies = 所有第三方 Cookie
 content-blocking-all-cross-site-cookies = 所有跨站 Cookie
 content-blocking-cryptominers = 加密货币挖矿程序
 content-blocking-fingerprinters = 数字指纹跟踪程序
-# "Test pilot" is used as a verb. Possible alternatives:
-# "Be the first to try", "Join an early experiment".
-content-blocking-etp-standard-tcp-rollout-checkbox =
-    .label = 体验有史以来最强大的隐私保护
-    .accesskey = T
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 

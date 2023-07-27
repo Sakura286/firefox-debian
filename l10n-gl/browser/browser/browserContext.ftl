@@ -86,38 +86,6 @@ main-context-menu-page-save =
 
 ## Simple menu items
 
-main-context-menu-bookmark-add =
-    .aria-label = Marcar esta páxina
-    .accesskey = m
-    .tooltiptext = Marcar esta páxina
-# This menuitem is only visible on macOS
-# Cannot be shown at the same time as main-context-menu-bookmark-edit-mac,
-# so should probably have the same access key if possible.
-main-context-menu-bookmark-add-mac =
-    .label = Marcar páxina
-    .accesskey = M
-# This menuitem is only visible on macOS
-# Cannot be shown at the same time as main-context-menu-bookmark-add-mac,
-# so should probably have the same access key if possible.
-main-context-menu-bookmark-edit-mac =
-    .label = Editar marcador
-    .accesskey = m
-# Variables
-#   $shortcut (String) - A keyboard shortcut for the add bookmark command.
-main-context-menu-bookmark-add-with-shortcut =
-    .aria-label = Marcar esta páxina
-    .accesskey = m
-    .tooltiptext = Marcar esta páxina ({ $shortcut })
-main-context-menu-bookmark-change =
-    .aria-label = Editar este marcador
-    .accesskey = m
-    .tooltiptext = Editar este marcador
-# Variables
-#   $shortcut (String) - A keyboard shortcut for the edit bookmark command.
-main-context-menu-bookmark-change-with-shortcut =
-    .aria-label = Editar este marcador
-    .accesskey = m
-    .tooltiptext = Editar este marcador ({ $shortcut })
 main-context-menu-bookmark-page =
     .aria-label = Marcar a páxina…
     .accesskey = m
@@ -165,9 +133,6 @@ main-context-menu-open-link-new-window =
 main-context-menu-open-link-new-private-window =
     .label = Abrir a ligazón nunha nova xanela privada
     .accesskey = p
-main-context-menu-bookmark-link =
-    .label = Marcar ligazón
-    .accesskey = M
 main-context-menu-bookmark-link-2 =
     .label = Marcar a ligazón…
     .accesskey = l
@@ -190,6 +155,11 @@ main-context-menu-copy-phone =
     .accesskey = o
 main-context-menu-copy-link-simple =
     .label = Copiar ligazón
+    .accesskey = C
+# This command copies the link, removing additional
+# query parameters used to track users across sites.
+main-context-menu-strip-on-share-link =
+    .label = Copiar ligazón sen seguimento do sitio
     .accesskey = C
 
 ## Media (video/audio) controls
@@ -307,12 +277,6 @@ main-context-menu-video-email =
 main-context-menu-audio-email =
     .label = Enviar o ficheiro de son por correo…
     .accesskey = a
-main-context-menu-plugin-play =
-    .label = Activar este engadido
-    .accesskey = c
-main-context-menu-plugin-hide =
-    .label = Agochar este engadido
-    .accesskey = h
 main-context-menu-save-to-pocket =
     .label = Gardar páxina en { -pocket-brand-name }
     .accesskey = k
@@ -363,9 +327,6 @@ main-context-menu-frame-open-window =
 main-context-menu-frame-reload =
     .label = Recargar o marco
     .accesskey = R
-main-context-menu-frame-bookmark =
-    .label = Marcar este marco
-    .accesskey = m
 main-context-menu-frame-add-bookmark =
     .label = Marcar o marco…
     .accesskey = m
@@ -381,9 +342,6 @@ main-context-menu-frame-view-source =
 main-context-menu-frame-view-info =
     .label = Ver a información do marco
     .accesskey = m
-main-context-menu-print-selection =
-    .label = Imprimir selección
-    .accesskey = r
 main-context-menu-print-selection-2 =
     .label = Imprimir a selección…
     .accesskey = r

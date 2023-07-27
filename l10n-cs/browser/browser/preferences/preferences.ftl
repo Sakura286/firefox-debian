@@ -95,17 +95,6 @@ restart-later = Restartovat později
 ## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
 ##
 ## Variables:
-##   $name (String): name of the extension
-
-
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
@@ -248,23 +237,9 @@ containers-remove-cancel-button = Neodstraňovat tento kontejner
 language-and-appearance-header = Zobrazení a jazyk stránek
 preferences-web-appearance-header = Vzhled webových stránek
 preferences-web-appearance-description = Některé stránky dokáží upravit svůj vzhled podle vašeho nastavení. Vyberte vzhled, který chcete na takových stránkách použít.
-preferences-web-appearance-choice-browser =
-    { -brand-short-name.case-status ->
-        [with-cases] Vzhled { -brand-short-name(case: "gen") }
-       *[no-cases] Vzhled aplikace { -brand-short-name }
-    }
-preferences-web-appearance-choice-system = Podle systému
 preferences-web-appearance-choice-auto = Automatický
 preferences-web-appearance-choice-light = Světlý
 preferences-web-appearance-choice-dark = Tmavý
-preferences-web-appearance-choice-tooltip-browser =
-    .title =
-        { -brand-short-name.case-status ->
-            [with-cases] Použije pro pozadí a obsah webových stránek vzhled s barevným tématem podle nastavení vzhledu { -brand-short-name(case: "gen") }.
-           *[no-cases] Použije pro pozadí a obsah webových stránek vzhled s barevným tématem podle nastavení vzhledu aplikace { -brand-short-name }.
-        }
-preferences-web-appearance-choice-tooltip-system =
-    .title = Použije pro pozadí a obsah webových stránek vzhled s barevným tématem podle nastavení vašeho systému.
 preferences-web-appearance-choice-tooltip-auto =
     .title =
         { -brand-short-name.case-status ->
@@ -275,10 +250,6 @@ preferences-web-appearance-choice-tooltip-light =
     .title = Použije pro pozadí a obsah webových stránek vzhled se světlým barevným tématem.
 preferences-web-appearance-choice-tooltip-dark =
     .title = Použije pro pozadí a obsah webových stránek vzhled s tmavým barevným tématem.
-preferences-web-appearance-choice-input-browser =
-    .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
-preferences-web-appearance-choice-input-system =
-    .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
 preferences-web-appearance-choice-input-auto =
     .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
@@ -585,6 +556,9 @@ browsing-use-onscreen-keyboard =
 browsing-use-cursor-navigation =
     .label = Používat kurzorové šipky pro pohyb po stránce
     .accesskey = c
+browsing-use-full-keyboard-navigation =
+    .label = Použít klávesu Tab pro přesun fokusu mezi prvky formuláře a odkazy
+    .accesskey = T
 browsing-search-on-start-typing =
     .label = Psaním vyhledávat text na stránce
     .accesskey = x
@@ -629,10 +603,6 @@ home-newtabs-mode-label = V novém panelu
 home-restore-defaults =
     .label = Obnovit výchozí
     .accesskey = O
-# "Firefox" should be treated as a brand and kept in English,
-# while "Home" and "(Default)" can be localized.
-home-mode-choice-default =
-    .label = Výchozí domovskou stránku Firefoxu
 home-mode-choice-default-fx =
     .label = { -firefox-home-brand-name } (výchozí)
 home-mode-choice-custom =
@@ -658,8 +628,6 @@ choose-bookmark =
 
 ## Home Section - Firefox Home Content Customization
 
-home-prefs-content-header = Obsah domovské stránky Firefoxu
-home-prefs-content-description = Vyberte obsah, který chcete mít na výchozí domovské stránce Firefoxu.
 home-prefs-content-header2 = Obsah { -firefox-home-brand-name(case: "gen", capitalization: "lower") }
 home-prefs-content-description2 = Vyberte obsah, který chcete mít na { -firefox-home-brand-name(case: "loc", capitalization: "lower") }.
 home-prefs-search-header =
@@ -669,10 +637,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Uložené nebo navštěvované stránky
 home-prefs-shortcuts-by-option-sponsored =
     .label = Sponzorované zkratky
-
-## Variables:
-##  $provider (String): Name of the corresponding content provider, e.g "Pocket".
-
 
 ## Variables:
 ##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
@@ -801,10 +765,6 @@ containers-settings-button =
 containers-remove-button =
     .label = Odstranit
 
-## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
-## more discrete ("signed in" no longer means "and sync is connected").
-
-
 ## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
@@ -822,9 +782,6 @@ sync-signedout-account-signin3 =
 # They can be moved within the sentence as needed to adapt
 # to your language, but should not be changed or translated.
 sync-mobile-promo = Stáhněte si Firefox pro <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> nebo <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a> a synchronizujte svá data se svým mobilním zařízením.
-
-## Firefox Account - Signed in
-
 
 ## Firefox account - Signed in
 
@@ -874,7 +831,6 @@ prefs-syncing-button =
 
 ## The list of things currently syncing.
 
-sync-currently-syncing-heading = Máte zapnutou synchronizaci následujících dat:
 sync-syncing-across-devices-heading = Synchronizujete tyto položky ve všech připojených zařízeních:
 sync-currently-syncing-bookmarks = Záložky
 sync-currently-syncing-history = Historie
@@ -890,13 +846,6 @@ sync-change-options =
 
 ## The "Choose what to sync" dialog.
 
-sync-choose-what-to-sync-dialog =
-    .title = Nastavení synchronizace
-    .style = width: 36em; min-height: 35em;
-    .buttonlabelaccept = Uložit
-    .buttonaccesskeyaccept = U
-    .buttonlabelextra2 = Zrušit synchronizaci…
-    .buttonaccesskeyextra2 = Z
 sync-choose-what-to-sync-dialog3 =
     .title = Nastavení synchronizace
     .style = min-width: 36em;
@@ -983,12 +932,6 @@ forms-breach-alerts =
     .label = Upozorňovat na hesla uložená pro servery, kde došlo k úniku dat
     .accesskey = ú
 forms-breach-alerts-learn-more-link = Zjistit více
-relay-integration =
-    .label =
-        { -brand-short-name.case-status ->
-            [with-cases] Povolit { -relay-brand-name(case: "acc") } ve Správci hesel ve { -brand-short-name(case: "gen") }
-           *[no-cases] Povolit { -relay-brand-name(case: "acc") } ve Správci hesel v aplikaci { -brand-short-name }
-        }
 preferences-relay-integration-checkbox =
     .label = Navrhovat e-mailové masky služby { -relay-brand-name } na ochranu vaší e-mailové adresy
 relay-integration-learn-more-link = Zjistit více
@@ -1114,8 +1057,6 @@ sitedata-option-block-cross-site-cookies =
     .label = Sledovací cross-site cookies, ostatní izolovat
 sitedata-option-block-unvisited =
     .label = Cookies z dosud nenavštívených stránek
-sitedata-option-block-all-third-party =
-    .label = Všechny cookies třetích stran (může omezit fungování některých stránek)
 sitedata-option-block-all-cross-site-cookies =
     .label = Všechny cross-site cookies (může omezit fungování některých stránek)
 sitedata-option-block-all =
@@ -1195,7 +1136,6 @@ content-blocking-etp-strict-desc = Silnější ochrana. Může omezit fungován�
 content-blocking-etp-custom-desc = Vyberte sledovací prvky a skripty, které chcete zablokovat.
 content-blocking-etp-blocking-desc = { -brand-short-name } blokuje:
 content-blocking-private-windows = Sledující obsah v anonymních oknech
-content-blocking-cross-site-cookies-in-all-windows = Všechny cookies třetích stran (včetně sledovacích cookies)
 content-blocking-cross-site-cookies-in-all-windows2 = Cookies třetích stran ve všech oknech
 content-blocking-cross-site-tracking-cookies = Sledovací cookies
 content-blocking-all-cross-site-cookies-private-windows = Cookies třetích stran v anonymních oknech
@@ -1204,15 +1144,9 @@ content-blocking-social-media-trackers = Sledující prvky sociálních sítí
 content-blocking-all-cookies = Všechny cookies
 content-blocking-unvisited-cookies = Cookies z dosud nenavštívených stránek
 content-blocking-all-windows-tracking-content = Sledující obsah blokován ve všech oknech
-content-blocking-all-third-party-cookies = Všechny cookies třetích stran blokovány vždy
 content-blocking-all-cross-site-cookies = Všechny cross-site cookies
 content-blocking-cryptominers = Těžba kryptoměn
 content-blocking-fingerprinters = Vytváření otisku prohlížeče
-# "Test pilot" is used as a verb. Possible alternatives:
-# "Be the first to try", "Join an early experiment".
-content-blocking-etp-standard-tcp-rollout-checkbox =
-    .label = Vyzkoušejte naši zatím nejsilnější funkci na ochranu soukromí
-    .accesskey = t
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 

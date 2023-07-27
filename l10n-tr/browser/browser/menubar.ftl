@@ -220,8 +220,9 @@ menu-history-undo-menu =
     .label = Son kapatılan sekmeler
 menu-history-undo-window-menu =
     .label = Son kapatılan pencereler
-menu-history-reopen-all-tabs = Tüm sekmeleri yeniden aç
-menu-history-reopen-all-windows = Tüm pencereleri yeniden aç
+# "Search" is a verb, as in "Search in History"
+menu-history-search =
+    .label = Geçmişte ara
 
 ## Bookmarks Menu
 
@@ -230,14 +231,13 @@ menu-bookmarks-menu =
     .accesskey = Y
 menu-bookmarks-manage =
     .label = Yer imlerini yönet
-menu-bookmark-current-tab =
-    .label = Bu sekmeyi yer imlerine ekle
-menu-bookmark-edit =
-    .label = Bu yer imini düzenle
 menu-bookmark-tab =
     .label = Bu sekmeyi yer imlerine ekle…
 menu-edit-bookmark =
     .label = Bu yer imini düzenle…
+# "Search" is a verb, as in "Search in bookmarks"
+menu-bookmarks-search =
+    .label = Yer imlerinde ara
 menu-bookmarks-all-tabs =
     .label = Tüm sekmeleri yer imlerine ekle…
 menu-bookmarks-toolbar =

@@ -56,7 +56,12 @@ migration-bookmarks-option-label = Laster-markak
 migration-favorites-option-label = Gogokoak
 migration-logins-and-passwords-option-label = Gordetako saio-hasierak eta pasahitzak
 migration-history-option-label = Nabigatze-historia
+migration-extensions-option-label = Hedapenak
 migration-form-autofill-option-label = Inprimakien betetze automatikorako datuak
+migration-payment-methods-option-label = Ordainketa metodoak
+migration-cookies-option-label = Cookieak
+migration-session-option-label = Leihoak eta fitxak
+migration-otherdata-option-label = Bestelako datuak
 migration-passwords-from-file-progress-header = Inportatu pasahitzen fitxategia
 migration-passwords-from-file-success-header = Pasahitzak ondo inportatu dira
 migration-passwords-from-file = Fitxategia pasahitzen bila egiaztatzen
@@ -130,7 +135,9 @@ migration-list-bookmark-label = laster-markak
 migration-list-favorites-label = gogokoak
 migration-list-password-label = pasahitzak
 migration-list-history-label = historia
+migration-list-extensions-label = hedapenak
 migration-list-autofill-label = betetze automatikorako datuak
+migration-list-payment-methods-label = ordainketa metodoak
 
 ##
 
@@ -170,6 +177,32 @@ migration-wizard-progress-success-favorites =
         [one] gogoko { $quantity }
        *[other] { $quantity } gogoko
     }
+
+## The import process identifies extensions installed in other supported
+## browsers and installs the corresponding (matching) extensions compatible
+## with Firefox, if available.
+
+# Shown in the migration wizard after importing all matched extensions
+# from supported browsers.
+#
+# Variables:
+#   $quantity (Number): the number of successfully imported extensions
+migration-wizard-progress-success-extensions =
+    { $quantity ->
+        [one] hedapen { $quantity }
+       *[other] { $quantity } hedapen
+    }
+# Shown in the migration wizard after importing a partial amount of
+# matched extensions from supported browsers.
+#
+# Variables:
+#   $matched (Number): the number of matched imported extensions
+#   $quantity (Number): the number of total extensions found during import
+migration-wizard-progress-partial-success-extensions = { $quantity }/{ $matched } hedapen
+migration-wizard-progress-extensions-addons-link = Arakatu { -brand-short-name }(e)rako hedapenak
+
+##
+
 # Shown in the migration wizard after importing passwords from another
 # browser has completed.
 #
@@ -191,6 +224,16 @@ migration-wizard-progress-success-history =
        *[other] Azken { $maxAgeInDays } egunetatik
     }
 migration-wizard-progress-success-formdata = Inprimakien historia
+# Shown in the migration wizard after importing payment methods from another
+# browser has completed.
+#
+# Variables:
+#  $quantity (Number): the number of successfully imported payment methods
+migration-wizard-progress-success-payment-methods =
+    { $quantity ->
+        [one] ordainketa metodo { $quantity }
+       *[other] { $quantity } ordainketa metodo
+    }
 migration-wizard-safari-permissions-sub-header = Safariko laster-markak eta nabigatze-historia inportatzeko:
 migration-wizard-safari-instructions-continue = Hautatu "Jarraitu"
 migration-wizard-safari-instructions-folder = Hautatu Safari karpeta zerrendatik eta aukeratu "Ireki"

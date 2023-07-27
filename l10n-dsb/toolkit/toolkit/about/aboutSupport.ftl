@@ -15,6 +15,10 @@ support-addons-type = Typ
 support-addons-enabled = Zmóžnjony
 support-addons-version = Wersija
 support-addons-id = ID
+legacy-user-stylesheets-title = Zestarjete wužywaŕske stilowe pśedłogi
+legacy-user-stylesheets-enabled = Aktiwny
+legacy-user-stylesheets-stylesheet-types = Stilowe pśedłogi
+legacy-user-stylesheets-no-stylesheets-found = Žedne stilowe pśedłogi namakane
 security-software-title = Wěstotna software
 security-software-type = Typ
 security-software-name = Mě
@@ -171,6 +175,15 @@ media-capabilities-title = Medijowe móžnosći
 media-codec-support-info = Informacije wó pódpěrje codecow
 # List all the entries of the database.
 media-capabilities-enumerate = Datowu banku nalicyś
+
+## Codec support table
+
+media-codec-support-sw-decoding = Softwarowe dekoděrowanje
+media-codec-support-hw-decoding = Hardwarowe dekoděrowanje
+media-codec-support-codec-name = Mě Codec
+media-codec-support-supported = Pódprěty
+media-codec-support-unsupported = Njepódprěty
+media-codec-support-error = Informacije wó pódprětych kodekach njestoje k dispoziciji. Wopytajśo hyšći raz, za tym až sćo wótgrał medijowu dataju.
 
 ##
 

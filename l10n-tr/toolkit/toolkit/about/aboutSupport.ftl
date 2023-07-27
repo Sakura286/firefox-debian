@@ -15,6 +15,9 @@ support-addons-type = Tür
 support-addons-enabled = Etkin
 support-addons-version = Sürüm
 support-addons-id = Kimlik
+legacy-user-stylesheets-enabled = Etkin
+legacy-user-stylesheets-stylesheet-types = Stil sayfaları
+legacy-user-stylesheets-no-stylesheets-found = Stil sayfası bulunamadı
 security-software-title = Güvenlik yazılımları
 security-software-type = Türü
 security-software-name = Adı
@@ -179,6 +182,7 @@ media-codec-support-hw-decoding = Donanımsal çözme
 media-codec-support-codec-name = Codec adı
 media-codec-support-supported = Destekleniyor
 media-codec-support-unsupported = Desteklenmiyor
+media-codec-support-error = Codec destek bilgisi mevcut değil. Bir medya dosyasını oynattıktan sonra tekrar deneyin.
 
 ##
 

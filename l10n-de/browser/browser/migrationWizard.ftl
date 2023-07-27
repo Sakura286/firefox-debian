@@ -58,6 +58,7 @@ migration-bookmarks-option-label = Lesezeichen
 migration-favorites-option-label = Favoriten
 migration-logins-and-passwords-option-label = Gespeicherte Zugangsdaten und Passwörter
 migration-history-option-label = Chronik
+migration-extensions-option-label = Erweiterungen
 migration-form-autofill-option-label = Daten für Formular-Autovervollständigung
 migration-payment-methods-option-label = Zahlungsmethoden
 migration-cookies-option-label = Cookies
@@ -68,6 +69,7 @@ migration-passwords-from-file-success-header = Passwörter erfolgreich importier
 migration-passwords-from-file = Datei wird auf Passwörter überprüft
 migration-passwords-new = Neue Passwörter
 migration-passwords-updated = Bestehende Passwörter
+migration-passwords-from-file-no-valid-data = Die Datei enthält keine gültigen Passwortdaten. Wählen Sie eine andere Datei.
 migration-passwords-from-file-picker-title = Passwort-Datei importieren
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
@@ -149,13 +151,21 @@ migration-list-bookmark-label = Lesezeichen
 migration-list-favorites-label = Favoriten
 migration-list-password-label = Passwörter
 migration-list-history-label = Chronik
+migration-list-extensions-label = Erweiterungen
 migration-list-autofill-label = Daten für automatisches Ausfüllen
 migration-list-payment-methods-label = Zahlungsmethoden
 
 ##
 
 migration-wizard-progress-header = Daten werden importiert
+# This header appears in the final page of the migration wizard only if
+# all resources were imported successfully.
 migration-wizard-progress-done-header = Daten erfolgreich importiert
+# This header appears in the final page of the migration wizard if only
+# some of the resources were imported successfully. This is meant to be
+# distinct from migration-wizard-progress-done-header, which is only shown
+# if all resources were imported successfully.
+migration-wizard-progress-done-with-warnings-header = Datenimport abgeschlossen
 migration-wizard-progress-icon-in-progress =
     .aria-label = Importieren…
 migration-wizard-progress-icon-completed =
@@ -190,6 +200,36 @@ migration-wizard-progress-success-favorites =
         [one] { $quantity } Favorit
        *[other] { $quantity } Favoriten
     }
+
+## The import process identifies extensions installed in other supported
+## browsers and installs the corresponding (matching) extensions compatible
+## with Firefox, if available.
+
+# Shown in the migration wizard after importing all matched extensions
+# from supported browsers.
+#
+# Variables:
+#   $quantity (Number): the number of successfully imported extensions
+migration-wizard-progress-success-extensions =
+    { $quantity ->
+        [one] { $quantity } Erweiterung
+       *[other] { $quantity } Erweiterungen
+    }
+# Shown in the migration wizard after importing a partial amount of
+# matched extensions from supported browsers.
+#
+# Variables:
+#   $matched (Number): the number of matched imported extensions
+#   $quantity (Number): the number of total extensions found during import
+migration-wizard-progress-partial-success-extensions = { $matched } von { $quantity } Erweiterungen
+migration-wizard-progress-extensions-support-link = Wie { -brand-product-name } passende Erweiterungen wählt
+# Shown in the migration wizard if there are no matched extensions
+# on import from supported browsers.
+migration-wizard-progress-no-matched-extensions = Keine passenden Erweiterungen
+migration-wizard-progress-extensions-addons-link = Erweiterungen für { -brand-short-name } durchsuchen
+
+##
+
 # Shown in the migration wizard after importing passwords from another
 # browser has completed.
 #

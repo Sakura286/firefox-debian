@@ -5,39 +5,6 @@
 
 ## The main browser window's title
 
-# These are the default window titles everywhere except macOS. The first two
-# attributes are used when the web content opened has no title:
-#
-# default - "Mozilla Firefox"
-# private - "Mozilla Firefox (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } (Privénavigatie)
-    .data-content-title-default = { $content-title } - { -brand-full-name }
-    .data-content-title-private = { $content-title } - { -brand-full-name } (Privénavigatie)
-# These are the default window titles on macOS. The first two are for use when
-# there is no content title:
-#
-# "default" - "Mozilla Firefox"
-# "private" - "Mozilla Firefox — (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Do not use the brand name in the last two attributes, as we do on non-macOS.
-#
-# Also note the other subtle difference here: we use a `-` to separate the
-# brand name from `(Private Browsing)`, which does not happen on other OSes.
-#
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window-mac =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } - (Privénavigatie)
-    .data-content-title-default = { $content-title }
-    .data-content-title-private = { $content-title } - (Privénavigatie)
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -114,16 +81,12 @@ urlbar-xr-notification-anchor =
     .tooltiptext = Machtigingsvenster voor virtual reality openen
 urlbar-storage-access-anchor =
     .tooltiptext = Toestemmingspaneel voor surfactiviteit openen
-urlbar-translate-notification-anchor =
-    .tooltiptext = Deze pagina vertalen
 urlbar-web-rtc-share-screen-notification-anchor =
     .tooltiptext = Delen van uw vensters of scherm met de website beheren
 urlbar-indexed-db-notification-anchor =
     .tooltiptext = Berichtpaneel voor offlineopslag openen
 urlbar-password-notification-anchor =
     .tooltiptext = Berichtpaneel voor opslaan van wachtwoord openen
-urlbar-translated-notification-anchor =
-    .tooltiptext = Paginavertaling beheren
 urlbar-plugins-notification-anchor =
     .tooltiptext = Plug-in-gebruik beheren
 urlbar-web-rtc-share-devices-notification-anchor =
@@ -218,10 +181,6 @@ urlbar-star-add-bookmark =
 
 ## Page Action Context Menu
 
-page-action-manage-extension =
-    .label = Extensie beheren…
-page-action-remove-extension =
-    .label = Extensie verwijderen
 page-action-manage-extension2 =
     .label = Extensie beheren…
     .accesskey = E
@@ -398,6 +357,7 @@ identity-weak-encryption = Deze pagina gebruikt zwakke versleuteling.
 identity-insecure-login-forms = Ingevoerde aanmeldingen op deze pagina zouden kunnen worden onderschept.
 identity-https-only-connection-upgraded = (geüpgraded naar HTTPS)
 identity-https-only-label = Alleen-HTTPS-modus
+identity-https-only-label2 = Deze website automatisch naar een beveiligde verbinding upgraden
 identity-https-only-dropdown-on =
     .label = Aan
 identity-https-only-dropdown-off =
@@ -406,6 +366,8 @@ identity-https-only-dropdown-off-temporarily =
     .label = Tijdelijk uit
 identity-https-only-info-turn-on2 = Schakel Alleen-HTTPS voor deze website in als u wilt dat { -brand-short-name } indien mogelijk de verbinding upgradet.
 identity-https-only-info-turn-off2 = Als de website niet lijkt te werken, dan kunt u proberen de Alleen-HTTPS-modus voor deze website uit te schakelen en de pagina te vernieuwen met het onveilige HTTP.
+identity-https-only-info-turn-on3 = Schakel upgrades naar HTTPS voor deze website in als u wilt dat { -brand-short-name } indien mogelijk de verbinding upgradet.
+identity-https-only-info-turn-off3 = Als de website niet lijkt te werken, dan kunt u proberen de HTTPS-upgrade voor deze website uit te schakelen en de pagina te vernieuwen met het onveilige HTTP.
 identity-https-only-info-no-upgrade = Kan HTTP-verbinding niet upgraden.
 identity-permissions-storage-access-header = Cross-sitecookies
 identity-permissions-storage-access-hint = Deze partijen kunnen tijdens uw bezoek aan deze website cross-sitecookies en websitegegevens gebruiken.
@@ -416,7 +378,6 @@ identity-clear-site-data =
 identity-connection-not-secure-security-view = U hebt een onbeveiligde verbinding met deze website.
 identity-connection-verified = U hebt een beveiligde verbinding met deze website.
 identity-ev-owner-label = Certificaat uitgegeven aan:
-identity-description-custom-root = Mozilla herkent deze certificaatuitgever niet. Hij is mogelijk vanuit uw besturingssysteem of door een beheerder toegevoegd. <label data-l10n-name="link">Meer info</label>
 identity-description-custom-root2 = Mozilla herkent deze certificaatuitgever niet. Hij is mogelijk vanuit uw besturingssysteem of door een beheerder toegevoegd.
 identity-remove-cert-exception =
     .label = Uitzondering verwijderen
@@ -425,17 +386,12 @@ identity-description-insecure = Uw verbinding met deze website is niet privé. G
 identity-description-insecure-login-forms = De aanmeldingsgegevens die u op deze pagina invoert, zijn niet veilig en zouden kunnen worden onderschept.
 identity-description-weak-cipher-intro = Uw verbinding met deze website gebruikt zwakke versleuteling en is niet privé.
 identity-description-weak-cipher-risk = Andere personen kunnen uw gegevens bekijken of het gedrag van de website aanpassen.
-identity-description-active-blocked = { -brand-short-name } heeft onderdelen van deze pagina die niet beveiligd zijn geblokkeerd. <label data-l10n-name="link">Meer info</label>
 identity-description-active-blocked2 = { -brand-short-name } heeft onderdelen van deze pagina die niet zijn beveiligd geblokkeerd.
 identity-description-passive-loaded = Uw verbinding is niet privé en gegevens die u met de website deelt zouden door anderen kunnen worden bekeken.
-identity-description-passive-loaded-insecure = Deze website bevat inhoud die niet beveiligd is (zoals afbeeldingen). <label data-l10n-name="link">Meer info</label>
-identity-description-passive-loaded-mixed = Hoewel { -brand-short-name } bepaalde inhoud heeft geblokkeerd, staat er nog steeds inhoud op de pagina die niet beveiligd is (zoals afbeeldingen). <label data-l10n-name="link">Meer info</label>
 identity-description-passive-loaded-insecure2 = Deze website bevat inhoud die niet is beveiligd (zoals afbeeldingen).
 identity-description-passive-loaded-mixed2 = Hoewel { -brand-short-name } bepaalde inhoud heeft geblokkeerd, is er nog steeds inhoud op de pagina die niet is beveiligd (zoals afbeeldingen).
 identity-description-active-loaded = Deze website bevat inhoud die niet is beveiligd (zoals scripts) en uw verbinding ermee is niet privé.
 identity-description-active-loaded-insecure = Gegevens die u met deze website deelt, zouden door anderen kunnen worden bekeken (zoals wachtwoorden, berichten, creditcardgegevens, etc.).
-identity-learn-more =
-    .value = Meer info
 identity-disable-mixed-content-blocking =
     .label = Bescherming voor nu uitschakelen
     .accesskey = B
@@ -515,13 +471,6 @@ popup-select-window-or-screen =
     .label = Venster of scherm:
     .accesskey = V
 popup-all-windows-shared = Alle zichtbare vensters op uw scherm worden gedeeld.
-popup-screen-sharing-block =
-    .label = Blokkeren
-    .accesskey = B
-popup-screen-sharing-always-block =
-    .label = Altijd blokkeren
-    .accesskey = t
-popup-mute-notifications-checkbox = Websitemeldingen dempen tijdens delen
 
 ## WebRTC window or screen share tab switch warning
 
@@ -534,7 +483,6 @@ sharing-warning-disable-for-session =
 
 ## DevTools F12 popup
 
-enable-devtools-popup-description = Open eerst DevTools in het menu Webontwikkelaar om de sneltoets F12 te gebruiken.
 enable-devtools-popup-description2 = Open eerst DevTools in het menu Extra van de browser om de sneltoets F12 te gebruiken.
 
 ## URL Bar
@@ -707,19 +655,6 @@ fullscreen-exit-mac-button = Volledig scherm verlaten (esc)
 pointerlock-warning-domain = <span data-l10n-name="domain">{ $domain }</span> heeft de controle over uw aanwijzer. Druk op Esc om de controle weer over te nemen.
 pointerlock-warning-no-domain = Dit document heeft de controle over uw aanwijzer. Druk op Esc om de controle weer over te nemen.
 
-## Subframe crash notification
-
-crashed-subframe-message = <strong>Een deel van deze pagina is gecrasht.</strong> Dien een rapport in om { -brand-product-name } te informeren over dit probleem en het sneller opgelost te krijgen.
-# The string for crashed-subframe-title.title should match crashed-subframe-message,
-# but without any markup.
-crashed-subframe-title =
-    .title = Een deel van deze pagina is gecrasht. Dien een rapport in om { -brand-product-name } te informeren over dit probleem en het sneller opgelost te krijgen.
-crashed-subframe-learnmore-link =
-    .value = Meer info
-crashed-subframe-submit =
-    .label = Rapport verzenden
-    .accesskey = z
-
 ## Bookmarks panels, menus and toolbar
 
 bookmarks-manage-bookmarks =
@@ -771,8 +706,6 @@ bookmarks-search =
     .label = Bladwijzers doorzoeken
 bookmarks-tools =
     .label = Bladwijzerhulpmiddelen
-bookmarks-bookmark-edit-panel =
-    .label = Deze bladwijzer bewerken
 bookmarks-subview-edit-bookmark =
     .label = Deze bladwijzer bewerken…
 # The aria-label is a spoken label that should not include the word "toolbar" or
@@ -788,9 +721,6 @@ bookmarks-toolbar-placeholder =
     .title = Bladwijzerwerkbalkitems
 bookmarks-toolbar-placeholder-button =
     .label = Bladwijzerwerkbalkitems
-# "Bookmark" is a verb, as in "Add current tab to bookmarks".
-bookmarks-current-tab =
-    .label = Bladwijzer voor huidige tabblad maken
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-subview-bookmark-tab =
     .label = Bladwijzer voor huidige tabblad maken…
@@ -816,11 +746,6 @@ repair-text-encoding-button =
 
 ## Customize Toolbar Buttons
 
-# Variables:
-#  $shortcut (String): keyboard shortcut to open the add-ons manager
-toolbar-addons-themes-button =
-    .label = Add-ons en thema’s
-    .tooltiptext = Uw add-ons en thema’s beheren ({ $shortcut })
 # Variables:
 #  $shortcut (String): keyboard shortcut to open settings (only on macOS)
 toolbar-settings-button =
@@ -870,13 +795,6 @@ eme-notifications-drm-content-playing-dismiss-accesskey = S
 
 panel-save-update-username = Gebruikersnaam
 panel-save-update-password = Wachtwoord
-
-## Add-on removal warning
-
-# Variables:
-#  $name (String): The name of the addon that will be removed.
-addon-removal-title = { $name } verwijderen?
-addon-removal-abuse-report-checkbox = Deze extensie rapporteren aan { -vendor-short-name }
 
 ##
 
@@ -945,8 +863,6 @@ navbar-library =
     .tooltiptext = Geschiedenis, opgeslagen bladwijzers en meer bekijken
 navbar-search =
     .title = Zoeken
-navbar-accessibility-indicator =
-    .tooltiptext = Toegankelijkheidsfuncties ingeschakeld
 # Name for the tabs toolbar as spoken by screen readers. The word
 # "toolbar" is appended automatically and should not be included in
 # in the string
@@ -1006,15 +922,6 @@ refresh-blocked-allow =
     .accesskey = T
 
 ## Firefox Relay integration
-
-firefox-relay-offer-why-relay = { -relay-brand-name } maskeert uw echte e-mailadres om u te helpen beschermen tegen datalekken en spam.
-firefox-relay-offer-how-we-integrate = Als u doorgaat, kunt u nieuwe { -relay-brand-short-name } e-mailmaskers rechtstreeks vanuit uw { -brand-shorter-name }-wachtwoordenbeheerder aanmaken.
-# Variables:
-#  $sitename (String): name of the site where user enters their Relay mask
-#  $useremail (String): user email that will receive messages
-firefox-relay-offer-what-relay-does = We sturen alle e-mailberichten van <strong>{ $sitename }</strong> door naar <strong>{ $useremail }</strong>.
-
-## Popup Notification
 
 firefox-relay-offer-why-to-use-relay = Onze veilige, gebruiksvriendelijke maskers beschermen uw identiteit en voorkomen spam door uw e-mailadres te verbergen.
 # Variables:

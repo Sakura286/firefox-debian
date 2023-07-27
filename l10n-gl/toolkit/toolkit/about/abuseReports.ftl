@@ -18,6 +18,8 @@ abuse-report-addon-authored-by = por <a data-l10n-name="author-name">{ $author-n
 abuse-report-learnmore =
     Non sabe que problema seleccionar?
     <a data-l10n-name="learnmore-link">Saiba máis sobre como denunciar extensións e temas</a>
+abuse-report-learnmore-intro = Non sabe que problema seleccionar?
+abuse-report-learnmore-link = Saiba máis sobre como denunciar extensións e temas
 abuse-report-submit-description = Describa o problema (opcional)
 abuse-report-textarea =
     .placeholder = É máis fácil para nós resolver un problema se contamos cos detalles. Describa o que está a experimentar. Grazas por axudarnos a manter o web san.

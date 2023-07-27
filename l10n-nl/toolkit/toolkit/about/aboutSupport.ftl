@@ -182,6 +182,7 @@ media-codec-support-hw-decoding = Hardware-decodering
 media-codec-support-codec-name = Codecnaam
 media-codec-support-supported = Ondersteund
 media-codec-support-unsupported = Niet ondersteund
+media-codec-support-error = Codec-ondersteuningsinformatie niet beschikbaar. Probeer het opnieuw na het afspelen van een mediabestand.
 
 ##
 

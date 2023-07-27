@@ -23,14 +23,23 @@ firefoxview-tabpickup-progress-label = { $percentValue }% concluído
 firefoxview-tabpickup-step-signin-header = Passe facilmente de um dispositivo para outro
 firefoxview-tabpickup-step-signin-description = Para abrir aqui as abas do seu celular, primeiro entre na sua conta ou crie uma.
 firefoxview-tabpickup-step-signin-primarybutton = Avançar
+firefoxview-syncedtabs-signin-header = Recupere abas de qualquer dispositivo
+firefoxview-syncedtabs-signin-description = Para acessar suas abas de onde quer que você use o { -brand-product-name }, entre na sua conta. Se ainda não tiver, nós te orientamos no processo de criar uma conta.
+firefoxview-syncedtabs-signin-primarybutton = Entrar ou criar conta
 firefoxview-tabpickup-adddevice-header = Sincronize o { -brand-product-name } em seu celular ou tablet
 firefoxview-tabpickup-adddevice-description = Instale o { -brand-product-name } para dispositivos móveis e entre na sua conta.
 firefoxview-tabpickup-adddevice-learn-how = Saiba como
 firefoxview-tabpickup-adddevice-primarybutton = Instale o { -brand-product-name } para dispositivos móveis
+firefoxview-syncedtabs-adddevice-header = Entre na sua conta no { -brand-product-name } em seus outros dispositivos
+firefoxview-syncedtabs-adddevice-description = Para acessar suas abas de onde quer que você use o { -brand-product-name }, entre na sua conta em todos os seus dispositivos. Saiba como <a data-l10n-name="url">conectar outros dispositivos</a>.
+firefoxview-syncedtabs-adddevice-primarybutton = Experimente o { -brand-product-name } para celular
 firefoxview-tabpickup-synctabs-header = Ative a sincronização de abas
 firefoxview-tabpickup-synctabs-description = Permitir que o { -brand-short-name } compartilhe abas entre dispositivos.
 firefoxview-tabpickup-synctabs-learn-how = Saiba como
 firefoxview-tabpickup-synctabs-primarybutton = Sincronizar abas abertas
+firefoxview-syncedtabs-synctabs-header = Atualize suas configurações de sincronização
+firefoxview-syncedtabs-synctabs-description = Para acessar suas abas de outros dispositivos, você precisa sincronizar suas abas abertas.
+firefoxview-syncedtabs-synctabs-checkbox = Permitir sincronizar abas abertas
 firefoxview-tabpickup-fxa-admin-disabled-header = Sua organização desativou a sincronização
 firefoxview-tabpickup-fxa-admin-disabled-description = O { -brand-short-name } não consegue sincronizar abas entre dispositivos porque seu administrador desativou a sincronização.
 firefoxview-tabpickup-network-offline-header = Verifique sua conexão com a internet
@@ -46,6 +55,7 @@ firefoxview-tabpickup-password-locked-header = Digite sua senha principal para v
 firefoxview-tabpickup-password-locked-description = Para recuperar suas abas, precisa inserir a senha principal do { -brand-short-name }.
 firefoxview-tabpickup-password-locked-link = Saiba mais
 firefoxview-tabpickup-password-locked-primarybutton = Digite a senha principal
+firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">Saiba mais</a>
 firefoxview-tabpickup-signed-out-header = Entre na conta para reconectar
 firefoxview-tabpickup-signed-out-description = Para reconectar e acessar suas abas, entre na sua conta { -fxaccount-brand-name }.
 firefoxview-tabpickup-signed-out-primarybutton = Entrar
@@ -59,6 +69,7 @@ firefoxview-closed-tabs-title = Fechado recentemente
 firefoxview-closed-tabs-description2 = Reabra páginas que você fechou neste computador.
 firefoxview-closed-tabs-placeholder-header = Nenhuma aba fechada recentemente
 firefoxview-closed-tabs-placeholder-body = Ao fechar uma aba nesta janela, você pode recuperar aqui.
+firefoxview-closed-tabs-placeholder-body2 = Ao fechar uma aba, você pode recuperar aqui.
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 firefoxview-closed-tabs-dismiss-tab =
@@ -83,12 +94,16 @@ firefoxview-collapse-button-hide =
     .title = Ocultar lista
 firefoxview-overview-nav = Navegação recente
     .title = Navegação recente
+firefoxview-overview-header = Navegação recente
+    .title = Navegação recente
 
 ## History in this context refers to browser history
 
 firefoxview-history-nav = Histórico
     .title = Histórico
 firefoxview-history-header = Histórico
+firefoxview-history-context-delete = Excluir do histórico
+    .accesskey = x
 
 ## Open Tabs in this context refers to all open tabs in the browser
 
@@ -110,7 +125,7 @@ firefoxview-synced-tabs-header = Abas de outros dispositivos
 
 ##
 
-# Used for a link in collapsible cards, in the 'Recent browsing' page of Firefox View
+# Used for a link in collapsible cards, in the ’Recent browsing’ page of Firefox View
 firefoxview-view-all-link = Ver tudo
 # Variables:
 #   $winID (Number) - The index of the owner window for this set of tabs
@@ -124,3 +139,61 @@ firefoxview-opentabs-focus-tab =
     .title = Mudar para esta aba
 firefoxview-show-more = Mostrar mais
 firefoxview-show-less = Mostrar menos
+firefoxview-sort-history-by-date-label = Ordenar por data
+firefoxview-sort-history-by-site-label = Ordenar por site
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-history-date-today = Hoje - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-yesterday = Ontem - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+firefoxview-history-site-localhost = (arquivos locais)
+
+##
+
+firefoxview-show-all-history = Mostrar todo o histórico
+firefoxview-view-more-browsing-history = Ver mais histórico de navegação
+
+## Message displayed in Firefox View when the user has no history data
+
+firefoxview-history-empty-header = Retorne para onde você já esteve
+firefoxview-history-empty-description = Conforme você navega, as páginas visitadas aparecem aqui.
+firefoxview-history-empty-description-two = Proteger sua privacidade está no cerne do que fazemos. É por isso que você pode controlar a atividade que o { -brand-short-name } memoriza, nas <a data-l10n-name="history-settings-url">configurações de histórico</a>.
+
+##
+
+# Button text for choosing a browser within the ’Import history from another browser’ banner
+firefoxview-choose-browser-button = Escolher navegador
+    .title = Escolher navegador
+
+## Message displayed in Firefox View when the user has chosen to never remember History
+
+firefoxview-dont-remember-history-empty-header = Nada a mostrar
+firefoxview-dont-remember-history-empty-description = Proteger sua privacidade está no cerne do que fazemos. É por isso que você pode controlar a atividade que o { -brand-short-name } memoriza.
+firefoxview-dont-remember-history-empty-description-two = Com base em suas configurações atuais, o { -brand-short-name } não memoriza sua atividade enquanto você navega. Para mudar isso, <a data-l10n-name="history-settings-url-two">altere as configurações de histórico para memorizar seu histórico</a>.
+
+##
+
+# This label is read by screen readers when focusing the close button for the "Import history from another browser" banner in Firefox View
+firefoxview-import-history-close-button =
+    .aria-label = Fechar
+    .title = Fechar
+
+## Text displayed in a dismissable banner to import bookmarks/history from another browser
+
+firefoxview-import-history-header = Importar histórico de outro navegador
+firefoxview-import-history-description = Torne o { -brand-short-name } seu navegador padrão. Importe histórico de navegação, favoritos, etc.
+
+## Message displayed in Firefox View when the user has no recently closed tabs data
+
+firefoxview-recentlyclosed-empty-header = Fechou uma aba cedo demais?
+firefoxview-recentlyclosed-empty-description = Aqui você encontra as abas que fechou recentemente, assim pode reabrir qualquer uma delas rapidamente.
+firefoxview-recentlyclosed-empty-description-two = Para encontrar abas fechadas há mais tempo, procure no <a data-l10n-name="history-url">histórico de navegação</a>.
+
+##
+

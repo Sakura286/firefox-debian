@@ -5,39 +5,6 @@
 
 ## The main browser window's title
 
-# These are the default window titles everywhere except macOS. The first two
-# attributes are used when the web content opened has no title:
-#
-# default - "Mozilla Firefox"
-# private - "Mozilla Firefox (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } (Жекелік шолу режимі)
-    .data-content-title-default = { $content-title } - { -brand-full-name }
-    .data-content-title-private = { $content-title } - { -brand-full-name } (Жекелік шолу режимі)
-# These are the default window titles on macOS. The first two are for use when
-# there is no content title:
-#
-# "default" - "Mozilla Firefox"
-# "private" - "Mozilla Firefox — (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Do not use the brand name in the last two attributes, as we do on non-macOS.
-#
-# Also note the other subtle difference here: we use a `-` to separate the
-# brand name from `(Private Browsing)`, which does not happen on other OSes.
-#
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window-mac =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } - (Жекелік шолу режимі)
-    .data-content-title-default = { $content-title }
-    .data-content-title-private = { $content-title } - (Жекелік шолу режимі)
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -114,16 +81,12 @@ urlbar-xr-notification-anchor =
     .tooltiptext = Виртуалды шынайылық рұқсаттар панелін ашу
 urlbar-storage-access-anchor =
     .tooltiptext = Веб-шолу кезіндегі рұқсаттардың панелін ашу
-urlbar-translate-notification-anchor =
-    .tooltiptext = Бұл парақты аудару
 urlbar-web-rtc-share-screen-notification-anchor =
     .tooltiptext = Терезелеріңізбен немесе экранмен бұл сайтпен бөлісуді басқару
 urlbar-indexed-db-notification-anchor =
     .tooltiptext = Желіден тыс қойма хабарламалары панелін ашу
 urlbar-password-notification-anchor =
     .tooltiptext = Парольді сақтау хабарламасы панелін ашу
-urlbar-translated-notification-anchor =
-    .tooltiptext = Бет аудармасын басқару
 urlbar-plugins-notification-anchor =
     .tooltiptext = Плагиндерді қолдануды басқару
 urlbar-web-rtc-share-devices-notification-anchor =
@@ -218,10 +181,6 @@ urlbar-star-add-bookmark =
 
 ## Page Action Context Menu
 
-page-action-manage-extension =
-    .label = Кеңейтуді басқару…
-page-action-remove-extension =
-    .label = Кеңейтуді өшіру
 page-action-manage-extension2 =
     .label = Кеңейтуді басқару…
     .accesskey = е
@@ -398,6 +357,7 @@ identity-weak-encryption = Бұл парақ әлсіз шифрлеуді қо�
 identity-insecure-login-forms = Бұл парақта енгізілген логин ақпаратына бөтен адамдардың қолы жетуі мүмкін.
 identity-https-only-connection-upgraded = (HTTPS дейін жаңартылды)
 identity-https-only-label = Тек-HTTPS режимі
+identity-https-only-label2 = Бұл сайтты қауіпсіз байланысқа автоматты түрде жаңарту
 identity-https-only-dropdown-on =
     .label = Іске қосулы
 identity-https-only-dropdown-off =
@@ -406,6 +366,8 @@ identity-https-only-dropdown-off-temporarily =
     .label = Уақытша сөндірулі
 identity-https-only-info-turn-on2 = { -brand-short-name } мүмкін болған кезде байланысты қауіпсіз нұсқасына жаңартуы үшін, бұл сайт үшін тек-HTTPS режимін іске қосыңыз.
 identity-https-only-info-turn-off2 = Егер парақ бұзылған сияқты көрінсе, сіз оны қауіпсіз емес HTTP арқылы қайта жүктеу үшін осы сайт үшін тек-HTTPS режимін өшіре аласыз.
+identity-https-only-info-turn-on3 = { -brand-short-name } мүмкін болған кезде байланысты қауіпсіз нұсқасына жаңартуы үшін, бұл сайт үшін HTTPS дейін жаңартуды іске қосыңыз.
+identity-https-only-info-turn-off3 = Егер парақ бұзылған сияқты көрінсе, сіз оны қауіпсіз емес HTTP арқылы қайта жүктеу үшін осы сайт үшін HTTPS дейін жаңартуды сөндіре аласыз.
 identity-https-only-info-no-upgrade = Байланысты HTTP-дан жаңарту мүмкін емес.
 identity-permissions-storage-access-header = Сайтаралық cookie файлдары
 identity-permissions-storage-access-hint = Бұл тараптар сіз осы сайтта болған кезде сайтаралық cookie файлдарын және сайт деректерін қолдана алады.
@@ -416,7 +378,6 @@ identity-clear-site-data =
 identity-connection-not-secure-security-view = Бұл сайтқа қауіпсіз түрде байланысқан емессіз.
 identity-connection-verified = Бұл сайтқа қауіпсіз түрде байланысқансыз.
 identity-ev-owner-label = Сертификат кімге шығарылған:
-identity-description-custom-root = Mozilla бұл сертификатты шығарушысын танымайды. Ол сіздің операциялық жүйеңіз немесе әкімшіңізбен қосылған болуы мүмкін. <label data-l10n-name="link">Көбірек білу</label>
 identity-description-custom-root2 = Mozilla бұл сертификатты шығарушысын танымайды. Ол сіздің операциялық жүйеңіз немесе әкімшіңізбен қосылған болуы мүмкін.
 identity-remove-cert-exception =
     .label = Ережеден тыс жағдайды өшіру
@@ -425,17 +386,12 @@ identity-description-insecure = Бұл веб сайтқа байланысың�
 identity-description-insecure-login-forms = Бұл парақта енгізілген логин ақпараты қауіпсіз емес, және оған бөтен адамдардың қолы жетуі мүмкін.
 identity-description-weak-cipher-intro = Бұл веб сайтқа байланысыңыз әлсіз шифрлеуді қолданады және шын жеке емес.
 identity-description-weak-cipher-risk = Басқа адамдар сіздің ақпаратыңызды көре алады немесе веб сайттың мінез-құлығын өзгерте алады.
-identity-description-active-blocked = { -brand-short-name } бұл парақтың кейбір қауіпсіз емес бөліктерін блоктаған. <label data-l10n-name="link">Көбірек білу</label>
 identity-description-active-blocked2 = { -brand-short-name } бұл парақтың кейбір қауіпсіз емес бөліктерін блоктаған.
 identity-description-passive-loaded = Бұл веб сайтқа байланысыңыз шынымен жеке емес және басқа адамдар сіз осы сайтпен бөліскен ақпаратты көре алады.
-identity-description-passive-loaded-insecure = Бұл веб сайттың кейбір құрамасы қауіпсіз емес (суреттер сияқты). <label data-l10n-name="link">Көбірек білу</label>
-identity-description-passive-loaded-mixed = { -brand-short-name } кейбір құраманы блоктаса да, бұл парақтың кейбір құрамасы қауіпсіз емес (суреттер сияқты). <label data-l10n-name="link">Көбірек білу</label>
 identity-description-passive-loaded-insecure2 = Бұл веб сайттың кейбір құрамасы қауіпсіз емес (суреттер сияқты).
 identity-description-passive-loaded-mixed2 = { -brand-short-name } кейбір құраманы блоктаса да, бұл парақтың кейбір құрамасы қауіпсіз емес (суреттер сияқты).
 identity-description-active-loaded = Бұл веб сайттың кейбір құрамасы қауіпсіз емес (скрипттер сияқты) және сіздің оған байланысыңыз шынымен жеке емес.
 identity-description-active-loaded-insecure = Бұл сайтпен сіз бөліскен ақпаратты басқа адамдар көре алады (парольдер, хабарламалар, кредит карталар, т.б.).
-identity-learn-more =
-    .value = Көбірек білу
 identity-disable-mixed-content-blocking =
     .label = Қорғанысты қазірге сөндіру
     .accesskey = н
@@ -512,13 +468,6 @@ popup-select-window-or-screen =
     .label = Терезе немесе экран:
     .accesskey = т
 popup-all-windows-shared = Экраныңыздаға барлық көрінетін терезелермен бөлісетін боласыз.
-popup-screen-sharing-block =
-    .label = Бұғаттау
-    .accesskey = Б
-popup-screen-sharing-always-block =
-    .label = Әрқашан бұғаттау
-    .accesskey = ш
-popup-mute-notifications-checkbox = Бөлісу кезінде веб-сайт хабарламаларының дыбысын сөндіру
 
 ## WebRTC window or screen share tab switch warning
 
@@ -531,7 +480,6 @@ sharing-warning-disable-for-session =
 
 ## DevTools F12 popup
 
-enable-devtools-popup-description = F12 жарлығын қолдану үшін, алдымен Веб-әзірлеуші мәзірі арқылы Әзірлеуші құралдарын ашыңыз.
 enable-devtools-popup-description2 = F12 жарлығын қолдану үшін, алдымен Браузер құралдары мәзірі арқылы Әзірлеуші құралдарын ашыңыз.
 
 ## URL Bar
@@ -704,19 +652,6 @@ fullscreen-exit-mac-button = Толық экраннан шығу (Esc)
 pointerlock-warning-domain = <span data-l10n-name="domain">{ $domain }</span> курсорыңызды басқаруда. Басқаруды қайта алу үшін Esc басыңыз.
 pointerlock-warning-no-domain = Бұл құжат курсорыңызды басқаруда. Басқаруды қайта алу үшін Esc басыңыз.
 
-## Subframe crash notification
-
-crashed-subframe-message = <strong>Бұл парақтың бір бөлігі құлады.</strong> Бұл мәселе туралы { -brand-product-name } хабардар ету және оны тезірек шешу үшін есептеме жіберіңіз.
-# The string for crashed-subframe-title.title should match crashed-subframe-message,
-# but without any markup.
-crashed-subframe-title =
-    .title = Бұл парақтың бір бөлігі құлады. Бұл мәселе туралы { -brand-product-name } хабардар ету және оны тезірек шешу үшін есептеме жіберіңіз.
-crashed-subframe-learnmore-link =
-    .value = Көбірек білу
-crashed-subframe-submit =
-    .label = Есептемені жіберу
-    .accesskey = с
-
 ## Bookmarks panels, menus and toolbar
 
 bookmarks-manage-bookmarks =
@@ -768,8 +703,6 @@ bookmarks-search =
     .label = Бетбелгілер ішінен іздеу
 bookmarks-tools =
     .label = Бетбелгілер құралдары
-bookmarks-bookmark-edit-panel =
-    .label = Бетбелгіні түзету
 bookmarks-subview-edit-bookmark =
     .label = Бетбелгіні түзету…
 # The aria-label is a spoken label that should not include the word "toolbar" or
@@ -785,9 +718,6 @@ bookmarks-toolbar-placeholder =
     .title = Бетбелгілер панелінің элементтері
 bookmarks-toolbar-placeholder-button =
     .label = Бетбелгілер панелінің элементтері
-# "Bookmark" is a verb, as in "Add current tab to bookmarks".
-bookmarks-current-tab =
-    .label = Ағымдағы бетті бетбелгілерге қосу
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-subview-bookmark-tab =
     .label = Ағымдағы бетті бетбелгілерге қосу…
@@ -813,11 +743,6 @@ repair-text-encoding-button =
 
 ## Customize Toolbar Buttons
 
-# Variables:
-#  $shortcut (String): keyboard shortcut to open the add-ons manager
-toolbar-addons-themes-button =
-    .label = Қосымшалар және темалар
-    .tooltiptext = Қосымшалар және темаларыңызды басқару ({ $shortcut })
 # Variables:
 #  $shortcut (String): keyboard shortcut to open settings (only on macOS)
 toolbar-settings-button =
@@ -867,13 +792,6 @@ eme-notifications-drm-content-playing-dismiss-accesskey = д
 
 panel-save-update-username = Пайдаланушы аты
 panel-save-update-password = Пароль
-
-## Add-on removal warning
-
-# Variables:
-#  $name (String): The name of the addon that will be removed.
-addon-removal-title = { $name } өшіру керек пе?
-addon-removal-abuse-report-checkbox = Бұл кеңейту туралы { -vendor-short-name } адресіне шағым жасау
 
 ##
 
@@ -942,8 +860,6 @@ navbar-library =
     .tooltiptext = Тарихты, сақталған бетбелгілерді қарау және т.б.
 navbar-search =
     .title = Іздеу
-navbar-accessibility-indicator =
-    .tooltiptext = Қолжетерлілік мүмкіндіктері іске қосылған
 # Name for the tabs toolbar as spoken by screen readers. The word
 # "toolbar" is appended automatically and should not be included in
 # in the string
@@ -1003,15 +919,6 @@ refresh-blocked-allow =
     .accesskey = а
 
 ## Firefox Relay integration
-
-firefox-relay-offer-why-relay = { -relay-brand-name } деректерді бұзудан және спамнан қорғауға көмектесу үшін шынайы электрондық пошта адресіңізді жасырады.
-firefox-relay-offer-how-we-integrate = Жалғастыру арқылы жаңа { -relay-brand-short-name } электрондық пошта маскаларын тікелей { -brand-shorter-name } парольдер басқарушысынан жасай алатын боласыз.
-# Variables:
-#  $sitename (String): name of the site where user enters their Relay mask
-#  $useremail (String): user email that will receive messages
-firefox-relay-offer-what-relay-does = Біз <strong>{ $sitename }</strong> адресінен барлық электрондық хаттарды <strong>{ $useremail }</strong> адресіне қайта бағдарлаймыз.
-
-## Popup Notification
 
 firefox-relay-offer-why-to-use-relay = Біздің қауіпсіз, қолдануға оңай маскалар сіздің тұлғаңызды қорғайды және электрондық пошта адресіңізді жасыру арқылы спамның алдын алады.
 # Variables:

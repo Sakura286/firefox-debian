@@ -5,39 +5,6 @@
 
 ## The main browser window's title
 
-# These are the default window titles everywhere except macOS. The first two
-# attributes are used when the web content opened has no title:
-#
-# default - "Mozilla Firefox"
-# private - "Mozilla Firefox (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } （隐私浏览）
-    .data-content-title-default = { $content-title } — { -brand-full-name }
-    .data-content-title-private = { $content-title } — { -brand-full-name } （隐私浏览）
-# These are the default window titles on macOS. The first two are for use when
-# there is no content title:
-#
-# "default" - "Mozilla Firefox"
-# "private" - "Mozilla Firefox — (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Do not use the brand name in the last two attributes, as we do on non-macOS.
-#
-# Also note the other subtle difference here: we use a `-` to separate the
-# brand name from `(Private Browsing)`, which does not happen on other OSes.
-#
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window-mac =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } —（隐私浏览）
-    .data-content-title-default = { $content-title }
-    .data-content-title-private = { $content-title } —（隐私浏览）
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -114,16 +81,12 @@ urlbar-xr-notification-anchor =
     .tooltiptext = 打开虚拟现实权限面板
 urlbar-storage-access-anchor =
     .tooltiptext = 打开上网活动权限面板
-urlbar-translate-notification-anchor =
-    .tooltiptext = 翻译此页面
 urlbar-web-rtc-share-screen-notification-anchor =
     .tooltiptext = 管理您是否与该网站共享窗口或屏幕
 urlbar-indexed-db-notification-anchor =
     .tooltiptext = 打开离线存储消息面板
 urlbar-password-notification-anchor =
     .tooltiptext = 打开保存密码消息面板
-urlbar-translated-notification-anchor =
-    .tooltiptext = 管理页面翻译
 urlbar-plugins-notification-anchor =
     .tooltiptext = 管理插件使用
 urlbar-web-rtc-share-devices-notification-anchor =
@@ -218,10 +181,6 @@ urlbar-star-add-bookmark =
 
 ## Page Action Context Menu
 
-page-action-manage-extension =
-    .label = 管理扩展…
-page-action-remove-extension =
-    .label = 移除扩展
 page-action-manage-extension2 =
     .label = 管理扩展…
     .accesskey = E
@@ -394,6 +353,7 @@ identity-weak-encryption = 此页面使用较弱加密。
 identity-insecure-login-forms = 在此网页上输入的登录信息可能会泄露。
 identity-https-only-connection-upgraded = （升级为 HTTPS）
 identity-https-only-label = HTTPS-Only 模式
+identity-https-only-label2 = 自动将此网站的连接升级为安全连接
 identity-https-only-dropdown-on =
     .label = 开启
 identity-https-only-dropdown-off =
@@ -402,6 +362,8 @@ identity-https-only-dropdown-off-temporarily =
     .label = 暂时关闭
 identity-https-only-info-turn-on2 = 若想要 { -brand-short-name } 尽可能升级为安全连接，请为此网站开启 HTTPS-Only 模式。
 identity-https-only-info-turn-off2 = 若页面看起来不正常，则可能需要为此网站关闭 HTTPS-Only 模式，使用不安全的 HTTP 重新加载。
+identity-https-only-info-turn-on3 = 若想要 { -brand-short-name } 尽可能升级为安全连接，请为此网站开启“升级为 HTTPS”。
+identity-https-only-info-turn-off3 = 如果页面看起来不正常，则可能需要为此网站关闭“升级为 HTTPS”，使用不安全的 HTTP 重新加载。
 identity-https-only-info-no-upgrade = 无法将网站连接从 HTTP 升级。
 identity-permissions-storage-access-header = 跨站 Cookie
 identity-permissions-storage-access-hint = 当您在此网站上时，以下各方可以使用跨站 Cookie 和网站数据。
@@ -412,7 +374,6 @@ identity-clear-site-data =
 identity-connection-not-secure-security-view = 您并未安全地连接至此网站。
 identity-connection-verified = 您已安全地连接至此网站。
 identity-ev-owner-label = 证书颁发给：
-identity-description-custom-root = Mozilla 不认识此证书颁发者。它可能是由您的操作系统或管理员身份添加。 <label data-l10n-name="link">详细了解</label>
 identity-description-custom-root2 = Mozilla 不认识此证书颁发者。它可能是由您的操作系统或管理员身份添加。
 identity-remove-cert-exception =
     .label = 移除例外
@@ -421,17 +382,12 @@ identity-description-insecure = 您至此网站的连接非私密。您提交的
 identity-description-insecure-login-forms = 在此页面输入您的登录信息并不安全，可能会泄露。
 identity-description-weak-cipher-intro = 您与此网站的连接使用了较弱的加密，并不私密。
 identity-description-weak-cipher-risk = 其他人可能查看您的信息或修改该网站的行为。
-identity-description-active-blocked = { -brand-short-name } 已拦截此页面上不安全的内容。 <label data-l10n-name="link">详细了解</label>
 identity-description-active-blocked2 = { -brand-short-name } 已拦截此页面上不安全的内容。
 identity-description-passive-loaded = 您的连接并不私密，您提供给此网站的信息可能会被其他人看到。
-identity-description-passive-loaded-insecure = 此网站包含不安全的内容（例如图像）。 <label data-l10n-name="link">详细了解</label>
-identity-description-passive-loaded-mixed = 尽管 { -brand-short-name } 已拦截部分内容，但页面上仍有内容不安全（例如图像）。 <label data-l10n-name="link">详细了解</label>
 identity-description-passive-loaded-insecure2 = 此网站包含不安全的内容（例如图像）。
 identity-description-passive-loaded-mixed2 = 尽管 { -brand-short-name } 已拦截部分内容，但页面上仍有内容不安全（例如图像）。
 identity-description-active-loaded = 此网站包含的内容不安全（例如脚本），并且您至它的连接非私密。
 identity-description-active-loaded-insecure = 您提供给此网站的信息（例如密码、聊天消息、信用卡等）可能会被其他人看到。
-identity-learn-more =
-    .value = 详细了解
 identity-disable-mixed-content-blocking =
     .label = 暂时解除保护
     .accesskey = D
@@ -508,13 +464,6 @@ popup-select-window-or-screen =
     .label = 窗口或屏幕：
     .accesskey = W
 popup-all-windows-shared = 您的屏幕上的所有可见窗口都将被共享。
-popup-screen-sharing-block =
-    .label = 阻止
-    .accesskey = B
-popup-screen-sharing-always-block =
-    .label = 一律阻止
-    .accesskey = w
-popup-mute-notifications-checkbox = 共享期间不显示网站通知
 
 ## WebRTC window or screen share tab switch warning
 
@@ -527,7 +476,6 @@ sharing-warning-disable-for-session =
 
 ## DevTools F12 popup
 
-enable-devtools-popup-description = 请通过“Web 开发者”菜单打开开发者工具，才能使用 F12 快捷键。
 enable-devtools-popup-description2 = 要使用 F12 快捷键，请先由“浏览器工具”菜单打开开发者工具。
 
 ## URL Bar
@@ -700,19 +648,6 @@ fullscreen-exit-mac-button = 退出全屏模式 (esc)
 pointerlock-warning-domain = <span data-l10n-name="domain">{ $domain }</span> 已控制您的鼠标指针。按 Esc 键可收回控制权。
 pointerlock-warning-no-domain = 此文档已控制您的鼠标指针。按 Esc 键可收回控制权。
 
-## Subframe crash notification
-
-crashed-subframe-message = <strong>此页面中的部分内容出现崩溃。</strong>您可以向 { -brand-product-name } 报告此问题，以尽快修复。
-# The string for crashed-subframe-title.title should match crashed-subframe-message,
-# but without any markup.
-crashed-subframe-title =
-    .title = 此页面中的部分内容出现崩溃。您可以向 { -brand-product-name } 报告此问题，以尽快修复。
-crashed-subframe-learnmore-link =
-    .value = 详细了解
-crashed-subframe-submit =
-    .label = 提交报告
-    .accesskey = S
-
 ## Bookmarks panels, menus and toolbar
 
 bookmarks-manage-bookmarks =
@@ -764,8 +699,6 @@ bookmarks-search =
     .label = 搜索书签
 bookmarks-tools =
     .label = 书签工具
-bookmarks-bookmark-edit-panel =
-    .label = 编辑此书签
 bookmarks-subview-edit-bookmark =
     .label = 编辑此书签…
 # The aria-label is a spoken label that should not include the word "toolbar" or
@@ -781,9 +714,6 @@ bookmarks-toolbar-placeholder =
     .title = 书签工具栏项目
 bookmarks-toolbar-placeholder-button =
     .label = 书签工具栏项目
-# "Bookmark" is a verb, as in "Add current tab to bookmarks".
-bookmarks-current-tab =
-    .label = 将当前标签页加入书签
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-subview-bookmark-tab =
     .label = 将当前标签页加入书签…
@@ -809,11 +739,6 @@ repair-text-encoding-button =
 
 ## Customize Toolbar Buttons
 
-# Variables:
-#  $shortcut (String): keyboard shortcut to open the add-ons manager
-toolbar-addons-themes-button =
-    .label = 扩展和主题
-    .tooltiptext = 管理您的扩展和主题（{ $shortcut }）
 # Variables:
 #  $shortcut (String): keyboard shortcut to open settings (only on macOS)
 toolbar-settings-button =
@@ -863,13 +788,6 @@ eme-notifications-drm-content-playing-dismiss-accesskey = D
 
 panel-save-update-username = 用户名
 panel-save-update-password = 密码
-
-## Add-on removal warning
-
-# Variables:
-#  $name (String): The name of the addon that will be removed.
-addon-removal-title = 要移除 { $name } 吗？
-addon-removal-abuse-report-checkbox = 向 { -vendor-short-name } 举报此扩展
 
 ##
 
@@ -938,8 +856,6 @@ navbar-library =
     .tooltiptext = 查看浏览历史、已保存的书签等
 navbar-search =
     .title = 搜索
-navbar-accessibility-indicator =
-    .tooltiptext = 无障碍功能已启用
 # Name for the tabs toolbar as spoken by screen readers. The word
 # "toolbar" is appended automatically and should not be included in
 # in the string
@@ -997,15 +913,6 @@ refresh-blocked-allow =
     .accesskey = A
 
 ## Firefox Relay integration
-
-firefox-relay-offer-why-relay = { -relay-brand-name } 可以掩藏真实邮箱地址，从而保护您免受数据外泄和垃圾邮件的侵扰。
-firefox-relay-offer-how-we-integrate = 若继续，您将能够直接从 { -brand-shorter-name } 密码管理器生成新的 { -relay-brand-short-name } 马甲。
-# Variables:
-#  $sitename (String): name of the site where user enters their Relay mask
-#  $useremail (String): user email that will receive messages
-firefox-relay-offer-what-relay-does = 我们会将所有发送自“<strong>{ $sitename }</strong>”的邮件转发至 <strong>{ $useremail }</strong>。
-
-## Popup Notification
 
 firefox-relay-offer-why-to-use-relay = 我们安全且易用的邮箱马甲通过隐藏您的电子邮件地址来保护您的身份并防止垃圾邮件。
 # Variables:

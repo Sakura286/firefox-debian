@@ -71,17 +71,6 @@ restart-later = Endurræsa seinna
 ## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
 ##
 ## Variables:
-##   $name (String): name of the extension
-
-
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
@@ -205,25 +194,15 @@ containers-remove-cancel-button = Ekki fjarlægja þetta sérefni
 language-and-appearance-header = Tungumál og útlit
 preferences-web-appearance-header = Útlit vefsvæðis
 preferences-web-appearance-description = Sum vefsvæði aðlaga litastef sín að óskum þínum. Veldu hvaða litastef þú vilt nota fyrir þessi vefsvæði.
-preferences-web-appearance-choice-browser = { -brand-short-name } þema
-preferences-web-appearance-choice-system = Kerfisþema
 preferences-web-appearance-choice-auto = Sjálfvirkt
 preferences-web-appearance-choice-light = Ljóst
 preferences-web-appearance-choice-dark = Dökkt
-preferences-web-appearance-choice-tooltip-browser =
-    .title = Láta bakgrunn og innihald vefsvæðisins samsvara þemastillingum { -brand-short-name }.
-preferences-web-appearance-choice-tooltip-system =
-    .title = Láta bakgrunn og innihald vefsvæðisins samsvara kerfisstillingum þínum.
 preferences-web-appearance-choice-tooltip-auto =
     .title = Breyta sjálfvirkt bakgrunni og útliti efnis á vefsvæðum byggt á kerfisstillingum þínum og { -brand-short-name } þema.
 preferences-web-appearance-choice-tooltip-light =
     .title = Nota ljóst útlit fyrir bakgrunn og efni vefsvæðisins.
 preferences-web-appearance-choice-tooltip-dark =
     .title = Nota dökkt útlit fyrir bakgrunn og efni vefsvæðisins.
-preferences-web-appearance-choice-input-browser =
-    .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
-preferences-web-appearance-choice-input-system =
-    .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
 preferences-web-appearance-choice-input-auto =
     .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
@@ -478,6 +457,9 @@ browsing-use-onscreen-keyboard =
 browsing-use-cursor-navigation =
     .label = Alltaf nota örvalykla til að flakka á síðum
     .accesskey = ö
+browsing-use-full-keyboard-navigation =
+    .label = Notaðu dálklykilinn (TAB) til að færa virkni á milli formstýringa og tengla
+    .accesskey = t
 browsing-search-on-start-typing =
     .label = Leita í texta þegar byrjað er að slá inn orð
     .accesskey = L
@@ -518,10 +500,6 @@ home-newtabs-mode-label = Nýir flipar
 home-restore-defaults =
     .label = Endurheimta sjálfgefin gildi
     .accesskey = r
-# "Firefox" should be treated as a brand and kept in English,
-# while "Home" and "(Default)" can be localized.
-home-mode-choice-default =
-    .label = Upphafssíða Firefox (sjálfgefið)
 home-mode-choice-default-fx =
     .label = { -firefox-home-brand-name } (sjálfgefið)
 home-mode-choice-custom =
@@ -547,8 +525,6 @@ choose-bookmark =
 
 ## Home Section - Firefox Home Content Customization
 
-home-prefs-content-header = Efni á upphafssíðu Firefox
-home-prefs-content-description = Veldu hvaða efni þú vilt sjá á upphafssíðu Firefox.
 home-prefs-content-header2 = { -firefox-home-brand-name } efni
 home-prefs-content-description2 = Veldu hvaða efni þú vilt á '{ -firefox-home-brand-name }'-skjánum þínum.
 home-prefs-search-header =
@@ -558,10 +534,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Vefsvæði sem þú vistar eða heimsækir
 home-prefs-shortcuts-by-option-sponsored =
     .label = Kostaðar flýtileiðir
-
-## Variables:
-##  $provider (String): Name of the corresponding content provider, e.g "Pocket".
-
 
 ## Variables:
 ##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
@@ -681,10 +653,6 @@ containers-settings-button =
 containers-remove-button =
     .label = Fjarlægja
 
-## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
-## more discrete ("signed in" no longer means "and sync is connected").
-
-
 ## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
@@ -702,9 +670,6 @@ sync-signedout-account-signin3 =
 # They can be moved within the sentence as needed to adapt
 # to your language, but should not be changed or translated.
 sync-mobile-promo = Sæktu Firefox fyrir <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> eða <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a> til að samstilla með farsímanum.
-
-## Firefox Account - Signed in
-
 
 ## Firefox account - Signed in
 
@@ -754,7 +719,6 @@ prefs-syncing-button =
 
 ## The list of things currently syncing.
 
-sync-currently-syncing-heading = Þú ert núna að samstilla þessi atriði:
 sync-syncing-across-devices-heading = Þú ert að samstilla þessi atriði á öllum tengdum tækjum:
 sync-currently-syncing-bookmarks = Bókamerki
 sync-currently-syncing-history = Ferill
@@ -770,13 +734,6 @@ sync-change-options =
 
 ## The "Choose what to sync" dialog.
 
-sync-choose-what-to-sync-dialog =
-    .title = Veldu hvað á að samstilla
-    .style = width: 36em; min-height: 35em;
-    .buttonlabelaccept = Vista breytingar
-    .buttonaccesskeyaccept = S
-    .buttonlabelextra2 = Aftengjast…
-    .buttonaccesskeyextra2 = A
 sync-choose-what-to-sync-dialog3 =
     .title = Veldu hvað á að samstilla
     .style = min-width: 36em;
@@ -863,8 +820,6 @@ forms-breach-alerts =
     .label = Birta tilkynningar um lykilorð fyrir vefsvæði sem hafa orðið fyrir gagnaránum
     .accesskey = B
 forms-breach-alerts-learn-more-link = Frekari upplýsingar
-relay-integration =
-    .label = Virkjaðu { -relay-brand-name } í { -brand-short-name } lykilorðastjóranum þínum
 preferences-relay-integration-checkbox =
     .label = Stinga upp á { -relay-brand-name } tölvupósthulum til að vernda póstfangið þitt
 relay-integration-learn-more-link = Kanna nánar
@@ -982,8 +937,6 @@ sitedata-option-block-cross-site-cookies =
     .label = Rakningarkökur milli vefsvæða og einangra aðrar vefkökur milli vefsvæða
 sitedata-option-block-unvisited =
     .label = Vefkökur frá óheimsóttum vefsvæðum
-sitedata-option-block-all-third-party =
-    .label = Allar vefkökur frá þriðja aðila (getur valdið því að vefsvæði hrynji)
 sitedata-option-block-all-cross-site-cookies =
     .label = Allar milli-vefja vefkökur (geta valdið því að vefsíður hrynji)
 sitedata-option-block-all =
@@ -1063,7 +1016,6 @@ content-blocking-etp-strict-desc = Sterkari vernd en getur valdið því að sum
 content-blocking-etp-custom-desc = Veldu hvaða rekjara og skriftur á að loka fyrir.
 content-blocking-etp-blocking-desc = { -brand-short-name } lokar á eftirfarandi:
 content-blocking-private-windows = Rakningu efnis í huliðsgluggum
-content-blocking-cross-site-cookies-in-all-windows = Vefkökur milli vefsvæða í öllum gluggum (meðal annars rakningarkökur)
 content-blocking-cross-site-cookies-in-all-windows2 = Vefkökur milli vefsvæða í öllum gluggum
 content-blocking-cross-site-tracking-cookies = Rakningarkökur milli vefsvæða
 content-blocking-all-cross-site-cookies-private-windows = Vefkökur milli vefsvæða í einkagluggum
@@ -1072,15 +1024,9 @@ content-blocking-social-media-trackers = Samfélagsmiðlarekjarar
 content-blocking-all-cookies = Allar vefkökur
 content-blocking-unvisited-cookies = Vefkökur frá óheimsóttum vefsíðum
 content-blocking-all-windows-tracking-content = Rakningu efnis í öllum gluggum
-content-blocking-all-third-party-cookies = Allar vefkökur þriðja aðila
 content-blocking-all-cross-site-cookies = Allar milli-vefja vefkökur
 content-blocking-cryptominers = Rafmynt grafarar
 content-blocking-fingerprinters = Fingraför
-# "Test pilot" is used as a verb. Possible alternatives:
-# "Be the first to try", "Join an early experiment".
-content-blocking-etp-standard-tcp-rollout-checkbox =
-    .label = Prófaðu öflugasta persónuverndareiginleikann okkar frá upphafi
-    .accesskey = P
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 

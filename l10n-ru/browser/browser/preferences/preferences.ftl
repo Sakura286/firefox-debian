@@ -71,17 +71,6 @@ restart-later = Перезапустить позже
 ## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
 ##
 ## Variables:
-##   $name (String): name of the extension
-
-
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
@@ -208,25 +197,15 @@ containers-remove-cancel-button = Не удалять этот контейне�
 language-and-appearance-header = Язык и внешний вид
 preferences-web-appearance-header = Внешний вид сайтов
 preferences-web-appearance-description = Некоторые сайты изменяют свою цветовую схему в зависимости от ваших предпочтений. Выберите цветовую схему, которую вы хотите использовать для этих сайтов.
-preferences-web-appearance-choice-browser = Тема { -brand-short-name }
-preferences-web-appearance-choice-system = Системная тема
 preferences-web-appearance-choice-auto = Автоматически
 preferences-web-appearance-choice-light = Светлая
 preferences-web-appearance-choice-dark = Тёмная
-preferences-web-appearance-choice-tooltip-browser =
-    .title = Применять настройки темы { -brand-short-name } к фону и содержимому сайтов.
-preferences-web-appearance-choice-tooltip-system =
-    .title = Применять системные настройки к фону и содержимому сайтов.
 preferences-web-appearance-choice-tooltip-auto =
     .title = Автоматически менять фон и содержимое сайтов в зависимости от ваших системных настроек и темы { -brand-short-name }.
 preferences-web-appearance-choice-tooltip-light =
     .title = Использовать светлый вид для фона и содержимого сайтов.
 preferences-web-appearance-choice-tooltip-dark =
     .title = Использовать тёмный вид для фона и содержимого сайтов.
-preferences-web-appearance-choice-input-browser =
-    .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
-preferences-web-appearance-choice-input-system =
-    .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
 preferences-web-appearance-choice-input-auto =
     .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
@@ -481,6 +460,9 @@ browsing-use-onscreen-keyboard =
 browsing-use-cursor-navigation =
     .label = Всегда использовать клавиши курсора для навигации по страницам
     .accesskey = к
+browsing-use-full-keyboard-navigation =
+    .label = Использовать клавишу табуляции для перемещения фокуса между элементами управления формой и ссылками.
+    .accesskey = е
 browsing-search-on-start-typing =
     .label = Искать текст на странице по мере его набора
     .accesskey = И
@@ -521,10 +503,6 @@ home-newtabs-mode-label = Новые вкладки
 home-restore-defaults =
     .label = Восстановить по умолчанию
     .accesskey = о
-# "Firefox" should be treated as a brand and kept in English,
-# while "Home" and "(Default)" can be localized.
-home-mode-choice-default =
-    .label = Домашняя страница Firefox (по умолчанию)
 home-mode-choice-default-fx =
     .label = { -firefox-home-brand-name(case: "nominative") } (По умолчанию)
 home-mode-choice-custom =
@@ -550,8 +528,6 @@ choose-bookmark =
 
 ## Home Section - Firefox Home Content Customization
 
-home-prefs-content-header = Домашняя страница Firefox
-home-prefs-content-description = Выберите, какое содержимое вы хотите видеть на домашней странице Firefox.
 home-prefs-content-header2 = Содержимое { -firefox-home-brand-name(case: "genitive") }
 home-prefs-content-description2 = Выберите, какое содержимое вы хотите видеть на экране { -firefox-home-brand-name(case: "genitive") }.
 home-prefs-search-header =
@@ -561,10 +537,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Сохранённые или посещаемые сайты
 home-prefs-shortcuts-by-option-sponsored =
     .label = Спонсируемые ярлыки
-
-## Variables:
-##  $provider (String): Name of the corresponding content provider, e.g "Pocket".
-
 
 ## Variables:
 ##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
@@ -685,10 +657,6 @@ containers-settings-button =
 containers-remove-button =
     .label = Удалить
 
-## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
-## more discrete ("signed in" no longer means "and sync is connected").
-
-
 ## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
@@ -706,9 +674,6 @@ sync-signedout-account-signin3 =
 # They can be moved within the sentence as needed to adapt
 # to your language, but should not be changed or translated.
 sync-mobile-promo = Загрузите Firefox для <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> или <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS,</a> чтобы синхронизироваться со своим мобильным устройством.
-
-## Firefox Account - Signed in
-
 
 ## Firefox account - Signed in
 
@@ -758,7 +723,6 @@ prefs-syncing-button =
 
 ## The list of things currently syncing.
 
-sync-currently-syncing-heading = Сейчас вы синхронизируете:
 sync-syncing-across-devices-heading = Вы синхронизируете эти элементы на всех подключённых устройствах:
 sync-currently-syncing-bookmarks = Закладки
 sync-currently-syncing-history = Историю
@@ -774,13 +738,6 @@ sync-change-options =
 
 ## The "Choose what to sync" dialog.
 
-sync-choose-what-to-sync-dialog =
-    .title = Выберите, что синхронизировать
-    .style = width: 36em; min-height: 35em;
-    .buttonlabelaccept = Сохранить изменения
-    .buttonaccesskeyaccept = х
-    .buttonlabelextra2 = Отсоединить…
-    .buttonaccesskeyextra2 = е
 sync-choose-what-to-sync-dialog3 =
     .title = Выберите, что синхронизировать
     .style = min-width: 36em;
@@ -867,8 +824,6 @@ forms-breach-alerts =
     .label = Показывать уведомления о паролях для взломанных сайтов
     .accesskey = ы
 forms-breach-alerts-learn-more-link = Подробнее
-relay-integration =
-    .label = Включить { -relay-brand-name } в вашем менеджере паролей { -brand-short-name }
 preferences-relay-integration-checkbox =
     .label = Предлагать псевдонимы электронной почты { -relay-brand-name } для защиты вашего адреса электронной почты
 relay-integration-learn-more-link = Подробнее
@@ -986,8 +941,6 @@ sitedata-option-block-cross-site-cookies =
     .label = Межсайтовые отслеживающие куки, а также изолировать другие межсайтовые куки
 sitedata-option-block-unvisited =
     .label = Куки с непосещённых сайтов
-sitedata-option-block-all-third-party =
-    .label = Все сторонние куки (может нарушить работу веб-сайтов)
 sitedata-option-block-all-cross-site-cookies =
     .label = Все межсайтовые куки (может нарушить работу сайтов)
 sitedata-option-block-all =
@@ -1067,7 +1020,6 @@ content-blocking-etp-strict-desc = Усиленная защита может в
 content-blocking-etp-custom-desc = Выберите, какие трекеры и скрипты необходимо блокировать.
 content-blocking-etp-blocking-desc = { -brand-short-name } блокирует следующее:
 content-blocking-private-windows = Отслеживающее содержимое в приватных окнах
-content-blocking-cross-site-cookies-in-all-windows = Межсайтовые куки во всех окнах (включая отслеживающие куки)
 content-blocking-cross-site-cookies-in-all-windows2 = Межсайтовые куки во всех окнах
 content-blocking-cross-site-tracking-cookies = Межсайтовые отслеживающие куки
 content-blocking-all-cross-site-cookies-private-windows = Межсайтовые куки в приватных окнах
@@ -1076,15 +1028,9 @@ content-blocking-social-media-trackers = Трекеры соцсетей
 content-blocking-all-cookies = Все куки
 content-blocking-unvisited-cookies = Куки с непосещённых сайтов
 content-blocking-all-windows-tracking-content = Отслеживающее содержимое во всех окнах
-content-blocking-all-third-party-cookies = Все сторонние куки
 content-blocking-all-cross-site-cookies = Все межсайтовые куки
 content-blocking-cryptominers = Криптомайнеры
 content-blocking-fingerprinters = Сборщики цифровых отпечатков
-# "Test pilot" is used as a verb. Possible alternatives:
-# "Be the first to try", "Join an early experiment".
-content-blocking-etp-standard-tcp-rollout-checkbox =
-    .label = Испытайте нашу самую мощную за всё время функцию защиты приватности
-    .accesskey = ы
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 

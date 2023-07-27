@@ -32,10 +32,19 @@ about-logging-with-profiler-stacks-checkbox = Activer les traces d’appels pour
 
 about-logging-preset-networking-label = Réseau
 about-logging-preset-networking-description = Modules de journalisation pour diagnostiquer les problèmes de réseau
+about-logging-preset-networking-cookie-label = Cookies
+about-logging-preset-networking-cookie-description = Modules de journalisation pour diagnostiquer les problèmes de cookies
+about-logging-preset-networking-websocket-label = WebSocket
+about-logging-preset-networking-websocket-description = Modules de journalisation pour diagnostiquer les problèmes de WebSocket
+about-logging-preset-networking-http3-label = HTTP/3
+about-logging-preset-networking-http3-description = Modules de journalisation pour diagnostiquer les problèmes d’HTTP/3 et QUIC
 about-logging-preset-media-playback-label = Lecture multimédia
 about-logging-preset-media-playback-description = Modules de journalisation pour diagnostiquer les problèmes de lecture multimédia (mais non ceux de visioconférence)
+about-logging-preset-webrtc-label = WebRTC
+about-logging-preset-webrtc-description = Modules de journalisation pour diagnostiquer les appels WebRTC
 about-logging-preset-custom-label = Personnalisé
 about-logging-preset-custom-description = Modules de journalisation sélectionnés manuellement
+
 # Error handling
 about-logging-error = Erreur :
 
@@ -49,4 +58,5 @@ about-logging-unknown-profiler-preset = Réglage du profileur « { $v } » inc
 about-logging-unknown-option = Option « { $k } » pour about:logging inconnue
 about-logging-configuration-url-ignored = URL de configuration ignorée
 about-logging-file-and-profiler-override = Impossible de forcer la sortie du fichier et de remplacer les options du profileur en même temps
+
 about-logging-configured-via-url = Option configurée par URL

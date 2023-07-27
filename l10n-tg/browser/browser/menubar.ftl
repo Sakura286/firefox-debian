@@ -219,8 +219,9 @@ menu-history-undo-menu =
     .label = Варақаҳои ба наздикӣ пӯшидашуда
 menu-history-undo-window-menu =
     .label = Равзанаҳои ба наздикӣ пӯшидашуда
-menu-history-reopen-all-tabs = Аз нав кушодани ҳамаи варақаҳо
-menu-history-reopen-all-windows = Аз нав кушодани ҳамаи равзанаҳо
+# "Search" is a verb, as in "Search in History"
+menu-history-search =
+    .label = Ҷустуҷӯ дар таърих
 
 ## Bookmarks Menu
 
@@ -229,14 +230,13 @@ menu-bookmarks-menu =
     .accesskey = Х
 menu-bookmarks-manage =
     .label = Идоракунии хатбаракҳо
-menu-bookmark-current-tab =
-    .label = Гузоштани хатбарак барои варақаи ҷорӣ
-menu-bookmark-edit =
-    .label = Таҳрир кардани ин хатбарак
 menu-bookmark-tab =
     .label = Гузоштани хатбарак барои варақаи ҷорӣ…
 menu-edit-bookmark =
     .label = Таҳрир кардани ин хатбарак…
+# "Search" is a verb, as in "Search in bookmarks"
+menu-bookmarks-search =
+    .label = Ҷустуҷӯ дар хатбаракҳо
 menu-bookmarks-all-tabs =
     .label = Гузоштани хатбарак барои ҳамаи саҳифаҳо…
 menu-bookmarks-toolbar =

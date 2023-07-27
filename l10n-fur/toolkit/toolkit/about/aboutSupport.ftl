@@ -15,6 +15,10 @@ support-addons-type = Gjenar
 support-addons-enabled = Atîf
 support-addons-version = Version
 support-addons-id = ID
+legacy-user-stylesheets-title = Sfueis di stîl dal utent vecje maniere
+legacy-user-stylesheets-enabled = Atîf
+legacy-user-stylesheets-stylesheet-types = Sfueis di stîl
+legacy-user-stylesheets-no-stylesheets-found = Nissun sfuei di stîl cjatât
 security-software-title = Software di sigurece
 security-software-type = Gjenar
 security-software-name = Non
@@ -179,6 +183,7 @@ media-codec-support-hw-decoding = Decodifiche hardware
 media-codec-support-codec-name = Non codec
 media-codec-support-supported = Supuartade
 media-codec-support-unsupported = No supuartade
+media-codec-support-error = Informazions di supuart sui codecs no disponibilis. Torne prove dopo vê riprodot un file multimediâl.
 
 ##
 

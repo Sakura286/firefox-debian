@@ -71,17 +71,6 @@ restart-later = 나중에 다시 시작
 ## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
 ##
 ## Variables:
-##   $name (String): name of the extension
-
-
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
@@ -193,25 +182,15 @@ containers-remove-cancel-button = 이 컨테이너 삭제하지 않음
 language-and-appearance-header = 언어 및 모양
 preferences-web-appearance-header = 웹 사이트 모양
 preferences-web-appearance-description = 일부 웹 사이트는 사용자 설정에 따라 색 구성표를 조정합니다. 이러한 사이트에 사용할 색 구성표를 선택하세요.
-preferences-web-appearance-choice-browser = { -brand-short-name } 테마
-preferences-web-appearance-choice-system = 시스템 테마
 preferences-web-appearance-choice-auto = 자동
 preferences-web-appearance-choice-light = 밝게
 preferences-web-appearance-choice-dark = 어둡게
-preferences-web-appearance-choice-tooltip-browser =
-    .title = 웹 사이트 배경 및 콘텐츠를 { -brand-short-name } 테마 설정과 일치시킵니다.
-preferences-web-appearance-choice-tooltip-system =
-    .title = 웹 사이트 배경 및 콘텐츠를 시스템 설정과 일치시킵니다.
 preferences-web-appearance-choice-tooltip-auto =
     .title = 시스템 설정 및 { -brand-short-name } 테마에 따라 웹 사이트 배경과 콘텐츠를 자동으로 변경합니다.
 preferences-web-appearance-choice-tooltip-light =
     .title = 웹 사이트 배경 및 콘텐츠에 밝은 화면 배색을 사용합니다.
 preferences-web-appearance-choice-tooltip-dark =
     .title = 웹 사이트 배경 및 콘텐츠에 어두운 화면 배색을 사용합니다.
-preferences-web-appearance-choice-input-browser =
-    .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
-preferences-web-appearance-choice-input-system =
-    .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
 preferences-web-appearance-choice-input-auto =
     .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
@@ -466,6 +445,9 @@ browsing-use-onscreen-keyboard =
 browsing-use-cursor-navigation =
     .label = 커서 키를 항상 페이지 내에서 사용
     .accesskey = c
+browsing-use-full-keyboard-navigation =
+    .label = Tab 키를 사용하여 양식 컨트롤과 링크 간에 포커스를 이동
+    .accesskey = t
 browsing-search-on-start-typing =
     .label = 입력을 시작할 때 텍스트 찾기
     .accesskey = x
@@ -506,10 +488,6 @@ home-newtabs-mode-label = 새 탭
 home-restore-defaults =
     .label = 기본값으로 복원
     .accesskey = R
-# "Firefox" should be treated as a brand and kept in English,
-# while "Home" and "(Default)" can be localized.
-home-mode-choice-default =
-    .label = Firefox 홈 (기본값)
 home-mode-choice-default-fx =
     .label = { -firefox-home-brand-name } (기본값)
 home-mode-choice-custom =
@@ -535,8 +513,6 @@ choose-bookmark =
 
 ## Home Section - Firefox Home Content Customization
 
-home-prefs-content-header = Firefox 홈 콘텐츠
-home-prefs-content-description = Firefox 홈 화면에서 원하는 콘텐츠를 선택하세요.
 home-prefs-content-header2 = { -firefox-home-brand-name } 콘텐츠
 home-prefs-content-description2 = { -firefox-home-brand-name } 화면에서 원하는 콘텐츠를 선택하세요.
 home-prefs-search-header =
@@ -546,10 +522,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = 저장하거나 방문한 사이트
 home-prefs-shortcuts-by-option-sponsored =
     .label = 스폰서 바로 가기
-
-## Variables:
-##  $provider (String): Name of the corresponding content provider, e.g "Pocket".
-
 
 ## Variables:
 ##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
@@ -665,10 +637,6 @@ containers-settings-button =
 containers-remove-button =
     .label = 삭제
 
-## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
-## more discrete ("signed in" no longer means "and sync is connected").
-
-
 ## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
@@ -686,9 +654,6 @@ sync-signedout-account-signin3 =
 # They can be moved within the sentence as needed to adapt
 # to your language, but should not be changed or translated.
 sync-mobile-promo = 모바일 기기와 동기화하려면 <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> 또는 <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a>용 Firefox를 다운로드하세요.
-
-## Firefox Account - Signed in
-
 
 ## Firefox account - Signed in
 
@@ -738,7 +703,6 @@ prefs-syncing-button =
 
 ## The list of things currently syncing.
 
-sync-currently-syncing-heading = 현재 다음 항목을 동기화 중입니다:
 sync-syncing-across-devices-heading = 연결된 모든 기기에서 다음 항목을 동기화하고 있습니다:
 sync-currently-syncing-bookmarks = 북마크
 sync-currently-syncing-history = 기록
@@ -754,13 +718,6 @@ sync-change-options =
 
 ## The "Choose what to sync" dialog.
 
-sync-choose-what-to-sync-dialog =
-    .title = 동기화할 항목 선택
-    .style = width: 36em; min-height: 35em;
-    .buttonlabelaccept = 변경 내용 저장
-    .buttonaccesskeyaccept = S
-    .buttonlabelextra2 = 연결 끊기…
-    .buttonaccesskeyextra2 = D
 sync-choose-what-to-sync-dialog3 =
     .title = 동기화할 항목 선택
     .style = min-width: 36em;
@@ -847,8 +804,6 @@ forms-breach-alerts =
     .label = 유출된 웹 사이트의 비밀번호에 대한 경고 표시
     .accesskey = b
 forms-breach-alerts-learn-more-link = 더 알아보기
-relay-integration =
-    .label = { -brand-short-name } 비밀번호 관리자에서 { -relay-brand-name } 활성화
 preferences-relay-integration-checkbox =
     .label = 이메일 주소를 보호하기 위해 { -relay-brand-name } 이메일 마스크 제안
 relay-integration-learn-more-link = 더 알아보기
@@ -966,8 +921,6 @@ sitedata-option-block-cross-site-cookies =
     .label = 교차 사이트 추적 쿠키, 그리고 기타 교차 사이트 쿠키 격리
 sitedata-option-block-unvisited =
     .label = 방문하지 않은 웹 사이트의 쿠키
-sitedata-option-block-all-third-party =
-    .label = 모든 제3자 쿠키 (웹 사이트가 제대로 작동 안 할 수 있음)
 sitedata-option-block-all-cross-site-cookies =
     .label = 모든 교차 사이트 쿠키 (웹 사이트가 제대로 작동 안 할 수 있음)
 sitedata-option-block-all =
@@ -1047,7 +1000,6 @@ content-blocking-etp-strict-desc = 더 강력한 보호 기능을 제공하지�
 content-blocking-etp-custom-desc = 차단할 추적기와 스크립트를 선택하세요.
 content-blocking-etp-blocking-desc = { -brand-short-name }가 다음 항목을 차단함:
 content-blocking-private-windows = 사생활 보호 창의 추적 콘텐츠
-content-blocking-cross-site-cookies-in-all-windows = 모든 창에서 교차 사이트 쿠키 (추적 쿠키 포함)
 content-blocking-cross-site-cookies-in-all-windows2 = 모든 창에서 교차 사이트 쿠키
 content-blocking-cross-site-tracking-cookies = 교차 사이트 추적 쿠키
 content-blocking-all-cross-site-cookies-private-windows = 사생활 보호 창에서 교차 사이트 쿠키
@@ -1056,15 +1008,9 @@ content-blocking-social-media-trackers = 소셜 미디어 추적기
 content-blocking-all-cookies = 모든 쿠키
 content-blocking-unvisited-cookies = 방문하지 않은 사이트의 쿠키
 content-blocking-all-windows-tracking-content = 모든 창의 추적 콘텐츠
-content-blocking-all-third-party-cookies = 모든 제3자 쿠키
 content-blocking-all-cross-site-cookies = 모든 교차 사이트 쿠키
 content-blocking-cryptominers = 암호화폐 채굴기
 content-blocking-fingerprinters = 디지털 지문
-# "Test pilot" is used as a verb. Possible alternatives:
-# "Be the first to try", "Join an early experiment".
-content-blocking-etp-standard-tcp-rollout-checkbox =
-    .label = 가장 강력한 개인 정보 보호 기능을 테스트
-    .accesskey = T
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 

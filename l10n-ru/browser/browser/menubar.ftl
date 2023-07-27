@@ -221,8 +221,9 @@ menu-history-undo-menu =
     .label = Недавно закрытые вкладки
 menu-history-undo-window-menu =
     .label = Недавно закрытые окна
-menu-history-reopen-all-tabs = Снова открыть все вкладки
-menu-history-reopen-all-windows = Снова открыть все окна
+# "Search" is a verb, as in "Search in History"
+menu-history-search =
+    .label = Поиск в журнале
 
 ## Bookmarks Menu
 
@@ -231,14 +232,13 @@ menu-bookmarks-menu =
     .accesskey = З
 menu-bookmarks-manage =
     .label = Управление закладками
-menu-bookmark-current-tab =
-    .label = Добавить текущую вкладку в закладки
-menu-bookmark-edit =
-    .label = Изменить эту закладку
 menu-bookmark-tab =
     .label = Добавить текущую вкладку в закладки…
 menu-edit-bookmark =
     .label = Изменить эту закладку…
+# "Search" is a verb, as in "Search in bookmarks"
+menu-bookmarks-search =
+    .label = Искать в закладках
 menu-bookmarks-all-tabs =
     .label = Добавить все вкладки…
 menu-bookmarks-toolbar =

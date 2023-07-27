@@ -4,9 +4,11 @@
 # NOTE: New strings should use the about-logins- prefix.
 
 about-logins-page-title = Nej riña gayi'ì' sesiûn & nej da'nga' huìi
-login-filter =
-    .placeholder = Nana'uì' nej riña gayi'ì sesiûn
-create-login-button = Giri 'ngo riña gayi'ì sesiûn nakàa
+about-logins-login-filter =
+    .placeholder = Nana'huì' nej riña gayi'ìt sesiûn
+    .key = F
+create-new-login-button =
+    .title = Giri 'ngo riña gayi'ì sesiûn nakàa
 fxaccounts-sign-in-text = Giri da'ngā huìi da' garasunt riña a'ngo aga'aj
 fxaccounts-sign-in-sync-button = Gāyi’ì sesión da’ nāgi’iaj gūñānt
 fxaccounts-avatar-button =
@@ -38,6 +40,14 @@ login-list-count =
     { $count ->
         [one] { $count } gayi'ì sesiûn
        *[other] { $count } nej ña gayi'ì sesiûn
+    }
+# Variables
+#   $count (number) - Number of filtered logins
+#   $total (number) - Total number of logins
+login-list-filtered-count =
+    { $total ->
+        [one] { $count } si'hiaj { $total } gayi'ì man sesiûn
+       *[other] { $count } si'hiaj { $total } gayi'ì nej  man sesiûn
     }
 login-list-sort-label-text = Nagi'aj chre' da':
 login-list-name-option = Si yugui (A-Z)
@@ -92,14 +102,14 @@ login-item-copied-password-button-text = 'Ngà guxun'!
 login-item-save-changes-button = Na'nïnj sà' sa nadunât
 login-item-save-new-button = Na'nïnj sà'
 login-item-cancel-button = Duyichin'
-login-item-time-changed = Sa nadunâ rukù nïn't: { DATETIME($timeChanged, day: "numeric", month: "long", year: "numeric") }
-login-item-time-created = Sa girit: { DATETIME($timeCreated, day: "numeric", month: "long", year: "numeric") }
-login-item-time-used = Diû rukù garâj sunt man: { DATETIME($timeUsed, day: "numeric", month: "long", year: "numeric") }
 
 ## The date is displayed in a timeline showing the password evolution.
 ## A label is displayed under the date to describe the type of change.
 ## (e.g. updated, created, etc.)
 
+# Variables
+#   $datetime (date) - Event date
+login-item-timeline-point-date = { DATETIME($datetime, day: "numeric", month: "short", year: "numeric") }
 login-item-timeline-action-created = Ngà girij
 login-item-timeline-action-updated = Ngà nahuin nàkaj
 login-item-timeline-action-used = Ngà garâj sunj
@@ -152,6 +162,12 @@ about-logins-confirm-remove-dialog-confirm-button = Guxūn
 ## Variables
 ##   $count (number) - Number of items
 
+about-logins-confirm-remove-all-dialog-confirm-button-label =
+    { $count ->
+        [1] Gūxūn
+        [one] Gūxūn daran'anj
+       *[other] Gūxūn daran'anj
+    }
 about-logins-confirm-remove-all-dialog-title =
     { $count ->
         [one] Nādurê't riña gayi'ìt sesión { $count } nan anj
@@ -175,7 +191,6 @@ about-logins-breach-alert-date = Nuguan’ nan gurugui’ riña { DATETIME($date
 # Variables:
 #   $hostname (String) - The hostname of the website associated with the login, e.g. "example.com"
 about-logins-breach-alert-link = Gūij riña { $hostname }
-about-logins-breach-alert-learn-more-link = Gāhuin chrūn doj
 
 ## Vulnerable Password notification
 

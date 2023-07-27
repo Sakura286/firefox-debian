@@ -144,3 +144,12 @@ tabbrowser-tab-audio-playing-description = ਆਡੀਓ ਚੱਲ ਰਹੀ ਹ�
 #   $tabCount (Number): The number of tabs in the current browser window. It will always be 2 at least.
 tabbrowser-ctrl-tab-list-all-tabs =
     .label = ਸਭ { $tabCount } ਟੈਬਾਂ ਦੀ ਸੂਚੀ ਦਿਖਾਓ
+
+## Tab manager menu buttons
+
+tabbrowser-manager-mute-tab =
+    .tooltiptext = ਟੈਬ ਨੂੰ ਮੌਨ ਕਰੋ
+tabbrowser-manager-unmute-tab =
+    .tooltiptext = ਟੈਬ ਤੋਂ ਸੁਣੋ
+tabbrowser-manager-close-tab =
+    .tooltiptext = ਟੈਬ ਨੂੰ ਬੰਦ ਕਰੋ

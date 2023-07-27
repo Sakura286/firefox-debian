@@ -29,7 +29,7 @@ neterror-view-certificate-link = Pokoż certyfikat
 ##
 
 neterror-pref-reset = Zdo sie, co może to być skuli nasztalowań bezpieczyństwa twojigo neca. Wrōcić bazowe nasztalowania?
-neterror-error-reporting-automatic = Dej znać ô takich felerach, coby pōmōc Mizilli znojdować i szperować ôszydne strōny
+neterror-error-reporting-automatic = Zgłoszej take felery, żeby pōmōc ôrganizacyji { -vendor-short-name } poznować i szperować złośliwe strōny
 
 ## Specific error messages
 
@@ -49,6 +49,11 @@ neterror-dns-not-found-hint-firewall = Badnij jeźli aplikacyjo { -brand-short-n
 ## TRR-only specific messages
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
+
+
+## Native fallback specific messages
+## Variables:
 ##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
 
 

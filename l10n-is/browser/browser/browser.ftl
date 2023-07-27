@@ -5,39 +5,6 @@
 
 ## The main browser window's title
 
-# These are the default window titles everywhere except macOS. The first two
-# attributes are used when the web content opened has no title:
-#
-# default - "Mozilla Firefox"
-# private - "Mozilla Firefox (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } (Huliðsstilling)
-    .data-content-title-default = { $content-title } - { -brand-full-name }
-    .data-content-title-private = { $content-title } - { -brand-full-name } (Huliðsstilling)
-# These are the default window titles on macOS. The first two are for use when
-# there is no content title:
-#
-# "default" - "Mozilla Firefox"
-# "private" - "Mozilla Firefox — (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Do not use the brand name in the last two attributes, as we do on non-macOS.
-#
-# Also note the other subtle difference here: we use a `-` to separate the
-# brand name from `(Private Browsing)`, which does not happen on other OSes.
-#
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window-mac =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } - (Huliðsstilling)
-    .data-content-title-default = { $content-title }
-    .data-content-title-private = { $content-title } - (Huliðsstilling)
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -114,16 +81,12 @@ urlbar-xr-notification-anchor =
     .tooltiptext = Opnaðu heimildaspjald fyrir sýndarveruleika
 urlbar-storage-access-anchor =
     .tooltiptext = Opna heimildaspjald vafravirkni
-urlbar-translate-notification-anchor =
-    .tooltiptext = Þýða þessa síðu
 urlbar-web-rtc-share-screen-notification-anchor =
     .tooltiptext = Sýsla með að deila gluggum eða skjá á vefsvæðinu
 urlbar-indexed-db-notification-anchor =
     .tooltiptext = Opna skilaboðaflipa fyrir aftengda geymslu
 urlbar-password-notification-anchor =
     .tooltiptext = Opna skilaboðaflipa fyrir vistuð lykilorð
-urlbar-translated-notification-anchor =
-    .tooltiptext = Sýsla með þýðingar á síðu
 urlbar-plugins-notification-anchor =
     .tooltiptext = Sýsla með notkun tengiforrita
 urlbar-web-rtc-share-devices-notification-anchor =
@@ -218,10 +181,6 @@ urlbar-star-add-bookmark =
 
 ## Page Action Context Menu
 
-page-action-manage-extension =
-    .label = Sýsla með viðbót…
-page-action-remove-extension =
-    .label = Fjarlægja viðbót
 page-action-manage-extension2 =
     .label = Sýsla með viðbót…
     .accesskey = e
@@ -398,6 +357,7 @@ identity-weak-encryption = Þessi síða notar lélega dulkóðun.
 identity-insecure-login-forms = Hugsanlega gæti þriðji aðili komist yfir allar þær skráningar sem þú setur inn á þessa síðu.
 identity-https-only-connection-upgraded = (uppfært í HTTPS)
 identity-https-only-label = Einungis-HTTPS-hamur
+identity-https-only-label2 = Uppfæra sjálfkrafa þetta vefsvæði í örugga tengingu
 identity-https-only-dropdown-on =
     .label = Virkt
 identity-https-only-dropdown-off =
@@ -406,6 +366,8 @@ identity-https-only-dropdown-off-temporarily =
     .label = Slökkt tímabundið
 identity-https-only-info-turn-on2 = Kveiktu á Einungis-HTTPS-ham fyrir þessa síðu ef þú vilt að { -brand-short-name } uppfæri tenginguna þegar mögulegt er.
 identity-https-only-info-turn-off2 = Ef síðan virðist biluð gætirðu viljað slökkva á Einungis-HTTPS-ham fyrir þessa síðu til að endurlesa hana með óöruggu HTTP.
+identity-https-only-info-turn-on3 = Kveiktu á HTTPS-uppfærslum fyrir þetta vefsvæði ef þú vilt að { -brand-short-name } uppfæri tenginguna þegar mögulegt er.
+identity-https-only-info-turn-off3 = Ef síðan virðist biluð gætirðu viljað slökkva á HTTPS-uppfærslum fyrir þessa síðu til að endurlesa hana með óöruggu HTTP.
 identity-https-only-info-no-upgrade = Ekki er hægt að uppfæra tengingu úr HTTP.
 identity-permissions-storage-access-header = Vefkökur á milli vefsvæða
 identity-permissions-storage-access-hint = Þessir aðilar geta notað vefkökur milli vefsvæða og vefgögn á meðan þú ert á þessu vefsvæði.
@@ -416,7 +378,6 @@ identity-clear-site-data =
 identity-connection-not-secure-security-view = Þú ert ekki með örugga tengingu við þetta vefsvæði.
 identity-connection-verified = Þú ert með örugga tengingu við þetta vefsvæði.
 identity-ev-owner-label = Skilríki útgefið til:
-identity-description-custom-root = Mozilla viðurkennir ekki þennan skilríkisútgefanda. Það kann að hafa verið bætt við af hálfu stýrikerfisins þíns eða af stjórnanda. <label data-l10n-name="link">Frekari upplýsingar</label>
 identity-description-custom-root2 = Mozilla viðurkennir ekki þennan skilríkisútgefanda. Það kann að hafa verið bætt við af hálfu stýrikerfisins þíns eða af stjórnanda.
 identity-remove-cert-exception =
     .label = Fjarlægja undantekningu
@@ -425,17 +386,12 @@ identity-description-insecure = Tengingin við þetta vefsvæði er ekki læst. 
 identity-description-insecure-login-forms = Upplýsingarnar sem þú setur inn á þessa síðu eru ekki öruggar og hugsanlega gæti þriðji aðili komist yfir þær.
 identity-description-weak-cipher-intro = Tengingin við þetta vefsvæði notar lélega dulkóðun og er ekki lokuð.
 identity-description-weak-cipher-risk = Aðrir geta skoðað þessar upplýsingar eða breytt virkni vefsvæðisins.
-identity-description-active-blocked = { -brand-short-name } hefur lokað á suma hluta á þessari síðu sem eru ekki öruggir. <label data-l10n-name="link">Fræðast meira</label>
 identity-description-active-blocked2 = { -brand-short-name } hefur lokað á suma hluta á þessari síðu sem eru ekki öruggir.
 identity-description-passive-loaded = Tengingin við þetta vefsvæði er ekki lokuð og upplýsingar sem þú sendir gætu aðrir skoðað.
-identity-description-passive-loaded-insecure = Þetta vefsvæði inniheldur gögn sem eru ekki örugg (eins og myndir). <label data-l10n-name="link">Fræðast meira</label>
-identity-description-passive-loaded-mixed = Þótt { -brand-short-name } hafi lokað á sumt efni, er ennþá efni á síðunni sem er ekki öruggt (eins og t.d. myndir). <label data-l10n-name="link">Fræðast meira</label>
 identity-description-passive-loaded-insecure2 = Þetta vefsvæði inniheldur gögn sem eru ekki örugg (eins og myndir).
 identity-description-passive-loaded-mixed2 = Þótt { -brand-short-name } hafi lokað á sumt efni, er ennþá efni á síðunni sem er ekki öruggt (eins og t.d. myndir).
 identity-description-active-loaded = Þetta vefsvæði inniheldur gögn sem eru ekki örugg (eins og skriftur) og tengingin er ekki lokuð.
 identity-description-active-loaded-insecure = Þær upplýsingar sem þú gefur upp á þessu vefsvæði gætu aðrir skoðað (til dæmis lykilorð, skilaboð, greiðslukort, og fleira).
-identity-learn-more =
-    .value = Fræðast meira
 identity-disable-mixed-content-blocking =
     .label = Slökkva á vernd í bili
     .accesskey = S
@@ -515,13 +471,6 @@ popup-select-window-or-screen =
     .label = Gluggi eða skjár:
     .accesskey = W
 popup-all-windows-shared = Öllum sýnilegum gluggum á skjánum verður deilt.
-popup-screen-sharing-block =
-    .label = Loka á
-    .accesskey = k
-popup-screen-sharing-always-block =
-    .label = Alltaf loka á
-    .accesskey = A
-popup-mute-notifications-checkbox = Þagga niður í tilkynningum vefsvæðis meðan þú deilir
 
 ## WebRTC window or screen share tab switch warning
 
@@ -534,7 +483,6 @@ sharing-warning-disable-for-session =
 
 ## DevTools F12 popup
 
-enable-devtools-popup-description = Til að nota F12 flýtileiðina skaltu fyrst opna DevTools í gegnum valmyndina fyrir vefhönnuði.
 enable-devtools-popup-description2 = Til að nota F12 flýtileiðina skaltu fyrst opna DevTools í gegnum valmyndina fyrir vafraverkfærin.
 
 ## URL Bar
@@ -707,19 +655,6 @@ fullscreen-exit-mac-button = Hætta í fullum skjá (esc)
 pointerlock-warning-domain = <span data-l10n-name="domain">{ $domain }</span> hefur stjórn á bendi. Ýttu á Esc til að taka aftur yfir stjórn.
 pointerlock-warning-no-domain = Þetta skjal hefur nú stjórnina á bendi. Ýttu á Esc til að taka aftur yfir stjórn.
 
-## Subframe crash notification
-
-crashed-subframe-message = <strong>Hluti þessarar síðu hrundi.</strong> Til að láta { -brand-product-name } vita af þessu vandamáli svo hægt sé laga það fljótt og vel, skaltu senda inn skýrslu.
-# The string for crashed-subframe-title.title should match crashed-subframe-message,
-# but without any markup.
-crashed-subframe-title =
-    .title = Hluti þessarar síðu hrundi. Til að láta { -brand-product-name } vita af þessu vandamáli svo hægt sé laga það fljótt og vel, skaltu senda inn skýrslu.
-crashed-subframe-learnmore-link =
-    .value = Fræðast meira
-crashed-subframe-submit =
-    .label = Senda inn skýrslu
-    .accesskey = S
-
 ## Bookmarks panels, menus and toolbar
 
 bookmarks-manage-bookmarks =
@@ -771,8 +706,6 @@ bookmarks-search =
     .label = Leita í bókamerkjum
 bookmarks-tools =
     .label = Verkfæri fyrir bókamerki
-bookmarks-bookmark-edit-panel =
-    .label = Breyta bókamerki
 bookmarks-subview-edit-bookmark =
     .label = Breyta þessu bókamerki…
 # The aria-label is a spoken label that should not include the word "toolbar" or
@@ -788,9 +721,6 @@ bookmarks-toolbar-placeholder =
     .title = Atriði í bókamerkjastiku
 bookmarks-toolbar-placeholder-button =
     .label = Atriði í bókamerkjastiku
-# "Bookmark" is a verb, as in "Add current tab to bookmarks".
-bookmarks-current-tab =
-    .label = Bókamerkja núverandi flipa
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-subview-bookmark-tab =
     .label = Bókamerkja núverandi flipa…
@@ -816,11 +746,6 @@ repair-text-encoding-button =
 
 ## Customize Toolbar Buttons
 
-# Variables:
-#  $shortcut (String): keyboard shortcut to open the add-ons manager
-toolbar-addons-themes-button =
-    .label = Viðbætur og þemu
-    .tooltiptext = Sýsla með viðbætur þínar og þemu { $shortcut }
 # Variables:
 #  $shortcut (String): keyboard shortcut to open settings (only on macOS)
 toolbar-settings-button =
@@ -870,13 +795,6 @@ eme-notifications-drm-content-playing-dismiss-accesskey = H
 
 panel-save-update-username = Notandanafn
 panel-save-update-password = Lykilorð
-
-## Add-on removal warning
-
-# Variables:
-#  $name (String): The name of the addon that will be removed.
-addon-removal-title = Fjarlægja { $name }?
-addon-removal-abuse-report-checkbox = Tilkynna þessa viðbót til { -vendor-short-name }
 
 ##
 
@@ -945,8 +863,6 @@ navbar-library =
     .tooltiptext = Skoða feril, vistuð bókamerki, og meira
 navbar-search =
     .title = Leita
-navbar-accessibility-indicator =
-    .tooltiptext = Aukið aðgengi virkjað
 # Name for the tabs toolbar as spoken by screen readers. The word
 # "toolbar" is appended automatically and should not be included in
 # in the string
@@ -1006,15 +922,6 @@ refresh-blocked-allow =
     .accesskey = a
 
 ## Firefox Relay integration
-
-firefox-relay-offer-why-relay = { -relay-brand-name } felur raunverulegt tölvupóstfang þitt til að vernda þig gegn gagnastuldi og ruslpósti.
-firefox-relay-offer-how-we-integrate = Með því að halda áfram muntu geta búið til nýjar { -relay-brand-short-name } tölvupósthulur beint úr { -brand-shorter-name } lykilorðastjóranum þínum.
-# Variables:
-#  $sitename (String): name of the site where user enters their Relay mask
-#  $useremail (String): user email that will receive messages
-firefox-relay-offer-what-relay-does = Við munum áframsenda allan tölvupóst frá <strong>{ $sitename }</strong> til <strong>{ $useremail }</strong>.
-
-## Popup Notification
 
 firefox-relay-offer-why-to-use-relay = Öruggar og einfaldar pósthulur okkar vernda auðkennin þín og koma í veg fyrir ruslpóstsendingar með því að fela tölvupóstfangið þitt.
 # Variables:

@@ -58,6 +58,7 @@ migration-bookmarks-option-label = Kirjanmerkit
 migration-favorites-option-label = Suosikit
 migration-logins-and-passwords-option-label = Tallennetut käyttäjätunnukset ja salasanat
 migration-history-option-label = Selaushistoria
+migration-extensions-option-label = Laajennukset
 migration-form-autofill-option-label = Lomakkeiden automaattisen täytön tiedot
 migration-payment-methods-option-label = Maksutavat
 migration-cookies-option-label = Evästeet
@@ -68,6 +69,7 @@ migration-passwords-from-file-success-header = Salasanat tuotu onnistuneesti
 migration-passwords-from-file = Tarkistetaan tiedostoa salasanojen varalta
 migration-passwords-new = Uudet salasanat
 migration-passwords-updated = Olemassa olevat salasanat
+migration-passwords-from-file-no-valid-data = Tiedosto ei sisällä kelvollisia salasanatietoja. Valitse toinen tiedosto.
 migration-passwords-from-file-picker-title = Tuo salasanojen tiedosto
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
@@ -149,13 +151,21 @@ migration-list-bookmark-label = kirjanmerkit
 migration-list-favorites-label = suosikit
 migration-list-password-label = salasanat
 migration-list-history-label = historia
+migration-list-extensions-label = laajennukset
 migration-list-autofill-label = automaattisen täytön tiedot
 migration-list-payment-methods-label = maksutavat
 
 ##
 
 migration-wizard-progress-header = Tuodaan tietoja
+# This header appears in the final page of the migration wizard only if
+# all resources were imported successfully.
 migration-wizard-progress-done-header = Tietojen tuonti onnistui
+# This header appears in the final page of the migration wizard if only
+# some of the resources were imported successfully. This is meant to be
+# distinct from migration-wizard-progress-done-header, which is only shown
+# if all resources were imported successfully.
+migration-wizard-progress-done-with-warnings-header = Tietojen tuonti valmis
 migration-wizard-progress-icon-in-progress =
     .aria-label = Tuodaan…
 migration-wizard-progress-icon-completed =
@@ -190,6 +200,36 @@ migration-wizard-progress-success-favorites =
         [one] { $quantity } suosikki
        *[other] { $quantity } suosikkia
     }
+
+## The import process identifies extensions installed in other supported
+## browsers and installs the corresponding (matching) extensions compatible
+## with Firefox, if available.
+
+# Shown in the migration wizard after importing all matched extensions
+# from supported browsers.
+#
+# Variables:
+#   $quantity (Number): the number of successfully imported extensions
+migration-wizard-progress-success-extensions =
+    { $quantity ->
+        [one] { $quantity } laajennus
+       *[other] { $quantity } laajennusta
+    }
+# Shown in the migration wizard after importing a partial amount of
+# matched extensions from supported browsers.
+#
+# Variables:
+#   $matched (Number): the number of matched imported extensions
+#   $quantity (Number): the number of total extensions found during import
+migration-wizard-progress-partial-success-extensions = { $matched }/{ $quantity } laajennusta
+migration-wizard-progress-extensions-support-link = Lisätietoja siitä, kuinka { -brand-product-name } tekee laajennusten täsmäytyksiä
+# Shown in the migration wizard if there are no matched extensions
+# on import from supported browsers.
+migration-wizard-progress-no-matched-extensions = Ei täsmääviä laajennuksia
+migration-wizard-progress-extensions-addons-link = Selaa { -brand-short-name }in laajennuksia
+
+##
+
 # Shown in the migration wizard after importing passwords from another
 # browser has completed.
 #

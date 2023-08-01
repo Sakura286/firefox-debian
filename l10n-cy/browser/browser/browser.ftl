@@ -5,39 +5,6 @@
 
 ## The main browser window's title
 
-# These are the default window titles everywhere except macOS. The first two
-# attributes are used when the web content opened has no title:
-#
-# default - "Mozilla Firefox"
-# private - "Mozilla Firefox (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } (Pori Preifat)
-    .data-content-title-default = { $content-title } — { -brand-full-name }
-    .data-content-title-private = { $content-title } — { -brand-full-name } (Pori Preifat)
-# These are the default window titles on macOS. The first two are for use when
-# there is no content title:
-#
-# "default" - "Mozilla Firefox"
-# "private" - "Mozilla Firefox — (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Do not use the brand name in the last two attributes, as we do on non-macOS.
-#
-# Also note the other subtle difference here: we use a `-` to separate the
-# brand name from `(Private Browsing)`, which does not happen on other OSes.
-#
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window-mac =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } — (Pori Preifat)
-    .data-content-title-default = { $content-title }
-    .data-content-title-private = { $content-title } — (Pori Preifat)
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -114,16 +81,12 @@ urlbar-xr-notification-anchor =
     .tooltiptext = Agor panel caniatâd rhithrealaeth
 urlbar-storage-access-anchor =
     .tooltiptext = Agor panel caniatâd gweithgaredd pori
-urlbar-translate-notification-anchor =
-    .tooltiptext = Cyfieithu'r dudalen hon
 urlbar-web-rtc-share-screen-notification-anchor =
     .tooltiptext = Rheoli rhannu eich ffenestri neu sgrin gyda'r wefan
 urlbar-indexed-db-notification-anchor =
     .tooltiptext = Agor y panel neges storio all-lein
 urlbar-password-notification-anchor =
     .tooltiptext = Agor panel neges y cyfrinair cadw
-urlbar-translated-notification-anchor =
-    .tooltiptext = Rheoli cyfieithu tudalennau
 urlbar-plugins-notification-anchor =
     .tooltiptext = Rheoli defnydd ategion
 urlbar-web-rtc-share-devices-notification-anchor =
@@ -218,10 +181,6 @@ urlbar-star-add-bookmark =
 
 ## Page Action Context Menu
 
-page-action-manage-extension =
-    .label = Rheoli Estyniad…
-page-action-remove-extension =
-    .label = Tynnu Estyniad
 page-action-manage-extension2 =
     .label = Rheoli Estyniad…
     .accesskey = E
@@ -402,6 +361,7 @@ identity-weak-encryption = Mae'r dudalen hon yn defnyddio amgryptiad gwan.
 identity-insecure-login-forms = Gall mewngofnodion sy'n cael eu cyflwyno ar y dudalen hon gael eu cyfaddawdu.
 identity-https-only-connection-upgraded = (wedi'i uwchraddio i HTTPS)
 identity-https-only-label = Modd HTTPS-yn-Unig
+identity-https-only-label2 = Uwchraddio'r wefan hon yn awtomatig i gysylltiad diogel
 identity-https-only-dropdown-on =
     .label = Ymlaen
 identity-https-only-dropdown-off =
@@ -410,6 +370,8 @@ identity-https-only-dropdown-off-temporarily =
     .label = Diffodd dros dro
 identity-https-only-info-turn-on2 = Trowch y Modd HTTPS-yn-Unig ymlaen os ydych chi am i { -brand-short-name } uwchraddio'r cysylltiad lle'n bosibl.
 identity-https-only-info-turn-off2 = Os yw'r wefan yn ymddangos wedi torri, efallai yr hoffech chi ddiffodd Modd HTTPS-yn-Unig i'w ail-lwytho gan ddefnyddio HTTP anniogel.
+identity-https-only-info-turn-on3 = Trowch y Modd HTTPS-yn-Unig ymlaen os ydych chi am i { -brand-short-name } uwchraddio'r cysylltiad lle'n bosibl.
+identity-https-only-info-turn-off3 = Os yw'r wefan yn ymddangos wedi torri, efallai yr hoffech chi ddiffodd Modd HTTPS-yn-Unig i'w ail-lwytho gan ddefnyddio HTTP anniogel.
 identity-https-only-info-no-upgrade = Methu uwchraddio'r cysylltiad o HTTP.
 identity-permissions-storage-access-header = Cwcis traws-gwefan
 identity-permissions-storage-access-hint = Gall y partïon hyn ddefnyddio cwcis traws-gwefan a data gwefan tra'ch bod chi ar y wefan hon.
@@ -420,7 +382,6 @@ identity-clear-site-data =
 identity-connection-not-secure-security-view = Nid ydych wedi'ch cysylltu'n ddiogel â'r wefan hon.
 identity-connection-verified = Rydych wedi eich cysylltu'n ddiogel â'r wefan hon.
 identity-ev-owner-label = Tystysgrif wedi'i ryddhau i:
-identity-description-custom-root = Nid yw Mozilla yn cydnabod y cyhoeddwr tystysgrif hwn. Efallai ei fod wedi'i ychwanegu o'ch system weithredu neu gan weinyddwr. <label data-l10n-name="link">Dysgu Rhagor</label>
 identity-description-custom-root2 = Nid yw Mozilla yn cydnabod y cyhoeddwr tystysgrif hwn. Efallai ei fod wedi'i ychwanegu o'ch system weithredu neu gan weinyddwr.
 identity-remove-cert-exception =
     .label = Tynnu Eithriad
@@ -429,17 +390,12 @@ identity-description-insecure = Nid yw eich cysylltiad â'r dudalen hon yn breif
 identity-description-insecure-login-forms = Nid yw'r manylion mewngofnodi rydych wedi ei roi i'r dudalen yn ddiogel a gall fod wedi ei danseilio.
 identity-description-weak-cipher-intro = Mae eich cysylltiad i'r wefan hon yn defnyddio amgryptiad gwan ac nid yw'n breifat.
 identity-description-weak-cipher-risk = Gall bobl eraill weld eich manylion neu newid ymddygiad y wefan.
-identity-description-active-blocked = Mae { -brand-short-name } wedi rhwystro rhannau o'r dudalen nad ydynt yn ddiogel. <label data-l10n-name="link">Dysgu Rhagor</label>
 identity-description-active-blocked2 = Mae { -brand-short-name } wedi rhwystro rhannau o'r dudalen nad ydynt yn ddiogel.
 identity-description-passive-loaded = Nid yw eich cysylltiad yn breifat ac mae'n bosib i wybodaeth rydych yn ei rannu gael ei weld gan eraill.
-identity-description-passive-loaded-insecure = Mae'r wefan yn cynnwys deunydd nad yw'n ddiogel (megis delweddau). <label data-l10n-name="link">Dysgu Rhagor</label>
-identity-description-passive-loaded-mixed = Er bod { -brand-short-name } wedi rhwystro peth cynnwys, mae cynnwys dal ar y dudalen nad yw'n ddiogel (megis delweddau). <label data-l10n-name="link">Dysgu Rhagor</label>
 identity-description-passive-loaded-insecure2 = Mae'r wefan yn cynnwys deunydd nad yw'n ddiogel (megis delweddau).
 identity-description-passive-loaded-mixed2 = Er bod { -brand-short-name } wedi rhwystro peth cynnwys, mae cynnwys dal ar y dudalen nad yw'n ddiogel (megis delweddau).
 identity-description-active-loaded = Mae'r wefan yn cynnwys yn deunydd nad yw'n ddiogel (megis sgriptiau) ac nid yw eich cysylltiad â nhw'n breifat.
 identity-description-active-loaded-insecure = Gall gwybodaeth fyddwch yn ei gyflwyno cael ei weld gan eraill (megis cyfrineiriau, negeseuon, cardiau credyd, ac ati.).
-identity-learn-more =
-    .value = Dysgu rhagor
 identity-disable-mixed-content-blocking =
     .label = Analluogi diogelu dros dro
     .accesskey = A
@@ -531,13 +487,6 @@ popup-select-window-or-screen =
     .label = Ffenestr neu sgrin:
     .accesskey = F
 popup-all-windows-shared = Bydd pob ffenestr gweladwy ar eich sgrin yn cael eu rhannu.
-popup-screen-sharing-block =
-    .label = Rhwystro
-    .accesskey = R
-popup-screen-sharing-always-block =
-    .label = Rhwystro bob tro
-    .accesskey = b
-popup-mute-notifications-checkbox = Tewi hysbysiadau gwefan tra'n rhannu
 
 ## WebRTC window or screen share tab switch warning
 
@@ -550,7 +499,6 @@ sharing-warning-disable-for-session =
 
 ## DevTools F12 popup
 
-enable-devtools-popup-description = I ddefnyddio llwybr byr F12 agorwch DevTools yn gyntaf trwy'r ddewislen Datblygwr Gwe.
 enable-devtools-popup-description2 = I ddefnyddio'r llwybr byr F12, agorwch DevTools yn gyntaf trwy'r ddewislen Offer Porwr.
 
 ## URL Bar
@@ -723,19 +671,6 @@ fullscreen-exit-mac-button = Gadael y Sgrin Lawn (esc)
 pointerlock-warning-domain = <span data-l10n-name="domain">{ $domain }</span> reolaeth o'ch pwyntydd. Pwyswch Esc i adennill rheolaeth.
 pointerlock-warning-no-domain = Mae gan y ddogfen hon reolaeth o'ch pwyntydd. Pwyswch Esc i adennill rheolaeth.
 
-## Subframe crash notification
-
-crashed-subframe-message = <strong>Mae rhan o'r dudalen hon wedi chwalu.</strong> Er mwyn rhoi gwybod i { -brand-product-name } am y mater hwn a'i drwsio'n gynt, cyflwynwch adroddiad.
-# The string for crashed-subframe-title.title should match crashed-subframe-message,
-# but without any markup.
-crashed-subframe-title =
-    .title = <strong>Mae rhan o'r dudalen hon wedi chwalu.</strong> Er mwyn rhoi gwybod i { -brand-product-name } am y mater hwn a'i drwsio'n gynt, cyflwynwch adroddiad.
-crashed-subframe-learnmore-link =
-    .value = Dysgu rhagor
-crashed-subframe-submit =
-    .label = Cyflwyno Adroddiad
-    .accesskey = A
-
 ## Bookmarks panels, menus and toolbar
 
 bookmarks-manage-bookmarks =
@@ -787,8 +722,6 @@ bookmarks-search =
     .label = Chwilio'r Nodau Tudalen
 bookmarks-tools =
     .label = Offer Nodau Tudalen
-bookmarks-bookmark-edit-panel =
-    .label = Golygu'r nod tudalen
 bookmarks-subview-edit-bookmark =
     .label = Golygu'r nod tudalen…
 # The aria-label is a spoken label that should not include the word "toolbar" or
@@ -804,9 +737,6 @@ bookmarks-toolbar-placeholder =
     .title = Eitemau Bar Offer Nodau Tudalen
 bookmarks-toolbar-placeholder-button =
     .label = Eitemau Bar Offer Nodau Tudalen
-# "Bookmark" is a verb, as in "Add current tab to bookmarks".
-bookmarks-current-tab =
-    .label = Gosod Nod Tudalen i'r Tab Cyfredol
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-subview-bookmark-tab =
     .label = Gosod nod tudalen i'r tab cyfredol…
@@ -832,11 +762,6 @@ repair-text-encoding-button =
 
 ## Customize Toolbar Buttons
 
-# Variables:
-#  $shortcut (String): keyboard shortcut to open the add-ons manager
-toolbar-addons-themes-button =
-    .label = Ychwanegion a Themâu
-    .tooltiptext = Rheolwch eich ychwanegion a'ch thenâu ({ $shortcut })
 # Variables:
 #  $shortcut (String): keyboard shortcut to open settings (only on macOS)
 toolbar-settings-button =
@@ -886,13 +811,6 @@ eme-notifications-drm-content-playing-dismiss-accesskey = C
 
 panel-save-update-username = Enw Defnyddiwr
 panel-save-update-password = Cyfrinair
-
-## Add-on removal warning
-
-# Variables:
-#  $name (String): The name of the addon that will be removed.
-addon-removal-title = Tynnu { $name }?
-addon-removal-abuse-report-checkbox = Adroddwch yr estyniad hwn i { -vendor-short-name }
 
 ##
 
@@ -961,8 +879,6 @@ navbar-library =
     .tooltiptext = Gweld hanes, nodau tudalen wedi eu cadw, a rhagor
 navbar-search =
     .title = Chwilio
-navbar-accessibility-indicator =
-    .tooltiptext = Nodweddion Hygyrchedd wedi eu Galluogi
 # Name for the tabs toolbar as spoken by screen readers. The word
 # "toolbar" is appended automatically and should not be included in
 # in the string
@@ -1022,15 +938,6 @@ refresh-blocked-allow =
     .accesskey = C
 
 ## Firefox Relay integration
-
-firefox-relay-offer-why-relay = Mae { -relay-brand-name } yn cuddio'ch gwir gyfeiriad e-bost er mwyn helpu i'ch diogelu chi rhag tor-data a sbam.
-firefox-relay-offer-how-we-integrate = Trwy barhau, byddwch yn gallu cynhyrchu arallenwau e-bost { -relay-brand-short-name } newydd yn uniongyrchol o'ch rheolwr cyfrineiriau { -brand-shorter-name }.
-# Variables:
-#  $sitename (String): name of the site where user enters their Relay mask
-#  $useremail (String): user email that will receive messages
-firefox-relay-offer-what-relay-does = Byddwn yn anfon pob e-bost o <strong>{ $sitename }</strong> ymlaen at <strong>{ $useremail }</strong>.
-
-## Popup Notification
 
 firefox-relay-offer-why-to-use-relay = Mae ein arallenwau diogel, hawdd eu defnyddio yn diogelu eich hunaniaeth ac yn atal sbam trwy guddio'ch cyfeiriad e-bost.
 # Variables:

@@ -23,10 +23,12 @@ firefoxview-tabpickup-progress-label = { $percentValue }% иҷро шуд
 firefoxview-tabpickup-step-signin-header = Байни дастгоҳҳо бе халал гузаред
 firefoxview-tabpickup-step-signin-description = Барои аз ин ҷо ба даст овардани варақаҳои браузери телефони худ, аввал ворид шавед ё ҳисоберо эҷод намоед.
 firefoxview-tabpickup-step-signin-primarybutton = Идома додан
+firefoxview-syncedtabs-signin-primarybutton = Ворид шавед ё сабти ном кунед
 firefoxview-tabpickup-adddevice-header = Ҳамоҳангсозии { -brand-product-name } дар телефон ва планшет
 firefoxview-tabpickup-adddevice-description = Браузери «{ -brand-product-name }»-ро барои телефони моболии худ боргирӣ кунед ва дар он ҷо ворид шавед.
 firefoxview-tabpickup-adddevice-learn-how = Бифаҳмед, ки чӣ тавр
 firefoxview-tabpickup-adddevice-primarybutton = Браузери «{ -brand-product-name }»-ро дар телефони мобилии худ насб кунед
+firefoxview-syncedtabs-adddevice-header = Дар дастгоҳҳои дигари худ ба «{ -brand-product-name }» ворид шавед
 firefoxview-tabpickup-synctabs-header = Фаъол кардани ҳамоҳангсозӣ варақаҳо
 firefoxview-tabpickup-synctabs-description = Иҷозат диҳед, ки «{ -brand-short-name }» варақаҳоро байни дастгоҳҳо мубодила кунад.
 firefoxview-tabpickup-synctabs-learn-how = Бифаҳмед, ки чӣ тавр
@@ -59,6 +61,7 @@ firefoxview-closed-tabs-title = Пӯшидашудаи охирин
 firefoxview-closed-tabs-description2 = Аз нав кушодани ҳамаи варақаҳое, ки шумо дар ин равзана маҳкам кардед.
 firefoxview-closed-tabs-placeholder-header = Ягон варақаи ба наздикӣ пӯшидашуда нест
 firefoxview-closed-tabs-placeholder-body = Вақте ки шумо варақаеро дар ин равзана мепӯшед, шумо метавонед онро аз ин ҷо барқарор кунед.
+firefoxview-closed-tabs-placeholder-body2 = Вақте ки шумо варақаеро мепӯшед, шумо метавонед онро аз ин ҷо барқарор кунед.
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 firefoxview-closed-tabs-dismiss-tab =
@@ -83,12 +86,16 @@ firefoxview-collapse-button-hide =
     .title = Пинҳон кардани рӯйхат
 firefoxview-overview-nav = Тамошокунии охирин
     .title = Тамошокунии охирин
+firefoxview-overview-header = Тамошокунии охирин
+    .title = Тамошокунии охирин
 
 ## History in this context refers to browser history
 
 firefoxview-history-nav = Таърих
     .title = Таърих
 firefoxview-history-header = Таърих
+firefoxview-history-context-delete = Нест кардан аз таърих
+    .accesskey = Н
 
 ## Open Tabs in this context refers to all open tabs in the browser
 
@@ -110,7 +117,7 @@ firefoxview-synced-tabs-header = Варақаҳо аз дастгоҳҳои ди
 
 ##
 
-# Used for a link in collapsible cards, in the 'Recent browsing' page of Firefox View
+# Used for a link in collapsible cards, in the ’Recent browsing’ page of Firefox View
 firefoxview-view-all-link = Ҳамаро дидан
 # Variables:
 #   $winID (Number) - The index of the owner window for this set of tabs
@@ -124,3 +131,46 @@ firefoxview-opentabs-focus-tab =
     .title = Ба ин варақа гузаштан
 firefoxview-show-more = Бештар нишон диҳед
 firefoxview-show-less = Камтар нишон диҳед
+firefoxview-sort-history-by-date-label = Мураттаб кардан аз рӯи ном
+firefoxview-sort-history-by-site-label = Мураттаб кардан аз рӯи сомона
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-history-date-today = Имрӯз - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-yesterday = Дирӯз - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+firefoxview-history-site-localhost = (файлҳои маҳаллӣ)
+
+##
+
+firefoxview-show-all-history = Намоиш додани таърихи пурра
+
+## Message displayed in Firefox View when the user has no history data
+
+
+##
+
+
+## Message displayed in Firefox View when the user has chosen to never remember History
+
+
+##
+
+# This label is read by screen readers when focusing the close button for the "Import history from another browser" banner in Firefox View
+firefoxview-import-history-close-button =
+    .aria-label = Пӯшидан
+    .title = Пӯшидан
+
+## Text displayed in a dismissable banner to import bookmarks/history from another browser
+
+
+## Message displayed in Firefox View when the user has no recently closed tabs data
+
+
+##
+

@@ -86,38 +86,6 @@ main-context-menu-page-save =
 
 ## Simple menu items
 
-main-context-menu-bookmark-add =
-    .aria-label = Gosod Nod Tudalen i'r Dudalen
-    .accesskey = N
-    .tooltiptext = Gosod nod tudalen i'r dudalen
-# This menuitem is only visible on macOS
-# Cannot be shown at the same time as main-context-menu-bookmark-edit-mac,
-# so should probably have the same access key if possible.
-main-context-menu-bookmark-add-mac =
-    .label = Gosod Nod i Dudalen
-    .accesskey = N
-# This menuitem is only visible on macOS
-# Cannot be shown at the same time as main-context-menu-bookmark-add-mac,
-# so should probably have the same access key if possible.
-main-context-menu-bookmark-edit-mac =
-    .label = Golygu Nod Tudalen
-    .accesskey = G
-# Variables
-#   $shortcut (String) - A keyboard shortcut for the add bookmark command.
-main-context-menu-bookmark-add-with-shortcut =
-    .aria-label = Gosod Nod Tudalen i'r Dudalen
-    .accesskey = N
-    .tooltiptext = Gosod nod tudalen i'r dudalen ({ $shortcut })
-main-context-menu-bookmark-change =
-    .aria-label = Golygu'r Nod Tudalen
-    .accesskey = N
-    .tooltiptext = Golygu'r nod tudalen
-# Variables
-#   $shortcut (String) - A keyboard shortcut for the edit bookmark command.
-main-context-menu-bookmark-change-with-shortcut =
-    .aria-label = Golygu'r Nod Tudalen
-    .accesskey = N
-    .tooltiptext = Golygu'r nod tudalen ({ $shortcut })
 main-context-menu-bookmark-page =
     .aria-label = Gosod Nod i Dudalen…
     .accesskey = N
@@ -165,9 +133,6 @@ main-context-menu-open-link-new-window =
 main-context-menu-open-link-new-private-window =
     .label = Agor Dolen mewn Ffenestr Breifat
     .accesskey = F
-main-context-menu-bookmark-link =
-    .label = Dolen Nod Tudalen
-    .accesskey = D
 main-context-menu-bookmark-link-2 =
     .label = Dolen Nod Tudalen
     .accesskey = D
@@ -191,6 +156,11 @@ main-context-menu-copy-phone =
 main-context-menu-copy-link-simple =
     .label = Copïo'r Ddolen
     .accesskey = C
+# This command copies the link, removing additional
+# query parameters used to track users across sites.
+main-context-menu-strip-on-share-link =
+    .label = Copïo Dolen Heb Tracio Gwefan
+    .accesskey = D
 
 ## Media (video/audio) controls
 ##
@@ -307,12 +277,6 @@ main-context-menu-video-email =
 main-context-menu-audio-email =
     .label = Sain E-bost…
     .accesskey = S
-main-context-menu-plugin-play =
-    .label = Gweithredu'r ategyn
-    .accesskey = G
-main-context-menu-plugin-hide =
-    .label = Cuddio'r ategyn
-    .accesskey = C
 main-context-menu-save-to-pocket =
     .label = Cadw Tudalen i { -pocket-brand-name }
     .accesskey = k
@@ -363,9 +327,6 @@ main-context-menu-frame-open-window =
 main-context-menu-frame-reload =
     .label = Ail-lwytho'r Ffrâm
     .accesskey = r
-main-context-menu-frame-bookmark =
-    .label = Gosod Nod Tudalen i'r Ffrâm
-    .accesskey = F
 main-context-menu-frame-add-bookmark =
     .label = Gosod Nod i Ffrâm…
     .accesskey = F
@@ -381,9 +342,6 @@ main-context-menu-frame-view-source =
 main-context-menu-frame-view-info =
     .label = Edrych ar Wybodaeth am y Ffrâm
     .accesskey = W
-main-context-menu-print-selection =
-    .label = Dewis Argraffu
-    .accesskey = A
 main-context-menu-print-selection-2 =
     .label = Argraffu'r Dewis…
     .accesskey = A

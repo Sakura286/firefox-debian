@@ -25,6 +25,10 @@ support-addons-type = Typ
 support-addons-enabled = Povoleno
 support-addons-version = Verze
 support-addons-id = ID
+legacy-user-stylesheets-title = Starší uživatelské kaskádové styly
+legacy-user-stylesheets-enabled = Aktivní
+legacy-user-stylesheets-stylesheet-types = Kaskádové styly
+legacy-user-stylesheets-no-stylesheets-found = Nebyly nalezeny žádné kaskádové styly
 security-software-title = Bezpečnostní software
 security-software-type = Typ
 security-software-name = Název
@@ -192,6 +196,7 @@ media-codec-support-hw-decoding = Hardwarové dekódování
 media-codec-support-codec-name = Název kodeku
 media-codec-support-supported = Podporované
 media-codec-support-unsupported = Nepodporováné
+media-codec-support-error = Informace o podpoře kodeků není k dispozici. Zkuste to znovu po přehrání mediálního souboru.
 
 ##
 

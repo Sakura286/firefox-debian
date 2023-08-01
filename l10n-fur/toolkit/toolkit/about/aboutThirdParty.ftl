@@ -29,10 +29,6 @@ third-party-tag-background = Sotfont
     .title =
         Chest modul nol à blocât la aplicazion parcè che e je stade cjariade
         in sotfont.
-third-party-unsigned-icon =
-    .title = Chest modul nol è firmât.
-third-party-warning-icon =
-    .title = { -brand-short-name } al è colassât tal codiç di chest modul
 third-party-icon-unsigned =
     .title = Chest modul nol è firmât
     .alt = Chest modul nol è firmât
@@ -59,14 +55,25 @@ third-party-button-to-unblock =
 third-party-button-to-unblock-disabled =
     .title = Atualmentri segnât come blocât, ancje se la liste dai elements blocâts e je disativade par cheste esecuzion di { -brand-short-name }. Fâs clic par sblocâlu.
     .aria-label = In chest moment al è segnât come blocât, ancje se la liste dai elements blocâts e je disativade par cheste esecuzion di { -brand-short-name }. Fâs clic par sblocâlu.
+third-party-button-to-block-module = Bloche chest modul
+    .title = Bloche chest modul
+    .aria-label = Bloche chest modul
+third-party-button-to-unblock-module = Sbloche chest modul
+    .title = In chest moment blocât. Fâs clic par sblocâlu.
+    .aria-label = In chest moment blocât. Fâs clic par sblocâlu.
+third-party-button-to-unblock-module-disabled = Sbloche chest modul (in chest moment il bloc midiant liste al è disativât)
+    .title =
+        Cumò al è segnât come blocât, ancje se il bloc vie liste al è disativât per cheste esecuzion
+        di { -brand-short-name }. Fâs clic par sblocâlu.
+    .aria-label =
+        Cumò al è segnât come blocât, ancje se il bloc vie liste al è disativât par cheste esecuzion
+        di { -brand-short-name }. Fâs clic par sblocâlu.
 third-party-button-expand =
     .title = Mostre informazions detaiadis
 third-party-button-collapse =
     .title = Plate informazions detaiadis
-third-party-requires-restart = Al covente tornâ a inviâ { -brand-short-name } par cambiâ i moduli di tiercis parts blocâts.
 third-party-blocking-requires-restart = Par blocâ un modul di tiercis parts al è necessari tornâ a inviâ { -brand-short-name }.
 third-party-should-restart-title = Torne invie { -brand-short-name }
-third-party-should-restart-ok = Torne invie { -brand-short-name } cumò
 third-party-restart-now = Torne invie cumò
 third-party-restart-later = Torne invie plui indenant
 third-party-blocked-by-builtin =

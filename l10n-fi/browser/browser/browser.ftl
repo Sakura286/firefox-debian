@@ -5,39 +5,6 @@
 
 ## The main browser window's title
 
-# These are the default window titles everywhere except macOS. The first two
-# attributes are used when the web content opened has no title:
-#
-# default - "Mozilla Firefox"
-# private - "Mozilla Firefox (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } (Yksityinen selaus)
-    .data-content-title-default = { $content-title } — { -brand-full-name }
-    .data-content-title-private = { $content-title } — { -brand-full-name } (Yksityinen selaus)
-# These are the default window titles on macOS. The first two are for use when
-# there is no content title:
-#
-# "default" - "Mozilla Firefox"
-# "private" - "Mozilla Firefox — (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Do not use the brand name in the last two attributes, as we do on non-macOS.
-#
-# Also note the other subtle difference here: we use a `-` to separate the
-# brand name from `(Private Browsing)`, which does not happen on other OSes.
-#
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window-mac =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } — (Yksityinen selaus)
-    .data-content-title-default = { $content-title }
-    .data-content-title-private = { $content-title } — (Yksityinen selaus)
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -114,16 +81,12 @@ urlbar-xr-notification-anchor =
     .tooltiptext = Avaa virtuaalitodellisuuden käyttöoikeuspaneeli
 urlbar-storage-access-anchor =
     .tooltiptext = Avaa selaamisen seuraamisoikeuden paneeli
-urlbar-translate-notification-anchor =
-    .tooltiptext = Käännä sivu
 urlbar-web-rtc-share-screen-notification-anchor =
     .tooltiptext = Hallinnoi ikkunoiden tai näytön jakamista sivustolle
 urlbar-indexed-db-notification-anchor =
     .tooltiptext = Avaa verkkoyhteydettömän tilan tietovaraston viestipaneeli
 urlbar-password-notification-anchor =
     .tooltiptext = Avaa salasanan tallentamisen viestipaneeli
-urlbar-translated-notification-anchor =
-    .tooltiptext = Hallinnoi sivun kääntämistä toiselle kielelle
 urlbar-plugins-notification-anchor =
     .tooltiptext = Hallinnoi liitännäisen käyttöä
 urlbar-web-rtc-share-devices-notification-anchor =
@@ -218,10 +181,6 @@ urlbar-star-add-bookmark =
 
 ## Page Action Context Menu
 
-page-action-manage-extension =
-    .label = Hallitse laajennusta…
-page-action-remove-extension =
-    .label = Poista laajennus
 page-action-manage-extension2 =
     .label = Hallitse laajennusta…
     .accesskey = e
@@ -398,6 +357,7 @@ identity-weak-encryption = Sivusto käyttää heikkoa salausta.
 identity-insecure-login-forms = Tälle sivulle kirjoitettujen kirjautumistietojen turvallisuus voi vaarantua.
 identity-https-only-connection-upgraded = (päivitetty HTTPS:ksi)
 identity-https-only-label = Vain HTTPS -tila
+identity-https-only-label2 = Päivitä tämä sivusto automaattisesti suojattuun yhteyteen
 identity-https-only-dropdown-on =
     .label = Käytössä
 identity-https-only-dropdown-off =
@@ -406,6 +366,8 @@ identity-https-only-dropdown-off-temporarily =
     .label = Ei käytössä väliaikaisesti
 identity-https-only-info-turn-on2 = Ota Vain HTTPS -tila käyttöön tälle sivustolle, jos haluat, että { -brand-short-name } päivittää suojattuun yhteyteen mikäli mahdollista.
 identity-https-only-info-turn-off2 = Jos sivu näyttää rikkinäiseltä, saatat haluta poistaa Vain HTTPS -tilan käytöstä ja näin ladata sivun uudestaan käyttäen suojaamatonta HTTP:tä.
+identity-https-only-info-turn-on3 = Ota HTTPS-päivitykset käyttöön tälle sivustolle, jos haluat, että { -brand-short-name } päivittää yhteyden suojatuksi sen ollessa mahdollista.
+identity-https-only-info-turn-off3 = Jos sivu näyttää rikkinäiseltä, saatat haluta poistaa HTTPS-päivitykset käytöstä tältä sivustolta ladataksesi yhteyden uudelleen käyttämään suojaamatonta HTTP-yhteyttä.
 identity-https-only-info-no-upgrade = Yhteyden päivittäminen HTTP:stä epäonnistui.
 identity-permissions-storage-access-header = Sivustorajat ylittävät evästeet
 identity-permissions-storage-access-hint = Nämä osapuolet voivat käyttää sivustorajat ylittäviä evästeitä ja sivustotietoja, kun olet tällä sivustolla.
@@ -416,7 +378,6 @@ identity-clear-site-data =
 identity-connection-not-secure-security-view = Yhteytesi tähän sivustoon ei ole suojattu.
 identity-connection-verified = Yhteytesi tähän sivustoon on suojattu.
 identity-ev-owner-label = Varmenne myönnetty taholle:
-identity-description-custom-root = Mozilla ei tunnista tämän varmenteen myöntäjää. Se on voitu lisätä käyttöjärjestelmästä tai järjestelmänvalvojan toimesta. <label data-l10n-name="link">Lue lisää</label>
 identity-description-custom-root2 = Mozilla ei tunnista tämän varmenteen myöntäjää. Se on voitu lisätä käyttöjärjestelmästä tai järjestelmänvalvojan toimesta.
 identity-remove-cert-exception =
     .label = Poista poikkeus
@@ -425,17 +386,12 @@ identity-description-insecure = Yhteytesi verkkosivustoon ei ole yksityinen. Siv
 identity-description-insecure-login-forms = Kirjautumistiedot, jotka kirjoitat tälle sivulle, eivät ole suojassa ja voidaan murtaa.
 identity-description-weak-cipher-intro = Yhteytesi verkkosivustoon käyttää heikkoa salausta eikä sen takia ole yksityinen.
 identity-description-weak-cipher-risk = Sivullisten on mahdollista tarkastella antamiasi tietoja tai vaikuttaa sivuston toimintaan.
-identity-description-active-blocked = { -brand-short-name } on estänyt suojaamattoman sisällön näyttämisen. <label data-l10n-name="link">Lue lisää</label>
 identity-description-active-blocked2 = { -brand-short-name } on estänyt suojaamattoman sisällön näyttämisen.
 identity-description-passive-loaded = Yhteytesi verkkosivustoon ei ole yksityinen ja sivullisten on mahdollista tarkastella tietoja, joita lähetät sivustolle.
-identity-description-passive-loaded-insecure = Tällä sivulla on suojaamatonta sisältöä (kuten kuvia). <label data-l10n-name="link">Lue lisää</label>
-identity-description-passive-loaded-mixed = Vaikka { -brand-short-name } on osittain estänyt suojaamattoman sisällön, osa näkyvästä sisällöstä on edelleen suojaamatonta (kuten kuvat). <label data-l10n-name="link">Lue lisää</label>
 identity-description-passive-loaded-insecure2 = Tällä sivulla on suojaamatonta sisältöä (kuten kuvia).
 identity-description-passive-loaded-mixed2 = Vaikka { -brand-short-name } on osittain estänyt suojaamattoman sisällön, osa näkyvästä sisällöstä on edelleen suojaamatonta (kuten kuvat).
 identity-description-active-loaded = Tällä sivulla on suojaamatonta sisältöä (kuten komentosarjoja) eikä yhteytesi sivustoon ei ole yksityinen.
 identity-description-active-loaded-insecure = Sivullisten on mahdollista tarkastella antamiasi tietoja (esim. salasanoja, viestejä, luottokorttitietoja).
-identity-learn-more =
-    .value = Lue lisää
 identity-disable-mixed-content-blocking =
     .label = Poista suojaus käytöstä
     .accesskey = P
@@ -513,13 +469,6 @@ popup-select-window-or-screen =
     .label = Ikkuna tai näyttö:
     .accesskey = I
 popup-all-windows-shared = Kaikki näkyvissä olevat ikkunat jaetaan.
-popup-screen-sharing-block =
-    .label = Estä
-    .accesskey = E
-popup-screen-sharing-always-block =
-    .label = Estä aina
-    .accesskey = a
-popup-mute-notifications-checkbox = Vaimenna sivustojen ilmoitukset jakamisen aikana
 
 ## WebRTC window or screen share tab switch warning
 
@@ -532,7 +481,6 @@ sharing-warning-disable-for-session =
 
 ## DevTools F12 popup
 
-enable-devtools-popup-description = Voit käyttää F12-pikanäppäintä, kun olet ensin avannut työkalut Web-työkalut-valikosta.
 
 ## URL Bar
 
@@ -704,19 +652,6 @@ fullscreen-exit-mac-button = Poistu koko näytön tilasta (esc)
 pointerlock-warning-domain = Sivusto <span data-l10n-name="domain">{ $domain }</span> hallitsee hiiren osoitinta. Voit ottaa osoittimen hallintaasi painamalla Esc.
 pointerlock-warning-no-domain = Tämä sivu hallitsee hiiren osoitinta. Voit ottaa osoittimen hallintaasi painamalla Esc.
 
-## Subframe crash notification
-
-crashed-subframe-message = <strong>Osa tästä sivusta kaatui.</strong> Lähetäthän raportin, jotta { -brand-product-name } saa tiedon tästä ja voi korjata ongelman nopeammin.
-# The string for crashed-subframe-title.title should match crashed-subframe-message,
-# but without any markup.
-crashed-subframe-title =
-    .title = Osa tästä sivusta kaatui. Lähetäthän raportin, jotta { -brand-product-name } saa tiedon tästä ja voi korjata ongelman nopeammin.
-crashed-subframe-learnmore-link =
-    .value = Lue lisää
-crashed-subframe-submit =
-    .label = Lähetä raportti
-    .accesskey = L
-
 ## Bookmarks panels, menus and toolbar
 
 bookmarks-manage-bookmarks =
@@ -768,8 +703,6 @@ bookmarks-search =
     .label = Etsi kirjanmerkeistä
 bookmarks-tools =
     .label = Kirjanmerkkityökalut
-bookmarks-bookmark-edit-panel =
-    .label = Muokkaa kirjanmerkkiä
 bookmarks-subview-edit-bookmark =
     .label = Muokkaa kirjanmerkkiä…
 # The aria-label is a spoken label that should not include the word "toolbar" or
@@ -785,9 +718,6 @@ bookmarks-toolbar-placeholder =
     .title = Kirjanmerkkipalkin linkit
 bookmarks-toolbar-placeholder-button =
     .label = Kirjanmerkkipalkin linkit
-# "Bookmark" is a verb, as in "Add current tab to bookmarks".
-bookmarks-current-tab =
-    .label = Lisää nykyinen välilehti kirjanmerkkeihin
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-subview-bookmark-tab =
     .label = Lisää nykyinen välilehti kirjanmerkkeihin…
@@ -813,11 +743,6 @@ repair-text-encoding-button =
 
 ## Customize Toolbar Buttons
 
-# Variables:
-#  $shortcut (String): keyboard shortcut to open the add-ons manager
-toolbar-addons-themes-button =
-    .label = Lisäosat ja teemat
-    .tooltiptext = Hallitse lisäosia ja teemoja ({ $shortcut })
 # Variables:
 #  $shortcut (String): keyboard shortcut to open settings (only on macOS)
 toolbar-settings-button =
@@ -867,13 +792,6 @@ eme-notifications-drm-content-playing-dismiss-accesskey = H
 
 panel-save-update-username = Käyttäjätunnus
 panel-save-update-password = Salasana
-
-## Add-on removal warning
-
-# Variables:
-#  $name (String): The name of the addon that will be removed.
-addon-removal-title = Poistetaanko { $name }?
-addon-removal-abuse-report-checkbox = Raportoi tämä laajennus { -vendor-short-name }lle
 
 ##
 
@@ -942,8 +860,6 @@ navbar-library =
     .tooltiptext = Katsele historiaa, tallennettuja kirjanmerkkejä ynnä muuta
 navbar-search =
     .title = Etsi
-navbar-accessibility-indicator =
-    .tooltiptext = Saavutettavuusominaisuudet käytössä
 # Name for the tabs toolbar as spoken by screen readers. The word
 # "toolbar" is appended automatically and should not be included in
 # in the string
@@ -1003,15 +919,6 @@ refresh-blocked-allow =
     .accesskey = S
 
 ## Firefox Relay integration
-
-firefox-relay-offer-why-relay = { -relay-brand-name } peittää todellisen sähköpostiosoitteesi ja auttaa siten sinua suojautumaan tietomurroilta sekä roskapostilta.
-firefox-relay-offer-how-we-integrate = Jatkamalla voit luoda uusia { -relay-brand-short-name }-sähköpostimaskeja suoraan { -brand-shorter-name }in salasanojen hallinnasta.
-# Variables:
-#  $sitename (String): name of the site where user enters their Relay mask
-#  $useremail (String): user email that will receive messages
-firefox-relay-offer-what-relay-does = Välitämme kaikki sähköpostit sivustolta <strong>{ $sitename }</strong> osoitteeseen <strong>{ $useremail }</strong>.
-
-## Popup Notification
 
 firefox-relay-offer-why-to-use-relay = Turvalliset ja helppokäyttöiset maskit suojaavat henkilöllisyyttäsi sekä estävät roskapostia piilottamalla sähköpostiosoitteesi.
 # Variables:

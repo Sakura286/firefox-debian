@@ -86,38 +86,6 @@ main-context-menu-page-save =
 
 ## Simple menu items
 
-main-context-menu-bookmark-add =
-    .aria-label = Pridať stránku medzi záložky
-    .accesskey = m
-    .tooltiptext = Pridá stránku medzi záložky
-# This menuitem is only visible on macOS
-# Cannot be shown at the same time as main-context-menu-bookmark-edit-mac,
-# so should probably have the same access key if possible.
-main-context-menu-bookmark-add-mac =
-    .label = Pridať stránku medzi záložky
-    .accesskey = m
-# This menuitem is only visible on macOS
-# Cannot be shown at the same time as main-context-menu-bookmark-add-mac,
-# so should probably have the same access key if possible.
-main-context-menu-bookmark-edit-mac =
-    .label = Upraviť záložku
-    .accesskey = U
-# Variables
-#   $shortcut (String) - A keyboard shortcut for the add bookmark command.
-main-context-menu-bookmark-add-with-shortcut =
-    .aria-label = Pridať stránku medzi záložky
-    .accesskey = m
-    .tooltiptext = Pridá stránku medzi záložky ({ $shortcut })
-main-context-menu-bookmark-change =
-    .aria-label = Upraviť túto záložku
-    .accesskey = m
-    .tooltiptext = Umožní upraviť túto záložku
-# Variables
-#   $shortcut (String) - A keyboard shortcut for the edit bookmark command.
-main-context-menu-bookmark-change-with-shortcut =
-    .aria-label = Upraviť túto záložku
-    .accesskey = m
-    .tooltiptext = Umožní upraviť túto záložku ({ $shortcut })
 main-context-menu-bookmark-page =
     .aria-label = Pridať stránku medzi záložky…
     .accesskey = m
@@ -165,9 +133,6 @@ main-context-menu-open-link-new-window =
 main-context-menu-open-link-new-private-window =
     .label = Otvoriť odkaz v novom súkromnom okne
     .accesskey = s
-main-context-menu-bookmark-link =
-    .label = Pridať odkaz medzi záložky
-    .accesskey = o
 main-context-menu-bookmark-link-2 =
     .label = Pridať odkaz medzi záložky…
     .accesskey = m
@@ -191,6 +156,11 @@ main-context-menu-copy-phone =
 main-context-menu-copy-link-simple =
     .label = Kopírovať odkaz
     .accesskey = a
+# This command copies the link, removing additional
+# query parameters used to track users across sites.
+main-context-menu-strip-on-share-link =
+    .label = Kopírovať odkaz bez sledovacích prvkov
+    .accesskey = b
 
 ## Media (video/audio) controls
 ##
@@ -307,12 +277,6 @@ main-context-menu-video-email =
 main-context-menu-audio-email =
     .label = Odoslať zvuk…
     .accesskey = v
-main-context-menu-plugin-play =
-    .label = Aktivovať tento zásuvný modul
-    .accesskey = A
-main-context-menu-plugin-hide =
-    .label = Skryť tento zásuvný modul
-    .accesskey = m
 main-context-menu-save-to-pocket =
     .label = Uložiť stránku do { -pocket-brand-name(case: "gen") }
     .accesskey = k
@@ -363,9 +327,6 @@ main-context-menu-frame-open-window =
 main-context-menu-frame-reload =
     .label = Obnoviť rámec
     .accesskey = b
-main-context-menu-frame-bookmark =
-    .label = Vytvoriť záložku pre tento rámec
-    .accesskey = V
 main-context-menu-frame-add-bookmark =
     .label = Pridať rámec medzi záložky…
     .accesskey = r
@@ -381,9 +342,6 @@ main-context-menu-frame-view-source =
 main-context-menu-frame-view-info =
     .label = Zobraziť informácie o rámci
     .accesskey = i
-main-context-menu-print-selection =
-    .label = Tlač výberu
-    .accesskey = r
 main-context-menu-print-selection-2 =
     .label = Tlačiť výber…
     .accesskey = b

@@ -58,6 +58,7 @@ migration-bookmarks-option-label = ที่คั่นหน้า
 migration-favorites-option-label = รายการโปรด
 migration-logins-and-passwords-option-label = การเข้าสู่ระบบและรหัสผ่านที่บันทึกไว้
 migration-history-option-label = ประวัติการเรียกดู
+migration-extensions-option-label = ส่วนขยาย
 migration-form-autofill-option-label = ข้อมูลกรอกแบบฟอร์มอัตโนมัติ
 migration-payment-methods-option-label = วิธีการชำระเงิน
 migration-cookies-option-label = คุกกี้
@@ -68,6 +69,7 @@ migration-passwords-from-file-success-header = นำเข้ารหัสผ
 migration-passwords-from-file = กำลังตรวจสอบหารหัสผ่านในไฟล์
 migration-passwords-new = รหัสผ่านใหม่
 migration-passwords-updated = รหัสผ่านที่มีอยู่
+migration-passwords-from-file-no-valid-data = ไฟล์นี้ไม่มีข้อมูลรหัสผ่านที่ถูกต้องใด ๆ โปรดเลือกไฟล์อื่น
 migration-passwords-from-file-picker-title = นำเข้าไฟล์รหัสผ่าน
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
@@ -107,9 +109,23 @@ migration-bookmarks-from-file-picker-title = นำเข้าไฟล์ท�
 migration-bookmarks-from-file-progress-header = นำเข้าที่คั่นหน้า
 migration-bookmarks-from-file = ที่คั่นหน้า
 migration-bookmarks-from-file-success-header = นำเข้าที่คั่นหน้าสำเร็จแล้ว
+migration-bookmarks-from-file-no-valid-data = ไฟล์นี้ไม่มีข้อมูลที่คั่นหน้าใด ๆ โปรดเลือกไฟล์อื่น
+# A description for the .html file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-html-filter-title =
+    { PLATFORM() ->
+        [macos] เอกสาร HTML
+       *[other] ไฟล์ HTML
+    }
 # A description for the .json file format that may be shown as the file type
 # filter by the operating system.
 migration-bookmarks-from-file-json-filter-title = ไฟล์ JSON
+# Shown in the migration wizard after importing bookmarks from a file
+# has completed.
+#
+# Variables:
+#  $newEntries (Number): the number of imported bookmarks.
+migration-wizard-progress-success-new-bookmarks = { $newEntries } ที่คั่นหน้า
 migration-import-button-label = นำเข้า
 migration-choose-to-import-from-file-button-label = นำเข้าจากไฟล์
 migration-import-from-file-button-label = เลือกไฟล์
@@ -131,6 +147,7 @@ migration-list-bookmark-label = ที่คั่นหน้า
 migration-list-favorites-label = รายการโปรด
 migration-list-password-label = รหัสผ่าน
 migration-list-history-label = ประวัติ
+migration-list-extensions-label = ส่วนขยาย
 migration-list-autofill-label = ข้อมูลกรอกอัตโนมัติ
 migration-list-payment-methods-label = วิธีการชำระเงิน
 
@@ -172,6 +189,32 @@ migration-wizard-progress-success-favorites =
         [one] { $quantity } รายการโปรด
        *[other] { $quantity } รายการโปรด
     }
+
+## The import process identifies extensions installed in other supported
+## browsers and installs the corresponding (matching) extensions compatible
+## with Firefox, if available.
+
+# Shown in the migration wizard after importing all matched extensions
+# from supported browsers.
+#
+# Variables:
+#   $quantity (Number): the number of successfully imported extensions
+migration-wizard-progress-success-extensions = { $quantity } ส่วนขยาย
+# Shown in the migration wizard after importing a partial amount of
+# matched extensions from supported browsers.
+#
+# Variables:
+#   $matched (Number): the number of matched imported extensions
+#   $quantity (Number): the number of total extensions found during import
+migration-wizard-progress-partial-success-extensions = { $matched } จาก { $quantity } ส่วนขยาย
+migration-wizard-progress-extensions-support-link = เรียนรู้ว่า { -brand-product-name } จับคู่ส่วนขยายอย่างไร
+# Shown in the migration wizard if there are no matched extensions
+# on import from supported browsers.
+migration-wizard-progress-no-matched-extensions = ไม่มีส่วนขยายที่ตรงกัน
+migration-wizard-progress-extensions-addons-link = เรียกดูส่วนขยายสำหรับ { -brand-short-name }
+
+##
+
 # Shown in the migration wizard after importing passwords from another
 # browser has completed.
 #
@@ -193,6 +236,12 @@ migration-wizard-progress-success-history =
        *[other] จาก { $maxAgeInDays } วันก่อน
     }
 migration-wizard-progress-success-formdata = ประวัติแบบฟอร์ม
+# Shown in the migration wizard after importing payment methods from another
+# browser has completed.
+#
+# Variables:
+#  $quantity (Number): the number of successfully imported payment methods
+migration-wizard-progress-success-payment-methods = { $quantity } วิธีการชำระเงิน
 migration-wizard-safari-permissions-sub-header = หากต้องการนำเข้าที่คั่นหน้าและประวัติการเรียกดูจาก Safari:
 migration-wizard-safari-instructions-continue = ให้เลือก “ดำเนินการต่อ”
 migration-wizard-safari-instructions-folder = เลือกโฟลเดอร์ Safari จากในรายการ แล้วเลือก “เปิด”

@@ -23,14 +23,21 @@ firefoxview-tabpickup-progress-label = { $percentValue } % dokónčene
 firefoxview-tabpickup-step-signin-header = Přeńdźće bjezposrědnje mjez gratami
 firefoxview-tabpickup-step-signin-description = Zo byšće tu rajtarki swojeho šmóratka dóstał, přizjewće so najprjedy abo załožće konto.
 firefoxview-tabpickup-step-signin-primarybutton = Dale
+firefoxview-syncedtabs-signin-header = Wobstarajće sej rajtarki wot wšudźe
+firefoxview-syncedtabs-signin-primarybutton = Přizjewić abo registrować
 firefoxview-tabpickup-adddevice-header = Synchronizujće { -brand-product-name } na swojim telefonje abo tableće
 firefoxview-tabpickup-adddevice-description = Sćehńće { -brand-product-name } za mobilne graty a přizjewće so tam.
 firefoxview-tabpickup-adddevice-learn-how = Zhońće kak
 firefoxview-tabpickup-adddevice-primarybutton = { -brand-product-name } za mobilny grat wobstarać
+firefoxview-syncedtabs-adddevice-header = Přizjewće so pola { -brand-product-name } na swojich druhich gratach
+firefoxview-syncedtabs-adddevice-primarybutton = Wupruwujće { -brand-product-name } za mobilny grat
 firefoxview-tabpickup-synctabs-header = Synchronizaciju rajtarkow zmóžnić
 firefoxview-tabpickup-synctabs-description = { -brand-short-name } dowolić, rajtarki mjez gratami dźělić.
 firefoxview-tabpickup-synctabs-learn-how = Zhońće kak
 firefoxview-tabpickup-synctabs-primarybutton = Wočinjene rajtarki synchronizować
+firefoxview-syncedtabs-synctabs-header = Aktualizujće swoje synchronizaciske nastajenja
+firefoxview-syncedtabs-synctabs-description = Zo byšće rajtarki z druhich gratow widźał, dyrbiće swoje wočinjene rajtarki synchronizować.
+firefoxview-syncedtabs-synctabs-checkbox = Synchronizaciju wočinjenych rajtarkow dowolić
 firefoxview-tabpickup-fxa-admin-disabled-header = Waša organizacija je synchronizaciju znjemóžniła
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } njemóže rajtarki mjez gratami synchronizować, dokelž waš administrator je synchronizowanje znjemóžnił.
 firefoxview-tabpickup-network-offline-header = Přepruwujće swój internetny zwisk
@@ -46,6 +53,7 @@ firefoxview-tabpickup-password-locked-header = Zapodajće swoje hłowne hesło, 
 firefoxview-tabpickup-password-locked-description = Za přistup k swojim rajtarkam dyrbiće hłowne hesło za { -brand-short-name } zapodać.
 firefoxview-tabpickup-password-locked-link = Dalše informacije
 firefoxview-tabpickup-password-locked-primarybutton = Hłowne hesło zapodać
+firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">Dalše informacije</a>
 firefoxview-tabpickup-signed-out-header = Přizjewće so, zo byšće zaso zwjazał
 firefoxview-tabpickup-signed-out-description = Zo byšće so zaso zwjazował a přistup k swojim rajtarkam měł, přizjewće so pola swojeho { -fxaccount-brand-name }.
 firefoxview-tabpickup-signed-out-primarybutton = Přizjewić
@@ -59,6 +67,7 @@ firefoxview-closed-tabs-title = Njedawno začinjene
 firefoxview-closed-tabs-description2 = Wočińće strony znowa, kotrež sće w tutym woknje začinił.
 firefoxview-closed-tabs-placeholder-header = Žane runje začinjene rajtarki
 firefoxview-closed-tabs-placeholder-body = Hdyž w tutym woknje rajtark začinjeće, móžeće jón wottud wuwołać.
+firefoxview-closed-tabs-placeholder-body2 = Hdyž rajtark začinjeće, móžeće jón wottud wuwołać.
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 firefoxview-closed-tabs-dismiss-tab =
@@ -83,12 +92,16 @@ firefoxview-collapse-button-hide =
     .title = Lisćinu schować
 firefoxview-overview-nav = Njedawno wopytane
     .title = Njedawno wopytane
+firefoxview-overview-header = Njedawno wopytane
+    .title = Njedawno wopytane
 
 ## History in this context refers to browser history
 
 firefoxview-history-nav = Historija
     .title = Historija
 firefoxview-history-header = Historija
+firefoxview-history-context-delete = Z historije zhašeć
+    .accesskey = Z
 
 ## Open Tabs in this context refers to all open tabs in the browser
 
@@ -110,7 +123,7 @@ firefoxview-synced-tabs-header = Rajtarki z druhich gratow
 
 ##
 
-# Used for a link in collapsible cards, in the 'Recent browsing' page of Firefox View
+# Used for a link in collapsible cards, in the ’Recent browsing’ page of Firefox View
 firefoxview-view-all-link = Wšě pokazać
 # Variables:
 #   $winID (Number) - The index of the owner window for this set of tabs
@@ -124,3 +137,55 @@ firefoxview-opentabs-focus-tab =
     .title = K tutomu rajtarkej přeńć
 firefoxview-show-more = Wjace pokazać
 firefoxview-show-less = Mjenje pokazać
+firefoxview-sort-history-by-date-label = Po datumje sortěrować
+firefoxview-sort-history-by-site-label = Po sydle sortěrować
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-history-date-today = Dźensa – { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-yesterday = Wčera – { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+firefoxview-history-site-localhost = (lokalne dataje)
+
+##
+
+firefoxview-show-all-history = Wšu historiju pokazać
+firefoxview-view-more-browsing-history = Dalšu přehladowansku historiju pokazać
+
+## Message displayed in Firefox View when the user has no history data
+
+firefoxview-history-empty-header = Wróćće so tam, hdźež sće był
+
+##
+
+# Button text for choosing a browser within the ’Import history from another browser’ banner
+firefoxview-choose-browser-button = Wubjerće wobhladowak
+    .title = Wubjerće wobhladowak
+
+## Message displayed in Firefox View when the user has chosen to never remember History
+
+firefoxview-dont-remember-history-empty-header = Njeje ničo, zo hodźi so pokazać
+
+##
+
+# This label is read by screen readers when focusing the close button for the "Import history from another browser" banner in Firefox View
+firefoxview-import-history-close-button =
+    .aria-label = Začinić
+    .title = Začinić
+
+## Text displayed in a dismissable banner to import bookmarks/history from another browser
+
+firefoxview-import-history-header = Historiju z druheho wobhladowaka importować
+
+## Message displayed in Firefox View when the user has no recently closed tabs data
+
+firefoxview-recentlyclosed-empty-header = Rajtark je so přezahe začinił?
+firefoxview-recentlyclosed-empty-description-two = Zo byšće starše rajtarki namakał, hladajće do <a data-l10n-name="history-url">přehladowanskeje historije</a>.
+
+##
+

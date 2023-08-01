@@ -5,39 +5,6 @@
 
 ## The main browser window's title
 
-# These are the default window titles everywhere except macOS. The first two
-# attributes are used when the web content opened has no title:
-#
-# default - "Mozilla Firefox"
-# private - "Mozilla Firefox (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } (Súkromné prehliadanie)
-    .data-content-title-default = { $content-title } — { -brand-full-name }
-    .data-content-title-private = { $content-title } — { -brand-full-name } (Súkromné prehliadanie)
-# These are the default window titles on macOS. The first two are for use when
-# there is no content title:
-#
-# "default" - "Mozilla Firefox"
-# "private" - "Mozilla Firefox — (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Do not use the brand name in the last two attributes, as we do on non-macOS.
-#
-# Also note the other subtle difference here: we use a `-` to separate the
-# brand name from `(Private Browsing)`, which does not happen on other OSes.
-#
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window-mac =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } — (Súkromné prehliadanie)
-    .data-content-title-default = { $content-title }
-    .data-content-title-private = { $content-title } — (Súkromné prehliadanie)
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -114,16 +81,12 @@ urlbar-xr-notification-anchor =
     .tooltiptext = Otvoriť panel povolení pre virtuálnu realitu
 urlbar-storage-access-anchor =
     .tooltiptext = Otvorí nastavenia prístupu k informáciám o vašom prehliadaní
-urlbar-translate-notification-anchor =
-    .tooltiptext = Preložiť túto stránku
 urlbar-web-rtc-share-screen-notification-anchor =
     .tooltiptext = Spravovať zdieľanie vašich okien alebo obrazovky so stránkou
 urlbar-indexed-db-notification-anchor =
     .tooltiptext = Otvoriť panel správ pre offline úložisko
 urlbar-password-notification-anchor =
     .tooltiptext = Otvoriť panel správ pre uloženie hesla
-urlbar-translated-notification-anchor =
-    .tooltiptext = Spravovať preklad stránky
 urlbar-plugins-notification-anchor =
     .tooltiptext = Spravovať používanie zásuvných modulov
 urlbar-web-rtc-share-devices-notification-anchor =
@@ -218,10 +181,6 @@ urlbar-star-add-bookmark =
 
 ## Page Action Context Menu
 
-page-action-manage-extension =
-    .label = Spravovať rozšírenie…
-page-action-remove-extension =
-    .label = Odstrániť rozšírenie
 page-action-manage-extension2 =
     .label = Spravovať rozšírenie…
     .accesskey = S
@@ -399,6 +358,7 @@ identity-weak-encryption = Táto stránka používa slabé šifrovanie.
 identity-insecure-login-forms = Prihlasovacie údaje zadané na tejto stránke by mohli byť ohrozené.
 identity-https-only-connection-upgraded = (zmenené na HTTPS)
 identity-https-only-label = Režim "Len HTTPS"
+identity-https-only-label2 = Pre túto stránku automaticky používať zabezpečené pripojenie
 identity-https-only-dropdown-on =
     .label = Zapnutý
 identity-https-only-dropdown-off =
@@ -407,6 +367,8 @@ identity-https-only-dropdown-off-temporarily =
     .label = Dočasne vypnutý
 identity-https-only-info-turn-on2 = Ak chcete, aby prehliadač { -brand-short-name } zmenil pripojenie na zabezpečené kedykoľvek je to možné, zapnite pre tento server režim "Len HTTPS".
 identity-https-only-info-turn-off2 = Ak sa zdá byť stránka nefunkčná, možno budete musieť vypnúť režim "Len HTTPS" a opätovne načítať stránku pomocou nezabezpečeného protokolu HTTP.
+identity-https-only-info-turn-on3 = Ak chcete, aby { -brand-short-name } zmenil pripojenie na zabezpečené kedykoľvek je to možné, zapnite pre túto stránku aktualizáciu na HTTPS.
+identity-https-only-info-turn-off3 = Ak sa stránka zdá nefunkčná, možno budete musieť pre túto stránku vypnúť aktualizáciu, aby sa mohla načítať pomocou nezabezpečeného protokolu HTTP.
 identity-https-only-info-no-upgrade = Nepodarilo sa zmeniť pripojenie z protokolu HTTP.
 identity-permissions-storage-access-header = Cookies tretích strán
 identity-permissions-storage-access-hint = Tieto weby môžu používať cookies tretích strán a počas návštevy tejto stránky pristupovať k údajom z nej.
@@ -417,7 +379,6 @@ identity-clear-site-data =
 identity-connection-not-secure-security-view = Pripojenie k tejto stránke nie je zabezpečené.
 identity-connection-verified = Pripojenie k tejto stránke je zabezpečené.
 identity-ev-owner-label = Certifikát bol vydaný pre:
-identity-description-custom-root = Mozilla tohto vydavateľa certifikátov nepozná. Mohol byť pridaný operačným systémom alebo správcom vášho počítača. <label data-l10n-name="link">Ďalšie informácie</label>
 identity-description-custom-root2 = Mozilla tohto vydavateľa certifikátov nepozná. Mohol byť pridaný operačným systémom alebo správcom vášho počítača.
 identity-remove-cert-exception =
     .label = Odstrániť výnimku
@@ -426,17 +387,12 @@ identity-description-insecure = Pripojenie k tejto stránke nie je súkromné. Z
 identity-description-insecure-login-forms = Prihlasovacie údaje zadané na tejto stránke nie sú chránené a môžu byť zneužité.
 identity-description-weak-cipher-intro = Pripojenie k tejto webovej stránke používa slabé zabezpečenie a nie je súkromné.
 identity-description-weak-cipher-risk = Iní ľudia môžu zobraziť vaše údaje alebo zmeniť správanie stránky.
-identity-description-active-blocked = { -brand-short-name } zablokoval nezabezpečené časti tejto stránky. <label data-l10n-name="link">Ďalšie informácie</label>
 identity-description-active-blocked2 = { -brand-short-name } zablokoval nezabezpečené časti tejto stránky.
 identity-description-passive-loaded = Vaše pripojenie nie je súkromné a informácie, ktoré zadáte na stránke, môžu byť viditeľné pre iných ľudí.
-identity-description-passive-loaded-insecure = Táto stránka obsahuje súčasti, ktoré nie sú bezpečné (ako napr. obrázky). <label data-l10n-name="link">Ďalšie informácie</label>
-identity-description-passive-loaded-mixed = Hoci { -brand-short-name } zablokoval niektoré súčasti, stále je na stránke dostupný obsah, ktorý nie je bezpečný (ako napr. obrázky). <label data-l10n-name="link">Ďalšie informácie</label>
 identity-description-passive-loaded-insecure2 = Táto stránka obsahuje súčasti, ktoré nie sú bezpečné (ako napr. obrázky).
 identity-description-passive-loaded-mixed2 = Hoci { -brand-short-name } zablokoval niektoré súčasti, stále je na stránke dostupný obsah, ktorý nie je bezpečný (ako napr. obrázky).
 identity-description-active-loaded = Táto stránka obsahuje súčasti, ktoré nie sú bezpečné (ako napr. skripty) a vaše pripojenie k nej nie je súkromné.
 identity-description-active-loaded-insecure = Informácie zadané na tejto stránke (ako heslá, správy, informácie o platobných kartách, atď.) môžu byť viditeľné pre iných ľudí.
-identity-learn-more =
-    .value = Ďalšie informácie
 identity-disable-mixed-content-blocking =
     .label = Zakázať ochranu
     .accesskey = Z
@@ -519,13 +475,6 @@ popup-select-window-or-screen =
     .label = Okno alebo obrazovka:
     .accesskey = O
 popup-all-windows-shared = Všetky okná viditeľné na vašej obrazovke budú zdieľané.
-popup-screen-sharing-block =
-    .label = Zakázať
-    .accesskey = Z
-popup-screen-sharing-always-block =
-    .label = Vždy zakázať
-    .accesskey = V
-popup-mute-notifications-checkbox = Počas zdieľania stlmiť upozornenia na webe
 
 ## WebRTC window or screen share tab switch warning
 
@@ -538,7 +487,6 @@ sharing-warning-disable-for-session =
 
 ## DevTools F12 popup
 
-enable-devtools-popup-description = Ak chcete použiť skratku F12, najprv otvorte DevTools prostredníctvom ponuky Webový vývojár.
 enable-devtools-popup-description2 = Ak chcete použiť skratku F12, najprv otvorte Nástroje pre vývojárov webu cez ponuku Nástroje prehliadača.
 
 ## URL Bar
@@ -711,19 +659,6 @@ fullscreen-exit-mac-button = Ukončiť režim celej obrazovky (esc)
 pointerlock-warning-domain = <span data-l10n-name="domain">{ $domain }</span> má kontrolu nad vaším kurzorom. Ovládanie kurzora prevezmete stlačením klávesu Esc.
 pointerlock-warning-no-domain = Tento dokument má kontrolu nad vaším kurzorom. Ovládanie kurzora prevezmete stlačením klávesu Esc.
 
-## Subframe crash notification
-
-crashed-subframe-message = <strong>Časť tejto stránky zlyhala.</strong> Ak chcete, aby sa tvorcovia prehliadača { -brand-product-name } dozvedeli o tomto probléme a tento mohol byť rýchlejšie vyriešený, prosím, odošlite hlásenie.
-# The string for crashed-subframe-title.title should match crashed-subframe-message,
-# but without any markup.
-crashed-subframe-title =
-    .title = Časť tejto stránky zlyhala. Ak chcete, aby sa tvorcovia prehliadača { -brand-product-name } dozvedeli o tomto probléme a tento mohol byť rýchlejšie vyriešený, prosím, odošlite hlásenie.
-crashed-subframe-learnmore-link =
-    .value = Ďalšie informácie
-crashed-subframe-submit =
-    .label = Odoslať hlásenie
-    .accesskey = h
-
 ## Bookmarks panels, menus and toolbar
 
 bookmarks-manage-bookmarks =
@@ -775,8 +710,6 @@ bookmarks-search =
     .label = Hľadať v záložkách
 bookmarks-tools =
     .label = Nástroje pre prácu so záložkami
-bookmarks-bookmark-edit-panel =
-    .label = Upraviť túto záložku
 bookmarks-subview-edit-bookmark =
     .label = Upraviť túto záložku…
 # The aria-label is a spoken label that should not include the word "toolbar" or
@@ -792,9 +725,6 @@ bookmarks-toolbar-placeholder =
     .title = Položky panela záložiek
 bookmarks-toolbar-placeholder-button =
     .label = Položky panela záložiek
-# "Bookmark" is a verb, as in "Add current tab to bookmarks".
-bookmarks-current-tab =
-    .label = Pridať túto kartu medzi záložky
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-subview-bookmark-tab =
     .label = Pridať túto kartu medzi záložky…
@@ -820,11 +750,6 @@ repair-text-encoding-button =
 
 ## Customize Toolbar Buttons
 
-# Variables:
-#  $shortcut (String): keyboard shortcut to open the add-ons manager
-toolbar-addons-themes-button =
-    .label = Doplnky a témy
-    .tooltiptext = Správa doplnkov a tém ({ $shortcut })
 # Variables:
 #  $shortcut (String): keyboard shortcut to open settings (only on macOS)
 toolbar-settings-button =
@@ -874,13 +799,6 @@ eme-notifications-drm-content-playing-dismiss-accesskey = Z
 
 panel-save-update-username = Používateľské meno
 panel-save-update-password = Heslo
-
-## Add-on removal warning
-
-# Variables:
-#  $name (String): The name of the addon that will be removed.
-addon-removal-title = Odstrániť { $name }?
-addon-removal-abuse-report-checkbox = Nahlásiť toto rozšírenie spoločnosti { -vendor-short-name }
 
 ##
 
@@ -949,8 +867,6 @@ navbar-library =
     .tooltiptext = Zobrazí históriu, uložené záložky a ďalšie
 navbar-search =
     .title = Vyhľadávanie
-navbar-accessibility-indicator =
-    .tooltiptext = Funkcie pre zjednodušenie ovládania povolené
 # Name for the tabs toolbar as spoken by screen readers. The word
 # "toolbar" is appended automatically and should not be included in
 # in the string
@@ -1010,15 +926,6 @@ refresh-blocked-allow =
     .accesskey = v
 
 ## Firefox Relay integration
-
-firefox-relay-offer-why-relay = Služba { -relay-brand-name } maskuje vašu skutočnú e-mailovú adresu, aby vás chránila pred narušením ochrany údajov a nevyžiadanou poštou.
-firefox-relay-offer-how-we-integrate = Ak budete pokračovať, môžete generovať nové e-mailové masky { -relay-brand-short-name } priamo zo Správcu hesiel svojho { -brand-shorter-name(case: "gen") }.
-# Variables:
-#  $sitename (String): name of the site where user enters their Relay mask
-#  $useremail (String): user email that will receive messages
-firefox-relay-offer-what-relay-does = Všetky e-maily od používateľa <strong>{ $sitename }</strong> prepošleme na adresu <strong>{ $useremail }</strong>.
-
-## Popup Notification
 
 firefox-relay-offer-why-to-use-relay = Naše bezpečné, ľahko použiteľné masky chránia vašu identitu a zabraňujú nevyžiadanej pošte tým, že skryjú vašu e-mailovú adresu.
 # Variables:

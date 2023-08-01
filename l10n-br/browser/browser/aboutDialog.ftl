@@ -12,8 +12,6 @@ update-updateButton =
     .label = Adloc’hit evit hizivaat { -brand-shorter-name }
     .accesskey = A
 update-checkingForUpdates = O klask hizivadennoù…
-update-downloading = <img data-l10n-name="icon"/>O pellgargañ an hizivadenn — <label data-l10n-name="download-status"/>
-update-downloading-message = O pellgargañ an hizivadenn —<label data-l10n-name="download-status"/>
 
 ## Variables:
 ##   $transfer (string) - Transfer progress.
@@ -28,9 +26,8 @@ update-failed = C’hwitadenn war an hizivaat. <label data-l10n-name="failed-lin
 update-failed-main = C’hwitadenn war an hizivaat. <a data-l10n-name="failed-link-main">Pellgargañ an handelv diwezhañ</a>
 update-adminDisabled = Hizivadennoù diweredekaet gant hoc’h ardead reizhiad
 update-noUpdatesFound = Hizivaet eo bet { -brand-short-name }
+aboutdialog-update-checking-failed = C’hwitet war wiriañ an hizivadennoù.
 update-otherInstanceHandlingUpdates = Emañ { -brand-short-name } o vezañ hizivaet gant un eriol all
-update-manual = Hizivadennoù hegerz e <label data-l10n-name="manual-link"/>
-aboutdialog-update-manual = Hizivadennoù hegerz e <a data-l10n-name="manual-link"/>
 
 ## Variables:
 ##   $displayUrl (String): URL to page with download instructions. Example: www.mozilla.org/firefox/nightly/
@@ -39,7 +36,7 @@ aboutdialog-update-manual-with-link = Hizivadennoù hegerz e <label data-l10n-na
 settings-update-manual-with-link = Hizivadennoù hegerz e <a data-l10n-name="manual-link">{ $displayUrl }</a>
 update-unsupported = Ne c’hellit ket arloañ hizivadennoù ouzhpenn war ho reizhiad. <label data-l10n-name="unsupported-link">Gouzout hiroc’h</label>
 update-restarting = Oc’h adloc’hañ…
-channel-description = Oc’h arverañ ar sanell hizivaat <label data-l10n-name="current-channel"></label> emaoc’h bremañ.
+update-internal-error2 = N’haller ket gwiriañ hizivadennoù abalamour d'ur fazi diabarzh. Kavet e vezont aze: <label data-l10n-name="manual-link">{ $displayUrl }</label>
 
 ##
 

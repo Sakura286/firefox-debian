@@ -5,6 +5,17 @@
 # The button for "Firefox Translations" in the url bar.
 urlbar-translations-button =
     .tooltiptext = Omset denne sida
+# If your language requires declining the language name, a possible solution
+# is to adapt the structure of the phrase, or use a support noun, e.g.
+# `Page translated from: { $fromLanguage }. Current target language: { $toLanguage }`
+#
+# Variables:
+#   $fromLanguage (string) - The original language of the document.
+#   $toLanguage (string) - The target language of the translation.
+urlbar-translations-button-translated =
+    .tooltiptext = Side omesett frå { $fromLanguage } til { $toLanguage }
+urlbar-translations-button-loading =
+    .tooltiptext = Omsetjing i framdrift
 translations-panel-settings-button =
     .aria-label = Handsam omsettingsinnstillingar
 # Text displayed on a language dropdown when the language is in beta
@@ -106,6 +117,7 @@ translations-manage-language-delete-button =
     .label = Slett
     .accesskey = S
 translations-manage-error-download = Klarte ikkje å laste ned språkfilene. Prøv på nytt.
+translations-manage-error-delete = Det oppstod ein feil ved sletting av språkfilene. Prøv på nytt.
 translations-settings-title =
     .title = Omsetjingsinnstillingar
     .style = min-width: 36em

@@ -5,39 +5,6 @@
 
 ## The main browser window's title
 
-# These are the default window titles everywhere except macOS. The first two
-# attributes are used when the web content opened has no title:
-#
-# default - "Mozilla Firefox"
-# private - "Mozilla Firefox (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } (Приватный режим)
-    .data-content-title-default = { $content-title } — { -brand-full-name }
-    .data-content-title-private = { $content-title } — { -brand-full-name } (Приватный режим)
-# These are the default window titles on macOS. The first two are for use when
-# there is no content title:
-#
-# "default" - "Mozilla Firefox"
-# "private" - "Mozilla Firefox — (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Do not use the brand name in the last two attributes, as we do on non-macOS.
-#
-# Also note the other subtle difference here: we use a `-` to separate the
-# brand name from `(Private Browsing)`, which does not happen on other OSes.
-#
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window-mac =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } — (Приватный режим)
-    .data-content-title-default = { $content-title }
-    .data-content-title-private = { $content-title } — (Приватный режим)
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -114,16 +81,12 @@ urlbar-xr-notification-anchor =
     .tooltiptext = Открыть панель разрешений виртуальной реальности
 urlbar-storage-access-anchor =
     .tooltiptext = Открыть панель разрешений при веб-сёрфинге
-urlbar-translate-notification-anchor =
-    .tooltiptext = Перевод этой страницы
 urlbar-web-rtc-share-screen-notification-anchor =
     .tooltiptext = Управление доступом сайта к вашим окнам или экрану
 urlbar-indexed-db-notification-anchor =
     .tooltiptext = Открыть панель сообщения об автономном хранилище
 urlbar-password-notification-anchor =
     .tooltiptext = Открыть панель запроса на сохранение пароля
-urlbar-translated-notification-anchor =
-    .tooltiptext = Управление переводом страницы
 urlbar-plugins-notification-anchor =
     .tooltiptext = Управление запуском плагина
 urlbar-web-rtc-share-devices-notification-anchor =
@@ -218,10 +181,6 @@ urlbar-star-add-bookmark =
 
 ## Page Action Context Menu
 
-page-action-manage-extension =
-    .label = Управление расширением…
-page-action-remove-extension =
-    .label = Удалить расширение
 page-action-manage-extension2 =
     .label = Управление расширением…
     .accesskey = ш
@@ -399,6 +358,7 @@ identity-weak-encryption = Эта страница использует слаб
 identity-insecure-login-forms = Учётные данные, вводимые на этой странице, могут быть скомпрометированы.
 identity-https-only-connection-upgraded = (переключено на HTTPS)
 identity-https-only-label = Режим «Только HTTPS»
+identity-https-only-label2 = Автоматически обновить этот сайт для безопасного соединения
 identity-https-only-dropdown-on =
     .label = Включён
 identity-https-only-dropdown-off =
@@ -407,6 +367,8 @@ identity-https-only-dropdown-off-temporarily =
     .label = Временно отключён
 identity-https-only-info-turn-on2 = Включите для этого сайта Режим «Только HTTPS», если хотите, чтобы { -brand-short-name } по возможности переключался на безопасное соединение.
 identity-https-only-info-turn-off2 = Если страница кажется сломанной, вы можете отключить для этого сайта режим «Только HTTPS», чтобы перезагрузить его с использованием незащищённого HTTP.
+identity-https-only-info-turn-on3 = Включите обновление на HTTPS для этого сайта, если хотите, чтобы { -brand-short-name } обновлял соединение, когда это возможно.
+identity-https-only-info-turn-off3 = Если страница кажется неработающей, вы можете отключить обновления на HTTPS для этого сайта, чтобы перезагрузить его с использованием небезопасного HTTP.
 identity-https-only-info-no-upgrade = Невозможно переключить соединение с HTTP.
 identity-permissions-storage-access-header = Межсайтовые куки
 identity-permissions-storage-access-hint = Следующие стороны могут использовать межсайтовые куки и данные сайта, пока вы находитесь на этом сайте.
@@ -417,7 +379,6 @@ identity-clear-site-data =
 identity-connection-not-secure-security-view = Вы подключились к этому сайту по незащищённому соединению.
 identity-connection-verified = Вы подключились к этому сайту по защищённому соединению.
 identity-ev-owner-label = Сертификат выдан:
-identity-description-custom-root = Mozilla не может распознать этого издателя сертификатов. Возможно, он был добавлен из вашей операционной системы или администратором. <label data-l10n-name="link">Подробнее</label>
 identity-description-custom-root2 = Mozilla не может распознать этого издателя сертификатов. Возможно, он был добавлен из вашей операционной системы или администратором.
 identity-remove-cert-exception =
     .label = Удалить исключение
@@ -426,17 +387,12 @@ identity-description-insecure = Ваше соединение с этим сай
 identity-description-insecure-login-forms = Учётные данные, вводимые вами на этой странице, не защищены и могут быть скомпрометированы.
 identity-description-weak-cipher-intro = Ваше соединение с этим веб-сайтом использует слабое шифрование и не защищено.
 identity-description-weak-cipher-risk = Посторонние лица могут просматривать вашу информацию или изменять поведение веб-сайта.
-identity-description-active-blocked = { -brand-short-name } заблокировал незащищённые части этой страницы. <label data-l10n-name="link">Подробнее</label>
 identity-description-active-blocked2 = { -brand-short-name } заблокировал незащищённые части этой страницы.
 identity-description-passive-loaded = Ваше соединение не является защищённым и информация, вводимая вами на этом сайте, может быть видна посторонним.
-identity-description-passive-loaded-insecure = Этот веб-сайт содержит незащищённое содержимое (такое как изображения). <label data-l10n-name="link">Подробнее</label>
-identity-description-passive-loaded-mixed = Хотя { -brand-short-name } заблокировал некоторое содержимое, на этой странице всё ещё имеется незащищённое содержимое (такое как изображения). <label data-l10n-name="link">Подробнее</label>
 identity-description-passive-loaded-insecure2 = Этот веб-сайт содержит незащищённое содержимое (такое как изображения).
 identity-description-passive-loaded-mixed2 = Хотя { -brand-short-name } заблокировал некоторое содержимое, на этой странице всё ещё имеется незащищённое содержимое (такое как изображения).
 identity-description-active-loaded = Этот веб-сайт содержит незащищённое содержимое (такое как сценарии) и ваше соединение с ним является незащищённым.
 identity-description-active-loaded-insecure = Информация, вводимая вами на этом сайте (например, пароли, сообщения, номера банковских карт и т.д.), может быть видна посторонним.
-identity-learn-more =
-    .value = Подробнее
 identity-disable-mixed-content-blocking =
     .label = Пока отключить защиту
     .accesskey = а
@@ -517,13 +473,6 @@ popup-select-window-or-screen =
     .label = Окно или экран:
     .accesskey = Н
 popup-all-windows-shared = Будет предоставлен доступ ко всем видимым окнам на вашем экране.
-popup-screen-sharing-block =
-    .label = Блокировать
-    .accesskey = л
-popup-screen-sharing-always-block =
-    .label = Всегда блокировать
-    .accesskey = е
-popup-mute-notifications-checkbox = Отключить уведомления веб-сайтов при предоставлении доступа
 
 ## WebRTC window or screen share tab switch warning
 
@@ -536,7 +485,6 @@ sharing-warning-disable-for-session =
 
 ## DevTools F12 popup
 
-enable-devtools-popup-description = Чтобы использовать клавишу F12, сначала откройте Инструменты разработчика через меню Веб-разработка.
 enable-devtools-popup-description2 = Чтобы использовать горячую клавишу F12, сначала откройте «Инструменты разработчика» в меню «Инструменты браузера».
 
 ## URL Bar
@@ -709,19 +657,6 @@ fullscreen-exit-mac-button = Выйти из полноэкранного реж
 pointerlock-warning-domain = <span data-l10n-name="domain">{ $domain }</span> контролирует ваш курсор. Нажмите Esc, чтобы вернуть себе контроль.
 pointerlock-warning-no-domain = Этот документ контролирует ваш курсор. Нажмите Esc, чтобы вернуть себе контроль.
 
-## Subframe crash notification
-
-crashed-subframe-message = <strong>В части этой страницы произошёл сбой.</strong> Чтобы сообщить { -brand-product-name } об этой проблеме и ускорить её исправление, отправьте сообщение.
-# The string for crashed-subframe-title.title should match crashed-subframe-message,
-# but without any markup.
-crashed-subframe-title =
-    .title = В части этой страницы произошёл сбой. Чтобы сообщить { -brand-product-name } об этой проблеме и ускорить её исправление, отправьте сообщение.
-crashed-subframe-learnmore-link =
-    .value = Узнать больше
-crashed-subframe-submit =
-    .label = Отправить сообщение
-    .accesskey = п
-
 ## Bookmarks panels, menus and toolbar
 
 bookmarks-manage-bookmarks =
@@ -773,8 +708,6 @@ bookmarks-search =
     .label = Поиск закладок
 bookmarks-tools =
     .label = Инструменты закладок
-bookmarks-bookmark-edit-panel =
-    .label = Редактировать эту закладку
 bookmarks-subview-edit-bookmark =
     .label = Изменить эту закладку…
 # The aria-label is a spoken label that should not include the word "toolbar" or
@@ -790,9 +723,6 @@ bookmarks-toolbar-placeholder =
     .title = Элементы панели закладок
 bookmarks-toolbar-placeholder-button =
     .label = Элементы панели закладок
-# "Bookmark" is a verb, as in "Add current tab to bookmarks".
-bookmarks-current-tab =
-    .label = Добавить текущую вкладку в закладки
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-subview-bookmark-tab =
     .label = Добавить текущую вкладку в закладки…
@@ -818,11 +748,6 @@ repair-text-encoding-button =
 
 ## Customize Toolbar Buttons
 
-# Variables:
-#  $shortcut (String): keyboard shortcut to open the add-ons manager
-toolbar-addons-themes-button =
-    .label = Дополнения и темы
-    .tooltiptext = Управляйте своими дополнениями и темами ({ $shortcut })
 # Variables:
 #  $shortcut (String): keyboard shortcut to open settings (only on macOS)
 toolbar-settings-button =
@@ -872,13 +797,6 @@ eme-notifications-drm-content-playing-dismiss-accesskey = к
 
 panel-save-update-username = Имя пользователя
 panel-save-update-password = Пароль
-
-## Add-on removal warning
-
-# Variables:
-#  $name (String): The name of the addon that will be removed.
-addon-removal-title = Удалить { $name }?
-addon-removal-abuse-report-checkbox = Пожаловаться на это расширение в { -vendor-short-name }
 
 ##
 
@@ -947,8 +865,6 @@ navbar-library =
     .tooltiptext = Просмотр истории, сохранённых закладок и многого другого
 navbar-search =
     .title = Поиск
-navbar-accessibility-indicator =
-    .tooltiptext = Поддержка доступности включена
 # Name for the tabs toolbar as spoken by screen readers. The word
 # "toolbar" is appended automatically and should not be included in
 # in the string
@@ -1008,15 +924,6 @@ refresh-blocked-allow =
     .accesskey = Р
 
 ## Firefox Relay integration
-
-firefox-relay-offer-why-relay = { -relay-brand-name } маскирует ваш настоящий адрес электронной почты, чтобы защитить вас от утечек данных и спама.
-firefox-relay-offer-how-we-integrate = Продолжив, вы сможете генерировать новые псевдонимы электронной почты { -relay-brand-short-name } напрямую из вашего менеджера паролей { -brand-shorter-name }.
-# Variables:
-#  $sitename (String): name of the site where user enters their Relay mask
-#  $useremail (String): user email that will receive messages
-firefox-relay-offer-what-relay-does = Мы будем пересылать все электронные письма с <strong>{ $sitename }</strong> на <strong>{ $useremail }</strong>
-
-## Popup Notification
 
 firefox-relay-offer-why-to-use-relay = Наши безопасные и простые в использовании псевдонимы защищают вашу личность и предотвращают спам, скрывая ваш адрес электронной почты.
 # Variables:

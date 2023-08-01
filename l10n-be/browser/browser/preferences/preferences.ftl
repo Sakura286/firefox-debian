@@ -71,17 +71,6 @@ restart-later = Перазапусціць пазней
 ## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
 ##
 ## Variables:
-##   $name (String): name of the extension
-
-
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
@@ -208,25 +197,15 @@ containers-remove-cancel-button = Не выдаляць гэты кантэйн�
 language-and-appearance-header = Мова і выгляд
 preferences-web-appearance-header = Выгляд вэб-сайтаў
 preferences-web-appearance-description = Некаторыя вэб-сайты адаптуюць сваю колеравую схему ў залежнасці ад вашых пераваг. Выберыце, якую колеравую схему вы хочаце выкарыстоўваць для гэтых сайтаў.
-preferences-web-appearance-choice-browser = Тэма { -brand-short-name }
-preferences-web-appearance-choice-system = Сістэмная тэма
 preferences-web-appearance-choice-auto = Аўтаматычная
 preferences-web-appearance-choice-light = Светлая
 preferences-web-appearance-choice-dark = Цёмная
-preferences-web-appearance-choice-tooltip-browser =
-    .title = Адпавядаць наладам тэмы { -brand-short-name } для фону і змесціва сайтаў.
-preferences-web-appearance-choice-tooltip-system =
-    .title = Адпавядаць сістэмным наладам для фону і змесціва сайтаў.
 preferences-web-appearance-choice-tooltip-auto =
     .title = Аўтаматычна змяняць фон і змесціва вэб-сайтаў у залежнасці ад налад сістэмы і тэмы { -brand-short-name }.
 preferences-web-appearance-choice-tooltip-light =
     .title = Выкарыстоўваць светлы выгляд для фону і змесціва сайтаў.
 preferences-web-appearance-choice-tooltip-dark =
     .title = Выкарыстоўваць цёмны выгляд для фону і змесціва сайтаў.
-preferences-web-appearance-choice-input-browser =
-    .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
-preferences-web-appearance-choice-input-system =
-    .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
 preferences-web-appearance-choice-input-auto =
     .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
@@ -481,6 +460,9 @@ browsing-use-onscreen-keyboard =
 browsing-use-cursor-navigation =
     .label = Заўсёды ўжываць клавішы-стрэлкі для перамяшчэння ў старонках
     .accesskey = с
+browsing-use-full-keyboard-navigation =
+    .label = Выкарыстоўваць клавішу табуляцыі для пераносу фокуса паміж элементамі кіравання формы і спасылкамі
+    .accesskey = е
 browsing-search-on-start-typing =
     .label = Шукаць тэкст, калі вы пачынаеце набор
     .accesskey = ч
@@ -521,10 +503,6 @@ home-newtabs-mode-label = Новыя карткі
 home-restore-defaults =
     .label = Аднавіць прадвызначэнні
     .accesskey = А
-# "Firefox" should be treated as a brand and kept in English,
-# while "Home" and "(Default)" can be localized.
-home-mode-choice-default =
-    .label = Хатняя Firefox (прадвызначана)
 home-mode-choice-default-fx =
     .label = { -firefox-home-brand-name } (тыповая)
 home-mode-choice-custom =
@@ -550,8 +528,6 @@ choose-bookmark =
 
 ## Home Section - Firefox Home Content Customization
 
-home-prefs-content-header = Хатні экран Firefox
-home-prefs-content-description = Выберыце пажаданае змесціва для хатняга экрана Firefox.
 home-prefs-content-header2 = Змесціва { -firefox-home-brand-name }
 home-prefs-content-description2 = Выберыце пажаданае змесціва для свайго экрана { -firefox-home-brand-name }.
 home-prefs-search-header =
@@ -561,10 +537,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Сайты, якія вы захоўваеце або наведваеце
 home-prefs-shortcuts-by-option-sponsored =
     .label = Спонсарскія цэтлікі
-
-## Variables:
-##  $provider (String): Name of the corresponding content provider, e.g "Pocket".
-
 
 ## Variables:
 ##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
@@ -685,10 +657,6 @@ containers-settings-button =
 containers-remove-button =
     .label = Выдаліць
 
-## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
-## more discrete ("signed in" no longer means "and sync is connected").
-
-
 ## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
@@ -706,9 +674,6 @@ sync-signedout-account-signin3 =
 # They can be moved within the sentence as needed to adapt
 # to your language, but should not be changed or translated.
 sync-mobile-promo = Сцягніце Firefox для <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> або <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a>, каб сінхранізавацца са сваёй мабільнай прыладай.
-
-## Firefox Account - Signed in
-
 
 ## Firefox account - Signed in
 
@@ -758,7 +723,6 @@ prefs-syncing-button =
 
 ## The list of things currently syncing.
 
-sync-currently-syncing-heading = Вы зараз сінхранізуеце гэтыя элементы:
 sync-syncing-across-devices-heading = Вы сінхранізуеце гэтыя рэчы на ўсіх сваіх падлучаных прыладах:
 sync-currently-syncing-bookmarks = Закладкі
 sync-currently-syncing-history = Гісторыю
@@ -774,13 +738,6 @@ sync-change-options =
 
 ## The "Choose what to sync" dialog.
 
-sync-choose-what-to-sync-dialog =
-    .title = Выберыце, што сінхранізаваць
-    .style = width: 36em; min-height: 35em;
-    .buttonlabelaccept = Захаваць змены
-    .buttonaccesskeyaccept = ы
-    .buttonlabelextra2 = Адлучыць…
-    .buttonaccesskeyextra2 = А
 sync-choose-what-to-sync-dialog3 =
     .title = Выберыце, што сінхранізаваць
     .style = min-width: 36em;
@@ -867,8 +824,6 @@ forms-breach-alerts =
     .label = Паказваць апавяшчэнні аб паролях для сайтаў, у якіх уцеклі дадзеныя
     .accesskey = і
 forms-breach-alerts-learn-more-link = Падрабязней
-relay-integration =
-    .label = Уключыце { -relay-brand-name } у сваім менеджары пароляў { -brand-short-name }
 preferences-relay-integration-checkbox =
     .label = Прапаноўваць маскі электроннай пошты { -relay-brand-name } для абароны вашага адраса электроннай пошты
 relay-integration-learn-more-link = Падрабязней
@@ -986,8 +941,6 @@ sitedata-option-block-cross-site-cookies =
     .label = Кукі сачэння між сайтамі, ізаляваць іншыя міжсайтавыя кукі
 sitedata-option-block-unvisited =
     .label = Кукі з ненаведаных сайтаў
-sitedata-option-block-all-third-party =
-    .label = Усе кукі трэцяга боку (можа парушыць працу сайтаў)
 sitedata-option-block-all-cross-site-cookies =
     .label = Усе міжсайтавыя кукі (можа парушыць працу сайтаў)
 sitedata-option-block-all =
@@ -1067,7 +1020,6 @@ content-blocking-etp-strict-desc = Больш моцная ахова, але м
 content-blocking-etp-custom-desc = Выберыце, якія трэкеры і скрыпты трэба заблакаваць.
 content-blocking-etp-blocking-desc = { -brand-short-name } блакуе:
 content-blocking-private-windows = Змест з элементамі сачэння ў прыватных вокнах
-content-blocking-cross-site-cookies-in-all-windows = Міжсайтавыя файлы кукі ва ўсіх вокнах (уключна з кукамі асочвання)
 content-blocking-cross-site-cookies-in-all-windows2 = Міжсайтавыя кукі ва ўсіх вокнах
 content-blocking-cross-site-tracking-cookies = Кукі сачэння між сайтамі
 content-blocking-all-cross-site-cookies-private-windows = Міжсайтавыя кукі ў прыватных вокнах
@@ -1076,15 +1028,9 @@ content-blocking-social-media-trackers = Трэкеры сацыяльных с�
 content-blocking-all-cookies = Усе кукі
 content-blocking-unvisited-cookies = Кукі з ненаведаных сайтаў
 content-blocking-all-windows-tracking-content = Элементы сачэння ва ўсіх вокнах
-content-blocking-all-third-party-cookies = Усе кукі трэцяга боку
 content-blocking-all-cross-site-cookies = Усе міжсайтавыя кукі
 content-blocking-cryptominers = Майнеры крыптавалют
 content-blocking-fingerprinters = Збіральнікі лічбавых адбіткаў
-# "Test pilot" is used as a verb. Possible alternatives:
-# "Be the first to try", "Join an early experiment".
-content-blocking-etp-standard-tcp-rollout-checkbox =
-    .label = Выпрабаваць нашу самую магутную за ўвесь час функцыю аховы прыватнасці
-    .accesskey = е
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 

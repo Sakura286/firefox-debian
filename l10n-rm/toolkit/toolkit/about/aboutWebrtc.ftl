@@ -12,21 +12,38 @@ about-webrtc-document-title = WebRTC - Datas internas
 # translated. This string is used as a title for a file save dialog box.
 about-webrtc-save-page-dialog-title = memorisar about:webrtc sut
 
+## These labels are for a disclosure which contains the information for closed PeerConnection sections
+
+about-webrtc-closed-peerconnection-disclosure-show-msg = Mussar las PeerConnections serradas
+about-webrtc-closed-peerconnection-disclosure-hide-msg = Zuppentar las PeerConnections serradas
+
 ## AEC is an abbreviation for Acoustic Echo Cancellation.
 
 about-webrtc-aec-logging-msg-label = Protocollar AEC
 about-webrtc-aec-logging-off-state-label = Cumenzar da protocollar AEC
 about-webrtc-aec-logging-on-state-label = Chalar da protocollar AEC
 about-webrtc-aec-logging-on-state-msg = protocollar AEC è activ (discurra in pèr minutas cun il telefonader e terminescha lura il protocollar)
-# The autorefresh checkbox causes the page to autorefresh its content when checked
-about-webrtc-auto-refresh-label = Actualisar automaticamain
+about-webrtc-aec-logging-toggled-on-state-msg = protocollar AEC è activ (discurra in pèr minutas cun il telefonader e terminescha lura il protocollar)
+# Variables:
+#  $path (String) - The path to which the aec log file is saved.
+about-webrtc-aec-logging-toggled-off-state-msg = Datotecas da protocols registrads sa chattan qua: { $path }
 
 ##
 
+# The autorefresh checkbox causes a stats section to autorefresh its content when checked
+about-webrtc-auto-refresh-label = Actualisar automaticamain
+# Determines the default state of the Auto Refresh check boxes
+about-webrtc-auto-refresh-default-label = Actualisar automaticamain tenor standard
+# A button which forces a refresh of displayed statistics
+about-webrtc-force-refresh-button = Actualisar
 # "PeerConnection" is a proper noun associated with the WebRTC module. "ID" is
 # an abbreviation for Identifier. This string should not normally be translated
 # and is used as a data label.
 about-webrtc-peerconnection-id-label = PeerConnection ID:
+# The number of DataChannels that a PeerConnection has opened
+about-webrtc-data-channels-opened-label = Chanals da datas averts:
+# The number of once open DataChannels that a PeerConnection has closed
+about-webrtc-data-channels-closed-label = Chanals da datas serrads:
 
 ## "SDP" is an abbreviation for Session Description Protocol, an IETF standard.
 ## See http://wikipedia.org/wiki/Session_Description_Protocol
@@ -88,7 +105,12 @@ about-webrtc-log-show-msg = show log
     .title = click to expand this section
 about-webrtc-log-hide-msg = hide log
     .title = click to collapse this section
+about-webrtc-log-section-show-msg = Show log
+    .title = Click to expand this section
+about-webrtc-log-section-hide-msg = Hide log
+    .title = Click to collapse this section
 about-webrtc-copy-report-button = Copiar il rapport
+about-webrtc-copy-report-history-button = Copiar la cronologia dals rapports
 
 ## These are used to display a header for a PeerConnection.
 ## Variables:
@@ -99,6 +121,14 @@ about-webrtc-copy-report-button = Copiar il rapport
 
 about-webrtc-connection-open = [ { $browser-id } | { $id } ] { $url } { $now }
 about-webrtc-connection-closed = [ { $browser-id } | { $id } ] { $url } (closed) { $now }
+
+## These are used to indicate what direction media is flowing.
+## Variables:
+##  $codecs - a list of media codecs
+
+about-webrtc-short-send-receive-direction = Spediziun / recepziun: { $codecs }
+about-webrtc-short-send-direction = Spediziun: { $codecs }
+about-webrtc-short-receive-direction = Recepziun: { $codecs }
 
 ##
 
@@ -111,11 +141,19 @@ about-webrtc-raw-cand-show-msg = mussar ils candidats bruts
     .title = click to expand this section
 about-webrtc-raw-cand-hide-msg = zuppentar ils candidats bruts
     .title = click to collapse this section
+about-webrtc-raw-cand-section-show-msg = Mussar ils candidats bruts
+    .title = Click to expand this section
+about-webrtc-raw-cand-section-hide-msg = Zuppentar ils candidats bruts
+    .title = Click to collapse this section
 about-webrtc-priority = Priority
 about-webrtc-fold-show-msg = show details
     .title = click to expand this section
 about-webrtc-fold-hide-msg = hide details
     .title = click to collapse this section
+about-webrtc-fold-default-show-msg = Show details
+    .title = Click to expand this section
+about-webrtc-fold-default-hide-msg = Hide details
+    .title = Click to collapse this section
 about-webrtc-dropped-frames-label = Maletgs sursiglids:
 about-webrtc-discarded-packets-label = Pachets ignorads:
 about-webrtc-decoder-label = Decoder
@@ -184,6 +222,9 @@ about-webrtc-save-page-msg = memorisà la pagina sut: { $path }
 about-webrtc-debug-mode-off-state-msg = il protocol dal decurs sa chatta qua: { $path }
 about-webrtc-debug-mode-on-state-msg = modus per chattar sbagls activ, protocol dal decurs sut: { $path }
 about-webrtc-aec-logging-off-state-msg = datotecas da protocols registrads sa chattan qua: { $path }
+about-webrtc-save-page-complete-msg = Memorisà la pagina sut: { $path }
+about-webrtc-debug-mode-toggled-off-state-msg = Il protocol dal decurs sa chatta qua: { $path }
+about-webrtc-debug-mode-toggled-on-state-msg = Modus per chattar sbagls activ, protocol dal decurs sut: { $path }
 
 ##
 
@@ -258,6 +299,14 @@ about-webrtc-sdp-set-timestamp = Timestamp { NUMBER($timestamp, useGrouping: "fa
 
 about-webrtc-show-msg-sdp = Mussar il SDP
 about-webrtc-hide-msg-sdp = Zuppentar il SDP
+
+## These are displayed on the button that shows or hides the Media Context information disclosure.
+## The Media Context is the set of preferences and detected capabilities that informs
+## the negotiated CODEC settings.
+
+about-webrtc-media-context-show-msg = Mussar il context da multimedia
+about-webrtc-media-context-hide-msg = Zuppentar il context da multimedia
+about-webrtc-media-context-heading = Context multimedia
 
 ##
 

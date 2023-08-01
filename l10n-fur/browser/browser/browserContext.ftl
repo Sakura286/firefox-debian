@@ -86,38 +86,6 @@ main-context-menu-page-save =
 
 ## Simple menu items
 
-main-context-menu-bookmark-add =
-    .aria-label = Met tai segnelibris cheste pagjine
-    .accesskey = m
-    .tooltiptext = Met un segnelibri a cheste pagjine
-# This menuitem is only visible on macOS
-# Cannot be shown at the same time as main-context-menu-bookmark-edit-mac,
-# so should probably have the same access key if possible.
-main-context-menu-bookmark-add-mac =
-    .label = Met la pagjine tai segnelibris
-    .accesskey = m
-# This menuitem is only visible on macOS
-# Cannot be shown at the same time as main-context-menu-bookmark-add-mac,
-# so should probably have the same access key if possible.
-main-context-menu-bookmark-edit-mac =
-    .label = Modifiche il segnelibri
-    .accesskey = m
-# Variables
-#   $shortcut (String) - A keyboard shortcut for the add bookmark command.
-main-context-menu-bookmark-add-with-shortcut =
-    .aria-label = Met tai segnelibris cheste pagjine
-    .accesskey = m
-    .tooltiptext = Met un segnelibri a cheste pagjine ({ $shortcut })
-main-context-menu-bookmark-change =
-    .aria-label = Modifiche chest segnelibri
-    .accesskey = m
-    .tooltiptext = Modifiche chest segnelibri
-# Variables
-#   $shortcut (String) - A keyboard shortcut for the edit bookmark command.
-main-context-menu-bookmark-change-with-shortcut =
-    .aria-label = Modifiche chest segnelibri
-    .accesskey = m
-    .tooltiptext = Modifiche chest segnelibri ({ $shortcut })
 main-context-menu-bookmark-page =
     .aria-label = Zonte pagjine tai segnelibris…
     .accesskey = Z
@@ -165,9 +133,6 @@ main-context-menu-open-link-new-window =
 main-context-menu-open-link-new-private-window =
     .label = Vierç colegament intun gnûf barcon privât
     .accesskey = p
-main-context-menu-bookmark-link =
-    .label = Zonte colegament ai segnelibris
-    .accesskey = b
 main-context-menu-bookmark-link-2 =
     .label = Met il colegament tai segnelibris…
     .accesskey = c
@@ -191,6 +156,11 @@ main-context-menu-copy-phone =
 main-context-menu-copy-link-simple =
     .label = Copie colegament
     .accesskey = l
+# This command copies the link, removing additional
+# query parameters used to track users across sites.
+main-context-menu-strip-on-share-link =
+    .label = Copie il colegament cence spiis dal sît
+    .accesskey = y
 
 ## Media (video/audio) controls
 ##
@@ -307,12 +277,6 @@ main-context-menu-video-email =
 main-context-menu-audio-email =
     .label = Mande audio vie e-mail...
     .accesskey = e
-main-context-menu-plugin-play =
-    .label = Ative chest plugin
-    .accesskey = c
-main-context-menu-plugin-hide =
-    .label = Plate chest plugin
-    .accesskey = l
 main-context-menu-save-to-pocket =
     .label = Salve pagjine su { -pocket-brand-name }
     .accesskey = k
@@ -337,7 +301,7 @@ main-context-menu-use-relay-mask =
     .label = Dopre une mascare di pueste eletroniche { -relay-brand-short-name }
     .accesskey = E
 main-context-menu-suggest-strong-password =
-    .label = Sugjerìs password complicade…
+    .label = Sugjerìs password complesse…
     .accesskey = S
 main-context-menu-manage-logins2 =
     .label = Gjestìs lis credenziâls
@@ -363,9 +327,6 @@ main-context-menu-frame-open-window =
 main-context-menu-frame-reload =
     .label = Torne cjame il ricuadri
     .accesskey = r
-main-context-menu-frame-bookmark =
-    .label = Zonte chest ricuadri tai segnelibris
-    .accesskey = s
 main-context-menu-frame-add-bookmark =
     .label = Zonte ricuadri tai segnelibris…
     .accesskey = r
@@ -381,9 +342,6 @@ main-context-menu-frame-view-source =
 main-context-menu-frame-view-info =
     .label = Visualize informazions sul ricuadri
     .accesskey = V
-main-context-menu-print-selection =
-    .label = Stampe selezion
-    .accesskey = m
 main-context-menu-print-selection-2 =
     .label = Stampe la selezion…
     .accesskey = S

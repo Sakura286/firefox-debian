@@ -58,6 +58,7 @@ migration-bookmarks-option-label = Bokmärken
 migration-favorites-option-label = Favoriter
 migration-logins-and-passwords-option-label = Sparade inloggningar och lösenord
 migration-history-option-label = Webbläsarhistorik
+migration-extensions-option-label = Tillägg
 migration-form-autofill-option-label = Autofylldata för formulär
 migration-payment-methods-option-label = Betalningsmetoder
 migration-cookies-option-label = Kakor
@@ -68,6 +69,7 @@ migration-passwords-from-file-success-header = Lösenord har importerats
 migration-passwords-from-file = Söker efter lösenord i filen
 migration-passwords-new = Nya lösenord
 migration-passwords-updated = Befintliga lösenord
+migration-passwords-from-file-no-valid-data = Filen innehåller inga giltiga lösenordsdata. Välj en annan fil.
 migration-passwords-from-file-picker-title = Importera lösenordsfil
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
@@ -149,13 +151,21 @@ migration-list-bookmark-label = bokmärken
 migration-list-favorites-label = favoriter
 migration-list-password-label = lösenord
 migration-list-history-label = historik
+migration-list-extensions-label = tillägg
 migration-list-autofill-label = autofylldata
 migration-list-payment-methods-label = betalningsmetoder
 
 ##
 
 migration-wizard-progress-header = Importerar data
+# This header appears in the final page of the migration wizard only if
+# all resources were imported successfully.
 migration-wizard-progress-done-header = Data importerades framgångsrikt
+# This header appears in the final page of the migration wizard if only
+# some of the resources were imported successfully. This is meant to be
+# distinct from migration-wizard-progress-done-header, which is only shown
+# if all resources were imported successfully.
+migration-wizard-progress-done-with-warnings-header = Dataimporten är klar
 migration-wizard-progress-icon-in-progress =
     .aria-label = Importerar…
 migration-wizard-progress-icon-completed =
@@ -190,6 +200,36 @@ migration-wizard-progress-success-favorites =
         [one] { $quantity } favorit
        *[other] { $quantity } favoriter
     }
+
+## The import process identifies extensions installed in other supported
+## browsers and installs the corresponding (matching) extensions compatible
+## with Firefox, if available.
+
+# Shown in the migration wizard after importing all matched extensions
+# from supported browsers.
+#
+# Variables:
+#   $quantity (Number): the number of successfully imported extensions
+migration-wizard-progress-success-extensions =
+    { $quantity ->
+        [one] { $quantity } tillägg
+       *[other] { $quantity } tillägg
+    }
+# Shown in the migration wizard after importing a partial amount of
+# matched extensions from supported browsers.
+#
+# Variables:
+#   $matched (Number): the number of matched imported extensions
+#   $quantity (Number): the number of total extensions found during import
+migration-wizard-progress-partial-success-extensions = { $matched } av { $quantity } tillägg
+migration-wizard-progress-extensions-support-link = Läs om hur { -brand-product-name } matchar tillägg
+# Shown in the migration wizard if there are no matched extensions
+# on import from supported browsers.
+migration-wizard-progress-no-matched-extensions = Inga matchande tillägg
+migration-wizard-progress-extensions-addons-link = Bläddra bland tillägg för { -brand-short-name }
+
+##
+
 # Shown in the migration wizard after importing passwords from another
 # browser has completed.
 #

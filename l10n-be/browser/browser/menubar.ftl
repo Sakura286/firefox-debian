@@ -221,8 +221,9 @@ menu-history-undo-menu =
     .label = Нядаўна закрытыя карткі
 menu-history-undo-window-menu =
     .label = Нядаўна закрытыя вокны
-menu-history-reopen-all-tabs = Пераадкрыць усе карткі
-menu-history-reopen-all-windows = Пераадкрыць усе вокны
+# "Search" is a verb, as in "Search in History"
+menu-history-search =
+    .label = Шукаць у гісторыі
 
 ## Bookmarks Menu
 
@@ -231,14 +232,13 @@ menu-bookmarks-menu =
     .accesskey = З
 menu-bookmarks-manage =
     .label = Кіраванне закладкамі
-menu-bookmark-current-tab =
-    .label = Зрабіць закладку на дзейную картку
-menu-bookmark-edit =
-    .label = Правіць гэтую закладку
 menu-bookmark-tab =
     .label = Зрабіць закладку на дзейную картку…
 menu-edit-bookmark =
     .label = Правіць гэтую закладку…
+# "Search" is a verb, as in "Search in bookmarks"
+menu-bookmarks-search =
+    .label = Шукаць у закладках
 menu-bookmarks-all-tabs =
     .label = Закладкі на ўсе карткі…
 menu-bookmarks-toolbar =

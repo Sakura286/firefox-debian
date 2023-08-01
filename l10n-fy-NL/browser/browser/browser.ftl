@@ -5,39 +5,6 @@
 
 ## The main browser window's title
 
-# These are the default window titles everywhere except macOS. The first two
-# attributes are used when the web content opened has no title:
-#
-# default - "Mozilla Firefox"
-# private - "Mozilla Firefox (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } (Priveesneupe)
-    .data-content-title-default = { $content-title } - { -brand-full-name }
-    .data-content-title-private = { $content-title } - { -brand-full-name } (Priveesneupe)
-# These are the default window titles on macOS. The first two are for use when
-# there is no content title:
-#
-# "default" - "Mozilla Firefox"
-# "private" - "Mozilla Firefox — (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Do not use the brand name in the last two attributes, as we do on non-macOS.
-#
-# Also note the other subtle difference here: we use a `-` to separate the
-# brand name from `(Private Browsing)`, which does not happen on other OSes.
-#
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window-mac =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } - (Priveesneupe)
-    .data-content-title-default = { $content-title }
-    .data-content-title-private = { $content-title } - (Priveesneupe)
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -114,16 +81,12 @@ urlbar-xr-notification-anchor =
     .tooltiptext = Machtigingsfinster foar virtual reality iepenje
 urlbar-storage-access-anchor =
     .tooltiptext = Tastimmingspaniel foar sneupaktiviteit iepenje
-urlbar-translate-notification-anchor =
-    .tooltiptext = Dizze side oersette
 urlbar-web-rtc-share-screen-notification-anchor =
     .tooltiptext = Dielen fan jo finsters of skerm mei de website beheare
 urlbar-indexed-db-notification-anchor =
     .tooltiptext = Offline ûnthâldberjochtpaniel iepenje
 urlbar-password-notification-anchor =
     .tooltiptext = Bewarre oanmeldingenberjochtpaniel iepenje
-urlbar-translated-notification-anchor =
-    .tooltiptext = Sideoersetting beheare
 urlbar-plugins-notification-anchor =
     .tooltiptext = Gebrûk ynstekker beheare
 urlbar-web-rtc-share-devices-notification-anchor =
@@ -218,10 +181,6 @@ urlbar-star-add-bookmark =
 
 ## Page Action Context Menu
 
-page-action-manage-extension =
-    .label = Utwreiding beheare…
-page-action-remove-extension =
-    .label = Utwreiding fuortsmite
 page-action-manage-extension2 =
     .label = Utwreiding beheare…
     .accesskey = U
@@ -398,6 +357,7 @@ identity-weak-encryption = Dizze side brûkt swakke befeiliging.
 identity-insecure-login-forms = Ynfierde oanmeldingen op dizze side soene oernommen wurde kinne.
 identity-https-only-connection-upgraded = (opwurdearre nei HTTPS)
 identity-https-only-label = Allinnich-HTTPS-modus
+identity-https-only-label2 = Dizze website automatysk nei in befeilige ferbining opwurdearje
 identity-https-only-dropdown-on =
     .label = Oan
 identity-https-only-dropdown-off =
@@ -406,6 +366,8 @@ identity-https-only-dropdown-off-temporarily =
     .label = Tydlik út
 identity-https-only-info-turn-on2 = Skeakelje Allinnich-HTTPS foar dizze website yn as jo wolle dat { -brand-short-name } wannear mooglik de ferbining opwurdearret.
 identity-https-only-info-turn-off2 = As de website net liket te wurkje, dan kinne jo probearje de Allinnich-HTTPS-modus foar dizze website út te skeakeljen en de side te fernijen mei it ûnfeilige HTTP.
+identity-https-only-info-turn-on3 = Skeakelje opwurdearring nei HTTPS foar dizze website yn as jo wolle dat { -brand-short-name } wannear mooglik de ferbining opwurdearret.
+identity-https-only-info-turn-off3 = As de website net liket te wurkjen, dan kinne jo probearje de HTTPS-opwurdearring foar dizze website út te skeakeljen en de side te fernijen mei it ûnfeilige HTTP.
 identity-https-only-info-no-upgrade = Kin HTTP-ferbining net fernije.
 identity-permissions-storage-access-header = Cross-sitecookies
 identity-permissions-storage-access-hint = Dizze partijen kinne wylst jo besite oan dizze website cross-sitecookies en websitegegevens brûke.
@@ -416,7 +378,6 @@ identity-clear-site-data =
 identity-connection-not-secure-security-view = Jo hawwe in ûnbefeilige ferbining mei dizze website.
 identity-connection-verified = Jo hawwe in befeilige ferbining mei dizze website.
 identity-ev-owner-label = Sertifikaat útjûn oan:
-identity-description-custom-root = Mozilla werkent dizze sertifikaatútjouwer net. Hy is mooglik fan jo bestjoeringssysteem út of troch in behearder tafoege. <label data-l10n-name="link">Mear ynfo</label>
 identity-description-custom-root2 = Mozilla werkent dizze sertifikaatútjouwer net. Hy is mooglik fan jo bestjoeringssysteem út of troch in behearder tafoege.
 identity-remove-cert-exception =
     .label = Utsûndering fuortsmite
@@ -425,17 +386,12 @@ identity-description-insecure = Jo ferbining mei dizze website is net privee. Ge
 identity-description-insecure-login-forms = De oanmeldingsgegevens dy’t jo op dizze side ynfiere binne net feilich en kinne oernommen wurde.
 identity-description-weak-cipher-intro = Jo ferbining mei dizze website brûkt swakke fersifering en is net privee.
 identity-description-weak-cipher-risk = Oare persoanen kinne jo gegevens besjen of it gedrach fan de website oanpasse.
-identity-description-active-blocked = { -brand-short-name } hat ûnderdielen fan dizze side dy’t net befeilige binne blokkearre. <label data-l10n-name="link">Mear ynfo</label>
 identity-description-active-blocked2 = { -brand-short-name } hat ûnderdielen fan dizze side dy’t net befeilige binne blokkearre.
 identity-description-passive-loaded = Jo ferbining is net privee en gegevens dy’t jo mei de website diele soene troch oaren besjoen wurde kinne.
-identity-description-passive-loaded-insecure = Dizze website befettet ynhâld dy’t net befeilige is (lykas ôfbyldingen). <label data-l10n-name="link">Mear ynfo</label>
-identity-description-passive-loaded-mixed = Hoewol { -brand-short-name } bepaalde ynhâld blokkearre hat, is der noch hieltyd ynhâld op de side dy’t net befeilige is (lykas ôfbyldingen). <label data-l10n-name="link">Mear ynfo</label>
 identity-description-passive-loaded-insecure2 = Dizze website befettet ynhâld dy’t net befeilige is (lykas ôfbyldingen).
 identity-description-passive-loaded-mixed2 = Hoewol { -brand-short-name } bepaalde ynhâld blokkearre hat, is der noch hieltyd ynhâld op de side dy’t net befeilige is (lykas ôfbyldingen).
 identity-description-active-loaded = Dizze website befettet ynhâld dy’t net befeilige is (lykas scripts) en jo ferbining dêrmei is net privee.
 identity-description-active-loaded-insecure = Gegevens dy’t jo mei dizze website diele, soene troch oaren besjoen wurde kinne (lykas wachtwurden, berjochten, creditcardgegevens, ensfh.).
-identity-learn-more =
-    .value = Mear ynfo
 identity-disable-mixed-content-blocking =
     .label = Beskerming foar no útskeakelje
     .accesskey = t
@@ -515,13 +471,6 @@ popup-select-window-or-screen =
     .label = Finster of skerm:
     .accesskey = F
 popup-all-windows-shared = Alle sichtbere finsters op jo skerm sille dield wurde.
-popup-screen-sharing-block =
-    .label = Blokkearje
-    .accesskey = B
-popup-screen-sharing-always-block =
-    .label = Altyd blokkearje
-    .accesskey = t
-popup-mute-notifications-checkbox = Websitemeldingen dôvje wylst dielen
 
 ## WebRTC window or screen share tab switch warning
 
@@ -534,7 +483,6 @@ sharing-warning-disable-for-session =
 
 ## DevTools F12 popup
 
-enable-devtools-popup-description = Iepenje earst DevTools yn it menu Webûntwikkeler om de fluchtoets F12 te brûken.
 enable-devtools-popup-description2 = Iepenje earst DevTools yn it menu Ekstra om de fluchtoets F12 te brûken.
 
 ## URL Bar
@@ -707,19 +655,6 @@ fullscreen-exit-mac-button = Folslein skerm ferlitte (esc)
 pointerlock-warning-domain = <span data-l10n-name="domain">{ $domain }</span> hat de kontrôle oer jo oanwizer. Druk op Esc om de kontrôle wer oer te nimmen.
 pointerlock-warning-no-domain = Dit dokumint hat de kontrôle oer jo oanwizer. Druk op Esc om de kontrôle wer oer te nimmen.
 
-## Subframe crash notification
-
-crashed-subframe-message = <strong>In part fan dizze side is ferûngelokke.</strong> Tsjinje in rapport yn om { -brand-product-name } te ynformearjen oer dit probleem en it rapper oplost te krijen.
-# The string for crashed-subframe-title.title should match crashed-subframe-message,
-# but without any markup.
-crashed-subframe-title =
-    .title = In part fan dizze side is ferûngelokke. Tsjinje in rapport yn om { -brand-product-name } te ynformearjen oer dit probleem en it rapper oplost te krijen.
-crashed-subframe-learnmore-link =
-    .value = Mear ynfo
-crashed-subframe-submit =
-    .label = Rapport ferstjoere
-    .accesskey = s
-
 ## Bookmarks panels, menus and toolbar
 
 bookmarks-manage-bookmarks =
@@ -771,8 +706,6 @@ bookmarks-search =
     .label = Blêdwizers trochsykje
 bookmarks-tools =
     .label = Blêdwizerark
-bookmarks-bookmark-edit-panel =
-    .label = Dizze blêdwizer bewurkje
 bookmarks-subview-edit-bookmark =
     .label = Dizze blêdwizer bewurkje…
 # The aria-label is a spoken label that should not include the word "toolbar" or
@@ -788,9 +721,6 @@ bookmarks-toolbar-placeholder =
     .title = Blêdwizerarkbalke-ûnderdiel
 bookmarks-toolbar-placeholder-button =
     .label = Blêdwizerarkbalke-ûnderdiel
-# "Bookmark" is a verb, as in "Add current tab to bookmarks".
-bookmarks-current-tab =
-    .label = Blêdwizer foar aktuele ljepblêd meitsje
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-subview-bookmark-tab =
     .label = Blêdwizer foar aktuele ljepblêd meitsje…
@@ -816,11 +746,6 @@ repair-text-encoding-button =
 
 ## Customize Toolbar Buttons
 
-# Variables:
-#  $shortcut (String): keyboard shortcut to open the add-ons manager
-toolbar-addons-themes-button =
-    .label = Add-ons en tema’s
-    .tooltiptext = Jo add-ons en tema’s beheare ({ $shortcut })
 # Variables:
 #  $shortcut (String): keyboard shortcut to open settings (only on macOS)
 toolbar-settings-button =
@@ -870,13 +795,6 @@ eme-notifications-drm-content-playing-dismiss-accesskey = S
 
 panel-save-update-username = Brûkersnamme
 panel-save-update-password = Wachtwurd
-
-## Add-on removal warning
-
-# Variables:
-#  $name (String): The name of the addon that will be removed.
-addon-removal-title = { $name } fuortsmite?
-addon-removal-abuse-report-checkbox = Dizze útwreiding rapportearje oan { -vendor-short-name }
 
 ##
 
@@ -945,8 +863,6 @@ navbar-library =
     .tooltiptext = Skiednis, bewarre blêdwizers en mear besjen
 navbar-search =
     .title = Sykje
-navbar-accessibility-indicator =
-    .tooltiptext = Tagonklikheidsfunksjes ynskeakele
 # Name for the tabs toolbar as spoken by screen readers. The word
 # "toolbar" is appended automatically and should not be included in
 # in the string
@@ -1006,15 +922,6 @@ refresh-blocked-allow =
     .accesskey = T
 
 ## Firefox Relay integration
-
-firefox-relay-offer-why-relay = { -relay-brand-name } maskearret jo wiere e-mailadres om jo te beskermjen tsjin datalekken en spam.
-firefox-relay-offer-how-we-integrate = As jo trochgean, kinne jo nije { -relay-brand-short-name } e-mailmaskers streekrjocht fan jo { -brand-shorter-name }-wachtwurdenbehearder út oanmeitsje.
-# Variables:
-#  $sitename (String): name of the site where user enters their Relay mask
-#  $useremail (String): user email that will receive messages
-firefox-relay-offer-what-relay-does = Wy stjoere alle e-mailberjochten fan <strong>{ $sitename }</strong> troch nei <strong>{ $useremail }</strong>.
-
-## Popup Notification
 
 firefox-relay-offer-why-to-use-relay = Us feilige, maklik te brûken maskers beskermje jo identiteit en foarkomme spam troch jo e-mailadres te ferbergjen.
 # Variables:

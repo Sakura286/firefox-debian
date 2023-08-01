@@ -5,46 +5,15 @@
 
 ## The main browser window's title
 
-# These are the default window titles everywhere except macOS. The first two
-# attributes are used when the web content opened has no title:
+# These are the default window titles everywhere except macOS.
+# .data-title-default and .data-title-private are used when the web content
+# opened has no title:
 #
 # default - "Mozilla Firefox"
 # private - "Mozilla Firefox (Private Browsing)"
 #
-# The last two are for use when there *is* a content title.
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } (පෞද්. පිරික්සීම)
-    .data-content-title-default = { $content-title } — { -brand-full-name }
-    .data-content-title-private = { $content-title } — { -brand-full-name } (පෞද්. පිරික්සීම)
-# These are the default window titles on macOS. The first two are for use when
-# there is no content title:
-#
-# "default" - "Mozilla Firefox"
-# "private" - "Mozilla Firefox — (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Do not use the brand name in the last two attributes, as we do on non-macOS.
-#
-# Also note the other subtle difference here: we use a `-` to separate the
-# brand name from `(Private Browsing)`, which does not happen on other OSes.
-#
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window-mac =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } — (පෞද්. පිරික්සීම)
-    .data-content-title-default = { $content-title }
-    .data-content-title-private = { $content-title } — (පෞද්. පිරික්සීම)
-# These are the default window titles everywhere except macOS. The first two
-# attributes are used when the web content opened has no title:
-#
-# default - "Mozilla Firefox"
-# private - "Mozilla Firefox (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
+# .data-content-title-default and .data-content-title-private are for use when
+# there *is* a content title.
 # Variables:
 #  $content-title (String): the title of the web content.
 browser-main-window-window-titles =
@@ -52,14 +21,17 @@ browser-main-window-window-titles =
     .data-title-private = { -brand-full-name } පෞද්. පිරික්සුම
     .data-content-title-default = { $content-title } — { -brand-full-name }
     .data-content-title-private = { $content-title } — { -brand-full-name } පෞද්. පිරික්සුම
-# These are the default window titles on macOS. The first two are for use when
-# there is no content title:
+# These are the default window titles on macOS.
+# .data-title-default and .data-title-private are used when the web content
+# opened has no title:
+#
 #
 # "default" - "Mozilla Firefox"
 # "private" - "Mozilla Firefox — (Private Browsing)"
 #
-# The last two are for use when there *is* a content title.
-# Do not use the brand name in the last two attributes, as we do on non-macOS.
+# .data-content-title-default and .data-content-title-private are for use when
+# there *is* a content title.
+# Do not use the brand name in these, as we do on non-macOS.
 #
 # Also note the other subtle difference here: we use a `-` to separate the
 # brand name from `(Private Browsing)`, which does not happen on other OSes.
@@ -107,16 +79,12 @@ urlbar-xr-notification-anchor =
     .tooltiptext = අතථ්‍ය යථාර්ථ අවසර මඬල අරින්න
 urlbar-storage-access-anchor =
     .tooltiptext = පිරික්සුම් ක්‍රියාකාරකම් අවසර මඬල අරින්න
-urlbar-translate-notification-anchor =
-    .tooltiptext = පිටුව පරිවර්තනය කරන්න
 urlbar-web-rtc-share-screen-notification-anchor =
     .tooltiptext = කවුළුව හෝ තිරය අඩවිය සමඟ බෙදාගැනීම කළමනාකරණය
 urlbar-indexed-db-notification-anchor =
     .tooltiptext = මාර්ගඅපගත ආචයන පණිවිඩ මඬල අරින්න
 urlbar-password-notification-anchor =
     .tooltiptext = සුරැකි මුරපද පණිවිඩ මඬල අරින්න
-urlbar-translated-notification-anchor =
-    .tooltiptext = පිටු පරිවර්තනය කළමනාකරණය
 urlbar-plugins-notification-anchor =
     .tooltiptext = පේනු භාවිතය කළමනාකරණය
 urlbar-web-rtc-share-devices-notification-anchor =
@@ -141,6 +109,8 @@ urlbar-search-tips-confirm-short = තේරුණා
 urlbar-tip-icon-description =
     .alt = ඉඟිය:
 urlbar-result-menu-button =
+    .title = වට්ටෝරුව අරින්න
+urlbar-result-menu-button-feedback = ප්‍රතිපෝෂණය
     .title = වට්ටෝරුව අරින්න
 urlbar-result-menu-learn-more =
     .label = තව දැනගන්න
@@ -205,10 +175,6 @@ urlbar-star-add-bookmark =
 
 ## Page Action Context Menu
 
-page-action-manage-extension =
-    .label = දිගුව කළමනාකරණය...
-page-action-remove-extension =
-    .label = දිගුව ඉවත් කරන්න
 page-action-manage-extension2 =
     .label = දිගුව කළමනාකරණය...
     .accesskey = E
@@ -401,7 +367,6 @@ identity-clear-site-data =
 identity-connection-not-secure-security-view = ඔබ මෙම අඩවියට ආරක්‍ෂිතව සම්බන්ධ වී නැත.
 identity-connection-verified = ඔබ මෙම අඩවියට ආරක්‍ෂිතව සම්බන්ධ වී ඇත.
 identity-ev-owner-label = සහතිකය නිකුත් වූයේ:
-identity-description-custom-root = මොසිල්ලා මෙම සහතික නිකුත් කරන්නා හඳුනා නොගනී. එය ඔබගේ මෙහෙයුම් පද්ධතියෙන් හෝ පරිපාලකයෙකු විසින් එක් කර ඇත. <label data-l10n-name="link">තව දැනගන්න</label>
 identity-description-custom-root2 = මොසිල්ලා මෙම සහතික නිකුත් කරන්නා හඳුනා නොගනී. එය ඔබගේ මෙහෙයුම් පද්ධතියෙන් හෝ පරිපාලකයෙකු විසින් එක් කර ඇත.
 identity-remove-cert-exception =
     .label = හැරදැමීම ඉවත් කරන්න
@@ -410,17 +375,12 @@ identity-description-insecure = මෙම අඩවිය වෙත ඔබගේ
 identity-description-insecure-login-forms = මෙම පිටුවට යොදන පිවිසුම් තොරතුරු ආරක්‍ෂිත නොවන නිසා බිඳ හෙළීමකට ලක් විය හැකිය.
 identity-description-weak-cipher-intro = ඔබගේ සම්බන්ධතාවය මෙම අඩවිය වෙත දුර්වල සංකේතනයක් භාවිතා කරයි, එය පෞද්ගලික නොවේ.
 identity-description-weak-cipher-risk = අන් අයට ඔබගේ තොරතුරු බැලීමට හෝ අඩවියේ හැසිරීම මෙහෙයවීමට හැකිය.
-identity-description-active-blocked = { -brand-short-name } මෙම පිටුවේ ආරක්‍ෂිත නොවන කොටස් අවහිර කර ඇත. <label data-l10n-name="link">තව දැනගන්න</label>
 identity-description-active-blocked2 = { -brand-short-name } මෙම පිටුවේ ආරක්‍ෂිත නොවන කොටස් අවහිර කර ඇත.
 identity-description-passive-loaded = ඔබගේ සම්බන්ධතාවය පෞද්ගලික නොවන නිසා ඔබ අඩවියට යොමු කරන තොරතුරු අන් අය බලනු ඇත.
-identity-description-passive-loaded-insecure = මෙම අඩවියේ ආරක්‍ෂිත නොවන අන්තර්ගත අඩංගු වේ (රූප වැනි). <label data-l10n-name="link">තව දැනගන්න</label>
-identity-description-passive-loaded-mixed = { -brand-short-name } යම් කොටස් අවහිර කළ ද තවමත් ආරක්‍ෂිත නොවන කොටස් අඩංගු විය හැකිය (රූප වැනි) . <label data-l10n-name="link">තව දැනගන්න</label>
 identity-description-passive-loaded-insecure2 = මෙම අඩවියේ ආරක්‍ෂිත නොවන අන්තර්ගත අඩංගු වේ (රූප වැනි).
 identity-description-passive-loaded-mixed2 = { -brand-short-name } යම් කොටස් අවහිර කළ ද තවමත් ආරක්‍ෂිත නොවන කොටස් අඩංගු විය හැකිය (රූප වැනි) .
 identity-description-active-loaded = මෙම අඩවියේ ආරක්‍ෂිත නොවන (අත්පත් වැනි) අන්තර්ගතය අඩංගු වේ. ඔබගේ සම්බන්ධතාවය පෞද්ගලික නොවේ.
 identity-description-active-loaded-insecure = මෙම අඩවියට ඔබ යොමු කරන තොරතුරු අන් අය බලනු ඇත (මුරපද, පණිවිඩ, ණයපත් ආදිය).
-identity-learn-more =
-    .value = තව දැනගන්න
 identity-disable-mixed-content-blocking =
     .label = දැනට රැකවරණය අබල කරන්න
     .accesskey = D
@@ -497,13 +457,6 @@ popup-select-window-or-screen =
     .label = කවුළුව හෝ තිරය:
     .accesskey = W
 popup-all-windows-shared = ඔබගේ තිරයේ දිස්වන සියළුම කවුළු බෙදා ගනු ඇත.
-popup-screen-sharing-block =
-    .label = අවහිර
-    .accesskey = B
-popup-screen-sharing-always-block =
-    .label = සෑමවිටම අවහිර
-    .accesskey = w
-popup-mute-notifications-checkbox = බෙදාගැනීමේදී අඩවිවල දැනුම්දීම් නිහඬ කරන්න
 
 ## WebRTC window or screen share tab switch warning
 
@@ -516,7 +469,6 @@ sharing-warning-disable-for-session =
 
 ## DevTools F12 popup
 
-enable-devtools-popup-description = F12 කෙටිමඟ භාවිතා කිරීමට, පළමුව වියමන සංවර්ධක වට්ටෝරුව හරහා සංවර්ධන මෙවලම් අරින්න.
 
 ## URL Bar
 
@@ -662,6 +614,9 @@ reader-view-close-button =
 ## Variables:
 ##   $shortcut (String) - Keyboard shortcut to execute the command.
 
+picture-in-picture-panel-header = රූපයෙන් රූපයට
+picture-in-picture-enable-toggle =
+    .label = කෙසේ වුවද සබල කරන්න
 
 ## Full Screen and Pointer Lock UI
 
@@ -678,19 +633,6 @@ fullscreen-exit-mac-button = පූර්ණ තිරයෙන් පිටව�
 #  $domain (String): the domain that is using pointer-lock, e.g. "mozilla.org"
 pointerlock-warning-domain = <span data-l10n-name="domain">{ $domain }</span> ඔබගේ ඊතලය පාලනය කරයි. පාලනය ආපසු ගැනීමට Esc ඔබන්න.
 pointerlock-warning-no-domain = මෙම ලේඛනයට ඔබගේ ඊතලයේ පාලනය තිබේ. පාලනය ආපසු ගැනීමට Esc ඔබන්න.
-
-## Subframe crash notification
-
-crashed-subframe-message = <strong>මෙම පිටුවේ කොටසක් බිඳ වැටුණි.</strong> මෙම ගැටළුව පිළිබඳව { -brand-product-name } වෙත වාර්තාවක් යොමු කිරීමෙන් ඉක්මනින් විසඳා ගැනීමට හැකිවනු ඇත.
-# The string for crashed-subframe-title.title should match crashed-subframe-message,
-# but without any markup.
-crashed-subframe-title =
-    .title = මෙම පිටුවේ කොටසක් බිඳ වැටුණි. මෙම ගැටළුව පිළිබඳව { -brand-product-name } වෙත වාර්තාවක් යොමු කිරීමෙන් ඉක්මනින් විසඳා ගැනීමට හැකිවනු ඇත.
-crashed-subframe-learnmore-link =
-    .value = තව දැනගන්න
-crashed-subframe-submit =
-    .label = වාර්තාවක් යොමන්න
-    .accesskey = S
 
 ## Bookmarks panels, menus and toolbar
 
@@ -743,8 +685,6 @@ bookmarks-search =
     .label = පොත්යොමු සොයන්න
 bookmarks-tools =
     .label = පොත්යොමු මෙවලම්
-bookmarks-bookmark-edit-panel =
-    .label = පොත්යොමුව සංස්කරණය
 bookmarks-subview-edit-bookmark =
     .label = පොත්යොමුව සංස්කරණය…
 # The aria-label is a spoken label that should not include the word "toolbar" or
@@ -760,9 +700,6 @@ bookmarks-toolbar-placeholder =
     .title = පොත්යොමු මෙවලම් තීරුවේ අංග
 bookmarks-toolbar-placeholder-button =
     .label = පොත්යොමු මෙවලම් තීරුවේ අංග
-# "Bookmark" is a verb, as in "Add current tab to bookmarks".
-bookmarks-current-tab =
-    .label = වත්මන් පටිත්තට පොත්යොමුවක්
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-subview-bookmark-tab =
     .label = වත්මන් පටිත්තට පොත්යොමුවක්…
@@ -788,11 +725,6 @@ repair-text-encoding-button =
 
 ## Customize Toolbar Buttons
 
-# Variables:
-#  $shortcut (String): keyboard shortcut to open the add-ons manager
-toolbar-addons-themes-button =
-    .label = එක්කහු සහ තේමා
-    .tooltiptext = ඔබගේ එක්කහු සහ තේමා කළමනාකරණය ({ $shortcut })
 # Variables:
 #  $shortcut (String): keyboard shortcut to open settings (only on macOS)
 toolbar-settings-button =
@@ -839,13 +771,6 @@ eme-notifications-drm-content-playing-dismiss-accesskey = D
 
 panel-save-update-username = පරිශීලක නාමය
 panel-save-update-password = මුරපදය
-
-## Add-on removal warning
-
-# Variables:
-#  $name (String): The name of the addon that will be removed.
-addon-removal-title = { $name } ඉවතලන්නද?
-addon-removal-abuse-report-checkbox = මෙම එක්කහුව { -vendor-short-name } වෙත වාර්තා කරන්න
 
 ##
 
@@ -905,8 +830,6 @@ navbar-library =
     .tooltiptext = ඉතිහාසය, සුරැකි පොත්යොමු හා තවත් දෑ බලන්න
 navbar-search =
     .title = සොයන්න
-navbar-accessibility-indicator =
-    .tooltiptext = ප්‍රවේශ්‍යතා විශේෂාංග සබලයි
 # Name for the tabs toolbar as spoken by screen readers. The word
 # "toolbar" is appended automatically and should not be included in
 # in the string
@@ -948,6 +871,15 @@ unified-extensions-button-permissions-needed =
         දිගු
         අවසර අවශ්‍යයි
 
+## Unified extensions button when some extensions are quarantined.
+## Note that the new line is intentionally part of the tooltip.
+
+unified-extensions-button-quarantined =
+    .label = දිගු
+    .tooltiptext =
+        දිගු
+        ඇතැම් දිගු සඳහා ඉඩ නොදේ
+
 ## Autorefresh blocker
 
 refresh-blocked-refresh-label = { -brand-short-name } මෙම පිටුව ස්වයංක්‍රීයව යළි පූරණය වීම වළක්වා ඇත.
@@ -958,9 +890,7 @@ refresh-blocked-allow =
 
 ## Firefox Relay integration
 
-
-## Popup Notification
-
+firefox-relay-offer-why-to-use-relay = අපගේ ආරක්‍ෂිත සහ භාවිතයට පහසු වැස්ම ඔබගේ අනන්‍යතාවය රැක දෙන අතර වි-තැපැල් ලිපිනය සැඟවීමෙන් අයාචිත තැපැල් පණිවිඩ වළක්වයි.
 
 ## Add-on Pop-up Notifications
 

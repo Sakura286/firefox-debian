@@ -58,13 +58,18 @@ migration-bookmarks-option-label = Бетбелгілер
 migration-favorites-option-label = Таңдамалы
 migration-logins-and-passwords-option-label = Сақталған логиндер мен парольдер
 migration-history-option-label = Шолу тарихы
+migration-extensions-option-label = Кеңейтулер
 migration-form-autofill-option-label = Формаларды автотолтыру деректері
 migration-payment-methods-option-label = Төлем әдістері
+migration-cookies-option-label = Cookie файлдары
+migration-session-option-label = Терезелер мен беттер
+migration-otherdata-option-label = Басқа деректер
 migration-passwords-from-file-progress-header = Парольдер файлын импорттау
 migration-passwords-from-file-success-header = Парольдер сәтті импортталды
 migration-passwords-from-file = Файлды парольдерге тексеру
 migration-passwords-new = Жаңа парольдер
 migration-passwords-updated = Бар болып тұрған парольдер
+migration-passwords-from-file-no-valid-data = Файлда ешқандай парольдер деректері жоқ. Басқа файлды таңдаңыз.
 migration-passwords-from-file-picker-title = Парольдер файлын импорттау
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
@@ -104,6 +109,7 @@ migration-bookmarks-from-file-picker-title = Бетбелгілер файлын
 migration-bookmarks-from-file-progress-header = Бетбелгілерді импорттау
 migration-bookmarks-from-file = Бетбелгілер
 migration-bookmarks-from-file-success-header = Бетбелгілер сәтті импортталды
+migration-bookmarks-from-file-no-valid-data = Файлда ешқандай бетбелгілер деректері жоқ. Басқа файлды таңдаңыз.
 # A description for the .html file format that may be shown as the file type
 # filter by the operating system.
 migration-bookmarks-from-file-html-filter-title =
@@ -145,13 +151,21 @@ migration-list-bookmark-label = бетбелгілер
 migration-list-favorites-label = таңдамалы
 migration-list-password-label = парольдер
 migration-list-history-label = тарих
+migration-list-extensions-label = кеңейтулер
 migration-list-autofill-label = автотолтыру деректері
 migration-list-payment-methods-label = төлем әдістері
 
 ##
 
 migration-wizard-progress-header = Деректер импортталуда
+# This header appears in the final page of the migration wizard only if
+# all resources were imported successfully.
 migration-wizard-progress-done-header = Деректер сәтті импортталды
+# This header appears in the final page of the migration wizard if only
+# some of the resources were imported successfully. This is meant to be
+# distinct from migration-wizard-progress-done-header, which is only shown
+# if all resources were imported successfully.
+migration-wizard-progress-done-with-warnings-header = Деректерді импорттау аяқталды
 migration-wizard-progress-icon-in-progress =
     .aria-label = Импорттау…
 migration-wizard-progress-icon-completed =
@@ -186,6 +200,36 @@ migration-wizard-progress-success-favorites =
         [one] { $quantity } таңдамалы
        *[other] { $quantity } таңдамалы
     }
+
+## The import process identifies extensions installed in other supported
+## browsers and installs the corresponding (matching) extensions compatible
+## with Firefox, if available.
+
+# Shown in the migration wizard after importing all matched extensions
+# from supported browsers.
+#
+# Variables:
+#   $quantity (Number): the number of successfully imported extensions
+migration-wizard-progress-success-extensions =
+    { $quantity ->
+        [one] { $quantity } кеңейту
+       *[other] { $quantity } кеңейту
+    }
+# Shown in the migration wizard after importing a partial amount of
+# matched extensions from supported browsers.
+#
+# Variables:
+#   $matched (Number): the number of matched imported extensions
+#   $quantity (Number): the number of total extensions found during import
+migration-wizard-progress-partial-success-extensions = { $matched }/{ $quantity } кеңейту
+migration-wizard-progress-extensions-support-link = { -brand-product-name } кеңейтулерді үйлесімділікке қалай тексеретінін біліңіз
+# Shown in the migration wizard if there are no matched extensions
+# on import from supported browsers.
+migration-wizard-progress-no-matched-extensions = Сәйкес кеңейтулер жоқ
+migration-wizard-progress-extensions-addons-link = { -brand-short-name } үшін кеңейтулерді шолу
+
+##
+
 # Shown in the migration wizard after importing passwords from another
 # browser has completed.
 #

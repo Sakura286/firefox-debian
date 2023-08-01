@@ -5,46 +5,15 @@
 
 ## The main browser window's title
 
-# These are the default window titles everywhere except macOS. The first two
-# attributes are used when the web content opened has no title:
+# These are the default window titles everywhere except macOS.
+# .data-title-default and .data-title-private are used when the web content
+# opened has no title:
 #
 # default - "Mozilla Firefox"
 # private - "Mozilla Firefox (Private Browsing)"
 #
-# The last two are for use when there *is* a content title.
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } (Merdeiñ prevez)
-    .data-content-title-default = { $content-title } - { -brand-full-name }
-    .data-content-title-private = { $content-title } - { -brand-full-name } (Merdeiñ prevez)
-# These are the default window titles on macOS. The first two are for use when
-# there is no content title:
-#
-# "default" - "Mozilla Firefox"
-# "private" - "Mozilla Firefox — (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Do not use the brand name in the last two attributes, as we do on non-macOS.
-#
-# Also note the other subtle difference here: we use a `-` to separate the
-# brand name from `(Private Browsing)`, which does not happen on other OSes.
-#
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window-mac =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } - (Merdeiñ prevez)
-    .data-content-title-default = { $content-title }
-    .data-content-title-private = { $content-title } - (Merdeiñ prevez)
-# These are the default window titles everywhere except macOS. The first two
-# attributes are used when the web content opened has no title:
-#
-# default - "Mozilla Firefox"
-# private - "Mozilla Firefox (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
+# .data-content-title-default and .data-content-title-private are for use when
+# there *is* a content title.
 # Variables:
 #  $content-title (String): the title of the web content.
 browser-main-window-window-titles =
@@ -52,14 +21,17 @@ browser-main-window-window-titles =
     .data-title-private = { -brand-full-name } Merdeiñ prevez
     .data-content-title-default = { $content-title } — { -brand-full-name }
     .data-content-title-private = { $content-title } — { -brand-full-name } Merdeiñ prevez
-# These are the default window titles on macOS. The first two are for use when
-# there is no content title:
+# These are the default window titles on macOS.
+# .data-title-default and .data-title-private are used when the web content
+# opened has no title:
+#
 #
 # "default" - "Mozilla Firefox"
 # "private" - "Mozilla Firefox — (Private Browsing)"
 #
-# The last two are for use when there *is* a content title.
-# Do not use the brand name in the last two attributes, as we do on non-macOS.
+# .data-content-title-default and .data-content-title-private are for use when
+# there *is* a content title.
+# Do not use the brand name in these, as we do on non-macOS.
 #
 # Also note the other subtle difference here: we use a `-` to separate the
 # brand name from `(Private Browsing)`, which does not happen on other OSes.
@@ -109,16 +81,12 @@ urlbar-xr-notification-anchor =
     .tooltiptext = Digeriñ penel aotreoù ar gwirvoud galloudel
 urlbar-storage-access-anchor =
     .tooltiptext = Digeriñ penel aotreoù an oberiantiz merdeiñ
-urlbar-translate-notification-anchor =
-    .tooltiptext = Treiñ ar bajenn-mañ
 urlbar-web-rtc-share-screen-notification-anchor =
     .tooltiptext = Ardeiñ rannadur ho prenestr pe ho skramm gant al lec'hienn
 urlbar-indexed-db-notification-anchor =
     .tooltiptext = Digeriñ penel kemennadenn ar c'hadaviñ ezlinenn
 urlbar-password-notification-anchor =
     .tooltiptext = Digeriñ penel kemennadenn enrollañ ar ger-tremen
-urlbar-translated-notification-anchor =
-    .tooltiptext = Ardeiñ troidigezh ar bajenn
 urlbar-plugins-notification-anchor =
     .tooltiptext = Ardeiñ arver an enlugellad
 urlbar-web-rtc-share-devices-notification-anchor =
@@ -213,10 +181,6 @@ urlbar-star-add-bookmark =
 
 ## Page Action Context Menu
 
-page-action-manage-extension =
-    .label = Merañ an askouezh...
-page-action-remove-extension =
-    .label = Dilemel an askouezh
 page-action-manage-extension2 =
     .label = Merañ an askouezh...
     .accesskey = M
@@ -414,7 +378,6 @@ identity-clear-site-data =
 identity-connection-not-secure-security-view = N'oc'h ket kennasket d'al lec'hienn-mañ en un doare sur.
 identity-connection-verified = Kennasket oc'h d'al lec'hienn-mañ en un doare sur.
 identity-ev-owner-label = Testeni roet da:
-identity-description-custom-root = Ne adanavez ket Mozilla pourchaser an testeni-mañ. Marteze eo bet ouzhpennet gant ho reizhiad korvoiñ pe gant un ardoer. <label data-l10n-name="link">Gouzout hiroc'h</label>
 identity-description-custom-root2 = Ne adanavez ket Mozilla pourchaser an testeni-mañ. Marteze eo bet ouzhpennet gant ho reizhiad korvoiñ pe gant un ardoer.
 identity-remove-cert-exception =
     .label = Lemel an nemedenn kuit
@@ -423,17 +386,12 @@ identity-description-insecure = N'eo ket prevez ho kennask war al lec'hienn-mañ
 identity-description-insecure-login-forms = N'eo ket diogel an titouroù kennaskañ enanket ganeoc'h er bajennad-mañ ha gallout a reont bezañ en arvar.
 identity-description-weak-cipher-intro = Enrinegañ gwan a vez arveret gant ho kennask d'al lec'hienn-mañ ha n'eo ket prevez.
 identity-description-weak-cipher-risk = Gallout a ra tud all sellet ouzh ho titouroù pe kemmañ emzalc'h al lec'hienn.
-identity-description-active-blocked = Stanket eo bet gant { -brand-short-name } lodennoù arvarus er bajennad. <label data-l10n-name="link">Gouzout hiroc'h</label>
 identity-description-active-blocked2 = Stanket eo bet gant { -brand-short-name } lodennoù arvarus er bajennad.
 identity-description-passive-loaded = N'eo ket prevez ho kennask ha galloud a ra an titouroù rannet gant al lec'hienn bezañ gwelet gant tud all.
-identity-description-passive-loaded-insecure = Endalc'hadoù el lec'hienn-mañ a zo arvarus (skeudennoù, da skouer). <label data-l10n-name="link">Gouzout hiroc'h</label>
-identity-description-passive-loaded-mixed = Daoust m’eo bet stanked endalc’hadoù gant { -brand-short-name } e chom endalc’hadoù arvarus er bajennad (skeudennoù, da skouer). <label data-l10n-name="link">Gouzout hiroc’h</label>
 identity-description-passive-loaded-insecure2 = Endalc'hadoù el lec'hienn-mañ a zo arvarus (skeudennoù, da skouer).
 identity-description-passive-loaded-mixed2 = Daoust m’eo bet stanked endalc’hadoù gant { -brand-short-name } e chom endalc’hadoù arvarus er bajennad (skeudennoù, da skouer).
 identity-description-active-loaded = Endalc'hadoù arvarus a zo el lec'hienn (skriptoù, da skouer) ha n'eo ket prevez ho kennask.
 identity-description-active-loaded-insecure = Gallout a ra an titouroù rannet gant al lec'hienn bezañ gwelet gant tud all (evel gerioù-tremen, kemennadennoù, kartennoù gred, hag all.).
-identity-learn-more =
-    .value = Gouzout hiroc'h
 identity-disable-mixed-content-blocking =
     .label = Diweredekaat ar gwarez evit poent
     .accesskey = D
@@ -522,13 +480,6 @@ popup-select-window-or-screen =
     .label = Prenestr pe skramm:
     .accesskey = P
 popup-all-windows-shared = Rannet e vo an holl brenestroù gwelus war ho skramm.
-popup-screen-sharing-block =
-    .label = Stankañ
-    .accesskey = S
-popup-screen-sharing-always-block =
-    .label = Stankañ bepred
-    .accesskey = b
-popup-mute-notifications-checkbox = Mudañ ar rebuzadurioù lec’hienn pa vezit ho rannañ
 
 ## WebRTC window or screen share tab switch warning
 
@@ -541,7 +492,6 @@ sharing-warning-disable-for-session =
 
 ## DevTools F12 popup
 
-enable-devtools-popup-description = Evit ober gant ar verradenn F12, digorit DevTools dre al lañser diorroen web.
 enable-devtools-popup-description2 = Evit implijout ar verradenn F12 e rankit da gentañ digeriñ DevTools dre lañser ar Merdeer binviji.
 
 ## URL Bar
@@ -692,6 +642,11 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Digeriñ Skeudenn-ouzh-skeudenn ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Serriñ Skeudenn-ouzh-skeudenn ({ $shortcut })
+picture-in-picture-panel-header = Skeudenn-ouzh-skeudenn
+picture-in-picture-panel-headline = N’eo ket erbedet ar mod Skeudenn-ouzh-skeudenn gant al lec’hienn-mañ.
+picture-in-picture-panel-body = Gallout a ra ar videoioù chom hep bezañ skrammet evel ma fell d’an diorroer⋅ez ma vez lakaet ar mod Skeudenn-ouzh-Skeudenn.
+picture-in-picture-enable-toggle =
+    .label = Gweredekaat memestra
 
 ## Full Screen and Pointer Lock UI
 
@@ -708,19 +663,6 @@ fullscreen-exit-mac-button = Kuitaat ar mod skramm a-bezh (Esc)
 #  $domain (String): the domain that is using pointer-lock, e.g. "mozilla.org"
 pointerlock-warning-domain = <span data-l10n-name="domain">{ $domain }</span> a c'hall reoliñ ho logodenn. Pouezit war Achap evit bezañ mestr outi en-dro.
 pointerlock-warning-no-domain = Meret eo ho logodenn gant an teul-mañ. Pouezit war Achap evit bezañ mestr outi en-dro.
-
-## Subframe crash notification
-
-crashed-subframe-message = <strong>Sac’het eo ul lodenn eus al lec’hienn.</strong> Evit kelaouiñ { -brand-product-name } eus ar gudenn-se ha kempenn anezhi buanoc’h e c’hallit leuniañ un danevell.
-# The string for crashed-subframe-title.title should match crashed-subframe-message,
-# but without any markup.
-crashed-subframe-title =
-    .title = Sac'het eo ul lodenn eus ar bajenn-mañ. Evit leuskel { -brand-product-name } da c'houzout ez eus bet ur gudenn ha kempenn anezhi buanoc'h, kinnig un danevell.
-crashed-subframe-learnmore-link =
-    .value = Gouzout hiroc'h
-crashed-subframe-submit =
-    .label = Kas danevell
-    .accesskey = K
 
 ## Bookmarks panels, menus and toolbar
 
@@ -773,8 +715,6 @@ bookmarks-search =
     .label = Klask er sinedoù
 bookmarks-tools =
     .label = Ostilhoù ar sinedoù
-bookmarks-bookmark-edit-panel =
-    .label = Embann ar sined-mañ
 bookmarks-subview-edit-bookmark =
     .label = Embann ar sined…
 # The aria-label is a spoken label that should not include the word "toolbar" or
@@ -790,9 +730,6 @@ bookmarks-toolbar-placeholder =
     .title = Ergorennoù barrenn ostilhoù ar sinedoù
 bookmarks-toolbar-placeholder-button =
     .label = Ergorennoù barrenn ostilhoù ar sinedoù
-# "Bookmark" is a verb, as in "Add current tab to bookmarks".
-bookmarks-current-tab =
-    .label = Lakaat an ivinell vremanel er sinedoù
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-subview-bookmark-tab =
     .label = Lakaat an ivinell a-vremañ er sinedoù…
@@ -818,11 +755,6 @@ repair-text-encoding-button =
 
 ## Customize Toolbar Buttons
 
-# Variables:
-#  $shortcut (String): keyboard shortcut to open the add-ons manager
-toolbar-addons-themes-button =
-    .label = Askouezhioù ha neuzioù
-    .tooltiptext = Merit hoc’h askouezhioù hag ho neuzioù ({ $shortcut })
 # Variables:
 #  $shortcut (String): keyboard shortcut to open settings (only on macOS)
 toolbar-settings-button =
@@ -872,13 +804,6 @@ eme-notifications-drm-content-playing-dismiss-accesskey = A
 
 panel-save-update-username = Anv implijer
 panel-save-update-password = Ger-tremen
-
-## Add-on removal warning
-
-# Variables:
-#  $name (String): The name of the addon that will be removed.
-addon-removal-title = Dilemel { $name }?
-addon-removal-abuse-report-checkbox = Disklêriañ an askouezh-mañ da { -vendor-short-name }
 
 ##
 
@@ -947,8 +872,6 @@ navbar-library =
     .tooltiptext = Gwelout ar roll istor, ar sinedoù enrollet ha muioc'h c'hoazh
 navbar-search =
     .title = Klask
-navbar-accessibility-indicator =
-    .tooltiptext = Gweredekaet ar c'heweriusterioù haezadusted
 # Name for the tabs toolbar as spoken by screen readers. The word
 # "toolbar" is appended automatically and should not be included in
 # in the string
@@ -990,6 +913,15 @@ unified-extensions-button-permissions-needed =
         Askouezhioù
         Aotreoù ret
 
+## Unified extensions button when some extensions are quarantined.
+## Note that the new line is intentionally part of the tooltip.
+
+unified-extensions-button-quarantined =
+    .label = Askouezhioù
+    .tooltiptext =
+        Askouezhioù
+        Ul lodenn eus an askouezhioù n'int ket aotreet
+
 ## Autorefresh blocker
 
 refresh-blocked-refresh-label = Harzet eo bet gant { -brand-short-name } adkargadur emgefreek ar bajennad-mañ.
@@ -1000,15 +932,11 @@ refresh-blocked-allow =
 
 ## Firefox Relay integration
 
-firefox-relay-offer-why-relay = { -relay-brand-name } a guzh ho chomlec'h postel gwirion evit ho kwareziñ rak ar fuadurioù roadennoù ha rak ar posteloù strobus.
-firefox-relay-offer-how-we-integrate = En ur genderc'hel e c'halloc'h genel { -relay-brand-short-name } maskloù nevez evit ho chomlec'h postel, war-eeun dre ho { -brand-shorter-name } merour gerioù-tremen.
+firefox-relay-offer-why-to-use-relay = Hon aliazoù diogel hag aes da implij a warez hoc’h identelezh hag a stank ar posteloù lastez en ur guzhat ho chomlec’h postel.
 # Variables:
-#  $sitename (String): name of the site where user enters their Relay mask
 #  $useremail (String): user email that will receive messages
-firefox-relay-offer-what-relay-does = Treuzkas a raimp an holl chomlec'hioù postel deus <strong>{ $sitename }</strong> da <strong>{ $useremail }</strong>.
-
-## Popup Notification
-
+firefox-relay-offer-what-relay-provides = An holl bosteloù kaset d’hoc’h aliazoù postel a vo treuzkaset betek <strong> { $useremail }</strong> (estreget ma fell deoc’h o stankañ).
+firefox-relay-offer-legal-notice = En ur glikañ war “Implij an aliaz postel” e asantit d’an <label data-l10n-name="tos-url">divizoù arver</label>hag ar <label data-l10n-name="privacy-url">reolenn a-fed buhez prevez</label>.
 
 ## Add-on Pop-up Notifications
 
@@ -1033,10 +961,11 @@ popup-warning-message =
 #   $popupCount (Number): the number of pop-ups blocked.
 popup-warning-exceeded-message =
     { $popupCount ->
-        [two] { -brand-short-name } en deus miret al lec'hienn-mañ da zigeriñ muioc'h eget { $popupCount } brenestr diflugell.
-        [few] { -brand-short-name } en deus miret al lec'hienn-mañ da zigeriñ muioc'h eget { $popupCount } frenestr diflugell.
-        [many] { -brand-short-name } en deus miret al lec'hienn-mañ da zigeriñ muioc'h eget { $popupCount } a brenestroù diflugell.
-       *[other] { -brand-short-name } en deus miret al lec'hienn-mañ da zigeriñ muioc'h eget { $popupCount } prenestr diflugell.
+        [one] { -brand-short-name } en deus miret al lec’hienn-mañ da zigeriñ muioc’h eget { $popupCount } prenestr diflugell.
+        [two] { -brand-short-name } en deus miret al lec’hienn-mañ da zigeriñ muioc’h eget { $popupCount } brenestr diflugell.
+        [few] { -brand-short-name } en deus miret al lec’hienn-mañ da zigeriñ muioc’h eget { $popupCount } frenestr diflugell.
+        [many] { -brand-short-name } en deus miret al lec’hienn-mañ da zigeriñ muioc’h eget { $popupCount } a brenestroù diflugell.
+       *[other] { -brand-short-name } en deus miret al lec’hienn-mañ da zigeriñ muioc’h eget { $popupCount } prenestr diflugell.
     }
 popup-warning-button =
     .label =

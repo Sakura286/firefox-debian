@@ -219,8 +219,9 @@ menu-history-undo-menu =
     .label = Nyligen stängda flikar
 menu-history-undo-window-menu =
     .label = Nyligen stängda fönster
-menu-history-reopen-all-tabs = Återöppna alla flikar
-menu-history-reopen-all-windows = Återöppna alla fönster
+# "Search" is a verb, as in "Search in History"
+menu-history-search =
+    .label = Sök i historik
 
 ## Bookmarks Menu
 
@@ -229,14 +230,13 @@ menu-bookmarks-menu =
     .accesskey = B
 menu-bookmarks-manage =
     .label = Hantera bokmärken
-menu-bookmark-current-tab =
-    .label = Bokmärk aktuell flik
-menu-bookmark-edit =
-    .label = Redigera bokmärket
 menu-bookmark-tab =
     .label = Bokmärk aktuell flik…
 menu-edit-bookmark =
     .label = Redigera detta bokmärke…
+# "Search" is a verb, as in "Search in bookmarks"
+menu-bookmarks-search =
+    .label = Sök efter bokmärken
 menu-bookmarks-all-tabs =
     .label = Bokmärke för alla flikar…
 menu-bookmarks-toolbar =

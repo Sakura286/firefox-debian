@@ -15,6 +15,10 @@ support-addons-type = Math
 support-addons-enabled = Galluogwyd
 support-addons-version = Fersiwn
 support-addons-id = ID
+legacy-user-stylesheets-title = Hen Ddalenni Arddull Defnyddiwr
+legacy-user-stylesheets-enabled = Gweithredol
+legacy-user-stylesheets-stylesheet-types = Dalenni arddull
+legacy-user-stylesheets-no-stylesheets-found = Heb ganfod dalenni arddull
 security-software-title = Meddalwedd Diogelwch
 security-software-type = Math
 security-software-name = Enw
@@ -179,6 +183,7 @@ media-codec-support-hw-decoding = Datgodio Caledwedd
 media-codec-support-codec-name = Enw Codec
 media-codec-support-supported = Cefnogaeth
 media-codec-support-unsupported = Heb eu Cynnal
+media-codec-support-error = Nid yw manylion cymorth codec ar gael. Ceisiwch eto ar ôl chwarae ffeil cyfryngau.
 
 ##
 

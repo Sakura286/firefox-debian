@@ -22,10 +22,10 @@ This reverts:
  13 files changed, 36 insertions(+), 48 deletions(-)
 
 diff --git a/Cargo.lock b/Cargo.lock
-index 88645ca..2e8b667 100644
+index 025d72c..d3119530 100644
 --- a/Cargo.lock
 +++ b/Cargo.lock
-@@ -1040,9 +1040,9 @@ dependencies = [
+@@ -1052,9 +1052,9 @@ dependencies = [
  
  [[package]]
  name = "cstr"
@@ -51,10 +51,10 @@ index 583c08b..a15cae2 100644
  
  def get_tools_dir(srcdir=False):
 diff --git a/servo/components/selectors/context.rs b/servo/components/selectors/context.rs
-index fc620ba..bc1a68d 100644
+index 27b5e69..3c8e500 100644
 --- a/servo/components/selectors/context.rs
 +++ b/servo/components/selectors/context.rs
-@@ -142,7 +142,7 @@ where
+@@ -165,7 +165,7 @@ where
      pub pseudo_element_matching_fn: Option<&'a dyn Fn(&Impl::PseudoElement) -> bool>,
  
      /// Extra implementation-dependent matching data.
@@ -64,10 +64,10 @@ index fc620ba..bc1a68d 100644
      /// The current element we're anchoring on for evaluating the relative selector.
      current_relative_selector_anchor: Option<OpaqueElement>,
 diff --git a/servo/components/selectors/parser.rs b/servo/components/selectors/parser.rs
-index e1b075c..5a55eee 100644
+index dfe56955..573b432 100644
 --- a/servo/components/selectors/parser.rs
 +++ b/servo/components/selectors/parser.rs
-@@ -202,7 +202,7 @@ macro_rules! with_all_bounds {
+@@ -201,7 +201,7 @@ macro_rules! with_all_bounds {
          /// are parameterized on SelectorImpl. See
          /// <https://github.com/rust-lang/rust/issues/26925>
          pub trait SelectorImpl: Clone + Debug + Sized + 'static {
@@ -76,7 +76,7 @@ index e1b075c..5a55eee 100644
              type AttrValue: $($InSelector)*;
              type Identifier: $($InSelector)*;
              type LocalName: $($InSelector)* + Borrow<Self::BorrowedLocalName>;
-@@ -3346,7 +3346,7 @@ pub mod tests {
+@@ -3351,7 +3351,7 @@ pub mod tests {
      }
  
      impl SelectorImpl for DummySelectorImpl {
@@ -86,7 +86,7 @@ index e1b075c..5a55eee 100644
          type Identifier = DummyAtom;
          type LocalName = DummyAtom;
 diff --git a/servo/components/style/gecko/selector_parser.rs b/servo/components/style/gecko/selector_parser.rs
-index 6bf527b..08018fd 100644
+index eb0dbe3..74a23a1 100644
 --- a/servo/components/style/gecko/selector_parser.rs
 +++ b/servo/components/style/gecko/selector_parser.rs
 @@ -15,6 +15,7 @@ use cssparser::{BasicParseError, BasicParseErrorKind, Parser};
@@ -97,7 +97,7 @@ index 6bf527b..08018fd 100644
  use std::fmt;
  use style_traits::{CssWriter, ParseError, StyleParseErrorKind, ToCss as ToCss_};
  use thin_vec::ThinVec;
-@@ -239,7 +240,7 @@ pub struct SelectorImpl;
+@@ -234,7 +235,7 @@ pub struct SelectorImpl;
  /// A set of extra data to carry along with the matching context, either for
  /// selector-matching or invalidation.
  #[derive(Default)]
@@ -106,7 +106,7 @@ index 6bf527b..08018fd 100644
      /// The invalidation data to invalidate doc-state pseudo-classes correctly.
      pub invalidation_data: InvalidationMatchingData,
  
-@@ -249,11 +250,11 @@ pub struct ExtraMatchingData<'a> {
+@@ -244,11 +245,11 @@ pub struct ExtraMatchingData<'a> {
  
      /// The style of the originating element in order to evaluate @container
      /// size queries affecting pseudo-elements.
@@ -152,10 +152,10 @@ index 4fe29098..01f41bb 100644
              UniqueArc::assume_init(arc).shareable()
          }
 diff --git a/servo/components/style/style_resolver.rs b/servo/components/style/style_resolver.rs
-index a082b2c..bc96fb7 100644
+index 47a112a..4e9ac8b 100644
 --- a/servo/components/style/style_resolver.rs
 +++ b/servo/components/style/style_resolver.rs
-@@ -522,7 +522,7 @@ where
+@@ -533,7 +533,7 @@ where
  
      fn match_pseudo(
          &mut self,
@@ -164,9 +164,9 @@ index a082b2c..bc96fb7 100644
          pseudo_element: &PseudoElement,
          visited_handling: VisitedHandlingMode,
      ) -> Option<MatchingResults> {
-@@ -558,7 +558,8 @@ where
-             self.context.shared.quirks_mode(),
+@@ -570,7 +570,8 @@ where
              NeedsSelectorFlags::Yes,
+             IgnoreNthChildForInvalidation::No,
          );
 -        matching_context.extra_data.originating_element_style = Some(originating_element_style);
 +        matching_context.extra_data.originating_element_style =
@@ -242,10 +242,10 @@ index f9d488b..74ea7c5 100644
      ) -> KleeneValue
      where
 diff --git a/servo/components/style/stylist.rs b/servo/components/style/stylist.rs
-index 81f30ee..bbb80e9 100644
+index 0607732..37209fc 100644
 --- a/servo/components/style/stylist.rs
 +++ b/servo/components/style/stylist.rs
-@@ -979,7 +979,7 @@ impl Stylist {
+@@ -949,7 +949,7 @@ impl Stylist {
          element: E,
          pseudo: &PseudoElement,
          rule_inclusion: RuleInclusion,
@@ -254,7 +254,7 @@ index 81f30ee..bbb80e9 100644
          parent_style: &Arc<ComputedValues>,
          is_probe: bool,
          matching_fn: Option<&dyn Fn(&PseudoElement) -> bool>,
-@@ -1125,7 +1125,7 @@ impl Stylist {
+@@ -1095,7 +1095,7 @@ impl Stylist {
          &self,
          guards: &StylesheetGuards,
          element: E,
@@ -263,7 +263,7 @@ index 81f30ee..bbb80e9 100644
          parent_style: &Arc<ComputedValues>,
          pseudo: &PseudoElement,
          is_probe: bool,
-@@ -1156,7 +1156,8 @@ impl Stylist {
+@@ -1127,7 +1127,8 @@ impl Stylist {
          );
  
          matching_context.pseudo_element_matching_fn = matching_fn;
@@ -273,8 +273,8 @@ index 81f30ee..bbb80e9 100644
  
          self.push_applicable_declarations(
              element,
-@@ -1189,7 +1190,8 @@ impl Stylist {
-                 needs_selector_flags,
+@@ -1161,7 +1162,8 @@ impl Stylist {
+                 IgnoreNthChildForInvalidation::No,
              );
              matching_context.pseudo_element_matching_fn = matching_fn;
 -            matching_context.extra_data.originating_element_style = Some(originating_element_style);
@@ -283,7 +283,7 @@ index 81f30ee..bbb80e9 100644
  
              self.push_applicable_declarations(
                  element,
-@@ -2502,7 +2504,7 @@ impl CascadeData {
+@@ -2510,7 +2512,7 @@ impl CascadeData {
                  .matches(
                      stylist.device(),
                      element,

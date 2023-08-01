@@ -2,12 +2,12 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+# This is the title of the page
 about-logging-title = Informazioni sui registri
 about-logging-page-title = Gestore registrazioni
 about-logging-current-log-file = File di log corrente:
 about-logging-new-log-file = Nuovo file di log:
 about-logging-currently-enabled-log-modules = Moduli di registrazione attualmente attivi:
-
 about-logging-log-tutorial = Consultare la pagina <a data-l10n-name="logging">HTTP Logging</a> per istruzioni sull’utilizzo di questo strumento.
 # This message is used as a button label, "Open" indicates an action.
 about-logging-open-log-file-dir = Apri cartella
@@ -32,9 +32,17 @@ about-logging-with-profiler-stacks-checkbox = Attiva analisi dello stack per mes
 
 about-logging-preset-networking-label = Rete
 about-logging-preset-networking-description = Moduli di registrazione per diagnosticare problemi di rete
+about-logging-preset-networking-cookie-label = Cookie
+about-logging-preset-networking-cookie-description = Moduli di registrazione per diagnosticare problemi con i cookie
+about-logging-preset-networking-websocket-label = WebSocket
+about-logging-preset-networking-websocket-description = Moduli di registrazione per diagnosticare problemi con WebSocket
+about-logging-preset-networking-http3-label = HTTP/3
+about-logging-preset-networking-http3-description = Moduli di registrazione per diagnosticare problemi con HTTP/3 e QUIC
 about-logging-preset-media-playback-label = Riproduzione file multimediali
 about-logging-preset-media-playback-description = Moduli di registrazione per diagnosticare problemi con la riproduzione di file multimediali (non relativi ad applicazioni di videoconferenza)
-about-logging-preset-custom-label = Personalizzate
+about-logging-preset-webrtc-label = WebRTC
+about-logging-preset-webrtc-description = Moduli di registrazione per diagnosticare problemi con chiamate WebRTC
+about-logging-preset-custom-label = Personalizzato
 about-logging-preset-custom-description = Moduli di registrazione selezionati manualmente
 
 # Error handling
@@ -52,3 +60,4 @@ about-logging-configuration-url-ignored = URL di configurazione ignorato
 about-logging-file-and-profiler-override = Impossibile forzare un file di output e allo stesso tempo ignorare le opzioni del profiler
 
 about-logging-configured-via-url = Opzione configurata tramite URL
+

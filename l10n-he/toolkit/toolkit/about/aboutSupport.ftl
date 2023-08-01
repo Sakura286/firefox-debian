@@ -18,6 +18,9 @@ support-addons-type = סוג
 support-addons-enabled = מופעלת
 support-addons-version = גרסה
 support-addons-id = מזהה
+legacy-user-stylesheets-enabled = פעיל
+legacy-user-stylesheets-stylesheet-types = גיליונות סגנונות
+legacy-user-stylesheets-no-stylesheets-found = לא נמצאו גליונות סגנונות
 security-software-title = תוכנת אבטחה
 security-software-type = סוג
 security-software-name = שם
@@ -167,6 +170,7 @@ media-codec-support-hw-decoding = קידוד חומרה
 media-codec-support-codec-name = שם קודק
 media-codec-support-supported = נתמך
 media-codec-support-unsupported = לא נתמך
+media-codec-support-error = מידע תמיכה במקודדים אינו זמין. יש לנסות שוב לאחר הפעלת קובץ מדיה.
 
 ##
 

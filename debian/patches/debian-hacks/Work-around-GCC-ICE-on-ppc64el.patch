@@ -7,10 +7,10 @@ Subject: Work around GCC ICE on ppc64el
  1 file changed, 9 insertions(+), 1 deletion(-)
 
 diff --git a/gfx/skia/moz.build b/gfx/skia/moz.build
-index 445eac8..7849315 100644
+index b768a83..34c5c56 100644
 --- a/gfx/skia/moz.build
 +++ b/gfx/skia/moz.build
-@@ -360,7 +360,15 @@ UNIFIED_SOURCES += [
+@@ -359,7 +359,15 @@ UNIFIED_SOURCES += [
      'skia/src/sksl/SkSLConstantFolder.cpp',
      'skia/src/sksl/SkSLContext.cpp',
      'skia/src/sksl/SkSLErrorReporter.cpp',

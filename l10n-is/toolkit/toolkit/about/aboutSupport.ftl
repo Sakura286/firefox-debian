@@ -15,6 +15,10 @@ support-addons-type = Tegund
 support-addons-enabled = Virkt
 support-addons-version = Útgáfa
 support-addons-id = Auðkenni
+legacy-user-stylesheets-title = Eldri stílblöð notanda
+legacy-user-stylesheets-enabled = Virkt
+legacy-user-stylesheets-stylesheet-types = Stílblöð
+legacy-user-stylesheets-no-stylesheets-found = Engin stílblöð fundust
 security-software-title = Öryggishugbúnaður
 security-software-type = Tegund
 security-software-name = Nafn
@@ -179,6 +183,7 @@ media-codec-support-hw-decoding = Vélbúnaðarafkóðun
 media-codec-support-codec-name = Heiti kóðunarlykils (codec)
 media-codec-support-supported = Stuðningur
 media-codec-support-unsupported = Óstutt
+media-codec-support-error = Upplýsingar um stuðning við kóðunarlykil eru ekki tiltækar. Reyndu aftur eftir að hafa spilað margmiðlunarskrá.
 
 ##
 

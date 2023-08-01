@@ -71,17 +71,6 @@ restart-later = Қайта қосуды кейін орындау
 ## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
 ##
 ## Variables:
-##   $name (String): name of the extension
-
-
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
@@ -205,25 +194,15 @@ containers-remove-cancel-button = Бұл контейнерді өшірмеу
 language-and-appearance-header = Тіл және сыртқы түрі
 preferences-web-appearance-header = Веб-сайттың сыртқы түрі
 preferences-web-appearance-description = Кейбір веб-сайттар түс схемасын сіздің қалауыңызға қарай бейімдейді. Сол сайттар үшін қандай түс схемасын пайдаланғыңыз келетінін таңдаңыз.
-preferences-web-appearance-choice-browser = { -brand-short-name } темасы
-preferences-web-appearance-choice-system = Жүйелік тема
 preferences-web-appearance-choice-auto = Автоматты түрде
 preferences-web-appearance-choice-light = Ашық түсті
 preferences-web-appearance-choice-dark = Күңгірт түсті
-preferences-web-appearance-choice-tooltip-browser =
-    .title = Веб-сайттар фоны мен құрамасы үшін { -brand-short-name } тема параметрлерін сәйкестендіру.
-preferences-web-appearance-choice-tooltip-system =
-    .title = Веб-сайттар фоны мен мазмұны үшін жүйе параметрлерін сәйкестендіру.
 preferences-web-appearance-choice-tooltip-auto =
     .title = Жүйе баптаулары мен { -brand-short-name } темасы негізінде веб-сайттың фоны мен мазмұнын автоматты түрде өзгертіңіз.
 preferences-web-appearance-choice-tooltip-light =
     .title = Веб-сайттар фоны мен мазмұны үшін ашық түсті көріністі пайдалану.
 preferences-web-appearance-choice-tooltip-dark =
     .title = Веб-сайттар фоны мен мазмұны үшін күңгірт түсті көріністі пайдалану.
-preferences-web-appearance-choice-input-browser =
-    .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
-preferences-web-appearance-choice-input-system =
-    .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
 preferences-web-appearance-choice-input-auto =
     .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
@@ -478,6 +457,9 @@ browsing-use-onscreen-keyboard =
 browsing-use-cursor-navigation =
     .label = Парақтарға навигация жасау үшін әрқашан курсор батырмаларын қолдану
     .accesskey = н
+browsing-use-full-keyboard-navigation =
+    .label = Форманы басқару элементтері мен сілтемелер арасында фокусты ауыстыру үшін табуляция пернесін қолданыңыз
+    .accesskey = т
 browsing-search-on-start-typing =
     .label = Мәтін терілген кезде оны парақтан іздей бастау
     .accesskey = т
@@ -518,10 +500,6 @@ home-newtabs-mode-label = Жаңа беттер
 home-restore-defaults =
     .label = Бастапқы мәндерін қайтару
     .accesskey = ы
-# "Firefox" should be treated as a brand and kept in English,
-# while "Home" and "(Default)" can be localized.
-home-mode-choice-default =
-    .label = Firefox үй парағы (Бастапқы)
 home-mode-choice-default-fx =
     .label = { -firefox-home-brand-name } (Үнсіз келісім бойынша)
 home-mode-choice-custom =
@@ -547,8 +525,6 @@ choose-bookmark =
 
 ## Home Section - Firefox Home Content Customization
 
-home-prefs-content-header = Firefox үй парағы құрамасы
-home-prefs-content-description = Firefox үй парағында қандай құраманы көргіңіз келетінді таңдаңыз.
 home-prefs-content-header2 = { -firefox-home-brand-name } мазмұны
 home-prefs-content-description2 = { -firefox-home-brand-name } үй парағында қандай құраманы көргіңіз келетінді таңдаңыз.
 home-prefs-search-header =
@@ -558,10 +534,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Сіз сақтайтын немесе шолатын сайттар
 home-prefs-shortcuts-by-option-sponsored =
     .label = Демеушілік жарлықтары
-
-## Variables:
-##  $provider (String): Name of the corresponding content provider, e.g "Pocket".
-
 
 ## Variables:
 ##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
@@ -681,10 +653,6 @@ containers-settings-button =
 containers-remove-button =
     .label = Өшіру
 
-## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
-## more discrete ("signed in" no longer means "and sync is connected").
-
-
 ## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
@@ -702,9 +670,6 @@ sync-signedout-account-signin3 =
 # They can be moved within the sentence as needed to adapt
 # to your language, but should not be changed or translated.
 sync-mobile-promo = Firefox қолданбасын <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> немесе <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a> үшін жүктеп алып, мобильді құрылғыңызбен синхрондаңыз.
-
-## Firefox Account - Signed in
-
 
 ## Firefox account - Signed in
 
@@ -754,7 +719,6 @@ prefs-syncing-button =
 
 ## The list of things currently syncing.
 
-sync-currently-syncing-heading = Сіз қазір осы элементтерді синхрондап жатырсыз:
 sync-syncing-across-devices-heading = Сіз бұл элементтерді барлық қосылған құрылғыларға синхрондаудасыз:
 sync-currently-syncing-bookmarks = Бетбелгілер
 sync-currently-syncing-history = Тарих
@@ -770,13 +734,6 @@ sync-change-options =
 
 ## The "Choose what to sync" dialog.
 
-sync-choose-what-to-sync-dialog =
-    .title = Нені синхрондауды таңдаңыз
-    .style = width: 36em; min-height: 35em;
-    .buttonlabelaccept = Өзгерістерді сақтау
-    .buttonaccesskeyaccept = с
-    .buttonlabelextra2 = Байланысты үзу…
-    .buttonaccesskeyextra2 = з
 sync-choose-what-to-sync-dialog3 =
     .title = Нені синхрондауды таңдаңыз
     .style = min-width: 36em;
@@ -863,8 +820,8 @@ forms-breach-alerts =
     .label = Бұзылған веб-сайттардың парольдері туралы ескертулерді көрсету
     .accesskey = б
 forms-breach-alerts-learn-more-link = Көбірек білу
-relay-integration =
-    .label = { -brand-short-name } парольдер басқарушысыңыз ішінде { -relay-brand-name } іске қосыңыз
+preferences-relay-integration-checkbox =
+    .label = Электрондық пошта адресіңізді қорғау үшін { -relay-brand-name } эл. пошта маскаларын ұсыну
 relay-integration-learn-more-link = Көбірек білу
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =
@@ -980,8 +937,6 @@ sitedata-option-block-cross-site-cookies =
     .label = Сайтаралық бақылау трекерлері, және қалған сайтаралық cookie файлдарын оқшаулау
 sitedata-option-block-unvisited =
     .label = Қаралмаған веб-сайттардан cookies файлдары
-sitedata-option-block-all-third-party =
-    .label = Барлық үшінші жақты cookies файлдары (веб-сайттар жұмысының бұзылуына себеп болуы мүмкін)
 sitedata-option-block-all-cross-site-cookies =
     .label = Барлық сайтаралық cookies файлдары (веб-сайттар сынуына әкеп соғуы мүмкін)
 sitedata-option-block-all =
@@ -1061,7 +1016,6 @@ content-blocking-etp-strict-desc = Қатаңырақ қорғаныс, біра
 content-blocking-etp-custom-desc = Қай трекерлер мен скрипттерді блоктауды таңдаңыз.
 content-blocking-etp-blocking-desc = { -brand-short-name } келесілерді бұғаттайды:
 content-blocking-private-windows = Жекелік шолу терезелерінде бақылайтын құрама
-content-blocking-cross-site-cookies-in-all-windows = Барлық терезелердегі сайтаралық cookie файлдары (бақылау cookie файлдарын қоса)
 content-blocking-cross-site-cookies-in-all-windows2 = Барлық терезелердегі сайтаралық cookie файлдары
 content-blocking-cross-site-tracking-cookies = Сайтаралық бақылайтын cookie файлдары
 content-blocking-all-cross-site-cookies-private-windows = Жекелік шолу терезелеріндегі сайтаралық cookie файлдары
@@ -1070,15 +1024,9 @@ content-blocking-social-media-trackers = Әлеуметтік желілер т�
 content-blocking-all-cookies = Барлық cookie файлдары
 content-blocking-unvisited-cookies = Қаралмаған сайттардың cookies файлдары
 content-blocking-all-windows-tracking-content = Барлық терезелердегі бақылайтын құрама
-content-blocking-all-third-party-cookies = Барлық үшінші жақты cookies
 content-blocking-all-cross-site-cookies = Барлық сайтаралық cookie файлдары
 content-blocking-cryptominers = Криптомайнерлер
 content-blocking-fingerprinters = Баспаны жинаушылар
-# "Test pilot" is used as a verb. Possible alternatives:
-# "Be the first to try", "Join an early experiment".
-content-blocking-etp-standard-tcp-rollout-checkbox =
-    .label = Біздің барлық уақыттағы ен күшті жекеілкті қорғауды сынап көріңіз
-    .accesskey = т
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 
@@ -1278,21 +1226,37 @@ preferences-doh-expand-section =
 preferences-doh-setting-default =
     .label = Қалыпты қорғаныс
     .accesskey = л
+preferences-doh-default-desc = { -brand-short-name } жекелігіңізді қорғау үшін қауіпсіз DNS қашан пайдалану керектігін шешеді.
+preferences-doh-default-detailed-desc-1 = Қауіпсіз DNS қолжетімді аймақтарда пайдалану
+preferences-doh-default-detailed-desc-2 = Қауіпсіз DNS провайдеріне қатысты мәселе болса, үнсіз келісім DNS провайдерін пайдалану
 preferences-doh-default-detailed-desc-3 = Мүмкін болса, жергілікті провайдерді пайдалану
+preferences-doh-default-detailed-desc-4 = VPN, ата-аналық бақылау немесе кәсіпорын саясаттары белсенді болғанда сөндіру
+preferences-doh-default-detailed-desc-5 = Желі { -brand-short-name } өніміне қауіпсіз DNS пайдаланбау керектігін айтқан кезде сөндіру
 preferences-doh-setting-enabled =
     .label = Жақсартылған қорғаныс
     .accesskey = а
+preferences-doh-enabled-desc = Сіз қауіпсіз DNS пайдалану уақытын өзіңіз басқарасыз және провайдеріңізді таңдайсыз.
 preferences-doh-enabled-detailed-desc-1 = Сіз тандаған провайдерді пайдалану
+preferences-doh-enabled-detailed-desc-2 = Үнсіз келісім DNS провайдерін тек қауіпсіз DNS провайдеріне қатысты мәселе болса, пайдалану
 preferences-doh-setting-strict =
     .label = Максималды қорғаныс
     .accesskey = М
+preferences-doh-strict-desc = { -brand-short-name }әрқашан қауіпсіз DNS пайдаланады. Жүйенің DNS жүйесін пайдаланбас бұрын қауіпсіздік тәуекел қаупі туралы ескертуді көресіз.
 preferences-doh-strict-detailed-desc-1 = Тек сіз тандаған провайдерді пайдалану
 preferences-doh-strict-detailed-desc-2 = Қауіпсіз DNS қолжетімді болмаса, әрқашан ескерту
 preferences-doh-strict-detailed-desc-3 = Қауіпсіз DNS қолжетімді болмаса, сайттар жүктелмейді немесе дұрыс жұмыс істемейді
 preferences-doh-setting-off =
     .label = Сөндіру
     .accesskey = С
+preferences-doh-off-desc = Үнсіз келісім DNS шешушісін қолдану
+preferences-doh-checkbox-warn =
+    .label = Үшінші тарап қауіпсіз DNS-ке белсенді түрде кедергі жасаса, ескерту
+    .accesskey = е
 preferences-doh-select-resolver = Провайдерді таңдау:
+preferences-doh-exceptions-description = { -brand-short-name } бұл сайттарда қауіпсіз DNS пайдаланбайды
+preferences-doh-manage-exceptions =
+    .label = Ережеден тыс жағдайларды басқару…
+    .accesskey = р
 
 ## The following strings are used in the Download section of settings
 

@@ -224,8 +224,9 @@ menu-history-undo-menu =
     .label = Tabiau Wedi'u Cau'n Ddiweddar
 menu-history-undo-window-menu =
     .label = Ffenestri wedi eu Cau yn Ddiweddar
-menu-history-reopen-all-tabs = Ailagor Pob Tab
-menu-history-reopen-all-windows = Ailagor Pob Ffenestr
+# "Search" is a verb, as in "Search in History"
+menu-history-search =
+    .label = Hanes Chwilio
 
 ## Bookmarks Menu
 
@@ -234,14 +235,13 @@ menu-bookmarks-menu =
     .accesskey = T
 menu-bookmarks-manage =
     .label = Rheoli Nodau Tudalen
-menu-bookmark-current-tab =
-    .label = Gosod Nod Tudalen i'r Tab Cyfredol
-menu-bookmark-edit =
-    .label = Golygu'r Nod Tudalen
 menu-bookmark-tab =
     .label = Gosod Nod Tudalen i'r Tab Cyfredol…
 menu-edit-bookmark =
     .label = Golygu'r Nod Tudalen…
+# "Search" is a verb, as in "Search in bookmarks"
+menu-bookmarks-search =
+    .label = Chwilio'r Nodau Tudalen
 menu-bookmarks-all-tabs =
     .label = Nod Tudalen i Bob Tab…
 menu-bookmarks-toolbar =

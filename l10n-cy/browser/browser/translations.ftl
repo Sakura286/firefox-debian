@@ -5,6 +5,17 @@
 # The button for "Firefox Translations" in the url bar.
 urlbar-translations-button =
     .tooltiptext = Cyfieithu'r dudalen hon
+# If your language requires declining the language name, a possible solution
+# is to adapt the structure of the phrase, or use a support noun, e.g.
+# `Page translated from: { $fromLanguage }. Current target language: { $toLanguage }`
+#
+# Variables:
+#   $fromLanguage (string) - The original language of the document.
+#   $toLanguage (string) - The target language of the translation.
+urlbar-translations-button-translated =
+    .tooltiptext = Tudalen wedi'i chyfieithu o { $fromLanguage } i { $toLanguage }
+urlbar-translations-button-loading =
+    .tooltiptext = Wrthi'n cyfieithu
 translations-panel-settings-button =
     .aria-label = Rheoli gosodiadau cyfieithu
 # Text displayed on a language dropdown when the language is in beta

@@ -71,17 +71,6 @@ restart-later = Ponovo pokreni kasnije
 ## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
 ##
 ## Variables:
-##   $name (String): name of the extension
-
-
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
 ##   $name (string) - Name of the extension
 
 # This string is shown after the user disables an extension to notify the user
@@ -116,6 +105,11 @@ startup-restore-warn-on-quit =
     .label = Upozorava te prilikom izlaska iz preglednika
 disable-extension =
     .label = Onemogući dodatak
+preferences-data-migration-header = Uvezi podatke preglednika
+preferences-data-migration-description = Uvezi zabilješke, lozinke, povijest i podatke za automatsku ispunu u { -brand-short-name }.
+preferences-data-migration-button =
+    .label = Uvezi podatke (m)
+    .accesskey = m
 tabs-group-header = Kartice
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab kruži kroz kartice redoslijedom zadnjeg korištenja
@@ -129,6 +123,9 @@ confirm-on-close-multiple-tabs =
 warn-on-open-many-tabs =
     .label = Upozorava te prilikom otvaranja višestrukih kartica, što može usporiti { -brand-short-name }
     .accesskey = u
+switch-to-new-tabs =
+    .label = Kod otvaranja poveznice, slike ili medija u novoj kartici, odmah prijeđi na nju
+    .accesskey = h
 show-tabs-in-taskbar =
     .label = Prikaži preglede kartica u Windows traci zadataka
     .accesskey = k
@@ -162,7 +159,7 @@ containers-disable-alert-ok-button =
 containers-disable-alert-cancel-button = Ostavi aktivirano
 containers-remove-alert-title = Ukloniti ovaj kontejner?
 # Variables:
-#   $count (Number) - Number of tabs that will be closed.
+#   $count (number) - Number of tabs that will be closed.
 containers-remove-alert-msg =
     { $count ->
         [one] Ako sad ukloniš kontejnerske kartice, zatvorit će se { $count } kontejnerska kartica. Zaista želiš ukloniti kontejnerske kartice?
@@ -175,11 +172,14 @@ containers-remove-cancel-button = Nemoj ukloniti ovaj kontejner
 ## General Section - Language & Appearance
 
 language-and-appearance-header = Jezik i izgled
-preferences-web-appearance-choice-browser = { -brand-short-name } tema
-preferences-web-appearance-choice-system = Tema sustava
+preferences-web-appearance-header = Izgled web-stranica
+preferences-web-appearance-description = Neke web-stranice prilagođavaju svoju shemu boja prema tvojim preferencijama. Odaberi koju shemu boja želiš koristiti na tim stranicama.
 preferences-web-appearance-choice-auto = Automatski
 preferences-web-appearance-choice-light = Svijetla
 preferences-web-appearance-choice-dark = Tamna
+# This message contains one link. It can be moved within the sentence as needed
+# to adapt to your language, but should not be changed.
+preferences-web-appearance-footer = Upravljaj temama za { -brand-short-name } u sekciji <a data-l10n-name="themes-link">Dodaci i teme</a>
 preferences-colors-header = Boje
 preferences-colors-manage-button =
     .label = Upravljaj bojama …
@@ -196,6 +196,8 @@ advanced-fonts =
 preferences-zoom-header = Zumiranje
 preferences-default-zoom = Standardni postotak zumiranja
     .accesskey = z
+# Variables:
+#   $percentage (number) - Zoom percentage value
 preferences-default-zoom-value =
     .label = { $percentage }%
 preferences-zoom-text-only =
@@ -288,15 +290,15 @@ applications-manage-app =
 applications-always-ask =
     .label = Uvijek pitaj
 # Variables:
-#   $type-description (String) - Description of the type (e.g "Portable Document Format")
-#   $type (String) - the MIME type (e.g application/binary)
+#   $type-description (string) - Description of the type (e.g "Portable Document Format")
+#   $type (string) - The MIME type (e.g application/binary)
 applications-type-description-with-type = { $type-description } ({ $type })
 # Variables:
-#   $extension (String) - file extension (e.g .TXT)
-#   $type (String) - the MIME type (e.g application/binary)
+#   $extension (string) - File extension (e.g .TXT)
+#   $type (string) - The MIME type (e.g application/binary)
 applications-file-ending-with-type = { applications-file-ending } ({ $type })
 # Variables:
-#   $plugin-name (String) - Name of a plugin (e.g Adobe Flash)
+#   $plugin-name (string) - Name of a plugin (e.g Adobe Flash)
 applications-use-plugin-in =
     .label = Koristi { $plugin-name } (u { -brand-short-name })
 applications-open-inapp =
@@ -332,6 +334,8 @@ play-drm-content =
 play-drm-content-learn-more = Saznaj više
 update-application-title = { -brand-short-name } dopune
 update-application-description = Aktualiziraj { -brand-short-name } za najbolju performancu, stabilnost i sigurnost.
+# Variables:
+# $version (string) - Firefox version
 update-application-version = Verzija { $version } <a data-l10n-name="learn-more">Što je novo</a>
 update-history =
     .label = Prikaži povijest nadogradnji …
@@ -377,7 +381,7 @@ performance-limit-content-process-option = Granica procesiranja sadržaja
 performance-limit-content-process-enabled-desc = Dodatni procesi sadržaja mogu poboljšati performansu kad koristiš više kartica, ali će koristiti i više memorije.
 performance-limit-content-process-blocked-desc = Izmjena broja procesa sadržaja je moguća samo s višeprocesnim { -brand-short-name }om. <a data-l10n-name="learn-more">Saznaj kako provjeriti je li višeprocesni rad aktiviran.</a>
 # Variables:
-#   $num - default value of the `dom.ipc.processCount` pref.
+#   $num (number) - Default value of the `dom.ipc.processCount` pref.
 performance-default-content-process-count =
     .label = { $num } (standardno)
 
@@ -436,10 +440,6 @@ home-newtabs-mode-label = Nove kartice
 home-restore-defaults =
     .label = Vrati standardne vrijednosti
     .accesskey = r
-# "Firefox" should be treated as a brand and kept in English,
-# while "Home" and "(Default)" can be localized.
-home-mode-choice-default =
-    .label = Početna Firefox stranica (standardno)
 home-mode-choice-custom =
     .label = Prilagođeni URL-ovi…
 home-mode-choice-blank =
@@ -463,8 +463,6 @@ choose-bookmark =
 
 ## Home Section - Firefox Home Content Customization
 
-home-prefs-content-header = Sadržaj početne Firefox stranice
-home-prefs-content-description = Odaberi sadržaj koji želiš na početnoj Firefox stranici.
 home-prefs-search-header =
     .label = Web pretraga
 home-prefs-shortcuts-header =
@@ -472,10 +470,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Stranice koje spremiš ili posjetiš
 home-prefs-shortcuts-by-option-sponsored =
     .label = Sponzorirani prečaci
-
-## Variables:
-##  $provider (String): Name of the corresponding content provider, e.g "Pocket".
-
 
 ## Variables:
 ##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
@@ -507,6 +501,8 @@ home-prefs-recent-activity-description = Izbor nedavno posjećenih stranica i sa
 home-prefs-snippets-header =
     .label = Kratke obavijesti
 home-prefs-snippets-description-new = Savjeti i vijesti od { -vendor-short-name } i { -brand-product-name }
+# Variables:
+#   $num (number) - Number of rows displayed
 home-prefs-sections-rows-option =
     .label =
         { $num ->
@@ -567,7 +563,7 @@ search-find-more-link = Pronađi daljnje tražilice
 # ('Duplicate' is an adjective)
 search-keyword-warning-title = Postojeća ključna riječ
 # Variables:
-#   $name (String) - Name of a search engine.
+#   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Odabrana je ključna riječ koju trenutačno koristi "{ $name }". Odaberi jednu drugu.
 search-keyword-warning-bookmark = Odabrana je ključna riječ koju koristi zabilješka. Odaberi jednu drugu.
 
@@ -587,10 +583,6 @@ containers-settings-button =
 containers-remove-button =
     .label = Ukloni
 
-## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
-## more discrete ("signed in" no longer means "and sync is connected").
-
-
 ## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
@@ -608,9 +600,6 @@ sync-signedout-account-signin3 =
 # They can be moved within the sentence as needed to adapt
 # to your language, but should not be changed or translated.
 sync-mobile-promo = Preuzmi Firefox za <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> ili <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a> za sinkroniziranje s tvojim mobilnim uređajem.
-
-## Firefox Account - Signed in
-
 
 ## Firefox account - Signed in
 
@@ -660,7 +649,6 @@ prefs-syncing-button =
 
 ## The list of things currently syncing.
 
-sync-currently-syncing-heading = Trenutačno sinkroniziraš ove stavke:
 sync-currently-syncing-bookmarks = Zabilješke
 sync-currently-syncing-history = Povijest
 sync-currently-syncing-tabs = Otvorene kartice
@@ -675,13 +663,6 @@ sync-change-options =
 
 ## The "Choose what to sync" dialog.
 
-sync-choose-what-to-sync-dialog =
-    .title = Odaberi što će se sinkronizirati
-    .style = width: 36em; min-height: 35em;
-    .buttonlabelaccept = Spremi izmjene
-    .buttonaccesskeyaccept = S
-    .buttonlabelextra2 = Odspoji …
-    .buttonaccesskeyextra2 = d
 sync-choose-what-to-sync-dialog3 =
     .title = Odaberi što će se sinkronizirati
     .style = min-width: 36em;
@@ -856,8 +837,8 @@ history-clear-button =
 sitedata-header = Kolačići i podaci web stranice
 sitedata-total-size-calculating = Izračunavanje veličine podataka web stranice i privremene memorije…
 # Variables:
-#   $value (Number) - Value of the unit (for example: 4.6, 500)
-#   $unit (String) - Name of the unit (for example: "bytes", "KB")
+#   $value (number) - Value of the unit (for example: 4.6, 500)
+#   $unit (string) - Name of the unit (for example: "bytes", "KB")
 sitedata-total-size = Tvoji spremljeni kolačići, podaci web stranica i privremena memorija trenutačno zauzimaju { $value } { $unit } prostora na disku.
 sitedata-learn-more = Saznaj više
 sitedata-delete-on-close =
@@ -878,8 +859,6 @@ sitedata-option-block-cross-site-trackers =
     .label = Programi za praćenje među različitim web lokacijama
 sitedata-option-block-unvisited =
     .label = Kolačići neposjećenih web-stranica
-sitedata-option-block-all-third-party =
-    .label = Sve kolačiće trećih strana (može uzrokovati greške na stranici)
 sitedata-option-block-all =
     .label = Sve kolačiće (uzrokovat će greške na stranicama)
 sitedata-clear =
@@ -949,7 +928,6 @@ content-blocking-etp-strict-desc = Jača zaštita, ali može prouzročiti proble
 content-blocking-etp-custom-desc = Odaberi programe za praćenje i skripte koje želiš blokirati.
 content-blocking-etp-blocking-desc = { -brand-short-name } blokira sljedeće:
 content-blocking-private-windows = Praćenje sadržaja u privatnim prozorima
-content-blocking-cross-site-cookies-in-all-windows = Međustranični kolačići u svim prozorima (uključujući kolačiće za praćenje)
 content-blocking-cross-site-tracking-cookies = Višestranični kolačići za praćenje
 content-blocking-all-cross-site-cookies-private-windows = Međustranični kolačići u privatnim prozorima
 content-blocking-cross-site-tracking-cookies-plus-isolate = Pratitelji između više stranica, te izoliranje preostalih kolačića
@@ -957,7 +935,6 @@ content-blocking-social-media-trackers = Programi za praćenje s društvenih mre
 content-blocking-all-cookies = Sve kolačiće
 content-blocking-unvisited-cookies = Kolačići neposjećenih stranica
 content-blocking-all-windows-tracking-content = Praćenje sadržaja u svim prozorima
-content-blocking-all-third-party-cookies = Svi kolačići trećih strana
 content-blocking-cryptominers = Kripto-rudari
 content-blocking-fingerprinters = Jedinstvene otiske
 

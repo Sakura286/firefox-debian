@@ -58,6 +58,7 @@ migration-bookmarks-option-label = ਬੁੱਕਮਾਰਕ
 migration-favorites-option-label = ਪਸੰਦਾਂ
 migration-logins-and-passwords-option-label = ਸੰਭਾਲੇ ਹੋਏ ਲਾਗਇਨ ਅਤੇ ਪਾਸਵਰਡ
 migration-history-option-label = ਬਰਾਊਜ਼ਰ ਅਤੀਤ
+migration-extensions-option-label = ਇਕਸਟੈਨਸ਼ਨ
 migration-form-autofill-option-label = ਫ਼ਾਰਮ ਆਪੇ-ਭਰਨ ਵਾਲਾ ਡਾਟਾ
 migration-payment-methods-option-label = ਭੁਗਤਾਨ ਦੇ ਢੰਗ
 migration-cookies-option-label = ਕੂਕੀਜ਼
@@ -68,6 +69,7 @@ migration-passwords-from-file-success-header = ਪਾਸਵਰਡ ਕਾਮਯ�
 migration-passwords-from-file = ਪਾਸਵਰਡਾਂ ਲਈ ਫ਼ਾਇਲ ਦੀ ਜਾਂਚ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ
 migration-passwords-new = ਨਵੇਂ ਪਾਸਵਰਡ
 migration-passwords-updated = ਮੌਜੂਦਾ ਪਾਸਵਰਡ
+migration-passwords-from-file-no-valid-data = ਫ਼ਾਈਲ ਵਿੱਚ ਕੋਈ ਵੀ ਵਾਜਬ ਪਾਸਵਰਡ ਡਾਟਾ ਨਹੀਂ ਹੈ। ਹੋਰ ਫ਼ਾਈਲ ਚੁਣੋ।
 migration-passwords-from-file-picker-title = ਪਾਸਵਰਡ ਫ਼ਾਇਲ ਦਰਾਮਦ ਕਰੋ
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
@@ -149,13 +151,21 @@ migration-list-bookmark-label = ਬੁੱਕਮਾਰਕ
 migration-list-favorites-label = ਪਸੰਦਾਂ
 migration-list-password-label = ਪਾਸਵਰਡ
 migration-list-history-label = ਅਤੀਤ
+migration-list-extensions-label = ਇਕਸਟੈਨਸ਼ਨ
 migration-list-autofill-label = ਆਪੇ-ਭਰ ਵਾਲਾ ਡਾਟਾ
 migration-list-payment-methods-label = ਭੁਗਤਾਨ ਦੇ ਢੰਗ
 
 ##
 
 migration-wizard-progress-header = ਡਾਟਾ ਦਰਾਮਦ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ
+# This header appears in the final page of the migration wizard only if
+# all resources were imported successfully.
 migration-wizard-progress-done-header = ਡਾਟਾ ਕਾਮਯਾਬੀ ਨਾਲ ਦਰਾਮਦ ਕੀਤਾ ਗਿਆ
+# This header appears in the final page of the migration wizard if only
+# some of the resources were imported successfully. This is meant to be
+# distinct from migration-wizard-progress-done-header, which is only shown
+# if all resources were imported successfully.
+migration-wizard-progress-done-with-warnings-header = ਡਾਟਾ ਦਰਾਮਦ ਕਰਨਾ ਪੂਰਾ ਹੈ
 migration-wizard-progress-icon-in-progress =
     .aria-label = …ਦਰਾਮਦ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ
 migration-wizard-progress-icon-completed =
@@ -190,6 +200,35 @@ migration-wizard-progress-success-favorites =
         [one] { $quantity } ਪਸੰਦ
        *[other] { $quantity } ਪਸੰਦੀਦਾ
     }
+
+## The import process identifies extensions installed in other supported
+## browsers and installs the corresponding (matching) extensions compatible
+## with Firefox, if available.
+
+# Shown in the migration wizard after importing all matched extensions
+# from supported browsers.
+#
+# Variables:
+#   $quantity (Number): the number of successfully imported extensions
+migration-wizard-progress-success-extensions =
+    { $quantity ->
+        [one] { $quantity } ਇਕਸਟੈਨਸ਼ਨ
+       *[other] { $quantity } ਇਕਸਟੈਨਸ਼ਨ
+    }
+# Shown in the migration wizard after importing a partial amount of
+# matched extensions from supported browsers.
+#
+# Variables:
+#   $matched (Number): the number of matched imported extensions
+#   $quantity (Number): the number of total extensions found during import
+migration-wizard-progress-partial-success-extensions = { $quantity } ਇਕਸਟੈਨਸ਼ਨਾਂ ਵਿੱਚੋਂ { $matched }
+# Shown in the migration wizard if there are no matched extensions
+# on import from supported browsers.
+migration-wizard-progress-no-matched-extensions = ਕੋਈ ਵੀ ਮਿਲਦੀ ਇਕਸਟੈਨਸ਼ਨ ਨਹੀਂ ਹੈ
+migration-wizard-progress-extensions-addons-link = { -brand-short-name } ਲਈ ਇਕਸਟੈਨਸ਼ਨਾਂ ਬਰਾਊਜ਼ ਕਰੋ
+
+##
+
 # Shown in the migration wizard after importing passwords from another
 # browser has completed.
 #

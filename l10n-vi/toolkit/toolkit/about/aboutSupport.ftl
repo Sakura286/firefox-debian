@@ -15,6 +15,10 @@ support-addons-type = Kiểu
 support-addons-enabled = Đã bật
 support-addons-version = Phiên bản
 support-addons-id = ID
+legacy-user-stylesheets-title = Stylesheet của người dùng (cũ)
+legacy-user-stylesheets-enabled = Hoạt động
+legacy-user-stylesheets-stylesheet-types = Stylesheet
+legacy-user-stylesheets-no-stylesheets-found = Không phát hiện stylesheet nào
 security-software-title = Phần mềm bảo mật
 security-software-type = Kiểu
 security-software-name = Tên
@@ -179,6 +183,7 @@ media-codec-support-hw-decoding = Giải mã phần cứng
 media-codec-support-codec-name = Tên codec
 media-codec-support-supported = Được hỗ trợ
 media-codec-support-unsupported = Không hỗ trợ
+media-codec-support-error = Không có thông tin Codec được hỗ trợ. Hãy thử lại sau khi phát tập tin phương tiện.
 
 ##
 

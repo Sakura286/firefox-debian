@@ -58,6 +58,7 @@ migration-bookmarks-option-label = Bokmerke
 migration-favorites-option-label = Favorittar
 migration-logins-and-passwords-option-label = Lagra innloggingar og passord
 migration-history-option-label = Nettlesarhistorikk
+migration-extensions-option-label = Utvidingar
 migration-form-autofill-option-label = Autofylldata for skjema
 migration-payment-methods-option-label = Betalingsmåtar
 migration-cookies-option-label = Infokapslar
@@ -148,6 +149,7 @@ migration-list-bookmark-label = bokmerke
 migration-list-favorites-label = favorittar
 migration-list-password-label = passord
 migration-list-history-label = historikk
+migration-list-extensions-label = Utvidingar
 migration-list-autofill-label = autofylldata
 migration-list-payment-methods-label = betalingsmåtar
 
@@ -189,6 +191,31 @@ migration-wizard-progress-success-favorites =
         [one] { $quantity } favoritt
        *[other] { $quantity } favorittar
     }
+
+## The import process identifies extensions installed in other supported
+## browsers and installs the corresponding (matching) extensions compatible
+## with Firefox, if available.
+
+# Shown in the migration wizard after importing all matched extensions
+# from supported browsers.
+#
+# Variables:
+#   $quantity (Number): the number of successfully imported extensions
+migration-wizard-progress-success-extensions =
+    { $quantity ->
+        [one] { $quantity } utviding
+       *[other] { $quantity } utvidingar
+    }
+# Shown in the migration wizard after importing a partial amount of
+# matched extensions from supported browsers.
+#
+# Variables:
+#   $matched (Number): the number of matched imported extensions
+#   $quantity (Number): the number of total extensions found during import
+migration-wizard-progress-partial-success-extensions = { $matched } av { $quantity } utvidingar
+
+##
+
 # Shown in the migration wizard after importing passwords from another
 # browser has completed.
 #

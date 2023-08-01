@@ -36,6 +36,7 @@ migration-wizard-migrator-display-name-chromium-edge-beta = Microsoft Edge Beta
 migration-wizard-migrator-display-name-edge-legacy = Microsoft Edge Legacy
 migration-wizard-migrator-display-name-firefox = Firefox
 migration-wizard-migrator-display-name-file-password-csv = Gronidła z CSV-dataje
+migration-wizard-migrator-display-name-file-bookmarks = Cytańske znamjenja z HTML-dataje
 migration-wizard-migrator-display-name-ie = Microsoft Internet Explorer
 migration-wizard-migrator-display-name-opera = Opera
 migration-wizard-migrator-display-name-opera-gx = Opera GX
@@ -57,13 +58,18 @@ migration-bookmarks-option-label = Cytańske znamjenja
 migration-favorites-option-label = Fawority
 migration-logins-and-passwords-option-label = Skłaźone pśizjawjenja a gronidła
 migration-history-option-label = Pśeglědowańska historija
+migration-extensions-option-label = Rozšyrjenja
 migration-form-autofill-option-label = Daty za awtomatiske wupołnjenje formularow
 migration-payment-methods-option-label = Płaśeńske metody
+migration-cookies-option-label = Cookieje
+migration-session-option-label = Wokna a rejtariki
+migration-otherdata-option-label = Druge daty
 migration-passwords-from-file-progress-header = Dataju gronidłow importěrowaś
 migration-passwords-from-file-success-header = Gronidła su se wuspěšnje importěrowali
 migration-passwords-from-file = Dataja za gronidła se pśeglědujo
 migration-passwords-new = Nowe gronidła
 migration-passwords-updated = Eksistěrujuce gronidła
+migration-passwords-from-file-no-valid-data = Dataje płaśiwe daty gronidłow njewopśimujo. Wubjeŕśo drugu dataju.
 migration-passwords-from-file-picker-title = Dataju gronidłow importěrowaś
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
@@ -103,6 +109,33 @@ migration-wizard-progress-success-updated-passwords =
         [few] { $updatedEntries } su se zaktualizěrowali
        *[other] { $updatedEntries } jo se zaktualizěrowało
     }
+migration-bookmarks-from-file-picker-title = Dataju cytańskich znamjenjow importěrowaś
+migration-bookmarks-from-file-progress-header = Cytańske znamjenja importěrowaś
+migration-bookmarks-from-file = Cytańske znamjenja
+migration-bookmarks-from-file-success-header = Cytańske znamjenja su se wuspěšnje importěrowali
+migration-bookmarks-from-file-no-valid-data = Dataje daty cytańskich znamjenjow njewopśimujo. Wubjeŕśo drugu dataju.
+# A description for the .html file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-html-filter-title =
+    { PLATFORM() ->
+        [macos] HTML-dokument
+       *[other] HTML-dataja
+    }
+# A description for the .json file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-json-filter-title = JSON-dataja
+# Shown in the migration wizard after importing bookmarks from a file
+# has completed.
+#
+# Variables:
+#  $newEntries (Number): the number of imported bookmarks.
+migration-wizard-progress-success-new-bookmarks =
+    { $newEntries ->
+        [one] { $newEntries } cytańske znamje
+        [two] { $newEntries } cytańskej znamjeni
+        [few] { $newEntries } cytańske znamjenja
+       *[other] { $newEntries } cytańskich znamjenjow
+    }
 migration-import-button-label = Importěrowaś
 migration-choose-to-import-from-file-button-label = Z dataje importěrowaś
 migration-import-from-file-button-label = Dataju wubraś
@@ -124,13 +157,21 @@ migration-list-bookmark-label = cytańske znamjenja
 migration-list-favorites-label = fawority
 migration-list-password-label = gronidła
 migration-list-history-label = historija
+migration-list-extensions-label = rozšyrjenja
 migration-list-autofill-label = Daty za awtomatiske wupołnjenje
 migration-list-payment-methods-label = płaśeńske metody
 
 ##
 
 migration-wizard-progress-header = Daty se importěruju
+# This header appears in the final page of the migration wizard only if
+# all resources were imported successfully.
 migration-wizard-progress-done-header = Daty su se wuspěšnje importěrowali
+# This header appears in the final page of the migration wizard if only
+# some of the resources were imported successfully. This is meant to be
+# distinct from migration-wizard-progress-done-header, which is only shown
+# if all resources were imported successfully.
+migration-wizard-progress-done-with-warnings-header = Importěrowanje datow dokóńćone
 migration-wizard-progress-icon-in-progress =
     .aria-label = Importěrujo se…
 migration-wizard-progress-icon-completed =
@@ -169,6 +210,38 @@ migration-wizard-progress-success-favorites =
         [few] { $quantity } fawority
        *[other] { $quantity } faworitow
     }
+
+## The import process identifies extensions installed in other supported
+## browsers and installs the corresponding (matching) extensions compatible
+## with Firefox, if available.
+
+# Shown in the migration wizard after importing all matched extensions
+# from supported browsers.
+#
+# Variables:
+#   $quantity (Number): the number of successfully imported extensions
+migration-wizard-progress-success-extensions =
+    { $quantity ->
+        [one] { $quantity } rozšyrjenje
+        [two] { $quantity } rozšyrjeni
+        [few] { $quantity } rozšyrjenja
+       *[other] { $quantity } rozšyrjenjow
+    }
+# Shown in the migration wizard after importing a partial amount of
+# matched extensions from supported browsers.
+#
+# Variables:
+#   $matched (Number): the number of matched imported extensions
+#   $quantity (Number): the number of total extensions found during import
+migration-wizard-progress-partial-success-extensions = { $matched } z { $quantity } rozšyrjenjow
+migration-wizard-progress-extensions-support-link = Zgońśo, kak { -brand-product-name } wótpowědne rozšyrjenja namakajo
+# Shown in the migration wizard if there are no matched extensions
+# on import from supported browsers.
+migration-wizard-progress-no-matched-extensions = Žedne pśigódne rozšyrjenja
+migration-wizard-progress-extensions-addons-link = Rozšyrjenja za { -brand-short-name } pśepytaś
+
+##
+
 # Shown in the migration wizard after importing passwords from another
 # browser has completed.
 #
@@ -209,4 +282,3 @@ migration-wizard-progress-success-payment-methods =
 migration-wizard-safari-permissions-sub-header = Aby cytańske znamjenja a pśeglědowańsku historiju Safari importěrował:
 migration-wizard-safari-instructions-continue = Wubjeŕśo „Pókšacowaś“
 migration-wizard-safari-instructions-folder = Wubjeŕśo zarědnik Safari w lisćinje a pón „Wócyniś“
-migration-wizard-safari-select-button = Dataju wubraś

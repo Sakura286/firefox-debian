@@ -5,39 +5,6 @@
 
 ## The main browser window's title
 
-# These are the default window titles everywhere except macOS. The first two
-# attributes are used when the web content opened has no title:
-#
-# default - "Mozilla Firefox"
-# private - "Mozilla Firefox (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } (Navegación privada)
-    .data-content-title-default = { $content-title } - { -brand-full-name }
-    .data-content-title-private = { $content-title } - { -brand-full-name } (Navegación privada)
-# These are the default window titles on macOS. The first two are for use when
-# there is no content title:
-#
-# "default" - "Mozilla Firefox"
-# "private" - "Mozilla Firefox — (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Do not use the brand name in the last two attributes, as we do on non-macOS.
-#
-# Also note the other subtle difference here: we use a `-` to separate the
-# brand name from `(Private Browsing)`, which does not happen on other OSes.
-#
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window-mac =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } - (Navegación privada)
-    .data-content-title-default = { $content-title }
-    .data-content-title-private = { $content-title } - (Navegación privada)
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -114,16 +81,12 @@ urlbar-xr-notification-anchor =
     .tooltiptext = Abrir o panel de permisos de realidade virtual
 urlbar-storage-access-anchor =
     .tooltiptext = Abrir o panel de permisos de actividade de navegación
-urlbar-translate-notification-anchor =
-    .tooltiptext = Traducir esta páxina
 urlbar-web-rtc-share-screen-notification-anchor =
     .tooltiptext = Xestiona o uso compartido das xanelas ou da pantalla co sitio
 urlbar-indexed-db-notification-anchor =
     .tooltiptext = Abre o panel da mensaxe de almacenamento sen conexión
 urlbar-password-notification-anchor =
     .tooltiptext = Abre o panel da mensaxe de gardar o contrasinal
-urlbar-translated-notification-anchor =
-    .tooltiptext = Xestiona a tradución da páxina
 urlbar-plugins-notification-anchor =
     .tooltiptext = Xestiona o uso dos engadidos
 urlbar-web-rtc-share-devices-notification-anchor =
@@ -218,10 +181,6 @@ urlbar-star-add-bookmark =
 
 ## Page Action Context Menu
 
-page-action-manage-extension =
-    .label = Xestionar extensión…
-page-action-remove-extension =
-    .label = Eliminar extensión
 page-action-manage-extension2 =
     .label = Xestionar as extensións…
     .accesskey = e
@@ -398,6 +357,7 @@ identity-weak-encryption = Esta páxina usa cifrado débil.
 identity-insecure-login-forms = As identificacións introducidas nesta páxina poderían estar comprometidas.
 identity-https-only-connection-upgraded = (anovado a HTTPS)
 identity-https-only-label = Modo con só HTTPS
+identity-https-only-label2 = Actualizar automaticamente este sitio a unha conexión segura
 identity-https-only-dropdown-on =
     .label = Activado
 identity-https-only-dropdown-off =
@@ -406,6 +366,7 @@ identity-https-only-dropdown-off-temporarily =
     .label = Desactivado temporalmente
 identity-https-only-info-turn-on2 = Active o modo con só HTTPS para este sitio se desexa que o { -brand-short-name } anove a conexión se for posíbel.
 identity-https-only-info-turn-off2 = Se a páxina semella estar estragada, probe a desactivar o modo con só HTTPS para este sitio e a cargala de novo empregando o inseguro HTTP.
+identity-https-only-info-turn-on3 = Activar as actualizacións HTTPS para este sitio se quere que { -brand-short-name } actualice a conexión cando sexa posible.
 identity-https-only-info-no-upgrade = Non foi posíbel anovar a conexión desde HTTP.
 identity-permissions-storage-access-header = Rastrexadores entre sitios
 identity-permissions-storage-access-hint = Estas partes poden usar cookies e datos de sitios entre sitios mentres estea neste sitio.
@@ -416,7 +377,6 @@ identity-clear-site-data =
 identity-connection-not-secure-security-view = Non está conectado de forma segura a este sitio.
 identity-connection-verified = Está conectado de forma segura a este sitio.
 identity-ev-owner-label = Certificado emitido para:
-identity-description-custom-root = Mozilla non recoñece este emisor de certificados. É posible que fora engadido desde o sistema operativo ou por un administrador. <label data-l10n-name = "link"> Máis información </label>
 identity-description-custom-root2 = Mozilla non recoñece este emisor de certificados. É posible que fora engadido desde o sistema operativo ou por un administrador. <label data-l10n-name = "link"> Máis información </label
 identity-remove-cert-exception =
     .label = Retirar excepción
@@ -425,17 +385,12 @@ identity-description-insecure = A conexión con este sitio non é privada. A inf
 identity-description-insecure-login-forms = A información de identificación que introduciu nesta páxina non é segura e podería estar comprometida.
 identity-description-weak-cipher-intro = A conexión con este sitio web usa un cifrado débil e non é privada.
 identity-description-weak-cipher-risk = Outras persoas poden ver a súa información ou modificar o comportamento do sitio web.
-identity-description-active-blocked = { -brand-short-name } bloqueou partes desta páxina que non son seguras. <label data-l10n-name="link">Obteña máis información</label>
 identity-description-active-blocked2 = { -brand-short-name } bloqueou partes desta páxina que non son seguras.
 identity-description-passive-loaded = A súa conexión non é privada e a información que comparte con este sitio podería ser visíbel por outros.
-identity-description-passive-loaded-insecure = Este sitio web contén contido que non é seguro (como as imaxes). <label data-l10n-name="link">Obteña máis información</label>
-identity-description-passive-loaded-mixed = Aínda que { -brand-short-name } bloqueou algún contido, aínda hai contido na páxina que non é seguro (como as imaxes). <label data-l10n-name="link">Obteña máis información</label>
 identity-description-passive-loaded-insecure2 = Este sitio web contén contido que non é seguro (como as imaxes).
 identity-description-passive-loaded-mixed2 = Aínda que { -brand-short-name } bloqueou algún contido, aínda hai contido na páxina que non é seguro (como as imaxes).
 identity-description-active-loaded = Este sitio web contén contido que non é seguro (como os scripts) e a súa conexión non é privada.
 identity-description-active-loaded-insecure = A información que comparte con este sitio podería ser visíbel por outros (como contrasinais, mensaxes, tarxetas de crédito, etc.).
-identity-learn-more =
-    .value = Máis información
 identity-disable-mixed-content-blocking =
     .label = Desactivar a protección por agora
     .accesskey = D
@@ -515,13 +470,6 @@ popup-select-window-or-screen =
     .label = Xanela ou pantalla:
     .accesskey = W
 popup-all-windows-shared = Compartiranse todas as xanelas visíbeis na súa pantalla.
-popup-screen-sharing-block =
-    .label = Bloquear
-    .accesskey = B
-popup-screen-sharing-always-block =
-    .label = Bloquear sempre
-    .accesskey = s
-popup-mute-notifications-checkbox = Silenciar as notificacións do sitio web mentres se comparte
 
 ## WebRTC window or screen share tab switch warning
 
@@ -534,7 +482,6 @@ sharing-warning-disable-for-session =
 
 ## DevTools F12 popup
 
-enable-devtools-popup-description = Para usar o atallo F12, primeiro abra DevTools a través do menú Desenvolvedor Web.
 enable-devtools-popup-description2 = Para usar o atallo F12 abra primeiro as ferramentas de desenvolvemento mediante o menú de ferramentas do navegador.
 
 ## URL Bar
@@ -707,19 +654,6 @@ fullscreen-exit-mac-button = Saír de pantalla completa (esc)
 pointerlock-warning-domain = <span data-l10n-name="domain">{ $domain }</span> ten o control do punteiro. Prema Esc para recuperar o control.
 pointerlock-warning-no-domain = Este documento ten o control do punteiro. Prema Esc para recuperar o control.
 
-## Subframe crash notification
-
-crashed-subframe-message = <strong>Parte desta páxina petou.</strong> Para que { -brand-product-name } saiba desta incidencia se poida arranxar máis axiña, envíe un informe.
-# The string for crashed-subframe-title.title should match crashed-subframe-message,
-# but without any markup.
-crashed-subframe-title =
-    .title = Parte desta páxina quebrou. Para que o { -brand-product-name } saiba desta incidencia e se poida amañar máis axiña, envíe un informe.
-crashed-subframe-learnmore-link =
-    .value = Máis información
-crashed-subframe-submit =
-    .label = Enviar informe
-    .accesskey = E
-
 ## Bookmarks panels, menus and toolbar
 
 bookmarks-manage-bookmarks =
@@ -771,8 +705,6 @@ bookmarks-search =
     .label = Buscar nos marcadores
 bookmarks-tools =
     .label = Ferramentas dos marcadores
-bookmarks-bookmark-edit-panel =
-    .label = Editar este marcador
 bookmarks-subview-edit-bookmark =
     .label = Editar este marcador…
 # The aria-label is a spoken label that should not include the word "toolbar" or
@@ -788,9 +720,6 @@ bookmarks-toolbar-placeholder =
     .title = Elementos da barra de marcadores
 bookmarks-toolbar-placeholder-button =
     .label = Elementos da barra de marcadores
-# "Bookmark" is a verb, as in "Add current tab to bookmarks".
-bookmarks-current-tab =
-    .label = Engadir a marcadores a lapela actual
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-subview-bookmark-tab =
     .label = Engadir a marcadores a lapela actual…
@@ -816,11 +745,6 @@ repair-text-encoding-button =
 
 ## Customize Toolbar Buttons
 
-# Variables:
-#  $shortcut (String): keyboard shortcut to open the add-ons manager
-toolbar-addons-themes-button =
-    .label = Complementos e temas
-    .tooltiptext = Xestione os seus complementos e temas ({ $shortcut })
 # Variables:
 #  $shortcut (String): keyboard shortcut to open settings (only on macOS)
 toolbar-settings-button =
@@ -870,13 +794,6 @@ eme-notifications-drm-content-playing-dismiss-accesskey = D
 
 panel-save-update-username = Nome de usuario
 panel-save-update-password = Contrasinal
-
-## Add-on removal warning
-
-# Variables:
-#  $name (String): The name of the addon that will be removed.
-addon-removal-title = Retirar { $name }?
-addon-removal-abuse-report-checkbox = Denunciar esta extensión a { -vendor-short-name }
 
 ##
 
@@ -945,8 +862,6 @@ navbar-library =
     .tooltiptext = Ver o historial, marcadores gardados, e moito máis
 navbar-search =
     .title = Buscar
-navbar-accessibility-indicator =
-    .tooltiptext = Características de accesibilidade activadas
 # Name for the tabs toolbar as spoken by screen readers. The word
 # "toolbar" is appended automatically and should not be included in
 # in the string
@@ -1006,15 +921,6 @@ refresh-blocked-allow =
     .accesskey = P
 
 ## Firefox Relay integration
-
-firefox-relay-offer-why-relay = { -relay-brand-name } enmascara o seu verdadeiro enderezo de correo electrónico para axudar a protexelo de violacións de datos e correo non desexado.
-firefox-relay-offer-how-we-integrate = Ao continuar, poderás xerar novas máscaras de correo electrónico de { -relay-brand-short-name } directamente desde o seu xestor de contrasinais de { -brand-shorter-name }.
-# Variables:
-#  $sitename (String): name of the site where user enters their Relay mask
-#  $useremail (String): user email that will receive messages
-firefox-relay-offer-what-relay-does = Reenviaremos todos os correos electrónicos de <strong>{ $sitename }</strong> a <strong>{ $useremail }</strong>.
-
-## Popup Notification
 
 firefox-relay-offer-why-to-use-relay = As nosas máscaras, seguras e fáciles de usar, protexen a súa identidade e evitan o spam ocultando o seu enderezo de correo electrónico.
 # Variables:

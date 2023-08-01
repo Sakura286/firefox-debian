@@ -15,6 +15,10 @@ support-addons-type = Түрі
 support-addons-enabled = Іске қосылған
 support-addons-version = Нұсқасы
 support-addons-id = ID
+legacy-user-stylesheets-title = Ескірген пайдаланушы стильдер кестелері
+legacy-user-stylesheets-enabled = Белсенді
+legacy-user-stylesheets-stylesheet-types = Стильдер кестелері
+legacy-user-stylesheets-no-stylesheets-found = Стильдер кестелері табылмады
 security-software-title = Қауіпсіздік БҚ-сы
 security-software-type = Түрі
 security-software-name = Аты
@@ -171,6 +175,15 @@ media-capabilities-title = Медиа мүмкіндіктері
 media-codec-support-info = Кодек қолдау ақпараты
 # List all the entries of the database.
 media-capabilities-enumerate = Дерекқор жазбаларын шығару
+
+## Codec support table
+
+media-codec-support-sw-decoding = Бағдарламалық декодтау
+media-codec-support-hw-decoding = Құрылғылық декодтау
+media-codec-support-codec-name = Кодек атауы
+media-codec-support-supported = Қолдауы бар
+media-codec-support-unsupported = Қолдауы жоқ
+media-codec-support-error = Кодектерге қолдау көрсету ақпараты қолжетімді емес. Медиа файлын ойнатқаннан кейін қайта көріңіз.
 
 ##
 

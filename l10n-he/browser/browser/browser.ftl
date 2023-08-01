@@ -5,39 +5,6 @@
 
 ## The main browser window's title
 
-# These are the default window titles everywhere except macOS. The first two
-# attributes are used when the web content opened has no title:
-#
-# default - "Mozilla Firefox"
-# private - "Mozilla Firefox (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } (גלישה פרטית)
-    .data-content-title-default = { $content-title } - { -brand-full-name }
-    .data-content-title-private = { $content-title } - { -brand-full-name } (גלישה פרטית)
-# These are the default window titles on macOS. The first two are for use when
-# there is no content title:
-#
-# "default" - "Mozilla Firefox"
-# "private" - "Mozilla Firefox — (Private Browsing)"
-#
-# The last two are for use when there *is* a content title.
-# Do not use the brand name in the last two attributes, as we do on non-macOS.
-#
-# Also note the other subtle difference here: we use a `-` to separate the
-# brand name from `(Private Browsing)`, which does not happen on other OSes.
-#
-# Variables:
-#  $content-title (String): the title of the web content.
-browser-main-window-mac =
-    .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } - (גלישה פרטית)
-    .data-content-title-default = { $content-title }
-    .data-content-title-private = { $content-title } - (גלישה פרטית)
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -114,16 +81,12 @@ urlbar-xr-notification-anchor =
     .tooltiptext = פתיחת חלונית הרשאות למציאות מדומה
 urlbar-storage-access-anchor =
     .tooltiptext = פתיחת חלונית הרשאות לפעילות בדפדפן
-urlbar-translate-notification-anchor =
-    .tooltiptext = תרגום עמוד זה
 urlbar-web-rtc-share-screen-notification-anchor =
     .tooltiptext = ניהול שיתוף החלונות או המסך שלך עם האתר
 urlbar-indexed-db-notification-anchor =
     .tooltiptext = פתיחת חלונית הודעת אחסון לא מקוון
 urlbar-password-notification-anchor =
     .tooltiptext = פתיחת חלונית הודעת שמירת ססמה
-urlbar-translated-notification-anchor =
-    .tooltiptext = ניהול תרגומי עמודים
 urlbar-plugins-notification-anchor =
     .tooltiptext = ניהול שימוש בתוספים חיצוניים
 urlbar-web-rtc-share-devices-notification-anchor =
@@ -218,10 +181,6 @@ urlbar-star-add-bookmark =
 
 ## Page Action Context Menu
 
-page-action-manage-extension =
-    .label = ניהול הרחבה…
-page-action-remove-extension =
-    .label = הסרת הרחבה
 page-action-manage-extension2 =
     .label = ניהול הרחבה…
     .accesskey = נ
@@ -398,6 +357,7 @@ identity-weak-encryption = דף זה משתמש בהצפנה חלשה.
 identity-insecure-login-forms = פרטי ההתחברות המוזנים בעמוד זה עשויים להיות חשופים בפני גורמי צד שלישי.
 identity-https-only-connection-upgraded = (שודרג ל־HTTPS)
 identity-https-only-label = מצב HTTPS בלבד
+identity-https-only-label2 = שדרוג אוטומטי של אתר זה לחיבור מאובטח
 identity-https-only-dropdown-on =
     .label = פעיל
 identity-https-only-dropdown-off =
@@ -406,6 +366,8 @@ identity-https-only-dropdown-off-temporarily =
     .label = כבוי באופן זמני
 identity-https-only-info-turn-on2 = יש להפעיל את מצב HTTPS בלבד אם ברצונך ש־{ -brand-short-name } ישדרג את החיבור כשהדבר אפשרי.
 identity-https-only-info-turn-off2 = אם נראה שהדף שבור, באפשרותך לכבות את מצב ה־HTTPS בלבד עבור אתר זה כדי לטעון מחדש באמצעות HTTP לא מאובטח.
+identity-https-only-info-turn-on3 = יש להפעיל את השדרוג ל־HTTPS אם ברצונך ש־{ -brand-short-name } ישדרג את החיבור כשהדבר אפשרי.
+identity-https-only-info-turn-off3 = אם נראה שהדף שבור, באפשרותך לכבות את שדרוג ה־HTTPS עבור אתר זה כדי לטעון מחדש באמצעות HTTP לא מאובטח.
 identity-https-only-info-no-upgrade = לא ניתן לשדרג את החיבור מ־HTTP.
 identity-permissions-storage-access-header = עוגיות חוצות אתרים
 identity-permissions-storage-access-hint = צדדים אלה יכולים להשתמש בעוגיות חוצות אתרים ובנתוני אתרים בזמן שנמצאים באתר זה.
@@ -416,7 +378,6 @@ identity-clear-site-data =
 identity-connection-not-secure-security-view = החיבור שלך לאתר זה אינו מאובטח.
 identity-connection-verified = החיבור שלך לאתר זה מאובטח.
 identity-ev-owner-label = האישור הונפק עבור:
-identity-description-custom-root = ‏Mozilla אינה מזהה את מנפיק האישורים הזה. ייתכן שהוא נוסף ממערכת ההפעלה שלך או על־ידי מנהל מערכת. <label data-l10n-name="link">מידע נוסף</label>
 identity-description-custom-root2 = ‏Mozilla אינה מזהה את מנפיק האישורים הזה. ייתכן שהוא נוסף ממערכת ההפעלה שלך או על־ידי מנהל מערכת.
 identity-remove-cert-exception =
     .label = הסרת חריגה
@@ -425,17 +386,12 @@ identity-description-insecure = החיבור שלך לאתר זה אינו פר�
 identity-description-insecure-login-forms = פרטי ההתחברות שיוכנסו בדף זה אינם מאובטחים ועלולים להיות בסכנה.
 identity-description-weak-cipher-intro = החיבור שלך לאתר זה משתמש בהצפנה חלשה ואינו פרטי.
 identity-description-weak-cipher-risk = אנשים אחרים יכולים לצפות במידע שלך או לשנות את התנהגות האתר.
-identity-description-active-blocked = { -brand-short-name } חסם חלקים שאינם בטוחים בדף זה. <label data-l10n-name="link">מידע נוסף</label>
 identity-description-active-blocked2 = { -brand-short-name } חסם חלקים שאינם בטוחים בדף זה.
 identity-description-passive-loaded = החיבור שלך לאתר זה אינו פרטי, ומידע שישותף עם האתר עשוי להיות נגיש לאחרים.
-identity-description-passive-loaded-insecure = אתר זה מכיל תוכן שאינו מאובטח (כגון תמונות). <label data-l10n-name="link">מידע נוסף</label>
-identity-description-passive-loaded-mixed = למרות ש־{ -brand-short-name } חסם חלק מהתוכן, עדיין קיים בדף תוכן שאינו מאובטח (כגון תמונות). <label data-l10n-name="link">מידע נוסף</label>
 identity-description-passive-loaded-insecure2 = אתר זה מכיל תוכן שאינו מאובטח (כגון תמונות).
 identity-description-passive-loaded-mixed2 = למרות ש־{ -brand-short-name } חסם חלק מהתוכן, עדיין קיים בדף תוכן שאינו מאובטח (כגון תמונות).
 identity-description-active-loaded = אתר זה מכיל תוכן שאינו מאובטח (כגון תסריטים) והחיבור שלך אליו אינו פרטי.
 identity-description-active-loaded-insecure = מידע שישותף עם אתר זה, כגון ססמאות, הודעות, פרטי כרטיס האשראי וכדומה, עשוי להיות נגיש לאחרים.
-identity-learn-more =
-    .value = מידע נוסף
 identity-disable-mixed-content-blocking =
     .label = השבתת ההגנה לבינתיים
     .accesskey = ש
@@ -512,13 +468,6 @@ popup-select-window-or-screen =
     .label = חלון או מסך:
     .accesskey = ח
 popup-all-windows-shared = ישותפו כל החלונות הגלויים על המסך.
-popup-screen-sharing-block =
-    .label = לחסום
-    .accesskey = ח
-popup-screen-sharing-always-block =
-    .label = תמיד לחסום
-    .accesskey = ת
-popup-mute-notifications-checkbox = השתקת התרעות מאתרים בזמן שיתוף.
 
 ## WebRTC window or screen share tab switch warning
 
@@ -703,19 +652,6 @@ fullscreen-exit-mac-button = יציאה ממסך מלא (Esc)
 pointerlock-warning-domain = לאתר בכתובת <span data-l10n-name="domain">{ $domain }</span> יש שליטה על הסמן שלך. לחיצה על ESC תחזיר את השליטה אליך.
 pointerlock-warning-no-domain = למסמך זה יש שליטה על הסמן שלך. לחיצה על ESC תחזיר את השליטה אליך.
 
-## Subframe crash notification
-
-crashed-subframe-message = <strong>חלק מדף זה קרס.</strong> כדי ליידע את { -brand-product-name } על בעיה זו ולתקן אותה מהר יותר, נא לשלוח דיווח.
-# The string for crashed-subframe-title.title should match crashed-subframe-message,
-# but without any markup.
-crashed-subframe-title =
-    .title = חלק מדף זה קרס. כדי ליידע את { -brand-product-name } על בעיה זו ולתקן אותה מהר יותר, נא לשלוח דיווח.
-crashed-subframe-learnmore-link =
-    .value = מידע נוסף
-crashed-subframe-submit =
-    .label = שליחת דיווח
-    .accesskey = ש
-
 ## Bookmarks panels, menus and toolbar
 
 bookmarks-manage-bookmarks =
@@ -767,8 +703,6 @@ bookmarks-search =
     .label = חיפוש בסימניות
 bookmarks-tools =
     .label = כלי סימניות
-bookmarks-bookmark-edit-panel =
-    .label = עריכת סימנייה זו
 bookmarks-subview-edit-bookmark =
     .label = עריכת סימנייה זו…
 # The aria-label is a spoken label that should not include the word "toolbar" or
@@ -784,9 +718,6 @@ bookmarks-toolbar-placeholder =
     .title = פריטי סרגל כלים סימניות
 bookmarks-toolbar-placeholder-button =
     .label = פריטי סרגל כלים סימניות
-# "Bookmark" is a verb, as in "Add current tab to bookmarks".
-bookmarks-current-tab =
-    .label = יצירת סימנייה ללשונית הנוכחית
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-subview-bookmark-tab =
     .label = יצירת סימנייה ללשונית הנוכחית…
@@ -812,11 +743,6 @@ repair-text-encoding-button =
 
 ## Customize Toolbar Buttons
 
-# Variables:
-#  $shortcut (String): keyboard shortcut to open the add-ons manager
-toolbar-addons-themes-button =
-    .label = תוספות וערכות נושא
-    .tooltiptext = ניהול התוספות וערכות הנושא שלך ({ $shortcut })
 # Variables:
 #  $shortcut (String): keyboard shortcut to open settings (only on macOS)
 toolbar-settings-button =
@@ -866,13 +792,6 @@ eme-notifications-drm-content-playing-dismiss-accesskey = ס
 
 panel-save-update-username = שם משתמש
 panel-save-update-password = ססמה
-
-## Add-on removal warning
-
-# Variables:
-#  $name (String): The name of the addon that will be removed.
-addon-removal-title = להסיר את { $name }?
-addon-removal-abuse-report-checkbox = דיווח על הרחבה זו ל־{ -vendor-short-name }
 
 ##
 
@@ -941,8 +860,6 @@ navbar-library =
     .tooltiptext = צפייה בהיסטוריה, סימניות שמורות ועוד
 navbar-search =
     .title = חיפוש
-navbar-accessibility-indicator =
-    .tooltiptext = תכונות נגישות מופעלות
 # Name for the tabs toolbar as spoken by screen readers. The word
 # "toolbar" is appended automatically and should not be included in
 # in the string
@@ -1002,15 +919,6 @@ refresh-blocked-allow =
     .accesskey = א
 
 ## Firefox Relay integration
-
-firefox-relay-offer-why-relay = ‏{ -relay-brand-name } מסווה את כתובת הדוא״ל האמיתית שלך כדי לעזור להגן עליך מפני דליפות נתונים ודואר זבל.
-firefox-relay-offer-how-we-integrate = על־ידי המשך בתהליך, יהיה באפשרותך לייצר מסיכות דוא״ל חדשות של { -relay-brand-short-name } היישר ממנהל הססמאות של ה־{ -brand-shorter-name } שלך.
-# Variables:
-#  $sitename (String): name of the site where user enters their Relay mask
-#  $useremail (String): user email that will receive messages
-firefox-relay-offer-what-relay-does = אנחנו נעביר את כל הודעות הדוא״ל מ־<strong>{ $sitename }</strong> אל <strong>{ $useremail }</strong>.
-
-## Popup Notification
 
 firefox-relay-offer-why-to-use-relay = המסכות המאובטחות והקלות לשימוש שלנו מגנות על הזהות שלך ומונעות דואר זבל על־ידי הסתרת כתובת הדוא״ל שלך.
 # Variables:

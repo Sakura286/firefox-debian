@@ -220,8 +220,9 @@ menu-history-undo-menu =
     .label = Tendayke oñembotyramóva
 menu-history-undo-window-menu =
     .label = Ovetã oñembotyramóva
-menu-history-reopen-all-tabs = Embojurujajey opaite tendayke
-menu-history-reopen-all-windows = Embojurujajey opaite ovetã
+# "Search" is a verb, as in "Search in History"
+menu-history-search =
+    .label = Eheka Tembiasakue
 
 ## Bookmarks Menu
 
@@ -230,14 +231,13 @@ menu-bookmarks-menu =
     .accesskey = B
 menu-bookmarks-manage =
     .label = Eñangareko Techaukaháre
-menu-bookmark-current-tab =
-    .label = Emongurusu tendayke ag̃agua
-menu-bookmark-edit =
-    .label = Ko techaukaha mbosako’i
 menu-bookmark-tab =
     .label = Embojuaju tendayke ag̃agua techaukaháre…
 menu-edit-bookmark =
     .label = Embosako’i ko techaukaha…
+# "Search" is a verb, as in "Search in bookmarks"
+menu-bookmarks-search =
+    .label = Eheka techaukaha
 menu-bookmarks-all-tabs =
     .label = Tendayke mbojoapy techaukaháre…
 menu-bookmarks-toolbar =

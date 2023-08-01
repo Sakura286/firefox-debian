@@ -220,8 +220,9 @@ menu-history-undo-menu =
     .label = Pestañas cerradas recientemente
 menu-history-undo-window-menu =
     .label = Ventanas cerradas recientemente
-menu-history-reopen-all-tabs = Reabrir todas las pestañas
-menu-history-reopen-all-windows = Reabrir todas las ventanas
+# "Search" is a verb, as in "Search in History"
+menu-history-search =
+    .label = Buscar en historial
 
 ## Bookmarks Menu
 
@@ -230,14 +231,13 @@ menu-bookmarks-menu =
     .accesskey = M
 menu-bookmarks-manage =
     .label = Gestionar marcadores
-menu-bookmark-current-tab =
-    .label = Marcar la pestaña actual
-menu-bookmark-edit =
-    .label = Editar este marcador
 menu-bookmark-tab =
     .label = Marcar la pestaña actual…
 menu-edit-bookmark =
     .label = Editar este marcador…
+# "Search" is a verb, as in "Search in bookmarks"
+menu-bookmarks-search =
+    .label = Buscar marcadores
 menu-bookmarks-all-tabs =
     .label = Guardar todas las pestañas en marcadores…
 menu-bookmarks-toolbar =

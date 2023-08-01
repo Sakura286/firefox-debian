@@ -36,6 +36,7 @@ migration-wizard-migrator-display-name-chromium-edge-beta = Microsoft Edge Beta
 migration-wizard-migrator-display-name-edge-legacy = Microsoft Edge Legacy
 migration-wizard-migrator-display-name-firefox = Firefox
 migration-wizard-migrator-display-name-file-password-csv = Palavras-passe do ficheiro CSV
+migration-wizard-migrator-display-name-file-bookmarks = Marcadores de ficheiro HTML
 migration-wizard-migrator-display-name-ie = Microsoft Internet Explorer
 migration-wizard-migrator-display-name-opera = Opera
 migration-wizard-migrator-display-name-opera-gx = Opera GX
@@ -57,13 +58,18 @@ migration-bookmarks-option-label = Marcadores
 migration-favorites-option-label = Favoritos
 migration-logins-and-passwords-option-label = Credenciais e palavras-passe guardadas
 migration-history-option-label = Histórico de navegação
+migration-extensions-option-label = Extensões
 migration-form-autofill-option-label = Dados de preenchimento automático de formulários
 migration-payment-methods-option-label = Métodos de pagamento
+migration-cookies-option-label = Cookies
+migration-session-option-label = Janelas e separadores
+migration-otherdata-option-label = Outros dados
 migration-passwords-from-file-progress-header = Importar ficheiro de Palavras-passe
 migration-passwords-from-file-success-header = Palavras-passe importadas com sucesso
 migration-passwords-from-file = A verificar palavras-passe no ficheiro
 migration-passwords-new = Novas palavras-passe
 migration-passwords-updated = Palavras-passe existentes
+migration-passwords-from-file-no-valid-data = O ficheiro não inclui quaisquer dados de palavras-passe válidos. Escolha outro ficheiro.
 migration-passwords-from-file-picker-title = Importar ficheiro de palavras-passe
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
@@ -99,6 +105,31 @@ migration-wizard-progress-success-updated-passwords =
         [one] { $updatedEntries } atualizada
        *[other] { $updatedEntries } atualizadas
     }
+migration-bookmarks-from-file-picker-title = Importar ficheiro de Marcadores
+migration-bookmarks-from-file-progress-header = A importar Marcadores…
+migration-bookmarks-from-file = Marcadores
+migration-bookmarks-from-file-success-header = Marcadores importados com sucesso
+migration-bookmarks-from-file-no-valid-data = O ficheiro não inclui quaisquer dados de marcadores. Escolha outro ficheiro.
+# A description for the .html file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-html-filter-title =
+    { PLATFORM() ->
+        [macos] Documento HTML
+       *[other] Ficheiro HTML
+    }
+# A description for the .json file format that may be shown as the file type
+# filter by the operating system.
+migration-bookmarks-from-file-json-filter-title = Ficheiro JSON
+# Shown in the migration wizard after importing bookmarks from a file
+# has completed.
+#
+# Variables:
+#  $newEntries (Number): the number of imported bookmarks.
+migration-wizard-progress-success-new-bookmarks =
+    { $newEntries ->
+        [one] { $newEntries } marcador
+       *[other] { $newEntries } marcadores
+    }
 migration-import-button-label = Importar
 migration-choose-to-import-from-file-button-label = Importar de um Ficheiro
 migration-import-from-file-button-label = Selecionar Ficheiro
@@ -120,13 +151,21 @@ migration-list-bookmark-label = marcadores
 migration-list-favorites-label = favoritos
 migration-list-password-label = palavras-passe
 migration-list-history-label = histórico
+migration-list-extensions-label = extensões
 migration-list-autofill-label = dados de preenchimento automático
 migration-list-payment-methods-label = métodos de pagamento
 
 ##
 
 migration-wizard-progress-header = A importar dados
+# This header appears in the final page of the migration wizard only if
+# all resources were imported successfully.
 migration-wizard-progress-done-header = Dados importados com sucesso
+# This header appears in the final page of the migration wizard if only
+# some of the resources were imported successfully. This is meant to be
+# distinct from migration-wizard-progress-done-header, which is only shown
+# if all resources were imported successfully.
+migration-wizard-progress-done-with-warnings-header = Importação de dados concluída
 migration-wizard-progress-icon-in-progress =
     .aria-label = A importar…
 migration-wizard-progress-icon-completed =
@@ -161,6 +200,36 @@ migration-wizard-progress-success-favorites =
         [one] { $quantity } favorito
        *[other] { $quantity } favoritos
     }
+
+## The import process identifies extensions installed in other supported
+## browsers and installs the corresponding (matching) extensions compatible
+## with Firefox, if available.
+
+# Shown in the migration wizard after importing all matched extensions
+# from supported browsers.
+#
+# Variables:
+#   $quantity (Number): the number of successfully imported extensions
+migration-wizard-progress-success-extensions =
+    { $quantity ->
+        [one] { $quantity } extensão
+       *[other] { $quantity } extensões
+    }
+# Shown in the migration wizard after importing a partial amount of
+# matched extensions from supported browsers.
+#
+# Variables:
+#   $matched (Number): the number of matched imported extensions
+#   $quantity (Number): the number of total extensions found during import
+migration-wizard-progress-partial-success-extensions = { $matched } de { $quantity } extensões
+migration-wizard-progress-extensions-support-link = Saiba como o { -brand-product-name } corresponde as extensões
+# Shown in the migration wizard if there are no matched extensions
+# on import from supported browsers.
+migration-wizard-progress-no-matched-extensions = Sem extensões correspondentes
+migration-wizard-progress-extensions-addons-link = Explore as extensões para o { -brand-short-name }
+
+##
+
 # Shown in the migration wizard after importing passwords from another
 # browser has completed.
 #
@@ -195,4 +264,3 @@ migration-wizard-progress-success-payment-methods =
 migration-wizard-safari-permissions-sub-header = Para importar os favoritos e histórico de navegação do Safari:
 migration-wizard-safari-instructions-continue = Selecione “Continuar”
 migration-wizard-safari-instructions-folder = Selecione a pasta Safari na lista e escolha “Abrir”
-migration-wizard-safari-select-button = Selecionar Ficheiro

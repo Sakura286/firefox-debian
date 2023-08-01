@@ -219,8 +219,9 @@ menu-history-undo-menu =
     .label = 最近關閉的分頁
 menu-history-undo-window-menu =
     .label = 最近關閉的視窗
-menu-history-reopen-all-tabs = 回復所有分頁
-menu-history-reopen-all-windows = 回復所有視窗
+# "Search" is a verb, as in "Search in History"
+menu-history-search =
+    .label = 搜尋瀏覽記錄
 
 ## Bookmarks Menu
 
@@ -229,14 +230,13 @@ menu-bookmarks-menu =
     .accesskey = B
 menu-bookmarks-manage =
     .label = 管理書籤
-menu-bookmark-current-tab =
-    .label = 將目前分頁加入書籤
-menu-bookmark-edit =
-    .label = 編輯此書籤
 menu-bookmark-tab =
     .label = 將目前分頁加入書籤…
 menu-edit-bookmark =
     .label = 編輯此書籤…
+# "Search" is a verb, as in "Search in bookmarks"
+menu-bookmarks-search =
+    .label = 搜尋書籤
 menu-bookmarks-all-tabs =
     .label = 將所有分頁加入書籤…
 menu-bookmarks-toolbar =

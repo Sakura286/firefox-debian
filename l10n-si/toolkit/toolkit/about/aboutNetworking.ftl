@@ -30,12 +30,6 @@ about-networking-messages-sent = යැවූ පණිවිඩ
 about-networking-messages-received = පණිවිඩ ලැබුණි
 about-networking-bytes-sent = යැවූ බයිට
 about-networking-bytes-received = ලැබුණු බයිට
-about-networking-current-log-file = වත්මන් සටහන් ගොනුව:
-about-networking-current-log-modules = වත්මන් සටහන් ඒකක:
-about-networking-set-log-file = සටහන් ගොනුව සකසන්න
-about-networking-set-log-modules = සටහන් ඒකක සකසන්න
-about-networking-start-logging = සටහන් තැබීම අරඹන්න
-about-networking-stop-logging = සටහන් තැබීම නවතන්න
 about-networking-dns-lookup = ව.නා.ප. බැලීම
 about-networking-dns-domain = වසම:
 about-networking-dns-lookup-table-column = අ.ජා.කෙ.
@@ -46,6 +40,8 @@ about-networking-total-network-requests = මුළු ජාල ඉල්ලී
 about-networking-rcwn-operation = නිහිත මෙහෙයුම
 about-networking-networkid = ජාලයේ හැඳු.
 about-networking-networkid-id = ජාලයේ හැඳු.
+# Note: do not translate about:logging, as it is a URL.
+about-networking-moved-about-logging = මෙම පිටුව <a data-l10n-name="about-logging-url">about:logging</a> වෙත ගෙන ගොස් ඇත.
 
 ## Link is intended as "network link"
 

@@ -41,6 +41,8 @@ options-inspector-draggable-properties-tooltip =
 # The label for the checkbox option to enable simplified highlighting on page elements
 # within the inspector for users who enabled prefers-reduced-motion = reduce
 options-inspector-simplified-highlighters-label = Použít jednodušší zvýrazňovače, pokud je použita vlastnost 'prefers-reduced-motion'
+options-inspector-simplified-highlighters-tooltip =
+    .title = Povolí zjednodušené zvýrazňovače, pokud je povolena funkce prefers-reduced-motion. Kreslí čáry místo vyplněných obdélníků kolem zvýrazněných prvků, aby se zabránilo efektům blikání.
 
 ## "Default Color Unit" options for the Inspector
 
@@ -117,6 +119,8 @@ options-enable-f12-tooltip =
     .title = Zapnutím této možnosti se nastaví klávesa F12 k otevření či zavření Nástrojů pro vývojáře
 # The label for checkbox that toggles custom formatters for objects
 options-enable-custom-formatters-label = Povolit vlastní formátovače
+options-enable-custom-formatters-tooltip =
+    .title = Zapnutí této možnosti umožní webům definovat vlastní formátovače pro objekty DOM.
 # The label for checkbox that toggles the service workers testing over HTTP on or off.
 options-enable-service-workers-http-label = Povolit Service Workers přes HTTP (když jsou nástroje otevřeny)
 options-enable-service-workers-http-tooltip =

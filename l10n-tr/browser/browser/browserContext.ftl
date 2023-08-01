@@ -86,38 +86,6 @@ main-context-menu-page-save =
 
 ## Simple menu items
 
-main-context-menu-bookmark-add =
-    .aria-label = Bu sayfayı yer imlerine ekle
-    .accesskey = m
-    .tooltiptext = Bu sayfayı yer imlerine ekle
-# This menuitem is only visible on macOS
-# Cannot be shown at the same time as main-context-menu-bookmark-edit-mac,
-# so should probably have the same access key if possible.
-main-context-menu-bookmark-add-mac =
-    .label = Yer imlerine ekle
-    .accesskey = m
-# This menuitem is only visible on macOS
-# Cannot be shown at the same time as main-context-menu-bookmark-add-mac,
-# so should probably have the same access key if possible.
-main-context-menu-bookmark-edit-mac =
-    .label = Yer imini düzenle
-    .accesskey = m
-# Variables
-#   $shortcut (String) - A keyboard shortcut for the add bookmark command.
-main-context-menu-bookmark-add-with-shortcut =
-    .aria-label = Bu sayfayı yer imlerine ekle
-    .accesskey = m
-    .tooltiptext = Bu sayfayı yer imlerine ekle ({ $shortcut })
-main-context-menu-bookmark-change =
-    .aria-label = Bu yer imini düzenle
-    .accesskey = m
-    .tooltiptext = Bu yer imini düzenle
-# Variables
-#   $shortcut (String) - A keyboard shortcut for the edit bookmark command.
-main-context-menu-bookmark-change-with-shortcut =
-    .aria-label = Bu yer imini düzenle
-    .accesskey = m
-    .tooltiptext = Bu yer imini düzenle ({ $shortcut })
 main-context-menu-bookmark-page =
     .aria-label = Yer imlerine ekle…
     .accesskey = m
@@ -165,9 +133,6 @@ main-context-menu-open-link-new-window =
 main-context-menu-open-link-new-private-window =
     .label = Yeni gizli pencerede aç
     .accesskey = z
-main-context-menu-bookmark-link =
-    .label = Bağlantıyı yer imlerine ekle
-    .accesskey = m
 main-context-menu-bookmark-link-2 =
     .label = Bağlantıyı yer imlerine ekle…
     .accesskey = m
@@ -191,6 +156,11 @@ main-context-menu-copy-phone =
 main-context-menu-copy-link-simple =
     .label = Bağlantıyı kopyala
     .accesskey = B
+# This command copies the link, removing additional
+# query parameters used to track users across sites.
+main-context-menu-strip-on-share-link =
+    .label = Takip kodunu silerek bağlantıyı kopyala
+    .accesskey = b
 
 ## Media (video/audio) controls
 ##
@@ -307,12 +277,6 @@ main-context-menu-video-email =
 main-context-menu-audio-email =
     .label = Sesi e-posta ile gönder…
     .accesskey = ö
-main-context-menu-plugin-play =
-    .label = Bu yan uygulamayı etkinleştir
-    .accesskey = B
-main-context-menu-plugin-hide =
-    .label = Bu yan uygulamayı gizle
-    .accesskey = u
 main-context-menu-save-to-pocket =
     .label = Sayfayı { -pocket-brand-name }’a kaydet
     .accesskey = P
@@ -363,9 +327,6 @@ main-context-menu-frame-open-window =
 main-context-menu-frame-reload =
     .label = Çerçeveyi tazele
     .accesskey = t
-main-context-menu-frame-bookmark =
-    .label = Bu çerçeveyi yer imlerine ekle
-    .accesskey = m
 main-context-menu-frame-add-bookmark =
     .label = Çerçeveyi yer imlerine ekle…
     .accesskey = m
@@ -381,9 +342,6 @@ main-context-menu-frame-view-source =
 main-context-menu-frame-view-info =
     .label = Çerçeve bilgilerini göster
     .accesskey = b
-main-context-menu-print-selection =
-    .label = Seçimi yazdır
-    .accesskey = m
 main-context-menu-print-selection-2 =
     .label = Seçimi yazdır…
     .accesskey = r

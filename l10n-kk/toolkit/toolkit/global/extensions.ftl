@@ -82,6 +82,13 @@ webext-site-perms-header-with-gated-perms-midi-sysex = Бұл қосымша { $
 
 ##
 
+# This string is used as description in the webextension permissions dialog for synthetic add-ons.
+# Note, the empty line is used to create a line break between the two sections.
+# Note, this string will be used as raw markup. Avoid characters like <, >, &
+webext-site-perms-description-gated-perms-midi =
+    Бұл әдетте дыбыс синтезаторлары сияқты жалғанатын құрылғылар, бірақ компьютерге де кіріктірілген болуы мүмкін.
+    
+    Веб-сайттарға әдетте MIDI құрылғыларына кіруге рұқсат етілмейді. Дұрыс пайдаланбау зақым келтіруі немесе қауіпсіздікті бұзуы мүмкін.
 
 ## Headers used in the webextension permissions dialog.
 ## Note: This string will be used as raw markup. Avoid characters like <, >, &

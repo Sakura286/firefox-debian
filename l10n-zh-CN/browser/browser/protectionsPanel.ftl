@@ -107,7 +107,7 @@ protections-panel-content-blocking-breakage-report-view-send-report =
 protections-panel-cookie-banner-handling-header = 减少 Cookie 横幅
 protections-panel-cookie-banner-handling-enabled = 为此网站开启
 protections-panel-cookie-banner-handling-disabled = 为此网站关闭
-protections-panel-cookie-banner-handling-undetected = 当前不支持的网站
+protections-panel-cookie-banner-handling-undetected = 暂不支持此网站
 protections-panel-cookie-banner-view-title =
     .title = 减少 Cookie 横幅
 # Variables

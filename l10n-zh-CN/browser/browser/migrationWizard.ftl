@@ -36,7 +36,7 @@ migration-wizard-migrator-display-name-chromium-edge-beta = Microsoft Edge Beta
 migration-wizard-migrator-display-name-edge-legacy = 旧版 Microsoft Edge
 migration-wizard-migrator-display-name-firefox = Firefox
 migration-wizard-migrator-display-name-file-password-csv = CSV 文件中的密码
-migration-wizard-migrator-display-name-file-bookmarks = HTML 文件中的书签
+migration-wizard-migrator-display-name-file-bookmarks = 从 HTML 文件导入书签
 migration-wizard-migrator-display-name-ie = Microsoft Internet Explorer（IE 浏览器）
 migration-wizard-migrator-display-name-opera = Opera
 migration-wizard-migrator-display-name-opera-gx = Opera GX
@@ -58,6 +58,7 @@ migration-bookmarks-option-label = 书签
 migration-favorites-option-label = 收藏夹
 migration-logins-and-passwords-option-label = 保存的登录名和密码
 migration-history-option-label = 浏览历史
+migration-extensions-option-label = 扩展
 migration-form-autofill-option-label = 自动填写表单数据
 migration-payment-methods-option-label = 付款方式
 migration-cookies-option-label = Cookie
@@ -68,6 +69,7 @@ migration-passwords-from-file-success-header = 已成功导入密码
 migration-passwords-from-file = 正在检查文件中的密码
 migration-passwords-new = 新密码
 migration-passwords-updated = 现有密码
+migration-passwords-from-file-no-valid-data = 此文件不含有效的密码数据，请选择其他文件。
 migration-passwords-from-file-picker-title = 导入密码文件
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
@@ -137,13 +139,21 @@ migration-list-bookmark-label = 书签
 migration-list-favorites-label = 收藏夹
 migration-list-password-label = 密码
 migration-list-history-label = 历史记录
+migration-list-extensions-label = 扩展
 migration-list-autofill-label = 自动填写数据
 migration-list-payment-methods-label = 付款方式
 
 ##
 
 migration-wizard-progress-header = 正在导入数据
+# This header appears in the final page of the migration wizard only if
+# all resources were imported successfully.
 migration-wizard-progress-done-header = 数据导入成功
+# This header appears in the final page of the migration wizard if only
+# some of the resources were imported successfully. This is meant to be
+# distinct from migration-wizard-progress-done-header, which is only shown
+# if all resources were imported successfully.
+migration-wizard-progress-done-with-warnings-header = 数据导入完成
 migration-wizard-progress-icon-in-progress =
     .aria-label = 正在导入…
 migration-wizard-progress-icon-completed =
@@ -170,6 +180,32 @@ migration-wizard-progress-success-bookmarks = { $quantity } 个书签
 # Variables:
 #  $quantity (Number): the number of successfully imported bookmarks
 migration-wizard-progress-success-favorites = { $quantity } 个收藏
+
+## The import process identifies extensions installed in other supported
+## browsers and installs the corresponding (matching) extensions compatible
+## with Firefox, if available.
+
+# Shown in the migration wizard after importing all matched extensions
+# from supported browsers.
+#
+# Variables:
+#   $quantity (Number): the number of successfully imported extensions
+migration-wizard-progress-success-extensions = { $quantity } 个扩展
+# Shown in the migration wizard after importing a partial amount of
+# matched extensions from supported browsers.
+#
+# Variables:
+#   $matched (Number): the number of matched imported extensions
+#   $quantity (Number): the number of total extensions found during import
+migration-wizard-progress-partial-success-extensions = 检测到 { $quantity } 个扩展，成功匹配 { $matched } 个
+migration-wizard-progress-extensions-support-link = 详细了解 { -brand-product-name } 匹配扩展的方式
+# Shown in the migration wizard if there are no matched extensions
+# on import from supported browsers.
+migration-wizard-progress-no-matched-extensions = 没有匹配的扩展
+migration-wizard-progress-extensions-addons-link = 浏览 { -brand-short-name } 的扩展
+
+##
+
 # Shown in the migration wizard after importing passwords from another
 # browser has completed.
 #

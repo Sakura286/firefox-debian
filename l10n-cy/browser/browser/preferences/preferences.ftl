@@ -71,17 +71,6 @@ restart-later = Ailgychwyn Rhywbryd Eto
 ## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
 ##
 ## Variables:
-##   $name (String): name of the extension
-
-
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
@@ -217,25 +206,15 @@ containers-remove-cancel-button = Peidio Tynnu'r Cynhwysydd Hwn
 language-and-appearance-header = Iaith a Gwedd
 preferences-web-appearance-header = Gwedd gwefan
 preferences-web-appearance-description = Mae rhai gwefannau yn addasu eu cynllun lliw yn seiliedig ar eich dewisiadau. Dewiswch pa gynllun lliw yr hoffech ei ddefnyddio ar gyfer y gwefannau hynny.
-preferences-web-appearance-choice-browser = Thema { -brand-short-name }
-preferences-web-appearance-choice-system = Thema'r system
 preferences-web-appearance-choice-auto = Awtomatig
 preferences-web-appearance-choice-light = Golau
 preferences-web-appearance-choice-dark = Tywyll
-preferences-web-appearance-choice-tooltip-browser =
-    .title = Cydweddwch eich gosodiadau thema { -brand-short-name } ar gyfer cefndiroedd gwefannau a chynnwys.
-preferences-web-appearance-choice-tooltip-system =
-    .title = Cydweddwch eich gosodiadau system ar gyfer cefndiroedd gwefannau a chynnwys.
 preferences-web-appearance-choice-tooltip-auto =
     .title = Newidiwch gefndir a chynnwys gwefan yn awtomatig yn seiliedig ar osodiadau eich system a thema { -brand-short-name }.
 preferences-web-appearance-choice-tooltip-light =
     .title = Defnyddio gwedd olau ar gyfer cefndiroedd gwefannau a chynnwys.
 preferences-web-appearance-choice-tooltip-dark =
     .title = Defnyddio gwedd dywyll ar gyfer cefndiroedd gwefan a chynnwys.
-preferences-web-appearance-choice-input-browser =
-    .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
-preferences-web-appearance-choice-input-system =
-    .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
 preferences-web-appearance-choice-input-auto =
     .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
@@ -490,6 +469,9 @@ browsing-use-onscreen-keyboard =
 browsing-use-cursor-navigation =
     .label = Defnyddio bysellau'r cyrchwr ar gyfer symud o fewn tudalennau
     .accesskey = D
+browsing-use-full-keyboard-navigation =
+    .label = Defnyddiwch y bysell tab i symud ffocws rhwng rheolyddion ffurf a chysylltiadau
+    .accesskey = D
 browsing-search-on-start-typing =
     .label = Chwilio am destun wrth i mi gychwyn teipio
     .accesskey = d
@@ -530,10 +512,6 @@ home-newtabs-mode-label = Tabiau newydd
 home-restore-defaults =
     .label = Adfer y Rhagosodiadau
     .accesskey = A
-# "Firefox" should be treated as a brand and kept in English,
-# while "Home" and "(Default)" can be localized.
-home-mode-choice-default =
-    .label = Cartref Firefox (Rhagosodiad)
 home-mode-choice-default-fx =
     .label = { -firefox-home-brand-name } (Rhagosodedig)
 home-mode-choice-custom =
@@ -559,8 +537,6 @@ choose-bookmark =
 
 ## Home Section - Firefox Home Content Customization
 
-home-prefs-content-header = Cynnwys Cartref Firefox
-home-prefs-content-description = Dewis pa gynnwys rydych eisiau ar eich sgrin Firefox Cartref.
 home-prefs-content-header2 = Cynnwys { -firefox-home-brand-name }
 home-prefs-content-description2 = Dewiswch pa gynnwys rydych chi ei eisiau ar eich sgrin { -firefox-home-brand-name }.
 home-prefs-search-header =
@@ -570,10 +546,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Gwefannau rydych yn eu cadw neu'n ymweld â nhw
 home-prefs-shortcuts-by-option-sponsored =
     .label = Llwybrau byr wedi'u noddi
-
-## Variables:
-##  $provider (String): Name of the corresponding content provider, e.g "Pocket".
-
 
 ## Variables:
 ##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
@@ -697,10 +669,6 @@ containers-settings-button =
 containers-remove-button =
     .label = Tynnu
 
-## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
-## more discrete ("signed in" no longer means "and sync is connected").
-
-
 ## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
@@ -718,9 +686,6 @@ sync-signedout-account-signin3 =
 # They can be moved within the sentence as needed to adapt
 # to your language, but should not be changed or translated.
 sync-mobile-promo = Llwytho Firefox i lawr ar gyfer <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> neu <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a> i gydweddu gyda'ch dyfais symudol.
-
-## Firefox Account - Signed in
-
 
 ## Firefox account - Signed in
 
@@ -770,7 +735,6 @@ prefs-syncing-button =
 
 ## The list of things currently syncing.
 
-sync-currently-syncing-heading = Rydych wrthi'n cydweddu'r eitemau hyn:
 sync-syncing-across-devices-heading = Rydych yn cydweddu'r eitemau hyn i'ch holl ddyfeisiau cysylltiedig:
 sync-currently-syncing-bookmarks = Nodau Tudalen
 sync-currently-syncing-history = Hanes
@@ -786,13 +750,6 @@ sync-change-options =
 
 ## The "Choose what to sync" dialog.
 
-sync-choose-what-to-sync-dialog =
-    .title = Dewis Beth i'w Gydweddu
-    .style = width: 36em; min-height: 35em;
-    .buttonlabelaccept = Cadw Newidiadau
-    .buttonaccesskeyaccept = N
-    .buttonlabelextra2 = Datgysylltu…
-    .buttonaccesskeyextra2 = D
 sync-choose-what-to-sync-dialog3 =
     .title = Dewis Beth i'w Gydweddu
     .style = min-width: 36em;
@@ -879,8 +836,6 @@ forms-breach-alerts =
     .label = Dangos rhybuddion am gyfrineiriau ar gyfer gwefannau sydd wedi' cael tor-data
     .accesskey = r
 forms-breach-alerts-learn-more-link = Dysgu rhagor
-relay-integration =
-    .label = Galluogi { -relay-brand-name } yn eich rheolwr cyfrineiriau { -brand-short-name }
 preferences-relay-integration-checkbox =
     .label = Awgrymu arallewnau e-byst { -relay-brand-name } i ddiogelu eich cyfeiriad e-bost
 relay-integration-learn-more-link = Dysgu rhagor
@@ -998,8 +953,6 @@ sitedata-option-block-cross-site-cookies =
     .label = Cwcis tracio traws-gwefan, ac ynysu cwcis traws-gwefan eraill
 sitedata-option-block-unvisited =
     .label = Cwcis o wefannau heb ymweld â nhw
-sitedata-option-block-all-third-party =
-    .label = Pob cwci trydydd parti (gall achosi i wefannau i dorri)
 sitedata-option-block-all-cross-site-cookies =
     .label = Pob cwci traws-safle (gall achosi i wefannau dorri)
 sitedata-option-block-all =
@@ -1079,7 +1032,6 @@ content-blocking-etp-strict-desc = Diogelwch cryfach, ond gall achosi i rai gwef
 content-blocking-etp-custom-desc = Dewiswch pa dracwyr a sgriptiau i'w rhwystro.
 content-blocking-etp-blocking-desc = Mae { -brand-short-name } yn rhwystro'r canlynol:
 content-blocking-private-windows = Tracio cynnwys mewn Ffenestri Preifat
-content-blocking-cross-site-cookies-in-all-windows = Cwcis traws-safle ym mhob ffenestr (yn cynnwys cwcis tracio)
 content-blocking-cross-site-cookies-in-all-windows2 = Cwcis traws-safle ym mhob ffenestr
 content-blocking-cross-site-tracking-cookies = Cwcis tracio traws-gwefan
 content-blocking-all-cross-site-cookies-private-windows = Cwcis traws-safle mewn Ffenestri Preifat
@@ -1088,15 +1040,9 @@ content-blocking-social-media-trackers = Tracwyr cyfryngau cymdeithasol
 content-blocking-all-cookies = Pob cwci
 content-blocking-unvisited-cookies = Cwcis o safleoedd heb ymweld â nhw
 content-blocking-all-windows-tracking-content = Tracio cynnwys ym mhob ffenestr
-content-blocking-all-third-party-cookies = Pob cwci trydydd parti
 content-blocking-all-cross-site-cookies = Pob cwci traws-gwefan
 content-blocking-cryptominers = Cryptogloddwyr
 content-blocking-fingerprinters = Bysbrintwyr
-# "Test pilot" is used as a verb. Possible alternatives:
-# "Be the first to try", "Join an early experiment".
-content-blocking-etp-standard-tcp-rollout-checkbox =
-    .label = Rhowch brawf ar ein profiad preifatrwydd mwyaf pwerus erioed
-    .accesskey = R
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 

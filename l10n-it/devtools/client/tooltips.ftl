@@ -57,6 +57,8 @@ inactive-css-border-image = <strong>{ $property }</strong> non ha effetto su que
 
 inactive-css-ruby-element = <strong>{ $property }</strong> non ha effetto su questo elemento in quanto è un elemento per la trascrizione fonetica (ruby). La sua dimensione è determinata dalla dimensione del carattere.
 
+inactive-css-highlight-pseudo-elements-not-supported = <strong>{ $property }</strong> non è supportata su pseudo-elementi della categoria “highlight”.
+
 ## In the Rule View when a CSS property cannot be successfully applied we display
 ## an icon. When this icon is hovered this message is displayed to explain how
 ## the problem can be solved.
@@ -121,3 +123,4 @@ css-compatibility-experimental-message = <strong>{ $property }</strong> è una p
 css-compatibility-experimental-supported-message = <strong>{ $property }</strong> è una proprietà sperimentale.
 
 css-compatibility-learn-more-message = <span data-l10n-name="link">Ulteriori informazioni</span> su <strong>{ $rootProperty }</strong>
+

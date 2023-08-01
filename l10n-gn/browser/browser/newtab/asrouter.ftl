@@ -28,11 +28,13 @@ cfr-doorhanger-extension-author = Hese { $name }
 # This is a notification displayed in the address bar.
 # When clicked it opens a panel with a message for the user.
 cfr-doorhanger-extension-notification = Je’ete
+# .a11y-announcement is extracted in JS and announced via A11y.announce.
 cfr-doorhanger-extension-notification2 = Je’eporã
     .tooltiptext = Jepysokue je’eporã
     .a11y-announcement = Jepysokue je’eporã eipurukuaáva
 # This is a notification displayed in the address bar.
 # When clicked it opens a panel with a message for the user.
+# .a11y-announcement is extracted in JS and announced via A11y.announce.
 cfr-doorhanger-feature-notification = Je’eporã
     .tooltiptext = Peteĩchagua je’eporã
     .a11y-announcement = Peteĩchagua je’eporã eipurukuaáva
@@ -105,28 +107,12 @@ cfr-doorhanger-doh-primary-button-2 = Moneĩ
 cfr-doorhanger-doh-secondary-button = Pe’a
     .accesskey = D
 
-## Fission Experiment Message
-
-cfr-doorhanger-fission-body-approved = Ne ñemigua romomba’e. { -brand-short-name } ko’ág̃a omoha’eño ñanduti renda peteĩva ambu’egui, ombohasyvéva umi mba’evaiapohápe omondávo ne ñe’ẽñemi, kuatia’atã ñemurã papapy ha ambue marandu ehayhúva.
-cfr-doorhanger-fission-header = Tenda ñemoha’eño
-cfr-doorhanger-fission-primary-button = OK, arekóma
-    .accesskey = O
-cfr-doorhanger-fission-secondary-button = Kuaave
-    .accesskey = L
-
 ## Full Video Support CFR message
 
 cfr-doorhanger-video-support-body = Ikatu ko’ã ta’ãngamýi ko tendagua ndojehechaporãi { -brand-short-name } ag̃aguápe. Embojokupyty hag̃ua ta’ãngamýi, embohekopyahu { -brand-short-name } ko’ág̃a.
 cfr-doorhanger-video-support-header = Embohekopyahu { -brand-short-name } ehecha hag̃ua ta’ãngamýi
 cfr-doorhanger-video-support-primary-button = Embohekopyahu ko’ág̃a
     .accesskey = U
-
-## Spotlight modal shared strings
-
-spotlight-learn-more-collapsed = Kuaave
-    .title = Embotuicha eñemomaranduve hag̃ua tembiapoite rehegua
-spotlight-learn-more-expanded = Kuaave
-    .title = Mboty
 
 ## VPN promotion dialog for public Wi-Fi users
 ##
@@ -141,20 +127,6 @@ spotlight-public-wifi-vpn-primary-button = Eiko tekoñemíme { -mozilla-vpn-bran
     .accesskey = S
 spotlight-public-wifi-vpn-link = Ani ko’ág̃a
     .accesskey = N
-
-## Total Cookie Protection Rollout
-
-# "Test pilot" is used as a verb. Possible alternatives: "Be the first to try",
-# "Join an early experiment". This header text can be explicitly wrapped.
-spotlight-total-cookie-protection-header =
-    Eipuru ore rembiaporapykuere
-    ñemigua imbaretevéva tembiasakuépe
-spotlight-total-cookie-protection-body = Ñemo’ãmbaite kookie rovake omboyke tapykuehohápe oipurúvo kookie nde rapykueho hag̃ua ñandutípe.
-# "Early access" for this feature rollout means it's a "feature preview" or
-# "soft launch" as not everybody will get it yet.
-spotlight-total-cookie-protection-expanded = { -brand-short-name } omopu’ã tápia kookie jerére ha ojoko tenda oĩhápe ani hag̃ua tapykuehoha oipuru nde rapykueho hag̃ua. Pe jeike voi ndive, oipytyvõta oiko porãve hag̃ua tembiapoite rojapo hag̃ua ñanduti iporãva opavavépe g̃uarã.
-spotlight-total-cookie-protection-primary-button = Embojuruja Total Cookie Protection
-spotlight-total-cookie-protection-secondary-button = Ani ko’ág̃a
 
 ## Emotive Continuous Onboarding
 
@@ -261,5 +233,6 @@ fxa-sync-cfr-secondary = Chemomandu’a ag̃ave
 ## Device Migration FxA Spotlight
 
 device-migration-fxa-spotlight-header = ¿Eipuruhína mba’e’oka itujavéva?
+device-migration-fxa-spotlight-body = Eñongatu ne mba’ekuaarã ambue hendápe ani hag̃ua okañy marandu takate’ỹha ikatúva techaukaha ha ñe’ẽñemi — eipuru mba’éramo ambue mba’e’oka.
 device-migration-fxa-spotlight-primary-button = Mba’éichapa añongatúta che mba’ekuaarã
 device-migration-fxa-spotlight-link = Chemomandu’a ag̃ave

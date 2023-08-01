@@ -59,6 +59,7 @@ firefoxview-closed-tabs-title = Koartlyn sluten
 firefoxview-closed-tabs-description2 = Iepenje siden opnij dy’t jo yn dit finster sluten hawwe.
 firefoxview-closed-tabs-placeholder-header = Gjin koartlyn sluten ljepblêden
 firefoxview-closed-tabs-placeholder-body = Wannear’t jo in ljepblêd yn dit finster slute, kinne jo it hjir ophelje.
+firefoxview-closed-tabs-placeholder-body2 = Wannear’t jo in ljepblêd, kinne jo it hjir ophelje.
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 firefoxview-closed-tabs-dismiss-tab =
@@ -82,6 +83,8 @@ firefoxview-collapse-button-show =
 firefoxview-collapse-button-hide =
     .title = List ferstopje
 firefoxview-overview-nav = Koartlyn besjoen
+    .title = Koartlyn besjoen
+firefoxview-overview-header = Koartlyn besjoen
     .title = Koartlyn besjoen
 
 ## History in this context refers to browser history
@@ -124,3 +127,18 @@ firefoxview-opentabs-focus-tab =
     .title = Wikselje nei dit ljepblêd
 firefoxview-show-more = Mear toane
 firefoxview-show-less = Minder toane
+firefoxview-sort-history-by-date-label = Sortearje op datum
+firefoxview-sort-history-by-site-label = Sortearje op website
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-history-date-today = Hjoed – { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-yesterday = Juster – { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+##
+
+firefoxview-show-all-history = Alle skiednis toane
+firefoxview-view-more-browsing-history = Mear navigaasjeskiednis besjen

@@ -113,6 +113,10 @@ options-enable-chrome-tooltip =
 options-enable-remote-label = เปิดใช้งานการดีบั๊กระยะไกล
 options-enable-remote-tooltip2 =
     .title = การเปิดตัวเลือกนี้จะอนุญาตให้สามารถดีบั๊กอินสแตนซ์เบราว์เซอร์นี้จากระยะไกลได้
+# The label for checkbox that enables F12 as a shortcut to open DevTools
+options-enable-f12-label = ใช้แป้น F12 เพื่อเปิดหรือปิด DevTools
+options-enable-f12-tooltip =
+    .title = การเปิดใช้ตัวเลือกนี้จะผูกแป้น F12 เพื่อใช้เปิดหรือปิดกล่องเครื่องมือของ DevTools
 # The label for checkbox that toggles custom formatters for objects
 options-enable-custom-formatters-label = เปิดใช้งานตัวจัดรูปแบบที่กำหนดเอง
 options-enable-custom-formatters-tooltip =

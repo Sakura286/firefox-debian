@@ -71,17 +71,6 @@ restart-later = පසුව යළි අරඹන්න
 ## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
 ##
 ## Variables:
-##   $name (String): name of the extension
-
-
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
@@ -131,6 +120,11 @@ startup-restore-warn-on-quit =
     .label = අතිරික්සුවෙන් ඉවත් වන විට දන්වන්න
 disable-extension =
     .label = දිගුව අබල කරන්න
+preferences-data-migration-header = අතිරික්සුවක දත්ත ආයාත කරන්න
+preferences-data-migration-description = පොත්යොමු, මුරපද, ඉතිහාසය සහ ස්වයං පිරවුම් දත්ත { -brand-short-name } වෙත ආයාත කරන්න.
+preferences-data-migration-button =
+    .label = දත්ත ආයාත කරන්න
+    .accesskey = m
 tabs-group-header = පටිති
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab මෑතදී භාවිතා කළ අනුපිළිවෙලට පටිති සකසයි
@@ -200,23 +194,15 @@ containers-remove-cancel-button = මෙම අඩංගුව ඉවත් න�
 language-and-appearance-header = භාෂාව සහ පෙනුම
 preferences-web-appearance-header = අඩවියේ පෙනුම
 preferences-web-appearance-description = ඔබගේ අභිප්‍රේත මත පදනම්ව ඇතැම් වියමන අඩවිවල වර්ණ රටාව සැකසෙයි. එම අඩවි සඳහා භාවිතා කිරීමට කැමති වර්ණ රටාව තෝරන්න.
-preferences-web-appearance-choice-browser = { -brand-short-name } තේමාව
-preferences-web-appearance-choice-system = පද්ධතියේ තේමාව
 preferences-web-appearance-choice-auto = ස්වයංක්‍රීය
 preferences-web-appearance-choice-light = දීප්ත
 preferences-web-appearance-choice-dark = අඳුරු
-preferences-web-appearance-choice-tooltip-browser =
-    .title = අඩවිවල පසුබිම් සහ අන්තර්ගතය සඳහා ඔබගේ { -brand-short-name } තේමාවේ සැකසුම් ගළපන්න.
-preferences-web-appearance-choice-tooltip-system =
-    .title = අඩවියේ පසුබිම් හා අන්තර්ගතය සඳහා පද්ධතියේ සැකසුම් ගළපන්න.
+preferences-web-appearance-choice-tooltip-auto =
+    .title = ඔබගේ පද්ධතියේ සැකසුම් සහ { -brand-short-name } තේමාව මත පදනම්ව අඩවිවල පසුබිම සහ අන්තර්ගතය ස්වයංක්‍රීයව වෙනස් කරන්න.
 preferences-web-appearance-choice-tooltip-light =
     .title = අඩවියේ පසුබිම් හා අන්තර්ගතය සඳහා දීප්තිමත් පෙනුමක් යොදාගන්න.
 preferences-web-appearance-choice-tooltip-dark =
     .title = අඩවියේ පසුබිම් හා අන්තර්ගතය සඳහා අඳුරු පෙනුමක් යොදාගන්න.
-preferences-web-appearance-choice-input-browser =
-    .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
-preferences-web-appearance-choice-input-system =
-    .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
 preferences-web-appearance-choice-input-auto =
     .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
@@ -234,8 +220,8 @@ preferences-colors-description = පෙළ, අඩවිවල පසුබි�
 preferences-colors-manage-button =
     .label = වර්ණ කළමනාකරණය...
     .accesskey = C
-preferences-fonts-header = මුද්‍රණඅකුර
-default-font = පෙරනිමි අකුර
+preferences-fonts-header = රුවකුරු
+default-font = පෙරනිමි රුවකුර
     .accesskey = D
 default-font-size = තරම
     .accesskey = S
@@ -258,6 +244,7 @@ choose-language-description = පිටු පෙන්වීම සඳහා �
 choose-button =
     .label = තෝරන්න…
     .accesskey = o
+choose-browser-language-description = { -brand-short-name } වට්ටෝරු, පණිවිඩ හා දැනුම්දීම් පෙන්වීමට භාවිතා කරන භාෂා තෝරන්න.
 manage-browser-languages-button =
     .label = විකල්ප සකසන්න…
     .accesskey = I
@@ -396,6 +383,7 @@ update-application-version = අනුවාදය { $version } <a data-l10n-nam
 update-history =
     .label = යාවත්කාල ඉතිහාසය පෙන්වන්න...
     .accesskey = p
+update-application-allow-description = { -brand-short-name } සඳහා ඉඩදෙන්න
 update-application-auto =
     .label = ස්වයංක්‍රීයව යාවත්කාල ස්ථාපනය (නිර්දේශිතයි)
     .accesskey = A
@@ -408,6 +396,7 @@ update-application-manual =
 update-application-background-enabled =
     .label = { -brand-short-name } ධාවනය නොවන විට
     .accesskey = W
+update-application-warning-cross-user-setting = මෙම සැකසුම සියළුම වින්ඩෝස් ගිණුම් සහ { -brand-short-name } ස්ථාපිතය භාවිතා කරන { -brand-short-name } සියළුම පැතිකඩ සඳහා අදාළ වේ.
 update-application-use-service =
     .label = යාවත්කාල ස්ථාපනයට පසුබිම් සේවාවක්  යොදාගන්න
     .accesskey = b
@@ -415,7 +404,16 @@ update-application-suppress-prompts =
     .label = යාවත්කාල දැනුම්දීම් ප්‍රේරක අඩුවෙන් පෙන්වන්න
     .accesskey = n
 update-setting-write-failure-title2 = යාවත්කාල සැකසුම් සුරැකීමේ දෝෂයකි
+# Variables:
+#   $path (string) - Path to the configuration file
+# The newlines between the main text and the line containing the path is
+# intentional so the path is easier to identify.
+update-setting-write-failure-message2 =
+    { -brand-short-name } දෝෂයකට මුහුණ දුන් අතර මෙම වෙනස නොසුරකින ලදි. මෙම යාවත්කාල සැකසුම සංශෝධනයට පහත ගොනුවට ලිවීමේ අවසරය වුවමනා බව සලකන්න. ඔබ හෝ පද්ධතියේ පරිපාලකයෙක් මෙම ගොනුව වෙත පරිශ්‍රීලක සමූහයේ පූර්ණ පාලනය ප්‍රදානය කළහොත් දෝෂය නිරාකරණයට හැකිවනු ඇත.
+    
+    ගොනුවට ලිවීමට නොහැකිය: { $path }
 update-in-progress-title = යාවත්කාලය සිදු වෙමින්
+update-in-progress-message = ඔබට { -brand-short-name } මෙම යාවත්කාලය දිගටම කරගෙන යාමට වුවමනාද?
 update-in-progress-ok-button = &ඉවතලන්න
 # Continue is the cancel button so pressing escape or using a platform standard
 # method of closing the UI will not discard the update.
@@ -497,10 +495,6 @@ home-newtabs-mode-label = නව පටිති
 home-restore-defaults =
     .label = පෙරනිමියට ප්‍රත්‍යර්පණය
     .accesskey = R
-# "Firefox" should be treated as a brand and kept in English,
-# while "Home" and "(Default)" can be localized.
-home-mode-choice-default =
-    .label = ෆයර්ෆොක්ස් මුල්පිටුව (පෙරනිමි)
 home-mode-choice-default-fx =
     .label = { -firefox-home-brand-name } (පෙරනිමි)
 home-mode-choice-custom =
@@ -526,8 +520,6 @@ choose-bookmark =
 
 ## Home Section - Firefox Home Content Customization
 
-home-prefs-content-header = ෆයර්ෆොක්ස් මුල්පිටුවේ අන්තර්ගතය
-home-prefs-content-description = ෆයර්ෆොක්ස් මුල් තිරයට වුවමනා අන්තර්ගත තෝරන්න.
 home-prefs-content-header2 = { -firefox-home-brand-name } අන්තර්ගතය
 home-prefs-content-description2 = ඔබගේ { -firefox-home-brand-name } තිරයට අවශ්‍ය අන්තර්ගතය තෝරන්න.
 home-prefs-search-header =
@@ -537,10 +529,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = ඔබ සුරකින හෝ ගොඩවදින අඩවි
 home-prefs-shortcuts-by-option-sponsored =
     .label = අනුග්‍රහය ලද කෙටිමං
-
-## Variables:
-##  $provider (String): Name of the corresponding content provider, e.g "Pocket".
-
 
 ## Variables:
 ##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
@@ -603,6 +591,11 @@ search-suggestions-option =
 search-show-suggestions-url-bar-option =
     .label = සෙවුම් යෝජනා ලිපින තීරුවේ පෙන්වන්න
     .accesskey = I
+# With this option enabled, on the search results page
+# the URL will be replaced by the search terms in the address bar
+# when using the current default search engine.
+search-show-search-term-option =
+    .label = පෙරනිමි සෙවුම් යන්ත්‍ර ප්‍රතිඵල පිටුවේ ඒ.ස.නි. වෙනුවට සෙවුම් පද පෙන්වන්න
 # This string describes what the user will observe when the system
 # prioritizes search suggestions over browsing history in the results
 # that extend down from the address bar. In the original English string,
@@ -654,10 +647,6 @@ containers-settings-button =
 containers-remove-button =
     .label = ඉවත් කරන්න
 
-## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
-## more discrete ("signed in" no longer means "and sync is connected").
-
-
 ## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
@@ -675,9 +664,6 @@ sync-signedout-account-signin3 =
 # They can be moved within the sentence as needed to adapt
 # to your language, but should not be changed or translated.
 sync-mobile-promo = ඔබගේ ජංගම උපාංගය සමඟ සමමුහූර්තයට <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">ඇන්ඩ්‍රොයිඩ්</a> හෝ <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">අයිඕඑස්</a> සඳහා ෆයර්ෆොක්ස් බාගන්න.
-
-## Firefox Account - Signed in
-
 
 ## Firefox account - Signed in
 
@@ -727,7 +713,6 @@ prefs-syncing-button =
 
 ## The list of things currently syncing.
 
-sync-currently-syncing-heading = ඔබ දැනට මෙම අංග සමමුහූර්ත කරයි:
 sync-currently-syncing-bookmarks = පොත්යොමු
 sync-currently-syncing-history = ඉතිහාසය
 sync-currently-syncing-tabs = පටිති අරිින්න
@@ -742,13 +727,6 @@ sync-change-options =
 
 ## The "Choose what to sync" dialog.
 
-sync-choose-what-to-sync-dialog =
-    .title = සමමුහූර්ත කළ යුතු දෑ තෝරන්න
-    .style = width: 36em; min-height: 35em;
-    .buttonlabelaccept = වෙනස්කම් සුරකින්න
-    .buttonaccesskeyaccept = S
-    .buttonlabelextra2 = විසන්ධි…
-    .buttonaccesskeyextra2 = D
 sync-choose-what-to-sync-dialog3 =
     .title = සමමුහූර්ත කළ යුතු දෑ තෝරන්න
     .style = min-width: 36em;
@@ -834,6 +812,8 @@ forms-breach-alerts =
     .label = උල්ලංඝනය වූ අඩවිවල මුරපද පිළිබඳව ඇඟවීම් පෙන්වන්න
     .accesskey = b
 forms-breach-alerts-learn-more-link = තව දැනගන්න
+preferences-relay-integration-checkbox =
+    .label = ඔබගේ වි-තැපැල් ලිපිනය රැක ගැනීමට { -relay-brand-name } වි-තැපැල් වැස්ම යෝජනා කරන්න
 relay-integration-learn-more-link = තව දැනගන්න
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =
@@ -936,6 +916,10 @@ sitedata-allow-cookies-option =
 sitedata-disallow-cookies-option =
     .label = දත්තකඩ හා අඩවි දත්ත අවහිරය
     .accesskey = B
+# This label means 'type of content that is blocked', and is followed by a drop-down list with content types below.
+# The list items are the strings named sitedata-block-*-option*.
+sitedata-block-desc = අවහිර වූ වර්ගය
+    .accesskey = T
 sitedata-option-block-cross-site-trackers =
     .label = හරස්-අඩවි ලුහුබැඳීම්
 sitedata-option-block-cross-site-tracking-cookies =
@@ -944,8 +928,6 @@ sitedata-option-block-cross-site-cookies =
     .label = හරස්-අඩවි ලුහුබඳින දත්තකඩ, හා අන් හරස්-අඩවි දත්තකඩ හුදකලාව
 sitedata-option-block-unvisited =
     .label = නොගිය වියමන අඩවිවල දත්තකඩ
-sitedata-option-block-all-third-party =
-    .label = සියළු තෙවන පාර්ශ්ව දත්තකඩ (අඩවි කැඩීමට හේතු වේ)
 sitedata-option-block-all =
     .label = සියළු දත්තකඩ (අඩවි කැඩීමට හේතු වේ)
 sitedata-clear =
@@ -963,6 +945,8 @@ sitedata-cookies-exceptions =
 cookie-banner-handling-header = දත්තකඩ පතාක අවකරණය
 cookie-banner-handling-description = { -brand-short-name } සහාය දක්වන අඩවි මත දත්තකඩ පතාකවල දත්තකඩ ඉල්ලීම් ස්වයංක්‍රීයව ප්‍රතික්‍ෂේප කිරීමට උත්සාහ කරයි.
 cookie-banner-learn-more = තව දැනගන්න
+forms-handle-cookie-banners =
+    .label = දත්තකඩ පතාක අවම කරන්න
 
 ## Privacy Section - Address Bar
 
@@ -1020,7 +1004,6 @@ content-blocking-etp-strict-desc = ප්‍රබල රැකවරණයක�
 content-blocking-etp-custom-desc = අවහිර කළ යුතු ලුහුබැඳීම් හා අත්පත් තෝරන්න.
 content-blocking-etp-blocking-desc = { -brand-short-name } පහත දෑ අවහිර කරයි:
 content-blocking-private-windows = පෞද්. කවුළුවල ලුහුබැඳීමේ අන්තර්ගත
-content-blocking-cross-site-cookies-in-all-windows = සියළුම කවුළුවල හරස්-අඩවි දත්තකඩ (ලුහුබඳින දත්තකඩ ඇතුළුව)
 content-blocking-cross-site-cookies-in-all-windows2 = සියළු කවුළුවල හරස්-අඩවි දත්තකඩ
 content-blocking-cross-site-tracking-cookies = හරස්-අඩවි ලුහුබඳින දත්තකඩ
 content-blocking-all-cross-site-cookies-private-windows = සියළු පෞද්. කවුළුවල හරස්-අඩවි දත්තකඩ
@@ -1029,7 +1012,7 @@ content-blocking-social-media-trackers = සමාජ මාධ්‍ය ලු�
 content-blocking-all-cookies = සියළු දත්තකඩ
 content-blocking-unvisited-cookies = නොගිය අඩවිවල දත්තකඩ
 content-blocking-all-windows-tracking-content = සියළු කවුළුවල ලුහුබැඳීමේ අන්තර්ගත
-content-blocking-all-third-party-cookies = සියළු තෙවන පාර්ශ්ව දත්තකඩ
+content-blocking-all-cross-site-cookies = සියළු හරස් අඩවි දත්තකඩ
 content-blocking-fingerprinters = ඇඟිලි සටහන්
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
@@ -1091,6 +1074,8 @@ permissions-microphone = ශබ්දවාහිනිය
 permissions-microphone-settings =
     .label = සැකසුම්…
     .accesskey = t
+# Short form for "the act of choosing sound output devices and redirecting audio to the chosen devices".
+permissions-speaker = විකාශකය තේරීම
 permissions-speaker-settings =
     .label = සැකසුම්…
     .accesskey = t
@@ -1145,6 +1130,7 @@ collection-health-report-disabled = මෙම තැනීමේ වින්‍
 collection-backlogged-crash-reports-with-link = ඔබට අතපසු වූ බිඳ වැටීම් වාර්තා යැවීමට { -brand-short-name } සඳහා ඉඩ දෙන්න <a data-l10n-name="crash-reports-link">තව දැනගන්න</a>
     .accesskey = c
 privacy-segmentation-section-header = ඔබගේ පිරික්සීම ඉහළ නංවන නව විශේෂාංග
+privacy-segmentation-section-description = ඔබට වඩාත් පුද්ගලික අත්දැකීමක් ලබා දීමට ඔබගේ දත්ත භාවිතා කරන විශේෂාංග පිරිනමන විට:
 privacy-segmentation-radio-off =
     .label = { -brand-product-name } නිර්දේශ භාවිතා කරන්න
 privacy-segmentation-radio-on =
@@ -1183,6 +1169,7 @@ certs-devices =
 space-alert-over-5gb-settings-button =
     .label = සැකසුම් අරින්න
     .accesskey = O
+space-alert-over-5gb-message2 = <strong>{ -brand-short-name } සඳහා තැටියේ ඉඩ අවසන් වෙමින් පවතී.</strong> අඩවිවල අන්තර්ගත නිසි ලෙස නොපෙන්වනු ඇත. ඔබට සැකසුම් > පෞද්ගලිකත්‍වය සහ ආරක්‍ෂාව > දත්තකඩ සහ අඩවි දත්ත හරහා ගබඩා වී තිබෙන දත්ත මැකීමට හැකිය.
 
 ## Privacy Section - HTTPS-Only
 
@@ -1198,6 +1185,8 @@ httpsonly-radio-disabled =
 
 ## DoH Section
 
+preferences-doh-header = HTTPS හරහා ව.නා.ප.
+preferences-doh-description = HTTPS හරහා ව.නා.ප. සංකේතිත සම්බන්ධතාවයක් මඟින් වසම් නාම සඳහා ඔබගේ ඉල්ලීම් යවයි. ආරක්‍ෂිත වසම් නාම පද්ධතියක් (DNS) සාදමින් ඔබ ගොඩවැදීමට සැරසෙන අඩවි මොනවාදැයි අන් අයට බැලීමට අපහසු කරයි.
 # Variables:
 #   $status (string) - The status of the DoH connection
 preferences-doh-status = තත්‍වය: { $status }
@@ -1207,18 +1196,35 @@ preferences-doh-resolver = ප්‍රතිපාදක: { $name }
 # This is displayed instead of $name in preferences-doh-resolver
 # when the DoH URL is not a valid URL
 preferences-doh-bad-url = ඒ.ස.නි. වැරදිය
+preferences-doh-status-active = සක්‍රිය
 preferences-doh-status-disabled = අක්‍රියයි
+# Variables:
+#   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
+preferences-doh-status-not-active = සක්‍රිය නැත ({ $reason })
+preferences-doh-group-message = මෙයින් ආරක්‍ෂිත ව.නා.ප. සබල කරන්න:
 preferences-doh-expand-section =
     .tooltiptext = තවත් තොරතුරු
 preferences-doh-setting-default =
     .label = පෙරනිමි රැකවරණය
     .accesskey = D
+preferences-doh-default-desc = ඔබගේ පෞද්ගලිකත්‍වය රැක දීමට ආරක්‍ෂිත ව.නා.ප. භාවිතා කළ යුතු අවස්ථා { -brand-short-name } තීරණය කරයි.
+preferences-doh-default-detailed-desc-2 = ආරක්‍ෂිත ව.නා.ප. ප්‍රතිපාදකයාගේ ගැටළුවක් තිබේ නම් ඔබගේ පෙරනිමි ව.නා.ප. පිළිවිසඳුව භාවිතා කරන්න
+preferences-doh-setting-enabled =
+    .label = ඉහළ නැංවූ රැකවරණය
+    .accesskey = I
+preferences-doh-enabled-detailed-desc-1 = ඔබ තේරූ ප්‍රතිපාදකය යොදාගන්න
+preferences-doh-enabled-detailed-desc-2 = ආරක්‍ෂිත ව.නා.ප. ප්‍රතිපාදකයේ ගැටළුවක් ඇත්නම් පමණක් පෙරනිමි ව.නා.ප. පිළිවිසඳුව භාවිතා කරන්න
 preferences-doh-setting-strict =
     .label = උපරිම රැකවරණය
     .accesskey = M
 preferences-doh-setting-off =
     .label = අක්‍රියයි
     .accesskey = O
+preferences-doh-off-desc = පෙරනිමි ව.නා.ප. පිළිවිසඳුව යොදාගන්න
+preferences-doh-select-resolver = ප්‍රතිපාදක තෝරන්න:
+preferences-doh-manage-exceptions =
+    .label = හැරදැමීම් කළමනාකරණය…
+    .accesskey = x
 
 ## The following strings are used in the Download section of settings
 

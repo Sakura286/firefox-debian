@@ -22,6 +22,11 @@ text-action-copy =
     .accesskey = C
 text-action-copy-shortcut =
     .key = C
+# This command copies the link, removing additional
+# query parameters used to track users across sites.
+text-action-strip-on-share =
+    .label = Copi Heb Tracio Gwefan
+    .accesskey = G
 text-action-paste =
     .label = Gludo
     .accesskey = G

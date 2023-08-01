@@ -71,17 +71,6 @@ restart-later = Käynnistä uudestaan myöhemmin
 ## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
 ##
 ## Variables:
-##   $name (String): name of the extension
-
-
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
@@ -205,25 +194,15 @@ containers-remove-cancel-button = Älä poista eristystilaa
 language-and-appearance-header = Kieli ja ulkoasu
 preferences-web-appearance-header = Verkkosivuston ulkoasu
 preferences-web-appearance-description = Jotkin verkkosivustot mukauttavat värimaailmaansa valintasi mukaan. Valitse, mitä värimaailmaa haluat käyttää tällaisilla sivustoilla.
-preferences-web-appearance-choice-browser = { -brand-short-name }in teema
-preferences-web-appearance-choice-system = Järjestelmän teema
 preferences-web-appearance-choice-auto = Automaattinen
 preferences-web-appearance-choice-light = Vaalea
 preferences-web-appearance-choice-dark = Tumma
-preferences-web-appearance-choice-tooltip-browser =
-    .title = Täsmää { -brand-short-name }in teema-asetukset verkkosivustojen taustalle ja sisällölle.
-preferences-web-appearance-choice-tooltip-system =
-    .title = Täsmää järjestelmän asetukset verkkosivustojen taustalle ja sisällölle.
 preferences-web-appearance-choice-tooltip-auto =
     .title = Muuta automaattisesti verkkosivustojen taustaa ja sisältöä järjestelmäasetustesi ja { -brand-short-name }-teeman perusteella.
 preferences-web-appearance-choice-tooltip-light =
     .title = Käytä vaaleaa ulkoasua verkkosivuston taustalle ja sisällölle.
 preferences-web-appearance-choice-tooltip-dark =
     .title = Käytä tummaa ulkoasua verkkosivuston taustalle ja sisällölle.
-preferences-web-appearance-choice-input-browser =
-    .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
-preferences-web-appearance-choice-input-system =
-    .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
 preferences-web-appearance-choice-input-auto =
     .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
@@ -478,6 +457,9 @@ browsing-use-onscreen-keyboard =
 browsing-use-cursor-navigation =
     .label = Liiku sivuilla nuolinäppäimillä
     .accesskey = s
+browsing-use-full-keyboard-navigation =
+    .label = Käytä sarkainnäppäintä siirtääksesi kohdistusta lomakkeen ohjauskontrollien ja linkkien välillä
+    .accesskey = t
 browsing-search-on-start-typing =
     .label = Ala etsiä tekstistä heti kirjoitettaessa
     .accesskey = A
@@ -518,10 +500,6 @@ home-newtabs-mode-label = Uudet välilehdet
 home-restore-defaults =
     .label = Palauta oletukset
     .accesskey = P
-# "Firefox" should be treated as a brand and kept in English,
-# while "Home" and "(Default)" can be localized.
-home-mode-choice-default =
-    .label = Firefox-aloitussivu (oletus)
 home-mode-choice-default-fx =
     .label = { -firefox-home-brand-name } (Oletus)
 home-mode-choice-custom =
@@ -547,8 +525,6 @@ choose-bookmark =
 
 ## Home Section - Firefox Home Content Customization
 
-home-prefs-content-header = Firefox-aloitussivun sisältö
-home-prefs-content-description = Valitse Firefox-aloitussivulle haluamasi sisältö.
 home-prefs-content-header2 = { -firefox-home-brand-name }n sisältö
 home-prefs-content-description2 = Valitse mitä sisältöä haluat { -firefox-home-brand-name }lle.
 home-prefs-search-header =
@@ -558,10 +534,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Tallentamasi tai vierailemasi sivustot
 home-prefs-shortcuts-by-option-sponsored =
     .label = Sponsoroidut oikotiet
-
-## Variables:
-##  $provider (String): Name of the corresponding content provider, e.g "Pocket".
-
 
 ## Variables:
 ##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
@@ -681,10 +653,6 @@ containers-settings-button =
 containers-remove-button =
     .label = Poista
 
-## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
-## more discrete ("signed in" no longer means "and sync is connected").
-
-
 ## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
@@ -702,9 +670,6 @@ sync-signedout-account-signin3 =
 # They can be moved within the sentence as needed to adapt
 # to your language, but should not be changed or translated.
 sync-mobile-promo = Lataa Firefox <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Androidille</a> tai <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS:lle</a> ja synkronoi tietosi kannettavalle laitteellesi.
-
-## Firefox Account - Signed in
-
 
 ## Firefox account - Signed in
 
@@ -754,8 +719,7 @@ prefs-syncing-button =
 
 ## The list of things currently syncing.
 
-sync-currently-syncing-heading = Näitä synkronoidaan parhaillaan:
-sync-syncing-across-devices-heading = Synkronoit nämä tietoja kaikkien yhdistettyjen laitteiden välillä:
+sync-syncing-across-devices-heading = Synkronoit näitä tietoja kaikkien yhdistettyjen laitteiden välillä:
 sync-currently-syncing-bookmarks = Kirjanmerkit
 sync-currently-syncing-history = Historia
 sync-currently-syncing-tabs = Avoimet välilehdet
@@ -770,13 +734,6 @@ sync-change-options =
 
 ## The "Choose what to sync" dialog.
 
-sync-choose-what-to-sync-dialog =
-    .title = Valitse, mitä synkronoidaan
-    .style = width: 36em; min-height: 35em;
-    .buttonlabelaccept = Tallenna muutokset
-    .buttonaccesskeyaccept = T
-    .buttonlabelextra2 = Katkaise yhteys…
-    .buttonaccesskeyextra2 = K
 sync-choose-what-to-sync-dialog3 =
     .title = Valitse, mitä synkronoidaan
     .style = min-width: 36em;
@@ -863,8 +820,6 @@ forms-breach-alerts =
     .label = Näytä hälytykset salasanoista sivustoille, jotka ovat kokeneet tietomurron
     .accesskey = h
 forms-breach-alerts-learn-more-link = Lue lisää
-relay-integration =
-    .label = Ota { -relay-brand-name } käyttöön { -brand-short-name }in salasanojen hallinnassa
 preferences-relay-integration-checkbox =
     .label = Ehdota { -relay-brand-name }-sähköpostimaskeja sähköpostiosoitteen suojaamiseksi
 relay-integration-learn-more-link = Lue lisää
@@ -982,8 +937,6 @@ sitedata-option-block-cross-site-cookies =
     .label = Sivustorajat ylittävät evästeet, eristä muut sivustorajat ylittävät evästeet
 sitedata-option-block-unvisited =
     .label = Evästeet vierailemattomilta sivustoilta
-sitedata-option-block-all-third-party =
-    .label = Kaikki 3. osapuolen evästeet (voi aiheuttaa sivustovirheitä)
 sitedata-option-block-all-cross-site-cookies =
     .label = Kaikki sivustorajat ylittävät evästeet (voi aiheuttaa sivustojen toimimattomuutta)
 sitedata-option-block-all =
@@ -1063,7 +1016,6 @@ content-blocking-etp-strict-desc = Vahvempi suojaus, mutta saattaa aiheuttaa siv
 content-blocking-etp-custom-desc = Valitse, mitkä seuraimet ja komentosarjat estetään.
 content-blocking-etp-blocking-desc = { -brand-short-name } estää seuraavat:
 content-blocking-private-windows = Seurantaan tarkoitettu sisältö yksityisissä ikkunoissa
-content-blocking-cross-site-cookies-in-all-windows = Sivustorajat ylittävät evästeet kaikissa ikkunoissa (mukaan lukien seurainevästeet)
 content-blocking-cross-site-cookies-in-all-windows2 = Sivustorajat ylittävät evästeet kaikissa ikkunoissa
 content-blocking-cross-site-tracking-cookies = Sivustorajat ylittävät seurainevästeet
 content-blocking-all-cross-site-cookies-private-windows = Sivustorajat ylittävät evästeet yksityisissä ikkunoissa
@@ -1072,15 +1024,9 @@ content-blocking-social-media-trackers = Sosiaalisen median seuraimet
 content-blocking-all-cookies = Kaikki evästeet
 content-blocking-unvisited-cookies = Evästeet sivustoilta, joilla ei ole käyty
 content-blocking-all-windows-tracking-content = Seurantaan tarkoitettu sisältö kaikissa ikkunoissa
-content-blocking-all-third-party-cookies = Kaikki kolmannen osapuolen evästeet
 content-blocking-all-cross-site-cookies = Kaikki sivustorajat ylittävät evästeet
 content-blocking-cryptominers = Kryptolouhijat
 content-blocking-fingerprinters = Yksilöijät
-# "Test pilot" is used as a verb. Possible alternatives:
-# "Be the first to try", "Join an early experiment".
-content-blocking-etp-standard-tcp-rollout-checkbox =
-    .label = Testaa kaikkien aikojen tehokkainta yksityisyyttä varjelevaa ominaisuuttamme
-    .accesskey = T
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 

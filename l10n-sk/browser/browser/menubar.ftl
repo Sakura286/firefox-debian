@@ -221,8 +221,9 @@ menu-history-undo-menu =
     .label = Nedávno zatvorené karty
 menu-history-undo-window-menu =
     .label = Nedávno zatvorené okná
-menu-history-reopen-all-tabs = Obnoviť všetky karty
-menu-history-reopen-all-windows = Obnoviť všetky okná
+# "Search" is a verb, as in "Search in History"
+menu-history-search =
+    .label = Hľadať v histórii
 
 ## Bookmarks Menu
 
@@ -231,14 +232,13 @@ menu-bookmarks-menu =
     .accesskey = o
 menu-bookmarks-manage =
     .label = Spravovať záložky
-menu-bookmark-current-tab =
-    .label = Pridať túto kartu medzi záložky
-menu-bookmark-edit =
-    .label = Upraviť túto záložku
 menu-bookmark-tab =
     .label = Pridať túto kartu medzi záložky
 menu-edit-bookmark =
     .label = Upraviť túto záložku…
+# "Search" is a verb, as in "Search in bookmarks"
+menu-bookmarks-search =
+    .label = Hľadať v záložkách
 menu-bookmarks-all-tabs =
     .label = Pridať všetky karty medzi záložky…
 menu-bookmarks-toolbar =

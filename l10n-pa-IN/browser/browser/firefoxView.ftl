@@ -59,6 +59,7 @@ firefoxview-closed-tabs-title = ਸੱਜਰੀਆਂ ਬੰਦ ਕੀਤੀਆ�
 firefoxview-closed-tabs-description2 = ਇਸ ਵਿੰਡੋ ਵਿੱਚ ਤੁਹਾਡੇ ਵਲੋਂ ਬੰਦ ਕੀਤੇ ਸਫ਼ਿਆਂ ਨੂੰ ਮੁੜ-ਖੋਲ੍ਹੋ।
 firefoxview-closed-tabs-placeholder-header = ਕੋਈ ਤਾਜ਼ਾ ਬੰਦ ਕੀਤੀ ਟੈਬ ਨਹੀਂ ਹੈ
 firefoxview-closed-tabs-placeholder-body = ਇਸ ਵਿੰਡੋ ਵਿੱਚ ਜਦੋਂ ਤੁਸੀਂ ਟੈਬ ਬੰਦ ਕਰਦੇ ਹੋ ਤਾਂ ਤੁਸੀਂ ਇਸ ਨੂੰ ਇੱਥੋਂ ਲੈ ਸਕਦੇ ਹੋ।
+firefoxview-closed-tabs-placeholder-body2 = ਜਦੋਂ ਤੁਸੀਂ ਟੈਬ ਬੰਦ ਕਰਦੇ ਹੋ ਤਾਂ ਤੁਸੀਂ ਇਸ ਨੂੰ ਇਥੋਂ ਲੈ ਸਕਦੇ ਹੋ।
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 firefoxview-closed-tabs-dismiss-tab =
@@ -83,6 +84,8 @@ firefoxview-collapse-button-hide =
     .title = ਸੂਚੀ ਲੁਕਾਓ
 firefoxview-overview-nav = ਸੱਜਰੀ ਕੀਤੀ ਬਰਾਊਜ਼ਿੰਗ
     .title = ਸੱਜਰੀ ਕੀਤੀ ਬਰਾਊਜ਼ਿੰਗ
+firefoxview-overview-header = ਸੱਜਰੀ ਬਰਾਊਜ਼ਿੰਗ
+    .title = ਸੱਜਰੀ ਬਰਾਊਜ਼ਿੰਗ
 
 ## History in this context refers to browser history
 
@@ -110,7 +113,7 @@ firefoxview-synced-tabs-header = ਹੋਰ ਡਿਵਾਈਸਾਂ ਤੋਂ �
 
 ##
 
-# Used for a link in collapsible cards, in the 'Recent browsing' page of Firefox View
+# Used for a link in collapsible cards, in the ’Recent browsing’ page of Firefox View
 firefoxview-view-all-link = ਸਭ ਵੇਖੋ
 # Variables:
 #   $winID (Number) - The index of the owner window for this set of tabs
@@ -124,3 +127,39 @@ firefoxview-opentabs-focus-tab =
     .title = ਇਸ ਟੈਬ ਲਈ ਬਦਲੋ
 firefoxview-show-more = ਹੋਰ ਵੇਖਾਓ
 firefoxview-show-less = ਘੱਟ ਵੇਖਾਓ
+firefoxview-sort-history-by-date-label = ਤਾਰੀਖ ਰਾਹੀਂ ਲੜੀਬੱਧ
+firefoxview-sort-history-by-site-label = ਸਾਈਟ ਰਾਹੀਂ ਲੜੀਬੱਧ
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-history-date-today = ਅੱਜ - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-yesterday = ਕੱਲ੍ਹ - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+##
+
+firefoxview-show-all-history = ਸਾਰੇ ਅਤੀਤ ਨੂੰ ਵੇਖੋ
+firefoxview-view-more-browsing-history = ਹੋਰ ਬਰਾਊਜ਼ ਕਰਨ ਦੇ ਅਤੀਤ ਨੂੰ ਵੇਖੋ
+
+## Message displayed in Firefox View when the user has no history data
+
+
+##
+
+
+## Message displayed in Firefox View when the user has chosen to never remember History
+
+
+##
+
+
+## Text displayed in a dismissable banner to import bookmarks/history from another browser
+
+
+## Message displayed in Firefox View when the user has no recently closed tabs data
+
+
+##
+

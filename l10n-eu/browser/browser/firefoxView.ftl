@@ -110,3 +110,29 @@ firefoxview-synced-tabs-header = Beste gailuetako fitxak
 
 # Used for a link in collapsible cards, in the 'Recent browsing' page of Firefox View
 firefoxview-view-all-link = Ikusi dena
+# Variables:
+#   $winID (Number) - The index of the owner window for this set of tabs
+firefoxview-opentabs-window-header =
+    .title = { $winID } leihoa
+# Variables:
+#   $winID (Number) - The index of the owner window (which is currently focused) for this set of tabs
+firefoxview-opentabs-current-window-header =
+    .title = { $winID } leihoa (unekoa)
+firefoxview-opentabs-focus-tab =
+    .title = Aldatu fitxa honetara
+firefoxview-show-more = Erakutsi gehiago
+firefoxview-show-less = Erakutsi gutxiago
+firefoxview-sort-history-by-date-label = Ordenatu dataren arabera
+firefoxview-sort-history-by-site-label = Ordenatu gunearen arabera
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-history-date-today = Gaur - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-yesterday = Atzo - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+##
+
+firefoxview-show-all-history = Erakutsi historia guztia

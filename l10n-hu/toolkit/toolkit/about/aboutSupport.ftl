@@ -179,6 +179,7 @@ media-codec-support-hw-decoding = Hardveres dekódolás
 media-codec-support-codec-name = Kodeknév
 media-codec-support-supported = Támogatott
 media-codec-support-unsupported = Nem támogatott
+media-codec-support-error = A kodek támogatási információi nem érhetőek el. Próbálja újra egy médiafájl lejátszása után.
 
 ##
 

@@ -18,6 +18,8 @@ abuse-report-addon-authored-by = le <a data-l10n-name="author-name">{ $author-na
 abuse-report-learnmore =
     Nach eil thu cinnteach dè an duilgheas a thaghas tu?
     <a data-l10n-name="learnmore-link">Barrachd fiosrachaidh mu aithrisean air leudachain is ùrlaran</a>
+abuse-report-learnmore-intro = Nach eil thu cinnteach dè an duilgheas a thaghas tu?
+abuse-report-learnmore-link = Barrachd fiosrachaidh mu aithrisean air leudachain is ùrlaran
 abuse-report-submit-description = Mìnich an duilgheadas (roghainneil)
 abuse-report-textarea =
     .placeholder = Tha e nas fhasa dhuinn dèiligeadh ri duilgheadas ma bhios fiosrachadh mionaideach againn. Mìnich dè tha a’ tachairt. Mòran taing airson ar cuideachadh a chùm an lìon a chumail slàn.

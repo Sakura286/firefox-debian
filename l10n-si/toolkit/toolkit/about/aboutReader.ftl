@@ -8,6 +8,8 @@ about-reader-color-scheme-light = දීප්ත
     .title = දීප්තිමත් වර්ණ රටාව
 about-reader-color-scheme-dark = අඳුරු
     .title = අඳුරු වර්ණ රටාව
+about-reader-color-scheme-sepia = මද දුඹුරු
+    .title = මද රතු දුඹුරු
 about-reader-color-scheme-auto = ස්වයං
     .title = ස්වයං වර්ණ රටාව
 # An estimate for how long it takes to read an article,
@@ -24,9 +26,9 @@ about-reader-estimated-read-time =
 ## These are used as tooltips in Type Control
 
 about-reader-toolbar-minus =
-    .title = මුද්‍රණඅකුර කුඩා කරන්න
+    .title = රුවකුර කුඩා කරන්න
 about-reader-toolbar-plus =
-    .title = මුද්‍රණඅකුර විශාල කරන්න
+    .title = රුවකුර විශාල කරන්න
 about-reader-toolbar-contentwidthminus =
     .title = අන්තර්ගතයෙහි පළල අඩු කරන්න
 about-reader-toolbar-contentwidthplus =
@@ -44,4 +46,5 @@ about-reader-font-type-sans-serif = Sans-serif
 ## Reader View toolbar buttons
 
 about-reader-toolbar-close = කියවීමේ දැක්ම වසන්න
+about-reader-toolbar-type-controls = පාලන වර්ග
 about-reader-toolbar-savetopocket = { -pocket-brand-name } වෙත සුරකින්න

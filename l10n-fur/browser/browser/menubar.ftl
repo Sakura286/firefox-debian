@@ -219,8 +219,9 @@ menu-history-undo-menu =
     .label = Schedis sieradis di resint
 menu-history-undo-window-menu =
     .label = Barcons sierâts cumò denant
-menu-history-reopen-all-tabs = Torne vierç dutis lis schedis
-menu-history-reopen-all-windows = Torne vierç ducj i barcons
+# "Search" is a verb, as in "Search in History"
+menu-history-search =
+    .label = Cîr te cronologjie
 
 ## Bookmarks Menu
 
@@ -229,14 +230,13 @@ menu-bookmarks-menu =
     .accesskey = S
 menu-bookmarks-manage =
     .label = Gjestìs i segnelibris
-menu-bookmark-current-tab =
-    .label = Met tai segnelibris cheste schede
-menu-bookmark-edit =
-    .label = Modifiche chest segnelibri
 menu-bookmark-tab =
     .label = Met tai segnelibris cheste schede…
 menu-edit-bookmark =
     .label = Modifiche chest segnelibri…
+# "Search" is a verb, as in "Search in bookmarks"
+menu-bookmarks-search =
+    .label = Cîr tai segnelibris
 menu-bookmarks-all-tabs =
     .label = Zonte dutis lis schedis tai segnelibris…
 menu-bookmarks-toolbar =

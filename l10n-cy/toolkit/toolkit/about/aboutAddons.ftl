@@ -6,8 +6,6 @@ addons-page-title = Rheolwr Ychwanegion
 search-header =
     .placeholder = Search addons.mozilla.org
     .searchbuttonlabel = Chwilio
-search-header-shortcut =
-    .key = f
 
 ## Variables
 ##   $domain - Domain name where add-ons are available (e.g. addons.mozilla.org)
@@ -160,6 +158,8 @@ extensions-warning-check-compatibility-button = Galluogi
 extensions-warning-update-security = Mae gwirio diogelwch diweddariad wedi ei analluogi. Efallai eich bod o dan fygythiad gan ddiweddariad.
 extensions-warning-update-security-button = Galluogi
     .title = Galluogi gwirio diogelwch diweddariad ychwanegyn
+extensions-warning-imported-addons = Gorffennwch osod yr estyniadau a fewnforiwyd i { -brand-short-name }.
+extensions-warning-imported-addons-button = Gosod Estyniadau
 
 ## Strings connected to add-on updates
 
@@ -301,17 +301,7 @@ permissions-addon-button = Caniatâd
 extension-enabled-heading = Galluogwyd
 extension-disabled-heading = Analluogwyd
 theme-enabled-heading = Galluogwyd
-theme-disabled-heading = Analluogwyd
 theme-disabled-heading2 = Themâu wedi'u Cadw
-theme-monochromatic-heading = Cyfuniadau lliw
-theme-monochromatic-subheading = Cyfuniadau lliw newydd bywiog gan { -brand-product-name }. Ar gael am gyfnod cyfyngedig.
-# Refers to the button label for the colorways card when a user does not have a colorway theme enabled.
-theme-colorways-button = Rhowch gynnig ar Gyfuniadau Lliw
-# Refers to the button label for the colorways card when a user has a colorway theme enabled.
-theme-colorways-button-colorway-enabled = Newid Cyfuniad Lliw
-# Variables:
-#   $expiryDate (string) - Date on which the colorway collection expires. When formatting this, you may omit the year, only exposing the month and day, as colorway collections will always expire within a year.
-colorway-collection-expiry-label = Yn dod i ben { DATETIME($expiryDate, month: "long", day: "numeric") }
 plugin-enabled-heading = Galluogwyd
 plugin-disabled-heading = Analluogwyd
 dictionary-enabled-heading = Galluogwyd
@@ -364,6 +354,10 @@ addon-detail-updates-radio-on = Ymlaen
 addon-detail-updates-radio-off = Diffodd
 addon-detail-update-check-label = Gwirio am Ddiweddariadau
 install-update-button = Diweddaru
+# aria-label associated to the updates row to help screen readers to announce the group
+# of input controls being entered.
+addon-detail-group-label-updates =
+    .aria-label = { addon-detail-updates-label }
 # This is the tooltip text for the private browsing badge in about:addons. The
 # badge is the private browsing icon included next to the extension's name.
 addon-badge-private-browsing-allowed2 =
@@ -372,6 +366,24 @@ addon-badge-private-browsing-allowed2 =
 addon-detail-private-browsing-help = Pan mae'n cael ei ganiatáu, bydd yr estyniad ar gael i'ch gweithgareddau ar-lein tra byddwch yn pori'n breifat. <a data-l10n-name="learn-more"> Gwybod rhagor</a>
 addon-detail-private-browsing-allow = Caniatáu
 addon-detail-private-browsing-disallow = Peidio â Chaniatáu
+# aria-label associated to the private browsing row to help screen readers to announce the group
+# of input controls being entered.
+addon-detail-group-label-private-browsing =
+    .aria-label = { detail-private-browsing-label }
+
+## "sites with restrictions" (internally called "quarantined") are special domains
+## where add-ons are normally blocked for security reasons.
+
+# Used as a description for the option to allow or block an add-on on quarantined domains.
+addon-detail-quarantined-domains-label = Rhedeg ar wefannau gyda chyfyngiadau
+# Used as help text part of the quarantined domains UI controls row.
+addon-detail-quarantined-domains-help = Pan yn cael ei ganiatáu, bydd gan yr estyniad fynediad i wefannau sy'n cael eu cyfyngu gan { -vendor-short-name }. Caniatewch dim ond os ydych chi'n ymddiried yn yr estyniad hwn.
+# Used as label and tooltip text on the radio inputs associated to the quarantined domains UI controls.
+addon-detail-quarantined-domains-allow = Caniatáu
+addon-detail-quarantined-domains-disallow = Peidio Caniatáu
+# aria-label associated to the quarantined domains exempt row to help screen readers to announce the group.
+addon-detail-group-label-quarantined-domains =
+    .aria-label = { addon-detail-quarantined-domains-label }
 
 ## This is the tooltip text for the recommended badges for an extension in about:addons. The
 ## badge is a small icon displayed next to an extension when it is recommended on AMO.
@@ -423,11 +435,6 @@ addons-heading-search-input =
     .placeholder = Search addons.mozilla.org
 addon-page-options-button =
     .title = Offer ar gyfer pob ychwanegyn
-
-## Detail notifications
-## Variables:
-##   $name (String): name of the add-on.
-
 
 ## Detail notifications
 ## Variables:

@@ -23,10 +23,16 @@ firefoxview-tabpickup-progress-label = { $percentValue }% completo
 firefoxview-tabpickup-step-signin-header = Cambiar entre dispositivos sin interrupciones
 firefoxview-tabpickup-step-signin-description = Para ver las pestañas de tu teléfono aquí, primero iniciá la sesión o creá una cuenta.
 firefoxview-tabpickup-step-signin-primarybutton = Continuar
+firefoxview-syncedtabs-signin-header = Tome pestañas desde cualquier lugar
+firefoxview-syncedtabs-signin-description = Para ver sus pestañas desde cualquier lugar donde use { -brand-product-name }, inicie la sesión en su cuenta. Si no tiene una cuenta, lo guiaremos a través de los pasos para registrarse.
+firefoxview-syncedtabs-signin-primarybutton = Ingresar o registrarse
 firefoxview-tabpickup-adddevice-header = Sincronizar { -brand-product-name } en tu teléfono o tableta
 firefoxview-tabpickup-adddevice-description = Descargar { -brand-product-name } para dispositivos móviles e iniciá la sesión allí.
 firefoxview-tabpickup-adddevice-learn-how = Conocer cómo
 firefoxview-tabpickup-adddevice-primarybutton = Obtené { -brand-product-name } para dispositivos móviles
+firefoxview-syncedtabs-adddevice-header = Inicie la sesión en { -brand-product-name } en sus otros dispositivos
+firefoxview-syncedtabs-adddevice-description = Para ver sus pestañas desde cualquier lugar donde use { -brand-product-name }, inicie sesión en todos sus dispositivos. Obtenga información sobre cómo <a data-l10n-name="url">conectar dispositivos adicionales</a>.
+firefoxview-syncedtabs-adddevice-primarybutton = Pruebe { -brand-product-name } para dispositivos móviles
 firefoxview-tabpickup-synctabs-header = Activar sincronización de pestañas
 firefoxview-tabpickup-synctabs-description = Permitir que { -brand-short-name } comparta pestañas entre dispositivos.
 firefoxview-tabpickup-synctabs-learn-how = Conocer cómo
@@ -59,6 +65,7 @@ firefoxview-closed-tabs-title = Recientemente cerradas
 firefoxview-closed-tabs-description2 = Volver a abrir las páginas cerradas en esta ventana.
 firefoxview-closed-tabs-placeholder-header = No hay pestañas recientemente cerradas
 firefoxview-closed-tabs-placeholder-body = Cuando cierra una pestaña en esta ventana, puede buscarla desde aquí.
+firefoxview-closed-tabs-placeholder-body2 = Cuando cierra una pestaña, puede buscarla desde aquí.
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 firefoxview-closed-tabs-dismiss-tab =
@@ -82,6 +89,8 @@ firefoxview-collapse-button-show =
 firefoxview-collapse-button-hide =
     .title = Ocultar lista
 firefoxview-overview-nav = Navegación reciente
+    .title = Navegación reciente
+firefoxview-overview-header = Navegación reciente
     .title = Navegación reciente
 
 ## History in this context refers to browser history
@@ -110,7 +119,7 @@ firefoxview-synced-tabs-header = Pestañas de otros dispositivos
 
 ##
 
-# Used for a link in collapsible cards, in the 'Recent browsing' page of Firefox View
+# Used for a link in collapsible cards, in the ’Recent browsing’ page of Firefox View
 firefoxview-view-all-link = Ver todo
 # Variables:
 #   $winID (Number) - The index of the owner window for this set of tabs
@@ -124,3 +133,39 @@ firefoxview-opentabs-focus-tab =
     .title = Cambiar a esta pestaña
 firefoxview-show-more = Mostrar más
 firefoxview-show-less = Mostrar menos
+firefoxview-sort-history-by-date-label = Ordenar por fecha
+firefoxview-sort-history-by-site-label = Ordenar por sitio
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-history-date-today = Hoy - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-yesterday = Ayer - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+##
+
+firefoxview-show-all-history = Mostrar todo el historial
+firefoxview-view-more-browsing-history = Ver más historial de navegación
+
+## Message displayed in Firefox View when the user has no history data
+
+
+##
+
+
+## Message displayed in Firefox View when the user has chosen to never remember History
+
+
+##
+
+
+## Text displayed in a dismissable banner to import bookmarks/history from another browser
+
+
+## Message displayed in Firefox View when the user has no recently closed tabs data
+
+
+##
+

@@ -33,6 +33,8 @@ appmenuitem-print =
     .label = මුද්‍රණය...
 appmenuitem-find-in-page =
     .label = පිටුවෙහි සොයන්න...
+appmenuitem-translate =
+    .label = පිටුව පරිවර්තනය…
 appmenuitem-zoom =
     .value = විශාලනය
 appmenuitem-more-tools =
@@ -117,8 +119,6 @@ whatsnew-panel-footer-checkbox =
 ## performance profiles. To enable it go to profiler.firefox.com and click
 ## "Enable Profiler Menu Button".
 
-profiler-popup-title =
-    .value = { -profiler-brand-name }
 profiler-popup-header-text = { -profiler-brand-name }
 profiler-popup-reveal-description-button =
     .aria-label = තව තොරතුරු පෙන්වන්න
@@ -154,11 +154,6 @@ profiler-popup-capture-shortcut =
 
 
 # Presets and their l10n IDs are defined in the file
-# devtools/client/performance-new/popup/background.jsm.js
-# Please take care that the same values are also defined in devtools' perftools.ftl.
-
-
-# Presets and their l10n IDs are defined in the file
 # devtools/client/performance-new/shared/background.jsm.js
 # Please take care that the same values are also defined in devtools' perftools.ftl.
 
@@ -182,8 +177,6 @@ profiler-popup-presets-custom-label =
 
 appmenu-manage-history =
     .label = ඉතිහාසය කළමනාකරණය
-appmenu-reopen-all-tabs = සියළුම පටිති යළි අරින්න
-appmenu-reopen-all-windows = සියළුම කවුළු යළි අරින්න
 appmenu-restore-session =
     .label = කලින් වාරය ප්‍රත්‍යර්පණය
 appmenu-clear-history =
@@ -215,6 +208,8 @@ appmenu-help-report-site-issue =
 appmenu-help-share-ideas =
     .label = අදහස් හා ප්‍රතිපෝෂණ බෙදාගන්න...
     .accesskey = S
+appmenu-help-switch-device =
+    .label = නව උපාංගයකට මාරු වීම
 
 ## appmenu-help-enter-troubleshoot-mode and appmenu-help-exit-troubleshoot-mode
 ## are mutually exclusive, so it's possible to use the same accesskey for both.

@@ -71,17 +71,6 @@ restart-later = 稍後再重新啟動
 ## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
 ##
 ## Variables:
-##   $name (String): name of the extension
-
-
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
@@ -193,25 +182,15 @@ containers-remove-cancel-button = 不要移除此容器
 language-and-appearance-header = 語言與外觀
 preferences-web-appearance-header = 網站外觀
 preferences-web-appearance-description = 某些網站可依照您的偏好來調整顯示配色，可在此決定要針對這些網站使用哪種配色模式。
-preferences-web-appearance-choice-browser = { -brand-short-name } 佈景主題
-preferences-web-appearance-choice-system = 系統佈景主題
 preferences-web-appearance-choice-auto = 自動
 preferences-web-appearance-choice-light = 亮色
 preferences-web-appearance-choice-dark = 暗色
-preferences-web-appearance-choice-tooltip-browser =
-    .title = 在網站背景與內容使用與 { -brand-short-name } 佈景主題設定相符的配色。
-preferences-web-appearance-choice-tooltip-system =
-    .title = 在網站背景與內容使用與您的系統設定相符的配色。
 preferences-web-appearance-choice-tooltip-auto =
     .title = 依照系統設定與 { -brand-short-name } 佈景主題設定，自動更改網頁與背景與內容。
 preferences-web-appearance-choice-tooltip-light =
     .title = 在網站背景與內容使用亮色外觀。
 preferences-web-appearance-choice-tooltip-dark =
     .title = 在網站背景與內容使用暗色外觀。
-preferences-web-appearance-choice-input-browser =
-    .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
-preferences-web-appearance-choice-input-system =
-    .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
 preferences-web-appearance-choice-input-auto =
     .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
@@ -466,6 +445,9 @@ browsing-use-onscreen-keyboard =
 browsing-use-cursor-navigation =
     .label = 總是使用鍵盤方向鍵瀏覽網頁（鍵盤瀏覽）
     .accesskey = c
+browsing-use-full-keyboard-navigation =
+    .label = 使用 Tab 鍵在表單控制元件與鏈結間移動焦點
+    .accesskey = t
 browsing-search-on-start-typing =
     .label = 打字時直接搜尋頁面文字（隨打即找）
     .accesskey = x
@@ -506,10 +488,6 @@ home-newtabs-mode-label = 新分頁
 home-restore-defaults =
     .label = 回復為預設值
     .accesskey = R
-# "Firefox" should be treated as a brand and kept in English,
-# while "Home" and "(Default)" can be localized.
-home-mode-choice-default =
-    .label = Firefox 首頁（預設值）
 home-mode-choice-default-fx =
     .label = { -firefox-home-brand-name }（預設）
 home-mode-choice-custom =
@@ -535,8 +513,6 @@ choose-bookmark =
 
 ## Home Section - Firefox Home Content Customization
 
-home-prefs-content-header = Firefox 首頁內容
-home-prefs-content-description = 選擇要在您的 Firefox 首頁顯示哪些內容。
 home-prefs-content-header2 = { -firefox-home-brand-name } 內容
 home-prefs-content-description2 = 選擇要在您的 { -firefox-home-brand-name } 畫面顯示哪些內容。
 home-prefs-search-header =
@@ -546,10 +522,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = 您儲存或造訪過的網站
 home-prefs-shortcuts-by-option-sponsored =
     .label = 贊助捷徑
-
-## Variables:
-##  $provider (String): Name of the corresponding content provider, e.g "Pocket".
-
 
 ## Variables:
 ##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
@@ -665,10 +637,6 @@ containers-settings-button =
 containers-remove-button =
     .label = 移除
 
-## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
-## more discrete ("signed in" no longer means "and sync is connected").
-
-
 ## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
@@ -686,9 +654,6 @@ sync-signedout-account-signin3 =
 # They can be moved within the sentence as needed to adapt
 # to your language, but should not be changed or translated.
 sync-mobile-promo = 下載 Firefox for<img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a>或<img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a>以與您的行動裝置同步。
-
-## Firefox Account - Signed in
-
 
 ## Firefox account - Signed in
 
@@ -738,7 +703,6 @@ prefs-syncing-button =
 
 ## The list of things currently syncing.
 
-sync-currently-syncing-heading = 您目前正在同步下列項目:
 sync-syncing-across-devices-heading = 您連線的裝置會同步下列項目:
 sync-currently-syncing-bookmarks = 書籤
 sync-currently-syncing-history = 瀏覽紀錄
@@ -754,13 +718,6 @@ sync-change-options =
 
 ## The "Choose what to sync" dialog.
 
-sync-choose-what-to-sync-dialog =
-    .title = 選擇要同步哪些資料
-    .style = width: 36em; min-height: 35em;
-    .buttonlabelaccept = 儲存變更
-    .buttonaccesskeyaccept = S
-    .buttonlabelextra2 = 中斷連線…
-    .buttonaccesskeyextra2 = D
 sync-choose-what-to-sync-dialog3 =
     .title = 選擇要同步哪些資料
     .style = min-width: 36em;
@@ -847,8 +804,6 @@ forms-breach-alerts =
     .label = 針對發生過資料外洩的網站顯示密碼警告
     .accesskey = b
 forms-breach-alerts-learn-more-link = 了解更多
-relay-integration =
-    .label = 在您的 { -brand-short-name } 密碼管理員啟用 { -relay-brand-name }
 preferences-relay-integration-checkbox =
     .label = 為您建議 { -relay-brand-name } 郵件轉寄信箱，幫助您保護實際信箱
 relay-integration-learn-more-link = 了解更多
@@ -966,8 +921,6 @@ sitedata-option-block-cross-site-cookies =
     .label = 跨網站追蹤 Cookie，並隔離其餘跨網站 Cookie
 sitedata-option-block-unvisited =
     .label = 來自未造訪過網站的 Cookie
-sitedata-option-block-all-third-party =
-    .label = 所有第三方 Cookie（可能造成某些網站不正常）
 sitedata-option-block-all-cross-site-cookies =
     .label = 所有跨網站 Cookie（可能會造成網站運作不正常）
 sitedata-option-block-all =
@@ -1047,7 +1000,6 @@ content-blocking-etp-strict-desc = 保護更強大，但可能會導致某些網
 content-blocking-etp-custom-desc = 選擇要封鎖哪些追蹤器與指令碼。
 content-blocking-etp-blocking-desc = { -brand-short-name } 封鎖下列項目:
 content-blocking-private-windows = 隱私視窗中的追蹤內容
-content-blocking-cross-site-cookies-in-all-windows = 所有視窗中的跨網站 Cookie（包含追蹤用 Cookie）
 content-blocking-cross-site-cookies-in-all-windows2 = 所有視窗中的跨網站 Cookie
 content-blocking-cross-site-tracking-cookies = 跨網站追蹤 Cookie
 content-blocking-all-cross-site-cookies-private-windows = 隱私視窗中的跨網站 Cookie
@@ -1056,15 +1008,9 @@ content-blocking-social-media-trackers = 社交媒體追蹤器
 content-blocking-all-cookies = 所有 Cookie
 content-blocking-unvisited-cookies = 來自未造訪過網站的 Cookie
 content-blocking-all-windows-tracking-content = 所有視窗中的追蹤內容
-content-blocking-all-third-party-cookies = 所有第三方 Cookie
 content-blocking-all-cross-site-cookies = 所有跨網站 Cookie
 content-blocking-cryptominers = 加密貨幣採礦程式
 content-blocking-fingerprinters = 數位指紋追蹤程式
-# "Test pilot" is used as a verb. Possible alternatives:
-# "Be the first to try", "Join an early experiment".
-content-blocking-etp-standard-tcp-rollout-checkbox =
-    .label = 試用我們有史以來最強大的隱私保護功能
-    .accesskey = T
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 

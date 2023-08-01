@@ -18,6 +18,10 @@ support-addons-type = 類型
 support-addons-enabled = 已啟用
 support-addons-version = 版本
 support-addons-id = ID
+legacy-user-stylesheets-title = 傳統使用者樣式表
+legacy-user-stylesheets-enabled = 啟用
+legacy-user-stylesheets-stylesheet-types = 樣式表
+legacy-user-stylesheets-no-stylesheets-found = 找不到樣式表
 security-software-title = 安全軟體
 security-software-type = 類型
 security-software-name = 名稱
@@ -182,6 +186,7 @@ media-codec-support-hw-decoding = 硬體解碼
 media-codec-support-codec-name = 解碼器名稱
 media-codec-support-supported = 支援
 media-codec-support-unsupported = 不支援
+media-codec-support-error = 無法取得 Codec 支援資訊，請在播放媒體檔案後再試一次。
 
 ##
 

@@ -58,6 +58,7 @@ migration-bookmarks-option-label = Nodau Tudalen
 migration-favorites-option-label = Ffefrynnau
 migration-logins-and-passwords-option-label = Mewngofnodion a chyfrineiriau a gadwyd
 migration-history-option-label = Hanes pori
+migration-extensions-option-label = Estyniadau
 migration-form-autofill-option-label = Data awtolenwi ffurflenni
 migration-payment-methods-option-label = Dulliau talu
 migration-cookies-option-label = Cwcis
@@ -68,6 +69,7 @@ migration-passwords-from-file-success-header = Cyfrineiriau wedi'u Mewnforio'n L
 migration-passwords-from-file = Yn gwirio ffeil am gyfrineiriau
 migration-passwords-new = Cyfrineiriau newydd
 migration-passwords-updated = Cyfrineiriau presennol
+migration-passwords-from-file-no-valid-data = Nid yw'r ffeil yn cynnwys unrhyw ddata nod tudalen. Dewiswch ffeil arall.
 migration-passwords-from-file-picker-title = Mewnforio Ffeil Cyfrineiriau
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
@@ -161,13 +163,21 @@ migration-list-bookmark-label = nodau tudalen
 migration-list-favorites-label = ffefrynnau
 migration-list-password-label = cyfrineiriau
 migration-list-history-label = hanes
+migration-list-extensions-label = estyniadau
 migration-list-autofill-label = data awtolenwi
 migration-list-payment-methods-label = dulliau talu
 
 ##
 
 migration-wizard-progress-header = Yn Mewnforio Data
+# This header appears in the final page of the migration wizard only if
+# all resources were imported successfully.
 migration-wizard-progress-done-header = Data wedi'i Fewnforio'n Llwyddiannus
+# This header appears in the final page of the migration wizard if only
+# some of the resources were imported successfully. This is meant to be
+# distinct from migration-wizard-progress-done-header, which is only shown
+# if all resources were imported successfully.
+migration-wizard-progress-done-with-warnings-header = Mewnforio Data Wedi'i Gwblhau
 migration-wizard-progress-icon-in-progress =
     .aria-label = Yn mewnforio…
 migration-wizard-progress-icon-completed =
@@ -210,6 +220,40 @@ migration-wizard-progress-success-favorites =
         [many] { $quantity } ffefryn
        *[other] { $quantity } ffefryn
     }
+
+## The import process identifies extensions installed in other supported
+## browsers and installs the corresponding (matching) extensions compatible
+## with Firefox, if available.
+
+# Shown in the migration wizard after importing all matched extensions
+# from supported browsers.
+#
+# Variables:
+#   $quantity (Number): the number of successfully imported extensions
+migration-wizard-progress-success-extensions =
+    { $quantity ->
+        [zero] { $quantity } estyniadau
+        [one] { $quantity } estyniad
+        [two] { $quantity } estyniad
+        [few] { $quantity } estyniad
+        [many] { $quantity } estyniad
+       *[other] { $quantity } estyniad
+    }
+# Shown in the migration wizard after importing a partial amount of
+# matched extensions from supported browsers.
+#
+# Variables:
+#   $matched (Number): the number of matched imported extensions
+#   $quantity (Number): the number of total extensions found during import
+migration-wizard-progress-partial-success-extensions = { $matched } o { $quantity } estyniad
+migration-wizard-progress-extensions-support-link = Deall sut mae { -brand-product-name } yn cydweddu estyniadau
+# Shown in the migration wizard if there are no matched extensions
+# on import from supported browsers.
+migration-wizard-progress-no-matched-extensions = Dim estyniadau cydweddol
+migration-wizard-progress-extensions-addons-link = Porwch estyniadau ar gyfer { -brand-short-name }
+
+##
+
 # Shown in the migration wizard after importing passwords from another
 # browser has completed.
 #

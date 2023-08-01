@@ -12,21 +12,38 @@ about-webrtc-document-title = Nutśikownosći WebRTC
 # translated. This string is used as a title for a file save dialog box.
 about-webrtc-save-page-dialog-title = about:webrtc składowaś ako
 
+## These labels are for a disclosure which contains the information for closed PeerConnection sections
+
+about-webrtc-closed-peerconnection-disclosure-show-msg = Zacynjone PeerConnections pokazaś
+about-webrtc-closed-peerconnection-disclosure-hide-msg = Zacynjone PeerConnections schowaś
+
 ## AEC is an abbreviation for Acoustic Echo Cancellation.
 
 about-webrtc-aec-logging-msg-label = AEC-protokolěrowanje
 about-webrtc-aec-logging-off-state-label = AEC-protokolěrowanje startowaś
 about-webrtc-aec-logging-on-state-label = AEC-protokolěrowanje zastajiś
 about-webrtc-aec-logging-on-state-msg = AEC-protokolěrowanje aktiwne (powědajśo pór minutow ze zazwónjarim a zastajśo pótom nagraśe)
-# The autorefresh checkbox causes the page to autorefresh its content when checked
-about-webrtc-auto-refresh-label = Awtomatiski aktualizěrowaś
+about-webrtc-aec-logging-toggled-on-state-msg = AEC-protokolěrowanje aktiwne (powědajśo pór minutow ze zazwónjarim a zastajśo pótom nagraśe)
+# Variables:
+#  $path (String) - The path to which the aec log file is saved.
+about-webrtc-aec-logging-toggled-off-state-msg = Móžośo nagrane protokolowe dataje namakaś w: { $path }
 
 ##
 
+# The autorefresh checkbox causes a stats section to autorefresh its content when checked
+about-webrtc-auto-refresh-label = Awtomatiski aktualizěrowaś
+# Determines the default state of the Auto Refresh check boxes
+about-webrtc-auto-refresh-default-label = Pó standarźe awtomatiski aktualizěrowaś
+# A button which forces a refresh of displayed statistics
+about-webrtc-force-refresh-button = Aktualizěrowaś
 # "PeerConnection" is a proper noun associated with the WebRTC module. "ID" is
 # an abbreviation for Identifier. This string should not normally be translated
 # and is used as a data label.
 about-webrtc-peerconnection-id-label = ID PeerConnection:
+# The number of DataChannels that a PeerConnection has opened
+about-webrtc-data-channels-opened-label = Datowe kanale wócynjone:
+# The number of once open DataChannels that a PeerConnection has closed
+about-webrtc-data-channels-closed-label = Datowe kanale zacynjone:
 
 ## "SDP" is an abbreviation for Session Description Protocol, an IETF standard.
 ## See http://wikipedia.org/wiki/Session_Description_Protocol
@@ -88,6 +105,12 @@ about-webrtc-log-show-msg = protokol pokazaś
     .title = klikniśo, aby toś ten wótrězk pokazał
 about-webrtc-log-hide-msg = protokol schowaś
     .title = klikniśo, aby toś ten wótrězk schował
+about-webrtc-log-section-show-msg = Protokol pokazaś
+    .title = Klikniśo, aby toś ten wótrězk pokazał
+about-webrtc-log-section-hide-msg = Protokol schowaś
+    .title = Klikniśo, aby toś ten wótrězk schował
+about-webrtc-copy-report-button = Rozpšawu kopěrowaś
+about-webrtc-copy-report-history-button = Rozpšawnisku historiju kopěrowaś
 
 ## These are used to display a header for a PeerConnection.
 ## Variables:
@@ -98,6 +121,14 @@ about-webrtc-log-hide-msg = protokol schowaś
 
 about-webrtc-connection-open = [ { $browser-id } | { $id } ] { $url } { $now }
 about-webrtc-connection-closed = [ { $browser-id } | { $id } ] { $url } (zacynjony) { $now }
+
+## These are used to indicate what direction media is flowing.
+## Variables:
+##  $codecs - a list of media codecs
+
+about-webrtc-short-send-receive-direction = Słaś / Dostawaś: { $codecs }
+about-webrtc-short-send-direction = Słaś: { $codecs }
+about-webrtc-short-receive-direction = Dostawaś: { $codecs }
 
 ##
 
@@ -110,11 +141,19 @@ about-webrtc-raw-cand-show-msg = njewobźěłane kandidaty pokazaś
     .title = klikniśo, aby toś ten wótrězk pokazał
 about-webrtc-raw-cand-hide-msg = njewobźěłane kandidaty schowaś
     .title = klikniśo, aby toś ten wótrězk schował
+about-webrtc-raw-cand-section-show-msg = Njewobźěłane kandidaty pokazaś
+    .title = Klikniśo, aby toś ten wótrězk pokazał
+about-webrtc-raw-cand-section-hide-msg = Njewobźěłane kandidaty schowaś
+    .title = Klikniśo, aby toś ten wótrězk schował
 about-webrtc-priority = Priorita
 about-webrtc-fold-show-msg = drobnostki pokazaś
     .title = klikniśo, aby toś ten wótrězk pokazał
 about-webrtc-fold-hide-msg = drobnostki schowaś
     .title = klikniśo, aby toś ten wótrězk schował
+about-webrtc-fold-default-show-msg = Drobnostki pokazaś
+    .title = Klikniśo, aby toś ten wótrězk pokazał
+about-webrtc-fold-default-hide-msg = Drobnostki schowaś
+    .title = Klikniśo, aby toś ten wótrězk schował
 about-webrtc-dropped-frames-label = Wuwóstajone wobłuki:
 about-webrtc-discarded-packets-label = Zachyśone pakety:
 about-webrtc-decoder-label = Dekoděrowak
@@ -183,9 +222,13 @@ about-webrtc-save-page-msg = bok jo se składł do: { $path }
 about-webrtc-debug-mode-off-state-msg = slědowański protokol dajo se namakaś na: { $path }
 about-webrtc-debug-mode-on-state-msg = modus pytanja zmólkow jo aktiwny, slědowański protokol jo na: { $path }
 about-webrtc-aec-logging-off-state-msg = móžośo nagrane protokolowe dataje namakaś w: { $path }
-
-##
-
+# This path is used for saving the about:webrtc page so it can be attached to
+# bug reports.
+# Variables:
+#  $path (String) - The path to which the file is saved.
+about-webrtc-save-page-complete-msg = Bok jo se składł do: { $path }
+about-webrtc-debug-mode-toggled-off-state-msg = Slědowański protokol dajo se namakaś na: { $path }
+about-webrtc-debug-mode-toggled-on-state-msg = Modus pytanja zmólkow jo aktiwny, slědowański protokol jo na: { $path }
 # This is the total number of frames encoded or decoded over an RTP stream.
 # Variables:
 #  $frames (Number) - The number of frames encoded or decoded.
@@ -267,6 +310,17 @@ about-webrtc-sdp-set-timestamp = Casowy kołk { NUMBER($timestamp, useGrouping: 
 
 about-webrtc-show-msg-sdp = SDP pokazaś
 about-webrtc-hide-msg-sdp = SDP schowaś
+
+## These are displayed on the button that shows or hides the Media Context information disclosure.
+## The Media Context is the set of preferences and detected capabilities that informs
+## the negotiated CODEC settings.
+
+about-webrtc-media-context-show-msg = Medijowy kontekst pokazaś
+about-webrtc-media-context-hide-msg = Medijowy kontekst schowaś
+about-webrtc-media-context-heading = Medijowy kontekst
+
+##
+
 
 ##
 

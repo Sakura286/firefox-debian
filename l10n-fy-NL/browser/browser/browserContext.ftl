@@ -86,38 +86,6 @@ main-context-menu-page-save =
 
 ## Simple menu items
 
-main-context-menu-bookmark-add =
-    .aria-label = Blêdwizer foar dizze side meitsje
-    .accesskey = m
-    .tooltiptext = Blêdwizer foar dizze side meitsje
-# This menuitem is only visible on macOS
-# Cannot be shown at the same time as main-context-menu-bookmark-edit-mac,
-# so should probably have the same access key if possible.
-main-context-menu-bookmark-add-mac =
-    .label = Blêdwizer foar side meitsje
-    .accesskey = m
-# This menuitem is only visible on macOS
-# Cannot be shown at the same time as main-context-menu-bookmark-add-mac,
-# so should probably have the same access key if possible.
-main-context-menu-bookmark-edit-mac =
-    .label = Blêdwizer bewurkje
-    .accesskey = w
-# Variables
-#   $shortcut (String) - A keyboard shortcut for the add bookmark command.
-main-context-menu-bookmark-add-with-shortcut =
-    .aria-label = Blêdwizer foar dizze side meitsje
-    .accesskey = m
-    .tooltiptext = Blêdwizer foar dizze side meitsje ({ $shortcut })
-main-context-menu-bookmark-change =
-    .aria-label = Dizze blêdwizer bewurkje
-    .accesskey = m
-    .tooltiptext = Dizze blêdwizer bewurkje
-# Variables
-#   $shortcut (String) - A keyboard shortcut for the edit bookmark command.
-main-context-menu-bookmark-change-with-shortcut =
-    .aria-label = Dizze blêdwizer bewurkje
-    .accesskey = m
-    .tooltiptext = Dizze blêdwizer bewurkje ({ $shortcut })
 main-context-menu-bookmark-page =
     .aria-label = Blêdwizer foar side meitsje…
     .accesskey = m
@@ -165,9 +133,6 @@ main-context-menu-open-link-new-window =
 main-context-menu-open-link-new-private-window =
     .label = Keppeling iepenje yn nij priveefinster
     .accesskey = P
-main-context-menu-bookmark-link =
-    .label = Blêdwizer meitsje
-    .accesskey = B
 main-context-menu-bookmark-link-2 =
     .label = Blêdwizer meitsje…
     .accesskey = B
@@ -191,6 +156,11 @@ main-context-menu-copy-phone =
 main-context-menu-copy-link-simple =
     .label = Keppeling kopiearje
     .accesskey = K
+# This command copies the link, removing additional
+# query parameters used to track users across sites.
+main-context-menu-strip-on-share-link =
+    .label = Keppeling sûnder websitetracking kopiearje
+    .accesskey = i
 
 ## Media (video/audio) controls
 ##
@@ -307,12 +277,6 @@ main-context-menu-video-email =
 main-context-menu-audio-email =
     .label = Audio e-maile…
     .accesskey = a
-main-context-menu-plugin-play =
-    .label = Dizze ynstekker aktivearje
-    .accesskey = k
-main-context-menu-plugin-hide =
-    .label = Dizze ynstekker ferstoppe
-    .accesskey = f
 main-context-menu-save-to-pocket =
     .label = Side bewarje nei { -pocket-brand-name }
     .accesskey = k
@@ -363,9 +327,6 @@ main-context-menu-frame-open-window =
 main-context-menu-frame-reload =
     .label = Dielfinster opnij lade
     .accesskey = n
-main-context-menu-frame-bookmark =
-    .label = Blêdwizer foar dit dielfinster meitsje
-    .accesskey = m
 main-context-menu-frame-add-bookmark =
     .label = Blêdwizer foar frame meitsje…
     .accesskey = m
@@ -381,9 +342,6 @@ main-context-menu-frame-view-source =
 main-context-menu-frame-view-info =
     .label = Dielfinsterynfo besjen
     .accesskey = y
-main-context-menu-print-selection =
-    .label = Seleksje ôfdrukke
-    .accesskey = d
 main-context-menu-print-selection-2 =
     .label = Seleksje ôfdrukke…
     .accesskey = S

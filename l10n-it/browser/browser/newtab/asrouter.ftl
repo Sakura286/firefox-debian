@@ -12,25 +12,33 @@ cfr-doorhanger-feature-heading = Funzione consigliata
 
 cfr-doorhanger-extension-sumo-link =
     .tooltiptext = Perché viene visualizzato questo messaggio
+
 cfr-doorhanger-extension-cancel-button = Non adesso
     .accesskey = N
+
 cfr-doorhanger-extension-ok-button = Aggiungi
     .accesskey = A
+
 cfr-doorhanger-extension-manage-settings-button = Gestisci impostazioni suggerimenti
     .accesskey = G
+
 cfr-doorhanger-extension-never-show-recommendation = Non visualizzare suggerimenti
     .accesskey = v
+
 cfr-doorhanger-extension-learn-more-link = Ulteriori informazioni
+
 # This string is used on a new line below the add-on name
 # Variables:
 #   $name (String) - Add-on author name
 cfr-doorhanger-extension-author = di { $name }
+
 # This is a notification displayed in the address bar.
 # When clicked it opens a panel with a message for the user.
 cfr-doorhanger-extension-notification = Suggerimento
 cfr-doorhanger-extension-notification2 = Suggerimento
     .tooltiptext = Estensione suggerita
     .a11y-announcement = È disponibile un suggerimento per un’estensione
+
 # This is a notification displayed in the address bar.
 # When clicked it opens a panel with a message for the user.
 cfr-doorhanger-feature-notification = Suggerimento
@@ -77,9 +85,11 @@ cfr-protections-panel-link-text = Ulteriori informazioni
 # This string is used by screen readers to offer a text based alternative for
 # the notification icon
 cfr-badge-reader-label-newfeature = Nuova funzione:
+
 cfr-whatsnew-button =
     .label = Novità
     .tooltiptext = Novità
+
 cfr-whatsnew-release-notes-link-text = Leggi le note di versione
 
 ## Enhanced Tracking Protection Milestones
@@ -104,13 +114,6 @@ cfr-doorhanger-doh-secondary-button = Disattiva
 
 ## Fission Experiment Message
 
-cfr-doorhanger-fission-body-approved = La tua privacy è importante. Ora { -brand-short-name } isola i siti web l’uno dall’altro, rendendo più difficile il furto di password, numeri di carte di credito e altre informazioni sensibili da parte di hacker.
-cfr-doorhanger-fission-header = Isolamento dei siti
-cfr-doorhanger-fission-primary-button = OK
-    .accesskey = O
-cfr-doorhanger-fission-secondary-button = Ulteriori informazioni
-    .accesskey = U
-
 ## Full Video Support CFR message
 
 cfr-doorhanger-video-support-body = I video di questo sito potrebbero non funzionare correttamente in questa versione di { -brand-short-name }. Aggiorna { -brand-short-name } per garantire il completo supporto della riproduzione video.
@@ -119,11 +122,6 @@ cfr-doorhanger-video-support-primary-button = Aggiorna adesso
     .accesskey = A
 
 ## Spotlight modal shared strings
-
-spotlight-learn-more-collapsed = Ulteriori informazioni
-    .title = Espandi per scoprire ulteriori informazioni su questa funzione
-spotlight-learn-more-expanded = Ulteriori informazioni
-    .title = Chiudi
 
 ## VPN promotion dialog for public Wi-Fi users
 ##
@@ -140,18 +138,6 @@ spotlight-public-wifi-vpn-link = Non adesso
     .accesskey = N
 
 ## Total Cookie Protection Rollout
-
-# "Test pilot" is used as a verb. Possible alternatives: "Be the first to try",
-# "Join an early experiment". This header text can be explicitly wrapped.
-spotlight-total-cookie-protection-header =
-    Prova in anteprima una nuova esperienza
-    per il massimo della privacy
-spotlight-total-cookie-protection-body = La Protezione totale per i cookie impedisce l’utilizzo dei cookie per seguire le tue attività online.
-# "Early access" for this feature rollout means it's a "feature preview" or
-# "soft launch" as not everybody will get it yet.
-spotlight-total-cookie-protection-expanded = { -brand-short-name } crea un recinto intorno ai cookie, limitandoli al sito in cui ti trovi. In questo modo non è possibile utilizzarli per seguirti sul Web. Attivando questa funzione in anteprima, ci aiuti a perfezionarla e costruire un Web migliore per tutti.
-spotlight-total-cookie-protection-primary-button = Attiva Protezione totale per i cookie
-spotlight-total-cookie-protection-secondary-button = Non adesso
 
 ## Emotive Continuous Onboarding
 
@@ -181,11 +167,13 @@ spotlight-pin-secondary-button = Non adesso
 
 mr2022-background-update-toast-title = Nuovo { -brand-short-name }. Più riservato. Meno elementi traccianti. Nessun compromesso.
 mr2022-background-update-toast-text = Prova ora il nuovo { -brand-short-name }, aggiornato con la protezione antitracciamento più potente che abbiamo mai realizzato.
+
 # This button label will be fitted into a narrow fixed-width button by
 # Windows. Try to not exceed the width of the English text (compare it
 # using a variable font like Arial): the button can only fit 1-2
 # additional characters, exceeding characters will be truncated.
 mr2022-background-update-toast-primary-button-label = Apri { -brand-shorter-name } ora
+
 # This button label will be fitted into a narrow fixed-width button by
 # Windows. Try to not exceed the width of the English text (compare it using a
 # variable font like Arial): the button can only fit 1-2 additional characters,
@@ -204,6 +192,7 @@ firefoxview-cfr-body-v2 = Recupera le schede chiuse di recente e passa velocemen
 ## Firefox View Spotlight
 
 firefoxview-spotlight-promo-title = Ti presentiamo { -firefoxview-brand-name }
+
 # “Poof” refers to the expression to convey when something or someone suddenly disappears, or in this case, reappears. For example, “Poof, it’s gone.”
 firefoxview-spotlight-promo-subtitle = Ti serve proprio quella scheda aperta sul tuo telefono? Recuperala al volo. Hai bisogno di un sito che hai appena visitato? Lo trovi in { -firefoxview-brand-name }.
 firefoxview-spotlight-promo-primarybutton = Scopri come funziona
@@ -213,6 +202,7 @@ firefoxview-spotlight-promo-secondarybutton = Salta
 
 colorways-cfr-primarybutton = Scegli una tonalità
     .accesskey = S
+
 # "shades" refers to the different color options available to users in colorways.
 colorways-cfr-body = Personalizza il tuo browser con le iconiche combinazioni di colori di { -brand-short-name } ispirate alle voci che cambiano la società.
 colorways-cfr-header-28days = Le tonalità Voci indipendenti scadranno il 16 gennaio
@@ -235,6 +225,7 @@ july-jam-headline = Sempre dalla tua parte
 july-jam-body = Ogni mese { -brand-short-name } blocca in media oltre 3.000 elementi traccianti per ciascun utente, offrendoti un accesso sicuro e veloce alla parte migliore di Internet.
 july-jam-set-default-primary = Apri i miei link con { -brand-short-name }
 fox-doodle-pin-headline = Bentornato
+
 # “indie” is short for the term “independent”.
 # In this instance, free from outside influence or control.
 fox-doodle-pin-body = Un promemoria al volo: puoi tenere il tuo browser indipendente preferito sempre a portata di clic.

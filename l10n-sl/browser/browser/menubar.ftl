@@ -221,8 +221,6 @@ menu-history-undo-menu =
     .label = Nedavno zaprti zavihki
 menu-history-undo-window-menu =
     .label = Nedavno zaprta okna
-menu-history-reopen-all-tabs = Ponovno odpri vse zavihke
-menu-history-reopen-all-windows = Ponovno odpri vsa okna
 
 ## Bookmarks Menu
 
@@ -231,14 +229,13 @@ menu-bookmarks-menu =
     .accesskey = Z
 menu-bookmarks-manage =
     .label = Upravljanje zaznamkov
-menu-bookmark-current-tab =
-    .label = Dodaj trenutni zavihek med zaznamke
-menu-bookmark-edit =
-    .label = Uredi ta zaznamek
 menu-bookmark-tab =
     .label = Dodaj trenutni zavihek med zaznamke …
 menu-edit-bookmark =
     .label = Uredi ta zaznamek …
+# "Search" is a verb, as in "Search in bookmarks"
+menu-bookmarks-search =
+    .label = Iskanje po zaznamkih
 menu-bookmarks-all-tabs =
     .label = Dodaj vse zavihke med zaznamke …
 menu-bookmarks-toolbar =

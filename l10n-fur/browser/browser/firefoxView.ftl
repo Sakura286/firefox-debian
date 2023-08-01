@@ -59,6 +59,7 @@ firefoxview-closed-tabs-title = Sieradis di resint
 firefoxview-closed-tabs-description2 = Torne vierç lis pagjinis che tu âs sierât in chest barcon.
 firefoxview-closed-tabs-placeholder-header = Nissune schede sierade di resint
 firefoxview-closed-tabs-placeholder-body = Cuant che tu sieris une schede in chest barcon, tu puedis recuperâle di chi.
+firefoxview-closed-tabs-placeholder-body2 = Cuant che tu sieris une schede, tu puedis simpri recuperâle di chi.
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 firefoxview-closed-tabs-dismiss-tab =
@@ -82,6 +83,8 @@ firefoxview-collapse-button-show =
 firefoxview-collapse-button-hide =
     .title = Plate liste
 firefoxview-overview-nav = Navigazion resinte
+    .title = Navigazion resinte
+firefoxview-overview-header = Navigazion resinte
     .title = Navigazion resinte
 
 ## History in this context refers to browser history
@@ -112,3 +115,29 @@ firefoxview-synced-tabs-header = Schedis di altris dispositîfs
 
 # Used for a link in collapsible cards, in the 'Recent browsing' page of Firefox View
 firefoxview-view-all-link = Mostre dut
+# Variables:
+#   $winID (Number) - The index of the owner window for this set of tabs
+firefoxview-opentabs-window-header =
+    .title = Barcon { $winID }
+# Variables:
+#   $winID (Number) - The index of the owner window (which is currently focused) for this set of tabs
+firefoxview-opentabs-current-window-header =
+    .title = Barcon { $winID } (atuâl)
+firefoxview-opentabs-focus-tab =
+    .title = Passe a cheste schede
+firefoxview-show-more = Mostre di plui
+firefoxview-show-less = Mostre di mancul
+firefoxview-sort-history-by-date-label = Ordene par date
+firefoxview-sort-history-by-site-label = Ordene par sît
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-history-date-today = Vuê - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-yesterday = Îr - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+##
+
+firefoxview-show-all-history = Mostre dute la cronologjie

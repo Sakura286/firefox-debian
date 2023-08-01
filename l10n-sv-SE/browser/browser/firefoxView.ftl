@@ -59,6 +59,7 @@ firefoxview-closed-tabs-title = Nyligen stängda
 firefoxview-closed-tabs-description2 = Öppna åter sidor du har stängt i det här fönstret.
 firefoxview-closed-tabs-placeholder-header = Inga nyligen stängda flikar
 firefoxview-closed-tabs-placeholder-body = När du stänger en flik i det här fönstret kan du hämta den härifrån.
+firefoxview-closed-tabs-placeholder-body2 = När du stänger en flik kan du hämta den härifrån.
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 firefoxview-closed-tabs-dismiss-tab =
@@ -82,6 +83,8 @@ firefoxview-collapse-button-show =
 firefoxview-collapse-button-hide =
     .title = Dölj lista
 firefoxview-overview-nav = Senaste surfning
+    .title = Senaste surfning
+firefoxview-overview-header = Senaste surfning
     .title = Senaste surfning
 
 ## History in this context refers to browser history
@@ -124,3 +127,17 @@ firefoxview-opentabs-focus-tab =
     .title = Växla till den här fliken
 firefoxview-show-more = Visa mer
 firefoxview-show-less = Visa mindre
+firefoxview-sort-history-by-date-label = Sortera efter datum
+firefoxview-sort-history-by-site-label = Sortera efter webbplats
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-history-date-today = Idag - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-yesterday = Igår - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+##
+
+firefoxview-show-all-history = Visa all historik

@@ -95,6 +95,7 @@ firefoxview-closed-tabs-title = Nedávno zavřené
 firefoxview-closed-tabs-description2 = Znovu otevřete stránky, které jste v tomto okně zavřeli.
 firefoxview-closed-tabs-placeholder-header = Žádné nedávno zavřené panely
 firefoxview-closed-tabs-placeholder-body = Když v tomto okně zavřete panel, můžete ho načíst odtud.
+firefoxview-closed-tabs-placeholder-body2 = Když zavřete panel, můžete ho načíst odtud.
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 firefoxview-closed-tabs-dismiss-tab =
@@ -122,6 +123,8 @@ firefoxview-collapse-button-show =
 firefoxview-collapse-button-hide =
     .title = Skrýt seznam
 firefoxview-overview-nav = Nedávné prohlížení
+    .title = Nedávné prohlížení
+firefoxview-overview-header = Nedávné prohlížení
     .title = Nedávné prohlížení
 
 ## History in this context refers to browser history
@@ -164,3 +167,18 @@ firefoxview-opentabs-focus-tab =
     .title = Přepnout na tento panel
 firefoxview-show-more = Zobrazit více
 firefoxview-show-less = Zobrazit méně
+firefoxview-sort-history-by-date-label = Řadit podle data
+firefoxview-sort-history-by-site-label = Řadit podle serveru
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-history-date-today = Dnes – { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-yesterday = Včera – { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+##
+
+firefoxview-show-all-history = Zobrazit celou historii
+firefoxview-view-more-browsing-history = Zobrazit více z historie prohlížení

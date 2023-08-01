@@ -32,10 +32,19 @@ about-logging-with-profiler-stacks-checkbox = Aktivera stackspårningar för log
 
 about-logging-preset-networking-label = Nätverk
 about-logging-preset-networking-description = Logga moduler för att diagnostisera nätverksproblem
+about-logging-preset-networking-cookie-label = Kakor
+about-logging-preset-networking-cookie-description = Logga moduler för att diagnostisera kakproblem
+about-logging-preset-networking-websocket-label = WebSockets
+about-logging-preset-networking-websocket-description = Logga moduler för att diagnostisera WebSocket-problem
+about-logging-preset-networking-http3-label = HTTP/3
+about-logging-preset-networking-http3-description = Logga moduler för att diagnostisera HTTP/3- och QUIC-problem
 about-logging-preset-media-playback-label = Uppspelning av media
 about-logging-preset-media-playback-description = Logga moduler för att diagnostisera uppspelningsproblem av media (inte videokonferensproblem)
+about-logging-preset-webrtc-label = WebRTC
+about-logging-preset-webrtc-description = Logga moduler för att diagnostisera WebRTC-anrop
 about-logging-preset-custom-label = Anpassad
 about-logging-preset-custom-description = Loggmoduler manuellt valda
+
 # Error handling
 about-logging-error = Fel:
 
@@ -49,4 +58,5 @@ about-logging-unknown-profiler-preset = Okänd förinställning av profilering "
 about-logging-unknown-option = Okänt alternativ för about:logging "{ $k }"
 about-logging-configuration-url-ignored = Konfigurations-URL ignoreras
 about-logging-file-and-profiler-override = Det går inte att tvinga fram filutmatning och åsidosätta profileringsalternativ samtidigt
+
 about-logging-configured-via-url = Alternativ konfigurerat via URL

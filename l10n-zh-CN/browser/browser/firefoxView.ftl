@@ -59,6 +59,7 @@ firefoxview-closed-tabs-title = 最近关闭
 firefoxview-closed-tabs-description2 = 再次打开您在此窗口关闭的页面。
 firefoxview-closed-tabs-placeholder-header = 暂无最近关闭的标签页
 firefoxview-closed-tabs-placeholder-body = 此窗口中关闭的标签页，可在该处找回。
+firefoxview-closed-tabs-placeholder-body2 = 关闭选项卡后，您可以在此处找回。
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 firefoxview-closed-tabs-dismiss-tab =
@@ -82,6 +83,8 @@ firefoxview-collapse-button-show =
 firefoxview-collapse-button-hide =
     .title = 隐藏列表
 firefoxview-overview-nav = 近期浏览
+    .title = 近期浏览
+firefoxview-overview-header = 近期浏览
     .title = 近期浏览
 
 ## History in this context refers to browser history
@@ -124,3 +127,17 @@ firefoxview-opentabs-focus-tab =
     .title = 切换到此标签页
 firefoxview-show-more = 展开
 firefoxview-show-less = 折叠
+firefoxview-sort-history-by-date-label = 按日期排序
+firefoxview-sort-history-by-site-label = 按网站排序
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-history-date-today = 今天 - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-yesterday = 昨天 - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+##
+
+firefoxview-show-all-history = 显示所有历史

@@ -178,6 +178,7 @@ media-codec-support-hw-decoding = Laitteistopohjainen purku
 media-codec-support-codec-name = Koodekin nimi
 media-codec-support-supported = Tuettu
 media-codec-support-unsupported = Ei tuettu
+media-codec-support-error = Koodekkitukitietoja ei ole saatavilla. Yritä uudelleen mediatiedoston toiston jälkeen.
 
 ##
 

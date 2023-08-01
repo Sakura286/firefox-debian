@@ -64,7 +64,7 @@ index fc620ba..bc1a68d 100644
      /// The current element we're anchoring on for evaluating the relative selector.
      current_relative_selector_anchor: Option<OpaqueElement>,
 diff --git a/servo/components/selectors/parser.rs b/servo/components/selectors/parser.rs
-index e1b075c..5a55eee 100644
+index ca587e9..a15362f 100644
 --- a/servo/components/selectors/parser.rs
 +++ b/servo/components/selectors/parser.rs
 @@ -202,7 +202,7 @@ macro_rules! with_all_bounds {
@@ -76,7 +76,7 @@ index e1b075c..5a55eee 100644
              type AttrValue: $($InSelector)*;
              type Identifier: $($InSelector)*;
              type LocalName: $($InSelector)* + Borrow<Self::BorrowedLocalName>;
-@@ -3346,7 +3346,7 @@ pub mod tests {
+@@ -3344,7 +3344,7 @@ pub mod tests {
      }
  
      impl SelectorImpl for DummySelectorImpl {

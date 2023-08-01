@@ -182,6 +182,7 @@ media-codec-support-hw-decoding = Апаратнае дэкадаванне
 media-codec-support-codec-name = Назва кодэка
 media-codec-support-supported = Падтрымліваецца
 media-codec-support-unsupported = Не падтрымліваецца
+media-codec-support-error = Інфармацыя аб падтрымцы кодэкаў недаступная. Паўтарыце спробу пасля прайгравання мультымедыйнага файла.
 
 ##
 

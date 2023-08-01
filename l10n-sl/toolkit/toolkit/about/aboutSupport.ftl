@@ -182,6 +182,7 @@ media-codec-support-hw-decoding = Strojno dekodiranje
 media-codec-support-codec-name = Ime kodeka
 media-codec-support-supported = Podprt
 media-codec-support-unsupported = Nepodprt
+media-codec-support-error = Podatki o podpori kodeka niso na voljo. Poskusite znova po predvajanju predstavnostne datoteke.
 
 ##
 

@@ -86,38 +86,6 @@ main-context-menu-page-save =
 
 ## Simple menu items
 
-main-context-menu-bookmark-add =
-    .aria-label = Tutu stronu jako zapołožku składować
-    .accesskey = z
-    .tooltiptext = Tutu stronu jako zapołožku składować
-# This menuitem is only visible on macOS
-# Cannot be shown at the same time as main-context-menu-bookmark-edit-mac,
-# so should probably have the same access key if possible.
-main-context-menu-bookmark-add-mac =
-    .label = Stronu jako zapołožku składować
-    .accesskey = S
-# This menuitem is only visible on macOS
-# Cannot be shown at the same time as main-context-menu-bookmark-add-mac,
-# so should probably have the same access key if possible.
-main-context-menu-bookmark-edit-mac =
-    .label = Zapołožku wobdźěłać
-    .accesskey = Z
-# Variables
-#   $shortcut (String) - A keyboard shortcut for the add bookmark command.
-main-context-menu-bookmark-add-with-shortcut =
-    .aria-label = Tutu stronu jako zapołožku składować
-    .accesskey = z
-    .tooltiptext = Tutu stronu ({ $shortcut }) jako zapołožku składować
-main-context-menu-bookmark-change =
-    .aria-label = Tutu zapołožku wobdźěłać
-    .accesskey = z
-    .tooltiptext = Tutu zapołožku wobdźěłać
-# Variables
-#   $shortcut (String) - A keyboard shortcut for the edit bookmark command.
-main-context-menu-bookmark-change-with-shortcut =
-    .aria-label = Tutu zapołožku wobdźěłać
-    .accesskey = z
-    .tooltiptext = Tutu zapołožku ({ $shortcut }) wobdźěłać
 main-context-menu-bookmark-page =
     .aria-label = Stronu jako zapołožku składować …
     .accesskey = z
@@ -165,9 +133,6 @@ main-context-menu-open-link-new-window =
 main-context-menu-open-link-new-private-window =
     .label = Wotkaz w nowym priwatnym woknje wočinić
     .accesskey = o
-main-context-menu-bookmark-link =
-    .label = Wotkaz jako zapołožku składować
-    .accesskey = k
 main-context-menu-bookmark-link-2 =
     .label = Wotkaz jako zapołožku składować …
     .accesskey = z
@@ -191,6 +156,11 @@ main-context-menu-copy-phone =
 main-context-menu-copy-link-simple =
     .label = Wotkaz kopěrować
     .accesskey = z
+# This command copies the link, removing additional
+# query parameters used to track users across sites.
+main-context-menu-strip-on-share-link =
+    .label = Wotkaz bjez slědowanja sydła kopěrować
+    .accesskey = o
 
 ## Media (video/audio) controls
 ##
@@ -307,12 +277,6 @@ main-context-menu-video-email =
 main-context-menu-audio-email =
     .label = Awdiodataju e-mejlować…
     .accesskey = i
-main-context-menu-plugin-play =
-    .label = Tutón tykač aktiwizować
-    .accesskey = T
-main-context-menu-plugin-hide =
-    .label = Tutón tykač schować
-    .accesskey = h
 main-context-menu-save-to-pocket =
     .label = Stronu pola { -pocket-brand-name } składować
     .accesskey = k
@@ -363,9 +327,6 @@ main-context-menu-frame-open-window =
 main-context-menu-frame-reload =
     .label = Wobłuk znowa začitać
     .accesskey = z
-main-context-menu-frame-bookmark =
-    .label = Tutón wobłuk jako zapołožku skladować
-    .accesskey = b
 main-context-menu-frame-add-bookmark =
     .label = Wobłuk jako zapołožku składować …
     .accesskey = b
@@ -381,9 +342,6 @@ main-context-menu-frame-view-source =
 main-context-menu-frame-view-info =
     .label = Info wo wobłuku pokazać
     .accesskey = f
-main-context-menu-print-selection =
-    .label = Wuběr ćišćeć
-    .accesskey = b
 main-context-menu-print-selection-2 =
     .label = Wuběr ćišćeć …
     .accesskey = r

@@ -83,6 +83,8 @@ firefoxview-collapse-button-hide =
     .title = Emokañy tysýi
 firefoxview-overview-nav = Ñeikundaha ramovéva
     .title = Ñeikundaha ramovéva
+firefoxview-overview-header = Ñeikundaha ramovéva
+    .title = Ñeikundaha ramovéva
 
 ## History in this context refers to browser history
 
@@ -112,3 +114,29 @@ firefoxview-synced-tabs-header = Tendaykekuéra ambue mba’e’okagua
 
 # Used for a link in collapsible cards, in the 'Recent browsing' page of Firefox View
 firefoxview-view-all-link = Ehechapa
+# Variables:
+#   $winID (Number) - The index of the owner window for this set of tabs
+firefoxview-opentabs-window-header =
+    .title = Ovetã { $winID }
+# Variables:
+#   $winID (Number) - The index of the owner window (which is currently focused) for this set of tabs
+firefoxview-opentabs-current-window-header =
+    .title = Ovetã { $winID } (Ag̃agua)
+firefoxview-opentabs-focus-tab =
+    .title = Emoambue tendayképe
+firefoxview-show-more = Ehechaukave
+firefoxview-show-less = Ehechauka’ive
+firefoxview-sort-history-by-date-label = Arange rupive
+firefoxview-sort-history-by-site-label = Tenda rupive
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-history-date-today = Ko’ára - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-yesterday = Kuehe - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+##
+
+firefoxview-show-all-history = Tembiasakue jehechaukapa

@@ -41,3 +41,4 @@ unified-extensions-context-menu-move-widget-down =
 
 unified-extensions-mb-quarantined-domain-title = Nid oes caniatâd i rai estyniadau
 unified-extensions-mb-quarantined-domain-message = Dim ond rhai estyniadau sy'n cael eu monitro gan { -vendor-short-name } sydd â chaniatâd ar y wefan hon er mwyn diogelu eich data.
+unified-extensions-mb-quarantined-domain-message-2 = Er mwyn diogelu eich data, ni all rhai estyniadau ddarllen na newid data ar y wefan hon. Defnyddiwch osodiadau'r estyniad i'w ganiatáu ar wefannau sydd wedi'u cyfyngu gan { -vendor-short-name }.

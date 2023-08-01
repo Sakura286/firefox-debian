@@ -58,6 +58,7 @@ migration-bookmarks-option-label = Segnapaginas
 migration-favorites-option-label = Favurits
 migration-logins-and-passwords-option-label = Infurmaziuns d'annunzia e pleds-clav memorisads
 migration-history-option-label = Cronologia da navigaziun
+migration-extensions-option-label = Extensiuns
 migration-form-autofill-option-label = Datas da l'endataziun automatica en formulars
 migration-payment-methods-option-label = Metodas da pajament
 migration-cookies-option-label = Cookies
@@ -68,6 +69,7 @@ migration-passwords-from-file-success-header = Importà cun success ils pleds-cl
 migration-passwords-from-file = Tschertgar pleds-clav en la datoteca
 migration-passwords-new = Novs pleds-clav
 migration-passwords-updated = Pleds-clav existents
+migration-passwords-from-file-no-valid-data = La datoteca na cuntegna naginas datas da pleds-clav validas. Tscherna in'autra datoteca.
 migration-passwords-from-file-picker-title = Importar ina datoteca da pleds-clav
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
@@ -149,6 +151,7 @@ migration-list-bookmark-label = segnapaginas
 migration-list-favorites-label = favurits
 migration-list-password-label = pleds-clav
 migration-list-history-label = cronologia
+migration-list-extensions-label = extensiuns
 migration-list-autofill-label = datas da l'endataziun automatica
 migration-list-payment-methods-label = metodas da pajament
 
@@ -190,6 +193,36 @@ migration-wizard-progress-success-favorites =
         [one] { $quantity } favurit
        *[other] { $quantity } favurits
     }
+
+## The import process identifies extensions installed in other supported
+## browsers and installs the corresponding (matching) extensions compatible
+## with Firefox, if available.
+
+# Shown in the migration wizard after importing all matched extensions
+# from supported browsers.
+#
+# Variables:
+#   $quantity (Number): the number of successfully imported extensions
+migration-wizard-progress-success-extensions =
+    { $quantity ->
+        [one] { $quantity } extensiun
+       *[other] { $quantity } extensiuns
+    }
+# Shown in the migration wizard after importing a partial amount of
+# matched extensions from supported browsers.
+#
+# Variables:
+#   $matched (Number): the number of matched imported extensions
+#   $quantity (Number): the number of total extensions found during import
+migration-wizard-progress-partial-success-extensions = { $matched } da { $quantity } extensiuns
+migration-wizard-progress-extensions-support-link = Ve a savair co { -brand-product-name } chatta extensiuns correspundentas
+# Shown in the migration wizard if there are no matched extensions
+# on import from supported browsers.
+migration-wizard-progress-no-matched-extensions = Naginas extensiuns correspundentas
+migration-wizard-progress-extensions-addons-link = Sfegliar en las extensiuns per { -brand-short-name }
+
+##
+
 # Shown in the migration wizard after importing passwords from another
 # browser has completed.
 #

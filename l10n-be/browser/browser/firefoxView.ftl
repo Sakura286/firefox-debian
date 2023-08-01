@@ -59,6 +59,7 @@ firefoxview-closed-tabs-title = Нядаўна закрытыя
 firefoxview-closed-tabs-description2 = Паўторна адкрыць старонкі, якія вы закрылі ў гэтым акне.
 firefoxview-closed-tabs-placeholder-header = Няма нядаўна закрытых картак
 firefoxview-closed-tabs-placeholder-body = Калі вы закрыеце картку ў гэтым акне, яе можна атрымаць тут.
+firefoxview-closed-tabs-placeholder-body2 = Калі вы закрыеце картку, яе можна атрымаць тут.
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 firefoxview-closed-tabs-dismiss-tab =
@@ -82,6 +83,8 @@ firefoxview-collapse-button-show =
 firefoxview-collapse-button-hide =
     .title = Схаваць спіс
 firefoxview-overview-nav = Нядаўняе агляданне
+    .title = Нядаўняе агляданне
+firefoxview-overview-header = Нядаўняе агляданне
     .title = Нядаўняе агляданне
 
 ## History in this context refers to browser history
@@ -124,3 +127,17 @@ firefoxview-opentabs-focus-tab =
     .title = Пераключыцца ў гэту картку
 firefoxview-show-more = Паказаць больш
 firefoxview-show-less = Паказаць менш
+firefoxview-sort-history-by-date-label = Сартаваць па даце
+firefoxview-sort-history-by-site-label = Сартаваць па сайтах
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-history-date-today = Сёння - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-yesterday = Учора - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+##
+
+firefoxview-show-all-history = Паказаць усю гісторыю

@@ -71,17 +71,6 @@ restart-later = Pózdźej znowego startowaś
 ## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
 ##
 ## Variables:
-##   $name (String): name of the extension
-
-
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
@@ -211,25 +200,15 @@ containers-remove-cancel-button = Toś ten kontejner njewótwónoźeś
 language-and-appearance-header = Rěc a wuglěd
 preferences-web-appearance-header = Naglěd websedła
 preferences-web-appearance-description = Někotare websedła swóju barwowu šemu na zakłaźe wašych nastajenjow pśiměrjuju. Wubjeŕśo, kótaru barwowu šemu cośo za te sedła wužywaś.
-preferences-web-appearance-choice-browser = Drastwa { -brand-short-name }
-preferences-web-appearance-choice-system = Systemowa drastwa
 preferences-web-appearance-choice-auto = Awtomatiski
 preferences-web-appearance-choice-light = Swětły
 preferences-web-appearance-choice-dark = Śamny
-preferences-web-appearance-choice-tooltip-browser =
-    .title = Pśiměŕśo swóje drastwowe nastajenja { -brand-short-name } za slězyny a wopśimjeśe websedłow.
-preferences-web-appearance-choice-tooltip-system =
-    .title = Pśiměŕśo swóje systemowe nastajenja za slězyny a wopśimjeśe websedłow.
 preferences-web-appearance-choice-tooltip-auto =
     .title = Změńśo awtomatiski slězyny websedła a wopśimjeśe na zakłaźe swójich systemowych nastajenjow a drastwy { -brand-short-name }.
 preferences-web-appearance-choice-tooltip-light =
     .title = Swětły naglěd za slězyny websedłow a wopśimjeśe wužywaś.
 preferences-web-appearance-choice-tooltip-dark =
     .title = Śamny naglěd za slězyny websedłow a wopśimjeśe wužywaś.
-preferences-web-appearance-choice-input-browser =
-    .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
-preferences-web-appearance-choice-input-system =
-    .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
 preferences-web-appearance-choice-input-auto =
     .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
@@ -524,10 +503,6 @@ home-newtabs-mode-label = Nowe rejtariki
 home-restore-defaults =
     .label = Standard wótnowiś
     .accesskey = S
-# "Firefox" should be treated as a brand and kept in English,
-# while "Home" and "(Default)" can be localized.
-home-mode-choice-default =
-    .label = Startowy bok Firefox (standard)
 home-mode-choice-default-fx =
     .label = { -firefox-home-brand-name } (standard)
 home-mode-choice-custom =
@@ -553,8 +528,6 @@ choose-bookmark =
 
 ## Home Section - Firefox Home Content Customization
 
-home-prefs-content-header = Wopśimjeśe startowego boka Firefox
-home-prefs-content-description = Wubjeŕśo, kótare wopśimjeśe cośo na swójej startowej wobrazowce Firefox měś.
 home-prefs-content-header2 = { -firefox-home-brand-name } wopśimjeśe
 home-prefs-content-description2 = Wubjeŕśo, kótare wopśimjeśe cośo na swójej wobrazowce { -firefox-home-brand-name } měś.
 home-prefs-search-header =
@@ -564,10 +537,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Sedła, kótarež składujośo abo ku kótarymž se woglědujośo
 home-prefs-shortcuts-by-option-sponsored =
     .label = Sponserowane zwězanja
-
-## Variables:
-##  $provider (String): Name of the corresponding content provider, e.g "Pocket".
-
 
 ## Variables:
 ##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
@@ -689,10 +658,6 @@ containers-settings-button =
 containers-remove-button =
     .label = Wótwónoźeś
 
-## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
-## more discrete ("signed in" no longer means "and sync is connected").
-
-
 ## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
@@ -710,9 +675,6 @@ sync-signedout-account-signin3 =
 # They can be moved within the sentence as needed to adapt
 # to your language, but should not be changed or translated.
 sync-mobile-promo = Firefox za <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> abo <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a> ześěgnuś, aby ze swójim mobilnym rědom synchronizěrował.
-
-## Firefox Account - Signed in
-
 
 ## Firefox account - Signed in
 
@@ -762,7 +724,6 @@ prefs-syncing-button =
 
 ## The list of things currently syncing.
 
-sync-currently-syncing-heading = Synchronizěrujośo tuchylu slědujuce zapiski:
 sync-syncing-across-devices-heading = Synchronizěrujośo toś te zapiski pśez wšykne waše zwězane rědy:
 sync-currently-syncing-bookmarks = Cytańske znamjenja
 sync-currently-syncing-history = Historija
@@ -778,13 +739,6 @@ sync-change-options =
 
 ## The "Choose what to sync" dialog.
 
-sync-choose-what-to-sync-dialog =
-    .title = Wubjeŕśo, což ma se synchronizěrowaś
-    .style = width: 36em; min-height: 35em;
-    .buttonlabelaccept = Změny składowaś
-    .buttonaccesskeyaccept = s
-    .buttonlabelextra2 = Źěliś
-    .buttonaccesskeyextra2 = l
 sync-choose-what-to-sync-dialog3 =
     .title = Wubjeŕśo, což ma se synchronizěrowaś
     .style = min-width: 36em;
@@ -871,8 +825,8 @@ forms-breach-alerts =
     .label = Warnowanja za gronidła zranjonych websedłow
     .accesskey = z
 forms-breach-alerts-learn-more-link = Dalšne informacije
-relay-integration =
-    .label = Zmóžniśo { -relay-brand-name } w swójom zastojniku gronidłow { -brand-short-name }
+preferences-relay-integration-checkbox =
+    .label = E-mailowe maski { -relay-brand-name } naraźiś, aby se e-mailowa adresa šćitała
 relay-integration-learn-more-link = Dalšne informacije
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =
@@ -988,8 +942,6 @@ sitedata-option-block-cross-site-cookies =
     .label = Sedła pśesegajuce slědujuce cookieje a izolěrowanje drugich sedła pśesagajucych cookiejow
 sitedata-option-block-unvisited =
     .label = Cookieje z njewoglědanych websedłow
-sitedata-option-block-all-third-party =
-    .label = Wšykne cookieje tśeśich (móžo zawinowaś, až websedła wěcej njefunkcioněruju)
 sitedata-option-block-all-cross-site-cookies =
     .label = Wšykne sedła pśesegajuce cookieje (móžo zawinowaś, až websedła njefunkcioněruju)
 sitedata-option-block-all =
@@ -1069,7 +1021,6 @@ content-blocking-etp-strict-desc = Mócnjejšy šćit, ale móžo zawinowaś, a�
 content-blocking-etp-custom-desc = Wubjeŕśo, kótare pśeslědowaki a skripty maju se blokěrowaś.
 content-blocking-etp-blocking-desc = { -brand-short-name } tole blokěrujo:
 content-blocking-private-windows = Slědujuce wopśimjeśe w priwatnych woknach
-content-blocking-cross-site-cookies-in-all-windows = Sedła pśesegajuce cookieje we wšych woknach (wopśimuje slědujuce cookieje)
 content-blocking-cross-site-cookies-in-all-windows2 = Sedła pśesegajuce cookieje we wšych woknach
 content-blocking-cross-site-tracking-cookies = Sedła pśesegajuce slědujuce cookieje
 content-blocking-all-cross-site-cookies-private-windows = Sedła pśesegajuce cookieje w priwatnych woknach
@@ -1078,15 +1029,9 @@ content-blocking-social-media-trackers = Pśeslědowaki socialnych medijow
 content-blocking-all-cookies = Wšykne cookieje
 content-blocking-unvisited-cookies = Cookieje z njewoglědanych sedłow
 content-blocking-all-windows-tracking-content = Slědujuce wopśimjeśe we wšych woknach
-content-blocking-all-third-party-cookies = Wšykne cookieje tśeśich
 content-blocking-all-cross-site-cookies = Wšykne sedła pśesegajuce cookieje
 content-blocking-cryptominers = Kryptokopanje
 content-blocking-fingerprinters = Palcowe wótśišće
-# "Test pilot" is used as a verb. Possible alternatives:
-# "Be the first to try", "Join an early experiment".
-content-blocking-etp-standard-tcp-rollout-checkbox =
-    .label = Testujśo našu nejmócnjejšu funkciju priwatnosći wšych casow
-    .accesskey = T
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 

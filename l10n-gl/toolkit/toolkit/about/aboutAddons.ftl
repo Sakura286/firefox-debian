@@ -6,8 +6,6 @@ addons-page-title = Xestor de complementos
 search-header =
     .placeholder = Buscar en addons.mozilla.org
     .searchbuttonlabel = Buscar
-search-header-shortcut =
-    .key = f
 
 ## Variables
 ##   $domain - Domain name where add-ons are available (e.g. addons.mozilla.org)
@@ -163,6 +161,8 @@ extensions-warning-check-compatibility-button = Activar
 extensions-warning-update-security = A verificación da seguranza das actualizacións dos complementos está desactivada. Pode estar en risco coas actualizacións.
 extensions-warning-update-security-button = Activar
     .title = Activar a verificación da seguranza das actualizacións dos complementos
+extensions-warning-imported-addons = Finalize a instalación das extensións que se importaron a { -brand-short-name }.
+extensions-warning-imported-addons-button = Instalar extensións
 
 ## Strings connected to add-on updates
 
@@ -302,9 +302,6 @@ permissions-addon-button = Permisos
 extension-enabled-heading = Activado
 extension-disabled-heading = Desactivado
 theme-enabled-heading = Activado
-theme-disabled-heading = Desactivado
-theme-monochromatic-heading = Combinacións de cores
-theme-monochromatic-subheading = Novas cores vibrantes de { -brand-product-name }. Dispoñíbel por un tempo limitado.
 theme-disabled-heading2 = Temas gardados
 plugin-enabled-heading = Activado
 plugin-disabled-heading = Desactivado
@@ -354,6 +351,10 @@ addon-detail-updates-radio-on = Activado
 addon-detail-updates-radio-off = Desactivado
 addon-detail-update-check-label = Buscar actualizacións
 install-update-button = Actualizar
+# aria-label associated to the updates row to help screen readers to announce the group
+# of input controls being entered.
+addon-detail-group-label-updates =
+    .aria-label = { addon-detail-updates-label }
 # This is the tooltip text for the private browsing badge in about:addons. The
 # badge is the private browsing icon included next to the extension's name.
 addon-badge-private-browsing-allowed2 =
@@ -362,6 +363,24 @@ addon-badge-private-browsing-allowed2 =
 addon-detail-private-browsing-help = Se o permiten, a extensión terá acceso ás súas actividades en liña mentres navega privadamente. <a data-l10n-name="learn-more"> Máis información </a>
 addon-detail-private-browsing-allow = Permitir
 addon-detail-private-browsing-disallow = Non permitir
+# aria-label associated to the private browsing row to help screen readers to announce the group
+# of input controls being entered.
+addon-detail-group-label-private-browsing =
+    .aria-label = { detail-private-browsing-label }
+
+## "sites with restrictions" (internally called "quarantined") are special domains
+## where add-ons are normally blocked for security reasons.
+
+# Used as a description for the option to allow or block an add-on on quarantined domains.
+addon-detail-quarantined-domains-label = Executar en sitios con restricións
+# Used as help text part of the quarantined domains UI controls row.
+addon-detail-quarantined-domains-help = Cando se permita, a extensión terá acceso aos sitios restrinxidos por { -vendor-short-name }. Permítao só se confía nesta extensión.
+# Used as label and tooltip text on the radio inputs associated to the quarantined domains UI controls.
+addon-detail-quarantined-domains-allow = Permitir
+addon-detail-quarantined-domains-disallow = Non permitir
+# aria-label associated to the quarantined domains exempt row to help screen readers to announce the group.
+addon-detail-group-label-quarantined-domains =
+    .aria-label = { addon-detail-quarantined-domains-label }
 
 ## This is the tooltip text for the recommended badges for an extension in about:addons. The
 ## badge is a small icon displayed next to an extension when it is recommended on AMO.
@@ -413,11 +432,6 @@ addons-heading-search-input =
     .placeholder = Buscar en addons.mozilla.org
 addon-page-options-button =
     .title = Ferramentas para todos os complementos
-
-## Detail notifications
-## Variables:
-##   $name (String): name of the add-on.
-
 
 ## Detail notifications
 ## Variables:

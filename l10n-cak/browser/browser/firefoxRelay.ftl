@@ -17,13 +17,15 @@ firefox-relay-must-login-to-fxa = K'o chi natikirisaj molojri'ïl pa { -fxaccoun
 firefox-relay-get-unlimited-masks =
     .label = Kenuk'samajïx taq k'oj
     .accesskey = n
-firefox-relay-opt-in-title = Tachajij ri rochochib'al taqoya'l
-firefox-relay-opt-in-subtitle = Titz'aqatisäx { -relay-brand-name }
-firefox-relay-generate-mask-title = Tachajij ri rochochib'al taqoya'l
-firefox-relay-generate-mask-subtitle = Titz'uk ruk'oj { -relay-brand-short-name }
-firefox-relay-opt-in-confirmation-enable =
-    .label = Titikïr chik el
-    .accesskey = t
+# This is followed, on a new line, by firefox-relay-opt-in-subtitle-1
+firefox-relay-opt-in-title-1 = Tachajij ri rochochib'al taqoya'l:
+# This is preceded by firefox-relay-opt-in-title-1 (on a different line), which
+# ends with a colon. You might need to adapt the capitalization of this string.
+firefox-relay-opt-in-subtitle-1 = Tokisäx ruk'oj rutaqoya'l { -relay-brand-name }
+firefox-relay-use-mask-title = Tokisäx ruk'oj rutaqoya'l { -relay-brand-name }
+firefox-relay-opt-in-confirmation-enable-button =
+    .label = Tokisäx ruk'oj rutaqoya'l
+    .accesskey = o
 firefox-relay-opt-in-confirmation-disable =
     .label = Man tik'ut chik pe chwe
     .accesskey = M

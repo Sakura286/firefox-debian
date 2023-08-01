@@ -16,6 +16,8 @@ abuse-report-subtitle = Qual es le problema?
 #   $author-name (string) - Name of the add-on author
 abuse-report-addon-authored-by = per <a data-l10n-name="author-name">{ $author-name }</a>
 abuse-report-learnmore = Non secur de qual problema seliger? <a data-l10n-name="learnmore-link">Lege plus sur como signalar extensiones e themas</a>
+abuse-report-learnmore-intro = Non secur de qual problema seliger?
+abuse-report-learnmore-link = Lege plus sur como signalar extensiones e themas
 abuse-report-submit-description = Describe le problema (optional)
 abuse-report-textarea =
     .placeholder = Il es plus facile pro nos abbordar un problema si nos ha detalios. Per favor describe tu experientia. Gratias pro adjutar nos a mantener le Web salubre.

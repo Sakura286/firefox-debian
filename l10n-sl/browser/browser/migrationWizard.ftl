@@ -58,13 +58,18 @@ migration-bookmarks-option-label = zaznamki
 migration-favorites-option-label = priljubljene
 migration-logins-and-passwords-option-label = shranjene prijave in gesla
 migration-history-option-label = zgodovina brskanja
+migration-extensions-option-label = Razširitve
 migration-form-autofill-option-label = podatki za izpolnjevanje obrazcev
 migration-payment-methods-option-label = Načini plačila
+migration-cookies-option-label = Piškotki
+migration-session-option-label = Okna in zavihki
+migration-otherdata-option-label = Drugi podatki
 migration-passwords-from-file-progress-header = Uvozi datoteko z gesli
 migration-passwords-from-file-success-header = Gesla so uspešno uvožena
 migration-passwords-from-file = Iskanje gesel v datoteki
 migration-passwords-new = Nova gesla
 migration-passwords-updated = Obstoječa gesla
+migration-passwords-from-file-no-valid-data = Datoteka ne vsebuje veljavnih podatkov o geslih. Izberite drugo datoteko.
 migration-passwords-from-file-picker-title = Uvozi datoteko z gesli
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
@@ -106,6 +111,7 @@ migration-wizard-progress-success-updated-passwords =
     }
 migration-bookmarks-from-file-picker-title = Uvozi datoteko z zaznamki
 migration-bookmarks-from-file-progress-header = Uvažanje zaznamkov
+migration-bookmarks-from-file = Zaznamki
 migration-bookmarks-from-file-success-header = Zaznamki so uspešno uvoženi
 migration-bookmarks-from-file-no-valid-data = Datoteka ne vsebuje podatkov o zaznamkih. Izberite drugo datoteko.
 # A description for the .html file format that may be shown as the file type
@@ -151,6 +157,7 @@ migration-list-bookmark-label = zaznamke
 migration-list-favorites-label = priljubljene
 migration-list-password-label = gesla
 migration-list-history-label = zgodovino
+migration-list-extensions-label = razširitve
 migration-list-autofill-label = podatke za samodejno izpolnjevanje
 migration-list-payment-methods-label = načine plačil
 
@@ -196,6 +203,38 @@ migration-wizard-progress-success-favorites =
         [few] { $quantity } priljubljene
        *[other] { $quantity } priljubljenih
     }
+
+## The import process identifies extensions installed in other supported
+## browsers and installs the corresponding (matching) extensions compatible
+## with Firefox, if available.
+
+# Shown in the migration wizard after importing all matched extensions
+# from supported browsers.
+#
+# Variables:
+#   $quantity (Number): the number of successfully imported extensions
+migration-wizard-progress-success-extensions =
+    { $quantity ->
+        [one] { $quantity } razširitev
+        [two] { $quantity } razširitvi
+        [few] { $quantity } razširitve
+       *[other] { $quantity } razširitev
+    }
+# Shown in the migration wizard after importing a partial amount of
+# matched extensions from supported browsers.
+#
+# Variables:
+#   $matched (Number): the number of matched imported extensions
+#   $quantity (Number): the number of total extensions found during import
+migration-wizard-progress-partial-success-extensions = { $matched } od { $quantity } razširitev
+migration-wizard-progress-extensions-support-link = Kako { -brand-product-name } odkriva ujemajoče se razširitve
+# Shown in the migration wizard if there are no matched extensions
+# on import from supported browsers.
+migration-wizard-progress-no-matched-extensions = Ni ujemajočih se razširitev
+migration-wizard-progress-extensions-addons-link = Oglejte si razširitve za { -brand-short-name }
+
+##
+
 # Shown in the migration wizard after importing passwords from another
 # browser has completed.
 #
@@ -234,3 +273,5 @@ migration-wizard-progress-success-payment-methods =
        *[other] { $quantity } načinov plačil
     }
 migration-wizard-safari-permissions-sub-header = Za uvoz zaznamkov in zgodovine iz brskalnika Safari:
+migration-wizard-safari-instructions-continue = Izberite "Nadaljuj"
+migration-wizard-safari-instructions-folder = Na seznamu izberite mapo Safari in nato “Odpri”

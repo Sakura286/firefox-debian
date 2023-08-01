@@ -32,8 +32,16 @@ about-logging-with-profiler-stacks-checkbox = Включить трассиро�
 
 about-logging-preset-networking-label = Сеть
 about-logging-preset-networking-description = Модули журнала для диагностики проблем с сетью
+about-logging-preset-networking-cookie-label = Куки
+about-logging-preset-networking-cookie-description = Модули журнала для диагностики проблем с куками
+about-logging-preset-networking-websocket-label = WebSockets
+about-logging-preset-networking-websocket-description = Модули журнала для диагностики проблем WebSocket
+about-logging-preset-networking-http3-label = HTTP/3
+about-logging-preset-networking-http3-description = Модули журнала для диагностики проблем с HTTP/3 и QUIC
 about-logging-preset-media-playback-label = Воспроизведение медиа
 about-logging-preset-media-playback-description = Модули журнала для диагностики проблем с воспроизведением мультимедиа (не проблем с видеоконференциями)
+about-logging-preset-webrtc-label = WebRTC
+about-logging-preset-webrtc-description = Модули журнала для диагностики вызовов WebRTC
 about-logging-preset-custom-label = Персональная
 about-logging-preset-custom-description = Вручную выбранные модули журнала
 # Error handling

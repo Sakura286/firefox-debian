@@ -1,6 +1,3 @@
-fixes/Bug-1841197-Undefine-the-mips-builtin-macro-on-mips-.patch
-fixes/Bug-1840931-More-properly-handle-files-4GB-in-elfhac.patch
-fixes/Bug-1842933-Use-NEON_FLAGS-instead-of-VPX_ASFLAGS-fo.patch
 debian-hacks/Avoid-wrong-sessionstore-data-to-keep-windows-out-of.patch
 debian-hacks/Add-another-preferences-directory-for-applications-p.patch
 debian-hacks/Add-a-2-minutes-timeout-on-xpcshell-tests.patch
@@ -9,7 +6,6 @@ debian-hacks/Don-t-build-image-gtests.patch
 debian-hacks/Use-the-Mozilla-Location-Service-key-when-the-Google.patch
 debian-hacks/Avoid-using-vmrs-vmsr-on-armel.patch
 debian-hacks/Fix-math_private.h-for-i386-FTBFS.patch
-debian-hacks/Work-around-bz-1775202-to-fix-FTBFS-on-ppc64el.patch
 debian-hacks/Allow-to-override-rust-LTO-flag.patch
 debian-hacks/Remove-workaround-for-old-libstdc-problem-which-now-.patch
 debian-hacks/Relax-nodejs-minimum-version.patch

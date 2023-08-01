@@ -28,11 +28,13 @@ cfr-doorhanger-extension-author = per { $name }
 # This is a notification displayed in the address bar.
 # When clicked it opens a panel with a message for the user.
 cfr-doorhanger-extension-notification = Recomandacions
+# .a11y-announcement is extracted in JS and announced via A11y.announce.
 cfr-doorhanger-extension-notification2 = Recomandacions
     .tooltiptext = Extensions recomandadas
     .a11y-announcement = Recomendacions d’extensions disponiblas
 # This is a notification displayed in the address bar.
 # When clicked it opens a panel with a message for the user.
+# .a11y-announcement is extracted in JS and announced via A11y.announce.
 cfr-doorhanger-feature-notification = Recomandacions
     .tooltiptext = Foncion de recomandacions
     .a11y-announcement = Foncion de recomandacions disponibla
@@ -106,28 +108,12 @@ cfr-doorhanger-doh-primary-button-2 = OK
 cfr-doorhanger-doh-secondary-button = Desactivar
     .accesskey = D
 
-## Fission Experiment Message
-
-cfr-doorhanger-fission-body-approved = Vòstra vida privada es importanta. Ara { -brand-short-name } estrema, o embarra dins un nauc de sabla, los sites web entre eles, çò que fa venir mai dificil als piratas los senhals, numèros de carta de crèdit e d’autras informacions sensiblas.
-cfr-doorhanger-fission-header = Isolacion de site
-cfr-doorhanger-fission-primary-button = Òc, plan comprés
-    .accesskey = p
-cfr-doorhanger-fission-secondary-button = Ne saber mai
-    .accesskey = N
-
 ## Full Video Support CFR message
 
 cfr-doorhanger-video-support-body = Las vidèos d’aqueste site poirián se legir amb dificultat amb aquesta version de { -brand-short-name }. Per una presa en carga complèta, actualizatz { -brand-short-name } ara.
 cfr-doorhanger-video-support-header = Actualizatz { -brand-short-name } per legir la vidèo
 cfr-doorhanger-video-support-primary-button = Actualizar ara
     .accesskey = A
-
-## Spotlight modal shared strings
-
-spotlight-learn-more-collapsed = Ne saber mai
-    .title = Espandir per ne saber mai tocant aquesta foncionalitat
-spotlight-learn-more-expanded = Ne saber mai
-    .title = Tampar
 
 ## VPN promotion dialog for public Wi-Fi users
 ##
@@ -142,20 +128,6 @@ spotlight-public-wifi-vpn-primary-button = Demoratz privat amb { -mozilla-vpn-br
     .accesskey = D
 spotlight-public-wifi-vpn-link = Pas ara
     .accesskey = a
-
-## Total Cookie Protection Rollout
-
-# "Test pilot" is used as a verb. Possible alternatives: "Be the first to try",
-# "Join an early experiment". This header text can be explicitly wrapped.
-spotlight-total-cookie-protection-header =
-    Ensajatz abans lo monde
-    la melhora experiéncia de confidencialitat jamai concebuda
-spotlight-total-cookie-protection-body = La proteccion totala contra los cookies empacha los traçadors d’utilizar de cookies per vos pistar pel Web.
-# "Early access" for this feature rollout means it's a "feature preview" or
-# "soft launch" as not everybody will get it yet.
-spotlight-total-cookie-protection-expanded = { -brand-short-name } crèa una barrièra a l’entorn dels cookies, per los limitar al site ont vos trobatz per dire que los traçadors pòscan pas vos pistar. En participant d’un biais anticipat, contribuissètz a optimizar aquesta foncionalitat per que poscam téner de bastir un melhor Web per tot lo monde.
-spotlight-total-cookie-protection-primary-button = Activar la proteccion totala contra los cookies
-spotlight-total-cookie-protection-secondary-button = Pas ara
 
 ## Emotive Continuous Onboarding
 
@@ -262,5 +234,6 @@ fxa-sync-cfr-secondary = Lo me remembrar mai tard
 ## Device Migration FxA Spotlight
 
 device-migration-fxa-spotlight-header = Utilizatz un aparelh mai ancian ?
+device-migration-fxa-spotlight-body = Salvagardatz vòstras donadas per vos assegurar de pèrdre pas d’informacions importantas coma los marcapaginas o los senhals, mai que mai se cambiatz d’aparelh.
 device-migration-fxa-spotlight-primary-button = Cossí salvagardar las donadas
 device-migration-fxa-spotlight-link = Lo me remembrar mai tard

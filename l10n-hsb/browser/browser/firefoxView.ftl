@@ -59,6 +59,7 @@ firefoxview-closed-tabs-title = Njedawno začinjene
 firefoxview-closed-tabs-description2 = Wočińće strony znowa, kotrež sće w tutym woknje začinił.
 firefoxview-closed-tabs-placeholder-header = Žane runje začinjene rajtarki
 firefoxview-closed-tabs-placeholder-body = Hdyž w tutym woknje rajtark začinjeće, móžeće jón wottud wuwołać.
+firefoxview-closed-tabs-placeholder-body2 = Hdyž rajtark začinjeće, móžeće jón wottud wuwołać.
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 firefoxview-closed-tabs-dismiss-tab =
@@ -82,6 +83,8 @@ firefoxview-collapse-button-show =
 firefoxview-collapse-button-hide =
     .title = Lisćinu schować
 firefoxview-overview-nav = Njedawno wopytane
+    .title = Njedawno wopytane
+firefoxview-overview-header = Njedawno wopytane
     .title = Njedawno wopytane
 
 ## History in this context refers to browser history
@@ -124,3 +127,18 @@ firefoxview-opentabs-focus-tab =
     .title = K tutomu rajtarkej přeńć
 firefoxview-show-more = Wjace pokazać
 firefoxview-show-less = Mjenje pokazać
+firefoxview-sort-history-by-date-label = Po datumje sortěrować
+firefoxview-sort-history-by-site-label = Po sydle sortěrować
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-history-date-today = Dźensa – { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-yesterday = Wčera – { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+##
+
+firefoxview-show-all-history = Wšu historiju pokazać
+firefoxview-view-more-browsing-history = Dalšu přehladowansku historiju pokazać

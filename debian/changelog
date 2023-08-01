@@ -1,3 +1,35 @@
+firefox (116.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2023-29, also known as:
+    CVE-2023-4045, CVE-2023-4046, CVE-2023-4047, CVE-2023-4048,
+    CVE-2023-4049, CVE-2023-4050, CVE-2023-4051, CVE-2023-4053,
+    CVE-2023-4055, CVE-2023-4056, CVE-2023-4057, CVE-2023-4058.
+
+  * debian/control*: Bump nss and rustc build dependencies.
+  * debian/rules: Work around
+    https://sourceware.org/bugzilla/show_bug.cgi?id=30566.
+
+  * security/nss/lib/freebl/unix_rand.c,
+    security/nss/cmd/shlibsign/shlibsign.c: Unapply changes for Hurd, as
+    there is no rustc there.
+  * Cargo.lock, python/mozboot/mozboot/util.py,
+    servo/components/selectors/context.rs,
+    servo/components/selectors/parser.rs,
+    servo/components/style/gecko/selector_parser.rs,
+    servo/components/style/properties/gecko.mako.rs,
+    servo/components/style/style_resolver.rs,
+    servo/components/style/stylesheets/container_rule.rs,
+    servo/components/style/stylist.rs,
+    third_party/rust/cstr/.cargo-checksum.json,
+    third_party/rust/cstr/Cargo.toml,
+    third_party/rust/cstr/README.md,
+    third_party/rust/cstr/src/lib.rs: Undo changes to rupport rust version
+    1.63. It's getting harder to pretend 1.66 is not required for real now.
+  * build/moz.configure/rust.configure: Relax cargo version requirement.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 02 Aug 2023 08:49:23 +0900
+
 firefox (115.0.2-1) unstable; urgency=medium
 
   * New upstream release.

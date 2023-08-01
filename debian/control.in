@@ -41,10 +41,10 @@ Build-Depends: autotools-dev,
                libasound2-dev,
                yasm,
                nasm (>= 2.14) [amd64 i386],
-%if DIST == bullseye || DIST == buster
-               rustc-mozilla (>= 1.63),
+%if DIST == bookworm || DIST == bullseye || DIST == buster
+               rustc-mozilla (>= 1.66),
 %else
-               rustc (>= 1.63),
+               rustc (>= 1.66),
 %endif
 %if DIST == bullseye || DIST == buster
                cargo-mozilla (>= 0.66),

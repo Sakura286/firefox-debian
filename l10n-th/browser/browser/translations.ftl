@@ -29,6 +29,8 @@ translations-panel-displayname-beta =
 translations-panel-settings-manage-languages =
     .label = จัดการภาษา
 translations-panel-settings-about = เกี่ยวกับการแปลใน { -brand-shorter-name }
+translations-panel-settings-about2 =
+    .label = เกี่ยวกับการแปลใน { -brand-shorter-name }
 # Text displayed for the option to always translate a given language
 # Variables:
 #   $language (string) - The localized display name of the detected language
@@ -57,6 +59,7 @@ translations-panel-translate-button-loading =
     .label = โปรดรอ…
 translations-panel-translate-cancel =
     .label = ยกเลิก
+translations-panel-learn-more-link = เรียนรู้เพิ่มเติม
 translations-panel-error-translating = เกิดปัญหาในการแปล โปรดลองอีกครั้ง
 translations-panel-error-load-languages = ไม่สามารถโหลดภาษา
 translations-panel-error-load-languages-hint = ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตของคุณแล้วลองอีกครั้ง
@@ -118,6 +121,17 @@ translations-manage-language-delete-button =
     .accesskey = ล
 translations-manage-error-download = เกิดปัญหาในการดาวน์โหลดไฟล์ภาษา โปรดลองอีกครั้ง
 translations-manage-error-delete = เกิดข้อผิดพลาดในการลบไฟล์ภาษา โปรดลองอีกครั้ง
+translations-manage-install-description = ติดตั้งภาษาสำหรับการแปลแบบออฟไลน์
+translations-manage-language-install-button =
+    .label = ติดตั้ง
+translations-manage-language-install-all-button =
+    .label = ติดตั้งทั้งหมด
+    .accesskey = I
+translations-manage-language-remove-button =
+    .label = ลบ
+translations-manage-language-remove-all-button =
+    .label = เอาออกทั้งหมด
+    .accesskey = e
 translations-manage-error-list = ไม่สามารถรับรายชื่อภาษาที่ใช้ได้สำหรับการแปล เรียกหน้านี้ใหม่เพื่อลองอีกครั้ง
 translations-settings-title =
     .title = การตั้งค่าการแปล

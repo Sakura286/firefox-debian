@@ -219,6 +219,9 @@ menu-history-undo-menu =
     .label = Itxitako azken fitxak
 menu-history-undo-window-menu =
     .label = Itxitako azken leihoak
+# "Search" is a verb, as in "Search in History"
+menu-history-search =
+    .label = Bilatu historia
 
 ## Bookmarks Menu
 
@@ -327,6 +330,9 @@ menu-help-enter-troubleshoot-mode2 =
 menu-help-exit-troubleshoot-mode =
     .label = Desaktibatu arazoak konpontzeko modua
     .accesskey = s
+menu-help-switch-device =
+    .label = Gailu berri batera aldatzea
+    .accesskey = d
 # Label of the Help menu item. Either this or
 # menu-help-notdeceptive is shown.
 menu-help-report-deceptive-site =

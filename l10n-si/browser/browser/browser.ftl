@@ -92,7 +92,7 @@ urlbar-web-rtc-share-devices-notification-anchor =
 # "Speakers" is used in a general sense that might include headphones or
 # another audio output connection.
 urlbar-web-rtc-share-speaker-notification-anchor =
-    .tooltiptext = අඩවිය සමඟ අන් විකාශක බෙදාගැනීම කළමනාකරණය
+    .tooltiptext = අඩවිය සමඟ වෙනත් විකාශක බෙදාගැනීම කළමනාකරණය
 urlbar-autoplay-notification-anchor =
     .tooltiptext = ස්වයං වාදන මඬල අරින්න
 urlbar-persistent-storage-notification-anchor =
@@ -361,7 +361,7 @@ identity-https-only-info-no-upgrade = HTTP වෙතින් සම්බන්
 identity-permissions-storage-access-header = හරස් අඩවි දත්තකඩ
 identity-permissions-storage-access-hint = ඔබ මෙම අඩවියේ සිටින විට මෙම පාර්ශ්ව සඳහා හරස්-අඩවි දත්තකඩ සහ අඩවි දත්ත භාවිතා කළ හැකිය.
 identity-permissions-storage-access-learn-more = තව දැනගන්න
-identity-permissions-reload-hint = වෙනස්කම් යෙදීමට පිටුව යළි පූරණය කිරීමට සිදු වනු ඇත.
+identity-permissions-reload-hint = වෙනස්කම් යෙදීමට පිටුව නැවත පූරණය කිරීමට සිදු වනු ඇත.
 identity-clear-site-data =
     .label = දත්තකඩ හා අඩවි දත්ත මකන්න…
 identity-connection-not-secure-security-view = ඔබ මෙම අඩවියට ආරක්‍ෂිතව සම්බන්ධ වී නැත.
@@ -482,7 +482,7 @@ urlbar-placeholder =
 #  $name (String): the name of a search engine that searches the entire Web
 #  (e.g. Google).
 urlbar-placeholder-search-mode-web-2 =
-    .placeholder = වියමනහි සොයන්න
+    .placeholder = සොයන්න
     .aria-label = { $name } සමඟ සොයන්න
 # This placeholder is used in search mode with search engines that search a
 # specific site (e.g., Amazon).
@@ -844,7 +844,7 @@ tabs-toolbar-list-all-tabs =
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
-restore-session-startup-suggestion-message = <strong>කලින් පටිත්ත අරින්නද?</strong> ඉතිහාසය යටතේ, { -brand-short-name } යෙදුමේ <img data-l10n-name="icon"/> වට්ටෝරුව වෙතින් ඔබගේ කලින් වාරය ප්‍රත්‍යර්පණය කළ හැකිය.
+restore-session-startup-suggestion-message = <strong>කලින් පටිත්ත අරින්නද?</strong> ඉතිහාසය යටතේ, { -brand-short-name } යෙදුමේ <img data-l10n-name="icon"/> වට්ටෝරුව හරහා ඔබගේ කලින් වාරය ප්‍රත්‍යර්පණය කිරීමට හැකිය.
 restore-session-startup-suggestion-button = කෙසේදැයි පෙන්වන්න
 
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)

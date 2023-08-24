@@ -18,6 +18,10 @@ support-addons-type = Typ
 support-addons-enabled = Povolené
 support-addons-version = Verzia
 support-addons-id = ID
+legacy-user-stylesheets-title = Staré šablóny so štýlmi používateľa
+legacy-user-stylesheets-enabled = Aktívne
+legacy-user-stylesheets-stylesheet-types = Šablóny so štýlmi
+legacy-user-stylesheets-no-stylesheets-found = Nenašli sa žiadne šablóny so štýlmi
 security-software-title = Bezpečnostný softvér
 security-software-type = Typ
 security-software-name = Názov
@@ -77,6 +81,7 @@ app-basics-key-mozilla = Kľúč Mozilla Location Service
 app-basics-safe-mode = Núdzový režim
 app-basics-memory-size = Veľkosť pamäte (RAM)
 app-basics-disk-available = Dostupné miesto na disku
+app-basics-pointing-devices = Polohovacie zariadenia
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
@@ -405,3 +410,10 @@ support-remote-experiments-see-about-studies = Ďalšie informácie nájdete na 
 support-remote-features-title = Vzdialené funkcie
 support-remote-features-name = Názov
 support-remote-features-status = Stav
+
+## Pointing devices
+
+pointing-device-mouse = Myš
+pointing-device-touchscreen = Dotyková obrazovka
+pointing-device-pen-digitizer = Dotykové pero
+pointing-device-none = Žiadne polohovacie zariadenia

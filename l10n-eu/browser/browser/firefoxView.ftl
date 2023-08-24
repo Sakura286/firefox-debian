@@ -31,6 +31,7 @@ firefoxview-tabpickup-synctabs-header = Gaitu fitxen sinkronizazioa
 firefoxview-tabpickup-synctabs-description = Baimendu { -brand-short-name }(r)i gailuen artean fitxak partekatzea.
 firefoxview-tabpickup-synctabs-learn-how = Ikasi nola
 firefoxview-tabpickup-synctabs-primarybutton = Sinkronizatu irekitako fitxak
+firefoxview-syncedtabs-synctabs-header = Eguneratu zure sinkronizazio-ezarpenak
 firefoxview-tabpickup-fxa-admin-disabled-header = Zure erakundeak sinkronizazioa desgaitu du
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name }(e)k ezin ditu gailuen arteko fitxak sinkronizatu zure administratzaileak sinkronizazioa desgaitu duelako.
 firefoxview-tabpickup-network-offline-header = Egiaztatu zure Interneterako konexioa
@@ -46,6 +47,7 @@ firefoxview-tabpickup-password-locked-header = Fitxak ikusteko, idatzi zure pasa
 firefoxview-tabpickup-password-locked-description = Zure fitxak eskura izateko,  { -brand-short-name }(e)n pasahitz nagusia idatzi behar duzu.
 firefoxview-tabpickup-password-locked-link = Argibide gehiago
 firefoxview-tabpickup-password-locked-primarybutton = Idatzi pasahitz nagusia
+firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">Argibide gehiago</a>
 firefoxview-tabpickup-signed-out-header = Hasi saioa birkonektatzeko
 firefoxview-tabpickup-signed-out-description = Berriro konektatu eta zure fitxak hartzeko, hasi saioa zure { -fxaccount-brand-name }(e)n.
 firefoxview-tabpickup-signed-out-primarybutton = Hasi saioa
@@ -81,12 +83,18 @@ firefoxview-collapse-button-show =
     .title = Erakutsi zerrenda
 firefoxview-collapse-button-hide =
     .title = Ezkutatu zerrenda
+firefoxview-overview-nav = Azken historia
+    .title = Azken historia
+firefoxview-overview-header = Azken historia
+    .title = Azken historia
 
 ## History in this context refers to browser history
 
 firefoxview-history-nav = Historia
     .title = Historia
 firefoxview-history-header = Historia
+firefoxview-history-context-delete = Ezabatu historiatik
+    .accesskey = z
 
 ## Open Tabs in this context refers to all open tabs in the browser
 
@@ -108,7 +116,7 @@ firefoxview-synced-tabs-header = Beste gailuetako fitxak
 
 ##
 
-# Used for a link in collapsible cards, in the 'Recent browsing' page of Firefox View
+# Used for a link in collapsible cards, in the ’Recent browsing’ page of Firefox View
 firefoxview-view-all-link = Ikusi dena
 # Variables:
 #   $winID (Number) - The index of the owner window for this set of tabs
@@ -132,7 +140,44 @@ firefoxview-history-date-today = Gaur - { DATETIME($date, dateStyle: "full") }
 firefoxview-history-date-yesterday = Atzo - { DATETIME($date, dateStyle: "full") }
 firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
 firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+firefoxview-history-site-localhost = (fitxategi lokalak)
 
 ##
 
 firefoxview-show-all-history = Erakutsi historia guztia
+firefoxview-view-more-browsing-history = Ikusi nabigatze-historia gehiago
+
+## Message displayed in Firefox View when the user has no history data
+
+firefoxview-history-empty-header = Itzuli zeuden tokira
+firefoxview-history-empty-description = Nabigatu ahala, bisitatzen dituzun orrian hemen zerrendatuko dira.
+
+##
+
+# Button text for choosing a browser within the ’Import history from another browser’ banner
+firefoxview-choose-browser-button = Aukeratu nabigatzailea
+    .title = Aukeratu nabigatzailea
+
+## Message displayed in Firefox View when the user has chosen to never remember History
+
+firefoxview-dont-remember-history-empty-header = Erakusteko ezer ez
+
+##
+
+# This label is read by screen readers when focusing the close button for the "Import history from another browser" banner in Firefox View
+firefoxview-import-history-close-button =
+    .aria-label = Itxi
+    .title = Itxi
+
+## Text displayed in a dismissable banner to import bookmarks/history from another browser
+
+firefoxview-import-history-header = Inportatu historia beste nabigatzaile batetik
+
+## Message displayed in Firefox View when the user has no recently closed tabs data
+
+
+##
+

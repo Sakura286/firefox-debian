@@ -2,10 +2,10 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-do-not-track-description = ඔබව ලුහුබැඳීමට අකමැති බව ලුහු නොබඳින්න සංඥාවකින් අඩවි වෙත දන්වන්න
+do-not-track-description = ඔබව ලුහුබඳිනවාට අකමැති බව ලුහු නොබඳින්න සංඥාවකින් අඩවි වෙත දන්වන්න
 do-not-track-learn-more = තව දැනගන්න
 do-not-track-option-default-content-blocking-known =
-    .label = දන්නා ලුහුබැඳීම් අවහිරයට { -brand-short-name } සකසා ඇති විට පමණි
+    .label = දන්නා ලුහුබැඳීම් බාධනයට { -brand-short-name } සකසා ඇති විට පමණි
 do-not-track-option-always =
     .label = සැමවිට
 settings-page-title = සැකසුම්
@@ -133,7 +133,7 @@ open-new-link-as-tabs =
     .label = නව කවුළුවල වෙනුවට පටිති තුළ සබැඳි අරින්න
     .accesskey = w
 confirm-on-close-multiple-tabs =
-    .label = පටිති කිහිපයක් වැසීමට පෙර තහවුරුව
+    .label = පටිති කිහිපයක් වැසීමට පෙර තහවුරු කරන්න
     .accesskey = m
 # This string is used for the confirm before quitting preference.
 # Variables:
@@ -159,7 +159,7 @@ browser-containers-learn-more = තව දැනගන්න
 browser-containers-settings =
     .label = සැකසුම්…
     .accesskey = i
-containers-disable-alert-title = සියළු පටිති අඩංගු වසන්නද?
+containers-disable-alert-title = සියළුම පටිති අඩංගු වසන්නද?
 
 ## Variables:
 ##   $tabCount (number) - Number of tabs
@@ -363,12 +363,12 @@ applications-use-os-default-label =
 
 ##
 
-applications-handle-new-file-types-description = { -brand-short-name } අන් ගොනු සමඟ කුමක් කළ යුතුද?
+applications-handle-new-file-types-description = { -brand-short-name } අනකුත් ගොනු සමඟ කුමක් කළ යුතුද?
 applications-save-for-new-types =
     .label = ගොනු සුරකින්න
     .accesskey = S
 applications-ask-before-handling =
-    .label = ගොනු විවෘත හෝ සුරැකීමට දැයි අසන්න
+    .label = ගොනු අරින්න හෝ සුරකින්න දැයි අසන්න
     .accesskey = A
 drm-content-header = සංඛ්‍යාංක හිමිකම් කළමනාකරණ (DRM) අන්තර්ගතය
 play-drm-content =
@@ -455,6 +455,9 @@ browsing-use-onscreen-keyboard =
 browsing-use-cursor-navigation =
     .label = සැමවිට පිටුව තුළ සැරිසැරීමට ඊතල යතුරු භාවිතා කරන්න
     .accesskey = c
+browsing-use-full-keyboard-navigation =
+    .label = ආකෘතිපත්‍ර පාලන සහ සබැඳි අතර මාරු වීමට පටිත්ත යතුර යොදා ගන්න
+    .accesskey = t
 browsing-search-on-start-typing =
     .label = ඔබ ලිවීමට පටන් ගත් විට පෙළ සඳහා සොයන්න
     .accesskey = x
@@ -578,13 +581,13 @@ search-bar-hidden =
 search-bar-shown =
     .label = සෙවුම් තීරය මෙවලම් තීරයට යොදන්න
 search-engine-default-header = පෙරනිමි සෙවුම් එළවුම
-search-engine-default-desc-2 = ලිපින තීරුවේ සහ සෙවුම් තීරුවේ ඇති ඔබගේ පෙරනිමි සෙවුම් යන්ත්‍රය මෙයයි. ඔබට එය ඕනෑම විටෙක මාරු කළ හැකිය.
+search-engine-default-desc-2 = ලිපින තීරුවේ සහ සෙවුම් තීරුවේ තිබෙන ඔබගේ පෙරනිමි සෙවුම් යන්ත්‍රය මෙයයි. ඔබට එය ඕනෑම විටෙක මාරු කිරීමට හැකිය.
 search-engine-default-private-desc-2 = පෞද්. කවුළු සඳහා පමණක් වෙනස් පෙරනිමි සෙවුම් යන්ත්‍රයක් තෝරන්න
 search-separate-default-engine =
     .label = පෞද්. කවුළුවල මෙම සෙවුම් යන්ත්‍රය භාවිතා කරන්න
     .accesskey = U
 search-suggestions-header = සෙවුම් යෝජනා
-search-suggestions-desc = සෙවුම් යන්ත්‍රවලින් යෝජනා දිස්වන ආකාරය තෝරන්න.
+search-suggestions-desc = සෙවුම් යන්ත්‍ර වලින් යෝජනා දිස්වන ආකාරය තෝරන්න.
 search-suggestions-option =
     .label = සෙවුම් යෝජනා ලබාදෙන්න
     .accesskey = s
@@ -602,7 +605,7 @@ search-show-search-term-option =
 # "ahead" refers to location (appearing most proximate to), not time
 # (appearing before).
 search-show-suggestions-above-history-option =
-    .label = පිරික්සුම් ඉතිහාසයට පෙර සෙවුම් යෝජනා ලිපින තීරු ප්‍රතිඵලවල පෙන්වන්න
+    .label = ලිපින තීරුවේ ප්‍රතිඵලවල පිරික්සුම් ඉතිහාසයට පෙර සෙවුම් යෝජනා පෙන්වන්න
 search-show-suggestions-private-windows =
     .label = පෞද්. කවුළුවල සෙවුම් යෝජනා පෙන්වන්න
 suggestions-addressbar-settings-generic2 = අන් ලිපින තීරු යෝජනා සඳහා සැකසුම් වෙනස් කරන්න
@@ -713,6 +716,7 @@ prefs-syncing-button =
 
 ## The list of things currently syncing.
 
+sync-syncing-across-devices-heading = ඔබගේ සම්බන්ධිත උපාංග සියල්ල අතර මෙම අථක සමමුහූර්ත වේ:
 sync-currently-syncing-bookmarks = පොත්යොමු
 sync-currently-syncing-history = ඉතිහාසය
 sync-currently-syncing-tabs = පටිති අරිින්න
@@ -734,6 +738,7 @@ sync-choose-what-to-sync-dialog3 =
     .buttonaccesskeyaccept = S
     .buttonlabelextra2 = විසන්ධි…
     .buttonaccesskeyextra2 = D
+sync-choose-dialog-subtitle = සමමුහූර්ත අථක ලේඛනයේ වෙනස්කම් ඔබගේ සම්බන්ධිත උපාංග සියල්ලට බලපායි.
 sync-engine-bookmarks =
     .label = පොත්යොමු
     .accesskey = m
@@ -877,8 +882,8 @@ history-remember-option-never =
     .label = ඉතිහාසය තබා නොගන්න
 history-remember-option-custom =
     .label = ඉතිහාසය සඳහා අභිරුචි සැකසුම්
-history-remember-description = { -brand-short-name } ඔබගේ පිරික්සුම්, බාගැනීම්, ආකෘති හා සෙවුම් ඉතිහාසය මතක තබා ගනී.
-history-dontremember-description = { -brand-short-name } පෞද්ගලික පිරික්සුම් සැකසුම් එළෙසම යොදා ගැනෙයි, වියමනෙහි පිරික්සන විට කිසිදු ඉතිහාසයක් මතක තබා නොගනී.
+history-remember-description = { -brand-short-name } ඔබගේ පිරික්සුම්, බාගැනීම්, ආකෘති හා සෙවුම් ඉතිහාසය මතක තබා ගනියි.
+history-dontremember-description = { -brand-short-name } පෞද්ගලික පිරික්සුම් සැකසුම් එළෙසම යොදා ගැනෙයි, වියමනෙහි පිරික්සන විට කිසිදු ඉතිහාසයක් මතක තබා නොගනියි.
 history-private-browsing-permanent =
     .label = සැමවිට පෞද්. පිරික්සුම භාවිතා කරන්න
     .accesskey = p
@@ -910,6 +915,7 @@ sitedata-learn-more = තව දැනගන්න
 sitedata-delete-on-close =
     .label = { -brand-short-name } වසා දැමූ විට දත්තකඩ හා අඩවි දත්ත මකන්න
     .accesskey = c
+sitedata-delete-on-close-private-browsing = ස්ථිර පෞද්ගලික පිරික්සීමේ ප්‍රකාරයේ දී, { -brand-short-name } වසන විට දත්තකඩ සහ අඩවි දත්ත සෑම විටම හිස් කෙරේ.
 sitedata-allow-cookies-option =
     .label = දත්තකඩ හා අඩවි දත්ත පිළිගන්න
     .accesskey = A
@@ -925,9 +931,11 @@ sitedata-option-block-cross-site-trackers =
 sitedata-option-block-cross-site-tracking-cookies =
     .label = හරස්-අඩවි ලුහුබඳින දත්තකඩ
 sitedata-option-block-cross-site-cookies =
-    .label = හරස්-අඩවි ලුහුබඳින දත්තකඩ, හා අන් හරස්-අඩවි දත්තකඩ හුදකලාව
+    .label = හරස්-අඩවි ලුහුබඳින දත්තකඩ හා වෙනත් හරස්-අඩවි දත්තකඩ හුදකලාව
 sitedata-option-block-unvisited =
     .label = නොගිය වියමන අඩවිවල දත්තකඩ
+sitedata-option-block-all-cross-site-cookies =
+    .label = සියළු හරස් අඩවි දත්තකඩ (අඩවි කැඩීමට හේතු වේ)
 sitedata-option-block-all =
     .label = සියළු දත්තකඩ (අඩවි කැඩීමට හේතු වේ)
 sitedata-clear =
@@ -980,7 +988,7 @@ addressbar-quickactions-learn-more = තව දැනගන්න
 ## Privacy Section - Content Blocking
 
 content-blocking-enhanced-tracking-protection = දියුණුකළ ලුහුබැඳීමේ රැකවරණය
-content-blocking-section-top-level-description = ලුහුබැඳීම් මගින් ඔබගේ මාර්ගගත පිරික්සුම් පුරුදු සහ රුචිකත්ව පිළිබඳව තොරතුරු රැස් කරයි. { -brand-short-name } මෙවැනි ලුහුබැඳීම් බොහොමයක් සහ අනෙකුත් අනිෂ්ට අත්පත් අවහිර කරයි.
+content-blocking-section-top-level-description = ලුහුබැඳීම් මගින් ඔබගේ මාර්ගගත පිරික්සුම් පුරුදු සහ රුචිකත්‍ව පිළිබඳව තොරතුරු රැස් කරයි. { -brand-short-name } මෙවැනි ලුහුබැඳීම් බොහොමයක් සහ අනෙකුත් අනිෂ්ට අත්පත් අවහිර කරයි.
 content-blocking-learn-more = තව දැනගන්න
 
 ## These strings are used to define the different levels of
@@ -1004,25 +1012,25 @@ content-blocking-etp-strict-desc = ප්‍රබල රැකවරණයක�
 content-blocking-etp-custom-desc = අවහිර කළ යුතු ලුහුබැඳීම් හා අත්පත් තෝරන්න.
 content-blocking-etp-blocking-desc = { -brand-short-name } පහත දෑ අවහිර කරයි:
 content-blocking-private-windows = පෞද්. කවුළුවල ලුහුබැඳීමේ අන්තර්ගත
-content-blocking-cross-site-cookies-in-all-windows2 = සියළු කවුළුවල හරස්-අඩවි දත්තකඩ
+content-blocking-cross-site-cookies-in-all-windows2 = සියළුම කවුළුවල හරස්-අඩවි දත්තකඩ
 content-blocking-cross-site-tracking-cookies = හරස්-අඩවි ලුහුබඳින දත්තකඩ
-content-blocking-all-cross-site-cookies-private-windows = සියළු පෞද්. කවුළුවල හරස්-අඩවි දත්තකඩ
+content-blocking-all-cross-site-cookies-private-windows = සියළුම පෞද්. කවුළුවල හරස්-අඩවි දත්තකඩ
 content-blocking-cross-site-tracking-cookies-plus-isolate = හරස්-අඩවි ලුහුබඳින දත්තකඩ, හා ඉතිරි දත්තකඩ හුදකලාව
 content-blocking-social-media-trackers = සමාජ මාධ්‍ය ලුහුබැඳීම්
-content-blocking-all-cookies = සියළු දත්තකඩ
+content-blocking-all-cookies = සියළුම දත්තකඩ
 content-blocking-unvisited-cookies = නොගිය අඩවිවල දත්තකඩ
-content-blocking-all-windows-tracking-content = සියළු කවුළුවල ලුහුබැඳීමේ අන්තර්ගත
+content-blocking-all-windows-tracking-content = සියළුම කවුළුවල ලුහුබැඳීමේ අන්තර්ගත
 content-blocking-all-cross-site-cookies = සියළු හරස් අඩවි දත්තකඩ
 content-blocking-fingerprinters = ඇඟිලි සටහන්
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 
 # "Contains" here means "isolates", "limits".
-content-blocking-etp-standard-tcp-rollout-description = පූර්ණ දත්තකඩ රැකවරණය ඔබ සිටින අඩවියෙහි දත්තකඩ හුදකලා කරන බැවින් ලුහුබඳින්නන්ට අඩවි අතරින් ඔබව හඹා යාමට ඒවා භාවිතා කළ නොහැකිය.
+content-blocking-etp-standard-tcp-rollout-description = පූර්ණ දත්තකඩ රැකවරණය ඔබ සිටින අඩවියෙහි දත්තකඩ හුදකලා කරන බැවින් ලුහුබඳින්නන්ට අඩවි අතරින් ඔබව හඹා ඒමට භාවිතා කිරීමට නොහැකිය.
 content-blocking-etp-standard-tcp-rollout-learn-more = තව දැනගන්න
 content-blocking-etp-standard-tcp-title = බලවත්ම රහස්‍යතා විශේෂාංගය වන පූර්ණ දත්තකඩ රැකවරණය ඇතුළත්ය
 content-blocking-warning-title = අවධානය!
-content-blocking-and-isolating-etp-warning-description-2 = මෙම සැකසුම ඇතැම් අඩවිවල අන්තර්ගත දර්ශනය නොවීමට හෝ හරිහැටි වැඩ නොකිරීමට හේතු විය හැකිය. එසේ පෙනෙයි නම්, එම අඩවියේ සියළුම අන්තර්ගත පූරණය කිරීම සඳහා ලුහුබැඳීමේ රැකවරණය අක්‍රිය කිරීමට සිදු වනු ඇත.
+content-blocking-and-isolating-etp-warning-description-2 = මෙම සැකසුම ඇතැම් අඩවිවල අන්තර්ගත දර්ශනය නොවීමට හෝ හරිහැටි වැඩ නොකිරීමට හේතු විය හැකිය. එසේ පෙනෙයි නම්, එම අඩවියේ සියළුම අන්තර්ගත පූරණයට ලුහුබැඳීමේ රැකවරණය අක්‍රිය කිරීමට සිදු වනු ඇත.
 content-blocking-warning-learn-how = කෙසේදැයි දැනගන්න
 content-blocking-reload-description = මෙම වෙනස්කම් යෙදීමට ඔබගේ පටිති යළි පූරණය කළ යුතුය.
 content-blocking-reload-tabs-button =
@@ -1170,23 +1178,24 @@ space-alert-over-5gb-settings-button =
     .label = සැකසුම් අරින්න
     .accesskey = O
 space-alert-over-5gb-message2 = <strong>{ -brand-short-name } සඳහා තැටියේ ඉඩ අවසන් වෙමින් පවතී.</strong> අඩවිවල අන්තර්ගත නිසි ලෙස නොපෙන්වනු ඇත. ඔබට සැකසුම් > පෞද්ගලිකත්‍වය සහ ආරක්‍ෂාව > දත්තකඩ සහ අඩවි දත්ත හරහා ගබඩා වී තිබෙන දත්ත මැකීමට හැකිය.
+space-alert-under-5gb-message2 = <strong>{ -brand-short-name } සඳහා තැටියේ ඉඩ අවසන් වෙමින් පවතී.</strong> අඩවිවල අන්තර්ගතය හරිහැටි නොපෙන්වනු ඇත. වඩාත් හොඳින් පිරික්සීමට ඔබගේ තැටිය ප්‍රශස්තකරණයට “තව දැනගන්න” වෙත ගොඩවදින්න.
 
 ## Privacy Section - HTTPS-Only
 
 httpsonly-header = HTTPS-පමණි ප්‍රකාරය
-httpsonly-description = { -brand-short-name } හා ඔබ ගොඩවදින අඩවි අතර ආරක්‍ෂිත, සංකේතිත සම්බන්ධතාවයක් HTTPS මගින් සපයයි. බොහෝ අඩවි HTTPS සඳහා සහාය දක්වන අතර, HTTPS-පමණි ප්‍රකාරය සබල කර ඇත්නම්, { -brand-short-name } සියළු සම්බන්ධතා HTTPS වෙත උත්ශ්‍රේණි කරයි.
+httpsonly-description = HTTPS මගින් { -brand-short-name } හා ඔබ ගොඩවදින අඩවි අතර ආරක්‍ෂිත, සංකේතිත සම්බන්ධතාවයක්  ගොඩනගයි. බොහෝ අඩවි HTTPS සඳහා සහාය දක්වයි. HTTPS-පමණි ප්‍රකාරය සබල කර ඇත්නම්, { -brand-short-name } සියළුම සම්බන්ධතා HTTPS වෙත උත්ශ්‍රේණි කරයි.
 httpsonly-learn-more = තව දැනගන්න
 httpsonly-radio-enabled =
-    .label = සියළු කවුළුවල HTTPS-පමණි ප්‍රකාරය සබල කරන්න
+    .label = සියළුම කවුළු වලට HTTPS-පමණි ප්‍රකාරය සබල කරන්න
 httpsonly-radio-enabled-pbm =
-    .label = පෞද්. කවුළුවල පමණක් HTTPS-පමණි ප්‍රකාරය
+    .label = පෞද්. කවුළු වලට පමණක් HTTPS-පමණි ප්‍රකාරය
 httpsonly-radio-disabled =
     .label = HTTPS-පමණි ප්‍රකාරය සබල නොකරන්න
 
 ## DoH Section
 
 preferences-doh-header = HTTPS හරහා ව.නා.ප.
-preferences-doh-description = HTTPS හරහා ව.නා.ප. සංකේතිත සම්බන්ධතාවයක් මඟින් වසම් නාම සඳහා ඔබගේ ඉල්ලීම් යවයි. ආරක්‍ෂිත වසම් නාම පද්ධතියක් (DNS) සාදමින් ඔබ ගොඩවැදීමට සැරසෙන අඩවි මොනවාදැයි අන් අයට බැලීමට අපහසු කරයි.
+preferences-doh-description = HTTPS හරහා ව.නා.ප. සංකේතිත සම්බන්ධතාවයක් මගින් වසම් නාම සඳහා ඔබගේ ඉල්ලීම් යවයි. එය ආරක්‍ෂිත වසම් නාම පද්ධතියක් (DNS) සාදමින් ඔබ ගොඩවැදීමට සැරසෙන අඩවි මොනවාදැයි අන් අයට බැලීමට අපහසු කරයි.
 # Variables:
 #   $status (string) - The status of the DoH connection
 preferences-doh-status = තත්‍වය: { $status }
@@ -1196,6 +1205,7 @@ preferences-doh-resolver = ප්‍රතිපාදක: { $name }
 # This is displayed instead of $name in preferences-doh-resolver
 # when the DoH URL is not a valid URL
 preferences-doh-bad-url = ඒ.ස.නි. වැරදිය
+preferences-doh-steering-status = ස්ථානීය ප්‍රතිපාදකය භාවිතා වේ
 preferences-doh-status-active = සක්‍රිය
 preferences-doh-status-disabled = අක්‍රියයි
 # Variables:
@@ -1208,20 +1218,33 @@ preferences-doh-setting-default =
     .label = පෙරනිමි රැකවරණය
     .accesskey = D
 preferences-doh-default-desc = ඔබගේ පෞද්ගලිකත්‍වය රැක දීමට ආරක්‍ෂිත ව.නා.ප. භාවිතා කළ යුතු අවස්ථා { -brand-short-name } තීරණය කරයි.
-preferences-doh-default-detailed-desc-2 = ආරක්‍ෂිත ව.නා.ප. ප්‍රතිපාදකයාගේ ගැටළුවක් තිබේ නම් ඔබගේ පෙරනිමි ව.නා.ප. පිළිවිසඳුව භාවිතා කරන්න
+preferences-doh-default-detailed-desc-1 = ආරක්‍ෂිත ව.නා.ප. තිබෙන කලාපවල භාවිතා කරයි
+preferences-doh-default-detailed-desc-2 = ආරක්‍ෂිත ව.නා.ප. ප්‍රතිපාදකයේ ගැටළුවක් තිබේ නම් ඔබගේ පෙරනිමි ව.නා.ප. පිළිවිසඳුව භාවිතා කරයි
+preferences-doh-default-detailed-desc-3 = හැකි විට, ස්ථානීය ප්‍රතිපාදකයක් භාවිතා කරයි
+preferences-doh-default-detailed-desc-4 = අ.පු.ජා. (VPN), මාපිය පාලනය, හෝ ව්‍යවසාය ප්‍රතිපත්ති ක්‍රියාත්මක විට අක්‍රිය වේ
+preferences-doh-default-detailed-desc-5 = { -brand-short-name } ආරක්‍ෂිත ව.නා.ප. භාවිතා නොකළ යුතු බව කිසියම් ජාලයක් දන්වන විට අක්‍රිය වේ
 preferences-doh-setting-enabled =
     .label = ඉහළ නැංවූ රැකවරණය
     .accesskey = I
-preferences-doh-enabled-detailed-desc-1 = ඔබ තේරූ ප්‍රතිපාදකය යොදාගන්න
-preferences-doh-enabled-detailed-desc-2 = ආරක්‍ෂිත ව.නා.ප. ප්‍රතිපාදකයේ ගැටළුවක් ඇත්නම් පමණක් පෙරනිමි ව.නා.ප. පිළිවිසඳුව භාවිතා කරන්න
+preferences-doh-enabled-desc = ඔබට ආරක්‍ෂිත ව.නා.ප. භාවිතා කළ යුතු අවස්ථා හා කැමති ප්‍රතිපාදකයක් තේරීමට හැකිය.
+preferences-doh-enabled-detailed-desc-1 = ඔබ තේරූ ප්‍රතිපාදකය භාවිතා කරයි
+preferences-doh-enabled-detailed-desc-2 = ආරක්‍ෂිත ව.නා.ප. ප්‍රතිපාදකයේ ගැටළුවක් ඇත්නම් පමණක් පෙරනිමි ව.නා.ප. පිළිවිසඳුව භාවිතා කරයි
 preferences-doh-setting-strict =
     .label = උපරිම රැකවරණය
     .accesskey = M
+preferences-doh-strict-desc = { -brand-short-name } සැමවිට ආරක්‍ෂිත ව.නා.ප. යොදා ගනු ඇත. ඔබගේ පද්ධතියේ ව.නා.ප. භාවිතයට පෙර අනතුරු ඇඟවීමක් දිස්වනු ඇත.
+preferences-doh-strict-detailed-desc-1 = තේරූ ප්‍රතිපාදකය පමණක් භාවිතා කරයි
+preferences-doh-strict-detailed-desc-2 = ආරක්‍ෂිත ව.නා.ප. නොතිබෙන විට අඟවයි
+preferences-doh-strict-detailed-desc-3 = ආරක්‍ෂිත ව.නා.ප. නොතිබේ නම් අඩවි හරිහැටි පූරණය හෝ ක්‍රියා නොකරනු ඇත
 preferences-doh-setting-off =
     .label = අක්‍රියයි
     .accesskey = O
 preferences-doh-off-desc = පෙරනිමි ව.නා.ප. පිළිවිසඳුව යොදාගන්න
-preferences-doh-select-resolver = ප්‍රතිපාදක තෝරන්න:
+preferences-doh-checkbox-warn =
+    .label = තෙවන පාර්ශ්වයක් ආරක්‍ෂිත ව.නා.ප. වළක්වන්නේ නම් අඟවන්න
+    .accesskey = W
+preferences-doh-select-resolver = ප්‍රතිපාදකය තෝරන්න:
+preferences-doh-exceptions-description = { -brand-short-name } මෙම අඩවි සඳහා ආරක්‍ෂිත ව.නා.ප. භාවිතා නොකරයි
 preferences-doh-manage-exceptions =
     .label = හැරදැමීම් කළමනාකරණය…
     .accesskey = x

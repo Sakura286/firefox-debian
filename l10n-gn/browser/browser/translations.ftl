@@ -5,6 +5,15 @@
 # The button for "Firefox Translations" in the url bar.
 urlbar-translations-button =
     .tooltiptext = Emoñe’ẽasa ko kuatiarogue
+# The button for "Firefox Translations" in the url bar. Note that here "Beta" should
+# not be translated, as it is a reflection of the un-localized BETA icon that is in the
+# panel.
+urlbar-translations-button2 =
+    .tooltiptext = Emoñe’ẽasa ko kuatiarogue - Beta
+# Note that here "Beta" should not be translated, as it is a reflection of the
+# un-localized BETA icon that is in the panel.
+urlbar-translations-button-intro =
+    .tooltiptext = Eipuru ñe’ẽasa ñemiguáva { -brand-shorter-name }-pe - Beta
 # If your language requires declining the language name, a possible solution
 # is to adapt the structure of the phrase, or use a support noun, e.g.
 # `Page translated from: { $fromLanguage }. Current target language: { $toLanguage }`
@@ -29,6 +38,8 @@ translations-panel-displayname-beta =
 translations-panel-settings-manage-languages =
     .label = Eñangareko ñe’ẽnguérare
 translations-panel-settings-about = Ñe’ẽasa rehegua { -brand-shorter-name }-pe
+translations-panel-settings-about2 =
+    .label = Ñe’ẽasa rehegua { -brand-shorter-name }-pe
 # Text displayed for the option to always translate a given language
 # Variables:
 #   $language (string) - The localized display name of the detected language
@@ -45,7 +56,7 @@ translations-panel-settings-never-translate-unknown-language =
     .label = Ani araka’eve emoñe’ẽasa ko ñe’ẽ
 # Text displayed for the option to never translate this website
 translations-panel-settings-never-translate-site =
-    .label = Araka'eve ani emo'ñẽasa ko tenda
+    .label = Araka’eve ani emo’ñẽasa ko tenda
 
 ## The translation panel appears from the url bar, and this view is the default
 ## translation view.
@@ -57,6 +68,9 @@ translations-panel-translate-button-loading =
     .label = Eha’arõmína…
 translations-panel-translate-cancel =
     .label = Heja
+translations-panel-learn-more-link = Eikuaave
+translations-panel-intro-header = Eipuru ñe’ẽasa ñemiguáva { -brand-shorter-name }-pe
+translations-panel-intro-description = Nde rekorosãrã, umi ñemoñe’ẽasa ndohejái pe mba’e’oka. ¡Tenondeve oĩvéta ñe’ẽ pyahu ha mba’eporã!
 translations-panel-error-translating = Iñapañuãi’imi emoñe’ẽasakuévo, Eha’ãjey ag̃amieve.
 translations-panel-error-load-languages = Noñemyanyhẽkuaái ñe’ẽnguéra
 translations-panel-error-load-languages-hint = Ehechajey ne ñanduti reko ha eha’ãjey ag̃ave.
@@ -118,11 +132,27 @@ translations-manage-language-delete-button =
     .accesskey = e
 translations-manage-error-download = Iñapañuãi emboguejykuévo ñe’ẽnguéra marandurenda. Eha’ãjey ag̃amieve.
 translations-manage-error-delete = Iñapañuãi emboguekuévo ñe’ẽnguéra marandurenda. Eha’ãjey ag̃ave.
+translations-manage-intro = Emohenda tenda ñe’ẽ ha ñemoñe’ẽasa ehayhúvéva ha eñangereko umi ñe’ẽ emohendáva emoñe’ẽasátava ñanduti’ỹre.
+translations-manage-install-description = Emboguejy ñe’ẽnguéra emoñe’ẽasa hag̃ua ñanduti’ỹre
+translations-manage-language-install-button =
+    .label = Mohenda
+translations-manage-language-install-all-button =
+    .label = Emohendapa
+    .accesskey = I
+translations-manage-language-remove-button =
+    .label = Mboguete
+translations-manage-language-remove-all-button =
+    .label = Emboguepa
+    .accesskey = e
+translations-manage-error-install = Oĩ apañuãi emboguejykuévo ñe’ẽnguéra marandurenda. Eha’ãjey ag̃ave.
+translations-manage-error-remove = Oĩ apañuãi emboguekuévo ñe’ẽnguéra marandurenda. Eha’ãjey ag̃ave.
+translations-manage-error-list = Ndaikatúi ereko ñe’ẽnguéra rysýi emoñe’ẽasa hag̃ua. Embohekopyahu kuatiarogue eha’ãjey hag̃ua.
 translations-settings-title =
     .title = Ñe’ẽasa ñemboheko
     .style = min-width: 36em
 translations-settings-close-key =
     .key = w
+translations-settings-always-translate-langs-description = Ñemoñe’ẽasa oikóta ijehegui ko’ã ñe’ẽnguérape g̃uarã
 translations-settings-never-translate-langs-description = Ñoñekuave’ẽmo’ãi ñe’ẽ’asa ko’ã ñe’ẽme g̃uarã
 translations-settings-never-translate-sites-description = Noñekuave’ẽmo’ãi moñe’ẽ’asa ko’ã ñandutirendápe g̃uarã
 translations-settings-languages-column =

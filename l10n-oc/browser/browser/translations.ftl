@@ -5,6 +5,11 @@
 # The button for "Firefox Translations" in the url bar.
 urlbar-translations-button =
     .tooltiptext = Traduire aquesta pagina
+# The button for "Firefox Translations" in the url bar. Note that here "Beta" should
+# not be translated, as it is a reflection of the un-localized BETA icon that is in the
+# panel.
+urlbar-translations-button2 =
+    .tooltiptext = Traduire aquesta pagina – Bèta
 # If your language requires declining the language name, a possible solution
 # is to adapt the structure of the phrase, or use a support noun, e.g.
 # `Page translated from: { $fromLanguage }. Current target language: { $toLanguage }`
@@ -22,13 +27,15 @@ translations-panel-settings-button =
 # Variables:
 #   $language (string) - The localized display name of the detected language
 translations-panel-displayname-beta =
-    .label = { $language } BETA
+    .label = { $language } BÈTA
 
 ## Options in the Firefox Translations settings.
 
 translations-panel-settings-manage-languages =
     .label = Gerir las lengas
 translations-panel-settings-about = A prepaus de las traduccions dins { -brand-shorter-name }
+translations-panel-settings-about2 =
+    .label = A prepaus de las traduccions dins { -brand-shorter-name }
 # Text displayed for the option to always translate a given language
 # Variables:
 #   $language (string) - The localized display name of the detected language
@@ -57,6 +64,7 @@ translations-panel-translate-button-loading =
     .label = Esperatz…
 translations-panel-translate-cancel =
     .label = Anullar
+translations-panel-learn-more-link = Ne saber mai
 translations-panel-error-translating = I a agut un problèma al moment de traduire. Ensajatz tornamai.
 translations-panel-error-load-languages = Cargament impossible de las lengas
 translations-panel-error-load-languages-hint = Verificatz la connexion internet e tornatz ensajar.
@@ -118,6 +126,19 @@ translations-manage-language-delete-button =
     .accesskey = S
 translations-manage-error-download = I a agut un problèma al moment de telecargar los fichièrs de lenga. Ensajatz tornamai.
 translations-manage-error-delete = I a agut un problèma al moment de suprimir los fichièrs de lenga. Ensajatz tornamai.
+translations-manage-install-description = Installar de lengas per la traduccion fòra linha
+translations-manage-language-install-button =
+    .label = Installar
+translations-manage-language-install-all-button =
+    .label = Tot installar
+    .accesskey = i
+translations-manage-language-remove-button =
+    .label = Suprimir
+translations-manage-language-remove-all-button =
+    .label = Tot suprimir
+    .accesskey = T
+translations-manage-error-install = I a agut un problèma al moment d’installar los fichièrs de lenga. Ensajatz tornamai.
+translations-manage-error-remove = I a agut un problèma al moment de levar los fichièrs de lenga. Ensajatz tornamai.
 translations-manage-error-list = Fracàs de la recuperacion de la lista de lengas disponiblas per la traduccion. Actualizatz la pagina e tornatz ensajar.
 translations-settings-title =
     .title = Paramètres de traduccion

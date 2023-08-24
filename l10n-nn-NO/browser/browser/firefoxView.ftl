@@ -23,14 +23,21 @@ firefoxview-tabpickup-progress-label = { $percentValue } % fullført
 firefoxview-tabpickup-step-signin-header = Byt enkelt mellom einingar
 firefoxview-tabpickup-step-signin-description = For å hente telefonfanene dine hit, loggar du først inn eller opprettar ein konto.
 firefoxview-tabpickup-step-signin-primarybutton = Hald fram
+firefoxview-syncedtabs-signin-header = Hent faner same kvar du er
+firefoxview-syncedtabs-signin-primarybutton = Logg inn eller registrer deg
 firefoxview-tabpickup-adddevice-header = Synkroniser { -brand-product-name } på telefonen eller nettbrettet ditt
 firefoxview-tabpickup-adddevice-description = Last ned { -brand-product-name } for mobil og logg inn der.
 firefoxview-tabpickup-adddevice-learn-how = Les korleis
 firefoxview-tabpickup-adddevice-primarybutton = Få { -brand-product-name } for mobil
+firefoxview-syncedtabs-adddevice-header = Logg inn på { -brand-product-name } på dei andre einingane dine
+firefoxview-syncedtabs-adddevice-primarybutton = Prøv { -brand-product-name } for mobil
 firefoxview-tabpickup-synctabs-header = Slå på fanesynkronisering
 firefoxview-tabpickup-synctabs-description = Tillat { -brand-short-name } å dele faner mellom einingar.
 firefoxview-tabpickup-synctabs-learn-how = Les korleis
 firefoxview-tabpickup-synctabs-primarybutton = Synkroniser opne faner
+firefoxview-syncedtabs-synctabs-header = Oppdater synkroniseringsinnstillingane dine
+firefoxview-syncedtabs-synctabs-description = For å sjå faner frå andre einingar må du synkronisere dei opne fanene dine.
+firefoxview-syncedtabs-synctabs-checkbox = Tillat opne faner å synkronisere
 firefoxview-tabpickup-fxa-admin-disabled-header = Organisasjonen din har deaktivert synkronisering
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } kan ikkje synkronisere faner mellom einingar fordi administratoren din har deaktivert synkronisering.
 firefoxview-tabpickup-network-offline-header = Sjekk internettilkoplinga di
@@ -46,6 +53,7 @@ firefoxview-tabpickup-password-locked-header = Skriv inn hovudpassordet ditt for
 firefoxview-tabpickup-password-locked-description = For å få tilgang til fanene dine må du skrive inn hovudpassordet for { -brand-short-name }.
 firefoxview-tabpickup-password-locked-link = Les meir
 firefoxview-tabpickup-password-locked-primarybutton = Skriv inn hovudpassord
+firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">Les meire</a>
 firefoxview-tabpickup-signed-out-header = Logg inn for å kople til på nytt
 firefoxview-tabpickup-signed-out-description = For å kople til på nytt og få tak i fanene dine, logg in på { -fxaccount-brand-name }.
 firefoxview-tabpickup-signed-out-primarybutton = Logg inn
@@ -83,12 +91,16 @@ firefoxview-collapse-button-hide =
     .title = Skjul liste
 firefoxview-overview-nav = Nyleg besøkt
     .title = Nyleg besøkt
+firefoxview-overview-header = Nyleg nettlesing
+    .title = Nyleg nettlesing
 
 ## History in this context refers to browser history
 
 firefoxview-history-nav = Historikk
     .title = Historikk
 firefoxview-history-header = Historikk
+firefoxview-history-context-delete = Slett frå historikk
+    .accesskey = S
 
 ## Open Tabs in this context refers to all open tabs in the browser
 
@@ -110,7 +122,7 @@ firefoxview-synced-tabs-header = Faner frå andre einingar
 
 ##
 
-# Used for a link in collapsible cards, in the 'Recent browsing' page of Firefox View
+# Used for a link in collapsible cards, in the ’Recent browsing’ page of Firefox View
 firefoxview-view-all-link = Vis alle
 # Variables:
 #   $winID (Number) - The index of the owner window for this set of tabs
@@ -130,7 +142,50 @@ firefoxview-sort-history-by-site-label = Sorter etter nettstad
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
 
+firefoxview-history-date-today = I dag - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-yesterday = I går - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+firefoxview-history-site-localhost = (lokale filer)
 
 ##
 
 firefoxview-show-all-history = Vis all historikk
+firefoxview-view-more-browsing-history = Vis meir nettlesarhistorikk
+
+## Message displayed in Firefox View when the user has no history data
+
+
+##
+
+# Button text for choosing a browser within the ’Import history from another browser’ banner
+firefoxview-choose-browser-button = Vel nettlesar
+    .title = Vel nettlesar
+
+## Message displayed in Firefox View when the user has chosen to never remember History
+
+firefoxview-dont-remember-history-empty-header = Ingenting å vise
+
+##
+
+# This label is read by screen readers when focusing the close button for the "Import history from another browser" banner in Firefox View
+firefoxview-import-history-close-button =
+    .aria-label = Lat att
+    .title = Lat att
+
+## Text displayed in a dismissable banner to import bookmarks/history from another browser
+
+
+## Message displayed in Firefox View when the user has no recently closed tabs data
+
+firefoxview-recentlyclosed-empty-header = Lèt att fane for tidleg?
+
+##
+
+
+## This message is displayed below the name of another connected device when it doesn't have any open tabs.
+
+firefoxview-syncedtabs-device-notabs = Ingen opne faner på denne eininga

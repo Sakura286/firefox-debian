@@ -24,12 +24,14 @@ firefoxview-tabpickup-step-signin-header = Skiptu hiklaust á milli tækja
 firefoxview-tabpickup-step-signin-description = Til að grípa símaflipana hér, skaltu fyrst skrá þig inn eða búa til reikning.
 firefoxview-tabpickup-step-signin-primarybutton = Halda áfram
 firefoxview-syncedtabs-signin-header = Gríptu flipa með þér hvert sem er
+firefoxview-syncedtabs-signin-description = Til að sjá flipana þína hvar sem þú notar { -brand-product-name } skaltu skrá þig inn á reikninginn þinn. Ef þú ert ekki með reikning, munum við leiðbeina þér í gegnum þau skref sem þarf til að nýskrá þig.
 firefoxview-syncedtabs-signin-primarybutton = Skráðu þig inn eða nýskráðu þig
 firefoxview-tabpickup-adddevice-header = Samstilltu { -brand-product-name } á símanum eða spjaldtölvunni
 firefoxview-tabpickup-adddevice-description = Sæktu { -brand-product-name } fyrir farsíma og skráðu þig inn þar.
 firefoxview-tabpickup-adddevice-learn-how = Lærðu hvernig
 firefoxview-tabpickup-adddevice-primarybutton = Náðu í { -brand-product-name } fyrir farsíma
 firefoxview-syncedtabs-adddevice-header = Skráðu þig inn á { -brand-product-name } í hinum tækjunum þínum
+firefoxview-syncedtabs-adddevice-description = Til að sjá flipana þína hvar sem þú notar { -brand-product-name } skaltu skrá þig inn á öllum tækjunum þínum. Skoðaðu hvernig á að <a data-l10n-name="url">tengja fleiri tæki</a>.
 firefoxview-syncedtabs-adddevice-primarybutton = Prófaðu { -brand-product-name } fyrir farsíma
 firefoxview-tabpickup-synctabs-header = Kveiktu á samstillingu flipa
 firefoxview-tabpickup-synctabs-description = Leyfðu { -brand-short-name } að deila flipum á milli tækja.
@@ -161,6 +163,7 @@ firefoxview-view-more-browsing-history = Skoða meira af vafurferlinum
 
 firefoxview-history-empty-header = Fara aftur þangað sem þú varst
 firefoxview-history-empty-description = Þegar þú vafrar verða síðurnar sem þú heimsækir skráðar hér.
+firefoxview-history-empty-description-two = Að vernda friðhelgi þína er kjarninn í því sem við gerum. Þess vegna geturðu stjórnað hvaða virkni { -brand-short-name } kemur til með að muna í <a data-l10n-name="history-settings-url">vafurferlinu</a> þinu.
 
 ##
 
@@ -171,6 +174,7 @@ firefoxview-choose-browser-button = Veldu vafra
 ## Message displayed in Firefox View when the user has chosen to never remember History
 
 firefoxview-dont-remember-history-empty-header = Ekkert til að sýna
+firefoxview-dont-remember-history-empty-description = Að vernda friðhelgi þína er kjarninn í því sem við gerum. Þess vegna geturðu stjórnað hvaða virkni { -brand-short-name } kemur til með að muna.
 firefoxview-dont-remember-history-empty-description-two = Miðað við núverandi stillingar þínar, mun { -brand-short-name } ekki skrá virkni þína við vafur. Til að breyta því, skaltu <a data-l10n-name="history-settings-url-two">breyta ferlistillingunum þínum í að muna vafrið þitt</a>.
 
 ##
@@ -193,3 +197,7 @@ firefoxview-recentlyclosed-empty-description-two = Til að finna flipa sem lengr
 
 ##
 
+
+## This message is displayed below the name of another connected device when it doesn't have any open tabs.
+
+firefoxview-syncedtabs-device-notabs = Engir flipar opnir á þessu tæki

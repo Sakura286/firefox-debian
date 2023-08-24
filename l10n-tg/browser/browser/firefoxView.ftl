@@ -23,16 +23,23 @@ firefoxview-tabpickup-progress-label = { $percentValue }% иҷро шуд
 firefoxview-tabpickup-step-signin-header = Байни дастгоҳҳо бе халал гузаред
 firefoxview-tabpickup-step-signin-description = Барои аз ин ҷо ба даст овардани варақаҳои браузери телефони худ, аввал ворид шавед ё ҳисоберо эҷод намоед.
 firefoxview-tabpickup-step-signin-primarybutton = Идома додан
+firefoxview-syncedtabs-signin-header = Варақаҳоро аз ҷойҳои дилхоҳ ба даст оред
+firefoxview-syncedtabs-signin-description = Барои дидани варақаҳои худ аз ҳар ҷое, ки шумо аз «{ -brand-product-name }» истифода мебаред, ба ҳисоби худ ворид шавед. Агар шумо ҳисоб надошта бошед, мо ба шумо ҳангоми иҷрои қадамҳои сабти ном мусоидат менамоем.
 firefoxview-syncedtabs-signin-primarybutton = Ворид шавед ё сабти ном кунед
 firefoxview-tabpickup-adddevice-header = Ҳамоҳангсозии { -brand-product-name } дар телефон ва планшет
 firefoxview-tabpickup-adddevice-description = Браузери «{ -brand-product-name }»-ро барои телефони моболии худ боргирӣ кунед ва дар он ҷо ворид шавед.
 firefoxview-tabpickup-adddevice-learn-how = Бифаҳмед, ки чӣ тавр
 firefoxview-tabpickup-adddevice-primarybutton = Браузери «{ -brand-product-name }»-ро дар телефони мобилии худ насб кунед
 firefoxview-syncedtabs-adddevice-header = Дар дастгоҳҳои дигари худ ба «{ -brand-product-name }» ворид шавед
+firefoxview-syncedtabs-adddevice-description = Барои дидани варақаҳои худ аз ҳар ҷое, ки шумо аз «{ -brand-product-name }» истифода мебаред, дар ҳамаи дастгоҳҳои худ ворид шавед. Барои тарзи <a data-l10n-name="url">пайваст кардани дастгоҳҳои иловагӣ</a> маълумоти бештар гиред.
+firefoxview-syncedtabs-adddevice-primarybutton = Браузери «{ -brand-product-name }»-ро барои дастгоҳи мобилӣ кӯшиш кунед
 firefoxview-tabpickup-synctabs-header = Фаъол кардани ҳамоҳангсозӣ варақаҳо
 firefoxview-tabpickup-synctabs-description = Иҷозат диҳед, ки «{ -brand-short-name }» варақаҳоро байни дастгоҳҳо мубодила кунад.
 firefoxview-tabpickup-synctabs-learn-how = Бифаҳмед, ки чӣ тавр
 firefoxview-tabpickup-synctabs-primarybutton = Ҳамоҳангсозии варақаҳои кушодашуда
+firefoxview-syncedtabs-synctabs-header = Танзимоти ҳамоҳангсозиро навсозӣ кунед
+firefoxview-syncedtabs-synctabs-description = Барои дидани варақаҳои худ аз дастгоҳҳои дигар, шумо бояд варақаҳои кушодаи худро ҳамоҳанг созед.
+firefoxview-syncedtabs-synctabs-checkbox = Иҷозат додан барои ҳамоҳангсозии варақаҳои кушода
 firefoxview-tabpickup-fxa-admin-disabled-header = Ташкилоти шумо имкони ҳамоҳангсозиро ғайрифаъол кард
 firefoxview-tabpickup-fxa-admin-disabled-description = «{ -brand-short-name }» наметавонад, ки варақаҳоро байни дастгоҳҳо ҳамоҳанг кунад, зеро ки маъмури шумо имкони ҳамоҳангсозиро ғайрифаъол кард.
 firefoxview-tabpickup-network-offline-header = Пайвастшавии Интернети худро тафтиш кунед
@@ -48,6 +55,7 @@ firefoxview-tabpickup-password-locked-header = Барои намоиш дода�
 firefoxview-tabpickup-password-locked-description = Барои ба даст овардани варақаҳои худ, шумо бояд ниҳонвожаи асосии худро барои «{ -brand-short-name }» ворид намоед.
 firefoxview-tabpickup-password-locked-link = Маълумоти бештар
 firefoxview-tabpickup-password-locked-primarybutton = Ниҳонвожаи асосии худро ворид кунед
+firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">Маълумоти бештар</a>
 firefoxview-tabpickup-signed-out-header = Барои аз нав пайваст шудан ворид шавед
 firefoxview-tabpickup-signed-out-description = Барои аз нав пайваст шудан ва ба даст овардани варақаҳои худ, ба ҳисоби худ дар «{ -fxaccount-brand-name }» ворид шавед.
 firefoxview-tabpickup-signed-out-primarybutton = Ворид шудан
@@ -149,15 +157,25 @@ firefoxview-history-site-localhost = (файлҳои маҳаллӣ)
 ##
 
 firefoxview-show-all-history = Намоиш додани таърихи пурра
+firefoxview-view-more-browsing-history = Таърихи тамошокунии худро бештар аз назар гузаронед
 
 ## Message displayed in Firefox View when the user has no history data
 
+firefoxview-history-empty-header = Ба он ҷое, ки шумо будед, баргардед
+firefoxview-history-empty-description = Бо гузашти вақти тамошокунӣ, саҳифаҳое, ки шумо боздид мекунед, дар ин рӯйхат намоиш дода мешаванд.
+firefoxview-history-empty-description-two = Муҳофизати махфияти шумо дар маркази диққати фаъолияти мо қарор дорад. Бинобар ин, шумо метавонед фаъолиятеро, ки «{ -brand-short-name }» дар хотир медорад, тавассути <a data-l10n-name="history-settings-url">танзимоти таърихи</a> худ идора намоед.
 
 ##
 
+# Button text for choosing a browser within the ’Import history from another browser’ banner
+firefoxview-choose-browser-button = Браузерро интихоб намоед
+    .title = Браузерро интихоб намоед
 
 ## Message displayed in Firefox View when the user has chosen to never remember History
 
+firefoxview-dont-remember-history-empty-header = Ягон маълумот нест
+firefoxview-dont-remember-history-empty-description = Муҳофизати махфияти шумо дар маркази диққати фаъолияти мо қарор дорад. Бинобар ин, шумо метавонед фаъолиятеро, ки «{ -brand-short-name }» дар хотир медорад, идора намоед.
+firefoxview-dont-remember-history-empty-description-two = Мувофиқи танзимоти ҷории шумо, вақте ки шумо дар Интернет кор мекунед, «{ -brand-short-name }» фаъолияти шуморо дар хотир намедорад. Барои иваз кардани ин танзим, <a data-l10n-name="history-settings-url-two">танзимоти таърихи худро иваз кунед, то таърихи шумо тавонад дар хотир нигоҳ дошта шавад</a>.
 
 ##
 
@@ -168,9 +186,18 @@ firefoxview-import-history-close-button =
 
 ## Text displayed in a dismissable banner to import bookmarks/history from another browser
 
+firefoxview-import-history-header = Ворид кардани таърих аз браузери дигар
+firefoxview-import-history-description = Браузери «{ -brand-short-name }»-ро ҳамчун браузери дӯстдоштаи худ истифода баред. Таърихи тамошокунӣ, хатбаракҳо ва бисёр чизҳои дигарро ворид намоед.
 
 ## Message displayed in Firefox View when the user has no recently closed tabs data
 
+firefoxview-recentlyclosed-empty-header = Варақаеро хеле зуд пӯшидед?
+firefoxview-recentlyclosed-empty-description = Дар ин ҷо шумо варақаҳоеро, ки ба наздикӣ пӯшидаед, пайдо мекунед, то шумо тавонед яке аз онҳоро зуд аз нав кушоед.
+firefoxview-recentlyclosed-empty-description-two = Барои дидани варақаҳо қаблӣ, ба <a data-l10n-name="history-url">таърихи тамошокунӣ</a> нигаред.
 
 ##
 
+
+## This message is displayed below the name of another connected device when it doesn't have any open tabs.
+
+firefoxview-syncedtabs-device-notabs = Дар ин дастгоҳ ягон варақаи кушода нест

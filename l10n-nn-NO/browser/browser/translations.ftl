@@ -5,6 +5,15 @@
 # The button for "Firefox Translations" in the url bar.
 urlbar-translations-button =
     .tooltiptext = Omset denne sida
+# The button for "Firefox Translations" in the url bar. Note that here "Beta" should
+# not be translated, as it is a reflection of the un-localized BETA icon that is in the
+# panel.
+urlbar-translations-button2 =
+    .tooltiptext = Omset denne nettsida - Beta
+# Note that here "Beta" should not be translated, as it is a reflection of the
+# un-localized BETA icon that is in the panel.
+urlbar-translations-button-intro =
+    .tooltiptext = Prøv private omsetjingar i { -brand-shorter-name } - Beta
 # If your language requires declining the language name, a possible solution
 # is to adapt the structure of the phrase, or use a support noun, e.g.
 # `Page translated from: { $fromLanguage }. Current target language: { $toLanguage }`
@@ -29,6 +38,8 @@ translations-panel-displayname-beta =
 translations-panel-settings-manage-languages =
     .label = Handsam språk
 translations-panel-settings-about = Om omsetjingar i { -brand-shorter-name }
+translations-panel-settings-about2 =
+    .label = Om omsetjingar i { -brand-shorter-name }
 # Text displayed for the option to always translate a given language
 # Variables:
 #   $language (string) - The localized display name of the detected language
@@ -57,6 +68,7 @@ translations-panel-translate-button-loading =
     .label = Vent litt…
 translations-panel-translate-cancel =
     .label = Avbryt
+translations-panel-learn-more-link = Les meir
 translations-panel-error-translating = Det oppstod eit problem med å omsetje. Prøv på nytt.
 translations-panel-error-load-languages = Klarte ikkje å laste inn språk
 translations-panel-error-load-languages-hint = Kontroller internett-tilkoplinga di og prøv på nytt.
@@ -118,6 +130,16 @@ translations-manage-language-delete-button =
     .accesskey = S
 translations-manage-error-download = Klarte ikkje å laste ned språkfilene. Prøv på nytt.
 translations-manage-error-delete = Det oppstod ein feil ved sletting av språkfilene. Prøv på nytt.
+translations-manage-language-install-button =
+    .label = Installer
+translations-manage-language-install-all-button =
+    .label = Installer alle
+    .accesskey = a
+translations-manage-language-remove-button =
+    .label = Fjern
+translations-manage-language-remove-all-button =
+    .label = Fjern alle
+    .accesskey = F
 translations-settings-title =
     .title = Omsetjingsinnstillingar
     .style = min-width: 36em

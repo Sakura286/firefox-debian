@@ -73,6 +73,7 @@ app-basics-key-mozilla = מפתח עבור שירותי המיקום של Mozill
 app-basics-safe-mode = מצב בטוח
 app-basics-memory-size = גודל זיכרון (RAM)
 app-basics-disk-available = שטח דיסק זמין
+app-basics-pointing-devices = התקני הצבעה
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
@@ -363,3 +364,10 @@ support-remote-experiments-see-about-studies = ניתן להיכנס ל־<a data
 support-remote-features-title = תכונות מרוחקות
 support-remote-features-name = שם
 support-remote-features-status = מצב
+
+## Pointing devices
+
+pointing-device-mouse = עכבר
+pointing-device-touchscreen = מסך מגע
+pointing-device-pen-digitizer = לוח כתיבה אלקטרוני
+pointing-device-none = אין התקני הצבעה

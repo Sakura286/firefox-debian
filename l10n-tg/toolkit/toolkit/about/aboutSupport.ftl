@@ -19,7 +19,10 @@ support-addons-type = Навъ
 support-addons-enabled = Фаъол аст
 support-addons-version = Силсила
 support-addons-id = Рақами мушаххас
+legacy-user-stylesheets-title = Варақаҳои услубҳои корбарии соқит
 legacy-user-stylesheets-enabled = Фаъол
+legacy-user-stylesheets-stylesheet-types = Варақаҳои услубҳо
+legacy-user-stylesheets-no-stylesheets-found = Ягон варақаи услубҳо ёфт нашуд
 security-software-title = Нармафзори амният
 security-software-type = Навъ
 security-software-name = Ном
@@ -79,6 +82,7 @@ app-basics-key-mozilla = Калиди хидмати ҷойгиршавии «Mo
 app-basics-safe-mode = Реҷаи бехатар
 app-basics-memory-size = Андозаи ҳофиза (RAM)
 app-basics-disk-available = Фазои дастрас дар диск
+app-basics-pointing-devices = Дастгоҳҳои нуқтагузорӣ
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
@@ -402,3 +406,10 @@ support-remote-experiments-see-about-studies = Барои маълумоти б�
 support-remote-features-title = Хусусиятҳои дурдаст
 support-remote-features-name = Ном
 support-remote-features-status = Вазъият
+
+## Pointing devices
+
+pointing-device-mouse = Муш
+pointing-device-touchscreen = Экрани ламсӣ
+pointing-device-pen-digitizer = Планшети расмкашии рақамӣ
+pointing-device-none = Ягон дастгоҳҳои нуқтагузорӣ нест

@@ -20,29 +20,25 @@ unified-extensions-manage-extensions =
 #   $extensionName (String) - Name of the extension
 unified-extensions-item-open-menu =
     .aria-label = Embojuruja poravorã { $extensionName } peg̃uarã
-
 unified-extensions-item-message-manage = Eñangareko jepysokuére
 
 ## Extension's context menu
 
 unified-extensions-context-menu-pin-to-toolbar =
     .label = Emboja tembipuru rendáre
-
 unified-extensions-context-menu-manage-extension =
     .label = Eñangareko jepysokuére
-
 unified-extensions-context-menu-remove-extension =
     .label = Emboguete jepysokue
-
 unified-extensions-context-menu-report-extension =
     .label = Morandu’i jepysokue
-
 unified-extensions-context-menu-move-widget-up =
     .label = Hupi
-
 unified-extensions-context-menu-move-widget-down =
     .label = Mboguejy
 
 ## Notifications
 
 unified-extensions-mb-quarantined-domain-title = Oĩ jepysokue ñoñemoneĩriva
+unified-extensions-mb-quarantined-domain-message = Oĩ ndahetái jepysokue oñangarekóva { -vendor-short-name } oñemoneĩ ko tendápe omo’ã hag̃ua ne mba’ekuaarã.
+unified-extensions-mb-quarantined-domain-message-2 = Emo’ã hag̃ua mba’ekuaarã, ndahetái jepysokue omoñe’ẽ ha omoambuekuaa mba’ekuaarã ko tendápe. Eipuru jepysokue ñemboheko emoneĩ hag̃ua tenda omochi’ĩva { -vendor-short-name }.

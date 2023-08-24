@@ -24,18 +24,21 @@ firefoxview-tabpickup-step-signin-header = Emoambue mba’e’oka pa’ũme ñek
 firefoxview-tabpickup-step-signin-description = Ehecha hag̃ua ne pumbyry rendayke, emoñepyrũraẽ tembiapo térã emoheñói mba’ete.
 firefoxview-tabpickup-step-signin-primarybutton = Ku’ejey
 firefoxview-syncedtabs-signin-header = Ejapyhy tendayke oimeha guive
+firefoxview-syncedtabs-signin-description = Ehecha hag̃ua ne rendayke oimeraẽva mba’e’oka guive eipuruhápe { -brand-product-name }, eike ne ma’etépe. Ndereguerekóiramo, rombohapéta emoheñoikuaa hag̃ua.
 firefoxview-syncedtabs-signin-primarybutton = Eike térã eñemboheraguapy
 firefoxview-tabpickup-adddevice-header = Embojuehe { -brand-product-name } ne pumbyry ha tablétape
 firefoxview-tabpickup-adddevice-description = Emboguejy { -brand-product-name } pumbyrýpe ha eñepyrũ tembiapo upépe.
 firefoxview-tabpickup-adddevice-learn-how = Mba’éicha eikuaáta
 firefoxview-tabpickup-adddevice-primarybutton = Eguereko { -brand-product-name } ne pumbyrýpe g̃uarã
 firefoxview-syncedtabs-adddevice-header = Eike { -brand-product-name } ndive ambue imba’e’okápe
+firefoxview-syncedtabs-adddevice-description = Ehecha ne rendayke oimeraẽva mba’e’oka guive eipurúvo { -brand-product-name }, eike mba’e’okakuérape. Eikuaa mba’éichapa <a data-l10n-name="url">eikéta mba’e’okápe</a>.
 firefoxview-syncedtabs-adddevice-primarybutton = Ereko { -brand-product-name } ne pumbyrýpe
 firefoxview-tabpickup-synctabs-header = Emyandy tendayke ñembojuehe
 firefoxview-tabpickup-synctabs-description = Emoneĩ { -brand-short-name } omoherakuãvo tendayke mba’e’oka pa’ũme.
 firefoxview-tabpickup-synctabs-learn-how = Mba’éichapa eikuaáta
 firefoxview-tabpickup-synctabs-primarybutton = Embojuehe tendayke ijurujáva
 firefoxview-syncedtabs-synctabs-header = Embohekopyahu mbojueheha ñemboheko
+firefoxview-syncedtabs-synctabs-description = Ehecha hag̃ua tendayke ambue mba’e’okagua, embojuehe tendayke ijurujáva.
 firefoxview-syncedtabs-synctabs-checkbox = Emoneĩ tendayke ijurujáva tojuehekuaa
 firefoxview-tabpickup-fxa-admin-disabled-header = Nde atyguasu omboyke pe ñembojuehe
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } nombojuehekuaái tendayke mba’e’okakuéra pa’ũme ne ñangarekohára omboykégui ñembojuehe.
@@ -159,6 +162,8 @@ firefoxview-view-more-browsing-history = Ehecha kundahára rembiasakue
 ## Message displayed in Firefox View when the user has no history data
 
 firefoxview-history-empty-header = Ejevyjey eimehaguépe
+firefoxview-history-empty-description = Eikundahavekuévo, umi kuatiarogue eikeha ehecháta ko’ápe.
+firefoxview-history-empty-description-two = Nde rekoñemi ñemo’ã rogueroike ore rembiaporãkuaitépe. Upévare ehechava’erã pe tembiapoite { -brand-short-name } imandu’áva, <a data-l10n-name="history-settings-url">tembiasakue ñemoĩporã </a>.
 
 ##
 
@@ -169,6 +174,8 @@ firefoxview-choose-browser-button = Eiporavo kundahára
 ## Message displayed in Firefox View when the user has chosen to never remember History
 
 firefoxview-dont-remember-history-empty-header = Ndaipóri jehechaukarã
+firefoxview-dont-remember-history-empty-description = Ne rekoñemi ñemo’ã tuicha mba’e oréve g̃uarã. Upévare ikatu ehechameme tembiapo omomandu’áva { -brand-short-name }.
+firefoxview-dont-remember-history-empty-description-two = Pe ñemboheko ko’ag̃agua oĩháicha, { -brand-short-name } naimandu’ái tembiapóre oikundahakuévo. Emoambuekuaa hag̃ua, <a data-l10n-name="history-settings-url-two">emoambue ñemboheko tembiasakuégui</a>.
 
 ##
 
@@ -180,10 +187,17 @@ firefoxview-import-history-close-button =
 ## Text displayed in a dismissable banner to import bookmarks/history from another browser
 
 firefoxview-import-history-header = Egueru tembiasakue ambue kundaháragui
+firefoxview-import-history-description = Ejapo { -brand-short-name } ha’évo ne kundahára eipuruvévarõ. Egueru kundahára rembiasakue, techaukaha ha hetave.
 
 ## Message displayed in Firefox View when the user has no recently closed tabs data
 
 firefoxview-recentlyclosed-empty-header = ¿Emboty pya’e tendayke?
+firefoxview-recentlyclosed-empty-description = Ko’ápe rejuhúta tendayke embotyramovéva, embojurujajey hag̃ua oimeraẽva embotyramova’ekue.
+firefoxview-recentlyclosed-empty-description-two = Eheka hag̃ua tendayke embotýva arevémava, ehecha <a data-l10n-name="history-url">ñeikundaha rembiasakue</a>.
 
 ##
 
+
+## This message is displayed below the name of another connected device when it doesn't have any open tabs.
+
+firefoxview-syncedtabs-device-notabs = Ndaipóri tendayke ijurujáva ko mba’e’okápe

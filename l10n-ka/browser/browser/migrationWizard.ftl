@@ -4,7 +4,6 @@
 
 migration-wizard-selection-header = ბრაუზერის მონაცემების გადმოტანა
 migration-wizard-selection-list = აირჩიეთ მონაცემები, რომელთა გადმოტანაც გსურთ.
-
 # Shown in the new migration wizard's dropdown selector for choosing the browser
 # to import from. This variant is shown when the selected browser doesn't support
 # user profiles, and so we only show the browser name.
@@ -12,7 +11,6 @@ migration-wizard-selection-list = აირჩიეთ მონაცემე
 # Variables:
 #  $sourceBrowser (String): the name of the browser to import from.
 migration-wizard-selection-option-without-profile = { $sourceBrowser }
-
 # Shown in the new migration wizard's dropdown selector for choosing the browser
 # and user profile to import from. This variant is shown when the selected browser
 # supports user profiles.
@@ -38,7 +36,7 @@ migration-wizard-migrator-display-name-chromium-edge-beta = Microsoft Edge Beta
 migration-wizard-migrator-display-name-edge-legacy = Microsoft Edge (მოძველებული)
 migration-wizard-migrator-display-name-firefox = Firefox
 migration-wizard-migrator-display-name-file-password-csv = პაროლები CSV-ფაილიდან
-migration-wizard-migrator-display-name-file-bookmarks = სანიშნეები HTML ფაილიდან
+migration-wizard-migrator-display-name-file-bookmarks = სანიშნები HTML-ფაილიდან
 migration-wizard-migrator-display-name-ie = Microsoft Internet Explorer
 migration-wizard-migrator-display-name-opera = Opera
 migration-wizard-migrator-display-name-opera-gx = Opera GX
@@ -55,22 +53,23 @@ migration-selected-data-label = შერჩეული მონაცემ�
 
 migration-select-all-option-label = ყველას მონიშვნა
 migration-bookmarks-option-label = სანიშნები
-
 # Favorites is used for Bookmarks when importing from Internet Explorer or
 # Edge, as this is the terminology for bookmarks on those browsers.
 migration-favorites-option-label = რჩეულები
-
 migration-logins-and-passwords-option-label = შენახული ანგარიშები და პაროლები
 migration-history-option-label = დათვალიერების ისტორია
+migration-extensions-option-label = გაფართოებები
 migration-form-autofill-option-label = შევსებული ველების მონაცემები
 migration-payment-methods-option-label = გადახდის საშუალებები
-
+migration-cookies-option-label = ფუნთუშები
+migration-session-option-label = ფანჯრები და ჩანართები
+migration-otherdata-option-label = სხვა მონაცემები
 migration-passwords-from-file-progress-header = პაროლების ფაილის გადმოტანა
 migration-passwords-from-file-success-header = პაროლები გადმოტანილია წარმატებით
 migration-passwords-from-file = ფაილის შემოწმება პაროლებისთვის
 migration-passwords-new = ახალი პაროლები
 migration-passwords-updated = არსებული პაროლები
-
+migration-passwords-from-file-no-valid-data = ეს ფაილი არ შეიცავს პაროლის მართებულ მონაცემებს. აირჩიეთ სხვა ფაილი.
 migration-passwords-from-file-picker-title = პაროლების ფაილის გადმოტანა
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
@@ -86,7 +85,6 @@ migration-passwords-from-file-tsv-filter-title =
         [macos] TSV-დოკუმენტი
        *[other] TSV-ფაილი
     }
-
 # Shown in the migration wizard after importing passwords from a file
 # has completed, if new passwords were added.
 #
@@ -97,7 +95,6 @@ migration-wizard-progress-success-new-passwords =
         [one] { $newEntries } დაემატა
        *[other] { $newEntries } დაემატა
     }
-
 # Shown in the migration wizard after importing passwords from a file
 # has completed, if existing passwords were updated.
 #
@@ -108,12 +105,11 @@ migration-wizard-progress-success-updated-passwords =
         [one] { $updatedEntries } განახლდა
        *[other] { $updatedEntries } განახლდა
     }
-
 migration-bookmarks-from-file-picker-title = სანიშნების ფაილის შემოტანა
 migration-bookmarks-from-file-progress-header = სანიშნების შემოტანა…
 migration-bookmarks-from-file = სანიშნები
 migration-bookmarks-from-file-success-header = სანიშნების შემოტანა დასრულდა წარმატებით
-
+migration-bookmarks-from-file-no-valid-data = ეს ფაილი არ შეიცავს სანიშნების მონაცემებს. აირჩიეთ სხვა ფაილი.
 # A description for the .html file format that may be shown as the file type
 # filter by the operating system.
 migration-bookmarks-from-file-html-filter-title =
@@ -121,18 +117,25 @@ migration-bookmarks-from-file-html-filter-title =
         [macos] HTML დოკუმენტი
        *[other] HTML ფაილი
     }
-
 # A description for the .json file format that may be shown as the file type
 # filter by the operating system.
 migration-bookmarks-from-file-json-filter-title = JSON ფაილი
-
+# Shown in the migration wizard after importing bookmarks from a file
+# has completed.
+#
+# Variables:
+#  $newEntries (Number): the number of imported bookmarks.
+migration-wizard-progress-success-new-bookmarks =
+    { $newEntries ->
+        [one] { $newEntries } სანიშნი
+       *[other] { $newEntries } სანიშნი
+    }
 migration-import-button-label = გადმოტანა
 migration-choose-to-import-from-file-button-label = ფაილიდან გადმოტანა
 migration-import-from-file-button-label = ფაილის არჩევა
 migration-cancel-button-label = გაუქმება
 migration-done-button-label = მზადაა
 migration-continue-button-label = გაგრძელება
-
 migration-wizard-import-browser-no-browsers = { -brand-short-name } ვერ პოულობს პროგრამას, რომელიც შეიცავს სანიშნების, ისტორიის ან პაროლის მონაცემებს.
 migration-wizard-import-browser-no-resources = შეცდომა წარმოიშვა. { -brand-short-name } ვერ ახერხებს მონაცემების გადმოტანას ბრაუზერის ამ პროფილიდან.
 
@@ -143,24 +146,30 @@ migration-wizard-import-browser-no-resources = შეცდომა წარ�
 ## For example, a possible list could be "Bookmarks, passwords and autofill data".
 
 migration-list-bookmark-label = სანიშნები
-
 # “favorites” refers to bookmarks in Edge and Internet Explorer. Use the same terminology
 # if the browser is available in your language.
 migration-list-favorites-label = რჩეულები
 migration-list-password-label = პაროლები
 migration-list-history-label = ისტორია
+migration-list-extensions-label = გაფართოებები
 migration-list-autofill-label = შევსებული ველები
 migration-list-payment-methods-label = გადახდის საშუალებები
 
 ##
 
 migration-wizard-progress-header = მონაცემები გადმოდის
+# This header appears in the final page of the migration wizard only if
+# all resources were imported successfully.
 migration-wizard-progress-done-header = გადმოტანა დასრულდა წარმატებით
+# This header appears in the final page of the migration wizard if only
+# some of the resources were imported successfully. This is meant to be
+# distinct from migration-wizard-progress-done-header, which is only shown
+# if all resources were imported successfully.
+migration-wizard-progress-done-with-warnings-header = მონაცემთა გადმოტანა დასრულდა
 migration-wizard-progress-icon-in-progress =
     .aria-label = გადმოდის…
 migration-wizard-progress-icon-completed =
     .aria-label = დასრულდა
-
 migration-safari-password-import-header = პაროლების გადმოტანა – Safari
 migration-safari-password-import-steps-header = Safari-ს პაროლების გადმოსატანად:
 migration-safari-password-import-step1 = Safari-ში გახსენით მენიუ „Safari“ და იხილეთ Preferences > Passwords
@@ -169,8 +178,6 @@ migration-safari-password-import-step3 = შეინახეთ პარო�
 migration-safari-password-import-step4 = მიუთითეთ „ფაილის არჩევა“ ქვემოთ შენახული ფაილის შემოსატანად
 migration-safari-password-import-skip-button = გამოტოვება
 migration-safari-password-import-select-button = ფაილის არჩევა
-
-
 # Shown in the migration wizard after importing bookmarks from another
 # browser has completed.
 #
@@ -181,7 +188,6 @@ migration-wizard-progress-success-bookmarks =
         [one] { $quantity } სანიშნე
        *[other] { $quantity } სანიშნე
     }
-
 # Shown in the migration wizard after importing bookmarks from either
 # Internet Explorer or Edge.
 #
@@ -199,6 +205,29 @@ migration-wizard-progress-success-favorites =
 ## browsers and installs the corresponding (matching) extensions compatible
 ## with Firefox, if available.
 
+# Shown in the migration wizard after importing all matched extensions
+# from supported browsers.
+#
+# Variables:
+#   $quantity (Number): the number of successfully imported extensions
+migration-wizard-progress-success-extensions =
+    { $quantity ->
+        [one] { $quantity } გაფართოება
+       *[other] { $quantity } გაფართოება
+    }
+# Shown in the migration wizard after importing a partial amount of
+# matched extensions from supported browsers.
+#
+# Variables:
+#   $matched (Number): the number of matched imported extensions
+#   $quantity (Number): the number of total extensions found during import
+migration-wizard-progress-partial-success-extensions = { $matched } ემთხვევა { $quantity } გაფართოებიდან
+migration-wizard-progress-extensions-support-link = გაეცანით, როგორ ამთხვევს { -brand-product-name } გაფართოებებს
+# Shown in the migration wizard if there are no matched extensions
+# on import from supported browsers.
+migration-wizard-progress-no-matched-extensions = გაფართოებები არ დაემთხვა
+migration-wizard-progress-extensions-addons-link = მონახეთ გაფართოებები, რომელთაც იყენებს { -brand-short-name }
+
 ##
 
 # Shown in the migration wizard after importing passwords from another
@@ -211,7 +240,6 @@ migration-wizard-progress-success-passwords =
         [one] { $quantity } პაროლი
        *[other] { $quantity } პაროლი
     }
-
 # Shown in the migration wizard after importing history from another
 # browser has completed.
 #
@@ -222,9 +250,7 @@ migration-wizard-progress-success-history =
         [one] წინა დღიდან
        *[other] წინა { $maxAgeInDays } დღიდან
     }
-
 migration-wizard-progress-success-formdata = შევსებული ველები
-
 # Shown in the migration wizard after importing payment methods from another
 # browser has completed.
 #
@@ -235,7 +261,6 @@ migration-wizard-progress-success-payment-methods =
         [one] { $quantity } გადახდის საშუალება
        *[other] { $quantity } გადახდის საშუალება
     }
-
 migration-wizard-safari-permissions-sub-header = Safari-ს სანიშნებისა და დათვალიერების ისტორიის გადმოსატანად:
 migration-wizard-safari-instructions-continue = აირჩიეთ „გაგრძელება“
 migration-wizard-safari-instructions-folder = აირჩიეთ Safari-ს საქაღალდე სიიდან და მიუთითეთ „გახსნა“

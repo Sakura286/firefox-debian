@@ -18,6 +18,10 @@ support-addons-type = Tip
 support-addons-enabled = Activà
 support-addons-version = Versiun
 support-addons-id = ID
+legacy-user-stylesheets-title = Stylesheets utilisaders (legacy)
+legacy-user-stylesheets-enabled = Activ
+legacy-user-stylesheets-stylesheet-types = Stylesheets
+legacy-user-stylesheets-no-stylesheets-found = Na chattà nagins stylesheets
 security-software-title = Software da segirezza
 security-software-type = Tip
 security-software-name = Num
@@ -77,6 +81,7 @@ app-basics-key-mozilla = Clav dal servetsch da posiziun da Mozilla
 app-basics-safe-mode = Modus privat
 app-basics-memory-size = Grondezza da la memoria (RAM)
 app-basics-disk-available = Memoria disponibla sin il disc
+app-basics-pointing-devices = Apparats d'indicaziun
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
@@ -400,3 +405,10 @@ support-remote-experiments-see-about-studies = Consultar <a data-l10n-name="supp
 support-remote-features-title = Funcziunalitads a distanza
 support-remote-features-name = Num
 support-remote-features-status = Status
+
+## Pointing devices
+
+pointing-device-mouse = Mieur
+pointing-device-touchscreen = Visur per tutgar
+pointing-device-pen-digitizer = Penna digitala
+pointing-device-none = Nagins apparats d'indicaziun

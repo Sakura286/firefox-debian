@@ -3,7 +3,6 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 webext-perms-learn-more = Kuaave
-
 # Variables:
 #   $addonName (String): localized named of the extension that is asking to change the default search engine.
 #   $currentEngine (String): name of the current search engine.
@@ -15,7 +14,20 @@ webext-default-search-yes =
 webext-default-search-no =
     .label = Nahániri
     .accesskey = N
-
 # Variables:
 #   $addonName (String): localized named of the extension that was just installed.
 addon-post-install-message = { $addonName } oñembojuaju.
+
+## A modal confirmation dialog to allow an extension on quarantined domains.
+
+# Variables:
+#   $addonName (String): localized name of the extension.
+webext-quarantine-confirmation-title = ¿Eipuru { $addonName } tenda hekojopývape?
+webext-quarantine-confirmation-line-1 = Emo’ã hag̃ua ne mba’ekuaarã, ko jepysokue ndaijurujái ko tendápe.
+webext-quarantine-confirmation-line-2 = Emoneĩ jepysokue ejeroviárõ hese emoñe’ẽ ha emoambue umi mba’ekuaarã tenda ohekojejopýva { -vendor-short-name }.
+webext-quarantine-confirmation-allow =
+    .label = Moneĩ
+    .accesskey = A
+webext-quarantine-confirmation-deny =
+    .label = Ani emoneĩ
+    .accesskey = D

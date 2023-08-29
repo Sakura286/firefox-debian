@@ -1,3 +1,15 @@
+firefox-esr (115.2.0esr-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2023-36, also known as:
+    CVE-2023-4573, CVE-2023-4574, CVE-2023-4575, CVE-2023-4577,
+    CVE-2023-4051, CVE-2023-4578, CVE-2023-4053, CVE-2023-4580,
+    CVE-2023-4581, CVE-2023-4583, CVE-2023-4584, CVE-2023-4585.
+
+  * debian/watch: Refresh.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 30 Aug 2023 06:03:46 +0900
+
 firefox-esr (115.1.0esr-1) unstable; urgency=medium
 
   * New upstream release.

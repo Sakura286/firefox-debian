@@ -37,6 +37,9 @@ firefoxview-tabpickup-synctabs-header = Activar sincronización de pestañas
 firefoxview-tabpickup-synctabs-description = Permitir que { -brand-short-name } comparta pestañas entre dispositivos.
 firefoxview-tabpickup-synctabs-learn-how = Conocer cómo
 firefoxview-tabpickup-synctabs-primarybutton = Sincronizar las pestañas abiertas
+firefoxview-syncedtabs-synctabs-header = Actualice la configuración de sincronización
+firefoxview-syncedtabs-synctabs-description = Para ver las pestañas de otros dispositivos, debe sincronizar sus pestañas abiertas.
+firefoxview-syncedtabs-synctabs-checkbox = Permitir que las pestañas abiertas se sincronicen
 firefoxview-tabpickup-fxa-admin-disabled-header = Tu organización deshabilitó la sincronización
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } no puede sincronizar las pestañas entre dispositivos porque tu administrador deshabilitó la sincronización.
 firefoxview-tabpickup-network-offline-header = Revisá tu conexión a Internet
@@ -52,6 +55,7 @@ firefoxview-tabpickup-password-locked-header = Ingrese su contraseña principal 
 firefoxview-tabpickup-password-locked-description = Para obtener sus pestañas, deberá ingresar la contraseña principal para { -brand-short-name }.
 firefoxview-tabpickup-password-locked-link = Conocer más
 firefoxview-tabpickup-password-locked-primarybutton = Ingresar la contraseña maestra
+firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">Conocer más</a>
 firefoxview-tabpickup-signed-out-header = Iniciar sesión para reconectar
 firefoxview-tabpickup-signed-out-description = Para volver a conectarse y obtener sus pestañas, inicie sesión en su { -fxaccount-brand-name }.
 firefoxview-tabpickup-signed-out-primarybutton = Iniciar sesión
@@ -98,6 +102,8 @@ firefoxview-overview-header = Navegación reciente
 firefoxview-history-nav = Historial
     .title = Historial
 firefoxview-history-header = Historial
+firefoxview-history-context-delete = Eliminar del historial
+    .accesskey = D
 
 ## Open Tabs in this context refers to all open tabs in the browser
 
@@ -143,6 +149,10 @@ firefoxview-history-date-today = Hoy - { DATETIME($date, dateStyle: "full") }
 firefoxview-history-date-yesterday = Ayer - { DATETIME($date, dateStyle: "full") }
 firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
 firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+firefoxview-history-site-localhost = (archivos locales)
 
 ##
 
@@ -151,21 +161,43 @@ firefoxview-view-more-browsing-history = Ver más historial de navegación
 
 ## Message displayed in Firefox View when the user has no history data
 
+firefoxview-history-empty-header = Vuelva a donde estuvo
+firefoxview-history-empty-description = A medida que navega, las páginas que visita se verán en una lista aquí.
+firefoxview-history-empty-description-two = La protección de su privacidad está en el corazón de lo que hacemos. Es por eso que puedes controlar la actividad que { -brand-short-name } recuerda, en tu <a data-l10n-name="history-settings-url">configuración del historial</a>.
 
 ##
 
+# Button text for choosing a browser within the ’Import history from another browser’ banner
+firefoxview-choose-browser-button = Elegir el navegador
+    .title = Elegir el navegador
 
 ## Message displayed in Firefox View when the user has chosen to never remember History
 
+firefoxview-dont-remember-history-empty-header = Nada para mostrar
+firefoxview-dont-remember-history-empty-description = Proteger la privacidad es el corazón de lo que hacemos. Es por eso que puede controlar la actividad que recuerda { -brand-short-name }.
+firefoxview-dont-remember-history-empty-description-two = Según la configuración actual, { -brand-short-name } no recuerda la actividad mientras navega. Para cambiar eso, <a data-l10n-name="history-settings-url-two">cambie la configuración del historial para recordarlo</a>.
 
 ##
 
+# This label is read by screen readers when focusing the close button for the "Import history from another browser" banner in Firefox View
+firefoxview-import-history-close-button =
+    .aria-label = Cerrar
+    .title = Cerrar
 
 ## Text displayed in a dismissable banner to import bookmarks/history from another browser
 
+firefoxview-import-history-header = Importar historial desde otro navegador
+firefoxview-import-history-description = Haga de { -brand-short-name } su navegador favorito. Importe el historial de navegación, los marcadores y más.
 
 ## Message displayed in Firefox View when the user has no recently closed tabs data
 
+firefoxview-recentlyclosed-empty-header = ¿Cerró una pestaña demasiado pronto?
+firefoxview-recentlyclosed-empty-description = Aquí se encontrarán las pestañas que se cerraron recientemente, para que se pueda volver a abrir cualquiera de ellas rápidamente.
+firefoxview-recentlyclosed-empty-description-two = Para buscar pestañas de hace más tiempo, vea el <a data-l10n-name="history-url">historial de navegación</a>.
 
 ##
 
+
+## This message is displayed below the name of another connected device when it doesn't have any open tabs.
+
+firefoxview-syncedtabs-device-notabs = No hay pestañas abiertas en este dispositivo

@@ -23,6 +23,12 @@ firefoxview-tabpickup-progress-label = Dokončeno { $percentValue } %
 firefoxview-tabpickup-step-signin-header = Plynule přecházejte mezi zařízeními
 firefoxview-tabpickup-step-signin-description = Pro převzetí svých panelů z telefonu se musíte přihlásit nebo si vytvořit účet.
 firefoxview-tabpickup-step-signin-primarybutton = Pokračovat
+firefoxview-syncedtabs-signin-header = Vezměte si panely odkudkoliv
+firefoxview-syncedtabs-signin-description =
+    { -brand-product-name.case-status ->
+        [with-cases] Pokud chcete vidět své panely kdekoliv, kde používáte { -brand-product-name(case: "acc") }, přihlaste se do svého účtu. Pokud ho nemáte, provedeme vás jednotlivými kroky registrace.
+       *[no-cases] Pokud chcete vidět své panely kdekoliv, kde používáte aplikaci { -brand-product-name }, přihlaste se do svého účtu. Pokud ho nemáte, provedeme vás jednotlivými kroky registrace.
+    }
 firefoxview-syncedtabs-signin-primarybutton = Přihlášení nebo registrace
 firefoxview-tabpickup-adddevice-header =
     { -brand-product-name.case-status ->
@@ -40,6 +46,16 @@ firefoxview-tabpickup-adddevice-primarybutton =
         [with-cases] Získat { -brand-product-name(case: "acc") } pro mobily
        *[no-cases] Získat aplikaci { -brand-product-name } pro mobily
     }
+firefoxview-syncedtabs-adddevice-header =
+    { -brand-product-name.case-status ->
+        [with-cases] Na ostatních zařízeních se přihlaste k { -brand-product-name(case: "gen") }
+       *[no-cases] Na ostatních zařízeních se přihlaste k aplikaci { -brand-product-name }
+    }
+firefoxview-syncedtabs-adddevice-description =
+    { -brand-product-name.case-status ->
+        [with-cases] Chcete-li vidět své panely kdekoliv, kde používáte { -brand-product-name(case: "acc") }, přihlaste se na všech svých zařízeních. Přečtěte si, jak <a data-l10n-name="url">připojit další zařízení</a>.
+       *[no-cases] Chcete-li vidět své panely kdekoliv, kde používáte aplikaci { -brand-product-name }, přihlaste se na všech svých zařízeních. Přečtěte si, jak <a data-l10n-name="url">připojit další zařízení</a>.
+    }
 firefoxview-syncedtabs-adddevice-primarybutton = Vyzkoušet { -brand-product-name } pro mobily
 firefoxview-tabpickup-synctabs-header = Zapnutí synchronizace panelů
 firefoxview-tabpickup-synctabs-description =
@@ -51,6 +67,7 @@ firefoxview-tabpickup-synctabs-learn-how = Zjistěte jak
 firefoxview-tabpickup-synctabs-primarybutton = Synchronizovat otevřené panely
 firefoxview-syncedtabs-synctabs-header = Aktualizace nastavení synchronizace
 firefoxview-syncedtabs-synctabs-description = Chcete-li zobrazit panely z jiných zařízení, musíte své otevřené panely synchronizovat.
+firefoxview-syncedtabs-synctabs-checkbox = Povolit synchronizaci otevřených panelů
 firefoxview-tabpickup-fxa-admin-disabled-header = Synchronizace je zakázána vaší organizací
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } nemůže synchronizovat panely mezi zařízeními, protože je to synchronizace zakázána vaším správcem.
 firefoxview-tabpickup-network-offline-header = Zkontrolujte své připojení k Internetu
@@ -74,6 +91,7 @@ firefoxview-tabpickup-password-locked-description =
     }
 firefoxview-tabpickup-password-locked-link = Zjistit více
 firefoxview-tabpickup-password-locked-primarybutton = Zadat hlavní heslo
+firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">Zjistit více</a>
 firefoxview-tabpickup-signed-out-header = Pro opětovné připojení se přihlaste
 firefoxview-tabpickup-signed-out-description = Chcete-li se znovu připojit a získat své panely, přihlaste se ke svému { -fxaccount-brand-name(case: "dat", capitalization: "lower") }.
 firefoxview-tabpickup-signed-out-primarybutton = Přihlásit se
@@ -136,6 +154,8 @@ firefoxview-overview-header = Nedávné prohlížení
 firefoxview-history-nav = Historie
     .title = Historie
 firefoxview-history-header = Historie
+firefoxview-history-context-delete = Smazat z historie
+    .accesskey = S
 
 ## Open Tabs in this context refers to all open tabs in the browser
 
@@ -193,12 +213,21 @@ firefoxview-view-more-browsing-history = Zobrazit více z historie prohlížení
 
 ## Message displayed in Firefox View when the user has no history data
 
+firefoxview-history-empty-header = Vraťte se tam, kde jste byli
+firefoxview-history-empty-description = V průběhu prohlížení se zde zobrazí stránky, které navštívíte.
+firefoxview-history-empty-description-two = Ochrana vašeho soukromí je jádrem toho, co děláme. Proto můžete spravovat aktivitu, kterou si { -brand-short-name } pamatuje, v <a data-l10n-name="history-settings-url">nastavení historie</a>.
 
 ##
 
+# Button text for choosing a browser within the ’Import history from another browser’ banner
+firefoxview-choose-browser-button = Zvolte prohlížeč
+    .title = Zvolte prohlížeč
 
 ## Message displayed in Firefox View when the user has chosen to never remember History
 
+firefoxview-dont-remember-history-empty-header = Zatím tu není nic k vidění
+firefoxview-dont-remember-history-empty-description = Ochrana vašeho soukromí je jádrem toho, co děláme. Proto můžete spravovat aktivitu, kterou si { -brand-short-name } pamatuje.
+firefoxview-dont-remember-history-empty-description-two = Na základě vašeho aktuálního nastavení si { -brand-short-name } nepamatuje vaši aktivitu při procházení. Chcete-li to změnit, <a data-l10n-name="history-settings-url-two">změňte nastavení historie tak, aby si historii pamatoval</a>.
 
 ##
 
@@ -210,9 +239,21 @@ firefoxview-import-history-close-button =
 ## Text displayed in a dismissable banner to import bookmarks/history from another browser
 
 firefoxview-import-history-header = Importovat historii z jiného prohlížeče
+firefoxview-import-history-description =
+    { -brand-short-name.case-status ->
+        [with-cases] Učiňte z { -brand-short-name(case: "gen") } svůj prohlížeč. Importujte si historii prohlížení, záložky a další položky.
+       *[no-cases] Učiňte z aplikace { -brand-short-name } svůj prohlížeč. Importujte si historii prohlížení, záložky a další položky.
+    }
 
 ## Message displayed in Firefox View when the user has no recently closed tabs data
 
+firefoxview-recentlyclosed-empty-header = Zavřeli jste panel příliš brzy?
+firefoxview-recentlyclosed-empty-description = Zde najdete panely, které jste nedávno zavřeli. Kterýkoliv z nich můžete rychle znovu otevřít.
+firefoxview-recentlyclosed-empty-description-two = Pokud chcete najít panely z minulosti, najdete je v <a data-l10n-name="history-url">historii prohlížení</a>.
 
 ##
 
+
+## This message is displayed below the name of another connected device when it doesn't have any open tabs.
+
+firefoxview-syncedtabs-device-notabs = Na tomto zařízení nejsou otevřeny žádné panely

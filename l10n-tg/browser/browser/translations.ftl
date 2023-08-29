@@ -5,7 +5,15 @@
 # The button for "Firefox Translations" in the url bar.
 urlbar-translations-button =
     .tooltiptext = Тарҷума кардани саҳифаи ҷорӣ
-
+# The button for "Firefox Translations" in the url bar. Note that here "Beta" should
+# not be translated, as it is a reflection of the un-localized BETA icon that is in the
+# panel.
+urlbar-translations-button2 =
+    .tooltiptext = Тарҷума кардани саҳифаи ҷорӣ - Озмоишӣ (Beta)
+# Note that here "Beta" should not be translated, as it is a reflection of the
+# un-localized BETA icon that is in the panel.
+urlbar-translations-button-intro =
+    .tooltiptext = Тарҷумаҳои хусусиро дар «{ -brand-shorter-name } - Beta» озмоед
 # If your language requires declining the language name, a possible solution
 # is to adapt the structure of the phrase, or use a support noun, e.g.
 # `Page translated from: { $fromLanguage }. Current target language: { $toLanguage }`
@@ -15,13 +23,10 @@ urlbar-translations-button =
 #   $toLanguage (string) - The target language of the translation.
 urlbar-translations-button-translated =
     .tooltiptext = Саҳифа аз забони { $fromLanguage } ба забони { $toLanguage } тарҷума карда шуд
-
 urlbar-translations-button-loading =
     .tooltiptext = Дар ҳоли тарҷума қарор дорад
-
 translations-panel-settings-button =
     .aria-label = Идоракунии танзимоти тарҷума
-
 # Text displayed on a language dropdown when the language is in beta
 # Variables:
 #   $language (string) - The localized display name of the detected language
@@ -33,7 +38,8 @@ translations-panel-displayname-beta =
 translations-panel-settings-manage-languages =
     .label = Идоракунии забонҳо
 translations-panel-settings-about = Дар бораи тарҷумаҳо тавассути «{ -brand-shorter-name }»
-
+translations-panel-settings-about2 =
+    .label = Дар бораи тарҷумаҳо тавассути «{ -brand-shorter-name }»
 # Text displayed for the option to always translate a given language
 # Variables:
 #   $language (string) - The localized display name of the detected language
@@ -41,7 +47,6 @@ translations-panel-settings-always-translate-language =
     .label = Ҳамеша бояд аз забони «{ $language }» тарҷума карда шавад
 translations-panel-settings-always-translate-unknown-language =
     .label = Ҳамеша бояд аз ин забон тарҷума карда шавад
-
 # Text displayed for the option to never translate a given language
 # Variables:
 #   $language (string) - The localized display name of the detected language
@@ -49,7 +54,6 @@ translations-panel-settings-never-translate-language =
     .label = Ҳеҷ гоҳ бояд аз забони «{ $language }» тарҷума карда нашавад
 translations-panel-settings-never-translate-unknown-language =
     .label = Ҳеҷ гоҳ бояд аз ин забон тарҷума карда нашавад
-
 # Text displayed for the option to never translate this website
 translations-panel-settings-never-translate-site =
     .label = Ин сомона бояд ҳеҷ гоҳ тарҷума карда нашавад
@@ -64,13 +68,14 @@ translations-panel-translate-button-loading =
     .label = Лутфан, интизор шавед…
 translations-panel-translate-cancel =
     .label = Бекор кардан
-
+translations-panel-learn-more-link = Маълумоти бештар
+translations-panel-intro-header = Тарҷумаҳои хусусиро дар «{ -brand-shorter-name }» озмоед
+translations-panel-intro-description = Барои махфияти шумо, тарҷумаҳо ҳеҷ вақт берун аз дастгоҳи шумо бароварда намешаванд. Забонҳои нав ва такмилҳо ба зудӣ меоянд!
 translations-panel-error-translating = Ҳангоми тарҷума мушкилие ба миён омад. Лутфан, аз нав кӯшиш кунед.
 translations-panel-error-load-languages = Низом забонҳоро бор карда натавонист
 translations-panel-error-load-languages-hint = Пайвасти интернети худро санҷед ва аз нав кӯшиш намоед.
 translations-panel-error-load-languages-hint-button =
     .label = Аз нав кӯшиш кардан
-
 translations-panel-error-unsupported = Тарҷума барои ин саҳифа дастнорас аст
 translations-panel-error-dismiss-button =
     .label = Фаҳмидам
@@ -127,8 +132,21 @@ translations-manage-language-delete-button =
     .accesskey = Н
 translations-manage-error-download = Ҳангоми боргирӣ кардани файлҳои забонӣ мушкилие ба миён омад. Лутфан, аз нав кӯшиш кунед.
 translations-manage-error-delete = Ҳангоми несткунии файлҳои забонӣ мушкилие ба миён омад. Лутфан, аз нав кӯшиш кунед.
+translations-manage-intro = Хусусиятҳои забон ва тарҷумаи сомонаро танзим кунед ва забонҳои насбшударо барои тарҷумаҳои офлайн идора намоед.
+translations-manage-install-description = Барои тарҷума дар реҷаи офлайн бе пайвасти Интернет забонҳоро насб намоед.
+translations-manage-language-install-button =
+    .label = Насб кардан
+translations-manage-language-install-all-button =
+    .label = Ҳамаро насб кардан
+    .accesskey = Ҳ
+translations-manage-language-remove-button =
+    .label = Тоза кардан
+translations-manage-language-remove-all-button =
+    .label = Ҳамаро тоза кардан
+    .accesskey = Ҳ
+translations-manage-error-install = Ҳангоми насб кардани файлҳои забонӣ мушкилие ба миён омад. Лутфан, аз нав кӯшиш кунед.
+translations-manage-error-remove = Ҳангоми тоза кардани файлҳои забонӣ мушкилие ба миён омад. Лутфан, аз нав кӯшиш кунед.
 translations-manage-error-list = Рӯйхати забонҳои дастрас барои тарҷума ба даст оварда нашуд. Саҳифаро аз нав бор карда, аз нав кӯшиш намоед.
-
 translations-settings-title =
     .title = Танзимоти тарҷума
     .style = min-width: 36em

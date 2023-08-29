@@ -24,6 +24,7 @@ about-webrtc-aec-logging-off-state-label = AEC ログ記録を開始
 about-webrtc-aec-logging-on-state-label = AEC ログ記録を停止
 about-webrtc-aec-logging-on-state-msg = AEC ログ記録が有効です (数分間、通話相手と会話してから停止してください)
 about-webrtc-aec-logging-toggled-on-state-msg = AEC ログ記録が有効です (数分間、通話相手と会話してから停止してください)
+about-webrtc-aec-logging-unavailable-sandbox = AEC ログをエクスポートするには環境変数 MOZ_DISABLE_CONTENT_SANDBOX=1 が必要です。この環境変数は潜在的な危険性を理解している場合のみ設定してください。
 # Variables:
 #  $path (String) - The path to which the aec log file is saved.
 about-webrtc-aec-logging-toggled-off-state-msg = 記録したログファイルの保存場所: { $path }
@@ -97,6 +98,7 @@ about-webrtc-save-page-label = ページを保存
 about-webrtc-debug-mode-msg-label = デバッグモード
 about-webrtc-debug-mode-off-state-label = デバッグモードを開始
 about-webrtc-debug-mode-on-state-label = デバッグモードを停止
+about-webrtc-enable-logging-label = WebRTC ログのプリセットを有効化
 about-webrtc-stats-heading = セッション統計
 about-webrtc-stats-clear = 履歴を消去
 about-webrtc-log-heading = 接続ログ
@@ -222,12 +224,13 @@ about-webrtc-save-page-msg = ページを保存しました: { $path }
 about-webrtc-debug-mode-off-state-msg = トレースログの保存場所: { $path }
 about-webrtc-debug-mode-on-state-msg = デバッグモードが有効です。トレースログの保存場所: { $path }
 about-webrtc-aec-logging-off-state-msg = 記録したログファイルの保存場所: { $path }
+# This path is used for saving the about:webrtc page so it can be attached to
+# bug reports.
+# Variables:
+#  $path (String) - The path to which the file is saved.
 about-webrtc-save-page-complete-msg = ページを保存しました: { $path }
 about-webrtc-debug-mode-toggled-off-state-msg = トレースログの保存場所: { $path }
 about-webrtc-debug-mode-toggled-on-state-msg = デバッグモードが有効です。トレースログの保存場所: { $path }
-
-##
-
 # This is the total number of frames encoded or decoded over an RTP stream.
 # Variables:
 #  $frames (Number) - The number of frames encoded or decoded.
@@ -307,5 +310,7 @@ about-webrtc-hide-msg-sdp = SDP を隠す
 about-webrtc-media-context-show-msg = メディアコンテキストを表示
 about-webrtc-media-context-hide-msg = メディアコンテキストを隠す
 about-webrtc-media-context-heading = メディアコンテキスト
+
+##
 
 ##

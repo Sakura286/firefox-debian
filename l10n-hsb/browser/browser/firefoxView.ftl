@@ -24,12 +24,14 @@ firefoxview-tabpickup-step-signin-header = Přeńdźće bjezposrědnje mjez grat
 firefoxview-tabpickup-step-signin-description = Zo byšće tu rajtarki swojeho šmóratka dóstał, přizjewće so najprjedy abo załožće konto.
 firefoxview-tabpickup-step-signin-primarybutton = Dale
 firefoxview-syncedtabs-signin-header = Wobstarajće sej rajtarki wot wšudźe
+firefoxview-syncedtabs-signin-description = Zo byšće swoje rajtarki wšudźe widźał, hdźež { -brand-product-name } wužiwaće, přizjewće so pola swojeho konta. Jeli konto nimaće, přewodźimy was přez kroki registracije.
 firefoxview-syncedtabs-signin-primarybutton = Přizjewić abo registrować
 firefoxview-tabpickup-adddevice-header = Synchronizujće { -brand-product-name } na swojim telefonje abo tableće
 firefoxview-tabpickup-adddevice-description = Sćehńće { -brand-product-name } za mobilne graty a přizjewće so tam.
 firefoxview-tabpickup-adddevice-learn-how = Zhońće kak
 firefoxview-tabpickup-adddevice-primarybutton = { -brand-product-name } za mobilny grat wobstarać
 firefoxview-syncedtabs-adddevice-header = Přizjewće so pola { -brand-product-name } na swojich druhich gratach
+firefoxview-syncedtabs-adddevice-description = Zo byšće swoje rajtarki wšudźe widźał, hdźež { -brand-product-name } wužiwaće, přizjewće so na wšěch swojich gratach. Zhońće, kak móžeće z <a data-l10n-name="url">přidatnymi gratami zwjazać</a>.
 firefoxview-syncedtabs-adddevice-primarybutton = Wupruwujće { -brand-product-name } za mobilny grat
 firefoxview-tabpickup-synctabs-header = Synchronizaciju rajtarkow zmóžnić
 firefoxview-tabpickup-synctabs-description = { -brand-short-name } dowolić, rajtarki mjez gratami dźělić.
@@ -160,6 +162,8 @@ firefoxview-view-more-browsing-history = Dalšu přehladowansku historiju pokaza
 ## Message displayed in Firefox View when the user has no history data
 
 firefoxview-history-empty-header = Wróćće so tam, hdźež sće był
+firefoxview-history-empty-description = Mjeztym zo přehladujeće, so strony, kotrež wopytujeće, tu nalistuja.
+firefoxview-history-empty-description-two = Škit wašeje priwatnosće je naša dušina naležnosć. Tohodla móžeće aktiwitu,  na kotruž so { -brand-short-name } dopomina, we wašich <a data-l10n-name="history-settings-url">nastajenjach historije</a> wodźić.
 
 ##
 
@@ -170,6 +174,8 @@ firefoxview-choose-browser-button = Wubjerće wobhladowak
 ## Message displayed in Firefox View when the user has chosen to never remember History
 
 firefoxview-dont-remember-history-empty-header = Njeje ničo, zo hodźi so pokazać
+firefoxview-dont-remember-history-empty-description = Škit wašeje priwatnosće je naša dušina naležnosć. Tohodla móžeće aktiwitu wodźić,  na kotruž so { -brand-short-name } dopomina.
+firefoxview-dont-remember-history-empty-description-two = Na zakładźe wašich aktualnych nastajenjow so { -brand-short-name } na wašu aktiwitu njedopomina, hdyž přehladujeće. Zo byšće to změnił, <a data-l10n-name="history-settings-url-two">změńće swoje nastajenja historije, zo by sej waša historija spomjatkowała</a>.
 
 ##
 
@@ -181,11 +187,17 @@ firefoxview-import-history-close-button =
 ## Text displayed in a dismissable banner to import bookmarks/history from another browser
 
 firefoxview-import-history-header = Historiju z druheho wobhladowaka importować
+firefoxview-import-history-description = Čińće { -brand-short-name } k swojemu spušćomnemu wobhladowakej. Importujće přehladowansku historiju, zapołožki a wjace.
 
 ## Message displayed in Firefox View when the user has no recently closed tabs data
 
 firefoxview-recentlyclosed-empty-header = Rajtark je so přezahe začinił?
+firefoxview-recentlyclosed-empty-description = Tu namakaće rajtarki, kotrež sće njedawno začinił, zo byšće móhł je spěšnje zaso wočinić.
 firefoxview-recentlyclosed-empty-description-two = Zo byšće starše rajtarki namakał, hladajće do <a data-l10n-name="history-url">přehladowanskeje historije</a>.
 
 ##
 
+
+## This message is displayed below the name of another connected device when it doesn't have any open tabs.
+
+firefoxview-syncedtabs-device-notabs = Žane rajtarki na tutym graće wočinjene

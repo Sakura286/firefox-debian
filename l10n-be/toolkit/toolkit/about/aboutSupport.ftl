@@ -18,6 +18,7 @@ support-addons-type = Тып
 support-addons-enabled = Уключаны
 support-addons-version = Версія
 support-addons-id = ID
+legacy-user-stylesheets-title = Састарэлыя карыстальніцкія табліцы стыляў
 legacy-user-stylesheets-enabled = Дзейны
 legacy-user-stylesheets-stylesheet-types = Табліцы стыляў
 legacy-user-stylesheets-no-stylesheets-found = Табліцы стыляў не знойдзены
@@ -80,6 +81,7 @@ app-basics-key-mozilla = Ключ Службы вызначэння месцаз
 app-basics-safe-mode = Абаронены рэжым
 app-basics-memory-size = Памер памяці (RAM)
 app-basics-disk-available = Даступнае месца на дыску
+app-basics-pointing-devices = Указальныя прылады
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
@@ -408,3 +410,10 @@ support-remote-experiments-see-about-studies = Гл. <a data-l10n-name="support-
 support-remote-features-title = Аддаленыя функцыі
 support-remote-features-name = Назва
 support-remote-features-status = Стан
+
+## Pointing devices
+
+pointing-device-mouse = Мыш
+pointing-device-touchscreen = Сенсарны экран
+pointing-device-pen-digitizer = Дыгітайзер пяра
+pointing-device-none = Няма ўказальных прылад

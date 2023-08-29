@@ -18,6 +18,10 @@ support-addons-type = Tipo
 support-addons-enabled = Habilitado
 support-addons-version = Versión
 support-addons-id = ID
+legacy-user-stylesheets-title = Hojas de estilo de usuario heredadas
+legacy-user-stylesheets-enabled = Activa
+legacy-user-stylesheets-stylesheet-types = Hojas de estilo
+legacy-user-stylesheets-no-stylesheets-found = No se encontraron hojas de estilo
 security-software-title = Programa de seguridad
 security-software-type = Tipo
 security-software-name = Nombre
@@ -77,6 +81,7 @@ app-basics-key-mozilla = Clave del servicio de ubicación de Mozilla
 app-basics-safe-mode = Modo seguro
 app-basics-memory-size = Tamaño de la memoria (RAM)
 app-basics-disk-available = Espacio disponible en disco
+app-basics-pointing-devices = Dispositivos señaladores
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
@@ -400,3 +405,10 @@ support-remote-experiments-see-about-studies = Ver <a data-l10n-name="support-ab
 support-remote-features-title = Características remotas
 support-remote-features-name = Nombre
 support-remote-features-status = Estado
+
+## Pointing devices
+
+pointing-device-mouse = Mouse
+pointing-device-touchscreen = Pantalla táctil
+pointing-device-pen-digitizer = Lápiz digitalizador
+pointing-device-none = Sin dispositivos señaladores

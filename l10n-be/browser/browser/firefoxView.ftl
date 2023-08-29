@@ -23,14 +23,23 @@ firefoxview-tabpickup-progress-label = { $percentValue }% завершана
 firefoxview-tabpickup-step-signin-header = Лёгка пераключайцеся паміж прыладамі
 firefoxview-tabpickup-step-signin-description = Каб атрымаць тут карткі з тэлефона, спачатку ўвайдзіце або стварыце ўліковы запіс.
 firefoxview-tabpickup-step-signin-primarybutton = Працягнуць
+firefoxview-syncedtabs-signin-header = Захоплівайце карткі адусюль
+firefoxview-syncedtabs-signin-description = Каб бачыць свае карткі ўсюды, дзе вы карыстаецеся { -brand-product-name }, увайдзіце ў свой уліковы запіс. Калі ў вас няма ўліковага запісу, мы правядзём вас праз крокі рэгістрацыі.
+firefoxview-syncedtabs-signin-primarybutton = Увайсці або зарэгістравацца
 firefoxview-tabpickup-adddevice-header = Сінхранізуйце { -brand-product-name } на сваім тэлефоне або планшэце
 firefoxview-tabpickup-adddevice-description = Сцягніце { -brand-product-name } для мабільнага і ўвайдзіце там.
 firefoxview-tabpickup-adddevice-learn-how = Даведацца, як
 firefoxview-tabpickup-adddevice-primarybutton = Атрымаць { -brand-product-name } для мабільнага
+firefoxview-syncedtabs-adddevice-header = Увайдзіце ў { -brand-product-name } на іншых сваіх прыладах
+firefoxview-syncedtabs-adddevice-description = Каб бачыць свае карткі ўсюды, дзе вы карыстаецеся { -brand-product-name }, увайдзіце ва ўліковы запіс на ўсіх сваіх прыладах. Даведайцеся, як <a data-l10n-name="url">падключыць дадатковыя прылады</a>.
+firefoxview-syncedtabs-adddevice-primarybutton = Паспрабуйце { -brand-product-name } для мабільных прылад
 firefoxview-tabpickup-synctabs-header = Уключыць сінхранізацыю картак
 firefoxview-tabpickup-synctabs-description = Дазволіць { -brand-short-name } дзяліцца карткамі паміж прыладамі.
 firefoxview-tabpickup-synctabs-learn-how = Даведацца, як
 firefoxview-tabpickup-synctabs-primarybutton = Сінхранізаваць адкрытыя карткі
+firefoxview-syncedtabs-synctabs-header = Абнавіце налады сінхранізацыі
+firefoxview-syncedtabs-synctabs-description = Каб бачыць карткі з іншых прылад, трэба сінхранізаваць адкрытыя карткі.
+firefoxview-syncedtabs-synctabs-checkbox = Дазволіць сінхранізацыю адкрытых картак
 firefoxview-tabpickup-fxa-admin-disabled-header = У ваша арганізацыі сінхранізацыя адключана
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } не можа сінхранізаваць карткі паміж прыладамі, таму што ваш адміністратар адключыў сінхранізацыю.
 firefoxview-tabpickup-network-offline-header = Праверце падлучэнне да Інтэрнэту
@@ -46,6 +55,7 @@ firefoxview-tabpickup-password-locked-header = Увядзіце свой гал�
 firefoxview-tabpickup-password-locked-description = Каб забраць свае карткі, вам трэба будзе ўвесці галоўны пароль у { -brand-short-name }.
 firefoxview-tabpickup-password-locked-link = Падрабязней
 firefoxview-tabpickup-password-locked-primarybutton = Увядзіце галоўны пароль
+firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">Падрабязней</a>
 firefoxview-tabpickup-signed-out-header = Увайдзіце, каб злучыцца зноў
 firefoxview-tabpickup-signed-out-description = Каб аднавіць падключэнне і атрымаць карткі, увайдзіце ў свой { -fxaccount-brand-name }.
 firefoxview-tabpickup-signed-out-primarybutton = Увайсці
@@ -147,9 +157,13 @@ firefoxview-history-site-localhost = (лакальныя файлы)
 ##
 
 firefoxview-show-all-history = Паказаць усю гісторыю
+firefoxview-view-more-browsing-history = Паглядзець больш гісторыі аглядання
 
 ## Message displayed in Firefox View when the user has no history data
 
+firefoxview-history-empty-header = Вярнуцца туды, дзе былі
+firefoxview-history-empty-description = У часе аглядання, старонкі, якія вы наведваеце, будуць з'яўляцца тут.
+firefoxview-history-empty-description-two = Ахова вашай прыватнасці — гэта сутнасць нашай дзейнасці. Вось чаму вы можаце кантраляваць дзеянні, якія запамінае { -brand-short-name }, у сваіх <a data-l10n-name="history-settings-url">наладах гісторыі</a>.
 
 ##
 
@@ -159,6 +173,9 @@ firefoxview-choose-browser-button = Выбраць браўзер
 
 ## Message displayed in Firefox View when the user has chosen to never remember History
 
+firefoxview-dont-remember-history-empty-header = Няма чаго паказаць
+firefoxview-dont-remember-history-empty-description = Ахова вашай прыватнасці з'яўляецца сутнасцю нашай дзейнасці. Вось чаму вы можаце кантраляваць дзеянні, якія запамінае { -brand-short-name }.
+firefoxview-dont-remember-history-empty-description-two = Зыходзячы з вашых цяперашніх налад, { -brand-short-name } не запамінае вашы дзеянні ў часе аглядання. Каб змяніць гэта, <a data-l10n-name="history-settings-url-two">змяніце налады гісторыі, каб запамінаць яе</a>.
 
 ##
 
@@ -169,9 +186,18 @@ firefoxview-import-history-close-button =
 
 ## Text displayed in a dismissable banner to import bookmarks/history from another browser
 
+firefoxview-import-history-header = Імпарт гісторыі з іншага браўзера
+firefoxview-import-history-description = Зрабіце { -brand-short-name } сваім паўсядзённым браўзерам. Імпартуйце гісторыю аглядання, закладкі і іншае.
 
 ## Message displayed in Firefox View when the user has no recently closed tabs data
 
+firefoxview-recentlyclosed-empty-header = Закрылі картку занадта рана?
+firefoxview-recentlyclosed-empty-description = Тут вы знойдзеце карткі, якія нядаўна закрылі, так што вы можаце хутка адкрыць ізноў любую з іх.
+firefoxview-recentlyclosed-empty-description-two = Каб знайсці даўнія карткі, паглядзіце сваю <a data-l10n-name="history-url">гісторыю аглядання</a>.
 
 ##
 
+
+## This message is displayed below the name of another connected device when it doesn't have any open tabs.
+
+firefoxview-syncedtabs-device-notabs = На гэтай прыладзе няма адкрытых картак

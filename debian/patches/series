@@ -1,4 +1,3 @@
-fixes/Bug-1842933-Use-NEON_FLAGS-instead-of-VPX_ASFLAGS-fo.patch
 debian-hacks/Avoid-wrong-sessionstore-data-to-keep-windows-out-of.patch
 debian-hacks/Add-another-preferences-directory-for-applications-p.patch
 debian-hacks/Add-a-2-minutes-timeout-on-xpcshell-tests.patch

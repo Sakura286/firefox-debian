@@ -27,12 +27,12 @@ migration-wizard-selection-option-with-profile = { $sourceBrowser } — { $profi
 migration-wizard-migrator-display-name-brave = Brave
 migration-wizard-migrator-display-name-canary = Chrome Canary
 migration-wizard-migrator-display-name-chrome = Chrome
-migration-wizard-migrator-display-name-chrome-beta = Chrome Beta
+migration-wizard-migrator-display-name-chrome-beta = Chrome Bèta
 migration-wizard-migrator-display-name-chrome-dev = Chrome Dev
 migration-wizard-migrator-display-name-chromium = Chromium
 migration-wizard-migrator-display-name-chromium-360se = 360 Secure Browser
 migration-wizard-migrator-display-name-chromium-edge = Microsoft Edge
-migration-wizard-migrator-display-name-chromium-edge-beta = Microsoft Edge Beta
+migration-wizard-migrator-display-name-chromium-edge-beta = Microsoft Edge Bèta
 migration-wizard-migrator-display-name-edge-legacy = Microsoft Edge ancian
 migration-wizard-migrator-display-name-firefox = Firefox
 migration-wizard-migrator-display-name-file-password-csv = Senhal a partir d’un fichièr CSV
@@ -158,7 +158,14 @@ migration-list-payment-methods-label = metòdes de pagament
 ##
 
 migration-wizard-progress-header = Importacion de las donadas
+# This header appears in the final page of the migration wizard only if
+# all resources were imported successfully.
 migration-wizard-progress-done-header = Donadas importadas amb succès
+# This header appears in the final page of the migration wizard if only
+# some of the resources were imported successfully. This is meant to be
+# distinct from migration-wizard-progress-done-header, which is only shown
+# if all resources were imported successfully.
+migration-wizard-progress-done-with-warnings-header = Importacion de las donadas acabada
 migration-wizard-progress-icon-in-progress =
     .aria-label = Importacion…
 migration-wizard-progress-icon-completed =

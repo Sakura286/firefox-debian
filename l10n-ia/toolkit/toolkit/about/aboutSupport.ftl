@@ -18,6 +18,10 @@ support-addons-type = Typo
 support-addons-enabled = Activate
 support-addons-version = Version
 support-addons-id = ID
+legacy-user-stylesheets-title = Ancian folios de stilo de usator
+legacy-user-stylesheets-enabled = Active
+legacy-user-stylesheets-stylesheet-types = Folios de stilo
+legacy-user-stylesheets-no-stylesheets-found = Nulle folios de stilo trovate
 security-software-title = Software de securitate
 security-software-type = Typo
 security-software-name = Nomine
@@ -77,6 +81,7 @@ app-basics-key-mozilla = Clave del servicio de localisation de Mozilla
 app-basics-safe-mode = Modo secur
 app-basics-memory-size = Dimension de memoria (RAM)
 app-basics-disk-available = Spatio de disco disponibile
+app-basics-pointing-devices = Indicante apparatos
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
@@ -400,3 +405,10 @@ support-remote-experiments-see-about-studies = Vide <a data-l10n-name="support-a
 support-remote-features-title = Functiones remote
 support-remote-features-name = Nomine
 support-remote-features-status = Stato
+
+## Pointing devices
+
+pointing-device-mouse = Mus
+pointing-device-touchscreen = Schermo tactile
+pointing-device-pen-digitizer = Penna digitalisator
+pointing-device-none = Nulle dispositivo de punctage

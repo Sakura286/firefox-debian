@@ -21,7 +21,6 @@ browser-main-window-window-titles =
     .data-title-private = Прыватнае агляданне { -brand-full-name }
     .data-content-title-default = { $content-title } — { -brand-full-name }
     .data-content-title-private = { $content-title } — Прыватнае агляданне { -brand-full-name }
-
 # These are the default window titles on macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -44,13 +43,11 @@ browser-main-window-mac-window-titles =
     .data-title-private = { -brand-full-name } — Прыватнае агляданне
     .data-content-title-default = { $content-title }
     .data-content-title-private = { $content-title } — Прыватнае агляданне
-
 # This gets set as the initial title, and is overridden as soon as we start
 # updating the titlebar based on loaded tabs or private browsing state.
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
-
 # The non-variable portion of this MUST match the translation of
 # "PRIVATE_BROWSING_SHORTCUT_TITLE" in custom.properties
 private-browsing-shortcut-text-2 = Прыватнае агляданне { -brand-shortcut-name }
@@ -113,7 +110,6 @@ urlbar-search-tips-confirm-short = Зразумела
 # localized equivalent.
 urlbar-tip-icon-description =
     .alt = Парада:
-
 urlbar-result-menu-button =
     .title = Адкрыць меню
 urlbar-result-menu-button-feedback = Водгук
@@ -135,10 +131,8 @@ urlbar-result-menu-tip-get-help =
 
 urlbar-search-tips-onboard = Уводзьце менш, знаходзьце больш: Пошук { $engineName } наўпрост у адрасным радку.
 urlbar-search-tips-redirect-2 = Пачніце свой пошук у адрасным радку, каб пабачыць прапановы ад { $engineName } і з вашай гісторыі аглядання.
-
 # Make sure to match the name of the Search panel in settings.
 urlbar-search-tips-persist = Пошук стаў прасцейшым. Паспрабуйце ўдакладніць свой пошукавы запыт тут, у адрасным радку. Каб паказваць URL-адрас замест гэтага, наведайце раздзел «Пошук» у наладах.
-
 # Prompts users to use the Urlbar when they are typing in the domain of a
 # search engine, e.g. google.com or amazon.com.
 urlbar-tabtosearch-onboard = Выберыце гэты ярлык, каб хутчэй знайсці патрэбнае.
@@ -176,12 +170,10 @@ urlbar-midi-blocked =
     .tooltiptext = Вы заблакавалі доступ да MIDI для гэтага сайта.
 urlbar-install-blocked =
     .tooltiptext = Вы заблакавалі ўсталяванне дадаткаў з гэтага сайта.
-
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the edit bookmark command.
 urlbar-star-edit-bookmark =
     .tooltiptext = Правіць гэту закладку ({ $shortcut })
-
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
@@ -210,10 +202,8 @@ full-screen-exit =
 # This string prompts the user to use the list of search shortcuts in
 # the Urlbar and searchbar.
 search-one-offs-with-title = Гэтым разам шукаць у:
-
 search-one-offs-change-settings-compact-button =
     .tooltiptext = Змяніць налады пошуку
-
 search-one-offs-context-open-new-tab =
     .label = Шукаць у новай картцы
     .accesskey = к
@@ -223,14 +213,12 @@ search-one-offs-context-set-as-default =
 search-one-offs-context-set-as-default-private =
     .label = Усталяваць як прадвызначаны пашукавік для прыватных акон
     .accesskey = з
-
 # Search engine one-off buttons with an @alias shortcut/keyword.
 # Variables:
 #  $engineName (String): The name of the engine.
 #  $alias (String): The @alias shortcut/keyword.
 search-one-offs-engine-with-alias =
     .tooltiptext = { $engineName } ({ $alias })
-
 # Shown when adding new engines from the address bar shortcut buttons or context
 # menu, or from the search bar shortcut buttons.
 # Variables:
@@ -267,71 +255,54 @@ search-one-offs-actions =
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = Паглядзець дадаткі
 quickactions-cmd-addons2 = дадаткі
-
 # Opens the bookmarks library window
 quickactions-bookmarks2 = Кіраванне закладкамі
 quickactions-cmd-bookmarks = закладкі
-
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Ачысціць гісторыю
 quickactions-cmd-clearhistory = ачысціць гісторыю
-
 # Opens about:downloads page
 quickactions-downloads2 = Паглядзець сцягванні
 quickactions-cmd-downloads = сцягванні
-
 # Opens about:addons page in the extensions section
 quickactions-extensions = Кіраваць пашырэннямі
 quickactions-cmd-extensions = пашырэнні
-
 # Opens the devtools web inspector
 quickactions-inspector2 = Адкрыць Інструменты распрацоўшчыка
 quickactions-cmd-inspector = інспектар, прылады распрацоўшчыка
-
 # Opens about:logins
 quickactions-logins2 = Кіраванне паролямі
 quickactions-cmd-logins = лагіны, паролі
-
 # Opens about:addons page in the plugins section
 quickactions-plugins = Кіраваць плагінамі
 quickactions-cmd-plugins = плагіны
-
 # Opens the print dialog
 quickactions-print2 = Друкаваць старонку
 quickactions-cmd-print = друк
-
 # Opens a new private browsing window
 quickactions-private2 = Адкрыць прыватнае акно
 quickactions-cmd-private = прыватнае агляданне
-
 # Opens a SUMO article explaining how to refresh
 quickactions-refresh = Ачысціць { -brand-short-name }
 quickactions-cmd-refresh = абнавіць
-
 # Restarts the browser
 quickactions-restart = Перазапусціць { -brand-short-name }
 quickactions-cmd-restart = перазапусціць
-
 # Opens the screenshot tool
 quickactions-screenshot3 = Зрабіць здымак экрана
 quickactions-cmd-screenshot = здымак экрана
-
 # Opens about:preferences
 quickactions-settings2 = Кіраваць наладамі
 quickactions-cmd-settings = налады, перавагі, параметры
-
 # Opens about:addons page in the themes section
 quickactions-themes = Кіраваць тэмамі
 quickactions-cmd-themes = тэмы
-
 # Opens a SUMO article explaining how to update the browser
 quickactions-update = Абнавіць { -brand-short-name }
 quickactions-cmd-update = абнавіць
-
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Паглядзець зыходнік старонкі
 quickactions-cmd-viewsource = прагляд зыходнага тэксту, код
-
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
     .title = Даведацца больш пра хуткія дзеянні
@@ -358,7 +329,6 @@ bookmark-panel-show-editor-checkbox =
     .accesskey = П
 bookmark-panel-save-button =
     .label = Захаваць
-
 # Width of the bookmark panel.
 # Should be large enough to fully display the Done and
 # Cancel/Remove Bookmark buttons.
@@ -386,9 +356,9 @@ identity-passive-loaded = Некаторыя часткі гэтай старо�
 identity-active-loaded = Вы адключылі ахову на гэтай старонцы.
 identity-weak-encryption = Гэта старонка ўжывае слабы тып шыфравання.
 identity-insecure-login-forms = Лагіны, уведзеныя на гэтай старонцы, могуць быць скампраметаваны.
-
 identity-https-only-connection-upgraded = (абноўлена да HTTPS)
 identity-https-only-label = Рэжым «Толькі HTTPS»
+identity-https-only-label2 = Аўтаматычна абнаўляць гэты сайт на бяспечнае злучэнне
 identity-https-only-dropdown-on =
     .label = Укл.
 identity-https-only-dropdown-off =
@@ -397,12 +367,12 @@ identity-https-only-dropdown-off-temporarily =
     .label = Часова выкл.
 identity-https-only-info-turn-on2 = Уключыце рэжым "толькі HTTPS", калі хочаце, каб { -brand-short-name } па магчымасці абнаўляў злучэння.
 identity-https-only-info-turn-off2 = Калі старонка выглядае няспраўнай, магчыма, вы захочаце адключыць рэжым "Толькі HTTPS" для гэтага сайта, каб перазагрузіць праз небяспечны HTTP.
+identity-https-only-info-turn-on3 = Уключыце абнаўленне да HTTPS для гэтага сайта, калі хочаце, каб { -brand-short-name } па магчымасці абнаўляў злучэнне.
+identity-https-only-info-turn-off3 = Калі старонка выглядае няспраўнай, магчыма, вы захочаце адключыць абнаўленне на HTTPS для гэтага сайта, каб перазагрузіць праз небяспечны HTTP.
 identity-https-only-info-no-upgrade = Не ўдалося абнавіць злучэнне з HTTP.
-
 identity-permissions-storage-access-header = Міжсайтавыя кукі
 identity-permissions-storage-access-hint = Гэтыя ўдзельнікі могуць выкарыстоўваць міжсайтавыя кукі і дадзеныя сайта, пакуль вы знаходзіцеся на гэтым сайце.
 identity-permissions-storage-access-learn-more = Даведацца больш
-
 identity-permissions-reload-hint = Магчыма, вам спатрэбіцца перазагрузіць старонку, каб змены пачалі дзейнічаць.
 identity-clear-site-data =
     .label = Выдаліць кукі і дадзеныя сайтаў…
@@ -465,7 +435,6 @@ browser-tab-mute =
         [few] ПРЫБРАЦЬ ГУК { $count } КАРТАК
        *[many] ПРЫБРАЦЬ ГУК { $count } КАРТАК
     }
-
 browser-tab-unmute =
     { $count ->
         [1] УЗНАВІЦЬ ГУК КАРТКІ
@@ -473,7 +442,6 @@ browser-tab-unmute =
         [few] УЗНАВІЦЬ ГУК { $count } КАРТАК
        *[many] УЗНАВІЦЬ ГУК { $count } КАРТАК
     }
-
 browser-tab-unblock =
     { $count ->
         [1] ПРАЙГРАЦЬ КАРТКУ
@@ -487,7 +455,6 @@ browser-tab-unblock =
 browser-import-button2 =
     .label = Імпартаваць закладкі…
     .tooltiptext = Імпартаваць закладкі з іншага браўзера ў { -brand-short-name }.
-
 bookmarks-toolbar-empty-message = Для хуткага доступу размясціце закладкі тут, на паліцы закладак. <a data-l10n-name="manage-bookmarks">Кіраванне закладкамі…</a>
 
 ## WebRTC Pop-up notifications
@@ -528,7 +495,6 @@ enable-devtools-popup-description2 = Каб выкарыстоўваць кла�
 # engine is unknown.
 urlbar-placeholder =
     .placeholder = Шукаць ці ўвесці адрас
-
 # This placeholder is used in search mode with search engines that search the
 # entire web.
 # Variables
@@ -537,7 +503,6 @@ urlbar-placeholder =
 urlbar-placeholder-search-mode-web-2 =
     .placeholder = Пошук у Інтэрнэце
     .aria-label = Пошук з дапамогай { $name }
-
 # This placeholder is used in search mode with search engines that search a
 # specific site (e.g., Amazon).
 # Variables
@@ -546,32 +511,26 @@ urlbar-placeholder-search-mode-web-2 =
 urlbar-placeholder-search-mode-other-engine =
     .placeholder = Увядзіце пошукавыя тэрміны
     .aria-label = Шукаць на { $name }
-
 # This placeholder is used when searching bookmarks.
 urlbar-placeholder-search-mode-other-bookmarks =
     .placeholder = Увядзіце пошукавыя тэрміны
     .aria-label = Шукаць закладкі
-
 # This placeholder is used when searching history.
 urlbar-placeholder-search-mode-other-history =
     .placeholder = Увядзіце пошукавыя тэрміны
     .aria-label = Шукаць у гісторыі
-
 # This placeholder is used when searching open tabs.
 urlbar-placeholder-search-mode-other-tabs =
     .placeholder = Увядзіце пошукавыя тэрміны
     .aria-label = Шукаць карткі
-
 # This placeholder is used when searching quick actions.
 urlbar-placeholder-search-mode-other-actions =
     .placeholder = Увядзіце пошукавыя тэрміны
     .aria-label = Дзеянні пошуку
-
 # Variables
 #  $name (String): the name of the user's default search engine
 urlbar-placeholder-with-name =
     .placeholder = Шукайце ў { $name } або ўвядзіце адрас
-
 # Variables
 #  $component (String): the name of the component which forces remote control.
 #    Example: "DevTools", "Marionette", "RemoteAgent".
@@ -581,11 +540,9 @@ urlbar-permissions-granted =
     .tooltiptext = Вы далі гэтаму сайту дадатковыя дазволы.
 urlbar-switch-to-tab =
     .value = Пераключыцца ў картку:
-
 # Used to indicate that a selected autocomplete entry is provided by an extension.
 urlbar-extension =
     .value = Пашырэнне:
-
 urlbar-go-button =
     .tooltiptext = Пайсці па адрасе, які зараз у адрасным радку
 urlbar-page-action-button =
@@ -610,6 +567,8 @@ urlbar-result-action-search-w-engine = Пошук з дапамогай { $engin
 urlbar-result-action-sponsored = Спонсарскі
 urlbar-result-action-switch-tab = Пераключыцца ў картку
 urlbar-result-action-visit = Наведаць
+# Allows the user to visit a URL that was previously copied to the clipboard.
+urlbar-result-action-visit-from-your-clipboard = Наведаць з буфера абмену
 # Directs a user to press the Tab key to perform a search with the specified
 # engine.
 # Variables
@@ -653,14 +612,12 @@ urlbar-result-action-search-actions = Пошукавыя дзеянні
 # urlbar results.
 urlbar-group-firefox-suggest =
     .label = { -firefox-suggest-brand-name }
-
 # A label shown above the search suggestions group in the urlbar results. It
 # should use sentence case.
 # Variables
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = Прапановы { $engine }
-
 # A label shown above Quick Actions in the urlbar results.
 urlbar-group-quickactions =
     .label = Хуткія дзеянні
@@ -680,10 +637,8 @@ reader-view-close-button =
 
 picture-in-picture-urlbar-button-open =
     .tooltiptext = Адкрыць "выяву ў выяве" ({ $shortcut })
-
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Закрыць "выяву ў выяве" ({ $shortcut })
-
 picture-in-picture-panel-header = Выява ў выяве
 picture-in-picture-panel-headline = Гэты сайт не рэкамендуе функцыю «Выява ў выяве».
 picture-in-picture-panel-body = Відэа можа адлюстроўвацца не так, як меркаваў распрацоўшчык, калі ўключана функцыя «Выява ў выяве».
@@ -697,19 +652,14 @@ picture-in-picture-enable-toggle =
 #  $domain (String): the domain that is full screen, e.g. "mozilla.org"
 fullscreen-warning-domain = <span data-l10n-name="domain">{ $domain }</span> цяпер поўнаэкранны
 fullscreen-warning-no-domain = Гэты дакумент цяпер поўнаэкранны
-
-
 fullscreen-exit-button = Выйсці з поўнаэкраннага рэжыму (Esc)
 # "esc" is lowercase on mac keyboards, but uppercase elsewhere.
 fullscreen-exit-mac-button = Выйсці з поўнаэкраннага рэжыму (esc)
-
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
 # Variables
 #  $domain (String): the domain that is using pointer-lock, e.g. "mozilla.org"
 pointerlock-warning-domain = <span data-l10n-name="domain">{ $domain }</span> кіруе вашым указальнікам. Націсніце Esc, каб узяць кіраванне.
 pointerlock-warning-no-domain = Гэты дакумент кіруе вашым указальнікам. Націсніце Esc, каб узяць кіраванне.
-
-## Subframe crash notification
 
 ## Bookmarks panels, menus and toolbar
 
@@ -764,7 +714,6 @@ bookmarks-tools =
     .label = Прылады закладак
 bookmarks-subview-edit-bookmark =
     .label = Правіць гэтую закладку…
-
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -778,7 +727,6 @@ bookmarks-toolbar-placeholder =
     .title = Элементы паліцы закладак
 bookmarks-toolbar-placeholder-button =
     .label = Элементы паліцы закладак
-
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-subview-bookmark-tab =
     .label = Зрабіць закладку на дзейную картку…
@@ -813,35 +761,28 @@ toolbar-settings-button =
             [macos] Адкрыць налады ({ $shortcut })
            *[other] Адкрыць налады
         }
-
 toolbar-overflow-customize-button =
     .label = Уладкаванне паліцы прылад…
     .accesskey = У
-
 toolbar-button-email-link =
     .label = Даслаць спасылку поштай
     .tooltiptext = Даслаць спасылку на гэту старонку электроннай поштай
-
 toolbar-button-logins =
     .label = Паролі
     .tooltiptext = Прагляд і кіраванне вашымі захаванымі паролямі
-
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
     .label = Захаваць старонку
     .tooltiptext = Захаваць гэтую старонку ({ $shortcut })
-
 # Variables:
 #  $shortcut (String): keyboard shortcut to open a local file
 toolbar-button-open-file =
     .label = Адкрыць файл
     .tooltiptext = Адкрыць файл ({ $shortcut })
-
 toolbar-button-synced-tabs =
     .label = Сінхранізаваныя карткі
     .tooltiptext = Паказваць карткі з іншых прылад
-
 # Variables
 # $shortcut (string) - Keyboard shortcut to open a new private browsing window
 toolbar-button-new-private-window =
@@ -861,8 +802,6 @@ eme-notifications-drm-content-playing-dismiss-accesskey = А
 panel-save-update-username = Імя карыстальніка
 panel-save-update-password = Пароль
 
-## Add-on removal warning
-
 ##
 
 # "More" item in macOS share menu
@@ -877,7 +816,6 @@ ui-tour-info-panel-close =
 popups-infobar-allow =
     .label = Дазволіць выплыўныя вокны з { $uriHost }
     .accesskey = Д
-
 popups-infobar-block =
     .label = Блакаваць выплыўныя вокны з { $uriHost }
     .accesskey = Д
@@ -887,11 +825,9 @@ popups-infobar-block =
 popups-infobar-dont-show-message =
     .label = Не паказваць паведамленне, калі выплыўныя вокны заблакаваны
     .accesskey = Н
-
 edit-popup-settings =
     .label = Кіраваць наладамі ўсплыўных вокнаў…
     .accesskey = ь
-
 picture-in-picture-hide-toggle =
     .label = Схаваць пераключальнік Выява ў выяве
     .accesskey = р
@@ -902,7 +838,6 @@ picture-in-picture-hide-toggle =
 picture-in-picture-move-toggle-right =
     .label = Перанесці пераключальнік «Выява ў выяве» на правы бок
     .accesskey = п
-
 picture-in-picture-move-toggle-left =
     .label = Перанесці пераключальнік «Выява ў выяве» на левы бок
     .accesskey = л
@@ -917,39 +852,30 @@ picture-in-picture-move-toggle-left =
 # this container is a toolbar. This avoids double-speaking.
 navbar-accessible =
     .aria-label = Навігацыя
-
 navbar-downloads =
     .label = Сцягванні
-
 navbar-overflow =
     .tooltiptext = Іншыя інструменты…
-
 # Variables:
 #   $shortcut (String): keyboard shortcut to print the page
 navbar-print =
     .label = Друкаваць
     .tooltiptext = Друкаваць старонку… ({ $shortcut })
-
 navbar-home =
     .label = Дадому
     .tooltiptext = Хатняя старонка { -brand-short-name }
-
 navbar-library =
     .label = Бібліятэка
     .tooltiptext = Паказаць гісторыю, захаваныя закладкі і іншае
-
 navbar-search =
     .title = Пошук
-
 # Name for the tabs toolbar as spoken by screen readers. The word
 # "toolbar" is appended automatically and should not be included in
 # in the string
 tabs-toolbar =
     .aria-label = Карткі браўзера
-
 tabs-toolbar-new-tab =
     .label = Новая картка
-
 tabs-toolbar-list-all-tabs =
     .label = Пералічыць усе карткі
     .tooltiptext = Пералічыць усе карткі
@@ -966,7 +892,6 @@ data-reporting-notification-message = { -brand-short-name } аўтаматычн
 data-reporting-notification-button =
     .label = Выбраць, чым дзяліцца
     .accesskey = В
-
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = Прыватнае агляданне
 
@@ -998,21 +923,16 @@ unified-extensions-button-quarantined =
 
 refresh-blocked-refresh-label = { -brand-short-name } прадухіліў самастойнае абнаўленне старонкі.
 refresh-blocked-redirect-label = { -brand-short-name } прадухіліў аўтаматычнае перанакіраванне з гэтай старонкі на іншую.
-
 refresh-blocked-allow =
     .label = Дазволіць
     .accesskey = Д
 
 ## Firefox Relay integration
 
-## Popup Notification
-
 firefox-relay-offer-why-to-use-relay = Нашы бяспечныя, простыя ў выкарыстанні маскі абараняюць вашу асобу і прадухіляюць спам, хаваючы ваш адрас электроннай пошты.
-
 # Variables:
 #  $useremail (String): user email that will receive messages
 firefox-relay-offer-what-relay-provides = Усе электронныя лісты, адпраўленыя на вашы электронныя маскі, будуць перанакіраваны на <strong>{ $useremail }</strong> (калі вы не вырашыце іх заблакаваць).
-
 firefox-relay-offer-legal-notice = Націскаючы «Выкарыстоўваць маску электроннай пошты», вы згаджаецеся з <label data-l10n-name="tos-url">Умовамі абслугоўвання</label> і <label data-l10n-name="privacy-url">Паведамленнем аб прыватнасці</label>.
 
 ## Add-on Pop-up Notifications
@@ -1051,7 +971,6 @@ popup-warning-button =
             [windows] Н
            *[other] Н
         }
-
 # Variables:
 #   $popupURI (String): the URI for the pop-up window
 popup-show-popup-menuitem =

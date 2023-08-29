@@ -69,6 +69,7 @@ migration-passwords-from-file-success-header = Passord importerte
 migration-passwords-from-file = Ser etter passord i fila
 migration-passwords-new = Nye passord
 migration-passwords-updated = Eksisterande passord
+migration-passwords-from-file-no-valid-data = Fila inneheld ingen gyldige passorddata. Vel ei anna fil.
 migration-passwords-from-file-picker-title = Importer passordfil
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
@@ -108,6 +109,7 @@ migration-bookmarks-from-file-picker-title = Importer bokmerkefil
 migration-bookmarks-from-file-progress-header = Importerer bokmerke
 migration-bookmarks-from-file = Bokmerke
 migration-bookmarks-from-file-success-header = Bokmerka vart importerte
+migration-bookmarks-from-file-no-valid-data = Fila inneheld ingen bokmerkedata. Vel ei anna fil.
 # A description for the .html file format that may be shown as the file type
 # filter by the operating system.
 migration-bookmarks-from-file-html-filter-title =
@@ -156,7 +158,14 @@ migration-list-payment-methods-label = betalingsmåtar
 ##
 
 migration-wizard-progress-header = Importerer data
+# This header appears in the final page of the migration wizard only if
+# all resources were imported successfully.
 migration-wizard-progress-done-header = Data vart importert
+# This header appears in the final page of the migration wizard if only
+# some of the resources were imported successfully. This is meant to be
+# distinct from migration-wizard-progress-done-header, which is only shown
+# if all resources were imported successfully.
+migration-wizard-progress-done-with-warnings-header = Import av data fullført
 migration-wizard-progress-icon-in-progress =
     .aria-label = Importerer…
 migration-wizard-progress-icon-completed =
@@ -213,6 +222,10 @@ migration-wizard-progress-success-extensions =
 #   $matched (Number): the number of matched imported extensions
 #   $quantity (Number): the number of total extensions found during import
 migration-wizard-progress-partial-success-extensions = { $matched } av { $quantity } utvidingar
+# Shown in the migration wizard if there are no matched extensions
+# on import from supported browsers.
+migration-wizard-progress-no-matched-extensions = Ingen matchande utvidingar
+migration-wizard-progress-extensions-addons-link = Bla i utvidingar for { -brand-short-name }
 
 ##
 

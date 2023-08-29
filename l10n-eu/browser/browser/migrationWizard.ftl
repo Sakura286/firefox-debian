@@ -116,6 +116,16 @@ migration-bookmarks-from-file-html-filter-title =
 # A description for the .json file format that may be shown as the file type
 # filter by the operating system.
 migration-bookmarks-from-file-json-filter-title = JSON fitxategia
+# Shown in the migration wizard after importing bookmarks from a file
+# has completed.
+#
+# Variables:
+#  $newEntries (Number): the number of imported bookmarks.
+migration-wizard-progress-success-new-bookmarks =
+    { $newEntries ->
+        [one] Laster-marka { $newEntries }
+       *[other] { $newEntries } laster-marka
+    }
 migration-import-button-label = Inportatu
 migration-choose-to-import-from-file-button-label = Inportatu fitxategitik
 migration-import-from-file-button-label = Hautatu fitxategia
@@ -142,7 +152,14 @@ migration-list-payment-methods-label = ordainketa metodoak
 ##
 
 migration-wizard-progress-header = Datuak inportatzen
+# This header appears in the final page of the migration wizard only if
+# all resources were imported successfully.
 migration-wizard-progress-done-header = Datuak ondo inportatu dira
+# This header appears in the final page of the migration wizard if only
+# some of the resources were imported successfully. This is meant to be
+# distinct from migration-wizard-progress-done-header, which is only shown
+# if all resources were imported successfully.
+migration-wizard-progress-done-with-warnings-header = Datuen inportazioa burututa
 migration-wizard-progress-icon-in-progress =
     .aria-label = Inportatzen…
 migration-wizard-progress-icon-completed =

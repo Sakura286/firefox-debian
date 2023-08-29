@@ -23,14 +23,23 @@ firefoxview-tabpickup-progress-label = { $percentValue }% concluído
 firefoxview-tabpickup-step-signin-header = Alterne facilmente entre dispositivos
 firefoxview-tabpickup-step-signin-description = Para obter os separadores do seu telemóvel aqui, primeiro, entre ou crie uma conta.
 firefoxview-tabpickup-step-signin-primarybutton = Continuar
+firefoxview-syncedtabs-signin-header = Obtém separadores de qualquer sítio
+firefoxview-syncedtabs-signin-description = Para ver os seus separadores onde quer que utilize o { -brand-product-name }, inicie sessão na sua conta. Se não tiver uma conta, iremos indicar os passos para se registar.
+firefoxview-syncedtabs-signin-primarybutton = Iniciar sessão ou registar
 firefoxview-tabpickup-adddevice-header = Sincronize o { -brand-product-name } no seu telemóvel ou tablet
 firefoxview-tabpickup-adddevice-description = Descarregue o { -brand-product-name } para dispositivos móveis e inicie sessão no mesmo.
 firefoxview-tabpickup-adddevice-learn-how = Saber mais
 firefoxview-tabpickup-adddevice-primarybutton = Obtenha o { -brand-product-name } para dispositivos móveis.
+firefoxview-syncedtabs-adddevice-header = Iniciar sessão no { -brand-product-name } nos seus outros dispositivos
+firefoxview-syncedtabs-adddevice-description = Para ver os seus separadores onde quer que utilize o { -brand-product-name }, inicie sessão em todos os seus dispositivos. Saiba como <a data-l10n-name="url">associar dispositivos adicionais</a>.
+firefoxview-syncedtabs-adddevice-primarybutton = Experimente o { -brand-product-name } para dispositivos móveis
 firefoxview-tabpickup-synctabs-header = Ativar sincronização de separadores
 firefoxview-tabpickup-synctabs-description = Permitir que o { -brand-short-name } partilhe separadores entre dispositivos.
 firefoxview-tabpickup-synctabs-learn-how = Saber mais
 firefoxview-tabpickup-synctabs-primarybutton = Sincronizar separadores abertos
+firefoxview-syncedtabs-synctabs-header = Atualize as suas definições de sincronização
+firefoxview-syncedtabs-synctabs-description = Para ver os separadores de outros dispositivos, precisa de sincronizar os seus separadores abertos.
+firefoxview-syncedtabs-synctabs-checkbox = Permitir que separadores abertos sejam sincronizados
 firefoxview-tabpickup-fxa-admin-disabled-header = A sua organização desativou a sincronização
 firefoxview-tabpickup-fxa-admin-disabled-description = O { -brand-short-name } não consegue sincronizar separadores entre dispositivos porque o seu administrador desativou a sincronização.
 firefoxview-tabpickup-network-offline-header = Verifique a sua ligação à Internet
@@ -46,6 +55,7 @@ firefoxview-tabpickup-password-locked-header = Introduza a sua Palavra-passe pri
 firefoxview-tabpickup-password-locked-description = Para obter os seus separadores, terá de inserir a Palavra-passe principal no { -brand-short-name }.
 firefoxview-tabpickup-password-locked-link = Saber mais
 firefoxview-tabpickup-password-locked-primarybutton = Inserir a Palavra-passe principal
+firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">Saber mais</a>
 firefoxview-tabpickup-signed-out-header = Iniciar sessão para restabelecer a ligação
 firefoxview-tabpickup-signed-out-description = Para reassociar e aceder aos seus separadores, inicie sessão na { -fxaccount-brand-name }.
 firefoxview-tabpickup-signed-out-primarybutton = Iniciar sessão
@@ -92,6 +102,8 @@ firefoxview-overview-header = Navegação recente
 firefoxview-history-nav = Histórico
     .title = Histórico
 firefoxview-history-header = Histórico
+firefoxview-history-context-delete = Apagar do histórico
+    .accesskey = A
 
 ## Open Tabs in this context refers to all open tabs in the browser
 
@@ -113,7 +125,7 @@ firefoxview-synced-tabs-header = Separadores de outros dispositivos
 
 ##
 
-# Used for a link in collapsible cards, in the 'Recent browsing' page of Firefox View
+# Used for a link in collapsible cards, in the ’Recent browsing’ page of Firefox View
 firefoxview-view-all-link = Ver tudo
 # Variables:
 #   $winID (Number) - The index of the owner window for this set of tabs
@@ -137,8 +149,53 @@ firefoxview-history-date-today = Hoje - { DATETIME($date, dateStyle: "full") }
 firefoxview-history-date-yesterday = Ontem - { DATETIME($date, dateStyle: "full") }
 firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
 firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+firefoxview-history-site-localhost = (ficheiros locais)
 
 ##
 
 firefoxview-show-all-history = Mostrar todo o histórico
 firefoxview-view-more-browsing-history = Ver mais histórico de navegação
+
+## Message displayed in Firefox View when the user has no history data
+
+firefoxview-history-empty-header = Regresse para onde já esteve
+firefoxview-history-empty-description = Enquanto navega, as páginas visitadas serão listadas aqui.
+firefoxview-history-empty-description-two = Proteger a sua privacidade está no centro do que fazemos. É por isto que pode controlar a atividade que o { -brand-short-name } guarda, nas suas <a data-l10n-name="history-settings-url">definições do histórico</a>.
+
+##
+
+# Button text for choosing a browser within the ’Import history from another browser’ banner
+firefoxview-choose-browser-button = Escolher o navegador
+    .title = Escolher o navegador
+
+## Message displayed in Firefox View when the user has chosen to never remember History
+
+firefoxview-dont-remember-history-empty-header = Nada a mostrar
+firefoxview-dont-remember-history-empty-description = Proteger a sua privacidade está no centro do que fazemos. É por isto que pode controlar a atividade que o { -brand-short-name } guarda.
+firefoxview-dont-remember-history-empty-description-two = Com base nas suas definições atuais, o { -brand-short-name } não guarda a sua atividade enquanto você navega. Para mudar isto, <a data-l10n-name="history-settings-url-two">altere as suas definições do histórico para guardar o seu histórico</a>.
+
+##
+
+# This label is read by screen readers when focusing the close button for the "Import history from another browser" banner in Firefox View
+firefoxview-import-history-close-button =
+    .aria-label = Fechar
+    .title = Fechar
+
+## Text displayed in a dismissable banner to import bookmarks/history from another browser
+
+firefoxview-import-history-header = Importar histórico de outro navegador
+firefoxview-import-history-description = Faça do { -brand-short-name } o seu navegador de eleição. Importe histórico de navegação, marcadores e muito mais.
+
+## Message displayed in Firefox View when the user has no recently closed tabs data
+
+firefoxview-recentlyclosed-empty-header = Fechou um separador por engano?
+firefoxview-recentlyclosed-empty-description = Aqui poderá encontrar os separadores que fechou recentemente, para que possa reabrir qualquer um dos mesmos rapidamente.
+
+##
+
+
+## This message is displayed below the name of another connected device when it doesn't have any open tabs.
+

@@ -358,17 +358,17 @@ identity-weak-encryption = Эта страница использует слаб
 identity-insecure-login-forms = Учётные данные, вводимые на этой странице, могут быть скомпрометированы.
 identity-https-only-connection-upgraded = (переключено на HTTPS)
 identity-https-only-label = Режим «Только HTTPS»
-identity-https-only-label2 = Автоматически обновить этот сайт для безопасного соединения
+identity-https-only-label2 = Автоматическое переключение этого сайта на безопасное соединение
 identity-https-only-dropdown-on =
-    .label = Включён
+    .label = Включено
 identity-https-only-dropdown-off =
-    .label = Отключён
+    .label = Отключено
 identity-https-only-dropdown-off-temporarily =
-    .label = Временно отключён
+    .label = Временно отключено
 identity-https-only-info-turn-on2 = Включите для этого сайта Режим «Только HTTPS», если хотите, чтобы { -brand-short-name } по возможности переключался на безопасное соединение.
 identity-https-only-info-turn-off2 = Если страница кажется сломанной, вы можете отключить для этого сайта режим «Только HTTPS», чтобы перезагрузить его с использованием незащищённого HTTP.
-identity-https-only-info-turn-on3 = Включите обновление на HTTPS для этого сайта, если хотите, чтобы { -brand-short-name } обновлял соединение, когда это возможно.
-identity-https-only-info-turn-off3 = Если страница кажется неработающей, вы можете отключить обновления на HTTPS для этого сайта, чтобы перезагрузить его с использованием небезопасного HTTP.
+identity-https-only-info-turn-on3 = Включите переключение на HTTPS для этого сайта, если хотите, чтобы { -brand-short-name } переключался на безопасное соединение, когда это возможно.
+identity-https-only-info-turn-off3 = Если страница кажется неработающей, вы можете отключить переключение соединения на HTTPS для этого сайта, чтобы перезагрузить его с использованием небезопасного HTTP.
 identity-https-only-info-no-upgrade = Невозможно переключить соединение с HTTP.
 identity-permissions-storage-access-header = Межсайтовые куки
 identity-permissions-storage-access-hint = Следующие стороны могут использовать межсайтовые куки и данные сайта, пока вы находитесь на этом сайте.
@@ -565,6 +565,8 @@ urlbar-result-action-search-w-engine = Поиск через { $engine }
 urlbar-result-action-sponsored = Спонсировано
 urlbar-result-action-switch-tab = Перейти на вкладку
 urlbar-result-action-visit = Посетить
+# Allows the user to visit a URL that was previously copied to the clipboard.
+urlbar-result-action-visit-from-your-clipboard = Посетить из буфера обмена
 # Directs a user to press the Tab key to perform a search with the specified
 # engine.
 # Variables

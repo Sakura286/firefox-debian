@@ -12,6 +12,9 @@ menu-tools-firefox-view =
 
 firefoxview-page-title = { -firefoxview-brand-name }
 
+firefoxview-page-label =
+  .label = { -firefoxview-brand-name }
+
 firefoxview-close-button =
     .title = Chiudi
     .aria-label = Chiudi
@@ -180,6 +183,11 @@ firefoxview-show-less = Mostra meno
 firefoxview-sort-history-by-date-label = Ordina per data
 firefoxview-sort-history-by-site-label = Ordina per sito
 
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+  .title = Passa a { $url }
+
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
 
@@ -234,3 +242,7 @@ firefoxview-import-history-description = Rendi { -brand-short-name } il tuo brow
 firefoxview-recentlyclosed-empty-header = Hai chiuso una scheda per sbaglio?
 firefoxview-recentlyclosed-empty-description = Qui puoi trovare tutte le schede che hai chiuso di recente, così puoi riaprire velocemente quelle che ti servono.
 firefoxview-recentlyclosed-empty-description-two = Per trovare schede che hai chiuso da più tempo, dai un’occhiata alla tua <a data-l10n-name="history-url">cronologia di navigazione</a>.
+
+## This message is displayed below the name of another connected device when it doesn't have any open tabs.
+
+firefoxview-syncedtabs-device-notabs = Nessuna scheda aperta in questo dispositivo

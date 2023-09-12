@@ -1,2 +1,2 @@
-20230821110938
-https://hg.mozilla.org/releases/mozilla-esr115/rev/bf2f656d025836975b7bf6aeb16901a037a01923
+20230912014149
+https://hg.mozilla.org/releases/mozilla-esr115/rev/2e61ec742c2039eaacac6c4d99c919db51a34b68

@@ -1,3 +1,13 @@
+firefox-esr (115.2.1esr-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fix for mfsa2023-40, also known as CVE-2023-4863.
+
+  * debian/upstream.mk, debian/repack.py: Get l10n sources from zip archives.
+    Thanks David Turner for the initial implementation.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 13 Sep 2023 06:30:23 +0900
+
 firefox-esr (115.2.0esr-1) unstable; urgency=medium
 
   * New upstream release.

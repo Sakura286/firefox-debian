@@ -1,3 +1,10 @@
+firefox-esr (102.15.1esr-1~deb12u1) bookworm-security; urgency=medium
+
+  * New upstream release.
+  * Fix for mfsa2023-40, also known as CVE-2023-4863.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 13 Sep 2023 06:24:13 +0900
+
 firefox-esr (102.15.0esr-1~deb12u1) bookworm-security; urgency=medium
 
   * New upstream release.

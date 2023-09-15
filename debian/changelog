@@ -1,9 +1,9 @@
-firefox-esr (102.15.1esr-1~deb10u1) UNRELEASED; urgency=medium
+firefox-esr (102.15.1esr-1~deb10u1) buster-security; urgency=medium
 
   * New upstream release.
   * Fix for mfsa2023-40, also known as CVE-2023-4863.
 
- -- Emilio Pozuelo Monfort <pochu@debian.org>  Fri, 15 Sep 2023 16:50:27 +0200
+ -- Emilio Pozuelo Monfort <pochu@debian.org>  Fri, 15 Sep 2023 19:34:45 +0200
 
 firefox-esr (102.15.0esr-1~deb10u1) buster-security; urgency=medium
 

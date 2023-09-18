@@ -151,12 +151,20 @@ addon-sitepermission-host = { $host } ostalarirako baimenak
 
 extensions-warning-safe-mode = Modu seguruak gehigarri guztiak desgaitu ditu.
 extensions-warning-check-compatibility = Gehigarrien bateragarritasuna egiaztatzea desgaituta dago. Gehigarri bateraezinak izan ditzakezu.
+extensions-warning-safe-mode2 =
+    .message = Modu seguruak gehigarri guztiak desgaitu ditu.
+extensions-warning-check-compatibility2 =
+    .message = Gehigarrien bateragarritasuna egiaztatzea desgaituta dago. Gehigarri bateraezinak izan ditzakezu.
 extensions-warning-check-compatibility-button = Gaitu
     .title = Gaitu gehigarrien bateragarritasuna egiaztatzea
 extensions-warning-update-security = Gehigarrien eguneraketa-segurtasuna egiaztatzea desgaituta dago. Eguneraketek arriskuan jar zaitzakete.
+extensions-warning-update-security2 =
+    .message = Gehigarrien eguneraketa-segurtasuna egiaztatzea desgaituta dago. Eguneraketek arriskuan jar zaitzakete.
 extensions-warning-update-security-button = Gaitu
     .title = Gaitu gehigarrien eguneraketa-segurtasuna egiaztatzea
 extensions-warning-imported-addons = Mesedez amaitu { -brand-short-name }(e)ra inportatu ziren hedapenen instalazioa.
+extensions-warning-imported-addons2 =
+    .message = Mesedez amaitu { -brand-short-name }(e)ra inportatu ziren hedapenen instalazioa.
 extensions-warning-imported-addons-button = Instalatu hedapenak
 
 ## Strings connected to add-on updates
@@ -222,6 +230,11 @@ shortcuts-duplicate = Bikoiztutako lasterbidea
 # Variables:
 #   $shortcut (string) - Shortcut string for the add-on
 shortcuts-duplicate-warning-message = { $shortcut } behin baino gehiagotan ari da erabiltzen lasterbide gisa. Bikoiztutako lasterbideek espero gabeko portaera eragin lezakete.
+# String displayed when a keyboard shortcut is already assigned to more than one add-on
+# Variables:
+#   $shortcut (string) - Shortcut string for the add-on
+shortcuts-duplicate-warning-message2 =
+    .message = { $shortcut } behin baino gehiagotan ari da erabiltzen lasterbide gisa. Bikoiztutako lasterbideek espero gabeko portaera eragin lezakete.
 # String displayed when a keyboard shortcut is already used by another add-on
 # Variables:
 #   $addon (string) - Name of the add-on
@@ -244,6 +257,9 @@ header-back-button =
 discopane-intro = Aplikazioen antzerako zerak dira hedapenak eta itxurak eta besteak beste ahalbidetzen dute pasahitzak babestea, bideoak deskargatzea, eskaintzak aurkitzea, publizitatea blokeatzea edo nabigatzailearen itxura aldatzea. Software programa txiki hauek hirugarrenek garatuak izan ohi dira. Aparteko segurtasun, errendimendu eta eginbideetarako, hona hemen { -brand-product-name }(e)k <a data-l10n-name="learn-more-trigger">gomendatzen duen</a> hautapen bat.
 # Notice to make user aware that the recommendations are personalized.
 discopane-notice-recommendations = Gomendio hauetako batzuk pertsonalizatuak dira. Instalatuta dituzun hedapenetan, zure hobespenetan eta erabilpen-estatistiketan oinarrituta daude.
+# Notice to make user aware that the recommendations are personalized.
+discopane-notice-recommendations2 =
+    .message = Gomendio hauetako batzuk pertsonalizatuak dira. Instalatuta dituzun hedapenetan, zure hobespenetan eta erabilpen-estatistiketan oinarrituta daude.
 discopane-notice-learn-more = Argibide gehiago
 privacy-policy = Pribatutasun-politika
 # Refers to the author of an add-on, shown below the name of the add-on.
@@ -307,6 +323,9 @@ addon-detail-homepage-label = Hasiera-orria
 addon-detail-rating-label = Balorazioa
 # Message for add-ons with a staged pending update.
 install-postponed-message = Hedapen hau { -brand-short-name } berrabiaraztean eguneratuko da.
+# Message for add-ons with a staged pending update.
+install-postponed-message2 =
+    .message = Hedapen hau { -brand-short-name } berrabiaraztean eguneratuko da.
 install-postponed-button = Eguneratu orain
 # The average rating that the add-on has received.
 # Variables:
@@ -427,13 +446,27 @@ addon-page-options-button =
 # Variables:
 #   $version (string) - Application version.
 details-notification-incompatible = { $name } bateraezina da { -brand-short-name } { $version } bertsioarekin.
+# Variables:
+#   $version (string) - Application version.
+details-notification-incompatible2 =
+    .message = { $name } bateraezina da { -brand-short-name } { $version } bertsioarekin.
 details-notification-incompatible-link = Informazio gehiago
 details-notification-unsigned-and-disabled = Ezin da { $name } gehigarria { -brand-short-name }(r)en erabiltzeko egiaztatu eta desgaitu egin da.
+details-notification-unsigned-and-disabled2 =
+    .message = Ezin da { $name } gehigarria { -brand-short-name }(r)en erabiltzeko egiaztatu eta desgaitu egin da.
 details-notification-unsigned-and-disabled-link = Informazio gehiago
 details-notification-unsigned = Ezin da { $name } gehigarria { -brand-short-name }(r)en erabiltzeko egiaztatu. Kontuz jarraitu.
+details-notification-unsigned2 =
+    .message = Ezin da { $name } gehigarria { -brand-short-name }(r)en erabiltzeko egiaztatu. Kontuz jarraitu.
 details-notification-unsigned-link = Informazio gehiago
 details-notification-blocked = { $name } desgaitu egin da segurtasun- edo egonkortasun-arazoengatik.
+details-notification-blocked2 =
+    .message = { $name } desgaitu egin da segurtasun- edo egonkortasun-arazoengatik.
 details-notification-blocked-link = Informazio gehiago
 details-notification-softblocked = { $name } gehigarriak segurtasun- edo egonkortasun-arazoak eragiten dituela jakina da.
+details-notification-softblocked2 =
+    .message = { $name } gehigarriak segurtasun- edo egonkortasun-arazoak eragiten dituela jakina da.
 details-notification-softblocked-link = Informazio gehiago
 details-notification-gmp-pending = { $name } laster instalatuko da.
+details-notification-gmp-pending2 =
+    .message = { $name } laster instalatuko da.

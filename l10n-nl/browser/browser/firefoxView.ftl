@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = Bekijk uw recente navigatie van vensters en apparaten
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = Sluiten
     .aria-label = Sluiten
@@ -40,6 +45,8 @@ firefoxview-tabpickup-synctabs-primarybutton = Open tabbladen synchroniseren
 firefoxview-syncedtabs-synctabs-header = Werk uw synchronisatie-instellingen bij
 firefoxview-syncedtabs-synctabs-description = Om tabbladen van andere apparaten te zien, moet u uw open tabbladen synchroniseren.
 firefoxview-syncedtabs-synctabs-checkbox = Toestaan dat open tabbladen worden gesynchroniseerd
+firefoxview-syncedtabs-loading-header = Synchroniseren
+firefoxview-syncedtabs-loading-description = Als dit is afgerond, ziet u alle tabbladen die u op andere apparaten hebt geopend. Kom snel terug.
 firefoxview-tabpickup-fxa-admin-disabled-header = Uw organisatie heeft synchronisatie uitgeschakeld
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } kan geen tabbladen synchroniseren tussen apparaten, omdat uw beheerder synchronisatie heeft uitgeschakeld.
 firefoxview-tabpickup-network-offline-header = Controleer uw internetverbinding
@@ -58,6 +65,7 @@ firefoxview-tabpickup-password-locked-primarybutton = Hoofdwachtwoord invoeren
 firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">Meer info</a>
 firefoxview-tabpickup-signed-out-header = Aanmelden om opnieuw te verbinden
 firefoxview-tabpickup-signed-out-description = Meld u aan bij uw { -fxaccount-brand-name } om opnieuw te verbinden en uw tabbladen op te halen.
+firefoxview-tabpickup-signed-out-description2 = Meld u aan bij uw account om opnieuw te verbinden en uw tabbladen op te halen.
 firefoxview-tabpickup-signed-out-primarybutton = Aanmelden
 firefoxview-tabpickup-syncing = Een ogenblik, uw tabbladen worden gesynchroniseerd.
 firefoxview-mobile-promo-header = Haal tabbladen op van uw telefoon of tablet
@@ -141,6 +149,10 @@ firefoxview-show-more = Meer tonen
 firefoxview-show-less = Minder tonen
 firefoxview-sort-history-by-date-label = Sorteren op datum
 firefoxview-sort-history-by-site-label = Sorteren op website
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = Omschakelen naar { $url }
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -201,3 +213,4 @@ firefoxview-recentlyclosed-empty-description-two = Bekijk uw <a data-l10n-name="
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
 firefoxview-syncedtabs-device-notabs = Er zijn geen tabbladen geopend op dit apparaat
+firefoxview-syncedtabs-connect-another-device = Een ander apparaat verbinden

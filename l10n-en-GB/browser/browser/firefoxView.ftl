@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = View recent browsing across windows and devices
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = Close
     .aria-label = Close
@@ -40,6 +45,8 @@ firefoxview-tabpickup-synctabs-primarybutton = Synchronise open tabs
 firefoxview-syncedtabs-synctabs-header = Update your synchronisation settings
 firefoxview-syncedtabs-synctabs-description = To see tabs from other devices, you need to synchronise your open tabs.
 firefoxview-syncedtabs-synctabs-checkbox = Allow open tabs to synchronise
+firefoxview-syncedtabs-loading-header = Synchronisation in progress...
+firefoxview-syncedtabs-loading-description = When it’s done, you’ll see any tabs you have open on other devices. Check back soon.
 firefoxview-tabpickup-fxa-admin-disabled-header = Your organisation has disabled synchronisation
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } is not able to synchronise tabs between devices because your administrator has disabled synchronisation.
 firefoxview-tabpickup-network-offline-header = Check your internet connection
@@ -58,6 +65,7 @@ firefoxview-tabpickup-password-locked-primarybutton = Enter Primary Password
 firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">Learn more</a>
 firefoxview-tabpickup-signed-out-header = Sign in to reconnect
 firefoxview-tabpickup-signed-out-description = To reconnect and grab your tabs, sign in to your { -fxaccount-brand-name }.
+firefoxview-tabpickup-signed-out-description2 = To reconnect and grab your tabs, sign in to your account.
 firefoxview-tabpickup-signed-out-primarybutton = Sign in
 firefoxview-tabpickup-syncing = Sit tight while your tabs synchronise. It’ll be just a moment.
 firefoxview-mobile-promo-header = Grab tabs from your phone or tablet
@@ -141,6 +149,10 @@ firefoxview-show-more = Show more
 firefoxview-show-less = Show less
 firefoxview-sort-history-by-date-label = Sort by date
 firefoxview-sort-history-by-site-label = Sort by site
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = Switch to { $url }
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -201,3 +213,4 @@ firefoxview-recentlyclosed-empty-description-two = To find tabs from longer ago,
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
 firefoxview-syncedtabs-device-notabs = No tabs open on this device
+firefoxview-syncedtabs-connect-another-device = Connect another device

@@ -24,12 +24,14 @@ firefoxview-tabpickup-step-signin-header = สลับระหว่างอ�
 firefoxview-tabpickup-step-signin-description = เมื่อต้องการนำแท็บบนโทรศัพท์ของคุณมาที่นี่ ให้ลงชื่อเข้าหรือสร้างบัญชีก่อน
 firefoxview-tabpickup-step-signin-primarybutton = ดำเนินการต่อ
 firefoxview-syncedtabs-signin-header = หยิบแท็บได้จากทุกที่
+firefoxview-syncedtabs-signin-description = หากต้องการเห็นแท็บต่าง ๆ จากที่ใดก็ตามที่คุณใช้ { -brand-product-name } ให้ลงชื่อเข้าใช้บัญชีของคุณ หากคุณไม่มีบัญชี เราจะแนะนำขั้นตอนต่าง ๆ ในการสมัครให้คุณ
 firefoxview-syncedtabs-signin-primarybutton = ลงชื่อเข้าหรือสมัคร
 firefoxview-tabpickup-adddevice-header = ซิงค์ { -brand-product-name } บนโทรศัพท์หรือแท็บเล็ตของคุณ
 firefoxview-tabpickup-adddevice-description = ดาวน์โหลด { -brand-product-name } สำหรับมือถือแล้วลงชื่อเข้าจากที่นั่น
 firefoxview-tabpickup-adddevice-learn-how = เรียนรู้วิธี
 firefoxview-tabpickup-adddevice-primarybutton = รับ { -brand-product-name } สำหรับมือถือ
 firefoxview-syncedtabs-adddevice-header = ลงชื่อเข้า { -brand-product-name } บนอุปกรณ์อื่น ๆ ของคุณ
+firefoxview-syncedtabs-adddevice-description = หากต้องการเห็นแท็บต่าง ๆ จากที่ใดก็ตามที่คุณใช้ { -brand-product-name } ให้ลงชื่อเข้าใช้บนอุปกรณ์ทั้งหมดของคุณ เรียนรู้วิธีการ<a data-l10n-name="url">เชื่อมต่อกับอุปกรณ์เพิ่มเติม</a>
 firefoxview-syncedtabs-adddevice-primarybutton = ลองใช้ { -brand-product-name } สำหรับมือถือ
 firefoxview-tabpickup-synctabs-header = เปิดการซิงค์แท็บ
 firefoxview-tabpickup-synctabs-description = อนุญาตให้ { -brand-short-name } แบ่งปันแท็บระหว่างอุปกรณ์
@@ -161,6 +163,7 @@ firefoxview-view-more-browsing-history = ดูประวัติการเ
 
 firefoxview-history-empty-header = กลับมายังที่ที่คุณเคยไป
 firefoxview-history-empty-description = ระหว่างที่คุณเรียกดู หน้าที่คุณเยี่ยมชมจะแสดงอยู่ที่นี่
+firefoxview-history-empty-description-two = การปกป้องความเป็นส่วนตัวของคุณเป็นหัวใจสำคัญของสิ่งที่เราทำ นี่คือเหตุผลที่คุณสามารถควบคุมกิจกรรมที่ { -brand-short-name } จดจำได้ใน<a data-l10n-name="history-settings-url">การตั้งค่าประวัติ</a>
 
 ##
 
@@ -190,6 +193,11 @@ firefoxview-import-history-description = ทำให้ { -brand-short-name } �
 
 firefoxview-recentlyclosed-empty-header = ปิดแท็บเร็วเกินไป?
 firefoxview-recentlyclosed-empty-description = ที่นี่จะแสดงแท็บที่เพิ่งปิดไป คุณจึงสามารถเปิดใหม่ได้อย่างรวดเร็ว
+firefoxview-recentlyclosed-empty-description-two = หากต้องการหาแท็บเมื่อนานมาแล้ว ให้ดู<a data-l10n-name="history-url">ประวัติการเข้าชม</a>ของคุณ
 
 ##
 
+
+## This message is displayed below the name of another connected device when it doesn't have any open tabs.
+
+firefoxview-syncedtabs-device-notabs = ไม่มีแท็บที่เปิดบนอุปกรณ์นี้

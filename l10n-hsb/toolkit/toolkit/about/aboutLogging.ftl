@@ -42,6 +42,10 @@ about-logging-preset-media-playback-label = Wothraće medijow
 about-logging-preset-media-playback-description = Module konfigurować, zo byšće problemy medijoweho wothraća diagnosticěrował (nic problemy z widejokonferencami)
 about-logging-preset-webrtc-label = WebRTC
 about-logging-preset-webrtc-description = Module za diagnosticěrowanje problemow z WebRTC protokolować
+about-logging-preset-webgpu-label = WebGPU
+about-logging-preset-webgpu-description = Protokolowe module za diagnosticěrowanje problemow WebGPU
+about-logging-preset-gfx-label = Grafika
+about-logging-preset-gfx-description = Module za diagnosticěrowanje problemow z grafikami protokolować
 about-logging-preset-custom-label = Swójski
 about-logging-preset-custom-description = Protokolowe module manuelnje wubrane
 # Error handling

@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = 跨设备和窗口查看最近浏览活动
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = 关闭
     .aria-label = 关闭
@@ -40,6 +45,8 @@ firefoxview-tabpickup-synctabs-primarybutton = 同步打开的标签页
 firefoxview-syncedtabs-synctabs-header = 更新您的同步设置
 firefoxview-syncedtabs-synctabs-description = 要查看来自其他设备的标签页，您需要同步打开的标签页。
 firefoxview-syncedtabs-synctabs-checkbox = 允许同步打开的标签页
+firefoxview-syncedtabs-loading-header = 正在同步
+firefoxview-syncedtabs-loading-description = 完成后即可看到其他设备上打开的标签页，请稍后回来查看。
 firefoxview-tabpickup-fxa-admin-disabled-header = 您的组织已禁用同步服务
 firefoxview-tabpickup-fxa-admin-disabled-description = 由于您的管理员已禁用同步服务，{ -brand-short-name } 无法跨设备同步标签页。
 firefoxview-tabpickup-network-offline-header = 请检查您的互联网连接
@@ -57,7 +64,8 @@ firefoxview-tabpickup-password-locked-link = 详细了解
 firefoxview-tabpickup-password-locked-primarybutton = 请输入主密码
 firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">了解更多</a>
 firefoxview-tabpickup-signed-out-header = 登录以重新连接
-firefoxview-tabpickup-signed-out-description = 登录 { -fxaccount-brand-name }即可重新连接并取回标签页。
+firefoxview-tabpickup-signed-out-description = 登录 { -fxaccount-brand-name }即可重新连接并接收标签页。
+firefoxview-tabpickup-signed-out-description2 = 登录账户即可重新连接并接收标签页。
 firefoxview-tabpickup-signed-out-primarybutton = 登录
 firefoxview-tabpickup-syncing = 您的标签页正在同步，请稍等片刻。
 firefoxview-mobile-promo-header = 从手机或平板电脑接收标签页
@@ -107,21 +115,21 @@ firefoxview-history-context-delete = 从历史记录中删除
 
 ## Open Tabs in this context refers to all open tabs in the browser
 
-firefoxview-opentabs-nav = 打开的标签页
-    .title = 打开的标签页
-firefoxview-opentabs-header = 打开的标签页
+firefoxview-opentabs-nav = 目前打开
+    .title = 目前打开
+firefoxview-opentabs-header = 目前打开
 
 ## Recently closed tabs in this context refers to recently closed tabs from all windows
 
-firefoxview-recently-closed-nav = 最近关闭的标签页
-    .title = 最近关闭的标签页
-firefoxview-recently-closed-header = 最近关闭的标签页
+firefoxview-recently-closed-nav = 最近关闭
+    .title = 最近关闭
+firefoxview-recently-closed-header = 最近关闭
 
 ## Tabs from other devices refers in this context refers to synced tabs from other devices
 
-firefoxview-synced-tabs-nav = 来自其他设备的标签页
-    .title = 来自其他设备的标签页
-firefoxview-synced-tabs-header = 来自其他设备的标签页
+firefoxview-synced-tabs-nav = 其他设备
+    .title = 其他设备
+firefoxview-synced-tabs-header = 其他设备
 
 ##
 
@@ -141,6 +149,10 @@ firefoxview-show-more = 展开
 firefoxview-show-less = 折叠
 firefoxview-sort-history-by-date-label = 按日期排序
 firefoxview-sort-history-by-site-label = 按网站排序
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = 切换到 { $url }
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -201,3 +213,4 @@ firefoxview-recentlyclosed-empty-description-two = 如需查找较早前关闭�
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
 firefoxview-syncedtabs-device-notabs = 此设备上没有打开的标签页
+firefoxview-syncedtabs-connect-another-device = 连接其他设备

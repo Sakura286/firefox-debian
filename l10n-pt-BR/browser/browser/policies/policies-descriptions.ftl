@@ -28,6 +28,7 @@ policy-CertificatesDescription = Adicionar certificados ou usar certificados int
 policy-Cookies = Permitir ou impedir que sites criem cookies.
 # Containers in this context is referring to container tabs in Firefox.
 policy-Containers = Definir diretivas relacionadas a contêineres.
+policy-DisableAccounts = Desativar serviços baseados em conta, inclusive sincronização.
 policy-DisabledCiphers = Desativar criptografia.
 policy-DefaultDownloadDirectory = Definir o diretório de download padrão.
 policy-DisableAppUpdate = Impedir a atualização do navegador.
@@ -70,6 +71,7 @@ policy-Extensions = Instalar, desinstalar e bloquear extensões. A opção “In
 policy-ExtensionSettings = Gerenciar todos os aspectos da instalação de extensões.
 policy-ExtensionUpdate = Ativar ou desativar atualizações automáticas de extensões.
 policy-FirefoxHome2 = Configurar a { -firefox-home-brand-name }.
+policy-FirefoxSuggest = Configurar o { -firefox-suggest-brand-name }.
 policy-GoToIntranetSiteForSingleWordEntryInAddressBar = Forçar navegação direta em site da intranet em vez de pesquisar ao digitar uma única palavra na barra de endereços.
 policy-Handlers = Configurar manipuladores de aplicativos padrão.
 policy-HardwareAcceleration = Caso definido como "false", desativar a aceleração de hardware.

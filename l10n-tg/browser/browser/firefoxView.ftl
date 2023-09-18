@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = Дидани таърихи тамошои охирин дар ҳамаи равзанаҳо ва дастгоҳҳои худ
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = Пӯшидан
     .aria-label = Пӯшидан
@@ -40,6 +45,8 @@ firefoxview-tabpickup-synctabs-primarybutton = Ҳамоҳангсозии вар
 firefoxview-syncedtabs-synctabs-header = Танзимоти ҳамоҳангсозиро навсозӣ кунед
 firefoxview-syncedtabs-synctabs-description = Барои дидани варақаҳои худ аз дастгоҳҳои дигар, шумо бояд варақаҳои кушодаи худро ҳамоҳанг созед.
 firefoxview-syncedtabs-synctabs-checkbox = Иҷозат додан барои ҳамоҳангсозии варақаҳои кушода
+firefoxview-syncedtabs-loading-header = Дар ҳоли ҳамоҳангсозӣ
+firefoxview-syncedtabs-loading-description = Вақте ки раванд ба анҷом мерасад, шумо ҳамаи варақаҳоеро, ки дар дастгоҳҳои дигар кушодаед, дар ин ҷой мебинед. Ба наздикӣ ба ин ҷой баргардед.
 firefoxview-tabpickup-fxa-admin-disabled-header = Ташкилоти шумо имкони ҳамоҳангсозиро ғайрифаъол кард
 firefoxview-tabpickup-fxa-admin-disabled-description = «{ -brand-short-name }» наметавонад, ки варақаҳоро байни дастгоҳҳо ҳамоҳанг кунад, зеро ки маъмури шумо имкони ҳамоҳангсозиро ғайрифаъол кард.
 firefoxview-tabpickup-network-offline-header = Пайвастшавии Интернети худро тафтиш кунед
@@ -58,6 +65,7 @@ firefoxview-tabpickup-password-locked-primarybutton = Ниҳонвожаи ас�
 firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">Маълумоти бештар</a>
 firefoxview-tabpickup-signed-out-header = Барои аз нав пайваст шудан ворид шавед
 firefoxview-tabpickup-signed-out-description = Барои аз нав пайваст шудан ва ба даст овардани варақаҳои худ, ба ҳисоби худ дар «{ -fxaccount-brand-name }» ворид шавед.
+firefoxview-tabpickup-signed-out-description2 = Барои аз нав пайваст шудан ва ба даст овардани варақаҳои худ, ба ҳисоби худ ворид шавед.
 firefoxview-tabpickup-signed-out-primarybutton = Ворид шудан
 firefoxview-tabpickup-syncing = Интизор шавед, варақаҳои шумо ҳамоҳанг шуда истодаанд. Онҳо пас аз чанд лаҳза дастрас мешаванд.
 firefoxview-mobile-promo-header = Варақаҳоро аз телефон ё планшети худ ба даст оред
@@ -141,6 +149,10 @@ firefoxview-show-more = Бештар нишон диҳед
 firefoxview-show-less = Камтар нишон диҳед
 firefoxview-sort-history-by-date-label = Мураттаб кардан аз рӯи ном
 firefoxview-sort-history-by-site-label = Мураттаб кардан аз рӯи сомона
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = Гузариш ба { $url }
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -201,3 +213,4 @@ firefoxview-recentlyclosed-empty-description-two = Барои дидани ва�
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
 firefoxview-syncedtabs-device-notabs = Дар ин дастгоҳ ягон варақаи кушода нест
+firefoxview-syncedtabs-connect-another-device = Пайваст кардани дастгоҳи дигар

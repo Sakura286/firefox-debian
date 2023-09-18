@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = 檢視最近各視窗、裝置的瀏覽紀錄
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = 關閉
     .aria-label = 關閉
@@ -40,6 +45,8 @@ firefoxview-tabpickup-synctabs-primarybutton = 同步開啟的分頁
 firefoxview-syncedtabs-synctabs-header = 更新同步設定
 firefoxview-syncedtabs-synctabs-description = 需要同步開啟的分頁，才能看到您其他裝置上的分頁。
 firefoxview-syncedtabs-synctabs-checkbox = 允許同步開啟的分頁
+firefoxview-syncedtabs-loading-header = 正在同步
+firefoxview-syncedtabs-loading-description = 同步完成後就會看到您其他裝置上開啟的分頁，請稍候再回來。
 firefoxview-tabpickup-fxa-admin-disabled-header = 您的組織已停用同步功能
 firefoxview-tabpickup-fxa-admin-disabled-description = 由於您的管理員已停用同步功能，{ -brand-short-name } 無法在裝置間同步分頁。
 firefoxview-tabpickup-network-offline-header = 請檢查您的網際網路連線是否正常
@@ -58,6 +65,7 @@ firefoxview-tabpickup-password-locked-primarybutton = 輸入主控密碼
 firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">了解更多</a>
 firefoxview-tabpickup-signed-out-header = 登入即可重新連線
 firefoxview-tabpickup-signed-out-description = 登入 { -fxaccount-brand-name } 即可重新連線並取回分頁。
+firefoxview-tabpickup-signed-out-description2 = 登入帳號即可重新連線並取回分頁。
 firefoxview-tabpickup-signed-out-primarybutton = 登入
 firefoxview-tabpickup-syncing = 稍等分頁進行同步，只要一下下即可。
 firefoxview-mobile-promo-header = 在手機或平板電腦接收分頁
@@ -141,6 +149,10 @@ firefoxview-show-more = 顯示更多
 firefoxview-show-less = 顯示更少
 firefoxview-sort-history-by-date-label = 依照日期排序
 firefoxview-sort-history-by-site-label = 依照網站排序
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = 切換到 { $url }
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -201,3 +213,4 @@ firefoxview-recentlyclosed-empty-description-two = 要尋找更久之前的分�
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
 firefoxview-syncedtabs-device-notabs = 未於此裝置開啟分頁
+firefoxview-syncedtabs-connect-another-device = 連結另一部裝置

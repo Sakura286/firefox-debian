@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = Se nylig nettlesing på tvers av vinduer og enheter
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = Lukk
     .aria-label = Lukk
@@ -24,16 +29,23 @@ firefoxview-tabpickup-step-signin-header = Bytt enkelt mellom enheter
 firefoxview-tabpickup-step-signin-description = For å hente telefonfanene dine hit, logger du først inn eller oppretter en konto.
 firefoxview-tabpickup-step-signin-primarybutton = Fortsett
 firefoxview-syncedtabs-signin-header = Hent faner uansett hvor du er
+firefoxview-syncedtabs-signin-description = Logg på kontoen din for å se faner fra de andre enhetene dine med { -brand-product-name }. Hvis du ikke har en konto, tar vi deg gjennom trinnene for å registrere deg.
 firefoxview-syncedtabs-signin-primarybutton = Logg inn eller registrer deg
 firefoxview-tabpickup-adddevice-header = Synkroniser { -brand-product-name } på telefonen eller nettbrettet
 firefoxview-tabpickup-adddevice-description = Last ned { -brand-product-name } for mobil og logg inn der.
 firefoxview-tabpickup-adddevice-learn-how = Les hvordan
 firefoxview-tabpickup-adddevice-primarybutton = Få { -brand-product-name } for mobil
 firefoxview-syncedtabs-adddevice-header = Logg inn på { -brand-product-name } på de andre enhetene dine
+firefoxview-syncedtabs-adddevice-description = Logg på alle enhetene dine for å se fanene dine fra alle stedene du bruker { -brand-product-name }. <a data-l10n-name="url">Slik legger du til nye enheter</a>.
+firefoxview-syncedtabs-adddevice-primarybutton = Prøv { -brand-product-name } for mobil
 firefoxview-tabpickup-synctabs-header = Slå på fanesynkronisering
 firefoxview-tabpickup-synctabs-description = Tillat { -brand-short-name } å dele faner mellom enheter.
 firefoxview-tabpickup-synctabs-learn-how = Les hvordan
 firefoxview-tabpickup-synctabs-primarybutton = Synkroniser åpne faner
+firefoxview-syncedtabs-synctabs-header = Oppdater dine synkroniseringsinnstillinger
+firefoxview-syncedtabs-synctabs-description = For å se faner fra andre enheter, må du synkronisere dine åpne faner.
+firefoxview-syncedtabs-synctabs-checkbox = Tillat åpne faner å synkronisere
+firefoxview-syncedtabs-loading-header = Synkronisering pågår
 firefoxview-tabpickup-fxa-admin-disabled-header = Organisasjonen din har deaktivert synkronisering
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } kan ikke synkronisere faner mellom enheter fordi administratoren din har deaktivert synkronisering.
 firefoxview-tabpickup-network-offline-header = Sjekk internettilkoblingen din
@@ -88,12 +100,16 @@ firefoxview-collapse-button-hide =
     .title = Skjul liste
 firefoxview-overview-nav = Nylig besøkt
     .title = Nylig besøkt
+firefoxview-overview-header = Nylig besøkt
+    .title = Nylig besøkt
 
 ## History in this context refers to browser history
 
 firefoxview-history-nav = Historikk
     .title = Historikk
 firefoxview-history-header = Historikk
+firefoxview-history-context-delete = Slett fra historikk
+    .accesskey = S
 
 ## Open Tabs in this context refers to all open tabs in the browser
 
@@ -129,34 +145,69 @@ firefoxview-opentabs-focus-tab =
     .title = Bytt til denne fanen
 firefoxview-show-more = Vis mer
 firefoxview-show-less = Vis mindre
+firefoxview-sort-history-by-date-label = Sorter etter dato
+firefoxview-sort-history-by-site-label = Sorter etter nettsted
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = Bytt til { $url }
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
 
+firefoxview-history-date-today = I dag - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-yesterday = I går - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+firefoxview-history-site-localhost = (lokale filer)
 
 ##
 
+firefoxview-show-all-history = Vis all historikk
+firefoxview-view-more-browsing-history = Vis mer nettleserhistorikk
 
 ## Message displayed in Firefox View when the user has no history data
 
+firefoxview-history-empty-header = Kom tilbake til der du har vært
+firefoxview-history-empty-description = Mens du surfer, vil sidene du besøker bli oppført her.
+firefoxview-history-empty-description-two = Beskyttelse av personvernet ditt er kjernen i det vi gjør. Det er derfor du kan kontrollere aktiviteten { -brand-short-name } husker, i <a data-l10n-name="history-settings-url">innstillingene for historikk</a>.
 
 ##
 
+# Button text for choosing a browser within the ’Import history from another browser’ banner
+firefoxview-choose-browser-button = Velg nettleser
+    .title = Velg nettleser
 
 ## Message displayed in Firefox View when the user has chosen to never remember History
 
+firefoxview-dont-remember-history-empty-header = Ingenting å vise
+firefoxview-dont-remember-history-empty-description = Beskyttelse av personvernet ditt er kjernen i det vi gjør. Det er derfor du kan kontrollere aktiviteten { -brand-short-name } husker.
+firefoxview-dont-remember-history-empty-description-two = Basert på de nåværende innstillingene dine, husker ikke { -brand-short-name } aktiviteten din mens du surfer. For å endre det, <a data-l10n-name="history-settings-url-two">endre innstillingene for historikk for å huske historikken din</a>.
 
 ##
 
+# This label is read by screen readers when focusing the close button for the "Import history from another browser" banner in Firefox View
+firefoxview-import-history-close-button =
+    .aria-label = Lukk
+    .title = Lukk
 
 ## Text displayed in a dismissable banner to import bookmarks/history from another browser
 
+firefoxview-import-history-header = Importer historikk fra en annen nettleser
+firefoxview-import-history-description = Gjør { -brand-short-name } til din nettleser. Importer nettleserhistorikk, bokmerker og mer.
 
 ## Message displayed in Firefox View when the user has no recently closed tabs data
 
+firefoxview-recentlyclosed-empty-header = Lukket en fane for tidlig?
+firefoxview-recentlyclosed-empty-description = Her finner du fanene du nylig lukket, slik at du raskt kan åpne hvilken som helst av dem igjen.
+firefoxview-recentlyclosed-empty-description-two = For å finne faner fra for lenge siden, se <a data-l10n-name="history-url">nettleserhistorikken din</a>.
 
 ##
 
 
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
+firefoxview-syncedtabs-device-notabs = Ingen faner åpne på denne enheten

@@ -3,11 +3,17 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = Požiadať webové stránky pomocou príznaku “Do Not Track”, aby vás nesledovali
+do-not-track-description2 =
+    .label = Odosielať webovým stránkam požiadavku “Nesledovať” (Do Not Track).
+    .accesskey = w
 do-not-track-learn-more = Ďalšie informácie
 do-not-track-option-default-content-blocking-known =
     .label = Len ak je zapnuté blokovanie známych sledovacích prvkov
 do-not-track-option-always =
     .label = Vždy
+global-privacy-control-description =
+    .label = Požiadať webové stránky, aby nepredávali ani nezdieľali moje údaje
+    .accesskey = i
 settings-page-title = Nastavenia
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
@@ -973,6 +979,9 @@ addressbar-locbar-history-option =
 addressbar-locbar-bookmarks-option =
     .label = záložky
     .accesskey = z
+addressbar-locbar-clipboard-option =
+    .label = Schránka
+    .accesskey = c
 addressbar-locbar-openpage-option =
     .label = otvorené karty
     .accesskey = e
@@ -1019,18 +1028,22 @@ content-blocking-etp-standard-desc = Vyvážená ochrana a výkon. Neovplyvní n
 content-blocking-etp-strict-desc = Viac blokovaného obsahu zvyšuje pravdepodobnosť, že niektoré stránky nebudú správne fungovať.
 content-blocking-etp-custom-desc = Vyberte sledovacie prvky a skripty, ktoré chcete blokovať.
 content-blocking-etp-blocking-desc = { -brand-short-name } blokuje:
-content-blocking-private-windows = Sledovací obsah je blokovaný v súkromných oknách
+content-blocking-private-windows = Sledovací obsah v súkromných oknách
 content-blocking-cross-site-cookies-in-all-windows2 = Cookies tretích strán vo všetkých oknách
-content-blocking-cross-site-tracking-cookies = Blokované sú sledovacie cookies
+content-blocking-cross-site-tracking-cookies = Sledovacie cookies
 content-blocking-all-cross-site-cookies-private-windows = Cookies tretích strán v súkromných oknách
 content-blocking-cross-site-tracking-cookies-plus-isolate = Sledovacie cookies tretích strán, ostatné izolovať
-content-blocking-social-media-trackers = Blokované sú sledovacie prvky sociálnych sietí
+content-blocking-social-media-trackers = Sledovacie prvky sociálnych sietí
 content-blocking-all-cookies = Všetky cookies
 content-blocking-unvisited-cookies = Cookies z nenavštívených stránok
-content-blocking-all-windows-tracking-content = Sledovací obsah je blokovaný vo všetkých oknách
+content-blocking-all-windows-tracking-content = Sledovací obsah vo všetkých oknách
 content-blocking-all-cross-site-cookies = Všetky súbory cookie tretích strán
-content-blocking-cryptominers = Blokovaná je ťažba kryptomien
-content-blocking-fingerprinters = Blokovaná je tvorba odtlačku prehliadača
+content-blocking-cryptominers = Ťažbu kryptomien
+content-blocking-fingerprinters = Snímanie digitálneho odtlačku
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices. And
+# the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-known-and-suspected-fingerprinters = Známe a podozrivé čítačky digitálnych odtlačkov
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 
@@ -1067,8 +1080,20 @@ content-blocking-cryptominers-label =
 # Browser fingerprinting is a method of tracking users by the configuration and settings information (their "digital fingerprint")
 # that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
 content-blocking-fingerprinters-label =
-    .label = Vytváranie odtlačku prehliadača
+    .label = Snímanie digitálneho odtlačku
     .accesskey = o
+# Browser fingerprinting is a method of tracking users by the configuration and settings information (their "digital fingerprint")
+# that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
+#
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices.
+content-blocking-known-fingerprinters-label =
+    .label = Známe čítačky digitálnych odtlačkov
+    .accesskey = Z
+# The suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-suspected-fingerprinters-label =
+    .label = Podozrivé čítačky digitálnych odtlačkov
+    .accesskey = P
 
 ## Privacy Section - Tracking
 
@@ -1131,6 +1156,8 @@ permissions-addon-exceptions =
 ## Privacy Section - Data Collection
 
 collection-header = Zber a použitie údajov o aplikácii { -brand-short-name }
+collection-header2 = Zber a použitie údajov o aplikácii { -brand-short-name }
+    .searchkeywords = telemetria
 collection-description = Keď sa jedná o údaje, dávame vám vždy na výber. Zbierame len údaje, ktoré nám pomôžu aplikáciu { -brand-short-name } naďalej zlepšovať. Pred odoslaním osobných údajov vždy žiadame o váš súhlas.
 collection-privacy-notice = Vyhlásenie o ochrane osobných údajov
 collection-health-report-telemetry-disabled = Odosielanie technických údajov a údajov o interakcii spoločnosti { -vendor-short-name } nie je naďalej povolené. Všetky historické údaje budú odstránené v priebehu 30 dní.

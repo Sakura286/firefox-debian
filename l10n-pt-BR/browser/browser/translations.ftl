@@ -13,7 +13,7 @@ urlbar-translations-button2 =
 # Note that here "Beta" should not be translated, as it is a reflection of the
 # un-localized BETA icon that is in the panel.
 urlbar-translations-button-intro =
-    .tooltiptext = Experimente traduções privativas no { -brand-shorter-name } - Beta
+    .tooltiptext = Experimente o sistema de tradução que respeita sua privacidade no { -brand-shorter-name } - Beta
 # If your language requires declining the language name, a possible solution
 # is to adapt the structure of the phrase, or use a support noun, e.g.
 # `Page translated from: { $fromLanguage }. Current target language: { $toLanguage }`
@@ -37,9 +37,9 @@ translations-panel-displayname-beta =
 
 translations-panel-settings-manage-languages =
     .label = Gerenciar idiomas
-translations-panel-settings-about = Sobre traduções no { -brand-shorter-name }
+translations-panel-settings-about = Sobre tradução no { -brand-shorter-name }
 translations-panel-settings-about2 =
-    .label = Sobre traduções no { -brand-shorter-name }
+    .label = Sobre tradução no { -brand-shorter-name }
 # Text displayed for the option to always translate a given language
 # Variables:
 #   $language (string) - The localized display name of the detected language
@@ -47,6 +47,8 @@ translations-panel-settings-always-translate-language =
     .label = Sempre traduzir de { $language }
 translations-panel-settings-always-translate-unknown-language =
     .label = Sempre traduzir deste idioma
+translations-panel-settings-always-offer-translation =
+    .label = Sempre oferecer traduzir
 # Text displayed for the option to never translate a given language
 # Variables:
 #   $language (string) - The localized display name of the detected language
@@ -69,8 +71,8 @@ translations-panel-translate-button-loading =
 translations-panel-translate-cancel =
     .label = Cancelar
 translations-panel-learn-more-link = Saiba mais
-translations-panel-intro-header = Experimente traduções privativas no { -brand-shorter-name }
-translations-panel-intro-description = Para sua privacidade, as traduções nunca saem do seu dispositivo. Novos idiomas e melhorias em breve!
+translations-panel-intro-header = Experimente o sistema de tradução que respeita sua privacidade no { -brand-shorter-name }
+translations-panel-intro-description = Para sua privacidade, o texto de tradução nunca sai do seu dispositivo. Novos idiomas e melhorias em breve!
 translations-panel-error-translating = Houve um problema ao traduzir. Tente novamente.
 translations-panel-error-load-languages = Não foi possível carregar idiomas
 translations-panel-error-load-languages-hint = Verifique sua conexão com a internet e tente novamente.
@@ -116,7 +118,7 @@ translations-panel-restore-button =
 
 ## Firefox Translations language management in about:preferences.
 
-translations-manage-header = Traduções
+translations-manage-header = Tradução
 translations-manage-settings-button =
     .label = Configurações…
     .accesskey = C
@@ -124,12 +126,6 @@ translations-manage-description = Baixar idiomas para traduzir sem acessar a int
 translations-manage-all-language = Todos os idiomas
 translations-manage-download-button = Baixar
 translations-manage-delete-button = Excluir
-translations-manage-language-download-button =
-    .label = Baixar
-    .accesskey = B
-translations-manage-language-delete-button =
-    .label = Excluir
-    .accesskey = E
 translations-manage-error-download = Houve um problema ao baixar os arquivos de idioma. Tente novamente.
 translations-manage-error-delete = Houve um erro ao excluir os arquivos de idioma. Tente novamente.
 translations-manage-intro = Defina suas preferências de idioma e tradução de sites e gerencie os idiomas instalados para traduzir sem acessar a internet.

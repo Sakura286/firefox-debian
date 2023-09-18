@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = Zobrazí nedávné prohlížení napříč okny a zařízeními
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = Zavřít
     .aria-label = Zavřít
@@ -68,6 +73,8 @@ firefoxview-tabpickup-synctabs-primarybutton = Synchronizovat otevřené panely
 firefoxview-syncedtabs-synctabs-header = Aktualizace nastavení synchronizace
 firefoxview-syncedtabs-synctabs-description = Chcete-li zobrazit panely z jiných zařízení, musíte své otevřené panely synchronizovat.
 firefoxview-syncedtabs-synctabs-checkbox = Povolit synchronizaci otevřených panelů
+firefoxview-syncedtabs-loading-header = Probíhá synchronizace
+firefoxview-syncedtabs-loading-description = Po dokončení se zobrazí všechny panely otevřené na jiných zařízeních. Už za chvíli.
 firefoxview-tabpickup-fxa-admin-disabled-header = Synchronizace je zakázána vaší organizací
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } nemůže synchronizovat panely mezi zařízeními, protože je to synchronizace zakázána vaším správcem.
 firefoxview-tabpickup-network-offline-header = Zkontrolujte své připojení k Internetu
@@ -193,6 +200,10 @@ firefoxview-show-more = Zobrazit více
 firefoxview-show-less = Zobrazit méně
 firefoxview-sort-history-by-date-label = Řadit podle data
 firefoxview-sort-history-by-site-label = Řadit podle serveru
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = Přepnout na { $url }
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -257,3 +268,4 @@ firefoxview-recentlyclosed-empty-description-two = Pokud chcete najít panely z 
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
 firefoxview-syncedtabs-device-notabs = Na tomto zařízení nejsou otevřeny žádné panely
+firefoxview-syncedtabs-connect-another-device = Připojit další zařízení

@@ -3,11 +3,17 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = Ба сомонаҳо сигнали «Пайгирӣ карда нашавад»-ро фиристонед, то ки шуморо пайгирӣ накунанд
+do-not-track-description2 =
+    .label = Фиристодани ба сомонаҳо дархости «Пайгирӣ карда нашавад»
+    .accesskey = Ф
 do-not-track-learn-more = Маълумоти бештар
 do-not-track-option-default-content-blocking-known =
     .label = Танҳо вақте ки «{ -brand-short-name }» барои манъ кардани васоити пайгирии маълум танзим шудааст
 do-not-track-option-always =
     .label = Ҳамеша
+global-privacy-control-description =
+    .label = Ба сомонаҳо хабар диҳед, то онҳо маълумоти маро нафурӯшанд ва ошкор накунанд
+    .accesskey = Б
 settings-page-title = Танзимот
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
@@ -968,6 +974,9 @@ addressbar-locbar-history-option =
 addressbar-locbar-bookmarks-option =
     .label = Хатбаракҳо
     .accesskey = Х
+addressbar-locbar-clipboard-option =
+    .label = Ҳофизаи муваққатӣ
+    .accesskey = Ҳ
 addressbar-locbar-openpage-option =
     .label = Варақаҳои кушодашуда
     .accesskey = В
@@ -1026,6 +1035,10 @@ content-blocking-all-windows-tracking-content = Муҳтавои пайгири�
 content-blocking-all-cross-site-cookies = Ҳамаи кукиҳои байнисомонавӣ
 content-blocking-cryptominers = Криптомайнерҳо
 content-blocking-fingerprinters = Хонандаи нақши ангушт
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices. And
+# the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-known-and-suspected-fingerprinters = Хонандаи нақши ангуштони маълум ва гумонбар
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 
@@ -1063,6 +1076,18 @@ content-blocking-cryptominers-label =
 # that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
 content-blocking-fingerprinters-label =
     .label = Хонандаи нақши ангушт
+    .accesskey = Х
+# Browser fingerprinting is a method of tracking users by the configuration and settings information (their "digital fingerprint")
+# that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
+#
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices.
+content-blocking-known-fingerprinters-label =
+    .label = Хонандаи нақши ангуштони маълум
+    .accesskey = Х
+# The suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-suspected-fingerprinters-label =
+    .label = Хонандаи нақши ангуштони номаълум
     .accesskey = Х
 
 ## Privacy Section - Tracking
@@ -1126,6 +1151,8 @@ permissions-addon-exceptions =
 ## Privacy Section - Data Collection
 
 collection-header = Ҷамъоварӣ ва истифодаи маълумот аз ҷониби «{ -brand-short-name }»
+collection-header2 = Ҷамъоварӣ ва истифодабарии маълумоти «{ -brand-short-name }»
+    .searchkeywords = телеметрия
 collection-description = Мо мекӯшем, ки ба шумо имконотро пешниҳод намоем ва танҳо он чизеро ҷамъ кунем, ки барои таъмин ва такмил додани «{ -brand-short-name }» барои ҳамаи мо лозим мебошад. Мо ҳамеша пеш аз гирифтани маълумоти шахсӣ иҷозат мепурсем.
 collection-privacy-notice = Огоҳномаи махфият
 collection-health-report-telemetry-disabled = Шумо дигар ба { -vendor-short-name } барои ҷамъ кардани маълумоти техникӣ ва якҷояамалкунӣ иҷозат намедиҳед. Ҳамаи маълумот дар ҳудуди 30 рӯзи охир нест карда мешавад.

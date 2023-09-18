@@ -3,11 +3,17 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = Websydłam signal “Njeslědować” pósłać, zo nochceće, zo wone was slěduja
+do-not-track-description2 =
+    .label = Websydłam naprašowanje „Njeslědować“ pósłać
+    .accesskey = s
 do-not-track-learn-more = Dalše informacije
 do-not-track-option-default-content-blocking-known =
     .label = Jenož hdyž w { -brand-short-name } je blokowanje znatych přesćěhowakow  nastajene
 do-not-track-option-always =
     .label = Přeco
+global-privacy-control-description =
+    .label = Websydłam zdźělić, zo nimaja moje daty předać abo dźělić
+    .accesskey = d
 settings-page-title = Nastajenja
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
@@ -977,6 +983,9 @@ addressbar-locbar-history-option =
 addressbar-locbar-bookmarks-option =
     .label = Zapołožki
     .accesskey = Z
+addressbar-locbar-clipboard-option =
+    .label = Mjezyskład
+    .accesskey = M
 addressbar-locbar-openpage-option =
     .label = Wočinjene rajtarki
     .accesskey = o
@@ -1035,6 +1044,10 @@ content-blocking-all-windows-tracking-content = Slědowacy wobsah we wšěch wok
 content-blocking-all-cross-site-cookies = Wšě sydła přesahowace placki
 content-blocking-cryptominers = Kryptokopanje
 content-blocking-fingerprinters = Porstowe wotćišće
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices. And
+# the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-known-and-suspected-fingerprinters = Znate a podhladne porstowe wotćišće
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 
@@ -1072,6 +1085,18 @@ content-blocking-cryptominers-label =
 # that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
 content-blocking-fingerprinters-label =
     .label = Porstowe wotćišće
+    .accesskey = P
+# Browser fingerprinting is a method of tracking users by the configuration and settings information (their "digital fingerprint")
+# that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
+#
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices.
+content-blocking-known-fingerprinters-label =
+    .label = Znate porstowe wotćišće
+    .accesskey = Z
+# The suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-suspected-fingerprinters-label =
+    .label = Podhladne porstowe wotćišće
     .accesskey = P
 
 ## Privacy Section - Tracking
@@ -1135,6 +1160,8 @@ permissions-addon-exceptions =
 ## Privacy Section - Data Collection
 
 collection-header = Hromadźenje a wužiwanje datow { -brand-short-name }
+collection-header2 = Hromadźenje a wužiwanje datow { -brand-short-name }
+    .searchkeywords = telemetrija
 collection-description = Chcemy was z wuběrami wobstarać a jenož to zběrać, štož dyrbimy poskićić, zo bychmy { -brand-short-name } za kóždeho polěpšili. Prosymy přeco wo dowolnosć, prjedy hač wosobinske daty dóstanjemy.
 collection-privacy-notice = Zdźělenka priwatnosće
 collection-health-report-telemetry-disabled = Sće { -vendor-short-name } dowolnosć zebrał, techniske a interakciske daty hromadźić. Wšě dotal zhromadźene daty so w běhu 30 dnjow zhašeja.

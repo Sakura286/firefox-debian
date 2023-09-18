@@ -136,9 +136,15 @@ addon-category-recent-updates-title =
 
 extensions-warning-safe-mode = An holl askouezhioù zo bet diweredekaet gant ar mod diogelroez.
 extensions-warning-check-compatibility = Gwiriañ keverlec'hded an askouezhioù zo dizaotreet. Posupl eo deoc'h kaout askouezhioù nad int ket keverlec'h.
+extensions-warning-safe-mode2 =
+    .message = An holl askouezhioù zo bet diweredekaet gant ar mod diogelroez.
+extensions-warning-check-compatibility2 =
+    .message = Gwiriañ keverlec'hded an askouezhioù zo dizaotreet. Posupl eo deoc'h kaout askouezhioù nad int ket keverlec'h.
 extensions-warning-check-compatibility-button = Gweredekaat
     .title = Gweredekaat ar gwiriadur evit keverlec'hded an askouezh
 extensions-warning-update-security = Diweredekaet eo ar gwiriañ evit hizivaat an askouezhioù. Marteze e viot lakaet en arvar gant hizivadurioù.
+extensions-warning-update-security2 =
+    .message = Diweredekaet eo ar gwiriañ evit hizivaat an askouezhioù. Marteze e viot lakaet en arvar gant hizivadurioù.
 extensions-warning-update-security-button = Gweredekaat
     .title = Gweredekaat ar gwiriadur a-fet diogelroez hizivadur an askouezh
 
@@ -204,6 +210,11 @@ shortcuts-duplicate = Eilañ ar verradenn
 # Variables:
 #   $shortcut (string) - Shortcut string for the add-on
 shortcuts-duplicate-warning-message = { $shortcut } a zo implijet evel berradenn e plegennoù disheñvel. An doublennoù berradennoù a c’hall kaout un emzalc’h dic’hortoz.
+# String displayed when a keyboard shortcut is already assigned to more than one add-on
+# Variables:
+#   $shortcut (string) - Shortcut string for the add-on
+shortcuts-duplicate-warning-message2 =
+    .message = { $shortcut } a zo implijet evel berradenn e plegennoù disheñvel. An doublennoù berradennoù a c’hall kaout un emzalc’h dic’hortoz.
 # String displayed when a keyboard shortcut is already used by another add-on
 # Variables:
 #   $addon (string) - Name of the add-on
@@ -383,12 +394,26 @@ addon-page-options-button =
 # Variables:
 #   $version (string) - Application version.
 details-notification-incompatible = Digeverlec’h eo { $name } gant { -brand-short-name } { $version }.
+# Variables:
+#   $version (string) - Application version.
+details-notification-incompatible2 =
+    .message = Digeverlec’h eo { $name } gant { -brand-short-name } { $version }.
 details-notification-unsigned-and-disabled = N'haller ket gwiriekaat arver { $name } e { -brand-short-name } ha diweredekaet eo bet.
+details-notification-unsigned-and-disabled2 =
+    .message = N'haller ket gwiriekaat arver { $name } e { -brand-short-name } ha diweredekaet eo bet.
 details-notification-unsigned-and-disabled-link = Muioc'h a ditouroù
 details-notification-unsigned = N'haller ket gwiriekaat arver { $name } e { -brand-short-name }. Kendalc'hit gant evezh.
+details-notification-unsigned2 =
+    .message = N'haller ket gwiriekaat arver { $name } e { -brand-short-name }. Kendalc'hit gant evezh.
 details-notification-unsigned-link = Muioc'h a ditouroù
 details-notification-blocked = Diweredekaet eo bet { $name } en abeg da gudennoù a-fet diogelroez pe stabilded.
+details-notification-blocked2 =
+    .message = Diweredekaet eo bet { $name } en abeg da gudennoù a-fet diogelroez pe stabilded.
 details-notification-blocked-link = Muioc'h a ditouroù
 details-notification-softblocked = Anavezet eo { $name } evit degas kudennoù e-keñver diogelroez pe stabilded.
+details-notification-softblocked2 =
+    .message = Anavezet eo { $name } evit degas kudennoù e-keñver diogelroez pe stabilded.
 details-notification-softblocked-link = Muioc'h a ditouroù
 details-notification-gmp-pending = Staliet e vo { $name } a-benn nebeut.
+details-notification-gmp-pending2 =
+    .message = Staliet e vo { $name } a-benn nebeut.

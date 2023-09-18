@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = Ogled nedavnega brskanja v drugih oknih in napravah
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = Zapri
     .aria-label = Zapri
@@ -38,6 +43,7 @@ firefoxview-tabpickup-synctabs-primarybutton = Sinhroniziraj odprte zavihke
 firefoxview-syncedtabs-synctabs-header = Spremeni nastavitve sinhronizacije
 firefoxview-syncedtabs-synctabs-description = Za ogled zavihkov z drugih naprav se morajo odprti zavihki sinhronizirati.
 firefoxview-syncedtabs-synctabs-checkbox = Dovoli sinhronizacijo odprtih zavihkov
+firefoxview-syncedtabs-loading-header = Sinhronizacija v teku
 firefoxview-tabpickup-fxa-admin-disabled-header = Vaša organizacija je onemogočila sinhronizacijo
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } ne more sinhronizirati zavihkov med napravami, ker je skrbnik onemogočil sinhronizacijo.
 firefoxview-tabpickup-network-offline-header = Preverite svojo povezavo z internetom
@@ -139,6 +145,10 @@ firefoxview-show-more = Prikaži več
 firefoxview-show-less = Prikaži manj
 firefoxview-sort-history-by-date-label = Razvrsti po datumu
 firefoxview-sort-history-by-site-label = Razvrsti po spletnem mestu
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = Preklopi na { $url }
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -160,6 +170,7 @@ firefoxview-view-more-browsing-history = Prikaži več zgodovine brskanja
 ## Message displayed in Firefox View when the user has no history data
 
 firefoxview-history-empty-header = Vrnite se tja, kjer ste bili
+firefoxview-history-empty-description-two = Varstvo vaše zasebnosti je v središču našega delovanja. Zato lahko v <a data-l10n-name="history-settings-url">nastavitvah zgodovine</a> odločate, katero dejavnost naj si { -brand-short-name } zapomni.
 
 ##
 
@@ -169,6 +180,7 @@ firefoxview-choose-browser-button = Izberite brskalnik
 
 ## Message displayed in Firefox View when the user has chosen to never remember History
 
+firefoxview-dont-remember-history-empty-description = Varstvo vaše zasebnosti je srž našega delovanja. Zato lahko odločate, katero dejavnost naj si { -brand-short-name } zapomni.
 firefoxview-dont-remember-history-empty-description-two = Pri trenutnih nastavitvah si { -brand-short-name } ne zapomni vašega brskanja. Če želite to spremeniti, <a data-l10n-name="history-settings-url-two">v nastavitvah izberite shranjevanje zgodovine</a>.
 
 ##

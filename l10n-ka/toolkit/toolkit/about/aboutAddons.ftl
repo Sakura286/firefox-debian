@@ -156,12 +156,20 @@ addon-sitepermission-host = ნებართვები საიტისთ
 
 extensions-warning-safe-mode = ყველა დამატება გამორთულია უსაფრთხო რეჟიმის მიერ.
 extensions-warning-check-compatibility = დამატებების თავსებადობის შემოწმება გამორთულია. შესაძლოა, არათავსებადი დამატებები გქონდეთ.
+extensions-warning-safe-mode2 =
+    .message = ყველა დამატება გამორთულია უსაფრთხო რეჟიმის მიერ.
+extensions-warning-check-compatibility2 =
+    .message = დამატებების თავსებადობის შემოწმება გამორთულია. შესაძლოა, არათავსებადი დამატებები გქონდეთ.
 extensions-warning-check-compatibility-button = ჩართვა
     .title = დამატებების თავსებადობის შემოწმების ჩართვა
 extensions-warning-update-security = დამატების განახლების უსაფრთხოების შემოწმება გამორთულია. განახლებამ შესაძლოა, ზიანი მოგაყენოთ.
+extensions-warning-update-security2 =
+    .message = დამატების განახლების უსაფრთხოების შემოწმება გამორთულია. განახლებამ შესაძლოა, ზიანი მოგაყენოთ.
 extensions-warning-update-security-button = ჩართვა
     .title = დამატებების განახლების უსაფრთხოების შემოწმების ჩართვა
 extensions-warning-imported-addons = გთხოვთ დაასრულოთ გადმოტანილი გაფართოების ჩადგმა – { -brand-short-name }.
+extensions-warning-imported-addons2 =
+    .message = გთხოვთ დაასრულოთ გადმოტანილი გაფართოების ჩადგმა – { -brand-short-name }.
 extensions-warning-imported-addons-button = გაფართოებების ჩაყენება
 
 ## Strings connected to add-on updates
@@ -227,6 +235,11 @@ shortcuts-duplicate = განმეორებული მალსახმ
 # Variables:
 #   $shortcut (string) - Shortcut string for the add-on
 shortcuts-duplicate-warning-message = { $shortcut } მალსახმობის სახით გამოიყენება ერთზე მეტ შემთხვევაში. განმეორებულმა მალსახმობებმა შესაძლოა, მოულოდნელი შედეგები წარმოშვას.
+# String displayed when a keyboard shortcut is already assigned to more than one add-on
+# Variables:
+#   $shortcut (string) - Shortcut string for the add-on
+shortcuts-duplicate-warning-message2 =
+    .message = { $shortcut } მალსახმობის სახით გამოიყენება ერთზე მეტ შემთხვევაში. განმეორებულმა მალსახმობებმა შესაძლოა, მოულოდნელი შედეგები წარმოშვას.
 # String displayed when a keyboard shortcut is already used by another add-on
 # Variables:
 #   $addon (string) - Name of the add-on
@@ -256,6 +269,11 @@ discopane-intro =
 discopane-notice-recommendations =
     შემოთავაზებების ნაწილი მორგებულია თქვენზე. ითვალისწინებს თქვენ მიერ
     დაყენებულ სხვა გაფართოებებს, პროფილის პარამეტრებსა და გამოყენების სიხშირეს.
+# Notice to make user aware that the recommendations are personalized.
+discopane-notice-recommendations2 =
+    .message =
+        შემოთავაზებების ნაწილი მორგებულია თქვენზე. ითვალისწინებს თქვენ მიერ
+        დაყენებულ სხვა გაფართოებებს, პროფილის პარამეტრებსა და გამოყენების სიხშირეს.
 discopane-notice-learn-more = ვრცლად
 privacy-policy = პირადულობის დებულება
 # Refers to the author of an add-on, shown below the name of the add-on.
@@ -319,6 +337,9 @@ addon-detail-homepage-label = მთავარი გვერდი
 addon-detail-rating-label = შეფასება
 # Message for add-ons with a staged pending update.
 install-postponed-message = ეს გაფართოება განახლდება, როცა { -brand-short-name } ხელახლა გაეშვება.
+# Message for add-ons with a staged pending update.
+install-postponed-message2 =
+    .message = ეს გაფართოება განახლდება, როცა { -brand-short-name } ხელახლა გაეშვება.
 install-postponed-button = განახლება ახლავე
 # The average rating that the add-on has received.
 # Variables:
@@ -439,13 +460,27 @@ addon-page-options-button =
 # Variables:
 #   $version (string) - Application version.
 details-notification-incompatible = { $name } არათავსებადია { -brand-short-name } { $version } ვერსიასთან.
+# Variables:
+#   $version (string) - Application version.
+details-notification-incompatible2 =
+    .message = { $name } არათავსებადია { -brand-short-name } { $version } ვერსიასთან.
 details-notification-incompatible-link = ვრცლად
 details-notification-unsigned-and-disabled = ვერ დასტურდება, რომ { -brand-short-name } შეძლებს გამოიყენოს { $name }, ამიტომ გამორთულია.
+details-notification-unsigned-and-disabled2 =
+    .message = ვერ დასტურდება, რომ { -brand-short-name } შეძლებს გამოიყენოს { $name }, ამიტომ გამორთულია.
 details-notification-unsigned-and-disabled-link = ვრცლად
 details-notification-unsigned = ვერ დასტურდება, რომ { -brand-short-name } შეძლებს აამუშაოს { $name }. სიფრთხილით გამოიყენეთ.
+details-notification-unsigned2 =
+    .message = ვერ დასტურდება, რომ { -brand-short-name } შეძლებს აამუშაოს { $name }. სიფრთხილით გამოიყენეთ.
 details-notification-unsigned-link = ვრცლად
 details-notification-blocked = { $name } გამორთულია უსაფრთხოების მიზნით ან არამდგრადობის გამო.
+details-notification-blocked2 =
+    .message = { $name } გამორთულია უსაფრთხოების მიზნით ან არამდგრადობის გამო.
 details-notification-blocked-link = ვრცლად
 details-notification-softblocked = { $name } მიჩნეულია არამდგრადად და საფრთხის შემცველად.
+details-notification-softblocked2 =
+    .message = { $name } მიჩნეულია არამდგრადად და საფრთხის შემცველად.
 details-notification-softblocked-link = ვრცლად
 details-notification-gmp-pending = { $name } მალე ჩაიდგმება.
+details-notification-gmp-pending2 =
+    .message = { $name } მალე ჩაიდგმება.

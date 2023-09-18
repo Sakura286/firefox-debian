@@ -153,12 +153,20 @@ addon-sitepermission-host = Sivuston { $host } oikeudet
 
 extensions-warning-safe-mode = Kaikki lisäosat on poistettu käytöstä vikasietotilassa.
 extensions-warning-check-compatibility = Lisäosien yhteensopivuuden tarkistus ei ole käytössä. Osa lisäosista voi olla epäyhteensopivia.
+extensions-warning-safe-mode2 =
+    .message = Kaikki lisäosat on poistettu käytöstä vikasietotilassa.
+extensions-warning-check-compatibility2 =
+    .message = Lisäosien yhteensopivuuden tarkistus ei ole käytössä. Osa lisäosista voi olla epäyhteensopivia.
 extensions-warning-check-compatibility-button = Ota käyttöön
     .title = Ota lisäosien yhteensopivuuden tarkistus käyttöön
 extensions-warning-update-security = Lisäosien päivitysten turvallisuustarkistus ei ole käytössä. Päivitykset voivat saastuttaa koneesi.
+extensions-warning-update-security2 =
+    .message = Lisäosien päivitysten turvallisuustarkistus ei ole käytössä. Päivitykset voivat saastuttaa koneesi.
 extensions-warning-update-security-button = Ota käyttöön
     .title = Ota lisäosien päivitysten turvallisuustarkistus käyttöön
 extensions-warning-imported-addons = Viimeistele { -brand-short-name }iin tuotujen laajennusten asennus.
+extensions-warning-imported-addons2 =
+    .message = Viimeistele { -brand-short-name }iin tuotujen laajennusten asennus.
 extensions-warning-imported-addons-button = Asenna laajennukset
 
 ## Strings connected to add-on updates
@@ -224,6 +232,11 @@ shortcuts-duplicate = Päällekkäinen pikanäppäin
 # Variables:
 #   $shortcut (string) - Shortcut string for the add-on
 shortcuts-duplicate-warning-message = { $shortcut } on käytössä pikanäppäimenä enemmän kuin yhdessä tapauksessa. Päällekkäiset pikanäppäimet saattavat aiheuttaa odottamatonta käytöstä.
+# String displayed when a keyboard shortcut is already assigned to more than one add-on
+# Variables:
+#   $shortcut (string) - Shortcut string for the add-on
+shortcuts-duplicate-warning-message2 =
+    .message = { $shortcut } on käytössä pikanäppäimenä enemmän kuin yhdessä tapauksessa. Päällekkäiset pikanäppäimet saattavat aiheuttaa odottamatonta käytöstä.
 # String displayed when a keyboard shortcut is already used by another add-on
 # Variables:
 #   $addon (string) - Name of the add-on
@@ -254,6 +267,11 @@ discopane-intro =
 discopane-notice-recommendations =
     Jotkin näistä suosituksista ovat henkilökohtaisia. Suositukset pohjautuvat
     muihin asentamiisi laajennuksiin, profiiliasetuksiin ja käyttötilastoihin.
+# Notice to make user aware that the recommendations are personalized.
+discopane-notice-recommendations2 =
+    .message =
+        Jotkin näistä suosituksista ovat henkilökohtaisia. Suositukset pohjautuvat
+        muihin asentamiisi laajennuksiin, profiiliasetuksiin ja käyttötilastoihin.
 discopane-notice-learn-more = Lue lisää
 privacy-policy = Tietosuojaseloste
 # Refers to the author of an add-on, shown below the name of the add-on.
@@ -313,6 +331,9 @@ addon-detail-homepage-label = Kotisivu
 addon-detail-rating-label = Arvostelu
 # Message for add-ons with a staged pending update.
 install-postponed-message = Tämä laajennus päivitetään, kun { -brand-short-name } käynnistyy uudelleen.
+# Message for add-ons with a staged pending update.
+install-postponed-message2 =
+    .message = Tämä laajennus päivitetään, kun { -brand-short-name } käynnistyy uudelleen.
 install-postponed-button = Päivitä nyt
 # The average rating that the add-on has received.
 # Variables:
@@ -364,6 +385,10 @@ addon-detail-group-label-private-browsing =
 ## "sites with restrictions" (internally called "quarantined") are special domains
 ## where add-ons are normally blocked for security reasons.
 
+# Used as a description for the option to allow or block an add-on on quarantined domains.
+addon-detail-quarantined-domains-label = Suorita sivustoilla, joilla on rajoituksia
+# Used as help text part of the quarantined domains UI controls row.
+addon-detail-quarantined-domains-help = Kun sallittu, laajennuksella on pääsy sivustoille, joita { -vendor-short-name } rajoittaa. Salli vain, jos luotat tähän laajennukseen.
 # Used as label and tooltip text on the radio inputs associated to the quarantined domains UI controls.
 addon-detail-quarantined-domains-allow = Salli
 addon-detail-quarantined-domains-disallow = Älä salli
@@ -429,13 +454,27 @@ addon-page-options-button =
 # Variables:
 #   $version (string) - Application version.
 details-notification-incompatible = Lisäosa { $name } on epäyhteensopiva { -brand-short-name }in version { $version } kanssa.
+# Variables:
+#   $version (string) - Application version.
+details-notification-incompatible2 =
+    .message = Lisäosa { $name } on epäyhteensopiva { -brand-short-name }in version { $version } kanssa.
 details-notification-incompatible-link = Lisätietoja
 details-notification-unsigned-and-disabled = Lisäosaa { $name } ei ole varmennettu käytettäväksi { -brand-short-name }issa ja on otettu pois päältä.
+details-notification-unsigned-and-disabled2 =
+    .message = Lisäosaa { $name } ei ole varmennettu käytettäväksi { -brand-short-name }issa ja on otettu pois päältä.
 details-notification-unsigned-and-disabled-link = Lisätietoja
 details-notification-unsigned = Lisäosaa { $name } ei ole varmennettu käytettäväksi { -brand-short-name }issa. Ole varovainen.
+details-notification-unsigned2 =
+    .message = Lisäosaa { $name } ei ole varmennettu käytettäväksi { -brand-short-name }issa. Ole varovainen.
 details-notification-unsigned-link = Lisätietoja
 details-notification-blocked = Lisäosa { $name } poistettiin käytöstä turvallisuus- tai vakausongelmien takia.
+details-notification-blocked2 =
+    .message = Lisäosa { $name } poistettiin käytöstä turvallisuus- tai vakausongelmien takia.
 details-notification-blocked-link = Lisätietoja
 details-notification-softblocked = Lisäosa { $name } aiheuttaa tunnetusti turvallisuus- tai vakausongelmia.
+details-notification-softblocked2 =
+    .message = Lisäosa { $name } aiheuttaa tunnetusti turvallisuus- tai vakausongelmia.
 details-notification-softblocked-link = Lisätietoja
 details-notification-gmp-pending = { $name } asennetaan kohta.
+details-notification-gmp-pending2 =
+    .message = { $name } asennetaan kohta.

@@ -3,11 +3,17 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = 傳送「Do Not Track」訊號，告訴網站您不想被追蹤
+do-not-track-description2 =
+    .label = 告訴網站「不要追蹤我」
+    .accesskey = d
 do-not-track-learn-more = 了解更多
 do-not-track-option-default-content-blocking-known =
     .label = 僅在 { -brand-short-name } 設定為封鎖已知追蹤器時
 do-not-track-option-always =
     .label = 總是
+global-privacy-control-description =
+    .label = 告訴網站不要銷售或分享我的資料
+    .accesskey = s
 settings-page-title = 設定
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
@@ -953,6 +959,9 @@ addressbar-locbar-history-option =
 addressbar-locbar-bookmarks-option =
     .label = 書籤
     .accesskey = k
+addressbar-locbar-clipboard-option =
+    .label = 剪貼簿
+    .accesskey = C
 addressbar-locbar-openpage-option =
     .label = 開啟分頁
     .accesskey = O
@@ -1011,6 +1020,10 @@ content-blocking-all-windows-tracking-content = 所有視窗中的追蹤內容
 content-blocking-all-cross-site-cookies = 所有跨網站 Cookie
 content-blocking-cryptominers = 加密貨幣採礦程式
 content-blocking-fingerprinters = 數位指紋追蹤程式
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices. And
+# the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-known-and-suspected-fingerprinters = 已知與疑似的數位指紋追蹤程式
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 
@@ -1049,6 +1062,18 @@ content-blocking-cryptominers-label =
 content-blocking-fingerprinters-label =
     .label = 數位指紋追蹤程式
     .accesskey = F
+# Browser fingerprinting is a method of tracking users by the configuration and settings information (their "digital fingerprint")
+# that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
+#
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices.
+content-blocking-known-fingerprinters-label =
+    .label = 已知的數位指紋追蹤程式
+    .accesskey = K
+# The suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-suspected-fingerprinters-label =
+    .label = 疑似是數位指紋追蹤程式
+    .accesskey = S
 
 ## Privacy Section - Tracking
 
@@ -1111,6 +1136,8 @@ permissions-addon-exceptions =
 ## Privacy Section - Data Collection
 
 collection-header = { -brand-short-name } 資料收集與使用
+collection-header2 = { -brand-short-name } 資料收集與使用
+    .searchkeywords = telemetry
 collection-description = 我們致力於提供您選擇，也只會收集我們在提供與改善 { -brand-short-name } 時所必需的資料。我們也一定會經過您的同意才收集您的個人資訊。
 collection-privacy-notice = 隱私權公告
 collection-health-report-telemetry-disabled = 將不再允許 { -vendor-short-name } 捕捉技術與互動資料，之前收集的資料將於 30 天內刪除。
@@ -1219,7 +1246,7 @@ preferences-doh-default-detailed-desc-5 = 當網路裝置告訴 { -brand-short-n
 preferences-doh-setting-enabled =
     .label = 加強保護
     .accesskey = I
-preferences-doh-enabled-desc = 由您自行決定何時。與使用哪個提供者的安全 DNS。
+preferences-doh-enabled-desc = 由您自行決定要使用哪個提供者的安全 DNS。
 preferences-doh-enabled-detailed-desc-1 = 使用您選擇的提供者
 preferences-doh-enabled-detailed-desc-2 = 只在無法使用安全的 DNS 提供者時，使用您的預設 DNS 解析器。
 preferences-doh-setting-strict =

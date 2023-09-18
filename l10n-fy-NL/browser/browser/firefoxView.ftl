@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = Besjoch jo resinte navigaasje fan finsters en apparaten
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = Slute
     .aria-label = Slute
@@ -40,6 +45,8 @@ firefoxview-tabpickup-synctabs-primarybutton = Iepen ljepblêden syngronisearje
 firefoxview-syncedtabs-synctabs-header = Wurkje jo syngronisaasje-ynstellingen by
 firefoxview-syncedtabs-synctabs-description = Om ljepblêden fan oare apparaten te sjen, moatte jo jo iepen ljepblêden syngronisearje.
 firefoxview-syncedtabs-synctabs-checkbox = Tastean dat iepen ljepblêden syngronisearre wurde
+firefoxview-syncedtabs-loading-header = Syngronisearje
+firefoxview-syncedtabs-loading-description = As dit dien is, sjogge jo alle ljepblêden dy’t jo op oare apparaten iepene hawwe. Kom gau werom.
 firefoxview-tabpickup-fxa-admin-disabled-header = Jo organisaasje hat syngronisaasje útskeakele
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } is net yn steat om ljepblêden tusken apparaten te syngronisearjen, omdat jo behearder syngronisaasje útskeakele hat.
 firefoxview-tabpickup-network-offline-header = Kontrolearje jo ynternetferbining
@@ -58,6 +65,7 @@ firefoxview-tabpickup-password-locked-primarybutton = Haadwachtwurd ynfiere
 firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">Mear ynfo</a>
 firefoxview-tabpickup-signed-out-header = Oanmelde om opnij te ferbinen
 firefoxview-tabpickup-signed-out-description = Meld jo oan by jo { -fxaccount-brand-name } om opnij te ferbinen en jo ljepblêden op te pakken.
+firefoxview-tabpickup-signed-out-description2 = Meld jo oan by jo account om opnij te ferbinen en jo ljepblêden op te heljen.
 firefoxview-tabpickup-signed-out-primarybutton = Oanmelde
 firefoxview-tabpickup-syncing = Bliuw sitten wylst jo ljepblêden syngronisearje. It duorret mar in amerijke.
 firefoxview-mobile-promo-header = Iepenje ljepblêden fan jo telefoan of tablet
@@ -141,6 +149,10 @@ firefoxview-show-more = Mear toane
 firefoxview-show-less = Minder toane
 firefoxview-sort-history-by-date-label = Sortearje op datum
 firefoxview-sort-history-by-site-label = Sortearje op website
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = Wikselje nei { $url }
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -201,3 +213,4 @@ firefoxview-recentlyclosed-empty-description-two = Besjoch jo <a data-l10n-name=
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
 firefoxview-syncedtabs-device-notabs = Der binne gjin ljepblêden iepene op dit apparaat
+firefoxview-syncedtabs-connect-another-device = In oar apparaat ferbine

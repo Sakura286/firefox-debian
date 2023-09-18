@@ -3,11 +3,17 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = 向网站发出“请勿跟踪”信号，示明您不想被跟踪
+do-not-track-description2 =
+    .label = 向网站发出“请勿跟踪”请求
+    .accesskey = d
 do-not-track-learn-more = 详细了解
 do-not-track-option-default-content-blocking-known =
     .label = 仅当 { -brand-short-name } 设置为拦截已知跟踪器时
 do-not-track-option-always =
     .label = 一律发送
+global-privacy-control-description =
+    .label = 要求网站不许出售或共享我的数据
+    .accesskey = s
 settings-page-title = 设置
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
@@ -961,6 +967,9 @@ addressbar-locbar-history-option =
 addressbar-locbar-bookmarks-option =
     .label = 书签
     .accesskey = k
+addressbar-locbar-clipboard-option =
+    .label = 剪贴板
+    .accesskey = C
 addressbar-locbar-openpage-option =
     .label = 打开的标签页
     .accesskey = O
@@ -1019,6 +1028,10 @@ content-blocking-all-windows-tracking-content = 所有窗口中的跟踪性内�
 content-blocking-all-cross-site-cookies = 所有跨站 Cookie
 content-blocking-cryptominers = 加密货币挖矿程序
 content-blocking-fingerprinters = 数字指纹跟踪程序
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices. And
+# the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-known-and-suspected-fingerprinters = 已知的和存疑的数字指纹跟踪程序
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 
@@ -1057,6 +1070,18 @@ content-blocking-cryptominers-label =
 content-blocking-fingerprinters-label =
     .label = 数字指纹跟踪程序
     .accesskey = F
+# Browser fingerprinting is a method of tracking users by the configuration and settings information (their "digital fingerprint")
+# that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
+#
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices.
+content-blocking-known-fingerprinters-label =
+    .label = 已知的数字指纹跟踪程序
+    .accesskey = K
+# The suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-suspected-fingerprinters-label =
+    .label = 存疑的数字指纹跟踪程序
+    .accesskey = S
 
 ## Privacy Section - Tracking
 
@@ -1119,6 +1144,8 @@ permissions-addon-exceptions =
 ## Privacy Section - Data Collection
 
 collection-header = { -brand-short-name } 数据收集与使用
+collection-header2 = { -brand-short-name } 数据收集与使用
+    .searchkeywords = 遥测
 collection-description = 我们力图为您提供选择权，并保证只收集我们为众人提供和改进 { -brand-short-name } 所需的信息。我们仅在征得您的同意后接收个人信息。
 collection-privacy-notice = 隐私声明
 collection-health-report-telemetry-disabled = 您不再允许 { -vendor-short-name } 捕获技术和交互数据。过去收集的所有数据将在 30 天内删除。

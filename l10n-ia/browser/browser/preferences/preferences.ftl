@@ -3,11 +3,17 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = Inviar al sitos web un signal “Non traciar” indicante que tu non vole esser traciate
+do-not-track-description2 =
+    .label = Inviar requesta de “Non tracia" a sitos web
+    .accesskey = N
 do-not-track-learn-more = Saper plus
 do-not-track-option-default-content-blocking-known =
     .label = Solmente quando { -brand-short-name } es adjustate pro blocar traciatores cognoscite.
 do-not-track-option-always =
     .label = Sempre
+global-privacy-control-description =
+    .label = Demandar al sitos web de non vender ni compartir mi datos
+    .accesskey = v
 settings-page-title = Parametros
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
@@ -969,6 +975,9 @@ addressbar-locbar-history-option =
 addressbar-locbar-bookmarks-option =
     .label = Marcapaginas
     .accesskey = M
+addressbar-locbar-clipboard-option =
+    .label = Area de transferentia
+    .accesskey = t
 addressbar-locbar-openpage-option =
     .label = Schedas aperite
     .accesskey = S
@@ -1027,6 +1036,10 @@ content-blocking-all-windows-tracking-content = Contento de traciamento in tote 
 content-blocking-all-cross-site-cookies = Tote le cookies inter sitos
 content-blocking-cryptominers = Cryptominatores
 content-blocking-fingerprinters = Dactylogrammatores
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices. And
+# the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-known-and-suspected-fingerprinters = Dactylogrammatores note e suspecte
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 
@@ -1065,6 +1078,18 @@ content-blocking-cryptominers-label =
 content-blocking-fingerprinters-label =
     .label = Dactylogrammatores
     .accesskey = D
+# Browser fingerprinting is a method of tracking users by the configuration and settings information (their "digital fingerprint")
+# that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
+#
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices.
+content-blocking-known-fingerprinters-label =
+    .label = Dactylogrammatores note
+    .accesskey = n
+# The suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-suspected-fingerprinters-label =
+    .label = Dactylogrammatores suspecte
+    .accesskey = s
 
 ## Privacy Section - Tracking
 
@@ -1127,6 +1152,8 @@ permissions-addon-exceptions =
 ## Privacy Section - Data Collection
 
 collection-header = Collecta e uso de datos per { -brand-short-name }
+collection-header2 = Collecta e uso de datos per { -brand-short-name }
+    .searchkeywords = telemetria
 collection-description = Nos nos effortia pro lassar te in le commando e colliger solmente lo que nos ha necessitate pro provider e meliorar { -brand-short-name } a totes. Nos sempre demanda permission ante reciper informationes personal.
 collection-privacy-notice = Aviso de confidentialitate
 collection-health-report-telemetry-disabled = Tu non plus permitte que { -vendor-short-name } captura datos technic e de interaction. Tote le datos jam capturate essera delite intra 30 dies.

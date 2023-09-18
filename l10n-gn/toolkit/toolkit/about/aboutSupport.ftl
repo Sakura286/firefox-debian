@@ -3,19 +3,19 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 page-title = Marandu apañuãi oñemyatyrõ hag̃ua
-page-subtitle = Ko kuatiarogue oguereko marandu aporekoguáva ikatúva eipuru emyatyrõse jave peteĩ apañuãi. Ehekáramo mbohovái umi porandu oikovéva  { -brand-short-name } rehegua, eike <a data-l10n-name="support-link">tenda eikekuaaha</a>.
+page-subtitle = Ko kuatiarogue oguereko marandu aporekoguáva ikatúva eiporu emyatyrõse jave peteĩ apañuãi. Ehekáramo mbohovái umi porandu oikovéva  { -brand-short-name } rehegua, eike <a data-l10n-name="support-link">tenda eikekuaaha</a>.
 crashes-title = Marandu jejavyguáva
 crashes-id = ID momarandu
 crashes-send-date = Mondopyre
 crashes-all-reports = Opaite marandu’i jejavy rehegua
-crashes-no-config = Ko tembipuru’i oñembohekopyahu ohechauka hag̃ua marandu jejavy rehegua.
+crashes-no-config = Ko tembiporu’i oñembohekopyahu ohechauka hag̃ua marandu jejavy rehegua.
 support-addons-title = Moĩmbaha
 support-addons-name = Téra
 support-addons-type = Peteĩchagua
 support-addons-enabled = Myandypyre
 support-addons-version = Peteĩchagua
 support-addons-id = ID
-legacy-user-stylesheets-title = Kuatia mbohekoha puruhára mba’e
+legacy-user-stylesheets-title = Kuatia mbohekoha poruhára mba’e
 legacy-user-stylesheets-enabled = Myandy
 legacy-user-stylesheets-stylesheet-types = Kuatia mbohekoha
 legacy-user-stylesheets-no-stylesheets-found = Ndojejuhúi kuatia mbohekoha
@@ -32,7 +32,7 @@ features-id = ID
 processes-title = Tapereko okayguáva
 processes-type = Peteĩchagua
 processes-count = Papa
-app-basics-title = Tembipuru’i ñemboheko ypy
+app-basics-title = Tembiporu’i ñemboheko ypy
 app-basics-name = Téra
 app-basics-version = Peteĩchagua
 app-basics-build-id = ID jejapo
@@ -48,7 +48,7 @@ app-basics-update-dir =
 app-basics-update-history = Ñembohekopyahu rembiasakue
 app-basics-show-update-history = Ñembohekopyahu rembiasakue jehechauka
 # Represents the path to the binary used to start the application.
-app-basics-binary = Binario tembipuru’i rehegua
+app-basics-binary = Binario tembiporu’i rehegua
 app-basics-profile-dir =
     { PLATFORM() ->
         [linux] Marandurenda mba'ete
@@ -56,7 +56,7 @@ app-basics-profile-dir =
     }
 app-basics-enabled-plugins = Mba’ejoajurã myendypyre
 app-basics-build-config = Mbyatypy ñemboheko
-app-basics-user-agent = Puruhára pytyvõha
+app-basics-user-agent = Poruhára pytyvõha
 app-basics-os = OS
 app-basics-os-theme = OS Téma
 # Rosetta is Apple's translation process to run apps containing x86_64
@@ -132,7 +132,7 @@ place-database-verify-integrity = Tekoporã Jehechajey
 a11y-title = Jeikekuaa
 a11y-activated = Myandypyre
 a11y-force-disabled = Jeikekuaa jejoko
-a11y-handler-used = Handler ipurupyréva
+a11y-handler-used = Handler iporupyréva
 a11y-instantiator = Techapyrã jeikekuaa rehegua
 library-version-title = Arandukaty peteĩchagua
 copy-text-to-clipboard-label = Moñe’ẽrã mbohasa kuatiajokohápe
@@ -184,14 +184,15 @@ media-codec-support-hw-decoding = Hardware Jepapapy’o
 media-codec-support-codec-name = Codec Réra
 media-codec-support-supported = Pytyvõpyre
 media-codec-support-unsupported = Oñepytyvõ’ỹva
+media-codec-support-error = Pe marandu códec jokupyty ndojepurukuaái. Eha’ãjey ehecha rire marandurenda ñongatuha.
 
 ##
 
 intl-title = Mongakuaa & ñemohenda
-intl-app-title = Tembipuru’i ñemboheko
+intl-app-title = Tembiporu’i ñemboheko
 intl-locales-requested = Ñe’ẽnguéra jerurepyre
 intl-locales-available = Ñe’ẽnguéra ojepurukuaáva
-intl-locales-supported = Ñe’ẽnguéra tembipuru’i rehegua
+intl-locales-supported = Ñe’ẽnguéra tembiporu’i rehegua
 intl-locales-default = Ñe’ẽnguéra ijypykuéva
 intl-os-title = Apopyvusu oku’éva
 intl-os-prefs-system-locales = Ñe’ẽnguéra apopyvusu rehegua
@@ -313,8 +314,8 @@ reset-on-next-restart = Embojevy moñepyrũjey uperire
 gpu-process-kill-button = GPU raperekogua mohu’ã
 gpu-device-reset = Emoñepyrũjey mba’e’oka
 gpu-device-reset-button = Mba’e’oka reko moñepyrũjey
-uses-tiling = Eipuru mosáiko
-content-uses-tiling = Eipuru mosáiko (tetepy)
+uses-tiling = Eiporu mosáiko
+content-uses-tiling = Eiporu mosáiko (tetepy)
 off-main-thread-paint-enabled = Opyta okápe inimbo tuichavéva mbosa’yha ijurujáva
 off-main-thread-paint-worker-count = Ñemoha’anga resa’ỹijo téma tuichavéva opyta okápe
 target-frame-rate = Ta’anga py’ỹi hupytyrã
@@ -322,8 +323,8 @@ min-lib-versions = Peteĩchagua michĩmíva ha’arõpy
 loaded-lib-versions = Peteĩchagua ojepurúva
 has-seccomp-bpf = Seccomp-BPF (Ñehenói mboguaha rehegua)
 has-seccomp-tsync = Seccomp mba’eapo’i ñembojuehe
-has-user-namespaces = Puruhára réra rehegua pa’ũ
-has-privileged-user-namespaces = Umi puruhára réra pa’ũ mba’eapo momba’evévape g̃uarã
+has-user-namespaces = Poruhára réra rehegua pa’ũ
+has-privileged-user-namespaces = Umi poruhára réra pa’ũ mba’eapo momba’evévape g̃uarã
 can-sandbox-content = Sandboxing rembiapo retepy
 can-sandbox-media = Sandboxing marandu me’ẽha mba’ejoajurã
 content-sandbox-level = Sandbox Level rembiapo retepy
@@ -358,8 +359,8 @@ fission-status-enabled-by-env = Oñemyandy jeregua rupi
 fission-status-disabled-by-env = Jeregua rupi oipe’apyre
 fission-status-enabled-by-default = Oñemyandy ijypykue rupi
 fission-status-disabled-by-default = Ojepe’a ijypykue rupi
-fission-status-enabled-by-user-pref = Omyandy puruhára
-fission-status-disabled-by-user-pref = Oipe’a puruhára
+fission-status-enabled-by-user-pref = Omyandy poruhára
+fission-status-disabled-by-user-pref = Oipe’a poruhára
 fission-status-disabled-by-e10s-other = E10s pe’apyre
 fission-status-enabled-by-rollout = Ijurujáma vore ñeguenohẽ rupi
 async-pan-zoom = Ojuehe’ỹva Pan/Zoom

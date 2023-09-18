@@ -169,9 +169,15 @@ addon-sitepermission-host = Oprávnění přístupu k webovým stránkám { $hos
 
 extensions-warning-safe-mode = V nouzovém režimu jsou všechny doplňky zakázány.
 extensions-warning-check-compatibility = Kontrola kompatibility doplňků je zakázána. Aplikace může obsahovat nekompatibilní doplňky.
+extensions-warning-safe-mode2 =
+    .message = V nouzovém režimu jsou všechny doplňky zakázány.
+extensions-warning-check-compatibility2 =
+    .message = Kontrola kompatibility doplňků je zakázána. Aplikace může obsahovat nekompatibilní doplňky.
 extensions-warning-check-compatibility-button = Povolit
     .title = Povolí kontrolu kompatibility doplňků
 extensions-warning-update-security = Kontrola bezpečné aktualizace doplňků je zakázána. Aplikace může být pomocí aktualizací napadena.
+extensions-warning-update-security2 =
+    .message = Kontrola bezpečné aktualizace doplňků je zakázána. Aplikace může být pomocí aktualizací napadena.
 extensions-warning-update-security-button = Povolit
     .title = Povolí kontrolu bezpečné aktualizace doplňků
 extensions-warning-imported-addons =
@@ -179,6 +185,12 @@ extensions-warning-imported-addons =
         [with-cases] Dokončete instalaci rozšíření importovaných do { -brand-short-name(case: "gen") }.
        *[no-cases] Dokončete instalaci rozšíření importovaných do aplikace { -brand-short-name }.
     }
+extensions-warning-imported-addons2 =
+    .message =
+        { -brand-short-name.case-status ->
+            [with-cases] Dokončete instalaci rozšíření importovaných do { -brand-short-name(case: "gen") }.
+           *[no-cases] Dokončete instalaci rozšíření importovaných do aplikace { -brand-short-name }.
+        }
 extensions-warning-imported-addons-button = Nainstalovat rozšření
 
 ## Strings connected to add-on updates
@@ -248,6 +260,11 @@ shortcuts-duplicate = Duplicitní zkratka
 # Variables:
 #   $shortcut (string) - Shortcut string for the add-on
 shortcuts-duplicate-warning-message = Zkratka { $shortcut } se používá na více místech. To může způsobit její neočekávané chování.
+# String displayed when a keyboard shortcut is already assigned to more than one add-on
+# Variables:
+#   $shortcut (string) - Shortcut string for the add-on
+shortcuts-duplicate-warning-message2 =
+    .message = Zkratka { $shortcut } se používá na více místech. To může způsobit její neočekávané chování.
 # String displayed when a keyboard shortcut is already used by another add-on
 # Variables:
 #   $addon (string) - Name of the add-on
@@ -287,6 +304,11 @@ discopane-intro =
 discopane-notice-recommendations =
     Některá z těchto doporučení se zobrazují na základě informací o ostatních
     vámi nainstalovaných rozšíření, nastavení profilu a statistik o používání.
+# Notice to make user aware that the recommendations are personalized.
+discopane-notice-recommendations2 =
+    .message =
+        Některá z těchto doporučení se zobrazují na základě informací o ostatních
+        vámi nainstalovaných rozšíření, nastavení profilu a statistik o používání.
 discopane-notice-learn-more = Zjistit více
 privacy-policy = Zásady ochrany osobních údajů
 # Refers to the author of an add-on, shown below the name of the add-on.
@@ -358,6 +380,13 @@ install-postponed-message =
         [with-cases] Toto rozšíření bude aktualizováno během restartu { -brand-short-name(case: "gen") }.
        *[no-cases] Toto rozšíření bude aktualizováno během restartu aplikace { -brand-short-name }.
     }
+# Message for add-ons with a staged pending update.
+install-postponed-message2 =
+    .message =
+        { -brand-short-name.case-status ->
+            [with-cases] Toto rozšíření bude aktualizováno během restartu { -brand-short-name(case: "gen") }.
+           *[no-cases] Toto rozšíření bude aktualizováno během restartu aplikace { -brand-short-name }.
+        }
 install-postponed-button = Aktualizovat hned
 # The average rating that the add-on has received.
 # Variables:
@@ -491,21 +520,47 @@ details-notification-incompatible =
         [with-cases] Doplněk { $name } není s { -brand-short-name(case: "ins") } { $version } kompatibilní.
        *[no-cases] Doplněk { $name } není s aplikací { -brand-short-name } { $version } kompatibilní.
     }
+# Variables:
+#   $version (string) - Application version.
+details-notification-incompatible2 =
+    .message =
+        { -brand-short-name.case-status ->
+            [with-cases] Doplněk { $name } není s { -brand-short-name(case: "ins") } { $version } kompatibilní.
+           *[no-cases] Doplněk { $name } není s aplikací { -brand-short-name } { $version } kompatibilní.
+        }
 details-notification-incompatible-link = Více informací
 details-notification-unsigned-and-disabled =
     { -brand-short-name.case-status ->
         [with-cases] Doplněk { $name } nemohl být pro použití ve { -brand-short-name(case: "loc") } ověřen a byl zakázán.
        *[no-cases] Doplněk { $name } nemohl být pro použití v aplikaci { -brand-short-name } ověřen a byl zakázán.
     }
+details-notification-unsigned-and-disabled2 =
+    .message =
+        { -brand-short-name.case-status ->
+            [with-cases] Doplněk { $name } nemohl být pro použití ve { -brand-short-name(case: "loc") } ověřen a byl zakázán.
+           *[no-cases] Doplněk { $name } nemohl být pro použití v aplikaci { -brand-short-name } ověřen a byl zakázán.
+        }
 details-notification-unsigned-and-disabled-link = Více informací
 details-notification-unsigned =
     { -brand-short-name.case-status ->
         [with-cases] Doplněk { $name } nemohl být pro použití ve { -brand-short-name(case: "loc") } ověřen. Používejte ho obezřetně.
        *[no-cases] Doplněk { $name } nemohl být pro použití v aplikaci { -brand-short-name } ověřen. Používejte ho obezřetně.
     }
+details-notification-unsigned2 =
+    .message =
+        { -brand-short-name.case-status ->
+            [with-cases] Doplněk { $name } nemohl být pro použití ve { -brand-short-name(case: "loc") } ověřen. Používejte ho obezřetně.
+           *[no-cases] Doplněk { $name } nemohl být pro použití v aplikaci { -brand-short-name } ověřen. Používejte ho obezřetně.
+        }
 details-notification-unsigned-link = Více informací
 details-notification-blocked = Doplněk { $name } byl zakázán kvůli problémům se zabezpečením nebo stabilitou.
+details-notification-blocked2 =
+    .message = Doplněk { $name } byl zakázán kvůli problémům se zabezpečením nebo stabilitou.
 details-notification-blocked-link = Více informací
 details-notification-softblocked = Doplněk { $name } způsobuje bezpečnostní a výkonnostní problémy.
+details-notification-softblocked2 =
+    .message = Doplněk { $name } způsobuje bezpečnostní a výkonnostní problémy.
 details-notification-softblocked-link = Více informací
 details-notification-gmp-pending = { $name } bude brzy nainstalován.
+details-notification-gmp-pending2 =
+    .message = { $name } bude brzy nainstalován.

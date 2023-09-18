@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = Құрылғыларыңыз және терезелеріңіз бойынша жуырдағы шолуды қарау
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = Жабу
     .aria-label = Жабу
@@ -40,6 +45,8 @@ firefoxview-tabpickup-synctabs-primarybutton = Ашық беттерді син�
 firefoxview-syncedtabs-synctabs-header = Синхрондау баптауларын жаңартыңыз
 firefoxview-syncedtabs-synctabs-description = Басқа құрылғылардан беттерді көру үшін ашық беттерді синхрондау керек.
 firefoxview-syncedtabs-synctabs-checkbox = Ашық беттерді синхрондауға рұқсат ету
+firefoxview-syncedtabs-loading-header = Синхрондау орындалуда
+firefoxview-syncedtabs-loading-description = Ол аяқталғаннан кейін, сіз басқа құрылғыларда ашылған барлық беттерді көресіз. Біраздан кейін тексеріңіз.
 firefoxview-tabpickup-fxa-admin-disabled-header = Сізідң ұйымыңыз синхрондауды сөндірген
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } құрылғылар арасында беттерді синхрондай алмайды, себебі әкімшіңіз синхрондауды сөндірген.
 firefoxview-tabpickup-network-offline-header = Интернет байланысын тексеріңіз
@@ -58,6 +65,7 @@ firefoxview-tabpickup-password-locked-primarybutton = Басты парольд�
 firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">Көбірек білу</a>
 firefoxview-tabpickup-signed-out-header = Қайта байланысу үшін кіру
 firefoxview-tabpickup-signed-out-description = Қайта байланысу және беттерді алу үшін { -fxaccount-brand-name } ішіне кіріңіз.
+firefoxview-tabpickup-signed-out-description2 = Қайта байланысу және беттерді алу үшін тіркелгіңізге кіріңіз.
 firefoxview-tabpickup-signed-out-primarybutton = Кіру
 firefoxview-tabpickup-syncing = Беттер синхрондалғанын күте тұрыңыз. Бұл жылдам болады.
 firefoxview-mobile-promo-header = Телефоннан немесе планшеттен беттерді алыңыз
@@ -141,6 +149,10 @@ firefoxview-show-more = Көбірек көрсету
 firefoxview-show-less = Азырақ көрсету
 firefoxview-sort-history-by-date-label = Күні бойынша сұрыптау
 firefoxview-sort-history-by-site-label = Сайт бойынша сұрыптау
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = { $url } адресіне ауысу
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -201,3 +213,4 @@ firefoxview-recentlyclosed-empty-description-two = Одан да бұрыңғы 
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
 firefoxview-syncedtabs-device-notabs = Бұл құрылғыда ашық беттер жоқ
+firefoxview-syncedtabs-connect-another-device = Басқа құрылғыны байланыстыру

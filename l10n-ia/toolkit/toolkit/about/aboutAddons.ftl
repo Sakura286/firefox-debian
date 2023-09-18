@@ -151,12 +151,20 @@ addon-sitepermission-host = Permissos de sito pro { $host }
 
 extensions-warning-safe-mode = Tote le additivos ha essite disactivate per le modo secur.
 extensions-warning-check-compatibility = Le verification de compatibilitate de additivos es inactive. Tu pote haber additivos incompatibile.
+extensions-warning-safe-mode2 =
+    .message = Tote le additivos ha essite disactivate per le modo secur.
+extensions-warning-check-compatibility2 =
+    .message = Le verification de compatibilitate de additivos es inactive. Tu pote haber additivos incompatibile.
 extensions-warning-check-compatibility-button = Activar
     .title = Activar le verification de compatibilitate de additivos
 extensions-warning-update-security = Le verification de securitate pro le actualisation del additivos es inactive. Le actualisationes poterea damnificar tu systema.
+extensions-warning-update-security2 =
+    .message = Le verification de securitate pro le actualisation del additivos es inactive. Le actualisationes poterea damnificar tu systema.
 extensions-warning-update-security-button = Activar
     .title = Activar le verification de securitate pro le actualisation del additivos
 extensions-warning-imported-addons = Completa le installation de extensiones que era importate a { -brand-short-name }.
+extensions-warning-imported-addons2 =
+    .message = Completa le installation de extensiones que era importate a { -brand-short-name }.
 extensions-warning-imported-addons-button = Installar le extensiones
 
 ## Strings connected to add-on updates
@@ -222,6 +230,11 @@ shortcuts-duplicate = Accesso directe duplicate
 # Variables:
 #   $shortcut (string) - Shortcut string for the add-on
 shortcuts-duplicate-warning-message = { $shortcut } es usate como accesso directe in plus de un caso. Le accessos directe duplicate pote causar un comportamento inexpectate.
+# String displayed when a keyboard shortcut is already assigned to more than one add-on
+# Variables:
+#   $shortcut (string) - Shortcut string for the add-on
+shortcuts-duplicate-warning-message2 =
+    .message = { $shortcut } es usate como accesso directe in plus de un caso. Le accessos directe duplicate pote causar un comportamento inexpectate.
 # String displayed when a keyboard shortcut is already used by another add-on
 # Variables:
 #   $addon (string) - Name of the add-on
@@ -244,6 +257,9 @@ header-back-button =
 discopane-intro = Le extensiones e le themas es como mini-applicationes pro tu navigator e illos te permitte de proteger contrasignos, discargar videos, trovar offertas, blocar annuncios moleste, cambiar le apparentia de tu navigator e multo plus. Iste micre programmas software es sovente disveloppate per un tertio. Ecce un selection que { -brand-product-name } <a data-l10n-name="learn-more-trigger">recommenda</a> pro securitate, rendimento e functionalitate excellente.
 # Notice to make user aware that the recommendations are personalized.
 discopane-notice-recommendations = Parte de iste recommendationes es personalisate. Illos basate sur preferentias de profilo e statistica de uso de altere extensiones que tu ha installate.
+# Notice to make user aware that the recommendations are personalized.
+discopane-notice-recommendations2 =
+    .message = Parte de iste recommendationes es personalisate. Illos basate sur preferentias de profilo e statistica de uso de altere extensiones que tu ha installate.
 discopane-notice-learn-more = Saper plus
 privacy-policy = Politica de confidentialitate
 # Refers to the author of an add-on, shown below the name of the add-on.
@@ -307,6 +323,9 @@ addon-detail-homepage-label = Pagina initial
 addon-detail-rating-label = Evalutation
 # Message for add-ons with a staged pending update.
 install-postponed-message = Iste extension essera actualisate quando { -brand-short-name } reinitia.
+# Message for add-ons with a staged pending update.
+install-postponed-message2 =
+    .message = Iste extension essera actualisate quando { -brand-short-name } reinitia.
 install-postponed-button = Actualisar ora
 # The average rating that the add-on has received.
 # Variables:
@@ -427,13 +446,27 @@ addon-page-options-button =
 # Variables:
 #   $version (string) - Application version.
 details-notification-incompatible = { $name } es incompatibile con { -brand-short-name } { $version }.
+# Variables:
+#   $version (string) - Application version.
+details-notification-incompatible2 =
+    .message = { $name } es incompatibile con { -brand-short-name } { $version }.
 details-notification-incompatible-link = Plus de informationes
 details-notification-unsigned-and-disabled = { $name } non ha potite esser verificate pro le utilisation in { -brand-short-name } e ha essite disactivate.
+details-notification-unsigned-and-disabled2 =
+    .message = { $name } non ha potite esser verificate pro le utilisation in { -brand-short-name } e ha essite disactivate.
 details-notification-unsigned-and-disabled-link = Plus de informationes
 details-notification-unsigned = { $name } non ha potite esser verificate pro le utilisation in { -brand-short-name }. Procede con prudentia.
+details-notification-unsigned2 =
+    .message = { $name } non ha potite esser verificate pro le utilisation in { -brand-short-name }. Procede con prudentia.
 details-notification-unsigned-link = Plus de informationes
 details-notification-blocked = { $name } ha essite disactivate a causa de problemas de securitate o de stabilitate.
+details-notification-blocked2 =
+    .message = { $name } ha essite disactivate a causa de problemas de securitate o de stabilitate.
 details-notification-blocked-link = Plus de informationes
 details-notification-softblocked = { $name } es cognoscite pro causar problemas de securitate o de stabilitate.
+details-notification-softblocked2 =
+    .message = { $name } es cognoscite pro causar problemas de securitate o de stabilitate.
 details-notification-softblocked-link = Plus de informationes
 details-notification-gmp-pending = { $name } essera installate tosto.
+details-notification-gmp-pending2 =
+    .message = { $name } essera installate tosto.

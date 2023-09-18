@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = Ver navegação recente em janelas e dispositivos
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = Fechar
     .aria-label = Fechar
@@ -40,6 +45,8 @@ firefoxview-tabpickup-synctabs-primarybutton = Sincronizar abas abertas
 firefoxview-syncedtabs-synctabs-header = Atualize suas configurações de sincronização
 firefoxview-syncedtabs-synctabs-description = Para acessar suas abas de outros dispositivos, você precisa sincronizar suas abas abertas.
 firefoxview-syncedtabs-synctabs-checkbox = Permitir sincronizar abas abertas
+firefoxview-syncedtabs-loading-header = Sincronização em andamento
+firefoxview-syncedtabs-loading-description = Quando terminar, abas abertas em outros dispositivos aparecem aqui. Verifique mais tarde.
 firefoxview-tabpickup-fxa-admin-disabled-header = Sua organização desativou a sincronização
 firefoxview-tabpickup-fxa-admin-disabled-description = O { -brand-short-name } não consegue sincronizar abas entre dispositivos porque seu administrador desativou a sincronização.
 firefoxview-tabpickup-network-offline-header = Verifique sua conexão com a internet
@@ -58,6 +65,7 @@ firefoxview-tabpickup-password-locked-primarybutton = Digite a senha principal
 firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">Saiba mais</a>
 firefoxview-tabpickup-signed-out-header = Entre na conta para reconectar
 firefoxview-tabpickup-signed-out-description = Para reconectar e acessar suas abas, entre na sua conta { -fxaccount-brand-name }.
+firefoxview-tabpickup-signed-out-description2 = Para se reconectar e recuperar suas abas, entre na sua conta.
 firefoxview-tabpickup-signed-out-primarybutton = Entrar
 firefoxview-tabpickup-syncing = Aguarde a sincronização de abas. É rápido.
 firefoxview-mobile-promo-header = Abra abas do seu celular ou tablet
@@ -141,6 +149,10 @@ firefoxview-show-more = Mostrar mais
 firefoxview-show-less = Mostrar menos
 firefoxview-sort-history-by-date-label = Ordenar por data
 firefoxview-sort-history-by-site-label = Ordenar por site
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = Mudar para { $url }
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -201,3 +213,4 @@ firefoxview-recentlyclosed-empty-description-two = Para encontrar abas fechadas 
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
 firefoxview-syncedtabs-device-notabs = Nenhuma aba aberta neste dispositivo
+firefoxview-syncedtabs-connect-another-device = Conecte outro dispositivo

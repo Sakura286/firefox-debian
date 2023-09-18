@@ -153,12 +153,20 @@ addon-sitepermission-host = Caniatâd Gwefan { $host }
 
 extensions-warning-safe-mode = Mae pob ychwanegyn wedi eu hanalluogi gan y modd diogel.
 extensions-warning-check-compatibility = Mae gwirio cydnawsedd ychwanegion wedi ei analluogi. Efallai fod gennych ychwanegion anghydnaws.
+extensions-warning-safe-mode2 =
+    .message = Mae pob ychwanegyn wedi eu hanalluogi gan y modd diogel.
+extensions-warning-check-compatibility2 =
+    .message = Mae gwirio cydnawsedd ychwanegion wedi ei analluogi. Efallai fod gennych ychwanegion anghydnaws.
 extensions-warning-check-compatibility-button = Galluogi
     .title = Galluogi gwirio cydnawsedd ychwanegion
 extensions-warning-update-security = Mae gwirio diogelwch diweddariad wedi ei analluogi. Efallai eich bod o dan fygythiad gan ddiweddariad.
+extensions-warning-update-security2 =
+    .message = Mae gwirio diogelwch diweddariad wedi ei analluogi. Efallai eich bod o dan fygythiad gan ddiweddariad.
 extensions-warning-update-security-button = Galluogi
     .title = Galluogi gwirio diogelwch diweddariad ychwanegyn
 extensions-warning-imported-addons = Gorffennwch osod yr estyniadau a fewnforiwyd i { -brand-short-name }.
+extensions-warning-imported-addons2 =
+    .message = Gorffennwch osod yr estyniadau a fewnforiwyd i { -brand-short-name }.
 extensions-warning-imported-addons-button = Gosod Estyniadau
 
 ## Strings connected to add-on updates
@@ -224,6 +232,11 @@ shortcuts-duplicate = Llwybr byr dyblyg
 # Variables:
 #   $shortcut (string) - Shortcut string for the add-on
 shortcuts-duplicate-warning-message = Mae { $shortcut } yn cael ei ddefnyddio fel llwybr byr mewn mwy nag un achos. Gall llwybrau byr dyblyg achosi ymddygiad annisgwyl.
+# String displayed when a keyboard shortcut is already assigned to more than one add-on
+# Variables:
+#   $shortcut (string) - Shortcut string for the add-on
+shortcuts-duplicate-warning-message2 =
+    .message = Mae { $shortcut } yn cael ei ddefnyddio fel llwybr byr mewn mwy nag un achos. Gall llwybrau byr dyblyg achosi ymddygiad annisgwyl.
 # String displayed when a keyboard shortcut is already used by another add-on
 # Variables:
 #   $addon (string) - Name of the add-on
@@ -256,6 +269,11 @@ discopane-intro =
 discopane-notice-recommendations =
     Mae rhai o'r argymhellion hyn wedi'u dewis yn benodol ar eich cyfer chi. Maen nhw'n seiliedig ar 
     estyniadau eraill rydych chi wedi'u gosod, eich proffil dewisiadau, a'ch ystadegau defnydd.
+# Notice to make user aware that the recommendations are personalized.
+discopane-notice-recommendations2 =
+    .message =
+        Mae rhai o'r argymhellion hyn wedi'u dewis yn benodol ar eich cyfer chi. Maen nhw'n seiliedig ar 
+        estyniadau eraill rydych chi wedi'u gosod, eich proffil dewisiadau, a'ch ystadegau defnydd.
 discopane-notice-learn-more = Dysgu rhagor
 privacy-policy = Polisi Preifatrwydd
 # Refers to the author of an add-on, shown below the name of the add-on.
@@ -319,6 +337,9 @@ addon-detail-homepage-label = Tudalen Cartref
 addon-detail-rating-label = Graddio
 # Message for add-ons with a staged pending update.
 install-postponed-message = Bydd yr estyniad hwn yn cael ei ddiweddaru pan fydd { -brand-short-name } yn ailgychwyn.
+# Message for add-ons with a staged pending update.
+install-postponed-message2 =
+    .message = Bydd yr estyniad hwn yn cael ei ddiweddaru pan fydd { -brand-short-name } yn ailgychwyn.
 install-postponed-button = Diweddarwch Nawr
 # The average rating that the add-on has received.
 # Variables:
@@ -443,13 +464,27 @@ addon-page-options-button =
 # Variables:
 #   $version (string) - Application version.
 details-notification-incompatible = Mae { $name } yn anghydnaws â { -brand-short-name } { $version }.
+# Variables:
+#   $version (string) - Application version.
+details-notification-incompatible2 =
+    .message = Mae { $name } yn anghydnaws â { -brand-short-name } { $version }.
 details-notification-incompatible-link = Rhagor o Wybodaeth
 details-notification-unsigned-and-disabled = Nid oedd modd dilysu { $name } i'w ddefnyddio yn { -brand-short-name } ac mae wedi ei analluogi.
+details-notification-unsigned-and-disabled2 =
+    .message = Nid oedd modd dilysu { $name } i'w ddefnyddio yn { -brand-short-name } ac mae wedi ei analluogi.
 details-notification-unsigned-and-disabled-link = Rhagor o Wybodaeth
 details-notification-unsigned = Nid oedd modd dilysu { $name } i'w defnyddio yn { -brand-short-name }. Cymerwch ofal.
+details-notification-unsigned2 =
+    .message = Nid oedd modd dilysu { $name } i'w defnyddio yn { -brand-short-name }. Cymerwch ofal.
 details-notification-unsigned-link = Rhagor o Wybodaeth
 details-notification-blocked = Mae { $name } wedi ei analluogi o ganlyniad i faterion diogelwch a sefydlogrwydd.
+details-notification-blocked2 =
+    .message = Mae { $name } wedi ei analluogi o ganlyniad i faterion diogelwch a sefydlogrwydd.
 details-notification-blocked-link = Rhagor o Wybodaeth
 details-notification-softblocked = Mae'n hysbys fod { $name } yn achosi anawsterau diogelwch a sefydlogrwydd.
+details-notification-softblocked2 =
+    .message = Mae'n hysbys fod { $name } yn achosi anawsterau diogelwch a sefydlogrwydd.
 details-notification-softblocked-link = Rhagor o Wybodaeth
 details-notification-gmp-pending = Bydd { $name } yn cael ei osod yn fuan.
+details-notification-gmp-pending2 =
+    .message = Bydd { $name } yn cael ei osod yn fuan.

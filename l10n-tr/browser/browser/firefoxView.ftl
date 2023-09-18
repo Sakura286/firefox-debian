@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = Tüm pencere ve cihazlarda son gezdiklerinizi görüntüleyin
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = Kapat
     .aria-label = Kapat
@@ -23,6 +28,8 @@ firefoxview-tabpickup-progress-label = %{ $percentValue } tamamlandı
 firefoxview-tabpickup-step-signin-header = Cihazlar arasında kolayca geçiş yapın
 firefoxview-tabpickup-step-signin-description = Telefondaki sekmelerinizi burada görmek için önce giriş yapın veya hesap açın.
 firefoxview-tabpickup-step-signin-primarybutton = Devam et
+firefoxview-syncedtabs-signin-header = Sekmelerinize her yerden ulaşın
+firefoxview-syncedtabs-signin-description = Sekmelerinizi { -brand-product-name } kullandığınız her yerde görmek için hesabınıza giriş yapın. Hesabınız yoksa açmanız için sizi yönlendireceğiz.
 firefoxview-syncedtabs-signin-primarybutton = Giriş yap veya kaydol
 firefoxview-tabpickup-adddevice-header = { -brand-product-name } tarayıcınızı telefonunuz veya tabletinizle eşitleyin
 firefoxview-tabpickup-adddevice-description = Mobil cihazlar için { -brand-product-name }’u indirin ve hesabınıza giriş yapın.
@@ -37,6 +44,8 @@ firefoxview-tabpickup-synctabs-primarybutton = Açık sekmeleri eşitle
 firefoxview-syncedtabs-synctabs-header = Eşitleme ayarlarınızı güncelleyin
 firefoxview-syncedtabs-synctabs-description = Diğer cihazlardaki sekmelerinizi görmek için açık sekmelerinizi eşitlemelisiniz.
 firefoxview-syncedtabs-synctabs-checkbox = Açık sekmelerin eşitlenmesine izin ver
+firefoxview-syncedtabs-loading-header = Eşitleme devam ediyor
+firefoxview-syncedtabs-loading-description = İşlem tamamlandığında diğer cihazlarda açtığınız sekmeleri burada göreceksiniz. Daha sonra tekrar kontrol edin.
 firefoxview-tabpickup-fxa-admin-disabled-header = Kuruluşunuz eşitlemeyi devre dışı bırakmış
 firefoxview-tabpickup-fxa-admin-disabled-description = Yöneticiniz eşitlemeyi devre dışı bıraktığı için { -brand-short-name } sekmeleri cihazlar arasında eşitleyemiyor.
 firefoxview-tabpickup-network-offline-header = İnternet bağlantınızı kontrol edin
@@ -70,7 +79,7 @@ firefoxview-closed-tabs-placeholder-body2 = Bir sekmeyi kapattıktan sonra burad
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 firefoxview-closed-tabs-dismiss-tab =
-    .title = { $tabTitle } sekmesini kapat
+    .title = { $tabTitle } sekmesini kaldır
 # refers to the last tab that was used
 firefoxview-pickup-tabs-badge = Son bakılan
 # Variables:
@@ -138,6 +147,10 @@ firefoxview-show-more = Daha fazla göster
 firefoxview-show-less = Daha az göster
 firefoxview-sort-history-by-date-label = Tarihe göre sırala
 firefoxview-sort-history-by-site-label = Siteye göre sırala
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = { $url } adresine geç
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -158,6 +171,7 @@ firefoxview-view-more-browsing-history = Daha fazla gezinti geçmişini görünt
 
 ## Message displayed in Firefox View when the user has no history data
 
+firefoxview-history-empty-header = Kaldığınız yere geri dönün
 firefoxview-history-empty-description = Siz gezindikçe, ziyaret ettiğiniz sayfalar burada listelenecektir.
 
 ##
@@ -179,9 +193,14 @@ firefoxview-import-history-close-button =
 
 ## Text displayed in a dismissable banner to import bookmarks/history from another browser
 
+firefoxview-import-history-header = Geçmişi başka bir tarayıcıdan içe aktarın
+firefoxview-import-history-description = { -brand-short-name }’u varsayılan tarayıcınız yapın. Gezinti geçmişinizi, yer imlerinizi ve daha fazlasını içe aktarın.
 
 ## Message displayed in Firefox View when the user has no recently closed tabs data
 
+firefoxview-recentlyclosed-empty-header = Kapattığınız sekmeye geri dönmek mi istiyorsunuz?
+firefoxview-recentlyclosed-empty-description = Burada yakın zamanda kapattığınız sekmeleri bulacaksınız. Böylece istediğiniz sekmeyi hızlı bir şekilde yeniden açabilirsiniz.
+firefoxview-recentlyclosed-empty-description-two = Daha önceden kapattığınız sekmeleri <a data-l10n-name="history-url">gezinti geçmişinizde</a> bulabilirsiniz.
 
 ##
 
@@ -189,3 +208,4 @@ firefoxview-import-history-close-button =
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
 firefoxview-syncedtabs-device-notabs = Bu cihazda açık sekme yok
+firefoxview-syncedtabs-connect-another-device = Başka bir cihaz bağlayın

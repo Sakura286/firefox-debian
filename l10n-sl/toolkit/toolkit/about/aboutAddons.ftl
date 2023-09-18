@@ -153,12 +153,20 @@ addon-sitepermission-host = Dovoljenja za spletno mesto { $host }
 
 extensions-warning-safe-mode = Zaradi dela v varnem načinu so vsi dodatki onemogočeni.
 extensions-warning-check-compatibility = Preverjanje združljivosti dodatkov je onemogočeno. Mogoče imate nameščene dodatke, ki niso združljivi.
+extensions-warning-safe-mode2 =
+    .message = Zaradi dela v varnem načinu so vsi dodatki onemogočeni.
+extensions-warning-check-compatibility2 =
+    .message = Preverjanje združljivosti dodatkov je onemogočeno. Mogoče imate nameščene dodatke, ki niso združljivi.
 extensions-warning-check-compatibility-button = Omogoči
     .title = Omogoči preverjanje združljivosti dodatkov
 extensions-warning-update-security = Preverjanje, ali je posodobitev dodatkov varna, je onemogočeno. Posodobitve lahko ogrozijo vaš sistem.
+extensions-warning-update-security2 =
+    .message = Preverjanje, ali je posodobitev dodatkov varna, je onemogočeno. Posodobitve lahko ogrozijo vaš sistem.
 extensions-warning-update-security-button = Omogoči
     .title = Omogoči preverjanje, ali je posodobitev dodatka varna
 extensions-warning-imported-addons = Dokončajte nameščanje razširitev, ki so bile uvožene v { -brand-short-name(sklon: "tozilnik") }.
+extensions-warning-imported-addons2 =
+    .message = Dokončajte nameščanje razširitev, ki so bile uvožene v { -brand-short-name(sklon: "tozilnik") }.
 extensions-warning-imported-addons-button = Namesti razširitve
 
 ## Strings connected to add-on updates
@@ -224,6 +232,11 @@ shortcuts-duplicate = Podvojena bližnjica
 # Variables:
 #   $shortcut (string) - Shortcut string for the add-on
 shortcuts-duplicate-warning-message = { $shortcut } se uporablja kot bližnjica v več primerih. Podvojene bližnjice lahko povzročijo nepričakovano vedenje.
+# String displayed when a keyboard shortcut is already assigned to more than one add-on
+# Variables:
+#   $shortcut (string) - Shortcut string for the add-on
+shortcuts-duplicate-warning-message2 =
+    .message = { $shortcut } se uporablja kot bližnjica v več primerih. Podvojene bližnjice lahko povzročijo nepričakovano vedenje.
 # String displayed when a keyboard shortcut is already used by another add-on
 # Variables:
 #   $addon (string) - Name of the add-on
@@ -256,6 +269,11 @@ discopane-intro =
 discopane-notice-recommendations =
     Nekatera od teh priporočil so prilagojena za vas. Temeljijo na vaših
     ostalih razširitvah, nastavitvah profila in statistiki uporabe.
+# Notice to make user aware that the recommendations are personalized.
+discopane-notice-recommendations2 =
+    .message =
+        Nekatera od teh priporočil so prilagojena za vas. Temeljijo na vaših
+        ostalih razširitvah, nastavitvah profila in statistiki uporabe.
 discopane-notice-learn-more = Več o tem
 privacy-policy = Politika zasebnosti
 # Refers to the author of an add-on, shown below the name of the add-on.
@@ -319,6 +337,9 @@ addon-detail-homepage-label = Domača stran
 addon-detail-rating-label = Ocena
 # Message for add-ons with a staged pending update.
 install-postponed-message = Razširitev se bo posodobila ob ponovnem zagonu { -brand-short-name(sklon: "rodilnik") }.
+# Message for add-ons with a staged pending update.
+install-postponed-message2 =
+    .message = Razširitev se bo posodobila ob ponovnem zagonu { -brand-short-name(sklon: "rodilnik") }.
 install-postponed-button = Posodobi zdaj
 # The average rating that the add-on has received.
 # Variables:
@@ -441,13 +462,27 @@ addon-page-options-button =
 # Variables:
 #   $version (string) - Application version.
 details-notification-incompatible = Dodatek { $name } ni združljiv z brskalnikom { -brand-short-name } { $version }.
+# Variables:
+#   $version (string) - Application version.
+details-notification-incompatible2 =
+    .message = Dodatek { $name } ni združljiv z brskalnikom { -brand-short-name } { $version }.
 details-notification-incompatible-link = Več informacij
 details-notification-unsigned-and-disabled = { $name } ni bilo mogoče potrditi za uporabo v { -brand-short-name }u, zato je onemogočen.
+details-notification-unsigned-and-disabled2 =
+    .message = { $name } ni bilo mogoče potrditi za uporabo v { -brand-short-name }u, zato je onemogočen.
 details-notification-unsigned-and-disabled-link = Več informacij
 details-notification-unsigned = { $name } ni bilo mogoče potrditi za uporabo v { -brand-short-name }u. Bodite pazljivi.
+details-notification-unsigned2 =
+    .message = { $name } ni bilo mogoče potrditi za uporabo v { -brand-short-name }u. Bodite pazljivi.
 details-notification-unsigned-link = Več informacij
 details-notification-blocked = Dodatek { $name } je onemogočen zaradi večje varnosti in zanesljivosti.
+details-notification-blocked2 =
+    .message = Dodatek { $name } je onemogočen zaradi večje varnosti in zanesljivosti.
 details-notification-blocked-link = Več informacij
 details-notification-softblocked = Dodatek { $name } lahko ogroža varno in zanesljivo delovanje.
+details-notification-softblocked2 =
+    .message = Dodatek { $name } lahko ogroža varno in zanesljivo delovanje.
 details-notification-softblocked-link = Več informacij
 details-notification-gmp-pending = { $name } bo kmalu nameščen.
+details-notification-gmp-pending2 =
+    .message = { $name } bo kmalu nameščen.

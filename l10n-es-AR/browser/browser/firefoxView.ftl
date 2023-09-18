@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = Ver la navegación reciente entre las ventanas y los dispositivos
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = Cerrar
     .aria-label = Cerrar
@@ -40,6 +45,8 @@ firefoxview-tabpickup-synctabs-primarybutton = Sincronizar las pestañas abierta
 firefoxview-syncedtabs-synctabs-header = Actualice la configuración de sincronización
 firefoxview-syncedtabs-synctabs-description = Para ver las pestañas de otros dispositivos, debe sincronizar sus pestañas abiertas.
 firefoxview-syncedtabs-synctabs-checkbox = Permitir que las pestañas abiertas se sincronicen
+firefoxview-syncedtabs-loading-header = Sincronización en proceso
+firefoxview-syncedtabs-loading-description = Cuando termine, verá las pestañas que tenga abiertas en otros dispositivos. Vuelva a consultar pronto.
 firefoxview-tabpickup-fxa-admin-disabled-header = Tu organización deshabilitó la sincronización
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } no puede sincronizar las pestañas entre dispositivos porque tu administrador deshabilitó la sincronización.
 firefoxview-tabpickup-network-offline-header = Revisá tu conexión a Internet
@@ -58,6 +65,7 @@ firefoxview-tabpickup-password-locked-primarybutton = Ingresar la contraseña ma
 firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">Conocer más</a>
 firefoxview-tabpickup-signed-out-header = Iniciar sesión para reconectar
 firefoxview-tabpickup-signed-out-description = Para volver a conectarse y obtener sus pestañas, inicie sesión en su { -fxaccount-brand-name }.
+firefoxview-tabpickup-signed-out-description2 = Para volver a conectarse y obtener sus pestañas, inicie sesión en su cuenta.
 firefoxview-tabpickup-signed-out-primarybutton = Iniciar sesión
 firefoxview-tabpickup-syncing = Esperá tranquilo mientras tus pestañas se sincronizan. Será solo un momento.
 firefoxview-mobile-promo-header = Mirá las pestañas desde tu teléfono o tableta
@@ -141,6 +149,10 @@ firefoxview-show-more = Mostrar más
 firefoxview-show-less = Mostrar menos
 firefoxview-sort-history-by-date-label = Ordenar por fecha
 firefoxview-sort-history-by-site-label = Ordenar por sitio
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = Cambiar a { $url }
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -201,3 +213,4 @@ firefoxview-recentlyclosed-empty-description-two = Para buscar pestañas de hace
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
 firefoxview-syncedtabs-device-notabs = No hay pestañas abiertas en este dispositivo
+firefoxview-syncedtabs-connect-another-device = Conectar otro dispositivo

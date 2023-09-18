@@ -83,7 +83,7 @@ permissions-exceptions-manage-etp-desc = Ikatu ehechauka mba’ete ñanduti rend
 permissions-exceptions-cookie-window2 =
     .title = Ijykepeguáva: Kookie ha tenda mba’ekuaarã
     .style = { permissions-window2.style }
-permissions-exceptions-cookie-desc = Ikatu ere máva ñanduti rendápa akóinte oipuru térã araka’eve ndoipurúiva kookie ha mba’ekuaarã tendagua. Ehai ñandutirape tenda reisãmbyhyséva ha upéi ehesakutu Joko, emoneĩ tembiapo térã Emoneĩ.
+permissions-exceptions-cookie-desc = Ikatu ere máva ñanduti rendápa akóinte oiporu térã araka’eve ndoipurúiva kookie ha mba’ekuaarã tendagua. Ehai ñandutirape tenda reisãmbyhyséva ha upéi ehesakutu Joko, emoneĩ tembiapo térã Emoneĩ.
 
 ## Exceptions - HTTPS-Only Mode
 
@@ -154,21 +154,21 @@ permissions-site-xr-disable-desc = Kóva omboykéta umi ñanduti renda noĩriva 
 ## Site Permissions - Camera
 
 permissions-site-camera-window2 =
-    .title = Ñangareko - Camara Jepuru
+    .title = Ñangareko - Camara Jeporu
     .style = { permissions-window2.style }
 permissions-site-camera-desc = Ko’ãva ñanduti renda ojejerure oike hag̃ua ta’ãngamýime. Ikatu ehechauka mab’e ñanduti rendápa oreko ñemoneĩ oipurúvo ta’angamýi. Ejokokuaa avei mba’ejerure pyahu oikeséva ta’ãngamýime.
 permissions-site-camera-disable-label =
-    .label = Mba’ejerure pyahu joko ani hag̃ua ojepuru ta’ãngamýi
+    .label = Mba’ejerure pyahu joko ani hag̃ua ojeporu ta’ãngamýi
 permissions-site-camera-disable-desc = Kóva omboykéta ñanduti renda noĩriva tysýi yvy gotyoguápe ojerurévo ñemoneĩ oike hag̃ua ta’ãngamýime. Ejokóramo ta’ãngamýime jeike ombyaikuaa ambue ñanduti rendápe.
 
 ## Site Permissions - Microphone
 
 permissions-site-microphone-window2 =
-    .title = Ñangareko - Ñe’ẽmbotuichaha Jepuru
+    .title = Ñangareko - Ñe’ẽmbotuichaha Jeporu
     .style = { permissions-window2.style }
 permissions-site-microphone-desc = Ko’ã ñanduti renda ojerure ikatúpa oike ñe’ẽ’atãhápe. Ikatu emyesakã mba’e ñanduti rendápa oguereko ñemoneĩ oipurúvo ñe’ẽ’atãha. Avéi ikatu ejoko mba’ejerure pyahu oikeséva ñe’ẽ’atãhápe rehegua.
 permissions-site-microphone-disable-label =
-    .label = Mba’ejerure pyahu joko ani hag̃ua ojepuru ne ñe’ẽ’atãha
+    .label = Mba’ejerure pyahu joko ani hag̃ua ojeporu ne ñe’ẽ’atãha
 permissions-site-microphone-disable-desc = Ko’ãva omboykéta umi ñanduti renda noĩriva omba’ejeruréva ñemoneĩ oike hag̃ua ñe’ẽ’atãhápe. Ejokóramo ñe’ẽ’atãhápe jeike ikatu ombyai ambue ñanduti rendápe.
 
 ## Site Permissions - Speaker
@@ -182,7 +182,7 @@ permissions-site-speaker-desc = Ko’ã ñanduti renda ojerure peteĩ mba’e’
 permissions-exceptions-doh-window =
     .title = Ñanduti renda ykepeguáva DNS mba’erã HTTPS rehegua
     .style = { permissions-window2.style }
-permissions-exceptions-manage-doh-desc = { -brand-short-name } ndoipurumo’ãi DNS hekorosãva ko’ã tenda ha tendatee’ípe.
+permissions-exceptions-manage-doh-desc = { -brand-short-name } ndoiporumo’ãi DNS hekorosãva ko’ã tenda ha tendatee’ípe.
 permissions-doh-entry-field = Ehai ñanduti renda rendatee réra
     .accesskey = d
 permissions-doh-add-exception =

@@ -156,12 +156,20 @@ addon-sitepermission-host = Quyền hạn trang web cho { $host }
 
 extensions-warning-safe-mode = Tất cả tiện ích đã bị vô hiệu hóa bởi chế độ an toàn.
 extensions-warning-check-compatibility = Việc kiểm tra tính tương thích của tiện ích đã bị vô hiệu hóa. Có thể bạn đang dùng các tiện ích không còn tương thích nữa.
+extensions-warning-safe-mode2 =
+    .message = Tất cả tiện ích đã bị vô hiệu hóa bởi chế độ an toàn.
+extensions-warning-check-compatibility2 =
+    .message = Việc kiểm tra tính tương thích của tiện ích đã bị vô hiệu hóa. Có thể bạn đang dùng các tiện ích không còn tương thích nữa.
 extensions-warning-check-compatibility-button = Bật
     .title = Kích hoạt kiểm tra tính tương thích của tiện ích
 extensions-warning-update-security = Việc kiểm tra tính an toàn của các cập nhật tiện ích đã bị vô hiệu hóa. Bạn có thể bị tổn hại nếu cập nhật.
+extensions-warning-update-security2 =
+    .message = Việc kiểm tra tính an toàn của các cập nhật tiện ích đã bị vô hiệu hóa. Bạn có thể bị tổn hại nếu cập nhật.
 extensions-warning-update-security-button = Bật
     .title = Kích hoạt kiểm tra tính bảo mật của cập nhật cho tiện ích
 extensions-warning-imported-addons = Vui lòng hoàn tất việc cài đặt các tiện ích mở rộng đã được nhập vào { -brand-short-name }.
+extensions-warning-imported-addons2 =
+    .message = Vui lòng hoàn tất việc cài đặt các tiện ích mở rộng đã được nhập vào { -brand-short-name }.
 extensions-warning-imported-addons-button = Cài đặt tiện ích mở rộng
 
 ## Strings connected to add-on updates
@@ -227,6 +235,11 @@ shortcuts-duplicate = Phím tắt trùng lặp
 # Variables:
 #   $shortcut (string) - Shortcut string for the add-on
 shortcuts-duplicate-warning-message = { $shortcut } đang được sử dụng làm phím tắt trong nhiều trường hợp. Phím tắt trùng lặp có thể gây ra hành vi bất ngờ.
+# String displayed when a keyboard shortcut is already assigned to more than one add-on
+# Variables:
+#   $shortcut (string) - Shortcut string for the add-on
+shortcuts-duplicate-warning-message2 =
+    .message = { $shortcut } đang được sử dụng làm phím tắt trong nhiều trường hợp. Phím tắt trùng lặp có thể gây ra hành vi bất ngờ.
 # String displayed when a keyboard shortcut is already used by another add-on
 # Variables:
 #   $addon (string) - Name of the add-on
@@ -256,6 +269,11 @@ discopane-intro =
 discopane-notice-recommendations =
     Một số trong những khuyến nghị được cá nhân hóa. Nó dựa trên khác
     tiện ích mở rộng mà bạn đã cài đặt, tùy chọn hồ sơ và thống kê sử dụng.
+# Notice to make user aware that the recommendations are personalized.
+discopane-notice-recommendations2 =
+    .message =
+        Một số trong những khuyến nghị được cá nhân hóa. Nó dựa trên khác
+        tiện ích mở rộng mà bạn đã cài đặt, tùy chọn hồ sơ và thống kê sử dụng.
 discopane-notice-learn-more = Tìm hiểu thêm
 privacy-policy = Chính sách riêng tư
 # Refers to the author of an add-on, shown below the name of the add-on.
@@ -319,6 +337,9 @@ addon-detail-homepage-label = Trang chủ
 addon-detail-rating-label = Xêp hạng
 # Message for add-ons with a staged pending update.
 install-postponed-message = Tiện ích mở rộng này sẽ được cập nhật khi { -brand-short-name } khởi động lại.
+# Message for add-ons with a staged pending update.
+install-postponed-message2 =
+    .message = Tiện ích mở rộng này sẽ được cập nhật khi { -brand-short-name } khởi động lại.
 install-postponed-button = Cập nhật ngay
 # The average rating that the add-on has received.
 # Variables:
@@ -438,13 +459,27 @@ addon-page-options-button =
 # Variables:
 #   $version (string) - Application version.
 details-notification-incompatible = { $name } không tương thích với { -brand-short-name } { $version }.
+# Variables:
+#   $version (string) - Application version.
+details-notification-incompatible2 =
+    .message = { $name } không tương thích với { -brand-short-name } { $version }.
 details-notification-incompatible-link = Thông tin chi tiết
 details-notification-unsigned-and-disabled = Không thể kiểm tra tính tương thích của { $name } với { -brand-short-name } nên nó đã bị vô hiệu hóa.
+details-notification-unsigned-and-disabled2 =
+    .message = Không thể kiểm tra tính tương thích của { $name } với { -brand-short-name } nên nó đã bị vô hiệu hóa.
 details-notification-unsigned-and-disabled-link = Thông tin chi tiết
 details-notification-unsigned = Không thể kiểm tra tính tương thích của { $name } với { -brand-short-name }. Bạn nên cẩn thận.
+details-notification-unsigned2 =
+    .message = Không thể kiểm tra tính tương thích của { $name } với { -brand-short-name }. Bạn nên cẩn thận.
 details-notification-unsigned-link = Thông tin chi tiết
 details-notification-blocked = { $name } đã bị vô hiệu hóa vì vấn đề bảo mật hoặc tính ổn định.
+details-notification-blocked2 =
+    .message = { $name } đã bị vô hiệu hóa vì vấn đề bảo mật hoặc tính ổn định.
 details-notification-blocked-link = Thông tin Chi tiết
 details-notification-softblocked = { $name } được cho là gây ra các vấn đề về bảo mật hoặc tính ổn định.
+details-notification-softblocked2 =
+    .message = { $name } được cho là gây ra các vấn đề về bảo mật hoặc tính ổn định.
 details-notification-softblocked-link = Thông tin Chi tiết
 details-notification-gmp-pending = { $name } sắp được cài.
+details-notification-gmp-pending2 =
+    .message = { $name } sắp được cài.

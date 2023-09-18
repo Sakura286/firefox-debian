@@ -153,12 +153,20 @@ addon-sitepermission-host = { $host } 的网站权限
 
 extensions-warning-safe-mode = 所有附加组件都已被安全模式暂时禁用。
 extensions-warning-check-compatibility = 附加组件兼容性检查已禁用。您可能有不兼容的附加组件。
+extensions-warning-safe-mode2 =
+    .message = 所有附加组件都已被安全模式暂时禁用。
+extensions-warning-check-compatibility2 =
+    .message = 附加组件兼容性检查已禁用。您可能有不兼容的附加组件。
 extensions-warning-check-compatibility-button = 启用
     .title = 启用附加组件兼容性检查
 extensions-warning-update-security = 附加组件更新安全检查已被禁用。您可能会受到更新带来的安全威胁。
+extensions-warning-update-security2 =
+    .message = 附加组件更新安全检查已被禁用。您可能会受到更新带来的安全威胁。
 extensions-warning-update-security-button = 启用
     .title = 启用附加组件安全更新检查
 extensions-warning-imported-addons = 请完成安装导入至 { -brand-short-name } 的扩展。
+extensions-warning-imported-addons2 =
+    .message = 请完成安装导入至 { -brand-short-name } 的扩展。
 extensions-warning-imported-addons-button = 安装扩展
 
 ## Strings connected to add-on updates
@@ -224,6 +232,11 @@ shortcuts-duplicate = 快捷键重复
 # Variables:
 #   $shortcut (string) - Shortcut string for the add-on
 shortcuts-duplicate-warning-message = 有超过一个附加组件使用 { $shortcut } 作为快捷键，重复的快捷键可能会导致无法预料的行为。
+# String displayed when a keyboard shortcut is already assigned to more than one add-on
+# Variables:
+#   $shortcut (string) - Shortcut string for the add-on
+shortcuts-duplicate-warning-message2 =
+    .message = 有超过一个附加组件使用 { $shortcut } 作为快捷键，重复的快捷键可能会导致无法预料的行为。
 # String displayed when a keyboard shortcut is already used by another add-on
 # Variables:
 #   $addon (string) - Name of the add-on
@@ -245,6 +258,9 @@ header-back-button =
 discopane-intro = 扩展和主题就像手机上的应用，可帮助您保管密码、下载视频、查找优惠信息、拦截恼人广告、改变浏览器外观等等。这些小型程序大多由第三方开发。以下是一些 { -brand-product-name } <a data-l10n-name="learn-more-trigger">推荐</a>的附加组件，它们在安全性、性能和功能等方面表现优秀。
 # Notice to make user aware that the recommendations are personalized.
 discopane-notice-recommendations = 以下的部分推荐是基于您的已安装附加组件、选项设置和使用统计得出的个性化结果。
+# Notice to make user aware that the recommendations are personalized.
+discopane-notice-recommendations2 =
+    .message = 以下的部分推荐是基于您的已安装附加组件、选项设置和使用统计得出的个性化结果。
 discopane-notice-learn-more = 详细了解
 privacy-policy = 隐私政策
 # Refers to the author of an add-on, shown below the name of the add-on.
@@ -308,6 +324,9 @@ addon-detail-homepage-label = 主页
 addon-detail-rating-label = 评分
 # Message for add-ons with a staged pending update.
 install-postponed-message = 该扩展将在 { -brand-short-name } 重启后完成更新。
+# Message for add-ons with a staged pending update.
+install-postponed-message2 =
+    .message = 该扩展将在 { -brand-short-name } 重启后完成更新。
 install-postponed-button = 立即更新
 # The average rating that the add-on has received.
 # Variables:
@@ -427,13 +446,27 @@ addon-page-options-button =
 # Variables:
 #   $version (string) - Application version.
 details-notification-incompatible = { $name } 不兼容 { -brand-short-name } { $version }。
+# Variables:
+#   $version (string) - Application version.
+details-notification-incompatible2 =
+    .message = { $name } 不兼容 { -brand-short-name } { $version }。
 details-notification-incompatible-link = 更多信息
 details-notification-unsigned-and-disabled = { $name } 未通过针对是否适用于 { -brand-short-name } 的验证，现已被禁用。
+details-notification-unsigned-and-disabled2 =
+    .message = { $name } 未通过针对是否适用于 { -brand-short-name } 的验证，现已被禁用。
 details-notification-unsigned-and-disabled-link = 了解详情
 details-notification-unsigned = { $name } 未通过针对是否适用于 { -brand-short-name } 的验证。请谨慎。
+details-notification-unsigned2 =
+    .message = { $name } 未通过针对是否适用于 { -brand-short-name } 的验证。请谨慎。
 details-notification-unsigned-link = 了解详情
 details-notification-blocked = { $name } 由于安全或稳定性问题已被禁用。
+details-notification-blocked2 =
+    .message = { $name } 由于安全或稳定性问题已被禁用。
 details-notification-blocked-link = 了解详情
 details-notification-softblocked = { $name } 已知会导致安全性或稳定性问题。
+details-notification-softblocked2 =
+    .message = { $name } 已知会导致安全性或稳定性问题。
 details-notification-softblocked-link = 了解详情
 details-notification-gmp-pending = { $name } 即将安装。
+details-notification-gmp-pending2 =
+    .message = { $name } 即将安装。

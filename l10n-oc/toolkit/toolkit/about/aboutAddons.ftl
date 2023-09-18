@@ -156,9 +156,15 @@ addon-sitepermission-host = Autorizacions de site per { $host }
 
 extensions-warning-safe-mode = Totes los moduls complementaris son estats desactivats pel mòde sens fracàs.
 extensions-warning-check-compatibility = La verificacion de compatibilitat pels moduls complementaris es desactivada. Es possible que d'unes moduls sián incompatibles.
+extensions-warning-safe-mode2 =
+    .message = Totes los moduls complementaris son estats desactivats pel mòde sens fracàs.
+extensions-warning-check-compatibility2 =
+    .message = La verificacion de compatibilitat pels moduls complementaris es desactivada. Es possible que d'unes moduls sián incompatibles.
 extensions-warning-check-compatibility-button = Activar
     .title = Activar la verificacion de compatibilitat
 extensions-warning-update-security = La verificacion de compatibilitat pels moduls complementaris es desactivada. Es possible que d'unas mesas a jorn sián problematicas.
+extensions-warning-update-security2 =
+    .message = La verificacion de compatibilitat pels moduls complementaris es desactivada. Es possible que d'unas mesas a jorn sián problematicas.
 extensions-warning-update-security-button = Activar
     .title = Activar la verificacion de mesas a jorn de seguretat pels moduls complementaris
 extensions-warning-imported-addons-button = Installar las extensions
@@ -226,6 +232,11 @@ shortcuts-duplicate = Acorchi en doble
 # Variables:
 #   $shortcut (string) - Shortcut string for the add-on
 shortcuts-duplicate-warning-message = { $shortcut } es utilizat coma acorchi dins mai d'un cas. De acorchis en doble pòdon provocar un compòrtament inesperat.
+# String displayed when a keyboard shortcut is already assigned to more than one add-on
+# Variables:
+#   $shortcut (string) - Shortcut string for the add-on
+shortcuts-duplicate-warning-message2 =
+    .message = { $shortcut } es utilizat coma acorchi dins mai d'un cas. De acorchis en doble pòdon provocar un compòrtament inesperat.
 # String displayed when a keyboard shortcut is already used by another add-on
 # Variables:
 #   $addon (string) - Name of the add-on
@@ -257,6 +268,11 @@ discopane-intro =
 discopane-notice-recommendations =
     Unas d'aquestas recomandacions son personalizadas. Son basadas sus d'autras
     extensions qu'avètz installadas, las preferéncias del perfil e las estatisticas d'utilizacion.
+# Notice to make user aware that the recommendations are personalized.
+discopane-notice-recommendations2 =
+    .message =
+        Unas d'aquestas recomandacions son personalizadas. Son basadas sus d'autras
+        extensions qu'avètz installadas, las preferéncias del perfil e las estatisticas d'utilizacion.
 discopane-notice-learn-more = Ne saber mai
 privacy-policy = Politica de confidencialitat
 # Refers to the author of an add-on, shown below the name of the add-on.
@@ -320,6 +336,9 @@ addon-detail-homepage-label = Pagina d’acuèlh
 addon-detail-rating-label = Apreciacion
 # Message for add-ons with a staged pending update.
 install-postponed-message = Aquesta extension serà mesa a jorn quand { -brand-short-name } reavirà.
+# Message for add-ons with a staged pending update.
+install-postponed-message2 =
+    .message = Aquesta extension serà mesa a jorn quand { -brand-short-name } reavirà.
 install-postponed-button = Metre a jorn ara
 # The average rating that the add-on has received.
 # Variables:
@@ -438,13 +457,27 @@ addon-page-options-button =
 # Variables:
 #   $version (string) - Application version.
 details-notification-incompatible = { $name } es incompatible amb { -brand-short-name } { $version }.
+# Variables:
+#   $version (string) - Application version.
+details-notification-incompatible2 =
+    .message = { $name } es incompatible amb { -brand-short-name } { $version }.
 details-notification-incompatible-link = Mai d'informacions
 details-notification-unsigned-and-disabled = { $name } a pas poput èsser verificat per son utilizacion dins { -brand-short-name } e foguèt desactivat.
+details-notification-unsigned-and-disabled2 =
+    .message = { $name } a pas poput èsser verificat per son utilizacion dins { -brand-short-name } e foguèt desactivat.
 details-notification-unsigned-and-disabled-link = Mai d'informacions
 details-notification-unsigned = { $name } a pas pogut èsser verificat per son utilizacion dins { -brand-short-name }. Fasètz atencion.
+details-notification-unsigned2 =
+    .message = { $name } a pas pogut èsser verificat per son utilizacion dins { -brand-short-name }. Fasètz atencion.
 details-notification-unsigned-link = Mai d'informacions
 details-notification-blocked = { $name } es estat desactivat en seguida de problèmas de seguretat o d'estabilitat.
+details-notification-blocked2 =
+    .message = { $name } es estat desactivat en seguida de problèmas de seguretat o d'estabilitat.
 details-notification-blocked-link = Mai d'informacions
 details-notification-softblocked = { $name } es conegut per provocar de problèmas de seguretat o d'estabilitat.
+details-notification-softblocked2 =
+    .message = { $name } es conegut per provocar de problèmas de seguretat o d'estabilitat.
 details-notification-softblocked-link = Mai d'informacions
 details-notification-gmp-pending = { $name } serà installat lèu.
+details-notification-gmp-pending2 =
+    .message = { $name } serà installat lèu.

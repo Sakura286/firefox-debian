@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = הצגת גלישה אחרונה בחלונות ומכשירים
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = סגירה
     .aria-label = סגירה
@@ -35,7 +40,9 @@ firefoxview-tabpickup-synctabs-learn-how = מידע נוסף
 firefoxview-tabpickup-synctabs-primarybutton = סנכרון לשוניות פתוחות
 firefoxview-syncedtabs-synctabs-header = עדכון הגדרות הסנכרון שלך
 firefoxview-syncedtabs-synctabs-description = כדי לראות לשוניות ממכשירים אחרים, יש לסנכרן את הלשוניות הפתוחות שלך.
-firefoxview-syncedtabs-synctabs-checkbox = יש לאפשר ללשוניות פתוחות להסתנכרן
+firefoxview-syncedtabs-synctabs-checkbox = לאפשר ללשוניות פתוחות להסתנכרן
+firefoxview-syncedtabs-loading-header = סנכרון בתהליך
+firefoxview-syncedtabs-loading-description = כשהסנכרון יסתיים, כל הלשוניות הפתוחות שיש לך במכשירים אחרים יוצגו כאן. נא לבדוק שוב בקרוב.
 firefoxview-tabpickup-fxa-admin-disabled-header = הארגון שלך השבית את הסנכרון
 firefoxview-tabpickup-fxa-admin-disabled-description = אין באפשרות { -brand-short-name } לסנכרן לשוניות בין מכשירים מכיוון שמנהל המערכת שלך השבית את האפשרות לסנכרון.
 firefoxview-tabpickup-network-offline-header = יש לבדוק את חיבור האינטרנט שלך
@@ -53,7 +60,7 @@ firefoxview-tabpickup-password-locked-link = מידע נוסף
 firefoxview-tabpickup-password-locked-primarybutton = נא להכניס את הססמה הראשית
 firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">מידע נוסף</a>
 firefoxview-tabpickup-signed-out-header = יש להיכנס כדי להתחבר מחדש
-firefoxview-tabpickup-signed-out-description = כדי להתחבר מחדש ולקבל את הלשוניות שלך, יש להיכנס אל ה־{ -fxaccount-brand-name } שלך.
+firefoxview-tabpickup-signed-out-description = כדי להתחבר מחדש ולקבל את הלשוניות שלך, יש להיכנס אל { -fxaccount-brand-name(case: "the") } שלך.
 firefoxview-tabpickup-signed-out-primarybutton = כניסה
 firefoxview-tabpickup-syncing = נא להמתין בזמן שהלשוניות שלך מסתנכרנות. זה יקח ממש רגע.
 firefoxview-mobile-promo-header = קבלת לשוניות מהטלפון או למחשב הלוח שלך
@@ -133,6 +140,10 @@ firefoxview-show-more = להציג יותר
 firefoxview-show-less = להציג פחות
 firefoxview-sort-history-by-date-label = מיון לפי תאריך
 firefoxview-sort-history-by-site-label = מיון לפי אתר
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = מעבר אל { $url }
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -193,3 +204,4 @@ firefoxview-recentlyclosed-empty-description-two = כדי למצוא לשוני�
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
 firefoxview-syncedtabs-device-notabs = אין לשוניות פתוחות במכשיר הזה
+firefoxview-syncedtabs-connect-another-device = חיבור מכשיר נוסף

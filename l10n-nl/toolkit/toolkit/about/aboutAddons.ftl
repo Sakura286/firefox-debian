@@ -160,12 +160,20 @@ addon-sitepermission-host = Websitemachtigingen voor { $host }
 
 extensions-warning-safe-mode = Alle add-ons zijn uitgeschakeld door de veilige modus.
 extensions-warning-check-compatibility = Compatibiliteitscontrole voor add-ons is uitgeschakeld. Mogelijk hebt u incompatibele add-ons.
+extensions-warning-safe-mode2 =
+    .message = Alle add-ons zijn uitgeschakeld door de veilige modus.
+extensions-warning-check-compatibility2 =
+    .message = Compatibiliteitscontrole voor add-ons is uitgeschakeld. Mogelijk hebt u incompatibele add-ons.
 extensions-warning-check-compatibility-button = Inschakelen
     .title = Add-on-compatibiliteitscontrole inschakelen
 extensions-warning-update-security = Beveiligingscontrole voor add-on-updates is uitgeschakeld. Mogelijk loopt u een beveiligingsrisico door updates.
+extensions-warning-update-security2 =
+    .message = Beveiligingscontrole voor add-on-updates is uitgeschakeld. Mogelijk loopt u een beveiligingsrisico door updates.
 extensions-warning-update-security-button = Inschakelen
     .title = Beveiligingscontrole voor add-on-updates inschakelen
 extensions-warning-imported-addons = Voltooi de installatie van extensies die zijn geïmporteerd naar { -brand-short-name }.
+extensions-warning-imported-addons2 =
+    .message = Voltooi de installatie van extensies die zijn geïmporteerd naar { -brand-short-name }.
 extensions-warning-imported-addons-button = Extensies installeren
 
 ## Strings connected to add-on updates
@@ -231,6 +239,11 @@ shortcuts-duplicate = Dubbele snelkoppeling
 # Variables:
 #   $shortcut (string) - Shortcut string for the add-on
 shortcuts-duplicate-warning-message = { $shortcut } wordt in meer dan een geval als snelkoppeling gebruikt. Dubbele snelkoppelingen kunnen onverwacht gedrag veroorzaken.
+# String displayed when a keyboard shortcut is already assigned to more than one add-on
+# Variables:
+#   $shortcut (string) - Shortcut string for the add-on
+shortcuts-duplicate-warning-message2 =
+    .message = { $shortcut } wordt in meer dan een geval als snelkoppeling gebruikt. Dubbele snelkoppelingen kunnen onverwacht gedrag veroorzaken.
 # String displayed when a keyboard shortcut is already used by another add-on
 # Variables:
 #   $addon (string) - Name of the add-on
@@ -260,6 +273,11 @@ discopane-intro =
 discopane-notice-recommendations =
     Enkele van deze aanbevelingen zijn gepersonaliseerd. Ze zijn gebaseerd op andere
     door u geïnstalleerde extensies, profielvoorkeuren en gebruiksstatistieken.
+# Notice to make user aware that the recommendations are personalized.
+discopane-notice-recommendations2 =
+    .message =
+        Enkele van deze aanbevelingen zijn gepersonaliseerd. Ze zijn gebaseerd op andere
+        door u geïnstalleerde extensies, profielvoorkeuren en gebruiksstatistieken.
 discopane-notice-learn-more = Meer info
 privacy-policy = Privacybeleid
 # Refers to the author of an add-on, shown below the name of the add-on.
@@ -323,6 +341,9 @@ addon-detail-homepage-label = Startpagina
 addon-detail-rating-label = Waardering
 # Message for add-ons with a staged pending update.
 install-postponed-message = Deze extensie wordt bijgewerkt wanneer { -brand-short-name } herstart.
+# Message for add-ons with a staged pending update.
+install-postponed-message2 =
+    .message = Deze extensie wordt bijgewerkt wanneer { -brand-short-name } herstart.
 install-postponed-button = Nu bijwerken
 # The average rating that the add-on has received.
 # Variables:
@@ -443,13 +464,27 @@ addon-page-options-button =
 # Variables:
 #   $version (string) - Application version.
 details-notification-incompatible = { $name } is niet compatibel met { -brand-short-name } { $version }.
+# Variables:
+#   $version (string) - Application version.
+details-notification-incompatible2 =
+    .message = { $name } is niet compatibel met { -brand-short-name } { $version }.
 details-notification-incompatible-link = Meer informatie
 details-notification-unsigned-and-disabled = { $name } kon niet worden geverifieerd voor gebruik in { -brand-short-name } en is uitgeschakeld.
+details-notification-unsigned-and-disabled2 =
+    .message = { $name } kon niet worden geverifieerd voor gebruik in { -brand-short-name } en is uitgeschakeld.
 details-notification-unsigned-and-disabled-link = Meer informatie
 details-notification-unsigned = { $name } kon niet worden geverifieerd voor gebruik in { -brand-short-name }. Wees voorzichtig als u verdergaat.
+details-notification-unsigned2 =
+    .message = { $name } kon niet worden geverifieerd voor gebruik in { -brand-short-name }. Wees voorzichtig als u verdergaat.
 details-notification-unsigned-link = Meer informatie
 details-notification-blocked = { $name } is uitgeschakeld vanwege beveiligings- of stabiliteitsproblemen.
+details-notification-blocked2 =
+    .message = { $name } is uitgeschakeld vanwege beveiligings- of stabiliteitsproblemen.
 details-notification-blocked-link = Meer informatie
 details-notification-softblocked = { $name } staat bekend als veroorzaker van beveiligings- of stabiliteitsproblemen.
+details-notification-softblocked2 =
+    .message = { $name } staat bekend als veroorzaker van beveiligings- of stabiliteitsproblemen.
 details-notification-softblocked-link = Meer informatie
 details-notification-gmp-pending = { $name } zal straks worden geïnstalleerd.
+details-notification-gmp-pending2 =
+    .message = { $name } zal straks worden geïnstalleerd.

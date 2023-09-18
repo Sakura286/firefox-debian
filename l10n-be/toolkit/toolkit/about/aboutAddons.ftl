@@ -156,12 +156,20 @@ addon-sitepermission-host = Дазволы сайта для { $host }
 
 extensions-warning-safe-mode = Усе дадаткі адключаны бяспечным рэжымам.
 extensions-warning-check-compatibility = Праверка сумяшчальнасці дадаткаў адключана. Вы можаце мець несумяшчальныя дадаткі.
+extensions-warning-safe-mode2 =
+    .message = Усе дадаткі адключаны бяспечным рэжымам.
+extensions-warning-check-compatibility2 =
+    .message = Праверка сумяшчальнасці дадаткаў адключана. Вы можаце мець несумяшчальныя дадаткі.
 extensions-warning-check-compatibility-button = Уключыць
     .title = Уключыць праверку сумяшчальнасці дадаткаў
 extensions-warning-update-security = Праверка бяспечнасці дадаткаў адключана. Вы можаце быць падведзены пад рызыку абнаўленнямі.
+extensions-warning-update-security2 =
+    .message = Праверка бяспечнасці дадаткаў адключана. Вы можаце быць падведзены пад рызыку абнаўленнямі.
 extensions-warning-update-security-button = Уключыць
     .title = Уключыць праверку бяспечнасці абнаўленняў дадаткаў
 extensions-warning-imported-addons = Калі ласка, завяршыце ўсталяванне пашырэнняў, якія былі імпартаваны ў { -brand-short-name }.
+extensions-warning-imported-addons2 =
+    .message = Калі ласка, завяршыце ўсталяванне пашырэнняў, якія былі імпартаваны ў { -brand-short-name }.
 extensions-warning-imported-addons-button = Усталяваць пашырэнні
 
 ## Strings connected to add-on updates
@@ -227,6 +235,11 @@ shortcuts-duplicate = Дублікат спалучэння клавіш
 # Variables:
 #   $shortcut (string) - Shortcut string for the add-on
 shortcuts-duplicate-warning-message = { $shortcut } выкарыстоўваецца як спалучэнне клавіш больш чым у адным выпадку. Дубліраваныя спалучэнні могуць выклікаць нечаканыя паводзіны.
+# String displayed when a keyboard shortcut is already assigned to more than one add-on
+# Variables:
+#   $shortcut (string) - Shortcut string for the add-on
+shortcuts-duplicate-warning-message2 =
+    .message = { $shortcut } выкарыстоўваецца як спалучэнне клавіш больш чым у адным выпадку. Дубліраваныя спалучэнні могуць выклікаць нечаканыя паводзіны.
 # String displayed when a keyboard shortcut is already used by another add-on
 # Variables:
 #   $addon (string) - Name of the add-on
@@ -258,6 +271,11 @@ discopane-intro =
 discopane-notice-recommendations =
     Некаторыя з гэтых рэкамендацый персаніфікаваныя. Яны заснаваны на іншых
     пашырэннях, якія вы ўсталявалі, перавагах профілю і статыстыцы выкарыстання.
+# Notice to make user aware that the recommendations are personalized.
+discopane-notice-recommendations2 =
+    .message =
+        Некаторыя з гэтых рэкамендацый персаніфікаваныя. Яны заснаваны на іншых
+        пашырэннях, якія вы ўсталявалі, перавагах профілю і статыстыцы выкарыстання.
 discopane-notice-learn-more = Даведацца больш
 privacy-policy = Палітыка прыватнасці
 # Refers to the author of an add-on, shown below the name of the add-on.
@@ -321,6 +339,9 @@ addon-detail-homepage-label = Хатняя старонка
 addon-detail-rating-label = Ацэнка
 # Message for add-ons with a staged pending update.
 install-postponed-message = Гэта пашырэнне будзе абноўлена пасля перазапуску { -brand-short-name }.
+# Message for add-ons with a staged pending update.
+install-postponed-message2 =
+    .message = Гэта пашырэнне будзе абноўлена пасля перазапуску { -brand-short-name }.
 install-postponed-button = Абнавіць зараз
 # The average rating that the add-on has received.
 # Variables:
@@ -442,13 +463,27 @@ addon-page-options-button =
 # Variables:
 #   $version (string) - Application version.
 details-notification-incompatible = { $name } несумяшчальна з { -brand-short-name } { $version }.
+# Variables:
+#   $version (string) - Application version.
+details-notification-incompatible2 =
+    .message = { $name } несумяшчальна з { -brand-short-name } { $version }.
 details-notification-incompatible-link = Больш звестак
 details-notification-unsigned-and-disabled = Праца { $name } у { -brand-short-name } не была праверана, таму яно было адключана.
+details-notification-unsigned-and-disabled2 =
+    .message = Праца { $name } у { -brand-short-name } не была праверана, таму яно было адключана.
 details-notification-unsigned-and-disabled-link = Больш звестак
 details-notification-unsigned = Праца { $name } у { -brand-short-name } не была праверана. Працягвайце з асцярогай.
+details-notification-unsigned2 =
+    .message = Праца { $name } у { -brand-short-name } не была праверана. Працягвайце з асцярогай.
 details-notification-unsigned-link = Больш звестак
 details-notification-blocked = { $name } забаронены, бо маюцца праблемы сумяшчальнасці або ўстойлівасці.
+details-notification-blocked2 =
+    .message = { $name } забаронены, бо маюцца праблемы сумяшчальнасці або ўстойлівасці.
 details-notification-blocked-link = Падрабязней
 details-notification-softblocked = Вядома, што { $name } мае праблемы сумяшчальнасці або ўстойлівасці.
+details-notification-softblocked2 =
+    .message = Вядома, што { $name } мае праблемы сумяшчальнасці або ўстойлівасці.
 details-notification-softblocked-link = Падрабязней
 details-notification-gmp-pending = { $name } будзе хутка усталявана.
+details-notification-gmp-pending2 =
+    .message = { $name } будзе хутка усталявана.

@@ -37,8 +37,10 @@ fxviewtabrow-add-bookmark = В закладки…
     .accesskey = з
 fxviewtabrow-save-to-pocket = Сохранить в { -pocket-brand-name }
     .accesskey = х
-fxviewtabrow-copy-link = Копировать ссылку
+fxviewtabrow-copy-link = Скопировать ссылку
     .accesskey = с
+fxviewtabrow-close-tab = Закрыть вкладку
+    .accesskey = ы
 # Variables:
 #   $tabTitle (string) - Title of the tab to which the context menu is associated
 fxviewtabrow-options-menu-button =

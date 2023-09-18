@@ -3,11 +3,17 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = Адсылаць вэб-сайтам сігнал “Не сачыць”
+do-not-track-description2 =
+    .label = Адпраўляць вэб-сайтам запыт «Не сачыць»
+    .accesskey = в
 do-not-track-learn-more = Даведацца больш
 do-not-track-option-default-content-blocking-known =
     .label = Толькі калі { -brand-short-name } настаўлены блакаваць вядомыя трэкеры
 do-not-track-option-always =
     .label = Заўсёды
+global-privacy-control-description =
+    .label = Паведамляць сайтам, каб яны не прадавалі і не дзяліліся маімі звесткамі
+    .accesskey = ы
 settings-page-title = Налады
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
@@ -973,6 +979,9 @@ addressbar-locbar-history-option =
 addressbar-locbar-bookmarks-option =
     .label = Закладкі
     .accesskey = л
+addressbar-locbar-clipboard-option =
+    .label = Буфер абмену
+    .accesskey = Б
 addressbar-locbar-openpage-option =
     .label = Адкрытыя карткі
     .accesskey = А
@@ -1031,6 +1040,10 @@ content-blocking-all-windows-tracking-content = Элементы сачэння 
 content-blocking-all-cross-site-cookies = Усе міжсайтавыя кукі
 content-blocking-cryptominers = Майнеры крыптавалют
 content-blocking-fingerprinters = Збіральнікі лічбавых адбіткаў
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices. And
+# the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-known-and-suspected-fingerprinters = Вядомыя і падазраваныя збіральнікі лічбавых адбіткаў
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 
@@ -1069,6 +1082,18 @@ content-blocking-cryptominers-label =
 content-blocking-fingerprinters-label =
     .label = Збіральнікі лічбавых адбіткаў
     .accesskey = а
+# Browser fingerprinting is a method of tracking users by the configuration and settings information (their "digital fingerprint")
+# that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
+#
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices.
+content-blocking-known-fingerprinters-label =
+    .label = Вядомыя збіральнікі лічбавых адбіткаў
+    .accesskey = л
+# The suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-suspected-fingerprinters-label =
+    .label = Падазраваныя збіральнікі лічбавых адбіткаў
+    .accesskey = ы
 
 ## Privacy Section - Tracking
 
@@ -1131,6 +1156,8 @@ permissions-addon-exceptions =
 ## Privacy Section - Data Collection
 
 collection-header = Збор і выкарыстанне звестак { -brand-short-name }
+collection-header2 = Збор і выкарыстанне звестак { -brand-short-name }
+    .searchkeywords = тэлеметрыя
 collection-description = Мы імкнёмся даць вам выбар і збіраць толькі тое, што патрэбна для ўсіх для выпуску і паляпшэння { -brand-short-name }. Мы заўсёды пытаемся дазволу, перш чым атрымаць асабістую інфармацыю.
 collection-privacy-notice = Паведамленне аб прыватнасці
 collection-health-report-telemetry-disabled = Вы больш не дазваляеце { -vendor-short-name } захоўваць тэхнічныя дадзеныя і звесткі аб узаемадзеянні. Усе мінулыя дадзеныя будуць выдалены на працягу 30 дзён.

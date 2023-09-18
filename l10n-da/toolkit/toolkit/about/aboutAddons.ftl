@@ -160,12 +160,20 @@ addon-sitepermission-host = Websteds-tilladelser for { $host }
 
 extensions-warning-safe-mode = Alle tilføjelser er blevet deaktiveret i fejlsikker tilstand.
 extensions-warning-check-compatibility = Kompatibilitetstjek for tilføjelser er deaktiverert. Du kan have inkompatible tilføjelser.
+extensions-warning-safe-mode2 =
+    .message = Alle tilføjelser er blevet deaktiveret i fejlsikker tilstand.
+extensions-warning-check-compatibility2 =
+    .message = Kompatibilitetstjek for tilføjelser er deaktiverert. Du kan have inkompatible tilføjelser.
 extensions-warning-check-compatibility-button = Aktiver
     .title = Aktiver kompatibilitetstjek for tilføjelser
 extensions-warning-update-security = Sikkerhedstjek ved opdatering af tilføjelser er deaktiveret. Du kan blive kompromiteret ved opdateringer.
+extensions-warning-update-security2 =
+    .message = Sikkerhedstjek ved opdatering af tilføjelser er deaktiveret. Du kan blive kompromiteret ved opdateringer.
 extensions-warning-update-security-button = Aktiver
     .title = Aktiver sikkerhedstjek ved opdatering af tilføjelser
 extensions-warning-imported-addons = Færdiggør installeringen af udvidelser importeret til { -brand-short-name }.
+extensions-warning-imported-addons2 =
+    .message = Færdiggør installeringen af udvidelser importeret til { -brand-short-name }.
 extensions-warning-imported-addons-button = Installer udvidelser
 
 ## Strings connected to add-on updates
@@ -231,6 +239,11 @@ shortcuts-duplicate = Genvej findes allerede
 # Variables:
 #   $shortcut (string) - Shortcut string for the add-on
 shortcuts-duplicate-warning-message = { $shortcut } bliver brugt som genvej i mere end ét tilfælde. Dette kan give anledning til uventet opførsel.
+# String displayed when a keyboard shortcut is already assigned to more than one add-on
+# Variables:
+#   $shortcut (string) - Shortcut string for the add-on
+shortcuts-duplicate-warning-message2 =
+    .message = { $shortcut } bliver brugt som genvej i mere end ét tilfælde. Dette kan give anledning til uventet opførsel.
 # String displayed when a keyboard shortcut is already used by another add-on
 # Variables:
 #   $addon (string) - Name of the add-on
@@ -260,6 +273,11 @@ discopane-intro =
 discopane-notice-recommendations =
     Nogle af disse anbefalinger er målrettet dig. De er baseret på andre 
     udvidelser, du har installeret, dine indstillinger og statistik for brug.
+# Notice to make user aware that the recommendations are personalized.
+discopane-notice-recommendations2 =
+    .message =
+        Nogle af disse anbefalinger er målrettet dig. De er baseret på andre 
+        udvidelser, du har installeret, dine indstillinger og statistik for brug.
 discopane-notice-learn-more = Læs mere
 privacy-policy = Privatlivs-politik
 # Refers to the author of an add-on, shown below the name of the add-on.
@@ -323,6 +341,9 @@ addon-detail-homepage-label = Websted
 addon-detail-rating-label = Bedømmelse
 # Message for add-ons with a staged pending update.
 install-postponed-message = Denne udvidelse opdateres når { -brand-short-name } genstarter.
+# Message for add-ons with a staged pending update.
+install-postponed-message2 =
+    .message = Denne udvidelse opdateres når { -brand-short-name } genstarter.
 install-postponed-button = Opdater nu
 # The average rating that the add-on has received.
 # Variables:
@@ -443,13 +464,27 @@ addon-page-options-button =
 # Variables:
 #   $version (string) - Application version.
 details-notification-incompatible = { $name } er inkompatibel med { -brand-short-name } { $version }.
+# Variables:
+#   $version (string) - Application version.
+details-notification-incompatible2 =
+    .message = { $name } er inkompatibel med { -brand-short-name } { $version }.
 details-notification-incompatible-link = Mere information
 details-notification-unsigned-and-disabled = { $name } kunne ikke verificeres til brug i { -brand-short-name } og er blevet deaktiveret.
+details-notification-unsigned-and-disabled2 =
+    .message = { $name } kunne ikke verificeres til brug i { -brand-short-name } og er blevet deaktiveret.
 details-notification-unsigned-and-disabled-link = Læs mere
 details-notification-unsigned = { $name } kunne ikke verificeres til brug i { -brand-short-name }. Fortsæt på eget ansvar.
+details-notification-unsigned2 =
+    .message = { $name } kunne ikke verificeres til brug i { -brand-short-name }. Fortsæt på eget ansvar.
 details-notification-unsigned-link = Læs mere
 details-notification-blocked = { $name } er blevet deaktiveret af sikkerheds- eller stabilitetsgrunde.
+details-notification-blocked2 =
+    .message = { $name } er blevet deaktiveret af sikkerheds- eller stabilitetsgrunde.
 details-notification-blocked-link = Mere information
 details-notification-softblocked = { $name } har kendte sikkerheds- og/eller stabilitetsproblemer.
+details-notification-softblocked2 =
+    .message = { $name } har kendte sikkerheds- og/eller stabilitetsproblemer.
 details-notification-softblocked-link = Mere information
 details-notification-gmp-pending = { $name } vil snart blive installeret.
+details-notification-gmp-pending2 =
+    .message = { $name } vil snart blive installeret.

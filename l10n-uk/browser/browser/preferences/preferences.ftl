@@ -3,11 +3,17 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = Передавати вебсайтам сигнал “Не стежити”
+do-not-track-description2 =
+    .label = Надсилати вебсайтам запит “Не стежити”
+    .accesskey = ж
 do-not-track-learn-more = Докладніше
 do-not-track-option-default-content-blocking-known =
     .label = Лише якщо { -brand-short-name } налаштовано блокувати відомі елементи стеження
 do-not-track-option-always =
     .label = Завжди
+global-privacy-control-description =
+    .label = Вказувати вебсайтам не продавати та не ділитися моїми даними
+    .accesskey = п
 settings-page-title = Налаштування
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
@@ -973,6 +979,9 @@ addressbar-locbar-history-option =
 addressbar-locbar-bookmarks-option =
     .label = Закладки
     .accesskey = а
+addressbar-locbar-clipboard-option =
+    .label = Буфер обміну
+    .accesskey = Б
 addressbar-locbar-openpage-option =
     .label = Відкриті вкладки
     .accesskey = в
@@ -1031,6 +1040,10 @@ content-blocking-all-windows-tracking-content = Стеження у всіх в�
 content-blocking-all-cross-site-cookies = Усі міжсайтові куки
 content-blocking-cryptominers = Криптомайнери
 content-blocking-fingerprinters = Зчитування цифрового відбитка
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices. And
+# the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-known-and-suspected-fingerprinters = Відомі й підозрювані зчитувачі цифрового відбитка
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 
@@ -1039,7 +1052,7 @@ content-blocking-etp-standard-tcp-rollout-description = Повний захис�
 content-blocking-etp-standard-tcp-rollout-learn-more = Докладніше
 content-blocking-etp-standard-tcp-title = Включає нашу найпотужнішу функцію приватності – повний захист кук
 content-blocking-warning-title = Увага!
-content-blocking-and-isolating-etp-warning-description-2 = Цей параметр може спричиняти неправильну роботу деяких вебсайтів. Якщо сайт виглядає пошкодженим, ви можете вимкнути захист від стеження для такого сайту, щоб завантажити весь вміст.
+content-blocking-and-isolating-etp-warning-description-2 = Цей параметр може спричиняти неправильну роботу деяких вебсайтів. Якщо сайт здається пошкодженим, ви можете вимкнути захист від стеження для такого сайту, щоб завантажити весь вміст.
 content-blocking-warning-learn-how = Навчитися
 content-blocking-reload-description = Вам необхідно перезавантажити вкладки для застосування змін.
 content-blocking-reload-tabs-button =
@@ -1069,6 +1082,18 @@ content-blocking-cryptominers-label =
 content-blocking-fingerprinters-label =
     .label = Зчитування цифрового відбитка
     .accesskey = б
+# Browser fingerprinting is a method of tracking users by the configuration and settings information (their "digital fingerprint")
+# that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
+#
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices.
+content-blocking-known-fingerprinters-label =
+    .label = Відомі засоби зчитування цифрового відбитка
+    .accesskey = м
+# The suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-suspected-fingerprinters-label =
+    .label = Підозрювані засоби зчитування цифрового відбитка
+    .accesskey = П
 
 ## Privacy Section - Tracking
 
@@ -1131,6 +1156,8 @@ permissions-addon-exceptions =
 ## Privacy Section - Data Collection
 
 collection-header = Збір та використання даних { -brand-short-name }
+collection-header2 = Збір та використання даних { -brand-short-name }
+    .searchkeywords = телеметрія
 collection-description = Ми прагнемо надати вам вибір і збирати лише дані, необхідні для роботи і вдосконалення { -brand-short-name }. Ми завжди запитуємо дозвіл перед отриманням особистої інформації.
 collection-privacy-notice = Повідомлення про приватність
 collection-health-report-telemetry-disabled = Ви більше не дозволяєте { -vendor-short-name } збирати технічні дані й інформацію про взаємодію. Всі минулі дані будуть видалені протягом 30 днів.

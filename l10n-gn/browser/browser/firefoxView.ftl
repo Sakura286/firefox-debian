@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = Ehecha ñeikundaharamóva Windows ha mba’e’okápe
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = Mboty
     .aria-label = Mboty
@@ -24,12 +29,12 @@ firefoxview-tabpickup-step-signin-header = Emoambue mba’e’oka pa’ũme ñek
 firefoxview-tabpickup-step-signin-description = Ehecha hag̃ua ne pumbyry rendayke, emoñepyrũraẽ tembiapo térã emoheñói mba’ete.
 firefoxview-tabpickup-step-signin-primarybutton = Ku’ejey
 firefoxview-syncedtabs-signin-header = Ejapyhy tendayke oimeha guive
-firefoxview-syncedtabs-signin-description = Ehecha hag̃ua ne rendayke oimeraẽva mba’e’oka guive eipuruhápe { -brand-product-name }, eike ne ma’etépe. Ndereguerekóiramo, rombohapéta emoheñoikuaa hag̃ua.
+firefoxview-syncedtabs-signin-description = Ehecha hag̃ua ne rendayke oimeraẽva mba’e’oka guive eiporuhápe { -brand-product-name }, eike ne ma’etépe. Ndereguerekóiramo, rombohapéta emoheñoikuaa hag̃ua.
 firefoxview-syncedtabs-signin-primarybutton = Eike térã eñemboheraguapy
 firefoxview-tabpickup-adddevice-header = Embojuehe { -brand-product-name } ne pumbyry ha tablétape
 firefoxview-tabpickup-adddevice-description = Emboguejy { -brand-product-name } pumbyrýpe ha eñepyrũ tembiapo upépe.
 firefoxview-tabpickup-adddevice-learn-how = Mba’éicha eikuaáta
-firefoxview-tabpickup-adddevice-primarybutton = Eguereko { -brand-product-name } ne pumbyrýpe g̃uarã
+firefoxview-tabpickup-adddevice-primarybutton = Ereko { -brand-product-name } ne pumbyrýpe g̃uarã
 firefoxview-syncedtabs-adddevice-header = Eike { -brand-product-name } ndive ambue imba’e’okápe
 firefoxview-syncedtabs-adddevice-description = Ehecha ne rendayke oimeraẽva mba’e’oka guive eipurúvo { -brand-product-name }, eike mba’e’okakuérape. Eikuaa mba’éichapa <a data-l10n-name="url">eikéta mba’e’okápe</a>.
 firefoxview-syncedtabs-adddevice-primarybutton = Ereko { -brand-product-name } ne pumbyrýpe
@@ -40,6 +45,8 @@ firefoxview-tabpickup-synctabs-primarybutton = Embojuehe tendayke ijurujáva
 firefoxview-syncedtabs-synctabs-header = Embohekopyahu mbojueheha ñemboheko
 firefoxview-syncedtabs-synctabs-description = Ehecha hag̃ua tendayke ambue mba’e’okagua, embojuehe tendayke ijurujáva.
 firefoxview-syncedtabs-synctabs-checkbox = Emoneĩ tendayke ijurujáva tojuehekuaa
+firefoxview-syncedtabs-loading-header = Ñemboheko oku’éma
+firefoxview-syncedtabs-loading-description = Emoĩmbávo, ehecháta umi tendayke ijurujáva ambue mba’e’okápe. Eporandujey ag̃ave.
 firefoxview-tabpickup-fxa-admin-disabled-header = Nde atyguasu omboyke pe ñembojuehe
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } nombojuehekuaái tendayke mba’e’okakuéra pa’ũme ne ñangarekohára omboykégui ñembojuehe.
 firefoxview-tabpickup-network-offline-header = Ehecha og̃uahẽ porãpa ñanduti
@@ -58,6 +65,7 @@ firefoxview-tabpickup-password-locked-primarybutton = Ehai Ñe’ẽñemi Ha’e
 firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">Eikuaave</a>
 firefoxview-tabpickup-signed-out-header = Eñepyrũ tembiapo eikejey hag̃ua
 firefoxview-tabpickup-signed-out-description = Eikejey ha ereko hag̃ua ne rendayke, emoñepyrũ tembiapo nde { -fxaccount-brand-name }-pe.
+firefoxview-tabpickup-signed-out-description2 = Eikejey ha ereko hag̃ua ne rendayke, emoñepyrũ tembiapo ne mba’etépe.
 firefoxview-tabpickup-signed-out-primarybutton = Eñepyrũ tembiapo
 firefoxview-tabpickup-syncing = Eha’arõ tendayke toñembojuehe. Ndahi’aremo’ãi.
 firefoxview-mobile-promo-header = Ehecha tendayke ne pumbyry térã tabléta rupive
@@ -80,7 +88,7 @@ firefoxview-pickup-tabs-badge = Hendyramovéva
 #   $targetURI (string) - URL that will be opened in the new tab
 firefoxview-tabs-list-tab-button =
     .title = Embojuruja { $targetURI } tendayke pyahúpe
-firefoxview-try-colorways-button = Eipuru sa’y ojueheguáva
+firefoxview-try-colorways-button = Eiporu sa’y ojueheguáva
 firefoxview-change-colorway-button = Emoambue sa’y ojueheguáva
 # Variables:
 #  $intensity (String): Colorway intensity
@@ -141,6 +149,10 @@ firefoxview-show-more = Ehechaukave
 firefoxview-show-less = Ehechauka’ive
 firefoxview-sort-history-by-date-label = Arange rupive
 firefoxview-sort-history-by-site-label = Tenda rupive
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = Emoambue { $url }-pe
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -187,7 +199,7 @@ firefoxview-import-history-close-button =
 ## Text displayed in a dismissable banner to import bookmarks/history from another browser
 
 firefoxview-import-history-header = Egueru tembiasakue ambue kundaháragui
-firefoxview-import-history-description = Ejapo { -brand-short-name } ha’évo ne kundahára eipuruvévarõ. Egueru kundahára rembiasakue, techaukaha ha hetave.
+firefoxview-import-history-description = Ejapo { -brand-short-name } ha’évo ne kundahára eiporuvévarõ. Egueru kundahára rembiasakue, techaukaha ha hetave.
 
 ## Message displayed in Firefox View when the user has no recently closed tabs data
 
@@ -201,3 +213,4 @@ firefoxview-recentlyclosed-empty-description-two = Eheka hag̃ua tendayke embot�
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
 firefoxview-syncedtabs-device-notabs = Ndaipóri tendayke ijurujáva ko mba’e’okápe
+firefoxview-syncedtabs-connect-another-device = Embojuaju ambue mba’e’oka

@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = Afficher l’historique de navigation récent des diverses fenêtres et différents appareils
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = Fermer
     .aria-label = Fermer
@@ -40,6 +45,8 @@ firefoxview-tabpickup-synctabs-primarybutton = Synchroniser les onglets ouverts
 firefoxview-syncedtabs-synctabs-header = Mettez à jour vos paramètres de synchronisation
 firefoxview-syncedtabs-synctabs-description = Pour consulter les onglets d’autres appareils, vous devez synchroniser vos onglets ouverts.
 firefoxview-syncedtabs-synctabs-checkbox = Autoriser la synchronisation des onglets ouverts
+firefoxview-syncedtabs-loading-header = Synchronisation en cours
+firefoxview-syncedtabs-loading-description = Une fois terminée, vous verrez ici tous les onglets ouverts sur vos autres appareils. Revenez vite.
 firefoxview-tabpickup-fxa-admin-disabled-header = Votre organisation a désactivé la synchronisation
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } ne peut pas synchroniser d’onglets entre appareils car votre administrateur·trice a désactivé la synchronisation.
 firefoxview-tabpickup-network-offline-header = Vérifiez votre connexion à Internet
@@ -58,6 +65,7 @@ firefoxview-tabpickup-password-locked-primarybutton = Saisir le mot de passe pri
 firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">En savoir plus</a>
 firefoxview-tabpickup-signed-out-header = Identifiez-vous pour vous reconnecter
 firefoxview-tabpickup-signed-out-description = Pour vous reconnecter et récupérer vos onglets, connectez-vous à votre { -fxaccount-brand-name }.
+firefoxview-tabpickup-signed-out-description2 = Pour vous reconnecter et récupérer vos onglets, connectez-vous à votre compte.
 firefoxview-tabpickup-signed-out-primarybutton = Se connecter
 firefoxview-tabpickup-syncing = Veuillez patienter pendant la synchronisation de vos onglets. Ce ne sera pas long.
 firefoxview-mobile-promo-header = Récupérez les onglets de votre téléphone ou de votre tablette
@@ -141,6 +149,10 @@ firefoxview-show-more = En afficher plus
 firefoxview-show-less = En afficher moins
 firefoxview-sort-history-by-date-label = Trier par date
 firefoxview-sort-history-by-site-label = Trier par site
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = Aller vers { $url }
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -201,3 +213,4 @@ firefoxview-recentlyclosed-empty-description-two = Pour retrouver des onglets pl
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
 firefoxview-syncedtabs-device-notabs = Aucun onglet ouvert sur cet appareil
+firefoxview-syncedtabs-connect-another-device = Connecter un autre appareil

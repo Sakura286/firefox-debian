@@ -156,12 +156,20 @@ addon-sitepermission-host = Nettstedtillatelser for { $host }
 
 extensions-warning-safe-mode = Alle utvidelser er avslått av sikker modus.
 extensions-warning-check-compatibility = Kompatibilitetskontroll er avslått. Du har kanskje ukompatible utvidelser.
+extensions-warning-safe-mode2 =
+    .message = Alle utvidelser er avslått av sikker modus.
+extensions-warning-check-compatibility2 =
+    .message = Kompatibilitetskontroll er avslått. Du har kanskje ukompatible utvidelser.
 extensions-warning-check-compatibility-button = Slå på
     .title = Slå på kompatibilitetskontroll
 extensions-warning-update-security = Sikkerhetskontroll av utvidelsesoppdateringer er avslått. Sikkerheten din kan bli satt i fare av oppdateringer.
+extensions-warning-update-security2 =
+    .message = Sikkerhetskontroll av utvidelsesoppdateringer er avslått. Sikkerheten din kan bli satt i fare av oppdateringer.
 extensions-warning-update-security-button = Slå på
     .title = Slå på sikkerhetskontroll av utvidelsesoppdateringer
 extensions-warning-imported-addons = Fullfør installasjonen av utvidelser som ble importert til { -brand-short-name }.
+extensions-warning-imported-addons2 =
+    .message = Fullfør installasjonen av utvidelser som ble importert til { -brand-short-name }.
 extensions-warning-imported-addons-button = Installer utvidelser
 
 ## Strings connected to add-on updates
@@ -227,6 +235,11 @@ shortcuts-duplicate = Duplisert hurtigtast
 # Variables:
 #   $shortcut (string) - Shortcut string for the add-on
 shortcuts-duplicate-warning-message = { $shortcut } brukes som en hurtigtast i mer enn ett tilfelle. Dublerte hurtigtaster kan forårsake uventet oppførsel.
+# String displayed when a keyboard shortcut is already assigned to more than one add-on
+# Variables:
+#   $shortcut (string) - Shortcut string for the add-on
+shortcuts-duplicate-warning-message2 =
+    .message = { $shortcut } brukes som en hurtigtast i mer enn ett tilfelle. Dublerte hurtigtaster kan forårsake uventet oppførsel.
 # String displayed when a keyboard shortcut is already used by another add-on
 # Variables:
 #   $addon (string) - Name of the add-on
@@ -256,6 +269,11 @@ discopane-intro =
 discopane-notice-recommendations =
     Noen av disse anbefalingene er målrettet deg. De er basert på andre
     utvidelser du har installert, profilinnstillinger og statistikk for bruk.
+# Notice to make user aware that the recommendations are personalized.
+discopane-notice-recommendations2 =
+    .message =
+        Noen av disse anbefalingene er målrettet deg. De er basert på andre
+        utvidelser du har installert, profilinnstillinger og statistikk for bruk.
 discopane-notice-learn-more = Les mer
 privacy-policy = Personvernbestemmelser
 # Refers to the author of an add-on, shown below the name of the add-on.
@@ -319,6 +337,9 @@ addon-detail-homepage-label = Hjemmeside
 addon-detail-rating-label = Vurdering
 # Message for add-ons with a staged pending update.
 install-postponed-message = Denne utvidelsen vil bli oppdatert når { -brand-short-name } starter på nytt.
+# Message for add-ons with a staged pending update.
+install-postponed-message2 =
+    .message = Denne utvidelsen vil bli oppdatert når { -brand-short-name } starter på nytt.
 install-postponed-button = Oppdater nå
 # The average rating that the add-on has received.
 # Variables:
@@ -372,6 +393,8 @@ addon-detail-group-label-private-browsing =
 
 # Used as a description for the option to allow or block an add-on on quarantined domains.
 addon-detail-quarantined-domains-label = Kjør på nettsteder med restriksjoner
+# Used as help text part of the quarantined domains UI controls row.
+addon-detail-quarantined-domains-help = Når tillatt, vil utvidelsen ha tilgang til nettsteder begrenset av { -vendor-short-name }. Tillat bare hvis du stoler på denne utvidelsen.
 # Used as label and tooltip text on the radio inputs associated to the quarantined domains UI controls.
 addon-detail-quarantined-domains-allow = Tillat
 addon-detail-quarantined-domains-disallow = Ikke tillat
@@ -437,13 +460,27 @@ addon-page-options-button =
 # Variables:
 #   $version (string) - Application version.
 details-notification-incompatible = { $name } er inkompatibel med { -brand-short-name } { $version }.
+# Variables:
+#   $version (string) - Application version.
+details-notification-incompatible2 =
+    .message = { $name } er inkompatibel med { -brand-short-name } { $version }.
 details-notification-incompatible-link = Mer informasjon
 details-notification-unsigned-and-disabled = { $name } har ikke blitt bekreftet for bruk i { -brand-short-name } og har blitt slått av.
+details-notification-unsigned-and-disabled2 =
+    .message = { $name } har ikke blitt bekreftet for bruk i { -brand-short-name } og har blitt slått av.
 details-notification-unsigned-and-disabled-link = Mer informasjon
 details-notification-unsigned = { $name } har ikke blitt bekreftet for bruk i { -brand-short-name }. Fortsett med varsomhet.
+details-notification-unsigned2 =
+    .message = { $name } har ikke blitt bekreftet for bruk i { -brand-short-name }. Fortsett med varsomhet.
 details-notification-unsigned-link = Mer informasjon
 details-notification-blocked = { $name } er avslått av sikkerhets- eller stabilitetshensyn .
+details-notification-blocked2 =
+    .message = { $name } er avslått av sikkerhets- eller stabilitetshensyn .
 details-notification-blocked-link = Mer informasjon
 details-notification-softblocked = { $name } er kjent for å skape sikkerhets- eller stabilitetsproblemer.
+details-notification-softblocked2 =
+    .message = { $name } er kjent for å skape sikkerhets- eller stabilitetsproblemer.
 details-notification-softblocked-link = Mer informasjon
 details-notification-gmp-pending = { $name } vil installeres snart.
+details-notification-gmp-pending2 =
+    .message = { $name } vil installeres snart.

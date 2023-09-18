@@ -9,6 +9,8 @@ menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = Mdel
     .aria-label = Mdel
@@ -27,10 +29,13 @@ firefoxview-tabpickup-adddevice-header = Mtawi { -brand-product-name } ɣef tili
 firefoxview-tabpickup-adddevice-description = Sader { -brand-product-name } i uziraz syen qqen ɣer-s.
 firefoxview-tabpickup-adddevice-learn-how = Issin amek
 firefoxview-tabpickup-adddevice-primarybutton = Awi { -brand-product-name } i uziraz
+firefoxview-syncedtabs-adddevice-primarybutton = Ɛreḍ { -brand-product-name } i uziraz
 firefoxview-tabpickup-synctabs-header = Rmed amtawi n waccaren…
 firefoxview-tabpickup-synctabs-description = Sireg { -brand-short-name } ad yebḍu accaren gar yibenkan.
 firefoxview-tabpickup-synctabs-learn-how = Issin amek
 firefoxview-tabpickup-synctabs-primarybutton = Mtawi accaren yeldin
+firefoxview-syncedtabs-synctabs-header = Leqqem iɣewwaren n umtawi
+firefoxview-syncedtabs-synctabs-checkbox = Sireg accaren yeldin i umtawi
 firefoxview-tabpickup-fxa-admin-disabled-header = Takebbanit-ik·im tessens amtawi
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } ur yezmir ara ad yemtawi accaren gar yibenkan acku anedbal-ik·im issens amtawi.
 firefoxview-tabpickup-network-offline-header = senqed tuqqna-k·m internet
@@ -60,6 +65,7 @@ firefoxview-closed-tabs-title = Melmi kan i yettwamdal
 firefoxview-closed-tabs-description2 = Ales tawaledyawt n yisebtar i tmedleḍ deg usfaylu-a.
 firefoxview-closed-tabs-placeholder-header = Ulac iccer yettwamedlen melmi kan
 firefoxview-closed-tabs-placeholder-body = Mi ara tmedleḍ iccer deg usfaylu-a, tzemreḍ ad t-id-terreḍ syagi.
+firefoxview-closed-tabs-placeholder-body2 = Mi ara tmedleḍ iccer, tzemreḍ ad t-id-terreḍ syagi.
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 firefoxview-closed-tabs-dismiss-tab =
@@ -82,12 +88,18 @@ firefoxview-collapse-button-show =
     .title = Sken tabdart
 firefoxview-collapse-button-hide =
     .title = Ffer tabdart
+firefoxview-overview-nav = Tunigin tamirant
+    .title = Tunigin tamirant
+firefoxview-overview-header = Tunigin tamirant
+    .title = Tunigin tamirant
 
 ## History in this context refers to browser history
 
 firefoxview-history-nav = Amazray
     .title = Amazray
 firefoxview-history-header = Amazray
+firefoxview-history-context-delete = Kkes seg uzray
+    .accesskey = K
 
 ## Open Tabs in this context refers to all open tabs in the browser
 
@@ -103,6 +115,9 @@ firefoxview-recently-closed-header = Iccaren imedlen melmi kan
 
 ## Tabs from other devices refers in this context refers to synced tabs from other devices
 
+firefoxview-synced-tabs-nav = Iccaren seg ibenkan nniḍen
+    .title = Iccaren seg ibenkan nniḍen
+firefoxview-synced-tabs-header = Accaren seg yibenkan niḍen
 
 ##
 
@@ -116,30 +131,53 @@ firefoxview-opentabs-window-header =
 #   $winID (Number) - The index of the owner window (which is currently focused) for this set of tabs
 firefoxview-opentabs-current-window-header =
     .title = Asfaylu { $winID } (Q)
+firefoxview-opentabs-focus-tab =
+    .title = Uɣal ɣer yiccer-a
+firefoxview-show-more = Sken ugar
 firefoxview-show-less = Sken drus
 firefoxview-sort-history-by-date-label = Asmizzwer s wazemz
 firefoxview-sort-history-by-site-label = Smizzwer s usmel
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = Uɣal ɣer { $url }
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
 
 firefoxview-history-date-today = Ass-a - { DATETIME($date, dateStyle: "full") }
 firefoxview-history-date-yesterday = Iḍelli - { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-history-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+firefoxview-history-site-localhost = (ifuyla idiganen)
 
 ##
 
+firefoxview-show-all-history = Sken akk azray
+firefoxview-view-more-browsing-history = Sken ugar seg uzray n tunigin
 
 ## Message displayed in Firefox View when the user has no history data
 
 
 ##
 
+# Button text for choosing a browser within the ’Import history from another browser’ banner
+firefoxview-choose-browser-button = Fren iminig
+    .title = Fren iminig
 
 ## Message displayed in Firefox View when the user has chosen to never remember History
 
+firefoxview-dont-remember-history-empty-header = Ulac ara d-yettwaskanzn
 
 ##
 
+# This label is read by screen readers when focusing the close button for the "Import history from another browser" banner in Firefox View
+firefoxview-import-history-close-button =
+    .aria-label = Mdel
+    .title = Mdel
 
 ## Text displayed in a dismissable banner to import bookmarks/history from another browser
 

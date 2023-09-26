@@ -1,3 +1,18 @@
+firefox (118.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2023-41, also known as:
+    CVE-2023-5169, CVE-2023-5170, CVE-2023-5171, CVE-2023-5172,
+    CVE-2023-5173, CVE-2023-5175, CVE-2023-5176.
+
+  * debian/rules: Avoid race condition on virtualenv creation.
+  * debian/control*, debian/rules: Work around bug 1052002 by force-using
+    clang-14.
+  * debian/control*: Bump nss build dependency.
+  * debian/browser.install.in: Install libgkcodecs.so.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 27 Sep 2023 05:43:46 +0900
+
 firefox (117.0.1-1) unstable; urgency=medium
 
   * New upstream release.

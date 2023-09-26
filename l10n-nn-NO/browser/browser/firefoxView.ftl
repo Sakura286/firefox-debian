@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = Sjå nyleg nettlesing på tvers av vindauge og einingar
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = Lat att
     .aria-label = Lat att
@@ -24,12 +29,14 @@ firefoxview-tabpickup-step-signin-header = Byt enkelt mellom einingar
 firefoxview-tabpickup-step-signin-description = For å hente telefonfanene dine hit, loggar du først inn eller opprettar ein konto.
 firefoxview-tabpickup-step-signin-primarybutton = Hald fram
 firefoxview-syncedtabs-signin-header = Hent faner same kvar du er
+firefoxview-syncedtabs-signin-description = Logg på kontoen din for å sjå faner frå dei andre einingane dine med { -brand-product-name }. Dersom du ikkje har ein konto, tek vi deg gjennom stega for å registrere deg.
 firefoxview-syncedtabs-signin-primarybutton = Logg inn eller registrer deg
 firefoxview-tabpickup-adddevice-header = Synkroniser { -brand-product-name } på telefonen eller nettbrettet ditt
 firefoxview-tabpickup-adddevice-description = Last ned { -brand-product-name } for mobil og logg inn der.
 firefoxview-tabpickup-adddevice-learn-how = Les korleis
 firefoxview-tabpickup-adddevice-primarybutton = Få { -brand-product-name } for mobil
 firefoxview-syncedtabs-adddevice-header = Logg inn på { -brand-product-name } på dei andre einingane dine
+firefoxview-syncedtabs-adddevice-description = Logg på alle einingane dine for å sjå fanene dine frå alle stadane du brukar { -brand-product-name }. <a data-l10n-name="url">Slik legg du til nye einingar</a>.
 firefoxview-syncedtabs-adddevice-primarybutton = Prøv { -brand-product-name } for mobil
 firefoxview-tabpickup-synctabs-header = Slå på fanesynkronisering
 firefoxview-tabpickup-synctabs-description = Tillat { -brand-short-name } å dele faner mellom einingar.
@@ -38,6 +45,8 @@ firefoxview-tabpickup-synctabs-primarybutton = Synkroniser opne faner
 firefoxview-syncedtabs-synctabs-header = Oppdater synkroniseringsinnstillingane dine
 firefoxview-syncedtabs-synctabs-description = For å sjå faner frå andre einingar må du synkronisere dei opne fanene dine.
 firefoxview-syncedtabs-synctabs-checkbox = Tillat opne faner å synkronisere
+firefoxview-syncedtabs-loading-header = Synkronisering i framdrift
+firefoxview-syncedtabs-loading-description = Når det er klart ser du alle fanene som du har opne på andra einingar. Kom snart tillbake.
 firefoxview-tabpickup-fxa-admin-disabled-header = Organisasjonen din har deaktivert synkronisering
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } kan ikkje synkronisere faner mellom einingar fordi administratoren din har deaktivert synkronisering.
 firefoxview-tabpickup-network-offline-header = Sjekk internettilkoplinga di
@@ -56,6 +65,7 @@ firefoxview-tabpickup-password-locked-primarybutton = Skriv inn hovudpassord
 firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">Les meire</a>
 firefoxview-tabpickup-signed-out-header = Logg inn for å kople til på nytt
 firefoxview-tabpickup-signed-out-description = For å kople til på nytt og få tak i fanene dine, logg in på { -fxaccount-brand-name }.
+firefoxview-tabpickup-signed-out-description2 = For å kople til på nytt og få tak i fanene dine, logg in på kontoen din.
 firefoxview-tabpickup-signed-out-primarybutton = Logg inn
 firefoxview-tabpickup-syncing = Vi synkroniserer fanene dine, det tek berre ein augneblink.
 firefoxview-mobile-promo-header = Opne faner frå telefonen eller nettbrettet
@@ -67,6 +77,7 @@ firefoxview-closed-tabs-title = Nyleg attlatne
 firefoxview-closed-tabs-description2 = Opne på nytt sider du har late att i dette vindauget.
 firefoxview-closed-tabs-placeholder-header = Ingen nyleg attlatne faner
 firefoxview-closed-tabs-placeholder-body = Når du lèt att ei fane i dette vindauget, kan du hente henne herifrå.
+firefoxview-closed-tabs-placeholder-body2 = Når du lèt att ei fane, kan du hente henne herifrå.
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 firefoxview-closed-tabs-dismiss-tab =
@@ -91,8 +102,8 @@ firefoxview-collapse-button-hide =
     .title = Skjul liste
 firefoxview-overview-nav = Nyleg besøkt
     .title = Nyleg besøkt
-firefoxview-overview-header = Nyleg nettlesing
-    .title = Nyleg nettlesing
+firefoxview-overview-header = Nyleg besøkt
+    .title = Nyleg besøkt
 
 ## History in this context refers to browser history
 
@@ -138,6 +149,10 @@ firefoxview-show-more = Vis meir
 firefoxview-show-less = Vis mindre
 firefoxview-sort-history-by-date-label = Sorter etter dato
 firefoxview-sort-history-by-site-label = Sorter etter nettstad
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = Byt til { $url }
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -158,6 +173,9 @@ firefoxview-view-more-browsing-history = Vis meir nettlesarhistorikk
 
 ## Message displayed in Firefox View when the user has no history data
 
+firefoxview-history-empty-header = Gå tilbake til der du allereie har vore
+firefoxview-history-empty-description = Mens du surfar, vil sidene du besøkjer bli oppførte her.
+firefoxview-history-empty-description-two = Vern av personvernet ditt er kjernen i det vi gjer. Det er derfor du kan kontrollere aktiviteten { -brand-short-name } hugsar, i <a data-l10n-name="history-settings-url">innstillingane for historikk</a>.
 
 ##
 
@@ -168,6 +186,8 @@ firefoxview-choose-browser-button = Vel nettlesar
 ## Message displayed in Firefox View when the user has chosen to never remember History
 
 firefoxview-dont-remember-history-empty-header = Ingenting å vise
+firefoxview-dont-remember-history-empty-description = Vern av personvernet ditt er kjernen i det vi gjer. Det er derfor du kan kontrollere aktiviteten { -brand-short-name } hugsar.
+firefoxview-dont-remember-history-empty-description-two = Basert på dei gjeldande innstillingane dine, hugsar ikkje { -brand-short-name } aktiviteten din mens du surfar. For å endre det, <a data-l10n-name="history-settings-url-two">endre historikkinnstillingane dine for å hugse historikken din</a>.
 
 ##
 
@@ -178,10 +198,14 @@ firefoxview-import-history-close-button =
 
 ## Text displayed in a dismissable banner to import bookmarks/history from another browser
 
+firefoxview-import-history-header = Importer historikk frå ein annan nettlesar
+firefoxview-import-history-description = Gjer { -brand-short-name } til din nettlesar. Importer nettlesarhistorikk, bokmerke og meir.
 
 ## Message displayed in Firefox View when the user has no recently closed tabs data
 
 firefoxview-recentlyclosed-empty-header = Lèt att fane for tidleg?
+firefoxview-recentlyclosed-empty-description = Her finn du fanene du nyleg lèt att, slik at du raskt kan opne nokre av dei igjen.
+firefoxview-recentlyclosed-empty-description-two = Sjå <a data-l10n-name="history-url">nettlesarhistorikken</a> for å finne tidlegare faner.
 
 ##
 
@@ -189,3 +213,4 @@ firefoxview-recentlyclosed-empty-header = Lèt att fane for tidleg?
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
 firefoxview-syncedtabs-device-notabs = Ingen opne faner på denne eininga
+firefoxview-syncedtabs-connect-another-device = Kople til ei anna eining

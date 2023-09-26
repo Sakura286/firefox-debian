@@ -56,7 +56,7 @@ protections-panel-no-trackers-found = Prehliadač { -brand-short-name } nenašie
 protections-panel-content-blocking-tracking-protection = Sledovací obsah
 protections-panel-content-blocking-socialblock = Sledovacie prvky sociálnych sietí
 protections-panel-content-blocking-cryptominers-label = Ťažba kryptomien
-protections-panel-content-blocking-fingerprinters-label = Odtlačok prehliadača
+protections-panel-content-blocking-fingerprinters-label = Snímanie digitálneho odtlačku
 
 ## In the protections panel, Content Blocking category items are in three sections:
 ##   "Blocked" for categories being blocked in the current page,
@@ -90,8 +90,8 @@ protections-panel-site-not-working-view-send-report = Odoslať hlásenie
 ##
 
 protections-panel-cross-site-tracking-cookies = Tieto cookies slúžia na vaše sledovanie naprieč webovými stránkami a na zber údajov o tom, čo na internete robíte. Používajú ich tretie strany, ako sú reklamné či analytické spoločnosti.
-protections-panel-cryptominers = Ťažba kryptomien používa výpočtový výkon vášho počítača na získavanie digitálnych mien. Bežiace skripty vybíjajú vašu batériu, spomaľujú váš počítač a zvyšujú váš účet za elektrinu.
-protections-panel-fingerprinters = Zberom informácií o vašom prehliadači a počítači je možné vytvoriť unikátny odtlačok, ktorý je potom možné použiť na vaše sledovanie naprieč rôznymi webovými stránkami.
+protections-panel-cryptominers = Ťažba kryptomien využíva výpočtový výkon vášho počítača na získavanie digitálnych mien. Bežiace skripty vybíjajú vašu batériu, spomaľujú váš počítač a zvyšujú váš účet za elektrinu.
+protections-panel-fingerprinters = Zberom informácií o vašom prehliadači a počítači je možné vytvoriť unikátny digitálny odtlačok, ktorý je potom možné použiť na vaše sledovanie naprieč rôznymi webovými stránkami.
 protections-panel-tracking-content = Webové stránky môžu načítať externé reklamy a ďalší obsah, ktorý obsahuje sledovací kód. Po zablokovaní sledovacieho obsahu sa stránky načítajú rýchlejšie, ale niektoré tlačidlá alebo formuláre nemusia správne fungovať.
 protections-panel-social-media-trackers = Sociálne siete umiestňujú na webové stránky sledovacie prvky, ktoré sledujú, čo na internete robíte. Toto umožňuje spoločnostiam, ktoré tieto sociálne médiá vlastnia dozvedieť sa o vás viac ako to, čo zdieľate na svojich profiloch.
 protections-panel-description-shim-allowed = Niektoré sledovacie prvky označené nižšie boli na tejto stránke čiastočne odblokované, pretože s nimi prebiehala interakcia.
@@ -104,7 +104,7 @@ protections-panel-content-blocking-manage-settings =
 protections-panel-content-blocking-breakage-report-view =
     .title = Nahlásiť nefunkčnú stránku
 protections-panel-content-blocking-breakage-report-view-description = Blokovanie obsahu môže spôsobovať problémy s webovými stránkami. Ich nahlásením významne pomôžete aplikácii { -brand-short-name } sa neustále zlepšovať. S vašim hlásením sa Mozille odošle URL adresa stránky a informácie o vašom nastavení blokovania obsahu. <label data-l10n-name="learn-more">Ďalšie informácie</label>
-protections-panel-content-blocking-breakage-report-view-description2 = Blokovanie obsahu môže spôsobovať problémy s webovými stránkami. Ich nahlásením významne pomôžete aplikácii { -brand-short-name } sa neustále zlepšovať. S vašim hlásením sa Mozille odošle URL adresa stránky a informácie o vašom nastavení blokovania obsahu.
+protections-panel-content-blocking-breakage-report-view-description2 = Blokovanie určitých sledovacích prvkov môže spôsobiť problémy s niektorými webovými stránkami. Nahlásením týchto problémov pomôžete vylepšiť { -brand-short-name } pre každého. Odoslaním tohto prehľadu sa odošle adresa URL a informácie o nastaveniach vášho prehliadača spoločnosti { -vendor-short-name }.
 protections-panel-content-blocking-breakage-report-view-collection-url = Adresa URL
 protections-panel-content-blocking-breakage-report-view-collection-url-label =
     .aria-label = Adresa URL

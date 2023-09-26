@@ -9,6 +9,8 @@ menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = Fechar
     .aria-label = Fechar
@@ -40,6 +42,7 @@ firefoxview-tabpickup-synctabs-primarybutton = Sincronizar separadores abertos
 firefoxview-syncedtabs-synctabs-header = Atualize as suas definições de sincronização
 firefoxview-syncedtabs-synctabs-description = Para ver os separadores de outros dispositivos, precisa de sincronizar os seus separadores abertos.
 firefoxview-syncedtabs-synctabs-checkbox = Permitir que separadores abertos sejam sincronizados
+firefoxview-syncedtabs-loading-header = Sincronização em progresso
 firefoxview-tabpickup-fxa-admin-disabled-header = A sua organização desativou a sincronização
 firefoxview-tabpickup-fxa-admin-disabled-description = O { -brand-short-name } não consegue sincronizar separadores entre dispositivos porque o seu administrador desativou a sincronização.
 firefoxview-tabpickup-network-offline-header = Verifique a sua ligação à Internet
@@ -141,6 +144,10 @@ firefoxview-show-more = Mostrar mais
 firefoxview-show-less = Mostrar menos
 firefoxview-sort-history-by-date-label = Ordenar por data
 firefoxview-sort-history-by-site-label = Ordenar por site
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = Mudar para { $url }
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -199,3 +206,4 @@ firefoxview-recentlyclosed-empty-description = Aqui poderá encontrar os separad
 
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
+firefoxview-syncedtabs-device-notabs = Nenhum separador aberto neste dispositivo

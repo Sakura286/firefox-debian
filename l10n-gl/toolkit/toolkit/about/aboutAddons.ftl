@@ -156,12 +156,20 @@ addon-sitepermission-host = Permisos de sitio de { $host }
 
 extensions-warning-safe-mode = O modo seguro desactivou todos os complementos.
 extensions-warning-check-compatibility = A verificación de compatibilidade de complementos está desactivada. Pode ter complementos incompatíbeis.
+extensions-warning-safe-mode2 =
+    .message = O modo seguro desactivou todos os complementos.
+extensions-warning-check-compatibility2 =
+    .message = A verificación de compatibilidade de complementos está desactivada. Pode ter complementos incompatíbeis.
 extensions-warning-check-compatibility-button = Activar
     .title = Activar a verificación de compatibilidade de complementos
 extensions-warning-update-security = A verificación da seguranza das actualizacións dos complementos está desactivada. Pode estar en risco coas actualizacións.
+extensions-warning-update-security2 =
+    .message = A verificación da seguranza das actualizacións dos complementos está desactivada. Pode estar en risco coas actualizacións.
 extensions-warning-update-security-button = Activar
     .title = Activar a verificación da seguranza das actualizacións dos complementos
 extensions-warning-imported-addons = Finalize a instalación das extensións que se importaron a { -brand-short-name }.
+extensions-warning-imported-addons2 =
+    .message = Finalize a instalación das extensións que se importaron a { -brand-short-name }.
 extensions-warning-imported-addons-button = Instalar extensións
 
 ## Strings connected to add-on updates
@@ -227,6 +235,11 @@ shortcuts-duplicate = Atallo duplicado
 # Variables:
 #   $shortcut (string) - Shortcut string for the add-on
 shortcuts-duplicate-warning-message = { $shortcut } utilízase como atallo en máis dun caso. Os atallos duplicados poden causar comportamentos inesperados.
+# String displayed when a keyboard shortcut is already assigned to more than one add-on
+# Variables:
+#   $shortcut (string) - Shortcut string for the add-on
+shortcuts-duplicate-warning-message2 =
+    .message = { $shortcut } utilízase como atallo en máis dun caso. Os atallos duplicados poden causar comportamentos inesperados.
 # String displayed when a keyboard shortcut is already used by another add-on
 # Variables:
 #   $addon (string) - Name of the add-on
@@ -257,6 +270,11 @@ discopane-intro =
 discopane-notice-recommendations =
     Algunhas destas recomendacións son personalizadas. Baséanse noutros
     extensións que instalou, preferencias do perfil e estatísticas de uso.
+# Notice to make user aware that the recommendations are personalized.
+discopane-notice-recommendations2 =
+    .message =
+        Algunhas destas recomendacións son personalizadas. Baséanse noutros
+        extensións que instalou, preferencias do perfil e estatísticas de uso.
 discopane-notice-learn-more = Máis información
 privacy-policy = Política de privacidade
 # Refers to the author of an add-on, shown below the name of the add-on.
@@ -320,6 +338,9 @@ addon-detail-homepage-label = Páxina de inicio
 addon-detail-rating-label = Puntuación
 # Message for add-ons with a staged pending update.
 install-postponed-message = Esta extensión actualizarase ao reiniciar o { -brand-short-name }.
+# Message for add-ons with a staged pending update.
+install-postponed-message2 =
+    .message = Esta extensión actualizarase ao reiniciar o { -brand-short-name }.
 install-postponed-button = Actualizar agora
 # The average rating that the add-on has received.
 # Variables:
@@ -440,13 +461,27 @@ addon-page-options-button =
 # Variables:
 #   $version (string) - Application version.
 details-notification-incompatible = { $name } é incompatíbel co { -brand-short-name } { $version }.
+# Variables:
+#   $version (string) - Application version.
+details-notification-incompatible2 =
+    .message = { $name } é incompatíbel co { -brand-short-name } { $version }.
 details-notification-incompatible-link = Máis información
 details-notification-unsigned-and-disabled = Desactivouse { $name } porque non foi posíbel verificalo para o seu uso en { -brand-short-name }.
+details-notification-unsigned-and-disabled2 =
+    .message = Desactivouse { $name } porque non foi posíbel verificalo para o seu uso en { -brand-short-name }.
 details-notification-unsigned-and-disabled-link = Máis información
 details-notification-unsigned = Non foi posíbel verificar { $name } para o seu uso en { -brand-short-name }. Continúe con precaución.
+details-notification-unsigned2 =
+    .message = Non foi posíbel verificar { $name } para o seu uso en { -brand-short-name }. Continúe con precaución.
 details-notification-unsigned-link = Máis información
 details-notification-blocked = Desactivouse o { $name } debido a problemas de estabilidade ou seguranza.
+details-notification-blocked2 =
+    .message = Desactivouse o { $name } debido a problemas de estabilidade ou seguranza.
 details-notification-blocked-link = Máis información
 details-notification-softblocked = Sábese que o { $name } causa problemas de estabilidade ou seguranza.
+details-notification-softblocked2 =
+    .message = Sábese que o { $name } causa problemas de estabilidade ou seguranza.
 details-notification-softblocked-link = Máis información
 details-notification-gmp-pending = { $name } instalarase nun momentos.
+details-notification-gmp-pending2 =
+    .message = { $name } instalarase nun momentos.

@@ -77,6 +77,7 @@ about-logins-list-section-week = Urtimi 7 giorni
 
 ## Introduction screen
 
+about-logins-login-intro-heading-logged-in = Nisciun bagon scincronizou trovou.
 
 ## Login
 
@@ -104,6 +105,8 @@ login-item-cancel-button = Anulla
 ## A label is displayed under the date to describe the type of change.
 ## (e.g. updated, created, etc.)
 
+login-item-timeline-action-created = Creou
+login-item-timeline-action-used = Deuviou
 
 ## OS Authentication dialog
 
@@ -119,6 +122,9 @@ about-logins-edit-login-os-auth-dialog-message-macosx = cangia l'acesso sarvou
 # This message can be seen when attempting to reveal a password in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-reveal-password-os-auth-dialog-message-macosx = mostra e poule segrete
+# This message can be seen when attempting to copy a password in about:logins
+# On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
+about-logins-copy-password-os-auth-dialog-message-macosx = còpia a poula segretta sarvâ
 
 ## Primary Password notification
 
@@ -138,6 +144,23 @@ about-logins-confirm-remove-dialog-confirm-button = Scancella
 ## Variables
 ##   $count (number) - Number of items
 
+about-logins-confirm-remove-all-dialog-confirm-button-label =
+    { $count ->
+        [1] Scancella
+        [one] Scancella
+       *[other] Scancella tutto
+    }
+about-logins-confirm-remove-all-dialog-checkbox-label =
+    { $count ->
+        [1] Scì, scancella st’acesso
+        [one] Scì, scancella st’acesso
+       *[other] Scì, scancella sti accessi
+    }
+about-logins-confirm-remove-all-dialog-title =
+    { $count ->
+        [one] Scancella { $count } acesso?
+       *[other] Scancella tutti { $count } i acessi?
+    }
 
 ##
 

@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = Gweld pori diweddar ar draws ffenestri a dyfeisiau
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = Cau
     .aria-label = Cau
@@ -40,6 +45,8 @@ firefoxview-tabpickup-synctabs-primarybutton = Cydweddu tabiau agored
 firefoxview-syncedtabs-synctabs-header = Diweddarwch eich gosodiadau cydweddu
 firefoxview-syncedtabs-synctabs-description = I weld tabiau o ddyfeisiau eraill, mae angen i chi gydweddu'ch tabiau agored.
 firefoxview-syncedtabs-synctabs-checkbox = Caniatáu i dabiau agored gydweddu
+firefoxview-syncedtabs-loading-header = Wrthi'n cysoni
+firefoxview-syncedtabs-loading-description = Pan fydd wedi'i wneud, byddwch yn gweld unrhyw dabiau sydd gennych ar agor ar ddyfeisiau eraill. Dewch nôl i weld.
 firefoxview-tabpickup-fxa-admin-disabled-header = Mae eich sefydliad wedi analluogi cydweddu
 firefoxview-tabpickup-fxa-admin-disabled-description = Nid yw { -brand-short-name } yn gallu cydweddu tabiau rhwng dyfeisiau oherwydd bod eich gweinyddwr wedi analluogi cydweddu.
 firefoxview-tabpickup-network-offline-header = Gwiriwch eich cysylltiad rhwydwaith
@@ -58,6 +65,7 @@ firefoxview-tabpickup-password-locked-primarybutton = Rhowch Gyfrinair Cynradd
 firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">Dysgu rhagor</a>
 firefoxview-tabpickup-signed-out-header = Mewngofnodi i ailgysylltu
 firefoxview-tabpickup-signed-out-description = I ailgysylltu a chipio eich tabiau, mewngofnodwch i'ch { -fxaccount-brand-name }.
+firefoxview-tabpickup-signed-out-description2 = I ailgysylltu a chipio'ch tabiau, mewngofnodwch i'ch cyfrif
 firefoxview-tabpickup-signed-out-primarybutton = Mewngofnodi
 firefoxview-tabpickup-syncing = Arhoswch tra bod eich tabiau'n cydweddu. Fydd hi ddim yn hir.
 firefoxview-mobile-promo-header = Cydiwch mewn tabiau o'ch ffôn neu dabled
@@ -141,6 +149,10 @@ firefoxview-show-more = Dangos rhagor
 firefoxview-show-less = Dangos llai
 firefoxview-sort-history-by-date-label = Trefnu yn ôl dyddiad
 firefoxview-sort-history-by-site-label = Trefnu yn ôl gwefan
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = Newid i { $url }
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -201,3 +213,4 @@ firefoxview-recentlyclosed-empty-description-two = I ddod o hyd i dabiau ers pet
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
 firefoxview-syncedtabs-device-notabs = Dim tabiau ar agor ar y ddyfais hon
+firefoxview-syncedtabs-connect-another-device = Cysylltu dyfais arall

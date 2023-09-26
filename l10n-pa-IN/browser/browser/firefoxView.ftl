@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = ਵਿੰਡੋਆਂ ਅਤੇ ਡਿਵਾਈਸਾਂ ਵਿਚਾਲੇ ਸੱਜਰੀ ਬਰਾਊਜ਼ਿੰਗ ਵੇਖੋ
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = ਬੰਦ ਕਰੋ
     .aria-label = ਬੰਦ ਕਰੋ
@@ -31,6 +36,7 @@ firefoxview-tabpickup-adddevice-description = ਮੋਬਾਈਲ ਲਈ { -brand
 firefoxview-tabpickup-adddevice-learn-how = ਸਿੱਖੋ ਕਿ ਕਿਵੇਂ
 firefoxview-tabpickup-adddevice-primarybutton = ਮੋਬਾਈਲ ਲਈ { -brand-product-name } ਲਵੋ
 firefoxview-syncedtabs-adddevice-header = ਆਪਣੇ ਹੋਰ ਡਿਵਾਈਸਾਂ ਉੱਤੇ { -brand-product-name } ਵਿੱਚ ਸਾਈਨ ਇਨ ਕਰੋ
+firefoxview-syncedtabs-adddevice-description = ਜਿੱਥੇ ਵੀ ਤੁਸੀਂ { -brand-product-name } ਨੂੰ ਵਰਤੋਂ, ਓਥੇ ਆਪਣੀਆਂ ਟੈਬਾਂ ਨੂੰ ਵੇਖਣ ਲਈ ਆਪਣੇ ਸਾਰੇ ਡਿਵਾਈਸਾਂ ਉੱਤੇ ਸਾਈਨ ਇਨ ਕਰੋ। <a data-l10n-name="url">ਹੋਰ ਡਿਵਾਈਸਾਂ ਨਾਲ ਕਨੈਕਟ</a> ਕਰਨ ਬਾਰੇ ਸਿੱਖੋ।
 firefoxview-syncedtabs-adddevice-primarybutton = ਮੋਬਾਈਲ ਲਈ { -brand-product-name } ਵਰਤ ਕੇ ਵੇਖੋ
 firefoxview-tabpickup-synctabs-header = ਟੈਬਾਂ ਨੂੰ ਸਿੰਕ ਕਰਨ ਦੀ ਚੋਣ ਕਰੋ
 firefoxview-tabpickup-synctabs-description = { -brand-short-name } ਨੂੰ ਡਿਵਾਈਸਾਂ ਵਿਚਾਲੇ ਟੈਬਾਂ ਸਾਂਝੀਆਂ ਕਰਨ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ।
@@ -39,6 +45,8 @@ firefoxview-tabpickup-synctabs-primarybutton = ਖੁੱਲ੍ਹੀਆਂ ਟ�
 firefoxview-syncedtabs-synctabs-header = ਆਪਣੀਆਂ ਸਿੰਕ ਸੈਟਿੰਗਾਂ ਨੂੰ ਅੱਪਡੇਟ ਕਰੋ
 firefoxview-syncedtabs-synctabs-description = ਹੋਰ ਡਿਵਾਈਸਾਂ ਤੋਂ ਟੈਬਾਂ ਵੇਖਣ ਵਾਸਤੇ ਤੁਹਾਨੂੰ ਆਪਣੀਆਂ ਖੁੱਲ੍ਹੀਆਂ ਟੈਬਾਂ ਨੂੰ ਸਿੰਕ ਕਰਨਾ ਪਵੇਗਾ।
 firefoxview-syncedtabs-synctabs-checkbox = ਖੁੱਲ੍ਹੀਆਂ ਟੈਬਾਂ ਨੂੰ ਸਿੰਕ ਕਰਨ ਦੀ ਇਜਾਜ਼ਤ
+firefoxview-syncedtabs-loading-header = ਸਿੰਕ ਜਾਰੀ ਹੈ
+firefoxview-syncedtabs-loading-description = ਜਦੋਂ ਇਹ ਕਰ ਲਿਆ ਤਾਂ ਤੁਸੀਂ ਹੋਰ ਡਿਵਾਈਸਾਂ ਉੱਤੇ ਖੋਲ੍ਹੀਆਂ ਕਿਸੇ ਵੀ ਟੈਬਾਂ ਨੂੰ ਵੇਖ ਸਕੋਗੇ। ਛੇਤੀ ਹੀ ਵੇਖਿਓ।
 firefoxview-tabpickup-fxa-admin-disabled-header = ਤੁਹਾਡੇ ਸੰਗਠਨ ਨੇ ਲਿੰਕ ਨੂੰ ਅਸਮਰੱਥ ਕੀਤਾ ਹੈ
 firefoxview-tabpickup-fxa-admin-disabled-description = ਤੁਹਾਡੇ ਪਰਸ਼ਾਸ਼ਕ ਵਲੋਂ ਸਿੰਕ ਕਰਨ ਨੂੰ ਅਸਮਰੱਥ ਕੀਤਾ ਹੋਇਆ ਹੋਣ ਕਰਕੇ { -brand-short-name } ਟੈਬਾਂ ਡਿਵਾਈਸਾਂ ਵਿਚਾਲੇ ਸਿੰਕ ਕਰਨ ਦੇ ਸਮਰੱਥ ਨਹੀਂ ਹੈ।
 firefoxview-tabpickup-network-offline-header = ਆਪਣੇ ਇੰਟਰਨੈੱਟ ਦੀ ਜਾਂਚ ਕਰੋ
@@ -57,6 +65,7 @@ firefoxview-tabpickup-password-locked-primarybutton = ਮੁੱਖ ਪਾਸਵ�
 firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">ਹੋਰ ਜਾਣੋ</a>
 firefoxview-tabpickup-signed-out-header = ਮੁੜ-ਕਨੈਕਟ ਕਰਨ ਲਈ ਸਾਈਨ ਇਨ ਕਰੋ
 firefoxview-tabpickup-signed-out-description = ਮੁੜ-ਕਨੈਕਟ ਕਰਨ ਤੇ ਆਪਣੀਆਂ ਟੈਬਾਂ ਲੈਣ ਲਈ ਆਪਣੇ { -fxaccount-brand-name } ਵਿੱਚ ਸਾਇਨ ਇਨ ਕਰੋ।
+firefoxview-tabpickup-signed-out-description2 = ਆਪਣੀਆਂ ਟੈਬਾਂ ਨਾਲ ਮੁੜ ਜੁੜਨ ਅਤੇ ਖੋਲ੍ਹਣ ਲਈ ਆਪਣੇ ਖਾਤੇ ਵਿੱਚ ਸਾਈਨ ਇਨ ਕਰੋ।
 firefoxview-tabpickup-signed-out-primarybutton = ਸਾਈਨ ਇਨ
 firefoxview-tabpickup-syncing = ਤੁਹਾਡੀਆਂ ਟੈਬਾਂ ਸਿੰਕ ਕੀਤੇ ਜਾਣ ਦੌਰਾਨ ਉਡੀਕੋ। ਇਸ ਨੂੰ ਸਿਰਫ਼ ਪਲ਼ ਕੁ ਲੱਗੇਗਾ।
 firefoxview-mobile-promo-header = ਆਪਣੇ ਫ਼ੋਨ ਜਾਂ ਟੇਬਲੇਟ ਤੋਂ ਟੈਬਾਂ ਲਵੋ
@@ -140,6 +149,10 @@ firefoxview-show-more = ਹੋਰ ਵੇਖਾਓ
 firefoxview-show-less = ਘੱਟ ਵੇਖਾਓ
 firefoxview-sort-history-by-date-label = ਤਾਰੀਖ ਰਾਹੀਂ ਲੜੀਬੱਧ
 firefoxview-sort-history-by-site-label = ਸਾਈਟ ਰਾਹੀਂ ਲੜੀਬੱਧ
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = { $url } ਉੱਤੇ ਜਾਓ
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -162,6 +175,7 @@ firefoxview-view-more-browsing-history = ਹੋਰ ਬਰਾਊਜ਼ ਕਰਨ ਦ
 
 firefoxview-history-empty-header = ਜਿੱਥੇ ਤੁਸੀਂ ਸੀ, ਉੱਤੇ ਵਾਪਸ ਜਾਓ
 firefoxview-history-empty-description = ਜਿਵੇਂ ਤੁਸੀਂ ਬਰਾਊਜ਼ ਕਰਦੇ ਹੋ ਤਾਂ ਤੁਹਾਡੇ ਵਲੋਂ ਖੋਲ੍ਹੇ ਗਏ ਸਫ਼਼ਿਆਂ ਨੂੰ ਇੱਥੇ ਦਿਕਾਇਆ ਜਾਵੇਗਾ।
+firefoxview-history-empty-description-two = ਅਸੀਂ ਜੋ ਵੀ ਕਰਦੇ ਹਾਂ, ਉਸ ਵਿੱਚ ਤੁਹਾਡੀ ਪਰਦੇਦਾਰੀ ਦੀ ਸੁਰੱਖਿਆ ਨੂੰ ਸਾਹਮਣੇ ਰੱਖਦੇ ਹਾਂ। ਇਸੇ ਕਰਕੇ ਤੁਸੀਂ <a data-l10n-name="history-settings-url">ਅਤੀਤ ਸੈਟਿੰਗਾਂ</a> ਵਿੱਚ  { -brand-short-name } ਸਰਗਰਮੀ ਯਾਦ ਰੱਖਣ ਨੂੰ ਕੰਟਰੋਲ ਕਰ ਸਕਦੇ ਹੋ।
 
 ##
 
@@ -172,6 +186,8 @@ firefoxview-choose-browser-button = ਬਰਾਊਜ਼ਰ ਚੁਣੋ
 ## Message displayed in Firefox View when the user has chosen to never remember History
 
 firefoxview-dont-remember-history-empty-header = ਵੇਖਾਉਣ ਲਈ ਕੁਝ ਵੀ ਨਹੀਂ ਹੈ
+firefoxview-dont-remember-history-empty-description = ਅਸੀਂ ਜੋ ਵੀ ਕਰਦੇ ਹਾਂ, ਉਸ ਲਈ ਤੁਹਾਡੀ ਪਰਦੇਦਾਰੀ ਦੀ ਸੁਰੱਖਿਆ ਨੂੰ ਹਮੇਸ਼ਾਂ ਸਾਹਮਣੇ ਰੱਖਦੇ ਹਾਂ। ਇਸੇ ਕਰਕੇ ਤੁਸੀਂ { -brand-short-name } ਵਲੋਂ ਯਾਦ ਰੱਖਣ ਦੀ ਸਰਗਰਮੀ ਉੱਤੇ ਕੰਟਰੋਲ ਰੱਖ ਸਕਦੇ ਹੋ।
+firefoxview-dont-remember-history-empty-description-two = ਤੁਹਾਡੀਆਂ ਸੈਟਿੰਗਾਂ ਦੇ ਮੁਤਾਬਕ { -brand-short-name } ਬਰਾਊਜ਼ਰ ਕਰਨ ਦੌਰਾਨ ਤੁਹਾਡੀ ਸਰਗਰਮੀ ਨੂੰ ਯਾਦ ਨਹੀਂ ਰੱਖੇਗਾ। ਉਸ ਨੂੰ ਬਦਲਣ ਲਈ <a data-l10n-name="history-settings-url-two">ਆਪਣੀਆਂ ਅਤੀਤ ਸੈਟਿੰਗਾਂ ਨੂੰ ਆਪਣੇ ਅਤੀਤ ਨੂੰ ਯਾਦ ਰੱਖਣ ਲਈ ਬਦਲੋ</a>।
 
 ##
 
@@ -183,10 +199,13 @@ firefoxview-import-history-close-button =
 ## Text displayed in a dismissable banner to import bookmarks/history from another browser
 
 firefoxview-import-history-header = ਹੋਰ ਬਰਾਊਜ਼ਰ ਤੋਂ ਅਤੀਤ ਇੰਪੋਰਟ ਕਰੋ
+firefoxview-import-history-description = { -brand-short-name } ਨੂੰ ਆਪਣਾ ਨਾਲ ਰੱਖਣ ਵਾਲਾ ਬਰਾਊਜ਼ਰ ਬਣਾਓ। ਬਰਾਊਜ਼ ਕਰਨ ਦਾ ਅਤੀਤ, ਬੁੱਕਮਾਰਕ ਤੇ ਹੋਰ ਚੀਜ਼ਾਂ ਦਰਾਮਦ ਕਰੋ।
 
 ## Message displayed in Firefox View when the user has no recently closed tabs data
 
 firefoxview-recentlyclosed-empty-header = ਟੈਬ ਬਹੁਤ ਕਾਹਲੀ ਵਿੱਚ ਬੰਦ ਕਰ ਦਿੱਤੀ ਸੀ?
+firefoxview-recentlyclosed-empty-description = ਇੱਥੇ ਤੁਸੀਂ ਆਪਣੀਆਂ ਸੱਜਰੀਆਂ ਬੰਦ ਕੀਤੀਆਂ ਟੈਬਾਂ ਵੇਖੋਗੇ, ਤਾਂ ਕਿ ਉਹਨਾਂ ਵਿੱਚੋਂ ਕਿਸੇ ਨੂੰ ਵੀ ਫ਼ੌਰਨ ਖੋਲ੍ਹ ਸਕੋ।
+firefoxview-recentlyclosed-empty-description-two = ਲੰਮਾ ਸਮਾਂ ਪਹਿਲਾਂ ਦੀਆਂ ਟੈਬਾਂ ਲੱਭਣ ਲਈ ਆਪਣੇ <a data-l10n-name="history-url">ਬਰਾਊਜ਼ਿੰਗ ਅਤੀਤ</a> ਨੂੰ ਵੇਖੋ।
 
 ##
 
@@ -194,3 +213,4 @@ firefoxview-recentlyclosed-empty-header = ਟੈਬ ਬਹੁਤ ਕਾਹਲੀ
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
 firefoxview-syncedtabs-device-notabs = ਇਸ ਡਿਵਾਈਸ ਉੱਤੇ ਕੋਈ ਟੈਬ ਨਹੀਂ ਖੁੱਲ੍ਹੀ ਹੈ
+firefoxview-syncedtabs-connect-another-device = ਹੋਰ ਡਿਵਾਈਸ ਨਾਲ ਕਨੈਕਟ ਕਰੋ

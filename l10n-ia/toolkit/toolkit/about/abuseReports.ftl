@@ -46,6 +46,24 @@ abuse-report-messagebar-removed-sitepermission = Gratias pro le invio de reporto
 abuse-report-messagebar-removed-theme = Gratias pro haber inviate un signalation. Tu ha removite le thema <span data-l10n-name="addon-name">{ $addon-name }</span>.
 abuse-report-messagebar-error = Un error occurreva durante le invio del signalation pro <span data-l10n-name="addon-name">{ $addon-name }</span>.
 abuse-report-messagebar-error-recent-submit = Le reporto pro <span data-l10n-name="addon-name">{ $addon-name }</span> non esseva inviate perque un altere reporto ha essite inviate recentemente.
+abuse-report-messagebar-aborted2 =
+    .message = Reporto pro { $addon-name } cancellate.
+abuse-report-messagebar-submitting2 =
+    .message = Invio de signalation pro { $addon-name }.
+abuse-report-messagebar-submitted2 =
+    .message = Gratias pro haber inviate un signalation. Vole tu remover { $addon-name }?
+abuse-report-messagebar-submitted-noremove2 =
+    .message = Gratias pro haber inviate un signalation.
+abuse-report-messagebar-removed-extension2 =
+    .message = Gratias pro haber inviate un signalation. Tu ha removite le extension { $addon-name }.
+abuse-report-messagebar-removed-sitepermission2 =
+    .message = Gratias pro le invio de reporto. Tu ha removite le additivo de permissiones de sito { $addon-name }.
+abuse-report-messagebar-removed-theme2 =
+    .message = Gratias pro haber inviate un signalation. Tu ha removite le thema { $addon-name }.
+abuse-report-messagebar-error2 =
+    .message = Un error occurreva durante le invio del signalation pro { $addon-name }.
+abuse-report-messagebar-error-recent-submit2 =
+    .message = Le reporto pro { $addon-name } non esseva inviate perque un altere reporto ha essite inviate recentemente.
 
 ## Message bars actions.
 
@@ -74,11 +92,11 @@ abuse-report-broken-reason-extension-v2 = Illo non functiona, rumpe sitos web o 
 abuse-report-broken-reason-sitepermission-v2 = Illo non functiona, rumpe sitos web o relenta { -brand-product-name }
 abuse-report-broken-reason-theme-v2 = Non functiona o rumpe le disposition visual del navigator
 abuse-report-broken-example = Exemplo: le functionalitate es lente, difficile a usar, o non functiona; partes de sitos web non se carga o pare estranie
-abuse-report-broken-suggestions-extension = Il pare que tu ha identificate un defecto. In addition a inviar un signalation ci, le melior maniera de resolver un problema de functionalitate es de continger le programmator del extension. <a data-l10n-name="support-link">Visita le sito web del extension</a> pro obtener le informationes del disveloppator.
+abuse-report-broken-suggestions-extension = Il pare que tu ha identificate un defecto. In addition a inviar un signalation ci, le melior maniera de resolver un problema de functionalitate es contactar le programmator del extension. <a data-l10n-name="support-link">Visita le sito web del extension</a> pro obtener le informationes del disveloppator.
 abuse-report-broken-suggestions-sitepermission =
-    Il pare que tu ha identificate un defecto. In addition a inviar un reporto ci, le melior maniera de facer resolver un problema de functionalitate es continger le disveloppator del sito web.
+    Il pare que tu ha identificate un defecto. In addition a inviar un reporto ci, le melior maniera de facer resolver un problema de functionalitate es contactar le disveloppator del sito web.
     <a data-l10n-name="support-link">Visita le sito web</a> pro obtener su informationes.
-abuse-report-broken-suggestions-theme = Il pare que tu ha identificate un defecto. In addition a inviar un signalation ci, le melior maniera de resolver un problema de functionalitate es de continger le disveloppator del thema. <a data-l10n-name="support-link">Visita le sito web del thema</a> pro obtener le informationes del disveloppator.
+abuse-report-broken-suggestions-theme = Il pare que tu ha identificate un defecto. In addition a inviar un signalation ci, le melior maniera de resolver un problema de functionalitate es contactar le disveloppator del thema. <a data-l10n-name="support-link">Visita le sito web del thema</a> pro obtener le informationes del disveloppator.
 abuse-report-policy-reason-v2 = Contento odiose, violente o illegal
 abuse-report-policy-suggestions = Nota: le problemas concernente derectos de autor e marca de fabrica debe esser signalate in un altere procedura. <a data-l10n-name="report-infringement-link">Seque iste instructiones</a> pro signalar le problema.
 abuse-report-unwanted-reason-v2 = Io non lo ha jammais volite e non sape como liberar me de illo

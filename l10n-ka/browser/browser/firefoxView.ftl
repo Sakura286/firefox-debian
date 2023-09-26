@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = იხილეთ ბოლოს გაცნობილი მასალები სხვადასხვა ფანჯრებისა თუ მოწყობილობებიდან
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = დახურვა
     .aria-label = დახურვა
@@ -40,6 +45,8 @@ firefoxview-tabpickup-synctabs-primarybutton = გახსნილი ჩა�
 firefoxview-syncedtabs-synctabs-header = სინქრონიზაციის პარამეტრების განახლება
 firefoxview-syncedtabs-synctabs-description = სხვა მოწყობილობების ჩანართების სანახავად საჭიროა გახსნილი ჩანართების დასინქრონება.
 firefoxview-syncedtabs-synctabs-checkbox = გახსნილი ჩანართების დასინქრონების ნებართვა
+firefoxview-syncedtabs-loading-header = სინქრონიზდება
+firefoxview-syncedtabs-loading-description = როგორც კი დასრულდება, იხილავთ გახსნილ ჩანართებს სხვა მოწყობილობებიდან. შეამოწმეთ ცოტა ხანში.
 firefoxview-tabpickup-fxa-admin-disabled-header = თქვენი დაწესებულების დებულებებით გათიშულია დასინქრონება
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } ვერ ახერხებს ჩანართების გაზიარებას, ვინაიდან დებულებების მეშვეობითაა გათიშული აღნიშნული შესაძლებლობა.
 firefoxview-tabpickup-network-offline-header = შეამოწმეთ ქსელთან კავშირი
@@ -58,6 +65,7 @@ firefoxview-tabpickup-password-locked-primarybutton = შეიყვანე�
 firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">ვრცლად</a>
 firefoxview-tabpickup-signed-out-header = შესვლა ხელახლა დასაკავშირებლად
 firefoxview-tabpickup-signed-out-description = დააკავშირეთ ხელახლა და წამოიღეთ თქვენი ჩანართები ანგარიშიდან { -fxaccount-brand-name }.
+firefoxview-tabpickup-signed-out-description2 = ხელახლა დასაკავშირებლად და ჩანართების წამოსაღებად, შედით თქვენს ანგარიშზე.
 firefoxview-tabpickup-signed-out-primarybutton = შესვლა
 firefoxview-tabpickup-syncing = მოკალათდით სინქრონიზაციის დასრულებამდე. ცოტა ხანს გასტანს.
 firefoxview-mobile-promo-header = წამოიღეთ ჩანართები ტელეფონიდან ან პლანშეტიდან
@@ -141,6 +149,10 @@ firefoxview-show-more = ვრცლად
 firefoxview-show-less = მოკლედ
 firefoxview-sort-history-by-date-label = თარიღის მიხედვით
 firefoxview-sort-history-by-site-label = საიტის მიხედვით
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = გაიხსნას { $url }
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -201,3 +213,4 @@ firefoxview-recentlyclosed-empty-description-two = უფრო ადრინ�
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
 firefoxview-syncedtabs-device-notabs = ამ მოწყობილობაზე გახსნილი ჩანართები არაა
+firefoxview-syncedtabs-connect-another-device = სხვა მოწყობილობის დაკავშირება

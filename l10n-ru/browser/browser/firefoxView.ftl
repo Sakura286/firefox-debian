@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = Просмотреть недавнюю историю по окнам и устройствам
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = Закрыть
     .aria-label = Закрыть
@@ -40,6 +45,8 @@ firefoxview-tabpickup-synctabs-primarybutton = Синхронизировать 
 firefoxview-syncedtabs-synctabs-header = Обновите настройки синхронизации
 firefoxview-syncedtabs-synctabs-description = Чтобы увидеть вкладки с других устройств, вам необходимо синхронизировать открытые вкладки.
 firefoxview-syncedtabs-synctabs-checkbox = Разрешить синхронизацию открытых вкладок
+firefoxview-syncedtabs-loading-header = Выполняется синхронизация
+firefoxview-syncedtabs-loading-description = Когда процесс завершится, вы увидите все вкладки, открытые на других устройствах. Зайдите в ближайшее время.
 firefoxview-tabpickup-fxa-admin-disabled-header = В вашей организации синхронизация отключена
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } не может синхронизировать вкладки между устройствами, потому что ваш администратор отключил синхронизацию.
 firefoxview-tabpickup-network-offline-header = Проверьте своё соединение с Интернетом
@@ -58,6 +65,7 @@ firefoxview-tabpickup-password-locked-primarybutton = Введите Основ�
 firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">Подробнее</a>
 firefoxview-tabpickup-signed-out-header = Войти, чтобы подключиться снова
 firefoxview-tabpickup-signed-out-description = Чтобы снова подключиться и получить свои вкладки, войдите в свой { -fxaccount-brand-name(case: "nominative") }.
+firefoxview-tabpickup-signed-out-description2 = Чтобы снова подключиться и получить свои вкладки, войдите в свой аккаунт.
 firefoxview-tabpickup-signed-out-primarybutton = Войти
 firefoxview-tabpickup-syncing = Подождите, пока вкладки синхронизируются. Это займёт одно мгновение.
 firefoxview-mobile-promo-header = Просматривайте вкладки со своего телефона или планшета
@@ -141,6 +149,10 @@ firefoxview-show-more = Показать больше
 firefoxview-show-less = Показать меньше
 firefoxview-sort-history-by-date-label = Сортировать по дате
 firefoxview-sort-history-by-site-label = Сортировать по сайтам
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = Переключиться на { $url }
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -201,3 +213,4 @@ firefoxview-recentlyclosed-empty-description-two = Чтобы найти бол�
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
 firefoxview-syncedtabs-device-notabs = На этом устройстве нет открытых вкладок
+firefoxview-syncedtabs-connect-another-device = Подключить другое устройство

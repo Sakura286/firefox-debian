@@ -13,7 +13,7 @@ urlbar-translations-button2 =
 # Note that here "Beta" should not be translated, as it is a reflection of the
 # un-localized BETA icon that is in the panel.
 urlbar-translations-button-intro =
-    .tooltiptext = Eipuru ñe’ẽasa ñemiguáva { -brand-shorter-name }-pe - Beta
+    .tooltiptext = Eiporu ñe’ẽasa ñemiguáva { -brand-shorter-name }-pe - Beta
 # If your language requires declining the language name, a possible solution
 # is to adapt the structure of the phrase, or use a support noun, e.g.
 # `Page translated from: { $fromLanguage }. Current target language: { $toLanguage }`
@@ -47,6 +47,8 @@ translations-panel-settings-always-translate-language =
     .label = Emoñe’ẽasameme { $language }
 translations-panel-settings-always-translate-unknown-language =
     .label = Emoñe’ẽasameme ko ñe’ẽ
+translations-panel-settings-always-offer-translation =
+    .label = Eñekuãve’ẽ emoñe’ẽasa hag̃ua
 # Text displayed for the option to never translate a given language
 # Variables:
 #   $language (string) - The localized display name of the detected language
@@ -69,7 +71,7 @@ translations-panel-translate-button-loading =
 translations-panel-translate-cancel =
     .label = Heja
 translations-panel-learn-more-link = Eikuaave
-translations-panel-intro-header = Eipuru ñe’ẽasa ñemiguáva { -brand-shorter-name }-pe
+translations-panel-intro-header = Eiporu ñe’ẽasa ñemiguáva { -brand-shorter-name }-pe
 translations-panel-intro-description = Nde rekorosãrã, umi ñemoñe’ẽasa ndohejái pe mba’e’oka. ¡Tenondeve oĩvéta ñe’ẽ pyahu ha mba’eporã!
 translations-panel-error-translating = Iñapañuãi’imi emoñe’ẽasakuévo, Eha’ãjey ag̃amieve.
 translations-panel-error-load-languages = Noñemyanyhẽkuaái ñe’ẽnguéra
@@ -124,12 +126,6 @@ translations-manage-description = Emboguejy ñe’ẽnguéra emoñe’ẽasa hag
 translations-manage-all-language = Opaite ñe’ẽ
 translations-manage-download-button = Mboguejy
 translations-manage-delete-button = Mboguete
-translations-manage-language-download-button =
-    .label = Mboguejy
-    .accesskey = D
-translations-manage-language-delete-button =
-    .label = Mboguete
-    .accesskey = e
 translations-manage-error-download = Iñapañuãi emboguejykuévo ñe’ẽnguéra marandurenda. Eha’ãjey ag̃amieve.
 translations-manage-error-delete = Iñapañuãi emboguekuévo ñe’ẽnguéra marandurenda. Eha’ãjey ag̃ave.
 translations-manage-intro = Emohenda tenda ñe’ẽ ha ñemoñe’ẽasa ehayhúvéva ha eñangereko umi ñe’ẽ emohendáva emoñe’ẽasátava ñanduti’ỹre.

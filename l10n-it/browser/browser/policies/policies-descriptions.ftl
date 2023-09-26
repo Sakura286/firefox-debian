@@ -45,6 +45,8 @@ policy-Cookies = Consenti o nega ai siti web di impostare cookie.
 # Containers in this context is referring to container tabs in Firefox.
 policy-Containers = Imposta criteri relativi alle schede contenitore.
 
+policy-DisableAccounts = Disattiva servizi che richiedono un account, sincronizzazione inclusa.
+
 policy-DisabledCiphers = Disattiva cifrature.
 
 policy-DefaultDownloadDirectory = Imposta la cartella predefinita per i download.
@@ -122,6 +124,8 @@ policy-ExtensionSettings = Gestisci tutti gli aspetti connessi all’installazio
 policy-ExtensionUpdate = Attiva o disattiva l’aggiornamento automatico delle estensioni.
 
 policy-FirefoxHome2 = Configura { -firefox-home-brand-name }.
+
+policy-FirefoxSuggest = Configura { -firefox-suggest-brand-name }.
 
 policy-GoToIntranetSiteForSingleWordEntryInAddressBar = Forza la navigazione verso pagine della Intranet invece di avviare una ricerca quando si digita una singola parola nella barra degli indirizzi.
 
@@ -216,5 +220,7 @@ policy-UseSystemPrintDialog = Stampa utilizzando la finestra di dialogo di siste
 policy-WebsiteFilter = Impedisci l’accesso a determinati siti web. Consulta la documentazione per ulteriori dettagli sul formato da utilizzare.
 
 policy-Windows10SSO = Permetti l’utilizzo di Windows single sign-on per account Microsoft, account aziendale o dell’istituto di istruzione.
+
+
 
 

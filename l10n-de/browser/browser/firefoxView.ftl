@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = Kürzliches Surfen über Fenster und Geräte hinweg ansehen
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = Schließen
     .aria-label = Schließen
@@ -40,6 +45,8 @@ firefoxview-tabpickup-synctabs-primarybutton = Offene Tabs synchronisieren
 firefoxview-syncedtabs-synctabs-header = Synchronisationseinstellungen aktualisieren
 firefoxview-syncedtabs-synctabs-description = Um Tabs von anderen Geräten zu sehen, müssen Sie Ihre offenen Tabs synchronisieren.
 firefoxview-syncedtabs-synctabs-checkbox = Synchronisierung offener Tabs erlauben
+firefoxview-syncedtabs-loading-header = Synchronisierung läuft
+firefoxview-syncedtabs-loading-description = Wenn es abgeschlossen ist, sehen Sie alle Tabs, die Sie auf anderen Geräten geöffnet haben. Schauen Sie bald wieder vorbei.
 firefoxview-tabpickup-fxa-admin-disabled-header = Ihre Organisation hat das Synchronisieren deaktiviert
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } kann Tabs nicht zwischen Geräten synchronisieren, da Ihr Administrator das Synchronisieren deaktiviert hat.
 firefoxview-tabpickup-network-offline-header = Überprüfen Sie Ihre Internetverbindung
@@ -58,6 +65,7 @@ firefoxview-tabpickup-password-locked-primarybutton = Hauptpasswort eingeben
 firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">Weitere Informationen</a>
 firefoxview-tabpickup-signed-out-header = Melden Sie sich an, um die Verbindung wiederherzustellen
 firefoxview-tabpickup-signed-out-description = Um die Verbindung wiederherzustellen und Ihre Tabs abzurufen, melden Sie sich bei Ihrem { -fxaccount-brand-name } an.
+firefoxview-tabpickup-signed-out-description2 = Um die Verbindung wiederherzustellen und Ihre Tabs abzurufen, melden Sie sich bei Ihrem Konto an.
 firefoxview-tabpickup-signed-out-primarybutton = Anmelden
 firefoxview-tabpickup-syncing = Warten Sie, während Ihre Tabs synchronisiert werden. Es wird nur einen Moment dauern.
 firefoxview-mobile-promo-header = Holen Sie sich Tabs von Ihrem Telefon oder Tablet
@@ -141,6 +149,10 @@ firefoxview-show-more = Mehr anzeigen
 firefoxview-show-less = Weniger anzeigen
 firefoxview-sort-history-by-date-label = Nach Datum sortieren
 firefoxview-sort-history-by-site-label = Nach Website sortieren
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = Zu { $url } wechseln
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -201,3 +213,4 @@ firefoxview-recentlyclosed-empty-description-two = Um Tabs von vor längerer Zei
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
 firefoxview-syncedtabs-device-notabs = Keine offenen Tabs auf diesem Gerät
+firefoxview-syncedtabs-connect-another-device = Weiteres Gerät verbinden

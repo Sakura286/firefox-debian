@@ -155,12 +155,20 @@ addon-sitepermission-host = Sydłowe prawa za { $host }
 
 extensions-warning-safe-mode = Wšě přidatki su so přez wěsty modus znjemóžnili.
 extensions-warning-check-compatibility = Přepruwowanje přidatkoweje kompatibelnosće je znjemóžnjene. Je móžno, zo maće njekompatibelne přidatki.
+extensions-warning-safe-mode2 =
+    .message = Wšě přidatki su so přez wěsty modus znjemóžnili.
+extensions-warning-check-compatibility2 =
+    .message = Přepruwowanje přidatkoweje kompatibelnosće je znjemóžnjene. Je móžno, zo maće njekompatibelne přidatki.
 extensions-warning-check-compatibility-button = Zmóžnić
     .title = Přepruwowanje přidatkoweje kompatibelnosće zmóžnić
 extensions-warning-update-security = Přepruwowanje wěstoty aktualizacije je znjemóžnjene. Je móžno, zo aktualizacije wam wohrožuja.
+extensions-warning-update-security2 =
+    .message = Přepruwowanje wěstoty aktualizacije je znjemóžnjene. Je móžno, zo aktualizacije wam wohrožuja.
 extensions-warning-update-security-button = Zmóžnić
     .title = Přepruwowanje wěstoty aktualizacije zmóžnić
 extensions-warning-imported-addons = Prošu dokónčće instalaciju rozšěrjenjow, kotrež su so do { -brand-short-name } importowali.
+extensions-warning-imported-addons2 =
+    .message = Prošu dokónčće instalaciju rozšěrjenjow, kotrež su so do { -brand-short-name } importowali.
 extensions-warning-imported-addons-button = Rozšěrjenja instalować
 
 ## Strings connected to add-on updates
@@ -226,6 +234,11 @@ shortcuts-duplicate = Dwójna tastowa skrótšenka
 # Variables:
 #   $shortcut (string) - Shortcut string for the add-on
 shortcuts-duplicate-warning-message = { $shortcut } so jako tastowa skrótšenka wjacekróć wužiwa. Dwójne tastowe skrótšenki móža njewočakowane zadźerženje zawinować.
+# String displayed when a keyboard shortcut is already assigned to more than one add-on
+# Variables:
+#   $shortcut (string) - Shortcut string for the add-on
+shortcuts-duplicate-warning-message2 =
+    .message = { $shortcut } so jako tastowa skrótšenka wjacekróć wužiwa. Dwójne tastowe skrótšenki móža njewočakowane zadźerženje zawinować.
 # String displayed when a keyboard shortcut is already used by another add-on
 # Variables:
 #   $addon (string) - Name of the add-on
@@ -250,6 +263,9 @@ header-back-button =
 discopane-intro = Rozšěrjenja a drasty su kaž nałoženja za waš wobhladowak, a škitaja hesła, sćahuja wideja, namakaja hrabnjenčka, blokuja wobćežne wabjenje, měnjeja napohlad wašeho wobhladowaka a wjele wjace. Tute małe softwarowe programy so husto wot třećich wuwiwaja. Tu je wuběr { -brand-product-name } <a data-l10n-name="learn-more-trigger">doporučenych</a> rozšěrjenjow za { -brand-product-name } za wosebitu wěstotu, wukon a funkcionalnosć.
 # Notice to make user aware that the recommendations are personalized.
 discopane-notice-recommendations = Někotre z tutych doporučenjow su personalizowane. Bazuja na rozšěrjenjach, kotrež sće instalował, profilowych nastajenjach a wužiwanskej statistice.
+# Notice to make user aware that the recommendations are personalized.
+discopane-notice-recommendations2 =
+    .message = Někotre z tutych doporučenjow su personalizowane. Bazuja na rozšěrjenjach, kotrež sće instalował, profilowych nastajenjach a wužiwanskej statistice.
 discopane-notice-learn-more = Dalše informacije
 privacy-policy = Prawidła priwatnosće
 # Refers to the author of an add-on, shown below the name of the add-on.
@@ -313,6 +329,9 @@ addon-detail-homepage-label = Startowa strona
 addon-detail-rating-label = Pohódnoćenje
 # Message for add-ons with a staged pending update.
 install-postponed-message = Tute rozšěrjenje budźe so aktualizować, hdyž so { -brand-short-name } znowa startuje.
+# Message for add-ons with a staged pending update.
+install-postponed-message2 =
+    .message = Tute rozšěrjenje budźe so aktualizować, hdyž so { -brand-short-name } znowa startuje.
 install-postponed-button = Nětko aktualizować
 # The average rating that the add-on has received.
 # Variables:
@@ -435,13 +454,27 @@ addon-page-options-button =
 # Variables:
 #   $version (string) - Application version.
 details-notification-incompatible = { $name } kompatibelny z { -brand-short-name } { $version } njeje.
+# Variables:
+#   $version (string) - Application version.
+details-notification-incompatible2 =
+    .message = { $name } kompatibelny z { -brand-short-name } { $version } njeje.
 details-notification-incompatible-link = Dalše informacije
 details-notification-unsigned-and-disabled = { $name } njeda so za wužiwanje w { -brand-short-name } wobkrućić a je so znjemóžnił.
+details-notification-unsigned-and-disabled2 =
+    .message = { $name } njeda so za wužiwanje w { -brand-short-name } wobkrućić a je so znjemóžnił.
 details-notification-unsigned-and-disabled-link = Dalše informacije
 details-notification-unsigned = { $name } njeda so za wužiwanje w { -brand-short-name } wobkrućić. Pokročujće z kedźbliwosću.
+details-notification-unsigned2 =
+    .message = { $name } njeda so za wužiwanje w { -brand-short-name } wobkrućić. Pokročujće z kedźbliwosću.
 details-notification-unsigned-link = Dalše informacije
 details-notification-blocked = { $name } je so dla problemow wěstoty abo stabilnosće znjemóžnił.
+details-notification-blocked2 =
+    .message = { $name } je so dla problemow wěstoty abo stabilnosće znjemóžnił.
 details-notification-blocked-link = Dalše informacije
 details-notification-softblocked = { $name } je za to znaty, zo problemy wěstoty abo stabilnosće zawinuje.
+details-notification-softblocked2 =
+    .message = { $name } je za to znaty, zo problemy wěstoty abo stabilnosće zawinuje.
 details-notification-softblocked-link = Dalše informacije
 details-notification-gmp-pending = { $name } budźe so bórze instalować.
+details-notification-gmp-pending2 =
+    .message = { $name } budźe so bórze instalować.

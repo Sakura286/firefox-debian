@@ -3,11 +3,17 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = שליחת חיווי ”נא לא לעקוב” לאתרים שאין ברצונך שיעקבו אחריך
+do-not-track-description2 =
+    .label = שליחת בקשה של ״נא לא לעקוב״ לאתרים
+    .accesskey = נ
 do-not-track-learn-more = מידע נוסף
 do-not-track-option-default-content-blocking-known =
     .label = רק כאשר { -brand-short-name } מוגדר לחסום רכיבי מעקב מוכרים
 do-not-track-option-always =
     .label = תמיד
+global-privacy-control-description =
+    .label = להורות לאתרים לא למכור או לשתף את הנתונים שלי
+    .accesskey = מ
 settings-page-title = הגדרות
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
@@ -962,6 +968,9 @@ addressbar-locbar-history-option =
 addressbar-locbar-bookmarks-option =
     .label = סימניות
     .accesskey = ס
+addressbar-locbar-clipboard-option =
+    .label = לוח העריכה
+    .accesskey = ל
 addressbar-locbar-openpage-option =
     .label = לשוניות פתוחות
     .accesskey = ל
@@ -1020,6 +1029,10 @@ content-blocking-all-windows-tracking-content = תוכן מעקב בכל החל�
 content-blocking-all-cross-site-cookies = כל העוגיות חוצות האתרים
 content-blocking-cryptominers = כורי מטבעות דיגיטליים
 content-blocking-fingerprinters = רכיבי זהות דיגיטלית
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices. And
+# the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-known-and-suspected-fingerprinters = רכיבי זהות דיגיטלית ידועים וחשודים
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 
@@ -1058,6 +1071,18 @@ content-blocking-cryptominers-label =
 content-blocking-fingerprinters-label =
     .label = רכיבי זהות דיגיטלית
     .accesskey = ז
+# Browser fingerprinting is a method of tracking users by the configuration and settings information (their "digital fingerprint")
+# that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
+#
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices.
+content-blocking-known-fingerprinters-label =
+    .label = רכיבי זהות דיגיטלית ידועים
+    .accesskey = ד
+# The suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-suspected-fingerprinters-label =
+    .label = רכיבי זהות דיגיטלית חשודים
+    .accesskey = ח
 
 ## Privacy Section - Tracking
 
@@ -1120,6 +1145,8 @@ permissions-addon-exceptions =
 ## Privacy Section - Data Collection
 
 collection-header = איסוף המידע של { -brand-short-name }
+collection-header2 = איסוף המידע של { -brand-short-name }
+    .searchkeywords = טלמטריה
 collection-description = אנו חותרים לספק לך זכות בחירה ולאסוף רק מה שנדרש לנו כדי לספק ולשפר את { -brand-short-name } לטובת הכלל. אנו תמיד נבקש את רשותך לפני קבלת פרטים אישיים.
 collection-privacy-notice = הצהרת פרטיות
 collection-health-report-telemetry-disabled-link = מידע נוסף

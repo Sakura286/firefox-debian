@@ -26,6 +26,7 @@ about-logging-logging-to-profiler = Logger til { -profiler-brand-name }
 about-logging-no-log-modules = Ingen
 about-logging-no-log-file = Ingen
 about-logging-logging-preset-selector-text = Forhåndsvalg for logging:
+about-logging-with-profiler-stacks-checkbox = Aktiver stack-sporing for loggmeldinger
 
 ## Logging presets
 
@@ -41,6 +42,10 @@ about-logging-preset-media-playback-label = Medieavspilling
 about-logging-preset-media-playback-description = Loggmoduler for å diagnostisere problemer med medieavspilling (ikke for problemer med videokonferanser)
 about-logging-preset-webrtc-label = WebRTC
 about-logging-preset-webrtc-description = Loggmoduler for å diagnostisere WebRTC-anrop
+about-logging-preset-webgpu-label = WebGPU
+about-logging-preset-webgpu-description = Loggmoduler for å diagnostisere WebGPU-problemer
+about-logging-preset-gfx-label = Grafikk
+about-logging-preset-gfx-description = Loggmoduler for å diagnostisere grafikkproblemer
 about-logging-preset-custom-label = Tilpasset
 about-logging-preset-custom-description = Loggmoduler valgt manuelt
 # Error handling

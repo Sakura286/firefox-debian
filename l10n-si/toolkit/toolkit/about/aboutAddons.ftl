@@ -143,9 +143,15 @@ addon-sitepermission-host = { $host } සඳහා අඩවි අවසර
 
 extensions-warning-safe-mode = ආරක්‍ෂණ ප්‍රකාරය මගින් සියළුම එක්කහු අබල කර ඇත.
 extensions-warning-check-compatibility = එක්කහු ගැළපීම පරීක්‍ෂාව අබල කර ඇත. ඔබ සතුව නොගැළපෙන එක්කහු තිබීමට හැකිය.
+extensions-warning-safe-mode2 =
+    .message = ආරක්‍ෂණ ප්‍රකාරය මගින් සියළුම එක්කහු අබල කර ඇත.
+extensions-warning-check-compatibility2 =
+    .message = එක්කහු ගැළපීම පරීක්‍ෂාව අබල කර ඇත. ඔබ සතුව නොගැළපෙන එක්කහු තිබීමට හැකිය.
 extensions-warning-check-compatibility-button = සබල කරන්න
     .title = එක්කහු ගැළපීම පරීක්‍ෂාව සබල කරන්න
 extensions-warning-update-security = එක්කහු යාවත්කාල ආරක්‍ෂණ පරීක්‍ෂාව අබල කර ඇත. යාවත්කාල මගින් බිඳ හෙළීමකට ලක් විය හැකිය.
+extensions-warning-update-security2 =
+    .message = එක්කහු යාවත්කාල ආරක්‍ෂණ පරීක්‍ෂාව අබල කර ඇත. යාවත්කාල මගින් බිඳ හෙළීමකට ලක් විය හැකිය.
 extensions-warning-update-security-button = සබල කරන්න
     .title = එක්කහු යාවත්කාල ආරක්‍ෂණ පරීක්‍ෂාව සබල කරන්න
 
@@ -222,6 +228,9 @@ header-back-button =
 discopane-intro = දිගු සහ තේමා ඔබගේ අතිරික්සුව සඳහා යෙදුම් වැනිය, ඒවා මුරපද ආරක්‍ෂා කිරීමට, දෘශ්‍යක බාගැනීමට, ගනුදෙනු සොයා ගැනීමට, කරදරකාරී දැන්වීම් අවහිර කිරීමට, ඔබගේ අතිරික්සුවේ පෙනුම වෙනස් කිරීමට සහ තවත් බොහෝ දෑ සඳහා උපකාරී වේ. මෙවැනි කුඩා මෘදුකාංග බොහෝ විට තෙවන පාර්ශ්ව විසින් සංවර්ධනය කරයි. මෙය { -brand-product-name } <a data-l10n-name="learn-more-trigger">නිර්දේශ කරන</a> ආරක්‍ෂාව, කාර්ය සාධනය සහ ක්‍රියාකාරීත්‍වයට විශේෂිත තේරීමකි.
 # Notice to make user aware that the recommendations are personalized.
 discopane-notice-recommendations = මෙම නිර්දේශවලින් ඇතැම් දෑ පුද්ගලීකරණය කර ඇත. ඒවා ඔබ ස්ථාපනය කර තිබෙන වෙනත් දිගු, පැතිකඩ අභිප්‍රේත සහ භාවිත සංඛ්‍යාලේඛන මත පදනම් වේ.
+# Notice to make user aware that the recommendations are personalized.
+discopane-notice-recommendations2 =
+    .message = මෙම නිර්දේශවලින් ඇතැම් දෑ පුද්ගලීකරණය කර ඇත. ඒවා ඔබ ස්ථාපනය කර තිබෙන වෙනත් දිගු, පැතිකඩ අභිප්‍රේත සහ භාවිත සංඛ්‍යාලේඛන මත පදනම් වේ.
 discopane-notice-learn-more = තව දැනගන්න
 privacy-policy = රහස්‍යතා ප්‍රතිපත්තිය
 # Shows the number of daily users of the add-on.
@@ -279,6 +288,9 @@ addon-detail-homepage-label = මුල් පිටුව
 addon-detail-rating-label = ඇගැයුම
 # Message for add-ons with a staged pending update.
 install-postponed-message = { -brand-short-name } නැවත ආරම්භ වන විට මෙම දිගුව යාවත්කාල වේ.
+# Message for add-ons with a staged pending update.
+install-postponed-message2 =
+    .message = { -brand-short-name } නැවත ආරම්භ වන විට මෙම දිගුව යාවත්කාල වේ.
 install-postponed-button = යාවත්කාල කරන්න
 # This string is used to show that an add-on is disabled.
 # Variables:
@@ -373,13 +385,27 @@ addon-page-options-button =
 # Variables:
 #   $version (string) - Application version.
 details-notification-incompatible = { -brand-short-name } { $version } සමඟ { $name } නොගැළපෙයි.
+# Variables:
+#   $version (string) - Application version.
+details-notification-incompatible2 =
+    .message = { -brand-short-name } { $version } සමඟ { $name } නොගැළපෙයි.
 details-notification-incompatible-link = තව තොරතුරු
 details-notification-unsigned-and-disabled = { -brand-short-name } හි භාවිතය සඳහා { $name } සත්‍යාපනය කළ නොහැකි බැවින් අබල කර ඇත.
+details-notification-unsigned-and-disabled2 =
+    .message = { -brand-short-name } හි භාවිතය සඳහා { $name } සත්‍යාපනය කළ නොහැකි බැවින් අබල කර ඇත.
 details-notification-unsigned-and-disabled-link = වැඩිදුර තොරතුරු
 details-notification-unsigned = { -brand-short-name } හි භාවිතයට { $name } සත්‍යාපනය කළ නොහැකිය. ප්‍රවේශම්ව ඉදිරියට යන්න.
+details-notification-unsigned2 =
+    .message = { -brand-short-name } හි භාවිතයට { $name } සත්‍යාපනය කළ නොහැකිය. ප්‍රවේශම්ව ඉදිරියට යන්න.
 details-notification-unsigned-link = වැඩිදුර තොරතුරු
 details-notification-blocked = ආරක්‍ෂණ හෝ ස්ථායිතා දෝෂ නිසා { $name } අබල කර ඇත.
+details-notification-blocked2 =
+    .message = ආරක්‍ෂණ හෝ ස්ථායිතා දෝෂ නිසා { $name } අබල කර ඇත.
 details-notification-blocked-link = වැඩිදුර තොරතුරු
 details-notification-softblocked = { $name } හි ආරක්‍ෂණ හෝ ස්ථායිතා දෝෂ තිබේ.
+details-notification-softblocked2 =
+    .message = { $name } හි ආරක්‍ෂණ හෝ ස්ථායිතා දෝෂ තිබේ.
 details-notification-softblocked-link = වැඩිදුර තොරතුරු
 details-notification-gmp-pending = { $name } මොහොතකින් ස්ථාපනය වනු ඇත.
+details-notification-gmp-pending2 =
+    .message = { $name } මොහොතකින් ස්ථාපනය වනු ඇත.

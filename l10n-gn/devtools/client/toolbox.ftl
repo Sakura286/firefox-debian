@@ -29,7 +29,7 @@ toolbox-meatball-menu-pseudo-locale-bidi = Emyandy ñe’ẽ “bidi”
 
 ## These labels are shown in the top-toolbar in the Browser Toolbox and Browser Console
 
-toolbox-mode-browser-toolbox-label = Ayvu kundahára rembipuru ryru
+toolbox-mode-browser-toolbox-label = Ayvu kundahára rembiporu ryru
 toolbox-mode-browser-console-label = Kundahára mba’e’okarupa ayvu
 toolbox-mode-everything-label = Tembiapoita
 toolbox-mode-everything-sub-label = (Imbegue)
@@ -40,6 +40,6 @@ toolbox-mode-parent-process-sub-label = (Ipya’e)
 toolbox-mode-parent-process-container =
     .title = Ema’ẽ umi mba’eita tapereko tuichavéva añoitére.
 toolbox-always-on-top-enabled2 = Embogue jehechamemépe
-    .title = Kóva omoñepyrũjeýta Tembipuru mboguatahárape g̃uarã
+    .title = Kóva omoñepyrũjeýta Tembiporu mboguatahárape g̃uarã
 toolbox-always-on-top-disabled2 = Emyandy jehechamemépe
-    .title = Kóva omoñepyrũjeýta Tembipuru mboguatahárape g̃uarã
+    .title = Kóva omoñepyrũjeýta Tembiporu mboguatahárape g̃uarã

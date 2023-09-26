@@ -48,6 +48,24 @@ abuse-report-messagebar-removed-sitepermission = Aguyje emondo haguére pe maran
 abuse-report-messagebar-removed-theme = Aguyje emondo haguére marandu. Emboguéma pe téma <span data-l10n-name="addon-name">{ $addon-name }</span>.
 abuse-report-messagebar-error = Oiko jejavy emondokuévo marandu <span data-l10n-name="addon-name">{ $addon-name }</span> rehegua.
 abuse-report-messagebar-error-recent-submit = Noñemondói marandu <span data-l10n-name="addon-name">{ $addon-name }</span> rehegua oñemondóma haguére ambue marandu.
+abuse-report-messagebar-aborted2 =
+    .message = Ojehejáma marandu { $addon-name } rehegua.
+abuse-report-messagebar-submitting2 =
+    .message = Emondohína marandu { $addon-name } peg̃uarã.
+abuse-report-messagebar-submitted2 =
+    .message = Aguyje emondo haguére marandu. ¿Emboguesépa { $addon-name }?
+abuse-report-messagebar-submitted-noremove2 =
+    .message = Aguyje emondo haguére marandu.
+abuse-report-messagebar-removed-extension2 =
+    .message = Aguyje emondo haguére marandu. Emboguéma pe jepysokue { $addon-name }.
+abuse-report-messagebar-removed-sitepermission2 =
+    .message = Aguyje emondo haguére pe marandu’i. Emboguéma pe jepysokue Tenda ñemoneĩ { $addon-name }.
+abuse-report-messagebar-removed-theme2 =
+    .message = Aguyje emondo haguére marandu. Emboguéma pe téma { $addon-name }.
+abuse-report-messagebar-error2 =
+    .message = Oiko jejavy emondokuévo marandu { $addon-name } rehegua.
+abuse-report-messagebar-error-recent-submit2 =
+    .message = Noñemondói marandu { $addon-name } rehegua oñemondóma haguére ambue marandu.
 
 ## Message bars actions.
 
@@ -75,7 +93,7 @@ abuse-report-deceptive-example = Techapyrã: Ñemoha’ãnga térã ta’ãnga j
 abuse-report-broken-reason-extension-v2 = Ndoikói, omopẽ ñanduti renda térã omombegue { -brand-product-name }
 abuse-report-broken-reason-sitepermission-v2 = Ndoikói, omopẽ ñanduti renda térã omombegue { -brand-product-name }
 abuse-report-broken-reason-theme-v2 = Ndoikói térã oipe’a ohechaukáva kundahára
-abuse-report-broken-example = Techapyrã: umi tembiapoite imbegue, hasy ijepuru térã ndoikói; oĩ ñanduti renda vore noñemyanyhẽi térã ojehechauka vaíva
+abuse-report-broken-example = Techapyrã: umi tembiapoite imbegue, hasy ijeporu térã ndoikói; oĩ ñanduti renda vore noñemyanyhẽi térã ojehechauka vaíva
 abuse-report-broken-suggestions-extension = Hi’ã jéve ojuhúma apañuãi. Avei omondóma marandu’i ko’árupi, emoĩporãséramo apañuãi tembiapoite rehegua eñe’ẽ jepysokue ñangarekohára ndive. <a data-l10n-name="support-link">Eike jepysokue ñanduti rendápe</a> eguereko hag̃ua ñangarekoha mba’ekuaarã eñe’ẽ hag̃ua hendive.
 abuse-report-broken-suggestions-sitepermission =
     Hi’ã jéve ojuhúma pe apañuãi. Avei omondóma marandu’i ko’árupi, emoĩporãséramo
@@ -83,7 +101,7 @@ abuse-report-broken-suggestions-sitepermission =
     <a data-l10n-name="support-link">Eike ñanduti rendápe</a> eñemomarandu hag̃ua ñangarekoharaite ndive.
 abuse-report-broken-suggestions-theme = Hi’ã jéve ojuhúma apañuãi. Avei omondóma marandu’i ko’árupi, emoĩporãséramo apañuãi tembiapoite rehegua eñe’ẽ jepysokue ñangarekohára ndive. <a data-l10n-name="support-link">Eike téma ñanduti rendápe</a> eguereko hag̃ua ñangarekoha mba’ekuaarã eñe’ẽ hag̃ua hendive.
 abuse-report-policy-reason-v2 = Tetepy iñaña, imbarete térã léigui osẽva
-abuse-report-policy-suggestions = Kuaarã: Umi apañuãi ojojoguáva apohare derécho ha marca registrada oñemomaranduva’erã ha’eño peteĩteĩva. <a data-l10n-name="report-infringement-link">Eipuru ko’ã je’epyre</a> emomarandu hag̃ua apañuãi.
+abuse-report-policy-suggestions = Kuaarã: Umi apañuãi ojojoguáva apohare derécho ha marca registrada oñemomaranduva’erã ha’eño peteĩteĩva. <a data-l10n-name="report-infringement-link">Eiporu ko’ã je’epyre</a> emomarandu hag̃ua apañuãi.
 abuse-report-unwanted-reason-v2 = Ndaipotái ha ndaikuaái mba’éichapa ajeíta chugui
-abuse-report-unwanted-example = Techapyrã: Peteĩ tembipuru’i oñemohendáva amoneĩ’ỹre
+abuse-report-unwanted-example = Techapyrã: Peteĩ tembiporu’i oñemohendáva amoneĩ’ỹre
 abuse-report-other-reason = Ambue mba’e

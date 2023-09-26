@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = Visa senaste surfning mellan fönster och enheter
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = Stäng
     .aria-label = Stäng
@@ -40,6 +45,8 @@ firefoxview-tabpickup-synctabs-primarybutton = Synkronisera öppna flikar
 firefoxview-syncedtabs-synctabs-header = Uppdatera dina synkroniseringsinställningar
 firefoxview-syncedtabs-synctabs-description = För att se flikar från andra enheter måste du synkronisera dina öppna flikar.
 firefoxview-syncedtabs-synctabs-checkbox = Tillåt öppna flikar att synkronisera
+firefoxview-syncedtabs-loading-header = Synkronisering pågår
+firefoxview-syncedtabs-loading-description = När det är klart ser du alla flikar som du har öppna på andra enheter. Kom snart tillbaka.
 firefoxview-tabpickup-fxa-admin-disabled-header = Din organisation har inaktiverat synkronisering
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } kan inte synkronisera flikar mellan enheter eftersom din administratör har inaktiverat synkronisering.
 firefoxview-tabpickup-network-offline-header = Kontrollera din internetanslutning
@@ -58,6 +65,7 @@ firefoxview-tabpickup-password-locked-primarybutton = Ange primärt lösenord
 firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">Läs mer</a>
 firefoxview-tabpickup-signed-out-header = Logga in för att återansluta
 firefoxview-tabpickup-signed-out-description = För att återansluta och hämta dina flikar, logga in på ditt { -fxaccount-brand-name }.
+firefoxview-tabpickup-signed-out-description2 = För att återansluta och hämta dina flikar, logga in på ditt konto.
 firefoxview-tabpickup-signed-out-primarybutton = Logga in
 firefoxview-tabpickup-syncing = Vi synkroniserar dina flikar, det tar bara ett ögonblick.
 firefoxview-mobile-promo-header = Öppna flikar från din telefon eller surfplatta
@@ -141,6 +149,10 @@ firefoxview-show-more = Visa mer
 firefoxview-show-less = Visa mindre
 firefoxview-sort-history-by-date-label = Sortera efter datum
 firefoxview-sort-history-by-site-label = Sortera efter webbplats
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = Växla till { $url }
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -201,3 +213,4 @@ firefoxview-recentlyclosed-empty-description-two = Visa din <a data-l10n-name="h
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
 firefoxview-syncedtabs-device-notabs = Inga flikar öppna på den här enheten
+firefoxview-syncedtabs-connect-another-device = Anslut en annan enhet

@@ -3,11 +3,17 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = Anfon neges “Dim Tracio” at wefannau nad ydych am gael eich tracio
+do-not-track-description2 =
+    .label = Anfon  cais “Peidio Tracio” i wefannau
+    .accesskey = P
 do-not-track-learn-more = Dysgu rhagor
 do-not-track-option-default-content-blocking-known =
     .label = Dim ond pan mae { -brand-short-name } wedi ei osod i rwystro tracwyr hysbys.
 do-not-track-option-always =
     .label = Bob tro
+global-privacy-control-description =
+    .label = Dweud wrth wefannau i beidio â gwerthu neu rannu fy nata
+    .accesskey = g
 settings-page-title = Gosodiadau
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
@@ -985,6 +991,9 @@ addressbar-locbar-history-option =
 addressbar-locbar-bookmarks-option =
     .label = Nodau Tudalen
     .accesskey = N
+addressbar-locbar-clipboard-option =
+    .label = Clipfwrdd
+    .accesskey = C
 addressbar-locbar-openpage-option =
     .label = Tabiau ar agor
     .accesskey = T
@@ -1043,6 +1052,10 @@ content-blocking-all-windows-tracking-content = Tracio cynnwys ym mhob ffenestr
 content-blocking-all-cross-site-cookies = Pob cwci traws-gwefan
 content-blocking-cryptominers = Cryptogloddwyr
 content-blocking-fingerprinters = Bysbrintwyr
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices. And
+# the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-known-and-suspected-fingerprinters = Bysbrintwyr hysbys ac amheus
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 
@@ -1081,6 +1094,18 @@ content-blocking-cryptominers-label =
 content-blocking-fingerprinters-label =
     .label = Bysbrintwyr
     .accesskey = B
+# Browser fingerprinting is a method of tracking users by the configuration and settings information (their "digital fingerprint")
+# that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
+#
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices.
+content-blocking-known-fingerprinters-label =
+    .label = Bysbrintwyr hysbys
+    .accesskey = B
+# The suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-suspected-fingerprinters-label =
+    .label = Bysbrintwyr o dan amheuaeth
+    .accesskey = a
 
 ## Privacy Section - Tracking
 
@@ -1143,6 +1168,8 @@ permissions-addon-exceptions =
 ## Privacy Section - Data Collection
 
 collection-header = Casglu Data a'r Defnydd o { -brand-short-name }
+collection-header2 = Casglu Data { -brand-short-name } a'i Ddefnydd
+    .searchkeywords = telemetreg
 collection-description = Rydym yn ceisio darparu dewisiadau i chi a chasglu dim ond beth sydd ei angen arnom i ddarparu a gwella { -brand-short-name } ar gyfer pawb. Rydym yn gofyn caniatâd bob tro cyn derbyn manylion personol.
 collection-privacy-notice = Hysbysiad Preifatrwydd
 collection-health-report-telemetry-disabled = Nid ydych bellach yn caniatáu i { -vendor-short-name } ddal data technegol a rhyngweithiol. Bydd holl ddata'r gorffennol yn cael ei ddileu cyn pen 30 diwrnod.

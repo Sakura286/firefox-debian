@@ -3,11 +3,17 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = Říci webovým stránkám pomocí signálu Do Not Track, že nechcete být sledováni
+do-not-track-description2 =
+    .label = Posílat stránkám žádost Do Not Track
+    .accesskey = D
 do-not-track-learn-more = Zjistit více
 do-not-track-option-default-content-blocking-known =
     .label = Jen pokud je zapnuto blokování nalezených sledovacích prvků
 do-not-track-option-always =
     .label = Vždy
+global-privacy-control-description =
+    .label = Říkat stránkám, aby neprodávaly a nesdílely vaše data
+    .accesskey = s
 settings-page-title = Nastavení
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
@@ -1089,6 +1095,9 @@ addressbar-locbar-history-option =
 addressbar-locbar-bookmarks-option =
     .label = Záložky
     .accesskey = Z
+addressbar-locbar-clipboard-option =
+    .label = Schránka
+    .accesskey = S
 addressbar-locbar-openpage-option =
     .label = Otevřené panely
     .accesskey = O
@@ -1147,6 +1156,10 @@ content-blocking-all-windows-tracking-content = Sledující obsah blokován ve v
 content-blocking-all-cross-site-cookies = Všechny cross-site cookies
 content-blocking-cryptominers = Těžba kryptoměn
 content-blocking-fingerprinters = Vytváření otisku prohlížeče
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices. And
+# the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-known-and-suspected-fingerprinters = Známé a podezřelé vytváření otisku prohlížeče
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 
@@ -1185,6 +1198,18 @@ content-blocking-cryptominers-label =
 content-blocking-fingerprinters-label =
     .label = Vytváření otisku prohlížeče
     .accesskey = s
+# Browser fingerprinting is a method of tracking users by the configuration and settings information (their "digital fingerprint")
+# that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
+#
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices.
+content-blocking-known-fingerprinters-label =
+    .label = Známé vytváření otisků prohlížeče
+    .accesskey = Z
+# The suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-suspected-fingerprinters-label =
+    .label = Podezřelé vytváření otisku prohlížeče
+    .accesskey = P
 
 ## Privacy Section - Tracking
 

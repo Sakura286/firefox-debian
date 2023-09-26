@@ -24,6 +24,7 @@ about-webrtc-aec-logging-off-state-label = AEC haipy moñepyrũ
 about-webrtc-aec-logging-on-state-label = AEC haipy jejoko
 about-webrtc-aec-logging-on-state-msg = Haipy AEC japyhypyre (eñe’ẽ pe tapicha ohenóiva sapy’aitemi ndive ha upéi opytáma pe japyhypyre)
 about-webrtc-aec-logging-toggled-on-state-msg = Haipy AEC japyhypyre (eñe’ẽ pe tapicha ohenóiva sapy’aitemi ndive ha upéi opytáma pe japyhypyre)
+about-webrtc-aec-logging-unavailable-sandbox = Tekotevẽ pe ambuepy MOZ_DISABLE_CONTENT_SANDBOX=1 jerére emba’ereraha hag̃ua AEC mboheraguapy. Emboheko ko ambuepy eikumby añetérõ apañuãikuaa añoite.
 # Variables:
 #  $path (String) - The path to which the aec log file is saved.
 about-webrtc-aec-logging-toggled-off-state-msg = Marandurenda haipy japyhypyréva ikatu ejuhu amo: { $path }
@@ -192,7 +193,7 @@ about-webrtc-configuration-element-provided = Me’ẽha
 # been provided
 about-webrtc-configuration-element-not-provided = Me’ẽ’ỹva
 # The options set by the user in about:config that could impact a WebRTC call
-about-webrtc-custom-webrtc-configuration-heading = WebRTC oguerohoryvéva puruhára moĩmbyre
+about-webrtc-custom-webrtc-configuration-heading = WebRTC oguerohoryvéva poruhára moĩmbyre
 # Section header for estimated bandwidths of WebRTC media flows
 about-webrtc-bandwidth-stats-heading = Ancho de banda jekuaa’ỹva
 # The ID of the MediaStreamTrack
@@ -228,8 +229,6 @@ about-webrtc-aec-logging-off-state-msg = marandurenda haipy japyhypyréva ikatu 
 # Variables:
 #  $path (String) - The path to which the file is saved.
 about-webrtc-save-page-complete-msg = Kuatiarogue ñeñongatuha: { $path }
-about-webrtc-debug-mode-toggled-off-state-msg = Tapykueho jehaipy ikatu ejuhu amo: { $path }
-about-webrtc-debug-mode-toggled-on-state-msg = Mopotĩha hendýva reko, haipy jehapykueho ápe: { $path }
 # This is the total number of frames encoded or decoded over an RTP stream.
 # Variables:
 #  $frames (Number) - The number of frames encoded or decoded.
@@ -302,6 +301,9 @@ about-webrtc-sdp-set-timestamp = Aravochaukaha { NUMBER($timestamp, useGrouping:
 about-webrtc-show-msg-sdp = Ehechauka SDP
 about-webrtc-hide-msg-sdp = Eñomi SDP
 
+##
+
+
 ## These are displayed on the button that shows or hides the Media Context information disclosure.
 ## The Media Context is the set of preferences and detected capabilities that informs
 ## the negotiated CODEC settings.
@@ -309,9 +311,6 @@ about-webrtc-hide-msg-sdp = Eñomi SDP
 about-webrtc-media-context-show-msg = Ehechauka momaranduhára rehegua
 about-webrtc-media-context-hide-msg = Eñomi momaranduhára rehegua
 about-webrtc-media-context-heading = Momaranduhára rehegua
-
-##
-
 
 ##
 

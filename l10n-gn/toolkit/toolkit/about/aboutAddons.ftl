@@ -58,7 +58,7 @@ detail-update-manual =
     .label = Mongepyre
     .tooltiptext = Aníke emohenda ñembohekopyahu ijeheguíva
 # Used as a description for the option to allow or block an add-on in private windows.
-detail-private-browsing-label = Eipuru ovetã ñemíme
+detail-private-browsing-label = Eiporu ovetã ñemíme
 # Some add-ons may elect to not run in private windows by setting incognito: not_allowed in the manifest.  This
 # cannot be overridden by the user.
 detail-private-disallowed-label = Noñemoneĩri ovetã ñemíme
@@ -137,9 +137,9 @@ addon-category-dictionary-title =
 addon-category-locale = Ñe’ẽita
 addon-category-locale-title =
     .title = Ñe’ẽita
-addon-category-available-updates = Ñembohekopyahu eipurukuaáva
+addon-category-available-updates = Ñembohekopyahu eiporukuaáva
 addon-category-available-updates-title =
-    .title = Ñembohekopyahu eipurukuaáva
+    .title = Ñembohekopyahu eiporukuaáva
 addon-category-recent-updates = Ñembohekopyahu ramovéva
 addon-category-recent-updates-title =
     .title = Ñembohekopyahu ramovéva
@@ -155,11 +155,20 @@ addon-sitepermission-host = Tenda ñemoneĩ { $host } peg̃uarã
 
 extensions-warning-safe-mode = Opaite moĩmbaha oñemongepáma teko jerovia rupi.
 extensions-warning-check-compatibility = Ojueheguáva jehechajey moĩmbaha reheguáva oñemongéma. Ikatu oguereko heta juehegua’ỹva.
+extensions-warning-safe-mode2 =
+    .message = Opaite moĩmbaha oñemongepáma teko jerovia rupi.
+extensions-warning-check-compatibility2 =
+    .message = Ojueheguáva jehechajey moĩmbaha reheguáva oñemongéma. Ikatu oguereko heta juehegua’ỹva.
 extensions-warning-check-compatibility-button = Myandy
     .title = Ojueheguáva jehechajey moĩmbaha reheguáva myandy.
 extensions-warning-update-security = Tekorosãrã jehechajey moĩmbaha rehegua oñemongéma. Ikatu ehecha nde rekorosãrã oñembyaikuaáva embohekopyahu aja.
+extensions-warning-update-security2 =
+    .message = Tekorosãrã jehechajey moĩmbaha rehegua oñemongéma. Ikatu ehecha nde rekorosãrã oñembyaikuaáva embohekopyahu aja.
 extensions-warning-update-security-button = Myandy
     .title = Emyandy jehechajey moĩmbaha rekorosãrã reheguáva
+extensions-warning-imported-addons = Emohu’ã jepysokue guerupyre ñemohenda { -brand-short-name } peve
+extensions-warning-imported-addons2 =
+    .message = Emohu’ã jepysokue guerupyre ñemohenda { -brand-short-name } peve
 extensions-warning-imported-addons-button = Emohenda Jepysokue
 
 ## Strings connected to add-on updates
@@ -191,7 +200,7 @@ addon-updates-reset-updates-to-manual = Emboheko opaite moĩmbaha oñembohekopya
 addon-updates-updating = Moĩmbaha hekopyahuhína
 addon-updates-installed = Oñembohekopyahúma nemoĩmbaha.
 addon-updates-none-found = Ndojejuhúi ñembohekopyahu
-addon-updates-manual-updates-found = Ehecha ñembohekopyahu eipurukuaáva
+addon-updates-manual-updates-found = Ehecha ñembohekopyahu eiporukuaáva
 
 ## Add-on install/debug strings for page options menu
 
@@ -211,7 +220,7 @@ shortcuts-no-addons = Ndoguerekói jepysokue ijurujáva.
 shortcuts-no-commands = Ko’ã jepysokue ndoguerekói jeike pya’eha:
 shortcuts-input =
     .placeholder = Ehai mbopya’eha
-shortcuts-browserAction2 = Emyandy votõ tembipuru renda
+shortcuts-browserAction2 = Emyandy votõ tembiporu renda
 shortcuts-pageAction = Emyandy kuatiarogue ñemongu’e
 shortcuts-sidebarAction = Embojopyru tenda yke
 shortcuts-modifier-mac = Emoinge Ctrl, Alt o ⌘
@@ -225,6 +234,11 @@ shortcuts-duplicate = Jeike pya’eha imokõiva
 # Variables:
 #   $shortcut (string) - Shortcut string for the add-on
 shortcuts-duplicate-warning-message = Pe { $shortcut } ojepuruhína mbopya’eháramo heta jey. Pe jeike pya’eha ikõiva ikatu ojapo mba’e eha’arõ’ỹva.
+# String displayed when a keyboard shortcut is already assigned to more than one add-on
+# Variables:
+#   $shortcut (string) - Shortcut string for the add-on
+shortcuts-duplicate-warning-message2 =
+    .message = Pe { $shortcut } ojeporuhína mbopya’eháramo heta jey. Pe jeike pya’eha ikõiva ikatu ojapo mba’e eha’arõ’ỹva.
 # String displayed when a keyboard shortcut is already used by another add-on
 # Variables:
 #   $addon (string) - Name of the add-on
@@ -244,9 +258,12 @@ header-back-button =
 
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
-discopane-intro = Umi jepysokue ha téma ha’e tembipuru’i kundahápe g̃uarã ha omo’ã ñe’ẽñemi, ta’ãngamýi ñemboguejy, joguarã jejuhu, maranduñemurã jejoko, kundahára rova ñemoambue ha hetave mba’e. Mbohapyhaguáva hetave jey umi omoheñóiva software. Rome’ẽ jeporavorã { -brand-product-name } <a data-l10n-name="learn-more-trigger">je’eporãpy</a> tekorosãme, apopyre ha tembiaporape ijojaha’ỹva.
+discopane-intro = Umi jepysokue ha téma ha’e tembiporu’i kundahápe g̃uarã ha omo’ã ñe’ẽñemi, ta’ãngamýi ñemboguejy, joguarã jejuhu, maranduñemurã jejoko, kundahára rova ñemoambue ha hetave mba’e. Mbohapyhaguáva hetave jey umi omoheñóiva software. Rome’ẽ jeporavorã { -brand-product-name } <a data-l10n-name="learn-more-trigger">je’eporãpy</a> tekorosãme, apopyre ha tembiaporape ijojaha’ỹva.
 # Notice to make user aware that the recommendations are personalized.
-discopane-notice-recommendations = Heta ko’ã ñe’ẽporã ha’e ñemomba’epyre. Ojehecha ambue jepysokue ñemohendapyre, ne mba’ete erohoryvéva ha ijepurukue.
+discopane-notice-recommendations = Heta ko’ã ñe’ẽporã ha’e ñemomba’epyre. Ojehecha ambue jepysokue ñemohendapyre, ne mba’ete erohoryvéva ha ijeporukue.
+# Notice to make user aware that the recommendations are personalized.
+discopane-notice-recommendations2 =
+    .message = Heta ko’ã ñe’ẽporã ha’e ñemomba’epyre. Ojehecha ambue jepysokue ñemohendapyre, ne mba’ete erohoryvéva ha ijeporukue.
 discopane-notice-learn-more = Kuaave
 privacy-policy = Temiñemi purureko
 # Refers to the author of an add-on, shown below the name of the add-on.
@@ -256,7 +273,7 @@ created-by-author = <a data-l10n-name="author">{ $author }</a> rupi
 # Shows the number of daily users of the add-on.
 # Variables:
 #   $dailyUsers (number) - The number of daily users.
-user-count = Puruhára: { $dailyUsers }
+user-count = Poruhára: { $dailyUsers }
 install-extension-button = Embojuaju { -brand-product-name }
 install-theme-button = Emohenda téma
 # The label of the button that appears after installing an add-on. Upon click,
@@ -310,6 +327,9 @@ addon-detail-homepage-label = Kuatiarogue ñepyrũha
 addon-detail-rating-label = Jeporavopy
 # Message for add-ons with a staged pending update.
 install-postponed-message = Ko jepysokue hekopyahúta emoñepyrũjeývo { -brand-short-name }.
+# Message for add-ons with a staged pending update.
+install-postponed-message2 =
+    .message = Ko jepysokue hekopyahúta emoñepyrũjeývo { -brand-short-name }.
 install-postponed-button = Embohekopyahu ko’ág̃a
 # The average rating that the add-on has received.
 # Variables:
@@ -363,6 +383,8 @@ addon-detail-group-label-private-browsing =
 
 # Used as a description for the option to allow or block an add-on on quarantined domains.
 addon-detail-quarantined-domains-label = Emongu’e tenda jejokopyrépe
+# Used as help text part of the quarantined domains UI controls row.
+addon-detail-quarantined-domains-help = Oñemoneĩ vove, pe jepysokue oikekuaáta tenda { -vendor-short-name } omochi’ĩpyrévape. Emoneĩ ejeroviáramo ko jepysokue añoite.
 # Used as label and tooltip text on the radio inputs associated to the quarantined domains UI controls.
 addon-detail-quarantined-domains-allow = Moneĩ
 addon-detail-quarantined-domains-disallow = Ani emoneĩ
@@ -387,7 +409,7 @@ addon-badge-verified2 =
 
 ##
 
-available-updates-heading = Ñembohekopyahu eipurukuaáva
+available-updates-heading = Ñembohekopyahu eiporukuaáva
 recent-updates-heading = Mohekopyahu ramoveguáva
 release-notes-loading = Henyhẽhína…
 release-notes-error = Rombyasy, hákatu oiko jejavy henyhẽnguévo jehaipy rehegua.
@@ -419,7 +441,7 @@ default-heading-search-label = Ehekave moĩmbaha
 addons-heading-search-input =
     .placeholder = Eheka addons.mozilla.org
 addon-page-options-button =
-    .title = Tembipuru opaite moimbahápe g̃uarã
+    .title = Tembiporu opaite moimbahápe g̃uarã
 
 ## Detail notifications
 ## Variables:
@@ -428,13 +450,27 @@ addon-page-options-button =
 # Variables:
 #   $version (string) - Application version.
 details-notification-incompatible = { $name } ndojokupytýi { -brand-short-name } { $version } ndive.
+# Variables:
+#   $version (string) - Application version.
+details-notification-incompatible2 =
+    .message = { $name } ndojokupytýi { -brand-short-name } { $version } ndive.
 details-notification-incompatible-link = Eñemomaranduve
 details-notification-unsigned-and-disabled = { $name } ndaikatúi ojehechajey ojepuru hag̃ua { -brand-short-name }-pe ha oñemongéma.
+details-notification-unsigned-and-disabled2 =
+    .message = { $name } ndaikatúi ojehechajey ojepuru hag̃ua { -brand-short-name }-pe ha oñemongéma.
 details-notification-unsigned-and-disabled-link = Maranduve
 details-notification-unsigned = { $name } ndaikatúi ojehechajey ojepuru hag̃ua { -brand-short-name }-pe. Ejesareko porãke hese.
+details-notification-unsigned2 =
+    .message = { $name } ndaikatúi ojehechajey ojepuru hag̃ua { -brand-short-name }-pe. Ejesareko porãke hese.
 details-notification-unsigned-link = Maranduve
 details-notification-blocked = { $name } oñemongéma oguereko rupi apañuãi tekorosãrã térã tekopytápe.
+details-notification-blocked2 =
+    .message = { $name } oñemongéma oguereko rupi apañuãi tekorosãrã térã tekopytápe.
 details-notification-blocked-link = Maranduve
 details-notification-softblocked = Ojeikuaa { $name } omoapañuãiha tekorosã térã tekoporã.
+details-notification-softblocked2 =
+    .message = Ojeikuaa { $name } omoapañuãiha tekorosã térã tekoporã.
 details-notification-softblocked-link = Maranduve
 details-notification-gmp-pending = { $name } oñemohendáta sapy’aitépe.
+details-notification-gmp-pending2 =
+    .message = { $name } oñemohendáta sapy’aitépe.

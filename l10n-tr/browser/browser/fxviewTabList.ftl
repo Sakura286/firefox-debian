@@ -17,7 +17,7 @@ fxviewtabrow-tabs-list-tab =
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 fxviewtabrow-dismiss-tab-button =
-    .title = { $tabTitle } sekmesini kapat
+    .title = { $tabTitle } sekmesini kaldır
 # Used instead of the localized relative time when a timestamp is within a minute or so of now
 fxviewtabrow-just-now-timestamp = Az önce
 
@@ -39,6 +39,8 @@ fxviewtabrow-save-to-pocket = { -pocket-brand-name }’a kaydet
     .accesskey = o
 fxviewtabrow-copy-link = Bağlantıyı kopyala
     .accesskey = B
+fxviewtabrow-close-tab = Sekmeyi kapat
+    .accesskey = S
 # Variables:
 #   $tabTitle (string) - Title of the tab to which the context menu is associated
 fxviewtabrow-options-menu-button =

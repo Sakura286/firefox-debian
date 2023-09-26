@@ -3,11 +3,17 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = Emondo ñanduti rendápe kuaaharã “Jehapykueho’ỹ” ipota’ỹva ojehapykueho
+do-not-track-description2 =
+    .label = Emondo ñanduti rendápe mba’ejeure “Jehapykueho’ỹ”
+    .accesskey = d
 do-not-track-learn-more = Kuaave
 do-not-track-option-default-content-blocking-known =
     .label = { -brand-short-name } oñemboheko jave ojoko hag̃ua tapykuehohápe añoite
 do-not-track-option-always =
     .label = Katui
+global-privacy-control-description =
+    .label = Ejerure ñanduti rendápe ani ovende ha omoherakuã che mba’ekuaarã
+    .accesskey = s
 settings-page-title = Ñemboheko
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
@@ -127,7 +133,7 @@ preferences-data-migration-button =
     .accesskey = m
 tabs-group-header = Tendayke
 ctrl-tab-recently-used-order =
-    .label = Ctrl+Tab cycles tendayke rupive eipuru ramovévape
+    .label = Ctrl+Tab cycles tendayke rupive eiporu ramovévape
     .accesskey = T
 open-new-link-as-tabs =
     .label = Eike tendayke joajuhápe ovetã pyahu rendaguépe
@@ -193,16 +199,16 @@ containers-remove-cancel-button = Aníke eipe’a ko guerekoha
 
 language-and-appearance-header = Ñe’ẽ ha Mba’ejeguarã
 preferences-web-appearance-header = Mba’éicha ojehecha ñanduti renda
-preferences-web-appearance-description = Heta ñanduti renda omohenda isa’y jepurukuaa umi ojeguerohoryvévaicha. Eiporavo sa’y jepurukuaa reipotáva umi tendápe g̃uarã.
+preferences-web-appearance-description = Heta ñanduti renda omohenda isa’y jeporukuaa umi ojeguerohoryvévaicha. Eiporavo sa’y jeporukuaa reipotáva umi tendápe g̃uarã.
 preferences-web-appearance-choice-auto = ijeheguietéva
 preferences-web-appearance-choice-light = Tesakã
 preferences-web-appearance-choice-dark = Ypytũ
 preferences-web-appearance-choice-tooltip-auto =
     .title = Iñambue ijehegui pe ñanduti renda rugua ha hetepy oĩháicha apopyvusu ñemboheko ha { -brand-short-name } téma.
 preferences-web-appearance-choice-tooltip-light =
-    .title = Eipuru jehecharã sakã tugua ha tetepy ñanduti renda pegua.
+    .title = Eiporu jehecharã sakã tugua ha tetepy ñanduti renda pegua.
 preferences-web-appearance-choice-tooltip-dark =
-    .title = Eipuru jehecharã pytũva tugua ha tetepy ñanduti renda pegua.
+    .title = Eiporu jehecharã pytũva tugua ha tetepy ñanduti renda pegua.
 preferences-web-appearance-choice-input-auto =
     .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
@@ -263,14 +269,14 @@ translate-exceptions =
 # Variables:
 #    $localeName (string) - Localized name of the locale to be used.
 use-system-locale =
-    .label = Eipuru ñemboheko nde apopyvusu oku’éva pegua “{ $localeName }” emonandi hag̃ua ára, aravo, papapy ha ha’ãha.
+    .label = Eiporu ñemboheko nde apopyvusu oku’éva pegua “{ $localeName }” emonandi hag̃ua ára, aravo, papapy ha ha’ãha.
 check-user-spelling =
     .label = Haingatu jehaikuévo jehechajey
     .accesskey = t
 
 ## General Section - Files and Applications
 
-files-and-applications-title = Marandurenda ha Tembipuru’i
+files-and-applications-title = Marandurenda ha Tembiporu’i
 download-header = Ñemboguejy
 download-save-where = Marandurenda ñongatu ko’ápe
     .accesskey = v
@@ -288,10 +294,10 @@ download-choose-folder =
 download-always-ask-where =
     .label = Eporandumeméke chéve moõpa añongatúta marandurenda
     .accesskey = A
-applications-header = Tembipuru’i
-applications-description = Eiporavo { -brand-short-name } eipuru marandurenda ñemboguejy ñanduti guive térã umi tembipuru’i eipurúva eikundaha aja.
+applications-header = Tembiporu’i
+applications-description = Eiporavo { -brand-short-name } eiporu marandurenda ñemboguejy ñanduti guive térã umi tembiporu’i eipurúva eikundaha aja.
 applications-filter =
-    .placeholder = Eheka marandurenda peteĩchagua térã tembipuru’i
+    .placeholder = Eheka marandurenda peteĩchagua térã tembiporu’i
 applications-type-column =
     .label = Peteĩchagua tetepy
     .accesskey = T
@@ -306,7 +312,7 @@ applications-action-save =
 # Variables:
 #   $app-name (String) - Name of an application (e.g Adobe Acrobat)
 applications-use-app =
-    .label = { $app-name } jepuru
+    .label = { $app-name } jeporu
 # Variables:
 #   $app-name (String) - Name of an application (e.g Adobe Acrobat)
 applications-use-app-default =
@@ -314,15 +320,15 @@ applications-use-app-default =
 applications-use-os-default =
     .label =
         { PLATFORM() ->
-            [macos] Eipuru tembipuru’i macOS ijypykuéva
-            [windows] Eipuru tembipuru’i Windows ijypykuéva
-           *[other] Eipuru tembipuru’i apopyvusugua ijypykuéva
+            [macos] Eiporu tembiporu’i macOS ijypykuéva
+            [windows] Eiporu tembiporu’i Windows ijypykuéva
+           *[other] Eiporu tembiporu’i apopyvusugua ijypykuéva
         }
 applications-use-other =
-    .label = Ambuéva jepuru…
-applications-select-helper = Eiporavo tembipuru’i pytyvõrãva
+    .label = Ambuéva jeporu…
+applications-select-helper = Eiporavo tembiporu’i pytyvõrãva
 applications-manage-app =
-    .label = Tembipuru’i mba’emimi…
+    .label = Tembiporu’i mba’emimi…
 applications-always-ask =
     .label = Porandu tapia
 # Variables:
@@ -336,7 +342,7 @@ applications-file-ending-with-type = { applications-file-ending } ({ $type })
 # Variables:
 #   $plugin-name (string) - Name of a plugin (e.g Adobe Flash)
 applications-use-plugin-in =
-    .label = { $plugin-name } jepuru ({ -brand-short-name }-pe)
+    .label = { $plugin-name } jeporu ({ -brand-short-name }-pe)
 applications-open-inapp =
     .label = Ijurujáva { -brand-short-name }-pe
 
@@ -398,7 +404,7 @@ update-application-background-enabled =
     .accesskey = W
 update-application-warning-cross-user-setting = Ko ñemboheko ojogueraháta opaite Windows mba’ete ndive ha umi teratee { -brand-short-name } rehegua oipurúvo ko { -brand-short-name } ñemohenda.
 update-application-use-service =
-    .label = Eipuru peteĩ mba’epytyvõrã mokõiha pegua remboguejy hag̃ua tekopyahu
+    .label = Eiporu peteĩ mba’epytyvõrã mokõiha pegua remboguejy hag̃ua tekopyahu
     .accesskey = b
 update-application-suppress-prompts =
     .label = Ehechauka’ive marandu’i ñembohekopyahu rehegua
@@ -409,7 +415,7 @@ update-setting-write-failure-title2 = Ojavy eñongatúvo mbohekopyahu ñemboheko
 # The newlines between the main text and the line containing the path is
 # intentional so the path is easier to identify.
 update-setting-write-failure-message2 =
-    { -brand-short-name } ojuhu jejavy ha noñongatúi ko moambue. Ehecháke ko ñembohekopyahu moĩporã oikotevẽha ñemoneĩ ehai hag̃ua marandurenda oĩmava ko’ág̃a guive. Nde térã ñangarekoha apopyvusu pegua omoĩporãkuaa jejavy eme’ẽvo Puruhára atýpe oñangarekóvo marandurendáre.
+    { -brand-short-name } ojuhu jejavy ha noñongatúi ko moambue. Ehecháke ko ñembohekopyahu moĩporã oikotevẽha ñemoneĩ ehai hag̃ua marandurenda oĩmava ko’ág̃a guive. Nde térã ñangarekoha apopyvusu pegua omoĩporãkuaa jejavy eme’ẽvo Poruhára atýpe oñangarekóvo marandurendáre.
     
     Ndaikatúi ojehai marandurendápe: { $path }
 update-in-progress-title = Oñembohekopyahuhína
@@ -423,12 +429,12 @@ update-in-progress-cancel-button = &Ku’ejey
 
 performance-title = Mba’eaporã
 performance-use-recommended-settings-checkbox =
-    .label = Eipuru ñemboheko tembiapokue oje’epyréva
+    .label = Eiporu ñemboheko tembiapokue oje’epyréva
     .accesskey = U
 performance-use-recommended-settings-desc = Ko’ã ñemoĩporã oñombojuehe hardware ha ne mohendaha apopyvusu rembiapo rehe.
 performance-settings-learn-more = Kuaave
 performance-allow-hw-accel =
-    .label = Hardware mbopya’eha oĩmba vove jepuru
+    .label = Hardware mbopya’eha oĩmba vove jeporu
     .accesskey = r
 performance-limit-content-process-option = Tetepy ha tembe’y mba’eapo
     .accesskey = l
@@ -443,10 +449,10 @@ performance-default-content-process-count =
 
 browsing-title = Kundaha
 browsing-use-autoscroll =
-    .label = Oku’éva ijehegui jepuru
+    .label = Oku’éva ijehegui jeporu
     .accesskey = a
 browsing-use-smooth-scrolling =
-    .label = Oku’éva mbeguemi jepuru
+    .label = Oku’éva mbeguemi jeporu
     .accesskey = m
 browsing-gtk-use-non-overlay-scrollbars =
     .label = Ehechauka meme ñemongu’eha renda
@@ -455,10 +461,10 @@ browsing-use-onscreen-keyboard =
     .label = Ehechauka peteĩ tairenda jepokokuaáva oñeikotevẽ jave
     .accesskey = k
 browsing-use-cursor-navigation =
-    .label = Eipuru tapia tairenda hu’ykuéra aikundaha kuatiaroguépe
+    .label = Eiporu tapia tairenda hu’ykuéra aikundaha kuatiaroguépe
     .accesskey = k
 browsing-use-full-keyboard-navigation =
-    .label = Eipuru jetavulaha emongu’e hag̃ua mba’e myanyhẽha ha juajuha pa’ũme
+    .label = Eiporu jetavulaha emongu’e hag̃ua mba’e myanyhẽha ha juajuha pa’ũme
     .accesskey = t
 browsing-search-on-start-typing =
     .label = Eheka moñe’ẽrã ehaikuévo
@@ -495,7 +501,7 @@ home-new-windows-tabs-description2 = Eiporavo ehecháva eikévo ne kuatiarogue i
 
 ## Home Section - Home Page Customization
 
-home-homepage-mode-label = Togue moñepyrû ha ovetâ pyahu
+home-homepage-mode-label = Togue moñepyrũ ha ovetã pyahu
 home-newtabs-mode-label = tendayke pyahu
 home-restore-defaults =
     .label = mbopyahujey techa mboyvegua
@@ -515,8 +521,8 @@ home-homepage-custom-url =
 use-current-pages =
     .label =
         { $tabCount ->
-            [1] Kuatiarogue Ag̃agua jepuru
-           *[other] Kuatiarogue ag̃agua jepuru
+            [1] Kuatiarogue Ag̃agua jeporu
+           *[other] Kuatiarogue ag̃agua jeporu
         }
     .accesskey = C
 choose-bookmark =
@@ -580,14 +586,14 @@ home-prefs-sections-rows-option =
 
 search-bar-header = Jeheka Renda
 search-bar-hidden =
-    .label = Eipuru kundaharape renda oñeikundaha ha ojeheka hag̃ua
+    .label = Eiporu kundaharape renda oñeikundaha ha ojeheka hag̃ua
 search-bar-shown =
-    .label = Toñembojoaju jeheka renda tembipuru rendápe
+    .label = Toñembojoaju jeheka renda tembiporu rendápe
 search-engine-default-header = Hekaha ypykuéva
 search-engine-default-desc-2 = Kóva nde jeheka mongu’eha ypyguáva kundaharape renda ha jehekeha rendápe.
 search-engine-default-private-desc-2 = Emoĩ jeheka mongu’eha ypyguáramo ovetã ñemíme g̃uarã
 search-separate-default-engine =
-    .label = Eipuru ko jehekaha mongu’eha ovetã ñemíme.
+    .label = Eiporu ko jehekaha mongu’eha ovetã ñemíme.
     .accesskey = U
 search-suggestions-header = Ñe’ẽporã jehekarã
 search-suggestions-desc = Eiporavo mba’éichapa osẽta ñe’ẽporã jehekaha mongu’eha.
@@ -669,7 +675,7 @@ sync-signedout-account-signin3 =
 #
 # They can be moved within the sentence as needed to adapt
 # to your language, but should not be changed or translated.
-sync-mobile-promo = Emboguejy Aguaratata kóvape g̃uarã:<img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> térã <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a> embojuehe hag̃ua nemba’e’oka oku’éva rehe.
+sync-mobile-promo = Emboguejy Firefox kóvape g̃uarã:<img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> térã <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a> embojuehe hag̃ua nemba’e’oka oku’éva rehe.
 
 ## Firefox account - Signed in
 
@@ -754,7 +760,7 @@ sync-engine-tabs =
     .accesskey = T
 sync-engine-logins-passwords =
     .label = Tembiapo ñepyrũ ha ñe’ẽñemi
-    .tooltiptext = Puruhára réra ha ñe’ẽñemi ñongatupyre
+    .tooltiptext = Poruhára réra ha ñe’ẽñemi ñongatupyre
     .accesskey = L
 sync-engine-addresses =
     .label = Kundaharape
@@ -831,7 +837,7 @@ forms-saved-logins =
     .label = Emoñepyrũ tembiapo ñongatupyre…
     .accesskey = L
 forms-primary-pw-use =
-    .label = Eipuru ñe’ẽñemi ñepyrũgua
+    .label = Eiporu ñe’ẽñemi ñepyrũgua
     .accesskey = U
 forms-primary-pw-learn-more-link = Eikuaave
 # This string uses the former name of the Primary Password feature
@@ -886,9 +892,9 @@ history-remember-option-never =
 history-remember-option-custom =
     .label = Eiporu peteĩ ñemboheko mba’etéva tembiasakuépe g̃uarã
 history-remember-description = { -brand-short-name } imandu’áta ne kundaha, ñamboguejy, myanyhẽha ha jeheka rembiasakue rehe.
-history-dontremember-description = { -brand-short-name } oipurujeýta ñemboheko kundaha ñemiguáva, ha noñongatumo’ãi mba’ekuaarã tembiasakuéva oikundahávo ñandutípe.
+history-dontremember-description = { -brand-short-name } oiporujeýta ñemboheko kundaha ñemiguáva, ha noñongatumo’ãi mba’ekuaarã tembiasakuéva oikundahávo ñandutípe.
 history-private-browsing-permanent =
-    .label = Kundaha ñemi jepuru tapia
+    .label = Kundaha ñemi jeporu tapia
     .accesskey = p
 history-remember-browser-option =
     .label = Kundaha rembiasakue ha ñemboguejy mandu’a
@@ -913,7 +919,7 @@ sitedata-total-size-calculating = Eikuaase tenda mba’ekuaarã ha kache tuichak
 # Variables:
 #   $value (number) - Value of the unit (for example: 4.6, 500)
 #   $unit (string) - Name of the unit (for example: "bytes", "KB")
-sitedata-total-size = Umi kookie, tenda mba’ekuaarã ha kache mandu’arenda oipuruhína { $value } { $unit } disco pegua pa’ũ.
+sitedata-total-size = Umi kookie, tenda mba’ekuaarã ha kache mandu’arenda oiporuhína { $value } { $unit } disco pegua pa’ũ.
 sitedata-learn-more = Kuaave
 sitedata-delete-on-close =
     .label = Embogue kookie ha mba’ekuaarã rendagua oñemboty vove { -brand-short-name }
@@ -969,6 +975,9 @@ addressbar-locbar-history-option =
 addressbar-locbar-bookmarks-option =
     .label = Techaukaha
     .accesskey = k
+addressbar-locbar-clipboard-option =
+    .label = Kuatiajokoha
+    .accesskey = C
 addressbar-locbar-openpage-option =
     .label = Tendayke ijurujáva
     .accesskey = O
@@ -993,7 +1002,7 @@ addressbar-quickactions-learn-more = Kuaave
 content-blocking-enhanced-tracking-protection = Tapykueho mo’ãha iporãvéva
 content-blocking-section-top-level-description = Umi tapykuehoha oike ñandutípe ombyaty hag̃ua marandu umi nerembiapo rapykuere. { -brand-short-name } ojoko heta tapykuehoha ha ambue scripts imarãva.
 content-blocking-learn-more = Eikuaave
-content-blocking-fpi-incompatibility-warning = Eipuruhína First Party Isolation (FPI), oipe’áva ndahetái kookie ñemboheko { -brand-short-name } mba’éva.
+content-blocking-fpi-incompatibility-warning = Eiporuhína First Party Isolation (FPI), oipe’áva ndahetái kookie ñemboheko { -brand-short-name } mba’éva.
 
 ## These strings are used to define the different levels of
 ## Enhanced Tracking Protection.
@@ -1027,11 +1036,15 @@ content-blocking-all-windows-tracking-content = Tetepy rapykuehoha opaite ovetã
 content-blocking-all-cross-site-cookies = Opaite kookie tenda pa’ũgua
 content-blocking-cryptominers = Cryptominers
 content-blocking-fingerprinters = Fingerprinters
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices. And
+# the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-known-and-suspected-fingerprinters = Kuãhũ japyhyha ojekuaáva ha ivaikuaáva
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 
 # "Contains" here means "isolates", "limits".
-content-blocking-etp-standard-tcp-rollout-description = Ñemo’ãmbaite kookie rovake oreko kookie tenda reimehápe g̃uarã, avei tapykuehoha ndojepurukuaái ohapykueho hag̃ua tendakuéra pa’ũme.
+content-blocking-etp-standard-tcp-rollout-description = Ñemo’ãmbaite kookie rovake oreko kookie tenda reimehápe g̃uarã, avei tapykuehoha ndojeporukuaái ohapykueho hag̃ua tendakuéra pa’ũme.
 content-blocking-etp-standard-tcp-rollout-learn-more = Kuaave
 content-blocking-etp-standard-tcp-title = Oikehápe Total Cookie Protection, ore ñemigua rembiapoite imbaretevéva ko’ag̃aite peve
 content-blocking-warning-title = ¡Ema’ẽmi!
@@ -1065,6 +1078,18 @@ content-blocking-cryptominers-label =
 content-blocking-fingerprinters-label =
     .label = Fingerprinters
     .accesskey = F
+# Browser fingerprinting is a method of tracking users by the configuration and settings information (their "digital fingerprint")
+# that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
+#
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices.
+content-blocking-known-fingerprinters-label =
+    .label = Kuãhũ ojekuaáva
+    .accesskey = K
+# The suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-suspected-fingerprinters-label =
+    .label = Kuãhũngue ikatukuaáva
+    .accesskey = S
 
 ## Privacy Section - Tracking
 
@@ -1126,7 +1151,9 @@ permissions-addon-exceptions =
 
 ## Privacy Section - Data Collection
 
-collection-header = { -brand-short-name } Ñembyaty ha mba’ekuaarã jepuru
+collection-header = { -brand-short-name } Ñembyaty ha mba’ekuaarã jeporu
+collection-header2 = { -brand-short-name } Ñembyaty ha mba’ekuaarã jeporu
+    .searchkeywords = telemetría
 collection-description = Roñeha’ãmbaite rome’ẽ hag̃ua jeporavorã ha rombyaty roikotevẽva rome’ẽ añoite ha romoĩporãve { -brand-short-name } arapy tuichakue javépe g̃uarã. Rojerure tapia ñemoneĩ marandu og̃uahẽ mboyve oréve.
 collection-privacy-notice = Marandu Ñemigua
 collection-health-report-telemetry-disabled = Nomoneĩvéima { -vendor-short-name } ojapyhývo mba’ekuaarã aporekogua ha oñondiveguáva. Opaite mba’ekuaarã itujavéva oguéta 30 ára ohasávo.
@@ -1147,9 +1174,9 @@ collection-health-report-disabled = Pe mba’ekuaarã momarandu oñemboguéma ko
 collection-backlogged-crash-reports-with-link = Emoneĩ { -brand-short-name } omomarandúvo jejavymeme nde rérape <a data-l10n-name="crash-reports-link">Eikuaave</a>
     .accesskey = c
 privacy-segmentation-section-header = Tembiapoite pyahu ombopya’evéva ne ñeikundaha
-privacy-segmentation-section-description = Roikuave’ẽ vove tembiapoite oipurúva mba’ekuaarã ome’ẽségui jehasakue nemba’erãva:
+privacy-segmentation-section-description = Roikuave’ẽ vove tembiapoite oiporúva mba’ekuaarã ome’ẽségui jehasakue nemba’erãva:
 privacy-segmentation-radio-off =
-    .label = Eipuru he’iháicha { -brand-product-name }
+    .label = Eiporu he’iháicha { -brand-product-name }
 privacy-segmentation-radio-on =
     .label = Eike marandurenda hesa’ỹijopyrévape
 
@@ -1187,7 +1214,7 @@ space-alert-over-5gb-settings-button =
     .label = Embojuruja ñemboheko
     .accesskey = O
 space-alert-over-5gb-message2 = <strong>{ -brand-short-name } henyhẽma idísco.</strong> Umi tetepy ñanduti rendagua ikatu ndojehechaporãi. Omopotĩkuaa mba’ekuaarã tenda ñongatupyre Ñemoĩporãme > Tekoñemi ha Tekorosã > Kookie ha tenda mba’ekuaarã.
-space-alert-under-5gb-message2 = <strong>{ -brand-short-name } opyta disco pa’ũ’ỹre.</strong> Ikatu ñanduti renda retepy ndojehechaukaporãi. Eike “Kuaavépe” eipuru porã hag̃ua nde disco ne kundaha hekoresãi hag̃ua avei.
+space-alert-under-5gb-message2 = <strong>{ -brand-short-name } opyta disco pa’ũ’ỹre.</strong> Ikatu ñanduti renda retepy ndojehechaukaporãi. Eike “Kuaavépe” eiporu porã hag̃ua nde disco ne kundaha hekoresãi hag̃ua avei.
 
 ## Privacy Section - HTTPS-Only
 
@@ -1227,33 +1254,33 @@ preferences-doh-setting-default =
     .label = Ñemoã ijypyguáva
     .accesskey = D
 preferences-doh-default-desc = { -brand-short-name } oikuaa oipurúta vove DNS hekorosãva omo’ã hag̃ua nde rekoñemi.
-preferences-doh-default-detailed-desc-1 = Eipuru DNS hekorosãva tendaguasu ikatuhápe
-preferences-doh-default-detailed-desc-2 = Eipuru DNS rechaporãha ijypykuéva oĩramo apañuãi DNS hekorosãva me’ẽhára ndive
-preferences-doh-default-detailed-desc-3 = Eipuru me’ẽhara ag̃uigua ikatúramo
+preferences-doh-default-detailed-desc-1 = Eiporu DNS hekorosãva tendaguasu ikatuhápe
+preferences-doh-default-detailed-desc-2 = Eiporu DNS rechaporãha ijypykuéva oĩramo apañuãi DNS hekorosãva me’ẽhára ndive
+preferences-doh-default-detailed-desc-3 = Eiporu me’ẽhara ag̃uigua ikatúramo
 preferences-doh-default-detailed-desc-4 = Eipe’a pe VPN, pehẽngue jehecharã térã mba’apohaguasu oñemyandývo
-preferences-doh-default-detailed-desc-5 = Eipe’a pe pyha he’ívo { -brand-short-name }-pe ani hag̃ua oipuru DNS hekorosãva
+preferences-doh-default-detailed-desc-5 = Eipe’a pe pyha he’ívo { -brand-short-name }-pe ani hag̃ua oiporu DNS hekorosãva
 preferences-doh-setting-enabled =
     .label = Ñemo’ã Tuichavéva
     .accesskey = I
 preferences-doh-enabled-desc = Nde eikuaáta araka’e eipurúta DNS hekorosãva ha eiporavo me’ẽhára.
-preferences-doh-enabled-detailed-desc-1 = Eipuru me’ẽhára poravopyre
-preferences-doh-enabled-detailed-desc-2 = Eipuru DNS rechaporãha ijypykuéva oĩramo apañuãi DNS hekorosãva me’ẽhára ndive
+preferences-doh-enabled-detailed-desc-1 = Eiporu me’ẽhára poravopyre
+preferences-doh-enabled-detailed-desc-2 = Eiporu DNS rechaporãha ijypykuéva oĩramo apañuãi DNS hekorosãva me’ẽhára ndive
 preferences-doh-setting-strict =
     .label = Ñemo’ã tuichavéva
     .accesskey = M
-preferences-doh-strict-desc = { -brand-short-name } oipurumeméta DNS hekorosãva. Ojehecháta kyhyjerã tekorosã marãkuaáva roipuru mboyve DNS apopyvusugua.
-preferences-doh-strict-detailed-desc-1 = Eipuru me’ẽhára poravopyre añoite
+preferences-doh-strict-desc = { -brand-short-name } oiporumeméta DNS hekorosãva. Ojehecháta kyhyjerã tekorosã marãkuaáva roiporu mboyve DNS apopyvusugua.
+preferences-doh-strict-detailed-desc-1 = Eiporu me’ẽhára poravopyre añoite
 preferences-doh-strict-detailed-desc-2 = Emombe’úke pe DNS hekorosãva ndoikóiramo
-preferences-doh-strict-detailed-desc-3 = Pe DNS hekorosãva ndojepurukuaáiramo tenda nahenyhẽi ha ndoikoporãmo’ãi.
+preferences-doh-strict-detailed-desc-3 = Pe DNS hekorosãva ndojeporukuaáiramo tenda nahenyhẽi ha ndoikoporãmo’ãi.
 preferences-doh-setting-off =
     .label = Mboguepyre
     .accesskey = O
-preferences-doh-off-desc = Eipuru DNS rekochaukaha ijypykuéva
+preferences-doh-off-desc = Eiporu DNS rekochaukaha ijypykuéva
 preferences-doh-checkbox-warn =
     .label = Ehecháke ambuéva ojokoséramo DNS hekorosãva
     .accesskey = W
 preferences-doh-select-resolver = Eiporavo me’ẽha:
-preferences-doh-exceptions-description = { -brand-short-name } ndoipurumo’ãi DNS hekorosãva ko’ã tendápe
+preferences-doh-exceptions-description = { -brand-short-name } ndoiporumo’ãi DNS hekorosãva ko’ã tendápe
 preferences-doh-manage-exceptions =
     .label = Eñangareko oĩ’ỹva…
     .accesskey = x

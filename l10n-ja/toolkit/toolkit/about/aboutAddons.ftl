@@ -156,12 +156,20 @@ addon-sitepermission-host = { $host } サイトの権限
 
 extensions-warning-safe-mode = セーフモードによりすべてのアドオンが無効化されています。
 extensions-warning-check-compatibility = アドオンの互換性確認は無効化されています。互換性のないアドオンがインストールされています。
+extensions-warning-safe-mode2 =
+    .message = セーフモードによりすべてのアドオンが無効化されています。
+extensions-warning-check-compatibility2 =
+    .message = アドオンの互換性確認は無効化されています。互換性のないアドオンがインストールされています。
 extensions-warning-check-compatibility-button = 有効化
     .title = アドオンの互換性の確認を有効化します
 extensions-warning-update-security = 更新のセキュリティ確認が無効化されています。更新により危険にさらされる可能性があります。
+extensions-warning-update-security2 =
+    .message = 更新のセキュリティ確認が無効化されています。更新により危険にさらされる可能性があります。
 extensions-warning-update-security-button = 有効化
     .title = アドオンの更新のセキュリティ確認を有効化します
 extensions-warning-imported-addons = { -brand-short-name } にインポートされた拡張機能のインストールを完了してください。
+extensions-warning-imported-addons2 =
+    .message = { -brand-short-name } にインポートされた拡張機能のインストールを完了してください。
 extensions-warning-imported-addons-button = 拡張機能をインストール
 
 ## Strings connected to add-on updates
@@ -170,6 +178,10 @@ addon-updates-check-for-updates = 今すぐ更新を確認
     .accesskey = C
 addon-updates-view-updates = 最近更新したアドオンを表示
     .accesskey = V
+
+# This menu item is a checkbox that toggles the default global behavior for
+# add-on update checking.
+
 # This menu item is a checkbox that toggles the default global behavior for
 # add-on update checking.
 # (^m^) en-US: Update Add-ons Automatically
@@ -229,6 +241,11 @@ shortcuts-duplicate = ショートカットが重複しています
 # Variables:
 #   $shortcut (string) - Shortcut string for the add-on
 shortcuts-duplicate-warning-message = { $shortcut } が他の場所でも使用されています。ショートカットキーが重複していると予期しない動作の原因となることがあります。
+# String displayed when a keyboard shortcut is already assigned to more than one add-on
+# Variables:
+#   $shortcut (string) - Shortcut string for the add-on
+shortcuts-duplicate-warning-message2 =
+    .message = { $shortcut } が他の場所でも使用されています。ショートカットキーが重複していると予期しない動作の原因となることがあります。
 # String displayed when a keyboard shortcut is already used by another add-on
 # Variables:
 #   $addon (string) - Name of the add-on
@@ -256,6 +273,11 @@ discopane-intro =
 discopane-notice-recommendations =
     これらのおすすめの一部はパーソナライズされています。
     この情報は、インストールされている他の拡張機能やプロファイル設定、使用統計データに基づきます。
+# Notice to make user aware that the recommendations are personalized.
+discopane-notice-recommendations2 =
+    .message =
+        これらのおすすめの一部はパーソナライズされています。
+        この情報は、インストールされている他の拡張機能やプロファイル設定、使用統計データに基づきます。
 discopane-notice-learn-more = 詳細情報
 privacy-policy = プライバシーポリシー
 # Refers to the author of an add-on, shown below the name of the add-on.
@@ -319,6 +341,9 @@ addon-detail-homepage-label = ホームページ
 addon-detail-rating-label = 評価
 # Message for add-ons with a staged pending update.
 install-postponed-message = この拡張機能は { -brand-short-name } の再起動時に更新されます。
+# Message for add-ons with a staged pending update.
+install-postponed-message2 =
+    .message = この拡張機能は { -brand-short-name } の再起動時に更新されます。
 install-postponed-button = 今すぐ更新
 # The average rating that the add-on has received.
 # Variables:
@@ -435,13 +460,27 @@ addon-page-options-button =
 # Variables:
 #   $version (string) - Application version.
 details-notification-incompatible = { $name } は { -brand-short-name } { $version } と互換性がありません。
+# Variables:
+#   $version (string) - Application version.
+details-notification-incompatible2 =
+    .message = { $name } は { -brand-short-name } { $version } と互換性がありません。
 details-notification-incompatible-link = 詳細情報
 details-notification-unsigned-and-disabled = { $name } は { -brand-short-name } での使用が検証できないため無効化されています。
+details-notification-unsigned-and-disabled2 =
+    .message = { $name } は { -brand-short-name } での使用が検証できないため無効化されています。
 details-notification-unsigned-and-disabled-link = 詳細情報
 details-notification-unsigned = { $name } は { -brand-short-name } での使用が検証できません。配布元を確認して慎重に使用してください。
+details-notification-unsigned2 =
+    .message = { $name } は { -brand-short-name } での使用が検証できません。配布元を確認して慎重に使用してください。
 details-notification-unsigned-link = 詳細情報
 details-notification-blocked = { $name } はセキュリティまたは安定性に問題があるため無効化されています。
+details-notification-blocked2 =
+    .message = { $name } はセキュリティまたは安定性に問題があるため無効化されています。
 details-notification-blocked-link = 詳細情報
 details-notification-softblocked = { $name } はセキュリティまたは安定性の問題を引き起こすことが知られています。
+details-notification-softblocked2 =
+    .message = { $name } はセキュリティまたは安定性の問題を引き起こすことが知られています。
 details-notification-softblocked-link = 詳細情報
 details-notification-gmp-pending = { $name } はすぐにインストールされます。
+details-notification-gmp-pending2 =
+    .message = { $name } はすぐにインストールされます。

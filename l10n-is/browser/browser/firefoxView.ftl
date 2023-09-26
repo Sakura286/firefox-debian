@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = Skoða nýlegt vafur í ýmsum gluggum og tækjum
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = Loka
     .aria-label = Loka
@@ -40,6 +45,8 @@ firefoxview-tabpickup-synctabs-primarybutton = Samstilla opna flipa
 firefoxview-syncedtabs-synctabs-header = Uppfærðu stillingarnar þínar fyrir samstillingu
 firefoxview-syncedtabs-synctabs-description = Til að sjá flipa frá öðrum tækjum þarftu að samstilla opna flipa.
 firefoxview-syncedtabs-synctabs-checkbox = Leyfa opnum flipum að samstillast
+firefoxview-syncedtabs-loading-header = Samstilling í gangi
+firefoxview-syncedtabs-loading-description = Þegar því er lokið sérðu alla flipa sem þú hefur opna á öðrum tækjum. Komdu hingað aftur fljótlega.
 firefoxview-tabpickup-fxa-admin-disabled-header = Kerfisstjórarnir þínir hafa gert samstillingu óvirka
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } getur ekki samstillt flipa á milli tækja vegna þess að kerfisstjórarnir þínir hafa slökkt á samstillingu.
 firefoxview-tabpickup-network-offline-header = Athugaðu internettenginguna þína
@@ -141,6 +148,10 @@ firefoxview-show-more = Sýna meira
 firefoxview-show-less = Sýna minna
 firefoxview-sort-history-by-date-label = Raða eftir dagsetningu
 firefoxview-sort-history-by-site-label = Raða eftir vefsvæðum
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = Skipta yfir í { $url }
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -201,3 +212,4 @@ firefoxview-recentlyclosed-empty-description-two = Til að finna flipa sem lengr
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
 firefoxview-syncedtabs-device-notabs = Engir flipar opnir á þessu tæki
+firefoxview-syncedtabs-connect-another-device = Tengja annað tæki

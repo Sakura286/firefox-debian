@@ -15,9 +15,10 @@ support-addons-type = Type
 support-addons-enabled = Slått på
 support-addons-version = Versjon
 support-addons-id = ID
+legacy-user-stylesheets-title = Eldre brukar-stilsett
 legacy-user-stylesheets-enabled = Aktiv
-legacy-user-stylesheets-stylesheet-types = Stilark
-legacy-user-stylesheets-no-stylesheets-found = Fann ingen stilark
+legacy-user-stylesheets-stylesheet-types = Stilsett
+legacy-user-stylesheets-no-stylesheets-found = Fann ingen stilsett
 security-software-title = Sikkerheitsprogram
 security-software-type = Type
 security-software-name = Namn
@@ -183,6 +184,7 @@ media-codec-support-hw-decoding = Maskinvaredekoding
 media-codec-support-codec-name = Kodeknamn
 media-codec-support-supported = Støtta
 media-codec-support-unsupported = Ikkje støtta
+media-codec-support-error = Kodek-støtteinformasjon utilgjengeleg. Prøv på nytt etter å ha spelt av ei mediefil.
 
 ##
 

@@ -42,9 +42,12 @@ about-logging-preset-media-playback-label = Medienwiedergabe
 about-logging-preset-media-playback-description = Zu protokollierende Module zur Diagnose von Problemen bei der Medienwiedergabe (nicht Probleme bei Videokonferenzen)
 about-logging-preset-webrtc-label = WebRTC
 about-logging-preset-webrtc-description = Zu protokollierende Module zur Diagnose von WebRTC-Problemen
+about-logging-preset-webgpu-label = WebGPU
+about-logging-preset-webgpu-description = Zu protokollierende Module zur Diagnose von WebGPU-Problemen
+about-logging-preset-gfx-label = Grafik
+about-logging-preset-gfx-description = Zu protokollierende Module zur Diagnose von Grafikproblemen
 about-logging-preset-custom-label = Benutzerdefiniert
 about-logging-preset-custom-description = Zu protokollierende Module manuell ausgewählt
-
 # Error handling
 about-logging-error = Fehler:
 
@@ -58,5 +61,4 @@ about-logging-unknown-profiler-preset = Unbekannte Profiler-Voreinstellung "{ $v
 about-logging-unknown-option = Unbekannte about:logging-Option "{ $k }"
 about-logging-configuration-url-ignored = Konfigurations-URL ignoriert
 about-logging-file-and-profiler-override = Kann nicht gleichzeitig Dateiausgabe erzwingen und Profileroptionen überschreiben
-
 about-logging-configured-via-url = Per URL konfigurierte Option

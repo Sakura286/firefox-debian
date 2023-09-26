@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = Se seneste aktivitet på tværs af vinduer og enheder
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = r
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = Luk
     .aria-label = Luk
@@ -32,7 +37,7 @@ firefoxview-tabpickup-adddevice-learn-how = Læs hvordan
 firefoxview-tabpickup-adddevice-primarybutton = Hent { -brand-product-name } til mobilen
 firefoxview-syncedtabs-adddevice-header = Log ind på { -brand-product-name } på dine andre enheder
 firefoxview-syncedtabs-adddevice-description = Log ind på alle dine enheder for at se dine faneblade fra alle de steder, du bruger { -brand-product-name }. <a data-l10n-name="url">Sådan tilføjer du nye enheder</a>.
-firefoxview-syncedtabs-adddevice-primarybutton = På { -brand-product-name } på din mobil
+firefoxview-syncedtabs-adddevice-primarybutton = Prøv { -brand-product-name } på din mobil
 firefoxview-tabpickup-synctabs-header = Slå synkronisering af faneblade til
 firefoxview-tabpickup-synctabs-description = Tillad { -brand-short-name } at dele faneblade mellem enheder.
 firefoxview-tabpickup-synctabs-learn-how = Læs hvordan
@@ -40,6 +45,8 @@ firefoxview-tabpickup-synctabs-primarybutton = Synkroniser åbne faneblade
 firefoxview-syncedtabs-synctabs-header = Opdater dine indstillinger for synkronisering
 firefoxview-syncedtabs-synctabs-description = For at se faneblade på dine andre enheder skal du synkronisere dine åbne faneblade.
 firefoxview-syncedtabs-synctabs-checkbox = Tillad at åbne faneblade synkroniseres
+firefoxview-syncedtabs-loading-header = Synkronisering er i gang
+firefoxview-syncedtabs-loading-description = Når processen er færdig, kan du se åbne faneblade fra dine andre enheder. Prøv at tjekke igen senere.
 firefoxview-tabpickup-fxa-admin-disabled-header = Din organisation har deaktiveret synkronisering
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } kan ikke synkronisere faneblade mellem enheder, fordi din administrator har deaktiveret synkronisering.
 firefoxview-tabpickup-network-offline-header = Kontroller din internetforbindelse
@@ -141,6 +148,10 @@ firefoxview-show-more = Vis flere
 firefoxview-show-less = Vis færre
 firefoxview-sort-history-by-date-label = Sorter efter dato
 firefoxview-sort-history-by-site-label = Sorter efter websted
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = Skift til { $url }
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -201,3 +212,4 @@ firefoxview-recentlyclosed-empty-description-two = Besøg din <a data-l10n-name=
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
 firefoxview-syncedtabs-device-notabs = Ingen åbne faneblade på denne enhed
+firefoxview-syncedtabs-connect-another-device = Opret forbindelse til en ny enhed

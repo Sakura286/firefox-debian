@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = 여러 창과 기기에서 최근 탐색 보기
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = 닫기
     .aria-label = 닫기
@@ -40,6 +45,8 @@ firefoxview-tabpickup-synctabs-primarybutton = 열린 탭 동기화
 firefoxview-syncedtabs-synctabs-header = 동기화 설정 업데이트
 firefoxview-syncedtabs-synctabs-description = 다른 기기의 탭을 보려면 열려 있는 탭을 동기화해야 합니다.
 firefoxview-syncedtabs-synctabs-checkbox = 열린 탭이 동기화되도록 허용
+firefoxview-syncedtabs-loading-header = 동기화 진행 중
+firefoxview-syncedtabs-loading-description = 완료되면, 다른 기기에서 열려 있는 탭이 모두 표시됩니다. 곧 다시 확인해 보세요.
 firefoxview-tabpickup-fxa-admin-disabled-header = 조직에서 동기화를 사용하지 않도록 설정함
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name }는 관리자가 동기화를 비활성화했기 때문에 기기 간에 탭을 동기화할 수 없습니다.
 firefoxview-tabpickup-network-offline-header = 인터넷 연결 확인
@@ -58,6 +65,7 @@ firefoxview-tabpickup-password-locked-primarybutton = 기본 비밀번호 입력
 firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">더 알아보기</a>
 firefoxview-tabpickup-signed-out-header = 다시 연결하려면 로그인하세요
 firefoxview-tabpickup-signed-out-description = 다시 연결하고 탭을 가져오려면 { -fxaccount-brand-name }에 로그인하세요.
+firefoxview-tabpickup-signed-out-description2 = 다시 연결하고 탭을 가져오려면 계정에 로그인하세요.
 firefoxview-tabpickup-signed-out-primarybutton = 로그인
 firefoxview-tabpickup-syncing = 잠깐이면 탭이 동기화됩니다.
 firefoxview-mobile-promo-header = 휴대폰 또는 태블릿에서 탭 가져오기
@@ -141,6 +149,10 @@ firefoxview-show-more = 자세히 보기
 firefoxview-show-less = 간단히 보기
 firefoxview-sort-history-by-date-label = 날짜순 정렬
 firefoxview-sort-history-by-site-label = 사이트순 정렬
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = { $url }(으)로 전환
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -201,3 +213,4 @@ firefoxview-recentlyclosed-empty-description-two = 오래 전 탭을 찾으려�
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
 firefoxview-syncedtabs-device-notabs = 이 기기에 열린 탭 없음
+firefoxview-syncedtabs-connect-another-device = 다른 기기 연결

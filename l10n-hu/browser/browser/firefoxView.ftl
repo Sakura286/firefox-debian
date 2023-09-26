@@ -5,10 +5,15 @@
 toolbar-button-firefox-view =
     .label = { -firefoxview-brand-name }
     .tooltiptext = { -firefoxview-brand-name }
+toolbar-button-firefox-view-2 =
+    .label = { -firefoxview-brand-name }
+    .tooltiptext = Tekintse meg a legfrissebb előzményeit az ablakai és eszközei között
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
 firefoxview-page-title = { -firefoxview-brand-name }
+firefoxview-page-label =
+    .label = { -firefoxview-brand-name }
 firefoxview-close-button =
     .title = Bezárás
     .aria-label = Bezárás
@@ -40,6 +45,8 @@ firefoxview-tabpickup-synctabs-primarybutton = Nyitott lapok szinkronizálása
 firefoxview-syncedtabs-synctabs-header = Frissítse a szinkronizálási beállításait
 firefoxview-syncedtabs-synctabs-description = A más eszközökről származó lapok megtekintéséhez szinkronizálnia kell a nyitott lapjait.
 firefoxview-syncedtabs-synctabs-checkbox = A megnyitott lapok szinkronizálásának engedélyezése
+firefoxview-syncedtabs-loading-header = Szinkronizáció folyamatban
+firefoxview-syncedtabs-loading-description = Ha elkészül, akkor látni fogja a más eszközökön megnyitott lapokat. Nézzen vissza később.
 firefoxview-tabpickup-fxa-admin-disabled-header = A szervezete letiltotta a szinkronizálást
 firefoxview-tabpickup-fxa-admin-disabled-description = A { -brand-short-name } nem tudja szinkronizálni a lapokat az eszközök között, mert a rendszergazda letiltotta a szinkronizálást.
 firefoxview-tabpickup-network-offline-header = Ellenőrizze internetkapcsolatát
@@ -58,6 +65,7 @@ firefoxview-tabpickup-password-locked-primarybutton = Írja be az elsődleges je
 firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">További tudnivalók</a>
 firefoxview-tabpickup-signed-out-header = Jelentkezzen be az újrakapcsolódáshoz
 firefoxview-tabpickup-signed-out-description = Az újbóli csatlakozáshoz és a lapok megszerzéséhez jelentkezzen be a { -fxaccount-brand-name } fiókjába.
+firefoxview-tabpickup-signed-out-description2 = Az újbóli csatlakozáshoz és a lapok megszerzéséhez jelentkezzen be a fiókjába.
 firefoxview-tabpickup-signed-out-primarybutton = Bejelentkezés
 firefoxview-tabpickup-syncing = Várjon amíg a lapjai szinkronizálódnak. Csak egy pillanat lesz.
 firefoxview-mobile-promo-header = Vegye át a lapjait a telefonjáról vagy táblagépéről
@@ -141,6 +149,10 @@ firefoxview-show-more = Több megjelenítése
 firefoxview-show-less = Kevesebb megjelenítése
 firefoxview-sort-history-by-date-label = Rendezés dátum szerint
 firefoxview-sort-history-by-site-label = Rendezés webhely szerint
+# Variables:
+#   $url (string) - URL that will be opened in the new tab
+firefoxview-opentabs-tab-row =
+    .title = Váltás erre: { $url }
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -201,3 +213,4 @@ firefoxview-recentlyclosed-empty-description-two = Ha régebbi lapokat szeretne 
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
 firefoxview-syncedtabs-device-notabs = Nincsenek nyitott lapok ezen az eszközön
+firefoxview-syncedtabs-connect-another-device = Másik eszköz csatlakoztatása

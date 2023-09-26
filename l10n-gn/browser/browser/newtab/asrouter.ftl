@@ -55,8 +55,8 @@ cfr-doorhanger-extension-rating =
 #   $total (Number) - The total number of users using the add-on
 cfr-doorhanger-extension-total-users =
     { $total ->
-        [one] { $total } puruhára
-       *[other] { $total } puruhára
+        [one] { $total } poruhára
+       *[other] { $total } poruhára
     }
 
 ## Firefox Accounts Message
@@ -122,7 +122,7 @@ cfr-doorhanger-video-support-primary-button = Embohekopyahu ko’ág̃a
 
 # This header text can be explicitly wrapped.
 spotlight-public-wifi-vpn-header = Eipurúvaicha peteĩ Wi-Fi opavaveguáva
-spotlight-public-wifi-vpn-body = Eñomi hag̃ua ne rendaite ha kundahára rembiapo, eipurukuaa red privada virtual. Ñepytyvõta eime hag̃ua ñemo’ãme eikundahakuévo tenda opavave oipurukuaáva ikatúva pepoatãguejyha ha taperyva’uha.
+spotlight-public-wifi-vpn-body = Eñomi hag̃ua ne rendaite ha kundahára rembiapo, eiporukuaa red privada virtual. Ñepytyvõta eñemo’ã hag̃ua eikundahávo tenda opavave oiporukuaáva ikatúva pepoatãguejyha ha taperyva’uha.
 spotlight-public-wifi-vpn-primary-button = Eiko tekoñemíme { -mozilla-vpn-brand-name } ndive
     .accesskey = S
 spotlight-public-wifi-vpn-link = Ani ko’ág̃a
@@ -133,7 +133,7 @@ spotlight-public-wifi-vpn-link = Ani ko’ág̃a
 spotlight-better-internet-header = Ñanduti iporãváva oñepyrũ nendive
 spotlight-better-internet-body = Eipurúvo { -brand-short-name }, emoneĩ peteĩ ñanduti ijuruja ha hepy’ỹva iporãvéva opavave g̃uarã.
 spotlight-peace-mind-header = Ore romo’ãta
-spotlight-peace-mind-body = Jasy og̃uahẽvo, { -brand-short-name } ojoko hetave 3.000 tapykuehoha peteĩteĩ puruhárape. Avave, ha ãva kuápe oĩ omyangekóiva nde rekoñemi ha’éva tapykuehoha, ndoikeva’erãi nde ha nanduti pa’ũme.
+spotlight-peace-mind-body = Jasy og̃uahẽvo, { -brand-short-name } ojoko hetave 3.000 tapykuehoha peteĩteĩ poruhárape. Avave, ha ãva kuápe oĩ omyangekóiva nde rekoñemi ha’éva tapykuehoha, ndoikeva’erãi nde ha nanduti pa’ũme.
 spotlight-pin-primary-button =
     { PLATFORM() ->
         [macos] Ereko yrembe’ýpe
@@ -155,7 +155,7 @@ spotlight-pin-secondary-button = Ani ko’ág̃a
 ## Windows and therefore must be as narrow as possible.
 
 mr2022-background-update-toast-title = { -brand-short-name } pyahu. Hekoñemive. Ojehapykueho’ive. Jejokua’ỹre.
-mr2022-background-update-toast-text = Eipuru { -brand-short-name } ipyahuve, hekopyahúva romo’ãva tapykuehoha rovake imbaretevéva ag̃aite peve.
+mr2022-background-update-toast-text = Eiporu { -brand-short-name } ipyahuve, hekopyahúva romo’ãva tapykuehoha rovake imbaretevéva ag̃aite peve.
 # This button label will be fitted into a narrow fixed-width button by
 # Windows. Try to not exceed the width of the English text (compare it
 # using a variable font like Arial): the button can only fit 1-2
@@ -190,10 +190,10 @@ colorways-cfr-primarybutton = Eiporaro sa’y ojueheguáva
     .accesskey = C
 # "shades" refers to the different color options available to users in colorways.
 colorways-cfr-body = Embosa’y kundahára eipotavévape { -brand-short-name } ndive ohechakuaáva umi ñe’ẽ omoambuéva mba’ekuaa.
-colorways-cfr-header-28days = Umi sa’y ojuehegua Independent Voices ndojepurukuaavéitama 16 jasyteĩ guive
-colorways-cfr-header-14days = Sa’y ojuehegua Independent Voices ndojepurukuaavéitama mokõi arapokõindýpe
-colorways-cfr-header-7days = Umi sa’y ojuehegua Independent Voices ndojepurukuaavéitama ko arapokõindýpe
-colorways-cfr-header-today = Umi sa’y ojuehegua Independent Voices ndojepurukuaavéitama ko árape
+colorways-cfr-header-28days = Umi sa’y ojuehegua Independent Voices ndojeporukuaavéitama 16 jasyteĩ guive
+colorways-cfr-header-14days = Sa’y ojuehegua Independent Voices ndojeporukuaavéitama mokõi arapokõindýpe
+colorways-cfr-header-7days = Umi sa’y ojuehegua Independent Voices ndojeporukuaavéitama ko arapokõindýpe
+colorways-cfr-header-today = Umi sa’y ojuehegua Independent Voices ndojeporukuaavéitama ko árape
 
 ## Cookie Banner Handling CFR
 
@@ -207,7 +207,7 @@ cfr-cbh-dismiss-button = Ani ko’ág̃a
 ## These strings are used in the Fox doodle Pin/set default spotlights
 
 july-jam-headline = Roguereko ñemo’ãpe
-july-jam-body = Peteĩteĩva jasýpe, { -brand-short-name } ojoko hetave 3,000 tapykuehoha puruháragui, ome’ẽva jeike pya’e ha tekorosã Ñandutípe.
+july-jam-body = Peteĩteĩva jasýpe, { -brand-short-name } ojoko hetave 3,000 tapykuehoha poruháragui, ome’ẽva jeike pya’e ha tekorosã Ñandutípe.
 july-jam-set-default-primary = Embojuruja juajuha { -brand-short-name } ndive
 fox-doodle-pin-headline = Eg̃uahẽporãjey
 # “indie” is short for the term “independent”.
@@ -232,7 +232,7 @@ fxa-sync-cfr-secondary = Chemomandu’a ag̃ave
 
 ## Device Migration FxA Spotlight
 
-device-migration-fxa-spotlight-header = ¿Eipuruhína mba’e’oka itujavéva?
-device-migration-fxa-spotlight-body = Eñongatu ne mba’ekuaarã ambue hendápe ani hag̃ua okañy marandu takate’ỹha ikatúva techaukaha ha ñe’ẽñemi — eipuru mba’éramo ambue mba’e’oka.
+device-migration-fxa-spotlight-header = ¿Eiporuhína mba’e’oka itujavéva?
+device-migration-fxa-spotlight-body = Eñongatu ne mba’ekuaarã ambue hendápe ani hag̃ua okañy marandu takate’ỹha ikatúva techaukaha ha ñe’ẽñemi — eiporu mba’éramo ambue mba’e’oka.
 device-migration-fxa-spotlight-primary-button = Mba’éichapa añongatúta che mba’ekuaarã
 device-migration-fxa-spotlight-link = Chemomandu’a ag̃ave

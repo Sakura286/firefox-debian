@@ -15,3 +15,4 @@ debian-hacks/Allow-.js-preference-files-to-set-locked-prefs-with-.patch
 debian-hacks/Set-DPI-to-system-settings.patch
 debian-hacks/Don-t-auto-disable-extensions-in-system-directories.patch
 debian-hacks/Work-around-GCC-ICE-on-ppc64el.patch
+debian-hacks/build-i386-mismatched-type-unsigned-long-int.patch

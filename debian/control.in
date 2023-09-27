@@ -66,7 +66,7 @@ Build-Depends: autotools-dev,
                lld-14,
 %endif
                cbindgen (>= 0.24.3),
-               nodejs (>= 12.22.1),
+               nodejs (>= 10.23.1),
                zip,
                unzip,
                locales,

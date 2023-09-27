@@ -38,6 +38,7 @@ usr/lib/@browser@/libmozavutil.so
 %if DEB_HOST_ARCH == i386 || DEB_HOST_ARCH == amd64 || DEB_HOST_ARCH == arm64 || DEB_HOST_ARCH == armhf || DEB_HOST_ARCH == armel
 usr/lib/@browser@/libmozsandbox.so
 %endif
+usr/lib/@browser@/libgkcodecs.so
 
 usr/lib/@browser@/defaults/pref/channel-prefs.js
 

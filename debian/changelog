@@ -1,3 +1,10 @@
+firefox-esr (115.3.1esr-1~deb10u1) buster-security; urgency=medium
+
+  * New upstream release.
+  * Fix for mfsa2023-44, also known as CVE-2023-5217.
+
+ -- Emilio Pozuelo Monfort <pochu@debian.org>  Fri, 29 Sep 2023 20:20:36 +0200
+
 firefox-esr (115.3.0esr-1~deb10u1) buster-security; urgency=medium
 
   * Backport to buster.

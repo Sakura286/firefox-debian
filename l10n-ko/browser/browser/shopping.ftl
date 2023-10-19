@@ -6,6 +6,13 @@ shopping-page-title = { -brand-product-name } 쇼핑
 # Title for page showing where a user can check the
 # review quality of online shopping product reviews
 shopping-main-container-title = 리뷰 검사기
+shopping-beta-marker = Beta
+# This string is for ensuring that screen reader technology
+# can read out the "Beta" part of the shopping sidebar header.
+# Any changes to shopping-main-container-title and
+# shopping-beta-marker should also be reflected here.
+shopping-a11y-header =
+    .aria-label = 리뷰 검사기 - beta
 shopping-close-button =
     .title = 닫기
 # This string is for notifying screen reader users that the
@@ -31,33 +38,42 @@ shopping-letter-grade-tooltip =
 
 ## Strings for the shopping message-bar
 
-shopping-message-bar-warning-stale-analysis-title = 업데이트 사용 가능
-shopping-message-bar-warning-stale-analysis-message = { -fakespot-brand-full-name } 분석기를 실행하면 약 60초 안에 업데이트된 정보를 얻을 수 있습니다.
-shopping-message-bar-generic-error-title = 지금은 분석을 사용할 수 없습니다.
+shopping-message-bar-warning-stale-analysis-message-2 = 확인해야 할 새로운 정보
+shopping-message-bar-warning-stale-analysis-button = 지금 확인
+shopping-message-bar-generic-error-title2 = 현재 사용 가능한 정보가 없음
 shopping-message-bar-generic-error-message = 문제를 해결하기 위해 노력하고 있습니다. 곧 다시 확인하시기 바랍니다.
 shopping-message-bar-warning-not-enough-reviews-title = 아직 리뷰가 충분하지 않음
-shopping-message-bar-warning-not-enough-reviews-message = 이 제품에 대한 리뷰가 더 많아지면 분석할 수 있을 것입니다.
+shopping-message-bar-warning-not-enough-reviews-message2 = 이 제품에 대한 리뷰가 더 많아지면 품질을 확인할 수 있을 것입니다.
 shopping-message-bar-warning-product-not-available-title = 제품을 사용할 수 없음
-shopping-message-bar-warning-product-not-available-message = 이 제품이 다시 재고가 있는 경우 저희에게 알려주시면 분석을 업데이트하도록 하겠습니다.
+shopping-message-bar-warning-product-not-available-message2 = 이 제품이 재입고된 것을 확인하시면, 보고해 주시면 리뷰를 확인하도록 하겠습니다.
 shopping-message-bar-warning-product-not-available-button = 이 제품이 재입고되었다고 보고
 shopping-message-bar-thanks-for-reporting-title = 보고해 주셔서 감사합니다!
-shopping-message-bar-thanks-for-reporting-message = 24시간 이내에 분석을 업데이트할 예정입니다.  다시 확인해 주세요.
-shopping-message-bar-warning-product-not-available-reported-title = 분석이 곧 제공될 예정
-shopping-message-bar-warning-product-not-available-reported-message = 업데이트된 분석이 24시간 이내에 준비됩니다. 다시 확인해 주세요.
-shopping-message-bar-warning-offline-title = 네트워크 연결 없음
-shopping-message-bar-warning-offline-message = 네트워크 연결을 확인하세요. 그리고, 페이지를 새로 고침해 보세요.
-shopping-message-bar-analysis-in-progress-title = 분석이 곧 제공될 예정
-shopping-message-bar-analysis-in-progress-message = 완료되면 여기에 업데이트된 정보가 자동으로 표시됩니다.
+shopping-message-bar-thanks-for-reporting-message2 = 24시간 이내에 이 제품의 리뷰에 대한 정보를 받아야 합니다. 다시 확인해 주세요.
+shopping-message-bar-warning-product-not-available-reported-title2 = 곧 정보 제공 예정
+shopping-message-bar-warning-product-not-available-reported-message2 = 24시간 이내에 이 제품의 리뷰에 대한 정보를 받아야 합니다. 다시 확인해 주세요.
+shopping-message-bar-generic-error =
+    .heading = 현재 사용 가능한 정보가 없음
+    .message = 문제를 해결하기 위해 노력하고 있습니다. 곧 다시 확인하시기 바랍니다.
+shopping-message-bar-warning-not-enough-reviews =
+    .heading = 아직 리뷰가 충분하지 않음
+    .message = 이 제품에 대한 리뷰가 더 많아지면 품질을 확인할 수 있을 것입니다.
+shopping-message-bar-warning-product-not-available =
+    .heading = 제품을 사용할 수 없음
+    .message = 이 제품이 재입고된 것을 확인하시면, 보고해 주시면 리뷰를 확인하도록 하겠습니다.
+shopping-message-bar-warning-product-not-available-button2 = 제품 재고가 있다고 보고
+shopping-message-bar-thanks-for-reporting =
+    .heading = 보고해 주셔서 감사합니다!
+    .message = 24시간 이내에 이 제품의 리뷰에 대한 정보를 받아야 합니다. 다시 확인해 주세요.
+shopping-message-bar-warning-product-not-available-reported =
+    .heading = 곧 정보 제공 예정
+    .message = 24시간 이내에 이 제품의 리뷰에 대한 정보를 받아야 합니다. 다시 확인해 주세요.
+shopping-message-bar-analysis-in-progress-title2 = 리뷰 품질 확인 중
+shopping-message-bar-analysis-in-progress-message2 = 이 작업은 약 60초 정도 걸릴 수 있습니다.
 shopping-message-bar-page-not-supported-title = 리뷰를 확인할 수 없음
 shopping-message-bar-page-not-supported-message = 안타깝게도 특정 유형의 제품에 대해서는 리뷰 품질을 확인할 수 없습니다. 예를 들어 기프트 카드, 스트리밍 동영상, 음악, 게임 등이 있습니다.
-
-## The word 'analyzer' when used here reflects what this tool is called on
-## fakespot.com. If possible, a different word should be used for the Fakespot
-## tool (the Fakespot by Mozilla 'analyzer') other than 'checker', which is
-## used in the name of the Firefox feature ('Review checker'). If that is not
-## possible - if these terms are not meaningfully different - that is OK.
-
-shopping-message-bar-warning-stale-analysis-link = { -fakespot-website-name }에서 분석기 실행
+shopping-message-bar-page-not-supported =
+    .heading = 리뷰를 확인할 수 없음
+    .message = 안타깝게도 특정 유형의 제품에 대해서는 리뷰 품질을 확인할 수 없습니다. 예를 들어 기프트 카드, 스트리밍 동영상, 음악, 게임 등이 있습니다.
 
 ## Strings for the product review snippets card
 
@@ -81,11 +97,14 @@ shopping-settings-label =
 shopping-settings-recommendations-toggle =
     .label = 리뷰 검사기에 광고 표시
 shopping-settings-recommendations-learn-more = 관련 제품에 대한 광고가 가끔 표시됩니다. 모든 광고는 리뷰 품질 기준을 충족합니다. <a data-l10n-name="review-quality-url">더 알아보기</a>
+shopping-settings-recommendations-learn-more2 = 관련 제품에 대한 광고가 가끔 표시됩니다. 믿을 수 있는 리뷰가 있는 제품만을 광고합니다. <a data-l10n-name="review-quality-url">더 알아보기</a>
 shopping-settings-opt-out-button = 리뷰 검사기 끄기
 powered-by-fakespot = 리뷰 검사기는 <a data-l10n-name="fakespot-link">{ -fakespot-brand-full-name }</a>을 통해 제공됩니다.
 
 ## Strings for the adjusted rating component
 
+# "Adjusted rating" means a star rating that has been adjusted to include only
+# reliable reviews.
 shopping-adjusted-rating-label =
     .label = 조정된 평점
 shopping-adjusted-rating-unreliable-reviews = 신뢰할 수 없는 리뷰는 삭제됨
@@ -99,9 +118,9 @@ shopping-review-reliability-label =
 
 shopping-analysis-explainer-label =
     .label = 리뷰 품질을 결정하는 방법
-shopping-analysis-explainer-intro =
-    { -fakespot-brand-full-name }의 AI 기술을 사용하여 제품 리뷰의 신뢰성을 분석합니다.
-    이 분석은 제품 품질이 아닌 리뷰 품질을 평가하는 데에만 도움이 됩니다.
+shopping-analysis-explainer-intro2 =
+    { -fakespot-brand-full-name }의 AI 기술을 사용하여 제품 리뷰의 신뢰성을 확인합니다.
+    이는 제품 품질이 아닌 리뷰 품질을 평가하는 데에만 도움이 됩니다.
 shopping-analysis-explainer-grades-intro = 각 제품의 리뷰에는 A부터 F까지 <strong>문자 등급</strong>이 부여됩니다.
 shopping-analysis-explainer-adjusted-rating-description = <strong>조정된 평점</strong>은 신뢰할 수 있다고 믿는 리뷰만을 기반으로 합니다.
 shopping-analysis-explainer-learn-more = <a data-l10n-name="review-quality-url">{ -fakespot-brand-full-name }이 리뷰 품질을 결정하는 방법</a>에 대해 더 알아보세요.
@@ -115,10 +134,10 @@ shopping-analysis-explainer-review-grading-scale-unreliable = 신뢰할 수 없�
 
 ## Strings for UrlBar button
 
-shopping-sidebar-open-button =
-    .tooltiptext = 쇼핑 사이드바 열기
-shopping-sidebar-close-button =
-    .tooltiptext = 쇼핑 사이드바 닫기
+shopping-sidebar-open-button2 =
+    .tooltiptext = 리뷰 검사기 열기
+shopping-sidebar-close-button2 =
+    .tooltiptext = 리뷰 검사기 닫기
 
 ## Strings for the unanalyzed product card.
 ## The word 'analyzer' when used here reflects what this tool is called on
@@ -127,12 +146,71 @@ shopping-sidebar-close-button =
 ## used in the name of the Firefox feature ('Review checker'). If that is not
 ## possible - if these terms are not meaningfully different - that is OK.
 
-shopping-unanalyzed-product-header = 이 리뷰에 대한 분석은 아직 없음
-shopping-unanalyzed-product-message = { -fakespot-brand-full-name } 분석기를 실행하면 약 60초 안에 이 제품의 리뷰가 신뢰할 수 있는지 알 수 있습니다.
-shopping-unanalyzed-product-analyze-link = { -fakespot-website-name }에서 분석기 실행
+shopping-unanalyzed-product-header-2 = 이 리뷰에 대한 정보가 아직 없음
+shopping-unanalyzed-product-message-2 = 이 제품의 리뷰가 신뢰할 수 있는지 확인하려면 리뷰 품질을 확인하세요. 약 60초밖에 걸리지 않습니다.
+shopping-unanalyzed-product-analyze-button = 리뷰 품질 확인
 
 ## Strings for the advertisement
 
 more-to-consider-ad-label =
     .label = 더 보기
 ad-by-fakespot = { -fakespot-brand-name }의 광고
+
+## Shopping survey strings.
+
+shopping-survey-headline = { -brand-product-name } 개선에 참여해 주세요.
+shopping-survey-question-one = { -brand-product-name }의 리뷰 검사기 경험에 얼마나 만족하시나요?
+shopping-survey-q1-radio-1-label = 매우 만족
+shopping-survey-q1-radio-2-label = 만족
+shopping-survey-q1-radio-3-label = 보통
+shopping-survey-q1-radio-4-label = 불만족
+shopping-survey-q1-radio-5-label = 매우 불만족
+shopping-survey-question-two = 리뷰 검사기를 사용하면 구매 결정을 더 쉽게 내리실 수 있나요?
+shopping-survey-q2-radio-1-label = 예
+shopping-survey-q2-radio-2-label = 아니오
+shopping-survey-q2-radio-3-label = 모름
+shopping-survey-next-button-label = 다음
+shopping-survey-submit-button-label = 제출
+shopping-survey-terms-link = 사용 약관
+shopping-survey-thanks-message = 피드백 주셔서 감사합니다!
+shopping-survey-thanks =
+    .heading = 피드백 주셔서 감사합니다!
+
+## Shopping Feature Callout strings.
+## "price tag" refers to the price tag icon displayed in the address bar to
+## access the feature.
+
+shopping-callout-closed-opted-in-subtitle = 가격표를 볼 때마다 <strong>리뷰 검사기</strong>로 돌아가세요.
+shopping-callout-pdp-opted-in-title = 이 리뷰는 신뢰할 수 있나요? 빨리 알아보세요.
+shopping-callout-pdp-opted-in-subtitle = 신뢰할 수 없는 리뷰가 제거된 조정된 평점을 보려면 리뷰 검사기를 여세요. 또한 최근 실제 리뷰의 하이라이트를 확인하세요.
+shopping-callout-closed-not-opted-in-title = 클릭 한 번으로 신뢰할 수 있는 리뷰를 얻을 수 있습니다.
+shopping-callout-closed-not-opted-in-subtitle = 가격표를 볼 때마다 리뷰 검사기를 사용해 보세요. 구매하기 전에 실제 쇼핑객으로부터 빠르게 통찰력을 얻으세요.
+
+## Onboarding message strings.
+
+shopping-onboarding-headline = 제품 리뷰에 대한 신뢰할 수 있는 가이드를 사용해 보세요
+# Dynamic subtitle. Sites are limited to Amazon, Walmart or Best Buy.
+# Variables:
+#   $currentSite (str) - The current shopping page name
+#   $secondSite (str) - A second shopping page name
+#   $thirdSite (str) - A third shopping page name
+shopping-onboarding-dynamic-subtitle = 구매하기 전에 <b>{ $currentSite }</b>에서 제품 리뷰가 얼마나 신뢰할 수 있는지 확인하세요. { -vendor-short-name }의 실험적 기능인 리뷰 검사기는 { -brand-product-name }에 바로 내장되어 있으며 <b>{ $secondSite }</b> 및 <b>{ $thirdSite }</b>에서도 마찬가지로 작동합니다.
+# Dynamic subtitle. Sites are limited to Amazon, Walmart or Best Buy.
+# Variables:
+#   $currentSite (str) - The current shopping page name
+#   $secondSite (str) - A second shopping page name
+#   $thirdSite (str) - A third shopping page name
+shopping-onboarding-dynamic-subtitle-1 = 구매하기 전에 <b>{ $currentSite }</b>에서 제품 리뷰가 얼마나 신뢰할 수 있는지 확인하세요. { -brand-product-name }의 실험적 기능인 리뷰 검사기가 브라우저에 바로 내장되어 있습니다. <b>{ $secondSite }</b> 및 <b>{ $thirdSite }</b>에서도 마찬가지로 작동합니다.
+shopping-onboarding-body = { -fakespot-brand-full-name }의 기능을 사용하여 편향되고 허위 리뷰를 방지하는 데 도움을 드립니다. AI 모델은 쇼핑하는 동안 사용자를 보호하기 위해 항상 개선되고 있습니다. <a data-l10n-name="learn_more">더 알아보기</a>
+shopping-onboarding-opt-in-privacy-policy-and-terms-of-use = "{ shopping-onboarding-opt-in-button }"을 선택하면 { -fakespot-brand-full-name }의 <a data-l10n-name="privacy_policy">개인정보처리방침</a> 및 <a data-l10n-name="terms_of_use">사용 약관</a>에 동의하게 됩니다.
+shopping-onboarding-opt-in-button = 사용해보기
+shopping-onboarding-not-now-button = 나중에
+shopping-onboarding-dialog-close-button =
+    .title = 닫기
+    .aria-label = 닫기
+# Aria-label to make the "steps" of the shopping onboarding container visible to screen readers.
+# Variables:
+#   $current (Int) - Number of the current page
+#   $total (Int) - Total number of pages
+shopping-onboarding-welcome-steps-indicator-label =
+    .aria-label = 진행률: { $current } / { $total } 단계

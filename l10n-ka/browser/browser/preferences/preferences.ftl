@@ -4,7 +4,7 @@
 
 do-not-track-description = საიტებისთვის „არ მითვალთვალო“ მოთხოვნის გაგზავნა
 do-not-track-description2 =
-    .label = გაეგზავნოს ვებსაიტებს „არ მითვალთვალო“ მოთხოვნა
+    .label = გაეგზავნოს ვებსაიტებს მოთხოვნად „არ მითვალთვალო“
     .accesskey = ზ
 do-not-track-learn-more = ვრცლად
 do-not-track-option-default-content-blocking-known =
@@ -14,6 +14,10 @@ do-not-track-option-always =
 global-privacy-control-description =
     .label = ეცნობოს ვებსაიტებს, რომ არ მსურს გაყიდონ ან გააზიარონ ჩემი მონაცემები
     .accesskey = ყ
+# Do not translate.
+# "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
+# included to facilitate power-user search of the about:preferences page.
+global-privacy-control-search = Global Privacy Control (GPC)
 settings-page-title = პარამეტრები
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
@@ -122,6 +126,10 @@ set-as-my-default-browser =
 startup-restore-windows-and-tabs =
     .label = წინა ფანჯრებისა და ჩანართების გახსნა
     .accesskey = გ
+windows-launch-on-login =
+    .label = გაეშვას { -brand-short-name } თავისით კომპიუტერის ჩართვისთანავე
+    .accesskey = ე
+windows-launch-on-login-disabled = ეს შესაძლებლობა გათიშულია Windows-ში. შესაცვლელად იხილეთ <a data-l10n-name="startup-link">Startup Apps</a> სისტემის პარამეტრებში.
 startup-restore-warn-on-quit =
     .label = გაფრთხილება ბრაუზერის დახურვისას
 disable-extension =
@@ -382,7 +390,7 @@ play-drm-content =
     .accesskey = D
 play-drm-content-learn-more = ვრცლად
 update-application-title = { -brand-short-name } – განახლებები
-update-application-description = მუდმივად განაახლეთ { -brand-short-name }, რომ შეინარჩუნოთ წარმადობა, მდგრადობა და უსაფრთხოება.
+update-application-description = მუდმივად განაახლეთ { -brand-short-name } წარმადობის, მდგრადობისა და უსაფრთხოებისთვის.
 # Variables:
 # $version (string) - Firefox version
 update-application-version = ვერსია { $version } <a data-l10n-name="learn-more">რა არის ახალი</a>
@@ -438,7 +446,7 @@ performance-allow-hw-accel =
     .accesskey = მ
 performance-limit-content-process-option = შიგთავსის პროცესების შეზღუდვა
     .accesskey = ზ
-performance-limit-content-process-enabled-desc = შიგთავსის დამატებით პროცესებს, ბევრი ჩანართით სარგებლობისას, შეუძლია წარმადობის გაუმჯობესება, მაგრამ ასევე გამოიყენებს მეტ მეხსიერებას.
+performance-limit-content-process-enabled-desc = შიგთავსის დამატებით პროცესებს ბევრი ჩანართით სარგებლობისას შეუძლია წარმადობის გაუმჯობესება, მაგრამ ასევე გამოიყენებს მეტ მეხსიერებას.
 performance-limit-content-process-blocked-desc = შიგთავსის პროცესების რაოდენობის შეცვლის შესაძლებლობას, მხოლოდ მრავალპროცესიანი { -brand-short-name } იძლევა. <a data-l10n-name="learn-more">იხილეთ, თუ როგორ უნდა შემოწმდეს ჩართულია თუ არა მრავალპროცესიანობა</a>
 # Variables:
 #   $num (number) - Default value of the `dom.ipc.processCount` pref.
@@ -474,7 +482,7 @@ browsing-picture-in-picture-toggle-enabled =
     .accesskey = მ
 browsing-picture-in-picture-learn-more = ვრცლად
 browsing-media-control =
-    .label = გაშვებული ფაილების მართვა კლავიატურით, ყურსასმენით ან პროგრამული არედან
+    .label = გაშვებული ფაილების მართვა კლავიშებით, ყურსასმენით ან პროგრამულად
     .accesskey = ფ
 browsing-media-control-learn-more = ვრცლად
 browsing-cfr-recommendations =
@@ -963,7 +971,7 @@ cookie-banner-handling-header = ფუნთუშის მოთხოვნ�
 cookie-banner-handling-description = { -brand-short-name } ეცდება თავადვე უარყოს ფუნთუშების არჩევის ყველა მოთხოვნა მხარდაჭერილ საიტებზე.
 cookie-banner-learn-more = ვრცლად
 forms-handle-cookie-banners =
-    .label = შეამცირეთ ფუნთუშის მოთხოვნები
+    .label = ფუნთუშის მოთხოვნების შემცირება
 
 ## Privacy Section - Address Bar
 
@@ -1003,6 +1011,10 @@ content-blocking-enhanced-tracking-protection = თვალთვალის�
 content-blocking-section-top-level-description = მეთვალყურეები თან დაგყვებათ მთელ ინტერნეტში და აგროვებს ინფორმაციას თქვენი ჩვევებისა თუ მისწრაფებების შესახებ. { -brand-short-name } ზღუდავს ამ მეთვალყურეების უმეტესობასა და სხვა მავნე კოდებსაც.
 content-blocking-learn-more = ვრცლად
 content-blocking-fpi-incompatibility-warning = თქვენ იყენებთ პირველი მხარის გამიჯვნას (FPI), რომლითაც { -brand-short-name } ანაცვლებს ფუნთუშების ზოგიერთ პარამეტრს.
+# There is no need to translate "Resist Fingerprinting (RFP)". This is a
+# feature that can only be enabled via about:config, and it's not exposed to
+# standard users (e.g. via Settings).
+content-blocking-rfp-incompatibility-warning = თუ ჩართული გაქვთ Resist Fingerprinting (RFP), რომლითაც ანაცვლებს { -brand-short-name } ამოცნობისგან დაცვის გარკვეულ პარამეტრებს, ზოგიერთ საიტზე შეიძლება იწვევდეს გაუმართაობებს.
 
 ## These strings are used to define the different levels of
 ## Enhanced Tracking Protection.
@@ -1089,7 +1101,7 @@ content-blocking-known-fingerprinters-label =
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-suspected-fingerprinters-label =
     .label = სავარაუდო ამომცნობები
-    .accesskey = ჩ
+    .accesskey = ც
 
 ## Privacy Section - Tracking
 
@@ -1143,7 +1155,7 @@ permissions-block-popups-exceptions-button =
     .accesskey = ე
     .searchkeywords = ამომხტომები
 permissions-addon-install-warning =
-    .label = გაფრთხილება საიტების მიერ დამატების ჩადგმის მცდელობისას
+    .label = გაფრთხილება საიტების მიერ დამატების ჩადგმამდე
     .accesskey = გ
 permissions-addon-exceptions =
     .label = გამონაკლისები…
@@ -1210,6 +1222,9 @@ certs-view =
 certs-devices =
     .label = უსაფრთხოების მოწყობილობები…
     .accesskey = მ
+certs-thirdparty-toggle =
+    .label = ნებართვა, რომ { -brand-short-name } თავისთავად სანდოდ მიიჩნევს გარეშე მხარის ძირეულ სერტიფიკატებს, რომელთაც ჩააყენებთ
+    .accesskey = ბ
 space-alert-over-5gb-settings-button =
     .label = პარამეტრების გახსნა
     .accesskey = ხ
@@ -1219,7 +1234,7 @@ space-alert-under-5gb-message2 = <strong>{ -brand-short-name } იუწყე�
 ## Privacy Section - HTTPS-Only
 
 httpsonly-header = მხოლოდ-HTTPS-რეჟიმი
-httpsonly-description = HTTPS საშუალებას იძლევა, რომ { -brand-short-name } უსაფრთხოდ და მონაცემთა დაშიფვრით დაუკავშირდეს საიტს, რომელსაც ეწვევით. უმეტეს ვებსაიტზე HTTPS მხარდაჭერილია და როცა მხოლოდ-HTTPS-რეჟიმი ჩართულია, { -brand-short-name } ყველა კავშირს უზრუნველყოფს HTTPS-ით.
+httpsonly-description = HTTPS საშუალებას იძლევა, რომ { -brand-short-name } უსაფრთხოდ და მონაცემთა დაშიფვრით დაუკავშირდეს საიტს, რომელსაც ეწვევით. უმეტეს ვებსაიტზე HTTPS მხარდაჭერილია და როცა მხოლოდ-HTTPS-რეჟიმი ჩართულია, { -brand-short-name } ყველა კავშირს ატარებს HTTPS-ით.
 httpsonly-learn-more = ვრცლად
 httpsonly-radio-enabled =
     .label = მხოლოდ-HTTPS-რეჟიმი ყველა ფანჯარაში

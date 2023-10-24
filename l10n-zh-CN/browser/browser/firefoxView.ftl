@@ -207,9 +207,6 @@ firefoxview-recentlyclosed-empty-header = 要用到刚关闭的标签页？
 firefoxview-recentlyclosed-empty-description = 您可以在这里找回最近关闭的标签页，方便重新打开。
 firefoxview-recentlyclosed-empty-description-two = 如需查找较早前关闭的标签页，请查看<a data-l10n-name="history-url">浏览历史</a>。
 
-##
-
-
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
 firefoxview-syncedtabs-device-notabs = 此设备上没有打开的标签页

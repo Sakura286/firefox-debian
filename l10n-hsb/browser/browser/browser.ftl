@@ -568,7 +568,7 @@ urlbar-result-action-search-in-private = W priwatnym woknje pytać
 # Variables
 #  $engine (String): the name of a search engine
 urlbar-result-action-search-w-engine = Z { $engine } pytać
-urlbar-result-action-sponsored = Sponsorowany
+urlbar-result-action-sponsored = Sponserowany
 urlbar-result-action-switch-tab = K rajtarkej přeńć
 urlbar-result-action-visit = Wopytać
 # Allows the user to visit a URL that was previously copied to the clipboard.
@@ -922,6 +922,24 @@ unified-extensions-button-quarantined =
     .tooltiptext =
         Rozšěrjenja
         Někotre rozšěrjenja dowolene njejsu
+
+## Private browsing reset button
+
+reset-pbm-toolbar-button =
+    .label = Priwatne posedźenje skónčić
+    .tooltiptext = Priwatne posedźenje skónčić
+reset-pbm-panel-heading = Waše priwatne posedźenje skónčić?
+reset-pbm-panel-description = Začińće wšě priwatne rajtarki a zhašejće historiju, placki a wšě druhe sydłowe daty.
+reset-pbm-panel-always-ask-checkbox =
+    .label = Přeco so prašeć
+    .accesskey = P
+reset-pbm-panel-cancel-button =
+    .label = Přetorhnyć
+    .accesskey = t
+reset-pbm-panel-confirm-button =
+    .label = Posedźenske daty zhašeć
+    .accesskey = d
+reset-pbm-panel-complete = Priwatne posedźenske daty su so zhašeli
 
 ## Autorefresh blocker
 

@@ -115,7 +115,7 @@ urlbar-result-menu-button =
 urlbar-result-menu-button-feedback = Adborth
     .title = Agor dewislen
 urlbar-result-menu-learn-more =
-    .label = Dysgu rhagor
+    .label = Darllen rhagor
     .accesskey = D
 urlbar-result-menu-remove-from-history =
     .label = Tynnu o'r hanes
@@ -305,7 +305,7 @@ quickactions-viewsource2 = Darllen Cod Gwreiddiol y Dudalen
 quickactions-cmd-viewsource = gweld ffynhonnell, ffynhonnell
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
-    .title = Dysgu rhagor am weithredoedd Cyflym
+    .title = Darllen rhagor am weithredoedd Cyflym
 
 ## Bookmark Panel
 
@@ -375,7 +375,7 @@ identity-https-only-info-turn-off3 = Os yw'r wefan yn ymddangos wedi torri, efal
 identity-https-only-info-no-upgrade = Methu uwchraddio'r cysylltiad o HTTP.
 identity-permissions-storage-access-header = Cwcis traws-gwefan
 identity-permissions-storage-access-hint = Gall y partïon hyn ddefnyddio cwcis traws-gwefan a data gwefan tra'ch bod chi ar y wefan hon.
-identity-permissions-storage-access-learn-more = Dysgu rhagor
+identity-permissions-storage-access-learn-more = Darllen rhagor
 identity-permissions-reload-hint = Efallai y bydd angen ail lwytho'r dudalen i newidiadau ddod ar waith.
 identity-clear-site-data =
     .label = Clirio Data Cwcis a Gwefan…
@@ -930,6 +930,24 @@ unified-extensions-button-quarantined =
     .tooltiptext =
         Estyniadau
         Nid oes caniatâd i rai estyniadau
+
+## Private browsing reset button
+
+reset-pbm-toolbar-button =
+    .label = Gorffen y Sesiwn Breifat
+    .tooltiptext = Gorffen y Sesiwn Breifat
+reset-pbm-panel-heading = Gorffen eich sesiwn breifat?
+reset-pbm-panel-description = Caewch bob tab preifat a dileu hanes, cwcis, a'r holl ddata gwefan arall.
+reset-pbm-panel-always-ask-checkbox =
+    .label = Gofyn i mi bob tro
+    .accesskey = G
+reset-pbm-panel-cancel-button =
+    .label = Diddymu
+    .accesskey = D
+reset-pbm-panel-confirm-button =
+    .label = Dileu data sesiwn
+    .accesskey = s
+reset-pbm-panel-complete = Data sesiwn preifat wedi'i ddileu
 
 ## Autorefresh blocker
 

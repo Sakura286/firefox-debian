@@ -912,6 +912,24 @@ unified-extensions-button-quarantined =
         Επεκτάσεις
         Ορισμένες επεκτάσεις δεν επιτρέπονται
 
+## Private browsing reset button
+
+reset-pbm-toolbar-button =
+    .label = Τερματισμός ιδιωτικής συνεδρίας
+    .tooltiptext = Τερματισμός ιδιωτικής συνεδρίας
+reset-pbm-panel-heading = Τερματισμός ιδιωτικής συνεδρίας;
+reset-pbm-panel-description = Κλείστε όλες τις ιδιωτικές καρτέλες και διαγράψτε το ιστορικό, τα cookies και όλα τα άλλα δεδομένα ιστοτόπων.
+reset-pbm-panel-always-ask-checkbox =
+    .label = Ερώτηση πάντα
+    .accesskey = Ε
+reset-pbm-panel-cancel-button =
+    .label = Ακύρωση
+    .accesskey = Α
+reset-pbm-panel-confirm-button =
+    .label = Διαγραφή δεδομένων συνεδρίας
+    .accesskey = Δ
+reset-pbm-panel-complete = Τα δεδομένα της ιδιωτικής συνεδρίας διαγράφηκαν
+
 ## Autorefresh blocker
 
 refresh-blocked-refresh-label = Το { -brand-short-name } εμπόδισε την αυτόματη ανανέωση της σελίδας.

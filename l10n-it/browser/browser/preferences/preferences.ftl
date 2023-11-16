@@ -472,6 +472,9 @@ browsing-use-smooth-scrolling =
 browsing-gtk-use-non-overlay-scrollbars =
     .label = Mostra sempre le barre di scorrimento
     .accesskey = o
+browsing-always-underline-links=
+    .label = Sottolinea sempre i link
+    .accesskey = k
 browsing-use-onscreen-keyboard =
     .label = Visualizza una tastiera touch quando necessario
     .accesskey = s
@@ -1014,9 +1017,9 @@ addressbar-locbar-engines-option =
 addressbar-locbar-quickactions-option =
     .label = Azioni rapide
     .accesskey = z
-addressbar-locbar-recentsearches-option =
-    .label = Ricerche recenti
-    .accesskey = R
+addressbar-locbar-showrecentsearches-option =
+    .label = Mostra ricerche recenti
+    .accesskey = r
 addressbar-suggestions-settings = Modifica le impostazioni relative ai suggerimenti dei motori di ricerca
 addressbar-quickactions-learn-more = Ulteriori informazioni
 
@@ -1315,11 +1318,3 @@ preferences-doh-manage-exceptions =
 desktop-folder-name = Desktop
 downloads-folder-name = Download
 choose-download-folder-title = Selezionare la cartella di download:
-
-
-
-
-
-
-
-

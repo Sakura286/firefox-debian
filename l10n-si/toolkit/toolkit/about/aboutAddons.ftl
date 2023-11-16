@@ -205,6 +205,13 @@ shortcuts-no-addons = ඔබට කිසිදු දිගුවක් සබ�
 shortcuts-no-commands = පහත දිගු සඳහා කෙටිමං නැත:
 shortcuts-input =
     .placeholder = කෙටිමඟක් ලියන්න
+shortcuts-browserAction2 = මෙවලම් තීරුව බොත්තම සක්‍රිය කරන්න
+shortcuts-pageAction = පිටු ක්‍රියාමාර්ග සක්‍රිය කරන්න
+shortcuts-sidebarAction = පැති තීරුව
+shortcuts-modifier-mac = Ctrl, Alt, හෝ ⌘ ඇතුළත් කරන්න
+shortcuts-modifier-other = Ctrl හෝ Alt ඇතුළත් කරන්න
+shortcuts-invalid = සංයෝජනය වලංගු නොවේ
+shortcuts-letter = අකුරක් ලියන්න
 shortcuts-system = { -brand-short-name } කෙටිමඟක් අභිබවීමට නොහැකිය
 # String displayed in warning label when there is a duplicate shortcut
 shortcuts-duplicate = අනුපිටපත් කෙටිමඟකි
@@ -311,6 +318,10 @@ addon-detail-reviews-link =
 # Variables:
 #   $addon (string) - Name of the add-on
 pending-uninstall-description = <span data-l10n-name="addon-name">{ $addon }</span> ඉවත් කර ඇත.
+# Variables:
+#   $addon (string) - Name of the add-on
+pending-uninstall-description2 =
+    .message = { $addon } ඉවත් කර ඇත.
 pending-uninstall-undo-button = පෙරසේ
 addon-detail-updates-label = ස්වයං යාවත්කාලයට ඉඩදෙන්න
 addon-detail-updates-radio-default = පෙරනිමි

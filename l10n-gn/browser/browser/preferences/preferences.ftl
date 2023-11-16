@@ -14,6 +14,7 @@ do-not-track-option-always =
 global-privacy-control-description =
     .label = Ejerure ñanduti rendápe ani ovende ha omoherakuã che mba’ekuaarã
     .accesskey = s
+non-technical-privacy-header = Ñanduti renda marandu’i ñemigua
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -66,8 +67,8 @@ close-button =
 
 ## Browser Restart Dialog
 
-feature-enable-requires-restart = { -brand-short-name } oñemoñepyrũjeyva’erã emyandy hag̃ua koichagua.
-feature-disable-requires-restart = { -brand-short-name } oñemoñepyrũjeyva’erã emboguete hag̃ua koichagua.
+feature-enable-requires-restart = { -brand-short-name } toñepyrũjey emyandy hag̃ua koichagua.
+feature-disable-requires-restart = { -brand-short-name } toñepyrũjey emboguete hag̃ua koichagua.
 should-restart-title = Ñepyrũjey { -brand-short-name }
 should-restart-ok = Emoñepyrũjey { -brand-short-name } ko’ág̃a
 cancel-no-restart-button = Heja
@@ -486,7 +487,7 @@ browsing-media-control =
     .accesskey = v
 browsing-media-control-learn-more = Kuaave
 browsing-cfr-recommendations =
-    .label = Eñe’eporã jepysokue rehe eikumdaha aja
+    .label = Eñe’ẽporã jepysokue rehe eikumdaha aja
     .accesskey = R
 browsing-cfr-features =
     .label = Eñe’ẽporã tembiapoitére eikundahakuévo
@@ -670,7 +671,7 @@ containers-remove-button =
 ## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
-sync-signedout-caption = Egueraha neñanduti nendive
+sync-signedout-caption = Eraha neñanduti nendive
 sync-signedout-description2 = Embojuehe nde rechaukaha, tembiasakue, tendayke, ñe’ẽñemi, moĩmbaha ha ñemoĩporã opaite ne mba’e’okápe.
 sync-signedout-account-signin3 =
     .label = Eike embojuehe hag̃ua…
@@ -809,7 +810,7 @@ sync-verification-sent-title = Jehechajey ñemondo
 #   $email (String): Email address of user's Firefox account.
 sync-verification-sent-body = Joajuha jehechajey rehegua oñemondo { $email }-pe.
 sync-verification-not-sent-title = Ndaikatúi oñemondo jehechajey
-sync-verification-not-sent-body = Ndaikatúi roguerahauka ñanduti veve jehechajeyrã ko’ag̃a, ikatu eha’ã ag̃ave.
+sync-verification-not-sent-body = Ndaikatúi rorahauka ñanduti veve jehechajeyrã ko’ág̃a, ikatu eha’ã ag̃amieve.
 
 ## Privacy Section
 
@@ -969,9 +970,16 @@ sitedata-cookies-exceptions =
 
 cookie-banner-handling-header = Kookie Banner Ñemomichĩ
 cookie-banner-handling-description = { -brand-short-name } omboykese ijehegui opaite kookie mba’ejerure umi tenda ojokupytývape.
+
+## Privacy Section - Cookie Banner Blocking
+
+cookie-banner-blocker-header = Ejoko Banner kookie rehegua
+cookie-banner-blocker-description = Peteĩ tenda oporandúramo oiporukuaápa kookie ñeikundaha ñemi ayvúpe jave, { -brand-short-name } ombotove ijeheguiete. Tenda ojokupytývape añoite.
 cookie-banner-learn-more = Kuaave
 forms-handle-cookie-banners =
     .label = Emomichĩ kookie banner
+cookie-banner-blocker-checkbox-label =
+    .label = Tomboyke ijehegui umi banner kookie rehegua
 
 ## Privacy Section - Address Bar
 
@@ -1002,6 +1010,9 @@ addressbar-locbar-engines-option =
 addressbar-locbar-quickactions-option =
     .label = Jeku’e pya’e
     .accesskey = Q
+addressbar-locbar-showrecentsearches-option =
+    .label = Ehechauka ojeheka ramóva
+    .accesskey = r
 addressbar-suggestions-settings = Jerohoryvéva jehekaha mongu’eha je’epyre moambue
 addressbar-quickactions-learn-more = Kuaave
 
@@ -1271,7 +1282,7 @@ preferences-doh-setting-default =
 preferences-doh-default-desc = { -brand-short-name } oikuaa oiporúta vove DNS hekorosãva omo’ã hag̃ua nde rekoñemi.
 preferences-doh-default-detailed-desc-1 = Eiporu DNS hekorosãva tendaguasu ikatuhápe
 preferences-doh-default-detailed-desc-2 = Eiporu DNS rechaporãha ijypykuéva oĩramo apañuãi DNS hekorosãva me’ẽhára ndive
-preferences-doh-default-detailed-desc-3 = Eiporu me’ẽhara ag̃uigua ikatúramo
+preferences-doh-default-detailed-desc-3 = Eiporu me’ẽhára ag̃uigua ikatúramo
 preferences-doh-default-detailed-desc-4 = Eipe’a pe VPN, pehẽngue jehecharã térã mba’apohaguasu oñemyandývo
 preferences-doh-default-detailed-desc-5 = Eipe’a pe pyha he’ívo { -brand-short-name }-pe ani hag̃ua oiporu DNS hekorosãva
 preferences-doh-setting-enabled =

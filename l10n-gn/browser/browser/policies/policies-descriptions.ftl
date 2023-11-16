@@ -50,7 +50,7 @@ policy-DisableProfileImport = Eipe’a poravorã mbohapeha egueru hag̃ua mba’
 policy-DisableProfileRefresh = Eipe’a votõ Myanyhẽjey { -brand-short-name } about:support kuatyaroguépe.
 policy-DisableSafeMode = Eipe’a tembiapoite emoñepyrũ hag̃ua tekorosã rekópe. Kuaarã: haiha taiguasúva eike hag̃ua tekorosã rekópe ikatu eipe’a Windows rupive añoite eiporúvo aty porureko.
 policy-DisableSecurityBypass = Ani eheja poruhárape ohejareívo tekorosã rehegua.
-policy-DisableSetAsDesktopBackground = Eipe’a pe poravorã mbohekopyréva mba’erechaha ruguarã ta’angápe g̃uarãva.
+policy-DisableSetAsDesktopBackground = Eipe’a pe poravorã mbohekopyréva mba’erechaha ruguarã ta’ãngápe g̃uarãva.
 policy-DisableSystemAddonUpdate = Ani eheja kundahárape omohenda ha ombohekopyahu apopyvusu moĩmbaha.
 policy-DisableTelemetry = Eipe’aite Telemetría.
 policy-DisableThirdPartyModuleBlocking = Emboyke poruháragui ani ojoko ta’ãha mbohapyháva oikekuaáva { -brand-short-name } mba’eapópe.
@@ -62,7 +62,7 @@ policy-DownloadDirectory = Emoha’eño ha ejoko marandurenda mboguejerã.
 # “lock” means that the user won’t be able to change this setting
 policy-EnableTrackingProtection = Embojuruja térã eipe’a tetepy jejoko ha ejoko ejaposérõnte.
 # “lock” means that the user won’t be able to change this setting
-policy-EncryptedMediaExtensions = Emyandy térã embogue Jepysokue papapypyréva ha, ejaposéramo, ejoko.
+policy-EncryptedMediaExtensions = Emyandy térã embogue Jepysokue papapypyréva ha, ejaposérõ, ejoko.
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = Embogue umi ñe’ẽñemi oñemopyendáva jeipyso rehe umi vore ha’etévape g̃uarã umi tenda rupi.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
@@ -103,7 +103,7 @@ policy-PasswordManagerEnabled = Embojuruja ñe’ẽñemi ñongatu ñe’ẽñem
 policy-PasswordManagerExceptions = Eñeha’ã { -brand-short-name } ani eñongatu pe’aha tenda ha’etévape.
 # PDF.js and PDF should not be translated
 policy-PDFjs = Eipe’a térã emboheko PDF.js, PDF jehechaha oĩva { -brand-short-name } ryepýpe.
-policy-Permissions2 = Emboheko ñemoneĩ ta’anganohẽha, ñe’ẽatãha, tendaite, marandu’í ha ñembohetápe g̃uarã.
+policy-Permissions2 = Emboheko ñemoneĩ ta’ãnganohẽha, ñe’ẽatãha, tendaite, marandu’í ha ñembohetápe g̃uarã.
 policy-PictureInPicture = Emyandy térã embogue Picture-in-Picture.
 policy-PopupBlocking = Emoneĩ ndahetái ñanduti rendápe ohechaukávo ovetã iñapysẽva ijypykue rupi.
 policy-Preferences = Emboheko ha ejoko tepykue jeguerohoryvéva aty’ípe g̃uarã.

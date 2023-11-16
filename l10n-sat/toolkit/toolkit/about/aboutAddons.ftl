@@ -171,7 +171,6 @@ extensions-warning-update-security2 =
     .message = ᱮᱰ-ᱟᱹᱱ ᱟᱹᱯᱛᱤ ᱧᱮᱞ ᱫᱚ ᱵᱟᱝ ᱦᱩᱭ ᱦᱚᱪᱚ ᱵᱟᱠᱟᱱᱟ ᱾ ᱟᱢ ᱦᱟᱹᱞᱤ ᱠᱚ ᱫᱟᱨᱟᱭ ᱛᱮ ᱥᱩᱞᱟᱹᱱᱟᱢᱟ ᱫᱟᱲᱮᱭᱟᱜ ᱟ ᱾
 extensions-warning-update-security-button = ᱦᱩᱭ ᱦᱚᱪᱚ
     .title = ᱮᱰ-ᱟᱹᱱ ᱦᱟᱹᱞᱤ ᱧᱮᱸᱞ ᱦᱩᱭ ᱦᱚᱪᱚ ᱛᱮᱭᱟᱨ ᱢᱮ
-extensions-warning-imported-addons = ᱫᱟᱭᱟᱠᱟᱛᱮ ᱮᱠᱥᱴᱮᱱᱥᱚᱱ ᱠᱚᱣᱟᱜ ᱵᱚᱦᱟᱞ ᱴᱷᱟᱹᱣᱠᱟᱹᱭ ᱢᱮ ᱡᱟᱦᱟᱸ ᱫᱚ { -brand-short-name } ᱛᱮ ᱞᱟᱫᱮᱜ ᱠᱟᱱᱟ ᱾
 extensions-warning-imported-addons2 =
     .message = ᱫᱟᱭᱟᱠᱟᱛᱮ ᱮᱠᱥᱴᱮᱱᱥᱚᱱ ᱠᱚᱣᱟᱜ ᱵᱚᱦᱟᱞ ᱴᱷᱟᱹᱣᱠᱟᱹᱭ ᱢᱮ ᱡᱟᱦᱟᱸ ᱫᱚ { -brand-short-name } ᱛᱮ ᱞᱟᱫᱮᱜ ᱠᱟᱱᱟ ᱾
 extensions-warning-imported-addons-button = ᱮᱠᱥᱴᱮᱱᱥᱚᱱ ᱵᱚᱦᱟᱞ ᱢᱮ
@@ -369,6 +368,10 @@ addon-detail-reviews-link =
 # Variables:
 #   $addon (string) - Name of the add-on
 pending-uninstall-description = <span data-l10n-name="addon-name">{ $addon }</span> ᱫᱚ ᱚᱪᱚᱜ ᱮᱱᱟ ᱾
+# Variables:
+#   $addon (string) - Name of the add-on
+pending-uninstall-description2 =
+    .message = { $addon } ᱫᱚ ᱚᱪᱚᱜ ᱮᱱᱟ ᱾
 pending-uninstall-undo-button = ᱨᱩᱣᱟᱹᱲ
 addon-detail-updates-label = ᱟᱡ ᱛᱮ ᱦᱟᱹᱞᱤᱭᱟᱹᱠ ᱪᱷᱚᱣᱟᱜ ᱢᱮ
 addon-detail-updates-radio-default = ᱢᱩᱞ

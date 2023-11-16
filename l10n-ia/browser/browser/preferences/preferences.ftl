@@ -14,6 +14,7 @@ do-not-track-option-always =
 global-privacy-control-description =
     .label = Demandar al sitos web de non vender ni compartir mi datos
     .accesskey = v
+non-technical-privacy-header = Preferentias de confidentialitate del sito
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -860,7 +861,7 @@ forms-primary-pw-change =
 # Leave this message empty if the translation for "Primary Password" matches
 # "Master Password" in your language. If you're editing the FTL file directly,
 # use { "" } as the value.
-forms-primary-pw-former-name = Formalmente note como contrasigno maestro
+forms-primary-pw-former-name = Anteriormente cognoscite como contrasigno maestro
 forms-primary-pw-fips-title = Tu es actualmente in modo FIPS. Tal modo require un contrasigno primari non vacue.
 forms-master-pw-fips-desc = Le cambio de contrasigno ha fallite
 forms-windows-sso =
@@ -969,9 +970,16 @@ sitedata-cookies-exceptions =
 
 cookie-banner-handling-header = Reduction de banner pro le cookies
 cookie-banner-handling-description = { -brand-short-name } automaticamente tenta rejectar requestas de cookies sur bandieras pro cookies, sur le sitos supportate.
+
+## Privacy Section - Cookie Banner Blocking
+
+cookie-banner-blocker-header = Blocator de bandiera pro cookie
+cookie-banner-blocker-description = Quando un sito demanda si illes pote usar cookies in le modo navigation private, { -brand-short-name } automaticamente refusa pro te. Solo sur sitos supportate.
 cookie-banner-learn-more = Pro saper plus
 forms-handle-cookie-banners =
     .label = Reducer bandieras pro cookies
+cookie-banner-blocker-checkbox-label =
+    .label = Refusar automaticamente bandieras pro cookie
 
 ## Privacy Section - Address Bar
 
@@ -1001,6 +1009,9 @@ addressbar-locbar-engines-option =
     .accesskey = o
 addressbar-locbar-quickactions-option =
     .label = Actiones rapide
+    .accesskey = r
+addressbar-locbar-showrecentsearches-option =
+    .label = Monstrar recercas recente
     .accesskey = r
 addressbar-suggestions-settings = Cambiar le preferentias pro le suggestiones del motor de recerca
 addressbar-quickactions-learn-more = Pro saper plus

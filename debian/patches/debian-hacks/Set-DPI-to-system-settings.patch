@@ -7,10 +7,10 @@ Subject: Set DPI to system settings
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/modules/libpref/init/StaticPrefList.yaml b/modules/libpref/init/StaticPrefList.yaml
-index aaf8e87..25334df 100644
+index ba2705d..c1b0831 100644
 --- a/modules/libpref/init/StaticPrefList.yaml
 +++ b/modules/libpref/init/StaticPrefList.yaml
-@@ -8223,7 +8223,7 @@
+@@ -8256,7 +8256,7 @@
  # interpretation of physical units such as "pt".
  - name: layout.css.dpi
    type: int32_t

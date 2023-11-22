@@ -3,11 +3,22 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = Dërgojuni sajteve një sinjal “Mos Më Gjurmo” se nuk doni të ndiqeni
+do-not-track-description2 =
+    .label = Dërgoju sajteve një kërkesë “Mos Më Gjurmoni”
+    .accesskey = D
 do-not-track-learn-more = Mësoni më tepër
 do-not-track-option-default-content-blocking-known =
     .label = Vetëm kur { -brand-short-name }-i është rregulluar të bllokojë gjurmues të njohur
 do-not-track-option-always =
     .label = Përherë
+global-privacy-control-description =
+    .label = Thuaju sajteve të mos shesin apo japin të dhëna të miat
+    .accesskey = u
+non-technical-privacy-header = Parapëlqime Privatësie Sajti
+# Do not translate.
+# "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
+# included to facilitate power-user search of the about:preferences page.
+global-privacy-control-search = Kontroll Global Privatësie (GPC)
 settings-page-title = Rregullime
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
@@ -116,6 +127,10 @@ set-as-my-default-browser =
 startup-restore-windows-and-tabs =
     .label = Hapni dritare dhe skeda të mëparshme
     .accesskey = H
+windows-launch-on-login =
+    .label = Hape { -brand-short-name }-in automatikisht, kur niset kompjuteri juaj
+    .accesskey = H
+windows-launch-on-login-disabled = Ky parapëlqim është çaktivizuar në Windows. Për ta ndryshuar, vizitoni <a data-l10n-name="startup-link">Startup Apps</a> te rregullime Sistemi.
 startup-restore-warn-on-quit =
     .label = T’ju sinjalizojë, kur dilni e mbyllni shfletuesin
 disable-extension =
@@ -457,6 +472,9 @@ browsing-use-onscreen-keyboard =
 browsing-use-cursor-navigation =
     .label = Përdor përherë taste kursori për lëvizje brenda faqesh
     .accesskey = u
+browsing-use-full-keyboard-navigation =
+    .label = Përdorni tastin Tab për të kaluar fokusin nga kontrollet e formularit te lidhjet dhe anasjelltas
+    .accesskey = T
 browsing-search-on-start-typing =
     .label = Kërko për tekst, kur niset të shtypet
     .accesskey = t
@@ -716,6 +734,7 @@ prefs-syncing-button =
 
 ## The list of things currently syncing.
 
+sync-syncing-across-devices-heading = Po bëni njëkohësim të këtyre objekteve në krejt pajisjet tuaja të lidhura:
 sync-currently-syncing-bookmarks = Faqerojtës
 sync-currently-syncing-history = Historik
 sync-currently-syncing-tabs = Skeda të hapura
@@ -737,6 +756,7 @@ sync-choose-what-to-sync-dialog3 =
     .buttonaccesskeyaccept = R
     .buttonlabelextra2 = Shkëputni…
     .buttonaccesskeyextra2 = u
+sync-choose-dialog-subtitle = Ndryshimet te lista e objekteve për t’u njëkohësuar do të pasqyrohen nëpër krejt pajisjet tuaja të lidhura.
 sync-engine-bookmarks =
     .label = Faqerojtës
     .accesskey = F
@@ -815,6 +835,8 @@ forms-breach-alerts =
     .label = Shfaq sinjalizime rreth fjalëkalimesh për sajte të cenuar
     .accesskey = f
 forms-breach-alerts-learn-more-link = Mësoni më tepër
+preferences-relay-integration-checkbox =
+    .label = Sugjero maska { -relay-brand-name } email-i, për të mbrojtur adresën tuaj email
 relay-integration-learn-more-link = Mësoni më tepër
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =
@@ -928,6 +950,8 @@ sitedata-option-block-cross-site-tracking-cookies =
     .label = Cookies gjurmimi nga sajte në sajte
 sitedata-option-block-unvisited =
     .label = Cookies nga sajte të pavizituar
+sitedata-option-block-all-cross-site-cookies =
+    .label = Krejt cookie-t “cross-site” (mund të shkaktojë mosfunksionim të disa sajteve)
 sitedata-option-block-all =
     .label = Krejt cookie-t (do të shkaktojë mosfunksionim sajtesh)
 sitedata-clear =
@@ -944,9 +968,16 @@ sitedata-cookies-exceptions =
 
 cookie-banner-handling-header = Reduktim Banderolash Për Cookie-t
 cookie-banner-handling-description = { -brand-short-name }-i provon të hedhë poshtë automatikisht kërkesat për cookies në banderola cookie-sh, në sajtet që e mbulojnë.
+
+## Privacy Section - Cookie Banner Blocking
+
+cookie-banner-blocker-header = Bllokues Banderolash Cookie-sh
+cookie-banner-blocker-description = Kur një sajt pyet nëse mund të përdorë “cookies” nën mënyrën shfletim privat, { -brand-short-name }-i i hedh poshtë automatikisht për ju. Vetëm në sajte që e mbulojnë këtë veprim.
 cookie-banner-learn-more = Mësoni Më Tepër
 forms-handle-cookie-banners =
     .label = Redukto Banderola për Cookie-t
+cookie-banner-blocker-checkbox-label =
+    .label = Hidhni poshtë automatikisht banderola cookie-sh
 
 ## Privacy Section - Address Bar
 
@@ -958,6 +989,9 @@ addressbar-locbar-history-option =
 addressbar-locbar-bookmarks-option =
     .label = Faqerojtësit
     .accesskey = F
+addressbar-locbar-clipboard-option =
+    .label = E papastër
+    .accesskey = a
 addressbar-locbar-openpage-option =
     .label = Skeda të hapura
     .accesskey = S
@@ -974,6 +1008,9 @@ addressbar-locbar-engines-option =
 addressbar-locbar-quickactions-option =
     .label = Veprime të shpejta
     .accesskey = V
+addressbar-locbar-showrecentsearches-option =
+    .label = Shfaq kërkime së fundi
+    .accesskey = k
 addressbar-suggestions-settings = Ndryshoni parapëlqimet mbi sugjerime nga motorë kërkimi
 addressbar-quickactions-learn-more = Mësoni më tepër
 
@@ -983,6 +1020,10 @@ content-blocking-enhanced-tracking-protection = Mbrojtje e Thelluar Nga Gjurmimi
 content-blocking-section-top-level-description = Gjurmuesit ju ndjekin nëpër internet për të grumbulluar të dhëna rreth zakoneve dhe interesave tuaja të shfletimit. { -brand-short-name }-i bllokon mjaft prej këtyre gjurmuesve dhe programtheve të tjerë dashakeqë.
 content-blocking-learn-more = Mësoni më tepër
 content-blocking-fpi-incompatibility-warning = Po përdorni Izolim Pale të Parë (FPI), çka anashkalon disa nga rregullimet për cookie-t në { -brand-short-name }.
+# There is no need to translate "Resist Fingerprinting (RFP)". This is a
+# feature that can only be enabled via about:config, and it's not exposed to
+# standard users (e.g. via Settings).
+content-blocking-rfp-incompatibility-warning = Po përdorni Resist Fingerprinting (RFP), që zëvendëson disa nga rregullimet e { -brand-short-name }-it për mbrojtje ndaj krijimi shenjash gishtash. Kjo mund të sjellë prishjen e funksionimit të disa sajteve.
 
 ## These strings are used to define the different levels of
 ## Enhanced Tracking Protection.
@@ -1005,6 +1046,7 @@ content-blocking-etp-strict-desc = Mbrojtje më e fortë, por mund të shkaktoj�
 content-blocking-etp-custom-desc = Zgjidhni cilët gjurmues dhe programthe të bllokohen.
 content-blocking-etp-blocking-desc = { -brand-short-name }-i bllokon as vijon:
 content-blocking-private-windows = Lëndë gjurmimi në Dritare Private
+content-blocking-cross-site-cookies-in-all-windows2 = “Cross-site cookies” në krejt dritaret
 content-blocking-cross-site-tracking-cookies = Cookies gjurmimi nga sajte në sajte
 content-blocking-all-cross-site-cookies-private-windows = “Cross-site cookies” në Dritare Private
 content-blocking-cross-site-tracking-cookies-plus-isolate = Cookie-t për gjurmim nga sajti në sajt dhe izolo cookie-t e mbetura
@@ -1014,6 +1056,10 @@ content-blocking-unvisited-cookies = Cookies nga sajte të pavizituar
 content-blocking-all-windows-tracking-content = Gjurmim lënde në krejt dritaret
 content-blocking-cryptominers = Nxjerrës kriptomonedhash
 content-blocking-fingerprinters = Krijues shenjash gishtash
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices. And
+# the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-known-and-suspected-fingerprinters = Krijues shenjash gishtash të dyshuar dhe të ditur
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 
@@ -1052,6 +1098,18 @@ content-blocking-cryptominers-label =
 content-blocking-fingerprinters-label =
     .label = Krijues shenjash gishtash
     .accesskey = K
+# Browser fingerprinting is a method of tracking users by the configuration and settings information (their "digital fingerprint")
+# that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
+#
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices.
+content-blocking-known-fingerprinters-label =
+    .label = Krijues shenjash gishtash të ditur
+    .accesskey = K
+# The suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-suspected-fingerprinters-label =
+    .label = Krijues shenjash gishtash të dyshuar
+    .accesskey = d
 
 ## Privacy Section - Tracking
 
@@ -1114,8 +1172,10 @@ permissions-addon-exceptions =
 ## Privacy Section - Data Collection
 
 collection-header = Grumbullim dhe Përdorim të Dhënash nga { -brand-short-name }-i
+collection-header2 = Grumbullim dhe Përdorim të Dhënash nga { -brand-short-name }-i
+    .searchkeywords = telemetri
 collection-description = Përpiqemi t’ju japim mundësi zgjedhjesh dhe grumbullojmë vetëm ç’na duhet për të ofruar dhe përmirësuar { -brand-short-name }-in për këdo. Kërkojmë përherë leje, përpara se të marrim të dhëna personale.
-collection-privacy-notice = Shënim Mbi Privatësinë
+collection-privacy-notice = Shënim Privatësie
 collection-health-report-telemetry-disabled = S’e lejoni më { -vendor-short-name } të marrë të dhëna teknike dhe ndërveprimesh. Krejt të dhënat e dikurshme do të fshihen brenda 30 ditësh.
 collection-health-report-telemetry-disabled-link = Mësoni më tepër
 collection-health-report =
@@ -1170,6 +1230,9 @@ certs-view =
 certs-devices =
     .label = Pajisje Sigurie…
     .accesskey = P
+certs-thirdparty-toggle =
+    .label = Lejojeni { -brand-short-name }-in të besojë automatikisht dëshmi rrënjë palësh të treta që instaloni
+    .accesskey = L
 space-alert-over-5gb-settings-button =
     .label = Hap Rregullimet
     .accesskey = H
@@ -1190,6 +1253,60 @@ httpsonly-radio-disabled =
 
 ## DoH Section
 
+preferences-doh-header = DNS përmes HTTPS-je
+preferences-doh-description = Domain Name System (DNS) përmes HTTPS-së e dërgon kërkesën tuaj për një emër përkatësie përmes një lidhjeje të fshehtëzuar, duke krijuar një DNS të siguruar dhe duke e bërë më të vështirë për të tjerët të shohin se në cilin sajt po shkoni.
+# Variables:
+#   $status (string) - The status of the DoH connection
+preferences-doh-status = Gjendje: { $status }
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = Furnizues: { $name }
+# This is displayed instead of $name in preferences-doh-resolver
+# when the DoH URL is not a valid URL
+preferences-doh-bad-url = URL e pavlefshme
+preferences-doh-steering-status = Duke përdorur furnizues vendor
+preferences-doh-status-active = Aktive
+preferences-doh-status-disabled = Off
+# Variables:
+#   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
+preferences-doh-status-not-active = Jo aktive ({ $reason })
+preferences-doh-group-message = Aktivizoni DNS të siguruar, duke përdorur:
+preferences-doh-expand-section =
+    .tooltiptext = Më tepër hollësi
+preferences-doh-setting-default =
+    .label = Mbrojtje Parazgjedhje
+    .accesskey = M
+preferences-doh-default-desc = { -brand-short-name }-i vendos kur të përdoret DNS i siguruar, për të mbrojtur privatësinë tuaj.
+preferences-doh-default-detailed-desc-1 = Në rajone ku është e mundur, përdor DNS të siguruar
+preferences-doh-default-detailed-desc-2 = Përdorni ftilluesin tuaj parazgjedhje DNS, nëse ka ndonjë problem me furnizuesin e DNS-së të siguruar
+preferences-doh-default-detailed-desc-3 = Përdor një furnizues vendor, në qoftë e mundur
+preferences-doh-default-detailed-desc-4 = Çaktivizoje, kur janë aktive VPN-ja, kontrolli prindëror dhe rregulla ndërmarrjeje
+preferences-doh-default-detailed-desc-5 = Çaktivizoje, kur një rrjet i kërkon { -brand-short-name }-it të mos përdorë DNS të siguruar
+preferences-doh-setting-enabled =
+    .label = Shtim Mbrojtjeje
+    .accesskey = M
+preferences-doh-enabled-desc = Ju keni kontroll kur të përdoret DNS dhe zgjidhet furnizuesi juaj
+preferences-doh-enabled-detailed-desc-1 = Përdorni furnizuesin që përzgjodhët
+preferences-doh-enabled-detailed-desc-2 = Përdoreni ftilluesin tuaj parazgjedhje të DNS-ve vetën nëse ka ndonjë problem me DNS të siguruar
+preferences-doh-setting-strict =
+    .label = Mbrojtje Maksimale
+    .accesskey = M
+preferences-doh-strict-desc = { -brand-short-name }-i do të përdorë përherë DNS të siguruar. Do të shihni një sinjalizim për rrezik sigurie, para se të përdorim sistemin tuaj për DNS.
+preferences-doh-strict-detailed-desc-1 = Përdorni vetëm furnizuesin që përzgjodhët
+preferences-doh-strict-detailed-desc-2 = Sinjalizo gjithmonë, nëse s’ka DNS të siguruar
+preferences-doh-strict-detailed-desc-3 = Nëse s’ka DNS të siguruar, sajtet s’do të ngarkohen apo funksionojnë si duhet
+preferences-doh-setting-off =
+    .label = Off
+    .accesskey = O
+preferences-doh-off-desc = Përdorni ftilluesin tuaj DNS parazgjedhje
+preferences-doh-checkbox-warn =
+    .label = Sinjalizo, nëse një palë e tretë pengon aktivisht DNS të siguruar
+    .accesskey = S
+preferences-doh-select-resolver = Zgjidhni furnizues:
+preferences-doh-exceptions-description = { -brand-short-name }-i s’do të përdorë DNS të siguruar në këto sajte
+preferences-doh-manage-exceptions =
+    .label = Administroni Përjashtime…
+    .accesskey = A
 
 ## The following strings are used in the Download section of settings
 

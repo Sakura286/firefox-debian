@@ -14,6 +14,7 @@ do-not-track-option-always =
 global-privacy-control-description =
     .label = أخبر مواقع الويب بعدم بيع بياناتي أو مشاركتها
     .accesskey = ش
+non-technical-privacy-header = تفضيلات خصوصية الموقع
 settings-page-title = الإعدادات
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
@@ -79,6 +80,21 @@ restart-later = أعِد التشغيل لاحقًا
 ## Variables:
 ##   $name (string) - Name of the extension
 
+# This string is shown to notify the user that the password manager setting
+# is being controlled by an extension
+extension-controlling-password-saving = يتحكم <img data-l10n-name="icon"/><strong>{ $name }</strong> في هذا الإعداد.
+# This string is shown to notify the user that their notifications permission
+# is being controlled by an extension.
+extension-controlling-web-notifications = يتحكم <img data-l10n-name="icon"/><strong>{ $name }</strong> في هذا الإعداد.
+# This string is shown to notify the user that Container Tabs
+# are being enabled by an extension.
+extension-controlling-privacy-containers = يتطلب <img data-l10n-name="icon"/><strong>{ $name }</strong> ألسنة الحاوية.
+# This string is shown to notify the user that their content blocking "All Detected Trackers"
+# preferences are being controlled by an extension.
+extension-controlling-websites-content-blocking-all-trackers = يتحكم <img data-l10n-name="icon"/><strong>{ $name }</strong> في هذا الإعداد.
+# This string is shown to notify the user that their proxy configuration preferences
+# are being controlled by an extension.
+extension-controlling-proxy-config = يتحكم <img data-l10n-name ="icon"/> <strong>{ $name }</strong> في كيفية اتصال { -brand-short-name } بالإنترنت.
 # This string is shown after the user disables an extension to notify the user
 # how to enable an extension that they disabled.
 #
@@ -112,6 +128,7 @@ startup-restore-warn-on-quit =
 disable-extension =
     .label = عطّل الامتداد
 preferences-data-migration-header = استورد بيانات المتصفح
+preferences-data-migration-description = استورد العلامات وكلمات السر والتأريخ وبيانات الملء الآلي إلى { -brand-short-name }.
 preferences-data-migration-button =
     .label = استورد البيانات
     .accesskey = د
@@ -192,9 +209,34 @@ containers-remove-cancel-button = لا تزِل هذه الحاوية
 
 language-and-appearance-header = اللغة و المظهر
 preferences-web-appearance-header = مظهر الموقع
+preferences-web-appearance-description = تكيف بعض المواقع مخطط ألوانها بناء على تفضيلاتك. أختر مخطط الألوان الذي تريد إستخدامه لهذه المواقع.
 preferences-web-appearance-choice-auto = تلقائي
 preferences-web-appearance-choice-light = فاتح
 preferences-web-appearance-choice-dark = داكن
+preferences-web-appearance-choice-tooltip-auto =
+    .title = غيّر تلقائيًا خلفيات الموقع و المحتوى بناءً على إعدادات نظامك و سمة { -brand-short-name }.
+preferences-web-appearance-choice-tooltip-light =
+    .title = استخدم مظهرًا فاتحً لخلفيات موقع الويب ومحتواه.
+preferences-web-appearance-choice-tooltip-dark =
+    .title = استخدم مظهرًا داكنًا لخلفيات موقع الويب ومحتواه.
+preferences-web-appearance-choice-input-auto =
+    .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
+preferences-web-appearance-choice-input-light =
+    .aria-description = { preferences-web-appearance-choice-tooltip-light.title }
+preferences-web-appearance-choice-input-dark =
+    .aria-description = { preferences-web-appearance-choice-tooltip-dark.title }
+# This can appear when using windows HCM or "Override colors: always" without
+# system colors.
+preferences-web-appearance-override-warning = إن اختياراتك للألوان تهيمن على مظهر موقع الويب. <a data-l10n-name="colors-link">إدارة الألوان</a>
+# This message contains one link. It can be moved within the sentence as needed
+# to adapt to your language, but should not be changed.
+preferences-web-appearance-footer = أدِر سمات { -brand-short-name } في الامتدادات والسمات <a data-l10n-name="themes-link"></a>
+preferences-colors-header = الألوان
+preferences-colors-description = تجاوز ألوان { -brand-short-name } الافتراضية للنص، و خلفيات الموقع، و الروابط.
+preferences-colors-manage-button =
+    .label = أدِر الألوان…
+    .accesskey = ر
+preferences-fonts-header = الخطوط
 default-font = الخط المبدئي
     .accesskey = ط
 default-font-size = الحجم
@@ -337,6 +379,7 @@ applications-use-os-default-label =
 
 ##
 
+applications-handle-new-file-types-description = ما الذي يجب أن يفعله { -brand-short-name } مع الملفات الأخرى؟
 applications-save-for-new-types =
     .label = احفظ الملفات
     .accesskey = ح
@@ -373,6 +416,9 @@ update-application-warning-cross-user-setting = سيُطبّق هذا الإعد
 update-application-use-service =
     .label = استخدم خدمة تعمل في الخلفية لتنصيب التحديثات
     .accesskey = خ
+update-application-suppress-prompts =
+    .label = أظهر عدد أقل من مطالبات إشعارات التحديث
+    .accesskey = ن
 update-setting-write-failure-title2 = حدث عُطل أثناء تحديث الإعدادات
 # Variables:
 #   $path (string) - Path to the configuration file
@@ -418,6 +464,9 @@ browsing-use-autoscroll =
 browsing-use-smooth-scrolling =
     .label = استخدم اللّف السلس
     .accesskey = خ
+browsing-gtk-use-non-overlay-scrollbars =
+    .label = أظهِر أشرطة التمرير دائمًا
+    .accesskey = ش
 browsing-use-onscreen-keyboard =
     .label = اعرض لوحة مفاتيح باللمس عند الضرورة
     .accesskey = م
@@ -568,6 +617,11 @@ search-suggestions-option =
 search-show-suggestions-url-bar-option =
     .label = أظهر اقتراحات البحث في نتائج شريط العناوين
     .accesskey = ت
+# With this option enabled, on the search results page
+# the URL will be replaced by the search terms in the address bar
+# when using the current default search engine.
+search-show-search-term-option =
+    .label = عرض كلمات البحث بدلا من المسار في صفحة نتائج محرك البحث المبدئي
 # This string describes what the user will observe when the system
 # prioritizes search suggestions over browsing history in the results
 # that extend down from the address bar. In the original English string,
@@ -685,6 +739,7 @@ prefs-syncing-button =
 
 ## The list of things currently syncing.
 
+sync-syncing-across-devices-heading = أنت تُزامن هذه العناصر عبر جميع أجهزتك المتصلة:
 sync-currently-syncing-bookmarks = العلامات
 sync-currently-syncing-history = التأريخ
 sync-currently-syncing-tabs = الألسنة المفتوحة
@@ -706,6 +761,7 @@ sync-choose-what-to-sync-dialog3 =
     .buttonaccesskeyaccept = ح
     .buttonlabelextra2 = اقطع الاتصال…
     .buttonaccesskeyextra2 = ق
+sync-choose-dialog-subtitle = ستعكس التغييرات على قائمة العناصر المراد مزامنة عبر كل أجهزتك المتصلة.
 sync-engine-bookmarks =
     .label = علاماتي
     .accesskey = م
@@ -784,6 +840,8 @@ forms-breach-alerts =
     .label = اعرض تنبيهات بكلمات السر المتسرّبة من المواقع
     .accesskey = ت
 forms-breach-alerts-learn-more-link = اطّلع على المزيد
+preferences-relay-integration-checkbox =
+    .label = اقترح أقنعة بريد { -relay-brand-name } لحماية عنوان بريدك الإلكتروني
 relay-integration-learn-more-link = اطّلع على المزيد
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =
@@ -895,8 +953,12 @@ sitedata-option-block-cross-site-trackers =
     .label = المتعقّبات بين المواقع
 sitedata-option-block-cross-site-tracking-cookies =
     .label = الكعكات التي تتعقّبك بين المواقع
+sitedata-option-block-cross-site-cookies =
+    .label = متعقّبات الكعكات التي تعبر المواقع، واعزل الكعكات الأخرى بين المواقع
 sitedata-option-block-unvisited =
     .label = الكعكات من المواقع غير المُزارة
+sitedata-option-block-all-cross-site-cookies =
+    .label = كل الكعكات بين المواقع (قد تتسبب بتعطُل المواقع)
 sitedata-option-block-all =
     .label = كل الكعكات (يمكن أن تعطب المواقع هكذا)
 sitedata-clear =
@@ -912,6 +974,10 @@ sitedata-cookies-exceptions =
 ## Privacy Section - Cookie Banner Handling
 
 
+## Privacy Section - Cookie Banner Blocking
+
+cookie-banner-learn-more = اطّلع على المزيد
+
 ## Privacy Section - Address Bar
 
 addressbar-header = شريط العناوين
@@ -922,6 +988,9 @@ addressbar-locbar-history-option =
 addressbar-locbar-bookmarks-option =
     .label = العلامات
     .accesskey = ع
+addressbar-locbar-clipboard-option =
+    .label = الحافظة
+    .accesskey = ظ
 addressbar-locbar-openpage-option =
     .label = الألسنة المفتوحة
     .accesskey = ف
@@ -935,13 +1004,21 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-engines-option =
     .label = محركات البحث
     .accesskey = ح
+addressbar-locbar-quickactions-option =
+    .label = إجراءات سريعة
+    .accesskey = س
+addressbar-locbar-recentsearches-option =
+    .label = عمليات البحث الحديثة
+    .accesskey = م
 addressbar-suggestions-settings = غيّر تفضيلات اقتراحات محرّك البحث
+addressbar-quickactions-learn-more = اطّلع على المزيد
 
 ## Privacy Section - Content Blocking
 
 content-blocking-enhanced-tracking-protection = الحماية الموسّعة من التعقب
 content-blocking-section-top-level-description = تحاول المتعقّبات معرفة ما تفعل على الشبكة دومًا وجمع المعلومات التي تخصّ عاداتك في التصفّح كما واهتماماتك. يحجب { -brand-short-name } أكثر هذه المتعقّبات وغيرها من سكربتات ضارة.
 content-blocking-learn-more = اطّلع على المزيد
+content-blocking-fpi-incompatibility-warning = أنت تستخدم عزل الطرف الأول (FPI)، والذي يتخطى بعض إعدادات كعكات { -brand-short-name }.
 
 ## These strings are used to define the different levels of
 ## Enhanced Tracking Protection.
@@ -1034,6 +1111,9 @@ permissions-microphone = الميكروفون
 permissions-microphone-settings =
     .label = الإعدادات…
     .accesskey = ع
+permissions-speaker-settings =
+    .label = الإعدادات…
+    .accesskey = د
 permissions-notification = التنبيهات
 permissions-notification-settings =
     .label = الإعدادات…
@@ -1059,6 +1139,8 @@ permissions-addon-exceptions =
 ## Privacy Section - Data Collection
 
 collection-header = جمع { -brand-short-name } للبيانات و استخدامها
+collection-header2 = جمع { -brand-short-name } للبيانات و إستخدامها
+    .searchkeywords = telemetry
 collection-description = نبذل جهدنا لإعطائك الخيار و جمع ما نحتاجه فقط لتحسين { -brand-short-name }. نطلب الإذن دائمًا قبل استقبال أي معلومات شخصية.
 collection-privacy-notice = تنويه الخصوصية
 collection-health-report-telemetry-disabled = لم تعد تسمح بأن يلتقط { -vendor-short-name } البيانات التقنية والتفاعلية. ستُحذف البيانات القديمة كلها خلال 30 يومًا.
@@ -1076,6 +1158,7 @@ addon-recommendations-link = اطّلع على المزيد
 # This message is displayed above disabled data sharing options in developer builds
 # or builds with no Telemetry support available.
 collection-health-report-disabled = الإبلاغ عن البيانات معطّل في إعدادات البناء
+privacy-segmentation-section-header = خصائص جديدة تعزز تصفحك
 privacy-segmentation-radio-off =
     .label = استخدم توصيات { -brand-product-name }
 privacy-segmentation-radio-on =
@@ -1111,6 +1194,9 @@ certs-view =
 certs-devices =
     .label = أجهزة الأمن…
     .accesskey = ج
+certs-thirdparty-toggle =
+    .label = اسمح بأن يثق { -brand-short-name } تلقائيا بشهادات جذر من أطراف خارجية تقوم بتثبيتها
+    .accesskey = ه
 space-alert-over-5gb-settings-button =
     .label = افتح الإعدادات
     .accesskey = ف
@@ -1135,6 +1221,8 @@ preferences-doh-header = DNS عبر HTTPS
 preferences-doh-setting-enabled =
     .label = حماية متزايدة
     .accesskey = ة
+preferences-doh-strict-desc = سيستخدم { -brand-short-name } دائما DNS آمن. سترى تحذير خطر أمني قبل أن نستخدم نظام DNS الخاص بك.
+preferences-doh-strict-detailed-desc-2 = حذر دائما إذا كان DNS الآمن غير متاح
 
 ## The following strings are used in the Download section of settings
 

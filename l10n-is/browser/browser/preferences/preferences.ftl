@@ -14,6 +14,7 @@ do-not-track-option-always =
 global-privacy-control-description =
     .label = Segja vefsvæðum að selja ekki eða deila gögnunum mínum
     .accesskey = S
+non-technical-privacy-header = Persónuverndarstefna vefsvæðis
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -303,7 +304,7 @@ download-always-ask-where =
     .label = Alltaf spyrja hvert á að vista skrár
     .accesskey = A
 applications-header = Forrit
-applications-description = Veldu hvernig { -brand-short-name } meðhöndlar skrár sem þú halar niður frá vefnum eða forritum þegar þú ert að vafra.
+applications-description = Veldu hvernig { -brand-short-name } meðhöndlar skrár sem þú sækir af vefnum eða með forritum þegar þú ert að vafra.
 applications-filter =
     .placeholder = Leita að skráargerðum og forritum
 applications-type-column =
@@ -626,7 +627,7 @@ search-show-suggestions-above-history-option =
 search-show-suggestions-private-windows =
     .label = Sýna leitartillögur í huliðsgluggum
 suggestions-addressbar-settings-generic2 = Breyta stillingum fyrir aðrar tillögur í veffangastiku
-search-suggestions-cant-show = Leitartillögur verða ekki sýndar í staðsetningarslá þar sem þú hefur stillt { -brand-short-name } þannig að hann muni ekki neinn leitarferil.
+search-suggestions-cant-show = Leitartillögur verða ekki sýndar í veffangastikunni þar sem þú hefur stillt { -brand-short-name } á að muna ekki neinn leitarferil.
 search-one-click-header2 = Flýtileiðir við leit
 search-one-click-desc = Veldu aðrar leitarvélar sem munu birtast fyrir neðan veffangastikuna og leitarstikuna þegar þú byrjar að slá inn leitarorð.
 search-choose-engine-column =
@@ -969,14 +970,21 @@ sitedata-cookies-exceptions =
 
 cookie-banner-handling-header = Fækkun vefkökuborða
 cookie-banner-handling-description = { -brand-short-name } reynir sjálfkrafa að hafna beiðnum um vefkökur á þeim vefsvæðum þar sem það er hægt.
+
+## Privacy Section - Cookie Banner Blocking
+
+cookie-banner-blocker-header = Útilokun vefkökuborða
+cookie-banner-blocker-description = Þegar vefsvæði spyr hvort það megi nota vefkökur í huliðsvafraham, hafnat { -brand-short-name } því sjálfkrafa fyrir þig. Virkar aðeins á studdum vefsvæðum.
 cookie-banner-learn-more = Frekari upplýsingar
 forms-handle-cookie-banners =
     .label = Fækkaðu vefkökuborðum
+cookie-banner-blocker-checkbox-label =
+    .label = Hafna sjálfkrafa vefkökuborðum
 
 ## Privacy Section - Address Bar
 
 addressbar-header = Veffangastika
-addressbar-suggest = Þegar veffangastikuna er notuð skal stinga upp á
+addressbar-suggest = Þegar veffangastikan er notuð skal stinga upp á
 addressbar-locbar-history-option =
     .label = Vafurferill
     .accesskey = f
@@ -1002,6 +1010,9 @@ addressbar-locbar-engines-option =
 addressbar-locbar-quickactions-option =
     .label = Flýtiaðgerðir
     .accesskey = g
+addressbar-locbar-showrecentsearches-option =
+    .label = Sýna nýlegar leitir
+    .accesskey = r
 addressbar-suggestions-settings = Breyta stillingum fyrir ábendingar leitarvéla
 addressbar-quickactions-learn-more = Kanna nánar
 
@@ -1046,7 +1057,7 @@ content-blocking-all-cookies = Allar vefkökur
 content-blocking-unvisited-cookies = Vefkökur frá óheimsóttum vefsíðum
 content-blocking-all-windows-tracking-content = Rakningu efnis í öllum gluggum
 content-blocking-all-cross-site-cookies = Allar milli-vefja vefkökur
-content-blocking-cryptominers = Rafmynt grafarar
+content-blocking-cryptominers = Rafmyntagröftur
 content-blocking-fingerprinters = Fingraför
 # The known fingerprinters are those that are known for collecting browser fingerprints from user devices. And
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could

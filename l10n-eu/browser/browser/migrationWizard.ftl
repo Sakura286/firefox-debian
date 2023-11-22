@@ -43,6 +43,12 @@ migration-wizard-migrator-display-name-opera-gx = Opera GX
 migration-wizard-migrator-display-name-safari = Safari
 migration-wizard-migrator-display-name-vivaldi = Vivaldi
 
+## These strings are shown if the selected browser data directory is unreadable.
+## In practice, this tends to only occur on Linux when Firefox
+## is installed as a Snap.
+
+migration-no-permissions-instructions-step1 = Hautatu "Jarraitu"
+
 ## These strings will be displayed based on how many resources are selected to import
 
 migration-all-available-data-label = Inportatu erabilgarri dauden datu guztiak
@@ -220,6 +226,9 @@ migration-wizard-progress-success-extensions =
 #   $matched (Number): the number of matched imported extensions
 #   $quantity (Number): the number of total extensions found during import
 migration-wizard-progress-partial-success-extensions = { $quantity }/{ $matched } hedapen
+# Shown in the migration wizard if there are no matched extensions
+# on import from supported browsers.
+migration-wizard-progress-no-matched-extensions = Bat datorren hedapenik ez
 migration-wizard-progress-extensions-addons-link = Arakatu { -brand-short-name }(e)rako hedapenak
 
 ##

@@ -14,6 +14,7 @@ do-not-track-option-always =
 global-privacy-control-description =
     .label = Požiadať webové stránky, aby nepredávali ani nezdieľali moje údaje
     .accesskey = i
+non-technical-privacy-header = Predvoľby ochrany súkromia na webových stránkach
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -839,7 +840,7 @@ forms-breach-alerts =
     .accesskey = b
 forms-breach-alerts-learn-more-link = Ďalšie informácie
 preferences-relay-integration-checkbox =
-    .label = Navrhovať e-mailové masky služby { -relay-brand-name } na ochranu vašej e-mailovej adresy
+    .label = Navrhovať e‑mailové masky služby { -relay-brand-name } na ochranu vašej e‑mailovej adresy
 relay-integration-learn-more-link = Ďalšie informácie
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =
@@ -973,9 +974,16 @@ sitedata-cookies-exceptions =
 
 cookie-banner-handling-header = Zníženie počtu bannerov k súborom cookie
 cookie-banner-handling-description = { -brand-short-name } sa pokúsi automaticky odmietnuť žiadosti o povolenie súborov cookie na podporovaných stránkach.
+
+## Privacy Section - Cookie Banner Blocking
+
+cookie-banner-blocker-header = Blokovanie bannerov k súborom cookie
+cookie-banner-blocker-description = Keď sa stránka opýta, či môže používať súbory cookie v režime súkromného prehliadania, { -brand-short-name } to automaticky odmietne. K dispozícii len na podporovaných stránkach.
 cookie-banner-learn-more = Ďalšie informácie
 forms-handle-cookie-banners =
     .label = Znižovať počet bannerov k súborom cookie
+cookie-banner-blocker-checkbox-label =
+    .label = Automaticky odmietať žiadosti o povolenie súborov cookie
 
 ## Privacy Section - Address Bar
 
@@ -1006,6 +1014,9 @@ addressbar-locbar-engines-option =
 addressbar-locbar-quickactions-option =
     .label = rýchle akcie
     .accesskey = r
+addressbar-locbar-showrecentsearches-option =
+    .label = zobraziť nedávne vyhľadávania
+    .accesskey = e
 addressbar-suggestions-settings = Zmeniť nastavenia pre návrhy vyhľadávania
 addressbar-quickactions-learn-more = Ďalšie informácie
 

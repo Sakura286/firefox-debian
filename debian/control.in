@@ -42,9 +42,9 @@ Build-Depends: autotools-dev,
                yasm,
                nasm (>= 2.14) [amd64 i386],
 %if DIST == bookworm || DIST == bullseye || DIST == buster
-               rustc-mozilla (>= 1.66),
+               rustc-mozilla (>= 1.70),
 %else
-               rustc (>= 1.66),
+               rustc (>= 1.70),
 %endif
 %if DIST == bullseye || DIST == buster
                cargo-mozilla (>= 0.66),

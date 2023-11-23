@@ -1,3 +1,10 @@
+firefox (120.0-2) unstable; urgency=medium
+
+  * memory/build/PHC.cpp: Check if PHC is initialised on all entrypoints.
+    bz#1866025. Closes: #1056550.
+
+ -- Mike Hommey <glandium@debian.org>  Fri, 24 Nov 2023 05:59:53 +0900
+
 firefox (120.0-1) unstable; urgency=medium
 
   * New upstream release.

@@ -76,7 +76,7 @@ $(call uc,$(PRODUCT)) := $(call uc,$(DISPLAY_NAME))
 Product := $(call uc_first,$(PRODUCT))
 $(Product) := $(DISPLAY_NAME)
 
-export MOZ_APP_REMOTINGNAME := $(call uc_first,$($(PRODUCT)))
+export MOZ_APP_REMOTINGNAME := $($(PRODUCT))
 
 LIB_DIR := /usr/lib/$($(PRODUCT))
 SHARE_DIR := /usr/share/$($(PRODUCT))

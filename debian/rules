@@ -76,7 +76,11 @@ $(call uc,$(PRODUCT)) := $(call uc,$(DISPLAY_NAME))
 Product := $(call uc_first,$(PRODUCT))
 $(Product) := $(DISPLAY_NAME)
 
+ifneq (,$(filter trixie,$(DIST)))
+export MOZ_APP_REMOTINGNAME := $($(PRODUCT))
+else
 export MOZ_APP_REMOTINGNAME := $(call uc_first,$($(PRODUCT)))
+endif
 
 LIB_DIR := /usr/lib/$($(PRODUCT))
 SHARE_DIR := /usr/share/$($(PRODUCT))

@@ -7,7 +7,7 @@ Subject: Use the Mozilla Location Service key when the Google Key is not there
  1 file changed, 6 insertions(+), 1 deletion(-)
 
 diff --git a/modules/libpref/init/all.js b/modules/libpref/init/all.js
-index af04cba..8a085a6 100644
+index c228037..f82786d 100644
 --- a/modules/libpref/init/all.js
 +++ b/modules/libpref/init/all.js
 @@ -3094,7 +3094,12 @@ pref("network.psl.onUpdate_notify", false);

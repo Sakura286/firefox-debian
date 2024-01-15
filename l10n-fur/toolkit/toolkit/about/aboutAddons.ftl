@@ -160,12 +160,19 @@ addon-sitepermission-host = Permès sîts par { $host }
 
 extensions-warning-safe-mode = Ducj i components adizionâi a son stâts disativâts pal Mût sigûr.
 extensions-warning-check-compatibility = Il control di compatibilitât dai components adizionâi al è disativât. Tu podaressis vê components adizionâi incompatibii.
+extensions-warning-safe-mode2 =
+    .message = Ducj i components adizionâi a son stâts disativâts pal Mût sigûr.
+extensions-warning-check-compatibility2 =
+    .message = Il control di compatibilitât dai components adizionâi al è disativât. Tu podaressis vê components adizionâi incompatibii.
 extensions-warning-check-compatibility-button = Ative
     .title = Ative il control di compatibilitât dal component adizionâl
-extensions-warning-update-security = Il control de sigurece dai inzornaments des zontis al è disativât. Tu podaressis vê problemis di sigurece par vie dai inzornaments.
+extensions-warning-update-security = Il control de sigurece dai inzornaments dai components adizionâi al è disativât. Tu podaressis vê problemis di sigurece par vie dai inzornaments.
+extensions-warning-update-security2 =
+    .message = Il control de sigurece dai inzornaments dai components adizionâi al è disativât. Tu podaressis vê problemis di sigurece par vie dai inzornaments.
 extensions-warning-update-security-button = Ative
     .title = Ative il control di sigurece dal inzornament dal component adizionâl
-extensions-warning-imported-addons = Finìs la instalazion des estensions impuartadis su { -brand-short-name }.
+extensions-warning-imported-addons2 =
+    .message = Finìs la instalazion des estensions impuartadis su { -brand-short-name }.
 extensions-warning-imported-addons-button = Instale estensions
 
 ## Strings connected to add-on updates
@@ -203,7 +210,7 @@ addon-updates-manual-updates-found = Viôt i inzornaments disponibii
 
 addon-install-from-file = Instale component adizionâl di file…
     .accesskey = I
-addon-install-from-file-dialog-title = Sielç une zonte di instalâ
+addon-install-from-file-dialog-title = Sielç i components adizionâi di instalâ
 addon-install-from-file-filter-name = Components adizionâi
 addon-open-about-debugging = Debug components adizionâi
     .accesskey = b
@@ -231,6 +238,11 @@ shortcuts-duplicate = Scurte duplicade
 # Variables:
 #   $shortcut (string) - Shortcut string for the add-on
 shortcuts-duplicate-warning-message = La cumbinazion { $shortcut } e je doprade tant che scurte in plui di un câs. Lis scurtis doplis a puedin causâ compuartaments inspietâts.
+# String displayed when a keyboard shortcut is already assigned to more than one add-on
+# Variables:
+#   $shortcut (string) - Shortcut string for the add-on
+shortcuts-duplicate-warning-message2 =
+    .message = La cumbinazion { $shortcut } e je doprade tant che scurte in plui di un câs. Lis scurtis doplis a puedin causâ compuartaments inspietâts.
 # String displayed when a keyboard shortcut is already used by another add-on
 # Variables:
 #   $addon (string) - Name of the add-on
@@ -261,6 +273,11 @@ discopane-intro =
 discopane-notice-recommendations =
     Cualchidun di chescj conseis al è personalizât. A son basâts su lis altris
     estensions instaladis, preferencis dal profîl e statistichis di utilizazion.
+# Notice to make user aware that the recommendations are personalized.
+discopane-notice-recommendations2 =
+    .message =
+        Cualchidun di chescj conseis al è personalizât. A son basâts su lis altris
+        estensions instaladis, preferencis dal profîl e statistichis di utilizazion.
 discopane-notice-learn-more = Plui informazions
 privacy-policy = Politiche pe riservatece
 # Refers to the author of an add-on, shown below the name of the add-on.
@@ -324,6 +341,9 @@ addon-detail-homepage-label = Pagjine web
 addon-detail-rating-label = Valutazion
 # Message for add-ons with a staged pending update.
 install-postponed-message = Cheste estension e vignarà inzornade cuant che si tornarà a inviâ { -brand-short-name }.
+# Message for add-ons with a staged pending update.
+install-postponed-message2 =
+    .message = Cheste estension e vignarà inzornade cuant che si tornarà a inviâ { -brand-short-name }.
 install-postponed-button = Inzorne cumò
 # The average rating that the add-on has received.
 # Variables:
@@ -348,6 +368,10 @@ addon-detail-reviews-link =
 # Variables:
 #   $addon (string) - Name of the add-on
 pending-uninstall-description = <span data-l10n-name="addon-name">{ $addon }</span> al è stât gjavât.
+# Variables:
+#   $addon (string) - Name of the add-on
+pending-uninstall-description2 =
+    .message = { $addon } al è stât gjavât.
 pending-uninstall-undo-button = Anule
 addon-detail-updates-label = Permet inzornaments automatics
 addon-detail-updates-radio-default = Predefinît
@@ -444,13 +468,36 @@ addon-page-options-button =
 # Variables:
 #   $version (string) - Application version.
 details-notification-incompatible = { $name } nol è compatibil cun { -brand-short-name } { $version }.
+# Variables:
+#   $version (string) - Application version.
+details-notification-incompatible2 =
+    .message = { $name } nol è compatibil cun { -brand-short-name } { $version }.
 details-notification-incompatible-link = Altris informazions
 details-notification-unsigned-and-disabled = Nol è stât pussibil verificâ { $name } pe utilizazion in { -brand-short-name } e duncje al è stât disativât.
+details-notification-unsigned-and-disabled2 =
+    .message = Nol è stât pussibil verificâ { $name } pe utilizazion in { -brand-short-name } e duncje al è stât disativât.
 details-notification-unsigned-and-disabled-link = Altris informazions
 details-notification-unsigned = Nol è stât pussibil verificâ { $name } pe utilizazion in { -brand-short-name }. Continue cun cautele.
+details-notification-unsigned2 =
+    .message = Nol è stât pussibil verificâ { $name } pe utilizazion in { -brand-short-name }. Continue cun cautele.
 details-notification-unsigned-link = Altris informazions
 details-notification-blocked = { $name } al è stât disativât par vie di problemis di sigurece o stabilitât.
+details-notification-blocked2 =
+    .message = { $name } al è stât disativât par vie di problemis di sigurece o stabilitât.
 details-notification-blocked-link = Altris informazions
 details-notification-softblocked = Si sa che { $name } al cause problemis di sigurece o stabilitât.
+details-notification-softblocked2 =
+    .message = Si sa che { $name } al cause problemis di sigurece o stabilitât.
 details-notification-softblocked-link = Altris informazions
 details-notification-gmp-pending = Chi di pôc { $name } al vignarà instalât.
+details-notification-gmp-pending2 =
+    .message = Chi di pôc { $name } al vignarà instalât.
+
+## Gecko Media Plugins (GMPs)
+
+plugins-gmp-license-info = Informazions su la licence
+plugins-gmp-privacy-info = Informazions su la riservatece
+plugins-openh264-name = Codec Video OpenH264 furnît di Cisco Systems, Inc.
+plugins-openh264-description = Chest plugin al ven instalât in automatic di Mozilla par conformâsi cu lis specifichis WebRTC e abilitâ lis clamadis WebRTC cui dispositîfs che a àn bisugne dal codec video H.264. Visite il sît https://www.openh264.org/ par viodi il codiç sorzint dal codec e scuvierzi di plui su la implementazion.
+plugins-widevine-name = Modul Widevine Content Decryption furnît di Google Inc.
+plugins-widevine-description = Chest plugin al abilite la riproduzion di flus multimediâi cifrâts in conformitât cu lis specifichis Encrypted Media Extensions. Il flus multimediâl cifrât di solit al ven doprât dai sîts par protezi i contignûts multimediâi di cualitât elevade cuintri de copie. Visite il sît https://www.w3.org/TR/encrypted-media/ par vê plui informazions su Encrypted Media Extensions.

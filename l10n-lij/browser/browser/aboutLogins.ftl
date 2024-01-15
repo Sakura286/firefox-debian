@@ -4,14 +4,11 @@
 # NOTE: New strings should use the about-logins- prefix.
 
 about-logins-page-title = Login e Poule segrete
-
 about-logins-login-filter =
     .placeholder = Çerca inti login
     .key = F
-
 create-new-login-button =
     .title = Crea neuvo login
-
 fxaccounts-sign-in-text = Treuva torna e teu poule segrête in sci âtri dispoxitivi
 fxaccounts-sign-in-sync-button = Acedi a sync
 fxaccounts-avatar-button =
@@ -80,6 +77,7 @@ about-logins-list-section-week = Urtimi 7 giorni
 
 ## Introduction screen
 
+about-logins-login-intro-heading-logged-in = Nisciun bagon scincronizou trovou.
 
 ## Login
 
@@ -107,6 +105,8 @@ login-item-cancel-button = Anulla
 ## A label is displayed under the date to describe the type of change.
 ## (e.g. updated, created, etc.)
 
+login-item-timeline-action-created = Creou
+login-item-timeline-action-used = Deuviou
 
 ## OS Authentication dialog
 
@@ -119,10 +119,15 @@ about-logins-os-auth-dialog-caption = { -brand-full-name }
 # This message can be seen when attempting to edit a login in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-edit-login-os-auth-dialog-message-macosx = cangia l'acesso sarvou
-
 # This message can be seen when attempting to reveal a password in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-reveal-password-os-auth-dialog-message-macosx = mostra e poule segrete
+# This message can be seen when attempting to copy a password in about:logins
+# On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
+about-logins-copy-password-os-auth-dialog-message-macosx = còpia a poula segretta sarvâ
+# This message can be seen when attempting to export a password in about:logins
+# On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
+about-logins-export-password-os-auth-dialog-message-macosx = espòrta acesci e poule segrette
 
 ## Primary Password notification
 
@@ -135,7 +140,6 @@ master-password-reload-button =
 confirmation-dialog-cancel-button = Anulla
 confirmation-dialog-dismiss-button =
     .title = Anulla
-
 about-logins-confirm-remove-dialog-title = Scancelâ st'acesso?
 confirm-delete-dialog-message = St'açion a no peu ese anula.
 about-logins-confirm-remove-dialog-confirm-button = Scancella
@@ -143,18 +147,34 @@ about-logins-confirm-remove-dialog-confirm-button = Scancella
 ## Variables
 ##   $count (number) - Number of items
 
+about-logins-confirm-remove-all-dialog-confirm-button-label =
+    { $count ->
+        [1] Scancella
+        [one] Scancella
+       *[other] Scancella tutto
+    }
+about-logins-confirm-remove-all-dialog-checkbox-label =
+    { $count ->
+        [1] Scì, scancella st’acesso
+        [one] Scì, scancella st’acesso
+       *[other] Scì, scancella sti accessi
+    }
+about-logins-confirm-remove-all-dialog-title =
+    { $count ->
+        [one] Scancella { $count } acesso?
+       *[other] Scancella tutti { $count } i acessi?
+    }
 
 ##
 
 about-logins-confirm-export-dialog-title = Espòrta acessi e poule segrete
 about-logins-confirm-export-dialog-confirm-button = Espòrta…
-
 about-logins-alert-import-title = Inportaçion terminâ
-
 confirm-discard-changes-dialog-confirm-button = Ignòra
 
 ## Breach Alert notification
 
+about-logins-breach-alert-title = Violaçion de scito web
 # Variables:
 #   $hostname (String) - The hostname of the website associated with the login, e.g. "example.com"
 about-logins-breach-alert-link = Vànni a { $hostname }
@@ -208,12 +228,11 @@ about-logins-import-file-picker-tsv-filter-title =
 ##  $count (number) - The number of affected elements
 
 about-logins-import-dialog-title = Inportaçion terminâ
-
 about-logins-import-dialog-error-file-permission-title = No ariescio a lêze o schedaio
 about-logins-import-dialog-error-unable-to-read-title = No ariescio a elaborâ o schedaio
 about-logins-import-dialog-error-unable-to-read-description = Asegûate de seleçionâ 'n schedaio CSV ò TSV
+about-logins-import-dialog-error-learn-more = Pe saveine de ciù
 about-logins-import-dialog-error-cancel = Anulla
-
 #
 # Variables:
 #  $number (number) - The number of the row

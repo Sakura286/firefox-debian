@@ -38,13 +38,21 @@ about-logging-preset-networking-websocket-label = WebSockets
 about-logging-preset-networking-websocket-description = Moduly protokolů pro diagnostiku problémů s WebSocket.
 about-logging-preset-networking-http3-label = HTTP/3
 about-logging-preset-networking-http3-description = Moduly protokolů pro diagnostiku problémů s HTTP/3 a QUIC
+about-logging-preset-networking-http3-upload-speed-label = Rychlost odesílání HTTP/3
+about-logging-preset-networking-http3-upload-speed-description = Moduly protokolů pro diagnostiku problémů s rychlostí odesílání dat přes HTTP/3
 about-logging-preset-media-playback-label = Přehrávání médií
 about-logging-preset-media-playback-description = Moduly protokolů pro diagnostiku problémů s přehráváním médií (nikoli problémů s videokonferencemi)
 about-logging-preset-webrtc-label = WebRTC
 about-logging-preset-webrtc-description = Moduly protokolů pro diagnostiku problémů s WebRTC.
+about-logging-preset-webgpu-label = WebGPU
+about-logging-preset-webgpu-description = Moduly protokolů pro diagnostiku problémů s WebGPU.
+about-logging-preset-gfx-label = Grafika
+about-logging-preset-gfx-description = Moduly protokolů pro diagnostiku problémů s grafikou
+# This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
+about-logging-preset-windows-label = Windows
+about-logging-preset-windows-description = Moduly protokolu pro diagnostiku problémů specifických pro systém Microsoft Windows
 about-logging-preset-custom-label = Vlastní
 about-logging-preset-custom-description = Ručně vybrané moduly protokolů
-
 # Error handling
 about-logging-error = Chyba:
 
@@ -58,5 +66,4 @@ about-logging-unknown-profiler-preset = Neznámá předvolba profilování „{ 
 about-logging-unknown-option = Neznámá možnost „{ $k }“ stránky about:logging
 about-logging-configuration-url-ignored = Konfigurační URL adresa ignorována
 about-logging-file-and-profiler-override = Vynucení výstupu do souboru a nastavení profilování není zároveň možné
-
 about-logging-configured-via-url = Možnosti nastavené pomocí URL

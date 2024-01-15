@@ -18,6 +18,10 @@ support-addons-type = Typ
 support-addons-enabled = Povolené
 support-addons-version = Verzia
 support-addons-id = ID
+legacy-user-stylesheets-title = Staré šablóny so štýlmi používateľa
+legacy-user-stylesheets-enabled = Aktívne
+legacy-user-stylesheets-stylesheet-types = Šablóny so štýlmi
+legacy-user-stylesheets-no-stylesheets-found = Nenašli sa žiadne šablóny so štýlmi
 security-software-title = Bezpečnostný softvér
 security-software-type = Typ
 security-software-name = Názov
@@ -77,6 +81,7 @@ app-basics-key-mozilla = Kľúč Mozilla Location Service
 app-basics-safe-mode = Núdzový režim
 app-basics-memory-size = Veľkosť pamäte (RAM)
 app-basics-disk-available = Dostupné miesto na disku
+app-basics-pointing-devices = Polohovacie zariadenia
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
@@ -183,6 +188,21 @@ media-codec-support-codec-name = Názov kodeku
 media-codec-support-supported = Podporované
 media-codec-support-unsupported = Nepodporované
 media-codec-support-error = Informácie o podpore kodeku nie sú k dispozícii. Skúste to znova po prehratí mediálneho súboru.
+media-codec-support-lack-of-extension = Nainštalovať rozšírenie
+
+## Media Content Decryption Modules (CDM)
+## See EME Spec for more explanation for following technical terms
+## https://w3c.github.io/encrypted-media/
+
+media-content-decryption-modules-title = Informácie o moduloch dešifrovania obsahu
+media-key-system-name = Názov systému kľúča
+media-video-robustness = Odolnosť videa
+media-audio-robustness = Odolnosť zvuku
+media-cdm-capabilities = Schopnosti
+# Clear Lead isn't defined in the spec, which means the the first few seconds
+# are not encrypted. It allows playback to start without having to wait for
+# license response, improving video start time and user experience.
+media-cdm-clear-lead = Nešifrovaný úvod (Clear Lead)
 
 ##
 
@@ -405,3 +425,10 @@ support-remote-experiments-see-about-studies = Ďalšie informácie nájdete na 
 support-remote-features-title = Vzdialené funkcie
 support-remote-features-name = Názov
 support-remote-features-status = Stav
+
+## Pointing devices
+
+pointing-device-mouse = Myš
+pointing-device-touchscreen = Dotyková obrazovka
+pointing-device-pen-digitizer = Dotykové pero
+pointing-device-none = Žiadne polohovacie zariadenia

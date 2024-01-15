@@ -38,13 +38,21 @@ about-logging-preset-networking-websocket-label = WebSockets
 about-logging-preset-networking-websocket-description = Zu protokollierende Module zur Diagnose von WebSocket-Problemen
 about-logging-preset-networking-http3-label = HTTP/3
 about-logging-preset-networking-http3-description = Zu protokollierende Module zur Diagnose von HTTP/3- und QUIC-Problemen
+about-logging-preset-networking-http3-upload-speed-label = HTTP/3-Upload-Geschwindigkeit
+about-logging-preset-networking-http3-upload-speed-description = Zu protokollierende Module zur Diagnose von Problemen mit HTTP/3-Upload-Geschwindigkeit
 about-logging-preset-media-playback-label = Medienwiedergabe
 about-logging-preset-media-playback-description = Zu protokollierende Module zur Diagnose von Problemen bei der Medienwiedergabe (nicht Probleme bei Videokonferenzen)
 about-logging-preset-webrtc-label = WebRTC
 about-logging-preset-webrtc-description = Zu protokollierende Module zur Diagnose von WebRTC-Problemen
+about-logging-preset-webgpu-label = WebGPU
+about-logging-preset-webgpu-description = Zu protokollierende Module zur Diagnose von WebGPU-Problemen
+about-logging-preset-gfx-label = Grafik
+about-logging-preset-gfx-description = Zu protokollierende Module zur Diagnose von Grafikproblemen
+# This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
+about-logging-preset-windows-label = Windows
+about-logging-preset-windows-description = Zu protokollierende Module zur Diagnose von spezifischen Problemen mit Microsoft Windows
 about-logging-preset-custom-label = Benutzerdefiniert
 about-logging-preset-custom-description = Zu protokollierende Module manuell ausgewählt
-
 # Error handling
 about-logging-error = Fehler:
 
@@ -58,5 +66,4 @@ about-logging-unknown-profiler-preset = Unbekannte Profiler-Voreinstellung "{ $v
 about-logging-unknown-option = Unbekannte about:logging-Option "{ $k }"
 about-logging-configuration-url-ignored = Konfigurations-URL ignoriert
 about-logging-file-and-profiler-override = Kann nicht gleichzeitig Dateiausgabe erzwingen und Profileroptionen überschreiben
-
 about-logging-configured-via-url = Per URL konfigurierte Option

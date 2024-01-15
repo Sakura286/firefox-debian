@@ -38,10 +38,19 @@ about-logging-preset-networking-websocket-label = WebSockets
 about-logging-preset-networking-websocket-description = Cofnodi modiwlau er mwyn datrys materion WebSocket
 about-logging-preset-networking-http3-label = HTTP/3
 about-logging-preset-networking-http3-description = Cofnodi modiwlau er mwyn datrys materion HTTP/3 a QUIC
+about-logging-preset-networking-http3-upload-speed-label = Cyflymder llwytho HTTP/3
+about-logging-preset-networking-http3-upload-speed-description = Modiwlau cofnodi i wneud diagnosis o faterion cyflymder
 about-logging-preset-media-playback-label = Chwarae cyfryngau
 about-logging-preset-media-playback-description = Cofnodi modiwlau i ddatrys materion chwarae cyfryngau (nid materion fideo-gynadledda)
 about-logging-preset-webrtc-label = WebRTC
 about-logging-preset-webrtc-description = Cofnodi modiwlau er mwyn datrys materion galwadau WebRTC
+about-logging-preset-webgpu-label = WebGPU
+about-logging-preset-webgpu-description = Modiwlau cofnodi i wneud diagnosis o faterion WebGPU
+about-logging-preset-gfx-label = Graffigau
+about-logging-preset-gfx-description = Modiwlau cofnodi i wneud diagnosis o broblemau graffigau
+# This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
+about-logging-preset-windows-label = Windows
+about-logging-preset-windows-description = Cofnodi modiwlau i wneud diagnosis o faterion sy'n benodol i Microsoft Windows
 about-logging-preset-custom-label = Cyfaddas
 about-logging-preset-custom-description = Modiwlau cofnodion wedi'u dewis â llaw
 # Error handling

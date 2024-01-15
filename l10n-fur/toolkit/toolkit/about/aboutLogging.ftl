@@ -38,10 +38,19 @@ about-logging-preset-networking-websocket-label = WebSockets
 about-logging-preset-networking-websocket-description = Modui di regjistrazion par diagnosticâ i problemis cun WebSocket
 about-logging-preset-networking-http3-label = HTTP/3
 about-logging-preset-networking-http3-description = Modui di regjistrazion par diagnosticâ i problemis cun HTTP/3 e QUIC
+about-logging-preset-networking-http3-upload-speed-label = Velocitât di cjariament in rêt HTTP/3
+about-logging-preset-networking-http3-upload-speed-description = Modui di regjistrazion par diagnosticâ problemis cu la velocitât di cjariament in rêt cun HTTP/3
 about-logging-preset-media-playback-label = Riproduzion multimediâl
 about-logging-preset-media-playback-description = Modui di regjistrazion par diagnosticâ i problemis di riproduzion multimediâl (no relatîfs a video-conferencis)
 about-logging-preset-webrtc-label = WebRTC
 about-logging-preset-webrtc-description = Modui di regjistrazion par diagnosticâ lis clamadis WebRTC
+about-logging-preset-webgpu-label = WebGPU
+about-logging-preset-webgpu-description = Modui di regjistrazion par diagnosticâ i problemis cun WebGPU
+about-logging-preset-gfx-label = Grafiche
+about-logging-preset-gfx-description = Modui di regjistrazion par diagnosticâ problemis grafics
+# This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
+about-logging-preset-windows-label = Windows
+about-logging-preset-windows-description = Modui di regjistrazion par diagnosticâ problemis specifics cun Microsoft Windows
 about-logging-preset-custom-label = Personalizadis
 about-logging-preset-custom-description = Modui di regjistrazion selezionâts a man
 # Error handling

@@ -42,6 +42,25 @@ migration-wizard-migrator-display-name-opera = Opere
 migration-wizard-migrator-display-name-opera-gx = Opere GX
 migration-wizard-migrator-display-name-safari = Safarija
 migration-wizard-migrator-display-name-vivaldi = Vivaldija
+migration-source-name-ie = Internet Explorer
+migration-source-name-edge = Microsoft Edge
+migration-source-name-chrome = Google Chrome
+migration-imported-safari-reading-list = Bralni seznam (iz Safarija)
+migration-imported-edge-reading-list = Bralni seznam (iz Edgea)
+
+## These strings are shown if the selected browser data directory is unreadable.
+## In practice, this tends to only occur on Linux when Firefox
+## is installed as a Snap.
+
+migration-no-permissions-message = { -brand-short-name } nima dostopa do profilov drugih nameščenih brskalnikov.
+migration-no-permissions-instructions = Za nadaljevanje uvoza podatkov dovolite { -brand-short-name(sklon: "dajalnik") } dostop do mape s profilom drugega brskalnika.
+migration-no-permissions-instructions-step1 = Izberite "Nadaljuj"
+# The second step in getting permissions to read data for the selected
+# browser type.
+#
+# Variables:
+#  $permissionsPath (String): the file system path that the user will need to grant read permission to.
+migration-no-permissions-instructions-step2 = V izbirniku datotek se pomaknite na <code>{ $permissionsPath }</code> in izberite "Izberi"
 
 ## These strings will be displayed based on how many resources are selected to import
 
@@ -57,6 +76,7 @@ migration-bookmarks-option-label = zaznamki
 # Edge, as this is the terminology for bookmarks on those browsers.
 migration-favorites-option-label = priljubljene
 migration-logins-and-passwords-option-label = shranjene prijave in gesla
+migration-passwords-option-label = Shranjena gesla
 migration-history-option-label = zgodovina brskanja
 migration-extensions-option-label = Razširitve
 migration-form-autofill-option-label = podatki za izpolnjevanje obrazcev
@@ -164,7 +184,14 @@ migration-list-payment-methods-label = načine plačil
 ##
 
 migration-wizard-progress-header = Uvažanje podatkov
+# This header appears in the final page of the migration wizard only if
+# all resources were imported successfully.
 migration-wizard-progress-done-header = Podatki so uspešno uvoženi
+# This header appears in the final page of the migration wizard if only
+# some of the resources were imported successfully. This is meant to be
+# distinct from migration-wizard-progress-done-header, which is only shown
+# if all resources were imported successfully.
+migration-wizard-progress-done-with-warnings-header = Uvoz podatkov dokončan
 migration-wizard-progress-icon-in-progress =
     .aria-label = Uvažanje ...
 migration-wizard-progress-icon-completed =

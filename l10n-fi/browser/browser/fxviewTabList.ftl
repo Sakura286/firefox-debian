@@ -4,25 +4,20 @@
 
 fxviewtabrow-open-menu-button =
     .title = Avaa valikko
-
 # Variables:
 #   $date (string) - Date to be formatted based on locale
 fxviewtabrow-date = { DATETIME($date, dateStyle: "short") }
-
 # Variables:
 #   $time (string) - Time to be formatted based on locale
 fxviewtabrow-time = { DATETIME($time, timeStyle: "short") }
-
 # Variables:
 #   $targetURI (string) - URL of tab that will be opened in the new tab
 fxviewtabrow-tabs-list-tab =
     .title = Avaa { $targetURI } uuteen välilehteen
-
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 fxviewtabrow-dismiss-tab-button =
     .title = Hylkää { $tabTitle }
-
 # Used instead of the localized relative time when a timestamp is within a minute or so of now
 fxviewtabrow-just-now-timestamp = Juuri nyt
 
@@ -44,3 +39,19 @@ fxviewtabrow-save-to-pocket = Tallenna { -pocket-brand-name }iin
     .accesskey = T
 fxviewtabrow-copy-link = Kopioi linkki
     .accesskey = L
+fxviewtabrow-close-tab = Sulje välilehti
+    .accesskey = S
+fxviewtabrow-move-tab = Siirrä välilehti
+    .accesskey = v
+fxviewtabrow-move-tab-start = Siirrä alkuun
+    .accesskey = S
+fxviewtabrow-move-tab-end = Siirrä loppuun
+    .accesskey = u
+fxviewtabrow-move-tab-window = Siirrä uuteen ikkunaan
+    .accesskey = i
+fxviewtabrow-send-tab = Lähetä välilehti laitteeseen
+    .accesskey = h
+# Variables:
+#   $tabTitle (string) - Title of the tab to which the context menu is associated
+fxviewtabrow-options-menu-button =
+    .title = Välilehden { $tabTitle } valinnat

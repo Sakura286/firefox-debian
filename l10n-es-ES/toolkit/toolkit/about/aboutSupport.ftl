@@ -15,6 +15,10 @@ support-addons-type = Tipo
 support-addons-enabled = Activado
 support-addons-version = Versión
 support-addons-id = ID
+legacy-user-stylesheets-title = Hojas de estilo de usuario heredadas
+legacy-user-stylesheets-enabled = Activo
+legacy-user-stylesheets-stylesheet-types = Hojas de estilo
+legacy-user-stylesheets-no-stylesheets-found = No se han encontrado hojas de estilo
 security-software-title = Software de seguridad
 security-software-type = Tipo
 security-software-name = Nombre
@@ -74,6 +78,7 @@ app-basics-key-mozilla = Clave del servicio de ubicación de Mozilla
 app-basics-safe-mode = Modo seguro
 app-basics-memory-size = Tamaño de memoria (RAM)
 app-basics-disk-available = Espacio disponible en disco
+app-basics-pointing-devices = Dispositivos señaladores
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
@@ -180,6 +185,21 @@ media-codec-support-codec-name = Nombre del códec
 media-codec-support-supported = Admitido
 media-codec-support-unsupported = No admitido
 media-codec-support-error = La información de compatibilidad del códec no está disponible. Vuelva a intentarlo después de reproducir de nuevo un archivo de medios
+media-codec-support-lack-of-extension = Instalar extensión
+
+## Media Content Decryption Modules (CDM)
+## See EME Spec for more explanation for following technical terms
+## https://w3c.github.io/encrypted-media/
+
+media-content-decryption-modules-title = Información de los módulos de descifrado de contenido (CDM)
+media-key-system-name = Nombre del sistema de claves
+media-video-robustness = Robustez del vídeo
+media-audio-robustness = Robustez del audio
+media-cdm-capabilities = Funcionalidades
+# Clear Lead isn't defined in the spec, which means the the first few seconds
+# are not encrypted. It allows playback to start without having to wait for
+# license response, improving video start time and user experience.
+media-cdm-clear-lead = Inicio en claro (Clear Lead)
 
 ##
 
@@ -397,3 +417,10 @@ support-remote-experiments-see-about-studies = Ver <a data-l10n-name="support-ab
 support-remote-features-title = Funciones remotas
 support-remote-features-name = Nombre
 support-remote-features-status = Estado
+
+## Pointing devices
+
+pointing-device-mouse = Ratón
+pointing-device-touchscreen = Pantalla táctil
+pointing-device-pen-digitizer = Lápiz digitalizador
+pointing-device-none = Sin dispositivos señaladores

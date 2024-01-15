@@ -203,6 +203,8 @@ cfr-cbh-confirm-button = Ukatu cookie iragarki-bandak
     .accesskey = k
 cfr-cbh-dismiss-button = Une honetan ez
     .accesskey = n
+cookie-banner-blocker-cfr-header = { -brand-short-name }(e)k cookieak blokeatu berri ditu
+cookie-banner-blocker-cfr-body = Automatikoki ukatzen ditugu cookie laster-leihoak, guneentzat zailagoa izan dadin zure jarraipena egitea.
 
 ## These strings are used in the Fox doodle Pin/set default spotlights
 
@@ -223,6 +225,8 @@ set-default-pdf-handler-primary = Ulertuta
 
 ## FxA sync CFR
 
+fxa-sync-cfr-header = Gailu berririk ba al da zure etorkizunean?
+fxa-sync-cfr-body = Ziurtatu zure azken laster-markak, pasahitzak eta fitxak zurekin daudela { -brand-product-name } nabigatzaile berri bat irekitzen duzun bakoitzean.
 fxa-sync-cfr-primary = Argibide gehiago
     .accesskey = A
 fxa-sync-cfr-secondary = Gogora iezadazu geroago
@@ -230,4 +234,41 @@ fxa-sync-cfr-secondary = Gogora iezadazu geroago
 
 ## Device Migration FxA Spotlight
 
+device-migration-fxa-spotlight-header = Gailu zaharragoa darabilzu?
+device-migration-fxa-spotlight-body = Egin zure datuen babeskopia laster-markak, pasahitzak eta bestelako informazio garrantzitsua galtzen ez dituzula ziurtatzeko — batez ere gailu berri batera aldatzen bazara.
+device-migration-fxa-spotlight-primary-button = Nola egin nire datuen babeskopia
 device-migration-fxa-spotlight-link = Gogora iezadazu geroago
+device-migration-fxa-spotlight-heavy-user-header = Ez ahaztu zure datuen babeskopia egitea
+device-migration-fxa-spotlight-heavy-user-body = Ziurtatu informazio garrantzitsua — hala nola laster-markak eta pasahitzak — egunean eta babestuta dagoela zure gailu guztien artean.
+device-migration-fxa-spotlight-heavy-user-primary-button = Hasi erabiltzen
+device-migration-fxa-spotlight-older-device-header = Bakea eta lasaitasuna, { -brand-product-name } bidez
+device-migration-fxa-spotlight-older-device-body = Kontuak zure informazio garrantzitsua egunean eta babestuta mantentzen du konektatzen zaren edozein gailutan.
+device-migration-fxa-spotlight-older-device-primary-button = Sortu kontua
+device-migration-fxa-spotlight-getting-new-device-header-2 = Gailu berririk ba al da zure etorkizunean?
+device-migration-fxa-spotlight-getting-new-device-body = Egin orain zure datuen babeskopia, gailu berria heltzen zaizunean dena prest izan dezazun.
+device-migration-fxa-spotlight-getting-new-device-primary-button = Nola egin nire datuen babeskopia
+
+## Set as Default PDF Reader Infobar
+
+# The question portion of the following message should have the <strong> and </strong> tags surrounding it.
+pdf-default-notification-message = <strong>Egin { -brand-short-name } zure PDF irakurgailu lehenetsia?</strong> Erabili { -brand-short-name } zure ordenagailuan gordetako PDFak irakurri eta editatzeko.
+pdf-default-notification-set-default-button =
+    .label = Ezarri lehenetsi gisa
+pdf-default-notification-decline-button =
+    .label = Une honetan ez
+
+## Launch on login infobar notification
+
+launch-on-login-infobar-message = <strong>Ireki { -brand-short-name } ordenagailua berrabiarazten duzun bakoitzean?</strong> Orain { -brand-short-name } automatikoki irekitzeko ezar dezakezu zure gailua berrabiarazten duzun bakoitzean.
+launch-on-login-learnmore = Argibide gehiago
+launch-on-login-infobar-confirm-button = Bai, ireki { -brand-short-name }
+    .accesskey = B
+launch-on-login-infobar-reject-button = Une honetan ez
+    .accesskey = z
+
+## These string variants are used when the “launch on login” infobar
+## notification is displayed for a second time.
+
+launch-on-login-infobar-final-message = <strong>Ireki { -brand-short-name } ordenagailua berrabiarazten duzun bakoitzean?</strong> Abioko hobespenak kudeatzeko, bilatu "abioa" ezarpenetan.
+launch-on-login-infobar-final-reject-button = Ez, eskerrik asko
+    .accesskey = z

@@ -4,25 +4,20 @@
 
 fxviewtabrow-open-menu-button =
     .title = Menü megnyitása
-
 # Variables:
 #   $date (string) - Date to be formatted based on locale
 fxviewtabrow-date = { DATETIME($date, dateStyle: "short") }
-
 # Variables:
 #   $time (string) - Time to be formatted based on locale
 fxviewtabrow-time = { DATETIME($time, timeStyle: "short") }
-
 # Variables:
 #   $targetURI (string) - URL of tab that will be opened in the new tab
 fxviewtabrow-tabs-list-tab =
     .title = A(z) { $targetURI } megnyitása új lapon
-
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 fxviewtabrow-dismiss-tab-button =
     .title = A(z) { $tabTitle } eltüntetése
-
 # Used instead of the localized relative time when a timestamp is within a minute or so of now
 fxviewtabrow-just-now-timestamp = Épp most
 
@@ -44,3 +39,19 @@ fxviewtabrow-save-to-pocket = Mentés a { -pocket-brand-name }be
     .accesskey = M
 fxviewtabrow-copy-link = Hivatkozás másolása
     .accesskey = H
+fxviewtabrow-close-tab = Lap bezárása
+    .accesskey = b
+fxviewtabrow-move-tab = Lap áthelyezése
+    .accesskey = h
+fxviewtabrow-move-tab-start = Áthelyezés az elejére
+    .accesskey = e
+fxviewtabrow-move-tab-end = Áthelyezés a végére
+    .accesskey = v
+fxviewtabrow-move-tab-window = Áthelyezés új ablakba
+    .accesskey = a
+fxviewtabrow-send-tab = Lap küldése eszközre
+    .accesskey = k
+# Variables:
+#   $tabTitle (string) - Title of the tab to which the context menu is associated
+fxviewtabrow-options-menu-button =
+    .title = A(z) { $tabTitle } beállításai

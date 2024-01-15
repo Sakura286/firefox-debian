@@ -88,7 +88,7 @@ urlbar-indexed-db-notification-anchor =
 urlbar-password-notification-anchor =
     .tooltiptext = Abrir painel de mensagem de senha salva
 urlbar-plugins-notification-anchor =
-    .tooltiptext = Gerenciar plugin em uso
+    .tooltiptext = Gerenciar uso de plugins
 urlbar-web-rtc-share-devices-notification-anchor =
     .tooltiptext = Gerenciar o compartilhamento da sua câmera e/ou microfone com o site
 # "Speakers" is used in a general sense that might include headphones or
@@ -161,7 +161,7 @@ urlbar-screen-blocked =
 urlbar-persistent-storage-blocked =
     .tooltiptext = Você bloqueou o armazenamento persistente deste site.
 urlbar-popup-blocked =
-    .tooltiptext = Você bloqueou abertura de janelas neste site.
+    .tooltiptext = Você bloqueou abertura de janelas ou abas neste site.
 urlbar-autoplay-media-blocked =
     .tooltiptext = Você bloqueou a reprodução automática de mídia com som neste site.
 urlbar-canvas-blocked =
@@ -279,6 +279,9 @@ quickactions-cmd-plugins = plugins
 # Opens the print dialog
 quickactions-print2 = Imprimir página
 quickactions-cmd-print = imprimir
+# Opens the print dialog at the save to PDF option
+quickactions-savepdf = Salvar página como PDF
+quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Abrir janela privativa
 quickactions-cmd-private = navegação privativa
@@ -348,6 +351,7 @@ identity-connection-secure = Conexão segura
 identity-connection-failure = Falha na conexão
 identity-connection-internal = Esta é uma página segura do { -brand-short-name }.
 identity-connection-file = Esta página está armazenada neste computador.
+identity-connection-associated = Esta página é carregada a partir de outra página.
 identity-extension-page = Esta página é carregada a partir de uma extensão.
 identity-active-blocked = O { -brand-short-name } bloqueou partes não seguras desta página.
 identity-custom-root = Conexão homologada por uma entidade certificadora que não é reconhecida pela Mozilla.
@@ -484,6 +488,9 @@ enable-devtools-popup-description2 = Para usar o atalho F12, primeiro abra as fe
 
 ## URL Bar
 
+# This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
+urlbar-search-mode-indicator-close =
+    .aria-label = Fechar
 # This placeholder is used when not in search mode and the user's default search
 # engine is unknown.
 urlbar-placeholder =
@@ -560,6 +567,8 @@ urlbar-result-action-search-w-engine = Pesquisar com { $engine }
 urlbar-result-action-sponsored = Patrocinado
 urlbar-result-action-switch-tab = Mudar para aba
 urlbar-result-action-visit = Visitar
+# Allows the user to visit a URL that was previously copied to the clipboard.
+urlbar-result-action-visit-from-clipboard = Abrir endereço da área de transferência
 # Directs a user to press the Tab key to perform a search with the specified
 # engine.
 # Variables
@@ -612,6 +621,11 @@ urlbar-group-search-suggestions =
 # A label shown above Quick Actions in the urlbar results.
 urlbar-group-quickactions =
     .label = Ações rápidas
+# A label shown above the recent searches group in the urlbar results.
+# Variables
+#  $engine (String): the name of the search engine used to search.
+urlbar-group-recent-searches =
+    .label = Pesquisas recentes
 
 ## Reader View toolbar buttons
 
@@ -805,19 +819,19 @@ ui-tour-info-panel-close =
 ##  $uriHost (String): URI host for which the popup was allowed or blocked.
 
 popups-infobar-allow =
-    .label = Permitir abertura de janelas de { $uriHost }
+    .label = Permitir que { $uriHost } abra janelas ou abas
     .accesskey = P
 popups-infobar-block =
-    .label = Bloquear abertura de janelas de { $uriHost }
+    .label = Bloquear abertura de janelas ou abas de { $uriHost }
     .accesskey = B
 
 ##
 
 popups-infobar-dont-show-message =
-    .label = Não mostrar esta mensagem ao bloquear abertura de janelas
+    .label = Não mostrar esta mensagem ao bloquear abertura de janelas ou abas
     .accesskey = N
 edit-popup-settings =
-    .label = Gerenciar configurações de abertura de janelas…
+    .label = Gerenciar configurações de abertura de janelas ou abas…
     .accesskey = G
 picture-in-picture-hide-toggle =
     .label = Ocultar seletor de picture-in-picture
@@ -910,6 +924,24 @@ unified-extensions-button-quarantined =
         Extensões
         Algumas extensões não estão permitidas
 
+## Private browsing reset button
+
+reset-pbm-toolbar-button =
+    .label = Encerrar sessão privativa
+    .tooltiptext = Encerrar sessão privativa
+reset-pbm-panel-heading = Encerrar a sessão privativa?
+reset-pbm-panel-description = Fecha todas as abas privativas e apaga histórico, cookies e todos os outros dados de sites.
+reset-pbm-panel-always-ask-checkbox =
+    .label = Sempre perguntar
+    .accesskey = S
+reset-pbm-panel-cancel-button =
+    .label = Cancelar
+    .accesskey = C
+reset-pbm-panel-confirm-button =
+    .label = Excluir dados da sessão
+    .accesskey = x
+reset-pbm-panel-complete = Dados da sessão privativa excluídos
+
 ## Autorefresh blocker
 
 refresh-blocked-refresh-label = O { -brand-short-name } impediu que esta página fosse recarregada automaticamente.
@@ -938,13 +970,13 @@ popup-notification-xpinstall-prompt-learn-more = Saiba mais sobre instalação d
 #   $popupCount (Number): the number of pop-ups blocked.
 popup-warning-message =
     { $popupCount ->
-        [one] O { -brand-short-name } impediu que este site abra uma janela.
-       *[other] O { -brand-short-name } impediu que este site abra { $popupCount } janelas.
+        [one] O { -brand-short-name } impediu este site de abrir uma janela ou aba.
+       *[other] O { -brand-short-name } impediu este site de abrir { $popupCount } janelas ou abas.
     }
 # The singular form is left out for English, since the number of blocked pop-ups is always greater than 1.
 # Variables:
 #   $popupCount (Number): the number of pop-ups blocked.
-popup-warning-exceeded-message = O { -brand-short-name } impediu que este site abra mais de { $popupCount } janelas.
+popup-warning-exceeded-message = O { -brand-short-name } impediu este site de abrir mais de { $popupCount } janelas ou abas.
 popup-warning-button =
     .label =
         { PLATFORM() ->

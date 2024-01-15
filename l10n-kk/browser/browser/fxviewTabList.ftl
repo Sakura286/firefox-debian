@@ -4,25 +4,20 @@
 
 fxviewtabrow-open-menu-button =
     .title = Мәзірді ашу
-
 # Variables:
 #   $date (string) - Date to be formatted based on locale
 fxviewtabrow-date = { DATETIME($date, dateStyle: "short") }
-
 # Variables:
 #   $time (string) - Time to be formatted based on locale
 fxviewtabrow-time = { DATETIME($time, timeStyle: "short") }
-
 # Variables:
 #   $targetURI (string) - URL of tab that will be opened in the new tab
 fxviewtabrow-tabs-list-tab =
     .title = { $targetURI } жаңа бетте ашу
-
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 fxviewtabrow-dismiss-tab-button =
     .title = { $tabTitle } елемеу
-
 # Used instead of the localized relative time when a timestamp is within a minute or so of now
 fxviewtabrow-just-now-timestamp = Жаңа ғана
 
@@ -44,3 +39,19 @@ fxviewtabrow-save-to-pocket = { -pocket-brand-name } ішіне сақтау
     .accesskey = ш
 fxviewtabrow-copy-link = Сілтемені көшіріп алу
     .accesskey = л
+fxviewtabrow-close-tab = Бетті жабу
+    .accesskey = ж
+fxviewtabrow-move-tab = Бетті жылжыту
+    .accesskey = ж
+fxviewtabrow-move-tab-start = Басына жылжыту
+    .accesskey = с
+fxviewtabrow-move-tab-end = Соңына жылжыту
+    .accesskey = о
+fxviewtabrow-move-tab-window = Жаңа терезеге жылжыту
+    .accesskey = т
+fxviewtabrow-send-tab = Бетті құрылғыға жіберу
+    .accesskey = л
+# Variables:
+#   $tabTitle (string) - Title of the tab to which the context menu is associated
+fxviewtabrow-options-menu-button =
+    .title = { $tabTitle } опциялары

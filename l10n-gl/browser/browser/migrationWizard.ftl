@@ -4,7 +4,6 @@
 
 migration-wizard-selection-header = Importar datos do navegador
 migration-wizard-selection-list = Seleccione os datos que quere importar.
-
 # Shown in the new migration wizard's dropdown selector for choosing the browser
 # to import from. This variant is shown when the selected browser doesn't support
 # user profiles, and so we only show the browser name.
@@ -12,7 +11,6 @@ migration-wizard-selection-list = Seleccione os datos que quere importar.
 # Variables:
 #  $sourceBrowser (String): the name of the browser to import from.
 migration-wizard-selection-option-without-profile = { $sourceBrowser }
-
 # Shown in the new migration wizard's dropdown selector for choosing the browser
 # and user profile to import from. This variant is shown when the selected browser
 # supports user profiles.
@@ -44,6 +42,25 @@ migration-wizard-migrator-display-name-opera = Opera
 migration-wizard-migrator-display-name-opera-gx = Opera GX
 migration-wizard-migrator-display-name-safari = Safari
 migration-wizard-migrator-display-name-vivaldi = Vivaldi
+migration-source-name-ie = Internet Explorer
+migration-source-name-edge = Microsoft Edge
+migration-source-name-chrome = Google Chrome
+migration-imported-safari-reading-list = Lista de lectura (de Safari)
+migration-imported-edge-reading-list = Lista de lectura (de Edge)
+
+## These strings are shown if the selected browser data directory is unreadable.
+## In practice, this tends to only occur on Linux when Firefox
+## is installed as a Snap.
+
+migration-no-permissions-message = { -brand-short-name } non ten acceso aos perfís doutros navegadores instalados neste dispositivo.
+migration-no-permissions-instructions = Para continuar importando datos doutro navegador, conceda a { -brand-short-name } acceso ao cartafol do seu perfil.
+migration-no-permissions-instructions-step1 = Seleccione «Continuar»
+# The second step in getting permissions to read data for the selected
+# browser type.
+#
+# Variables:
+#  $permissionsPath (String): the file system path that the user will need to grant read permission to.
+migration-no-permissions-instructions-step2 = No selector de ficheiros, navegue ata <code>{ $permissionsPath }</code> e escolla «Seleccionar»
 
 ## These strings will be displayed based on how many resources are selected to import
 
@@ -55,29 +72,23 @@ migration-selected-data-label = Importar os datos seleccionados
 
 migration-select-all-option-label = Seleccionar todo
 migration-bookmarks-option-label = Marcadores
-
 # Favorites is used for Bookmarks when importing from Internet Explorer or
 # Edge, as this is the terminology for bookmarks on those browsers.
 migration-favorites-option-label = Favoritos
-
 migration-logins-and-passwords-option-label = Accesos e contrasinais gardados
 migration-history-option-label = Historial de navegación
 migration-extensions-option-label = Extensións
 migration-form-autofill-option-label = Datos de autocompletado de formularios
 migration-payment-methods-option-label = Métodos de pagamento
-
 migration-cookies-option-label = Cookies
 migration-session-option-label = Xanelas e lapelas
 migration-otherdata-option-label = Outros datos
-
 migration-passwords-from-file-progress-header = Importar ficheiros de contrasinais
 migration-passwords-from-file-success-header = Contrasinais importados correctamente
 migration-passwords-from-file = Verificando contrasinais no arquivo
 migration-passwords-new = Novos contrasinais
 migration-passwords-updated = Contrasinais existentes
-
 migration-passwords-from-file-no-valid-data = O ficheiro non inclúe datos de contrasinais válidos. Escolle outro ficheiro.
-
 migration-passwords-from-file-picker-title = Importar ficheiro de contrasinais
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
@@ -93,7 +104,6 @@ migration-passwords-from-file-tsv-filter-title =
         [macos] Documento TSV
        *[other] Ficheiro TSV
     }
-
 # Shown in the migration wizard after importing passwords from a file
 # has completed, if new passwords were added.
 #
@@ -104,7 +114,6 @@ migration-wizard-progress-success-new-passwords =
         [one] { $newEntries } engadida
        *[other] { $newEntries } engadidas
     }
-
 # Shown in the migration wizard after importing passwords from a file
 # has completed, if existing passwords were updated.
 #
@@ -115,14 +124,11 @@ migration-wizard-progress-success-updated-passwords =
         [one] { $updatedEntries } actualizada
        *[other] { $updatedEntries } actualizadas
     }
-
 migration-bookmarks-from-file-picker-title = Importar ficheiro de marcadores
 migration-bookmarks-from-file-progress-header = Importando marcadores
 migration-bookmarks-from-file = Marcadores
 migration-bookmarks-from-file-success-header = Marcadores importados correctamente
-
 migration-bookmarks-from-file-no-valid-data = O ficheiro non inclúe ningún dato de marcador. Escolla outro ficheiro.
-
 # A description for the .html file format that may be shown as the file type
 # filter by the operating system.
 migration-bookmarks-from-file-html-filter-title =
@@ -130,11 +136,9 @@ migration-bookmarks-from-file-html-filter-title =
         [macos] Documento HTML
        *[other] Ficheiro HTML
     }
-
 # A description for the .json file format that may be shown as the file type
 # filter by the operating system.
 migration-bookmarks-from-file-json-filter-title = Ficheiro JSON
-
 # Shown in the migration wizard after importing bookmarks from a file
 # has completed.
 #
@@ -145,14 +149,12 @@ migration-wizard-progress-success-new-bookmarks =
         [one] { $newEntries } marcador
        *[other] { $newEntries } marcadores
     }
-
 migration-import-button-label = Importar
 migration-choose-to-import-from-file-button-label = Importar do ficheiro
 migration-import-from-file-button-label = Seleccionar un ficheiro
 migration-cancel-button-label = Cancelar
 migration-done-button-label = Feito
 migration-continue-button-label = Continuar
-
 migration-wizard-import-browser-no-browsers = { -brand-short-name } non puido atopar ningún programa que conteña datos de marcadores, historial ou contrasinais.
 migration-wizard-import-browser-no-resources = Houbo un erro. { -brand-short-name } non pode atopar ningún dato para importar desde ese perfil do navegador.
 
@@ -163,7 +165,6 @@ migration-wizard-import-browser-no-resources = Houbo un erro. { -brand-short-nam
 ## For example, a possible list could be "Bookmarks, passwords and autofill data".
 
 migration-list-bookmark-label = marcadores
-
 # “favorites” refers to bookmarks in Edge and Internet Explorer. Use the same terminology
 # if the browser is available in your language.
 migration-list-favorites-label = favoritos
@@ -176,12 +177,18 @@ migration-list-payment-methods-label = métodos de pagamento
 ##
 
 migration-wizard-progress-header = Importando datos
+# This header appears in the final page of the migration wizard only if
+# all resources were imported successfully.
 migration-wizard-progress-done-header = Datos importados correctamente
+# This header appears in the final page of the migration wizard if only
+# some of the resources were imported successfully. This is meant to be
+# distinct from migration-wizard-progress-done-header, which is only shown
+# if all resources were imported successfully.
+migration-wizard-progress-done-with-warnings-header = Importación de datos completada
 migration-wizard-progress-icon-in-progress =
     .aria-label = Importando…
 migration-wizard-progress-icon-completed =
     .aria-label = Rematado
-
 migration-safari-password-import-header = Importar contrasinais desde Safari
 migration-safari-password-import-steps-header = Para importar contrasinais desde Safari:
 migration-safari-password-import-step1 = En Safari, abra o menú «Safari» e vaia a Preferencias > Contrasinais
@@ -190,8 +197,6 @@ migration-safari-password-import-step3 = Garda o ficheiro de contrasinais
 migration-safari-password-import-step4 = Use "Seleccionar ficheiro" a continuación para escoller o ficheiro de contrasinais que gardou
 migration-safari-password-import-skip-button = Saltar
 migration-safari-password-import-select-button = Seleccionar un ficheiro
-
-
 # Shown in the migration wizard after importing bookmarks from another
 # browser has completed.
 #
@@ -202,7 +207,6 @@ migration-wizard-progress-success-bookmarks =
         [one] { $quantity } marcador
        *[other] { $quantity } marcadores
     }
-
 # Shown in the migration wizard after importing bookmarks from either
 # Internet Explorer or Edge.
 #
@@ -230,7 +234,6 @@ migration-wizard-progress-success-extensions =
         [one] { $quantity } extensión
        *[other] { $quantity } extensións
     }
-
 # Shown in the migration wizard after importing a partial amount of
 # matched extensions from supported browsers.
 #
@@ -238,12 +241,10 @@ migration-wizard-progress-success-extensions =
 #   $matched (Number): the number of matched imported extensions
 #   $quantity (Number): the number of total extensions found during import
 migration-wizard-progress-partial-success-extensions = { $matched } de { $quantity } extensións
-
 migration-wizard-progress-extensions-support-link = Aprende como { -brand-product-name } busca coincidencias de extensións
 # Shown in the migration wizard if there are no matched extensions
 # on import from supported browsers.
 migration-wizard-progress-no-matched-extensions = Non hai extensións coincidentes
-
 migration-wizard-progress-extensions-addons-link = Buscar extensións para { -brand-short-name }
 
 ##
@@ -258,7 +259,6 @@ migration-wizard-progress-success-passwords =
         [one] { $quantity } contrasinal
        *[other] { $quantity } contrasinais
     }
-
 # Shown in the migration wizard after importing history from another
 # browser has completed.
 #
@@ -269,9 +269,7 @@ migration-wizard-progress-success-history =
         [one] Desde os último día
        *[other] Desde os últimos { $maxAgeInDays } días
     }
-
 migration-wizard-progress-success-formdata = Historial de formularios
-
 # Shown in the migration wizard after importing payment methods from another
 # browser has completed.
 #
@@ -282,7 +280,6 @@ migration-wizard-progress-success-payment-methods =
         [one] { $quantity } método de pago
        *[other] { $quantity } métodos de pago
     }
-
 migration-wizard-safari-permissions-sub-header = Para importar os marcadores de Safari e o historial de navegación:
 migration-wizard-safari-instructions-continue = Seleccione «Continuar»
 migration-wizard-safari-instructions-folder = Seleccione o cartafol de Safari na lista e escolla «Abrir»

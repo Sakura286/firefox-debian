@@ -5,7 +5,15 @@
 # The button for "Firefox Translations" in the url bar.
 urlbar-translations-button =
     .tooltiptext = תרגום דף זה
-
+# The button for "Firefox Translations" in the url bar. Note that here "Beta" should
+# not be translated, as it is a reflection of the un-localized BETA icon that is in the
+# panel.
+urlbar-translations-button2 =
+    .tooltiptext = תרגום עמוד זה - Beta
+# Note that here "Beta" should not be translated, as it is a reflection of the
+# un-localized BETA icon that is in the panel.
+urlbar-translations-button-intro =
+    .tooltiptext = נסו תרגומים פרטיים ב־{ -brand-shorter-name } - ‏Beta
 # If your language requires declining the language name, a possible solution
 # is to adapt the structure of the phrase, or use a support noun, e.g.
 # `Page translated from: { $fromLanguage }. Current target language: { $toLanguage }`
@@ -15,13 +23,10 @@ urlbar-translations-button =
 #   $toLanguage (string) - The target language of the translation.
 urlbar-translations-button-translated =
     .tooltiptext = הדף מתורגם מ{ $fromLanguage } ל{ $toLanguage }
-
 urlbar-translations-button-loading =
     .tooltiptext = התרגום בתהליך
-
 translations-panel-settings-button =
     .aria-label = ניהול הגדרות תרגום
-
 # Text displayed on a language dropdown when the language is in beta
 # Variables:
 #   $language (string) - The localized display name of the detected language
@@ -33,7 +38,8 @@ translations-panel-displayname-beta =
 translations-panel-settings-manage-languages =
     .label = ניהול שפות
 translations-panel-settings-about = על אודות תרגומים ב־{ -brand-shorter-name }
-
+translations-panel-settings-about2 =
+    .label = על אודות תרגומים ב־{ -brand-shorter-name }
 # Text displayed for the option to always translate a given language
 # Variables:
 #   $language (string) - The localized display name of the detected language
@@ -41,7 +47,8 @@ translations-panel-settings-always-translate-language =
     .label = תמיד לתרגם מ{ $language }
 translations-panel-settings-always-translate-unknown-language =
     .label = תמיד לתרגם שפה זו
-
+translations-panel-settings-always-offer-translation =
+    .label = תמיד להציע לתרגם
 # Text displayed for the option to never translate a given language
 # Variables:
 #   $language (string) - The localized display name of the detected language
@@ -49,7 +56,6 @@ translations-panel-settings-never-translate-language =
     .label = לעולם לא לתרגם מ{ $language }
 translations-panel-settings-never-translate-unknown-language =
     .label = לעולם לא לתרגם שפה זו
-
 # Text displayed for the option to never translate this website
 translations-panel-settings-never-translate-site =
     .label = לעולם לא לתרגם אתר זה
@@ -64,13 +70,14 @@ translations-panel-translate-button-loading =
     .label = נא להמתין…
 translations-panel-translate-cancel =
     .label = ביטול
-
+translations-panel-learn-more-link = מידע נוסף
+translations-panel-intro-header = נסו תרגומים פרטיים ב־{ -brand-shorter-name }
+translations-panel-intro-description = למען הפרטיות שלך, תרגומים לעולם אינם עוזבים את המכשיר שלך. שפות חדשות ושיפורים בקרוב!
 translations-panel-error-translating = אירעה שגיאה בתרגום. נא לנסות שוב.
 translations-panel-error-load-languages = לא ניתן לטעון שפות
 translations-panel-error-load-languages-hint = נא לבדוק את החיבור שלך לרשת ולנסות שוב.
 translations-panel-error-load-languages-hint-button =
     .label = ניסיון חוזר
-
 translations-panel-error-unsupported = תרגום אינו זמין עבור דף זה
 translations-panel-error-dismiss-button =
     .label = הבנתי
@@ -119,16 +126,23 @@ translations-manage-description = הורדת שפות לתרגום לא מקוו
 translations-manage-all-language = כל השפות
 translations-manage-download-button = הורדה
 translations-manage-delete-button = מחיקה
-translations-manage-language-download-button =
-    .label = הורדה
-    .accesskey = ה
-translations-manage-language-delete-button =
-    .label = מחיקה
-    .accesskey = מ
 translations-manage-error-download = אירעה שגיאה בהורדת קובצי השפה. נא לנסות שוב.
 translations-manage-error-delete = אירעה שגיאה במחיקת קובצי השפה. נא לנסות שוב.
+translations-manage-intro = באפשרותך להגדיר את השפה שלך ואת ההעדפות שלך לתרגום האתרים, ולנהל שפות המותקנות עבור תרגום לא מקוון.
+translations-manage-install-description = התקנת שפות לתרגום לא מקוון
+translations-manage-language-install-button =
+    .label = התקנה
+translations-manage-language-install-all-button =
+    .label = התקנת הכל
+    .accesskey = ת
+translations-manage-language-remove-button =
+    .label = הסרה
+translations-manage-language-remove-all-button =
+    .label = הסרת הכל
+    .accesskey = ס
+translations-manage-error-install = אירעה שגיאה בהתקנת קובצי השפה. נא לנסות שוב.
+translations-manage-error-remove = אירעה שגיאה בהסרת קובצי השפה. נא לנסות שוב.
 translations-manage-error-list = נכשל לקבל את רשימת השפות הזמינות לתרגום. ניתן לרענן את הדף כדי לנסות שוב.
-
 translations-settings-title =
     .title = הגדרות תרגומים
     .style = min-width: 36em

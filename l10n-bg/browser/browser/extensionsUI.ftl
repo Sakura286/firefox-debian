@@ -3,7 +3,6 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 webext-perms-learn-more = Научете повече
-
 # Variables:
 #   $addonName (String): localized named of the extension that is asking to change the default search engine.
 #   $currentEngine (String): name of the current search engine.
@@ -15,4 +14,18 @@ webext-default-search-yes =
 webext-default-search-no =
     .label = Не
     .accesskey = е
+# Variables:
+#   $addonName (String): localized named of the extension that was just installed.
+addon-post-install-message = { $addonName } беше добавено.
 
+## A modal confirmation dialog to allow an extension on quarantined domains.
+
+# Variables:
+#   $addonName (String): localized name of the extension.
+webext-quarantine-confirmation-title = Изпълняване на { $addonName } на ограничени страници?
+webext-quarantine-confirmation-allow =
+    .label = Разрешаване
+    .accesskey = Р
+webext-quarantine-confirmation-deny =
+    .label = Забраняване
+    .accesskey = З

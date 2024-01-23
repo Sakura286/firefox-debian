@@ -77,8 +77,13 @@ about-logins-list-section-week = Sa gahuin 7 gui ga'na'
 
 ## Introduction screen
 
+about-logins-login-intro-heading-logged-out2 = Nana’huî’t nej riña gayi’ìt sesiûn màn sà’ ‘hiá raj. Nāchrūn da’ nāgi’hiaj nūguan’ànt así gā’nï̀nj ñan gān’an.
 about-logins-login-intro-heading-logged-in = Nu nari'ìj riña gayi'ìt sesiûn hua nuguan'àn
 login-intro-description = Si nari't riña gayi'ìt sesiôn riña { -brand-product-name } riña a'ngo aga'aj, ni ñuna ni'iaj daj gi'iát da' nari't riña aga' na.
+login-intro-instructions-fxa = Gīrī si nitāj nī gāyi’í sēsiûn riñan si { -fxaccount-brand-name } riñan aga’ nañûn sà’ daran’ nej sa ayi’ìt sēsiûn.
+login-intro-instructions-fxa-settings = Guīj riña Nāgi’hiô’ Nāgi’hiaj nūgun’ùn’ Nāchrūn sa nagi’hiaj nūguan’àan… Gūru’man ra’a riña tāj Nātsij riña ayi’ìt sēsiûn ngà nej da’nga’ huìi.
+login-intro-instructions-fxa-passwords-help = Gātū riñan <a data-l10n-name="passwords-help-link">nej sa nīkāj da’nga’ huìi</a> da’ nārì’t doj sa huā riña man.
+about-logins-intro-browser-only-import = Sisī nej riña gayi’ìt sesiûn nu sà’ riña a’ngô riña nana’uî’t, ga’ue <a data-l10n-name="import-link">duguachînt riña { -brand-product-name }</a>
 about-logins-intro-import2 = Sisī nej riña gayì’ìt sēsiûn nu sà’ ne’ yē’ { -brand-product-name }, ga’ue <a data-l10n-name="import-browser-link">gūxūnt ga’naj āsìj riña a’ngô sa riñā nana’uî’t</a> asi <a data-l10n-name="import-file-link">āsìj riña ‘ngō archivo</a>
 
 ## Login
@@ -87,6 +92,7 @@ login-item-new-login-title = Giri 'ngo sa gayi'ì sesiûn nakàa
 login-item-edit-button = Nagi'iô'
 about-logins-login-item-remove-button = Guxūn
 login-item-origin-label = Si Direlsiûn Sîtio
+login-item-tooltip-message = Ni'hiaj sisī huê ngè direksiôn huin ngà riña ruhuat gātu raj.
 login-item-origin =
     .placeholder = https://www.example.com
 login-item-username-label = Si yuguî rè'
@@ -107,6 +113,9 @@ login-item-cancel-button = Duyichin'
 ## A label is displayed under the date to describe the type of change.
 ## (e.g. updated, created, etc.)
 
+# Variables
+#   $datetime (date) - Event date
+login-item-timeline-point-date = { DATETIME($datetime, day: "numeric", month: "short", year: "numeric") }
 login-item-timeline-action-created = Ngà girij
 login-item-timeline-action-updated = Ngà nahuin nàkaj
 login-item-timeline-action-used = Ngà garâj sunj
@@ -159,10 +168,33 @@ about-logins-confirm-remove-dialog-confirm-button = Guxūn
 ## Variables
 ##   $count (number) - Number of items
 
+about-logins-confirm-remove-all-dialog-confirm-button-label =
+    { $count ->
+        [1] Gūxūn
+        [one] Gūxūn daran'anj
+       *[other] Gūxūn daran'anj
+    }
+about-logins-confirm-remove-all-dialog-checkbox-label =
+    { $count ->
+        [1] Ga'hue durê'.
+        [one] Ga'hue durê'.
+       *[other] Nadure' nej sesiôn na.
+    }
 about-logins-confirm-remove-all-dialog-title =
     { $count ->
         [one] Nādurê't riña gayi'ìt sesión { $count } nan anj
        *[other] Nādurê't nej riña gayi'ìt sesión { $count } nan anj
+    }
+about-logins-confirm-remove-all-dialog-message =
+    { $count ->
+        [1] Na gi'hiaj nī ganare' daran' nej sesión na'ní sat riña { -brand-short-name } nī si hua duguî' ruhuâ gātu hui nī si ga'hue.
+        [one] Na gi'hiaj nī ganare' daran' nej sesión na'ní sat riña { -brand-short-name } nī si hua duguî' ruhuâ gātu hui nī si ga'hue.
+       *[other] Na gi'hiaj nī ganare' daran' nej sesión na'ní sat riña { -brand-short-name } nī si hua duguî' ruhuâ gātu hui nī si ga'hue.
+    }
+about-logins-confirm-remove-all-sync-dialog-title =
+    { $count ->
+        [one] Gāhuit { $count } riña daran' aga' na'ninjt si kuetâ raj
+       *[other] Gāhuit { $count } riña daran' aga' na'ninjt si kuetâ raj
     }
 
 ##
@@ -170,6 +202,8 @@ about-logins-confirm-remove-all-dialog-title =
 about-logins-confirm-export-dialog-title = Gā'nïnj gan'ānj nej riña gayi'ìt sēsiûn nī nej da'nga' huìi
 about-logins-confirm-export-dialog-message = Ngà lêchra nāginu sà’ nej da’nga’ huì huā ‘iát (Dàj rû’, BadP@ssw0rd) da’ ga’ue gīni’iāj ahuin mān’an duguî’ na’nïn archivo nan.
 about-logins-confirm-export-dialog-confirm-button = Gā’nïnj gān’an a’ngô hiūj u…
+about-logins-alert-import-title = 'Ngà gisij gānūkuaj ma
+about-logins-alert-import-message = Ni'hio' daj gi'hiaj man gānūkua.
 confirm-discard-changes-dialog-title = ¿Nadurê't nej sa nun na'nïnj sà' raj?
 confirm-discard-changes-dialog-message = Gan'anj ni'ia daran' nej sa nagi'iát ni nu na'nïnj sà't.
 confirm-discard-changes-dialog-confirm-button = Dunâj man
@@ -230,12 +264,44 @@ about-logins-import-file-picker-csv-filter-title =
         [macos] CSV Ñanj
        *[other] CSV Archivo
     }
+# A description for the .tsv file format that may be shown as the file type
+# filter by the operating system. TSV is short for 'tab separated values'.
+about-logins-import-file-picker-tsv-filter-title =
+    { PLATFORM() ->
+        [macos] Ñanj TSV
+       *[other] Ñanj TSV
+    }
 
 ##
 ## Variables:
 ##  $count (number) - The number of affected elements
 
+about-logins-import-dialog-title = 'Ngà gisij gānūkuaj ma
+about-logins-import-dialog-items-added =
+    { $count ->
+        [one] <span> Ganachra sà' ma sesiôn nakaa:</span><span data-l10n-name="count">{ $count }</span>
+       *[other] <span> Ganachra sà' ma sesiôn nakaa:</span><span data-l10n-name="count">{ $count }</span>
+    }
+about-logins-import-dialog-items-modified =
+    { $count ->
+        [one] <span>Nahuin nakà nej sesiôn:</span><span data-l10n-name="count">{ $count }</span>
+       *[other] <span>Nahuin nakà nej sesiôn:</span><span data-l10n-name="count">{ $count }</span>
+    }
+about-logins-import-dialog-items-no-change =
+    { $count ->
+        [one] <span>Dâ huij nej sesiôn na hua:</span><span data-l10n-name="count">{ $count }</span><span data-l10n-name="meta">(nu guyunj)</span>
+       *[other] <span>Dâ huij nej sesiôn na hua:</span><span data-l10n-name="count">{ $count }</span><span data-l10n-name="meta">(nu guyunj)</span>
+    }
+about-logins-import-dialog-items-error =
+    { $count ->
+        [one] <span>Sa gire'e:</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(nu guyunj)</span>
+       *[other] <span>Sa gire'e:</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(nu guyunj)</span>
+    }
 about-logins-import-dialog-done = Gà' huaj
+about-logins-import-dialog-error-title = Nū gūyunj
+about-logins-import-dialog-error-conflicting-values-title = Ûta ga'ì sa gire' guedâ ga'hue gāyi'ij.
+about-logins-import-dialog-error-conflicting-values-description = Daj run': ga'ì si yugui, da'ngà' huii, URLs, huin guenda gatu' riña aga' na.
+about-logins-import-dialog-error-file-format-title = Nitaj si hua hue'ej.
 about-logins-import-dialog-error-learn-more = Gāhuin chrūn doj
 about-logins-import-dialog-error-cancel = Dūyichin\'
 #

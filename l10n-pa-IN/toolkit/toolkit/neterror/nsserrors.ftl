@@ -8,15 +8,13 @@
 # gen_aboutneterror_codes.py . If we end up needing fluent attributes or
 # refactoring them in some way, the script will need updating.
 
-psmerr-ssl-disabled = ਸੁਰੱਖਿਅਤ ਢੰਗ ਨਾਲ ਕੁਨੈਕਟ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ, ਕਿਉਂਕਿ SSL ਪਰੋਟੋਕਾਲ ਬੰਦ ਕੀਤਾ ਹੋਇਆ ਹੈ।
-psmerr-ssl2-disabled = ਸੁਰੱਖਿਅਤ ਢੰਗ ਨਾਲ ਕੁਨੈਕਟ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ, ਕਿਉਂਕਿ ਸਾਇਟ SSL ਪਰੋਟੋਕਾਲ ਦਾ ਪੁਰਾਣਾ, ਗ਼ੈਰ-ਸੁਰੱਖਿਅਤ ਵਰਜਨ ਵਰਤ ਰਹੀ ਹੈ।
-
+psmerr-ssl-disabled = ਸੁਰੱਖਿਅਤ ਢੰਗ ਨਾਲ ਕਨੈਕਟ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ, ਕਿਉਂਕਿ SSL ਪਰੋਟੋਕਾਲ ਅਸਮਰੱਥ ਕੀਤਾ ਹੋਇਆ ਹੈ।
+psmerr-ssl2-disabled = ਸੁਰੱਖਿਅਤ ਢੰਗ ਨਾਲ ਕਨੈਕਟ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ, ਕਿਉਂਕਿ ਸਾਇਟ SSL ਪਰੋਟੋਕਾਲ ਦਾ ਪੁਰਾਣਾ, ਗ਼ੈਰ-ਸੁਰੱਖਿਅਤ ਵਰਜ਼ਨ ਵਰਤ ਰਹੀ ਹੈ।
 # This is a multi-line message.
 psmerr-hostreusedissuerandserial =
     ਤੁਹਾਨੂੰ ਇੱਕ ਅਪ੍ਰਮਾਣਿਕ ਸਰਟੀਫਿਕੇਟ ਪ੍ਰਾਪਤ ਹੋਇਆ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਸਰਵਰ-ਪ੍ਰਬੰਧਕ ਜਾਂ ਈਮੇਲ ਪੱਤਰ-ਪ੍ਰੇਰਕ ਨਾਲ ਸੰਪਰਕ ਕਰੋ ਅਤੇ ਉਹਨਾਂ ਨੂੰ ਹੇਠ ਦਿੱਤੀ ਜਾਣਕਾਰੀ ਦਿਓ:
     
     ਤੁਹਾਡੇ ਸਰਟੀਫਿਕੇਟ ਵਿੱਚ ਉਹੀ ਸੀਰੀਅਲ ਨੰਬਰ ਹੈ ਜੋ ਸਰਟੀਫਿਕੇਟ ਅਥਾਰਟੀ ਦੁਆਰਾ ਜਾਰੀ ਕੀਤੇ ਗਏ ਇੱਕ ਹੋਰ ਸਰਟੀਫਿਕੇਟ ਵਾਂਗ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਵਿਲੱਖਣ ਸੀਰੀਅਲ ਨੰਬਰ ਵਾਲਾ ਨਵਾਂ ਸਰਟੀਫਿਕੇਟ ਪ੍ਰਾਪਤ ਕਰੋ।
-
 ssl-error-export-only-server = ਸੁਰੱਖਿਅਤ ਢੰਗ ਨਾਲ ਸੰਰਚਨਾ ਲਈ ਅਸਮਰੱਥ ਹੈ। ਪੀਅਰ ਹਾਈ-ਗਰੇਡ ਇੰਕ੍ਰਿਪਸ਼ਨ ਲਈ ਸਹਾਇਕ ਨਹੀਂ ਹੈ।
 ssl-error-us-only-server = ਸੁਰੱਖਿਅਤ ਢੰਗ ਨਾਲ ਕਮਿਊਨੀਕੇਟ ਕਰਨ ਲਈ ਅਸਮਰੱਥ ਹੈ। ਪੀਅਰ ਲਈ ਹਾਈ-ਗਰੇਡ ਇੰਕ੍ਰਿਪਸ਼ਨ ਦੀ ਲੋੜ ਹੈ, ਜੋ ਕਿ ਉਪਲੱਬਧ ਨਹੀਂ ਹੈ।
 ssl-error-no-cypher-overlap = ਪੀਅਰ ਨਾਲ ਸੁਰੱਖਿਅਤ ਢੰਗ ਨਾਲ ਕਮਿਊਨੀਕੇਟ ਕੀਤਾ ਨਹੀਂ ਜਾ ਸਕਦਾ ਹੈ: ਕੋਈ ਸਾਂਝਾ ਇੰਕ੍ਰਿਪਸ਼ਣ ਐਲਗੋਰਥਿਮ ਨਹੀਂ ਹੈ।
@@ -35,8 +33,8 @@ ssl-error-bad-mac-alert = SSL ਪੀਅਰ ਨੇ ਗਲਤ ਮੈਸੈਜ਼ �
 ssl-error-bad-cert-alert = SSL ਪੀਅਰ ਤੁਹਾਡੇ ਸਰਟੀਫਿਕੇਤ ਦੀ ਜਾਂਚ ਨਹੀਂ ਕਰ ਸਕਦਾ ਹੈ।
 ssl-error-revoked-cert-alert = SSL ਪੀਅਰ ਨੇ ਤੁਹਾਡਾ ਮਨਸੂਖ ਕੀਤਾ ਸਰਟੀਫਿਕੇਟ ਰੱਦ ਕਰ ਦਿਤਾ ਹੈ।
 ssl-error-expired-cert-alert = SSL ਨੇ ਤੁਹਾਡੇ ਮਿਆਦ ਪੁੱਗੇ ਸਰਟੀਫਿਕੇਟ ਨੂੰ ਰੱਦ ਕਰ ਦਿੱਤਾ ਹੈ।
-ssl-error-ssl-disabled = ਕੁਨੈਕਟ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ: SSL ਆਯੋਗ ਹੈ।
-ssl-error-fortezza-pqg = ਕੁਨੈਕਟ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ: SSL ਪੀਅਰ ਇੱਕ ਹੋਰ FORTEZZA ਡੋਮੇਨ 'ਚ ਹੈ।
+ssl-error-ssl-disabled = ਕਨੈਕਟ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ: SSL ਅਸਮਰੱਥ ਹੈ।
+ssl-error-fortezza-pqg = ਕਨੈਕਟ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ: SSL ਪੀਅਰ ਵੱਖਰੀ FORTEZZA ਡੋਮੇਨ 'ਚ ਹੈ।
 ssl-error-unknown-cipher-suite = ਇੱਕ ਅਣਜਾਣ SSL ਸੀਫ਼ਰ ਸੂਟ ਲੋੜੀਦਾ ਹੈ।
 ssl-error-no-ciphers-supported = ਕੋਈ ਸੀਫਰ ਸੂਟ ਮੌਜੂਦ ਨਹੀਂ ਹੈ ਅਤੇ ਇਸ ਪਰੋਗਰਾਮ ਵਿੱਚ ਯੋਗ ਕੀਤਾ ਗਿਆ ਹੈ।
 ssl-error-bad-block-padding = SSL ਨੂੰ ਇੱਕ ਖਰਾਬ ਬਲਾਕ ਪੈਡਿੰਗ ਨਾਲ ਰਿਕਾਰਡ ਮਿਲਿਆ ਹੈ।
@@ -73,7 +71,7 @@ ssl-error-rx-unexpected-application-data = SSL ਨੂੰ ਬੇਲੋੜੀਦ�
 ssl-error-rx-unknown-record-type = SSL ਨੂੰ ਇੱਕ ਅਣਜਾਣ ਟਾਈਪ ਨਾਲ ਇੱਕ ਰਿਕਾਰਡ ਮਿਲਿਆ ਹੈ।
 ssl-error-rx-unknown-handshake = SSL ਨੂੰ ਅਣਜਾਣੀ ਸੁਨੇਹਾ ਟਾਈਪ ਨਾਲ ਇੱਕ ਹੈਡਸ਼ੇਕ ਸੁਨੇਹਾ ਮਿਲਿਆ ਹੈ।
 ssl-error-rx-unknown-alert = SSL ਨੂੰ ਅਣਜਾਣੀ ਸੁਨੇਹਾ ਟਾਈਪ ਨਾਲ ਇੱਕ ਚੇਤਾਵਨੀ ਰਿਕਾਰਡ ਮਿਲਿਆ ਹੈ।
-ssl-error-close-notify-alert = SSL ਪੀਅਰ ਨੇ ਇਹ ਕੁਨੈਕਸ਼ਨ ਬੰਦ ਕਰ ਦਿੱਤਾ ਹੈ।
+ssl-error-close-notify-alert = SSL ਪੀਅਰ ਨੇ ਇਹ ਕਨੈਕਸ਼ਨ ਬੰਦ ਕਰ ਦਿੱਤਾ ਹੈ।
 ssl-error-handshake-unexpected-alert = SSL ਪੀਅਰ ਨੂੰ ਇੱਕ ਹੈਡਸ਼ੇਕ ਸੁਨੇਹੇ ਦੀ ਉਮੀਦ ਨਹੀਂ ਸੀ।
 ssl-error-decompression-failure-alert = SSL ਪੀਅਰ ਮਿਲੇ SSL ਰਿਕਾਰਡ ਨੂੰ ਠੀਕ ਤਰ੍ਹਾਂ ਡੀ-ਕੰਪਰੈਸ ਕਰਨ ਲਈ ਅਸਮਰੱਥ ਹੈ।
 ssl-error-handshake-failure-alert = SSL ਪੀਅਰ ਮੰਨਣਯੋਗ ਸੁਰੱਖਿਆ ਪੈਰਾਮੀਟਰਾਂ ਦੇ ਸੈੱਟ ਨਾਲ ਸੰਧੀ ਕਰਨ ਲਈ ਅਸਮਰੱਥ ਹੈ।
@@ -153,7 +151,6 @@ ssl-error-no-supported-signature-algorithm = ਕੋਈ ਵੀ ਸਹਾਇਤਾ
 ssl-error-unsupported-signature-algorithm = ਪੀਅਰ ਨੇ ਦਸਤਖਤ ਅਤੇ ਹੈਸ਼ ਐਲਗੋਰਿਦਮ ਦਾ ਅਸਮਰਥਿਤ ਮਿਸ਼ਰਨ ਵਰਤਿਆ।
 ssl-error-missing-extended-master-secret = ਪੀਅਰ ਨੇ ਬਿਨਾਂ ਸਹੀ ਐਕਸਟੈਂਡਡ_ਮਾਸਟਰ_ਸੀਕ੍ਰੇਟ ਇਕਸਟੈਨਸ਼ਨ ਦੇ ਦੁਬਾਰਾ ਸ਼ੁਰੂ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕੀਤੀ।
 ssl-error-unexpected-extended-master-secret = ਪੀਅਰ ਨੇ ਅਚਾਨਕ extended_master_secret ਇਕਸਟੈਨਸ਼ਨ ਦੇ ਨਾਲ ਦੁਬਾਰਾ ਸ਼ੁਰੂ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕੀਤੀ।
-
 sec-error-io = ਸੁਰੱਖਿਆ ਅਥੋਰਾਈਜੇਸ਼ਨ ਦੌਰਾਨ ਇੱਕ I/O ਗਲਤੀ ਆਈ ਹੈ।
 sec-error-library-failure = ਸੁਰੱਖਿਆ ਲਾਇਬਰੇਰੀ ਫੇਲ੍ਹ ਹੈ।
 sec-error-bad-data = ਸੁਰੱਖਿਆ ਲਾਇਬਰੇਰੀ: ਖਰਾਬ ਡਾਟਾ ਮਿਲਿਆ।
@@ -224,7 +221,7 @@ sec-error-importing-certificates = ਸਰਫੀਫਿਕੇਟ ਇੰਪੋਰ�
 sec-error-pkcs12-decoding-pfx = ਇੰਪੋਰਟ ਕਰਨ ਲਈ ਅਸਮਰੱਥ ਹੈ।  ਡੀਕੋਡਿੰਗ ਗਲਤੀ ਹੈ। ਫਾਈਲ ਵੈਧ ਨਹੀਂ ਹੈ।
 sec-error-pkcs12-invalid-mac = ਇੰਪੋਰਟ ਕਰਨ ਲਈ ਅਸਮਰੱਥ ਹੈ।  ਗਲਤ MAC ਹੈ। ਗਲਤ ਪਾਸਵਰਡ ਜਾਂ ਨਿਕਾਰਾ ਫਾਈਲ ਹੈ।
 sec-error-pkcs12-unsupported-mac-algorithm = ਇੰਪੋਰਟ ਕਰਨ ਲਈ ਅਸਮਰੱਥ ਹੈ।  MAC ਐਲਗੋਰਿਥਮ ਸਹਾਇਕ ਨਹੀਂ।
-sec-error-pkcs12-unsupported-transport-mode = ਇੰਪੋਰਟ ਕਰਨ ਲਈ ਅਸਮਰੱਥ ਹੈ। ਕੇਵਲ ਐਂਟੀਗਰੇਟੀ ਅਤੇ ਪਰਾਈਵੇਸੀ ਮੋਡੀਊਲ ਹੀ ਸਹਾਇਕ ਹਨ।
+sec-error-pkcs12-unsupported-transport-mode = ਦਰਾਮਦ  ਕਰਨ ਲਈ ਅਸਮਰੱਥ ਹੈ। ਕੇਵਲ ਪਾਸਵਰਡ ਐਂਟੀਗਰੇਟੀ ਅਤੇ ਪਰਾਈਵੇਸੀ ਮੋਡੀਊਲ ਹੀ ਸਹਾਇਕ ਹਨ।
 sec-error-pkcs12-corrupt-pfx-structure = ਇੰਪੋਰਟ ਕਰਨ ਲਈ ਅਸਮਰੱਥ ਹੈ। ਫਾਈਲ ਢਾਂਚਾ ਨਿਕਾਰਾ ਹੋ ਗਿਆ ਹੈ।
 sec-error-pkcs12-unsupported-pbe-algorithm = ਇੰਪੋਰਟ ਕਰਨ ਲਈ ਅਸਮਰੱਥ ਹੈ। ਇੰਕ੍ਰਿਪਸ਼ਨ ਐਲਗੋਰਥਿਮ ਸਹਾਇਕ ਨਹੀਂ ਹੈ।
 sec-error-pkcs12-unsupported-version = ਇੰਪੋਰਟ ਕਰਨ ਲਈ ਅਸਮਰੱਥ ਹੈ। ਫਾਈਲ ਵਰਜ਼ਨ ਸਹਾਇਕ ਨਹੀਂ ਹੈ।
@@ -320,7 +317,6 @@ sec-error-locked-password = ਪਾਸਵਰਡ ਲਾਕ ਕੀਤਾ ਹੈ।
 sec-error-unknown-pkcs11-error = ਅਣਜਾਣ PKCS #11 ਗਲਤੀ ਹੈ।
 sec-error-bad-crl-dp-url = CRL ਵਿਸਤਾਰ ਪੁਆਇੰਟ ਨਾਂ ਵਿੱਚ ਅਵੈਧ ਜਾਂ ਅਸਮਰਥਿਤ URL ਹੈ।
 sec-error-cert-signature-algorithm-disabled = ਸਰਟੀਫਿਕੇਟ ਨੂੰ ਦਸਤਖਤ ਐਲੋਗਰਿਥਮ ਨਾਲ ਸਾਈਨ ਕੀਤਾ ਗਿਆ ਹੈ, ਜਿਸ ਨੂੰ ਸੁਰੱਖਿਅਤ ਨਾ ਹੋਣ ਕਰਕੇ ਬੰਦ ਕੀਤਾ ਹੋਇਆ।
-
 mozilla-pkix-error-key-pinning-failure = ਸਰਵਰ, ਕੁੰਜੀ ਪਿੰਨਿੰਗ (ਐਚ.ਪੀ.ਕੇ.ਪੀ.) ਵਰਤਦਾ ਹੈ ਪਰ ਕੋਈ ਭਰੋਸੇਮੰਦ ਸਰਟੀਫਿਕੇਟ ਲੜੀ ਨਹੀਂ ਬਣਾਈ ਜਾ ਸਕਦੀ ਜੋ ਪਿੰਨਸੈੱਟ ਨਾਲ ਮੇਲ ਖਾਂਦੀ ਹੋਵੇ। ਕੁੰਜੀ ਪਿੰਨਿੰਗ ਉਲੰਘਣਾ ਨੂੰ ਅਣਡਿੱਠਾ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ।
 mozilla-pkix-error-ca-cert-used-as-end-entity = ਸਰਵਰ ਇਸ ਨੂੰ ਇੱਕ ਸਰਟੀਫਿਕੇਟ ਅਥਾਰਟੀ ਦੇ ਤੌਰ ਤੇ ਪਛਾਣਦੇ ਹੋਏ ਮੁੱਢਲੀਆਂ ਰੁਕਾਵਟਾਂ ਦੇ ਵਿਸਥਾਰ ਦੇ ਨਾਲ ਇੱਕ ਸਰਟੀਫਿਕੇਟ ਦੀ ਵਰਤੋਂ ਕਰਦਾ ਹੈ। ਸਹੀ ਤਰ੍ਹਾਂ ਜਾਰੀ ਕੀਤੇ ਗਏ ਸਰਟੀਫਿਕੇਟ ਲਈ, ਅਜਿਹਾ ਨਹੀਂ ਹੋਣਾ ਚਾਹੀਦਾ।
 mozilla-pkix-error-inadequate-key-size = ਸਰਵਰ ਵਲੋਂ ਪੇਸ਼ ਕੀਤੇ ਸਰਟੀਫਿਕੇਟ ਨਾਲ ਦਿੱਤੀ ਕੁੰਜੀ ਦਾ ਆਕਾਰ ਸੁਰੱਖਿਅਤ ਕੁਨੈਕਸ਼ਨ ਤਿਆਰ ਕਰਨ ਲਈ ਬਹੁਤ ਛੋਟਾ ਹੈ।
@@ -335,11 +331,9 @@ mozilla-pkix-error-invalid-integer-encoding = ਸਰਵਰ ਨੇ ਸਰਟੀ�
 mozilla-pkix-error-empty-issuer-name = ਸਰਵਰ ਨੇ ਇੱਕ ਖਾਲੀ ਜਾਰੀ ਕਰਨ ਵਾਲੇ ਵੱਖਰੇ ਨਾਂ ਦੇ ਨਾਲ ਸਰਟੀਫਿਕੇਟ ਪੇਸ਼ ਕੀਤਾ।
 mozilla-pkix-error-additional-policy-constraint-failed = ਇਸ ਸਰਟੀਫਿਕੇਟ ਨੂੰ ਪ੍ਰਮਾਣਿਤ ਕਰਨ ਵੇਲੇ ਇੱਕ ਵਾਧੂ ਨੀਤੀ ਰੁਕਾਵਟ ਅਸਫਲ ਹੋਈ।
 mozilla-pkix-error-self-signed-cert = ਸਰਟੀਫਿਕੇਟ ਉੱਤੇ ਖੁਦ ਦੇ ਦਸਤਖਤ ਕੀਤੇ ਜਾਣ ਕਰਕੇ ਸਰਟੀਫਿਕੇਟ ਭਰੋਸੇਯੋਗ ਨਹੀਂ ਹੈ।
-
 xp-java-remove-principal-error = ਪ੍ਰਿੰਸੀਪਲ ਹਟਾਇਆ ਨਹੀਂ ਜਾ ਸਕਿਆ
 xp-java-delete-privilege-error = ਅਧਿਕਾਰ ਹਟਾਏ ਨਹੀਂ ਜਾ ਸਕੇ
 xp-java-cert-not-exists-error = ਇਹ ਪ੍ਰਿੰਸੀਪਲ ਲਈ ਸਰਟੀਫਿਕੇਟ ਨਹੀਂ ਹੈ
-
 xp-sec-fortezza-bad-card = ਫੋਰਟੇਜ਼ਾ ਕਾਰਡ ਠੀਕ ਤਰ੍ਹਾਂ ਸ਼ੁਰੂ ਨਹੀਂ ਹੋਇਆ। ਇਸ ਨੂੰ ਹਟਾਉ ਅਤੇ ਇਸ ਨੂੰ ਆਪਣੇ ਜਾਰੀ ਕਰਤਾ ਨੂੰ ਵਾਪਿਸ ਕਰ ਦਿਉ।
 xp-sec-fortezza-no-card = ਕੋਈ ਫੋਰਟੇਜ਼ਾ ਕਾਰਡ ਨਹੀਂ ਮਿਲਿਆ
 xp-sec-fortezza-none-selected = ਕੋਈ ਫੋਰਟੇਜ਼ਾ ਕਾਰਡ ਨਹੀਂ ਚੁਣਇਆ

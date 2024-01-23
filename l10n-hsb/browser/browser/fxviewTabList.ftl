@@ -4,25 +4,20 @@
 
 fxviewtabrow-open-menu-button =
     .title = Meni wočinić
-
 # Variables:
 #   $date (string) - Date to be formatted based on locale
 fxviewtabrow-date = { DATETIME($date, dateStyle: "short") }
-
 # Variables:
 #   $time (string) - Time to be formatted based on locale
 fxviewtabrow-time = { DATETIME($time, timeStyle: "short") }
-
 # Variables:
 #   $targetURI (string) - URL of tab that will be opened in the new tab
 fxviewtabrow-tabs-list-tab =
     .title = { $targetURI } w nowym rajtarku wočinić
-
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 fxviewtabrow-dismiss-tab-button =
     .title = { $tabTitle } zaćisnyć
-
 # Used instead of the localized relative time when a timestamp is within a minute or so of now
 fxviewtabrow-just-now-timestamp = Runje
 
@@ -44,3 +39,19 @@ fxviewtabrow-save-to-pocket = Pola { -pocket-brand-name } składować
     .accesskey = P
 fxviewtabrow-copy-link = Wotkaz kopěrować
     .accesskey = o
+fxviewtabrow-close-tab = Rajtark začinić
+    .accesskey = z
+fxviewtabrow-move-tab = Rajtark přesunyć
+    .accesskey = R
+fxviewtabrow-move-tab-start = K spočatkej přesunyć
+    .accesskey = s
+fxviewtabrow-move-tab-end = Ke kóncej přesunyć
+    .accesskey = n
+fxviewtabrow-move-tab-window = Do noweho wokna přesunyć
+    .accesskey = w
+fxviewtabrow-send-tab = Rajtark na grat pósłać
+    .accesskey = t
+# Variables:
+#   $tabTitle (string) - Title of the tab to which the context menu is associated
+fxviewtabrow-options-menu-button =
+    .title = Nastajenja za { $tabTitle }

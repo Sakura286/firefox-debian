@@ -279,6 +279,9 @@ quickactions-cmd-plugins = plug-ins
 # Opens the print dialog
 quickactions-print2 = Pagina afdrukken
 quickactions-cmd-print = afdrukken
+# Opens the print dialog at the save to PDF option
+quickactions-savepdf = Pagina opslaan als PDF
+quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Privévenster openen
 quickactions-cmd-private = privénavigatie
@@ -348,6 +351,7 @@ identity-connection-secure = Verbinding beveiligd
 identity-connection-failure = Verbindingsfout
 identity-connection-internal = Dit is een beveiligde { -brand-short-name }-pagina.
 identity-connection-file = Deze pagina is op uw computer opgeslagen.
+identity-connection-associated = Deze pagina is geladen vanuit een andere pagina.
 identity-extension-page = Deze pagina is geladen vanuit een extensie.
 identity-active-blocked = { -brand-short-name } heeft onderdelen van deze pagina die niet zijn beveiligd geblokkeerd.
 identity-custom-root = Verbinding geverifieerd door een certificaatuitgever die niet door Mozilla wordt herkend.
@@ -487,6 +491,9 @@ enable-devtools-popup-description2 = Open eerst DevTools in het menu Extra van d
 
 ## URL Bar
 
+# This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
+urlbar-search-mode-indicator-close =
+    .aria-label = Sluiten
 # This placeholder is used when not in search mode and the user's default search
 # engine is unknown.
 urlbar-placeholder =
@@ -563,6 +570,8 @@ urlbar-result-action-search-w-engine = Zoeken met { $engine }
 urlbar-result-action-sponsored = Gesponsord
 urlbar-result-action-switch-tab = Wisselen naar tabblad
 urlbar-result-action-visit = Bezoeken
+# Allows the user to visit a URL that was previously copied to the clipboard.
+urlbar-result-action-visit-from-clipboard = Bezoeken vanaf klembord
 # Directs a user to press the Tab key to perform a search with the specified
 # engine.
 # Variables
@@ -615,6 +624,11 @@ urlbar-group-search-suggestions =
 # A label shown above Quick Actions in the urlbar results.
 urlbar-group-quickactions =
     .label = Snelle acties
+# A label shown above the recent searches group in the urlbar results.
+# Variables
+#  $engine (String): the name of the search engine used to search.
+urlbar-group-recent-searches =
+    .label = Recente zoekopdrachten
 
 ## Reader View toolbar buttons
 
@@ -912,6 +926,24 @@ unified-extensions-button-quarantined =
     .tooltiptext =
         Extensies
         Sommige extensies zijn niet toegestaan
+
+## Private browsing reset button
+
+reset-pbm-toolbar-button =
+    .label = Privésessie beëindigen
+    .tooltiptext = Privésessie beëindigen
+reset-pbm-panel-heading = Uw privésessie beëindigen?
+reset-pbm-panel-description = Alle privétabbladen sluiten en geschiedenis, cookies en alle andere websitegegevens verwijderen.
+reset-pbm-panel-always-ask-checkbox =
+    .label = Mij altijd vragen
+    .accesskey = M
+reset-pbm-panel-cancel-button =
+    .label = Annuleren
+    .accesskey = A
+reset-pbm-panel-confirm-button =
+    .label = Sessiegegevens verwijderen
+    .accesskey = w
+reset-pbm-panel-complete = Privésessiegegevens verwijderd
 
 ## Autorefresh blocker
 

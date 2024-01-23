@@ -42,6 +42,25 @@ migration-wizard-migrator-display-name-opera = Opera
 migration-wizard-migrator-display-name-opera-gx = Opera GX
 migration-wizard-migrator-display-name-safari = Safari
 migration-wizard-migrator-display-name-vivaldi = Vivaldi
+migration-source-name-ie = Internet Explorer
+migration-source-name-edge = Microsoft Edge
+migration-source-name-chrome = Google Chrome
+migration-imported-safari-reading-list = Glista da lectura (da Safari)
+migration-imported-edge-reading-list = Glista da lectura (dad Edge)
+
+## These strings are shown if the selected browser data directory is unreadable.
+## In practice, this tends to only occur on Linux when Firefox
+## is installed as a Snap.
+
+migration-no-permissions-message = { -brand-short-name } n'ha betg access a profils dad auters navigaturs installads sin quest apparat.
+migration-no-permissions-instructions = Per cuntinuar cun l'import da datas dad in auter navigatur, permetta a { -brand-short-name } l'access a ses ordinatur da profil.
+migration-no-permissions-instructions-step1 = Tscherna «Cuntinuar»
+# The second step in getting permissions to read data for the selected
+# browser type.
+#
+# Variables:
+#  $permissionsPath (String): the file system path that the user will need to grant read permission to.
+migration-no-permissions-instructions-step2 = En la selecziun da datotecas, navighescha a <code>{ $permissionsPath }</code> e tscherna «Selecziunar»
 
 ## These strings will be displayed based on how many resources are selected to import
 
@@ -57,6 +76,7 @@ migration-bookmarks-option-label = Segnapaginas
 # Edge, as this is the terminology for bookmarks on those browsers.
 migration-favorites-option-label = Favurits
 migration-logins-and-passwords-option-label = Infurmaziuns d'annunzia e pleds-clav memorisads
+migration-passwords-option-label = Pleds-clav memorisads
 migration-history-option-label = Cronologia da navigaziun
 migration-extensions-option-label = Extensiuns
 migration-form-autofill-option-label = Datas da l'endataziun automatica en formulars
@@ -158,7 +178,14 @@ migration-list-payment-methods-label = metodas da pajament
 ##
 
 migration-wizard-progress-header = Importaziun da datas
+# This header appears in the final page of the migration wizard only if
+# all resources were imported successfully.
 migration-wizard-progress-done-header = Importà las datas cun success
+# This header appears in the final page of the migration wizard if only
+# some of the resources were imported successfully. This is meant to be
+# distinct from migration-wizard-progress-done-header, which is only shown
+# if all resources were imported successfully.
+migration-wizard-progress-done-with-warnings-header = L'import da datas è cumplet
 migration-wizard-progress-icon-in-progress =
     .aria-label = Importar…
 migration-wizard-progress-icon-completed =

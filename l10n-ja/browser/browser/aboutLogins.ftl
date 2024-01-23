@@ -4,9 +4,6 @@
 # NOTE: New strings should use the about-logins- prefix.
 
 about-logins-page-title = ログインとパスワード
-login-filter =
-    .placeholder = ログイン情報を検索
-create-login-button = 新しいログイン情報を作成
 about-logins-login-filter =
     .placeholder = ログイン情報を検索
     .key = F
@@ -80,6 +77,7 @@ about-logins-login-intro-heading-logged-out2 = 保存したログイン情報を
 about-logins-login-intro-heading-logged-in = 同期したログイン情報はありません。
 login-intro-description = 別の端末の { -brand-product-name } に保存したログイン情報は、以下の手順で取得できます:
 login-intro-instructions-fxa = ログイン情報を保存した端末で { -fxaccount-brand-name } を作成、またはログインしてください。
+login-intro-instructions-fxa2 = ログイン情報を保存した端末でアカウントを作成、またはログインしてください。
 login-intro-instructions-fxa-settings = [設定] > [同期] > [同期をオンにする...] で、ログイン情報とパスワードのチェックボックスを選択してください。
 login-intro-instructions-fxa-passwords-help = <a data-l10n-name="passwords-help-link">パスワードのサポート記事</a> で詳細なヘルプを確認できます。
 about-logins-intro-browser-only-import = 他のブラウザーにログイン情報が保存されている場合は、<a data-l10n-name="import-link">それらを { -brand-product-name } にインポートできます</a>。
@@ -92,6 +90,11 @@ login-item-edit-button = 編集
 about-logins-login-item-remove-button = 消去
 login-item-origin-label = ウェブサイトの URL
 login-item-tooltip-message = ログインするウェブサイトの正確な URL と一致することを確認してください。
+about-logins-origin-tooltip = ログインするウェブサイトの正確な URL と一致することを確認してください。
+# Variables
+#   $webTitle (String) - Website title of the password being changed.
+about-logins-edit-password-tooltip = このサイトの現在のパスワードを保存していることを確認してください。保存したパスワードをここで変更しても { $webTitle } のパスワードは変更されません。
+about-logins-add-password-tooltip = このサイトの現在のパスワードを保存していることを確認してください。
 login-item-origin =
     .placeholder = https://www.example.com
 login-item-username-label = ユーザー名
@@ -107,9 +110,6 @@ login-item-copied-password-button-text = コピーしました！
 login-item-save-changes-button = 変更を保存
 login-item-save-new-button = 保存
 login-item-cancel-button = キャンセル
-login-item-time-changed = 最終更新日時: { DATETIME($timeChanged, day: "numeric", month: "long", year: "numeric") }
-login-item-time-created = 作成日時: { DATETIME($timeCreated, day: "numeric", month: "long", year: "numeric") }
-login-item-time-used = 最終利用日時: { DATETIME($timeUsed, day: "numeric", month: "long", year: "numeric") }
 
 ## The date is displayed in a timeline showing the password evolution.
 ## A label is displayed under the date to describe the type of change.
@@ -164,7 +164,7 @@ confirmation-dialog-cancel-button = キャンセル
 confirmation-dialog-dismiss-button =
     .title = キャンセル
 about-logins-confirm-remove-dialog-title = このログイン情報を消去しますか？
-confirm-delete-dialog-message = この操作は元に戻せません。
+confirm-delete-dialog-message = この操作は取り消すことができません。
 about-logins-confirm-remove-dialog-confirm-button = 消去
 
 ## Variables
@@ -185,7 +185,7 @@ about-logins-confirm-remove-all-dialog-title =
         [one] { $count } 個のログイン情報を消去しますか？
        *[other] { $count } 個のログイン情報をすべて消去しますか？
     }
-about-logins-confirm-remove-all-dialog-message = { -brand-short-name } に保存したログイン情報と、ここ表示される情報漏洩の警告が消去されます。この操作は元に戻せません。
+about-logins-confirm-remove-all-dialog-message = { -brand-short-name } に保存したログイン情報と、ここ表示される情報漏洩の警告が消去されます。この操作は取り消すことができません。
 about-logins-confirm-remove-all-sync-dialog-title =
     { $count ->
         [one] すべての端末から { $count } 個のログイン情報を消去しますか？
@@ -193,8 +193,13 @@ about-logins-confirm-remove-all-sync-dialog-title =
     }
 about-logins-confirm-remove-all-sync-dialog-message=
     { $count ->
-        [1] { -fxaccount-brand-name } と同期した端末すべての { -brand-short-name } に保存したログイン情報が消去されます。ここ表示される情報漏洩の警告も消去されます。この操作は元に戻せません。
-       *[other] { -fxaccount-brand-name } と同期した端末すべての { -brand-short-name } に保存したログイン情報がすべて消去されます。ここ表示される情報漏洩の警告も消去されます。この操作は元に戻せません。
+        [1] { -fxaccount-brand-name } と同期した端末すべての { -brand-short-name } に保存したログイン情報が消去されます。ここ表示される情報漏洩の警告も消去されます。この操作は取り消すことができません。
+       *[other] { -fxaccount-brand-name } と同期した端末すべての { -brand-short-name } に保存したログイン情報がすべて消去されます。ここ表示される情報漏洩の警告も消去されます。この操作は取り消すことができません。
+    }
+about-logins-confirm-remove-all-sync-dialog-message2=
+    { $count ->
+        [1] アカウントと同期した端末すべての { -brand-short-name } に保存したログイン情報が消去されます。ここ表示される情報漏洩の警告も消去されます。この操作は取り消すことができません。
+       *[other] アカウントと同期した端末すべての { -brand-short-name } に保存したログイン情報がすべて消去されます。ここ表示される情報漏洩の警告も消去されます。この操作は取り消すことができません。
     }
 
 ##
@@ -216,7 +221,6 @@ about-logins-breach-alert-date = この漏洩は { DATETIME($date, day: "numeric
 # Variables:
 #   $hostname (String) - The hostname of the website associated with the login, e.g. "example.com"
 about-logins-breach-alert-link = { $hostname } に移動
-about-logins-breach-alert-learn-more-link = 詳細
 
 ## Vulnerable Password notification
 
@@ -225,7 +229,7 @@ about-logins-vulnerable-alert-text2 = このパスワードは、データ漏洩
 # Variables:
 #   $hostname (String) - The hostname of the website associated with the login, e.g. "example.com"
 about-logins-vulnerable-alert-link = { $hostname } に移動
-about-logins-vulnerable-alert-learn-more-link = 詳細
+about-logins-vulnerable-alert-learn-more-link = 詳細情報
 
 ## Error Messages
 
@@ -293,7 +297,7 @@ about-logins-import-dialog-error-file-permission-description = { -brand-short-na
 about-logins-import-dialog-error-unable-to-read-title = ファイルを解析できませんでした
 about-logins-import-dialog-error-unable-to-read-description = CSV ファイルまたは TSV ファイルの内容を確認してください。
 about-logins-import-dialog-error-no-logins-imported = ログイン情報はインポートされませんでした
-about-logins-import-dialog-error-learn-more = 詳細
+about-logins-import-dialog-error-learn-more = 詳細情報
 about-logins-import-dialog-error-try-import-again = インポートを再試行...
 about-logins-import-dialog-error-cancel = キャンセル
 about-logins-import-report-title = インポート結果

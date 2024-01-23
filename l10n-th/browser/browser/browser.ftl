@@ -279,6 +279,9 @@ quickactions-cmd-plugins = ปลั๊กอิน
 # Opens the print dialog
 quickactions-print2 = พิมพ์หน้า
 quickactions-cmd-print = พิมพ์
+# Opens the print dialog at the save to PDF option
+quickactions-savepdf = บันทึกหน้าเป็น PDF
+quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = เปิดหน้าต่างส่วนตัว
 quickactions-cmd-private = การเรียกดูแบบส่วนตัว
@@ -344,6 +347,7 @@ identity-connection-secure = การเชื่อมต่อปลอดภ
 identity-connection-failure = การเชื่อมต่อล้มเหลว
 identity-connection-internal = นี่คือหน้า { -brand-short-name } ที่ปลอดภัย
 identity-connection-file = หน้านี้ถูกจัดเก็บไว้ในคอมพิวเตอร์ของคุณ
+identity-connection-associated = หน้านี้ถูกโหลดจากหน้าอื่น
 identity-extension-page = หน้านี้ถูกโหลดจากส่วนขยาย
 identity-active-blocked = { -brand-short-name } ได้ปิดกั้นบางส่วนของหน้านี้ที่ไม่ปลอดภัย
 identity-custom-root = การเชื่อมต่อถูกตรวจสอบโดยผู้ออกใบรับรองที่ Mozilla ไม่รู้จัก
@@ -353,6 +357,7 @@ identity-weak-encryption = หน้านี้ใช้การเข้า�
 identity-insecure-login-forms = การเข้าสู่ระบบที่ป้อนบนหน้านี้อาจถูกบุกรุกได้
 identity-https-only-connection-upgraded = (อัปเกรดเป็น HTTPS)
 identity-https-only-label = โหมด HTTPS-Only
+identity-https-only-label2 = อัปเกรดไซต์นี้เป็นการเชื่อมต่อแบบปลอดภัยโดยอัตโนมัติ
 identity-https-only-dropdown-on =
     .label = เปิด
 identity-https-only-dropdown-off =
@@ -361,6 +366,8 @@ identity-https-only-dropdown-off-temporarily =
     .label = ปิดชั่วคราว
 identity-https-only-info-turn-on2 = เปิดโหมด HTTPS-Only หากคุณต้องการให้ { -brand-short-name } อัปเกรดการเชื่อมต่อเมื่อเป็นไปได้
 identity-https-only-info-turn-off2 = หากหน้าดูเหมือนจะพัง คุณอาจต้องปิดโหมด HTTPS-Only สำหรับไซต์นี้เพื่อโหลดใหม่โดยใช้ HTTP ที่ไม่ปลอดภัย
+identity-https-only-info-turn-on3 = เปิดการอัปเกรด HTTPS สำหรับไซต์นี้หากคุณต้องการให้ { -brand-short-name } อัปเกรดการเชื่อมต่อเมื่อเป็นไปได้
+identity-https-only-info-turn-off3 = หากหน้าดูเหมือนจะพัง คุณอาจต้องปิดการอัปเกรด HTTPS สำหรับไซต์นี้เพื่อโหลดใหม่โดยใช้ HTTP ที่ไม่ปลอดภัย
 identity-https-only-info-no-upgrade = ไม่สามารถอัปเกรดการเชื่อมต่อจาก HTTP ได้
 identity-permissions-storage-access-header = คุกกี้ข้ามไซต์
 identity-permissions-storage-access-hint = บุคคลเหล่านี้สามารถใช้คุกกี้ข้ามไซต์และข้อมูลไซต์ในขณะที่คุณอยู่บนไซต์นี้ได้
@@ -477,6 +484,9 @@ enable-devtools-popup-description2 = หากต้องการใช้ท�
 
 ## URL Bar
 
+# This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
+urlbar-search-mode-indicator-close =
+    .aria-label = ปิด
 # This placeholder is used when not in search mode and the user's default search
 # engine is unknown.
 urlbar-placeholder =
@@ -553,6 +563,8 @@ urlbar-result-action-search-w-engine = ค้นหาด้วย { $engine }
 urlbar-result-action-sponsored = ได้รับการสนับสนุน
 urlbar-result-action-switch-tab = สลับไปยังแท็บ
 urlbar-result-action-visit = เยี่ยมชม
+# Allows the user to visit a URL that was previously copied to the clipboard.
+urlbar-result-action-visit-from-clipboard = เยี่ยมชมจากคลิปบอร์ด
 # Directs a user to press the Tab key to perform a search with the specified
 # engine.
 # Variables
@@ -605,6 +617,11 @@ urlbar-group-search-suggestions =
 # A label shown above Quick Actions in the urlbar results.
 urlbar-group-quickactions =
     .label = คำสั่งด่วน
+# A label shown above the recent searches group in the urlbar results.
+# Variables
+#  $engine (String): the name of the search engine used to search.
+urlbar-group-recent-searches =
+    .label = การค้นหาล่าสุด
 
 ## Reader View toolbar buttons
 
@@ -902,6 +919,24 @@ unified-extensions-button-quarantined =
     .tooltiptext =
         ส่วนขยาย
         ไม่ได้อนุญาตส่วนขยายบางตัว
+
+## Private browsing reset button
+
+reset-pbm-toolbar-button =
+    .label = จบวาระส่วนตัว
+    .tooltiptext = จบวาระส่วนตัว
+reset-pbm-panel-heading = จบวาระส่วนตัวของคุณหรือไม่?
+reset-pbm-panel-description = ปิดแท็บส่วนตัวทั้งหมดและลบประวัติ คุกกี้ และข้อมูลไซต์อื่น ๆ ทั้งหมด
+reset-pbm-panel-always-ask-checkbox =
+    .label = ถามฉันเสมอ
+    .accesskey = ส
+reset-pbm-panel-cancel-button =
+    .label = ยกเลิก
+    .accesskey = ย
+reset-pbm-panel-confirm-button =
+    .label = ลบข้อมูลวาระ
+    .accesskey = ล
+reset-pbm-panel-complete = ลบข้อมูลวาระส่วนตัวแล้ว
 
 ## Autorefresh blocker
 

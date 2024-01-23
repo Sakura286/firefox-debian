@@ -4,25 +4,20 @@
 
 fxviewtabrow-open-menu-button =
     .title = Mở menu
-
 # Variables:
 #   $date (string) - Date to be formatted based on locale
 fxviewtabrow-date = { DATETIME($date, dateStyle: "short") }
-
 # Variables:
 #   $time (string) - Time to be formatted based on locale
 fxviewtabrow-time = { DATETIME($time, timeStyle: "short") }
-
 # Variables:
 #   $targetURI (string) - URL of tab that will be opened in the new tab
 fxviewtabrow-tabs-list-tab =
     .title = Mở { $targetURI } trong một thẻ mới
-
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 fxviewtabrow-dismiss-tab-button =
     .title = Bỏ qua { $tabTitle }
-
 # Used instead of the localized relative time when a timestamp is within a minute or so of now
 fxviewtabrow-just-now-timestamp = Vừa xong
 
@@ -44,3 +39,19 @@ fxviewtabrow-save-to-pocket = Lưu vào { -pocket-brand-name }
     .accesskey = o
 fxviewtabrow-copy-link = Sao chép liên kết
     .accesskey = L
+fxviewtabrow-close-tab = Đóng thẻ
+    .accesskey = C
+fxviewtabrow-move-tab = Di chuyển thẻ
+    .accesskey = v
+fxviewtabrow-move-tab-start = Di chuyển lên đầu
+    .accesskey = S
+fxviewtabrow-move-tab-end = Di chuyển xuống cuối
+    .accesskey = E
+fxviewtabrow-move-tab-window = Di chuyển sang cửa sổ mới
+    .accesskey = W
+fxviewtabrow-send-tab = Gửi thẻ đến thiết bị
+    .accesskey = n
+# Variables:
+#   $tabTitle (string) - Title of the tab to which the context menu is associated
+fxviewtabrow-options-menu-button =
+    .title = Tùy chọn cho { $tabTitle }

@@ -38,13 +38,21 @@ about-logging-preset-networking-websocket-label = Вебсокети
 about-logging-preset-networking-websocket-description = Модулі журналу для діагностики проблем із вебсокетами
 about-logging-preset-networking-http3-label = HTTP/3
 about-logging-preset-networking-http3-description = Модулі журналу для діагностики проблем із HTTP/3 та QUIC
+about-logging-preset-networking-http3-upload-speed-label = Швидкість вивантаження HTTP/3
+about-logging-preset-networking-http3-upload-speed-description = Модулі журналу для діагностики проблем зі швидкістю вивантаження HTTP/3
 about-logging-preset-media-playback-label = Відтворення медіа
 about-logging-preset-media-playback-description = Модулі журналу для діагностики проблем із відтворенням медіа (не проблем із відеоконференціями)
 about-logging-preset-webrtc-label = WebRTC
 about-logging-preset-webrtc-description = Модулі журналу для діагностики викликів WebRTC
+about-logging-preset-webgpu-label = WebGPU
+about-logging-preset-webgpu-description = Зберігати журнали модулів для діагностики проблем з WebGPU
+about-logging-preset-gfx-label = Графіка
+about-logging-preset-gfx-description = Модулі журналу для діагностики проблем із графікою
+# This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
+about-logging-preset-windows-label = Windows
+about-logging-preset-windows-description = Модулі журналу для діагностики проблем, характерних для Microsoft Windows
 about-logging-preset-custom-label = Власне
 about-logging-preset-custom-description = Модулі журналу вибрані вручну
-
 # Error handling
 about-logging-error = Помилка:
 
@@ -58,5 +66,4 @@ about-logging-unknown-profiler-preset = Невідоме попереднє на
 about-logging-unknown-option = Невідомий параметр about:logging “{ $k }“
 about-logging-configuration-url-ignored = URL конфігурації проігноровано
 about-logging-file-and-profiler-override = Не можна примусово виводити файл і одночасно перевизначати параметри профайлера
-
 about-logging-configured-via-url = Параметр налаштовано через URL

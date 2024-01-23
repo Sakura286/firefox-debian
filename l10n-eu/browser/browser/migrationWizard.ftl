@@ -35,11 +35,24 @@ migration-wizard-migrator-display-name-chromium-edge = Microsoft Edge
 migration-wizard-migrator-display-name-chromium-edge-beta = Microsoft Edge Beta
 migration-wizard-migrator-display-name-edge-legacy = Microsoft Edge legatua
 migration-wizard-migrator-display-name-firefox = Firefox
+migration-wizard-migrator-display-name-file-password-csv = Pasahitzak CSV fitxategitik
+migration-wizard-migrator-display-name-file-bookmarks = Laster-markak HTML fitxategitik
 migration-wizard-migrator-display-name-ie = Microsoft Internet Explorer
 migration-wizard-migrator-display-name-opera = Opera
 migration-wizard-migrator-display-name-opera-gx = Opera GX
 migration-wizard-migrator-display-name-safari = Safari
 migration-wizard-migrator-display-name-vivaldi = Vivaldi
+migration-source-name-ie = Internet Explorer
+migration-source-name-edge = Microsoft Edge
+migration-source-name-chrome = Google Chrome
+migration-imported-safari-reading-list = Irakurketa-zerrenda (Safari-tik)
+migration-imported-edge-reading-list = Irakurketa-zerrenda (Edge-tik)
+
+## These strings are shown if the selected browser data directory is unreadable.
+## In practice, this tends to only occur on Linux when Firefox
+## is installed as a Snap.
+
+migration-no-permissions-instructions-step1 = Hautatu "Jarraitu"
 
 ## These strings will be displayed based on how many resources are selected to import
 
@@ -55,6 +68,7 @@ migration-bookmarks-option-label = Laster-markak
 # Edge, as this is the terminology for bookmarks on those browsers.
 migration-favorites-option-label = Gogokoak
 migration-logins-and-passwords-option-label = Gordetako saio-hasierak eta pasahitzak
+migration-passwords-option-label = Gordetako pasahitzak
 migration-history-option-label = Nabigatze-historia
 migration-extensions-option-label = Hedapenak
 migration-form-autofill-option-label = Inprimakien betetze automatikorako datuak
@@ -67,6 +81,7 @@ migration-passwords-from-file-success-header = Pasahitzak ondo inportatu dira
 migration-passwords-from-file = Fitxategia pasahitzen bila egiaztatzen
 migration-passwords-new = Pasahitz berriak
 migration-passwords-updated = Lehendik dauden pasahitzak
+migration-passwords-from-file-no-valid-data = Fitxategiak ez du baliozko pasahitz-daturik. Hautatu beste fitxategi bat.
 migration-passwords-from-file-picker-title = Inportatu pasahitzen fitxategia
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
@@ -106,6 +121,7 @@ migration-bookmarks-from-file-picker-title = Inportatu laster-marken fitxategia
 migration-bookmarks-from-file-progress-header = Laster-markak inportatzen
 migration-bookmarks-from-file = Laster-markak
 migration-bookmarks-from-file-success-header = Laster-markak ondo inportatu dira
+migration-bookmarks-from-file-no-valid-data = Fitxategiak ez du baliozko laster-marken daturik. Hautatu beste fitxategi bat.
 # A description for the .html file format that may be shown as the file type
 # filter by the operating system.
 migration-bookmarks-from-file-html-filter-title =
@@ -116,6 +132,16 @@ migration-bookmarks-from-file-html-filter-title =
 # A description for the .json file format that may be shown as the file type
 # filter by the operating system.
 migration-bookmarks-from-file-json-filter-title = JSON fitxategia
+# Shown in the migration wizard after importing bookmarks from a file
+# has completed.
+#
+# Variables:
+#  $newEntries (Number): the number of imported bookmarks.
+migration-wizard-progress-success-new-bookmarks =
+    { $newEntries ->
+        [one] Laster-marka { $newEntries }
+       *[other] { $newEntries } laster-marka
+    }
 migration-import-button-label = Inportatu
 migration-choose-to-import-from-file-button-label = Inportatu fitxategitik
 migration-import-from-file-button-label = Hautatu fitxategia
@@ -142,7 +168,14 @@ migration-list-payment-methods-label = ordainketa metodoak
 ##
 
 migration-wizard-progress-header = Datuak inportatzen
+# This header appears in the final page of the migration wizard only if
+# all resources were imported successfully.
 migration-wizard-progress-done-header = Datuak ondo inportatu dira
+# This header appears in the final page of the migration wizard if only
+# some of the resources were imported successfully. This is meant to be
+# distinct from migration-wizard-progress-done-header, which is only shown
+# if all resources were imported successfully.
+migration-wizard-progress-done-with-warnings-header = Datuen inportazioa burututa
 migration-wizard-progress-icon-in-progress =
     .aria-label = Inportatzen…
 migration-wizard-progress-icon-completed =
@@ -199,6 +232,9 @@ migration-wizard-progress-success-extensions =
 #   $matched (Number): the number of matched imported extensions
 #   $quantity (Number): the number of total extensions found during import
 migration-wizard-progress-partial-success-extensions = { $quantity }/{ $matched } hedapen
+# Shown in the migration wizard if there are no matched extensions
+# on import from supported browsers.
+migration-wizard-progress-no-matched-extensions = Bat datorren hedapenik ez
 migration-wizard-progress-extensions-addons-link = Arakatu { -brand-short-name }(e)rako hedapenak
 
 ##

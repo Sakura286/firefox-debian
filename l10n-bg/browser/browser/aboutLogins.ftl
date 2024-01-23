@@ -4,10 +4,17 @@
 # NOTE: New strings should use the about-logins- prefix.
 
 about-logins-page-title = Регистрации и пароли
-
+about-logins-login-filter =
+    .placeholder = Търсене на влизания
+    .key = F
 create-new-login-button =
     .title = Нова регистрация
-
+about-logins-page-title-name = Пароли
+about-logins-login-filter2 =
+    .placeholder = Търсене на пароли
+    .key = F
+create-login-button =
+    .title = Добавяне на парола
 fxaccounts-sign-in-text = Вземете паролите си на всички ваши устройства
 fxaccounts-sign-in-sync-button = Вписване в Sync
 fxaccounts-avatar-button =
@@ -22,6 +29,8 @@ about-logins-menu-menuitem-import-from-another-browser = Внасяне от д�
 about-logins-menu-menuitem-import-from-a-file = Внасяне от файл…
 about-logins-menu-menuitem-export-logins = Изнасяне на регистрации…
 about-logins-menu-menuitem-remove-all-logins = Премахване на всички регистрации…
+about-logins-menu-menuitem-export-logins2 = Изнасяне на пароли…
+about-logins-menu-menuitem-remove-all-logins2 = Премахване на всички пароли…
 menu-menuitem-preferences =
     { PLATFORM() ->
         [windows] Настройки
@@ -40,6 +49,29 @@ login-list-count =
         [one] { $count } регистрация
        *[other] { $count } регистрации
     }
+# Variables
+#   $count (number) - Number of filtered logins
+#   $total (number) - Total number of logins
+login-list-filtered-count =
+    { $total ->
+        [one] { $count } от { $total } влизане
+       *[other] { $count } от { $total } влизания
+    }
+# Variables
+#   $count (number) - Number of logins
+login-list-count2 =
+    { $count ->
+        [one] { $count } парола
+       *[other] { $count } пароли
+    }
+# Variables
+#   $count (number) - Number of filtered logins
+#   $total (number) - Total number of logins
+login-list-filtered-count2 =
+    { $total ->
+        [one] { $count } от { $total } парола
+       *[other] { $count } от { $total } пароли
+    }
 login-list-sort-label-text = Подреждане по:
 login-list-name-option = Име (A-Z)
 login-list-name-reverse-option = Име (Z-A)
@@ -49,11 +81,14 @@ about-logins-login-list-alerts-option = Предупреждения
 login-list-last-changed-option = Последна промяна
 login-list-last-used-option = Последно използване
 login-list-intro-title = Няма намерени регистрации
+login-list-intro-title2 = Няма запазени пароли
 login-list-intro-description = Като запазите парола в { -brand-product-name }, тя ще се покаже тук.
 about-logins-login-list-empty-search-title = Няма намерени регистрации
+about-logins-login-list-empty-search-title2 = Няма намерени пароли
 about-logins-login-list-empty-search-description = Няма резултати, отговарящи на търсенето.
 login-list-item-title-new-login = Нова регистрация
 login-list-item-subtitle-new-login = Въведете данните за вход
+login-list-item-title-new-login2 = Добаяне на парола
 login-list-item-subtitle-missing-username = (без потребителско име)
 about-logins-list-item-breach-icon =
     .title = Взломена страница
@@ -72,7 +107,10 @@ about-logins-login-intro-heading-logged-out2 = Търсите запазенит
 about-logins-login-intro-heading-logged-in = Не са намерени синхронизирани регистрации.
 login-intro-description = Ако сте запазили данните си за вход в { -brand-product-name } на друго устройство, ето как да ги вземете тук:
 login-intro-instructions-fxa = Създайте или влезте в своята { -fxaccount-brand-name } на устройството, където са запазени вашите данни за вход
-login-intro-instructions-fxa-settings = Отидете в "Настройки" > Sync > Включване на синхронизиране… Изберете отметката за регистрации и пароли.
+about-logins-login-intro-heading-message = Запазете паролите си на безопасно място
+login-intro-description2 = Всички пароли, които запазвате в { -brand-product-name }, са шифровани. Освен това следим за пробиви в сигурността и, ако сте засегнати, ви предупреждаваме. <a data-l10n-name="breach-alert-link">Научете повече</a>
+login-intro-instructions-fxa2 = Създайте или влезте в профила на устройството, където са запазени вашите данни за вход
+login-intro-instructions-fxa-settings = Отворете "Настройки" > Sync > Включване на синхронизиране… Изберете отметката за регистрации и пароли.
 login-intro-instructions-fxa-passwords-help = Посетете <a data-l10n-name="passwords-help-link">поддръжка на пароли</a> за помощ.
 about-logins-intro-browser-only-import = Ако вашите регистрации са запазени в друг мрежов четец, можете да ги <a data-l10n-name="import-link">внесете във { -brand-product-name }</a>.
 about-logins-intro-import2 = Ако вашите данни за вписване се съхраняват извън { -brand-product-name }, можете <a data-l10n-name="import-browser-link">да ги внесете от друг четец</a> или <a data-l10n-name="import-file-link">от файл</a>
@@ -80,6 +118,8 @@ about-logins-intro-import2 = Ако вашите данни за вписван�
 ## Login
 
 login-item-new-login-title = Нова регистрация
+# Header for adding a password
+about-logins-login-item-new-login-title = Добавяне на парола
 login-item-edit-button = Променяне
 about-logins-login-item-remove-button = Премахване
 login-item-origin-label = Адрес на страницата
@@ -97,6 +137,7 @@ login-item-password-reveal-checkbox =
 login-item-copy-password-button-text = Копиране
 login-item-copied-password-button-text = Копирано!
 login-item-save-changes-button = Запазване
+about-logins-login-item-save-changes-button = Запазване
 login-item-save-new-button = Запазване
 login-item-cancel-button = Отказ
 
@@ -124,24 +165,27 @@ about-logins-edit-login-os-auth-dialog-message-win = За да променит�
 # This message can be seen when attempting to edit a login in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-edit-login-os-auth-dialog-message-macosx = прави промени в данни за вход
-
+# This message can be seen when attempting to edit a login in about:logins
+# On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
+about-logins-edit-login-os-auth-dialog-message2-macosx = променя запазена парола
 # This message can be seen when attempting to reveal a password in about:logins on Windows.
 about-logins-reveal-password-os-auth-dialog-message-win = За да видите паролата, въведете данните си за вход в Windows. Това се прави с цел защита на регистрациите.
 # This message can be seen when attempting to reveal a password in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-reveal-password-os-auth-dialog-message-macosx = показва запазената парола
-
 # This message can be seen when attempting to copy a password in about:logins on Windows.
 about-logins-copy-password-os-auth-dialog-message-win = За да копирате паролата, въведете данните си за вход в Windows. Това се прави с цел защита на регистрациите.
 # This message can be seen when attempting to copy a password in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-copy-password-os-auth-dialog-message-macosx = копира запазена парола
-
 # This message can be seen when attempting to export a password in about:logins on Windows.
 about-logins-export-password-os-auth-dialog-message-win = За да изнесете регистрациите, въведете данните си за вход в Windows. Това се прави с цел защита на регистрациите.
 # This message can be seen when attempting to export a password in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-export-password-os-auth-dialog-message-macosx = изнасяне на запазени регистрации и пароли
+# This message can be seen when attempting to export a password in about:logins
+# On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
+about-logins-export-password-os-auth-dialog-message2-macosx = изнася забравена парола
 
 ## Primary Password notification
 
@@ -155,9 +199,12 @@ master-password-reload-button =
 confirmation-dialog-cancel-button = Отказ
 confirmation-dialog-dismiss-button =
     .title = Отказ
-
 about-logins-confirm-remove-dialog-title = Изтриване на регистрацията?
 confirm-delete-dialog-message = Действието е необратимо.
+# Title for modal to confirm the removal of one saved password
+about-logins-confirm-delete-dialog-title = Премахване на парола?
+# Message for modal to confirm the removal of one saved password
+about-logins-confirm-delete-dialog-message = Това действие е необратимо.
 about-logins-confirm-remove-dialog-confirm-button = Премахване
 
 ## Variables
@@ -168,13 +215,11 @@ about-logins-confirm-remove-all-dialog-confirm-button-label =
         [one] Премахване
        *[other] Премахване на всички
     }
-
 about-logins-confirm-remove-all-dialog-checkbox-label =
     { $count ->
         [one] Да, премахване на регистрацията
        *[other] Да, премахване на регистрациите
     }
-
 about-logins-confirm-remove-all-dialog-title =
     { $count ->
         [one] Премахване на { $count } регистрация?
@@ -185,7 +230,6 @@ about-logins-confirm-remove-all-dialog-message =
         [one] Така ще бъде премахната запазената във { -brand-short-name } регистрация и всички известия за пробиви, появяващи се тук. Действието е необратимо.
        *[other] Така ще бъдат премахнати запазените във { -brand-short-name } регистрации и всички известия за пробиви, появяващи се тук. Действието е необратимо.
     }
-
 about-logins-confirm-remove-all-sync-dialog-title =
     { $count ->
         [one] Премахване на { $count } регистрация от всички устройства?
@@ -196,16 +240,34 @@ about-logins-confirm-remove-all-sync-dialog-message =
         [one] Така ще бъде премахната запазената във { -brand-short-name } регистрация от всички устройства, синхронизирани с { -fxaccount-brand-name }. Също и всички известия за пробиви, появяващи се тук. Действието е необратимо.
        *[other] Така ще бъдат премахнати запазените във { -brand-short-name } регистрации от всички устройства, синхронизирани с { -fxaccount-brand-name }. Също и всички известия за пробиви, появяващи се тук. Действието е необратимо.
     }
+# Checkbox for modal to confirm the removal of saved passwords
+about-logins-confirm-remove-all-dialog-checkbox-label2 =
+    { $count ->
+        [one] Да, премахване на паролата
+       *[other] Да, премахване на паролите
+    }
+# Title for modal to confirm the removal of all saved passwords when user is NOT synced
+about-logins-confirm-remove-all-dialog-title2 =
+    { $count ->
+        [one] Премахване на { $count } парола?
+       *[other] Премахване на всички { $count } пароли?
+    }
+# Title for modal to confirm the removal of all saved passwords when user IS SYNCED
+about-logins-confirm-remove-all-sync-dialog-title2 =
+    { $count ->
+        [one] Премахване на { $count } регистрация от всички устройства?
+       *[other] Премахване на { $count } регистрации от всички устройства?
+    }
 
 ##
 
 about-logins-confirm-export-dialog-title = Изнасяне на регистрации и пароли
 about-logins-confirm-export-dialog-message = Вашите пароли ще бъдат запазени като четим текст (например Лош@Пар0ла), така че всеки, който има достъп до изнесения файл ще може да ги види.
 about-logins-confirm-export-dialog-confirm-button = Изнасяне…
-
+about-logins-confirm-export-dialog-title2 = Бележка относно изнасянето на пароли
+about-logins-confirm-export-dialog-confirm-button2 = Напред с изнасянето
 about-logins-alert-import-title = Внасянето е завършено
 about-logins-alert-import-message = Подробен отчет за внасянето
-
 confirm-discard-changes-dialog-title = Отказвате се от промените?
 confirm-discard-changes-dialog-message = Незапазените промени ще бъдат изгубени.
 confirm-discard-changes-dialog-confirm-button = Отхвърляне
@@ -235,7 +297,6 @@ about-logins-vulnerable-alert-learn-more-link = Научете повече
 # Variables:
 #   $loginTitle (String) - The title of the website associated with the login.
 about-logins-error-message-duplicate-login-with-link = Запис за { $loginTitle } с това потребителско име вече съществува. <a data-l10n-name="duplicate-link">Преглед на записа.</a>
-
 # This is a generic error message.
 about-logins-error-message-default = Възникна грешка при опита за запазване на тази парола.
 
@@ -246,6 +307,11 @@ about-logins-export-file-picker-title = Изнасяне на регистрац
 # The default file name shown in the file picker when exporting saved logins.
 # This must end in .csv
 about-logins-export-file-picker-default-filename = logins.csv
+# Title of the file picker dialog
+about-logins-export-file-picker-title2 = Изнасяне на пароли от { -brand-short-name }
+# The default file name shown in the file picker when exporting saved logins.
+# This must end in .csv
+about-logins-export-file-picker-default-filename2 = пароли.csv
 about-logins-export-file-picker-export-button = Изнасяне
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
@@ -259,6 +325,8 @@ about-logins-export-file-picker-csv-filter-title =
 
 # Title of the file picker dialog
 about-logins-import-file-picker-title = Внасяне на регистрации от файл
+# Title of the file picker dialog
+about-logins-import-file-picker-title2 = Внасяне на пароли към { -brand-short-name }
 about-logins-import-file-picker-import-button = Внасяне
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
@@ -284,15 +352,18 @@ about-logins-import-dialog-items-added =
     { $count ->
        *[other] <span>Добавени регистрации:</span> <span data-l10n-name="count">{ $count }</span>
     }
-
 about-logins-import-dialog-items-modified =
     { $count ->
        *[other] <span>Обновени регистрации:</span> <span data-l10n-name="count">{ $count }</span>
     }
-
 about-logins-import-dialog-items-no-change =
     { $count ->
        *[other] <span>Дублиращи се регистрации:</span> <span data-l10n-name="count">{ $count }</span><span data-l10n-name="meta">(не са внесени)</span>
+    }
+about-logins-import-dialog-items-added2 =
+    { $count ->
+        [one] <span>Добавена парола:</span> <span data-l10n-name="count">{ $count }</span>
+       *[other] <span>Добавени пароли:</span> <span data-l10n-name="count">{ $count }</span>
     }
 about-logins-import-dialog-items-error =
     { $count ->
@@ -300,7 +371,6 @@ about-logins-import-dialog-items-error =
        *[other] <span>Грешки:</span> <span data-l10n-name="count">{ $count }</span><span data-l10n-name="meta">(не внесени)</span>
     }
 about-logins-import-dialog-done = Готово
-
 about-logins-import-dialog-error-title = Грешка при внасяне
 about-logins-import-dialog-error-conflicting-values-title = Множество конфликтни стойности за една регистрация
 about-logins-import-dialog-error-conflicting-values-description = Например: множество потребителски имена, пароли, адреси и т.н. за една регистрация.
@@ -314,10 +384,8 @@ about-logins-import-dialog-error-no-logins-imported = Не са внесени �
 about-logins-import-dialog-error-learn-more = Научете повече
 about-logins-import-dialog-error-try-import-again = Опитайте внасянето отново ...
 about-logins-import-dialog-error-cancel = Отказ
-
 about-logins-import-report-title = Отчет за внасянето
 about-logins-import-report-description = Регистрации и пароли внесени в { -brand-short-name }.
-
 #
 # Variables:
 #  $number (number) - The number of the row
@@ -325,6 +393,9 @@ about-logins-import-report-row-index = Ред { $number }
 about-logins-import-report-row-description-no-change = Дублиращи се: точно съвпадение със съществуваща регистрация
 about-logins-import-report-row-description-modified = Обновени съществуващи регистрации
 about-logins-import-report-row-description-added = Добавени нови регистрации
+about-logins-import-report-row-description-no-change2 = Дублиращи се: точно съвпадение със съществуваща парола
+about-logins-import-report-row-description-modified2 = Обновена съществуваща парола
+about-logins-import-report-row-description-added2 = Добавена е нова парола
 about-logins-import-report-row-description-error = Грешка: Липсващо поле
 
 ##
@@ -349,6 +420,16 @@ about-logins-import-report-modified =
 about-logins-import-report-no-change =
     { $count ->
        *[other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">Дублиращи се регистрации</div> <div data-l10n-name="not-imported">(не са внесени)</div>
+    }
+about-logins-import-report-added2 =
+    { $count ->
+        [one] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">Добавена парола</div>
+       *[other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">Добавени пароли</div>
+    }
+about-logins-import-report-no-change2 =
+    { $count ->
+        [one] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">Дублираща се парола</div> <div data-l10n-name="not-imported">(не е внесена)</div>
+       *[other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">Дублиращи се пароли</div> <div data-l10n-name="not-imported">(не са внесени)</div>
     }
 about-logins-import-report-error =
     { $count ->

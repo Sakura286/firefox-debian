@@ -155,12 +155,19 @@ addon-sitepermission-host = Sedłowe pšawa za { $host }
 
 extensions-warning-safe-mode = Wšykne dodanki su se pśez wěsty modus znjemóžnili.
 extensions-warning-check-compatibility = Pśespytowanje dodankoweje kompatibelnosći jo znjemóžnjone. Jo móžno, až maśo njekompatibelne dodanki.
+extensions-warning-safe-mode2 =
+    .message = Wšykne dodanki su se pśez wěsty modus znjemóžnili.
+extensions-warning-check-compatibility2 =
+    .message = Pśespytowanje dodankoweje kompatibelnosći jo znjemóžnjone. Jo móžno, až maśo njekompatibelne dodanki.
 extensions-warning-check-compatibility-button = Zmóžniś
     .title = Pśespytowanje dodankeje kompatibelnosći zmóžniś
 extensions-warning-update-security = Pśespytowanje wěstoty aktualizacije jo znjemóžnjone. Jo móžno, až aktualizacije wam wobgrozuju.
+extensions-warning-update-security2 =
+    .message = Pśespytowanje wěstoty aktualizacije jo znjemóžnjone. Jo móžno, až aktualizacije wam wobgrozuju.
 extensions-warning-update-security-button = Zmóžniś
     .title = Pśespytowanje wěstoty aktualizacije zmóžniś
-extensions-warning-imported-addons = Pšosym dokóńcćo instalaciju rozšyrjenjow, kótarež su se importěrowali do { -brand-short-name }.
+extensions-warning-imported-addons2 =
+    .message = Pšosym dokóńcćo instalaciju rozšyrjenjow, kótarež su se importěrowali do { -brand-short-name }.
 extensions-warning-imported-addons-button = Rozšyrjenja instalěrowaś
 
 ## Strings connected to add-on updates
@@ -226,6 +233,11 @@ shortcuts-duplicate = Dwójna tastowa skrotconka
 # Variables:
 #   $shortcut (string) - Shortcut string for the add-on
 shortcuts-duplicate-warning-message = { $shortcut } se ako tastowa skrotconka wěcej raz wužywa. Dwójne tastowe skrotconki mógu njewótcakane zaźaržanje zawinowaś.
+# String displayed when a keyboard shortcut is already assigned to more than one add-on
+# Variables:
+#   $shortcut (string) - Shortcut string for the add-on
+shortcuts-duplicate-warning-message2 =
+    .message = { $shortcut } se ako tastowa skrotconka wěcej raz wužywa. Dwójne tastowe skrotconki mógu njewótcakane zaźaržanje zawinowaś.
 # String displayed when a keyboard shortcut is already used by another add-on
 # Variables:
 #   $addon (string) - Name of the add-on
@@ -250,6 +262,9 @@ header-back-button =
 discopane-intro = Rozšyrjenja a drastwy su ako nałoženja za waš wobglědowak, a šćitaju gronidła, ześěguju wideo, namakaju wułapotki, blokěruju gramne wabjenje, změnjaju naglěd wašogo wobglědowaka a wjele wěcej. Toś te małe softwarowe programy se cesto wót tśeśich wuwijaju. How jo wuběrk { -brand-product-name }<a data-l10n-name="learn-more-trigger">dopóruconych</a> rozšyrjenjow za { -brand-product-name } za wósebnu wěstotu, wugbaśe a funkcionalnosć.
 # Notice to make user aware that the recommendations are personalized.
 discopane-notice-recommendations = Někotare z toś tych dopórucenjow su personalizěrowane. Bazěruju na rozšyrjenjach, kótarež sćo instalěrował, profilowych nastajenjach a wužywańskej statistice.
+# Notice to make user aware that the recommendations are personalized.
+discopane-notice-recommendations2 =
+    .message = Někotare z toś tych dopórucenjow su personalizěrowane. Bazěruju na rozšyrjenjach, kótarež sćo instalěrował, profilowych nastajenjach a wužywańskej statistice.
 discopane-notice-learn-more = Dalšne informacije
 privacy-policy = Pšawidła priwatnosći
 # Refers to the author of an add-on, shown below the name of the add-on.
@@ -313,6 +328,9 @@ addon-detail-homepage-label = Startowy bok
 addon-detail-rating-label = Pógódnośenje
 # Message for add-ons with a staged pending update.
 install-postponed-message = Toś to rozšyrjenje buźo se aktualizěrowaś, gaž se { -brand-short-name } znowego startujo.
+# Message for add-ons with a staged pending update.
+install-postponed-message2 =
+    .message = Toś to rozšyrjenje buźo se aktualizěrowaś, gaž se { -brand-short-name } znowego startujo.
 install-postponed-button = Něnto aktualizěrowaś
 # The average rating that the add-on has received.
 # Variables:
@@ -339,6 +357,10 @@ addon-detail-reviews-link =
 # Variables:
 #   $addon (string) - Name of the add-on
 pending-uninstall-description = <span data-l10n-name="addon-name">{ $addon }</span> jo se wótwónoźił.
+# Variables:
+#   $addon (string) - Name of the add-on
+pending-uninstall-description2 =
+    .message = { $addon } jo se wótwónoźił.
 pending-uninstall-undo-button = Anulěrowaś
 addon-detail-updates-label = Awtomatiske aktualizacije dowóliś
 addon-detail-updates-radio-default = Standard
@@ -435,13 +457,36 @@ addon-page-options-button =
 # Variables:
 #   $version (string) - Application version.
 details-notification-incompatible = { $name } njejo z kompatibelny z { -brand-short-name } { $version }.
+# Variables:
+#   $version (string) - Application version.
+details-notification-incompatible2 =
+    .message = { $name } njejo z kompatibelny z { -brand-short-name } { $version }.
 details-notification-incompatible-link = Dalšne informacije
 details-notification-unsigned-and-disabled = { $name } njedajo se za wužywanje w { -brand-short-name } wobkšuśiś a jo se znjemóžnił.
+details-notification-unsigned-and-disabled2 =
+    .message = { $name } njedajo se za wužywanje w { -brand-short-name } wobkšuśiś a jo se znjemóžnił.
 details-notification-unsigned-and-disabled-link = Dalšne informacije
 details-notification-unsigned = { $name } njedajo se za wužywanje w { -brand-short-name } wobkšuśiś. Pókšacujśo z glědanim.
+details-notification-unsigned2 =
+    .message = { $name } njedajo se za wužywanje w { -brand-short-name } wobkšuśiś. Pókšacujśo z glědanim.
 details-notification-unsigned-link = Dalšne informacije
 details-notification-blocked = { $name } jo se dla problemow wěstoty abo stabilnosći znjemóžnił.
+details-notification-blocked2 =
+    .message = { $name } jo se dla problemow wěstoty abo stabilnosći znjemóžnił.
 details-notification-blocked-link = Dalšne informacije
 details-notification-softblocked = { $name } jo za to znaty, až zawinujo problemy wěstoty abo stabilnosći.
+details-notification-softblocked2 =
+    .message = { $name } jo za to znaty, až zawinujo problemy wěstoty abo stabilnosći.
 details-notification-softblocked-link = Dalšne informacije
 details-notification-gmp-pending = { $name } buźo se skóro instalěrowaś.
+details-notification-gmp-pending2 =
+    .message = { $name } buźo se skóro instalěrowaś.
+
+## Gecko Media Plugins (GMPs)
+
+plugins-gmp-license-info = Licencne informacije
+plugins-gmp-privacy-info = Informacije priwatnosći
+plugins-openh264-name = OpenH264 Video Codec wót Cisco Systems, Inc.
+plugins-openh264-description = Toś ten tykac instalěrujo se wót Mozilla awtomatiski, aby specifikaciji WebRTC wótpowědował a wołanja WebRTC z rědami zmóžnił, kótarež pominaju se wideocodec H.264. Woglědajśo se k http://www.openh264.org/, aby se codecowy žrědłowy kod woglědał a wěcej wó implementaciji zgónił.
+plugins-widevine-name = Modul Widevine za dekoděrowanje wopśimjeśa wót Google Inc.
+plugins-widevine-description = Toś ten tykac wótgrawanje skoděrowanych medijow pó specifikaciji za rozšyrjenja skoděrowanych medijow zmóžnja. Skoděrowane medije se zwětšego wót sedła k šćitoju pśed kopěrowanim premiumowego medijowego wopśimjeśa wužywaju. Woglědajśo se k https://www.w3.org/TR/encrypted-media/ za dalšne informacije wó rozšyrjenjach skoděrowanych medijow.

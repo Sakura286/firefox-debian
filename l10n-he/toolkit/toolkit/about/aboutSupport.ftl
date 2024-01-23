@@ -18,6 +18,9 @@ support-addons-type = סוג
 support-addons-enabled = מופעלת
 support-addons-version = גרסה
 support-addons-id = מזהה
+legacy-user-stylesheets-enabled = פעיל
+legacy-user-stylesheets-stylesheet-types = גיליונות סגנונות
+legacy-user-stylesheets-no-stylesheets-found = לא נמצאו גליונות סגנונות
 security-software-title = תוכנת אבטחה
 security-software-type = סוג
 security-software-name = שם
@@ -70,6 +73,7 @@ app-basics-key-mozilla = מפתח עבור שירותי המיקום של Mozill
 app-basics-safe-mode = מצב בטוח
 app-basics-memory-size = גודל זיכרון (RAM)
 app-basics-disk-available = שטח דיסק זמין
+app-basics-pointing-devices = התקני הצבעה
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
@@ -168,6 +172,17 @@ media-codec-support-codec-name = שם קודק
 media-codec-support-supported = נתמך
 media-codec-support-unsupported = לא נתמך
 media-codec-support-error = מידע תמיכה במקודדים אינו זמין. יש לנסות שוב לאחר הפעלת קובץ מדיה.
+media-codec-support-lack-of-extension = התקנת הרחבה
+
+## Media Content Decryption Modules (CDM)
+## See EME Spec for more explanation for following technical terms
+## https://w3c.github.io/encrypted-media/
+
+media-cdm-capabilities = יכולות
+# Clear Lead isn't defined in the spec, which means the the first few seconds
+# are not encrypted. It allows playback to start without having to wait for
+# license response, improving video start time and user experience.
+media-cdm-clear-lead = Clear Lead
 
 ##
 
@@ -360,3 +375,10 @@ support-remote-experiments-see-about-studies = ניתן להיכנס ל־<a data
 support-remote-features-title = תכונות מרוחקות
 support-remote-features-name = שם
 support-remote-features-status = מצב
+
+## Pointing devices
+
+pointing-device-mouse = עכבר
+pointing-device-touchscreen = מסך מגע
+pointing-device-pen-digitizer = לוח כתיבה אלקטרוני
+pointing-device-none = אין התקני הצבעה

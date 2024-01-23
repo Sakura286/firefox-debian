@@ -3,7 +3,6 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 protections-panel-sendreportview-error = Při odesílání hlášení nastala chyba. Zkuste to prosím později.
-
 # A link shown when ETP is disabled for a site. Opens the breakage report subview when clicked.
 protections-panel-sitefixedsendreport-label = Stránka začala fungovat? Pošlete hlášení
 
@@ -22,13 +21,32 @@ protections-popup-footer-protection-label-standard = Standardní
 # The text a screen reader speaks when focused on the info button.
 protections-panel-etp-more-info =
     .aria-label = Více informací o rozšířené ochraně proti sledování
-
 protections-panel-etp-on-header = Rozšířená ochrana proti sledování je zapnuta
 protections-panel-etp-off-header = Rozšířená ochrana proti sledování je vypnuta
 
+## Text for the toggles shown when ETP is enabled/disabled for a given site.
+## .description is transferred into a separate paragraph by the moz-toggle
+## custom element code.
+##   $host (String): the hostname of the site that is being displayed.
+
+protections-panel-etp-on-toggle =
+    .label = Rozšířená ochrana proti sledování
+    .description = Zapnuto pro tento web
+    .aria-label = Vypnout ochranu na serveru { $host }
+protections-panel-etp-off-toggle =
+    .label = Rozšířená ochrana proti sledování
+    .description = Vypnuto pro tento web
+    .aria-label = Zapnout ochranu na serveru { $host }
+protections-panel-etp-toggle-on =
+    .label = Rozšířená ochrana proti sledování
+    .description = Zapnutá pro tuto stránku
+    .aria-label = Rozšířená ochrana proti sledování: zapnutá na stránce { $host }
+protections-panel-etp-toggle-off =
+    .label = Rozšířená ochrana proti sledování
+    .description = Vypnutá pro tuto stránku
+    .aria-label = Rozšířená ochrana proti sledování: vypnutá na stránce { $host }
 # The link to be clicked to open the sub-panel view
 protections-panel-site-not-working = Stránka nefunguje?
-
 # The heading/title of the sub-panel view
 protections-panel-site-not-working-view =
     .title = Stránka nefunguje?
@@ -39,6 +57,10 @@ protections-panel-site-not-working-view =
 protections-panel-not-blocking-why-label = Proč?
 protections-panel-not-blocking-why-etp-on-tooltip = Blokování těchto prvků může ovlivnit fungování webové stránky. Bez sledovacích prvků nemusí některá tlačítka nebo formuláře správně fungovat.
 protections-panel-not-blocking-why-etp-off-tooltip = Všechny sledovací prvky na této stránce byly načteny, protože ochrana proti sledování je vypnutá.
+protections-panel-not-blocking-why-etp-on-tooltip-label =
+    .label = Blokování těchto prvků může ovlivnit fungování webové stránky. Bez sledovacích prvků nemusí některá tlačítka nebo formuláře správně fungovat.
+protections-panel-not-blocking-why-etp-off-tooltip-label =
+    .label = Všechny sledovací prvky na této stránce byly načteny, protože ochrana proti sledování je vypnutá.
 
 ##
 
@@ -49,9 +71,7 @@ protections-panel-no-trackers-found =
         [neuter] { -brand-short-name } na této stránce nenalezlo
        *[other] Aplikace { -brand-short-name } na této stránce nenalezla
     } žádné známé sledovací prvky.
-
 protections-panel-content-blocking-tracking-protection = Sledující obsah
-
 protections-panel-content-blocking-socialblock = Sledující prvky sociálních sítí
 protections-panel-content-blocking-cryptominers-label = Těžba kryptoměn
 protections-panel-content-blocking-fingerprinters-label = Otisk prohlížeče
@@ -76,7 +96,6 @@ protections-panel-protectionsdashboard-label = Přehled ochrany soukromí
 
 # The header of the list
 protections-panel-site-not-working-view-header = Vypněte ochranu proti sledování pokud pozorujete problémy s:
-
 # The list items, shown in a <ul>
 protections-panel-site-not-working-view-issue-list-login-fields = přihlášením
 protections-panel-site-not-working-view-issue-list-forms = fungováním formulářů
@@ -84,7 +103,6 @@ protections-panel-site-not-working-view-issue-list-payments = platbami
 protections-panel-site-not-working-view-issue-list-comments = psaním komentářů
 protections-panel-site-not-working-view-issue-list-videos = přehráváním videí
 protections-panel-site-not-working-view-issue-list-fonts = Písma
-
 protections-panel-site-not-working-view-send-report = Poslat hlášení
 
 ##
@@ -94,16 +112,13 @@ protections-panel-cryptominers = Těžba kryptoměn využívá výpočetní výk
 protections-panel-fingerprinters = Sběrem informací o vašem prohlížeči a počítači lze vytvořit unikátní otisk a ten pak použít k vašemu sledování napříč různými a nijak nesouvisejícími servery a webovými stránkami.
 protections-panel-tracking-content = Webové stránky mohou načítat externí reklamy, videa a další obsah, který obsahuje sledovací kód. Po zablokování sledujícího obsahu se stránky načítají rychleji, ale některá tlačítka nebo formuláře nemusí správně fungovat.
 protections-panel-social-media-trackers = Sociální sítě umisťují na ostatní stránky sledovací prvky, pomocí kterých mohou sledovat, co na internetu děláte, vidíte a co si pouštíte. To umožňuje společnostem, které tato sociální média vlastní, dozvědět se o vás víc než jen to, co sdílíte na svých profilech.
-
 protections-panel-description-shim-allowed = Některé níže označené sledovací prvky byly na této stránce částečně povoleny, protože jste s nimi interagovali.
 protections-panel-description-shim-allowed-learn-more = Zjistit více
 protections-panel-shim-allowed-indicator =
     .tooltiptext = Sledovací prvky částečně povoleny
-
 protections-panel-content-blocking-manage-settings =
     .label = Nastavení ochrany
     .accesskey = N
-
 protections-panel-content-blocking-breakage-report-view =
     .title = Nahlásit nefunkční stránku
 protections-panel-content-blocking-breakage-report-view-description =
@@ -138,18 +153,34 @@ protections-panel-content-blocking-breakage-report-view-send-report =
 # Cookie Banner Handling
 
 protections-panel-cookie-banner-handling-header = Omezení cookie lišt
+protections-panel-cookie-banner-blocker-header = Blokování lišt cookie
 protections-panel-cookie-banner-handling-enabled = Zapnuto pro tento web
 protections-panel-cookie-banner-handling-disabled = Vypnuto pro tento web
 protections-panel-cookie-banner-handling-undetected = Server není aktuálně podporován
-
 protections-panel-cookie-banner-view-title =
     .title = Omezení cookie lišt
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 protections-panel-cookie-banner-view-turn-off-for-site = Chcete vypnout omezení cookie lišt pro { $host }?
 protections-panel-cookie-banner-view-turn-on-for-site = Chcete zapnout omezení cookie lišt pro tento web?
+protections-panel-cookie-banner-blocker-view-title =
+    .title = Blokování lišt cookie
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+protections-panel-cookie-banner-blocker-view-turn-off-for-site = Vypnout blokování lišť cookie pro { $host }?
+protections-panel-cookie-banner-blocker-view-turn-on-for-site = Zapnout blokování lišť cookie pro { $host }?
 protections-panel-cookie-banner-view-cookie-clear-warning = { -brand-short-name } smaže cookies tohoto webu a stránku znovu načte. Vymazání všech cookies může způsobit vaše odhlášení nebo třeba vyprázdnění nákupního koše.
 protections-panel-cookie-banner-view-turn-on-description = { -brand-short-name } se pokusí automaticky odmítnout všechny žádosti o povolení cookies na podporovaných serverech.
+protections-panel-cookie-banner-blocker-view-turn-on-description = Po zapnutí se { -brand-short-name } pokusí automaticky odmítat lišty cookie na této stránce.
 protections-panel-cookie-banner-view-cancel = Zrušit
 protections-panel-cookie-banner-view-turn-off = Vypnout
 protections-panel-cookie-banner-view-turn-on = Zapnout
+protections-panel-cookie-banner-view-cancel-label =
+    .label = Zrušit
+protections-panel-cookie-banner-view-turn-off-label =
+    .label = Vypnout
+protections-panel-cookie-banner-view-turn-on-label =
+    .label = Zapnout
+protections-panel-report-broken-site =
+    .label = Nahlásit nefunkční stránku
+    .title = Nahlášení nefunkční stránky

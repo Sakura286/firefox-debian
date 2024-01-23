@@ -98,6 +98,7 @@ appmenuitem-fxa-sign-in =
     }
 appmenuitem-fxa-manage-account = Správa účtu
 appmenu-fxa-header2 = { -fxaccount-brand-name }
+appmenu-account-header = Účet
 # Variables
 # $time (string) - Localized relative time since last sync (e.g. 1 second ago,
 # 3 hours ago, etc.)
@@ -286,3 +287,5 @@ appmenu-customizetoolbar =
 appmenu-developer-tools-subheader = Nástroje prohlížeče
 appmenu-developer-tools-extensions =
     .label = Rozšíření pro vývojáře
+appmenuitem-report-broken-site =
+    .label = Nahlásit nefunkční stránku

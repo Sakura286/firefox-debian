@@ -3,7 +3,6 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 protections-panel-sendreportview-error = При отправке сообщения произошла ошибка. Пожалуйста, повторите попытку позже.
-
 # A link shown when ETP is disabled for a site. Opens the breakage report subview when clicked.
 protections-panel-sitefixedsendreport-label = Сайт был исправлен? Отправьте сообщение
 
@@ -22,13 +21,32 @@ protections-popup-footer-protection-label-standard = Стандартная
 # The text a screen reader speaks when focused on the info button.
 protections-panel-etp-more-info =
     .aria-label = Больше информации об улучшенной защите от отслеживания
-
 protections-panel-etp-on-header = Улучшенная защита от отслеживания на этом сайте ВКЛЮЧЕНА
 protections-panel-etp-off-header = Улучшенная защита от отслеживания на этом сайте ОТКЛЮЧЕНА
 
+## Text for the toggles shown when ETP is enabled/disabled for a given site.
+## .description is transferred into a separate paragraph by the moz-toggle
+## custom element code.
+##   $host (String): the hostname of the site that is being displayed.
+
+protections-panel-etp-on-toggle =
+    .label = Улучшенная защита от отслеживания
+    .description = Включена на этом сайте
+    .aria-label = Отключить защиту на { $host }
+protections-panel-etp-off-toggle =
+    .label = Улучшенная защита от отслеживания
+    .description = Отключена на этом сайте
+    .aria-label = Включить защиту на { $host }
+protections-panel-etp-toggle-on =
+    .label = Улучшенная защита от отслеживания
+    .description = Включена для этого сайта
+    .aria-label = Улучшенная защита от отслеживания: Включена для { $host }
+protections-panel-etp-toggle-off =
+    .label = Улучшенная защита от отслеживания
+    .description = Отключена для этого сайта
+    .aria-label = Улучшенная защита от отслеживания: Отключена для { $host }
 # The link to be clicked to open the sub-panel view
 protections-panel-site-not-working = Сайт не работает?
-
 # The heading/title of the sub-panel view
 protections-panel-site-not-working-view =
     .title = Сайт не работает?
@@ -39,13 +57,15 @@ protections-panel-site-not-working-view =
 protections-panel-not-blocking-why-label = Почему?
 protections-panel-not-blocking-why-etp-on-tooltip = Блокировка может привести к неработоспособности элементов некоторых веб-сайтов. Без трекеров некоторые кнопки, формы и поля для входа могут не работать.
 protections-panel-not-blocking-why-etp-off-tooltip = Все трекеры на этом сайте были загружены, потому что защита отключена.
+protections-panel-not-blocking-why-etp-on-tooltip-label =
+    .label = Блокировка может привести к неработоспособности элементов некоторых веб-сайтов. Без трекеров некоторые кнопки, формы и поля для входа могут не работать.
+protections-panel-not-blocking-why-etp-off-tooltip-label =
+    .label = Все трекеры на этом сайте были загружены, потому что защита отключена.
 
 ##
 
 protections-panel-no-trackers-found = На этой странице не обнаружено трекеров известных { -brand-short-name }.
-
 protections-panel-content-blocking-tracking-protection = Отслеживающее содержимое
-
 protections-panel-content-blocking-socialblock = Трекеры соцсетей
 protections-panel-content-blocking-cryptominers-label = Криптомайнеры
 protections-panel-content-blocking-fingerprinters-label = Сборщики цифровых отпечатков
@@ -70,7 +90,6 @@ protections-panel-protectionsdashboard-label = Панель состояния �
 
 # The header of the list
 protections-panel-site-not-working-view-header = Отключите защиту, если у вас возникли проблемы с:
-
 # The list items, shown in a <ul>
 protections-panel-site-not-working-view-issue-list-login-fields = Полями ввода
 protections-panel-site-not-working-view-issue-list-forms = Формами
@@ -78,7 +97,6 @@ protections-panel-site-not-working-view-issue-list-payments = Совершени
 protections-panel-site-not-working-view-issue-list-comments = Написанием комментариев
 protections-panel-site-not-working-view-issue-list-videos = Просмотром видео
 protections-panel-site-not-working-view-issue-list-fonts = Шрифтами
-
 protections-panel-site-not-working-view-send-report = Отправьте сообщение
 
 ##
@@ -88,16 +106,13 @@ protections-panel-cryptominers = Криптомайнеры используют
 protections-panel-fingerprinters = Сборщики цифровых отпечатков используют параметры вашего браузера и компьютера, чтобы создать ваш профиль. Используя этот цифровой отпечаток, они могут отслеживать вас на различных веб-сайтах.
 protections-panel-tracking-content = Веб-сайты могут загружать внешнюю рекламу, видео и другой контент с отслеживающим кодом. Блокировка отслеживающего содержимого может помочь сайтам загружаться быстрее, но некоторые кнопки, формы и поля для входа могут не работать.
 protections-panel-social-media-trackers = Социальные сети размещают трекеры на других веб-сайтах, чтобы следить за тем, что вы делаете, видите и смотрите в Интернете. Это позволяет их владельцам узнавать о вас больше, чем вы указываете в своих профилях в социальных сетях.
-
 protections-panel-description-shim-allowed = Некоторые отмеченные ниже трекеры были частично разблокированы на этой странице, так как вы с ними взаимодействовали.
 protections-panel-description-shim-allowed-learn-more = Подробнее
 protections-panel-shim-allowed-indicator =
     .tooltiptext = Частично разблокированные трекеры
-
 protections-panel-content-blocking-manage-settings =
     .label = Управление настройками защиты
     .accesskey = п
-
 protections-panel-content-blocking-breakage-report-view =
     .title = Сообщить о неработающем сайте
 protections-panel-content-blocking-breakage-report-view-description = Блокировка некоторых трекеров может вызывать проблемы с некоторыми веб-сайтами. Сообщая о таких проблемах, вы помогаете сделать { -brand-short-name } лучше для всех и каждого. При отправке сообщения в Mozilla будет отправлен адрес сайта, а также информация о настройках вашего браузера. <label data-l10n-name="learn-more">Подробнее</label>
@@ -116,18 +131,34 @@ protections-panel-content-blocking-breakage-report-view-send-report =
 # Cookie Banner Handling
 
 protections-panel-cookie-banner-handling-header = Снижение числа уведомлений о куках
+protections-panel-cookie-banner-blocker-header = Блокировщик уведомления о куки
 protections-panel-cookie-banner-handling-enabled = Включено для этого сайта
 protections-panel-cookie-banner-handling-disabled = Отключено для этого сайта
 protections-panel-cookie-banner-handling-undetected = В настоящее время сайт не поддерживается
-
 protections-panel-cookie-banner-view-title =
     .title = Снижение числа уведомлений о куках
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 protections-panel-cookie-banner-view-turn-off-for-site = Отключить снижение числа уведомлений о куках для { $host }?
 protections-panel-cookie-banner-view-turn-on-for-site = Включить снижение числа уведомлений о куках для этого сайта?
+protections-panel-cookie-banner-blocker-view-title =
+    .title = Блокировщик уведомления о куки
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+protections-panel-cookie-banner-blocker-view-turn-off-for-site = Отключить снижение числа уведомлений о куках для { $host }?
+protections-panel-cookie-banner-blocker-view-turn-on-for-site = Включить снижение числа уведомлений о куках для этого сайта?
 protections-panel-cookie-banner-view-cookie-clear-warning = { -brand-short-name } удалит куки этого сайта и обновит страницу. Удаление всех кук может привести к выходу из учётных записей или опустошению корзин с покупками.
 protections-panel-cookie-banner-view-turn-on-description = { -brand-short-name } пытается автоматически отклонить все запросы кук на поддерживаемых сайтах.
+protections-panel-cookie-banner-blocker-view-turn-on-description = Включите, и { -brand-short-name } попытается автоматически отклонить уведомления о куки на этом сайте.
 protections-panel-cookie-banner-view-cancel = Отмена
 protections-panel-cookie-banner-view-turn-off = Отключить
 protections-panel-cookie-banner-view-turn-on = Включить
+protections-panel-cookie-banner-view-cancel-label =
+    .label = Отмена
+protections-panel-cookie-banner-view-turn-off-label =
+    .label = Отключить
+protections-panel-cookie-banner-view-turn-on-label =
+    .label = Включить
+protections-panel-report-broken-site =
+    .label = Сообщить о сломанном сайте
+    .title = Сообщить о сломанном сайте

@@ -15,6 +15,10 @@ support-addons-type = 유형
 support-addons-enabled = 사용
 support-addons-version = 버전
 support-addons-id = ID
+legacy-user-stylesheets-title = 레거시 사용자 스타일시트
+legacy-user-stylesheets-enabled = 활성화
+legacy-user-stylesheets-stylesheet-types = 스타일시트
+legacy-user-stylesheets-no-stylesheets-found = 스타일시트를 찾을 수 없음
 security-software-title = 보안 소프트웨어
 security-software-type = 유형
 security-software-name = 이름
@@ -74,6 +78,7 @@ app-basics-key-mozilla = Mozilla 위치 서비스 키
 app-basics-safe-mode = 안전 모드
 app-basics-memory-size = 메모리 크기 (램)
 app-basics-disk-available = 사용 가능한 디스크 공간
+app-basics-pointing-devices = 포인팅 기기
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
@@ -180,6 +185,21 @@ media-codec-support-codec-name = 코덱 이름
 media-codec-support-supported = 지원됨
 media-codec-support-unsupported = 지원 안 됨
 media-codec-support-error = 코덱 지원 정보를 사용할 수 없습니다. 미디어 파일 재생 후 다시 시도하세요.
+media-codec-support-lack-of-extension = 확장 기능 설치
+
+## Media Content Decryption Modules (CDM)
+## See EME Spec for more explanation for following technical terms
+## https://w3c.github.io/encrypted-media/
+
+media-content-decryption-modules-title = 콘텐츠 복호화 모듈 정보
+media-key-system-name = 키 시스템 이름
+media-video-robustness = 비디오 견고성
+media-audio-robustness = 오디오 견고성
+media-cdm-capabilities = 기능
+# Clear Lead isn't defined in the spec, which means the the first few seconds
+# are not encrypted. It allows playback to start without having to wait for
+# license response, improving video start time and user experience.
+media-cdm-clear-lead = 리드 지우기
 
 ##
 
@@ -377,3 +397,10 @@ support-remote-experiments-see-about-studies = 개별 실험을 비활성화하�
 support-remote-features-title = 원격 기능
 support-remote-features-name = 이름
 support-remote-features-status = 상태
+
+## Pointing devices
+
+pointing-device-mouse = 마우스
+pointing-device-touchscreen = 터치 스크린
+pointing-device-pen-digitizer = 펜 디지타이저
+pointing-device-none = 포인팅 기기 없음

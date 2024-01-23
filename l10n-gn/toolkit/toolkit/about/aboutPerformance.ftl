@@ -24,7 +24,7 @@ preloaded-tab = Henyhẽmbáva: { $title }
 type-tab = Tendayke
 type-subframe = Subframe
 type-tracker = Tapykuehohára
-type-addon = Tembipuru’i
+type-addon = Tembiporu’i
 type-browser = Kundaha
 type-worker = Mba’apohára
 type-other = Ambue
@@ -54,7 +54,6 @@ close-tab =
     .title = Emboty tendayke
 show-addon =
     .title = Ehechauka moĩmbaha ñangarekohápe
-
 # Tooltip when hovering an item of the about:performance table
 # Variables:
 #   $totalDispatches (Number) - how many dispatches occurred for this page since it loaded
@@ -62,4 +61,4 @@ show-addon =
 #   $dispatchesSincePrevious (Number) - how many dispatches occurred in the last 2 seconds
 #   $durationSincePrevious (Number) - how much CPU time was used in the last 2 seconds
 item =
-    .title = Ñemondo myenyhẽha guive: { $totalDispatches } ({ $totalDuration } ms) Ñemondo aravo’iete pahávapa: { $dispatchesSincePrevious } ({ $durationSincePrevious } ms)
+    .title = Ñemondo myanyhẽha guive: { $totalDispatches } ({ $totalDuration } ms) Ñemondo aravo’iete pahávapa: { $dispatchesSincePrevious } ({ $durationSincePrevious } ms)

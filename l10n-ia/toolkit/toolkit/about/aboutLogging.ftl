@@ -38,13 +38,21 @@ about-logging-preset-networking-websocket-label = WebSockets
 about-logging-preset-networking-websocket-description = Modulos de registration pro diagnosticar problemas de WebSocket
 about-logging-preset-networking-http3-label = HTTP/3
 about-logging-preset-networking-http3-description = Modulos de registration pro diagnosticar problemas de HTTP/3 e QUIC
+about-logging-preset-networking-http3-upload-speed-label = Velocitate de cargamento HTTP/3
+about-logging-preset-networking-http3-upload-speed-description = Modulos de registration pro diagnosticar problemas de velocitate de cargamento HTTP/3
 about-logging-preset-media-playback-label = Reproduction de medios
 about-logging-preset-media-playback-description = Modulos de registro pro diagnosticar problemas de reproduction de medios (non problemas de video-conferentias)
 about-logging-preset-webrtc-label = WebRTC
 about-logging-preset-webrtc-description = Modulos de registration pro diagnosticar appellos WebRTC
+about-logging-preset-webgpu-label = WebGPU
+about-logging-preset-webgpu-description = Modulos de registration pro diagnosticar problemas de WebGPU
+about-logging-preset-gfx-label = Graphica
+about-logging-preset-gfx-description = Modulos de registration pro diagnosticar problemas graphic
+# This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
+about-logging-preset-windows-label = Windows
+about-logging-preset-windows-description = Modulos de registration pro diagnosticar problemas specific con Microsoft Windows
 about-logging-preset-custom-label = Personalisate
 about-logging-preset-custom-description = Modulos de registro seligite manualmente
-
 # Error handling
 about-logging-error = Error:
 
@@ -58,5 +66,4 @@ about-logging-unknown-profiler-preset = Pre-configuration del profilator “{ $v
 about-logging-unknown-option = Option de about:logging “{ $k }“ incognite
 about-logging-configuration-url-ignored = Configuration URL ignorate
 about-logging-file-and-profiler-override = Impossibile fortiar un file de exito e al mesme tempore supplantar le optiones del profilator
-
 about-logging-configured-via-url = Option configurate per URL

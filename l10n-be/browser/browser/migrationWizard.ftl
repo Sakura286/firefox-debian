@@ -42,6 +42,25 @@ migration-wizard-migrator-display-name-opera = Opera
 migration-wizard-migrator-display-name-opera-gx = Opera GX
 migration-wizard-migrator-display-name-safari = Safari
 migration-wizard-migrator-display-name-vivaldi = Vivaldi
+migration-source-name-ie = Internet Explorer
+migration-source-name-edge = Microsoft Edge
+migration-source-name-chrome = Google Chrome
+migration-imported-safari-reading-list = Спіс чытання (з Safari)
+migration-imported-edge-reading-list = Спіс для чытання (з Edge)
+
+## These strings are shown if the selected browser data directory is unreadable.
+## In practice, this tends to only occur on Linux when Firefox
+## is installed as a Snap.
+
+migration-no-permissions-message = { -brand-short-name } не мае доступу да профіляў іншых браўзераў, усталяваных на гэтай прыладзе.
+migration-no-permissions-instructions = Каб працягнуць імпарт дадзеных з іншага браўзера, дайце { -brand-short-name } доступ да папкі яго профілю.
+migration-no-permissions-instructions-step1 = Выберыце «Працягнуць»
+# The second step in getting permissions to read data for the selected
+# browser type.
+#
+# Variables:
+#  $permissionsPath (String): the file system path that the user will need to grant read permission to.
+migration-no-permissions-instructions-step2 = У сродку выбару файлаў перайдзіце да <code>{ $permissionsPath }</code> і націсніце "Выбраць".
 
 ## These strings will be displayed based on how many resources are selected to import
 
@@ -57,6 +76,7 @@ migration-bookmarks-option-label = Закладкі
 # Edge, as this is the terminology for bookmarks on those browsers.
 migration-favorites-option-label = Выбраныя
 migration-logins-and-passwords-option-label = Захаваныя лагіны і паролі
+migration-passwords-option-label = Захаваныя паролі
 migration-history-option-label = Гісторыя аглядання
 migration-extensions-option-label = Пашырэнні
 migration-form-autofill-option-label = Звесткі аўтазапаўнення формаў
@@ -161,7 +181,14 @@ migration-list-payment-methods-label = спосабы аплаты
 ##
 
 migration-wizard-progress-header = Імпарт дадзеных
+# This header appears in the final page of the migration wizard only if
+# all resources were imported successfully.
 migration-wizard-progress-done-header = Дадзеныя паспяхова імпартаваны
+# This header appears in the final page of the migration wizard if only
+# some of the resources were imported successfully. This is meant to be
+# distinct from migration-wizard-progress-done-header, which is only shown
+# if all resources were imported successfully.
+migration-wizard-progress-done-with-warnings-header = Імпарт дадзеных завершаны
 migration-wizard-progress-icon-in-progress =
     .aria-label = Імпарт…
 migration-wizard-progress-icon-completed =

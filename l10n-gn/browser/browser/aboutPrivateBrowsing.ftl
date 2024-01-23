@@ -22,23 +22,20 @@ about-private-browsing-not-private = Ko’ag̃aite nereiméi peteĩ ovetã ñem�
 about-private-browsing-info-description-private-window = Ovetã ñemiguáva { -brand-short-name } ombogue jeheka rembiasakue ha ñeikundaha embotypa vove opaite ovetã ñemiguáva. Kóva noñomíri apoharépe.
 about-private-browsing-info-description-simplified = { -brand-short-name } ombogue jeheka rembiasakue ha ñeikundaha embotypávo ovetãnguéra ñemigua, hákatu kóva noñomíri apoharépe.
 about-private-browsing-learn-more-link = Kuaave
-
 about-private-browsing-hide-activity = Eñomi tembiapo ha tendaite, oimeraẽva tenda eikundahahápe
 about-private-browsing-get-privacy = Erekóke ñemigua ñemo’ã eikundaha vove
-about-private-browsing-hide-activity-1 = Eñomi ñeikundaha rapykuere ha tendaite { -mozilla-vpn-brand-name } ndive. Eikutúvo emoheñóita jeike katu, oĩhápe Wi-Fi opavave oipurukuaáva.
+about-private-browsing-hide-activity-1 = Eñomi ñeikundaha rapykuere ha tendaite { -mozilla-vpn-brand-name } ndive. Eikutúvo emoheñóita jeike katu, oĩhápe Wi-Fi opavave oiporukuaáva.
 about-private-browsing-prominent-cta = Eiko tekoñemíme { -mozilla-vpn-brand-name } ndive
-
 about-private-browsing-focus-promo-cta = Emboguejy { -focus-brand-name }
 about-private-browsing-focus-promo-header = { -focus-brand-name }: Ñeikundaha ñemi pya’eháicha
-about-private-browsing-focus-promo-text = Ore pumbyry rembipuru’i rojapóva oñeikundaha ñemi hag̃ua ombogue ijehegui tembiasakue ha kookie.
+about-private-browsing-focus-promo-text = Ore pumbyry rembiporu’i rojapóva oñeikundaha ñemi hag̃ua ombogue ijehegui tembiasakue ha kookie.
 
 ## The following strings will be used for experiments in Fx99 and Fx100
 
 about-private-browsing-focus-promo-header-b = Eguerova kundahára ñemi ne pumbyrýpe
-about-private-browsing-focus-promo-text-b = Eipuru { -focus-brand-name } jeheka ñemiguarã epota’ỹva ohecha ne kundahára pumburygua eipuruvéva.
+about-private-browsing-focus-promo-text-b = Eiporu { -focus-brand-name } jeheka ñemiguarã epota’ỹva ohecha ne kundahára pumburygua eiporuvéva.
 about-private-browsing-focus-promo-header-c = Tekoñemi tenondeve gotyo pumbyrýpe
 about-private-browsing-focus-promo-text-c = { -focus-brand-name } ombogue ne rembiasakue omboykévo maranduñemurã térã tapykuehoha.
-
 # This string is the title for the banner for search engine selection
 # in a private window.
 # Variables:
@@ -51,7 +48,6 @@ about-private-browsing-search-banner-description =
     }
 about-private-browsing-search-banner-close-button =
     .aria-label = Mboty
-
 about-private-browsing-promo-close-button =
     .title = Mboty
 
@@ -71,4 +67,14 @@ about-private-browsing-pin-promo-title = Kookie nongatupyre ha tembiasakue’ỹ
 # in your language: `See fewer cookie requests`.
 about-private-browsing-cookie-banners-promo-header = ¡Opáma kookie maranduñemurã!
 about-private-browsing-cookie-banners-promo-button = Emomichĩ kookie maranduñemurã
-about-private-browsing-cookie-banners-promo-message = Eheja { -brand-short-name } tombohovái ijehegui umi kookie rovetã iñapysẽva ikatu hag̃uáicha eikundaha apañuãi’ỹre. { -brand-short-name } omboykéta opaite mba’ejerure ikatúramo.
+about-private-browsing-cookie-banners-promo-message = Eheja { -brand-short-name } tombohovái ijehegui umi kookie rovetã iñapysẽva ikatu hag̃uáicha eikundaha apañuãi’ỹre. { -brand-short-name } omboykéta opaite mba’ejerure ikatúma guive.
+# Simplified version of the headline if the original text doesn't work
+# in your language: `{ -brand-short-name } will show fewer cookie requests`
+about-private-browsing-cookie-banners-promo-heading = { -brand-short-name } ojapyhy umi banner kookie rehegua nde rérape
+about-private-browsing-cookie-banners-promo-body = Ko’ág̃a romboyke pya’e heta kookie ñe’ẽmondo sa’ive hag̃uáicha ojehapykueho ha eikundahakuaa hag̃ua opañuãi’ỹre.
+
+## Strings for Felt Privacy v1 experiments in 119
+
+about-private-browsing-felt-privacy-v1-info-header = Ani eheja ko mba’e’oka rapykuere
+about-private-browsing-felt-privacy-v1-info-body = { -brand-short-name } ombogue kookie, tembiasakue ha mba’ekuaarã tendápe embotypávo ne rovetã ñemiguáva.
+about-private-browsing-felt-privacy-v1-info-link = Mávapa ohechakuaa che rembiapo

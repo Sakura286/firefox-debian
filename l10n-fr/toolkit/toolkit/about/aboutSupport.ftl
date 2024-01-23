@@ -18,6 +18,10 @@ support-addons-type = Type
 support-addons-enabled = Activé
 support-addons-version = Version
 support-addons-id = ID
+legacy-user-stylesheets-title = Anciennes feuilles de style utilisateur
+legacy-user-stylesheets-enabled = Activées
+legacy-user-stylesheets-stylesheet-types = Feuilles de style
+legacy-user-stylesheets-no-stylesheets-found = Aucune feuille de style trouvée
 security-software-title = Logiciel de sécurité
 security-software-type = Type
 security-software-name = Nom
@@ -77,6 +81,7 @@ app-basics-key-mozilla = Clé du service de localisation de Mozilla
 app-basics-safe-mode = Mode sans échec
 app-basics-memory-size = Taille de la mémoire (RAM)
 app-basics-disk-available = Espace disque disponible
+app-basics-pointing-devices = Périphériques de pointage
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
@@ -85,7 +90,7 @@ show-dir-label =
     { PLATFORM() ->
         [macos] Afficher dans le Finder
         [windows] Ouvrir le dossier correspondant
-       *[other] Ouvrir le dossier correspondant
+       *[other] Ouvrir le répertoire correspondant
     }
 environment-variables-title = Variables d’environnement
 environment-variables-name = Nom
@@ -183,6 +188,21 @@ media-codec-support-codec-name = Nom du codec
 media-codec-support-supported = Pris en charge
 media-codec-support-unsupported = Non pris en charge
 media-codec-support-error = Les informations sur la prise en charge des codecs ne sont pas disponibles. Réessayez après avoir lu un fichier multimédia.
+media-codec-support-lack-of-extension = Installer une extension
+
+## Media Content Decryption Modules (CDM)
+## See EME Spec for more explanation for following technical terms
+## https://w3c.github.io/encrypted-media/
+
+media-content-decryption-modules-title = Informations sur les modules de déchiffrement de contenu
+media-key-system-name = Nom du système de clé
+media-video-robustness = Robustesse vidéo
+media-audio-robustness = Robustesse audio
+media-cdm-capabilities = Fonctions
+# Clear Lead isn't defined in the spec, which means the the first few seconds
+# are not encrypted. It allows playback to start without having to wait for
+# license response, improving video start time and user experience.
+media-cdm-clear-lead = Début en clair
 
 ##
 
@@ -400,3 +420,10 @@ support-remote-experiments-see-about-studies = Consultez <a data-l10n-name="supp
 support-remote-features-title = Fonctionnalités distantes
 support-remote-features-name = Nom
 support-remote-features-status = État
+
+## Pointing devices
+
+pointing-device-mouse = Souris
+pointing-device-touchscreen = Écran tactile
+pointing-device-pen-digitizer = Stylet numériseur
+pointing-device-none = Aucun périphérique de pointage

@@ -3,11 +3,22 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = Websydłam signal “Njeslědować” pósłać, zo nochceće, zo wone was slěduja
+do-not-track-description2 =
+    .label = Websydłam naprašowanje „Njeslědować“ pósłać
+    .accesskey = s
 do-not-track-learn-more = Dalše informacije
 do-not-track-option-default-content-blocking-known =
     .label = Jenož hdyž w { -brand-short-name } je blokowanje znatych přesćěhowakow  nastajene
 do-not-track-option-always =
     .label = Přeco
+global-privacy-control-description =
+    .label = Websydłam zdźělić, zo nimaja moje daty předać abo dźělić
+    .accesskey = d
+non-technical-privacy-header = Nastajenja priwatnosće websydła
+# Do not translate.
+# "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
+# included to facilitate power-user search of the about:preferences page.
+global-privacy-control-search = Global Privacy Control (GPC)
 settings-page-title = Nastajenja
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
@@ -116,6 +127,10 @@ set-as-my-default-browser =
 startup-restore-windows-and-tabs =
     .label = Předchadne wokna a rajtarki wočinić
     .accesskey = P
+windows-launch-on-login =
+    .label = { -brand-short-name } awtomatisce wočinić, hdyž so waš ličak startuje
+    .accesskey = a
+windows-launch-on-login-disabled = Tute nastajenje je so we Windows znjemóžniło. Zo byšće nastajenje změnił, wopytajće <a data-l10n-name="startup-link">Autostart</a> w systemowych nastajenjach.
 startup-restore-warn-on-quit =
     .label = Warnować, hdyž so wobhladowak kónči
 disable-extension =
@@ -457,12 +472,18 @@ browsing-use-smooth-scrolling =
 browsing-gtk-use-non-overlay-scrollbars =
     .label = Suwanske lajsty přeco pokazać
     .accesskey = u
+browsing-always-underline-links =
+    .label = Wotkazy přeco podšmórnyć
+    .accesskey = c
 browsing-use-onscreen-keyboard =
     .label = Dótknjensku tastaturu pokazać, jeli trěbne
     .accesskey = k
 browsing-use-cursor-navigation =
     .label = Přeco kursorowe tasty za pohibowanje na stronach wužiwać
     .accesskey = k
+browsing-use-full-keyboard-navigation =
+    .label = Wužiwajće tabulatorowu tastu, zo byšće fokus po formularowych wodźenskich elementach a wotkazach pohibował
+    .accesskey = t
 browsing-search-on-start-typing =
     .label = Při pisanju tekst pytać
     .accesskey = P
@@ -536,7 +557,7 @@ home-prefs-shortcuts-header =
     .label = Zwjazanja
 home-prefs-shortcuts-description = Sydła, kotrež składujeće abo wopytujeće
 home-prefs-shortcuts-by-option-sponsored =
-    .label = Sponsorowane zwjazanja
+    .label = Sponserowane zwjazanja
 
 ## Variables:
 ##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
@@ -549,7 +570,7 @@ home-prefs-recommended-by-description-new = Wosebite wobsah, wubrany přez { $pr
 
 home-prefs-recommended-by-learn-more = Kak funguje
 home-prefs-recommended-by-option-sponsored-stories =
-    .label = Sponsorowane stawizny
+    .label = Sponserowane stawizny
 home-prefs-recommended-by-option-recent-saves =
     .label = Najnowše składowanja pokazać
 home-prefs-highlights-option-visited-pages =
@@ -598,6 +619,9 @@ search-suggestions-header = Pytanske namjety
 search-suggestions-desc = Wubjerće, kak so namjety z pytawow jewja.
 search-suggestions-option =
     .label = Pytanske namjety podać
+    .accesskey = P
+search-show-suggestions-option =
+    .label = Pytanske namjety pokazać
     .accesskey = P
 search-show-suggestions-url-bar-option =
     .label = Pytanske namjety we wuslědkach adresoweho pola pokazać
@@ -697,6 +721,9 @@ sync-signedin-login-failure = Prošu zregistrujće so, zo byšće znowa zwjazał
 sync-resend-verification =
     .label = Wobkrućenje znowa pósłać
     .accesskey = s
+sync-verify-account =
+    .label = Konto přepruwować
+    .accesskey = p
 sync-remove-account =
     .label = Konto wotstronić
     .accesskey = s
@@ -729,8 +756,10 @@ sync-currently-syncing-bookmarks = Zapołožki
 sync-currently-syncing-history = Historija
 sync-currently-syncing-tabs = Wočinjene rajtarki
 sync-currently-syncing-logins-passwords = Přizjewjenja a hesła
+sync-currently-syncing-passwords = Hesła
 sync-currently-syncing-addresses = Adresy
 sync-currently-syncing-creditcards = Kreditne karty
+sync-currently-syncing-payment-methods = Płaćenske metody
 sync-currently-syncing-addons = Přidatki
 sync-currently-syncing-settings = Nastajenja
 sync-change-options =
@@ -761,6 +790,10 @@ sync-engine-logins-passwords =
     .label = Přizjewjenja a hesła
     .tooltiptext = Wužiwarske mjena a hesła, kotrež sće składował
     .accesskey = P
+sync-engine-passwords =
+    .label = Hesła
+    .tooltiptext = Hesła, kotrež sće składował
+    .accesskey = H
 sync-engine-addresses =
     .label = Adresy
     .tooltiptext = Póstowe adresy, kotrež sće składował (jenož desktop)
@@ -769,6 +802,10 @@ sync-engine-creditcards =
     .label = Kreditne karty
     .tooltiptext = Mjena, ličby a datumy spadnjenja (jenož desktop)
     .accesskey = K
+sync-engine-payment-methods2 =
+    .label = Płaćenske metody
+    .tooltiptext = Mjena, kartowe čisła a datumy spadnjenja
+    .accesskey = m
 sync-engine-addons =
     .label = Přidatki
     .tooltiptext = Rozšěrjenja a drasty za desktopowy Firefox
@@ -815,18 +852,35 @@ pane-privacy-logins-and-passwords-header = Přizjewjenja a hesła
 forms-ask-to-save-logins =
     .label = Prašeć so, hač so maja přizjewjenja a hesła składować
     .accesskey = r
+
+## Privacy Section - Passwords
+
+# "Logins" is the former term for "Passwords". Users should find password settings
+# by searching for the former term "logins". It's not displayed in the UI.
+pane-privacy-passwords-header = Hesła
+    .searchkeywords = přizjewjenja
+# Checkbox to control whether UI is shown to users to save or fill logins/passwords.
+forms-ask-to-save-passwords =
+    .label = Prašeć so, hač so maja hesła składować
+    .accesskey = P
 forms-exceptions =
     .label = Wuwzaća…
     .accesskey = u
 forms-generate-passwords =
     .label = Mócne hesła wutworić a namjetować
     .accesskey = h
+forms-suggest-passwords =
+    .label = Sylne hesła namjetować
+    .accesskey = S
 forms-breach-alerts =
     .label = Warnowanja za hesła přez datowu dźěru potrjechenych websydłow
     .accesskey = z
 forms-breach-alerts-learn-more-link = Dalše informacije
 preferences-relay-integration-checkbox =
     .label = E-mejlowe maski { -relay-brand-name } namjetować, zo by so e-mejlowa adresa škitała
+preferences-relay-integration-checkbox2 =
+    .label = E-mejlowe maski { -relay-brand-name } namjetować, zo by so e-mejlowa adresa škitała
+    .accesskey = E
 relay-integration-learn-more-link = Dalše informacije
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =
@@ -834,6 +888,13 @@ forms-fill-logins-and-passwords =
     .accesskey = z
 forms-saved-logins =
     .label = Składowane přizjewjenja…
+    .accesskey = S
+# Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
+forms-fill-usernames-and-passwords =
+    .label = Wužiwarske mjena a hesła awtomatisce wupjelnić
+    .accesskey = u
+forms-saved-passwords =
+    .label = Składowane hesła
     .accesskey = S
 forms-primary-pw-use =
     .label = Hłowne hesło wužiwać
@@ -858,6 +919,7 @@ forms-windows-sso =
     .label = Jednotne přizjewjenje za konta Microsoft, dźěłowe konta a šulske konta zmóžnić
 forms-windows-sso-learn-more-link = Dalše informacije
 forms-windows-sso-desc = Konta we wašich gratowych nastajenjach rjadować
+windows-passkey-settings-label = Hesłowe kluče w systemowych nastajenjach rjadować
 
 ## OS Authentication dialog
 
@@ -869,6 +931,28 @@ primary-password-os-auth-dialog-message-win = Zapodajće swoje přizjewjenske da
 # notes are only valid for English. Please test in your locale.
 primary-password-os-auth-dialog-message-macosx = Hłowne hesło wutworić
 master-password-os-auth-dialog-caption = { -brand-full-name }
+
+## Privacy section - Autofill
+
+pane-privacy-autofill-header = Awtomatisce wupjelnić
+autofill-addresses-checkbox = Adresy składować a wupjelnić
+    .accesskey = A
+autofill-saved-addresses-button = Składowane adresy
+    .accesskey = k
+autofill-payment-methods-checkbox-message = Płaćenske metody składować a wupjelnić
+    .accesskey = m
+autofill-payment-methods-checkbox-submessage = Zapřijima kreditne a debetowe karty
+    .accesskey = Z
+autofill-saved-payment-methods-button = Składowane płaćenske metody
+    .accesskey = d
+autofill-reauth-checkbox =
+    { PLATFORM() ->
+        [macos] Awtentifikaciju macOS za wupjelnjenje a wobdźěłowanje płaćenskich metodow žadać.
+        [windows] Awtentifikaciju Windows za wupjelnjenje a wobdźěłowanje płaćenskich metodow žadać.
+        [linux] Awtentifikaciju Linux za wupjelnjenje a wobdźěłowanje płaćenskich metodow žadać.
+       *[other] Awtentifikaciju za wupjelnjenje a wobdźěłowanje płaćenskich metodow žadać.
+    }
+    .accesskey = A
 
 ## Privacy Section - History
 
@@ -960,9 +1044,16 @@ sitedata-cookies-exceptions =
 
 cookie-banner-handling-header = Redukowanje plackowych chorhojow
 cookie-banner-handling-description = { -brand-short-name } awtomatisce pospytuje, plackowe naprašowanja za plackowymi chorhojemi na podpěranych sydłach wotpokazać.
+
+## Privacy Section - Cookie Banner Blocking
+
+cookie-banner-blocker-header = Blokowak plackowych chorhojow
+cookie-banner-blocker-description = Hdyž so sydło praša, hač móže placki w priwatnym modusu wužiwać, { -brand-short-name } to za was awtomatisce wotpokazuje. Jenož za podpěrane sydła.
 cookie-banner-learn-more = Dalše informacije
 forms-handle-cookie-banners =
     .label = Plackowe chorhoje redukować
+cookie-banner-blocker-checkbox-label =
+    .label = Plackowe chorhoje awtomatisce wotpokazać
 
 ## Privacy Section - Address Bar
 
@@ -974,6 +1065,9 @@ addressbar-locbar-history-option =
 addressbar-locbar-bookmarks-option =
     .label = Zapołožki
     .accesskey = Z
+addressbar-locbar-clipboard-option =
+    .label = Mjezyskład
+    .accesskey = M
 addressbar-locbar-openpage-option =
     .label = Wočinjene rajtarki
     .accesskey = o
@@ -990,6 +1084,9 @@ addressbar-locbar-engines-option =
 addressbar-locbar-quickactions-option =
     .label = Spěšne akcije
     .accesskey = S
+addressbar-locbar-showrecentsearches-option =
+    .label = Najnowše pytanja pokazać
+    .accesskey = n
 addressbar-suggestions-settings = Nastajenja za namjety pytawy změnić
 addressbar-quickactions-learn-more = Dalše informacije
 
@@ -999,6 +1096,10 @@ content-blocking-enhanced-tracking-protection = Polěpšeny slědowanski škit
 content-blocking-section-top-level-description = Přesćěhowaki wam online slěduja, zo bychu informacije wo wašich přehladowanskich zwučenosćach a zajimach hromadźili. { -brand-short-name } wjele z tutych přesćěhowakow a druhe złóstne skripty blokuje.
 content-blocking-learn-more = Dalše informacije
 content-blocking-fpi-incompatibility-warning = Wužiwaće rozšěrjenje First Party Isolation (FIP), kotrež někotre plackowe nastajenja { -brand-short-name } přepisuje.
+# There is no need to translate "Resist Fingerprinting (RFP)". This is a
+# feature that can only be enabled via about:config, and it's not exposed to
+# standard users (e.g. via Settings).
+content-blocking-rfp-incompatibility-warning = Wužiwaće Resist Fingerprinting (RFP), kotrež někajke nastajenja za škit přećiwo porstowym ćišćam { -brand-short-name } wuměnja.  To móhło zawinować, zo někotre sydła hižo njefunguja.
 
 ## These strings are used to define the different levels of
 ## Enhanced Tracking Protection.
@@ -1032,6 +1133,10 @@ content-blocking-all-windows-tracking-content = Slědowacy wobsah we wšěch wok
 content-blocking-all-cross-site-cookies = Wšě sydła přesahowace placki
 content-blocking-cryptominers = Kryptokopanje
 content-blocking-fingerprinters = Porstowe wotćišće
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices. And
+# the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-known-and-suspected-fingerprinters = Znate a podhladne porstowe wotćišće
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 
@@ -1069,6 +1174,18 @@ content-blocking-cryptominers-label =
 # that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
 content-blocking-fingerprinters-label =
     .label = Porstowe wotćišće
+    .accesskey = P
+# Browser fingerprinting is a method of tracking users by the configuration and settings information (their "digital fingerprint")
+# that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
+#
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices.
+content-blocking-known-fingerprinters-label =
+    .label = Znate porstowe wotćišće
+    .accesskey = Z
+# The suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-suspected-fingerprinters-label =
+    .label = Podhladne porstowe wotćišće
     .accesskey = P
 
 ## Privacy Section - Tracking
@@ -1132,6 +1249,8 @@ permissions-addon-exceptions =
 ## Privacy Section - Data Collection
 
 collection-header = Hromadźenje a wužiwanje datow { -brand-short-name }
+collection-header2 = Hromadźenje a wužiwanje datow { -brand-short-name }
+    .searchkeywords = telemetrija
 collection-description = Chcemy was z wuběrami wobstarać a jenož to zběrać, štož dyrbimy poskićić, zo bychmy { -brand-short-name } za kóždeho polěpšili. Prosymy přeco wo dowolnosć, prjedy hač wosobinske daty dóstanjemy.
 collection-privacy-notice = Zdźělenka priwatnosće
 collection-health-report-telemetry-disabled = Sće { -vendor-short-name } dowolnosć zebrał, techniske a interakciske daty hromadźić. Wšě dotal zhromadźene daty so w běhu 30 dnjow zhašeja.
@@ -1188,6 +1307,9 @@ certs-view =
 certs-devices =
     .label = Wěstotne graty…
     .accesskey = t
+certs-thirdparty-toggle =
+    .label = { -brand-short-name } dowolić, korjenjowym certifikatam třećich poskićowarjow awtomatisce dowěrić, kotrež instalujeće
+    .accesskey = k
 space-alert-over-5gb-settings-button =
     .label = Nastajenja wočinić
     .accesskey = o
@@ -1210,6 +1332,7 @@ httpsonly-radio-disabled =
 
 preferences-doh-header = DNS přez HTTPS
 preferences-doh-description = System domenowych mjenow (DNS) přez HTTPS waše naprašowanje za domenowym mjenom přez zaklučowane zwisk sćele, wutworja wěsty DNS a poćežuje druhim wosobam widźeć, kotre websydła wopytujeće.
+preferences-doh-description2 = System domenowych mjenow (DNS) přez HTTPS waše naprašowanje za domenowym mjenom přez zaklučowane zwisk sćele, staja  wěsty DNS k dispoziciji a poćežuje druhim wosobam widźeć, kotre websydła wopytujeće.
 # Variables:
 #   $status (string) - The status of the DoH connection
 preferences-doh-status = Status: { $status }
@@ -1226,6 +1349,7 @@ preferences-doh-status-disabled = Wupinjeny
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 preferences-doh-status-not-active = Njeaktiwny ({ $reason })
 preferences-doh-group-message = Wěsty DNS zmóžnić z pomocu:
+preferences-doh-group-message2 = DNS přez HTTPS zmóžnić z pomocu:
 preferences-doh-expand-section =
     .tooltiptext = Dalše informacije
 preferences-doh-setting-default =

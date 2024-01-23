@@ -18,6 +18,10 @@ support-addons-type = Тып
 support-addons-enabled = Уключаны
 support-addons-version = Версія
 support-addons-id = ID
+legacy-user-stylesheets-title = Састарэлыя карыстальніцкія табліцы стыляў
+legacy-user-stylesheets-enabled = Дзейны
+legacy-user-stylesheets-stylesheet-types = Табліцы стыляў
+legacy-user-stylesheets-no-stylesheets-found = Табліцы стыляў не знойдзены
 security-software-title = Праграмы для бяспекі
 security-software-type = Тып
 security-software-name = Назва
@@ -77,6 +81,7 @@ app-basics-key-mozilla = Ключ Службы вызначэння месцаз
 app-basics-safe-mode = Абаронены рэжым
 app-basics-memory-size = Памер памяці (RAM)
 app-basics-disk-available = Даступнае месца на дыску
+app-basics-pointing-devices = Указальныя прылады
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
@@ -183,6 +188,21 @@ media-codec-support-codec-name = Назва кодэка
 media-codec-support-supported = Падтрымліваецца
 media-codec-support-unsupported = Не падтрымліваецца
 media-codec-support-error = Інфармацыя аб падтрымцы кодэкаў недаступная. Паўтарыце спробу пасля прайгравання мультымедыйнага файла.
+media-codec-support-lack-of-extension = Усталяваць пашырэнне
+
+## Media Content Decryption Modules (CDM)
+## See EME Spec for more explanation for following technical terms
+## https://w3c.github.io/encrypted-media/
+
+media-content-decryption-modules-title = Інфармацыя аб модулях дэшыфравання змесціва
+media-key-system-name = Назва сістэмы ключа
+media-video-robustness = Надзейнасць відэа
+media-audio-robustness = Надзейнасць аўдыя
+media-cdm-capabilities = Магчымасці
+# Clear Lead isn't defined in the spec, which means the the first few seconds
+# are not encrypted. It allows playback to start without having to wait for
+# license response, improving video start time and user experience.
+media-cdm-clear-lead = Незашыфраваны старт (Clear Lead)
 
 ##
 
@@ -405,3 +425,10 @@ support-remote-experiments-see-about-studies = Гл. <a data-l10n-name="support-
 support-remote-features-title = Аддаленыя функцыі
 support-remote-features-name = Назва
 support-remote-features-status = Стан
+
+## Pointing devices
+
+pointing-device-mouse = Мыш
+pointing-device-touchscreen = Сенсарны экран
+pointing-device-pen-digitizer = Дыгітайзер пяра
+pointing-device-none = Няма ўказальных прылад

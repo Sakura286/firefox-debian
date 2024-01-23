@@ -4,25 +4,20 @@
 
 fxviewtabrow-open-menu-button =
     .title = Agor dewislen
-
 # Variables:
 #   $date (string) - Date to be formatted based on locale
 fxviewtabrow-date = { DATETIME($date, dateStyle: "short") }
-
 # Variables:
 #   $time (string) - Time to be formatted based on locale
 fxviewtabrow-time = { DATETIME($time, timeStyle: "short") }
-
 # Variables:
 #   $targetURI (string) - URL of tab that will be opened in the new tab
 fxviewtabrow-tabs-list-tab =
     .title = Agorwch { $targetURI } mewn tab newydd
-
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 fxviewtabrow-dismiss-tab-button =
     .title = Cau { $tabTitle }
-
 # Used instead of the localized relative time when a timestamp is within a minute or so of now
 fxviewtabrow-just-now-timestamp = Newydd ddigwydd
 
@@ -44,3 +39,19 @@ fxviewtabrow-save-to-pocket = Cadw i { -pocket-brand-name }
     .accesskey = C
 fxviewtabrow-copy-link = Copïo'r Ddolen
     .accesskey = D
+fxviewtabrow-close-tab = Cau Tab
+    .accesskey = C
+fxviewtabrow-move-tab = Symud Tab
+    .accesskey = S
+fxviewtabrow-move-tab-start = Symud i'r Cychwyn
+    .accesskey = C
+fxviewtabrow-move-tab-end = Symud i'r Diwedd
+    .accesskey = D
+fxviewtabrow-move-tab-window = Symud i Ffenestr Newydd
+    .accesskey = N
+fxviewtabrow-send-tab = Anfon Tab i Ddyfais
+    .accesskey = D
+# Variables:
+#   $tabTitle (string) - Title of the tab to which the context menu is associated
+fxviewtabrow-options-menu-button =
+    .title = Dewisiadau ar gyfer { $tabTitle }

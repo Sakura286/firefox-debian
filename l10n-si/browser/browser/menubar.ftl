@@ -38,11 +38,9 @@ menu-quit =
             [windows] x
            *[other] Q
         }
-
 # This menu-quit-mac string is only used on macOS.
 menu-quit-mac =
     .label = { -brand-shorter-name } වෙතින් ඉවත් වන්න
-
 menu-about =
     .label = { -brand-shorter-name } පිළිබඳව
     .accesskey = A
@@ -193,7 +191,7 @@ menu-view-close-readerview =
 ##
 
 menu-view-show-all-tabs =
-    .label = සියළු පටිති පෙන්වන්න
+    .label = පටිති සියල්ල පෙන්වන්න
     .accesskey = A
 menu-view-bidi-switch-page-direction =
     .label = පිටුවේ දිශාව මාරුව
@@ -205,7 +203,7 @@ menu-history =
     .label = ඉතිහාසය
     .accesskey = s
 menu-history-show-all-history =
-    .label = සියළු ඉතිහාසය පෙන්වන්න
+    .label = සමස්ත ඉතිහාසය පෙන්වන්න
 menu-history-clear-recent-history =
     .label = මෑත ඉතිහාසය මකන්න...
 menu-history-synced-tabs =
@@ -218,6 +216,9 @@ menu-history-undo-menu =
     .label = මෑත දී වසා දැමූ පටිති
 menu-history-undo-window-menu =
     .label = මෑත දී වසා දැමූ කවුළු
+# "Search" is a verb, as in "Search in History"
+menu-history-search =
+    .label = සෙවුම් ඉතිහාසය
 
 ## Bookmarks Menu
 
@@ -230,8 +231,11 @@ menu-bookmark-tab =
     .label = වත්මන් පටිත්තට පොත්යොමුවක්…
 menu-edit-bookmark =
     .label = පොත්යොමුව සංස්කරණය…
+# "Search" is a verb, as in "Search in bookmarks"
+menu-bookmarks-search =
+    .label = පොත්යොමු සොයන්න
 menu-bookmarks-all-tabs =
-    .label = සියළු පොත්යොමු සංස්කරණය…
+    .label = සියළුම පොත්යොමු සංස්කරණය…
 menu-bookmarks-toolbar =
     .label = පොත්යොමු මෙවලම් තීරුව
 menu-bookmarks-other =
@@ -323,6 +327,9 @@ menu-help-enter-troubleshoot-mode2 =
 menu-help-exit-troubleshoot-mode =
     .label = දොස් සෙවීම ප්‍රකාරය අක්‍රිය කරන්න
     .accesskey = M
+menu-help-switch-device =
+    .label = නව උපාංගයකට මාරු වීම
+    .accesskey = N
 # Label of the Help menu item. Either this or
 # menu-help-notdeceptive is shown.
 menu-help-report-deceptive-site =

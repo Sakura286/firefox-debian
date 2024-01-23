@@ -24,6 +24,7 @@ about-webrtc-aec-logging-off-state-label = AEC haipy moñepyrũ
 about-webrtc-aec-logging-on-state-label = AEC haipy jejoko
 about-webrtc-aec-logging-on-state-msg = Haipy AEC japyhypyre (eñe’ẽ pe tapicha ohenóiva sapy’aitemi ndive ha upéi opytáma pe japyhypyre)
 about-webrtc-aec-logging-toggled-on-state-msg = Haipy AEC japyhypyre (eñe’ẽ pe tapicha ohenóiva sapy’aitemi ndive ha upéi opytáma pe japyhypyre)
+about-webrtc-aec-logging-unavailable-sandbox = Tekotevẽ pe ambuepy MOZ_DISABLE_CONTENT_SANDBOX=1 jerére emba’ereraha hag̃ua AEC mboheraguapy. Emboheko ko ambuepy eikũmby añetérõ apañuãikuaa añoite.
 # Variables:
 #  $path (String) - The path to which the aec log file is saved.
 about-webrtc-aec-logging-toggled-off-state-msg = Marandurenda haipy japyhypyréva ikatu ejuhu amo: { $path }
@@ -32,6 +33,8 @@ about-webrtc-aec-logging-toggled-off-state-msg = Marandurenda haipy japyhypyrév
 
 # The autorefresh checkbox causes a stats section to autorefresh its content when checked
 about-webrtc-auto-refresh-label = Henyhẽjey ijehegui
+# Determines the default state of the Auto Refresh check boxes
+about-webrtc-auto-refresh-default-label = Hekopyahúta ijeheguiete
 # A button which forces a refresh of displayed statistics
 about-webrtc-force-refresh-button = Mbopiro’y
 # "PeerConnection" is a proper noun associated with the WebRTC module. "ID" is
@@ -95,12 +98,16 @@ about-webrtc-save-page-label = Kuatiarogue ñongatu
 about-webrtc-debug-mode-msg-label = Mopotĩha reko
 about-webrtc-debug-mode-off-state-label = Mopotĩha reko ñepyrũ
 about-webrtc-debug-mode-on-state-label = Mopotĩha reko jejoko
+about-webrtc-enable-logging-label = Embojuruja WebRTC mboheraguapy ypygua
 about-webrtc-stats-heading = Tembiapo rehegua papapy
+about-webrtc-peerconnections-section-heading = RTCPeerConnection papapykuaa
+about-webrtc-peerconnections-section-show-msg = Ehechauka RTCPeerConnection papapykuaa
+about-webrtc-peerconnections-section-hide-msg = Emokañy RTCPeerConnection papapykuaa
 about-webrtc-stats-clear = Tembiasakue ñembogue
 about-webrtc-log-heading = Jeike rehegua haipy
 about-webrtc-log-clear = Jeikehague ñembogue
 about-webrtc-log-show-msg = Haipy jehechauka
-    .title = eikutu emyasãi hag̃ua ko pehẽ’i
+    .title = eikutu emoasãi hag̃ua ko pehẽ’i
 about-webrtc-log-hide-msg = haipy mokañy
     .title = eikutu embopaha hag̃ua ko tembiapo
 about-webrtc-log-section-show-msg = Haipy jehechauka
@@ -124,6 +131,7 @@ about-webrtc-connection-closed = [ { $browser-id } | { $id } ] { $url } (oñembo
 ## Variables:
 ##  $codecs - a list of media codecs
 
+about-webrtc-short-send-receive-direction = Emondo/ejapyhy: { $codecs }
 about-webrtc-short-send-direction = Mondo: { $codecs }
 about-webrtc-short-receive-direction = Jejapyhy: { $codecs }
 
@@ -188,7 +196,18 @@ about-webrtc-configuration-element-provided = Me’ẽha
 # been provided
 about-webrtc-configuration-element-not-provided = Me’ẽ’ỹva
 # The options set by the user in about:config that could impact a WebRTC call
-about-webrtc-custom-webrtc-configuration-heading = WebRTC oguerohoryvéva puruhára moĩmbyre
+about-webrtc-custom-webrtc-configuration-heading = WebRTC oguerohoryvéva poruhára moĩmbyre
+# The options set by the user in about:config that could impact a WebRTC call
+about-webrtc-user-modified-configuration-heading = WebRTC ñemboheko poruhára omoambuepyre
+
+## These are displayed on the button that shows or hides the
+## user modified configuration disclosure
+
+about-webrtc-user-modified-configuration-show-msg = Ehechauka ñemboheko poruhára omoambuepyre
+about-webrtc-user-modified-configuration-hide-msg = Eñomi ñemboheko poruhára omoambuepyre
+
+##
+
 # Section header for estimated bandwidths of WebRTC media flows
 about-webrtc-bandwidth-stats-heading = Ancho de banda jekuaa’ỹva
 # The ID of the MediaStreamTrack
@@ -219,12 +238,11 @@ about-webrtc-save-page-msg = Kuatiarogue ñeñongatuha: { $path }
 about-webrtc-debug-mode-off-state-msg = Tapykueho jehaipy ikatu ejuhu amo: { $path }
 about-webrtc-debug-mode-on-state-msg = mopotĩha hendýva reko, haipy jehapykueho ápe: { $path }
 about-webrtc-aec-logging-off-state-msg = marandurenda haipy japyhypyréva ikatu ejuhu amo: { $path }
+# This path is used for saving the about:webrtc page so it can be attached to
+# bug reports.
+# Variables:
+#  $path (String) - The path to which the file is saved.
 about-webrtc-save-page-complete-msg = Kuatiarogue ñeñongatuha: { $path }
-about-webrtc-debug-mode-toggled-off-state-msg = Tapykueho jehaipy ikatu ejuhu amo: { $path }
-about-webrtc-debug-mode-toggled-on-state-msg = Mopotĩha hendýva reko, haipy jehapykueho ápe: { $path }
-
-##
-
 # This is the total number of frames encoded or decoded over an RTP stream.
 # Variables:
 #  $frames (Number) - The number of frames encoded or decoded.

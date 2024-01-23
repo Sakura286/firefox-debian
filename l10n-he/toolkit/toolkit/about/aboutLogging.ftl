@@ -37,13 +37,21 @@ about-logging-preset-networking-websocket-label = WebSockets
 about-logging-preset-networking-websocket-description = מודולי רישום לאבחון בעיות WebSocket
 about-logging-preset-networking-http3-label = HTTP/3
 about-logging-preset-networking-http3-description = מודולי רישום לאבחון בעיות של HTTP/3 ו־QUIC
+about-logging-preset-networking-http3-upload-speed-label = מהירות העלאה של HTTP/3
+about-logging-preset-networking-http3-upload-speed-description = מודולי רישום לאבחון בעיות במהירות העלאה של HTTP/3
 about-logging-preset-media-playback-label = ניגון מדיה
 about-logging-preset-media-playback-description = מודולי רישום לאבחון בעיות בניגון מדיה (לא בעיות בשיחות ועידה בוידאו)
 about-logging-preset-webrtc-label = WebRTC
 about-logging-preset-webrtc-description = מודולי רישום לאבחון שיחות WebRTC
+about-logging-preset-webgpu-label = WebGPU
+about-logging-preset-webgpu-description = מודולי רישום לאבחון בעיות WebGPU
+about-logging-preset-gfx-label = גרפיקה
+about-logging-preset-gfx-description = מודולי רישום לאבחון בעיות של גרפיקה
+# This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
+about-logging-preset-windows-label = Windows
+about-logging-preset-windows-description = מודולי רישום לאבחון בעיות הספציפיות ל־Microsoft Windows
 about-logging-preset-custom-label = התאמה אישית
 about-logging-preset-custom-description = מודולי רישום שנבחרים בצורה ידנית
-
 # Error handling
 about-logging-error = שגיאה:
 
@@ -57,5 +65,4 @@ about-logging-unknown-profiler-preset = ערכה לא ידועהשל יוצר ה
 about-logging-unknown-option = אפשרות about:logging לא ידועה ״{ $k }״
 about-logging-configuration-url-ignored = התעלמות מכתובת אתר של הגדרת תצורה
 about-logging-file-and-profiler-override = לא ניתן לאלץ פלט לקובץ ולעקוף אפשרויות של יוצר הפרופילים בו זמנית
-
 about-logging-configured-via-url = האפשרות מוגדרת באמצעות כתובת אתר

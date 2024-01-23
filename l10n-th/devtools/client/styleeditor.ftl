@@ -19,7 +19,7 @@ styleeditor-save-button = บันทึก
     .tooltiptext = บันทึกแผ่นลักษณะนี้เป็นไฟล์
     .accesskey = บ
 styleeditor-options-button =
-    .tooltiptext = ตัวเลือกตัวแก้ไขลักษณะ
+    .tooltiptext = ตัวเลือกของตัวแก้ไขสไตล์
 styleeditor-at-rules = At-rules
 styleeditor-editor-textbox =
     .data-placeholder = พิมพ์ CSS ที่นี่
@@ -40,8 +40,13 @@ styleeditor-go-to-line =
     .accesskey = ป
 # Label displayed when searching a term that is not found in any stylesheet path
 styleeditor-stylesheet-all-filtered = ไม่พบสไตล์ชีตที่ตรงกัน
-
 # This string is shown in the style sheets list
 # Variables:
 #   $ruleCount (Integer) - The number of rules in the stylesheet.
 styleeditor-stylesheet-rule-count = { $ruleCount } กฎ
+# Title for the pretty print button in the editor footer.
+styleeditor-pretty-print-button =
+    .title = แสดงสไตล์ชีตแบบสวยงาม
+# Title for the pretty print button in the editor footer, when it's disabled
+styleeditor-pretty-print-button-disabled =
+    .title = สามารถแสดงแบบสวยงามได้เฉพาะไฟล์ CSS เท่านั้น

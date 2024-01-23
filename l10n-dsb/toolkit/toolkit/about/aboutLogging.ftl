@@ -38,10 +38,19 @@ about-logging-preset-networking-websocket-label = Websokety
 about-logging-preset-networking-websocket-description = Module za diagnosticěrowanje problemow z WebSoket protokolěrowaś
 about-logging-preset-networking-http3-label = HTTP/3
 about-logging-preset-networking-http3-description = Module za diagnosticěrowanje problemow z HTTP/3 a QUIC protokolěrowaś
+about-logging-preset-networking-http3-upload-speed-label = Nagrawańska malsnosć HTTP/3
+about-logging-preset-networking-http3-upload-speed-description = Module za diagnosticěrowanje problemow z nagrawańskeju malsnosću HTTP/3 protokolěrowaś
 about-logging-preset-media-playback-label = Wótgraśe medijow
 about-logging-preset-media-playback-description = Module konfigurěrowaś, aby problemy medijowego wótgraśa diagnosticěrował (nic problemy z wideokonferencami)
 about-logging-preset-webrtc-label = WebRTC
 about-logging-preset-webrtc-description = Module za diagnosticěrowanje problemow z WebRTC protokolěrowaś
+about-logging-preset-webgpu-label = WebGPU
+about-logging-preset-webgpu-description = Protokolowe module za diagnosticěrowanje problemow WebGPU
+about-logging-preset-gfx-label = Grafika
+about-logging-preset-gfx-description = Module za diagnosticěrowanje problemow z grafikami protokolěrowaś
+# This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
+about-logging-preset-windows-label = Windows
+about-logging-preset-windows-description = Protokolowe module za diagnosticěrowanje problemow, kótarež su specifiske za Microsoft Windows
 about-logging-preset-custom-label = Swójski
 about-logging-preset-custom-description = Protokolowe module manuelnje wubrane
 # Error handling

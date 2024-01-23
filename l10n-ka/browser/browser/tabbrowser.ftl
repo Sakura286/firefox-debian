@@ -4,18 +4,15 @@
 
 tabbrowser-empty-tab-title = ახალი ჩანართი
 tabbrowser-empty-private-tab-title = ახალი პირადი ჩანართი
-
 tabbrowser-menuitem-close-tab =
     .label = ჩანართის დახურვა
 tabbrowser-menuitem-close =
     .label = დახურვა
-
 # Displayed as a tooltip on container tabs
 # Variables:
 #   $title (String): the title of the current tab.
 #   $containerName (String): the name of the current container.
 tabbrowser-container-tab-title = { $title } — { $containerName }
-
 # Variables:
 #   $tabCount (Number): The number of tabs that will be closed.
 tabbrowser-close-tabs-tooltip =
@@ -72,7 +69,7 @@ tabbrowser-unblock-tab-audio-tooltip =
 #   $tabCount (Number): The number of tabs that will be closed.
 tabbrowser-confirm-close-tabs-title = დაიხუროს { $tabCount } ჩანართი?
 tabbrowser-confirm-close-tabs-button = ჩანართების დახურვა
-tabbrowser-confirm-close-tabs-checkbox = გაფრთხილება, რამდენიმე ჩანართის დახურვისას
+tabbrowser-confirm-close-tabs-checkbox = გაფრთხილება რამდენიმე ჩანართის დახურვისას
 
 ## Confirmation dialog when quitting using the menu and multiple windows are open.
 
@@ -103,10 +100,10 @@ tabbrowser-confirm-open-multiple-tabs-title = გახსნის დასტ
 #   $tabCount (Number): The number of tabs that will be opened.
 tabbrowser-confirm-open-multiple-tabs-message =
     { $tabCount ->
-       *[other] თქვენ აპირებთ { $tabCount } ჩანართის გახსნას. გვერდების ჩატვირთვამ შესაძლოა შეანელოს { -brand-short-name }. ნამდვილად გსურთ, განაგრძოთ?
+       *[other] თქვენ აპირებთ { $tabCount } ჩანართის გახსნას. გვერდების ჩატვირთვამ შესაძლოა, შეანელოს { -brand-short-name }. ნამდვილად გსურთ, განაგრძოთ?
     }
 tabbrowser-confirm-open-multiple-tabs-button = ჩანართების გახსნა
-tabbrowser-confirm-open-multiple-tabs-checkbox = გაფრთხილება, როცა ბევრი ჩანართის გახსნამ, შესაძლოა შეანელოს { -brand-short-name }
+tabbrowser-confirm-open-multiple-tabs-checkbox = გაფრთხილება, როცა ბევრი ჩანართის გახსნამ შესაძლოა, შეანელოს { -brand-short-name }
 
 ## Confirmation dialog for enabling caret browsing
 
@@ -120,7 +117,6 @@ tabbrowser-confirm-caretbrowsing-checkbox = აღარ გამოჩნდ�
 #   $domain (String): URL of the page that is trying to steal focus.
 tabbrowser-allow-dialogs-to-get-focus =
     .label = ნებას რთავთ ამგვარ შეტყობინებებს, როგორსაც გთავაზობთ { $domain }, გადაგიყვანოთ თავის ჩანართზე?
-
 tabbrowser-customizemode-tab-title = { -brand-short-name } მორგება
 
 ## Context menu buttons, of which only one will be visible at a time
@@ -139,7 +135,6 @@ tabbrowser-context-mute-selected-tabs =
 tabbrowser-context-unmute-selected-tabs =
     .label = ჩანართებზე ხმის ჩართვა
     .accesskey = მ
-
 # This string is used as an additional tooltip and accessibility description for tabs playing audio
 tabbrowser-tab-audio-playing-description = ხმა გაშვებულია
 
@@ -152,3 +147,9 @@ tabbrowser-ctrl-tab-list-all-tabs =
 
 ## Tab manager menu buttons
 
+tabbrowser-manager-mute-tab =
+    .tooltiptext = ჩანართის დადუმება
+tabbrowser-manager-unmute-tab =
+    .tooltiptext = ჩანართის ახმოვანება
+tabbrowser-manager-close-tab =
+    .tooltiptext = ჩანართის დახურვა

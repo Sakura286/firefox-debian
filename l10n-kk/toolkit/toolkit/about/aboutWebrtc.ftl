@@ -24,6 +24,7 @@ about-webrtc-aec-logging-off-state-label = AEC логтауын іске қос�
 about-webrtc-aec-logging-on-state-label = AEC логтауын тоқтату
 about-webrtc-aec-logging-on-state-msg = AEC логтауы белсенді (абонентпен бірнеше минут бойы сөйлесіп, жазуды тоқтатыңыз)
 about-webrtc-aec-logging-toggled-on-state-msg = AEC логтауы белсенді (абонентпен бірнеше минут бойы сөйлесіп, жазуды тоқтатыңыз)
+about-webrtc-aec-logging-unavailable-sandbox = MOZ_DISABLE_CONTENT_SANDBOX=1 қоршам айнымалысы AEC журналдарын экспорттау үшін керек. Бұл айнымалыны тек мүмкін болатын тәуекелдерді түсінсеңіз ғана орнатыңыз.
 # Variables:
 #  $path (String) - The path to which the aec log file is saved.
 about-webrtc-aec-logging-toggled-off-state-msg = Жиналған лог файлдарының орналасқан жері: { $path }
@@ -97,7 +98,11 @@ about-webrtc-save-page-label = Парақты сақтау
 about-webrtc-debug-mode-msg-label = Жөндеу режимі
 about-webrtc-debug-mode-off-state-label = Жөндеу режимін іске қосу
 about-webrtc-debug-mode-on-state-label = Жөндеу режимін тоқтату
+about-webrtc-enable-logging-label = WebRTC журналының алдын ала баптауын іске қосу
 about-webrtc-stats-heading = Сессия статистикасы
+about-webrtc-peerconnections-section-heading = RTCPeerConnection статистикасы
+about-webrtc-peerconnections-section-show-msg = RTCPeerConnection статистикасын көрсету
+about-webrtc-peerconnections-section-hide-msg = RTCPeerConnection статистикасын жасыру
 about-webrtc-stats-clear = Тарихты тазарту
 about-webrtc-log-heading = Байланыстар логы
 about-webrtc-log-clear = Логты тазарту
@@ -192,6 +197,17 @@ about-webrtc-configuration-element-provided = Ұсынылған
 about-webrtc-configuration-element-not-provided = Ұсынылмаған
 # The options set by the user in about:config that could impact a WebRTC call
 about-webrtc-custom-webrtc-configuration-heading = WebRTC пайдаланушы баптаулары
+# The options set by the user in about:config that could impact a WebRTC call
+about-webrtc-user-modified-configuration-heading = Пайдаланушы өзгерткен WebRTC конфигурациясы
+
+## These are displayed on the button that shows or hides the
+## user modified configuration disclosure
+
+about-webrtc-user-modified-configuration-show-msg = Пайдаланушы өзгерткен конфигурацияны көрсету
+about-webrtc-user-modified-configuration-hide-msg = Пайдаланушы өзгерткен конфигурацияны жасыру
+
+##
+
 # Section header for estimated bandwidths of WebRTC media flows
 about-webrtc-bandwidth-stats-heading = Болжалды өткізу қабілеттілігі
 # The ID of the MediaStreamTrack
@@ -222,12 +238,11 @@ about-webrtc-save-page-msg = бет сақталған жері: { $path }
 about-webrtc-debug-mode-off-state-msg = трейс логын келесі жерден табу мүмкін емес: { $path }
 about-webrtc-debug-mode-on-state-msg = жөндеу режимі іске қосулы, трей лог жері: { $path }
 about-webrtc-aec-logging-off-state-msg = жиналған лог файлдарының орналасқан жері: { $path }
+# This path is used for saving the about:webrtc page so it can be attached to
+# bug reports.
+# Variables:
+#  $path (String) - The path to which the file is saved.
 about-webrtc-save-page-complete-msg = Бет сақталған жері: { $path }
-about-webrtc-debug-mode-toggled-off-state-msg = Трейс логын келесі жерден табу мүмкін емес: { $path }
-about-webrtc-debug-mode-toggled-on-state-msg = Жөндеу режимі іске қосулы, трей лог жері: { $path }
-
-##
-
 # This is the total number of frames encoded or decoded over an RTP stream.
 # Variables:
 #  $frames (Number) - The number of frames encoded or decoded.

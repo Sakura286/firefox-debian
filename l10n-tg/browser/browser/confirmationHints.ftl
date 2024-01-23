@@ -7,8 +7,15 @@
 
 confirmation-hint-breakage-report-sent = Гузориш фиристода шуд! Ташаккур!
 confirmation-hint-login-removed = Воридшавӣ тоза карда шуд!
+confirmation-hint-password-removed = Ниҳонвожа тоза карда шуд!
 confirmation-hint-page-bookmarked = Ба хатбаракҳо нигоҳ дошта шуд
 confirmation-hint-password-saved = Ниҳонвожа нигоҳ дошта шуд!
+confirmation-hint-password-created = Ниҳонвожа нигоҳ дошта шуд
+confirmation-hint-password-updated = Ниҳонвожа аз нав нигоҳ дошта шуд
+confirmation-hint-address-created = Нишонӣ нигоҳ дошта шуд
+confirmation-hint-address-updated = Нишонӣ аз нав нигоҳ дошта шуд
+confirmation-hint-credit-card-created = Корт нигоҳ дошта шуд
+confirmation-hint-credit-card-updated = Корт аз нав нигоҳ дошта шуд
 confirmation-hint-pin-tab = Васл карда шуд!
 confirmation-hint-pin-tab-description = Барои ҷудо кардани варақа, онро бо тугмаи рости муш зер кунед.
 confirmation-hint-send-to-device = Фиристода шуд!

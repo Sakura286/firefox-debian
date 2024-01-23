@@ -26,6 +26,7 @@ about-webrtc-aec-logging-on-state-label = Interrompi registrazione AEC
 about-webrtc-aec-logging-on-state-msg = Registrazione AEC attiva (parlare per qualche minuto con un interlocutore e interrompere la registrazione)
 
 about-webrtc-aec-logging-toggled-on-state-msg = Registrazione AEC attiva (parlare per qualche minuto con un interlocutore e interrompere la registrazione)
+about-webrtc-aec-logging-unavailable-sandbox = È obbligatorio utilizzare la variabile d’ambiente MOZ_DISABLE_CONTENT_SANDBOX=1 per esportare i registri AEC. Impostare questa variabile solo se si comprendono i potenziali rischi associati.
 # Variables:
 #  $path (String) - The path to which the aec log file is saved.
 about-webrtc-aec-logging-toggled-off-state-msg = I file di registro creati sono disponibili in: { $path }
@@ -107,6 +108,9 @@ about-webrtc-debug-mode-off-state-label = Avvia modalità di debug
 about-webrtc-debug-mode-on-state-label = Interrompi modalità di debug
 about-webrtc-enable-logging-label = Attiva preset di registrazione per WebRTC
 about-webrtc-stats-heading = Statistiche di sessione
+about-webrtc-peerconnections-section-heading = Statistiche RTCPeerConnection
+about-webrtc-peerconnections-section-show-msg = Mostra statistiche RTCPeerConnection
+about-webrtc-peerconnections-section-hide-msg = Nascondi statistiche RTCPeerConnection
 about-webrtc-stats-clear = Cancella cronologia
 about-webrtc-log-heading = Registro di connessione
 about-webrtc-log-clear = Cancella registro
@@ -204,6 +208,15 @@ about-webrtc-configuration-element-not-provided = Non fornito
 
 # The options set by the user in about:config that could impact a WebRTC call
 about-webrtc-custom-webrtc-configuration-heading = Impostazioni WebRTC modificate dall’utente
+about-webrtc-user-modified-configuration-heading = Impostazioni WebRTC modificate dall’utente
+
+## These are displayed on the button that shows or hides the
+## user modified configuration disclosure
+
+about-webrtc-user-modified-configuration-show-msg = Mostra impostazioni WebRTC modificate dall’utente
+about-webrtc-user-modified-configuration-hide-msg = Nascondi impostazioni WebRTC modificate dall’utente
+
+##
 
 # Section header for estimated bandwidths of WebRTC media flows
 about-webrtc-bandwidth-stats-heading = Larghezza di banda stimata
@@ -244,8 +257,6 @@ about-webrtc-debug-mode-on-state-msg = Modalità di debug attiva, scrittura regi
 about-webrtc-aec-logging-off-state-msg = I file di registro creati sono disponibili in: { $path }
 
 about-webrtc-save-page-complete-msg = Pagina salvata in: { $path }
-about-webrtc-debug-mode-toggled-off-state-msg = I registri di traccia sono disponibili in: { $path }
-about-webrtc-debug-mode-toggled-on-state-msg = Modalità di debug attiva, scrittura registri di traccia in: { $path }
 
 ##
 
@@ -334,5 +345,8 @@ about-webrtc-media-context-hide-msg = Nascondi contesto multimediale
 about-webrtc-media-context-heading = Contesto multimediale
 
 ##
+
+
+
 
 

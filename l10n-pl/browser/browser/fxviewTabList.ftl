@@ -4,25 +4,20 @@
 
 fxviewtabrow-open-menu-button =
     .title = Otwórz menu
-
 # Variables:
 #   $date (string) - Date to be formatted based on locale
 fxviewtabrow-date = { DATETIME($date, dateStyle: "short") }
-
 # Variables:
 #   $time (string) - Time to be formatted based on locale
 fxviewtabrow-time = { DATETIME($time, timeStyle: "short") }
-
 # Variables:
 #   $targetURI (string) - URL of tab that will be opened in the new tab
 fxviewtabrow-tabs-list-tab =
     .title = Otwórz { $targetURI } w nowej karcie
-
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 fxviewtabrow-dismiss-tab-button =
     .title = Odrzuć kartę „{ $tabTitle }”
-
 # Used instead of the localized relative time when a timestamp is within a minute or so of now
 fxviewtabrow-just-now-timestamp = Przed chwilą
 
@@ -44,3 +39,19 @@ fxviewtabrow-save-to-pocket = Wyślij do { -pocket-brand-name }
     .accesskey = P
 fxviewtabrow-copy-link = Kopiuj odnośnik
     .accesskey = K
+fxviewtabrow-close-tab = Zamknij kartę
+    .accesskey = Z
+fxviewtabrow-move-tab = Przenieś kartę
+    .accesskey = P
+fxviewtabrow-move-tab-start = Przenieś na początek
+    .accesskey = o
+fxviewtabrow-move-tab-end = Przenieś na koniec
+    .accesskey = k
+fxviewtabrow-move-tab-window = Przenieś do nowego okna
+    .accesskey = n
+fxviewtabrow-send-tab = Wyślij kartę na urządzenie
+    .accesskey = W
+# Variables:
+#   $tabTitle (string) - Title of the tab to which the context menu is associated
+fxviewtabrow-options-menu-button =
+    .title = Opcje karty „{ $tabTitle }”

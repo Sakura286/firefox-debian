@@ -73,8 +73,6 @@ perftools-thread-renderer =
     .title = WebRender が有効なときに OpenGL 呼び出しを実行するスレッドです
 perftools-thread-render-backend =
     .title = WebRender の RenderBackend スレッドです
-perftools-thread-paint-worker =
-    .title = メインスレッド外描画が有効なときに描画処理が発生するスレッドです
 perftools-thread-timer =
     .title = スレッド制御タイマー (setTimeout, setInterval, nsITimer) です
 perftools-thread-style-thread =
@@ -106,7 +104,7 @@ perftools-thread-jvm-pool =
 
 perftools-record-all-registered-threads = 上記で選択したスレッドを優先しつつ、登録済みスレッドをすべて記録する
 perftools-tools-threads-input-label =
-    .title = プロファイリングを有効にするスレッド名をコンマ区切りのリストで入力します。名前はスレッド名が含まれる部分一致である必要があります。空白を区別します。
+    .title = プロファイリングを有効にするスレッド名をカンマ区切りのリストで入力します。名前はスレッド名が含まれる部分一致である必要があります。空白を区別します。
 
 ## Onboarding UI labels. These labels are displayed in the new performance panel UI, when
 ## devtools.performance.new-panel-onboarding preference is true.
@@ -116,10 +114,6 @@ perftools-onboarding-close-button =
     .aria-label = 導入メッセージを閉じる
 
 ## Profiler presets
-
-# Presets and their l10n IDs are defined in the file
-# devtools/client/performance-new/popup/background.jsm.js
-# The same labels and descriptions are also defined in appmenu.ftl.
 
 # Presets and their l10n IDs are defined in the file
 # devtools/client/performance-new/shared/background.jsm.js

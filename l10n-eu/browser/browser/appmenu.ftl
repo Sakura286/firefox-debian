@@ -94,6 +94,7 @@ appmenuitem-fxa-toolbar-sync-now2 = Sinkronizatu orain
 appmenuitem-fxa-sign-in = Hasi saioa { -brand-product-name }(e)n
 appmenuitem-fxa-manage-account = Kudeatu kontua
 appmenu-fxa-header2 = { -fxaccount-brand-name }
+appmenu-account-header = Kontua
 # Variables
 # $time (string) - Localized relative time since last sync (e.g. 1 second ago,
 # 3 hours ago, etc.)
@@ -254,3 +255,5 @@ appmenu-customizetoolbar =
 appmenu-developer-tools-subheader = Nabigatzailearen tresnak
 appmenu-developer-tools-extensions =
     .label = Garatzaileentzako hedapenak
+appmenuitem-report-broken-site =
+    .label = Eman hondatutako gunearen berri

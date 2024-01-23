@@ -4,14 +4,17 @@
 # NOTE: New strings should use the about-logins- prefix.
 
 about-logins-page-title = Лагіны і паролі
-
 about-logins-login-filter =
     .placeholder = Шукаць лагіны
     .key = F
-
 create-new-login-button =
     .title = Стварыць новы лагін
-
+about-logins-page-title-name = Паролі
+about-logins-login-filter2 =
+    .placeholder = Пошук пароляў
+    .key = F
+create-login-button =
+    .title = Дадаць пароль
 fxaccounts-sign-in-text = Атрымайце доступ да сваіх пароляў на іншых прыладах
 fxaccounts-sign-in-sync-button = Увайсці ў сінхранізацыю
 fxaccounts-avatar-button =
@@ -26,6 +29,8 @@ about-logins-menu-menuitem-import-from-another-browser = Імпартаваць 
 about-logins-menu-menuitem-import-from-a-file = Імпартаваць з файла…
 about-logins-menu-menuitem-export-logins = Экспартаваць лагіны…
 about-logins-menu-menuitem-remove-all-logins = Выдаліць усе лагіны…
+about-logins-menu-menuitem-export-logins2 = Экспартаваць паролі…
+about-logins-menu-menuitem-remove-all-logins2 = Выдаліць усе паролі…
 menu-menuitem-preferences =
     { PLATFORM() ->
         [windows] Налады
@@ -55,6 +60,23 @@ login-list-filtered-count =
         [many] { $count } з { $total } лагінаў
        *[other] { $count } з { $total } лагінаў
     }
+# Variables
+#   $count (number) - Number of logins
+login-list-count2 =
+    { $count ->
+        [one] { $count } пароль
+        [few] { $count } паролі
+       *[many] { $count } пароляў
+    }
+# Variables
+#   $count (number) - Number of filtered logins
+#   $total (number) - Total number of logins
+login-list-filtered-count2 =
+    { $total ->
+        [one] { $count } з { $total } пароля
+        [few] { $count } з { $total } пароляў
+       *[many] { $count } з { $total } пароляў
+    }
 login-list-sort-label-text = Парадкаванне:
 login-list-name-option = Назва (А-Я)
 login-list-name-reverse-option = Назва (Я-А)
@@ -64,11 +86,14 @@ about-logins-login-list-alerts-option = Папярэджанні
 login-list-last-changed-option = Апошняе змяненне
 login-list-last-used-option = Апошняе выкарыстанне
 login-list-intro-title = Лагіны не знойдзены
+login-list-intro-title2 = Паролі не захаваны
 login-list-intro-description = Калі вы захоўваеце пароль у { -brand-product-name }, ён з'явіцца тут.
 about-logins-login-list-empty-search-title = Лагіны не знойдзены
+about-logins-login-list-empty-search-title2 = Паролі не знойдзены
 about-logins-login-list-empty-search-description = Няма вынікаў, якія адпавядаюць вашаму пошуку.
 login-list-item-title-new-login = Новы лагін
 login-list-item-subtitle-new-login = Увядзіце свае ўліковыя дадзеныя
+login-list-item-title-new-login2 = Дадаць пароль
 login-list-item-subtitle-missing-username = (без імя карыстальніка)
 about-logins-list-item-breach-icon =
     .title = Узламаны сайт
@@ -87,18 +112,28 @@ about-logins-login-intro-heading-logged-out2 = Шукаеце захаваныя
 about-logins-login-intro-heading-logged-in = Сінхранізаваныя лагіны не знойдзены.
 login-intro-description = Калі вы захавалі свае лагіны ў { -brand-product-name } на іншай прыладзе, вось як атрымаць іх тут:
 login-intro-instructions-fxa = Стварыце або ўвайдзіце ў свой { -fxaccount-brand-name } на прыладзе, дзе захоўваюцца вашы лагіны.
+about-logins-login-intro-heading-message = Захоўвайце свае паролі ў бяспечным месцы
+login-intro-description2 = Усе паролі, якія вы захоўваеце ў { -brand-product-name }, зашыфраваныя. Акрамя таго, мы сочым за ўцечкамі дадзеных і папярэджваем, калі гэта тычыцца вас. <a data-l10n-name="breach-alert-link">Падрабязней</a>
+login-intro-instructions-fxa2 = Стварыце або ўвайдзіце ў свой уліковы запіс на прыладзе, дзе захоўваюцца вашы лагіны.
 login-intro-instructions-fxa-settings = Прайдзіце ў Налады> Sync> Уключыць сінхранізацыю… Адзначце сцяжок Лагіны і паролі.
 login-intro-instructions-fxa-passwords-help = Наведайце <a data-l10n-name="passwords-help-link">падтрымку па паролях</a>, каб атрымаць дадатковую дапамогу.
 about-logins-intro-browser-only-import = Калі вашы паролі захоўваюцца ў іншым браўзеры, вы можаце <a data-l10n-name="import-link">імпартаваць іх у { -brand-product-name }</a>
 about-logins-intro-import2 = Калі вашы лагіны захоўваюцца па-за { -brand-product-name }, вы можаце <a data-l10n-name="import-browser-link">імпартаваць іх з іншага браўзера</a> або <a data-l10n-name="import-file-link">з файла</a>
+about-logins-intro-import3 = Націсніце кнопку са знакам плюс уверсе, каб дадаць пароль зараз. Вы таксама можаце <a data-l10n-name="import-browser-link">імпартаваць паролі з іншага браўзера</a> або <a data-l10n-name="import-file-link">з файла</a>.
 
 ## Login
 
 login-item-new-login-title = Дадаць новы лагін
+# Header for adding a password
+about-logins-login-item-new-login-title = Дадаць пароль
 login-item-edit-button = Змяніць
 about-logins-login-item-remove-button = Выдаліць
 login-item-origin-label = Адрас сайта
 login-item-tooltip-message = Упэўніцеся, што гэта дакладны адрас сайта, на якім вы ўваходзіце ў сістэму.
+# Variables
+#   $webTitle (String) - Website title of the password being changed.
+about-logins-edit-password-tooltip = Пераканайцеся, што вы захоўваеце свой дзейны пароль для гэтага сайта. Змена пароля тут не мяняе яго на { $webTitle }.
+about-logins-add-password-tooltip = Пераканайцеся, што вы захоўваеце свой дзейны пароль для гэтага сайта.
 login-item-origin =
     .placeholder = https://www.example.com
 login-item-username-label = Імя карыстальніка
@@ -112,6 +147,7 @@ login-item-password-reveal-checkbox =
 login-item-copy-password-button-text = Капіяваць
 login-item-copied-password-button-text = Скапіяваны!
 login-item-save-changes-button = Захаваць змены
+about-logins-login-item-save-changes-button = Захаваць
 login-item-save-new-button = Захаваць
 login-item-cancel-button = Скасаваць
 
@@ -139,19 +175,18 @@ about-logins-edit-login-os-auth-dialog-message-win = Каб змяніць ва�
 # This message can be seen when attempting to edit a login in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-edit-login-os-auth-dialog-message-macosx = рэдагаваць захаваны лагін
-
+# This message can be seen when attempting to edit a login in about:logins on Windows.
+about-logins-edit-login-os-auth-dialog-message2-win = Каб змяніць свой пароль, увядзіце свае ўліковыя дадзеныя для ўваходу ў Windows. Гэта дапамагае захоўваць бяспеку вашых уліковых запісаў.
 # This message can be seen when attempting to reveal a password in about:logins on Windows.
 about-logins-reveal-password-os-auth-dialog-message-win = Каб пабачыць свой пароль, увядзіце свае ўліковыя дадзеныя для ўваходу ў Windows. Гэта дапамагае захоўваць бяспеку вашых уліковых запісаў.
 # This message can be seen when attempting to reveal a password in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-reveal-password-os-auth-dialog-message-macosx = паказаць захаваны пароль
-
 # This message can be seen when attempting to copy a password in about:logins on Windows.
 about-logins-copy-password-os-auth-dialog-message-win = Каб скапіраваць свой пароль, увядзіце свае ўліковыя дадзеныя для ўваходу ў Windows. Гэта дапамагае захоўваць бяспеку вашых уліковых запісаў.
 # This message can be seen when attempting to copy a password in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-copy-password-os-auth-dialog-message-macosx = капіяваць захаваны пароль
-
 # This message can be seen when attempting to export a password in about:logins on Windows.
 about-logins-export-password-os-auth-dialog-message-win = Каб экспартаваць вашы лагіны, увядзіце свае ўліковыя дадзеныя для ўваходу ў Windows. Гэта дапамагае захоўваць бяспеку вашых уліковых запісаў.
 # This message can be seen when attempting to export a password in about:logins
@@ -170,9 +205,12 @@ master-password-reload-button =
 confirmation-dialog-cancel-button = Скасаваць
 confirmation-dialog-dismiss-button =
     .title = Скасаваць
-
 about-logins-confirm-remove-dialog-title = Выдаліць гэты лагін?
 confirm-delete-dialog-message = Гэтае дзеянне незваротнае.
+# Title for modal to confirm the removal of one saved password
+about-logins-confirm-delete-dialog-title = Выдаліць пароль?
+# Message for modal to confirm the removal of one saved password
+about-logins-confirm-delete-dialog-message = Вы не зможаце адмяніць гэта дзеянне.
 about-logins-confirm-remove-dialog-confirm-button = Выдаліць
 
 ## Variables
@@ -185,7 +223,6 @@ about-logins-confirm-remove-all-dialog-confirm-button-label =
         [few] Выдаліць усе
        *[many] Выдаліць усе
     }
-
 about-logins-confirm-remove-all-dialog-checkbox-label =
     { $count ->
         [1] Так, выдаліць гэты лагін
@@ -193,7 +230,6 @@ about-logins-confirm-remove-all-dialog-checkbox-label =
         [few] Так, выдаліць гэтыя лагіны
        *[many] Так, выдаліць гэтыя лагіны
     }
-
 about-logins-confirm-remove-all-dialog-title =
     { $count ->
         [one] Выдаліць { $count } лагін?
@@ -207,7 +243,6 @@ about-logins-confirm-remove-all-dialog-message =
         [few] Гэта выдаліць лагіны, якія вы захавалі ў { -brand-short-name }, і любыя папярэджанні пра ўцечкі, якія з'яўляюцца тут. Вы не зможаце адмяніць гэта дзеянне.
        *[many] Гэта выдаліць лагіны, якія вы захавалі ў { -brand-short-name }, і любыя папярэджанні пра ўцечкі, якія з'яўляюцца тут. Вы не зможаце адмяніць гэта дзеянне.
     }
-
 about-logins-confirm-remove-all-sync-dialog-title =
     { $count ->
         [one] Выдаліць лагін з усіх прылад?
@@ -221,16 +256,21 @@ about-logins-confirm-remove-all-sync-dialog-message =
         [few] Гэта выдаліць усе лагіны, які вы захавалі ў { -brand-short-name } на ўсіх прыладах, з якімі сінхранізаваны ваш { -fxaccount-brand-name }. Гэта таксама выдаліць папярэджанні аб уцечках, якія з'яўляюцца тут. Вы не зможаце адмяніць гэта дзеянне.
        *[many] Гэта выдаліць усе лагіны, які вы захавалі ў { -brand-short-name } на ўсіх прыладах, з якімі сінхранізаваны ваш { -fxaccount-brand-name }. Гэта таксама выдаліць папярэджанні аб уцечках, якія з'яўляюцца тут. Вы не зможаце адмяніць гэта дзеянне.
     }
+about-logins-confirm-remove-all-sync-dialog-message2 =
+    { $count ->
+        [1] Гэта выдаліць лагін, які вы захавалі ў { -brand-short-name } на ўсіх прыладах, з якімі сінхранізаваны ваш уліковы запіс. Гэта таксама выдаліць папярэджанні аб уцечках, якія з'яўляюцца тут. Вы не зможаце адмяніць гэта дзеянне.
+        [one] Гэта выдаліць усе лагіны, якія вы захавалі ў { -brand-short-name } на ўсіх прыладах, з якімі сінхранізаваны ваш уліковы запіс. Гэта таксама выдаліць папярэджанні аб уцечках, якія з'яўляюцца тут. Вы не зможаце адмяніць гэта дзеянне.
+        [few] Гэта выдаліць усе лагіны, якія вы захавалі ў { -brand-short-name } на ўсіх прыладах, з якімі сінхранізаваны ваш уліковы запіс. Гэта таксама выдаліць папярэджанні аб уцечках, якія з'яўляюцца тут. Вы не зможаце адмяніць гэта дзеянне.
+       *[many] Гэта выдаліць усе лагіны, якія вы захавалі ў { -brand-short-name } на ўсіх прыладах, з якімі сінхранізаваны ваш уліковы запіс. Гэта таксама выдаліць папярэджанні аб уцечках, якія з'яўляюцца тут. Вы не зможаце адмяніць гэта дзеянне.
+    }
 
 ##
 
 about-logins-confirm-export-dialog-title = Экспарт лагінаў і пароляў
 about-logins-confirm-export-dialog-message = Вашы паролі будуць захаваны як звычайны тэкст (напр., BadP@ssw0rd), таму кожны, хто можа адкрыць экспартаваны файл, можа ўбачыць іх.
 about-logins-confirm-export-dialog-confirm-button = Экспартаваць…
-
 about-logins-alert-import-title = Імпарт завершаны
 about-logins-alert-import-message = Паглядзець падрабязную зводку імпарту
-
 confirm-discard-changes-dialog-title = Адхіліць незахаваныя змены?
 confirm-discard-changes-dialog-message = Усе незапісаныя змены будуць страчаны.
 confirm-discard-changes-dialog-confirm-button = Адхіліць
@@ -260,7 +300,6 @@ about-logins-vulnerable-alert-learn-more-link = Падрабязней
 # Variables:
 #   $loginTitle (String) - The title of the website associated with the login.
 about-logins-error-message-duplicate-login-with-link = Запіс для { $loginTitle } з такім імем карыстальніка ўжо ёсць. <a data-l10n-name="duplicate-link">Перайсці да наяўнага запісу?</a>
-
 # This is a generic error message.
 about-logins-error-message-default = Пры спробе захавання гэтага пароля здарылася памылка.
 
@@ -284,6 +323,8 @@ about-logins-export-file-picker-csv-filter-title =
 
 # Title of the file picker dialog
 about-logins-import-file-picker-title = Імпартаваць файл лагінаў
+# Title of the file picker dialog
+about-logins-import-file-picker-title2 = Імпарт пароляў у { -brand-short-name }
 about-logins-import-file-picker-import-button = Імпартаваць
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
@@ -311,19 +352,35 @@ about-logins-import-dialog-items-added =
         [few] <span>Дададзены новыя лагіны:</span> <span data-l10n-name="count">{ $count }</span>
        *[many] <span>Дададзена новых лагінаў:</span> <span data-l10n-name="count">{ $count }</span>
     }
-
 about-logins-import-dialog-items-modified =
     { $count ->
         [one] <span>Абноўлены наяўны лагін:</span> <span data-l10n-name="count">{ $count }</span>
         [few] <span>Абноўлены наяўныя лагіны:</span> <span data-l10n-name="count">{ $count }</span>
        *[many] <span>Абноўлена наяўных лагінаў:</span> <span data-l10n-name="count">{ $count }</span>
     }
-
 about-logins-import-dialog-items-no-change =
     { $count ->
         [one] <span>Знойдзены дублікатны лагін:</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(не імпартаваны)</span>
         [few] <span>Знойдзены дублікатныя лагіны:</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(не імпартаваны)</span>
        *[many] <span>Знойдзена дублікатных лагінаў:</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(не імпартавана)</span>
+    }
+about-logins-import-dialog-items-added2 =
+    { $count ->
+        [one] <span>Дададзена новых пароляў:</span> <span data-l10n-name="count">{ $count }</span>
+        [few] <span>Дададзена новых пароляў:</span> <span data-l10n-name="count">{ $count }</span>
+       *[many] <span>Дададзена новых пароляў:</span> <span data-l10n-name="count">{ $count }</span>
+    }
+about-logins-import-dialog-items-modified2 =
+    { $count ->
+        [one] <span>Абноўлена наяўных пароляў:</span> <span data-l10n-name="count">{ $count }</span>
+        [few] <span>Абноўлена наяўных пароляў:</span> <span data-l10n-name="count">{ $count }</span>
+       *[many] <span>Абноўлена наяўных пароляў:</span> <span data-l10n-name="count">{ $count }</span>
+    }
+about-logins-import-dialog-items-no-change2 =
+    { $count ->
+        [one] <span>Знойдзена дублікатных запісаў:</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(не імпартавана)</span>
+        [few] <span>Знойдзена дублікатных запісаў:</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(не імпартавана)</span>
+       *[many] <span>Знойдзена дублікатных запісаў:</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(не імпартавана)</span>
     }
 about-logins-import-dialog-items-error =
     { $count ->
@@ -332,7 +389,6 @@ about-logins-import-dialog-items-error =
        *[many] <span>Памылак:</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(не імпартаваны)</span>
     }
 about-logins-import-dialog-done = Гатова
-
 about-logins-import-dialog-error-title = Памылка імпарту
 about-logins-import-dialog-error-conflicting-values-title = Некалькі супярэчлівых значэнняў для аднаго лагіна
 about-logins-import-dialog-error-conflicting-values-description = Напрыклад: некалькі імёнаў карыстальніка, пароляў, URL-адрасоў і г.д. для аднаго лагіна.
@@ -346,10 +402,9 @@ about-logins-import-dialog-error-no-logins-imported = Ніводзін лагі�
 about-logins-import-dialog-error-learn-more = Даведацца больш
 about-logins-import-dialog-error-try-import-again = Паўтарыць спробу імпарту…
 about-logins-import-dialog-error-cancel = Скасаваць
-
 about-logins-import-report-title = Падсумаванне імпарту
 about-logins-import-report-description = Лагіны і паролі імпартаваны ў { -brand-short-name }.
-
+about-logins-import-report-description2 = Паролі імпартаваны ў { -brand-short-name }.
 #
 # Variables:
 #  $number (number) - The number of the row
@@ -357,6 +412,9 @@ about-logins-import-report-row-index = Радок { $number }
 about-logins-import-report-row-description-no-change = Дублікат: дакладнае супадзенне з наяўным лагінам
 about-logins-import-report-row-description-modified = Наяўны лагін абноўлены
 about-logins-import-report-row-description-added = Новы лагін дададзены
+about-logins-import-report-row-description-no-change2 = Дублікат: дакладнае супадзенне з наяўным запісам
+about-logins-import-report-row-description-modified2 = Наяўны запіс абноўлены
+about-logins-import-report-row-description-added2 = Дададзены новы пароль
 about-logins-import-report-row-description-error = Памылка: адсутнічае поле
 
 ##
@@ -387,6 +445,24 @@ about-logins-import-report-no-change =
         [one] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">дублікат лагіна</div> <div data-l10n-name="not-imported">(не імпартаваны)</div>
         [few] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">дублікаты лагінаў</div> <div data-l10n-name="not-imported">(не імпартаваны)</div>
        *[many] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">дублікатаў лагінаў</div> <div data-l10n-name="not-imported">(не імпартавана)</div>
+    }
+about-logins-import-report-added2 =
+    { $count ->
+        [one] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">новы пароль дададзены</div>
+        [few] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">новыя паролі дададзены</div>
+       *[many] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">новых пароляў дададзена</div>
+    }
+about-logins-import-report-modified2 =
+    { $count ->
+        [one] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">наяўны запіс абноўлены</div>
+        [few] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">наяўныя запісы абноўлены</div>
+       *[many] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">наяўных запісаў абноўлена</div>
+    }
+about-logins-import-report-no-change2 =
+    { $count ->
+        [one] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">дублікатны запіс</div> <div data-l10n-name="not-imported">(не імпартаваны)</div>
+        [few] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">дублікатныя запісы</div> <div data-l10n-name="not-imported">(не імпартаваны)</div>
+       *[many] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">дублікатных запісаў</div> <div data-l10n-name="not-imported">(не імпартавана)</div>
     }
 about-logins-import-report-error =
     { $count ->

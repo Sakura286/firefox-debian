@@ -1,3 +1,16 @@
+firefox (122.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2024-01, also known as:
+    CVE-2024-0741, CVE-2024-0742, CVE-2024-0744, CVE-2024-0745,
+    CVE-2024-0746, CVE-2024-0747, CVE-2024-0748, CVE-2024-0749,
+    CVE-2024-0750, CVE-2024-0751, CVE-2024-0753, CVE-2024-0754,
+    CVE-2024-0755.
+
+  * gfx/skia/moz.build: Adjust our patch to upstream changes.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 24 Jan 2024 06:11:22 +0900
+
 firefox (121.0.1-1) unstable; urgency=medium
 
   * New upstream release.

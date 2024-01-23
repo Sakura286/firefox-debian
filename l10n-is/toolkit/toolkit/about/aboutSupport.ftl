@@ -15,6 +15,10 @@ support-addons-type = Tegund
 support-addons-enabled = Virkt
 support-addons-version = Útgáfa
 support-addons-id = Auðkenni
+legacy-user-stylesheets-title = Eldri stílblöð notanda
+legacy-user-stylesheets-enabled = Virkt
+legacy-user-stylesheets-stylesheet-types = Stílblöð
+legacy-user-stylesheets-no-stylesheets-found = Engin stílblöð fundust
 security-software-title = Öryggishugbúnaður
 security-software-type = Tegund
 security-software-name = Nafn
@@ -74,6 +78,7 @@ app-basics-key-mozilla = Mozilla Location Service lykill
 app-basics-safe-mode = Öryggishamur
 app-basics-memory-size = Stærð minnis (RAM)
 app-basics-disk-available = Tiltækt diskapláss
+app-basics-pointing-devices = Bendiltæki
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
@@ -180,6 +185,21 @@ media-codec-support-codec-name = Heiti kóðunarlykils (codec)
 media-codec-support-supported = Stuðningur
 media-codec-support-unsupported = Óstutt
 media-codec-support-error = Upplýsingar um stuðning við kóðunarlykil eru ekki tiltækar. Reyndu aftur eftir að hafa spilað margmiðlunarskrá.
+media-codec-support-lack-of-extension = Setja upp forritsauka
+
+## Media Content Decryption Modules (CDM)
+## See EME Spec for more explanation for following technical terms
+## https://w3c.github.io/encrypted-media/
+
+media-content-decryption-modules-title = Upplýsingar um afkóðunareiningar efnis
+media-key-system-name = Nafn lykilkerfis
+media-video-robustness = Traustleiki myndmerkis
+media-audio-robustness = Traustleiki hljóðmerkis
+media-cdm-capabilities = Hæfni
+# Clear Lead isn't defined in the spec, which means the the first few seconds
+# are not encrypted. It allows playback to start without having to wait for
+# license response, improving video start time and user experience.
+media-cdm-clear-lead = Ótruflað á undan
 
 ##
 
@@ -397,3 +417,10 @@ support-remote-experiments-see-about-studies = Skoðaðu <a data-l10n-name="supp
 support-remote-features-title = Fjartengingareiginleikar
 support-remote-features-name = Heiti
 support-remote-features-status = Staða
+
+## Pointing devices
+
+pointing-device-mouse = Mús
+pointing-device-touchscreen = Snertiskjár
+pointing-device-pen-digitizer = Teiknipenni
+pointing-device-none = Engin bendiltæki

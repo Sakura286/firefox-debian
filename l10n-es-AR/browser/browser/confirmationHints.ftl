@@ -7,8 +7,15 @@
 
 confirmation-hint-breakage-report-sent = Informe enviado. ¡Gracias!
 confirmation-hint-login-removed = ¡Inicio de sesión eliminado!
+confirmation-hint-password-removed = ¡Contraseña eliminada!
 confirmation-hint-page-bookmarked = Guardado en Marcadores
 confirmation-hint-password-saved = ¡Contraseña guardada!
+confirmation-hint-password-created = Contraseña guardada
+confirmation-hint-password-updated = Contraseña actualizada
+confirmation-hint-address-created = Dirección guardada
+confirmation-hint-address-updated = Dirección actualizada
+confirmation-hint-credit-card-created = Tarjeta guardada
+confirmation-hint-credit-card-updated = Tarjeta actualizada
 confirmation-hint-pin-tab = ¡Pegada!
 confirmation-hint-pin-tab-description = Haga clic derecho en la pestaña para despegarla.
 confirmation-hint-send-to-device = ¡Enviado!

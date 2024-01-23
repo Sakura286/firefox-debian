@@ -279,6 +279,9 @@ quickactions-cmd-plugins = 플러그인, plugins
 # Opens the print dialog
 quickactions-print2 = 페이지 인쇄
 quickactions-cmd-print = 인쇄, print
+# Opens the print dialog at the save to PDF option
+quickactions-savepdf = 페이지를 PDF로 저장
+quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = 사생활 보호 창 열기
 quickactions-cmd-private = 사생활 보호 모드, private browsing
@@ -344,6 +347,7 @@ identity-connection-secure = 안전한 연결
 identity-connection-failure = 연결 실패
 identity-connection-internal = 안전한 { -brand-short-name } 페이지입니다.
 identity-connection-file = 이 페이지는 컴퓨터에 저장되어 있습니다.
+identity-connection-associated = 이 페이지는 다른 페이지가 로드했습니다.
 identity-extension-page = 이 페이지는 확장 기능이 로드했습니다.
 identity-active-blocked = { -brand-short-name }가 안전하지 않은 페이지의 일부를 차단했습니다.
 identity-custom-root = Mozilla에서 인식하지 못하는 인증서 발급자가 연결을 확인했습니다.
@@ -360,9 +364,9 @@ identity-https-only-dropdown-off =
     .label = 끄기
 identity-https-only-dropdown-off-temporarily =
     .label = 일시적으로 끄기
-identity-https-only-info-turn-on2 = { -brand-short-name }가 가능한 경우 연결을 업그레이드하도록 하려면 이 사이트에 대해 HTTPS 전용 모드를 켜세요.
+identity-https-only-info-turn-on2 = { -brand-short-name }가 가능한 경우 연결을 업그레이드하도록 하려면 이 사이트에 HTTPS 전용 모드를 켜세요.
 identity-https-only-info-turn-off2 = 페이지가 손상된 것 같으면 이 사이트가 안전하지 않은 HTTP를 사용하여 다시 로드되도록 HTTPS 전용 모드를 끌 수 있습니다.
-identity-https-only-info-turn-on3 = { -brand-short-name }가 가능한 경우 연결을 업그레이드하도록 하려면 이 사이트에 대해 HTTPS 업그레이드를 켜세요.
+identity-https-only-info-turn-on3 = { -brand-short-name }가 가능한 경우 연결을 업그레이드하도록 하려면 이 사이트에 HTTPS 업그레이드를 켜세요.
 identity-https-only-info-turn-off3 = 페이지가 손상된 것 같으면 이 사이트가 안전하지 않은 HTTP를 사용하여 다시 로드되도록 HTTPS 업그레이드를 끌 수 있습니다.
 identity-https-only-info-no-upgrade = HTTP에서 연결을 업그레이드할 수 없습니다.
 identity-permissions-storage-access-header = 교차 사이트 쿠키
@@ -480,6 +484,9 @@ enable-devtools-popup-description2 = F12 단축키를 사용하려면, 먼저 �
 
 ## URL Bar
 
+# This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
+urlbar-search-mode-indicator-close =
+    .aria-label = 닫기
 # This placeholder is used when not in search mode and the user's default search
 # engine is unknown.
 urlbar-placeholder =
@@ -556,6 +563,8 @@ urlbar-result-action-search-w-engine = { $engine } 검색
 urlbar-result-action-sponsored = 스폰서
 urlbar-result-action-switch-tab = 탭 전환
 urlbar-result-action-visit = 방문
+# Allows the user to visit a URL that was previously copied to the clipboard.
+urlbar-result-action-visit-from-clipboard = 클립보드에서 방문
 # Directs a user to press the Tab key to perform a search with the specified
 # engine.
 # Variables
@@ -608,6 +617,11 @@ urlbar-group-search-suggestions =
 # A label shown above Quick Actions in the urlbar results.
 urlbar-group-quickactions =
     .label = 빠른 작업
+# A label shown above the recent searches group in the urlbar results.
+# Variables
+#  $engine (String): the name of the search engine used to search.
+urlbar-group-recent-searches =
+    .label = 최근 검색
 
 ## Reader View toolbar buttons
 
@@ -906,6 +920,24 @@ unified-extensions-button-quarantined =
         확장 기능
         일부 확장 기능은 허용되지 않음
 
+## Private browsing reset button
+
+reset-pbm-toolbar-button =
+    .label = 사생활 보호 세션 종료
+    .tooltiptext = 사생활 보호 세션 종료
+reset-pbm-panel-heading = 사생활 보호 세션을 종료하시겠습니까?
+reset-pbm-panel-description = 모든 사생활 보호 탭을 닫고 기록, 쿠키 및 기타 모든 사이트 데이터를 삭제합니다.
+reset-pbm-panel-always-ask-checkbox =
+    .label = 항상 묻기
+    .accesskey = A
+reset-pbm-panel-cancel-button =
+    .label = 취소
+    .accesskey = C
+reset-pbm-panel-confirm-button =
+    .label = 세션 데이터 삭제
+    .accesskey = D
+reset-pbm-panel-complete = 사생활 보호 데이터 삭제됨
+
 ## Autorefresh blocker
 
 refresh-blocked-refresh-label = { -brand-short-name }가 이 페이지를 자동으로 다시 로드하지 못하도록 차단했습니다.
@@ -925,7 +957,7 @@ firefox-relay-offer-legal-notice = "이메일 마스크 사용"을 클릭하면,
 ## Add-on Pop-up Notifications
 
 popup-notification-addon-install-unsigned =
-    .value = (검사하지 않았음)
+    .value = (확인되지 않음)
 popup-notification-xpinstall-prompt-learn-more = 부가 기능을 안전하게 설치하는 방법에 대해 더 알아보기
 
 ## Pop-up warning

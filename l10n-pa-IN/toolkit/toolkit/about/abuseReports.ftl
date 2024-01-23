@@ -46,6 +46,24 @@ abuse-report-messagebar-removed-sitepermission = ਰਿਪੋਰਟ ਦੇਣ �
 abuse-report-messagebar-removed-theme = ਰਿਪੋਰਟ ਭੇਜਣ ਲਈ ਤੁਹਾਡਾ ਧੰਨਵਾਦ ਹੈ। ਤੁਸੀਂ ਥੀਮ  <span data-l10n-name="addon-name">{ $addon-name }</span> ਨੂੰ ਹਟਾ ਚੁੱਕੇ ਹੋ।
 abuse-report-messagebar-error = <span data-l10n-name="addon-name">{ $addon-name }</span> ਬਾਰੇ ਰਿਪੋਰਟ ਭੇਜਣ ਦੌਰਾਨ ਗਲਤੀ ਆਈ ਹੈ।
 abuse-report-messagebar-error-recent-submit = ਹੁਣੇ ਹੁਣੇ ਇੱਕ ਹੋਰ ਰਿਪੋਰਟ ਭੇਜੀ ਜਾਣ ਕਰਕੇ <span data-l10n-name="addon-name">{ $addon-name }</span> ਬਾਰੇ ਰਿਪੋਰਟ ਭੇਜੀ ਨਹੀਂ ਗਈ ਸੀ।
+abuse-report-messagebar-aborted2 =
+    .message = { $addon-name } ਲਈ ਰਿਪੋਰਟ ਰੱਦ ਕੀਤੀ ਹੈ।
+abuse-report-messagebar-submitting2 =
+    .message = { $addon-name } ਲਈ ਰਿਪੋਰਟ ਭੇਜੀ ਜਾ ਰਹੀ ਹੈ।
+abuse-report-messagebar-submitted2 =
+    .message = ਰਿਪੋਰਟ ਭੇਜਣ ਲਈ ਤੁਹਾਡਾ ਧੰਨਵਾਦ ਹੈ। ਕੀ ਤੁਸੀਂ { $addon-name } ਨੂੰ ਹਟਾਉਣਾ ਚਾਹੁੰਦੇ ਹੋ?
+abuse-report-messagebar-submitted-noremove2 =
+    .message = ਰਿਪੋਰਟ ਭੇਜਣ ਲਈ ਤੁਹਾਡਾ ਧੰਨਵਾਦ ਹੈ।
+abuse-report-messagebar-removed-extension2 =
+    .message = ਰਿਪੋਰਟ ਭੇਜਣ ਲਈ ਤੁਹਾਡਾ ਧੰਨਵਾਦ ਹੈ। ਤੁਸੀਂ ਇਕਟੈਨਸ਼ਨ { $addon-name } ਨੂੰ ਹਟਾ ਚੁੱਕੇ ਹੋ।
+abuse-report-messagebar-removed-sitepermission2 =
+    .message = ਰਿਪੋਰਟ ਦੇਣ ਲਈ ਤੁਹਾਡਾ ਧੰਨਵਾਦ ਹੈ। ਤੁਸੀਂ { $addon-name } ਐਡ-ਆਨ ਲਈ ਸਾਈਟ ਇਜਾਜ਼ਤਾਂ ਨੂੰ ਹਟਾ ਦਿੱਤਾ ਹੈ।
+abuse-report-messagebar-removed-theme2 =
+    .message = ਰਿਪੋਰਟ ਭੇਜਣ ਲਈ ਤੁਹਾਡਾ ਧੰਨਵਾਦ ਹੈ। ਤੁਸੀਂ ਥੀਮ  { $addon-name } ਨੂੰ ਹਟਾ ਚੁੱਕੇ ਹੋ।
+abuse-report-messagebar-error2 =
+    .message = { $addon-name } ਬਾਰੇ ਰਿਪੋਰਟ ਭੇਜਣ ਦੌਰਾਨ ਗਲਤੀ ਆਈ ਹੈ।
+abuse-report-messagebar-error-recent-submit2 =
+    .message = ਹੁਣੇ ਹੁਣੇ ਇੱਕ ਹੋਰ ਰਿਪੋਰਟ ਭੇਜੀ ਜਾਣ ਕਰਕੇ { $addon-name } ਬਾਰੇ ਰਿਪੋਰਟ ਭੇਜੀ ਨਹੀਂ ਗਈ ਸੀ।
 
 ## Message bars actions.
 

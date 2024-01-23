@@ -7,27 +7,54 @@
 
 autofill-manage-addresses-title = Lagrede adresser
 autofill-manage-addresses-list-header = Adresser
-
 autofill-manage-credit-cards-title = Lagrede betalingskort
 autofill-manage-credit-cards-list-header = Betalingskort
-
+autofill-manage-payment-methods-title = Lagrede betalingsmetoder
+autofill-manage-cards-list-header = Kort
 autofill-manage-dialog =
     .style = min-width: 560px
 autofill-manage-remove-button = Fjern
 autofill-manage-add-button = Legg til…
 autofill-manage-edit-button = Rediger…
 
-##
+## The address capture doorhanger
 
+address-capture-save-doorhanger-header = Lagre adresse?
+address-capture-save-doorhanger-description = Lagre informasjon i { -brand-short-name } slik at du raskt kan fylle ut skjemaer.
+address-capture-update-doorhanger-header = Oppdater adresse?
+address-capture-edit-doorhanger-header = Rediger adresse
+address-capture-save-button =
+    .label = Lagre
+    .accessKey = L
+address-capture-not-now-button =
+    .label = Ikke nå
+    .accessKey = I
+address-capture-cancel-button =
+    .label = Avbryt
+    .accessKey = A
+address-capture-update-button =
+    .label = Oppdater
+    .accessKey = O
+address-capture-manage-address-button =
+    .label = Adresseinnstillinger
+address-capture-learn-more-button =
+    .label = Les mer
 # The dialog title for creating addresses in browser preferences.
 autofill-add-new-address-title = Legg til ny adresse
+address-capture-open-menu-button =
+    .aria-label = Åpne meny
+address-capture-edit-address-button =
+    .aria-label = Rediger adresse
+# The dialog title for creating addresses in browser preferences.
+autofill-add-address-title = Legg til adresse
 # The dialog title for editing addresses in browser preferences.
 autofill-edit-address-title = Rediger adresse
-
+autofill-address-name = Navn
 autofill-address-given-name = Fornavn
 autofill-address-additional-name = Mellomnavn
 autofill-address-family-name = Etternavn
 autofill-address-organization = Organisasjon
+autofill-address-street-address = Gateadresse
 autofill-address-street = Gateadresse
 
 ## address-level-3 (Sublocality) names
@@ -81,28 +108,33 @@ autofill-address-eircode = Eircode
 
 ##
 
+
+##
+
 autofill-address-country = Land eller region
+autofill-address-country-only = Land
 autofill-address-tel = Telefon
 autofill-address-email = E-post
-
 autofill-cancel-button = Avbryt
 autofill-save-button = Lagre
 autofill-country-warning-message = Automatisk utfylling av skjema er for tiden bare tilgjengelig i enkelte land.
-
 # The dialog title for creating credit cards in browser preferences.
-autofill-add-new-card-title = Legg til nytt kredittkort
+autofill-add-new-card-title = Legg til nytt betalingskort
 # The dialog title for editing credit cards in browser preferences.
-autofill-edit-card-title = Rediger kredittkort
-
+autofill-edit-card-title = Rediger betalingskort
+autofill-message-tooltip = Se melding om autofyll
+# The dialog title for creating credit cards in browser preferences.
+autofill-add-card-title = Legg til kort
+# The dialog title for editing credit cards in browser preferences.
+autofill-edit-card-title2 = Rediger kort
 # In macOS, this string is preceded by the operating system with "Firefox is trying to ",
 # and has a period added to its end. Make sure to test in your locale.
 autofill-edit-card-password-prompt =
     { PLATFORM() ->
         [macos] vis betalingskortinformasjon
-        [windows] { -brand-short-name } prøver å vise kredittkortinformasjon. Bekreft tilgang til denne Windows-kontoen nedenfor.
-       *[other] { -brand-short-name } prøver å vise kredittkortinformasjon.
+        [windows] { -brand-short-name } prøver å vise betalingskortinformasjon. Bekreft tilgang til denne Windows-kontoen nedenfor.
+       *[other] { -brand-short-name } prøver å vise betalingskortinformasjon.
     }
-
 autofill-card-number = Kortnummer
 autofill-card-invalid-number = Skriv inn et gyldig kortnummer
 autofill-card-name-on-card = Navn på kort

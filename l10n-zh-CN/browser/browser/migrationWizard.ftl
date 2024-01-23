@@ -42,6 +42,25 @@ migration-wizard-migrator-display-name-opera = Opera
 migration-wizard-migrator-display-name-opera-gx = Opera GX
 migration-wizard-migrator-display-name-safari = Safari 浏览器
 migration-wizard-migrator-display-name-vivaldi = Vivaldi
+migration-source-name-ie = Internet Explorer（IE 浏览器）
+migration-source-name-edge = Microsoft Edge
+migration-source-name-chrome = Google Chrome
+migration-imported-safari-reading-list = 阅读列表（来自 Safari 浏览器）
+migration-imported-edge-reading-list = 阅读列表（来自 Edge）
+
+## These strings are shown if the selected browser data directory is unreadable.
+## In practice, this tends to only occur on Linux when Firefox
+## is installed as a Snap.
+
+migration-no-permissions-message = { -brand-short-name } 无法访问此设备上安装的其他浏览器的配置文件。
+migration-no-permissions-instructions = 如需继续从其他浏览器导入数据，请允许 { -brand-short-name } 访问其配置文件夹。
+migration-no-permissions-instructions-step1 = 选择“继续”
+# The second step in getting permissions to read data for the selected
+# browser type.
+#
+# Variables:
+#  $permissionsPath (String): the file system path that the user will need to grant read permission to.
+migration-no-permissions-instructions-step2 = 在文件选择器中找到 <code>{ $permissionsPath }</code> 并点击“选择”
 
 ## These strings will be displayed based on how many resources are selected to import
 
@@ -57,6 +76,7 @@ migration-bookmarks-option-label = 书签
 # Edge, as this is the terminology for bookmarks on those browsers.
 migration-favorites-option-label = 收藏夹
 migration-logins-and-passwords-option-label = 保存的登录名和密码
+migration-passwords-option-label = 保存的密码
 migration-history-option-label = 浏览历史
 migration-extensions-option-label = 扩展
 migration-form-autofill-option-label = 自动填写表单数据
@@ -146,7 +166,14 @@ migration-list-payment-methods-label = 付款方式
 ##
 
 migration-wizard-progress-header = 正在导入数据
+# This header appears in the final page of the migration wizard only if
+# all resources were imported successfully.
 migration-wizard-progress-done-header = 数据导入成功
+# This header appears in the final page of the migration wizard if only
+# some of the resources were imported successfully. This is meant to be
+# distinct from migration-wizard-progress-done-header, which is only shown
+# if all resources were imported successfully.
+migration-wizard-progress-done-with-warnings-header = 数据导入完成
 migration-wizard-progress-icon-in-progress =
     .aria-label = 正在导入…
 migration-wizard-progress-icon-completed =
@@ -213,7 +240,7 @@ migration-wizard-progress-success-passwords = { $quantity } 个密码
 migration-wizard-progress-success-history =
     { $maxAgeInDays ->
         [one] 昨天以来
-       *[other] 过去 { $maxAgeInDays } 天以来
+       *[other] 过去 { $maxAgeInDays } 天
     }
 migration-wizard-progress-success-formdata = 表单历史记录
 # Shown in the migration wizard after importing payment methods from another

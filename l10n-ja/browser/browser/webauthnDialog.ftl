@@ -4,13 +4,6 @@
 
 # Variables:
 #  $retriesLeft (Number): number of tries left
-webauthn-pin-invalid-prompt =
-    { $retriesLeft ->
-        [0] PIN コードが違います！ 端末の正しい PIN コードを入力してください。
-       *[other] PIN コードが違います！ 端末の正しい PIN コードを入力してください。試行回数の残り { $retriesLeft } 回。
-    }
-# Variables:
-#  $retriesLeft (Number): number of tries left
 webauthn-pin-invalid-long-prompt =
     { $retriesLeft ->
         [one] PIN コードが正しくありません。この端末の資格情報へのアクセスが永久に失われるまでの試行回数は残り { $retriesLeft } 回です。
@@ -18,6 +11,7 @@ webauthn-pin-invalid-long-prompt =
     }
 webauthn-pin-invalid-short-prompt = PIN コードが正しくありません。再度入力してください。
 webauthn-pin-required-prompt = 端末の PIN コードを入力してください。
+webauthn-select-sign-result-unknown-account = アカウントが不明です
 # Variables:
 #  $retriesLeft (Number): number of tries left
 webauthn-uv-invalid-long-prompt =

@@ -18,6 +18,10 @@ support-addons-type = Тип
 support-addons-enabled = Увімкнено
 support-addons-version = Версія
 support-addons-id = ID
+legacy-user-stylesheets-title = Застарілі користувацькі таблиці стилів
+legacy-user-stylesheets-enabled = Активні
+legacy-user-stylesheets-stylesheet-types = Таблиці стилів
+legacy-user-stylesheets-no-stylesheets-found = Таблиці стилів не знайдено
 security-software-title = Програмне забезпечення для захисту
 security-software-type = Тип
 security-software-name = Назва
@@ -77,6 +81,7 @@ app-basics-key-mozilla = Ключ Служби визначення розташ
 app-basics-safe-mode = Безпечний режим
 app-basics-memory-size = Обсяг пам'яті (RAM)
 app-basics-disk-available = Доступний простір на диску
+app-basics-pointing-devices = Вказівні пристрої
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
@@ -183,6 +188,21 @@ media-codec-support-codec-name = Назва кодека
 media-codec-support-supported = Підтримується
 media-codec-support-unsupported = Не підтримується
 media-codec-support-error = Інформація про підтримку кодеків недоступна. Повторіть спробу після відтворення медіафайлу.
+media-codec-support-lack-of-extension = Встановити розширення
+
+## Media Content Decryption Modules (CDM)
+## See EME Spec for more explanation for following technical terms
+## https://w3c.github.io/encrypted-media/
+
+media-content-decryption-modules-title = Інформація про модулі дешифрування вмісту
+media-key-system-name = Назва ключової системи
+media-video-robustness = Надійність відео
+media-audio-robustness = Надійність аудіо
+media-cdm-capabilities = Можливості
+# Clear Lead isn't defined in the spec, which means the the first few seconds
+# are not encrypted. It allows playback to start without having to wait for
+# license response, improving video start time and user experience.
+media-cdm-clear-lead = Чистий початок
 
 ##
 
@@ -405,3 +425,10 @@ support-remote-experiments-see-about-studies = Перегляньте <a data-l1
 support-remote-features-title = Віддалені функції
 support-remote-features-name = Назва
 support-remote-features-status = Стан
+
+## Pointing devices
+
+pointing-device-mouse = Миша
+pointing-device-touchscreen = Сенсорний екран
+pointing-device-pen-digitizer = Цифрові ручки
+pointing-device-none = Немає вказівних пристроїв

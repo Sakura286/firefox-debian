@@ -279,6 +279,9 @@ quickactions-cmd-plugins = yan uygulamalar
 # Opens the print dialog
 quickactions-print2 = Sayfayı yazdır
 quickactions-cmd-print = yazdır
+# Opens the print dialog at the save to PDF option
+quickactions-savepdf = Sayfayı PDF olarak kaydet
+quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Gizli pencere aç
 quickactions-cmd-private = gizli gezinti
@@ -348,6 +351,7 @@ identity-connection-secure = Bağlantı güvenli
 identity-connection-failure = Bağlantı hatası
 identity-connection-internal = Burası güvenli bir { -brand-short-name } sayfasıdır.
 identity-connection-file = Bu sayfa bilgisayarınızda depolanıyor.
+identity-connection-associated = Bu sayfa başka bir sayfa üzerinden yüklendi.
 identity-extension-page = Bu sayfa bir uzantı üzerinden yüklendi.
 identity-active-blocked = { -brand-short-name } bu sayfanın güvenli olmayan kısımlarını engelledi.
 identity-custom-root = Bağlantı, Mozilla’nın tanımadığı bir sertifika yayıncısı tarafından doğrulandı.
@@ -486,6 +490,9 @@ enable-devtools-popup-description2 = F12 kısayolunu kullanmak için önce taray
 
 ## URL Bar
 
+# This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
+urlbar-search-mode-indicator-close =
+    .aria-label = Kapat
 # This placeholder is used when not in search mode and the user's default search
 # engine is unknown.
 urlbar-placeholder =
@@ -562,6 +569,8 @@ urlbar-result-action-search-w-engine = { $engine } ile ara
 urlbar-result-action-sponsored = Sponsorlu
 urlbar-result-action-switch-tab = Sekmeye geç
 urlbar-result-action-visit = Ziyaret et
+# Allows the user to visit a URL that was previously copied to the clipboard.
+urlbar-result-action-visit-from-clipboard = Panodan ziyaret et
 # Directs a user to press the Tab key to perform a search with the specified
 # engine.
 # Variables
@@ -614,6 +623,11 @@ urlbar-group-search-suggestions =
 # A label shown above Quick Actions in the urlbar results.
 urlbar-group-quickactions =
     .label = Hızlı Eylemler
+# A label shown above the recent searches group in the urlbar results.
+# Variables
+#  $engine (String): the name of the search engine used to search.
+urlbar-group-recent-searches =
+    .label = Son Aramalar
 
 ## Reader View toolbar buttons
 
@@ -909,6 +923,24 @@ unified-extensions-button-permissions-needed =
 unified-extensions-button-quarantined =
     .label = Uzantılar
     .tooltiptext = Bazı uzantılara izin verilmiyor
+
+## Private browsing reset button
+
+reset-pbm-toolbar-button =
+    .label = Gizli oturumu sonlandır
+    .tooltiptext = Gizli oturumu sonlandır
+reset-pbm-panel-heading = Gizli oturum sonlandırılsın mı?
+reset-pbm-panel-description = Tüm özel sekmeleri kapat ve geçmişi, çerezleri ve tüm site verilerini sil.
+reset-pbm-panel-always-ask-checkbox =
+    .label = Her zaman sor
+    .accesskey = H
+reset-pbm-panel-cancel-button =
+    .label = Vazgeç
+    .accesskey = V
+reset-pbm-panel-confirm-button =
+    .label = Oturum verilerini sil
+    .accesskey = O
+reset-pbm-panel-complete = Gizli oturum verileri silindi
 
 ## Autorefresh blocker
 

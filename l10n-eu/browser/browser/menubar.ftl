@@ -9,6 +9,12 @@
 # NOTE: For Engineers, please don't re-use these strings outside of the menubar.
 
 
+# NOTE: For English locales, strings in this file should be in APA-style Title Case.
+# See https://apastyle.apa.org/style-grammar-guidelines/capitalization/title-case
+#
+# NOTE: For Engineers, please don't reuse these strings outside of the menubar.
+
+
 ## Application Menu (macOS only)
 
 menu-application-preferences =
@@ -219,6 +225,9 @@ menu-history-undo-menu =
     .label = Itxitako azken fitxak
 menu-history-undo-window-menu =
     .label = Itxitako azken leihoak
+# "Search" is a verb, as in "Search in History"
+menu-history-search =
+    .label = Bilatu historia
 
 ## Bookmarks Menu
 
@@ -327,6 +336,9 @@ menu-help-enter-troubleshoot-mode2 =
 menu-help-exit-troubleshoot-mode =
     .label = Desaktibatu arazoak konpontzeko modua
     .accesskey = s
+menu-help-switch-device =
+    .label = Gailu berri batera aldatzea
+    .accesskey = d
 # Label of the Help menu item. Either this or
 # menu-help-notdeceptive is shown.
 menu-help-report-deceptive-site =
@@ -335,3 +347,5 @@ menu-help-report-deceptive-site =
 menu-help-not-deceptive =
     .label = Hau ez da gune iruzurtia…
     .accesskey = i
+menu-report-broken-site =
+    .label = Eman hondatutako gunearen berri

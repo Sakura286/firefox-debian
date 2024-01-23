@@ -24,6 +24,7 @@ about-webrtc-aec-logging-off-state-label = AEC-protokolowanje startować
 about-webrtc-aec-logging-on-state-label = AEC-protokolowanje zastajić
 about-webrtc-aec-logging-on-state-msg = AEC-protokolowanje aktiwne (rěčće por mjeńšin ze zawołarjom a zastajće potom natočenje)
 about-webrtc-aec-logging-toggled-on-state-msg = AEC-protokolowanje aktiwne (rěčće por mjeńšin ze zawołarjom a zastajće potom natočenje)
+about-webrtc-aec-logging-unavailable-sandbox = Wokolinowa wariabla MOZ_DISABLE_CONTENT_SANDBOX=1 je za eksport protokolow AEC trěbna. Stajće tutu wariablu jenož, jeli móžne rizika rozumiće.
 # Variables:
 #  $path (String) - The path to which the aec log file is saved.
 about-webrtc-aec-logging-toggled-off-state-msg = Móžeće natočene protokolowe dataje namakać w: { $path }
@@ -97,7 +98,11 @@ about-webrtc-save-page-label = Stronu składować
 about-webrtc-debug-mode-msg-label = Modus pytanja zmylkow
 about-webrtc-debug-mode-off-state-label = Modus pytanja zmylkow startować
 about-webrtc-debug-mode-on-state-label = Modus pytanja zmylkow zastajić
+about-webrtc-enable-logging-label = Protokolowe přednastajenje WebRTC zmóžnić
 about-webrtc-stats-heading = Posedźenska statistika
+about-webrtc-peerconnections-section-heading = Statistika RTCPeerConnection
+about-webrtc-peerconnections-section-show-msg = Statistiku RTCPeerConnection pokazać
+about-webrtc-peerconnections-section-hide-msg = Statistiku RTCPeerConnection schować
 about-webrtc-stats-clear = Historiju wuprózdnić
 about-webrtc-log-heading = Zwiskowy protokol
 about-webrtc-log-clear = Protokol zhašeć
@@ -192,6 +197,17 @@ about-webrtc-configuration-element-provided = Podaty
 about-webrtc-configuration-element-not-provided = NJepodaty
 # The options set by the user in about:config that could impact a WebRTC call
 about-webrtc-custom-webrtc-configuration-heading = WebRTC-nastajenja wužiwarja
+# The options set by the user in about:config that could impact a WebRTC call
+about-webrtc-user-modified-configuration-heading = Wot wužiwarja změnjena WebRTC-konfiguracija
+
+## These are displayed on the button that shows or hides the
+## user modified configuration disclosure
+
+about-webrtc-user-modified-configuration-show-msg = Wot wužiwarja změnjenu konfiguraciju pokazać
+about-webrtc-user-modified-configuration-hide-msg = Wot wužiwarja změnjenu konfiguraciju schować
+
+##
+
 # Section header for estimated bandwidths of WebRTC media flows
 about-webrtc-bandwidth-stats-heading = Trochowana šěrokosć pasma
 # The ID of the MediaStreamTrack
@@ -222,12 +238,11 @@ about-webrtc-save-page-msg = strona je so składowała do: { $path }
 about-webrtc-debug-mode-off-state-msg = slědowanski protokol da so namakać na: { $path }
 about-webrtc-debug-mode-on-state-msg = modus pytanja zmylkow je aktiwny, slědowanski protokol je na: { $path }
 about-webrtc-aec-logging-off-state-msg = móžeće natočene protokolowe dataje namakać w: { $path }
+# This path is used for saving the about:webrtc page so it can be attached to
+# bug reports.
+# Variables:
+#  $path (String) - The path to which the file is saved.
 about-webrtc-save-page-complete-msg = Strona je so składowała do: { $path }
-about-webrtc-debug-mode-toggled-off-state-msg = Slědowanski protokol da so namakać na: { $path }
-about-webrtc-debug-mode-toggled-on-state-msg = Modus pytanja zmylkow je aktiwny, slědowanski protokol je na: { $path }
-
-##
-
 # This is the total number of frames encoded or decoded over an RTP stream.
 # Variables:
 #  $frames (Number) - The number of frames encoded or decoded.

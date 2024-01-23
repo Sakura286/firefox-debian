@@ -279,6 +279,9 @@ quickactions-cmd-plugins = ynstekkers
 # Opens the print dialog
 quickactions-print2 = Side ôfdrukke
 quickactions-cmd-print = ôfdrukke
+# Opens the print dialog at the save to PDF option
+quickactions-savepdf = Side bewarje as PDF
+quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Priveefinster iepenje
 quickactions-cmd-private = priveenavigaasje
@@ -348,6 +351,7 @@ identity-connection-secure = Ferbining befeilige
 identity-connection-failure = Ferbiningsflater
 identity-connection-internal = Dit is in befeilige { -brand-short-name }-side.
 identity-connection-file = Dizze side is op jo kompjûter bewarre.
+identity-connection-associated = Dizze side is laden fan in oare side út.
 identity-extension-page = Dizze side is laden fan in útwreiding út.
 identity-active-blocked = { -brand-short-name } hat ûnderdielen fan dizze side dy’t net befeilige binne blokkearre.
 identity-custom-root = Ferbining ferifiearre troch in sertifikaatútjouwer dy’t net troch Mozilla werkend wurdt.
@@ -487,6 +491,9 @@ enable-devtools-popup-description2 = Iepenje earst DevTools yn it menu Ekstra om
 
 ## URL Bar
 
+# This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
+urlbar-search-mode-indicator-close =
+    .aria-label = Slute
 # This placeholder is used when not in search mode and the user's default search
 # engine is unknown.
 urlbar-placeholder =
@@ -563,6 +570,8 @@ urlbar-result-action-search-w-engine = Sykje mei { $engine }
 urlbar-result-action-sponsored = Sponsore
 urlbar-result-action-switch-tab = Wikselje nei ljepblêd
 urlbar-result-action-visit = Besykje
+# Allows the user to visit a URL that was previously copied to the clipboard.
+urlbar-result-action-visit-from-clipboard = Besykje fan klamboerd ôf
 # Directs a user to press the Tab key to perform a search with the specified
 # engine.
 # Variables
@@ -615,6 +624,11 @@ urlbar-group-search-suggestions =
 # A label shown above Quick Actions in the urlbar results.
 urlbar-group-quickactions =
     .label = Flugge aksjes
+# A label shown above the recent searches group in the urlbar results.
+# Variables
+#  $engine (String): the name of the search engine used to search.
+urlbar-group-recent-searches =
+    .label = Resinte sykopdrachten
 
 ## Reader View toolbar buttons
 
@@ -912,6 +926,24 @@ unified-extensions-button-quarantined =
     .tooltiptext =
         Utwreidingen
         Guon útwreidingen binne net tastien
+
+## Private browsing reset button
+
+reset-pbm-toolbar-button =
+    .label = Priveesesje beëinigje
+    .tooltiptext = Priveesesje beëinigje
+reset-pbm-panel-heading = Jo priveesesje beëinigje?
+reset-pbm-panel-description = Alle priveeljepblêden slute en skiednis, cookies en alle oare websitegegevens fuortsmite.
+reset-pbm-panel-always-ask-checkbox =
+    .label = My altyd freegje
+    .accesskey = M
+reset-pbm-panel-cancel-button =
+    .label = Annulearje
+    .accesskey = A
+reset-pbm-panel-confirm-button =
+    .label = Sesjegegevens fuortsmite
+    .accesskey = g
+reset-pbm-panel-complete = Priveesesjegegevens fuortsmiten
 
 ## Autorefresh blocker
 

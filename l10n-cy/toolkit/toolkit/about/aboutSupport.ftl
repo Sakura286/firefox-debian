@@ -15,6 +15,10 @@ support-addons-type = Math
 support-addons-enabled = Galluogwyd
 support-addons-version = Fersiwn
 support-addons-id = ID
+legacy-user-stylesheets-title = Hen Ddalenni Arddull Defnyddiwr
+legacy-user-stylesheets-enabled = Gweithredol
+legacy-user-stylesheets-stylesheet-types = Dalenni arddull
+legacy-user-stylesheets-no-stylesheets-found = Heb ganfod dalenni arddull
 security-software-title = Meddalwedd Diogelwch
 security-software-type = Math
 security-software-name = Enw
@@ -74,6 +78,7 @@ app-basics-key-mozilla = Mozilla Location Service Key
 app-basics-safe-mode = Modd Diogel
 app-basics-memory-size = Maint Cof (RAM)
 app-basics-disk-available = Lle ar Ddisg ar Gael
+app-basics-pointing-devices = Dyfeisiau Pwyntio
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
@@ -180,6 +185,21 @@ media-codec-support-codec-name = Enw Codec
 media-codec-support-supported = Cefnogaeth
 media-codec-support-unsupported = Heb eu Cynnal
 media-codec-support-error = Nid yw manylion cymorth codec ar gael. Ceisiwch eto ar ôl chwarae ffeil cyfryngau.
+media-codec-support-lack-of-extension = Gosod estyniad
+
+## Media Content Decryption Modules (CDM)
+## See EME Spec for more explanation for following technical terms
+## https://w3c.github.io/encrypted-media/
+
+media-content-decryption-modules-title = Manylion Modiwlau Dadgryptio Cynnwys
+media-key-system-name = Enw System Allwedd
+media-video-robustness = Cadernid Fideo
+media-audio-robustness = Cadernid Sain
+media-cdm-capabilities = Galluoedd
+# Clear Lead isn't defined in the spec, which means the the first few seconds
+# are not encrypted. It allows playback to start without having to wait for
+# license response, improving video start time and user experience.
+media-cdm-clear-lead = Cychwyn Clir (Clear Lead)
 
 ##
 
@@ -417,3 +437,10 @@ support-remote-experiments-see-about-studies = Gweler <a data-l10n-name="support
 support-remote-features-title = Nodweddion Pell
 support-remote-features-name = Enw
 support-remote-features-status = Statws
+
+## Pointing devices
+
+pointing-device-mouse = Llygoden
+pointing-device-touchscreen = Sgrin Cyffwrdd
+pointing-device-pen-digitizer = Digidydd Pen
+pointing-device-none = Dim dyfeisiau pwyntio

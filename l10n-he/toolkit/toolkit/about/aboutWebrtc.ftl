@@ -8,13 +8,14 @@
 
 # The text "WebRTC" is a proper noun and should not be translated.
 about-webrtc-document-title = WebRTC Internals
-
 # "about:webrtc" is a internal browser URL and should not be
 # translated. This string is used as a title for a file save dialog box.
 about-webrtc-save-page-dialog-title = שמירת about:webrtc בשם
 
 ## These labels are for a disclosure which contains the information for closed PeerConnection sections
 
+about-webrtc-closed-peerconnection-disclosure-show-msg = הצגת PeerConnections סגורים
+about-webrtc-closed-peerconnection-disclosure-hide-msg = הסתרת PeerConnections סגורים
 
 ## AEC is an abbreviation for Acoustic Echo Cancellation.
 
@@ -22,8 +23,8 @@ about-webrtc-aec-logging-msg-label = רישום AEC
 about-webrtc-aec-logging-off-state-label = התחלת רישום AEC
 about-webrtc-aec-logging-on-state-label = עצירת רישום AEC
 about-webrtc-aec-logging-on-state-msg = רישום AEC פעיל (יש לדבר עם המתקשר לכמה דקות ואז להפסיק את ההקלטה)
-
 about-webrtc-aec-logging-toggled-on-state-msg = רישום AEC פעיל (יש לדבר עם המתקשר לכמה דקות ואז להפסיק את ההקלטה)
+about-webrtc-aec-logging-unavailable-sandbox = משתנה הסביבה MOZ_DISABLE_CONTENT_SANDBOX=1 נדרש כדי לייצא יומני AEC. יש להגדיר משתנה זה רק אם הסיכונים האפשריים מובנים לך.
 # Variables:
 #  $path (String) - The path to which the aec log file is saved.
 about-webrtc-aec-logging-toggled-off-state-msg = קובצי יומן שנלכדו זמינים במיקום: { $path }
@@ -32,14 +33,10 @@ about-webrtc-aec-logging-toggled-off-state-msg = קובצי יומן שנלכד�
 
 # The autorefresh checkbox causes a stats section to autorefresh its content when checked
 about-webrtc-auto-refresh-label = רענון אוטומטי
-
 # Determines the default state of the Auto Refresh check boxes
 about-webrtc-auto-refresh-default-label = רענון אוטומטי כברירת מחדל
-
 # A button which forces a refresh of displayed statistics
 about-webrtc-force-refresh-button = רענון
-
-
 # "PeerConnection" is a proper noun associated with the WebRTC module. "ID" is
 # an abbreviation for Identifier. This string should not normally be translated
 # and is used as a data label.
@@ -89,16 +86,15 @@ about-webrtc-type-remote = מרוחק
 # This adjective is used to label a table column. Cells in this column contain
 # the localized javascript string representation of "true" or are left blank.
 about-webrtc-nominated = Nominated
-
 # This adjective is used to label a table column. Cells in this column contain
 # the localized javascript string representation of "true" or are left blank.
 # This represents an attribute of an ICE candidate.
 about-webrtc-selected = Selected
-
 about-webrtc-save-page-label = שמירת דף
 about-webrtc-debug-mode-msg-label = מצב ניפוי שגיאות
 about-webrtc-debug-mode-off-state-label = הפעלת מצב ניפוי שגיאות
 about-webrtc-debug-mode-on-state-label = עצירת מצב ניפוי שגיאות
+about-webrtc-enable-logging-label = הפעלת ערכת רישום של WebRTC
 about-webrtc-stats-heading = סטטיסטיקת הפעלה
 about-webrtc-stats-clear = ניקוי היסטוריה
 about-webrtc-log-heading = יומן חיבור
@@ -107,7 +103,6 @@ about-webrtc-log-show-msg = הצגת יומן
     .title = click to expand this section
 about-webrtc-log-hide-msg = הסתרת יומן
     .title = click to collapse this section
-
 about-webrtc-log-section-show-msg = הצגת יומן
     .title = Click to expand this section
 about-webrtc-log-section-hide-msg = הסתרת יומן
@@ -175,7 +170,6 @@ about-webrtc-pc-configuration-hide-msg = הסתרת תצורה
 
 # The options set by the user in about:config that could impact a WebRTC call
 about-webrtc-custom-webrtc-configuration-heading = העדפות WebRTC שהוגדרו על־ידי המשתמש
-
 # Section header for estimated bandwidths of WebRTC media flows
 about-webrtc-bandwidth-stats-heading = רוחב פס משוער
 
@@ -188,19 +182,16 @@ about-webrtc-save-page-msg = הדף נשמר אל: { $path }
 about-webrtc-debug-mode-off-state-msg = יומן מעקב זמין במיקום: { $path }
 about-webrtc-debug-mode-on-state-msg = מצב ניפוי שגיאות פעיל, יומן מעקב זמין במיקום: { $path }
 about-webrtc-aec-logging-off-state-msg = קובצי יומן שנלכדו זמינים במיקום: { $path }
-
+# This path is used for saving the about:webrtc page so it can be attached to
+# bug reports.
+# Variables:
+#  $path (String) - The path to which the file is saved.
 about-webrtc-save-page-complete-msg = הדף נשמר אל: { $path }
-about-webrtc-debug-mode-toggled-off-state-msg = יומן מעקב זמין במיקום: { $path }
-about-webrtc-debug-mode-toggled-on-state-msg = מצב ניפוי שגיאות פעיל, יומן מעקב זמין במיקום: { $path }
-
-##
-
 # Jitter is the variance in the arrival time of packets.
 # See: https://w3c.github.io/webrtc-stats/#dom-rtcreceivedrtpstreamstats-jitter
 # Variables:
 #   $jitter (Number) - The jitter.
 about-webrtc-jitter-label = Jitter { $jitter }
-
 # ICE candidates arriving after the remote answer arrives are considered trickled
 # (an attribute of an ICE candidate). These are highlighted in the ICE stats
 # table with light blue background.
@@ -214,6 +205,9 @@ about-webrtc-trickle-caption-msg = מועמדים שהסתננו (הגיעו ל�
 
 about-webrtc-show-msg-sdp = הצגת SDP
 about-webrtc-hide-msg-sdp = הסתרת SDP
+
+##
+
 
 ## These are displayed on the button that shows or hides the Media Context information disclosure.
 ## The Media Context is the set of preferences and detected capabilities that informs

@@ -15,6 +15,10 @@ support-addons-type = Gjenar
 support-addons-enabled = Atîf
 support-addons-version = Version
 support-addons-id = ID
+legacy-user-stylesheets-title = Sfueis di stîl dal utent vecje maniere
+legacy-user-stylesheets-enabled = Atîf
+legacy-user-stylesheets-stylesheet-types = Sfueis di stîl
+legacy-user-stylesheets-no-stylesheets-found = Nissun sfuei di stîl cjatât
 security-software-title = Software di sigurece
 security-software-type = Gjenar
 security-software-name = Non
@@ -74,6 +78,7 @@ app-basics-key-mozilla = Clâf dal servizi Mozilla Location
 app-basics-safe-mode = Modalitât sigure
 app-basics-memory-size = Dimension memorie (RAM)
 app-basics-disk-available = Spazi su disc disponibil
+app-basics-pointing-devices = Dispositîf di pontament
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
@@ -180,6 +185,12 @@ media-codec-support-codec-name = Non codec
 media-codec-support-supported = Supuartade
 media-codec-support-unsupported = No supuartade
 media-codec-support-error = Informazions di supuart sui codecs no disponibilis. Torne prove dopo vê riprodot un file multimediâl.
+media-codec-support-lack-of-extension = Instale estension
+
+## Media Content Decryption Modules (CDM)
+## See EME Spec for more explanation for following technical terms
+## https://w3c.github.io/encrypted-media/
+
 
 ##
 
@@ -375,7 +386,7 @@ touch-warning = input tatil asincron disativât a cause di une preference no sup
 
 ## Strings representing the status of the Enterprise Policies engine.
 
-policies-inactive = Infatîf
+policies-inactive = Inatîf
 policies-active = Atîf
 policies-error = Erôr
 
@@ -397,3 +408,10 @@ support-remote-experiments-see-about-studies = Consulte <a data-l10n-name="suppo
 support-remote-features-title = Funzionalitâts di lontan
 support-remote-features-name = Non
 support-remote-features-status = Stât
+
+## Pointing devices
+
+pointing-device-mouse = Mouse
+pointing-device-touchscreen = Schermi tatil
+pointing-device-pen-digitizer = Pene digjitâl
+pointing-device-none = Nissun dispositîf di pontament

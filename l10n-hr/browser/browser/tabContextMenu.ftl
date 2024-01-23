@@ -26,7 +26,7 @@ duplicate-tabs =
 # The following string is displayed on a menuitem that will close the tabs from the start of the tabstrip to the currently targeted tab (excluding the currently targeted and any other selected tabs).
 # In left-to-right languages this should use "Left" and in right-to-left languages this should use "Right".
 close-tabs-to-the-start =
-    .label = Zatvori lijevu karticu
+    .label = Zatvori kartice na lijevo
     .accesskey = l
 # The following string is displayed on a menuitem that will close the tabs from the end of the tabstrip to the currently targeted tab (excluding the currently targeted and any other selected tabs).
 # In left-to-right languages this should use "Right" and in right-to-left languages this should use "Left".
@@ -53,6 +53,9 @@ unpin-selected-tabs =
     .accesskey = t
 bookmark-selected-tabs =
     .label = Zabilježi kartice…
+    .accesskey = b
+tab-context-bookmark-tab =
+    .label = Zabilježi karticu…
     .accesskey = b
 tab-context-open-in-new-container-tab =
     .label = Otvori u novoj kontejnerskoj kartici
@@ -103,7 +106,6 @@ tab-context-move-tabs =
            *[other] Premjesti kartice
         }
     .accesskey = m
-
 tab-context-send-tabs-to-device =
     .label =
         { $tabCount ->

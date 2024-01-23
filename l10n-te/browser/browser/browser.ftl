@@ -5,13 +5,15 @@
 
 ## The main browser window's title
 
-# These are the default window titles everywhere except macOS. The first two
-# attributes are used when the web content opened has no title:
+# These are the default window titles everywhere except macOS.
+# .data-title-default and .data-title-private are used when the web content
+# opened has no title:
 #
 # default - "Mozilla Firefox"
 # private - "Mozilla Firefox (Private Browsing)"
 #
-# The last two are for use when there *is* a content title.
+# .data-content-title-default and .data-content-title-private are for use when
+# there *is* a content title.
 # Variables:
 #  $content-title (String): the title of the web content.
 browser-main-window-window-titles =
@@ -19,13 +21,11 @@ browser-main-window-window-titles =
     .data-title-private = { -brand-full-name } అంతరంగిక విహరణ
     .data-content-title-default = { $content-title } — { -brand-full-name }
     .data-content-title-private = { $content-title } — { -brand-full-name } అంతరంగిక విహరణ
-
 # This gets set as the initial title, and is overridden as soon as we start
 # updating the titlebar based on loaded tabs or private browsing state.
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
-
 # The non-variable portion of this MUST match the translation of
 # "PRIVATE_BROWSING_SHORTCUT_TITLE" in custom.properties
 private-browsing-shortcut-text-2 = { -brand-shortcut-name } అంతరంగిక విహారణ
@@ -84,6 +84,17 @@ urlbar-search-tips-confirm-short = అర్థమైంది
 # localized equivalent.
 urlbar-tip-icon-description =
     .alt = చిట్కా:
+urlbar-result-menu-button-feedback = ప్రతిస్పందన
+    .title = మెనూని తెరువు
+urlbar-result-menu-learn-more =
+    .label = ఇంకా తెలుసుకోండి
+    .accesskey = L
+urlbar-result-menu-remove-from-history =
+    .label = చరిత్ర నుండి తొలగించు
+    .accesskey = R
+urlbar-result-menu-tip-get-help =
+    .label = సహాయం పొందండి
+    .accesskey = h
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -125,18 +136,17 @@ urlbar-midi-blocked =
     .tooltiptext = MIDI సౌలభ్యాన్ని పొందకుండా ఈ వెబ్‌సైటుని మీరు నిరోధించారు.
 urlbar-install-blocked =
     .tooltiptext = ఈ వెబ్‌సైటు పొడగింతలను స్థాపించకుండా మీరు నిరోధించి ఉన్నారు.
-
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the edit bookmark command.
 urlbar-star-edit-bookmark =
     .tooltiptext = ఈ ఇష్టాంశమును సవరించు ({ $shortcut })
-
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = ఈ పేజీను ఇష్టాంశముచేయుము ({ $shortcut })
 
 ## Page Action Context Menu
+
 
 ## Auto-hide Context Menu
 
@@ -152,10 +162,8 @@ full-screen-exit =
 # This string prompts the user to use the list of search shortcuts in
 # the Urlbar and searchbar.
 search-one-offs-with-title = ఈ సారి దీనితో వెతుకు:
-
 search-one-offs-change-settings-compact-button =
     .tooltiptext = వెతుకుడు అమరికలను మార్చుకోండి
-
 search-one-offs-context-open-new-tab =
     .label = కొత్త ట్యాబులో వెతుకు
     .accesskey = T
@@ -165,14 +173,12 @@ search-one-offs-context-set-as-default =
 search-one-offs-context-set-as-default-private =
     .label = అంతరంగిక కిటికీల కోసం అప్రమేయ శోధనయంత్రంగా అమర్చు
     .accesskey = P
-
 # Search engine one-off buttons with an @alias shortcut/keyword.
 # Variables:
 #  $engineName (String): The name of the engine.
 #  $alias (String): The @alias shortcut/keyword.
 search-one-offs-engine-with-alias =
     .tooltiptext = { $engineName } ({ $alias })
-
 # Shown when adding new engines from the address bar shortcut buttons or context
 # menu, or from the search bar shortcut buttons.
 # Variables:
@@ -207,14 +213,10 @@ search-one-offs-actions =
 ## the action.
 
 quickactions-cmd-bookmarks = ఇష్టాంశాలు
-
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = చరిత్రను తుడిచివేయి
-
 quickactions-cmd-downloads = దింపుకోళ్ళు
-
 quickactions-cmd-private = అంతరంగిక విహారణ
-
 quickactions-cmd-themes = అలంకారాలు
 
 ## Bookmark Panel
@@ -238,7 +240,6 @@ bookmark-panel-show-editor-checkbox =
     .accesskey = S
 bookmark-panel-save-button =
     .label = భద్రపరుచు
-
 # Width of the bookmark panel.
 # Should be large enough to fully display the Done and
 # Cancel/Remove Bookmark buttons.
@@ -266,7 +267,6 @@ identity-passive-loaded = ఈ పేజీలోని కొన్ని భా
 identity-active-loaded = ఈ పేజీకి రక్షణను మీరు అచేతనం చేసారు.
 identity-weak-encryption = ఈ పేజీ బలహీనమైన ఎన్‌క్రిప్షన్ వాడుతోంది.
 identity-insecure-login-forms = ఈ పేజీలో మీరు ఇచ్చే లాగిన్లు రాజీపడవచ్చు.
-
 identity-https-only-connection-upgraded = (HTTPSకి ఉన్నతీకరించబడింది)
 identity-https-only-label = HTTPS-మాత్రమే రీతి
 identity-https-only-dropdown-on =
@@ -276,11 +276,9 @@ identity-https-only-dropdown-off =
 identity-https-only-dropdown-off-temporarily =
     .label = తాత్కాలికంగా అచేతనం
 identity-https-only-info-no-upgrade = అనుసంధానాన్ని HTTP నుండి ఉన్నతించలేకున్నాం.
-
 identity-permissions-storage-access-header = క్రాస్-సైటు కుకీలు
 identity-permissions-storage-access-hint = మీరు ఈ సైటులో ఉన్నప్పుడు ఈ పార్టీలు క్రాస్-సైటు కుకీలను, సైట్ డేటాను ఉపయోగించవచ్చు.
 identity-permissions-storage-access-learn-more = ఇంకా తెలుసుకోండి
-
 identity-permissions-reload-hint = మార్పులు ప్రతిఫలించడానికి మీరు ఈ పేజీని మళ్ళీ లోడు చెయ్యాల్సిరావచ్చు.
 identity-clear-site-data =
     .label = కుకీలను, సైటు డేటాను తుడిచివేయి…
@@ -374,13 +372,16 @@ sharing-warning-disable-for-session =
 
 ## DevTools F12 popup
 
+
 ## URL Bar
 
+# This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
+urlbar-search-mode-indicator-close =
+    .aria-label = మూసివేయి
 # This placeholder is used when not in search mode and the user's default search
 # engine is unknown.
 urlbar-placeholder =
     .placeholder = వెతకండి లేదా చిరునామాను ఇవ్వండి
-
 # This placeholder is used in search mode with search engines that search the
 # entire web.
 # Variables
@@ -389,7 +390,6 @@ urlbar-placeholder =
 urlbar-placeholder-search-mode-web-2 =
     .placeholder = జాలంలో వెతకండి
     .aria-label = { $name }తో జాలంలో వెతకండి
-
 # This placeholder is used in search mode with search engines that search a
 # specific site (e.g., Amazon).
 # Variables
@@ -398,27 +398,22 @@ urlbar-placeholder-search-mode-web-2 =
 urlbar-placeholder-search-mode-other-engine =
     .placeholder = వెతుకుడు పదాలను ఇవ్వండి
     .aria-label = { $name }‌లో వెతకండి
-
 # This placeholder is used when searching bookmarks.
 urlbar-placeholder-search-mode-other-bookmarks =
     .placeholder = వెతుకుడు పదాలను ఇవ్వండి
     .aria-label = ఇష్టాంశాలలో వెతకండి
-
 # This placeholder is used when searching history.
 urlbar-placeholder-search-mode-other-history =
     .placeholder = వెతుకుడు పదాలను ఇవ్వండి
     .aria-label = చరిత్రలో వెతకండి
-
 # This placeholder is used when searching open tabs.
 urlbar-placeholder-search-mode-other-tabs =
     .placeholder = వెతుకుడు పదాలను ఇవ్వండి
     .aria-label = ట్యాబులలో వెతకండి
-
 # Variables
 #  $name (String): the name of the user's default search engine
 urlbar-placeholder-with-name =
     .placeholder = { $name }‌తో వెతకండి లేదా చిరునామాను ఇవ్వండి
-
 # Variables
 #  $component (String): the name of the component which forces remote control.
 #    Example: "DevTools", "Marionette", "RemoteAgent".
@@ -428,11 +423,9 @@ urlbar-permissions-granted =
     .tooltiptext = ఈ వెబ్‌సైటుకి మీరు అదనపు అనుమతులు ఇచ్చివున్నారు.
 urlbar-switch-to-tab =
     .value = ట్యాబుకు మారు:
-
 # Used to indicate that a selected autocomplete entry is provided by an extension.
 urlbar-extension =
     .value = పొడిగింత:
-
 urlbar-go-button =
     .tooltiptext = ప్రాంతపు పట్టీలో ఉన్న చిరునామాకి వెళ్ళండి
 urlbar-page-action-button =
@@ -473,14 +466,12 @@ urlbar-result-action-search-tabs = ట్యాబులలో వెతకం�
 # urlbar results.
 urlbar-group-firefox-suggest =
     .label = { -firefox-suggest-brand-name }
-
 # A label shown above the search suggestions group in the urlbar results. It
 # should use sentence case.
 # Variables
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = { $engine } సూచనలు
-
 # A label shown above Quick Actions in the urlbar results.
 urlbar-group-quickactions =
     .label = త్వరిత చర్యలు
@@ -506,19 +497,14 @@ reader-view-close-button =
 #  $domain (String): the domain that is full screen, e.g. "mozilla.org"
 fullscreen-warning-domain = <span data-l10n-name="domain">{ $domain }</span> ఇప్పుడు నిండు తెరలో ఉంది
 fullscreen-warning-no-domain = ఈ పత్రం ఇప్పుడు నిండు తెరలో ఉంది
-
-
 fullscreen-exit-button = నిండు తెరను వదలివెళ్ళు (Esc)
 # "esc" is lowercase on mac keyboards, but uppercase elsewhere.
 fullscreen-exit-mac-button = నిండు తెరను వదలివెళ్ళు (esc)
-
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
 # Variables
 #  $domain (String): the domain that is using pointer-lock, e.g. "mozilla.org"
 pointerlock-warning-domain = మీ పాయింటర్ <span data-l10n-name="domain">{ $domain }</span> నియంత్రణలో ఉంది. తిరిగి మీ ఆధీనం లోనికి తెచ్చుకోడానికి Esc నొక్కండి.
 pointerlock-warning-no-domain = మీ పాయింటర్ ఈ పత్రపు నియంత్రణలో ఉంది. తిరిగి మీ ఆధీనం లోనికి తెచ్చుకోడానికి Esc నొక్కండి.
-
-## Subframe crash notification
 
 ## Bookmarks panels, menus and toolbar
 
@@ -563,7 +549,6 @@ bookmarks-search =
     .label = ఇష్టాంశాలను వెతకండి
 bookmarks-tools =
     .label = ఇష్టాంశాల పనిముట్లు
-
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -605,31 +590,28 @@ toolbar-settings-button =
             [macos] అమరికలను తెరువు ({ $shortcut })
            *[other] అమరికలను తెరువు
         }
-
 toolbar-overflow-customize-button =
     .label = పనిముట్లపట్టీని మలుచుకోండి…
     .accesskey = C
-
 toolbar-button-email-link =
     .label = లింకును ఈమెయిలు చేయి
     .tooltiptext = ఈ పేజీకి లింకును ఈమెయిలు చేయి
-
+toolbar-button-logins =
+    .label = సంకేతపదాలు
+    .tooltiptext = మీరు భద్రపరచుకున్న సంకేతపదాలను చూడండి, నిర్వహించుకోండి
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
     .label = పేజీని భద్రపరచు
     .tooltiptext = ఈ పేజీని భద్రపరచు ({ $shortcut })
-
 # Variables:
 #  $shortcut (String): keyboard shortcut to open a local file
 toolbar-button-open-file =
     .label = ఫైలుని తెరువు
     .tooltiptext = ఒక ఫైలుని తెరువు ({ $shortcut })
-
 toolbar-button-synced-tabs =
     .label = సింకైన ట్యాబులు
     .tooltiptext = ఇతర పరికరాల లోని ట్యాబులను చూపించు
-
 # Variables
 # $shortcut (string) - Keyboard shortcut to open a new private browsing window
 toolbar-button-new-private-window =
@@ -649,8 +631,6 @@ eme-notifications-drm-content-playing-dismiss-accesskey = D
 panel-save-update-username = వాడుకరి పేరు
 panel-save-update-password = సంకేతపదం
 
-## Add-on removal warning
-
 ##
 
 # "More" item in macOS share menu
@@ -665,7 +645,6 @@ ui-tour-info-panel-close =
 popups-infobar-allow =
     .label = { $uriHost } కొరకు పాప్-అప్‌లను అనుమతించు
     .accesskey = p
-
 popups-infobar-block =
     .label = { $uriHost } కొరకు పాప్-అప్‌లను నిరోధించు
     .accesskey = p
@@ -687,36 +666,28 @@ popups-infobar-dont-show-message =
 
 navbar-downloads =
     .label = దింపుకోళ్ళు
-
 navbar-overflow =
     .tooltiptext = మరిన్ని పనిముట్లు…
-
 # Variables:
 #   $shortcut (String): keyboard shortcut to print the page
 navbar-print =
     .label = ముద్రించు
     .tooltiptext = ఈ పేజీని ముద్రించు… ({ $shortcut })
-
 navbar-home =
     .label = ముంగిలి
     .tooltiptext = { -brand-short-name } ముంగిలి పేజీ
-
 navbar-library =
     .label = లైబ్రరీ
     .tooltiptext = చరిత్ర, భద్రపరచిన ఇష్టాంశాలు, ఇంకా మరెన్నో చూడండి
-
 navbar-search =
     .title = వెతకడం
-
 # Name for the tabs toolbar as spoken by screen readers. The word
 # "toolbar" is appended automatically and should not be included in
 # in the string
 tabs-toolbar =
     .aria-label = విహారిణి ట్యాబులు
-
 tabs-toolbar-new-tab =
     .label = కొత్త ట్యాబు
-
 tabs-toolbar-list-all-tabs =
     .label = అన్ని ట్యాబుల జాబితా చూపించు
     .tooltiptext = అన్ని ట్యాబుల జాబితా చూపించు
@@ -731,7 +702,6 @@ data-reporting-notification-message = { -brand-short-name } స్వయంచ�
 data-reporting-notification-button =
     .label = మీరు ఏమి పంచుకోవాలో ఎంచుకోండి
     .accesskey = C
-
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = అంతరంగిక విహారణ
 
@@ -745,19 +715,19 @@ private-browsing-indicator-label = అంతరంగిక విహారణ
 ## Unified extensions button when some extensions are quarantined.
 ## Note that the new line is intentionally part of the tooltip.
 
+
+## Private browsing reset button
+
+
 ## Autorefresh blocker
 
 refresh-blocked-refresh-label = ఈ పేజీ స్వయంచాలకంగా తిరిగిలోడవ్వుటను { -brand-short-name } నిరోధిస్తోంది.
 refresh-blocked-redirect-label = ఈ పేజీ స్వయంచాలకంగా వేరొక పేజీకు మళ్ళుట నుండి { -brand-short-name } నిరోధిస్తోంది.
-
 refresh-blocked-allow =
     .label = అనుమతించు
     .accesskey = A
 
 ## Firefox Relay integration
-
-
-## Popup Notification
 
 
 ## Add-on Pop-up Notifications
@@ -786,7 +756,6 @@ popup-warning-button =
             [windows] O
            *[other] P
         }
-
 # Variables:
 #   $popupURI (String): the URI for the pop-up window
 popup-show-popup-menuitem =

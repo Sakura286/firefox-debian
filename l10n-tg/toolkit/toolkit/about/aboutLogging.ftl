@@ -40,13 +40,21 @@ about-logging-preset-networking-websocket-label = Бастагоҳҳои инт�
 about-logging-preset-networking-websocket-description = Модулҳои сабти рӯйдодҳо барои ташхиси масъалаҳои «WebSocket»
 about-logging-preset-networking-http3-label = HTTP/3
 about-logging-preset-networking-http3-description = Модулҳои сабти рӯйдодҳо барои ташхиси масъалаҳои «HTTP/3» ва «QUIC»
+about-logging-preset-networking-http3-upload-speed-label = Суръати боркунии «HTTP/3»
+about-logging-preset-networking-http3-upload-speed-description = Модулҳои сабти рӯйдодҳо барои ташхиси масъалаҳои суръати боркунии «HTTP/3»
 about-logging-preset-media-playback-label = Пахши расона
 about-logging-preset-media-playback-description = Модулҳои сабти рӯйдодҳо барои ташхиси масъалаҳои пахши расона (масъалаҳо ба ғайр аз конфронсҳои видеоӣ)
 about-logging-preset-webrtc-label = WebRTC
 about-logging-preset-webrtc-description = Модулҳои сабти рӯйдодҳо барои ташхиси дархостҳои «WebRTC»
+about-logging-preset-webgpu-label = WebGPU
+about-logging-preset-webgpu-description = Модулҳои сабти рӯйдодҳо барои ташхиси масъалаҳои «WebGPU»
+about-logging-preset-gfx-label = Графика
+about-logging-preset-gfx-description = Модулҳои сабти рӯйдодҳо барои ташхиси масъалаҳои графикӣ
+# This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
+about-logging-preset-windows-label = Windows
+about-logging-preset-windows-description = Модулҳои сабти рӯйдодҳо барои ташхиси мушкилиҳои махсус дар «Microsoft Windows»
 about-logging-preset-custom-label = Фармоишӣ
 about-logging-preset-custom-description = Модулҳои сабти рӯйдодҳои интихобшуда ба таври дастӣ
-
 # Error handling
 about-logging-error = Хато:
 
@@ -60,5 +68,4 @@ about-logging-unknown-profiler-preset = Танзими пешфарз барои
 about-logging-unknown-option = Имкони about:logging барои «{ $k }» номаълум аст
 about-logging-configuration-url-ignored = Нишонии URL-и танзимот рад карда шуд
 about-logging-file-and-profiler-override = Дар як вақт ба таври маҷбурӣ баровардани сабт ба файл ва аз нав танзим кардани имконоти профилсоз ғайриимкон аст
-
 about-logging-configured-via-url = Имкон тавассути нишонии URL танзим шуд

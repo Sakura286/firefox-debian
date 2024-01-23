@@ -7,8 +7,15 @@
 
 confirmation-hint-breakage-report-sent = Απεστάλη αναφορά. Ευχαριστούμε!
 confirmation-hint-login-removed = Η σύνδεση αφαιρέθηκε!
+confirmation-hint-password-removed = Ο κωδικός πρόσβασης αφαιρέθηκε!
 confirmation-hint-page-bookmarked = Αποθηκεύτηκε στους σελιδοδείκτες
 confirmation-hint-password-saved = Ο κωδικός πρόσβασης αποθηκεύτηκε!
+confirmation-hint-password-created = Ο κωδικός πρόσβασης αποθηκεύτηκε
+confirmation-hint-password-updated = Ο κωδικός πρόσβασης ενημερώθηκε
+confirmation-hint-address-created = Η διεύθυνση αποθηκεύτηκε
+confirmation-hint-address-updated = Η διεύθυνση ενημερώθηκε
+confirmation-hint-credit-card-created = Η κάρτα αποθηκεύτηκε
+confirmation-hint-credit-card-updated = Η κάρτα ενημερώθηκε
 confirmation-hint-pin-tab = Καρφιτσώθηκε!
 confirmation-hint-pin-tab-description = Κάντε δεξί κλικ στην καρτέλα για ξεκαρφίτσωμα.
 confirmation-hint-send-to-device = Απεστάλη!

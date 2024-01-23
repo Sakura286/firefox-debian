@@ -151,12 +151,19 @@ addon-sitepermission-host = { $host } үшін сайт рұқсаттары
 
 extensions-warning-safe-mode = Барлық кеңейтулер қауіпсіз режимімен сөндірілген.
 extensions-warning-check-compatibility = Кеңейтулер үйлесімдігін тексеруді сөндіру. Сізде үйлесімсіз кеңейтулер бар болуы мүмкін.
+extensions-warning-safe-mode2 =
+    .message = Барлық кеңейтулер қауіпсіз режимімен сөндірілген.
+extensions-warning-check-compatibility2 =
+    .message = Кеңейтулер үйлесімдігін тексеруді сөндіру. Сізде үйлесімсіз кеңейтулер бар болуы мүмкін.
 extensions-warning-check-compatibility-button = Іске қосу
     .title = Кеңейтулер үйлесімдігін тексеруді іске қосу
 extensions-warning-update-security = Кеңейтулер жаңартуларын қауісіздікке тексеру сөндірулі. Жаңартулармен қор болуыңыз мүмкін.
+extensions-warning-update-security2 =
+    .message = Кеңейтулер жаңартуларын қауісіздікке тексеру сөндірулі. Жаңартулармен қор болуыңыз мүмкін.
 extensions-warning-update-security-button = Іске қосу
     .title = Кеңейтулер жаңартуларын қауісіздікке тексеруді іске қосу
-extensions-warning-imported-addons = { -brand-short-name } ішіне импортталған кеңейтулер орнатуын аяқтаңыз.
+extensions-warning-imported-addons2 =
+    .message = { -brand-short-name } ішіне импортталған кеңейтулер орнатуын аяқтаңыз.
 extensions-warning-imported-addons-button = Кеңейтулерді орнату
 
 ## Strings connected to add-on updates
@@ -222,6 +229,11 @@ shortcuts-duplicate = Жарлықты қосарлау
 # Variables:
 #   $shortcut (string) - Shortcut string for the add-on
 shortcuts-duplicate-warning-message = { $shortcut } бірден көп жерде жарлық ретінде қолданылуда. Қосарланған жарлықтар күтпеген мінез-құлығына әкеп соғуы мүмкін.
+# String displayed when a keyboard shortcut is already assigned to more than one add-on
+# Variables:
+#   $shortcut (string) - Shortcut string for the add-on
+shortcuts-duplicate-warning-message2 =
+    .message = { $shortcut } бірден көп жерде жарлық ретінде қолданылуда. Қосарланған жарлықтар күтпеген мінез-құлығына әкеп соғуы мүмкін.
 # String displayed when a keyboard shortcut is already used by another add-on
 # Variables:
 #   $addon (string) - Name of the add-on
@@ -251,6 +263,11 @@ discopane-intro =
 discopane-notice-recommendations =
     Бұл ұсыныстардың кейбіреулері жекеленген. Олар сіз басқа орнатқан кеңейтулер,
     профиль баптаулары және қолданылу статистикасына негізделген.
+# Notice to make user aware that the recommendations are personalized.
+discopane-notice-recommendations2 =
+    .message =
+        Бұл ұсыныстардың кейбіреулері жекеленген. Олар сіз басқа орнатқан кеңейтулер,
+        профиль баптаулары және қолданылу статистикасына негізделген.
 discopane-notice-learn-more = Көбірек білу
 privacy-policy = Жекелік саясаты
 # Refers to the author of an add-on, shown below the name of the add-on.
@@ -314,6 +331,9 @@ addon-detail-homepage-label = Үй парағы
 addon-detail-rating-label = Рейтингі
 # Message for add-ons with a staged pending update.
 install-postponed-message = Бұл кеңейту { -brand-short-name } қайта іске қосылған кезде жаңартылады.
+# Message for add-ons with a staged pending update.
+install-postponed-message2 =
+    .message = Бұл кеңейту { -brand-short-name } қайта іске қосылған кезде жаңартылады.
 install-postponed-button = Қазір жаңарту
 # The average rating that the add-on has received.
 # Variables:
@@ -337,6 +357,10 @@ addon-detail-reviews-link =
 # Variables:
 #   $addon (string) - Name of the add-on
 pending-uninstall-description = <span data-l10n-name="addon-name">{ $addon }</span> өшірілді.
+# Variables:
+#   $addon (string) - Name of the add-on
+pending-uninstall-description2 =
+    .message = { $addon } өшірілді.
 pending-uninstall-undo-button = Болдырмау
 addon-detail-updates-label = Автожаңартуларды рұқсат ету
 addon-detail-updates-radio-default = Бастапқы
@@ -433,13 +457,36 @@ addon-page-options-button =
 # Variables:
 #   $version (string) - Application version.
 details-notification-incompatible = { $name } үйлеспейді, осы { -brand-short-name } { $version } нұсқасымен.
+# Variables:
+#   $version (string) - Application version.
+details-notification-incompatible2 =
+    .message = { $name } үйлеспейді, осы { -brand-short-name } { $version } нұсқасымен.
 details-notification-incompatible-link = Көбірек ақпарат
 details-notification-unsigned-and-disabled = { $name } { -brand-short-name } ішінде қолданылу үшін растау мүмкін емес, сондықтан ол сөндірілді.
+details-notification-unsigned-and-disabled2 =
+    .message = { $name } { -brand-short-name } ішінде қолданылу үшін растау мүмкін емес, сондықтан ол сөндірілді.
 details-notification-unsigned-and-disabled-link = Көбірек ақпарат
 details-notification-unsigned = { $name } { -brand-short-name } ішінде қолданылу үшін растау мүмкін емес. Абайлап жалғастырыңыз.
+details-notification-unsigned2 =
+    .message = { $name } { -brand-short-name } ішінде қолданылу үшін растау мүмкін емес. Абайлап жалғастырыңыз.
 details-notification-unsigned-link = Көбірек ақпарат
 details-notification-blocked = { $name } қауіпсіздік не тұрақтылық мәселелер салдарынан сөндірілген.
+details-notification-blocked2 =
+    .message = { $name } қауіпсіздік не тұрақтылық мәселелер салдарынан сөндірілген.
 details-notification-blocked-link = Көбірек ақпарат
 details-notification-softblocked = { $name } қауіпсіздік не тұрақтылықпен мәселелер туғызатыны белгілі.
+details-notification-softblocked2 =
+    .message = { $name } қауіпсіздік не тұрақтылықпен мәселелер туғызатыны белгілі.
 details-notification-softblocked-link = Көбірек ақпарат
 details-notification-gmp-pending = { $name } жақында орнатылады.
+details-notification-gmp-pending2 =
+    .message = { $name } жақында орнатылады.
+
+## Gecko Media Plugins (GMPs)
+
+plugins-gmp-license-info = Лицензиялық ақпарат
+plugins-gmp-privacy-info = Жекелік ақпараты
+plugins-openh264-name = OpenH264 видео кодекті Cisco Systems, Inc қамтамасыз етеді.
+plugins-openh264-description = Mozilla бұл плагинді WebRTC сипаттамасына сәйкес болу үшін және H.264 видео кодегін талап ететін құрылғылармен WebRTC қоңырауларын іске қосу үшін автоматты түрде орнатты. Кодектің бастапқы кодтарын қарау және іске асырылуы туралы көбірек білу үшін http://www.openh264.org/ сайтын шолыңыз.
+plugins-widevine-name = Widevine Content Decryption Module ұсынған Google Inc.
+plugins-widevine-description = Бұл плагин шифрленген медианы ойнатуды Encrypted Media Extensions сипаттамасына сай мүмкін етеді. Шифрленген медиа әдетте сайттармен премиум-мазмұнын көшіруге жол бермеу үшін қолданылады. Encrypted Media Extensions туралы көбірек білу үшін, https://www.w3.org/TR/encrypted-media/ шолыңыз.

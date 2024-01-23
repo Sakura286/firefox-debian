@@ -20,6 +20,19 @@ toolbar-context-menu-bookmark-selected-tabs =
 toolbar-context-menu-select-all-tabs =
     .label = Diuzañ an holl ivinelloù
     .accesskey = h
+# Variables
+#   $tabCount (number) - Number of tabs
+toolbar-context-menu-reopen-closed-tabs =
+    .label =
+        { $tabCount ->
+            [1] Addigeriñ an ivinell serret
+            [one] Addigeriñ an ivinelloù serret
+            [two] Addigeriñ an ivinelloù serret
+            [few] Addigeriñ an ivinelloù serret
+            [many] Addigeriñ an ivinelloù serret
+           *[other] Addigeriñ an ivinelloù serret
+        }
+    .accesskey = o
 toolbar-context-menu-manage-extension =
     .label = Merañ an askouezh
     .accesskey = M
@@ -38,12 +51,23 @@ toolbar-context-menu-report-extension =
 toolbar-context-menu-pin-to-overflow-menu =
     .label = Spilhennañ d'al lañser dic'hlann
     .accesskey = S
+toolbar-context-menu-auto-hide-downloads-button-2 =
+    .label = Kuzhat ar bouton pa vez goullo
+    .accesskey = K
 toolbar-context-menu-remove-from-toolbar =
     .label = Lemel diouzh ar varrenn ostilhoù
     .accesskey = o
 toolbar-context-menu-view-customize-toolbar =
     .label = Personelaat…
     .accesskey = P
+toolbar-context-menu-view-customize-toolbar-2 =
+    .label = Personelaat ar varrenn ostilhoù…
+    .accesskey = P
+# This is only ever shown when toolbar-context-menu-pin-to-overflow-menu
+# is hidden, so they can share access keys.
+toolbar-context-menu-pin-to-toolbar =
+    .label = Spilhennañ d'ar varrenn-ostilhoù
+    .accesskey = S
 toolbar-context-menu-bookmarks-toolbar-always-show-2 =
     .label = Diskouez atav
     .accesskey = a

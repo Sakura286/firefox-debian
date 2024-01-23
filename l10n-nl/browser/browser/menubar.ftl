@@ -9,6 +9,12 @@
 # NOTE: For Engineers, please don't re-use these strings outside of the menubar.
 
 
+# NOTE: For English locales, strings in this file should be in APA-style Title Case.
+# See https://apastyle.apa.org/style-grammar-guidelines/capitalization/title-case
+#
+# NOTE: For Engineers, please don't reuse these strings outside of the menubar.
+
+
 ## Application Menu (macOS only)
 
 menu-application-preferences =
@@ -38,11 +44,9 @@ menu-quit =
             [windows] A
            *[other] A
         }
-
 # This menu-quit-mac string is only used on macOS.
 menu-quit-mac =
     .label = { -brand-shorter-name } afsluiten
-
 menu-about =
     .label = Over { -brand-shorter-name }
     .accesskey = O
@@ -222,6 +226,9 @@ menu-history-undo-menu =
     .label = Onlangs gesloten tabbladen
 menu-history-undo-window-menu =
     .label = Onlangs gesloten vensters
+# "Search" is a verb, as in "Search in History"
+menu-history-search =
+    .label = Geschiedenis doorzoeken
 
 ## Bookmarks Menu
 
@@ -341,3 +348,5 @@ menu-help-report-deceptive-site =
 menu-help-not-deceptive =
     .label = Dit is geen misleidende website…
     .accesskey = m
+menu-report-broken-site =
+    .label = Niet-werkende website melden

@@ -279,6 +279,9 @@ quickactions-cmd-plugins = tykače
 # Opens the print dialog
 quickactions-print2 = Stronu ćišćeć
 quickactions-cmd-print = ćišćeć
+# Opens the print dialog at the save to PDF option
+quickactions-savepdf = Stronu jako PDF składować
+quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Priwatne wokno wočinić
 quickactions-cmd-private = priwatny modus
@@ -350,6 +353,7 @@ identity-connection-secure = Zwisk wěsty
 identity-connection-failure = Zwiskowy zmylk
 identity-connection-internal = To je wěsta strona { -brand-short-name }.
 identity-connection-file = Tuta strona je so na wašim ličaku składowała.
+identity-connection-associated = Tuta strona je so z druheje strony začitała.
 identity-extension-page = Tuta strona je so z rozšěrjenja začitała.
 identity-active-blocked = { -brand-short-name } je dźěle tuteje strony zablokował, kotrež wěste njejsu.
 identity-custom-root = Zwisk je so přez certifikatoweho wudawarja přepruwował, kotryž wot Mozilla připóznaty njeje.
@@ -495,6 +499,9 @@ enable-devtools-popup-description2 = Zo byšće tastu F12 wužiwał, wočińće 
 
 ## URL Bar
 
+# This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
+urlbar-search-mode-indicator-close =
+    .aria-label = Začinić
 # This placeholder is used when not in search mode and the user's default search
 # engine is unknown.
 urlbar-placeholder =
@@ -568,9 +575,11 @@ urlbar-result-action-search-in-private = W priwatnym woknje pytać
 # Variables
 #  $engine (String): the name of a search engine
 urlbar-result-action-search-w-engine = Z { $engine } pytać
-urlbar-result-action-sponsored = Sponsorowany
+urlbar-result-action-sponsored = Sponserowany
 urlbar-result-action-switch-tab = K rajtarkej přeńć
 urlbar-result-action-visit = Wopytać
+# Allows the user to visit a URL that was previously copied to the clipboard.
+urlbar-result-action-visit-from-clipboard = Z mjezyskłada wopytać
 # Directs a user to press the Tab key to perform a search with the specified
 # engine.
 # Variables
@@ -623,6 +632,11 @@ urlbar-group-search-suggestions =
 # A label shown above Quick Actions in the urlbar results.
 urlbar-group-quickactions =
     .label = Spěšne akcije
+# A label shown above the recent searches group in the urlbar results.
+# Variables
+#  $engine (String): the name of the search engine used to search.
+urlbar-group-recent-searches =
+    .label = Najnowše pytanja
 
 ## Reader View toolbar buttons
 
@@ -920,6 +934,24 @@ unified-extensions-button-quarantined =
     .tooltiptext =
         Rozšěrjenja
         Někotre rozšěrjenja dowolene njejsu
+
+## Private browsing reset button
+
+reset-pbm-toolbar-button =
+    .label = Priwatne posedźenje skónčić
+    .tooltiptext = Priwatne posedźenje skónčić
+reset-pbm-panel-heading = Waše priwatne posedźenje skónčić?
+reset-pbm-panel-description = Začińće wšě priwatne rajtarki a zhašejće historiju, placki a wšě druhe sydłowe daty.
+reset-pbm-panel-always-ask-checkbox =
+    .label = Přeco so prašeć
+    .accesskey = P
+reset-pbm-panel-cancel-button =
+    .label = Přetorhnyć
+    .accesskey = t
+reset-pbm-panel-confirm-button =
+    .label = Posedźenske daty zhašeć
+    .accesskey = d
+reset-pbm-panel-complete = Priwatne posedźenske daty su so zhašeli
 
 ## Autorefresh blocker
 

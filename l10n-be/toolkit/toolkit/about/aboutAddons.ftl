@@ -156,12 +156,19 @@ addon-sitepermission-host = Дазволы сайта для { $host }
 
 extensions-warning-safe-mode = Усе дадаткі адключаны бяспечным рэжымам.
 extensions-warning-check-compatibility = Праверка сумяшчальнасці дадаткаў адключана. Вы можаце мець несумяшчальныя дадаткі.
+extensions-warning-safe-mode2 =
+    .message = Усе дадаткі адключаны бяспечным рэжымам.
+extensions-warning-check-compatibility2 =
+    .message = Праверка сумяшчальнасці дадаткаў адключана. Вы можаце мець несумяшчальныя дадаткі.
 extensions-warning-check-compatibility-button = Уключыць
     .title = Уключыць праверку сумяшчальнасці дадаткаў
 extensions-warning-update-security = Праверка бяспечнасці дадаткаў адключана. Вы можаце быць падведзены пад рызыку абнаўленнямі.
+extensions-warning-update-security2 =
+    .message = Праверка бяспечнасці дадаткаў адключана. Вы можаце быць падведзены пад рызыку абнаўленнямі.
 extensions-warning-update-security-button = Уключыць
     .title = Уключыць праверку бяспечнасці абнаўленняў дадаткаў
-extensions-warning-imported-addons = Калі ласка, завяршыце ўсталяванне пашырэнняў, якія былі імпартаваны ў { -brand-short-name }.
+extensions-warning-imported-addons2 =
+    .message = Калі ласка, завяршыце ўсталяванне пашырэнняў, якія былі імпартаваны ў { -brand-short-name }.
 extensions-warning-imported-addons-button = Усталяваць пашырэнні
 
 ## Strings connected to add-on updates
@@ -227,6 +234,11 @@ shortcuts-duplicate = Дублікат спалучэння клавіш
 # Variables:
 #   $shortcut (string) - Shortcut string for the add-on
 shortcuts-duplicate-warning-message = { $shortcut } выкарыстоўваецца як спалучэнне клавіш больш чым у адным выпадку. Дубліраваныя спалучэнні могуць выклікаць нечаканыя паводзіны.
+# String displayed when a keyboard shortcut is already assigned to more than one add-on
+# Variables:
+#   $shortcut (string) - Shortcut string for the add-on
+shortcuts-duplicate-warning-message2 =
+    .message = { $shortcut } выкарыстоўваецца як спалучэнне клавіш больш чым у адным выпадку. Дубліраваныя спалучэнні могуць выклікаць нечаканыя паводзіны.
 # String displayed when a keyboard shortcut is already used by another add-on
 # Variables:
 #   $addon (string) - Name of the add-on
@@ -258,6 +270,11 @@ discopane-intro =
 discopane-notice-recommendations =
     Некаторыя з гэтых рэкамендацый персаніфікаваныя. Яны заснаваны на іншых
     пашырэннях, якія вы ўсталявалі, перавагах профілю і статыстыцы выкарыстання.
+# Notice to make user aware that the recommendations are personalized.
+discopane-notice-recommendations2 =
+    .message =
+        Некаторыя з гэтых рэкамендацый персаніфікаваныя. Яны заснаваны на іншых
+        пашырэннях, якія вы ўсталявалі, перавагах профілю і статыстыцы выкарыстання.
 discopane-notice-learn-more = Даведацца больш
 privacy-policy = Палітыка прыватнасці
 # Refers to the author of an add-on, shown below the name of the add-on.
@@ -321,6 +338,9 @@ addon-detail-homepage-label = Хатняя старонка
 addon-detail-rating-label = Ацэнка
 # Message for add-ons with a staged pending update.
 install-postponed-message = Гэта пашырэнне будзе абноўлена пасля перазапуску { -brand-short-name }.
+# Message for add-ons with a staged pending update.
+install-postponed-message2 =
+    .message = Гэта пашырэнне будзе абноўлена пасля перазапуску { -brand-short-name }.
 install-postponed-button = Абнавіць зараз
 # The average rating that the add-on has received.
 # Variables:
@@ -346,6 +366,10 @@ addon-detail-reviews-link =
 # Variables:
 #   $addon (string) - Name of the add-on
 pending-uninstall-description = <span data-l10n-name="addon-name">{ $addon }</span> быў выдалены.
+# Variables:
+#   $addon (string) - Name of the add-on
+pending-uninstall-description2 =
+    .message = { $addon } быў выдалены.
 pending-uninstall-undo-button = Адмяніць
 addon-detail-updates-label = Дазволіць аўтаматычныя абнаўленні
 addon-detail-updates-radio-default = Прадвызначана
@@ -375,6 +399,8 @@ addon-detail-group-label-private-browsing =
 
 # Used as a description for the option to allow or block an add-on on quarantined domains.
 addon-detail-quarantined-domains-label = Запускаць на сайтах з абмежаваннямі
+# Used as help text part of the quarantined domains UI controls row.
+addon-detail-quarantined-domains-help = Калі дазволена, пашырэнне будзе мець доступ да сайтаў, абмежаваных { -vendor-short-name }. Дазваляйце, толькі калі вы давяраеце гэтаму пашырэнню.
 # Used as label and tooltip text on the radio inputs associated to the quarantined domains UI controls.
 addon-detail-quarantined-domains-allow = Дазволіць
 addon-detail-quarantined-domains-disallow = Не дазваляць
@@ -440,13 +466,36 @@ addon-page-options-button =
 # Variables:
 #   $version (string) - Application version.
 details-notification-incompatible = { $name } несумяшчальна з { -brand-short-name } { $version }.
+# Variables:
+#   $version (string) - Application version.
+details-notification-incompatible2 =
+    .message = { $name } несумяшчальна з { -brand-short-name } { $version }.
 details-notification-incompatible-link = Больш звестак
 details-notification-unsigned-and-disabled = Праца { $name } у { -brand-short-name } не была праверана, таму яно было адключана.
+details-notification-unsigned-and-disabled2 =
+    .message = Праца { $name } у { -brand-short-name } не была праверана, таму яно было адключана.
 details-notification-unsigned-and-disabled-link = Больш звестак
 details-notification-unsigned = Праца { $name } у { -brand-short-name } не была праверана. Працягвайце з асцярогай.
+details-notification-unsigned2 =
+    .message = Праца { $name } у { -brand-short-name } не была праверана. Працягвайце з асцярогай.
 details-notification-unsigned-link = Больш звестак
 details-notification-blocked = { $name } забаронены, бо маюцца праблемы сумяшчальнасці або ўстойлівасці.
+details-notification-blocked2 =
+    .message = { $name } забаронены, бо маюцца праблемы сумяшчальнасці або ўстойлівасці.
 details-notification-blocked-link = Падрабязней
 details-notification-softblocked = Вядома, што { $name } мае праблемы сумяшчальнасці або ўстойлівасці.
+details-notification-softblocked2 =
+    .message = Вядома, што { $name } мае праблемы сумяшчальнасці або ўстойлівасці.
 details-notification-softblocked-link = Падрабязней
 details-notification-gmp-pending = { $name } будзе хутка усталявана.
+details-notification-gmp-pending2 =
+    .message = { $name } будзе хутка усталявана.
+
+## Gecko Media Plugins (GMPs)
+
+plugins-gmp-license-info = Звесткі пра ліцэнзію
+plugins-gmp-privacy-info = Звесткі аб прыватнасці
+plugins-openh264-name = OpenH264 відэакодэк ад Cisco Systems, Inc.
+plugins-openh264-description = Гэты плагін аўтаматычна ўсталяваны Mozilla для рэалізацыі спецыфікацыі WebRTC і тэлефанавання праз WebRTC на прылады, якія патрабуюць выкарыстання відэакодэка H.264. Каб паглядзець зыходны код кодэка і даведацца больш аб яго рэалізацыі, наведайце сайт http://www.openh264.org/.
+plugins-widevine-name = Плагін расшыфроўкі кантэнту Widevine ад Google Inc.
+plugins-widevine-description = Гэты плагін уключае падтрымку прайгравання шыфраваных медыя ў адпаведнасці з спецыфікацыяй Encrypted Media Extensions. Шыфраваныя медыя звычайна выкарыстоўваюцца на сайтах для аховы прэміум-змесціва ад капіявання. Наведайце https://www.w3.org/TR/encrypted-media/ для больш падрабязных звестак аб Encrypted Media Extensions.

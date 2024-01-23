@@ -18,6 +18,10 @@ support-addons-type = Vrsta
 support-addons-enabled = Omogočen
 support-addons-version = Različica
 support-addons-id = ID
+legacy-user-stylesheets-title = Stare uporabniške slogovne predloge
+legacy-user-stylesheets-enabled = Dejavna
+legacy-user-stylesheets-stylesheet-types = Slogovne predloge
+legacy-user-stylesheets-no-stylesheets-found = Ni najdenih slogovnih predlog
 security-software-title = Varnostna programska oprema
 security-software-type = Vrsta
 security-software-name = Ime
@@ -77,6 +81,7 @@ app-basics-key-mozilla = Ključ lokacijskih storitev Mozilla
 app-basics-safe-mode = Varni način
 app-basics-memory-size = Velikost pomnilnika (RAM)
 app-basics-disk-available = Razpoložljiv prostor na disku
+app-basics-pointing-devices = Kazalne naprave
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
@@ -183,6 +188,14 @@ media-codec-support-codec-name = Ime kodeka
 media-codec-support-supported = Podprt
 media-codec-support-unsupported = Nepodprt
 media-codec-support-error = Podatki o podpori kodeka niso na voljo. Poskusite znova po predvajanju predstavnostne datoteke.
+media-codec-support-lack-of-extension = Namesti razširitev
+
+## Media Content Decryption Modules (CDM)
+## See EME Spec for more explanation for following technical terms
+## https://w3c.github.io/encrypted-media/
+
+media-content-decryption-modules-title = Podatki o modulih za dešifriranje vsebine
+media-cdm-capabilities = Zmogljivosti
 
 ##
 
@@ -410,3 +423,10 @@ support-remote-experiments-see-about-studies = Oglejte si <a data-l10n-name="sup
 support-remote-features-title = Oddaljene zmogljivosti
 support-remote-features-name = Ime
 support-remote-features-status = Stanje
+
+## Pointing devices
+
+pointing-device-mouse = Miška
+pointing-device-touchscreen = Zaslon na dotik
+pointing-device-pen-digitizer = Digitalno pisalo
+pointing-device-none = Ni kazalnih naprav

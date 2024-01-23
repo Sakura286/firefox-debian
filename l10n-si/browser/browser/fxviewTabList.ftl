@@ -4,25 +4,20 @@
 
 fxviewtabrow-open-menu-button =
     .title = වට්ටෝරුව අරින්න
-
 # Variables:
 #   $date (string) - Date to be formatted based on locale
 fxviewtabrow-date = { DATETIME($date, dateStyle: "short") }
-
 # Variables:
 #   $time (string) - Time to be formatted based on locale
 fxviewtabrow-time = { DATETIME($time, timeStyle: "short") }
-
 # Variables:
 #   $targetURI (string) - URL of tab that will be opened in the new tab
 fxviewtabrow-tabs-list-tab =
     .title = නව පටිත්තකින් { $targetURI } අරින්න
-
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 fxviewtabrow-dismiss-tab-button =
     .title = { $tabTitle } ඉවතලන්න
-
 # Used instead of the localized relative time when a timestamp is within a minute or so of now
 fxviewtabrow-just-now-timestamp = මේ දැන්
 
@@ -44,3 +39,19 @@ fxviewtabrow-save-to-pocket = { -pocket-brand-name } වෙත සුරකි�
     .accesskey = o
 fxviewtabrow-copy-link = සබැඳියේ පිටපතක්
     .accesskey = L
+fxviewtabrow-close-tab = පටිත්ත වසන්න
+    .accesskey = C
+fxviewtabrow-move-tab = පටිත්ත ගෙනයන්න
+    .accesskey = v
+fxviewtabrow-move-tab-start = මුලට ගෙන යන්න
+    .accesskey = S
+fxviewtabrow-move-tab-end = අගට ගෙනයන්න
+    .accesskey = E
+fxviewtabrow-move-tab-window = නව කවුළුවකට ගෙනයන්න
+    .accesskey = W
+fxviewtabrow-send-tab = උපාංගයට පටිත්ත යවන්න
+    .accesskey = n
+# Variables:
+#   $tabTitle (string) - Title of the tab to which the context menu is associated
+fxviewtabrow-options-menu-button =
+    .title = { $tabTitle } සඳහා විකල්ප

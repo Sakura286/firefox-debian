@@ -2,13 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-# Note: This is currently placed under browser/base/content so that we can
-# get the strings to appear without having our localization community need
-# to go through and translate everything. Once these strings are ready for
-# translation, we'll move it to the locales folder.
-
-
 ## These strings are used so that the window has a title in tools that
 ## enumerate/look for window titles. It is not normally visible anywhere.
 
@@ -62,7 +55,7 @@ webrtc-camera-system-menu =
 webrtc-microphone-system-menu =
     .label = マイクを共有しています。クリックすると共有を制御します。
 webrtc-screen-system-menu =
-    .label = ウィンドウまたは画面をを共有しています。クリックすると共有を制御します。
+    .label = ウィンドウまたは画面を共有しています。クリックすると共有を制御します。
 
 ## Tooltips used by the legacy global sharing indicator
 

@@ -24,6 +24,7 @@ about-webrtc-aec-logging-off-state-label = AEC-Protokollierung starten
 about-webrtc-aec-logging-on-state-label = AEC-Protokollierung beenden
 about-webrtc-aec-logging-on-state-msg = AEC-Protokollierung aktiv (sprechen Sie einige Minuten mit dem Anrufer und stoppen Sie dann die Aufnahme)
 about-webrtc-aec-logging-toggled-on-state-msg = AEC-Protokollierung aktiv (sprechen Sie einige Minuten mit dem Anrufer und stoppen Sie dann die Aufnahme)
+about-webrtc-aec-logging-unavailable-sandbox = Die Umgebungsvariable MOZ_DISABLE_CONTENT_SANDBOX=1 ist für den Export von AEC-Protokollen erforderlich. Setzen Sie diese Variable nur, wenn Sie die möglichen Risiken verstehen.
 # Variables:
 #  $path (String) - The path to which the aec log file is saved.
 about-webrtc-aec-logging-toggled-off-state-msg = Gespeicherte protokolldateien befinden sich in: { $path }
@@ -97,7 +98,11 @@ about-webrtc-save-page-label = Seite speichern
 about-webrtc-debug-mode-msg-label = Debug-Modus
 about-webrtc-debug-mode-off-state-label = Debug-Modus starten
 about-webrtc-debug-mode-on-state-label = Debug-Modus beenden
+about-webrtc-enable-logging-label = WebRTC-Protokollvoreinstellung aktivieren
 about-webrtc-stats-heading = Sitzungsstatistiken
+about-webrtc-peerconnections-section-heading = RTCPeerConnection-Statistiken
+about-webrtc-peerconnections-section-show-msg = RTCPeerConnection-Statistiken anzeigen
+about-webrtc-peerconnections-section-hide-msg = RTCPeerConnection-Statistiken ausblenden
 about-webrtc-stats-clear = Chronik löschen
 about-webrtc-log-heading = Verbindungsprotokoll
 about-webrtc-log-clear = Protokoll löschen
@@ -192,6 +197,17 @@ about-webrtc-configuration-element-provided = Angegeben
 about-webrtc-configuration-element-not-provided = Nicht angegeben
 # The options set by the user in about:config that could impact a WebRTC call
 about-webrtc-custom-webrtc-configuration-heading = Vom Benutzer festgelegte WebRTC-Einstellungen
+# The options set by the user in about:config that could impact a WebRTC call
+about-webrtc-user-modified-configuration-heading = Vom Benutzer veränderte WebRTC-Konfiguration
+
+## These are displayed on the button that shows or hides the
+## user modified configuration disclosure
+
+about-webrtc-user-modified-configuration-show-msg = Vom Benutzer veränderte Konfiguration anzeigen
+about-webrtc-user-modified-configuration-hide-msg = Vom Benutzer veränderte Konfiguration ausblenden
+
+##
+
 # Section header for estimated bandwidths of WebRTC media flows
 about-webrtc-bandwidth-stats-heading = Geschätzte Bandbreite
 # The ID of the MediaStreamTrack
@@ -222,12 +238,11 @@ about-webrtc-save-page-msg = Seite gespeichert als: { $path }
 about-webrtc-debug-mode-off-state-msg = Das Ablaufprotokoll befindet sich in: { $path }
 about-webrtc-debug-mode-on-state-msg = Debug-Modus aktiv, Ablaufprotokoll in: { $path }
 about-webrtc-aec-logging-off-state-msg = Gespeicherte Protokolldateien befinden sich in: { $path }
+# This path is used for saving the about:webrtc page so it can be attached to
+# bug reports.
+# Variables:
+#  $path (String) - The path to which the file is saved.
 about-webrtc-save-page-complete-msg = Seite gespeichert als: { $path }
-about-webrtc-debug-mode-toggled-off-state-msg = Das ablaufprotokoll befindet sich in: { $path }
-about-webrtc-debug-mode-toggled-on-state-msg = Debug-modus aktiv, ablaufprotokoll in: { $path }
-
-##
-
 # This is the total number of frames encoded or decoded over an RTP stream.
 # Variables:
 #  $frames (Number) - The number of frames encoded or decoded.

@@ -4,14 +4,17 @@
 # NOTE: New strings should use the about-logins- prefix.
 
 about-logins-page-title = Identificants e senhals
-
 about-logins-login-filter =
     .placeholder = Recercar d’identificants
     .key = F
-
 create-new-login-button =
     .title = Crear un identificant novèl
-
+about-logins-page-title-name = Senhals
+about-logins-login-filter2 =
+    .placeholder = Recercar de senhals
+    .key = F
+create-login-button =
+    .title = Apondre un senhal
 fxaccounts-sign-in-text = Accedissètz a vòstres senhals sus vòstres periferics
 fxaccounts-sign-in-sync-button = Se connectar per sincronizar
 fxaccounts-avatar-button =
@@ -52,6 +55,21 @@ login-list-filtered-count =
         [one] { $count } de { $total } identificant
        *[other] { $count } de { $total } identificants
     }
+# Variables
+#   $count (number) - Number of logins
+login-list-count2 =
+    { $count ->
+        [one] { $count } senhal
+       *[other] { $count } senhals
+    }
+# Variables
+#   $count (number) - Number of filtered logins
+#   $total (number) - Total number of logins
+login-list-filtered-count2 =
+    { $total ->
+        [one] { $count } de { $total } senhal
+       *[other] { $count } de { $total } senhals
+    }
 login-list-sort-label-text = Triar per :
 login-list-name-option = Nom (A-Z)
 login-list-name-reverse-option = Nom (Z-A)
@@ -61,11 +79,14 @@ about-logins-login-list-alerts-option = Alèrtas
 login-list-last-changed-option = Darrièra modificacion
 login-list-last-used-option = Darrièra utilizacion
 login-list-intro-title = Cap d’identificant pas trobat
+login-list-intro-title2 = Cap de senhal pas salvat
 login-list-intro-description = Veiretz vòstre senhal aquí se lo gardatz dins { -brand-product-name }.
 about-logins-login-list-empty-search-title = Cap d’identificant pas trobat
+about-logins-login-list-empty-search-title2 = Cap de senhal pas trobat
 about-logins-login-list-empty-search-description = Cap de resultat per vòstra recèrca.
 login-list-item-title-new-login = Identificant novèl
 login-list-item-subtitle-new-login = Picatz vòstras informacions de connexion
+login-list-item-title-new-login2 = Apondre un senhal
 login-list-item-subtitle-missing-username = (Pas cap de nom d’utilizaire)
 about-logins-list-item-breach-icon =
     .title = Site amb contengut expausat al public
@@ -84,6 +105,7 @@ about-logins-login-intro-heading-logged-out2 = Cercatz vòstres identificants sa
 about-logins-login-intro-heading-logged-in = Cap d’identificant sincronizat pas trobat.
 login-intro-description = Se salvatz vòstres identificants dins { -brand-product-name } sus un autre periferics, vaquí cossí i accedir aquí :
 login-intro-instructions-fxa = Connectatz-vos o creatz un { -fxaccount-brand-name } sul periferic ont son salvats los identificants.
+login-intro-instructions-fxa2 = Creatz o connectatz-vos a un compte ont son salvats los identificants.
 login-intro-instructions-fxa-settings = Anatz als Paramètres > Sincronizacion > Activar la sincronizacion… e marcatz la cassa « Identificants e senhals ».
 login-intro-instructions-fxa-passwords-help = Consultatz <a data-l10n-name="passwords-help-link">l’assisténcia dels senhals</a> per mai d’ajuda.
 about-logins-intro-browser-only-import = Se vòstres identificants son salvats dins un autre navegador, podètz <a data-l10n-name="import-link">los importar dins { -brand-product-name }</a>
@@ -96,6 +118,11 @@ login-item-edit-button = Modificar
 about-logins-login-item-remove-button = Suprimir
 login-item-origin-label = Adreça web
 login-item-tooltip-message = Asseguratz-vos que correspond a l’adreça exacta del site web ont vos autentificatz.
+about-logins-origin-tooltip = Asseguratz-vos que correspond a l’adreça exacta del site web ont vos autentificatz.
+# Variables
+#   $webTitle (String) - Website title of the password being changed.
+about-logins-edit-password-tooltip = Asseguratz-vos d’enregistrar vòstre senhal actual per aqueste site. Lo cambiar aquí lo càmbia pas sus { $webTitle }.
+about-logins-add-password-tooltip = Asseguratz-vos d’enregistrar vòstre senhal actual per aqueste site.
 login-item-origin =
     .placeholder = https://www.example.com
 login-item-username-label = Nom d'utilizaire
@@ -136,19 +163,16 @@ about-logins-edit-login-os-auth-dialog-message-win = Per modificar vòstres iden
 # This message can be seen when attempting to edit a login in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-edit-login-os-auth-dialog-message-macosx = modificar l’identificant salvat
-
 # This message can be seen when attempting to reveal a password in about:logins on Windows.
 about-logins-reveal-password-os-auth-dialog-message-win = Per veire vòstre senhal, picatz vòstras informacions de connexion Windows. Aquò permet de servar la seguretat dels comptes.
 # This message can be seen when attempting to reveal a password in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-reveal-password-os-auth-dialog-message-macosx = revelar lo senhal salvat
-
 # This message can be seen when attempting to copy a password in about:logins on Windows.
 about-logins-copy-password-os-auth-dialog-message-win = Per copiar vòstre senhal, picatz vòstras informacions de connexion Windows. Aquò permet de servar la seguretat dels comptes.
 # This message can be seen when attempting to copy a password in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-copy-password-os-auth-dialog-message-macosx = copiar lo senhal salvat
-
 # This message can be seen when attempting to export a password in about:logins on Windows.
 about-logins-export-password-os-auth-dialog-message-win = Per exportar vòstres identificants, picatz vòstras informacions de connexion Windows. Aquò permet de servar la seguretat dels comptes.
 # This message can be seen when attempting to export a password in about:logins
@@ -167,7 +191,6 @@ master-password-reload-button =
 confirmation-dialog-cancel-button = Anullar
 confirmation-dialog-dismiss-button =
     .title = Anullar
-
 about-logins-confirm-remove-dialog-title = Suprimir aqueste identificant ?
 confirm-delete-dialog-message = Aquesta accion es irreversibla.
 about-logins-confirm-remove-dialog-confirm-button = Suprimir
@@ -181,14 +204,12 @@ about-logins-confirm-remove-all-dialog-confirm-button-label =
         [one] Lo suprimir
        *[other] O suprimir tot
     }
-
 about-logins-confirm-remove-all-dialog-checkbox-label =
     { $count ->
         [1] Òc-ben, suprimir aqueste identificant
         [one] Òc-ben, suprimir aqueste identificant
        *[other] Òc-ben, suprimir aquestes identificants
     }
-
 about-logins-confirm-remove-all-dialog-title =
     { $count ->
         [one] Suprimir { $count } identificant ?
@@ -200,7 +221,6 @@ about-logins-confirm-remove-all-dialog-message =
         [one] Suprimirà l’identificant qu’enregistrèretz dins { -brand-short-name } e tota alèrta de pèrda qu’apareis aquí. Poiretz pas anullar aquesta accion.
        *[other] Suprimirà los identificants qu’enregistrèretz dins { -brand-short-name } e tota alèrta de pèrda qu’apareis aquí. Poiretz pas anullar aquesta accion.
     }
-
 about-logins-confirm-remove-all-sync-dialog-title =
     { $count ->
         [one] Suprimir { $count } identificant de totes los periferics ?
@@ -212,16 +232,20 @@ about-logins-confirm-remove-all-sync-dialog-message =
         [one] Suprimirà l’identificant qu’enregistrèretz dins { -brand-short-name } de totes los periferics sincronizats a vòstre { -fxaccount-brand-name }. Aquò suprimirà tanben las alèrtas de pèrda qu’apareis aquí. Poiretz pas anullar aquesta accion.
        *[other] Suprimirà totes los identificants qu’enregistrèretz dins { -brand-short-name } de totes los periferics sincronizats a vòstre { -fxaccount-brand-name }. Aquò suprimirà tanben las alèrtas de pèrda qu’apareis aquí. Poiretz pas anullar aquesta accion.
     }
+about-logins-confirm-remove-all-sync-dialog-message2 =
+    { $count ->
+        [1] Aquò suprimirà l’identificant qu’enregistrèretz dins { -brand-short-name } de totes vòstres aparelhs sincronizats a aqueste compte. Poiriá levar las alèrtas de pèrdas de donadas qu’apareisson aicí. Aquesta accion es irreversibla.
+        [one] Aquò suprimirà l’identificant qu’enregistrèretz dins { -brand-short-name } de totes vòstres aparelhs sincronizats a aqueste compte. Poiriá levar las alèrtas de pèrdas de donadas qu’apareisson aicí. Aquesta accion es irreversibla.
+       *[other] Aquò suprimirà totes los identificants qu’enregistrèretz dins { -brand-short-name } de totes vòstres aparelhs sincronizats a aqueste compte. Poiriá levar las alèrtas de pèrdas de donadas qu’apareisson aicí. Aquesta accion es irreversibla.
+    }
 
 ##
 
 about-logins-confirm-export-dialog-title = Exportacion dels identificants e senhals
 about-logins-confirm-export-dialog-message = Vòstres senhals seràn salvats jos la fòrma de tèxt legible (per exemple, « senh4l-f3bl3 ») ; atal qual que siá que pòt dobrir lo fichièr poirà los consultar.
 about-logins-confirm-export-dialog-confirm-button = Exportar…
-
 about-logins-alert-import-title = Importacion acabada
 about-logins-alert-import-message = Veire lo resumit detalhat de l’importacion
-
 confirm-discard-changes-dialog-title = Ignorar las modificacions pas enregistradas ?
 confirm-discard-changes-dialog-message = Totas las modificacions pas enregistradas seràn perdudas.
 confirm-discard-changes-dialog-confirm-button = Ignorar
@@ -251,7 +275,6 @@ about-logins-vulnerable-alert-learn-more-link = Ne saber mai
 # Variables:
 #   $loginTitle (String) - The title of the website associated with the login.
 about-logins-error-message-duplicate-login-with-link = Existís ja una entrada per { $loginTitle } amb aqueste nom d’utilizaire.<a data-l10n-name="duplicate-link">Accedir a l’entrada existenta ?</a>
-
 # This is a generic error message.
 about-logins-error-message-default = Una error s’es producha en enregistrant aqueste senhal.
 
@@ -275,6 +298,8 @@ about-logins-export-file-picker-csv-filter-title =
 
 # Title of the file picker dialog
 about-logins-import-file-picker-title = Importar fichièr d’identificants
+# Title of the file picker dialog
+about-logins-import-file-picker-title2 = Importar lo senhals dins { -brand-short-name }
 about-logins-import-file-picker-import-button = Importar
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
@@ -300,22 +325,34 @@ about-logins-import-dialog-items-added =
     { $count ->
        *[other] <span>Identificants novèls aponduts :</span> <span data-l10n-name="count">{ $count }</span>
     }
-
 about-logins-import-dialog-items-modified =
     { $count ->
        *[other] <span>Identificants existents actualizats :</span> <span data-l10n-name="count">{ $count }</span>
     }
-
 about-logins-import-dialog-items-no-change =
     { $count ->
        *[other] <span>Identificants en doble trobats :</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(pas importats)</span>
+    }
+about-logins-import-dialog-items-added2 =
+    { $count ->
+        [one] <span>Senhal novèl apondut :</span> <span data-l10n-name="count">{ $count }</span>
+       *[other] <span>Senhals novèls aponduts :</span> <span data-l10n-name="count">{ $count }</span>
+    }
+about-logins-import-dialog-items-modified2 =
+    { $count ->
+        [one] <span>Entrada existenta mesa a jorn :</span> <span data-l10n-name="count">{ $count }</span>
+       *[other] <span>Entradas existentas mesas a jorn :</span> <span data-l10n-name="count">{ $count }</span>
+    }
+about-logins-import-dialog-items-no-change2 =
+    { $count ->
+        [one] <span>Doblon trobat :</span> <span data-l10n-name="count">{ $count }</span><span data-l10n-name="meta">(non importat)</span>
+       *[other] <span>Doblons trobats :</span> <span data-l10n-name="count">{ $count }</span><span data-l10n-name="meta">(non importats)</span>
     }
 about-logins-import-dialog-items-error =
     { $count ->
        *[other] <span>Errors :</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(pas importats)</span>
     }
 about-logins-import-dialog-done = Acabat
-
 about-logins-import-dialog-error-title = Error d’importacion
 about-logins-import-dialog-error-conflicting-values-title = Mantuna valor en conflicte per un identificant
 about-logins-import-dialog-error-conflicting-values-description = Per exemple : mantun nom d’utilizaire, senhals, URL, etc. per un meteis identificant.
@@ -329,10 +366,9 @@ about-logins-import-dialog-error-no-logins-imported = Cap d’identificant pas i
 about-logins-import-dialog-error-learn-more = Ne saber mai
 about-logins-import-dialog-error-try-import-again = Ensajar d’importar de nòu…
 about-logins-import-dialog-error-cancel = Anullar
-
 about-logins-import-report-title = Resumit d’importacion
 about-logins-import-report-description = Identificants e senhals importats dins { -brand-short-name }.
-
+about-logins-import-report-description2 = Senhals importats dins { -brand-short-name }.
 #
 # Variables:
 #  $number (number) - The number of the row
@@ -340,6 +376,9 @@ about-logins-import-report-row-index = Linha { $number }
 about-logins-import-report-row-description-no-change = Doblon : correspondéncia exacta d’un identificant existent
 about-logins-import-report-row-description-modified = Identificant existent actualizat
 about-logins-import-report-row-description-added = Identificant novèl apondut
+about-logins-import-report-row-description-no-change2 = Doblon : correspondéncia exacta amb una entrada existenta
+about-logins-import-report-row-description-modified2 = Entrada existenta mesa a jorn
+about-logins-import-report-row-description-added2 = Senhal novèl apondut
 about-logins-import-report-row-description-error = Error : camp mancant
 
 ##
@@ -365,6 +404,14 @@ about-logins-import-report-no-change =
     { $count ->
         [one] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">identificant en doble</div> <div data-l10n-name="not-imported">(pas importat)</div>
        *[other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">identificants en doble</div> <div data-l10n-name="not-imported">(pas importats)</div>
+    }
+about-logins-import-report-added2 =
+    { $count ->
+       *[other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">senhals novèls aponduts</div>
+    }
+about-logins-import-report-modified2 =
+    { $count ->
+       *[other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">entradas existentas mesas a jorn</div>
     }
 about-logins-import-report-error =
     { $count ->

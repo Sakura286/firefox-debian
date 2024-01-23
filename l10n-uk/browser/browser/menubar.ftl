@@ -9,6 +9,12 @@
 # NOTE: For Engineers, please don't re-use these strings outside of the menubar.
 
 
+# NOTE: For English locales, strings in this file should be in APA-style Title Case.
+# See https://apastyle.apa.org/style-grammar-guidelines/capitalization/title-case
+#
+# NOTE: For Engineers, please don't reuse these strings outside of the menubar.
+
+
 ## Application Menu (macOS only)
 
 menu-application-preferences =
@@ -38,11 +44,9 @@ menu-quit =
             [windows] й
            *[other] В
         }
-
 # This menu-quit-mac string is only used on macOS.
 menu-quit-mac =
     .label = Вийти з { -brand-shorter-name }
-
 menu-about =
     .label = Про { -brand-shorter-name }
     .accesskey = о
@@ -102,7 +106,7 @@ menu-file-print =
     .label = Друкувати…
     .accesskey = к
 menu-file-import-from-another-browser =
-    .label = Імпорт даних з іншого браузера…
+    .label = Імпортувати з іншого браузера…
     .accesskey = І
 menu-file-go-offline =
     .label = Працювати автономно
@@ -223,6 +227,9 @@ menu-history-undo-menu =
     .label = Недавно закриті вкладки
 menu-history-undo-window-menu =
     .label = Недавно закриті вікна
+# "Search" is a verb, as in "Search in History"
+menu-history-search =
+    .label = Шукати в історії
 
 ## Bookmarks Menu
 
@@ -342,3 +349,5 @@ menu-help-report-deceptive-site =
 menu-help-not-deceptive =
     .label = Це не шахрайський сайт…
     .accesskey = н
+menu-report-broken-site =
+    .label = Повідомити про пошкоджений сайт

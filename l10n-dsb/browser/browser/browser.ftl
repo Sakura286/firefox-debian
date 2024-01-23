@@ -279,6 +279,9 @@ quickactions-cmd-plugins = tykace
 # Opens the print dialog
 quickactions-print2 = Bok śišćaś
 quickactions-cmd-print = śišćaś
+# Opens the print dialog at the save to PDF option
+quickactions-savepdf = Bok ako PDF składowaś
+quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Priwatne wokno wócyniś
 quickactions-cmd-private = priwatny modus
@@ -350,6 +353,7 @@ identity-connection-secure = Zwisk jo wěsty
 identity-connection-failure = Zwiskowa zmólka
 identity-connection-internal = To jo wěsty bok { -brand-short-name }.
 identity-connection-file = Toś ten bok jo se na wašom licadle składł.
+identity-connection-associated = Toś ten bok jo se zacytał z drugego boka.
 identity-extension-page = Toś ten bok jo se z rozšyrjenja zacytał.
 identity-active-blocked = { -brand-short-name } jo źěle toś togo boka blokěrował, kótarež njejsu wěste.
 identity-custom-root = Zwisk jo se pśeglědował pśez certifikatowego wudawarja, kótaryž njejo pśipóznaty wót Mozilla.
@@ -495,6 +499,9 @@ enable-devtools-popup-description2 = Aby tastu F12 wužywał, wócyńśo nejpjer
 
 ## URL Bar
 
+# This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
+urlbar-search-mode-indicator-close =
+    .aria-label = Zacyniś
 # This placeholder is used when not in search mode and the user's default search
 # engine is unknown.
 urlbar-placeholder =
@@ -571,6 +578,8 @@ urlbar-result-action-search-w-engine = Z { $engine } pytaś
 urlbar-result-action-sponsored = Sponserowany
 urlbar-result-action-switch-tab = K rejtarikoju pśejś
 urlbar-result-action-visit = Woglědaś se
+# Allows the user to visit a URL that was previously copied to the clipboard.
+urlbar-result-action-visit-from-clipboard = Z mjazywótkłada se woglědaś
 # Directs a user to press the Tab key to perform a search with the specified
 # engine.
 # Variables
@@ -623,6 +632,11 @@ urlbar-group-search-suggestions =
 # A label shown above Quick Actions in the urlbar results.
 urlbar-group-quickactions =
     .label = Malsne akcije
+# A label shown above the recent searches group in the urlbar results.
+# Variables
+#  $engine (String): the name of the search engine used to search.
+urlbar-group-recent-searches =
+    .label = Nejnowše pytanja
 
 ## Reader View toolbar buttons
 
@@ -921,6 +935,24 @@ unified-extensions-button-quarantined =
         Rozšyrjenja
         Někotare rozšyrjenja njejsu dowólone
 
+## Private browsing reset button
+
+reset-pbm-toolbar-button =
+    .label = Priwatne pósejźenje skóńcyś
+    .tooltiptext = Priwatne pósejźenje skóńcyś
+reset-pbm-panel-heading = Priwatne pósejźenje skóńcyś?
+reset-pbm-panel-description = Zacyńśo wšykne priwatne rejtariki a lašujśo historiju, cookieje a wšykne druge sedłowe daty.
+reset-pbm-panel-always-ask-checkbox =
+    .label = Pśecej se pšašaś
+    .accesskey = P
+reset-pbm-panel-cancel-button =
+    .label = Pśetergnuś
+    .accesskey = t
+reset-pbm-panel-confirm-button =
+    .label = Pósejźeńske daty lašowaś
+    .accesskey = l
+reset-pbm-panel-complete = Priwatne pósejźeńske daty su se wulašowali
+
 ## Autorefresh blocker
 
 refresh-blocked-refresh-label = { -brand-short-name } jo toś ten bok pśi awtomatiskem znowegocytanju zajźował.
@@ -935,7 +967,7 @@ firefox-relay-offer-why-to-use-relay = Naše wěste, lažko wužywajobne maski w
 # Variables:
 #  $useremail (String): user email that will receive messages
 firefox-relay-offer-what-relay-provides = Wšykne mejlki, kótarež se na waše e-mailowe maski sćelu, se do <strong>{ $useremail }</strong> dalej pósrědnjaju (snaźkuli rozsuźujośo je blokěrowaś).
-firefox-relay-offer-legal-notice = Gaž na „E-mailowu masku wužywaś“ klikaśo, zwolijośo do <label data-l10n-name="tos-url">wužywańskich wuměnjenjow</label>> a <label data-l10n-name="privacy-url">powěźeńki priwatnosći</label>.
+firefox-relay-offer-legal-notice = Gaž na „E-mailowu masku wužywaś“ klikaśo, zwólijośo do <label data-l10n-name="tos-url">wužywańskich wuměnjenjow</label>> a <label data-l10n-name="privacy-url">powěźeńki priwatnosći</label>.
 
 ## Add-on Pop-up Notifications
 

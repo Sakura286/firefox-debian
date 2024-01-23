@@ -24,6 +24,7 @@ about-webrtc-aec-logging-off-state-label = Начать запись AEC
 about-webrtc-aec-logging-on-state-label = Остановить запись AEC
 about-webrtc-aec-logging-on-state-msg = Запись AEC ведётся (поговорите с абонентом несколько минут, а затем остановите захват)
 about-webrtc-aec-logging-toggled-on-state-msg = Запись AEC ведётся (поговорите с абонентом несколько минут, а затем остановите захват)
+about-webrtc-aec-logging-unavailable-sandbox = Для экспорта журналов AEC необходимо установить переменную среды MOZ_DISABLE_CONTENT_SANDBOX=1. Устанавливайте эту переменную только в том случае, если понимаете возможные риски.
 # Variables:
 #  $path (String) - The path to which the aec log file is saved.
 about-webrtc-aec-logging-toggled-off-state-msg = Файлы журнала захвата можно найти в: { $path }
@@ -97,7 +98,11 @@ about-webrtc-save-page-label = Сохранить страницу
 about-webrtc-debug-mode-msg-label = Режим отладки
 about-webrtc-debug-mode-off-state-label = Войти в режим отладки
 about-webrtc-debug-mode-on-state-label = Выйти из режима отладки
+about-webrtc-enable-logging-label = Включить предварительную настройку журнала WebRTC
 about-webrtc-stats-heading = Статистика сессии
+about-webrtc-peerconnections-section-heading = Статистика RTCPeerConnection
+about-webrtc-peerconnections-section-show-msg = Показать статистику RTCPeerConnection
+about-webrtc-peerconnections-section-hide-msg = Скрыть статистику RTCPeerConnection
 about-webrtc-stats-clear = Удалить историю
 about-webrtc-log-heading = Журнал соединения
 about-webrtc-log-clear = Удалить журнал
@@ -109,8 +114,8 @@ about-webrtc-log-section-show-msg = Показать журнал
     .title = Нажмите, чтобы развернуть этот раздел
 about-webrtc-log-section-hide-msg = Скрыть журнал
     .title = Нажмите, чтобы свернуть этот раздел
-about-webrtc-copy-report-button = Скопировать отчёт
-about-webrtc-copy-report-history-button = Скопировать историю отчетов
+about-webrtc-copy-report-button = Копировать отчёт
+about-webrtc-copy-report-history-button = Копировать историю отчетов
 
 ## These are used to display a header for a PeerConnection.
 ## Variables:
@@ -192,6 +197,17 @@ about-webrtc-configuration-element-provided = Установлено
 about-webrtc-configuration-element-not-provided = Не установлено
 # The options set by the user in about:config that could impact a WebRTC call
 about-webrtc-custom-webrtc-configuration-heading = Пользовательские настройки WebRTC
+# The options set by the user in about:config that could impact a WebRTC call
+about-webrtc-user-modified-configuration-heading = Пользователь изменил конфигурацию WebRTC
+
+## These are displayed on the button that shows or hides the
+## user modified configuration disclosure
+
+about-webrtc-user-modified-configuration-show-msg = Показать измененную пользователем конфигурацию
+about-webrtc-user-modified-configuration-hide-msg = Скрыть измененную пользователем конфигурацию
+
+##
+
 # Section header for estimated bandwidths of WebRTC media flows
 about-webrtc-bandwidth-stats-heading = Расчётная пропускная способность
 # The ID of the MediaStreamTrack
@@ -222,12 +238,11 @@ about-webrtc-save-page-msg = страница сохранена в: { $path }
 about-webrtc-debug-mode-off-state-msg = журнал отслеживания можно найти в: { $path }
 about-webrtc-debug-mode-on-state-msg = режим отладки активен, журнал отслеживания в: { $path }
 about-webrtc-aec-logging-off-state-msg = файлы журнала захвата можно найти в: { $path }
+# This path is used for saving the about:webrtc page so it can be attached to
+# bug reports.
+# Variables:
+#  $path (String) - The path to which the file is saved.
 about-webrtc-save-page-complete-msg = Страница сохранена в: { $path }
-about-webrtc-debug-mode-toggled-off-state-msg = Журнал отслеживания можно найти в: { $path }
-about-webrtc-debug-mode-toggled-on-state-msg = Режим отладки активен, журнал отслеживания в: { $path }
-
-##
-
 # This is the total number of frames encoded or decoded over an RTP stream.
 # Variables:
 #  $frames (Number) - The number of frames encoded or decoded.

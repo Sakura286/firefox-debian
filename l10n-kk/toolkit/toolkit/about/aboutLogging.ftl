@@ -38,10 +38,19 @@ about-logging-preset-networking-websocket-label = WebSockets
 about-logging-preset-networking-websocket-description = WebSocket мәселелерін диагностикалау үшін журналдау модульдері
 about-logging-preset-networking-http3-label = HTTP/3
 about-logging-preset-networking-http3-description = HTTP/3 және QUIC мәселелерін диагностикалау үшін журналдау модульдері
+about-logging-preset-networking-http3-upload-speed-label = HTTP/3 жүктеп жіберу жылдамдығы
+about-logging-preset-networking-http3-upload-speed-description = HTTP/3 жүктеп жіберу мәселелерін диагностикалау үшін журналдау модульдері
 about-logging-preset-media-playback-label = Медианы ойнату
 about-logging-preset-media-playback-description = Медиа ойнату мәселелерін диагностикалау үшін журналдау модульдері (видео конференция мәселелері емес)
 about-logging-preset-webrtc-label = WebRTC
 about-logging-preset-webrtc-description = WebRTC қоңырауларын диагностикалау үшін журналдау модульдері
+about-logging-preset-webgpu-label = WebGPU
+about-logging-preset-webgpu-description = WebGPU мәселелерін диагностикалау үшін журналдау модульдері
+about-logging-preset-gfx-label = Графика
+about-logging-preset-gfx-description = Графикалық мәселелерді диагностикалау үшін журнал модульдері
+# This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
+about-logging-preset-windows-label = Windows
+about-logging-preset-windows-description = Microsoft Windows жүйесіне тән мәселелерді диагностикалау үшін журнал модульдері
 about-logging-preset-custom-label = Таңдауыңызша
 about-logging-preset-custom-description = Журналдау модульдері қолмен таңдалған
 # Error handling

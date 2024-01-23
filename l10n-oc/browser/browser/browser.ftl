@@ -279,6 +279,9 @@ quickactions-cmd-plugins = plugins
 # Opens the print dialog
 quickactions-print2 = Imprimir la pagina
 quickactions-cmd-print = imprimir
+# Opens the print dialog at the save to PDF option
+quickactions-savepdf = Enregistrar la pagina al format PDF
+quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Dobrir una fenèstra privada
 quickactions-cmd-private = navegacion privada
@@ -348,6 +351,7 @@ identity-connection-secure = Connexion segura
 identity-connection-failure = Fracàs de connexion
 identity-connection-internal = Aquò es una pagina segura de { -brand-short-name }.
 identity-connection-file = Aquela pagina es enregistrada dins vòstre ordinador.
+identity-connection-associated = Aquela pagina es estada cargada d’una autra pagina.
 identity-extension-page = Aquela pagina es estada cargada d’una extension.
 identity-active-blocked = { -brand-short-name } a blocat d'elements pas segurs sus aquela pagina.
 identity-custom-root = Connexion verificada per un emissor de certificat pas reconegut per Mozilla.
@@ -357,6 +361,7 @@ identity-weak-encryption = Aquela pagina utiliza un chiframent flac.
 identity-insecure-login-forms = Los identificants marcats sus aquela pagina pòdon far perilh.
 identity-https-only-connection-upgraded = (passada al HTTPS)
 identity-https-only-label = Mòde HTTPS sonque
+identity-https-only-label2 = Bascular automaticament aqueste site cap a una connexion segura
 identity-https-only-dropdown-on =
     .label = Activat
 identity-https-only-dropdown-off =
@@ -365,6 +370,8 @@ identity-https-only-dropdown-off-temporarily =
     .label = Temporàriament desactivat
 identity-https-only-info-turn-on2 = Activar lo mòde HTTPS solament per aqueste site se volètz que { -brand-short-name } passe la connexion en mòde securizat s’es possible.
 identity-https-only-info-turn-off2 = Se la page sembla copada, ensajatz de desactivar lo mòde HTTPS sonque per tornar cargar lo site en HTTP pas segur.
+identity-https-only-info-turn-on3 = Activatz la mesa a nivèl HTTPS per aqueste site se volètz que { -brand-short-name } lo passe en connexion segura se possible.
+identity-https-only-info-turn-off3 = S’aquesta pagina sembla copada, podètz desactivar las mesas a nivèls HTTPS per aqueste site per la recargar en utilizant lo protocòl pas segur HTTP.
 identity-https-only-info-no-upgrade = Passatge de la connexion en HTTPS impossible.
 identity-permissions-storage-access-header = Cookies intersites
 identity-permissions-storage-access-hint = Aquestas parts pòdon utilizar los cookies intersites e las donadas de sites pendent vòstra navegacion sul site.
@@ -484,6 +491,9 @@ enable-devtools-popup-description2 = Per utilizar l’acorchi F12, dobrissètz d
 
 ## URL Bar
 
+# This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
+urlbar-search-mode-indicator-close =
+    .aria-label = Tampar
 # This placeholder is used when not in search mode and the user's default search
 # engine is unknown.
 urlbar-placeholder =
@@ -560,6 +570,8 @@ urlbar-result-action-search-w-engine = Recercar amb { $engine }
 urlbar-result-action-sponsored = Esponsorizat
 urlbar-result-action-switch-tab = Anar a l'onglet
 urlbar-result-action-visit = Visitar
+# Allows the user to visit a URL that was previously copied to the clipboard.
+urlbar-result-action-visit-from-clipboard = Dobrir l’adreça del quichapapièrs
 # Directs a user to press the Tab key to perform a search with the specified
 # engine.
 # Variables
@@ -612,6 +624,11 @@ urlbar-group-search-suggestions =
 # A label shown above Quick Actions in the urlbar results.
 urlbar-group-quickactions =
     .label = Accions rapidas
+# A label shown above the recent searches group in the urlbar results.
+# Variables
+#  $engine (String): the name of the search engine used to search.
+urlbar-group-recent-searches =
+    .label = Recèrcas recentas
 
 ## Reader View toolbar buttons
 
@@ -909,6 +926,24 @@ unified-extensions-button-quarantined =
     .tooltiptext =
         Extensions
         D’unas son pas premesas
+
+## Private browsing reset button
+
+reset-pbm-toolbar-button =
+    .label = Terminar la session privada
+    .tooltiptext = Terminar la session privada
+reset-pbm-panel-heading = Terminar la session privada ?
+reset-pbm-panel-description = Tampar totes los onglets privats e suprimir l’istoric, los cookies e tota autra donadas dels sites.
+reset-pbm-panel-always-ask-checkbox =
+    .label = Totjorn demandar
+    .accesskey = T
+reset-pbm-panel-cancel-button =
+    .label = Anullar
+    .accesskey = A
+reset-pbm-panel-confirm-button =
+    .label = Suprimir las donadas de session
+    .accesskey = S
+reset-pbm-panel-complete = Donadas de session privada suprimidas
 
 ## Autorefresh blocker
 

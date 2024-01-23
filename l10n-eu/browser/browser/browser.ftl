@@ -112,6 +112,8 @@ urlbar-tip-icon-description =
     .alt = Aholkua:
 urlbar-result-menu-button =
     .title = Ireki menua
+urlbar-result-menu-button-feedback = Iritzia
+    .title = Ireki menua
 urlbar-result-menu-learn-more =
     .label = Argibide gehiago
     .accesskey = A
@@ -277,6 +279,9 @@ quickactions-cmd-plugins = pluginak
 # Opens the print dialog
 quickactions-print2 = Inprimatu orria
 quickactions-cmd-print = inprimatu
+# Opens the print dialog at the save to PDF option
+quickactions-savepdf = Gorde orria PDF gisa
+quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Ireki leiho pribatua
 quickactions-cmd-private = nabigatze pribatua
@@ -346,6 +351,7 @@ identity-connection-secure = Konexio segurua
 identity-connection-failure = Konexioak huts egin du
 identity-connection-internal = { -brand-short-name } orri segurua da hau.
 identity-connection-file = Orri hau zure ordenagailuan biltegiratuta dago.
+identity-connection-associated = Orri hau beste orri batetik kargatu da.
 identity-extension-page = Orri hau hedapen batetik kargatu da.
 identity-active-blocked = { -brand-short-name }(e)k seguruak ez diren orri honetako zatiak blokeatu ditu.
 identity-custom-root = Mozillak onetsi gabeko ziurtagiri-jaulkitzaile batek egiaztatu du konexioa.
@@ -355,6 +361,7 @@ identity-weak-encryption = Orri honek zifraketa ahula erabiltzen du.
 identity-insecure-login-forms = Orri honetan sartutako saio-hasierak arriskuan egon litezke.
 identity-https-only-connection-upgraded = (HTTPSra bihurtu da)
 identity-https-only-label = HTTPS-Only modua
+identity-https-only-label2 = Hobetu automatikoki gune hau konexio seguru batera
 identity-https-only-dropdown-on =
     .label = Aktibatuta
 identity-https-only-dropdown-off =
@@ -363,6 +370,8 @@ identity-https-only-dropdown-off-temporarily =
     .label = Desaktibatuta behin-behinean
 identity-https-only-info-turn-on2 = Aktibatu gune honetarako HTTPS-Only modua, ahal denean { -brand-short-name }(e)k konexioa HTTPSra bihur dezan.
 identity-https-only-info-turn-off2 = Orriak hautsita badirudi, agian HTTPS-Only modua desgaitu nahi duzu gunea HTTP ez-segurua erabiliz berritzeko.
+identity-https-only-info-turn-on3 = Gaitu HTTPS hobekuntzak gune honetarako { -brand-short-name }(e)k ahal denean konexioa hobetzea nahi baduzu.
+identity-https-only-info-turn-off3 = Orriak hautsita badirudi, agian gune honetarako HTTPS hobekuntzak desgaitu nahi dituzu, gunea HTTP ez-segurua erabiliz berritzeko.
 identity-https-only-info-no-upgrade = Ezin da konexioa bihurtu HTTPtik.
 identity-permissions-storage-access-header = Guneen arteko cookieak
 identity-permissions-storage-access-hint = Ondorengo hauek guneen arteko cookie eta datuak erabil ditzakete gune honetan zauden bitartean.
@@ -479,6 +488,9 @@ enable-devtools-popup-description2 = F12 lasterbidea erabiltzeko, ireki lehenik 
 
 ## URL Bar
 
+# This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
+urlbar-search-mode-indicator-close =
+    .aria-label = Itxi
 # This placeholder is used when not in search mode and the user's default search
 # engine is unknown.
 urlbar-placeholder =
@@ -555,6 +567,8 @@ urlbar-result-action-search-w-engine = Bilatu { $engine } erabiliz
 urlbar-result-action-sponsored = Babesleak hornituta
 urlbar-result-action-switch-tab = Aldatu fitxara
 urlbar-result-action-visit = Bisitatu
+# Allows the user to visit a URL that was previously copied to the clipboard.
+urlbar-result-action-visit-from-clipboard = Bisitatu arbeletik
 # Directs a user to press the Tab key to perform a search with the specified
 # engine.
 # Variables
@@ -607,6 +621,11 @@ urlbar-group-search-suggestions =
 # A label shown above Quick Actions in the urlbar results.
 urlbar-group-quickactions =
     .label = Ekintza bizkorrak
+# A label shown above the recent searches group in the urlbar results.
+# Variables
+#  $engine (String): the name of the search engine used to search.
+urlbar-group-recent-searches =
+    .label = Azken bilaketak
 
 ## Reader View toolbar buttons
 
@@ -904,6 +923,24 @@ unified-extensions-button-quarantined =
     .tooltiptext =
         Hedapenak
         Zenbait hedapen ez dira onartzen
+
+## Private browsing reset button
+
+reset-pbm-toolbar-button =
+    .label = Amaitu saio pribatua
+    .tooltiptext = Amaitu saio pribatua
+reset-pbm-panel-heading = Zure saio pribatua amaitu?
+reset-pbm-panel-description = Itxi fitxa pribatu guztiak eta ezabatu historia, cookieak eta guneetako bestelako datu guztiak.
+reset-pbm-panel-always-ask-checkbox =
+    .label = Galdetu beti
+    .accesskey = b
+reset-pbm-panel-cancel-button =
+    .label = Utzi
+    .accesskey = z
+reset-pbm-panel-confirm-button =
+    .label = Ezabatu saioko datuak
+    .accesskey = s
+reset-pbm-panel-complete = Saio pribatuko datuak ezabatuta
 
 ## Autorefresh blocker
 

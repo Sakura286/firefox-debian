@@ -2,8 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-# Localized string used as the dialog window title (a new behavior locked
-# behind the "extensions.abuseReport.openDialog" preference).
+# Localized string used as the dialog window title.
 # "Report" is a noun in this case, "Report for AddonName".
 #
 # Variables:
@@ -47,6 +46,22 @@ abuse-report-messagebar-removed-extension = نشكرك على إرسال الت�
 abuse-report-messagebar-removed-theme = نشكرك على إرسال التقرير. أزلت بنجاح السمة <span data-l10n-name="addon-name">{ $addon-name }</span>.
 abuse-report-messagebar-error = حدث خطأ في إرسال التقرير عن <span data-l10n-name="addon-name">{ $addon-name }</span>.
 abuse-report-messagebar-error-recent-submit = لم يُرسل التقرير عن <span data-l10n-name="addon-name">{ $addon-name }</span> إذ أُرسل تقرير آخر عنها حديثًا.
+abuse-report-messagebar-aborted2 =
+    .message = أُلغي التقرير عن { $addon-name }.
+abuse-report-messagebar-submitting2 =
+    .message = يُرسل تقريرًا عن { $addon-name }.
+abuse-report-messagebar-submitted2 =
+    .message = نشكرك على إرسال التقرير. أتريد إزالة { $addon-name }؟
+abuse-report-messagebar-submitted-noremove2 =
+    .message = نشكرك على إرسال التقرير.
+abuse-report-messagebar-removed-extension2 =
+    .message = نشكرك على إرسال التقرير. أزلت بنجاح الامتداد { $addon-name }.
+abuse-report-messagebar-removed-theme2 =
+    .message = نشكرك على إرسال التقرير. أزلت بنجاح السمة { $addon-name }.
+abuse-report-messagebar-error2 =
+    .message = حدث خطأ في إرسال التقرير عن { $addon-name }.
+abuse-report-messagebar-error-recent-submit2 =
+    .message = لم يُرسل التقرير عن { $addon-name } إذ أُرسل تقرير آخر عنها حديثًا.
 
 ## Message bars actions.
 
@@ -64,6 +79,10 @@ abuse-report-settings-reason-v2 = غيّر محرّك البحث أو الصفح
 abuse-report-settings-suggestions = قبل الإبلاغ عن الامتداد، جرّب تعديل إعداداتك:
 abuse-report-settings-suggestions-search = غيّر إعدادات البحث المبدئية
 abuse-report-settings-suggestions-homepage = غيّر الصفحة الرئيسة وصفحة اللسان الجديد
+abuse-report-broken-suggestions-extension =
+    يبدو أنك حددت علة. بالإضافة إلى تقديم تقرير هنا، أفضل طريقة
+    لحل مشكلة وظيفية هو التواصل مع مطور الامتداد.
+    <a data-l10n-name="support-link"> زُر موقع الامتداد على الويب</a> للحصول على معلومات المطور.
 abuse-report-unwanted-reason-v2 = لم أرده من الأساس ولا أعلم كيف أحذفه
 abuse-report-unwanted-example = أمثلة: أحد التطبيقات ثبّته دون طلب ذلك مني
 abuse-report-other-reason = شيء آخر

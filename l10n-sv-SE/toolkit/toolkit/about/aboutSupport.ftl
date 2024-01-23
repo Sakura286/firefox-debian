@@ -15,6 +15,10 @@ support-addons-type = Typ
 support-addons-enabled = Aktiverad
 support-addons-version = Version
 support-addons-id = ID
+legacy-user-stylesheets-title = Äldre stilmallar för användare
+legacy-user-stylesheets-enabled = Aktiv
+legacy-user-stylesheets-stylesheet-types = Stilmallar
+legacy-user-stylesheets-no-stylesheets-found = Inga stilmallar hittades
 security-software-title = Säkerhetsprogram
 security-software-type = Typ
 security-software-name = Namn
@@ -74,6 +78,7 @@ app-basics-key-mozilla = Nyckel Mozilla Location Service
 app-basics-safe-mode = Felsäkert läge
 app-basics-memory-size = Minnesstorlek (RAM)
 app-basics-disk-available = Tillgängligt diskutrymme
+app-basics-pointing-devices = Pekdon
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
@@ -180,6 +185,21 @@ media-codec-support-codec-name = Namn på codec
 media-codec-support-supported = Stöds
 media-codec-support-unsupported = Stöds inte
 media-codec-support-error = Codec-supportinformation är inte tillgänglig. Försök igen efter att ha spelat upp en mediefil.
+media-codec-support-lack-of-extension = Installera tillägg
+
+## Media Content Decryption Modules (CDM)
+## See EME Spec for more explanation for following technical terms
+## https://w3c.github.io/encrypted-media/
+
+media-content-decryption-modules-title = Information om innehållsdekrypteringsmoduler
+media-key-system-name = Namn på nyckelsystem
+media-video-robustness = Videons robusthet
+media-audio-robustness = Ljudets robusthet
+media-cdm-capabilities = Förmågor
+# Clear Lead isn't defined in the spec, which means the the first few seconds
+# are not encrypted. It allows playback to start without having to wait for
+# license response, improving video start time and user experience.
+media-cdm-clear-lead = Rensa inledning
 
 ##
 
@@ -397,3 +417,10 @@ support-remote-experiments-see-about-studies = Se <a data-l10n-name="support-abo
 support-remote-features-title = Fjärrfunktioner
 support-remote-features-name = Namn
 support-remote-features-status = Status
+
+## Pointing devices
+
+pointing-device-mouse = Mus
+pointing-device-touchscreen = Pekskärm
+pointing-device-pen-digitizer = Digital penna
+pointing-device-none = Inga pekdon

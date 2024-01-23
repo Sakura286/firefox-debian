@@ -18,6 +18,10 @@ support-addons-type = Tipo
 support-addons-enabled = Ativado
 support-addons-version = Versão
 support-addons-id = ID
+legacy-user-stylesheets-title = Folhas de estilo de utilizador legadas
+legacy-user-stylesheets-enabled = Ativo
+legacy-user-stylesheets-stylesheet-types = Folhas de estilo
+legacy-user-stylesheets-no-stylesheets-found = Nenhuma folha de estilo encontrada
 security-software-title = Software de segurança
 security-software-type = Tipo
 security-software-name = Nome
@@ -77,6 +81,7 @@ app-basics-key-mozilla = Chave do serviço de localização da Mozilla
 app-basics-safe-mode = Modo de segurança
 app-basics-memory-size = Tamanho da Memória (RAM)
 app-basics-disk-available = Espaço em disco disponível
+app-basics-pointing-devices = Dispositivos Apontadores
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
@@ -148,7 +153,7 @@ troubleshoot-mode-title = Diagnosticar problemas
 restart-in-troubleshoot-mode-label = Modo de diagnóstico…
 clear-startup-cache-title = Tente limpar a cache de arranque
 clear-startup-cache-label = Limpar cache de arranque ...
-startup-cache-dialog-title2 = Reiniciar o { -brand-short-name } para limpar a cache de arranque?
+startup-cache-dialog-title2 = Reiniciar o { -brand-short-name } para limpar a cache de inicialização?
 startup-cache-dialog-body2 = Isto não irá mudar as suas configurações nem irá remover as extensões.
 restart-button-label = Reiniciar
 
@@ -400,3 +405,10 @@ support-remote-experiments-see-about-studies = Consulte <a data-l10n-name="suppo
 support-remote-features-title = Funcionalidades remotas
 support-remote-features-name = Nome
 support-remote-features-status = Estado
+
+## Pointing devices
+
+pointing-device-mouse = Rato
+pointing-device-touchscreen = Ecrã tátil
+pointing-device-pen-digitizer = Caneta Digitalizadora
+pointing-device-none = Sem dispositivos apontadores

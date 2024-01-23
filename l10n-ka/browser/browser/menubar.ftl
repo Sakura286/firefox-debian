@@ -9,6 +9,12 @@
 # NOTE: For Engineers, please don't re-use these strings outside of the menubar.
 
 
+# NOTE: For English locales, strings in this file should be in APA-style Title Case.
+# See https://apastyle.apa.org/style-grammar-guidelines/capitalization/title-case
+#
+# NOTE: For Engineers, please don't reuse these strings outside of the menubar.
+
+
 ## Application Menu (macOS only)
 
 menu-application-preferences =
@@ -38,11 +44,9 @@ menu-quit =
             [windows] ლ
            *[other] გ
         }
-
 # This menu-quit-mac string is only used on macOS.
 menu-quit-mac =
     .label = დაიხუროს { -brand-shorter-name }
-
 menu-about =
     .label = { -brand-shorter-name } შესახებ
     .accesskey = შ
@@ -221,6 +225,9 @@ menu-history-undo-menu =
     .label = ბოლოს დახურული ჩანართები
 menu-history-undo-window-menu =
     .label = ბოლოს დახურული ფანჯრები
+# "Search" is a verb, as in "Search in History"
+menu-history-search =
+    .label = ძიების ისტორია
 
 ## Bookmarks Menu
 
@@ -233,6 +240,9 @@ menu-bookmark-tab =
     .label = მიმდინარე ჩანართის ჩანიშვნა…
 menu-edit-bookmark =
     .label = ამ სანიშნის ჩასწორება…
+# "Search" is a verb, as in "Search in bookmarks"
+menu-bookmarks-search =
+    .label = სანიშნების ძიება
 menu-bookmarks-all-tabs =
     .label = ყველა ჩანართის ჩანიშვნა...
 menu-bookmarks-toolbar =
@@ -337,3 +347,5 @@ menu-help-report-deceptive-site =
 menu-help-not-deceptive =
     .label = ეს თაღლითური საიტი არაა…
     .accesskey = ე
+menu-report-broken-site =
+    .label = მოხსენება დაზიანებული საიტის შესახებ

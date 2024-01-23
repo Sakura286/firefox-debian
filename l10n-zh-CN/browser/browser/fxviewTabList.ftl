@@ -4,25 +4,20 @@
 
 fxviewtabrow-open-menu-button =
     .title = 打开菜单
-
 # Variables:
 #   $date (string) - Date to be formatted based on locale
 fxviewtabrow-date = { DATETIME($date, dateStyle: "short") }
-
 # Variables:
 #   $time (string) - Time to be formatted based on locale
 fxviewtabrow-time = { DATETIME($time, timeStyle: "short") }
-
 # Variables:
 #   $targetURI (string) - URL of tab that will be opened in the new tab
 fxviewtabrow-tabs-list-tab =
     .title = 新建标签页打开 { $targetURI }
-
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 fxviewtabrow-dismiss-tab-button =
     .title = 关闭 { $tabTitle }
-
 # Used instead of the localized relative time when a timestamp is within a minute or so of now
 fxviewtabrow-just-now-timestamp = 刚刚
 
@@ -44,3 +39,19 @@ fxviewtabrow-save-to-pocket = 保存到 { -pocket-brand-name }
     .accesskey = o
 fxviewtabrow-copy-link = 复制链接
     .accesskey = L
+fxviewtabrow-close-tab = 关闭标签页
+    .accesskey = C
+fxviewtabrow-move-tab = 移动标签页
+    .accesskey = v
+fxviewtabrow-move-tab-start = 移动到开头
+    .accesskey = S
+fxviewtabrow-move-tab-end = 移动到末尾
+    .accesskey = E
+fxviewtabrow-move-tab-window = 移动到新窗口
+    .accesskey = W
+fxviewtabrow-send-tab = 发送标签页到设备
+    .accesskey = n
+# Variables:
+#   $tabTitle (string) - Title of the tab to which the context menu is associated
+fxviewtabrow-options-menu-button =
+    .title = { $tabTitle } - 标签页选项

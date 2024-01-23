@@ -18,6 +18,10 @@ support-addons-type = Tyyppi
 support-addons-enabled = Käytössä
 support-addons-version = Versio
 support-addons-id = ID
+legacy-user-stylesheets-title = Vanhennetut käyttäjien tyylimäärittelyt
+legacy-user-stylesheets-enabled = Aktiivinen
+legacy-user-stylesheets-stylesheet-types = Tyylimäärittelyt
+legacy-user-stylesheets-no-stylesheets-found = Tyylimäärittelyjä ei löytynyt
 security-software-title = Tietoturvaohjelmat
 security-software-type = Tyyppi
 security-software-name = Nimi
@@ -73,6 +77,7 @@ app-basics-key-mozilla = Mozilla Location Service -avain
 app-basics-safe-mode = Vikasietotila
 app-basics-memory-size = Muistin koko (RAM)
 app-basics-disk-available = Levytilaa käytettävissä
+app-basics-pointing-devices = Osoitinlaitteet
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
@@ -179,6 +184,7 @@ media-codec-support-codec-name = Koodekin nimi
 media-codec-support-supported = Tuettu
 media-codec-support-unsupported = Ei tuettu
 media-codec-support-error = Koodekkitukitietoja ei ole saatavilla. Yritä uudelleen mediatiedoston toiston jälkeen.
+media-codec-support-lack-of-extension = Asenna laajennus
 
 ##
 
@@ -396,3 +402,10 @@ support-remote-experiments-see-about-studies = Sivulta <a data-l10n-name="suppor
 support-remote-features-title = Etäominaisuudet
 support-remote-features-name = Nimi
 support-remote-features-status = Tila
+
+## Pointing devices
+
+pointing-device-mouse = Hiiri
+pointing-device-touchscreen = Kosketusnäyttö
+pointing-device-pen-digitizer = Digitaalinen kynä
+pointing-device-none = Ei osoitinlaitteita

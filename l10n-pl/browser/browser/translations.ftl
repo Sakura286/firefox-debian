@@ -5,10 +5,28 @@
 # The button for "Firefox Translations" in the url bar.
 urlbar-translations-button =
     .tooltiptext = Przetłumacz tę stronę
-
+# The button for "Firefox Translations" in the url bar. Note that here "Beta" should
+# not be translated, as it is a reflection of the un-localized BETA icon that is in the
+# panel.
+urlbar-translations-button2 =
+    .tooltiptext = Przetłumacz tę stronę – Beta
+# Note that here "Beta" should not be translated, as it is a reflection of the
+# un-localized BETA icon that is in the panel.
+urlbar-translations-button-intro =
+    .tooltiptext = Wypróbuj prywatne tłumaczenia w { -brand-shorter-name(case: "loc") } – Beta
+# If your language requires declining the language name, a possible solution
+# is to adapt the structure of the phrase, or use a support noun, e.g.
+# `Page translated from: { $fromLanguage }. Current target language: { $toLanguage }`
+#
+# Variables:
+#   $fromLanguage (string) - The original language of the document.
+#   $toLanguage (string) - The target language of the translation.
+urlbar-translations-button-translated =
+    .tooltiptext = Oryginalny język strony: { $fromLanguage }. Obecny język strony: { $toLanguage }
+urlbar-translations-button-loading =
+    .tooltiptext = Trwa tłumaczenie
 translations-panel-settings-button =
     .aria-label = Ustawienia tłumaczenia
-
 # Text displayed on a language dropdown when the language is in beta
 # Variables:
 #   $language (string) - The localized display name of the detected language
@@ -20,7 +38,8 @@ translations-panel-displayname-beta =
 translations-panel-settings-manage-languages =
     .label = Zarządzaj językami
 translations-panel-settings-about = Informacje o tłumaczeniach w { -brand-shorter-name(case: "loc") }
-
+translations-panel-settings-about2 =
+    .label = Informacje o tłumaczeniach w { -brand-shorter-name(case: "loc") }
 # Text displayed for the option to always translate a given language
 # Variables:
 #   $language (string) - The localized display name of the detected language
@@ -28,7 +47,8 @@ translations-panel-settings-always-translate-language =
     .label = Zawsze tłumacz ten język ({ $language })
 translations-panel-settings-always-translate-unknown-language =
     .label = Zawsze tłumacz ten język
-
+translations-panel-settings-always-offer-translation =
+    .label = Zawsze proponuj tłumaczenie
 # Text displayed for the option to never translate a given language
 # Variables:
 #   $language (string) - The localized display name of the detected language
@@ -36,7 +56,6 @@ translations-panel-settings-never-translate-language =
     .label = Nigdy nie tłumacz tego języka ({ $language })
 translations-panel-settings-never-translate-unknown-language =
     .label = Nigdy nie tłumacz tego języka
-
 # Text displayed for the option to never translate this website
 translations-panel-settings-never-translate-site =
     .label = Nigdy nie tłumacz tej witryny
@@ -51,13 +70,14 @@ translations-panel-translate-button-loading =
     .label = Proszę czekać…
 translations-panel-translate-cancel =
     .label = Anuluj
-
+translations-panel-learn-more-link = Więcej informacji
+translations-panel-intro-header = Wypróbuj prywatne tłumaczenia w { -brand-shorter-name(case: "loc") }
+translations-panel-intro-description = Ze względu na Twoją prywatność tłumaczenia nigdy nie opuszczają Twojego urządzenia. Wkrótce nowe języki i ulepszenia!
 translations-panel-error-translating = Wystąpił problem przy tłumaczeniu. Spróbuj ponownie.
 translations-panel-error-load-languages = Nie można wczytać języków
 translations-panel-error-load-languages-hint = Sprawdź połączenie z Internetem i spróbuj ponownie.
 translations-panel-error-load-languages-hint-button =
     .label = Spróbuj ponownie
-
 translations-panel-error-unsupported = Tłumaczenie nie jest dostępne dla tej strony
 translations-panel-error-dismiss-button =
     .label = OK
@@ -106,16 +126,23 @@ translations-manage-description = Pobierz języki do tłumaczenia bez dostępu d
 translations-manage-all-language = Wszystkie języki
 translations-manage-download-button = Pobierz
 translations-manage-delete-button = Usuń
-translations-manage-language-download-button =
-    .label = Pobierz
-    .accesskey = P
-translations-manage-language-delete-button =
-    .label = Usuń
-    .accesskey = U
 translations-manage-error-download = Wystąpił problem przy pobieraniu plików językowych. Spróbuj ponownie.
 translations-manage-error-delete = Wystąpił błąd podczas usuwania plików językowych. Spróbuj ponownie.
+translations-manage-intro = Ustaw preferencje dotyczące języka i tłumaczenia witryn oraz zarządzaj językami zainstalowanymi do tłumaczenia bez dostępu do Internetu.
+translations-manage-install-description = Zainstaluj języki do tłumaczenia bez dostępu do Internetu
+translations-manage-language-install-button =
+    .label = Zainstaluj
+translations-manage-language-install-all-button =
+    .label = Zainstaluj wszystkie
+    .accesskey = Z
+translations-manage-language-remove-button =
+    .label = Usuń
+translations-manage-language-remove-all-button =
+    .label = Usuń wszystkie
+    .accesskey = U
+translations-manage-error-install = Wystąpił problem przy instalacji plików językowych. Spróbuj ponownie.
+translations-manage-error-remove = Wystąpił błąd podczas usuwania plików językowych. Spróbuj ponownie.
 translations-manage-error-list = Pobranie listy języków dostępnych do tłumaczenia się nie powiodło. Odśwież stronę, aby spróbować ponownie.
-
 translations-settings-title =
     .title = Ustawienia tłumaczeń
     .style = min-width: 36em

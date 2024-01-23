@@ -5,7 +5,15 @@
 # The button for "Firefox Translations" in the url bar.
 urlbar-translations-button =
     .tooltiptext = Traduzir esta página
-
+# The button for "Firefox Translations" in the url bar. Note that here "Beta" should
+# not be translated, as it is a reflection of the un-localized BETA icon that is in the
+# panel.
+urlbar-translations-button2 =
+    .tooltiptext = Traduzir esta página - Beta
+# Note that here "Beta" should not be translated, as it is a reflection of the
+# un-localized BETA icon that is in the panel.
+urlbar-translations-button-intro =
+    .tooltiptext = Experimente o sistema de tradução do { -brand-shorter-name } que respeita sua privacidade - Beta
 # If your language requires declining the language name, a possible solution
 # is to adapt the structure of the phrase, or use a support noun, e.g.
 # `Page translated from: { $fromLanguage }. Current target language: { $toLanguage }`
@@ -15,13 +23,10 @@ urlbar-translations-button =
 #   $toLanguage (string) - The target language of the translation.
 urlbar-translations-button-translated =
     .tooltiptext = Página traduzida de { $fromLanguage } para { $toLanguage }
-
 urlbar-translations-button-loading =
     .tooltiptext = Tradução em andamento
-
 translations-panel-settings-button =
     .aria-label = Gerenciar configurações de tradução
-
 # Text displayed on a language dropdown when the language is in beta
 # Variables:
 #   $language (string) - The localized display name of the detected language
@@ -32,8 +37,9 @@ translations-panel-displayname-beta =
 
 translations-panel-settings-manage-languages =
     .label = Gerenciar idiomas
-translations-panel-settings-about = Sobre traduções no { -brand-shorter-name }
-
+translations-panel-settings-about = Sobre tradução no { -brand-shorter-name }
+translations-panel-settings-about2 =
+    .label = Sobre tradução no { -brand-shorter-name }
 # Text displayed for the option to always translate a given language
 # Variables:
 #   $language (string) - The localized display name of the detected language
@@ -41,7 +47,8 @@ translations-panel-settings-always-translate-language =
     .label = Sempre traduzir de { $language }
 translations-panel-settings-always-translate-unknown-language =
     .label = Sempre traduzir deste idioma
-
+translations-panel-settings-always-offer-translation =
+    .label = Sempre oferecer tradução
 # Text displayed for the option to never translate a given language
 # Variables:
 #   $language (string) - The localized display name of the detected language
@@ -49,7 +56,6 @@ translations-panel-settings-never-translate-language =
     .label = Nunca traduzir de { $language }
 translations-panel-settings-never-translate-unknown-language =
     .label = Nunca traduzir deste idioma
-
 # Text displayed for the option to never translate this website
 translations-panel-settings-never-translate-site =
     .label = Nunca traduzir este site
@@ -64,13 +70,14 @@ translations-panel-translate-button-loading =
     .label = Aguarde…
 translations-panel-translate-cancel =
     .label = Cancelar
-
+translations-panel-learn-more-link = Saiba mais
+translations-panel-intro-header = Experimente o sistema de tradução do { -brand-shorter-name } que respeita sua privacidade
+translations-panel-intro-description = Para sua privacidade, o texto de tradução nunca sai do seu dispositivo. Novos idiomas e melhorias em breve!
 translations-panel-error-translating = Houve um problema ao traduzir. Tente novamente.
 translations-panel-error-load-languages = Não foi possível carregar idiomas
 translations-panel-error-load-languages-hint = Verifique sua conexão com a internet e tente novamente.
 translations-panel-error-load-languages-hint-button =
     .label = Tentar novamente
-
 translations-panel-error-unsupported = Não está disponível traduzir esta página
 translations-panel-error-dismiss-button =
     .label = Entendi
@@ -90,7 +97,7 @@ translations-panel-error-unsupported-hint-unknown = Desculpe, ainda não oferece
 ## translate them as `Source language:` and `Target language:`
 
 translations-panel-from-label = Traduzir de
-translations-panel-to-label = Traduza para
+translations-panel-to-label = Traduzir para
 
 ## The translation panel appears from the url bar, and this view is the "restore" view
 ## that lets a user restore a page to the original language, or translate into another
@@ -111,7 +118,7 @@ translations-panel-restore-button =
 
 ## Firefox Translations language management in about:preferences.
 
-translations-manage-header = Traduções
+translations-manage-header = Tradução
 translations-manage-settings-button =
     .label = Configurações…
     .accesskey = C
@@ -119,16 +126,23 @@ translations-manage-description = Baixar idiomas para traduzir sem acessar a int
 translations-manage-all-language = Todos os idiomas
 translations-manage-download-button = Baixar
 translations-manage-delete-button = Excluir
-translations-manage-language-download-button =
-    .label = Baixar
-    .accesskey = B
-translations-manage-language-delete-button =
-    .label = Excluir
-    .accesskey = E
 translations-manage-error-download = Houve um problema ao baixar os arquivos de idioma. Tente novamente.
 translations-manage-error-delete = Houve um erro ao excluir os arquivos de idioma. Tente novamente.
+translations-manage-intro = Defina suas preferências de idioma e tradução de sites e gerencie os idiomas instalados para traduzir sem acessar a internet.
+translations-manage-install-description = Instalar idiomas para traduzir sem acessar a internet
+translations-manage-language-install-button =
+    .label = Instalar
+translations-manage-language-install-all-button =
+    .label = Instalar todos
+    .accesskey = I
+translations-manage-language-remove-button =
+    .label = Remover
+translations-manage-language-remove-all-button =
+    .label = Remover todos
+    .accesskey = e
+translations-manage-error-install = Houve um problema ao instalar os arquivos de idioma. Tente novamente.
+translations-manage-error-remove = Houve um erro ao remover os arquivos de idioma. Tente novamente.
 translations-manage-error-list = Falha ao obter a lista de idiomas disponíveis para tradução. Atualize a página para tentar novamente.
-
 translations-settings-title =
     .title = Configurações de tradução
     .style = min-width: 36em

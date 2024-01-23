@@ -20,7 +20,6 @@ newtab-personalize-dialog-label =
 newtab-search-box-search-button =
     .title = Eheka
     .aria-label = Eheka
-
 # Variables:
 #   $engine (string) - The name of the user's default search engine
 newtab-search-box-handoff-text = Eheka { $engine } ndive térã emoinge kundaharape
@@ -35,7 +34,6 @@ newtab-search-box-handoff-input-no-engine =
     .placeholder = Eheka térã ehai kundaharape
     .title = Eheka térã ehai kundaharape
     .aria-label = Eheka térã ehai kundaharape
-
 newtab-search-box-text = Eheka ñandutípe
 newtab-search-box-input =
     .placeholder = Eheka ñandutípe
@@ -50,15 +48,13 @@ newtab-topsites-edit-shortcut-header = Mbopya’eha mbosako’i
 newtab-topsites-title-label = Teratee
 newtab-topsites-title-input =
     .placeholder = Ehai herarã
-
 newtab-topsites-url-label = URL
 newtab-topsites-url-input =
     .placeholder = Ehai térã emboja peteĩ URL
 newtab-topsites-url-validation = Oñeikotevẽ URL oiko porãva
-
-newtab-topsites-image-url-label = URL ra’anga ñemomba’etepyre
-newtab-topsites-use-image-link = Ta’anga ñemomba’etepyre…
-newtab-topsites-image-validation = Ta’anga nehenyhẽkuái. Eipuru peteĩ URL iñambuéva.
+newtab-topsites-image-url-label = URL ra’ãnga ñemomba’etepyre
+newtab-topsites-use-image-link = Ta’ãnga ñemomba’etepyre…
+newtab-topsites-image-validation = Ta’ãnga nehenyhẽkuái. Eiporu peteĩ URL iñambuéva.
 
 ## Top Sites - General form dialog buttons. These are verbs/actions.
 
@@ -84,12 +80,10 @@ newtab-topsite-sponsored = Pytyvõpyréva
 newtab-menu-section-tooltip =
     .title = Eike poravorãme
     .aria-label = Eike poravorãme
-
 # Tooltip for dismiss button
 newtab-dismiss-button-tooltip =
     .title = Mboguete
     .aria-label = Mboguete
-
 # This tooltip is for the context menu of Pocket cards or Topsites
 # Variables:
 #   $title (string) - The label or hostname of the site. This is for screen readers when the context menu button is focused/active.
@@ -147,7 +141,7 @@ newtab-menu-remove-download = Emboguepa tembiasakuégui
 newtab-menu-show-file =
     { PLATFORM() ->
         [macos] Ehechauka Finder-pe
-       *[other] Embojuruja ñongatuha guerekopýva
+       *[other] Embojuruja ñongatuha guerekopy
     }
 newtab-menu-open-file = Embojuruja marandurenda
 
@@ -161,17 +155,14 @@ newtab-label-removed-bookmark = Techaukaha mboguepyre
 newtab-label-recommended = Ojehechajepíva
 newtab-label-saved = { -pocket-brand-name }-pe ñongatupyre
 newtab-label-download = Mboguejypyre
-
 # This string is used in the story cards to indicate sponsored content
 # Variables:
 #   $sponsorOrSource (string) - The name of a company or their domain
 newtab-label-sponsored = { $sponsorOrSource } · Tepyme’ẽmbyre
-
 # This string is used at the bottom of story cards to indicate sponsored content
 # Variables:
 #   $sponsor (string) - The name of a sponsor
 newtab-label-sponsored-by = Ohepyme’ẽva { $sponsor }
-
 # This string is used under the image of story cards to indicate source and time to read
 # Variables:
 #   $source (string) - The name of a company or their domain
@@ -183,7 +174,7 @@ newtab-label-source-read-time = { $source } · { $timeToRead } min
 
 newtab-section-menu-remove-section = Emboguete vore
 newtab-section-menu-collapse-section = Embopytupa vore
-newtab-section-menu-expand-section = Emyasãi vore
+newtab-section-menu-expand-section = Emoasãi vore
 newtab-section-menu-manage-section = Eñangareko vorére
 newtab-section-menu-manage-webext = Emongu’e jepysokue
 newtab-section-menu-add-topsite = Embojuaju Tenda ojeikeveha
@@ -197,7 +188,7 @@ newtab-section-menu-privacy-notice = Marandu’i ñemiguáva
 newtab-section-collapse-section-label =
     .aria-label = Emonichĩ vore
 newtab-section-expand-section-label =
-    .aria-label = Emyasãi vore
+    .aria-label = Emoasãi vore
 
 ## Section Headers.
 
@@ -210,7 +201,6 @@ newtab-section-header-pocket = { $provider } he’i ndéve reike hag̃ua
 ## Empty Section States: These show when there are no more items in a section. Ex. When there are no more Pocket story recommendations, in the space where there would have been stories, this is shown instead.
 
 newtab-empty-section-highlights = Eñepyrũ eikundaha ha rohechaukáta ndéve mba’ehai, mba’erecharã oĩva ha ambue ñandutirenda reikeva’ekue ýrõ rembotechaukava’ekue.
-
 # Ex. When there are no more Pocket story recommendations, in the space where there would have been stories, this is shown instead.
 # Variables:
 #   $provider (string) - Name of the content provider for this section, e.g "Pocket".
@@ -235,10 +225,6 @@ newtab-pocket-learn-more = Kuaave
 newtab-pocket-cta-button = Eguereko { -pocket-brand-name }
 newtab-pocket-cta-text = Eñongatu umi eipotáva tembiasakue { -pocket-brand-name }-pe ha emombarete ne akã ñemoñe’ẽ ha’evévape.
 newtab-pocket-pocket-firefox-family = { -pocket-brand-name } ha’e { -brand-product-name } pehẽngue
-
-## Pocket Final Card Section.
-## This is for the final card in the Pocket grid.
-
 # A save to Pocket button that shows over the card thumbnail on hover.
 newtab-pocket-save = Ñongatu
 newtab-pocket-saved = Ñongatupyre
@@ -246,6 +232,7 @@ newtab-pocket-saved = Ñongatupyre
 ## Pocket content onboarding experience dialog and modal for new users seeing the Pocket section for the first time, shown as the first item in the Pocket section.
 
 newtab-pocket-onboarding-discover = Ehecha ñandutigua iporãvéva
+newtab-pocket-onboarding-cta = { -pocket-brand-name } ohecha hetaichagua ñemomarandu oguerukuaa hag̃ua tetepy maranduverã, py’aho ha jerovia añete ne kundahára rehe { -brand-product-name }.
 
 ## Error Fallback Content.
 ## This message and suggested action link are shown in each section of UI that fails to render.
@@ -257,6 +244,9 @@ newtab-error-fallback-refresh-link = Kuatiarogue mbopiro’y eñepyrũjey hag̃u
 
 newtab-custom-shortcuts-title = Jeike pya’eha
 newtab-custom-shortcuts-subtitle = Tenda eñongatúva térã eikeha
+newtab-custom-shortcuts-toggle =
+    .label = Jeike pya’eha
+    .description = Tenda eñongatúva térã eikeha
 # Variables
 #   $num (number) - Number of rows to display
 newtab-custom-row-selector =
@@ -267,9 +257,15 @@ newtab-custom-row-selector =
 newtab-custom-sponsored-sites = Jeike pya’eha jehepyme’ẽpyre
 newtab-custom-pocket-title = { -pocket-brand-name } oñe’ẽporãha
 newtab-custom-pocket-subtitle = Tetepy iporãva { -pocket-brand-name } oiporavopyre, { -brand-product-name } mba’éva pegua
+newtab-custom-pocket-toggle =
+    .label = { -pocket-brand-name } oñe’ẽporãha
+    .description = Tetepy iporãva { -pocket-brand-name } oiporavopyre, { -brand-product-name } mba’éva pegua
 newtab-custom-pocket-sponsored = Tembiasakue jehepyme’ẽguáva
 newtab-custom-pocket-show-recent-saves = Ehechauka eñongaturamóva
 newtab-custom-recent-title = Tembiapo ramovegua
 newtab-custom-recent-subtitle = Tenda jeporavo ha tetepy ramovegua
+newtab-custom-recent-toggle =
+    .label = Tembiapo ramovegua
+    .description = Tenda jeporavo ha tetepy ramovegua
 newtab-custom-close-button = Mboty
 newtab-custom-settings = Eñangareko hetave ñembohekóre

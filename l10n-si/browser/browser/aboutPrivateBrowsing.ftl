@@ -7,27 +7,25 @@ privatebrowsingpage-open-private-window-label = පෞද්. කවුළුව
 about-private-browsing-search-placeholder = වියමන තුළ සොයන්න
 about-private-browsing-info-title = ඔබ පෞද්. කවුළුවක සිටියි
 about-private-browsing-search-btn =
-    .title = වියමනහි සොයන්න
+    .title = සොයන්න
 # Variables
 #  $engine (String): the name of the user's default search engine
 about-private-browsing-handoff =
-    .title = { $engine } සමඟ සොයන්න හෝ ලිපිනය යොදන්න
+    .title = { $engine } සමඟ සොයන්න හෝ ලිපිනය ලියන්න
 about-private-browsing-handoff-no-engine =
-    .title = සොයන්න හෝ ලිපිනය යොදන්න
+    .title = සොයන්න හෝ ලිපිනය ලියන්න
 # Variables
 #  $engine (String): the name of the user's default search engine
-about-private-browsing-handoff-text = { $engine } සමඟ සොයන්න හෝ ලිපිනය යොදන්න
-about-private-browsing-handoff-text-no-engine = සොයන්න හෝ ලිපිනය යොදන්න
+about-private-browsing-handoff-text = { $engine } සමඟ සොයන්න හෝ ලිපිනය ලියන්න
+about-private-browsing-handoff-text-no-engine = සොයන්න හෝ ලිපිනය ලියන්න
 about-private-browsing-not-private = ඔබ දැනට සිටින්නේ පෞද්ගලික කවුළුවක නොවේ.
-about-private-browsing-info-description-private-window = පෞද්. කවුළුව: ඔබ සියළු පෞද්. කවුළු වසා දැමූ විටෙක { -brand-short-name } විසින් ඔබගේ සෙවුම් සහ පිරික්සුම් ඉතිහාසය හිස් කෙරේ. මෙය ඔබව නිර්නාමික නොකරයි.
+about-private-browsing-info-description-private-window = පෞද්. කවුළුව: ඔබ සියළුම පෞද්. කවුළු වසා දැමූ විට { -brand-short-name } ඔබගේ සෙවුම් සහ පිරික්සුම් ඉතිහාසය හිස් කෙරේ. මෙය ඔබව නිර්නාමික නොකරයි.
 about-private-browsing-info-description-simplified = ඔබ සියළුම පෞද්. කවුළු වසා දැමූ විට { -brand-short-name } ඔබගේ සෙවුම් සහ පිරික්සුම් ඉතිහාසය හිස් කරයි, නමුත් මෙය ඔබව නිර්නාමික නොකරයි.
 about-private-browsing-learn-more-link = තව දැනගන්න
-
 about-private-browsing-hide-activity = පිරික්සන සෑම තැනකින්ම ඔබගේ ක්‍රියාකාරකම් හා ස්ථානය සඟවන්න
 about-private-browsing-get-privacy = පිරික්සන සැමතැනට පෞද්ගලිකත්‍ව රැකවරණය ලබා ගන්න
 about-private-browsing-hide-activity-1 = පිරික්සුම් ක්‍රියාකාරකම් සහ ස්ථානය { -mozilla-vpn-brand-name } මගින් සඟවන්න. තනි එබීමකින් පොදු වයි-ෆයි හරහා පවා ආරක්‍ෂිත සම්බන්ධතාවයක් සාදයි.
 about-private-browsing-prominent-cta = { -mozilla-vpn-brand-name } සමඟ රහසිගතව සිටින්න
-
 about-private-browsing-focus-promo-cta = { -focus-brand-name } බාගන්න
 about-private-browsing-focus-promo-header = { -focus-brand-name }: යන ගමන් රහසිගතව පිරික්සන්න
 about-private-browsing-focus-promo-text = අපගේ සපර්පිත පෞද්ගලික පිරික්සුම් ජංගම යෙදුම සැමවිට ඔබගේ ඉතිහාසය හා දත්තකඩ හිස් කරයි.
@@ -38,7 +36,6 @@ about-private-browsing-focus-promo-header-b = දුරකථනයෙන් ද
 about-private-browsing-focus-promo-text-b = ඔබගේ ප්‍රධාන ජංගම අතිරික්සුවෙහි දැකීමට අපේක්‍ෂා නොකරන පෞද්ගලික සෙවීම් සඳහා { -focus-brand-name } භාවිතා කරන්න.
 about-private-browsing-focus-promo-header-c = දුරකථනයට ඊළඟ මට්ටමේ පෞද්ගලිකත්‍වය
 about-private-browsing-focus-promo-text-c = { -focus-brand-name } දැන්වීම් සහ ලුහුබැඳීම් අවහිර කරන සැමවිට ඔබගේ ඉතිහාසය හිස් කරයි.
-
 # This string is the title for the banner for search engine selection
 # in a private window.
 # Variables:
@@ -51,7 +48,6 @@ about-private-browsing-search-banner-description =
     }
 about-private-browsing-search-banner-close-button =
     .aria-label = වසන්න
-
 about-private-browsing-promo-close-button =
     .title = වසන්න
 
@@ -71,3 +67,7 @@ about-private-browsing-pin-promo-title = සුරකින ලද දත්ත�
 # in your language: `See fewer cookie requests`.
 about-private-browsing-cookie-banners-promo-header = දත්තකඩ පතාක ඉවරයි!
 about-private-browsing-cookie-banners-promo-button = දත්තකඩ පතාක අවම කරන්න
+about-private-browsing-cookie-banners-promo-message = { -brand-short-name } සඳහා ඔබ වෙනුවෙන් දත්තකඩ උත්පතන වලට ස්වයංක්‍රීයව පිළිතුරු දීමට ඉඩ දෙන්න. එවිට, අවධානය වෙනතකට යොමු නොකර දිගටම පිරික්සීමට හැකිය. { -brand-short-name } හැකි නම් සියළුම ඉල්ලීම් ප්‍රතික්‍ෂේප කරයි.
+
+## Strings for Felt Privacy v1 experiments in 119
+

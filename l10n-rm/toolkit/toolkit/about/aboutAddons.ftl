@@ -156,12 +156,19 @@ addon-sitepermission-host = Autorisaziuns per la website { $host }
 
 extensions-warning-safe-mode = Tut ils supplements èn vegnids deactivads dal modus segirà.
 extensions-warning-check-compatibility = Il test da cumpatibilitad per supplements è deactivà. I po esser che supplements incumpatibels èn installads.
+extensions-warning-safe-mode2 =
+    .message = Tut ils supplements èn vegnids deactivads dal modus segirà.
+extensions-warning-check-compatibility2 =
+    .message = Il test da cumpatibilitad per supplements è deactivà. I po esser che supplements incumpatibels èn installads.
 extensions-warning-check-compatibility-button = Activar
     .title = Activar il test da cumpatibilitad dals supplements
 extensions-warning-update-security = Il test da segirezza per l'actualisaziun da supplements è deactivà. Eventualmain pon actualisaziuns donnegiar tes computer.
+extensions-warning-update-security2 =
+    .message = Il test da segirezza per l'actualisaziun da supplements è deactivà. Eventualmain pon actualisaziuns donnegiar tes computer.
 extensions-warning-update-security-button = Activar
     .title = Activar il test da segirezza per l'actualisaziun da supplements
-extensions-warning-imported-addons = Finescha per plaschair l'installaziun da las extensiuns importadas en { -brand-short-name }.
+extensions-warning-imported-addons2 =
+    .message = Finescha per plaschair l'installaziun da las extensiuns importadas en { -brand-short-name }.
 extensions-warning-imported-addons-button = Installar las extensiuns
 
 ## Strings connected to add-on updates
@@ -227,6 +234,11 @@ shortcuts-duplicate = Cumbinaziun da tastas occupada dublamain
 # Variables:
 #   $shortcut (string) - Shortcut string for the add-on
 shortcuts-duplicate-warning-message = { $shortcut } vegn utilisà sco cumbinaziun da tastas per plirs cumonds. Cumbinaziuns da tastas duplitgadas pon chaschunar cumportaments nunprevis.
+# String displayed when a keyboard shortcut is already assigned to more than one add-on
+# Variables:
+#   $shortcut (string) - Shortcut string for the add-on
+shortcuts-duplicate-warning-message2 =
+    .message = { $shortcut } vegn utilisà sco cumbinaziun da tastas per plirs cumonds. Cumbinaziuns da tastas duplitgadas pon chaschunar cumportaments nunprevis.
 # String displayed when a keyboard shortcut is already used by another add-on
 # Variables:
 #   $addon (string) - Name of the add-on
@@ -255,6 +267,9 @@ discopane-intro =
     prestaziun e funcziunalitad maximala.
 # Notice to make user aware that the recommendations are personalized.
 discopane-notice-recommendations = Tschertas da questas recumandaziuns èn persunalisadas. Ellas sa basan sin autras extensiuns installadas, preferenzas dal profil e statisticas davart l'utilisaziun.
+# Notice to make user aware that the recommendations are personalized.
+discopane-notice-recommendations2 =
+    .message = Tschertas da questas recumandaziuns èn persunalisadas. Ellas sa basan sin autras extensiuns installadas, preferenzas dal profil e statisticas davart l'utilisaziun.
 discopane-notice-learn-more = Ulteriuras infurmaziuns
 privacy-policy = Directivas per la protecziun da datas
 # Refers to the author of an add-on, shown below the name of the add-on.
@@ -318,6 +333,9 @@ addon-detail-homepage-label = Pagina d'internet
 addon-detail-rating-label = Valitaziun
 # Message for add-ons with a staged pending update.
 install-postponed-message = Questa extensiun vegn actualisada cura che { -brand-short-name } vegn reavià.
+# Message for add-ons with a staged pending update.
+install-postponed-message2 =
+    .message = Questa extensiun vegn actualisada cura che { -brand-short-name } vegn reavià.
 install-postponed-button = Actualisar ussa
 # The average rating that the add-on has received.
 # Variables:
@@ -342,6 +360,10 @@ addon-detail-reviews-link =
 # Variables:
 #   $addon (string) - Name of the add-on
 pending-uninstall-description = <span data-l10n-name="addon-name">{ $addon }</span> è vegnì allontanà.
+# Variables:
+#   $addon (string) - Name of the add-on
+pending-uninstall-description2 =
+    .message = { $addon } è vegnì allontanà.
 pending-uninstall-undo-button = Revocar
 addon-detail-updates-label = Permetter actualisaziuns automaticas
 addon-detail-updates-radio-default = Standard
@@ -438,13 +460,36 @@ addon-page-options-button =
 # Variables:
 #   $version (string) - Application version.
 details-notification-incompatible = { $name } n'è betg cumpatibel cun { -brand-short-name } { $version }.
+# Variables:
+#   $version (string) - Application version.
+details-notification-incompatible2 =
+    .message = { $name } n'è betg cumpatibel cun { -brand-short-name } { $version }.
 details-notification-incompatible-link = Ulteriuras infurmaziuns
 details-notification-unsigned-and-disabled = Impussibel da verifitgar { $name } per l'utilisaziun en { -brand-short-name }. Il suplement è vegnì deactivà.
+details-notification-unsigned-and-disabled2 =
+    .message = Impussibel da verifitgar { $name } per l'utilisaziun en { -brand-short-name }. Il suplement è vegnì deactivà.
 details-notification-unsigned-and-disabled-link = Ulteriuras infurmaziuns
 details-notification-unsigned = Impussibel da verifitgar { $name } per l'utilisaziun en { -brand-short-name }. Cuntinuar cun precauziun.
+details-notification-unsigned2 =
+    .message = Impussibel da verifitgar { $name } per l'utilisaziun en { -brand-short-name }. Cuntinuar cun precauziun.
 details-notification-unsigned-link = Ulteriuras infurmaziuns
 details-notification-blocked = { $name } è vegnì deactivà pervia da problems da segirezza u da stabilitad.
+details-notification-blocked2 =
+    .message = { $name } è vegnì deactivà pervia da problems da segirezza u da stabilitad.
 details-notification-blocked-link = Dapli infurmaziuns
 details-notification-softblocked = { $name } po chaschunar problems da segirezza u da stabilitad.
+details-notification-softblocked2 =
+    .message = { $name } po chaschunar problems da segirezza u da stabilitad.
 details-notification-softblocked-link = Ulteriuras infurmaziuns
 details-notification-gmp-pending = { $name } vegn installà en curt mument.
+details-notification-gmp-pending2 =
+    .message = { $name } vegn installà en curt mument.
+
+## Gecko Media Plugins (GMPs)
+
+plugins-gmp-license-info = Infurmaziuns da licenza
+plugins-gmp-privacy-info = Infurmaziuns davart la protecziun da datas
+plugins-openh264-name = Codec da video OpenH264, purschì da Cisco Systems, Inc.
+plugins-openh264-description = Quest plug-in è vegnì installà automaticamain da Mozilla per ademplir la specificaziun da WebRTC e per pussibilitar la videotelefonia da WebRTC cun apparats che basegnan il codec da video H.264. Visita http://www.openh264.org/ per studegiar il code da funtauna dal codec e per emprender dapli davart l'implementaziun.
+plugins-widevine-name = Modul «Widevine Content Decryption», purschì da Google Inc.
+plugins-widevine-description = Quest plug-in pussibilitescha la lectura da medias criptadas tenor la specificaziun Encrypted Media Extensions. Websites utiliseschan per il pli medias criptadas per evitar che products da multimedia mess en vendita vegnian copiads. Visitescha https://www.w3.org/TR/encrypted-media/ per ulteriuras infurmaziuns davart medias criptadas.

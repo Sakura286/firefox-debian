@@ -3,11 +3,22 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = ウェブサイトに “Do Not Track” 信号を送り、追跡されたくないことを知らせます。
+do-not-track-description2 =
+    .label = ウェブサイトに “Do Not Track” 要求を送る
+    .accesskey = d
 do-not-track-learn-more = 詳細情報
 do-not-track-option-default-content-blocking-known =
     .label = 既知のトラッカーをブロックする設定時のみ
 do-not-track-option-always =
     .label = 常に送る
+global-privacy-control-description =
+    .label = ウェブサイトにユーザーデータの販売や共有の拒否を通知する
+    .accesskey = s
+non-technical-privacy-header = ウェブサイトのプライバシー設定
+# Do not translate.
+# "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
+# included to facilitate power-user search of the about:preferences page.
+global-privacy-control-search = Global Privacy Control (GPC)
 settings-page-title = 設定
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
@@ -71,17 +82,6 @@ restart-later = 後で再起動
 ## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
 ##
 ## Variables:
-##   $name (String): name of the extension
-
-
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
@@ -127,6 +127,10 @@ set-as-my-default-browser =
 startup-restore-windows-and-tabs =
     .label = 前回のウィンドウとタブを開く
     .accesskey = s
+windows-launch-on-login =
+    .label = コンピューターの起動時に { -brand-short-name } を自動的に開く
+    .accesskey = O
+windows-launch-on-login-disabled = この設定は Windows で無効化されています。変更するには、システム設定の <a data-l10n-name="startup-link">スタートアップ アプリ</a> から設定してください。
 startup-restore-warn-on-quit =
     .label = ブラウザーを終了するときは確認する
 disable-extension =
@@ -193,25 +197,15 @@ containers-remove-cancel-button = 削除しない
 language-and-appearance-header = 言語と外観
 preferences-web-appearance-header = ウェブサイトの外観
 preferences-web-appearance-description = 一部のウェブサイトはあなたの設定をもとにカラースキームを適用します。これらのサイトでどのカラースキームを使用するか選択してください。
-preferences-web-appearance-choice-browser = { -brand-short-name } テーマ
-preferences-web-appearance-choice-system = システムテーマ
 preferences-web-appearance-choice-auto = 自動
 preferences-web-appearance-choice-light = Light
 preferences-web-appearance-choice-dark = Dark
-preferences-web-appearance-choice-tooltip-browser =
-    .title = { -brand-short-name } のテーマ設定をウェブサイトの背景と内容に適用させる。
-preferences-web-appearance-choice-tooltip-system =
-    .title = システムの設定をウェブサイトの背景と内容に適用させる。
 preferences-web-appearance-choice-tooltip-auto =
     .title = システムの設定と { -brand-short-name } のテーマをもとに、ウェブサイトの背景と内容を自動的に設定する。
 preferences-web-appearance-choice-tooltip-light =
     .title = 明るい外観をウェブサイトの背景と内容に使用する。
 preferences-web-appearance-choice-tooltip-dark =
     .title = 暗い外観をウェブサイトの背景と内容に使用する。
-preferences-web-appearance-choice-input-browser =
-    .aria-description = { preferences-web-appearance-choice-tooltip-browser.title }
-preferences-web-appearance-choice-input-system =
-    .aria-description = { preferences-web-appearance-choice-tooltip-system.title }
 preferences-web-appearance-choice-input-auto =
     .aria-description = { preferences-web-appearance-choice-tooltip-auto.title }
 preferences-web-appearance-choice-input-light =
@@ -298,7 +292,7 @@ download-always-ask-where =
     .label = ファイルごとに保存先を指定する
     .accesskey = A
 applications-header = プログラム
-applications-description = ウェブからダウンロードしたファイルを { -brand-short-name } が取り扱う方法とブラウズ中に使用するプログラムを選んでください。
+applications-description = ウェブからダウンロードしたファイルを { -brand-short-name } が取り扱う方法と閲覧中に使用するプログラムを選んでください。
 applications-filter =
     .placeholder = ファイルの種類とプログラムを検索
 applications-type-column =
@@ -422,7 +416,7 @@ update-setting-write-failure-message2 =
     
     ファイルに書き込めません: { $path }
 update-in-progress-title = 更新中
-update-in-progress-message = この更新を続行しますか？
+update-in-progress-message = { -brand-short-name } の更新を続行しますか？
 update-in-progress-ok-button = 破棄(&D)
 # Continue is the cancel button so pressing escape or using a platform standard
 # method of closing the UI will not discard the update.
@@ -458,14 +452,20 @@ browsing-use-smooth-scrolling =
     .label = スムーズスクロール機能を使用する
     .accesskey = m
 browsing-gtk-use-non-overlay-scrollbars =
-    .label = スクロールバーを常に表示する
+    .label = 常にスクロールバーを表示する
     .accesskey = o
+browsing-always-underline-links=
+    .label = 常にリンクに下線を付ける
+    .accesskey = u
 browsing-use-onscreen-keyboard =
     .label = 必要であればタッチキーボードを表示する
     .accesskey = c
 browsing-use-cursor-navigation =
-    .label = ページ中の移動にカーソルを使用する (キャレットブラウズモード)
+    .label = ページ中の移動にカーソルを使用する (キャレットブラウジングモード)
     .accesskey = k
+browsing-use-full-keyboard-navigation =
+    .label = タブキーでフォームコントロールおよびリンク間のフォーカスを移動する
+    .accesskey = t
 browsing-search-on-start-typing =
     .label = キー入力時に検索を開始する
     .accesskey = x
@@ -474,7 +474,7 @@ browsing-picture-in-picture-toggle-enabled =
     .accesskey = E
 browsing-picture-in-picture-learn-more = 詳細情報
 browsing-media-control =
-    .label = メディアをキーボード、ヘッドセット、仮想インターフェースで操作する
+    .label = メディアをキーボード、ヘッドセット、仮想インターフェイスで操作する
     .accesskey = v
 browsing-media-control-learn-more = 詳細情報
 browsing-cfr-recommendations =
@@ -506,10 +506,6 @@ home-newtabs-mode-label = 新しいタブ
 home-restore-defaults =
     .label = 既定値に戻す
     .accesskey = R
-# "Firefox" should be treated as a brand and kept in English,
-# while "Home" and "(Default)" can be localized.
-home-mode-choice-default =
-    .label = Firefox Home (既定)
 home-mode-choice-default-fx =
     .label = { -firefox-home-brand-name } (既定)
 home-mode-choice-custom =
@@ -535,8 +531,6 @@ choose-bookmark =
 
 ## Home Section - Firefox Home Content Customization
 
-home-prefs-content-header = Firefox Home コンテンツ
-home-prefs-content-description = Firefox Home に表示するコンテンツを選びましょう。
 home-prefs-content-header2 = { -firefox-home-brand-name } コンテンツ
 home-prefs-content-description2 = { -firefox-home-brand-name } に表示するコンテンツを選びましょう。
 home-prefs-search-header =
@@ -546,10 +540,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = 保存または訪問したサイト
 home-prefs-shortcuts-by-option-sponsored =
     .label = 広告ショートカット
-
-## Variables:
-##  $provider (String): Name of the corresponding content provider, e.g "Pocket".
-
 
 ## Variables:
 ##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
@@ -665,10 +655,6 @@ containers-settings-button =
 containers-remove-button =
     .label = 削除
 
-## Firefox Account - Signed out. Note that "Sync" and "Firefox Account" are now
-## more discrete ("signed in" no longer means "and sync is connected").
-
-
 ## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
@@ -686,9 +672,6 @@ sync-signedout-account-signin3 =
 # They can be moved within the sentence as needed to adapt
 # to your language, but should not be changed or translated.
 sync-mobile-promo = Firefox for <img data-l10n-name="android-icon"/> <a data-l10n-name="android-link">Android</a> または <img data-l10n-name="ios-icon"/> <a data-l10n-name="ios-link">iOS</a> をダウンロードしてモバイル端末と同期しましょう。
-
-## Firefox Account - Signed in
-
 
 ## Firefox account - Signed in
 
@@ -711,6 +694,9 @@ sync-signedin-login-failure = { $email } に再接続するにはログインし
 sync-resend-verification =
     .label = 認証メールを再送信
     .accesskey = d
+sync-verify-account =
+    .label = アカウントを認証
+    .accesskey = V
 sync-remove-account =
     .label = アカウントを解除
     .accesskey = R
@@ -738,7 +724,6 @@ prefs-syncing-button =
 
 ## The list of things currently syncing.
 
-sync-currently-syncing-heading = これらの項目を同期しています:
 sync-syncing-across-devices-heading = アカウントに接続されたすべての端末でこれらの項目を同期しています:
 sync-currently-syncing-bookmarks = ブックマーク
 sync-currently-syncing-history = 表示履歴
@@ -754,13 +739,6 @@ sync-change-options =
 
 ## The "Choose what to sync" dialog.
 
-sync-choose-what-to-sync-dialog =
-    .title = 同期する項目を選択
-    .style = width: 36em; min-height: 35em;
-    .buttonlabelaccept = 変更を保存
-    .buttonaccesskeyaccept = S
-    .buttonlabelextra2 = 切断...
-    .buttonaccesskeyextra2 = D
 sync-choose-what-to-sync-dialog3 =
     .title = 同期する項目を選択
     .style = min-width: 36em;
@@ -847,8 +825,6 @@ forms-breach-alerts =
     .label = 漏洩したウェブサイトのパスワードの警告を表示する
     .accesskey = b
 forms-breach-alerts-learn-more-link = 詳細情報
-relay-integration =
-    .label = { -brand-short-name } のパスワードマネージャーで { -relay-brand-name } を有効にする
 preferences-relay-integration-checkbox =
     .label = { -relay-brand-name } メールマスクによるメールアドレスの保護を提案する
 relay-integration-learn-more-link = 詳細情報
@@ -966,8 +942,6 @@ sitedata-option-block-cross-site-cookies =
     .label = クロスサイトトラッキング Cookie と、他のクロスサイト Cookie の隔離
 sitedata-option-block-unvisited =
     .label = 未訪問のウェブサイトの Cookie
-sitedata-option-block-all-third-party =
-    .label = すべてのサードパーティ Cookie (ウェブサイトが動作しない可能性があります)
 sitedata-option-block-all-cross-site-cookies =
     .label = すべてのクロスサイト Cookie (ウェブサイトが動作しない可能性があります)
 sitedata-option-block-all =
@@ -986,20 +960,30 @@ sitedata-cookies-exceptions =
 
 cookie-banner-handling-header = Cookie バナー削減
 cookie-banner-handling-description = サポートされたサイトの Cookie バナーの同意確認に対し、可能な場合は { -brand-short-name } が自動的に拒否します。
+
+## Privacy Section - Cookie Banner Blocking
+
+cookie-banner-blocker-header = Cookie バナーブロッカー
+cookie-banner-blocker-description = プライベートブラウジングモードでウェブサイトが Cookie の使用を求めてきた場合、{ -brand-short-name } が自動的に拒否します。これはサポートされたサイトのみ有効です。
 cookie-banner-learn-more = 詳細情報
 forms-handle-cookie-banners =
     .label = Cookie バナーの削減
+cookie-banner-blocker-checkbox-label =
+    .label = 自動的に Cookie バナーを拒否する
 
 ## Privacy Section - Address Bar
 
 addressbar-header = アドレスバー
 addressbar-suggest = アドレスバーの使用時に表示する候補
 addressbar-locbar-history-option =
-    .label = ブラウジング履歴
+    .label = 閲覧履歴
     .accesskey = h
 addressbar-locbar-bookmarks-option =
     .label = ブックマーク
     .accesskey = k
+addressbar-locbar-clipboard-option =
+    .label = クリップボード
+    .accesskey = C
 addressbar-locbar-openpage-option =
     .label = 開いているタブ
     .accesskey = O
@@ -1016,6 +1000,9 @@ addressbar-locbar-engines-option =
 addressbar-locbar-quickactions-option =
     .label = クイックアクション
     .accesskey = Q
+addressbar-locbar-showrecentsearches-option =
+    .label = 最近の検索を表示
+    .accesskey = r
 addressbar-suggestions-settings = 検索エンジンの検索候補の設定を変更
 addressbar-quickactions-learn-more = 詳細情報
 
@@ -1025,6 +1012,10 @@ content-blocking-enhanced-tracking-protection = 強化型トラッキング防�
 content-blocking-section-top-level-description = トラッカーはあなたの習慣や興味に関する情報を収集するために、オンラインであなたを追跡します。{ -brand-short-name } はこれらのトラッカーや悪意のあるスクリプトの多くをブロックします。
 content-blocking-learn-more = 詳細情報
 content-blocking-fpi-incompatibility-warning = { -brand-short-name } の Cookie の設定の一部を上書きするファーストパーティ分離 (FPI) を使用しています。
+# There is no need to translate "Resist Fingerprinting (RFP)". This is a
+# feature that can only be enabled via about:config, and it's not exposed to
+# standard users (e.g. via Settings).
+content-blocking-rfp-incompatibility-warning = { -brand-short-name } のフィンガープリント採取防止の設定の一部を上書きする Resist Fingerprinting (RFP) を使用しています。この機能により一部のサイトが動作しない可能性があります。
 
 ## These strings are used to define the different levels of
 ## Enhanced Tracking Protection.
@@ -1047,7 +1038,6 @@ content-blocking-etp-strict-desc = より強固な保護ですが、一部のサ
 content-blocking-etp-custom-desc = ブロックするトラッカーとスクリプトを選択します。
 content-blocking-etp-blocking-desc = { -brand-short-name } は以下のものをブロックします:
 content-blocking-private-windows = プライベートウィンドウのトラッキングコンテンツ
-content-blocking-cross-site-cookies-in-all-windows = すべてのウィンドウのクロスサイト Cookie (トラッキング Cookie 含む)
 content-blocking-cross-site-cookies-in-all-windows2 = すべてのウィンドウのクロスサイト Cookie
 content-blocking-cross-site-tracking-cookies = クロスサイトトラッキング Cookie
 content-blocking-all-cross-site-cookies-private-windows = プライベートウィンドウのクロスサイト Cookie
@@ -1056,18 +1046,13 @@ content-blocking-social-media-trackers = ソーシャルメディアトラッカ
 content-blocking-all-cookies = すべての Cookie
 content-blocking-unvisited-cookies = 未訪問のサイトの Cookie
 content-blocking-all-windows-tracking-content = すべてのウィンドウのトラッキングコンテンツ
-content-blocking-all-third-party-cookies = すべてのサードパーティ Cookie
 content-blocking-all-cross-site-cookies = すべてのクロスサイト Cookie
 content-blocking-cryptominers = 暗号通貨マイニング
 content-blocking-fingerprinters = フィンガープリント採取
-# "Test pilot" is used as a verb. Possible alternatives:
-# "Be the first to try", "Join an early experiment".
-content-blocking-etp-standard-tcp-rollout-checkbox =
-    .label = これまでにない最も強力なプライバシー保護機能を試す
-    .accesskey = T
-
-# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
-
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices. And
+# the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-known-and-suspected-fingerprinters = 既知および疑わしいフィンガープリント採取
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = 包括的 Cookie 保護機能により現在のサイトへの Cookie が制限されているため、トラッカーはサイトを横断してあなたを追跡する Cookie を利用できません。
@@ -1104,6 +1089,18 @@ content-blocking-cryptominers-label =
 content-blocking-fingerprinters-label =
     .label = フィンガープリント採取
     .accesskey = F
+# Browser fingerprinting is a method of tracking users by the configuration and settings information (their "digital fingerprint")
+# that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
+#
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices.
+content-blocking-known-fingerprinters-label =
+    .label = 既知のフィンガープリント採取
+    .accesskey = K
+# The suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-suspected-fingerprinters-label =
+    .label = 疑わしいフィンガープリント採取
+    .accesskey = S
 
 ## Privacy Section - Tracking
 
@@ -1166,6 +1163,8 @@ permissions-addon-exceptions =
 ## Privacy Section - Data Collection
 
 collection-header = { -brand-short-name } のデータ収集と利用について
+collection-header2 = { -brand-short-name } のデータ収集と利用について
+    .searchkeywords = テレメトリー
 collection-description = 私たちはユーザーに選択肢を提供し、{ -brand-short-name } をすべての人に提供し改善するために必要なものだけを収集するよう努力しています。私たちは、個人情報を受け取る前に、常にユーザーの許可を求めます。
 collection-privacy-notice = 個人情報保護方針
 collection-health-report-telemetry-disabled = { -vendor-short-name } への技術的な対話データの送信の許可を取り消しました。過去のデータは 30 日以内にすべて削除されます。
@@ -1186,7 +1185,7 @@ collection-health-report-disabled = このビルド設定ではヘルスレポ�
 collection-backlogged-crash-reports-with-link = { -brand-short-name } があなたに代わって未送信のクラッシュレポートを送信することを許可する <a data-l10n-name="crash-reports-link">詳細情報</a>
     .accesskey = c
 privacy-segmentation-section-header = ブラウジング体験を向上させる新機能
-privacy-segmentation-section-description = よりよいユーザー体験のために、あなたのデータを使用する機能を提案されたとき:
+privacy-segmentation-section-description = より良いユーザー体験のために、あなたのデータを使用する機能を提案されたとき:
 privacy-segmentation-radio-off =
     .label = { -brand-product-name } のおすすめを利用する
 privacy-segmentation-radio-on =
@@ -1222,6 +1221,9 @@ certs-view =
 certs-devices =
     .label = セキュリティデバイス...
     .accesskey = D
+certs-thirdparty-toggle =
+    .label = ユーザーがインストールしたサードパーティのルート証明書を自動的に信頼することを { -brand-short-name } に許可する
+    .accesskey = t
 space-alert-over-5gb-settings-button =
     .label = 設定を開く
     .accesskey = O
@@ -1244,6 +1246,7 @@ httpsonly-radio-disabled =
 
 preferences-doh-header = DNS over HTTPS
 preferences-doh-description = Domain Name System (DNS) over HTTPS は暗号化された接続を通してドメイン名の要求を送信します。この安全な DNS によって、あなたがアクセスしようとしているウェブサイトを他者に知られないようにします。
+preferences-doh-description2 = Domain Name System (DNS) over HTTPS は暗号化された接続を通してドメイン名の要求を送信します。この安全な DNS によって、あなたがアクセスしようとしているウェブサイトを他者に知られないようにします。
 # Variables:
 #   $status (string) - The status of the DoH connection
 preferences-doh-status = 状態: { $status }
@@ -1260,6 +1263,7 @@ preferences-doh-status-disabled = オフ
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 preferences-doh-status-not-active = 未使用 ({ $reason })
 preferences-doh-group-message = 次のレベルで安全な DNS を使用します:
+preferences-doh-group-message2 = DNS over HTTPS を次のレベルで有効にします:
 preferences-doh-expand-section =
     .tooltiptext = 詳細情報
 preferences-doh-setting-default =

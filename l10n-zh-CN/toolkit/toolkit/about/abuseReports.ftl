@@ -44,6 +44,24 @@ abuse-report-messagebar-removed-sitepermission = 感谢您提交举报。已移�
 abuse-report-messagebar-removed-theme = 感谢您提交举报。已移除 <span data-l10n-name="addon-name">{ $addon-name }</span> 主题。
 abuse-report-messagebar-error = 发送 <span data-l10n-name="addon-name">{ $addon-name }</span> 的举报时，发生错误。
 abuse-report-messagebar-error-recent-submit = 由于最近发送过另一份举报，并未发送 <span data-l10n-name="addon-name">{ $addon-name }</span> 的举报。
+abuse-report-messagebar-aborted2 =
+    .message = 已取消举报 { $addon-name }。
+abuse-report-messagebar-submitting2 =
+    .message = 正在发送 { $addon-name } 的举报。
+abuse-report-messagebar-submitted2 =
+    .message = 感谢您提交举报。您想要移除 { $addon-name } 吗？
+abuse-report-messagebar-submitted-noremove2 =
+    .message = 感谢您提交举报！
+abuse-report-messagebar-removed-extension2 =
+    .message = 感谢您提交举报。已移除 { $addon-name } 扩展。
+abuse-report-messagebar-removed-sitepermission2 =
+    .message = 感谢您提交举报。已移除 { $addon-name } 网站权限附加组件。
+abuse-report-messagebar-removed-theme2 =
+    .message = 感谢您提交举报。已移除 { $addon-name } 主题。
+abuse-report-messagebar-error2 =
+    .message = 发送 { $addon-name } 的举报时，发生错误。
+abuse-report-messagebar-error-recent-submit2 =
+    .message = 由于最近发送过另一份举报，并未发送 { $addon-name } 的举报。
 
 ## Message bars actions.
 
@@ -60,7 +78,7 @@ abuse-report-messagebar-action-cancel = 取消
 
 abuse-report-damage-reason-v2 = 它损坏了我的计算机或泄露我的数据
 abuse-report-damage-example = 例如：注入恶意软件或窃取数据
-abuse-report-spam-reason-v2 = 它包含垃圾邮件或插入不受欢迎的广告
+abuse-report-spam-reason-v2 = 它包含垃圾信息或插入不受欢迎的广告
 abuse-report-spam-example = 例如：在网页中插入广告
 abuse-report-settings-reason-v2 = 它未预先询问或通知我，就更改了我的搜索引擎、主页、新标签页
 abuse-report-settings-suggestions = 举报扩展前，您可以尝试修改浏览器设置：

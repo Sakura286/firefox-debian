@@ -4,25 +4,20 @@
 
 fxviewtabrow-open-menu-button =
     .title = Öppna meny
-
 # Variables:
 #   $date (string) - Date to be formatted based on locale
 fxviewtabrow-date = { DATETIME($date, dateStyle: "short") }
-
 # Variables:
 #   $time (string) - Time to be formatted based on locale
 fxviewtabrow-time = { DATETIME($time, timeStyle: "short") }
-
 # Variables:
 #   $targetURI (string) - URL of tab that will be opened in the new tab
 fxviewtabrow-tabs-list-tab =
     .title = Öppna { $targetURI } i en ny flik
-
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 fxviewtabrow-dismiss-tab-button =
     .title = Ignorera { $tabTitle }
-
 # Used instead of the localized relative time when a timestamp is within a minute or so of now
 fxviewtabrow-just-now-timestamp = Nyss
 
@@ -44,3 +39,19 @@ fxviewtabrow-save-to-pocket = Spara till { -pocket-brand-name }
     .accesskey = r
 fxviewtabrow-copy-link = Kopiera länk
     .accesskey = K
+fxviewtabrow-close-tab = Stäng flik
+    .accesskey = S
+fxviewtabrow-move-tab = Flytta flik
+    .accesskey = F
+fxviewtabrow-move-tab-start = Flytta till början
+    .accesskey = b
+fxviewtabrow-move-tab-end = Flytta till slutet
+    .accesskey = s
+fxviewtabrow-move-tab-window = Flytta till nytt fönster
+    .accesskey = n
+fxviewtabrow-send-tab = Skicka flik till enhet
+    .accesskey = f
+# Variables:
+#   $tabTitle (string) - Title of the tab to which the context menu is associated
+fxviewtabrow-options-menu-button =
+    .title = Alternativ för { $tabTitle }

@@ -38,13 +38,21 @@ about-logging-preset-networking-websocket-label = WebSockety
 about-logging-preset-networking-websocket-description = Moduly protokolovania na diagnostiku problémov s WebSocket
 about-logging-preset-networking-http3-label = HTTP/3
 about-logging-preset-networking-http3-description = Moduly protokolovania na diagnostiku problémov s HTTP/3 a QUIC
+about-logging-preset-networking-http3-upload-speed-label = Rýchlosť odosielania údajov HTTP/3
+about-logging-preset-networking-http3-upload-speed-description = Moduly protokolovania na diagnostiku problémov s rýchlosťou odosielania údajov HTTP/3
 about-logging-preset-media-playback-label = Prehrávanie médií
 about-logging-preset-media-playback-description = Moduly protokolovania na diagnostiku problémov s prehrávaním médií (nie problémov s videokonferenciami)
 about-logging-preset-webrtc-label = WebRTC
 about-logging-preset-webrtc-description = Moduly protokolovania na diagnostiku problémov volaní WebRTC
+about-logging-preset-webgpu-label = WebGPU
+about-logging-preset-webgpu-description = Moduly protokolovania na diagnostiku problémov s WebGPU
+about-logging-preset-gfx-label = Grafika
+about-logging-preset-gfx-description = Moduly protokolovania na diagnostiku problémov s grafikou
+# This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
+about-logging-preset-windows-label = Windows
+about-logging-preset-windows-description = Moduly protokolovania na diagnostiku problémov špecifických pre Microsoft Windows
 about-logging-preset-custom-label = Vlastná
 about-logging-preset-custom-description = Moduly protokolovania zvolené manuálne
-
 # Error handling
 about-logging-error = Chyba:
 
@@ -58,5 +66,4 @@ about-logging-unknown-profiler-preset = Neznáma predvoľba profilovania “{ $v
 about-logging-unknown-option = Neznáma predvoľba about:logging “{ $k }“
 about-logging-configuration-url-ignored = Konfiguračná adresa URL bola ignorovaná
 about-logging-file-and-profiler-override = Nie je možné súčasne vynútiť výstup do súboru a prepísať nastavenia profilovania
-
 about-logging-configured-via-url = Možnosť nakonfigurovaná prostredníctvom adresy URL

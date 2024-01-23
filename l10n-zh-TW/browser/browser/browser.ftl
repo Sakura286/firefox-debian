@@ -279,6 +279,9 @@ quickactions-cmd-plugins = 外掛程式
 # Opens the print dialog
 quickactions-print2 = 列印頁面
 quickactions-cmd-print = 列印, print
+# Opens the print dialog at the save to PDF option
+quickactions-savepdf = 儲存頁面為 PDF 檔
+quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = 開啟隱私視窗
 quickactions-cmd-private = 隱私瀏覽, 無痕模式, private browsing
@@ -348,6 +351,7 @@ identity-connection-secure = 安全連線
 identity-connection-failure = 連線失敗
 identity-connection-internal = 這是安全的 { -brand-short-name } 頁面。
 identity-connection-file = 此頁面位於您的電腦上。
+identity-connection-associated = 此頁面是從其他頁面載入的。
 identity-extension-page = 此頁面是擴充套件頁面。
 identity-active-blocked = { -brand-short-name } 已經封鎖此頁面中不安全的部分。
 identity-custom-root = 連線是由 Mozilla 不認識的憑證簽發者所驗證。
@@ -484,6 +488,9 @@ enable-devtools-popup-description2 = 請透過「瀏覽器工具」選單開啟�
 
 ## URL Bar
 
+# This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
+urlbar-search-mode-indicator-close =
+    .aria-label = 關閉
 # This placeholder is used when not in search mode and the user's default search
 # engine is unknown.
 urlbar-placeholder =
@@ -560,6 +567,8 @@ urlbar-result-action-search-w-engine = 使用 { $engine } 進行搜尋
 urlbar-result-action-sponsored = 贊助項目
 urlbar-result-action-switch-tab = 切換至該分頁
 urlbar-result-action-visit = 前往
+# Allows the user to visit a URL that was previously copied to the clipboard.
+urlbar-result-action-visit-from-clipboard = 開啟剪貼簿中的網址
 # Directs a user to press the Tab key to perform a search with the specified
 # engine.
 # Variables
@@ -612,6 +621,11 @@ urlbar-group-search-suggestions =
 # A label shown above Quick Actions in the urlbar results.
 urlbar-group-quickactions =
     .label = 快速操作
+# A label shown above the recent searches group in the urlbar results.
+# Variables
+#  $engine (String): the name of the search engine used to search.
+urlbar-group-recent-searches =
+    .label = 最近搜尋內容
 
 ## Reader View toolbar buttons
 
@@ -907,6 +921,24 @@ unified-extensions-button-quarantined =
     .tooltiptext =
         擴充套件
         不允許某些擴充套件
+
+## Private browsing reset button
+
+reset-pbm-toolbar-button =
+    .label = 結束隱私瀏覽階段
+    .tooltiptext = 結束隱私瀏覽階段
+reset-pbm-panel-heading = 要結束隱私瀏覽階段嗎？
+reset-pbm-panel-description = 關閉所有隱私分頁，並清除瀏覽紀錄、Cookie 及其他網站資料。
+reset-pbm-panel-always-ask-checkbox =
+    .label = 每次都問我
+    .accesskey = A
+reset-pbm-panel-cancel-button =
+    .label = 取消
+    .accesskey = C
+reset-pbm-panel-confirm-button =
+    .label = 清除瀏覽階段資料
+    .accesskey = D
+reset-pbm-panel-complete = 已刪除瀏覽階段資料
 
 ## Autorefresh blocker
 

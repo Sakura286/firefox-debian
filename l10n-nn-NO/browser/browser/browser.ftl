@@ -279,6 +279,9 @@ quickactions-cmd-plugins = programtillegg
 # Opens the print dialog
 quickactions-print2 = Skriv ut sida
 quickactions-cmd-print = utskrift, skriv ut
+# Opens the print dialog at the save to PDF option
+quickactions-savepdf = Lagre side som PDF
+quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Opne privat vindauge
 quickactions-cmd-private = privat nettlesing
@@ -357,6 +360,7 @@ identity-weak-encryption = Denne sida brukar ei svak kryptering.
 identity-insecure-login-forms = Innloggingsinfo skrive inn på denne sida kan lesast av tredjepart.
 identity-https-only-connection-upgraded = (oppgradert til HTTPS)
 identity-https-only-label = Berre-HTTPS-modus
+identity-https-only-label2 = Oppgrader denne nettstaden automatisk til ei sikker tilkopling
 identity-https-only-dropdown-on =
     .label = På
 identity-https-only-dropdown-off =
@@ -365,6 +369,8 @@ identity-https-only-dropdown-off-temporarily =
     .label = Mellombels av
 identity-https-only-info-turn-on2 = Slå på berre-HTTPS-modus for denne nettstaden dersom du vil at { -brand-short-name } skal oppgradere til ei trygg tilkopling når det er råd.
 identity-https-only-info-turn-off2 = Dersom nettsida verkar øydelagd, kan det vere lurt å slå av berre-HTTPS-modus for denne nettstadent for å laste inn på nytt ved hjelp av utrygg HTTP.
+identity-https-only-info-turn-on3 = Slå på HTTPS-oppgraderingar for denne nettstaden dersom du vil at { -brand-short-name } skal oppgradere tilkoplinga når det er mogleg.
+identity-https-only-info-turn-off3 = Dersom sida verkar øydelagd, kan det vere lurt å slå av HTTPS-oppgraderingar for at denne nettstaden skal lastast inn på nytt ved hjelp av usikker HTTP.
 identity-https-only-info-no-upgrade = Klarte ikkje å oppgradere kopling frå HTTP.
 identity-permissions-storage-access-header = Infokapslar på tvers av nettstadar
 identity-permissions-storage-access-hint = Desse partane kan bruke infokapslar på tvers av nettstadar og nettstaddata medan du er på denne nettstaden.
@@ -481,6 +487,9 @@ enable-devtools-popup-description2 = For å bruke F12-snarvegen, må du først o
 
 ## URL Bar
 
+# This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
+urlbar-search-mode-indicator-close =
+    .aria-label = Lat att
 # This placeholder is used when not in search mode and the user's default search
 # engine is unknown.
 urlbar-placeholder =
@@ -557,6 +566,8 @@ urlbar-result-action-search-w-engine = Søk med { $engine }
 urlbar-result-action-sponsored = Sponsa
 urlbar-result-action-switch-tab = Byt til fane
 urlbar-result-action-visit = Besøk
+# Allows the user to visit a URL that was previously copied to the clipboard.
+urlbar-result-action-visit-from-clipboard = Besøk frå utklippstavla
 # Directs a user to press the Tab key to perform a search with the specified
 # engine.
 # Variables
@@ -609,6 +620,11 @@ urlbar-group-search-suggestions =
 # A label shown above Quick Actions in the urlbar results.
 urlbar-group-quickactions =
     .label = Snøgghandlingar
+# A label shown above the recent searches group in the urlbar results.
+# Variables
+#  $engine (String): the name of the search engine used to search.
+urlbar-group-recent-searches =
+    .label = Nylege søk
 
 ## Reader View toolbar buttons
 
@@ -906,6 +922,24 @@ unified-extensions-button-quarantined =
     .tooltiptext =
         Utvidingar
         Nokre utvidingar er ikkje tillatne
+
+## Private browsing reset button
+
+reset-pbm-toolbar-button =
+    .label = Avslutt privat økt
+    .tooltiptext = Avslutt privat økt
+reset-pbm-panel-heading = Avslutte privat økt?
+reset-pbm-panel-description = Lat att alle private faner og slett historikk, infokapslar, og alle andre nettstaddata.
+reset-pbm-panel-always-ask-checkbox =
+    .label = Spør meg alltid
+    .accesskey = S
+reset-pbm-panel-cancel-button =
+    .label = Avbryt
+    .accesskey = A
+reset-pbm-panel-confirm-button =
+    .label = Slett øktdata
+    .accesskey = S
+reset-pbm-panel-complete = Private øktdata sletta
 
 ## Autorefresh blocker
 

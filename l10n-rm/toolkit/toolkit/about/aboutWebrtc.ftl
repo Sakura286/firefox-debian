@@ -24,6 +24,7 @@ about-webrtc-aec-logging-off-state-label = Cumenzar da protocollar AEC
 about-webrtc-aec-logging-on-state-label = Chalar da protocollar AEC
 about-webrtc-aec-logging-on-state-msg = protocollar AEC è activ (discurra in pèr minutas cun il telefonader e terminescha lura il protocollar)
 about-webrtc-aec-logging-toggled-on-state-msg = protocollar AEC è activ (discurra in pèr minutas cun il telefonader e terminescha lura il protocollar)
+about-webrtc-aec-logging-unavailable-sandbox = La variabla d'ambient MOZ_DISABLE_CONTENT_SANDBOX=1 è necessaria per exportar protocollaziuns AEC. Definescha mo questa variabla sche ti chapeschas il ristg potenzial.
 # Variables:
 #  $path (String) - The path to which the aec log file is saved.
 about-webrtc-aec-logging-toggled-off-state-msg = Datotecas da protocols registrads sa chattan qua: { $path }
@@ -97,7 +98,11 @@ about-webrtc-save-page-label = Memorisar la pagina
 about-webrtc-debug-mode-msg-label = Modus per chattar sbagls
 about-webrtc-debug-mode-off-state-label = Lantschar il modus per chattar sbagls
 about-webrtc-debug-mode-on-state-label = Fermar il modus per chattar sbagls
+about-webrtc-enable-logging-label = Activar la preselecziun da protocollaziun per WebRTC
 about-webrtc-stats-heading = Statistica da la sesida
+about-webrtc-peerconnections-section-heading = Statisticas RTCPeerConnection
+about-webrtc-peerconnections-section-show-msg = Mussar statisticas RTCPeerConnection
+about-webrtc-peerconnections-section-hide-msg = Zuppentar statisticas RTCPeerConnection
 about-webrtc-stats-clear = Stizzar la cronologia
 about-webrtc-log-heading = Connection Log
 about-webrtc-log-clear = Svidar il protocol
@@ -192,6 +197,17 @@ about-webrtc-configuration-element-provided = Inditgà
 about-webrtc-configuration-element-not-provided = Betg inditgà
 # The options set by the user in about:config that could impact a WebRTC call
 about-webrtc-custom-webrtc-configuration-heading = Preferenzas WebRTC definidas da l'utilisader
+# The options set by the user in about:config that could impact a WebRTC call
+about-webrtc-user-modified-configuration-heading = Configuraziun WebRTC modifitgada da l'utilisad:ra
+
+## These are displayed on the button that shows or hides the
+## user modified configuration disclosure
+
+about-webrtc-user-modified-configuration-show-msg = Mussar la configuraziun modifitgada da l'utilisad:ra
+about-webrtc-user-modified-configuration-hide-msg = Zuppentar la configuraziun modifitgada da l'utilisad:ra
+
+##
+
 # Section header for estimated bandwidths of WebRTC media flows
 about-webrtc-bandwidth-stats-heading = Volumen da datas transmissibel stimà
 # The ID of the MediaStreamTrack
@@ -222,12 +238,11 @@ about-webrtc-save-page-msg = memorisà la pagina sut: { $path }
 about-webrtc-debug-mode-off-state-msg = il protocol dal decurs sa chatta qua: { $path }
 about-webrtc-debug-mode-on-state-msg = modus per chattar sbagls activ, protocol dal decurs sut: { $path }
 about-webrtc-aec-logging-off-state-msg = datotecas da protocols registrads sa chattan qua: { $path }
+# This path is used for saving the about:webrtc page so it can be attached to
+# bug reports.
+# Variables:
+#  $path (String) - The path to which the file is saved.
 about-webrtc-save-page-complete-msg = Memorisà la pagina sut: { $path }
-about-webrtc-debug-mode-toggled-off-state-msg = Il protocol dal decurs sa chatta qua: { $path }
-about-webrtc-debug-mode-toggled-on-state-msg = Modus per chattar sbagls activ, protocol dal decurs sut: { $path }
-
-##
-
 # This is the total number of frames encoded or decoded over an RTP stream.
 # Variables:
 #  $frames (Number) - The number of frames encoded or decoded.

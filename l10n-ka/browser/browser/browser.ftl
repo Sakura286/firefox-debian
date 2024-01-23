@@ -5,13 +5,15 @@
 
 ## The main browser window's title
 
-# These are the default window titles everywhere except macOS. The first two
-# attributes are used when the web content opened has no title:
+# These are the default window titles everywhere except macOS.
+# .data-title-default and .data-title-private are used when the web content
+# opened has no title:
 #
 # default - "Mozilla Firefox"
 # private - "Mozilla Firefox (Private Browsing)"
 #
-# The last two are for use when there *is* a content title.
+# .data-content-title-default and .data-content-title-private are for use when
+# there *is* a content title.
 # Variables:
 #  $content-title (String): the title of the web content.
 browser-main-window-window-titles =
@@ -19,15 +21,17 @@ browser-main-window-window-titles =
     .data-title-private = { -brand-full-name } – პირადი ფანჯარა
     .data-content-title-default = { $content-title } – { -brand-full-name }
     .data-content-title-private = { $content-title } – { -brand-full-name } პირადი ფანჯარა
-
-# These are the default window titles on macOS. The first two are for use when
-# there is no content title:
+# These are the default window titles on macOS.
+# .data-title-default and .data-title-private are used when the web content
+# opened has no title:
+#
 #
 # "default" - "Mozilla Firefox"
 # "private" - "Mozilla Firefox — (Private Browsing)"
 #
-# The last two are for use when there *is* a content title.
-# Do not use the brand name in the last two attributes, as we do on non-macOS.
+# .data-content-title-default and .data-content-title-private are for use when
+# there *is* a content title.
+# Do not use the brand name in these, as we do on non-macOS.
 #
 # Also note the other subtle difference here: we use a `-` to separate the
 # brand name from `(Private Browsing)`, which does not happen on other OSes.
@@ -39,13 +43,11 @@ browser-main-window-mac-window-titles =
     .data-title-private = { -brand-full-name } – პირადი ფანჯარა
     .data-content-title-default = { $content-title }
     .data-content-title-private = { $content-title } – პირადი ფანჯარა
-
 # This gets set as the initial title, and is overridden as soon as we start
 # updating the titlebar based on loaded tabs or private browsing state.
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-title = { -brand-full-name }
-
 # The non-variable portion of this MUST match the translation of
 # "PRIVATE_BROWSING_SHORTCUT_TITLE" in custom.properties
 private-browsing-shortcut-text-2 = { -brand-shortcut-name } – პირადი რეჟიმი
@@ -108,7 +110,6 @@ urlbar-search-tips-confirm-short = გასაგებია
 # localized equivalent.
 urlbar-tip-icon-description =
     .alt = რჩევა:
-
 urlbar-result-menu-button =
     .title = მენიუს გახსნა
 urlbar-result-menu-button-feedback = გამოხმაურება
@@ -130,10 +131,8 @@ urlbar-result-menu-tip-get-help =
 
 urlbar-search-tips-onboard = აკრიფეთ ნაკლები, მონახეთ მეტი: გამოიყენეთ { $engineName } საძიებოდ პირდაპირ მისამართების ველიდან.
 urlbar-search-tips-redirect-2 = დაიწყეთ ძიება და შემოთავაზებებს მოგაწვდით { $engineName } ან იხილავთ დათვალიერების ისტორიიდან.
-
 # Make sure to match the name of the Search panel in settings.
 urlbar-search-tips-persist = ძიება მეტად გაადვილებულია. მეტი სიზუსტით მოიძიეთ მისამართების ველიდანვე. თუ გსურთ სანაცვლოდ URL გამოჩნდეს, პარამეტრებში მონახეთ „ძიება“.
-
 # Prompts users to use the Urlbar when they are typing in the domain of a
 # search engine, e.g. google.com or amazon.com.
 urlbar-tabtosearch-onboard = აირჩიეთ ეს მალსახმობი, რომ უფრო სწრაფად იპოვოთ ის, რაც გჭირდებათ.
@@ -171,12 +170,10 @@ urlbar-midi-blocked =
     .tooltiptext = ამ საიტისთვის MIDI წვდომის უფლება შეზღუდული გაქვთ.
 urlbar-install-blocked =
     .tooltiptext = ამ საიტისთვის დამატების ჩადგმის უფლება შეზღუდული გაქვთ.
-
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the edit bookmark command.
 urlbar-star-edit-bookmark =
     .tooltiptext = სანიშნის ჩასწორება ({ $shortcut })
-
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
@@ -205,10 +202,8 @@ full-screen-exit =
 # This string prompts the user to use the list of search shortcuts in
 # the Urlbar and searchbar.
 search-one-offs-with-title = საძიებოდ გამოიყენეთ:
-
 search-one-offs-change-settings-compact-button =
     .tooltiptext = ძიების პარამეტრების შეცვლა
-
 search-one-offs-context-open-new-tab =
     .label = ძიება ახალ ჩანართში
     .accesskey = ნ
@@ -218,14 +213,12 @@ search-one-offs-context-set-as-default =
 search-one-offs-context-set-as-default-private =
     .label = ნაგულისხმევ საძიებოდ დაყენება პირად ფანჯრებში
     .accesskey = პ
-
 # Search engine one-off buttons with an @alias shortcut/keyword.
 # Variables:
 #  $engineName (String): The name of the engine.
 #  $alias (String): The @alias shortcut/keyword.
 search-one-offs-engine-with-alias =
     .tooltiptext = { $engineName } ({ $alias })
-
 # Shown when adding new engines from the address bar shortcut buttons or context
 # menu, or from the search bar shortcut buttons.
 # Variables:
@@ -262,71 +255,57 @@ search-one-offs-actions =
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = დამატებების ნახვა
 quickactions-cmd-addons2 = დამატებები
-
 # Opens the bookmarks library window
 quickactions-bookmarks2 = სანიშნების მართვა
 quickactions-cmd-bookmarks = სანიშნები
-
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = ისტორიის გასუფთავება
 quickactions-cmd-clearhistory = ისტორიის გასუფთავება
-
 # Opens about:downloads page
 quickactions-downloads2 = ჩამოტვირთვების ჩვენება
 quickactions-cmd-downloads = ჩამოტვირთვები
-
 # Opens about:addons page in the extensions section
 quickactions-extensions = გაფართოებების მართვა
 quickactions-cmd-extensions = გაფართოებები
-
 # Opens the devtools web inspector
 quickactions-inspector2 = შემმუშავებლის ხელსაწყოების გახსნა
 quickactions-cmd-inspector = გამოკვლევა, შემუშავება
-
 # Opens about:logins
 quickactions-logins2 = პაროლების მართვა
 quickactions-cmd-logins = ანგარიშები და პაროლები
-
 # Opens about:addons page in the plugins section
 quickactions-plugins = მოდულების მართვა
 quickactions-cmd-plugins = მოდულები
-
 # Opens the print dialog
 quickactions-print2 = გვერდის ამობეჭდვა
 quickactions-cmd-print = ამობეჭდვა
-
+# Opens the print dialog at the save to PDF option
+quickactions-savepdf = გვერდის PDF-სახით შენახვა
+quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = პირადი ფანჯრის გახსნა
 quickactions-cmd-private = პირადი თვალიერება
-
 # Opens a SUMO article explaining how to refresh
 quickactions-refresh = შეკეთდეს { -brand-short-name }
 quickactions-cmd-refresh = გაახლება
-
 # Restarts the browser
 quickactions-restart = ხელახლა გაეშვას { -brand-short-name }
 quickactions-cmd-restart = ხელახლა გაშვება
-
 # Opens the screenshot tool
 quickactions-screenshot3 = ეკრანის სურათის გადაღება
 quickactions-cmd-screenshot = ეკრანის ანაბეჭდი
-
 # Opens about:preferences
 quickactions-settings2 = პარამეტრების მართვა
 quickactions-cmd-settings = პარამეტრები, მახასიათებლები, გამართვა
-
 # Opens about:addons page in the themes section
 quickactions-themes = თემების მართვა
 quickactions-cmd-themes = თემები
-
 # Opens a SUMO article explaining how to update the browser
 quickactions-update = განახლდეს { -brand-short-name }
 quickactions-cmd-update = განახლება
-
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = გვერდის წყაროს ჩვენება
 quickactions-cmd-viewsource = წყაროს ნახვა, პირველწყარო
-
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
     .title = ვრცლად სწრაფი მოქმედებების შესახებ
@@ -352,7 +331,6 @@ bookmark-panel-show-editor-checkbox =
     .accesskey = ჩ
 bookmark-panel-save-button =
     .label = შენახვა
-
 # Width of the bookmark panel.
 # Should be large enough to fully display the Done and
 # Cancel/Remove Bookmark buttons.
@@ -373,16 +351,17 @@ identity-connection-secure = კავშირი დაცულია
 identity-connection-failure = კავშირი ვერ შედგა
 identity-connection-internal = { -brand-short-name } – უსაფრთხო გვერდი.
 identity-connection-file = ეს გვერდი თქვენს კომპიუტერში ინახება.
+identity-connection-associated = ეს გვერდი გახსნილია სხვა გვერდიდან.
 identity-extension-page = ეს გვერდი გახსნილია გაფართოების მიერ.
 identity-active-blocked = { -brand-short-name } ზღუდავს გვერდის დაუცველ ნაწილებს.
 identity-custom-root = კავშირი დამოწმებულია სერტიფიკატის გამომშვების მიერ, რომელიც უცნობია Mozilla-სთვის.
 identity-passive-loaded = ამ გვერდის გარკვეული ნაწილი დაუცველია (მაგალითად სურათები).
 identity-active-loaded = ამ გვერდზე დაცვა გამორთული გაქვთ.
 identity-weak-encryption = ეს გვერდი სუსტ დაშიფვრას იყენებს.
-identity-insecure-login-forms = ამ გვერდზე შეყვანილი ანგარიშის მონაცემები შესაძლოა მოიპარონ.
-
-identity-https-only-connection-upgraded = (განახლებული HTTPS-ზე)
+identity-insecure-login-forms = ამ გვერდზე შეყვანილი ანგარიშის მონაცემები შესაძლოა, მოიპარონ.
+identity-https-only-connection-upgraded = (გადაყვანილი HTTPS-ზე)
 identity-https-only-label = მხოლოდ-HTTPS-რეჟიმი
+identity-https-only-label2 = საიტის თავისთავად გადაყვანა დაცულ კავშირზე
 identity-https-only-dropdown-on =
     .label = ჩართ.
 identity-https-only-dropdown-off =
@@ -390,14 +369,14 @@ identity-https-only-dropdown-off =
 identity-https-only-dropdown-off-temporarily =
     .label = დროებით გამორთ.
 identity-https-only-info-turn-on2 = ჩართეთ მხოლოდ-HTTPS-რეჟიმი და { -brand-short-name } შეეცდება უსაფრთხო კავშირზე გადაყვანას, შესაძლო შემთხვევებში.
-identity-https-only-info-turn-off2 = თუ გვერდს ხარვეზები ექნება, დაგჭირდებათ მხოლოდ-HTTPS-რეჟიმის გამორთვა ამ საიტისთვის და გვერდის არასაიმედო HTTP-ით ჩატვირთვა.
+identity-https-only-info-turn-off2 = თუ გვერდს ხარვეზები ექნება, დაგჭირდებათ მხოლოდ-HTTPS-რეჟიმის გამორთვა ამ საიტისთვის და გვერდის დაუცველი HTTP-ით ჩატვირთვა.
+identity-https-only-info-turn-on3 = ჩართეთ HTTPS-გადაყვანა ამ საიტისთვის, თუ გსურთ, რომ { -brand-short-name } შეეცადოს უსაფრთხო კავშირზე გადასვლას შესაძლო შემთხვევებში.
+identity-https-only-info-turn-off3 = თუ გვერდს ხარვეზები ექნება, დაგჭირდებათ HTTPS-გადასვლის გამორთვა ამ საიტისთვის და გვერდის დაუცველი HTTP-ით ჩატვირთვა.
 identity-https-only-info-no-upgrade = ვერ ხერხდება გადასვლა HTTP-დან.
-
 identity-permissions-storage-access-header = საიტთაშორისი ფუნთუშები
 identity-permissions-storage-access-hint = ამ მხარეებს შეუძლია გამოიყენოს საიტთაშორისი ფუნთუშები და მონაცემები, სანამ ამ საიტზე ხართ.
 identity-permissions-storage-access-learn-more = ვრცლად
-
-identity-permissions-reload-hint = ცვლილებების ასამოქმედებლად შესაძლოა გვერდის ხელახლა ჩატვირთვა დაგჭირდეთ.
+identity-permissions-reload-hint = ცვლილებების ასამოქმედებლად შესაძლოა, გვერდის ხელახლა ჩატვირთვა დაგჭირდეთ.
 identity-clear-site-data =
     .label = საიტის ფაილებისა და მონაცემების წაშლა…
 identity-connection-not-secure-security-view = თქვენი კავშირი ამ საიტთან არაა დაცული.
@@ -407,16 +386,16 @@ identity-description-custom-root2 = Mozilla არ ცნობს ამ სე
 identity-remove-cert-exception =
     .label = გამონაკლისის წაშლა
     .accesskey = წ
-identity-description-insecure = კავშირი ამ საიტთან დაუცველია. თქვენ მიერ გადაგზავნილი ინფორმაცია შესაძლოა სხვებმაც იხილონ (მაგალითად პაროლები, შეტყობინებები, საკრედიტო ბარათების ნომრები და ა. შ.).
-identity-description-insecure-login-forms = ამ გვერდზე შეყვანილი ანგარიშის მონაცემები დაუცველია და შესაძლოა მოიპარონ.
+identity-description-insecure = კავშირი ამ საიტთან დაუცველია. თქვენ მიერ გადაგზავნილი ინფორმაცია შესაძლოა, სხვებმაც იხილონ (მაგალითად პაროლები, შეტყობინებები, საკრედიტო ბარათების ნომრები და ა. შ.).
+identity-description-insecure-login-forms = ამ გვერდზე შეყვანილი ანგარიშის მონაცემები დაუცველია და შესაძლოა, მოიპარონ.
 identity-description-weak-cipher-intro = საიტთან კავშირი სუსტ დაშიფვრას იყენებს და დაუცველია.
 identity-description-weak-cipher-risk = სხვებსაც შეუძლიათ თქვენი ინფორმაციის ნახვა ან ვებსაიტის ქცევის შეცვლა.
 identity-description-active-blocked2 = { -brand-short-name } ზღუდავს გვერდის დაუცველ ნაწილებს.
-identity-description-passive-loaded = კავშირი დაუცველია და თქვენ მიერ ამ საიტთან გაზიარებული პირადი მონაცემები, შესაძლოა სხვებმაც იხილონ.
+identity-description-passive-loaded = კავშირი დაუცველია და თქვენ მიერ ამ საიტთან გაზიარებული პირადი მონაცემები შესაძლოა, სხვებმაც იხილონ.
 identity-description-passive-loaded-insecure2 = ეს ვებსაიტი შეიცავს შიგთავსს, რომელიც დაუცველია (მაგალითად სურათები).
 identity-description-passive-loaded-mixed2 = მიუხედავად იმისა, რომ { -brand-short-name } ზღუდავს გარკვეულ შიგთავსს, დაუცველი ნაწილი მაინც რჩება (მაგალითად სურათები).
 identity-description-active-loaded = საიტი შეიცავს შიგთავსს, რომელიც დაუცველია (როგორიცაა სკრიპტები) და მასთან კავშირი, ვერ უზრუნველყოფს პირადი მონაცემების უსაფრთხოებას.
-identity-description-active-loaded-insecure = ინფორმაცია, რომელსაც ამ საიტს გაუზიარებთ შესაძლოა სხვებმაც იხილონ (მაგალითად პაროლები, შეტყობინებები, საკრედიტო ბარათები, ა. შ.).
+identity-description-active-loaded-insecure = ინფორმაცია, რომელსაც ამ საიტს გაუზიარებთ შესაძლოა, სხვებმაც იხილონ (მაგალითად პაროლები, შეტყობინებები, საკრედიტო ბარათები, ა. შ.).
 identity-disable-mixed-content-blocking =
     .label = დაცვის გამორთვა დროებით
     .accesskey = დ
@@ -457,13 +436,11 @@ browser-tab-mute =
         [1] ᲩᲐᲜᲐᲠᲗᲘᲡ ᲓᲐᲓᲣᲛᲔᲑᲐ
        *[other] { $count } ᲩᲐᲜᲐᲠᲗᲘᲡ ᲓᲐᲓᲣᲛᲔᲑᲐ
     }
-
 browser-tab-unmute =
     { $count ->
         [1] ᲩᲐᲜᲐᲠᲗᲘᲡ ᲐᲮᲛᲝᲕᲐᲜᲔᲑᲐ
        *[other] { $count } ᲩᲐᲜᲐᲠᲗᲘᲡ ᲐᲮᲛᲝᲕᲐᲜᲔᲑᲐ
     }
-
 browser-tab-unblock =
     { $count ->
         [1] ᲒᲐᲨᲕᲔᲑᲐ ᲩᲐᲜᲐᲠᲗᲨᲘ
@@ -475,7 +452,6 @@ browser-tab-unblock =
 browser-import-button2 =
     .label = სანიშნების გადმოტანა…
     .tooltiptext = სხვა ბრაუზერიდან გადმოტანილ სანიშნებს გამოიყენებს { -brand-short-name }.
-
 bookmarks-toolbar-empty-message = სწრაფი წვდომისთვის, განათავსეთ თქვენი სანიშნები აქ, სანიშნების ზოლზე. <a data-l10n-name="manage-bookmarks">სანიშნების მართვა…</a>
 
 ## WebRTC Pop-up notifications
@@ -512,11 +488,13 @@ enable-devtools-popup-description2 = F12 მალსახმობის გ�
 
 ## URL Bar
 
+# This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
+urlbar-search-mode-indicator-close =
+    .aria-label = დახურვა
 # This placeholder is used when not in search mode and the user's default search
 # engine is unknown.
 urlbar-placeholder =
     .placeholder = მოძებნეთ ან შეიყვანეთ მისამართი
-
 # This placeholder is used in search mode with search engines that search the
 # entire web.
 # Variables
@@ -525,7 +503,6 @@ urlbar-placeholder =
 urlbar-placeholder-search-mode-web-2 =
     .placeholder = ინტერნეტში ძიება
     .aria-label = { $name } ძიება
-
 # This placeholder is used in search mode with search engines that search a
 # specific site (e.g., Amazon).
 # Variables
@@ -534,32 +511,26 @@ urlbar-placeholder-search-mode-web-2 =
 urlbar-placeholder-search-mode-other-engine =
     .placeholder = მიუთითეთ საძიებო ფრაზა
     .aria-label = ძიება { $name }
-
 # This placeholder is used when searching bookmarks.
 urlbar-placeholder-search-mode-other-bookmarks =
     .placeholder = მიუთითეთ საძიებო ფრაზა
     .aria-label = ძიება სანიშნებში
-
 # This placeholder is used when searching history.
 urlbar-placeholder-search-mode-other-history =
     .placeholder = მიუთითეთ საძიებო ფრაზა
     .aria-label = ძიება ისტორიაში
-
 # This placeholder is used when searching open tabs.
 urlbar-placeholder-search-mode-other-tabs =
     .placeholder = მიუთითეთ საძიებო ფრაზა
     .aria-label = ძიება ჩანართებში
-
 # This placeholder is used when searching quick actions.
 urlbar-placeholder-search-mode-other-actions =
     .placeholder = მიუთითეთ საძიებო ფრაზა
     .aria-label = ძიების მოქმედებები
-
 # Variables
 #  $name (String): the name of the user's default search engine
 urlbar-placeholder-with-name =
     .placeholder = მოძებნეთ { $name } საძიებოთი ან შეიყვანეთ მისამართი
-
 # Variables
 #  $component (String): the name of the component which forces remote control.
 #    Example: "DevTools", "Marionette", "RemoteAgent".
@@ -569,11 +540,9 @@ urlbar-permissions-granted =
     .tooltiptext = ამ საიტისთვის გარკვეული ნებართვები გაქვთ მითითებული.
 urlbar-switch-to-tab =
     .value = გადასვლა ჩანართზე:
-
 # Used to indicate that a selected autocomplete entry is provided by an extension.
 urlbar-extension =
     .value = გაფართოება:
-
 urlbar-go-button =
     .tooltiptext = მისამართზე გადასვლა
 urlbar-page-action-button =
@@ -598,6 +567,8 @@ urlbar-result-action-search-w-engine = { $engine } ძიება
 urlbar-result-action-sponsored = დაფინანსებული
 urlbar-result-action-switch-tab = ჩანართზე გადასვლა
 urlbar-result-action-visit = მონახულება
+# Allows the user to visit a URL that was previously copied to the clipboard.
+urlbar-result-action-visit-from-clipboard = აღებულ ბმულზე გადასვლა
 # Directs a user to press the Tab key to perform a search with the specified
 # engine.
 # Variables
@@ -641,17 +612,20 @@ urlbar-result-action-search-actions = ძიების მოქმედე�
 # urlbar results.
 urlbar-group-firefox-suggest =
     .label = { -firefox-suggest-brand-name }
-
 # A label shown above the search suggestions group in the urlbar results. It
 # should use sentence case.
 # Variables
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
     .label = { $engine } შემოთავაზებები
-
 # A label shown above Quick Actions in the urlbar results.
 urlbar-group-quickactions =
     .label = სწრაფი მოქმედებები
+# A label shown above the recent searches group in the urlbar results.
+# Variables
+#  $engine (String): the name of the search engine used to search.
+urlbar-group-recent-searches =
+    .label = ბოლოს მოძიებული
 
 ## Reader View toolbar buttons
 
@@ -668,12 +642,10 @@ reader-view-close-button =
 
 picture-in-picture-urlbar-button-open =
     .tooltiptext = გაიხსნას ეკრანი-ეკრანში ({ $shortcut })
-
 picture-in-picture-urlbar-button-close =
     .tooltiptext = დაიხუროს ეკრანი-ეკრანში ({ $shortcut })
-
-picture-in-picture-panel-header = სურათი-სურათში
-picture-in-picture-panel-headline = ეს ვებსაიტი არ გირჩევს Picture-in-Picture-ს
+picture-in-picture-panel-header = ეკრანი-ეკრანში
+picture-in-picture-panel-headline = ამ ვებსაიტს არასასურველად მიაჩნია ეკრანი-ეკრანში
 picture-in-picture-panel-body = ვიდეო შეიძლება არ გამოჩნდეს ისე, როგორც დეველოპერმა განიზრახა, სანამ Picture-in-Picture ჩართულია.
 picture-in-picture-enable-toggle =
     .label = ჩართვა მაინც
@@ -685,19 +657,14 @@ picture-in-picture-enable-toggle =
 #  $domain (String): the domain that is full screen, e.g. "mozilla.org"
 fullscreen-warning-domain = <span data-l10n-name="domain">{ $domain }</span> სრულ ეკრანზეა
 fullscreen-warning-no-domain = დოკუმენტი სრულ ეკრანზეა
-
-
 fullscreen-exit-button = სრული ეკრანიდან გამოსვლა (Esc)
 # "esc" is lowercase on mac keyboards, but uppercase elsewhere.
 fullscreen-exit-mac-button = სრული ეკრანიდან გამოსვლა (esc)
-
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
 # Variables
 #  $domain (String): the domain that is using pointer-lock, e.g. "mozilla.org"
 pointerlock-warning-domain = <span data-l10n-name="domain">{ $domain }</span> მართავს თქვენს მაჩვენებელს. მართვის დასაბრუნებლად დააჭირეთ Esc ღილაკს.
 pointerlock-warning-no-domain = ეს დოკუმენტი მართავს თქვენს მაჩვენებელს. მართვის დასაბრუნებლად დააჭირეთ Esc ღილაკს.
-
-## Subframe crash notification
 
 ## Bookmarks panels, menus and toolbar
 
@@ -752,7 +719,6 @@ bookmarks-tools =
     .label = სანიშნების ხელსაწყოები
 bookmarks-subview-edit-bookmark =
     .label = ამ სანიშნის ჩასწორება…
-
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.
@@ -766,7 +732,6 @@ bookmarks-toolbar-placeholder =
     .title = სანიშნების ზოლის ხელსაწყოები
 bookmarks-toolbar-placeholder-button =
     .label = სანიშნების ზოლის ხელსაწყოები
-
 # "Bookmark" is a verb, as in "Add current tab to bookmarks".
 bookmarks-subview-bookmark-tab =
     .label = მიმდინარე ჩანართის ჩანიშვნა…
@@ -801,35 +766,28 @@ toolbar-settings-button =
             [macos] პარამეტრების გახსნა ({ $shortcut })
            *[other] პარამეტრების გახსნა
         }
-
 toolbar-overflow-customize-button =
     .label = ხელსაწყოთა ზოლის მორგება…
     .accesskey = ზ
-
 toolbar-button-email-link =
     .label = ბმულის ელფოსტით გაგზავნა
     .tooltiptext = გვერდის ბმულის ელფოსტით გაგზავნა
-
 toolbar-button-logins =
     .label = პაროლები
     .tooltiptext = იხილეთ და მართეთ შენახული პაროლები
-
 # Variables:
 #  $shortcut (String): keyboard shortcut to save a copy of the page
 toolbar-button-save-page =
     .label = გვერდის შენახვა
     .tooltiptext = გვერდის შენახვა ({ $shortcut })
-
 # Variables:
 #  $shortcut (String): keyboard shortcut to open a local file
 toolbar-button-open-file =
     .label = ფაილის გახსნა
     .tooltiptext = ფაილის გახსნა ({ $shortcut })
-
 toolbar-button-synced-tabs =
     .label = დასინქ. ჩანართები
     .tooltiptext = ჩანართები სხვა მოწყობილობებიდან
-
 # Variables
 # $shortcut (string) - Keyboard shortcut to open a new private browsing window
 toolbar-button-new-private-window =
@@ -849,8 +807,6 @@ eme-notifications-drm-content-playing-dismiss-accesskey = უ
 panel-save-update-username = მომხმარებელი
 panel-save-update-password = პაროლი
 
-## Add-on removal warning
-
 ##
 
 # "More" item in macOS share menu
@@ -865,7 +821,6 @@ ui-tour-info-panel-close =
 popups-infobar-allow =
     .label = ამომხტომი ფანჯრების დაშვება – { $uriHost }
     .accesskey = დ
-
 popups-infobar-block =
     .label = ამომხტომი ფანჯრების აკრძალვა – { $uriHost }
     .accesskey = დ
@@ -875,11 +830,9 @@ popups-infobar-block =
 popups-infobar-dont-show-message =
     .label = შეტყობინების დამალვა ამომხტარი ფანჯრის შეზღუდვისას
     .accesskey = დ
-
 edit-popup-settings =
     .label = ამომხტომების პარამეტრების მართვა…
     .accesskey = ხ
-
 picture-in-picture-hide-toggle =
     .label = ეკრანი-ეკრანში გადამრთველის დამალვა
     .accesskey = ე
@@ -890,7 +843,6 @@ picture-in-picture-hide-toggle =
 picture-in-picture-move-toggle-right =
     .label = ეკრანი-ეკრანში გადამრთველის მარჯვნივ გადატანა
     .accesskey = ჯ
-
 picture-in-picture-move-toggle-left =
     .label = ეკრანი-ეკრანში გადამრთველის მარცხნივ გადატანა
     .accesskey = ც
@@ -905,39 +857,30 @@ picture-in-picture-move-toggle-left =
 # this container is a toolbar. This avoids double-speaking.
 navbar-accessible =
     .aria-label = გადაადგილება
-
 navbar-downloads =
     .label = ჩამოტვირთვები
-
 navbar-overflow =
     .tooltiptext = დამატებითი ხელსაწყოები...
-
 # Variables:
 #   $shortcut (String): keyboard shortcut to print the page
 navbar-print =
     .label = ამობეჭდვა
     .tooltiptext = გვერდის ამობეჭდვა… ({ $shortcut })
-
 navbar-home =
     .label = საწყისი გვერდი
     .tooltiptext = { -brand-short-name } საწყისი გვერდი
-
 navbar-library =
     .label = ბიბლიოთეკა
     .tooltiptext = იხილეთ ისტორია, შენახული სანიშნები და ა. შ.
-
 navbar-search =
     .title = ძიება
-
 # Name for the tabs toolbar as spoken by screen readers. The word
 # "toolbar" is appended automatically and should not be included in
 # in the string
 tabs-toolbar =
     .aria-label = ბრაუზერის ჩანართები
-
 tabs-toolbar-new-tab =
     .label = ახალი ჩანართი
-
 tabs-toolbar-list-all-tabs =
     .label = ყველა ჩანართის სია
     .tooltiptext = ყველა ჩანართის სია
@@ -946,7 +889,7 @@ tabs-toolbar-list-all-tabs =
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
 restore-session-startup-suggestion-message = <strong>გაიხსნას წინა ჩანართები?</strong> თუ გსურთ, { -brand-short-name } აღდგეს წინა მდგომარეობით, გახსენით მენიუ <img data-l10n-name="icon"/> და მონახეთ ისტორია.
-restore-session-startup-suggestion-button = მიჩვენე, როგორ
+restore-session-startup-suggestion-button = მაჩვენეთ, როგორ
 
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
 
@@ -954,7 +897,6 @@ data-reporting-notification-message = { -brand-short-name } ავტომა�
 data-reporting-notification-button =
     .label = გასაზიარებელ მონაცემთა შერჩევა
     .accesskey = ზ
-
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = პირადი ფანჯარა
 
@@ -976,25 +918,44 @@ unified-extensions-button-permissions-needed =
 ## Unified extensions button when some extensions are quarantined.
 ## Note that the new line is intentionally part of the tooltip.
 
+unified-extensions-button-quarantined =
+    .label = გაფართოებები
+    .tooltiptext =
+        გაფართოებები
+        ზოგი გაფართოება არაა ნებადართული
+
+## Private browsing reset button
+
+reset-pbm-toolbar-button =
+    .label = პირადი სეანსის დასრულება
+    .tooltiptext = პირადი სეანსის დასრულება
+reset-pbm-panel-heading = დასრულდეს პირადი სეანსი?
+reset-pbm-panel-description = დაიხუროს ყველა პირადი ჩანართი და წაიშალოს ისტორია, ფუნთუშები და საიტის სხვა მონაცემები.
+reset-pbm-panel-always-ask-checkbox =
+    .label = შეკითხვა ყოველ ჯერზე
+    .accesskey = ჯ
+reset-pbm-panel-cancel-button =
+    .label = გაუქმება
+    .accesskey = ქ
+reset-pbm-panel-confirm-button =
+    .label = სეანსის მონაცემების წაშლა
+    .accesskey = წ
+reset-pbm-panel-complete = პირადი სეანსის მონაცემები გასუფთავებულია
+
 ## Autorefresh blocker
 
 refresh-blocked-refresh-label = { -brand-short-name } ამ გვერდის თვითგანახლებას კრძალავს.
 refresh-blocked-redirect-label = { -brand-short-name } ამ გვერდის სხვა გვერდზე თვითგადამისამართებას კრძალავს.
-
 refresh-blocked-allow =
     .label = ნებართვა
     .accesskey = ნ
 
 ## Firefox Relay integration
 
-## Popup Notification
-
 firefox-relay-offer-why-to-use-relay = ჩვენი დაცული, ადვილად გამოსაყენებელი შესაძლებლობა დაგეხმარებათ, დაფაროთ ვინაობა და აირიდოთ უსარგებლო წერილები ელფოსტის მისამართის შენიღბვით.
-
 # Variables:
 #  $useremail (String): user email that will receive messages
 firefox-relay-offer-what-relay-provides = თქვენი ელფოსტის ნიღბებზე შემოსული ყველა წერილი გადამისამართდება <strong>{ $useremail }</strong>-ზე (თუ თავად არ შეზღუდავთ).
-
 firefox-relay-offer-legal-notice = „ელფოსტის ნიღბის გამოყენებაზე“ დაწკაპებით ეთანხმებით <label data-l10n-name="tos-url">მომსახურების პირობებსა</label> და <label data-l10n-name="privacy-url">პირადულობის განაცხადს</label>.
 
 ## Add-on Pop-up Notifications
@@ -1027,7 +988,6 @@ popup-warning-button =
             [windows] პ
            *[other] პ
         }
-
 # Variables:
 #   $popupURI (String): the URI for the pop-up window
 popup-show-popup-menuitem =

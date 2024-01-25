@@ -15,6 +15,10 @@ support-addons-type = Typ
 support-addons-enabled = Zmóžnjeny
 support-addons-version = Wersija
 support-addons-id = ID
+legacy-user-stylesheets-title = Zestarjene wužiwarske stilowe předłohi
+legacy-user-stylesheets-enabled = Aktiwny
+legacy-user-stylesheets-stylesheet-types = Stilowe předłohi
+legacy-user-stylesheets-no-stylesheets-found = Žane stilowe předłohi namakane
 security-software-title = Wěstotna softwara
 security-software-type = Typ
 security-software-name = Mjeno
@@ -74,6 +78,7 @@ app-basics-key-mozilla = Kluč stejnišćoweje słužby Mozilla
 app-basics-safe-mode = Wěsty modus
 app-basics-memory-size = Wulkosć składa (RAM)
 app-basics-disk-available = K dispoziciji stejacy tačelowy składowak
+app-basics-pointing-devices = Pokazowanske graty
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
@@ -180,13 +185,28 @@ media-codec-support-codec-name = Mjeno Codec
 media-codec-support-supported = Podpěrany
 media-codec-support-unsupported = Njepodpěrany
 media-codec-support-error = Informacije wo podpěranych kodekach k dispoziciji njesteja. Spytajće hišće raz, po tym zo sće medijowu dataju wothrał.
+media-codec-support-lack-of-extension = Rozšěrjenje instalować
+
+## Media Content Decryption Modules (CDM)
+## See EME Spec for more explanation for following technical terms
+## https://w3c.github.io/encrypted-media/
+
+media-content-decryption-modules-title = Informacije wo modulach wobsahoweho zaklučowanja
+media-key-system-name = Mjeno systemoweho kluča
+media-video-robustness = Widejorobustnosć
+media-audio-robustness = Awdiorobustnosć
+media-cdm-capabilities = Kmanosće
+# Clear Lead isn't defined in the spec, which means the the first few seconds
+# are not encrypted. It allows playback to start without having to wait for
+# license response, improving video start time and user experience.
+media-cdm-clear-lead = Zawod wuprózdnić
 
 ##
 
 intl-title = Internacionalizacija a lokalizacija
 intl-app-title = Nastajenja nałoženja
 intl-locales-requested = Požadane rěče
-intl-locales-available = K dispoziciji stejace reče
+intl-locales-available = K dispoziciji stejace rěče
 intl-locales-supported = Rěče nałoženja
 intl-locales-default = Standardna rěč
 intl-os-title = Dźěłowy system
@@ -407,3 +427,10 @@ support-remote-experiments-see-about-studies = Hlejće <a data-l10n-name="suppor
 support-remote-features-title = Zdalene funkcije
 support-remote-features-name = Mjeno
 support-remote-features-status = Status
+
+## Pointing devices
+
+pointing-device-mouse = Myška
+pointing-device-touchscreen = Dótknjenska wobrazowka
+pointing-device-pen-digitizer = Digitalizowak pisaka
+pointing-device-none = Žane pokazowanske graty

@@ -115,7 +115,7 @@ urlbar-result-menu-button =
 urlbar-result-menu-button-feedback = Evezhiadennoù
     .title = Digeriñ al lañser
 urlbar-result-menu-learn-more =
-    .label = Gouzout hiroc'h
+    .label = Gouzout hiroc’h
     .accesskey = G
 urlbar-result-menu-remove-from-history =
     .label = Dilemel eus ar roll-istor
@@ -182,7 +182,7 @@ urlbar-star-add-bookmark =
 ## Page Action Context Menu
 
 page-action-manage-extension2 =
-    .label = Merañ an askouezh...
+    .label = Merañ an askouezh…
     .accesskey = M
 page-action-remove-extension2 =
     .label = Dilemel an askouezh
@@ -201,7 +201,7 @@ full-screen-exit =
 
 # This string prompts the user to use the list of search shortcuts in
 # the Urlbar and searchbar.
-search-one-offs-with-title = Ar wech-mañ, klaskit gant:
+search-one-offs-with-title = Ar wech-mañ, klask gant:
 search-one-offs-change-settings-compact-button =
     .tooltiptext = Kemmañ an arventennoù klask
 search-one-offs-context-open-new-tab =
@@ -279,6 +279,9 @@ quickactions-cmd-plugins = enlugelladoù
 # Opens the print dialog
 quickactions-print2 = Moullañ ar bajenn
 quickactions-cmd-print = moullañ
+# Opens the print dialog at the save to PDF option
+quickactions-savepdf = Enrollañ ar bajenn evel PDF
+quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Digeriñ ur prenestr prevez
 quickactions-cmd-private = Merdeiñ prevez
@@ -305,7 +308,7 @@ quickactions-viewsource2 = Gwelout tarzh ar bajennad
 quickactions-cmd-viewsource = gwelout tarzh, tarzh
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
-    .title = Gouzout hiroc'h diwar-benn an Oberoù prim
+    .title = Gouzout hiroc’h diwar-benn an Oberoù prim
 
 ## Bookmark Panel
 
@@ -351,6 +354,7 @@ identity-connection-secure = Kennask suraet
 identity-connection-failure = Fazi kennaskañ
 identity-connection-internal = Ur bajenn { -brand-short-name } diarvar eo.
 identity-connection-file = War hoc'h urzhiataer eo kadavet ar bajenn-mañ.
+identity-connection-associated = Diwar ur bajenn all eo karget ar bajenn-mañ.
 identity-extension-page = Diwar un askouezh eo karget ar bajenn-mañ.
 identity-active-blocked = Stanket eo bet gant { -brand-short-name } lodennoù arvarus er bajennad.
 identity-custom-root = Gwiriet eo bet ar c'hennask hag ur pourchaser testenioù n'eo ket adanavezet gant Mozilla.
@@ -360,6 +364,7 @@ identity-weak-encryption = Enrinegañ gwan a vez arveret gant ar bajenn-mañ.
 identity-insecure-login-forms = Treuzvarc'het e c'hall bezañ an titouroù kennaskañ enanket er bajenn-mañ.
 identity-https-only-connection-upgraded = (hizivaet da HTTPS)
 identity-https-only-label = Mod HTTPS hepken
+identity-https-only-label2 = Diogelaat ar c’hennask d’al lec’hienn ent emgefreek
 identity-https-only-dropdown-on =
     .label = Enaouet
 identity-https-only-dropdown-off =
@@ -368,6 +373,8 @@ identity-https-only-dropdown-off-temporarily =
     .label = Lazhet e-pad nebeud amzer
 identity-https-only-info-turn-on2 = Gweredekait ar mod HTTPS hepken evit al lec’hienn-mañ ma fell deoc’h vefe hizivaet ar c‘hennask gant { -brand-short-name } p’eo posupl.
 identity-https-only-info-turn-off2 = Ma seblant bezañ torret ar bajenn e c’hallit diweredekaat ar mod HTTPS hepken evit ma vefe adkarget al lec’hienn gant HTTP diziogel.
+identity-https-only-info-turn-on3 = Gweredekait an HTTPS evit al lec’hienn-mañ ma fell deoc’h vefe hizivaet ar c‘hennask gant { -brand-short-name } p’eo posupl.
+identity-https-only-info-turn-off3 = Ma seblant bezañ torret ar bajenn e c’hallit diweredekaat an HTTPS evit al lec’hienn-mañ hag adkargañ gant HTTP.
 identity-https-only-info-no-upgrade = N'haller ket gwellaat ar c'hennask HTTP.
 identity-permissions-storage-access-header = Toupinoù etrelec'hienn
 identity-permissions-storage-access-hint = An aozadurioù-mañ a c'hall implijout toupinoù etre al lec’hiennoù hag ar roadennoù lec’hienn p’emaoc’h war al lec’hienn-mañ.
@@ -496,6 +503,9 @@ enable-devtools-popup-description2 = Evit implijout ar verradenn F12 e rankit da
 
 ## URL Bar
 
+# This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
+urlbar-search-mode-indicator-close =
+    .aria-label = Serriñ
 # This placeholder is used when not in search mode and the user's default search
 # engine is unknown.
 urlbar-placeholder =
@@ -535,7 +545,7 @@ urlbar-placeholder-search-mode-other-actions =
 # Variables
 #  $name (String): the name of the user's default search engine
 urlbar-placeholder-with-name =
-    .placeholder = Klaskit gant: { $name } pe enankit ur chomlec'h
+    .placeholder = Klask gant { $name } pe enankañ ur chomlecʼh
 # Variables
 #  $component (String): the name of the component which forces remote control.
 #    Example: "DevTools", "Marionette", "RemoteAgent".
@@ -572,6 +582,8 @@ urlbar-result-action-search-w-engine = Klask gant { $engine }
 urlbar-result-action-sponsored = Paeroniet
 urlbar-result-action-switch-tab = Mont d'an ivinell
 urlbar-result-action-visit = Gweladenniñ
+# Allows the user to visit a URL that was previously copied to the clipboard.
+urlbar-result-action-visit-from-clipboard = Gweladenniñ adalek ho kolver
 # Directs a user to press the Tab key to perform a search with the specified
 # engine.
 # Variables
@@ -587,11 +599,11 @@ urlbar-result-action-before-tabtosearch-other = Pouezañ Tab evit klask war { $e
 # Variables
 #  $engine (String): the name of a search engine that searches the entire Web
 #  (e.g. Google).
-urlbar-result-action-tabtosearch-web = Klaskit gant { $engine } war-eeun eus ar varrenn chomlec’h
+urlbar-result-action-tabtosearch-web = Klask gant { $engine } war-eeun eus ar varrenn chomlecʼh
 # Variables
 #  $engine (String): the name of a search engine that searches a specific site
 #  (e.g. Amazon).
-urlbar-result-action-tabtosearch-other-engine = Klaskit gant { $engine } war-eeun eus ar varrenn chomlec’h
+urlbar-result-action-tabtosearch-other-engine = Klask gant { $engine } war-eeun eus ar varrenn chomlec’h
 # Action text for copying to clipboard.
 urlbar-result-action-copy-to-clipboard = Eilañ
 # Shows the result of a formula expression being calculated, the last = sign will be shown
@@ -624,6 +636,11 @@ urlbar-group-search-suggestions =
 # A label shown above Quick Actions in the urlbar results.
 urlbar-group-quickactions =
     .label = Oberoù prim
+# A label shown above the recent searches group in the urlbar results.
+# Variables
+#  $engine (String): the name of the search engine used to search.
+urlbar-group-recent-searches =
+    .label = Klaskoù nevesañ
 
 ## Reader View toolbar buttons
 
@@ -829,7 +846,7 @@ popups-infobar-dont-show-message =
     .label = Na ziskouez ar gemennadenn-mañ pa vez harzet an diflugelloù
     .accesskey = D
 edit-popup-settings =
-    .label = Merañ arventennoù ar prenestroù diflugell...
+    .label = Merañ arventennoù ar prenestroù diflugell…
     .accesskey = M
 picture-in-picture-hide-toggle =
     .label = Kuzhat an afell skeudenn-ouzh-skeudenn
@@ -922,6 +939,24 @@ unified-extensions-button-quarantined =
         Askouezhioù
         Ul lodenn eus an askouezhioù n'int ket aotreet
 
+## Private browsing reset button
+
+reset-pbm-toolbar-button =
+    .label = Paouez gant an estez prevez
+    .tooltiptext = Paouez gant an estez prevez
+reset-pbm-panel-heading = Lakaat un termen d'ho estez prevez?
+reset-pbm-panel-description = Serriñ an holl ivinelloù prevez ha skarzhañ ar roll istor, an toupinoù ha kement roadenn all eus al lec'hienn.
+reset-pbm-panel-always-ask-checkbox =
+    .label = Goulenn bewech
+    .accesskey = G
+reset-pbm-panel-cancel-button =
+    .label = Nullañ
+    .accesskey = N
+reset-pbm-panel-confirm-button =
+    .label = Dilemel roadennoù an estez
+    .accesskey = D
+reset-pbm-panel-complete = Roadennoù an estez prevez dilamet
+
 ## Autorefresh blocker
 
 refresh-blocked-refresh-label = Harzet eo bet gant { -brand-short-name } adkargadur emgefreek ar bajennad-mañ.
@@ -942,7 +977,7 @@ firefox-relay-offer-legal-notice = En ur glikañ war “Implij an aliaz postel�
 
 popup-notification-addon-install-unsigned =
     .value = (Nann-gwiriet)
-popup-notification-xpinstall-prompt-learn-more = Gouzout hiroc'h a-zivout staliañ askouezhioù ent diogel
+popup-notification-xpinstall-prompt-learn-more = Gouzout hiroc’h a-zivout staliañ askouezhioù en un doare diogel
 
 ## Pop-up warning
 

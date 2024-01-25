@@ -42,6 +42,25 @@ migration-wizard-migrator-display-name-opera = Opera
 migration-wizard-migrator-display-name-opera-gx = Opera GX
 migration-wizard-migrator-display-name-safari = Safari
 migration-wizard-migrator-display-name-vivaldi = Vivaldi
+migration-source-name-ie = Internet Explorer
+migration-source-name-edge = Microsoft Edge
+migration-source-name-chrome = Google Chrome
+migration-imported-safari-reading-list = Čitanska lisćina (ze Safari)
+migration-imported-edge-reading-list = Čitanska lisćina (z Edge)
+
+## These strings are shown if the selected browser data directory is unreadable.
+## In practice, this tends to only occur on Linux when Firefox
+## is installed as a Snap.
+
+migration-no-permissions-message = { -brand-short-name } přistup k profilam druhich wobhladowakow nima, kotrež su na tutym graće instalowane.
+migration-no-permissions-instructions = Zo byšće z importowanjom datow z druheho wobhladowaka pokročował, dajće { -brand-short-name } přistup k jeho profilowemu rjadowakej.
+migration-no-permissions-instructions-step1 = Wubjerće „Pokročować“
+# The second step in getting permissions to read data for the selected
+# browser type.
+#
+# Variables:
+#  $permissionsPath (String): the file system path that the user will need to grant read permission to.
+migration-no-permissions-instructions-step2 = Nawigěrujće w datajowym wuběrje k <code>{ $permissionsPath }</code> a wubjerće „Wubrać“
 
 ## These strings will be displayed based on how many resources are selected to import
 
@@ -57,6 +76,7 @@ migration-bookmarks-option-label = Zapołožki
 # Edge, as this is the terminology for bookmarks on those browsers.
 migration-favorites-option-label = Fawority
 migration-logins-and-passwords-option-label = Składowane přizjewjenja a hesła
+migration-passwords-option-label = Składowane hesła
 migration-history-option-label = Přehladowanska historija
 migration-extensions-option-label = Rozšěrjenja
 migration-form-autofill-option-label = Daty za awtomatiske wupjelnjenje formularow

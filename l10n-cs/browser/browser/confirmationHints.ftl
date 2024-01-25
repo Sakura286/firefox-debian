@@ -7,8 +7,15 @@
 
 confirmation-hint-breakage-report-sent = Hlášení byla odesláno. Děkujeme.
 confirmation-hint-login-removed = Přihlašovací údaje odstraněny.
+confirmation-hint-password-removed = Heslo odstraněno
 confirmation-hint-page-bookmarked = Uloženo do záložek
 confirmation-hint-password-saved = Heslo uloženo
+confirmation-hint-password-created = Heslo uloženo
+confirmation-hint-password-updated = Heslo změněno
+confirmation-hint-address-created = Adresa uložena
+confirmation-hint-address-updated = Adresa aktualizována
+confirmation-hint-credit-card-created = Karta uložena
+confirmation-hint-credit-card-updated = Karta aktualizována
 confirmation-hint-pin-tab = Připnuto!
 confirmation-hint-pin-tab-description = Pro odepnutí panelu na něj klepněte pravým tlačítkem.
 confirmation-hint-send-to-device = Odesláno

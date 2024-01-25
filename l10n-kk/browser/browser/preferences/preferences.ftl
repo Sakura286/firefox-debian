@@ -3,11 +3,22 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = Сайттарға "Мені бақыламау" сигналын жіберу арқылы сіз өзіңізді бақыламауды қалайтыныңыз туралы хабарлау
+do-not-track-description2 =
+    .label = Веб-сайттарға "Мені бақыламау" сұранымын жіберу
+    .accesskey = л
 do-not-track-learn-more = Көбірек білу
 do-not-track-option-default-content-blocking-known =
     .label = Тек { -brand-short-name } белгілі трекерлерді бұғаттауға бапталғанда
 do-not-track-option-always =
     .label = Әрқашан
+global-privacy-control-description =
+    .label = Веб-сайттарға менің деректерімді сатпауды немесе олармен бөліспеуді айту
+    .accesskey = с
+non-technical-privacy-header = Веб-сайттың жекелік баптаулары
+# Do not translate.
+# "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
+# included to facilitate power-user search of the about:preferences page.
+global-privacy-control-search = Global Privacy Control (GPC)
 settings-page-title = Баптаулар
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
@@ -116,6 +127,10 @@ set-as-my-default-browser =
 startup-restore-windows-and-tabs =
     .label = Алдыңғы терезелер мен беттерді ашу
     .accesskey = д
+windows-launch-on-login =
+    .label = Компьютеріңіз іске қосылғанда { -brand-short-name } қолданбасын автоматты түрде іске қосу
+    .accesskey = о
+windows-launch-on-login-disabled = Бұл баптау Windows жүйесінде сөндірілген. Оны өзгерту үшін, Жүйе баптауларынан <a data-l10n-name="startup-link">Қолданбалардың автоматты іске қосылуы</a> қараңыз.
 startup-restore-warn-on-quit =
     .label = Браузерден шыққан кезде ескерту
 disable-extension =
@@ -451,12 +466,18 @@ browsing-use-smooth-scrolling =
 browsing-gtk-use-non-overlay-scrollbars =
     .label = Айналдыру жолағын әрқашан көрсету
     .accesskey = л
+browsing-always-underline-links =
+    .label = Сілтемелер астын әрқашан сызу
+    .accesskey = у
 browsing-use-onscreen-keyboard =
     .label = Керек болған кезде шерту пернетақтасын қолдану
     .accesskey = п
 browsing-use-cursor-navigation =
     .label = Парақтарға навигация жасау үшін әрқашан курсор батырмаларын қолдану
     .accesskey = н
+browsing-use-full-keyboard-navigation =
+    .label = Форманы басқару элементтері мен сілтемелер арасында фокусты ауыстыру үшін табуляция пернесін қолданыңыз
+    .accesskey = т
 browsing-search-on-start-typing =
     .label = Мәтін терілген кезде оны парақтан іздей бастау
     .accesskey = т
@@ -591,6 +612,9 @@ search-suggestions-desc = Іздеу жүйелерінің ұсыныстары
 search-suggestions-option =
     .label = Іздеу ұсыныстарын көрсету
     .accesskey = с
+search-show-suggestions-option =
+    .label = Іздеу ұсыныстарын көрсету
+    .accesskey = с
 search-show-suggestions-url-bar-option =
     .label = Адрестер жолағы нәтижелерінде іздеу ұсыныстарын көрсету
     .accesskey = р
@@ -689,6 +713,9 @@ sync-signedin-login-failure = Байланысты қайта орнатуға �
 sync-resend-verification =
     .label = Растауды қайта жіберу
     .accesskey = д
+sync-verify-account =
+    .label = Тіркелгіні растау
+    .accesskey = р
 sync-remove-account =
     .label = Тіркелгіні өшіру
     .accesskey = ш
@@ -721,8 +748,10 @@ sync-currently-syncing-bookmarks = Бетбелгілер
 sync-currently-syncing-history = Тарих
 sync-currently-syncing-tabs = Ашық беттер
 sync-currently-syncing-logins-passwords = Логиндер және парольдер
+sync-currently-syncing-passwords = Парольдер
 sync-currently-syncing-addresses = Адрестер
 sync-currently-syncing-creditcards = Несиелік карталар
+sync-currently-syncing-payment-methods = Төлем әдістері
 sync-currently-syncing-addons = Қосымшалар
 sync-currently-syncing-settings = Баптаулар
 sync-change-options =
@@ -753,6 +782,10 @@ sync-engine-logins-passwords =
     .label = Логиндер және парольдер
     .tooltiptext = Сіз сақтаған пайдаланушы аттары және парольдер
     .accesskey = л
+sync-engine-passwords =
+    .label = Парольдер
+    .tooltiptext = Сіз сақтаған парольдер
+    .accesskey = П
 sync-engine-addresses =
     .label = Адрестер
     .tooltiptext = Сіз сақтаған пошта адрестері (тек жұмыс үстелі)
@@ -761,6 +794,10 @@ sync-engine-creditcards =
     .label = Несиелік карталар
     .tooltiptext = Аттар, сандар және мерзімі аяқталу күндері (тек жұмыс үстелі)
     .accesskey = Н
+sync-engine-payment-methods2 =
+    .label = Төлем әдістері
+    .tooltiptext = Аттар, карталар нөмірлері және аяқталу мерзімдері
+    .accesskey = м
 sync-engine-addons =
     .label = Қосымшалар
     .tooltiptext = Firefox жұмыс үстелі үшін кеңейтулер және темалар
@@ -807,18 +844,35 @@ pane-privacy-logins-and-passwords-header = Логиндер және парол�
 forms-ask-to-save-logins =
     .label = Веб-сайттар үшін логиндер мен парольдерді сақтауды сұрау
     .accesskey = с
+
+## Privacy Section - Passwords
+
+# "Logins" is the former term for "Passwords". Users should find password settings
+# by searching for the former term "logins". It's not displayed in the UI.
+pane-privacy-passwords-header = Парольдер
+    .searchkeywords = логиндер
+# Checkbox to control whether UI is shown to users to save or fill logins/passwords.
+forms-ask-to-save-passwords =
+    .label = Парольдерді сақтауды сұрау
+    .accesskey = а
 forms-exceptions =
     .label = Ережелерден бөлек…
     .accesskey = р
 forms-generate-passwords =
     .label = Қатаң парольдерді ұсыну және генерациялау
     .accesskey = ы
+forms-suggest-passwords =
+    .label = Мықты парольдерді ұсыну…
+    .accesskey = с
 forms-breach-alerts =
     .label = Бұзылған веб-сайттардың парольдері туралы ескертулерді көрсету
     .accesskey = б
 forms-breach-alerts-learn-more-link = Көбірек білу
 preferences-relay-integration-checkbox =
     .label = Электрондық пошта адресіңізді қорғау үшін { -relay-brand-name } эл. пошта маскаларын ұсыну
+preferences-relay-integration-checkbox2 =
+    .label = Электрондық пошта адресіңізді қорғау үшін { -relay-brand-name } эл. пошта маскаларын ұсыну
+    .accesskey = р
 relay-integration-learn-more-link = Көбірек білу
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =
@@ -827,6 +881,13 @@ forms-fill-logins-and-passwords =
 forms-saved-logins =
     .label = Сақталған логиндер…
     .accesskey = л
+# Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
+forms-fill-usernames-and-passwords =
+    .label = Пайдаланушы аттары мен парольдерді автоматты түрде толтыру
+    .accesskey = т
+forms-saved-passwords =
+    .label = Сақталған парольдер
+    .accesskey = д
 forms-primary-pw-use =
     .label = Басты парольді қолдану
     .accesskey = ы
@@ -850,6 +911,7 @@ forms-windows-sso =
     .label = Microsoft, жұмыс және мектеп есептік жазбаларына Windows дара кіруін рұқсат ету
 forms-windows-sso-learn-more-link = Көбірек білу
 forms-windows-sso-desc = Тіркелгілерді құрылғыңыздың баптауларында басқарыңыз
+windows-passkey-settings-label = Қол жеткізу кілттерін жүйе баптауларында басқару
 
 ## OS Authentication dialog
 
@@ -861,6 +923,28 @@ primary-password-os-auth-dialog-message-win = Басты парольді жас
 # notes are only valid for English. Please test in your locale.
 primary-password-os-auth-dialog-message-macosx = басты парольді жасау
 master-password-os-auth-dialog-caption = { -brand-full-name }
+
+## Privacy section - Autofill
+
+pane-privacy-autofill-header = Автотолтыру
+autofill-addresses-checkbox = Адрестерді сақтау және толтыру
+    .accesskey = а
+autofill-saved-addresses-button = Сақталған адрестер
+    .accesskey = С
+autofill-payment-methods-checkbox-message = Төлем әдістерін сақтау және толтыру
+    .accesskey = м
+autofill-payment-methods-checkbox-submessage = Несиелік және дебеттік карталарды қамту
+    .accesskey = и
+autofill-saved-payment-methods-button = Сақталған төлем әдістері
+    .accesskey = т
+autofill-reauth-checkbox =
+    { PLATFORM() ->
+        [macos] Төлем әдістерін толтыру және түзету үшін macOS аутентификациясын талап ету.
+        [windows] Төлем әдістерін толтыру және түзету үшін Windows аутентификациясын талап ету.
+        [linux] Төлем әдістерін толтыру және түзету үшін Linux аутентификациясын талап ету.
+       *[other] Төлем әдістерін толтыру және түзету үшін аутентификацияны талап ету.
+    }
+    .accesskey = о
 
 ## Privacy Section - History
 
@@ -952,9 +1036,16 @@ sitedata-cookies-exceptions =
 
 cookie-banner-handling-header = Cookie баннерлерін азайту
 cookie-banner-handling-description = { -brand-short-name } қолдау көрсетілетін сайттардағы cookie баннерлеріндегі cookie сұрауларын автоматты түрде қабылдамау әрекетін жасайды.
+
+## Privacy Section - Cookie Banner Blocking
+
+cookie-banner-blocker-header = Cookie баннерлерін бұғаттаушы
+cookie-banner-blocker-description = Сайт жекелік шолу режимінде cookie файлдарын пайдалану мүмкіндігін сұрағанда, { -brand-short-name } сіз үшін олардан автоматты түрде бас тартады. Тек қолдау көрсетілетін сайттарда қолжетімді.
 cookie-banner-learn-more = Көбірек білу
 forms-handle-cookie-banners =
     .label = Cookie баннерлерін азайту
+cookie-banner-blocker-checkbox-label =
+    .label = Cookie баннерлерінен автоматты түрде бас тарту
 
 ## Privacy Section - Address Bar
 
@@ -966,6 +1057,9 @@ addressbar-locbar-history-option =
 addressbar-locbar-bookmarks-option =
     .label = Бетбелгілер
     .accesskey = л
+addressbar-locbar-clipboard-option =
+    .label = Алмасу буфері
+    .accesskey = с
 addressbar-locbar-openpage-option =
     .label = Ашық беттер
     .accesskey = А
@@ -982,6 +1076,9 @@ addressbar-locbar-engines-option =
 addressbar-locbar-quickactions-option =
     .label = Жылдам әрекеттер
     .accesskey = к
+addressbar-locbar-showrecentsearches-option =
+    .label = Жуырдағы іздеулерді көрсету
+    .accesskey = р
 addressbar-suggestions-settings = Іздеу жүйесінің ұсыныстары үшін қалауларды өзгерту
 addressbar-quickactions-learn-more = Көбірек білу
 
@@ -991,6 +1088,10 @@ content-blocking-enhanced-tracking-protection = Бақылаудан кеңей�
 content-blocking-section-top-level-description = Трекерлер желіде сіздің соңыңыздан ереді, сіздің шолу әдеттері мен тақырыптары туралы ақпаратты жинайды. { -brand-short-name } осындай трекерлердің көбін және басқа да зиянкес скрипттерді бұғаттайды.
 content-blocking-learn-more = Көбірек білу
 content-blocking-fpi-incompatibility-warning = Сіз First Party Isolation (FPI) қолданудасыз, ол { -brand-short-name } өнімінің cookie файлдарының кейбір баптауларын үстінен басады.
+# There is no need to translate "Resist Fingerprinting (RFP)". This is a
+# feature that can only be enabled via about:config, and it's not exposed to
+# standard users (e.g. via Settings).
+content-blocking-rfp-incompatibility-warning = Сіз { -brand-short-name } саусақ ізін қорғау параметрлерінің кейбірін алмастыратын Resist Fingerprinting (RFP) қолданып жатырсыз. Бұл кейбір сайттар жұмысы бұзылуына әкеп соғуы мүмкін.
 
 ## These strings are used to define the different levels of
 ## Enhanced Tracking Protection.
@@ -1024,6 +1125,10 @@ content-blocking-all-windows-tracking-content = Барлық терезелер�
 content-blocking-all-cross-site-cookies = Барлық сайтаралық cookie файлдары
 content-blocking-cryptominers = Криптомайнерлер
 content-blocking-fingerprinters = Баспаны жинаушылар
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices. And
+# the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-known-and-suspected-fingerprinters = Белгілі және күмәнді саусақ іздері
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 
@@ -1062,6 +1167,18 @@ content-blocking-cryptominers-label =
 content-blocking-fingerprinters-label =
     .label = Баспаны жинаушылар
     .accesskey = б
+# Browser fingerprinting is a method of tracking users by the configuration and settings information (their "digital fingerprint")
+# that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
+#
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices.
+content-blocking-known-fingerprinters-label =
+    .label = Белгілі саусақ іздері
+    .accesskey = Б
+# The suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-suspected-fingerprinters-label =
+    .label = Күмәнді саусақ іздері
+    .accesskey = м
 
 ## Privacy Section - Tracking
 
@@ -1124,6 +1241,8 @@ permissions-addon-exceptions =
 ## Privacy Section - Data Collection
 
 collection-header = { -brand-short-name } деректер жинауы және қолдануы
+collection-header2 = { -brand-short-name } деректер жинауы және қолдануы
+    .searchkeywords = телеметрия
 collection-description = Біз сізге таңдауды қолыңызға беріп, тек әркім үшін { -brand-short-name } өнімін ұсыну және жақсарту мақсатында керек деректерді жинаймыз. Жеке ақпаратты алу алдында біз әрқашан рұқсатты сұраймыз.
 collection-privacy-notice = Жекелік ескертуі
 collection-health-report-telemetry-disabled = Сіз { -vendor-short-name } үшін ешбір техникалық және әрекеттесу мәліметтерін жинауға енді рұқсат етпейсіз. Барлық бұрыңғы деректер 30 күннің ішінде өшірілетін болады.
@@ -1180,6 +1299,9 @@ certs-view =
 certs-devices =
     .label = Қауіпсіздік құрылғылары…
     .accesskey = ы
+certs-thirdparty-toggle =
+    .label = { -brand-short-name } қолданбасына сіз орнатқан үшінші жақты түбірлік сертификаттарына автоматты түрде сенуге рұқсат беру
+    .accesskey = т
 space-alert-over-5gb-settings-button =
     .label = Баптауларды ашу
     .accesskey = Б
@@ -1202,6 +1324,7 @@ httpsonly-radio-disabled =
 
 preferences-doh-header = HTTPS арқылы DNS
 preferences-doh-description = HTTPS арқылы домендік атаулар жүйесі (DNS) шифрленген байланыс арқылы домендік атқа сұрауыңызды жібереді, осылай ол қауіпсіз DNS жасайды және басқаларға қай веб-сайтқа кіргіңіз келетінін көруді қиындатады.
+preferences-doh-description2 = HTTPS арқылы домендік атаулар жүйесі (DNS) шифрленген байланыс арқылы домендік атқа сұрауыңызды жібереді, осылай ол қауіпсіз DNS ұсынады және басқаларға қай веб-сайтқа кіргіңіз келетінін көруді қиындатады.
 # Variables:
 #   $status (string) - The status of the DoH connection
 preferences-doh-status = Күйі: { $status }
@@ -1218,6 +1341,7 @@ preferences-doh-status-disabled = Сөндірулі
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 preferences-doh-status-not-active = Белсенді емес ({ $reason })
 preferences-doh-group-message = Қауіпсіз DNS мүмкіндігін келесі арқылы іске қосу:
+preferences-doh-group-message2 = HTTPS арқылы DNS іске қосу, келесіні қолданып:
 preferences-doh-expand-section =
     .tooltiptext = Көбірек ақпарат
 preferences-doh-setting-default =

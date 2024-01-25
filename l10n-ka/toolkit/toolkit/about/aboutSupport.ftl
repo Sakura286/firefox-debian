@@ -3,8 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 page-title = მონაცემები გაუმართაობის მოსაგვარებლად
-page-subtitle = ეს გვერდი შეიცავს ტექნიკურ მონაცემებს, რომლებიც შესაძლოა წარმოქმნილი ხარვეზის მოგვარებაში დაგეხმაროთ. თუ ხშირად დასმულ საკითხებზე ეძებთ პასუხს, რომლითაც შეგეძლებათ გამართოთ { -brand-short-name }, იხილეთ ჩვენი <a data-l10n-name="support-link">მხარდაჭერის გვერდი</a>.
-
+page-subtitle = ეს გვერდი შეიცავს ტექნიკურ მონაცემებს, რომლებიც შესაძლოა, წარმოქმნილი ხარვეზის მოგვარებაში დაგეხმაროთ. თუ ხშირად დასმულ საკითხებზე ეძებთ პასუხს, რომლითაც შეგეძლებათ გამართოთ { -brand-short-name }, იხილეთ ჩვენი <a data-l10n-name="support-link">მხარდაჭერის გვერდი</a>.
 crashes-title = უეცარი გათიშვების მოხსენებები
 crashes-id = მოხსენების ID
 crashes-send-date = გადაიგზავნა
@@ -16,6 +15,10 @@ support-addons-type = სახეობა
 support-addons-enabled = ჩართულია
 support-addons-version = ვერსია
 support-addons-id = ID
+legacy-user-stylesheets-title = მომხმარებლის სტილის მოძველებული ცხრილები
+legacy-user-stylesheets-enabled = მოქმედი
+legacy-user-stylesheets-stylesheet-types = სტილის ცხრილები
+legacy-user-stylesheets-no-stylesheets-found = სტილის ცხრილები ვერ მოიძებნა
 security-software-title = უსაფრთხოების დაცვის პროგრამა
 security-software-type = სახეობა
 security-software-name = სახელი
@@ -69,18 +72,17 @@ app-basics-multi-process-support = მრავალპროცესიან
 app-basics-fission-support = Fission-ფანჯრები
 app-basics-remote-processes-count = დაშორებულად გაშვებული პროცესები
 app-basics-enterprise-policies = დებულებები კომპანიებისთვის
-app-basics-location-service-key-google = Google Location Service-ის გასაღები
-app-basics-safebrowsing-key-google = Google Safebrowsing-ის გასაღები
-app-basics-key-mozilla = Mozilla მდებარეობის განსაზღვრის გასაღები
+app-basics-location-service-key-google = Google Location Service – გასაღები
+app-basics-safebrowsing-key-google = Google Safebrowsing – გასაღები
+app-basics-key-mozilla = Mozilla-ს მდებარეობის მომსახურების გასაღები
 app-basics-safe-mode = უსაფრთხო რეჟიმი
 app-basics-memory-size = მეხსიერების ზომა (RAM)
 app-basics-disk-available = ხელმისაწვდომი ადგილი დისკზე
-
+app-basics-pointing-devices = მიმთითებელი მოწყობილობები
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
 app-basics-data-size = { $value } { $unit }
-
 show-dir-label =
     { PLATFORM() ->
         [macos] ჩვენება Finder-ში
@@ -156,9 +158,9 @@ restart-button-label = ხელახლა გაშვება
 
 audio-backend = ხმის ქვესისტემა
 max-audio-channels = არხების მაქსიმალური რაოდენობა
-sample-rate = დისკრეტიზაციის სასურველი სიხშირე
+sample-rate = შერჩევის სასურველი სიხშირე
 roundtrip-latency = წრიული დაყოვნება (სტანდარტული გადახრა)
-media-title = მედია
+media-title = მედიაფაილები
 media-output-devices-title = გამოტანის მოწყობილობები
 media-input-devices-title = შეტანის მოწყობილობები
 media-device-name = სახელი
@@ -177,9 +179,31 @@ media-capabilities-enumerate = მონაცემთა ბაზის გ�
 
 ## Codec support table
 
+media-codec-support-sw-decoding = პროგრამული გაშიფვრა
+media-codec-support-hw-decoding = აპარატურული გაშიფვრა
+media-codec-support-codec-name = მშიფრავის დასახელება
+media-codec-support-supported = მხარდაჭერილი
+media-codec-support-unsupported = მხარდაუჭერელი
+media-codec-support-error = მშიფრავის მხარდაჭერის შესახებ უცნობია. სცადეთ კვლავ მედიაფაილის გაშვების შემდეგ.
+media-codec-support-lack-of-extension = გაფართოების ჩადგმა
+
+## Media Content Decryption Modules (CDM)
+## See EME Spec for more explanation for following technical terms
+## https://w3c.github.io/encrypted-media/
+
+media-content-decryption-modules-title = შიგთავსის გაშიფვრის მოდულების შესახებ
+media-key-system-name = გასაღების სისტემის სახელი
+media-video-robustness = ვიდეოსფაილის ხელშეუხებლობა
+media-audio-robustness = ხმოვანი ფაილის ხელშეუხებლობა
+media-cdm-capabilities = შესაძლებლობები
+# Clear Lead isn't defined in the spec, which means the the first few seconds
+# are not encrypted. It allows playback to start without having to wait for
+# license response, improving video start time and user experience.
+media-cdm-clear-lead = დაუშიფრავად დაწყება
+
 ##
 
-intl-title = საერთაშორისოობა და ცალკეულ ენებზე მორგება
+intl-title = საერთაშორისობა და ენებზე მორგება
 intl-app-title = პროგრამის პარამეტრები
 intl-locales-requested = მოთხოვნილი ენები
 intl-locales-available = ხელმისაწვდომი ენები
@@ -211,7 +235,6 @@ report-crash-for-days =
         [one] უეცარი გათიშვების მოხსენებები, ბოლო ერთ დღეში
        *[other] უეცარი გათიშვების მოხსენებები, ბოლო { $days } დღეში
     }
-
 # Variables
 # $minutes (integer) - Number of minutes since crash
 crashes-time-minutes =
@@ -219,7 +242,6 @@ crashes-time-minutes =
         [one] { $minutes } წუთის წინ
        *[other] { $minutes } წუთის წინ
     }
-
 # Variables
 # $hours (integer) - Number of hours since crash
 crashes-time-hours =
@@ -227,7 +249,6 @@ crashes-time-hours =
         [one] { $hours } საათის წინ
        *[other] { $hours } საათის წინ
     }
-
 # Variables
 # $days (integer) - Number of days since crash
 crashes-time-days =
@@ -235,7 +256,6 @@ crashes-time-days =
         [one] { $days } დღის წინ
        *[other] { $days } დღის წინ
     }
-
 # Variables
 # $reports (integer) - Number of pending reports
 pending-reports =
@@ -243,24 +263,21 @@ pending-reports =
         [one] უეცარი გათიშვების მოხსენებები (მათ შორის ერთი გასაგზავნად გამზადებული, მოცემული დროის შუალედში)
        *[other] უეცარი გათიშვების მოხსენებები (მათ შორის { $reports } გასაგზავნად გამზადებული, მოცემული დროის შუალედში)
     }
-
 raw-data-copied = ნედლი მონაცემების ასლი აღებულია
 text-copied = ტექსტის ასლი აღებულია
 
 ## The verb "blocked" here refers to a graphics feature such as "Direct2D" or "OpenGL layers".
 
-blocked-driver = შეზღუდულია, თქვენი გრაფიკული დრაივერის ვერსიისთვის.
+blocked-driver = შეზღუდულია თქვენი გრაფიკული დრაივერის ვერსიისთვის.
 blocked-gfx-card = შეზღუდულია თქვენი გრაფიკული ბარათისთვის, დრაივერთან დაკავშირებული, აღმოუფხვრელი ხარვეზების გამო.
 blocked-os-version = შეზღუდულია თქვენი საოპერაციო სისტემის ვერსიისთვის.
 blocked-mismatched-version = შეზღუდულია თქვენი გრაფიკული დრაივერის ვერსიითვის, რეესტრის ჩანაწერისა და DLL ბიბლიოთეკის შეუსაბამობის გამო.
 # Variables
 # $driverVersion - The graphics driver version string
 try-newer-driver = შეზღუდულია თქვენი გრაფიკული დრაივერის ვერსიითვის. სცადეთ დრაივერის განახლება { $driverVersion } ან უფრო ახალ ვერსიამდე.
-
 # "ClearType" is a proper noun and should not be translated. Feel free to leave English strings if
 # there are no good translations, these are only used in about:support
 clear-type-parameters = ClearType პარამეტრები
-
 compositing = გამოსახულების დამუშავება
 hardware-h264 = აპარატურული H264 გაშიფვრა
 main-thread-no-omtc = მთავარი ნაკადი, OMTC-ს გარეშე
@@ -275,7 +292,6 @@ virtual-monitor-disp = წარმოსახვითი ეკრანი�
 
 found = მოძიებულია
 missing = აკლია
-
 gpu-process-pid = GPUProcessPid
 gpu-process = GPUProcess
 gpu-description = აღწერა
@@ -283,36 +299,32 @@ gpu-vendor-id = მწარმოებლის ID
 gpu-device-id = მოწყობილობის ID
 gpu-subsys-id = ქვესისტემის ID
 gpu-drivers = დრაივერები
-gpu-ram = RAM
+gpu-ram = მეხსიერება (RAM)
 gpu-driver-vendor = დრაივერის გამომშვები
 gpu-driver-version = დრაივერის ვერსია
 gpu-driver-date = დრაივერის თარიღი
 gpu-active = მოქმედი
 webgl1-wsiinfo = WebGL 1 დრაივერის WSI მონაცემები
-webgl1-renderer = WebGL 1 დრაივერის რენდერერი
+webgl1-renderer = WebGL 1 დრაივერი გამოსახვისთვის
 webgl1-version = WebGL 1 დრაივერის ვერსია
 webgl1-driver-extensions = WebGL 1 დრაივერის გაფართოებები
 webgl1-extensions = WebGL 1 გაფართოებები
 webgl2-wsiinfo = WebGL 2 დრაივერის WSI მონაცემები
-webgl2-renderer = WebGL2 რენდერერი
+webgl2-renderer = WebGL2 დრაივერი გამოსახვისთვის
 webgl2-version = WebGL 2 დრაივერის ვერსია
 webgl2-driver-extensions = WebGL 2 დრაივერის გაფართოებები
 webgl2-extensions = WebGL 2 გაფართოებები
 webgpu-default-adapter = WebGPU-ის ნაგულისხმევი მოწყობილობა
 webgpu-fallback-adapter = WebGPU-ის სათადარიგო მოწყობილობა
-
 # Variables
 #   $bugNumber (string) - Bug number on Bugzilla
 support-blocklisted-bug = შეზღუდულთა სიაშია, შემდეგი მიზეზის გამო: <a data-l10n-name="bug-link">ხარვეზი { $bugNumber }</a>
-
 # Variables
 # $failureCode (string) - String that can be searched in the source tree.
 unknown-failure = დამატებულია შეზღუდულთა სიაში; შეცდომის კოდი { $failureCode }
-
 d3d11layers-crash-guard = ასოთამწყობი D3D11
 glcontext-crash-guard = OpenGL
 wmfvpxvideo-crash-guard = WMF VPX ვიდეოგამშიფრავი
-
 reset-on-next-restart = ჩამოყრა მომდევნო ჩართვისას
 gpu-process-kill-button = GPU პროცესის შეწყვეტა
 gpu-device-reset = მოწყობილობის ხელახალი გამართვა
@@ -322,14 +334,12 @@ content-uses-tiling = მოზაიკურად (შიგთავსი)
 off-main-thread-paint-enabled = გენერირება ძირითადი ნაკადის მიღმა, ჩართულია
 off-main-thread-paint-worker-count = ძირითადი ნაკადის მიღმა გენერირების ათვლა
 target-frame-rate = კადრის სასურველი სიხშირე
-
 min-lib-versions = მოსალოდნელი მინიმალური ვერსია
 loaded-lib-versions = მიმდინარე ვერსია
-
 has-seccomp-bpf = Seccomp-BPF (სისტემური გამოძახების გაფილტვრა)
 has-seccomp-tsync = Seccomp ნაკადის სინქრონიზაცია
 has-user-namespaces = მომხმარებლის სახელის სივრცეები
-has-privileged-user-namespaces = მომხმარებლის სახელის სივრცეები პრივილეგირებული პროცესებისთვის
+has-privileged-user-namespaces = მომხმარებლის სახელთა სივრცეები უპირატესობის მქონე პროცესებისთვის
 can-sandbox-content = შიგთავსის პროცესის გამიჯვნა
 can-sandbox-media = მედიამოდულის გამიჯვნა
 content-sandbox-level = შიგთავსის პროცესის გამიჯვნის დონე
@@ -340,18 +350,15 @@ sandbox-proc-type-content = შიგთავსი
 sandbox-proc-type-file = ფაილის შიგთავსი
 sandbox-proc-type-media-plugin = მედიის მოდული
 sandbox-proc-type-data-decoder = მონაცემთა გამშიფრავი
-
 startup-cache-title = გაშვების მარაგი
 startup-cache-disk-cache-path = დისკის მარაგის მისამართი
 startup-cache-ignore-disk-cache = დისკის მარაგის უგულებელყოფა
 startup-cache-found-disk-cache-on-init = ნაპოვნია დისკის მარაგი Init-ზე
 startup-cache-wrote-to-disk-cache = ჩაწერილია დისკის მარაგში
-
 launcher-process-status-0 = ჩართულია
 launcher-process-status-1 = გამორთულია ხარვეზის გამო
 launcher-process-status-2 = გამორთულია ძალით
 launcher-process-status-unknown = უცნობი მდგომარეობა
-
 # Variables
 # $remoteWindows (integer) - Number of remote windows
 # $totalWindows (integer) - Number of total windows
@@ -371,7 +378,6 @@ fission-status-enabled-by-user-pref = ჩართული მომხმა�
 fission-status-disabled-by-user-pref = გამორთული მომხმარებლის მიერ
 fission-status-disabled-by-e10s-other = E10s გამორთული
 fission-status-enabled-by-rollout = ჩართულია თანდათანობითი დანერგვით
-
 async-pan-zoom = ასინქრონული პანორამირება/ზომის ცვლილება
 apz-none = არაა
 wheel-enabled = რგოლით შეყვანა ჩართულია
@@ -408,7 +414,13 @@ support-remote-experiments-title = დაშორებული კვლე�
 support-remote-experiments-name = სახელი
 support-remote-experiments-branch = კვლევის განშტოება
 support-remote-experiments-see-about-studies = ვრცლად იხილეთ <a data-l10n-name="support-about-studies-link">about:studies</a>, აგრეთვე გაეცანით, თუ როგორ შეგიძლიათ გამორთოთ ცალკეული კვლევა ან როგორ გამოთიშოთ { -brand-short-name } ამგვარი კვლევებიდან სამომავლოდ.
-
 support-remote-features-title = დაშორებული შესაძლებლობები
 support-remote-features-name = სახელი
 support-remote-features-status = მდგომარეობა
+
+## Pointing devices
+
+pointing-device-mouse = თაგვი
+pointing-device-touchscreen = ხელშესახები ეკრანი
+pointing-device-pen-digitizer = კალმიანი პლანშეტი
+pointing-device-none = მიმთითებელი მოწყობილობა არა

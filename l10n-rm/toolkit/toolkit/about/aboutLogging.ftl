@@ -38,10 +38,19 @@ about-logging-preset-networking-websocket-label = WebSockets
 about-logging-preset-networking-websocket-description = Moduls da protocollaziun per diagnostitgar problems da WebSocket
 about-logging-preset-networking-http3-label = HTTP/3
 about-logging-preset-networking-http3-description = Moduls da protocollaziun per diagnostitgar problems da HTTP/3 e QUIC
+about-logging-preset-networking-http3-upload-speed-label = Sveltezza da transferiment HTTP/3
+about-logging-preset-networking-http3-upload-speed-description = Moduls da protocollaziun per diagnostitgar problems cun la sveltezza da transferiment HTTP/3
 about-logging-preset-media-playback-label = Reproducziun multimedia
 about-logging-preset-media-playback-description = Moduls da protocollaziun per diagnostitgar problems da reproducziun da multimedia (senza problems da videoconferenza)
 about-logging-preset-webrtc-label = WebRTC
 about-logging-preset-webrtc-description = Moduls da protocollaziun per diagnostitgar problems cun cloms WebRTC
+about-logging-preset-webgpu-label = WebGPU
+about-logging-preset-webgpu-description = Moduls da protocollaziun per diagnostitgar problems cun WebGPU
+about-logging-preset-gfx-label = Grafica
+about-logging-preset-gfx-description = Moduls da protocollaziun per diagnostitgar problems da grafica
+# This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
+about-logging-preset-windows-label = Windows
+about-logging-preset-windows-description = Moduls da protocollaziun per diagnostitgar problems specifics cun Microsoft Windows
 about-logging-preset-custom-label = Persunalisà
 about-logging-preset-custom-description = Moduls da protocollaziun tschernids manualmain
 # Error handling

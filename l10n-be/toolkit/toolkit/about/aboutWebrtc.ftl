@@ -24,6 +24,7 @@ about-webrtc-aec-logging-off-state-label = Пачаць журналяванне
 about-webrtc-aec-logging-on-state-label = Спыніць журналяванне AEC
 about-webrtc-aec-logging-on-state-msg = Вядзенне журнала AEC уключана (паразмаўляйце з абанентам некалькі хвілін, а затым спыніце захоп)
 about-webrtc-aec-logging-toggled-on-state-msg = Вядзенне журнала AEC уключана (паразмаўляйце з абанентам некалькі хвілін, а затым спыніце захоп)
+about-webrtc-aec-logging-unavailable-sandbox = Для экспарту журналаў AEC патрэбна зменная асяроддзя MOZ_DISABLE_CONTENT_SANDBOX=1. Усталёўвайце гэтую зменную, толькі калі разумееце магчымыя рызыкі.
 # Variables:
 #  $path (String) - The path to which the aec log file is saved.
 about-webrtc-aec-logging-toggled-off-state-msg = Файлы журнала захопу можна знайсці ў: { $path }
@@ -97,7 +98,11 @@ about-webrtc-save-page-label = Захаваць старонку
 about-webrtc-debug-mode-msg-label = Рэжым адладкі
 about-webrtc-debug-mode-off-state-label = Увайсці ў рэжым адладкі
 about-webrtc-debug-mode-on-state-label = Выйсці з рэжыма адладкі
+about-webrtc-enable-logging-label = Уключыць нарыхтоўку журнала WebRTC
 about-webrtc-stats-heading = Статыстыка сеанса
+about-webrtc-peerconnections-section-heading = Статыстыка RTCPeerConnection
+about-webrtc-peerconnections-section-show-msg = Паказаць статыстыку RTCPeerConnection
+about-webrtc-peerconnections-section-hide-msg = Схаваць статыстыку RTCPeerConnection
 about-webrtc-stats-clear = Ачысціць гісторыю
 about-webrtc-log-heading = Журнал злучэння
 about-webrtc-log-clear = Ачысціць журнал
@@ -192,6 +197,17 @@ about-webrtc-configuration-element-provided = Нададзена
 about-webrtc-configuration-element-not-provided = Не нададзена
 # The options set by the user in about:config that could impact a WebRTC call
 about-webrtc-custom-webrtc-configuration-heading = Карыстальніцкія налады WebRTC
+# The options set by the user in about:config that could impact a WebRTC call
+about-webrtc-user-modified-configuration-heading = Змененая карыстальнікам канфігурацыя WebRTC
+
+## These are displayed on the button that shows or hides the
+## user modified configuration disclosure
+
+about-webrtc-user-modified-configuration-show-msg = Паказаць канфігурацыю, змененую карыстальнікам
+about-webrtc-user-modified-configuration-hide-msg = Схаваць канфігурацыю, змененую карыстальнікам
+
+##
+
 # Section header for estimated bandwidths of WebRTC media flows
 about-webrtc-bandwidth-stats-heading = Разліковая прапускная здольнасць
 # The ID of the MediaStreamTrack
@@ -222,12 +238,11 @@ about-webrtc-save-page-msg = старонка захавана ў: { $path }
 about-webrtc-debug-mode-off-state-msg = журнал трасіроўкі можна знайсці ў: { $path }
 about-webrtc-debug-mode-on-state-msg = рэжым адладкі актыўны, журнал трасіроўкі ў: { $path }
 about-webrtc-aec-logging-off-state-msg = файлы журнала захопу можна знайсці ў: { $path }
+# This path is used for saving the about:webrtc page so it can be attached to
+# bug reports.
+# Variables:
+#  $path (String) - The path to which the file is saved.
 about-webrtc-save-page-complete-msg = Старонка захавана ў: { $path }
-about-webrtc-debug-mode-toggled-off-state-msg = Журнал трасіроўкі можна знайсці ў: { $path }
-about-webrtc-debug-mode-toggled-on-state-msg = Рэжым адладкі актыўны, журнал трасіроўкі ў: { $path }
-
-##
-
 # This is the total number of frames encoded or decoded over an RTP stream.
 # Variables:
 #  $frames (Number) - The number of frames encoded or decoded.

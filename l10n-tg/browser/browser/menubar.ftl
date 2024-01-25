@@ -9,6 +9,12 @@
 # NOTE: For Engineers, please don't re-use these strings outside of the menubar.
 
 
+# NOTE: For English locales, strings in this file should be in APA-style Title Case.
+# See https://apastyle.apa.org/style-grammar-guidelines/capitalization/title-case
+#
+# NOTE: For Engineers, please don't reuse these strings outside of the menubar.
+
+
 ## Application Menu (macOS only)
 
 menu-application-preferences =
@@ -38,11 +44,9 @@ menu-quit =
             [windows] Б
            *[other] Х
         }
-
 # This menu-quit-mac string is only used on macOS.
 menu-quit-mac =
     .label = Хомӯш кардани { -brand-shorter-name }
-
 menu-about =
     .label = Дар бораи { -brand-shorter-name }
     .accesskey = Д
@@ -221,6 +225,9 @@ menu-history-undo-menu =
     .label = Варақаҳои ба наздикӣ пӯшидашуда
 menu-history-undo-window-menu =
     .label = Равзанаҳои ба наздикӣ пӯшидашуда
+# "Search" is a verb, as in "Search in History"
+menu-history-search =
+    .label = Ҷустуҷӯ дар таърих
 
 ## Bookmarks Menu
 
@@ -340,3 +347,5 @@ menu-help-report-deceptive-site =
 menu-help-not-deceptive =
     .label = Сомонаи ҷорӣ фиребанда нест…
     .accesskey = С
+menu-report-broken-site =
+    .label = Гузориш дар бораи сомонаи вайроншуда

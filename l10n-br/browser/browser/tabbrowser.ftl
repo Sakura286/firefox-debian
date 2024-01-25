@@ -4,18 +4,15 @@
 
 tabbrowser-empty-tab-title = Ivinell nevez
 tabbrowser-empty-private-tab-title = Ivinell prevez nevez
-
 tabbrowser-menuitem-close-tab =
     .label = Serriñ an ivinell
 tabbrowser-menuitem-close =
     .label = Serriñ
-
 # Displayed as a tooltip on container tabs
 # Variables:
 #   $title (String): the title of the current tab.
 #   $containerName (String): the name of the current container.
 tabbrowser-container-tab-title = { $title } - { $containerName }
-
 # Variables:
 #   $tabCount (Number): The number of tabs that will be closed.
 tabbrowser-close-tabs-tooltip =
@@ -85,10 +82,33 @@ tabbrowser-unblock-tab-audio-tooltip =
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
+# The singular form is not considered since this string is used only for multiple tabs.
+# Variables:
+#   $tabCount (Number): The number of tabs that will be closed.
+tabbrowser-confirm-close-tabs-title =
+    { $tabCount ->
+        [one] Serriñ { $tabCount } ivinell?
+        [two] Serriñ { $tabCount } ivinell?
+        [few] Serriñ { $tabCount } ivinell?
+        [many] Serriñ { $tabCount } ivinell?
+       *[other] Serriñ { $tabCount } ivinell?
+    }
 tabbrowser-confirm-close-tabs-button = Serriñ an ivinelloù
 
 ## Confirmation dialog when quitting using the menu and multiple windows are open.
 
+# The forms for 0 or 1 items are not considered since this string is used only for
+# multiple windows.
+# Variables:
+#   $windowCount (Number): The number of windows that will be closed.
+tabbrowser-confirm-close-windows-title =
+    { $windowCount ->
+        [one] Serriñ { $tabCount } prenestr?
+        [two] Serriñ { $tabCount } brenestr?
+        [few] Serriñ { $tabCount } frenestr?
+        [many] Serriñ { $tabCount } a brenestroù?
+       *[other] Serriñ { $tabCount } prenestr?
+    }
 tabbrowser-confirm-close-windows-button =
     { PLATFORM() ->
         [windows] Serriñ ha kuitaat
@@ -128,7 +148,6 @@ tabbrowser-confirm-caretbrowsing-checkbox = Na ziskouez ar voestad-emziviz-mañ 
 #   $domain (String): URL of the page that is trying to steal focus.
 tabbrowser-allow-dialogs-to-get-focus =
     .label = Aotren ar rebuzadurioù giz-se o tont deus { $domain } d'ho kas betek o ivinell
-
 tabbrowser-customizemode-tab-title = Personelaat { -brand-short-name }
 
 ## Context menu buttons, of which only one will be visible at a time
@@ -164,3 +183,9 @@ tabbrowser-ctrl-tab-list-all-tabs =
 
 ## Tab manager menu buttons
 
+tabbrowser-manager-mute-tab =
+    .tooltiptext = Mudañ an ivinell
+tabbrowser-manager-unmute-tab =
+    .tooltiptext = Divudañ an ivinell
+tabbrowser-manager-close-tab =
+    .tooltiptext = Serriñ an ivinell

@@ -18,6 +18,10 @@ support-addons-type = 类型
 support-addons-enabled = 已启用
 support-addons-version = 版本
 support-addons-id = ID
+legacy-user-stylesheets-title = 旧版用户样式表单
+legacy-user-stylesheets-enabled = 启用
+legacy-user-stylesheets-stylesheet-types = 样式表
+legacy-user-stylesheets-no-stylesheets-found = 未找到样式表
 security-software-title = 安全软件
 security-software-type = 类型
 security-software-name = 名称
@@ -77,6 +81,7 @@ app-basics-key-mozilla = Mozilla 位置服务密钥
 app-basics-safe-mode = 安全模式
 app-basics-memory-size = 内存大小（RAM）
 app-basics-disk-available = 磁盘可用空间
+app-basics-pointing-devices = 定点设备
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
@@ -183,6 +188,21 @@ media-codec-support-codec-name = 编解码器名称
 media-codec-support-supported = 已支持
 media-codec-support-unsupported = 不支持
 media-codec-support-error = 无法获取编解码器支持信息，请在播放媒体文件后重试。
+media-codec-support-lack-of-extension = 安装扩展
+
+## Media Content Decryption Modules (CDM)
+## See EME Spec for more explanation for following technical terms
+## https://w3c.github.io/encrypted-media/
+
+media-content-decryption-modules-title = 内容解密模块信息
+media-key-system-name = 密钥系统名称
+media-video-robustness = 视频稳定性
+media-audio-robustness = 音频稳定性
+media-cdm-capabilities = 功能
+# Clear Lead isn't defined in the spec, which means the the first few seconds
+# are not encrypted. It allows playback to start without having to wait for
+# license response, improving video start time and user experience.
+media-cdm-clear-lead = 不加密的前导段
 
 ##
 
@@ -380,3 +400,10 @@ support-remote-experiments-see-about-studies = 欲详细了解，请参见 <a da
 support-remote-features-title = 远程功能
 support-remote-features-name = 名称
 support-remote-features-status = 状态
+
+## Pointing devices
+
+pointing-device-mouse = 鼠标
+pointing-device-touchscreen = 触摸屏
+pointing-device-pen-digitizer = 数位板
+pointing-device-none = 无定点设备

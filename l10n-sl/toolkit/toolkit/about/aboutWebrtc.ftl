@@ -24,6 +24,7 @@ about-webrtc-aec-logging-off-state-label = Začni Beleženje AEC
 about-webrtc-aec-logging-on-state-label = Končaj Beleženje AEC
 about-webrtc-aec-logging-on-state-msg = Beleženje AEC vključeno (nekaj minut govorite s klicateljem in nato končajte zajem)
 about-webrtc-aec-logging-toggled-on-state-msg = Beleženje AEC vključeno (nekaj minut govorite s klicateljem in nato končajte zajem)
+about-webrtc-aec-logging-unavailable-sandbox = Za izvoz dnevnikov AEC je potrebna spremenljivka okolja MOZ_DISABLE_CONTENT_SANDBOX=1. To spremenljivko nastavite samo v primeru, da razumete možna tveganja.
 # Variables:
 #  $path (String) - The path to which the aec log file is saved.
 about-webrtc-aec-logging-toggled-off-state-msg = Dnevniške datoteke zajema lahko najdete na: { $path }
@@ -40,6 +41,10 @@ about-webrtc-force-refresh-button = Osveži
 # an abbreviation for Identifier. This string should not normally be translated
 # and is used as a data label.
 about-webrtc-peerconnection-id-label = PeerConnection ID:
+# The number of DataChannels that a PeerConnection has opened
+about-webrtc-data-channels-opened-label = Odprti podatkovni kanali:
+# The number of once open DataChannels that a PeerConnection has closed
+about-webrtc-data-channels-closed-label = Zaprti podatkovni kanali:
 
 ## "SDP" is an abbreviation for Session Description Protocol, an IETF standard.
 ## See http://wikipedia.org/wiki/Session_Description_Protocol
@@ -106,6 +111,7 @@ about-webrtc-log-section-show-msg = Prikaži dnevnik
 about-webrtc-log-section-hide-msg = Skrij dnevnik
     .title = Kliknite za strnjanje tega razdelka
 about-webrtc-copy-report-button = Kopiraj poročilo
+about-webrtc-copy-report-history-button = Kopiraj zgodovino poročil
 
 ## These are used to display a header for a PeerConnection.
 ## Variables:
@@ -121,6 +127,9 @@ about-webrtc-connection-closed = [ { $browser-id } | { $id } ] { $url } (prekinj
 ## Variables:
 ##  $codecs - a list of media codecs
 
+about-webrtc-short-send-receive-direction = Pošiljanje/prejemanje: { $codecs }
+about-webrtc-short-send-direction = Pošiljanje: { $codecs }
+about-webrtc-short-receive-direction = Prejemanje: { $codecs }
 
 ##
 
@@ -203,12 +212,11 @@ about-webrtc-save-page-msg = stran shranjena na: { $path }
 about-webrtc-debug-mode-off-state-msg = dnevnik sledenja lahko najdete na: { $path }
 about-webrtc-debug-mode-on-state-msg = razhroščevanje vključeno, dnevnik sledenja na: { $path }
 about-webrtc-aec-logging-off-state-msg = dnevniške datoteke zajema lahko najdete na: { $path }
+# This path is used for saving the about:webrtc page so it can be attached to
+# bug reports.
+# Variables:
+#  $path (String) - The path to which the file is saved.
 about-webrtc-save-page-complete-msg = Stran shranjena na: { $path }
-about-webrtc-debug-mode-toggled-off-state-msg = Dnevnik sledenja lahko najdete na: { $path }
-about-webrtc-debug-mode-toggled-on-state-msg = Razhroščevanje vključeno, dnevnik sledenja na: { $path }
-
-##
-
 # This is the total number of frames encoded or decoded over an RTP stream.
 # Variables:
 #  $frames (Number) - The number of frames encoded or decoded.
@@ -290,6 +298,9 @@ about-webrtc-sdp-set-timestamp = Časovni žig { NUMBER($timestamp, useGrouping:
 
 about-webrtc-show-msg-sdp = Prikaži SDP
 about-webrtc-hide-msg-sdp = Skrij SDP
+
+##
+
 
 ## These are displayed on the button that shows or hides the Media Context information disclosure.
 ## The Media Context is the set of preferences and detected capabilities that informs

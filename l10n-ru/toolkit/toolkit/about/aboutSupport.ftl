@@ -15,6 +15,10 @@ support-addons-type = Тип
 support-addons-enabled = Включено
 support-addons-version = Версия
 support-addons-id = ID
+legacy-user-stylesheets-title = Устаревшие пользовательские таблицы стилей
+legacy-user-stylesheets-enabled = Активны
+legacy-user-stylesheets-stylesheet-types = Таблицы стилей
+legacy-user-stylesheets-no-stylesheets-found = Таблицы стилей не найдены
 security-software-title = Программы обеспечения безопасности
 security-software-type = Тип
 security-software-name = Наименование
@@ -74,6 +78,7 @@ app-basics-key-mozilla = Ключ Службы определения место
 app-basics-safe-mode = Безопасный Режим
 app-basics-memory-size = Объём памяти (ОЗУ)
 app-basics-disk-available = Доступное место на накопителе
+app-basics-pointing-devices = Манипуляторы
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
@@ -130,8 +135,8 @@ a11y-force-disabled = Отключение поддержки доступнос
 a11y-handler-used = Используемый обработчик Доступности
 a11y-instantiator = Исполняемый файл поддержки доступности
 library-version-title = Версии библиотек
-copy-text-to-clipboard-label = Скопировать текст в буфер обмена
-copy-raw-data-to-clipboard-label = Скопировать необработанные данные в буфер обмена
+copy-text-to-clipboard-label = Копировать текст в буфер обмена
+copy-raw-data-to-clipboard-label = Копировать необработанные данные в буфер обмена
 sandbox-title = Песочница
 sandbox-sys-call-log-title = Отклонённые cистемные вызовы
 sandbox-sys-call-index = #
@@ -180,6 +185,21 @@ media-codec-support-codec-name = Название кодека
 media-codec-support-supported = Поддерживается
 media-codec-support-unsupported = Не поддерживается
 media-codec-support-error = Информация о поддержке кодека недоступна. Попробуйте снова после проигрывания медиафайла.
+media-codec-support-lack-of-extension = Установка расширений
+
+## Media Content Decryption Modules (CDM)
+## See EME Spec for more explanation for following technical terms
+## https://w3c.github.io/encrypted-media/
+
+media-content-decryption-modules-title = Информация о модулях расшифровки содержимого
+media-key-system-name = Имя ключевой системы
+media-video-robustness = Надёжность видео
+media-audio-robustness = Надёжность аудио
+media-cdm-capabilities = Возможности
+# Clear Lead isn't defined in the spec, which means the the first few seconds
+# are not encrypted. It allows playback to start without having to wait for
+# license response, improving video start time and user experience.
+media-cdm-clear-lead = Незашифрованное начало
 
 ##
 
@@ -402,3 +422,10 @@ support-remote-experiments-see-about-studies = Ознакомьтесь со с�
 support-remote-features-title = Дистанционно распространяемые функции
 support-remote-features-name = Имя
 support-remote-features-status = Статус
+
+## Pointing devices
+
+pointing-device-mouse = Мышь
+pointing-device-touchscreen = Сенсорный экран
+pointing-device-pen-digitizer = Графический планшет
+pointing-device-none = Манипуляторы отсутствуют

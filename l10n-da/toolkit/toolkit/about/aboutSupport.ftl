@@ -18,6 +18,10 @@ support-addons-type = Type
 support-addons-enabled = Aktiveret
 support-addons-version = Version
 support-addons-id = ID
+legacy-user-stylesheets-title = Gamle bruger-stylesheets
+legacy-user-stylesheets-enabled = Aktiv
+legacy-user-stylesheets-stylesheet-types = Stylesheets
+legacy-user-stylesheets-no-stylesheets-found = Ingen stylesheets fundet
 security-software-title = Sikkerheds-software
 security-software-type = Type
 security-software-name = Navn
@@ -77,6 +81,7 @@ app-basics-key-mozilla = Mozilla Location Service-nøgle
 app-basics-safe-mode = Fejlsikret tilstand
 app-basics-memory-size = Hukommelsesstørrelse (RAM)
 app-basics-disk-available = Ledig diskplads
+app-basics-pointing-devices = Pegeredskaber
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
@@ -183,6 +188,7 @@ media-codec-support-codec-name = Codec-navn
 media-codec-support-supported = Understøttet
 media-codec-support-unsupported = Ikke understøttet
 media-codec-support-error = Information om understøttelse af codec er ikke tilgængelig. Afspil en mediefil og prøv igen.
+media-codec-support-lack-of-extension = Installer udvidelse
 
 ##
 
@@ -400,3 +406,10 @@ support-remote-experiments-see-about-studies = Få mere information på siden <a
 support-remote-features-title = Fjern-funktioner
 support-remote-features-name = Navn
 support-remote-features-status = Status
+
+## Pointing devices
+
+pointing-device-mouse = Mus
+pointing-device-touchscreen = Touchscreen
+pointing-device-pen-digitizer = Digital pen
+pointing-device-none = Ingen pegeredskaber

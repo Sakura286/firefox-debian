@@ -23,7 +23,7 @@ certificate-viewer-tab-title = Mboajepyre { $firstCertName } peg̃uarã
 certificate-viewer-inc-country = Tetã
 certificate-viewer-country = Tetã
 certificate-viewer-curve = Mbojere
-certificate-viewer-distribution-point = Ñemyasãiha
+certificate-viewer-distribution-point = Ñemoasãiha
 certificate-viewer-dns-name = DNS réra
 certificate-viewer-ip-address = IP kundaharape
 certificate-viewer-other-name = Ambue Téra
@@ -44,7 +44,7 @@ certificate-viewer-not-after = Ani uperire
 certificate-viewer-not-before = Ani upemboyve
 certificate-viewer-organization = Atyguasu
 certificate-viewer-organizational-unit = Joaju Atyguasugua
-certificate-viewer-policy = Purureko
+certificate-viewer-policy = Porureko
 certificate-viewer-protocol = Taperekoite
 certificate-viewer-public-value = Opavavemba’éva repykue
 certificate-viewer-purposes = Japose
@@ -72,16 +72,15 @@ certificate-viewer-public-key-info = Marandu ñemiguáva
 certificate-viewer-miscellaneous = Jehe’apa
 certificate-viewer-fingerprints = Ñemokuãhũ
 certificate-viewer-basic-constraints = Jejoko’imi
-certificate-viewer-key-usages = Ojepuruvéva
-certificate-viewer-extended-key-usages = Ojepuru hetavéva
+certificate-viewer-key-usages = Ojeporuvéva
+certificate-viewer-extended-key-usages = Ojeporu hetavéva
 certificate-viewer-ocsp-stapling = OCSP Tuichavéva
 certificate-viewer-subject-key-id = Téma ñemigua ID
 certificate-viewer-authority-key-id = Mburuvicha ñemigua ID
 certificate-viewer-authority-info-aia = Mburuvicha marandu (AIA)
-certificate-viewer-certificate-policies = Jerohoryvéva purureko
+certificate-viewer-certificate-policies = Jerohoryvéva porureko
 certificate-viewer-embedded-scts = Ojehe’áva SCTs
 certificate-viewer-crl-endpoints = CRL kyta paha
-
 # This message is used as a row header in the Miscellaneous section.
 # The associated data cell contains links to download the certificate.
 certificate-viewer-download = Mboguejy
@@ -101,10 +100,9 @@ certificate-viewer-download-pem = PEM (cert)
     .download = { $fileName }.pem
 certificate-viewer-download-pem-chain = PEM (juajuha)
     .download = { $fileName }-chain.pem
-
 # The title attribute for Critical Extension icon
 certificate-viewer-critical-extension =
-    .title = Ko jepysokue oñemongurusúma ivaikuaávaramo, he’iséva puruhára omboykeva’erã mboajepyre noikumbýiramo.
+    .title = Ko jepysokue oñemongurusúma ivaikuaávaramo, he’iséva poruhára omboykeva’erã mboajepyre noikumbýiramo.
 certificate-viewer-export = Guerahauka
     .download = { $fileName }.pem
 

@@ -15,6 +15,10 @@ support-addons-type = Típus
 support-addons-enabled = Engedélyezve
 support-addons-version = Verzió
 support-addons-id = Azonosító
+legacy-user-stylesheets-title = Hagyományos felhasználói stíluslapok
+legacy-user-stylesheets-enabled = Aktív
+legacy-user-stylesheets-stylesheet-types = Stíluslapok
+legacy-user-stylesheets-no-stylesheets-found = Nem találhatók stíluslapok
 security-software-title = Biztonsági szoftver
 security-software-type = Típus
 security-software-name = Név
@@ -74,6 +78,7 @@ app-basics-key-mozilla = Mozilla helymeghatározási szolgáltatás kulcs
 app-basics-safe-mode = Csökkentett mód
 app-basics-memory-size = Memória mérete (RAM)
 app-basics-disk-available = Szabad lemezterület
+app-basics-pointing-devices = Mutatóeszközök
 # Variables:
 #   $value (number) - Amount of data being stored
 #   $unit (string) - The unit of data being stored (e.g. MB)
@@ -132,7 +137,7 @@ a11y-instantiator = Kisegítő lehetőségek kezdeményezője
 library-version-title = Könyvtárak verziói
 copy-text-to-clipboard-label = Szöveg másolása a vágólapra
 copy-raw-data-to-clipboard-label = Nyers adatok másolása a vágólapra
-sandbox-title = Sandbox
+sandbox-title = Homokozó
 sandbox-sys-call-log-title = Elutasított rendszerhívások
 sandbox-sys-call-index = #
 sandbox-sys-call-age = másodperce
@@ -180,6 +185,7 @@ media-codec-support-codec-name = Kodeknév
 media-codec-support-supported = Támogatott
 media-codec-support-unsupported = Nem támogatott
 media-codec-support-error = A kodek támogatási információi nem érhetőek el. Próbálja újra egy médiafájl lejátszása után.
+media-codec-support-lack-of-extension = Kiegészítő telepítése
 
 ##
 
@@ -320,12 +326,12 @@ has-seccomp-bpf = Seccomp-BPF (rendszerhívás-szűrés)
 has-seccomp-tsync = Seccomp szálszinkronizáció
 has-user-namespaces = Felhasználói névterek
 has-privileged-user-namespaces = Felhasználói névterek privilegizált folyamatokhoz
-can-sandbox-content = Tartalomfolyamat sandboxing
-can-sandbox-media = Médiabővítmény sandboxing
-content-sandbox-level = Tartalomfolyamat sandboxing szintje
-effective-content-sandbox-level = Tartalomfolyamat tényleges sandboxing szintje
+can-sandbox-content = Tartalomfolyamat homokozója
+can-sandbox-media = Médiabővítmény homokozója
+content-sandbox-level = Tartalomfolyamat homokozóhasználati szintje
+effective-content-sandbox-level = Tartalomfolyamat tényleges homokozóhasználati szintje
 content-win32k-lockdown-state = Win32k zárolási állapot a tartalmi folyamathoz
-support-sandbox-gpu-level = GPU-folyamat sandboxing szintje
+support-sandbox-gpu-level = GPU-folyamat homokozóhasználati szintje
 sandbox-proc-type-content = tartalom
 sandbox-proc-type-file = fájltartalom
 sandbox-proc-type-media-plugin = médiabővítmény
@@ -397,3 +403,10 @@ support-remote-experiments-see-about-studies = További információkért tekint
 support-remote-features-title = Távoli funkciók
 support-remote-features-name = Név
 support-remote-features-status = Állapot
+
+## Pointing devices
+
+pointing-device-mouse = Egér
+pointing-device-touchscreen = Érintőképernyő
+pointing-device-pen-digitizer = Digitalizáló toll
+pointing-device-none = Nincsenek mutatóeszközök

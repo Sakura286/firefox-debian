@@ -4,14 +4,17 @@
 # NOTE: New strings should use the about-logins- prefix.
 
 about-logins-page-title = Thông tin đăng nhập & mật khẩu
-
 about-logins-login-filter =
     .placeholder = Tìm kiếm thông tin đăng nhập
     .key = F
-
 create-new-login-button =
     .title = Tạo thông tin đăng nhập mới
-
+about-logins-page-title-name = Mật khẩu
+about-logins-login-filter2 =
+    .placeholder = Tìm kiếm mật khẩu
+    .key = F
+create-login-button =
+    .title = Thêm mật khẩu
 fxaccounts-sign-in-text = Nhận mật khẩu của bạn trên các thiết bị khác của bạn
 fxaccounts-sign-in-sync-button = Đăng nhập vào đồng bộ hóa
 fxaccounts-avatar-button =
@@ -26,6 +29,8 @@ about-logins-menu-menuitem-import-from-another-browser = Nhập dữ liệu từ
 about-logins-menu-menuitem-import-from-a-file = Nhập từ tập tin…
 about-logins-menu-menuitem-export-logins = Xuất thông tin đăng nhập…
 about-logins-menu-menuitem-remove-all-logins = Xóa tất cả thông tin đăng nhập…
+about-logins-menu-menuitem-export-logins2 = Xuất mật khẩu…
+about-logins-menu-menuitem-remove-all-logins2 = Xóa tất cả mật khẩu…
 menu-menuitem-preferences =
     { PLATFORM() ->
         [windows] Tùy chọn
@@ -47,6 +52,13 @@ login-list-count =
 #   $count (number) - Number of filtered logins
 #   $total (number) - Total number of logins
 login-list-filtered-count = { $count }/{ $total } thông tin đăng nhập
+# Variables
+#   $count (number) - Number of logins
+login-list-count2 = { $count } mật khẩu
+# Variables
+#   $count (number) - Number of filtered logins
+#   $total (number) - Total number of logins
+login-list-filtered-count2 = { $count }/{ $total } mật khẩu
 login-list-sort-label-text = Sắp xếp theo:
 login-list-name-option = Tên (A-Z)
 login-list-name-reverse-option = Tên (Z-A)
@@ -56,11 +68,14 @@ about-logins-login-list-alerts-option = Cảnh báo
 login-list-last-changed-option = Sửa đổi lần cuối
 login-list-last-used-option = Sử dụng lần cuối
 login-list-intro-title = Không tìm thấy thông tin đăng nhập
+login-list-intro-title2 = Không có mật khẩu đã lưu
 login-list-intro-description = Khi bạn lưu mật khẩu trong { -brand-product-name }, nó sẽ hiển thị ở đây.
 about-logins-login-list-empty-search-title = Không tìm thấy thông tin đăng nhập
+about-logins-login-list-empty-search-title2 = Không có mật khẩu nào
 about-logins-login-list-empty-search-description = Không có kết quả phù hợp với tìm kiếm của bạn.
 login-list-item-title-new-login = Đăng nhập mới
 login-list-item-subtitle-new-login = Nhập thông tin đăng nhập của bạn
+login-list-item-title-new-login2 = Thêm mật khẩu
 login-list-item-subtitle-missing-username = (không có tên người dùng)
 about-logins-list-item-breach-icon =
     .title = Trang web bị rò rỉ
@@ -79,18 +94,29 @@ about-logins-login-intro-heading-logged-out2 = Tìm kiếm thông tin đăng nh�
 about-logins-login-intro-heading-logged-in = Không tìm thấy thông tin đăng nhập được đồng bộ hóa.
 login-intro-description = Nếu bạn đã lưu thông tin đăng nhập của mình vào { -brand-product-name } trên một thiết bị khác, thì đây là cách để có được chúng ở đây:
 login-intro-instructions-fxa = Tạo hoặc đăng nhập vào { -fxaccount-brand-name } của bạn trên thiết bị lưu thông tin đăng nhập của bạn.
+about-logins-login-intro-heading-message = Lưu mật khẩu của bạn vào nơi an toàn
+login-intro-description2 = Tất cả mật khẩu bạn lưu vào { -brand-product-name } đều được mã hóa. Ngoài ra, chúng tôi còn đề phòng các vụ rò rỉ và cảnh báo cho bạn nếu bạn bị ảnh hưởng. <a data-l10n-name="breach-alert-link">Tìm hiểu thêm</a>
+login-intro-instructions-fxa2 = Tạo hoặc đăng nhập vào tài khoản của bạn trên thiết bị lưu thông tin đăng nhập của bạn.
 login-intro-instructions-fxa-settings = Đi đến Cài đặt > Đồng bộ hóa > Bật đồng bộ hóa… Chọn hộp kiểm Thông tin đăng nhập và mật khẩu.
 login-intro-instructions-fxa-passwords-help = Truy cập <a data-l10n-name="passwords-help-link">hỗ trợ mật khẩu</a> để được trợ giúp thêm.
 about-logins-intro-browser-only-import = Nếu thông tin đăng nhập của bạn được lưu trong một trình duyệt khác, bạn có thể <a data-l10n-name="import-link">nhập chúng vào { -brand-product-name }</a>
 about-logins-intro-import2 = Nếu thông tin đăng nhập của bạn được lưu bên ngoài { -brand-product-name }, bạn có thể <a data-l10n-name="import-browser-link">nhập chúng từ trình duyệt khác</a> hoặc <a data-l10n-name="import-file-link">từ một tập tin</a>
+about-logins-intro-import3 = Chọn nút dấu cộng bên trên để thêm mật khẩu ngay. Bạn cũng có thể <a data-l10n-name="import-browser-link">nhập mật khẩu từ trình duyệt khác</a> hoặc <a data-l10n-name="import-file-link">từ một tập tin</a>.
 
 ## Login
 
 login-item-new-login-title = Tạo thông tin đăng nhập mới
+# Header for adding a password
+about-logins-login-item-new-login-title = Thêm mật khẩu
 login-item-edit-button = Chỉnh sửa
 about-logins-login-item-remove-button = Xóa
 login-item-origin-label = Địa chỉ trang web
 login-item-tooltip-message = Đảm bảo rằng địa chỉ này khớp với địa chỉ chính xác của trang web mà bạn đăng nhập.
+about-logins-origin-tooltip2 = Nhập địa chỉ đầy đủ và đảm bảo địa chỉ đó khớp chính xác với nơi bạn sẽ đăng nhập.
+# Variables
+#   $webTitle (String) - Website title of the password being changed.
+about-logins-edit-password-tooltip = Đảm bảo bạn đang lưu mật khẩu hiện tại của mình cho trang web này. Thay đổi mật khẩu ở đây không có nghĩa là đã thay đổi nó trong { $webTitle }.
+about-logins-add-password-tooltip = Đảm bảo bạn đang lưu mật khẩu hiện tại của mình cho trang web này.
 login-item-origin =
     .placeholder = https://www.example.com
 login-item-username-label = Tên đăng nhập
@@ -104,6 +130,7 @@ login-item-password-reveal-checkbox =
 login-item-copy-password-button-text = Sao chép
 login-item-copied-password-button-text = Đã sao chép!
 login-item-save-changes-button = Lưu thay đổi
+about-logins-login-item-save-changes-button = Lưu
 login-item-save-new-button = Lưu
 login-item-cancel-button = Hủy bỏ
 
@@ -131,24 +158,31 @@ about-logins-edit-login-os-auth-dialog-message-win = Để chỉnh sửa thông 
 # This message can be seen when attempting to edit a login in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-edit-login-os-auth-dialog-message-macosx = chỉnh sửa thông tin đăng nhập đã lưu
-
+# This message can be seen when attempting to edit a login in about:logins on Windows.
+about-logins-edit-login-os-auth-dialog-message2-win = Để chỉnh sửa mật khẩu, hãy nhập thông tin đăng nhập Windows của bạn. Điều này giúp bảo vệ tính bảo mật cho tài khoản của bạn.
+# This message can be seen when attempting to edit a login in about:logins
+# On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
+about-logins-edit-login-os-auth-dialog-message2-macosx = chỉnh sửa mật khẩu đã lưu
 # This message can be seen when attempting to reveal a password in about:logins on Windows.
 about-logins-reveal-password-os-auth-dialog-message-win = Để xem mật khẩu của bạn, nhập thông tin đăng nhập Windows của bạn. Điều này giúp bảo vệ tính bảo mật của tài khoản của bạn.
 # This message can be seen when attempting to reveal a password in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-reveal-password-os-auth-dialog-message-macosx = hiển thị mật khẩu đã lưu
-
 # This message can be seen when attempting to copy a password in about:logins on Windows.
 about-logins-copy-password-os-auth-dialog-message-win = Để sao chép mật khẩu của bạn, hãy nhập thông tin đăng nhập Windows của bạn. Điều này giúp bảo vệ tính bảo mật của tài khoản của bạn.
 # This message can be seen when attempting to copy a password in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-copy-password-os-auth-dialog-message-macosx = sao chép mật khẩu đã lưu
-
 # This message can be seen when attempting to export a password in about:logins on Windows.
 about-logins-export-password-os-auth-dialog-message-win = Để xuất ra thông tin đăng nhập của bạn, hãy nhập thông tin đăng nhập Windows của bạn. Điều này giúp bảo mật tài khoản của bạn.
 # This message can be seen when attempting to export a password in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-export-password-os-auth-dialog-message-macosx = xuất thông tin đăng nhập và mật khẩu
+# This message can be seen when attempting to export a password in about:logins on Windows.
+about-logins-export-password-os-auth-dialog-message2-win = Để xuất mật khẩu của bạn, hãy nhập thông tin đăng nhập Windows của bạn. Điều này giúp bảo vệ tính bảo mật cho tài khoản của bạn.
+# This message can be seen when attempting to export a password in about:logins
+# On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
+about-logins-export-password-os-auth-dialog-message2-macosx = xuất mật khẩu đã lưu
 
 ## Primary Password notification
 
@@ -162,9 +196,12 @@ master-password-reload-button =
 confirmation-dialog-cancel-button = Hủy bỏ
 confirmation-dialog-dismiss-button =
     .title = Hủy bỏ
-
 about-logins-confirm-remove-dialog-title = Xoá thông tin đăng nhập này?
 confirm-delete-dialog-message = Thao tác này không thể hoàn tác được.
+# Title for modal to confirm the removal of one saved password
+about-logins-confirm-delete-dialog-title = Xóa mật khẩu?
+# Message for modal to confirm the removal of one saved password
+about-logins-confirm-delete-dialog-message = Bạn không thể hoàn tác hành động này.
 about-logins-confirm-remove-dialog-confirm-button = Xóa
 
 ## Variables
@@ -175,13 +212,11 @@ about-logins-confirm-remove-all-dialog-confirm-button-label =
         [1] Xóa
        *[other] Xóa tất cả
     }
-
 about-logins-confirm-remove-all-dialog-checkbox-label =
     { $count ->
         [1] Có, xóa thông tin đăng nhập này
        *[other] Có, xóa các thông tin đăng nhập này
     }
-
 about-logins-confirm-remove-all-dialog-title =
     { $count ->
        *[other] Xóa tất cả { $count } thông tin đăng nhập?
@@ -191,7 +226,6 @@ about-logins-confirm-remove-all-dialog-message =
         [1] Thao tác này sẽ xóa thông tin đăng nhập bạn đã lưu vào { -brand-short-name } và mọi cảnh báo rò rỉ xuất hiện ở đây. Bạn sẽ không thể hoàn tác hành động này.
        *[other] Thao tác này sẽ xóa các thông tin đăng nhập bạn đã lưu vào { -brand-short-name } và mọi cảnh báo rò rỉ xuất hiện ở đây. Bạn sẽ không thể hoàn tác hành động này.
     }
-
 about-logins-confirm-remove-all-sync-dialog-title =
     { $count ->
        *[other] Xóa tất cả { $count } thông tin đăng nhập khỏi tất cả các thiết bị?
@@ -201,16 +235,46 @@ about-logins-confirm-remove-all-sync-dialog-message =
         [1] Thao tác này sẽ xóa thông tin đăng nhập bạn đã lưu vào { -brand-short-name } trên tất cả các thiết bị được đồng bộ hóa với { -fxaccount-brand-name } của bạn. Thao tác này cũng sẽ xóa các cảnh báo rò rỉ xuất hiện ở đây. Bạn sẽ không thể hoàn tác hành động này.
        *[other] Thao tác này sẽ xóa tất cả các thông tin đăng nhập bạn đã lưu vào { -brand-short-name } trên tất cả các thiết bị được đồng bộ hóa với { -fxaccount-brand-name } của bạn. Thao tác này cũng sẽ xóa các cảnh báo rò rỉ xuất hiện ở đây. Bạn sẽ không thể hoàn tác hành động này.
     }
+about-logins-confirm-remove-all-sync-dialog-message2 =
+    { $count ->
+        [1] Thao tác này sẽ xóa thông tin đăng nhập bạn đã lưu vào { -brand-short-name } trên tất cả các thiết bị được đồng bộ hóa với tài khoản của bạn. Thao tác này cũng sẽ xóa các cảnh báo rò rỉ dữ liệu xuất hiện ở đây. Bạn sẽ không thể hoàn tác hành động này.
+       *[other] Thao tác này sẽ xóa tất cả thông tin đăng nhập bạn đã lưu vào { -brand-short-name } trên tất cả các thiết bị được đồng bộ hóa với tài khoản của bạn. Thao tác này cũng sẽ xóa các cảnh báo rò rỉ dữ liệu xuất hiện ở đây. Bạn sẽ không thể hoàn tác hành động này.
+    }
+# Checkbox for modal to confirm the removal of saved passwords
+about-logins-confirm-remove-all-dialog-checkbox-label2 =
+    { $count ->
+        [1] Đúng, xóa mật khẩu
+       *[other] Đúng, xóa mật khẩu
+    }
+# Title for modal to confirm the removal of all saved passwords when user is NOT synced
+about-logins-confirm-remove-all-dialog-title2 = Xóa tất cả { $count } mật khẩu?
+# Message for modal to confirm the removal of saved passwords when user is NOT synced
+about-logins-confirm-remove-all-dialog-message2 =
+    { $count ->
+        [1] Thao tác này sẽ xóa mật khẩu đã lưu ở { -brand-short-name } và mọi cảnh báo rò rỉ. Bạn không thể hoàn tác hành động này.
+       *[other] Thao tác này sẽ xóa mật khẩu đã lưu ở { -brand-short-name } và mọi cảnh báo rò rỉ. Bạn không thể hoàn tác hành động này.
+    }
+# Title for modal to confirm the removal of all saved passwords when user IS SYNCED
+about-logins-confirm-remove-all-sync-dialog-title2 = Xóa tất cả { $count } mật khẩu khỏi tất cả các thiết bị?
+# Message for modal to confirm the removal of saved passwords when user IS synced.
+about-logins-confirm-remove-all-sync-dialog-message3 =
+    { $count ->
+        [1] Thao tác này sẽ xóa mật khẩu đã lưu ở { -brand-short-name } trên tất cả các thiết bị đã đồng bộ hóa của bạn. Thao tác này cũng sẽ xóa mọi cảnh báo rò rỉ xuất hiện ở đây. Bạn không thể hoàn tác hành động này.
+       *[other] Thao tác này sẽ xóa tất cả mật khẩu đã lưu ở { -brand-short-name } trên tất cả các thiết bị đã đồng bộ hóa của bạn. Thao tác này cũng sẽ xóa mọi cảnh báo rò rỉ xuất hiện ở đây. Bạn không thể hoàn tác hành động này.
+    }
 
 ##
 
 about-logins-confirm-export-dialog-title = Xuất thông tin đăng nhập và mật khẩu
 about-logins-confirm-export-dialog-message = Mật khẩu của bạn sẽ được lưu dưới dạng văn bản có thể đọc được (ví dụ: BadP@ssw0rd) để bất kỳ ai có thể mở tập tin được xuất đều có thể xem chúng.
 about-logins-confirm-export-dialog-confirm-button = Xuất…
-
+about-logins-confirm-export-dialog-title2 = Lưu ý về việc xuất mật khẩu
+about-logins-confirm-export-dialog-message2 =
+    Khi bạn xuất, mật khẩu của bạn sẽ được lưu vào một tập tin văn bản có thể đọc được.
+    Khi bạn sử dụng xong tập tin, chúng tôi khuyên bạn nên xóa nó để những người khác sử dụng thiết bị này không thể nhìn thấy mật khẩu của bạn.
+about-logins-confirm-export-dialog-confirm-button2 = Tiếp tục xuất
 about-logins-alert-import-title = Hoàn thành nhập
 about-logins-alert-import-message = Xem tóm tắt chi tiết nhập
-
 confirm-discard-changes-dialog-title = Hủy bỏ những thay đổi chưa lưu?
 confirm-discard-changes-dialog-message = Tất cả các thay đổi chưa được lưu sẽ bị mất.
 confirm-discard-changes-dialog-confirm-button = Loại bỏ
@@ -240,7 +304,6 @@ about-logins-vulnerable-alert-learn-more-link = Tìm hiểu thêm
 # Variables:
 #   $loginTitle (String) - The title of the website associated with the login.
 about-logins-error-message-duplicate-login-with-link = Một mục nhập cho { $loginTitle } với tên người dùng đã tồn tại. <a data-l10n-name="duplicate-link">Chuyển đến giá trị hiện có?</a>
-
 # This is a generic error message.
 about-logins-error-message-default = Đã xảy ra lỗi trong khi cố gắng lưu mật khẩu này.
 
@@ -251,6 +314,11 @@ about-logins-export-file-picker-title = Xuất tập tin đăng nhập
 # The default file name shown in the file picker when exporting saved logins.
 # This must end in .csv
 about-logins-export-file-picker-default-filename = logins.csv
+# Title of the file picker dialog
+about-logins-export-file-picker-title2 = Xuất mật khẩu từ { -brand-short-name }
+# The default file name shown in the file picker when exporting saved logins.
+# This must end in .csv
+about-logins-export-file-picker-default-filename2 = passwords.csv
 about-logins-export-file-picker-export-button = Xuất
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
@@ -264,6 +332,8 @@ about-logins-export-file-picker-csv-filter-title =
 
 # Title of the file picker dialog
 about-logins-import-file-picker-title = Nhập tập tin đăng nhập
+# Title of the file picker dialog
+about-logins-import-file-picker-title2 = Nhập mật khẩu sang { -brand-short-name }
 about-logins-import-file-picker-import-button = Nhập
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
@@ -289,22 +359,31 @@ about-logins-import-dialog-items-added =
     { $count ->
        *[other] <span>Đã thêm thông tin đăng nhập mới:</span> <span data-l10n-name="count">{ $count }</span>
     }
-
 about-logins-import-dialog-items-modified =
     { $count ->
        *[other] <span>Đã cập nhật thông tin đăng nhập đã có:</span> <span data-l10n-name="count">{ $count }</span>
     }
-
 about-logins-import-dialog-items-no-change =
     { $count ->
        *[other] <span>Tìm thấy thông tin đăng nhập bị trùng:</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(không nhập)</span>
+    }
+about-logins-import-dialog-items-added2 =
+    { $count ->
+       *[other] <span>Đã thêm các mật khẩu mới:</span> <span data-l10n-name="count">{ $count }</span>
+    }
+about-logins-import-dialog-items-modified2 =
+    { $count ->
+       *[other] <span>Đã cập nhật các mục hiện có:</span> <span data-l10n-name="count">{ $count }</span>
+    }
+about-logins-import-dialog-items-no-change2 =
+    { $count ->
+       *[other] <span>Đã thấy các mục bị trùng:</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(không được nhập)</span>
     }
 about-logins-import-dialog-items-error =
     { $count ->
        *[other] <span>Lỗi:</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(không nhập)</span>
     }
 about-logins-import-dialog-done = Xong
-
 about-logins-import-dialog-error-title = Lỗi khi nhập
 about-logins-import-dialog-error-conflicting-values-title = Nhiều giá trị xung đột cho một thông tin đăng nhập
 about-logins-import-dialog-error-conflicting-values-description = Ví dụ: nhiều tên người dùng, mật khẩu, URL, v.v. cho một thông tin đăng nhập.
@@ -318,10 +397,9 @@ about-logins-import-dialog-error-no-logins-imported = Không có thông tin đă
 about-logins-import-dialog-error-learn-more = Tìm hiểu thêm
 about-logins-import-dialog-error-try-import-again = Thử nhập lần nữa...
 about-logins-import-dialog-error-cancel = Hủy bỏ
-
 about-logins-import-report-title = Tóm tắt nhập
 about-logins-import-report-description = Thông tin đăng nhập và mật khẩu được nhập vào { -brand-short-name }.
-
+about-logins-import-report-description2 = Mật khẩu được nhập vào { -brand-short-name }.
 #
 # Variables:
 #  $number (number) - The number of the row
@@ -329,6 +407,9 @@ about-logins-import-report-row-index = Hàng { $number }
 about-logins-import-report-row-description-no-change = Trùng lặp: Đối sánh chính xác thông tin đăng nhập hiện có
 about-logins-import-report-row-description-modified = Thông tin đăng nhập hiện tại đã được cập nhật
 about-logins-import-report-row-description-added = Đã thêm thông tin đăng nhập mới
+about-logins-import-report-row-description-no-change2 = Trùng lặp: Kết hợp chính xác với mục nhập hiện có
+about-logins-import-report-row-description-modified2 = Đã cập nhật mục hiện tại
+about-logins-import-report-row-description-added2 = Đã thêm mật khẩu mới
 about-logins-import-report-row-description-error = Lỗi: Thiếu trường
 
 ##
@@ -353,6 +434,18 @@ about-logins-import-report-modified =
 about-logins-import-report-no-change =
     { $count ->
        *[other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">thông tin đăng nhập trùng lặp</div> <div data-l10n-name="not-imported">(không nhập)</div>
+    }
+about-logins-import-report-added2 =
+    { $count ->
+       *[other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">mật khẩu mới đã được thêm</div>
+    }
+about-logins-import-report-modified2 =
+    { $count ->
+       *[other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">mục đã được cập nhật</div>
+    }
+about-logins-import-report-no-change2 =
+    { $count ->
+       *[other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">mục bị trùng</div> <div data-l10n-name="not-imported">(không được nhập)</div>
     }
 about-logins-import-report-error =
     { $count ->

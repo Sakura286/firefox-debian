@@ -9,6 +9,12 @@
 # NOTE: For Engineers, please don't re-use these strings outside of the menubar.
 
 
+# NOTE: For English locales, strings in this file should be in APA-style Title Case.
+# See https://apastyle.apa.org/style-grammar-guidelines/capitalization/title-case
+#
+# NOTE: For Engineers, please don't reuse these strings outside of the menubar.
+
+
 ## Application Menu (macOS only)
 
 menu-application-preferences =
@@ -129,7 +135,7 @@ menu-view-toolbars-menu =
     .label = Tembiporu renda
     .accesskey = T
 menu-view-customize-toolbar2 =
-    .label = Emboava tembipuru renda…
+    .label = Emboava tembiporu renda…
     .accesskey = C
 menu-view-sidebar =
     .label = Ta’ãngarupa yke
@@ -220,6 +226,9 @@ menu-history-undo-menu =
     .label = Tendayke oñembotyramóva
 menu-history-undo-window-menu =
     .label = Ovetã oñembotyramóva
+# "Search" is a verb, as in "Search in History"
+menu-history-search =
+    .label = Eheka Tembiasakue
 
 ## Bookmarks Menu
 
@@ -238,7 +247,7 @@ menu-bookmarks-search =
 menu-bookmarks-all-tabs =
     .label = Tendayke mbojoapy techaukaháre…
 menu-bookmarks-toolbar =
-    .label = Techaukaha rembipuru renda
+    .label = Techaukaha rembiporu renda
 menu-bookmarks-other =
     .label = Ambuekuéra Techaukaha
 menu-bookmarks-mobile =
@@ -247,7 +256,7 @@ menu-bookmarks-mobile =
 ## Tools Menu
 
 menu-tools =
-    .label = Tembipuru
+    .label = Tembiporu
     .accesskey = T
 menu-tools-downloads =
     .label = Ñemboguejy
@@ -268,7 +277,7 @@ menu-tools-fxa-re-auth =
     .label = Eikejey { -brand-product-name }-pe...
     .accesskey = E
 menu-tools-browser-tools =
-    .label = Kundahára Rembipuru
+    .label = Kundahára Rembiporu
     .accesskey = B
 menu-tools-task-manager =
     .label = Tembiapo ñangarekohára
@@ -339,3 +348,5 @@ menu-help-report-deceptive-site =
 menu-help-not-deceptive =
     .label = Kóva ndaha’éi tenda ombotavyséva…
     .accesskey = d
+menu-report-broken-site =
+    .label = Emombe’u tenda vai

@@ -9,6 +9,12 @@
 # NOTE: For Engineers, please don't re-use these strings outside of the menubar.
 
 
+# NOTE: For English locales, strings in this file should be in APA-style Title Case.
+# See https://apastyle.apa.org/style-grammar-guidelines/capitalization/title-case
+#
+# NOTE: For Engineers, please don't reuse these strings outside of the menubar.
+
+
 ## Application Menu (macOS only)
 
 menu-application-preferences =
@@ -38,11 +44,9 @@ menu-quit =
             [windows] x
            *[other] Q
         }
-
 # This menu-quit-mac string is only used on macOS.
 menu-quit-mac =
     .label = { -brand-shorter-name } 종료
-
 menu-about =
     .label = { -brand-shorter-name } 정보
     .accesskey = A
@@ -221,6 +225,9 @@ menu-history-undo-menu =
     .label = 최근에 닫은 탭
 menu-history-undo-window-menu =
     .label = 최근에 닫은 창
+# "Search" is a verb, as in "Search in History"
+menu-history-search =
+    .label = 기록 검색
 
 ## Bookmarks Menu
 
@@ -340,3 +347,5 @@ menu-help-report-deceptive-site =
 menu-help-not-deceptive =
     .label = 이 사이트는 가짜 사이트가 아닙니다…
     .accesskey = d
+menu-report-broken-site =
+    .label = 깨진 사이트 신고

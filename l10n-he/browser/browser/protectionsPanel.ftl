@@ -3,7 +3,6 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 protections-panel-sendreportview-error = אירעה שגיאה בשליחת הדיווח. נא לנסות שוב מאוחר יותר.
-
 # A link shown when ETP is disabled for a site. Opens the breakage report subview when clicked.
 protections-panel-sitefixedsendreport-label = האתר תוקן? שליחת דיווח
 
@@ -22,13 +21,32 @@ protections-popup-footer-protection-label-standard = רגיל
 # The text a screen reader speaks when focused on the info button.
 protections-panel-etp-more-info =
     .aria-label = מידע נוסף על הגנת מעקב מתקדמת
-
 protections-panel-etp-on-header = הגנת מעקב מתקדמת פעילה עבור אתר זה
 protections-panel-etp-off-header = הגנת מעקב מתקדמת כבויה עבור אתר זה
 
+## Text for the toggles shown when ETP is enabled/disabled for a given site.
+## .description is transferred into a separate paragraph by the moz-toggle
+## custom element code.
+##   $host (String): the hostname of the site that is being displayed.
+
+protections-panel-etp-on-toggle =
+    .label = הגנת מעקב מתקדמת
+    .description = פעילה עבור אתר זה
+    .aria-label = השבתת ההגנות עבור { $host }
+protections-panel-etp-off-toggle =
+    .label = הגנת מעקב מתקדמת
+    .description = כבויה עבור אתר זה
+    .aria-label = הפעלת ההגנות עבור { $host }
+protections-panel-etp-toggle-on =
+    .label = הגנת מעקב מתקדמת
+    .description = פעילה עבור אתר זה
+    .aria-label = הגנת מעקב מתקדמת: פעילה עבור { $host }
+protections-panel-etp-toggle-off =
+    .label = הגנת מעקב מתקדמת
+    .description = כבויה עבור אתר זה
+    .aria-label = הגנת מעקב מתקדמת: כבויה עבור { $host }
 # The link to be clicked to open the sub-panel view
 protections-panel-site-not-working = האתר לא עובד?
-
 # The heading/title of the sub-panel view
 protections-panel-site-not-working-view =
     .title = האתר לא עובד?
@@ -39,13 +57,15 @@ protections-panel-site-not-working-view =
 protections-panel-not-blocking-why-label = למה?
 protections-panel-not-blocking-why-etp-on-tooltip = חסימת רכיבים אלו עלולה לשבור אלמנטים באתרים מסוימים. ללא רכיבי מעקב, ייתכן שחלק מהכפתורים, הטפסים ושדות ההתחברות לא יפעלו.
 protections-panel-not-blocking-why-etp-off-tooltip = כל רכיבי המעקב באתר זה נטענו מכיוון שההגנות כבויות.
+protections-panel-not-blocking-why-etp-on-tooltip-label =
+    .label = חסימת רכיבים אלו עלולה לשבור אלמנטים באתרים מסוימים. ללא רכיבי מעקב, ייתכן שחלק מהכפתורים, הטפסים ושדות ההתחברות לא יפעלו.
+protections-panel-not-blocking-why-etp-off-tooltip-label =
+    .label = כל רכיבי המעקב באתר זה נטענו מכיוון שההגנות כבויות.
 
 ##
 
 protections-panel-no-trackers-found = לא זוהו רכיבי מעקב המוכרים ל־{ -brand-short-name } בדף זה.
-
 protections-panel-content-blocking-tracking-protection = תוכן מעקב
-
 protections-panel-content-blocking-socialblock = רכיבי מעקב של מדיה חברתית
 protections-panel-content-blocking-cryptominers-label = כורי מטבעות דיגיטליים
 protections-panel-content-blocking-fingerprinters-label = רכיבי זהות דיגיטלית
@@ -70,7 +90,6 @@ protections-panel-protectionsdashboard-label = לוח הגנות
 
 # The header of the list
 protections-panel-site-not-working-view-header = ניתן לכבות את ההגנות אם יש בעיות עם:
-
 # The list items, shown in a <ul>
 protections-panel-site-not-working-view-issue-list-login-fields = שדות התחברות
 protections-panel-site-not-working-view-issue-list-forms = טפסים
@@ -78,7 +97,6 @@ protections-panel-site-not-working-view-issue-list-payments = תשלומים
 protections-panel-site-not-working-view-issue-list-comments = תגובות
 protections-panel-site-not-working-view-issue-list-videos = סרטוני וידאו
 protections-panel-site-not-working-view-issue-list-fonts = גופנים
-
 protections-panel-site-not-working-view-send-report = שליחת דיווח
 
 ##
@@ -88,14 +106,11 @@ protections-panel-cryptominers = כורי מטבעות דיגיטליים משת
 protections-panel-fingerprinters = רכיבי זהות דיגיטלית אוספים הגדרות מהדפדפן והמחשב שלך כדי ליצור עליך פרופיל. באמצעות טביעת האצבע הדיגיטלית הזאת, הם יכולים לעקוב אחריך באתרי אינטרנט שונים.
 protections-panel-tracking-content = אתרים עשויים לטעון פרסומות חיצוניות, סרטונים ותכנים אחרים עם קוד מעקב. חסימת תוכן מעקב יכולה לסייע לאתרים להיטען מהר יותר, אך יתכן שמספר כפתורים, טפסים ושדות התחברות לא יעבדו.
 protections-panel-social-media-trackers = רשתות חברתיות מציבות רכיבי מעקב באתרים אחרים כדי לעקוב אחר מה שהינך עושה ורואה ברשת. זה מאפשר לחברות המדיה החברתית ללמוד עליך מעבר למה שבחרת לשתף בפרופילי המדיה החברתית שלך.
-
 protections-panel-description-shim-allowed = החסימה של חלק מרכיבי המעקב המסומנים למטה בוטלה באופן חלקי בדף זה מכיוון שתיקשרת איתם.
 protections-panel-description-shim-allowed-learn-more = מידע נוסף
-
 protections-panel-content-blocking-manage-settings =
     .label = ניהול הגדרות הגנה
     .accesskey = נ
-
 protections-panel-content-blocking-breakage-report-view =
     .title = דיווח על אתר שבור
 protections-panel-content-blocking-breakage-report-view-description = חסימת רכיבי מעקב מסויימים עשויה לגרום לתקלות במגוון אתרים. דיווח על הבעיות האלה מסייע בשיפור { -brand-short-name } לטובת הכלל. בדיווח זה יישלחו ל־Mozilla כתובת האתר ומידע על הגדרות הדפדפן שלך. <label data-l10n-name="learn-more">מידע נוסף</label>
@@ -113,3 +128,8 @@ protections-panel-content-blocking-breakage-report-view-send-report =
 
 # Cookie Banner Handling
 
+protections-panel-cookie-banner-view-turn-off-label =
+    .label = כיבוי
+protections-panel-report-broken-site =
+    .label = דיווח על אתר שבור
+    .title = דיווח על אתר שבור

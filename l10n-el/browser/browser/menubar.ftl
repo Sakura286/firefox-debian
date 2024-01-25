@@ -9,6 +9,12 @@
 # NOTE: For Engineers, please don't re-use these strings outside of the menubar.
 
 
+# NOTE: For English locales, strings in this file should be in APA-style Title Case.
+# See https://apastyle.apa.org/style-grammar-guidelines/capitalization/title-case
+#
+# NOTE: For Engineers, please don't reuse these strings outside of the menubar.
+
+
 ## Application Menu (macOS only)
 
 menu-application-preferences =
@@ -38,11 +44,9 @@ menu-quit =
             [windows] ξ
            *[other] ξ
         }
-
 # This menu-quit-mac string is only used on macOS.
 menu-quit-mac =
     .label = Έξοδος από το { -brand-shorter-name }
-
 menu-about =
     .label = Σχετικά με το { -brand-shorter-name }
     .accesskey = τ
@@ -100,7 +104,7 @@ menu-file-print =
     .label = Εκτύπωση…
     .accesskey = κ
 menu-file-import-from-another-browser =
-    .label = Εισαγωγή από άλλο φυλλομετρητή…
+    .label = Εισαγωγή από άλλο πρόγραμμα περιήγησης…
     .accesskey = Ε
 menu-file-go-offline =
     .label = Εργασία εκτός σύνδεσης
@@ -221,6 +225,9 @@ menu-history-undo-menu =
     .label = Πρόσφατα κλεισμένες καρτέλες
 menu-history-undo-window-menu =
     .label = Πρόσφατα κλεισμένα παράθυρα
+# "Search" is a verb, as in "Search in History"
+menu-history-search =
+    .label = Αναζήτηση ιστορικού
 
 ## Bookmarks Menu
 
@@ -340,3 +347,5 @@ menu-help-report-deceptive-site =
 menu-help-not-deceptive =
     .label = Αυτός δεν είναι παραπλανητικός ιστότοπος…
     .accesskey = δ
+menu-report-broken-site =
+    .label = Αναφορά προβληματικού ιστοτόπου

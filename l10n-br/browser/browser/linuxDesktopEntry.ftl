@@ -11,6 +11,8 @@ desktop-entry-name = { -brand-shortcut-name }
 # The comment usually appears as a tooltip when hovering over application menu entry.
 desktop-entry-comment = Ergerzhout ar World Wide Web
 desktop-entry-generic-name = Merdeer Web
+# Combine Name and GenericName. This string is specific to GNOME.
+desktop-entry-x-gnome-full-name = Merdeer Web { -brand-shortcut-name }
 # Keywords are search terms used to find this application.
 # The string is a list of keywords separated by semicolons:
 # - Do NOT replace semicolons with other punctuation signs.
@@ -22,3 +24,4 @@ desktop-entry-keywords = Internet;WWW;Merdeer;Web;Ergerzhout;
 
 desktop-action-new-window-name = Prenestr nevez
 desktop-action-new-private-window-name = Prenestr prevez nevez
+desktop-action-open-profile-manager = Digeriñ an ardoer aeladoù

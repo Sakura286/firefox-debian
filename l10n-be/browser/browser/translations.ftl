@@ -5,7 +5,15 @@
 # The button for "Firefox Translations" in the url bar.
 urlbar-translations-button =
     .tooltiptext = Перакласці гэту старонку
-
+# The button for "Firefox Translations" in the url bar. Note that here "Beta" should
+# not be translated, as it is a reflection of the un-localized BETA icon that is in the
+# panel.
+urlbar-translations-button2 =
+    .tooltiptext = Перакласці гэтую старонку - Бэта
+# Note that here "Beta" should not be translated, as it is a reflection of the
+# un-localized BETA icon that is in the panel.
+urlbar-translations-button-intro =
+    .tooltiptext = Паспрабуйце прыватныя пераклады ў { -brand-shorter-name } - Бэта
 # If your language requires declining the language name, a possible solution
 # is to adapt the structure of the phrase, or use a support noun, e.g.
 # `Page translated from: { $fromLanguage }. Current target language: { $toLanguage }`
@@ -15,13 +23,10 @@ urlbar-translations-button =
 #   $toLanguage (string) - The target language of the translation.
 urlbar-translations-button-translated =
     .tooltiptext = Старонка перакладзена з { $fromLanguage } на { $toLanguage }
-
 urlbar-translations-button-loading =
     .tooltiptext = Ідзе пераклад
-
 translations-panel-settings-button =
     .aria-label = Кіраваць наладамі перакладу
-
 # Text displayed on a language dropdown when the language is in beta
 # Variables:
 #   $language (string) - The localized display name of the detected language
@@ -33,7 +38,8 @@ translations-panel-displayname-beta =
 translations-panel-settings-manage-languages =
     .label = Кіраванне мовамі
 translations-panel-settings-about = Пра пераклад у { -brand-shorter-name }
-
+translations-panel-settings-about2 =
+    .label = Пра пераклад у { -brand-shorter-name }
 # Text displayed for the option to always translate a given language
 # Variables:
 #   $language (string) - The localized display name of the detected language
@@ -41,7 +47,8 @@ translations-panel-settings-always-translate-language =
     .label = Заўсёды перакладаць { $language }
 translations-panel-settings-always-translate-unknown-language =
     .label = Заўсёды перакладаць з гэтай мовы
-
+translations-panel-settings-always-offer-translation =
+    .label = Заўсёды прапаноўваць пераклад
 # Text displayed for the option to never translate a given language
 # Variables:
 #   $language (string) - The localized display name of the detected language
@@ -49,7 +56,6 @@ translations-panel-settings-never-translate-language =
     .label = Ніколі не перакладаць { $language }
 translations-panel-settings-never-translate-unknown-language =
     .label = Ніколі не перакладаць з гэтай мовы
-
 # Text displayed for the option to never translate this website
 translations-panel-settings-never-translate-site =
     .label = Ніколі не перакладаць гэты сайт
@@ -64,13 +70,14 @@ translations-panel-translate-button-loading =
     .label = Пачакайце, калі ласка…
 translations-panel-translate-cancel =
     .label = Скасаваць
-
+translations-panel-learn-more-link = Даведацца больш
+translations-panel-intro-header = Паспрабуйце прыватныя пераклады ў { -brand-shorter-name }
+translations-panel-intro-description = Дзеля вашай прыватнасці пераклады ніколі не пакідаюць вашу прыладу. Новыя мовы і паляпшэнні хутка!
 translations-panel-error-translating = Узнікла праблема з перакладам. Калі ласка, паспрабуйце яшчэ раз.
 translations-panel-error-load-languages = Не ўдалося загрузіць мовы
 translations-panel-error-load-languages-hint = Праверце злучэнне з Інтэрнэтам і паўтарыце спробу.
 translations-panel-error-load-languages-hint-button =
     .label = Паспрабаваць зноў
-
 translations-panel-error-unsupported = Для гэтай старонкі пераклад недаступны
 translations-panel-error-dismiss-button =
     .label = Зразумела
@@ -119,16 +126,23 @@ translations-manage-description = Сцягнуць мовы для перакл�
 translations-manage-all-language = Усе мовы
 translations-manage-download-button = Сцягнуць
 translations-manage-delete-button = Выдаліць
-translations-manage-language-download-button =
-    .label = Сцягнуць
-    .accesskey = С
-translations-manage-language-delete-button =
-    .label = Выдаліць
-    .accesskey = В
 translations-manage-error-download = Пры сцягванні моўных файлаў узнікла праблема. Калі ласка, паспрабуйце яшчэ раз.
 translations-manage-error-delete = Пры выдаленні моўных файлаў здарылася памылка. Калі ласка, паспрабуйце яшчэ раз.
+translations-manage-intro = Вызначце параметры мовы і перакладу сайта і кіруйце мовамі, усталяванымі для аўтаномнага перакладу.
+translations-manage-install-description = Усталяваць мовы для перакладу па-за сеткаю
+translations-manage-language-install-button =
+    .label = Усталяваць
+translations-manage-language-install-all-button =
+    .label = Усталяваць усе
+    .accesskey = У
+translations-manage-language-remove-button =
+    .label = Выдаліць
+translations-manage-language-remove-all-button =
+    .label = Выдаліць усе
+    .accesskey = В
+translations-manage-error-install = Пры ўсталяванні моўных файлаў узнікла праблема. Калі ласка, паспрабуйце яшчэ раз.
+translations-manage-error-remove = Пры выдаленні моўных файлаў здарылася памылка. Калі ласка, паспрабуйце яшчэ раз.
 translations-manage-error-list = Не ўдалося атрымаць спіс даступных моў для перакладу. Абнавіце старонку, каб паўтарыць спробу.
-
 translations-settings-title =
     .title = Налады перакладу
     .style = min-width: 36em

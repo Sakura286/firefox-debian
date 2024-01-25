@@ -204,6 +204,7 @@ cfr-cbh-confirm-button = Regetar las bandièras de cookies
     .accesskey = R
 cfr-cbh-dismiss-button = Mai tard
     .accesskey = M
+cookie-banner-blocker-cfr-header = { -brand-short-name } ven de blocar de cookies per vos
 
 ## These strings are used in the Fox doodle Pin/set default spotlights
 
@@ -237,3 +238,29 @@ device-migration-fxa-spotlight-header = Utilizatz un aparelh mai ancian ?
 device-migration-fxa-spotlight-body = Salvagardatz vòstras donadas per vos assegurar de pèrdre pas d’informacions importantas coma los marcapaginas o los senhals, mai que mai se cambiatz d’aparelh.
 device-migration-fxa-spotlight-primary-button = Cossí salvagardar las donadas
 device-migration-fxa-spotlight-link = Lo me remembrar mai tard
+device-migration-fxa-spotlight-heavy-user-primary-button = Per començar
+device-migration-fxa-spotlight-older-device-header = La tranquillitat d’esperit amb { -brand-product-name }
+device-migration-fxa-spotlight-older-device-primary-button = Crear un compte
+device-migration-fxa-spotlight-getting-new-device-header-2 = Sètz per aver un aparelh novèl lèu ?
+device-migration-fxa-spotlight-getting-new-device-primary-button = Cossí salvagardar las donadas
+
+## Set as Default PDF Reader Infobar
+
+pdf-default-notification-set-default-button =
+    .label = Definir per defaut
+pdf-default-notification-decline-button =
+    .label = Mai tard
+
+## Launch on login infobar notification
+
+launch-on-login-learnmore = Ne saber mai
+launch-on-login-infobar-confirm-button = Òc, dobrir { -brand-short-name }
+    .accesskey = c
+launch-on-login-infobar-reject-button = Mai tard
+    .accesskey = M
+
+## These string variants are used when the “launch on login” infobar
+## notification is displayed for a second time.
+
+launch-on-login-infobar-final-reject-button = Non, mercé
+    .accesskey = N

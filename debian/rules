@@ -19,7 +19,6 @@ PYTHON := PYTHONDONTWRITEBYTECODE=y python3
 
 PRODUCT := browser
 include debian/upstream.mk
-include /usr/share/dpkg/buildopts.mk
 
 SYSTEM_LIBS = zlib ffi
 ifeq (,$(filter buster bullseye,$(DIST)))
@@ -252,8 +251,7 @@ stamps/build-$(PRODUCT):: stamps/configure-check-$(PRODUCT)
 		_LEAKTEST_FILES=leaktest.py
 
 L10N_BUILD_STAMPS = $(foreach lang,$(L10N_LANGS),stamps/build-l10n-$(lang))
-stamps/build-l10n::
-	debian/rules $(addprefix -j,$(DEB_BUILD_OPTION_PARALLEL)) $(L10N_BUILD_STAMPS)
+stamps/build-l10n:: $(L10N_BUILD_STAMPS)
 
 $(L10N_BUILD_STAMPS):: stamps/build-l10n-%: l10n-%
 	$(if $(wildcard build-l10n/$*),,mkdir -p build-l10n/$*)
@@ -302,8 +300,7 @@ stamps/install-$(PRODUCT)::
 	-TZ=UTC unzip -d debian/tmp$(LIB_DIR)/browser debian/tmp$(LIB_DIR)/browser/omni.ja 'defaults/preferences/*'
 
 L10N_DH_INSTALL_STAMPS = $(foreach lang,$(L10N_LANGS),stamps/dh_install-l10n-$(lang))
-stamps/dh_install-l10n::
-	debian/rules $(addprefix -j,$(DEB_BUILD_OPTION_PARALLEL)) $(L10N_DH_INSTALL_STAMPS)
+stamps/dh_install-l10n:: $(L10N_DH_INSTALL_STAMPS)
 
 $(L10N_DH_INSTALL_STAMPS):: stamps/dh_install-l10n-%: stamps/build-l10n-%
 	dh_install -p$($(PRODUCT))-l10n-$(call lc,$*) build-l10n/$*/dist/xpi/langpack-$*@$($(PRODUCT)).mozilla.org.xpi $(LIB_DIR)/browser/extensions/

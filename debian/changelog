@@ -1,3 +1,12 @@
+firefox (122.0.1-1) unstable; urgency=medium
+
+  * New upstream release.
+
+  * debian/browser.install.in, debian/rules: Install vaapitest on all
+    architectures.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 07 Feb 2024 08:55:14 +0900
+
 firefox (122.0-1) unstable; urgency=medium
 
   * New upstream release.

@@ -4,24 +4,24 @@
 
 sanitize-prefs2 =
     .title = Impostazioni per la cancellazione della cronologia
-    .style = min-width: 34em
+    .style = min-width: 38em
 
 sanitize-prefs-style =
-    .style = width: 17em
+    .style = width: 21em
 
 sanitize-dialog-title2 =
     .title = Elimina dati di navigazione e cookie
-    .style = min-width: 34em
+    .style = min-width: 40em
 
 sanitize-dialog-title =
     .title = Cancella cronologia recente
-    .style = min-width: 34em
+    .style = min-width: 38em
 
 # When "Time range to clear" is set to "Everything", this message is used for the
 # title instead of dialog-title.
 sanitize-dialog-title-everything =
     .title = Cancella tutta la cronologia
-    .style = min-width: 34em
+    .style = min-width: 38em
 
 clear-data-settings-label = Alla chiusura di { -brand-short-name } eliminare automaticamente
 
@@ -40,8 +40,8 @@ clear-time-duration-prefix =
     .accesskey = n
 
 clear-time-duration-prefix2 =
-    .value = Quando:
-    .accesskey = Q
+    .value = Periodo:
+    .accesskey = P
 
 clear-time-duration-value-last-hour =
     .label = ultima ora
@@ -73,6 +73,12 @@ item-history-and-downloads =
 item-browsing-and-search =
     .label = Siti visitati, moduli salvati e ricerche
     .accesskey = S
+
+item-history-form-data-downloads =
+    .label = Cronologia
+    .accesskey = C
+
+item-history-form-data-downloads-description = Elimina cronologia dei siti visitati e dei file scaricati, informazioni per la compilazione automatica dei moduli, ricerche
 
 item-cookies =
     .label = Cookie
@@ -170,5 +176,6 @@ sanitize-everything-warning = Tutta la cronologia verrà eliminata.
 # Recent History dialog, provided that the user has modified the default set of
 # history items to clear.
 sanitize-selected-warning = Tutti gli elementi selezionati verranno eliminati.
+
 
 

@@ -203,6 +203,9 @@ containers-remove-alert-msg =
     }
 containers-remove-ok-button = Supprimer ce conteneur
 containers-remove-cancel-button = Ne pas supprimer ce conteneur
+settings-tabs-show-image-in-preview =
+    .label = Afficher un aperçu au survol des onglets
+    .accessKey = A
 
 ## General Section - Language & Appearance
 
@@ -939,10 +942,10 @@ autofill-saved-payment-methods-button = Moyens de paiement enregistrés
     .accesskey = M
 autofill-reauth-checkbox =
     { PLATFORM() ->
-        [macos] Exiger l’authentification macOS pour remplir ou modifier les méthodes de paiement.
-        [windows] Exiger l’authentification Windows pour remplir ou modifier les méthodes de paiement.
-        [linux] Exiger l’authentification Linux pour remplir ou modifier les méthodes de paiement.
-       *[other] Exiger une authentification pour remplir ou modifier les méthodes de paiement.
+        [macos] Exiger l’authentification macOS pour remplir ou modifier les moyens de paiement.
+        [windows] Exiger l’authentification Windows pour remplir ou modifier les moyens de paiement.
+        [linux] Exiger l’authentification Linux pour remplir ou modifier les moyens de paiement.
+       *[other] Exiger une authentification pour remplir ou modifier les moyens de paiement.
     }
     .accesskey = p
 
@@ -1000,6 +1003,7 @@ sitedata-delete-on-close =
     .label = Supprimer les cookies et les données des sites à la fermeture de { -brand-short-name }
     .accesskey = S
 sitedata-delete-on-close-private-browsing = En mode de navigation privée permanent, les cookies et les données de site sont toujours effacés à la fermeture de { -brand-short-name }.
+sitedata-delete-on-close-private-browsing2 = En fonction de vos paramètres d’historique, { -brand-short-name } supprime les cookies et les données de site de votre session lorsque vous fermez le navigateur.
 sitedata-allow-cookies-option =
     .label = Accepter les cookies et les données de site
     .accesskey = A

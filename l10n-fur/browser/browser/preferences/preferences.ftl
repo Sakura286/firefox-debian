@@ -203,6 +203,9 @@ containers-remove-alert-msg =
     }
 containers-remove-ok-button = Gjave chest contignidôr
 containers-remove-cancel-button = No sta gjavâ chest contignidôr
+settings-tabs-show-image-in-preview =
+    .label = Mostre une imagjin di anteprime cuant che tu passis cul pontadôr sore di une schede
+    .accessKey = h
 
 ## General Section - Language & Appearance
 
@@ -1000,6 +1003,7 @@ sitedata-delete-on-close =
     .label = Elimine i cookies e i dâts dai sîts cuant che al ven sierât { -brand-short-name }
     .accesskey = c
 sitedata-delete-on-close-private-browsing = in modalitât navigazion privade permanente, i cookies e i dâts dai sîts a vignaran simpri netâts cuant che si sierarà { -brand-short-name }.
+sitedata-delete-on-close-private-browsing2 = In base aes impostazions de cronologjie, i cookies e i dâts dai sîts de tô session a vignaran eliminâts cuant che tu sierarâs { -brand-short-name }.
 sitedata-allow-cookies-option =
     .label = Acete i cookies e i dâts dai sîts
     .accesskey = A

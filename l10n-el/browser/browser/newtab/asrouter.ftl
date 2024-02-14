@@ -205,6 +205,9 @@ cfr-cbh-dismiss-button = Όχι τώρα
     .accesskey = χ
 cookie-banner-blocker-cfr-header = Το { -brand-short-name } μόλις απέκλεισε τα cookie για εσάς
 cookie-banner-blocker-cfr-body = Απορρίπτουμε αυτόματα πολλά αναδυόμενα παράθυρα για cookie, ώστε να καταστεί δύσκολη η καταγραφή σας από ιστοτόπους.
+cookie-banner-blocker-onboarding-header = Το { -brand-short-name } μόλις απέρριψε ένα μήνυμα cookie για εσάς
+cookie-banner-blocker-onboarding-body = Λιγότεροι περισπασμοί, λιγότερα cookie που σας παρακολουθούν σε αυτόν τον ιστότοπο.
+cookie-banner-blocker-onboarding-learn-more = Μάθετε περισσότερα
 
 ## These strings are used in the Fox doodle Pin/set default spotlights
 
@@ -234,10 +237,6 @@ fxa-sync-cfr-secondary = Υπενθύμιση αργότερα
 
 ## Device Migration FxA Spotlight
 
-device-migration-fxa-spotlight-header = Χρησιμοποιείτε παλαιότερη συσκευή;
-device-migration-fxa-spotlight-body = Δημιουργήστε αντίγραφα ασφαλείας των δεδομένων σας για να βεβαιωθείτε ότι δεν θα χάσετε σημαντικές πληροφορίες, όπως σελιδοδείκτες και κωδικούς πρόσβασης — ειδικά εάν μεταβείτε σε μια νέα συσκευή.
-device-migration-fxa-spotlight-primary-button = Δημιουργία αντιγράφων ασφαλείας δεδομένων
-device-migration-fxa-spotlight-link = Υπενθύμιση αργότερα
 device-migration-fxa-spotlight-heavy-user-header = Μην ξεχάσετε να δημιουργήσετε αντίγραφα ασφαλείας των δεδομένων σας
 device-migration-fxa-spotlight-heavy-user-body = Βεβαιωθείτε ότι οι σημαντικές πληροφορίες, όπως σελιδοδείκτες και κωδικοί πρόσβασης, παραμένουν ενημερωμένες και ασφαλείς σε όλες τις συσκευές σας.
 device-migration-fxa-spotlight-heavy-user-primary-button = Έναρξη
@@ -272,3 +271,8 @@ launch-on-login-infobar-reject-button = Όχι τώρα
 launch-on-login-infobar-final-message = <strong>Ανοίγετε το { -brand-short-name } κάθε φορά που επανεκκινείτε τον υπολογιστή σας;</strong> Για να διαχειριστείτε τις προτιμήσεις εκκίνησης, αναζητήστε «εκκίνηση» στις ρυθμίσεις.
 launch-on-login-infobar-final-reject-button = Όχι, ευχαριστώ
     .accesskey = χ
+
+## Tail Fox Set Default Spotlight
+
+tail-fox-spotlight-primary-button = Άνοιγμα συνδέσμων με το { -brand-short-name }
+tail-fox-spotlight-secondary-button = Όχι τώρα

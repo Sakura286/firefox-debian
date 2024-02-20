@@ -203,6 +203,9 @@ containers-remove-alert-msg =
     }
 containers-remove-ok-button = Eliminar este contenedor
 containers-remove-cancel-button = No eliminar este contenedor
+settings-tabs-show-image-in-preview =
+    .label = Mostrar una vista previa al pasar el cursor sobre una pestaña
+    .accessKey = v
 
 ## General Section - Language & Appearance
 
@@ -1000,6 +1003,7 @@ sitedata-delete-on-close =
     .label = Eliminar cookies y datos del sitio cuando se cierra { -brand-short-name }
     .accesskey = c
 sitedata-delete-on-close-private-browsing = En el modo de navegación privada permanente, las cookies y los datos del sitio siempre se borrarán cuando se cierre { -brand-short-name }.
+sitedata-delete-on-close-private-browsing2 = Según la configuración de su historial, { -brand-short-name } elimina las cookies y los datos del sitio de la sesión cuando cierra el navegador.
 sitedata-allow-cookies-option =
     .label = Aceptar cookies y datos del sitio
     .accesskey = A

@@ -206,6 +206,9 @@ containers-remove-alert-msg =
     }
 containers-remove-ok-button = Удалить этот контейнер
 containers-remove-cancel-button = Не удалять этот контейнер
+settings-tabs-show-image-in-preview =
+    .label = Отображать предпросмотр изображения при наведении на вкладку
+    .accessKey = h
 
 ## General Section - Language & Appearance
 
@@ -1004,6 +1007,7 @@ sitedata-delete-on-close =
     .label = Удалять куки и данные сайтов при закрытии { -brand-short-name }
     .accesskey = д
 sitedata-delete-on-close-private-browsing = В постоянном приватном режиме куки и данные сайтов всегда будут удаляться при закрытии { -brand-short-name }.
+sitedata-delete-on-close-private-browsing2 = Основываясь на ваших настройках истории, { -brand-short-name } удаляет куки и данные сайтов из вашей сессии, когда вы закрываете браузер.
 sitedata-allow-cookies-option =
     .label = Принимать куки и данные сайтов
     .accesskey = и

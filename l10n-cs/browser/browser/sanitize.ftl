@@ -19,6 +19,11 @@ sanitize-dialog-title-everything =
     .title = Vymazat celou historii
     .style = min-width: 34em
 clear-data-settings-label = Při ukončení má { -brand-short-name } automaticky smazat
+sanitize-on-shutdown-description =
+    { -brand-short-name.case-status ->
+        [with-cases] Při ukončení { -brand-short-name(case: "gen") } automaticky vymazat všechny označené položky.
+       *[no-cases] Při ukončení aplikace { -brand-short-name } automaticky vymazat všechny označené položky.
+    }
 
 ## clear-time-duration-prefix is followed by a dropdown list, with
 ## values localized using clear-time-duration-value-* messages.
@@ -54,12 +59,19 @@ history-section-label = Historii
 item-history-and-downloads =
     .label = Historii prohlížení a stahování
     .accesskey = H
-item-browsing-and-search =
-    .label = Navštívené stránky, uložené informace z formulářů a vyhledávání
-    .accesskey = N
+item-history-form-data-downloads =
+    .label = Historie
+    .accesskey = H
+item-history-form-data-downloads-description = Vymaže historii stránek a stahování, uložené informace z formulářů a vyhledávání
 item-cookies =
     .label = Cookies
     .accesskey = C
+# Variables:
+#   $amount (Number) - Amount of site data currently stored on disk
+#   $unit (String) - Abbreviation of the unit that $amount is in, e.g. "MB"
+item-cookies-site-data-with-size =
+    .label = Cookies a data stránek ({ $amount } { $unit })
+    .accesskey = e
 item-cookies-site-data =
     .label = Cookies a data stránek
     .accesskey = C
@@ -70,6 +82,12 @@ item-active-logins =
 item-cache =
     .label = Mezipaměť
     .accesskey = a
+# Variables:
+#   $amount (Number) - Amount of cached data
+#   $unit (String) - Abbreviation of the unit that $amount is in, e.g. "MB"
+item-cached-content-with-size =
+    .label = Soubory a stránky dočasně uložené v mezipaměti ({ $amount } { $unit })
+    .accesskey = S
 item-cached-content =
     .label = Dočasně uložené soubory a stránky
     .accesskey = D
@@ -81,9 +99,6 @@ item-site-prefs =
     .label = Nastavení serveru
     .accesskey = N
 item-site-prefs-description = Obnoví původní nastavení oprávnění a předvoleb stránek
-item-download-history =
-    .label = Seznam stažených souborů
-    .accesskey = S
 data-section-label = Data
 item-site-settings =
     .label = Nastavení serveru
@@ -98,6 +113,8 @@ sanitize-button-ok =
     .label = Vymazat
 sanitize-button-ok2 =
     .label = Vymazat
+sanitize-button-ok-on-shutdown =
+    .label = Uložit změny
 # The label for the default button between the user clicking it and the window
 # closing.  Indicates the items are being cleared.
 sanitize-button-clearing =

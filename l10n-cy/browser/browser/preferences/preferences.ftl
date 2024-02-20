@@ -215,6 +215,9 @@ containers-remove-alert-msg =
     }
 containers-remove-ok-button = Tynnu'r Cynhwysydd Hwn
 containers-remove-cancel-button = Peidio Tynnu'r Cynhwysydd Hwn
+settings-tabs-show-image-in-preview =
+    .label = Dangos ragolwg delwedd pan fyddwch chi'n hofran ar dab
+    .accessKey = h
 
 ## General Section - Language & Appearance
 
@@ -392,15 +395,15 @@ applications-use-os-default-label =
 
 applications-handle-new-file-types-description = Beth ddylai { -brand-short-name } ei wneud gyda ffeiliau eraill?
 applications-save-for-new-types =
-    .label = Cadw ffeiliau
-    .accesskey = C
+    .label = Cadw'r ffeiliau
+    .accesskey = f
 applications-ask-before-handling =
     .label = Gofyn a ydych am agor neu gadw ffeiliau
     .accesskey = G
 drm-content-header = Cynnwys Rheoli Hawliau Digidol (DRM)
 play-drm-content =
     .label = Chwarae cynnwys wedi ei reoli gan DRM
-    .accesskey = C
+    .accesskey = D
 play-drm-content-learn-more = Darllen rhagor
 update-application-title = Diweddariadau { -brand-short-name }
 update-application-description = Cadwch { -brand-short-name } yn gyfredol am y perfformiad, y sefydlogrwydd a'r diogelwch gorau.
@@ -696,7 +699,7 @@ containers-remove-button =
 sync-signedout-caption = Mynd â'ch  Gwe gyda Chi
 sync-signedout-description2 = Cydweddwch eich nodau tudalen, hanes, tabiau, cyfrineiriau, ychwanegion a dewisiadau ar draws eich holl ddyfeisiau.
 sync-signedout-account-signin3 =
-    .label = Mewngofnodi i gydweddu…
+    .label = Mewngofnodi i Sync…
     .accesskey = M
 # This message contains two links and two icon images.
 #   `<img data-l10n-name="android-icon"/>` - Android logo icon
@@ -791,7 +794,7 @@ sync-engine-history =
     .label = Hanes
     .accesskey = H
 sync-engine-tabs =
-    .label = Agor tabiau
+    .label = Tabiau ar agor
     .tooltiptext = Rhestr o'r hyn sydd ar agor ar bob dyfais wedi eu cydweddu
     .accesskey = T
 sync-engine-logins-passwords =
@@ -947,8 +950,8 @@ autofill-addresses-checkbox = Cadw a llanw cyfeiriadau
     .accesskey = l
 autofill-saved-addresses-button = Cyfeiriadau wedi'u cadw
     .accesskey = y
-autofill-payment-methods-checkbox-message = Cadw a llanw dulliau talu
-    .accesskey = d
+autofill-payment-methods-checkbox-message = Dulliau cadw a llanw taliadau
+    .accesskey = D
 autofill-payment-methods-checkbox-submessage = Yn cynnwys cardiau credyd a debyd
     .accesskey = Y
 autofill-saved-payment-methods-button = Dulliau talu wedi'u cadw
@@ -979,7 +982,7 @@ history-remember-label = Bydd { -brand-short-name } yn
 history-remember-option-all =
     .label = Cofio hanes
 history-remember-option-never =
-    .label = Peidio cofio hanes
+    .label = Peidio â chofio hanes
 history-remember-option-custom =
     .label = Defnyddio gosodiadau cyfaddas ar gyfer hanes
 history-remember-description = Bydd { -brand-short-name } yn cofio eich hanes pori, llwytho i lawr, ffurflenni a chwilio.
@@ -1016,6 +1019,7 @@ sitedata-delete-on-close =
     .label = Dileu cwcis a data'r wefan pan fydd { -brand-short-name } yn cau
     .accesskey = D
 sitedata-delete-on-close-private-browsing = Yn y modd pori preifat parhaol, bydd cwcis a data'r wefan yn cael eu clirio bob tro pan fydd { -brand-short-name } yn cau.
+sitedata-delete-on-close-private-browsing2 = Yn seiliedig ar eich gosodiadau hanes, mae { -brand-short-name } yn dileu cwcis a data gwefan o'ch sesiwn pan fyddwch yn cau'r porwr.
 sitedata-allow-cookies-option =
     .label = Derbyn cwcis a data gan wefannau
     .accesskey = D
@@ -1257,7 +1261,7 @@ permissions-addon-exceptions =
 ## Privacy Section - Data Collection
 
 collection-header = Casglu Data a'r Defnydd o { -brand-short-name }
-collection-header2 = Casglu Data { -brand-short-name } a'i Ddefnydd
+collection-header2 = Casglu Data a'r Defnydd o { -brand-short-name }
     .searchkeywords = telemetreg
 collection-description = Rydym yn ceisio darparu dewisiadau i chi a chasglu dim ond beth sydd ei angen arnom i ddarparu a gwella { -brand-short-name } ar gyfer pawb. Rydym yn gofyn caniatâd bob tro cyn derbyn manylion personol.
 collection-privacy-notice = Hysbysiad Preifatrwydd

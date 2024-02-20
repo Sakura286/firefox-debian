@@ -199,6 +199,9 @@ containers-remove-alert-title = 移除此身份？
 containers-remove-alert-msg = 如果您现在移除此身份，{ $count } 个身份标签页将被关闭。您是否确定移除此身份？
 containers-remove-ok-button = 移除此身份
 containers-remove-cancel-button = 不移除此身份
+settings-tabs-show-image-in-preview =
+    .label = 悬停在标签页上时显示预览图
+    .accessKey = h
 
 ## General Section - Language & Appearance
 
@@ -625,7 +628,7 @@ search-show-suggestions-above-history-option =
 search-show-suggestions-private-windows =
     .label = 在隐私窗口中显示搜索建议
 suggestions-addressbar-settings-generic2 = 更改其他地址栏建议设置
-search-suggestions-cant-show = 由于您已经设置 { -brand-short-name } 不要记住浏览历史，地址栏中将不会显示搜索建议。
+search-suggestions-cant-show = 由于您已经设置 { -brand-short-name } 不记录浏览历史，地址栏中将不会显示搜索建议。
 search-one-click-header2 = 快捷搜索
 search-one-click-desc = 请选择在地址栏和搜索栏输入关键词时，您希望显示在下方的其他可选用的搜索引擎。
 search-choose-engine-column =
@@ -992,6 +995,7 @@ sitedata-delete-on-close =
     .label = 关闭 { -brand-short-name } 时删除 Cookie 与网站数据
     .accesskey = C
 sitedata-delete-on-close-private-browsing = 永久启用隐私浏览模式后，每次关闭 { -brand-short-name } 时都会清除 Cookie 和网站数据。
+sitedata-delete-on-close-private-browsing2 = 根据您的历史记录设置，{ -brand-short-name } 将在关闭浏览器时删除浏览期间产生的 Cookie 和网站数据。
 sitedata-allow-cookies-option =
     .label = 接受 Cookie 和网站数据
     .accesskey = A

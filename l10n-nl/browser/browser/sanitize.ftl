@@ -19,6 +19,7 @@ sanitize-dialog-title-everything =
     .title = Alle geschiedenis wissen
     .style = min-width: 34em
 clear-data-settings-label = Als { -brand-short-name } wordt afgesloten, automatisch het volgende wissen
+sanitize-on-shutdown-description = Automatisch alle aangevinkte items wissen wanneer { -brand-short-name } wordt gesloten.
 
 ## clear-time-duration-prefix is followed by a dropdown list, with
 ## values localized using clear-time-duration-value-* messages.
@@ -54,12 +55,19 @@ history-section-label = Geschiedenis
 item-history-and-downloads =
     .label = Navigatie- & downloadgeschiedenis
     .accesskey = N
-item-browsing-and-search =
-    .label = Bezochte websites, opgeslagen formulierinformatie en zoekopdrachten
-    .accesskey = z
+item-history-form-data-downloads =
+    .label = Geschiedenis
+    .accesskey = G
+item-history-form-data-downloads-description = Wist website- en downloadgeschiedenis, opgeslagen formuliergegevens en zoekopdrachten.
 item-cookies =
     .label = Cookies
     .accesskey = C
+# Variables:
+#   $amount (Number) - Amount of site data currently stored on disk
+#   $unit (String) - Abbreviation of the unit that $amount is in, e.g. "MB"
+item-cookies-site-data-with-size =
+    .label = Cookies en websitegegevens ({ $amount } { $unit })
+    .accesskey = e
 item-cookies-site-data =
     .label = Cookies en websitegegevens
     .accesskey = e
@@ -70,6 +78,12 @@ item-active-logins =
 item-cache =
     .label = Buffer
     .accesskey = B
+# Variables:
+#   $amount (Number) - Amount of cached data
+#   $unit (String) - Abbreviation of the unit that $amount is in, e.g. "MB"
+item-cached-content-with-size =
+    .label = Tijdelijk gebufferde bestanden en pagina’s ({ $amount } { $unit })
+    .accesskey = f
 item-cached-content =
     .label = Tijdelijk gebufferde bestanden en pagina’s
     .accesskey = t
@@ -81,9 +95,6 @@ item-site-prefs =
     .label = Website-instellingen
     .accesskey = i
 item-site-prefs-description = Zet uw toestemmingen en websitevoorkeuren terug naar de oorspronkelijke instellingen
-item-download-history =
-    .label = Lijst met gedownloade bestanden
-    .accesskey = d
 data-section-label = Gegevens
 item-site-settings =
     .label = Website-instellingen
@@ -98,6 +109,8 @@ sanitize-button-ok =
     .label = Nu wissen
 sanitize-button-ok2 =
     .label = Wissen
+sanitize-button-ok-on-shutdown =
+    .label = Wijzigingen opslaan
 # The label for the default button between the user clicking it and the window
 # closing.  Indicates the items are being cleared.
 sanitize-button-clearing =

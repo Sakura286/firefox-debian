@@ -31,7 +31,7 @@ settings-page-title = Impostazioni
 search-input-box2 =
     .style = width: 16em
     .placeholder = Cerca nelle impostazioni
-managed-notice = Il browser è gestito dalla propria azienda.
+managed-notice = Il browser è gestito dalla propria organizzazione.
 category-list =
     .aria-label = Categorie
 pane-general-title = Generale
@@ -258,6 +258,8 @@ preferences-default-zoom-value =
 preferences-zoom-text-only =
     .label = Ingrandisci solo il testo
     .accesskey = t
+preferences-text-zoom-override-warning =
+    .message = Attenzione: se si seleziona “Ingrandisci solo il testo” e lo zoom predefinito non è impostato a 100%, alcuni siti o contenuti potrebbero non funzionare correttamente.
 language-header = Lingua
 choose-language-description = Scegli la lingua in cui visualizzare le pagine web
 choose-button =
@@ -563,6 +565,9 @@ home-prefs-shortcuts-by-option-sponsored =
 home-prefs-recommended-by-header =
     .label = Consigliati da { $provider }
 home-prefs-recommended-by-description-new = Contenuti eccezionali a cura di { $provider }, un membro della famiglia { -brand-product-name }
+home-prefs-recommended-by-header-generic =
+    .label = Storie consigliate
+home-prefs-recommended-by-description-generic = Contenuti eccezionali curati dalla famiglia di prodotti { -brand-product-name }
 
 ##
 
@@ -1005,6 +1010,8 @@ sitedata-delete-on-close =
     .label = Elimina cookie e dati dei siti web alla chiusura di { -brand-short-name }
     .accesskey = c
 sitedata-delete-on-close-private-browsing = Se la modalità Navigazione anonima è sempre attiva, i cookie e i dati dei siti web verranno eliminati alla chiusura di { -brand-short-name }.
+sitedata-delete-on-close-private-browsing2 = In base alle impostazioni della cronologia, i cookie e i dati dei siti web verranno eliminati alla chiusura di { -brand-short-name }.
+
 sitedata-allow-cookies-option =
     .label = Accetta cookie e dati dei siti web
     .accesskey = A
@@ -1356,7 +1363,7 @@ preferences-doh-default-desc = { -brand-short-name } decide quando utilizzare un
 preferences-doh-default-detailed-desc-1 = Utilizza un DNS sicuro nei Paesi in cui è disponibile
 preferences-doh-default-detailed-desc-2 = Utilizza il sistema predefinito di risoluzione dei nomi se si verifica un problema con il fornitore di DNS sicuro
 preferences-doh-default-detailed-desc-3 = Utilizza un fornitore locale dove possibile
-preferences-doh-default-detailed-desc-4 = Disattiva in presenza di VPN, controllo parentale o criteri a livello aziendale
+preferences-doh-default-detailed-desc-4 = Disattiva in presenza di VPN, controllo parentale o criteri aziendali
 preferences-doh-default-detailed-desc-5 = Disattiva nel caso in cui la rete richieda a { -brand-short-name } di non utilizzare un DNS sicuro
 preferences-doh-setting-enabled =
     .label = Protezione maggiore
@@ -1389,4 +1396,3 @@ preferences-doh-manage-exceptions =
 desktop-folder-name = Desktop
 downloads-folder-name = Download
 choose-download-folder-title = Selezionare la cartella di download:
-

@@ -191,6 +191,9 @@ containers-remove-alert-title = 이 컨테이너를 삭제하시겠습니까?
 containers-remove-alert-msg = 이 컨테이너를 삭제하면 { $count } 컨테이너 탭이 닫힙니다. 이 컨테이너를 정말로 삭제하시겠습니까?
 containers-remove-ok-button = 이 컨테이너 삭제
 containers-remove-cancel-button = 이 컨테이너 삭제하지 않음
+settings-tabs-show-image-in-preview =
+    .label = 탭 위로 마우스를 가져가면 이미지 미리 보기 표시
+    .accessKey = h
 
 ## General Section - Language & Appearance
 
@@ -984,6 +987,7 @@ sitedata-delete-on-close =
     .label = { -brand-short-name }를 닫을 때 쿠키와 사이트 데이터를 삭제
     .accesskey = c
 sitedata-delete-on-close-private-browsing = 영구 사생활 보호 모드에서는 { -brand-short-name }를 닫으면 쿠키와 사이트 데이터가 항상 지워집니다.
+sitedata-delete-on-close-private-browsing2 = 기록 설정에 따라 { -brand-short-name }는 브라우저를 닫을 때 세션에서 쿠키와 사이트 데이터를 삭제합니다.
 sitedata-allow-cookies-option =
     .label = 쿠키와 사이트 데이터 허용
     .accesskey = A

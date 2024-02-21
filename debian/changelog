@@ -1,3 +1,17 @@
+firefox (123.0-1) unstable; urgency=medium
+
+  * New upstream release.
+    - Fixes webrtc when using system libvpx. Closes: #1061495.
+  * Fixes for mfsa2024-05, also known as:
+    CVE-2024-1546, CVE-2024-1547, CVE-2024-1554, CVE-2024-1548,
+    CVE-2024-1549, CVE-2024-1550, CVE-2024-1551, CVE-2024-1555,
+    CVE-2024-1556, CVE-2024-1552, CVE-2024-1553, CVE-2024-1557.
+
+  * debian/control*: Bump nss build dependency.
+  * debian/rules: Disable dwz for libgkcodecs.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 21 Feb 2024 10:04:06 +0900
+
 firefox (122.0.1-1) unstable; urgency=medium
 
   * New upstream release.

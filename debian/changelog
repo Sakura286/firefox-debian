@@ -1,3 +1,16 @@
+firefox (124.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2024-12, also known as:
+    CVE-2024-2606, CVE-2024-2607, CVE-2024-2608, CVE-2023-5388,
+    CVE-2024-2609, CVE-2024-2610, CVE-2024-2611, CVE-2024-2612,
+    CVE-2024-2613, CVE-2024-2614, CVE-2024-2615.
+
+  * debian/control*, debian/rules: Undo workaround for bug 1052002.
+  * debian/control*: Bump nss build dependency.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 20 Mar 2024 06:13:42 +0900
+
 firefox (123.0.1-1) unstable; urgency=medium
 
   * New upstream release.

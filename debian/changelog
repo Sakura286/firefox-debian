@@ -1,3 +1,13 @@
+firefox-esr (115.9.0esr-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2024-13, also known as:
+    CVE-2024-0743, CVE-2024-2607, CVE-2024-2608, CVE-2024-2616,
+    CVE-2023-5388, CVE-2024-2610, CVE-2024-2611, CVE-2024-2612,
+    CVE-2024-2614.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 20 Mar 2024 05:59:40 +0900
+
 firefox-esr (115.8.0esr-1~deb10u1) buster-security; urgency=medium
 
   * Backport to buster.

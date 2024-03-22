@@ -1,3 +1,10 @@
+firefox (124.0.1-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2024-15, also known as CVE-2024-29943, CVE-2024-29944.
+
+ -- Mike Hommey <glandium@debian.org>  Sat, 23 Mar 2024 05:17:50 +0900
+
 firefox (124.0-1) unstable; urgency=medium
 
   * New upstream release.

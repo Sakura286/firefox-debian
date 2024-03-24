@@ -4,6 +4,19 @@ firefox-esr (115.9.0esr-1~deb10u1) UNRELEASED; urgency=medium
 
  -- Emilio Pozuelo Monfort <pochu@debian.org>  Thu, 21 Mar 2024 11:07:00 +0100
 
+firefox-esr (115.9.1esr-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2024-16, also known as CVE-2024-29944.
+
+ -- Mike Hommey <glandium@debian.org>  Sat, 23 Mar 2024 05:09:32 +0900
+
+firefox-esr (115.9.0esr-2) unstable; urgency=medium
+
+  * debian/control*, debian/rules: Undo workaround for bug 1052002.
+
+ -- Mike Hommey <glandium@debian.org>  Thu, 21 Mar 2024 14:01:10 +0900
+
 firefox-esr (115.9.0esr-1) unstable; urgency=medium
 
   * New upstream release.

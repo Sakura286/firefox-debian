@@ -1,8 +1,8 @@
-firefox-esr (115.9.1esr-1~deb10u1) UNRELEASED; urgency=medium
+firefox-esr (115.9.1esr-1~deb10u1) buster-security; urgency=medium
 
   * Backport to buster.
 
- -- Emilio Pozuelo Monfort <pochu@debian.org>  Thu, 21 Mar 2024 11:07:00 +0100
+ -- Emilio Pozuelo Monfort <pochu@debian.org>  Sun, 24 Mar 2024 12:21:35 +0100
 
 firefox-esr (115.9.1esr-1) unstable; urgency=medium
 

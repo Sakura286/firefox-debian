@@ -697,6 +697,9 @@ sync-mobile-promo = Sader Firefox i <img data-l10n-name="android-icon"/> <a data
 
 sync-profile-picture =
     .tooltiptext = Beddel tugna n umaɣnu
+sync-profile-picture-with-alt =
+    .tooltiptext = Beddel tugna n umaɣnu
+    .alt = Beddel tugna n umaɣnu
 sync-sign-out =
     .label = Ffeɣ…
     .accesskey = F
@@ -1200,6 +1203,8 @@ addon-recommendations-link = Issin ugar
 # or builds with no Telemetry support available.
 collection-health-report-disabled = Aneqqis n isefka ur irmid ara i uswel-a n usefsu
 collection-backlogged-crash-reports-with-link = Sireg { -brand-short-name } ad yazen ineqqisen n uɣelluy deg ugilal s yisem-ik·im <a data-l10n-name="crash-reports-link">Issin ugar</a>
+    .accesskey = g
+collection-backlogged-crash-reports = Sireg { -brand-short-name } ad yazen ineqqisen n uɣelluy deg ugilal s yisem-ik·im
     .accesskey = g
 privacy-segmentation-section-header = Timahilin timaynutin ara isselhun tunigin
 privacy-segmentation-section-description = Mi ara d-nmudd timahilin ara isseqdacen isefka-k•m i wakken ad ak•am-nmudd ugar n tirmit tudmawat:

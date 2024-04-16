@@ -699,6 +699,9 @@ sync-mobile-promo = «Firefox»-ро барои <img data-l10n-name="android-ico
 
 sync-profile-picture =
     .tooltiptext = Иваз кардани расми профил
+sync-profile-picture-with-alt =
+    .tooltiptext = Иваз кардани расми профил
+    .alt = Иваз кардани расми профил
 sync-sign-out =
     .label = Баромадан…
     .accesskey = Б
@@ -1264,6 +1267,8 @@ addon-recommendations-link = Маълумоти бештар
 # or builds with no Telemetry support available.
 collection-health-report-disabled = Гузоришдиҳии маълумот барои ин танзими сохт ғайрифаъол карда шуд
 collection-backlogged-crash-reports-with-link = Иҷозат додан ба «{ -brand-short-name }» барои фиристодани аз номи шумо гузоришҳо бо сабтҳои вайроншавӣ ва корҳои иҷронашуда <a data-l10n-name="crash-reports-link">Маълумоти бештар</a>
+    .accesskey = И
+collection-backlogged-crash-reports = Иҷозат додан ба «{ -brand-short-name }» барои фиристодани аз номи шумо гузоришҳо бо сабтҳои вайроншавӣ ва корҳои иҷронашуда
     .accesskey = И
 privacy-segmentation-section-header = Хусусиятҳои нав, ки таҷрибаи тамошокунии шуморо беҳтар мекунанд
 privacy-segmentation-section-description = Вақте ки мо хусусиятҳоеро пешниҳод мекунем, ки барои таъмини таҷрибаи хусусии беҳтар аз маълумоти шумо истифода мебаранд:

@@ -716,6 +716,9 @@ sync-mobile-promo = Prenesite Firefox za <img data-l10n-name="android-icon"/> <a
 
 sync-profile-picture =
     .tooltiptext = Spremeni sliko profila
+sync-profile-picture-with-alt =
+    .tooltiptext = Spremeni sliko profila
+    .alt = Spremeni sliko profila
 sync-sign-out =
     .label = Odjava …
     .accesskey = j
@@ -1273,6 +1276,8 @@ addon-recommendations-link = Več o tem
 # or builds with no Telemetry support available.
 collection-health-report-disabled = Pošiljanje podatkov je onemogočeno za to nastavitev graditve
 collection-backlogged-crash-reports-with-link = { -brand-short-name(sklon: "dajalnik") } dovoli, da v vašem imenu pošilja poročila o sesutjih iz zaloge <a data-l10n-name="crash-reports-link">Več o tem</a>
+    .accesskey = z
+collection-backlogged-crash-reports = { -brand-short-name(sklon: "dajalnik") } dovoli, da v vašem imenu pošilja poročila o sesutjih iz zaloge
     .accesskey = z
 privacy-segmentation-section-header = Nove zmožnosti, ki izboljšajo vaše brskanje
 privacy-segmentation-section-description = Ko ponujamo zmogljivosti, ki uporabljajo vaše podatke, da vam omogočijo bolj osebno izkušnjo:

@@ -11,6 +11,8 @@
 
 # Used on the doorhanger when an credit card change is detected.
 
+# Label for the button in the dropdown menu used to clear the populated form.
+autofill-clear-form-label = ఫారంలో స్వయంపూరణలను తుడిచివేయి
 
 ## These are brand names and should only be translated when a locale-specific name for that brand is in common use
 
@@ -21,3 +23,9 @@ autofill-card-network-discover = డిస్కవర్
 autofill-card-network-mastercard = మాస్టర్‌కార్డ్
 autofill-card-network-unionpay = యూనియన్ పే
 autofill-card-network-visa = వీసా
+# Used in autofill drop down suggestion to indicate what other categories Form Autofill will attempt to fill.
+autofill-category-address = చిరునామా
+autofill-category-name = పేరు
+autofill-category-organization = సంస్థ
+autofill-category-tel = ఫోను
+autofill-category-email = ఇమెయిల్

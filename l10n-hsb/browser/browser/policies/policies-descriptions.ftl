@@ -17,6 +17,8 @@ policy-AppAutoUpdate = Awtomatiske aktualizacije nałoženjow zmóžnić abo znj
 policy-AppUpdatePin = Zadźěwać tomu, zo so { -brand-short-name } wyše podateje wersije aktualizuje.
 policy-AppUpdateURL = Swójski aktualizowanski URL za nałoženje nastajić.
 policy-Authentication = Integrowanu awtentifikaciju za websydła konfigurować, kotrež ju podpěruja.
+policy-AutofillAddressEnabled = Awtomatiske wupjelnjenje za adresy zmóžnić.
+policy-AutofillCreditCardEnabled = Awtomatiske wupjelnjenje za płaćenske metody zmóžnić.
 policy-AutoLaunchProtocolsFromOrigins = Definujće lisćinu protokolow, kotrež dadźa so z nalistowanych žórłow wužiwać, bjeztoho zo by so dyrbjało wužiwarja prašeć.
 policy-BackgroundAppUpdate2 = Pozadkowe aktualizowanje zmóžnić abo znjemóžnić.
 policy-BlockAboutAddons = Přistup k zrjadowakej přidatkow (about:addons) blokować.
@@ -26,6 +28,7 @@ policy-BlockAboutSupport = Přistup k stronje about:support blokować.
 policy-Bookmarks = Zapołožki w symbolowej lajsće zapołožkow, w meniju zapołožkow abo w podatym rjadowaku znutřka njeju wutworić.
 policy-CaptivePortal = Kaptiwny portal zmóžnić abo znjemóžnić
 policy-CertificatesDescription = Certifikaty přidać abo zatwarjene certifikaty wužiwać.
+policy-ContentAnalysis = Zwisk z agentom zadźěwanja datowe straty zmóžnić abo znjemóžnić.
 policy-Cookies = Websydłam dowolić abo zakazać, placki składować.
 # Containers in this context is referring to container tabs in Firefox.
 policy-Containers = Prawidła nastupajo kontejnery postajić
@@ -122,6 +125,7 @@ policy-SSLVersionMax = Nastajće maksimalnu SSL-wersiju.
 policy-SSLVersionMin = Nastajće minimalnu SSL-wersiju.
 policy-StartDownloadsInTempDirectory = Sćehnjenja nućić, zo bychu w lokalnym, nachwilnym městnje město w standardnym zapisu sćehnjenjow započeli.
 policy-SupportMenu = Swójski menijowy zapisk pomocy menijej pomocy přidać.
+policy-TranslateEnabled = Přełožowanje webstronow zmóžnić abo znjemóžnić.
 policy-UserMessaging = Wužiwarjej wěste powěsće njepokazać
 policy-UseSystemPrintDialog = Z pomocu systemoweho ćišćerskeho dialoga ćišćeć.
 # “format” refers to the format used for the value of this policy.

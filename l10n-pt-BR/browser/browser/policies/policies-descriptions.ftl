@@ -17,6 +17,8 @@ policy-AppAutoUpdate = Ativar ou desativar atualizações automáticas da aplica
 policy-AppUpdatePin = Evitar que o { -brand-short-name } seja atualizado além da versão especificada.
 policy-AppUpdateURL = Definir URL personalizada de atualização de aplicativo.
 policy-Authentication = Configurar autenticação integrada para sites que a suportam.
+policy-AutofillAddressEnabled = Ativar preenchimento automático de endereços.
+policy-AutofillCreditCardEnabled = Ativar preenchimento automático de métodos de pagamento.
 policy-AutoLaunchProtocolsFromOrigins = Definir uma lista de protocolos externos que podem ser usados a partir de origens listadas sem perguntar ao usuário.
 policy-BackgroundAppUpdate2 = Ativar ou desativar o atualizador em segundo plano.
 policy-BlockAboutAddons = Bloquear acesso ao gerenciador de extensões (about:addons).
@@ -26,6 +28,7 @@ policy-BlockAboutSupport = Bloquear acesso à página about:support.
 policy-Bookmarks = Criar favoritos na barra de favoritos, no menu de favoritos ou uma pasta especificada dentro deles.
 policy-CaptivePortal = Ativar ou desativar suporte a portal cativo.
 policy-CertificatesDescription = Adicionar certificados ou usar certificados integrados.
+policy-ContentAnalysis = Ativar ou desativar conexão com agente de prevenção de perda de dados.
 policy-Cookies = Permitir ou impedir que sites criem cookies.
 # Containers in this context is referring to container tabs in Firefox.
 policy-Containers = Definir diretivas relacionadas a contêineres.
@@ -122,6 +125,7 @@ policy-SSLVersionMax = Definir a versão SSL máxima.
 policy-SSLVersionMin = Definir a versão SSL mínima.
 policy-StartDownloadsInTempDirectory = Forçar iniciar downloads em um lugar temporário local em vez do diretório de download padrão.
 policy-SupportMenu = Adicionar um item de menu de suporte personalizado ao menu de ajuda.
+policy-TranslateEnabled = Ativar ou desativar tradução de páginas web.
 policy-UserMessaging = Não mostrar determinadas mensagens para o usuário.
 policy-UseSystemPrintDialog = Imprimir usando o diálogo de impressão do sistema.
 # “format” refers to the format used for the value of this policy.

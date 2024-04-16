@@ -28,6 +28,7 @@ policy-BlockAboutSupport = about:support ਸਫ਼ੇ ਉੱਤੇ ਪਹੁੰਚ 
 policy-Bookmarks = ਬੁੱਕਮਾਰਕ ਟੂਲਬਾਰ, ਬੁੱਕਮਾਰਕ ਮੇਨੂ ਜਾਂ ਨਿਯਤ ਕੀਤੇ ਫੋਲਡਰ ਵਿੱਚ ਬੁੱਕਮਾਰਕ ਬਣਾਓ।
 policy-CaptivePortal = ਕੈਪੀਟਿਵ ਪੋਰਟਲ ਸਹਾਇਤਾ ਨੂੰ ਸਮਰੱਥ ਜਾਂ ਅਸਮਰੱਥ ਕਰੋ।
 policy-CertificatesDescription = ਸਰਟੀਫਿਕੇਟ ਜੋੜੋ ਜਾਂ ਵਿਚੇ ਮੌਜੂਦ ਸਰਟੀਫਿਕੇਟ ਵਰਤੋਂ।
+policy-ContentAnalysis = ਡਾਟਾ-ਨੁਕਸਾਨ-ਰੋਕੂ ਏਜੰਟ ਨਾਲ ਕਨੈਕਸ਼ਨ ਸਮਰੱਥ ਜਾਂ ਅਸਮਰੱਥ ਕਰੋ।
 policy-Cookies = ਵੈੱਬਸਾਈਟਾਂ ਨੂੰ ਕੂਕੀਜ਼ ਸੈੱਟ ਕਰਨ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ ਜਾਂ ਪਾਬੰਦੀ ਲਗਾਓ।
 # Containers in this context is referring to container tabs in Firefox.
 policy-Containers = ਕਨਟੇਨਰ ਸੰਬੰਧੀ ਪਾਲਸੀਆਂ ਸੈਟ ਕਰੋ।
@@ -130,6 +131,7 @@ policy-SSLVersionMax = ਵੱਧ ਤੋਂ ਵੱਧ SSL ਵਰਜ਼ਨ ਨਿ�
 policy-SSLVersionMin = ਘੱਟੋ ਘੱਟ SSL ਵਰਜ਼ਨ ਨਿਯਤ ਕਰੋ।
 policy-StartDownloadsInTempDirectory = ਡਾਊਨਲੋਡਾਂ ਨੂੰ ਮੂਲ ਡਾਊਨਲੋਡ ਡਾਇਰੈਕਟੜੀ ਦੀ ਬਜਾਏ ਲੋਕਲ, ਆਰਜ਼ੀ ਟਿਕਾਣੇ ਉੱਤੇ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਮਜ਼ਬੂਰ ਕਰੋ।
 policy-SupportMenu = ਸਹਾਇਤਾ ਮੇਨੂ ਵਿੱਚ ਇੱਕ ਕਸਟਮ ਸਹਿਯੋਗ ਮੀਨੂ ਆਈਟਮ ਜੋੜੋ।
+policy-TranslateEnabled = ਵੈੱਬ-ਸਫ਼ੇ ਦੇ ਅਨੁਵਾਦ ਨੂੰ ਸਮਰੱਥ ਜਾਂ ਅਸਮਰੱਥ ਕਰੋ।
 policy-UserMessaging = ਵਰਤੋਂਕਾਰ ਨੂੰ ਕੁਝ ਸੁਨੇਹੇ ਨਾ ਵੇਖਾਓ।
 policy-UseSystemPrintDialog = ਸਿਸਟਮ ਪਰਿੰਟ ਡਾਈਲਾਗ ਨਾਲ ਪਰਿੰਟ ਕਰੋ।
 # “format” refers to the format used for the value of this policy.

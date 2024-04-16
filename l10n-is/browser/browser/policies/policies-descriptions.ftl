@@ -28,6 +28,7 @@ policy-BlockAboutSupport = Loka aðgangi að about:support síðu.
 policy-Bookmarks = Búa til bókamerki í bókamerkjastiku, bókamerkjalistanum eða tiltekinni möppu inni í þeim.
 policy-CaptivePortal = Virkja eða slökkva á þjónustuaðgangi.
 policy-CertificatesDescription = Bæta við skilríki eða nota innbyggða skilríkið.
+policy-ContentAnalysis = Kveikja eða slökkva á tengingu við vörn gegn gagnatapi.
 policy-Cookies = Leyfa eða neita vefsvæðum um að setja vefkökur.
 # Containers in this context is referring to container tabs in Firefox.
 policy-Containers = Stilltu reglur sem tengjast gagnagámum.
@@ -72,7 +73,7 @@ policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = Slökkva á aðv�
 # English or translate them as verbs.
 policy-Extensions = Setja upp, fjarlægja eða læsa forritsaukum. Uppsetningarvalkosturinn samþykkir vefslóðir og leiðir sem breytur. Valkostir um að fjarlægja viðauka eða læstir valkostir krefjast auðkennis viðaukans.
 policy-ExtensionSettings = Stjórnaðu öllum uppsetningarþáttum forritsauka.
-policy-ExtensionUpdate = Virkja eða slökkva á sjálfvirkri uppfærslu á viðbótum.
+policy-ExtensionUpdate = Virkja eða slökkva á sjálfvirkri uppfærslu á forritsaukum.
 policy-FirefoxHome2 = Stilla { -firefox-home-brand-name }.
 policy-FirefoxSuggest = Stilla { -firefox-suggest-brand-name }.
 policy-GoToIntranetSiteForSingleWordEntryInAddressBar = Þvinga beint innranetsflakk í stað þess að leita að stökum orðum sem sett eru inn í veffangastikuna.
@@ -124,6 +125,7 @@ policy-SSLVersionMax = Stilltu hámarks SSL útgáfu.
 policy-SSLVersionMin = Stilltu lágmarks SSL útgáfuna.
 policy-StartDownloadsInTempDirectory = Þvinga niðurhal til að hefjast á staðbundinni, bráðabirgðastaðsetningu frekar en sjálfgefnu niðurhalsmöppunni.
 policy-SupportMenu = Bæta sérsniðinni færslu fyrir aðstoð í hjálparvalmyndina.
+policy-TranslateEnabled = Virkja eða gera þýðingu á vefsíðu óvirka.
 policy-UserMessaging = Ekki sýna notandanum ákveðin skilaboð.
 policy-UseSystemPrintDialog = Prenta með prentglugga kerfisins.
 # “format” refers to the format used for the value of this policy.

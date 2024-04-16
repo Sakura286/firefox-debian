@@ -28,6 +28,7 @@ policy-BlockAboutSupport = Блокирует доступ к странице a
 policy-Bookmarks = Создаёт закладки в панели закладок, меню закладок, или в отдельной папке внутри них.
 policy-CaptivePortal = Включает или отключает поддержку перехватывающего портала.
 policy-CertificatesDescription = Добавляет сертификаты или использует встроенные сертификаты.
+policy-ContentAnalysis = Включает или отключает соединение с агентом системы предотвращения утечек данных (DLP).
 policy-Cookies = Разрешает или запрещает веб-сайтам устанавливать куки.
 # Containers in this context is referring to container tabs in Firefox.
 policy-Containers = Устанавливает политики, связанные с контейнерами.
@@ -124,6 +125,7 @@ policy-SSLVersionMax = Устанавливает максимальную ве�
 policy-SSLVersionMin = Устанавливает минимальную версию SSL.
 policy-StartDownloadsInTempDirectory = Заставляет загрузки запускаться в локальном временном расположении, а не в каталоге загрузки по умолчанию.
 policy-SupportMenu = Добавляет настраиваемый пункт меню поддержки в меню справки.
+policy-TranslateEnabled = Включает или отключает перевод веб-страниц.
 policy-UserMessaging = Позволяет не показывать определённые сообщения пользователю.
 policy-UseSystemPrintDialog = Использует для печати системный диалог печати.
 # “format” refers to the format used for the value of this policy.

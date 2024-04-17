@@ -348,7 +348,7 @@ pub fn random<const N: usize>() -> [u8; N] {
 
     let buf = [0; N];
     if N <= RandomCache::CUTOFF {
-        CACHE.with_borrow_mut(|c| c.randomize(buf))
+        CACHE.with(|cell| cell.borrow_mut().randomize(buf))
     } else {
         randomize(buf)
     }

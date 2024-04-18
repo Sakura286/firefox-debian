@@ -1,3 +1,10 @@
+firefox (125.0.1-2) unstable; urgency=medium
+
+  * debian/browser.install.in, debian/rules: Install libmozav*.so on all
+    archs.
+
+ -- Mike Hommey <glandium@debian.org>  Thu, 18 Apr 2024 09:47:44 +0900
+
 firefox (125.0.1-1) unstable; urgency=medium
 
   * New upstream release.

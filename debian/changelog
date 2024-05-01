@@ -1,3 +1,12 @@
+firefox (125.0.3-1) unstable; urgency=medium
+
+  * New upstream release.
+
+  * debian/rules: Avoid conflicting initializations of the mozbuild state
+    directory.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 01 May 2024 11:43:16 +0900
+
 firefox (125.0.2-1) unstable; urgency=medium
 
   * New upstream release.

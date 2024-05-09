@@ -46,3 +46,40 @@ screenshots-generic-error-title = โอ๊ย! { -screenshots-brand-name } ร�
 screenshots-generic-error-details = เราไม่แน่ใจว่าเกิดอะไรขึ้น ต้องการลองอีกครั้งหรือจับภาพหน้าจอของหน้าอื่น?
 screenshots-too-large-error-title = ภาพหน้าจอของคุณถูกครอบตัดเนื่องจากมีขนาดใหญ่เกินไป
 screenshots-too-large-error-details = ลองเลือกขอบเขตที่มีขนาดเล็กกว่า 32,700 พิกเซลที่ด้านยาวที่สุด หรือพื้นที่ทั้งหมด 124,900,000 พิกเซล
+screenshots-component-retry-button =
+    .title = ลองภาพหน้าจออีกครั้ง
+    .aria-label = ลองภาพหน้าจออีกครั้ง
+screenshots-component-cancel-button =
+    .title =
+        { PLATFORM() ->
+            [macos] ยกเลิก (esc)
+           *[other] ยกเลิก (Esc)
+        }
+    .aria-label = ยกเลิก
+# Variables
+#   $shortcut (String) - A keyboard shortcut for copying the screenshot.
+screenshots-component-copy-button =
+    .title = คัดลอก ({ $shortcut })
+    .aria-label = คัดลอก
+screenshots-component-copy-button-label = คัดลอก
+# Variables
+#   $shortcut (String) - A keyboard shortcut for saving/downloading the screenshot.
+screenshots-component-download-button =
+    .title = ดาวน์โหลด ({ $shortcut })
+    .aria-label = ดาวน์โหลด
+screenshots-component-download-button-label = ดาวน์โหลด
+
+## The below strings are used to capture keydown events so the strings should
+## not be changed unless the keyboard layout in the locale requires it.
+
+screenshots-component-download-key = S
+screenshots-component-copy-key = C
+
+##
+
+# This string represents the selection size area
+# "x" here represents "by" (i.e 123 by 456)
+# Variables:
+#   $width (Number) - The width of the selection region in pixels
+#   $height (Number) - The height of the selection region in pixels
+screenshots-overlay-selection-region-size-2 = { $width } x { $height }

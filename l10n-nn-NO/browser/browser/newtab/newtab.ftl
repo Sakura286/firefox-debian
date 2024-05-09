@@ -261,6 +261,9 @@ newtab-custom-row-selector =
 newtab-custom-sponsored-sites = Sponsa snarvegar
 newtab-custom-pocket-title = Tilrådd av { -pocket-brand-name }
 newtab-custom-pocket-subtitle = Eksepsjonelt innhald sett saman av { -pocket-brand-name }, ein del av { -brand-product-name }-familien
+newtab-custom-stories-toggle =
+    .label = Tilrådde artiklar
+    .description = Eineståande innhald utvalt av { -brand-product-name } familien
 newtab-custom-pocket-sponsored = Sponsa historier
 newtab-custom-pocket-show-recent-saves = Vis siste lagra
 newtab-custom-recent-title = Nyleg aktivitet
@@ -270,3 +273,20 @@ newtab-custom-recent-toggle =
     .description = Eit utval av nylege nettstadar og innhald
 newtab-custom-close-button = Lat att
 newtab-custom-settings = Handsam fleire innstillingar
+
+## New Tab Wallpapers
+
+newtab-wallpaper-title = Bakgrunnsbilde
+newtab-wallpaper-reset = Still tilbake til standard
+newtab-wallpaper-light-red-panda = Raudpanda
+newtab-wallpaper-light-mountain = Kvitt fjell
+newtab-wallpaper-light-sky = Himmel med lilla og rosa skyer
+newtab-wallpaper-light-color = Blå, rosa og gule former
+newtab-wallpaper-light-landscape = Fjellandskap med blå tåke
+newtab-wallpaper-light-beach = Strand med palmetre
+newtab-wallpaper-dark-aurora = Nordlys
+newtab-wallpaper-dark-color = Raude og blå former
+newtab-wallpaper-dark-panda = Raudpanda gøymt i skogen
+newtab-wallpaper-dark-sky = Bylandskap med nattehimmel
+newtab-wallpaper-dark-mountain = Fjellandskap
+newtab-wallpaper-dark-city = Lilla bylandskap

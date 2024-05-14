@@ -1,3 +1,12 @@
+firefox-esr (115.11.0esr-1~deb11u1) bullseye-security; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2024-22, also known as:
+    CVE-2024-4367, CVE-2024-4767, CVE-2024-4768, CVE-2024-4769,
+    CVE-2024-4770, CVE-2024-4777.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 15 May 2024 05:05:03 +0900
+
 firefox-esr (115.10.0esr-1~deb11u1) bullseye-security; urgency=medium
 
   * New upstream release.

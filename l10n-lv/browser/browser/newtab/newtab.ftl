@@ -275,3 +275,24 @@ newtab-custom-recent-toggle =
     .description = Neseno vietņu un satura izlase
 newtab-custom-close-button = Aizvērt
 newtab-custom-settings = Pārvaldīt vēl iestatījumu
+
+## New Tab Wallpapers
+
+newtab-wallpaper-title = Tapetes
+newtab-wallpaper-reset = Atiestatīt uz noklusējuma
+newtab-wallpaper-light-red-panda = Sarkana panda
+newtab-wallpaper-light-mountain = Balts kalns
+newtab-wallpaper-light-sky = Debesis ar violetiem un rozā mākoņiem
+newtab-wallpaper-light-color = Zilas, rozā un dzeltenas formas
+newtab-wallpaper-light-landscape = Zilas miglas kalnu ainava
+newtab-wallpaper-light-beach = Pludmale ar palmu
+newtab-wallpaper-dark-aurora = Ziemeļblāzma
+newtab-wallpaper-dark-color = Sarkanas un zilas formas
+newtab-wallpaper-dark-panda = Sarkanā panda paslēpta mežā
+newtab-wallpaper-dark-sky = Pilsētas ainava ar nakts debesīm
+newtab-wallpaper-dark-mountain = Ainavisks kalns
+newtab-wallpaper-dark-city = Violeta pilsētas ainava
+# Variables
+#   $author_string (String) - The name of the creator of the photo.
+#   $webpage_string (String) - The name of the webpage where the photo is located.
+newtab-wallpaper-attribution = Fotografēja <a data-l10n-name="name-link">{ $author_string }</a>, vietne <a data-l10n-name="webpage-link">{ $webpage_string }</a>

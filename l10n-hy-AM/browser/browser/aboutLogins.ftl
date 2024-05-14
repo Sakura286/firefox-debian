@@ -69,8 +69,8 @@ login-list-count2 =
 #   $total (number) - Total number of logins
 login-list-filtered-count2 =
     { $total ->
-        [one] { $count }-ը { $total } գաղտնաբառքերից
-       *[other] { $count }-ը { $total } գաղտնաբառքերից
+        [one] { $count }-ը { $total } գաղտնաբառից
+       *[other] { $count }-ը { $total } գաղտնաբառից
     }
 login-list-sort-label-text = Տեսակավարել ըստ՝
 login-list-name-option = Անվան (Ա-Ֆ)
@@ -103,8 +103,14 @@ about-logins-list-section-week = Վերջին 7 օրում
 
 ## Introduction screen
 
+about-logins-login-intro-heading-logged-out2 = Փնտրու՞մ եք Ձեր պահպանած մուտքերը: Միացրեք համաժամեցումը կամ ներմուծեք դրանք:
 about-logins-login-intro-heading-logged-in = Համաժամեցված մուտք չի գտնվել:
 login-intro-description = Եթե պահպանել եք ձեր մուտքագրումները { -brand-product-name }-ում այլ սարքում, ահա թե ինչպես կարող եք ստանալ դրանք.
+login-intro-instructions-fxa = Գրանցվեք կամ մուտք գործեք Ձեր { -fxaccount-brand-name } հաշիվ այն սարքով, որով պահվել են Ձեր մուտքերը:
+about-logins-login-intro-heading-message = Պահպանեք Ձեր գաղտնաբառերը ապահով տեղում
+login-intro-description2 = { -brand-product-name }-ում Ձեր պահած գաղտնաբառերը գաղտնագրված են:  Բացի այդ մենք հսկում ենք արտահոսքերը և կզգուշացնենեք՝ եթե այն վերաբերվի Ձեզ: <a data-l10n-name="breach-alert-link">Իմանալ ավելին</a>
+login-intro-instructions-fxa-settings = Գնացեք Կարգավորումներ > Համաժամացում > Միացնել համաժամացումը…: Ընտրեք «Մուտքանուններ և գաղտնաբառեր» վանդակը:
+login-intro-instructions-fxa-passwords-help = Լրացուցիչ օգնության համար այցելեք <a data-l10n-name="passwords-help-link">գաղտնաբառերի աջակցություն</a>:
 
 ## Login
 
@@ -122,7 +128,7 @@ login-item-username-label = Օգտվողի անուն
 about-logins-login-item-username =
     .placeholder = (օգտանուն չկա)
 login-item-copy-username-button-text = Պատճենել
-login-item-copied-username-button-text = Պատճենված
+login-item-copied-username-button-text = Պատճենվե՛ց
 login-item-password-label = Գաղտնաբառ
 login-item-password-reveal-checkbox =
     .aria-label = Ցուցադրել գաղտնաբառը
@@ -221,6 +227,11 @@ about-logins-confirm-remove-all-dialog-title =
         [one] Հեռացնե՞լ բոլոր { $count } մուտքագրումը:
        *[other] Հեռացնե՞լ բոլոր { $count } մուտքագրումները:
     }
+about-logins-confirm-remove-all-sync-dialog-title =
+    { $count ->
+        [one] Հեռացնե՞լ { $count } մուտքը բոլոր սարքերից:
+       *[other] Հեռացնե՞լ բոլոր { $count } մուտքերը բոլոր սարքերից:
+    }
 # Checkbox for modal to confirm the removal of saved passwords
 about-logins-confirm-remove-all-dialog-checkbox-label2 =
     { $count ->
@@ -288,7 +299,7 @@ about-logins-error-message-default = Գաղտնաբառի պահման ժամա�
 ## Login Export Dialog
 
 # Title of the file picker dialog
-about-logins-export-file-picker-title = Մուտքագրումների ֆայլի արտահանում
+about-logins-export-file-picker-title = Մուտքագրումների նիշքի արտահանում
 # The default file name shown in the file picker when exporting saved logins.
 # This must end in .csv
 about-logins-export-file-picker-default-filename = logins.csv
@@ -303,29 +314,29 @@ about-logins-export-file-picker-export-button = Արտահանել
 about-logins-export-file-picker-csv-filter-title =
     { PLATFORM() ->
         [macos] CSV փաստաթուղթ
-       *[other] CSV ֆայլ
+       *[other] CSV նիշք
     }
 
 ## Login Import Dialog
 
 # Title of the file picker dialog
-about-logins-import-file-picker-title = Ներմուծեք մուտքագրման ֆայլը
+about-logins-import-file-picker-title = Ներածեք մուտքագրման նիշքը
 # Title of the file picker dialog
 about-logins-import-file-picker-title2 = Ներմուծեք գաղտնաբառերը { -brand-short-name }-ից
-about-logins-import-file-picker-import-button = Ներմուծել
+about-logins-import-file-picker-import-button = Ներածել
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
 about-logins-import-file-picker-csv-filter-title =
     { PLATFORM() ->
         [macos] CSV փաստաթուղթ
-       *[other] CSV ֆայլ
+       *[other] CSV նիշք
     }
 # A description for the .tsv file format that may be shown as the file type
 # filter by the operating system. TSV is short for 'tab separated values'.
 about-logins-import-file-picker-tsv-filter-title =
     { PLATFORM() ->
         [macos] TSV փաստաթուղթ
-       *[other] TSV ֆայլ
+       *[other] TSV նիշք
     }
 
 ##
@@ -347,10 +358,31 @@ about-logins-import-dialog-items-no-change =
     { $count ->
        *[other] <span>Կրկնօրինակ մուտքագրումներ են գտնվել․</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(չեն ներմուծվել)</span>
     }
+about-logins-import-dialog-items-added2 =
+    { $count ->
+        [one] <span>Ավելացվեց նոր գաղտնաբառ.</span> <span data-l10n-name="count">{ $count }</span>
+       *[other] <span>Ավելացվեցին նոր գաղտնաբառեր.</span> <span data-l10n-name="count">{ $count }</span>
+    }
+about-logins-import-dialog-items-modified2 =
+    { $count ->
+        [one] <span>Գոյություն ունեցող մուտքը թարմացվեց.</span> <span data-l10n-name="count">{ $count }</span>
+       *[other] <span>Գոյություն ունեցող մուտքերը թարմացվեցին.</span> <span data-l10n-name="count">{ $count }</span>
+    }
+about-logins-import-dialog-items-no-change2 =
+    { $count ->
+        [one] <span>Կրկնօրինակ մուտք գտնվեց․</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(չներմուծվեց)</span>
+       *[other] <span>Կրկնօրինակ մուտք գտնվեցին․</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(չներմուծվեցին)</span>
+    }
+about-logins-import-dialog-items-error =
+    { $count ->
+        [one] <span>Սխալ․</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(չներմուծվեց)</span>
+       *[other] <span>Սխալներ․</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(չներմուծվեցին)</span>
+    }
 about-logins-import-dialog-done = Պատրաստ է
 about-logins-import-dialog-error-title = Ներմուծման սխալ
+about-logins-import-dialog-error-conflicting-values-title = Մի քանի հակասող արժեքներ մեկ մուտքի համար
 about-logins-import-dialog-error-file-format-title = Ֆայլի ձևաչափի խնդիր
-about-logins-import-dialog-error-file-permission-title = Հնարավոր չէ կարդալ ֆայլը
+about-logins-import-dialog-error-file-permission-title = Հնարավոր չէ կարդալ նիշքը
 about-logins-import-dialog-error-unable-to-read-title = Հնարավոր չէ կարդալ ֆայլը
 about-logins-import-dialog-error-unable-to-read-description = Համոզվեք, որ ընտրել եք CSV կամ TSV ֆայլ:
 about-logins-import-dialog-error-no-logins-imported = Ոչ մի մուտքագրում չի ներմուծվել
@@ -383,6 +415,26 @@ about-logins-import-report-row-description-error-missing-field = Սխալ․ բ�
 ## Variables:
 ##  $count (number) - The number of affected elements
 
+about-logins-import-report-added =
+    { $count ->
+        [one] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">Նոր մուտքերն ավելացվեցին</div>
+       *[other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">Նոր մուտքերն ավելացվեցին</div>
+    }
+about-logins-import-report-modified =
+    { $count ->
+        [one] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">Առկա մուտքերը թարմացվեցին</div>
+       *[other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">Առկա մուտքերը թարմացվեցին</div>
+    }
+about-logins-import-report-added2 =
+    { $count ->
+        [one] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">Նոր գաղտնաբառերն ավելացվեցին</div>
+       *[other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">Նոր գաղտնաբառերն ավելացվեցին</div>
+    }
+about-logins-import-report-error =
+    { $count ->
+        [one] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">սխալ</div> <div data-l10n-name="not-imported" >(ներմուծված չէ)</div>
+       *[other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">սխալ</div> <div data-l10n-name="not-imported" >(ներմուծված չէ)</div>
+    }
 
 ## Logins import report page
 

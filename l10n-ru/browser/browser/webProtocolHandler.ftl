@@ -14,6 +14,8 @@ protocolhandler-mailto-handler-notificationbox-always = Всегда откры�
 protocolhandler-mailto-handler-yes-confirm = { $url } теперь является вашим сайтом по умолчанию для открытия ссылок, отправляющих электронную почту.
 protocolhandler-mailto-handler-set-message = Использовать <strong>{ $url } в { -brand-short-name }</strong> каждый раз, когда вы нажимаете на ссылку, открывающую вашу электронную почту?
 protocolhandler-mailto-handler-confirm-message = <strong>{ $url } в { -brand-short-name }</strong> теперь является обработчиком электронной почты по умолчанию на вашем компьютере.
+protocolhandler-mailto-handler-set = Использовать <strong>{ -brand-short-name }, чтобы открывать { $url }</strong> каждый раз, когда вы нажимаете на ссылку, по которой открывается ваше письмо?
+protocolhandler-mailto-handler-confirm = <strong>{ -brand-short-name } будет открывать { $url }</strong> каждый раз, когда вы нажмёте ссылку, отправляющую электронное письмо.
 
 ##
 

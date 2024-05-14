@@ -17,3 +17,4 @@ debian-hacks/Work-around-GCC-ICE-on-ppc64el.patch
 debian-hacks/Relax-cargo-version-requirement.patch
 debian-hacks/Adjust-our-gfx-skia-moz.build-patch-to-upstream-chan.patch
 debian-hacks/Relax-minimum-supported-rust-version-to-1.70.patch
+debian-hacks/Relax-minimum-supported-rust-version-to-1.70-for-new.patch

@@ -90,7 +90,7 @@ impl SnatchLock {
         if cfg!(debug_assertions) {
             let caller = Location::caller();
             let backtrace = Backtrace::capture();
-            if let Some((prev, bt)) = READ_LOCK_LOCATION.take() {
+            if let Some((prev, bt)) = READ_LOCK_LOCATION.with(|cell| cell.take()) {
                 let current = thread::current();
                 let name = current.name().unwrap_or("<unnamed>");
                 panic!(
@@ -99,7 +99,7 @@ impl SnatchLock {
                     - {caller}\n{backtrace}"
                 );
             } else {
-                READ_LOCK_LOCATION.set(Some((caller, backtrace)));
+                READ_LOCK_LOCATION.with(|cell| cell.set(Some((caller, backtrace))));
             }
         }
 

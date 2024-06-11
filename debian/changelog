@@ -1,3 +1,12 @@
+firefox-esr (115.12.0esr-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2024-26, also known as:
+    CVE-2024-5702, CVE-2024-5688, CVE-2024-5690, CVE-2024-5691,
+    CVE-2024-5693, CVE-2024-5696, CVE-2024-5700.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 12 Jun 2024 05:41:00 +0900
+
 firefox-esr (115.11.0esr-1) unstable; urgency=medium
 
   * New upstream release.

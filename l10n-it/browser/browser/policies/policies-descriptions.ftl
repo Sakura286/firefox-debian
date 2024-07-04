@@ -147,6 +147,10 @@ policy-HardwareAcceleration = Se “false”, disattiva l’accelerazione hardwa
 # “lock” means that the user won’t be able to change this setting
 policy-Homepage = Imposta la pagina iniziale ed eventualmente impedisci modifiche all’opzione.
 
+policy-HttpAllowlist = Origini che non verranno aggiornate a HTTPS.
+
+policy-HttpsOnlyMode = Consenti l’attivazione della modalità solo HTTPS.
+
 policy-InstallAddonsPermission = Consenti a determinati siti web di installare componenti aggiuntivi.
 
 policy-LegacyProfiles = Disattiva la funzione che impone profili separati per ogni installazione
@@ -186,6 +190,8 @@ policy-OverridePostUpdatePage = Sostituisci la pagina “Novità” visualizzata
 policy-PasswordManagerEnabled = Attiva il salvataggio delle password nel gestore password.
 
 policy-PasswordManagerExceptions = Impedisci a { -brand-short-name } di salvare le password per determinati siti.
+
+policy-PostQuantumKeyAgreementEnabled = Attiva l’accettazione chiave post-quantistica per TLS.
 
 # PDF.js and PDF should not be translated
 policy-PDFjs = Disattiva o configura PDF.js, il lettore integrato di PDF di { -brand-short-name }.

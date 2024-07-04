@@ -57,6 +57,7 @@ category-experimental =
 pane-experimental-subtitle = 주의해서 사용하세요
 pane-experimental-search-results-header = { -brand-short-name } 실험: 주의해서 사용하세요
 pane-experimental-description2 = 고급 설정을 변경하면 { -brand-short-name }의 성능 또는 보안에 영향을 줄 수 있습니다.
+pane-experimental-description3 = 실험 기능을 사용해 보세요! 개발 및 진화 중이므로 { -brand-short-name } 작동 방식에 영향을 미칠 수 있습니다.
 pane-experimental-reset =
     .label = 기본값으로 복원
     .accesskey = R
@@ -956,14 +957,6 @@ autofill-payment-methods-checkbox-submessage = 신용/직불 카드 포함
     .accesskey = I
 autofill-saved-payment-methods-button = 저장된 결제 방법
     .accesskey = v
-autofill-reauth-checkbox =
-    { PLATFORM() ->
-        [macos] 결제 방법을 작성하고 편집하려면 macOS 인증이 필요합니다.
-        [windows] 결제 방법을 작성하고 편집하려면 Windows 인증이 필요합니다.
-        [linux] 결제 방법을 작성하고 편집하려면 Linux 인증이 필요합니다.
-       *[other] 결제 방법을 작성하고 편집하려면 인증이 필요합니다.
-    }
-    .accesskey = o
 # This operation requires the user to authenticate with the operating system (device sign-in)
 autofill-reauth-payment-methods-checkbox = 결제 방법을 작성하고 관리하려면 기기 로그인이 필요합니다.
     .accesskey = o
@@ -1293,6 +1286,14 @@ privacy-segmentation-radio-off =
     .label = { -brand-product-name } 추천 사용
 privacy-segmentation-radio-on =
     .label = 자세한 정보 표시
+
+## Privacy Section - Website Advertising Preferences
+
+website-advertising-header = 웹 사이트 광고 설정
+website-advertising-private-attribution =
+    .label = 웹 사이트에서 개인 정보를 보호하는 광고 측정을 수행하도록 허용
+    .accesskey = a
+website-advertising-private-attribution-description = 이를 통해 사이트에서는 사용자에 대한 데이터를 수집하지 않고도 광고 실적을 파악할 수 있습니다.
 
 ## Privacy Section - Security
 ##

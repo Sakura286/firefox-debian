@@ -231,6 +231,19 @@ newtab-pocket-pocket-firefox-family = { -pocket-brand-name } è parte della fami
 newtab-pocket-save = Salva
 newtab-pocket-saved = Salvato
 
+## Thumbs up and down buttons that shows over a newtab stories card thumbnail on hover.
+
+# Clicking the thumbs up button for this story will result in more stories like this one being recommended
+newtab-pocket-thumbs-up-tooltip =
+    .title = Più contenuti come questo
+# Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
+newtab-pocket-thumbs-down-tooltip =
+    .title = Non mi interessa
+newtab-toast-thumbs-up-or-down = Grazie. Conoscere la tua opinione ci aiuta a migliorare il tuo feed.
+newtab-toast-dismiss-button =
+    .title = Chiudi
+    .aria-label = Chiudi
+
 ## Pocket content onboarding experience dialog and modal for new users seeing the Pocket section for the first time, shown as the first item in the Pocket section.
 
 newtab-pocket-onboarding-discover = Scopri il meglio del Web
@@ -290,10 +303,61 @@ newtab-wallpaper-dark-sky = Paesaggio cittadino con cielo notturno
 newtab-wallpaper-dark-mountain = Paesaggio con montagne
 newtab-wallpaper-dark-city = Paesaggio cittadino con tonalità viola
 
+## Solid Colors
+
+newtab-wallpaper-category-title-colors = Colori solidi
+newtab-wallpaper-blue = Blu
+newtab-wallpaper-light-blue = Blu chiaro
+newtab-wallpaper-light-purple = Viola chiaro
+newtab-wallpaper-light-green = Verde chiaro
+newtab-wallpaper-green = Verde
+newtab-wallpaper-beige = Beige
+newtab-wallpaper-yellow = Giallo
+newtab-wallpaper-orange = Arancio
+newtab-wallpaper-pink = Rosa
+newtab-wallpaper-light-pink = Rosa chiaro
+newtab-wallpaper-red = Rosso
+newtab-wallpaper-dark-blue = Blu scuro
+newtab-wallpaper-dark-purple = Viola scuro
+newtab-wallpaper-dark-green = Verde scuro
+newtab-wallpaper-brown = Marrone
+
+## Abstract
+
+newtab-wallpaper-category-title-abstract = Astratto
+newtab-wallpaper-abstract-green = Forme verdi
+newtab-wallpaper-abstract-blue = Forme blu
+newtab-wallpaper-abstract-purple = Forme viola
+newtab-wallpaper-abstract-orange = Forme arancioni
+newtab-wallpaper-gradient-orange = Gradiente arancione e rosa
+newtab-wallpaper-abstract-blue-purple = Forme blu e viola
+
+## Photographs
+
+newtab-wallpaper-category-title-photographs = Fotografie
+newtab-wallpaper-beach-at-sunrise = Spiaggia all’alba
+newtab-wallpaper-beach-at-sunset = Spiaggia al tramonto
+newtab-wallpaper-storm-sky = Cielo tempestoso
+newtab-wallpaper-sky-with-pink-clouds = Cielo con nuvole rosa
+newtab-wallpaper-red-panda-yawns-in-a-tree = Panda rosso che sbadiglia su un albero
+newtab-wallpaper-white-mountains = Montagne bianche
+
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
 newtab-wallpaper-attribution = Foto di <a data-l10n-name="name-link">{ $author_string }</a> da <a data-l10n-name="webpage-link">{ $webpage_string }</a>
+
+newtab-wallpaper-feature-highlight-header = Prova un tocco di colore
+newtab-wallpaper-feature-highlight-content = Dai un look diverso alle nuove schede con gli sfondi.
+newtab-wallpaper-feature-highlight-button = OK
+# Tooltip for dismiss button
+feature-highlight-dismiss-button =
+    .title = Chiudi
+    .aria-label = Chiudi pop-up
+# Tooltip for dismiss button
+feature-highlight-wallpaper =
+    .title = { -newtab-wallpaper-feature-highlight-header }
+    .aria-label = { -newtab-wallpaper-feature-highlight-content }
 
 ## New Tab Weather
 

@@ -57,6 +57,7 @@ category-experimental =
 pane-experimental-subtitle = 三思而后行
 pane-experimental-search-results-header = { -brand-short-name } 实验：三思而后行
 pane-experimental-description2 = 更改高级配置的设置可能会影响 { -brand-short-name } 的性能和安全性。
+pane-experimental-description3 = 欢迎试用我们的实验性功能！这些功能尚在开发和改进，可能会影响 { -brand-short-name } 的运作方式。
 pane-experimental-reset =
     .label = 恢复默认设置
     .accesskey = R
@@ -910,7 +911,7 @@ forms-primary-pw-use =
     .accesskey = U
 # This operation requires the user to authenticate with the operating system (device sign-in)
 forms-os-reauth =
-    .label = 要填写或管理密码，需登录设备验证身份
+    .label = 要填写或管理密码，需验证设备登录信息
 forms-primary-pw-learn-more-link = 详细了解
 # This string uses the former name of the Primary Password feature
 # ("Master Password" in English) so that the preferences can be found
@@ -947,7 +948,7 @@ master-password-os-auth-dialog-caption = { -brand-full-name }
 autofill-creditcard-os-dialog-message =
     { PLATFORM() ->
         [macos] 更改付款方式设置
-       *[other] { -brand-short-name } 正尝试更改付款方式设置，请登录设备以允许此操作。
+       *[other] { -brand-short-name } 正尝试更改付款方式设置，请验证设备登录信息以允许此操作。
     }
 autofill-creditcard-os-auth-dialog-caption = { -brand-full-name }
 
@@ -964,16 +965,8 @@ autofill-payment-methods-checkbox-submessage = 包括信用卡和借记卡
     .accesskey = I
 autofill-saved-payment-methods-button = 保存的付款方式
     .accesskey = v
-autofill-reauth-checkbox =
-    { PLATFORM() ->
-        [macos] 需要进行 macOS 身份验证以填写和编辑付款方式。
-        [windows] 需要进行 Windows 身份验证以填写和编辑付款方式。
-        [linux] 需要进行 Linux 身份验证以填写和编辑付款方式。
-       *[other] 需要进行身份验证以填写和编辑付款方式。
-    }
-    .accesskey = o
 # This operation requires the user to authenticate with the operating system (device sign-in)
-autofill-reauth-payment-methods-checkbox = 要填写和管理付款方式，需登录设备验证身份。
+autofill-reauth-payment-methods-checkbox = 要填写和管理付款方式，需验证设备登录信息。
     .accesskey = o
 
 ## Privacy Section - History
@@ -1301,6 +1294,14 @@ privacy-segmentation-radio-off =
     .label = 使用 { -brand-product-name } 推荐
 privacy-segmentation-radio-on =
     .label = 显示详细信息
+
+## Privacy Section - Website Advertising Preferences
+
+website-advertising-header = 网站广告首选项
+website-advertising-private-attribution =
+    .label = 允许网站进行隐私保护下的广告监测
+    .accesskey = a
+website-advertising-private-attribution-description = 此选项可帮助网站了解其广告表现，而无需收集关于您的数据。
 
 ## Privacy Section - Security
 ##

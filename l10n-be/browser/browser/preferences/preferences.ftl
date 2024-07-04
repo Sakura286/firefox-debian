@@ -57,6 +57,7 @@ category-experimental =
 pane-experimental-subtitle = Працягвайце з асцярожнасцю
 pane-experimental-search-results-header = Эксперыменты { -brand-short-name }: працягвайце з асцярожнасцю
 pane-experimental-description2 = Змена пашыраных налад канфігурацыі можа паўплываць на прадукцыйнасць і бяспеку { -brand-short-name }.
+pane-experimental-description3 = Паспрабуйце нашы эксперыментальныя функцыі! Яны знаходзяцца ў стадыі распрацоўкі і развіцця, што можа паўплываць на працу { -brand-short-name }.
 pane-experimental-reset =
     .label = Аднавіць прадвызначаныя
     .accesskey = А
@@ -976,14 +977,6 @@ autofill-payment-methods-checkbox-submessage = Уключаючы крэдытн
     .accesskey = д
 autofill-saved-payment-methods-button = Захаваныя спосабы аплаты
     .accesskey = с
-autofill-reauth-checkbox =
-    { PLATFORM() ->
-        [macos] Патрабаваць аўтэнтыфікацыю ў macOS для запаўнення і змянення спосабаў аплаты.
-        [windows] Патрабаваць аўтэнтыфікацыю Windows Linux для запаўнення і змянення спосабаў аплаты.
-        [linux] Патрабаваць аўтэнтыфікацыю ў Linux для запаўнення і змянення спосабаў аплаты.
-       *[other] Патрабаваць аўтэнтыфікацыю для запаўнення і змянення спосабаў аплаты.
-    }
-    .accesskey = ў
 # This operation requires the user to authenticate with the operating system (device sign-in)
 autofill-reauth-payment-methods-checkbox = Патрабаваць уваход на прыладзе для запаўнення спосабаў аплаты і кіравання імі
     .accesskey = ў
@@ -1313,6 +1306,14 @@ privacy-segmentation-radio-off =
     .label = Выкарыстоўваць рэкамендацыі { -brand-product-name }
 privacy-segmentation-radio-on =
     .label = Паказваць падрабязную інфармацыю
+
+## Privacy Section - Website Advertising Preferences
+
+website-advertising-header = Налады рэкламы для сайтаў
+website-advertising-private-attribution =
+    .label = Дазволіць вэб-сайтам выконваць вымярэнне рэкламы з захаваннем прыватнасці
+    .accesskey = р
+website-advertising-private-attribution-description = Гэта дапамагае сайтам зразумець, наколькі эфектыўная іх рэклама, не збіраючы дадзеных пра вас.
 
 ## Privacy Section - Security
 ##

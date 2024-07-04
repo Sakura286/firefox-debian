@@ -296,10 +296,59 @@ newtab-wallpaper-dark-panda = Cerwjeny panda w lěsu schowany
 newtab-wallpaper-dark-sky = Měsćańska krajina z nocnym njebjom
 newtab-wallpaper-dark-mountain = Górinowa krajina
 newtab-wallpaper-dark-city = Wioletna měsćańska krajina
+
+## Solid Colors
+
+newtab-wallpaper-category-title-colors = Jadnotne barwy
+newtab-wallpaper-blue = Módry
+newtab-wallpaper-light-blue = Swětłomódry
+newtab-wallpaper-light-purple = Swětłowioletny
+newtab-wallpaper-light-green = Swětłozeleny
+newtab-wallpaper-green = Zeleny
+newtab-wallpaper-beige = Beige
+newtab-wallpaper-yellow = Žołty
+newtab-wallpaper-orange = Oranžowy
+newtab-wallpaper-pink = Pink
+newtab-wallpaper-light-pink = Swětłopink
+newtab-wallpaper-red = Cerwjeny
+newtab-wallpaper-dark-blue = Śamnomódry
+newtab-wallpaper-dark-purple = Śamnowioletny
+newtab-wallpaper-dark-green = Śamnozeleny
+newtab-wallpaper-brown = Bruny
+
+## Abstract
+
+newtab-wallpaper-category-title-abstract = Abstraktne
+newtab-wallpaper-abstract-green = Zelene formy
+newtab-wallpaper-abstract-blue = Módre formy
+newtab-wallpaper-abstract-purple = Wioletne formy
+newtab-wallpaper-abstract-orange = Oranžowe formy
+newtab-wallpaper-gradient-orange = Woběžk oranžowy a pink
+newtab-wallpaper-abstract-blue-purple = Módre a wioletne formy
+
+## Photographs
+
+newtab-wallpaper-category-title-photographs = Fota
+newtab-wallpaper-beach-at-sunrise = Pśibrjog pśi zejźenju słyńca
+newtab-wallpaper-beach-at-sunset = Pśibrjog pśi schowanju słyńca
+newtab-wallpaper-storm-sky = Wichorowe njebjo
+newtab-wallpaper-sky-with-pink-clouds = Njebjo z rožowymi mrokami
+newtab-wallpaper-red-panda-yawns-in-a-tree = Cerwjeny panda w bomje zewa
+newtab-wallpaper-white-mountains = Běłe góry
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
 newtab-wallpaper-attribution = Foto wót <a data-l10n-name="name-link">{ $author_string }</a> na <a data-l10n-name="webpage-link">{ $webpage_string }</a>
+newtab-wallpaper-feature-highlight-header = Wopytajśo chrapku barwy
+newtab-wallpaper-feature-highlight-content = Dajśo swójomu rejtarikoju fryšne wuglědanje ze slězynowymi wobrazami.
+newtab-wallpaper-feature-highlight-button = Som zrozměł
+# Tooltip for dismiss button
+feature-highlight-dismiss-button =
+    .title = Zachyśiś
+    .aria-label = Wóskokujuce wokno zacyniś
+feature-highlight-wallpaper =
+    .title = { -newtab-wallpaper-feature-highlight-header }
+    .aria-label = { -newtab-wallpaper-feature-highlight-content }
 
 ## New Tab Weather
 

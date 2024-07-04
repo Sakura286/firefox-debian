@@ -57,6 +57,7 @@ category-experimental =
 pane-experimental-subtitle = Gå varsamt til verks
 pane-experimental-search-results-header = { -brand-short-name }-eksperiment: Fortset med varsemd
 pane-experimental-description2 = Endrar du avanserte konfigurasjonsinnstillingar kan det påverke yting eller sikkerheit i { -brand-short-name }.
+pane-experimental-description3 = Prøv dei eksperimentelle funksjonane våre! Dei er framleis under utvikling og vert kontinuerleg forbetra, noko som kan påverke korleis { -brand-short-name } fungerer.
 pane-experimental-reset =
     .label = Gjenopprett standard
     .accesskey = G
@@ -972,14 +973,6 @@ autofill-payment-methods-checkbox-submessage = Inkluderer kreditt- og debetkort
     .accesskey = I
 autofill-saved-payment-methods-button = Lagra betaslingsmetodar
     .accesskey = a
-autofill-reauth-checkbox =
-    { PLATFORM() ->
-        [macos] Krev macOS-autentisering for å fylle ut og redigere betalingsmåtar.
-        [windows] Krev Windows-autentisering for å fylle ut og redigere betalingsmåtar.
-        [linux] Krev Linux-autentisering for å fylle ut og redigere betalingsmåtar.
-       *[other] Krev autentisering for å fylle ut og redigere betalingsmåtar.
-    }
-    .accesskey = a
 # This operation requires the user to authenticate with the operating system (device sign-in)
 autofill-reauth-payment-methods-checkbox = Krev einingsinnlogging for å fylle ut og behandle betalingsmåtar
     .accesskey = o
@@ -1309,6 +1302,14 @@ privacy-segmentation-radio-off =
     .label = Bruk { -brand-product-name }-tilrådingar
 privacy-segmentation-radio-on =
     .label = Vis detaljert informasjon
+
+## Privacy Section - Website Advertising Preferences
+
+website-advertising-header = Annonseinnstillingar for nettstad
+website-advertising-private-attribution =
+    .label = Tillat nettsteadar å utføre personvernbevarande annonsemåling
+    .accesskey = a
+website-advertising-private-attribution-description = Dette hjelper nettstadar med å forstå korleis annonsane deira fungerer utan å samle inn data om deg.
 
 ## Privacy Section - Security
 ##

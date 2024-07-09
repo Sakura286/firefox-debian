@@ -271,6 +271,9 @@ newtab-custom-recent-subtitle = 최근 사이트 및 콘텐츠 모음
 newtab-custom-recent-toggle =
     .label = 최근 활동
     .description = 최근 사이트 및 콘텐츠 모음
+newtab-custom-weather-toggle =
+    .label = 날씨
+    .description = 오늘의 일기예보를 한눈에 보기
 newtab-custom-close-button = 닫기
 newtab-custom-settings = 더 많은 설정 관리
 
@@ -290,7 +293,85 @@ newtab-wallpaper-dark-panda = 숲속에 숨어있는 레서판다
 newtab-wallpaper-dark-sky = 밤하늘이 있는 도시 풍경
 newtab-wallpaper-dark-mountain = 산 풍경
 newtab-wallpaper-dark-city = 보라색 도시 풍경
+
+## Solid Colors
+
+newtab-wallpaper-category-title-colors = 단색
+newtab-wallpaper-blue = 파란색
+newtab-wallpaper-light-blue = 하늘색
+newtab-wallpaper-light-purple = 연보라색
+newtab-wallpaper-light-green = 연두색
+newtab-wallpaper-green = 녹색
+newtab-wallpaper-beige = 베이지색
+newtab-wallpaper-yellow = 노란색
+newtab-wallpaper-orange = 주황색
+newtab-wallpaper-pink = 분홍색
+newtab-wallpaper-light-pink = 연분홍색
+newtab-wallpaper-red = 빨간색
+newtab-wallpaper-dark-blue = 진청색
+newtab-wallpaper-dark-purple = 진보라
+newtab-wallpaper-dark-green = 진녹색
+newtab-wallpaper-brown = 갈색
+
+## Abstract
+
+newtab-wallpaper-category-title-abstract = 추상
+newtab-wallpaper-abstract-green = 녹색 모양
+newtab-wallpaper-abstract-blue = 파란색 모양
+newtab-wallpaper-abstract-purple = 보라색 모양
+newtab-wallpaper-abstract-orange = 주황색 모양
+newtab-wallpaper-gradient-orange = 주황색과 분홍색 그라데이션
+newtab-wallpaper-abstract-blue-purple = 파란색과 보라색 모양
+
+## Photographs
+
+newtab-wallpaper-category-title-photographs = 사진
+newtab-wallpaper-beach-at-sunrise = 일출의 해변
+newtab-wallpaper-beach-at-sunset = 석양의 해변
+newtab-wallpaper-storm-sky = 폭풍우 하늘
+newtab-wallpaper-sky-with-pink-clouds = 분홍색 구름의 하늘
+newtab-wallpaper-red-panda-yawns-in-a-tree = 나무 위에서 하품하는 레서판다
+newtab-wallpaper-white-mountains = 하얀 산
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
 newtab-wallpaper-attribution = <a data-l10n-name="webpage-link">{ $webpage_string }</a>에 있는 <a data-l10n-name="name-link">{ $author_string }</a>의 사진
+newtab-wallpaper-feature-highlight-header = 다채로운 색상 사용해보기
+newtab-wallpaper-feature-highlight-content = 배경화면으로 새 탭을 산뜻하게 꾸며보세요.
+newtab-wallpaper-feature-highlight-button = 확인
+# Tooltip for dismiss button
+feature-highlight-dismiss-button =
+    .title = 닫기
+    .aria-label = 팝업 닫기
+feature-highlight-wallpaper =
+    .title = { -newtab-wallpaper-feature-highlight-header }
+    .aria-label = { -newtab-wallpaper-feature-highlight-content }
+
+## New Tab Weather
+
+# Variables:
+#   $provider (string) - Service provider for weather data
+newtab-weather-see-forecast =
+    .title = { $provider }의 일기예보 보기
+# Variables:
+#   $provider (string) - Service provider for weather data
+newtab-weather-sponsored = { $provider } ∙ 스폰서
+newtab-weather-menu-change-location = 위치 변경
+newtab-weather-change-location-search-input = 위치 검색
+newtab-weather-menu-weather-display = 날씨 표시
+# Display options are:
+# - Simple: Displays a current weather condition icon and the current temperature
+# - Detailed: Include simple information plus a short text summary: e.g. "Mostly cloudy"
+newtab-weather-menu-weather-display-option-simple = 단순
+newtab-weather-menu-change-weather-display-simple = 단순 보기로 전환
+newtab-weather-menu-weather-display-option-detailed = 상세
+newtab-weather-menu-change-weather-display-detailed = 상세 보기로 전환
+newtab-weather-menu-temperature-units = 온도 단위
+newtab-weather-menu-temperature-option-fahrenheit = 화씨
+newtab-weather-menu-temperature-option-celsius = 섭씨
+newtab-weather-menu-change-temperature-units-fahrenheit = 화씨로 전환
+newtab-weather-menu-change-temperature-units-celsius = 섭씨로 전환
+newtab-weather-menu-hide-weather = 새 탭에서 날씨 숨기기
+newtab-weather-menu-learn-more = 더 알아보기
+# This message is shown if user is working offline
+newtab-weather-error-not-available = 지금은 날씨 데이터를 사용할 수 없습니다.

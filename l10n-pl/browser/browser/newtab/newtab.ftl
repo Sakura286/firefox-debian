@@ -262,9 +262,6 @@ newtab-custom-row-selector =
 newtab-custom-sponsored-sites = Sponsorowane skróty
 newtab-custom-pocket-title = Polecane przez { -pocket-brand-name }
 newtab-custom-pocket-subtitle = Wyjątkowe rzeczy wybrane przez { -pocket-brand-name }, część rodziny { -brand-product-name(case: "gen") }.
-newtab-custom-pocket-toggle =
-    .label = Polecane przez { -pocket-brand-name }
-    .description = Wyjątkowe rzeczy wybrane przez { -pocket-brand-name }, część rodziny { -brand-product-name(case: "gen") }.
 newtab-custom-stories-toggle =
     .label = Polecane artykuły
     .description = Wyjątkowe rzeczy wybrane przez rodzinę { -brand-product-name(case: "gen") }
@@ -275,5 +272,58 @@ newtab-custom-recent-subtitle = Wybierane z ostatnio odwiedzanych stron i tre�
 newtab-custom-recent-toggle =
     .label = Ostatnia aktywność
     .description = Wybierane z ostatnio odwiedzanych stron i treści.
+newtab-custom-weather-toggle =
+    .label = Pogoda
+    .description = Dzisiejsza prognoza w skrócie
 newtab-custom-close-button = Zamknij
 newtab-custom-settings = Więcej ustawień
+
+## New Tab Wallpapers
+
+newtab-wallpaper-title = Tapety
+newtab-wallpaper-reset = Przywróć domyślne
+newtab-wallpaper-light-red-panda = Pandka ruda
+newtab-wallpaper-light-mountain = Biała góra
+newtab-wallpaper-light-sky = Niebo z fioletowymi i różowymi chmurami
+newtab-wallpaper-light-color = Niebieskie, różowe i żółte kształty
+newtab-wallpaper-light-landscape = Górski pejzaż z niebieską mgłą
+newtab-wallpaper-light-beach = Plaża z palmą
+newtab-wallpaper-dark-aurora = Zorza polarna
+newtab-wallpaper-dark-color = Czerwone i niebieskie kształty
+newtab-wallpaper-dark-panda = Pandka ruda schowana w lesie
+newtab-wallpaper-dark-sky = Miejski pejzaż z nocnym niebem
+newtab-wallpaper-dark-mountain = Górski pejzaż
+newtab-wallpaper-dark-city = Fioletowy miejski pejzaż
+# Variables
+#   $author_string (String) - The name of the creator of the photo.
+#   $webpage_string (String) - The name of the webpage where the photo is located.
+newtab-wallpaper-attribution = Zdjęcie: <a data-l10n-name="name-link">{ $author_string }</a> z witryny <a data-l10n-name="webpage-link">{ $webpage_string }</a>
+
+## New Tab Weather
+
+# Variables:
+#   $provider (string) - Service provider for weather data
+newtab-weather-see-forecast =
+    .title = Zobacz prognozę na witrynie { $provider }
+# Variables:
+#   $provider (string) - Service provider for weather data
+newtab-weather-sponsored = { $provider } ∙ Sponsorowane
+newtab-weather-menu-change-location = Zmień położenie
+newtab-weather-change-location-search-input = Wyszukaj położenie
+newtab-weather-menu-weather-display = Wyświetlanie pogody
+# Display options are:
+# - Simple: Displays a current weather condition icon and the current temperature
+# - Detailed: Include simple information plus a short text summary: e.g. "Mostly cloudy"
+newtab-weather-menu-weather-display-option-simple = Proste
+newtab-weather-menu-change-weather-display-simple = Przełącz na prosty widok
+newtab-weather-menu-weather-display-option-detailed = Szczegółowe
+newtab-weather-menu-change-weather-display-detailed = Przełącz na szczegółowy widok
+newtab-weather-menu-temperature-units = Jednostka temperatury
+newtab-weather-menu-temperature-option-fahrenheit = Stopnie Fahrenheita
+newtab-weather-menu-temperature-option-celsius = Stopnie Celsjusza
+newtab-weather-menu-change-temperature-units-fahrenheit = Przełącz na stopnie Fahrenheita
+newtab-weather-menu-change-temperature-units-celsius = Przełącz na stopnie Celsjusza
+newtab-weather-menu-hide-weather = Ukryj pogodę na stronie nowej karty
+newtab-weather-menu-learn-more = Więcej informacji
+# This message is shown if user is working offline
+newtab-weather-error-not-available = Informacje o pogodzie nie są w tej chwili dostępne.

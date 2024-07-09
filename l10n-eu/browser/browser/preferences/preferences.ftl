@@ -32,6 +32,8 @@ search-input-box2 =
     .style = width: 15.4em
     .placeholder = Bilatu ezarpenetan
 managed-notice = Nabigatzailea zure erakundeak kudeatzen du.
+managed-notice-info-icon =
+    .alt = Informazioa
 category-list =
     .aria-label = Kategoriak
 pane-general-title = Orokorra
@@ -203,6 +205,9 @@ containers-remove-alert-msg =
     }
 containers-remove-ok-button = Kendu edukiontzia
 containers-remove-cancel-button = Ez kendu edukiontzia
+settings-tabs-show-image-in-preview =
+    .label = Erakutsi aurrebista-irudia sagua fitxaren gainetik pasatzean
+    .accessKey = b
 
 ## General Section - Language & Appearance
 

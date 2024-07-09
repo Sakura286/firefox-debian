@@ -268,6 +268,9 @@ newtab-custom-recent-subtitle = Un selection de sitos e contento recente
 newtab-custom-recent-toggle =
     .label = Activitate recente
     .description = Un selection de sitos e contento recente
+newtab-custom-weather-toggle =
+    .label = Meteo
+    .description = Prevision hodierne a un colpo de oculos
 newtab-custom-close-button = Clauder
 newtab-custom-settings = Gerer altere parametros
 
@@ -287,7 +290,80 @@ newtab-wallpaper-dark-panda = Panda rubie celate in bosco
 newtab-wallpaper-dark-sky = Paisage urban con un celo nocturne
 newtab-wallpaper-dark-mountain = Paisage montan
 newtab-wallpaper-dark-city = Paisage urban purpuree
+
+## Solid Colors
+
+newtab-wallpaper-category-title-colors = Colores unite
+newtab-wallpaper-blue = Blau
+newtab-wallpaper-light-blue = Blau clar
+newtab-wallpaper-light-purple = Violette clar
+newtab-wallpaper-light-green = Verde clar
+newtab-wallpaper-green = Verde
+newtab-wallpaper-beige = Beige
+newtab-wallpaper-yellow = Jalne
+newtab-wallpaper-orange = Orange
+newtab-wallpaper-pink = Rosate
+newtab-wallpaper-light-pink = Rosate clar
+newtab-wallpaper-red = Rubie
+newtab-wallpaper-dark-blue = Blau obscur
+newtab-wallpaper-dark-purple = Violette obscur
+newtab-wallpaper-dark-green = Verde obscur
+newtab-wallpaper-brown = Brun
+
+## Abstract
+
+newtab-wallpaper-category-title-abstract = Abstracte
+newtab-wallpaper-abstract-green = Formas verde
+newtab-wallpaper-abstract-blue = Formas blau
+newtab-wallpaper-abstract-purple = Formas violette
+newtab-wallpaper-abstract-orange = Formas orange
+newtab-wallpaper-gradient-orange = Gradiente orange e rosate
+newtab-wallpaper-abstract-blue-purple = Formas blau e violette
+
+## Photographs
+
+newtab-wallpaper-category-title-photographs = Photos
+newtab-wallpaper-beach-at-sunrise = Plagia al levar del sol
+newtab-wallpaper-beach-at-sunset = Plagia al poner del sol
+newtab-wallpaper-storm-sky = Celo tempestuose
+newtab-wallpaper-sky-with-pink-clouds = Celo con nubes rosate
+newtab-wallpaper-red-panda-yawns-in-a-tree = Un panda rubie que balla sur un arbore
+newtab-wallpaper-white-mountains = Montanias blanc
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
 newtab-wallpaper-attribution = Photo per <a data-l10n-name="name-link">{ $author_string }</a> sur <a data-l10n-name="webpage-link">{ $webpage_string }</a>
+newtab-wallpaper-feature-highlight-header = Prova un tocco de color
+newtab-wallpaper-feature-highlight-button = OK
+feature-highlight-wallpaper =
+    .title = { -newtab-wallpaper-feature-highlight-header }
+    .aria-label = { -newtab-wallpaper-feature-highlight-content }
+
+## New Tab Weather
+
+# Variables:
+#   $provider (string) - Service provider for weather data
+newtab-weather-see-forecast =
+    .title = Vider prevision in { $provider }
+# Variables:
+#   $provider (string) - Service provider for weather data
+newtab-weather-sponsored = { $provider } ∙ Sponsorisate
+newtab-weather-menu-change-location = Cambiar loco
+newtab-weather-change-location-search-input = Cercar loco
+newtab-weather-menu-weather-display = Visualisation meteo
+# Display options are:
+# - Simple: Displays a current weather condition icon and the current temperature
+# - Detailed: Include simple information plus a short text summary: e.g. "Mostly cloudy"
+newtab-weather-menu-weather-display-option-simple = Simple
+newtab-weather-menu-change-weather-display-simple = Passar al vista simple
+newtab-weather-menu-weather-display-option-detailed = Detaliate
+newtab-weather-menu-change-weather-display-detailed = Passar al vista detaliate
+newtab-weather-menu-temperature-units = Unitates de temperatura
+newtab-weather-menu-temperature-option-fahrenheit = Fahrenheit
+newtab-weather-menu-temperature-option-celsius = Celsius
+newtab-weather-menu-change-temperature-units-fahrenheit = Passar a Fahrenheit
+newtab-weather-menu-change-temperature-units-celsius = Passar a Celsius
+newtab-weather-menu-hide-weather = Celar meteo sur Nove scheda
+newtab-weather-menu-learn-more = Pro saper plus
+# This message is shown if user is working offline
+newtab-weather-error-not-available = Datos meteo non es disponibile al momento.

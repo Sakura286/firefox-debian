@@ -1,3 +1,15 @@
+firefox-esr (115.13.0esr-1~deb12u1) bookworm-security; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2024-30, also known as:
+    CVE-2024-6600, CVE-2024-6601, CVE-2024-6602, CVE-2024-6603,
+    CVE-2024-6604.
+
+  * debian/repack.py, debian/upstream.mk: Handle the upstream l10n migration
+    to github.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 10 Jul 2024 05:11:05 +0900
+
 firefox-esr (115.12.0esr-1~deb12u1) bookworm-security; urgency=medium
 
   * New upstream release.

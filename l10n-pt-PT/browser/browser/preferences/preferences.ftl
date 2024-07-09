@@ -57,6 +57,7 @@ category-experimental =
 pane-experimental-subtitle = Avançar com cuidado
 pane-experimental-search-results-header = Experiências { -brand-short-name }: Prosseguir com cuidado
 pane-experimental-description2 = Alterar definições de configuração avançadas pode interferir com o desempenho ou segurança do { -brand-short-name }.
+pane-experimental-description3 = Experimente as nossas funcionalidades em fase experimental! Estão ainda em desenvolvimento e a evoluir, o que pode influenciar o funcionamento do { -brand-short-name }.
 pane-experimental-reset =
     .label = Repor predefinições
     .accesskey = R
@@ -972,14 +973,6 @@ autofill-payment-methods-checkbox-submessage = Inclui os cartões de débito e c
     .accesskey = I
 autofill-saved-payment-methods-button = Métodos de pagamento guardados
     .accesskey = t
-autofill-reauth-checkbox =
-    { PLATFORM() ->
-        [macos] Requer a autenticação do macOS para preencher e editar os métodos de pagamento.
-        [windows] Requer a autenticação do Windows para preencher e editar os métodos de pagamento.
-        [linux] Requer a autenticação do Linux para preencher e editar os métodos de pagamento.
-       *[other] Requer a autenticação para preencher e editar os métodos de pagamento.
-    }
-    .accesskey = o
 # This operation requires the user to authenticate with the operating system (device sign-in)
 autofill-reauth-payment-methods-checkbox = Requerer o início de sessão no dispositivo para preencher e gerir métodos de pagamento
     .accesskey = o
@@ -1309,6 +1302,14 @@ privacy-segmentation-radio-off =
     .label = Usar as recomendações do { -brand-product-name }
 privacy-segmentation-radio-on =
     .label = Mostrar informações detalhadas
+
+## Privacy Section - Website Advertising Preferences
+
+website-advertising-header = Preferências de publicidade de sites
+website-advertising-private-attribution =
+    .label = Permitir que os sites façam medições de anúncios preservando a privacidade
+    .accesskey = p
+website-advertising-private-attribution-description = Isto ajuda os sites a compreender o desempenho dos seus anúncios sem recolher dados sobre si.
 
 ## Privacy Section - Security
 ##

@@ -57,6 +57,7 @@ category-experimental =
 pane-experimental-subtitle = Абайлап жалғастырыңыз
 pane-experimental-search-results-header = { -brand-short-name } тәжірибелері: Абайлап жалғастырыңыз
 pane-experimental-description2 = Кеңейтілген баптауларды өзгерту { -brand-short-name } өнімділік немесе қауіпсіздігіне әсерін тигізуі мүмкін.
+pane-experimental-description3 = Эксперименттік мүмкіндіктерімізді қолданып көріңіз! Олар өңделуде және даму үстінде, бұл { -brand-short-name } жұмысына әсер етуі мүмкін.
 pane-experimental-reset =
     .label = Бастапқы мәндерін қайтару
     .accesskey = р
@@ -972,14 +973,6 @@ autofill-payment-methods-checkbox-submessage = Несиелік және деб�
     .accesskey = и
 autofill-saved-payment-methods-button = Сақталған төлем әдістері
     .accesskey = т
-autofill-reauth-checkbox =
-    { PLATFORM() ->
-        [macos] Төлем әдістерін толтыру және түзету үшін macOS аутентификациясын талап ету.
-        [windows] Төлем әдістерін толтыру және түзету үшін Windows аутентификациясын талап ету.
-        [linux] Төлем әдістерін толтыру және түзету үшін Linux аутентификациясын талап ету.
-       *[other] Төлем әдістерін толтыру және түзету үшін аутентификацияны талап ету.
-    }
-    .accesskey = о
 # This operation requires the user to authenticate with the operating system (device sign-in)
 autofill-reauth-payment-methods-checkbox = Төлем әдістерін толтыру және басқару үшін құрылғыға кіруді талап ету
     .accesskey = д
@@ -1309,6 +1302,14 @@ privacy-segmentation-radio-off =
     .label = { -brand-product-name } ұсыныстарын қолдану
 privacy-segmentation-radio-on =
     .label = Толық ақпаратты көрсету
+
+## Privacy Section - Website Advertising Preferences
+
+website-advertising-header = Веб-сайтты жарнамалау баптаулары
+website-advertising-private-attribution =
+    .label = Веб-сайттарға жекелікті сақтап, жарнаманы өлшеуге рұқсат беру
+    .accesskey = а
+website-advertising-private-attribution-description = Бұл сайттарға сіз туралы деректерді жинамай-ақ жарнамаларының қалай орындалатынын түсінуге көмектеседі.
 
 ## Privacy Section - Security
 ##

@@ -57,6 +57,7 @@ category-experimental =
 pane-experimental-subtitle = ਧਿਆਨ ਨਾਲ ਅੱਗੇ ਵਧੋ
 pane-experimental-search-results-header = { -brand-short-name } ਤਜਰਬਾ: ਧਿਆਨ ਨਾਲ ਜਾਰੀ ਰੱਖੋ
 pane-experimental-description2 = ਤਕਨੀਕੀ ਸੈਟਿੰਗਾਂ ਬਦਲਣ ਨਾਲ { -brand-short-name } ਦੀ ਕਾਰਗੁਜ਼ਾਰੀ ਜਾਂ ਸੁਰੱਖਿਆ ਪ੍ਰਭਾਵਿਤ ਹੋ ਸਕਦੀ ਹੈ।
+pane-experimental-description3 = ਸਾਡੇ ਤਜਰਬੇ ਅਧੀਨ ਫ਼ੀਚਰਾਂ ਨੂੰ ਅਜ਼ਮਾ ਕੇ ਵੇਖੋ! ਇਹ ਵਿਕਾਸ ਅਧੀਨ ਹਨ ਅਤੇ ਸੁਧਾਰੇ ਜਾ ਰਹੇ ਹਨ, ਜੋ ਕਿ { -brand-short-name } ਦੇ ਕੰਮ ਕਰਨ ਉੱਤੇ ਅਸਰ ਪਾ ਸਕਦੇ ਹਨ।
 pane-experimental-reset =
     .label = ਮੂਲ ਨੂੰ ਬਹਾਲ ਕਰੋ
     .accesskey = R
@@ -972,14 +973,6 @@ autofill-payment-methods-checkbox-submessage = ਕਰੈਡਿਟ ਅਤੇ ਡ�
     .accesskey = I
 autofill-saved-payment-methods-button = ਸੰਭਾਲੇ ਹੋਏ ਭੁਗਤਾਨ ਦੇ ਢੰਗ
     .accesskey = v
-autofill-reauth-checkbox =
-    { PLATFORM() ->
-        [macos] ਭੁਗਤਾਨ ਦੇ ਢੰਗ ਭਰਨ ਅਤੇ ਸੰਭਾਲਣ ਲਈ macOS ਪਰਮਾਣਕਿਤਾ ਚਾਹੀਦੀ ਹੈ।
-        [windows] ਭੁਗਤਾਨ ਦੇ ਢੰਗ ਭਰਨ ਅਤੇ ਸੰਭਾਲਣ ਲਈ Windows ਪਰਮਾਣਕਿਤਾ ਚਾਹੀਦੀ ਹੈ।
-        [linux] ਭੁਗਤਾਨ ਦੇ ਢੰਗ ਭਰਨ ਅਤੇ ਸੰਭਾਲਣ ਲਈ ਲੀਨਸ ਪਰਮਾਣਕਿਤਾ ਚਾਹੀਦੀ ਹੈ।
-       *[other] ਭੁਗਤਾਨ ਦੇ ਢੰਗ ਭਰਨ ਅਤੇ ਸੰਭਾਲਣ ਲਈ ਪਰਮਾਣਕਿਤਾ ਚਾਹੀਦੀ ਹੈ।
-    }
-    .accesskey = o
 # This operation requires the user to authenticate with the operating system (device sign-in)
 autofill-reauth-payment-methods-checkbox = ਭੁਗਤਾਨ ਦੇ ਢੰਗਾਂ ਨੂੰ ਭਰਨ ਅਤੇ ਇੰਤਜ਼ਾਮ ਕਰਨ ਲਈ ਡਿਵਾਈਸ ਲਾਗਇਨ ਚਾਹੀਦਾ ਹੈ
     .accesskey = o
@@ -1314,6 +1307,14 @@ privacy-segmentation-radio-off =
     .label = { -brand-product-name } ਸਿਫ਼ਾਰਸ਼ਾਂ ਨੂੰ ਵਰਤੋਂ
 privacy-segmentation-radio-on =
     .label = ਵੇਰਵੇ ਸਮੇਤ ਜਾਣਕਾਰੀ ਵੇਖਾਓ
+
+## Privacy Section - Website Advertising Preferences
+
+website-advertising-header = ਵੈੱਬਸਾਈਟ ਇਸ਼ਤਿਹਾਰਬਾਜ਼ੀ ਪਸੰਦਾਂ
+website-advertising-private-attribution =
+    .label = ਵੈੱਬਸਾਈਟਾਂ ਨੂੰ ਪਰਦੇਦਾਰੀ-ਸੁਰੱਖਿਆ ਇਸ਼ਤਿਹਾਰ ਕਦਮ ਚੁੱਕਣ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ
+    .accesskey = a
+website-advertising-private-attribution-description = ਇਹ ਸਾਈਟਾਂ ਨੂੰ ਤੁਹਾਡਾ ਡਾਟਾ ਇਕੱਤਰ ਕੀਤੇ ਬਗ਼ੈਰ ਉਹਨਾਂ ਦੇ ਇਸ਼ਤਿਹਾਰਾਂ ਦੀ ਕਾਰਗੁਜ਼ਾਰੀ ਬਾਰੇ ਸਮਝਣ ਦੀ ਮਦਦ ਕਰਦਾ ਹੈ।
 
 ## Privacy Section - Security
 ##

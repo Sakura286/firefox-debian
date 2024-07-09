@@ -57,6 +57,7 @@ category-experimental =
 pane-experimental-subtitle = Используйте с осторожностью
 pane-experimental-search-results-header = Эксперименты { -brand-short-name }: Используйте с осторожностью
 pane-experimental-description2 = Изменение расширенных настроек может затронуть производительность или безопасность { -brand-short-name }.
+pane-experimental-description3 = Попробуйте наши экспериментальные возможности! Они находятся в разработке и развитии, что может повлиять на работу { -brand-short-name }.
 pane-experimental-reset =
     .label = Восстановить значения по умолчанию
     .accesskey = с
@@ -976,14 +977,6 @@ autofill-payment-methods-checkbox-submessage = Включая кредитные
     .accesskey = ш
 autofill-saved-payment-methods-button = Сохраненные способы оплаты
     .accesskey = м
-autofill-reauth-checkbox =
-    { PLATFORM() ->
-        [macos] Требовать аутентификацию macOS для заполнения и изменения способов оплаты.
-        [windows] Требовать аутентификацию Windows для заполнения и изменения способов оплаты.
-        [linux] Требовать аутентификацию Linux для заполнения и изменения способов оплаты.
-       *[other] Требовать аутентификацию для заполнения и изменения способов оплаты.
-    }
-    .accesskey = щ
 # This operation requires the user to authenticate with the operating system (device sign-in)
 autofill-reauth-payment-methods-checkbox = Требовать вход на устройстве для заполнения и управления способами оплаты
     .accesskey = щ
@@ -1313,6 +1306,14 @@ privacy-segmentation-radio-off =
     .label = Использовать советы { -brand-product-name }
 privacy-segmentation-radio-on =
     .label = Показать подробные сведения
+
+## Privacy Section - Website Advertising Preferences
+
+website-advertising-header = Настройки рекламы для веб-сайтов
+website-advertising-private-attribution =
+    .label = Разрешить веб-сайтам проводить измерение рекламы с сохранением приватности
+    .accesskey = ф
+website-advertising-private-attribution-description = Это помогает сайтам понять, как работает их реклама, без сбора данных о вас.
 
 ## Privacy Section - Security
 ##

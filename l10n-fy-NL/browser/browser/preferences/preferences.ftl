@@ -57,6 +57,7 @@ category-experimental =
 pane-experimental-subtitle = Gean foarsichtich troch
 pane-experimental-search-results-header = { -brand-short-name }-eksperiminten: foarsichtichheid advisearre
 pane-experimental-description2 = It wizigjen fan avansearre konfiguraasjeynstellingen kin de prestaasjes of feilichheid fan { -brand-short-name } beynfloedzje.
+pane-experimental-description3 = Probearje ús eksperimintele funksjes! Se binne yn ûntwikkeling en wurde hieltyd better, wat ynfloed hawwe kin op de manier werop { -brand-short-name } wurket.
 pane-experimental-reset =
     .label = Standertwearden opnij ynstelle
     .accesskey = y
@@ -972,14 +973,6 @@ autofill-payment-methods-checkbox-submessage = Omfettet creditcards en bankpasse
     .accesskey = a
 autofill-saved-payment-methods-button = Bewarre betellingsmetoaden
     .accesskey = l
-autofill-reauth-checkbox =
-    { PLATFORM() ->
-        [macos] macOS-autentikaasje fereaskje foar it ynfoljen en bewurkjen fan betellingsmetoaden.
-        [windows] Windows-autentikaasje fereaskje foar it ynfoljen en bewurkjen fan betellingsmetoaden.
-        [linux] Linux-autentikaasje fereaskje foar it ynfoljen en bewurkjen fan betellingsmetoaden.
-       *[other] Autentikaasje fereaskje foar it ynfoljen en bewurkjen fan betellingsmetoaden.
-    }
-    .accesskey = o
 # This operation requires the user to authenticate with the operating system (device sign-in)
 autofill-reauth-payment-methods-checkbox = Apparaatoanmelding foar ynfoljen en behearen fan betellingsmetoaden fereaskje
     .accesskey = m
@@ -1309,6 +1302,14 @@ privacy-segmentation-radio-off =
     .label = { -brand-product-name }-oanrekommandaasjes brûke
 privacy-segmentation-radio-on =
     .label = Detailynformaasje toane
+
+## Privacy Section - Website Advertising Preferences
+
+website-advertising-header = Website-advertinsjefoarkarren
+website-advertising-private-attribution =
+    .label = Websites tastean privacybeskermende advertinsjemjittingen út te fieren
+    .accesskey = a
+website-advertising-private-attribution-description = Dit helpt websites te begripen hoe’t harren advertinsjes prestearje sûnder gegevens oer jo te sammeljen.
 
 ## Privacy Section - Security
 ##

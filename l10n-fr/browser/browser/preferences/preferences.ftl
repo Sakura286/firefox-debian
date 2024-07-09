@@ -57,6 +57,7 @@ category-experimental =
 pane-experimental-subtitle = Agissez avec précaution
 pane-experimental-search-results-header = Expériences de { -brand-short-name } : gardez l’œil ouvert
 pane-experimental-description2 = Modifier les paramètres de configuration avancés peut affecter les performances et la sécurité de { -brand-short-name }.
+pane-experimental-description3 = Essayez nos fonctionnalités expérimentales ! Elles sont en cours de développement et évoluent, ce qui peut avoir un effet sur le fonctionnement de { -brand-short-name }.
 pane-experimental-reset =
     .label = Configuration par défaut
     .accesskey = d
@@ -972,14 +973,6 @@ autofill-payment-methods-checkbox-submessage = Comprend les cartes bancaires
     .accesskey = C
 autofill-saved-payment-methods-button = Moyens de paiement enregistrés
     .accesskey = M
-autofill-reauth-checkbox =
-    { PLATFORM() ->
-        [macos] Exiger l’authentification macOS pour remplir ou modifier les moyens de paiement.
-        [windows] Exiger l’authentification Windows pour remplir ou modifier les moyens de paiement.
-        [linux] Exiger l’authentification Linux pour remplir ou modifier les moyens de paiement.
-       *[other] Exiger une authentification pour remplir ou modifier les moyens de paiement.
-    }
-    .accesskey = p
 # This operation requires the user to authenticate with the operating system (device sign-in)
 autofill-reauth-payment-methods-checkbox = Exiger la connexion à l’appareil pour renseigner et gérer les moyens de paiement
     .accesskey = x
@@ -1309,6 +1302,14 @@ privacy-segmentation-radio-off =
     .label = Utiliser les recommandations de { -brand-product-name }
 privacy-segmentation-radio-on =
     .label = Afficher les informations détaillées
+
+## Privacy Section - Website Advertising Preferences
+
+website-advertising-header = Préférences publicitaires des sites web
+website-advertising-private-attribution =
+    .label = Autoriser les sites web à effectuer des mesures publicitaires en respectant la vie privée
+    .accesskey = A
+website-advertising-private-attribution-description = Cette préférence aide les sites à comprendre les performances de leurs publicités sans collecter de données à votre sujet.
 
 ## Privacy Section - Security
 ##

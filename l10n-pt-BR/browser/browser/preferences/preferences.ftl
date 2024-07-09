@@ -57,6 +57,7 @@ category-experimental =
 pane-experimental-subtitle = Prossiga com cautela
 pane-experimental-search-results-header = Experimentos no { -brand-short-name }: Prossiga com cautela
 pane-experimental-description2 = Alterar configurações avançadas pode afetar o desempenho ou segurança do { -brand-short-name }.
+pane-experimental-description3 = Experimente nossos recursos experimentais! Eles estão em desenvolvimento e em evolução, o que pode afetar o funcionamento do { -brand-short-name }.
 pane-experimental-reset =
     .label = Restaurar padrão
     .accesskey = R
@@ -270,7 +271,7 @@ choose-language-description = Escolha o idioma preferido para exibir páginas
 choose-button =
     .label = Selecionar…
     .accesskey = S
-choose-browser-language-description = Escolha o idioma usado para exibir os menus, mensagens e notificações do { -brand-short-name }
+choose-browser-language-description = Escolha o idioma usado para exibir menus, mensagens e notificações do { -brand-short-name }
 manage-browser-languages-button =
     .label = Definir alternativas…
     .accesskey = l
@@ -972,14 +973,6 @@ autofill-payment-methods-checkbox-submessage = Incluir cartões de crédito e d�
     .accesskey = I
 autofill-saved-payment-methods-button = Métodos de pagamento salvos
     .accesskey = v
-autofill-reauth-checkbox =
-    { PLATFORM() ->
-        [macos] Exigir autenticação do macOS para preencher e editar métodos de pagamento.
-        [windows] Exigir autenticação do Windows para preencher e editar métodos de pagamento.
-        [linux] Exigir autenticação do Linux para preencher e editar métodos de pagamento.
-       *[other] Exigir autenticação para preencher e editar métodos de pagamento.
-    }
-    .accesskey = x
 # This operation requires the user to authenticate with the operating system (device sign-in)
 autofill-reauth-payment-methods-checkbox = Requer autenticação do dispositivo para preencher e gerenciar métodos de pagamento
     .accesskey = o
@@ -1309,6 +1302,14 @@ privacy-segmentation-radio-off =
     .label = Usar recomendações do { -brand-product-name }
 privacy-segmentation-radio-on =
     .label = Mostrar informações detalhadas
+
+## Privacy Section - Website Advertising Preferences
+
+website-advertising-header = Preferências de publicidade em sites
+website-advertising-private-attribution =
+    .label = Permitir que sites façam medição de publicidade, respeitando a privacidade.
+    .accesskey = P
+website-advertising-private-attribution-description = Isso ajuda sites a entender o desempenho de seus anúncios sem coletar dados sobre você.
 
 ## Privacy Section - Security
 ##

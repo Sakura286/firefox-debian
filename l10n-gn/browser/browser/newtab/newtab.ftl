@@ -293,10 +293,59 @@ newtab-wallpaper-dark-panda = Pánda pytã okañýva ñañandýpe
 newtab-wallpaper-dark-sky = Táva jehecha ára pytũmby ndive
 newtab-wallpaper-dark-mountain = Yvyty jehecha
 newtab-wallpaper-dark-city = Táva jehecha pytãũva
+
+## Solid Colors
+
+newtab-wallpaper-category-title-colors = Sa’y ipeteĩva
+newtab-wallpaper-blue = Hovy
+newtab-wallpaper-light-blue = Hovy kamgy
+newtab-wallpaper-light-purple = Pytãũ kangy
+newtab-wallpaper-light-green = Hovyũ kangy
+newtab-wallpaper-green = Hovyũ
+newtab-wallpaper-beige = Morotĩngy
+newtab-wallpaper-yellow = Sa’yju
+newtab-wallpaper-orange = Naraha
+newtab-wallpaper-pink = Pytãngy
+newtab-wallpaper-light-pink = Pytãngy kangy
+newtab-wallpaper-red = Ñanduti
+newtab-wallpaper-dark-blue = Hovy pytũva
+newtab-wallpaper-dark-purple = Pytãũ pytũva
+newtab-wallpaper-dark-green = Hovyũ pytũva
+newtab-wallpaper-brown = Marrõ
+
+## Abstract
+
+newtab-wallpaper-category-title-abstract = Hecha’ỹva
+newtab-wallpaper-abstract-green = Hovyũva rehegua
+newtab-wallpaper-abstract-blue = Hovýva rehegua
+newtab-wallpaper-abstract-purple = Pytãũva rehegua
+newtab-wallpaper-abstract-orange = Ñarã rehegua
+newtab-wallpaper-gradient-orange = Oguejýva narãgui pytãngýpe
+newtab-wallpaper-abstract-blue-purple = Hovy ha pytãũva rehegua
+
+## Photographs
+
+newtab-wallpaper-category-title-photographs = Ta’ãnga
+newtab-wallpaper-beach-at-sunrise = Jejahuha ko’ẽmbotávo
+newtab-wallpaper-beach-at-sunset = Jejahuha ka’arupytũvo
+newtab-wallpaper-storm-sky = Ára vai
+newtab-wallpaper-sky-with-pink-clouds = Ára arai pytãngy ndive
+newtab-wallpaper-red-panda-yawns-in-a-tree = Pánda pytã hopehýi yvyráre
+newtab-wallpaper-white-mountains = Yvytysyry morotĩ
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
 newtab-wallpaper-attribution = Ta’ãnga <a data-l10n-name="name-link">{ $author_string }</a> <a data-l10n-name="webpage-link">{ $webpage_string }</a>-pe
+newtab-wallpaper-feature-highlight-header = Eiporukuaa sa’y sa’imi
+newtab-wallpaper-feature-highlight-content = Eme’ẽ ne rendayke pyahúpe jehecharã ipyahúva.
+newtab-wallpaper-feature-highlight-button = Aikũmby
+# Tooltip for dismiss button
+feature-highlight-dismiss-button =
+    .title = Mboyke
+    .aria-label = Emboty mba’e iñapysẽva
+feature-highlight-wallpaper =
+    .title = { -newtab-wallpaper-feature-highlight-header }
+    .aria-label = { -newtab-wallpaper-feature-highlight-content }
 
 ## New Tab Weather
 

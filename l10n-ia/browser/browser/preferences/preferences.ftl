@@ -57,6 +57,7 @@ category-experimental =
 pane-experimental-subtitle = Proceder con cautela
 pane-experimental-search-results-header = Experimentos { -brand-short-name }: continuar con attention
 pane-experimental-description2 = Cambiar parametros de configuration avantiate pote haber impacto sur le prestationes e le securitate de { -brand-short-name }.
+pane-experimental-description3 = Essaya nostre functiones experimental! Illos es in disveloppamento e in evolution, lo que pote haber impacto sur como functiona { -brand-short-name }.
 pane-experimental-reset =
     .label = Restaurar predefinitiones
     .accesskey = R
@@ -972,14 +973,6 @@ autofill-payment-methods-checkbox-submessage = Include cartas de credito e debit
     .accesskey = i
 autofill-saved-payment-methods-button = Methodos de pagamento salvate
     .accesskey = v
-autofill-reauth-checkbox =
-    { PLATFORM() ->
-        [macos] Require le authentication de macOS pro compilar e modificar le methodos de pagamento.
-        [windows] Require le authentication de Windows pro compilar e modificar le methodos de pagamento.
-        [linux] Require le authentication de Linux pro compilar e modificar le methodos de pagamento.
-       *[other] Require le authentication pro compilar e modificar le methodos de pagamento.
-    }
-    .accesskey = o
 # This operation requires the user to authenticate with the operating system (device sign-in)
 autofill-reauth-payment-methods-checkbox = Requirer accesso al apparato pro compilar e gerer methodos de pagamento
     .accesskey = o
@@ -1309,6 +1302,14 @@ privacy-segmentation-radio-off =
     .label = Usar recommendationes de { -brand-product-name }
 privacy-segmentation-radio-on =
     .label = Monstrar informationes detaliate
+
+## Privacy Section - Website Advertising Preferences
+
+website-advertising-header = Preferentias de avisos del sito
+website-advertising-private-attribution =
+    .label = Permitter al sitos web de prender mesuras preservante le confidentialitate ex annuncios publicitari
+    .accesskey = a
+website-advertising-private-attribution-description = Isto adjuta l sitos a comprender le prestationes de lor avisos publicitari sin colliger datos re te.
 
 ## Privacy Section - Security
 ##

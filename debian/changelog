@@ -1,6 +1,17 @@
+firefox (128.0.2-1) unstable; urgency=medium
+
+  * New upstream release.
+
+  * debian/extra-stuff/*:
+    - Remove plugin information from reportbug script output. NPAPI plugin
+      support was removed a while ago.
+    - Convert addonsInfo to an ES module. Closes: #1076240.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 24 Jul 2024 05:21:48 +0900
+
 firefox (128.0-1) unstable; urgency=medium
 
-  * New upstream relase.
+  * New upstream release.
   * Fixes for mfsa2024-29, also known as:
     CVE-2024-6605, CVE-2024-6606, CVE-2024-6607, CVE-2024-6608,
     CVE-2024-6609, CVE-2024-6610, CVE-2024-6600, CVE-2024-6601,

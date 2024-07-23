@@ -54,20 +54,6 @@ function dump_addons(path) {
       out.writeString("\n");
     });
 
-    var phs = Cc["@mozilla.org/plugin/host;1"]
-              .getService(Ci.nsIPluginHost);
-    var plugins = phs.getPluginTags({ });
-    plugins.sort(compare);
-    out.writeString("-- Plugins information\n");
-    plugins.forEach(function(plugin) {
-      out.writeString("Name: " + plugin.name +
-             (plugin.version ? " (" + plugin.version + ")" : "") + "\n");
-      out.writeString("Location: " +
-             (plugin.fullpath ? plugin.fullpath : plugin.filename) + "\n");
-      out.writeString("Status: " + (plugin.disabled ? "disabled" : "enabled") +
-                      (plugin.blocklisted ? " blocklisted" : "") + "\n");
-      out.writeString("\n");
-    });
     out.close();
     // Avoid running -dumps-addons-info without a running Firefox counting as
     // a crash.

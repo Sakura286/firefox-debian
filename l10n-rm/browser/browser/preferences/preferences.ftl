@@ -57,6 +57,9 @@ category-experimental =
 pane-experimental-subtitle = Proceder cun precauziun
 pane-experimental-search-results-header = Experiments da { -brand-short-name }: Cuntinuar cun precauziun
 pane-experimental-description2 = La modificaziun da la configuraziun dals parameters avanzads po cumprometter la prestaziun u la segirezza da { -brand-short-name }.
+settings-pane-labs-title = { -firefoxlabs-brand-name }
+settings-category-labs =
+    .tooltiptext = { -firefoxlabs-brand-name }
 pane-experimental-description3 = Emprova nossas funcziuns experimentalas! Ellas èn en svilup e sa midan, quai po influenzar il funcziunament da { -brand-short-name }.
 pane-experimental-reset =
     .label = Restaurar il standard
@@ -1112,6 +1115,9 @@ addressbar-suggestions-settings = Midar las preferenzas per propostas da maschin
 addressbar-locbar-showrecentsearches-option =
     .label = Mussar las ultimas tschertgas
     .accesskey = r
+addressbar-locbar-showtrendingsuggestions-option =
+    .label = Mussar propostas da trends da tschertga
+    .accesskey = t
 addressbar-quickactions-learn-more = Ulteriuras infurmaziuns
 
 ## Privacy Section - Content Blocking

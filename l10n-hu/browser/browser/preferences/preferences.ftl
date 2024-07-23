@@ -57,6 +57,10 @@ category-experimental =
 pane-experimental-subtitle = Óvatosan haladjon tovább
 pane-experimental-search-results-header = { -brand-short-name }-kísérletek: Óvatosan menjen tovább
 pane-experimental-description2 = A speciális beállítások megváltoztatása befolyásolhatja a { -brand-short-name } teljesítményét vagy biztonságát.
+settings-pane-labs-title = { -firefoxlabs-brand-name }
+settings-category-labs =
+    .tooltiptext = { -firefoxlabs-brand-name }
+pane-experimental-description3 = Próbálja ki kísérleti funkcióinkat! Fejlesztés alatt vannak, fejlődnek, és befolyásolhatják a { -brand-short-name } működését.
 pane-experimental-reset =
     .label = Alapértelmezések visszaállítása
     .accesskey = v
@@ -1111,6 +1115,9 @@ addressbar-suggestions-settings = Keresőszolgáltatás-javaslatok beállítása
 addressbar-locbar-showrecentsearches-option =
     .label = Legutóbbi keresések megjelenítése
     .accesskey = L
+addressbar-locbar-showtrendingsuggestions-option =
+    .label = Felkapott keresési javaslatok megjelenítése
+    .accesskey = F
 addressbar-quickactions-learn-more = További tudnivalók
 
 ## Privacy Section - Content Blocking

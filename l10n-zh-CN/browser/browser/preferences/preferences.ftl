@@ -57,6 +57,9 @@ category-experimental =
 pane-experimental-subtitle = 三思而后行
 pane-experimental-search-results-header = { -brand-short-name } 实验：三思而后行
 pane-experimental-description2 = 更改高级配置的设置可能会影响 { -brand-short-name } 的性能和安全性。
+settings-pane-labs-title = { -firefoxlabs-brand-name }
+settings-category-labs =
+    .tooltiptext = { -firefoxlabs-brand-name }
 pane-experimental-description3 = 欢迎试用我们的实验性功能！这些功能尚在开发和改进，可能会影响 { -brand-short-name } 的运作方式。
 pane-experimental-reset =
     .label = 恢复默认设置
@@ -1104,6 +1107,9 @@ addressbar-suggestions-settings = 更改搜索引擎建议的首选项
 addressbar-locbar-showrecentsearches-option =
     .label = 显示近期搜索
     .accesskey = r
+addressbar-locbar-showtrendingsuggestions-option =
+    .label = 显示热门搜索建议
+    .accesskey = t
 addressbar-quickactions-learn-more = 详细了解
 
 ## Privacy Section - Content Blocking
@@ -1301,7 +1307,7 @@ website-advertising-header = 网站广告首选项
 website-advertising-private-attribution =
     .label = 允许网站进行隐私保护下的广告监测
     .accesskey = a
-website-advertising-private-attribution-description = 此选项可帮助网站了解其广告表现，而无需收集关于您的数据。
+website-advertising-private-attribution-description = 此功能可帮助网站了解其广告表现，而无需收集关于您的数据。
 
 ## Privacy Section - Security
 ##

@@ -57,6 +57,9 @@ category-experimental =
 pane-experimental-subtitle = Agissez avec précaution
 pane-experimental-search-results-header = Expériences de { -brand-short-name } : gardez l’œil ouvert
 pane-experimental-description2 = Modifier les paramètres de configuration avancés peut affecter les performances et la sécurité de { -brand-short-name }.
+settings-pane-labs-title = { -firefoxlabs-brand-name }
+settings-category-labs =
+    .tooltiptext = { -firefoxlabs-brand-name }
 pane-experimental-description3 = Essayez nos fonctionnalités expérimentales ! Elles sont en cours de développement et évoluent, ce qui peut avoir un effet sur le fonctionnement de { -brand-short-name }.
 pane-experimental-reset =
     .label = Configuration par défaut
@@ -1112,6 +1115,9 @@ addressbar-suggestions-settings = Modifier les préférences pour les suggestion
 addressbar-locbar-showrecentsearches-option =
     .label = Afficher les recherches récentes
     .accesskey = r
+addressbar-locbar-showtrendingsuggestions-option =
+    .label = Afficher les suggestions de recherche populaires
+    .accesskey = s
 addressbar-quickactions-learn-more = En savoir plus
 
 ## Privacy Section - Content Blocking

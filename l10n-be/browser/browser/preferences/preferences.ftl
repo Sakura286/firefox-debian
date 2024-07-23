@@ -57,6 +57,9 @@ category-experimental =
 pane-experimental-subtitle = Працягвайце з асцярожнасцю
 pane-experimental-search-results-header = Эксперыменты { -brand-short-name }: працягвайце з асцярожнасцю
 pane-experimental-description2 = Змена пашыраных налад канфігурацыі можа паўплываць на прадукцыйнасць і бяспеку { -brand-short-name }.
+settings-pane-labs-title = { -firefoxlabs-brand-name }
+settings-category-labs =
+    .tooltiptext = { -firefoxlabs-brand-name }
 pane-experimental-description3 = Паспрабуйце нашы эксперыментальныя функцыі! Яны знаходзяцца ў стадыі распрацоўкі і развіцця, што можа паўплываць на працу { -brand-short-name }.
 pane-experimental-reset =
     .label = Аднавіць прадвызначаныя
@@ -1116,6 +1119,9 @@ addressbar-suggestions-settings = Змяніць налады для падка�
 addressbar-locbar-showrecentsearches-option =
     .label = Паказваць апошнія пошукі
     .accesskey = к
+addressbar-locbar-showtrendingsuggestions-option =
+    .label = Паказваць папулярныя пошукавыя прапановы
+    .accesskey = п
 addressbar-quickactions-learn-more = Падрабязней
 
 ## Privacy Section - Content Blocking

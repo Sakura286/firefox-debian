@@ -57,6 +57,9 @@ category-experimental =
 pane-experimental-subtitle = Continue cun cautele
 pane-experimental-search-results-header = Esperiments di { -brand-short-name }: continue cun cautele
 pane-experimental-description2 = La modifiche des impostazions di configurazion avanzadis e pues influî su lis prestazions o la sigurece di { -brand-short-name }.
+settings-pane-labs-title = { -firefoxlabs-brand-name }
+settings-category-labs =
+    .tooltiptext = { -firefoxlabs-brand-name }
 pane-experimental-description3 = Prove lis nestris funzions sperimentâls! A son in disvilup e in continue evoluzion, chest al podarès lâ a tocjâ il mût di funzionâ di { -brand-short-name }.
 pane-experimental-reset =
     .label = Ripristine predefinîts
@@ -1112,6 +1115,9 @@ addressbar-suggestions-settings = Modifiche lis preferencis pai sugjeriments dai
 addressbar-locbar-showrecentsearches-option =
     .label = Mostre ricercjis resintis
     .accesskey = r
+addressbar-locbar-showtrendingsuggestions-option =
+    .label = Mostre sugjeriments di ricercje di tindince
+    .accesskey = t
 addressbar-quickactions-learn-more = Plui informazions
 
 ## Privacy Section - Content Blocking

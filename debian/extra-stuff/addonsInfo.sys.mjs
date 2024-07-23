@@ -1,6 +1,5 @@
-const {XPCOMUtils} = ChromeUtils.import("resource://gre/modules/XPCOMUtils.jsm");
-const {Services} = ChromeUtils.import("resource://gre/modules/Services.jsm");
-const {AddonManager} = ChromeUtils.import("resource://gre/modules/AddonManager.jsm");
+import {XPCOMUtils} from "resource://gre/modules/XPCOMUtils.sys.mjs";
+import {AddonManager} from "resource://gre/modules/AddonManager.sys.mjs";
 
 function compare(a, b) {
   return a.name.localeCompare(b.name);
@@ -61,7 +60,7 @@ function dump_addons(path) {
   });
 }
 
-function addonsInfoHandler() {}
+export function addonsInfoHandler() {}
 addonsInfoHandler.prototype = {
   handle: function clh_handle(cmdLine) {
     var path = cmdLine.handleFlagWithParam("dump-addons-info", false);
@@ -76,5 +75,3 @@ addonsInfoHandler.prototype = {
   classDescription: "addonsInfoHandler",
   QueryInterface: ChromeUtils.generateQI([Ci.nsICommandLineHandler]),
 };
-
-var EXPORTED_SYMBOLS = ["addonsInfoHandler"];

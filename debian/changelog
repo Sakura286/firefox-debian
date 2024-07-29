@@ -1,3 +1,9 @@
+firefox (128.0.3-2) unstable; urgency=medium
+
+  * media/ffvpx/libavcodec/dovi_rpu.h: Fix FTBFS with GCC 14. bz#1905018.
+
+ -- Mike Hommey <glandium@debian.org>  Mon, 29 Jul 2024 09:41:11 +0900
+
 firefox (128.0.3-1) unstable; urgency=medium
 
   * New upstream release.

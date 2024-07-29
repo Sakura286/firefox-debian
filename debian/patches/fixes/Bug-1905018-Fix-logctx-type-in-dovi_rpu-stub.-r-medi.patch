@@ -1,0 +1,23 @@
+From: Paul Adenot <paul@paul.cx>
+Date: Thu, 18 Jul 2024 08:13:41 +0000
+Subject: Bug 1905018 - Fix logctx type in dovi_rpu stub.
+ r=media-playback-reviewers,alwu
+
+Differential Revision: https://phabricator.services.mozilla.com/D216832
+---
+ media/ffvpx/libavcodec/dovi_rpu.h | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/media/ffvpx/libavcodec/dovi_rpu.h b/media/ffvpx/libavcodec/dovi_rpu.h
+index fc8fa51..7501412 100644
+--- a/media/ffvpx/libavcodec/dovi_rpu.h
++++ b/media/ffvpx/libavcodec/dovi_rpu.h
+@@ -10,7 +10,7 @@ typedef struct AVCtx AVContext;
+ 
+ typedef struct DOVICtx {
+   int dv_profile;
+-  AVContext* logctx;
++  void* logctx;
+   int operating_point;
+ } DOVIContext;
+ 

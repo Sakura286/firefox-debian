@@ -80,6 +80,9 @@ toolbar-button-fxaccount =
 
 ## Account toolbar Button
 
+toolbar-button-account =
+    .label = Račun
+    .tooltiptext = Račun
 
 ## Save Page
 
@@ -305,11 +308,14 @@ main-context-menu-use-relay-mask =
     .label = Koristi { -relay-brand-short-name } e-mail masku
     .accesskey = e
 main-context-menu-suggest-strong-password =
-    .label = Predloži jaku lozinku …
-    .accesskey = j
+    .label = Predloži snažnu lozinku …
+    .accesskey = P
 main-context-menu-manage-logins2 =
     .label = Upravljaj prijavama
     .accesskey = m
+main-context-menu-manage-passwords =
+    .label = Upravljaj lozinkama
+    .accesskey = U
 main-context-menu-keyword =
     .label = Dodaj ključnu riječ za ovu pretragu …
     .accesskey = k
@@ -356,8 +362,8 @@ main-context-menu-take-screenshot =
     .label = Snimi ekran
     .accesskey = e
 main-context-menu-take-frame-screenshot =
-    .label = Snimi zaslon
-    .accesskey = o
+    .label = Snimi ekran
+    .accesskey = e
 main-context-menu-view-page-source =
     .label = Prikaži izvorni kod stranice
     .accesskey = v

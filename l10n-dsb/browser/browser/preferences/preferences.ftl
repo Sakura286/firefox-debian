@@ -445,7 +445,7 @@ update-setting-write-failure-title2 = Zmólka pśi składowanju aktualizěrowań
 # The newlines between the main text and the line containing the path is
 # intentional so the path is easier to identify.
 update-setting-write-failure-message2 =
-    { -brand-short-name } jo starcył na zmólku a njejo toś tu změnu składł. Źiwajśo na to, až se změnjanje toś togo aktualizěrowańskego nastajenja pisańske pšawo za slědujucu dataju pomina. Wy abo systemowy administrator móžotej zmólku pórěźiś, gaž wužywarskej kupce połnu kontrolu nad toś teju dataju dajotej.
+    { -brand-short-name } jo starcył na zmólku a njejo toś tu změnu składł. Źiwajśo na to, až se změnjanje toś togo aktualizěrowańskego nastajenja pisańske pšawo za slědujucu dataju pomina. Wy abo systemowy administrator móžotej zmólku pórěźiś, gaž wužywaŕskej kupce połnu kontrolu nad toś teju dataju dajotej.
     
     Njedajo se do dataje pisaś: { $path }
 update-in-progress-title = Aktualizacija běžy
@@ -491,7 +491,7 @@ browsing-always-underline-links =
     .label = Wótkaze pśecej pódšmarnuś
     .accesskey = c
 browsing-use-onscreen-keyboard =
-    .label = Dotykańsku tastaturu pokazaś, jolic trěbne
+    .label = Dotykańsku tastaturu pokazaś, jolic trjebne
     .accesskey = k
 browsing-use-cursor-navigation =
     .label = Pśecej kursorowe tasty za pógibowanje na bokach wužywaś
@@ -1368,13 +1368,20 @@ space-alert-under-5gb-message2 = <strong>{ -brand-short-name } njama wěcej dos�
 
 httpsonly-header = Modus Jano-HTTPS
 httpsonly-description = HTTPS wěsty, skoděrowany zwisk mjazy { -brand-short-name } a websedłami bitujo, ku kótarymž se woglědujośo. Nejwěcej websedłow HTTPS pódpěra, a jolic modus Jano-HTTPS jo zmóžnjony, { -brand-short-name } buźo wše zwiski na HTTPS aktualizěrowaś.
+httpsonly-description2 = { -brand-short-name } wěste a skoděrowane zwiski ze sedłami, ku kótarymž se woglědujośo, napórajo. { -brand-short-name } buźo was warnowaś, jolic zwisk njejo wěsty, gaž Jano-HTTPS jo aktiwny.
 httpsonly-learn-more = Dalšne informacije
 httpsonly-radio-enabled =
     .label = Modus Jano-HTTPS we wšych woknach zmóžniś
+httpsonly-radio-enabled2 =
+    .label = HTTPS jano we wšych woknach wužywaś
 httpsonly-radio-enabled-pbm =
     .label = Modus Jano-HTTPS jano w priwatnych woknach zmóžniś
+httpsonly-radio-enabled-pbm2 =
+    .label = HTTPS jano w priwatnych woknach wužywaś
 httpsonly-radio-disabled =
     .label = Modus Jano-HTTPS njezmóžniś
+httpsonly-radio-disabled2 =
+    .label = HTTPS nejpjerwjej wopytaś, ale zwiski dowóliś, kótarež njejsu wěste
 
 ## DoH Section
 

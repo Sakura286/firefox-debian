@@ -234,6 +234,19 @@ newtab-pocket-pocket-firefox-family = { -pocket-brand-name } เป็นส่�
 newtab-pocket-save = บันทึก
 newtab-pocket-saved = บันทึกแล้ว
 
+## Thumbs up and down buttons that shows over a newtab stories card thumbnail on hover.
+
+# Clicking the thumbs up button for this story will result in more stories like this one being recommended
+newtab-pocket-thumbs-up-tooltip =
+    .title = เรื่องราวที่คล้ายกัน
+# Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
+newtab-pocket-thumbs-down-tooltip =
+    .title = ฉันไม่สนใจ
+newtab-toast-thumbs-up-or-down = ขอบคุณ ความคิดเห็นของคุณจะช่วยเราปรับปรุงฟีดของคุณให้ดีขึ้น
+newtab-toast-dismiss-button =
+    .title = ปิด
+    .aria-label = ปิด
+
 ## Pocket content onboarding experience dialog and modal for new users seeing the Pocket section for the first time, shown as the first item in the Pocket section.
 
 newtab-pocket-onboarding-discover = ค้นพบสุดยอดเว็บ
@@ -293,10 +306,59 @@ newtab-wallpaper-dark-panda = แพนด้าแดงที่ซ่อน�
 newtab-wallpaper-dark-sky = วิวเมืองใต้ท้องฟ้ายามค่ำคืน
 newtab-wallpaper-dark-mountain = วิวภูเขา
 newtab-wallpaper-dark-city = วิวเมืองสีม่วง
+
+## Solid Colors
+
+newtab-wallpaper-category-title-colors = สีทึบ
+newtab-wallpaper-blue = น้ำเงิน
+newtab-wallpaper-light-blue = น้ำเงินอ่อน
+newtab-wallpaper-light-purple = ม่วงอ่อน
+newtab-wallpaper-light-green = เขียวอ่อน
+newtab-wallpaper-green = เขียว
+newtab-wallpaper-beige = เบจ
+newtab-wallpaper-yellow = เหลือง
+newtab-wallpaper-orange = ส้ม
+newtab-wallpaper-pink = ชมพู
+newtab-wallpaper-light-pink = ชมพูอ่อน
+newtab-wallpaper-red = แดง
+newtab-wallpaper-dark-blue = น้ำเงินเข้ม
+newtab-wallpaper-dark-purple = ม่วงเข้ม
+newtab-wallpaper-dark-green = เขียวเข้ม
+newtab-wallpaper-brown = น้ำตาล
+
+## Abstract
+
+newtab-wallpaper-category-title-abstract = นามธรรม
+newtab-wallpaper-abstract-green = รูปร่างสีเขียว
+newtab-wallpaper-abstract-blue = รูปร่างสีน้ำเงิน
+newtab-wallpaper-abstract-purple = รูปร่างสีม่วง
+newtab-wallpaper-abstract-orange = รูปร่างสีส้ม
+newtab-wallpaper-gradient-orange = ไล่ระดับสีส้มและชมพู
+newtab-wallpaper-abstract-blue-purple = รูปร่างสีน้ำเงินและสีม่วง
+
+## Photographs
+
+newtab-wallpaper-category-title-photographs = ภาพถ่าย
+newtab-wallpaper-beach-at-sunrise = ชายหาดตอนพระอาทิตย์ขึ้น
+newtab-wallpaper-beach-at-sunset = ชายหาดตอนพระอาทิตย์ตก
+newtab-wallpaper-storm-sky = ท้องฟ้ามีพายุ
+newtab-wallpaper-sky-with-pink-clouds = ท้องฟ้ามีเมฆสีชมพู
+newtab-wallpaper-red-panda-yawns-in-a-tree = แพนด้าแดงหาวอยู่บนต้นไม้
+newtab-wallpaper-white-mountains = ภูเขาสีขาว
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
 newtab-wallpaper-attribution = ภาพถ่ายโดย <a data-l10n-name="name-link">{ $author_string }</a> จาก <a data-l10n-name="webpage-link">{ $webpage_string }</a>
+newtab-wallpaper-feature-highlight-header = ลองเลือกสีสันที่คุณชอบ
+newtab-wallpaper-feature-highlight-content = เปลี่ยนโฉมแท็บใหม่ของคุณด้วยภาพพื้นหลัง
+newtab-wallpaper-feature-highlight-button = เข้าใจแล้ว
+# Tooltip for dismiss button
+feature-highlight-dismiss-button =
+    .title = ปิด
+    .aria-label = ปิดป็อปอัป
+feature-highlight-wallpaper =
+    .title = { -newtab-wallpaper-feature-highlight-header }
+    .aria-label = { -newtab-wallpaper-feature-highlight-content }
 
 ## New Tab Weather
 

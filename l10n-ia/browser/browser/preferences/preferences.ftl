@@ -57,6 +57,10 @@ category-experimental =
 pane-experimental-subtitle = Proceder con cautela
 pane-experimental-search-results-header = Experimentos { -brand-short-name }: continuar con attention
 pane-experimental-description2 = Cambiar parametros de configuration avantiate pote haber impacto sur le prestationes e le securitate de { -brand-short-name }.
+settings-pane-labs-title = { -firefoxlabs-brand-name }
+settings-category-labs =
+    .tooltiptext = { -firefoxlabs-brand-name }
+pane-experimental-description3 = Essaya nostre functiones experimental! Illos es in disveloppamento e in evolution, lo que pote haber impacto sur como functiona { -brand-short-name }.
 pane-experimental-reset =
     .label = Restaurar predefinitiones
     .accesskey = R
@@ -1111,6 +1115,9 @@ addressbar-suggestions-settings = Cambiar le preferentias pro le suggestiones de
 addressbar-locbar-showrecentsearches-option =
     .label = Monstrar recercas recente
     .accesskey = r
+addressbar-locbar-showtrendingsuggestions-option =
+    .label = Monstrar suggestiones de recercas popular
+    .accesskey = p
 addressbar-quickactions-learn-more = Pro saper plus
 
 ## Privacy Section - Content Blocking
@@ -1305,6 +1312,9 @@ privacy-segmentation-radio-on =
 ## Privacy Section - Website Advertising Preferences
 
 website-advertising-header = Preferentias de avisos del sito
+website-advertising-private-attribution =
+    .label = Permitter al sitos web de prender mesuras preservante le confidentialitate ex annuncios publicitari
+    .accesskey = a
 website-advertising-private-attribution-description = Isto adjuta l sitos a comprender le prestationes de lor avisos publicitari sin colliger datos re te.
 
 ## Privacy Section - Security

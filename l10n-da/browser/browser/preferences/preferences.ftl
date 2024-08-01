@@ -57,6 +57,10 @@ category-experimental =
 pane-experimental-subtitle = Fortsæt på eget ansvar
 pane-experimental-search-results-header = { -brand-short-name }-eksperimenter: Fortsæt på eget ansvar
 pane-experimental-description2 = Ændring af avancerede indstillinger for opsætning kan påvirke ydelse eller sikkerhed for { -brand-short-name }.
+settings-pane-labs-title = { -firefoxlabs-brand-name }
+settings-category-labs =
+    .tooltiptext = { -firefoxlabs-brand-name }
+pane-experimental-description3 = Prøv vores eksperimentelle funktioner! De er under udvikling og ændres løbende, hvilket kan have indflydelse på, hvordan { -brand-short-name } fungerer.
 pane-experimental-reset =
     .label = Gendan standarder
     .accesskey = G
@@ -972,14 +976,6 @@ autofill-payment-methods-checkbox-submessage = Inkluder kredit- og debetkort
     .accesskey = n
 autofill-saved-payment-methods-button = Gemte betalingsmetoder
     .accesskey = m
-autofill-reauth-checkbox =
-    { PLATFORM() ->
-        [macos] Kræv MacOS-godkendelse for at udfylde og redigere betalingsmetoder
-        [windows] Kræv Windows-godkendelse for at udfylde og redigere betalingsmetoder
-        [linux] Kræv Linux-godkendelse for at udfylde og redigere betalingsmetoder
-       *[other] Kræv godkendelse for at udfylde og redigere betalingsmetoder
-    }
-    .accesskey = o
 # This operation requires the user to authenticate with the operating system (device sign-in)
 autofill-reauth-payment-methods-checkbox = Kræv login på enhed for at udfylde og håndtere betalingsmetoder
     .accesskey = o
@@ -1309,6 +1305,14 @@ privacy-segmentation-radio-off =
     .label = Brug { -brand-product-name }-anbefalinger
 privacy-segmentation-radio-on =
     .label = Vis detaljeret information
+
+## Privacy Section - Website Advertising Preferences
+
+website-advertising-header = Indstillinger for webstedsannoncering
+website-advertising-private-attribution =
+    .label = Tillad websteder at udføre annoncemålinger, der respekterer brugerens privatliv
+    .accesskey = a
+website-advertising-private-attribution-description = Det hjælper websider med at forstå, hvordan deres annoncer fungerer, uden at indsamle data om dig.
 
 ## Privacy Section - Security
 ##

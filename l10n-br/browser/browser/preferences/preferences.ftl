@@ -49,6 +49,9 @@ category-experimental =
 pane-experimental-subtitle = Kendalc’hit gant evezh
 pane-experimental-search-results-header = Arnod { -brand-short-name } : Diwall mat
 pane-experimental-description2 = Kemmañ an arventennoù kefluniañ a c’hall kaout un efed war digonusted pe diogelroez { -brand-short-name }.
+settings-pane-labs-title = { -firefoxlabs-brand-name }
+settings-category-labs =
+    .tooltiptext = { -firefoxlabs-brand-name }
 pane-experimental-reset =
     .label = Assav an arventennoù dre ziouer
     .accesskey = A
@@ -1201,6 +1204,9 @@ privacy-segmentation-radio-off =
     .label = Ober gant alioù { -brand-product-name }
 privacy-segmentation-radio-on =
     .label = Diskouez an titouroù dre ar munud
+
+## Privacy Section - Website Advertising Preferences
+
 
 ## Privacy Section - Security
 ##

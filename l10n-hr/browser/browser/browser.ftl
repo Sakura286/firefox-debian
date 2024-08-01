@@ -5,13 +5,15 @@
 
 ## The main browser window's title
 
-# These are the default window titles everywhere except macOS. The first two
-# attributes are used when the web content opened has no title:
+# These are the default window titles everywhere except macOS.
+# .data-title-default and .data-title-private are used when the web content
+# opened has no title:
 #
 # default - "Mozilla Firefox"
 # private - "Mozilla Firefox (Private Browsing)"
 #
-# The last two are for use when there *is* a content title.
+# .data-content-title-default and .data-content-title-private are for use when
+# there *is* a content title.
 # Variables:
 #  $content-title (String): the title of the web content.
 browser-main-window-window-titles =
@@ -19,14 +21,17 @@ browser-main-window-window-titles =
     .data-title-private = { -brand-full-name } privatno pregledavanje
     .data-content-title-default = { $content-title } – { -brand-full-name }
     .data-content-title-private = { $content-title } – { -brand-full-name } privatno pregledavanje
-# These are the default window titles on macOS. The first two are for use when
-# there is no content title:
+# These are the default window titles on macOS.
+# .data-title-default and .data-title-private are used when the web content
+# opened has no title:
+#
 #
 # "default" - "Mozilla Firefox"
 # "private" - "Mozilla Firefox — (Private Browsing)"
 #
-# The last two are for use when there *is* a content title.
-# Do not use the brand name in the last two attributes, as we do on non-macOS.
+# .data-content-title-default and .data-content-title-private are for use when
+# there *is* a content title.
+# Do not use the brand name in these, as we do on non-macOS.
 #
 # Also note the other subtle difference here: we use a `-` to separate the
 # brand name from `(Private Browsing)`, which does not happen on other OSes.
@@ -59,11 +64,11 @@ urlbar-services-notification-anchor =
 urlbar-web-notification-anchor =
     .tooltiptext = Promijeni postavke primanja obavijesti od ove stranice
 urlbar-midi-notification-anchor =
-    .tooltiptext = Otvori MIDI okno
+    .tooltiptext = Otvori MIDI ploču
 urlbar-eme-notification-anchor =
     .tooltiptext = Upravljaj korištenjem DRM softvera
 urlbar-web-authn-anchor =
-    .tooltiptext = Otvori okno Web autentifikacije
+    .tooltiptext = Otvori ploču web autentifikacije
 urlbar-canvas-notification-anchor =
     .tooltiptext = Upravljanje dozvolama za izdvajanje platna
 urlbar-web-rtc-share-microphone-notification-anchor =
@@ -86,6 +91,10 @@ urlbar-plugins-notification-anchor =
     .tooltiptext = Upravljanje korištenjem priključaka
 urlbar-web-rtc-share-devices-notification-anchor =
     .tooltiptext = Upravljaj dijeljenjem tvoje kamere i/ili mikrofona sa stranicom
+# "Speakers" is used in a general sense that might include headphones or
+# another audio output connection.
+urlbar-web-rtc-share-speaker-notification-anchor =
+    .tooltiptext = Upravljaj dijeljenjem drugih zvučnika s web stranicom
 urlbar-autoplay-notification-anchor =
     .tooltiptext = Otvori ploču za automatsku reprodukciju
 urlbar-persistent-storage-notification-anchor =
@@ -93,7 +102,7 @@ urlbar-persistent-storage-notification-anchor =
 urlbar-addons-notification-anchor =
     .tooltiptext = Otvori ploču s informacijama o instaliranim dodacima
 urlbar-tip-help-icon =
-    .title = Potraži pomoć
+    .title = Dobij pomoć
 urlbar-search-tips-confirm = U redu, razumijem
 urlbar-search-tips-confirm-short = Razumijem
 # Read out before Urlbar Tip text content so screenreader users know the
@@ -112,8 +121,8 @@ urlbar-result-menu-remove-from-history =
     .label = Ukloni iz povijesti
     .accesskey = U
 urlbar-result-menu-tip-get-help =
-    .label = Zatraži pomoć
-    .accesskey = Z
+    .label = Dobij pomoć
+    .accesskey = D
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -202,7 +211,7 @@ search-one-offs-context-set-as-default =
     .label = Postavi kao zadanu tražilicu
     .accesskey = d
 search-one-offs-context-set-as-default-private =
-    .label = Postavi kao zadanu tražilicu za privatne prozore
+    .label = Postavi kao standardnu tražilicu za privatne prozore
     .accesskey = P
 # Search engine one-off buttons with an @alias shortcut/keyword.
 # Variables:
@@ -340,7 +349,8 @@ identity-connection-secure = Veza sigurna
 identity-connection-failure = Greška kod spajanja
 identity-connection-internal = Ovo je sigurna { -brand-short-name } stranica.
 identity-connection-file = Ova je stranica spremljena na tvom računalu.
-identity-extension-page = Ova stranica je učitana iz dodatka.
+identity-connection-associated = Ova je stranica učitana iz jedne druge stranice.
+identity-extension-page = Ova je stranica učitana iz jednog proširenja.
 identity-active-blocked = { -brand-short-name } je blokirao dijelove ove stranice koji nisu sigurni.
 identity-custom-root = Vezu je potvrdio izdavatelj certifikata kojeg Mozilla ne prepoznaje.
 identity-passive-loaded = Dijelovi ove stranice nisu sigurni (poput slika).
@@ -349,6 +359,7 @@ identity-weak-encryption = Ova stranica koristi slabo šifriranje.
 identity-insecure-login-forms = Prijave na ovoj stranici mogu biti kompromitirane.
 identity-https-only-connection-upgraded = (nadograđeno na HTTPS)
 identity-https-only-label = Način rada "Samo HTTPS"
+identity-https-only-label2 = Automatski nadogradi ovu stranicu na sigurnu vezu
 identity-https-only-dropdown-on =
     .label = Uključeno
 identity-https-only-dropdown-off =
@@ -460,8 +471,8 @@ popup-select-microphone-icon =
 popup-select-speaker-icon =
     .tooltiptext = Zvučnici
 popup-select-window-or-screen =
-    .label = Prozor ili zaslon:
-    .accesskey = z
+    .label = Prozor ili ekran:
+    .accesskey = P
 popup-all-windows-shared = Svi vidljivi prozori na tvom ekranu će se dijeliti.
 
 ## WebRTC window or screen share tab switch warning
@@ -558,6 +569,13 @@ urlbar-result-action-search-w-engine = Traži pomoću { $engine }
 urlbar-result-action-sponsored = Sponzorirano
 urlbar-result-action-switch-tab = Prebaci na karticu
 urlbar-result-action-visit = Posjeti
+# "Switch to tab with container" is used when the target tab is located in a
+# different container.
+# Variables
+# $container (String): the name of the target container
+urlbar-result-action-switch-tab-with-container = Prijeđi na karticu · <span>{ $container }</span>
+# Allows the user to visit a URL that was previously copied to the clipboard.
+urlbar-result-action-visit-from-clipboard = Posjeti web stranicu iz međuspremnika
 # Directs a user to press the Tab key to perform a search with the specified
 # engine.
 # Variables
@@ -586,6 +604,12 @@ urlbar-result-action-copy-to-clipboard = Kopiraj
 #  $result (String): the string representation for a formula result
 urlbar-result-action-calculator-result = = { $result }
 
+## Strings used for buttons in the urlbar
+
+# Label prompting user to search with a particular search engine.
+#  $engine (String): the name of a search engine that searches a specific site
+urlbar-result-search-with = Traži pomoću { $engine }
+
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".
 ## In these actions "Search" is a verb, followed by where the search is performed.
@@ -610,6 +634,23 @@ urlbar-group-search-suggestions =
 # A label shown above Quick Actions in the urlbar results.
 urlbar-group-quickactions =
     .label = Brze radnje
+# A label shown above the recent searches group in the urlbar results.
+# Variables
+#  $engine (String): the name of the search engine used to search.
+urlbar-group-recent-searches =
+    .label = Nedavne pretrage
+# The header shown above trending results.
+# Variables:
+#  $engine (String): the name of the search engine providing the trending suggestions
+urlbar-group-trending =
+    .label = U trendu na { $engine }
+# The result menu labels shown next to trending results.
+urlbar-result-menu-trending-dont-show =
+    .label = Ne prikazuj popularna pretraživanja
+    .accesskey = N
+urlbar-result-menu-trending-why =
+    .label = Zašto ovo vidim?
+    .accesskey = Z
 
 ## Reader View toolbar buttons
 
@@ -628,6 +669,11 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = Otvori sliku u slici ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = Zatvori sliku u slici ({ $shortcut })
+picture-in-picture-panel-header = Slika u slici
+picture-in-picture-panel-headline = Ova web stranica ne preporučuje koristiti funkciju slika u slici
+picture-in-picture-panel-body = Videa se možda neće prikazivati onako kako je programer zamislio dok je aktivirana funkcija slika u slici.
+picture-in-picture-enable-toggle =
+    .label = Svejedno aktiviraj
 
 ## Full Screen and Pointer Lock UI
 
@@ -777,9 +823,9 @@ toolbar-button-new-private-window =
 
 eme-notifications-drm-content-playing = Neki audio ili video materijali na ovoj stranici koriste DRM softver koji može ograničiti što { -brand-short-name } može učiniti s njima.
 eme-notifications-drm-content-playing-manage = Upravljaj postavkama
-eme-notifications-drm-content-playing-manage-accesskey = m
+eme-notifications-drm-content-playing-manage-accesskey = U
 eme-notifications-drm-content-playing-dismiss = Odbaci
-eme-notifications-drm-content-playing-dismiss-accesskey = d
+eme-notifications-drm-content-playing-dismiss-accesskey = O
 
 ## Password save/update panel
 
@@ -866,7 +912,13 @@ tabs-toolbar-list-all-tabs =
 
 ## Infobar shown at startup to suggest session-restore
 
+# <img data-l10n-name="icon"/> will be replaced by the application menu icon
+restore-session-startup-suggestion-message = <strong>Želiš otvoriti prethodne kartice?</strong> Prethodnu sesiju možeš obnoviti u izborniku aplikacije { -brand-short-name } <img data-l10n-name="icon"/>, pod Povijest.
 restore-session-startup-suggestion-button = Pokaži mi kako
+
+## Infobar shown when the user tries to open a file picker and file pickers are blocked by enterprise policy
+
+filepicker-blocked-infobar = Tvoja je organizacija blokirala pristup lokalnim datotekama na ovom računalu
 
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
 
@@ -876,6 +928,7 @@ data-reporting-notification-button =
     .accesskey = O
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = Privatno pregledavanje
+content-analysis-panel-title = Zaštita podataka
 
 ## Unified extensions (toolbar) button
 
@@ -895,9 +948,24 @@ unified-extensions-button-permissions-needed =
 ## Unified extensions button when some extensions are quarantined.
 ## Note that the new line is intentionally part of the tooltip.
 
+unified-extensions-button-quarantined =
+    .label = Proširenja
+    .tooltiptext =
+        Proširenja
+        Neka proširenja nisu dozvoljena
 
 ## Private browsing reset button
 
+reset-pbm-panel-always-ask-checkbox =
+    .label = Uvijek me pitaj
+    .accesskey = U
+reset-pbm-panel-cancel-button =
+    .label = Odustani
+    .accesskey = O
+reset-pbm-panel-confirm-button =
+    .label = Izbriši podatke sesije
+    .accesskey = I
+reset-pbm-panel-complete = Podaci privatne sesije izbrisani
 
 ## Autorefresh blocker
 
@@ -915,6 +983,10 @@ refresh-blocked-allow =
 popup-notification-addon-install-unsigned =
     .value = (Nepotvrđeno)
 popup-notification-xpinstall-prompt-learn-more = Naučite više o sigurnom instaliranju dodataka
+# Note: Access key is set to P to match "Private" in the corresponding localized label.
+popup-notification-addon-privatebrowsing-checkbox =
+    .label = Pokreni u privatnim prozorima
+    .accesskey = P
 
 ## Pop-up warning
 
@@ -950,3 +1022,16 @@ popup-warning-button =
 #   $popupURI (String): the URI for the pop-up window
 popup-show-popup-menuitem =
     .label = Prikaži '{ $popupURI }'
+
+## File-picker crash notification ("FilePickerCrashed.sys.mjs")
+
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
+file-picker-crashed-show-in-folder =
+    .label = Prikaži u mapi
+    .accessKey = m

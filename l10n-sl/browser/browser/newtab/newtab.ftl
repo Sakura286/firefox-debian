@@ -233,6 +233,19 @@ newtab-pocket-pocket-firefox-family = { -pocket-brand-name } je del družine { -
 newtab-pocket-save = Shrani
 newtab-pocket-saved = Shranjeno
 
+## Thumbs up and down buttons that shows over a newtab stories card thumbnail on hover.
+
+# Clicking the thumbs up button for this story will result in more stories like this one being recommended
+newtab-pocket-thumbs-up-tooltip =
+    .title = Več takšnih
+# Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
+newtab-pocket-thumbs-down-tooltip =
+    .title = Ni zame
+newtab-toast-thumbs-up-or-down = Hvala. Povratne informacije nam bodo pomagale izboljšati vaš vir.
+newtab-toast-dismiss-button =
+    .title = Skrij
+    .aria-label = Skrij
+
 ## Pocket content onboarding experience dialog and modal for new users seeing the Pocket section for the first time, shown as the first item in the Pocket section.
 
 newtab-pocket-onboarding-discover = Odkrijte najboljše, kar ponuja splet
@@ -336,6 +349,7 @@ newtab-wallpaper-white-mountains = Bele gore
 #   $webpage_string (String) - The name of the webpage where the photo is located.
 newtab-wallpaper-attribution = Avtor fotografije: <a data-l10n-name="name-link">{ $author_string }</a>, <a data-l10n-name="webpage-link">{ $webpage_string }</a>
 newtab-wallpaper-feature-highlight-header = Poskusite s kančkom barve
+newtab-wallpaper-feature-highlight-content = Vdahnite strani novega zavihka svež videz in ji nastavite ozadje.
 newtab-wallpaper-feature-highlight-button = Razumem
 # Tooltip for dismiss button
 feature-highlight-dismiss-button =
@@ -347,6 +361,14 @@ feature-highlight-wallpaper =
 
 ## New Tab Weather
 
+# Display options are:
+# - Simple: Displays a current weather condition icon and the current temperature
+# - Detailed: Include simple information plus a short text summary: e.g. "Mostly cloudy"
+newtab-weather-menu-weather-display-option-simple = Preprosto
+newtab-weather-menu-change-weather-display-simple = Preklopi na preprost pogled
+newtab-weather-menu-weather-display-option-detailed = Podrobno
+newtab-weather-menu-change-weather-display-detailed = Preklopi na podroben pogled
+newtab-weather-menu-temperature-units = Enote za temperaturo
 newtab-weather-menu-hide-weather = Skrij vreme na novem zavihku
 newtab-weather-menu-learn-more = Več o tem
 # This message is shown if user is working offline

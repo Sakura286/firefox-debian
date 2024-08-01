@@ -5,81 +5,62 @@
 permissions-window2 =
     .title = Iznimke
     .style = min-width: 41em
-
 permissions-close-key =
     .key = w
-
 permissions-address = Adresa web stranice
     .accesskey = d
-
 permissions-block =
     .label = Blokiraj
     .accesskey = B
-
 permissions-disable-etp =
     .label = Dodaj iznimku
     .accesskey = i
-
 permissions-session =
     .label = Dozvoli za sesiju
     .accesskey = s
-
 permissions-allow =
     .label = Dozvoli
     .accesskey = D
-
 permissions-button-off =
     .label = Isključi
     .accesskey = s
-
 permissions-button-off-temporarily =
     .label = Isključi privremeno
     .accesskey = I
-
 permissions-site-name =
     .label = Web stranica
-
 permissions-status =
     .label = Stanje
-
 permissions-remove =
     .label = Ukloni stranicu
     .accesskey = U
-
 permissions-remove-all =
     .label = Ukloni sve stranice
     .accesskey = e
-
 permission-dialog =
     .buttonlabelaccept = Spremi promjene
     .buttonaccesskeyaccept = S
-
 permissions-autoplay-menu = Standardno za sve web-stranice:
-
 permissions-searchbox =
     .placeholder = Traži web stranicu
-
 permissions-capabilities-autoplay-allow =
     .label = Dozvoli zvuk i video
 permissions-capabilities-autoplay-block =
     .label = Blokiraj zvuk
 permissions-capabilities-autoplay-blockall =
     .label = Blokiraj zvuk i video
-
 permissions-capabilities-allow =
     .label = Dozvoli
 permissions-capabilities-block =
     .label = Blokiraj
 permissions-capabilities-prompt =
     .label = Uvijek pitaj
-
 permissions-capabilities-listitem-allow =
     .value = Dozvoli
 permissions-capabilities-listitem-block =
     .value = Blokiraj
 permissions-capabilities-listitem-allow-session =
     .value = Dozvoli za sesiju
-
 permissions-capabilities-listitem-off =
     .value = Isključeno
 permissions-capabilities-listitem-off-temporarily =
@@ -95,6 +76,7 @@ permissions-invalid-uri-label = Upiši valjano ime glavnog računala
 permissions-exceptions-etp-window2 =
     .title = Iznimke za poboljšanu zaštitu od praćenja
     .style = { permissions-window2.style }
+permissions-exceptions-manage-etp-desc = Možeš odrediti web-stranice za koje je isključena poboljšana zaštita od praćenja. Upiši točnu adresu stranice kojom želiš upravljati, a zatim pritisni „Dodaj iznimku”.
 
 ## Exceptions - Cookies
 
@@ -121,7 +103,10 @@ permissions-exceptions-popup-desc = Možeš odrediti web-stranice, koje smiju pr
 permissions-exceptions-saved-logins-window2 =
     .title = Iznimke - spremljene prijave
     .style = { permissions-window2.style }
-permissions-exceptions-saved-logins-desc = Prijave za sljedeće stranice neće biti spremljene
+permissions-exceptions-saved-logins-desc = Prijave za sljedeće web stranice se neće spremiti
+
+## Exceptions - Saved Passwords
+
 
 ## Exceptions - Add-ons
 
@@ -133,16 +118,16 @@ permissions-exceptions-addons-desc = Možeš odrediti web-stranice, koje smiju i
 ## Site Permissions - Autoplay
 
 permissions-site-autoplay-window2 =
-    .title = Postavke - automatska reprodukcija
+    .title = Postavke – Automatska reprodukcija
     .style = { permissions-window2.style }
-permissions-site-autoplay-desc = Ovdje možeđ upravljati stranicama koje ne slijede standardne postavke za automatsku reprodukciju.
+permissions-site-autoplay-desc = Ovdje možeš upravljati stranicama koje ne slijede standardne postavke za automatsku reprodukciju.
 
 ## Site Permissions - Notifications
 
 permissions-site-notification-window2 =
-    .title = Postavke - dozvole za obavijesti
+    .title = Postavke – Dozvole za obavijesti
     .style = { permissions-window2.style }
-permissions-site-notification-desc = Sljedeće web stranice su te zatražile za odobrenje slanja obavijesti. Možeš navesti web stranice, kojima dopuštaš slanje obavijesti. Također možeš blokirati nove zahtjeve za slanje obavijesti.
+permissions-site-notification-desc = Sljedeće web stranice su te zatražile odobrenje za slanje obavijesti. Možeš navesti web stranice kojima dozvoljavaš slanje obavijesti. Također možeš blokirati nove zahtjeve za slanje obavijesti.
 permissions-site-notification-disable-label =
     .label = Blokiraj nove zahtjeve koji traže dozvolu za obavijesti
 permissions-site-notification-disable-desc = Ovo će spriječiti traženje dopuštenja za slanje obavijesti za svaku stranicu koja nije navedena. Blokiranje obavijesti može slomiti neke runkcije web stranica.
@@ -150,9 +135,9 @@ permissions-site-notification-disable-desc = Ovo će spriječiti traženje dopu�
 ## Site Permissions - Location
 
 permissions-site-location-window2 =
-    .title = Postavke - lokacijske dozvole
+    .title = Postavke – Lokacijske dozvole
     .style = { permissions-window2.style }
-permissions-site-location-desc = Sljedeće stranice su zatražile pristup tvojoj lokaciji. Može navesti koje web stranice imaju pristup tvojoj lokaciji. Također možeš blokirati nove zahtjeve koji traže pristup tvojoj lokaciji.
+permissions-site-location-desc = Sljedeće web stranice su zatražile pristup tvojoj lokaciji. Možeš navesti web stranice kojima dozvoljavaš pristup tvojoj lokaciji. Također možeš blokirati nove zahtjeve koji traže pristup tvojoj lokaciji.
 permissions-site-location-disable-label =
     .label = Blokiraj nove zahtjeve za pristup tvojoj lokaciji
 permissions-site-location-disable-desc = Ovo će spriječiti traženje pristupa tvojoj lokaciji za svaku stranicu koja nije navedena. Blokiranje pristupa tvojoj lokaciji može pokvariti neke funkcije web stranice.
@@ -160,9 +145,9 @@ permissions-site-location-disable-desc = Ovo će spriječiti traženje pristupa 
 ## Site Permissions - Virtual Reality
 
 permissions-site-xr-window2 =
-    .title = Postavke - dopuštenja virtualne stvarnosti
+    .title = Postavke – Dozvole virtualne stvarnosti
     .style = { permissions-window2.style }
-permissions-site-xr-desc = Sljedeće web stranice zatražile su pristup tvojim uređajima za virtualnu stvarnost. Možeš odabrati kojim web stranicama ćeš dozvoliti pristup tvojim uređajima za virtualnu stvarnost. Možeš i blokirati nove zahtjeve za pristup tvojim uređajima za virtualnu stvarnost.
+permissions-site-xr-desc = Sljedeće web stranice su zatražile pristup tvojim uređajima za virtualnu stvarnost. Možeš navesti web stranice kojima dozvoljavaš pristup tvojim uređajima za virtualnu stvarnost. Možeš i blokirati nove zahtjeve za pristup tvojim uređajima za virtualnu stvarnost.
 permissions-site-xr-disable-label =
     .label = Blokiraj nove zahtjeve za pristup tvojim uređajima za virtualnu stvarnost
 permissions-site-xr-disable-desc = Ovo će spriječiti bilo koju web stranicu koja nije gore navedena da zatraži pristup tvojim uređajima za virtualnu stvarnost. Blokiranje pristupa tvojim uređajima za virtualnu stvarnost može pokvariti neke funkcije web stranice.
@@ -170,9 +155,9 @@ permissions-site-xr-disable-desc = Ovo će spriječiti bilo koju web stranicu ko
 ## Site Permissions - Camera
 
 permissions-site-camera-window2 =
-    .title = Postavke - dozvole pristupa kameri
+    .title = Postavke – Dozvole pristupa kameri
     .style = { permissions-window2.style }
-permissions-site-camera-desc = Sljedeće stranice su zatražile pristup tvojoj kameri. Možeš navesti koje web stranice imaju pristup tvojoj kameri. Također možeš blokirati nove zahtjeve koji traže pristup tvojoj kameri.
+permissions-site-camera-desc = Sljedeće web stranice su zatražile pristup tvojoj kameri. Možeš navesti web stranice kojima dozvoljavaš pristup tvojoj kameri. Također možeš blokirati nove zahtjeve koji traže pristup tvojoj kameri.
 permissions-site-camera-disable-label =
     .label = Blokiraj nove zahtjeve za pristup tvojoj kameri
 permissions-site-camera-disable-desc = Ovo će spriječiti traženje pristupa tvojoj kameri za svaku stranicu koja nije navedena. Blokiranje pristupa tvojoj kameri može pokvariti neke funkcije web stranice.
@@ -180,7 +165,7 @@ permissions-site-camera-disable-desc = Ovo će spriječiti traženje pristupa tv
 ## Site Permissions - Microphone
 
 permissions-site-microphone-window2 =
-    .title = Postavke - dozvole pristupa mikrofonu
+    .title = Postavke – Dozvole pristupa mikrofonu
     .style = { permissions-window2.style }
 permissions-site-microphone-desc = Sljedeće stranice su zatražile pristup tvom mikrofonu. Možeš navesti koje web stranice imaju pristup tvom mikrofonu. Također možeš blokirati nove zahtjeve koji traže pristup tvom mikrofonu.
 permissions-site-microphone-disable-label =
@@ -191,20 +176,20 @@ permissions-site-microphone-disable-desc = Ovo će spriječiti traženje pristup
 ##
 ## "Speaker" refers to an audio output device.
 
+permissions-site-speaker-window =
+    .title = Postavke – Dozvole za zvučnike
+    .style = { permissions-window2.style }
+permissions-site-speaker-desc = Sljedeće web-stranice su zatražila biranje izlaznog audio uređaja. Možeš odrediti web-stranice koje smiju odabrati izlazni audio uređaj.
 permissions-doh-entry-field = Upiši ime domene web stranice
     .accesskey = d
-
 permissions-doh-add-exception =
     .label = Dodaj
     .accesskey = D
-
 permissions-doh-col =
     .label = Domena
-
 permissions-doh-remove =
     .label = Ukloni
     .accesskey = U
-
 permissions-doh-remove-all =
     .label = Ukloni sve
     .accesskey = s

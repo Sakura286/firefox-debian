@@ -8,6 +8,7 @@ do-not-track-option-default-content-blocking-known =
     .label = Samo kad je { -brand-short-name } postavljen da blokira poznate programe za praćenje
 do-not-track-option-always =
     .label = Uvijek
+non-technical-privacy-header = Postavke privatnosti web stranice
 settings-page-title = Postavke
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
@@ -23,7 +24,7 @@ search-input-box2 =
 managed-notice = Tvojim preglednikom upravlja tvoja organizacija.
 category-list =
     .aria-label = Kategorije
-pane-general-title = Osnovno
+pane-general-title = Opće
 category-general =
     .tooltiptext = { pane-general-title }
 pane-home-title = Početna stranica
@@ -44,6 +45,9 @@ category-experimental =
 pane-experimental-subtitle = Nastavi s oprezom
 pane-experimental-search-results-header = { -brand-short-name } eksperimenti: Nastavi s oprezom
 pane-experimental-description2 = Mijenjanje naprednih konfiguracijskih postavki može utjecati na performancu i sigurnost programa { -brand-short-name }.
+settings-pane-labs-title = { -firefoxlabs-brand-name }
+settings-category-labs =
+    .tooltiptext = { -firefoxlabs-brand-name }
 pane-experimental-reset =
     .label = Vrati zadano
     .accesskey = r
@@ -172,15 +176,22 @@ containers-remove-cancel-button = Nemoj ukloniti ovaj kontejner
 ## General Section - Language & Appearance
 
 language-and-appearance-header = Jezik i izgled
-preferences-web-appearance-header = Izgled web-stranica
+preferences-web-appearance-header = Izgled web-stranice
 preferences-web-appearance-description = Neke web-stranice prilagođavaju svoju shemu boja prema tvojim preferencijama. Odaberi koju shemu boja želiš koristiti na tim stranicama.
 preferences-web-appearance-choice-auto = Automatski
 preferences-web-appearance-choice-light = Svijetla
 preferences-web-appearance-choice-dark = Tamna
+preferences-web-appearance-choice-tooltip-auto =
+    .title = Automatski promijeni pozadinu i sadržaj web stranice na temelju postavki tvog sustava i { -brand-short-name } teme.
+preferences-web-appearance-choice-tooltip-light =
+    .title = Koristi svijetli izgled za pozadinu i sadržaj web stranice.
+preferences-web-appearance-choice-tooltip-dark =
+    .title = Koristi tamni izgled za pozadinu i sadržaj web stranice.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Upravljaj temama za { -brand-short-name } u sekciji <a data-l10n-name="themes-link">Dodaci i teme</a>
 preferences-colors-header = Boje
+preferences-colors-description = Prepiši standardne { -brand-short-name } boje za tekst, pozadinu web stranice i poveznice.
 preferences-colors-manage-button =
     .label = Upravljaj bojama …
     .accesskey = b
@@ -255,7 +266,7 @@ download-always-ask-where =
 applications-header = Aplikacije
 applications-description = Odaberi kako će { -brand-short-name } upravljati datotekama koje preuzmeš s interneta ili aplikacijama koje koristiš prilikom pregledavanja.
 applications-filter =
-    .placeholder = Traži tipove datoteka ili aplikacija
+    .placeholder = Traži vrste datoteka ili aplikacija
 applications-type-column =
     .label = Vrsta sadržaja
     .accesskey = t
@@ -327,12 +338,19 @@ applications-use-os-default-label =
 
 ##
 
+applications-handle-new-file-types-description = Što bi { -brand-short-name } trebao učiniti s drugim datotekama?
+applications-save-for-new-types =
+    .label = Spremi datoteke
+    .accesskey = S
+applications-ask-before-handling =
+    .label = Pitaj da li otvoriti ili spremiti datoteke
+    .accesskey = P
 drm-content-header = Sadržaj kontroliran DRM-om (Digital Rights Management)
 play-drm-content =
     .label = Reproduciraj DRM-kontrolirani sadržaj
     .accesskey = p
 play-drm-content-learn-more = Saznaj više
-update-application-title = { -brand-short-name } dopune
+update-application-title = Nove { -brand-short-name } verzije
 update-application-description = Aktualiziraj { -brand-short-name } za najbolju performancu, stabilnost i sigurnost.
 # Variables:
 # $version (string) - Firefox version
@@ -342,21 +360,24 @@ update-history =
     .accesskey = P
 update-application-allow-description = Dozvoli { -brand-short-name }u da
 update-application-auto =
-    .label = Automatski instalira dopune (preporučeno)
+    .label = Automatski instaliraj nove verzije (preporučeno)
     .accesskey = A
 update-application-check-choose =
-    .label = Provjeri dostupnost dopuna, ali odluči o njihovom instaliranju
-    .accesskey = c
+    .label = Provjeri dostupnost novih verzija, ali odluči o njihovom instaliranju
+    .accesskey = P
 update-application-manual =
-    .label = Nikad ne provjeravaj dostupnost novih verzija (nije preporučeno)
+    .label = Nikada ne provjeravaj dostupnost novih verzija (nije preporučeno)
     .accesskey = N
 update-application-background-enabled =
     .label = Kada { -brand-short-name } nije pokrenut (w)
     .accesskey = w
 update-application-warning-cross-user-setting = Ove postavke će se primijeniti na sve račune u Windowsu i profile za { -brand-short-name } koji koriste ovu instalaciju programa { -brand-short-name }.
 update-application-use-service =
-    .label = Koristi pozadinski servis za instalaciju dopuna
+    .label = Koristi pozadinsku uslugu za instaliranje novih verzija
     .accesskey = K
+update-application-suppress-prompts =
+    .label = Prikaži manje obavijesti o aktualiziranju
+    .accesskey = P
 update-setting-write-failure-title2 = Greška prilikom spremanja postavki aktualiziranja
 update-in-progress-title = Aktualiziranje u tijeku
 update-in-progress-message = Želiš li da { -brand-short-name } nastavi s ovim aktualiziranjem?
@@ -394,12 +415,18 @@ browsing-use-autoscroll =
 browsing-use-smooth-scrolling =
     .label = Koristi uglađeno klizanje
     .accesskey = u
+browsing-always-underline-links =
+    .label = Uvijek podcrtaj poveznice
+    .accesskey = p
 browsing-use-onscreen-keyboard =
     .label = Prikaži tipkovnicu na ekranu kad je potrebno
     .accesskey = k
 browsing-use-cursor-navigation =
     .label = Uvijek koristi tipke pokazivača za navigaciju unutar stranica
     .accesskey = c
+browsing-use-full-keyboard-navigation =
+    .label = Koristi tipku tabulatora za pomicanje fokusa između kontrola obrasca i poveznica
+    .accesskey = t
 browsing-search-on-start-typing =
     .label = Traži tekst već prilikom upisivanja
     .accesskey = k
@@ -440,6 +467,8 @@ home-newtabs-mode-label = Nove kartice
 home-restore-defaults =
     .label = Vrati standardne vrijednosti
     .accesskey = r
+home-mode-choice-default-fx =
+    .label = { -firefox-home-brand-name } (standardno)
 home-mode-choice-custom =
     .label = Prilagođeni URL-ovi…
 home-mode-choice-blank =
@@ -463,6 +492,8 @@ choose-bookmark =
 
 ## Home Section - Firefox Home Content Customization
 
+home-prefs-content-header2 = { -firefox-home-brand-name } sadržaj
+home-prefs-content-description2 = Odaberi sadržaj koji želiš na { -firefox-home-brand-name } stranici.
 home-prefs-search-header =
     .label = Web pretraga
 home-prefs-shortcuts-header =
@@ -529,16 +560,24 @@ search-suggestions-desc = Odaberi način prikaza prijedloga tražilica.
 search-suggestions-option =
     .label = Prikaži prijedloge za pretraživanje
     .accesskey = P
+search-show-suggestions-option =
+    .label = Prikaži prijedloge pretraživanja
+    .accesskey = P
 search-show-suggestions-url-bar-option =
-    .label = Prikaži prijedloge za pretraživanje u rezultatima adresne trake
+    .label = Prikaži prijedloge pretraživanja u rezultatima adresne trake
     .accesskey = l
+# With this option enabled, on the search results page
+# the URL will be replaced by the search terms in the address bar
+# when using the current default search engine.
+search-show-search-term-option =
+    .label = Prikaži pojmove pretraživanja umjesto URL-a na standardnoj stranici s rezultatima tražilice
 # This string describes what the user will observe when the system
 # prioritizes search suggestions over browsing history in the results
 # that extend down from the address bar. In the original English string,
 # "ahead" refers to location (appearing most proximate to), not time
 # (appearing before).
 search-show-suggestions-above-history-option =
-    .label = Prikaži prijedloge za pretraživanje u rezultatima adresne trake prije povijesti pregledavanja
+    .label = Prikaži prijedloge pretraživanja u rezultatima adresne trake prije povijesti pregledavanja
 search-show-suggestions-private-windows =
     .label = Prikaži prijedloge za pretraživanje u privatnim prozorima
 suggestions-addressbar-settings-generic2 = Promijeni postavke za ostale prijedloge adresne trake
@@ -587,7 +626,7 @@ containers-remove-button =
 ## more discrete ("signed in" no longer means "and sync is connected").
 
 sync-signedout-caption = Ponesi svoj web sa sobom
-sync-signedout-description2 = Sinkroniziraj svoje zabilješke, povijest, kartice, lozinke, dodatke i postavke kroz sve svoje uređaje.
+sync-signedout-description2 = Sinkroniziraj zabilješke, povijest, kartice, lozinke, dodatke i postavke na svim tvojim uređajima.
 sync-signedout-account-signin3 =
     .label = Prijavi se za sinkronizaciju…
     .accesskey = i
@@ -639,7 +678,7 @@ prefs-syncing-off = Sinkroniziranje: ISKLJUČENO
 prefs-sync-turn-on-syncing =
     .label = Uključi sinkronizaciju…
     .accesskey = s
-prefs-sync-offer-setup-label2 = Sinkroniziraj svoje zabilješke, povijest, kartice, lozinke, dodatke i postavke kroz sve svoje uređaje.
+prefs-sync-offer-setup-label2 = Sinkroniziraj zabilješke, povijest, kartice, lozinke, dodatke i postavke na svim tvojim uređajima.
 prefs-sync-now =
     .labelnotsyncing = Sinkroniziraj sada
     .accesskeynotsyncing = n
@@ -744,16 +783,28 @@ forms-ask-to-save-logins =
 
 ## Privacy Section - Passwords
 
+# Checkbox to control whether UI is shown to users to save or fill logins/passwords.
+forms-ask-to-save-passwords =
+    .label = Pitaj za spremanje lozinki
+    .accesskey = P
 forms-exceptions =
     .label = Iznimke …
     .accesskey = m
 forms-generate-passwords =
-    .label = Predloži i generiraj jake lozinke
+    .label = Predloži i generiraj snažne lozinke
     .accesskey = g
+forms-suggest-passwords =
+    .label = Predloži snažnu lozinku
+    .accesskey = P
 forms-breach-alerts =
     .label = Prikaži upozorenja o lozinkama za hakirane web stranice
     .accesskey = u
 forms-breach-alerts-learn-more-link = Saznaj više
+preferences-relay-integration-checkbox =
+    .label = Predloži { -relay-brand-name } maske e-mail adrese za zaštitu tvoje e-mail adrese
+preferences-relay-integration-checkbox2 =
+    .label = Predloži { -relay-brand-name } maske e-mail adrese za zaštitu tvoje e-mail adrese
+    .accesskey = r
 relay-integration-learn-more-link = Saznaj više
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =
@@ -762,9 +813,16 @@ forms-fill-logins-and-passwords =
 forms-saved-logins =
     .label = Spremljene prijave…
     .accesskey = l
+# Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
+forms-fill-usernames-and-passwords =
+    .label = Automatski ispuni korisnička imena i lozinke
+    .accesskey = A
 forms-primary-pw-use =
     .label = Koristi primarnu lozinku
     .accesskey = u
+# This operation requires the user to authenticate with the operating system (device sign-in)
+forms-os-reauth =
+    .label = Zatraži prijavu uređajem za ispunjavanje i upravljanje lozinkama
 forms-primary-pw-learn-more-link = Saznaj više
 # This string uses the former name of the Primary Password feature
 # ("Master Password" in English) so that the preferences can be found
@@ -796,9 +854,30 @@ primary-password-os-auth-dialog-message-win = Za stvaranje primarne lozinke, une
 # notes are only valid for English. Please test in your locale.
 primary-password-os-auth-dialog-message-macosx = stvori primarnu lozinku
 master-password-os-auth-dialog-caption = { -brand-full-name }
+# The macOS string is preceded by the operating system with "Firefox is trying to ".
+autofill-creditcard-os-dialog-message =
+    { PLATFORM() ->
+        [macos] promijeni postavke za načine plaćanja
+       *[other] { -brand-short-name } pokušava promijeniti postavke za načine plaćanja. Koristi prijavu na svom uređaju da bi to dozvolio/la.
+    }
+autofill-creditcard-os-auth-dialog-caption = { -brand-full-name }
 
 ## Privacy section - Autofill
 
+pane-privacy-autofill-header = Automatsko ispunjavanje
+autofill-addresses-checkbox = Spremi i ispuni adrese
+    .accesskey = a
+autofill-saved-addresses-button = Spremljene adrese
+    .accesskey = S
+autofill-payment-methods-checkbox-message = Spremi i ispuni načine plaćanja
+    .accesskey = m
+autofill-payment-methods-checkbox-submessage = Uključuje kreditne i debitne kartice
+    .accesskey = U
+autofill-saved-payment-methods-button = Spremljeni načini plaćanja
+    .accesskey = S
+# This operation requires the user to authenticate with the operating system (device sign-in)
+autofill-reauth-payment-methods-checkbox = Zatraži prijavu uređajem za ispunjavanje i upravljanje načinima plaćanja
+    .accesskey = Z
 
 ## Privacy Section - History
 
@@ -817,7 +896,7 @@ history-remember-label = { -brand-short-name } će
 history-remember-option-all =
     .label = zapamtiti povijest
 history-remember-option-never =
-    .label = Ne pamti povijest
+    .label = zaboraviti povijest
 history-remember-option-custom =
     .label = koristiti prilagođene postavke za povijest
 history-remember-description = { -brand-short-name } će zapamtiti tvoju povijest pregledavanja, preuzimanja, obrazaca i pretraživanja.
@@ -901,8 +980,8 @@ addressbar-locbar-openpage-option =
     .accesskey = O
 # Shortcuts refers to the shortcut tiles on the new tab page, previously known as top sites. Translation should be consistent.
 addressbar-locbar-shortcuts-option =
-    .label = Prečaci (S)
-    .accesskey = S
+    .label = Prečaci
+    .accesskey = P
 addressbar-locbar-topsites-option =
     .label = Najbolje stranice
     .accesskey = N
@@ -910,6 +989,12 @@ addressbar-locbar-engines-option =
     .label = Tražilice
     .accesskey = a
 addressbar-suggestions-settings = Promijeni postavke za prijedloge tražilica
+addressbar-locbar-showrecentsearches-option =
+    .label = Prikaži nedavna pretraživanja
+    .accesskey = r
+addressbar-locbar-showtrendingsuggestions-option =
+    .label = Prikaži prijedloge pretraživanja u trendu
+    .accesskey = t
 addressbar-quickactions-learn-more = Saznaj više
 
 ## Privacy Section - Content Blocking
@@ -988,7 +1073,7 @@ content-blocking-fingerprinters-label =
 ## Privacy Section - Tracking
 
 tracking-manage-exceptions =
-    .label = Upravljenje iznimkama…
+    .label = Upravljanje iznimkama …
     .accesskey = v
 
 ## Privacy Section - Permissions
@@ -1010,6 +1095,11 @@ permissions-microphone = Mikrofon
 permissions-microphone-settings =
     .label = Postavke…
     .accesskey = m
+# Short form for "the act of choosing sound output devices and redirecting audio to the chosen devices".
+permissions-speaker = Izbor zvučnika
+permissions-speaker-settings =
+    .label = Postavkev…
+    .accesskey = t
 permissions-notification = Obavijesti
 permissions-notification-settings =
     .label = Postavke…
@@ -1056,6 +1146,9 @@ privacy-segmentation-radio-off =
     .label = Koristi { -brand-product-name } preporuke
 privacy-segmentation-radio-on =
     .label = Prikaži detaljne informacije
+
+## Privacy Section - Website Advertising Preferences
+
 
 ## Privacy Section - Security
 ##
@@ -1105,6 +1198,7 @@ httpsonly-radio-disabled =
 
 ## DoH Section
 
+preferences-doh-default-desc = { -brand-short-name } odlučuje kada koristiti sigurni DNS za zaštitu tvoje privatnosti.
 
 ## The following strings are used in the Download section of settings
 

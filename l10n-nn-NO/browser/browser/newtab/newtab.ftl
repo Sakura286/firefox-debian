@@ -233,6 +233,18 @@ newtab-pocket-pocket-firefox-family = { -pocket-brand-name } er ein del av { -br
 newtab-pocket-save = Lagre
 newtab-pocket-saved = Lagra
 
+## Thumbs up and down buttons that shows over a newtab stories card thumbnail on hover.
+
+# Clicking the thumbs up button for this story will result in more stories like this one being recommended
+newtab-pocket-thumbs-up-tooltip =
+    .title = Meir som dette
+# Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
+newtab-pocket-thumbs-down-tooltip =
+    .title = Ikkje for meg
+newtab-toast-dismiss-button =
+    .title = Avvis
+    .aria-label = Avvis
+
 ## Pocket content onboarding experience dialog and modal for new users seeing the Pocket section for the first time, shown as the first item in the Pocket section.
 
 newtab-pocket-onboarding-discover = Oppdag det beste på nettet
@@ -296,7 +308,7 @@ newtab-wallpaper-dark-city = Lilla bylandskap
 
 ## Solid Colors
 
-newtab-wallpaper-category-title-colors = Solide fargar
+newtab-wallpaper-category-title-colors = Einsfarga
 newtab-wallpaper-blue = Blå
 newtab-wallpaper-light-blue = Lyseblå
 newtab-wallpaper-light-purple = Lyselilla

@@ -57,6 +57,9 @@ category-experimental =
 pane-experimental-subtitle = Jatka varoen
 pane-experimental-search-results-header = { -brand-short-name }-kokeilut: jatka varoen
 pane-experimental-description2 = Lisäasetusten muuttaminen voi vaikuttaa { -brand-short-name }in suorituskykyyn tai tietoturvaan.
+settings-pane-labs-title = { -firefoxlabs-brand-name }
+settings-category-labs =
+    .tooltiptext = { -firefoxlabs-brand-name }
 pane-experimental-description3 = Kokeile kokeellisia ominaisuuksiamme! Niitä kehitetään, mikä saattaa vaikuttaa siihen, miten { -brand-short-name } toimii.
 pane-experimental-reset =
     .label = Palauta oletukset
@@ -1112,6 +1115,9 @@ addressbar-suggestions-settings = Muuta hakukoneiden ehdotusten asetuksia
 addressbar-locbar-showrecentsearches-option =
     .label = Näytä viimeisimmät haut
     .accesskey = h
+addressbar-locbar-showtrendingsuggestions-option =
+    .label = Näytä suositut hakuehdotukset
+    .accesskey = t
 addressbar-quickactions-learn-more = Lue lisää
 
 ## Privacy Section - Content Blocking

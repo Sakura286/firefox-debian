@@ -19,11 +19,11 @@ list-empty-get-language-packs-message = Nabavi jezične pakete na <a data-l10n-n
 list-empty-installed =
     .value = Nemate instaliran nijedan dodatak ove vrste
 list-empty-available-updates =
-    .value = Nema nadogradnji
+    .value = Nema novih verzija
 list-empty-recent-updates =
     .value = U posljednje vrijeme nisi aktualizirao/la nijedan dodatak
 list-empty-find-updates =
-    .label = Provjeri dostupnost dopuna
+    .label = Traži nove verzije
 list-empty-button =
     .label = Saznaj više o dodacima
 help-button = Podrška za dodatke
@@ -39,13 +39,13 @@ show-all-extensions-button =
 detail-version =
     .label = Verzija
 detail-last-updated =
-    .label = Posljednja dopuna
+    .label = Zadnje aktualiziranje
 detail-contributions-description = Programer ovog proširenja te moli, da pomoću male donacije podržiš daljnji razvoj proširenja.
 detail-contributions-button = Doprinesi
     .title = Doprinesi razvoju ovog dodatka
     .accesskey = D
 detail-update-type =
-    .value = Automatske dopune
+    .value = Automatska aktualiziranja
 detail-update-default =
     .label = Standardno
     .tooltiptext = Instaliraj dopune automatski samo ako je to standardno postavljeno
@@ -79,9 +79,9 @@ detail-repository =
 detail-repository-value =
     .value = { detail-repository.label }
 detail-check-for-updates =
-    .label = Provjeri dostupnost dopuna
-    .accesskey = r
-    .tooltiptext = Provjeri dostupnost dopuna za ovaj dodatak
+    .label = Traži nove verzije
+    .accesskey = T
+    .tooltiptext = Traži nove verzije za ovaj dodatak
 detail-show-preferences =
     .label =
         { PLATFORM() ->
@@ -131,12 +131,12 @@ addon-category-dictionary-title =
 addon-category-locale = Jezici
 addon-category-locale-title =
     .title = Jezici
-addon-category-available-updates = Dostupne dopune
+addon-category-available-updates = Dostupne nove verzije
 addon-category-available-updates-title =
-    .title = Dostupne dopune
-addon-category-recent-updates = Nedavne dopune
+    .title = Dostupne nove verzije
+addon-category-recent-updates = Nedavna aktualiziranja
 addon-category-recent-updates-title =
-    .title = Nedavne dopune
+    .title = Nedavna aktualiziranja
 addon-category-sitepermission = Dozvole web-mjesta
 addon-category-sitepermission-title =
     .title = Dozvole web-mjesta
@@ -151,18 +151,18 @@ extensions-warning-check-compatibility2 =
     .message = Provjera kompatibilnosti dodataka je isključena. Možda imaš nekompatibilne dodatke.
 extensions-warning-check-compatibility-button = Omogući
     .title = Omogući provjeru kompatibilnosti dodataka
-extensions-warning-update-security = Provjera dostupnosti sigurnosnih nadogradnji za dodatke je isključena. Nadogradnje mogu naškoditi tvojoj sigurnosti.
+extensions-warning-update-security = Provjera sigurnosti aktualiziranja dodataka je isključena. Aktualiziranja mogu naškoditi tvojoj sigurnosti.
 extensions-warning-update-security2 =
     .message = Provjera dostupnosti sigurnosnih nadogradnji za dodatke je isključena. Nadogradnje mogu naškoditi tvojoj sigurnosti.
-extensions-warning-update-security-button = Omogući
-    .title = Omogući provjeru dostupnosti sigurnosnih dopuna za dodatke
+extensions-warning-update-security-button = Aktiviraj
+    .title = Aktiviraj provjeru sigurnosti aktualiziranja dodataka
 
 ## Strings connected to add-on updates
 
-addon-updates-check-for-updates = Provjeri dostupnost dopuna
-    .accesskey = d
-addon-updates-view-updates = Prikaži nedavne dopune
-    .accesskey = v
+addon-updates-check-for-updates = Traži nove verzije
+    .accesskey = T
+addon-updates-view-updates = Prikaži nedavna aktualiziranja
+    .accesskey = P
 
 # This menu item is a checkbox that toggles the default global behavior for
 # add-on update checking.
@@ -185,8 +185,8 @@ addon-updates-reset-updates-to-manual = Postavi ručno aktualiziranje za sve dod
 
 addon-updates-updating = Aktualiziranje dodataka
 addon-updates-installed = Tvoji su dodaci aktualizirani.
-addon-updates-none-found = Nema dopuna
-addon-updates-manual-updates-found = Prikaži dostupne dopune
+addon-updates-none-found = Nema novih verzija
+addon-updates-manual-updates-found = Prikaži dostupne nove verzije
 
 ## Add-on install/debug strings for page options menu
 
@@ -229,6 +229,8 @@ shortcuts-duplicate-warning-message2 =
 # Variables:
 #   $addon (string) - Name of the add-on
 shortcuts-exists = Već se koristi za { $addon }
+# Variables:
+#   $numberToShow (number) - Number of other elements available to show
 shortcuts-card-expand-button =
     { $numberToShow ->
         [one] Prikaži još { $numberToShow }
@@ -313,7 +315,7 @@ locale-disabled-heading = Onemogućeno
 sitepermission-enabled-heading = Aktivirano
 sitepermission-disabled-heading = Onemogućeno
 always-activate-button = Uvijek aktiviraj
-never-activate-button = Ne aktiviraj
+never-activate-button = Nikada ne aktiviraj
 addon-detail-author-label = Autor
 addon-detail-version-label = Verzija
 addon-detail-last-updated-label = Zadnje aktualiziranje
@@ -358,8 +360,12 @@ addon-detail-updates-label = Dozvoli automatska aktualiziranja
 addon-detail-updates-radio-default = Standardno
 addon-detail-updates-radio-on = Uključeno
 addon-detail-updates-radio-off = Isključeno
-addon-detail-update-check-label = Provjeri dostupnost dopuna
+addon-detail-update-check-label = Traži nove verzije
 install-update-button = Aktualiziraj
+# aria-label associated to the updates row to help screen readers to announce the group
+# of input controls being entered.
+addon-detail-group-label-updates =
+    .aria-label = { addon-detail-updates-label }
 # This is the tooltip text for the private browsing badge in about:addons. The
 # badge is the private browsing icon included next to the extension's name.
 addon-badge-private-browsing-allowed2 =
@@ -390,8 +396,8 @@ addon-badge-verified2 =
 
 ##
 
-available-updates-heading = Dostupne dopune
-recent-updates-heading = Nedavne dopune
+available-updates-heading = Dostupne nove verzije
+recent-updates-heading = Nedavna aktualiziranja
 release-notes-loading = Učitavanje…
 release-notes-error = Došlo je do greške pri učitavanju napomena o izdanju.
 addon-permissions-empty = Ovaj dodatak ne zahtjeva nikakve dozvole.
@@ -425,7 +431,7 @@ addon-page-options-button =
 ##   $name (string) - Name of the add-on.
 
 # Variables:
-#   $version (String): application version.
+#   $version (string) - Application version.
 details-notification-incompatible = Dodatak { $name } je nekompatibilan s { -brand-short-name } { $version }.
 # Variables:
 #   $version (string) - Application version.

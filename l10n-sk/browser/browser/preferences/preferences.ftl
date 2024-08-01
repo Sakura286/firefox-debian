@@ -57,6 +57,9 @@ category-experimental =
 pane-experimental-subtitle = Buďte obozretní
 pane-experimental-search-results-header = Experimenty prehliadača { -brand-short-name }: postupujte opatrne
 pane-experimental-description2 = Zmeny v pokročilej konfigurácii môžu ovplyvniť výkon a bezpečnosť prehliadača { -brand-short-name }.
+settings-pane-labs-title = { -firefoxlabs-brand-name }
+settings-category-labs =
+    .tooltiptext = { -firefoxlabs-brand-name }
 pane-experimental-description3 = Vyskúšajte naše experimentálne funkcie! Tieto funkcie sú vo vývoji a mohli by ovplyvniť fungovanie prehliadača { -brand-short-name }.
 pane-experimental-reset =
     .label = Obnoviť predvolené nastavenia
@@ -1114,8 +1117,11 @@ addressbar-locbar-quickactions-option =
     .accesskey = r
 addressbar-suggestions-settings = Zmeniť nastavenia pre návrhy vyhľadávania
 addressbar-locbar-showrecentsearches-option =
-    .label = zobraziť nedávne vyhľadávania
+    .label = Zobrazovať nedávne vyhľadávania
     .accesskey = e
+addressbar-locbar-showtrendingsuggestions-option =
+    .label = Zobrazovať návrhy populárnych vyhľadávaní
+    .accesskey = n
 addressbar-quickactions-learn-more = Ďalšie informácie
 
 ## Privacy Section - Content Blocking

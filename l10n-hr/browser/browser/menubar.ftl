@@ -9,6 +9,12 @@
 # NOTE: For Engineers, please don't re-use these strings outside of the menubar.
 
 
+# NOTE: For English locales, strings in this file should be in APA-style Title Case.
+# See https://apastyle.apa.org/style-grammar-guidelines/capitalization/title-case
+#
+# NOTE: For Engineers, please don't reuse these strings outside of the menubar.
+
+
 ## Application Menu (macOS only)
 
 menu-application-preferences =
@@ -30,19 +36,17 @@ menu-application-touch-bar =
 menu-quit =
     .label =
         { PLATFORM() ->
-            [windows] Izlaz
-           *[other] Izlaz
+            [windows] Zatvori
+           *[other] Zatvori
         }
     .accesskey =
         { PLATFORM() ->
-            [windows] I
-           *[other] I
+            [windows] Z
+           *[other] Z
         }
-
 # This menu-quit-mac string is only used on macOS.
 menu-quit-mac =
     .label = Zatvori { -brand-shorter-name }
-
 menu-about =
     .label = O { -brand-shorter-name }u
     .accesskey = O
@@ -143,6 +147,8 @@ menu-view-history-button =
     .label = Povijest
 menu-view-synced-tabs-sidebar =
     .label = Sinkronizirane kartice
+menu-view-megalist-sidebar =
+    .label = Lozinke
 menu-view-full-zoom =
     .label = Zumiraj
     .accesskey = Z
@@ -223,6 +229,9 @@ menu-history-undo-menu =
     .label = Nedavno zatvorene kartice
 menu-history-undo-window-menu =
     .label = Nedavno zatvoreni prozori
+# "Search" is a verb, as in "Search in History"
+menu-history-search =
+    .label = Pretraži povijest
 
 ## Bookmarks Menu
 
@@ -235,6 +244,9 @@ menu-bookmark-tab =
     .label = Zabilježi trenutačnu karticu …
 menu-edit-bookmark =
     .label = Uredi ovu zabilješku …
+# "Search" is a verb, as in "Search in bookmarks"
+menu-bookmarks-search =
+    .label = Pretraži zabilješke
 menu-bookmarks-all-tabs =
     .label = Dodaj sve kartice u zabilješke …
 menu-bookmarks-toolbar =
@@ -312,8 +324,8 @@ menu-help =
     .label = Pomoć
     .accesskey = P
 menu-get-help =
-    .label = Potraži pomoć
-    .accesskey = p
+    .label = Dobij pomoć
+    .accesskey = D
 menu-help-more-troubleshooting-info =
     .label = Više informacija za rješavanje problema
     .accesskey = v
@@ -328,6 +340,9 @@ menu-help-enter-troubleshoot-mode2 =
 menu-help-exit-troubleshoot-mode =
     .label = Isključi način rada za rješavanje problema
     .accesskey = m
+menu-help-switch-device =
+    .label = Prelazak na novi uređaj
+    .accesskey = P
 # Label of the Help menu item. Either this or
 # menu-help-notdeceptive is shown.
 menu-help-report-deceptive-site =
@@ -336,3 +351,5 @@ menu-help-report-deceptive-site =
 menu-help-not-deceptive =
     .label = Ovo nije obmanjujuća stranica…
     .accesskey = d
+menu-report-broken-site =
+    .label = Prijavi pokvarenu stranicu

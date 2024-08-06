@@ -57,6 +57,10 @@ category-experimental =
 pane-experimental-subtitle = Συνεχίστε με προσοχή
 pane-experimental-search-results-header = Πειράματα { -brand-short-name }: Συνεχίστε με προσοχή
 pane-experimental-description2 = Η αλλαγή παραμέτρων των σύνθετων ρυθμίσεων μπορεί να επηρεάσει την απόδοση ή την ασφάλεια του { -brand-short-name }.
+settings-pane-labs-title = { -firefoxlabs-brand-name }
+settings-category-labs =
+    .tooltiptext = { -firefoxlabs-brand-name }
+pane-experimental-description3 = Δοκιμάστε τις νέες μας λειτουργίες! Βρίσκονται υπό ανάπτυξη και εξέλιξη, γεγονός που θα μπορούσε να επηρεάσει τον τρόπο λειτουργίας του { -brand-short-name }.
 pane-experimental-reset =
     .label = Επαναφορά προεπιλογών
     .accesskey = Ε
@@ -972,14 +976,6 @@ autofill-payment-methods-checkbox-submessage = Περιλαμβάνει πιστ
     .accesskey = Π
 autofill-saved-payment-methods-button = Αποθηκευμένες μέθοδοι πληρωμής
     .accesskey = κ
-autofill-reauth-checkbox =
-    { PLATFORM() ->
-        [macos] Απαίτηση ελέγχου ταυτότητας από το macOS για τη συμπλήρωση και την επεξεργασία των μεθόδων πληρωμής.
-        [windows] Απαίτηση ελέγχου ταυτότητας από τα Windows για τη συμπλήρωση και την επεξεργασία των μεθόδων πληρωμής.
-        [linux] Απαίτηση ελέγχου ταυτότητας από το Linux για τη συμπλήρωση και την επεξεργασία των μεθόδων πληρωμής.
-       *[other] Απαίτηση ελέγχου ταυτότητας για τη συμπλήρωση και την επεξεργασία των μεθόδων πληρωμής.
-    }
-    .accesskey = ο
 # This operation requires the user to authenticate with the operating system (device sign-in)
 autofill-reauth-payment-methods-checkbox = Απαίτηση σύνδεσης μέσω συσκευής για συμπλήρωση και διαχείριση μεθόδων πληρωμής
     .accesskey = σ
@@ -1118,6 +1114,9 @@ addressbar-locbar-quickactions-option =
 addressbar-suggestions-settings = Αλλαγή προτιμήσεων για τις προτάσεις μηχανών αναζήτησης
 addressbar-locbar-showrecentsearches-option =
     .label = Εμφάνιση πρόσφατων αναζητήσεων
+    .accesskey = φ
+addressbar-locbar-showtrendingsuggestions-option =
+    .label = Εμφάνιση δημοφιλών προτάσεων αναζήτησης
     .accesskey = φ
 addressbar-quickactions-learn-more = Μάθετε περισσότερα
 
@@ -1309,6 +1308,14 @@ privacy-segmentation-radio-off =
     .label = Χρήση προτάσεων του { -brand-product-name }
 privacy-segmentation-radio-on =
     .label = Εμφάνιση λεπτομερών πληροφοριών
+
+## Privacy Section - Website Advertising Preferences
+
+website-advertising-header = Προτιμήσεις διαφημίσεων ιστοτόπων
+website-advertising-private-attribution =
+    .label = Να επιτρέπεται στους ιστοτόπους η εκτέλεση διαφημιστικών μετρήσεων με σεβασμό στο απόρρητο
+    .accesskey = α
+website-advertising-private-attribution-description = Αυτή η επιλογή βοηθά τους ιστοτόπους να κατανοήσουν την απόδοση των διαφημίσεών τους, χωρίς να συλλέγονται δεδομένα σχετικά με εσάς.
 
 ## Privacy Section - Security
 ##

@@ -344,6 +344,9 @@ has-seccomp-bpf = Seccomp-BPF (Ñehenói mboguaha rehegua)
 has-seccomp-tsync = Seccomp mba’eapo’i ñembojuehe
 has-user-namespaces = Poruhára réra rehegua pa’ũ
 has-privileged-user-namespaces = Umi poruhára réra pa’ũ mba’eapo momba’evévape g̃uarã
+# Variables
+# $status (string) - Boolean value of hasUserNamespaces (should only be false when support-user-namespaces-unavailable is used)
+support-user-namespaces-unavailable = { $status } — Ko apopyvusu nomoneĩri ko tembiapoite. Kóva omochi’ĩkuaa { -brand-short-name } rekorosã rehegua.
 can-sandbox-content = Sandboxing rembiapo retepy
 can-sandbox-media = Sandboxing marandu me’ẽha mba’ejoajurã
 content-sandbox-level = Sandbox Level rembiapo retepy
@@ -411,6 +414,20 @@ support-printing-clear-settings-button = Emboguete ñemoĩporã monguatiagua ño
 support-printing-modified-settings = Ñemoĩporã monguatiagua moabuepyre
 support-printing-prefs-name = Téra
 support-printing-prefs-value = Tepykue
+
+## Remote Settings sections
+
+support-remote-settings-title = Ñemboheko okágui
+support-remote-settings-status = Tekotee
+support-remote-settings-status-ok = MONEĨ
+# Status when synchronization is not working.
+support-remote-settings-status-broken = Ndoikói
+support-remote-settings-last-check = Jehechajey ramovéva
+support-remote-settings-local-timestamp = Aravo apegua
+support-remote-settings-sync-history = Tembiasakue
+support-remote-settings-sync-history-status = Tekotee
+support-remote-settings-sync-history-datetime = Mba’ekuaarã
+support-remote-settings-sync-history-infos = Marandu
 
 ## Normandy sections
 

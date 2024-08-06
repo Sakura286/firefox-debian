@@ -57,6 +57,10 @@ category-experimental =
 pane-experimental-subtitle = 주의해서 사용하세요
 pane-experimental-search-results-header = { -brand-short-name } 실험: 주의해서 사용하세요
 pane-experimental-description2 = 고급 설정을 변경하면 { -brand-short-name }의 성능 또는 보안에 영향을 줄 수 있습니다.
+settings-pane-labs-title = { -firefoxlabs-brand-name }
+settings-category-labs =
+    .tooltiptext = { -firefoxlabs-brand-name }
+pane-experimental-description3 = 실험 기능을 사용해 보세요! 개발 및 진화 중이므로 { -brand-short-name } 작동 방식에 영향을 미칠 수 있습니다.
 pane-experimental-reset =
     .label = 기본값으로 복원
     .accesskey = R
@@ -393,7 +397,7 @@ update-application-title = { -brand-short-name } 업데이트
 update-application-description = { -brand-short-name }가 최상의 성능, 안정성, 보안을 유지할 수 있도록 최신 버전으로 유지하세요.
 # Variables:
 # $version (string) - Firefox version
-update-application-version = 버전 { $version } <a data-l10n-name="learn-more">새 기능</a>
+update-application-version = { $version } 버전 <a data-l10n-name="learn-more">새 기능</a>
 update-history =
     .label = 업데이트 기록 보기…
     .accesskey = p
@@ -1095,6 +1099,9 @@ addressbar-suggestions-settings = 검색 엔진 제안 설정 변경
 addressbar-locbar-showrecentsearches-option =
     .label = 최근 검색 표시
     .accesskey = r
+addressbar-locbar-showtrendingsuggestions-option =
+    .label = 인기 검색어 제안 표시
+    .accesskey = t
 addressbar-quickactions-learn-more = 더 알아보기
 
 ## Privacy Section - Content Blocking

@@ -57,6 +57,10 @@ category-experimental =
 pane-experimental-subtitle = Haltu áfram með varúð
 pane-experimental-search-results-header = { -brand-short-name } tilraunir: Haltu áfram með varúð
 pane-experimental-description2 = Breyting á ítarlegum stillingum getur haft áhrif á afköst eða öryggi { -brand-short-name }.
+settings-pane-labs-title = { -firefoxlabs-brand-name }
+settings-category-labs =
+    .tooltiptext = { -firefoxlabs-brand-name }
+pane-experimental-description3 = Prófaðu tilraunaeiginleikana okkar! Þeir eru í vinnslu og þróun, sem gæti haft áhrif á hvernig { -brand-short-name } virkar.
 pane-experimental-reset =
     .label = Endurheimta sjálfgefin gildi
     .accesskey = r
@@ -1111,6 +1115,9 @@ addressbar-suggestions-settings = Breyta stillingum fyrir ábendingar leitarvél
 addressbar-locbar-showrecentsearches-option =
     .label = Sýna nýlegar leitir
     .accesskey = r
+addressbar-locbar-showtrendingsuggestions-option =
+    .label = Sýna vinsælar leitartillögur
+    .accesskey = t
 addressbar-quickactions-learn-more = Kanna nánar
 
 ## Privacy Section - Content Blocking

@@ -57,6 +57,10 @@ category-experimental =
 pane-experimental-subtitle = 調整設定前請務必小心！
 pane-experimental-search-results-header = { -brand-short-name } 實驗功能: 調整設定前請務必小心！
 pane-experimental-description2 = 調整進階設定，可能會影響 { -brand-short-name } 的效能或安全性。
+settings-pane-labs-title = { -firefoxlabs-brand-name }
+settings-category-labs =
+    .tooltiptext = { -firefoxlabs-brand-name }
+pane-experimental-description3 = 試試看我們的實驗性功能！這些功能還在開發與進化中，可能會影響 { -brand-short-name } 運作方式。
 pane-experimental-reset =
     .label = 回復為預設值
     .accesskey = R
@@ -1099,6 +1103,9 @@ addressbar-suggestions-settings = 修改搜尋建議偏好設定
 addressbar-locbar-showrecentsearches-option =
     .label = 顯示近期搜尋項目
     .accesskey = r
+addressbar-locbar-showtrendingsuggestions-option =
+    .label = 顯示熱門搜尋建議
+    .accesskey = t
 addressbar-quickactions-learn-more = 了解更多
 
 ## Privacy Section - Content Blocking

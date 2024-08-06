@@ -57,6 +57,10 @@ category-experimental =
 pane-experimental-subtitle = Gå varsamt til verks
 pane-experimental-search-results-header = { -brand-short-name }-eksperiment: Fortset med varsemd
 pane-experimental-description2 = Endrar du avanserte konfigurasjonsinnstillingar kan det påverke yting eller sikkerheit i { -brand-short-name }.
+settings-pane-labs-title = { -firefoxlabs-brand-name }
+settings-category-labs =
+    .tooltiptext = { -firefoxlabs-brand-name }
+pane-experimental-description3 = Prøv dei eksperimentelle funksjonane våre! Dei er framleis under utvikling og vert kontinuerleg forbetra, noko som kan påverke korleis { -brand-short-name } fungerer.
 pane-experimental-reset =
     .label = Gjenopprett standard
     .accesskey = G
@@ -94,7 +98,7 @@ extension-controlling-password-saving = <img data-l10n-name="icon"/> <strong>{ $
 extension-controlling-web-notifications = <img data-l10n-name="icon"/> <strong>{ $name }</strong> kontrollerer denne innstillinga.
 # This string is shown to notify the user that Container Tabs
 # are being enabled by an extension.
-extension-controlling-privacy-containers = <img data-l10n-name="icon"/> <strong>{ $name }</strong> krev innhaldsfaner.
+extension-controlling-privacy-containers = <img data-l10n-name="icon"/> <strong>{ $name }</strong> krev behaldarfaner.
 # This string is shown to notify the user that their content blocking "All Detected Trackers"
 # preferences are being controlled by an extension.
 extension-controlling-websites-content-blocking-all-trackers = <img data-l10n-name="icon"/> <strong>{ $name }</strong> kontrollerer denne innstillinga.
@@ -170,26 +174,26 @@ show-tabs-in-taskbar =
     .label = Vis førehandsvising av faner i Windows-oppgåvelinja
     .accesskey = s
 browser-containers-enabled =
-    .label = Aktiver innhaldsfaner
+    .label = Aktiver behaldarfaner
     .accesskey = k
 browser-containers-learn-more = Les meir
 browser-containers-settings =
     .label = Innstillingar…
     .accesskey = I
-containers-disable-alert-title = Late att alle innhaldsfaner?
+containers-disable-alert-title = Late att alle behaldarfaner?
 
 ## Variables:
 ##   $tabCount (number) - Number of tabs
 
 containers-disable-alert-desc =
     { $tabCount ->
-        [one] Dersom du deaktiverer innhaldsfaner no, vil { $tabCount } innhaldsfane bli stengt. Er du sikker på at du vil deaktivere innhaldsfaner?
-       *[other] Dersom du deaktiverer innhaldsfaner no, vil { $tabCount } innhaldsfaner bli stengt. Er du sikker på at du vil deaktivere innhaldsfaner?
+        [one] Dersom du deaktiverer behaldarfaner no, vil { $tabCount } innhaldsfane bli stengt. Er du sikker på at du vil deaktivere behaldarfaner?
+       *[other] Dersom du deaktiverer behaldarfaner no, vil { $tabCount } behaldarfaner bli stengt. Er du sikker på at du vil deaktivere behaldarfaner?
     }
 containers-disable-alert-ok-button =
     { $tabCount ->
         [one] Lat att { $tabCount } innhaldsfane
-       *[other] Lat att { $tabCount } innhaldsfaner
+       *[other] Lat att { $tabCount } behaldarfaner
     }
 
 ##
@@ -680,7 +684,7 @@ search-keyword-warning-bookmark = Du har valt eit nøkkelord som allereie vert b
 
 containers-back-button2 =
     .aria-label = Tilbake til innstillingar
-containers-header = Innhaldsfaner
+containers-header = Behaldarfaner
 containers-add-button =
     .label = Legg til ny behaldar
     .accesskey = L
@@ -972,14 +976,6 @@ autofill-payment-methods-checkbox-submessage = Inkluderer kreditt- og debetkort
     .accesskey = I
 autofill-saved-payment-methods-button = Lagra betaslingsmetodar
     .accesskey = a
-autofill-reauth-checkbox =
-    { PLATFORM() ->
-        [macos] Krev macOS-autentisering for å fylle ut og redigere betalingsmåtar.
-        [windows] Krev Windows-autentisering for å fylle ut og redigere betalingsmåtar.
-        [linux] Krev Linux-autentisering for å fylle ut og redigere betalingsmåtar.
-       *[other] Krev autentisering for å fylle ut og redigere betalingsmåtar.
-    }
-    .accesskey = a
 # This operation requires the user to authenticate with the operating system (device sign-in)
 autofill-reauth-payment-methods-checkbox = Krev einingsinnlogging for å fylle ut og behandle betalingsmåtar
     .accesskey = o
@@ -1163,11 +1159,11 @@ content-blocking-unvisited-cookies = Infokapslar frå ikkje-besøkte nettsider
 content-blocking-all-windows-tracking-content = Sporingsinnhald i alle vindauge
 content-blocking-all-cross-site-cookies = Alle infokapslar på tvers av nettstadar
 content-blocking-cryptominers = Kryptoutvinnarar
-content-blocking-fingerprinters = Fingerprinters
+content-blocking-fingerprinters = Nettlesaravtrykk
 # The known fingerprinters are those that are known for collecting browser fingerprints from user devices. And
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
-content-blocking-known-and-suspected-fingerprinters = Kjende og mistenkte nettlesaravtrykksporarar
+content-blocking-known-and-suspected-fingerprinters = Kjende og mistenkte nettlesaravtrykk
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 
@@ -1211,12 +1207,12 @@ content-blocking-fingerprinters-label =
 #
 # The known fingerprinters are those that are known for collecting browser fingerprints from user devices.
 content-blocking-known-fingerprinters-label =
-    .label = Kjende nettlesaravtrykksporarar
+    .label = Kjende nettlesaravtrykk
     .accesskey = K
 # The suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-suspected-fingerprinters-label =
-    .label = Mistenkte nettlesaravtrykksporarar
+    .label = Mistenkte nettlesaravtrykk
     .accesskey = M
 
 ## Privacy Section - Tracking
@@ -1309,6 +1305,14 @@ privacy-segmentation-radio-off =
     .label = Bruk { -brand-product-name }-tilrådingar
 privacy-segmentation-radio-on =
     .label = Vis detaljert informasjon
+
+## Privacy Section - Website Advertising Preferences
+
+website-advertising-header = Annonseinnstillingar for nettstad
+website-advertising-private-attribution =
+    .label = Tillat nettsteadar å utføre personvernbevarande annonsemåling
+    .accesskey = a
+website-advertising-private-attribution-description = Dette hjelper nettstadar med å forstå korleis annonsane deira fungerer utan å samle inn data om deg.
 
 ## Privacy Section - Security
 ##

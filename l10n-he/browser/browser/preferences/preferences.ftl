@@ -57,6 +57,10 @@ category-experimental =
 pane-experimental-subtitle = נא להמשיך בזהירות
 pane-experimental-search-results-header = ניסויים של { -brand-short-name }: נא להמשיך בזהירות
 pane-experimental-description2 = שינוי הגדרות התצורה המתקדמות עשוי להשפיע על הביצועים או אבטחה של { -brand-short-name }.
+settings-pane-labs-title = { -firefoxlabs-brand-name }
+settings-category-labs =
+    .tooltiptext = { -firefoxlabs-brand-name }
+pane-experimental-description3 = נסו את התכונות הניסיוניות שלנו! הן בתהליך פיתוח ומשתדרגות עם הזמן, מה שעשוי להשפיע על האופן שבו { -brand-short-name } עובד.
 pane-experimental-reset =
     .label = שחזור ברירות מחדל
     .accesskey = ש
@@ -969,14 +973,6 @@ autofill-payment-methods-checkbox-submessage = כולל כרטיסי אשראי 
     .accesskey = כ
 autofill-saved-payment-methods-button = אמצעי תשלום שמורים
     .accesskey = א
-autofill-reauth-checkbox =
-    { PLATFORM() ->
-        [macos] לדרוש אימות של macOS כדי למלא ולערוך אמצעי תשלום.
-        [windows] לדרוש אימות של Windows כדי למלא ולערוך אמצעי תשלום.
-        [linux] לדרוש אימות של Linux כדי למלא ולערוך אמצעי תשלום.
-       *[other] לדרוש אימות כדי למלא ולערוך אמצעי תשלום.
-    }
-    .accesskey = ל
 # This operation requires the user to authenticate with the operating system (device sign-in)
 autofill-reauth-payment-methods-checkbox = לדרוש פרטי התחברות של המכשיר כדי למלא ולנהל אמצעי תשלום
     .accesskey = ד
@@ -1116,6 +1112,9 @@ addressbar-suggestions-settings = שינוי העדפות של הצעות מנו
 addressbar-locbar-showrecentsearches-option =
     .label = הצגת חיפושים אחרונים
     .accesskey = ח
+addressbar-locbar-showtrendingsuggestions-option =
+    .label = הצגת הצעות חיפוש פופולריים
+    .accesskey = פ
 addressbar-quickactions-learn-more = מידע נוסף
 
 ## Privacy Section - Content Blocking
@@ -1305,6 +1304,14 @@ privacy-segmentation-radio-off =
     .label = שימוש בהצעות של { -brand-product-name }
 privacy-segmentation-radio-on =
     .label = הצגת מידע מפורט
+
+## Privacy Section - Website Advertising Preferences
+
+website-advertising-header = העדפות פרסום באתרים
+website-advertising-private-attribution =
+    .label = לאפשר לאתרים לבצע מדידות על פרסומות באופן ששומר על הפרטיות
+    .accesskey = מ
+website-advertising-private-attribution-description = אפשרות זו מסייעת לאתרים להבין את ביצועי הפרסומות שלהם מבלי לאסוף עליך מידע.
 
 ## Privacy Section - Security
 ##

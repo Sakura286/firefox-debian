@@ -648,6 +648,21 @@ urlbar-group-quickactions =
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
     .label = Nedavna iskanja
+# The header shown above trending results.
+# Variables:
+#  $engine (String): the name of the search engine providing the trending suggestions
+urlbar-group-trending =
+    .label = Trenutno priljubljeno – { $engine }
+# The result menu labels shown next to trending results.
+urlbar-result-menu-trending-dont-show =
+    .label = Ne prikazuj trenutno priljubljenih iskanj
+    .accesskey = N
+urlbar-result-menu-trending-why =
+    .label = Zakaj se to prikazuje?
+    .accesskey = Z
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-trending-dismissal-acknowledgment = Hvala za povratne informacije. Trenutno priljubljena iskanja se ne bodo več prikazovala.
 
 ## Reader View toolbar buttons
 
@@ -998,6 +1013,10 @@ firefox-relay-offer-legal-notice = S klikom na "Uporabi e-poštno masko" se stri
 popup-notification-addon-install-unsigned =
     .value = (Nepotrjeno)
 popup-notification-xpinstall-prompt-learn-more = Več o varni namestitvi dodatkov
+# Note: Access key is set to P to match "Private" in the corresponding localized label.
+popup-notification-addon-privatebrowsing-checkbox =
+    .label = Delovanje v zasebnih oknih
+    .accesskey = z
 
 ## Pop-up warning
 

@@ -115,6 +115,11 @@ tabbrowser-confirm-caretbrowsing-checkbox = Να μην εμφανιστεί α�
 
 tabbrowser-confirm-close-duplicate-tabs-title = Προσοχή
 tabbrowser-confirm-close-duplicate-tabs-text = Θα παραμείνει ανοικτή η τελευταία ενεργή καρτέλα
+tabbrowser-confirm-close-all-duplicate-tabs-title = Κλείσιμο διπλών καρτελών;
+tabbrowser-confirm-close-all-duplicate-tabs-text =
+    Θα κλείσουμε τις διπλές καρτέλες σε αυτό το παράθυρο. Η τελευταία ενεργή
+    καρτέλα θα παραμείνει ανοικτή.
+tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Κλείσιμο καρτελών
 
 ##
 

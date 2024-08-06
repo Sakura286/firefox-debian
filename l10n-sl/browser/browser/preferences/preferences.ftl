@@ -57,6 +57,9 @@ category-experimental =
 pane-experimental-subtitle = Nadaljujte previdno
 pane-experimental-search-results-header = { -brand-short-name }ovi poskusi: nadaljujte previdno
 pane-experimental-description2 = Spreminjanje naprednih nastavitev lahko vpliva na delovanje ali varnost { -brand-short-name(sklon: "rodilnik") }.
+settings-pane-labs-title = { -firefoxlabs-brand-name }
+settings-category-labs =
+    .tooltiptext = { -firefoxlabs-brand-name }
 pane-experimental-reset =
     .label = Ponastavi privzeto
     .accesskey = P
@@ -1298,6 +1301,10 @@ privacy-segmentation-radio-off =
     .label = Uporabi priporočila { -brand-product-name(sklon: "rodilnik") }
 privacy-segmentation-radio-on =
     .label = Prikaži podrobne informacije
+
+## Privacy Section - Website Advertising Preferences
+
+website-advertising-header = Nastavitve oglaševanja spletnih mest
 
 ## Privacy Section - Security
 ##

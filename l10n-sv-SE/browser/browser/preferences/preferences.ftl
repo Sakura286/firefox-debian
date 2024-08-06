@@ -57,6 +57,10 @@ category-experimental =
 pane-experimental-subtitle = Fortsätt med försiktighet
 pane-experimental-search-results-header = { -brand-short-name } Experiment: Fortsätt med försiktighet
 pane-experimental-description2 = Att ändra avancerade konfigurationsinställningar kan påverka prestanda eller säkerhet för { -brand-short-name }.
+settings-pane-labs-title = { -firefoxlabs-brand-name }
+settings-category-labs =
+    .tooltiptext = { -firefoxlabs-brand-name }
+pane-experimental-description3 = Ge våra experimentella funktioner ett försök! De är under utveckling och utvecklas, vilket kan påverka hur { -brand-short-name } fungerar.
 pane-experimental-reset =
     .label = Återställ standard
     .accesskey = t
@@ -1111,6 +1115,9 @@ addressbar-suggestions-settings = Ändra inställningar för förslag från sök
 addressbar-locbar-showrecentsearches-option =
     .label = Visa senaste sökningar
     .accesskey = s
+addressbar-locbar-showtrendingsuggestions-option =
+    .label = Visa populära sökförslag
+    .accesskey = V
 addressbar-quickactions-learn-more = Läs mer
 
 ## Privacy Section - Content Blocking

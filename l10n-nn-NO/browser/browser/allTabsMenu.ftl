@@ -6,7 +6,7 @@
 all-tabs-menu-search-tabs =
     .label = Søk i faner
 all-tabs-menu-new-user-context =
-    .label = Ny innhaldsfane
+    .label = Ny behaldarfane
 all-tabs-menu-hidden-tabs =
     .label = Gøymde faner
 all-tabs-menu-manage-user-context =
@@ -14,3 +14,5 @@ all-tabs-menu-manage-user-context =
     .accesskey = H
 all-tabs-menu-close-duplicate-tabs =
     .label = Lat att duplikatfaner
+all-tabs-menu-close-all-duplicate-tabs =
+    .label = Lat att alle duplikatfaner

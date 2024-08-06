@@ -1,5 +1,3 @@
-fixes/Bug-1909566-pixman-Adjust-arm-assembly-for-binutils-.patch
-fixes/Bug-1905018-Fix-logctx-type-in-dovi_rpu-stub.-r-medi.patch
 debian-hacks/Avoid-wrong-sessionstore-data-to-keep-windows-out-of.patch
 debian-hacks/Add-another-preferences-directory-for-applications-p.patch
 debian-hacks/Add-a-2-minutes-timeout-on-xpcshell-tests.patch

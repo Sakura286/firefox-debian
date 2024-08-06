@@ -413,7 +413,7 @@ update-application-manual =
 update-application-background-enabled =
     .label = { -brand-short-name } ධාවනය නොවන විට
     .accesskey = W
-update-application-warning-cross-user-setting = මෙම සැකසුම සියළුම වින්ඩෝස් ගිණුම් සහ { -brand-short-name } ස්ථාපිතය භාවිතා කරන { -brand-short-name } සියළුම පැතිකඩ සඳහා අදාළ වේ.
+update-application-warning-cross-user-setting = මෙම සැකසුම සියලුම වින්ඩෝස් ගිණුම් සහ { -brand-short-name } ස්ථාපිතය භාවිතා කරන { -brand-short-name } පැතිකඩ සියල්ල සඳහා අදාළ වේ.
 update-application-use-service =
     .label = යාවත්කාල ස්ථාපනයට පසුබිම් සේවාවක්  යොදාගන්න
     .accesskey = b
@@ -750,6 +750,7 @@ sync-currently-syncing-logins-passwords = පිවිසුම් සහ මු
 sync-currently-syncing-passwords = මුරපද
 sync-currently-syncing-addresses = ලිපින
 sync-currently-syncing-creditcards = ණය පත්
+sync-currently-syncing-payment-methods = ගෙවීම් ක්‍රම
 sync-currently-syncing-addons = එක්කහු
 sync-currently-syncing-settings = සැකසුම්
 sync-change-options =
@@ -792,6 +793,10 @@ sync-engine-creditcards =
     .label = ණය පත්
     .tooltiptext = නම්, අංක හා කල් ඉකුත්වන දින (වැඩතලයට පමණි)
     .accesskey = C
+sync-engine-payment-methods2 =
+    .label = ගෙවීම් ක්‍රම
+    .tooltiptext = නම්, පත් අංක සහ ඉකුත් වන දින
+    .accesskey = n
 sync-engine-addons =
     .label = එක්කහු
     .tooltiptext = ෆයර්ෆොක්ස් වැඩතලය සඳහා එක්කහු හා තේමා
@@ -864,6 +869,9 @@ forms-breach-alerts =
 forms-breach-alerts-learn-more-link = තව දැනගන්න
 preferences-relay-integration-checkbox =
     .label = ඔබගේ වි-තැපැල් ලිපිනය රැක ගැනීමට { -relay-brand-name } වි-තැපැල් වැස්ම යෝජනා කරන්න
+preferences-relay-integration-checkbox2 =
+    .label = ඔබගේ වි-තැපැල් ලිපිනය රැක ගැනීමට { -relay-brand-name } වි-තැපැල් වැස්ම යෝජනා කරන්න
+    .accesskey = r
 relay-integration-learn-more-link = තව දැනගන්න
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-logins-and-passwords =
@@ -882,6 +890,9 @@ forms-saved-passwords =
 forms-primary-pw-use =
     .label = ප්‍රාථමික මුරපදයක් යොදා ගන්න
     .accesskey = U
+# This operation requires the user to authenticate with the operating system (device sign-in)
+forms-os-reauth =
+    .label = මුරපද පිරවීම සහ කළමනාකරණයට උපාංගයේ පිවිසුම වුවමනාය
 forms-primary-pw-learn-more-link = තව දැනගන්න
 # This string uses the former name of the Primary Password feature
 # ("Master Password" in English) so that the preferences can be found
@@ -902,6 +913,7 @@ forms-windows-sso =
     .label = මයික්‍රොසොෆ්ට්, වැඩ හා පාසල් ගිණුම් සඳහා වින්ඩෝස් තනි පිවිසුමට ඉඩ දෙන්න
 forms-windows-sso-learn-more-link = තව දැනගන්න
 forms-windows-sso-desc = ඔබගේ උපාංග සැකසුම් තුළ ගිණුම් කළමනාකරණය
+windows-passkey-settings-label = පද්ධතියේ සැකසුම් තුළ මුරයතුරු කළමනාකරණය කරන්න
 
 ## OS Authentication dialog
 
@@ -913,6 +925,12 @@ primary-password-os-auth-dialog-message-win = ප්‍රාථමික මු
 # notes are only valid for English. Please test in your locale.
 primary-password-os-auth-dialog-message-macosx = ප්‍රාථමික මුරපදයක් සාදන්න
 master-password-os-auth-dialog-caption = { -brand-full-name }
+# The macOS string is preceded by the operating system with "Firefox is trying to ".
+autofill-creditcard-os-dialog-message =
+    { PLATFORM() ->
+        [macos] ගෙවීම් ක්‍රම සඳහා සැකසුම් වෙනස් කිරීම
+       *[other] { -brand-short-name } ගෙවීම් ක්‍රම සඳහා සැකසුම් වෙනස් කිරීමට උත්සාහ කරයි. මෙයට ඉඩ දීමට ඔබගේ උපාංගයේ පිවිසුම භාවිතා කරන්න.
+    }
 
 ## Privacy section - Autofill
 
@@ -920,6 +938,15 @@ autofill-addresses-checkbox = ලිපින සුරැකීම හා ප�
     .accesskey = a
 autofill-saved-addresses-button = සුරැකි ලිපින
     .accesskey = S
+autofill-payment-methods-checkbox-message = ගෙවීම් ක්‍රම සුරකින්න සහ පුරවන්න
+    .accesskey = m
+autofill-payment-methods-checkbox-submessage = ණය සහ බැරපත් ඇතුළත් වේ
+    .accesskey = I
+autofill-saved-payment-methods-button = සුරැකි ගෙවීම් ක්‍රම
+    .accesskey = v
+# This operation requires the user to authenticate with the operating system (device sign-in)
+autofill-reauth-payment-methods-checkbox = ගෙවීම් ක්‍රම පිරවීමට සහ කළමනාකරණයට උපාංගයේ පිවිසුම වුවමනාය
+    .accesskey = o
 
 ## Privacy Section - History
 
@@ -1240,6 +1267,7 @@ website-advertising-header = අඩවි දැන්වීම්කරණ අ�
 website-advertising-private-attribution =
     .label = අඩවි වලට රහස්‍යතා ප්‍රරක්ෂණ දැන්වීම් මාපනයට ඉඩදෙන්න
     .accesskey = a
+website-advertising-private-attribution-description = මෙය අඩවි වලට ඔබ ගැන දත්ත රැස් නොකර ඔවුන්ගේ දැන්වීම් ක්‍රියා කරන ආකාරය තේරුම් ගැනීමට උදව් කරයි.
 
 ## Privacy Section - Security
 ##
@@ -1271,6 +1299,9 @@ certs-view =
 certs-devices =
     .label = ආරක්‍ෂණ උපාංග
     .accesskey = D
+certs-thirdparty-toggle =
+    .label = ඔබ ස්ථාපනය කරන තෙවන පාර්ශ්ව මූල සහතික ස්වයංක්‍රීයව විශ්වාසයට { -brand-short-name } වෙත ඉඩ දෙන්න
+    .accesskey = t
 space-alert-over-5gb-settings-button =
     .label = සැකසුම් අරින්න
     .accesskey = O

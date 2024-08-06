@@ -22,9 +22,9 @@ about-private-browsing-not-private = Trenutačno nisi u privatnom prozoru.
 about-private-browsing-info-description-private-window = Privatni prozor: { -brand-short-name } čisti tvoju povijest pretraživanja i pregledavanja kada zatvoriš sve privatne prozore. Ovo te ne čini anonimnim.
 about-private-browsing-info-description-simplified = { -brand-short-name } čisti tvoju povijest pretraživanja i pregledavanja kada zatvoriš sve privatne prozore, ali ovo te ne čini anonimnim.
 about-private-browsing-learn-more-link = Saznaj više
-about-private-browsing-hide-activity = Sakrij svoju aktivnost i lokaciju, gdje god da pregledavaš
-about-private-browsing-get-privacy = Zaštiti svoju privatnost gdje god da surfaš
-about-private-browsing-hide-activity-1 = Sakrij svoju aktivnost pregledavanja pomoću { -mozilla-vpn-brand-name }-a. Jedan klik stvara sigurnu vezu, čak i na javnom WiFi-ju.
+about-private-browsing-hide-activity = Sakrij svoju aktivnost i mjesto svuda gdje pregledavaš
+about-private-browsing-get-privacy = Zaštiti svoju privatnost svugdje gdje pregledavaš
+about-private-browsing-hide-activity-1 = Sakrij svoju aktivnost pregledavanja i mjesto pomoću { -mozilla-vpn-brand-name }. Jedan klik stvara sigurnu vezu, čak i putem javne WiFi mreže.
 about-private-browsing-prominent-cta = Sačuvaj privatnost uz { -mozilla-vpn-brand-name }
 about-private-browsing-focus-promo-cta = Preuzmi { -focus-brand-name }
 about-private-browsing-focus-promo-header = { -focus-brand-name }: Privatno pregledavanje na putu
@@ -63,8 +63,18 @@ about-private-browsing-pin-promo-title = Bez spremljenih kolačića ili povijest
 
 ## Strings used in a promotion message for cookie banner reduction
 
+# Simplified version of the headline if the original text doesn't work
+# in your language: `See fewer cookie requests`.
+about-private-browsing-cookie-banners-promo-header = Vidite manje zahtjeva za kolačiće!
+about-private-browsing-cookie-banners-promo-button = Smanjite pojavljivanje dijaloga kolačića
+about-private-browsing-cookie-banners-promo-message = Dopustite { -brand-short-name }u da automatski odgovori na skočne prozore kolačića tako da se možete vratiti pregledavanju bze ometanja. { -brand-short-name } će odbiti sve zahtjeve ukoliko je moguće.
+# Simplified version of the headline if the original text doesn't work
+# in your language: `{ -brand-short-name } will show fewer cookie requests`
+about-private-browsing-cookie-banners-promo-heading = { -brand-short-name } se brine za skočne prozore kolačića umjesto vas
+about-private-browsing-cookie-banners-promo-body = Sada automatski odbijamo mnoge zahtjeve za kolačiće tako da ćete biti manje praćeni i možete pregledavati bez ometanja.
 
 ## Strings for Felt Privacy v1 experiments in 119
 
 about-private-browsing-felt-privacy-v1-info-header = Ne ostavljaj tragove na ovom uređaju.
+about-private-browsing-felt-privacy-v1-info-body = { -brand-short-name } briše kolačiće, povijest i podatke web stranica kada zatvoriš sve svoje privatne prozore.
 about-private-browsing-felt-privacy-v1-info-link = Tko može vidjeti moju aktivnost?

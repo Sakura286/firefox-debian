@@ -60,6 +60,7 @@ pane-experimental-description2 = การเปลี่ยนแปลงก�
 settings-pane-labs-title = { -firefoxlabs-brand-name }
 settings-category-labs =
     .tooltiptext = { -firefoxlabs-brand-name }
+pane-experimental-description3 = ลองใช้คุณลักษณะทดลองของเรา! คุณลักษณะเหล่านั้นกำลังอยู่ระหว่างพัฒนาและปรับปรุง ซึ่งอาจส่งผลต่อการทำงานของ { -brand-short-name }
 pane-experimental-reset =
     .label = เรียกคืนค่าเริ่มต้น
     .accesskey = R
@@ -1098,6 +1099,9 @@ addressbar-suggestions-settings = เปลี่ยนการกำหนด�
 addressbar-locbar-showrecentsearches-option =
     .label = แสดงการค้นหาล่าสุด
     .accesskey = ล
+addressbar-locbar-showtrendingsuggestions-option =
+    .label = แสดงข้อเสนอแนะการค้นหาที่กำลังมาแรง
+    .accesskey = ม
 addressbar-quickactions-learn-more = เรียนรู้เพิ่มเติม
 
 ## Privacy Section - Content Blocking
@@ -1291,6 +1295,11 @@ privacy-segmentation-radio-on =
 
 ## Privacy Section - Website Advertising Preferences
 
+website-advertising-header = การกำหนดลักษณะการโฆษณาในเว็บไซต์
+website-advertising-private-attribution =
+    .label = เปิดให้เว็บไซต์ทำการวัดผลโฆษณาได้โดยปกป้องความเป็นส่วนตัว
+    .accesskey = ป
+website-advertising-private-attribution-description = ตัวเลือกนี้จะช่วยให้ไซต์ต่างๆ สามารถเข้าใจถึงผลตอบรับของโฆษณาได้โดยไม่ต้องรวบรวมข้อมูลเกี่ยวกับตัวคุณ
 
 ## Privacy Section - Security
 ##
@@ -1338,10 +1347,16 @@ httpsonly-description = HTTPS จะจัดให้มีการเชื�
 httpsonly-learn-more = เรียนรู้เพิ่มเติม
 httpsonly-radio-enabled =
     .label = เปิดใช้งานโหมด HTTPS-Only ในหน้าต่างทั้งหมด
+httpsonly-radio-enabled2 =
+    .label = ใช้ HTTPS ในทุกหน้าต่างเท่านั้น
 httpsonly-radio-enabled-pbm =
     .label = เปิดใช้งานโหมด HTTPS-Only ในหน้าต่างส่วนตัวเท่านั้น
+httpsonly-radio-enabled-pbm2 =
+    .label = ใช้ HTTPS ในหน้าต่างส่วนตัวเท่านั้น
 httpsonly-radio-disabled =
     .label = ไม่ต้องเปิดใช้งานโหมด HTTPS-Only
+httpsonly-radio-disabled2 =
+    .label = ลองใช้ HTTPS ก่อน แต่อนุญาตการเชื่อมต่อที่ไม่ปลอดภัย
 
 ## DoH Section
 

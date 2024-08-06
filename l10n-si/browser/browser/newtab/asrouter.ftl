@@ -55,8 +55,8 @@ cfr-doorhanger-extension-rating =
 #   $total (Number) - The total number of users using the add-on
 cfr-doorhanger-extension-total-users =
     { $total ->
-        [one] { $total }පරිශීලකයා
-       *[other] { $total }පරිශීලකයින්
+        [one] පරිශ්‍රීලකයින් { $total }
+       *[other] පරිශ්‍රීලකයින් { $total }
     }
 
 ## Firefox Accounts Message
@@ -257,3 +257,4 @@ launch-on-login-infobar-final-reject-button = එපා, ස්තුතිය�
 
 ## Tail Fox Set Default Spotlight
 
+tail-fox-spotlight-primary-button = { -brand-short-name } සමඟ මාගේ සබැඳි අරින්න

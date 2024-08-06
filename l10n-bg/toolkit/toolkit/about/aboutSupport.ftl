@@ -50,6 +50,9 @@ app-basics-enabled-plugins = Включени приставки
 app-basics-build-config = Настройки на компилацията
 app-basics-user-agent = Потребителски агент
 app-basics-os = ОС
+# Rosetta is Apple's translation process to run apps containing x86_64
+# instructions on Apple Silicon. This should remain in English.
+app-basics-rosetta = Rosetta Translated
 app-basics-memory-use = Използване на паметта
 app-basics-performance = Производителност
 app-basics-service-workers = Регистрирани Service Workers
@@ -242,6 +245,8 @@ webgl2-renderer = Рендер на драйвера за WebGL 2
 webgl2-version = Версия на драйвера за WebGL 2
 webgl2-driver-extensions = Разширения на драйвера за WebGL 2
 webgl2-extensions = Разширения на WebGL 2
+webgpu-default-adapter = Адаптер по подразбиране за WebGPU
+webgpu-fallback-adapter = Резервен адаптер за WebGPU
 # Variables
 # $failureCode (string) - String that can be searched in the source tree.
 unknown-failure = В списъка на блокираните: код на грешка { $failureCode }

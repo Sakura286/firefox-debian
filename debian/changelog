@@ -1,3 +1,16 @@
+firefox (129.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2024-33, also known as:
+    CVE-2024-7518, CVE-2024-7519, CVE-2024-7520, CVE-2024-7521,
+    CVE-2024-7522, CVE-2024-7524, CVE-2024-7525, CVE-2024-7526,
+    CVE-2024-7527, CVE-2024-7528, CVE-2024-7529, CVE-2024-7530,
+    CVE-2024-7531.
+
+  * debian/control*: Bump nss build dependency.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 07 Aug 2024 07:35:48 +0900
+
 firefox (128.0.3-2) unstable; urgency=medium
 
   * media/ffvpx/libavcodec/dovi_rpu.h: Fix FTBFS with GCC 14. bz#1905018.

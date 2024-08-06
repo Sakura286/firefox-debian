@@ -233,6 +233,19 @@ newtab-pocket-pocket-firefox-family = { -pocket-brand-name } ha’e { -brand-pro
 newtab-pocket-save = Ñongatu
 newtab-pocket-saved = Ñongatupyre
 
+## Thumbs up and down buttons that shows over a newtab stories card thumbnail on hover.
+
+# Clicking the thumbs up button for this story will result in more stories like this one being recommended
+newtab-pocket-thumbs-up-tooltip =
+    .title = Koichaguave
+# Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
+newtab-pocket-thumbs-down-tooltip =
+    .title = Ndacheveg̃uarãi
+newtab-toast-thumbs-up-or-down = Aguyje. Nde jehai ore pytyvõta iporãve hag̃ua ne marandurã.
+newtab-toast-dismiss-button =
+    .title = Emboyke
+    .aria-label = Emboyke
+
 ## Pocket content onboarding experience dialog and modal for new users seeing the Pocket section for the first time, shown as the first item in the Pocket section.
 
 newtab-pocket-onboarding-discover = Ehecha ñandutigua iporãvéva
@@ -315,10 +328,22 @@ newtab-wallpaper-brown = Marrõ
 
 ## Abstract
 
+newtab-wallpaper-category-title-abstract = Hecha’ỹva
+newtab-wallpaper-abstract-green = Hovyũva rehegua
+newtab-wallpaper-abstract-blue = Hovýva rehegua
+newtab-wallpaper-abstract-purple = Pytãũva rehegua
+newtab-wallpaper-abstract-orange = Ñarã rehegua
+newtab-wallpaper-gradient-orange = Oguejýva narãgui pytãngýpe
+newtab-wallpaper-abstract-blue-purple = Hovy ha pytãũva rehegua
 
 ## Photographs
 
 newtab-wallpaper-category-title-photographs = Ta’ãnga
+newtab-wallpaper-beach-at-sunrise = Jejahuha ko’ẽmbotávo
+newtab-wallpaper-beach-at-sunset = Jejahuha ka’arupytũvo
+newtab-wallpaper-storm-sky = Ára vai
+newtab-wallpaper-sky-with-pink-clouds = Ára arai pytãngy ndive
+newtab-wallpaper-red-panda-yawns-in-a-tree = Pánda pytã hopehýi yvyráre
 newtab-wallpaper-white-mountains = Yvytysyry morotĩ
 # Variables
 #   $author_string (String) - The name of the creator of the photo.

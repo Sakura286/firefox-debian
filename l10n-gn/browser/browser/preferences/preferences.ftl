@@ -57,6 +57,10 @@ category-experimental =
 pane-experimental-subtitle = Ejapóke mbeguekatu
 pane-experimental-search-results-header = { -brand-short-name } Mba’epyahu: Ejapo mbeguekatu
 pane-experimental-description2 = Emoambue umi moĩporã ñemboheko ombyaikuaáava { -brand-short-name } rembiapokue ýrõ hekorosã.
+settings-pane-labs-title = { -firefoxlabs-brand-name }
+settings-category-labs =
+    .tooltiptext = { -firefoxlabs-brand-name }
+pane-experimental-description3 = ¡Eiporu ore rembiapokue ipyahuvéva! Oñemboguata ha okakuaahína, ikatúva ojehecha { -brand-short-name } jeporukuévo.
 pane-experimental-reset =
     .label = Embojevy tekoypykue
     .accesskey = R
@@ -1301,6 +1305,14 @@ privacy-segmentation-radio-off =
     .label = Eiporu he’iháicha { -brand-product-name }
 privacy-segmentation-radio-on =
     .label = Eike marandurenda hesa’ỹijopyrévape
+
+## Privacy Section - Website Advertising Preferences
+
+website-advertising-header = Ñanduti rogue maranduñemurãva
+website-advertising-private-attribution =
+    .label = Emoneĩ ñanduti rogue oha’ãvo maranduñemurã omomba’évo tekoñemi
+    .accesskey = a
+website-advertising-private-attribution-description = Kóva oipytyvõta tendakuérape oikumbývo maranduñemurã ombyaty’ỹre poruhára mba’ekuaarã.
 
 ## Privacy Section - Security
 ##

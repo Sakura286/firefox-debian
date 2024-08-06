@@ -230,6 +230,19 @@ newtab-pocket-pocket-firefox-family = { -pocket-brand-name }, { -brand-product-n
 newtab-pocket-save = Kaydet
 newtab-pocket-saved = Kaydedildi
 
+## Thumbs up and down buttons that shows over a newtab stories card thumbnail on hover.
+
+# Clicking the thumbs up button for this story will result in more stories like this one being recommended
+newtab-pocket-thumbs-up-tooltip =
+    .title = Bunun gibi daha fazla
+# Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
+newtab-pocket-thumbs-down-tooltip =
+    .title = Bana göre değil
+newtab-toast-thumbs-up-or-down = Teşekkürler. Geri bildiriminiz akışınızı geliştirmemize yardımcı olacak.
+newtab-toast-dismiss-button =
+    .title = Kapat
+    .aria-label = Kapat
+
 ## Pocket content onboarding experience dialog and modal for new users seeing the Pocket section for the first time, shown as the first item in the Pocket section.
 
 newtab-pocket-onboarding-discover = Web’deki en iyi içerikleri keşfedin
@@ -323,10 +336,23 @@ newtab-wallpaper-abstract-blue-purple = Mavi ve mor şekiller
 ## Photographs
 
 newtab-wallpaper-category-title-photographs = Fotoğraflar
+newtab-wallpaper-beach-at-sunrise = Gün doğumunda sahil
+newtab-wallpaper-beach-at-sunset = Gün batımında sahil
+newtab-wallpaper-storm-sky = Fırtınalı gökyüzü
+newtab-wallpaper-sky-with-pink-clouds = Pembe bulutlarla kaplı gökyüzü
+newtab-wallpaper-red-panda-yawns-in-a-tree = Ağaçta esneyen kızıl panda
+newtab-wallpaper-white-mountains = Beyaz dağlar
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
 newtab-wallpaper-attribution = Fotoğraf: <a data-l10n-name="name-link">{ $author_string }</a> / <a data-l10n-name="webpage-link">{ $webpage_string }</a>
+newtab-wallpaper-feature-highlight-header = Farklı renkleri deneyin
+newtab-wallpaper-feature-highlight-content = Duvar kâğıtlarıyla yeni sekme sayfanıza yeni bir görünüm kazandırın.
+newtab-wallpaper-feature-highlight-button = Anladım
+# Tooltip for dismiss button
+feature-highlight-dismiss-button =
+    .title = Kapat
+    .aria-label = Açılır pencereyi kapat
 feature-highlight-wallpaper =
     .title = { -newtab-wallpaper-feature-highlight-header }
     .aria-label = { -newtab-wallpaper-feature-highlight-content }

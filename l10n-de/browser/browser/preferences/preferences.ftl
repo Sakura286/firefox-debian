@@ -57,6 +57,10 @@ category-experimental =
 pane-experimental-subtitle = Vorsicht!
 pane-experimental-search-results-header = { -brand-short-name } Experimente: Vorsicht!
 pane-experimental-description2 = Das Ändern von erweiterten Konfigurationseinstellungen kann sich auf die Leistung und Sicherheit von { -brand-short-name } auswirken.
+settings-pane-labs-title = { -firefoxlabs-brand-name }
+settings-category-labs =
+    .tooltiptext = { -firefoxlabs-brand-name }
+pane-experimental-description3 = Probieren Sie unsere experimentellen Funktionen aus! Sie sind noch in der Entwicklung und werden verändert, was sich auf die Funktionsweise von { -brand-short-name } auswirken könnte.
 pane-experimental-reset =
     .label = Standard wiederherstellen
     .accesskey = w
@@ -972,14 +976,6 @@ autofill-payment-methods-checkbox-submessage = Einschließlich Kredit- und Debit
     .accesskey = E
 autofill-saved-payment-methods-button = Gespeicherte Zahlungsmethoden
     .accesskey = G
-autofill-reauth-checkbox =
-    { PLATFORM() ->
-        [macos] macOS-Authentifizierung anfordern, um Zahlungsmethoden auszufüllen und zu bearbeiten
-        [windows] Windows-Authentifizierung anfordern, um Zahlungsmethoden auszufüllen und zu bearbeiten
-        [linux] Linux-Authentifizierung anfordern, um Zahlungsmethoden auszufüllen und zu bearbeiten
-       *[other] Authentifizierung anfordern, um Zahlungsmethoden auszufüllen und zu bearbeiten
-    }
-    .accesskey = A
 # This operation requires the user to authenticate with the operating system (device sign-in)
 autofill-reauth-payment-methods-checkbox = Anmeldung am Gerät zum Ausfüllen und Verwalten von Zahlungsmethoden verlangen
     .accesskey = u
@@ -1309,6 +1305,14 @@ privacy-segmentation-radio-off =
     .label = { -brand-product-name }-Empfehlungen verwenden
 privacy-segmentation-radio-on =
     .label = Detaillierte Informationen anzeigen
+
+## Privacy Section - Website Advertising Preferences
+
+website-advertising-header = Werbeeinstellungen für Websites
+website-advertising-private-attribution =
+    .label = Websites erlauben, datenschutzfreundliche Werbe-Messungen durchzuführen
+    .accesskey = e
+website-advertising-private-attribution-description = Dies hilft Websites, die Leistung ihrer Anzeigen zu verstehen, ohne Daten über Sie zu sammeln.
 
 ## Privacy Section - Security
 ##

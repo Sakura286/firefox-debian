@@ -57,6 +57,10 @@ category-experimental =
 pane-experimental-subtitle = Gean foarsichtich troch
 pane-experimental-search-results-header = { -brand-short-name }-eksperiminten: foarsichtichheid advisearre
 pane-experimental-description2 = It wizigjen fan avansearre konfiguraasjeynstellingen kin de prestaasjes of feilichheid fan { -brand-short-name } beynfloedzje.
+settings-pane-labs-title = { -firefoxlabs-brand-name }
+settings-category-labs =
+    .tooltiptext = { -firefoxlabs-brand-name }
+pane-experimental-description3 = Probearje ús eksperimintele funksjes! Se binne yn ûntwikkeling en wurde hieltyd better, wat ynfloed hawwe kin op de manier werop { -brand-short-name } wurket.
 pane-experimental-reset =
     .label = Standertwearden opnij ynstelle
     .accesskey = y
@@ -1111,6 +1115,9 @@ addressbar-suggestions-settings = Foarkarren foar sykmasinesuggestjes wizigje
 addressbar-locbar-showrecentsearches-option =
     .label = Resinte sykopdrachten toane
     .accesskey = R
+addressbar-locbar-showtrendingsuggestions-option =
+    .label = Trending syksuggestjes toane
+    .accesskey = T
 addressbar-quickactions-learn-more = Mear ynfo
 
 ## Privacy Section - Content Blocking
@@ -1308,6 +1315,7 @@ website-advertising-header = Website-advertinsjefoarkarren
 website-advertising-private-attribution =
     .label = Websites tastean privacybeskermende advertinsjemjittingen út te fieren
     .accesskey = a
+website-advertising-private-attribution-description = Dit helpt websites te begripen hoe’t harren advertinsjes prestearje sûnder gegevens oer jo te sammeljen.
 
 ## Privacy Section - Security
 ##

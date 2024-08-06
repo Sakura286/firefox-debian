@@ -57,6 +57,10 @@ category-experimental =
 pane-experimental-subtitle = Buďte obozretní
 pane-experimental-search-results-header = Experimenty prehliadača { -brand-short-name }: postupujte opatrne
 pane-experimental-description2 = Zmeny v pokročilej konfigurácii môžu ovplyvniť výkon a bezpečnosť prehliadača { -brand-short-name }.
+settings-pane-labs-title = { -firefoxlabs-brand-name }
+settings-category-labs =
+    .tooltiptext = { -firefoxlabs-brand-name }
+pane-experimental-description3 = Vyskúšajte naše experimentálne funkcie! Tieto funkcie sú vo vývoji a mohli by ovplyvniť fungovanie prehliadača { -brand-short-name }.
 pane-experimental-reset =
     .label = Obnoviť predvolené nastavenia
     .accesskey = O
@@ -976,14 +980,6 @@ autofill-payment-methods-checkbox-submessage = Zahŕňa kreditné a debetné kar
     .accesskey = h
 autofill-saved-payment-methods-button = Uložené spôsoby platby
     .accesskey = l
-autofill-reauth-checkbox =
-    { PLATFORM() ->
-        [macos] Vyžadovať prihlasovacie údaje do systému macOS pri dopĺňaní a úprave spôsobov platby.
-        [windows] Vyžadovať prihlasovacie údaje do systému Windows pri dopĺňaní a úprave spôsobov platby.
-        [linux] Vyžadovať prihlasovacie údaje do systému Linux pri dopĺňaní a úprave spôsobov platby.
-       *[other] Vyžadovať prihlasovacie údaje pri dopĺňaní a úprave spôsobov platby.
-    }
-    .accesskey = V
 # This operation requires the user to authenticate with the operating system (device sign-in)
 autofill-reauth-payment-methods-checkbox = Vyžadovať heslo k účtu na zariadení na vyplnenie a správu spôsobov platby
     .accesskey = u
@@ -1121,8 +1117,11 @@ addressbar-locbar-quickactions-option =
     .accesskey = r
 addressbar-suggestions-settings = Zmeniť nastavenia pre návrhy vyhľadávania
 addressbar-locbar-showrecentsearches-option =
-    .label = zobraziť nedávne vyhľadávania
+    .label = Zobrazovať nedávne vyhľadávania
     .accesskey = e
+addressbar-locbar-showtrendingsuggestions-option =
+    .label = Zobrazovať návrhy populárnych vyhľadávaní
+    .accesskey = n
 addressbar-quickactions-learn-more = Ďalšie informácie
 
 ## Privacy Section - Content Blocking
@@ -1313,6 +1312,14 @@ privacy-segmentation-radio-off =
     .label = Použiť odporúčania { -brand-product-name(case: "gen") }
 privacy-segmentation-radio-on =
     .label = Zobraziť podrobné informácie
+
+## Privacy Section - Website Advertising Preferences
+
+website-advertising-header = Predvoľby pre reklamu na webových stránkach
+website-advertising-private-attribution =
+    .label = Umožniť webovým stránkam vykonávať meranie ich reklám pri zachovaní vášho súkromia
+    .accesskey = w
+website-advertising-private-attribution-description = Toto pomáha webom pochopiť, ako fungujú ich reklamy bez toho, aby o vás zbierali údaje.
 
 ## Privacy Section - Security
 ##

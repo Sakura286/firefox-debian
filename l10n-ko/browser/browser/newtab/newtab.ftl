@@ -154,7 +154,7 @@ newtab-menu-open-file = 파일 열기
 newtab-label-visited = 방문한 사이트
 newtab-label-bookmarked = 북마크됨
 newtab-label-removed-bookmark = 북마크 삭제됨
-newtab-label-recommended = 트랜드
+newtab-label-recommended = 인기
 newtab-label-saved = { -pocket-brand-name }에 저장됨
 newtab-label-download = 다운로드됨
 # This string is used in the story cards to indicate sponsored content
@@ -234,6 +234,19 @@ newtab-pocket-pocket-firefox-family = { -pocket-brand-name }은 { -brand-product
 newtab-pocket-save = 저장
 newtab-pocket-saved = 저장됨
 
+## Thumbs up and down buttons that shows over a newtab stories card thumbnail on hover.
+
+# Clicking the thumbs up button for this story will result in more stories like this one being recommended
+newtab-pocket-thumbs-up-tooltip =
+    .title = 좋아요
+# Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
+newtab-pocket-thumbs-down-tooltip =
+    .title = 싫어요
+newtab-toast-thumbs-up-or-down = 감사합니다. 사용자의 의견은 제품 개선에 도움이 됩니다.
+newtab-toast-dismiss-button =
+    .title = 닫기
+    .aria-label = 닫기
+
 ## Pocket content onboarding experience dialog and modal for new users seeing the Pocket section for the first time, shown as the first item in the Pocket section.
 
 newtab-pocket-onboarding-discover = 웹의 최고를 발견하세요
@@ -275,7 +288,7 @@ newtab-custom-weather-toggle =
     .label = 날씨
     .description = 오늘의 일기예보를 한눈에 보기
 newtab-custom-close-button = 닫기
-newtab-custom-settings = 더 많은 설정 관리
+newtab-custom-settings = 설정 더 보기
 
 ## New Tab Wallpapers
 

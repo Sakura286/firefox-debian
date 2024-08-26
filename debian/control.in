@@ -41,12 +41,18 @@ Build-Depends: autotools-dev,
                libasound2-dev,
                yasm,
                nasm (>= 2.14) [amd64 i386],
-%if DIST == bookworm || DIST == bullseye || DIST == buster
-               rustc-mozilla (>= 1.76),
-               cargo-mozilla (>= 1.76),
+%define RUST_VERSION 1.76
+%if DIST == bookworm || DIST == bullseye
+               rustc-web (>= @RUST_VERSION@),
+               cargo-web (>= @RUST_VERSION@),
 %else
-               rustc (>= 1.76),
-               cargo (>= 1.76),
+%if DIST == buster
+               rustc-mozilla (>= @RUST_VERSION@),
+               cargo-mozilla (>= @RUST_VERSION@),
+%else
+               rustc (>= @RUST_VERSION@),
+               cargo (>= @RUST_VERSION@),
+%endif
 %endif
                llvm-dev,
                libclang-dev,

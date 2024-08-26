@@ -199,6 +199,8 @@ newtab-section-header-recent-activity = Attività recente
 #  $provider (String): Name of the corresponding content provider.
 newtab-section-header-pocket = Consigliati da { $provider }
 newtab-section-header-stories = Storie che fanno riflettere
+# "picks" refers to recommended articles
+newtab-section-header-todays-picks = I consigli di oggi per te
 
 ## Empty Section States: These show when there are no more items in a section. Ex. When there are no more Pocket story recommendations, in the space where there would have been stories, this is shown instead.
 
@@ -388,3 +390,42 @@ newtab-weather-menu-learn-more = Ulteriori informazioni
 # This message is shown if user is working offline
 newtab-weather-error-not-available = I dati sul meteo non sono al momento disponibili.
 
+## Topic Labels
+
+newtab-topic-label-business = Economia
+newtab-topic-label-career = Carriera
+newtab-topic-label-education = Educazione
+newtab-topic-label-arts = Intrattenimento
+newtab-topic-label-food = Alimentazione
+newtab-topic-label-health = Salute
+newtab-topic-label-hobbies = Videogiochi
+# ”Money” = “Personal Finance”, refers to articles and stories that help readers better manage
+# and understand their personal finances – from saving money to buying a home. See the
+# “Curated by our editors“ section at the top of https://getpocket.com/explore/personal-finance for more context
+newtab-topic-label-finance = Finanze personali
+newtab-topic-label-society-parenting = Educazione dei figli
+newtab-topic-label-government = Politica
+newtab-topic-label-education-science = Scienza
+# ”Life Hacks” = “Self Improvement”, refers to articles and stories aimed at helping readers improve various
+# aspects of their lives – from mental health to  productivity. See the “Curated by our editors“ section
+# at the top of https://getpocket.com/explore/self-improvement for more context.
+newtab-topic-label-society = Life hacks
+newtab-topic-label-sports = Sport
+newtab-topic-label-tech = Tecnologia
+newtab-topic-label-travel = Viaggi
+newtab-topic-label-home = Casa e giardino
+
+## Topic Selection Modal
+
+# “fine-tune” refers to the process of making small adjustments to something to get
+# the best or desired experience or performance.
+newtab-topic-selection-title = Seleziona degli argomenti per personalizzare il tuo feed
+# “tailored” refers to process of (a tailor) making (clothes) to fit individual customers.
+# In other words, “Our expert curators prioritize stories to fit your selected interests”
+newtab-topic-selection-subtitle = Scegli due o più argomenti. I nostri esperti curatori daranno priorità alle storie più adatte ai tuoi interessi. Puoi aggiornare le tue preferenze in qualsiasi momento.
+newtab-topic-selection-save-button = Salva
+newtab-topic-selection-cancel-button = Annulla
+newtab-topic-selection-button-maybe-later = Magari più tardi
+newtab-topic-selection-privacy-link = Scopri come proteggiamo i tuoi dati e la tua privacy
+newtab-topic-selection-button-update-interests = Aggiorna i tuoi interessi
+newtab-topic-selection-button-pick-interests = Scegli i tuoi interessi

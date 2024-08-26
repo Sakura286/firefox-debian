@@ -7,7 +7,7 @@ toolbar-button-firefox-view =
     .tooltiptext = { -firefoxview-brand-name }
 toolbar-button-firefox-view-2 =
     .label = { -firefoxview-brand-name }
-    .tooltiptext = Pogledaj nedavno pregledavanje na prozorima i uređajima
+    .tooltiptext = Pogledaj nedavno pregledavanje na ovom i drugim uređajima
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
@@ -30,16 +30,17 @@ firefoxview-tabpickup-description = Otvori stranica s drugih uređaja.
 #  $percentValue (Number): the percentage value for setup completion
 firefoxview-tabpickup-progress-label = { $percentValue } % dovršeno
 firefoxview-tabpickup-step-signin-header = Prebaci se bez problema između uređaja
-firefoxview-tabpickup-step-signin-description = Za preuzimanje kartica sa svog telefona ovdje, najprije se prijavi ili otvori račun.
+firefoxview-tabpickup-step-signin-description = Za preuzimanje kartica sa svog mobitela ovdje, najprije se prijavi ili otvori račun.
 firefoxview-tabpickup-step-signin-primarybutton = Nastavi
-firefoxview-syncedtabs-signin-header = Ugrabi kartice s bilo kojeg mjesta
+firefoxview-syncedtabs-signin-header = Ugrabi kartice od bilo kuda
+firefoxview-syncedtabs-signin-description = Za prikaz kartica s bilo kojeg uređaja na kojem koristiš { -brand-product-name } prijavi se na svoj račun. Ako nemaš račun, provest ćemo te kroz korake za registraciju.
 firefoxview-syncedtabs-signin-primarybutton = Prijavi se / Registriraj se
 firefoxview-tabpickup-adddevice-header = Sinkroniziraj { -brand-product-name } na svom telefonu ili tabletu
 firefoxview-tabpickup-adddevice-description = Preuzmi { -brand-product-name } za moblni uređaj i tamo se prijavi.
 firefoxview-tabpickup-adddevice-learn-how = Saznaj kako
-firefoxview-tabpickup-adddevice-primarybutton = Preuzmi { -brand-product-name } za mobilni uređaj
+firefoxview-tabpickup-adddevice-primarybutton = Nabavi { -brand-product-name } za mobilne uređaje
 firefoxview-syncedtabs-adddevice-header = Prijavi se na { -brand-product-name } na svojim drugim uređajima
-firefoxview-syncedtabs-adddevice-description = Za prikaz kartica s bilo kojeg mjesta na kojem koristiš { -brand-product-name }, prijavi se na svim svojim uređajima. Saznaj kako <a data-l10n-name="url">povezati dodatne uređaje</a>.
+firefoxview-syncedtabs-adddevice-description = Za prikaz kartica s bilo kojeg uređaja na kojem koristiš { -brand-product-name } prijavi se na svim svojim uređajima. Saznaj kako <a data-l10n-name="url">povezati dodatne uređaje</a>.
 firefoxview-syncedtabs-adddevice-primarybutton = Isprobaj { -brand-product-name } za mobitel
 firefoxview-tabpickup-synctabs-header = Uključi sinkronizaciju kartica
 firefoxview-tabpickup-synctabs-description = Dozvoli da { -brand-short-name } dijeli kartice između uređaja.
@@ -60,7 +61,7 @@ firefoxview-tabpickup-sync-error-header = Imamo problema sa sinkronizacijom
 firefoxview-tabpickup-generic-sync-error-description = { -brand-short-name } trenutačno ne može pristupiti usluzi sinkronizacije. Pokušaj ponovo za par trenutaka.
 firefoxview-tabpickup-sync-error-primarybutton = Pokušaj ponovo
 firefoxview-tabpickup-sync-disconnected-header = Za nastavljanje uključi sinkronizaciju
-firefoxview-tabpickup-sync-disconnected-description = Za preuzimanje tvojih kartica, morat ćeš dozvoliti sinkronizaciju u { -brand-short-name }u.
+firefoxview-tabpickup-sync-disconnected-description = Za preuzimanje tvojih kartica, morat ćeš dozvoliti sinkronizaciju u pregledniku { -brand-short-name }.
 firefoxview-tabpickup-sync-disconnected-primarybutton = Uključi sinkronizaciju u postavkama
 firefoxview-tabpickup-password-locked-header = Upiši svoju primarnu lozinku za prikaz kartica
 firefoxview-tabpickup-password-locked-description = Za preuzimanje tvojih kartica, morat ćeš upisati primarnu lozinku za { -brand-short-name }.
@@ -72,10 +73,11 @@ firefoxview-tabpickup-signed-out-description = Za ponovno povezivanje i preuzima
 firefoxview-tabpickup-signed-out-description2 = Za ponovno povezivanje i preuzimanje tvojih kartica prijavi se.
 firefoxview-tabpickup-signed-out-primarybutton = Prijavi se
 firefoxview-tabpickup-syncing = Pričekaj sinkroniziraju  kartica. Neće dugo trajati.
-firefoxview-mobile-promo-header = Preuzmi kartice s tvog telefona ili tableta
-firefoxview-mobile-promo-primarybutton = Preuzmi { -brand-product-name } za mobilne uređaje
+firefoxview-mobile-promo-header = Preuzmi kartice sa svog mobitela ili tableta
+firefoxview-mobile-promo-description = Za pregled najnovijih mobilnih kartica prijavite se na { -brand-product-name } na iOSu ili Androidu.
+firefoxview-mobile-promo-primarybutton = Nabavi { -brand-product-name } za mobilne uređaje
 firefoxview-mobile-confirmation-header = 🎉 Sve je spremno!
-firefoxview-mobile-confirmation-description = Sada možeü preuzeti svoje { -brand-product-name } kartice sa svog tableta ili mobitela.
+firefoxview-mobile-confirmation-description = Sada možeš preuzeti svoje { -brand-product-name } kartice sa svog tableta ili mobitela.
 firefoxview-closed-tabs-title = Nedavno zatvorene kartice
 firefoxview-closed-tabs-description2 = Ponovo otvori stranice koje si zatvorio/la u ovom prozoru.
 firefoxview-closed-tabs-placeholder-header = Nema nedavno zatvorenih kartica
@@ -91,7 +93,7 @@ firefoxview-pickup-tabs-badge = Zadnja aktivna kartica
 #   $targetURI (string) - URL that will be opened in the new tab
 firefoxview-tabs-list-tab-button =
     .title = Otvori { $targetURI } u novoj kartici
-firefoxview-try-colorways-button = Isprobaj kolorit
+firefoxview-try-colorways-button = Isprobaj kolorite
 firefoxview-change-colorway-button = Promijeni kolorit
 # Variables:
 #  $intensity (String): Colorway intensity
@@ -100,7 +102,7 @@ firefoxview-colorway-description = { $intensity } · { $collection }
 firefoxview-synced-tabs-placeholder-header = Još se nema što vidjeti
 firefoxview-synced-tabs-placeholder-body = Sljedeći put kada otvoriš stranicu u { -brand-product-name }u na jednom drugom uređaju, zgrabi je ovdje.
 firefoxview-collapse-button-show =
-    .title = Pokaži popis
+    .title = Prikaži popis
 firefoxview-collapse-button-hide =
     .title = Sakrij popis
 firefoxview-overview-nav = Nedavno pregledavanje
@@ -158,7 +160,7 @@ firefoxview-search-text-box-recentbrowsing =
     .placeholder = Traži
 # Placeholder for the input field to search in history ("search" is a verb).
 firefoxview-search-text-box-history =
-    .placeholder = Povijest pretraživanja
+    .placeholder = Pretraži povijest
 # Placeholder for the input field to search in recently closed tabs ("search" is a verb).
 firefoxview-search-text-box-recentlyclosed =
     .placeholder = Pretraži nedavno zatvorene kartice
@@ -184,10 +186,10 @@ firefoxview-search-results-count =
 # Variables:
 #   $query (String) - The search query.
 firefoxview-search-results-empty = Nema rezultata za „{ $query }”
-firefoxview-sort-history-by-date-label = Poredaj prema datumu
-firefoxview-sort-history-by-site-label = Poredaj prema web stranici
-firefoxview-sort-open-tabs-by-recency-label = Poredaj prema nedavnoj aktivnosti
-firefoxview-sort-open-tabs-by-order-label = Poredaj prema redoslijedu kartica
+firefoxview-sort-history-by-date-label = Poredaj po datumu
+firefoxview-sort-history-by-site-label = Poredaj po web stranici
+firefoxview-sort-open-tabs-by-recency-label = Poredaj po nedavnoj aktivnosti
+firefoxview-sort-open-tabs-by-order-label = Poredaj po redoslijedu kartica
 # Variables:
 #   $url (string) - URL that will be opened in the new tab
 firefoxview-opentabs-tab-row =

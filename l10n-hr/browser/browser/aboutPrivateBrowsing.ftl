@@ -22,9 +22,9 @@ about-private-browsing-not-private = Trenutačno nisi u privatnom prozoru.
 about-private-browsing-info-description-private-window = Privatni prozor: { -brand-short-name } čisti tvoju povijest pretraživanja i pregledavanja kada zatvoriš sve privatne prozore. Ovo te ne čini anonimnim.
 about-private-browsing-info-description-simplified = { -brand-short-name } čisti tvoju povijest pretraživanja i pregledavanja kada zatvoriš sve privatne prozore, ali ovo te ne čini anonimnim.
 about-private-browsing-learn-more-link = Saznaj više
-about-private-browsing-hide-activity = Sakrij svoju aktivnost i lokaciju, gdje god da pregledavaš
-about-private-browsing-get-privacy = Zaštiti svoju privatnost svugdje gdje pregledavaš
-about-private-browsing-hide-activity-1 = Sakrij svoju aktivnost pregledavanja pomoću { -mozilla-vpn-brand-name }-a. Jedan klik stvara sigurnu vezu, čak i na javnom WiFi-ju.
+about-private-browsing-hide-activity = Sakrij svoju aktivnost i lokaciju gdje god pregledavaš
+about-private-browsing-get-privacy = Zaštiti svoju privatnost gdje god pregledavaš
+about-private-browsing-hide-activity-1 = Sakrij svoju aktivnost pregledavanja i mjesto pomoću { -mozilla-vpn-brand-name }. Jedan klik stvara sigurnu vezu, čak i putem javne WiFi mreže.
 about-private-browsing-prominent-cta = Sačuvaj privatnost uz { -mozilla-vpn-brand-name }
 about-private-browsing-focus-promo-cta = Preuzmi { -focus-brand-name }
 about-private-browsing-focus-promo-header = { -focus-brand-name }: Privatno pregledavanje na putu
@@ -40,11 +40,11 @@ about-private-browsing-focus-promo-text-c = { -focus-brand-name } briše tvoju p
 # in a private window.
 # Variables:
 #   $engineName (String) - The engine name that will currently be used for the private window.
-about-private-browsing-search-banner-title = { $engineName } je tvoj zadani pretraživač u privatnim prozorima
+about-private-browsing-search-banner-title = { $engineName } je tvoj standardna tražilica u privatnim prozorima
 about-private-browsing-search-banner-description =
     { PLATFORM() ->
-        [windows] Za odabir jedne druge tražilice, idi na <a data-l10n-name="link-options">Mogućnosti</a>
-       *[other] Za odabir jedne druge tražilice, idi na <a data-l10n-name="link-options">Postavke</a>
+        [windows] Za odabir druge tražilice, idi na <a data-l10n-name="link-options">Mogućnosti</a>
+       *[other] Za odabir druge tražilice, idi na <a data-l10n-name="link-options">Postavke</a>
     }
 about-private-browsing-search-banner-close-button =
     .aria-label = Zatvori
@@ -63,6 +63,15 @@ about-private-browsing-pin-promo-title = Bez spremljenih kolačića ili povijest
 
 ## Strings used in a promotion message for cookie banner reduction
 
+# Simplified version of the headline if the original text doesn't work
+# in your language: `See fewer cookie requests`.
+about-private-browsing-cookie-banners-promo-header = Vidite manje zahtjeva za kolačiće!
+about-private-browsing-cookie-banners-promo-button = Smanjite pojavljivanje dijaloga kolačića
+about-private-browsing-cookie-banners-promo-message = Dopusti { -brand-short-name }u da automatski odgovara na skočne prozore kolačića tako da se možeš vratiti pregledavanju bez ometanja. Ako je moguće, { -brand-short-name } će odbiti sve zahtjeve.
+# Simplified version of the headline if the original text doesn't work
+# in your language: `{ -brand-short-name } will show fewer cookie requests`
+about-private-browsing-cookie-banners-promo-heading = { -brand-short-name } se brine za skočne prozore kolačića umjesto vas
+about-private-browsing-cookie-banners-promo-body = Sada automatski odbijamo mnoge zahtjeve za kolačiće tako da ćete biti manje praćeni i možete pregledavati bez ometanja.
 
 ## Strings for Felt Privacy v1 experiments in 119
 

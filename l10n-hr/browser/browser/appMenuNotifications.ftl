@@ -3,14 +3,14 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 appmenu-update-available2 =
-    .label = Dostupna je nova verzija
+    .label = Dostupna je nova inačica
     .buttonlabel = Preuzmi
     .buttonaccesskey = P
     .secondarybuttonlabel = Odbaci
     .secondarybuttonaccesskey = O
 appmenu-update-available-message2 = Preuzmi najnoviju verziju { -brand-shorter-name(case: "gen") }.
 appmenu-update-manual2 =
-    .label = Dostupna je nova verzija
+    .label = Dostupna je nova inačica
     .buttonlabel = Preuzmi
     .buttonaccesskey = P
     .secondarybuttonlabel = Odbaci
@@ -29,7 +29,7 @@ appmenu-update-restart2 =
     .buttonaccesskey = N
     .secondarybuttonlabel = Odbaci
     .secondarybuttonaccesskey = d
-appmenu-update-restart-message2 = Nabavi najnoviju verziju { -brand-shorter-name(case: "gen") }. Otvorene kartice i prozori bit će vraćeni.
+appmenu-update-restart-message2 = Nabavi najnoviju verziju { -brand-shorter-name(case: "gen") }. Otvorene kartice i prozori će se obnoviti.
 appmenu-update-other-instance =
     .label = { -brand-shorter-name } ne može se automatski aktualizirati na najnoviju verziju.
     .buttonlabel = Aktualiziraj ipak { -brand-shorter-name }

@@ -640,6 +640,9 @@ urlbar-group-quickactions =
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
     .label = حالیہ ڳولاں
+urlbar-result-menu-trending-why =
+    .label = میں ایہ کیوں ݙیہدا پیاں؟
+    .accesskey = W
 
 ## Reader View toolbar buttons
 
@@ -1033,3 +1036,6 @@ popup-show-popup-menuitem =
 # The wording here should be consistent with the Windows variant of
 # `downloads-cmd-show-menuitem-2` and similar messages.
 
+file-picker-crashed-show-in-folder =
+    .label = فولڈر وِچ ݙکھاؤ
+    .accessKey = F

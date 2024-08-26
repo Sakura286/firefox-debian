@@ -19,10 +19,30 @@ autofill-manage-edit-button = Uredi…
 
 ## The address capture doorhanger
 
+address-capture-save-doorhanger-header = Spremi adresu?
+address-capture-save-doorhanger-description = Spremite informacije u { -brand-short-name } kako biste mogli brzo ispuniti obrasce.
 address-capture-update-doorhanger-header = Aktualizirati adresu?
+address-capture-edit-doorhanger-header = Uredi adresu
+address-capture-save-button =
+    .label = Spremi
+    .accessKey = S
+address-capture-not-now-button =
+    .label = Ne sada
+    .accessKey = N
+address-capture-cancel-button =
+    .label = Odustani
+    .accessKey = O
 address-capture-update-button =
     .label = Aktualiziraj
     .accessKey = A
+address-capture-manage-address-button =
+    .label = Postavke adrese
+address-capture-learn-more-button =
+    .label = Saznaj više
+address-capture-open-menu-button =
+    .aria-label = Otvori izbornik
+address-capture-edit-address-button =
+    .aria-label = Uredi adresu
 # The dialog title for creating addresses in browser preferences.
 autofill-add-address-title = Dodaj adresu
 # The dialog title for editing addresses in browser preferences.
@@ -51,7 +71,7 @@ autofill-address-city = Grad
 # Used in HK, SD, SY, TR as Address Level-2 and used in KR as Sublocality.
 autofill-address-district = Okrug
 # Used in GB, NO, SE
-autofill-address-post-town = Poštanski grad
+autofill-address-post-town = Poštanski broj grada
 # Used in AU as Address Level-2 and used in ZZ as Sublocality.
 autofill-address-suburb = Predgrađe
 
@@ -86,9 +106,6 @@ autofill-address-eircode = Eircode
 
 ##
 
-
-##
-
 # The dialog title for creating addresses in browser preferences.
 autofill-add-new-address-title = Dodaj novu adresu
 autofill-address-country = Zemlja ili regija
@@ -106,9 +123,9 @@ autofill-edit-card-title = Uredi kreditnu karticu
 # and has a period added to its end. Make sure to test in your locale.
 autofill-edit-card-password-prompt =
     { PLATFORM() ->
-        [macos] pokaži podatke kreditne kartice
-        [windows] { -brand-short-name } pokušava prikazati podatke o kreditnoj kartici. U nastavku potvrdite pristup ovom Windows računu.
-       *[other] { -brand-short-name } pokušava prikazati podatke o kreditnoj kartici.
+        [macos] pokušava prikazati podatke kreditne kartice
+        [windows] { -brand-short-name } pokušava prikazati podatke kreditne kartice. U nastavku potvrdi pristup ovom Windows računu.
+       *[other] { -brand-short-name } pokušava prikazati podatke kreditne kartice.
     }
 autofill-message-tooltip = Pogledaj poruku o automatskom ispunjavanju
 # The dialog title for creating credit cards in browser preferences.

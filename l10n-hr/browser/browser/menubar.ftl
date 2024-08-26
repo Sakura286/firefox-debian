@@ -72,7 +72,7 @@ menu-file-new-private-window =
 # that aren't main browser windows, or when there are no windows
 # but Firefox is still running.
 menu-file-open-location =
-    .label = Otvori lokaciju…
+    .label = Otvori mjesto …
 menu-file-open-file =
     .label = Otvori datoteku …
     .accesskey = O
@@ -222,7 +222,7 @@ menu-history-clear-recent-history =
 menu-history-synced-tabs =
     .label = Sinkronizirane kartice
 menu-history-restore-last-session =
-    .label = Vrati prethodnu sesiju
+    .label = Obnovi prethodnu sesiju
 menu-history-hidden-tabs =
     .label = Skrivene kartice
 menu-history-undo-menu =
@@ -352,4 +352,4 @@ menu-help-not-deceptive =
     .label = Ovo nije obmanjujuća stranica…
     .accesskey = d
 menu-report-broken-site =
-    .label = Prijavi pokvarenu stranicu
+    .label = Prijavi neispravnu stranicu

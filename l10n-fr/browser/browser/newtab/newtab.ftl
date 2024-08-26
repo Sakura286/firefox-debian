@@ -196,6 +196,8 @@ newtab-section-header-recent-activity = Activité récente
 #   $provider (string) - Name of the corresponding content provider.
 newtab-section-header-pocket = Recommandations par { $provider }
 newtab-section-header-stories = Des articles qui font réfléchir
+# "picks" refers to recommended articles
+newtab-section-header-todays-picks = Notre sélection du jour
 
 ## Empty Section States: These show when there are no more items in a section. Ex. When there are no more Pocket story recommendations, in the space where there would have been stories, this is shown instead.
 
@@ -385,3 +387,37 @@ newtab-weather-menu-hide-weather = Masquer la météo sur la page Nouvel onglet
 newtab-weather-menu-learn-more = En savoir plus
 # This message is shown if user is working offline
 newtab-weather-error-not-available = Les données météo ne sont pas disponibles pour le moment.
+
+## Topic Labels
+
+newtab-topic-label-business = Affaires
+newtab-topic-label-career = Carrière
+newtab-topic-label-education = Enseignement
+newtab-topic-label-arts = Divertissement
+newtab-topic-label-food = Nourriture
+newtab-topic-label-health = Santé
+newtab-topic-label-hobbies = Jeu vidéo
+# ”Money” = “Personal Finance”, refers to articles and stories that help readers better manage
+# and understand their personal finances – from saving money to buying a home. See the
+# “Curated by our editors“ section at the top of https://getpocket.com/explore/personal-finance for more context
+newtab-topic-label-finance = Argent
+newtab-topic-label-society-parenting = Parentalité
+newtab-topic-label-government = Politique
+newtab-topic-label-education-science = Science
+# ”Life Hacks” = “Self Improvement”, refers to articles and stories aimed at helping readers improve various
+# aspects of their lives – from mental health to  productivity. See the “Curated by our editors“ section
+# at the top of https://getpocket.com/explore/self-improvement for more context.
+newtab-topic-label-society = Astuces du quotidien
+newtab-topic-label-sports = Sports
+newtab-topic-label-tech = Technologie
+newtab-topic-label-travel = Voyage
+newtab-topic-label-home = Maison et extérieur
+
+## Topic Selection Modal
+
+newtab-topic-selection-save-button = Enregistrer
+newtab-topic-selection-cancel-button = Annuler
+newtab-topic-selection-button-maybe-later = Peut-être plus tard
+newtab-topic-selection-privacy-link = Découvrez comment nous protégeons et gérons les données
+newtab-topic-selection-button-update-interests = Mettre à jour vos centres d’intérêt
+newtab-topic-selection-button-pick-interests = Choisir vos centres d’intérêt

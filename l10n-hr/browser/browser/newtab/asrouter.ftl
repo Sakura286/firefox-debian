@@ -127,7 +127,7 @@ cfr-doorhanger-video-support-primary-button = Nadogradi sada
 
 # This header text can be explicitly wrapped.
 spotlight-public-wifi-vpn-header = Izgleda da koristiš javni Wi-Fi
-spotlight-public-wifi-vpn-body = Za skrivanje tvoje lokacije i aktivnosti pregledavanja, razmisli o virtualnoj privatnoj mreži. Pomoći će ti u zaštiti svog pregledavanja weba na javnim mjestima, kao što su zračne luke i kafići.
+spotlight-public-wifi-vpn-body = Za skrivanje tvog mjesta i aktivnosti pregledavanja, razmisli o virtualnoj privatnoj mreži. Pomoći će ti zaštiti tvoje pregledavanje weba na javnim mjestima, kao što su zračne luke i kafići.
 spotlight-public-wifi-vpn-primary-button = Sačuvaj privatnost uz { -mozilla-vpn-brand-name }
     .accesskey = S
 spotlight-public-wifi-vpn-link = Ne sada
@@ -185,7 +185,7 @@ firefoxview-cfr-body-v2 = Vrati nedavno zatvorene kartice i neprimjetno skači i
 
 firefoxview-spotlight-promo-title = Upoznaj { -firefoxview-brand-name }
 # “Poof” refers to the expression to convey when something or someone suddenly disappears, or in this case, reappears. For example, “Poof, it’s gone.”
-firefoxview-spotlight-promo-subtitle = Želiš tu otvorenu karticu na svom mobitelu? Zgrabi je. Trebaš upravo posjećenu stranicu? Trenutno se pojavljuje s preglednikom { -firefoxview-brand-name }.
+firefoxview-spotlight-promo-subtitle = Želiš tu otvorenu karticu na svom mobitelu? Zgrabi je. Trebaš upravo posjećenu stranicu? { -firefoxview-brand-name } će je prikazati u trenu.
 firefoxview-spotlight-promo-primarybutton = Pogledaj kako radi
 firefoxview-spotlight-promo-secondarybutton = Preskoči
 
@@ -195,10 +195,10 @@ colorways-cfr-primarybutton = Odaberi kolorit
     .accesskey = O
 # "shades" refers to the different color options available to users in colorways.
 colorways-cfr-body = Oboji preglednik s ekskluzivnim { -brand-short-name } nijansama inspiriranim glasovima koji su promijenili kulturu.
-colorways-cfr-header-28days = Boje za „Neovisni glasovi” isteču 16. siječnja
-colorways-cfr-header-14days = Boje za „Neovisni glasovi” isteču za dva tjedna
-colorways-cfr-header-7days = Boje za „Neovisni glasovi” isteču ovaj tjedan
-colorways-cfr-header-today = Boje za „Neovisni glasovi” isteču danas
+colorways-cfr-header-28days = Koloriti „Neovisni glasovi” isteču 16. siječnja
+colorways-cfr-header-14days = Koloriti „Neovisni glasovi” isteču za dva tjedna
+colorways-cfr-header-7days = Koloriti „Neovisni glasovi” isteču ovaj tjedan
+colorways-cfr-header-today = Koloriti „Neovisni glasovi” isteču danas
 
 ## Cookie Banner Handling CFR
 
@@ -243,11 +243,12 @@ fxa-sync-cfr-secondary = Podsjeti me kasnije
 device-migration-fxa-spotlight-heavy-user-header = Nemoj zaboraviti spremiti sigurnosne kopije tvojih podataka
 device-migration-fxa-spotlight-heavy-user-body = Osiguraj da su važne informacije – poput zabilješke i lozinke – aktualizirane i zaštićene na svim tvojim uređajima.
 device-migration-fxa-spotlight-heavy-user-primary-button = Započni
+device-migration-fxa-spotlight-older-device-header = Bezbrižnost, od { -brand-product-name }
 device-migration-fxa-spotlight-older-device-body = Račun aktualizira i štiti tvoje važne podatke na svakom uređaju koji povežeš.
 device-migration-fxa-spotlight-older-device-primary-button = Otvori račun
 device-migration-fxa-spotlight-getting-new-device-header-2 = Novi uređaj u tvojoj budućnosti?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Slijedi nekoliko jednostavnih koraka da poneseš svoje zabilješke, povijest i lozinke sa sobom kada počneš koristiti novi uređaj.
-device-migration-fxa-spotlight-getting-new-device-primary-button = Kako izraditi sigurnosnu kopiju mojih podataka
+device-migration-fxa-spotlight-getting-new-device-primary-button = Kako spremiti sigurnosnu kopiju mojih podataka
 
 ## Set as Default PDF Reader Infobar
 

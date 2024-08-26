@@ -196,6 +196,8 @@ newtab-section-header-recent-activity = Nedávna aktivita
 #   $provider (string) - Name of the corresponding content provider.
 newtab-section-header-pocket = Odporúča { $provider }
 newtab-section-header-stories = Príbehy na zamyslenie
+# "picks" refers to recommended articles
+newtab-section-header-todays-picks = Dnešný výber pre vás
 
 ## Empty Section States: These show when there are no more items in a section. Ex. When there are no more Pocket story recommendations, in the space where there would have been stories, this is shown instead.
 
@@ -386,3 +388,43 @@ newtab-weather-menu-hide-weather = Skryť počasie na novej karte
 newtab-weather-menu-learn-more = Ďalšie informácie
 # This message is shown if user is working offline
 newtab-weather-error-not-available = Údaje o počasí nie sú momentálne k dispozícii.
+
+## Topic Labels
+
+newtab-topic-label-business = Podnikanie
+newtab-topic-label-career = Kariéra
+newtab-topic-label-education = Vzdelávanie
+newtab-topic-label-arts = Zábava
+newtab-topic-label-food = Jedlo
+newtab-topic-label-health = Zdravie
+newtab-topic-label-hobbies = Hranie hier
+# ”Money” = “Personal Finance”, refers to articles and stories that help readers better manage
+# and understand their personal finances – from saving money to buying a home. See the
+# “Curated by our editors“ section at the top of https://getpocket.com/explore/personal-finance for more context
+newtab-topic-label-finance = Financie
+newtab-topic-label-society-parenting = Rodičovstvo
+newtab-topic-label-government = Politika
+newtab-topic-label-education-science = Veda
+# ”Life Hacks” = “Self Improvement”, refers to articles and stories aimed at helping readers improve various
+# aspects of their lives – from mental health to  productivity. See the “Curated by our editors“ section
+# at the top of https://getpocket.com/explore/self-improvement for more context.
+newtab-topic-label-society = Zaujímavé tipy
+newtab-topic-label-sports = Šport
+newtab-topic-label-tech = Technológie
+newtab-topic-label-travel = Cestovanie
+newtab-topic-label-home = Dom a záhrada
+
+## Topic Selection Modal
+
+# “fine-tune” refers to the process of making small adjustments to something to get
+# the best or desired experience or performance.
+newtab-topic-selection-title = Vyberte témy na doladenie informačného kanála
+# “tailored” refers to process of (a tailor) making (clothes) to fit individual customers.
+# In other words, “Our expert curators prioritize stories to fit your selected interests”
+newtab-topic-selection-subtitle = Vyberte si dve alebo viac tém. Naši odborní kurátori uprednostňujú príbehy prispôsobené vašim záujmom. Aktualizovať môžete kedykoľvek.
+newtab-topic-selection-save-button = Uložiť
+newtab-topic-selection-cancel-button = Zrušiť
+newtab-topic-selection-button-maybe-later = Možno neskôr
+newtab-topic-selection-privacy-link = Zistite, ako chránime a spravujeme údaje
+newtab-topic-selection-button-update-interests = Aktualizujte svoje záujmy
+newtab-topic-selection-button-pick-interests = Vyberte si svoje záujmy

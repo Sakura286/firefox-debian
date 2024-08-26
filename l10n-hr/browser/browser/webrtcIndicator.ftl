@@ -34,7 +34,7 @@ webrtc-sharing-menu =
     .accesskey = u
 webrtc-sharing-window = Dijeliš drugi prozor aplikacije.
 webrtc-sharing-browser-window = Dijeliš { -brand-short-name }.
-webrtc-sharing-screen = Dijeliš svoj cijeli zaslon
+webrtc-sharing-screen = Dijeliš svoj cijeli ekran.
 webrtc-stop-sharing-button = Prestani dijeliti
 webrtc-microphone-unmuted =
     .title = Isključi mikrofon
@@ -56,7 +56,7 @@ webrtc-camera-system-menu =
 webrtc-microphone-system-menu =
     .label = Dijeliš svoj mikrofon. Klikni za upravljanje dijeljenjem.
 webrtc-screen-system-menu =
-    .label = Dijeliš prozor ili zaslon. Klikni za upravljanje dijeljenjem.
+    .label = Dijeliš prozor ili ekran. Klikni za upravljanje dijeljenjem.
 
 ## Tooltips used by the legacy global sharing indicator
 
@@ -104,7 +104,7 @@ webrtc-indicator-menuitem-sharing-microphone-with-n-tabs =
            *[other] Dijeljenje mikrofona sa { $tabCount } kartica
         }
 webrtc-indicator-menuitem-sharing-application-with =
-    .label = Aplikacija se dijeli sa "{ $streamTitle }"
+    .label = Dijeljenje aplikacije sa „{ $streamTitle }”
 webrtc-indicator-menuitem-sharing-application-with-n-tabs =
     .label =
         { $tabCount ->
@@ -148,35 +148,44 @@ webrtc-indicator-menuitem-sharing-browser-with-n-tabs =
 webrtc-allow-share-audio-capture = Dopustiti stranici { $origin } slušanje zvuka ove kartice?
 webrtc-allow-share-camera = Dopustiti stranici { $origin } korištenje tvoje kamere?
 webrtc-allow-share-microphone = Dopustiti stranici { $origin } korištenje tvojeg mikrofona?
-webrtc-allow-share-screen = Dopustiti stranici { $origin } da vidi tvoj zaslon?
+webrtc-allow-share-screen = Dozvoliti stranici { $origin } da vidi tvoj ekran?
 # "Speakers" is used in a general sense that might include headphones or
 # another audio output connection.
 webrtc-allow-share-speaker = Dozvoliti { $origin } da koristi druge zvučnike?
 webrtc-allow-share-camera-and-microphone = Dopustiti stranici { $origin } korištenje kamere i mikrofona?
 webrtc-allow-share-camera-and-audio-capture = Dopustiti stranici { $origin } korištenje kamere i slušanje zvuka ove kartice?
-webrtc-allow-share-screen-and-microphone = Dopustiti stranici { $origin } korištenje mikrofona i pregledavanje tvog zaslona?
-webrtc-allow-share-screen-and-audio-capture = Dopustiti stranici { $origin } slušanje zvuka ove kartice i pregledavanje tvog zaslona?
+webrtc-allow-share-screen-and-microphone = Dozvoliti stranici { $origin } da koristi tvoj mikrofon i da vidi tvo ekran?
+webrtc-allow-share-screen-and-audio-capture = Dozvoliti stranici { $origin } da sluša zvuk ove kartice i da vidi tvoj ekran?
 
 ## Special phrasing for sharing devices when the origin is a file url.
 
+webrtc-allow-share-audio-capture-with-file = Dopustiti ovoj lokalnoj datoteci da sluša zvuk ove kartice?
+webrtc-allow-share-camera-with-file = Dopustiti ovoj lokalnoj datoteci da koristi tvoju kameru?
+webrtc-allow-share-microphone-with-file = Dopustiti ovoj lokalnoj datoteci da koristi tvoj mikrofon?
+webrtc-allow-share-screen-with-file = Dopustiti ovoj lokalnoj datoteci da vidi tvoj ekran?
 # "Speakers" is used in a general sense that might include headphones or
 # another audio output connection.
 webrtc-allow-share-speaker-with-file = Dozvoliti ovoj lokalnoj datoteci da koristi druge zvučnike?
+webrtc-allow-share-camera-and-microphone-with-file = Dopustiti ovoj lokalnoj datoteci da koristi tvoju kameru i mikrofon?
+webrtc-allow-share-camera-and-audio-capture-with-file = Dopustiti ovoj lokalnoj datoteci da koristi tvoju kameru i da sluša zvuk ove kartice?
+webrtc-allow-share-screen-and-microphone-with-file = Dopustiti ovoj lokalnoj datoteci da koristi tvoj mikrofon i da vidi tvoj ekran?
+webrtc-allow-share-screen-and-audio-capture-with-file = Dopustiti ovoj lokalnoj datoteci da sluša zvuk ove kartice i da vidi tvoj ekran?
 
 ## Variables:
 ##   $origin (String): the first party origin.
 ##   $thirdParty (String): the third party origin.
 
-webrtc-allow-share-camera-unsafe-delegation = Dopustiti stranici { $origin } da stranici { $thirdParty } omogući pristup tvojoj kameri?
-webrtc-allow-share-microphone-unsafe-delegation = Dopustiti stranici { $origin } da stranici { $thirdParty } omogući pristup tvojem mikrofonu?
-webrtc-allow-share-screen-unsafe-delegation = Dopustiti stranici { $origin } da stranici { $thirdParty } dozvoli da vidi tvoj zaslon?
+webrtc-allow-share-audio-capture-unsafe-delegation = Dopustiti stranici { $origin } da stranici { $thirdParty } dozvoli slušanje zvuka ove kartice?
+webrtc-allow-share-camera-unsafe-delegation = Dopustiti stranici { $origin } da stranici { $thirdParty } dozvoli pristup tvojoj kameri?
+webrtc-allow-share-microphone-unsafe-delegation = Dopustiti stranici { $origin } da stranici { $thirdParty } dozvli pristup tvom mikrofonu?
+webrtc-allow-share-screen-unsafe-delegation = Dozvoliti stranici { $origin } da stranici { $thirdParty } dozvoli da vidi tvoj ekran?
 # "Speakers" is used in a general sense that might include headphones or
 # another audio output connection.
-webrtc-allow-share-speaker-unsafe-delegation = Dozvoliti stranici { $origin } da omogući { $thirdParty } pristup drugim zvučnicima?
-webrtc-allow-share-camera-and-microphone-unsafe-delegation = Dopustiti { $origin } da { $thirdParty } omogući pristup tvojoj kameri i mikrofonu?
-webrtc-allow-share-camera-and-audio-capture-unsafe-delegation = Dopustiti { $origin } da { $thirdParty } omogući pristup tvojoj kameri i slušanje zvuka ove kartice?
-webrtc-allow-share-screen-and-microphone-unsafe-delegation = Dopustiti { $origin } da { $thirdParty } omogući pristup tvom mikrofonu i da vidi tvoj ekran?
-webrtc-allow-share-screen-and-audio-capture-unsafe-delegation = Dopustiti { $origin } da dade { $thirdParty } odobrenje za sluüanje zvuka ove kartice i za prikaz tvog ekrana?
+webrtc-allow-share-speaker-unsafe-delegation = Dozvoliti stranici { $origin } da stranici { $thirdParty } dozvoli pristup drugim zvučnicima?
+webrtc-allow-share-camera-and-microphone-unsafe-delegation = Dopustiti stranici { $origin } da stranici { $thirdParty } omogući pristup tvojoj kameri i mikrofonu?
+webrtc-allow-share-camera-and-audio-capture-unsafe-delegation = Dopustiti stranici { $origin } da stranici { $thirdParty } omogući pristup tvojoj kameri i slušanje zvuka ove kartice?
+webrtc-allow-share-screen-and-microphone-unsafe-delegation = Dopustiti stranici { $origin } da stranici { $thirdParty } omogući pristup tvom mikrofonu i da vidi tvoj ekran?
+webrtc-allow-share-screen-and-audio-capture-unsafe-delegation = Dopustiti stranici { $origin } da stranici { $thirdParty } dozvoli slušanje zvuka ove kartice i da vidi tvoj ekran?
 
 ##
 
@@ -217,6 +226,9 @@ webrtc-action-not-now =
 ##
 
 webrtc-remember-allow-checkbox = Zapamti moju odluku
+webrtc-remember-allow-checkbox-camera = Zapamti za sve kamere
+webrtc-remember-allow-checkbox-microphone = Zapamti za sve mikrofone
+webrtc-remember-allow-checkbox-camera-and-microphone = Zapamti za sve kamere i mikrofone
 webrtc-mute-notifications-checkbox = Utišaj obavijesti web-stranice tijekom dijeljenja
 webrtc-reason-for-no-permanent-allow-screen = { -brand-short-name } ne može dozvoliti trajni pristup tvom ekranu.
 webrtc-reason-for-no-permanent-allow-audio = { -brand-short-name } ne može trajno dozvoliti pristup zvuku kartice, jer mora pitati koju karticu želiš dijeliti.

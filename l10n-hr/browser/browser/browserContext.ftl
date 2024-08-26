@@ -80,6 +80,9 @@ toolbar-button-fxaccount =
 
 ## Account toolbar Button
 
+toolbar-button-account =
+    .label = Račun
+    .tooltiptext = Račun
 
 ## Save Page
 
@@ -359,8 +362,8 @@ main-context-menu-take-screenshot =
     .label = Snimi ekran
     .accesskey = e
 main-context-menu-take-frame-screenshot =
-    .label = Snimi zaslon
-    .accesskey = o
+    .label = Snimi ekran
+    .accesskey = e
 main-context-menu-view-page-source =
     .label = Prikaži izvorni kod stranice
     .accesskey = v

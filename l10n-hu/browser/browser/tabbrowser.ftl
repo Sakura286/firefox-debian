@@ -13,6 +13,17 @@ tabbrowser-menuitem-close =
 #   $title (String): the title of the current tab.
 #   $containerName (String): the name of the current container.
 tabbrowser-container-tab-title = { $title } – { $containerName }
+# This text serves as an on-screen tooltip as well as an accessible name for
+# the "X" button that is shown on the active tab or, when multiple tabs are
+# selected, to all their "X" buttons.
+# Variables:
+#   $tabCount (Number): The number of tabs that will be closed.
+tabbrowser-close-tabs-button =
+    .tooltiptext =
+        { $tabCount ->
+            [one] Lap bezárása
+           *[other] { $tabCount } lap bezárása
+        }
 # Variables:
 #   $tabCount (Number): The number of tabs that will be closed.
 tabbrowser-close-tabs-tooltip =
@@ -116,6 +127,9 @@ tabbrowser-confirm-caretbrowsing-checkbox = Ne jelenjen meg többet ez a párbes
 tabbrowser-confirm-close-duplicate-tabs-title = Figyelem!
 tabbrowser-confirm-close-duplicate-tabs-text = Az utolsó aktív lap nyitva marad
 tabbrowser-confirm-close-all-duplicate-tabs-title = Bezárja az ismétlődő lapokat?
+tabbrowser-confirm-close-all-duplicate-tabs-text =
+    Az ebben az ablakban ismétlődő lapok bezárásra kerülnek.
+    Az utolsó aktív lap nyitva marad.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Lapok bezárása
 
 ##

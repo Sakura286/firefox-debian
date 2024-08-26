@@ -34,12 +34,13 @@ xpinstall-prompt-install =
 
 # These messages are shown when a website invokes navigator.requestMIDIAccess.
 
+site-permission-install-first-prompt-midi-header = Ova stranica zahtjeva pristup vašim MIDI (Musical Instrument Digital Interface) uređajima. Pristup uređajima se može omogućiti instaliranjem dodatka.
 site-permission-install-first-prompt-midi-message = Ovaj pristup nije zajamčeno siguran. Nastavi samo ako vjeruješ ovoj stranici.
 
 ##
 
-xpinstall-disabled-locked = Tvoj administrator sustava je deaktivirao mogućnost instaliranja softvera.
-xpinstall-disabled-by-policy = Tvoja organizacija je deaktivirala mogućnost instaliranja softvera.
+xpinstall-disabled-locked = Tvoj administrator sustava je deaktivirao instaliranje softvera.
+xpinstall-disabled-by-policy = Tvoja organizacija je deaktivirala instaliranje softvera.
 xpinstall-disabled = Instaliranje programa trenutačno je deaktivirano. Klikni na Aktiviraj i pokušaj ponovo.
 xpinstall-disabled-button =
     .label = Aktiviraj
@@ -64,7 +65,7 @@ addon-install-full-screen-blocked = Instaliranje dodatka nije dopušteno za vrij
 webext-perms-sideload-menu-item = Dodatak je { $addonName } dodan u { -brand-short-name }
 # Variables:
 #   $addonName (String): the localized name of the extension which has been updated.
-webext-perms-update-menu-item = { $addonName } traži nova dopuštenja
+webext-perms-update-menu-item = { $addonName } zahtijeva nove dozvole
 # This message is shown when one or more extensions have been imported from a
 # different browser into Firefox, and the user needs to complete the import to
 # start these extensions. This message is shown in the appmenu.
@@ -129,7 +130,7 @@ addon-install-error-incorrect-hash = Ovaj dodatak nije moguće instalirati jer s
 addon-install-error-corrupt-file = Dodatak preuzet s ove stranice nije moguće instalirati jer je oštećen.
 addon-install-error-file-access = { $addonName } nije moguće instalirati jer { -brand-short-name } ne može urediti potrebnu datoteku.
 addon-install-error-not-signed = { -brand-short-name } je spriječio instalaciju neprovjerenog dodatka.
-addon-install-error-invalid-domain = Dodatak { $addonName } se ne može instalirati s ove lokacije.
+addon-install-error-invalid-domain = Dodatak { $addonName } se ne može instalirati s ovog mjesta.
 addon-local-install-error-network-failure = Ovaj dodatak nije moguće instalirati zbog greške s datotečnim sustavom.
 addon-local-install-error-incorrect-hash = Ovaj dodatak nije moguće instalirati jer se ne podudara s dodatkom kojeg je { -brand-short-name } očekivao.
 addon-local-install-error-corrupt-file = Ovaj dodatak nije moguće instalirati jer je najvjerojatnije oštećen.
@@ -139,3 +140,5 @@ addon-local-install-error-not-signed = Ovaj dodatak nije moguće instalirati jer
 #   $appVersion (String): the application version.
 addon-install-error-incompatible = { $addonName } nije moguće instalirati jer nije kompatibilan s { -brand-short-name } { $appVersion }.
 addon-install-error-blocklisted = { $addonName } nije moguće instalirati zbog prevelikog rizika nastanka mogućih problema sa sigurnošću i stabilnošću.
+# Enterprise policies is a feature aimed at system administrators who want to deploy custom settings for Firefox.
+addon-install-error-admin-install-only = Ne možete instalirati { $addonName } kao krajnji korisnik, može ga instalirati samo organizacija koristeći koristi pravila poduzeća.

@@ -76,9 +76,9 @@ urlbar-web-rtc-share-microphone-notification-anchor =
 urlbar-default-notification-anchor =
     .tooltiptext = Otvori ploču s porukama
 urlbar-geolocation-notification-anchor =
-    .tooltiptext = Otvori ploču sa zahtjevima lokacije
+    .tooltiptext = Otvori ploču za traženje mjesta
 urlbar-xr-notification-anchor =
-    .tooltiptext = Otvori ploču dopuštenja za virtualnu stvarnost
+    .tooltiptext = Otvori ploču dozvola za virtualnu stvarnost
 urlbar-storage-access-anchor =
     .tooltiptext = Otvori ploču s dozvolama za pregledavanje
 urlbar-web-rtc-share-screen-notification-anchor =
@@ -147,7 +147,7 @@ urlbar-search-mode-actions = Radnje
 ##
 
 urlbar-geolocation-blocked =
-    .tooltiptext = Ovoj stranici zabranjen je pristup informacijama o lokaciji.
+    .tooltiptext = Ovoj je stranici zabranjen pristup podacima mjesta.
 urlbar-xr-blocked =
     .tooltiptext = Ovoj ste stranici blokirali pristup uređajima za virtualnu stvarnost.
 urlbar-web-notifications-blocked =
@@ -157,7 +157,7 @@ urlbar-camera-blocked =
 urlbar-microphone-blocked =
     .tooltiptext = Ovoj ste stranici zabranili korištenje mikrofona.
 urlbar-screen-blocked =
-    .tooltiptext = Ovoj stranici zabranjeno je dijeljenje tvog zaslona.
+    .tooltiptext = Blokirao/la si dijeljenje tvog ekrana ovoj web stranici.
 urlbar-persistent-storage-blocked =
     .tooltiptext = Ovoj stranici zabranjeno je trajno spremanje podataka.
 urlbar-popup-blocked =
@@ -279,6 +279,9 @@ quickactions-cmd-plugins = priključci
 # Opens the print dialog
 quickactions-print2 = Ispiši stranicu
 quickactions-cmd-print = ispis
+# Opens the print dialog at the save to PDF option
+quickactions-savepdf = Spremi stranicu kao PDF
+quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Otvori privatni prozor
 quickactions-cmd-private = privatno pregledavanje
@@ -293,7 +296,7 @@ quickactions-screenshot3 = Snimi ekran
 quickactions-cmd-screenshot = snimka ekrana
 # Opens about:preferences
 quickactions-settings2 = Upravljaj postavkama
-quickactions-cmd-settings = postavke, osobne postavke, opcije
+quickactions-cmd-settings = postavke, osobne postavke, mogućnosti
 # Opens about:addons page in the themes section
 quickactions-themes = Upravljaj temama
 quickactions-cmd-themes = teme
@@ -368,6 +371,8 @@ identity-https-only-dropdown-off-temporarily =
     .label = Privremeno isključeno
 identity-https-only-info-turn-on2 = Uključi način rada „samo HTTPS” za ovu stranicu, ako želiš da { -brand-short-name } nadogradi vezu kad je to moguće.
 identity-https-only-info-turn-off2 = Ako se stranica čini slomljenom, možda ćeš htjeti isključiti način rada "samo HTTPS" za ovu stranicu i ponovno ju učitati pomoću nesigurnog HTTP-a.
+identity-https-only-info-turn-on3 = Uključite HTTPS nadogradnje za ovu stranicu ako želite da { -brand-short-name } nadogradi vezu kada je to moguće.
+identity-https-only-info-turn-off3 = Ukoliko se stranica ne učitava ispravno, možda biste trebali isključiti HTTPS nadogradnje za ovu stranicu i koristiti nesigurni HTTP.
 identity-https-only-info-no-upgrade = Nije moguće nadograditi vezu s HTTP-a.
 identity-permissions-storage-access-header = Međustranični kolačići
 identity-permissions-storage-access-hint = Ove stranke mogu koristiti kolačiće i podatke dijeljene među više stranica dok ste na toj stranici.
@@ -408,7 +413,7 @@ browser-window-minimize-button =
 browser-window-maximize-button =
     .tooltiptext = Proširi
 browser-window-restore-down-button =
-    .tooltiptext = Vrati dolje
+    .tooltiptext = Obnovi dolje
 browser-window-close-button =
     .tooltiptext = Zatvori
 
@@ -477,8 +482,8 @@ popup-all-windows-shared = Svi vidljivi prozori na tvom ekranu će se dijeliti.
 
 ## WebRTC window or screen share tab switch warning
 
-sharing-warning-window = Dijeliš { -brand-short-name }. Drugi ljudi mogu vidjeti kad se prebaciš na novu karticu.
-sharing-warning-screen = Dijeliš svoj cijeli ekran. Drugi ljudi mogu vidjeti kad se prebaciš na novu karticu.
+sharing-warning-window = Dijeliš { -brand-short-name }. Drugi ljudi mogu vidjeti kad prijeđeš na novu karticu.
+sharing-warning-screen = Dijeliš svoj cijeli ekran. Drugi ljudi mogu vidjeti kad prijeđeš na novu karticu.
 sharing-warning-proceed-to-tab =
     .label = Prijeđi na karticu
 sharing-warning-disable-for-session =
@@ -541,12 +546,12 @@ urlbar-remote-control-notification-anchor2 =
 urlbar-permissions-granted =
     .tooltiptext = Ovoj stranici odobrene su dodatne dozvole.
 urlbar-switch-to-tab =
-    .value = Prebaci na karticu:
+    .value = Prijeđi na karticu:
 # Used to indicate that a selected autocomplete entry is provided by an extension.
 urlbar-extension =
     .value = Dodatak:
 urlbar-go-button =
-    .tooltiptext = Idi na adresu iz lokacijske trake
+    .tooltiptext = Otvori adresu u adresnoj traci
 urlbar-page-action-button =
     .tooltiptext = Radnje na stranici
 
@@ -567,7 +572,7 @@ urlbar-result-action-search-in-private = Pretraži u privatnom prozoru
 #  $engine (String): the name of a search engine
 urlbar-result-action-search-w-engine = Traži pomoću { $engine }
 urlbar-result-action-sponsored = Sponzorirano
-urlbar-result-action-switch-tab = Prebaci na karticu
+urlbar-result-action-switch-tab = Prijeđi na karticu
 urlbar-result-action-visit = Posjeti
 # "Switch to tab with container" is used when the target tab is located in a
 # different container.
@@ -651,6 +656,9 @@ urlbar-result-menu-trending-dont-show =
 urlbar-result-menu-trending-why =
     .label = Zašto ovo vidim?
     .accesskey = Z
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-trending-dismissal-acknowledgment = Hvala na odgovoru. Više nećeš vidjeti pretraživanja u trendu.
 
 ## Reader View toolbar buttons
 
@@ -907,8 +915,8 @@ tabs-toolbar =
 tabs-toolbar-new-tab =
     .label = Nova kartica
 tabs-toolbar-list-all-tabs =
-    .label = Popis svih tabova
-    .tooltiptext = Popis svih tabova
+    .label = Popis svih kartica
+    .tooltiptext = Popis svih kartica
 
 ## Infobar shown at startup to suggest session-restore
 
@@ -928,7 +936,15 @@ data-reporting-notification-button =
     .accesskey = O
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = Privatno pregledavanje
+# Tooltip for the indicator shown in the window titlebar when content analysis is active.
+# Variables:
+#   $agentName (String): The name of the DLP agent that is connected
+content-analysis-indicator-tooltip =
+    .tooltiptext = Sprječavanje gubitka podataka od { $agentName }. Kliknite za više informacija.
 content-analysis-panel-title = Zaštita podataka
+# Variables:
+#   $agentName (String): The name of the DLP agent that is connected
+content-analysis-panel-text = Tvoja organizacija koristi { $agentName } za zaštitu od gubitka podataka. <a data-l10n-name="info">Saznaj više</a>
 
 ## Unified extensions (toolbar) button
 
@@ -956,6 +972,11 @@ unified-extensions-button-quarantined =
 
 ## Private browsing reset button
 
+reset-pbm-toolbar-button =
+    .label = Završi privatnu sesiju
+    .tooltiptext = Završi privatnu sesiju
+reset-pbm-panel-heading = Završi privatnu sesiju?
+reset-pbm-panel-description = Zatvori sve privatne kartice i izbriši povijest, kolačiće i sve ostale podatke web stranica.
 reset-pbm-panel-always-ask-checkbox =
     .label = Uvijek me pitaj
     .accesskey = U
@@ -977,6 +998,11 @@ refresh-blocked-allow =
 
 ## Firefox Relay integration
 
+firefox-relay-offer-why-to-use-relay = Naše sigurne i jednostavne maske štite tvoj identitet i sprečavaju neželjenu poštu skrivanjem tvoje e-mail adrese.
+# Variables:
+#  $useremail (String): user email that will receive messages
+firefox-relay-offer-what-relay-provides = Sve poruke e-pošte poslane na maskiranu e-poštu će biti proslijeđene na <strong>{ $useremail }</strong> (ukoliko odlučite da ih nećete blokirati).
+firefox-relay-offer-legal-notice = Klikom na „Koristi e-mail masku” prihvaćaš <label data-l10n-name="tos-url">uvjete usluge</label> i <label data-l10n-name="privacy-url">politiku privatnosti</label>.
 
 ## Add-on Pop-up Notifications
 
@@ -1021,10 +1047,18 @@ popup-warning-button =
 # Variables:
 #   $popupURI (String): the URI for the pop-up window
 popup-show-popup-menuitem =
-    .label = Prikaži '{ $popupURI }'
+    .label = Prikaži „{ $popupURI }”
 
 ## File-picker crash notification ("FilePickerCrashed.sys.mjs")
 
+file-picker-failed-open = Nije moguće otvoriti Windows dijaloški okvir za odabir datoteke. Nije moguće odabrati datoteku ili mapu.
+#   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
+file-picker-failed-save-somewhere = Nije moguće otvoriti Windows dijaloški okvir za odabir datoteke. Datoteka će biti spremljena u { $path }.
+file-picker-failed-save-nowhere = Nije moguće otvoriti Windows dijaloški okvir za odabir datoteke. Zadana mapa za spremanje nije pronađena. Datoteka neće biti spremljena.
+file-picker-crashed-open = Windows dijaloški okvir za odabir datoteke se srušio. Nije moguće odabrati datoteku ili mapu.
+#   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
+file-picker-crashed-save-somewhere = Windows dijaloški okvir za odabir datoteke se srušio. Datoteka će biti spremljena u { $path }.
+file-picker-crashed-save-nowhere = Windows dijaloški okvir za odabir datoteke se srušio. Zadana mapa za spremanje nije pronađena. Datoteka neće biti spremljena.
 
 # Button used with file-picker-crashed-save-default. Opens the folder in Windows
 # Explorer, with the saved file selected and in focus.

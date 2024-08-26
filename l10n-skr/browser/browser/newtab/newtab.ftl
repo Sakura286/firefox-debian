@@ -236,6 +236,9 @@ newtab-pocket-saved = محفوظ تھیا
 
 ## Thumbs up and down buttons that shows over a newtab stories card thumbnail on hover.
 
+# Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
+newtab-pocket-thumbs-down-tooltip =
+    .title = میݙے کیتے کائنی
 newtab-toast-dismiss-button =
     .title = فارغ کرو
     .aria-label = فارغ کرو
@@ -330,10 +333,12 @@ newtab-wallpaper-abstract-purple = جامنی شکلاں
 ## Photographs
 
 newtab-wallpaper-category-title-photographs = فوٹو
+newtab-wallpaper-white-mountains = چٹی پہاڑیاں
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
 newtab-wallpaper-attribution = <a data-l10n-name="webpage-link">{ $webpage_string }</a> تے <a data-l10n-name="name-link">{ $author_string }</a> ولوں فوٹو
+newtab-wallpaper-feature-highlight-header = رنگ دا تُرکا ازماؤ
 newtab-wallpaper-feature-highlight-button = سمجھ گھدے
 # Tooltip for dismiss button
 feature-highlight-dismiss-button =
@@ -359,3 +364,25 @@ newtab-weather-menu-weather-display-option-detailed = تفصیلی
 newtab-weather-menu-temperature-option-fahrenheit = فارن ہائیٹ
 newtab-weather-menu-temperature-option-celsius = سیلسیس
 newtab-weather-menu-learn-more = ٻیا سِکھو
+
+## Topic Labels
+
+newtab-topic-label-business = کاروبار
+newtab-topic-label-career = روزگار تے کم
+newtab-topic-label-education = تعلیم
+newtab-topic-label-food = کھاݨا
+newtab-topic-label-health = صحت
+newtab-topic-label-hobbies = کھیݙݨ
+# ”Money” = “Personal Finance”, refers to articles and stories that help readers better manage
+# and understand their personal finances – from saving money to buying a home. See the
+# “Curated by our editors“ section at the top of https://getpocket.com/explore/personal-finance for more context
+newtab-topic-label-finance = رقم
+newtab-topic-label-government = سیاست
+newtab-topic-label-education-science = سائنس
+newtab-topic-label-sports = کھیݙاں
+newtab-topic-label-tech = ٹیکنالوجی
+
+## Topic Selection Modal
+
+newtab-topic-selection-save-button = محفوظ
+newtab-topic-selection-cancel-button = منسوخ

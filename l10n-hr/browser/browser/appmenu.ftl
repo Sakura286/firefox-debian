@@ -102,8 +102,8 @@ appmenu-account-header = Račun
 # Variables
 # $time (string) - Localized relative time since last sync (e.g. 1 second ago,
 # 3 hours ago, etc.)
-appmenu-fxa-last-sync = Posljednja sinkronizacija { $time }
-    .label = Posljednja sinkronizacija { $time }
+appmenu-fxa-last-sync = Zadnja sinkronizacija { $time }
+    .label = Zadnja sinkronizacija { $time }
 appmenu-fxa-sync-and-save-data2 = Sinkroniziraj i spremi podatke
 appmenu-fxa-signed-in-label = Prijavi se
 appmenu-fxa-setup-sync =
@@ -177,6 +177,7 @@ profiler-popup-capture-shortcut =
 # devtools/client/performance-new/shared/background.sys.mjs
 # Please take care that the same values are also defined in devtools' perftools.ftl.
 
+profiler-popup-presets-web-developer-description = Preporučene postavke za većinu otklanjanja pogrešaka u web aplikacijama s malim opterećenjem.
 profiler-popup-presets-web-developer-label =
     .label = Web programer
 profiler-popup-presets-firefox-description = Preporučena zadana postavka za profiliranje { -brand-shorter-name }a.
@@ -195,6 +196,9 @@ profiler-popup-presets-power-description = Zadana postavka za istraživanje gre�
 # "Power" is used in the sense of energy (electricity used by the computer).
 profiler-popup-presets-power-label =
     .label = Struja
+profiler-popup-presets-debug-description = Preporučene postavke za otklanjanje pogrešaka u { -brand-shorter-name }. Visoko opterećenje, nemojte koristiti za rad koji zahtjeva performanse, već za fokusiranje na razumijevanje ponašanja preglednika.
+profiler-popup-presets-debug-label =
+    .label = Otklanjanje grešaka
 profiler-popup-presets-custom-label =
     .label = Prilagođeno
 
@@ -203,7 +207,7 @@ profiler-popup-presets-custom-label =
 appmenu-manage-history =
     .label = Upravljanje poviješću
 appmenu-restore-session =
-    .label = Vrati prethodnu sesiju
+    .label = Obnovi prethodnu sesiju
 appmenu-clear-history =
     .label = Izbriši nedavnu povijest …
 appmenu-recent-history-subheader = Nedavna povijest
@@ -213,7 +217,7 @@ appmenu-recently-closed-windows =
     .label = Nedavno zatvoreni prozori
 # This allows to search through the browser's history.
 appmenu-search-history =
-    .label = Povijest pretrage
+    .label = Pretraži povijest
 
 ## Help panel
 
@@ -262,15 +266,15 @@ appmenu-customizetoolbar =
     .label = Prilagodi alatnu traku…
 appmenu-developer-tools-subheader = Alati preglednika
 appmenu-developer-tools-extensions =
-    .label = Proširenja za razvijatelje
+    .label = Proširenja za programere
 appmenuitem-report-broken-site =
-    .label = Prijavi pokvarenu web stranicu
+    .label = Prijavi neispravnu stranicu
 
 ## Panel for privacy and security products
 
 appmenuitem-sign-in-account = Prijavi se na tvoj račun
 appmenuitem-monitor-title = { -monitor-brand-short-name }
-appmenuitem-monitor-description = Dobij upozorenja o povredi podataka
+appmenuitem-monitor-description = Primaj upozorenja o povredi podataka
 appmenuitem-relay-title = { -relay-brand-short-name }
 appmenuitem-relay-description = Maskiraj svoju pravu e-mail adresu i telefon
 appmenuitem-vpn-title = { -mozilla-vpn-brand-name }

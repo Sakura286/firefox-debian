@@ -64,11 +64,11 @@ permissions-capabilities-listitem-allow-session =
 permissions-capabilities-listitem-off =
     .value = Isključeno
 permissions-capabilities-listitem-off-temporarily =
-    .value = Isključeno privremeno
+    .value = Privremeno isključeno
 
 ## Invalid Hostname Dialog
 
-permissions-invalid-uri-title = Upisano ime poslužitelja je netočno
+permissions-invalid-uri-title = Neispravno upisano ime servera
 permissions-invalid-uri-label = Upiši valjano ime glavnog računala
 
 ## Exceptions - Tracking Protection
@@ -90,6 +90,8 @@ permissions-exceptions-cookie-desc = Možeš odrediti web stranice, koje smiju u
 permissions-exceptions-https-only-window2 =
     .title = Iznimke - način rada "samo HTTPS"
     .style = { permissions-window2.style }
+permissions-exceptions-https-only-desc = Možete isključiti isključivo HTTPS način rada za određene web stranice. { -brand-short-name } neće pokušati nadograditi vezu u siguran HTTPS za te stranice. Iznimke se ne odnose na privatne prozore.
+permissions-exceptions-https-only-desc2 = Možete isključiti isključivo HTTPS način rada za određene web stranice. { -brand-short-name } neće pokušati nadograditi vezu u siguran HTTPS za te stranice.
 
 ## Exceptions - Pop-ups
 
@@ -107,6 +109,10 @@ permissions-exceptions-saved-logins-desc = Prijave za sljedeće web stranice se 
 
 ## Exceptions - Saved Passwords
 
+permissions-exceptions-saved-passwords-window =
+    .title = Iznimke - spremljene lozinke
+    .style = { permissions-window2.style }
+permissions-exceptions-saved-passwords-desc = { -brand-short-name } neće spremiti lozinke za stranice navedene ovdje.
 
 ## Exceptions - Add-ons
 
@@ -130,22 +136,22 @@ permissions-site-notification-window2 =
 permissions-site-notification-desc = Sljedeće web stranice su te zatražile odobrenje za slanje obavijesti. Možeš navesti web stranice kojima dozvoljavaš slanje obavijesti. Također možeš blokirati nove zahtjeve za slanje obavijesti.
 permissions-site-notification-disable-label =
     .label = Blokiraj nove zahtjeve koji traže dozvolu za obavijesti
-permissions-site-notification-disable-desc = Ovo će spriječiti traženje dopuštenja za slanje obavijesti za svaku stranicu koja nije navedena. Blokiranje obavijesti može slomiti neke runkcije web stranica.
+permissions-site-notification-disable-desc = Ovo će spriječiti traženje dozvola za slanje obavijesti za svaku web stranicu koja gore nije navedena. Blokiranje obavijesti može pokvariti neke funkcije web stranice.
 
 ## Site Permissions - Location
 
 permissions-site-location-window2 =
-    .title = Postavke – Lokacijske dozvole
+    .title = Postavke – Dozvole za lokaciju
     .style = { permissions-window2.style }
-permissions-site-location-desc = Sljedeće web stranice su zatražile pristup tvojoj lokaciji. Možeš navesti web stranice kojima dozvoljavaš pristup tvojoj lokaciji. Također možeš blokirati nove zahtjeve koji traže pristup tvojoj lokaciji.
+permissions-site-location-desc = Sljedeće web stranice su zatražile pristup tvom mjestu. Možeš navesti web stranice kojima dozvoljavaš pristup tvom mjestu. Također možeš blokirati nove zahtjeve koji traže pristup tvom mjestu.
 permissions-site-location-disable-label =
-    .label = Blokiraj nove zahtjeve za pristup tvojoj lokaciji
-permissions-site-location-disable-desc = Ovo će spriječiti traženje pristupa tvojoj lokaciji za svaku stranicu koja nije navedena. Blokiranje pristupa tvojoj lokaciji može pokvariti neke funkcije web stranice.
+    .label = Blokiraj nove zahtjeve za pristup tvom mjestu
+permissions-site-location-disable-desc = Ovo će spriječiti traženje pristupa tvom mjestu za svaku stranicu koja gore nije navedena. Blokiranje pristupa tvom mjestu može pokvariti neke funkcije web stranica.
 
 ## Site Permissions - Virtual Reality
 
 permissions-site-xr-window2 =
-    .title = Postavke – Dozvole virtualne stvarnosti
+    .title = Postavke – Dozvole za virtualnu stvarnost
     .style = { permissions-window2.style }
 permissions-site-xr-desc = Sljedeće web stranice su zatražile pristup tvojim uređajima za virtualnu stvarnost. Možeš navesti web stranice kojima dozvoljavaš pristup tvojim uređajima za virtualnu stvarnost. Možeš i blokirati nove zahtjeve za pristup tvojim uređajima za virtualnu stvarnost.
 permissions-site-xr-disable-label =
@@ -155,7 +161,7 @@ permissions-site-xr-disable-desc = Ovo će spriječiti bilo koju web stranicu ko
 ## Site Permissions - Camera
 
 permissions-site-camera-window2 =
-    .title = Postavke – Dozvole pristupa kameri
+    .title = Postavke – Dozvole za kameru
     .style = { permissions-window2.style }
 permissions-site-camera-desc = Sljedeće web stranice su zatražile pristup tvojoj kameri. Možeš navesti web stranice kojima dozvoljavaš pristup tvojoj kameri. Također možeš blokirati nove zahtjeve koji traže pristup tvojoj kameri.
 permissions-site-camera-disable-label =
@@ -165,7 +171,7 @@ permissions-site-camera-disable-desc = Ovo će spriječiti traženje pristupa tv
 ## Site Permissions - Microphone
 
 permissions-site-microphone-window2 =
-    .title = Postavke – Dozvole pristupa mikrofonu
+    .title = Postavke – Dozvole za mikrofon
     .style = { permissions-window2.style }
 permissions-site-microphone-desc = Sljedeće stranice su zatražile pristup tvom mikrofonu. Možeš navesti koje web stranice imaju pristup tvom mikrofonu. Također možeš blokirati nove zahtjeve koji traže pristup tvom mikrofonu.
 permissions-site-microphone-disable-label =
@@ -177,9 +183,13 @@ permissions-site-microphone-disable-desc = Ovo će spriječiti traženje pristup
 ## "Speaker" refers to an audio output device.
 
 permissions-site-speaker-window =
-    .title = Postavke – Dozvole za zvučnike
+    .title = Postavke – Dozvole za zvučnik
     .style = { permissions-window2.style }
 permissions-site-speaker-desc = Sljedeće web-stranice su zatražila biranje izlaznog audio uređaja. Možeš odrediti web-stranice koje smiju odabrati izlazni audio uređaj.
+permissions-exceptions-doh-window =
+    .title = Iznimke web stranica za DNS preko HTTPS
+    .style = { permissions-window2.style }
+permissions-exceptions-manage-doh-desc = { -brand-short-name } neće koristiti sigurni DNS na ovim stranicama i njihovim podstranicama.
 permissions-doh-entry-field = Upiši ime domene web stranice
     .accesskey = d
 permissions-doh-add-exception =

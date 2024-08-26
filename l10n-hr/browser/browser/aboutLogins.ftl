@@ -15,7 +15,7 @@ about-logins-login-filter2 =
     .key = F
 create-login-button =
     .title = Dodaj lozinku
-fxaccounts-sign-in-text = Preuzmi lozinke na drugim uređajima
+fxaccounts-sign-in-text = Nabavi lozinke na tvojim drugim uređajima
 fxaccounts-sign-in-sync-button = Prijavi se za sinkronizaciju
 fxaccounts-avatar-button =
     .title = Upravljaj računom
@@ -25,12 +25,12 @@ fxaccounts-avatar-button =
 menu =
     .title = Otvori izbornik
 # This menuitem is only visible on Windows and macOS
-about-logins-menu-menuitem-import-from-another-browser = Uvezi iz jednog drugog preglednika …
-about-logins-menu-menuitem-import-from-a-file = Uvezi iz datoteke …
-about-logins-menu-menuitem-export-logins = Izvezi prijave …
+about-logins-menu-menuitem-import-from-another-browser = Uvezi iz drugog preglednika…
+about-logins-menu-menuitem-import-from-a-file = Uvezi iz datoteke…
+about-logins-menu-menuitem-export-logins = Izvezi prijave…
 about-logins-menu-menuitem-remove-all-logins = Ukloni sve prijave…
-about-logins-menu-menuitem-export-logins2 = Izvezi lozinke…
-about-logins-menu-menuitem-remove-all-logins2 = Ukloni sve lozinke…
+about-logins-menu-menuitem-export-logins2 = Izvezi lozinke …
+about-logins-menu-menuitem-remove-all-logins2 = Ukloni sve lozinke …
 menu-menuitem-preferences =
     { PLATFORM() ->
         [windows] Mogućnosti
@@ -77,13 +77,13 @@ login-list-filtered-count2 =
        *[other] { $count } od { $total } lozinki
     }
 login-list-sort-label-text = Poredaj po:
-login-list-name-option = Naziv (A-Z)
-login-list-name-reverse-option = Naziv (Z-A)
+login-list-name-option = Ime (A-Z)
+login-list-name-reverse-option = Ime (Z-A)
 login-list-username-option = Korisničko ime (A-Z)
 login-list-username-reverse-option = Korisničko ime (Z-A)
 about-logins-login-list-alerts-option = Upozorenja
 login-list-last-changed-option = Zadnja promjena
-login-list-last-used-option = Zadnja upotreba
+login-list-last-used-option = Zadnje korišteno
 login-list-intro-title = Nema prijava
 login-list-intro-title2 = Nema spremljenih lozinki
 login-list-intro-description = Kad spremaš lozinku u { -brand-product-name }u, ona će se pojaviti ovdje.
@@ -286,12 +286,28 @@ about-logins-confirm-remove-all-dialog-title2 =
         [few] Ukloniti sve { $count } lozinke?
        *[other] Ukloniti sve { $count } lozinke?
     }
+# Message for modal to confirm the removal of saved passwords when user is NOT synced
+about-logins-confirm-remove-all-dialog-message2 =
+    { NUMBER($count) ->
+        [1] Ovo će ukloniti lozinku spremljenu u { -brand-short-name } i sva upozorenja o kršenju. Ne možete poništiti ovu radnju.
+        [one] Ovo će ukloniti lozinku spremljenu u { -brand-short-name } i sva upozorenja o kršenju. Ne možete poništiti ovu radnju.
+        [few] Ovo će ukloniti lozinke spremljene u { -brand-short-name } i sva upozorenja o kršenju. Ne možete poništiti ovu radnju.
+       *[other] Ovo će ukloniti lozinke spremljene u { -brand-short-name } i sva upozorenja o kršenju. Ne možete poništiti ovu radnju.
+    }
 # Title for modal to confirm the removal of all saved passwords when user IS SYNCED
 about-logins-confirm-remove-all-sync-dialog-title2 =
     { $count ->
         [one] Ukloniti { $count } lozinku sa svih uređaja?
         [few] Ukloniti sve { $count } lozinke sa svih uređaja?
        *[other] Ukloniti sve { $count } lozinke sa svih uređaja?
+    }
+# Message for modal to confirm the removal of saved passwords when user IS synced.
+about-logins-confirm-remove-all-sync-dialog-message3 =
+    { NUMBER($count) ->
+        [1] Ovo će ukloniti lozinke spremljene u { -brand-short-name } na svim vašim sinkroniziranim uređajima. Ovo će također ukloniti sva upozorenja o kršenju koja se ovdje pojavljuju. Ne možete poništiti ovu radnju.
+        [one] Ovo će ukloniti lozinke spremljene u { -brand-short-name } na svim vašim sinkroniziranim uređajima. Ovo će također ukloniti sva upozorenja o kršenju koja se ovdje pojavljuju. Ne možete poništiti ovu radnju.
+        [few] Ovo će ukloniti lozinke spremljene u { -brand-short-name } na svim vašim sinkroniziranim uređajima. Ovo će također ukloniti sva upozorenja o kršenju koja se ovdje pojavljuju. Ne možete poništiti ovu radnju.
+       *[other] Ovo će ukloniti lozinke spremljene u { -brand-short-name } na svim vašim sinkroniziranim uređajima. Ovo će također ukloniti sva upozorenja o kršenju koja se ovdje pojavljuju. Ne možete poništiti ovu radnju.
     }
 
 ##
@@ -432,7 +448,7 @@ about-logins-import-dialog-error-conflicting-values-title = Višestruke konflikt
 about-logins-import-dialog-error-conflicting-values-description = Npr. više korisničkih imena, lozinki, URL-ova, itd. za jednu prijavu.
 about-logins-import-dialog-error-file-format-title = Greška formata datoteke
 about-logins-import-dialog-error-file-format-description = Pogrešna ili nedostajuća zaglavlja stupaca. Provjeri sadrži li datoteka stupce za korisničko ime, lozinku i URL.
-about-logins-import-dialog-error-file-permission-title = Nije moguće pročitati datoteku
+about-logins-import-dialog-error-file-permission-title = Neuspjelo čitanje datoteke
 about-logins-import-dialog-error-file-permission-description = { -brand-short-name } nema dozvolu za čitanje datoteke. Pokušaj promijeniti dozvole za datoteku.
 about-logins-import-dialog-error-unable-to-read-title = Nije moguće analizirati datoteku
 about-logins-import-dialog-error-unable-to-read-description = Provjeri je li odabrana CSV ili TSV datoteka.

@@ -3,12 +3,12 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 history-title = Povijest aktualiziranja
-history-intro = Instalirane su sljedeće nove verzije
+history-intro = Instalirane su sljedeće dopune
 close-button-label =
     .buttonlabelcancel = Zatvori
     .title = Povijest nadogradnji
-no-updates-label = Još nema instaliranih novih verzija
-name-header = Ime nove verzije
+no-updates-label = Još nema instaliranih dopuna
+name-header = Ime nadogradnje
 date-header = Datum instalacije
 type-header = Vrsta
 state-header = Stanje
@@ -21,7 +21,7 @@ update-full-build-name = { $name } ({ $buildID })
 update-details = Detalji
 # Variables:
 #   $date (string) - Date the last update was installed
-update-installed-on = Instalirano: { $date }
+update-installed-on = Datum instaliranja: { $date }
 # Variables:
 #   $status (string) - Status of the last update
 update-status = Stanje: { $status }

@@ -11,7 +11,7 @@ cert-error-mitm-connection = { -brand-short-name } koristi Mozilla CA spremište
 cert-error-trust-unknown-issuer-intro = Netko možda pokušava oponašati stranicu, stoga preporučujemo da ne nastaviš.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
-cert-error-trust-unknown-issuer = Web stranice dokazuju svoj identitet putem certifikata. { -brand-short-name } ne vjeruje { $hostname } jer je izdavač certifikata nepoznat, certifikat je samostalno potpisan ili poslužitelj ne šalje ispravne intermedijarne certifikate.
+cert-error-trust-unknown-issuer = Web stranice dokazuju svoj identitet putem certifikata. { -brand-short-name } ne vjeruje { $hostname } jer je izdavač certifikata nepoznat, certifikat je samostalno potpisan ili server ne šalje ispravne intermedijarne certifikate.
 cert-error-trust-cert-invalid = Certifikat nije pouzdan jer ga je izdalo nevažeće certifikacijsko tijelo (CA).
 cert-error-trust-untrusted-issuer = Certifikat nije pouzdan jer izdavač certifikata nije pouzdan.
 cert-error-trust-signature-algorithm-disabled = Certifikat nije pouzdan, jer je potpisan s algoritmom potpisa koji je deaktiviran iz sigurnosnih razloga.
@@ -76,6 +76,8 @@ deniedPortAccess-title = Pristup adresi je ograničen
 # "Hmm" is a sound made when considering or puzzling over something.
 # You don't have to include it in your translation if your language does not have a written word like this.
 dnsNotFound-title = Ne možemo pronaći tu stranicu.
+dns-not-found-trr-only-title2 = Mogući sigurnosni rizik pri pretraživanju ove domene
+dns-not-found-native-fallback-title2 = Mogući sigurnosni rizik pri pretraživanju ove domene
 fileNotFound-title = Datoteka nije pronađena
 fileAccessDenied-title = Pristup datoteci je odbijen
 generic-title = Ups.
@@ -91,10 +93,10 @@ unsafeContentType-title = Nesiguran tip datoteke
 netReset-title = Veza je prekinuta
 netTimeout-title = Vezi je isteklo vrijeme
 unknownProtocolFound-title = Nepoznata vrsta adrese
-proxyConnectFailure-title = Proxy poslužitelj odbio vezu
-proxyResolveFailure-title = Proxy poslužitelj nije pronađen
-redirectLoop-title = Petlja preusmjeravanja
-unknownSocketType-title = Neočekivani odgovor od poslužitelja
+proxyConnectFailure-title = Proxy server odbija veze
+proxyResolveFailure-title = Proxy server nije pronađen
+redirectLoop-title = Stranica ne preusmjerava ispravno
+unknownSocketType-title = Neočekivani odgovor od servera
 nssFailure2-title = Sigurna veza nije uspostavljena
 csp-xfo-error-title = { -brand-short-name } ne može otvoriti ovu stranicu
 corruptedContentError-title = Greška oštećenog sadržaja

@@ -13,7 +13,7 @@ select-all =
     .key = A
 menu-select-all =
     .label = Odaberi sve
-    .accesskey = a
+    .accesskey = s
 close-dialog =
     .key = w
 general-tab =
@@ -36,14 +36,14 @@ general-modified =
 general-encoding =
     .value = Kodiranje teksta:
 general-meta-name =
-    .label = Naziv
+    .label = Ime
 general-meta-content =
     .label = Sadržaj
 media-tab =
     .label = Multimedija
     .accesskey = M
 media-location =
-    .value = Lokacija:
+    .value = Mjesto:
 media-text =
     .value = Asocirani tekst:
 media-alt-header =
@@ -116,7 +116,7 @@ help-button =
 
 security-site-data-cookies = Da, kolačiće i { $value } { $unit } podataka
 security-site-data-only = Da, { $value } { $unit } podataka
-security-site-data-cookies-only = Da, kolačiće
+security-site-data-cookies-only = Da, kolačići
 security-site-data-no = Ne
 
 ##

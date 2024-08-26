@@ -13,6 +13,17 @@ tabbrowser-menuitem-close =
 #   $title (String): the title of the current tab.
 #   $containerName (String): the name of the current container.
 tabbrowser-container-tab-title = { $title } - { $containerName }
+# This text serves as an on-screen tooltip as well as an accessible name for
+# the "X" button that is shown on the active tab or, when multiple tabs are
+# selected, to all their "X" buttons.
+# Variables:
+#   $tabCount (Number): The number of tabs that will be closed.
+tabbrowser-close-tabs-button =
+    .tooltiptext =
+        { $tabCount ->
+            [one] Fechar separador
+           *[other] Fechar { $tabCount } separadores
+        }
 # Variables:
 #   $tabCount (Number): The number of tabs that will be closed.
 tabbrowser-close-tabs-tooltip =
@@ -115,6 +126,11 @@ tabbrowser-confirm-caretbrowsing-checkbox = Não voltar a mostrar esta janela.
 
 tabbrowser-confirm-close-duplicate-tabs-title = Atenção
 tabbrowser-confirm-close-duplicate-tabs-text = Iremos manter aberto o último separador ativo
+tabbrowser-confirm-close-all-duplicate-tabs-title = Fechar os separadores duplicados?
+tabbrowser-confirm-close-all-duplicate-tabs-text =
+    Nós iremos fechar os separadores duplicados nesta janela. O último separador
+    ativo irá permanecer aberto.
+tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Fechar separadores
 
 ##
 

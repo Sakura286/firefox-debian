@@ -139,6 +139,11 @@ ifeq (default,$(origin CXX))
 CXX := g++
 endif
 
+ifeq ($(DIST),bookworm)
+CC := gcc-11
+CXX := g++-11
+endif
+
 ifneq (,$(filter mips mipsel,$(DEB_HOST_ARCH)))
 CONFIGURE_FLAGS += --disable-jit
 endif

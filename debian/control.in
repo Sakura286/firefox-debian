@@ -65,7 +65,12 @@ Build-Depends: autotools-dev,
                libclang-rt-dev-wasm32,
                lld,
 %endif
-               cbindgen (>= 0.26.0),
+%define CBINDGEN_VERSION 0.26.0
+%if DIST == bookworm || DIST == bullseye
+               cbindgen-web (>= @CBINDGEN_VERSION@),
+%else
+               cbindgen (>= @CBINDGEN_VERSION@),
+%endif
                nodejs (>= 12.22.1),
                zip,
                unzip,

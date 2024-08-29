@@ -199,6 +199,8 @@ newtab-section-header-recent-activity = Nedavna dejavnost
 #   $provider (string) - Name of the corresponding content provider.
 newtab-section-header-pocket = Priporoča { $provider }
 newtab-section-header-stories = Zgodbe, ki spodbujajo k razmisleku
+# "picks" refers to recommended articles
+newtab-section-header-todays-picks = Današnji izbor za vas
 
 ## Empty Section States: These show when there are no more items in a section. Ex. When there are no more Pocket story recommendations, in the space where there would have been stories, this is shown instead.
 
@@ -361,6 +363,16 @@ feature-highlight-wallpaper =
 
 ## New Tab Weather
 
+# Variables:
+#   $provider (string) - Service provider for weather data
+newtab-weather-see-forecast =
+    .title = Prikaži napoved v storitvi { $provider }
+# Variables:
+#   $provider (string) - Service provider for weather data
+newtab-weather-sponsored = { $provider } ∙ Sponzorirano
+newtab-weather-menu-change-location = Spremeni lokacijo
+newtab-weather-change-location-search-input = Išči lokacijo
+newtab-weather-menu-weather-display = Prikazovalnik vremena
 # Display options are:
 # - Simple: Displays a current weather condition icon and the current temperature
 # - Detailed: Include simple information plus a short text summary: e.g. "Mostly cloudy"
@@ -369,7 +381,45 @@ newtab-weather-menu-change-weather-display-simple = Preklopi na preprost pogled
 newtab-weather-menu-weather-display-option-detailed = Podrobno
 newtab-weather-menu-change-weather-display-detailed = Preklopi na podroben pogled
 newtab-weather-menu-temperature-units = Enote za temperaturo
+newtab-weather-menu-temperature-option-fahrenheit = Fahrenheit
+newtab-weather-menu-temperature-option-celsius = Celzij
+newtab-weather-menu-change-temperature-units-fahrenheit = Preklopi na stopinje Fahrenheita
+newtab-weather-menu-change-temperature-units-celsius = Preklopi na stopinje Celzija
 newtab-weather-menu-hide-weather = Skrij vreme na novem zavihku
 newtab-weather-menu-learn-more = Več o tem
 # This message is shown if user is working offline
 newtab-weather-error-not-available = Podatki o vremenu trenutno niso na voljo.
+
+## Topic Labels
+
+newtab-topic-label-business = Posel
+newtab-topic-label-career = Kariera
+newtab-topic-label-education = Izobraževanje
+newtab-topic-label-arts = Zabava
+newtab-topic-label-food = Hrana
+newtab-topic-label-health = Zdravje
+newtab-topic-label-hobbies = Igre
+# ”Money” = “Personal Finance”, refers to articles and stories that help readers better manage
+# and understand their personal finances – from saving money to buying a home. See the
+# “Curated by our editors“ section at the top of https://getpocket.com/explore/personal-finance for more context
+newtab-topic-label-finance = Denar
+newtab-topic-label-society-parenting = Starševstvo
+newtab-topic-label-government = Politika
+newtab-topic-label-education-science = Znanost
+# ”Life Hacks” = “Self Improvement”, refers to articles and stories aimed at helping readers improve various
+# aspects of their lives – from mental health to  productivity. See the “Curated by our editors“ section
+# at the top of https://getpocket.com/explore/self-improvement for more context.
+newtab-topic-label-society = Življenjske zvijače
+newtab-topic-label-sports = Šport
+newtab-topic-label-tech = Tehnologija
+newtab-topic-label-travel = Potovanje
+newtab-topic-label-home = Dom in vrt
+
+## Topic Selection Modal
+
+newtab-topic-selection-save-button = Shrani
+newtab-topic-selection-cancel-button = Prekliči
+newtab-topic-selection-button-maybe-later = Morda pozneje
+newtab-topic-selection-privacy-link = Kako ščitimo in upravljamo podatke
+newtab-topic-selection-button-update-interests = Posodobite svoja zanimanja
+newtab-topic-selection-button-pick-interests = Izberite svoja zanimanja

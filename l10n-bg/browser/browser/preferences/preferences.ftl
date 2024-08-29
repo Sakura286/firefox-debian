@@ -316,7 +316,7 @@ download-choose-folder =
            *[other] Р
         }
 download-always-ask-where =
-    .label = Винаги да пита къде да бъдат запазвани файловете
+    .label = Винаги да се пита къде да бъдат запазвани файловете
     .accesskey = В
 applications-header = Приложения
 applications-description = Изберете как { -brand-short-name } управлява изтеглените файлове или приложенията, които използвате докато разглеждате.
@@ -540,7 +540,7 @@ home-mode-choice-custom =
 home-mode-choice-blank =
     .label = Празна страница
 home-homepage-custom-url =
-    .placeholder = Поставете адрес…
+    .placeholder = Въведете адрес…
 # This string has a special case for '1' and [other] (default). If necessary for
 # your language, you can add {$tabCount} to your translations and use the
 # standard CLDR forms, or only use the form for [other] if both strings should
@@ -559,7 +559,7 @@ choose-bookmark =
 ## Home Section - Firefox Home Content Customization
 
 home-prefs-content-header2 = Съдържание на { -firefox-home-brand-name }
-home-prefs-content-description2 = Изберете съдържанието, което искате да виждате на началната страница на { -firefox-home-brand-name }.
+home-prefs-content-description2 = Изберете съдържанието, което искате на { -firefox-home-brand-name }.
 home-prefs-search-header =
     .label = Търсене в Мрежата
 home-prefs-shortcuts-header =
@@ -592,7 +592,7 @@ home-prefs-highlights-options-bookmarks =
 home-prefs-highlights-option-most-recent-download =
     .label = Последни изтегляния
 home-prefs-highlights-option-saved-to-pocket =
-    .label = Страници, запазени в { -pocket-brand-name }
+    .label = Страници запазени в { -pocket-brand-name }
 home-prefs-recent-activity-header =
     .label = Последна активност
 home-prefs-recent-activity-description = Избрани страници и съдържание
@@ -702,7 +702,7 @@ containers-remove-button =
 sync-signedout-caption = Вземете Мрежата със себе си
 sync-signedout-description2 = Синхронизирайте вашите отметки, история, раздели, добавки и настройки с всички ваши устройства.
 sync-signedout-account-signin3 =
-    .label = Вписване в Sync…
+    .label = Вписване за синхронизиране…
     .accesskey = и
 # This message contains two links and two icon images.
 #   `<img data-l10n-name="android-icon"/>` - Android logo icon
@@ -916,7 +916,7 @@ forms-fill-usernames-and-passwords =
     .accesskey = А
 forms-saved-passwords =
     .label = Запазени пароли
-    .accesskey = д
+    .accesskey = п
 forms-primary-pw-use =
     .label = Използване на главна парола
     .accesskey = п
@@ -974,7 +974,7 @@ autofill-payment-methods-checkbox-message = Запазване и попълва
     .accesskey = щ
 autofill-payment-methods-checkbox-submessage = Включва кредитни и дебитни карти
     .accesskey = и
-autofill-saved-payment-methods-button = Запазени начини на плащане
+autofill-saved-payment-methods-button = Запазени начини за плащане
     .accesskey = п
 # This operation requires the user to authenticate with the operating system (device sign-in)
 autofill-reauth-payment-methods-checkbox = Изисква се влизане в устройство за попълването и управлението на начините за плащане
@@ -1123,7 +1123,7 @@ addressbar-quickactions-learn-more = Научете повече
 ## Privacy Section - Content Blocking
 
 content-blocking-enhanced-tracking-protection = Подобрена защита от проследяване
-content-blocking-section-top-level-description = Проследяванията ви следват онлайн, за да събират информация за навиците и интересите ви при разглеждане. { -brand-short-name } спира много от тях, както и други злонамерени скриптове.
+content-blocking-section-top-level-description = Проследяващите сайтове ви следват онлайн, като събират информация за вашите навици и интереси. { -brand-short-name } спира много от тях, както и други злонамерени скриптове.
 content-blocking-learn-more = Научете повече
 content-blocking-fpi-incompatibility-warning = Използвате изолация от първа страна (FPI), която отменя някои от настройките на бисквитките на { -brand-short-name }.
 # There is no need to translate "Resist Fingerprinting (RFP)". This is a
@@ -1171,7 +1171,7 @@ content-blocking-known-and-suspected-fingerprinters = Познати и подо
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 
 # "Contains" here means "isolates", "limits".
-content-blocking-etp-standard-tcp-rollout-description = Цялостната защита на бисквитките изолира бисквитките само до страницата на която сте, така че механизмите за проследяване да не могат да ви проследят в различни сайтове.
+content-blocking-etp-standard-tcp-rollout-description = Цялостната защита изолира бисквитките само до страницата която посещавате, така че  проследяващите скриптове да не могат ви следват в други сайтове.
 content-blocking-etp-standard-tcp-rollout-learn-more = Научете повече
 content-blocking-etp-standard-tcp-title = Включва цялостна защита на бисквитките, най-мощната ни поверителна функция
 content-blocking-warning-title = Внимание!

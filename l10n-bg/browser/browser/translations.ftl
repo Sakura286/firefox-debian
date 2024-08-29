@@ -10,6 +10,10 @@ urlbar-translations-button =
 # panel.
 urlbar-translations-button2 =
     .tooltiptext = Превеждане на тази страница - Beta
+# Note that here "Beta" should not be translated, as it is a reflection of the
+# un-localized BETA icon that is in the panel.
+urlbar-translations-button-intro =
+    .tooltiptext = Опитайте поверителни преводи в { -brand-shorter-name } - Beta
 # If your language requires declining the language name, a possible solution
 # is to adapt the structure of the phrase, or use a support noun, e.g.
 # `Page translated from: { $fromLanguage }. Current target language: { $toLanguage }`
@@ -33,6 +37,9 @@ translations-panel-displayname-beta =
 
 translations-panel-settings-manage-languages =
     .label = Управление на езици
+translations-panel-settings-about = Относно преводите във { -brand-shorter-name }
+translations-panel-settings-about2 =
+    .label = Относно преводите във { -brand-shorter-name }
 # Text displayed for the option to always translate a given language
 # Variables:
 #   $language (string) - The localized display name of the detected language
@@ -64,18 +71,33 @@ translations-panel-translate-button-loading =
 translations-panel-translate-cancel =
     .label = Отказ
 translations-panel-learn-more-link = Научете повече
+translations-panel-intro-header = Опитайте поверителни преводи във { -brand-shorter-name }
+translations-panel-intro-description = За ваша поверителност, преводите никога не напускат устройството ви. Очаквайте скоро нови езици и подобрения!
 translations-panel-error-translating = Възникна проблем при превода. Моля, опитайте отново.
+translations-panel-error-load-languages = Езиците не са заредени
 translations-panel-error-load-languages-hint = Проверете връзката си с интернет и опитайте отново.
 translations-panel-error-load-languages-hint-button =
     .label = Опитайте отново
 translations-panel-error-unsupported = Преводът не е наличен за тази страница
+translations-panel-error-dismiss-button =
+    .label = Разбрах
+translations-panel-error-change-button =
+    .label = Смяна на изходния език
+# If your language requires declining the language name, a possible solution
+# is to adapt the structure of the phrase, or use a support noun, e.g.
+# `Sorry, we don't support the language yet: { $language }
+#
+# Variables:
+#   $language (string) - The language of the document.
+translations-panel-error-unsupported-hint-known = Съжаляваме, но все още не поддържаме { $language }.
+translations-panel-error-unsupported-hint-unknown = Съжаляваме, но все още не поддържаме този език.
 
 ## Each label is followed, on a new line, by a dropdown list of language names.
 ## If this structure is problematic for your locale, an alternative way is to
 ## translate them as `Source language:` and `Target language:`
 
-translations-panel-from-label = Превод от
-translations-panel-to-label = Превеждане на
+translations-panel-from-label = Превеждане от:
+translations-panel-to-label = на:
 
 ## The translation panel appears from the url bar, and this view is the "restore" view
 ## that lets a user restore a page to the original language, or translate into another
@@ -89,6 +111,10 @@ translations-panel-to-label = Превеждане на
 #   $fromLanguage (string) - The original language of the document.
 #   $toLanguage (string) - The target language of the translation.
 translations-panel-revisit-header = Тази страница е преведена от { $fromLanguage } на { $toLanguage }
+translations-panel-choose-language =
+    .label = Изберете език
+translations-panel-restore-button =
+    .label = Показване на оригинала
 
 ## Firefox Translations language management in about:preferences.
 
@@ -96,11 +122,12 @@ translations-manage-header = Преводи
 translations-manage-settings-button =
     .label = Настройки…
     .accesskey = т
+translations-manage-description = Изтегляне на езици за превод без мрежа.
 translations-manage-all-language = Всички езици
 translations-manage-download-button = Изтегляне
 translations-manage-delete-button = Изтриване
-translations-manage-intro-2 = Настройте вашия език и предпочитанията си за превод на сайтове. Управлявайте изтеглянето на езици за офлайн превод.
-translations-manage-download-description = Изтегляне на езици за офлайн превод
+translations-manage-intro-2 = Настройте вашия език и предпочитанията си за превод на сайтове. Управлявайте изтеглянето на езици за превод без мрежа.
+translations-manage-download-description = Изтегляне на езици за превод без мрежа
 translations-manage-language-download-button =
     .label = Изтегляне
 translations-manage-language-download-all-button =
@@ -114,9 +141,12 @@ translations-manage-language-remove-all-button =
 translations-manage-error-download = Възникна проблем при изтеглянето на езиковите файлове. Моля, опитайте отново.
 translations-manage-error-delete = Възникна грешка при изтриването на езиковите файлове. Моля, опитайте отново.
 translations-manage-error-remove = Възникна грешка при премахването на езиковите файлове. Моля, опитайте отново.
+translations-manage-error-list = Неуспешно получаване на списъка с езици, налични за превод. Презаредете страницата за нов опит.
 translations-settings-title =
     .title = Настройки за преводи
     .style = min-width: 36em
+translations-settings-close-key =
+    .key = w
 translations-settings-always-translate-langs-description = Сайтове на изброените по-долу езици ще се превеждат автоматично
 translations-settings-never-translate-langs-description = Няма да бъде предлаган превод за следните езици
 translations-settings-never-translate-sites-description = Няма да бъде предлаган превод за следните сайтове
@@ -173,6 +203,8 @@ select-translations-panel-from-label = От
 select-translations-panel-to-label = На
 # Text displayed above the try-another-source-language dropdown menu.
 select-translations-panel-try-another-language-label = Опитайте с друг изходен език
+select-translations-panel-cancel-button =
+    .label = Отказ
 # Text displayed on the copy button before it is clicked.
 select-translations-panel-copy-button =
     .label = Копиране
@@ -204,6 +236,8 @@ select-translations-panel-translation-failure-message =
 #   $language (string) - The language of the document.
 select-translations-panel-unsupported-language-message-known =
     .message = Съжаляваме, но все още не поддържаме преводи от { $language }.
+select-translations-panel-unsupported-language-message-unknown =
+    .message = Съжаляваме, но все още не поддържаме този език.
 # Text displayed on the menuitem that opens the Translation Settings page.
 select-translations-panel-open-translations-settings-menuitem =
     .label = Настройки за преводи

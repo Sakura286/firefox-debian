@@ -550,6 +550,10 @@ urlbar-go-button =
     .tooltiptext = Gå til adressen i adressefeltet
 urlbar-page-action-button =
     .tooltiptext = Sidehandlinger
+urlbar-revert-button =
+    .tooltiptext = Vis adressen i adressefeltet
+urlbar-show-page-actions-button =
+    .tooltiptext = Vis alle sidehandlinger
 
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".

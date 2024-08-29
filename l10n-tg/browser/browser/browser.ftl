@@ -547,6 +547,10 @@ urlbar-go-button =
     .tooltiptext = Аз навори ҷойгиршавӣ ба нишонии воридшуда гузаред
 urlbar-page-action-button =
     .tooltiptext = Амалҳо дар саҳифа
+urlbar-revert-button =
+    .tooltiptext = Намоиш додани нишонӣ дар навори ҷойгиршавӣ
+urlbar-show-page-actions-button =
+    .tooltiptext = Нишон додани ҳамаи амалҳои саҳифа
 
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".
@@ -637,6 +641,21 @@ urlbar-group-quickactions =
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
     .label = Ҷустуҷӯҳои охирин
+# The header shown above trending results.
+# Variables:
+#  $engine (String): the name of the search engine providing the trending suggestions
+urlbar-group-trending =
+    .label = Тамоюл дар «{ $engine }»
+# The result menu labels shown next to trending results.
+urlbar-result-menu-trending-dont-show =
+    .label = Ҷустуҷӯҳои тамоюл дигар нишон дода нашаванд
+    .accesskey = D
+urlbar-result-menu-trending-why =
+    .label = Чаро ман инро дида истодаам?
+    .accesskey = Ч
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-trending-dismissal-acknowledgment = Ташаккур барои фикру мулоҳизаи шумо. Ба шумо дигар ҷустуҷӯҳои тамоюл нишон дода намешаванд.
 
 ## Reader View toolbar buttons
 
@@ -1023,6 +1042,14 @@ popup-show-popup-menuitem =
 
 ## File-picker crash notification ("FilePickerCrashed.sys.mjs")
 
+file-picker-failed-open = Равзанаи «Файл» дар «Windows» кушода нашуд. Ягон файл ё ҷузвдон интихоб карда нашуд.
+#   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
+file-picker-failed-save-somewhere = Равзанаи «Файл» дар «Windows» кушода нашуд. Файл ба «{ $path }» нигоҳ дошта мешавад.
+file-picker-failed-save-nowhere = Равзанаи «Файл» дар «Windows» кушода нашуд. Ягон ҷузвдон ба таври пешфарз ёфт нашуд ва файл нигоҳ дошта намешавад.
+file-picker-crashed-open = Равзанаи «Файл» дар «Windows» вайрон шудааст. Ягон файл ё ҷузвдон интихоб карда нашуд.
+#   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
+file-picker-crashed-save-somewhere = Равзанаи «Файл» дар «Windows» вайрон шудааст. Файл ба «{ $path }» нигоҳ дошта мешавад.
+file-picker-crashed-save-nowhere = Равзанаи «Файл» дар «Windows» вайрон шудааст. Ягон ҷузвдон ба таври пешфарз ёфт нашуд ва файл нигоҳ дошта намешавад.
 
 # Button used with file-picker-crashed-save-default. Opens the folder in Windows
 # Explorer, with the saved file selected and in focus.

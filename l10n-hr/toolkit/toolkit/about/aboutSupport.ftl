@@ -10,27 +10,28 @@ crashes-send-date = Poslano
 crashes-all-reports = Svi izvještaji o rušenju
 crashes-no-config = Ovaj program nije podešen da prikazuje izvještaje o rušenju.
 support-addons-title = Dodaci
-support-addons-name = Naziv
+support-addons-name = Ime
 support-addons-type = Vrsta
 support-addons-enabled = Aktivirano
-support-addons-version = Verzija
+support-addons-version = Inačica
 support-addons-id = ID
+legacy-user-stylesheets-enabled = Aktivno
 security-software-title = Sigurnosni softver
 security-software-type = Vrsta
-security-software-name = Naziv
+security-software-name = Ime
 security-software-antivirus = Antivirus
 security-software-antispyware = Antispyware
 security-software-firewall = Vatrozid
-features-title = Značajke preglednika { -brand-short-name }
-features-name = Naziv
-features-version = Verzija
+features-title = { -brand-short-name } funkcije
+features-name = Ime
+features-version = Inačica
 features-id = ID
 processes-title = Udaljeni procesi
 processes-type = Vrsta
 processes-count = Broj
 app-basics-title = Osnove aplikacije
-app-basics-name = Naziv
-app-basics-version = Verzija
+app-basics-name = Ime
+app-basics-version = Inačica
 app-basics-build-id = Build ID
 app-basics-distribution-id = ID distribucije
 app-basics-update-channel = Kanal nadogradnje
@@ -78,18 +79,18 @@ show-dir-label =
        *[other] Otvori direktorij
     }
 environment-variables-title = Varijable okruženja
-environment-variables-name = Naziv
+environment-variables-name = Ime
 environment-variables-value = Vrijednost
 experimental-features-title = Eksperimentalne funkcije
-experimental-features-name = Naziv
+experimental-features-name = Ime
 experimental-features-value = Vrijednost
 modified-key-prefs-title = Važne izmijenjene postavke
-modified-prefs-name = Naziv
+modified-prefs-name = Ime
 modified-prefs-value = Vrijednost
 user-js-title = user.js osobitosti
 user-js-description = Tvoj profil sadrži <a data-l10n-name="user-js-link">user.js datoteku</a>, koja uključuje osobitosti koje nije stvorio { -brand-short-name }.
 locked-key-prefs-title = Važne zaključane postavke
-locked-prefs-name = Naziv
+locked-prefs-name = Ime
 locked-prefs-value = Vrijednost
 graphics-title = Grafika
 graphics-features-title = Funkcije
@@ -113,7 +114,7 @@ a11y-activated = Aktivirano
 a11y-force-disabled = Sprečavanje pristupačnosti
 a11y-handler-used = Korišteni upravljač pristupačnosti
 a11y-instantiator = Pokretač pristupačnosti
-library-version-title = Verzije biblioteka
+library-version-title = Inačice biblioteke
 copy-text-to-clipboard-label = Kopiraj tekst u međuspremnik
 copy-raw-data-to-clipboard-label = Kopiraj neobrađene podatke u međuspremnik
 sandbox-title = Odvojeno pokretanje
@@ -141,7 +142,7 @@ sample-rate = Željena učestalost uzorka
 media-title = Medij
 media-output-devices-title = Izlazni uređaji
 media-input-devices-title = Ulazni uređaji
-media-device-name = Naziv
+media-device-name = Ime
 media-device-group = Grupa
 media-device-vendor = Prodavač
 media-device-state = Država
@@ -235,10 +236,10 @@ text-copied = Tekst kopiran u međuspremnik
 
 ## The verb "blocked" here refers to a graphics feature such as "Direct2D" or "OpenGL layers".
 
-blocked-driver = Blokirano zbog verzije upravljačkog programa grafičke kartice.
+blocked-driver = Blokirano zbog inačice upravljačkog programa grafičke kartice.
 blocked-gfx-card = Blokirano za tvoju grafičku karticu zbog neriješenih problema s upravljačkim programom.
-blocked-os-version = Blokirano za verziju tvog operacijskog sustava.
-blocked-mismatched-version = Blokiran zbog nepodudaranja verzije upravljačkog programa tvoje grafičke kartice između registra i DLL-a.
+blocked-os-version = Blokirano za inačicu vašeg operativnog sustava.
+blocked-mismatched-version = Blokiran jer se inačice upravljačkog programa vaše grafičke kartice ne podudaraju u registru i DLL-u.
 # Variables
 # $driverVersion - The graphics driver version string
 try-newer-driver = Blokirano za verziju upravljačkog programa grafičke kartice. Pokušaj nadograditi upravljački program grafičke kartice na verziju { $driverVersion } ili noviju.
@@ -268,12 +269,12 @@ gpu-subsys-id = Subsys ID
 gpu-drivers = Upravljački programi
 gpu-ram = RAM
 gpu-driver-vendor = Izdavatelj upravljačkog programa
-gpu-driver-version = Verzija upravljačkog programa
+gpu-driver-version = Inačica upravljačkog programa
 gpu-driver-date = Datum upravljačkog programa
 gpu-active = Aktivan
 webgl1-wsiinfo = WSI informacije upravljačkog programa WebGL 1
 webgl1-renderer = Iscrtavač upravljačkog programa WebGL 1
-webgl1-version = Verzija upravljačkog programa WebGL 1
+webgl1-version = WebGL 1 inačica upravljačkog programa
 webgl1-driver-extensions = Dodaci upravljačkog programa WebGL 1
 webgl1-extensions = WebGL 1 dodaci
 webgl2-wsiinfo = WSI informacije upravljačkog programa WebGL 2
@@ -297,7 +298,7 @@ off-main-thread-paint-enabled = Aktivirano iscrtavanje izvan glavnog procesa
 off-main-thread-paint-worker-count = Broj radnih procesa za iscrtavanje izvan glavne niti
 target-frame-rate = Ciljani broj sličica
 min-lib-versions = Očekivana najmanja verzija
-loaded-lib-versions = Korištena verzija
+loaded-lib-versions = Korištena inačica
 has-seccomp-bpf = Seccomp-BPF (filtriranje sistemskih poziva)
 has-seccomp-tsync = Seccomp Thread sinkronizacija
 has-user-namespaces = Korisnički imenski prostori
@@ -328,7 +329,7 @@ fission-status-experiment-treatment = Omogućio eksperiment
 fission-status-disabled-by-e10s-env = Onemogućilo okruženje
 fission-status-enabled-by-env = Omogućilo okruženje
 fission-status-enabled-by-default = Standardno aktivirano
-fission-status-disabled-by-default = Onemogućeno prema zadanim postavkama
+fission-status-disabled-by-default = Standardno deaktivirano
 fission-status-enabled-by-user-pref = Omogućio korisnik
 fission-status-disabled-by-user-pref = Onemogućio korisnik
 fission-status-disabled-by-e10s-other = E10s deaktiviran
@@ -359,21 +360,32 @@ support-printing-title = Ispisivanje
 support-printing-troubleshoot = Otklanjanje grešaka
 support-printing-clear-settings-button = Očisti spremljene postavke ispisa
 support-printing-modified-settings = Izmijenjene postavke ispisa
-support-printing-prefs-name = Naziv
+support-printing-prefs-name = Ime
 support-printing-prefs-value = Vrijednost
 
 ## Remote Settings sections
 
+support-remote-settings-status = Stanje
 support-remote-settings-status-ok = U redu
+# Status when synchronization is not working.
+support-remote-settings-status-broken = Ne radi
+support-remote-settings-last-check = Zadnja provjera
+support-remote-settings-local-timestamp = Lokalna vremenska oznaka
+support-remote-settings-sync-history = Povijest
+support-remote-settings-sync-history-status = Stanje
+support-remote-settings-sync-history-datetime = Datum
+support-remote-settings-sync-history-infos = Informacije
 
 ## Normandy sections
 
-support-remote-experiments-name = Naziv
-support-remote-features-name = Naziv
+support-remote-experiments-name = Ime
+support-remote-features-name = Ime
 support-remote-features-status = Status
 
 ## Pointing devices
 
+pointing-device-mouse = Miš
+pointing-device-touchscreen = Ekran na dodir
 
 ## Content Analysis (DLP)
 

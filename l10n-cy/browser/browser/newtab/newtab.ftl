@@ -201,6 +201,8 @@ newtab-section-header-recent-activity = Gweithgaredd diweddar
 #   $provider (string) - Name of the corresponding content provider.
 newtab-section-header-pocket = Argymhellwyd gan { $provider }
 newtab-section-header-stories = Straeon sy’n procio’r meddwl
+# "picks" refers to recommended articles
+newtab-section-header-todays-picks = Dewisiadau heddiw i chi
 
 ## Empty Section States: These show when there are no more items in a section. Ex. When there are no more Pocket story recommendations, in the space where there would have been stories, this is shown instead.
 
@@ -292,7 +294,7 @@ newtab-custom-recent-toggle =
     .description = Detholiad o wefannau a chynnwys diweddar
 newtab-custom-weather-toggle =
     .label = Y Tywydd
-    .description = Cip ar ragolygon y tywydd heddiw
+    .description = Cipolwg ar ragolygon tywydd heddiw
 newtab-custom-close-button = Cau
 newtab-custom-settings = Rheoli rhagor o osodiadau
 
@@ -394,3 +396,43 @@ newtab-weather-menu-hide-weather = Cuddio'r tywydd ar Dab Newydd
 newtab-weather-menu-learn-more = Dysgu rhagor
 # This message is shown if user is working offline
 newtab-weather-error-not-available = Nid yw data tywydd ar gael ar hyn o bryd.
+
+## Topic Labels
+
+newtab-topic-label-business = Busnes
+newtab-topic-label-career = Gyrfaoedd
+newtab-topic-label-education = Addysg
+newtab-topic-label-arts = Adloniant
+newtab-topic-label-food = Bwyd
+newtab-topic-label-health = Iechyd
+newtab-topic-label-hobbies = Gemau
+# ”Money” = “Personal Finance”, refers to articles and stories that help readers better manage
+# and understand their personal finances – from saving money to buying a home. See the
+# “Curated by our editors“ section at the top of https://getpocket.com/explore/personal-finance for more context
+newtab-topic-label-finance = Arian
+newtab-topic-label-society-parenting = Rhiantu
+newtab-topic-label-government = Gwleidyddiaeth
+newtab-topic-label-education-science = Gwyddoniaeth
+# ”Life Hacks” = “Self Improvement”, refers to articles and stories aimed at helping readers improve various
+# aspects of their lives – from mental health to  productivity. See the “Curated by our editors“ section
+# at the top of https://getpocket.com/explore/self-improvement for more context.
+newtab-topic-label-society = Gwella'ch Bywyd
+newtab-topic-label-sports = Chwaraeon
+newtab-topic-label-tech = Technoleg
+newtab-topic-label-travel = Teithio
+newtab-topic-label-home = Cartref a Gardd
+
+## Topic Selection Modal
+
+# “fine-tune” refers to the process of making small adjustments to something to get
+# the best or desired experience or performance.
+newtab-topic-selection-title = Dewiswch bynciau i fireinio'ch llif
+# “tailored” refers to process of (a tailor) making (clothes) to fit individual customers.
+# In other words, “Our expert curators prioritize stories to fit your selected interests”
+newtab-topic-selection-subtitle = Dewiswch ddau bwnc neu fwy. Mae ein curaduron arbenigol yn blaenoriaethu straeon sydd wedi'u teilwra i'ch diddordebau. Diweddarwch nhw ar unrhyw adeg.
+newtab-topic-selection-save-button = Cadw
+newtab-topic-selection-cancel-button = Diddymu
+newtab-topic-selection-button-maybe-later = Rhywbryd eto
+newtab-topic-selection-privacy-link = Dyma sut rydym yn diogelu ac yn rheoli data
+newtab-topic-selection-button-update-interests = Diweddarwch eich diddordebau
+newtab-topic-selection-button-pick-interests = Dewiswch eich diddordebau

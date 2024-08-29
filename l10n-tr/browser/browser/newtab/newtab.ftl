@@ -196,6 +196,8 @@ newtab-section-header-recent-activity = Son Etkinlikler
 #   $provider (string) - Name of the corresponding content provider.
 newtab-section-header-pocket = { $provider } öneriyor
 newtab-section-header-stories = Merak uyandıran makaleler
+# "picks" refers to recommended articles
+newtab-section-header-todays-picks = Bugün sizin için seçtiklerimiz
 
 ## Empty Section States: These show when there are no more items in a section. Ex. When there are no more Pocket story recommendations, in the space where there would have been stories, this is shown instead.
 
@@ -385,3 +387,43 @@ newtab-weather-menu-hide-weather = Yeni sekmede hava durumunu gizle
 newtab-weather-menu-learn-more = Daha fazla bilgi al
 # This message is shown if user is working offline
 newtab-weather-error-not-available = Hava durumu verileri şu anda mevcut değil.
+
+## Topic Labels
+
+newtab-topic-label-business = İş
+newtab-topic-label-career = Kariyer
+newtab-topic-label-education = Eğitim
+newtab-topic-label-arts = Eğlence
+newtab-topic-label-food = Yemek
+newtab-topic-label-health = Sağlık
+newtab-topic-label-hobbies = Oyun
+# ”Money” = “Personal Finance”, refers to articles and stories that help readers better manage
+# and understand their personal finances – from saving money to buying a home. See the
+# “Curated by our editors“ section at the top of https://getpocket.com/explore/personal-finance for more context
+newtab-topic-label-finance = Para
+newtab-topic-label-society-parenting = Ebeveynlik
+newtab-topic-label-government = Politika
+newtab-topic-label-education-science = Bilim
+# ”Life Hacks” = “Self Improvement”, refers to articles and stories aimed at helping readers improve various
+# aspects of their lives – from mental health to  productivity. See the “Curated by our editors“ section
+# at the top of https://getpocket.com/explore/self-improvement for more context.
+newtab-topic-label-society = Kişisel Gelişim
+newtab-topic-label-sports = Spor
+newtab-topic-label-tech = Teknoloji
+newtab-topic-label-travel = Seyahat
+newtab-topic-label-home = Ev ve bahçe
+
+## Topic Selection Modal
+
+# “fine-tune” refers to the process of making small adjustments to something to get
+# the best or desired experience or performance.
+newtab-topic-selection-title = Akışınızı iyileştirmek için konuları seçin
+# “tailored” refers to process of (a tailor) making (clothes) to fit individual customers.
+# In other words, “Our expert curators prioritize stories to fit your selected interests”
+newtab-topic-selection-subtitle = En az iki konu seçin. Küratörlerimiz ilgi alanlarınıza uyan makalelere öncelik verir. Seçtiğiniz konuları istediğiniz zaman güncelleyebilirsiniz.
+newtab-topic-selection-save-button = Kaydet
+newtab-topic-selection-cancel-button = Vazgeç
+newtab-topic-selection-button-maybe-later = Daha sonra
+newtab-topic-selection-privacy-link = Verileri nasıl koruduğumuzu ve yönettiğimizi öğrenin
+newtab-topic-selection-button-update-interests = İlgi alanlarınızı güncelleyin
+newtab-topic-selection-button-pick-interests = İlgi alanlarınızı seçin

@@ -30,6 +30,8 @@ about-webrtc-aec-logging-toggled-off-state-msg = Snimljene log datoteke je mogu�
 
 # The autorefresh checkbox causes a stats section to autorefresh its content when checked
 about-webrtc-auto-refresh-label = Automatsko aktualiziranje stranice
+# A button which forces a refresh of displayed statistics
+about-webrtc-force-refresh-button = Aktualiziraj
 # "PeerConnection" is a proper noun associated with the WebRTC module. "ID" is
 # an abbreviation for Identifier. This string should not normally be translated
 # and is used as a data label.
@@ -62,7 +64,7 @@ about-webrtc-ice-state = ICE stanje
 # "Stats" is an abbreviation for Statistics.
 about-webrtc-ice-stats-heading = ICE statistika
 about-webrtc-ice-restart-count-label = ICE ponovno pokretanje:
-about-webrtc-ice-rollback-count-label = ICE povrati na staro:
+about-webrtc-ice-rollback-count-label = ICE povlačenja:
 about-webrtc-ice-pair-bytes-sent = Poslano bajtova:
 about-webrtc-ice-pair-bytes-received = Primljeno bajtova:
 about-webrtc-ice-component-id = ID komponente
@@ -85,7 +87,7 @@ about-webrtc-nominated = Predloženo
 about-webrtc-selected = Odabrano
 about-webrtc-save-page-label = Spremi stranicu
 about-webrtc-debug-mode-msg-label = Debug način rada
-about-webrtc-debug-mode-off-state-label = Započni debug način rada
+about-webrtc-debug-mode-off-state-label = Pokreni modus otklanjanja grešaka
 about-webrtc-debug-mode-on-state-label = Zaustavi debug način rada
 about-webrtc-stats-heading = Statistika sesije
 about-webrtc-stats-clear = Izbriši povijest
@@ -119,6 +121,10 @@ about-webrtc-connection-closed = [ { $browser-id } | { $id } ] { $url } (zatvore
 
 about-webrtc-local-candidate = Lokalni kandidat
 about-webrtc-remote-candidate = Udaljeni kandidat
+about-webrtc-raw-cand-hide-msg = sakrij neobrađene kandidate
+    .title = klikni za sklapanje ovog odjeljka
+about-webrtc-raw-cand-section-hide-msg = Sakrij neobrađene kandidate
+    .title = Klikni za sklapanje ovog odjeljka
 about-webrtc-priority = Prioritet
 about-webrtc-fold-show-msg = prikaži detalje
     .title = klikni za rasklapanje ovog odjeljka

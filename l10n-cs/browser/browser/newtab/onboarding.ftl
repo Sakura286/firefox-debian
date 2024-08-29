@@ -242,6 +242,8 @@ mr2022-onboarding-pin-primary-button-label =
                *[no-cases] Připnout aplikaci { -brand-short-name } na hlavní panel
             }
     }
+# Primary button string used on welcome page for when Firefox is not pinned on MSIX
+mr2022-onboarding-pin-primary-button-label-msix = Připnout { -brand-short-name } na hlavní panel a do nabídky Start
 # Subtitle will be used when user already has Firefox pinned, but
 # has not set it as their default browser.
 # When translating "zip", please feel free to pick a verb that signifies movement and/or exploration
@@ -468,6 +470,14 @@ onboarding-device-migration-title = Vítejte zpět!
 onboarding-device-migration-subtitle = Přihlaste se ke svému { -fxaccount-brand-name(capitalization: "sentence", case: "dat") } a přeneste si své záložky, hesla a historii do nového zařízení.
 onboarding-device-migration-subtitle2 = Přihlaste se ke svému účtu a přeneste své záložky, hesla a historii na vaše nové zařízení.
 onboarding-device-migration-primary-button-label = Přihlásit se
+
+## Add-ons Picker screen
+
+amo-picker-title = Přizpůsobte si svůj { -brand-short-name }
+amo-picker-subtitle = Rozšíření jsou jako aplikace pro váš prohlížeč. Umožňují vám chránit hesla, stahovat videa, hledat akční nabídky, blokovat obtěžující reklamy, měnit vzhled prohlížeče a mnoho dalšího.
+amo-picker-install-button-label = Přidat do { -brand-short-name(case: "gen") }
+amo-picker-install-complete-label = Nainstalováno
+amo-picker-collection-link = Prozkoumat další doplňky
 
 ## The following screens have been updated to use security and privacy focused strings:
 

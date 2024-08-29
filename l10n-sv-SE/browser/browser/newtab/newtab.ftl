@@ -200,6 +200,8 @@ newtab-section-header-recent-activity = Senaste aktivitet
 #   $provider (string) - Name of the corresponding content provider.
 newtab-section-header-pocket = Rekommenderas av { $provider }
 newtab-section-header-stories = Tankeväckande berättelser
+# "picks" refers to recommended articles
+newtab-section-header-todays-picks = Dagens val för dig
 
 ## Empty Section States: These show when there are no more items in a section. Ex. When there are no more Pocket story recommendations, in the space where there would have been stories, this is shown instead.
 
@@ -389,3 +391,43 @@ newtab-weather-menu-hide-weather = Dölj väder på ny flik
 newtab-weather-menu-learn-more = Läs mer
 # This message is shown if user is working offline
 newtab-weather-error-not-available = Väderdata är inte tillgänglig just nu.
+
+## Topic Labels
+
+newtab-topic-label-business = Företag
+newtab-topic-label-career = Karriär
+newtab-topic-label-education = Utbildning
+newtab-topic-label-arts = Underhållning
+newtab-topic-label-food = Livsmedel
+newtab-topic-label-health = Hälsa
+newtab-topic-label-hobbies = Spel
+# ”Money” = “Personal Finance”, refers to articles and stories that help readers better manage
+# and understand their personal finances – from saving money to buying a home. See the
+# “Curated by our editors“ section at the top of https://getpocket.com/explore/personal-finance for more context
+newtab-topic-label-finance = Pengar
+newtab-topic-label-society-parenting = Föräldraskap
+newtab-topic-label-government = Politik
+newtab-topic-label-education-science = Vetenskap
+# ”Life Hacks” = “Self Improvement”, refers to articles and stories aimed at helping readers improve various
+# aspects of their lives – from mental health to  productivity. See the “Curated by our editors“ section
+# at the top of https://getpocket.com/explore/self-improvement for more context.
+newtab-topic-label-society = Lifehack
+newtab-topic-label-sports = Sport
+newtab-topic-label-tech = Teknik
+newtab-topic-label-travel = Resa
+newtab-topic-label-home = Hem & trädgård
+
+## Topic Selection Modal
+
+# “fine-tune” refers to the process of making small adjustments to something to get
+# the best or desired experience or performance.
+newtab-topic-selection-title = Välj ämnen för att finjustera ditt flöde
+# “tailored” refers to process of (a tailor) making (clothes) to fit individual customers.
+# In other words, “Our expert curators prioritize stories to fit your selected interests”
+newtab-topic-selection-subtitle = Välj två eller flera ämnen. Våra expertkuratorer prioriterar nyheter anpassade efter dina intressen. Uppdatera när som helst.
+newtab-topic-selection-save-button = Spara
+newtab-topic-selection-cancel-button = Avbryt
+newtab-topic-selection-button-maybe-later = Kanske senare
+newtab-topic-selection-privacy-link = Lär dig hur vi skyddar och hanterar data
+newtab-topic-selection-button-update-interests = Uppdatera dina intressen
+newtab-topic-selection-button-pick-interests = Välj dina intressen

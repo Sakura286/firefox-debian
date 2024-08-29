@@ -29,7 +29,7 @@ options-context-inspector = Inspektor
 # The label for the checkbox option to show user agent styles
 options-show-user-agent-styles-label = Prikaži stilove preglednika
 options-show-user-agent-styles-tooltip =
-    .title = Uključivanjem ove opcije prikazat će se standardni stilovi koje učitava preglednik.
+    .title = Uključivanjem ove mogućnosti prikazat će se standardni stilovi koje učitava preglednik.
 # The label for the checkbox option to enable collapse attributes
 options-collapse-attrs-label = Skrati DOM atribute
 options-collapse-attrs-tooltip =
@@ -42,10 +42,14 @@ options-default-color-unit-authored = Zadano od autora
 options-default-color-unit-hex = Hex
 options-default-color-unit-hsl = HSL(A)
 options-default-color-unit-rgb = RGB(A)
-options-default-color-unit-name = Nazivi boja
+options-default-color-unit-name = Imena boja
 
 ## Web Console section
 
+# The label for the checkbox that toggle whether the Split console is enabled
+options-webconsole-split-console-label = Aktiviraj podijeljenu konzolu
+options-webconsole-split-console-tooltip =
+    .title = Otvori podijeljenu konzolu tipkom Escape
 
 ## Style Editor section
 
@@ -89,21 +93,23 @@ options-context-advanced-settings = Napredne postavke
 # The label for the checkbox that toggles the HTTP cache on or off
 options-disable-http-cache-label = Onemogući HTTP predmemoriju (kad je otvorena alatna kutija)
 options-disable-http-cache-tooltip =
-    .title = Uključivanjem ove opcije, onemogućit će se HTTP predmemorija za sve kartice na kojima su otvoreni alati. Ova opcije nema utjecaja ne radne procese.
+    .title = Uključivanjem ove mogućnosti, onemogućit će se HTTP predmemorija za sve kartice na kojima su otvoreni alati. Ova mogućnost nema utjecaja na radne procese.
 # The label for checkbox that toggles JavaScript on or off
 options-disable-javascript-label = Onemogući JavaScript *
 options-disable-javascript-tooltip =
-    .title = Isključivanje ove opcije će onemogućiti JavaScript za trenutačnu karticu. Ako se kartica ili alatna traka zatvore, ova će se postavka zaboraviti.
+    .title = Isključivanje ove mogućnosti će onemogućiti JavaScript za trenutačnu karticu. Ako se kartica ili alatna traka zatvore, ova će se postavka zaboraviti.
 # The label for checkbox that toggles chrome debugging, i.e. the devtools.chrome.enabled preference
 options-enable-chrome-label = Omogući chrome preglednika i alate za otklanjanje grešaka u dodacima
 options-enable-chrome-tooltip =
-    .title = Uključivanje ove opcije će omogućiti korištenje raznih razvojnih alata u kontekstu preglednika (putem Alati > Web programer > Alati preglednika) i otklanjanje grešaka u dodacima putem upravljača dodataka.
+    .title = Uključivanje ove mogućnosti omogućiti će vam korištenje raznih razvojnih alata u kontekstu preglednika (putem Alati > Web programer > Alati preglednika) i otklanjanje grešaka u dodacima putem upravljača dodataka.
 # The label for checkbox that toggles remote debugging, i.e. the devtools.debugger.remote-enabled preference
 options-enable-remote-label = Omogući udaljeno ispravljanje grešaka
+options-enable-remote-tooltip2 =
+    .title = Uključivanjem ove mogućnosti omogućiti će se daljinsko uklanjanje pogrešaka u ovom primjerku preglednika
 # The label for checkbox that toggles the service workers testing over HTTP on or off.
 options-enable-service-workers-http-label = Uključi radne procese usluge putem HTTP-a (kad je alatna traka otvorena)
 options-enable-service-workers-http-tooltip =
-    .title = Uključivanje ove opcije omogućit će korištenje radne procese usluge putem HTTP-a za sve kartice koje imaju otvorenu alatnu traku.
+    .title = Uključivanje ove mogućnosti omogućiti će se korištenje radne procese usluge putem HTTP-a za sve kartice koje imaju otvorenu alatnu traku.
 # The label for the checkbox that toggles source maps in all tools.
 options-source-maps-label = Aktiviraj mapiranja izvora
 options-source-maps-tooltip =

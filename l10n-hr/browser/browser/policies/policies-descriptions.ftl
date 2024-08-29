@@ -36,6 +36,8 @@ policy-DisableDefaultBrowserAgent = Spriječi zadanog agenta preglednika da podu
 policy-DisableDeveloperTools = Blokiraj pristup programerskim alatima.
 policy-DisableFeedbackCommands = Onemogući naredbe za slanje povratnih informacija u izborniku pomoći (Pošalji povratne informacije i Prijavi obmanjujuću stranicu).
 policy-DisableFirefoxAccounts = Onemogući usluge koje se temelje na { -fxaccount-brand-name }u, uključujući sinkronizaciju.
+# This string is in the process of being deprecated in favor of policy-DisableAccounts.
+policy-DisableFirefoxAccounts1 = Deaktiviraj usluge temeljene na računu, uključujući sinkronizaciju.
 # Firefox Screenshots is the name of the feature, and should not be translated.
 policy-DisableFirefoxScreenshots = Onemogući funkciju Firefox Screenshots.
 policy-DisableFirefoxStudies = Spriječite { -brand-short-name } da pokreće studije.
@@ -52,10 +54,10 @@ policy-DisableSecurityBypass = Spriječite korisnika da zaobiđe određena sigur
 policy-DisableSetAsDesktopBackground = Onemogućite naredbu izbornika Postavi kao pozadinu radne površine.
 policy-DisableSystemAddonUpdate = Spriječi instaliranje i aktualiziranje sustavskih dodataka u pregledniku.
 policy-DisableTelemetry = Isključi telemetriju.
-policy-DisplayBookmarksToolbar = Zadano prikaži alatnu traku zabilješki.
-policy-DisplayMenuBar = Zadano prikaži traku izbornika.
+policy-DisplayBookmarksToolbar = Standardno prikaži alatnu traku zabilješki.
+policy-DisplayMenuBar = Standardno prikaži traku izbornika.
 policy-DNSOverHTTPS = Podesi DNS preko HTTPS-a.
-policy-DontCheckDefaultBrowser = Onemogući provjeru standardnog preglednika prilikom pokretanja.
+policy-DontCheckDefaultBrowser = Deaktiviraj provjeru standardnog preglednika prilikom pokretanja.
 policy-DownloadDirectory = Postavi i zaključaj direktorij za preuzimanje.
 # “lock” means that the user won’t be able to change this setting
 policy-EnableTrackingProtection = Aktiviraj ili deaktiviraj blokiranje sadržaja i opcionalno ga zaključaj.
@@ -67,13 +69,13 @@ policy-EncryptedMediaExtensions = Aktiviraj ili deaktiviraj proširenja za šifr
 policy-Extensions = Instaliraj, ukloni ili zaključaj dodatke. Opcije instalacije uzima URL-ove ili putanje kao parametre. Opcije za deinstaliranje ili zaključavanje uzima ID dodatka kao parametar.
 policy-ExtensionSettings = Upravljaj svim aspektima instalacije dodataka.
 policy-ExtensionUpdate = Aktiviraj ili deaktiviraj automatska aktualiziranja dodataka.
-policy-FirefoxHome2 = Konfiguriraj { -firefox-home-brand-name }.
+policy-FirefoxHome2 = Konfiguriraj „{ -firefox-home-brand-name }”.
 policy-Handlers = Postavite zadane rukovatelje aplikacijama.
 policy-HardwareAcceleration = Ukoliko je netočno, isključuje hardversko ubrzanje.
 # “lock” means that the user won’t be able to change this setting
 policy-Homepage = Postavi i opcionalno zaključaj početnu stranicu.
 policy-InstallAddonsPermission = Dozvoli određenim web stranicama instalirati dodatke.
-policy-LegacyProfiles = Onemogućuje značajku koja nameće zaseban profil za svaku instalaciju
+policy-LegacyProfiles = Deaktiviraj funkciju koja nameće zaseban profil za svaku instalaciju.
 
 ## Do not translate "SameSite", it's the name of a cookie attribute.
 
@@ -82,7 +84,7 @@ policy-LegacySameSiteCookieBehaviorEnabledForDomainList = Vrati se na staro pona
 
 ##
 
-policy-LocalFileLinks = Omogućite određenim web stranicama poveznice na lokalne datoteke.
+policy-LocalFileLinks = Dozvoli određenim web stranicama povezivanje na lokalne datoteke.
 policy-ManagedBookmarks = Konfigurira popis zabilješki kojima upravlja administrator, a koje korisnik ne može mijenjati.
 policy-ManualAppUpdateOnly = Dopusti samo ručno aktualiziranje i ne obavještavaj korisnika o novim verzijama.
 policy-PrimaryPassword = Zahtijevaj ili spriječi upotrebu glavne lozinke.
@@ -94,6 +96,7 @@ policy-OfferToSaveLoginsDefault = Postavi standardnu vrijednost, kako bi { -bran
 policy-OverrideFirstRunPage = Poništi postavke početne stranice. Postavi ovo pravilo na prazno, ako želiš onemogućiti početnu stranicu.
 policy-OverridePostUpdatePage = Poništi stranicu „Što je novo” nakon aktualiziranja. Postavi ovo pravilo na prazno, ako želiš deaktivirati stranicu nakon aktualiziranja.
 policy-PasswordManagerEnabled = Aktiviraj spremanje lozinki u upravljaču lozinki.
+policy-PasswordManagerExceptions = Spriječi { -brand-short-name } da sprema lozinke za određene web stranice.
 # PDF.js and PDF should not be translated
 policy-PDFjs = Deaktiviraj ili konfiguriraj PDF.js, ugrađeni čitač PDF-a u { -brand-short-name }u.
 policy-Permissions2 = Podesi dozvole za kameru, mikrofon, mjesto, obavijesti i automatsku reprodukciju.
@@ -107,11 +110,15 @@ policy-SanitizeOnShutdown2 = Brisanje podataka pretraživanja prilikom gašenja.
 policy-SearchBar = Postavi standardno mjesto u traci pretrage. Korisnik će ga i dalje moći prilagoditi.
 policy-SearchEngines = Prilagodi postavke tražilice. Ovo pravilo dostupno je samo u izdanju proširene podrške (ESR).
 policy-SearchSuggestEnabled = Aktiviraj ili deaktiviraj prijedloge za pretraživanje.
+# For more information, see https://wikipedia.org/wiki/PKCS_11
+policy-SecurityDevices2 = Dodaj ili izbriši PKCS #11 module.
 policy-ShowHomeButton = Prikaži gumb početne stranice u alatnoj traci.
 policy-SSLVersionMax = Postavi maksimalnu SSL verziju.
 policy-SSLVersionMin = Postavi minimalnu SSL verziju.
 policy-StartDownloadsInTempDirectory = Prisili pokretanje preuzimanja u lokalno, privremeno mjesto umjesto u standardnu mapu za preuzimanje.
 policy-SupportMenu = Dodaj prilagođenu stavku korisničke podrške u izbornik pomoći.
+policy-TranslateEnabled = Aktiviraj ili deaktiviraj prevođenje web stranica.
 policy-UserMessaging = Ne prikazuj određene poruke korisniku.
+policy-UseSystemPrintDialog = Ispiši pomoću dijaloškog prozora sustava …
 # “format” refers to the format used for the value of this policy.
 policy-WebsiteFilter = Blokiraj posjećivanje web stranica. Prouči dokumentaciju za daljnje detalje o formatu.

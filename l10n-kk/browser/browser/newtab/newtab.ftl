@@ -200,6 +200,8 @@ newtab-section-header-recent-activity = Соңғы белсенділігі
 #   $provider (string) - Name of the corresponding content provider.
 newtab-section-header-pocket = Ұсынушы { $provider }
 newtab-section-header-stories = Ойландыратын оқиғалар
+# "picks" refers to recommended articles
+newtab-section-header-todays-picks = Бүгінгі таңдаулар сіз үшін
 
 ## Empty Section States: These show when there are no more items in a section. Ex. When there are no more Pocket story recommendations, in the space where there would have been stories, this is shown instead.
 
@@ -388,3 +390,43 @@ newtab-weather-menu-hide-weather = Жаңа бетте ауа райын жас�
 newtab-weather-menu-learn-more = Көбірек білу
 # This message is shown if user is working offline
 newtab-weather-error-not-available = Ауа-райы деректері қазір қолжетімді емес.
+
+## Topic Labels
+
+newtab-topic-label-business = Бизнес
+newtab-topic-label-career = Мансап
+newtab-topic-label-education = Білім алу
+newtab-topic-label-arts = Ойын-сауық
+newtab-topic-label-food = Тамақ
+newtab-topic-label-health = Денсаулық
+newtab-topic-label-hobbies = Ойын
+# ”Money” = “Personal Finance”, refers to articles and stories that help readers better manage
+# and understand their personal finances – from saving money to buying a home. See the
+# “Curated by our editors“ section at the top of https://getpocket.com/explore/personal-finance for more context
+newtab-topic-label-finance = Ақша
+newtab-topic-label-society-parenting = Тәрбие беру
+newtab-topic-label-government = Саясат
+newtab-topic-label-education-science = Ғылым
+# ”Life Hacks” = “Self Improvement”, refers to articles and stories aimed at helping readers improve various
+# aspects of their lives – from mental health to  productivity. See the “Curated by our editors“ section
+# at the top of https://getpocket.com/explore/self-improvement for more context.
+newtab-topic-label-society = Лайфхактар
+newtab-topic-label-sports = Спорт
+newtab-topic-label-tech = Техника
+newtab-topic-label-travel = Саяхат
+newtab-topic-label-home = Үй және бақша
+
+## Topic Selection Modal
+
+# “fine-tune” refers to the process of making small adjustments to something to get
+# the best or desired experience or performance.
+newtab-topic-selection-title = Таспаңызды дәл баптау үшін тақырыптарды таңдаңыз
+# “tailored” refers to process of (a tailor) making (clothes) to fit individual customers.
+# In other words, “Our expert curators prioritize stories to fit your selected interests”
+newtab-topic-selection-subtitle = Екі немесе одан да көп тақырыпты таңдаңыз. Біздің сарапшы кураторлар сіздің қызығушылықтарыңызға бейімделген мақалаларға басымдық береді. Кез келген уақытта жаңартуға болады.
+newtab-topic-selection-save-button = Сақтау
+newtab-topic-selection-cancel-button = Бас тарту
+newtab-topic-selection-button-maybe-later = Мүмкін, кейінірек
+newtab-topic-selection-privacy-link = Деректерді қалай қорғайтынымызды және басқаратынымызды біліңіз
+newtab-topic-selection-button-update-interests = Қызығушылықтарыңызды жаңартыңыз
+newtab-topic-selection-button-pick-interests = Қызығушылықтарыңызды таңдаңыз

@@ -78,7 +78,7 @@ urlbar-default-notification-anchor =
 urlbar-geolocation-notification-anchor =
     .tooltiptext = Otvori ploču za traženje mjesta
 urlbar-xr-notification-anchor =
-    .tooltiptext = Otvori ploču dopuštenja za virtualnu stvarnost
+    .tooltiptext = Otvori ploču dozvola za virtualnu stvarnost
 urlbar-storage-access-anchor =
     .tooltiptext = Otvori ploču s dozvolama za pregledavanje
 urlbar-web-rtc-share-screen-notification-anchor =
@@ -296,7 +296,7 @@ quickactions-screenshot3 = Snimi ekran
 quickactions-cmd-screenshot = snimka ekrana
 # Opens about:preferences
 quickactions-settings2 = Upravljaj postavkama
-quickactions-cmd-settings = postavke, osobne postavke, opcije
+quickactions-cmd-settings = postavke, osobne postavke, mogućnosti
 # Opens about:addons page in the themes section
 quickactions-themes = Upravljaj temama
 quickactions-cmd-themes = teme
@@ -482,8 +482,8 @@ popup-all-windows-shared = Svi vidljivi prozori na tvom ekranu će se dijeliti.
 
 ## WebRTC window or screen share tab switch warning
 
-sharing-warning-window = Dijeliš { -brand-short-name }. Drugi ljudi mogu vidjeti kad se prebaciš na novu karticu.
-sharing-warning-screen = Dijeliš svoj cijeli ekran. Drugi ljudi mogu vidjeti kad se prebaciš na novu karticu.
+sharing-warning-window = Dijeliš { -brand-short-name }. Drugi ljudi mogu vidjeti kad prijeđeš na novu karticu.
+sharing-warning-screen = Dijeliš svoj cijeli ekran. Drugi ljudi mogu vidjeti kad prijeđeš na novu karticu.
 sharing-warning-proceed-to-tab =
     .label = Prijeđi na karticu
 sharing-warning-disable-for-session =
@@ -546,7 +546,7 @@ urlbar-remote-control-notification-anchor2 =
 urlbar-permissions-granted =
     .tooltiptext = Ovoj stranici odobrene su dodatne dozvole.
 urlbar-switch-to-tab =
-    .value = Prebaci na karticu:
+    .value = Prijeđi na karticu:
 # Used to indicate that a selected autocomplete entry is provided by an extension.
 urlbar-extension =
     .value = Dodatak:
@@ -572,7 +572,7 @@ urlbar-result-action-search-in-private = Pretraži u privatnom prozoru
 #  $engine (String): the name of a search engine
 urlbar-result-action-search-w-engine = Traži pomoću { $engine }
 urlbar-result-action-sponsored = Sponzorirano
-urlbar-result-action-switch-tab = Prebaci na karticu
+urlbar-result-action-switch-tab = Prijeđi na karticu
 urlbar-result-action-visit = Posjeti
 # "Switch to tab with container" is used when the target tab is located in a
 # different container.
@@ -915,8 +915,8 @@ tabs-toolbar =
 tabs-toolbar-new-tab =
     .label = Nova kartica
 tabs-toolbar-list-all-tabs =
-    .label = Popis svih tabova
-    .tooltiptext = Popis svih tabova
+    .label = Popis svih kartica
+    .tooltiptext = Popis svih kartica
 
 ## Infobar shown at startup to suggest session-restore
 
@@ -998,7 +998,7 @@ refresh-blocked-allow =
 
 ## Firefox Relay integration
 
-firefox-relay-offer-why-to-use-relay = Naše maske su sigurne i lake za korištenje te štite vaš identitet i sprečavaju neželjenu poštu tako što skrivaju vašu adresu e-pošte.
+firefox-relay-offer-why-to-use-relay = Naše sigurne i jednostavne maske štite tvoj identitet i sprečavaju neželjenu poštu skrivanjem tvoje e-mail adrese.
 # Variables:
 #  $useremail (String): user email that will receive messages
 firefox-relay-offer-what-relay-provides = Sve poruke e-pošte poslane na maskiranu e-poštu će biti proslijeđene na <strong>{ $useremail }</strong> (ukoliko odlučite da ih nećete blokirati).

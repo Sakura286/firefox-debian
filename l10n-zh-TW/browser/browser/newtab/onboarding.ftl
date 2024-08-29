@@ -176,6 +176,8 @@ mr2022-onboarding-pin-primary-button-label =
         [macos] 將 { -brand-short-name } 保留在 Dock
        *[other] 將 { -brand-short-name } 釘選到工具列
     }
+# Primary button string used on welcome page for when Firefox is not pinned on MSIX
+mr2022-onboarding-pin-primary-button-label-msix = 將 { -brand-short-name } 釘選到工具列與開始選單
 # Subtitle will be used when user already has Firefox pinned, but
 # has not set it as their default browser.
 # When translating "zip", please feel free to pick a verb that signifies movement and/or exploration
@@ -322,6 +324,14 @@ onboarding-device-migration-title = 歡迎回來！
 onboarding-device-migration-subtitle = 登入您的 { -fxaccount-brand-name(capitalization: "sentence") }後即可將書籤、密碼、瀏覽紀錄等資料帶到新裝置上。
 onboarding-device-migration-subtitle2 = 登入帳號後，即可將書籤、密碼、上網紀錄帶到新裝置。
 onboarding-device-migration-primary-button-label = 登入
+
+## Add-ons Picker screen
+
+amo-picker-title = 自訂您的 { -brand-short-name }
+amo-picker-subtitle = 擴充套件就像是在您的瀏覽器中安裝應用程式，這些套件可讓您保護密碼、下載影音內容、購物比價、封鎖討人厭的廣告、更改瀏覽器外觀等等功能。
+amo-picker-install-button-label = 新增至 { -brand-short-name }
+amo-picker-install-complete-label = 已安裝
+amo-picker-collection-link = 探索更多附加元件
 
 ## The following screens have been updated to use security and privacy focused strings:
 

@@ -200,6 +200,8 @@ newtab-section-header-recent-activity = Najnowša aktiwita
 #   $provider (string) - Name of the corresponding content provider.
 newtab-section-header-pocket = Wot { $provider } doporučeny
 newtab-section-header-stories = Stawiznički, kotrež k přemyslowanju pohonjeja
+# "picks" refers to recommended articles
+newtab-section-header-todays-picks = Dźensniše doporučenki za was
 
 ## Empty Section States: These show when there are no more items in a section. Ex. When there are no more Pocket story recommendations, in the space where there would have been stories, this is shown instead.
 
@@ -391,3 +393,37 @@ newtab-weather-menu-hide-weather = Wjedro na nowym rajtarku schować
 newtab-weather-menu-learn-more = Dalše informacije
 # This message is shown if user is working offline
 newtab-weather-error-not-available = Wjedrowe daty tuchwilu k dispoziciji njejsu.
+
+## Topic Labels
+
+newtab-topic-label-business = Wobchodnistwo
+newtab-topic-label-career = Karjera
+newtab-topic-label-education = Zdźěłanje
+newtab-topic-label-arts = Zabawjenje
+newtab-topic-label-food = Cyroba
+newtab-topic-label-health = Strowosć
+newtab-topic-label-hobbies = Hraće
+# ”Money” = “Personal Finance”, refers to articles and stories that help readers better manage
+# and understand their personal finances – from saving money to buying a home. See the
+# “Curated by our editors“ section at the top of https://getpocket.com/explore/personal-finance for more context
+newtab-topic-label-finance = Pjenjezy
+newtab-topic-label-society-parenting = Kubłanje
+newtab-topic-label-government = Politika
+newtab-topic-label-education-science = Wědomosć
+# ”Life Hacks” = “Self Improvement”, refers to articles and stories aimed at helping readers improve various
+# aspects of their lives – from mental health to  productivity. See the “Curated by our editors“ section
+# at the top of https://getpocket.com/explore/self-improvement for more context.
+newtab-topic-label-society = Swójske polěpšenja
+newtab-topic-label-sports = Sport
+newtab-topic-label-tech = Technologija
+newtab-topic-label-travel = Pućowanje
+newtab-topic-label-home = Dom a zahroda
+
+## Topic Selection Modal
+
+newtab-topic-selection-save-button = Składować
+newtab-topic-selection-cancel-button = Přetorhnyć
+newtab-topic-selection-button-maybe-later = Snano pozdźišo
+newtab-topic-selection-privacy-link = Zhońće, kak daty škitamy a rjadujemy
+newtab-topic-selection-button-update-interests = Zaktualizujće swoje zajimy
+newtab-topic-selection-button-pick-interests = Wubjerće swoje zajimy

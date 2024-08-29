@@ -265,7 +265,7 @@ quickactions-cmd-clearhistory = ਅਤੀਤ ਮਿਟਾਓ
 quickactions-downloads2 = ਡਾਊਨਲੋਡ ਵੇਖੋ
 quickactions-cmd-downloads = ਡਾਊਨਲੋਡ
 # Opens about:addons page in the extensions section
-quickactions-extensions = ਇਕਸਟੈਨਸ਼ਨ ਦਾ ਇੰਤਜ਼ਾਮ
+quickactions-extensions = ਇਕਸਟੈਨਸ਼ਨਾਂ ਦਾ ਇੰਤਜ਼ਾਮ
 quickactions-cmd-extensions = ਇਕਸਟੈਨਸ਼ਨ
 # Opens the devtools web inspector
 quickactions-inspector2 = ਡਿਵੈਲਪਰ ਟੂਲ ਖੋਲ੍ਹੋ
@@ -555,6 +555,10 @@ urlbar-go-button =
     .tooltiptext = ਟਿਕਾਣਾ ਪੱਟੀ ਵਿੱਚ ਦਿੱਤੇ ਐਡਰੈੱਸ 'ਤੇ ਜਾਓ
 urlbar-page-action-button =
     .tooltiptext = ਸਫ਼ਾ ਕਾਰਵਾਈਆਂ
+urlbar-revert-button =
+    .tooltiptext = ਸਿਰਨਾਵੇਂ ਨੂੰ ਟਿਕਾਣਾ ਪੱਟੀ ਵਿੱਚ ਵੇਖਾਓ
+urlbar-show-page-actions-button =
+    .tooltiptext = ਸਾਰੀਆਂ ਸਫ਼ਾ ਕਾਰਵਾਈਆਂ ਵੇਖਾਓ
 
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".

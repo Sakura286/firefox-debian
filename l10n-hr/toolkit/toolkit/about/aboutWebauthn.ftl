@@ -5,10 +5,15 @@
 
 ### Localization for about:webauthn, a security token management page
 
+# Page title
+# 'WebAuthn' is a protocol name and should not be translated
+about-webauthn-page-title = O WebAuthnu
 
 ## Section titles
 
-about-webauthn-options-subsection-title = Opcije autentifikatora
+about-webauthn-options-subsection-title = Mogućnosti autentifikatora
+about-webauthn-pin-required-section-title = Potreban je PIN
+about-webauthn-confirm-deletion-section-title = Potvrdi brisanje
 
 ## Info field texts
 
@@ -16,12 +21,23 @@ about-webauthn-text-not-available = Nije dostupno na ovoj platformi.
 
 ## Results label
 
+about-webauthn-results-success = Uspjeh!
+about-webauthn-results-general-error = Greška!
 
 ## Labels
 
+about-webauthn-new-pin-label = Novi PIN:
+about-webauthn-repeat-pin-label = Ponovi novi PIN:
+about-webauthn-current-pin-label = Trenutačni PIN:
+about-webauthn-pin-required-label = Upiši tvoj PIN:
 
 ## Buttons
 
+about-webauthn-current-set-pin-button = Postavi PIN
+about-webauthn-current-change-pin-button = Promijeni PIN
+about-webauthn-cancel-button = Odustani
+about-webauthn-send-pin-button = U redu
+about-webauthn-delete-button = Izbriši
 about-webauthn-update-button = Aktualiziraj
 
 ## Authenticator options fields
@@ -31,6 +47,12 @@ about-webauthn-auth-option-uv = Potvrđivanje korisnika
 about-webauthn-auth-option-up = Prisutnost korisnika
 about-webauthn-auth-option-clientpin = PIN klijenta
 about-webauthn-auth-option-plat = Uređaj platforme
+# pinUvAuthToken should not be translated.
+about-webauthn-auth-option-pinuvauthtoken = Dozvole za naredbe (pinUvAuthToken)
+# MakeCredential and GetAssertion should not be translated.
+about-webauthn-auth-option-nomcgapermissionswithclientpin = Nema „MakeCredential/GetAssertion” dozvola s PIN-om klijenta
+about-webauthn-auth-option-uvbioenroll = Dozvola za biometrijski upis
+about-webauthn-auth-option-uvacfg = Dozvola za konfiguraciju autentifikatora
 about-webauthn-auth-option-credmgmt = Upravljanje podacima za prijavu
 about-webauthn-auth-option-credentialmgmtpreview = Prototip za upravljanje podacima za prijavu
 about-webauthn-auth-option-setminpinlength = Postavi minimalnu duljinu PIN-a
@@ -56,7 +78,7 @@ about-webauthn-auth-info-max-msg-size = Maksimalna veličina poruke
 # AAGUID should not be translated.
 about-webauthn-auth-info-aaguid = AAGUID
 about-webauthn-auth-info-extensions = Proširenja
-about-webauthn-auth-info-versions = Verzije
+about-webauthn-auth-info-versions = Inačice
 # Shows when boolean value for an info field is True. True should not be translated.
 about-webauthn-auth-info-true = True
 # Shows when boolean value for an info field is False. False should not be translated.

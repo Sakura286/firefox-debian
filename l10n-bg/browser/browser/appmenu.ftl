@@ -70,7 +70,7 @@ appmenuitem-fullscreen =
 ## Firefox Account toolbar button and Sync panel in App menu.
 
 appmenu-remote-tabs-sign-into-sync =
-    .label = Вписване в Sync…
+    .label = Вписване за синхронизиране…
 appmenu-remote-tabs-turn-on-sync =
     .label = Включване на Sync…
 # This is shown after the tabs list if we can display more tabs by clicking on the button
@@ -196,6 +196,7 @@ profiler-popup-presets-power-description = Предварителни настр
 # "Power" is used in the sense of energy (electricity used by the computer).
 profiler-popup-presets-power-label =
     .label = Захранване
+profiler-popup-presets-debug-description = Предварителни настройки за отстраняване на грешки в { -brand-shorter-name }. Имат голямо и негативно въздействие на системата, не се използват за работа по производителността, а за фокусиране върху разбиране на поведението на браузъра.
 profiler-popup-presets-debug-label =
     .label = Дебъг
 profiler-popup-presets-custom-label =
@@ -262,7 +263,7 @@ appmenu-help-not-deceptive =
 ## More Tools
 
 appmenu-customizetoolbar =
-    .label = Настройки на лентата с инструменти…
+    .label = Персонализиране на лентата…
 appmenu-developer-tools-subheader = Инструменти за четеца
 appmenu-developer-tools-extensions =
     .label = Разширения за разработчици

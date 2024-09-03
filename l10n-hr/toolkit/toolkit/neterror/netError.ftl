@@ -25,7 +25,10 @@ neterror-return-to-previous-page-button = Idi natrag
 neterror-return-to-previous-page-recommended-button = Natrag (preporučeno)
 neterror-try-again-button = Pokušaj ponovo
 neterror-add-exception-button = Uvijek nastavi za ovu stranicu
+neterror-settings-button = Promijeni postavke DNS-a
 neterror-view-certificate-link = Pregled certifikata
+neterror-trr-continue-this-time = Nastavi ovaj put
+neterror-disable-native-feedback-warning = Uvijek nastavi
 
 ##
 
@@ -39,26 +42,42 @@ neterror-load-error-try-again = Ova je stranica privremeno nedostupna ili prezau
 neterror-load-error-connection = Ako ne možeš učitati niti jednu stranicu, provjeri mrežne postavke tvog računala.
 neterror-load-error-firewall = Ako je tvoje računalo ili mreža zaštićena vatrozidom ili proxyem, provjeri ima li { -brand-short-name } dozvolu za pristup internetu.
 neterror-captive-portal = Za upotrebu interneta, moraš se najprije prijaviti na ovu mreži.
+# Variables:
+# $hostAndPath (String) - a suggested site (e.g. "www.example.com") that the user may have meant instead.
+neterror-dns-not-found-with-suggestion = Jesi li mislili ići na <a data-l10n-name="website">{ $hostAndPath }</a>?
+neterror-dns-not-found-hint-header = <strong>Ako ste upisali ispravnu adresu, možete:</strong>
 neterror-dns-not-found-hint-try-again = Pokušaj kasnije ponovo
+neterror-dns-not-found-hint-check-network = Provjeriti svoju internet vezu
+neterror-dns-not-found-hint-firewall = Provjeriti ima li { -brand-short-name } dozvolu za pristup webu (možda veza postoji, ali iza vatrozida)
 
 ## TRR-only specific messages
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
 ##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
 
+neterror-dns-not-found-trr-only-reason = { -brand-short-name } ne može zaštititi tvoj zahtjev za adresom ove web stranice putem našeg pouzdanog DNS servera. Razlog:
+neterror-dns-not-found-trr-only-reason2 = { -brand-short-name } ne može zaštititi tvoj zahtjev za adresom ove web stranice putem našeg pouzdanog DNS razlučivača. Razlog:
+neterror-dns-not-found-trr-third-party-warning2 = Možeš nastaviti s tvojim standardnim DNS serverom. Međutim, treća strana bi mogla vidjeti web stranice koje posjećuješ.
 neterror-dns-not-found-trr-only-could-not-connect = { -brand-short-name } se nije mogao povezati s { $trrDomain }.
 neterror-dns-not-found-trr-only-timeout = Povezivanje s { $trrDomain } je trajalo je duže od očekivanog.
 neterror-dns-not-found-trr-offline = Nisi povezan/a na internet.
+neterror-dns-not-found-trr-unknown-host2 = Ovu web stranicu nije pronašao { $trrDomain }.
 neterror-dns-not-found-trr-server-problem = Došlo je do problema s { $trrDomain }.
+neterror-dns-not-found-bad-trr-url = Neispravan URL.
+neterror-dns-not-found-trr-unknown-problem = Neočekivani problem.
 
 ## Native fallback specific messages
 ## Variables:
 ##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
 
+neterror-dns-not-found-native-fallback-reason = { -brand-short-name } ne može zaštititi tvoj zahtjev za adresom ove web stranice putem našeg pouzdanog DNS servera. Razlog:
+neterror-dns-not-found-native-fallback-reason2 = { -brand-short-name } ne može zaštititi vaš zahtjev za adresom ove web lokacije putem našeg sigurnog DNS pružatelja. Evo zašto:
+neterror-dns-not-found-native-fallback-heuristic = DNS preko HTTPS-a je deaktiviran na tvojoj mreži.
+neterror-dns-not-found-native-fallback-not-confirmed2 = { -brand-short-name } se nije mogao povezati s { $trrDomain }.
 
 ##
 
-neterror-file-not-found-filename = Provjeri naziv datoteke, te postoji li pravopisna ili tipografska greška.
+neterror-file-not-found-filename = Provjeri ime datoteke (korištenje velikih i malih slova ili druge greške pri tipkanju).
 neterror-file-not-found-moved = Provjeri, je li datoteka premještena, preimenovana ili izbrisana.
 neterror-access-denied = Možda je uklonjena, premještena ili dozvole za datoteku spriječavaju pristup.
 neterror-unknown-protocol = Možda je potrebno instalirati jedan drugi program za otvaranje ove adrese.

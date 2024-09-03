@@ -1113,6 +1113,9 @@ addressbar-suggestions-settings = Иваз кардани хусусиятҳо �
 addressbar-locbar-showrecentsearches-option =
     .label = Намоиш додани ҷустуҷӯҳои охирин
     .accesskey = Н
+addressbar-locbar-showtrendingsuggestions-option =
+    .label = Намоиш додани пешниҳодҳои ҷустуҷӯи тамоюл
+    .accesskey = Н
 addressbar-quickactions-learn-more = Маълумоти бештар
 
 ## Privacy Section - Content Blocking
@@ -1306,6 +1309,7 @@ privacy-segmentation-radio-on =
 
 ## Privacy Section - Website Advertising Preferences
 
+website-advertising-header = Хусусиятҳои рекламавӣ барои сомонаҳо
 
 ## Privacy Section - Security
 ##
@@ -1353,10 +1357,16 @@ httpsonly-description = HTTPS байни «{ -brand-short-name }» ва сомо
 httpsonly-learn-more = Маълумоти бештар
 httpsonly-radio-enabled =
     .label = Фаъол кардани реҷаи «Танҳо HTTPS» дар ҳамаи равзанаҳо
+httpsonly-radio-enabled2 =
+    .label = Танҳо HTTPS бояд дар ҳамаи равзанаҳо истифода карда шавад
 httpsonly-radio-enabled-pbm =
     .label = Фаъол кардани реҷаи «Танҳо HTTPS» танҳо дар равзанаҳои хусусӣ
+httpsonly-radio-enabled-pbm2 =
+    .label = Танҳо HTTPS бояд дар равзанаҳои хусусӣ истифода карда шавад
 httpsonly-radio-disabled =
     .label = Реҷаи «Танҳо HTTPS» фаъол карда нашавад
+httpsonly-radio-disabled2 =
+    .label = Аввал аз HTTPS истифода баред, аммо ба пайвастҳое, ки бехатар намебошанд, иҷозат диҳед
 
 ## DoH Section
 

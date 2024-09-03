@@ -188,6 +188,8 @@ mr2022-onboarding-pin-primary-button-label =
         [macos] Retene { -brand-short-name } in Dock
        *[other] Clava { -brand-short-name } al barra de apps
     }
+# Primary button string used on welcome page for when Firefox is not pinned on MSIX
+mr2022-onboarding-pin-primary-button-label-msix = Appuncta { -brand-short-name } al barra de apps e al menu de initio
 # Subtitle will be used when user already has Firefox pinned, but
 # has not set it as their default browser.
 # When translating "zip", please feel free to pick a verb that signifies movement and/or exploration
@@ -334,6 +336,14 @@ onboarding-device-migration-title = Bentornate!
 onboarding-device-migration-subtitle = Accede a tu { -fxaccount-brand-name } pro portar con te sur tu nove apparato tu marcapaginas, contrasignos, e chronologia.
 onboarding-device-migration-subtitle2 = Accede a tu conto pro portar con te marcapaginas, contrasignos, e chronologia sur tu nove apparato.
 onboarding-device-migration-primary-button-label = Aperir session
+
+## Add-ons Picker screen
+
+amo-picker-title = Personalisa tu { -brand-short-name }
+amo-picker-subtitle = Extensiones es como apps pro tu navigator, e illes te permitte de proteger contrasignos, discargar videos, trovar accordos, blocar enoiose annuncios publicitari, cambiar como tu navigator pare, e multo plus.
+amo-picker-install-button-label = Adder a { -brand-short-name }
+amo-picker-install-complete-label = Installate
+amo-picker-collection-link = Discoperi altere additivos
 
 ## The following screens have been updated to use security and privacy focused strings:
 

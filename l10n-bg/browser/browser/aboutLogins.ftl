@@ -16,7 +16,7 @@ about-logins-login-filter2 =
 create-login-button =
     .title = Добавяне на парола
 fxaccounts-sign-in-text = Вземете паролите си на всички ваши устройства
-fxaccounts-sign-in-sync-button = Вписване в Sync
+fxaccounts-sign-in-sync-button = Впишете се, за да синхронизирате
 fxaccounts-avatar-button =
     .title = Управление на профила
 
@@ -110,7 +110,7 @@ login-intro-instructions-fxa = Създайте или влезте във { -fx
 about-logins-login-intro-heading-message = Запазете паролите си на безопасно място
 login-intro-description2 = Всички пароли, които запазвате във { -brand-product-name }, са шифровани. Освен това следим за пробиви в сигурността и ако сте засегнати, ви предупреждаваме. <a data-l10n-name="breach-alert-link">Научете повече</a>
 login-intro-instructions-fxa2 = Създайте или влезте в профила на устройството, където са запазени вашите данни за вход
-login-intro-instructions-fxa-settings = Отворете "Настройки" > Sync > Включване на синхронизиране… Изберете отметката за регистрации и пароли.
+login-intro-instructions-fxa-settings = Отворете "Настройки" > Sync > Вписване за синхронизиране… Изберете отметката за регистрации и пароли.
 login-intro-instructions-fxa-passwords-help = Посетете <a data-l10n-name="passwords-help-link">поддръжка на пароли</a> за помощ.
 about-logins-intro-browser-only-import = Ако вашите регистрации са запазени в друг мрежов четец, можете да ги <a data-l10n-name="import-link">внесете във { -brand-product-name }</a>.
 about-logins-intro-import2 = Ако вашите регистрации се съхраняват извън { -brand-product-name }, можете <a data-l10n-name="import-browser-link">да ги внесете от друг четец</a> или <a data-l10n-name="import-file-link">от файл</a>
@@ -297,7 +297,7 @@ about-logins-confirm-export-dialog-title2 = Бележка относно изн
 about-logins-confirm-export-dialog-message2 =
     При изнасяне, паролите се записват във файл като текст.
     Когато приключите с използването на файла, препоръчваме да го изтриете, за да не могат другите, които използват същото устройство, да видят паролите ви.
-about-logins-confirm-export-dialog-confirm-button2 = Напред с изнасянето
+about-logins-confirm-export-dialog-confirm-button2 = Продължете с изнасянето
 about-logins-alert-import-title = Внасянето е завършено
 about-logins-alert-import-message = Подробен отчет за внасянето
 confirm-discard-changes-dialog-title = Отказвате се от промените?
@@ -424,7 +424,7 @@ about-logins-import-dialog-error-unable-to-read-title = Грешка при ан
 about-logins-import-dialog-error-unable-to-read-description = Уверете се, че избраният файл е CSV или TSV.
 about-logins-import-dialog-error-no-logins-imported = Не са внесени регистраци
 about-logins-import-dialog-error-learn-more = Научете повече
-about-logins-import-dialog-error-try-import-again = Опитайте внасянето отново ...
+about-logins-import-dialog-error-try-import-again = Опитайте внасянето отново...
 about-logins-import-dialog-error-cancel = Отказ
 about-logins-import-report-title = Отчет за внасянето
 about-logins-import-report-description = Регистрации и пароли внесени във { -brand-short-name }.

@@ -60,7 +60,7 @@ protections-panel-no-trackers-found = Programi za praćenje koji su poznati { -b
 protections-panel-content-blocking-tracking-protection = Praćenje sadržaja
 protections-panel-content-blocking-socialblock = Programi za praćenje s društvenih mreža
 protections-panel-content-blocking-cryptominers-label = Kripto-rudari
-protections-panel-content-blocking-fingerprinters-label = Jedinstveni otisci
+protections-panel-content-blocking-fingerprinters-label = Prikupljači digitalnih otisaka
 
 ## In the protections panel, Content Blocking category items are in three sections:
 ##   "Blocked" for categories being blocked in the current page,
@@ -95,7 +95,7 @@ protections-panel-site-not-working-view-send-report = Pošalji izvještaj
 
 protections-panel-cross-site-tracking-cookies = Ovi kolačići te prate od stranice do stranice i prikupljaju podatke o tome što radiš na internetu. Postavljeni su od trećih strana kao što su oglašivači i analitičke tvrtke.
 protections-panel-cryptominers = Kripto rudari koriste računalnu snagu tvog sustava kako bi rudarili digitalni novac. Skripte za kripto rudarenje troše bateriju, usporavaju računalo i povećavaju račun za struju.
-protections-panel-fingerprinters = Čitači digitalnih otisaka prikupljaju postavke tvog preglednika i računala kako bi stvorili tvoj jedinstveni profil. Koristeći ovaj digitalni otisak, mogu te pratiti diljem raznih web stranica.
+protections-panel-fingerprinters = Prikupljači digitalnih otisaka prikupljaju postavke tvog preglednika i računala kako bi stvorili tvoj profil. Pomoću ovog digitalnog otiska mogu te pratiti na različitim web stranicama.
 protections-panel-tracking-content = Web stranice mogu učitati vanjske reklame, video materijal i drugi sadržaj koji sadržava kȏd za praćenje. Blokiranje praćenja sadržaja može ubrzati učitavanje stranica, ali neke tipke, obrasci ili polja za prijavu možda neće raditi.
 protections-panel-social-media-trackers = Društvene mreže postavljaju programe za praćenje na druge web stranice kako bi pratili što radiš, pregledavaš i vidiš na internetu. Ovo omogućava tvrtkama društvenih mreža o tebi saznati više od onoga što dijeliš na svom profilu.
 protections-panel-description-shim-allowed = Neki programi za praćenje označeni ispod djelomično su deblokirani na ovoj stranici jer ste bili u interakciji s njima.
@@ -138,7 +138,7 @@ protections-panel-cookie-banner-blocker-view-title =
 #  $host (String): the hostname of the site that is being displayed.
 protections-panel-cookie-banner-blocker-view-turn-off-for-site = Isključiti blokiranje natpisa kolačića za { $host }?
 protections-panel-cookie-banner-blocker-view-turn-on-for-site = Uključiti blokiranje natpisa kolačića za ovu stranicu?
-protections-panel-cookie-banner-view-cookie-clear-warning = { -brand-short-name } će obrisati kolačiće ove stranice i osvježiti stranicu. Brisanje svih kolačića će vas vjerojatno odjaviti sa stranice ili isprazniti vašu košaricu.
+protections-panel-cookie-banner-view-cookie-clear-warning = { -brand-short-name } će izbrisati kolačiće ove stranice i aktualizirati stranicu. Brisanje svih kolačića će te vjerojatno odjaviti sa stranice ili isprazniti tvoju košaricu.
 protections-panel-cookie-banner-view-turn-on-description = { -brand-short-name } pokušava automatski odbiti sve zahtjeve za kolačićima na podržanim stranicama.
 protections-panel-cookie-banner-view-cancel = Odustani
 protections-panel-cookie-banner-view-turn-off = Isključi

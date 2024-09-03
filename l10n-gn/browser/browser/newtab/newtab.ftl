@@ -199,6 +199,8 @@ newtab-section-header-recent-activity = Tembiapo ramovegua
 #   $provider (string) - Name of the corresponding content provider.
 newtab-section-header-pocket = { $provider } he’i ndéve reike hag̃ua
 newtab-section-header-stories = Tembiasakue nemoakãngetáva
+# "picks" refers to recommended articles
+newtab-section-header-todays-picks = Poravopyre ko arapegua ndéve g̃uarã
 
 ## Empty Section States: These show when there are no more items in a section. Ex. When there are no more Pocket story recommendations, in the space where there would have been stories, this is shown instead.
 
@@ -388,3 +390,40 @@ newtab-weather-menu-hide-weather = Eñomi arareko Tendayke Pyahúpe
 newtab-weather-menu-learn-more = Eikuaave
 # This message is shown if user is working offline
 newtab-weather-error-not-available = Marandu ára rehegua ndaipóri ko’ag̃aite.
+
+## Topic Labels
+
+newtab-topic-label-business = Ñemuha
+newtab-topic-label-career = Mba’apoha
+newtab-topic-label-education = Tekombo’e
+newtab-topic-label-arts = Mbovy’aha
+newtab-topic-label-food = Tembi’u
+newtab-topic-label-health = Tesãi
+newtab-topic-label-hobbies = Ñembosarái
+# ”Money” = “Personal Finance”, refers to articles and stories that help readers better manage
+# and understand their personal finances – from saving money to buying a home. See the
+# “Curated by our editors“ section at the top of https://getpocket.com/explore/personal-finance for more context
+newtab-topic-label-finance = Viru
+newtab-topic-label-society-parenting = Tuvakuéra
+newtab-topic-label-government = Porureko
+newtab-topic-label-education-science = Tembikuaaty
+# ”Life Hacks” = “Self Improvement”, refers to articles and stories aimed at helping readers improve various
+# aspects of their lives – from mental health to  productivity. See the “Curated by our editors“ section
+# at the top of https://getpocket.com/explore/self-improvement for more context.
+newtab-topic-label-society = Kuaarã tekovépe g̃uarã
+newtab-topic-label-sports = Tetemongu’e
+newtab-topic-label-tech = Tembiporupyahu
+newtab-topic-label-travel = jehomombyry
+newtab-topic-label-home = Óga ha yvotyty
+
+## Topic Selection Modal
+
+# “fine-tune” refers to the process of making small adjustments to something to get
+# the best or desired experience or performance.
+newtab-topic-selection-title = Eiporavo téma emoporãve hag̃ua ne canal
+newtab-topic-selection-save-button = Ñongatu
+newtab-topic-selection-cancel-button = Heja
+newtab-topic-selection-button-maybe-later = Ikatu ag̃amieve
+newtab-topic-selection-privacy-link = Ehecha mba’éichapa romo’ã ha romboguata ne mba’ekuaarã
+newtab-topic-selection-button-update-interests = Embohekopyahu eipotáva
+newtab-topic-selection-button-pick-interests = Eiporavo eipotáva

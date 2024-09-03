@@ -2,9 +2,9 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-do-not-track-description = Šalji web-stranicama signal „Ne prati me” (stranice ga ne moraju poštivati)
+do-not-track-description = Šalji web stranicama signal „Ne prati me”, da ne želiš da te prate
 do-not-track-description2 =
-    .label = Šalji web stranicama zahtjev da vas ne prate
+    .label = Šalji web stranicama zahtjev za „Ne prati me”
     .accesskey = d
 do-not-track-learn-more = Saznaj više
 do-not-track-option-default-content-blocking-known =
@@ -60,9 +60,9 @@ pane-experimental-description2 = Mijenjanje naprednih konfiguracijskih postavki 
 settings-pane-labs-title = { -firefoxlabs-brand-name }
 settings-category-labs =
     .tooltiptext = { -firefoxlabs-brand-name }
-pane-experimental-description3 = Isprobajte naše eksperimentalne značajke! U razvoju su i svakim danom su sve bolje, što bi moglo utjecati na funkcioniranje { -brand-short-name }.
+pane-experimental-description3 = Isprobaj naše eksperimentalne funkcije! Nalaze se u fazi razvoja i svakim danom su sve bolje, što bi moglo utjecati na funkcioniranje { -brand-short-name }.
 pane-experimental-reset =
-    .label = Obnovi standardne vrijednosti
+    .label = Obnovi standardne postavke
     .accesskey = O
 help-button-label = Podrška za { -brand-short-name }
 addons-button-label = Proširenja i teme
@@ -408,30 +408,30 @@ play-drm-content =
     .label = Reproduciraj DRM-kontrolirani sadržaj
     .accesskey = p
 play-drm-content-learn-more = Saznaj više
-update-application-title = Nove { -brand-short-name } verzije
+update-application-title = { -brand-short-name } ažuriranja
 update-application-description = Aktualiziraj { -brand-short-name } za najbolju performancu, stabilnost i sigurnost.
 # Variables:
 # $version (string) - Firefox version
-update-application-version = Verzija { $version } <a data-l10n-name="learn-more">Što je novo</a>
+update-application-version = Inačica { $version } <a data-l10n-name="learn-more">Što je novo</a>
 update-history =
     .label = Prikaži povijest nadogradnji …
     .accesskey = P
 update-application-allow-description = Dozvoli { -brand-short-name }u da
 update-application-auto =
-    .label = Automatski instaliraj nove verzije (preporučeno)
+    .label = Automatski instaliraj nove inačice (preporučeno)
     .accesskey = A
 update-application-check-choose =
-    .label = Provjeri dostupnost novih verzija, ali odluči o njihovom instaliranju
+    .label = Provjeri dostupnost novih inačica, ali pitaj prije instalacije
     .accesskey = P
 update-application-manual =
-    .label = Nikada ne provjeravaj dostupnost novih verzija (nije preporučeno)
+    .label = Nikada ne provjeravaj dostupnost novih inačica (nije preporučeno)
     .accesskey = N
 update-application-background-enabled =
     .label = Kada { -brand-short-name } nije pokrenut (w)
     .accesskey = w
 update-application-warning-cross-user-setting = Ove postavke će se primijeniti na sve račune u Windowsu i profile za { -brand-short-name } koji koriste ovu instalaciju programa { -brand-short-name }.
 update-application-use-service =
-    .label = Koristi pozadinsku uslugu za instaliranje novih verzija
+    .label = Koristi pozadinsku uslugu za instaliranje novih inačica
     .accesskey = K
 update-application-suppress-prompts =
     .label = Prikaži manje obavijesti o aktualiziranju
@@ -534,7 +534,7 @@ home-new-windows-tabs-description2 = Odaberi što želiš vidjeti kad otvoriš p
 home-homepage-mode-label = Početna stranica i novi prozori
 home-newtabs-mode-label = Nove kartice
 home-restore-defaults =
-    .label = Obnovi standardne vrijednosti
+    .label = Obnovi standardne postavke
     .accesskey = O
 home-mode-choice-default-fx =
     .label = { -firefox-home-brand-name } (standardno)
@@ -561,8 +561,8 @@ choose-bookmark =
 
 ## Home Section - Firefox Home Content Customization
 
-home-prefs-content-header2 = { -firefox-home-brand-name } sadržaj
-home-prefs-content-description2 = Odaberi sadržaj koji želiš na { -firefox-home-brand-name } stranici.
+home-prefs-content-header2 = { -firefox-home-brand-name } – sadržaj
+home-prefs-content-description2 = Odaberi sadržaj na „{ -firefox-home-brand-name }”.
 home-prefs-search-header =
     .label = Web pretraga
 home-prefs-shortcuts-header =
@@ -809,7 +809,7 @@ sync-engine-history =
     .accesskey = j
 sync-engine-tabs =
     .label = Otvorene kartice
-    .tooltiptext = Popis otvorenog na svim sinkroniziranim uređajima
+    .tooltiptext = Popis otvorenih kartica na svim sinkroniziranim uređajima
     .accesskey = t
 sync-engine-logins-passwords =
     .label = Prijave i lozinke
@@ -842,9 +842,9 @@ sync-engine-settings =
 
 ## The device name controls.
 
-sync-device-name-header = Naziv uređaja
+sync-device-name-header = Ime uređaja
 sync-device-name-change =
-    .label = Promijeni naziv uređaja…
+    .label = Promijeni ime uređaja …
     .accesskey = n
 sync-device-name-cancel =
     .label = Odustani
@@ -875,7 +875,7 @@ pane-privacy-logins-and-passwords-header = Prijave i lozinke
     .searchkeywords = { -lockwise-brand-short-name }
 # Checkbox to control whether UI is shown to users to save or fill logins/passwords.
 forms-ask-to-save-logins =
-    .label = Pitaj za spremanje prijava i lozinka za web stranice
+    .label = Pitaj za spremanje prijava i lozinki za web stranice
     .accesskey = r
 
 ## Privacy Section - Passwords
@@ -902,9 +902,9 @@ forms-breach-alerts =
     .accesskey = u
 forms-breach-alerts-learn-more-link = Saznaj više
 preferences-relay-integration-checkbox =
-    .label = Predloži { -relay-brand-name } maske e-mail adrese za zaštitu tvoje e-mail adrese
+    .label = Predloži { -relay-brand-name } e-mail maske za štićenje tvoje e-mail adrese
 preferences-relay-integration-checkbox2 =
-    .label = Predloži { -relay-brand-name } maske e-mail adrese za zaštitu tvoje e-mail adrese
+    .label = Predloži { -relay-brand-name } e-mail maske za štićenje tvoje e-mail adrese
     .accesskey = r
 relay-integration-learn-more-link = Saznaj više
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
@@ -974,7 +974,7 @@ autofill-addresses-checkbox = Spremi i ispuni adrese
     .accesskey = a
 autofill-saved-addresses-button = Spremljene adrese
     .accesskey = S
-autofill-payment-methods-checkbox-message = Spremi i ispuni načine plaćanja
+autofill-payment-methods-checkbox-message = Spremanje i načini ispunjavanja plaćanja
     .accesskey = m
 autofill-payment-methods-checkbox-submessage = Uključuje kreditne i debitne kartice
     .accesskey = U
@@ -1117,7 +1117,7 @@ addressbar-locbar-quickactions-option =
     .accesskey = B
 addressbar-suggestions-settings = Promijeni postavke za prijedloge tražilica
 addressbar-locbar-showrecentsearches-option =
-    .label = Prikaži nedavna pretraživanja
+    .label = Prikaži nedavne pretrage
     .accesskey = r
 addressbar-locbar-showtrendingsuggestions-option =
     .label = Prikaži prijedloge pretraživanja u trendu
@@ -1129,7 +1129,7 @@ addressbar-quickactions-learn-more = Saznaj više
 content-blocking-enhanced-tracking-protection = Poboljšana zaštita od praćenja
 content-blocking-section-top-level-description = Programi za praćenje te prate po internetu i prikupljaju podatke o tvojim navikama i interesima. { -brand-short-name } blokira mnoge takve programe i druge zlonamjerne skripte.
 content-blocking-learn-more = Saznaj više
-content-blocking-fpi-incompatibility-warning = Koristiš značajku First Party Isolation (FPI), koja nadjačava neke postavke kolačića u { -brand-short-name }u.
+content-blocking-fpi-incompatibility-warning = Koristiš funkciju First Party Isolation (FPI), koja nadjačava neke postavke kolačića u { -brand-short-name }u.
 # There is no need to translate "Resist Fingerprinting (RFP)". This is a
 # feature that can only be enabled via about:config, and it's not exposed to
 # standard users (e.g. via Settings).
@@ -1166,18 +1166,18 @@ content-blocking-unvisited-cookies = Kolačići neposjećenih stranica
 content-blocking-all-windows-tracking-content = Praćenje sadržaja u svim prozorima
 content-blocking-all-cross-site-cookies = Svi međustranični kolačići
 content-blocking-cryptominers = Kripto-rudari
-content-blocking-fingerprinters = Jedinstvene otiske
+content-blocking-fingerprinters = Prikupljači digitalnih otisaka
 # The known fingerprinters are those that are known for collecting browser fingerprints from user devices. And
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
-content-blocking-known-and-suspected-fingerprinters = Poznati i sumnjivi čitači digitalnih otisaka
+content-blocking-known-and-suspected-fingerprinters = Poznati i sumnjivi prikupljač digitalnih otisaka
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Potpuna zaštita kolačića izolira kolačiće na stranicu koja ih je postavila, tako da ih programi za praćenje ne mogu koristiti da vas prate između stranica koje posjećujete.
 content-blocking-etp-standard-tcp-rollout-learn-more = Saznaj više
-content-blocking-etp-standard-tcp-title = Uključuje potpunu zaštitu kolačića, našu najmoćniju značajku privatnosti ikada
+content-blocking-etp-standard-tcp-title = Uključuje potpunu zaštitu kolačića, našu najmoćniju funkciju za privatnost ikada
 content-blocking-warning-title = Upozorenje!
 content-blocking-and-isolating-etp-warning-description-2 = Ova postavka može uzrokovati da neke web stranice ne prikazuju sadržaj ili ne rade ispravno. Ako se neka stranica čini slomljenom, možda ćeš htjeti isključiti zaštitu od praćenja da bi ta stranica učitala sav sadržaj.
 content-blocking-warning-learn-how = Saznaj kako
@@ -1207,19 +1207,19 @@ content-blocking-cryptominers-label =
 # Browser fingerprinting is a method of tracking users by the configuration and settings information (their "digital fingerprint")
 # that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
 content-blocking-fingerprinters-label =
-    .label = Jedinstveni otisci
-    .accesskey = J
+    .label = Prikupljač digitalnih otisaka
+    .accesskey = P
 # Browser fingerprinting is a method of tracking users by the configuration and settings information (their "digital fingerprint")
 # that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
 #
 # The known fingerprinters are those that are known for collecting browser fingerprints from user devices.
 content-blocking-known-fingerprinters-label =
-    .label = Poznati jedinstveni otisci
+    .label = Poznati prikupljači digitalnih otisaka
     .accesskey = z
 # The suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-suspected-fingerprinters-label =
-    .label = Mogući jedinstveni otisci
+    .label = Sumnjivi prikupljači digitalnih otisaka
     .accesskey = s
 
 ## Privacy Section - Tracking
@@ -1230,7 +1230,7 @@ tracking-manage-exceptions =
 
 ## Privacy Section - Permissions
 
-permissions-header = Dopuštenja
+permissions-header = Dozvole
 permissions-location = Mjesto
 permissions-location-settings =
     .label = Postavke …
@@ -1283,8 +1283,8 @@ permissions-addon-exceptions =
 ## Privacy Section - Data Collection
 
 collection-header = { -brand-short-name } – prikupljanje i upotreba podataka
-collection-header2 = { -brand-short-name } prikupljanje i upotreba podataka
-    .searchkeywords = telemetry
+collection-header2 = { -brand-short-name } – prikupljanje i upotreba podataka
+    .searchkeywords = telemetrija
 collection-description = Želimo ti omogućiti izbor i prikupljati samo ono što nam treba da bismo pružali i unaprijedili { -brand-short-name } za sve. Uvijek pitamo za dozvolu prije nego što počnemo primati osobne informacije.
 collection-privacy-notice = Napomena o privatnosti
 collection-health-report-telemetry-disabled = Više ne dopuštaš { -vendor-short-name } snimanje tehničkih podataka i podataka o interakciji. Svi stari podaci biti će izbrisani u roku od 30 dana.
@@ -1306,8 +1306,8 @@ collection-backlogged-crash-reports-with-link = Dozvolite { -brand-short-name }u
     .accesskey = D
 collection-backlogged-crash-reports = Dozvoli { -brand-short-name }u da šalje zaostale zapise o rušenju u tvoje ime
     .accesskey = D
-privacy-segmentation-section-header = Nove značajke koje poboljšavaju vaše pregledavanje
-privacy-segmentation-section-description = Kada nudimo značajke koje koriste vaše podatke kako bi vam pružile osobnije iskustvo:
+privacy-segmentation-section-header = Nove funkcije koje poboljšavaju tvoje pregledavanje interneta
+privacy-segmentation-section-description = Kada nudimo funkcije koje koriste tvoje podatke za pružanje osobnijeg iskustva:
 privacy-segmentation-radio-off =
     .label = Koristi { -brand-product-name } preporuke
 privacy-segmentation-radio-on =
@@ -1317,9 +1317,9 @@ privacy-segmentation-radio-on =
 
 website-advertising-header = Postavke oglašavanja web stranice
 website-advertising-private-attribution =
-    .label = Dopustite web- stranicama izvođenje mjerenja oglasa koje čuva privatnost
+    .label = Dozvoli web stranicama izvođenje mjerenja oglasa za očuvanje privatnosti
     .accesskey = a
-website-advertising-private-attribution-description = To pomaže web stranicama da razumiju izvedbu njihovih oglasa bez prikupljanja podataka o vama.
+website-advertising-private-attribution-description = Ovo pomaže web stranicama da razumiju izvedbu njihovih oglasa bez prikupljanja podataka o tebi.
 
 ## Privacy Section - Security
 ##
@@ -1352,7 +1352,7 @@ certs-devices =
     .label = Sigurnosni uređaji…
     .accesskey = S
 certs-thirdparty-toggle =
-    .label = Dopustite { -brand-short-name }u da automatski vjeruje korijenskim certifikatima treće strane koje instalirate
+    .label = Dozvoli { -brand-short-name }u da automatski vjeruje korijenskim certifikatima treće strane koje si instaliraš
     .accesskey = t
 space-alert-over-5gb-settings-button =
     .label = Otvori postavke
@@ -1369,11 +1369,11 @@ httpsonly-learn-more = Saznaj više
 httpsonly-radio-enabled =
     .label = Aktiviraj način rada "Samo HTTPS" u svim prozorima
 httpsonly-radio-enabled2 =
-    .label = Koristite Samo HTTPS u svim prozorima
+    .label = Koristi samo HTTPS u svim prozorima
 httpsonly-radio-enabled-pbm =
     .label = Aktiviraj način rada "Samo HTTPS" samo u privatnim prozorima
 httpsonly-radio-enabled-pbm2 =
-    .label = Koristite Samo HTTPS u privatnim prozorima
+    .label = Koristi samo HTTPS u privatnim prozorima
 httpsonly-radio-disabled =
     .label = Nemoj aktivirati način rada "Samo HTTPS"
 httpsonly-radio-disabled2 =
@@ -1382,11 +1382,11 @@ httpsonly-radio-disabled2 =
 ## DoH Section
 
 preferences-doh-header = DNS preko HTTPS
-preferences-doh-description = Domain Name System (DNS) preko HTTPS šalje vaše zahtjeve s nazivom domene putem šifrirane veze, stvarajući siguran DNS i otežava drugima da vide koje web stranice planirate posjetiti.
-preferences-doh-description2 = Domain Name System (DNS) preko HTTPS šalje vaše zahtjeve s nazivom domene putem šifrirane veze, pružajući siguran DNS i otežava drugima da vide koje web stranice planirate posjetiti.
+preferences-doh-description = Domain Name System (DNS) preko HTTPS šalje tvoje zahtjeve s imenom domene putem šifrirane veze, stvarajući siguran DNS i otežava drugima da vide koje web stranice namjeravaš posjetiti.
+preferences-doh-description2 = Domain Name System (DNS) preko HTTPS šalje tvoje zahtjeve s imenom domene putem šifrirane veze, stvarajući siguran DNS i otežava drugima da vide koje web stranice namjeravaš posjetiti.
 # Variables:
 #   $status (string) - The status of the DoH connection
-preferences-doh-status = Status: { $status }
+preferences-doh-status = Stanje: { $status }
 # Variables:
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
 preferences-doh-resolver = Pružatelj usluge: { $name }
@@ -1399,40 +1399,40 @@ preferences-doh-status-disabled = Isključeno
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 preferences-doh-status-not-active = Nije aktivno ({ $reason })
-preferences-doh-group-message = Omogućite sigurni DNS pomoću:
-preferences-doh-group-message2 = Omogućite DNS preko HTTPS pomoću:
+preferences-doh-group-message = Aktiviraj sigurni DNS pomoću:
+preferences-doh-group-message2 = Aktiviraj DNS preko HTTPS-a pomoću:
 preferences-doh-expand-section =
     .tooltiptext = Više informacija
 preferences-doh-setting-default =
-    .label = Zadana zaštita
+    .label = Standardna zaštita
     .accesskey = d
 preferences-doh-default-desc = { -brand-short-name } odlučuje kada koristiti sigurni DNS za zaštitu tvoje privatnosti.
 preferences-doh-default-detailed-desc-1 = Koristi sigurni DNS u regijama gdje je dostupan
-preferences-doh-default-detailed-desc-2 = Koristi zadani DNS ukoliko postoji problem sa pružateljem usluge sigurnog DNSa
+preferences-doh-default-detailed-desc-2 = Koristi standarni DNS server ako postoji problem sa sigurnim pružateljem DNS-a
 preferences-doh-default-detailed-desc-3 = Koristi lokalnog pružatelja usluga, ukoliko je moguće
-preferences-doh-default-detailed-desc-4 = Isključi kada su aktivni VPN, roditeljska kontrola ili pravila poduzeća
+preferences-doh-default-detailed-desc-4 = Isključi kada su VPN, roditeljska kontrola ili pravila poduzeća aktivna
 preferences-doh-default-detailed-desc-5 = Isključi kada mreža kaže { -brand-short-name }u da ne bi trebao koristiti sigurni DNS
 preferences-doh-setting-enabled =
     .label = Povećana zaštita
     .accesskey = i
-preferences-doh-enabled-desc = Vi određujete kada ćete koristiti sigurni DNS i birate svog pružatelja usluge.
-preferences-doh-enabled-detailed-desc-1 = Koristite pružatelja usluge kojeg odaberete
-preferences-doh-enabled-detailed-desc-2 = Samo koristi zadani DNS ukoliko postoji problem sa sigurnim DNSom
+preferences-doh-enabled-desc = Ti određuješ kada koristiti sigurni DNS i izbor tvog pružatelja usluge.
+preferences-doh-enabled-detailed-desc-1 = Koristi odabranog pružatelja usluge
+preferences-doh-enabled-detailed-desc-2 = Koristi samo standarni DNS server ako postoji problem sa sigurnim DNS-om
 preferences-doh-setting-strict =
     .label = Maksimalna zaštita
     .accesskey = M
-preferences-doh-strict-desc = { -brand-short-name } će uvijek koristiti sigurni DNS. Vidjet ćete upozorenje o sigurnosnom riziku prije nego što upotrijebimo DNS vašeg sustava.
+preferences-doh-strict-desc = { -brand-short-name } će uvijek koristiti sigurni DNS. Vidjet ćeš sigurnosno upozorenje prije nego što upotrijebimo tvoj DNS sustav.
 preferences-doh-strict-detailed-desc-1 = Koristi samo odabranog pružatelja usluge
 preferences-doh-strict-detailed-desc-2 = Uvijek upozori ako sigurni DNS nije dostupan
-preferences-doh-strict-detailed-desc-3 = Ako sigurni DNS nije dostupan stranice se neće učitati ili ispravno funkcionirati
+preferences-doh-strict-detailed-desc-3 = Ako sigurni DNS nije dostupan stranice se neće učitati ili neće ispravno funkcionirati
 preferences-doh-setting-off =
     .label = Isključeno
     .accesskey = I
-preferences-doh-off-desc = Koristi zadani DNS
+preferences-doh-off-desc = Koristi svoj standarni DNS server
 preferences-doh-checkbox-warn =
     .label = Upozori ukoliko treća strana aktivno sprječava sigurni DNS
     .accesskey = U
-preferences-doh-select-resolver = Odaberite pružatelja usluge:
+preferences-doh-select-resolver = Odaberi pružatelja usluge:
 preferences-doh-exceptions-description = { -brand-short-name } neće koristiti sigurni DNS na ovim stranicama
 preferences-doh-manage-exceptions =
     .label = Upravljanje iznimkama…

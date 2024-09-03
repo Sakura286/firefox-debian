@@ -39,6 +39,8 @@ mr1-return-to-amo-add-extension-label = Добавяне на { $addon-name }
 #   $current (Int) - Number of the current page
 #   $total (Int) - Total number of pages
 
+onboarding-welcome-steps-indicator-label =
+    .aria-label = Напредък: стъпка { $current } от { $total }
 # This button will open system settings to turn on prefers-reduced-motion
 mr1-onboarding-reduce-motion-button-label = Изключване на анимации
 # String for the Firefox Accounts button
@@ -50,6 +52,7 @@ mr1-onboarding-import-primary-button-label-attribution = Внасяне от { $
 mr1-onboarding-theme-header = По свой вкус
 mr1-onboarding-theme-subtitle = Приспособете { -brand-short-name } с тема.
 mr1-onboarding-theme-secondary-button-label = Не сега
+newtab-wallpaper-onboarding-subtitle = Изберете тапет, за да придадете свеж вид на новия си раздел.
 # System theme uses operating system color settings
 mr1-onboarding-theme-label-system = Системна тема
 mr1-onboarding-theme-label-light = Светла
@@ -224,6 +227,7 @@ mr2022-onboarding-colorway-tooltip-activist2 =
 mr2022-onboarding-colorway-label-dreamer = Мечтател
 mr2022-onboarding-colorway-tooltip-dreamer2 =
     .title = Мечтател (лилав)
+mr2022-onboarding-colorway-description-dreamer = <b>Вие мечтаете.</b> Вярвате, че късметът е благосклонен към смелите и вдъхновявате другите да бъдат смели.
 mr2022-onboarding-colorway-label-innovator = Изобретател
 mr2022-onboarding-colorway-tooltip-innovator2 =
     .title = Иноватор (оранжев)
@@ -264,8 +268,13 @@ onboarding-device-migration-title = Добре дошли отново!
 onboarding-device-migration-subtitle = Влезте в { -fxaccount-brand-name(capitalization: "sentence") }, за да пренесете своите отметки, пароли и история със себе си на новото ви устройство.
 onboarding-device-migration-primary-button-label = Вход
 
+## Add-ons Picker screen
+
+amo-picker-install-complete-label = Инсталирано
+
 ## The following screens have been updated to use security and privacy focused strings:
 
 
 ## New user time and familiarity survey strings
 
+onboarding-new-user-survey-legal-link-label = С избирането на „{ onboarding-new-user-survey-next-button-label }“ вие се съгласявате с <a data-l10n-name="privacy_notice">Политиката за поверителност на { -brand-product-name }.</a>

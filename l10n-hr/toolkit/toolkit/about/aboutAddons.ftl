@@ -37,7 +37,7 @@ show-unsigned-extensions-button =
 show-all-extensions-button =
     .label = Prikaži sva proširenja
 detail-version =
-    .label = Verzija
+    .label = Inačica
 detail-last-updated =
     .label = Zadnje aktualiziranje
 addon-detail-description-expand = Prikaži više
@@ -81,24 +81,24 @@ detail-repository =
 detail-repository-value =
     .value = { detail-repository.label }
 detail-check-for-updates =
-    .label = Traži nove verzije
-    .accesskey = T
-    .tooltiptext = Traži nove verzije za ovaj dodatak
+    .label = Provjeri dostupnost dopuna
+    .accesskey = u
+    .tooltiptext = Traži nove inačice za ovaj dodatak
 detail-show-preferences =
     .label =
         { PLATFORM() ->
-            [windows] Opcije
-           *[other] Osobitosti
+            [windows] Mogućnosti
+           *[other] Postavke
         }
     .accesskey =
         { PLATFORM() ->
-            [windows] O
-           *[other] t
+            [windows] o
+           *[other] P
         }
     .tooltiptext =
         { PLATFORM() ->
-            [windows] Promijeni opcije ovog dodatka
-           *[other] Promijeni osobitosti ovog dodatka
+            [windows] Promijeni mogućnosti ovog dodatka
+           *[other] Promijeni postavke ovog dodatka
         }
 detail-rating =
     .value = Ocjena
@@ -133,9 +133,9 @@ addon-category-dictionary-title =
 addon-category-locale = Jezici
 addon-category-locale-title =
     .title = Jezici
-addon-category-available-updates = Dostupne nove verzije
+addon-category-available-updates = Dostupne dopune
 addon-category-available-updates-title =
-    .title = Dostupne nove verzije
+    .title = Dostupne dopune
 addon-category-recent-updates = Nedavna aktualiziranja
 addon-category-recent-updates-title =
     .title = Nedavna aktualiziranja
@@ -168,8 +168,8 @@ extensions-warning-imported-addons-button = Instaliraj proširenja
 
 ## Strings connected to add-on updates
 
-addon-updates-check-for-updates = Traži nove verzije
-    .accesskey = T
+addon-updates-check-for-updates = Provjeri dostupnost dopuna
+    .accesskey = P
 addon-updates-view-updates = Prikaži nedavna aktualiziranja
     .accesskey = P
 
@@ -194,8 +194,8 @@ addon-updates-reset-updates-to-manual = Postavi ručno aktualiziranje za sve dod
 
 addon-updates-updating = Aktualiziranje dodataka
 addon-updates-installed = Tvoji su dodaci aktualizirani.
-addon-updates-none-found = Nema novih verzija
-addon-updates-manual-updates-found = Prikaži dostupne nove verzije
+addon-updates-none-found = Nisu pronađene dopune
+addon-updates-manual-updates-found = Prikaži dostupne dopune
 
 ## Add-on install/debug strings for page options menu
 
@@ -258,12 +258,12 @@ header-back-button =
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
 discopane-intro =
-    Dodaci i teme su kao programi za preglednik i omogućavaju zaštitu za
-    lozinke, preuzimanje videozapisa, pronalaženje ponuda, blokiranje
-    dosadnih oglasa, izmjenu izgleda preglednika i još puno više. Ove male
-    programe često razvijaju treće strane. Ovdje je izbor dodataka koje
-    { -brand-product-name } <a data-l10n-name="learn-more-trigger">preporučuje</a>
-    za izvrsnu sigurnost, perfomansu i funkcionalnost.
+    Dodaci i teme su kao programi za preglednik i omogućuju
+    zaštitu za lozinke, preuzimanje videa, pronalaženje ponuda,
+    blokiranje oglasa, mijenjanje izgleda preglednika i još više.
+    Ove male programe često razvijaju treće strane. Ovdje je izbor
+    dodataka koje { -brand-product-name } <a data-l10n-name="learn-more-trigger">preporučuje</a>
+    za sigurnost, perfomansu i funkcionalnost.
 # Notice to make user aware that the recommendations are personalized.
 discopane-notice-recommendations =
     Neki prijedlozi su specifični za tebe, jer se temelje na drugim već instaliranim
@@ -293,7 +293,7 @@ find-more-themes = Pronađi više tema
 # This is a label for the button to open the "more options" menu, it is only
 # used for screen readers.
 addon-options-button =
-    .aria-label = Više opcija
+    .aria-label = Više mogućnosti
 
 ## Add-on actions
 
@@ -309,8 +309,8 @@ extension-enable-addon-button-label =
     .aria-label = Omogući
 preferences-addon-button =
     { PLATFORM() ->
-        [windows] Opcije
-       *[other] Mogućnosti
+        [windows] Mogućnosti
+       *[other] Postavke
     }
 details-addon-button = Detalji
 release-notes-addon-button = Napomene o izdanju
@@ -330,7 +330,7 @@ sitepermission-disabled-heading = Onemogućeno
 always-activate-button = Uvijek aktiviraj
 never-activate-button = Nikada ne aktiviraj
 addon-detail-author-label = Autor
-addon-detail-version-label = Verzija
+addon-detail-version-label = Inačica
 addon-detail-last-updated-label = Zadnje aktualiziranje
 addon-detail-homepage-label = Početna stranica
 addon-detail-rating-label = Ocjena
@@ -373,7 +373,7 @@ addon-detail-updates-label = Dozvoli automatska aktualiziranja
 addon-detail-updates-radio-default = Standardno
 addon-detail-updates-radio-on = Uključeno
 addon-detail-updates-radio-off = Isključeno
-addon-detail-update-check-label = Traži nove verzije
+addon-detail-update-check-label = Provjeri dostupnost dopuna
 install-update-button = Aktualiziraj
 # aria-label associated to the updates row to help screen readers to announce the group
 # of input controls being entered.
@@ -423,7 +423,7 @@ addon-badge-verified2 =
 
 ##
 
-available-updates-heading = Dostupne nove verzije
+available-updates-heading = Dostupne dopune
 recent-updates-heading = Nedavna aktualiziranja
 release-notes-loading = Učitavanje…
 release-notes-error = Došlo je do greške pri učitavanju napomena o izdanju.

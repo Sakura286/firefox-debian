@@ -200,6 +200,8 @@ newtab-section-header-recent-activity = حالیہ سرگرمی
 #   $provider (string) - Name of the corresponding content provider.
 newtab-section-header-pocket = { $provider } دی طرفوں تجویز کردہ
 newtab-section-header-stories = فکر انگیز کہاݨیاں
+# "picks" refers to recommended articles
+newtab-section-header-todays-picks = تہاݙے کیتے اڄ دیاں چوݨاں
 
 ## Empty Section States: These show when there are no more items in a section. Ex. When there are no more Pocket story recommendations, in the space where there would have been stories, this is shown instead.
 
@@ -236,6 +238,9 @@ newtab-pocket-saved = محفوظ تھیا
 
 ## Thumbs up and down buttons that shows over a newtab stories card thumbnail on hover.
 
+# Clicking the thumbs up button for this story will result in more stories like this one being recommended
+newtab-pocket-thumbs-up-tooltip =
+    .title = ایہو جیہے ٻئے
 # Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
 newtab-pocket-thumbs-down-tooltip =
     .title = میݙے کیتے کائنی
@@ -329,14 +334,24 @@ newtab-wallpaper-category-title-abstract = خلاصہ
 newtab-wallpaper-abstract-green = ساویاں شکلاں
 newtab-wallpaper-abstract-blue = نیلیاں شکلاں
 newtab-wallpaper-abstract-purple = جامنی شکلاں
+newtab-wallpaper-abstract-orange = مالٹا شکلاں
+newtab-wallpaper-gradient-orange = میلان نارنجی تے غلابی
+newtab-wallpaper-abstract-blue-purple = نیلے تے جامنی رنگ دیاں شکلاں
 
 ## Photographs
 
 newtab-wallpaper-category-title-photographs = فوٹو
+newtab-wallpaper-beach-at-sunrise = ݙین٘ہ ابھرݨ ویلے ساحل
+newtab-wallpaper-beach-at-sunset = ݙین٘ہ لہݨ ویلے ساحل
+newtab-wallpaper-storm-sky = طوفانی آسمان
+newtab-wallpaper-sky-with-pink-clouds = اسمان غلابی بدلاں نال
+newtab-wallpaper-red-panda-yawns-in-a-tree = لال پانڈا ہک درخت تے اُٻاسی گھندے
+newtab-wallpaper-white-mountains = چٹی پہاڑیاں
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
 newtab-wallpaper-attribution = <a data-l10n-name="webpage-link">{ $webpage_string }</a> تے <a data-l10n-name="name-link">{ $author_string }</a> ولوں فوٹو
+newtab-wallpaper-feature-highlight-header = رنگ دا تُرکا ازماؤ
 newtab-wallpaper-feature-highlight-button = سمجھ گھدے
 # Tooltip for dismiss button
 feature-highlight-dismiss-button =
@@ -352,13 +367,52 @@ feature-highlight-wallpaper =
 #   $provider (string) - Service provider for weather data
 newtab-weather-see-forecast =
     .title = { $provider } وچ پیش گوئی ݙیکھو
+# Variables:
+#   $provider (string) - Service provider for weather data
+newtab-weather-sponsored = { $provider } ∙سپانسر تھیا
 newtab-weather-menu-change-location = مقام وٹاؤ
 newtab-weather-change-location-search-input = مقام ڳولو
 # Display options are:
 # - Simple: Displays a current weather condition icon and the current temperature
 # - Detailed: Include simple information plus a short text summary: e.g. "Mostly cloudy"
 newtab-weather-menu-weather-display-option-simple = سادہ
+newtab-weather-menu-change-weather-display-simple = سادہ منظر تے سوئچ کرو
 newtab-weather-menu-weather-display-option-detailed = تفصیلی
+newtab-weather-menu-change-weather-display-detailed = تفصیلی منظر تے سوئچ کرو
+newtab-weather-menu-temperature-units = درجہ حرارت دے یونٹ
 newtab-weather-menu-temperature-option-fahrenheit = فارن ہائیٹ
 newtab-weather-menu-temperature-option-celsius = سیلسیس
+newtab-weather-menu-change-temperature-units-fahrenheit = فارن ہائٹ  تے سوئچ کرو
+newtab-weather-menu-change-temperature-units-celsius = سینٹی گریڈ  تے سوئچ کرو
+newtab-weather-menu-hide-weather = نویں ٹیب تے موسم لکاؤ
 newtab-weather-menu-learn-more = ٻیا سِکھو
+# This message is shown if user is working offline
+newtab-weather-error-not-available = عیں ایں ویلے موسم ڈیٹا دستیاب کائنی۔
+
+## Topic Labels
+
+newtab-topic-label-business = کاروبار
+newtab-topic-label-career = روزگار تے کم
+newtab-topic-label-education = تعلیم
+newtab-topic-label-arts = تفریح
+newtab-topic-label-food = کھاݨا
+newtab-topic-label-health = صحت
+newtab-topic-label-hobbies = کھیݙݨ
+# ”Money” = “Personal Finance”, refers to articles and stories that help readers better manage
+# and understand their personal finances – from saving money to buying a home. See the
+# “Curated by our editors“ section at the top of https://getpocket.com/explore/personal-finance for more context
+newtab-topic-label-finance = رقم
+newtab-topic-label-society-parenting = پرورش کرݨ
+newtab-topic-label-government = سیاست
+newtab-topic-label-education-science = سائنس
+newtab-topic-label-sports = کھیݙاں
+newtab-topic-label-tech = ٹیکنالوجی
+newtab-topic-label-home = گھر تے باغ
+
+## Topic Selection Modal
+
+newtab-topic-selection-save-button = محفوظ
+newtab-topic-selection-cancel-button = منسوخ
+newtab-topic-selection-button-maybe-later = شاید بعد وچ
+newtab-topic-selection-button-update-interests = آپݨیاں دلچسپیاں اپ ڈیٹ کرو
+newtab-topic-selection-button-pick-interests = آپݨیاں دلچسپیاں چݨو

@@ -14,6 +14,7 @@ printui-sheets-count =
        *[other] { $sheetCount } listova papira
     }
 printui-page-range-all = Sve
+printui-page-range-current = Trenutačno
 printui-page-range-odd = Neparne
 printui-page-range-even = Parne
 printui-page-range-custom = Prilagođeno
@@ -21,7 +22,7 @@ printui-page-range-label = Stranice
 printui-page-range-picker =
     .aria-label = Odaberi raspon stranica
 printui-page-custom-range-input =
-    .aria-label = Unesi prilagođeni raspon stranica
+    .aria-label = Upiši prilagođeni raspon stranica
     .placeholder = npr. 2-6, 9, 12-16
 # Section title for the number of copies to print
 printui-copies-label = Kopije
@@ -47,7 +48,7 @@ printui-two-sided-printing-long-edge = Preokreni na dužem rubu
 # Flip the sheet as if it were bound along its short edge.
 printui-two-sided-printing-short-edge = Preokreni na kraćem rubu
 # Section title for miscellaneous print options
-printui-options = Opcije
+printui-options = Mogućnosti
 printui-headers-footers-checkbox = Ispis zaglavlja i podnožja
 printui-backgrounds-checkbox = Ispis pozadine
 

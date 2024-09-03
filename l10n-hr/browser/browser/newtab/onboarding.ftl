@@ -11,7 +11,7 @@
 ## Welcome page strings
 
 onboarding-welcome-header = Dobro došli u { -brand-short-name }
-onboarding-start-browsing-button-label = Započni pregledavanje
+onboarding-start-browsing-button-label = Počni pregledavati
 onboarding-not-now-button-label = Ne sada
 mr1-onboarding-get-started-primary-button-label = Započni
 
@@ -116,7 +116,7 @@ mr2-onboarding-default-theme-label = Istraži zadane teme.
 
 mr2-onboarding-thank-you-header = Hvala što smo tvoj odabir
 mr2-onboarding-thank-you-text = { -brand-short-name } je neovisan preglednik iza kojeg stoji neprofitna organizacija. Zajedno činimo web sigurnijim, zdravijim i privatnijim.
-mr2-onboarding-start-browsing-button-label = Započnite surfati
+mr2-onboarding-start-browsing-button-label = Počni pregledavati
 
 ## Multistage live language reloading onboarding strings (about:welcome pages)
 ##
@@ -189,11 +189,13 @@ mr2022-onboarding-pin-primary-button-label =
         [macos] Ostavi { -brand-short-name } u Docku
        *[other] Prikvači { -brand-short-name } na programsku traku
     }
+# Primary button string used on welcome page for when Firefox is not pinned on MSIX
+mr2022-onboarding-pin-primary-button-label-msix = Prikvači { -brand-short-name } na programsku traku i početni izbornik
 # Subtitle will be used when user already has Firefox pinned, but
 # has not set it as their default browser.
 # When translating "zip", please feel free to pick a verb that signifies movement and/or exploration
 # and makes sense in the context of navigating the web.
-mr2022-onboarding-set-default-only-subtitle = Započnite s preglednikom koji podržava neprofitna organizacija. Branimo vašu privatnost dok jurite po webu.
+mr2022-onboarding-set-default-only-subtitle = Započni s preglednikom koji podržava neprofitna organizacija. Branimo tvoju privatnost dok pregledavaš web.
 
 ## MR2022 Existing User Pin Firefox Screen Strings
 
@@ -221,7 +223,7 @@ mr2022-onboarding-set-default-subtitle = Koristite preglednik koji podržava nep
 
 # When translating "zip", please feel free to pick a verb that signifies movement and/or exploration
 # and makes sense in the context of navigating the web.
-mr2022-onboarding-get-started-primary-subtitle = Naša najnovija inačica izgrađena je oko vas, što više nego ikad olakšava kretanje po webu. Prepun je značajki za koje mislimo da ćete ih obožavati.
+mr2022-onboarding-get-started-primary-subtitle = Naša najnovija verzija je izgrađena oko tebe, što više nego ikad olakšava kretanje po webu. Prepun je funkcija za koje mislimo da ćeš ih obožavati.
 mr2022-onboarding-get-started-primary-button-label = Postavi u tren oka
 
 ## MR2022 Import Settings screen strings
@@ -238,7 +240,7 @@ mr2022-onboarding-import-primary-button-label-no-attribution = Uvezi iz prethodn
 mr2022-onboarding-colorway-title = Odaberi boju koja te inspirira
 mr2022-onboarding-colorway-subtitle = Neovisni glasovi mogu promijeniti kulturu.
 mr2022-onboarding-colorway-primary-button-label-continue = Postavi i nastavi
-mr2022-onboarding-existing-colorway-checkbox-label = Postavi { -firefox-home-brand-name } kao tvoju šarenu početnu web stranicu
+mr2022-onboarding-existing-colorway-checkbox-label = Postavi „{ -firefox-home-brand-name }” kao tvoju šarenu početnu web stranicu
 mr2022-onboarding-colorway-label-default = Standardno
 mr2022-onboarding-colorway-tooltip-default2 =
     .title = Aktualne { -brand-short-name } boje
@@ -335,6 +337,11 @@ onboarding-device-migration-title = Dobro došli natrag!
 onboarding-device-migration-subtitle = Prijavite se u svoj { -fxaccount-brand-name(capitalization: "sentence") } kako biste prenijeli zabilješke, lozinke i povijest na svoj novi uređaj.
 onboarding-device-migration-subtitle2 = Prijavite se u svoj račun kako biste prenijeli zabilješke, lozinke i povijest na svoj novi uređaj.
 onboarding-device-migration-primary-button-label = Prijava
+
+## Add-ons Picker screen
+
+amo-picker-title = Prilagodi svoj { -brand-short-name }
+amo-picker-install-button-label = Dodaj u { -brand-short-name }
 
 ## The following screens have been updated to use security and privacy focused strings:
 

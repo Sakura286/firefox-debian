@@ -265,7 +265,7 @@ quickactions-cmd-clearhistory = изчистване на историята
 quickactions-downloads2 = Преглед на изтеглените файлове
 quickactions-cmd-downloads = изтегляния
 # Opens about:addons page in the extensions section
-quickactions-extensions = Управление на добавки
+quickactions-extensions = Управление на разширения
 quickactions-cmd-extensions = разширения
 # Opens the devtools web inspector
 quickactions-inspector2 = Развойни инструменти
@@ -287,7 +287,7 @@ quickactions-private2 = Поверителен прозорец
 quickactions-cmd-private = поверително разглеждане
 # Opens a SUMO article explaining how to refresh
 quickactions-refresh = Освежаване на { -brand-short-name }
-quickactions-cmd-refresh = освежаване, опресняване
+quickactions-cmd-refresh = освежаване, опресняване, презареждане
 # Restarts the browser
 quickactions-restart = Рестартиране на { -brand-short-name }
 quickactions-cmd-restart = рестарт, рестартиране
@@ -509,19 +509,19 @@ urlbar-placeholder-search-mode-web-2 =
 #  $name (String): the name of a search engine that searches a specific site
 #  (e.g. Amazon).
 urlbar-placeholder-search-mode-other-engine =
-    .placeholder = Въведете търсене
+    .placeholder = Въведете за търсене
     .aria-label = Търсете в { $name }
 # This placeholder is used when searching bookmarks.
 urlbar-placeholder-search-mode-other-bookmarks =
-    .placeholder = Въведете търсене
+    .placeholder = Въведете за търсене
     .aria-label = Търсене в отметки
 # This placeholder is used when searching history.
 urlbar-placeholder-search-mode-other-history =
-    .placeholder = Въведете търсене
+    .placeholder = Въведете за търсене
     .aria-label = Търсене в история
 # This placeholder is used when searching open tabs.
 urlbar-placeholder-search-mode-other-tabs =
-    .placeholder = Въведете търсене
+    .placeholder = Въведете за търсене
     .aria-label = Търсене в раздели
 # This placeholder is used when searching quick actions.
 urlbar-placeholder-search-mode-other-actions =
@@ -793,7 +793,7 @@ toolbar-settings-button =
            *[other] Отваряне на настройките
         }
 toolbar-overflow-customize-button =
-    .label = Приспособяване…
+    .label = Персонализиране на лентата…
     .accesskey = П
 toolbar-button-email-link =
     .label = Препратка по имейл
@@ -1002,7 +1002,7 @@ popup-notification-addon-install-unsigned =
 popup-notification-xpinstall-prompt-learn-more = Научете повече за безопасното инсталиране на добавки
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
-    .label = В поверителни прозорци
+    .label = Да работи в поверителни прозорци
     .accesskey = п
 
 ## Pop-up warning
@@ -1036,8 +1036,14 @@ popup-show-popup-menuitem =
 
 ## File-picker crash notification ("FilePickerCrashed.sys.mjs")
 
+file-picker-failed-open = Файловият диалогов прозорец на Windows не може да бъде отворен. Не може да бъде избран файл или папка.
+#   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
+file-picker-failed-save-somewhere = Файловият диалогов прозорец на Windows не може да бъде отворен. Файлът ще бъде запазен в { $path }.
+file-picker-failed-save-nowhere = Файловият диалогов прозорец на Windows не може да бъде отворен. Не може да бъде намерена папка по подразбиране; файлът няма да бъде записан.
+file-picker-crashed-open = Файловият диалогов прозорец на Windows се срина. Не може да бъде избран файл или папка.
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = Файловият диалогов прозорец на Windows се срина. Файлът ще бъде запазен в { $path }.
+file-picker-crashed-save-nowhere = Файловият диалогов прозорец на Windows се срина. Не може да бъде намерена папка по подразбиране. Файлът няма да бъде записан.
 
 # Button used with file-picker-crashed-save-default. Opens the folder in Windows
 # Explorer, with the saved file selected and in focus.

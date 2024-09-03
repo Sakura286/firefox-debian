@@ -200,6 +200,8 @@ newtab-section-header-recent-activity = Recente activiteit
 #   $provider (string) - Name of the corresponding content provider.
 newtab-section-header-pocket = Aanbevolen door { $provider }
 newtab-section-header-stories = Verhalen die tot nadenken stemmen
+# "picks" refers to recommended articles
+newtab-section-header-todays-picks = Keuzes van vandaag voor u
 
 ## Empty Section States: These show when there are no more items in a section. Ex. When there are no more Pocket story recommendations, in the space where there would have been stories, this is shown instead.
 
@@ -389,3 +391,43 @@ newtab-weather-menu-hide-weather = Weer op nieuw tabblad verbergen
 newtab-weather-menu-learn-more = Meer info
 # This message is shown if user is working offline
 newtab-weather-error-not-available = Weergegevens zijn momenteel niet beschikbaar.
+
+## Topic Labels
+
+newtab-topic-label-business = Zakelijk
+newtab-topic-label-career = Banen
+newtab-topic-label-education = Onderwijs
+newtab-topic-label-arts = Amusement
+newtab-topic-label-food = Voeding
+newtab-topic-label-health = Gezondheid
+newtab-topic-label-hobbies = Gaming
+# ”Money” = “Personal Finance”, refers to articles and stories that help readers better manage
+# and understand their personal finances – from saving money to buying a home. See the
+# “Curated by our editors“ section at the top of https://getpocket.com/explore/personal-finance for more context
+newtab-topic-label-finance = Geld
+newtab-topic-label-society-parenting = Ouderschap en opvoeding
+newtab-topic-label-government = Politiek
+newtab-topic-label-education-science = Wetenschap
+# ”Life Hacks” = “Self Improvement”, refers to articles and stories aimed at helping readers improve various
+# aspects of their lives – from mental health to  productivity. See the “Curated by our editors“ section
+# at the top of https://getpocket.com/explore/self-improvement for more context.
+newtab-topic-label-society = Lifehacks
+newtab-topic-label-sports = Sport
+newtab-topic-label-tech = Technologie
+newtab-topic-label-travel = Reizen
+newtab-topic-label-home = Huis en tuin
+
+## Topic Selection Modal
+
+# “fine-tune” refers to the process of making small adjustments to something to get
+# the best or desired experience or performance.
+newtab-topic-selection-title = Selecteer onderwerpen om uw feed te verfijnen
+# “tailored” refers to process of (a tailor) making (clothes) to fit individual customers.
+# In other words, “Our expert curators prioritize stories to fit your selected interests”
+newtab-topic-selection-subtitle = Kies twee of meer onderwerpen. Onze deskundige curatoren geven prioriteit aan verhalen die zijn afgestemd op uw interesses. Werk op elk gewenst moment bij.
+newtab-topic-selection-save-button = Opslaan
+newtab-topic-selection-cancel-button = Annuleren
+newtab-topic-selection-button-maybe-later = Misschien later
+newtab-topic-selection-privacy-link = Lees hoe we gegevens beschermen en beheren
+newtab-topic-selection-button-update-interests = Werk uw interesses bij
+newtab-topic-selection-button-pick-interests = Kies uw interesses

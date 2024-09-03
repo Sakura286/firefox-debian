@@ -7,7 +7,7 @@ toolbar-button-firefox-view =
     .tooltiptext = { -firefoxview-brand-name }
 toolbar-button-firefox-view-2 =
     .label = { -firefoxview-brand-name }
-    .tooltiptext = Pogledaj nedavno pregledavanje na prozorima i uređajima
+    .tooltiptext = Pogledaj nedavno pregledavanje na ovom i drugim uređajima
 menu-tools-firefox-view =
     .label = { -firefoxview-brand-name }
     .accesskey = F
@@ -32,15 +32,15 @@ firefoxview-tabpickup-progress-label = { $percentValue } % dovršeno
 firefoxview-tabpickup-step-signin-header = Prebaci se bez problema između uređaja
 firefoxview-tabpickup-step-signin-description = Za preuzimanje kartica sa svog mobitela ovdje, najprije se prijavi ili otvori račun.
 firefoxview-tabpickup-step-signin-primarybutton = Nastavi
-firefoxview-syncedtabs-signin-header = Preuzmi kartice od bilo kuda
-firefoxview-syncedtabs-signin-description = Da biste vidjeli svoje kartice gdje god koristite { -brand-product-name }, prijavite se u svoj račun. Ako nemate račun, provest ćemo vas kroz korake za prijavu.
+firefoxview-syncedtabs-signin-header = Ugrabi kartice od bilo kuda
+firefoxview-syncedtabs-signin-description = Za prikaz kartica s bilo kojeg uređaja na kojem koristiš { -brand-product-name } prijavi se na svoj račun. Ako nemaš račun, provest ćemo te kroz korake za registraciju.
 firefoxview-syncedtabs-signin-primarybutton = Prijavi se / Registriraj se
 firefoxview-tabpickup-adddevice-header = Sinkroniziraj { -brand-product-name } na svom telefonu ili tabletu
 firefoxview-tabpickup-adddevice-description = Preuzmi { -brand-product-name } za moblni uređaj i tamo se prijavi.
 firefoxview-tabpickup-adddevice-learn-how = Saznaj kako
-firefoxview-tabpickup-adddevice-primarybutton = Preuzmi { -brand-product-name } za mobilni uređaj
+firefoxview-tabpickup-adddevice-primarybutton = Nabavi { -brand-product-name } za mobilne uređaje
 firefoxview-syncedtabs-adddevice-header = Prijavi se na { -brand-product-name } na svojim drugim uređajima
-firefoxview-syncedtabs-adddevice-description = Za prikaz kartica s bilo kojeg mjesta na kojem koristiš { -brand-product-name }, prijavi se na svim svojim uređajima. Saznaj kako <a data-l10n-name="url">povezati dodatne uređaje</a>.
+firefoxview-syncedtabs-adddevice-description = Za prikaz kartica s bilo kojeg uređaja na kojem koristiš { -brand-product-name } prijavi se na svim svojim uređajima. Saznaj kako <a data-l10n-name="url">povezati dodatne uređaje</a>.
 firefoxview-syncedtabs-adddevice-primarybutton = Isprobaj { -brand-product-name } za mobitel
 firefoxview-tabpickup-synctabs-header = Uključi sinkronizaciju kartica
 firefoxview-tabpickup-synctabs-description = Dozvoli da { -brand-short-name } dijeli kartice između uređaja.
@@ -75,7 +75,7 @@ firefoxview-tabpickup-signed-out-primarybutton = Prijavi se
 firefoxview-tabpickup-syncing = Pričekaj sinkroniziraju  kartica. Neće dugo trajati.
 firefoxview-mobile-promo-header = Preuzmi kartice sa svog mobitela ili tableta
 firefoxview-mobile-promo-description = Za pregled najnovijih mobilnih kartica prijavite se na { -brand-product-name } na iOSu ili Androidu.
-firefoxview-mobile-promo-primarybutton = Preuzmi { -brand-product-name } za mobilne uređaje
+firefoxview-mobile-promo-primarybutton = Nabavi { -brand-product-name } za mobilne uređaje
 firefoxview-mobile-confirmation-header = 🎉 Sve je spremno!
 firefoxview-mobile-confirmation-description = Sada možeš preuzeti svoje { -brand-product-name } kartice sa svog tableta ili mobitela.
 firefoxview-closed-tabs-title = Nedavno zatvorene kartice
@@ -186,10 +186,10 @@ firefoxview-search-results-count =
 # Variables:
 #   $query (String) - The search query.
 firefoxview-search-results-empty = Nema rezultata za „{ $query }”
-firefoxview-sort-history-by-date-label = Poredaj prema datumu
-firefoxview-sort-history-by-site-label = Poredaj prema web stranici
-firefoxview-sort-open-tabs-by-recency-label = Poredaj prema nedavnoj aktivnosti
-firefoxview-sort-open-tabs-by-order-label = Poredaj prema redoslijedu kartica
+firefoxview-sort-history-by-date-label = Poredaj po datumu
+firefoxview-sort-history-by-site-label = Poredaj po web stranici
+firefoxview-sort-open-tabs-by-recency-label = Poredaj po nedavnoj aktivnosti
+firefoxview-sort-open-tabs-by-order-label = Poredaj po redoslijedu kartica
 # Variables:
 #   $url (string) - URL that will be opened in the new tab
 firefoxview-opentabs-tab-row =

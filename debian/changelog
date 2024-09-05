@@ -1,3 +1,15 @@
+firefox (130.0-2) unstable; urgency=medium
+
+  * debian/control.*: Bump nss build dependency. Closes: #1080470
+
+  * media/libyuv/libyuv/include/libyuv/macros_msa.h,
+    media/libyuv/libyuv/source/row_gcc.cc,
+    media/libyuv/libyuv/source/row_lsx.cc,
+    media/libyuv/libyuv/source/scale_gcc.cc: Add volatile for gcc inline to
+    avoid being removed. bz# 1916038. Closes: #1080518
+
+ -- Mike Hommey <glandium@debian.org>  Fri, 06 Sep 2024 07:55:20 +0900
+
 firefox (130.0-1) unstable; urgency=medium
 
   * New upstream release.

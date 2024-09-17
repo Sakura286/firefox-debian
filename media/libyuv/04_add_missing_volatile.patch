@@ -1,23 +1,7 @@
-From: Mike Hommey <mh+mozilla@glandium.org>
-Date: Fri, 6 Sep 2024 07:46:43 +0900
-Subject: Bug 1916038 - Add volatile for gcc inline to avoid being removed.
- r?gfx-reviewers
-
-This extends the fix upstream did in 616bee5420b62a7be09fda0252034e8be85f91b0,
-which was not enough.
-
-Differential Revision: https://phabricator.services.mozilla.com/D221275
----
- .../libyuv/libyuv/include/libyuv/macros_msa.h |  16 +--
- media/libyuv/libyuv/source/row_gcc.cc         |  70 ++++++------
- media/libyuv/libyuv/source/row_lsx.cc         |   9 +-
- media/libyuv/libyuv/source/scale_gcc.cc       | 100 +++++++++---------
- 4 files changed, 100 insertions(+), 95 deletions(-)
-
-diff --git a/media/libyuv/libyuv/include/libyuv/macros_msa.h b/media/libyuv/libyuv/include/libyuv/macros_msa.h
-index 6434a4d..08e8c82 100644
---- a/media/libyuv/libyuv/include/libyuv/macros_msa.h
-+++ b/media/libyuv/libyuv/include/libyuv/macros_msa.h
+diff --git a/include/libyuv/macros_msa.h b/include/libyuv/macros_msa.h
+index 6434a4da0537c..08e8c82927dd0 100644
+--- a/include/libyuv/macros_msa.h
++++ b/include/libyuv/macros_msa.h
 @@ -20,7 +20,7 @@
    ({                                                   \
      const uint8_t* psrc_lw_m = (const uint8_t*)(psrc); \
@@ -83,10 +67,10 @@ index 6434a4d..08e8c82 100644
          : [pdst_sw_m] "=m"(*pdst_sw_m)                  \
          : [val_m] "r"(val_m));                          \
    })
-diff --git a/media/libyuv/libyuv/source/row_gcc.cc b/media/libyuv/libyuv/source/row_gcc.cc
-index f8f41860..6eb3286 100644
---- a/media/libyuv/libyuv/source/row_gcc.cc
-+++ b/media/libyuv/libyuv/source/row_gcc.cc
+diff --git a/source/row_gcc.cc b/source/row_gcc.cc
+index f8f41860ab7c5..6eb3286b053ad 100644
+--- a/source/row_gcc.cc
++++ b/source/row_gcc.cc
 @@ -2626,7 +2626,7 @@ void OMITFP I444ToARGBRow_SSSE3(const uint8_t* y_buf,
                                  uint8_t* dst_argb,
                                  const struct YuvConstants* yuvconstants,
@@ -402,10 +386,10 @@ index f8f41860..6eb3286 100644
        // 1 pixel loop.
        LABELALIGN
        "1:                                        \n"
-diff --git a/media/libyuv/libyuv/source/row_lsx.cc b/media/libyuv/libyuv/source/row_lsx.cc
-index 09f206c..fa088c9 100644
---- a/media/libyuv/libyuv/source/row_lsx.cc
-+++ b/media/libyuv/libyuv/source/row_lsx.cc
+diff --git a/source/row_lsx.cc b/source/row_lsx.cc
+index 09f206cab93f2..fa088c9e78a94 100644
+--- a/source/row_lsx.cc
++++ b/source/row_lsx.cc
 @@ -2805,7 +2805,8 @@ static void ARGBToYMatrixRow_LSX(const uint8_t* src_argb,
                                   uint8_t* dst_y,
                                   int width,
@@ -436,10 +420,10 @@ index 09f206c..fa088c9 100644
        "vldrepl.b      $vr1,  %3,    1             \n\t"  // load rgbconstants
        "vldrepl.b      $vr2,  %3,    2             \n\t"  // load rgbconstants
        "vldrepl.h      $vr3,  %3,    4             \n\t"  // load rgbconstants
-diff --git a/media/libyuv/libyuv/source/scale_gcc.cc b/media/libyuv/libyuv/source/scale_gcc.cc
-index 9dfe64a..7556bcb 100644
---- a/media/libyuv/libyuv/source/scale_gcc.cc
-+++ b/media/libyuv/libyuv/source/scale_gcc.cc
+diff --git a/source/scale_gcc.cc b/source/scale_gcc.cc
+index 9dfe64a931808..7556bcb4c1d62 100644
+--- a/source/scale_gcc.cc
++++ b/source/scale_gcc.cc
 @@ -97,7 +97,7 @@ void ScaleRowDown2_SSSE3(const uint8_t* src_ptr,
                           uint8_t* dst_ptr,
                           int dst_width) {

@@ -1,3 +1,9 @@
+firefox (130.0.1-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 18 Sep 2024 05:59:03 +0900
+
 firefox (130.0-2) unstable; urgency=medium
 
   * debian/control.*: Bump nss build dependency. Closes: #1080470

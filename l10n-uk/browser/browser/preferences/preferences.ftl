@@ -60,6 +60,7 @@ pane-experimental-description2 = Зміна розширених налашту�
 settings-pane-labs-title = { -firefoxlabs-brand-name }
 settings-category-labs =
     .tooltiptext = { -firefoxlabs-brand-name }
+pane-experimental-description3 = Спробуйте наші експериментальні функції! Вони розробляються та розвиваються, що може вплинути на роботу { -brand-short-name }.
 pane-experimental-reset =
     .label = Відновити типові
     .accesskey = В
@@ -1118,6 +1119,9 @@ addressbar-suggestions-settings = Змінити налаштування про
 addressbar-locbar-showrecentsearches-option =
     .label = Показати останні пошуки
     .accesskey = о
+addressbar-locbar-showtrendingsuggestions-option =
+    .label = Показувати популярні пошукові пропозиції
+    .accesskey = П
 addressbar-quickactions-learn-more = Докладніше
 
 ## Privacy Section - Content Blocking
@@ -1311,6 +1315,11 @@ privacy-segmentation-radio-on =
 
 ## Privacy Section - Website Advertising Preferences
 
+website-advertising-header = Налаштування реклами для вебсайтів
+website-advertising-private-attribution =
+    .label = Дозволити вебсайтам виконувати вимірювання реклами зі збереженням приватності
+    .accesskey = к
+website-advertising-private-attribution-description = Завдяки цьому сайти можуть розуміти ефективність їхньої реклами, не збираючи дані про вас.
 
 ## Privacy Section - Security
 ##
@@ -1355,13 +1364,20 @@ space-alert-under-5gb-message2 = <strong>Для { -brand-short-name } закін
 
 httpsonly-header = HTTPS-режим
 httpsonly-description = HTTPS забезпечує захищене, зашифроване з'єднання між { -brand-short-name } та відвідуваними вебсайтами. Більшість вебсайтів підтримують HTTPS, тому якщо увімкнено HTTPS-режим, { -brand-short-name } перенаправлятиме усі з'єднання до HTTPS.
+httpsonly-description2 = { -brand-short-name } створює захищені й зашифровані з'єднання з сайтами, які ви відвідуєте. Якщо увімкнено HTTPS-режим, а з'єднання не захищене, { -brand-short-name } попередить вас.
 httpsonly-learn-more = Докладніше
 httpsonly-radio-enabled =
     .label = Увімкнути HTTPS-режим у всіх вікнах
+httpsonly-radio-enabled2 =
+    .label = Використовувати HTTPS-режим у всіх вікнах
 httpsonly-radio-enabled-pbm =
     .label = Увімкнути HTTPS-режим лише у приватних вікнах
+httpsonly-radio-enabled-pbm2 =
+    .label = Використовувати HTTPS-режим у приватних вікнах
 httpsonly-radio-disabled =
     .label = Не вмикати HTTPS-режим
+httpsonly-radio-disabled2 =
+    .label = Спершу спробувати HTTPS, але дозволяти незахищені з'єднання
 
 ## DoH Section
 
@@ -1373,11 +1389,11 @@ preferences-doh-description2 = Завдяки системі DNS через HTTP
 preferences-doh-status = Стан: { $status }
 # Variables:
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
-preferences-doh-resolver = Постачальник: { $name }
+preferences-doh-resolver = Провайдер: { $name }
 # This is displayed instead of $name in preferences-doh-resolver
 # when the DoH URL is not a valid URL
 preferences-doh-bad-url = Неправильний URL
-preferences-doh-steering-status = За допомогою локального постачальника
+preferences-doh-steering-status = За допомогою локального провайдера
 preferences-doh-status-active = Активна
 preferences-doh-status-disabled = Вимкнено
 # Variables:
@@ -1392,21 +1408,21 @@ preferences-doh-setting-default =
     .accesskey = Т
 preferences-doh-default-desc = { -brand-short-name } вирішує, коли використовувати захищену DNS для захисту вашої приватності.
 preferences-doh-default-detailed-desc-1 = Використовувати захищену DNS у регіонах, де вона доступна
-preferences-doh-default-detailed-desc-2 = Використовувати ваш типовий DNS-перетворювач, якщо виникла проблема з захищеним постачальником DNS
-preferences-doh-default-detailed-desc-3 = Використовувати локального постачальника, якщо це можливо
+preferences-doh-default-detailed-desc-2 = Використовувати ваш типовий DNS-перетворювач у разі проблем із провайдером захищеної DNS
+preferences-doh-default-detailed-desc-3 = Використовувати локального провайдера, якщо це можливо
 preferences-doh-default-detailed-desc-4 = Вимикати, якщо є активні політики VPN, батьківський контроль або корпоративні політики
 preferences-doh-default-detailed-desc-5 = Вимикати, якщо мережа повідомляє { -brand-short-name }, що вона не повинна використовувати безпечну DNS
 preferences-doh-setting-enabled =
     .label = Підвищений захист
     .accesskey = П
-preferences-doh-enabled-desc = Ви визначаєте, коли використовувати захищену DNS, і обираєте свого постачальника.
-preferences-doh-enabled-detailed-desc-1 = Використовувати обраного вами постачальника
+preferences-doh-enabled-desc = Ви визначаєте, коли використовувати захищену DNS, і обираєте свого провайдера.
+preferences-doh-enabled-detailed-desc-1 = Використовувати вибраного провайдера
 preferences-doh-enabled-detailed-desc-2 = Ваш типовий DNS-перетворювач використовується, лише якщо є проблема з захищеною DNS
 preferences-doh-setting-strict =
     .label = Максимальний захист
     .accesskey = М
 preferences-doh-strict-desc = { -brand-short-name } завжди використовуватиме захищену DNS. Ви побачите попередження про загрозу безпеці, перш ніж ми використаємо DNS вашої системи.
-preferences-doh-strict-detailed-desc-1 = Використовувати лише обраного вами постачальника
+preferences-doh-strict-detailed-desc-1 = Використовувати лише вибраного провайдера
 preferences-doh-strict-detailed-desc-2 = Завжди попереджати, якщо захищена DNS недоступна
 preferences-doh-strict-detailed-desc-3 = Якщо захищена DNS недоступна, сайти не завантажуватимуться або не працюватимуть належним чином
 preferences-doh-setting-off =
@@ -1416,7 +1432,7 @@ preferences-doh-off-desc = Використовувати ваш типовий 
 preferences-doh-checkbox-warn =
     .label = Попереджати, якщо третя сторона активно блокує захищену DNS
     .accesskey = П
-preferences-doh-select-resolver = Обрати постачальника:
+preferences-doh-select-resolver = Вибрати провайдера:
 preferences-doh-exceptions-description = { -brand-short-name } не використовуватиме захищену DNS на цих сайтах
 preferences-doh-manage-exceptions =
     .label = Керувати винятками…

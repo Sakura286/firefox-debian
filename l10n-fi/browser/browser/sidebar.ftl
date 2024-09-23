@@ -19,6 +19,12 @@ sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
 sidebar-history-delete =
     .title = Poista historiasta
+sidebar-history-sort-by-date =
+    .label = Järjestä päiväyksen mukaan
+sidebar-history-sort-by-site =
+    .label = Järjestä sivuston mukaan
+sidebar-history-clear =
+    .label = Tyhjennä historia
 
 ## Labels for sidebar search
 
@@ -59,6 +65,23 @@ sidebar-context-menu-remove-extension =
     .label = Poista laajennus
 sidebar-context-menu-report-extension =
     .label = Raportoi laajennus
+sidebar-context-menu-open-in-window =
+    .label = Avaa uudessa ikkunassa
+sidebar-context-menu-open-in-private-window =
+    .label = Avaa uuteen yksityiseen ikkunaan
+sidebar-context-menu-bookmark-tab =
+    .label = Lisää välilehti kirjanmerkkeihin…
+sidebar-context-menu-copy-link =
+    .label = Kopioi linkki
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab =
+    .label = Sulje välilehti laitteella { $deviceName }
+
+## Labels for sidebar history context menu items
+
+sidebar-history-context-menu-delete-page =
+    .label = Poista historiasta
 
 ## Labels for sidebar menu items.
 
@@ -81,3 +104,12 @@ sidebar-menu-history-header =
     .heading = Historia
 sidebar-menu-syncedtabs-header =
     .heading = Välilehdet muista laitteista
+
+## Context for closing synced tabs when hovering over the items
+
+# Context for hovering over the close tab button that will
+# send a push to the device to close said tab
+# Variables:
+#   $deviceName (String) - the name of the device the user is closing a tab for
+synced-tabs-context-close-tab-title =
+    .title = Sulje välilehti laitteella { $deviceName }

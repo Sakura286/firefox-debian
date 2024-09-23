@@ -19,6 +19,12 @@ sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
 sidebar-history-delete =
     .title = Выдаліць з гісторыі
+sidebar-history-sort-by-date =
+    .label = Сартаваць па даце
+sidebar-history-sort-by-site =
+    .label = Сартаваць па сайтах
+sidebar-history-clear =
+    .label = Ачысціць гісторыю
 
 ## Labels for sidebar search
 
@@ -59,6 +65,23 @@ sidebar-context-menu-remove-extension =
     .label = Выдаліць пашырэнне
 sidebar-context-menu-report-extension =
     .label = Паведаміць пра пашырэнне
+sidebar-context-menu-open-in-window =
+    .label = Адкрыць у новым акне
+sidebar-context-menu-open-in-private-window =
+    .label = Адкрыць у новым прыватным акне
+sidebar-context-menu-bookmark-tab =
+    .label = Зрабіць закладку на картку…
+sidebar-context-menu-copy-link =
+    .label = Капіяваць спасылку
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab =
+    .label = Закрыць картку на { $deviceName }
+
+## Labels for sidebar history context menu items
+
+sidebar-history-context-menu-delete-page =
+    .label = Выдаліць з гісторыі
 
 ## Labels for sidebar menu items.
 
@@ -81,3 +104,12 @@ sidebar-menu-history-header =
     .heading = Гісторыя
 sidebar-menu-syncedtabs-header =
     .heading = Карткі з іншых прылад
+
+## Context for closing synced tabs when hovering over the items
+
+# Context for hovering over the close tab button that will
+# send a push to the device to close said tab
+# Variables:
+#   $deviceName (String) - the name of the device the user is closing a tab for
+synced-tabs-context-close-tab-title =
+    .title = Закрыць картку на { $deviceName }

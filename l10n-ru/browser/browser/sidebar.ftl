@@ -19,6 +19,12 @@ sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
 sidebar-history-delete =
     .title = Удалить из истории
+sidebar-history-sort-by-date =
+    .label = Сортировать по дате
+sidebar-history-sort-by-site =
+    .label = Сортировать по сайтам
+sidebar-history-clear =
+    .label = Очистить журнал
 
 ## Labels for sidebar search
 
@@ -59,6 +65,23 @@ sidebar-context-menu-remove-extension =
     .label = Удалить расширение
 sidebar-context-menu-report-extension =
     .label = Пожаловаться на расширение
+sidebar-context-menu-open-in-window =
+    .label = Открыть в новом окне
+sidebar-context-menu-open-in-private-window =
+    .label = Открыть в новом приватном окне
+sidebar-context-menu-bookmark-tab =
+    .label = Добавить вкладку в закладки…
+sidebar-context-menu-copy-link =
+    .label = Копировать ссылку
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab =
+    .label = Закрыть вкладку на { $deviceName }
+
+## Labels for sidebar history context menu items
+
+sidebar-history-context-menu-delete-page =
+    .label = Удалить из журнала
 
 ## Labels for sidebar menu items.
 
@@ -81,3 +104,12 @@ sidebar-menu-history-header =
     .heading = Журнал
 sidebar-menu-syncedtabs-header =
     .heading = Вкладки с других устройств
+
+## Context for closing synced tabs when hovering over the items
+
+# Context for hovering over the close tab button that will
+# send a push to the device to close said tab
+# Variables:
+#   $deviceName (String) - the name of the device the user is closing a tab for
+synced-tabs-context-close-tab-title =
+    .title = Закрыть вкладку на { $deviceName }

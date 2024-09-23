@@ -39,8 +39,11 @@ policy-DisableAppUpdate = براؤزر کوں اپڈیٹ تھیوݨ کنوں ر�
 policy-DisableBuiltinPDFViewer = PDF.js کوں غیر فعال کرو، جیڑھا { -brand-short-name } وِچ پہلے کنوں بݨیا PDF ویور ہے۔
 policy-DisableDefaultBrowserAgent = ڈیفالٹ براؤزر ایجنٹ کوں کوئی وی کارروائی کرݨ کنوں روکو۔ صرف ونڈوز تے لاگو؛ ٻئے پلیٹ فارمز وِچ ایجنٹ کائنی۔
 policy-DisableDeveloperTools = ڈویلپر ٹولز تک رسائی کوں مسدود کرو۔
+policy-DisableEncryptedClientHello = ٹی ایل ایس خصوصیت خفیہ کردہ کلائنٹ ہیلو (ای سی ایچ) دے ورتݨ کوں غیر فعال کرو۔
 policy-DisableFeedbackCommands = ہیلپ مینو کنوں تاثرات بھیڄݨ کیتے کمانڈز کوں غیر فعال کرو (فیڈ بیک جمع کرواؤ تے فریب ݙیوݨ والی سائٹ دی اطلاع ݙیو)۔
 policy-DisableFirefoxAccounts = سنک سمیت { -fxaccount-brand-name } تے مبنی خدمات کوں غیر فعال بݨاؤ۔
+# This string is in the process of being deprecated in favor of policy-DisableAccounts.
+policy-DisableFirefoxAccounts1 = ہم وقت کرݨ دے نال اکاؤنٹ اُتے مبنی خدمتاں کوں غیر فعال کرو۔
 # Firefox Screenshots is the name of the feature, and should not be translated.
 policy-DisableFirefoxScreenshots = Firefox دیاں سکرین شاٹ خصوصیت کوں غیر فعال کرو۔
 policy-DisableFirefoxStudies = { -brand-short-name } کوں جاری مطالعے کنوں روکو۔
@@ -81,6 +84,8 @@ policy-Handlers = ڈیفالٹ ایپلیکیشن ہینڈلرز کوں ترتی
 policy-HardwareAcceleration = جے غلط ہووے تاں ہارڈویئر ایکسلریشن کوں بند کر ݙیو۔
 # “lock” means that the user won’t be able to change this setting
 policy-Homepage = ہوم پیج کوں سیٹ کرو تے اختیاری طور تے لاک کرو۔
+policy-HttpAllowlist = اصل جہڑے ایچ ٹی ٹی پی ایس تے اپ گریڈ کائناں کیتے ویسن۔
+policy-HttpsOnlyMode = صرف ایچ ٹی ٹی پی ایس موڈ کوں فعال کرݨ دی اجازت ݙیوو۔
 policy-InstallAddonsPermission = کجھ ویب سائٹس کوں ایڈ آنز انسٹال کرݨ دی اجازت ݙیو۔
 policy-LegacyProfiles = ہر تنصیب کیتے علیحدہ پروفائل نافذ کرݨ  والی خصوصیت کوں غیر فعال کرو۔
 
@@ -105,12 +110,16 @@ policy-OverrideFirstRunPage = پہلے رن پیج کوں اوور رائیڈ ک
 policy-OverridePostUpdatePage = پوسٹ اپ ڈیٹ "نواں کیا ہے" ورقہ کوں اوور رائیڈ کرو۔ جے تساں پوسٹ اپ ڈیٹ ورقہ کوں غیر فعال کرݨ چاہندے او تاں ایں پالیسی کوں خالی تے سیٹ کرو۔
 policy-PasswordManagerEnabled = پاس ورڈ مینیجر وِچ پاس ورڈ محفوظ کرݨ کوں فعال کرو۔
 policy-PasswordManagerExceptions = { -brand-short-name } کوں مخصوص سائٹس دے پاس ورڈ ہتھیکڑا کرݨ کنوں روکو۔
+# Post-quantum refers to cryptography that is safe from attacks by quantum
+# computers. See https://en.wikipedia.org/wiki/Post-quantum_cryptography
+policy-PostQuantumKeyAgreementEnabled = ٹی ایل ایس کیتے پوسٹ کوانٹم اہم معاہدے کوں فعال کرو۔
 # PDF.js and PDF should not be translated
 policy-PDFjs = PDF.js کوں غیر فعال یا ترتیب ݙیو، جیڑھا جو { -brand-short-name } وِچ بلٹ ان پی ڈی ایف ویور ہے۔
 policy-Permissions2 = کیمرے، مائیکروفون، مقام، اطلاعات تے آٹو پلے کیتے اجازتاں ترتیب ݙیو۔
 policy-PictureInPicture = تصویر وِچ تصویر کوں فعال یا غیر فعال کرو۔
 policy-PopupBlocking = کجھ ویب سائٹس کوں بطور ڈیفالٹ پاپ اپ ڈسپلے کرݨ دیی اجازت ݙیو۔
 policy-Preferences = ترجیحات دے ذیلی سیٹ کیتے قدر کوں سیٹ کرو تے لاک کرو۔
+policy-PrivateBrowsingModeAvailability = نجی براؤزنگ موڈ دی دستیابی مقرر کرو۔
 policy-PromptForDownloadLocation = پچھو جو ڈاؤن لوڈ کریندے ویلھے فائلاں کوں کتھاں ہتھیکڑا کریندا ہے۔
 policy-Proxy = پراکسی ترتیباں کوں ترتیب ݙیو۔
 policy-RequestedLocales = درخواست کیتے درخواست کردہ جاہیں دی تندیر ترجیح دے مطابق ترتیب ݙیو۔

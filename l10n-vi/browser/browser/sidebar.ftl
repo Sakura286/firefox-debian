@@ -19,6 +19,12 @@ sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
 sidebar-history-delete =
     .title = Xóa khỏi lịch sử
+sidebar-history-sort-by-date =
+    .label = Sắp xếp theo ngày
+sidebar-history-sort-by-site =
+    .label = Sắp xếp theo trang web
+sidebar-history-clear =
+    .label = Xóa lịch sử
 
 ## Labels for sidebar search
 
@@ -59,6 +65,23 @@ sidebar-context-menu-remove-extension =
     .label = Xoá tiện ích
 sidebar-context-menu-report-extension =
     .label = Báo cáo tiện ích
+sidebar-context-menu-open-in-window =
+    .label = Mở trong cửa sổ mới
+sidebar-context-menu-open-in-private-window =
+    .label = Mở trong cửa sổ riêng tư mới
+sidebar-context-menu-bookmark-tab =
+    .label = Đánh dấu thẻ…
+sidebar-context-menu-copy-link =
+    .label = Sao chép liên kết
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab =
+    .label = Đóng thẻ trên { $deviceName }
+
+## Labels for sidebar history context menu items
+
+sidebar-history-context-menu-delete-page =
+    .label = Xóa khỏi lịch sử
 
 ## Labels for sidebar menu items.
 
@@ -81,3 +104,12 @@ sidebar-menu-history-header =
     .heading = Lịch sử
 sidebar-menu-syncedtabs-header =
     .heading = Thẻ từ thiết bị khác
+
+## Context for closing synced tabs when hovering over the items
+
+# Context for hovering over the close tab button that will
+# send a push to the device to close said tab
+# Variables:
+#   $deviceName (String) - the name of the device the user is closing a tab for
+synced-tabs-context-close-tab-title =
+    .title = Đóng thẻ trên { $deviceName }

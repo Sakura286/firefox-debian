@@ -98,7 +98,7 @@ urlbar-web-rtc-share-speaker-notification-anchor =
 urlbar-autoplay-notification-anchor =
     .tooltiptext = Otvori ploču za automatsku reprodukciju
 urlbar-persistent-storage-notification-anchor =
-    .tooltiptext = Spremaj podatke u trajno spremište
+    .tooltiptext = Spremi podatke u trajno spremište
 urlbar-addons-notification-anchor =
     .tooltiptext = Otvori ploču s informacijama o instaliranim dodacima
 urlbar-tip-help-icon =
@@ -208,7 +208,7 @@ search-one-offs-context-open-new-tab =
     .label = Traži u novoj kartici
     .accesskey = t
 search-one-offs-context-set-as-default =
-    .label = Postavi kao zadanu tražilicu
+    .label = Postavi kao standardnu tražilicu
     .accesskey = d
 search-one-offs-context-set-as-default-private =
     .label = Postavi kao standardnu tražilicu za privatne prozore
@@ -361,7 +361,7 @@ identity-active-loaded = Zaštita je deaktivirana na ovoj stranici.
 identity-weak-encryption = Ova stranica koristi slabo šifriranje.
 identity-insecure-login-forms = Prijave na ovoj stranici mogu biti kompromitirane.
 identity-https-only-connection-upgraded = (nadograđeno na HTTPS)
-identity-https-only-label = Način rada "Samo HTTPS"
+identity-https-only-label = „Samo HTTPS” modus
 identity-https-only-label2 = Automatski nadogradi ovu stranicu na sigurnu vezu
 identity-https-only-dropdown-on =
     .label = Uključeno
@@ -369,8 +369,8 @@ identity-https-only-dropdown-off =
     .label = Isključeno
 identity-https-only-dropdown-off-temporarily =
     .label = Privremeno isključeno
-identity-https-only-info-turn-on2 = Uključi način rada „samo HTTPS” za ovu stranicu, ako želiš da { -brand-short-name } nadogradi vezu kad je to moguće.
-identity-https-only-info-turn-off2 = Ako se stranica čini slomljenom, možda ćeš htjeti isključiti način rada "samo HTTPS" za ovu stranicu i ponovno ju učitati pomoću nesigurnog HTTP-a.
+identity-https-only-info-turn-on2 = Uključi „Samo HTTPS” modus za ovu stranicu ako želiš da { -brand-short-name } nadogradi vezu kad je to moguće.
+identity-https-only-info-turn-off2 = Ako se čini da stranica ne radi, isključi „Samo HTTPS” modus za ovu stranicu i ponovo ju učitaj pomoću nesigurnog HTTP-a.
 identity-https-only-info-turn-on3 = Uključite HTTPS nadogradnje za ovu stranicu ako želite da { -brand-short-name } nadogradi vezu kada je to moguće.
 identity-https-only-info-turn-off3 = Ukoliko se stranica ne učitava ispravno, možda biste trebali isključiti HTTPS nadogradnje za ovu stranicu i koristiti nesigurni HTTP.
 identity-https-only-info-no-upgrade = Nije moguće nadograditi vezu s HTTP-a.
@@ -426,7 +426,7 @@ browser-tab-audio-muted2 = UTIŠANO
 # This label should be written in all capital letters if your locale supports them.
 browser-tab-audio-blocked = AUTOMATSKA REPRODUKCIJA BLOKIRANA
 # This label should be written in all capital letters if your locale supports them.
-browser-tab-audio-pip = SLIKA U SLICI
+browser-tab-audio-pip = SLIKA-U-SLICI
 
 ## These labels should be written in all capital letters if your locale supports them.
 ## Variables:
@@ -554,6 +554,10 @@ urlbar-go-button =
     .tooltiptext = Otvori adresu u adresnoj traci
 urlbar-page-action-button =
     .tooltiptext = Radnje na stranici
+urlbar-revert-button =
+    .tooltiptext = Prikaži adresu u lokacijskoj traci
+urlbar-show-page-actions-button =
+    .tooltiptext = Prikaži sve radnje na stranici
 
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".
@@ -674,12 +678,12 @@ reader-view-close-button =
 ##   $shortcut (String) - Keyboard shortcut to execute the command.
 
 picture-in-picture-urlbar-button-open =
-    .tooltiptext = Otvori sliku u slici ({ $shortcut })
+    .tooltiptext = Otvori „Slika-u-slici” ({ $shortcut })
 picture-in-picture-urlbar-button-close =
-    .tooltiptext = Zatvori sliku u slici ({ $shortcut })
-picture-in-picture-panel-header = Slika u slici
-picture-in-picture-panel-headline = Ova web stranica ne preporučuje koristiti funkciju slika u slici
-picture-in-picture-panel-body = Videa se možda neće prikazivati onako kako je programer zamislio dok je aktivirana funkcija slika u slici.
+    .tooltiptext = Zatvori „Slika-u-slici” ({ $shortcut })
+picture-in-picture-panel-header = Slika-u-slici
+picture-in-picture-panel-headline = Ova web stranica ne preporučuje koristiti funkciju „Slika-u-slici”
+picture-in-picture-panel-body = Videa se možda neće prikazivati onako kako je programer zamislio dok je aktivirana funkcija „Slika-u-slici”.
 picture-in-picture-enable-toggle =
     .label = Svejedno aktiviraj
 
@@ -867,17 +871,17 @@ edit-popup-settings =
     .label = Upravljaj postavkama skočnih prozora …
     .accesskey = U
 picture-in-picture-hide-toggle =
-    .label = Sakrij prekidač za slika-u-sliku
+    .label = Sakrij prekidač za „Slika-u-slici”
     .accesskey = S
 
 ## Since the default position for PiP controls does not change for RTL layout,
 ## right-to-left languages should use "Left" and "Right" as in the English strings,
 
 picture-in-picture-move-toggle-right =
-    .label = Premjesti preklopnik za slika-u-slici na desnu stranu
+    .label = Premjesti prekidač za „Slika-u-slici” na desnu stranu
     .accesskey = d
 picture-in-picture-move-toggle-left =
-    .label = Premjesti preklopnik za slika-u-slici na lijevu stranu
+    .label = Premjesti prekidač za „Slika-u-slici” na lijevu stranu
     .accesskey = l
 
 ##
@@ -1054,11 +1058,11 @@ popup-show-popup-menuitem =
 file-picker-failed-open = Nije moguće otvoriti Windows dijaloški okvir za odabir datoteke. Nije moguće odabrati datoteku ili mapu.
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-failed-save-somewhere = Nije moguće otvoriti Windows dijaloški okvir za odabir datoteke. Datoteka će biti spremljena u { $path }.
-file-picker-failed-save-nowhere = Nije moguće otvoriti Windows dijaloški okvir za odabir datoteke. Zadana mapa za spremanje nije pronađena. Datoteka neće biti spremljena.
+file-picker-failed-save-nowhere = Nije moguće otvoriti Windows dijaloški okvir za odabir datoteke. Standardna mapa za spremanje nije pronađena. Datoteka neće biti spremljena.
 file-picker-crashed-open = Windows dijaloški okvir za odabir datoteke se srušio. Nije moguće odabrati datoteku ili mapu.
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = Windows dijaloški okvir za odabir datoteke se srušio. Datoteka će biti spremljena u { $path }.
-file-picker-crashed-save-nowhere = Windows dijaloški okvir za odabir datoteke se srušio. Zadana mapa za spremanje nije pronađena. Datoteka neće biti spremljena.
+file-picker-crashed-save-nowhere = Windows dijaloški okvir za odabir datoteke se srušio. Standardna mapa za spremanje nije pronađena. Datoteka neće biti spremljena.
 
 # Button used with file-picker-crashed-save-default. Opens the folder in Windows
 # Explorer, with the saved file selected and in focus.

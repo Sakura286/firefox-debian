@@ -244,6 +244,7 @@ newtab-pocket-thumbs-up-tooltip =
 # Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
 newtab-pocket-thumbs-down-tooltip =
     .title = میݙے کیتے کائنی
+newtab-toast-thumbs-up-or-down = شکریہ،  تہاݙی فیڈبیک تہاݙی فیڈ کوں چنگا بݨاوݨ کیتے ساݙی مدد کریسی۔
 newtab-toast-dismiss-button =
     .title = فارغ کرو
     .aria-label = فارغ کرو
@@ -352,6 +353,7 @@ newtab-wallpaper-white-mountains = چٹی پہاڑیاں
 #   $webpage_string (String) - The name of the webpage where the photo is located.
 newtab-wallpaper-attribution = <a data-l10n-name="webpage-link">{ $webpage_string }</a> تے <a data-l10n-name="name-link">{ $author_string }</a> ولوں فوٹو
 newtab-wallpaper-feature-highlight-header = رنگ دا تُرکا ازماؤ
+newtab-wallpaper-feature-highlight-content = وال پیپراں نال آپݨی نویں ٹیب کوں تازہ شکل ݙیوو۔
 newtab-wallpaper-feature-highlight-button = سمجھ گھدے
 # Tooltip for dismiss button
 feature-highlight-dismiss-button =
@@ -372,6 +374,7 @@ newtab-weather-see-forecast =
 newtab-weather-sponsored = { $provider } ∙سپانسر تھیا
 newtab-weather-menu-change-location = مقام وٹاؤ
 newtab-weather-change-location-search-input = مقام ڳولو
+newtab-weather-menu-weather-display = موسم دا ڈسپلے
 # Display options are:
 # - Simple: Displays a current weather condition icon and the current temperature
 # - Detailed: Include simple information plus a short text summary: e.g. "Mostly cloudy"
@@ -405,14 +408,23 @@ newtab-topic-label-finance = رقم
 newtab-topic-label-society-parenting = پرورش کرݨ
 newtab-topic-label-government = سیاست
 newtab-topic-label-education-science = سائنس
+# ”Life Hacks” = “Self Improvement”, refers to articles and stories aimed at helping readers improve various
+# aspects of their lives – from mental health to  productivity. See the “Curated by our editors“ section
+# at the top of https://getpocket.com/explore/self-improvement for more context.
+newtab-topic-label-society = لائف ہیکس
 newtab-topic-label-sports = کھیݙاں
 newtab-topic-label-tech = ٹیکنالوجی
+newtab-topic-label-travel = پندھ
 newtab-topic-label-home = گھر تے باغ
 
 ## Topic Selection Modal
 
+# “fine-tune” refers to the process of making small adjustments to something to get
+# the best or desired experience or performance.
+newtab-topic-selection-title = آپݨی فیڈ کوں چنگا بݨاوݨ کیتے موضوعات چݨو
 newtab-topic-selection-save-button = محفوظ
 newtab-topic-selection-cancel-button = منسوخ
 newtab-topic-selection-button-maybe-later = شاید بعد وچ
+newtab-topic-selection-privacy-link = سکھو جو اساں ڈیٹا دی حفاظت تے منیج کین٘ویں کریندے ہیں۔
 newtab-topic-selection-button-update-interests = آپݨیاں دلچسپیاں اپ ڈیٹ کرو
 newtab-topic-selection-button-pick-interests = آپݨیاں دلچسپیاں چݨو

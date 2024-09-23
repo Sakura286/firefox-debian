@@ -271,7 +271,7 @@ preferences-zoom-text-only =
     .label = Zumiraj samo tekst
     .accesskey = t
 preferences-text-zoom-override-warning =
-    .message = Upozorenje: Ako odabereš „Zumiraj samo tekst”, a tvoje zadano zumiranje nije postavljeno na 100 %, to može pokvariti prikaz nekih stranica ili sadržaja.
+    .message = Upozorenje: Ako odabereš „Zumiraj samo tekst”, a tvoje standardno zumiranje nije postavljeno na 100 %, to može pokvariti prikaz nekih stranica ili sadržaja.
 language-header = Jezik
 choose-language-description = Odaberi jezik za prikazivanje stranica
 choose-button =
@@ -347,9 +347,9 @@ applications-use-app-default =
 applications-use-os-default =
     .label =
         { PLATFORM() ->
-            [macos] Koristi zadanu aplikaciju u macOS-u
-            [windows] Koristi zadanu aplikaciju u Windowsu
-           *[other] Koristi zadanu aplikaciju sustava
+            [macos] Koristi standardnu macOS aplikaciju
+            [windows] Koristi standardnu Windows aplikaciju
+           *[other] Koristi standardnu aplikaciju sustava
         }
 applications-use-other =
     .label = Koristi drugi…
@@ -500,7 +500,7 @@ browsing-search-on-start-typing =
     .label = Traži tekst već prilikom upisivanja
     .accesskey = k
 browsing-picture-in-picture-toggle-enabled =
-    .label = Aktiviraj video-kontrole kod prikaza slike-u-slici
+    .label = Aktiviraj video kontrole za „Slika-u-slici”
     .accesskey = O
 browsing-picture-in-picture-learn-more = Saznaj više
 browsing-media-control =
@@ -941,7 +941,7 @@ forms-primary-pw-change =
 # "Master Password" in your language. If you're editing the FTL file directly,
 # use { "" } as the value.
 forms-primary-pw-former-name = Prije poznato kao glavna lozinka
-forms-primary-pw-fips-title = Trenutačno se nalaziš u modusu FIPS. FIPS ne dopušta praznu primarnu lozinku.
+forms-primary-pw-fips-title = Trenutačno se nalaziš u FIPS modusu. FIPS ne dopušta praznu primarnu lozinku.
 forms-master-pw-fips-desc = Promjena lozinke nije uspjela
 forms-windows-sso =
     .label = Dopusti jedinstvenu prijavu u Windowsu za Microsoftove, poslovne i školske račune
@@ -1037,7 +1037,7 @@ sitedata-learn-more = Saznaj više
 sitedata-delete-on-close =
     .label = Izbriši kolačiće i podatke stranica kad se { -brand-short-name } zatvori
     .accesskey = c
-sitedata-delete-on-close-private-browsing = U trajnom privatnom pregledavanju, kolačići i podaci o web stranicama će uvijek biti izbrisani kad se zatvori { -brand-short-name }.
+sitedata-delete-on-close-private-browsing = U modusu trajnog privatnog pregledavanja će se kolačići i podaci o web stranicama uvijek izbrisati kada se zatvori { -brand-short-name }.
 sitedata-delete-on-close-private-browsing2 = Na temelju tvojih postavki povijesti, { -brand-short-name } briše kolačiće i podatke web stranica kada zatvoriš preglednik.
 sitedata-allow-cookies-option =
     .label = Prihvati kolačiće i podatke web stranica
@@ -1073,16 +1073,16 @@ sitedata-cookies-exceptions =
 
 ## Privacy Section - Cookie Banner Handling
 
-cookie-banner-handling-header = Smanjivanje pojavljivanja dijaloga kolačića
-cookie-banner-handling-description = { -brand-short-name } pokušava automatski odbiti zahtjeve za kolačićima na podržanim stranicama.
+cookie-banner-handling-header = Smanjivanje broja dijaloga kolačića
+cookie-banner-handling-description = { -brand-short-name } pokušava automatski odbiti dijaloge kolačića na podržanim stranicama.
 
 ## Privacy Section - Cookie Banner Blocking
 
-cookie-banner-blocker-header = Blokiranje pojavljivanja dijaloga kolačića
-cookie-banner-blocker-description = Kada web stranica pita može li koristiti kolačiće u privatnom načinu pregledavanja, { -brand-short-name } automatski odbija umjesto vas. Samo na podržanim stranicama.
-cookie-banner-learn-more = Saznajte više
+cookie-banner-blocker-header = Blokiranje dijaloga kolačića
+cookie-banner-blocker-description = Kada web stranica pita je li smije koristiti kolačiće u modusu privatnog pregledavanja, { -brand-short-name } automatski odbija umjesto tebe. Samo na podržanim stranicama.
+cookie-banner-learn-more = Saznaj više
 forms-handle-cookie-banners =
-    .label = Smanjite pojavljivanje dijaloga kolačića
+    .label = Smanji broj dijaloga kolačića
 cookie-banner-blocker-checkbox-label =
     .label = Automatski odbij dijaloge kolačića
 
@@ -1362,20 +1362,20 @@ space-alert-under-5gb-message2 = <strong>{ -brand-short-name }u ponestaje diskov
 
 ## Privacy Section - HTTPS-Only
 
-httpsonly-header = Način rada "Samo HTTPS"
-httpsonly-description = HTTPS pruža sigurnu, šifriranu vezu između preglednika { -brand-short-name } i web-stranica koje posjećuješ. Većina web-stranica podržava HTTPS, a ako je aktiviran način rada "Samo HTTPS", tada će { -brand-short-name } nadograditi sve veze na HTTPS.
+httpsonly-header = „Samo HTTPS” modus
+httpsonly-description = HTTPS pruža sigurnu, šifriranu vezu između preglednika { -brand-short-name } i web stranica koje posjećuješ. Većina web stranica podržava HTTPS, a ako je aktiviran "Samo HTTPS" modus, tada će { -brand-short-name } nadograditi sve veze na HTTPS.
 httpsonly-description2 = { -brand-short-name } stvara sigurne i šifrirane veze sa stranicama koje posjećujete. { -brand-short-name } će vas upozoriti ukoliko veza nije sigurna kada je uključen Samo HTTPS.
 httpsonly-learn-more = Saznaj više
 httpsonly-radio-enabled =
-    .label = Aktiviraj način rada "Samo HTTPS" u svim prozorima
+    .label = Aktiviraj „Samo HTTPS” modus u svim prozorima
 httpsonly-radio-enabled2 =
     .label = Koristi samo HTTPS u svim prozorima
 httpsonly-radio-enabled-pbm =
-    .label = Aktiviraj način rada "Samo HTTPS" samo u privatnim prozorima
+    .label = Aktiviraj „Samo HTTPS” modus samo u privatnim prozorima
 httpsonly-radio-enabled-pbm2 =
     .label = Koristi samo HTTPS u privatnim prozorima
 httpsonly-radio-disabled =
-    .label = Nemoj aktivirati način rada "Samo HTTPS"
+    .label = Nemoj aktivirati „Samo HTTPS” modus
 httpsonly-radio-disabled2 =
     .label = Prvo pokušaj s HTTPS, ali dopusti veze koje nisu sigurne
 

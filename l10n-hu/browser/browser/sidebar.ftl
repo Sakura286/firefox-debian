@@ -19,6 +19,12 @@ sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
 sidebar-history-delete =
     .title = Törlés az előzményekből
+sidebar-history-sort-by-date =
+    .label = Rendezés dátum szerint
+sidebar-history-sort-by-site =
+    .label = Rendezés webhely szerint
+sidebar-history-clear =
+    .label = Előzmények törlése
 
 ## Labels for sidebar search
 
@@ -59,6 +65,23 @@ sidebar-context-menu-remove-extension =
     .label = Kiegészítő eltávolítása
 sidebar-context-menu-report-extension =
     .label = Kiegészítő jelentése
+sidebar-context-menu-open-in-window =
+    .label = Megnyitás új ablakban
+sidebar-context-menu-open-in-private-window =
+    .label = Megnyitás új privát ablakban
+sidebar-context-menu-bookmark-tab =
+    .label = Lap könyvjelzőzése…
+sidebar-context-menu-copy-link =
+    .label = Hivatkozás másolása
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab =
+    .label = Lap bezárása itt: { $deviceName }
+
+## Labels for sidebar history context menu items
+
+sidebar-history-context-menu-delete-page =
+    .label = Törlés az előzményekből
 
 ## Labels for sidebar menu items.
 
@@ -81,3 +104,12 @@ sidebar-menu-history-header =
     .heading = Előzmények
 sidebar-menu-syncedtabs-header =
     .heading = Lapok más eszközökről
+
+## Context for closing synced tabs when hovering over the items
+
+# Context for hovering over the close tab button that will
+# send a push to the device to close said tab
+# Variables:
+#   $deviceName (String) - the name of the device the user is closing a tab for
+synced-tabs-context-close-tab-title =
+    .title = Lap bezárása itt: { $deviceName }

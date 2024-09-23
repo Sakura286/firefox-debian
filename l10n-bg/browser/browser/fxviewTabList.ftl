@@ -14,6 +14,10 @@ fxviewtabrow-time = { DATETIME($time, timeStyle: "short") }
 #   $targetURI (string) - URL of tab that will be opened in the new tab
 fxviewtabrow-tabs-list-tab =
     .title = Отваряне на { $targetURI } в нов раздел
+# Variables:
+#   $tabTitle (string) - Title of tab being closed
+fxviewtabrow-close-tab-button =
+    .title = Затваряне на { $tabTitle }
 # Used instead of the localized relative time when a timestamp is within a minute or so of now
 fxviewtabrow-just-now-timestamp = Току-що
 
@@ -22,10 +26,17 @@ fxviewtabrow-just-now-timestamp = Току-що
 
 fxviewtabrow-delete = Изтриване
     .accesskey = И
+fxviewtabrow-forget-about-this-site = Забравяне за този сайт…
+    .accesskey = З
 fxviewtabrow-open-in-window = Отваряне в нов прозорец
     .accesskey = О
 fxviewtabrow-open-in-private-window = Отваряне в поверителен прозорец
     .accesskey = я
+# “Bookmark” is a verb, as in "Bookmark this page" (add to bookmarks).
+fxviewtabrow-add-bookmark = Отмятане…
+    .accesskey = О
+fxviewtabrow-save-to-pocket = Запазване във { -pocket-brand-name }
+    .accesskey = п
 fxviewtabrow-copy-link = Копиране на препратката
     .accesskey = К
 fxviewtabrow-close-tab = Затваряне на раздела

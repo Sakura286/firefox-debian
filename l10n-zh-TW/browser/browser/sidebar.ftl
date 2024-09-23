@@ -19,6 +19,12 @@ sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
 sidebar-history-delete =
     .title = 從瀏覽紀錄刪除
+sidebar-history-sort-by-date =
+    .label = 依照日期排序
+sidebar-history-sort-by-site =
+    .label = 依照網站排序
+sidebar-history-clear =
+    .label = 清除瀏覽紀錄
 
 ## Labels for sidebar search
 
@@ -41,7 +47,7 @@ sidebar-position-right =
 sidebar-vertical-tabs =
     .label = 垂直分頁標籤
 sidebar-horizontal-tabs =
-    .label = 垂直分頁標籤
+    .label = 水平分頁標籤
 sidebar-customize-tabs-header =
     .label = 分頁選項
 sidebar-customize-settings-header =
@@ -59,6 +65,23 @@ sidebar-context-menu-remove-extension =
     .label = 移除擴充套件
 sidebar-context-menu-report-extension =
     .label = 檢舉擴充套件
+sidebar-context-menu-open-in-window =
+    .label = 用新視窗開啟
+sidebar-context-menu-open-in-private-window =
+    .label = 用新隱私視窗開啟
+sidebar-context-menu-bookmark-tab =
+    .label = 將分頁加入書籤…
+sidebar-context-menu-copy-link =
+    .label = 複製鏈結
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab =
+    .label = 關閉 { $deviceName } 上的分頁
+
+## Labels for sidebar history context menu items
+
+sidebar-history-context-menu-delete-page =
+    .label = 從瀏覽紀錄刪除
 
 ## Labels for sidebar menu items.
 
@@ -81,3 +104,12 @@ sidebar-menu-history-header =
     .heading = 瀏覽紀錄
 sidebar-menu-syncedtabs-header =
     .heading = 來自其他裝置的分頁
+
+## Context for closing synced tabs when hovering over the items
+
+# Context for hovering over the close tab button that will
+# send a push to the device to close said tab
+# Variables:
+#   $deviceName (String) - the name of the device the user is closing a tab for
+synced-tabs-context-close-tab-title =
+    .title = 關閉 { $deviceName } 上的分頁

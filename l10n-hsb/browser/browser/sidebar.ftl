@@ -19,6 +19,12 @@ sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
 sidebar-history-delete =
     .title = Z historije zhašeć
+sidebar-history-sort-by-date =
+    .label = Po datumje sortěrować
+sidebar-history-sort-by-site =
+    .label = Po sydle sortěrować
+sidebar-history-clear =
+    .label = Historiju zhašeć
 
 ## Labels for sidebar search
 
@@ -59,6 +65,23 @@ sidebar-context-menu-remove-extension =
     .label = Rozšěrjenje wotstronić
 sidebar-context-menu-report-extension =
     .label = Rozšěrjenje zdźělić
+sidebar-context-menu-open-in-window =
+    .label = W nowym woknje wočinić
+sidebar-context-menu-open-in-private-window =
+    .label = W nowym priwatnym woknje wočinić
+sidebar-context-menu-bookmark-tab =
+    .label = Rajtark jako zapołožku składować …
+sidebar-context-menu-copy-link =
+    .label = Wotkaz kopěrować
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab =
+    .label = Rajtark na { $deviceName } začinić
+
+## Labels for sidebar history context menu items
+
+sidebar-history-context-menu-delete-page =
+    .label = Z historije zhašeć
 
 ## Labels for sidebar menu items.
 
@@ -81,3 +104,12 @@ sidebar-menu-history-header =
     .heading = Historija
 sidebar-menu-syncedtabs-header =
     .heading = Rajtarki z druhich gratow
+
+## Context for closing synced tabs when hovering over the items
+
+# Context for hovering over the close tab button that will
+# send a push to the device to close said tab
+# Variables:
+#   $deviceName (String) - the name of the device the user is closing a tab for
+synced-tabs-context-close-tab-title =
+    .title = Rajtark na { $deviceName } začinić

@@ -1,3 +1,15 @@
+firefox (131.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2024-39, also known as:
+    CVE-2024-9392, CVE-2024-9393, CVE-2024-9394, CVE-2024-9396,
+    CVE-2024-9397, CVE-2024-9398, CVE-2024-9399, CVE-2024-9400,
+    CVE-2024-9401, CVE-2024-9402, CVE-2024-9403.
+
+  * debian/control.*: Bump nss build dependency.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 02 Oct 2024 06:19:42 +0900
+
 firefox (130.0.1-1) unstable; urgency=medium
 
   * New upstream release.

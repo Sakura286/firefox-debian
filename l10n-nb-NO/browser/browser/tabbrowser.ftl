@@ -13,6 +13,17 @@ tabbrowser-menuitem-close =
 #   $title (String): the title of the current tab.
 #   $containerName (String): the name of the current container.
 tabbrowser-container-tab-title = { $title } - { $containerName }
+# This text serves as an on-screen tooltip as well as an accessible name for
+# the "X" button that is shown on the active tab or, when multiple tabs are
+# selected, to all their "X" buttons.
+# Variables:
+#   $tabCount (Number): The number of tabs that will be closed.
+tabbrowser-close-tabs-button =
+    .tooltiptext =
+        { $tabCount ->
+            [one] Lukk fane
+           *[other] Lukk { $tabCount } faner
+        }
 # Variables:
 #   $tabCount (Number): The number of tabs that will be closed.
 tabbrowser-close-tabs-tooltip =
@@ -115,6 +126,11 @@ tabbrowser-confirm-caretbrowsing-checkbox = Ikke vis denne dialogen igjen.
 
 tabbrowser-confirm-close-duplicate-tabs-title = Varsel
 tabbrowser-confirm-close-duplicate-tabs-text = Vi holder den siste aktive fanen åpen
+tabbrowser-confirm-close-all-duplicate-tabs-title = Vil du lukke dupliserte faner?
+tabbrowser-confirm-close-all-duplicate-tabs-text =
+    Vi lukker dupliserte faner i dette vinduet. Den siste aktive
+    fanen forblir åpen.
+tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Lukk faner
 
 ##
 

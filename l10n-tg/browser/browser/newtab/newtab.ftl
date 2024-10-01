@@ -152,7 +152,7 @@ newtab-menu-open-file = Кушодани файл
 newtab-label-visited = Дидашуда
 newtab-label-bookmarked = Дар хатбаракҳо
 newtab-label-removed-bookmark = Хатбарак тоза карда шуд
-newtab-label-recommended = Маъмул
+newtab-label-recommended = Тамоюл
 newtab-label-saved = Ба { -pocket-brand-name } нигоҳ дошта шуд
 newtab-label-download = Боргиришуда
 # This string is used in the story cards to indicate sponsored content
@@ -234,6 +234,13 @@ newtab-pocket-saved = Нигоҳ дошта шуд
 
 ## Thumbs up and down buttons that shows over a newtab stories card thumbnail on hover.
 
+# Clicking the thumbs up button for this story will result in more stories like this one being recommended
+newtab-pocket-thumbs-up-tooltip =
+    .title = Бештар ба ин монанд
+# Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
+newtab-pocket-thumbs-down-tooltip =
+    .title = Ман ҳавасманд нестам
+newtab-toast-thumbs-up-or-down = Ташаккур. Фикру мулоҳизаҳои шумо ба мо барои беҳтар кардани навори хабарҳои шумо ёрӣ медиҳанд.
 newtab-toast-dismiss-button =
     .title = Нодида гузарондан
     .aria-label = Нодида гузарондан
@@ -331,6 +338,8 @@ newtab-wallpaper-abstract-blue-purple = Шаклҳои кабуд ва нори�
 ## Photographs
 
 newtab-wallpaper-category-title-photographs = Суратҳо
+newtab-wallpaper-beach-at-sunrise = Соҳил дар тулӯи офтоб
+newtab-wallpaper-beach-at-sunset = Соҳил дар ғуруби офтоб
 newtab-wallpaper-white-mountains = Кӯҳҳои сафед
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
@@ -374,3 +383,27 @@ newtab-weather-menu-hide-weather = Нинҳон кардани обу ҳаво �
 newtab-weather-menu-learn-more = Маълумоти бештар
 # This message is shown if user is working offline
 newtab-weather-error-not-available = Айни ҳол маълумот дар бораи обу ҳаво дастнорас аст.
+
+## Topic Labels
+
+newtab-topic-label-business = Тиҷорат
+newtab-topic-label-career = Пешравӣ
+newtab-topic-label-education = Илму маърифат
+newtab-topic-label-arts = Вақтхушӣ
+newtab-topic-label-food = Ғизо
+newtab-topic-label-health = Тандурустӣ
+newtab-topic-label-hobbies = Бозиҳо
+# ”Money” = “Personal Finance”, refers to articles and stories that help readers better manage
+# and understand their personal finances – from saving money to buying a home. See the
+# “Curated by our editors“ section at the top of https://getpocket.com/explore/personal-finance for more context
+newtab-topic-label-finance = Молия
+newtab-topic-label-society-parenting = Тарбия
+newtab-topic-label-government = Сиёсат
+newtab-topic-label-education-science = Илм
+# ”Life Hacks” = “Self Improvement”, refers to articles and stories aimed at helping readers improve various
+# aspects of their lives – from mental health to  productivity. See the “Curated by our editors“ section
+# at the top of https://getpocket.com/explore/self-improvement for more context.
+newtab-topic-label-society = Таҷрибаи ҳаёт
+newtab-topic-label-sports = Варзишҳо
+newtab-topic-label-tech = Технологияҳо
+newtab-topic-label-travel = Сайёҳӣ

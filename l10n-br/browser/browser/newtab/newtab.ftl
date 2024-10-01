@@ -291,6 +291,7 @@ newtab-wallpaper-dark-mountain = Menezioù
 newtab-wallpaper-blue = Glas
 newtab-wallpaper-light-blue = Glas sklaer
 newtab-wallpaper-light-purple = Limestra sklaer
+newtab-wallpaper-light-green = Gwer sklaer
 newtab-wallpaper-green = Gwer
 newtab-wallpaper-yellow = Melen
 newtab-wallpaper-orange = Orañjez
@@ -300,9 +301,14 @@ newtab-wallpaper-red = Ruz
 newtab-wallpaper-dark-blue = Glas teñval
 newtab-wallpaper-dark-purple = Limestra teñval
 newtab-wallpaper-dark-green = Gwer teñval
+newtab-wallpaper-brown = Gell
 
 ## Abstract
 
+newtab-wallpaper-category-title-abstract = Difetis
+newtab-wallpaper-abstract-green = Furmoù gwer
+newtab-wallpaper-abstract-blue = Furmoù glas
+newtab-wallpaper-abstract-purple = Furmoù limestra
 newtab-wallpaper-abstract-orange = Furmoù orañjez
 newtab-wallpaper-abstract-blue-purple = Furmoù limestra hag orañjez
 
@@ -320,6 +326,10 @@ newtab-wallpaper-white-mountains = Menezioù gwenn
 #   $webpage_string (String) - The name of the webpage where the photo is located.
 newtab-wallpaper-attribution = Foto gant <a data-l10n-name="name-link">{ $author_string }</a> war <a data-l10n-name="webpage-link">{ $webpage_string }</a>
 newtab-wallpaper-feature-highlight-button = Komprenet am eus
+# Tooltip for dismiss button
+feature-highlight-dismiss-button =
+    .title = Argas
+    .aria-label = Serriñ an diflugell
 feature-highlight-wallpaper =
     .title = { -newtab-wallpaper-feature-highlight-header }
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
@@ -339,3 +349,25 @@ newtab-weather-menu-temperature-units = Unanenn wrezverk
 newtab-weather-menu-temperature-option-fahrenheit = Fahrenheit
 newtab-weather-menu-temperature-option-celsius = Celsius
 newtab-weather-menu-learn-more = Gouzout hiroc’h
+
+## Topic Labels
+
+newtab-topic-label-education = Deskadurezh
+newtab-topic-label-arts = Dudi
+newtab-topic-label-food = Boued
+newtab-topic-label-health = Yec’hed
+newtab-topic-label-hobbies = C’hoarioù video
+# ”Money” = “Personal Finance”, refers to articles and stories that help readers better manage
+# and understand their personal finances – from saving money to buying a home. See the
+# “Curated by our editors“ section at the top of https://getpocket.com/explore/personal-finance for more context
+newtab-topic-label-finance = Arc’hant
+newtab-topic-label-government = Politikerezh
+newtab-topic-label-education-science = Skiantoù
+newtab-topic-label-sports = Sportoù
+newtab-topic-label-tech = Teknologiezh
+newtab-topic-label-travel = Beajiñ
+
+## Topic Selection Modal
+
+newtab-topic-selection-save-button = Enrollañ
+newtab-topic-selection-cancel-button = Nullañ

@@ -201,6 +201,8 @@ newtab-section-header-recent-activity = Ativitât resinte
 #   $provider (string) - Name of the corresponding content provider.
 newtab-section-header-pocket = Conseât di { $provider }
 newtab-section-header-stories = Storiis che a fasin pensâ
+# "picks" refers to recommended articles
+newtab-section-header-todays-picks = Lis sieltis di vuê par te
 
 ## Empty Section States: These show when there are no more items in a section. Ex. When there are no more Pocket story recommendations, in the space where there would have been stories, this is shown instead.
 
@@ -390,3 +392,43 @@ newtab-weather-menu-hide-weather = Plate il meteo ae Gnove schede
 newtab-weather-menu-learn-more = Plui informazions
 # This message is shown if user is working offline
 newtab-weather-error-not-available = I dâts sul meteo in chest moment no son disponibii.
+
+## Topic Labels
+
+newtab-topic-label-business = Economie
+newtab-topic-label-career = Cariere
+newtab-topic-label-education = Educazion
+newtab-topic-label-arts = Intratigniment
+newtab-topic-label-food = Mangjative
+newtab-topic-label-health = Salût
+newtab-topic-label-hobbies = Zûcs
+# ”Money” = “Personal Finance”, refers to articles and stories that help readers better manage
+# and understand their personal finances – from saving money to buying a home. See the
+# “Curated by our editors“ section at the top of https://getpocket.com/explore/personal-finance for more context
+newtab-topic-label-finance = Financis personâls
+newtab-topic-label-society-parenting = Educazion dai fîs
+newtab-topic-label-government = Politiche
+newtab-topic-label-education-science = Sience
+# ”Life Hacks” = “Self Improvement”, refers to articles and stories aimed at helping readers improve various
+# aspects of their lives – from mental health to  productivity. See the “Curated by our editors“ section
+# at the top of https://getpocket.com/explore/self-improvement for more context.
+newtab-topic-label-society = Mioraments personâi
+newtab-topic-label-sports = Sports
+newtab-topic-label-tech = Tecnologjie
+newtab-topic-label-travel = Viaçs
+newtab-topic-label-home = Cjase e zardin
+
+## Topic Selection Modal
+
+# “fine-tune” refers to the process of making small adjustments to something to get
+# the best or desired experience or performance.
+newtab-topic-selection-title = Selezione i argoments par regolâ il to feed
+# “tailored” refers to process of (a tailor) making (clothes) to fit individual customers.
+# In other words, “Our expert curators prioritize stories to fit your selected interests”
+newtab-topic-selection-subtitle = Sielç doi o plui argoments. I nestris esperts curadôrs a daran prioritât aes storiis plui adatis ai tiei interès. Tu puedis inzornâ lis tôs preferencis cuant che tu vûs.
+newtab-topic-selection-save-button = Salve
+newtab-topic-selection-cancel-button = Anule
+newtab-topic-selection-button-maybe-later = Magari plui indevant
+newtab-topic-selection-privacy-link = Scuvierç cemût che o gjestìn e o protezìn i dâts
+newtab-topic-selection-button-update-interests = Inzorne i tiei interès
+newtab-topic-selection-button-pick-interests = Sielç i tiei interès

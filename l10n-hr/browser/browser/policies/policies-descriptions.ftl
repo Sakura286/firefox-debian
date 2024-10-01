@@ -32,7 +32,7 @@ policy-DisabledCiphers = Deaktiviraj šifratore.
 policy-DefaultDownloadDirectory = Postavi standardnu mapu za preuzimanje.
 policy-DisableAppUpdate = Spriječi aktualiziranje preglednika.
 policy-DisableBuiltinPDFViewer = Onemogući PDF.js, ugrađeni preglednik PDF datoteka u { -brand-short-name }u.
-policy-DisableDefaultBrowserAgent = Spriječi zadanog agenta preglednika da poduzima bilo kakve radnje. Primjenjivo samo na Windowsu; druge platforme nemaju agenta.
+policy-DisableDefaultBrowserAgent = Spriječi standardnog agenta preglednika da poduzima bilo kakve radnje. Primjenjivo samo na Windowsu; druge platforme nemaju agenta.
 policy-DisableDeveloperTools = Blokiraj pristup programerskim alatima.
 policy-DisableFeedbackCommands = Onemogući naredbe za slanje povratnih informacija u izborniku pomoći (Pošalji povratne informacije i Prijavi obmanjujuću stranicu).
 policy-DisableFirefoxAccounts = Onemogući usluge koje se temelje na { -fxaccount-brand-name }u, uključujući sinkronizaciju.
@@ -49,7 +49,7 @@ policy-DisablePocket2 = Deaktiviraj funkcije za spremanje web stranica u { -pock
 policy-DisablePrivateBrowsing = Onemogući privatno pregledavanje.
 policy-DisableProfileImport = Onemogućite naredbu izbornika za uvoz podatka iz drugog preglednika.
 policy-DisableProfileRefresh = Onemogućite tipku za osvježavanje { -brand-short-name } na about:support stranici.
-policy-DisableSafeMode = Deaktiviraj funkciju za ponovno pokretanje u sigurnom načinu rada. Napomena: Shift tipka za ulazak u sigurni način može se deaktivirati samo na Windows sustavu koristeći Grupne politike.
+policy-DisableSafeMode = Deaktiviraj funkciju za ponovno pokretanje u sigurnom modusu. Napomena: Tipka Shift za ulazak u sigurni modus može se deaktivirati samo na Windows sustavu koristeći grupna pravila.
 policy-DisableSecurityBypass = Spriječite korisnika da zaobiđe određena sigurnosna upozorenja.
 policy-DisableSetAsDesktopBackground = Onemogućite naredbu izbornika Postavi kao pozadinu radne površine.
 policy-DisableSystemAddonUpdate = Spriječi instaliranje i aktualiziranje sustavskih dodataka u pregledniku.
@@ -70,7 +70,8 @@ policy-Extensions = Instaliraj, ukloni ili zaključaj dodatke. Opcije instalacij
 policy-ExtensionSettings = Upravljaj svim aspektima instalacije dodataka.
 policy-ExtensionUpdate = Aktiviraj ili deaktiviraj automatska aktualiziranja dodataka.
 policy-FirefoxHome2 = Konfiguriraj „{ -firefox-home-brand-name }”.
-policy-Handlers = Postavite zadane rukovatelje aplikacijama.
+policy-FirefoxSuggest = Konfiguriraj „{ -firefox-suggest-brand-name }”.
+policy-Handlers = Postavi standardne rukovatelje aplikacijama.
 policy-HardwareAcceleration = Ukoliko je netočno, isključuje hardversko ubrzanje.
 # “lock” means that the user won’t be able to change this setting
 policy-Homepage = Postavi i opcionalno zaključaj početnu stranicu.
@@ -79,7 +80,7 @@ policy-LegacyProfiles = Deaktiviraj funkciju koja nameće zaseban profil za svak
 
 ## Do not translate "SameSite", it's the name of a cookie attribute.
 
-policy-LegacySameSiteCookieBehaviorEnabled = Aktiviraj zadanu staru postavku ponašanja SameSite kolačića.
+policy-LegacySameSiteCookieBehaviorEnabled = Aktiviraj standardnu staru postavku ponašanja SameSite kolačića.
 policy-LegacySameSiteCookieBehaviorEnabledForDomainList = Vrati se na staro ponašanje SameSitea za kolačiće na određenim stranicama.
 
 ##
@@ -100,7 +101,7 @@ policy-PasswordManagerExceptions = Spriječi { -brand-short-name } da sprema loz
 # PDF.js and PDF should not be translated
 policy-PDFjs = Deaktiviraj ili konfiguriraj PDF.js, ugrađeni čitač PDF-a u { -brand-short-name }u.
 policy-Permissions2 = Podesi dozvole za kameru, mikrofon, mjesto, obavijesti i automatsku reprodukciju.
-policy-PictureInPicture = Aktiviraj ili deaktiviraj sliku u slici.
+policy-PictureInPicture = Aktiviraj ili deaktiviraj funkciju „Slika-u-slici”.
 policy-PopupBlocking = Dozvoli određenim web stranicama prikazivanje skočnih prozora.
 policy-Preferences = Postavi i zaključaj vrijednosti za podskup postavki.
 policy-PromptForDownloadLocation = Pitaj gdje spremati datoteke prilikom preuzimanja.

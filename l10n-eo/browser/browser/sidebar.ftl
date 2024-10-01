@@ -19,6 +19,12 @@ sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
 sidebar-history-delete =
     .title = Forigi el la historio
+sidebar-history-sort-by-date =
+    .label = Ordigi laŭ dato
+sidebar-history-sort-by-site =
+    .label = Ordigi laŭ retejo
+sidebar-history-clear =
+    .label = Viŝi historion
 
 ## Labels for sidebar search
 
@@ -59,6 +65,23 @@ sidebar-context-menu-remove-extension =
     .label = Forigi etendaĵon
 sidebar-context-menu-report-extension =
     .label = Denunci etendaĵon
+sidebar-context-menu-open-in-window =
+    .label = Malfermi en nova fenestro
+sidebar-context-menu-open-in-private-window =
+    .label = Malfermi en nova privata fenestro
+sidebar-context-menu-bookmark-tab =
+    .label = Aldoni langeton al legosignoj…
+sidebar-context-menu-copy-link =
+    .label = Kopii ligilon
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab =
+    .label = Fermi langeton en { $deviceName }
+
+## Labels for sidebar history context menu items
+
+sidebar-history-context-menu-delete-page =
+    .label = Forigi el la historio
 
 ## Labels for sidebar menu items.
 
@@ -81,3 +104,12 @@ sidebar-menu-history-header =
     .heading = Historio
 sidebar-menu-syncedtabs-header =
     .heading = Langetoj el aliaj aparatoj
+
+## Context for closing synced tabs when hovering over the items
+
+# Context for hovering over the close tab button that will
+# send a push to the device to close said tab
+# Variables:
+#   $deviceName (String) - the name of the device the user is closing a tab for
+synced-tabs-context-close-tab-title =
+    .title = Fermi langeton en { $deviceName }

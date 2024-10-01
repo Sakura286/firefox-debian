@@ -55,8 +55,10 @@ genai-settings-chat-title =
 # Updated sidebar settings
 sidebar-title =
     .label = Bóčnica
+sidebar-description = Mějće lochki přistup k swojej historiji, rajtarkam z druhich gratow, rozšěrjenjam za bóčnicu a wjace při přehladowanju. <a data-l10n-name="connect">Měnjenja dźělić</a>
 vertical-tabs-title =
     .label = Wertikalne rajtarki
+vertical-tabs-description = Přesuńće swoje rajtarki wot hornjeje kromy wobhladowaka nabok. Wužaduje sej, zo tež bóčnicu wupruwujeće. <a data-l10n-name="connect">Měnjenja dźělić</a>
 experimental-features-group-browsing =
     .label = Přehladowanje
 experimental-features-group-developer-tools =

@@ -19,6 +19,12 @@ sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
 sidebar-history-delete =
     .title = Emboguete tembiasakuégui
+sidebar-history-sort-by-date =
+    .label = Arange rupive
+sidebar-history-sort-by-site =
+    .label = Tenda rupive
+sidebar-history-clear =
+    .label = Embogue tembiasakue
 
 ## Labels for sidebar search
 
@@ -59,6 +65,23 @@ sidebar-context-menu-remove-extension =
     .label = Emboguete jepysokue
 sidebar-context-menu-report-extension =
     .label = Marandu’i pukukue
+sidebar-context-menu-open-in-window =
+    .label = Eike Ovetã Pyahúpe
+sidebar-context-menu-open-in-private-window =
+    .label = Eike Ovetã Ñemigua Pyahúpe
+sidebar-context-menu-bookmark-tab =
+    .label = Embojuaju kuatiarogue techaukaháre…
+sidebar-context-menu-copy-link =
+    .label = Emonguatia juajuha
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab =
+    .label = Emboty tendayke { $deviceName }-pe
+
+## Labels for sidebar history context menu items
+
+sidebar-history-context-menu-delete-page =
+    .label = Emboguete tembiasakuégui
 
 ## Labels for sidebar menu items.
 
@@ -81,3 +104,12 @@ sidebar-menu-history-header =
     .heading = Tembiasakue
 sidebar-menu-syncedtabs-header =
     .heading = Tendaykekuéra ambue mba’e’okagua
+
+## Context for closing synced tabs when hovering over the items
+
+# Context for hovering over the close tab button that will
+# send a push to the device to close said tab
+# Variables:
+#   $deviceName (String) - the name of the device the user is closing a tab for
+synced-tabs-context-close-tab-title =
+    .title = Emboty tendayke { $deviceName }-pe

@@ -19,6 +19,12 @@ sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
 sidebar-history-delete =
     .title = Smazat z historie
+sidebar-history-sort-by-date =
+    .label = Řadit podle data
+sidebar-history-sort-by-site =
+    .label = Řadit podle serveru
+sidebar-history-clear =
+    .label = Vymazat historii
 
 ## Labels for sidebar search
 
@@ -32,8 +38,16 @@ sidebar-search-results-header =
 
 sidebar-customize-extensions-header = Rozšíření postranní lišty
 sidebar-customize-firefox-tools-header =
-    .label = Nástroje { -brand-product-name(case: "gen") }
-sidebar-customize-firefox-settings = Spravovat nastavení { -brand-short-name(case: "gen") }
+    .label =
+        { -brand-product-name.case-status ->
+            [with-cases] Nástroje { -brand-product-name(case: "gen") }
+           *[no-cases] Nástroje aplikace { -brand-product-name }
+        }
+sidebar-customize-firefox-settings =
+    { -brand-short-name.case-status ->
+        [with-cases] Spravovat nastavení { -brand-short-name(case: "gen") }
+       *[no-cases] Spravovat nastavení aplikace { -brand-short-name }
+    }
 sidebar-position-left =
     .label = Zobrazit nalevo
 sidebar-position-right =
@@ -59,6 +73,23 @@ sidebar-context-menu-remove-extension =
     .label = Odebrat rozšíření
 sidebar-context-menu-report-extension =
     .label = Nahlásit rozšíření
+sidebar-context-menu-open-in-window =
+    .label = Otevřít v novém okně
+sidebar-context-menu-open-in-private-window =
+    .label = Otevřít v novém anonymním okně
+sidebar-context-menu-bookmark-tab =
+    .label = Přidat panel do záložek…
+sidebar-context-menu-copy-link =
+    .label = Kopírovat odkaz
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab =
+    .label = Zavřít panel v { $deviceName }
+
+## Labels for sidebar history context menu items
+
+sidebar-history-context-menu-delete-page =
+    .label = Smazat z historie
 
 ## Labels for sidebar menu items.
 
@@ -76,8 +107,17 @@ sidebar-menu-customize-label =
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
-    .heading = Přizpůsobit postranní lištu
+    .heading = Přizpůsobení postranní lišty
 sidebar-menu-history-header =
     .heading = Historie
 sidebar-menu-syncedtabs-header =
     .heading = Panely z jiných zařízení
+
+## Context for closing synced tabs when hovering over the items
+
+# Context for hovering over the close tab button that will
+# send a push to the device to close said tab
+# Variables:
+#   $deviceName (String) - the name of the device the user is closing a tab for
+synced-tabs-context-close-tab-title =
+    .title = Zavřít panel v { $deviceName }

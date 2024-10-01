@@ -19,6 +19,12 @@ sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
 sidebar-history-delete =
     .title = Διαγραφή από ιστορικό
+sidebar-history-sort-by-date =
+    .label = Ταξινόμηση κατά ημερομηνία
+sidebar-history-sort-by-site =
+    .label = Ταξινόμηση κατά ιστότοπο
+sidebar-history-clear =
+    .label = Απαλοιφή ιστορικού
 
 ## Labels for sidebar search
 
@@ -59,6 +65,23 @@ sidebar-context-menu-remove-extension =
     .label = Αφαίρεση επέκτασης
 sidebar-context-menu-report-extension =
     .label = Αναφορά επέκτασης
+sidebar-context-menu-open-in-window =
+    .label = Άνοιγμα σε νέο παράθυρο
+sidebar-context-menu-open-in-private-window =
+    .label = Άνοιγμα σε νέο ιδιωτικό παράθυρο
+sidebar-context-menu-bookmark-tab =
+    .label = Προσθήκη σελιδοδείκτη…
+sidebar-context-menu-copy-link =
+    .label = Αντιγραφή συνδέσμου
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab =
+    .label = Κλείσιμο καρτέλας στο «{ $deviceName }»
+
+## Labels for sidebar history context menu items
+
+sidebar-history-context-menu-delete-page =
+    .label = Διαγραφή από ιστορικό
 
 ## Labels for sidebar menu items.
 
@@ -81,3 +104,12 @@ sidebar-menu-history-header =
     .heading = Ιστορικό
 sidebar-menu-syncedtabs-header =
     .heading = Καρτέλες από άλλες συσκευές
+
+## Context for closing synced tabs when hovering over the items
+
+# Context for hovering over the close tab button that will
+# send a push to the device to close said tab
+# Variables:
+#   $deviceName (String) - the name of the device the user is closing a tab for
+synced-tabs-context-close-tab-title =
+    .title = Κλείσιμο καρτέλας στο «{ $deviceName }»

@@ -5,6 +5,9 @@
 menu-view-genai-chat =
   .label = Chatbot IA
 
+menu-view-review-checker =
+  .label = Verifica recensioni
+
 ## Labels for sidebar history panel
 
 # Variables:
@@ -76,6 +79,10 @@ sidebar-context-menu-bookmark-tab =
   .label = Aggiungi scheda ai segnalibri…
 sidebar-context-menu-copy-link =
   .label = Copia link
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab =
+  .label = Chiudi scheda su { $deviceName }
 
 ## Labels for sidebar history context menu items
 
@@ -94,6 +101,8 @@ sidebar-menu-bookmarks-label =
   .label = Segnalibri
 sidebar-menu-customize-label =
   .label = Personalizza barra laterale
+sidebar-menu-review-checker-label =
+  .label = Verifica recensioni
 
 ## Headings for sidebar menu panels.
 
@@ -103,3 +112,12 @@ sidebar-menu-history-header =
   .heading = Cronologia
 sidebar-menu-syncedtabs-header =
   .heading = Schede da altri dispositivi
+
+## Context for closing synced tabs when hovering over the items
+
+# Context for hovering over the close tab button that will
+# send a push to the device to close said tab
+# Variables
+# $deviceName - the name of the device the user is closing a tab for
+synced-tabs-context-close-tab-title =
+    .title = Chiudi scheda su { $deviceName }

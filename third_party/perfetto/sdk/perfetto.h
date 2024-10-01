@@ -1192,6 +1192,7 @@ struct ContiguousMemoryRange {
 
 #include <assert.h>
 #include <stdint.h>
+#include <string.h>
 
 // gen_amalgamated expanded: #include "perfetto/public/compiler.h"
 
@@ -1332,6 +1333,18 @@ static inline int64_t PerfettoPbZigZagDecode64(uint64_t value) {
   uint64_t mask =
       PERFETTO_STATIC_CAST(uint64_t, -PERFETTO_STATIC_CAST(int64_t, value & 1));
   return PERFETTO_STATIC_CAST(int64_t, ((value >> 1) ^ mask));
+}
+
+static inline uint64_t PerfettoPbDoubleToFixed64(double value) {
+  uint64_t val;
+  memcpy(&val, &value, sizeof val);
+  return val;
+}
+
+static inline uint32_t PerfettoPbFloatToFixed32(float value) {
+  uint32_t val;
+  memcpy(&val, &value, sizeof val);
+  return val;
 }
 
 #endif  // INCLUDE_PERFETTO_PUBLIC_PB_UTILS_H_
@@ -2202,6 +2215,7 @@ class PERFETTO_EXPORT_COMPONENT DataSourceConfig : public ::protozero::CppMessag
     kProtologConfigFieldNumber = 126,
     kAndroidInputEventConfigFieldNumber = 128,
     kPixelModemConfigFieldNumber = 129,
+    kWindowmanagerConfigFieldNumber = 130,
     kLegacyConfigFieldNumber = 1000,
     kForTestingFieldNumber = 1001,
   };
@@ -2342,6 +2356,9 @@ class PERFETTO_EXPORT_COMPONENT DataSourceConfig : public ::protozero::CppMessag
   const std::string& pixel_modem_config_raw() const { return pixel_modem_config_; }
   void set_pixel_modem_config_raw(const std::string& raw) { pixel_modem_config_ = raw; _has_field_.set(129); }
 
+  const std::string& windowmanager_config_raw() const { return windowmanager_config_; }
+  void set_windowmanager_config_raw(const std::string& raw) { windowmanager_config_ = raw; _has_field_.set(130); }
+
   bool has_legacy_config() const { return _has_field_[1000]; }
   const std::string& legacy_config() const { return legacy_config_; }
   void set_legacy_config(const std::string& value) { legacy_config_ = value; _has_field_.set(1000); }
@@ -2388,6 +2405,7 @@ class PERFETTO_EXPORT_COMPONENT DataSourceConfig : public ::protozero::CppMessag
   std::string protolog_config_;  // [lazy=true]
   std::string android_input_event_config_;  // [lazy=true]
   std::string pixel_modem_config_;  // [lazy=true]
+  std::string windowmanager_config_;  // [lazy=true]
   std::string legacy_config_{};
   ::protozero::CopyablePtr<TestConfig> for_testing_;
 
@@ -3256,6 +3274,10 @@ struct DataSourceState {
   // The flag is checked by the tracing muxer to avoid calling OnStop for the
   // second time.
   bool async_stop_in_progress = false;
+
+  // Whether this data source instance should call NotifyDataSourceStopped()
+  // when it's stopped.
+  bool will_notify_on_stop = false;
 
   // This lock is not held to implement Trace() and it's used only if the trace
   // code wants to access its own data source state.
@@ -24051,6 +24073,11 @@ enum MeminfoCounters : int {
   MEMINFO_VMALLOC_CHUNK = 31,
   MEMINFO_CMA_TOTAL = 32,
   MEMINFO_CMA_FREE = 33,
+  MEMINFO_GPU = 34,
+  MEMINFO_ZRAM = 35,
+  MEMINFO_MISC = 36,
+  MEMINFO_ION_HEAP = 37,
+  MEMINFO_ION_HEAP_POOL = 38,
 };
 enum VmstatCounters : int {
   VMSTAT_UNSPECIFIED = 0,
@@ -29579,10 +29606,15 @@ enum MeminfoCounters : int32_t {
   MEMINFO_VMALLOC_CHUNK = 31,
   MEMINFO_CMA_TOTAL = 32,
   MEMINFO_CMA_FREE = 33,
+  MEMINFO_GPU = 34,
+  MEMINFO_ZRAM = 35,
+  MEMINFO_MISC = 36,
+  MEMINFO_ION_HEAP = 37,
+  MEMINFO_ION_HEAP_POOL = 38,
 };
 
 constexpr MeminfoCounters MeminfoCounters_MIN = MeminfoCounters::MEMINFO_UNSPECIFIED;
-constexpr MeminfoCounters MeminfoCounters_MAX = MeminfoCounters::MEMINFO_CMA_FREE;
+constexpr MeminfoCounters MeminfoCounters_MAX = MeminfoCounters::MEMINFO_ION_HEAP_POOL;
 
 
 PERFETTO_PROTOZERO_CONSTEXPR14_OR_INLINE
@@ -29689,6 +29721,21 @@ const char* MeminfoCounters_Name(::perfetto::protos::pbzero::MeminfoCounters val
 
   case ::perfetto::protos::pbzero::MeminfoCounters::MEMINFO_CMA_FREE:
     return "MEMINFO_CMA_FREE";
+
+  case ::perfetto::protos::pbzero::MeminfoCounters::MEMINFO_GPU:
+    return "MEMINFO_GPU";
+
+  case ::perfetto::protos::pbzero::MeminfoCounters::MEMINFO_ZRAM:
+    return "MEMINFO_ZRAM";
+
+  case ::perfetto::protos::pbzero::MeminfoCounters::MEMINFO_MISC:
+    return "MEMINFO_MISC";
+
+  case ::perfetto::protos::pbzero::MeminfoCounters::MEMINFO_ION_HEAP:
+    return "MEMINFO_ION_HEAP";
+
+  case ::perfetto::protos::pbzero::MeminfoCounters::MEMINFO_ION_HEAP_POOL:
+    return "MEMINFO_ION_HEAP_POOL";
   }
   return "PBZERO_UNKNOWN_ENUM_VALUE";
 }
@@ -33438,6 +33485,7 @@ class PERFETTO_EXPORT_COMPONENT ProtoLogConfig : public ::protozero::CppMessageO
   enum FieldNumbers {
     kGroupOverridesFieldNumber = 1,
     kTracingModeFieldNumber = 2,
+    kDefaultLogFromLevelFieldNumber = 3,
   };
 
   ProtoLogConfig();
@@ -33464,15 +33512,20 @@ class PERFETTO_EXPORT_COMPONENT ProtoLogConfig : public ::protozero::CppMessageO
   ProtoLogConfig_TracingMode tracing_mode() const { return tracing_mode_; }
   void set_tracing_mode(ProtoLogConfig_TracingMode value) { tracing_mode_ = value; _has_field_.set(2); }
 
+  bool has_default_log_from_level() const { return _has_field_[3]; }
+  ProtoLogLevel default_log_from_level() const { return default_log_from_level_; }
+  void set_default_log_from_level(ProtoLogLevel value) { default_log_from_level_ = value; _has_field_.set(3); }
+
  private:
   std::vector<ProtoLogGroup> group_overrides_;
   ProtoLogConfig_TracingMode tracing_mode_{};
+  ProtoLogLevel default_log_from_level_{};
 
   // Allows to preserve unknown protobuf fields for compatibility
   // with future versions of .proto files.
   std::string unknown_fields_;
 
-  std::bitset<3> _has_field_{};
+  std::bitset<4> _has_field_{};
 };
 
 }  // namespace perfetto
@@ -33679,6 +33732,108 @@ class PERFETTO_EXPORT_COMPONENT SurfaceFlingerTransactionsConfig : public ::prot
 }  // namespace gen
 
 #endif  // PERFETTO_PROTOS_PROTOS_PERFETTO_CONFIG_ANDROID_SURFACEFLINGER_TRANSACTIONS_CONFIG_PROTO_CPP_H_
+// gen_amalgamated begin header: gen/protos/perfetto/config/android/windowmanager_config.gen.h
+// DO NOT EDIT. Autogenerated by Perfetto cppgen_plugin
+#ifndef PERFETTO_PROTOS_PROTOS_PERFETTO_CONFIG_ANDROID_WINDOWMANAGER_CONFIG_PROTO_CPP_H_
+#define PERFETTO_PROTOS_PROTOS_PERFETTO_CONFIG_ANDROID_WINDOWMANAGER_CONFIG_PROTO_CPP_H_
+
+#include <stdint.h>
+#include <bitset>
+#include <vector>
+#include <string>
+#include <type_traits>
+
+// gen_amalgamated expanded: #include "perfetto/protozero/cpp_message_obj.h"
+// gen_amalgamated expanded: #include "perfetto/protozero/copyable_ptr.h"
+// gen_amalgamated expanded: #include "perfetto/base/export.h"
+
+namespace perfetto {
+namespace protos {
+namespace gen {
+class WindowManagerConfig;
+enum WindowManagerConfig_LogFrequency : int;
+enum WindowManagerConfig_LogLevel : int;
+}  // namespace perfetto
+}  // namespace protos
+}  // namespace gen
+
+namespace protozero {
+class Message;
+}  // namespace protozero
+
+namespace perfetto {
+namespace protos {
+namespace gen {
+enum WindowManagerConfig_LogFrequency : int {
+  WindowManagerConfig_LogFrequency_LOG_FREQUENCY_UNSPECIFIED = 0,
+  WindowManagerConfig_LogFrequency_LOG_FREQUENCY_FRAME = 1,
+  WindowManagerConfig_LogFrequency_LOG_FREQUENCY_TRANSACTION = 2,
+};
+enum WindowManagerConfig_LogLevel : int {
+  WindowManagerConfig_LogLevel_LOG_LEVEL_UNSPECIFIED = 0,
+  WindowManagerConfig_LogLevel_LOG_LEVEL_VERBOSE = 1,
+  WindowManagerConfig_LogLevel_LOG_LEVEL_DEBUG = 2,
+  WindowManagerConfig_LogLevel_LOG_LEVEL_CRITICAL = 3,
+};
+
+class PERFETTO_EXPORT_COMPONENT WindowManagerConfig : public ::protozero::CppMessageObj {
+ public:
+  using LogFrequency = WindowManagerConfig_LogFrequency;
+  static constexpr auto LOG_FREQUENCY_UNSPECIFIED = WindowManagerConfig_LogFrequency_LOG_FREQUENCY_UNSPECIFIED;
+  static constexpr auto LOG_FREQUENCY_FRAME = WindowManagerConfig_LogFrequency_LOG_FREQUENCY_FRAME;
+  static constexpr auto LOG_FREQUENCY_TRANSACTION = WindowManagerConfig_LogFrequency_LOG_FREQUENCY_TRANSACTION;
+  static constexpr auto LogFrequency_MIN = WindowManagerConfig_LogFrequency_LOG_FREQUENCY_UNSPECIFIED;
+  static constexpr auto LogFrequency_MAX = WindowManagerConfig_LogFrequency_LOG_FREQUENCY_TRANSACTION;
+  using LogLevel = WindowManagerConfig_LogLevel;
+  static constexpr auto LOG_LEVEL_UNSPECIFIED = WindowManagerConfig_LogLevel_LOG_LEVEL_UNSPECIFIED;
+  static constexpr auto LOG_LEVEL_VERBOSE = WindowManagerConfig_LogLevel_LOG_LEVEL_VERBOSE;
+  static constexpr auto LOG_LEVEL_DEBUG = WindowManagerConfig_LogLevel_LOG_LEVEL_DEBUG;
+  static constexpr auto LOG_LEVEL_CRITICAL = WindowManagerConfig_LogLevel_LOG_LEVEL_CRITICAL;
+  static constexpr auto LogLevel_MIN = WindowManagerConfig_LogLevel_LOG_LEVEL_UNSPECIFIED;
+  static constexpr auto LogLevel_MAX = WindowManagerConfig_LogLevel_LOG_LEVEL_CRITICAL;
+  enum FieldNumbers {
+    kLogFrequencyFieldNumber = 1,
+    kLogLevelFieldNumber = 2,
+  };
+
+  WindowManagerConfig();
+  ~WindowManagerConfig() override;
+  WindowManagerConfig(WindowManagerConfig&&) noexcept;
+  WindowManagerConfig& operator=(WindowManagerConfig&&);
+  WindowManagerConfig(const WindowManagerConfig&);
+  WindowManagerConfig& operator=(const WindowManagerConfig&);
+  bool operator==(const WindowManagerConfig&) const;
+  bool operator!=(const WindowManagerConfig& other) const { return !(*this == other); }
+
+  bool ParseFromArray(const void*, size_t) override;
+  std::string SerializeAsString() const override;
+  std::vector<uint8_t> SerializeAsArray() const override;
+  void Serialize(::protozero::Message*) const;
+
+  bool has_log_frequency() const { return _has_field_[1]; }
+  WindowManagerConfig_LogFrequency log_frequency() const { return log_frequency_; }
+  void set_log_frequency(WindowManagerConfig_LogFrequency value) { log_frequency_ = value; _has_field_.set(1); }
+
+  bool has_log_level() const { return _has_field_[2]; }
+  WindowManagerConfig_LogLevel log_level() const { return log_level_; }
+  void set_log_level(WindowManagerConfig_LogLevel value) { log_level_ = value; _has_field_.set(2); }
+
+ private:
+  WindowManagerConfig_LogFrequency log_frequency_{};
+  WindowManagerConfig_LogLevel log_level_{};
+
+  // Allows to preserve unknown protobuf fields for compatibility
+  // with future versions of .proto files.
+  std::string unknown_fields_;
+
+  std::bitset<3> _has_field_{};
+};
+
+}  // namespace perfetto
+}  // namespace protos
+}  // namespace gen
+
+#endif  // PERFETTO_PROTOS_PROTOS_PERFETTO_CONFIG_ANDROID_WINDOWMANAGER_CONFIG_PROTO_CPP_H_
 // gen_amalgamated begin header: gen/protos/perfetto/config/ftrace/ftrace_config.gen.h
 // DO NOT EDIT. Autogenerated by Perfetto cppgen_plugin
 #ifndef PERFETTO_PROTOS_PROTOS_PERFETTO_CONFIG_FTRACE_FTRACE_CONFIG_PROTO_CPP_H_
@@ -33734,6 +33889,7 @@ class PERFETTO_EXPORT_COMPONENT FtraceConfig : public ::protozero::CppMessageObj
     kFtraceEventsFieldNumber = 1,
     kAtraceCategoriesFieldNumber = 2,
     kAtraceAppsFieldNumber = 3,
+    kAtraceCategoriesPreferSdkFieldNumber = 28,
     kBufferSizeKbFieldNumber = 10,
     kDrainPeriodMsFieldNumber = 11,
     kDrainBufferPercentFieldNumber = 26,
@@ -33788,6 +33944,13 @@ class PERFETTO_EXPORT_COMPONENT FtraceConfig : public ::protozero::CppMessageObj
   void clear_atrace_apps() { atrace_apps_.clear(); }
   void add_atrace_apps(std::string value) { atrace_apps_.emplace_back(value); }
   std::string* add_atrace_apps() { atrace_apps_.emplace_back(); return &atrace_apps_.back(); }
+
+  const std::vector<std::string>& atrace_categories_prefer_sdk() const { return atrace_categories_prefer_sdk_; }
+  std::vector<std::string>* mutable_atrace_categories_prefer_sdk() { return &atrace_categories_prefer_sdk_; }
+  int atrace_categories_prefer_sdk_size() const { return static_cast<int>(atrace_categories_prefer_sdk_.size()); }
+  void clear_atrace_categories_prefer_sdk() { atrace_categories_prefer_sdk_.clear(); }
+  void add_atrace_categories_prefer_sdk(std::string value) { atrace_categories_prefer_sdk_.emplace_back(value); }
+  std::string* add_atrace_categories_prefer_sdk() { atrace_categories_prefer_sdk_.emplace_back(); return &atrace_categories_prefer_sdk_.back(); }
 
   bool has_buffer_size_kb() const { return _has_field_[10]; }
   uint32_t buffer_size_kb() const { return buffer_size_kb_; }
@@ -33874,6 +34037,7 @@ class PERFETTO_EXPORT_COMPONENT FtraceConfig : public ::protozero::CppMessageObj
   std::vector<std::string> ftrace_events_;
   std::vector<std::string> atrace_categories_;
   std::vector<std::string> atrace_apps_;
+  std::vector<std::string> atrace_categories_prefer_sdk_;
   uint32_t buffer_size_kb_{};
   uint32_t drain_period_ms_{};
   uint32_t drain_buffer_percent_{};
@@ -33897,7 +34061,7 @@ class PERFETTO_EXPORT_COMPONENT FtraceConfig : public ::protozero::CppMessageObj
   // with future versions of .proto files.
   std::string unknown_fields_;
 
-  std::bitset<28> _has_field_{};
+  std::bitset<29> _has_field_{};
 };
 
 
@@ -36628,6 +36792,8 @@ class PERFETTO_EXPORT_COMPONENT SysStatsConfig : public ::protozero::CppMessageO
     kBuddyinfoPeriodMsFieldNumber = 9,
     kDiskstatPeriodMsFieldNumber = 10,
     kPsiPeriodMsFieldNumber = 11,
+    kThermalPeriodMsFieldNumber = 12,
+    kCpuidlePeriodMsFieldNumber = 13,
   };
 
   SysStatsConfig();
@@ -36697,6 +36863,14 @@ class PERFETTO_EXPORT_COMPONENT SysStatsConfig : public ::protozero::CppMessageO
   uint32_t psi_period_ms() const { return psi_period_ms_; }
   void set_psi_period_ms(uint32_t value) { psi_period_ms_ = value; _has_field_.set(11); }
 
+  bool has_thermal_period_ms() const { return _has_field_[12]; }
+  uint32_t thermal_period_ms() const { return thermal_period_ms_; }
+  void set_thermal_period_ms(uint32_t value) { thermal_period_ms_ = value; _has_field_.set(12); }
+
+  bool has_cpuidle_period_ms() const { return _has_field_[13]; }
+  uint32_t cpuidle_period_ms() const { return cpuidle_period_ms_; }
+  void set_cpuidle_period_ms(uint32_t value) { cpuidle_period_ms_ = value; _has_field_.set(13); }
+
  private:
   uint32_t meminfo_period_ms_{};
   std::vector<MeminfoCounters> meminfo_counters_;
@@ -36709,12 +36883,14 @@ class PERFETTO_EXPORT_COMPONENT SysStatsConfig : public ::protozero::CppMessageO
   uint32_t buddyinfo_period_ms_{};
   uint32_t diskstat_period_ms_{};
   uint32_t psi_period_ms_{};
+  uint32_t thermal_period_ms_{};
+  uint32_t cpuidle_period_ms_{};
 
   // Allows to preserve unknown protobuf fields for compatibility
   // with future versions of .proto files.
   std::string unknown_fields_;
 
-  std::bitset<12> _has_field_{};
+  std::bitset<14> _has_field_{};
 };
 
 }  // namespace perfetto
@@ -39325,7 +39501,7 @@ class ProtoLogGroup : public ::protozero::Message {
   }
 };
 
-class ProtoLogConfig_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/2, /*HAS_NONPACKED_REPEATED_FIELDS=*/true> {
+class ProtoLogConfig_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/3, /*HAS_NONPACKED_REPEATED_FIELDS=*/true> {
  public:
   ProtoLogConfig_Decoder(const uint8_t* data, size_t len) : TypedProtoDecoder(data, len) {}
   explicit ProtoLogConfig_Decoder(const std::string& raw) : TypedProtoDecoder(reinterpret_cast<const uint8_t*>(raw.data()), raw.size()) {}
@@ -39334,6 +39510,8 @@ class ProtoLogConfig_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD
   ::protozero::RepeatedFieldIterator<::protozero::ConstBytes> group_overrides() const { return GetRepeated<::protozero::ConstBytes>(1); }
   bool has_tracing_mode() const { return at<2>().valid(); }
   int32_t tracing_mode() const { return at<2>().as_int32(); }
+  bool has_default_log_from_level() const { return at<3>().valid(); }
+  int32_t default_log_from_level() const { return at<3>().as_int32(); }
 };
 
 class ProtoLogConfig : public ::protozero::Message {
@@ -39342,6 +39520,7 @@ class ProtoLogConfig : public ::protozero::Message {
   enum : int32_t {
     kGroupOverridesFieldNumber = 1,
     kTracingModeFieldNumber = 2,
+    kDefaultLogFromLevelFieldNumber = 3,
   };
   static constexpr const char* GetName() { return ".perfetto.protos.ProtoLogConfig"; }
 
@@ -39378,6 +39557,24 @@ class ProtoLogConfig : public ::protozero::Message {
   static constexpr FieldMetadata_TracingMode kTracingMode{};
   void set_tracing_mode(ProtoLogConfig_TracingMode value) {
     static constexpr uint32_t field_id = FieldMetadata_TracingMode::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kEnum>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_DefaultLogFromLevel =
+    ::protozero::proto_utils::FieldMetadata<
+      3,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kEnum,
+      ProtoLogLevel,
+      ProtoLogConfig>;
+
+  static constexpr FieldMetadata_DefaultLogFromLevel kDefaultLogFromLevel{};
+  void set_default_log_from_level(ProtoLogLevel value) {
+    static constexpr uint32_t field_id = FieldMetadata_DefaultLogFromLevel::kFieldId;
     // Call the appropriate protozero::Message::Append(field_id, ...)
     // method based on the type of the field.
     ::protozero::internal::FieldWriter<
@@ -39703,6 +39900,181 @@ class SurfaceFlingerTransactionsConfig : public ::protozero::Message {
 } // Namespace.
 } // Namespace.
 #endif  // Include guard.
+// gen_amalgamated begin header: gen/protos/perfetto/config/android/windowmanager_config.pbzero.h
+// Autogenerated by the ProtoZero compiler plugin. DO NOT EDIT.
+
+#ifndef PERFETTO_PROTOS_PROTOS_PERFETTO_CONFIG_ANDROID_WINDOWMANAGER_CONFIG_PROTO_H_
+#define PERFETTO_PROTOS_PROTOS_PERFETTO_CONFIG_ANDROID_WINDOWMANAGER_CONFIG_PROTO_H_
+
+#include <stddef.h>
+#include <stdint.h>
+
+// gen_amalgamated expanded: #include "perfetto/protozero/field_writer.h"
+// gen_amalgamated expanded: #include "perfetto/protozero/message.h"
+// gen_amalgamated expanded: #include "perfetto/protozero/packed_repeated_fields.h"
+// gen_amalgamated expanded: #include "perfetto/protozero/proto_decoder.h"
+// gen_amalgamated expanded: #include "perfetto/protozero/proto_utils.h"
+
+namespace perfetto {
+namespace protos {
+namespace pbzero {
+namespace perfetto_pbzero_enum_WindowManagerConfig {
+enum LogFrequency : int32_t;
+}  // namespace perfetto_pbzero_enum_WindowManagerConfig
+using WindowManagerConfig_LogFrequency = perfetto_pbzero_enum_WindowManagerConfig::LogFrequency;
+namespace perfetto_pbzero_enum_WindowManagerConfig {
+enum LogLevel : int32_t;
+}  // namespace perfetto_pbzero_enum_WindowManagerConfig
+using WindowManagerConfig_LogLevel = perfetto_pbzero_enum_WindowManagerConfig::LogLevel;
+} // Namespace pbzero.
+} // Namespace protos.
+} // Namespace perfetto.
+
+namespace perfetto {
+namespace protos {
+namespace pbzero {
+
+namespace perfetto_pbzero_enum_WindowManagerConfig {
+enum LogFrequency : int32_t {
+  LOG_FREQUENCY_UNSPECIFIED = 0,
+  LOG_FREQUENCY_FRAME = 1,
+  LOG_FREQUENCY_TRANSACTION = 2,
+};
+} // namespace perfetto_pbzero_enum_WindowManagerConfig
+using WindowManagerConfig_LogFrequency = perfetto_pbzero_enum_WindowManagerConfig::LogFrequency;
+
+
+constexpr WindowManagerConfig_LogFrequency WindowManagerConfig_LogFrequency_MIN = WindowManagerConfig_LogFrequency::LOG_FREQUENCY_UNSPECIFIED;
+constexpr WindowManagerConfig_LogFrequency WindowManagerConfig_LogFrequency_MAX = WindowManagerConfig_LogFrequency::LOG_FREQUENCY_TRANSACTION;
+
+
+PERFETTO_PROTOZERO_CONSTEXPR14_OR_INLINE
+const char* WindowManagerConfig_LogFrequency_Name(::perfetto::protos::pbzero::WindowManagerConfig_LogFrequency value) {
+  switch (value) {
+  case ::perfetto::protos::pbzero::WindowManagerConfig_LogFrequency::LOG_FREQUENCY_UNSPECIFIED:
+    return "LOG_FREQUENCY_UNSPECIFIED";
+
+  case ::perfetto::protos::pbzero::WindowManagerConfig_LogFrequency::LOG_FREQUENCY_FRAME:
+    return "LOG_FREQUENCY_FRAME";
+
+  case ::perfetto::protos::pbzero::WindowManagerConfig_LogFrequency::LOG_FREQUENCY_TRANSACTION:
+    return "LOG_FREQUENCY_TRANSACTION";
+  }
+  return "PBZERO_UNKNOWN_ENUM_VALUE";
+}
+
+namespace perfetto_pbzero_enum_WindowManagerConfig {
+enum LogLevel : int32_t {
+  LOG_LEVEL_UNSPECIFIED = 0,
+  LOG_LEVEL_VERBOSE = 1,
+  LOG_LEVEL_DEBUG = 2,
+  LOG_LEVEL_CRITICAL = 3,
+};
+} // namespace perfetto_pbzero_enum_WindowManagerConfig
+using WindowManagerConfig_LogLevel = perfetto_pbzero_enum_WindowManagerConfig::LogLevel;
+
+
+constexpr WindowManagerConfig_LogLevel WindowManagerConfig_LogLevel_MIN = WindowManagerConfig_LogLevel::LOG_LEVEL_UNSPECIFIED;
+constexpr WindowManagerConfig_LogLevel WindowManagerConfig_LogLevel_MAX = WindowManagerConfig_LogLevel::LOG_LEVEL_CRITICAL;
+
+
+PERFETTO_PROTOZERO_CONSTEXPR14_OR_INLINE
+const char* WindowManagerConfig_LogLevel_Name(::perfetto::protos::pbzero::WindowManagerConfig_LogLevel value) {
+  switch (value) {
+  case ::perfetto::protos::pbzero::WindowManagerConfig_LogLevel::LOG_LEVEL_UNSPECIFIED:
+    return "LOG_LEVEL_UNSPECIFIED";
+
+  case ::perfetto::protos::pbzero::WindowManagerConfig_LogLevel::LOG_LEVEL_VERBOSE:
+    return "LOG_LEVEL_VERBOSE";
+
+  case ::perfetto::protos::pbzero::WindowManagerConfig_LogLevel::LOG_LEVEL_DEBUG:
+    return "LOG_LEVEL_DEBUG";
+
+  case ::perfetto::protos::pbzero::WindowManagerConfig_LogLevel::LOG_LEVEL_CRITICAL:
+    return "LOG_LEVEL_CRITICAL";
+  }
+  return "PBZERO_UNKNOWN_ENUM_VALUE";
+}
+
+class WindowManagerConfig_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/2, /*HAS_NONPACKED_REPEATED_FIELDS=*/false> {
+ public:
+  WindowManagerConfig_Decoder(const uint8_t* data, size_t len) : TypedProtoDecoder(data, len) {}
+  explicit WindowManagerConfig_Decoder(const std::string& raw) : TypedProtoDecoder(reinterpret_cast<const uint8_t*>(raw.data()), raw.size()) {}
+  explicit WindowManagerConfig_Decoder(const ::protozero::ConstBytes& raw) : TypedProtoDecoder(raw.data, raw.size) {}
+  bool has_log_frequency() const { return at<1>().valid(); }
+  int32_t log_frequency() const { return at<1>().as_int32(); }
+  bool has_log_level() const { return at<2>().valid(); }
+  int32_t log_level() const { return at<2>().as_int32(); }
+};
+
+class WindowManagerConfig : public ::protozero::Message {
+ public:
+  using Decoder = WindowManagerConfig_Decoder;
+  enum : int32_t {
+    kLogFrequencyFieldNumber = 1,
+    kLogLevelFieldNumber = 2,
+  };
+  static constexpr const char* GetName() { return ".perfetto.protos.WindowManagerConfig"; }
+
+
+  using LogFrequency = ::perfetto::protos::pbzero::WindowManagerConfig_LogFrequency;
+  static inline const char* LogFrequency_Name(LogFrequency value) {
+    return ::perfetto::protos::pbzero::WindowManagerConfig_LogFrequency_Name(value);
+  }
+
+  using LogLevel = ::perfetto::protos::pbzero::WindowManagerConfig_LogLevel;
+  static inline const char* LogLevel_Name(LogLevel value) {
+    return ::perfetto::protos::pbzero::WindowManagerConfig_LogLevel_Name(value);
+  }
+  static inline const LogFrequency LOG_FREQUENCY_UNSPECIFIED = LogFrequency::LOG_FREQUENCY_UNSPECIFIED;
+  static inline const LogFrequency LOG_FREQUENCY_FRAME = LogFrequency::LOG_FREQUENCY_FRAME;
+  static inline const LogFrequency LOG_FREQUENCY_TRANSACTION = LogFrequency::LOG_FREQUENCY_TRANSACTION;
+  static inline const LogLevel LOG_LEVEL_UNSPECIFIED = LogLevel::LOG_LEVEL_UNSPECIFIED;
+  static inline const LogLevel LOG_LEVEL_VERBOSE = LogLevel::LOG_LEVEL_VERBOSE;
+  static inline const LogLevel LOG_LEVEL_DEBUG = LogLevel::LOG_LEVEL_DEBUG;
+  static inline const LogLevel LOG_LEVEL_CRITICAL = LogLevel::LOG_LEVEL_CRITICAL;
+
+  using FieldMetadata_LogFrequency =
+    ::protozero::proto_utils::FieldMetadata<
+      1,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kEnum,
+      WindowManagerConfig_LogFrequency,
+      WindowManagerConfig>;
+
+  static constexpr FieldMetadata_LogFrequency kLogFrequency{};
+  void set_log_frequency(WindowManagerConfig_LogFrequency value) {
+    static constexpr uint32_t field_id = FieldMetadata_LogFrequency::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kEnum>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_LogLevel =
+    ::protozero::proto_utils::FieldMetadata<
+      2,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kEnum,
+      WindowManagerConfig_LogLevel,
+      WindowManagerConfig>;
+
+  static constexpr FieldMetadata_LogLevel kLogLevel{};
+  void set_log_level(WindowManagerConfig_LogLevel value) {
+    static constexpr uint32_t field_id = FieldMetadata_LogLevel::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kEnum>
+        ::Append(*this, field_id, value);
+  }
+};
+
+} // Namespace.
+} // Namespace.
+} // Namespace.
+#endif  // Include guard.
 // gen_amalgamated begin header: gen/protos/perfetto/config/ftrace/ftrace_config.pbzero.h
 // Autogenerated by the ProtoZero compiler plugin. DO NOT EDIT.
 
@@ -39766,7 +40138,7 @@ const char* FtraceConfig_KsymsMemPolicy_Name(::perfetto::protos::pbzero::FtraceC
   return "PBZERO_UNKNOWN_ENUM_VALUE";
 }
 
-class FtraceConfig_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/27, /*HAS_NONPACKED_REPEATED_FIELDS=*/true> {
+class FtraceConfig_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/28, /*HAS_NONPACKED_REPEATED_FIELDS=*/true> {
  public:
   FtraceConfig_Decoder(const uint8_t* data, size_t len) : TypedProtoDecoder(data, len) {}
   explicit FtraceConfig_Decoder(const std::string& raw) : TypedProtoDecoder(reinterpret_cast<const uint8_t*>(raw.data()), raw.size()) {}
@@ -39777,6 +40149,8 @@ class FtraceConfig_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_I
   ::protozero::RepeatedFieldIterator<::protozero::ConstChars> atrace_categories() const { return GetRepeated<::protozero::ConstChars>(2); }
   bool has_atrace_apps() const { return at<3>().valid(); }
   ::protozero::RepeatedFieldIterator<::protozero::ConstChars> atrace_apps() const { return GetRepeated<::protozero::ConstChars>(3); }
+  bool has_atrace_categories_prefer_sdk() const { return at<28>().valid(); }
+  ::protozero::RepeatedFieldIterator<::protozero::ConstChars> atrace_categories_prefer_sdk() const { return GetRepeated<::protozero::ConstChars>(28); }
   bool has_buffer_size_kb() const { return at<10>().valid(); }
   uint32_t buffer_size_kb() const { return at<10>().as_uint32(); }
   bool has_drain_period_ms() const { return at<11>().valid(); }
@@ -39822,6 +40196,7 @@ class FtraceConfig : public ::protozero::Message {
     kFtraceEventsFieldNumber = 1,
     kAtraceCategoriesFieldNumber = 2,
     kAtraceAppsFieldNumber = 3,
+    kAtraceCategoriesPreferSdkFieldNumber = 28,
     kBufferSizeKbFieldNumber = 10,
     kDrainPeriodMsFieldNumber = 11,
     kDrainBufferPercentFieldNumber = 26,
@@ -39919,6 +40294,30 @@ class FtraceConfig : public ::protozero::Message {
   }
   void add_atrace_apps(std::string value) {
     static constexpr uint32_t field_id = FieldMetadata_AtraceApps::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kString>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_AtraceCategoriesPreferSdk =
+    ::protozero::proto_utils::FieldMetadata<
+      28,
+      ::protozero::proto_utils::RepetitionType::kRepeatedNotPacked,
+      ::protozero::proto_utils::ProtoSchemaType::kString,
+      std::string,
+      FtraceConfig>;
+
+  static constexpr FieldMetadata_AtraceCategoriesPreferSdk kAtraceCategoriesPreferSdk{};
+  void add_atrace_categories_prefer_sdk(const char* data, size_t size) {
+    AppendBytes(FieldMetadata_AtraceCategoriesPreferSdk::kFieldId, data, size);
+  }
+  void add_atrace_categories_prefer_sdk(::protozero::ConstChars chars) {
+    AppendBytes(FieldMetadata_AtraceCategoriesPreferSdk::kFieldId, chars.data, chars.size);
+  }
+  void add_atrace_categories_prefer_sdk(std::string value) {
+    static constexpr uint32_t field_id = FieldMetadata_AtraceCategoriesPreferSdk::kFieldId;
     // Call the appropriate protozero::Message::Append(field_id, ...)
     // method based on the type of the field.
     ::protozero::internal::FieldWriter<
@@ -47038,7 +47437,7 @@ const char* SysStatsConfig_StatCounters_Name(::perfetto::protos::pbzero::SysStat
   return "PBZERO_UNKNOWN_ENUM_VALUE";
 }
 
-class SysStatsConfig_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/11, /*HAS_NONPACKED_REPEATED_FIELDS=*/true> {
+class SysStatsConfig_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/13, /*HAS_NONPACKED_REPEATED_FIELDS=*/true> {
  public:
   SysStatsConfig_Decoder(const uint8_t* data, size_t len) : TypedProtoDecoder(data, len) {}
   explicit SysStatsConfig_Decoder(const std::string& raw) : TypedProtoDecoder(reinterpret_cast<const uint8_t*>(raw.data()), raw.size()) {}
@@ -47065,6 +47464,10 @@ class SysStatsConfig_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD
   uint32_t diskstat_period_ms() const { return at<10>().as_uint32(); }
   bool has_psi_period_ms() const { return at<11>().valid(); }
   uint32_t psi_period_ms() const { return at<11>().as_uint32(); }
+  bool has_thermal_period_ms() const { return at<12>().valid(); }
+  uint32_t thermal_period_ms() const { return at<12>().as_uint32(); }
+  bool has_cpuidle_period_ms() const { return at<13>().valid(); }
+  uint32_t cpuidle_period_ms() const { return at<13>().as_uint32(); }
 };
 
 class SysStatsConfig : public ::protozero::Message {
@@ -47082,6 +47485,8 @@ class SysStatsConfig : public ::protozero::Message {
     kBuddyinfoPeriodMsFieldNumber = 9,
     kDiskstatPeriodMsFieldNumber = 10,
     kPsiPeriodMsFieldNumber = 11,
+    kThermalPeriodMsFieldNumber = 12,
+    kCpuidlePeriodMsFieldNumber = 13,
   };
   static constexpr const char* GetName() { return ".perfetto.protos.SysStatsConfig"; }
 
@@ -47287,6 +47692,42 @@ class SysStatsConfig : public ::protozero::Message {
   static constexpr FieldMetadata_PsiPeriodMs kPsiPeriodMs{};
   void set_psi_period_ms(uint32_t value) {
     static constexpr uint32_t field_id = FieldMetadata_PsiPeriodMs::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_ThermalPeriodMs =
+    ::protozero::proto_utils::FieldMetadata<
+      12,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint32,
+      uint32_t,
+      SysStatsConfig>;
+
+  static constexpr FieldMetadata_ThermalPeriodMs kThermalPeriodMs{};
+  void set_thermal_period_ms(uint32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_ThermalPeriodMs::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_CpuidlePeriodMs =
+    ::protozero::proto_utils::FieldMetadata<
+      13,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint32,
+      uint32_t,
+      SysStatsConfig>;
+
+  static constexpr FieldMetadata_CpuidlePeriodMs kCpuidlePeriodMs{};
+  void set_cpuidle_period_ms(uint32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_CpuidlePeriodMs::kFieldId;
     // Call the appropriate protozero::Message::Append(field_id, ...)
     // method based on the type of the field.
     ::protozero::internal::FieldWriter<
@@ -48577,6 +49018,7 @@ class TestConfig;
 class TrackEventConfig;
 class V8Config;
 class VulkanMemoryConfig;
+class WindowManagerConfig;
 namespace perfetto_pbzero_enum_DataSourceConfig {
 enum SessionInitiator : int32_t;
 }  // namespace perfetto_pbzero_enum_DataSourceConfig
@@ -48614,7 +49056,7 @@ const char* DataSourceConfig_SessionInitiator_Name(::perfetto::protos::pbzero::D
   return "PBZERO_UNKNOWN_ENUM_VALUE";
 }
 
-class DataSourceConfig_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/129, /*HAS_NONPACKED_REPEATED_FIELDS=*/false> {
+class DataSourceConfig_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/130, /*HAS_NONPACKED_REPEATED_FIELDS=*/false> {
  public:
   DataSourceConfig_Decoder(const uint8_t* data, size_t len) : TypedProtoDecoder(data, len) {}
   explicit DataSourceConfig_Decoder(const std::string& raw) : TypedProtoDecoder(reinterpret_cast<const uint8_t*>(raw.data()), raw.size()) {}
@@ -48693,6 +49135,8 @@ class DataSourceConfig_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIE
   ::protozero::ConstBytes android_input_event_config() const { return at<128>().as_bytes(); }
   bool has_pixel_modem_config() const { return at<129>().valid(); }
   ::protozero::ConstBytes pixel_modem_config() const { return at<129>().as_bytes(); }
+  bool has_windowmanager_config() const { return at<130>().valid(); }
+  ::protozero::ConstBytes windowmanager_config() const { return at<130>().as_bytes(); }
   // field legacy_config omitted because its id is too high
   // field for_testing omitted because its id is too high
 };
@@ -48738,6 +49182,7 @@ class DataSourceConfig : public ::protozero::Message {
     kProtologConfigFieldNumber = 126,
     kAndroidInputEventConfigFieldNumber = 128,
     kPixelModemConfigFieldNumber = 129,
+    kWindowmanagerConfigFieldNumber = 130,
     kLegacyConfigFieldNumber = 1000,
     kForTestingFieldNumber = 1001,
   };
@@ -49408,6 +49853,24 @@ class DataSourceConfig : public ::protozero::Message {
 
   void set_pixel_modem_config_raw(const std::string& raw) {
     return AppendBytes(129, raw.data(), raw.size());
+  }
+
+
+  using FieldMetadata_WindowmanagerConfig =
+    ::protozero::proto_utils::FieldMetadata<
+      130,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kMessage,
+      WindowManagerConfig,
+      DataSourceConfig>;
+
+  static constexpr FieldMetadata_WindowmanagerConfig kWindowmanagerConfig{};
+  template <typename T = WindowManagerConfig> T* set_windowmanager_config() {
+    return BeginNestedMessage<T>(130);
+  }
+
+  void set_windowmanager_config_raw(const std::string& raw) {
+    return AppendBytes(130, raw.data(), raw.size());
   }
 
 
@@ -53508,7 +53971,7 @@ namespace perfetto {
 namespace protos {
 namespace pbzero {
 
-class SystemInfo_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/9, /*HAS_NONPACKED_REPEATED_FIELDS=*/false> {
+class SystemInfo_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/10, /*HAS_NONPACKED_REPEATED_FIELDS=*/false> {
  public:
   SystemInfo_Decoder(const uint8_t* data, size_t len) : TypedProtoDecoder(data, len) {}
   explicit SystemInfo_Decoder(const std::string& raw) : TypedProtoDecoder(reinterpret_cast<const uint8_t*>(raw.data()), raw.size()) {}
@@ -53519,6 +53982,8 @@ class SystemInfo_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=
   ::protozero::ConstChars android_build_fingerprint() const { return at<2>().as_string(); }
   bool has_android_soc_model() const { return at<9>().valid(); }
   ::protozero::ConstChars android_soc_model() const { return at<9>().as_string(); }
+  bool has_android_hardware_revision() const { return at<10>().valid(); }
+  ::protozero::ConstChars android_hardware_revision() const { return at<10>().as_string(); }
   bool has_tracing_service_version() const { return at<4>().valid(); }
   ::protozero::ConstChars tracing_service_version() const { return at<4>().as_string(); }
   bool has_android_sdk_version() const { return at<5>().valid(); }
@@ -53540,6 +54005,7 @@ class SystemInfo : public ::protozero::Message {
     kUtsnameFieldNumber = 1,
     kAndroidBuildFingerprintFieldNumber = 2,
     kAndroidSocModelFieldNumber = 9,
+    kAndroidHardwareRevisionFieldNumber = 10,
     kTracingServiceVersionFieldNumber = 4,
     kAndroidSdkVersionFieldNumber = 5,
     kPageSizeFieldNumber = 6,
@@ -53605,6 +54071,30 @@ class SystemInfo : public ::protozero::Message {
   }
   void set_android_soc_model(std::string value) {
     static constexpr uint32_t field_id = FieldMetadata_AndroidSocModel::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kString>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_AndroidHardwareRevision =
+    ::protozero::proto_utils::FieldMetadata<
+      10,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kString,
+      std::string,
+      SystemInfo>;
+
+  static constexpr FieldMetadata_AndroidHardwareRevision kAndroidHardwareRevision{};
+  void set_android_hardware_revision(const char* data, size_t size) {
+    AppendBytes(FieldMetadata_AndroidHardwareRevision::kFieldId, data, size);
+  }
+  void set_android_hardware_revision(::protozero::ConstChars chars) {
+    AppendBytes(FieldMetadata_AndroidHardwareRevision::kFieldId, chars.data, chars.size);
+  }
+  void set_android_hardware_revision(std::string value) {
+    static constexpr uint32_t field_id = FieldMetadata_AndroidHardwareRevision::kFieldId;
     // Call the appropriate protozero::Message::Append(field_id, ...)
     // method based on the type of the field.
     ::protozero::internal::FieldWriter<
@@ -54081,7 +54571,7 @@ namespace perfetto {
 namespace protos {
 namespace pbzero {
 
-class WinscopeExtensions_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/5, /*HAS_NONPACKED_REPEATED_FIELDS=*/false> {
+class WinscopeExtensions_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/6, /*HAS_NONPACKED_REPEATED_FIELDS=*/false> {
  public:
   WinscopeExtensions_Decoder(const uint8_t* data, size_t len) : TypedProtoDecoder(data, len) {}
   explicit WinscopeExtensions_Decoder(const std::string& raw) : TypedProtoDecoder(reinterpret_cast<const uint8_t*>(raw.data()), raw.size()) {}
@@ -54271,7 +54761,7 @@ class ProtoLogViewerConfig_Group : public ::protozero::Message {
   }
 };
 
-class ProtoLogViewerConfig_MessageData_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/4, /*HAS_NONPACKED_REPEATED_FIELDS=*/false> {
+class ProtoLogViewerConfig_MessageData_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/5, /*HAS_NONPACKED_REPEATED_FIELDS=*/false> {
  public:
   ProtoLogViewerConfig_MessageData_Decoder(const uint8_t* data, size_t len) : TypedProtoDecoder(data, len) {}
   explicit ProtoLogViewerConfig_MessageData_Decoder(const std::string& raw) : TypedProtoDecoder(reinterpret_cast<const uint8_t*>(raw.data()), raw.size()) {}
@@ -54284,6 +54774,8 @@ class ProtoLogViewerConfig_MessageData_Decoder : public ::protozero::TypedProtoD
   int32_t level() const { return at<3>().as_int32(); }
   bool has_group_id() const { return at<4>().valid(); }
   uint32_t group_id() const { return at<4>().as_uint32(); }
+  bool has_location() const { return at<5>().valid(); }
+  ::protozero::ConstChars location() const { return at<5>().as_string(); }
 };
 
 class ProtoLogViewerConfig_MessageData : public ::protozero::Message {
@@ -54294,6 +54786,7 @@ class ProtoLogViewerConfig_MessageData : public ::protozero::Message {
     kMessageFieldNumber = 2,
     kLevelFieldNumber = 3,
     kGroupIdFieldNumber = 4,
+    kLocationFieldNumber = 5,
   };
   static constexpr const char* GetName() { return ".perfetto.protos.ProtoLogViewerConfig.MessageData"; }
 
@@ -54373,6 +54866,30 @@ class ProtoLogViewerConfig_MessageData : public ::protozero::Message {
     // method based on the type of the field.
     ::protozero::internal::FieldWriter<
       ::protozero::proto_utils::ProtoSchemaType::kUint32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Location =
+    ::protozero::proto_utils::FieldMetadata<
+      5,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kString,
+      std::string,
+      ProtoLogViewerConfig_MessageData>;
+
+  static constexpr FieldMetadata_Location kLocation{};
+  void set_location(const char* data, size_t size) {
+    AppendBytes(FieldMetadata_Location::kFieldId, data, size);
+  }
+  void set_location(::protozero::ConstChars chars) {
+    AppendBytes(FieldMetadata_Location::kFieldId, chars.data, chars.size);
+  }
+  void set_location(std::string value) {
+    static constexpr uint32_t field_id = FieldMetadata_Location::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kString>
         ::Append(*this, field_id, value);
   }
 };
@@ -71679,6 +72196,7 @@ class AndroidFsDatawriteEndFtraceEvent;
 class AndroidFsDatawriteStartFtraceEvent;
 class AndroidFsFsyncEndFtraceEvent;
 class AndroidFsFsyncStartFtraceEvent;
+class BclIrqTriggerFtraceEvent;
 class BinderCommandFtraceEvent;
 class BinderLockFtraceEvent;
 class BinderLockedFtraceEvent;
@@ -71945,6 +72463,10 @@ class IrqHandlerEntryFtraceEvent;
 class IrqHandlerExitFtraceEvent;
 class KfreeFtraceEvent;
 class KfreeSkbFtraceEvent;
+class KgslAdrenoCmdbatchQueuedFtraceEvent;
+class KgslAdrenoCmdbatchRetiredFtraceEvent;
+class KgslAdrenoCmdbatchSubmittedFtraceEvent;
+class KgslAdrenoCmdbatchSyncFtraceEvent;
 class KgslGpuFrequencyFtraceEvent;
 class KmallocFtraceEvent;
 class KmallocNodeFtraceEvent;
@@ -72186,7 +72708,7 @@ namespace perfetto {
 namespace protos {
 namespace pbzero {
 
-class FtraceEvent_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/532, /*HAS_NONPACKED_REPEATED_FIELDS=*/false> {
+class FtraceEvent_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/537, /*HAS_NONPACKED_REPEATED_FIELDS=*/false> {
  public:
   FtraceEvent_Decoder(const uint8_t* data, size_t len) : TypedProtoDecoder(data, len) {}
   explicit FtraceEvent_Decoder(const std::string& raw) : TypedProtoDecoder(reinterpret_cast<const uint8_t*>(raw.data()), raw.size()) {}
@@ -73219,6 +73741,16 @@ class FtraceEvent_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID
   ::protozero::ConstBytes mali_mali_pm_mcu_power_down() const { return at<531>().as_bytes(); }
   bool has_mali_mali_pm_mcu_reset_wait() const { return at<532>().valid(); }
   ::protozero::ConstBytes mali_mali_pm_mcu_reset_wait() const { return at<532>().as_bytes(); }
+  bool has_bcl_irq_trigger() const { return at<533>().valid(); }
+  ::protozero::ConstBytes bcl_irq_trigger() const { return at<533>().as_bytes(); }
+  bool has_kgsl_adreno_cmdbatch_queued() const { return at<534>().valid(); }
+  ::protozero::ConstBytes kgsl_adreno_cmdbatch_queued() const { return at<534>().as_bytes(); }
+  bool has_kgsl_adreno_cmdbatch_submitted() const { return at<535>().valid(); }
+  ::protozero::ConstBytes kgsl_adreno_cmdbatch_submitted() const { return at<535>().as_bytes(); }
+  bool has_kgsl_adreno_cmdbatch_sync() const { return at<536>().valid(); }
+  ::protozero::ConstBytes kgsl_adreno_cmdbatch_sync() const { return at<536>().as_bytes(); }
+  bool has_kgsl_adreno_cmdbatch_retired() const { return at<537>().valid(); }
+  ::protozero::ConstBytes kgsl_adreno_cmdbatch_retired() const { return at<537>().as_bytes(); }
 };
 
 class FtraceEvent : public ::protozero::Message {
@@ -73739,6 +74271,11 @@ class FtraceEvent : public ::protozero::Message {
     kMaliMaliPMMCUPENDONRELOADFieldNumber = 530,
     kMaliMaliPMMCUPOWERDOWNFieldNumber = 531,
     kMaliMaliPMMCURESETWAITFieldNumber = 532,
+    kBclIrqTriggerFieldNumber = 533,
+    kKgslAdrenoCmdbatchQueuedFieldNumber = 534,
+    kKgslAdrenoCmdbatchSubmittedFieldNumber = 535,
+    kKgslAdrenoCmdbatchSyncFieldNumber = 536,
+    kKgslAdrenoCmdbatchRetiredFieldNumber = 537,
   };
   static constexpr const char* GetName() { return ".perfetto.protos.FtraceEvent"; }
 
@@ -80950,6 +81487,76 @@ class FtraceEvent : public ::protozero::Message {
     return BeginNestedMessage<T>(532);
   }
 
+
+  using FieldMetadata_BclIrqTrigger =
+    ::protozero::proto_utils::FieldMetadata<
+      533,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kMessage,
+      BclIrqTriggerFtraceEvent,
+      FtraceEvent>;
+
+  static constexpr FieldMetadata_BclIrqTrigger kBclIrqTrigger{};
+  template <typename T = BclIrqTriggerFtraceEvent> T* set_bcl_irq_trigger() {
+    return BeginNestedMessage<T>(533);
+  }
+
+
+  using FieldMetadata_KgslAdrenoCmdbatchQueued =
+    ::protozero::proto_utils::FieldMetadata<
+      534,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kMessage,
+      KgslAdrenoCmdbatchQueuedFtraceEvent,
+      FtraceEvent>;
+
+  static constexpr FieldMetadata_KgslAdrenoCmdbatchQueued kKgslAdrenoCmdbatchQueued{};
+  template <typename T = KgslAdrenoCmdbatchQueuedFtraceEvent> T* set_kgsl_adreno_cmdbatch_queued() {
+    return BeginNestedMessage<T>(534);
+  }
+
+
+  using FieldMetadata_KgslAdrenoCmdbatchSubmitted =
+    ::protozero::proto_utils::FieldMetadata<
+      535,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kMessage,
+      KgslAdrenoCmdbatchSubmittedFtraceEvent,
+      FtraceEvent>;
+
+  static constexpr FieldMetadata_KgslAdrenoCmdbatchSubmitted kKgslAdrenoCmdbatchSubmitted{};
+  template <typename T = KgslAdrenoCmdbatchSubmittedFtraceEvent> T* set_kgsl_adreno_cmdbatch_submitted() {
+    return BeginNestedMessage<T>(535);
+  }
+
+
+  using FieldMetadata_KgslAdrenoCmdbatchSync =
+    ::protozero::proto_utils::FieldMetadata<
+      536,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kMessage,
+      KgslAdrenoCmdbatchSyncFtraceEvent,
+      FtraceEvent>;
+
+  static constexpr FieldMetadata_KgslAdrenoCmdbatchSync kKgslAdrenoCmdbatchSync{};
+  template <typename T = KgslAdrenoCmdbatchSyncFtraceEvent> T* set_kgsl_adreno_cmdbatch_sync() {
+    return BeginNestedMessage<T>(536);
+  }
+
+
+  using FieldMetadata_KgslAdrenoCmdbatchRetired =
+    ::protozero::proto_utils::FieldMetadata<
+      537,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kMessage,
+      KgslAdrenoCmdbatchRetiredFtraceEvent,
+      FtraceEvent>;
+
+  static constexpr FieldMetadata_KgslAdrenoCmdbatchRetired kKgslAdrenoCmdbatchRetired{};
+  template <typename T = KgslAdrenoCmdbatchRetiredFtraceEvent> T* set_kgsl_adreno_cmdbatch_retired() {
+    return BeginNestedMessage<T>(537);
+  }
+
 };
 
 } // Namespace.
@@ -83147,6 +83754,235 @@ class AndroidFsDatareadEndFtraceEvent : public ::protozero::Message {
     // method based on the type of the field.
     ::protozero::internal::FieldWriter<
       ::protozero::proto_utils::ProtoSchemaType::kInt64>
+        ::Append(*this, field_id, value);
+  }
+};
+
+} // Namespace.
+} // Namespace.
+} // Namespace.
+#endif  // Include guard.
+// gen_amalgamated begin header: gen/protos/perfetto/trace/ftrace/bcl_exynos.pbzero.h
+// Autogenerated by the ProtoZero compiler plugin. DO NOT EDIT.
+
+#ifndef PERFETTO_PROTOS_PROTOS_PERFETTO_TRACE_FTRACE_BCL_EXYNOS_PROTO_H_
+#define PERFETTO_PROTOS_PROTOS_PERFETTO_TRACE_FTRACE_BCL_EXYNOS_PROTO_H_
+
+#include <stddef.h>
+#include <stdint.h>
+
+// gen_amalgamated expanded: #include "perfetto/protozero/field_writer.h"
+// gen_amalgamated expanded: #include "perfetto/protozero/message.h"
+// gen_amalgamated expanded: #include "perfetto/protozero/packed_repeated_fields.h"
+// gen_amalgamated expanded: #include "perfetto/protozero/proto_decoder.h"
+// gen_amalgamated expanded: #include "perfetto/protozero/proto_utils.h"
+
+
+namespace perfetto {
+namespace protos {
+namespace pbzero {
+
+class BclIrqTriggerFtraceEvent_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/9, /*HAS_NONPACKED_REPEATED_FIELDS=*/false> {
+ public:
+  BclIrqTriggerFtraceEvent_Decoder(const uint8_t* data, size_t len) : TypedProtoDecoder(data, len) {}
+  explicit BclIrqTriggerFtraceEvent_Decoder(const std::string& raw) : TypedProtoDecoder(reinterpret_cast<const uint8_t*>(raw.data()), raw.size()) {}
+  explicit BclIrqTriggerFtraceEvent_Decoder(const ::protozero::ConstBytes& raw) : TypedProtoDecoder(raw.data, raw.size) {}
+  bool has_id() const { return at<1>().valid(); }
+  int32_t id() const { return at<1>().as_int32(); }
+  bool has_throttle() const { return at<2>().valid(); }
+  int32_t throttle() const { return at<2>().as_int32(); }
+  bool has_cpu0_limit() const { return at<3>().valid(); }
+  int32_t cpu0_limit() const { return at<3>().as_int32(); }
+  bool has_cpu1_limit() const { return at<4>().valid(); }
+  int32_t cpu1_limit() const { return at<4>().as_int32(); }
+  bool has_cpu2_limit() const { return at<5>().valid(); }
+  int32_t cpu2_limit() const { return at<5>().as_int32(); }
+  bool has_tpu_limit() const { return at<6>().valid(); }
+  int32_t tpu_limit() const { return at<6>().as_int32(); }
+  bool has_gpu_limit() const { return at<7>().valid(); }
+  int32_t gpu_limit() const { return at<7>().as_int32(); }
+  bool has_voltage() const { return at<8>().valid(); }
+  int32_t voltage() const { return at<8>().as_int32(); }
+  bool has_capacity() const { return at<9>().valid(); }
+  int32_t capacity() const { return at<9>().as_int32(); }
+};
+
+class BclIrqTriggerFtraceEvent : public ::protozero::Message {
+ public:
+  using Decoder = BclIrqTriggerFtraceEvent_Decoder;
+  enum : int32_t {
+    kIdFieldNumber = 1,
+    kThrottleFieldNumber = 2,
+    kCpu0LimitFieldNumber = 3,
+    kCpu1LimitFieldNumber = 4,
+    kCpu2LimitFieldNumber = 5,
+    kTpuLimitFieldNumber = 6,
+    kGpuLimitFieldNumber = 7,
+    kVoltageFieldNumber = 8,
+    kCapacityFieldNumber = 9,
+  };
+  static constexpr const char* GetName() { return ".perfetto.protos.BclIrqTriggerFtraceEvent"; }
+
+
+  using FieldMetadata_Id =
+    ::protozero::proto_utils::FieldMetadata<
+      1,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kInt32,
+      int32_t,
+      BclIrqTriggerFtraceEvent>;
+
+  static constexpr FieldMetadata_Id kId{};
+  void set_id(int32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Id::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kInt32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Throttle =
+    ::protozero::proto_utils::FieldMetadata<
+      2,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kInt32,
+      int32_t,
+      BclIrqTriggerFtraceEvent>;
+
+  static constexpr FieldMetadata_Throttle kThrottle{};
+  void set_throttle(int32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Throttle::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kInt32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Cpu0Limit =
+    ::protozero::proto_utils::FieldMetadata<
+      3,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kInt32,
+      int32_t,
+      BclIrqTriggerFtraceEvent>;
+
+  static constexpr FieldMetadata_Cpu0Limit kCpu0Limit{};
+  void set_cpu0_limit(int32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Cpu0Limit::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kInt32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Cpu1Limit =
+    ::protozero::proto_utils::FieldMetadata<
+      4,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kInt32,
+      int32_t,
+      BclIrqTriggerFtraceEvent>;
+
+  static constexpr FieldMetadata_Cpu1Limit kCpu1Limit{};
+  void set_cpu1_limit(int32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Cpu1Limit::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kInt32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Cpu2Limit =
+    ::protozero::proto_utils::FieldMetadata<
+      5,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kInt32,
+      int32_t,
+      BclIrqTriggerFtraceEvent>;
+
+  static constexpr FieldMetadata_Cpu2Limit kCpu2Limit{};
+  void set_cpu2_limit(int32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Cpu2Limit::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kInt32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_TpuLimit =
+    ::protozero::proto_utils::FieldMetadata<
+      6,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kInt32,
+      int32_t,
+      BclIrqTriggerFtraceEvent>;
+
+  static constexpr FieldMetadata_TpuLimit kTpuLimit{};
+  void set_tpu_limit(int32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_TpuLimit::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kInt32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_GpuLimit =
+    ::protozero::proto_utils::FieldMetadata<
+      7,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kInt32,
+      int32_t,
+      BclIrqTriggerFtraceEvent>;
+
+  static constexpr FieldMetadata_GpuLimit kGpuLimit{};
+  void set_gpu_limit(int32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_GpuLimit::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kInt32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Voltage =
+    ::protozero::proto_utils::FieldMetadata<
+      8,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kInt32,
+      int32_t,
+      BclIrqTriggerFtraceEvent>;
+
+  static constexpr FieldMetadata_Voltage kVoltage{};
+  void set_voltage(int32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Voltage::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kInt32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Capacity =
+    ::protozero::proto_utils::FieldMetadata<
+      9,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kInt32,
+      int32_t,
+      BclIrqTriggerFtraceEvent>;
+
+  static constexpr FieldMetadata_Capacity kCapacity{};
+  void set_capacity(int32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Capacity::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kInt32>
         ::Append(*this, field_id, value);
   }
 };
@@ -113536,6 +114372,889 @@ class SoftirqEntryFtraceEvent : public ::protozero::Message {
 namespace perfetto {
 namespace protos {
 namespace pbzero {
+
+class KgslAdrenoCmdbatchRetiredFtraceEvent_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/17, /*HAS_NONPACKED_REPEATED_FIELDS=*/false> {
+ public:
+  KgslAdrenoCmdbatchRetiredFtraceEvent_Decoder(const uint8_t* data, size_t len) : TypedProtoDecoder(data, len) {}
+  explicit KgslAdrenoCmdbatchRetiredFtraceEvent_Decoder(const std::string& raw) : TypedProtoDecoder(reinterpret_cast<const uint8_t*>(raw.data()), raw.size()) {}
+  explicit KgslAdrenoCmdbatchRetiredFtraceEvent_Decoder(const ::protozero::ConstBytes& raw) : TypedProtoDecoder(raw.data, raw.size) {}
+  bool has_id() const { return at<1>().valid(); }
+  uint32_t id() const { return at<1>().as_uint32(); }
+  bool has_timestamp() const { return at<2>().valid(); }
+  uint32_t timestamp() const { return at<2>().as_uint32(); }
+  bool has_inflight() const { return at<3>().valid(); }
+  int64_t inflight() const { return at<3>().as_int64(); }
+  bool has_recovery() const { return at<4>().valid(); }
+  uint32_t recovery() const { return at<4>().as_uint32(); }
+  bool has_flags() const { return at<5>().valid(); }
+  uint32_t flags() const { return at<5>().as_uint32(); }
+  bool has_start() const { return at<6>().valid(); }
+  uint64_t start() const { return at<6>().as_uint64(); }
+  bool has_retire() const { return at<7>().valid(); }
+  uint64_t retire() const { return at<7>().as_uint64(); }
+  bool has_prio() const { return at<8>().valid(); }
+  int32_t prio() const { return at<8>().as_int32(); }
+  bool has_rb_id() const { return at<9>().valid(); }
+  int32_t rb_id() const { return at<9>().as_int32(); }
+  bool has_rptr() const { return at<10>().valid(); }
+  uint32_t rptr() const { return at<10>().as_uint32(); }
+  bool has_wptr() const { return at<11>().valid(); }
+  uint32_t wptr() const { return at<11>().as_uint32(); }
+  bool has_q_inflight() const { return at<12>().valid(); }
+  int32_t q_inflight() const { return at<12>().as_int32(); }
+  bool has_fault_recovery() const { return at<13>().valid(); }
+  uint64_t fault_recovery() const { return at<13>().as_uint64(); }
+  bool has_dispatch_queue() const { return at<14>().valid(); }
+  uint32_t dispatch_queue() const { return at<14>().as_uint32(); }
+  bool has_submitted_to_rb() const { return at<15>().valid(); }
+  uint64_t submitted_to_rb() const { return at<15>().as_uint64(); }
+  bool has_retired_on_gmu() const { return at<16>().valid(); }
+  uint64_t retired_on_gmu() const { return at<16>().as_uint64(); }
+  bool has_active() const { return at<17>().valid(); }
+  uint64_t active() const { return at<17>().as_uint64(); }
+};
+
+class KgslAdrenoCmdbatchRetiredFtraceEvent : public ::protozero::Message {
+ public:
+  using Decoder = KgslAdrenoCmdbatchRetiredFtraceEvent_Decoder;
+  enum : int32_t {
+    kIdFieldNumber = 1,
+    kTimestampFieldNumber = 2,
+    kInflightFieldNumber = 3,
+    kRecoveryFieldNumber = 4,
+    kFlagsFieldNumber = 5,
+    kStartFieldNumber = 6,
+    kRetireFieldNumber = 7,
+    kPrioFieldNumber = 8,
+    kRbIdFieldNumber = 9,
+    kRptrFieldNumber = 10,
+    kWptrFieldNumber = 11,
+    kQInflightFieldNumber = 12,
+    kFaultRecoveryFieldNumber = 13,
+    kDispatchQueueFieldNumber = 14,
+    kSubmittedToRbFieldNumber = 15,
+    kRetiredOnGmuFieldNumber = 16,
+    kActiveFieldNumber = 17,
+  };
+  static constexpr const char* GetName() { return ".perfetto.protos.KgslAdrenoCmdbatchRetiredFtraceEvent"; }
+
+
+  using FieldMetadata_Id =
+    ::protozero::proto_utils::FieldMetadata<
+      1,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint32,
+      uint32_t,
+      KgslAdrenoCmdbatchRetiredFtraceEvent>;
+
+  static constexpr FieldMetadata_Id kId{};
+  void set_id(uint32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Id::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Timestamp =
+    ::protozero::proto_utils::FieldMetadata<
+      2,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint32,
+      uint32_t,
+      KgslAdrenoCmdbatchRetiredFtraceEvent>;
+
+  static constexpr FieldMetadata_Timestamp kTimestamp{};
+  void set_timestamp(uint32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Timestamp::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Inflight =
+    ::protozero::proto_utils::FieldMetadata<
+      3,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kInt64,
+      int64_t,
+      KgslAdrenoCmdbatchRetiredFtraceEvent>;
+
+  static constexpr FieldMetadata_Inflight kInflight{};
+  void set_inflight(int64_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Inflight::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kInt64>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Recovery =
+    ::protozero::proto_utils::FieldMetadata<
+      4,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint32,
+      uint32_t,
+      KgslAdrenoCmdbatchRetiredFtraceEvent>;
+
+  static constexpr FieldMetadata_Recovery kRecovery{};
+  void set_recovery(uint32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Recovery::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Flags =
+    ::protozero::proto_utils::FieldMetadata<
+      5,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint32,
+      uint32_t,
+      KgslAdrenoCmdbatchRetiredFtraceEvent>;
+
+  static constexpr FieldMetadata_Flags kFlags{};
+  void set_flags(uint32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Flags::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Start =
+    ::protozero::proto_utils::FieldMetadata<
+      6,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint64,
+      uint64_t,
+      KgslAdrenoCmdbatchRetiredFtraceEvent>;
+
+  static constexpr FieldMetadata_Start kStart{};
+  void set_start(uint64_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Start::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint64>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Retire =
+    ::protozero::proto_utils::FieldMetadata<
+      7,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint64,
+      uint64_t,
+      KgslAdrenoCmdbatchRetiredFtraceEvent>;
+
+  static constexpr FieldMetadata_Retire kRetire{};
+  void set_retire(uint64_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Retire::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint64>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Prio =
+    ::protozero::proto_utils::FieldMetadata<
+      8,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kInt32,
+      int32_t,
+      KgslAdrenoCmdbatchRetiredFtraceEvent>;
+
+  static constexpr FieldMetadata_Prio kPrio{};
+  void set_prio(int32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Prio::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kInt32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_RbId =
+    ::protozero::proto_utils::FieldMetadata<
+      9,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kInt32,
+      int32_t,
+      KgslAdrenoCmdbatchRetiredFtraceEvent>;
+
+  static constexpr FieldMetadata_RbId kRbId{};
+  void set_rb_id(int32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_RbId::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kInt32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Rptr =
+    ::protozero::proto_utils::FieldMetadata<
+      10,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint32,
+      uint32_t,
+      KgslAdrenoCmdbatchRetiredFtraceEvent>;
+
+  static constexpr FieldMetadata_Rptr kRptr{};
+  void set_rptr(uint32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Rptr::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Wptr =
+    ::protozero::proto_utils::FieldMetadata<
+      11,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint32,
+      uint32_t,
+      KgslAdrenoCmdbatchRetiredFtraceEvent>;
+
+  static constexpr FieldMetadata_Wptr kWptr{};
+  void set_wptr(uint32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Wptr::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_QInflight =
+    ::protozero::proto_utils::FieldMetadata<
+      12,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kInt32,
+      int32_t,
+      KgslAdrenoCmdbatchRetiredFtraceEvent>;
+
+  static constexpr FieldMetadata_QInflight kQInflight{};
+  void set_q_inflight(int32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_QInflight::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kInt32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_FaultRecovery =
+    ::protozero::proto_utils::FieldMetadata<
+      13,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint64,
+      uint64_t,
+      KgslAdrenoCmdbatchRetiredFtraceEvent>;
+
+  static constexpr FieldMetadata_FaultRecovery kFaultRecovery{};
+  void set_fault_recovery(uint64_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_FaultRecovery::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint64>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_DispatchQueue =
+    ::protozero::proto_utils::FieldMetadata<
+      14,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint32,
+      uint32_t,
+      KgslAdrenoCmdbatchRetiredFtraceEvent>;
+
+  static constexpr FieldMetadata_DispatchQueue kDispatchQueue{};
+  void set_dispatch_queue(uint32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_DispatchQueue::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_SubmittedToRb =
+    ::protozero::proto_utils::FieldMetadata<
+      15,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint64,
+      uint64_t,
+      KgslAdrenoCmdbatchRetiredFtraceEvent>;
+
+  static constexpr FieldMetadata_SubmittedToRb kSubmittedToRb{};
+  void set_submitted_to_rb(uint64_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_SubmittedToRb::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint64>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_RetiredOnGmu =
+    ::protozero::proto_utils::FieldMetadata<
+      16,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint64,
+      uint64_t,
+      KgslAdrenoCmdbatchRetiredFtraceEvent>;
+
+  static constexpr FieldMetadata_RetiredOnGmu kRetiredOnGmu{};
+  void set_retired_on_gmu(uint64_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_RetiredOnGmu::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint64>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Active =
+    ::protozero::proto_utils::FieldMetadata<
+      17,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint64,
+      uint64_t,
+      KgslAdrenoCmdbatchRetiredFtraceEvent>;
+
+  static constexpr FieldMetadata_Active kActive{};
+  void set_active(uint64_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Active::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint64>
+        ::Append(*this, field_id, value);
+  }
+};
+
+class KgslAdrenoCmdbatchSyncFtraceEvent_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/4, /*HAS_NONPACKED_REPEATED_FIELDS=*/false> {
+ public:
+  KgslAdrenoCmdbatchSyncFtraceEvent_Decoder(const uint8_t* data, size_t len) : TypedProtoDecoder(data, len) {}
+  explicit KgslAdrenoCmdbatchSyncFtraceEvent_Decoder(const std::string& raw) : TypedProtoDecoder(reinterpret_cast<const uint8_t*>(raw.data()), raw.size()) {}
+  explicit KgslAdrenoCmdbatchSyncFtraceEvent_Decoder(const ::protozero::ConstBytes& raw) : TypedProtoDecoder(raw.data, raw.size) {}
+  bool has_id() const { return at<1>().valid(); }
+  uint32_t id() const { return at<1>().as_uint32(); }
+  bool has_timestamp() const { return at<2>().valid(); }
+  uint32_t timestamp() const { return at<2>().as_uint32(); }
+  bool has_ticks() const { return at<3>().valid(); }
+  uint64_t ticks() const { return at<3>().as_uint64(); }
+  bool has_prio() const { return at<4>().valid(); }
+  int32_t prio() const { return at<4>().as_int32(); }
+};
+
+class KgslAdrenoCmdbatchSyncFtraceEvent : public ::protozero::Message {
+ public:
+  using Decoder = KgslAdrenoCmdbatchSyncFtraceEvent_Decoder;
+  enum : int32_t {
+    kIdFieldNumber = 1,
+    kTimestampFieldNumber = 2,
+    kTicksFieldNumber = 3,
+    kPrioFieldNumber = 4,
+  };
+  static constexpr const char* GetName() { return ".perfetto.protos.KgslAdrenoCmdbatchSyncFtraceEvent"; }
+
+
+  using FieldMetadata_Id =
+    ::protozero::proto_utils::FieldMetadata<
+      1,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint32,
+      uint32_t,
+      KgslAdrenoCmdbatchSyncFtraceEvent>;
+
+  static constexpr FieldMetadata_Id kId{};
+  void set_id(uint32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Id::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Timestamp =
+    ::protozero::proto_utils::FieldMetadata<
+      2,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint32,
+      uint32_t,
+      KgslAdrenoCmdbatchSyncFtraceEvent>;
+
+  static constexpr FieldMetadata_Timestamp kTimestamp{};
+  void set_timestamp(uint32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Timestamp::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Ticks =
+    ::protozero::proto_utils::FieldMetadata<
+      3,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint64,
+      uint64_t,
+      KgslAdrenoCmdbatchSyncFtraceEvent>;
+
+  static constexpr FieldMetadata_Ticks kTicks{};
+  void set_ticks(uint64_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Ticks::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint64>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Prio =
+    ::protozero::proto_utils::FieldMetadata<
+      4,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kInt32,
+      int32_t,
+      KgslAdrenoCmdbatchSyncFtraceEvent>;
+
+  static constexpr FieldMetadata_Prio kPrio{};
+  void set_prio(int32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Prio::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kInt32>
+        ::Append(*this, field_id, value);
+  }
+};
+
+class KgslAdrenoCmdbatchSubmittedFtraceEvent_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/13, /*HAS_NONPACKED_REPEATED_FIELDS=*/false> {
+ public:
+  KgslAdrenoCmdbatchSubmittedFtraceEvent_Decoder(const uint8_t* data, size_t len) : TypedProtoDecoder(data, len) {}
+  explicit KgslAdrenoCmdbatchSubmittedFtraceEvent_Decoder(const std::string& raw) : TypedProtoDecoder(reinterpret_cast<const uint8_t*>(raw.data()), raw.size()) {}
+  explicit KgslAdrenoCmdbatchSubmittedFtraceEvent_Decoder(const ::protozero::ConstBytes& raw) : TypedProtoDecoder(raw.data, raw.size) {}
+  bool has_id() const { return at<1>().valid(); }
+  uint32_t id() const { return at<1>().as_uint32(); }
+  bool has_timestamp() const { return at<2>().valid(); }
+  uint32_t timestamp() const { return at<2>().as_uint32(); }
+  bool has_inflight() const { return at<3>().valid(); }
+  int64_t inflight() const { return at<3>().as_int64(); }
+  bool has_flags() const { return at<4>().valid(); }
+  uint32_t flags() const { return at<4>().as_uint32(); }
+  bool has_ticks() const { return at<5>().valid(); }
+  uint64_t ticks() const { return at<5>().as_uint64(); }
+  bool has_secs() const { return at<6>().valid(); }
+  uint64_t secs() const { return at<6>().as_uint64(); }
+  bool has_usecs() const { return at<7>().valid(); }
+  uint64_t usecs() const { return at<7>().as_uint64(); }
+  bool has_prio() const { return at<8>().valid(); }
+  int32_t prio() const { return at<8>().as_int32(); }
+  bool has_rb_id() const { return at<9>().valid(); }
+  int32_t rb_id() const { return at<9>().as_int32(); }
+  bool has_rptr() const { return at<10>().valid(); }
+  uint32_t rptr() const { return at<10>().as_uint32(); }
+  bool has_wptr() const { return at<11>().valid(); }
+  uint32_t wptr() const { return at<11>().as_uint32(); }
+  bool has_q_inflight() const { return at<12>().valid(); }
+  int32_t q_inflight() const { return at<12>().as_int32(); }
+  bool has_dispatch_queue() const { return at<13>().valid(); }
+  int32_t dispatch_queue() const { return at<13>().as_int32(); }
+};
+
+class KgslAdrenoCmdbatchSubmittedFtraceEvent : public ::protozero::Message {
+ public:
+  using Decoder = KgslAdrenoCmdbatchSubmittedFtraceEvent_Decoder;
+  enum : int32_t {
+    kIdFieldNumber = 1,
+    kTimestampFieldNumber = 2,
+    kInflightFieldNumber = 3,
+    kFlagsFieldNumber = 4,
+    kTicksFieldNumber = 5,
+    kSecsFieldNumber = 6,
+    kUsecsFieldNumber = 7,
+    kPrioFieldNumber = 8,
+    kRbIdFieldNumber = 9,
+    kRptrFieldNumber = 10,
+    kWptrFieldNumber = 11,
+    kQInflightFieldNumber = 12,
+    kDispatchQueueFieldNumber = 13,
+  };
+  static constexpr const char* GetName() { return ".perfetto.protos.KgslAdrenoCmdbatchSubmittedFtraceEvent"; }
+
+
+  using FieldMetadata_Id =
+    ::protozero::proto_utils::FieldMetadata<
+      1,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint32,
+      uint32_t,
+      KgslAdrenoCmdbatchSubmittedFtraceEvent>;
+
+  static constexpr FieldMetadata_Id kId{};
+  void set_id(uint32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Id::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Timestamp =
+    ::protozero::proto_utils::FieldMetadata<
+      2,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint32,
+      uint32_t,
+      KgslAdrenoCmdbatchSubmittedFtraceEvent>;
+
+  static constexpr FieldMetadata_Timestamp kTimestamp{};
+  void set_timestamp(uint32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Timestamp::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Inflight =
+    ::protozero::proto_utils::FieldMetadata<
+      3,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kInt64,
+      int64_t,
+      KgslAdrenoCmdbatchSubmittedFtraceEvent>;
+
+  static constexpr FieldMetadata_Inflight kInflight{};
+  void set_inflight(int64_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Inflight::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kInt64>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Flags =
+    ::protozero::proto_utils::FieldMetadata<
+      4,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint32,
+      uint32_t,
+      KgslAdrenoCmdbatchSubmittedFtraceEvent>;
+
+  static constexpr FieldMetadata_Flags kFlags{};
+  void set_flags(uint32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Flags::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Ticks =
+    ::protozero::proto_utils::FieldMetadata<
+      5,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint64,
+      uint64_t,
+      KgslAdrenoCmdbatchSubmittedFtraceEvent>;
+
+  static constexpr FieldMetadata_Ticks kTicks{};
+  void set_ticks(uint64_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Ticks::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint64>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Secs =
+    ::protozero::proto_utils::FieldMetadata<
+      6,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint64,
+      uint64_t,
+      KgslAdrenoCmdbatchSubmittedFtraceEvent>;
+
+  static constexpr FieldMetadata_Secs kSecs{};
+  void set_secs(uint64_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Secs::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint64>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Usecs =
+    ::protozero::proto_utils::FieldMetadata<
+      7,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint64,
+      uint64_t,
+      KgslAdrenoCmdbatchSubmittedFtraceEvent>;
+
+  static constexpr FieldMetadata_Usecs kUsecs{};
+  void set_usecs(uint64_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Usecs::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint64>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Prio =
+    ::protozero::proto_utils::FieldMetadata<
+      8,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kInt32,
+      int32_t,
+      KgslAdrenoCmdbatchSubmittedFtraceEvent>;
+
+  static constexpr FieldMetadata_Prio kPrio{};
+  void set_prio(int32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Prio::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kInt32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_RbId =
+    ::protozero::proto_utils::FieldMetadata<
+      9,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kInt32,
+      int32_t,
+      KgslAdrenoCmdbatchSubmittedFtraceEvent>;
+
+  static constexpr FieldMetadata_RbId kRbId{};
+  void set_rb_id(int32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_RbId::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kInt32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Rptr =
+    ::protozero::proto_utils::FieldMetadata<
+      10,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint32,
+      uint32_t,
+      KgslAdrenoCmdbatchSubmittedFtraceEvent>;
+
+  static constexpr FieldMetadata_Rptr kRptr{};
+  void set_rptr(uint32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Rptr::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Wptr =
+    ::protozero::proto_utils::FieldMetadata<
+      11,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint32,
+      uint32_t,
+      KgslAdrenoCmdbatchSubmittedFtraceEvent>;
+
+  static constexpr FieldMetadata_Wptr kWptr{};
+  void set_wptr(uint32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Wptr::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_QInflight =
+    ::protozero::proto_utils::FieldMetadata<
+      12,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kInt32,
+      int32_t,
+      KgslAdrenoCmdbatchSubmittedFtraceEvent>;
+
+  static constexpr FieldMetadata_QInflight kQInflight{};
+  void set_q_inflight(int32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_QInflight::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kInt32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_DispatchQueue =
+    ::protozero::proto_utils::FieldMetadata<
+      13,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kInt32,
+      int32_t,
+      KgslAdrenoCmdbatchSubmittedFtraceEvent>;
+
+  static constexpr FieldMetadata_DispatchQueue kDispatchQueue{};
+  void set_dispatch_queue(int32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_DispatchQueue::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kInt32>
+        ::Append(*this, field_id, value);
+  }
+};
+
+class KgslAdrenoCmdbatchQueuedFtraceEvent_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/5, /*HAS_NONPACKED_REPEATED_FIELDS=*/false> {
+ public:
+  KgslAdrenoCmdbatchQueuedFtraceEvent_Decoder(const uint8_t* data, size_t len) : TypedProtoDecoder(data, len) {}
+  explicit KgslAdrenoCmdbatchQueuedFtraceEvent_Decoder(const std::string& raw) : TypedProtoDecoder(reinterpret_cast<const uint8_t*>(raw.data()), raw.size()) {}
+  explicit KgslAdrenoCmdbatchQueuedFtraceEvent_Decoder(const ::protozero::ConstBytes& raw) : TypedProtoDecoder(raw.data, raw.size) {}
+  bool has_id() const { return at<1>().valid(); }
+  uint32_t id() const { return at<1>().as_uint32(); }
+  bool has_timestamp() const { return at<2>().valid(); }
+  uint32_t timestamp() const { return at<2>().as_uint32(); }
+  bool has_queued() const { return at<3>().valid(); }
+  uint32_t queued() const { return at<3>().as_uint32(); }
+  bool has_flags() const { return at<4>().valid(); }
+  uint32_t flags() const { return at<4>().as_uint32(); }
+  bool has_prio() const { return at<5>().valid(); }
+  uint32_t prio() const { return at<5>().as_uint32(); }
+};
+
+class KgslAdrenoCmdbatchQueuedFtraceEvent : public ::protozero::Message {
+ public:
+  using Decoder = KgslAdrenoCmdbatchQueuedFtraceEvent_Decoder;
+  enum : int32_t {
+    kIdFieldNumber = 1,
+    kTimestampFieldNumber = 2,
+    kQueuedFieldNumber = 3,
+    kFlagsFieldNumber = 4,
+    kPrioFieldNumber = 5,
+  };
+  static constexpr const char* GetName() { return ".perfetto.protos.KgslAdrenoCmdbatchQueuedFtraceEvent"; }
+
+
+  using FieldMetadata_Id =
+    ::protozero::proto_utils::FieldMetadata<
+      1,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint32,
+      uint32_t,
+      KgslAdrenoCmdbatchQueuedFtraceEvent>;
+
+  static constexpr FieldMetadata_Id kId{};
+  void set_id(uint32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Id::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Timestamp =
+    ::protozero::proto_utils::FieldMetadata<
+      2,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint32,
+      uint32_t,
+      KgslAdrenoCmdbatchQueuedFtraceEvent>;
+
+  static constexpr FieldMetadata_Timestamp kTimestamp{};
+  void set_timestamp(uint32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Timestamp::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Queued =
+    ::protozero::proto_utils::FieldMetadata<
+      3,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint32,
+      uint32_t,
+      KgslAdrenoCmdbatchQueuedFtraceEvent>;
+
+  static constexpr FieldMetadata_Queued kQueued{};
+  void set_queued(uint32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Queued::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Flags =
+    ::protozero::proto_utils::FieldMetadata<
+      4,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint32,
+      uint32_t,
+      KgslAdrenoCmdbatchQueuedFtraceEvent>;
+
+  static constexpr FieldMetadata_Flags kFlags{};
+  void set_flags(uint32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Flags::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Prio =
+    ::protozero::proto_utils::FieldMetadata<
+      5,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint32,
+      uint32_t,
+      KgslAdrenoCmdbatchQueuedFtraceEvent>;
+
+  static constexpr FieldMetadata_Prio kPrio{};
+  void set_prio(uint32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Prio::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint32>
+        ::Append(*this, field_id, value);
+  }
+};
 
 class KgslGpuFrequencyFtraceEvent_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/2, /*HAS_NONPACKED_REPEATED_FIELDS=*/false> {
  public:
@@ -149980,7 +151699,7 @@ const char* ChromeFrameReporter_FrameType_Name(::perfetto::protos::pbzero::Chrom
   return "PBZERO_UNKNOWN_ENUM_VALUE";
 }
 
-class ChromeFrameReporter_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/14, /*HAS_NONPACKED_REPEATED_FIELDS=*/true> {
+class ChromeFrameReporter_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/16, /*HAS_NONPACKED_REPEATED_FIELDS=*/true> {
  public:
   ChromeFrameReporter_Decoder(const uint8_t* data, size_t len) : TypedProtoDecoder(data, len) {}
   explicit ChromeFrameReporter_Decoder(const std::string& raw) : TypedProtoDecoder(reinterpret_cast<const uint8_t*>(raw.data()), raw.size()) {}
@@ -150013,6 +151732,10 @@ class ChromeFrameReporter_Decoder : public ::protozero::TypedProtoDecoder</*MAX_
   int32_t frame_type() const { return at<13>().as_int32(); }
   bool has_high_latency_contribution_stage() const { return at<14>().valid(); }
   ::protozero::RepeatedFieldIterator<::protozero::ConstChars> high_latency_contribution_stage() const { return GetRepeated<::protozero::ConstChars>(14); }
+  bool has_checkerboarded_needs_raster() const { return at<15>().valid(); }
+  bool checkerboarded_needs_raster() const { return at<15>().as_bool(); }
+  bool has_checkerboarded_needs_record() const { return at<16>().valid(); }
+  bool checkerboarded_needs_record() const { return at<16>().as_bool(); }
 };
 
 class ChromeFrameReporter : public ::protozero::Message {
@@ -150033,6 +151756,8 @@ class ChromeFrameReporter : public ::protozero::Message {
     kHasHighLatencyFieldNumber = 12,
     kFrameTypeFieldNumber = 13,
     kHighLatencyContributionStageFieldNumber = 14,
+    kCheckerboardedNeedsRasterFieldNumber = 15,
+    kCheckerboardedNeedsRecordFieldNumber = 16,
   };
   static constexpr const char* GetName() { return ".perfetto.protos.ChromeFrameReporter"; }
 
@@ -150326,6 +152051,42 @@ class ChromeFrameReporter : public ::protozero::Message {
     // method based on the type of the field.
     ::protozero::internal::FieldWriter<
       ::protozero::proto_utils::ProtoSchemaType::kString>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_CheckerboardedNeedsRaster =
+    ::protozero::proto_utils::FieldMetadata<
+      15,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kBool,
+      bool,
+      ChromeFrameReporter>;
+
+  static constexpr FieldMetadata_CheckerboardedNeedsRaster kCheckerboardedNeedsRaster{};
+  void set_checkerboarded_needs_raster(bool value) {
+    static constexpr uint32_t field_id = FieldMetadata_CheckerboardedNeedsRaster::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kBool>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_CheckerboardedNeedsRecord =
+    ::protozero::proto_utils::FieldMetadata<
+      16,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kBool,
+      bool,
+      ChromeFrameReporter>;
+
+  static constexpr FieldMetadata_CheckerboardedNeedsRecord kCheckerboardedNeedsRecord{};
+  void set_checkerboarded_needs_record(bool value) {
+    static constexpr uint32_t field_id = FieldMetadata_CheckerboardedNeedsRecord::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kBool>
         ::Append(*this, field_id, value);
   }
 };
@@ -156760,12 +158521,15 @@ namespace perfetto {
 namespace protos {
 namespace pbzero {
 class SysStats_BuddyInfo;
+class SysStats_CpuIdleState;
+class SysStats_CpuIdleStateEntry;
 class SysStats_CpuTimes;
 class SysStats_DevfreqValue;
 class SysStats_DiskStat;
 class SysStats_InterruptCount;
 class SysStats_MeminfoValue;
 class SysStats_PsiSample;
+class SysStats_ThermalZone;
 class SysStats_VmstatValue;
 enum MeminfoCounters : int32_t;
 namespace perfetto_pbzero_enum_SysStats_PsiSample {
@@ -156826,7 +158590,7 @@ const char* SysStats_PsiSample_PsiResource_Name(::perfetto::protos::pbzero::SysS
   return "PBZERO_UNKNOWN_ENUM_VALUE";
 }
 
-class SysStats_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/14, /*HAS_NONPACKED_REPEATED_FIELDS=*/true> {
+class SysStats_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/16, /*HAS_NONPACKED_REPEATED_FIELDS=*/true> {
  public:
   SysStats_Decoder(const uint8_t* data, size_t len) : TypedProtoDecoder(data, len) {}
   explicit SysStats_Decoder(const std::string& raw) : TypedProtoDecoder(reinterpret_cast<const uint8_t*>(raw.data()), raw.size()) {}
@@ -156859,6 +158623,10 @@ class SysStats_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/
   ::protozero::RepeatedFieldIterator<::protozero::ConstBytes> disk_stat() const { return GetRepeated<::protozero::ConstBytes>(13); }
   bool has_psi() const { return at<14>().valid(); }
   ::protozero::RepeatedFieldIterator<::protozero::ConstBytes> psi() const { return GetRepeated<::protozero::ConstBytes>(14); }
+  bool has_thermal_zone() const { return at<15>().valid(); }
+  ::protozero::RepeatedFieldIterator<::protozero::ConstBytes> thermal_zone() const { return GetRepeated<::protozero::ConstBytes>(15); }
+  bool has_cpuidle_state() const { return at<16>().valid(); }
+  ::protozero::RepeatedFieldIterator<::protozero::ConstBytes> cpuidle_state() const { return GetRepeated<::protozero::ConstBytes>(16); }
 };
 
 class SysStats : public ::protozero::Message {
@@ -156879,6 +158647,8 @@ class SysStats : public ::protozero::Message {
     kBuddyInfoFieldNumber = 12,
     kDiskStatFieldNumber = 13,
     kPsiFieldNumber = 14,
+    kThermalZoneFieldNumber = 15,
+    kCpuidleStateFieldNumber = 16,
   };
   static constexpr const char* GetName() { return ".perfetto.protos.SysStats"; }
 
@@ -156890,6 +158660,9 @@ class SysStats : public ::protozero::Message {
   using BuddyInfo = ::perfetto::protos::pbzero::SysStats_BuddyInfo;
   using DiskStat = ::perfetto::protos::pbzero::SysStats_DiskStat;
   using PsiSample = ::perfetto::protos::pbzero::SysStats_PsiSample;
+  using ThermalZone = ::perfetto::protos::pbzero::SysStats_ThermalZone;
+  using CpuIdleStateEntry = ::perfetto::protos::pbzero::SysStats_CpuIdleStateEntry;
+  using CpuIdleState = ::perfetto::protos::pbzero::SysStats_CpuIdleState;
 
   using FieldMetadata_Meminfo =
     ::protozero::proto_utils::FieldMetadata<
@@ -157106,6 +158879,243 @@ class SysStats : public ::protozero::Message {
     return BeginNestedMessage<T>(14);
   }
 
+
+  using FieldMetadata_ThermalZone =
+    ::protozero::proto_utils::FieldMetadata<
+      15,
+      ::protozero::proto_utils::RepetitionType::kRepeatedNotPacked,
+      ::protozero::proto_utils::ProtoSchemaType::kMessage,
+      SysStats_ThermalZone,
+      SysStats>;
+
+  static constexpr FieldMetadata_ThermalZone kThermalZone{};
+  template <typename T = SysStats_ThermalZone> T* add_thermal_zone() {
+    return BeginNestedMessage<T>(15);
+  }
+
+
+  using FieldMetadata_CpuidleState =
+    ::protozero::proto_utils::FieldMetadata<
+      16,
+      ::protozero::proto_utils::RepetitionType::kRepeatedNotPacked,
+      ::protozero::proto_utils::ProtoSchemaType::kMessage,
+      SysStats_CpuIdleState,
+      SysStats>;
+
+  static constexpr FieldMetadata_CpuidleState kCpuidleState{};
+  template <typename T = SysStats_CpuIdleState> T* add_cpuidle_state() {
+    return BeginNestedMessage<T>(16);
+  }
+
+};
+
+class SysStats_CpuIdleState_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/2, /*HAS_NONPACKED_REPEATED_FIELDS=*/true> {
+ public:
+  SysStats_CpuIdleState_Decoder(const uint8_t* data, size_t len) : TypedProtoDecoder(data, len) {}
+  explicit SysStats_CpuIdleState_Decoder(const std::string& raw) : TypedProtoDecoder(reinterpret_cast<const uint8_t*>(raw.data()), raw.size()) {}
+  explicit SysStats_CpuIdleState_Decoder(const ::protozero::ConstBytes& raw) : TypedProtoDecoder(raw.data, raw.size) {}
+  bool has_cpu_id() const { return at<1>().valid(); }
+  uint32_t cpu_id() const { return at<1>().as_uint32(); }
+  bool has_cpuidle_state_entry() const { return at<2>().valid(); }
+  ::protozero::RepeatedFieldIterator<::protozero::ConstBytes> cpuidle_state_entry() const { return GetRepeated<::protozero::ConstBytes>(2); }
+};
+
+class SysStats_CpuIdleState : public ::protozero::Message {
+ public:
+  using Decoder = SysStats_CpuIdleState_Decoder;
+  enum : int32_t {
+    kCpuIdFieldNumber = 1,
+    kCpuidleStateEntryFieldNumber = 2,
+  };
+  static constexpr const char* GetName() { return ".perfetto.protos.SysStats.CpuIdleState"; }
+
+
+  using FieldMetadata_CpuId =
+    ::protozero::proto_utils::FieldMetadata<
+      1,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint32,
+      uint32_t,
+      SysStats_CpuIdleState>;
+
+  static constexpr FieldMetadata_CpuId kCpuId{};
+  void set_cpu_id(uint32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_CpuId::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_CpuidleStateEntry =
+    ::protozero::proto_utils::FieldMetadata<
+      2,
+      ::protozero::proto_utils::RepetitionType::kRepeatedNotPacked,
+      ::protozero::proto_utils::ProtoSchemaType::kMessage,
+      SysStats_CpuIdleStateEntry,
+      SysStats_CpuIdleState>;
+
+  static constexpr FieldMetadata_CpuidleStateEntry kCpuidleStateEntry{};
+  template <typename T = SysStats_CpuIdleStateEntry> T* add_cpuidle_state_entry() {
+    return BeginNestedMessage<T>(2);
+  }
+
+};
+
+class SysStats_CpuIdleStateEntry_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/2, /*HAS_NONPACKED_REPEATED_FIELDS=*/false> {
+ public:
+  SysStats_CpuIdleStateEntry_Decoder(const uint8_t* data, size_t len) : TypedProtoDecoder(data, len) {}
+  explicit SysStats_CpuIdleStateEntry_Decoder(const std::string& raw) : TypedProtoDecoder(reinterpret_cast<const uint8_t*>(raw.data()), raw.size()) {}
+  explicit SysStats_CpuIdleStateEntry_Decoder(const ::protozero::ConstBytes& raw) : TypedProtoDecoder(raw.data, raw.size) {}
+  bool has_state() const { return at<1>().valid(); }
+  ::protozero::ConstChars state() const { return at<1>().as_string(); }
+  bool has_duration_us() const { return at<2>().valid(); }
+  uint64_t duration_us() const { return at<2>().as_uint64(); }
+};
+
+class SysStats_CpuIdleStateEntry : public ::protozero::Message {
+ public:
+  using Decoder = SysStats_CpuIdleStateEntry_Decoder;
+  enum : int32_t {
+    kStateFieldNumber = 1,
+    kDurationUsFieldNumber = 2,
+  };
+  static constexpr const char* GetName() { return ".perfetto.protos.SysStats.CpuIdleStateEntry"; }
+
+
+  using FieldMetadata_State =
+    ::protozero::proto_utils::FieldMetadata<
+      1,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kString,
+      std::string,
+      SysStats_CpuIdleStateEntry>;
+
+  static constexpr FieldMetadata_State kState{};
+  void set_state(const char* data, size_t size) {
+    AppendBytes(FieldMetadata_State::kFieldId, data, size);
+  }
+  void set_state(::protozero::ConstChars chars) {
+    AppendBytes(FieldMetadata_State::kFieldId, chars.data, chars.size);
+  }
+  void set_state(std::string value) {
+    static constexpr uint32_t field_id = FieldMetadata_State::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kString>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_DurationUs =
+    ::protozero::proto_utils::FieldMetadata<
+      2,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint64,
+      uint64_t,
+      SysStats_CpuIdleStateEntry>;
+
+  static constexpr FieldMetadata_DurationUs kDurationUs{};
+  void set_duration_us(uint64_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_DurationUs::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint64>
+        ::Append(*this, field_id, value);
+  }
+};
+
+class SysStats_ThermalZone_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/3, /*HAS_NONPACKED_REPEATED_FIELDS=*/false> {
+ public:
+  SysStats_ThermalZone_Decoder(const uint8_t* data, size_t len) : TypedProtoDecoder(data, len) {}
+  explicit SysStats_ThermalZone_Decoder(const std::string& raw) : TypedProtoDecoder(reinterpret_cast<const uint8_t*>(raw.data()), raw.size()) {}
+  explicit SysStats_ThermalZone_Decoder(const ::protozero::ConstBytes& raw) : TypedProtoDecoder(raw.data, raw.size) {}
+  bool has_name() const { return at<1>().valid(); }
+  ::protozero::ConstChars name() const { return at<1>().as_string(); }
+  bool has_temp() const { return at<2>().valid(); }
+  uint64_t temp() const { return at<2>().as_uint64(); }
+  bool has_type() const { return at<3>().valid(); }
+  ::protozero::ConstChars type() const { return at<3>().as_string(); }
+};
+
+class SysStats_ThermalZone : public ::protozero::Message {
+ public:
+  using Decoder = SysStats_ThermalZone_Decoder;
+  enum : int32_t {
+    kNameFieldNumber = 1,
+    kTempFieldNumber = 2,
+    kTypeFieldNumber = 3,
+  };
+  static constexpr const char* GetName() { return ".perfetto.protos.SysStats.ThermalZone"; }
+
+
+  using FieldMetadata_Name =
+    ::protozero::proto_utils::FieldMetadata<
+      1,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kString,
+      std::string,
+      SysStats_ThermalZone>;
+
+  static constexpr FieldMetadata_Name kName{};
+  void set_name(const char* data, size_t size) {
+    AppendBytes(FieldMetadata_Name::kFieldId, data, size);
+  }
+  void set_name(::protozero::ConstChars chars) {
+    AppendBytes(FieldMetadata_Name::kFieldId, chars.data, chars.size);
+  }
+  void set_name(std::string value) {
+    static constexpr uint32_t field_id = FieldMetadata_Name::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kString>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Temp =
+    ::protozero::proto_utils::FieldMetadata<
+      2,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint64,
+      uint64_t,
+      SysStats_ThermalZone>;
+
+  static constexpr FieldMetadata_Temp kTemp{};
+  void set_temp(uint64_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Temp::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint64>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Type =
+    ::protozero::proto_utils::FieldMetadata<
+      3,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kString,
+      std::string,
+      SysStats_ThermalZone>;
+
+  static constexpr FieldMetadata_Type kType{};
+  void set_type(const char* data, size_t size) {
+    AppendBytes(FieldMetadata_Type::kFieldId, data, size);
+  }
+  void set_type(::protozero::ConstChars chars) {
+    AppendBytes(FieldMetadata_Type::kFieldId, chars.data, chars.size);
+  }
+  void set_type(std::string value) {
+    static constexpr uint32_t field_id = FieldMetadata_Type::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kString>
+        ::Append(*this, field_id, value);
+  }
 };
 
 class SysStats_PsiSample_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/2, /*HAS_NONPACKED_REPEATED_FIELDS=*/false> {
@@ -157967,7 +159977,7 @@ class CpuInfo : public ::protozero::Message {
 
 };
 
-class CpuInfo_Cpu_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/2, /*HAS_NONPACKED_REPEATED_FIELDS=*/true> {
+class CpuInfo_Cpu_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID=*/3, /*HAS_NONPACKED_REPEATED_FIELDS=*/true> {
  public:
   CpuInfo_Cpu_Decoder(const uint8_t* data, size_t len) : TypedProtoDecoder(data, len) {}
   explicit CpuInfo_Cpu_Decoder(const std::string& raw) : TypedProtoDecoder(reinterpret_cast<const uint8_t*>(raw.data()), raw.size()) {}
@@ -157976,6 +159986,8 @@ class CpuInfo_Cpu_Decoder : public ::protozero::TypedProtoDecoder</*MAX_FIELD_ID
   ::protozero::ConstChars processor() const { return at<1>().as_string(); }
   bool has_frequencies() const { return at<2>().valid(); }
   ::protozero::RepeatedFieldIterator<uint32_t> frequencies() const { return GetRepeated<uint32_t>(2); }
+  bool has_capacity() const { return at<3>().valid(); }
+  uint32_t capacity() const { return at<3>().as_uint32(); }
 };
 
 class CpuInfo_Cpu : public ::protozero::Message {
@@ -157984,6 +159996,7 @@ class CpuInfo_Cpu : public ::protozero::Message {
   enum : int32_t {
     kProcessorFieldNumber = 1,
     kFrequenciesFieldNumber = 2,
+    kCapacityFieldNumber = 3,
   };
   static constexpr const char* GetName() { return ".perfetto.protos.CpuInfo.Cpu"; }
 
@@ -158023,6 +160036,24 @@ class CpuInfo_Cpu : public ::protozero::Message {
   static constexpr FieldMetadata_Frequencies kFrequencies{};
   void add_frequencies(uint32_t value) {
     static constexpr uint32_t field_id = FieldMetadata_Frequencies::kFieldId;
+    // Call the appropriate protozero::Message::Append(field_id, ...)
+    // method based on the type of the field.
+    ::protozero::internal::FieldWriter<
+      ::protozero::proto_utils::ProtoSchemaType::kUint32>
+        ::Append(*this, field_id, value);
+  }
+
+  using FieldMetadata_Capacity =
+    ::protozero::proto_utils::FieldMetadata<
+      3,
+      ::protozero::proto_utils::RepetitionType::kNotRepeated,
+      ::protozero::proto_utils::ProtoSchemaType::kUint32,
+      uint32_t,
+      CpuInfo_Cpu>;
+
+  static constexpr FieldMetadata_Capacity kCapacity{};
+  void set_capacity(uint32_t value) {
+    static constexpr uint32_t field_id = FieldMetadata_Capacity::kFieldId;
     // Call the appropriate protozero::Message::Append(field_id, ...)
     // method based on the type of the field.
     ::protozero::internal::FieldWriter<
@@ -161891,6 +163922,8 @@ class PERFETTO_EXPORT_COMPONENT ChromeFrameReporter : public ::protozero::CppMes
     kHasHighLatencyFieldNumber = 12,
     kFrameTypeFieldNumber = 13,
     kHighLatencyContributionStageFieldNumber = 14,
+    kCheckerboardedNeedsRasterFieldNumber = 15,
+    kCheckerboardedNeedsRecordFieldNumber = 16,
   };
 
   ChromeFrameReporter();
@@ -161966,6 +163999,14 @@ class PERFETTO_EXPORT_COMPONENT ChromeFrameReporter : public ::protozero::CppMes
   void add_high_latency_contribution_stage(std::string value) { high_latency_contribution_stage_.emplace_back(value); }
   std::string* add_high_latency_contribution_stage() { high_latency_contribution_stage_.emplace_back(); return &high_latency_contribution_stage_.back(); }
 
+  bool has_checkerboarded_needs_raster() const { return _has_field_[15]; }
+  bool checkerboarded_needs_raster() const { return checkerboarded_needs_raster_; }
+  void set_checkerboarded_needs_raster(bool value) { checkerboarded_needs_raster_ = value; _has_field_.set(15); }
+
+  bool has_checkerboarded_needs_record() const { return _has_field_[16]; }
+  bool checkerboarded_needs_record() const { return checkerboarded_needs_record_; }
+  void set_checkerboarded_needs_record(bool value) { checkerboarded_needs_record_ = value; _has_field_.set(16); }
+
  private:
   ChromeFrameReporter_State state_{};
   ChromeFrameReporter_FrameDropReason reason_{};
@@ -161981,12 +164022,14 @@ class PERFETTO_EXPORT_COMPONENT ChromeFrameReporter : public ::protozero::CppMes
   bool has_high_latency_{};
   ChromeFrameReporter_FrameType frame_type_{};
   std::vector<std::string> high_latency_contribution_stage_;
+  bool checkerboarded_needs_raster_{};
+  bool checkerboarded_needs_record_{};
 
   // Allows to preserve unknown protobuf fields for compatibility
   // with future versions of .proto files.
   std::string unknown_fields_;
 
-  std::bitset<15> _has_field_{};
+  std::bitset<17> _has_field_{};
 };
 
 }  // namespace perfetto

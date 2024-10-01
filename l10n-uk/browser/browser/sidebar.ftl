@@ -2,11 +2,29 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+menu-view-genai-chat =
+    .label = Чат-бот з ШІ
 
 ## Labels for sidebar history panel
 
+# Variables:
+#   $date (string) - Date to be formatted based on locale
+sidebar-history-date-today =
+    .heading = Сьогодні – { DATETIME($date, dateStyle: "full") }
+sidebar-history-date-yesterday =
+    .heading = Учора – { DATETIME($date, dateStyle: "full") }
+sidebar-history-date-this-month =
+    .heading = { DATETIME($date, dateStyle: "full") }
+sidebar-history-date-prev-month =
+    .heading = { DATETIME($date, month: "long", year: "numeric") }
 sidebar-history-delete =
     .title = Видалити з історії
+sidebar-history-sort-by-date =
+    .label = Сортувати за датою
+sidebar-history-sort-by-site =
+    .label = Сортувати за сайтом
+sidebar-history-clear =
+    .label = Стерти історію
 
 ## Labels for sidebar search
 
@@ -21,6 +39,7 @@ sidebar-search-results-header =
 sidebar-customize-extensions-header = Розширення бічної панелі
 sidebar-customize-firefox-tools-header =
     .label = Інструменти { -brand-product-name }
+sidebar-customize-firefox-settings = Керувати налаштуваннями { -brand-short-name }
 sidebar-position-left =
     .label = Показати ліворуч
 sidebar-position-right =
@@ -42,11 +61,32 @@ sidebar-visibility-hide-sidebar =
 
 sidebar-context-menu-manage-extension =
     .label = Керувати розширенням
+sidebar-context-menu-remove-extension =
+    .label = Вилучити розширення
 sidebar-context-menu-report-extension =
     .label = Поскаржитись на розширення
+sidebar-context-menu-open-in-window =
+    .label = Відкрити в новому вікні
+sidebar-context-menu-open-in-private-window =
+    .label = Відкрити в приватному вікні
+sidebar-context-menu-bookmark-tab =
+    .label = Додати вкладку до закладок…
+sidebar-context-menu-copy-link =
+    .label = Копіювати посилання
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab =
+    .label = Закрити вкладку на { $deviceName }
+
+## Labels for sidebar history context menu items
+
+sidebar-history-context-menu-delete-page =
+    .label = Видалити з історії
 
 ## Labels for sidebar menu items.
 
+sidebar-menu-genai-chat-label =
+    .label = Чат-бот з ШІ
 sidebar-menu-history-label =
     .label = Історія
 sidebar-menu-synced-tabs-label =
@@ -64,3 +104,12 @@ sidebar-menu-history-header =
     .heading = Історія
 sidebar-menu-syncedtabs-header =
     .heading = Вкладки з інших пристроїв
+
+## Context for closing synced tabs when hovering over the items
+
+# Context for hovering over the close tab button that will
+# send a push to the device to close said tab
+# Variables:
+#   $deviceName (String) - the name of the device the user is closing a tab for
+synced-tabs-context-close-tab-title =
+    .title = Закрити вкладку на { $deviceName }

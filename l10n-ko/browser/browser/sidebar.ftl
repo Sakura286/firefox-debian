@@ -19,6 +19,12 @@ sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
 sidebar-history-delete =
     .title = 기록에서 삭제
+sidebar-history-sort-by-date =
+    .label = 날짜순 정렬
+sidebar-history-sort-by-site =
+    .label = 사이트순 정렬
+sidebar-history-clear =
+    .label = 기록 지우기
 
 ## Labels for sidebar search
 
@@ -59,6 +65,23 @@ sidebar-context-menu-remove-extension =
     .label = 확장 기능 제거
 sidebar-context-menu-report-extension =
     .label = 확장 기능 신고
+sidebar-context-menu-open-in-window =
+    .label = 새 창에서 열기
+sidebar-context-menu-open-in-private-window =
+    .label = 새 사생활 보호 창에서 열기
+sidebar-context-menu-bookmark-tab =
+    .label = 탭 북마크…
+sidebar-context-menu-copy-link =
+    .label = 링크 복사
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab =
+    .label = { $deviceName }의 탭 닫기
+
+## Labels for sidebar history context menu items
+
+sidebar-history-context-menu-delete-page =
+    .label = 기록에서 삭제
 
 ## Labels for sidebar menu items.
 
@@ -81,3 +104,12 @@ sidebar-menu-history-header =
     .heading = 기록
 sidebar-menu-syncedtabs-header =
     .heading = 다른 기기의 탭
+
+## Context for closing synced tabs when hovering over the items
+
+# Context for hovering over the close tab button that will
+# send a push to the device to close said tab
+# Variables:
+#   $deviceName (String) - the name of the device the user is closing a tab for
+synced-tabs-context-close-tab-title =
+    .title = { $deviceName }의 탭 닫기

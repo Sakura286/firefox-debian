@@ -20,7 +20,7 @@ about-telemetry-more-information = Tražiš više informacija?
 about-telemetry-telemetry-dashboard = <a data-l10n-name="dashboard-link">Nadzorne ploče telemetrije</a> omogućuju vizualizaciju podataka koje Mozilla prima putem Telemetrije.
 about-telemetry-show-in-Firefox-json-viewer = Otvori u JSON pregledniku
 about-telemetry-home-section = Početna stranica
-about-telemetry-general-data-section =   Opći podaci
+about-telemetry-general-data-section = Opći podaci
 about-telemetry-environment-data-section = Podaci okruženja
 about-telemetry-session-info-section = Informacije o sesiji
 about-telemetry-scalar-section = skalari
@@ -66,6 +66,7 @@ about-telemetry-histogram-stats =
 # Variables:
 #   $telemetryServerOwner (string) - the value of the toolkit.telemetry.server_owner preference. Typically "Mozilla"
 about-telemetry-page-subtitle = Ova stranica prikazuje informacije o perfomansi, hardveru, korištenju i podešenjima prikupljenim od Telemetrije. Ovi podaci se šalju u { $telemetryServerOwner } kako bi pomogli unaprijediti { -brand-full-name }.
+about-telemetry-settings-explanation = Telemetrija prikuplja { about-telemetry-data-type }, a prijenos je <a data-l10n-name="upload-link">{ about-telemetry-upload-type }</a>.
 # Variables:
 #   $name (string) - Ping name, e.g. “saved-session”
 #   $timestamp (string) - Ping localized timestamp, e.g. “2017/07/08 10:40:46”

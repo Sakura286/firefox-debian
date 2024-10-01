@@ -550,6 +550,8 @@ urlbar-go-button =
     .tooltiptext = لوکیشن بار وِچ ݙتے ڳئے پتے تے ونڄو
 urlbar-page-action-button =
     .tooltiptext = عملاں دا ورقہ
+urlbar-revert-button =
+    .tooltiptext = لوکیشن بار وِچ  پتے ݙکھاؤ
 urlbar-show-page-actions-button =
     .tooltiptext = سارے ورقہ عمل ݙکھاؤ
 
@@ -654,6 +656,9 @@ urlbar-result-menu-trending-dont-show =
 urlbar-result-menu-trending-why =
     .label = میں ایہ کیوں ݙیہدا پیاں؟
     .accesskey = W
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-trending-dismissal-acknowledgment = تہاݙی فیڈبیک دا شکریہ۔ تہاکوں رجحان ساز ڳولاں ٻیاں کائناں نظر آسن۔
 
 ## Reader View toolbar buttons
 
@@ -1040,6 +1045,14 @@ popup-show-popup-menuitem =
 
 ## File-picker crash notification ("FilePickerCrashed.sys.mjs")
 
+file-picker-failed-open = ونڈوز فائل ڈائیلاگ کائنی کھل سڳیا۔ کوئی فائل یا فولڈر کائنی چُݨیج سڳیا۔
+#   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
+file-picker-failed-save-somewhere = ونڈوز فائل ڈائیلاگ کائنی کھل سڳیا۔ فائل { $path } تے محفوظ تھیسی۔
+file-picker-failed-save-nowhere = ونڈوز فائل ڈائیلاگ کائنی کھل سڳیا۔ کوئی ڈیفالٹ فولڈر کائنی لبھیا: فائل محفوظ کائناں تھیسی۔
+file-picker-crashed-open = ونڈوز فائل ڈائیلاگ کریش تھی ڳیا ہے۔ کوئی فائل یا فولڈر کائنی چُݨیج سڳیا۔
+#   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
+file-picker-crashed-save-somewhere = ونڈوز فائل ڈائیلاگ کریش تھی ڳیا ہے۔ فائل { $path } تے محفوظ تھیسی۔
+file-picker-crashed-save-nowhere = ونڈوز فائل ڈائیلاگ کریش تھی ڳیا ہے۔ کوئی ڈیفالٹ فولڈر کائنی لبھیا: فائل محفوظ کائناں تھیسی۔
 
 # Button used with file-picker-crashed-save-default. Opens the folder in Windows
 # Explorer, with the saved file selected and in focus.

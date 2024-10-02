@@ -1,4 +1,4 @@
-firefox-esr (128.3.0esr-1) unstable; urgency=medium
+firefox-esr (128.3.0esr-1~deb12u1) bookworm-security; urgency=medium
 
   * New upstream release.
   * Fixes for mfsa2024-47, also known as:

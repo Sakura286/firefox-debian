@@ -64,7 +64,7 @@ COMMON_CONFIGURE_FLAGS += $(if $(filter $(BRANDING),$(OFFICIAL_BRANDING)),--enab
 $(PRODUCT) := $(call lc,$(PRODUCT_NAME))
 uc_first = $(strip $(eval __tmp := $(1))$(foreach l,$(letters),$(eval __tmp := $(subst $(l),$(l) ,$(__tmp))))$(call uc,$(firstword $(__tmp)))$(1:$(firstword $(__tmp))%=%))
 DISPLAY_NAME := $(call uc_first,$(PRODUCT_DOWNLOAD_NAME))$(if $(filter %-esr,$(PRODUCT_NAME)), ESR)
-$(call uc,$(PRODUCT)) := $(call uc,$(DISPLAY_NAME))
+$(call uc,$(PRODUCT)) := $(call uc,$($(PRODUCT)))
 Product := $(call uc_first,$(PRODUCT))
 $(Product) := $(DISPLAY_NAME)
 

@@ -17,7 +17,6 @@ Build-Depends: debhelper-compat (= 12),
 %endif
                libreadline-dev,
                python3 (>= 3.8),
-               dpkg-dev,
 %if USE_SYSTEM_NSPR
 %define NSPR_VERSION 4.32
                libnspr4-dev (>= 2:@NSPR_VERSION@~),

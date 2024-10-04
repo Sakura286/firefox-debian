@@ -102,7 +102,6 @@ Suggests: fonts-stix | otf-stix,
           libgssapi-krb5-2 | libkrb53,
           libcanberra0,
           pulseaudio
-Breaks: xul-ext-torbutton
 Provides: www-browser,
           gnome-www-browser
 %define RAW_DESCRIPTION Mozilla Firefox web browser

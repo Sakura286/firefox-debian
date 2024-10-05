@@ -1,3 +1,29 @@
+firefox-esr (128.3.0esr-2) unstable; urgency=medium
+
+  * debian/watch: Refreshed for firefox-esr.
+  * debian/rules:
+    - Fixed manual page header for firefox-esr.
+    - Use a single virtualenv for preprocessing and build.
+  * debian/iceweasel.*: Remove the remaining iceweasel files.
+  * debian/control*:
+    - Remove unnecessary dependency on autotools-dev.
+    - Remove explicit dependency on dpkg-dev.
+    - Remove Breaks: xul-ext-torbutton. The package was removed in bug
+      #796316, 9 years ago.
+  * debian/browser.lintian-overrides.in: Updated.
+  * debian/source/lintian-overrides: Updated.
+  * debian/copyright: Updated.
+
+  * js/src/jit/mips-shared/MacroAssembler-mips-shared-inl.h,
+    js/src/jit/mips-shared/MacroAssembler-mips-shared.cpp,
+    js/src/jit/mips-shared/MacroAssembler-mips-shared.h,
+    js/src/jit/mips64/MacroAssembler-mips64.cpp,
+    js/src/jit/mips64/MacroAssembler-mips64.h,
+    js/src/wasm/WasmGenerator.cpp, js/src/wasm/WasmSummarizeInsn.cpp: Fix
+    FTBFS on mipsel64. bz#1855960.
+
+ -- Mike Hommey <glandium@debian.org>  Sat, 05 Oct 2024 11:11:02 +0900
+
 firefox-esr (128.3.0esr-1) unstable; urgency=medium
 
   * New upstream release.

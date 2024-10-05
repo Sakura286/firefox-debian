@@ -37,7 +37,6 @@ Build-Depends: debhelper-compat (= 12),
 %endif
                libpulse-dev,
                libasound2-dev,
-               yasm,
                nasm (>= 2.14) [amd64 i386],
 %if DIST == bookworm
                g++-11,

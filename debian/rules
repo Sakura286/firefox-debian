@@ -6,6 +6,7 @@ include debian/make.mk
 # via configure options.
 dpkg_buildflags = $(and $(1),$(shell DEB_CFLAGS_MAINT_STRIP="-g" dpkg-buildflags --get $(1)))
 $(call lazy,CFLAGS,$$(call dpkg_buildflags,CFLAGS))
+$(call lazy,CXXFLAGS,$$(call dpkg_buildflags,CXXFLAGS))
 $(call lazy,CPPFLAGS,$$(call dpkg_buildflags,CPPFLAGS))
 $(call lazy,LDFLAGS,$$(call dpkg_buildflags,LDFLAGS))
 
@@ -139,7 +140,6 @@ ifneq (,$(filter mips mipsel,$(DEB_HOST_ARCH)))
 CONFIGURE_FLAGS += --disable-jit
 endif
 
-CXXFLAGS := $(CFLAGS)
 # Work around https://sourceware.org/bugzilla/show_bug.cgi?id=30578
 ifneq (,$(filter trixie,$(DIST)))
 ifneq (,$(filter amd64,$(DEB_HOST_ARCH)))

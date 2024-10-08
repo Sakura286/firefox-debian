@@ -1,3 +1,9 @@
+firefox-esr (128.3.0esr-1~deb11u1) bullseye-security; urgency=medium
+
+  * Backport to bullseye.
+
+ -- Emilio Pozuelo Monfort <pochu@debian.org>  Fri, 04 Oct 2024 10:56:19 +0200
+
 firefox-esr (128.3.0esr-1~deb12u1) bookworm-security; urgency=medium
 
   * New upstream release.

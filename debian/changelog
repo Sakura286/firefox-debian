@@ -1,3 +1,9 @@
+firefox-esr (128.3.0esr-1~deb11u2) bullseye-security; urgency=medium
+
+  * Skip dwz for libfreeblpriv, which is causing FTBFS on arm64.
+
+ -- Emilio Pozuelo Monfort <pochu@debian.org>  Tue, 08 Oct 2024 12:51:04 +0200
+
 firefox-esr (128.3.0esr-1~deb11u1) bullseye-security; urgency=medium
 
   * Backport to bullseye.

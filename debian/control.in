@@ -52,9 +52,15 @@ Build-Depends: autotools-dev,
                rustc (>= @RUST_VERSION@),
                cargo (>= @RUST_VERSION@),
 %endif
+%if DIST == bullseye
+               llvm-16-dev,
+               libclang-16-dev,
+               clang-16,
+%else
                llvm-dev,
                libclang-dev,
                clang,
+%endif
 %if DIST != bullseye
                libc++-dev-wasm32,
                libclang-rt-dev-wasm32,

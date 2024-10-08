@@ -21,6 +21,10 @@ PRODUCT := browser
 include debian/upstream.mk
 include /usr/share/dpkg/buildopts.mk
 
+ifneq (,$(filter bullseye,$(DIST)))
+PATH := /usr/lib/llvm-16/bin/:$(PATH)
+endif
+
 SYSTEM_LIBS = zlib ffi libevent
 ifeq (,$(filter bullseye,$(DIST)))
 SYSTEM_LIBS += nspr vpx

@@ -1,3 +1,26 @@
+firefox (131.0.2-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2024-51, also known as CVE-2024-9680.
+
+  * debian/rules:
+    - Fixed manual page header for firefox-esr.
+    - Use a single virtualenv for preprocessing and build.
+    - Get CXXFLAGS from dpkg-buildflags directly instead of deriving it
+      from CFLAGS.
+  * debian/iceweasel.*: Remove the remaining iceweasel files.
+  * debian/control*:
+    - Remove unnecessary dependency on autotools-dev.
+    - Remove explicit dependency on dpkg-dev.
+    - Remove Breaks: xul-ext-torbutton. The package was removed in bug
+      #796316, 9 years ago.
+    - Remove build dependency on yasm.
+  * debian/browser.lintian-overrides.in: Updated.
+  * debian/source/lintian-overrides: Updated.
+  * debian/copyright: Updated.
+
+ -- Mike Hommey <glandium@debian.org>  Thu, 10 Oct 2024 06:33:04 +0900
+
 firefox (131.0-1) unstable; urgency=medium
 
   * New upstream release.

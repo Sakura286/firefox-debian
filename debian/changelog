@@ -1,3 +1,16 @@
+firefox-esr (128.3.1esr-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2024-51, also known as CVE-2024-9680.
+
+  * debian/rules: Get CXXFLAGS from dpkg-buildflags directly instead of
+    deriving it from CFLAGS.
+  * debian/control*: Remove build dependency on yasm.
+  * debian/browser.lintian-overrides.in: Adjust lintian overrides for
+    the lintian version in unstable.
+
+ -- Mike Hommey <glandium@debian.org>  Thu, 10 Oct 2024 05:46:02 +0900
+
 firefox-esr (128.3.0esr-2) unstable; urgency=medium
 
   * debian/watch: Refreshed for firefox-esr.

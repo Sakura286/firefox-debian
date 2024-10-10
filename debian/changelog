@@ -1,17 +1,15 @@
-firefox-esr (128.3.1esr-2~deb11u1) UNRELEASED; urgency=medium
+firefox-esr (128.3.1esr-1~deb11u1) UNRELEASED; urgency=medium
 
-  * Backport to bullseye.
-
- -- Emilio Pozuelo Monfort <pochu@debian.org>  Thu, 10 Oct 2024 10:57:14 +0200
-
-firefox-esr (128.3.1esr-2) unstable; urgency=medium
-
+  [ Mike Hommey ]
   * debian/rules: Exclude -g from CXXFLAGS too. It's handled by the upstream
     build system, and leaving it there breaks the build on 32-bits platforms
     because the debug info is just too large to handle for the address space.
     That's how it was before the changes in 128.3.1esr-1 anyways.
 
- -- Mike Hommey <glandium@debian.org>  Thu, 10 Oct 2024 11:17:26 +0900
+  [ Emilio Pozuelo Monfort ]
+  * Backport to bullseye.
+
+ -- Emilio Pozuelo Monfort <pochu@debian.org>  Thu, 10 Oct 2024 10:57:14 +0200
 
 firefox-esr (128.3.1esr-1) unstable; urgency=medium
 

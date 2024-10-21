@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = AI Chatbot
+menu-view-review-checker =
+    .label = Recensionsgranskare
 
 ## Labels for sidebar history panel
 
@@ -50,6 +52,14 @@ sidebar-horizontal-tabs =
     .label = Horisontella flikar
 sidebar-customize-tabs-header =
     .label = Tabbinställningar
+sidebar-customize-button-header =
+    .label = Knapp för sidofält
+sidebar-customize-position-header =
+    .label = Sidofältets position
+sidebar-visibility-setting-always-show =
+    .label = Expandera och komprimera sidofältet
+sidebar-visibility-setting-hide-sidebar =
+    .label = Visa och dölj sidofält
 sidebar-customize-settings-header =
     .label = Inställningar för sidofält
 sidebar-visibility-always-show =
@@ -95,6 +105,8 @@ sidebar-menu-bookmarks-label =
     .label = Bokmärken
 sidebar-menu-customize-label =
     .label = Anpassa sidofält
+sidebar-menu-review-checker-label =
+    .label = Recensionsgranskare
 
 ## Headings for sidebar menu panels.
 
@@ -104,6 +116,14 @@ sidebar-menu-history-header =
     .heading = Historik
 sidebar-menu-syncedtabs-header =
     .heading = Flikar från andra enheter
+sidebar-panel-header-close-button =
+    .tooltiptext = Stäng
+
+## Titles for sidebar menu panels.
+
+sidebar-customize-title = Anpassa sidofält
+sidebar-history-title = Historik
+sidebar-syncedtabs-title = Flikar från andra enheter
 
 ## Context for closing synced tabs when hovering over the items
 
@@ -113,3 +133,26 @@ sidebar-menu-syncedtabs-header =
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = Stäng fliken på { $deviceName }
+
+## Tooltips for the sidebar toolbar button.
+
+sidebar-toolbar-expand-sidebar =
+    .tooltiptext = Expandera sidofältet
+sidebar-toolbar-collapse-sidebar =
+    .tooltiptext = Komprimera sidofältet
+sidebar-toolbar-show-sidebar =
+    .tooltiptext = Visa sidofält
+sidebar-toolbar-hide-sidebar =
+    .tooltiptext = Dölj sidofält
+sidebar-widget-expand-sidebar =
+    .tooltiptext = Expandera sidofältet
+    .label = Sidofält
+sidebar-widget-collapse-sidebar =
+    .tooltiptext = Komprimera sidofältet
+    .label = Sidofält
+sidebar-widget-show-sidebar =
+    .tooltiptext = Visa sidofält
+    .label = Sidofält
+sidebar-widget-hide-sidebar =
+    .tooltiptext = Dölj sidofält
+    .label = Sidofält

@@ -251,6 +251,9 @@ device-migration-fxa-spotlight-older-device-primary-button = Utwórz konto
 device-migration-fxa-spotlight-getting-new-device-header-2 = Będziesz mieć nowe urządzenie?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Wykonaj kilka prostych kroków, aby mieć przy sobie zakładki, historię i hasła, gdy zaczniesz korzystać z nowego urządzenia.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Jak utworzyć kopię zapasową
+device-migration-fxa-spotlight-sync-header = Przeglądaj bez żadnych przerw
+device-migration-fxa-spotlight-sync-body = Synchronizuj wszystkie ważne dane za pomocą szyfrowania — takie jak zakładki i hasła. Możesz je mieć wszędzie tam, gdzie używasz { -brand-product-name(case: "acc") }.
+device-migration-fxa-spotlight-sync-primary-button = Zacznij teraz
 
 ## Set as Default PDF Reader Infobar
 
@@ -287,3 +290,21 @@ tail-fox-spotlight-title = Niech nie siedzą Ci na ogonie
 tail-fox-spotlight-subtitle = Pożegnaj irytujące reklamy z elementami śledzącymi i ciesz się bezpieczniejszym, szybszym Internetem.
 tail-fox-spotlight-primary-button = Otwieraj odnośniki w { -brand-short-name(case: "loc") }
 tail-fox-spotlight-secondary-button = Nie teraz
+
+## Root Certificate Succession Infobar
+
+root-certificate-succession-infobar-january-message = <strong>Starsze wersje { -brand-short-name(case: "gen") } mogą zacząć mieć problemy po 14 stycznia 2025.</strong>
+root-certificate-succession-infobar-march-message = <strong>Zaktualizuj, aby móc nadal korzystać z { -brand-short-name(case: "gen") } po 14 marca 2025.</strong>
+root-certificate-succession-infobar-link = Dlaczego muszę zaktualizować?
+root-certificate-succession-infobar-primary-button =
+    .label = Zaktualizuj teraz
+    .accesskey = a
+root-certificate-succession-infobar-secondary-button =
+    .label = Później
+    .accesskey = P
+
+## FxA Menu Message variants
+
+fxa-menu-message-close-button =
+    .title = Zamknij
+    .aria-label = Zamknij

@@ -60,3 +60,74 @@ genai-input-ask-generic =
 # $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = Consultar { $provider }…
+genai-shortcuts-hide =
+    .label = Ocultar atalho de chatbot
+
+## Chatbot header
+
+genai-chatbot-title = Chatbot de inteligência artificial
+genai-header-provider-menu =
+    .title = Escolha um chatbot
+genai-header-options-button =
+    .title = Abrir menu
+genai-header-close-button =
+    .title = Fechar
+genai-provider-view-details =
+    .label = Ver detalhes do chatbot
+genai-provider-about-chatbots =
+    .label = Informações sobre estes chatbots
+genai-options-reload-generic =
+    .label = Recarregar chatbot de inteligência artificial
+# $provider (string) - name of the provider
+genai-options-reload-provider =
+    .label = Recarregar { $provider }
+genai-options-show-shortcut =
+    .label = Exibir atalho ao selecionar texto
+genai-options-hide-shortcut =
+    .label = Ocultar atalho ao selecionar texto
+genai-options-about-chatbot =
+    .label = Informações sobre chatbots de inteligência artificial no { -brand-short-name }
+
+## Chatbot onboarding
+
+genai-onboarding-header = Resuma, tenha ideias e muito mais enquanto navega
+# "Switch anytime" refers to allowing the user to switch to a different chatbot.
+genai-onboarding-description = Escolha um robô de conversa de inteligência artificial para usar no painel lateral do { -brand-short-name }. Mostramos detalhes sobre cada chatbot quando você seleciona. Mude quando quiser. <a data-l10n-name="learn-more">Saiba mais</a>
+genai-onboarding-primary = Continuar
+genai-onboarding-secondary = Fechar
+genai-onboarding-claude-tooltip =
+    .title = Anthropic Claude
+genai-onboarding-claude-learn = Saiba mais sobre o Claude
+genai-onboarding-chatgpt-tooltip =
+    .title = ChatGPT
+genai-onboarding-chatgpt-learn = Saiba mais sobre o ChatGPT
+genai-onboarding-gemini-tooltip =
+    .title = Google Gemini
+genai-onboarding-gemini-learn = Saiba mais sobre o Gemini
+genai-onboarding-huggingchat-tooltip =
+    .title = HuggingChat
+genai-onboarding-huggingchat-learn = Saiba mais sobre o HuggingChat
+genai-onboarding-lechat-tooltip =
+    .title = Le Chat Mistral
+genai-onboarding-lechat-learn = Saiba mais sobre o Le Chat
+genai-onboarding-select-header = Selecione texto para ver sugestões
+genai-onboarding-select-description = Ao selecionar texto, sugerimos consultas que você pode enviar ao chatbot. Você também pode escrever suas próprias consultas.
+genai-onboarding-select-primary = Comece a conversar
+
+## Chatbot onboarding choices
+## These describe features/capabilities of chatbot providers. These are not buttons/actions.
+
+genai-onboarding-claude-generate = Geração de texto e código
+genai-onboarding-claude-analyze = Análise de documentos e imagens
+genai-onboarding-claude-price = Opções gratuito e pago, precisa ter conta
+genai-onboarding-chatgpt-generate = Geração de texto, imagens e código
+genai-onboarding-chatgpt-analyze = Análise de documentos e imagens
+genai-onboarding-chatgpt-price = Opções gratuito e pago, precisa ter conta em alguns países e tarefas
+genai-onboarding-gemini-generate = Geração de texto, imagens e código
+genai-onboarding-gemini-analyze = Análise de imagens (gratuito) e documentos (pago)
+genai-onboarding-gemini-price = Opções gratuito e pago, precisa ter conta
+genai-onboarding-huggingchat-generate = Geração de texto e código
+genai-onboarding-huggingchat-switch = Alterne entre um conjunto diverso de modelos abertos
+genai-onboarding-huggingchat-price = Gratuito, precisa ter conta para algumas tarefas
+genai-onboarding-lechat-generate = Geração de texto e código
+genai-onboarding-lechat-price = Gratuito, precisa ter conta

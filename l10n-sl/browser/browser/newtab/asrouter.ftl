@@ -252,6 +252,9 @@ device-migration-fxa-spotlight-older-device-primary-button = Ustvarite račun
 device-migration-fxa-spotlight-getting-new-device-header-2 = Se vam obeta nov računalnik?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Z nekaj preprostimi koraki si preselite zaznamke, zgodovino in gesla s seboj, ko začnete uporabljati novo napravo.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Kako varnostno kopirati podatke
+device-migration-fxa-spotlight-sync-header = Brskajte brez zamujenih trenutkov
+device-migration-fxa-spotlight-sync-body = Varno sinhronizirajte vse svoje pomembne podatke, kot so zaznamki in gesla. Do vseh lahko dostopate, kjerkoli uporabljate { -brand-product-name }.
+device-migration-fxa-spotlight-sync-primary-button = Začnite
 
 ## Set as Default PDF Reader Infobar
 
@@ -288,3 +291,21 @@ tail-fox-spotlight-title = Spravite nadležne sledilce s svoje sledi
 tail-fox-spotlight-subtitle = Poslovite se od nadležnega sledenja oglasov in se prepustite varnejšemu in hitrejšemu internetu.
 tail-fox-spotlight-primary-button = Odpiraj povezave v { -brand-short-name(sklon: "mestnik") }
 tail-fox-spotlight-secondary-button = Ne zdaj
+
+## Root Certificate Succession Infobar
+
+root-certificate-succession-infobar-january-message = <strong>V starejših različicah { -brand-short-name(sklon: "rodilnik") } se bodo po 14. januarju 2025 morda pojavile težave.</strong>
+root-certificate-succession-infobar-march-message = <strong>Posodobite za nemoteno uporabo { -brand-short-name(sklon: "rodilnik") } tudi po 14. marcu 2025.</strong>
+root-certificate-succession-infobar-link = Zakaj moram izvesti posodobitev?
+root-certificate-succession-infobar-primary-button =
+    .label = Posodobi zdaj
+    .accesskey = P
+root-certificate-succession-infobar-secondary-button =
+    .label = Pozneje
+    .accesskey = n
+
+## FxA Menu Message variants
+
+fxa-menu-message-close-button =
+    .title = Zapri
+    .aria-label = Zapri

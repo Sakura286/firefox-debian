@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = Sgwrsfot AI
+menu-view-review-checker =
+    .label = Gwirydd Adolygiadau
 
 ## Labels for sidebar history panel
 
@@ -50,6 +52,14 @@ sidebar-horizontal-tabs =
     .label = Tabiau llorweddol
 sidebar-customize-tabs-header =
     .label = Gosodiadau tabiau
+sidebar-customize-button-header =
+    .label = Botwm bar ochr
+sidebar-customize-position-header =
+    .label = Safle'r bar ochr
+sidebar-visibility-setting-always-show =
+    .label = Ehangu a chau'r bar ochr
+sidebar-visibility-setting-hide-sidebar =
+    .label = Dangos a chuddio'r bar ochr
 sidebar-customize-settings-header =
     .label = Gosodiadau bariau ochr
 sidebar-visibility-always-show =
@@ -73,6 +83,10 @@ sidebar-context-menu-bookmark-tab =
     .label = Gosod Nod Tudalen i'r Tab…
 sidebar-context-menu-copy-link =
     .label = Copïo'r Ddolen
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab =
+    .label = Cau tab ar { $deviceName }
 
 ## Labels for sidebar history context menu items
 
@@ -91,6 +105,8 @@ sidebar-menu-bookmarks-label =
     .label = Nodau Tudalen
 sidebar-menu-customize-label =
     .label = Cyfaddasu'r bar offer
+sidebar-menu-review-checker-label =
+    .label = Gwirydd Adolygiadau
 
 ## Headings for sidebar menu panels.
 
@@ -100,3 +116,43 @@ sidebar-menu-history-header =
     .heading = Hanes
 sidebar-menu-syncedtabs-header =
     .heading = Tabiau o ddyfeisiau eraill
+sidebar-panel-header-close-button =
+    .tooltiptext = Cau
+
+## Titles for sidebar menu panels.
+
+sidebar-customize-title = Cyfaddasu'r bar offer
+sidebar-history-title = Hanes
+sidebar-syncedtabs-title = Tabiau o ddyfeisiau eraill
+
+## Context for closing synced tabs when hovering over the items
+
+# Context for hovering over the close tab button that will
+# send a push to the device to close said tab
+# Variables:
+#   $deviceName (String) - the name of the device the user is closing a tab for
+synced-tabs-context-close-tab-title =
+    .title = Cau tab ar { $deviceName }
+
+## Tooltips for the sidebar toolbar button.
+
+sidebar-toolbar-expand-sidebar =
+    .tooltiptext = Ehangu'r bar ochr
+sidebar-toolbar-collapse-sidebar =
+    .tooltiptext = Cau'r bar ochr
+sidebar-toolbar-show-sidebar =
+    .tooltiptext = Dangos y bar ochr
+sidebar-toolbar-hide-sidebar =
+    .tooltiptext = Cuddio'r bar ochr
+sidebar-widget-expand-sidebar =
+    .tooltiptext = Ehangu'r bar ochr
+    .label = Barrau Ochr
+sidebar-widget-collapse-sidebar =
+    .tooltiptext = Cau'r bar ochr
+    .label = Barrau Ochr
+sidebar-widget-show-sidebar =
+    .tooltiptext = Dangos y bar ochr
+    .label = Barrau Ochr
+sidebar-widget-hide-sidebar =
+    .tooltiptext = Cuddio'r bar ochr
+    .label = Barrau Ochr

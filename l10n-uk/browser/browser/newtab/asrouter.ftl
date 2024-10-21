@@ -249,6 +249,9 @@ device-migration-fxa-spotlight-older-device-primary-button = Створити о
 device-migration-fxa-spotlight-getting-new-device-header-2 = Новий пристрій у майбутньому?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Виконайте кілька простих кроків, щоб синхронізувати свої закладки, історію та паролі з іншими пристроями.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Як створити резервну копію моїх даних
+device-migration-fxa-spotlight-sync-header = Переглядайте, не пропускаючи жодного моменту
+device-migration-fxa-spotlight-sync-body = Синхронізуйте всю важливу інформацію із шифруванням, як-от закладки та паролі. Ви можете отримати доступ до синхронізованих даних всюди, де використовуєте { -brand-product-name }.
+device-migration-fxa-spotlight-sync-primary-button = Розпочати
 
 ## Set as Default PDF Reader Infobar
 
@@ -285,3 +288,21 @@ tail-fox-spotlight-title = Тримайте надокучливі елемен�
 tail-fox-spotlight-subtitle = Попрощайтеся з надокучливим стеженням реклами та приготуйтеся до безпечнішої та швидшої роботи в інтернеті.
 tail-fox-spotlight-primary-button = Відкривати посилання в { -brand-short-name }
 tail-fox-spotlight-secondary-button = Не зараз
+
+## Root Certificate Succession Infobar
+
+root-certificate-succession-infobar-january-message = <strong>Починаючи з 14 січня 2025 року, в старіших версіях { -brand-short-name } можуть виникати проблеми.</strong>
+root-certificate-succession-infobar-march-message = <strong>Оновіть, щоб і надалі використовувати { -brand-short-name } після 14 березня 2025 року.</strong>
+root-certificate-succession-infobar-link = Чому мені потрібно оновлювати?
+root-certificate-succession-infobar-primary-button =
+    .label = Оновити зараз
+    .accesskey = О
+root-certificate-succession-infobar-secondary-button =
+    .label = Пізніше
+    .accesskey = П
+
+## FxA Menu Message variants
+
+fxa-menu-message-close-button =
+    .title = Закрити
+    .aria-label = З

@@ -175,13 +175,13 @@ firefoxview-cfr-primarybutton = Δοκιμή
 firefoxview-cfr-secondarybutton = Όχι τώρα
     .accesskey = χ
 firefoxview-cfr-header-v2 = Συνεχίστε γρήγορα από εκεί που σταματήσατε
-firefoxview-cfr-body-v2 = Βρείτε ξανά τις καρτέλες που έκλεισαν πρόσφατα και κάντε απρόσκοπτη εναλλαγή μεταξύ συσκευών με την { -firefoxview-brand-name }.
+firefoxview-cfr-body-v2 = Βρείτε ξανά τις καρτέλες που έκλεισαν πρόσφατα και κάντε απρόσκοπτη εναλλαγή μεταξύ συσκευών με την { -firefoxview-brand-name(case: "nom") }.
 
 ## Firefox View Spotlight
 
-firefoxview-spotlight-promo-title = Πείτε «γεια» στην { -firefoxview-brand-name }
+firefoxview-spotlight-promo-title = Πείτε «γεια» στην { -firefoxview-brand-name(case: "nom") }
 # “Poof” refers to the expression to convey when something or someone suddenly disappears, or in this case, reappears. For example, “Poof, it’s gone.”
-firefoxview-spotlight-promo-subtitle = Θέλετε αυτήν την ανοικτή καρτέλα στο τηλέφωνό σας; Αρπάξτε την. Χρειάζεστε αυτόν τον ιστότοπο που μόλις επισκεφτήκατε; Πουφ, επέστρεψε με την { -firefoxview-brand-name }.
+firefoxview-spotlight-promo-subtitle = Θέλετε αυτήν την ανοικτή καρτέλα στο τηλέφωνό σας; Αρπάξτε την. Χρειάζεστε αυτόν τον ιστότοπο που μόλις επισκεφτήκατε; Eπέστρεψε μαγικά με την { -firefoxview-brand-name(case: "nom") }.
 firefoxview-spotlight-promo-primarybutton = Δείτε πώς λειτουργεί
 firefoxview-spotlight-promo-secondarybutton = Παράλειψη
 
@@ -245,6 +245,9 @@ device-migration-fxa-spotlight-older-device-primary-button = Δημιουργί�
 device-migration-fxa-spotlight-getting-new-device-header-2 = Νέα συσκευή στο μέλλον;
 device-migration-fxa-spotlight-getting-new-device-body-2 = Ακολουθήστε μερικά απλά βήματα για να έχετε μαζί σας τους σελιδοδείκτες, το ιστορικό και τους κωδικούς πρόσβασής σας όταν ξεκινάτε σε μια νέα συσκευή.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Δημιουργία αντιγράφων ασφαλείας δεδομένων
+device-migration-fxa-spotlight-sync-header = Περιηγηθείτε χωρίς να χάσετε λεπτό
+device-migration-fxa-spotlight-sync-body = Συγχρονίστε όλα τα σημαντικά δεδομένα σας με κρυπτογράφηση — όπως σελιδοδείκτες και κωδικούς πρόσβασης. Μπορείτε να φέρετε τα πάντα σε όποια συσκευή χρησιμοποιείτε το { -brand-product-name }.
+device-migration-fxa-spotlight-sync-primary-button = Ξεκινήστε
 
 ## Set as Default PDF Reader Infobar
 
@@ -281,3 +284,21 @@ tail-fox-spotlight-title = Κρατήστε μακριά τους ενοχλητ
 tail-fox-spotlight-subtitle = Πείτε αντίο στους ενοχλητικούς ιχνηλάτες διαφημίσεων και απολαύστε μια πιο ασφαλή και γρήγορη εμπειρία στο διαδίκτυο.
 tail-fox-spotlight-primary-button = Άνοιγμα συνδέσμων με το { -brand-short-name }
 tail-fox-spotlight-secondary-button = Όχι τώρα
+
+## Root Certificate Succession Infobar
+
+root-certificate-succession-infobar-january-message = <strong>Οι παλαιότερες εκδόσεις του { -brand-short-name } ίσως αρχίσουν να έχουν προβλήματα στις 14 Ιανουαρίου 2025.</strong>
+root-certificate-succession-infobar-march-message = <strong>Κάντε ενημέρωση για να συνεχίσετε τη χρήση του { -brand-short-name } μετά τις 14 Μαρτίου 2025.</strong>
+root-certificate-succession-infobar-link = Γιατί πρέπει να κάνω ενημέρωση;
+root-certificate-succession-infobar-primary-button =
+    .label = Ενημέρωση τώρα
+    .accesskey = Ε
+root-certificate-succession-infobar-secondary-button =
+    .label = Αργότερα
+    .accesskey = Α
+
+## FxA Menu Message variants
+
+fxa-menu-message-close-button =
+    .title = Κλείσιμο
+    .aria-label = Κλείσιμο

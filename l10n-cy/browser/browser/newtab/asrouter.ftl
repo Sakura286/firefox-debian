@@ -258,6 +258,9 @@ device-migration-fxa-spotlight-older-device-primary-button = Crëwch gyfrif
 device-migration-fxa-spotlight-getting-new-device-header-2 = Dyfais newydd yn eich dyfodol?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Dilynwch ychydig o gamau syml i ddod â'ch nodau tudalen, hanes, a chyfrineiriau gyda chi pan fyddwch chi'n dechrau ar ddyfais newydd.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Sut i wneud copi wrth gefn o fy nata
+device-migration-fxa-spotlight-sync-header = Pori'n ddi-lol
+device-migration-fxa-spotlight-sync-body = Cydweddwch eich holl fanylion pwysig gydag amgryptio - fel nodau tudalen a chyfrineiriau. Gallwch amlygu popeth lle bynnag rydych yn defnyddio { -brand-product-name }.
+device-migration-fxa-spotlight-sync-primary-button = Cychwyn arni
 
 ## Set as Default PDF Reader Infobar
 
@@ -294,3 +297,21 @@ tail-fox-spotlight-title = Cadw tracwyr blin oddi ar eich cefn
 tail-fox-spotlight-subtitle = Ffarweliwch â thracwyr hysbysebion annifyr a symud i brofiad rhyngrwyd mwy diogel a chyflym.
 tail-fox-spotlight-primary-button = Agor fy nolenni gyda { -brand-short-name }
 tail-fox-spotlight-secondary-button = Nid nawr
+
+## Root Certificate Succession Infobar
+
+root-certificate-succession-infobar-january-message = <strong>Mae'n bosib y bydd fersiynau hŷn o { -brand-short-name } yn dechrau cael problemau ar Ionawr 14, 2025.</strong>
+root-certificate-succession-infobar-march-message = <strong>Diweddarwch i barhau i ddefnyddio { -brand-short-name } ar ôl Mawrth 14, 2025.</strong>
+root-certificate-succession-infobar-link = Pam fod angen i mi ddiweddaru?
+root-certificate-succession-infobar-primary-button =
+    .label = Diweddarwch nawr
+    .accesskey = D
+root-certificate-succession-infobar-secondary-button =
+    .label = Yn hwyrach
+    .accesskey = Y
+
+## FxA Menu Message variants
+
+fxa-menu-message-close-button =
+    .title = Cau
+    .aria-label = Cau

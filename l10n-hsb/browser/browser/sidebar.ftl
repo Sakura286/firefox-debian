@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = AI Chatbot
+menu-view-review-checker =
+    .label = Kontrola pohódnoćenjow
 
 ## Labels for sidebar history panel
 
@@ -50,6 +52,14 @@ sidebar-horizontal-tabs =
     .label = Horicontalne rajtarki
 sidebar-customize-tabs-header =
     .label = Nastajenja rajtarkow
+sidebar-customize-button-header =
+    .label = Tłóčatko bóčnicy
+sidebar-customize-position-header =
+    .label = Pozicija bóčnicy
+sidebar-visibility-setting-always-show =
+    .label = Bóčnicu pokazać a schować
+sidebar-visibility-setting-hide-sidebar =
+    .label = Bóčnicu pokazać a schować
 sidebar-customize-settings-header =
     .label = Nastajenja bóčnicy
 sidebar-visibility-always-show =
@@ -95,6 +105,8 @@ sidebar-menu-bookmarks-label =
     .label = Zapołožki
 sidebar-menu-customize-label =
     .label = Bóčnicu přiměrić
+sidebar-menu-review-checker-label =
+    .label = Kontrola pohódnoćenjow
 
 ## Headings for sidebar menu panels.
 
@@ -104,6 +116,14 @@ sidebar-menu-history-header =
     .heading = Historija
 sidebar-menu-syncedtabs-header =
     .heading = Rajtarki z druhich gratow
+sidebar-panel-header-close-button =
+    .tooltiptext = Začinić
+
+## Titles for sidebar menu panels.
+
+sidebar-customize-title = Bóčnicu přiměrić
+sidebar-history-title = Historija
+sidebar-syncedtabs-title = Rajtarki z druhich gratow
 
 ## Context for closing synced tabs when hovering over the items
 
@@ -113,3 +133,26 @@ sidebar-menu-syncedtabs-header =
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = Rajtark na { $deviceName } začinić
+
+## Tooltips for the sidebar toolbar button.
+
+sidebar-toolbar-expand-sidebar =
+    .tooltiptext = Bóčnicu pokazać
+sidebar-toolbar-collapse-sidebar =
+    .tooltiptext = Bóčnicu schować
+sidebar-toolbar-show-sidebar =
+    .tooltiptext = Bóčnicu pokazać
+sidebar-toolbar-hide-sidebar =
+    .tooltiptext = Bóčnicu schować
+sidebar-widget-expand-sidebar =
+    .tooltiptext = Bóčnicu pokazać
+    .label = Bóčnicy
+sidebar-widget-collapse-sidebar =
+    .tooltiptext = Bóčnicu schować
+    .label = Bóčnicy
+sidebar-widget-show-sidebar =
+    .tooltiptext = Bóčnicu pokazać
+    .label = Bóčnicy
+sidebar-widget-hide-sidebar =
+    .tooltiptext = Bóčnicu schować
+    .label = Bóčnicy

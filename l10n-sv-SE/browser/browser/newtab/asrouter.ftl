@@ -246,6 +246,9 @@ device-migration-fxa-spotlight-older-device-primary-button = Skapa ett konto
 device-migration-fxa-spotlight-getting-new-device-header-2 = Tänker du skaffa en ny enhet i framtiden?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Följ några enkla steg för att ta med dig dina bokmärken, historik och lösenord när du kommer igång med en ny enhet.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Hur man säkerhetskopierar mina data
+device-migration-fxa-spotlight-sync-header = Surfa utan att missa något viktigt
+device-migration-fxa-spotlight-sync-body = Synkronisera all din viktiga information med kryptering — som bokmärken och lösenord. Du kan hämta allt var som helst där du använder { -brand-product-name }.
+device-migration-fxa-spotlight-sync-primary-button = Kom igång
 
 ## Set as Default PDF Reader Infobar
 
@@ -282,3 +285,21 @@ tail-fox-spotlight-title = Håll oönskade spårare borta
 tail-fox-spotlight-subtitle = Säg adjö till irriterande annonsspårare och njut av en säkrare, snabb internetupplevelse.
 tail-fox-spotlight-primary-button = Öppna mina länkar med { -brand-short-name }
 tail-fox-spotlight-secondary-button = Inte nu
+
+## Root Certificate Succession Infobar
+
+root-certificate-succession-infobar-january-message = <strong>Äldre versioner av { -brand-short-name } kan börja få problem den 14 januari 2025.</strong>
+root-certificate-succession-infobar-march-message = <strong>Uppdatera för att fortsätta använda { -brand-short-name } efter den 14 mars 2025.</strong>
+root-certificate-succession-infobar-link = Varför behöver jag uppdatera?
+root-certificate-succession-infobar-primary-button =
+    .label = Uppdatera nu
+    .accesskey = U
+root-certificate-succession-infobar-secondary-button =
+    .label = Senare
+    .accesskey = S
+
+## FxA Menu Message variants
+
+fxa-menu-message-close-button =
+    .title = Stäng
+    .aria-label = Stäng

@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = Чат-бот з ШІ
+menu-view-review-checker =
+    .label = Засіб перевірки відгуків
 
 ## Labels for sidebar history panel
 
@@ -50,6 +52,14 @@ sidebar-horizontal-tabs =
     .label = Горизонтальні вкладки
 sidebar-customize-tabs-header =
     .label = Налаштування вкладок
+sidebar-customize-button-header =
+    .label = Кнопка бічної панелі
+sidebar-customize-position-header =
+    .label = Розташування бічної панелі
+sidebar-visibility-setting-always-show =
+    .label = Розгорнути та згорнути бічну панель
+sidebar-visibility-setting-hide-sidebar =
+    .label = Показати та приховати бічну панель
 sidebar-customize-settings-header =
     .label = Налаштування бічної панелі
 sidebar-visibility-always-show =
@@ -95,6 +105,8 @@ sidebar-menu-bookmarks-label =
     .label = Закладки
 sidebar-menu-customize-label =
     .label = Налаштувати бічну панель
+sidebar-menu-review-checker-label =
+    .label = Засіб перевірки відгуків
 
 ## Headings for sidebar menu panels.
 
@@ -104,6 +116,14 @@ sidebar-menu-history-header =
     .heading = Історія
 sidebar-menu-syncedtabs-header =
     .heading = Вкладки з інших пристроїв
+sidebar-panel-header-close-button =
+    .tooltiptext = Закрити
+
+## Titles for sidebar menu panels.
+
+sidebar-customize-title = Налаштувати бічну панель
+sidebar-history-title = Історія
+sidebar-syncedtabs-title = Вкладки з інших пристроїв
 
 ## Context for closing synced tabs when hovering over the items
 
@@ -113,3 +133,18 @@ sidebar-menu-syncedtabs-header =
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = Закрити вкладку на { $deviceName }
+
+## Tooltips for the sidebar toolbar widget.
+
+sidebar-widget-expand-sidebar =
+    .tooltiptext = Розгорнути бічну панель
+    .label = Бічні панелі
+sidebar-widget-collapse-sidebar =
+    .tooltiptext = Згорнути бічну панель
+    .label = Бічні панелі
+sidebar-widget-show-sidebar =
+    .tooltiptext = Показати бічну панель
+    .label = Бічні панелі
+sidebar-widget-hide-sidebar =
+    .tooltiptext = Сховати бічну панель
+    .label = Бічні панелі

@@ -243,6 +243,9 @@ device-migration-fxa-spotlight-older-device-primary-button = Tạo tài khoản
 device-migration-fxa-spotlight-getting-new-device-header-2 = Thiết bị mới trong tương lai của bạn?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Hãy làm theo một số bước đơn giản để mang theo dấu trang, lịch sử và mật khẩu khi bạn bắt đầu sử dụng thiết bị mới.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Làm thế nào để sao lưu dữ liệu của tôi
+device-migration-fxa-spotlight-sync-header = Duyệt mà không bỏ lỡ nhịp nào
+device-migration-fxa-spotlight-sync-body = Đồng bộ hóa tất cả thông tin quan trọng của bạn bằng mã hóa — như dấu trang và mật khẩu. Bạn có thể tìm thấy mọi thứ bất cứ nơi nào bạn sử dụng { -brand-product-name }.
+device-migration-fxa-spotlight-sync-primary-button = Bắt đầu
 
 ## Set as Default PDF Reader Infobar
 
@@ -279,3 +282,21 @@ tail-fox-spotlight-title = Loại bỏ những trình theo dõi phiền toái ph
 tail-fox-spotlight-subtitle = Nói lời tạm biệt với những trình theo dõi quảng cáo phiền toái và tận hưởng trải nghiệm Internet nhanh chóng, an toàn hơn.
 tail-fox-spotlight-primary-button = Mở liên kết của tôi bằng { -brand-short-name }
 tail-fox-spotlight-secondary-button = Không phải bây giờ
+
+## Root Certificate Succession Infobar
+
+root-certificate-succession-infobar-january-message = <strong>Các phiên bản cũ hơn của { -brand-short-name } có thể bắt đầu gặp sự cố vào ngày 14 tháng 1 năm 2025.</strong>
+root-certificate-succession-infobar-march-message = <strong>Cập nhật để tiếp tục sử dụng { -brand-short-name } sau ngày 14 tháng 3 năm 2025.</strong>
+root-certificate-succession-infobar-link = Tại sao tôi cần cập nhật?
+root-certificate-succession-infobar-primary-button =
+    .label = Cập nhật ngay
+    .accesskey = U
+root-certificate-succession-infobar-secondary-button =
+    .label = Để sau
+    .accesskey = L
+
+## FxA Menu Message variants
+
+fxa-menu-message-close-button =
+    .title = Đóng
+    .aria-label = Đóng

@@ -608,9 +608,42 @@ urlbar-result-action-calculator-result = = { $result }
 
 ## Strings used for buttons in the urlbar
 
+# Searchmode Switcher button
+# Variables:
+#   $engine (String): the current default search engine.
+urlbar-searchmode-button =
+    .label = { $engine }, scegli un motore di ricerca
+    .tooltiptext = { $engine }, scegli un motore di ricerca
+urlbar-searchmode-dropmarker =
+    .tooltiptext = Scegli un motore di ricerca
+urlbar-searchmode-bookmarks =
+    .label = Segnalibri
+urlbar-searchmode-tabs =
+    .label = Schede
+urlbar-searchmode-history =
+    .label = Cronologia
+urlbar-searchmode-actions =
+    .label = Azioni
+urlbar-searchmode-exit-button =
+    .tooltiptext = Chiudi
+
+urlbar-searchmode-popup-description = Adesso cerca con:
+urlbar-searchmode-popup-search-settings = Impostazioni ricerca
+
 # Label prompting user to search with a particular search engine.
 #  $engine (String): the name of a search engine that searches a specific site
 urlbar-result-search-with = Cerca con { $engine }
+
+# Label for the urlbar result row, prompting the user to use a local keyword to enter search mode.
+#  $keywords (String): the restrict keyword to enter search mode.
+#  $localSearchMode (String): the local search mode (history, tabs, bookmarks,
+#  or actions) to search with.
+urlbar-result-search-with-local-search-mode = { $keywords } - Cerca { $localSearchMode }
+
+# Label for the urlbar result row, prompting the user to use engine keywords to enter search mode.
+#  $keywords (String): the default keyword and user's set keyword if available
+#  $engine (String): the name of a search engine
+urlbar-result-search-with-engine-keywords = {$keywords} - Cerca con { $engine }
 
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".
@@ -946,6 +979,7 @@ content-analysis-panel-title = Protezione dati
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
 content-analysis-panel-text = La tua organizzazione utilizza { $agentName } per proteggersi da eventuali perdite di dati. <a data-l10n-name="info">Ulteriori informazioni</a>
+content-analysis-panel-text-styled = La tua organizzazione utilizza <b>{ $agentName }</b> per proteggersi da eventuali perdite di dati. <a data-l10n-name="info">Ulteriori informazioni</a>
 
 ## Unified extensions (toolbar) button
 
@@ -1010,6 +1044,8 @@ firefox-relay-offer-legal-notice = Facendo clic su “Utilizza alias di posta el
 popup-notification-addon-install-unsigned =
     .value = (non verificato)
 popup-notification-xpinstall-prompt-learn-more = Scopri come installare componenti aggiuntivi in completa sicurezza
+
+popup-notification-xpinstall-prompt-block-url = Mostra dettagli
 
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =

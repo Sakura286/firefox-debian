@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = ЖИ чатботы
+menu-view-review-checker =
+    .label = Пікірлерді тексеру
 
 ## Labels for sidebar history panel
 
@@ -50,6 +52,14 @@ sidebar-horizontal-tabs =
     .label = Горизонталды беттер
 sidebar-customize-tabs-header =
     .label = Бет баптаулары
+sidebar-customize-button-header =
+    .label = Бүйір панелі батырмасы
+sidebar-customize-position-header =
+    .label = Бүйір панелі орналасуы
+sidebar-visibility-setting-always-show =
+    .label = Бүйір панелін жазық қылу және бүктеу
+sidebar-visibility-setting-hide-sidebar =
+    .label = Бүйір панелін көрсету және жасыру
 sidebar-customize-settings-header =
     .label = Бүйір панель баптаулары
 sidebar-visibility-always-show =
@@ -95,6 +105,8 @@ sidebar-menu-bookmarks-label =
     .label = Бетбелгілер
 sidebar-menu-customize-label =
     .label = Бүйір панелін баптау
+sidebar-menu-review-checker-label =
+    .label = Пікірлерді тексеру
 
 ## Headings for sidebar menu panels.
 
@@ -104,6 +116,14 @@ sidebar-menu-history-header =
     .heading = Тарих
 sidebar-menu-syncedtabs-header =
     .heading = Басқа құрылғылардан беттер
+sidebar-panel-header-close-button =
+    .tooltiptext = Жабу
+
+## Titles for sidebar menu panels.
+
+sidebar-customize-title = Бүйір панелін баптау
+sidebar-history-title = Тарих
+sidebar-syncedtabs-title = Басқа құрылғылардан беттер
 
 ## Context for closing synced tabs when hovering over the items
 
@@ -113,3 +133,18 @@ sidebar-menu-syncedtabs-header =
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = { $deviceName } құрылғыдағы бетті жабу
+
+## Tooltips for the sidebar toolbar widget.
+
+sidebar-widget-expand-sidebar =
+    .tooltiptext = Бүйір панелін жазық қылу
+    .label = Бүйір панельдер
+sidebar-widget-collapse-sidebar =
+    .tooltiptext = Бүйір панелін бүктеу
+    .label = Бүйір панельдер
+sidebar-widget-show-sidebar =
+    .tooltiptext = Бүйір панелін көрсету
+    .label = Бүйір панельдер
+sidebar-widget-hide-sidebar =
+    .tooltiptext = Бүйір панелін жасыру
+    .label = Бүйір панельдер

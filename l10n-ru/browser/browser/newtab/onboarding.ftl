@@ -375,3 +375,43 @@ onboarding-new-user-survey-familiarity-based-option-1 = Я новичок
 onboarding-new-user-survey-familiarity-based-option-2 = Пользовался несколько раз
 onboarding-new-user-survey-familiarity-based-option-3 = Очень хорошо знаком
 onboarding-new-user-survey-familiarity-based-option-4 = Я пользовался им в прошлом, но прошло много времени
+
+## UI strings for the sidebar and vertical tabs
+
+# Setup screen for vertical tabs
+onboarding-new-tabs-title = Расскажите нам, где вы хотите видеть свои вкладки
+# Setup screen for vertical tabs - "Switch it up" refers to switching between horizontal and vertical tabs.
+onboarding-new-tabs-subtitle = Включите это, когда захотите, в настройках боковой панели.
+# Text underneath an image used for selecting browser tabs to appear on the side of the browser.
+onboarding-new-vertical-tabs-label = Вкладки сбоку
+# Text underneath an image used for selecting browser tabs to appear at the top of the browser.
+onboarding-new-horizontal-tabs-label = Вкладки вверху
+# Setup screen for vertical tabs for existing users
+onboarding-existing-tabs-title = Вертикальные вкладки уже здесь
+# Setup screen for vertical tabs for existing users
+onboarding-existing-tabs-title2 = Представляем вертикальные вкладки
+# Setup screen for vertical tabs for existing users - "Switch it up" refers to switching between horizontal and vertical tabs.
+onboarding-existing-tabs-subtitle = Попробуйте свои вкладки сбоку. Включите это, когда захотите, в настройках боковой панели.
+# Text underneath an image used for selecting browser tabs to appear on the side of the browser.
+onboarding-existing-vertical-tabs-label = Попробуйте вертикальные вкладки
+onboarding-flair-text = Новинка!
+# Text underneath an image used for selecting browser tabs to appear at the top of the browser.
+onboarding-existing-horizontal-tabs-label = Сохраните горизонтальные вкладки
+# Tooltip displayed on hover for vertical tabs image
+onboarding-vertical-tabs-tooltip =
+    .title = Окно браузера, отображающее вкладки сбоку экрана как часть боковой панели { -brand-shorter-name }.
+# Description for vertical tabs image
+onboarding-vertical-tabs-description =
+    .aria-description = Окно браузера, отображающее вкладки сбоку экрана как часть боковой панели { -brand-shorter-name }.
+# Tooltip displayed on hover for horizontal tabs image
+onboarding-horizontal-tabs-tooltip =
+    .title = Окно браузера со вкладками вверху.
+# Description for horizontal tabs image
+onboarding-horizontal-tabs-description =
+    .aria-description = Окно браузера со вкладками вверху.
+# Additional setup card for setting up aichatbot in the sidebar
+onboarding-genai-sidebar-title = Попробуйте ИИ-чат-бот в боковой панели
+# Setup card for setting up AI chatbot in the sidebar; "Providers" refers to AI chatbot providers (e.g. OpenAI, etc). "Switch anytime" refers to allowing the user to switch to a different chatbot.
+onboarding-genai-sidebar-subtitle = Суммируйте веб-содержимое, используйте идеи, черновики сообщений — и всё это во время интернет-сёрфинга. Выбирайте из множества провайдеров. Переключайтесь в любое время. <a data-l10n-name="learn-more">Подробнее</a>
+onboarding-genai-sidebar-primary-button = Выберите чат-бот
+onboarding-genai-sidebar-secondary-button = Начать веб-сёрфинг

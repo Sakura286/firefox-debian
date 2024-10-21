@@ -13,6 +13,8 @@ newtab-personalize-icon-label =
     .aria-label = Приспособяване на новите раздели
 newtab-personalize-dialog-label =
     .aria-label = Приспособяване
+newtab-logo-and-wordmark =
+    .aria-label = { -brand-full-name }
 
 ## Search box component.
 
@@ -45,6 +47,7 @@ newtab-topsites-add-search-engine-header = Добавяне на търсеща 
 newtab-topsites-add-shortcut-header = Нова клавишна комбинация
 newtab-topsites-edit-topsites-header = Променяне на често посещавана страница
 newtab-topsites-edit-shortcut-header = Промяна на икона
+newtab-topsites-add-shortcut-label = Добавяне на пряк път
 newtab-topsites-title-label = Заглавие
 newtab-topsites-title-input =
     .placeholder = Въведете заглавие
@@ -232,6 +235,8 @@ newtab-pocket-learn-more = Научете повече
 newtab-pocket-cta-button = Вземете { -pocket-brand-name }
 newtab-pocket-cta-text = Запазете статиите, които харесвате в { -pocket-brand-name } и заредете ума си с увлекателни четива.
 # A save to Pocket button that shows over the card thumbnail on hover.
+newtab-pocket-image =
+    .aria-label = { -pocket-brand-name }
 newtab-pocket-save = Запазване
 newtab-pocket-saved = Запазено
 
@@ -346,6 +351,9 @@ newtab-wallpaper-sky-with-pink-clouds = Небе с розови облаци
 newtab-wallpaper-red-panda-yawns-in-a-tree = Червена панда се прозява на дърво
 newtab-wallpaper-white-mountains = Бели планини
 newtab-wallpaper-feature-highlight-button = Разбрах
+feature-highlight-wallpaper =
+    .title = { -newtab-wallpaper-feature-highlight-header }
+    .aria-label = { -newtab-wallpaper-feature-highlight-content }
 
 ## New Tab Weather
 
@@ -366,6 +374,8 @@ newtab-weather-menu-temperature-option-celsius = Целзий
 newtab-weather-menu-change-temperature-units-fahrenheit = Превключване към Фаренхайт
 newtab-weather-menu-change-temperature-units-celsius = Превключване към Целзий
 newtab-weather-menu-learn-more = Научете повече
+# This message is shown if user is working offline
+newtab-weather-error-not-available = В момента няма данни за времето.
 
 ## Topic Labels
 
@@ -390,7 +400,9 @@ newtab-topic-label-society = Лайфхакове
 newtab-topic-label-sports = Спорт
 newtab-topic-label-tech = Технологии
 newtab-topic-label-travel = Пътуване
+newtab-topic-label-home = Дом и градина
 
 ## Topic Selection Modal
 
 newtab-topic-selection-button-maybe-later = Може би по-късно
+newtab-topic-selection-button-pick-interests = Изберете вашите интереси

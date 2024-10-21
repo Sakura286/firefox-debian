@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = ИИ-чат-бот
+menu-view-review-checker =
+    .label = Проверка отзывов
 
 ## Labels for sidebar history panel
 
@@ -50,6 +52,14 @@ sidebar-horizontal-tabs =
     .label = Горизонтальные вкладки
 sidebar-customize-tabs-header =
     .label = Настройки вкладок
+sidebar-customize-button-header =
+    .label = Кнопка боковой панели
+sidebar-customize-position-header =
+    .label = Положение боковой панели
+sidebar-visibility-setting-always-show =
+    .label = Развернуть и свернуть боковую панель
+sidebar-visibility-setting-hide-sidebar =
+    .label = Показать и скрыть боковую панель
 sidebar-customize-settings-header =
     .label = Настройки боковой панели
 sidebar-visibility-always-show =
@@ -95,6 +105,8 @@ sidebar-menu-bookmarks-label =
     .label = Закладки
 sidebar-menu-customize-label =
     .label = Настройка боковой панели
+sidebar-menu-review-checker-label =
+    .label = Проверка отзывов
 
 ## Headings for sidebar menu panels.
 
@@ -104,6 +116,14 @@ sidebar-menu-history-header =
     .heading = Журнал
 sidebar-menu-syncedtabs-header =
     .heading = Вкладки с других устройств
+sidebar-panel-header-close-button =
+    .tooltiptext = Закрыть
+
+## Titles for sidebar menu panels.
+
+sidebar-customize-title = Настройка боковой панели
+sidebar-history-title = Журнал
+sidebar-syncedtabs-title = Вкладки с других устройств
 
 ## Context for closing synced tabs when hovering over the items
 
@@ -113,3 +133,26 @@ sidebar-menu-syncedtabs-header =
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = Закрыть вкладку на { $deviceName }
+
+## Tooltips for the sidebar toolbar button.
+
+sidebar-toolbar-expand-sidebar =
+    .tooltiptext = Развернуть боковую панель
+sidebar-toolbar-collapse-sidebar =
+    .tooltiptext = Свернуть боковую панель
+sidebar-toolbar-show-sidebar =
+    .tooltiptext = Показать боковую панель
+sidebar-toolbar-hide-sidebar =
+    .tooltiptext = Скрыть боковую панель
+sidebar-widget-expand-sidebar =
+    .tooltiptext = Развернуть боковую панель
+    .label = Боковые панели
+sidebar-widget-collapse-sidebar =
+    .tooltiptext = Свернуть боковую панель
+    .label = Боковые панели
+sidebar-widget-show-sidebar =
+    .tooltiptext = Показать боковую панель
+    .label = Боковые панели
+sidebar-widget-hide-sidebar =
+    .tooltiptext = Скрыть боковую панель
+    .label = Боковые панели

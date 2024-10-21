@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = Чат-бот ШІ
+menu-view-review-checker =
+    .label = Праверка водгукаў
 
 ## Labels for sidebar history panel
 
@@ -50,6 +52,14 @@ sidebar-horizontal-tabs =
     .label = Гарызантальныя карткі
 sidebar-customize-tabs-header =
     .label = Налады картак
+sidebar-customize-button-header =
+    .label = Кнопка бакавой панэлі
+sidebar-customize-position-header =
+    .label = Становішча бакавой панэлі
+sidebar-visibility-setting-always-show =
+    .label = Разгарнуць і згарнуць бакавую панэль
+sidebar-visibility-setting-hide-sidebar =
+    .label = Паказаць і схаваць бакавую панэль
 sidebar-customize-settings-header =
     .label = Налады бакавой панэлі
 sidebar-visibility-always-show =
@@ -95,6 +105,8 @@ sidebar-menu-bookmarks-label =
     .label = Закладкі
 sidebar-menu-customize-label =
     .label = Уладкаванне бакавой панэлі
+sidebar-menu-review-checker-label =
+    .label = Праверка водгукаў
 
 ## Headings for sidebar menu panels.
 
@@ -104,6 +116,14 @@ sidebar-menu-history-header =
     .heading = Гісторыя
 sidebar-menu-syncedtabs-header =
     .heading = Карткі з іншых прылад
+sidebar-panel-header-close-button =
+    .tooltiptext = Закрыць
+
+## Titles for sidebar menu panels.
+
+sidebar-customize-title = Уладкаванне бакавой панэлі
+sidebar-history-title = Гісторыя
+sidebar-syncedtabs-title = Карткі з іншых прылад
 
 ## Context for closing synced tabs when hovering over the items
 
@@ -113,3 +133,18 @@ sidebar-menu-syncedtabs-header =
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = Закрыць картку на { $deviceName }
+
+## Tooltips for the sidebar toolbar widget.
+
+sidebar-widget-expand-sidebar =
+    .tooltiptext = Разгарнуць бакавую панэль
+    .label = Бакавыя панэлі
+sidebar-widget-collapse-sidebar =
+    .tooltiptext = Згарнуць бакавую панэль
+    .label = Бакавыя панэлі
+sidebar-widget-show-sidebar =
+    .tooltiptext = Паказаць бакавую панэль
+    .label = Бакавыя панэлі
+sidebar-widget-hide-sidebar =
+    .tooltiptext = Схаваць бакавую панэль
+    .label = Бакавыя панэлі

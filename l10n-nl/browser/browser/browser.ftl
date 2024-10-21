@@ -614,6 +614,35 @@ urlbar-result-action-calculator-result = = { $result }
 # Label prompting user to search with a particular search engine.
 #  $engine (String): the name of a search engine that searches a specific site
 urlbar-result-search-with = Zoeken met { $engine }
+# Label for the urlbar result row, prompting the user to use a local keyword to enter search mode.
+#  $keywords (String): the restrict keyword to enter search mode.
+#  $localSearchMode (String): the local search mode (history, tabs, bookmarks,
+#  or actions) to search with.
+urlbar-result-search-with-local-search-mode = { $keywords } – Zoeken in { $localSearchMode }
+# Label for the urlbar result row, prompting the user to use engine keywords to enter search mode.
+#  $keywords (String): the default keyword and user's set keyword if available
+#  $engine (String): the name of a search engine
+urlbar-result-search-with-engine-keywords = { $keywords } – Zoeken met { $engine }
+# Searchmode Switcher button
+# Variables:
+#   $engine (String): the current default search engine.
+urlbar-searchmode-button =
+    .label = { $engine }, kies een zoekmachine
+    .tooltiptext = { $engine }, kies een zoekmachine
+urlbar-searchmode-dropmarker =
+    .tooltiptext = Kies een zoekmachine
+urlbar-searchmode-bookmarks =
+    .label = Bladwijzers
+urlbar-searchmode-tabs =
+    .label = Tabbladen
+urlbar-searchmode-history =
+    .label = Geschiedenis
+urlbar-searchmode-actions =
+    .label = Acties
+urlbar-searchmode-exit-button =
+    .tooltiptext = Sluiten
+urlbar-searchmode-popup-description = Deze keer zoeken met:
+urlbar-searchmode-popup-search-settings = Zoekinstellingen
 
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".
@@ -1009,6 +1038,7 @@ firefox-relay-offer-legal-notice = Door op ‘E-mailmasker gebruiken’ te klikk
 popup-notification-addon-install-unsigned =
     .value = (Niet geverifieerd)
 popup-notification-xpinstall-prompt-learn-more = Meer info over het veilig installeren van add-ons
+popup-notification-xpinstall-prompt-block-url = Details bekijken
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
     .label = Uitvoeren in privévensters

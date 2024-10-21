@@ -245,6 +245,9 @@ device-migration-fxa-spotlight-older-device-primary-button = ਖਾਤਾ ਬਣ
 device-migration-fxa-spotlight-getting-new-device-header-2 = ਤੁਹਾਡੇ ਭਵਿੱਖ ਲਈ ਨਵਾਂ ਡਿਵਾਈਸ?
 device-migration-fxa-spotlight-getting-new-device-body-2 = ਜਦੋਂ ਤੁਸੀਂ ਨਵੇਂ ਡਿਵਾਈਸ ਨੂੰ ਵਰਤਣਾ ਸ਼ੁਰੂ ਕਰਦੇ ਹੋ ਤਾਂ ਆਪਣੇ ਬੁੱਕਮਾਰਕ, ਅਤੀਤ ਅਤੇ ਪਾਸਵਰਡ ਲਿਆਉਣ ਲਈ ਅੱਗੇ ਦਿੱਤੇ ਕੁਝ ਪੜਾਅ ਪੂਰੇ ਕਰੋ।
 device-migration-fxa-spotlight-getting-new-device-primary-button = ਆਪਣੇ ਡਾਟੇ ਦਾ ਬੈਕਅੱਪ ਕਿਵੇਂ ਲਈਏ
+device-migration-fxa-spotlight-sync-header = ਬਿਨਾਂ ਪਲ਼ ਖੁੰਝਾਏ ਬਰਾਊਜ਼ ਕਰੋ
+device-migration-fxa-spotlight-sync-body = ਆਪਣੀ ਸਾਰੀ ਜ਼ਰੂਰੀ ਜਾਣਕਾਰੀ — ਜਿਵੇਂ ਬੁੱਕਮਾਰਕ ਤੇ ਪਾਸਵਰਡ, ਨੂੰ ਇੰਕ੍ਰਿਪਸ਼ਨ ਨਾਲ ਸਿੰਕ ਕਰੋ। ਤੁਸੀਂ ਹਰ ਚੀਜ਼ ਨੂੰ ਕਿਤੇ ਵੀ ਲੈ ਸਕਦੇ ਹੋ, ਜਿੱਥੇ ਵੀ ਤੁਸੀਂ { -brand-product-name } ਵਰਤਦੇ ਹੋ।
+device-migration-fxa-spotlight-sync-primary-button = ਸ਼ੁਰੂ ਕਰੀਏ
 
 ## Set as Default PDF Reader Infobar
 
@@ -281,3 +284,21 @@ tail-fox-spotlight-title = ਬੇਲੋੜੇ ਟਰੈਕਾਂ ਤੋਂ ਪ�
 tail-fox-spotlight-subtitle = ਖਿਝਾਉਣ ਵਾਲੇ ਇਸ਼ਤਿਹਾਰੀ ਟਰੈਕਰਾਂ ਨੂੰ ਕਹੋ ਅਲਵਿਦਾ ਅਤੇ ਵੱਧ ਸੁਰੱਖਿਅਤ, ਤੇਜ਼ ਇੰਟਰਨੈੱਟ ਦੇ ਲਵੋ ਨਜ਼ਾਰੇ।
 tail-fox-spotlight-primary-button = ਮੇਰੇ ਲਿੰਕ { -brand-short-name } ਨਾਲ ਖੋਲ੍ਹੋ
 tail-fox-spotlight-secondary-button = ਹੁਣੇ ਨਹੀਂ
+
+## Root Certificate Succession Infobar
+
+root-certificate-succession-infobar-january-message = <strong>{ -brand-short-name } ਦੇ ਪੁਰਾਣੇ ਵਰਜ਼ਨਾਂ ਨੂੰ 14 ਜਨਵਰੀ 2024 ਤੋਂ ਸਮੱਸਿਆਵਾਂ ਆਉਣੀਆਂ ਸ਼ੁਰੂ ਹੋ ਸਕਦੀਆਂ ਹਨ।</strong>
+root-certificate-succession-infobar-march-message = <strong>14 ਮਾਰਚ 2025 ਤੋਂ ਬਾਅਦ { -brand-short-name } ਵਰਤਣ ਲਈ ਅੱਪਡੇਟ ਕਰੋ।</strong>
+root-certificate-succession-infobar-link = ਮੈਨੂੰ ਅੱਪਡੇਟ ਕਰਨ ਦੀ ਕੀ ਲੋੜ ਹੈ?
+root-certificate-succession-infobar-primary-button =
+    .label = ਹੁਣੇ ਅੱਪਡੇਟ ਕਰੋ
+    .accesskey = U
+root-certificate-succession-infobar-secondary-button =
+    .label = ਬਾਅਦ 'ਚ
+    .accesskey = L
+
+## FxA Menu Message variants
+
+fxa-menu-message-close-button =
+    .title = ਬੰਦ ਕਰੋ
+    .aria-label = ਬੰਦ ਕਰੋ

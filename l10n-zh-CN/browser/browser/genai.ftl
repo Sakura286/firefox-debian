@@ -60,3 +60,74 @@ genai-input-ask-generic =
 # $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = 询问 { $provider }…
+genai-shortcuts-hide =
+    .label = 隐藏聊天机器人快捷方式
+
+## Chatbot header
+
+genai-chatbot-title = AI 聊天机器人
+genai-header-provider-menu =
+    .title = 选择聊天机器人
+genai-header-options-button =
+    .title = 打开菜单
+genai-header-close-button =
+    .title = 关闭
+genai-provider-view-details =
+    .label = 查看聊天机器人详细信息
+genai-provider-about-chatbots =
+    .label = 关于此处的聊天机器人
+genai-options-reload-generic =
+    .label = 重新加载 AI 聊天机器人
+# $provider (string) - name of the provider
+genai-options-reload-provider =
+    .label = 重新加载 { $provider }
+genai-options-show-shortcut =
+    .label = 选中文本时显示快捷方式
+genai-options-hide-shortcut =
+    .label = 选中文本时隐藏快捷方式
+genai-options-about-chatbot =
+    .label = 关于 { -brand-short-name } 中的 AI 聊天机器人
+
+## Chatbot onboarding
+
+genai-onboarding-header = 在浏览的同时，摘要总结、集思广益、处理大小任务
+# "Switch anytime" refers to allowing the user to switch to a different chatbot.
+genai-onboarding-description = 选择在 { -brand-short-name } 侧栏中使用的 AI 聊天机器人。您在选择聊天机器人时，将看到其详细信息，以后也可以随时切换。<a data-l10n-name="learn-more">详细了解</a>
+genai-onboarding-primary = 继续
+genai-onboarding-secondary = 关闭
+genai-onboarding-claude-tooltip =
+    .title = Anthropic Claude
+genai-onboarding-claude-learn = 详细了解 Claude
+genai-onboarding-chatgpt-tooltip =
+    .title = ChatGPT
+genai-onboarding-chatgpt-learn = 详细了解 ChatGPT
+genai-onboarding-gemini-tooltip =
+    .title = Google Gemini
+genai-onboarding-gemini-learn = 详细了解 Gemini
+genai-onboarding-huggingchat-tooltip =
+    .title = HuggingChat
+genai-onboarding-huggingchat-learn = 详细了解 HuggingChat
+genai-onboarding-lechat-tooltip =
+    .title = Le Chat Mistral
+genai-onboarding-lechat-learn = 详细了解 Le Chat
+genai-onboarding-select-header = 选中文本可查看建议
+genai-onboarding-select-description = 选中文本时，我们会为您建议提示词。您可以直接向聊天机器人发送，也可以自行撰写。
+genai-onboarding-select-primary = 开始聊天
+
+## Chatbot onboarding choices
+## These describe features/capabilities of chatbot providers. These are not buttons/actions.
+
+genai-onboarding-claude-generate = 生成文本和代码
+genai-onboarding-claude-analyze = 分析文档和图像
+genai-onboarding-claude-price = 提供免费和付费选项；需要登录账户
+genai-onboarding-chatgpt-generate = 生成文本、图像、代码
+genai-onboarding-chatgpt-analyze = 分析文档和图像
+genai-onboarding-chatgpt-price = 提供免费和付费选项；在部分国家/地区或处理部分任务需登录账户
+genai-onboarding-gemini-generate = 生成文本、图像、代码
+genai-onboarding-gemini-analyze = 分析图像（免费）和文本（付费）
+genai-onboarding-gemini-price = 提供免费和付费选项；需要登录账户
+genai-onboarding-huggingchat-generate = 生成文本和代码
+genai-onboarding-huggingchat-switch = 可在多个开源模型间切换
+genai-onboarding-huggingchat-price = 免费；处理部分任务需登录账户
+genai-onboarding-lechat-generate = 生成文本和代码
+genai-onboarding-lechat-price = 免费；需要登录账户

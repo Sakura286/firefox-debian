@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = AI Chatbot
+menu-view-review-checker =
+    .label = Vurderingskontrollør
 
 ## Labels for sidebar history panel
 
@@ -19,6 +21,12 @@ sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
 sidebar-history-delete =
     .title = Slett frå historikk
+sidebar-history-sort-by-date =
+    .label = Sorter etter dato
+sidebar-history-sort-by-site =
+    .label = Sorter etter nettstad
+sidebar-history-clear =
+    .label = Tøm historikk
 
 ## Labels for sidebar search
 
@@ -44,6 +52,10 @@ sidebar-horizontal-tabs =
     .label = Horisontale faner
 sidebar-customize-tabs-header =
     .label = Faneinnstillingar
+sidebar-customize-button-header =
+    .label = Sidestolpeknapp
+sidebar-customize-position-header =
+    .label = Sidestolpe-plassering
 sidebar-customize-settings-header =
     .label = Innstillingar for sidestolpe
 sidebar-visibility-always-show =
@@ -59,6 +71,23 @@ sidebar-context-menu-remove-extension =
     .label = Fjern utviding
 sidebar-context-menu-report-extension =
     .label = Rapporter utviding
+sidebar-context-menu-open-in-window =
+    .label = Opne i nytt vindauge
+sidebar-context-menu-open-in-private-window =
+    .label = Opne i nytt privat vindauge
+sidebar-context-menu-bookmark-tab =
+    .label = Bokmerk fane…
+sidebar-context-menu-copy-link =
+    .label = Kopier lenke
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab =
+    .label = Lat att fana på { $deviceName }
+
+## Labels for sidebar history context menu items
+
+sidebar-history-context-menu-delete-page =
+    .label = Slett frå historikk
 
 ## Labels for sidebar menu items.
 
@@ -72,6 +101,8 @@ sidebar-menu-bookmarks-label =
     .label = Bokmerke
 sidebar-menu-customize-label =
     .label = Tilpass sidestolpe
+sidebar-menu-review-checker-label =
+    .label = Vurderingskontrollør
 
 ## Headings for sidebar menu panels.
 
@@ -81,3 +112,33 @@ sidebar-menu-history-header =
     .heading = Historikk
 sidebar-menu-syncedtabs-header =
     .heading = Faner frå andre einingar
+sidebar-panel-header-close-button =
+    .tooltiptext = Lat att
+
+## Titles for sidebar menu panels.
+
+sidebar-customize-title = Tilpass sidestolpe
+sidebar-history-title = Historikk
+sidebar-syncedtabs-title = Faner frå andre einingar
+
+## Context for closing synced tabs when hovering over the items
+
+# Context for hovering over the close tab button that will
+# send a push to the device to close said tab
+# Variables:
+#   $deviceName (String) - the name of the device the user is closing a tab for
+synced-tabs-context-close-tab-title =
+    .title = Lat att fana på { $deviceName }
+
+## Tooltips for the sidebar toolbar button.
+
+sidebar-toolbar-show-sidebar =
+    .tooltiptext = Vis sidestolpe
+sidebar-toolbar-hide-sidebar =
+    .tooltiptext = Skjul sidestolpe
+sidebar-widget-show-sidebar =
+    .tooltiptext = Vis sidestolpe
+    .label = Sidestolpar
+sidebar-widget-hide-sidebar =
+    .tooltiptext = Skjul sidestolpe
+    .label = Sidestolpar

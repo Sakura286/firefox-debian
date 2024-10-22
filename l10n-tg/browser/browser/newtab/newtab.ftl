@@ -13,6 +13,8 @@ newtab-personalize-icon-label =
     .aria-label = Танзимоти шахсии варақаи нав
 newtab-personalize-dialog-label =
     .aria-label = Танзимоти шахсӣ
+newtab-logo-and-wordmark =
+    .aria-label = { -brand-full-name }
 
 ## Search box component.
 
@@ -198,6 +200,8 @@ newtab-section-header-recent-activity = Фаъолияти охирин
 #   $provider (string) - Name of the corresponding content provider.
 newtab-section-header-pocket = Аз тарафи «{ $provider }» тавсия дода мешавад
 newtab-section-header-stories = Ҳикояҳои андешаангез
+# "picks" refers to recommended articles
+newtab-section-header-todays-picks = Маҷмуи маълумоти интихобшуда барои шумо
 
 ## Empty Section States: These show when there are no more items in a section. Ex. When there are no more Pocket story recommendations, in the space where there would have been stories, this is shown instead.
 
@@ -229,6 +233,8 @@ newtab-pocket-cta-button = «{ -pocket-brand-name }»-ро бор кунед
 newtab-pocket-cta-text = Ҳикояҳоеро, ки дӯст медоред, дар { -pocket-brand-name } нигоҳ доред ва ба зеҳни худ аз хониши дилрабо қувват диҳед.
 newtab-pocket-pocket-firefox-family = { -pocket-brand-name } қисми оилаи { -brand-product-name } мебошад
 # A save to Pocket button that shows over the card thumbnail on hover.
+newtab-pocket-image =
+    .aria-label = { -pocket-brand-name }
 newtab-pocket-save = Нигоҳ доштан
 newtab-pocket-saved = Нигоҳ дошта шуд
 
@@ -340,12 +346,16 @@ newtab-wallpaper-abstract-blue-purple = Шаклҳои кабуд ва нори�
 newtab-wallpaper-category-title-photographs = Суратҳо
 newtab-wallpaper-beach-at-sunrise = Соҳил дар тулӯи офтоб
 newtab-wallpaper-beach-at-sunset = Соҳил дар ғуруби офтоб
+newtab-wallpaper-storm-sky = Осмони тӯфонӣ
+newtab-wallpaper-sky-with-pink-clouds = Осмон бо абрҳои гулобӣ
+newtab-wallpaper-red-panda-yawns-in-a-tree = Пандаи сурх дар дарахт хамёза мекашад
 newtab-wallpaper-white-mountains = Кӯҳҳои сафед
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
 newtab-wallpaper-attribution = Акс аз ҷониби <a data-l10n-name="name-link">{ $author_string }</a> дар <a data-l10n-name="webpage-link">{ $webpage_string }</a>
 newtab-wallpaper-feature-highlight-header = Чакраҳои рангро кӯшиш намоед
+newtab-wallpaper-feature-highlight-content = Бо истифода аз тасвирҳои замина ба варақаи нави худ намуди зоҳирии наверо диҳед.
 newtab-wallpaper-feature-highlight-button = Фаҳмидам
 # Tooltip for dismiss button
 feature-highlight-dismiss-button =
@@ -407,3 +417,13 @@ newtab-topic-label-society = Таҷрибаи ҳаёт
 newtab-topic-label-sports = Варзишҳо
 newtab-topic-label-tech = Технологияҳо
 newtab-topic-label-travel = Сайёҳӣ
+newtab-topic-label-home = Хона ва боғ
+
+## Topic Selection Modal
+
+newtab-topic-selection-save-button = Нигоҳ доштан
+newtab-topic-selection-cancel-button = Бекор кардан
+newtab-topic-selection-button-maybe-later = Шояд дертар
+newtab-topic-selection-privacy-link = Бифаҳмед, ки чӣ тавр мо маълумотро ҳифз ва идора мекунем
+newtab-topic-selection-button-update-interests = Манфиатҳои худро навсозӣ кунед
+newtab-topic-selection-button-pick-interests = Манфиатҳои худро интихоб кунед

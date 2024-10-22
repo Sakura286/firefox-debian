@@ -604,6 +604,7 @@ home-prefs-snippets-header =
 home-prefs-snippets-description-new = { -vendor-short-name } تے { -brand-product-name } کنوں تجویزاں تے خبراں
 home-prefs-weather-header =
     .label = موسم
+home-prefs-weather-description = ہک نظر وچ اڄ دی پیش گوئی
 home-prefs-weather-learn-more-link = ٻیا سِکھو
 # Variables:
 #   $num (number) - Number of rows displayed
@@ -918,6 +919,9 @@ forms-saved-passwords =
 forms-primary-pw-use =
     .label = ہک منڈھلا پاس ورڈ استعمال کرو
     .accesskey = U
+# This operation requires the user to authenticate with the operating system (device sign-in)
+forms-os-reauth =
+    .label = پاس ورڈاں کوں پُر کرݨ اَتے منیج کرݨ کِیتے  ڈیوائس سائن ان دی لوڑ ہِے۔
 forms-primary-pw-learn-more-link = ٻیا سِکھو
 # This string uses the former name of the Primary Password feature
 # ("Master Password" in English) so that the preferences can be found
@@ -950,6 +954,12 @@ primary-password-os-auth-dialog-message-win = ہک منڈھلا پاس ورڈ ب
 # notes are only valid for English. Please test in your locale.
 primary-password-os-auth-dialog-message-macosx = ہک منڈھلا پاس ورڈ بݨاؤ
 master-password-os-auth-dialog-caption = { -brand-full-name }
+# The macOS string is preceded by the operating system with "Firefox is trying to ".
+autofill-creditcard-os-dialog-message =
+    { PLATFORM() ->
+        [macos] ادائیگی طریقیاں کیتے ترتیباں وٹاؤ
+       *[other] { -brand-short-name } ادائیگی طریقیاں دیاں ترتیباں وٹاوݨ دی کوشش کریندا پئے۔ ایندی اجازت ݙیوݨ کیتے آپݨی ڈیوائس دا سائن ان ورتو۔
+    }
 autofill-creditcard-os-auth-dialog-caption = { -brand-full-name }
 
 ## Privacy section - Autofill
@@ -965,6 +975,9 @@ autofill-payment-methods-checkbox-submessage = کریڈٹ اَتے ڈیبٹ کا
     .accesskey = I
 autofill-saved-payment-methods-button = محفوظ تھئے ادائیگی طریقے
     .accesskey = v
+# This operation requires the user to authenticate with the operating system (device sign-in)
+autofill-reauth-payment-methods-checkbox = ادائیگی دے طریقیاں کوں پُر کرݨ اَتے منیج کرݨ کِیتے  ڈیوائس سائن ان دی لوڑ ہِے۔
+    .accesskey = o
 
 ## Privacy Section - History
 
@@ -1101,6 +1114,9 @@ addressbar-suggestions-settings = ڳولݨ انجݨ تجویزاں کیتے تر
 addressbar-locbar-showrecentsearches-option =
     .label = حالیہ ڳویڑاں ݙِکھاؤ
     .accesskey = r
+addressbar-locbar-showtrendingsuggestions-option =
+    .label = رجحان ساز ڳولݨ تجویزاں ݙکھاؤ
+    .accesskey = t
 addressbar-quickactions-learn-more = ٻیا سِکھو
 
 ## Privacy Section - Content Blocking
@@ -1294,6 +1310,10 @@ privacy-segmentation-radio-on =
 
 ## Privacy Section - Website Advertising Preferences
 
+website-advertising-header = ویب سائٹ مشہوری ترجیحاں
+website-advertising-private-attribution =
+    .label = ویب سائٹاں کوں رازداری دے تحفظ تے پیمائش کرݨ دی اجازت ݙیوو
+    .accesskey = a
 
 ## Privacy Section - Security
 ##
@@ -1341,10 +1361,16 @@ httpsonly-description = HTTPS { -brand-short-name } تے انہاں ویب سا�
 httpsonly-learn-more = ٻیا سِکھو
 httpsonly-radio-enabled =
     .label = تمام ونڈوز وِچ HTTPS-Only Mode فعال کرو
+httpsonly-radio-enabled2 =
+    .label = ساریاں ونڈوز وچ صرف HTTPS ورتو
 httpsonly-radio-enabled-pbm =
     .label = صرف نجی ونڈوز وِچ HTTPS-Only Mode فعال کرو
+httpsonly-radio-enabled-pbm2 =
+    .label = نجی ونڈوز وچ صرف HTTPS ورتو
 httpsonly-radio-disabled =
     .label = HTTPS-Only Mode فعال نہ کرو
+httpsonly-radio-disabled2 =
+    .label = پہلے ایچ ٹی ٹی پی ایس دی کوشش کرو، پر انہاں کنکشناں دی اجازت ݙیوو جہڑے محفوظ کائنی۔
 
 ## DoH Section
 

@@ -206,3 +206,17 @@ tabbrowser-manager-unmute-tab =
     .tooltiptext = Zněmjenje rajtarka anulować
 tabbrowser-manager-close-tab =
     .tooltiptext = Rajtark začinić
+
+## Tab Groups
+
+tab-group-editor-title-create = Skupinu rajtarkow wutworić
+tab-group-editor-title-edit = Skupinu rajtarkow rjadować
+tab-group-editor-name-label = Mjeno
+tab-group-editor-name-field =
+    .placeholder = Přikład: Nakupowanje
+tab-group-editor-cancel =
+    .label = Přetorhnyć
+    .accesskey = P
+tab-group-editor-create =
+    .label = Wutworić
+    .accesskey = u

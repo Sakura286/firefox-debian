@@ -201,7 +201,6 @@ cfr-cbh-confirm-button = Rifiuta banner per i cookie
     .accesskey = R
 cfr-cbh-dismiss-button = Non adesso
     .accesskey = N
-
 cookie-banner-blocker-onboarding-header = { -brand-short-name } ha appena rifiutato un banner per i cookie
 cookie-banner-blocker-onboarding-body = Meno distrazioni, meno cookie in grado di tracciarti su questo sito.
 cookie-banner-blocker-onboarding-learn-more = Ulteriori informazioni
@@ -244,6 +243,10 @@ device-migration-fxa-spotlight-getting-new-device-header-2 = Nuovo dispositivo n
 device-migration-fxa-spotlight-getting-new-device-body-2 = Segui alcuni semplici passaggi per portare con te segnalibri, cronologia e password quando inizi a utilizzare un nuovo dispositivo.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Come posso salvare i miei dati
 
+device-migration-fxa-spotlight-sync-header = Naviga senza perdere un colpo
+device-migration-fxa-spotlight-sync-body = Sincronizza tutte le tue informazioni più importanti, come segnalibri e password, e proteggile con la crittografia. Potrai accedervi ovunque utilizzi { -brand-product-name }.
+device-migration-fxa-spotlight-sync-primary-button = Inizia
+
 ## Set as Default PDF Reader Infobar
 
 # The question portion of the following message should have the <strong> and </strong> tags surrounding it.
@@ -280,3 +283,20 @@ tail-fox-spotlight-subtitle = Dì addio alle irritanti pubblicità che ti seguon
 tail-fox-spotlight-primary-button = Apri i miei link con { -brand-short-name }
 tail-fox-spotlight-secondary-button = Non adesso
 
+## Root Certificate Succession Infobar
+
+root-certificate-succession-infobar-january-message = <strong>Le versioni più vecchie di { -brand-short-name } potrebbero avere problemi a partire dal 14 gennaio 2025.</strong>
+root-certificate-succession-infobar-march-message = <strong>Aggiorna per continuare a utilizzare { -brand-short-name } dopo il 14 marzo 2025.</strong>
+root-certificate-succession-infobar-link = Perché devo aggiornare?
+root-certificate-succession-infobar-primary-button =
+    .label = Aggiorna adesso
+    .accesskey = A
+root-certificate-succession-infobar-secondary-button =
+    .label = Più tardi
+    .accesskey = P
+
+## FxA Menu Message variants
+
+fxa-menu-message-close-button =
+    .title = Chiudi
+    .aria-label = Chiudi

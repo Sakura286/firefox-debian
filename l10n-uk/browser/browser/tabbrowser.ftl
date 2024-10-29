@@ -143,6 +143,11 @@ tabbrowser-confirm-caretbrowsing-checkbox = Більше не показуват
 
 tabbrowser-confirm-close-duplicate-tabs-title = Увага
 tabbrowser-confirm-close-duplicate-tabs-text = Ми залишимо відкритою останню активну вкладку
+tabbrowser-confirm-close-all-duplicate-tabs-title = Закрити дублікати вкладок?
+tabbrowser-confirm-close-all-duplicate-tabs-text =
+    Ми закриємо дублікати вкладок у цьому вікні. Остання активна
+    вкладка залишиться відкритою.
+tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Закрити вкладки
 
 ##
 
@@ -191,3 +196,17 @@ tabbrowser-manager-unmute-tab =
     .tooltiptext = Увімкнути звук вкладки
 tabbrowser-manager-close-tab =
     .tooltiptext = Закрити вкладку
+
+## Tab Groups
+
+tab-group-editor-title-create = Створити групу вкладок
+tab-group-editor-title-edit = Керувати групою вкладок
+tab-group-editor-name-label = Назва
+tab-group-editor-name-field =
+    .placeholder = Наприклад: покупки
+tab-group-editor-cancel =
+    .label = Скасувати
+    .accesskey = С
+tab-group-editor-create =
+    .label = Створити
+    .accesskey = т

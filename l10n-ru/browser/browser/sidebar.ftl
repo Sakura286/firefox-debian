@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = ИИ-чат-бот
+menu-view-review-checker =
+    .label = Проверка отзывов
 
 ## Labels for sidebar history panel
 
@@ -19,6 +21,12 @@ sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
 sidebar-history-delete =
     .title = Удалить из истории
+sidebar-history-sort-by-date =
+    .label = Сортировать по дате
+sidebar-history-sort-by-site =
+    .label = Сортировать по сайтам
+sidebar-history-clear =
+    .label = Очистить журнал
 
 ## Labels for sidebar search
 
@@ -44,6 +52,14 @@ sidebar-horizontal-tabs =
     .label = Горизонтальные вкладки
 sidebar-customize-tabs-header =
     .label = Настройки вкладок
+sidebar-customize-button-header =
+    .label = Кнопка боковой панели
+sidebar-customize-position-header =
+    .label = Положение боковой панели
+sidebar-visibility-setting-always-show =
+    .label = Развернуть и свернуть боковую панель
+sidebar-visibility-setting-hide-sidebar =
+    .label = Показать и скрыть боковую панель
 sidebar-customize-settings-header =
     .label = Настройки боковой панели
 sidebar-visibility-always-show =
@@ -59,6 +75,23 @@ sidebar-context-menu-remove-extension =
     .label = Удалить расширение
 sidebar-context-menu-report-extension =
     .label = Пожаловаться на расширение
+sidebar-context-menu-open-in-window =
+    .label = Открыть в новом окне
+sidebar-context-menu-open-in-private-window =
+    .label = Открыть в новом приватном окне
+sidebar-context-menu-bookmark-tab =
+    .label = Добавить вкладку в закладки…
+sidebar-context-menu-copy-link =
+    .label = Копировать ссылку
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab =
+    .label = Закрыть вкладку на { $deviceName }
+
+## Labels for sidebar history context menu items
+
+sidebar-history-context-menu-delete-page =
+    .label = Удалить из журнала
 
 ## Labels for sidebar menu items.
 
@@ -72,6 +105,8 @@ sidebar-menu-bookmarks-label =
     .label = Закладки
 sidebar-menu-customize-label =
     .label = Настройка боковой панели
+sidebar-menu-review-checker-label =
+    .label = Проверка отзывов
 
 ## Headings for sidebar menu panels.
 
@@ -81,3 +116,43 @@ sidebar-menu-history-header =
     .heading = Журнал
 sidebar-menu-syncedtabs-header =
     .heading = Вкладки с других устройств
+sidebar-panel-header-close-button =
+    .tooltiptext = Закрыть
+
+## Titles for sidebar menu panels.
+
+sidebar-customize-title = Настройка боковой панели
+sidebar-history-title = Журнал
+sidebar-syncedtabs-title = Вкладки с других устройств
+
+## Context for closing synced tabs when hovering over the items
+
+# Context for hovering over the close tab button that will
+# send a push to the device to close said tab
+# Variables:
+#   $deviceName (String) - the name of the device the user is closing a tab for
+synced-tabs-context-close-tab-title =
+    .title = Закрыть вкладку на { $deviceName }
+
+## Tooltips for the sidebar toolbar button.
+
+sidebar-toolbar-expand-sidebar =
+    .tooltiptext = Развернуть боковую панель
+sidebar-toolbar-collapse-sidebar =
+    .tooltiptext = Свернуть боковую панель
+sidebar-toolbar-show-sidebar =
+    .tooltiptext = Показать боковую панель
+sidebar-toolbar-hide-sidebar =
+    .tooltiptext = Скрыть боковую панель
+sidebar-widget-expand-sidebar =
+    .tooltiptext = Развернуть боковую панель
+    .label = Боковые панели
+sidebar-widget-collapse-sidebar =
+    .tooltiptext = Свернуть боковую панель
+    .label = Боковые панели
+sidebar-widget-show-sidebar =
+    .tooltiptext = Показать боковую панель
+    .label = Боковые панели
+sidebar-widget-hide-sidebar =
+    .tooltiptext = Скрыть боковую панель
+    .label = Боковые панели

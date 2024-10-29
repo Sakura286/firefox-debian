@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = AI chatbot
+menu-view-review-checker =
+    .label = Marandu’i rechajeyha
 
 ## Labels for sidebar history panel
 
@@ -19,6 +21,12 @@ sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
 sidebar-history-delete =
     .title = Emboguete tembiasakuégui
+sidebar-history-sort-by-date =
+    .label = Arange rupive
+sidebar-history-sort-by-site =
+    .label = Tenda rupive
+sidebar-history-clear =
+    .label = Embogue tembiasakue
 
 ## Labels for sidebar search
 
@@ -44,6 +52,14 @@ sidebar-horizontal-tabs =
     .label = Tendayke ñeno
 sidebar-customize-tabs-header =
     .label = Tendayke mboheko
+sidebar-customize-button-header =
+    .label = Votõ tenda ykegua
+sidebar-customize-position-header =
+    .label = Tenda ykegua oĩha
+sidebar-visibility-setting-always-show =
+    .label = Emyasãi ha emyanyhẽrasa tenda yke
+sidebar-visibility-setting-hide-sidebar =
+    .label = Ehechauka ha eñomi tenda yke
 sidebar-customize-settings-header =
     .label = Emboheko ta’ãngarupa ykegua
 sidebar-visibility-always-show =
@@ -59,6 +75,23 @@ sidebar-context-menu-remove-extension =
     .label = Emboguete jepysokue
 sidebar-context-menu-report-extension =
     .label = Marandu’i pukukue
+sidebar-context-menu-open-in-window =
+    .label = Eike Ovetã Pyahúpe
+sidebar-context-menu-open-in-private-window =
+    .label = Eike Ovetã Ñemigua Pyahúpe
+sidebar-context-menu-bookmark-tab =
+    .label = Embojuaju kuatiarogue techaukaháre…
+sidebar-context-menu-copy-link =
+    .label = Emonguatia juajuha
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab =
+    .label = Emboty tendayke { $deviceName }-pe
+
+## Labels for sidebar history context menu items
+
+sidebar-history-context-menu-delete-page =
+    .label = Emboguete tembiasakuégui
 
 ## Labels for sidebar menu items.
 
@@ -72,6 +105,8 @@ sidebar-menu-bookmarks-label =
     .label = Techaukaha
 sidebar-menu-customize-label =
     .label = Embohéra ta’ãngarupa ykegua
+sidebar-menu-review-checker-label =
+    .label = Marandu’i rechajeyha
 
 ## Headings for sidebar menu panels.
 
@@ -81,3 +116,43 @@ sidebar-menu-history-header =
     .heading = Tembiasakue
 sidebar-menu-syncedtabs-header =
     .heading = Tendaykekuéra ambue mba’e’okagua
+sidebar-panel-header-close-button =
+    .tooltiptext = Mboty
+
+## Titles for sidebar menu panels.
+
+sidebar-customize-title = Embohéra ta’ãngarupa ykegua
+sidebar-history-title = Tembiasakue
+sidebar-syncedtabs-title = Tendaykekuéra ambue mba’e’okaygua
+
+## Context for closing synced tabs when hovering over the items
+
+# Context for hovering over the close tab button that will
+# send a push to the device to close said tab
+# Variables:
+#   $deviceName (String) - the name of the device the user is closing a tab for
+synced-tabs-context-close-tab-title =
+    .title = Emboty tendayke { $deviceName }-pe
+
+## Tooltips for the sidebar toolbar button.
+
+sidebar-toolbar-expand-sidebar =
+    .tooltiptext = Emyasãi tenda yke
+sidebar-toolbar-collapse-sidebar =
+    .tooltiptext = Ta’ãngarupa yke momichĩ
+sidebar-toolbar-show-sidebar =
+    .tooltiptext = Ehechauka tenda yke
+sidebar-toolbar-hide-sidebar =
+    .tooltiptext = Eñomi tenda yke
+sidebar-widget-expand-sidebar =
+    .tooltiptext = Emyasãi tenda yke
+    .label = Tenda yke
+sidebar-widget-collapse-sidebar =
+    .tooltiptext = Ta’ãngarupa yke momichĩ
+    .label = Tenda yke
+sidebar-widget-show-sidebar =
+    .tooltiptext = Ehechauka tenda yke
+    .label = Tenda yke
+sidebar-widget-hide-sidebar =
+    .tooltiptext = Eñomi tenda yke
+    .label = Tenda yke

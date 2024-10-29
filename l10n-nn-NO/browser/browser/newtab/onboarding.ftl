@@ -375,3 +375,19 @@ onboarding-new-user-survey-familiarity-based-option-1 = Eg er heilt ny
 onboarding-new-user-survey-familiarity-based-option-2 = Eg har brukt det ein del
 onboarding-new-user-survey-familiarity-based-option-3 = Eg kjenner veldig godt til det
 onboarding-new-user-survey-familiarity-based-option-4 = Eg brukte den tidlegare, men det er en stund sidan
+
+## UI strings for the sidebar and vertical tabs
+
+# Setup screen for vertical tabs
+onboarding-new-tabs-title = Fortel oss kvar du vil ha fanene dine
+# Text underneath an image used for selecting browser tabs to appear on the side of the browser.
+onboarding-new-vertical-tabs-label = Faner på sida
+# Text underneath an image used for selecting browser tabs to appear on the side of the browser.
+onboarding-existing-vertical-tabs-label = Prøv verikale faner
+onboarding-flair-text = Nytt!
+# Text underneath an image used for selecting browser tabs to appear at the top of the browser.
+onboarding-existing-horizontal-tabs-label = Behald horisontale faner
+# Additional setup card for setting up aichatbot in the sidebar
+onboarding-genai-sidebar-title = Prøv ein samtalerobot i sidefeltet
+onboarding-genai-sidebar-primary-button = Vel ein samtalerobot
+onboarding-genai-sidebar-secondary-button = Start nettlesinga

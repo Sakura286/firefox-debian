@@ -336,6 +336,13 @@ onboarding-device-migration-subtitle = ลงชื่อเข้าใช้ {
 onboarding-device-migration-subtitle2 = ลงชื่อเข้าใช้บัญชีของคุณเพื่อนำที่คั่นหน้า รหัสผ่าน และประวัติไปกับคุณบนอุปกรณ์เครื่องใหม่ของคุณ
 onboarding-device-migration-primary-button-label = ลงชื่อเข้า
 
+## Add-ons Picker screen
+
+amo-picker-title = ปรับแต่ง { -brand-short-name } ของคุณ
+amo-picker-install-button-label = เพิ่มไปยัง { -brand-short-name }
+amo-picker-install-complete-label = ติดตั้งแล้ว
+amo-picker-collection-link = สำรวจส่วนเสริมเพิ่มเติม
+
 ## The following screens have been updated to use security and privacy focused strings:
 
 # Easy setup screen
@@ -366,3 +373,8 @@ onboarding-new-user-survey-familiarity-based-option-1 = ฉันเพิ่ง
 onboarding-new-user-survey-familiarity-based-option-2 = ฉันใช้มาบ้างแล้ว
 onboarding-new-user-survey-familiarity-based-option-3 = ฉันคุ้นเคยมาก
 onboarding-new-user-survey-familiarity-based-option-4 = ฉันเคยใช้ในอดีต แต่ก็ผ่านไปนานแล้ว
+
+## UI strings for the sidebar and vertical tabs
+
+onboarding-flair-text = ใหม่!
+onboarding-genai-sidebar-secondary-button = เริ่มต้นการเรียกดู

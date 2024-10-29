@@ -10,6 +10,10 @@
 
 # Page title (ie tab title) for the Setup page
 about-debugging-page-title-setup-page = Отстраняване на грешки - Настройка
+# Page title (ie tab title) for the Runtime page
+# Variables:
+#   $selectedRuntimeId - ID of the current runtime, such as "this-firefox", "localhost:6080", etc.
+about-debugging-page-title-runtime-page = Отстраняване на грешки - среда на работа / { $selectedRuntimeId }
 
 # Sidebar strings
 
@@ -68,10 +72,14 @@ about-debugging-sidebar-runtime-item-name-no-device =
     .title = { $displayName }
 # Text to show in the footer of the sidebar that links to a help page
 # (currently: https://firefox-source-docs.mozilla.org/devtools-user/about_colon_debugging/)
-about-debugging-sidebar-support = Поддръжка за отстраняване на грешки
+about-debugging-sidebar-support = Помощ
+# Text to show as the ALT attribute of a help icon that accompanies the help about
+# debugging link in the footer of the sidebar
+about-debugging-sidebar-support-icon =
+    .alt = Пиктограма за помощ
 # Text displayed in a sidebar button to refresh the list of USB devices. Clicking on it
 # will attempt to update the list of devices displayed in the sidebar.
-about-debugging-refresh-usb-devices-button = Опресняване на устройства
+about-debugging-refresh-usb-devices-button = Презареждане на списъка
 
 # Setup Page strings
 
@@ -113,6 +121,10 @@ about-debugging-network-locations-host-input-label = Хост
 # Text of a button displayed next to existing network locations in the Connect page.
 # Clicking on it removes the network location from the list.
 about-debugging-network-locations-remove-button = Премахване
+# Text used as error message if the input value was already registered in the network locations form of the Setup page.
+# Variables:
+#   $host-value (string) - The input value submitted by the user in the network locations form
+about-debugging-network-location-form-duplicate = Хостът „{ $host-value }“ е вече регистриран
 
 # Runtime Page strings
 

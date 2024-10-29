@@ -337,6 +337,14 @@ onboarding-device-migration-subtitle = Prijavite se v { -fxaccount-brand-name(ca
 onboarding-device-migration-subtitle2 = Prijavite se v svoj račun in si prenesite zaznamke, gesla in zgodovino na novi računalnik.
 onboarding-device-migration-primary-button-label = Prijava
 
+## Add-ons Picker screen
+
+amo-picker-title = Prilagodi svoj { -brand-short-name }
+amo-picker-subtitle = Razširitve so kot aplikacije za vaš brskalnik, ki vam omogočajo zaščito gesel, prenos videoposnetkov, iskanje ponudb, zavračanje nadležnih oglasov, spreminjanje videza brskalnika in še veliko več.
+amo-picker-install-button-label = Dodaj v { -brand-short-name }
+amo-picker-install-complete-label = Nameščen
+amo-picker-collection-link = Raziščite več dodatkov
+
 ## The following screens have been updated to use security and privacy focused strings:
 
 # Easy setup screen
@@ -367,3 +375,43 @@ onboarding-new-user-survey-familiarity-based-option-1 = sem popoln začetnik
 onboarding-new-user-survey-familiarity-based-option-2 = imam nekaj izkušenj
 onboarding-new-user-survey-familiarity-based-option-3 = zelo mi je domač
 onboarding-new-user-survey-familiarity-based-option-4 = uporabljal/a sem ga v preteklosti, a je minilo že nekaj časa
+
+## UI strings for the sidebar and vertical tabs
+
+# Setup screen for vertical tabs
+onboarding-new-tabs-title = Kje želite imeti zavihke?
+# Setup screen for vertical tabs - "Switch it up" refers to switching between horizontal and vertical tabs.
+onboarding-new-tabs-subtitle = V nastavitvah stranske vrstice lahko to spremenite, kadarkoli želite.
+# Text underneath an image used for selecting browser tabs to appear on the side of the browser.
+onboarding-new-vertical-tabs-label = Ob strani
+# Text underneath an image used for selecting browser tabs to appear at the top of the browser.
+onboarding-new-horizontal-tabs-label = Na vrhu
+# Setup screen for vertical tabs for existing users
+onboarding-existing-tabs-title = Navpični zavihki so tu
+# Setup screen for vertical tabs for existing users
+onboarding-existing-tabs-title2 = Predstavljamo navpične zavihke
+# Setup screen for vertical tabs for existing users - "Switch it up" refers to switching between horizontal and vertical tabs.
+onboarding-existing-tabs-subtitle = Preizkusite zavihke ob strani. Njihov položaj lahko spremenite, kadarkoli želite, v nastavitvah stranske vrstice.
+# Text underneath an image used for selecting browser tabs to appear on the side of the browser.
+onboarding-existing-vertical-tabs-label = Preizkusite navpične zavihke
+onboarding-flair-text = Novo!
+# Text underneath an image used for selecting browser tabs to appear at the top of the browser.
+onboarding-existing-horizontal-tabs-label = Obdrži vodoravne zavihke
+# Tooltip displayed on hover for vertical tabs image
+onboarding-vertical-tabs-tooltip =
+    .title = Okno brskalnika, v katerem so zavihki prikazani vzdolž roba zaslona v { -brand-shorter-name }ovi stranski vrstici.
+# Description for vertical tabs image
+onboarding-vertical-tabs-description =
+    .aria-description = Okno brskalnika, v katerem so zavihki prikazani vzdolž roba zaslona v { -brand-shorter-name }ovi stranski vrstici.
+# Tooltip displayed on hover for horizontal tabs image
+onboarding-horizontal-tabs-tooltip =
+    .title = Okno brskalnika, v katerem so zavihki prikazani vzdolž zgornjega roba.
+# Description for horizontal tabs image
+onboarding-horizontal-tabs-description =
+    .aria-description = Okno brskalnika, v katerem so zavihki prikazani vzdolž zgornjega roba.
+# Additional setup card for setting up aichatbot in the sidebar
+onboarding-genai-sidebar-title = Preskusite UI-klepetalnik v stranski vrstici
+# Setup card for setting up AI chatbot in the sidebar; "Providers" refers to AI chatbot providers (e.g. OpenAI, etc). "Switch anytime" refers to allowing the user to switch to a different chatbot.
+onboarding-genai-sidebar-subtitle = Povzemite spletne vsebine, razmislite o idejah in napišite osnutke sporočil kar med brskanjem. Izbirajte med več ponudniki. Preklopite kadarkoli. <a data-l10n-name="learn-more">Več o tem</a>
+onboarding-genai-sidebar-primary-button = Izberite klepetalnik
+onboarding-genai-sidebar-secondary-button = Začni z brskanjem

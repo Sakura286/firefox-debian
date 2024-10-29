@@ -62,6 +62,10 @@ app-basics-remote-processes-count = Отдалечени процеси
 app-basics-enterprise-policies = Ведомствени ограничения
 app-basics-key-mozilla = Mozilla Location Service Key
 app-basics-safe-mode = Надежден режим
+# Variables:
+#   $value (number) - Amount of data being stored
+#   $unit (string) - The unit of data being stored (e.g. MB)
+app-basics-data-size = { $value } { $unit }
 show-dir-label =
     { PLATFORM() ->
         [macos] Показване във Finder
@@ -267,6 +271,9 @@ has-seccomp-bpf = Seccomp-BPF (филтриране на системни изв
 has-seccomp-tsync = Синхронизиране на нишката на Seccomp
 has-user-namespaces = Потребителски пространства от имена
 has-privileged-user-namespaces = Потребителски пространства от имена за привилегировани процеси
+# Variables
+# $status (string) - Boolean value of hasUserNamespaces (should only be false when support-user-namespaces-unavailable is used)
+support-user-namespaces-unavailable = { $status } — Тази възможност не е разрешена от вашата система. Това може да ограничи функциите за сигурност на { -brand-short-name }.
 can-sandbox-content = Изолиране на процес за съдържанието във виртуална среда
 can-sandbox-media = Отделяне на медийна приставка във виртуална среда
 content-sandbox-level = Степен на изолация на процес за съдържание
@@ -278,6 +285,10 @@ sandbox-proc-type-media-plugin = приставка за медия
 # $remoteWindows (integer) - Number of remote windows
 # $totalWindows (integer) - Number of total windows
 multi-process-windows = { $remoteWindows }/{ $totalWindows }
+# Variables
+# $fissionWindows (integer) - Number of remote windows
+# $totalWindows (integer) - Number of total windows
+fission-windows = { $fissionWindows }/{ $totalWindows }
 async-pan-zoom = Асинхронно преместване / мащабиране
 apz-none = няма
 wheel-enabled = използване на колелцето на мишката

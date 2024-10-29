@@ -161,6 +161,8 @@ mr2022-onboarding-secondary-skip-button-label = Пропускане
 
 # Primary button string used on new user onboarding first screen showing multiple actions such as Set Default, Import from previous browser.
 mr2022-onboarding-easy-setup-primary-button-label = Запазване и продължаване
+# Set Default action checkbox label used on new user onboarding first screen
+mr2022-onboarding-easy-setup-set-default-checkbox-label = Задаване на { -brand-short-name } като браузър по подразбиране
 # Import action checkbox label used on new user onboarding first screen
 mr2022-onboarding-easy-setup-import-checkbox-label = Внасяне от предишен браузър
 
@@ -185,6 +187,7 @@ mr2022-onboarding-existing-pin-header = Благодарим ви, че обич
 
 ## MR2022 New User Set Default screen strings
 
+mr2022-onboarding-set-default-primary-button-label = Задаване на { -brand-short-name } като браузър по подразбиране
 
 ## MR2022 Get Started screen strings.
 ## These strings will be used on the welcome page
@@ -210,6 +213,7 @@ mr2022-onboarding-colorway-title = Изберете цвета, който ви 
 mr2022-onboarding-colorway-subtitle = Независимите гласове могат да променят културата.
 mr2022-onboarding-colorway-primary-button-label-continue = Запазване и продължаване
 mr2022-onboarding-existing-colorway-checkbox-label = Направете вашата { -firefox-home-brand-name }  начална страница цветна
+mr2022-onboarding-colorway-label-default = По подразбиране
 mr2022-onboarding-colorway-tooltip-default2 =
     .title = Текущи { -brand-short-name } цветове
 mr2022-onboarding-colorway-label-playmaker = Плеймейкър
@@ -270,6 +274,7 @@ onboarding-device-migration-primary-button-label = Вход
 
 ## Add-ons Picker screen
 
+amo-picker-title = Персонализирайте вашия { -brand-short-name }
 amo-picker-install-complete-label = Инсталирано
 
 ## The following screens have been updated to use security and privacy focused strings:
@@ -278,3 +283,6 @@ amo-picker-install-complete-label = Инсталирано
 ## New user time and familiarity survey strings
 
 onboarding-new-user-survey-legal-link-label = С избирането на „{ onboarding-new-user-survey-next-button-label }“ вие се съгласявате с <a data-l10n-name="privacy_notice">Политиката за поверителност на { -brand-product-name }.</a>
+
+## UI strings for the sidebar and vertical tabs
+

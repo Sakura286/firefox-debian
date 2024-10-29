@@ -189,6 +189,8 @@ mr2022-onboarding-pin-primary-button-label =
         [macos] Fixar { -brand-short-name } en il dock
        *[other] Fixar { -brand-short-name } en la taskbar
     }
+# Primary button string used on welcome page for when Firefox is not pinned on MSIX
+mr2022-onboarding-pin-primary-button-label-msix = Fixescha { -brand-short-name } en la taskbar ed en il menu start
 # Subtitle will be used when user already has Firefox pinned, but
 # has not set it as their default browser.
 # When translating "zip", please feel free to pick a verb that signifies movement and/or exploration
@@ -336,6 +338,14 @@ onboarding-device-migration-subtitle = T'annunzia en tes { -fxaccount-brand-name
 onboarding-device-migration-subtitle2 = T'annunzia en tes conto per purtar cun tai tes segnapaginas, pleds-clav e la cronologia sin tes nov apparat.
 onboarding-device-migration-primary-button-label = S'annunziar
 
+## Add-ons Picker screen
+
+amo-picker-title = Persunalisescha tes { -brand-short-name }
+amo-picker-subtitle = Extensiuns èn sco apps per tes navigatur. Ellas ta permettan da proteger pleds-clav, telechargiar videos, chattar rabats, bloccar reclamas stentusas, midar l’apparientscha da tes navigatur e bler auter.
+amo-picker-install-button-label = Agiuntar a { -brand-short-name }
+amo-picker-install-complete-label = Installà
+amo-picker-collection-link = Scuvrir dapli supplements
+
 ## The following screens have been updated to use security and privacy focused strings:
 
 # Easy setup screen
@@ -366,3 +376,43 @@ onboarding-new-user-survey-familiarity-based-option-1 = Jau n’al enconusch ins
 onboarding-new-user-survey-familiarity-based-option-2 = Jau al hai utilisà in pèr giadas
 onboarding-new-user-survey-familiarity-based-option-3 = Jau al enconusch fitg bain
 onboarding-new-user-survey-familiarity-based-option-4 = Jau al hai utilisà en il passà, ma quai è gia daditg
+
+## UI strings for the sidebar and vertical tabs
+
+# Setup screen for vertical tabs
+onboarding-new-tabs-title = Tscherna nua che ti vuls avair tes tabs
+# Setup screen for vertical tabs - "Switch it up" refers to switching between horizontal and vertical tabs.
+onboarding-new-tabs-subtitle = Ti pos mintga mument midar idea ed adattar ils parameters da la trav laterala.
+# Text underneath an image used for selecting browser tabs to appear on the side of the browser.
+onboarding-new-vertical-tabs-label = Tabs da la vart
+# Text underneath an image used for selecting browser tabs to appear at the top of the browser.
+onboarding-new-horizontal-tabs-label = Tabs sisum
+# Setup screen for vertical tabs for existing users
+onboarding-existing-tabs-title = Ils tabs verticals èn qua
+# Setup screen for vertical tabs for existing users
+onboarding-existing-tabs-title2 = Nus ta preschentain ils tabs verticals
+# Setup screen for vertical tabs for existing users - "Switch it up" refers to switching between horizontal and vertical tabs.
+onboarding-existing-tabs-subtitle = Emprova da plazzar tes tabs da la vart. Ti pos midar idea da tut temp ed adattar ils parameters da la trav laterala.
+# Text underneath an image used for selecting browser tabs to appear on the side of the browser.
+onboarding-existing-vertical-tabs-label = Empruvar ils tabs verticals
+onboarding-flair-text = Nov!
+# Text underneath an image used for selecting browser tabs to appear at the top of the browser.
+onboarding-existing-horizontal-tabs-label = Mantegnair ils tabs orizontals
+# Tooltip displayed on hover for vertical tabs image
+onboarding-vertical-tabs-tooltip =
+    .title = Ina fanestra dal navigatur che visualisescha ils tabs lung la vart dal visur en la trav laterala da { -brand-shorter-name }.
+# Description for vertical tabs image
+onboarding-vertical-tabs-description =
+    .aria-description = Ina fanestra dal navigatur che visualisescha ils tabs lung la vart dal visur en la trav laterala da { -brand-shorter-name }.
+# Tooltip displayed on hover for horizontal tabs image
+onboarding-horizontal-tabs-tooltip =
+    .title = Ina fanestra dal navigatur che visualisescha ils tabs da la vart sura.
+# Description for horizontal tabs image
+onboarding-horizontal-tabs-description =
+    .aria-description = Ina fanestra dal navigatur che visualisescha ils tabs da la vart sura.
+# Additional setup card for setting up aichatbot in the sidebar
+onboarding-genai-sidebar-title = Emprova in chatbot IA en la trav laterala
+# Setup card for setting up AI chatbot in the sidebar; "Providers" refers to AI chatbot providers (e.g. OpenAI, etc). "Switch anytime" refers to allowing the user to switch to a different chatbot.
+onboarding-genai-sidebar-subtitle = Lascha resumar cuntegn dal web, generar ideas, far sbozs da messadis – tut durant la navigaziun. Tscherna tranter differents purschiders ed als mida cura che ti vuls. <a data-l10n-name="learn-more">Ulteriuras infurmaziuns</a>
+onboarding-genai-sidebar-primary-button = Tscherna in chatbot
+onboarding-genai-sidebar-secondary-button = Cumenza a navigar

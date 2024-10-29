@@ -53,11 +53,13 @@ migration-imported-edge-reading-list = Списък за четене (от Edge
 ## is installed as a Snap.
 
 migration-no-permissions-message = { -brand-short-name } няма достъп до профилите на другите браузъри, инсталирани на това устройство.
+migration-no-permissions-instructions-step1 = Изберете „Продължи“
 
 ## These strings will be displayed based on how many resources are selected to import
 
 migration-all-available-data-label = Внасяне на всички налични данни
 migration-no-selected-data-label = Няма избрани данни за внасяне
+migration-selected-data-label = Внасяне на избраните данни
 
 ##
 
@@ -76,6 +78,7 @@ migration-session-option-label = Прозорци и раздели
 migration-otherdata-option-label = Други данни
 migration-passwords-from-file-progress-header = Внасяне на файл с пароли
 migration-passwords-from-file-success-header = Паролите бяха успешно внесени
+migration-passwords-from-file = Проверка на файла за пароли
 migration-passwords-new = Нови пароли
 migration-passwords-updated = Съществуващи пароли
 migration-passwords-from-file-no-valid-data = Файлът не съдържа пароли, които може да импортирате. Изберете друг файл.
@@ -107,6 +110,7 @@ migration-wizard-progress-success-new-passwords =
 migration-bookmarks-from-file-picker-title = Внасяне на файл с отметки
 migration-bookmarks-from-file-progress-header = Внасяне на отметки
 migration-bookmarks-from-file = Отметки
+migration-bookmarks-from-file-success-header = Отметките са успешно внесени
 # A description for the .html file format that may be shown as the file type
 # filter by the operating system.
 migration-bookmarks-from-file-html-filter-title =
@@ -156,15 +160,65 @@ migration-wizard-progress-icon-completed =
     .aria-label = Завършено
 migration-safari-password-import-header = Внасяне на пароли от Safari
 migration-safari-password-import-steps-header = За да внесете пароли от Safari:
+migration-safari-password-import-skip-button = Пропускане
 migration-safari-password-import-select-button = Изберете Файл
+# Shown in the migration wizard after importing bookmarks from another
+# browser has completed.
+#
+# Variables:
+#  $quantity (Number): the number of successfully imported bookmarks
+migration-wizard-progress-success-bookmarks =
+    { NUMBER($quantity) ->
+        [one] { $quantity } отметка
+       *[other] { $quantity } отметки
+    }
+# Shown in the migration wizard after importing bookmarks from either
+# Internet Explorer or Edge.
+#
+# Use the same terminology if the browser is available in your language.
+#
+# Variables:
+#  $quantity (Number): the number of successfully imported bookmarks
+migration-wizard-progress-success-favorites =
+    { NUMBER($quantity) ->
+        [one] { $quantity } любим
+       *[other] { $quantity } любими
+    }
 
 ## The import process identifies extensions installed in other supported
 ## browsers and installs the corresponding (matching) extensions compatible
 ## with Firefox, if available.
 
+# Shown in the migration wizard after importing all matched extensions
+# from supported browsers.
+#
+# Variables:
+#   $quantity (Number): the number of successfully imported extensions
+migration-wizard-progress-success-extensions =
+    { NUMBER($quantity) ->
+        [one] { $quantity } разширениe
+       *[other] { $quantity } разширения
+    }
+# Shown in the migration wizard after importing a partial amount of
+# matched extensions from supported browsers.
+#
+# Variables:
+#   $matched (Number): the number of matched imported extensions
+#   $quantity (Number): the number of total extensions found during import
+migration-wizard-progress-partial-success-extensions = { $matched } от { $quantity } разширения
 
 ##
 
+# Shown in the migration wizard after importing passwords from another
+# browser has completed.
+#
+# Variables:
+#  $quantity (Number): the number of successfully imported passwords
+migration-wizard-progress-success-passwords =
+    { NUMBER($quantity) ->
+        [one] { $quantity } парола
+       *[other] { $quantity } пароли
+    }
 # Shown in the migration wizard after importing payment methods from another
 # browser has completed.
 #

@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = AI 聊天机器人
+menu-view-review-checker =
+    .label = 核查评价
 
 ## Labels for sidebar history panel
 
@@ -17,6 +19,14 @@ sidebar-history-date-this-month =
     .heading = { DATETIME($date, dateStyle: "full") }
 sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
+sidebar-history-delete =
+    .title = 从历史记录中删除
+sidebar-history-sort-by-date =
+    .label = 按日期排序
+sidebar-history-sort-by-site =
+    .label = 按网站排序
+sidebar-history-clear =
+    .label = 清除历史记录
 
 ## Labels for sidebar search
 
@@ -42,6 +52,14 @@ sidebar-horizontal-tabs =
     .label = 水平标签页
 sidebar-customize-tabs-header =
     .label = 标签页设置
+sidebar-customize-button-header =
+    .label = 侧栏按钮
+sidebar-customize-position-header =
+    .label = 侧栏位置
+sidebar-visibility-setting-always-show =
+    .label = 展开和收起侧栏
+sidebar-visibility-setting-hide-sidebar =
+    .label = 显示和隐藏侧栏
 sidebar-customize-settings-header =
     .label = 侧栏设置
 sidebar-visibility-always-show =
@@ -57,6 +75,23 @@ sidebar-context-menu-remove-extension =
     .label = 移除扩展
 sidebar-context-menu-report-extension =
     .label = 举报扩展
+sidebar-context-menu-open-in-window =
+    .label = 新建窗口打开
+sidebar-context-menu-open-in-private-window =
+    .label = 新建隐私窗口打开
+sidebar-context-menu-bookmark-tab =
+    .label = 将标签页加入书签…
+sidebar-context-menu-copy-link =
+    .label = 复制链接
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab =
+    .label = 关闭 { $deviceName } 中的标签页
+
+## Labels for sidebar history context menu items
+
+sidebar-history-context-menu-delete-page =
+    .label = 从历史记录中删除
 
 ## Labels for sidebar menu items.
 
@@ -70,6 +105,8 @@ sidebar-menu-bookmarks-label =
     .label = 书签
 sidebar-menu-customize-label =
     .label = 定制侧栏
+sidebar-menu-review-checker-label =
+    .label = 核查评价
 
 ## Headings for sidebar menu panels.
 
@@ -79,3 +116,43 @@ sidebar-menu-history-header =
     .heading = 历史记录
 sidebar-menu-syncedtabs-header =
     .heading = 其他设备上的标签页
+sidebar-panel-header-close-button =
+    .tooltiptext = 关闭
+
+## Titles for sidebar menu panels.
+
+sidebar-customize-title = 定制侧栏
+sidebar-history-title = 历史记录
+sidebar-syncedtabs-title = 其他设备上的标签页
+
+## Context for closing synced tabs when hovering over the items
+
+# Context for hovering over the close tab button that will
+# send a push to the device to close said tab
+# Variables:
+#   $deviceName (String) - the name of the device the user is closing a tab for
+synced-tabs-context-close-tab-title =
+    .title = 关闭 { $deviceName } 中的标签页
+
+## Tooltips for the sidebar toolbar button.
+
+sidebar-toolbar-expand-sidebar =
+    .tooltiptext = 展开侧栏
+sidebar-toolbar-collapse-sidebar =
+    .tooltiptext = 收起侧栏
+sidebar-toolbar-show-sidebar =
+    .tooltiptext = 显示侧栏
+sidebar-toolbar-hide-sidebar =
+    .tooltiptext = 隐藏侧栏
+sidebar-widget-expand-sidebar =
+    .tooltiptext = 展开侧栏
+    .label = 侧栏
+sidebar-widget-collapse-sidebar =
+    .tooltiptext = 收起侧栏
+    .label = 侧栏
+sidebar-widget-show-sidebar =
+    .tooltiptext = 显示侧栏
+    .label = 侧栏
+sidebar-widget-hide-sidebar =
+    .tooltiptext = 隐藏侧栏
+    .label = 侧栏

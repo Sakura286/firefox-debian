@@ -2,6 +2,10 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+menu-view-genai-chat =
+    .label = Чат-боти зеҳни сунъӣ «AI»
+menu-view-review-checker =
+    .label = Абзори тафтиши тақризҳо
 
 ## Labels for sidebar history panel
 
@@ -48,6 +52,14 @@ sidebar-horizontal-tabs =
     .label = Варақаҳои уфуқӣ
 sidebar-customize-tabs-header =
     .label = Танзимоти варақа
+sidebar-customize-button-header =
+    .label = Тугмаи навори ҷонибӣ
+sidebar-customize-position-header =
+    .label = Ҷойгиршавии навори ҷонибӣ
+sidebar-visibility-setting-always-show =
+    .label = Баркушодан ва пеҷондани навори ҷонибӣ
+sidebar-visibility-setting-hide-sidebar =
+    .label = Намоиш ва пинҳон кардани навори ҷонибӣ
 sidebar-customize-settings-header =
     .label = Танзимоти навори ҷонибӣ
 sidebar-visibility-always-show =
@@ -83,6 +95,8 @@ sidebar-history-context-menu-delete-page =
 
 ## Labels for sidebar menu items.
 
+sidebar-menu-genai-chat-label =
+    .label = Чат-боти зеҳни сунъӣ «AI»
 sidebar-menu-history-label =
     .label = Таърих
 sidebar-menu-synced-tabs-label =
@@ -91,6 +105,8 @@ sidebar-menu-bookmarks-label =
     .label = Хатбаракҳо
 sidebar-menu-customize-label =
     .label = Фармоишдиҳии навори ҷонибӣ
+sidebar-menu-review-checker-label =
+    .label = Абзори тафтиши тақризҳо
 
 ## Headings for sidebar menu panels.
 
@@ -100,6 +116,14 @@ sidebar-menu-history-header =
     .heading = Таърих
 sidebar-menu-syncedtabs-header =
     .heading = Варақаҳо аз дастгоҳҳои дигар
+sidebar-panel-header-close-button =
+    .tooltiptext = Пӯшидан
+
+## Titles for sidebar menu panels.
+
+sidebar-customize-title = Фармоишдиҳии навори ҷонибӣ
+sidebar-history-title = Таърих
+sidebar-syncedtabs-title = Варақаҳо аз дастгоҳҳои дигар
 
 ## Context for closing synced tabs when hovering over the items
 
@@ -109,3 +133,18 @@ sidebar-menu-syncedtabs-header =
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = Пӯшидани варақа дар «{ $deviceName }»
+
+## Tooltips for the sidebar toolbar widget.
+
+sidebar-widget-expand-sidebar =
+    .tooltiptext = Баркушодани навори ҷонибӣ
+    .label = Наворҳои ҷонибӣ
+sidebar-widget-collapse-sidebar =
+    .tooltiptext = Печондани навори ҷонибӣ
+    .label = Наворҳои ҷонибӣ
+sidebar-widget-show-sidebar =
+    .tooltiptext = Намоиш додани навори ҷонибӣ
+    .label = Наворҳои ҷонибӣ
+sidebar-widget-hide-sidebar =
+    .tooltiptext = Пинҳон кардани навори ҷонибӣ
+    .label = Наворҳои ҷонибӣ

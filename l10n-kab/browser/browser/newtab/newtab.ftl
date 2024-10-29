@@ -13,6 +13,8 @@ newtab-personalize-icon-label =
     .aria-label = Sagen iccer amaynut
 newtab-personalize-dialog-label =
     .aria-label = Sagen
+newtab-logo-and-wordmark =
+    .aria-label = { -brand-full-name }
 
 ## Search box component.
 
@@ -196,6 +198,8 @@ newtab-section-header-recent-activity = Armud n melmi kan
 #   $provider (string) - Name of the corresponding content provider.
 newtab-section-header-pocket = Iwelleh-it-id { $provider }
 newtab-section-header-stories = Tiqsiḍin i ijebbden lwelha
+# "picks" refers to recommended articles
+newtab-section-header-todays-picks = Tafrant-nneɣ n wass
 
 ## Empty Section States: These show when there are no more items in a section. Ex. When there are no more Pocket story recommendations, in the space where there would have been stories, this is shown instead.
 
@@ -204,6 +208,8 @@ newtab-empty-section-highlights = Bdu tuniginn sakin nekkni ad k-n-sken imagrade
 # Variables:
 #   $provider (string) - Name of the content provider for this section, e.g "Pocket".
 newtab-empty-section-topstories = Ulac wiyaḍ. Uɣal-d ticki s wugar n imagraden seg { $provider }. Ur tebɣiḍ ara ad terǧuḍ? Fren asentel seg wid yettwasnen akken ad twaliḍ imagraden yelhan di Web.
+# Ex. When there are no more story recommendations, in the space where there would have been stories, this is shown instead.
+newtab-empty-section-topstories-generic = Ulac wiyaḍ. Uɣal-d ticki s wugar n imagraden. Ur tebɣiḍ ara ad terǧuḍ? Fren asentel seg wid yettwasnen  akken ad twaliḍ imagraden yelhan di Web.
 
 ## Empty Section (Content Discovery Experience). These show when there are no more stories or when some stories fail to load.
 
@@ -225,6 +231,8 @@ newtab-pocket-cta-button = Awi-d { -pocket-brand-name }
 newtab-pocket-cta-text = Sekles tiqṣiḍin i tḥemmleḍ deg { -pocket-brand-name }, sedhu allaɣ-ik s tɣuri ifazen.
 newtab-pocket-pocket-firefox-family = { -pocket-brand-name } d yiwen seg twacult n { -brand-product-name }
 # A save to Pocket button that shows over the card thumbnail on hover.
+newtab-pocket-image =
+    .aria-label = { -pocket-brand-name }
 newtab-pocket-save = Sekles
 newtab-pocket-saved = Yettwasekles
 
@@ -236,6 +244,7 @@ newtab-pocket-thumbs-up-tooltip =
 # Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
 newtab-pocket-thumbs-down-tooltip =
     .title = Mačči i nekk
+newtab-toast-thumbs-up-or-down = Tanemmirt. Tamawt-ik ad ak-tall ad tesnerniḍ asuddem-ik.
 newtab-toast-dismiss-button =
     .title = Zgel
     .aria-label = Zgel
@@ -353,3 +362,5 @@ newtab-topic-label-travel = Tirza
 newtab-topic-selection-save-button = Sekles
 newtab-topic-selection-cancel-button = Sefsex
 newtab-topic-selection-button-maybe-later = Ahat ticki
+newtab-topic-selection-privacy-link = Ẓer amek i nemmestan akked wamek i nessefrak isefka
+newtab-topic-selection-button-update-interests = Leqqem ismenyaf-ik

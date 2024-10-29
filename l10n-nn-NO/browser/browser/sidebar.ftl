@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = AI Chatbot
+menu-view-review-checker =
+    .label = Vurderingskontrollør
 
 ## Labels for sidebar history panel
 
@@ -50,6 +52,10 @@ sidebar-horizontal-tabs =
     .label = Horisontale faner
 sidebar-customize-tabs-header =
     .label = Faneinnstillingar
+sidebar-customize-button-header =
+    .label = Sidestolpeknapp
+sidebar-customize-position-header =
+    .label = Sidestolpe-plassering
 sidebar-customize-settings-header =
     .label = Innstillingar for sidestolpe
 sidebar-visibility-always-show =
@@ -95,6 +101,8 @@ sidebar-menu-bookmarks-label =
     .label = Bokmerke
 sidebar-menu-customize-label =
     .label = Tilpass sidestolpe
+sidebar-menu-review-checker-label =
+    .label = Vurderingskontrollør
 
 ## Headings for sidebar menu panels.
 
@@ -104,6 +112,14 @@ sidebar-menu-history-header =
     .heading = Historikk
 sidebar-menu-syncedtabs-header =
     .heading = Faner frå andre einingar
+sidebar-panel-header-close-button =
+    .tooltiptext = Lat att
+
+## Titles for sidebar menu panels.
+
+sidebar-customize-title = Tilpass sidestolpe
+sidebar-history-title = Historikk
+sidebar-syncedtabs-title = Faner frå andre einingar
 
 ## Context for closing synced tabs when hovering over the items
 
@@ -113,3 +129,16 @@ sidebar-menu-syncedtabs-header =
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = Lat att fana på { $deviceName }
+
+## Tooltips for the sidebar toolbar button.
+
+sidebar-toolbar-show-sidebar =
+    .tooltiptext = Vis sidestolpe
+sidebar-toolbar-hide-sidebar =
+    .tooltiptext = Skjul sidestolpe
+sidebar-widget-show-sidebar =
+    .tooltiptext = Vis sidestolpe
+    .label = Sidestolpar
+sidebar-widget-hide-sidebar =
+    .tooltiptext = Skjul sidestolpe
+    .label = Sidestolpar

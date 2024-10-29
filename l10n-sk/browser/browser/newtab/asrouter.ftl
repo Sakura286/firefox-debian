@@ -249,6 +249,9 @@ device-migration-fxa-spotlight-older-device-primary-button = Vytvoriť účet
 device-migration-fxa-spotlight-getting-new-device-header-2 = Plánujete v blízkej budúcnosti nové zariadenie?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Pomocou niekoľkých jednoduchých krokov si môžete preniesť svoje záložky, históriu a heslá na svoje nové zariadenie.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Ako zálohovať moje údaje
+device-migration-fxa-spotlight-sync-header = Prehliadajte bez toho, aby ste čokoľvek zmeškali
+device-migration-fxa-spotlight-sync-body = Synchronizujte všetky dôležité informácie pomocou šifrovania, ako sú záložky a heslá. Všetko máte na dosah všade, kde použijete { -brand-product-name }.
+device-migration-fxa-spotlight-sync-primary-button = Poďme na to
 
 ## Set as Default PDF Reader Infobar
 
@@ -285,3 +288,21 @@ tail-fox-spotlight-title = Zbavte sa dotieravých sledovacích prvkov
 tail-fox-spotlight-subtitle = Rozlúčte sa s otravnými reklamnými sledovacími prvkami a zažite bezpečnejší a rýchlejší internet.
 tail-fox-spotlight-primary-button = Otvárať moje odkazy pomocou { -brand-short-name(case: "gen") }
 tail-fox-spotlight-secondary-button = Teraz nie
+
+## Root Certificate Succession Infobar
+
+root-certificate-succession-infobar-january-message = <strong>Staršie verzie { -brand-short-name(case: "gen") } môžu začať mať problémy 14. januára 2025.</strong>
+root-certificate-succession-infobar-march-message = <strong>Aktualizujte, aby ste { -brand-short-name } mohli používať aj po 14. marci 2025.</strong>
+root-certificate-succession-infobar-link = Prečo by som mal aktualizovať?
+root-certificate-succession-infobar-primary-button =
+    .label = Aktualizovať teraz
+    .accesskey = A
+root-certificate-succession-infobar-secondary-button =
+    .label = Neskôr
+    .accesskey = N
+
+## FxA Menu Message variants
+
+fxa-menu-message-close-button =
+    .title = Zavrieť
+    .aria-label = Zavrieť

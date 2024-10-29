@@ -127,6 +127,9 @@ tabbrowser-confirm-caretbrowsing-checkbox = Anive ehechaukajey ko ñomongeta.
 tabbrowser-confirm-close-duplicate-tabs-title = Ema’ẽmi
 tabbrowser-confirm-close-duplicate-tabs-text = Rombojurujáta tendayke paha hendyhápe
 tabbrowser-confirm-close-all-duplicate-tabs-title = ¿Emboty tendayke ikõiva?
+tabbrowser-confirm-close-all-duplicate-tabs-text =
+    Ñambotýta umi tendayke ikõiva ko ovetãme. Tendayke paha oikóva
+    opytáta jurujápe.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Emboty tendayke
 
 ##
@@ -171,3 +174,17 @@ tabbrowser-manager-unmute-tab =
     .tooltiptext = Tendayke ñe’ẽpu moĩporã
 tabbrowser-manager-close-tab =
     .tooltiptext = Emboty tendayke
+
+## Tab Groups
+
+tab-group-editor-title-create = Emoheñói tendayke aty
+tab-group-editor-title-edit = Eñangareko tendayke aty
+tab-group-editor-name-label = Téra
+tab-group-editor-name-field =
+    .placeholder = Techapyrã: Jejogua
+tab-group-editor-cancel =
+    .label = Heja
+    .accesskey = C
+tab-group-editor-create =
+    .label = Moheñói
+    .accesskey = r

@@ -1148,6 +1148,7 @@ class XPCShellTests(object):
                     mp.active_tests(
                         filters=filters,
                         noDefaultFilters=noDefaultFilters,
+                        strictExpressions=True,
                         **mozinfo.info,
                     ),
                 )
@@ -1585,8 +1586,6 @@ class XPCShellTests(object):
             "fission"
         ] or not prefs.get("fission.disableSessionHistoryInParent", False)
 
-        self.mozInfo["serviceworker_e10s"] = True
-
         self.mozInfo["verify"] = options.get("verify", False)
 
         self.mozInfo["socketprocess_networking"] = prefs.get(
@@ -1594,22 +1593,22 @@ class XPCShellTests(object):
         )
 
         self.mozInfo["condprof"] = options.get("conditionedProfile", False)
-
-        if options.get("variant", ""):
-            self.mozInfo["msix"] = options["variant"] == "msix"
+        self.mozInfo["msix"] = options.get("variant", "") == "msix"
 
         self.mozInfo["is_ubuntu"] = "Ubuntu" in platform.version()
-
-        mozinfo.update(self.mozInfo)
 
         # TODO: remove this when crashreporter is fixed on mac via bug 1910777
         if self.mozInfo["os"] == "mac":
             (release, versioninfo, machine) = platform.mac_ver()
             versionNums = release.split(".")[:2]
             os_version = "%s.%s" % (versionNums[0], versionNums[1].ljust(2, "0"))
-            if os_version == "14.40":
+            if os_version == "14.40" and self.mozInfo["arch"] == "aarch64":
                 self.mozInfo["crashreporter"] = False
 
+        # we default to false for e10s on xpcshell
+        self.mozInfo["e10s"] = self.mozInfo.get("e10s", False)
+
+        mozinfo.update(self.mozInfo)
         return True
 
     @property

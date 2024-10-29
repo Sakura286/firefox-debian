@@ -282,3 +282,15 @@ tail-fox-spotlight-title = Hängen Sie lästige Verfolger ab
 tail-fox-spotlight-subtitle = Verabschieden Sie sich von nervigen Werbe-Trackern und nutzen Sie ein sichereres und schnelleres Interneterlebnis.
 tail-fox-spotlight-primary-button = Meine Links mit { -brand-short-name } öffnen
 tail-fox-spotlight-secondary-button = Nicht jetzt
+
+## Root Certificate Succession Infobar
+
+root-certificate-succession-infobar-january-message = <strong>Ältere Versionen von { -brand-short-name } können ab dem 14. Januar 2025 Probleme haben.</strong>
+root-certificate-succession-infobar-march-message = <strong>Führen Sie eine Aktualisierung durch, um { -brand-short-name } nach dem 14. März 2025 weiterhin zu verwenden.</strong>
+root-certificate-succession-infobar-link = Warum muss ich aktualisieren?
+root-certificate-succession-infobar-primary-button =
+    .label = Jetzt aktualisieren
+    .accesskey = a
+root-certificate-succession-infobar-secondary-button =
+    .label = Später
+    .accesskey = S

@@ -611,6 +611,35 @@ urlbar-result-action-calculator-result = = { $result }
 # Label prompting user to search with a particular search engine.
 #  $engine (String): the name of a search engine that searches a specific site
 urlbar-result-search-with = Cercar con { $engine }
+# Label for the urlbar result row, prompting the user to use a local keyword to enter search mode.
+#  $keywords (String): the restrict keyword to enter search mode.
+#  $localSearchMode (String): the local search mode (history, tabs, bookmarks,
+#  or actions) to search with.
+urlbar-result-search-with-local-search-mode = { $keywords } - Cercar in { $localSearchMode }
+# Label for the urlbar result row, prompting the user to use engine keywords to enter search mode.
+#  $keywords (String): the default keyword and user's set keyword if available
+#  $engine (String): the name of a search engine
+urlbar-result-search-with-engine-keywords = { $keywords } - Cercar con { $engine }
+# Searchmode Switcher button
+# Variables:
+#   $engine (String): the current default search engine.
+urlbar-searchmode-button =
+    .label = { $engine }, Seliger un Motor de recerca
+    .tooltiptext = { $engine }, Seliger un Motor de recerca
+urlbar-searchmode-dropmarker =
+    .tooltiptext = Seliger un Motor de recerca
+urlbar-searchmode-bookmarks =
+    .label = Marcapaginas
+urlbar-searchmode-tabs =
+    .label = Schedas
+urlbar-searchmode-history =
+    .label = Chronologia
+urlbar-searchmode-actions =
+    .label = Actiones
+urlbar-searchmode-exit-button =
+    .tooltiptext = Clauder
+urlbar-searchmode-popup-description = Iste vice cerca con:
+urlbar-searchmode-popup-search-settings = Parametros de recerca
 
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".
@@ -1006,6 +1035,7 @@ firefox-relay-offer-legal-notice = Si tu clicca “Usar masca email”, tu conco
 popup-notification-addon-install-unsigned =
     .value = (Non verificate)
 popup-notification-xpinstall-prompt-learn-more = Saper plus re le installation secur de additivos
+popup-notification-xpinstall-prompt-block-url = Vider detalios
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
     .label = Executar in fenestras private

@@ -246,6 +246,9 @@ device-migration-fxa-spotlight-older-device-primary-button = Búa til reikning
 device-migration-fxa-spotlight-getting-new-device-header-2 = Nýtt tæki í framtíðinni?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Fylgdu nokkrum einföldum skrefum til að hafa bókamerkin þín, feril og lykilorð með þér þegar þú byrjar á nýju tæki.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Hvernig tek ég öryggisafrit af gögnunum mínum
+device-migration-fxa-spotlight-sync-header = Vafraðu án þess að missa úr takti
+device-migration-fxa-spotlight-sync-body = Samstilltu allar mikilvægar upplýsingar þínar með dulritun - til að mynda bókamerki og lykilorð. Þú getur dregið allt fram hvar svo sem þú notar { -brand-product-name }.
+device-migration-fxa-spotlight-sync-primary-button = Hefjast handa
 
 ## Set as Default PDF Reader Infobar
 
@@ -282,3 +285,21 @@ tail-fox-spotlight-title = Haltu leiðinlegum rekjurum frá slóðinni þinni
 tail-fox-spotlight-subtitle = Segðu bless við pirrandi auglýsingarekjara og fáðu öruggari, hraðvirkari internetupplifun.
 tail-fox-spotlight-primary-button = Opna tenglana mína með { -brand-short-name }
 tail-fox-spotlight-secondary-button = Ekki núna
+
+## Root Certificate Succession Infobar
+
+root-certificate-succession-infobar-january-message = <strong>Eldri útgáfur af { -brand-short-name } gætu byrjað að eiga í vandræðum þann 14. janúar 2025.</strong>
+root-certificate-succession-infobar-march-message = <strong>Uppfærðu til að halda áfram að nota { -brand-short-name } eftir 14. mars 2025.</strong>
+root-certificate-succession-infobar-link = Af hverju þarf ég að uppfæra?
+root-certificate-succession-infobar-primary-button =
+    .label = Uppfæra núna
+    .accesskey = U
+root-certificate-succession-infobar-secondary-button =
+    .label = Síðar
+    .accesskey = r
+
+## FxA Menu Message variants
+
+fxa-menu-message-close-button =
+    .title = Loka
+    .aria-label = Loka

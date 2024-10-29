@@ -243,6 +243,9 @@ device-migration-fxa-spotlight-older-device-primary-button = 创建账户
 device-migration-fxa-spotlight-getting-new-device-header-2 = 打算换新设备？
 device-migration-fxa-spotlight-getting-new-device-body-2 = 只需简单几步，即可将您的书签、历史记录、密码同步至新设备。
 device-migration-fxa-spotlight-getting-new-device-primary-button = 如何备份数据
+device-migration-fxa-spotlight-sync-header = 跨设备浏览也如行云流水
+device-migration-fxa-spotlight-sync-body = 加密同步书签、密码等所有重要信息，供您在使用 { -brand-product-name } 的各设备上随手取用。
+device-migration-fxa-spotlight-sync-primary-button = 开始使用
 
 ## Set as Default PDF Reader Infobar
 
@@ -279,3 +282,21 @@ tail-fox-spotlight-title = 甩掉讨厌的跟踪器
 tail-fox-spotlight-subtitle = 甩掉广告跟踪器，上网安全又快速。
 tail-fox-spotlight-primary-button = 用 { -brand-short-name } 打开我的链接
 tail-fox-spotlight-secondary-button = 暂时不要
+
+## Root Certificate Succession Infobar
+
+root-certificate-succession-infobar-january-message = <strong>2025 年 1 月 14 日起，旧版本 { -brand-short-name } 可能会出现问题。</strong>
+root-certificate-succession-infobar-march-message = <strong>更新以在 2025 年 3 月 14 日后继续使用 { -brand-short-name }。</strong>
+root-certificate-succession-infobar-link = 为什么要更新？
+root-certificate-succession-infobar-primary-button =
+    .label = 立即更新
+    .accesskey = U
+root-certificate-succession-infobar-secondary-button =
+    .label = 以后
+    .accesskey = L
+
+## FxA Menu Message variants
+
+fxa-menu-message-close-button =
+    .title = 关闭
+    .aria-label = 关闭

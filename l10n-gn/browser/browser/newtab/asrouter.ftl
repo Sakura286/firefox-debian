@@ -245,6 +245,8 @@ device-migration-fxa-spotlight-older-device-primary-button = Emoheñói mba’et
 device-migration-fxa-spotlight-getting-new-device-header-2 = ¿Eikesépa mba’e’oka pyahúpe?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Ejapo koichaite eguerekokuaa hag̃ua techaukaha, tembiasakue ha ñe’ẽñemi eiporu ñepyrũ vove mba’e’oka pyahu.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Mba’éichapa añongatúta che mba’ekuaarã
+device-migration-fxa-spotlight-sync-header = Eikundaha eheja’ỹre mba’eve
+device-migration-fxa-spotlight-sync-primary-button = Eñepyrũ
 
 ## Set as Default PDF Reader Infobar
 
@@ -281,3 +283,20 @@ tail-fox-spotlight-title = Eguereko mombyrymi umi tapykuehoha
 tail-fox-spotlight-subtitle = Emboyke umi marandu tapykuehoha ha eike ñanduti hekorosã ha ipya’evévape.
 tail-fox-spotlight-primary-button = Embojuruja juajuha { -brand-short-name } ndive
 tail-fox-spotlight-secondary-button = Ani ko’ág̃a
+
+## Root Certificate Succession Infobar
+
+root-certificate-succession-infobar-march-message = <strong>Embohekopyahu eiporu hag̃ua { -brand-short-name } ohasa rire 14 jasyapy 2025.</strong>
+root-certificate-succession-infobar-link = ¿Mba’ére ambohekopyahuva’erã?
+root-certificate-succession-infobar-primary-button =
+    .label = Embohekopyahu ko’ág̃a
+    .accesskey = U
+root-certificate-succession-infobar-secondary-button =
+    .label = Upéi
+    .accesskey = L
+
+## FxA Menu Message variants
+
+fxa-menu-message-close-button =
+    .title = Mboty
+    .aria-label = Mboty

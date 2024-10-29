@@ -252,6 +252,7 @@ device-migration-fxa-spotlight-older-device-primary-button = Konto załožić
 device-migration-fxa-spotlight-getting-new-device-header-2 = Nowy grat we wašim přichodźe?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Slědujće mało jednorym krokam, zo byšće swoje zapołožki, historiju a hesła sobu wzał, hdyž na nowym graće započinaće.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Kak móžu swoje daty zawěsćić
+device-migration-fxa-spotlight-sync-primary-button = Prěnje kroki
 
 ## Set as Default PDF Reader Infobar
 
@@ -288,3 +289,21 @@ tail-fox-spotlight-title = Wotdźeržće wobćežne přesćěhowaki
 tail-fox-spotlight-subtitle = Rozžohnujće z wobćežnymi wabjenskimi přesćěhowakami a zažiwće so do wěsćišeho, spěšneho internetneho dožiwjenja.
 tail-fox-spotlight-primary-button = Moje wotkazy z { -brand-short-name } wočinić
 tail-fox-spotlight-secondary-button = Nic nětko
+
+## Root Certificate Succession Infobar
+
+root-certificate-succession-infobar-january-message = <strong>Starše wersije { -brand-short-name } móža snano wot 14. januara 2025 problemy měć.</strong>
+root-certificate-succession-infobar-march-message = <strong>Aktualizujće, zo byšće { -brand-short-name } po 14. měrca 2025 dale wužiwał.</strong>
+root-certificate-succession-infobar-link = Čehodla dyrbju aktualizować?
+root-certificate-succession-infobar-primary-button =
+    .label = Nětko aktualizować
+    .accesskey = N
+root-certificate-succession-infobar-secondary-button =
+    .label = Pozdźišo
+    .accesskey = P
+
+## FxA Menu Message variants
+
+fxa-menu-message-close-button =
+    .title = Začinić
+    .aria-label = Začinić

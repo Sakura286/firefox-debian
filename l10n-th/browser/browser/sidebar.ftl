@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = บอตสนทนา AI
+menu-view-review-checker =
+    .label = เครื่องมือตรวจสอบบทวิจารณ์
 
 ## Labels for sidebar history panel
 
@@ -50,6 +52,14 @@ sidebar-horizontal-tabs =
     .label = แท็บแนวนอน
 sidebar-customize-tabs-header =
     .label = การตั้งค่าแท็บ
+sidebar-customize-button-header =
+    .label = ปุ่มแถบข้าง
+sidebar-customize-position-header =
+    .label = ตำแหน่งแถบข้าง
+sidebar-visibility-setting-always-show =
+    .label = ขยายและยุบแถบข้าง
+sidebar-visibility-setting-hide-sidebar =
+    .label = แสดงและซ่อนแถบข้าง
 sidebar-customize-settings-header =
     .label = การตั้งค่าแถบข้าง
 sidebar-visibility-always-show =
@@ -95,6 +105,8 @@ sidebar-menu-bookmarks-label =
     .label = ที่คั่นหน้า
 sidebar-menu-customize-label =
     .label = ปรับแต่งแถบข้าง
+sidebar-menu-review-checker-label =
+    .label = เครื่องมือตรวจสอบบทวิจารณ์
 
 ## Headings for sidebar menu panels.
 
@@ -104,6 +116,14 @@ sidebar-menu-history-header =
     .heading = ประวัติ
 sidebar-menu-syncedtabs-header =
     .heading = แท็บจากอุปกรณ์อื่น ๆ
+sidebar-panel-header-close-button =
+    .tooltiptext = ปิด
+
+## Titles for sidebar menu panels.
+
+sidebar-customize-title = ปรับแต่งแถบข้าง
+sidebar-history-title = ประวัติ
+sidebar-syncedtabs-title = แท็บจากอุปกรณ์อื่น ๆ
 
 ## Context for closing synced tabs when hovering over the items
 
@@ -113,3 +133,18 @@ sidebar-menu-syncedtabs-header =
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = ปิดแท็บบน { $deviceName }
+
+## Tooltips for the sidebar toolbar widget.
+
+sidebar-widget-expand-sidebar =
+    .tooltiptext = ขยายแถบข้าง
+    .label = แถบข้าง
+sidebar-widget-collapse-sidebar =
+    .tooltiptext = ยุบแถบข้าง
+    .label = แถบข้าง
+sidebar-widget-show-sidebar =
+    .tooltiptext = แสดงแถบข้าง
+    .label = แถบข้าง
+sidebar-widget-hide-sidebar =
+    .tooltiptext = ซ่อนแถบข้าง
+    .label = แถบข้าง

@@ -246,6 +246,9 @@ device-migration-fxa-spotlight-older-device-primary-button = Crea un conto
 device-migration-fxa-spotlight-getting-new-device-header-2 = Nove apparato in tu futuro?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Seque alcun simple passos pro portar con te marcapaginas, chronologia e contrasignos quando tu initia usar un nove apparato.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Como facer un copia de securitate de mi datos
+device-migration-fxa-spotlight-sync-header = Naviga sin perder un pulsation
+device-migration-fxa-spotlight-sync-body = Synchronisa tote tu info importante con cryptation, como LE marcapaginas e LE contrasignos. Tu poter acceder a omne cosa ubique tu usa { -brand-product-name }.
+device-migration-fxa-spotlight-sync-primary-button = Comenciar
 
 ## Set as Default PDF Reader Infobar
 
@@ -282,3 +285,21 @@ tail-fox-spotlight-title = Libera te del spias que tracia tu datos
 tail-fox-spotlight-subtitle = Dice adeo al enoiose traciatores publicitari e opta pro un experientia internet plus rapide e plus secur.
 tail-fox-spotlight-primary-button = Aperir mi ligamines con { -brand-short-name }
 tail-fox-spotlight-secondary-button = Non ora
+
+## Root Certificate Succession Infobar
+
+root-certificate-succession-infobar-january-message = <strong>Le versiones plus vetere de { -brand-short-name } poterea haber problemas desde le 14 de januario 2025.</strong>
+root-certificate-succession-infobar-march-message = <strong>Actualisa pro continuar a utilisar { -brand-short-name } post le 14 de martio 2025.</strong>
+root-certificate-succession-infobar-link = Perque debe io actualisar?
+root-certificate-succession-infobar-primary-button =
+    .label = Actualisar ora
+    .accesskey = A
+root-certificate-succession-infobar-secondary-button =
+    .label = Plus tarde
+    .accesskey = t
+
+## FxA Menu Message variants
+
+fxa-menu-message-close-button =
+    .title = Clauder
+    .aria-label = Clauder

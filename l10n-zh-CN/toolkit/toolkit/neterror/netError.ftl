@@ -79,7 +79,7 @@ neterror-dns-not-found-native-fallback-not-confirmed2 = { -brand-short-name } �
 ##
 
 neterror-file-not-found-filename = 请检查文件名是否大小写输错，或者有其他输入错误。
-neterror-file-not-found-moved = 请检查文件是否已被移动，重命名或删除。
+neterror-file-not-found-moved = 请检查文件是否已被移动、重命名或删除。
 neterror-access-denied = 文件可能已被删除、移动，或者因文件权限问题被拒绝访问。
 neterror-unknown-protocol = 您可能需要安装其他软件才能打开此网址。
 neterror-redirect-loop = 有时候禁用或拒绝接受 Cookie 会导致此问题。
@@ -148,3 +148,4 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = 如果您并不熟悉 <b>{ 
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> 启用了被称为 HTTP 严格传输安全（HSTS）的安全策略，{ -brand-short-name } 只能与其建立安全连接。您无法为此网站添加例外，以访问此网站。
+cert-error-trust-certificate-transparency-what-can-you-do-about-it = 这很可能是网站自身的问题，无法通过您的操作解决。

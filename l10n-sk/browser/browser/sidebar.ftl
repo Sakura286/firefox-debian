@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = AI Chatbot
+menu-view-review-checker =
+    .label = Kontrola recenzií
 
 ## Labels for sidebar history panel
 
@@ -47,9 +49,17 @@ sidebar-position-right =
 sidebar-vertical-tabs =
     .label = Vertikálne karty
 sidebar-horizontal-tabs =
-    .label = Horizontálne karty
+    .label = Karty v hornej časti
 sidebar-customize-tabs-header =
     .label = Nastavenia kariet
+sidebar-customize-button-header =
+    .label = Tlačidlo na bočnom paneli
+sidebar-customize-position-header =
+    .label = Umiestnenie bočného panela
+sidebar-visibility-setting-always-show =
+    .label = Rozbaliť a zbaliť bočný panel
+sidebar-visibility-setting-hide-sidebar =
+    .label = Zobraziť a skryť bočný panel
 sidebar-customize-settings-header =
     .label = Nastavenia bočného panela
 sidebar-visibility-always-show =
@@ -95,6 +105,8 @@ sidebar-menu-bookmarks-label =
     .label = Záložky
 sidebar-menu-customize-label =
     .label = Prispôsobiť bočný panel
+sidebar-menu-review-checker-label =
+    .label = Kontrola recenzií
 
 ## Headings for sidebar menu panels.
 
@@ -104,6 +116,14 @@ sidebar-menu-history-header =
     .heading = História
 sidebar-menu-syncedtabs-header =
     .heading = Karty z ďalších zariadení
+sidebar-panel-header-close-button =
+    .tooltiptext = Zavrieť
+
+## Titles for sidebar menu panels.
+
+sidebar-customize-title = Prispôsobiť bočný panel
+sidebar-history-title = História
+sidebar-syncedtabs-title = Karty z ďalších zariadení
 
 ## Context for closing synced tabs when hovering over the items
 
@@ -113,3 +133,26 @@ sidebar-menu-syncedtabs-header =
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = Zavrieť kartu v zariadení { $deviceName }
+
+## Tooltips for the sidebar toolbar button.
+
+sidebar-toolbar-expand-sidebar =
+    .tooltiptext = Rozbaliť bočný panel
+sidebar-toolbar-collapse-sidebar =
+    .tooltiptext = Zbaliť bočný panel
+sidebar-toolbar-show-sidebar =
+    .tooltiptext = Zobraziť bočný panel
+sidebar-toolbar-hide-sidebar =
+    .tooltiptext = Skryť bočný panel
+sidebar-widget-expand-sidebar =
+    .tooltiptext = Rozbaliť bočný panel
+    .label = Bočné panely
+sidebar-widget-collapse-sidebar =
+    .tooltiptext = Zbaliť bočný panel
+    .label = Bočné panely
+sidebar-widget-show-sidebar =
+    .tooltiptext = Zobraziť bočný panel
+    .label = Bočné panely
+sidebar-widget-hide-sidebar =
+    .tooltiptext = Skryť bočný panel
+    .label = Bočné panely

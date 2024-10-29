@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = Chatbot de inteligência artificial
+menu-view-review-checker =
+    .label = Verificador de avaliações
 
 ## Labels for sidebar history panel
 
@@ -50,6 +52,14 @@ sidebar-horizontal-tabs =
     .label = Abas na horizontal
 sidebar-customize-tabs-header =
     .label = Configuração de abas
+sidebar-customize-button-header =
+    .label = Botão do painel lateral
+sidebar-customize-position-header =
+    .label = Posição do painel lateral
+sidebar-visibility-setting-always-show =
+    .label = Expandir e recolher painel lateral
+sidebar-visibility-setting-hide-sidebar =
+    .label = Exibir e ocultar painel lateral
 sidebar-customize-settings-header =
     .label = Configuração do painel lateral
 sidebar-visibility-always-show =
@@ -95,6 +105,8 @@ sidebar-menu-bookmarks-label =
     .label = Favoritos
 sidebar-menu-customize-label =
     .label = Personalizar painel lateral
+sidebar-menu-review-checker-label =
+    .label = Verificador de avaliações
 
 ## Headings for sidebar menu panels.
 
@@ -104,6 +116,14 @@ sidebar-menu-history-header =
     .heading = Histórico
 sidebar-menu-syncedtabs-header =
     .heading = Abas de outros dispositivos
+sidebar-panel-header-close-button =
+    .tooltiptext = Fechar
+
+## Titles for sidebar menu panels.
+
+sidebar-customize-title = Personalizar painel lateral
+sidebar-history-title = Histórico
+sidebar-syncedtabs-title = Abas de outros dispositivos
 
 ## Context for closing synced tabs when hovering over the items
 
@@ -113,3 +133,26 @@ sidebar-menu-syncedtabs-header =
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = Fechar aba em { $deviceName }
+
+## Tooltips for the sidebar toolbar button.
+
+sidebar-toolbar-expand-sidebar =
+    .tooltiptext = Expandir painel lateral
+sidebar-toolbar-collapse-sidebar =
+    .tooltiptext = Recolher painel lateral
+sidebar-toolbar-show-sidebar =
+    .tooltiptext = Exibir painel lateral
+sidebar-toolbar-hide-sidebar =
+    .tooltiptext = Ocular painel lateral
+sidebar-widget-expand-sidebar =
+    .tooltiptext = Expandir painel lateral
+    .label = Painel lateral
+sidebar-widget-collapse-sidebar =
+    .tooltiptext = Recolher painel lateral
+    .label = Painel lateral
+sidebar-widget-show-sidebar =
+    .tooltiptext = Exibir painel lateral
+    .label = Painel lateral
+sidebar-widget-hide-sidebar =
+    .tooltiptext = Ocular painel lateral
+    .label = Painel lateral

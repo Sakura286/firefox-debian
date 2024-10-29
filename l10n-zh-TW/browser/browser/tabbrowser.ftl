@@ -144,3 +144,17 @@ tabbrowser-manager-unmute-tab =
     .tooltiptext = 取消分頁靜音
 tabbrowser-manager-close-tab =
     .tooltiptext = 關閉分頁
+
+## Tab Groups
+
+tab-group-editor-title-create = 建立分頁群組
+tab-group-editor-title-edit = 管理分頁群組
+tab-group-editor-name-label = 名稱
+tab-group-editor-name-field =
+    .placeholder = 例如：購物
+tab-group-editor-cancel =
+    .label = 取消
+    .accesskey = C
+tab-group-editor-create =
+    .label = 建立
+    .accesskey = r

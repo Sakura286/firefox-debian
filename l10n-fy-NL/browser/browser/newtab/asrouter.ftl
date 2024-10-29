@@ -246,6 +246,7 @@ device-migration-fxa-spotlight-older-device-primary-button = In account oanmeits
 device-migration-fxa-spotlight-getting-new-device-header-2 = Nij apparaat yn de takomst?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Folgje in pear ienfâldige stappen om jo blêdwizers, skiednis en wachtwurden mei te nimmen as jo begjinne mei in nij apparaat.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Hoe meitsje in reservekopy fan myn gegevens
+device-migration-fxa-spotlight-sync-primary-button = Begjinne
 
 ## Set as Default PDF Reader Infobar
 
@@ -282,3 +283,21 @@ tail-fox-spotlight-title = Lit ferfelende trackers jo net folgje
 tail-fox-spotlight-subtitle = Sis farwol tsjin ferfelende advertinsjetrackers en genietsje fan in feiligere, rappe ynternetûnderfining.
 tail-fox-spotlight-primary-button = Myn keppelingen iepenje mei { -brand-short-name }
 tail-fox-spotlight-secondary-button = No net
+
+## Root Certificate Succession Infobar
+
+root-certificate-succession-infobar-january-message = <strong>Aldere ferzjes fan { -brand-short-name } kinne mooglik op 14 jannewaris 2025 problemen begjinne te hawwen.</strong>
+root-certificate-succession-infobar-march-message = <strong>Wurkje by om { -brand-short-name } ek te brûken nei 14 maart 2025.</strong>
+root-certificate-succession-infobar-link = Wêrom moat ik bywurkje?
+root-certificate-succession-infobar-primary-button =
+    .label = No bywurkje
+    .accesskey = w
+root-certificate-succession-infobar-secondary-button =
+    .label = Letter
+    .accesskey = L
+
+## FxA Menu Message variants
+
+fxa-menu-message-close-button =
+    .title = Slute
+    .aria-label = Slute

@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = اے آئی چیٹ بوٹ
+menu-view-review-checker =
+    .label = نظرثانی پڑتالݨ آلا
 
 ## Labels for sidebar history panel
 
@@ -50,6 +52,14 @@ sidebar-horizontal-tabs =
     .label = افقی ٹیباں
 sidebar-customize-tabs-header =
     .label = ٹیب ترتیباں
+sidebar-customize-button-header =
+    .label = سائیڈ بار بٹݨ
+sidebar-customize-position-header =
+    .label = سائیڈ بار مقام
+sidebar-visibility-setting-always-show =
+    .label = سائیڈ بار کھنڈاؤ تے ولھیٹو
+sidebar-visibility-setting-hide-sidebar =
+    .label = سائیڈ بار ݙکھاؤ تے لُکاؤ
 sidebar-customize-settings-header =
     .label = سائیڈ بار ترتیباں
 sidebar-visibility-always-show =
@@ -95,6 +105,8 @@ sidebar-menu-bookmarks-label =
     .label = نشانیاں
 sidebar-menu-customize-label =
     .label = سائیڈ بار مرضی مطابق بݨاؤ
+sidebar-menu-review-checker-label =
+    .label = نظرثانی پڑتالݨ آلا
 
 ## Headings for sidebar menu panels.
 
@@ -104,6 +116,14 @@ sidebar-menu-history-header =
     .heading = تاریخ
 sidebar-menu-syncedtabs-header =
     .heading = ٻیاں ڈیوائساں کنوں ٹیباں
+sidebar-panel-header-close-button =
+    .tooltiptext = بند کرو
+
+## Titles for sidebar menu panels.
+
+sidebar-customize-title = سائیڈ بار مرضی مطابق بݨاؤ
+sidebar-history-title = تاریخ
+sidebar-syncedtabs-title = ٻیاں ڈیوائساں کنوں ٹیباں
 
 ## Context for closing synced tabs when hovering over the items
 
@@ -113,3 +133,26 @@ sidebar-menu-syncedtabs-header =
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = { $deviceName } تے ٹیب بند کرو
+
+## Tooltips for the sidebar toolbar button.
+
+sidebar-toolbar-expand-sidebar =
+    .tooltiptext = سائیڈ بار کھنڈاؤ
+sidebar-toolbar-collapse-sidebar =
+    .tooltiptext = سائیڈ بار ولھیٹو
+sidebar-toolbar-show-sidebar =
+    .tooltiptext = سائیڈ بار ݙکھاؤ
+sidebar-toolbar-hide-sidebar =
+    .tooltiptext = سائیڈ بار لکاؤ
+sidebar-widget-expand-sidebar =
+    .tooltiptext = سائیڈ بار کھنڈاؤ
+    .label = بغلی بار
+sidebar-widget-collapse-sidebar =
+    .tooltiptext = سائیڈ بار ولھیٹو
+    .label = بغلی بار
+sidebar-widget-show-sidebar =
+    .tooltiptext = سائیڈ بار ݙکھاؤ
+    .label = بغلی بار
+sidebar-widget-hide-sidebar =
+    .tooltiptext = سائیڈ بار لکاؤ
+    .label = بغلی بار

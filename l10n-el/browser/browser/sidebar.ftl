@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = AI Chatbot
+menu-view-review-checker =
+    .label = Έλεγχος κριτικών
 
 ## Labels for sidebar history panel
 
@@ -50,6 +52,14 @@ sidebar-horizontal-tabs =
     .label = Οριζόντιες καρτέλες
 sidebar-customize-tabs-header =
     .label = Ρυθμίσεις καρτελών
+sidebar-customize-button-header =
+    .label = Κουμπί πλαϊνής γραμμής
+sidebar-customize-position-header =
+    .label = Θέση πλαϊνής γραμμής
+sidebar-visibility-setting-always-show =
+    .label = Ανάπτυξη και σύμπτυξη πλαϊνής γραμμής
+sidebar-visibility-setting-hide-sidebar =
+    .label = Εμφάνιση και απόκρυψη πλαϊνής γραμμής
 sidebar-customize-settings-header =
     .label = Ρυθμίσεις πλαϊνής γραμμής
 sidebar-visibility-always-show =
@@ -95,6 +105,8 @@ sidebar-menu-bookmarks-label =
     .label = Σελιδοδείκτες
 sidebar-menu-customize-label =
     .label = Προσαρμογή πλαϊνής γραμμής
+sidebar-menu-review-checker-label =
+    .label = Έλεγχος κριτικών
 
 ## Headings for sidebar menu panels.
 
@@ -104,6 +116,14 @@ sidebar-menu-history-header =
     .heading = Ιστορικό
 sidebar-menu-syncedtabs-header =
     .heading = Καρτέλες από άλλες συσκευές
+sidebar-panel-header-close-button =
+    .tooltiptext = Κλείσιμο
+
+## Titles for sidebar menu panels.
+
+sidebar-customize-title = Προσαρμογή πλαϊνής γραμμής
+sidebar-history-title = Ιστορικό
+sidebar-syncedtabs-title = Καρτέλες από άλλες συσκευές
 
 ## Context for closing synced tabs when hovering over the items
 
@@ -113,3 +133,26 @@ sidebar-menu-syncedtabs-header =
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = Κλείσιμο καρτέλας στο «{ $deviceName }»
+
+## Tooltips for the sidebar toolbar button.
+
+sidebar-toolbar-expand-sidebar =
+    .tooltiptext = Ανάπτυξη πλαϊνής γραμμής
+sidebar-toolbar-collapse-sidebar =
+    .tooltiptext = Σύμπτυξη πλαϊνής γραμμής
+sidebar-toolbar-show-sidebar =
+    .tooltiptext = Εμφάνιση πλαϊνής γραμμής
+sidebar-toolbar-hide-sidebar =
+    .tooltiptext = Απόκρυψη πλαϊνής γραμμής
+sidebar-widget-expand-sidebar =
+    .tooltiptext = Ανάπτυξη πλαϊνής γραμμής
+    .label = Πλαϊνές γραμμές
+sidebar-widget-collapse-sidebar =
+    .tooltiptext = Σύμπτυξη πλαϊνής γραμμής
+    .label = Πλαϊνές γραμμές
+sidebar-widget-show-sidebar =
+    .tooltiptext = Εμφάνιση πλαϊνής γραμμής
+    .label = Πλαϊνές γραμμές
+sidebar-widget-hide-sidebar =
+    .tooltiptext = Απόκρυψη πλαϊνής γραμμής
+    .label = Πλαϊνές γραμμές

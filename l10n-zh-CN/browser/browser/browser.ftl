@@ -607,6 +607,35 @@ urlbar-result-action-calculator-result = = { $result }
 # Label prompting user to search with a particular search engine.
 #  $engine (String): the name of a search engine that searches a specific site
 urlbar-result-search-with = 使用 { $engine } 搜索
+# Label for the urlbar result row, prompting the user to use a local keyword to enter search mode.
+#  $keywords (String): the restrict keyword to enter search mode.
+#  $localSearchMode (String): the local search mode (history, tabs, bookmarks,
+#  or actions) to search with.
+urlbar-result-search-with-local-search-mode = { $keywords } - 搜索{ $localSearchMode }
+# Label for the urlbar result row, prompting the user to use engine keywords to enter search mode.
+#  $keywords (String): the default keyword and user's set keyword if available
+#  $engine (String): the name of a search engine
+urlbar-result-search-with-engine-keywords = { $keywords } - 使用 { $engine } 搜索
+# Searchmode Switcher button
+# Variables:
+#   $engine (String): the current default search engine.
+urlbar-searchmode-button =
+    .label = { $engine }，选取搜索引擎
+    .tooltiptext = { $engine }，选取搜索引擎
+urlbar-searchmode-dropmarker =
+    .tooltiptext = 选取搜索引擎
+urlbar-searchmode-bookmarks =
+    .label = 书签
+urlbar-searchmode-tabs =
+    .label = 标签页
+urlbar-searchmode-history =
+    .label = 历史记录
+urlbar-searchmode-actions =
+    .label = 操作
+urlbar-searchmode-exit-button =
+    .tooltiptext = 关闭
+urlbar-searchmode-popup-description = 本次搜索使用：
+urlbar-searchmode-popup-search-settings = 搜索设置
 
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".
@@ -1000,6 +1029,7 @@ firefox-relay-offer-legal-notice = 点击“使用马甲邮箱”，即表示您
 popup-notification-addon-install-unsigned =
     .value = （未验证）
 popup-notification-xpinstall-prompt-learn-more = 详细了解如何安全地安装附加组件
+popup-notification-xpinstall-prompt-block-url = 查阅详情
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
     .label = 在隐私窗口中运行

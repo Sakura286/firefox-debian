@@ -1,3 +1,13 @@
+firefox-esr (128.4.0esr-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2024-56, also known as:
+    CVE-2024-10458, CVE-2024-10459, CVE-2024-10460, CVE-2024-10461,
+    CVE-2024-10462, CVE-2024-10463, CVE-2024-10464, CVE-2024-10465,
+    CVE-2024-10466, CVE-2024-10467.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 30 Oct 2024 06:15:11 +0900
+
 firefox-esr (128.3.1esr-2) unstable; urgency=medium
 
   * debian/rules: Exclude -g from CXXFLAGS too. It's handled by the upstream

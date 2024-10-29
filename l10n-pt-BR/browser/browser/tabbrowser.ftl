@@ -130,7 +130,9 @@ tabbrowser-confirm-caretbrowsing-checkbox = Não mostrar mais este aviso.
 tabbrowser-confirm-close-duplicate-tabs-title = Atenção
 tabbrowser-confirm-close-duplicate-tabs-text = A aba com atividade mais recente permanecerá aberta
 tabbrowser-confirm-close-all-duplicate-tabs-title = Fechar abas duplicadas?
-tabbrowser-confirm-close-all-duplicate-tabs-text = As abas duplicadas nesta janela serão fechadas. A aba com atividade mais recente permanecerá aberta.
+tabbrowser-confirm-close-all-duplicate-tabs-text =
+    As abas duplicadas nesta janela serão fechadas.
+    As com atividade mais recente permanecerão abertas.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Fechar abas
 
 ##
@@ -175,3 +177,17 @@ tabbrowser-manager-unmute-tab =
     .tooltiptext = Ativar som da aba
 tabbrowser-manager-close-tab =
     .tooltiptext = Fechar aba
+
+## Tab Groups
+
+tab-group-editor-title-create = Criar grupo de abas
+tab-group-editor-title-edit = Gerenciar grupo de abas
+tab-group-editor-name-label = Nome
+tab-group-editor-name-field =
+    .placeholder = Exemplo: Compras
+tab-group-editor-cancel =
+    .label = Cancelar
+    .accesskey = C
+tab-group-editor-create =
+    .label = Criar
+    .accesskey = r

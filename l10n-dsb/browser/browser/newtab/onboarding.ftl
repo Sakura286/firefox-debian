@@ -341,6 +341,7 @@ onboarding-device-migration-primary-button-label = Pśizjawiś
 ## Add-ons Picker screen
 
 amo-picker-title = Pśiměŕśo swój { -brand-short-name }
+amo-picker-subtitle = Rozšyrjenja su ako nałoženja za waš wobglědowak a móžośo z nimi gronidła šćitaś, wideo ześěgnuś, póbitowanja namakaś, wobuzne wabjenje blokěrowaś, naglěd wašogo wobglědowaka změniś a wjele wěcej.
 amo-picker-install-button-label = { -brand-short-name } pśidaś
 amo-picker-install-complete-label = Zainstalěrowany
 amo-picker-collection-link = Wuslěźćo dalšne dodanki
@@ -375,3 +376,43 @@ onboarding-new-user-survey-familiarity-based-option-1 = Som cele nowy
 onboarding-new-user-survey-familiarity-based-option-2 = Som jen wužywał južo někotare raze
 onboarding-new-user-survey-familiarity-based-option-3 = Znajom jen wjelgin derje
 onboarding-new-user-survey-familiarity-based-option-4 = Som jen wužywał w zajźonosći, ale jo južo chyla
+
+## UI strings for the sidebar and vertical tabs
+
+# Setup screen for vertical tabs
+onboarding-new-tabs-title = Dajśo nam k wěsći, źož cośo swóje rejtariki měś
+# Setup screen for vertical tabs - "Switch it up" refers to switching between horizontal and vertical tabs.
+onboarding-new-tabs-subtitle = Pśešaltujśo  w nastajenjach bocnicy, gažkuli cośo.
+# Text underneath an image used for selecting browser tabs to appear on the side of the browser.
+onboarding-new-vertical-tabs-label = Rejtariki na boku
+# Text underneath an image used for selecting browser tabs to appear at the top of the browser.
+onboarding-new-horizontal-tabs-label = Rejtariki górjejce
+# Setup screen for vertical tabs for existing users
+onboarding-existing-tabs-title = Wertikalne rejtariki su how
+# Setup screen for vertical tabs for existing users
+onboarding-existing-tabs-title2 = Wertikalne rejtariki pśedstajiś
+# Setup screen for vertical tabs for existing users - "Switch it up" refers to switching between horizontal and vertical tabs.
+onboarding-existing-tabs-subtitle = Wopytajśo swóje rejtariki na boku. Pśešaltujśo w nastajenjach bocnicy, gažkuli cośo.
+# Text underneath an image used for selecting browser tabs to appear on the side of the browser.
+onboarding-existing-vertical-tabs-label = Wopytajśo wertikalne rejtariki
+onboarding-flair-text = Nowy!
+# Text underneath an image used for selecting browser tabs to appear at the top of the browser.
+onboarding-existing-horizontal-tabs-label = Horicontalne rejtariki wobchowaś
+# Tooltip displayed on hover for vertical tabs image
+onboarding-vertical-tabs-tooltip =
+    .title = Wokno wobglědowaka, kótarež rejtariki spóromje boka wobrazowki ako źěl bocnice { -brand-shorter-name } pokazujo.
+# Description for vertical tabs image
+onboarding-vertical-tabs-description =
+    .aria-description = Wokno wobglědowaka, kótarež rejtariki spóromje boka wobrazowki ako źěl bocnice { -brand-shorter-name } pokazujo.
+# Tooltip displayed on hover for horizontal tabs image
+onboarding-horizontal-tabs-tooltip =
+    .title = Wokno wobglědowaka, kótarež rejtariki górjejce pokazujo.
+# Description for horizontal tabs image
+onboarding-horizontal-tabs-description =
+    .aria-description = Wokno wobglědowaka, kótarež rejtariki górjejce pokazujo.
+# Additional setup card for setting up aichatbot in the sidebar
+onboarding-genai-sidebar-title = Wopytajśo chatowy bot KI w bocnicy.
+# Setup card for setting up AI chatbot in the sidebar; "Providers" refers to AI chatbot providers (e.g. OpenAI, etc). "Switch anytime" refers to allowing the user to switch to a different chatbot.
+onboarding-genai-sidebar-subtitle = Zespominajśo webwopśimjeśe, ideje namakanja idejow, nacerjenja powěsćow – wšykno, gaž pśeglědujośo. Wubjeŕśo z někotarych póbitowarjow. Móžośo jogo kuždy raz změniś. <a data-l10n-name="learn-more">Dalšne informacije</a>
+onboarding-genai-sidebar-primary-button = Wubjeŕśo chatowy bot
+onboarding-genai-sidebar-secondary-button = Pśeglědowanje zachopiś

@@ -189,6 +189,8 @@ mr2022-onboarding-pin-primary-button-label =
         [macos] Закріпити { -brand-short-name } у Dock
        *[other] Закріпити { -brand-short-name } на панелі завдань
     }
+# Primary button string used on welcome page for when Firefox is not pinned on MSIX
+mr2022-onboarding-pin-primary-button-label-msix = Закріпіть { -brand-short-name } на панелі завдань і в меню "Пуск".
 # Subtitle will be used when user already has Firefox pinned, but
 # has not set it as their default browser.
 # When translating "zip", please feel free to pick a verb that signifies movement and/or exploration
@@ -336,6 +338,14 @@ onboarding-device-migration-subtitle = Увійдіть у свій { -fxaccount
 onboarding-device-migration-subtitle2 = Увійдіть в обліковий запис, щоб перенести свої закладки, паролі та історію на новий пристрій.
 onboarding-device-migration-primary-button-label = Увійти
 
+## Add-ons Picker screen
+
+amo-picker-title = Налаштуйте свій { -brand-short-name }
+amo-picker-subtitle = Розширення – це як програми для вашого браузера. За допомогою них можна захищати паролі, завантажувати відео, знаходити пропозиції, блокувати надокучливу рекламу, змінювати вигляд браузера, а також робити багато інших речей.
+amo-picker-install-button-label = Додати до { -brand-short-name }
+amo-picker-install-complete-label = Встановлено
+amo-picker-collection-link = Ознайомтеся з додатками
+
 ## The following screens have been updated to use security and privacy focused strings:
 
 # Easy setup screen
@@ -366,3 +376,43 @@ onboarding-new-user-survey-familiarity-based-option-1 = Новий корист�
 onboarding-new-user-survey-familiarity-based-option-2 = Користуюся певний час
 onboarding-new-user-survey-familiarity-based-option-3 = Досвідчений користувач
 onboarding-new-user-survey-familiarity-based-option-4 = Користувався в минулому
+
+## UI strings for the sidebar and vertical tabs
+
+# Setup screen for vertical tabs
+onboarding-new-tabs-title = Скажіть нам, де ви хочете розмістити вкладки
+# Setup screen for vertical tabs - "Switch it up" refers to switching between horizontal and vertical tabs.
+onboarding-new-tabs-subtitle = Перемикайте за потреби в налаштуваннях бічної панелі.
+# Text underneath an image used for selecting browser tabs to appear on the side of the browser.
+onboarding-new-vertical-tabs-label = Вкладки збоку
+# Text underneath an image used for selecting browser tabs to appear at the top of the browser.
+onboarding-new-horizontal-tabs-label = Вкладки вгорі
+# Setup screen for vertical tabs for existing users
+onboarding-existing-tabs-title = Вертикальні вкладки вже доступні
+# Setup screen for vertical tabs for existing users
+onboarding-existing-tabs-title2 = Знайомство з вертикальними вкладками
+# Setup screen for vertical tabs for existing users - "Switch it up" refers to switching between horizontal and vertical tabs.
+onboarding-existing-tabs-subtitle = Спробуйте вкладки збоку. Увімкніть їх будь-коли в налаштуваннях бічної панелі.
+# Text underneath an image used for selecting browser tabs to appear on the side of the browser.
+onboarding-existing-vertical-tabs-label = Спробуйте вертикальні вкладки
+onboarding-flair-text = Новинка!
+# Text underneath an image used for selecting browser tabs to appear at the top of the browser.
+onboarding-existing-horizontal-tabs-label = Тримайте вкладки горизонтально
+# Tooltip displayed on hover for vertical tabs image
+onboarding-vertical-tabs-tooltip =
+    .title = Вікно браузера з вкладками вздовж екрана як частина бічної панелі { -brand-shorter-name }.
+# Description for vertical tabs image
+onboarding-vertical-tabs-description =
+    .aria-description = Вікно браузера з вкладками вздовж екрана як частина бічної панелі { -brand-shorter-name }.
+# Tooltip displayed on hover for horizontal tabs image
+onboarding-horizontal-tabs-tooltip =
+    .title = Вікно браузера з вкладками вгорі.
+# Description for horizontal tabs image
+onboarding-horizontal-tabs-description =
+    .aria-description = Вікно браузера з вкладками вгорі.
+# Additional setup card for setting up aichatbot in the sidebar
+onboarding-genai-sidebar-title = Спробуйте чат-бота ШІ на бічній панелі
+# Setup card for setting up AI chatbot in the sidebar; "Providers" refers to AI chatbot providers (e.g. OpenAI, etc). "Switch anytime" refers to allowing the user to switch to a different chatbot.
+onboarding-genai-sidebar-subtitle = Узагальнюйте вебвміст, обмірковуйте ідеї, чернетки повідомлень — і все це під час перегляду. Виберіть з кількох постачальників та перемикайтеся будь-коли. <a data-l10n-name="learn-more">Докладніше</a>
+onboarding-genai-sidebar-primary-button = Виберіть чат-бота
+onboarding-genai-sidebar-secondary-button = Почати перегляд

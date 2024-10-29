@@ -131,6 +131,11 @@ tabbrowser-confirm-caretbrowsing-checkbox = میکوں ایہ ڈائیلاگ ب�
 ## Confirmation dialog for closing all duplicate tabs
 
 tabbrowser-confirm-close-duplicate-tabs-title = دھیان ݙیوو
+tabbrowser-confirm-close-duplicate-tabs-text = اساں چھیکڑی فعال ٹیب کھلی رکھسوں
+tabbrowser-confirm-close-all-duplicate-tabs-title = واڳی ٹیباں بند کرو؟
+tabbrowser-confirm-close-all-duplicate-tabs-text =
+    ایں ونڈو وچ اساں واڳی ٹیباں بند کریسوں۔ چھیکڑی فعال
+    ٹیب کھلی راہسی۔
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = ٹیباں بند کرو
 
 ##
@@ -175,3 +180,17 @@ tabbrowser-manager-unmute-tab =
     .tooltiptext = ٹیب کوں چالو کرو
 tabbrowser-manager-close-tab =
     .tooltiptext = ٹیب بند کرو
+
+## Tab Groups
+
+tab-group-editor-title-create = ٹیب گروپ خلقو
+tab-group-editor-title-edit = ٹیب گروپ منیج کرو
+tab-group-editor-name-label = ناں
+tab-group-editor-name-field =
+    .placeholder = مثال: خریداری
+tab-group-editor-cancel =
+    .label = منسوخ
+    .accesskey = C
+tab-group-editor-create =
+    .label = بݨاؤ
+    .accesskey = r

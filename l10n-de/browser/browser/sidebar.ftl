@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = KI-Chatbot
+menu-view-review-checker =
+    .label = Review Checker
 
 ## Labels for sidebar history panel
 
@@ -19,6 +21,12 @@ sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
 sidebar-history-delete =
     .title = Aus Chronik löschen
+sidebar-history-sort-by-date =
+    .label = Nach Datum sortieren
+sidebar-history-sort-by-site =
+    .label = Nach Website sortieren
+sidebar-history-clear =
+    .label = Chronik löschen
 
 ## Labels for sidebar search
 
@@ -44,6 +52,14 @@ sidebar-horizontal-tabs =
     .label = Horizontale Tabs
 sidebar-customize-tabs-header =
     .label = Tab-Einstellungen
+sidebar-customize-button-header =
+    .label = Sidebar-Schaltfläche
+sidebar-customize-position-header =
+    .label = Sidebar-Position
+sidebar-visibility-setting-always-show =
+    .label = Sidebar aus- und einklappen
+sidebar-visibility-setting-hide-sidebar =
+    .label = Sidebar anzeigen und ausblenden
 sidebar-customize-settings-header =
     .label = Sidebar-Einstellungen
 sidebar-visibility-always-show =
@@ -59,6 +75,23 @@ sidebar-context-menu-remove-extension =
     .label = Erweiterung entfernen
 sidebar-context-menu-report-extension =
     .label = Erweiterung melden
+sidebar-context-menu-open-in-window =
+    .label = In neuem Fenster öffnen
+sidebar-context-menu-open-in-private-window =
+    .label = In neuem privaten Fenster öffnen
+sidebar-context-menu-bookmark-tab =
+    .label = Tab als Lesezeichen hinzufügen…
+sidebar-context-menu-copy-link =
+    .label = Link kopieren
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab =
+    .label = Tab auf { $deviceName } schließen
+
+## Labels for sidebar history context menu items
+
+sidebar-history-context-menu-delete-page =
+    .label = Aus Chronik löschen
 
 ## Labels for sidebar menu items.
 
@@ -72,6 +105,8 @@ sidebar-menu-bookmarks-label =
     .label = Lesezeichen
 sidebar-menu-customize-label =
     .label = Sidebar anpassen
+sidebar-menu-review-checker-label =
+    .label = Review Checker
 
 ## Headings for sidebar menu panels.
 
@@ -81,3 +116,35 @@ sidebar-menu-history-header =
     .heading = Chronik
 sidebar-menu-syncedtabs-header =
     .heading = Tabs von anderen Geräten
+sidebar-panel-header-close-button =
+    .tooltiptext = Schließen
+
+## Titles for sidebar menu panels.
+
+sidebar-customize-title = Sidebar anpassen
+sidebar-history-title = Chronik
+sidebar-syncedtabs-title = Tabs von anderen Geräten
+
+## Context for closing synced tabs when hovering over the items
+
+# Context for hovering over the close tab button that will
+# send a push to the device to close said tab
+# Variables:
+#   $deviceName (String) - the name of the device the user is closing a tab for
+synced-tabs-context-close-tab-title =
+    .title = Tab auf { $deviceName } schließen
+
+## Tooltips for the sidebar toolbar widget.
+
+sidebar-widget-expand-sidebar =
+    .tooltiptext = Sidebar ausklappen
+    .label = Sidebars
+sidebar-widget-collapse-sidebar =
+    .tooltiptext = Sidebar einklappen
+    .label = Sidebars
+sidebar-widget-show-sidebar =
+    .tooltiptext = Sidebar anzeigen
+    .label = Sidebars
+sidebar-widget-hide-sidebar =
+    .tooltiptext = Sidebar ausblenden
+    .label = Sidebars

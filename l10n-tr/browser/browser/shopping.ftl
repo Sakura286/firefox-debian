@@ -89,6 +89,9 @@ shopping-show-less-button = Daha az göster
 
 shopping-settings-label =
     .label = Ayarlar
+shopping-settings-recommendations-toggle2 =
+    .label = Önerileri ve sponsorlu içerikleri göster
+shopping-settings-recommendations-learn-more3 = { -brand-product-name } kişisel verilerinizi paylaşmaz, yani internette gezinirken bu öneriler bir daha karşınıza çıkmaz. <a data-l10n-name="review-quality-url">Daha fazla bilgi alın</a>
 shopping-settings-recommendations-toggle =
     .label = Değerlendirme kontrolcüsünde reklamları göster
 shopping-settings-recommendations-learn-more2 = Ara sıra ilginizi çekebilecek ürünlerin reklamlarını göreceksiniz. Yalnızca güvenilir değerlendirmelere sahip ürünlerin reklamını yapıyoruz. <a data-l10n-name="review-quality-url">Bilgi alın</a>
@@ -162,6 +165,7 @@ shopping-unanalyzed-product-analyze-button = Değerlendirme kalitesini kontrol e
 
 more-to-consider-ad-label =
     .label = İlginizi çekebilir
+shopping-sponsored-label = Sponsorlu
 ad-by-fakespot = { -fakespot-brand-name } reklamı
 
 ## Shopping survey strings.

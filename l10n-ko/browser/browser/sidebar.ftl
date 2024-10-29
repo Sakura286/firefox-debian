@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = AI 챗봇
+menu-view-review-checker =
+    .label = 리뷰 검사기
 
 ## Labels for sidebar history panel
 
@@ -19,6 +21,12 @@ sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
 sidebar-history-delete =
     .title = 기록에서 삭제
+sidebar-history-sort-by-date =
+    .label = 날짜순 정렬
+sidebar-history-sort-by-site =
+    .label = 사이트순 정렬
+sidebar-history-clear =
+    .label = 기록 지우기
 
 ## Labels for sidebar search
 
@@ -44,6 +52,14 @@ sidebar-horizontal-tabs =
     .label = 가로 탭
 sidebar-customize-tabs-header =
     .label = 탭 설정
+sidebar-customize-button-header =
+    .label = 사이드바 버튼
+sidebar-customize-position-header =
+    .label = 사이드바 위치
+sidebar-visibility-setting-always-show =
+    .label = 사이드바 펼치기 및 접기
+sidebar-visibility-setting-hide-sidebar =
+    .label = 사이드바 표시 및 숨기기
 sidebar-customize-settings-header =
     .label = 사이드바 설정
 sidebar-visibility-always-show =
@@ -59,6 +75,23 @@ sidebar-context-menu-remove-extension =
     .label = 확장 기능 제거
 sidebar-context-menu-report-extension =
     .label = 확장 기능 신고
+sidebar-context-menu-open-in-window =
+    .label = 새 창에서 열기
+sidebar-context-menu-open-in-private-window =
+    .label = 새 사생활 보호 창에서 열기
+sidebar-context-menu-bookmark-tab =
+    .label = 탭 북마크…
+sidebar-context-menu-copy-link =
+    .label = 링크 복사
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab =
+    .label = { $deviceName }의 탭 닫기
+
+## Labels for sidebar history context menu items
+
+sidebar-history-context-menu-delete-page =
+    .label = 기록에서 삭제
 
 ## Labels for sidebar menu items.
 
@@ -72,6 +105,8 @@ sidebar-menu-bookmarks-label =
     .label = 북마크
 sidebar-menu-customize-label =
     .label = 사이드바 사용자 지정
+sidebar-menu-review-checker-label =
+    .label = 리뷰 검사기
 
 ## Headings for sidebar menu panels.
 
@@ -81,3 +116,43 @@ sidebar-menu-history-header =
     .heading = 기록
 sidebar-menu-syncedtabs-header =
     .heading = 다른 기기의 탭
+sidebar-panel-header-close-button =
+    .tooltiptext = 닫기
+
+## Titles for sidebar menu panels.
+
+sidebar-customize-title = 사이드바 사용자 지정
+sidebar-history-title = 기록
+sidebar-syncedtabs-title = 다른 기기의 탭
+
+## Context for closing synced tabs when hovering over the items
+
+# Context for hovering over the close tab button that will
+# send a push to the device to close said tab
+# Variables:
+#   $deviceName (String) - the name of the device the user is closing a tab for
+synced-tabs-context-close-tab-title =
+    .title = { $deviceName }의 탭 닫기
+
+## Tooltips for the sidebar toolbar button.
+
+sidebar-toolbar-expand-sidebar =
+    .tooltiptext = 사이드바 펼치기
+sidebar-toolbar-collapse-sidebar =
+    .tooltiptext = 사이드바 접기
+sidebar-toolbar-show-sidebar =
+    .tooltiptext = 사이드바 표시
+sidebar-toolbar-hide-sidebar =
+    .tooltiptext = 사이드바 숨기기
+sidebar-widget-expand-sidebar =
+    .tooltiptext = 사이드바 펼치기
+    .label = 사이드바
+sidebar-widget-collapse-sidebar =
+    .tooltiptext = 사이드바 접기
+    .label = 사이드바
+sidebar-widget-show-sidebar =
+    .tooltiptext = 사이드바 표시
+    .label = 사이드바
+sidebar-widget-hide-sidebar =
+    .tooltiptext = 사이드바 숨기기
+    .label = 사이드바

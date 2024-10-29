@@ -27,6 +27,10 @@ genai-settings-chat-shortcuts =
 ## have character restrictions and being direct reduces the chance for misinterpretation.
 ## When localizing, please be concise and direct, but not at the expense of losing meaning.
 
+# Prompt purpose: help users understand what a selection covers at a glance
+genai-prompts-summarize =
+    .label = ਸੰਖੇਪ
+    .value = ਕੀਤੀ ਚੋਣ ਦਾ ਸਾਰ ਸਹੀ ਤੇ ਸੰਖੇਪ ਭਾਸ਼ਾ ਵਿੱਚ ਦਿਓ। ਸਾਰ ਨੂੰ ਸੌਖਾ ਸਮਝਣਯੋਗ ਬਣਾਉਣ ਲਈ ਇਸ ਵਿੱਚ ਸਿਰਲੇਖ ਅਤੇ ਬਿੰਦੀਆਂ ਦੀ ਵਰਤੋਂ ਕਰੋ। ਅਰਥ ਅਤੇ ਤੱਥਾਂ ਦੀ ਦਰੁਸਤਾ ਨੂੰ ਬਣਾਈ ਰੱਖੋ।
 # Prompt purpose: make a selection easier to read
 genai-prompts-simplify =
     .label = ਭਾਸ਼ਾ ਨੂੰ ਸਰਲ ਕਰੋ
@@ -56,3 +60,65 @@ genai-input-ask-generic =
 # $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = …{ $provider } ਨੂੰ ਪੁੱਛੋ
+genai-shortcuts-hide =
+    .label = ਚੈਟਬੋਟ ਸ਼ਾਰਟਕੱਟ ਨੂੰ ਓਹਲੇ ਕਰੋ
+
+## Chatbot header
+
+genai-chatbot-title = AI ਚੈਟਬੋਟ
+genai-header-provider-menu =
+    .title = ਕੋਈ ਚੈਟ-ਬੋਟ ਚੁਣੋ
+genai-header-options-button =
+    .title = ਮੇਨੂ ਨੂੰ ਖੋਲ੍ਹੋ
+genai-header-close-button =
+    .title = ਬੰਦ ਕਰੋ
+genai-provider-view-details =
+    .label = ਚੈਟ-ਬੋਟ ਵੇਰਵਿਆਂ ਨੂੰ ਵੇਖੋ
+genai-provider-about-chatbots =
+    .label = ਇਹਨਾਂ ਚੈਟ-ਬੋਟ ਬਾਰੇ
+genai-options-reload-generic =
+    .label = AI ਚੈਟ-ਬੋਟ ਨੂੰ ਮੁੜ-ਲੋਡ ਕਰੋ
+# $provider (string) - name of the provider
+genai-options-reload-provider =
+    .label = { $provider } ਨੂੰ ਮੁੜ-ਲੋਡ ਕਰੋ
+genai-options-show-shortcut =
+    .label = ਜਦੋਂ ਲਿਖਤ ਚੁਣਨਾ ਹੋਵੇ ਤਾਂ ਸ਼ਾਰਟਕੱਟ ਨੂੰ ਦਿਖਾਓ
+genai-options-hide-shortcut =
+    .label = ਜਦੋਂ ਲਿਖਤ ਚੁਣਨਾ ਹੋਵੇ ਤਾਂ ਸ਼ਾਰਟਕੱਟ ਨੂੰ ਓਹਲੇ ਕਰੋ
+genai-options-about-chatbot =
+    .label = { -brand-short-name } ਵਿੱਚ AI ਚੈਟ-ਬੋਟ ਬਾਰੇ
+
+## Chatbot onboarding
+
+genai-onboarding-primary = ਜਾਰੀ ਰੱਖੋ
+genai-onboarding-secondary = ਬੰਦ ਕਰੋ
+genai-onboarding-claude-learn = Claude ਬਾਰੇ ਹੋਰ ਸਿਖੋ
+genai-onboarding-chatgpt-tooltip =
+    .title = ChatGPT
+genai-onboarding-chatgpt-learn = ChatGPT ਬਾਰੇ ਹੋਰ ਸਿੱਖੋ
+genai-onboarding-gemini-tooltip =
+    .title = Google Gemini
+genai-onboarding-gemini-learn = Gemini ਬਾਰੇ ਹੋਰ ਜਾਣੋ
+genai-onboarding-huggingchat-tooltip =
+    .title = HuggingChat
+genai-onboarding-huggingchat-learn = HuggingChat ਬਾਰੇ ਹੋਰ ਜਾਣੋ
+genai-onboarding-lechat-tooltip =
+    .title = Le Chat Mistral
+genai-onboarding-lechat-learn = Le Chat ਬਾਰੇ ਹੋਰ ਸਿੱਖੋ
+genai-onboarding-select-primary = ਚੈਟ ਕਰਨੀ ਸ਼ੁਰੂ ਕਰੋ
+
+## Chatbot onboarding choices
+## These describe features/capabilities of chatbot providers. These are not buttons/actions.
+
+genai-onboarding-claude-generate = ਲਿਖਤ ਅਤੇ ਕੋਡ ਤਿਆਰ ਕਰੋ
+genai-onboarding-claude-analyze = ਦਸਤਾਵੇਜ਼ ਅਤੇ ਚਿੱਤਰਾਂ ਦੀ ਜਾਂਚ ਪੜਤਾਲ
+genai-onboarding-claude-price = ਮੁਫ਼ਤ ਅਤੇ ਭੁਗਤਾਨ ਦੀਆਂ ਚੋਣਾਂ; ਖਾਤਾ ਚਾਹੀਦਾ ਹੈ
+genai-onboarding-chatgpt-generate = ਲਿਖਤ, ਚਿੱਤਰ ਅਤੇ ਕੋਡ ਤਿਆਰ ਕਰੋ
+genai-onboarding-chatgpt-analyze = ਦਸਤਾਵੇਜ਼ ਅਤੇ ਚਿੱਤਰਾਂ ਦੀ ਜਾਂਚ ਪੜਤਾਲ
+genai-onboarding-gemini-generate = ਲਿਖਤ, ਚਿੱਤਰ ਅਤੇ ਕੋਡ ਤਿਆਰ ਕਰੋ
+genai-onboarding-gemini-analyze = ਚਿੱਤਰਾਂ (ਮੁਫ਼ਤ) ਅਤੇ ਦਸਤਾਵੇਜ਼ਾਂ (ਭੁਗਤਾਨ) ਦੀ ਜਾਂਚ ਪੜਤਾਲ
+genai-onboarding-gemini-price = ਮੁਫ਼ਤ ਅਤੇ ਭੁਗਤਾਨ ਦੀਆਂ ਚੋਣਾਂ; ਖਾਤਾ ਚਾਹੀਦਾ ਹੈ
+genai-onboarding-huggingchat-generate = ਲਿਖਤ ਅਤੇ ਕੋਡ ਤਿਆਰ ਕਰੋ
+genai-onboarding-huggingchat-price = ਮੁਫ਼ਤ; ਕੁਝ ਕੰਮਾਂ ਲਈ ਖਾਤਾ ਚਾਹੀਦਾ ਹੈ
+genai-onboarding-lechat-generate = ਲਿਖਤ ਅਤੇ ਕੋਡ ਤਿਆਰ ਕਰੋ
+genai-onboarding-lechat-price = ਮੁਫ਼ਤ; ਖਾਤਾ ਚਾਹੀਦਾ ਹੈ

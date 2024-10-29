@@ -55,8 +55,10 @@ genai-settings-chat-title =
 # Updated sidebar settings
 sidebar-title =
     .label = Barra lateral
+sidebar-description = Facilemente accede tu chronologia, schedas de altere apparatos, extensiones de barra lateral, e plus quando tu naviga. <a data-l10n-name="connect">Comparti tu commentario</a>
 vertical-tabs-title =
     .label = Schedas vertical
+vertical-tabs-description = Move tu schedas ab le summitate del navigator al latere. <a data-l10n-name="connect">Comparti tu commentario</a>
 experimental-features-group-browsing =
     .label = Navigar
 experimental-features-group-developer-tools =
@@ -65,3 +67,4 @@ experimental-features-group-webpage-display =
     .label = Visualisation de pagina web
 experimental-features-group-customize-browsing =
     .label = Personalisa tu navigation
+experimental-features-group-customize-browsing-description = Si tu essaya iste functiones, <a data-l10n-name="connect">comparti tu pensatas sur Connect</a>

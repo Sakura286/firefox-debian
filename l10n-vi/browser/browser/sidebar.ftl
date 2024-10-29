@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = Chatbot AI
+menu-view-review-checker =
+    .label = Trình kiểm tra đánh giá
 
 ## Labels for sidebar history panel
 
@@ -19,6 +21,12 @@ sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
 sidebar-history-delete =
     .title = Xóa khỏi lịch sử
+sidebar-history-sort-by-date =
+    .label = Sắp xếp theo ngày
+sidebar-history-sort-by-site =
+    .label = Sắp xếp theo trang web
+sidebar-history-clear =
+    .label = Xóa lịch sử
 
 ## Labels for sidebar search
 
@@ -44,6 +52,14 @@ sidebar-horizontal-tabs =
     .label = Thẻ ngang
 sidebar-customize-tabs-header =
     .label = Cài đặt thẻ
+sidebar-customize-button-header =
+    .label = Nút thanh lề
+sidebar-customize-position-header =
+    .label = Vị trí thanh lề
+sidebar-visibility-setting-always-show =
+    .label = Mở rộng và thu gọn thanh lề
+sidebar-visibility-setting-hide-sidebar =
+    .label = Hiện và ẩn thanh lề
 sidebar-customize-settings-header =
     .label = Cài đặt thanh lề
 sidebar-visibility-always-show =
@@ -59,6 +75,23 @@ sidebar-context-menu-remove-extension =
     .label = Xoá tiện ích
 sidebar-context-menu-report-extension =
     .label = Báo cáo tiện ích
+sidebar-context-menu-open-in-window =
+    .label = Mở trong cửa sổ mới
+sidebar-context-menu-open-in-private-window =
+    .label = Mở trong cửa sổ riêng tư mới
+sidebar-context-menu-bookmark-tab =
+    .label = Đánh dấu thẻ…
+sidebar-context-menu-copy-link =
+    .label = Sao chép liên kết
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab =
+    .label = Đóng thẻ trên { $deviceName }
+
+## Labels for sidebar history context menu items
+
+sidebar-history-context-menu-delete-page =
+    .label = Xóa khỏi lịch sử
 
 ## Labels for sidebar menu items.
 
@@ -72,6 +105,8 @@ sidebar-menu-bookmarks-label =
     .label = Dấu trang
 sidebar-menu-customize-label =
     .label = Tùy biến thanh lề
+sidebar-menu-review-checker-label =
+    .label = Trình kiểm tra đánh giá
 
 ## Headings for sidebar menu panels.
 
@@ -81,3 +116,35 @@ sidebar-menu-history-header =
     .heading = Lịch sử
 sidebar-menu-syncedtabs-header =
     .heading = Thẻ từ thiết bị khác
+sidebar-panel-header-close-button =
+    .tooltiptext = Đóng
+
+## Titles for sidebar menu panels.
+
+sidebar-customize-title = Tùy biến thanh lề
+sidebar-history-title = Lịch sử
+sidebar-syncedtabs-title = Thẻ từ thiết bị khác
+
+## Context for closing synced tabs when hovering over the items
+
+# Context for hovering over the close tab button that will
+# send a push to the device to close said tab
+# Variables:
+#   $deviceName (String) - the name of the device the user is closing a tab for
+synced-tabs-context-close-tab-title =
+    .title = Đóng thẻ trên { $deviceName }
+
+## Tooltips for the sidebar toolbar widget.
+
+sidebar-widget-expand-sidebar =
+    .tooltiptext = Mở rộng thanh lề
+    .label = Thanh lề
+sidebar-widget-collapse-sidebar =
+    .tooltiptext = Thu gọn thanh lề
+    .label = Thanh lề
+sidebar-widget-show-sidebar =
+    .tooltiptext = Hiện thanh lề
+    .label = Thanh lề
+sidebar-widget-hide-sidebar =
+    .tooltiptext = Ẩn thanh lề
+    .label = Thanh lề

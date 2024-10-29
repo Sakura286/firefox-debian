@@ -547,6 +547,10 @@ urlbar-go-button =
     .tooltiptext = Аз навори ҷойгиршавӣ ба нишонии воридшуда гузаред
 urlbar-page-action-button =
     .tooltiptext = Амалҳо дар саҳифа
+urlbar-revert-button =
+    .tooltiptext = Намоиш додани нишонӣ дар навори ҷойгиршавӣ
+urlbar-show-page-actions-button =
+    .tooltiptext = Нишон додани ҳамаи амалҳои саҳифа
 
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".
@@ -607,6 +611,15 @@ urlbar-result-action-calculator-result = = { $result }
 # Label prompting user to search with a particular search engine.
 #  $engine (String): the name of a search engine that searches a specific site
 urlbar-result-search-with = Ҷустуҷӯ тавассути { $engine }
+# Label for the urlbar result row, prompting the user to use a local keyword to enter search mode.
+#  $keywords (String): the restrict keyword to enter search mode.
+#  $localSearchMode (String): the local search mode (history, tabs, bookmarks,
+#  or actions) to search with.
+urlbar-result-search-with-local-search-mode = { $keywords } - Ҷустуҷӯ дар «{ $localSearchMode }»
+# Label for the urlbar result row, prompting the user to use engine keywords to enter search mode.
+#  $keywords (String): the default keyword and user's set keyword if available
+#  $engine (String): the name of a search engine
+urlbar-result-search-with-engine-keywords = { $keywords } - Ҷустуҷӯ ба воситаи «{ $engine }»
 
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".
@@ -1002,6 +1015,7 @@ firefox-relay-offer-legal-notice = Вақте ки шумо имкони «Ис�
 popup-notification-addon-install-unsigned =
     .value = (Тасдиқнашуда)
 popup-notification-xpinstall-prompt-learn-more = Маълумоти бештар дар бораи насбкунии бехатари ҷузъи иловагӣ
+popup-notification-xpinstall-prompt-block-url = Дидани тафсилот
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
     .label = Иҷро кардан дар равзанаҳои махфӣ

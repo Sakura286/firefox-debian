@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = AI-chatbotti
+menu-view-review-checker =
+    .label = Arvostelujen tarkistin
 
 ## Labels for sidebar history panel
 
@@ -19,6 +21,12 @@ sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
 sidebar-history-delete =
     .title = Poista historiasta
+sidebar-history-sort-by-date =
+    .label = Järjestä päiväyksen mukaan
+sidebar-history-sort-by-site =
+    .label = Järjestä sivuston mukaan
+sidebar-history-clear =
+    .label = Tyhjennä historia
 
 ## Labels for sidebar search
 
@@ -44,6 +52,14 @@ sidebar-horizontal-tabs =
     .label = Vaakasuuntaiset välilehdet
 sidebar-customize-tabs-header =
     .label = Välilehtiasetukset
+sidebar-customize-button-header =
+    .label = Sivupalkin painike
+sidebar-customize-position-header =
+    .label = Sivupalkin sijainti
+sidebar-visibility-setting-always-show =
+    .label = Laajenna ja supista sivupalkki
+sidebar-visibility-setting-hide-sidebar =
+    .label = Näytä ja piilota sivupalkki
 sidebar-customize-settings-header =
     .label = Sivupalkin asetukset
 sidebar-visibility-always-show =
@@ -59,6 +75,23 @@ sidebar-context-menu-remove-extension =
     .label = Poista laajennus
 sidebar-context-menu-report-extension =
     .label = Raportoi laajennus
+sidebar-context-menu-open-in-window =
+    .label = Avaa uudessa ikkunassa
+sidebar-context-menu-open-in-private-window =
+    .label = Avaa uuteen yksityiseen ikkunaan
+sidebar-context-menu-bookmark-tab =
+    .label = Lisää välilehti kirjanmerkkeihin…
+sidebar-context-menu-copy-link =
+    .label = Kopioi linkki
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab =
+    .label = Sulje välilehti laitteella { $deviceName }
+
+## Labels for sidebar history context menu items
+
+sidebar-history-context-menu-delete-page =
+    .label = Poista historiasta
 
 ## Labels for sidebar menu items.
 
@@ -72,6 +105,8 @@ sidebar-menu-bookmarks-label =
     .label = Kirjanmerkit
 sidebar-menu-customize-label =
     .label = Muokkaa sivupalkkia
+sidebar-menu-review-checker-label =
+    .label = Arvostelujen tarkistin
 
 ## Headings for sidebar menu panels.
 
@@ -81,3 +116,43 @@ sidebar-menu-history-header =
     .heading = Historia
 sidebar-menu-syncedtabs-header =
     .heading = Välilehdet muista laitteista
+sidebar-panel-header-close-button =
+    .tooltiptext = Sulje
+
+## Titles for sidebar menu panels.
+
+sidebar-customize-title = Muokkaa sivupalkkia
+sidebar-history-title = Sivuhistoria
+sidebar-syncedtabs-title = Välilehdet muista laitteista
+
+## Context for closing synced tabs when hovering over the items
+
+# Context for hovering over the close tab button that will
+# send a push to the device to close said tab
+# Variables:
+#   $deviceName (String) - the name of the device the user is closing a tab for
+synced-tabs-context-close-tab-title =
+    .title = Sulje välilehti laitteella { $deviceName }
+
+## Tooltips for the sidebar toolbar button.
+
+sidebar-toolbar-expand-sidebar =
+    .tooltiptext = Laajenna sivupalkki
+sidebar-toolbar-collapse-sidebar =
+    .tooltiptext = Supista sivupalkki
+sidebar-toolbar-show-sidebar =
+    .tooltiptext = Näytä sivupalkki
+sidebar-toolbar-hide-sidebar =
+    .tooltiptext = Piilota sivupalkki
+sidebar-widget-expand-sidebar =
+    .tooltiptext = Laajenna sivupalkki
+    .label = Sivupaneelit
+sidebar-widget-collapse-sidebar =
+    .tooltiptext = Supista sivupalkki
+    .label = Sivupaneelit
+sidebar-widget-show-sidebar =
+    .tooltiptext = Näytä sivupalkki
+    .label = Sivupaneelit
+sidebar-widget-hide-sidebar =
+    .tooltiptext = Piilota sivupalkki
+    .label = Sivupaneelit

@@ -375,3 +375,43 @@ onboarding-new-user-survey-familiarity-based-option-1 = Teljesen új vagyok
 onboarding-new-user-survey-familiarity-based-option-2 = Használtam valamennyit
 onboarding-new-user-survey-familiarity-based-option-3 = Jól ismerem
 onboarding-new-user-survey-familiarity-based-option-4 = Régebben használtam, de ennek már egy ideje
+
+## UI strings for the sidebar and vertical tabs
+
+# Setup screen for vertical tabs
+onboarding-new-tabs-title = Mondja el, hová szeretné tenni a lapjait
+# Setup screen for vertical tabs - "Switch it up" refers to switching between horizontal and vertical tabs.
+onboarding-new-tabs-subtitle = Állítsa be bármikor az oldalsáv beállításaiban.
+# Text underneath an image used for selecting browser tabs to appear on the side of the browser.
+onboarding-new-vertical-tabs-label = Lapok oldalt
+# Text underneath an image used for selecting browser tabs to appear at the top of the browser.
+onboarding-new-horizontal-tabs-label = Lapok fent
+# Setup screen for vertical tabs for existing users
+onboarding-existing-tabs-title = Megérkeztek a függőleges lapok
+# Setup screen for vertical tabs for existing users
+onboarding-existing-tabs-title2 = A függőleges lapok bemutatása
+# Setup screen for vertical tabs for existing users - "Switch it up" refers to switching between horizontal and vertical tabs.
+onboarding-existing-tabs-subtitle = Próbálja ki, hogy oldalra teszi lapjait. Állítsa be bármikor az oldalsáv beállításaiban.
+# Text underneath an image used for selecting browser tabs to appear on the side of the browser.
+onboarding-existing-vertical-tabs-label = Függőleges lapok kipróbálása
+onboarding-flair-text = Új!
+# Text underneath an image used for selecting browser tabs to appear at the top of the browser.
+onboarding-existing-horizontal-tabs-label = Vízszintes lapok megtartása
+# Tooltip displayed on hover for vertical tabs image
+onboarding-vertical-tabs-tooltip =
+    .title = Egy böngészőablak, amely a lapokat a képernyő szélén jeleníti meg, a { -brand-shorter-name } oldalsávjának részeként.
+# Description for vertical tabs image
+onboarding-vertical-tabs-description =
+    .aria-description = Egy böngészőablak, amely a lapokat a képernyő szélén jeleníti meg, a { -brand-shorter-name } oldalsávjának részeként.
+# Tooltip displayed on hover for horizontal tabs image
+onboarding-horizontal-tabs-tooltip =
+    .title = Egy böngészőablak, amely a lapokat felül jeleníti meg.
+# Description for horizontal tabs image
+onboarding-horizontal-tabs-description =
+    .aria-description = Egy böngészőablak, amely a lapokat felül jeleníti meg.
+# Additional setup card for setting up aichatbot in the sidebar
+onboarding-genai-sidebar-title = Próbáljon ki egy MI csevegőbotot az oldalsávban
+# Setup card for setting up AI chatbot in the sidebar; "Providers" refers to AI chatbot providers (e.g. OpenAI, etc). "Switch anytime" refers to allowing the user to switch to a different chatbot.
+onboarding-genai-sidebar-subtitle = Foglalja össze a webes tartalmakat, ötleteljen, írjon összes piszkozatokat – mindezt böngészés közben. Válasszon több szolgáltató közül. Váltson bármikor. <a data-l10n-name="learn-more">További információk</a>
+onboarding-genai-sidebar-primary-button = Válasszon csevegőbotot
+onboarding-genai-sidebar-secondary-button = Böngészés megkezdése

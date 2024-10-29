@@ -205,6 +205,8 @@ cfr-cbh-confirm-button = Agi iɣarracen n yinagan n tuqqna
     .accesskey = A
 cfr-cbh-dismiss-button = Mačči tura
     .accesskey = M
+cookie-banner-blocker-onboarding-header = { -brand-short-name } yugi iɣerracen n yinagan n tuqqna
+cookie-banner-blocker-onboarding-body = Drus n usedhu d yinagan n tuqqna ara ak-iḍefren ɣef usmel-a.
 cookie-banner-blocker-onboarding-learn-more = Issin ugar
 
 ## These strings are used in the Fox doodle Pin/set default spotlights
@@ -271,3 +273,15 @@ launch-on-login-infobar-final-reject-button = Ala, tanemmirt
 tail-fox-spotlight-title = Eǧǧ yir ineḍfaṛen mbaεid
 tail-fox-spotlight-primary-button = Ldi iseɣwan-iw s { -brand-short-name }
 tail-fox-spotlight-secondary-button = Mačči tura
+
+## Root Certificate Succession Infobar
+
+root-certificate-succession-infobar-january-message = <strong>Ileqman iqburen n { -brand-short-name } zemren ad bdun ad sεun uguren seg 14 deg yennayer 2025.</strong>
+root-certificate-succession-infobar-march-message = <strong>Leqqem i ukemmel n useqdec { -brand-short-name } send 14 deg meɣres 2025.</strong>
+root-certificate-succession-infobar-link = Ayɣer i sriɣ aleqqem?
+root-certificate-succession-infobar-primary-button =
+    .label = Leqqem tura
+    .accesskey = L
+root-certificate-succession-infobar-secondary-button =
+    .label = Ticki
+    .accesskey = T

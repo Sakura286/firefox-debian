@@ -263,7 +263,7 @@ pdf-default-notification-decline-button =
 
 launch-on-login-infobar-message = <strong>Відкривати { -brand-short-name } щоразу, коли ви перезапускаєте комп'ютер?</strong> Тепер ви можете налаштувати { -brand-short-name } на автоматичне відкриття під час перезапуску пристрою.
 launch-on-login-learnmore = Докладніше
-launch-on-login-infobar-confirm-button = Так, відкрити { -brand-short-name }
+launch-on-login-infobar-confirm-button = Так, відкривати { -brand-short-name }
     .accesskey = Т
 launch-on-login-infobar-reject-button = Не зараз
     .accesskey = Н
@@ -285,3 +285,15 @@ tail-fox-spotlight-title = Тримайте надокучливі елемен�
 tail-fox-spotlight-subtitle = Попрощайтеся з надокучливим стеженням реклами та приготуйтеся до безпечнішої та швидшої роботи в інтернеті.
 tail-fox-spotlight-primary-button = Відкривати посилання в { -brand-short-name }
 tail-fox-spotlight-secondary-button = Не зараз
+
+## Root Certificate Succession Infobar
+
+root-certificate-succession-infobar-january-message = <strong>Починаючи з 14 січня 2025 року, в старіших версіях { -brand-short-name } можуть виникати проблеми.</strong>
+root-certificate-succession-infobar-march-message = <strong>Оновіть, щоб і надалі використовувати { -brand-short-name } після 14 березня 2025 року.</strong>
+root-certificate-succession-infobar-link = Чому мені потрібно оновлювати?
+root-certificate-succession-infobar-primary-button =
+    .label = Оновити зараз
+    .accesskey = О
+root-certificate-succession-infobar-secondary-button =
+    .label = Пізніше
+    .accesskey = П

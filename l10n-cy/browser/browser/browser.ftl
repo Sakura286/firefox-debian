@@ -414,7 +414,7 @@ identity-more-info-link-text =
 browser-window-minimize-button =
     .tooltiptext = Lleihau
 browser-window-maximize-button =
-    .tooltiptext = Mwyhau
+    .tooltiptext = Ehangu
 browser-window-restore-down-button =
     .tooltiptext = Adfer i Lawr
 browser-window-close-button =
@@ -566,6 +566,10 @@ urlbar-go-button =
     .tooltiptext = Mynd i'r cyfeiriad yn y Bar Lleoliad
 urlbar-page-action-button =
     .tooltiptext = Gweithredoedd tudalen
+urlbar-revert-button =
+    .tooltiptext = Dangos y cyfeiriad yn y Bar Lleoliad
+urlbar-show-page-actions-button =
+    .tooltiptext = Dangos pob gweithred tudalen
 
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".
@@ -626,6 +630,15 @@ urlbar-result-action-calculator-result = = { $result }
 # Label prompting user to search with a particular search engine.
 #  $engine (String): the name of a search engine that searches a specific site
 urlbar-result-search-with = Chwilio gyda { $engine }
+# Label for the urlbar result row, prompting the user to use a local keyword to enter search mode.
+#  $keywords (String): the restrict keyword to enter search mode.
+#  $localSearchMode (String): the local search mode (history, tabs, bookmarks,
+#  or actions) to search with.
+urlbar-result-search-with-local-search-mode = { $keywords } - Chwilio { $localSearchMode }
+# Label for the urlbar result row, prompting the user to use engine keywords to enter search mode.
+#  $keywords (String): the default keyword and user's set keyword if available
+#  $engine (String): the name of a search engine
+urlbar-result-search-with-engine-keywords = { $keywords } - Chwilio gyda { $engine }
 
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".

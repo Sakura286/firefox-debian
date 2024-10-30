@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = Chatbot de IA
+menu-view-review-checker =
+    .label = Verificador de revisiones
 
 ## Labels for sidebar history panel
 
@@ -19,6 +21,12 @@ sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
 sidebar-history-delete =
     .title = Eliminar del historial
+sidebar-history-sort-by-date =
+    .label = Ordenar por fecha
+sidebar-history-sort-by-site =
+    .label = Ordenar por sitio
+sidebar-history-clear =
+    .label = Limpiar historial
 
 ## Labels for sidebar search
 
@@ -44,6 +52,14 @@ sidebar-horizontal-tabs =
     .label = Pestañas horizontales
 sidebar-customize-tabs-header =
     .label = Configuración de pestañas
+sidebar-customize-button-header =
+    .label = Botón de barra lateral
+sidebar-customize-position-header =
+    .label = Posición de barra lateral
+sidebar-visibility-setting-always-show =
+    .label = Expandir y colapsar la barra lateral
+sidebar-visibility-setting-hide-sidebar =
+    .label = Mostrar y ocultar la barra lateral
 sidebar-customize-settings-header =
     .label = Configuración de barra lateral
 sidebar-visibility-always-show =
@@ -59,6 +75,23 @@ sidebar-context-menu-remove-extension =
     .label = Eliminar extensión
 sidebar-context-menu-report-extension =
     .label = Informar extensión
+sidebar-context-menu-open-in-window =
+    .label = Abrir en nueva ventana
+sidebar-context-menu-open-in-private-window =
+    .label = Abrir en nueva ventana privada
+sidebar-context-menu-bookmark-tab =
+    .label = Agregar pestaña a marcadores…
+sidebar-context-menu-copy-link =
+    .label = Copiar enlace
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab =
+    .label = Cerrar pestaña en { $deviceName }
+
+## Labels for sidebar history context menu items
+
+sidebar-history-context-menu-delete-page =
+    .label = Eliminar del historial
 
 ## Labels for sidebar menu items.
 
@@ -72,6 +105,8 @@ sidebar-menu-bookmarks-label =
     .label = Marcadores
 sidebar-menu-customize-label =
     .label = Personalizar barra lateral
+sidebar-menu-review-checker-label =
+    .label = Verificador de revisiones
 
 ## Headings for sidebar menu panels.
 
@@ -81,3 +116,43 @@ sidebar-menu-history-header =
     .heading = Historial
 sidebar-menu-syncedtabs-header =
     .heading = Pestañas de otros dispositivos
+sidebar-panel-header-close-button =
+    .tooltiptext = Cerrar
+
+## Titles for sidebar menu panels.
+
+sidebar-customize-title = Personalizar barra lateral
+sidebar-history-title = Historial
+sidebar-syncedtabs-title = Pestañas de otros dispositivos
+
+## Context for closing synced tabs when hovering over the items
+
+# Context for hovering over the close tab button that will
+# send a push to the device to close said tab
+# Variables:
+#   $deviceName (String) - the name of the device the user is closing a tab for
+synced-tabs-context-close-tab-title =
+    .title = Cerrar pestaña en { $deviceName }
+
+## Tooltips for the sidebar toolbar button.
+
+sidebar-toolbar-expand-sidebar =
+    .tooltiptext = Expandir la barra lateral
+sidebar-toolbar-collapse-sidebar =
+    .tooltiptext = Colapsar la barra lateral
+sidebar-toolbar-show-sidebar =
+    .tooltiptext = Mostrar barra lateral
+sidebar-toolbar-hide-sidebar =
+    .tooltiptext = Ocultar barra lateral
+sidebar-widget-expand-sidebar =
+    .tooltiptext = Expandir la barra lateral
+    .label = Barras laterales
+sidebar-widget-collapse-sidebar =
+    .tooltiptext = Colapsar la barra lateral
+    .label = Barras laterales
+sidebar-widget-show-sidebar =
+    .tooltiptext = Mostrar barra lateral
+    .label = Barras laterales
+sidebar-widget-hide-sidebar =
+    .tooltiptext = Ocultar barra lateral
+    .label = Barras laterales

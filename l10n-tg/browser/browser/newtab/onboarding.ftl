@@ -189,6 +189,8 @@ mr2022-onboarding-pin-primary-button-label =
         [macos] Нигоҳ доштани «{ -brand-short-name }» дар мустақар
        *[other] Васл кардани «{ -brand-short-name }» ба навори вазифа
     }
+# Primary button string used on welcome page for when Firefox is not pinned on MSIX
+mr2022-onboarding-pin-primary-button-label-msix = Васл кардани «{ -brand-short-name }» ба навори вазифа ва менюи оғоз
 # Subtitle will be used when user already has Firefox pinned, but
 # has not set it as their default browser.
 # When translating "zip", please feel free to pick a verb that signifies movement and/or exploration
@@ -336,6 +338,13 @@ onboarding-device-migration-subtitle = Барои интиқол додани х
 onboarding-device-migration-subtitle2 = Барои интиқол кардани хатбаракҳо, ниҳонвожаҳо ва таърихи худ ба дастгоҳи нав, ба ҳисоби худ ворид шавед.
 onboarding-device-migration-primary-button-label = Ворид шудан
 
+## Add-ons Picker screen
+
+amo-picker-title = «{ -brand-short-name }»-ро ба таври дилхоҳ танзим кунед
+amo-picker-install-button-label = Илова кардан ба «{ -brand-short-name }»
+amo-picker-install-complete-label = Насбшуда
+amo-picker-collection-link = Боз ҳам ҷузъҳои иловагиро пайдо намоед
+
 ## The following screens have been updated to use security and privacy focused strings:
 
 # Easy setup screen
@@ -366,3 +375,25 @@ onboarding-new-user-survey-familiarity-based-option-1 = Ман комилан н
 onboarding-new-user-survey-familiarity-based-option-2 = Ман онро якчанд маротиба истифода кардам
 onboarding-new-user-survey-familiarity-based-option-3 = Ман бо он хуб шинос ҳастам
 onboarding-new-user-survey-familiarity-based-option-4 = Ман онро пеш истифода бурдам, аммо бисёр вақт гузашт
+
+## UI strings for the sidebar and vertical tabs
+
+# Setup screen for vertical tabs
+onboarding-new-tabs-title = Ба мо бигӯед, ки шумо дар куҷо мехоҳед варақаҳои худро ҷойгир намоед
+# Text underneath an image used for selecting browser tabs to appear on the side of the browser.
+onboarding-new-vertical-tabs-label = Варақаҳо аз паҳлу
+# Text underneath an image used for selecting browser tabs to appear at the top of the browser.
+onboarding-new-horizontal-tabs-label = Варақаҳо дар боло
+# Setup screen for vertical tabs for existing users
+onboarding-existing-tabs-title = Варақаҳои амудӣ аллакай дар ин ҷой
+# Setup screen for vertical tabs for existing users
+onboarding-existing-tabs-title2 = Муаррифии варақаҳои амудӣ
+# Text underneath an image used for selecting browser tabs to appear on the side of the browser.
+onboarding-existing-vertical-tabs-label = Варақаҳои амудиро кӯшиш кунед
+onboarding-flair-text = Нав!
+# Text underneath an image used for selecting browser tabs to appear at the top of the browser.
+onboarding-existing-horizontal-tabs-label = Варақаҳои уфуқиро нигоҳ доред
+# Additional setup card for setting up aichatbot in the sidebar
+onboarding-genai-sidebar-title = Чат-боти «AI» зеҳни сунъиро дар навори ҷонибӣ кӯшиш кунед
+onboarding-genai-sidebar-primary-button = Чат-ботеро интихоб намоед
+onboarding-genai-sidebar-secondary-button = Оғоз кардани тамошо

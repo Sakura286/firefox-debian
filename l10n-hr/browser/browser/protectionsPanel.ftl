@@ -121,29 +121,29 @@ protections-panel-content-blocking-breakage-report-view-send-report =
 
 # Cookie Banner Handling
 
-protections-panel-cookie-banner-handling-header = Smanjivanje pojavljivanja dijaloga kolačića
-protections-panel-cookie-banner-blocker-header = Blokiranje pojavljivanja dijaloga kolačića
+protections-panel-cookie-banner-handling-header = Smanjivanje broja dijaloga kolačića
+protections-panel-cookie-banner-blocker-header = Blokiranje dijaloga kolačića
 protections-panel-cookie-banner-handling-enabled = Uključeno za ovu stranicu
 protections-panel-cookie-banner-handling-disabled = Isključeno za ovu stranicu
 protections-panel-cookie-banner-handling-undetected = Stranica trenutačno nije podržana
 protections-panel-cookie-banner-view-title =
-    .title = Smanjivanje pojavljivanja dijaloga kolačića
+    .title = Smanjivanje broja dijaloga kolačića
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
-protections-panel-cookie-banner-view-turn-off-for-site = Isključi smanjivanje pojavljivanja dijaloga kolačića za { $host }?
-protections-panel-cookie-banner-view-turn-on-for-site = Uključi smanjivanje pojavljivanja dijaloga kolačića za ovu stranicu?
+protections-panel-cookie-banner-view-turn-off-for-site = Isključiti smanjivanje broja dijaloga kolačića za { $host }?
+protections-panel-cookie-banner-view-turn-on-for-site = Uključiti smanjivanje broja dijaloga kolačića za ovu stranicu?
 protections-panel-cookie-banner-blocker-view-title =
-    .title = Blokiranje pojavljivanja dijaloga kolačića
+    .title = Blokiranje dijaloga kolačića
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
-protections-panel-cookie-banner-blocker-view-turn-off-for-site = Isključiti blokiranje natpisa kolačića za { $host }?
-protections-panel-cookie-banner-blocker-view-turn-on-for-site = Uključiti blokiranje natpisa kolačića za ovu stranicu?
+protections-panel-cookie-banner-blocker-view-turn-off-for-site = Isključiti blokiranje dijaloga kolačića za { $host }?
+protections-panel-cookie-banner-blocker-view-turn-on-for-site = Uključiti blokiranje dijaloga kolačića za ovu stranicu?
 protections-panel-cookie-banner-view-cookie-clear-warning = { -brand-short-name } će izbrisati kolačiće ove stranice i aktualizirati stranicu. Brisanje svih kolačića će te vjerojatno odjaviti sa stranice ili isprazniti tvoju košaricu.
 protections-panel-cookie-banner-view-turn-on-description = { -brand-short-name } pokušava automatski odbiti sve zahtjeve za kolačićima na podržanim stranicama.
 protections-panel-cookie-banner-view-cancel = Odustani
 protections-panel-cookie-banner-view-turn-off = Isključi
 protections-panel-cookie-banner-view-turn-on = Uključi
-protections-panel-cookie-banner-blocker-view-turn-on-description = Uključii i { -brand-short-name } će pokušati automatski odbiti natpise kolačića na ovoj stranici.
+protections-panel-cookie-banner-blocker-view-turn-on-description = Uključii i { -brand-short-name } će pokušati automatski odbiti dijaloge kolačića na ovoj stranici.
 protections-panel-cookie-banner-view-cancel-label =
     .label = Odustani
 protections-panel-cookie-banner-view-turn-off-label =

@@ -64,6 +64,7 @@ neterror-dns-not-found-trr-offline = Nessuna connessione a Internet.
 neterror-dns-not-found-trr-unknown-host2 = Il sito web non è stato trovato da { $trrDomain }.
 neterror-dns-not-found-trr-server-problem = Si è verificato un problema con { $trrDomain }.
 neterror-dns-not-found-bad-trr-url = URL non valido.
+neterror-dns-not-found-system-sleep = Il sistema è in modalità sospensione.
 neterror-dns-not-found-trr-unknown-problem = Problema inatteso.
 
 ## Native fallback specific messages
@@ -147,3 +148,5 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = Se non si conosce <b>{ $mit
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> utilizza un criterio di sicurezza chiamato HTTP Strict Transport Security (HSTS). Questo significa che { -brand-short-name } può connettersi solo in modo sicuro e non è possibile aggiungere un’eccezione per visitare questo sito.
+
+cert-error-trust-certificate-transparency-what-can-you-do-about-it = Probabilmente nulla, poiché è probabile che sia un problema con il sito stesso.

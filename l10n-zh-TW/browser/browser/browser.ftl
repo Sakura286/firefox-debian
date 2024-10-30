@@ -109,7 +109,7 @@ urlbar-search-tips-confirm-short = 知道了！
 # subsequent text is a tip offered by the browser. It should end in a colon or
 # localized equivalent.
 urlbar-tip-icon-description =
-    .alt = 秘訣:
+    .alt = 秘訣：
 urlbar-result-menu-button =
     .title = 開啟選單
 urlbar-result-menu-button-feedback = 意見回饋
@@ -547,6 +547,10 @@ urlbar-go-button =
     .tooltiptext = 按此前往網址列中的網址
 urlbar-page-action-button =
     .tooltiptext = 頁面操作
+urlbar-revert-button =
+    .tooltiptext = 在網址列顯示網址
+urlbar-show-page-actions-button =
+    .tooltiptext = 顯示所有頁面操作
 
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".
@@ -607,6 +611,15 @@ urlbar-result-action-calculator-result = = { $result }
 # Label prompting user to search with a particular search engine.
 #  $engine (String): the name of a search engine that searches a specific site
 urlbar-result-search-with = 使用 { $engine } 進行搜尋
+# Label for the urlbar result row, prompting the user to use a local keyword to enter search mode.
+#  $keywords (String): the restrict keyword to enter search mode.
+#  $localSearchMode (String): the local search mode (history, tabs, bookmarks,
+#  or actions) to search with.
+urlbar-result-search-with-local-search-mode = { $keywords } - 搜尋{ $localSearchMode }
+# Label for the urlbar result row, prompting the user to use engine keywords to enter search mode.
+#  $keywords (String): the default keyword and user's set keyword if available
+#  $engine (String): the name of a search engine
+urlbar-result-search-with-engine-keywords = { $keywords } - 使用 { $engine } 搜尋
 
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".
@@ -657,10 +670,10 @@ urlbar-trending-dismissal-acknowledgment = 感謝您的意見回饋，不再會�
 
 # This should match menu-view-enter-readerview in menubar.ftl
 reader-view-enter-button =
-    .aria-label = 進入閱讀模式
+    .aria-label = 進入閱讀畫面
 # This should match menu-view-close-readerview in menubar.ftl
 reader-view-close-button =
-    .aria-label = 關閉閱讀模式
+    .aria-label = 關閉閱讀畫面
 
 ## Picture-in-Picture urlbar button
 ## Variables:
@@ -1000,6 +1013,7 @@ firefox-relay-offer-legal-notice = 若點擊「使用轉寄信箱」，代表您
 popup-notification-addon-install-unsigned =
     .value = （未驗證）
 popup-notification-xpinstall-prompt-learn-more = 了解如何於安裝附加元件時確保安全的更多資訊
+popup-notification-xpinstall-prompt-block-url = 檢視詳細資訊
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
     .label = 於隱私視窗中執行

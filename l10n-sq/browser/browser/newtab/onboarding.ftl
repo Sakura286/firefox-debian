@@ -188,6 +188,8 @@ mr2022-onboarding-pin-primary-button-label =
         [macos] Mbaje { -brand-short-name }-in në Panel
        *[other] Fiksoje { -brand-short-name }-in te paneli
     }
+# Primary button string used on welcome page for when Firefox is not pinned on MSIX
+mr2022-onboarding-pin-primary-button-label-msix = Fiksoje { -brand-short-name }-in te paneli dhe menuja e nisjes
 # Subtitle will be used when user already has Firefox pinned, but
 # has not set it as their default browser.
 # When translating "zip", please feel free to pick a verb that signifies movement and/or exploration
@@ -333,6 +335,14 @@ onboarding-device-migration-subtitle = Që të sillni në pajisjen tuaj të re f
 onboarding-device-migration-subtitle2 = Që të sillni në pajisjen tuaj të re faqerojtësit tuaj, fjalëkalime dhe historik, bëni hyrjen te llogaria juaj.
 onboarding-device-migration-primary-button-label = Hyni
 
+## Add-ons Picker screen
+
+amo-picker-title = Përshtatni { -brand-short-name }-in tuaj
+amo-picker-subtitle = Zgjerimet janë si punë aplikacionesh për shfletuesin tuaj dhe ju lejojnë të mbroni fjalëkalimet tuaj, të shkarkoni video, të gjeni okazione, të bllokoni reklama të bezdisshme, të ndryshoni pamjen e shfletuesit tuaj e shumë gjëra të tjera.
+amo-picker-install-button-label = Shtoje te { -brand-short-name }
+amo-picker-install-complete-label = Të instaluara
+amo-picker-collection-link = Eksploroni më tepër shtesa
+
 ## The following screens have been updated to use security and privacy focused strings:
 
 # Easy setup screen
@@ -363,3 +373,23 @@ onboarding-new-user-survey-familiarity-based-option-1 = Jam fringo i ri
 onboarding-new-user-survey-familiarity-based-option-2 = E kam përdorur ca herë
 onboarding-new-user-survey-familiarity-based-option-3 = Jam shumë i familjarizuar me të
 onboarding-new-user-survey-familiarity-based-option-4 = E kam përdorur në të kaluarën, por u bënë kohë
+
+## UI strings for the sidebar and vertical tabs
+
+# Setup screen for vertical tabs
+onboarding-new-tabs-title = Tregonani se ku do t’i donit skedat tuaja
+# Text underneath an image used for selecting browser tabs to appear on the side of the browser.
+onboarding-new-vertical-tabs-label = Skedat anash
+# Text underneath an image used for selecting browser tabs to appear at the top of the browser.
+onboarding-new-horizontal-tabs-label = Skedat në krye
+# Setup screen for vertical tabs for existing users
+onboarding-existing-tabs-title = Mbërritën skedat vertikale
+# Setup screen for vertical tabs for existing users
+onboarding-existing-tabs-title2 = Ju paraqesim skedat vertikale
+# Text underneath an image used for selecting browser tabs to appear on the side of the browser.
+onboarding-existing-vertical-tabs-label = Provoni skedat vertikale
+onboarding-flair-text = E re!
+# Text underneath an image used for selecting browser tabs to appear at the top of the browser.
+onboarding-existing-horizontal-tabs-label = Mbaji horizontale skedat
+onboarding-genai-sidebar-primary-button = Zgjidhni një robot fjalosjesh
+onboarding-genai-sidebar-secondary-button = Nisni shfletimin

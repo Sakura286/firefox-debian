@@ -98,7 +98,7 @@ extension-controlling-password-saving = <img data-l10n-name="icon"/> <strong>{ $
 extension-controlling-web-notifications = <img data-l10n-name="icon"/> <strong>{ $name }</strong> kontrollerer denne innstillingen.
 # This string is shown to notify the user that Container Tabs
 # are being enabled by an extension.
-extension-controlling-privacy-containers = <img data-l10n-name="icon"/> <strong>{ $name }</strong> krever innholdsfaner.
+extension-controlling-privacy-containers = <img data-l10n-name="icon"/> <strong>{ $name }</strong> krever beholderfaner.
 # This string is shown to notify the user that their content blocking "All Detected Trackers"
 # preferences are being controlled by an extension.
 extension-controlling-websites-content-blocking-all-trackers = <img data-l10n-name="icon"/> <strong>{ $name }</strong> kontrollerer denne innstillingen.
@@ -174,26 +174,26 @@ show-tabs-in-taskbar =
     .label = Vis forhåndsvisning av faner i Windows-oppgavelinjen
     .accesskey = s
 browser-containers-enabled =
-    .label = Aktiver innholdsfaner
+    .label = Aktiver beholderfaner
     .accesskey = k
 browser-containers-learn-more = Les mer
 browser-containers-settings =
     .label = Innstillinger …
     .accesskey = I
-containers-disable-alert-title = Lukk alle innholdsfaner?
+containers-disable-alert-title = Lukk alle beholderfaner?
 
 ## Variables:
 ##   $tabCount (number) - Number of tabs
 
 containers-disable-alert-desc =
     { $tabCount ->
-        [one] Hvis du deaktiverer innholdsfaner nå, vil { $tabCount } innholdsfane bli stengt. Er du sikker på at du vil deaktivere innholdsfaner?
-       *[other] Hvis du deaktiverer innholdsfaner nå, vil { $tabCount } innholdsfaner bli stengt. Er du sikker på at du vil deaktivere innholdsfaner?
+        [one] Hvis du deaktiverer beholderfaner nå, vil { $tabCount } beholderfane bli stengt. Er du sikker på at du vil deaktivere beholderfaner?
+       *[other] Hvis du deaktiverer beholderfaner nå, vil { $tabCount } beholderfaner bli stengt. Er du sikker på at du vil deaktivere beholderfaner?
     }
 containers-disable-alert-ok-button =
     { $tabCount ->
-        [one] Lukk { $tabCount } innholdsfane
-       *[other] Lukk { $tabCount } innholdsfaner
+        [one] Lukk { $tabCount } beholderfane
+       *[other] Lukk { $tabCount } beholderfaner
     }
 
 ##
@@ -204,13 +204,13 @@ containers-remove-alert-title = Fjern denne beholderen?
 #   $count (number) - Number of tabs that will be closed.
 containers-remove-alert-msg =
     { $count ->
-        [one] Hvis du fjerner denne beholdere nå, vil { $count } innholdsfane bli stengt. Er du sikker på at du vil fjerne denne beholderen?
-       *[other] Hvis du fjerner denne beholdere nå, vil { $count } innholdsfaner bli stengt. Er du sikker på at du vil fjerne denne beholderen?
+        [one] Hvis du fjerner denne beholderen nå, vil { $count } beholderfane bli stengt. Er du sikker på at du vil fjerne denne beholderen?
+       *[other] Hvis du fjerner denne beholderen nå, vil { $count } beholderfaner bli stengt. Er du sikker på at du vil fjerne denne beholderen?
     }
 containers-remove-ok-button = Fjern denne beholderen?
 containers-remove-cancel-button = Ikke fjern denne beholderen
 settings-tabs-show-image-in-preview =
-    .label = Vis en forhåndsvisning av et bilde når du holder musepekeren på en fane
+    .label = Vis en forhåndsvisning når du holder musepekeren over en fane
     .accessKey = f
 
 ## General Section - Language & Appearance
@@ -684,7 +684,7 @@ search-keyword-warning-bookmark = Du har valgt et nøkkelord som brukes av et an
 
 containers-back-button2 =
     .aria-label = Tilbake til innstillinger
-containers-header = Innholdsfaner
+containers-header = Beholderfaner
 containers-add-button =
     .label = Legg til ny beholder
     .accesskey = L

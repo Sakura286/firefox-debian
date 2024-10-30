@@ -14,7 +14,7 @@ about-glean-header = À propos de { -glean-brand-name }
 about-glean-interface-description = <a data-l10n-name="glean-sdk-doc-link">{ glean-sdk-brand-name }</a> est une bibliothèque de collecte de données utilisée dans les projets de { -vendor-short-name }. Cette interface est conçue pour être utilisée par les développeurs et les testeurs pour effectuer manuellement des <a data-l10n-name="fog-link">tests d’instrumentation</a>.
 about-glean-upload-enabled = L’envoi de données est activé.
 about-glean-upload-disabled = L’envoi de données est désactivé.
-about-glean-upload-enabled-local = L'envoi de données est activé uniquement vers un serveur local.
+about-glean-upload-enabled-local = L’envoi de données est activé uniquement vers un serveur local.
 about-glean-upload-fake-enabled =
     L’envoi de données est désactivé, mais nous mentons au { glean-sdk-brand-name } et lui disons que cet envoi est activé afin que les données soient toujours enregistrées localement.
     Note : si vous définissez une balise de débogage, les pings seront envoyés sur le <a data-l10n-name="glean-debug-ping-viewer">{ glean-debug-ping-viewer-brand-name }</a> quels que soient les paramètres.
@@ -74,5 +74,9 @@ about-glean-adhoc-note =
     Cela implique que la catégorie et le nom des métriques sont au format
     <code>camelCase</code> contrairement à l’usage des API Rust et C++.
 controls-button-label-verbose = Appliquer les paramètres et envoyer le ping
+about-glean-feedback-settings-only =
+    .message = Paramètres appliqués !
+about-glean-feedback-settings-and-ping =
+    .message = Paramètres appliqués et ping envoyé !
 about-glean-about-data-header = À propos des données
 about-glean-about-data-explanation = Pour visualiser la liste des données collectées, veuillez consulter le <a data-l10n-name="glean-dictionary-link">dictionnaire de { -glean-brand-name }</a>

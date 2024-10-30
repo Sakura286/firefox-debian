@@ -59,3 +59,71 @@ genai-input-ask-generic =
 # $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = { $provider } sohbet botuna sor…
+genai-shortcuts-hide =
+    .label = Sohbet botu kısayolunu gizle
+
+## Chatbot header
+
+genai-chatbot-title = Yapay zekâ sohbet botu
+genai-header-provider-menu =
+    .title = Bir sohbet botu seçin
+genai-header-options-button =
+    .title = Menüyü aç
+genai-header-close-button =
+    .title = Kapat
+genai-provider-view-details =
+    .label = Sohbet botu ayrıntılarını göster
+genai-provider-about-chatbots =
+    .label = Bu sohbet botları hakkında
+genai-options-reload-generic =
+    .label = Yapay zekâ sohbet botunu tazele
+# $provider (string) - name of the provider
+genai-options-reload-provider =
+    .label = { $provider } botunu tazele
+genai-options-show-shortcut =
+    .label = Metin seçerken kısayolu göster
+genai-options-hide-shortcut =
+    .label = Metin seçerken kısayolu gizle
+genai-options-about-chatbot =
+    .label = { -brand-short-name } YZ sohbet botları hakkında
+
+## Chatbot onboarding
+
+genai-onboarding-primary = İleri
+genai-onboarding-secondary = Kapat
+genai-onboarding-claude-tooltip =
+    .title = Anthropic Claude
+genai-onboarding-claude-learn = Claude hakkında bilgi alın
+genai-onboarding-chatgpt-tooltip =
+    .title = ChatGPT
+genai-onboarding-chatgpt-learn = ChatGPT hakkında bilgi alın
+genai-onboarding-gemini-tooltip =
+    .title = Google Gemini
+genai-onboarding-gemini-learn = Gemini hakkında bilgi alın
+genai-onboarding-huggingchat-tooltip =
+    .title = HuggingChat
+genai-onboarding-huggingchat-learn = HuggingChat hakkında bilgi alın
+genai-onboarding-lechat-tooltip =
+    .title = Le Chat Mistral
+genai-onboarding-lechat-learn = Le Chat hakkında bilgi alın
+genai-onboarding-select-header = Önerileri görmek istediğiniz metni seçin
+genai-onboarding-select-description = Metin seçtiğinizde sohbet botuna gönderebileceğiniz istemler önereceğiz. Kendi istemlerinizi de yazabilirsiniz.
+genai-onboarding-select-primary = Sohbete başlayın
+
+## Chatbot onboarding choices
+## These describe features/capabilities of chatbot providers. These are not buttons/actions.
+
+genai-onboarding-claude-generate = Metin ve kod oluşturma
+genai-onboarding-claude-analyze = Belgeleri ve görselleri analiz etme
+genai-onboarding-claude-price = Ücretsiz ve ücretli seçenekler: Hesap açmanız gerekir
+genai-onboarding-chatgpt-generate = Metin, görsel ve kod oluşturma
+genai-onboarding-chatgpt-analyze = Belgeleri ve görselleri analiz etme
+genai-onboarding-chatgpt-price = Ücretsiz ve ücretli seçenekler: Bazı ülkeler ve görevler için hesap açmanız gerekir
+genai-onboarding-gemini-generate = Metin, görsel ve kod oluşturma
+genai-onboarding-gemini-analyze = Görselleri analiz etme (ücretsiz) ve belgeleri analiz etme (ücretli)
+genai-onboarding-gemini-price = Ücretsiz ve ücretli seçenekler: Hesap açmanız gerekir
+genai-onboarding-huggingchat-generate = Metin ve kod oluşturma
+genai-onboarding-huggingchat-switch = Farklı açık modeller arasında geçiş yapma
+genai-onboarding-huggingchat-price = Ücretsiz: Bazı görevler için hesap açmanız gerekir
+genai-onboarding-lechat-generate = Metin ve kod oluşturma
+genai-onboarding-lechat-price = Ücretsiz: Hesap açmanız gerekir

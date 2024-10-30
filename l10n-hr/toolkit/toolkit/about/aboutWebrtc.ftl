@@ -29,7 +29,7 @@ about-webrtc-aec-logging-toggled-off-state-msg = Snimljene log datoteke je mogu�
 ##
 
 # The autorefresh checkbox causes a stats section to autorefresh its content when checked
-about-webrtc-auto-refresh-label = Automatsko aktualiziranje stranice
+about-webrtc-auto-refresh-label = Automatsko aktualiziranje
 # A button which forces a refresh of displayed statistics
 about-webrtc-force-refresh-button = Aktualiziraj
 # "PeerConnection" is a proper noun associated with the WebRTC module. "ID" is
@@ -86,9 +86,9 @@ about-webrtc-nominated = Predloženo
 # This represents an attribute of an ICE candidate.
 about-webrtc-selected = Odabrano
 about-webrtc-save-page-label = Spremi stranicu
-about-webrtc-debug-mode-msg-label = Debug način rada
-about-webrtc-debug-mode-off-state-label = Pokreni modus otklanjanja grešaka
-about-webrtc-debug-mode-on-state-label = Zaustavi debug način rada
+about-webrtc-debug-mode-msg-label = Modus za otklanjanje grešaka
+about-webrtc-debug-mode-off-state-label = Pokreni modus za otklanjanja grešaka
+about-webrtc-debug-mode-on-state-label = Prekini modus za otklanjanja grešaka
 about-webrtc-stats-heading = Statistika sesije
 about-webrtc-stats-clear = Izbriši povijest
 about-webrtc-log-heading = Zapisnik veze
@@ -176,7 +176,7 @@ about-webrtc-user-modified-configuration-show-msg = Prikaži korisnički promije
 
 about-webrtc-save-page-msg = stranica spremljena u: { $path }
 about-webrtc-debug-mode-off-state-msg = trace zapisnik je moguće pronaći na: { $path }
-about-webrtc-debug-mode-on-state-msg = debug način rada aktivan, trace zapisnik pri: { $path }
+about-webrtc-debug-mode-on-state-msg = modus za otklanjanja grešaka aktivan, staza zapisnika: { $path }
 about-webrtc-aec-logging-off-state-msg = snimljene log datoteke je moguće pronaći u: { $path }
 # This path is used for saving the about:webrtc page so it can be attached to
 # bug reports.

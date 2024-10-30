@@ -38,7 +38,7 @@ options-collapse-attrs-tooltip =
 ## "Default Color Unit" options for the Inspector
 
 options-default-color-unit-label = Standardna jedinica boje
-options-default-color-unit-authored = Zadano od autora
+options-default-color-unit-authored = Izvorno
 options-default-color-unit-hex = Hex
 options-default-color-unit-hsl = HSL(A)
 options-default-color-unit-rgb = RGB(A)
@@ -63,7 +63,7 @@ options-stylesheet-autocompletion-tooltip =
 ## Screenshot section
 
 # The heading
-options-screenshot-label = Način rada snimke ekrana
+options-screenshot-label = Ponašanje snimke ekrana
 # Label for the checkbox that toggles the camera shutter audio for screenshot tool
 options-screenshot-audio-label = Pokreni zvuk okidača kamere
 options-screenshot-audio-tooltip =
@@ -81,17 +81,17 @@ options-sourceeditor-autoclosebrackets-tooltip =
 options-sourceeditor-autoclosebrackets-label = Automatsko zatvaranje zagrada
 options-sourceeditor-expandtab-tooltip =
     .title = Koristi razmake umjesto tabulatora
-options-sourceeditor-expandtab-label = Uvlake sa razmakom
+options-sourceeditor-expandtab-label = Uvlake s razmakom
 options-sourceeditor-tabsize-label = Veličina tabulatora
 options-sourceeditor-keybinding-label = Tipkovnički prečaci
-options-sourceeditor-keybinding-default-label = Standardno
+options-sourceeditor-keybinding-default-label = Standard
 
 ## Advanced section
 
 # The heading (this item is also used in perftools.ftl)
 options-context-advanced-settings = Napredne postavke
 # The label for the checkbox that toggles the HTTP cache on or off
-options-disable-http-cache-label = Onemogući HTTP predmemoriju (kad je otvorena alatna kutija)
+options-disable-http-cache-label = Onemogući HTTP predmemoriju (kada je kutija alata otvorena)
 options-disable-http-cache-tooltip =
     .title = Uključivanjem ove mogućnosti, onemogućit će se HTTP predmemorija za sve kartice na kojima su otvoreni alati. Ova mogućnost nema utjecaja na radne procese.
 # The label for checkbox that toggles JavaScript on or off
@@ -99,15 +99,23 @@ options-disable-javascript-label = Onemogući JavaScript *
 options-disable-javascript-tooltip =
     .title = Isključivanje ove mogućnosti će onemogućiti JavaScript za trenutačnu karticu. Ako se kartica ili alatna traka zatvore, ova će se postavka zaboraviti.
 # The label for checkbox that toggles chrome debugging, i.e. the devtools.chrome.enabled preference
-options-enable-chrome-label = Omogući chrome preglednika i alate za otklanjanje grešaka u dodacima
+options-enable-chrome-label = Aktiviraj chrome preglednik i alate za otklanjanje grešaka u dodacima
 options-enable-chrome-tooltip =
-    .title = Uključivanje ove mogućnosti omogućiti će vam korištenje raznih razvojnih alata u kontekstu preglednika (putem Alati > Web programer > Alati preglednika) i otklanjanje grešaka u dodacima putem upravljača dodataka.
+    .title = Uključivanje ove opcije će ti dozvoliti koristiti razne razvojne alate u kontekstu preglednika (putem Alati > Web programer > Alati preglednika) i dodatke za otklanjanje grešaka u upravljaču dodataka.
 # The label for checkbox that toggles remote debugging, i.e. the devtools.debugger.remote-enabled preference
-options-enable-remote-label = Omogući udaljeno ispravljanje grešaka
+options-enable-remote-label = Aktiviraj udaljeno ispravljanje grešaka
 options-enable-remote-tooltip2 =
     .title = Uključivanjem ove mogućnosti omogućiti će se daljinsko uklanjanje pogrešaka u ovom primjerku preglednika
+# The label for checkbox that enables F12 as a shortcut to open DevTools
+options-enable-f12-label = Koristi tipku F12 za otvaranje ili zatvaranje programerskih alata
+options-enable-f12-tooltip =
+    .title = Uključivanjem ove opcije će se tipka F12 koristiti za otvaranje ili zatvaranje programerskih alata
+# The label for checkbox that toggles custom formatters for objects
+options-enable-custom-formatters-label = Aktiviraj prilagođeno formatiranje
+options-enable-custom-formatters-tooltip =
+    .title = Uključivanjem ove opcije će web stranicama dozvoliti definirati prilagođeno formatiranje za DOM objekte
 # The label for checkbox that toggles the service workers testing over HTTP on or off.
-options-enable-service-workers-http-label = Uključi radne procese usluge putem HTTP-a (kad je alatna traka otvorena)
+options-enable-service-workers-http-label = Uključi radne procese usluge putem HTTP-a (kada je kutija alata otvorena)
 options-enable-service-workers-http-tooltip =
     .title = Uključivanje ove mogućnosti omogućiti će se korištenje radne procese usluge putem HTTP-a za sve kartice koje imaju otvorenu alatnu traku.
 # The label for the checkbox that toggles source maps in all tools.

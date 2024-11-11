@@ -8,6 +8,11 @@
 newtab-page-title = Новая вкладка
 newtab-settings-button =
     .title = Настроить свою страницу новой вкладки
+newtab-personalize-settings-icon-label =
+    .title = Персонализировать Новую вкладку
+    .aria-label = Настройки
+newtab-settings-dialog-label =
+    .aria-label = Настройки
 newtab-personalize-icon-label =
     .title = Настроить новую вкладку
     .aria-label = Настроить новую вкладку
@@ -111,6 +116,7 @@ newtab-menu-save-to-pocket = Сохранить в { -pocket-brand-name }
 newtab-menu-delete-pocket = Удалить из { -pocket-brand-name }
 newtab-menu-archive-pocket = Архивировать в { -pocket-brand-name }
 newtab-menu-show-privacy-info = Наши спонсоры и ваша приватность
+newtab-menu-about-fakespot = О { -fakespot-brand-name }
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -314,6 +320,8 @@ newtab-wallpaper-dark-panda = Красная панда, прячущаяся в
 newtab-wallpaper-dark-sky = Городской пейзаж с ночным небом
 newtab-wallpaper-dark-mountain = Горный пейзаж
 newtab-wallpaper-dark-city = Фиолетовый городской пейзаж
+newtab-wallpaper-dark-fox-anniversary = Лиса на дороге рядом с лесом
+newtab-wallpaper-light-fox-anniversary = Лиса на травяном поле с туманным горным ландшафтом
 
 ## Solid Colors
 

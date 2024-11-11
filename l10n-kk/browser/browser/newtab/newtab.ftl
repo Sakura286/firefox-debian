@@ -8,6 +8,11 @@
 newtab-page-title = Жаңа бет
 newtab-settings-button =
     .title = Жаңа бетті баптаңыз
+newtab-personalize-settings-icon-label =
+    .title = Жаңа бетті жекелендіру
+    .aria-label = Баптаулар
+newtab-settings-dialog-label =
+    .aria-label = Баптаулар
 newtab-personalize-icon-label =
     .title = Жаңа бетті жекелендіру
     .aria-label = Жаңа бетті жекелендіру
@@ -111,6 +116,7 @@ newtab-menu-save-to-pocket = { -pocket-brand-name } ішіне сақтау
 newtab-menu-delete-pocket = { -pocket-brand-name }-тен өшіру
 newtab-menu-archive-pocket = { -pocket-brand-name }-те архивтеу
 newtab-menu-show-privacy-info = Біздің демеушілеріміз және сіздің жекелігіңіз
+newtab-menu-about-fakespot = { -fakespot-brand-name } туралы
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -312,6 +318,8 @@ newtab-wallpaper-dark-panda = Орманда жасырылған қызыл п�
 newtab-wallpaper-dark-sky = Түнгі аспаны бар қала пейзажы
 newtab-wallpaper-dark-mountain = Таулы пейзаж
 newtab-wallpaper-dark-city = Күлгін қала пейзажы
+newtab-wallpaper-dark-fox-anniversary = Орман жанындағы тротуардағы түлкі
+newtab-wallpaper-light-fox-anniversary = Тұманды тау пейзажы бар шөпті алқаптағы түлкі
 
 ## Solid Colors
 

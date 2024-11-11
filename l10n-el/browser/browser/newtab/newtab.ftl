@@ -8,6 +8,11 @@
 newtab-page-title = Νέα καρτέλα
 newtab-settings-button =
     .title = Προσαρμογή της σελίδας Νέας Καρτέλας
+newtab-personalize-settings-icon-label =
+    .title = Εξατομίκευση νέας καρτέλας
+    .aria-label = Ρυθμίσεις
+newtab-settings-dialog-label =
+    .aria-label = Ρυθμίσεις
 newtab-personalize-icon-label =
     .title = Εξατομίκευση νέας καρτέλας
     .aria-label = Εξατομίκευση νέας καρτέλας
@@ -111,6 +116,7 @@ newtab-menu-save-to-pocket = Αποθήκευση στο { -pocket-brand-name }
 newtab-menu-delete-pocket = Διαγραφή από το { -pocket-brand-name }
 newtab-menu-archive-pocket = Αρχειοθέτηση στο { -pocket-brand-name }
 newtab-menu-show-privacy-info = Οι χορηγοί μας και το απόρρητό σας
+newtab-menu-about-fakespot = Σχετικά με το { -fakespot-brand-name }
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -313,6 +319,8 @@ newtab-wallpaper-dark-panda = Κόκκινο πάντα στο δάσος
 newtab-wallpaper-dark-sky = Αστικό τοπίο με νυχτερινό ουρανό
 newtab-wallpaper-dark-mountain = Ορεινό τοπίο
 newtab-wallpaper-dark-city = Μωβ αστικό τοπίο
+newtab-wallpaper-dark-fox-anniversary = Μια αλεπού στο πεζοδρόμιο κοντά σε ένα δάσος
+newtab-wallpaper-light-fox-anniversary = Μια αλεπού μέσα σε γρασίδι, με ένα ομιχλώδες ορεινό τοπίο
 
 ## Solid Colors
 

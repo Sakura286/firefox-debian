@@ -315,3 +315,36 @@ root-certificate-succession-infobar-secondary-button =
 fxa-menu-message-close-button =
     .title = Cau
     .aria-label = Cau
+fxa-menu-message-sign-up-button = Cofrestru
+fxa-menu-message-sync-devices-primary-text = Cydweddwch eich holl ddyfeisiau
+fxa-menu-message-sync-devices-secondary-text = Cael eich gwybodaeth ar unwaith — fel nodau tudalen a chyfrineiriau — ym mhob man rydych yn defnyddio { -brand-short-name }.
+fxa-menu-message-sync-devices-collapsed-text = Cydweddwch eich holl ddyfeisiau
+fxa-menu-message-backup-data-primary-text = Gwnewch gopi wrth gefn o ddata eich porwr
+fxa-menu-message-backup-data-secondary-text = Diogelwch nodau tudalen, cyfrineiriau a gwybodaeth arall yn awtomatig ar eich holl ddyfeisiau.
+fxa-menu-message-backup-data-collapsed-text = Gwnewch gopi wrth gefn o ddata eich porwr
+fxa-menu-message-backup-sync-primary-text = Cadwch eich data'n ddiogel ac wedi'i gydweddu
+fxa-menu-message-backup-sync-secondary-text = Mae cydweddu'n gwneud copi wrth gefn o'r rhan fwyaf o'ch data fel y gallwch gael mynediad ato ym mhob man rydych yn defnyddio { -brand-short-name }.
+fxa-menu-message-backup-sync-collapsed-text = Cydweddu a chadw data
+fxa-menu-message-mobile-primary-text = Anfon tabiau i'ch ffôn
+fxa-menu-message-mobile-secondary-text = Dechreuwch eto'n union lle'r oeddech chi wedi gorffen pan fyddwch yn cydweddu'ch tabiau â dyfais symudol.
+fxa-menu-message-mobile-collapsed-text = Cydweddwch gyda'ch ffôn
+
+## Multi-CTA Fox Doodle Spotlight
+
+multi-cta-fox-doodle-title = Croeso nôl
+multi-cta-fox-doodle-set-default-checkbox = Gosod { -brand-short-name } i'r rhagosodedig
+multi-cta-fox-doodle-pin-startmenu-checkbox = Pinio { -brand-short-name } i'ch dewislen Cychwyn
+multi-cta-fox-doodle-pin-checkbox =
+    { PLATFORM() ->
+        [macos] Caddw { -brand-short-name } yn y Doc
+       *[other] Pinio { -brand-short-name } i'r bar tasgau
+    }
+multi-cta-fox-doodle-start-browsing-primary-button-label = Cychwyn pori
+multi-cta-fox-doodle-main-browser-primary-button-label = Gwneud { -brand-short-name } fy mrhif borwr
+multi-cta-fox-doodle-quick-reminder-subtitle = Dyma neges atgoffa cyflym y gallwch chi gadw'ch hoff borwr annibynnol dim ond un clic i ffwrdd.
+multi-cta-fox-doodle-privacy-focused-subtitle =
+    { PLATFORM() ->
+        [macos] Cadwch eich hoff borwr sy'n canolbwyntio ar breifatrwydd dim ond un clic i ffwrdd. Gosod { -brand-short-name } fel eich porwr rhagosodedig ar gyfer agor dolenni a'i binio i'ch Doc
+       *[other] Cadwch eich hoff borwr sy'n canolbwyntio ar breifatrwydd dim ond un clic i ffwrdd. Gosod { -brand-short-name } fel eich porwr rhagosodedig ar gyfer agor dolenni a'i binio i'ch bar tasgau.
+    }
+multi-cta-fox-doodle-msix-privacy-focused-subtitle = Cadwch eich hoff borwr sy'n canolbwyntio ar breifatrwydd dim ond un clic i ffwrdd. Gosodwch { -brand-short-name } fel eich porwr rhagosodedig ar gyfer agor dolenni a'i binio i'ch dewislen Cychwyn.

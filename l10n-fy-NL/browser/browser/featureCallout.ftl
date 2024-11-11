@@ -59,3 +59,38 @@ split-dismiss-button-dont-show-option-label = Dizze oanrekommandaasje net mear t
 split-dismiss-button-show-fewer-option-label = Mear oanrekommandaasjes toane
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Ynstellingen beheare
+
+## Sidebar Strings
+
+sidebar-button-callout-title = Ljepblêdtitels yn de sydbalke toane
+sidebar-button-callout-subtitle = Brûk de sydbalkeknop om de sydbalke út te klappen, sadat jo ljepblêdtitels sjen kinne.
+
+## Sidebar Callout Survey Strings
+
+sidebar-callout-survey-title = Help { -brand-short-name } te ferbetterjen
+sidebar-callout-survey-satisfaction-question = Hoe tefreden binne jo mei de sidebalkeûnderfining yn { -brand-short-name }?
+sidebar-callout-survey-privacy-notice-link = Privacyferklearring
+sidebar-callout-survey-very-satisfied = Hiel tefreden
+sidebar-callout-survey-satisfied = Tefreden
+sidebar-callout-survey-neutral = Gemiddeld
+sidebar-callout-survey-dissatisfied = Untefreden
+sidebar-callout-survey-very-dissatisfied = Hiel ûntefreden
+sidebar-callout-survey-dont-use-it = Ik brûk it net
+sidebar-callout-survey-productive-question =
+    Yn hoefier binne jo it iens of net iens mei dizze stelling:<br/>
+    ‘De { -brand-short-name }-sidebalke helpt my produktiver te wêzen’?
+sidebar-callout-survey-strongly-agree = Beslist mei iens
+sidebar-callout-survey-agree = Iens
+sidebar-callout-survey-disagree = Net mei iens
+sidebar-callout-survey-strongly-disagree = Beslist net mei iens
+sidebar-callout-survey-features-question = Hjirûnder folgje mooglike funksjes yn de sidebalke. Hokker soe jo produktiviteit in { -brand-short-name } it meast ferbetterje?
+sidebar-callout-survey-split-view = Twa ferskate websites tagelyk besjen, yn in splitste werjefte njonken inoar
+sidebar-callout-survey-keep-website-open = In website, lykas e-mail of aginda, iepen hâlde yn de sidebalke wylst jo sneupe
+sidebar-callout-survey-saved-websites = Snelle tagong ta al jo bewarre websites
+sidebar-callout-survey-none-of-above = Gjin fan boppesteande
+sidebar-callout-survey-submit = Yntsjinje
+sidebar-callout-survey-thank-you = Tank foar jo kommentaar!
+sidebar-genai-survey-satisfaction-question = Hoe tefreden binne jo mei tagong ta in AI-chatbot yn de sidebalke?
+sidebar-genai-survey-productive-question =
+    Yn hoefier binne jo it iens of net iens mei dizze stelling:<br/>
+    ‘De AI-chatbot yn de sidebalke helpt my produktiver te wêzen’?

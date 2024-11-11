@@ -306,3 +306,30 @@ root-certificate-succession-infobar-secondary-button =
 fxa-menu-message-close-button =
     .title = Закрыць
     .aria-label = Закрыць
+fxa-menu-message-sign-up-button = Зарэгістравацца
+fxa-menu-message-sync-devices-primary-text = Сінхранізуйце ўсе вашы прылады
+fxa-menu-message-sync-devices-secondary-text = Імгненна атрымайце вашу інфармацыю (напр., закладкі і паролі) ўсюды, дзе вы карыстаецеся { -brand-short-name }.
+fxa-menu-message-sync-devices-collapsed-text = Сінхранізуйце ўсе вашы прылады
+fxa-menu-message-backup-data-primary-text = Зрабіце рэзервовую копію дадзеных браўзера
+fxa-menu-message-backup-data-secondary-text = Аўтаматычна абараняйце закладкі, паролі і іншую інфармацыю на ўсіх вашых прыладах.
+fxa-menu-message-backup-data-collapsed-text = Зрабіце рэзервовую копію дадзеных браўзера
+fxa-menu-message-backup-sync-primary-text = Захоўвайце свае дадзеныя ў бяспецы і сінхранізаванымі
+fxa-menu-message-backup-sync-secondary-text = Сінхранізацыя стварае рэзервовыя копіі вашых дадзеных, каб вы маглі атрымаць да іх доступ усюды, дзе вы карыстаецеся { -brand-short-name }.
+fxa-menu-message-backup-sync-collapsed-text = Сінхранізацыя і рэзервовае капіяванне дадзеных
+fxa-menu-message-mobile-primary-text = Адправіць карткі на тэлефон
+fxa-menu-message-mobile-secondary-text = Імгненна працягвайце з таго месца, дзе спыніліся, калі вы сінхранізуеце карткі з мабільнай прыладай.
+fxa-menu-message-mobile-collapsed-text = Сінхранізуйцеся з вашым тэлефонам
+
+## Multi-CTA Fox Doodle Spotlight
+
+multi-cta-fox-doodle-title = З вяртаннем
+multi-cta-fox-doodle-set-default-checkbox = Усталяваць { -brand-short-name } як прадвызначаны
+multi-cta-fox-doodle-pin-startmenu-checkbox = Замацаваць { -brand-short-name } у стартавым меню
+multi-cta-fox-doodle-pin-checkbox =
+    { PLATFORM() ->
+        [macos] Трымаць { -brand-short-name } у доку
+       *[other] Замацаваць { -brand-short-name } на панэлі заданняў
+    }
+multi-cta-fox-doodle-start-browsing-primary-button-label = Пачаць агляданне
+multi-cta-fox-doodle-main-browser-primary-button-label = Зрабіць { -brand-short-name } маім асноўным браўзерам
+multi-cta-fox-doodle-quick-reminder-subtitle = Кароткі напамін аб тым, што вы можаце трымаць пад рукой свой любімы браўзер, арыентаваны на прыватнасць.

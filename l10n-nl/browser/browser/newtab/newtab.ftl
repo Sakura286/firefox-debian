@@ -8,6 +8,11 @@
 newtab-page-title = Nieuw tabblad
 newtab-settings-button =
     .title = Uw Nieuw-tabbladpagina aanpassen
+newtab-personalize-settings-icon-label =
+    .title = Nieuw tabblad personaliseren
+    .aria-label = Instellingen
+newtab-settings-dialog-label =
+    .aria-label = Instellingen
 newtab-personalize-icon-label =
     .title = Nieuw tabblad personaliseren
     .aria-label = Nieuw tabblad personaliseren
@@ -111,6 +116,7 @@ newtab-menu-save-to-pocket = Opslaan naar { -pocket-brand-name }
 newtab-menu-delete-pocket = Verwijderen uit { -pocket-brand-name }
 newtab-menu-archive-pocket = Archiveren in { -pocket-brand-name }
 newtab-menu-show-privacy-info = Onze sponsors en uw privacy
+newtab-menu-about-fakespot = Over { -fakespot-brand-name }
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -313,6 +319,8 @@ newtab-wallpaper-dark-panda = Rode panda verborgen in bos
 newtab-wallpaper-dark-sky = Stadslandschap met een nachtelijke hemel
 newtab-wallpaper-dark-mountain = Landschap met berg
 newtab-wallpaper-dark-city = Paars stadslandschap
+newtab-wallpaper-dark-fox-anniversary = Een vos op de stoep bij een bos
+newtab-wallpaper-light-fox-anniversary = Een vos in een grasveld met een mistig berglandschap
 
 ## Solid Colors
 

@@ -246,6 +246,9 @@ device-migration-fxa-spotlight-older-device-primary-button = Criar uma conta
 device-migration-fxa-spotlight-getting-new-device-header-2 = Planeja ter um novo dispositivo?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Siga algumas etapas simples para levar seus favoritos, histórico e senhas com você ao começar a usar um novo dispositivo.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Como fazer backup dos meus dados
+device-migration-fxa-spotlight-sync-header = Navegue sem perder o ritmo
+device-migration-fxa-spotlight-sync-body = Sincronize com criptografia todas as suas informações importantes, como favoritos e senhas. Você pode acessar tudo em qualquer lugar que use o { -brand-product-name }.
+device-migration-fxa-spotlight-sync-primary-button = Começar
 
 ## Set as Default PDF Reader Infobar
 
@@ -300,3 +303,36 @@ root-certificate-succession-infobar-secondary-button =
 fxa-menu-message-close-button =
     .title = Fechar
     .aria-label = Fechar
+fxa-menu-message-sign-up-button = Criar uma conta
+fxa-menu-message-sync-devices-primary-text = Sincronize todos os seus dispositivos
+fxa-menu-message-sync-devices-secondary-text = Acesse imediatamente suas informações, como favoritos e senhas, onde quer que use o { -brand-short-name }.
+fxa-menu-message-sync-devices-collapsed-text = Sincronize todos os seus dispositivos
+fxa-menu-message-backup-data-primary-text = Faça backup dos dados do seu navegador
+fxa-menu-message-backup-data-secondary-text = Proteja automaticamente favoritos, senhas e outras informações em todos os seus dispositivos.
+fxa-menu-message-backup-data-collapsed-text = Faça backup dos dados do navegador
+fxa-menu-message-backup-sync-primary-text = Mantenha seus dados seguros e sincronizados
+fxa-menu-message-backup-sync-secondary-text = A sincronização cria cópia de segurança da maioria dos seus dados, para você poder acessar em qualquer lugar em que use o { -brand-short-name }.
+fxa-menu-message-backup-sync-collapsed-text = Sincronizar e fazer backup de dados
+fxa-menu-message-mobile-primary-text = Envie abas para seu celular
+fxa-menu-message-mobile-secondary-text = Continue de onde parou num instante ao ter suas abas sincronizadas com um dispositivo móvel.
+fxa-menu-message-mobile-collapsed-text = Sincronizar com celular
+
+## Multi-CTA Fox Doodle Spotlight
+
+multi-cta-fox-doodle-title = Bom ter você de volta
+multi-cta-fox-doodle-set-default-checkbox = Definir o { -brand-short-name } como padrão
+multi-cta-fox-doodle-pin-startmenu-checkbox = Fixar o { -brand-short-name } no menu Iniciar
+multi-cta-fox-doodle-pin-checkbox =
+    { PLATFORM() ->
+        [macos] Manter { -brand-short-name } no Dock
+       *[other] Fixar o { -brand-short-name } na barra de tarefas
+    }
+multi-cta-fox-doodle-start-browsing-primary-button-label = Iniciar navegação
+multi-cta-fox-doodle-main-browser-primary-button-label = Tornar o { -brand-short-name } meu navegador principal
+multi-cta-fox-doodle-quick-reminder-subtitle = Este é um lembrete rápido de que você pode ter seu navegador preferido, com foco em privacidade, a apenas um clique.
+multi-cta-fox-doodle-privacy-focused-subtitle =
+    { PLATFORM() ->
+        [macos] Tenha seu navegador preferido, com foco em privacidade, a apenas um clique. Defina o { -brand-short-name } como navegador padrão para abrir links e o mantenha no Dock.
+       *[other] Tenha seu navegador preferido, com foco em privacidade, a apenas um clique. Defina o { -brand-short-name } como navegador padrão para abrir links e fixe na barra de tarefas.
+    }
+multi-cta-fox-doodle-msix-privacy-focused-subtitle = Tenha seu navegador preferido, com foco em privacidade, a apenas um clique. Defina o { -brand-short-name } como navegador padrão para abrir links e fixe na barra de tarefas e no menu Iniciar.

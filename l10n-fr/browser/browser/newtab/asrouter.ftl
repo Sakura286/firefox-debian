@@ -245,6 +245,9 @@ device-migration-fxa-spotlight-older-device-primary-button = Créer un compte
 device-migration-fxa-spotlight-getting-new-device-header-2 = Prévoyez-vous d’acquérir un nouvel appareil ?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Suivez quelques étapes simples pour emporter avec vous vos marque-pages, votre historique et vos mots de passe lorsque vous aurez un nouvel appareil.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Comment sauvegarder mes données
+device-migration-fxa-spotlight-sync-header = Naviguez sans rien manquer
+device-migration-fxa-spotlight-sync-body = Synchronisez et chiffrez vos informations importantes, comme les marque-pages et les mots de passe. Vous pourrez accéder à toutes vos données partout où vous utilisez { -brand-product-name }.
+device-migration-fxa-spotlight-sync-primary-button = Commencer
 
 ## Set as Default PDF Reader Infobar
 
@@ -299,3 +302,24 @@ root-certificate-succession-infobar-secondary-button =
 fxa-menu-message-close-button =
     .title = Fermer
     .aria-label = Fermer
+fxa-menu-message-sign-up-button = Créer un compte
+fxa-menu-message-sync-devices-primary-text = Synchronisez tous vos appareils
+fxa-menu-message-sync-devices-secondary-text = Accédez instantanément à vos informations (comme les marque-pages et les mots de passe) partout où vous utilisez { -brand-short-name }.
+fxa-menu-message-sync-devices-collapsed-text = Synchronisez tous vos appareils
+fxa-menu-message-backup-data-primary-text = Sauvegardez les données de votre navigateur
+fxa-menu-message-backup-data-secondary-text = Protégez automatiquement vos marque-pages, mots de passe et d’autres informations sur tous vos appareils.
+fxa-menu-message-backup-data-collapsed-text = Sauvegardez les données de votre navigateur
+fxa-menu-message-backup-sync-primary-text = Synchronisez et protégez vos données
+
+## Multi-CTA Fox Doodle Spotlight
+
+multi-cta-fox-doodle-title = Heureux de vous revoir !
+multi-cta-fox-doodle-pin-startmenu-checkbox = Épingler { -brand-short-name } au menu Démarrer
+multi-cta-fox-doodle-pin-checkbox =
+    { PLATFORM() ->
+        [macos] Garder { -brand-short-name } dans le Dock
+       *[other] Épingler { -brand-short-name } à la barre des tâches
+    }
+multi-cta-fox-doodle-start-browsing-primary-button-label = Commencer la navigation
+multi-cta-fox-doodle-main-browser-primary-button-label = Faire de { -brand-short-name } mon navigateur principal
+multi-cta-fox-doodle-quick-reminder-subtitle = Nous voulions juste vous rappeler que vous pouvez garder votre navigateur préféré et respectueux de la vie privée à portée de clic.

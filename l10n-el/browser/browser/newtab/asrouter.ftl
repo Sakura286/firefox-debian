@@ -302,3 +302,30 @@ root-certificate-succession-infobar-secondary-button =
 fxa-menu-message-close-button =
     .title = Κλείσιμο
     .aria-label = Κλείσιμο
+fxa-menu-message-sign-up-button = Εγγραφή
+fxa-menu-message-sync-devices-primary-text = Συγχρονισμός με όλες τις συσκευές σας
+fxa-menu-message-sync-devices-secondary-text = Λάβετε άμεσα τα δεδομένα σας, όπως σελιδοδείκτες και κωδικούς πρόσβασης, σε οποιαδήποτε συσκευή με το { -brand-short-name }.
+fxa-menu-message-sync-devices-collapsed-text = Συγχρονισμός με όλες τις συσκευές σας
+fxa-menu-message-backup-data-primary-text = Αντίγραφα δεδομένων του προγράμματος περιήγησής σας
+fxa-menu-message-backup-data-secondary-text = Προστατέψτε αυτόματα τους σελιδοδείκτες, τους κωδικούς πρόσβασης και άλλα δεδομένα σε όλες τις συσκευές σας.
+fxa-menu-message-backup-data-collapsed-text = Αντίγραφα δεδομένων προγράμματος περιήγησης
+fxa-menu-message-backup-sync-primary-text = Προστασία και συγχρονισμός δεδομένων
+fxa-menu-message-backup-sync-secondary-text = Το Sync δημιουργεί αντίγραφα ασφαλείας των περισσότερων δεδομένων σας, ώστε να έχετε πρόσβαση σε αυτά από οποιαδήποτε συσκευή με το { -brand-short-name }.
+fxa-menu-message-backup-sync-collapsed-text = Συγχρονισμός και αντίγραφα δεδομένων
+fxa-menu-message-mobile-primary-text = Αποστολή καρτελών στο τηλέφωνό σας
+fxa-menu-message-mobile-secondary-text = Συνεχίστε από εκεί που σταματήσατε όταν συγχρονίζετε τις καρτέλες σας με μια κινητή συσκευή.
+fxa-menu-message-mobile-collapsed-text = Συγχρονισμός με το τηλέφωνό σας
+
+## Multi-CTA Fox Doodle Spotlight
+
+multi-cta-fox-doodle-title = Καλώς ορίσατε και πάλι
+multi-cta-fox-doodle-set-default-checkbox = Ορισμός του { -brand-short-name } ως προεπιλογή
+multi-cta-fox-doodle-pin-startmenu-checkbox = Καρφίτσωμα του { -brand-short-name } στο μενού έναρξης
+multi-cta-fox-doodle-pin-checkbox =
+    { PLATFORM() ->
+        [macos] Διατήρηση { -brand-short-name } στο Dock
+       *[other] Καρφίτσωμα του { -brand-short-name } στη γραμμή εργασιών
+    }
+multi-cta-fox-doodle-start-browsing-primary-button-label = Έναρξη περιήγησης
+multi-cta-fox-doodle-main-browser-primary-button-label = Ορισμός { -brand-short-name } ως κύριου φυλλομετρητή
+multi-cta-fox-doodle-quick-reminder-subtitle = Ακολουθεί μια γρήγορη υπενθύμιση ότι μπορείτε να έχετε το αγαπημένο σας πρόγραμμα περιήγησης που έχει ως επίκεντρο το απόρρητό σας, μόνο ένα κλικ μακριά.

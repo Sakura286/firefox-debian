@@ -8,6 +8,11 @@
 newtab-page-title = 새 탭
 newtab-settings-button =
     .title = 새 탭 페이지 사용자 지정
+newtab-personalize-settings-icon-label =
+    .title = 새 탭 개인화
+    .aria-label = 설정
+newtab-settings-dialog-label =
+    .aria-label = 설정
 newtab-personalize-icon-label =
     .title = 새 탭 개인화
     .aria-label = 새 탭 개인화
@@ -111,6 +116,7 @@ newtab-menu-save-to-pocket = { -pocket-brand-name }에 저장
 newtab-menu-delete-pocket = { -pocket-brand-name }에서 삭제
 newtab-menu-archive-pocket = { -pocket-brand-name }에 보관
 newtab-menu-show-privacy-info = 우리의 스폰서와 개인 정보 보호
+newtab-menu-about-fakespot = { -fakespot-brand-name } 정보
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -304,7 +310,7 @@ newtab-wallpaper-light-red-panda = 레서판다
 newtab-wallpaper-light-mountain = 하얀 산
 newtab-wallpaper-light-sky = 보라색과 분홍색 구름이 있는 하늘
 newtab-wallpaper-light-color = 파란색, 분홍색, 노란색 모양
-newtab-wallpaper-light-landscape = 푸른 안개 산 풍경
+newtab-wallpaper-light-landscape = 파란 안개 산 풍경
 newtab-wallpaper-light-beach = 야자수가 있는 해변
 newtab-wallpaper-dark-aurora = 북극 오로라
 newtab-wallpaper-dark-color = 빨간색과 파란색 모양
@@ -312,6 +318,8 @@ newtab-wallpaper-dark-panda = 숲속에 숨어있는 레서판다
 newtab-wallpaper-dark-sky = 밤하늘이 있는 도시 풍경
 newtab-wallpaper-dark-mountain = 산 풍경
 newtab-wallpaper-dark-city = 보라색 도시 풍경
+newtab-wallpaper-dark-fox-anniversary = 숲 근처 포장도로에 있는 여우
+newtab-wallpaper-light-fox-anniversary = 안개가 자욱한 산 풍경이 있는 풀밭에 있는 여우
 
 ## Solid Colors
 

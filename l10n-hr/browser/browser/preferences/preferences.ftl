@@ -412,26 +412,26 @@ update-application-title = { -brand-short-name } ažuriranja
 update-application-description = Aktualiziraj { -brand-short-name } za najbolju performancu, stabilnost i sigurnost.
 # Variables:
 # $version (string) - Firefox version
-update-application-version = Inačica { $version } <a data-l10n-name="learn-more">Što je novo</a>
+update-application-version = Verzija { $version } <a data-l10n-name="learn-more">Što je novo</a>
 update-history =
     .label = Prikaži povijest nadogradnji …
     .accesskey = P
 update-application-allow-description = Dozvoli { -brand-short-name }u da
 update-application-auto =
-    .label = Automatski instaliraj nove inačice (preporučeno)
+    .label = Automatski instaliraj nove verzije (preporučeno)
     .accesskey = A
 update-application-check-choose =
-    .label = Provjeri dostupnost novih inačica, ali pitaj prije instalacije
-    .accesskey = P
+    .label = Traži nove verzije, ali pita prije instaliranja
+    .accesskey = T
 update-application-manual =
-    .label = Nikada ne provjeravaj dostupnost novih inačica (nije preporučeno)
+    .label = Nikada ne traži nove verzije (ne preporučuje se)
     .accesskey = N
 update-application-background-enabled =
     .label = Kada { -brand-short-name } nije pokrenut (w)
     .accesskey = w
 update-application-warning-cross-user-setting = Ove postavke će se primijeniti na sve račune u Windowsu i profile za { -brand-short-name } koji koriste ovu instalaciju programa { -brand-short-name }.
 update-application-use-service =
-    .label = Koristi pozadinsku uslugu za instaliranje novih inačica
+    .label = Koristi pozadinsku uslugu za instaliranje novih verzija
     .accesskey = K
 update-application-suppress-prompts =
     .label = Prikaži manje obavijesti o aktualiziranju

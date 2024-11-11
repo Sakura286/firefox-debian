@@ -334,6 +334,8 @@ onboarding-new-user-survey-familiarity-based-option-4 = השתמשתי בו בע
 
 ## UI strings for the sidebar and vertical tabs
 
+# Setup screen for vertical tabs
+onboarding-new-tabs-title = איפה בא לך שנשים את הלשוניות?
 # Setup screen for vertical tabs - "Switch it up" refers to switching between horizontal and vertical tabs.
 onboarding-new-tabs-subtitle = ניתן להחליף בינהם בכל עת בהגדרות סרגל הצד.
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
@@ -364,7 +366,7 @@ onboarding-horizontal-tabs-tooltip =
 onboarding-horizontal-tabs-description =
     .aria-description = חלון דפדפן המציג לשוניות בחלק העליון.
 # Additional setup card for setting up aichatbot in the sidebar
-onboarding-genai-sidebar-title = נסו צ'אט בוט AI בסרגל הצד
+onboarding-genai-sidebar-title = נסו צ’אט בוט AI בסרגל הצד
 # Setup card for setting up AI chatbot in the sidebar; "Providers" refers to AI chatbot providers (e.g. OpenAI, etc). "Switch anytime" refers to allowing the user to switch to a different chatbot.
 onboarding-genai-sidebar-subtitle = סיכום תוכן אינטרנט, סיעור מוחות, טיוטת הודעות - הכל תוך כדי גלישה. בחירה מתוך מספר ספקים. ניתן להחליף בינהם בכל עת. <a data-l10n-name="learn-more">מידע נוסף</a>
 onboarding-genai-sidebar-primary-button = בחירת צ’אט בוט

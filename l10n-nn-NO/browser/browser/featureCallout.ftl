@@ -47,6 +47,7 @@ callout-pdfjs-draw-button = Eg forstår!
 ## Firefox View Discoverability Strings
 
 fx-view-discoverability-title = Ikkje meininga å late att den fana?
+fx-view-discoverability-subtitle = Finn og opne den raskt her. Vi fører logg over dei nyleg attlatne fanene for deg.
 fx-view-discoverability-primary-button-label = Opne { -firefoxview-brand-name }
 fx-view-discoverability-secondary-button-label = Ignorer
 
@@ -58,3 +59,34 @@ split-dismiss-button-dont-show-option-label = Ikkje vis denne tilrådinga igjen
 split-dismiss-button-show-fewer-option-label = Vis færre tilrådingar
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Handsam innstillingar
+
+## Sidebar Strings
+
+sidebar-button-callout-title = Vis fanetitlar i sidestolpen
+sidebar-button-callout-subtitle = Bruk sidestolpeknappen for å utvide sidestolpen, slik at du kan sjå fanetitlar.
+
+## Sidebar Callout Survey Strings
+
+sidebar-callout-survey-title = Hjelp til med å forbetre { -brand-short-name }
+sidebar-callout-survey-satisfaction-question = Kor fornøgd er du med sidestolpeopplevinga i { -brand-short-name }?
+sidebar-callout-survey-privacy-notice-link = Personvernerklæring
+sidebar-callout-survey-very-satisfied = Veldig fornøgd
+sidebar-callout-survey-satisfied = Fornøgd
+sidebar-callout-survey-neutral = Nøytral
+sidebar-callout-survey-dissatisfied = Misfornøgd
+sidebar-callout-survey-very-dissatisfied = Veldig misfornøgd
+sidebar-callout-survey-dont-use-it = Eg brukar han ikkje
+sidebar-callout-survey-productive-question =
+    I kva grad er du samd eller usamd i denne påstanden:<br/>
+    «Sidestolpen { -brand-short-name } hjelper meg å bli meir produktiv»?
+sidebar-callout-survey-strongly-agree = Heilt einig
+sidebar-callout-survey-agree = Einig
+sidebar-callout-survey-disagree = Ueinig
+sidebar-callout-survey-strongly-disagree = Heilt ueinig
+sidebar-callout-survey-none-of-above = Ingen av dei ovanfor
+sidebar-callout-survey-submit = Send inn
+sidebar-callout-survey-thank-you = Takk for tilbakemeldinga!
+sidebar-genai-survey-satisfaction-question = Kor fornøgd er du med å ha tilgang til ein AI-chatbot i sidestolpen?
+sidebar-genai-survey-productive-question =
+    I kva grad er du samd eller usamd i denne påstanden:<br/>
+    "AI-chatboten i sidestolpen hjelper meg å bli meir produktiv"?

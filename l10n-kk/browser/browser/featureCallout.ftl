@@ -59,3 +59,38 @@ split-dismiss-button-dont-show-option-label = Бұл ұсынысты қайта
 split-dismiss-button-show-fewer-option-label = Азырақ ұсыныстарды көрсету
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Баптауларды басқару
+
+## Sidebar Strings
+
+sidebar-button-callout-title = Беттер атауларын бүйір панельде көрсету
+sidebar-button-callout-subtitle = Бүйір панелін кеңейту үшін бүйір панелі батырмасын пайдаланыңыз, осылай беттер атауларын көре аласыз.
+
+## Sidebar Callout Survey Strings
+
+sidebar-callout-survey-title = { -brand-short-name } жақсартуға көмектесіңіз
+sidebar-callout-survey-satisfaction-question = { -brand-short-name } бүйір панелін қолдану тәжірибесіне қаншалықты көңіліңіз толады?
+sidebar-callout-survey-privacy-notice-link = Жекелік ескертуі
+sidebar-callout-survey-very-satisfied = Өте жақсы
+sidebar-callout-survey-satisfied = Жақсы
+sidebar-callout-survey-neutral = Бейтарап
+sidebar-callout-survey-dissatisfied = Нашар
+sidebar-callout-survey-very-dissatisfied = Өте нашар
+sidebar-callout-survey-dont-use-it = Мен оны қолданбаймын
+sidebar-callout-survey-productive-question =
+    Сіз бұл мәлімдемемен қаншалықты келісесіз:<br/>
+    "{ -brand-short-name } бүйір панелі маған өнімдірек болуыма көмектеседі"?
+sidebar-callout-survey-strongly-agree = Толықтай келісемін
+sidebar-callout-survey-agree = Келісемін
+sidebar-callout-survey-disagree = Келіспеймін
+sidebar-callout-survey-strongly-disagree = Мүлдем келіспеймін
+sidebar-callout-survey-features-question = Төменде ықтимал бүйір панелі мүмкіндіктері берілген. Олардың қайсысы { -brand-short-name } ішінде өнімділігіңізді көбірек арттырады?
+sidebar-callout-survey-split-view = Кез келген екі веб-сайтты қатар бөлінген көріністе бірден қараңыз
+sidebar-callout-survey-keep-website-open = Шолу кезінде веб-сайтты эл. пошта немесе күнтізбе сияқты бүйір панелінде ашық ұстаңыз
+sidebar-callout-survey-saved-websites = Барлық сақталған веб-сайттарға жылдам қол жеткізу
+sidebar-callout-survey-none-of-above = Жоғарыдағы ешқайсысы
+sidebar-callout-survey-submit = Жіберу
+sidebar-callout-survey-thank-you = Пікіріңізге рахмет!
+sidebar-genai-survey-satisfaction-question = Бүйір панелінде AI чат-ботына қол жеткізу мүмкіндігіне қаншалықты қанағаттанасыз?
+sidebar-genai-survey-productive-question =
+    Сіз бұл мәлімдемемен қаншалықты келісесіз:<br/>
+    "Бүйір панеліндегі AI чат-боты маған өнімдірек болуға көмектеседі"?

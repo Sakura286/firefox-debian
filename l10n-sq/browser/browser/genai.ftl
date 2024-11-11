@@ -90,6 +90,9 @@ genai-options-about-chatbot =
 
 ## Chatbot onboarding
 
+genai-onboarding-header = Përmblidhni, reflektoni ide të reja, etj, teksa shfletoni
+# "Switch anytime" refers to allowing the user to switch to a different chatbot.
+genai-onboarding-description = Zgjidhni një robot IA fjalosjesh te anështylla { -brand-short-name }. Do t’ju shfaqim hollësi rreth secilit robot fjalosjesh, kur përzgjidhni një. Ndërrojeni kur të doni. <a data-l10n-name="learn-more">Mësoni më tepër</a>
 genai-onboarding-primary = Vazhdo
 genai-onboarding-secondary = Mbylle
 genai-onboarding-claude-tooltip =
@@ -98,6 +101,7 @@ genai-onboarding-claude-learn = Mësoni më tepër rreth Claude-it
 genai-onboarding-chatgpt-tooltip =
     .title = ChatGPT
 genai-onboarding-chatgpt-learn = Mësoni më tepër rreth ChatGPT-së
+genai-onboarding-copilot-learn = Mësoni më tepër rreth Copilot-it
 genai-onboarding-gemini-tooltip =
     .title = Google Gemini
 genai-onboarding-gemini-learn = Mësoni më tepër rreth Gemini-t
@@ -120,11 +124,15 @@ genai-onboarding-claude-price = Mundësi falas dhe me pagesë; lypset llogari
 genai-onboarding-chatgpt-generate = Prodho tekst, figura dhe kod
 genai-onboarding-chatgpt-analyze = Analizo dokumente dhe figura
 genai-onboarding-chatgpt-price = Mundësi falas dhe me pagesë; për disa vende dhe gjëra lypset llogari
+genai-onboarding-copilot-generate = Prodho tekst, figura dhe kod
+genai-onboarding-copilot-analyze = Analizoni figura
+genai-onboarding-copilot-price = Mundësi falas dhe me pagesë; për disa punë lypset llogari
 genai-onboarding-gemini-generate = Prodho tekst, figura dhe kod
 genai-onboarding-gemini-analyze = Analizo figura (falas) dhe dokumente (me pagesë)
 genai-onboarding-gemini-price = Mundësi falas dhe me pagesë; lypset llogari
 genai-onboarding-huggingchat-generate = Prodho tekst dhe kod
 genai-onboarding-huggingchat-switch = Kaloni nga një grup modelesh të hapta në një tjetër
+genai-onboarding-huggingchat-price-2 = Falas, pas një numri kërkesash lypset llogari
 genai-onboarding-huggingchat-price = Falas, për disa gjëra lypset llogari
 genai-onboarding-lechat-generate = Prodho tekst dhe kod
 genai-onboarding-lechat-price = Falas; lypset llogari

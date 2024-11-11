@@ -59,3 +59,37 @@ split-dismiss-button-dont-show-option-label = Tute poručenje hižo njepokazać
 split-dismiss-button-show-fewer-option-label = Mjenje poručenjow pokazać
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Nastajenja rjadować
+
+## Sidebar Strings
+
+sidebar-button-callout-title = Titule rajtarkow w bóčnicy pokazać
+sidebar-button-callout-subtitle = Wužiwajće tłóčatko bóčnicy, zo byšće bóčnicu pokazał, zo byšće titule rajtarkow widźał.
+
+## Sidebar Callout Survey Strings
+
+sidebar-callout-survey-title = Pomhajće { -brand-short-name } polěpšować
+sidebar-callout-survey-satisfaction-question = Kak spokojny sće z bóčnicu w { -brand-short-name }?
+sidebar-callout-survey-privacy-notice-link = Zdźělenka priwatnosće
+sidebar-callout-survey-very-satisfied = Jara spokojny
+sidebar-callout-survey-satisfied = Spokojny
+sidebar-callout-survey-neutral = Neutralny
+sidebar-callout-survey-dissatisfied = Njespokojny
+sidebar-callout-survey-very-dissatisfied = Jara njespokojny
+sidebar-callout-survey-dont-use-it = To njewužiwam
+sidebar-callout-survey-productive-question =
+    Do kotreje měry zwoliće abo njezwoliće do tutoho twjerdźenja:<br/>
+    „Bóčnica { -brand-short-name } mi pomha bóle produktiwny być“?
+sidebar-callout-survey-strongly-agree = Jara přezjedny
+sidebar-callout-survey-agree = Přezjedny
+sidebar-callout-survey-disagree = Njepřezjedny
+sidebar-callout-survey-strongly-disagree = Jara njepřezjedny
+sidebar-callout-survey-features-question = Slědowace su potencielne funkcije bóčnicy. Kotre bychu wašu produktiwnosć w { -brand-short-name } najbóle polěpšowali?
+sidebar-callout-survey-split-view = Wobhladajće sej dwě websydle naraz, bok po boku jedne pódla druheho
+sidebar-callout-survey-saved-websites = Spěšny přistup ke wšěm wašim składowanym websydłam
+sidebar-callout-survey-none-of-above = Ničo z nich
+sidebar-callout-survey-submit = Wotpósłać
+sidebar-callout-survey-thank-you = Dźakujemy so wam za waš komentar!
+sidebar-genai-survey-satisfaction-question = Kak spokojny sće z přistupom k chatbotej KI w bóčnicy?
+sidebar-genai-survey-productive-question =
+    Do kotreje měry zwoliće abo njezwoliće do tutoho twjerdźenja:<br/>
+    „Chatbot KI w bóčnicy mi pomha bóle produktiwny być“?

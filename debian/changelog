@@ -1,3 +1,12 @@
+firefox (132.0.2-1) unstable; urgency=medium
+
+  * New upstream release.
+
+  * debian/control*: Build depend on libdbus-1-dev rather than
+    libdbus-glib-1-dev. Closes: #955890.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 13 Nov 2024 07:55:46 +0900
+
 firefox (132.0.1-1) unstable; urgency=medium
 
   * New upstream release.

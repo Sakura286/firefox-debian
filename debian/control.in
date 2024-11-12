@@ -28,7 +28,7 @@ Build-Depends: debhelper-compat (= 12),
 %if USE_SYSTEM_VPX
                libvpx-dev (>= 1.10.0),
 %endif
-               libdbus-glib-1-dev,
+               libdbus-1-dev,
 %if USE_SYSTEM_FFI
                libffi-dev,
 %endif

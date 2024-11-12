@@ -549,8 +549,6 @@ urlbar-page-action-button =
     .tooltiptext = Veprime faqeje
 urlbar-revert-button =
     .tooltiptext = Shfaqe adresën te Shtylla e Vendndodhjeve
-urlbar-show-page-actions-button =
-    .tooltiptext = Shfaqi krejt veprimet për faqen
 
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".
@@ -611,6 +609,38 @@ urlbar-result-action-calculator-result = = { $result }
 # Label prompting user to search with a particular search engine.
 #  $engine (String): the name of a search engine that searches a specific site
 urlbar-result-search-with = Kërko me { $engine }
+# Label for the urlbar result row, prompting the user to use a local keyword to enter search mode.
+#  $keywords (String): the restrict keyword to enter search mode.
+#  $localSearchMode (String): the local search mode (history, tabs, bookmarks,
+#  or actions) to search with.
+urlbar-result-search-with-local-search-mode = { $keywords } - Kërkoni me { $localSearchMode }
+# Label for the urlbar result row, prompting the user to use engine keywords to enter search mode.
+#  $keywords (String): the default keyword and user's set keyword if available
+#  $engine (String): the name of a search engine
+urlbar-result-search-with-engine-keywords = { $keywords } - Kërkoni me { $engine }
+urlbar-searchmode-dropmarker =
+    .tooltiptext = Zgjidhni një Motor Kërkimesh
+urlbar-searchmode-bookmarks =
+    .label = Faqerojtës
+urlbar-searchmode-tabs =
+    .label = Skeda
+urlbar-searchmode-history =
+    .label = Historik
+urlbar-searchmode-actions =
+    .label = Veprime
+urlbar-searchmode-exit-button =
+    .tooltiptext = Mbylle
+urlbar-searchmode-popup-description = Këtë herë kërko me:
+urlbar-searchmode-popup-search-settings = Parametra Kërkimi
+# Searchmode Switcher button
+# Variables:
+#   $engine (String): the current default search engine.
+urlbar-searchmode-button2 =
+    .label = { $engine }, zgjidhni një motor kërkimesh
+    .tooltiptext = { $engine }, zgjidhni një motor kërkimesh
+urlbar-searchmode-button-no-engine =
+    .label = S’u përzgjodh shkurtore, zgjidhni një shkurtore
+    .tooltiptext = S’u përzgjodh shkurtore, zgjidhni një shkurtore
 
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".
@@ -933,12 +963,18 @@ data-reporting-notification-button =
     .accesskey = Z
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = Shfletim privat
+# Tooltip for the indicator shown in the private browsing window titlebar.
+private-browsing-indicator-tooltip =
+    .tooltiptext = Shfletim privat
 # Tooltip for the indicator shown in the window titlebar when content analysis is active.
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
 content-analysis-indicator-tooltip =
     .tooltiptext = Parandalim humbjeje të dhënash (DLP) nga { $agentName }. Klikoni për më tepër hollësi.
 content-analysis-panel-title = Mbrojtje të dhënash
+# Variables:
+#   $agentName (String): The name of the DLP agent that is connected
+content-analysis-panel-text-styled = Enti juaj përdor <b>{ $agentName }</b> për mbrojtje kundër humbjesh të dhënash. <a data-l10n-name="info">Mësoni më tepër</a>
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
 content-analysis-panel-text = Enti juaj përdor { $agentName } për mbrojtje kundër humbjesh të dhënash. <a data-l10n-name="info">Mësoni më tepër</a>
@@ -1004,6 +1040,7 @@ firefox-relay-offer-legal-notice = Duke klikuar mbi “Përdor maskë email-i”
 popup-notification-addon-install-unsigned =
     .value = (E paverifikuar)
 popup-notification-xpinstall-prompt-learn-more = Mësoni më tepër rreth instalimit të shtesave në mënyrë të parrezik
+popup-notification-xpinstall-prompt-block-url = Shihni hollësitë
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
     .label = Xhiroje në Dritare Private

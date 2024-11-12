@@ -549,8 +549,6 @@ urlbar-page-action-button =
     .tooltiptext = Sidehandlingar
 urlbar-revert-button =
     .tooltiptext = Vis adressa i adresselinja
-urlbar-show-page-actions-button =
-    .tooltiptext = Vis alle sidehandlingar
 
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".
@@ -620,6 +618,8 @@ urlbar-result-search-with-local-search-mode = { $keywords } - Søk { $localSearc
 #  $keywords (String): the default keyword and user's set keyword if available
 #  $engine (String): the name of a search engine
 urlbar-result-search-with-engine-keywords = { $keywords } - Søk med { $engine }
+urlbar-searchmode-dropmarker =
+    .tooltiptext = Vel ein søkjemotor
 urlbar-searchmode-bookmarks =
     .label = Bokmerke
 urlbar-searchmode-tabs =
@@ -630,7 +630,17 @@ urlbar-searchmode-actions =
     .label = Handlingar
 urlbar-searchmode-exit-button =
     .tooltiptext = Lat att
+urlbar-searchmode-popup-description = Søk denne gong med:
 urlbar-searchmode-popup-search-settings = Søkjeinnstillingar
+# Searchmode Switcher button
+# Variables:
+#   $engine (String): the current default search engine.
+urlbar-searchmode-button2 =
+    .label = { $engine }, vel ein søkjemotor
+    .tooltiptext = { $engine }, vel ein søkjemotor
+urlbar-searchmode-button-no-engine =
+    .label = Ingen snarveg valt, vel ein snarveg
+    .tooltiptext = Ingen snarveg valt, vel ein snarveg
 
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".
@@ -953,12 +963,18 @@ data-reporting-notification-button =
     .accesskey = V
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = Privat nettlesing
+# Tooltip for the indicator shown in the private browsing window titlebar.
+private-browsing-indicator-tooltip =
+    .tooltiptext = Privat nettlesing
 # Tooltip for the indicator shown in the window titlebar when content analysis is active.
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
 content-analysis-indicator-tooltip =
     .tooltiptext = Førebygging av datatap (DLP) av { $agentName }. Klikk for meir info.
 content-analysis-panel-title = Datavern
+# Variables:
+#   $agentName (String): The name of the DLP agent that is connected
+content-analysis-panel-text-styled = Organisasjonen din brukar <b>{ $agentName }</b> for å beskytte seg mot datatap. <a data-l10n-name="info">Les meir</a>
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
 content-analysis-panel-text = Organisasjonen din brukar { $agentName } for å beskytte mot tap av data. <a data-l10n-name="info">Les meir</a>

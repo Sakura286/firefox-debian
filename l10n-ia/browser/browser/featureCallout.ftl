@@ -59,3 +59,34 @@ split-dismiss-button-dont-show-option-label = Non monstrar de novo iste recommen
 split-dismiss-button-show-fewer-option-label = Monstrar minus recommendationes
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Gerer parametros
+
+## Sidebar Strings
+
+sidebar-button-callout-title = Monstrar titulos de scheda in le barra lateral
+sidebar-button-callout-subtitle = Usa le button del barra lateral pro expander le barra lateral, assi que tu pote vider le titulos de scheda.
+
+## Sidebar Callout Survey Strings
+
+sidebar-callout-survey-title = Adjuta nos a meliorar { -brand-short-name }
+sidebar-callout-survey-satisfaction-question = Quanto es tu satisfacite del uso del barra lateral de { -brand-short-name }?
+sidebar-callout-survey-privacy-notice-link = Aviso de confidentialitate
+sidebar-callout-survey-very-satisfied = Absolutemente satisfacite
+sidebar-callout-survey-satisfied = Satisfacite
+sidebar-callout-survey-neutral = Neutral
+sidebar-callout-survey-dissatisfied = Non satisfacite
+sidebar-callout-survey-very-dissatisfied = Absolutemente non satisfacite
+sidebar-callout-survey-dont-use-it = Io non lo usa
+sidebar-callout-survey-productive-question = In que mesura concorda o dissenti tu de iste declaration:<br/> “Le barra lateral de { -brand-short-name } me adjuta a esser plus productive”?
+sidebar-callout-survey-strongly-agree = Fortemente de accordo
+sidebar-callout-survey-agree = De accordo
+sidebar-callout-survey-disagree = Io dissenti
+sidebar-callout-survey-strongly-disagree = Io dissenti fortemente
+sidebar-callout-survey-features-question = Le sequente es functiones potential de barra lateral. Qual meliorarea plus tu productivitate in { -brand-short-name }?
+sidebar-callout-survey-split-view = Vider contemporaneemente duo sitos web, in un presentation dividite in duo
+sidebar-callout-survey-keep-website-open = Mantener un sito web, como email o agenda, aperte in le barra lateral quando tu naviga
+sidebar-callout-survey-saved-websites = Accesso rapide a tote tu sitos web salvate
+sidebar-callout-survey-none-of-above = Nihil del previe unos
+sidebar-callout-survey-submit = Inviar
+sidebar-callout-survey-thank-you = Gratias pro tu commentario!
+sidebar-genai-survey-satisfaction-question = Quanto es tu satisfacite de haber accesso a un robot confabulator IA in le barra lateral?
+sidebar-genai-survey-productive-question = In que mesura concorda tu o dissenti de iste declaration:<br/> “Le robot confabulator IA in le barra lateral me adjuta a esser plus productive”?

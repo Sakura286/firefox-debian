@@ -300,3 +300,36 @@ root-certificate-succession-infobar-secondary-button =
 fxa-menu-message-close-button =
     .title = 關閉
     .aria-label = 關閉
+fxa-menu-message-sign-up-button = 註冊
+fxa-menu-message-sync-devices-primary-text = 同步您的所有裝置
+fxa-menu-message-sync-devices-secondary-text = 隨時隨地使用 { -brand-short-name }，均可立即獲得您的書籤與網站密碼等資訊。
+fxa-menu-message-sync-devices-collapsed-text = 同步您的所有裝置
+fxa-menu-message-backup-data-primary-text = 備份您的瀏覽器資料
+fxa-menu-message-backup-data-secondary-text = 自動在您的所有裝置上保護書籤、密碼與其他資訊。
+fxa-menu-message-backup-data-collapsed-text = 備份瀏覽器資料
+fxa-menu-message-backup-sync-primary-text = 保持資料安全與同步
+fxa-menu-message-backup-sync-secondary-text = 可透過同步功能，將您大部分的資料備份起來，這樣就可以隨時隨地在您其他裝置上的 { -brand-short-name } 使用。
+fxa-menu-message-backup-sync-collapsed-text = 同步並備份資料
+fxa-menu-message-mobile-primary-text = 傳送分頁到手機
+fxa-menu-message-mobile-secondary-text = 將分頁同步到行動裝置上後，就可以從中斷的地方立即繼續瀏覽。
+fxa-menu-message-mobile-collapsed-text = 與手機同步
+
+## Multi-CTA Fox Doodle Spotlight
+
+multi-cta-fox-doodle-title = 歡迎回來
+multi-cta-fox-doodle-set-default-checkbox = 將 { -brand-short-name } 設為預設瀏覽器
+multi-cta-fox-doodle-pin-startmenu-checkbox = 將 { -brand-short-name } 釘選到開始選單
+multi-cta-fox-doodle-pin-checkbox =
+    { PLATFORM() ->
+        [macos] 將 { -brand-short-name } 放置於 Dock
+       *[other] 將 { -brand-short-name } 釘選到工具列
+    }
+multi-cta-fox-doodle-start-browsing-primary-button-label = 開始上網
+multi-cta-fox-doodle-main-browser-primary-button-label = 將 { -brand-short-name } 設為我的主要瀏覽器
+multi-cta-fox-doodle-quick-reminder-subtitle = 小提醒：您可以把最愛的隱私保護瀏覽器釘選起來，點一下即可開啟。
+multi-cta-fox-doodle-privacy-focused-subtitle =
+    { PLATFORM() ->
+        [macos] 把您最愛的隱私保護瀏覽器保留起來，點一下即可開啟。將 { -brand-short-name } 設定為您的預設瀏覽器，並放置於 Dock。
+       *[other] 把您最愛的隱私保護瀏覽器保留起來，點一下即可開啟。將 { -brand-short-name } 設定為您的預設瀏覽器，並釘選至工具列。
+    }
+multi-cta-fox-doodle-msix-privacy-focused-subtitle = 把您最愛的隱私保護瀏覽器保留起來，點一下即可開啟。將 { -brand-short-name } 設定為您的預設瀏覽器，並釘選至工具列與開始選單。

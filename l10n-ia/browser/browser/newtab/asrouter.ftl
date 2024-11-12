@@ -303,3 +303,23 @@ root-certificate-succession-infobar-secondary-button =
 fxa-menu-message-close-button =
     .title = Clauder
     .aria-label = Clauder
+fxa-menu-message-sign-up-button = Inscriber se
+fxa-menu-message-sync-devices-primary-text = Synchronisa tote tu apparatos
+fxa-menu-message-sync-devices-secondary-text = Instantaneemente obtene tu info, como marcapaginas e contrasignos, ubique tu usa { -brand-short-name }.
+fxa-menu-message-sync-devices-collapsed-text = Synchronisa tote tu apparatos
+fxa-menu-message-backup-data-primary-text = Preserva le datos de tu navigator
+fxa-menu-message-backup-data-secondary-text = Automaticamente protege marcapaginas, contrasignos, e altere info sur tote tu apparatos.
+fxa-menu-message-backup-data-collapsed-text = Preserva le datos de tu navigator
+fxa-menu-message-backup-sync-primary-text = Mantene tu datos secur e synchronisate
+fxa-menu-message-backup-sync-secondary-text = Synchronisar preserva le majoritate de tu datos assi que tu pote acceder los ubique tu usa { -brand-short-name }.
+fxa-menu-message-backup-sync-collapsed-text = Synchronisa e preserva tu datos
+fxa-menu-message-mobile-primary-text = Invia schedas a tu telephono
+fxa-menu-message-mobile-secondary-text = Instantaneemente  reprende de ubi tu ha lassate quando tu synchronisa tu schedas con un apparato mobile.
+fxa-menu-message-mobile-collapsed-text = Synchronisa con tu telephono
+
+## Multi-CTA Fox Doodle Spotlight
+
+multi-cta-fox-doodle-title = Bentornate
+multi-cta-fox-doodle-set-default-checkbox = Facer de { -brand-short-name } mi predefinite
+multi-cta-fox-doodle-start-browsing-primary-button-label = Comenciar a navigar
+multi-cta-fox-doodle-main-browser-primary-button-label = Facer de { -brand-short-name } mi navigator principal

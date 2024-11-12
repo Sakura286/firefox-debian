@@ -4,14 +4,17 @@
 # NOTE: New strings should use the about-logins- prefix.
 
 about-logins-page-title = Пријаве
-
 about-logins-login-filter =
     .placeholder = Претражи пријаве
     .key = F
-
 create-new-login-button =
     .title = Направите нову пријаву
-
+about-logins-page-title-name = Лозинке
+about-logins-login-filter2 =
+    .placeholder = Претражи лозинке
+    .key = F
+create-login-button =
+    .title = Додај лозинку
 fxaccounts-sign-in-text = Приступите лозинкама на другим уређајима
 fxaccounts-sign-in-sync-button = Пријавите се ради синхронизације
 fxaccounts-avatar-button =
@@ -26,6 +29,8 @@ about-logins-menu-menuitem-import-from-another-browser = Увези из дру�
 about-logins-menu-menuitem-import-from-a-file = Увези из датотеке…
 about-logins-menu-menuitem-export-logins = Извези пријаве…
 about-logins-menu-menuitem-remove-all-logins = Уклони све пријаве…
+about-logins-menu-menuitem-export-logins2 = Извези лозинке…
+about-logins-menu-menuitem-remove-all-logins2 = Уклони све лозинке…
 menu-menuitem-preferences = Подешавања
 about-logins-menu-menuitem-help = Помоћ
 
@@ -50,6 +55,23 @@ login-list-filtered-count =
         [few] { $count } од { $total } пријаве
        *[other] { $count } од { $total } пријава
     }
+# Variables
+#   $count (number) - Number of logins
+login-list-count2 =
+    { $count ->
+        [one] { $count } лозинка
+        [few] { $count } лозинки
+       *[other] { $count } лозинки
+    }
+# Variables
+#   $count (number) - Number of filtered logins
+#   $total (number) - Total number of logins
+login-list-filtered-count2 =
+    { $total ->
+        [one] { $count } од { $total } лозинке
+        [few] { $count } од { $total } лозинке
+       *[other] { $count } од { $total } лозинки
+    }
 login-list-sort-label-text = Сортирај по:
 login-list-name-option = називу (A–Z)
 login-list-name-reverse-option = називу (Z–A)
@@ -59,6 +81,7 @@ about-logins-login-list-alerts-option = Упозорења
 login-list-last-changed-option = последњој измени
 login-list-last-used-option = последњем коришћењу
 login-list-intro-title = Нема пронађених пријава
+login-list-intro-title2 = Нема сачуваних лозинки
 login-list-intro-description =
     Овде ће се појавити лозинке које сачувате у { -brand-product-name.gender ->
         [masculine] { -brand-product-name(case: "loc") }
@@ -67,9 +90,11 @@ login-list-intro-description =
        *[other] програму { -brand-product-name }
     }.
 about-logins-login-list-empty-search-title = Пријаве нису пронађене
+about-logins-login-list-empty-search-title2 = Нема пронађених лозинки
 about-logins-login-list-empty-search-description = Нема резултата који одговарају критеријумима претраге.
 login-list-item-title-new-login = Нова пријава
 login-list-item-subtitle-new-login = Унесите податке за пријаву
+login-list-item-title-new-login2 = Додај лозинку
 login-list-item-subtitle-missing-username = (нема корисничког имена)
 about-logins-list-item-breach-icon =
     .title = Хаковани веб-сајт
@@ -94,6 +119,8 @@ login-intro-description =
        *[other] програму { -brand-product-name }
     } на другом уређају, ево како их можете преузети:
 login-intro-instructions-fxa = Региструјте се или се пријавите на { -fxaccount-brand-name(case: "acc") } на уређају на ком сте сачували лозинке.
+about-logins-login-intro-heading-message = Сачувај своје лозинке на безбедном месту
+login-intro-description2 = Све лозинке које сачуваш у { -brand-product-name } су шифроване. Ми пратимо цурења података и обавестићемо вас ако сте у њима. <a data-l10n-name="breach-alert-link">Сазнај више</a>
 login-intro-instructions-fxa-settings = Идите у Подешавања → Синхронизација → Укључи синхронизацију. Изаберите поље „Лозинке”.
 login-intro-instructions-fxa-passwords-help = Посетите <a data-l10n-name="passwords-help-link">подршку за лозинке</a> за додатну помоћ.
 about-logins-intro-browser-only-import = Ако су ваше пријаве сачуване у другом прегледачу, можете да их <a data-l10n-name="import-link">увезете у { -brand-product-name }</a>
@@ -102,10 +129,13 @@ about-logins-intro-import2 = Ако се ваше лозинке налазе в
 ## Login
 
 login-item-new-login-title = Направите нову пријаву
+# Header for adding a password
+about-logins-login-item-new-login-title = Додај лозинку
 login-item-edit-button = Уреди
 about-logins-login-item-remove-button = Уклони
 login-item-origin-label = Адреса веб-сајта
 login-item-tooltip-message = Проверите да ли сте тачно унели адресу веб-сајта на који се пријављујете.
+about-logins-origin-tooltip2 = Унесите целу адресу и уверите се да се тачно подудара са оном са којом се пријављујете.
 login-item-origin =
     .placeholder = https://www.example.com
 login-item-username-label = Корисничко име
@@ -146,19 +176,16 @@ about-logins-edit-login-os-auth-dialog-message-win = Из безбедносни
 # This message can be seen when attempting to edit a login in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-edit-login-os-auth-dialog-message-macosx = уреди сачувану пријаву
-
 # This message can be seen when attempting to reveal a password in about:logins on Windows.
 about-logins-reveal-password-os-auth-dialog-message-win = Из безбедносних разлога потребно је да унесете податке за пријаву на Windows да бисте видели лозинку.
 # This message can be seen when attempting to reveal a password in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-reveal-password-os-auth-dialog-message-macosx = прикажи сачувану лозинку
-
 # This message can be seen when attempting to copy a password in about:logins on Windows.
 about-logins-copy-password-os-auth-dialog-message-win = Из безбедносних разлога потребно је да унесете податке за пријаву на Windows да бисте копирали лозинку.
 # This message can be seen when attempting to copy a password in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-copy-password-os-auth-dialog-message-macosx = копирај сачувану лозинку
-
 # This message can be seen when attempting to export a password in about:logins on Windows.
 about-logins-export-password-os-auth-dialog-message-win = Из безбедносних разлога потребно је да унесете податке за пријаву на Windows да бисте извезли записе.
 # This message can be seen when attempting to export a password in about:logins
@@ -177,7 +204,6 @@ master-password-reload-button =
 confirmation-dialog-cancel-button = Откажи
 confirmation-dialog-dismiss-button =
     .title = Откажи
-
 about-logins-confirm-remove-dialog-title = Уклонити ову пријаву?
 confirm-delete-dialog-message = Ова радња се не може опозвати.
 about-logins-confirm-remove-dialog-confirm-button = Уклони
@@ -192,13 +218,11 @@ about-logins-confirm-remove-all-dialog-confirm-button-label =
         [few] Уклони све
        *[other] Уклони све
     }
-
 about-logins-confirm-remove-all-dialog-checkbox-label =
     { $count ->
         [1] Да, уклони ову пријаву
        *[other] Да, уклони ове пријаве
     }
-
 about-logins-confirm-remove-all-dialog-title =
     { $count ->
         [one] Уклонити { $count } пријаву?
@@ -222,7 +246,6 @@ about-logins-confirm-remove-all-dialog-message =
                *[other] програму { -brand-short-name }
             }
     }, као и упозорења о цурењу података која се појављују овде. Ова радња се не може опозвати.
-
 about-logins-confirm-remove-all-sync-dialog-title =
     { $count ->
         [one] Уклонити { $count } пријаву са свих уређаја?
@@ -266,10 +289,8 @@ about-logins-confirm-remove-all-sync-dialog-message =
 about-logins-confirm-export-dialog-title = Извезите податке за пријаву
 about-logins-confirm-export-dialog-message = Ваше лозинке ће бити сачуване као читљив текст (нпр. BadP@ssw0rd) тако да може погледати свако ко може да отвори извезену датотеку.
 about-logins-confirm-export-dialog-confirm-button = Извоз…
-
 about-logins-alert-import-title = Увоз је завршен
 about-logins-alert-import-message = Погледајте детаљан резиме увоза
-
 confirm-discard-changes-dialog-title = Одбацити несачуване промене?
 confirm-discard-changes-dialog-message = Изгубићете све несачуване промене.
 confirm-discard-changes-dialog-confirm-button = Одбаци
@@ -299,7 +320,6 @@ about-logins-vulnerable-alert-learn-more-link = Сазнајте више
 # Variables:
 #   $loginTitle (String) - The title of the website associated with the login.
 about-logins-error-message-duplicate-login-with-link = Унос { $loginTitle } са овим корисничким именом већ постоји. <a data-l10n-name="duplicate-link">Идите на постојећи унос?</a>
-
 # This is a generic error message.
 about-logins-error-message-default = Дошло је до грешке при чувању лозинке.
 
@@ -336,12 +356,10 @@ about-logins-import-dialog-items-added =
     { $count ->
        *[other] <span>Додато нових пријава:</span> <span data-l10n-name="count">{ $count }</span>
     }
-
 about-logins-import-dialog-items-modified =
     { $count ->
        *[other] <span>Ажурирано пријава:</span> <span data-l10n-name="count">{ $count }</span>
     }
-
 about-logins-import-dialog-items-no-change =
     { $count ->
        *[other] <span>Пронађено дупликата:</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(није увезено)</span>
@@ -353,7 +371,6 @@ about-logins-import-dialog-items-error =
        *[other] <span>Грешке:</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(није увезено)</span>
     }
 about-logins-import-dialog-done = Готово
-
 about-logins-import-dialog-error-title = Грешка при увозу
 about-logins-import-dialog-error-conflicting-values-title = Више конфликтних вредности за једну пријаву
 about-logins-import-dialog-error-conflicting-values-description = На пример: више корисничких имена, лозинки или URL адреса за једну пријаву.
@@ -367,7 +384,6 @@ about-logins-import-dialog-error-no-logins-imported = Ниједна прија�
 about-logins-import-dialog-error-learn-more = Сазнајте више
 about-logins-import-dialog-error-try-import-again = Покушај увоз поново…
 about-logins-import-dialog-error-cancel = Откажи
-
 about-logins-import-report-title = Сажетак увоза
 about-logins-import-report-description =
     Подаци за пријаву су увезени у { -brand-short-name.gender ->
@@ -376,7 +392,6 @@ about-logins-import-report-description =
         [neuter] { -brand-short-name(case: "acc") }
        *[other] програм { -brand-short-name }
     }.
-
 #
 # Variables:
 #  $number (number) - The number of the row

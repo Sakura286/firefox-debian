@@ -111,6 +111,7 @@ newtab-menu-save-to-pocket = Eñongatu { -pocket-brand-name }-pe
 newtab-menu-delete-pocket = Embogue { -pocket-brand-name }-pe
 newtab-menu-archive-pocket = Eñongatu { -pocket-brand-name }-pe
 newtab-menu-show-privacy-info = Ore pytyvõhára ha iñemigua
+newtab-menu-about-fakespot = { -fakespot-brand-name } rehegua
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -312,6 +313,8 @@ newtab-wallpaper-dark-panda = Pánda pytã okañýva ñañandýpe
 newtab-wallpaper-dark-sky = Táva jehecha ára pytũmby ndive
 newtab-wallpaper-dark-mountain = Yvyty jehecha
 newtab-wallpaper-dark-city = Táva jehecha pytãũva
+newtab-wallpaper-dark-fox-anniversary = Peteĩ aguara ka’aguy mboypýri
+newtab-wallpaper-light-fox-anniversary = Aguara ñu mbyte ikapi’ipéva ojehechahápe yvyty hatatĩnáva
 
 ## Solid Colors
 

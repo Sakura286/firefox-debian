@@ -111,6 +111,7 @@ newtab-menu-save-to-pocket = Зберегти в { -pocket-brand-name }
 newtab-menu-delete-pocket = Видалити з { -pocket-brand-name }
 newtab-menu-archive-pocket = Архівувати в { -pocket-brand-name }
 newtab-menu-show-privacy-info = Наші спонсори і ваша приватність
+newtab-menu-about-fakespot = Про { -fakespot-brand-name }
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -314,6 +315,8 @@ newtab-wallpaper-dark-panda = Червона панда, що ховається
 newtab-wallpaper-dark-sky = Міський пейзаж з нічним небом
 newtab-wallpaper-dark-mountain = Гірський краєвид
 newtab-wallpaper-dark-city = Фіолетовий міський пейзаж
+newtab-wallpaper-dark-fox-anniversary = Лисиця на тротуарі біля лісу
+newtab-wallpaper-light-fox-anniversary = Лисиця в трав'янистому полі з туманним гірським ландшафтом
 
 ## Solid Colors
 

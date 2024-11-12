@@ -88,7 +88,7 @@ neterror-unknown-socket-type-server-config = Kjo mund të vijë nga një formës
 neterror-not-cached-intro = Dokumenti i kërkuar nuk gjendet më te fshehtina e { -brand-short-name }-it.
 neterror-not-cached-sensitive = Si një masë parandaluese sigurie, { -brand-short-name }-i nuk rikërkon vetvetiu dokumente rezervat.
 neterror-not-cached-try-again = Që ta rikërkoni dokumentin prej sajtit, klikoni mbi Riprovoni.
-neterror-net-offline = Shtypni “Riprovoni” që të kalohet nën mënyrën në linjë dhe të ringarkohet faqja.
+neterror-net-offline = Shtypni “Riprovoni” që të kalohet nën mënyrën “Në linjë” dhe të ringarkohet faqja.
 neterror-proxy-resolve-failure-settings = Kontrolloni rregullimet për ndërmjetësin, për t'u siguruar që janë të sakta.
 neterror-proxy-resolve-failure-connection = Kontrolloni kompjuterin tuaj, për t'u siguruar që ka një lidhje rrjeti që punon.
 neterror-proxy-resolve-failure-firewall = Nëse kompjuteri apo rrjeti juaj mbrohet nga “firewall”, ose ndërmjetës, sigurohuni që { -brand-short-name }-it i lejohet hyrja në Web.
@@ -110,7 +110,7 @@ certerror-expired-cert-intro = { -brand-short-name }-i pikasi një problem dhe n
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 # $mitm (String) - The name of the software intercepting communications between you and the website (or “man in the middle”)
-certerror-mitm = <b>{ $hostname }</b> sipas shumicës së gjasave është sajt i parrezik, por s’u vendos dot një lidhje e sigurt. Ky problem shkaktohet nga <b>{ $mitm }</b>,që është ose software në kompjuterin tuaj, ose në rrjetin tuaj.
+certerror-mitm = <b>{ $hostname }</b> sipas shumicës së gjasave është sajt i parrezik, por s’u vendos dot një lidhje e sigurt. Ky problem shkaktohet nga <b>{ $mitm }</b>,që ose është program në kompjuterin tuaj, ose në rrjetin tuaj.
 neterror-corrupted-content-intro = Faqja që po rrekeni të shihni nuk mund të shfaqet, ngaqë u pikas një gabim në transmetimin e të dhënave.
 neterror-corrupted-content-contact-website = Ju lutemi, lidhuni me të zotët e sajtit që t’u njoftoni këtë problem.
 # Do not translate "SSL_ERROR_UNSUPPORTED_VERSION".
@@ -148,3 +148,4 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = Nëse nuk jeni i familjariz
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> përmban një rregull sigurie të quajtur HTTP Strict Transport Security (HSTS), që do të thotë se { -brand-short-name }-i mund të lidhet me të vetëm nën mënyrë të sigurt. S’shtoni dot një përjashtim për vizitimin e këtij sajti.
+cert-error-trust-certificate-transparency-what-can-you-do-about-it = Ka shumë mundësi asgjë, ngaqë gjasat janë se pati një problem me vetë sajtin.

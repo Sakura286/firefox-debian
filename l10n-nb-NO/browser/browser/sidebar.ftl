@@ -4,6 +4,10 @@
 
 menu-view-genai-chat =
     .label = AI-chatbot
+menu-view-review-checker =
+    .label = Vurderingskontrollør
+sidebar-options-menu-button =
+    .title = Åpne meny
 
 ## Labels for sidebar history panel
 
@@ -50,12 +54,14 @@ sidebar-horizontal-tabs =
     .label = Horisontale faner
 sidebar-customize-tabs-header =
     .label = Fane-innstillinger
-sidebar-customize-settings-header =
-    .label = Innstillinger for sidestolpe
-sidebar-visibility-always-show =
-    .label = Vis alltid
-sidebar-visibility-hide-sidebar =
-    .label = Skjul sidestolpe
+sidebar-customize-button-header =
+    .label = Sidestolpeknapp
+sidebar-customize-position-header =
+    .label = Sidestolpe-plassering
+sidebar-visibility-setting-always-show =
+    .label = Utvid og skjul sidestolpen
+sidebar-visibility-setting-hide-sidebar =
+    .label = Vis og skjul sidestolpen
 
 ## Labels for sidebar context menu items
 
@@ -95,6 +101,8 @@ sidebar-menu-bookmarks-label =
     .label = Bokmerker
 sidebar-menu-customize-label =
     .label = Tilpass sidestolpe
+sidebar-menu-review-checker-label =
+    .label = Vurderingskontrollør
 
 ## Headings for sidebar menu panels.
 
@@ -104,6 +112,14 @@ sidebar-menu-history-header =
     .heading = Historikk
 sidebar-menu-syncedtabs-header =
     .heading = Faner fra andre enheter
+sidebar-panel-header-close-button =
+    .tooltiptext = Lukk
+
+## Titles for sidebar menu panels.
+
+sidebar-customize-title = Tilpass sidestolpe
+sidebar-history-title = Historikk
+sidebar-syncedtabs-title = Faner fra andre enheter
 
 ## Context for closing synced tabs when hovering over the items
 
@@ -113,3 +129,18 @@ sidebar-menu-syncedtabs-header =
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = Lukk fanen på { $deviceName }
+
+## Tooltips for the sidebar toolbar widget.
+
+sidebar-widget-expand-sidebar =
+    .tooltiptext = Utvid sidestolpen
+    .label = Sidestolper
+sidebar-widget-collapse-sidebar =
+    .tooltiptext = Skjul sidestolpen
+    .label = Sidestolper
+sidebar-widget-show-sidebar =
+    .tooltiptext = Vis sidestolpe
+    .label = Sidestolper
+sidebar-widget-hide-sidebar =
+    .tooltiptext = Skjul sidestolpe
+    .label = Sidestolper

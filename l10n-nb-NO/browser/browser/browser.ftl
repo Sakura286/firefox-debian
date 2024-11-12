@@ -549,8 +549,6 @@ urlbar-page-action-button =
     .tooltiptext = Sidehandlinger
 urlbar-revert-button =
     .tooltiptext = Vis adressen i adresselinjen
-urlbar-show-page-actions-button =
-    .tooltiptext = Vis alle sidehandlinger
 
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".
@@ -611,6 +609,38 @@ urlbar-result-action-calculator-result = = { $result }
 # Label prompting user to search with a particular search engine.
 #  $engine (String): the name of a search engine that searches a specific site
 urlbar-result-search-with = Søk med { $engine }
+# Label for the urlbar result row, prompting the user to use a local keyword to enter search mode.
+#  $keywords (String): the restrict keyword to enter search mode.
+#  $localSearchMode (String): the local search mode (history, tabs, bookmarks,
+#  or actions) to search with.
+urlbar-result-search-with-local-search-mode = { $keywords } - Søk i { $localSearchMode }
+# Label for the urlbar result row, prompting the user to use engine keywords to enter search mode.
+#  $keywords (String): the default keyword and user's set keyword if available
+#  $engine (String): the name of a search engine
+urlbar-result-search-with-engine-keywords = { $keywords } - Søk med { $engine }
+urlbar-searchmode-dropmarker =
+    .tooltiptext = Velg en søkemotor
+urlbar-searchmode-bookmarks =
+    .label = Bokmerker
+urlbar-searchmode-tabs =
+    .label = Faner
+urlbar-searchmode-history =
+    .label = Historikk
+urlbar-searchmode-actions =
+    .label = Handlinger
+urlbar-searchmode-exit-button =
+    .tooltiptext = Lukk
+urlbar-searchmode-popup-description = Søk denne gang med:
+urlbar-searchmode-popup-search-settings = Søkeinnstillinger
+# Searchmode Switcher button
+# Variables:
+#   $engine (String): the current default search engine.
+urlbar-searchmode-button2 =
+    .label = { $engine }, velg en søkemotor
+    .tooltiptext = { $engine }, velg en søkemotor
+urlbar-searchmode-button-no-engine =
+    .label = Ingen snarvei valgt, velg en snarvei
+    .tooltiptext = Ingen snarvei valgt, velg en snarvei
 
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".
@@ -933,12 +963,18 @@ data-reporting-notification-button =
     .accesskey = V
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = Privat nettlesing
+# Tooltip for the indicator shown in the private browsing window titlebar.
+private-browsing-indicator-tooltip =
+    .tooltiptext = Privat nettlesing
 # Tooltip for the indicator shown in the window titlebar when content analysis is active.
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
 content-analysis-indicator-tooltip =
     .tooltiptext = Forebygging av datatap (DLP) av { $agentName }. Klikk for mer info.
 content-analysis-panel-title = Databeskyttelse
+# Variables:
+#   $agentName (String): The name of the DLP agent that is connected
+content-analysis-panel-text-styled = Organisasjonen din bruker <b>{ $agentName }</b> for å beskytte mot tap av data. <a data-l10n-name="info">Les mer</a>
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
 content-analysis-panel-text = Organisasjonen din bruker { $agentName } for å beskytte mot tap av data. <a data-l10n-name="info">Les mer</a>
@@ -1006,6 +1042,7 @@ firefox-relay-offer-legal-notice = Ved å klikke «Bruk e-postalias» godtar du 
 popup-notification-addon-install-unsigned =
     .value = (Ubekreftet)
 popup-notification-xpinstall-prompt-learn-more = Les mer om sikker installering av utvidelser
+popup-notification-xpinstall-prompt-block-url = Se detaljer
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
     .label = Kjør i private vindu

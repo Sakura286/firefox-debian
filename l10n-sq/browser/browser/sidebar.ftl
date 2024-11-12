@@ -4,6 +4,10 @@
 
 menu-view-genai-chat =
     .label = Robot IA Fjalosjesh
+menu-view-review-checker =
+    .label = Kontrollor Shqyrtimesh
+sidebar-options-menu-button =
+    .title = Hape menunë
 
 ## Labels for sidebar history panel
 
@@ -58,12 +62,6 @@ sidebar-visibility-setting-always-show =
     .label = Zgjeroni dhe tkurrni anështyllën
 sidebar-visibility-setting-hide-sidebar =
     .label = Shfaqni dhe fshihni anështyllën
-sidebar-customize-settings-header =
-    .label = Rregullime anështylle
-sidebar-visibility-always-show =
-    .label = Shfaqe përherë
-sidebar-visibility-hide-sidebar =
-    .label = Fshihe anështyllën
 
 ## Labels for sidebar context menu items
 
@@ -132,16 +130,8 @@ sidebar-syncedtabs-title = Skeda prej pajisjesh të tjera
 synced-tabs-context-close-tab-title =
     .title = Mbylle skedën te { $deviceName }
 
-## Tooltips for the sidebar toolbar button.
+## Tooltips for the sidebar toolbar widget.
 
-sidebar-toolbar-expand-sidebar =
-    .tooltiptext = Zgjeroje anështyllën
-sidebar-toolbar-collapse-sidebar =
-    .tooltiptext = Tkurre anështyllën
-sidebar-toolbar-show-sidebar =
-    .tooltiptext = Shfaqe anështyllën
-sidebar-toolbar-hide-sidebar =
-    .tooltiptext = Fshihe anështyllën
 sidebar-widget-expand-sidebar =
     .tooltiptext = Zgjeroje anështyllën
     .label = Anështylla

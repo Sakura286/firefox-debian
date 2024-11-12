@@ -59,3 +59,34 @@ split-dismiss-button-dont-show-option-label = 不要再顯示此建議
 split-dismiss-button-show-fewer-option-label = 減少顯示建議
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = 管理設定
+
+## Sidebar Strings
+
+sidebar-button-callout-title = 在側邊欄顯示分頁標題
+sidebar-button-callout-subtitle = 使用側邊欄按鈕展開側邊欄，就可以看到分頁標題。
+
+## Sidebar Callout Survey Strings
+
+sidebar-callout-survey-title = 協助改進 { -brand-short-name }
+sidebar-callout-survey-satisfaction-question = 您對 { -brand-short-name } 當中的側邊欄功能使用體驗有多滿意？
+sidebar-callout-survey-privacy-notice-link = 隱私權保護政策
+sidebar-callout-survey-very-satisfied = 非常滿意
+sidebar-callout-survey-satisfied = 滿意
+sidebar-callout-survey-neutral = 普通
+sidebar-callout-survey-dissatisfied = 不滿意
+sidebar-callout-survey-very-dissatisfied = 非常不滿意
+sidebar-callout-survey-dont-use-it = 我沒有使用
+sidebar-callout-survey-productive-question = 您對下面的描述有多同意：<br/>「{ -brand-short-name } 的側邊欄讓我更有生產力」
+sidebar-callout-survey-strongly-agree = 非常同意
+sidebar-callout-survey-agree = 同意
+sidebar-callout-survey-disagree = 不同意
+sidebar-callout-survey-strongly-disagree = 非常不同意
+sidebar-callout-survey-features-question = 以下是側邊欄當中未來會有的功能。在 { -brand-short-name } 裡加入哪一項最能提高您的生產力？
+sidebar-callout-survey-split-view = 使用並排畫面一次瀏覽兩個網站
+sidebar-callout-survey-keep-website-open = 一邊上網，同時在側邊欄開啟信箱或行事曆等其他網站
+sidebar-callout-survey-saved-websites = 快速開啟任何曾經儲存過的網站
+sidebar-callout-survey-none-of-above = 以上皆非
+sidebar-callout-survey-submit = 送出
+sidebar-callout-survey-thank-you = 感謝您的意見回饋！
+sidebar-genai-survey-satisfaction-question = 您對在側邊欄中能夠直接使用 AI 聊天機器人的功能，有多滿意？
+sidebar-genai-survey-productive-question = 您對下面的描述有多同意：<br/>「側邊欄中的 AI 聊天機器人讓我更有生產力」

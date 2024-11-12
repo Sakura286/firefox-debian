@@ -549,8 +549,6 @@ urlbar-page-action-button =
     .tooltiptext = Azioni per la pagina
 urlbar-revert-button =
   .tooltiptext = Mostra l’indirizzo nella barra degli indirizzi
-urlbar-show-page-actions-button =
-  .tooltiptext = Mostra tutte le azioni per la pagina
 
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".
@@ -611,9 +609,12 @@ urlbar-result-action-calculator-result = = { $result }
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
-urlbar-searchmode-button =
+urlbar-searchmode-button2 =
     .label = { $engine }, scegli un motore di ricerca
     .tooltiptext = { $engine }, scegli un motore di ricerca
+urlbar-searchmode-button-no-engine =
+    .label = Nessuna scorciatoia selezionata, scegline una
+    .tooltiptext = Nessuna scorciatoia selezionata, scegline una
 urlbar-searchmode-dropmarker =
     .tooltiptext = Scegli un motore di ricerca
 urlbar-searchmode-bookmarks =
@@ -969,6 +970,10 @@ data-reporting-notification-button =
     .accesskey = S
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = Navigazione anonima
+
+# Tooltip for the indicator shown in the private browsing window titlebar.
+private-browsing-indicator-tooltip =
+    .tooltiptext = Navigazione anonima
 
 # Tooltip for the indicator shown in the window titlebar when content analysis is active.
 # Variables:

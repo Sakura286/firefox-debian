@@ -246,6 +246,9 @@ device-migration-fxa-spotlight-older-device-primary-button = Hesap oluştur
 device-migration-fxa-spotlight-getting-new-device-header-2 = Yeni bir cihaza geçmeyi düşünüyor musunuz?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Yeni bir cihaza geçerken yer imlerinizi, geçmişinizi ve parolalarınızı yanınızda götürmek isterseniz birkaç basit adımda işe başlayabilirsiniz.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Verilerimi nasıl yedekleyebilirim?
+device-migration-fxa-spotlight-sync-header = Hiçbir şeyi kaçırmadan gezin
+device-migration-fxa-spotlight-sync-body = Yer imleriniz ve parolalarınız gibi tüm önemli bilgilerinizi şifreleyerek eşitleyin. { -brand-product-name } kullandığınız her yerde tüm bilgilerinize ulaşabilirsiniz.
+device-migration-fxa-spotlight-sync-primary-button = Başlayın
 
 ## Set as Default PDF Reader Infobar
 
@@ -294,3 +297,20 @@ root-certificate-succession-infobar-primary-button =
 root-certificate-succession-infobar-secondary-button =
     .label = Daha sonra
     .accesskey = D
+
+## FxA Menu Message variants
+
+fxa-menu-message-close-button =
+    .title = Kapat
+    .aria-label = Kapat
+fxa-menu-message-sign-up-button = Kaydol
+fxa-menu-message-sync-devices-primary-text = Tüm cihazlarınızı eşitleyin
+fxa-menu-message-sync-devices-collapsed-text = Tüm cihazlarınızı eşitleyin
+fxa-menu-message-backup-data-primary-text = Tarayıcı verilerinizi yedekleyin
+fxa-menu-message-backup-data-secondary-text = Tüm cihazlarınızdaki yer imlerinizi, parolalarınızı ve diğer bilgileri otomatik olarak koruyun.
+fxa-menu-message-backup-data-collapsed-text = Tarayıcı verilerinizi yedekleyin
+fxa-menu-message-backup-sync-primary-text = Verilerinizi güvende ve eşitlenmiş tutun
+fxa-menu-message-backup-sync-collapsed-text = Verileri eşitleyip yedekleyin
+fxa-menu-message-mobile-primary-text = Sekmeleri telefonunuza gönderin
+fxa-menu-message-mobile-secondary-text = Sekmelerinizi mobil cihazınızla eşitleyerek kaldığınız yerden devam edin.
+fxa-menu-message-mobile-collapsed-text = Telefonunuzla eşitleyin

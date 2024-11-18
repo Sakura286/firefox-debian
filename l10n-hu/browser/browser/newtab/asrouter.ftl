@@ -246,6 +246,9 @@ device-migration-fxa-spotlight-older-device-primary-button = Fiók létrehozása
 device-migration-fxa-spotlight-getting-new-device-header-2 = Új eszköz a jövőben?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Kövessen néhány egyszerű lépést, hogy magával vigye a könyvjelzőit, előzményeit és jelszavait, amikor új eszközt kezd használni.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Hogyan kell biztonsági mentést készíteni az adatokról
+device-migration-fxa-spotlight-sync-header = Böngésszen zökkenőmentesen
+device-migration-fxa-spotlight-sync-body = Szinkronizálja az összes fontos adatát titkosítással – például a könyvjelzőket és a jelszavakat. Bárhol elér mindent, ahol a { -brand-product-name(case: "accusative") } használja.
+device-migration-fxa-spotlight-sync-primary-button = Kezdő lépések
 
 ## Set as Default PDF Reader Infobar
 
@@ -294,3 +297,22 @@ root-certificate-succession-infobar-primary-button =
 root-certificate-succession-infobar-secondary-button =
     .label = Később
     .accesskey = K
+
+## FxA Menu Message variants
+
+fxa-menu-message-close-button =
+    .title = Bezárás
+    .aria-label = Bezárás
+fxa-menu-message-sign-up-button = Regisztráció
+fxa-menu-message-sync-devices-primary-text = Szinkronizálja az összes eszközét
+fxa-menu-message-sync-devices-secondary-text = Azonnal kapja meg az adatait – mint a könyvjelzők és a jelszavak – mindenhol, ahol a { -brand-short-name(case: "accusative") } használja.
+fxa-menu-message-sync-devices-collapsed-text = Szinkronizálja az összes eszközét
+fxa-menu-message-backup-data-primary-text = Készítsen biztonsági mentést a böngészési adatairól
+fxa-menu-message-backup-data-secondary-text = Automatikusan védje meg a könyvjelzőket, jelszavakat és egyéb információkat az összes eszközén.
+fxa-menu-message-backup-data-collapsed-text = Biztonsági mentés készítése a böngészési adatokról
+fxa-menu-message-backup-sync-primary-text = Tartsa adatait biztonságban és szinkronizálva
+fxa-menu-message-backup-sync-secondary-text = A Sync biztonsági mentést készít az adatai nagy részéről, így bárhol elérheti őket, ahol { -brand-short-name(case: "accusative") } használ.
+fxa-menu-message-backup-sync-collapsed-text = Adatok szinkronizálása és biztonsági mentése
+fxa-menu-message-mobile-primary-text = Lapokat küld a telefonjára
+fxa-menu-message-mobile-secondary-text = Folytassa ott, ahol abbahagyta, ha szinkronizálja a lapjait egy mobileszközzel.
+fxa-menu-message-mobile-collapsed-text = Szinkronizáljon a telefonjával

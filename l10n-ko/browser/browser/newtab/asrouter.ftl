@@ -243,6 +243,9 @@ device-migration-fxa-spotlight-older-device-primary-button = 계정 만들기
 device-migration-fxa-spotlight-getting-new-device-header-2 = 미래의 새 기기?
 device-migration-fxa-spotlight-getting-new-device-body-2 = 새 기기를 시작할 때 몇 가지 간단한 단계를 따르면 북마크, 기록, 비밀번호를 가져올 수 있습니다.
 device-migration-fxa-spotlight-getting-new-device-primary-button = 내 데이터를 백업하는 방법
+device-migration-fxa-spotlight-sync-header = 빠짐없이 탐색하기
+device-migration-fxa-spotlight-sync-body = 북마크 및 비밀번호와 같은 모든 중요한 정보를 암호화하여 동기화하세요. { -brand-product-name }를 사용하는 곳이면 어디에서나 모든 것을 가져올 수 있습니다.
+device-migration-fxa-spotlight-sync-primary-button = 시작하기
 
 ## Set as Default PDF Reader Infobar
 
@@ -297,3 +300,16 @@ root-certificate-succession-infobar-secondary-button =
 fxa-menu-message-close-button =
     .title = 닫기
     .aria-label = 닫기
+fxa-menu-message-sign-up-button = 가입
+fxa-menu-message-sync-devices-primary-text = 모든 기기 동기화
+fxa-menu-message-sync-devices-secondary-text = { -brand-short-name }를 사용하는 모든 곳에서 북마크나 비밀번호와 같은 정보를 즉시 얻으세요.
+fxa-menu-message-sync-devices-collapsed-text = 모든 기기 동기화
+fxa-menu-message-backup-data-primary-text = 브라우저 데이터 백업
+fxa-menu-message-backup-data-secondary-text = 모든 기기의 북마크, 비밀번호 및 기타 정보를 자동으로 보호합니다.
+fxa-menu-message-backup-data-collapsed-text = 브라우저 데이터 백업
+fxa-menu-message-backup-sync-primary-text = 데이터를 안전하게 동기화된 상태로 유지하세요
+fxa-menu-message-backup-sync-secondary-text = Sync는 대부분의 데이터를 백업하므로 { -brand-short-name }를 사용하는 모든 곳에서 접근할 수 있습니다.
+fxa-menu-message-backup-sync-collapsed-text = 데이터 동기화 및 백업
+fxa-menu-message-mobile-primary-text = 탭을 휴대폰에 보내기
+fxa-menu-message-mobile-secondary-text = 모바일 기기와 탭을 동기화할 때 중단한 부분부터 즉시 다시 시작할 수 있습니다.
+fxa-menu-message-mobile-collapsed-text = 휴대폰과 동기화

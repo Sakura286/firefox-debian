@@ -245,6 +245,9 @@ device-migration-fxa-spotlight-older-device-primary-button = ਖਾਤਾ ਬਣ
 device-migration-fxa-spotlight-getting-new-device-header-2 = ਤੁਹਾਡੇ ਭਵਿੱਖ ਲਈ ਨਵਾਂ ਡਿਵਾਈਸ?
 device-migration-fxa-spotlight-getting-new-device-body-2 = ਜਦੋਂ ਤੁਸੀਂ ਨਵੇਂ ਡਿਵਾਈਸ ਨੂੰ ਵਰਤਣਾ ਸ਼ੁਰੂ ਕਰਦੇ ਹੋ ਤਾਂ ਆਪਣੇ ਬੁੱਕਮਾਰਕ, ਅਤੀਤ ਅਤੇ ਪਾਸਵਰਡ ਲਿਆਉਣ ਲਈ ਅੱਗੇ ਦਿੱਤੇ ਕੁਝ ਪੜਾਅ ਪੂਰੇ ਕਰੋ।
 device-migration-fxa-spotlight-getting-new-device-primary-button = ਆਪਣੇ ਡਾਟੇ ਦਾ ਬੈਕਅੱਪ ਕਿਵੇਂ ਲਈਏ
+device-migration-fxa-spotlight-sync-header = ਬਿਨਾਂ ਪਲ਼ ਖੁੰਝਾਏ ਬਰਾਊਜ਼ ਕਰੋ
+device-migration-fxa-spotlight-sync-body = ਆਪਣੀ ਸਾਰੀ ਜ਼ਰੂਰੀ ਜਾਣਕਾਰੀ — ਜਿਵੇਂ ਬੁੱਕਮਾਰਕ ਤੇ ਪਾਸਵਰਡ, ਨੂੰ ਇੰਕ੍ਰਿਪਸ਼ਨ ਨਾਲ ਸਿੰਕ ਕਰੋ। ਤੁਸੀਂ ਹਰ ਚੀਜ਼ ਨੂੰ ਕਿਤੇ ਵੀ ਲੈ ਸਕਦੇ ਹੋ, ਜਿੱਥੇ ਵੀ ਤੁਸੀਂ { -brand-product-name } ਵਰਤਦੇ ਹੋ।
+device-migration-fxa-spotlight-sync-primary-button = ਸ਼ੁਰੂ ਕਰੀਏ
 
 ## Set as Default PDF Reader Infobar
 
@@ -293,3 +296,22 @@ root-certificate-succession-infobar-primary-button =
 root-certificate-succession-infobar-secondary-button =
     .label = ਬਾਅਦ 'ਚ
     .accesskey = L
+
+## FxA Menu Message variants
+
+fxa-menu-message-close-button =
+    .title = ਬੰਦ ਕਰੋ
+    .aria-label = ਬੰਦ ਕਰੋ
+fxa-menu-message-sign-up-button = ਸਾਈਨ ਅੱਪ ਕਰੋ
+fxa-menu-message-sync-devices-primary-text = ਆਪਣੇ ਸਾਰੇ ਡਿਵਾਈਸਾਂ ਨੂੰ ਸਿੰਕ ਕਰੋ
+fxa-menu-message-sync-devices-secondary-text = ਜਿੱਥੇ ਵੀ ਤੁਸੀਂ { -brand-short-name } ਨੂੰ ਵਰਤਦੇ ਹੋ, ਉੱਥੇ — ਬੁੱਕਮਾਰਕਾਂ ਤੇ ਪਾਸਵਰਡਾਂ ਆਦਿ — ਵਰਗੀ ਆਪਣੀ ਜਾਣਕਾਰੀ ਫ਼ੌਰਨ ਲਵੋ।
+fxa-menu-message-sync-devices-collapsed-text = ਆਪਣੇ ਸਾਰੇ ਡਿਵਾਈਸਾਂ ਨੂੰ ਸਿੰਕ ਕਰੋ
+fxa-menu-message-backup-data-primary-text = ਆਪਣੇ ਬਰਾਊਜ਼ਰ ਡਾਟੇ ਦਾ ਬੈਕਅੱਪ ਲਵੋ
+fxa-menu-message-backup-data-secondary-text = ਆਪਣੇ ਸਾਰੇ ਡਿਵਾਈਸਾਂ ਉੱਤੇ ਬੁੱਕਮਾਰਕਾਂ, ਪਾਸਵਰਡਾਂ ਅਤੇ ਹੋਰ ਜਾਣਕਾਰੀ ਨੂੰ ਆਪਣੇ-ਆਪ ਸੁਰੱਖਿਅਤ ਕਰੋ।
+fxa-menu-message-backup-data-collapsed-text = ਬਰਾਊਜ਼ਰ ਡਾਟੇ ਦਾ ਬੈਕ ਅੱਪ ਲਵੋ
+fxa-menu-message-backup-sync-primary-text = ਆਪਣੇ ਡਾਟੇ ਨੂੰ ਸੁਰੱਖਿਅਤ ਅਤੇ ਸਿੰਕ ਕੀਤਾ ਰੱਖੋ
+fxa-menu-message-backup-sync-secondary-text = ਆਪਣੇ ਬਹੁਤੇ ਡਾਟੇ ਦੇ ਬੈਕਅੱਪ ਨੂੰ ਸਿੰਕ ਕਰੋ ਤਾਂ ਕਿ ਤੁਸੀਂ ਇਸ ਨੂੰ { -brand-short-name } ਰਾਹੀਂ ਕਿਤੇ ਵੀ ਵਰਤ ਸਕੋ।
+fxa-menu-message-backup-sync-collapsed-text = ਡਾਟੇ ਨੂੰ ਸਿੰਕ ਅਤੇ ਬੈਕਅੱਪ ਕਰੋ
+fxa-menu-message-mobile-primary-text = ਟੈਬਾਂ ਨੂੰ ਆਪਣੇ ਫ਼ੋਨ ਉੱਤੇ ਭੇਜੋ
+fxa-menu-message-mobile-secondary-text = ਆਪਣੀਆਂ ਟੈਬਾਂ ਨੂੰ ਮੋਬਾਈਲ ਡਿਵਾਈਸ ਨਾਲ ਸਿੰਕ ਕਰਨ ਨਾਲ ਤੁਸੀਂ ਜਿੱਥੇ ਛੱਡਦੇ ਹੋ, ਓਥੋਂ ਹੀ ਵਾਪਸ ਸ਼ੁਰੂ ਕਰ ਸਕਦੇ ਹੋ।
+fxa-menu-message-mobile-collapsed-text = ਆਪਣੇ ਫ਼ੋਨ ਨਾਲ ਸਿੰਕ ਕਰੋ

@@ -68,7 +68,7 @@ callout-pdfjs-draw-button = Rozumím
 
 fx-view-discoverability-title = Nechtěli jste panel zavřít?
 fx-view-discoverability-subtitle = Zde ho rychle najdete a znovu otevřete. Uchováváme pro vás historii naposledy zavřených panelů.
-fx-view-discoverability-primary-button-label = Otevřít { -firefoxview-brand-name }
+fx-view-discoverability-primary-button-label = Otevřít { -firefoxview-brand-name(case: "acc") }
 fx-view-discoverability-secondary-button-label = Zavřít
 
 ## Split Dismiss Button Labels
@@ -79,3 +79,7 @@ split-dismiss-button-dont-show-option-label = Toto doporučení už nezobrazovat
 split-dismiss-button-show-fewer-option-label = Zobrazovat méně doporučení
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Spravovat nastavení
+
+## Sidebar Strings
+
+sidebar-button-callout-title = Zobrazovat názvy panelů v postranní liště

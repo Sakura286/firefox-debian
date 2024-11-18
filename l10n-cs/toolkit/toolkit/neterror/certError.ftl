@@ -22,6 +22,9 @@ cert-error-trust-signature-algorithm-disabled = Certifikát je nedůvěryhodný,
 cert-error-trust-expired-issuer = Certifikát není důvěryhodný, protože doba platnosti certifikátu vydavatele už vypršela.
 cert-error-trust-self-signed = Certifikát není důvěryhodný, protože je podepsán sám sebou.
 cert-error-trust-symantec = S ohledem na provinění společností GeoTrust, RapidSSL, Symantec, Thawte a VeriSign proti bezpečnostním postupům nejsou certifikáty vydané těmito společnostmi nadále považovány za bezpečné.
+# Variables:
+#   $hostname (string) - Hostname of the website with cert error.
+cert-error-trust-certificate-transparency = { -brand-short-name } nedůvěřuje serveru { $hostname }, protože nemohl prokázat, že splňuje požadavky na transparentnost veřejného certifikátu.
 cert-error-untrusted-default = Certifikát nepochází z důvěryhodného zdroje.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -76,6 +79,9 @@ csp-xfo-blocked-long-desc =
         [with-cases] Pro vaši ochranu web { $hostname } nepovolí { -brand-short-name(case: "dat") } stránku zobrazit jako vloženou součást jiné stránky. Chcete-li ji zobrazit, otevřete ji v novém okně.
        *[no-cases] Pro vaši ochranu web { $hostname } nepovolí aplikaci { -brand-short-name } stránku zobrazit jako vloženou součást jiné stránky. Chcete-li ji zobrazit, otevřete ji v novém okně.
     }
+# Variables:
+#   $error (string) - NSS error code string that specifies type of cert error. e.g. unknown issuer, invalid cert, etc.
+fp-cert-error-code = Kód chyby: { $error }
 
 ## Messages used for certificate error titles
 
@@ -121,3 +127,12 @@ certerror-mitm-title =
         [with-cases] Software brání { -brand-short-name(case: "dat") } v navázání zabezpečeného spojení s tímto webem
        *[no-cases] Software brání aplikaci { -brand-short-name } v navázání zabezpečeného spojení s tímto webem
     }
+
+## Felt Privacy V1 Strings
+
+fp-certerror-page-title = Upozornění: bezpečnostní riziko
+fp-certerror-body-title = Buďte opatrní. Něco není v pořádku.
+
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+

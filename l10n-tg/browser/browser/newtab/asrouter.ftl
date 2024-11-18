@@ -245,6 +245,7 @@ device-migration-fxa-spotlight-older-device-primary-button = Эҷод карда
 device-migration-fxa-spotlight-getting-new-device-header-2 = Шумо мехоҳед, ки дар оянда аз дастгоҳи дигари нав истифода баред?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Ҳангоми оғози кор бо дастгоҳи нав шумо метавонед бо иҷро кардани якчанд қадами одӣ ҳамаи хатбаракҳо, таърих ва ниҳонвожаҳои худро ба браузери нав бурда расонед.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Тарзи таҳия кардани нусхаи эҳтиётии маълумоти ман
+device-migration-fxa-spotlight-sync-primary-button = Оғози кор
 
 ## Set as Default PDF Reader Infobar
 
@@ -297,3 +298,11 @@ root-certificate-succession-infobar-secondary-button =
 fxa-menu-message-close-button =
     .title = Пӯшидан
     .aria-label = Пӯшидан
+fxa-menu-message-sign-up-button = Бақайдгирӣ
+fxa-menu-message-sync-devices-primary-text = Ҳамаи дастгоҳҳои худро ҳамоҳанг созед
+fxa-menu-message-sync-devices-collapsed-text = Ҳамаи дастгоҳҳои худро ҳамоҳанг созед
+fxa-menu-message-backup-data-primary-text = Сохтани нусхаи эҳтиётии маълумоти браузери шумо
+fxa-menu-message-backup-data-collapsed-text = Сохтани нусхаи эҳтиётии маълумоти браузер
+fxa-menu-message-backup-sync-collapsed-text = Ҳамоҳангсозӣ ва сохтани нусхаи эҳтиётии маълумот
+fxa-menu-message-mobile-primary-text = Варақаҳоро ба талефони худ фиристонед
+fxa-menu-message-mobile-collapsed-text = Бо телефони худ ҳамоҳанг созед

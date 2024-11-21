@@ -189,7 +189,7 @@ mr2022-onboarding-pin-primary-button-label =
        *[other] Clava { -brand-short-name } al barra de apps
     }
 # Primary button string used on welcome page for when Firefox is not pinned on MSIX
-mr2022-onboarding-pin-primary-button-label-msix = Appuncta { -brand-short-name } al barra de apps e al menu de initio
+mr2022-onboarding-pin-primary-button-label-msix = Fixar { -brand-short-name } al barra de apps e al menu Initiar
 # Subtitle will be used when user already has Firefox pinned, but
 # has not set it as their default browser.
 # When translating "zip", please feel free to pick a verb that signifies movement and/or exploration
@@ -356,6 +356,11 @@ onboarding-mobile-download-security-and-privacy-subtitle = Quando tu es synchron
 # Gratitude screen
 onboarding-gratitude-security-and-privacy-title = { -brand-short-name } es tu supporto
 onboarding-gratitude-security-and-privacy-subtitle = Gratias pro usar { -brand-short-name }, supportate per Mozilla Foundation. Con tu supporto, nos labora pro render internet plus secur r plus accessibile pro totes.
+# Sign up or Sign in screen
+onboarding-sign-up-title = Synchronisa tu datos inter apparatos
+onboarding-sign-up-description = Inscribe te a un conto e tote tu info importante, contrasignos, marcapaginas, e altero, sera con securitate immagazinate e disponibile quando tu accede a qualcunque apparato.
+onboarding-sign-up-button = Inscribe te o accede
+onboarding-sign-up-secondary-button = Comencia a navigar
 
 ## New user time and familiarity survey strings
 
@@ -415,3 +420,13 @@ onboarding-genai-sidebar-title = Prova un chatbot IA in le barra lateral
 onboarding-genai-sidebar-subtitle = Resumer contento de web, liberemente exponer ideas, minutas de message, toto quando tu naviga. Seliger ab plure fornitores. Muta lo quandocunque tu vole. <a data-l10n-name="learn-more">Pro saper plus</a>
 onboarding-genai-sidebar-primary-button = Elige un chatbot
 onboarding-genai-sidebar-secondary-button = Comenciar a navigar
+
+## New user onboarding checklist
+
+onboarding-checklist-title = Completar le configuration de { -brand-short-name }
+onboarding-checklist-subtitle = Completa iste passos pro obtener le maximo de tu experientia de navigation.
+onboarding-checklist-set-default = Face de { -brand-short-name } tu navigator predefinite
+onboarding-checklist-pin = Adde { -brand-short-name } al barra de apps
+onboarding-checklist-import = Importa ab le previe navigator
+onboarding-checklist-extension = Adde un extension
+onboarding-checklist-sign-up = Registrate o accede a tu conto

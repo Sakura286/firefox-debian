@@ -508,6 +508,11 @@ onboarding-gratitude-security-and-privacy-subtitle =
         [with-cases] Děkujeme, že používáte { -brand-short-name(case: "acc") }, za kterým stojí nadace Mozilla Foundation. S vaší podporou pracujeme na tom, aby byl internet bezpečnější a přístupnější pro všechny.
        *[no-cases] Děkujeme, že používáte aplikaci { -brand-short-name }, za kterým stojí nadace Mozilla Foundation. S vaší podporou pracujeme na tom, aby byl internet bezpečnější a přístupnější pro všechny.
     }
+# Sign up or Sign in screen
+onboarding-sign-up-title = Synchronizujte svoje údaje mezi zařízeními
+onboarding-sign-up-description = Zaregistrujte si účet a všechny vaše důležité informace — hesla, záložky a další — budou bezpečně uloženy a dostupné při přihlášení na jakémkoli zařízení.
+onboarding-sign-up-button = Přihlásit nebo registrovat
+onboarding-sign-up-secondary-button = Začít pohlížet
 
 ## New user time and familiarity survey strings
 
@@ -587,3 +592,25 @@ onboarding-genai-sidebar-title = Vyzkoušejte AI chatbota v postranní liště
 onboarding-genai-sidebar-subtitle = Shrnujte webový obsah, využívejte nové nápady, koncepty zpráv – to vše během prohlížení. Vyberte si z více poskytovatelů. Přepnout můžete kdykoli. <a data-l10n-name="learn-more">Zjistit více</a>
 onboarding-genai-sidebar-primary-button = Vyberte si chatbota
 onboarding-genai-sidebar-secondary-button = Začít prohlížet
+
+## New user onboarding checklist
+
+onboarding-checklist-title =
+    { -brand-short-name.case-status ->
+        [with-cases] Dokončení nastavení { -brand-short-name(case: "gen") }
+       *[no-cases] Dokončení nastavení aplikace { -brand-short-name }
+    }
+onboarding-checklist-subtitle = Dokončete tyto kroky a využijte tak své prohlížení na maximum.
+onboarding-checklist-set-default =
+    { -brand-short-name.case-status ->
+        [with-cases] Nastavit { -brand-short-name(case: "acc") } jako výchozí prohlížeč
+       *[no-cases] Nastavit aplikaci { -brand-short-name } jako výchozí prohlížeč
+    }
+onboarding-checklist-pin =
+    { -brand-short-name.case-status ->
+        [with-cases] Připnout { -brand-short-name(case: "acc") } na hlavní panel
+       *[no-cases] Připnout aplikaci { -brand-short-name } na hlavní panel
+    }
+onboarding-checklist-import = Importovat z dříve používaného prohlížeče
+onboarding-checklist-extension = Přidat rozšíření
+onboarding-checklist-sign-up = Zaregistrujte se nebo se přihlaste ke svému účtu

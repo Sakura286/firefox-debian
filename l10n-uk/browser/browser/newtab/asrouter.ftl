@@ -319,3 +319,23 @@ fxa-menu-message-backup-sync-collapsed-text = Синхронізація та р
 fxa-menu-message-mobile-primary-text = Надсилайте вкладки на телефон
 fxa-menu-message-mobile-secondary-text = Миттєво продовжуйте з того місця, де зупинилися, синхронізувавши свої вкладки з мобільним пристроєм.
 fxa-menu-message-mobile-collapsed-text = Синхронізуйте зі своїм телефоном
+
+## Multi-CTA Fox Doodle Spotlight
+
+multi-cta-fox-doodle-title = З поверненням
+multi-cta-fox-doodle-set-default-checkbox = Встановити { -brand-short-name } типовим
+multi-cta-fox-doodle-pin-startmenu-checkbox = Закріпити { -brand-short-name } у меню Пуск
+multi-cta-fox-doodle-pin-checkbox =
+    { PLATFORM() ->
+        [macos] Закріпити { -brand-short-name } у Dock
+       *[other] Закріпити { -brand-short-name } на панелі завдань
+    }
+multi-cta-fox-doodle-start-browsing-primary-button-label = Почати перегляд
+multi-cta-fox-doodle-main-browser-primary-button-label = Зробити { -brand-short-name } моїм основним браузером
+multi-cta-fox-doodle-quick-reminder-subtitle = Це швидке нагадування про те, що ви можете тримати завжди під рукою свій улюблений, орієнтований на приватність браузер.
+multi-cta-fox-doodle-privacy-focused-subtitle =
+    { PLATFORM() ->
+        [macos] Тримайте улюблений, орієнтований на приватність браузер на відстані одного натискання. Встановіть { -brand-short-name } типовим браузером для відкриття посилань і закріпіть його в Dock.
+       *[other] Тримайте улюблений, орієнтований на приватність браузер на відстані одного натискання. Встановіть { -brand-short-name } типовим браузером для відкриття посилань і закріпіть його на панель завдань.
+    }
+multi-cta-fox-doodle-msix-privacy-focused-subtitle = Тримайте улюблений, орієнтований на приватність браузер на відстані одного натискання. Встановіть { -brand-short-name } типовим браузером для відкриття посилань і закріпіть його на панель завдань і в меню Пуск.

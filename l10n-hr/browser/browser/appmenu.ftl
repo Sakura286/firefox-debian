@@ -111,6 +111,8 @@ appmenu-fxa-setup-sync =
 appmenu-fxa-setup-sync-new = Uključi
 appmenuitem-save-page =
     .label = Spremi stranicu kao …
+appmenuitem-fxa-sync-off-title = Sinkronizacija je isključena
+appmenuitem-fxa-sync-off-description = Zaštiti i pristupi zabilješkama, lozinkama i drugim podacima bilo gdje.
 
 ## What's New panel in App menu.
 
@@ -184,16 +186,16 @@ profiler-popup-presets-web-developer-label =
 profiler-popup-presets-firefox-description = Preporučena zadana postavka za profiliranje { -brand-shorter-name }a.
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
-profiler-popup-presets-graphics-description = Zadana postavka za istraživanje slikovnih grešaka u { -brand-shorter-name }u.
+profiler-popup-presets-graphics-description = Zadana postavka za istraživanje slikovnih grešaka u { -brand-shorter-name(case: "loc") }.
 profiler-popup-presets-graphics-label =
     .label = Slike
-profiler-popup-presets-media-description2 = Zadana postavka za istraživanje audio i video grešaka u { -brand-shorter-name }u.
+profiler-popup-presets-media-description2 = Zadana postavka za istraživanje audio i video grešaka u { -brand-shorter-name(case: "loc") }.
 profiler-popup-presets-media-label =
     .label = Mediji
-profiler-popup-presets-networking-description = Zadana postavka za istraživanje grešaka mrežnog povezivanja u { -brand-shorter-name }u.
+profiler-popup-presets-networking-description = Zadana postavka za istraživanje grešaka mrežnog povezivanja u { -brand-shorter-name(case: "loc") }.
 profiler-popup-presets-networking-label =
     .label = Mrežno povezivanje
-profiler-popup-presets-power-description = Zadana postavka za istraživanje grešaka struje u { -brand-shorter-name }u.
+profiler-popup-presets-power-description = Zadana postavka za istraživanje grešaka potrošnje energije u { -brand-shorter-name(case: "loc") }.
 # "Power" is used in the sense of energy (electricity used by the computer).
 profiler-popup-presets-power-label =
     .label = Struja
@@ -283,3 +285,11 @@ appmenuitem-vpn-description = Zaštiti svoju online aktivnost
 
 ## Profiles panel
 
+appmenu-profiles = Profili
+appmenu-other-profiles = Drugi profili
+appmenu-manage-profiles =
+    .label = Upravljaj profilima
+appmenu-create-profile =
+    .label = Novi profil
+appmenu-edit-profile =
+    .aria-label = Uredi profil

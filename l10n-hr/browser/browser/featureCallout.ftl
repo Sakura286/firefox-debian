@@ -43,3 +43,50 @@ callout-pdfjs-draw-body-a = Označi PDF datoteke, zatim spremi promjene.
 # “Mark up” refers to the process of “annotating” or adding free hand text or diagramming to the document.
 callout-pdfjs-draw-body-b = Ispisivanje i skeniranje više nije potrebno. Označi PDF datoteke, zatim spremi promjene.
 callout-pdfjs-draw-button = Razumijem!
+
+## Firefox View Discoverability Strings
+
+fx-view-discoverability-title = Nisi htio/htjela zatvoriti tu karticu?
+fx-view-discoverability-subtitle = Ovdje je brzo pronađi i ponovo otvori. Čuvamo povijest tvojih nedavno zatvorenih kartica.
+fx-view-discoverability-primary-button-label = Otvori { -firefoxview-brand-name }
+fx-view-discoverability-secondary-button-label = Odbaci
+
+## Split Dismiss Button Labels
+
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option-label = Ne prikazuj više ovu preporuku
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option-label = Prikaži manje preporuka
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option-label = Upravljaj postavkama
+
+## Sidebar Strings
+
+sidebar-button-callout-title = Prikaži naslove kartica u bočnoj traci
+sidebar-button-callout-subtitle = Koristi gumb bočne trake za prikaz naslova kartica.
+
+## Sidebar Callout Survey Strings
+
+sidebar-callout-survey-title = Pomogni poboljšati { -brand-short-name }
+sidebar-callout-survey-satisfaction-question = Koliko si zadovoljan/na s bočnom trakom u { -brand-short-name }u?
+sidebar-callout-survey-privacy-notice-link = Napomena o privatnosti
+sidebar-callout-survey-very-satisfied = Vrlo zadovoljan/na
+sidebar-callout-survey-satisfied = Zadovoljan/na
+sidebar-callout-survey-neutral = Neutralan/na
+sidebar-callout-survey-dissatisfied = Nezadovoljan/na
+sidebar-callout-survey-very-dissatisfied = Vrlo nezadovoljan/na
+sidebar-callout-survey-dont-use-it = Ne koristim je
+sidebar-callout-survey-productive-question =
+    U kojoj se mjeri slažeš ili ne slažeš s ovom izjavom:<br/>
+    „Bočna traka { -brand-short-name }a mi pomaže biti produktivniji/a”?
+sidebar-callout-survey-strongly-agree = Apsolutno se slažem
+sidebar-callout-survey-agree = Slažem se
+sidebar-callout-survey-disagree = Ne slažem se
+sidebar-callout-survey-strongly-disagree = Apsolutno se ne slažem
+sidebar-callout-survey-features-question = Sljedeće su potencijalne funkcije bočne trake. Što bi najviše poboljšalo tvoju produktivnost u { -brand-short-name }u?
+sidebar-callout-survey-split-view = Pregledaj bilo koje dvije web stranice odjednom u podijeljenom prikazu jednu pored druge
+sidebar-callout-survey-keep-website-open = Zadrži web stranicu, poput e-pošte ili kalendara, otvorenom u bočnoj traci tijekom pregledavanja
+sidebar-callout-survey-saved-websites = Brzi pristup svim tvojim spremljenim web stranicama
+sidebar-callout-survey-none-of-above = Ništa od navedenog
+sidebar-callout-survey-submit = Pošalji
+sidebar-callout-survey-thank-you = Hvala ti na povratnim informacijama!

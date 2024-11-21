@@ -137,6 +137,7 @@ windows-launch-on-login =
     .label = { -brand-short-name } automatisch öffnen, wenn der Rechner gestartet wird
     .accesskey = ö
 windows-launch-on-login-disabled = Diese Einstellung wurde in Windows deaktiviert. Zum Ändern besuchen Sie <a data-l10n-name="startup-link">Autostart</a> in den Systemeinstellungen.
+windows-launch-on-login-profile-disabled = Um diese Einstellung zu aktivieren, klicken Sie auf "{ profile-manager-use-selected.label }" im Fenster "Benutzerprofil wählen".
 startup-restore-warn-on-quit =
     .label = Beim Beenden des Browsers warnen
 disable-extension =
@@ -641,6 +642,10 @@ search-show-suggestions-url-bar-option =
     .label = Suchvorschläge in Adressleiste anzeigen
     .accesskey = v
 # With this option enabled, on the search results page
+# the URL will be replaced by the search terms in the address bar.
+search-show-search-term-option-2 =
+    .label = Suchbegriffe in der Adressleiste auf Ergebnisseiten anzeigen
+# With this option enabled, on the search results page
 # the URL will be replaced by the search terms in the address bar
 # when using the current default search engine.
 search-show-search-term-option =
@@ -783,6 +788,9 @@ sync-currently-syncing-creditcards = Kreditkarten
 sync-currently-syncing-payment-methods = Zahlungsmethoden
 sync-currently-syncing-addons = Add-ons
 sync-currently-syncing-settings = Einstellungen
+sync-manage-options =
+    .label = Synchronisierung verwalten…
+    .accesskey = S
 sync-change-options =
     .label = Ändern…
     .accesskey = Ä
@@ -835,6 +843,13 @@ sync-engine-settings =
     .label = Einstellungen
     .tooltiptext = Durch Sie geänderte allgemeine, Datenschutz- und Sicherheitseinstellungen
     .accesskey = E
+sync-choose-what-to-sync-dialog4 =
+    .title = Verwalten, was mit Ihren vebundenen Geräten synchronisiert wird
+    .style = min-width: 36em;
+    .buttonlabelaccept = Speichern
+    .buttonaccesskeyaccept = S
+    .buttonlabelextra2 = Trennen…
+    .buttonaccesskeyextra2 = T
 
 ## The device name controls.
 

@@ -274,11 +274,25 @@ about-logins-confirm-remove-all-dialog-title2 =
         [one] Kendu pasahitz { $count }?
        *[other] Kendu { $count } pasahitz?
     }
+# Message for modal to confirm the removal of saved passwords when user is NOT synced
+about-logins-confirm-remove-all-dialog-message2 =
+    { NUMBER($count) ->
+        [1] Honek { -brand-short-name }(e)n gordetako pasahitza eta urratze-alertak ezabatuko ditu. Ekintza hau ezin da desegin.
+        [one] Honek { -brand-short-name }(e)n gordetako pasahitza eta urratze-alertak ezabatuko ditu. Ekintza hau ezin da desegin.
+       *[other] Honek { -brand-short-name }(e)n gordetako pasahitzak eta urratze-alertak ezabatuko ditu. Ekintza hau ezin da desegin.
+    }
 # Title for modal to confirm the removal of all saved passwords when user IS SYNCED
 about-logins-confirm-remove-all-sync-dialog-title2 =
     { NUMBER($count) ->
         [one] Kendu pasahitza gailu guztietatik?
        *[other] Kendu { $count } pasahitz gailu guztietatik?
+    }
+# Message for modal to confirm the removal of saved passwords when user IS synced.
+about-logins-confirm-remove-all-sync-dialog-message3 =
+    { NUMBER($count) ->
+        [1] Honek { -brand-short-name }(e)n gordetako pasahitza sinkronizatutako zure gailu guztietatik ezabatuko du. Halaber, hemen agertzen diren urratze-alertak ezabatuko dira. Ekintza hau ezin da desegin.
+        [one] Honek { -brand-short-name }(e)n gordetako pasahitza sinkronizatutako zure gailu guztietatik ezabatuko du. Halaber, hemen agertzen diren urratze-alertak ezabatuko dira. Ekintza hau ezin da desegin.
+       *[other] Honek { -brand-short-name }(e)n gordetako pasahitzak sinkronizatutako zure gailu guztietatik ezabatuko ditu. Halaber, hemen agertzen diren urratze-alertak ezabatuko dira. Ekintza hau ezin da desegin.
     }
 
 ##
@@ -287,6 +301,9 @@ about-logins-confirm-export-dialog-title = Esportatu saio-hasierak eta pasahitza
 about-logins-confirm-export-dialog-message = Zure pasahitzak testu irakurgarri modura gordeko dira (adib. P@sahitz3skas4) beraz esportatutako fitxategia ireki dezakeen orok ikusi ahal izango ditu.
 about-logins-confirm-export-dialog-confirm-button = Esportatu…
 about-logins-confirm-export-dialog-title2 = Pasahitzak esportatzeari buruzko oharra
+about-logins-confirm-export-dialog-message2 =
+    Esportatzean, zure pasahitzak irakur daitekeen testu-fitxategi batean gordetzen dira.
+    Fitxategia erabili ondoren berau ezabatzea gomendatzen dugu, gailu hau darabilen beste inork zure pasahitzak ikusi ez ahal izateko.
 about-logins-confirm-export-dialog-confirm-button2 = Jarraitu esportazioarekin
 about-logins-alert-import-title = Inportazioa burutu da
 about-logins-alert-import-message = Ikusi inportazioaren laburpen xehatua

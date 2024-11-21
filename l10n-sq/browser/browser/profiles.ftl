@@ -9,9 +9,22 @@ profile-window-body = Mbani punën tuaj dhe shfletimin personal, përfshi gjëra
 profile-window-checkbox-label =
     .label = Shfaqe këtë kur hapet { -brand-short-name }-i
 profile-window-create-profile = Krijoni profil
+profile-card-edit-button =
+    .title = Përpunoni profil
+    .aria-label = Përpunoni profil
+profile-card-delete-button =
+    .title = Fshini profil
+    .aria-label = Fshini profil
+# Variables
+#   $profileName (string) - The name of the profile
+profile-card =
+    .title = Hapni { $profileName }
+    .aria-label = Hapni { $profileName }
 # Variables
 #   $number (number) - The number of the profile
 default-profile-name = Profili { $number }
+# The word 'original' is used in the sense that it is the initial or starting profile when you install Firefox.
+original-profile-name = Profili origjinal
 edit-profile-page-title = Përpunoni profil
 edit-profile-page-header = Përpunoni profilin tuaj
 edit-profile-page-profile-name-label = Emër profili
@@ -56,6 +69,10 @@ delete-profile-confirm = Fshije
 
 ## These strings are color themes available to select from the profile selection screen. Theme names should be localized.
 
+# This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-lavender-theme = Livandë
+# This light theme features very pale green tones. Its name evokes the color of pale green lichen from the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-lichen-theme = Liken
 # Ocean is a dark theme that features very dark blues and black. Its name evokes the color of the deep ocean water. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-ocean-theme = Oqean
 # This dark theme features warm oranges, dark mahogany browns, and earthy red/brown colors. The name evokes the earthy colors of terracotta tile. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.

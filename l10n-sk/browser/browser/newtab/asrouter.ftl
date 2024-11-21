@@ -319,3 +319,23 @@ fxa-menu-message-backup-sync-collapsed-text = Synchronizujte a zálohujte dáta
 fxa-menu-message-mobile-primary-text = Odošlite karty do telefónu
 fxa-menu-message-mobile-secondary-text = Vďaka synchronizácii kariet s mobilným zariadením okamžite pokračujte tam, kde ste prestali.
 fxa-menu-message-mobile-collapsed-text = Synchronizujte s telefónom
+
+## Multi-CTA Fox Doodle Spotlight
+
+multi-cta-fox-doodle-title = Vitajte späť
+multi-cta-fox-doodle-set-default-checkbox = Nastaviť { -brand-short-name } ako predvolený prehliadač
+multi-cta-fox-doodle-pin-startmenu-checkbox = Pripnúť { -brand-short-name } do ponuky Štart
+multi-cta-fox-doodle-pin-checkbox =
+    { PLATFORM() ->
+        [macos] Ponechať { -brand-short-name } v Docku
+       *[other] Pripnúť { -brand-short-name } na hlavný panel úloh
+    }
+multi-cta-fox-doodle-start-browsing-primary-button-label = Poďme prehliadať
+multi-cta-fox-doodle-main-browser-primary-button-label = Nastaviť { -brand-short-name } ako môj hlavný prehliadač
+multi-cta-fox-doodle-quick-reminder-subtitle = Tu je rýchle pripomenutie, že svoj obľúbený prehliadač zameraný na ochranu súkromia si môžete ponechať jediným kliknutím.
+multi-cta-fox-doodle-privacy-focused-subtitle =
+    { PLATFORM() ->
+        [macos] Ponechajte si svoj obľúbený prehliadač zameraný na ochranu osobných údajov jediným kliknutím. Nastavte { -brand-short-name } ako predvolený prehliadač na otváranie odkazov a ponechajte si ho v Docku.
+       *[other] Ponechajte si svoj obľúbený prehliadač zameraný na ochranu osobných údajov jediným kliknutím. Nastavte { -brand-short-name } ako predvolený prehliadač na otváranie odkazov a pripnite ho na panel úloh.
+    }
+multi-cta-fox-doodle-msix-privacy-focused-subtitle = Ponechajte si svoj obľúbený prehliadač zameraný na ochranu súkromia jediným kliknutím. Nastavte { -brand-short-name } ako predvolený prehliadač na otváranie odkazov a pripnite ho na panel úloh a ponuku Štart.

@@ -1,3 +1,18 @@
+firefox (133.0-1) unstable; urgency=medium
+
+  * New upstream release.
+    - Fixes FTBFS with python 3.13. Closes: #1084725
+  * Fixes for mfsa2024-63, also known as:
+    CVE-2024-11691, CVE-2024-11692, CVE-2024-11701, CVE-2024-11693,
+    CVE-2024-11694, CVE-2024-11695, CVE-2024-11696, CVE-2024-11697,
+    CVE-2024-11708, CVE-2024-11699.
+
+  * debian/control*: Bump nss build dependency.
+  * debian/browser.install.in: Remove minidump-analyzer, matching upstream
+    changes.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 27 Nov 2024 09:37:19 +0900
+
 firefox (132.0.2-1) unstable; urgency=medium
 
   * New upstream release.

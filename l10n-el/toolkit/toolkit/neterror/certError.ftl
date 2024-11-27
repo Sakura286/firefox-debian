@@ -18,6 +18,9 @@ cert-error-trust-signature-algorithm-disabled = Το πιστοποιητικό 
 cert-error-trust-expired-issuer = Το πιστοποιητικό δεν είναι αξιόπιστο επειδή το πιστοποιητικό του εκδότη έχει λήξει.
 cert-error-trust-self-signed = Το πιστοποιητικό δεν είναι αξιόπιστο επειδή είναι αυτοϋπογεγραμμένο.
 cert-error-trust-symantec = Τα πιστοποιητικά που εκδίδονται από τις GeoTrust, RapidSSL, Symantec, Thawte και VeriSign δεν θεωρούνται πλέον ασφαλή επειδή αυτές οι αρχές πιστοποιητικών δεν ακολούθησαν πρακτικές ασφαλείας στο παρελθόν.
+# Variables:
+#   $hostname (string) - Hostname of the website with cert error.
+cert-error-trust-certificate-transparency = Το { -brand-short-name } δεν εμπιστεύεται το { $hostname }, επειδή δεν μπόρεσε να αποδείξει ότι πληροί τις απαιτήσεις διαφάνειας του δημόσιου πιστοποιητικού.
 cert-error-untrusted-default = Το πιστοποιητικό δεν προέρχεται από αξιόπιστη πηγή.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -68,6 +71,18 @@ open-in-new-window-for-csp-or-xfo-error = Άνοιγμα ιστοτόπου σε
 # Variables:
 #   $hostname (string) - Hostname of the website blocked by csp or xfo error.
 csp-xfo-blocked-long-desc = Για τη δική σας ασφάλεια, το { $hostname } δεν θα επιτρέψει στο { -brand-short-name } την εμφάνιση της σελίδας αν κάποιος άλλος ιστότοπος την έχει ενσωματώσει. Για να δείτε αυτήν τη σελίδα, θα πρέπει να την ανοίξετε σε νέο παράθυρο.
+fp-certerror-view-certificate-link = Προβολή πιστοποιητικού ιστοτόπου
+fp-certerror-return-to-previous-page-recommended-button = Επιστροφή (Προτείνεται)
+fp-certerror-self-signed-important-note = ΣΗΜΑΝΤΙΚΗ ΣΗΜΕΙΩΣΗ: Εάν προσπαθείτε να επισκεφτείτε αυτόν τον ιστότοπο σε ένα εταιρικό ενδοδίκτυο, οι υπάλληλοι του τμήματος IT ενδέχεται να χρησιμοποιούν αυτοϋπογεγραμμένα πιστοποιητικά. Μπορούν να σας βοηθήσουν να ελέγξετε την αυθεντικότητά τους.
+# Variables:
+#   $error (string) - NSS error code string that specifies type of cert error. e.g. unknown issuer, invalid cert, etc.
+fp-cert-error-code = Κωδικός σφάλματος: { $error }
+# Variables:
+#   $datetime (Date) - Current datetime.
+fp-datetime = { DATETIME($datetime, month: "short", year: "numeric", day: "numeric") } { DATETIME($datetime, timeStyle: "long") }
+fp-learn-more-about-secure-connection-failures = Μάθετε περισσότερα σχετικά με τις αποτυχίες ασφαλούς σύνδεσης
+fp-learn-more-about-cert-issues = Μάθετε περισσότερα σχετικά με τα ζητήματα πιστοποιητικών αυτού του είδους
+fp-learn-more-about-time-related-errors = Μάθετε περισσότερα σχετικά με την επίλυση προβλημάτων που σχετίζονται με τον χρόνο
 
 ## Messages used for certificate error titles
 
@@ -109,3 +124,19 @@ networkProtocolError-title = Σφάλμα πρωτοκόλλου δικτύου
 nssBadCert-title = Προειδοποίηση: Πιθανός κίνδυνος ασφαλείας
 nssBadCert-sts-title = Δεν έγινε σύνδεση: Πιθανό ζήτημα ασφαλείας
 certerror-mitm-title = Κάποιο λογισμικό εμποδίζει την ασφαλή σύνδεση του { -brand-short-name } με αυτόν τον ιστότοπο
+
+## Felt Privacy V1 Strings
+
+fp-certerror-page-title = Προειδοποίηση: Κίνδυνος ασφαλείας
+fp-certerror-body-title = Να προσέχετε. Κάτι δεν πάει καλά.
+fp-certerror-why-site-dangerous = Τι είναι αυτό που κάνει τον ιστότοπο να φαίνεται επικίνδυνος;
+fp-certerror-what-can-you-do = Τι μπορείτε να κάνετε για αυτό;
+fp-certerror-advanced-title = Σύνθετες επιλογές
+fp-certerror-advanced-button = Σύνθετες επιλογές
+fp-certerror-hide-advanced-button = Απόκρυψη σύνθετων επιλογών
+
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+
+fp-certerror-override-exception-button = Συνέχεια στο { $hostname } (Επικίνδυνο)
+fp-certerror-expired-into = Το { -brand-short-name } εντόπισε ένα ζήτημα ασφαλείας με το <strong>{ $hostname }</strong>. Είτε ο ιστότοπος δεν έχει ρυθμιστεί σωστά είτε το ρολόι της συσκευής σας έχει ρυθμιστεί σε λανθασμένη ημερομηνία/ώρα.

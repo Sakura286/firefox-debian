@@ -243,6 +243,9 @@ device-migration-fxa-spotlight-older-device-primary-button = 创建账户
 device-migration-fxa-spotlight-getting-new-device-header-2 = 打算换新设备？
 device-migration-fxa-spotlight-getting-new-device-body-2 = 只需简单几步，即可将您的书签、历史记录、密码同步至新设备。
 device-migration-fxa-spotlight-getting-new-device-primary-button = 如何备份数据
+device-migration-fxa-spotlight-sync-header = 跨设备浏览也如行云流水
+device-migration-fxa-spotlight-sync-body = 加密同步书签、密码等所有重要信息，供您在使用 { -brand-product-name } 的各设备上随手取用。
+device-migration-fxa-spotlight-sync-primary-button = 开始使用
 
 ## Set as Default PDF Reader Infobar
 
@@ -291,3 +294,22 @@ root-certificate-succession-infobar-primary-button =
 root-certificate-succession-infobar-secondary-button =
     .label = 以后
     .accesskey = L
+
+## FxA Menu Message variants
+
+fxa-menu-message-close-button =
+    .title = 关闭
+    .aria-label = 关闭
+fxa-menu-message-sign-up-button = 注册
+fxa-menu-message-sync-devices-primary-text = 同步各设备
+fxa-menu-message-sync-devices-secondary-text = 顷刻间让书签、密码等数据在您使用 { -brand-short-name } 的各设备上触手可得。
+fxa-menu-message-sync-devices-collapsed-text = 同步各设备
+fxa-menu-message-backup-data-primary-text = 备份您的浏览器数据
+fxa-menu-message-backup-data-secondary-text = 自动保护所有设备上的书签、密码等信息。
+fxa-menu-message-backup-data-collapsed-text = 备份浏览数据
+fxa-menu-message-backup-sync-primary-text = 保持数据安全与同步
+fxa-menu-message-backup-sync-secondary-text = 同步功能可备份大部分数据，供您在使用 { -brand-short-name } 的各设备上随手取用。
+fxa-menu-message-backup-sync-collapsed-text = 同步和备份数据
+fxa-menu-message-mobile-primary-text = 发送标签页到手机
+fxa-menu-message-mobile-secondary-text = 将标签页同步到移动设备，从上次看到的地方无缝接续浏览。
+fxa-menu-message-mobile-collapsed-text = 与手机同步

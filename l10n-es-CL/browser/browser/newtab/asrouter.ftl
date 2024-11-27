@@ -246,6 +246,9 @@ device-migration-fxa-spotlight-older-device-primary-button = Crear una cuenta
 device-migration-fxa-spotlight-getting-new-device-header-2 = ¿Nuevo dispositivo en tu futuro?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Sigue unos sencillos pasos para llevar contigo tus marcadores, historial y contraseñas cuando empieces a utilizar un nuevo dispositivo.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Cómo hacer una copia de seguridad de mis datos
+device-migration-fxa-spotlight-sync-header = Navegar sin perderse nada
+device-migration-fxa-spotlight-sync-body = Sincroniza toda tu información importante de manera cifrada — como marcadores y contraseñas. Puedes acceder a todo desde cualquier lugar utilizando { -brand-product-name }.
+device-migration-fxa-spotlight-sync-primary-button = Empezar
 
 ## Set as Default PDF Reader Infobar
 
@@ -300,3 +303,16 @@ root-certificate-succession-infobar-secondary-button =
 fxa-menu-message-close-button =
     .title = Cerrar
     .aria-label = Cerrar
+fxa-menu-message-sign-up-button = Registrarse
+fxa-menu-message-sync-devices-primary-text = Sincroniza todos tus dispositivos
+fxa-menu-message-sync-devices-secondary-text = Ten tu información al instante — como marcadores y contraseñas — en cualquier lugar en que uses { -brand-short-name }.
+fxa-menu-message-sync-devices-collapsed-text = Sincroniza todos tus dispositivos
+fxa-menu-message-backup-data-primary-text = Realiza una copia de seguridad de tus datos del navegador
+fxa-menu-message-backup-data-secondary-text = Protege automáticamente marcadores, contraseñas y otra información en todos tus dispositivos.
+fxa-menu-message-backup-data-collapsed-text = Realiza una copia de seguridad de los datos del navegador
+fxa-menu-message-backup-sync-primary-text = Mantén tus datos seguros y sincronizados
+fxa-menu-message-backup-sync-secondary-text = La sincronización hace una copia de seguridad de la mayoría de los datos para que se pueda acceder a ellos desde cualquier lugar donde se use { -brand-short-name }.
+fxa-menu-message-backup-sync-collapsed-text = Sincronizar y respaldar datos
+fxa-menu-message-mobile-primary-text = Envía pestañas a tu teléfono
+fxa-menu-message-mobile-secondary-text = Continúa tu trabajo instantáneamente donde lo dejaste cuando sincronizas tus pestañas con un dispositivo móvil.
+fxa-menu-message-mobile-collapsed-text = Sincroniza con tu teléfono

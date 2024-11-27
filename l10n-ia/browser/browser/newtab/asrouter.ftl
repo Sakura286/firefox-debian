@@ -246,6 +246,9 @@ device-migration-fxa-spotlight-older-device-primary-button = Crea un conto
 device-migration-fxa-spotlight-getting-new-device-header-2 = Nove apparato in tu futuro?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Seque alcun simple passos pro portar con te marcapaginas, chronologia e contrasignos quando tu initia usar un nove apparato.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Como facer un copia de securitate de mi datos
+device-migration-fxa-spotlight-sync-header = Naviga sin perder un pulsation
+device-migration-fxa-spotlight-sync-body = Synchronisa tote tu info importante con cryptation, como LE marcapaginas e LE contrasignos. Tu poter acceder a omne cosa ubique tu usa { -brand-product-name }.
+device-migration-fxa-spotlight-sync-primary-button = Comenciar
 
 ## Set as Default PDF Reader Infobar
 
@@ -294,3 +297,22 @@ root-certificate-succession-infobar-primary-button =
 root-certificate-succession-infobar-secondary-button =
     .label = Plus tarde
     .accesskey = t
+
+## FxA Menu Message variants
+
+fxa-menu-message-close-button =
+    .title = Clauder
+    .aria-label = Clauder
+fxa-menu-message-sign-up-button = Inscriber se
+fxa-menu-message-sync-devices-primary-text = Synchronisa tote tu apparatos
+fxa-menu-message-sync-devices-secondary-text = Instantaneemente obtene tu info, como marcapaginas e contrasignos, ubique tu usa { -brand-short-name }.
+fxa-menu-message-sync-devices-collapsed-text = Synchronisa tote tu apparatos
+fxa-menu-message-backup-data-primary-text = Preserva le datos de tu navigator
+fxa-menu-message-backup-data-secondary-text = Automaticamente protege marcapaginas, contrasignos, e altere info sur tote tu apparatos.
+fxa-menu-message-backup-data-collapsed-text = Preserva le datos de tu navigator
+fxa-menu-message-backup-sync-primary-text = Mantene tu datos secur e synchronisate
+fxa-menu-message-backup-sync-secondary-text = Synchronisar preserva le majoritate de tu datos assi que tu pote acceder los ubique tu usa { -brand-short-name }.
+fxa-menu-message-backup-sync-collapsed-text = Synchronisa e preserva tu datos
+fxa-menu-message-mobile-primary-text = Invia schedas a tu telephono
+fxa-menu-message-mobile-secondary-text = Instantaneemente  reprende de ubi tu ha lassate quando tu synchronisa tu schedas con un apparato mobile.
+fxa-menu-message-mobile-collapsed-text = Synchronisa con tu telephono

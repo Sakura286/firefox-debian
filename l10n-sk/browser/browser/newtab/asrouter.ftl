@@ -249,6 +249,9 @@ device-migration-fxa-spotlight-older-device-primary-button = Vytvoriť účet
 device-migration-fxa-spotlight-getting-new-device-header-2 = Plánujete v blízkej budúcnosti nové zariadenie?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Pomocou niekoľkých jednoduchých krokov si môžete preniesť svoje záložky, históriu a heslá na svoje nové zariadenie.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Ako zálohovať moje údaje
+device-migration-fxa-spotlight-sync-header = Prehliadajte bez toho, aby ste čokoľvek zmeškali
+device-migration-fxa-spotlight-sync-body = Synchronizujte všetky dôležité informácie pomocou šifrovania, ako sú záložky a heslá. Všetko máte na dosah všade, kde použijete { -brand-product-name }.
+device-migration-fxa-spotlight-sync-primary-button = Poďme na to
 
 ## Set as Default PDF Reader Infobar
 
@@ -297,3 +300,22 @@ root-certificate-succession-infobar-primary-button =
 root-certificate-succession-infobar-secondary-button =
     .label = Neskôr
     .accesskey = N
+
+## FxA Menu Message variants
+
+fxa-menu-message-close-button =
+    .title = Zavrieť
+    .aria-label = Zavrieť
+fxa-menu-message-sign-up-button = Zaregistrujte sa
+fxa-menu-message-sync-devices-primary-text = Synchronizujte všetky svoje zariadenia
+fxa-menu-message-sync-devices-secondary-text = Okamžite získajte svoje informácie – ako sú záložky a heslá – všade, kde používate { -brand-short-name }.
+fxa-menu-message-sync-devices-collapsed-text = Synchronizujte všetky svoje zariadenia
+fxa-menu-message-backup-data-primary-text = Zálohujte si údaje prehliadača
+fxa-menu-message-backup-data-secondary-text = Automaticky chráňte záložky, heslá a ďalšie informácie na všetkých svojich zariadeniach.
+fxa-menu-message-backup-data-collapsed-text = Zálohujte údaje prehliadača
+fxa-menu-message-backup-sync-primary-text = Udržujte svoje údaje v bezpečí a synchronizované
+fxa-menu-message-backup-sync-secondary-text = Synchronizácia zálohuje väčšinu vašich údajov, takže k nim máte prístup všade, kde používate { -brand-short-name }.
+fxa-menu-message-backup-sync-collapsed-text = Synchronizujte a zálohujte dáta
+fxa-menu-message-mobile-primary-text = Odošlite karty do telefónu
+fxa-menu-message-mobile-secondary-text = Vďaka synchronizácii kariet s mobilným zariadením okamžite pokračujte tam, kde ste prestali.
+fxa-menu-message-mobile-collapsed-text = Synchronizujte s telefónom

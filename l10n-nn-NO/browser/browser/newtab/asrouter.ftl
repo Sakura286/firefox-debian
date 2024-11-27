@@ -245,6 +245,7 @@ device-migration-fxa-spotlight-older-device-primary-button = Opprett ein konto
 device-migration-fxa-spotlight-getting-new-device-header-2 = Planlegg du å kjøpe ei ny eining i framtida?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Følg nokre få enkle steg for å ta med deg bokmerka, historikken og passorda dine når du startar med ei ny eining.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Korleis tryggingskopiere mine data
+device-migration-fxa-spotlight-sync-primary-button = Kom i gang
 
 ## Set as Default PDF Reader Infobar
 
@@ -297,3 +298,7 @@ root-certificate-succession-infobar-secondary-button =
 fxa-menu-message-close-button =
     .title = Lat att
     .aria-label = Lat att
+fxa-menu-message-sign-up-button = Registrer deg
+fxa-menu-message-sync-devices-primary-text = Synkroniser alle einingane dine
+fxa-menu-message-sync-devices-collapsed-text = Synkroniser alle einingane dine
+fxa-menu-message-mobile-collapsed-text = Synkroniser med telefonen din

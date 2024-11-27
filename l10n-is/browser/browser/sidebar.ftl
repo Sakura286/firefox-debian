@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = AI-gervigreindarspjall
 menu-view-review-checker =
     .label = Umsagnaskoðun
+sidebar-options-menu-button =
+    .title = Opna valmynd
 
 ## Labels for sidebar history panel
 
@@ -56,12 +58,10 @@ sidebar-customize-button-header =
     .label = Hnappur á hliðarstiku
 sidebar-customize-position-header =
     .label = Staða hliðarstiku
-sidebar-customize-settings-header =
-    .label = Stillingar hliðarstiku
-sidebar-visibility-always-show =
-    .label = Sýna alltaf
-sidebar-visibility-hide-sidebar =
-    .label = Fela hliðarstiku
+sidebar-visibility-setting-always-show =
+    .label = Fella út og draga saman hliðarstikuna
+sidebar-visibility-setting-hide-sidebar =
+    .label = Birta og fela hliðarstiku
 
 ## Labels for sidebar context menu items
 
@@ -132,3 +132,15 @@ synced-tabs-context-close-tab-title =
 
 ## Tooltips for the sidebar toolbar widget.
 
+sidebar-widget-expand-sidebar =
+    .tooltiptext = Fella út hliðarstikuna
+    .label = Hliðarstikur
+sidebar-widget-collapse-sidebar =
+    .tooltiptext = Fella saman hliðarstikuna
+    .label = Hliðarstikur
+sidebar-widget-show-sidebar =
+    .tooltiptext = Sýna hliðarstiku
+    .label = Hliðarstikur
+sidebar-widget-hide-sidebar =
+    .tooltiptext = Fela hliðarstiku
+    .label = Hliðarstikur

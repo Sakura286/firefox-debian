@@ -243,6 +243,9 @@ device-migration-fxa-spotlight-older-device-primary-button = Tạo tài khoản
 device-migration-fxa-spotlight-getting-new-device-header-2 = Thiết bị mới trong tương lai của bạn?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Hãy làm theo một số bước đơn giản để mang theo dấu trang, lịch sử và mật khẩu khi bạn bắt đầu sử dụng thiết bị mới.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Làm thế nào để sao lưu dữ liệu của tôi
+device-migration-fxa-spotlight-sync-header = Duyệt mà không bỏ lỡ nhịp nào
+device-migration-fxa-spotlight-sync-body = Đồng bộ hóa tất cả thông tin quan trọng của bạn bằng mã hóa — như dấu trang và mật khẩu. Bạn có thể tìm thấy mọi thứ bất cứ nơi nào bạn sử dụng { -brand-product-name }.
+device-migration-fxa-spotlight-sync-primary-button = Bắt đầu
 
 ## Set as Default PDF Reader Infobar
 
@@ -291,3 +294,22 @@ root-certificate-succession-infobar-primary-button =
 root-certificate-succession-infobar-secondary-button =
     .label = Để sau
     .accesskey = L
+
+## FxA Menu Message variants
+
+fxa-menu-message-close-button =
+    .title = Đóng
+    .aria-label = Đóng
+fxa-menu-message-sign-up-button = Đăng ký
+fxa-menu-message-sync-devices-primary-text = Đồng bộ hoá tất cả thiết bị của bạn
+fxa-menu-message-sync-devices-secondary-text = Lấy tức thì dữ liệu của bạn — như dấu trang và mật khẩu — bất cứ mọi nơi bạn sử dụng { -brand-short-name }.
+fxa-menu-message-sync-devices-collapsed-text = Đồng bộ hoá tất cả thiết bị của bạn
+fxa-menu-message-backup-data-primary-text = Sao lưu dữ liệu trình duyệt của bạn
+fxa-menu-message-backup-data-secondary-text = Tự động bảo vệ dấu trang, mật khẩu và thông tin khác trên tất cả thiết bị của bạn.
+fxa-menu-message-backup-data-collapsed-text = Sao lưu dữ liệu trình duyệt
+fxa-menu-message-backup-sync-primary-text = Giữ dữ liệu của bạn an toàn và được đồng bộ hóa
+fxa-menu-message-backup-sync-secondary-text = Đồng bộ hóa sẽ sao lưu hầu hết dữ liệu của bạn để bạn có thể truy cập nó ở mọi nơi bạn sử dụng { -brand-short-name }.
+fxa-menu-message-backup-sync-collapsed-text = Đồng bộ hóa và sao lưu dữ liệu
+fxa-menu-message-mobile-primary-text = Gửi các thẻ đến điện thoại của bạn
+fxa-menu-message-mobile-secondary-text = Tiếp tục nơi bạn đã dừng lại ngay lập tức khi bạn đồng bộ hóa các thẻ của mình với thiết bị di động.
+fxa-menu-message-mobile-collapsed-text = Đồng bộ hóa với điện thoại của bạn

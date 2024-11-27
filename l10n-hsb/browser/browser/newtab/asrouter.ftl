@@ -252,6 +252,9 @@ device-migration-fxa-spotlight-older-device-primary-button = Konto załožić
 device-migration-fxa-spotlight-getting-new-device-header-2 = Nowy grat we wašim přichodźe?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Slědujće mało jednorym krokam, zo byšće swoje zapołožki, historiju a hesła sobu wzał, hdyž na nowym graće započinaće.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Kak móžu swoje daty zawěsćić
+device-migration-fxa-spotlight-sync-header = Přehladujće bjez komdźenja
+device-migration-fxa-spotlight-sync-body = Synchronizujće wšě waše wažne informacije ze zaklučowanjom – na přikład zapołožki a hesła. Móžeće wšitko tam ćahnyć, hdźež { -brand-product-name } wužiwaće.
+device-migration-fxa-spotlight-sync-primary-button = Prěnje kroki
 
 ## Set as Default PDF Reader Infobar
 
@@ -306,3 +309,16 @@ root-certificate-succession-infobar-secondary-button =
 fxa-menu-message-close-button =
     .title = Začinić
     .aria-label = Začinić
+fxa-menu-message-sign-up-button = Registrować
+fxa-menu-message-sync-devices-primary-text = Synchronizujće wšě swoje graty
+fxa-menu-message-sync-devices-secondary-text = Wobstarajće sej hnydom swoje informacije – na přikład swoje zapołožki a hesła – wšudźe, hdźež { -brand-short-name } wužiwaće.
+fxa-menu-message-sync-devices-collapsed-text = Synchronizujće wšě swoje graty
+fxa-menu-message-backup-data-primary-text = Zawěsćće swoje daty wobhladowaka
+fxa-menu-message-backup-data-secondary-text = Škitajće awtomatisce zapołožki, hesła a druhe informacije na wšěch swojich gratach.
+fxa-menu-message-backup-data-collapsed-text = Zawěsćće daty wobhladowaka
+fxa-menu-message-backup-sync-primary-text = Dźeržće swoje daty wěste a synchronizowane
+fxa-menu-message-backup-sync-secondary-text = Synchronizacija najwjace wašich datow zawěsćuje, zo byšće k nim wšudźe přistup měł, hdźež { -brand-short-name } wužiwaće.
+fxa-menu-message-backup-sync-collapsed-text = Daty synchronizować a zawěsćić
+fxa-menu-message-mobile-primary-text = Sćelće rajtarki na telefon
+fxa-menu-message-mobile-secondary-text = Čińće tam dale, hdźež sće hnydom zastał, hdyž swoje rajtarki z mobilnym gratom synchronizujeće.
+fxa-menu-message-mobile-collapsed-text = Ze swojim telefonom synchronizować

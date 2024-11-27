@@ -46,6 +46,8 @@ callout-pdfjs-draw-button = Ulertuta!
 
 ## Firefox View Discoverability Strings
 
+fx-view-discoverability-title = Ez zenuen fitxa hori itxi nahi?
+fx-view-discoverability-subtitle = Bilatu eta berrireki ezazu hemen di-da. Azkenaldian itxitako fitxen historia gordetzen dugu zuretzat.
 fx-view-discoverability-primary-button-label = Ireki { -firefoxview-brand-name }
 fx-view-discoverability-secondary-button-label = Baztertu
 
@@ -57,3 +59,8 @@ split-dismiss-button-dont-show-option-label = Ez erakutsi gomendio hau berriro
 split-dismiss-button-show-fewer-option-label = Erakutsi gomendio gutxiago
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Kudeatu ezarpenak
+
+## Sidebar Strings
+
+sidebar-button-callout-title = Erakutsi fitxen izenburuak alboko barran
+sidebar-button-callout-subtitle = Erabili alboko barraren botoia alboko barra zabaldu eta fitxen izenburuak ikusi ahal izateko.

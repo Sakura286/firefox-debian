@@ -549,8 +549,6 @@ urlbar-page-action-button =
     .tooltiptext = Azioni per la pagina
 urlbar-revert-button =
   .tooltiptext = Mostra l’indirizzo nella barra degli indirizzi
-urlbar-show-page-actions-button =
-  .tooltiptext = Mostra tutte le azioni per la pagina
 
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".
@@ -607,6 +605,31 @@ urlbar-result-action-copy-to-clipboard = Copia
 urlbar-result-action-calculator-result = = { $result }
 
 ## Strings used for buttons in the urlbar
+
+# Searchmode Switcher button
+# Variables:
+#   $engine (String): the current default search engine.
+urlbar-searchmode-button2 =
+    .label = { $engine }, scegli un motore di ricerca
+    .tooltiptext = { $engine }, scegli un motore di ricerca
+urlbar-searchmode-button-no-engine =
+    .label = Nessuna scorciatoia selezionata, scegline una
+    .tooltiptext = Nessuna scorciatoia selezionata, scegline una
+urlbar-searchmode-dropmarker =
+    .tooltiptext = Scegli un motore di ricerca
+urlbar-searchmode-bookmarks =
+    .label = Segnalibri
+urlbar-searchmode-tabs =
+    .label = Schede
+urlbar-searchmode-history =
+    .label = Cronologia
+urlbar-searchmode-actions =
+    .label = Azioni
+urlbar-searchmode-exit-button =
+    .tooltiptext = Chiudi
+
+urlbar-searchmode-popup-description = Adesso cerca con:
+urlbar-searchmode-popup-search-settings = Impostazioni ricerca
 
 # Label prompting user to search with a particular search engine.
 #  $engine (String): the name of a search engine that searches a specific site
@@ -948,6 +971,10 @@ data-reporting-notification-button =
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = Navigazione anonima
 
+# Tooltip for the indicator shown in the private browsing window titlebar.
+private-browsing-indicator-tooltip =
+    .tooltiptext = Navigazione anonima
+
 # Tooltip for the indicator shown in the window titlebar when content analysis is active.
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
@@ -957,6 +984,7 @@ content-analysis-panel-title = Protezione dati
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
 content-analysis-panel-text = La tua organizzazione utilizza { $agentName } per proteggersi da eventuali perdite di dati. <a data-l10n-name="info">Ulteriori informazioni</a>
+content-analysis-panel-text-styled = La tua organizzazione utilizza <b>{ $agentName }</b> per proteggersi da eventuali perdite di dati. <a data-l10n-name="info">Ulteriori informazioni</a>
 
 ## Unified extensions (toolbar) button
 

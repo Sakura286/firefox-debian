@@ -5,7 +5,7 @@
 
 ## Generative AI (GenAI) Settings section
 
-genai-settings-chat-description = Foeget de chatbot fan jo kar ta oan de sidebalke, foar rappe tagong as jo sneupje. <a data-l10n-name="connect">Kommentaar diele</a>
+genai-settings-chat-description = Foeget de chatbot fan jo kar ta oan de sidebalke, foar rappe tagong as jo sneupe. <a data-l10n-name="connect">Kommentaar diele</a>
 genai-settings-chat-choose = Kies in chatbot
 genai-settings-chat-choose-one-menuitem =
     .label = Kies ien…
@@ -101,6 +101,9 @@ genai-onboarding-claude-learn = Mear ynfo oer Claude
 genai-onboarding-chatgpt-tooltip =
     .title = ChatGPT
 genai-onboarding-chatgpt-learn = Mear ynfo oer ChatGPT
+genai-onboarding-copilot-tooltip =
+    .title = Copilot
+genai-onboarding-copilot-learn = Mear ynfo oer Copilot
 genai-onboarding-gemini-tooltip =
     .title = Google Gemini
 genai-onboarding-gemini-learn = Mear ynfo oer Gemini
@@ -123,11 +126,15 @@ genai-onboarding-claude-price = Fergeze en betelle opsjes; account nedich
 genai-onboarding-chatgpt-generate = Tekst, ôfbyldingen en koade generearje
 genai-onboarding-chatgpt-analyze = Dokuminten en ôfbyldingen analysearje
 genai-onboarding-chatgpt-price = Fergeze en betelle opsjes; account nedich foar guon lannen en taken
+genai-onboarding-copilot-generate = Tekst, ôfbyldingen en koade generearje
+genai-onboarding-copilot-analyze = Ofbyldingen analysearje
+genai-onboarding-copilot-price = Fergeze en betelle opsjes; account nedich foar guon taken
 genai-onboarding-gemini-generate = Tekst, ôfbyldingen en koade generearje
 genai-onboarding-gemini-analyze = Ofbyldingen (fergees) en dokuminten (betelle) analysearje
 genai-onboarding-gemini-price = Fergeze en betelle opsjes; account nedich
 genai-onboarding-huggingchat-generate = Tekst en koade generearje
 genai-onboarding-huggingchat-switch = Skeakelje tusken in ferskaat oan iepen modellen
+genai-onboarding-huggingchat-price-2 = Fergees; account nedich nei in bepaald oantal oanfragen
 genai-onboarding-huggingchat-price = Fergees; account nedich foar guon taken
 genai-onboarding-lechat-generate = Tekst en koade generearje
 genai-onboarding-lechat-price = Fergees; account nedich

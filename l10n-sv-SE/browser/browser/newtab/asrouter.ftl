@@ -246,6 +246,9 @@ device-migration-fxa-spotlight-older-device-primary-button = Skapa ett konto
 device-migration-fxa-spotlight-getting-new-device-header-2 = Tänker du skaffa en ny enhet i framtiden?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Följ några enkla steg för att ta med dig dina bokmärken, historik och lösenord när du kommer igång med en ny enhet.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Hur man säkerhetskopierar mina data
+device-migration-fxa-spotlight-sync-header = Surfa utan att missa något viktigt
+device-migration-fxa-spotlight-sync-body = Synkronisera all din viktiga information med kryptering — som bokmärken och lösenord. Du kan hämta allt var som helst där du använder { -brand-product-name }.
+device-migration-fxa-spotlight-sync-primary-button = Kom igång
 
 ## Set as Default PDF Reader Infobar
 
@@ -300,3 +303,16 @@ root-certificate-succession-infobar-secondary-button =
 fxa-menu-message-close-button =
     .title = Stäng
     .aria-label = Stäng
+fxa-menu-message-sign-up-button = Registrera dig
+fxa-menu-message-sync-devices-primary-text = Synka alla dina enheter
+fxa-menu-message-sync-devices-secondary-text = Få din information direkt — som bokmärken och lösenord — överallt där du använder { -brand-short-name }.
+fxa-menu-message-sync-devices-collapsed-text = Synka alla dina enheter
+fxa-menu-message-backup-data-primary-text = Säkerhetskopiera din webbläsardata
+fxa-menu-message-backup-data-secondary-text = Skydda automatiskt bokmärken, lösenord och annan information på alla dina enheter.
+fxa-menu-message-backup-data-collapsed-text = Säkerhetskopiera webbläsardata
+fxa-menu-message-backup-sync-primary-text = Håll din data säker och synkroniserad
+fxa-menu-message-backup-sync-secondary-text = Synkronisering säkerhetskopierar det mesta av din data så att du kan komma åt den överallt där du använder { -brand-short-name }.
+fxa-menu-message-backup-sync-collapsed-text = Synka och säkerhetskopiera data
+fxa-menu-message-mobile-primary-text = Skicka flikar till din telefon
+fxa-menu-message-mobile-secondary-text = Fortsätt där du slutade direkt när du synkroniserar dina flikar med en mobil enhet.
+fxa-menu-message-mobile-collapsed-text = Synka med din telefon

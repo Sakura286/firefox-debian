@@ -252,6 +252,9 @@ device-migration-fxa-spotlight-older-device-primary-button = Konto załožyś
 device-migration-fxa-spotlight-getting-new-device-header-2 = Nowy rěd we wašom pśichoźe?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Slědujśo mało jadnorym kšacam, aby swóje cytańske znamjenja, historiju a gronidła sobu wzeł, gaž na nowem rěźe zachopinaśo.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Kak mógu swóje daty zawěsćiś
+device-migration-fxa-spotlight-sync-header = Pśeglědujśo bźez wokomuźenja
+device-migration-fxa-spotlight-sync-body = Synchronizěrujśo wšykne waše wažne informacije z koděrowanim – na pśikład cytańske znamjenja a gronidła. Móžośo wykno tam śěgnuś, źož { -brand-product-name } wužywaśo.
+device-migration-fxa-spotlight-sync-primary-button = Prědne kšace
 
 ## Set as Default PDF Reader Infobar
 
@@ -306,3 +309,16 @@ root-certificate-succession-infobar-secondary-button =
 fxa-menu-message-close-button =
     .title = Zacyniś
     .aria-label = Zacyniś
+fxa-menu-message-sign-up-button = Registrěrowaś
+fxa-menu-message-sync-devices-primary-text = Synchronizěrujśo wšykne swóje rědy
+fxa-menu-message-sync-devices-secondary-text = Wobstarajśo se ned swóje informacije – na pśikład swóje cytańske znamjenja a gronidła – wšuźi, źož { -brand-short-name } wužywaśo.
+fxa-menu-message-sync-devices-collapsed-text = Synchronizěrujśo wšykne swóje rědy
+fxa-menu-message-backup-data-primary-text = Zawěsććo swóje daty wobglědowaka
+fxa-menu-message-backup-data-secondary-text = Šćitajśo awtomatiski cytańske znamjenja, gronidła a druge informacije na wšych swójich rědach.
+fxa-menu-message-backup-data-collapsed-text = Zawěsććo daty wobglědowaka
+fxa-menu-message-backup-sync-primary-text = Źaržćo swóje daty wěste a synchronizěrowane
+fxa-menu-message-backup-sync-secondary-text = Synchronizacija nejwěcej wašych datow zawěsćujo, aby wy k nim wšuźi pśistup měł, źož { -brand-short-name } wužywaśo.
+fxa-menu-message-backup-sync-collapsed-text = Daty synchronizěrowaś a zawěsćiś
+fxa-menu-message-mobile-primary-text = Sćelśo rejtariki na telefon
+fxa-menu-message-mobile-secondary-text = Cyńśo tam dalej, źož sćo ned zastał, gaž swóje rejtariki z mobilnym rědom synchronizěrujośo.
+fxa-menu-message-mobile-collapsed-text = Ze swójim telefonom synchronizěrowaś

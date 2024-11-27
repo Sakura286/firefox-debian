@@ -249,6 +249,9 @@ device-migration-fxa-spotlight-older-device-primary-button = Создать ак
 device-migration-fxa-spotlight-getting-new-device-header-2 = Собираетесь перейти на новое устройство?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Выполните несколько простых шагов, чтобы перенести свои закладки, историю и пароли, когда начнете работу на новом устройстве.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Как сделать резервную копию моих данных
+device-migration-fxa-spotlight-sync-header = Сёрфите, не пропуская ни секунды
+device-migration-fxa-spotlight-sync-body = Синхронизируйте всю важную информацию, такую как закладки и пароли, с помощью шифрования. Вы можете просматривать всё, где бы вы ни использовали { -brand-product-name }.
+device-migration-fxa-spotlight-sync-primary-button = Начало работы
 
 ## Set as Default PDF Reader Infobar
 
@@ -303,3 +306,16 @@ root-certificate-succession-infobar-secondary-button =
 fxa-menu-message-close-button =
     .title = Закрыть
     .aria-label = Закрыть
+fxa-menu-message-sign-up-button = Зарегистрироваться
+fxa-menu-message-sync-devices-primary-text = Синхронизируйте все свои устройства
+fxa-menu-message-sync-devices-secondary-text = Мгновенно получайте доступ к вашей информации — закладкам и паролям — везде, где бы вы ни использовали { -brand-short-name }.
+fxa-menu-message-sync-devices-collapsed-text = Синхронизируйте все свои устройства
+fxa-menu-message-backup-data-primary-text = Создайте резервную копию данных браузера
+fxa-menu-message-backup-data-secondary-text = Автоматически защищайте закладки, пароли и другую информацию на всех ваших устройствах.
+fxa-menu-message-backup-data-collapsed-text = Создайте резервную копию данных браузера
+fxa-menu-message-backup-sync-primary-text = Обеспечьте безопасность и синхронизацию своих данных
+fxa-menu-message-backup-sync-secondary-text = Синхронизация создает резервные копии большей части ваших данных, чтобы вы могли получить к ним доступ, где бы вы ни использовали { -brand-short-name }.
+fxa-menu-message-backup-sync-collapsed-text = Синхронизация и резервное копирование данных
+fxa-menu-message-mobile-primary-text = Отправляйте вкладки на телефон
+fxa-menu-message-mobile-secondary-text = Мгновенно продолжайте с того места, на котором остановились, когда вы синхронизируете вкладки с мобильным устройством.
+fxa-menu-message-mobile-collapsed-text = Синхронизируйтесь со своим телефоном

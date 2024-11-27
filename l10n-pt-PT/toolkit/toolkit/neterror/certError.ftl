@@ -18,6 +18,9 @@ cert-error-trust-signature-algorithm-disabled = O certificado não é de confian
 cert-error-trust-expired-issuer = O certificado não é de confiança porque o certificado do emissor expirou.
 cert-error-trust-self-signed = O certificado não é de confiança porque é auto-assinado.
 cert-error-trust-symantec = Certificados emitidos por GeoTrust, RapidSSL, Symantec, Thawte, e VeriSign não são mais considerados seguros porque estas autoridades de certificados não seguiram práticas de segurança no passado.
+# Variables:
+#   $hostname (string) - Hostname of the website with cert error.
+cert-error-trust-certificate-transparency = O { -brand-short-name } não confia em { $hostname } porque este não conseguiu demonstrar que cumpre os requisitos de transparência do certificado público.
 cert-error-untrusted-default = O certificado não vem de uma fonte confiável.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -68,6 +71,8 @@ open-in-new-window-for-csp-or-xfo-error = Abrir site numa nova janela
 # Variables:
 #   $hostname (string) - Hostname of the website blocked by csp or xfo error.
 csp-xfo-blocked-long-desc = Para proteger a sua segurança, { $hostname } não permitirá que o { -brand-short-name } apresente a página se a mesma for incorporada noutro site. Para ver esta página, deve abrir a mesma numa nova janela.
+fp-certerror-view-certificate-link = Ver o certificado do site
+fp-certerror-return-to-previous-page-recommended-button = Retroceder (recomendado)
 
 ## Messages used for certificate error titles
 
@@ -109,3 +114,13 @@ networkProtocolError-title = Erro de protocolo de rede
 nssBadCert-title = Aviso: Potencial risco de segurança à frente
 nssBadCert-sts-title = Não se ligou: potencial problema de segurança
 certerror-mitm-title = Software está a impedir o { -brand-short-name } de se ligar em segurança a este site
+
+## Felt Privacy V1 Strings
+
+fp-certerror-advanced-title = Avançadas
+fp-certerror-advanced-button = Avançadas
+fp-certerror-hide-advanced-button = Ocultar avançadas
+
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+

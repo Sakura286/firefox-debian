@@ -104,8 +104,12 @@ appmenu-fxa-sync-and-save-data2 = Sincronizza e salva i dati
 appmenu-fxa-signed-in-label = Accedi
 appmenu-fxa-setup-sync =
     .label = Attiva sincronizzazione…
+appmenu-fxa-setup-sync-new = Attiva
 appmenuitem-save-page =
     .label = Salva pagina con nome…
+
+appmenuitem-fxa-sync-off-title = La sincronizzazione è disattivata
+appmenuitem-fxa-sync-off-description = Proteggi e accedi ai tuoi segnalibri, password e altri dati ovunque ti trovi.
 
 ## What's New panel in App menu.
 
@@ -278,3 +282,13 @@ appmenuitem-relay-description = Mantieni al sicuro il tuo indirizzo email e tele
 appmenuitem-vpn-title = { -mozilla-vpn-brand-name }
 appmenuitem-vpn-description = Proteggi la tua attività online
 
+## Profiles panel
+
+appmenu-profiles = Profili
+appmenu-other-profiles = Altri profili
+appmenu-manage-profiles =
+    .label = Gestisci i profili
+appmenu-create-profile =
+    .label = Nuovo profilo
+appmenu-edit-profile =
+    .aria-label = Modifica profilo

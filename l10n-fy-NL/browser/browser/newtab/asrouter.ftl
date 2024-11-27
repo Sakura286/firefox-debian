@@ -246,6 +246,9 @@ device-migration-fxa-spotlight-older-device-primary-button = In account oanmeits
 device-migration-fxa-spotlight-getting-new-device-header-2 = Nij apparaat yn de takomst?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Folgje in pear ienfâldige stappen om jo blêdwizers, skiednis en wachtwurden mei te nimmen as jo begjinne mei in nij apparaat.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Hoe meitsje in reservekopy fan myn gegevens
+device-migration-fxa-spotlight-sync-header = Sneup sûnder ek mar wat te missen
+device-migration-fxa-spotlight-sync-body = Syngronisearje al jo wichtige gegevens mei fersifering – lykas blêdwizers en wachtwurden. Jo kinne alles wêr’t jo { -brand-product-name } brûke ophelje.
+device-migration-fxa-spotlight-sync-primary-button = Begjinne
 
 ## Set as Default PDF Reader Infobar
 
@@ -300,3 +303,16 @@ root-certificate-succession-infobar-secondary-button =
 fxa-menu-message-close-button =
     .title = Slute
     .aria-label = Slute
+fxa-menu-message-sign-up-button = Registrearje
+fxa-menu-message-sync-devices-primary-text = Al jo apparaten syngronisearje
+fxa-menu-message-sync-devices-secondary-text = Untfang daliks jo gegevens – lykas blêdwizers en wachtwurden – oeral wêr’t jo { -brand-short-name } brûke.
+fxa-menu-message-sync-devices-collapsed-text = Al jo apparaten syngronisearje
+fxa-menu-message-backup-data-primary-text = In reservekopy fan jo browsergegevens meitsje
+fxa-menu-message-backup-data-secondary-text = Beskermje automatysk blêdwizers, wachtwurden en oare gegevens op al jo apparaten.
+fxa-menu-message-backup-data-collapsed-text = Reservekopy fan jo browsergegevens meitsje
+fxa-menu-message-backup-sync-primary-text = Hâld jo gegevens feilich en syngronisearre
+fxa-menu-message-backup-sync-secondary-text = Syngronisaasje makket in reservekopy fan de measte fan jo gegevens, sadat jo oeral tagong krije kinne wêr’t jo { -brand-short-name } brûke.
+fxa-menu-message-backup-sync-collapsed-text = Gegevens syngronisearje en der in reservekopy fan meitsje
+fxa-menu-message-mobile-primary-text = Ljepblêden nei jo telefoan ferstjoere
+fxa-menu-message-mobile-secondary-text = Gean daliks fierder wêr’t jo bleaun wiene wannear’t jo jo ljepblêden syngronisearje mei in mobyl apparaat.
+fxa-menu-message-mobile-collapsed-text = Syngronisearje mei jo telefoan

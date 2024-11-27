@@ -16,6 +16,7 @@ genai-settings-chat-copilot-links = Copilot’u seçtiğinizde <a data-l10n-name
 genai-settings-chat-gemini-links = Google Gemini’ı seçtiğinizde <a data-l10n-name="link1">Google Hizmet Koşulları</a>, <a data-l10n-name="link2">Üretken YZ Yasak Kullanım Politikası</a> ve <a data-l10n-name="link3">Gemini Uygulamaları Gizlilik Bildirimi</a>’ni kabul etmiş sayılırsınız.
 genai-settings-chat-huggingchat-links = HuggingChat’i seçtiğinizde <a data-l10n-name="link1">HuggingChat Gizlilik Bildirimi</a> ve <a data-l10n-name="link2">Hugging Face Gizlilik İlkeleri</a>’ni kabul etmiş sayılırsınız.
 genai-settings-chat-lechat-links = Le Chat Mistral’ı seçtiğinizde Mistral AI <a data-l10n-name="link1">Hizmet Koşulları</a> ve <a data-l10n-name="link2">Gizlilik Politikası</a>’nı kabul etmiş sayılırsınız.
+genai-settings-chat-localhost-links = { -vendor-short-name } inovasyon grubundan <a data-l10n-name="link1">llamafile</a> gibi özel yerel sohbet botunuzu kullanabilirsiniz.
 genai-settings-chat-shortcuts =
     .description = Bir metni seçtiğinizde istem kısayollarını görüntüler. { -brand-short-name }, seçtiğiniz metni, sayfa başlığını ve isteminizi sohbet botuna gönderir.
     .label = Metin seçtiğimde istemleri göster
@@ -89,6 +90,9 @@ genai-options-about-chatbot =
 
 ## Chatbot onboarding
 
+genai-onboarding-header = Gezinirken içerikleri özetleyin, yeni fikirler üretin ve daha fazlasını yapın
+# "Switch anytime" refers to allowing the user to switch to a different chatbot.
+genai-onboarding-description = { -brand-short-name } kenar çubuğunda kullanmak istediğiniz yapay zekâ sohbet botunu seçin. Seçtiğiniz sohbet botuyla ilgili ayrıntıları da görebilirsiniz. İstediğiniz zaman sohbet botunuzu değiştirebilirsiniz. <a data-l10n-name="learn-more">Daha fazla bilgi alın</a>
 genai-onboarding-primary = İleri
 genai-onboarding-secondary = Kapat
 genai-onboarding-claude-tooltip =
@@ -97,6 +101,9 @@ genai-onboarding-claude-learn = Claude hakkında bilgi alın
 genai-onboarding-chatgpt-tooltip =
     .title = ChatGPT
 genai-onboarding-chatgpt-learn = ChatGPT hakkında bilgi alın
+genai-onboarding-copilot-tooltip =
+    .title = Copilot
+genai-onboarding-copilot-learn = Copilot hakkında bilgi alın
 genai-onboarding-gemini-tooltip =
     .title = Google Gemini
 genai-onboarding-gemini-learn = Gemini hakkında bilgi alın
@@ -119,11 +126,15 @@ genai-onboarding-claude-price = Ücretsiz ve ücretli seçenekler: Hesap açman�
 genai-onboarding-chatgpt-generate = Metin, görsel ve kod oluşturma
 genai-onboarding-chatgpt-analyze = Belgeleri ve görselleri analiz etme
 genai-onboarding-chatgpt-price = Ücretsiz ve ücretli seçenekler: Bazı ülkeler ve görevler için hesap açmanız gerekir
+genai-onboarding-copilot-generate = Metin, görsel ve kod oluşturma
+genai-onboarding-copilot-analyze = Görselleri analiz etme
+genai-onboarding-copilot-price = Ücretsiz ve ücretli seçenekler: Bazı görevler için hesap açmanız gerekir
 genai-onboarding-gemini-generate = Metin, görsel ve kod oluşturma
 genai-onboarding-gemini-analyze = Görselleri analiz etme (ücretsiz) ve belgeleri analiz etme (ücretli)
 genai-onboarding-gemini-price = Ücretsiz ve ücretli seçenekler: Hesap açmanız gerekir
 genai-onboarding-huggingchat-generate = Metin ve kod oluşturma
 genai-onboarding-huggingchat-switch = Farklı açık modeller arasında geçiş yapma
+genai-onboarding-huggingchat-price-2 = Ücretsiz: Belirli sayıda istekten sonra hesap açmanız gerekir
 genai-onboarding-huggingchat-price = Ücretsiz: Bazı görevler için hesap açmanız gerekir
 genai-onboarding-lechat-generate = Metin ve kod oluşturma
 genai-onboarding-lechat-price = Ücretsiz: Hesap açmanız gerekir

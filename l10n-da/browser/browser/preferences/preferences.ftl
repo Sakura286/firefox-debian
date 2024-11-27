@@ -642,6 +642,10 @@ search-show-suggestions-url-bar-option =
     .label = Vis søgeforslag i adressefeltet
     .accesskey = a
 # With this option enabled, on the search results page
+# the URL will be replaced by the search terms in the address bar.
+search-show-search-term-option-2 =
+    .label = Vis søgestrenge i adressefeltet på resultatsider
+# With this option enabled, on the search results page
 # the URL will be replaced by the search terms in the address bar
 # when using the current default search engine.
 search-show-search-term-option =
@@ -784,6 +788,9 @@ sync-currently-syncing-creditcards = Betalingskort
 sync-currently-syncing-payment-methods = Betalingsmetoder
 sync-currently-syncing-addons = Tilføjelser
 sync-currently-syncing-settings = Indstillinger
+sync-manage-options =
+    .label = Håndter synkronisering…
+    .accesskey = H
 sync-change-options =
     .label = Skift…
     .accesskey = S
@@ -836,6 +843,13 @@ sync-engine-settings =
     .label = Indstillinger
     .tooltiptext = Generelle indstillinger, samt indstillinger for privatliv og sikkerhed, som du har ændret
     .accesskey = I
+sync-choose-what-to-sync-dialog4 =
+    .title = Håndter, hvad som skal synkroniseres til dine tilknyttede enheder
+    .style = min-width: 36em;
+    .buttonlabelaccept = Gem
+    .buttonaccesskeyaccept = G
+    .buttonlabelextra2 = Afbryd forbindelse…
+    .buttonaccesskeyextra2 = r
 
 ## The device name controls.
 

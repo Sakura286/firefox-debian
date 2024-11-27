@@ -796,6 +796,9 @@ sync-currently-syncing-creditcards = Kreditne karty
 sync-currently-syncing-payment-methods = Płaćenske metody
 sync-currently-syncing-addons = Přidatki
 sync-currently-syncing-settings = Nastajenja
+sync-manage-options =
+    .label = Synchronizaciju rjadować…
+    .accesskey = S
 sync-change-options =
     .label = Změnić…
     .accesskey = Z
@@ -848,6 +851,13 @@ sync-engine-settings =
     .label = Nastajenja
     .tooltiptext = Powšitkowne nastajenja a nastajenja priwatnosće a wěstoty su so změnili
     .accesskey = N
+sync-choose-what-to-sync-dialog4 =
+    .title = Rjadujće daty synchronizacijow na wšěch wašich zwjazanych gratach
+    .style = min-width: 36em;
+    .buttonlabelaccept = Składować
+    .buttonaccesskeyaccept = S
+    .buttonlabelextra2 = Zwisk dźělić…
+    .buttonaccesskeyextra2 = Z
 
 ## The device name controls.
 

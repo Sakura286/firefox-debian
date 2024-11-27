@@ -788,6 +788,9 @@ sync-currently-syncing-creditcards = Несиелік карталар
 sync-currently-syncing-payment-methods = Төлем әдістері
 sync-currently-syncing-addons = Қосымшалар
 sync-currently-syncing-settings = Баптаулар
+sync-manage-options =
+    .label = Синхрондауды басқару…
+    .accesskey = б
 sync-change-options =
     .label = Өзгерту…
     .accesskey = з
@@ -840,6 +843,13 @@ sync-engine-settings =
     .label = Баптаулар
     .tooltiptext = Сіз өзгерткен Жалпы, Жекелік және Қауіпсіздік баптаулары
     .accesskey = п
+sync-choose-what-to-sync-dialog4 =
+    .title = Барлық қосылған құрылғыларда синхрондалатын деректерді басқарыңыз
+    .style = min-width: 36em;
+    .buttonlabelaccept = Сақтау
+    .buttonaccesskeyaccept = С
+    .buttonlabelextra2 = Байланысты үзу…
+    .buttonaccesskeyextra2 = з
 
 ## The device name controls.
 

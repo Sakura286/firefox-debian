@@ -9,9 +9,22 @@ profile-window-body = Preserva tu labor e navigation personal, includite cosas c
 profile-window-checkbox-label =
     .label = Monstrar isto quando { -brand-short-name } se aperi
 profile-window-create-profile = Crear un profilo
+profile-card-edit-button =
+    .title = Rediger le profilo
+    .aria-label = Rediger le profilo
+profile-card-delete-button =
+    .title = Deler le profilo
+    .aria-label = Deler le profilo
+# Variables
+#   $profileName (string) - The name of the profile
+profile-card =
+    .title = Aperir { $profileName }
+    .aria-label = Aperir { $profileName }
 # Variables
 #   $number (number) - The number of the profile
 default-profile-name = Profilo: { $number }
+# The word 'original' is used in the sense that it is the initial or starting profile when you install Firefox.
+original-profile-name = Profilo original
 edit-profile-page-title = Rediger le profilo
 edit-profile-page-header = Redige tu profilo
 edit-profile-page-profile-name-label = Nomine del profilo

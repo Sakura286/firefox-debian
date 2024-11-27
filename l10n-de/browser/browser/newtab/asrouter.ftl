@@ -304,3 +304,35 @@ fxa-menu-message-close-button =
     .title = Schließen
     .aria-label = Schließen
 fxa-menu-message-sign-up-button = Registrieren
+fxa-menu-message-sync-devices-primary-text = Synchronisiere all deine Geräte
+fxa-menu-message-sync-devices-secondary-text = Greife sofort auf deine Inhalte – wie Lesezeichen und Passwörter – zu. Überall wo du { -brand-short-name } verwendest.
+fxa-menu-message-sync-devices-collapsed-text = Synchronisiere all deine Geräte
+fxa-menu-message-backup-data-primary-text = Sichere deine Browser-Daten
+fxa-menu-message-backup-data-secondary-text = Automatisch Lesezeichen, Passwörter und andere Daten auf all deinen Geräten sichern.
+fxa-menu-message-backup-data-collapsed-text = Sichere deine Browser-Daten
+fxa-menu-message-backup-sync-primary-text = Deine Daten – sicher und synchronisiert
+fxa-menu-message-backup-sync-secondary-text = Sicher deine Daten, sodass du überall darauf zugreifen kannst, wo du { -brand-short-name } verwenden.
+fxa-menu-message-backup-sync-collapsed-text = Daten synchronisieren und sichern
+fxa-menu-message-mobile-primary-text = Tabs an dein Handy senden
+fxa-menu-message-mobile-secondary-text = Mache genau dort weiter, wo du aufgehört hast – sofort, wenn du deine Tabs mit einem mobilen Gerät synchronisierst.
+fxa-menu-message-mobile-collapsed-text = Mit deinem Handy synchronisieren
+
+## Multi-CTA Fox Doodle Spotlight
+
+multi-cta-fox-doodle-title = Willkommen zurück
+multi-cta-fox-doodle-set-default-checkbox = { -brand-short-name } als Standardbrowser festlegen
+multi-cta-fox-doodle-pin-startmenu-checkbox = { -brand-short-name } an Startmenü anheften
+multi-cta-fox-doodle-pin-checkbox =
+    { PLATFORM() ->
+        [macos] { -brand-short-name } im Dock behalten
+       *[other] { -brand-short-name } an Taskleiste anheften
+    }
+multi-cta-fox-doodle-start-browsing-primary-button-label = Lossurfen
+multi-cta-fox-doodle-main-browser-primary-button-label = { -brand-short-name } als meinen Hauptbrowser festlegen
+multi-cta-fox-doodle-quick-reminder-subtitle = Hier eine schnelle Erinnerung: deinen Lieblings-Browser mit Fokus auf Privatsphäre kannst du auch mit nur einem Klick aufrufen.
+multi-cta-fox-doodle-privacy-focused-subtitle =
+    { PLATFORM() ->
+        [macos] Halte deinen Lieblings-Browser mit Fokus auf Privatsphäre stets griffbereit. Lege { -brand-short-name } als Standardbrowser zum Öffnen von Links fest und behalte ihn im Dock.
+       *[other] Halte deinen Lieblings-Browser mit Fokus auf Privatsphäre stets griffbereit. Lege { -brand-short-name } als Standardbrowser zum Öffnen von Links fest und hefte ihn an deine Taskleiste.
+    }
+multi-cta-fox-doodle-msix-privacy-focused-subtitle = Halte deinen Lieblings-Browser mit Fokus auf Privatsphäre stets griffbereit. Lege { -brand-short-name } als Standardbrowser zum Öffnen von Links fest und hefte ihn an deine Taskleiste und dein Startmenü.

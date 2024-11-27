@@ -168,6 +168,9 @@ firefoxview-search-text-box-history =
 firefoxview-search-text-box-recentlyclosed =
     .placeholder = Bilatu itxitako azken fitxak
 # Placeholder for the input field to search in tabs from other devices ("search" is a verb).
+firefoxview-search-text-box-tabs =
+    .placeholder = Bilatu fitxak
+# Placeholder for the input field to search in tabs from other devices ("search" is a verb).
 firefoxview-search-text-box-syncedtabs =
     .placeholder = Bilatu sinkronizatutako fitxak
 # Placeholder for the input field to search in open tabs ("search" is a verb).
@@ -245,6 +248,7 @@ firefoxview-import-history-description = Egizu { -brand-short-name } zure nabiga
 
 firefoxview-recentlyclosed-empty-header = Azkarregi itxi duzu fitxa?
 firefoxview-recentlyclosed-empty-description = Itxitako azken fitxak hemen aurkituko dituzu eta hauek berriz irekitzeko aukera duzu.
+firefoxview-recentlyclosed-empty-description-two = Fitxa zaharragoak aurkitzeko, ikusi zure <a data-l10n-name="history-url">nabigatze-historia</a>.
 
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 
@@ -261,8 +265,14 @@ firefoxview-tabs =
 
 firefoxview-opentabs-pinned-tab =
     .title = Aldatu { $tabTitle } fitxara
+# This tooltip will be shown for a pinned tab whose URL is currently bookmarked.
+firefoxview-opentabs-bookmarked-pinned-tab =
+    .title = Aldatu { $tabTitle } fitxara (laster-marka)
 
 ## These tooltips will be displayed when hovering over an unpinned Open Tab
 ## Variables:
 ##   $url (string) - URL of tab that will be opened when selected
 
+# This tooltip will be shown for an unpinned tab whose URL is currently bookmarked.
+firefoxview-opentabs-bookmarked-tab =
+    .title = { $url } (laster-marka)

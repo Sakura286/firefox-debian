@@ -71,7 +71,12 @@ app-basics-location-service-key-google = Google ključ za usluge lokacije
 app-basics-safebrowsing-key-google = Google ključ za sigurno pregledavanje
 app-basics-key-mozilla = Mozilla ključ za usluge lokacije
 app-basics-safe-mode = Sigurni modus
+app-basics-memory-size = Veličina memorije (RAM)
 app-basics-disk-available = Dostupna memorija na disku
+# Variables:
+#   $value (number) - Amount of data being stored
+#   $unit (string) - The unit of data being stored (e.g. MB)
+app-basics-data-size = { $value } { $unit }
 show-dir-label =
     { PLATFORM() ->
         [macos] Prikaži u Finderu
@@ -106,7 +111,13 @@ graphics-window-protocol = Protokol prozora
 # Desktop environment in use on Linux (e.g. GNOME, KDE, XFCE, etc).
 graphics-desktop-environment = Radno okruženje
 place-database-title = Baza podataka mjesta
+place-database-stats = Statistika
 place-database-stats-show = Prikaži statistiku
+place-database-stats-hide = Sakrij statistiku
+place-database-stats-size-kib = Veličina (KiB)
+place-database-stats-size-perc = Veličina (%)
+place-database-stats-efficiency-perc = Učinkovitost (%)
+place-database-stats-sequentiality-perc = Sekvencijalnost (%)
 place-database-integrity = Cjelovitost
 place-database-verify-integrity = Provjeri cjelovitost
 a11y-title = Pristupačnost
@@ -157,6 +168,9 @@ media-capabilities-enumerate = Popis unosa baze podataka
 
 ## Codec support table
 
+media-codec-support-codec-name = Ime kodeka
+media-codec-support-supported = Podržano
+media-codec-support-unsupported = Nepodržano
 media-codec-support-lack-of-extension = Instaliraj proširenje
 
 ## Media Content Decryption Modules (CDM)
@@ -324,6 +338,10 @@ launcher-process-status-unknown = Nepoznato stanje
 # $remoteWindows (integer) - Number of remote windows
 # $totalWindows (integer) - Number of total windows
 multi-process-windows = { $remoteWindows }/{ $totalWindows }
+# Variables
+# $fissionWindows (integer) - Number of remote windows
+# $totalWindows (integer) - Number of total windows
+fission-windows = { $fissionWindows }/{ $totalWindows }
 fission-status-experiment-control = Onemogućio eksperiment
 fission-status-experiment-treatment = Aktivirano od eksperimenta
 fission-status-disabled-by-e10s-env = Onemogućilo okruženje
@@ -389,6 +407,10 @@ pointing-device-touchscreen = Ekran na dodir
 
 ## Content Analysis (DLP)
 
+# DLP stands for Data Loss Prevention, an industry term for external software
+# that enterprises can set up to prevent sensitive data from being transferred
+# to external websites.
+content-analysis-title = Analiza sadržaja (DLP)
 content-analysis-active = Aktivno
 content-analysis-connected-to-agent = Povezano s agentom
 content-analysis-agent-path = Putanja agenta

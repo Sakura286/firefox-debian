@@ -27,6 +27,22 @@ genai-settings-chat-shortcuts =
 ## have character restrictions and being direct reduces the chance for misinterpretation.
 ## When localizing, please be concise and direct, but not at the expense of losing meaning.
 
+# Prompt purpose: help users understand what a selection covers at a glance
+genai-prompts-summarize =
+    .label = Ҷамъбаст
+    .value = Лутфан, интихобро ба воситаи забони дақиқ ва фаҳмо ҷамъбаст кунед. Сарлавҳаҳо ва рӯйхатҳоро дар ҷамъбаст истифода баред, то тавонед онҳоро тасвирбардорӣ кунед. Маъно ва тафсилоти саҳеҳро таъмин намоед.
+# Prompt purpose: make a selection easier to read
+genai-prompts-simplify =
+    .label = Сода кардани забон
+    .value = Лутфан, интихобро ба воситаи ҷумлаҳои кутоҳ ва калимаҳои содаро аз нав нависед. Маъно ва тафсилоти саҳеҳро таъмин намоед.
+# Prompt purpose: test understanding of selection in an interactive way
+genai-prompts-quiz =
+    .label = Тавассути саволнома
+    .value = Дар асоси ин интихоб ба ман саволномаро пешниҳод намоед. Аз ман саволҳои гуногунро пурсед, масалан, якчанд интихоб, дуруст ё нодуруст ва ҷавоби кутоҳ. Пеш аз гузариш ба саволи дигар, ҷавоби маро интизор шавед.
+# Prompt purpose: helps users understand words, phrases, concepts
+genai-prompts-explain =
+    .label = Маънидод
+    .value = Лутфан, маънои ин интихобро ба воситаи калимаҳои осонфаҳм фаҳмонед. Инчунин, аз мисолҳо истифода баред.
 # This prompt is added to the beginning of selection prompts sent to a chatbot.
 # $tabTitle (string) - title of the webpage
 # $selection (string) - selected text
@@ -82,6 +98,9 @@ genai-onboarding-claude-learn = Маълумоти бештар дар бора�
 genai-onboarding-chatgpt-tooltip =
     .title = ChatGPT
 genai-onboarding-chatgpt-learn = Маълумоти бештар дар бораи «ChatGPT»
+genai-onboarding-copilot-tooltip =
+    .title = Copilot
+genai-onboarding-copilot-learn = Маълумоти бештар дар бораи «Copilot»
 genai-onboarding-gemini-tooltip =
     .title = Google Gemini
 genai-onboarding-gemini-learn = Маълумоти бештар дар бораи «Gemini»
@@ -103,6 +122,9 @@ genai-onboarding-claude-price = Имконоти ройгон ва пулакӣ;
 genai-onboarding-chatgpt-generate = Эҷод кардани матн, тасвирҳо ва рамз
 genai-onboarding-chatgpt-analyze = Таҳлил кардани ҳуҷҷатҳо ва тасвирҳо
 genai-onboarding-chatgpt-price = Имконоти ройгон ва пулакӣ; ҳисоби шахсӣ барои баъзе кишварҳо ва вазифаҳо талаб карда мешавад
+genai-onboarding-copilot-generate = Эҷод кардани матн, тасвирҳо ва рамз
+genai-onboarding-copilot-analyze = Таҳлил кардани тасвирҳо
+genai-onboarding-copilot-price = Имконоти ройгон ва пулакӣ; ҳисоби шахсӣ барои баъзе вазифаҳо талаб карда мешавад
 genai-onboarding-gemini-generate = Эҷод кардани матн, тасвирҳо ва рамз
 genai-onboarding-gemini-analyze = Тасвирҳо (ройгон) ва ҳуҷҷатҳоро (пулакӣ) таҳлил кунед
 genai-onboarding-gemini-price = Имконоти ройгон ва пулакӣ; ҳисоби шахсӣ талаб карда мешавад

@@ -28,6 +28,10 @@ about-webrtc-aec-logging-toggled-off-state-msg = Журналните файло
 
 ##
 
+# The autorefresh checkbox causes a stats section to autorefresh its content when checked
+about-webrtc-auto-refresh-label = Автоматично опресняване
+# A button which forces a refresh of displayed statistics
+about-webrtc-force-refresh-button = Опресняване
 # "PeerConnection" is a proper noun associated with the WebRTC module. "ID" is
 # an abbreviation for Identifier. This string should not normally be translated
 # and is used as a data label.
@@ -140,6 +144,8 @@ about-webrtc-encoder-label = Кодер
 
 ## SSRCs are identifiers that represent endpoints in an RTP stream
 
+# This is an SSRC on the remote side of the connection that is sending RTP
+about-webrtc-remote-send-ssrc = Отдалечено изпращане на SSRC
 
 ## These are displayed on the button that shows or hides the
 ## PeerConnection configuration disclosure

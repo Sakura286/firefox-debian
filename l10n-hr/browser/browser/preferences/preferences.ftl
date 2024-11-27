@@ -131,12 +131,13 @@ set-as-my-default-browser =
     .label = Postavi kao standardni …
     .accesskey = d
 startup-restore-windows-and-tabs =
-    .label = Otvori prethodne prozore i kartice (s)
-    .accesskey = s
+    .label = Otvori prethodne prozore i kartice
+    .accesskey = O
 windows-launch-on-login =
     .label = Otvori { -brand-short-name } automatski nakon pokretanja računala
     .accesskey = O
 windows-launch-on-login-disabled = Ova je postavka deaktivirana Windows sustavu. Za mijenjanje postavke idi na <a data-l10n-name="startup-link">Aplikacije nakon pokretanja računala</a> u postavkama sustava.
+windows-launch-on-login-profile-disabled = Aktiviraj ovu postavku označavanjem polja „{ profile-manager-use-selected.label }” u prozoru „Odaberi korisnički profil”.
 startup-restore-warn-on-quit =
     .label = Upozorava te prilikom zatvaranja preglednika
 disable-extension =
@@ -144,8 +145,8 @@ disable-extension =
 preferences-data-migration-header = Uvezi podatke preglednika
 preferences-data-migration-description = Uvezi zabilješke, lozinke, povijest i podatke za automatsku ispunu u { -brand-short-name }.
 preferences-data-migration-button =
-    .label = Uvezi podatke (m)
-    .accesskey = m
+    .label = Uvezi podatke
+    .accesskey = U
 tabs-group-header = Kartice
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab kruži kroz kartice redoslijedom zadnjeg korištenja
@@ -154,8 +155,8 @@ open-new-link-as-tabs =
     .label = Otvori poveznice u karticama umjesto u novim prozorima
     .accesskey = p
 confirm-on-close-multiple-tabs =
-    .label = Potvrdi prije zatvaranja više kartica (m)
-    .accesskey = m
+    .label = Potvrdi prije zatvaranja više kartica
+    .accesskey = P
 # This string is used for the confirm before quitting preference.
 # Variables:
 #   $quitKey (string) - the quit keyboard shortcut, and formatted
@@ -163,12 +164,12 @@ confirm-on-close-multiple-tabs =
 #                       for example, in the File menu.
 confirm-on-quit-with-key =
     .label = Potvrdi prije zatvaranja s { $quitKey }
-    .accesskey = P
+    .accesskey = t
 warn-on-open-many-tabs =
     .label = Upozorava te prilikom otvaranja višestrukih kartica, što može usporiti { -brand-short-name }
     .accesskey = u
 switch-to-new-tabs =
-    .label = Kod otvaranja poveznice, slike ili medija u novoj kartici, odmah prijeđi na nju
+    .label = Pri otvaranju poveznice, slike ili medija u novoj kartici, odmah prijeđi na nju
     .accesskey = h
 show-tabs-in-taskbar =
     .label = Prikaži preglede kartica u Windows traci zadataka
@@ -275,11 +276,11 @@ preferences-text-zoom-override-warning =
 language-header = Jezik
 choose-language-description = Odaberi jezik za prikazivanje stranica
 choose-button =
-    .label = Odabir…
+    .label = Odaberi …
     .accesskey = d
 choose-browser-language-description = Odaberi jezik koji će se koristiti za prikaz izbornika, poruka i obavijesti od { -brand-short-name }-a.
 manage-browser-languages-button =
-    .label = Postavi alternative…
+    .label = Postavi alternative …
     .accesskey = l
 confirm-browser-language-change-description = Ponovo pokreni { -brand-short-name } za spremanje ove promjene
 confirm-browser-language-change-button = Primijeni i ponovo pokreni
@@ -645,6 +646,10 @@ search-show-suggestions-url-bar-option =
     .label = Prikaži prijedloge pretraživanja u rezultatima adresne trake
     .accesskey = l
 # With this option enabled, on the search results page
+# the URL will be replaced by the search terms in the address bar.
+search-show-search-term-option-2 =
+    .label = Prikaži pojmove pretraživanja u adresnoj traci na stranicama s rezultatima
+# With this option enabled, on the search results page
 # the URL will be replaced by the search terms in the address bar
 # when using the current default search engine.
 search-show-search-term-option =
@@ -787,6 +792,9 @@ sync-currently-syncing-creditcards = Kreditne kartice
 sync-currently-syncing-payment-methods = Načini plaćanja
 sync-currently-syncing-addons = Dodaci
 sync-currently-syncing-settings = Postavke
+sync-manage-options =
+    .label = Upravljaj sinkronizacijom …
+    .accesskey = U
 sync-change-options =
     .label = Promijeni …
     .accesskey = P
@@ -839,6 +847,13 @@ sync-engine-settings =
     .label = Postavke
     .tooltiptext = Općenite postavke i postavke privatnosti i sigurnosti koje ste promijenili
     .accesskey = s
+sync-choose-what-to-sync-dialog4 =
+    .title = Upravljaj svime što se sinkronizira na svim tvojim povezanim uređajima
+    .style = min-width: 36em;
+    .buttonlabelaccept = Spremi
+    .buttonaccesskeyaccept = S
+    .buttonlabelextra2 = Odspoji …
+    .buttonaccesskeyextra2 = O
 
 ## The device name controls.
 

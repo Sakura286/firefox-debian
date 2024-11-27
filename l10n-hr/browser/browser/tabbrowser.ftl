@@ -131,7 +131,7 @@ tabbrowser-confirm-open-multiple-tabs-message =
        *[other] Otvorit ćeš { $tabCount } kartice(a). Ovo bi moglo usporiti { -brand-short-name } dok se stranice učitavaju. Stvarno želiš nastaviti?
     }
 tabbrowser-confirm-open-multiple-tabs-button = Otvori kartice
-tabbrowser-confirm-open-multiple-tabs-checkbox = Upozori me kod otvaranja više kartica koje bi moglo usporiti { -brand-short-name }
+tabbrowser-confirm-open-multiple-tabs-checkbox = Upozori me pri otvaranju više kartica koje bi moglo usporiti { -brand-short-name }
 
 ## Confirmation dialog for enabling caret browsing
 
@@ -199,3 +199,11 @@ tabbrowser-manager-close-tab =
 
 ## Tab Groups
 
+tab-group-editor-title-create = Stvori grupu kartica
+tab-group-editor-title-edit = Upravljanj grupom kartica
+tab-group-editor-name-label = Ime
+tab-group-editor-name-field =
+    .placeholder = Primjer: Šoping
+tab-group-editor-cancel =
+    .label = Odustani
+    .accesskey = O

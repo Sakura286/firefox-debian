@@ -256,6 +256,15 @@ menu-bookmarks-other =
 menu-bookmarks-mobile =
     .label = Mobilne zabilješke
 
+## Profiles Menu
+
+menu-profiles =
+    .label = Profili
+menu-profiles-manage-profiles =
+    .label = Upravljaj profilima
+menu-profiles-new-profile =
+    .label = Novi profil
+
 ## Tools Menu
 
 menu-tools =
@@ -268,8 +277,8 @@ menu-tools-addons-and-themes =
     .label = Dodaci i teme
     .accesskey = a
 menu-tools-fxa-sign-in2 =
-    .label = Prijavi se (g)
-    .accesskey = g
+    .label = Prijavi se
+    .accesskey = P
 menu-tools-turn-on-sync2 =
     .label = Uključi sinkronizaciju…
     .accesskey = n

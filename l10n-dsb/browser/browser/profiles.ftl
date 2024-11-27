@@ -4,13 +4,27 @@
 
 profile-window-title = { -brand-short-name } - Wužywaŕski profil wubraś
 profile-window-heading = Wubjeŕśo profil { -brand-short-name }
+profile-window-body = Źaržćo swójo źěło a wósobinske pśeglědowanje, mjazy nimi na pśikład gronidła a cytańske znamjenja, cele separatne. Abo załožćo profile za kuždego, kenž toś ten rěd wužywa.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label =
     .label = To pokazaś, gaž se { -brand-short-name } wócynja
 profile-window-create-profile = Profil załožyś
+profile-card-edit-button =
+    .title = Profil wobźěłaś
+    .aria-label = Profil wobźěłaś
+profile-card-delete-button =
+    .title = Profil wulašowaś
+    .aria-label = Profil wulašowaś
+# Variables
+#   $profileName (string) - The name of the profile
+profile-card =
+    .title = { $profileName } wócyniś
+    .aria-label = { $profileName } wócyniś
 # Variables
 #   $number (number) - The number of the profile
 default-profile-name = Profil { $number }
+# The word 'original' is used in the sense that it is the initial or starting profile when you install Firefox.
+original-profile-name = Originalny profil
 edit-profile-page-title = Profil wobźěłaś
 edit-profile-page-header = Wobźěłajśo swój profil
 edit-profile-page-profile-name-label = Profilowe mě
@@ -24,6 +38,7 @@ edit-profile-page-duplicate-name = Profilowe mě se južo wužywa. Wopytajśo no
 edit-profile-page-profile-saved = Skłaźony
 new-profile-page-title = Nowy profil
 new-profile-page-header = Pśiměŕśo swój nowy profil
+new-profile-page-header-description = Kuždy profil swóju jadnorazowu pśeglědowańsku historiju a nastajenja wót drugich profilow separatnje chowa. Mimo togo jo mócny šćit priwatnosći { -brand-short-name } pó standarźe zmóžnjony.
 new-profile-page-learn-more = Dalšne informacije
 new-profile-page-input-placeholder =
     .placeholder = Wubjeŕśo mě ako „Źěło“ abo „Wósobinske“

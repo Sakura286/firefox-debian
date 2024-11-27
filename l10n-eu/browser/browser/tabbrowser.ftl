@@ -174,3 +174,14 @@ tabbrowser-manager-unmute-tab =
     .tooltiptext = Ez mututu fitxa
 tabbrowser-manager-close-tab =
     .tooltiptext = Itxi fitxa
+
+## Tab Groups
+
+tab-group-editor-title-create = Sortu fitxen multzoa
+tab-group-editor-title-edit = Kudeatu fitxen multzoa
+tab-group-editor-name-label = Izena
+tab-group-editor-name-field =
+    .placeholder = Adibidea: erosketak
+tab-group-editor-cancel =
+    .label = Utzi
+    .accesskey = z

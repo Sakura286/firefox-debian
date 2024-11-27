@@ -28,6 +28,8 @@ search-input-box2 =
     .style = width: 15.4em
     .placeholder = සැකසුම්වල සොයාගන්න
 managed-notice = අතිරික්සුව ඔබගේ සංවිධානය මගින් කළමනාකරණය කෙරේ.
+managed-notice-info-icon =
+    .alt = තොරතුරු
 category-list =
     .aria-label = ප්‍රවර්ග
 pane-general-title = සාමාන්‍ය
@@ -54,6 +56,7 @@ pane-experimental-description2 = වැඩිදුර වින්‍යාස 
 settings-pane-labs-title = { -firefoxlabs-brand-name }
 settings-category-labs =
     .tooltiptext = { -firefoxlabs-brand-name }
+pane-experimental-description3 = අපගේ පරීක්‍ෂාත්මක විශේෂාංග උත්සාහ කර බලන්න! සංවර්ධනය හා විකාසනය වෙමින් පවතින ඒවා { -brand-short-name } ක්‍රියා කරන ආකාරය කෙරෙහි බලපෑ හැකිය.
 pane-experimental-reset =
     .label = පෙරනිමියට ප්‍රත්‍යර්පණය
     .accesskey = R
@@ -201,6 +204,9 @@ containers-remove-alert-msg =
     }
 containers-remove-ok-button = මෙම අඩංගුව ඉවත් කරන්න
 containers-remove-cancel-button = මෙම අඩංගුව ඉවත් නොකරන්න
+settings-tabs-show-image-in-preview =
+    .label = ඔබ පටිති මතින් යන විට රූප වල පෙරදසුන් පෙන්වන්න
+    .accessKey = h
 
 ## General Section - Language & Appearance
 
@@ -558,6 +564,8 @@ home-prefs-shortcuts-by-option-sponsored =
 
 home-prefs-recommended-by-header =
     .label = { $provider } විසින් නිර්දේශිතයි
+home-prefs-recommended-by-header-generic =
+    .label = නිර්දේශිත කතා
 
 ##
 
@@ -584,6 +592,10 @@ home-prefs-recent-activity-description = මෑත අඩවි සහ අන්
 home-prefs-snippets-header =
     .label = කෙටි සටහන්
 home-prefs-snippets-description-new = { -vendor-short-name } සහ { -brand-product-name } වෙතින් ඉඟි සහ පුවත්
+home-prefs-weather-header =
+    .label = කාලගුණය
+home-prefs-weather-description = අද අනාවැකිය කෙටියෙන්
+home-prefs-weather-learn-more-link = තව දැනගන්න
 # Variables:
 #   $num (number) - Number of rows displayed
 home-prefs-sections-rows-option =
@@ -617,6 +629,10 @@ search-show-suggestions-option =
 search-show-suggestions-url-bar-option =
     .label = සෙවුම් යෝජනා ලිපින තීරුවේ පෙන්වන්න
     .accesskey = I
+# With this option enabled, on the search results page
+# the URL will be replaced by the search terms in the address bar.
+search-show-search-term-option-2 =
+    .label = ප්‍රතිඵල පිටු වල ලිපින තීරුවේ සෙවුම් පද පෙන්වන්න
 # With this option enabled, on the search results page
 # the URL will be replaced by the search terms in the address bar
 # when using the current default search engine.
@@ -698,6 +714,10 @@ sync-profile-picture =
 sync-profile-picture-with-alt =
     .tooltiptext = පැතිකඩ රූපය සංශෝධනය
     .alt = පැතිකඩ රූපය සංශෝධනය
+sync-profile-picture-account-problem =
+    .alt = ගිණුමේ පැතිකඩ රූපය
+fxa-login-rejected-warning =
+    .alt = අවවාදයයි
 sync-sign-out =
     .label = නික්මෙන්න…
     .accesskey = g
@@ -931,9 +951,11 @@ autofill-creditcard-os-dialog-message =
         [macos] ගෙවීම් ක්‍රම සඳහා සැකසුම් වෙනස් කිරීම
        *[other] { -brand-short-name } ගෙවීම් ක්‍රම සඳහා සැකසුම් වෙනස් කිරීමට උත්සාහ කරයි. මෙයට ඉඩ දීමට ඔබගේ උපාංගයේ පිවිසුම භාවිතා කරන්න.
     }
+autofill-creditcard-os-auth-dialog-caption = { -brand-full-name }
 
 ## Privacy section - Autofill
 
+pane-privacy-autofill-header = ස්වයං පිරවීම
 autofill-addresses-checkbox = ලිපින සුරැකීම හා පිරවීම
     .accesskey = a
 autofill-saved-addresses-button = සුරැකි ලිපින
@@ -1002,6 +1024,7 @@ sitedata-delete-on-close =
     .label = { -brand-short-name } වසා දැමූ විට දත්තකඩ හා අඩවි දත්ත මකන්න
     .accesskey = c
 sitedata-delete-on-close-private-browsing = ස්ථිර පෞද්ගලික පිරික්සීමේ ප්‍රකාරයේ දී, { -brand-short-name } වසන විට දත්තකඩ සහ අඩවි දත්ත සෑම විටම හිස් කෙරේ.
+sitedata-delete-on-close-private-browsing2 = ඉතිහාස සැකසුම් වලට අනුව { -brand-short-name } අතිරික්සුව වැසූ විගස ඔබගේ වාරයේ දත්තකඩ සහ අඩවි දත්ත මැකෙනු ඇත.
 sitedata-allow-cookies-option =
     .label = දත්තකඩ හා අඩවි දත්ත පිළිගන්න
     .accesskey = A
@@ -1041,10 +1064,13 @@ cookie-banner-handling-description = { -brand-short-name } සහාය දක�
 
 ## Privacy Section - Cookie Banner Blocking
 
+cookie-banner-blocker-header = දත්තකඩ පතාක අවහිරය
 cookie-banner-blocker-description = පෞද්ගලික පිරික්සුම් ප්‍රකාරයේ දත්තකඩ භාවිතා කළ හැකිදැයි අඩවියක් අසන විට { -brand-short-name } ස්වයංක්‍රීයව ප්‍රතික්ෂේප කරයි. සහාය දක්වන අඩවි වලට පමණි.
 cookie-banner-learn-more = තව දැනගන්න
 forms-handle-cookie-banners =
     .label = දත්තකඩ පතාක අවම කරන්න
+cookie-banner-blocker-checkbox-label =
+    .label = දත්තකඩ පතාක ස්වයංක්‍රීයව ප්‍රතික්‍ෂේප කරන්න
 
 ## Privacy Section - Address Bar
 
@@ -1312,13 +1338,20 @@ space-alert-under-5gb-message2 = <strong>{ -brand-short-name } සඳහා ත�
 
 httpsonly-header = HTTPS-පමණි ප්‍රකාරය
 httpsonly-description = HTTPS මගින් { -brand-short-name } හා ඔබ ගොඩවදින අඩවි අතර ආරක්‍ෂිත, සංකේතිත සම්බන්ධතාවයක්  ගොඩනගයි. බොහෝ අඩවි HTTPS සඳහා සහාය දක්වයි. HTTPS-පමණි ප්‍රකාරය සබල කර ඇත්නම්, { -brand-short-name } සියළුම සම්බන්ධතා HTTPS වෙත උත්ශ්‍රේණි කරයි.
+httpsonly-description2 = { -brand-short-name } ඔබ ගොඩවදින අඩවි වලට ආරක්‍ෂිත සහ සංකේතිත සම්බන්ධතා සාදයි. HTTPS-පමණි සක්‍රිය විට සම්බන්ධතාවක් ආරක්‍ෂිත නැතිනම් { -brand-short-name } ඔබට අනතුරු අඟවයි.
 httpsonly-learn-more = තව දැනගන්න
 httpsonly-radio-enabled =
     .label = සියළුම කවුළු වලට HTTPS-පමණි ප්‍රකාරය සබල කරන්න
+httpsonly-radio-enabled2 =
+    .label = සියළුම කවුළු වල HTTPS පමණක් භාවිතා කරන්න
 httpsonly-radio-enabled-pbm =
     .label = පෞද්. කවුළු වලට පමණක් HTTPS-පමණි ප්‍රකාරය
+httpsonly-radio-enabled-pbm2 =
+    .label = පෞද්. කවුළු වල පමණක් HTTPS භාවිතා කරන්න
 httpsonly-radio-disabled =
     .label = HTTPS-පමණි ප්‍රකාරය සබල නොකරන්න
+httpsonly-radio-disabled2 =
+    .label = පළමුව HTTPS සඳහා උත්සාහ කරන්න, නමුත් අනාරක්‍ෂිත සම්බන්ධතා වලට ඉඩ දෙන්න
 
 ## DoH Section
 

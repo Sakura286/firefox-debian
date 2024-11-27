@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = Чат-бот ШІ
 menu-view-review-checker =
     .label = Праверка водгукаў
+sidebar-options-menu-button =
+    .title = Адкрыць меню
 
 ## Labels for sidebar history panel
 
@@ -56,12 +58,10 @@ sidebar-customize-button-header =
     .label = Кнопка бакавой панэлі
 sidebar-customize-position-header =
     .label = Становішча бакавой панэлі
-sidebar-customize-settings-header =
-    .label = Налады бакавой панэлі
-sidebar-visibility-always-show =
-    .label = Заўсёды паказваць
-sidebar-visibility-hide-sidebar =
-    .label = Схаваць бакавую панэль
+sidebar-visibility-setting-always-show =
+    .label = Разгарнуць і згарнуць бакавую панэль
+sidebar-visibility-setting-hide-sidebar =
+    .label = Паказаць і схаваць бакавую панэль
 
 ## Labels for sidebar context menu items
 
@@ -130,16 +130,8 @@ sidebar-syncedtabs-title = Карткі з іншых прылад
 synced-tabs-context-close-tab-title =
     .title = Закрыць картку на { $deviceName }
 
-## Tooltips for the sidebar toolbar button.
+## Tooltips for the sidebar toolbar widget.
 
-sidebar-toolbar-expand-sidebar =
-    .tooltiptext = Разгарнуць бакавую панэль
-sidebar-toolbar-collapse-sidebar =
-    .tooltiptext = Згарнуць бакавую панэль
-sidebar-toolbar-show-sidebar =
-    .tooltiptext = Паказаць бакавую панэль
-sidebar-toolbar-hide-sidebar =
-    .tooltiptext = Схаваць бакавую панэль
 sidebar-widget-expand-sidebar =
     .tooltiptext = Разгарнуць бакавую панэль
     .label = Бакавыя панэлі

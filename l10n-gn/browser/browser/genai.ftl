@@ -5,13 +5,17 @@
 
 ## Generative AI (GenAI) Settings section
 
+genai-settings-chat-description = Embojuaju chatbot eiporavóva tenda yképe, eike pya’e hag̃ua eikundaha aja. <a data-l10n-name="connect">Emoherakuã ne remiandu</a>
 genai-settings-chat-choose = Eiporavo chatbot
 genai-settings-chat-choose-one-menuitem =
     .label = Eiporavo peteĩ
+genai-settings-chat-links = Eiporúvo peteĩ chatbot, emoneĩma upe ijeporu reko ha avei ime’ẽhára jeporureko ñemigua.
 genai-settings-chat-chatgpt-links = Eiporavóvo ChatGPT, emoneĩ ko’ã <a data-l10n-name="link1">mba’epytyvõrã ñemboguata</a> ha <a data-l10n-name="link2">Porureko ñemigua</a> OpenAI rehegua.
+genai-settings-chat-claude-links = Eiporavóvo Anthropic Claude, emoneĩ ko’ã <a data-l10n-name="link1">mba’epytyvõrã ñemboguata poruhárape g̃uarã</a>, <a data-l10n-name="link2">porureko rehegua</a> ha <a data-l10n-name="link3">porureko ñemigua</a>.
 genai-settings-chat-copilot-links = Eiporavóvo Copilot, emoneĩ ko’ã <a data-l10n-name="link1">IA Copilot mba’epytyvõrã ñemboguata</a> ha <a data-l10n-name="link2">Microsoft porureko ñemigua</a>.
 genai-settings-chat-huggingchat-links = Eiporavóvo HuggingChat, emoneĩ ko’ã <a data-l10n-name="link1">HuggingChat mba’epytyvõrã ñemboguata</a> ha <a data-l10n-name="link2">HuggingChat porureko ñemigua</a>.
 genai-settings-chat-lechat-links = Eiporavóvo Le Chat Mistral, emoneĩ ko’ã <a data-l10n-name="link1">mba’epytyvõrã ñemboguata</a> Mistral AI rehegua ha <a data-l10n-name="link2">Porureko ñemigua</a>.
+genai-settings-chat-localhost-links = Egueru chatbot teéva, ikatúva <a data-l10n-name="link1">llamafile</a> aty pyahuguáva { -vendor-short-name } rehegua.
 
 ## Chatbot prompts
 ## Prompts are plain language ‘instructions’ sent to a chatbot.
@@ -91,6 +95,9 @@ genai-onboarding-claude-learn = Eikuaave Claude rehegua
 genai-onboarding-chatgpt-tooltip =
     .title = ChatGPT
 genai-onboarding-chatgpt-learn = Eikuaave ChatGPT rehegua
+genai-onboarding-copilot-tooltip =
+    .title = Copilot
+genai-onboarding-copilot-learn = Eikuaave Copilot rehegua
 genai-onboarding-gemini-tooltip =
     .title = Google Gemini
 genai-onboarding-gemini-learn = Eikuaave Gemini rehegua
@@ -101,6 +108,7 @@ genai-onboarding-lechat-tooltip =
     .title = Le Chat Mistral
 genai-onboarding-lechat-learn = Eikuaave Le Chat rehegua
 genai-onboarding-select-header = Eiporavo moñe’ẽrã ehecha hag̃ua ñemoñe’ẽ
+genai-onboarding-select-description = Embosa’ývo moñe’ẽrã, roikuave’ẽ prompts oñemondokuaáva chatbot-pe. Ehaikuaa avei ne prompts teetéva.
 genai-onboarding-select-primary = Eñepyrũ echatea
 
 ## Chatbot onboarding choices
@@ -112,11 +120,15 @@ genai-onboarding-claude-price = Jehepyme’ẽ ha reigua; eikotevẽ mba’ete
 genai-onboarding-chatgpt-generate = Emoheñói moñe’ẽrã, ta’ãnga ha ayvu
 genai-onboarding-chatgpt-analyze = Ehesa’ỹijo kuatiaite ha ta’ãnga
 genai-onboarding-chatgpt-price = Ikatúva rei ha ojehepyme’ẽva; teikotevẽ mba’ete heta tetãme g̃uarã
+genai-onboarding-copilot-generate = Emoheñói moñe’ẽrã, ta’ãnga ha ayvu
+genai-onboarding-copilot-analyze = Ehesa’ỹijo ta’ãngakuéra
+genai-onboarding-copilot-price = Jehepyme’ẽ ha reigua; eikotevẽ mba’ete tembiaporãme
 genai-onboarding-gemini-generate = Emoheñói moñe’ẽrã, ta’ãnga ha ayvu
 genai-onboarding-gemini-analyze = Ehesa’ỹijo ta’ãnga (rei) ha kuatiaite (jehepyme’ẽva)
 genai-onboarding-gemini-price = Jehepyme’ẽ ha reigua; eikotevẽ mba’ete
 genai-onboarding-huggingchat-generate = Emoheñói moñe’ẽrã ha ayvu
 genai-onboarding-huggingchat-switch = Emombue peteĩ ijurujáva aty apytépe
+genai-onboarding-huggingchat-price-2 = Reigua; eikotevẽ peteĩ mba’ete oĩ rire heta mba’ejerure
 genai-onboarding-huggingchat-price = Reigua; eikotevẽ mba’ete heta tembiaporãme
 genai-onboarding-lechat-generate = Emoheñói moñe’ẽrã ha ayvu
 genai-onboarding-lechat-price = Reigua; eikotevẽ mba’ete

@@ -258,6 +258,9 @@ device-migration-fxa-spotlight-older-device-primary-button = Crëwch gyfrif
 device-migration-fxa-spotlight-getting-new-device-header-2 = Dyfais newydd yn eich dyfodol?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Dilynwch ychydig o gamau syml i ddod â'ch nodau tudalen, hanes, a chyfrineiriau gyda chi pan fyddwch chi'n dechrau ar ddyfais newydd.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Sut i wneud copi wrth gefn o fy nata
+device-migration-fxa-spotlight-sync-header = Pori'n ddi-lol
+device-migration-fxa-spotlight-sync-body = Cydweddwch eich holl fanylion pwysig gydag amgryptio - fel nodau tudalen a chyfrineiriau. Gallwch amlygu popeth lle bynnag rydych yn defnyddio { -brand-product-name }.
+device-migration-fxa-spotlight-sync-primary-button = Cychwyn arni
 
 ## Set as Default PDF Reader Infobar
 
@@ -306,3 +309,22 @@ root-certificate-succession-infobar-primary-button =
 root-certificate-succession-infobar-secondary-button =
     .label = Yn hwyrach
     .accesskey = Y
+
+## FxA Menu Message variants
+
+fxa-menu-message-close-button =
+    .title = Cau
+    .aria-label = Cau
+fxa-menu-message-sign-up-button = Cofrestru
+fxa-menu-message-sync-devices-primary-text = Cydweddwch eich holl ddyfeisiau
+fxa-menu-message-sync-devices-secondary-text = Cael eich gwybodaeth ar unwaith — fel nodau tudalen a chyfrineiriau — ym mhob man rydych yn defnyddio { -brand-short-name }.
+fxa-menu-message-sync-devices-collapsed-text = Cydweddwch eich holl ddyfeisiau
+fxa-menu-message-backup-data-primary-text = Gwnewch gopi wrth gefn o ddata eich porwr
+fxa-menu-message-backup-data-secondary-text = Diogelwch nodau tudalen, cyfrineiriau a gwybodaeth arall yn awtomatig ar eich holl ddyfeisiau.
+fxa-menu-message-backup-data-collapsed-text = Gwnewch gopi wrth gefn o ddata eich porwr
+fxa-menu-message-backup-sync-primary-text = Cadwch eich data'n ddiogel ac wedi'i gydweddu
+fxa-menu-message-backup-sync-secondary-text = Mae cydweddu'n gwneud copi wrth gefn o'r rhan fwyaf o'ch data fel y gallwch gael mynediad ato ym mhob man rydych yn defnyddio { -brand-short-name }.
+fxa-menu-message-backup-sync-collapsed-text = Cydweddu a chadw data
+fxa-menu-message-mobile-primary-text = Anfon tabiau i'ch ffôn
+fxa-menu-message-mobile-secondary-text = Dechreuwch eto'n union lle'r oeddech chi wedi gorffen pan fyddwch yn cydweddu'ch tabiau â dyfais symudol.
+fxa-menu-message-mobile-collapsed-text = Cydweddwch gyda'ch ffôn

@@ -243,6 +243,9 @@ device-migration-fxa-spotlight-older-device-primary-button = 註冊帳號
 device-migration-fxa-spotlight-getting-new-device-header-2 = 打算要換新裝置？
 device-migration-fxa-spotlight-getting-new-device-body-2 = 只要有幾個簡單步驟，就可以將書籤、瀏覽紀錄、密碼帶到新裝置上面立即使用。
 device-migration-fxa-spotlight-getting-new-device-primary-button = 如何備份我的資料
+device-migration-fxa-spotlight-sync-header = 上網不漏拍
+device-migration-fxa-spotlight-sync-body = 將您的重要資訊（書籤、網站密碼等）加密後進行同步。這樣就可以隨時隨地透過同一套資料使用 { -brand-product-name }。
+device-migration-fxa-spotlight-sync-primary-button = 開始使用
 
 ## Set as Default PDF Reader Infobar
 
@@ -297,3 +300,16 @@ root-certificate-succession-infobar-secondary-button =
 fxa-menu-message-close-button =
     .title = 關閉
     .aria-label = 關閉
+fxa-menu-message-sign-up-button = 註冊
+fxa-menu-message-sync-devices-primary-text = 同步您的所有裝置
+fxa-menu-message-sync-devices-secondary-text = 隨時隨地使用 { -brand-short-name }，均可立即獲得您的書籤與網站密碼等資訊。
+fxa-menu-message-sync-devices-collapsed-text = 同步您的所有裝置
+fxa-menu-message-backup-data-primary-text = 備份您的瀏覽器資料
+fxa-menu-message-backup-data-secondary-text = 自動在您的所有裝置上保護書籤、密碼與其他資訊。
+fxa-menu-message-backup-data-collapsed-text = 備份瀏覽器資料
+fxa-menu-message-backup-sync-primary-text = 保持資料安全與同步
+fxa-menu-message-backup-sync-secondary-text = 可透過同步功能，將您大部分的資料備份起來，這樣就可以隨時隨地在您其他裝置上的 { -brand-short-name } 使用。
+fxa-menu-message-backup-sync-collapsed-text = 同步並備份資料
+fxa-menu-message-mobile-primary-text = 傳送分頁到手機
+fxa-menu-message-mobile-secondary-text = 將分頁同步到行動裝置上後，就可以從中斷的地方立即繼續瀏覽。
+fxa-menu-message-mobile-collapsed-text = 與手機同步

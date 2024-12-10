@@ -1,3 +1,14 @@
+firefox-esr (128.5.1esr-1) unstable; urgency=medium
+
+  * New upstream release.
+
+  * debian/rules: Switch to clang as the compiler for trixie.
+
+  * python/mach/mach/site.py: Fix virtual environment sysconfig path
+    calculation. bz#1935621.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 11 Dec 2024 08:52:21 +0900
+
 firefox-esr (128.5.0esr-1) unstable; urgency=medium
 
   * New upstream release.

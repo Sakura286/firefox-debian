@@ -226,7 +226,9 @@ mr2022-onboarding-set-default-subtitle = Kâr amacı gütmeyen bir tarayıcıyla
 mr2022-onboarding-get-started-primary-subtitle = Yeni sürümümüz web’de gezinmenizi daha da kolaylaştıracak özelliklerle dolu.
 mr2022-onboarding-get-started-primary-button-label = Ayarlamaya başla
 
-## MR2022 Import Settings screen strings
+## MR2022 Get Started screen strings.
+## These strings will be used on the welcome page
+## when Firefox is already set to default and pinned.
 
 mr2022-onboarding-import-header = Işık hızında kurulum
 mr2022-onboarding-import-subtitle = { -brand-short-name } tarayıcınızı istediğiniz gibi ayarlayın. İsterseniz eski tarayıcınızdaki yer imlerinizi, parolalarınızı ve diğer verilerinizi alabiliriz.
@@ -359,6 +361,7 @@ onboarding-gratitude-security-and-privacy-title = { -brand-short-name } sizi kor
 onboarding-gratitude-security-and-privacy-subtitle = Mozilla Vakfı tarafından geliştirilen { -brand-short-name } tarayıcısını kullandığınız için teşekkür ederiz. Desteğinizle interneti herkes için daha güvenli ve daha erişilebilir bir yere dönüştürüyoruz.
 # Sign up or Sign in screen
 onboarding-sign-up-title = Verilerinizi cihazlarınız arasında eşitleyin
+onboarding-sign-up-description = Hesap açarsanız parolalarınız, yer imleriniz gibi tüm önemli bilgileriniz güvenli bir şekilde saklanır ve başka bir cihazdan giriş yaptığınızda bilgilerinizi kullanabilirsiniz.
 onboarding-sign-up-button = Kaydol veya giriş yap
 onboarding-sign-up-secondary-button = Gezinmeye başla
 
@@ -387,6 +390,10 @@ onboarding-new-user-survey-familiarity-based-option-4 = Eskiden kullandım ama e
 onboarding-new-tabs-title = Sekmelerinizi nerede görmek istersiniz?
 # Setup screen for vertical tabs - "Switch it up" refers to switching between horizontal and vertical tabs.
 onboarding-new-tabs-subtitle = İstediğiniz zaman kenar çubuğu ayarlarından değiştirebilirsiniz.
+# Setup screen for vertical tabs - too many tabs variation
+onboarding-many-tabs-title = Senin sekmelerin, senin kararın
+# Setup screen for vertical tabs - focused variation
+onboarding-focused-tabs-title = Sekme düzeninizi seçin
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
 onboarding-new-vertical-tabs-label = Kenarda
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
@@ -430,3 +437,15 @@ onboarding-checklist-pin = { -brand-short-name } tarayıcısını görev çubuğ
 onboarding-checklist-import = Önceki tarayıcımdan içe aktar
 onboarding-checklist-extension = Bir uzantı ekle
 onboarding-checklist-sign-up = Hesap aç veya hesaba giriş yap
+
+## Tab Groups feature onboarding strings
+
+tab-groups-onboarding-feature-callout-subtitle = İlk grubunuzu oluşturmak için sekmeleri üst üste sürükleyin.
+
+## Multi Profiles feature onboarding messages
+
+multi-profile-spotlight-title = { -brand-product-name } profilleriyle tanışın
+multi-profile-spotlight-cta = Profil oluşturun
+multi-profile-callout-title = İş ve eğlence için farklı profiller oluşturun
+multi-profile-callout-subtitle = Profiller, arama geçmişi ve parolalar gibi gezinti bilgilerinizi tamamen ayrı tutmanızı sağlar.
+multi-profile-callout-cta = Profil oluşturun

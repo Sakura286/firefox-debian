@@ -213,7 +213,9 @@ mr2022-onboarding-set-default-subtitle = 使用由非營利組織在背後開發
 mr2022-onboarding-get-started-primary-subtitle = 最新版本是圍繞您打造的。讓您更簡單就可在網路中探索，希望您也會喜歡我們推出的滿滿功能。
 mr2022-onboarding-get-started-primary-button-label = 幾秒鐘就能設定完成
 
-## MR2022 Import Settings screen strings
+## MR2022 Get Started screen strings.
+## These strings will be used on the welcome page
+## when Firefox is already set to default and pinned.
 
 mr2022-onboarding-import-header = 設定光速快
 mr2022-onboarding-import-subtitle = 根據您的喜好來設定 { -brand-short-name }。可從您的舊瀏覽器匯入書籤、密碼與更多資料。
@@ -375,6 +377,14 @@ onboarding-new-user-survey-familiarity-based-option-4 = 我曾經用過，但已
 onboarding-new-tabs-title = 告訴我們您想將分頁列放在哪裡
 # Setup screen for vertical tabs - "Switch it up" refers to switching between horizontal and vertical tabs.
 onboarding-new-tabs-subtitle = 可以到側邊欄設定中隨時切換。
+# Setup screen for vertical tabs - too many tabs variation
+onboarding-many-tabs-title = 用您的方式管理分頁
+# Setup screen for vertical tabs - subtitle for too many tabs variation
+onboarding-many-tabs-subtitle = 開啟很多分頁嗎？可以將分頁放到畫面側邊，讓畫面更流暢；也可以繼續放在畫面頂部，或隨時切換。
+# Setup screen for vertical tabs - focused variation
+onboarding-focused-tabs-title = 選擇您的分頁版面
+# Setup screen for vertical tabs - subtitle for focused variation
+onboarding-focused-tabs-subtitle = 若想讓畫面更流暢，可以將分頁放到畫面側邊；也可以繼續放在畫面頂部，或隨時切換。
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
 onboarding-new-vertical-tabs-label = 放在側邊
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
@@ -418,3 +428,17 @@ onboarding-checklist-pin = 將 { -brand-short-name } 釘選到工具列
 onboarding-checklist-import = 從先前使用的瀏覽器匯入資料
 onboarding-checklist-extension = 新增擴充套件
 onboarding-checklist-sign-up = 註冊或登入帳號
+
+## Tab Groups feature onboarding strings
+
+tab-groups-onboarding-feature-callout-title = 試用分頁群組，減少雜亂、更能專注
+tab-groups-onboarding-feature-callout-subtitle = 將一個分頁拖曳到另一個分頁，即可建立第一個分頁群組。
+
+## Multi Profiles feature onboarding messages
+
+multi-profile-spotlight-title = 跟 { -brand-product-name } 設定檔切換功能說聲嗨！
+multi-profile-spotlight-body = 設定檔中包含您的搜尋紀錄、密碼等上網資訊，不同設定檔間彼此完全隔離，您可輕鬆切換、更能管理工作與私人上網情境。
+multi-profile-spotlight-cta = 建立設定檔
+multi-profile-callout-title = 為工作與私人上網情境，建立不同設定檔
+multi-profile-callout-subtitle = 您可以透過不同設定檔完全隔離搜尋紀錄、網站密碼等上網資訊。
+multi-profile-callout-cta = 建立設定檔

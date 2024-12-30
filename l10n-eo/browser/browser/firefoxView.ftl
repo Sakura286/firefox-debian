@@ -37,7 +37,7 @@ firefoxview-syncedtabs-signin-description-2 = Por vidi langetojn malfermitaj en 
 firefoxview-syncedtabs-signin-primarybutton-2 = Komenci seancon
 firefoxview-syncedtabs-signin-header = Reprenu viajn langetojn kie ajn vi estas
 firefoxview-syncedtabs-signin-description = Por vidi viajn langetojn, kie ajn vi uzas { -brand-product-name }, komencu seancon en via konto. Se vi ne havas konton, ni akompanos vin tra la registriĝo.
-firefoxview-syncedtabs-signin-primarybutton = Komenci seancon aŭ registriĝi
+firefoxview-syncedtabs-signin-primarybutton = Komenci seancon aŭ krei konton
 firefoxview-tabpickup-adddevice-header = Speguli { -brand-product-name } en via telefono aŭ tabulkomputilo
 firefoxview-tabpickup-adddevice-description = Elŝutu { -brand-product-name } por poŝaparatoj kaj komencu seancon tie.
 firefoxview-tabpickup-adddevice-learn-how = Lernu kiel fari
@@ -169,6 +169,9 @@ firefoxview-search-text-box-history =
 # Placeholder for the input field to search in recently closed tabs ("search" is a verb).
 firefoxview-search-text-box-recentlyclosed =
     .placeholder = Serĉi en ĵuse fermitaj langetoj
+# Placeholder for the input field to search in tabs from other devices ("search" is a verb).
+firefoxview-search-text-box-tabs =
+    .placeholder = Serĉi langetojn
 # Placeholder for the input field to search in tabs from other devices ("search" is a verb).
 firefoxview-search-text-box-syncedtabs =
     .placeholder = Serĉi spegulitajn langetojn

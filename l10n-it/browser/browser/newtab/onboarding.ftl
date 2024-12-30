@@ -228,7 +228,9 @@ mr2022-onboarding-set-default-subtitle = Utilizza un browser realizzato da un’
 mr2022-onboarding-get-started-primary-subtitle = La nostra ultima versione è realizzata su misura per te, rendendo la navigazione su Internet ancora più facile. Include moltissime funzioni che adorerai.
 mr2022-onboarding-get-started-primary-button-label = Configura in pochi secondi
 
-## MR2022 Import Settings screen strings
+## MR2022 Get Started screen strings.
+## These strings will be used on the welcome page
+## when Firefox is already set to default and pinned.
 
 mr2022-onboarding-import-header = Configurazione ultra rapida
 mr2022-onboarding-import-subtitle = Imposta { -brand-short-name } come piace a te. Aggiungi segnalibri, password e altro ancora dal tuo vecchio browser.
@@ -390,6 +392,14 @@ onboarding-new-user-survey-familiarity-based-option-4 = L’ho utilizzato in pas
 onboarding-new-tabs-title = Scegli dove preferisci tenere le tue schede
 # Setup screen for vertical tabs - "Switch it up" refers to switching between horizontal and vertical tabs.
 onboarding-new-tabs-subtitle = Puoi cambiare idea in qualsiasi momento nelle impostazioni della barra laterale.
+# Setup screen for vertical tabs - too many tabs variation
+onboarding-many-tabs-title = Le tue schede, a modo tuo
+# Setup screen for vertical tabs - subtitle for too many tabs variation
+onboarding-many-tabs-subtitle = Tieni sempre aperte molte schede? Prova a spostarle a lato per una visualizzazione più snella. Oppure mantieni la versione classica con le schede in alto. Puoi cambiare idea in qualsiasi momento.
+# Setup screen for vertical tabs - focused variation
+onboarding-focused-tabs-title = Scegli la disposizione delle schede
+# Setup screen for vertical tabs - subtitle for focused variation
+onboarding-focused-tabs-subtitle = Per una visualizzazione più snella che può aiutarti a rimanere concentrato, prova a spostare le schede a lato. Oppure mantieni la versione classica con le schede in alto. Puoi cambiare idea in qualsiasi momento.
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
 onboarding-new-vertical-tabs-label = Schede a lato
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
@@ -433,3 +443,17 @@ onboarding-checklist-pin = Aggiungi { -brand-short-name } alla barra delle appli
 onboarding-checklist-import = Importa dal browser precedente
 onboarding-checklist-extension = Aggiungi un’estensione
 onboarding-checklist-sign-up = Registrati o accedi al tuo account
+
+## Tab Groups feature onboarding strings
+
+tab-groups-onboarding-feature-callout-title = Prova i gruppi di schede per ridurre il disordine e aumentare la concentrazione.
+tab-groups-onboarding-feature-callout-subtitle = Organizzati trascinando una scheda sopra un’altra per creare il tuo primo gruppo.
+
+## Multi Profiles feature onboarding messages
+
+multi-profile-spotlight-title = Dai il benvenuto ai profili di { -brand-product-name }
+multi-profile-spotlight-body = Passa facilmente dalla navigazione per lavoro a quella di tutti i giorni. I profili mantengono le tue informazioni relative alla navigazione, incluse la cronologia delle ricerche e le password, completamente separate, aiutandoti a mantenere organizzata la tua vita online.
+multi-profile-spotlight-cta = Crea un profilo
+multi-profile-callout-title = Crea profili diversi per lavoro e divertimento
+multi-profile-callout-subtitle = I profili ti consentono di mantenere le informazioni relative alla navigazione, come la cronologia delle ricerche e le password, completamente separate.
+multi-profile-callout-cta = Crea un profilo

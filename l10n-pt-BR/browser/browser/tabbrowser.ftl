@@ -80,6 +80,7 @@ tabbrowser-unblock-tab-audio-tooltip =
 #   $tabCount (Number): The number of tabs that will be closed.
 tabbrowser-confirm-close-tabs-title = Fechar { $tabCount } abas?
 tabbrowser-confirm-close-tabs-button = Fechar abas
+tabbrowser-ask-close-tabs-checkbox = Perguntar antes de fechar várias abas
 tabbrowser-confirm-close-tabs-checkbox = Confirmar antes de fechar várias abas
 
 ## Confirmation dialog when quitting using the menu and multiple windows are open.
@@ -105,7 +106,21 @@ tabbrowser-confirm-close-tabs-with-key-title = Fechar a janela e sair do { -bran
 tabbrowser-confirm-close-tabs-with-key-button = Sair do { -brand-short-name }
 # Variables:
 #   $quitKey (String): the text of the keyboard shortcut for quitting.
+tabbrowser-ask-close-tabs-with-key-checkbox = Perguntar antes de sair com { $quitKey }
+# Variables:
+#   $quitKey (String): the text of the keyboard shortcut for quitting.
 tabbrowser-confirm-close-tabs-with-key-checkbox = Confirmar antes de sair com { $quitKey }
+
+## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
+## and browser.warnOnQuitShortcut is true.
+
+tabbrowser-confirm-close-warn-shortcut-title = Encerrar o { -brand-short-name } ou fechar a aba atual?
+tabbrowser-confirm-close-windows-warn-shortcut-button =
+    { PLATFORM() ->
+        [windows] Sair do { -brand-short-name }
+       *[other] Sair do { -brand-short-name }
+    }
+tabbrowser-confirm-close-tab-only-button = Fechar aba atual
 
 ## Confirmation dialog when opening multiple tabs simultaneously
 
@@ -188,6 +203,49 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = Cancelar
     .accesskey = C
-tab-group-editor-create =
-    .label = Criar
-    .accesskey = r
+tab-group-menu-header = Grupos de abas
+tab-context-unnamed-group =
+    .label = Grupo sem nome
+tab-group-name-default = Grupo sem nome
+
+## Variables:
+##  $tabCount (Number): the number of tabs that are affected by the action.
+
+tab-context-move-tab-to-new-group =
+    .label =
+        { $tabCount ->
+            [1] Adicionar aba a um novo grupo
+           *[other] Add Tabs to New Group
+        }
+    .accesskey = g
+tab-context-move-tab-to-group =
+    .label =
+        { $tabCount ->
+            [1] Adicionar aba a um grupo
+           *[other] Add Tabs to Group
+        }
+    .accesskey = g
+tab-group-editor-action-new-tab =
+    .label = Nova aba no grupo
+tab-group-editor-action-new-window =
+    .label = Mover grupo para nova janela
+tab-group-editor-action-save =
+    .label = Salvar e fechar grupo
+tab-group-editor-action-ungroup =
+    .label = Desagrupar abas
+tab-group-editor-action-delete =
+    .label = Excluir grupo
+tab-group-editor-done =
+    .label = Pronto
+    .accessKey = P
+tab-context-reopen-tab-group =
+    .label = Reabrir grupo de abas
+# Variables:
+#  $groupCount (Number): the number of tab groups that are affected by the action.
+tab-context-ungroup-tab =
+    .label =
+        { $groupCount ->
+            [1] Remover do grupo
+           *[other] Remove from Groups
+        }
+    .accesskey = R

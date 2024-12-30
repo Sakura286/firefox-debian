@@ -117,6 +117,12 @@ newtab-menu-delete-pocket = Fuortsmite út { -pocket-brand-name }
 newtab-menu-archive-pocket = Argivearje yn { -pocket-brand-name }
 newtab-menu-show-privacy-info = Us sponsors en jo privacy
 newtab-menu-about-fakespot = Oer { -fakespot-brand-name }
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = Blokkearje
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Underwerp net mear folgje
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -385,6 +391,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ Sponsore
 newtab-weather-menu-change-location = Lokaasje wizigje
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = Lokaasje sykje
+    .aria-label = Lokaasje sykje
 newtab-weather-change-location-search-input = Lokaasje sykje
 newtab-weather-menu-weather-display = Waarwerjefte
 # Display options are:
@@ -443,3 +452,18 @@ newtab-topic-selection-button-maybe-later = Miskien letter
 newtab-topic-selection-privacy-link = Lês hoe’t wy gegevens beskermje en beheare
 newtab-topic-selection-button-update-interests = Wurkje jo ynteressen by
 newtab-topic-selection-button-pick-interests = Kies jo ynteressen
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = Folgje
+newtab-section-following-button = Folgjend
+newtab-section-unfollow-button = Untfolgje
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = Binne jo wis dat jo dizze seksje blokkearje wolle?
+newtab-section-confirm-block-section-p2 = Blokkearre seksje sil net mear yn jo feed. ferskine
+newtab-section-block-section-button = Dizze seksje blokkearje
+newtab-section-cancel-button = No net

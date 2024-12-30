@@ -100,6 +100,7 @@ tabbrowser-confirm-close-tabs-title =
        *[other] { $tabCount } rajtarkow začinić?
     }
 tabbrowser-confirm-close-tabs-button = Rajtarki začinić
+tabbrowser-ask-close-tabs-checkbox = Prašeć so, prjedy hač so wjacore rajtarki začinjeja
 tabbrowser-confirm-close-tabs-checkbox = Wobkrućić, prjedy hač so wjacore rajtarki začinjeja
 
 ## Confirmation dialog when quitting using the menu and multiple windows are open.
@@ -128,7 +129,21 @@ tabbrowser-confirm-close-tabs-with-key-title = Wokno začinić a { -brand-short-
 tabbrowser-confirm-close-tabs-with-key-button = { -brand-short-name } skónčić
 # Variables:
 #   $quitKey (String): the text of the keyboard shortcut for quitting.
+tabbrowser-ask-close-tabs-with-key-checkbox = Prašeć so, prjedy hač so z { $quitKey } skónči
+# Variables:
+#   $quitKey (String): the text of the keyboard shortcut for quitting.
 tabbrowser-confirm-close-tabs-with-key-checkbox = Wobkrućić, prjedy hač so z { $quitKey } skónči
+
+## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
+## and browser.warnOnQuitShortcut is true.
+
+tabbrowser-confirm-close-warn-shortcut-title = { -brand-short-name } skónčić abo aktualny rajtark začinić?
+tabbrowser-confirm-close-windows-warn-shortcut-button =
+    { PLATFORM() ->
+        [windows] { -brand-short-name } skónčić
+       *[other] { -brand-short-name } skónčić
+    }
+tabbrowser-confirm-close-tab-only-button = Aktualny rajtark začinić
 
 ## Confirmation dialog when opening multiple tabs simultaneously
 
@@ -217,6 +232,58 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = Přetorhnyć
     .accesskey = P
-tab-group-editor-create =
-    .label = Wutworić
-    .accesskey = u
+tab-group-menu-header = Skupiny rajtarkow
+tab-context-unnamed-group =
+    .label = Skupina bjez mjena
+tab-group-name-default = Skupina bjez mjena
+
+## Variables:
+##  $tabCount (Number): the number of tabs that are affected by the action.
+
+tab-context-move-tab-to-new-group =
+    .label =
+        { $tabCount ->
+            [1] Nowej skupinje { $tabCount } rajtark přidać
+            [one] Nowej skupinje { $tabCount } rajtark přidać
+            [two] Nowej skupinje { $tabCount } rajtarkaj přidać
+            [few] Nowej skupinje { $tabCount } rajtarki přidać
+           *[other] Nowej skupinje { $tabCount } rajtarkow přidać
+        }
+    .accesskey = N
+tab-context-move-tab-to-group =
+    .label =
+        { $tabCount ->
+            [1] Skupinje { $tabCount } rajtark přidać
+            [one] Skupinje { $tabCount } rajtark přidać
+            [two] Skupinje { $tabCount } rajtarkaj přidać
+            [few] Skupinje { $tabCount } rajtarki přidać
+           *[other] Skupinje { $tabCount } rajtarkow přidać
+        }
+    .accesskey = S
+tab-group-editor-action-new-tab =
+    .label = Nowy rajtark w skupinje
+tab-group-editor-action-new-window =
+    .label = Skupinu do noweho wokna přesunyć
+tab-group-editor-action-save =
+    .label = Skupinu składować a začinić
+tab-group-editor-action-ungroup =
+    .label = Skupinu rajtarkow zběhnyć
+tab-group-editor-action-delete =
+    .label = Skupinu zhašeć
+tab-group-editor-done =
+    .label = Dokónčeny
+    .accessKey = D
+tab-context-reopen-tab-group =
+    .label = Skupinu rajtarkow zaso wočinić
+# Variables:
+#  $groupCount (Number): the number of tab groups that are affected by the action.
+tab-context-ungroup-tab =
+    .label =
+        { $groupCount ->
+            [1] Z { $groupCount } skupiny wotstronić
+            [one] Z { $groupCount } skupiny wotstronić
+            [two] Z { $groupCount } skupinow wotstronić
+            [few] Z { $groupCount } skupinow wotstronić
+           *[other] Z { $groupCount } skupinow wotstronić
+        }
+    .accesskey = t

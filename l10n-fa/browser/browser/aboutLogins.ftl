@@ -14,7 +14,7 @@ about-logins-login-filter2 =
     .placeholder = جستجوی گذرواژه‌ها
     .key = F
 create-login-button =
-    .title = اضافه کردن گذرواژه
+    .title = افزودن گذرواژه
 fxaccounts-sign-in-text = گذرواژه‌هایتان را در دستگاه‌های دیگر خود نیز داشته باشید
 fxaccounts-sign-in-sync-button = ورود برای همگام‌سازی
 fxaccounts-avatar-button =
@@ -262,7 +262,7 @@ about-logins-confirm-remove-all-sync-dialog-message =
     }
 # Checkbox for modal to confirm the removal of saved passwords
 about-logins-confirm-remove-all-dialog-checkbox-label2 =
-    { NUMBER($count) ->
+    { $count ->
         [1] بله، گذرواژه را حذف کنید
        *[other] بله، گذرواژه‌ها را حذف کنید
     }
@@ -272,6 +272,26 @@ about-logins-confirm-remove-all-dialog-title2 =
         [one] { $count } گذرواژه پاک شود؟
        *[other] همه { $count } گذرواژه پاک شوند؟
     }
+# Message for modal to confirm the removal of saved passwords when user is NOT synced
+about-logins-confirm-remove-all-dialog-message2 =
+    { NUMBER($count) ->
+        [1] این عمل گذرواژه ذخیره شده در { -brand-short-name } و هرگونه هشدار نشت‌های اطلاعاتی را حذف خواهد کرد. این عمل قابل بازگشت نیست.
+        [one] این عمل گذرواژه ذخیره شده در { -brand-short-name } و هرگونه هشدار نشت‌های اطلاعاتی را حذف خواهد کرد. این عمل قابل بازگشت نیست.
+       *[other] این عمل گذرواژه‌های ذخیره شده در { -brand-short-name } و هرگونه هشدار نشت‌های اطلاعاتی را حذف خواهد کرد. این عمل قابل بازگشت نیست.
+    }
+# Title for modal to confirm the removal of all saved passwords when user IS SYNCED
+about-logins-confirm-remove-all-sync-dialog-title2 =
+    { $count ->
+        [one] آیا { $count } گذرواژه از تمام دستگاه‌ها حذف شود؟
+       *[other] آیا همه { $count } گذرواژه از تمام دستگاه‌ها حذف شوند؟
+    }
+# Message for modal to confirm the removal of saved passwords when user IS synced.
+about-logins-confirm-remove-all-sync-dialog-message3 =
+    { NUMBER($count) ->
+        [1] این عمل گذرواژه ذخیره شده در { -brand-short-name } را در تمام دستگاه‌های همگام‌سازی شده شما حذف خواهد کرد. این همچنین هرگونه هشدار نشت‌های اطلاعاتی که در اینجا ظاهر می‌شود را حذف خواهد کرد. این عمل قابل بازگشت نیست.
+        [one] این عمل گذرواژه ذخیره شده در { -brand-short-name } را در تمام دستگاه‌های همگام‌سازی شده شما حذف خواهد کرد. این همچنین هرگونه هشدار نشت‌های اطلاعاتی که در اینجا ظاهر می‌شود را حذف خواهد کرد. این عمل قابل بازگشت نیست.
+       *[other] این عمل همه گذرواژه‌ها ذخیره شده در { -brand-short-name } را در تمام دستگاه‌های همگام‌سازی شده شما حذف خواهد کرد. این همچنین هرگونه هشدار نشت‌های اطلاعاتی که در اینجا ظاهر می‌شود را حذف خواهد کرد. این عمل قابل بازگشت نیست.
+    }
 
 ##
 
@@ -279,6 +299,10 @@ about-logins-confirm-export-dialog-title = برون‌ریزی ورودها و �
 about-logins-confirm-export-dialog-message = گذرواژه‌های شما به عنوان متن قابل خواندن ذخیره خواهد شد (مثلاً BadP@ssw0rd) بنابراین هر کسی که بتواند پرونده صادر شده را باز کند، می‌تواند آنها را ببیند.
 about-logins-confirm-export-dialog-confirm-button = برون‌ریزی…
 about-logins-confirm-export-dialog-title2 = نکته‌ای درباره دریافت گذرواژه‌ها
+about-logins-confirm-export-dialog-message2 =
+    وقتی برون‌ریزی می‌کنید، گذرواژه‌های شما به یک پرونده با متن قابل خواندن ذخیره می‌شود. 
+    وقتی استفاده از پرونده تمام شد، توصیه می‌کنیم آن را حذف کنید تا دیگرانی که از این دستگاه استفاده می‌کنند نتوانند گذرواژه‌های شما را ببینند.
+about-logins-confirm-export-dialog-confirm-button2 = ادامه با برون‌ریزی
 about-logins-alert-import-title = ورود اطلاعات کامل شد
 about-logins-alert-import-message = نمایش جزئیاتِ ورود اطلاعات
 confirm-discard-changes-dialog-title = تغییرات ذخیره نشده نادیده گرفته شود؟
@@ -320,6 +344,11 @@ about-logins-export-file-picker-title = برون‌ریزی پروندهٔ ور�
 # The default file name shown in the file picker when exporting saved logins.
 # This must end in .csv
 about-logins-export-file-picker-default-filename = ورودها.csv
+# Title of the file picker dialog
+about-logins-export-file-picker-title2 = برون‌ریزی گذرواژه‌ها از { -brand-short-name }
+# The default file name shown in the file picker when exporting saved logins.
+# This must end in .csv
+about-logins-export-file-picker-default-filename2 = گذرواژه-ها.csv
 about-logins-export-file-picker-export-button = برون‌ریزی
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
@@ -333,6 +362,8 @@ about-logins-export-file-picker-csv-filter-title =
 
 # Title of the file picker dialog
 about-logins-import-file-picker-title = وارد کردن پروندهٔ ورودها
+# Title of the file picker dialog
+about-logins-import-file-picker-title2 = درون‌ریزی گذرواژه‌ها به  { -brand-short-name }
 about-logins-import-file-picker-import-button = درون‌ریزی
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
@@ -369,6 +400,18 @@ about-logins-import-dialog-items-no-change =
         [one] <span>تعداد ورودهای تکراری:</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(وارد نشدند)</span>
        *[other] <span>تعداد ورودهای تکراری:</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(وارد نشدند)</span>
     }
+about-logins-import-dialog-items-added2 =
+    { $count ->
+       *[other] <span>گذرواژهای جدید اضافه شده:</span> <span data-l10n-name="count">{ $count }</span>
+    }
+about-logins-import-dialog-items-modified2 =
+    { $count ->
+       *[other] <span>ورودی‌های موجود به‌روزرسانی شد:</span> <span data-l10n-name="count">{ $count }</span>
+    }
+about-logins-import-dialog-items-no-change2 =
+    { $count ->
+       *[other] <span>ورودی‌های تکراری یافت شد:</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(درون‌ریزی نشد)</span>
+    }
 about-logins-import-dialog-items-error =
     { $count ->
         [one] <span>خطاها:</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(وارد نشدند)</span>
@@ -390,6 +433,7 @@ about-logins-import-dialog-error-try-import-again = تلاش مجدد برای �
 about-logins-import-dialog-error-cancel = انصراف
 about-logins-import-report-title = خلاصهٔ ورود اطلاعات
 about-logins-import-report-description = ورودها و گذرواژه‌ها به { -brand-short-name } وارد شدند.
+about-logins-import-report-description2 = گذرواژه‌ها به { -brand-short-name } درون‌ریزی شدند.
 #
 # Variables:
 #  $number (number) - The number of the row
@@ -397,6 +441,9 @@ about-logins-import-report-row-index = ردیف { $number }
 about-logins-import-report-row-description-no-change = تکراری: مطابقت کامل به یک ورود دیگر
 about-logins-import-report-row-description-modified = ورود بروزرسانی شد
 about-logins-import-report-row-description-added = ورود جدید اضافه شد
+about-logins-import-report-row-description-no-change2 = تکراری: تطابق دقیق با ورودی موجود
+about-logins-import-report-row-description-modified2 = ورودی موجود به‌روزرسانی شد
+about-logins-import-report-row-description-added2 = گذرواژه جدید اضافه شد
 about-logins-import-report-row-description-error = خطا: فیلدِ ناموجود
 
 ##
@@ -424,6 +471,18 @@ about-logins-import-report-no-change =
     { $count ->
         [one] تعداد	<div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">ورود تکراری</div> <div data-l10n-name="not-imported">(وارد نشدند)</div>
        *[other] تعداد	<div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">ورود تکراری</div> <div data-l10n-name="not-imported">(وارد نشدند)</div>
+    }
+about-logins-import-report-added2 =
+    { $count ->
+       *[other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">گذرواژه‌های جدید اضافه شدند</div>
+    }
+about-logins-import-report-modified2 =
+    { $count ->
+       *[other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">ورودی‌های موجود به‌روزرسانی شدند</div>
+    }
+about-logins-import-report-no-change2 =
+    { $count ->
+       *[other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">ورودی‌های تکراری</div> <div data-l10n-name="not-imported">(درون‌ریزی نشد)</div>
     }
 about-logins-import-report-error =
     { $count ->

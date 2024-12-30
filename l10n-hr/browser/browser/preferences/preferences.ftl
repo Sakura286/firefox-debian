@@ -56,11 +56,11 @@ category-experimental =
     .tooltiptext = { -brand-short-name } eksperimenti
 pane-experimental-subtitle = Nastavi s oprezom
 pane-experimental-search-results-header = { -brand-short-name } eksperimenti: Nastavi s oprezom
-pane-experimental-description2 = Mijenjanje naprednih konfiguracijskih postavki može utjecati na performancu i sigurnost programa { -brand-short-name }.
+pane-experimental-description2 = Mijenjanje naprednih konfiguracijskih postavki može utjecati na performancu i sigurnost { -brand-short-name(case: "gen") }.
 settings-pane-labs-title = { -firefoxlabs-brand-name }
 settings-category-labs =
     .tooltiptext = { -firefoxlabs-brand-name }
-pane-experimental-description3 = Isprobaj naše eksperimentalne funkcije! Nalaze se u fazi razvoja i svakim danom su sve bolje, što bi moglo utjecati na funkcioniranje { -brand-short-name }.
+pane-experimental-description3 = Isprobaj naše eksperimentalne funkcije! Nalaze se u fazi razvoja i svakim danom su sve bolje, što bi moglo utjecati na funkcioniranje { -brand-short-name(case: "gen") }.
 pane-experimental-reset =
     .label = Obnovi standardne postavke
     .accesskey = O
@@ -73,8 +73,8 @@ close-button =
 
 ## Browser Restart Dialog
 
-feature-enable-requires-restart = { -brand-short-name } se mora ponovo pokrenuti, kako bi se aktivirala ova funkcija.
-feature-disable-requires-restart = { -brand-short-name } se mora ponovo pokrenuti da bi se onemogućila ova funkcija.
+feature-enable-requires-restart = { -brand-short-name } se mora ponovo pokrenuti da bi se ova funkcija aktivirala.
+feature-disable-requires-restart = { -brand-short-name } se mora ponovo pokrenuti da bi se ova funkcija deaktivirala.
 should-restart-title = Ponovo pokreni { -brand-short-name }
 should-restart-ok = Ponovo pokreni { -brand-short-name } sada
 cancel-no-restart-button = Odustani
@@ -117,7 +117,7 @@ extension-controlled-enable = Za aktiviranje dodatak idi na <img data-l10n-name=
 search-results-header = Rezultati pretraživanja
 # `<span data-l10n-name="query"></span>` will be replaced by the search term.
 search-results-empty-message2 = Oprosti! Među postavkama nema rezultata za “<span data-l10n-name="query"></span>”.
-search-results-help-link = Trebate pomoć? Posjetite <a data-l10n-name="url">{ -brand-short-name } podršku</a>
+search-results-help-link = Trebaš pomoć? Posjeti <a data-l10n-name="url">{ -brand-short-name } podršku</a>
 
 ## General Section
 
@@ -278,11 +278,11 @@ choose-language-description = Odaberi jezik za prikazivanje stranica
 choose-button =
     .label = Odaberi …
     .accesskey = d
-choose-browser-language-description = Odaberi jezik koji će se koristiti za prikaz izbornika, poruka i obavijesti od { -brand-short-name }-a.
+choose-browser-language-description = Odaberi jezik koji će se koristiti za prikaz izbornika, poruka i obavijesti od { -brand-short-name(case: "gen") }.
 manage-browser-languages-button =
     .label = Postavi alternative …
     .accesskey = l
-confirm-browser-language-change-description = Ponovo pokreni { -brand-short-name } za spremanje ove promjene
+confirm-browser-language-change-description = Za primjenjivanje ovih promjena ponovo pokreni { -brand-short-name }
 confirm-browser-language-change-button = Primijeni i ponovo pokreni
 translate-web-pages =
     .label = Prevedi web sadržaj
@@ -370,9 +370,9 @@ applications-file-ending-with-type = { applications-file-ending } ({ $type })
 # Variables:
 #   $plugin-name (string) - Name of a plugin (e.g Adobe Flash)
 applications-use-plugin-in =
-    .label = Koristi { $plugin-name } (u { -brand-short-name })
+    .label = Koristi { $plugin-name } (u { -brand-short-name(case: "loc") })
 applications-open-inapp =
-    .label = Otvori u { -brand-short-name }u
+    .label = Otvori u { -brand-short-name(case: "loc") }
 
 ## The strings in this group are used to populate
 ## selected label element based on the string from
@@ -409,7 +409,7 @@ play-drm-content =
     .label = Reproduciraj DRM-kontrolirani sadržaj
     .accesskey = p
 play-drm-content-learn-more = Saznaj više
-update-application-title = { -brand-short-name } ažuriranja
+update-application-title = { -brand-short-name } aktualiziranja
 update-application-description = Aktualiziraj { -brand-short-name } za najbolju performancu, stabilnost i sigurnost.
 # Variables:
 # $version (string) - Firefox version
@@ -417,7 +417,7 @@ update-application-version = Verzija { $version } <a data-l10n-name="learn-more"
 update-history =
     .label = Prikaži povijest nadogradnji …
     .accesskey = P
-update-application-allow-description = Dozvoli { -brand-short-name }u da
+update-application-allow-description = Dozvoli { -brand-short-name(case: "dat") } da
 update-application-auto =
     .label = Automatski instaliraj nove verzije (preporučeno)
     .accesskey = A
@@ -428,8 +428,8 @@ update-application-manual =
     .label = Nikada ne traži nove verzije (ne preporučuje se)
     .accesskey = N
 update-application-background-enabled =
-    .label = Kada { -brand-short-name } nije pokrenut (w)
-    .accesskey = w
+    .label = Kada { -brand-short-name } nije pokrenut
+    .accesskey = K
 update-application-warning-cross-user-setting = Ove postavke će se primijeniti na sve račune u Windowsu i profile za { -brand-short-name } koji koriste ovu instalaciju programa { -brand-short-name }.
 update-application-use-service =
     .label = Koristi pozadinsku uslugu za instaliranje novih verzija
@@ -640,10 +640,10 @@ search-suggestions-option =
     .label = Prikaži prijedloge za pretraživanje
     .accesskey = P
 search-show-suggestions-option =
-    .label = Prikaži prijedloge pretraživanja
+    .label = Prikaži prijedloge za pretraživanje
     .accesskey = P
 search-show-suggestions-url-bar-option =
-    .label = Prikaži prijedloge pretraživanja u rezultatima adresne trake
+    .label = Prikaži prijedloge za pretraživanje u rezultatima adresne trake
     .accesskey = l
 # With this option enabled, on the search results page
 # the URL will be replaced by the search terms in the address bar.
@@ -660,11 +660,11 @@ search-show-search-term-option =
 # "ahead" refers to location (appearing most proximate to), not time
 # (appearing before).
 search-show-suggestions-above-history-option =
-    .label = Prikaži prijedloge pretraživanja u rezultatima adresne trake prije povijesti pregledavanja
+    .label = Prikaži prijedloge za pretraživanje u rezultatima adresne trake prije povijesti pregledavanja
 search-show-suggestions-private-windows =
     .label = Prikaži prijedloge za pretraživanje u privatnim prozorima
 suggestions-addressbar-settings-generic2 = Promijeni postavke za ostale prijedloge adresne trake
-search-suggestions-cant-show = Prijedlozi pretraživanja neće biti prikazani u adresnoj traci, jer je { -brand-short-name } postavljen da ne pamti povijest.
+search-suggestions-cant-show = Prijedlozi za pretraživanje se neće prikazati u adresnoj traci, jer je { -brand-short-name } postavljen da ne pamti povijest.
 search-one-click-header2 = Prečaci za pretraživanje
 search-one-click-desc = Odaberi alternativne tražilice, koje će se pojaviti ispod adresne trake i trake pretraživanja kad počneš upisivati pojmove.
 search-choose-engine-column =
@@ -1135,7 +1135,7 @@ addressbar-locbar-showrecentsearches-option =
     .label = Prikaži nedavne pretrage
     .accesskey = r
 addressbar-locbar-showtrendingsuggestions-option =
-    .label = Prikaži prijedloge pretraživanja u trendu
+    .label = Prikaži popularne prijedloge za pretraživanje
     .accesskey = t
 addressbar-quickactions-learn-more = Saznaj više
 
@@ -1144,7 +1144,7 @@ addressbar-quickactions-learn-more = Saznaj više
 content-blocking-enhanced-tracking-protection = Poboljšana zaštita od praćenja
 content-blocking-section-top-level-description = Programi za praćenje te prate po internetu i prikupljaju podatke o tvojim navikama i interesima. { -brand-short-name } blokira mnoge takve programe i druge zlonamjerne skripte.
 content-blocking-learn-more = Saznaj više
-content-blocking-fpi-incompatibility-warning = Koristiš funkciju First Party Isolation (FPI), koja nadjačava neke postavke kolačića u { -brand-short-name }u.
+content-blocking-fpi-incompatibility-warning = Koristiš funkciju First Party Isolation (FPI), koja nadjačava neke postavke kolačića { -brand-short-name(case: "gen") }.
 # There is no need to translate "Resist Fingerprinting (RFP)". This is a
 # feature that can only be enabled via about:config, and it's not exposed to
 # standard users (e.g. via Settings).
@@ -1305,21 +1305,21 @@ collection-privacy-notice = Napomena o privatnosti
 collection-health-report-telemetry-disabled = Više ne dopuštaš { -vendor-short-name } snimanje tehničkih podataka i podataka o interakciji. Svi stari podaci biti će izbrisani u roku od 30 dana.
 collection-health-report-telemetry-disabled-link = Saznaj više
 collection-health-report =
-    .label = Dozvoli { -brand-short-name }u da šalje tehničke podatke i podatke o interakcijama { -vendor-short-name }
+    .label = Dozvoli { -brand-short-name(case: "dat") } da šalje tehničke podatke i podatke o interakcijama organizaciji { -vendor-short-name }
     .accesskey = r
 collection-health-report-link = Saznaj više
 collection-studies =
-    .label = Dozvoli { -brand-short-name }u instalirati i pokrenuti studije
-collection-studies-link = Pregledaj { -brand-short-name } studije
+    .label = Dozvoli { -brand-short-name(case: "dat") } da instalira i pokreće istraživanja
+collection-studies-link = Pregledaj { -brand-short-name } istraživanja
 addon-recommendations =
-    .label = Dozvoli { -brand-short-name }u da radi personalizirane preporuke dodataka
+    .label = Dozvoli { -brand-short-name(case: "dat") } izraditi personalizirane preporuke dodataka
 addon-recommendations-link = Saznaj više
 # This message is displayed above disabled data sharing options in developer builds
 # or builds with no Telemetry support available.
 collection-health-report-disabled = Izvještaji o podacima su deaktivirani za konfiguraciju za izgradnju
-collection-backlogged-crash-reports-with-link = Dozvolite { -brand-short-name }u slanje zaostalih zapisa o rušenju u vaše ime <a data-l10n-name="crash-reports-link">Saznajte više</a>
+collection-backlogged-crash-reports-with-link = Dozvoli { -brand-short-name(case: "dat") } slanje zaostalih zapisa o rušenju u tvoje ime <a data-l10n-name="crash-reports-link">Saznaj više</a>
     .accesskey = D
-collection-backlogged-crash-reports = Dozvoli { -brand-short-name }u da šalje zaostale zapise o rušenju u tvoje ime
+collection-backlogged-crash-reports = Dozvoli { -brand-short-name(case: "dat") } da šalje zaostale zapise o rušenju u tvoje ime
     .accesskey = D
 privacy-segmentation-section-header = Nove funkcije koje poboljšavaju tvoje pregledavanje interneta
 privacy-segmentation-section-description = Kada nudimo funkcije koje koriste tvoje podatke za pružanje osobnijeg iskustva:
@@ -1367,19 +1367,19 @@ certs-devices =
     .label = Sigurnosni uređaji …
     .accesskey = S
 certs-thirdparty-toggle =
-    .label = Dozvoli { -brand-short-name }u da automatski vjeruje korijenskim certifikatima treće strane koje si instaliraš
+    .label = Dozvoli { -brand-short-name(case: "dat") } da automatski vjeruje korijenskim certifikatima treće strane koje instaliraš
     .accesskey = t
 space-alert-over-5gb-settings-button =
     .label = Otvori postavke
     .accesskey = O
-space-alert-over-5gb-message2 = <strong>{ -brand-short-name }u ponestaje diskovnog prostora.</strong> Sadržaj web stranica se možda neće ispravno prikazati. Spremljene podatke možete obrisati u Postavke > Privatnost i sigurnost > Kolačići i podaci web stranice.
-space-alert-under-5gb-message2 = <strong>{ -brand-short-name }u ponestaje diskovnog prostora.</strong> Sadržaj web stranica se možda neće ispravno prikazati. Posjetite „Saznaj više” za optimiziranje korištenja memorije za bolje iskustvo tijekom pregledavanja.
+space-alert-over-5gb-message2 = <strong>{ -brand-short-name(case: "dat") } ponestaje memorije na disku.</strong> Sadržaj web stranica se možda neće ispravno prikazati. Spremljene podatke možeš izbrisati u Postavke > Privatnost i sigurnost > Kolačići i podaci web stranice.
+space-alert-under-5gb-message2 = <strong>{ -brand-short-name(case: "dat") } ponestaje memorije na disku.</strong> Sadržaj web stranica se možda neće ispravno prikazati. Posjeti „Saznaj više” za optimiziranje korištenja memorije za bolje iskustvo tijekom pregledavanja.
 
 ## Privacy Section - HTTPS-Only
 
 httpsonly-header = „Samo HTTPS” modus
-httpsonly-description = HTTPS pruža sigurnu, šifriranu vezu između preglednika { -brand-short-name } i web stranica koje posjećuješ. Većina web stranica podržava HTTPS, a ako je aktiviran "Samo HTTPS" modus, tada će { -brand-short-name } nadograditi sve veze na HTTPS.
-httpsonly-description2 = { -brand-short-name } stvara sigurne i šifrirane veze sa stranicama koje posjećujete. { -brand-short-name } će vas upozoriti ukoliko veza nije sigurna kada je uključen Samo HTTPS.
+httpsonly-description = HTTPS pruža sigurnu, šifriranu vezu između { -brand-short-name(case: "gen") } i web stranica koje posjećuješ. Većina web stranica podržava HTTPS, a ako je aktiviran „Samo HTTPS” modus, tada će { -brand-short-name } nadograditi sve veze na HTTPS.
+httpsonly-description2 = { -brand-short-name } stvara sigurne i šifrirane veze sa stranicama koje posjećuješ. { -brand-short-name } će te upozoriti ukoliko veza nije sigurna kada je uključena opcija „Samo HTTPS”.
 httpsonly-learn-more = Saznaj više
 httpsonly-radio-enabled =
     .label = Aktiviraj „Samo HTTPS” modus u svim prozorima
@@ -1426,7 +1426,7 @@ preferences-doh-default-detailed-desc-1 = Koristi sigurni DNS u regijama gdje je
 preferences-doh-default-detailed-desc-2 = Koristi standarni DNS server ako postoji problem sa sigurnim pružateljem DNS-a
 preferences-doh-default-detailed-desc-3 = Koristi lokalnog pružatelja usluga, ukoliko je moguće
 preferences-doh-default-detailed-desc-4 = Isključi kada su VPN, roditeljska kontrola ili pravila poduzeća aktivna
-preferences-doh-default-detailed-desc-5 = Isključi kada mreža kaže { -brand-short-name }u da ne bi trebao koristiti sigurni DNS
+preferences-doh-default-detailed-desc-5 = Isključi kada mreža kaže { -brand-short-name(case: "dat") } da ne bi trebao koristiti sigurni DNS
 preferences-doh-setting-enabled =
     .label = Povećana zaštita
     .accesskey = i

@@ -6,6 +6,9 @@ profile-window-title = { -brand-short-name } - 选择用户配置文件
 profile-window-heading = 选择 { -brand-short-name } 配置文件
 profile-window-body = 全面分隔办公与私人浏览体验，包括密码和书签等数据。也可以为此设备的用户分别创建配置文件。
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
+profile-window-checkbox-label-2 =
+    .label = 打开 { -brand-short-name } 时选择配置文件
+# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label =
     .label = 打开 { -brand-short-name } 时显示此窗口
 profile-window-create-profile = 创建配置文件
@@ -44,8 +47,9 @@ new-profile-page-input-placeholder =
     .placeholder = 选取名称（例如“办公”或“私人”）
 new-profile-page-done-button =
     .label = 完成编辑
+profile-window-title-2 = { -brand-short-name } - 选择配置文件
 
-## Delete profile page that allows users to review what they will lose if they choose to delete their profile.
+## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
 # Variables
 #   $profilename (String) - The name of the profile.
@@ -62,6 +66,9 @@ delete-profile-bookmarks = 书签
 delete-profile-history = 历史记录（曾访问的页面、Cookie、网站数据）
 delete-profile-autofill = 自动填写数据（地址、付款方式）
 delete-profile-logins = 密码
+
+##
+
 # Button label
 delete-profile-cancel = 取消
 # Button label

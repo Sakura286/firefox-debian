@@ -83,7 +83,7 @@ cfr-whatsnew-release-notes-link-text = リリースノートをご確認くだ�
 #   $blockedCount (Number) - The total count of blocked trackers. This number will always be greater than 1.
 #   $date (Datetime) - The date we began recording the count of blocked trackers
 cfr-doorhanger-milestone-heading2 =
-    { NUMBER($blockedCount) ->
+    { $blockedCount ->
        *[other] { DATETIME($date, month: "long", year: "numeric") } 以降、{ -brand-short-name } は <b>{ $blockedCount } 個</b>以上のトラッカーをブロックしました！
     }
 cfr-doorhanger-milestone-ok-button = 確認
@@ -289,6 +289,13 @@ root-certificate-succession-infobar-secondary-button =
     .label = 後で
     .accesskey = L
 
+## Root Certificate Succession Windows Background Notification
+
+root-certificate-windows-background-notification-title = { -brand-short-name } の重要な更新が適用されていません
+root-certificate-windows-background-notification-subtitle = 更新しない場合、まもなくブラウザーの一部が機能しなくなります。この機会にユーザーを保護する最新機能を手に入れましょう。
+root-certificate-windows-background-notification-learn-more-button = 詳細情報
+root-certificate-windows-background-notification-update-button = { -brand-short-name } を更新
+
 ## FxA Menu Message variants
 
 fxa-menu-message-close-button =
@@ -307,3 +314,23 @@ fxa-menu-message-backup-sync-collapsed-text = データの同期とバックア�
 fxa-menu-message-mobile-primary-text = タブを携帯端末に送信しましょう
 fxa-menu-message-mobile-secondary-text = タブを携帯端末と同期すれば、中断したところからすぐに再開できます。
 fxa-menu-message-mobile-collapsed-text = 携帯端末と同期しましょう
+
+## Multi-CTA Fox Doodle Spotlight
+
+multi-cta-fox-doodle-title = おかえりなさい
+multi-cta-fox-doodle-set-default-checkbox = { -brand-short-name } を既定のブラウザーに設定する
+multi-cta-fox-doodle-pin-startmenu-checkbox = { -brand-short-name } をスタートメニューにピン留めする
+multi-cta-fox-doodle-pin-checkbox =
+    { PLATFORM() ->
+        [macos] { -brand-short-name } を Dock に追加する
+       *[other] { -brand-short-name } をタスクバーにピン留めする
+    }
+multi-cta-fox-doodle-start-browsing-primary-button-label = ブラウジングを開始
+multi-cta-fox-doodle-main-browser-primary-button-label = { -brand-short-name } をメインのブラウザーにする
+multi-cta-fox-doodle-quick-reminder-subtitle = 実は、たったのクリック 1 回でプライバシーを重視するお気に入りのブラウザーを使い続けられるんです。
+multi-cta-fox-doodle-privacy-focused-subtitle =
+    { PLATFORM() ->
+        [macos] クリック 1 回でプライバシーを重視するお気に入りのブラウザーを使い続けましょう。{ -brand-short-name } をリンクを開く既定のブラウザーに設定したり、Dock に追加したりしませんか。
+       *[other] クリック 1 回でプライバシーを重視するお気に入りのブラウザーを使い続けましょう。{ -brand-short-name } をリンクを開く既定のブラウザーに設定したり、タスクバーにピン留めしたりしませんか。
+    }
+multi-cta-fox-doodle-msix-privacy-focused-subtitle = クリック 1 回でプライバシーを重視するお気に入りのブラウザーを使い続けましょう。{ -brand-short-name } をリンクを開く既定のブラウザーに設定したり、タスクバーやスタートメニューにピン留めしたりしませんか。

@@ -280,8 +280,11 @@ appmenuitem-monitor-title = { -monitor-brand-short-name }
 appmenuitem-monitor-description = Obtener alertas de violation de datos
 appmenuitem-relay-title = { -relay-brand-short-name }
 appmenuitem-relay-description = Masca tu email e numero de telephono real
+appmenuitem-services-relay-description = Lancear le pannello de controlo del aliases email
 appmenuitem-vpn-title = { -mozilla-vpn-brand-name }
 appmenuitem-vpn-description = Protege tu activitate online
+appmenu-services-header = Mi servicios
+appmenu-other-protection-header = Tentar altere utensiles de protection de { -vendor-short-name }
 
 ## Profiles panel
 

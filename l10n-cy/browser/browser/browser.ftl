@@ -669,6 +669,9 @@ urlbar-result-action-search-bookmarks = Chwilio'r Nodau Tudalen
 urlbar-result-action-search-history = Chwilio'ch Hanes
 urlbar-result-action-search-tabs = Chwilio'r Tabiau
 urlbar-result-action-search-actions = Gweithredoedd Chwilio
+# Label for a quickaction result used to open a tab group.
+#  $group (String): the name of the tab group to open
+urlbar-result-action-search-tabgroups = Agor { $group }
 
 ## Labels shown above groups of urlbar results
 
@@ -993,10 +996,7 @@ content-analysis-indicator-tooltip =
 content-analysis-panel-title = Diogelu data
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
-content-analysis-panel-text-styled = Mae eich sefydliad yn defnyddio <b>{ $agentName }</b> i ddiogelu rhag colli data. <a data-l10n-name="info">Dysgu rhagor</a>
-# Variables:
-#   $agentName (String): The name of the DLP agent that is connected
-content-analysis-panel-text = Mae eich sefydliad yn defnyddio { $agentName } i ddiogelu rhag colli data. <a data-l10n-name="info">Dysgu rhagor</a>
+content-analysis-panel-text-styled = Mae eich sefydliad yn defnyddio <b>{ $agentName }</b> i ddiogelu rhag colli data. <a data-l10n-name="info">Rhagor</a>
 
 ## Unified extensions (toolbar) button
 
@@ -1021,6 +1021,15 @@ unified-extensions-button-quarantined =
     .tooltiptext =
         Estyniadau
         Nid oes caniatâd i rai estyniadau
+
+## Unified extensions button when some extensions are disabled (e.g. through add-ons blocklist).
+## Note that the new line is intentionally part of the tooltip.
+
+unified-extensions-button-blocklisted =
+    .label = Estyniadau
+    .tooltiptext =
+        Estyniadau
+        Mae rhai estyniadau wedi'u hanalluogi
 
 ## Private browsing reset button
 
@@ -1060,7 +1069,7 @@ firefox-relay-offer-legal-notice = Drwy glicio “Defnyddio arallenw e-bost”, 
 
 popup-notification-addon-install-unsigned =
     .value = (Heb eu gwirio)
-popup-notification-xpinstall-prompt-learn-more = Dysgwch ragor am osod ategion yn ddiogel
+popup-notification-xpinstall-prompt-learn-more = Rhagor am osod ategion yn ddiogel
 popup-notification-xpinstall-prompt-block-url = Gweld manylion
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =

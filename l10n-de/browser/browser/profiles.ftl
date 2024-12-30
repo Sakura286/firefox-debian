@@ -6,6 +6,9 @@ profile-window-title = { -brand-short-name } - Benutzerprofil wählen
 profile-window-heading = Ein { -brand-short-name }-Profil wählen
 profile-window-body = Trennen Sie Arbeit und privates Surfen vollständig, inklusive Passwörtern und Lesezeichen. Oder erstellen Sie Profile für alle, die dieses Gerät verwenden.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
+profile-window-checkbox-label-2 =
+    .label = Ein Profil wählen, wenn { -brand-short-name } geöffnet wird
+# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label =
     .label = Anzeigen, wenn { -brand-short-name } geöffnet wird
 profile-window-create-profile = Ein Profil erstellen
@@ -44,8 +47,9 @@ new-profile-page-input-placeholder =
     .placeholder = Wählen Sie einen Namen wie "Arbeit" oder "Persönlich"
 new-profile-page-done-button =
     .label = Bearbeitung abgeschlossen
+profile-window-title-2 = { -brand-short-name } - Profil wählen
 
-## Delete profile page that allows users to review what they will lose if they choose to delete their profile.
+## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
 # Variables
 #   $profilename (String) - The name of the profile.
@@ -62,6 +66,9 @@ delete-profile-bookmarks = Lesezeichen
 delete-profile-history = Chronik (besuchte Seiten, Cookies, Website-Daten)
 delete-profile-autofill = Autovervollständigung (Adressen, Zahlungsmethoden)
 delete-profile-logins = Passwörter
+
+##
+
 # Button label
 delete-profile-cancel = Abbrechen
 # Button label

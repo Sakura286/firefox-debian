@@ -368,6 +368,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ Patrocinat
 newtab-weather-menu-change-location = Canvia la ubicació
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = Cerca la ubicació
+    .aria-label = Cerca la ubicació
 newtab-weather-change-location-search-input = Cerca la ubicació
 newtab-weather-menu-weather-display = Visualització de la informació meteorològica
 # Display options are:
@@ -393,7 +396,6 @@ newtab-topic-label-business = Negocis
 newtab-topic-label-education = Educació
 newtab-topic-label-arts = Entreteniment
 newtab-topic-label-food = Menjar
-newtab-topic-label-health = { "" }
 newtab-topic-label-hobbies = Jocs
 # ”Money” = “Personal Finance”, refers to articles and stories that help readers better manage
 # and understand their personal finances – from saving money to buying a home. See the

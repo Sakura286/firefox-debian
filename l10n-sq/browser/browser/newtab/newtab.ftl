@@ -117,6 +117,12 @@ newtab-menu-delete-pocket = Fshije nga { -pocket-brand-name }
 newtab-menu-archive-pocket = Arkivoje në { -pocket-brand-name }
 newtab-menu-show-privacy-info = Sponsorët tanë & privatësia jonë
 newtab-menu-about-fakespot = Mvi { -fakespot-brand-name }
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = Bllokoje
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Hiqe Ndjekjen e Subjektit
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -381,6 +387,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ E sponsorizuar
 newtab-weather-menu-change-location = Ndryshoni vendndodhje
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = Kërkoni për vendndodhje
+    .aria-label = Kërkoni për vendndodhje
 newtab-weather-change-location-search-input = Kërkoni për vendndodhje
 newtab-weather-menu-weather-display = Shfaqje moti
 # Display options are:
@@ -438,3 +447,18 @@ newtab-topic-selection-button-maybe-later = Ndoshta më vonë
 newtab-topic-selection-privacy-link = Mësoni se si i mbrojmë dhe administrojmë të dhënat
 newtab-topic-selection-button-update-interests = Përditësoni interesat tuaja
 newtab-topic-selection-button-pick-interests = Zgjidhni interesat tuaja
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = Ndiqe
+newtab-section-following-button = Po e Ndiqni
+newtab-section-unfollow-button = Hiqi Ndjekjen
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = Jeni i sigurt se doni të bllokohet kjo ndarje?
+newtab-section-confirm-block-section-p2 = Pjesa e bllokuar s’do të shfaqet më në prurjen tuaj.
+newtab-section-block-section-button = Bllokoje këtë pjesë
+newtab-section-cancel-button = Jo tani

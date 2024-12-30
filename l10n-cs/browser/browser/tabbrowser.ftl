@@ -92,6 +92,7 @@ tabbrowser-confirm-close-tabs-title =
        *[other] Zavřít { $tabCount } panelů?
     }
 tabbrowser-confirm-close-tabs-button = Zavřít panely
+tabbrowser-ask-close-tabs-checkbox = Zeptat se před zavřením více panelů
 tabbrowser-confirm-close-tabs-checkbox = Vždy se zeptat při zavírání více panelů
 
 ## Confirmation dialog when quitting using the menu and multiple windows are open.
@@ -127,7 +128,33 @@ tabbrowser-confirm-close-tabs-with-key-button =
     }
 # Variables:
 #   $quitKey (String): the text of the keyboard shortcut for quitting.
+tabbrowser-ask-close-tabs-with-key-checkbox = Zeptat se před ukončením zkratkou { $quitKey }
+# Variables:
+#   $quitKey (String): the text of the keyboard shortcut for quitting.
 tabbrowser-confirm-close-tabs-with-key-checkbox = Vždy se zeptat při ukončování aplikace zkratkou { $quitKey }
+
+## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
+## and browser.warnOnQuitShortcut is true.
+
+tabbrowser-confirm-close-warn-shortcut-title =
+    { -brand-short-name.case-status ->
+        [with-cases] Ukončit { -brand-short-name(case: "acc") } nebo zavřít aktuální panel?
+       *[no-cases] Ukončit aplikaci { -brand-short-name } nebo zavřít aktuální panel?
+    }
+tabbrowser-confirm-close-windows-warn-shortcut-button =
+    { PLATFORM() ->
+        [macos]
+            { -brand-short-name.case-status ->
+                [with-cases] Ukončit { -brand-short-name(case: "acc") }
+               *[no-cases] Ukončit aplikaci { -brand-short-name }
+            }
+       *[other]
+            { -brand-short-name.case-status ->
+                [with-cases] Ukončit { -brand-short-name(case: "acc") }
+               *[no-cases] Ukončit aplikaci { -brand-short-name }
+            }
+    }
+tabbrowser-confirm-close-tab-only-button = Zavřít aktuální panel
 
 ## Confirmation dialog when opening multiple tabs simultaneously
 
@@ -222,3 +249,58 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = Zrušit
     .accesskey = Z
+tab-group-menu-header = Skupiny panelů
+tab-context-unnamed-group =
+    .label = Nepojmenovaná skupina
+tab-group-name-default = Nepojmenovaná skupina
+
+## Variables:
+##  $tabCount (Number): the number of tabs that are affected by the action.
+
+tab-context-move-tab-to-new-group =
+    .label =
+        { $tabCount ->
+            [1] Přidat panel do nové skupiny
+            [one] Přidat panel do nové skupiny
+            [few] Přidat panely do nové skupiny
+            [many] Přidat panely do nové skupiny
+           *[other] Přidat panely do nové skupiny
+        }
+    .accesskey = d
+tab-context-move-tab-to-group =
+    .label =
+        { $tabCount ->
+            [1] Přidat panel do skupiny
+            [one] Přidat panel do skupiny
+            [few] Přidat panely do skupiny
+            [many] Přidat panely do skupiny
+           *[other] Přidat panely do skupiny
+        }
+    .accesskey = d
+tab-group-editor-action-new-tab =
+    .label = Nový panel ve skupině
+tab-group-editor-action-new-window =
+    .label = Přesunout skupinu do nového okna
+tab-group-editor-action-save =
+    .label = Uložit a zavřít skupinu
+tab-group-editor-action-ungroup =
+    .label = Zrušit seskupení panelů
+tab-group-editor-action-delete =
+    .label = Smazat skupinu
+tab-group-editor-done =
+    .label = Hotovo
+    .accessKey = H
+tab-context-reopen-tab-group =
+    .label = Znovu otevřít skupinu panelů
+# Variables:
+#  $groupCount (Number): the number of tab groups that are affected by the action.
+tab-context-ungroup-tab =
+    .label =
+        { $groupCount ->
+            [1] Odebrat ze skupiny
+            [one] Odebrat ze skupiny
+            [few] Odebrat ze skupin
+            [many] Odebrat ze skupin
+           *[other] Odebrat ze skupin
+        }
+    .accesskey = d

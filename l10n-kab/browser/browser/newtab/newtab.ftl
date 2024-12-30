@@ -8,6 +8,8 @@
 newtab-page-title = Iccer amaynut
 newtab-settings-button =
     .title = Sagen asebter n yiccer-ik amaynut
+newtab-settings-dialog-label =
+    .aria-label = Iɣewwaṛen
 newtab-personalize-icon-label =
     .title = Sagen iccer amaynut
     .aria-label = Sagen iccer amaynut
@@ -333,6 +335,9 @@ feature-highlight-wallpaper =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ S lmendad
 newtab-weather-menu-change-location = Ẓreg adig
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = Adig n unadi
+    .aria-label = Adig n unadi
 newtab-weather-change-location-search-input = Adig n unadi
 newtab-weather-menu-weather-display = Askan n tegnawt
 # Display options are:

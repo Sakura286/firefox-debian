@@ -6,6 +6,9 @@ profile-window-title = { -brand-short-name } - Dewiswch Broffil Defnyddiwr
 profile-window-heading = Dewiswch broffil { -brand-short-name }
 profile-window-body = Cadwch eich pori gwaith a phersonol, gan gynnwys pethau fel cyfrineiriau a nodau tudalen, yn hollol ar wahân. Neu crëwch broffiliau ar gyfer pawb sy'n defnyddio'r ddyfais hon.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
+profile-window-checkbox-label-2 =
+    .label = Dewiswch broffil pan fydd { -brand-short-name } yn agor
+# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label =
     .label = Dangoswch hwn pan fydd { -brand-short-name } yn agor
 profile-window-create-profile = Crëwch broffil
@@ -39,13 +42,14 @@ edit-profile-page-profile-saved = Wedi'i Gadw
 new-profile-page-title = Proffil newydd
 new-profile-page-header = Cyfaddaswch eich proffil newydd
 new-profile-page-header-description = Mae pob proffil yn cadw ei hanes pori a gosodiadau unigryw ar wahân i'ch proffiliau eraill. Hefyd, mae diogelwch preifatrwydd cryf { -brand-short-name } wedi'i ragosod.
-new-profile-page-learn-more = Dysgu rhagor
+new-profile-page-learn-more = Rhagor
 new-profile-page-input-placeholder =
     .placeholder = Dewiswch enw fel “Gwaith” neu “Personol”
 new-profile-page-done-button =
     .label = Wedi gorffen golygu
+profile-window-title-2 = { -brand-short-name } - Dewiswch broffil
 
-## Delete profile page that allows users to review what they will lose if they choose to delete their profile.
+## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
 # Variables
 #   $profilename (String) - The name of the profile.
@@ -62,6 +66,9 @@ delete-profile-bookmarks = Nodau Tudalen
 delete-profile-history = Hanes (tudalennau yr ymwelwyd â hwy, cwcis, data gwefan)
 delete-profile-autofill = Awtolenwi data (cyfeiriadau, dulliau talu)
 delete-profile-logins = Cyfrineiriau
+
+##
+
 # Button label
 delete-profile-cancel = Diddymu
 # Button label

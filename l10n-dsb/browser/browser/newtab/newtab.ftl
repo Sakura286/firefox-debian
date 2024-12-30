@@ -117,6 +117,12 @@ newtab-menu-delete-pocket = Z { -pocket-brand-name } wulašowaś
 newtab-menu-archive-pocket = W { -pocket-brand-name } archiwěrowaś
 newtab-menu-show-privacy-info = Naše sponsory a waša priwatnosć
 newtab-menu-about-fakespot = Wó { -fakespot-brand-name }
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = Blokěrowaś
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Temje wěcej njeslědowaś
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -387,6 +393,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ sponserowany
 newtab-weather-menu-change-location = Městno změniś
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = Městno pytaś
+    .aria-label = Městno pytaś
 newtab-weather-change-location-search-input = Městno pytaś
 newtab-weather-menu-weather-display = Wjedrowe pokazanje
 # Display options are:
@@ -445,3 +454,18 @@ newtab-topic-selection-button-maybe-later = Snaź pózdźej
 newtab-topic-selection-privacy-link = Zgóńśo, kak daty šćitamy a zastojmy
 newtab-topic-selection-button-update-interests = Zaktualizěrujśo swóje zajmy
 newtab-topic-selection-button-pick-interests = Wubjeŕśo swóje zajmy
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = Slědowaś
+newtab-section-following-button = Slědujucy
+newtab-section-unfollow-button = Wěcej njeslědowaś
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = Cośo napšawdu toś ten wótrězk blokěrowaś?
+newtab-section-confirm-block-section-p2 = Blokěrowany wótrězk se wěcej we wašom kanalu njezjawijo.
+newtab-section-block-section-button = Toś ten wótrězk blokěrowaś
+newtab-section-cancel-button = Nic něnto

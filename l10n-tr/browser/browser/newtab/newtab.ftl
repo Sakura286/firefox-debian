@@ -117,6 +117,12 @@ newtab-menu-delete-pocket = { -pocket-brand-name }’tan sil
 newtab-menu-archive-pocket = { -pocket-brand-name }’ta arşivle
 newtab-menu-show-privacy-info = Sponsorlarımız ve gizliliğiniz
 newtab-menu-about-fakespot = { -fakespot-brand-name } hakkında
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = Engelle
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Konuyu takip etmeyi bırak
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -381,6 +387,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ Sponsorlu
 newtab-weather-menu-change-location = Konumu değiştir
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = Konum ara
+    .aria-label = Konum ara
 newtab-weather-change-location-search-input = Konum ara
 newtab-weather-menu-weather-display = Hava durumu göstergesi
 # Display options are:
@@ -439,3 +448,18 @@ newtab-topic-selection-button-maybe-later = Daha sonra
 newtab-topic-selection-privacy-link = Verileri nasıl koruduğumuzu ve yönettiğimizi öğrenin
 newtab-topic-selection-button-update-interests = İlgi alanlarınızı güncelleyin
 newtab-topic-selection-button-pick-interests = İlgi alanlarınızı seçin
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = Takip et
+newtab-section-following-button = Takip ediliyor
+newtab-section-unfollow-button = Takibi bırak
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = Bu bölümü engellemek istediğinizden emin misiniz?
+newtab-section-confirm-block-section-p2 = Engellediğin bölüm artık akışında görünmeyecektir.
+newtab-section-block-section-button = Bu bölümü engelle
+newtab-section-cancel-button = Şimdi değil

@@ -6,6 +6,9 @@ profile-window-title = { -brand-short-name } – Tscherner in profil d’utilisa
 profile-window-heading = Tscherna in profil da { -brand-short-name }
 profile-window-body = Tegna dapart tia navigaziun persunala e quella professiunala, era quai che pertutga pleds-clav e segnapaginas. U creescha in profil per mintgin che utilisescha quest apparat.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
+profile-window-checkbox-label-2 =
+    .label = Tscherner in profil cura che { -brand-short-name } s’avra
+# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label =
     .label = Mussar cun avrir { -brand-short-name }
 profile-window-create-profile = Crear in profil
@@ -44,8 +47,9 @@ new-profile-page-input-placeholder =
     .placeholder = Tscherna in num, p.ex. «lavur» u «privat»
 new-profile-page-done-button =
     .label = Finì la modificaziun
+profile-window-title-2 = { -brand-short-name } – Tscherner in profil
 
-## Delete profile page that allows users to review what they will lose if they choose to delete their profile.
+## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
 # Variables
 #   $profilename (String) - The name of the profile.
@@ -62,6 +66,9 @@ delete-profile-bookmarks = Segnapaginas
 delete-profile-history = Cronologia (paginas visitadas, cookies, datas da websites)
 delete-profile-autofill = Datas per l’endataziun automatica (adressas, metodas da pajament)
 delete-profile-logins = Pleds-clav
+
+##
+
 # Button label
 delete-profile-cancel = Interrumper
 # Button label

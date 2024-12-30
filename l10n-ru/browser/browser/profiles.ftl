@@ -6,6 +6,9 @@ profile-window-title = { -brand-short-name } — выбор профиля по�
 profile-window-heading = Выберите профиль { -brand-short-name }
 profile-window-body = Полностью разделите работу и личный просмотр, включая пароли и закладки. Или создайте профили для всех, кто использует это устройство.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
+profile-window-checkbox-label-2 =
+    .label = Выбрать профиль при открытии { -brand-short-name }
+# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label =
     .label = Показывать это при открытии { -brand-short-name }
 profile-window-create-profile = Создать профиль
@@ -44,8 +47,9 @@ new-profile-page-input-placeholder =
     .placeholder = Выберите имя, например, «Работа» или «Личное».
 new-profile-page-done-button =
     .label = Завершить редактирование
+profile-window-title-2 = { -brand-short-name } - Выберите профиль
 
-## Delete profile page that allows users to review what they will lose if they choose to delete their profile.
+## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
 # Variables
 #   $profilename (String) - The name of the profile.
@@ -62,6 +66,9 @@ delete-profile-bookmarks = Закладки
 delete-profile-history = История (посещённые страницы, куки, данные сайтов)
 delete-profile-autofill = Данные автозаполнения (адреса, способы оплаты)
 delete-profile-logins = Пароли
+
+##
+
 # Button label
 delete-profile-cancel = Отмена
 # Button label

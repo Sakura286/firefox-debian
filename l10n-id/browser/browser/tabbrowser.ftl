@@ -52,6 +52,7 @@ tabbrowser-unblock-tab-audio-tooltip =
 #   $tabCount (Number): The number of tabs that will be closed.
 tabbrowser-confirm-close-tabs-title = Tutup { $tabCount } tab?
 tabbrowser-confirm-close-tabs-button = Tutup Tab
+tabbrowser-ask-close-tabs-checkbox = Tanyakan sebelum menutup banyak tab
 tabbrowser-confirm-close-tabs-checkbox = Konfirmasi sebelum menutup banyak tab
 
 ## Confirmation dialog when quitting using the menu and multiple windows are open.
@@ -74,7 +75,21 @@ tabbrowser-confirm-close-tabs-with-key-title = Tutup jendela dan keluar dari { -
 tabbrowser-confirm-close-tabs-with-key-button = Keluar dari { -brand-short-name }
 # Variables:
 #   $quitKey (String): the text of the keyboard shortcut for quitting.
+tabbrowser-ask-close-tabs-with-key-checkbox = Tanyakan sebelum keluar dengan { $quitKey }
+# Variables:
+#   $quitKey (String): the text of the keyboard shortcut for quitting.
 tabbrowser-confirm-close-tabs-with-key-checkbox = Konfirmasi sebelum keluar dari { $quitKey }
+
+## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
+## and browser.warnOnQuitShortcut is true.
+
+tabbrowser-confirm-close-warn-shortcut-title = Keluar dari { -brand-short-name } atau tutup tab saat ini?
+tabbrowser-confirm-close-windows-warn-shortcut-button =
+    { PLATFORM() ->
+        [windows] Keluar dari { -brand-short-name }
+       *[other] Keluar dari { -brand-short-name }
+    }
+tabbrowser-confirm-close-tab-only-button = Tutup tab saat ini
 
 ## Confirmation dialog when opening multiple tabs simultaneously
 
@@ -97,6 +112,10 @@ tabbrowser-confirm-caretbrowsing-checkbox = Jangan tampilkan kotak dialog ini la
 ## Confirmation dialog for closing all duplicate tabs
 
 tabbrowser-confirm-close-duplicate-tabs-title = Perhatian
+tabbrowser-confirm-close-duplicate-tabs-text = Tab terakhir akan tetap terbuka.
+tabbrowser-confirm-close-all-duplicate-tabs-title = Tutup tab berganda?
+tabbrowser-confirm-close-all-duplicate-tabs-text = Kami akan menutup tab berganda di jendela ini. Tab terakhir akan tetap terbuka.
+tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Tutup Tab
 
 ##
 
@@ -140,3 +159,60 @@ tabbrowser-manager-unmute-tab =
     .tooltiptext = Bunyikan tab
 tabbrowser-manager-close-tab =
     .tooltiptext = Tutup tab
+
+## Tab Groups
+
+tab-group-editor-title-create = Buat grup tab
+tab-group-editor-title-edit = Kelola grup tab
+tab-group-editor-name-label = Nama
+tab-group-editor-name-field =
+    .placeholder = Misalnya: Belanja-Belanji
+tab-group-editor-cancel =
+    .label = Batal
+    .accesskey = B
+tab-group-menu-header = Grup tab
+tab-context-unnamed-group =
+    .label = Grup tanpa nama
+tab-group-name-default = Grup Tanpa Nama
+
+## Variables:
+##  $tabCount (Number): the number of tabs that are affected by the action.
+
+tab-context-move-tab-to-new-group =
+    .label =
+        { $tabCount ->
+            [1] Tambahkan Tab ke Grup Baru
+           *[other] Tambahkan Tab ke Grup Baru
+        }
+    .accesskey = T
+tab-context-move-tab-to-group =
+    .label =
+        { $tabCount ->
+            [1] Tambahkan Tab ke Grup
+           *[other] Tambahkan Tab ke Grup
+        }
+    .accesskey = G
+tab-group-editor-action-new-tab =
+    .label = Tab baru di grup
+tab-group-editor-action-new-window =
+    .label = Pindahkan grup ke jendela baru
+tab-group-editor-action-save =
+    .label = Simpan dan tutup grup
+tab-group-editor-action-ungroup =
+    .label = Pisahkan tab grup
+tab-group-editor-action-delete =
+    .label = Hapus grup
+tab-group-editor-done =
+    .label = Selesai
+    .accessKey = S
+tab-context-reopen-tab-group =
+    .label = Buka kembali grup tab
+# Variables:
+#  $groupCount (Number): the number of tab groups that are affected by the action.
+tab-context-ungroup-tab =
+    .label =
+        { $groupCount ->
+            [1] Hapus dari Grup
+           *[other] Hapus dari Grup
+        }
+    .accesskey = H

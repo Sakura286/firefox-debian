@@ -38,11 +38,15 @@ genai-prompts-simplify =
 # Prompt purpose: test understanding of selection in an interactive way
 genai-prompts-quiz =
     .label = Me perguntar
-    .value = Pergunte-me sobre essa seleção. Formule vários tipos de perguntas, por exemplo, múltipla escolha, verdadeiro ou falso ou resposta curta. Espere minha resposta antes de passar para a próxima pergunta.
+    .value = Pergunte-me sobre essa seleção. Formule vários tipos de perguntas, por exemplo, múltipla escolha, verdadeiro ou falso, ou resposta curta. Espere minha resposta antes de passar para a próxima pergunta.
 # Prompt purpose: helps users understand words, phrases, concepts
 genai-prompts-explain =
-    .label = Explicar isto
+    .label = Explicar
     .value = Explique os principais conceitos dessa seleção, usando palavras simples. Use exemplos também.
+# Prompt purpose: writing tool that helps users with spelling and grammar mistakes and produce a response that identifies errors and rewrites the inputted text correctly
+genai-prompts-proofread =
+    .label = Revisão de texto
+    .value = Revise a seleção para verificar se há erros de ortografia e gramática. Identifique todos os erros e forneça uma versão corrigida do texto. Mantenha o significado e a precisão dos fatos. Apresente primeiro a lista de correções propostas, depois a versão final corrigida do texto.
 # This prompt is added to the beginning of selection prompts sent to a chatbot.
 # $tabTitle (string) - title of the webpage
 # $selection (string) - selected text
@@ -60,6 +64,23 @@ genai-input-ask-generic =
 # $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = Consultar { $provider }…
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning-generic =
+    .heading = O chatbot de inteligência artificial não receberá sua seleção completa
+    .message =
+        { $selectionLength ->
+           *[other] You’ve selected about { $selectionLength } characters. The number of characters we can send to the AI chatbot is about { $maxLength }.
+        }
+# $provider (string) - name of the provider
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning =
+    .heading = { $provider } não receberá sua seleção completa
+    .message =
+        { $selectionLength ->
+           *[other] You’ve selected about { $selectionLength } characters. The number of characters we can send to { $provider } is about { $maxLength }.
+        }
 genai-shortcuts-hide =
     .label = Ocultar atalho de chatbot
 
@@ -73,7 +94,7 @@ genai-header-options-button =
 genai-header-close-button =
     .title = Fechar
 genai-provider-view-details =
-    .label = Ver detalhes do chatbot
+    .label = Ver detalhes de chatbots
 genai-provider-about-chatbots =
     .label = Informações sobre estes chatbots
 genai-options-reload-generic =
@@ -122,19 +143,18 @@ genai-onboarding-select-primary = Comece a conversar
 
 genai-onboarding-claude-generate = Geração de texto e código
 genai-onboarding-claude-analyze = Análise de documentos e imagens
-genai-onboarding-claude-price = Opções gratuito e pago, precisa ter conta
+genai-onboarding-claude-price = Opções gratuitas e pagas, precisa ter conta
 genai-onboarding-chatgpt-generate = Geração de texto, imagens e código
 genai-onboarding-chatgpt-analyze = Análise de documentos e imagens
-genai-onboarding-chatgpt-price = Opções gratuito e pago, precisa ter conta em alguns países e tarefas
+genai-onboarding-chatgpt-price = Opções gratuitas e pagas, precisa ter conta em alguns países e para algumas tarefas
 genai-onboarding-copilot-generate = Geração de texto, imagens e código
 genai-onboarding-copilot-analyze = Análise de imagens
-genai-onboarding-copilot-price = Opções gratuito e pago, precisa ter conta para algumas tarefas
+genai-onboarding-copilot-price = Opções gratuitas e pagas; é preciso ter conta para algumas tarefas
 genai-onboarding-gemini-generate = Geração de texto, imagens e código
 genai-onboarding-gemini-analyze = Análise de imagens (gratuito) e documentos (pago)
-genai-onboarding-gemini-price = Opções gratuito e pago, precisa ter conta
+genai-onboarding-gemini-price = Opções gratuitas e pagas, precisa ter conta
 genai-onboarding-huggingchat-generate = Geração de texto e código
 genai-onboarding-huggingchat-switch = Alterne entre um conjunto diverso de modelos abertos
 genai-onboarding-huggingchat-price-2 = Gratuito, precisa de conta após certo número de requisições
-genai-onboarding-huggingchat-price = Gratuito, precisa ter conta para algumas tarefas
 genai-onboarding-lechat-generate = Geração de texto e código
 genai-onboarding-lechat-price = Gratuito, precisa ter conta

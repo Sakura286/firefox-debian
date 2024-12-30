@@ -51,6 +51,64 @@ browser-main-window-title = { -brand-full-name }
 # The non-variable portion of this MUST match the translation of
 # "PRIVATE_BROWSING_SHORTCUT_TITLE" in custom.properties
 private-browsing-shortcut-text-2 = { -brand-shortcut-name } プライベートブラウジング
+# These are the default window titles everywhere except macOS.
+# .data-title-default and .data-title-private are used when the web content
+# opened has no title:
+#
+# default - "Mozilla Firefox"
+# private - "Mozilla Firefox (Private Browsing)"
+#
+# .data-content-title-default and .data-content-title-private are for use when
+# there *is* a content title.
+#
+# .*-with-profile are for use when there a SelectableProfileService.current profile exists.
+#
+# Variables:
+#  $content-title (String): the title of the web content.
+#  $profile-name (String): the name of the current profile.
+browser-main-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = { -brand-full-name } プライベートブラウジング
+    .data-title-default-with-profile = { $profile-name } — { -brand-full-name }
+    .data-title-private-with-profile = { $profile-name } — { -brand-full-name } プライベートブラウジング
+    .data-content-title-default = { $content-title } — { -brand-full-name }
+    .data-content-title-private = { $content-title } — { -brand-full-name } プライベートブラウジング
+    .data-content-title-default-with-profile = { $content-title } — { $profile-name } — { -brand-full-name }
+    .data-content-title-private-with-profile = { $content-title } — { $profile-name } — { -brand-full-name } プライベートブラウジング
+# These are the default window titles on macOS.
+# .data-title-default and .data-title-private are used when the web content
+# opened has no title:
+#
+#
+# "default" - "Mozilla Firefox"
+# "private" - "Mozilla Firefox — (Private Browsing)"
+#
+# .data-content-title-default and .data-content-title-private are for use when
+# there *is* a content title.
+# Do not use the brand name in these, as we do on non-macOS.
+#
+# .*-with-profile are for use when there a SelectableProfileService.current profile exists.
+#
+# Also note the other subtle difference here: we use a `-` to separate the
+# brand name from `(Private Browsing)`, which does not happen on other OSes.
+#
+# Variables:
+#  $content-title (String): the title of the web content.
+#  $profile-name (String): the name of the current profile.
+browser-main-window-titles-mac =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = { -brand-full-name } — プライベートブラウジング
+    .data-title-default-with-profile = { $profile-name } — { -brand-full-name }
+    .data-title-private-with-profile = { $profile-name } — { -brand-full-name } プライベートブラウジング
+    .data-content-title-default = { $content-title }
+    .data-content-title-private = { $content-title } — プライベートブラウジング
+    .data-content-title-default-with-profile = { $content-title } — { $profile-name }
+    .data-content-title-private-with-profile = { $content-title } — { $profile-name } — プライベートブラウジング
+# This gets set as the initial title, and is overridden as soon as we start
+# updating the titlebar based on loaded tabs or private browsing state.
+# This should match the `data-title-default` attribute in both
+# `browser-main-window` and `browser-main-window-mac`.
+browser-main-window-default-title = { -brand-full-name }
 
 ##
 
@@ -135,7 +193,7 @@ urlbar-search-tips-redirect-2 = アドレスバーで検索を始めると、{ $
 urlbar-search-tips-persist = 検索がシンプルになりました。アドレスバーで具体的な語句を用いて検索してみてください。代わりに URL を表示するには、設定の検索パネルを開いてください。
 # Prompts users to use the Urlbar when they are typing in the domain of a
 # search engine, e.g. google.com or amazon.com.
-urlbar-tabtosearch-onboard = このショートカットを選択すると、より素早く検索できます。
+urlbar-tabtosearch-onboard = このショートカットを選択すると、必要なものを早く見つけられます。
 
 ## Local search mode indicator labels in the urlbar
 
@@ -321,7 +379,7 @@ bookmark-panel-cancel =
 #  $count (number): number of bookmarks that will be removed
 bookmark-panel-remove =
     .label =
-        { NUMBER($count) ->
+        { $count ->
             [1] ブックマークを削除
            *[other] { $count } 個のブックマークを削除
         }
@@ -432,17 +490,17 @@ browser-tab-audio-pip = ピクチャーインピクチャー
 ##  $count (number): number of affected tabs
 
 browser-tab-mute =
-    { NUMBER($count) ->
+    { $count ->
         [1] タブをミュート
        *[other] { $count } 個のタブをミュート
     }
 browser-tab-unmute =
-    { NUMBER($count) ->
+    { $count ->
         [1] タブのミュートを解除
        *[other] { $count } 個のタブのミュートを解除
     }
 browser-tab-unblock =
-    { NUMBER($count) ->
+    { $count ->
         [1] タブのメディアを再生
        *[other] { $count } 個のタブのメディアを再生
     }
@@ -452,7 +510,7 @@ browser-tab-unblock =
 browser-import-button2 =
     .label = ブックマークをインポートする...
     .tooltiptext = ブックマークを他のブラウザーから { -brand-short-name } にインポートします。
-bookmarks-toolbar-empty-message = ブックマークをこのブックマークツールバーに配置すると、素早くアクセスできます。<a data-l10n-name="manage-bookmarks">ブックマークを管理...</a>
+bookmarks-toolbar-empty-message = ブックマークをこのブックマークツールバーに配置すると、すばやくアクセスできます。<a data-l10n-name="manage-bookmarks">ブックマークを管理...</a>
 
 ## WebRTC Pop-up notifications
 
@@ -650,6 +708,12 @@ urlbar-result-action-search-bookmarks = ブックマークを検索
 urlbar-result-action-search-history = 履歴を検索
 urlbar-result-action-search-tabs = タブを検索
 urlbar-result-action-search-actions = アクションを検索
+# Label for a quickaction result used to switch to an open tab group.
+#  $group (String): the name of the tab group to switch to
+urlbar-result-action-switch-to-tabgroup = { $group } に切り替え
+# Label for a quickaction result used to re-opan a saved tab group.
+#  $group (String): the name of the tab group to re-open
+urlbar-result-action-open-saved-tabgroup = { $group } を開く
 
 ## Labels shown above groups of urlbar results
 
@@ -675,7 +739,7 @@ urlbar-group-recent-searches =
 # Variables:
 #  $engine (String): the name of the search engine providing the trending suggestions
 urlbar-group-trending =
-  .label = { $engine } の検索トレンド
+    .label = { $engine } の検索トレンド
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = 検索トレンドを表示しない
@@ -975,9 +1039,6 @@ content-analysis-panel-title = データ保護
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
 content-analysis-panel-text-styled = データ損失から保護するため所属組織が <b>{ $agentName }</b> を利用しています。<a data-l10n-name="info">詳細情報</a>
-# Variables:
-#   $agentName (String): The name of the DLP agent that is connected
-content-analysis-panel-text = データ損失から保護するため所属組織が { $agentName } を利用しています。<a data-l10n-name="info">詳細情報</a>
 
 ## Unified extensions (toolbar) button
 
@@ -1002,6 +1063,15 @@ unified-extensions-button-quarantined =
     .tooltiptext =
         拡張機能
         一部の拡張機能は許可されていません
+
+## Unified extensions button when some extensions are disabled (e.g. through add-ons blocklist).
+## Note that the new line is intentionally part of the tooltip.
+
+unified-extensions-button-blocklisted =
+    .label = 拡張機能
+    .tooltiptext =
+        拡張機能
+        一部の拡張機能が無効になっています
 
 ## Private browsing reset button
 
@@ -1053,7 +1123,7 @@ popup-notification-addon-privatebrowsing-checkbox =
 # Variables:
 #   $popupCount (Number): the number of pop-ups blocked.
 popup-warning-message =
-    { NUMBER($popupCount) ->
+    { $popupCount ->
         [1] { -brand-short-name } がこのサイトでポップアップウィンドウをブロックしました。
        *[other] { -brand-short-name } がこのサイトで { $popupCount } 個のポップアップウィンドウをブロックしました。
     }
@@ -1061,7 +1131,7 @@ popup-warning-message =
 # Variables:
 #   $popupCount (Number): the number of pop-ups blocked.
 popup-warning-exceeded-message = 
-    { NUMBER($popupCount) ->
+    { $popupCount ->
        *[other] { -brand-short-name } がこのサイトで { $popupCount } 個以上のポップアップウィンドウをブロックしました。
     }
 popup-warning-button =

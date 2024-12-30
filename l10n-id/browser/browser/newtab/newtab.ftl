@@ -117,6 +117,9 @@ newtab-menu-delete-pocket = Hapus dari { -pocket-brand-name }
 newtab-menu-archive-pocket = Arsip di { -pocket-brand-name }
 newtab-menu-show-privacy-info = Sponsor kami & privasi Anda
 newtab-menu-about-fakespot = Tentang { -fakespot-brand-name }
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = Blokir
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -215,7 +218,7 @@ newtab-empty-section-highlights = Mulai menjelajah, dan kami akan menampilkan be
 #   $provider (string) - Name of the content provider for this section, e.g "Pocket".
 newtab-empty-section-topstories = Maaf Anda tercegat. Periksa lagi nanti untuk lebih banyak cerita terbaik dari { $provider }. Tidak mau menunggu? Pilih topik populer untuk menemukan lebih banyak cerita hebat dari seluruh web.
 # Ex. When there are no more story recommendations, in the space where there would have been stories, this is shown instead.
-newtab-empty-section-topstories-generic = Anda telah mengejar ketinggalan. Periksa kembali nanti untuk cerita lainnya. Tidak sabar? Pilih topik populer untuk menemukan lebih banyak cerita hebat dari seluruh web.
+newtab-empty-section-topstories-generic = Semuanya sudah dibuka. Silakan kembali nanti untuk cerita lainnya. Tidak sabar? Pilih topik populer untuk menemukan lebih banyak cerita hebat dari seluruh web.
 
 ## Empty Section (Content Discovery Experience). These show when there are no more stories or when some stories fail to load.
 
@@ -315,7 +318,7 @@ newtab-wallpaper-dark-sky = Lanskap kota dengan langit malam
 newtab-wallpaper-dark-mountain = Lanskap pegunungan
 newtab-wallpaper-dark-city = Lanskap kota ungu
 newtab-wallpaper-dark-fox-anniversary = Seekor rubah di trotoar dekat hutan
-newtab-wallpaper-light-fox-anniversary = Seekor rubah di padang berrumput dengan lanskap pegunungan yang berkabut
+newtab-wallpaper-light-fox-anniversary = Seekor rubah di padang berumput dengan lanskap pegunungan yang berkabut
 
 ## Solid Colors
 
@@ -380,6 +383,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ Bersponsor
 newtab-weather-menu-change-location = Ubah lokasi
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = Cari lokasi
+    .aria-label = Cari lokasi
 newtab-weather-change-location-search-input = Cari lokasi
 newtab-weather-menu-weather-display = Tampilan cuaca
 # Display options are:
@@ -438,3 +444,16 @@ newtab-topic-selection-button-maybe-later = Mungkin nanti
 newtab-topic-selection-privacy-link = Pelajari bagaimana kami melindungi dan mengelola data
 newtab-topic-selection-button-update-interests = Perbarui minat Anda
 newtab-topic-selection-button-pick-interests = Pilih minat Anda
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = Ikuti
+newtab-section-following-button = Mengikuti
+newtab-section-unfollow-button = Berhenti mengikuti
+
+## Confirmation modal for blocking a section
+
+newtab-section-block-section-button = Blokir bagian ini
+newtab-section-cancel-button = Jangan sekarang

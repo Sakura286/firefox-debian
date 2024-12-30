@@ -117,6 +117,12 @@ newtab-menu-delete-pocket = Embogue { -pocket-brand-name }-pe
 newtab-menu-archive-pocket = Eñongatu { -pocket-brand-name }-pe
 newtab-menu-show-privacy-info = Ore pytyvõhára ha iñemigua
 newtab-menu-about-fakespot = { -fakespot-brand-name } rehegua
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = Joko
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Anive ehapykueho téma
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -384,6 +390,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ Oykekóva
 newtab-weather-menu-change-location = Emoambue tendatee
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = Eheka tendatee
+    .aria-label = Eheka tendatee
 newtab-weather-change-location-search-input = Eheka tendatee
 newtab-weather-menu-weather-display = Ára jehechaha
 # Display options are:
@@ -433,9 +442,20 @@ newtab-topic-label-home = Óga ha yvotyty
 # “fine-tune” refers to the process of making small adjustments to something to get
 # the best or desired experience or performance.
 newtab-topic-selection-title = Eiporavo téma emoporãve hag̃ua ne canal
+# “tailored” refers to process of (a tailor) making (clothes) to fit individual customers.
+# In other words, “Our expert curators prioritize stories to fit your selected interests”
+newtab-topic-selection-subtitle = Eiporavo mokõi térã hetave téma. Ore irũ katupyry omotenonde tembiasakue ojokupytyýva eipotavéva rehe. Embohekopyahu ejapose vove.
 newtab-topic-selection-save-button = Ñongatu
 newtab-topic-selection-cancel-button = Heja
 newtab-topic-selection-button-maybe-later = Ikatu ag̃amieve
 newtab-topic-selection-privacy-link = Ehecha mba’éichapa romo’ã ha romboguata ne mba’ekuaarã
 newtab-topic-selection-button-update-interests = Embohekopyahu eipotáva
 newtab-topic-selection-button-pick-interests = Eiporavo eipotáva
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = Tapykueho
+newtab-section-following-button = Ahapykueho
+newtab-section-unfollow-button = Ndahapykuehovéima

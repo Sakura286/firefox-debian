@@ -226,7 +226,9 @@ mr2022-onboarding-set-default-subtitle = Brûk in browser stipe troch in non-pro
 mr2022-onboarding-get-started-primary-subtitle = Us lêste ferzje is om jo hinne boud, wêrtroch it makliker is dan ea om op it web te sneupen. It is fol mei funksjes wêrfan wy tinke dat jo se wurdearje sille.
 mr2022-onboarding-get-started-primary-button-label = Ynstelle yn in pear tellen
 
-## MR2022 Import Settings screen strings
+## MR2022 Get Started screen strings.
+## These strings will be used on the welcome page
+## when Firefox is already set to default and pinned.
 
 mr2022-onboarding-import-header = Bliksemfluch ynstelle
 mr2022-onboarding-import-subtitle = Stel { -brand-short-name } yn sa as jo dat graach wolle. Foegje jo blêdwizers, wachtwurden en mear ta fan jo âlde browser.
@@ -388,6 +390,14 @@ onboarding-new-user-survey-familiarity-based-option-4 = Ik haw it yn it ferline 
 onboarding-new-tabs-title = Fertel ús wêr’t jo jo ljepblêden hawwe wolle
 # Setup screen for vertical tabs - "Switch it up" refers to switching between horizontal and vertical tabs.
 onboarding-new-tabs-subtitle = Wizigje it wannear’t jo mar wolle yn de sybalkeynstellingen.
+# Setup screen for vertical tabs - too many tabs variation
+onboarding-many-tabs-title = Jo ljepblêden, op jo manier
+# Setup screen for vertical tabs - subtitle for too many tabs variation
+onboarding-many-tabs-subtitle = In protte ljepblêden iepen? Probearje jo ljepblêden oan de sydkant foar in streamline werjefte. Of hâld it klassyk mei ljepblêden oan de boppekant. Skeakelje op elk momint.
+# Setup screen for vertical tabs - focused variation
+onboarding-focused-tabs-title = Kies jo ljepblêdyndieling
+# Setup screen for vertical tabs - subtitle for focused variation
+onboarding-focused-tabs-subtitle = Probearje jo ljepblêden oan de sydkant foar in streamline werjefte dy’t jo helpe kin fokus te hâlden. Of hâld it klassyk mei ljepblêden oan de boppekant. Skeakelje op elk momint.
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
 onboarding-new-vertical-tabs-label = Ljepblêden oan de sydkant
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
@@ -431,3 +441,17 @@ onboarding-checklist-pin = { -brand-short-name } oan de taakbalke fêstmeitsje
 onboarding-checklist-import = Ymportearje út foarige browser
 onboarding-checklist-extension = In útwreiding tafoegje
 onboarding-checklist-sign-up = Registrearje of oanmelde by jo account
+
+## Tab Groups feature onboarding strings
+
+tab-groups-onboarding-feature-callout-title = Probearje ljepblêdgroepen foar minder rommel, mear fokus
+tab-groups-onboarding-feature-callout-subtitle = Wês organisearre troch it iene ljepblêd op it oar te slepen om jo earste groep te meitsjen.
+
+## Multi Profiles feature onboarding messages
+
+multi-profile-spotlight-title = Hertlik wolkom by { -brand-product-name }-profilen
+multi-profile-spotlight-body = Skeakelje maklik tusken sneupen foar wurk en wille. Profilen hâlde jo sneupynformaasje, ynklusyf sykskiednis en wachtwurden, folslein apart, sadat jo organisearre bliuwe kinne.
+multi-profile-spotlight-cta = In profyl oanmeitsje
+multi-profile-callout-title = Meitsje ferskate profilen foar wurk en wille
+multi-profile-callout-subtitle = Profilen litte jo jo sneupynformaasje, lykas sykskiednis en wachtwurden, folslein apart te hâlden.
+multi-profile-callout-cta = In profyl oanmeitsje

@@ -4,14 +4,27 @@
 
 profile-window-title = { -brand-short-name } - Pilih Profil Pengguna
 profile-window-heading = Pilih profil { -brand-short-name }
-profile-window-body = Jaga pekerjaan dan penjelajahan pribadi Anda, termasuk hal-hal seperti kata sandi dan markah, benar-benar terpisah. Atau buat profil untuk semua orang yang menggunakan perangkat ini.
+profile-window-body = Jaga pekerjaan dan penjelajahan pribadi Anda, termasuk hal-hal seperti kata sandi dan markah, agar benar-benar terpisah. Atau buat profil untuk semua orang yang menggunakan perangkat ini.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label =
     .label = Tampilkan ini saat { -brand-short-name } dibuka
 profile-window-create-profile = Buat profil
+profile-card-edit-button =
+    .title = Edit Profil
+    .aria-label = Edit Profil
+profile-card-delete-button =
+    .title = Hapus profil
+    .aria-label = Hapus profil
+# Variables
+#   $profileName (string) - The name of the profile
+profile-card =
+    .title = Buka { $profileName }
+    .aria-label = Buka { $profileName }
 # Variables
 #   $number (number) - The number of the profile
 default-profile-name = Profil { $number }
+# The word 'original' is used in the sense that it is the initial or starting profile when you install Firefox.
+original-profile-name = Profil asli
 edit-profile-page-title = Edit profil
 edit-profile-page-header = Edit profil Anda
 edit-profile-page-profile-name-label = Nama profil
@@ -32,7 +45,7 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = Selesai menyunting
 
-## Delete profile page that allows users to review what they will lose if they choose to delete their profile.
+## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
 # Variables
 #   $profilename (String) - The name of the profile.
@@ -49,6 +62,9 @@ delete-profile-bookmarks = Markah
 delete-profile-history = Riwayat (laman yang dikunjungi, kuki, data situs)
 delete-profile-autofill = Isi otomatis data (alamat, metode pembayaran)
 delete-profile-logins = Sandi
+
+##
+
 # Button label
 delete-profile-cancel = Batal
 # Button label

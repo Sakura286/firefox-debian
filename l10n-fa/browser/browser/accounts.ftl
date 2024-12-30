@@ -102,3 +102,9 @@ account-multiple-tabs-arriving-from-unknown-device =
 ## Variables:
 ##   $closedCount (Number): the number of tabs closed
 
+account-view-recently-closed-tabs = نمایش زبانه‌های تازه بسته شده
+account-tabs-closed-remotely =
+    { $closedCount ->
+        [one] { $closedCount } { -brand-short-name } زبانه بسته شده است
+       *[other] { $closedCount } { -brand-short-name } زبانه بسته شده است
+    }

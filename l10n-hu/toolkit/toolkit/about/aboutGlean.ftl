@@ -16,6 +16,11 @@ about-glean-interface-description =
     egy a { -vendor-short-name } projekjeiben használt adatgyűjtő programkönyvtár.
     Ez a felület arra lett tervezve, hogy a fejlesztők és tesztelők kézileg
     <a data-l10n-name="fog-link">teszteljék a mérőeszközöket</a>.
+about-glean-category-about-glean = A { -glean-brand-name } névjegye
+about-glean-category-manual-testing = Kézi tesztelés
+about-glean-category-adhoc-testing = Ad hoc tesztelés
+about-glean-category-profiler = A Profilozó használata
+about-glean-category-about-data = Információk az adatokról
 about-glean-upload-enabled = Az adatfeltöltés engedélyezett.
 about-glean-upload-disabled = Az adatfeltöltés le van tiltva.
 about-glean-upload-enabled-local = Az adatfeltöltés csak helyi kiszolgálóra történő küldés esetén engedélyezett.
@@ -106,6 +111,9 @@ about-glean-feedback-settings-only =
 about-glean-feedback-settings-and-ping =
     .message = Beállítások alkalmazva, és a ping elküldve.
 about-glean-about-data-header = Információk az adatokról
+about-glean-about-data-list-item-firefox-profiler =
+    Teljesítményprofil rögzítéséhez és az összes rögzített metrika megtekintéséhez használja a
+    <a data-l10n-name="about-glean-firefox-profiler">{ -profiler-brand-name }t</a>.
 about-glean-about-data-explanation =
     Az összegyűjtött adatok tallózásához tekintse meg a
     <a data-l10n-name="glean-dictionary-link">{ -glean-brand-name } Szótárat</a>.

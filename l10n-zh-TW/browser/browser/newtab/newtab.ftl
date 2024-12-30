@@ -117,6 +117,12 @@ newtab-menu-delete-pocket = 從 { -pocket-brand-name } 刪除
 newtab-menu-archive-pocket = 在 { -pocket-brand-name } 裡封存
 newtab-menu-show-privacy-info = 我們的贊助商與您的隱私權
 newtab-menu-about-fakespot = 關於 { -fakespot-brand-name }
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = 封鎖
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = 取消追蹤主題
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -381,6 +387,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ 贊助資訊
 newtab-weather-menu-change-location = 更改位置
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = 搜尋位置
+    .aria-label = 搜尋位置
 newtab-weather-change-location-search-input = 搜尋位置
 newtab-weather-menu-weather-display = 顯示天氣
 # Display options are:
@@ -439,3 +448,18 @@ newtab-topic-selection-button-maybe-later = 之後再說
 newtab-topic-selection-privacy-link = 了解我們如何保護與管理資料
 newtab-topic-selection-button-update-interests = 更新您有興趣的項目
 newtab-topic-selection-button-pick-interests = 挑選您有興趣的項目
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = 追蹤
+newtab-section-following-button = 追蹤中
+newtab-section-unfollow-button = 取消追蹤
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = 您確定要封鎖這個段落嗎？
+newtab-section-confirm-block-section-p2 = 將從資訊來源隱藏封鎖的段落。
+newtab-section-block-section-button = 封鎖此段落
+newtab-section-cancel-button = 現在不要

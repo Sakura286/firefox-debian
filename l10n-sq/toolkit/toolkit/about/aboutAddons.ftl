@@ -293,6 +293,15 @@ find-more-themes = Shihni më tepër tema
 # used for screen readers.
 addon-options-button =
     .aria-label = Më tepër Mundësi
+# Explanatory introduction to the list of recommended add-ons. The action word
+# ("recommends") in the final sentence is a link to external documentation.
+discopane-intro2 =
+    Zgjerimet dhe temat ju lejojnë të përshtatni { -brand-product-name }-in. Ato mund
+    të përforcojnë privatësinë, të zgjerojnë prodhimtarinë, të përmirësojnë media,
+    të ndryshojnë pamjen e { -brand-product-name }-it dhe shumë të tjera. Këto programe
+    të veckël software-i shpesh zhvillohen nga një palë e tretë. Ja një përzgjedhje që
+    { -brand-product-name } <a data-l10n-name="learn-more-trigger">rekomandon</a> për siguri,
+    funksionim dhe funksione jashtë të zakonshmes.
 
 ## Add-on actions
 
@@ -504,9 +513,9 @@ details-notification-gmp-pending2 =
 
 ## Gecko Media Plugins (GMPs)
 
-plugins-gmp-license-info = Të dhëna licence
+plugins-gmp-license-info = Hollësi licence
 plugins-gmp-privacy-info = Informacion Mbi Privatësinë
 plugins-openh264-name = Kodek Videosh OpenH264, i ofruar nga Cisco Systems, Inc.
 plugins-openh264-description = Kjo shtojcë është instaluar automatikisht nga Mozilla për përputhje me specifikimet WebRTC dhe për të bërë të mundur thirrje WebRTC me pajisje që lypin kodekun H.264 për video. Vizitoni http://www.openh264.org/ që të shihni kodin burim të kodekut dhe për të mësuar më tepër rreth sendërtimit të tij.
 plugins-widevine-name = Widevine Content Decryption Module ofruar nga Google Inc.
-plugins-widevine-description = Kjo shtojcë bën të mundur luajtje mediash të fshehtëzuara në përputhje me specifikimet Encrypted Media Extensions. Mediat e fshehtëzuara zakonisht përdoren nga sajtet për t’i mbrojtur kundër kopjimesh lënde media me pagesë. Vizitoni https://www.w3.org/TR/encrypted-media/ për më tepër të dhëna mbi Encrypted Media Extensions.
+plugins-widevine-description = Kjo shtojcë bën të mundur luajtje mediash të fshehtëzuara në përputhje me specifikimet Encrypted Media Extensions. Mediat e fshehtëzuara zakonisht përdoren nga sajtet për t’i mbrojtur kundër kopjimesh lënde media me pagesë. Vizitoni https://www.w3.org/TR/encrypted-media/ për më tepër hollësi mbi Encrypted Media Extensions.

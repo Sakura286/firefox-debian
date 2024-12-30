@@ -15,6 +15,11 @@ about-glean-interface-description =
     «<a data-l10n-name="glean-sdk-doc-link">{ glean-sdk-brand-name }</a>»
     китобхонаи ҷамъоварии маълумотест, ки дар лоиҳаҳои «{ -vendor-short-name }» истифода мешавад.
     Интерфейси мазкур барои таҳиягарон ва озмоишгарон барномарезӣ шудааст, то ки онҳо барои ба таври дастӣ <a data-l10n-name="fog-link">санҷидани абзорҳо</a> аз он истифода баранд.
+about-glean-category-about-glean = Дар бораи «{ -glean-brand-name }»
+about-glean-category-manual-testing = Санҷиши дастӣ
+about-glean-category-adhoc-testing = Санҷиши махсус
+about-glean-category-profiler = Истифодаи профилсоз
+about-glean-category-about-data = Дар бораи «Маълумот»
 about-glean-upload-enabled = Боркунии маълумот фаъол аст.
 about-glean-upload-disabled = Боркунии маълумот ғайрифаъол аст.
 about-glean-upload-enabled-local = Боркунии маълумот танҳо барои интиқол ба сервери маҳаллӣ фаъол аст.
@@ -88,4 +93,5 @@ about-glean-feedback-settings-only =
 about-glean-feedback-settings-and-ping =
     .message = Танзимот татбиқ карда шуд ва дархост фиристода шуд!
 about-glean-about-data-header = Дар бораи «Маълумот»
+about-glean-about-data-list-item-firefox-profiler = Барои сабт кардани профили самаранокӣ ва дидани ҳамаи нишондиҳандаҳои сабтшуда, лутфан, аз <a data-l10n-name="about-glean-firefox-profiler">{ -profiler-brand-name }</a> истифода баред.
 about-glean-about-data-explanation = Барои дидани маълумоти ҷамъшуда, лутфан, ба <a data-l10n-name="glean-dictionary-link">Луғати «{ -glean-brand-name }»</a> муроҷиат кунед.

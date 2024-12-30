@@ -366,6 +366,7 @@ browser-tab-mute =
 browser-import-button2 =
     .label = ఇష్టాంశాలను దిగుమతిచేయి…
     .tooltiptext = మరొక విహారిణి నుండి { -brand-short-name } లోనికి ఇష్టాంశాలను దిగుమతి చేసుకోండి.
+bookmarks-toolbar-empty-message = త్వరగా చేరుకోడానికి, మీ ఇష్టాంశాలను ఇక్కడ ఇష్టాంశాల పట్టీ మీద పెట్టుకోండి. <a data-l10n-name="manage-bookmarks">ఇష్టాంశాల నిర్వహణ…</a>
 
 ## WebRTC Pop-up notifications
 
@@ -465,7 +466,7 @@ urlbar-result-action-search-in-private = అంతరంగిక కిటి�
 # "Search", and we would like to avoid strings like "Search MSN Search".
 # Variables
 #  $engine (String): the name of a search engine
-urlbar-result-action-search-w-engine = { $engine } తో అన్వేషించు
+urlbar-result-action-search-w-engine = { $engine }‌తో వెతకండి
 urlbar-result-action-sponsored = ప్రాయోజితం
 urlbar-result-action-switch-tab = ట్యాబుకు మారండి
 urlbar-result-action-visit = చూడండి
@@ -479,12 +480,17 @@ urlbar-result-action-calculator-result = = { $result }
 
 ## Strings used for buttons in the urlbar
 
+urlbar-searchmode-bookmarks =
+    .label = ఇష్టాంశాలు
+urlbar-searchmode-tabs =
+    .label = ట్యాబులు
 urlbar-searchmode-history =
     .label = చరిత్ర
 urlbar-searchmode-actions =
     .label = చర్యలు
 urlbar-searchmode-exit-button =
     .tooltiptext = మూసివేయి
+urlbar-searchmode-popup-description = ఈసారి దీనితో వెతుకు:
 urlbar-searchmode-popup-search-settings = వెతుకుడు అమరికలు
 
 ## Action text shown in urlbar results, usually appended after the search
@@ -515,6 +521,9 @@ urlbar-group-quickactions =
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
     .label = ఇటీవలి వెతుకులాటలు
+urlbar-result-menu-trending-why =
+    .label = ఇది నాకు ఎందుకు కనిపిస్తుంది?
+    .accesskey = W
 
 ## Reader View toolbar buttons
 
@@ -752,6 +761,9 @@ data-reporting-notification-button =
     .accesskey = C
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = అంతరంగిక విహారణ
+# Tooltip for the indicator shown in the private browsing window titlebar.
+private-browsing-indicator-tooltip =
+    .tooltiptext = అంతరంగిక విహరణ
 
 ## Unified extensions (toolbar) button
 
@@ -761,6 +773,10 @@ private-browsing-indicator-label = అంతరంగిక విహారణ
 
 
 ## Unified extensions button when some extensions are quarantined.
+## Note that the new line is intentionally part of the tooltip.
+
+
+## Unified extensions button when some extensions are disabled (e.g. through add-ons blocklist).
 ## Note that the new line is intentionally part of the tooltip.
 
 
@@ -829,3 +845,6 @@ popup-show-popup-menuitem =
 # The wording here should be consistent with the Windows variant of
 # `downloads-cmd-show-menuitem-2` and similar messages.
 
+file-picker-crashed-show-in-folder =
+    .label = సంచయంలో చూపించు
+    .accessKey = F

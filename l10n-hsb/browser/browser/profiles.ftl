@@ -6,6 +6,9 @@ profile-window-title = { -brand-short-name } - Wužiwarski profil wubrać
 profile-window-heading = Wubjerće profil { -brand-short-name }
 profile-window-body = Dźeržće swoje dźěło a wosobinske přehladowanje, mjez nimi na přikład hesła a zapołožki, cyle separatne. Abo załožće profile za kóždeho, kiž tutón grat wužiwa.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
+profile-window-checkbox-label-2 =
+    .label = Wubjerće profil, hdyž so { -brand-short-name } wočinja
+# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label =
     .label = To pokazać, hdyž so { -brand-short-name } wočinja
 profile-window-create-profile = Profil załožić
@@ -44,8 +47,9 @@ new-profile-page-input-placeholder =
     .placeholder = Wubjerće mjeno kaž „Dźěło“ abo „Wosobinske“
 new-profile-page-done-button =
     .label = Wobdźěłanje dokónčene
+profile-window-title-2 = { -brand-short-name } – Profil wubrać
 
-## Delete profile page that allows users to review what they will lose if they choose to delete their profile.
+## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
 # Variables
 #   $profilename (String) - The name of the profile.
@@ -62,6 +66,9 @@ delete-profile-bookmarks = Zapołožki
 delete-profile-history = Historija (wopytane strony, placki, sydłowe daty)
 delete-profile-autofill = Daty za awtomatiske wupjelnjenje (adresy, płaćenske metody)
 delete-profile-logins = Hesła
+
+##
+
 # Button label
 delete-profile-cancel = Přetorhnyć
 # Button label

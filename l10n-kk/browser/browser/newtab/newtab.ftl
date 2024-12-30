@@ -117,6 +117,12 @@ newtab-menu-delete-pocket = { -pocket-brand-name }-тен өшіру
 newtab-menu-archive-pocket = { -pocket-brand-name }-те архивтеу
 newtab-menu-show-privacy-info = Біздің демеушілеріміз және сіздің жекелігіңіз
 newtab-menu-about-fakespot = { -fakespot-brand-name } туралы
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = Блоктау
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Тақырыпқа жазылудан бас тарту
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -384,6 +390,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ Демеушілік
 newtab-weather-menu-change-location = Орналасуды ауыстыру
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = Орналасуды іздеу
+    .aria-label = Орналасуды іздеу
 newtab-weather-change-location-search-input = Орналасуды іздеу
 newtab-weather-menu-weather-display = Ауа райын көрсету
 # Display options are:
@@ -442,3 +451,18 @@ newtab-topic-selection-button-maybe-later = Мүмкін, кейінірек
 newtab-topic-selection-privacy-link = Деректерді қалай қорғайтынымызды және басқаратынымызды біліңіз
 newtab-topic-selection-button-update-interests = Қызығушылықтарыңызды жаңартыңыз
 newtab-topic-selection-button-pick-interests = Қызығушылықтарыңызды таңдаңыз
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = Жазылу
+newtab-section-following-button = Жазылғандар
+newtab-section-unfollow-button = Жазылудан бас тарту
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = Бұл секцияны шынымен блоктағыңыз келе ме?
+newtab-section-confirm-block-section-p2 = Блокталған секция сіздің таспаңызда енді көрсетілмейді.
+newtab-section-block-section-button = Бұл бөлімді блоктау
+newtab-section-cancel-button = Қазір емес

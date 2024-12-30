@@ -80,6 +80,7 @@ tabbrowser-unblock-tab-audio-tooltip =
 #   $tabCount (Number): The number of tabs that will be closed.
 tabbrowser-confirm-close-tabs-title = Κλείσιμο { $tabCount } καρτελών;
 tabbrowser-confirm-close-tabs-button = Κλείσιμο καρτελών
+tabbrowser-ask-close-tabs-checkbox = Ερώτηση πριν από το κλείσιμο πολλαπλών καρτελών
 tabbrowser-confirm-close-tabs-checkbox = Επιβεβαίωση πριν από το κλείσιμο πολλαπλών καρτελών
 
 ## Confirmation dialog when quitting using the menu and multiple windows are open.
@@ -92,17 +93,31 @@ tabbrowser-confirm-close-windows-title = Κλείσιμο { $windowCount } πα�
 tabbrowser-confirm-close-windows-button =
     { PLATFORM() ->
         [windows] Κλείσιμο και έξοδος
-       *[other] Κλείσιμο και έξοδος
+       *[other] Κλείσιμο και τερματισμός
     }
 
 ## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
 ## Windows does not show a prompt on quit when using the keyboard shortcut by default.
 
-tabbrowser-confirm-close-tabs-with-key-title = Κλείσιμο παραθύρου και έξοδος από το { -brand-short-name };
-tabbrowser-confirm-close-tabs-with-key-button = Έξοδος από το { -brand-short-name }
+tabbrowser-confirm-close-tabs-with-key-title = Κλείσιμο παραθύρου και τερματισμός του { -brand-short-name };
+tabbrowser-confirm-close-tabs-with-key-button = Τερματισμός του { -brand-short-name }
 # Variables:
 #   $quitKey (String): the text of the keyboard shortcut for quitting.
-tabbrowser-confirm-close-tabs-with-key-checkbox = Επιβεβαίωση πριν από την έξοδο με { $quitKey }
+tabbrowser-ask-close-tabs-with-key-checkbox = Ερώτηση πριν από τον τερματισμό με { $quitKey }
+# Variables:
+#   $quitKey (String): the text of the keyboard shortcut for quitting.
+tabbrowser-confirm-close-tabs-with-key-checkbox = Επιβεβαίωση πριν από τον τερματισμό με { $quitKey }
+
+## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
+## and browser.warnOnQuitShortcut is true.
+
+tabbrowser-confirm-close-warn-shortcut-title = Τερματισμός του { -brand-short-name } ή κλείσιμο τρέχουσας καρτέλας;
+tabbrowser-confirm-close-windows-warn-shortcut-button =
+    { PLATFORM() ->
+        [windows] Έξοδος από το { -brand-short-name }
+       *[other] Τερματισμός του { -brand-short-name }
+    }
+tabbrowser-confirm-close-tab-only-button = Κλείσιμο τρέχουσας καρτέλας
 
 ## Confirmation dialog when opening multiple tabs simultaneously
 
@@ -185,6 +200,47 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = Ακύρωση
     .accesskey = Α
-tab-group-editor-create =
-    .label = Δημιουργία
-    .accesskey = ρ
+tab-context-unnamed-group =
+    .label = Ανώνυμη ομάδα
+
+## Variables:
+##  $tabCount (Number): the number of tabs that are affected by the action.
+
+tab-context-move-tab-to-new-group =
+    .label =
+        { $tabCount ->
+            [1] Προσθήκη καρτέλας σε νέα ομάδα
+           *[other] Προσθήκη καρτελών σε νέα ομάδα
+        }
+    .accesskey = ο
+tab-context-move-tab-to-group =
+    .label =
+        { $tabCount ->
+            [1] Προσθήκη καρτέλας σε ομάδα
+           *[other] Προσθήκη καρτελών σε ομάδα
+        }
+    .accesskey = ο
+tab-group-editor-action-new-tab =
+    .label = Νέα καρτέλα στην ομάδα
+tab-group-editor-action-new-window =
+    .label = Μετακίνηση ομάδας σε νέο παράθυρο
+tab-group-editor-action-save =
+    .label = Αποθήκευση και κλείσιμο ομάδας
+tab-group-editor-action-ungroup =
+    .label = Κατάργηση ομάδας καρτελών
+tab-group-editor-action-delete =
+    .label = Διαγραφή ομάδας
+tab-group-editor-done =
+    .label = Τέλος
+    .accessKey = Τ
+tab-context-reopen-tab-group =
+    .label = Επαναφορά ομάδας καρτελών
+# Variables:
+#  $groupCount (Number): the number of tab groups that are affected by the action.
+tab-context-ungroup-tab =
+    .label =
+        { $groupCount ->
+            [1] Αφαίρεση από ομάδα
+           *[other] Remove from Groups
+        }
+    .accesskey = Α

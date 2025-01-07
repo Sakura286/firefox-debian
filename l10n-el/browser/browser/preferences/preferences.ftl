@@ -3,6 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = Αποστολή σήματος «Αποτροπή καταγραφής», ώστε να μην καταγράφεστε από ιστοτόπους
+do-not-track-removal = Δεν υποστηρίζουμε πλέον το σήμα αποτροπής καταγραφής.
 do-not-track-description2 =
     .label = Αποστολή αιτήματος «Αποτροπή καταγραφής» στους ιστοτόπους
     .accesskey = τ
@@ -139,7 +140,7 @@ windows-launch-on-login =
 windows-launch-on-login-disabled = Αυτή η προτίμηση έχει απενεργοποιηθεί στα Windows. Για να την αλλάξετε, επισκεφτείτε τις <a data-l10n-name="startup-link">Εφαρμογές εκκίνησης</a> στις ρυθμίσεις συστήματος.
 windows-launch-on-login-profile-disabled = Ενεργοποιήστε αυτήν την προτίμηση επιλέγοντας «{ profile-manager-use-selected.label }» στο παράθυρο «Επιλογή προφίλ χρήστη».
 startup-restore-warn-on-quit =
-    .label = Προειδοποίηση κατά την έξοδο από το πρόγραμμα περιήγησης
+    .label = Προειδοποίηση κατά τον τερματισμό του προγράμματος περιήγησης
 disable-extension =
     .label = Απενεργοποίηση επέκτασης
 preferences-data-migration-header = Εισαγωγή δεδομένων προγράμματος περιήγησης
@@ -154,6 +155,17 @@ ctrl-tab-recently-used-order =
 open-new-link-as-tabs =
     .label = Άνοιγμα συνδέσμων σε καρτέλες αντί για νέα παράθυρα
     .accesskey = π
+ask-on-close-multiple-tabs =
+    .label = Ερώτηση πριν από το κλείσιμο πολλαπλών καρτελών
+    .accesskey = π
+# This string is used for the confirm before quitting preference.
+# Variables:
+#   $quitKey (string) - the quit keyboard shortcut, and formatted
+#                       in the same manner as it would appear,
+#                       for example, in the File menu.
+ask-on-quit-with-key =
+    .label = Ερώτηση πριν από τον τερματισμό με { $quitKey }
+    .accesskey = τ
 confirm-on-close-multiple-tabs =
     .label = Επιβεβαίωση πριν από το κλείσιμο πολλαπλών καρτελών
     .accesskey = β
@@ -163,7 +175,7 @@ confirm-on-close-multiple-tabs =
 #                       in the same manner as it would appear,
 #                       for example, in the File menu.
 confirm-on-quit-with-key =
-    .label = Επιβεβαίωση πριν από την έξοδο με { $quitKey }
+    .label = Επιβεβαίωση πριν από τον τερματισμό με { $quitKey }
     .accesskey = ω
 warn-on-open-many-tabs =
     .label = Προειδοποίηση όταν το άνοιγμα πολλαπλών καρτελών ενδέχεται να επιβραδύνει το { -brand-short-name }
@@ -569,8 +581,7 @@ home-prefs-shortcuts-description = Ιστότοποι από σελιδοδεί�
 home-prefs-shortcuts-by-option-sponsored =
     .label = Χορηγούμενες συντομεύσεις
 
-## Variables:
-##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
+## Home Section - Firefox Home Content Customization
 
 home-prefs-recommended-by-header =
     .label = Προτάσεις του { $provider }
@@ -1452,5 +1463,5 @@ preferences-doh-manage-exceptions =
 ## The following strings are used in the Download section of settings
 
 desktop-folder-name = Επιφάνεια εργασίας
-downloads-folder-name = Στοιχεία λήψεων
+downloads-folder-name = Λήψεις
 choose-download-folder-title = Επιλογή φακέλου λήψεων:

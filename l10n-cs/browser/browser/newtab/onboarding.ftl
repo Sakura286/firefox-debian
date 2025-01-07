@@ -299,7 +299,9 @@ mr2022-onboarding-set-default-subtitle = Používejte prohlížeč podporovaný 
 mr2022-onboarding-get-started-primary-subtitle = Naše nejnovější verze je postavená podle vás, díky čemuž je procházení webu snazší než kdykoli předtím. Je nabitá funkcemi, které si podle nás zamilujete.
 mr2022-onboarding-get-started-primary-button-label = Nastavení během okamžiku
 
-## MR2022 Import Settings screen strings
+## MR2022 Get Started screen strings.
+## These strings will be used on the welcome page
+## when Firefox is already set to default and pinned.
 
 mr2022-onboarding-import-header = Bleskové nastaveni
 mr2022-onboarding-import-subtitle =
@@ -551,6 +553,14 @@ onboarding-new-user-survey-familiarity-based-option-4 = V minulosti jsem jej pou
 onboarding-new-tabs-title = Sdělte nám, kde chcete mít své panely
 # Setup screen for vertical tabs - "Switch it up" refers to switching between horizontal and vertical tabs.
 onboarding-new-tabs-subtitle = Přepněte si ho kdykoliv chcete v nastavení postranní lišty.
+# Setup screen for vertical tabs - too many tabs variation
+onboarding-many-tabs-title = Vaše panely, vaše volba
+# Setup screen for vertical tabs - subtitle for too many tabs variation
+onboarding-many-tabs-subtitle = Máte otevřeno mnoho panelů? Vyzkoušejte panely na boční straně a získejte tak přehlednější zobrazení. Nebo si zachovejte klasický vzhled s panely nahoře. Přepnout můžete kdykoliv.
+# Setup screen for vertical tabs - focused variation
+onboarding-focused-tabs-title = Vyberte si rozložení panelů
+# Setup screen for vertical tabs - subtitle for focused variation
+onboarding-focused-tabs-subtitle = Chcete-li mít přehlednější zobrazení, které vám pomůže udržet pozornost, zkuste vertikální panely. Nebo si zachovejte klasický vzhled s panely nahoře. Přepnout můžete kdykoliv.
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
 onboarding-new-vertical-tabs-label = Panely na straně
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
@@ -614,3 +624,21 @@ onboarding-checklist-pin =
 onboarding-checklist-import = Importovat z dříve používaného prohlížeče
 onboarding-checklist-extension = Přidat rozšíření
 onboarding-checklist-sign-up = Zaregistrujte se nebo se přihlaste ke svému účtu
+
+## Tab Groups feature onboarding strings
+
+tab-groups-onboarding-feature-callout-title = Vyzkoušejte skupiny karet, abyste měli méně nepořádku a více se soustředili.
+tab-groups-onboarding-feature-callout-subtitle = Vytvořte si pořádek přesunutím jednoho panelu na druhý, čímž vytvoříte svoji první skupinu.
+
+## Multi Profiles feature onboarding messages
+
+multi-profile-spotlight-title =
+    { -brand-full-name.case-status ->
+        [with-cases] Pozdravte profily { -brand-product-name(case: "gen") }
+       *[no-cases] Pozdravte profily aplikace { -brand-product-name }
+    }
+multi-profile-spotlight-body = Snadno přepínejte mezi prohlížením pro práci a zábavu. Profily uchovávají informace o procházení, včetně historie vyhledávání a hesel, zcela odděleně, takže si můžete udržet pořádek.
+multi-profile-spotlight-cta = Vytvořit profil
+multi-profile-callout-title = Vytvořte si různé profily pro práci a zábavu
+multi-profile-callout-subtitle = Profily umožňují uchovávat informace o procházení, jako je historie vyhledávání a hesla, zcela odděleně.
+multi-profile-callout-cta = Vytvořit profil

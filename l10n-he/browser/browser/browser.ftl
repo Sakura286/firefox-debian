@@ -51,6 +51,64 @@ browser-main-window-title = { -brand-full-name }
 # The non-variable portion of this MUST match the translation of
 # "PRIVATE_BROWSING_SHORTCUT_TITLE" in custom.properties
 private-browsing-shortcut-text-2 = ‏{ -brand-shortcut-name } במצב גלישה פרטית
+# These are the default window titles everywhere except macOS.
+# .data-title-default and .data-title-private are used when the web content
+# opened has no title:
+#
+# default - "Mozilla Firefox"
+# private - "Mozilla Firefox (Private Browsing)"
+#
+# .data-content-title-default and .data-content-title-private are for use when
+# there *is* a content title.
+#
+# .*-with-profile are for use when there a SelectableProfileService.current profile exists.
+#
+# Variables:
+#  $content-title (String): the title of the web content.
+#  $profile-name (String): the name of the current profile.
+browser-main-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = גלישה פרטית של { -brand-full-name }
+    .data-title-default-with-profile = ‏{ $profile-name } - ‏{ -brand-full-name }
+    .data-title-private-with-profile = ‏{ $profile-name } - גלישה פרטית של { -brand-full-name }
+    .data-content-title-default = ‏{ $content-title } - ‏{ -brand-full-name }
+    .data-content-title-private = ‏{ $content-title } - גלישה פרטית של { -brand-full-name }
+    .data-content-title-default-with-profile = ‏{ $content-title } - ‏{ $profile-name } - ‏{ -brand-full-name }
+    .data-content-title-private-with-profile = ‏{ $content-title } - ‏{ $profile-name } - גלישה פרטית של { -brand-full-name }
+# These are the default window titles on macOS.
+# .data-title-default and .data-title-private are used when the web content
+# opened has no title:
+#
+#
+# "default" - "Mozilla Firefox"
+# "private" - "Mozilla Firefox — (Private Browsing)"
+#
+# .data-content-title-default and .data-content-title-private are for use when
+# there *is* a content title.
+# Do not use the brand name in these, as we do on non-macOS.
+#
+# .*-with-profile are for use when there a SelectableProfileService.current profile exists.
+#
+# Also note the other subtle difference here: we use a `-` to separate the
+# brand name from `(Private Browsing)`, which does not happen on other OSes.
+#
+# Variables:
+#  $content-title (String): the title of the web content.
+#  $profile-name (String): the name of the current profile.
+browser-main-window-titles-mac =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = ‏{ -brand-full-name } - גלישה פרטית
+    .data-title-default-with-profile = ‏{ $profile-name } - ‏{ -brand-full-name }
+    .data-title-private-with-profile = ‏{ $profile-name } - גלישה פרטית של { -brand-full-name }
+    .data-content-title-default = { $content-title }
+    .data-content-title-private = ‏{ $content-title } - גלישה פרטית
+    .data-content-title-default-with-profile = ‏{ $content-title } - ‏{ $profile-name }
+    .data-content-title-private-with-profile = ‏{ $content-title } - ‏{ $profile-name } - גלישה פרטית
+# This gets set as the initial title, and is overridden as soon as we start
+# updating the titlebar based on loaded tabs or private browsing state.
+# This should match the `data-title-default` attribute in both
+# `browser-main-window` and `browser-main-window-mac`.
+browser-main-window-default-title = { -brand-full-name }
 
 ##
 
@@ -650,6 +708,12 @@ urlbar-result-action-search-bookmarks = חיפוש בסימניות
 urlbar-result-action-search-history = חיפוש בהיסטוריה
 urlbar-result-action-search-tabs = חיפוש לשוניות
 urlbar-result-action-search-actions = פעולות חיפוש
+# Label for a quickaction result used to switch to an open tab group.
+#  $group (String): the name of the tab group to switch to
+urlbar-result-action-switch-to-tabgroup = מעבר אל { $group }
+# Label for a quickaction result used to re-opan a saved tab group.
+#  $group (String): the name of the tab group to re-open
+urlbar-result-action-open-saved-tabgroup = פתיחת { $group }
 
 ## Labels shown above groups of urlbar results
 
@@ -975,9 +1039,6 @@ content-analysis-panel-title = הגנת נתונים
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
 content-analysis-panel-text-styled = הארגון שלך משתמש ב־<b>{ $agentName }</b> כדי להגן מפני אובדן נתונים. <a data-l10n-name="info">מידע נוסף</a>
-# Variables:
-#   $agentName (String): The name of the DLP agent that is connected
-content-analysis-panel-text = הארגון שלך משתמש ב־{ $agentName } כדי להגן מפני אובדן נתונים. <a data-l10n-name="info">מידע נוסף</a>
 
 ## Unified extensions (toolbar) button
 
@@ -1002,6 +1063,15 @@ unified-extensions-button-quarantined =
     .tooltiptext =
         הרחבות
         חלק מההרחבות אינן מורשות
+
+## Unified extensions button when some extensions are disabled (e.g. through add-ons blocklist).
+## Note that the new line is intentionally part of the tooltip.
+
+unified-extensions-button-blocklisted =
+    .label = הרחבות
+    .tooltiptext =
+        הרחבות
+        חלק מההרחבות מושבתות
 
 ## Private browsing reset button
 
@@ -1031,11 +1101,11 @@ refresh-blocked-allow =
 
 ## Firefox Relay integration
 
-firefox-relay-offer-why-to-use-relay = המסיכות המאובטחות והקלות לשימוש שלנו מגנות על הזהות שלך ומונעות דואר זבל על־ידי הסתרת כתובת הדוא״ל שלך.
+firefox-relay-offer-why-to-use-relay = המסכות המאובטחות והקלות לשימוש שלנו מגינות על הזהות שלך ומונעות דואר זבל על־ידי הסתרת כתובת הדוא״ל שלך.
 # Variables:
 #  $useremail (String): user email that will receive messages
-firefox-relay-offer-what-relay-provides = כל הודעות הדוא״ל שנשלחים למסיכות הדוא״ל שלך יועברו אל <strong>{ $useremail }</strong> (אלא אם תבחר לחסום אותם).
-firefox-relay-offer-legal-notice = לחיצה על ״שימוש במסיכת דוא״ל״ מהווה הסכמה ל<label data-l10n-name="tos-url">תנאי השירות</label> ול<label data-l10n-name="privacy-url">הצהרת הפרטיות</label>.
+firefox-relay-offer-what-relay-provides = כל הודעות הדוא״ל שנשלחות למסכות הדוא״ל שלך יועברו אל <strong>{ $useremail }</strong> (אלא אם תבחר לחסום אותם).
+firefox-relay-offer-legal-notice = לחיצה על ״שימוש במסכת דוא״ל״ מהווה הסכמה ל<label data-l10n-name="tos-url">תנאי השירות</label> <label data-l10n-name="privacy-url">ולהצהרת הפרטיות</label>.
 
 ## Add-on Pop-up Notifications
 

@@ -18,9 +18,9 @@
 #  $content-title (String): the title of the web content.
 browser-main-window-window-titles =
     .data-title-default = { -brand-full-name }
-    .data-title-private = Тамошокунии хусусии { -brand-full-name }
+    .data-title-private = Тамошобинии хусусии { -brand-full-name }
     .data-content-title-default = { $content-title } — { -brand-full-name }
-    .data-content-title-private = Тамошокунии хусусии { $content-title } — { -brand-full-name }
+    .data-content-title-private = Тамошобинии хусусии { $content-title } — { -brand-full-name }
 # These are the default window titles on macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -40,9 +40,9 @@ browser-main-window-window-titles =
 #  $content-title (String): the title of the web content.
 browser-main-window-mac-window-titles =
     .data-title-default = { -brand-full-name }
-    .data-title-private = { -brand-full-name } — Тамошокунии хусусӣ
+    .data-title-private = { -brand-full-name } — Тамошобинии хусусӣ
     .data-content-title-default = { $content-title }
-    .data-content-title-private = { $content-title } — Тамошокунии хусусӣ
+    .data-content-title-private = { $content-title } — Тамошобинии хусусӣ
 # This gets set as the initial title, and is overridden as soon as we start
 # updating the titlebar based on loaded tabs or private browsing state.
 # This should match the `data-title-default` attribute in both
@@ -50,7 +50,65 @@ browser-main-window-mac-window-titles =
 browser-main-window-title = { -brand-full-name }
 # The non-variable portion of this MUST match the translation of
 # "PRIVATE_BROWSING_SHORTCUT_TITLE" in custom.properties
-private-browsing-shortcut-text-2 = Тамошокунии хусусӣ бо «{ -brand-shortcut-name }»
+private-browsing-shortcut-text-2 = Тамошобинии хусусӣ бо «{ -brand-shortcut-name }»
+# These are the default window titles everywhere except macOS.
+# .data-title-default and .data-title-private are used when the web content
+# opened has no title:
+#
+# default - "Mozilla Firefox"
+# private - "Mozilla Firefox (Private Browsing)"
+#
+# .data-content-title-default and .data-content-title-private are for use when
+# there *is* a content title.
+#
+# .*-with-profile are for use when there a SelectableProfileService.current profile exists.
+#
+# Variables:
+#  $content-title (String): the title of the web content.
+#  $profile-name (String): the name of the current profile.
+browser-main-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = Тамошобинии хусусии «{ -brand-full-name }»
+    .data-title-default-with-profile = { $profile-name } — { -brand-full-name }
+    .data-title-private-with-profile = { $profile-name } — Тамошобинии хусусии «{ -brand-full-name }»
+    .data-content-title-default = { $content-title } — { -brand-full-name }
+    .data-content-title-private = { $content-title } — Тамошобинии хусусии «{ -brand-full-name }»
+    .data-content-title-default-with-profile = { $content-title } — { $profile-name } — { -brand-full-name }
+    .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Тамошобинии хусусии «{ -brand-full-name }»
+# These are the default window titles on macOS.
+# .data-title-default and .data-title-private are used when the web content
+# opened has no title:
+#
+#
+# "default" - "Mozilla Firefox"
+# "private" - "Mozilla Firefox — (Private Browsing)"
+#
+# .data-content-title-default and .data-content-title-private are for use when
+# there *is* a content title.
+# Do not use the brand name in these, as we do on non-macOS.
+#
+# .*-with-profile are for use when there a SelectableProfileService.current profile exists.
+#
+# Also note the other subtle difference here: we use a `-` to separate the
+# brand name from `(Private Browsing)`, which does not happen on other OSes.
+#
+# Variables:
+#  $content-title (String): the title of the web content.
+#  $profile-name (String): the name of the current profile.
+browser-main-window-titles-mac =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = { -brand-full-name } — Тамошобинии хусусӣ
+    .data-title-default-with-profile = { $profile-name } — { -brand-full-name }
+    .data-title-private-with-profile = { $profile-name } — Тамошобинии хусусии «{ -brand-full-name }»
+    .data-content-title-default = { $content-title }
+    .data-content-title-private = { $content-title } — Тамошобинии хусусӣ
+    .data-content-title-default-with-profile = { $content-title } — { $profile-name }
+    .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Тамошобинии хусусӣ
+# This gets set as the initial title, and is overridden as soon as we start
+# updating the titlebar based on loaded tabs or private browsing state.
+# This should match the `data-title-default` attribute in both
+# `browser-main-window` and `browser-main-window-mac`.
+browser-main-window-default-title = { -brand-full-name }
 
 ##
 
@@ -80,7 +138,7 @@ urlbar-geolocation-notification-anchor =
 urlbar-xr-notification-anchor =
     .tooltiptext = Кушодани лавҳаи иҷозатҳои ҳақиқати виртуалӣ
 urlbar-storage-access-anchor =
-    .tooltiptext = Кушодани лавҳаи иҷозатҳо ҳангоми фаъолияти тамошокунӣ
+    .tooltiptext = Кушодани лавҳаи иҷозатҳо ҳангоми фаъолияти тамошобинӣ
 urlbar-web-rtc-share-screen-notification-anchor =
     .tooltiptext = Идора кардани иҷозати дастрасӣ ба равзанаҳо ё экрани шумо дар сомона
 urlbar-indexed-db-notification-anchor =
@@ -130,7 +188,7 @@ urlbar-result-menu-tip-get-help =
 ##  $engineName (String): The name of the user's default search engine. e.g. "Google" or "DuckDuckGo".
 
 urlbar-search-tips-onboard = Камтар чоп кунед, бештар ёбед: Рост аз навори нишонӣ тавассути { $engineName } ҷустуҷӯ кунед.
-urlbar-search-tips-redirect-2 = Барои дидани пешниҳодҳои ҷустуҷӯ аз { $engineName } ва таърихи тамошокунӣ, ҷустуҷӯи худро аз навори нишонӣ оғоз намоед.
+urlbar-search-tips-redirect-2 = Барои дидани пешниҳодҳои ҷустуҷӯ аз { $engineName } ва таърихи тамошобинӣ, ҷустуҷӯи худро аз навори нишонӣ оғоз намоед.
 # Make sure to match the name of the Search panel in settings.
 urlbar-search-tips-persist = Ҷустуҷӯ осон шуд. Кӯшиш кунед, ки ҷустуҷӯи худро дар ин ҷо тавассути навори нишонӣ ба таври мушаххас иҷро кунед. Барои ба ивазаш намоиш додани нишонии URL, ба Ҷустуҷӯ дар танзимот гузаред.
 # Prompts users to use the Urlbar when they are typing in the domain of a
@@ -284,7 +342,7 @@ quickactions-savepdf = Нигоҳ доштани саҳифа ҳамчун PDF
 quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Кушодани равзанаи хусусӣ
-quickactions-cmd-private = тамошокунии хусусӣ
+quickactions-cmd-private = тамошобинии хусусӣ
 # Opens a SUMO article explaining how to refresh
 quickactions-refresh = Аз нав сохтани «{ -brand-short-name }»
 quickactions-cmd-refresh = нав кардан
@@ -374,7 +432,7 @@ identity-https-only-info-turn-on3 = Агар шумо хоҳед, ки «{ -bran
 identity-https-only-info-turn-off3 = Агар саҳифа вайроншуда ба назар расад, шумо метавонед барои аз нав бор кардани ин сомона бо истифодаи «HTTP»-и беэътимод такмилҳои «HTTPS»-ро хомӯш кунед.
 identity-https-only-info-no-upgrade = Иваз кардани пайвастшавӣ аз HTTP ғайриимкон аст.
 identity-permissions-storage-access-header = Кукиҳои байнисомонавӣ
-identity-permissions-storage-access-hint = Тарафҳои зерин метавонанд кукиҳои байнисомонавӣ ва маълумоти сомонаро ҳангоми тамошокунии сомонаи ҷорӣ истифода баранд.
+identity-permissions-storage-access-hint = Тарафҳои зерин метавонанд кукиҳои байнисомонавӣ ва маълумоти сомонаро ҳангоми тамошобинии сомонаи ҷорӣ истифода баранд.
 identity-permissions-storage-access-learn-more = Маълумоти бештар
 identity-permissions-reload-hint = Барои татбиқ кардани тағйирот шумо бояд саҳифаро аз нав бор кунед.
 identity-clear-site-data =
@@ -412,7 +470,7 @@ browser-window-minimize-button =
 browser-window-maximize-button =
     .tooltiptext = Ҳадди аксар сохтан
 browser-window-restore-down-button =
-    .tooltiptext = Бозгашт ба равзана
+    .tooltiptext = Барқарор кардани равзана
 browser-window-close-button =
     .tooltiptext = Пӯшидан
 
@@ -650,6 +708,12 @@ urlbar-result-action-search-bookmarks = Ҷустуҷӯ дар хатбаракҳ
 urlbar-result-action-search-history = Ҷустуҷӯ дар таърих
 urlbar-result-action-search-tabs = Ҷустуҷӯ дар варақаҳо
 urlbar-result-action-search-actions = Ҷустуҷӯи амалҳо
+# Label for a quickaction result used to switch to an open tab group.
+#  $group (String): the name of the tab group to switch to
+urlbar-result-action-switch-to-tabgroup = Гузариш ба { $group }
+# Label for a quickaction result used to re-opan a saved tab group.
+#  $group (String): the name of the tab group to re-open
+urlbar-result-action-open-saved-tabgroup = Кушодани «{ $group }»
 
 ## Labels shown above groups of urlbar results
 
@@ -852,7 +916,7 @@ toolbar-button-synced-tabs =
 # $shortcut (string) - Keyboard shortcut to open a new private browsing window
 toolbar-button-new-private-window =
     .label = Равзанаи хусусии нав
-    .tooltiptext = Кушодани равзанаи тамошокунии хусусии нав ({ $shortcut })
+    .tooltiptext = Кушодани равзанаи тамошобинии хусусии нав ({ $shortcut })
 
 ## EME notification panel
 
@@ -962,10 +1026,10 @@ data-reporting-notification-button =
     .label = Интихоб кунед, ки чӣ дастрас мешавад
     .accesskey = И
 # Label for the indicator shown in the private browsing window titlebar.
-private-browsing-indicator-label = Тамошокунии махфӣ
+private-browsing-indicator-label = Тамошобинии махфӣ
 # Tooltip for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-tooltip =
-    .tooltiptext = Тамошокунии хусусӣ
+    .tooltiptext = Тамошобинии хусусӣ
 # Tooltip for the indicator shown in the window titlebar when content analysis is active.
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
@@ -975,9 +1039,6 @@ content-analysis-panel-title = Муҳофизати маълумот
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
 content-analysis-panel-text-styled = Ташкилоти шумо барои муҳофизат аз гумшавии маълумот аз <b>«{ $agentName }»</b> истифода мебарад. <a data-l10n-name="info">Маълумоти муфассал</a>
-# Variables:
-#   $agentName (String): The name of the DLP agent that is connected
-content-analysis-panel-text = Ташкилоти шумо барои муҳофизат аз гумшавии маълумот аз «{ $agentName }» истифода мебарад. <a data-l10n-name="info">Маълумоти муфассал</a>
 
 ## Unified extensions (toolbar) button
 
@@ -1002,6 +1063,15 @@ unified-extensions-button-quarantined =
     .tooltiptext =
         Васеъшавиҳо
         Баъзе васеъшавиҳо иҷозат дода намешаванд
+
+## Unified extensions button when some extensions are disabled (e.g. through add-ons blocklist).
+## Note that the new line is intentionally part of the tooltip.
+
+unified-extensions-button-blocklisted =
+    .label = Васеъшавиҳо
+    .tooltiptext =
+        Васеъшавиҳо
+        Баъзе васеъшавиҳо ғайрифаъол мебошанд
 
 ## Private browsing reset button
 

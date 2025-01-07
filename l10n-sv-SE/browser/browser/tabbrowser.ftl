@@ -80,6 +80,7 @@ tabbrowser-unblock-tab-audio-tooltip =
 #   $tabCount (Number): The number of tabs that will be closed.
 tabbrowser-confirm-close-tabs-title = Stäng { $tabCount } flikar?
 tabbrowser-confirm-close-tabs-button = Stäng flikar
+tabbrowser-ask-close-tabs-checkbox = Fråga innan du stänger flera flikar
 tabbrowser-confirm-close-tabs-checkbox = Bekräfta innan du stänger flera flikar
 
 ## Confirmation dialog when quitting using the menu and multiple windows are open.
@@ -102,7 +103,21 @@ tabbrowser-confirm-close-tabs-with-key-title = Stäng fönster och avsluta { -br
 tabbrowser-confirm-close-tabs-with-key-button = Avsluta { -brand-short-name }
 # Variables:
 #   $quitKey (String): the text of the keyboard shortcut for quitting.
+tabbrowser-ask-close-tabs-with-key-checkbox = Fråga innan du avslutar med { $quitKey }
+# Variables:
+#   $quitKey (String): the text of the keyboard shortcut for quitting.
 tabbrowser-confirm-close-tabs-with-key-checkbox = Bekräfta innan du avslutar med { $quitKey }
+
+## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
+## and browser.warnOnQuitShortcut is true.
+
+tabbrowser-confirm-close-warn-shortcut-title = Avsluta { -brand-short-name } eller stäng aktuell flik?
+tabbrowser-confirm-close-windows-warn-shortcut-button =
+    { PLATFORM() ->
+        [windows] Avsluta { -brand-short-name }
+       *[other] Avsluta { -brand-short-name }
+    }
+tabbrowser-confirm-close-tab-only-button = Stäng aktuell flik
 
 ## Confirmation dialog when opening multiple tabs simultaneously
 
@@ -183,6 +198,49 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = Avbryt
     .accesskey = A
-tab-group-editor-create =
-    .label = Skapa
-    .accesskey = S
+tab-group-menu-header = Flikgrupper
+tab-context-unnamed-group =
+    .label = Namnlös grupp
+tab-group-name-default = Namnlös grupp
+
+## Variables:
+##  $tabCount (Number): the number of tabs that are affected by the action.
+
+tab-context-move-tab-to-new-group =
+    .label =
+        { $tabCount ->
+            [1] Lägg till flik i en ny grupp
+           *[other] Add Tabs to New Group
+        }
+    .accesskey = g
+tab-context-move-tab-to-group =
+    .label =
+        { $tabCount ->
+            [1] Lägg till flik i en grupp
+           *[other] Add Tabs to Group
+        }
+    .accesskey = L
+tab-group-editor-action-new-tab =
+    .label = Ny flik i grupp
+tab-group-editor-action-new-window =
+    .label = Flytta grupp till nytt fönster
+tab-group-editor-action-save =
+    .label = Spara och stäng grupp
+tab-group-editor-action-ungroup =
+    .label = Dela upp flikar
+tab-group-editor-action-delete =
+    .label = Ta bort grupp
+tab-group-editor-done =
+    .label = Klar
+    .accessKey = K
+tab-context-reopen-tab-group =
+    .label = Återöppna flikgrupp
+# Variables:
+#  $groupCount (Number): the number of tab groups that are affected by the action.
+tab-context-ungroup-tab =
+    .label =
+        { $groupCount ->
+            [1] Ta bort från gruppen
+           *[other] Remove from Groups
+        }
+    .accesskey = T

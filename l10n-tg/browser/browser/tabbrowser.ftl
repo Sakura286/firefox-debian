@@ -80,6 +80,7 @@ tabbrowser-unblock-tab-audio-tooltip =
 #   $tabCount (Number): The number of tabs that will be closed.
 tabbrowser-confirm-close-tabs-title = { $tabCount } варақро мепӯшед?
 tabbrowser-confirm-close-tabs-button = Пӯшидани варақаҳо
+tabbrowser-ask-close-tabs-checkbox = Пурсидан пеш аз пӯшидани якчанд варақа
 tabbrowser-confirm-close-tabs-checkbox = Тасдиқ кардан пеш аз пӯшидани якчанд варақа
 
 ## Confirmation dialog when quitting using the menu and multiple windows are open.
@@ -102,7 +103,21 @@ tabbrowser-confirm-close-tabs-with-key-title = Равзанаро мепӯшед
 tabbrowser-confirm-close-tabs-with-key-button = Аз { -brand-short-name } баромадан
 # Variables:
 #   $quitKey (String): the text of the keyboard shortcut for quitting.
+tabbrowser-ask-close-tabs-with-key-checkbox = Пеш аз баромад ба воситаи { $quitKey } тасдиқ карда шавад
+# Variables:
+#   $quitKey (String): the text of the keyboard shortcut for quitting.
 tabbrowser-confirm-close-tabs-with-key-checkbox = Пеш аз баромад ба воситаи { $quitKey } тасдиқ карда шавад
+
+## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
+## and browser.warnOnQuitShortcut is true.
+
+tabbrowser-confirm-close-warn-shortcut-title = «{ -brand-short-name }»-ро хомӯш мекунед ё ин ки варақаи ҷориро мепӯшед?
+tabbrowser-confirm-close-windows-warn-shortcut-button =
+    { PLATFORM() ->
+        [windows] Аз «{ -brand-short-name }» баромадан
+       *[other] Хомӯш кардани «{ -brand-short-name }»
+    }
+tabbrowser-confirm-close-tab-only-button = Пӯшидани варақаи ҷорӣ
 
 ## Confirmation dialog when opening multiple tabs simultaneously
 
@@ -182,6 +197,49 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = Бекор кардан
     .accesskey = Б
-tab-group-editor-create =
-    .label = Эҷод кардан
-    .accesskey = Э
+tab-group-menu-header = Гурӯҳҳои варақаҳо
+tab-context-unnamed-group =
+    .label = Гурӯҳи беном
+tab-group-name-default = Гурӯҳи беном
+
+## Variables:
+##  $tabCount (Number): the number of tabs that are affected by the action.
+
+tab-context-move-tab-to-new-group =
+    .label =
+        { $tabCount ->
+            [1] Илова кардани варақа ба гурӯҳи нав
+           *[other] Илова кардани варақаҳо ба гурӯҳи нав
+        }
+    .accesskey = Г
+tab-context-move-tab-to-group =
+    .label =
+        { $tabCount ->
+            [1] Илова кардани варақа ба гурӯҳ
+           *[other] Илова кардани варақаҳо ба гурӯҳ
+        }
+    .accesskey = Г
+tab-group-editor-action-new-tab =
+    .label = Варақаи нав дар гурӯҳ
+tab-group-editor-action-new-window =
+    .label = Гузаронидани гурӯҳ ба равзанаи нав
+tab-group-editor-action-save =
+    .label = Нигоҳ доштан ва пӯшидани гурӯҳ
+tab-group-editor-action-ungroup =
+    .label = Ҷудо кардани варақаҳо аз гурӯҳ
+tab-group-editor-action-delete =
+    .label = Нест кардани гурӯҳ
+tab-group-editor-done =
+    .label = Тайёр
+    .accessKey = Т
+tab-context-reopen-tab-group =
+    .label = Барқарор кардани гурӯҳи варақаҳо
+# Variables:
+#  $groupCount (Number): the number of tab groups that are affected by the action.
+tab-context-ungroup-tab =
+    .label =
+        { $groupCount ->
+            [1] Тоза кардан аз гурӯҳ
+           *[other] Тоза кардан аз гурӯҳ
+        }
+    .accesskey = Т

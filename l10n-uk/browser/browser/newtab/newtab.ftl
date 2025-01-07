@@ -117,6 +117,12 @@ newtab-menu-delete-pocket = Видалити з { -pocket-brand-name }
 newtab-menu-archive-pocket = Архівувати в { -pocket-brand-name }
 newtab-menu-show-privacy-info = Наші спонсори і ваша приватність
 newtab-menu-about-fakespot = Про { -fakespot-brand-name }
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = Блокувати
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Відписатися від теми
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -386,6 +392,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ Спонсоровано
 newtab-weather-menu-change-location = Змінити розташування
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = Пошук розташування
+    .aria-label = Пошук розташування
 newtab-weather-change-location-search-input = Пошук розташування
 newtab-weather-menu-weather-display = Подання погоди
 # Display options are:
@@ -444,3 +453,18 @@ newtab-topic-selection-button-maybe-later = Можливо, пізніше
 newtab-topic-selection-privacy-link = Дізнайтеся, як ми захищаємо дані та керуємо ними
 newtab-topic-selection-button-update-interests = Оновіть свої інтереси
 newtab-topic-selection-button-pick-interests = Виберіть свої інтереси
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = Читати
+newtab-section-following-button = Ви читаєте
+newtab-section-unfollow-button = Відписатися
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = Ви дійсно хочете заблокувати цей розділ?
+newtab-section-confirm-block-section-p2 = Заблокований розділ більше не з'являтиметься у вашій стрічці.
+newtab-section-block-section-button = Заблокувати цей розділ
+newtab-section-cancel-button = Не зараз

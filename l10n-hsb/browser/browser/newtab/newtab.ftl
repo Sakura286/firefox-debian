@@ -117,6 +117,12 @@ newtab-menu-delete-pocket = Z { -pocket-brand-name } zhašeć
 newtab-menu-archive-pocket = W { -pocket-brand-name } archiwować
 newtab-menu-show-privacy-info = Naši sponsorojo a waša priwatnosć
 newtab-menu-about-fakespot = Wo { -fakespot-brand-name }
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = Blokować
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Temje hižo njeslědować
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -387,6 +393,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ sponsorowany
 newtab-weather-menu-change-location = Městno změnić
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = Městno pytać
+    .aria-label = Městno pytać
 newtab-weather-change-location-search-input = Městno pytać
 newtab-weather-menu-weather-display = Wjedrowe pokazanje
 # Display options are:
@@ -445,3 +454,18 @@ newtab-topic-selection-button-maybe-later = Snano pozdźišo
 newtab-topic-selection-privacy-link = Zhońće, kak daty škitamy a rjadujemy
 newtab-topic-selection-button-update-interests = Zaktualizujće swoje zajimy
 newtab-topic-selection-button-pick-interests = Wubjerće swoje zajimy
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = Slědować
+newtab-section-following-button = Slědowacy
+newtab-section-unfollow-button = Hižo njeslědować
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = Chceće woprawdźe tutón wotrězk blokować?
+newtab-section-confirm-block-section-p2 = Zablokowany wotrězk so hižo we wašim kanalu njejewi.
+newtab-section-block-section-button = Tutón wotrězk blokować
+newtab-section-cancel-button = Nic nětko

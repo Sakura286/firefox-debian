@@ -297,6 +297,13 @@ root-certificate-succession-infobar-secondary-button =
     .label = Αργότερα
     .accesskey = Α
 
+## Root Certificate Succession Windows Background Notification
+
+root-certificate-windows-background-notification-title = Χάσατε μια σημαντική ενημέρωση του { -brand-short-name }
+root-certificate-windows-background-notification-subtitle = Ορισμένα τμήματα του προγράμματος περιήγησης θα σταματήσουν να λειτουργούν σύντομα αν δεν κάνετε ενημέρωση. Τώρα είναι η κατάλληλη στιγμή να λάβετε τις πιο πρόσφατες λύσεις προστασίας και λειτουργίες μας.
+root-certificate-windows-background-notification-learn-more-button = Μάθετε περισσότερα
+root-certificate-windows-background-notification-update-button = Ενημέρωση του { -brand-short-name }
+
 ## FxA Menu Message variants
 
 fxa-menu-message-close-button =
@@ -323,7 +330,7 @@ multi-cta-fox-doodle-set-default-checkbox = Ορισμός του { -brand-short
 multi-cta-fox-doodle-pin-startmenu-checkbox = Καρφίτσωμα του { -brand-short-name } στο μενού έναρξης
 multi-cta-fox-doodle-pin-checkbox =
     { PLATFORM() ->
-        [macos] Διατήρηση { -brand-short-name } στο Dock
+        [macos] Διατήρηση του { -brand-short-name } στο Dock
        *[other] Καρφίτσωμα του { -brand-short-name } στη γραμμή εργασιών
     }
 multi-cta-fox-doodle-start-browsing-primary-button-label = Έναρξη περιήγησης

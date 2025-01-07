@@ -209,7 +209,9 @@ mr2022-onboarding-set-default-subtitle = 选用由非营利组织支持的浏览
 mr2022-onboarding-get-started-primary-subtitle = 我们的最新版本贴合您的需求，满载您喜欢的内容，让您轻松浏览互联网。
 mr2022-onboarding-get-started-primary-button-label = 几秒钟就能完成设置
 
-## MR2022 Import Settings screen strings
+## MR2022 Get Started screen strings.
+## These strings will be used on the welcome page
+## when Firefox is already set to default and pinned.
 
 mr2022-onboarding-import-header = 快速设置
 mr2022-onboarding-import-subtitle = 按自己的喜好设置 { -brand-short-name }。可从您的旧浏览器导入书签、密码等数据。
@@ -371,6 +373,14 @@ onboarding-new-user-survey-familiarity-based-option-4 = 我已有一段时间没
 onboarding-new-tabs-title = 您希望将标签页放在哪里
 # Setup screen for vertical tabs - "Switch it up" refers to switching between horizontal and vertical tabs.
 onboarding-new-tabs-subtitle = 可随时在侧栏设置中切换。
+# Setup screen for vertical tabs - too many tabs variation
+onboarding-many-tabs-title = 你的标签，由你而定
+# Setup screen for vertical tabs - subtitle for too many tabs variation
+onboarding-many-tabs-subtitle = 标签页开得多？试试置于侧边，更加明晰直观。也可保持置于顶部，之后随时可以切换。
+# Setup screen for vertical tabs - focused variation
+onboarding-focused-tabs-title = 选择标签页布局
+# Setup screen for vertical tabs - subtitle for focused variation
+onboarding-focused-tabs-subtitle = 将标签页置于侧边，更加明晰直观，助您保持专注。也可保持置于顶部，之后随时可以切换。
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
 onboarding-new-vertical-tabs-label = 侧边
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
@@ -414,3 +424,17 @@ onboarding-checklist-pin = 将 { -brand-short-name } 固定到任务栏
 onboarding-checklist-import = 从先前所用浏览器导入
 onboarding-checklist-extension = 添加扩展
 onboarding-checklist-sign-up = 注册或登录账户
+
+## Tab Groups feature onboarding strings
+
+tab-groups-onboarding-feature-callout-title = 标签页群组助您摆脱繁乱，专注浏览
+tab-groups-onboarding-feature-callout-subtitle = 将标签页拖放到另一个标签页之上，即可创建首个群组，让标签页井井有条。
+
+## Multi Profiles feature onboarding messages
+
+multi-profile-spotlight-title = 欢迎使用 { -brand-product-name } 配置文件
+multi-profile-spotlight-body = 在工作和娱乐间切换自如。配置文件可全面分隔浏览信息（包括搜索记录和密码），让浏览体验井然有序。
+multi-profile-spotlight-cta = 创建配置文件
+multi-profile-callout-title = 为工作和娱乐各自创建配置文件
+multi-profile-callout-subtitle = 配置文件可全面分隔浏览信息，例如搜索记录和密码。
+multi-profile-callout-cta = 创建配置文件

@@ -86,7 +86,7 @@ tabbrowser-unblock-tab-audio-tooltip =
 # Variables:
 #   $tabCount (Number): The number of tabs that will be closed.
 tabbrowser-confirm-close-tabs-title =
-    { NUMBER($tabCount) ->
+    { $tabCount ->
         [one] Zatvori { $tabCount } karticu?
         [few] Zatvori { $tabCount } kartice?
        *[other] Zatvori { $tabCount } kartica?
@@ -101,7 +101,7 @@ tabbrowser-confirm-close-tabs-checkbox = Potvrdi prije zatvaranja više kartica
 # Variables:
 #   $windowCount (Number): The number of windows that will be closed.
 tabbrowser-confirm-close-windows-title =
-    { NUMBER($windowCount) ->
+    { $windowCount ->
         [one] Zatvoriti { $windowCount } prozor?
         [few] Zatvoriti { $windowCount } prozora?
        *[other] Zatvoriti { $windowCount } prozora?
@@ -115,7 +115,7 @@ tabbrowser-confirm-close-windows-button =
 ## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
 ## Windows does not show a prompt on quit when using the keyboard shortcut by default.
 
-tabbrowser-confirm-close-tabs-with-key-title = Zatvori prozor i izađi iz { -brand-short-name }?
+tabbrowser-confirm-close-tabs-with-key-title = Zatvoriti prozor i { -brand-short-name }?
 tabbrowser-confirm-close-tabs-with-key-button = Zatvori { -brand-short-name }
 # Variables:
 #   $quitKey (String): the text of the keyboard shortcut for quitting.

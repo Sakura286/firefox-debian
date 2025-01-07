@@ -117,6 +117,12 @@ newtab-menu-delete-pocket = Verwijderen uit { -pocket-brand-name }
 newtab-menu-archive-pocket = Archiveren in { -pocket-brand-name }
 newtab-menu-show-privacy-info = Onze sponsors en uw privacy
 newtab-menu-about-fakespot = Over { -fakespot-brand-name }
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = Blokkeren
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Onderwerp niet meer volgen
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -385,6 +391,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ Gesponsord
 newtab-weather-menu-change-location = Locatie wijzigen
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = Locatie zoeken
+    .aria-label = Locatie zoeken
 newtab-weather-change-location-search-input = Locatie zoeken
 newtab-weather-menu-weather-display = Weerweergave
 # Display options are:
@@ -443,3 +452,15 @@ newtab-topic-selection-button-maybe-later = Misschien later
 newtab-topic-selection-privacy-link = Lees hoe we gegevens beschermen en beheren
 newtab-topic-selection-button-update-interests = Werk uw interesses bij
 newtab-topic-selection-button-pick-interests = Kies uw interesses
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = Volgen
+newtab-section-following-button = Volgend
+newtab-section-unfollow-button = Ontvolgen
+
+## Confirmation modal for blocking a section
+
+newtab-section-cancel-button = Niet nu

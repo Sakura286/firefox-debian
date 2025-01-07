@@ -117,6 +117,12 @@ newtab-menu-delete-pocket = Deler de { -pocket-brand-name }
 newtab-menu-archive-pocket = Archivar in { -pocket-brand-name }
 newtab-menu-show-privacy-info = Nostre sponsores e tu vita private
 newtab-menu-about-fakespot = A proposito de { -fakespot-brand-name }
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = Blocar
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Non plus sequer le argumento
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -381,6 +387,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ Sponsorisate
 newtab-weather-menu-change-location = Cambiar loco
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = Cercar loco
+    .aria-label = Cercar loco
 newtab-weather-change-location-search-input = Cercar loco
 newtab-weather-menu-weather-display = Visualisation meteo
 # Display options are:
@@ -439,3 +448,18 @@ newtab-topic-selection-button-maybe-later = Forsan un altere vice
 newtab-topic-selection-privacy-link = Apprende como nos protege e gere le datos
 newtab-topic-selection-button-update-interests = Actualisa tu interesses
 newtab-topic-selection-button-pick-interests = Selige tu interesses
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = Sequer
+newtab-section-following-button = Sequente
+newtab-section-unfollow-button = Non plus sequer
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = Desira tu vermente blocar iste section?
+newtab-section-confirm-block-section-p2 = Le section blocate non plus apparera in tu fluxo.
+newtab-section-block-section-button = Blocar iste section
+newtab-section-cancel-button = Non ora

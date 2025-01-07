@@ -3,6 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = Web sitelerine izlenmek istemediğimi bildiren “Do Not Track” sinyalini gönder
+do-not-track-removal = Artık “Do Not Track” sinyalini desteklemiyoruz
 do-not-track-description2 =
     .label = Web sitelerine “Do Not Track” isteği gönder
     .accesskey = d
@@ -154,6 +155,17 @@ ctrl-tab-recently-used-order =
 open-new-link-as-tabs =
     .label = Bağlantıları yeni pencere yerine yeni sekmede aç
     .accesskey = B
+ask-on-close-multiple-tabs =
+    .label = Birden fazla sekmeyi kapatırken bana sor
+    .accesskey = i
+# This string is used for the confirm before quitting preference.
+# Variables:
+#   $quitKey (string) - the quit keyboard shortcut, and formatted
+#                       in the same manner as it would appear,
+#                       for example, in the File menu.
+ask-on-quit-with-key =
+    .label = { $quitKey } ile çıkış yaparken bana sor
+    .accesskey = ı
 confirm-on-close-multiple-tabs =
     .label = Birden fazla sekmeyi kapatırken onay iste
     .accesskey = o
@@ -569,8 +581,7 @@ home-prefs-shortcuts-description = Kaydettiğiniz veya ziyaret ettiğiniz sitele
 home-prefs-shortcuts-by-option-sponsored =
     .label = Sponsorlu kısayollar
 
-## Variables:
-##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
+## Home Section - Firefox Home Content Customization
 
 home-prefs-recommended-by-header =
     .label = { $provider } öneriyor
@@ -788,6 +799,9 @@ sync-currently-syncing-creditcards = Kredi kartları
 sync-currently-syncing-payment-methods = Ödeme yöntemleri
 sync-currently-syncing-addons = Eklentiler
 sync-currently-syncing-settings = Ayarlar
+sync-manage-options =
+    .label = Eşitlemeyi yönet…
+    .accesskey = E
 sync-change-options =
     .label = Değiştir…
     .accesskey = D
@@ -840,6 +854,13 @@ sync-engine-settings =
     .label = Ayarlar
     .tooltiptext = Değiştirdiğiniz genel ayarlar, gizlilik ayarları ve güvenlik ayarları
     .accesskey = A
+sync-choose-what-to-sync-dialog4 =
+    .title = Bağlı tüm cihazlarınızda nelerin eşitleneceğini yönetin
+    .style = min-width: 36em;
+    .buttonlabelaccept = Kaydet
+    .buttonaccesskeyaccept = K
+    .buttonlabelextra2 = Bağlantıyı kes…
+    .buttonaccesskeyextra2 = B
 
 ## The device name controls.
 

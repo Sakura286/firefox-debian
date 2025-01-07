@@ -6,6 +6,9 @@ profile-window-title = { -brand-short-name } - Brûkersprofyl kieze
 profile-window-heading = Kies in { -brand-short-name }-profyl
 profile-window-body = Hâld jo wurk en persoanlike navigaasje, ynklusyf saken lykas wachtwurden en blêdwizers, folslein skieden. Of meitsje profilen foar elkenien dy’t dit apparaat brûkt.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
+profile-window-checkbox-label-2 =
+    .label = Kies in profyl wannear { -brand-short-name } iepene wurdt
+# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label =
     .label = Dit toane wannear’t { -brand-short-name } iepene wurdt
 profile-window-create-profile = In profyl oanmeitsje
@@ -44,8 +47,9 @@ new-profile-page-input-placeholder =
     .placeholder = Kies in namme lykas ‘Wurk’ of ‘Persoanlik’
 new-profile-page-done-button =
     .label = Bewurkjen foltôge
+profile-window-title-2 = { -brand-short-name } – Profyl kieze
 
-## Delete profile page that allows users to review what they will lose if they choose to delete their profile.
+## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
 # Variables
 #   $profilename (String) - The name of the profile.
@@ -62,6 +66,9 @@ delete-profile-bookmarks = Blêdwizers
 delete-profile-history = Skiednis (besochte siden, cookies, websitegegevens)
 delete-profile-autofill = Gegevens automatysk ynfolje (adressen, betelmetoaden)
 delete-profile-logins = Wachtwurden
+
+##
+
 # Button label
 delete-profile-cancel = Annulearje
 # Button label

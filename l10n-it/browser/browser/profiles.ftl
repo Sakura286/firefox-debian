@@ -6,6 +6,9 @@ profile-window-title = { -brand-short-name } — Scelta del profilo utente
 profile-window-heading = Scegli un profilo di { -brand-short-name }
 profile-window-body = Mantieni separate le attività lavorative da quelle personali durante la navigazione, inclusi dettagli come password e segnalibri. Puoi anche creare un profilo per ogni persona che utilizza questo dispositivo.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
+profile-window-checkbox-label-2 =
+    .label = Scegli un profilo all’apertura di { -brand-short-name }
+# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label =
     .label = Mostra all’apertura di { -brand-short-name }
 profile-window-create-profile = Crea un profilo
@@ -44,8 +47,9 @@ new-profile-page-input-placeholder =
     .placeholder = Scegli un nome come “Lavoro” o “Personale”
 new-profile-page-done-button =
     .label = Modifica completata
+profile-window-title-2 = { -brand-short-name } - Scelta del profilo
 
-## Delete profile page that allows users to review what they will lose if they choose to delete their profile.
+## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
 # Variables
 #   $profilename (String) - The name of the profile.
@@ -62,6 +66,9 @@ delete-profile-bookmarks = Segnalibri
 delete-profile-history = Cronologia (pagine visitate, cookie, dati dei siti web)
 delete-profile-autofill = Dati per la compilazione automatica di moduli (indirizzi, metodi di pagamento)
 delete-profile-logins = Password
+
+##
+
 # Button label
 delete-profile-cancel = Annulla
 # Button label

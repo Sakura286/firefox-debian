@@ -84,6 +84,7 @@ tabbrowser-confirm-close-tabs-title =
        *[other] { $tabCount } sekme kapatılsın mı?
     }
 tabbrowser-confirm-close-tabs-button = Sekmeleri kapat
+tabbrowser-ask-close-tabs-checkbox = Birden fazla sekmeyi kapatırken bana sor
 tabbrowser-confirm-close-tabs-checkbox = Birden fazla sekmeyi kapatırken onay iste
 
 ## Confirmation dialog when quitting using the menu and multiple windows are open.
@@ -110,7 +111,21 @@ tabbrowser-confirm-close-tabs-with-key-title = Pencere kapatılıp { -brand-shor
 tabbrowser-confirm-close-tabs-with-key-button = { -brand-short-name } uygulamasından çık
 # Variables:
 #   $quitKey (String): the text of the keyboard shortcut for quitting.
+tabbrowser-ask-close-tabs-with-key-checkbox = { $quitKey } ile çıkış yaparken bana sor
+# Variables:
+#   $quitKey (String): the text of the keyboard shortcut for quitting.
 tabbrowser-confirm-close-tabs-with-key-checkbox = { $quitKey } ile çıkış yaparken onay iste
+
+## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
+## and browser.warnOnQuitShortcut is true.
+
+tabbrowser-confirm-close-warn-shortcut-title = { -brand-short-name } uygulamasından çıkılsın mı yoksa sekme mi kapatılsın?
+tabbrowser-confirm-close-windows-warn-shortcut-button =
+    { PLATFORM() ->
+        [windows] { -brand-short-name } uygulamasından çık
+       *[other] { -brand-short-name } uygulamasından çık
+    }
+tabbrowser-confirm-close-tab-only-button = Geçerli sekmeyi kapat
 
 ## Confirmation dialog when opening multiple tabs simultaneously
 
@@ -193,6 +208,52 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = Vazgeç
     .accesskey = V
-tab-group-editor-create =
-    .label = Oluştur
-    .accesskey = O
+tab-group-menu-header = Sekme grupları
+tab-context-unnamed-group =
+    .label = Adsız grup
+tab-group-name-default = Adsız Grup
+
+## Variables:
+##  $tabCount (Number): the number of tabs that are affected by the action.
+
+tab-context-move-tab-to-new-group =
+    .label =
+        { $tabCount ->
+            [1] Sekmeyi yeni gruba ekle
+            [one] Sekmeyi yeni gruba ekle
+           *[other] Sekmeleri yeni gruba ekle
+        }
+    .accesskey = u
+tab-context-move-tab-to-group =
+    .label =
+        { $tabCount ->
+            [1] Sekmeyi gruba ekle
+            [one] Sekmeyi gruba ekle
+           *[other] Sekmeleri gruba ekle
+        }
+    .accesskey = S
+tab-group-editor-action-new-tab =
+    .label = Grupta yeni sekme
+tab-group-editor-action-new-window =
+    .label = Grubu yeni pencereye taşı
+tab-group-editor-action-save =
+    .label = Grubu kaydet ve kapat
+tab-group-editor-action-ungroup =
+    .label = Sekmeleri gruptan çıkar
+tab-group-editor-action-delete =
+    .label = Grubu sil
+tab-group-editor-done =
+    .label = Tamam
+    .accessKey = T
+tab-context-reopen-tab-group =
+    .label = Sekme grubunu yeniden aç
+# Variables:
+#  $groupCount (Number): the number of tab groups that are affected by the action.
+tab-context-ungroup-tab =
+    .label =
+        { $groupCount ->
+            [1] Gruptan kaldır
+            [one] Gruptan kaldır
+           *[other] Gruplardan kaldır
+        }
+    .accesskey = G

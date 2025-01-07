@@ -80,6 +80,7 @@ tabbrowser-unblock-tab-audio-tooltip =
 #   $tabCount (Number): The number of tabs that will be closed.
 tabbrowser-confirm-close-tabs-title = { $tabCount } бетті жабу керек пе?
 tabbrowser-confirm-close-tabs-button = Беттерді жабу
+tabbrowser-ask-close-tabs-checkbox = Бірнеше бетті жаппас бұрын сұрау
 tabbrowser-confirm-close-tabs-checkbox = Бірнеше бетті жаппас бұрын растау
 
 ## Confirmation dialog when quitting using the menu and multiple windows are open.
@@ -102,7 +103,21 @@ tabbrowser-confirm-close-tabs-with-key-title = Терезені жауып, { -b
 tabbrowser-confirm-close-tabs-with-key-button = { -brand-short-name } жұмысын аяқтау
 # Variables:
 #   $quitKey (String): the text of the keyboard shortcut for quitting.
+tabbrowser-ask-close-tabs-with-key-checkbox = { $quitKey } көмегімен шығу алдында сұрау
+# Variables:
+#   $quitKey (String): the text of the keyboard shortcut for quitting.
 tabbrowser-confirm-close-tabs-with-key-checkbox = { $quitKey } көмегімен жұмысты аяқтау алдында растау
+
+## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
+## and browser.warnOnQuitShortcut is true.
+
+tabbrowser-confirm-close-warn-shortcut-title = { -brand-short-name } ішінен шығу керек пе немесе ағымдағы бетті жабу керек пе?
+tabbrowser-confirm-close-windows-warn-shortcut-button =
+    { PLATFORM() ->
+        [windows] { -brand-short-name } жұмысын аяқтау
+       *[other] { -brand-short-name } жұмысын аяқтау
+    }
+tabbrowser-confirm-close-tab-only-button = Ағымдағы бетті жабу
 
 ## Confirmation dialog when opening multiple tabs simultaneously
 
@@ -185,6 +200,52 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = Бас тарту
     .accesskey = с
-tab-group-editor-create =
-    .label = Жасау
-    .accesskey = Ж
+tab-group-menu-header = Беттер топтары
+tab-context-unnamed-group =
+    .label = Атаусыз топ
+tab-group-name-default = Атаусыз топ
+
+## Variables:
+##  $tabCount (Number): the number of tabs that are affected by the action.
+
+tab-context-move-tab-to-new-group =
+    .label =
+        { $tabCount ->
+            [1] Бетті жаңа топқа қосу
+            [one] Бетті жаңа топқа қосу
+           *[other] Беттерді жаңа топқа қосу
+        }
+    .accesskey = Б
+tab-context-move-tab-to-group =
+    .label =
+        { $tabCount ->
+            [1] Бетті топқа қосу
+            [one] Бетті топқа қосу
+           *[other] Беттерді топқа қосу
+        }
+    .accesskey = б
+tab-group-editor-action-new-tab =
+    .label = Топтағы жаңа бет
+tab-group-editor-action-new-window =
+    .label = Топты жаңа терезеге жылжыту
+tab-group-editor-action-save =
+    .label = Сақтау және топты жабу
+tab-group-editor-action-ungroup =
+    .label = Беттерді топтан шығару
+tab-group-editor-action-delete =
+    .label = Топты өшіру
+tab-group-editor-done =
+    .label = Дайын
+    .accessKey = Д
+tab-context-reopen-tab-group =
+    .label = Беттер тобын қайтадан ашу
+# Variables:
+#  $groupCount (Number): the number of tab groups that are affected by the action.
+tab-context-ungroup-tab =
+    .label =
+        { $groupCount ->
+            [1] Топтан өшіру
+            [one] Топтан өшіру
+           *[other] Топтардан өшіру
+        }
+    .accesskey = р

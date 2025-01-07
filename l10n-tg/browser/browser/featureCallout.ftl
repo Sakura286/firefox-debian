@@ -27,7 +27,7 @@ callout-firefox-view-colorways-reminder-subtitle = Браузери худро �
 # “Boost your browsing” refers to the added benefit the user receives from having
 # access to the same browsing experience when moving from one browser to another.
 # Alternative: ”Improve your browsing experience with tab pickup”
-continuous-onboarding-firefox-view-tab-pickup-title = Тамошокунии худро бо интихоби варақаҳо ба мартабаи баланд бардоред
+continuous-onboarding-firefox-view-tab-pickup-title = Тамошобинии худро бо интихоби варақаҳо ба мартабаи баланд бардоред
 continuous-onboarding-firefox-view-tab-pickup-subtitle = Ба варақаҳои кушодаи худ аз дастгоҳи дилхоҳ дастрасӣ пайдо кунед. Илова бар ин, хатбаракҳо, ниҳонвожаҳо ва чизҳои дигари худро ҳамоҳанг кунед.
 continuous-onboarding-firefox-view-tab-pickup-primary-button-label = Оғози кор
 
@@ -73,8 +73,8 @@ sidebar-callout-survey-privacy-notice-link = Огоҳномаи махфият
 sidebar-callout-survey-very-satisfied = Хеле қаноатманд
 sidebar-callout-survey-satisfied = Қаноатманд
 sidebar-callout-survey-neutral = Бетараф
-sidebar-callout-survey-dissatisfied = Қаноатманд нест
-sidebar-callout-survey-very-dissatisfied = Хеле қаноатманд нест
+sidebar-callout-survey-dissatisfied-2 = Дарғазаб
+sidebar-callout-survey-very-dissatisfied-2 = Хеле дарғазаб
 sidebar-callout-survey-dont-use-it = Ман онро истифода намебарам
 sidebar-callout-survey-productive-question =
     Шумо то чӣ андоза бо изҳори зерин розӣ ҳастед ё нестед:<br/>
@@ -84,9 +84,9 @@ sidebar-callout-survey-agree = Розӣ ҳастам
 sidebar-callout-survey-disagree = Розӣ нестам
 sidebar-callout-survey-strongly-disagree = Далерона розӣ нестам
 sidebar-callout-survey-features-question = Дар зер хусусиятҳои навори ҷонибӣ имконпазир мебошанд. Кадоме аз онҳо самаранокии шуморо дар «{ -brand-short-name }» бештар баланд мебардорад?
-sidebar-callout-survey-split-view = Ду сомонаи дилхоҳро ба воситаи намуди ҷудои паҳлу ба паҳлу дар як вақт тамошо кунед
+sidebar-callout-survey-split-view = Ду сомонаи дилхоҳро ба воситаи намуди ҷудои паҳлӯ ба паҳлӯ дар як вақт тамошо кунед
 sidebar-callout-survey-keep-website-open = Нигоҳ доштани сомона, монанди почтаи электронӣ ё тақвим, дар навори ҷонибӣ ҳангоми намоиши сомонаҳои дигар
-sidebar-callout-survey-saved-websites = Дастрасии зуд ба ҳамаи сомонаҳои нигоҳдоштаи худ
+sidebar-callout-survey-saved-websites-2 = Дастрасии зуд ба хатбаракҳои шумо
 sidebar-callout-survey-none-of-above = Ҳеҷ чиз аз зикршуда
 sidebar-callout-survey-submit = Пешниҳод кардан
 sidebar-callout-survey-thank-you = Ташаккур барои изҳори назари шумо!

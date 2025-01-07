@@ -646,6 +646,12 @@ urlbar-result-action-search-bookmarks = Cari Markah
 urlbar-result-action-search-history = Cari di Riwayat
 urlbar-result-action-search-tabs = Cari Tab
 urlbar-result-action-search-actions = Cari Tindakan
+# Label for a quickaction result used to switch to an open tab group.
+#  $group (String): the name of the tab group to switch to
+urlbar-result-action-switch-to-tabgroup = Beralih ke { $group }
+# Label for a quickaction result used to re-opan a saved tab group.
+#  $group (String): the name of the tab group to re-open
+urlbar-result-action-open-saved-tabgroup = Buka { $group }
 
 ## Labels shown above groups of urlbar results
 
@@ -971,9 +977,6 @@ content-analysis-panel-title = Perlindungan data
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
 content-analysis-panel-text-styled = Organisasi Anda menggunakan <b>{ $agentName }</b> untuk melindungi dari kehilangan data. <a data-l10n-name="info">Pelajari lebih lanjut</a>
-# Variables:
-#   $agentName (String): The name of the DLP agent that is connected
-content-analysis-panel-text = Organisasi Anda menggunakan { $agentName } untuk melindungi dari kehilangan data. <a data-l10n-name="info">Pelajari lebih lanjut</a>
 
 ## Unified extensions (toolbar) button
 
@@ -996,6 +999,15 @@ unified-extensions-button-permissions-needed =
 unified-extensions-button-quarantined =
     .label = Ekstensi
     .tooltiptext = Ekstensi
+
+## Unified extensions button when some extensions are disabled (e.g. through add-ons blocklist).
+## Note that the new line is intentionally part of the tooltip.
+
+unified-extensions-button-blocklisted =
+    .label = Ekstensi
+    .tooltiptext =
+        Ekstensi
+        Beberapa ekstensi telah dinonaktifkan
 
 ## Private browsing reset button
 

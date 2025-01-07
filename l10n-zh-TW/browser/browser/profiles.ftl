@@ -6,6 +6,9 @@ profile-window-title = { -brand-short-name } - 選取使用者設定檔
 profile-window-heading = 選擇一份 { -brand-short-name } 設定檔
 profile-window-body = 讓您工作與個人使用的上網紀錄（包含網站密碼、書籤等）完全拆開；也可以幫使用這台裝置的每個人建立自己的設定檔。
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
+profile-window-checkbox-label-2 =
+    .label = 於 { -brand-short-name } 啟動時選擇設定檔
+# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label =
     .label = { -brand-short-name } 啟動時顯示本視窗
 profile-window-create-profile = 建立設定檔
@@ -44,8 +47,9 @@ new-profile-page-input-placeholder =
     .placeholder = 使用諸如「工作」或「個人」這樣的名稱
 new-profile-page-done-button =
     .label = 編輯完成
+profile-window-title-2 = { -brand-short-name } - 選擇設定檔
 
-## Delete profile page that allows users to review what they will lose if they choose to delete their profile.
+## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
 # Variables
 #   $profilename (String) - The name of the profile.
@@ -62,6 +66,9 @@ delete-profile-bookmarks = 書籤
 delete-profile-history = 瀏覽紀錄（造訪過的網頁、Cookie、網站資料等）
 delete-profile-autofill = 表單自動填寫資料（地址、付款方式等）
 delete-profile-logins = 密碼
+
+##
+
 # Button label
 delete-profile-cancel = 取消
 # Button label

@@ -6,6 +6,9 @@ profile-window-title = { -brand-short-name } - Vælg din brugerprofil
 profile-window-heading = Vælg en { -brand-short-name }-profil
 profile-window-body = Hold dit arbejde og dit privatliv helt adskilt på nettet ved at gemme adgangskoder, bogmærker mv. separat. Eller opret profiler til alle, der bruger enheden.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
+profile-window-checkbox-label-2 =
+    .label = Vælg en profil, når { -brand-short-name } starter
+# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label =
     .label = Vis dette, når { -brand-short-name } startes
 profile-window-create-profile = Opret en profil
@@ -44,8 +47,9 @@ new-profile-page-input-placeholder =
     .placeholder = Vælg et navn, fx "Arbejde" eller "Personligt"
 new-profile-page-done-button =
     .label = Redigering fuldført
+profile-window-title-2 = { -brand-short-name } - Vælg en profil
 
-## Delete profile page that allows users to review what they will lose if they choose to delete their profile.
+## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
 # Variables
 #   $profilename (String) - The name of the profile.
@@ -62,6 +66,9 @@ delete-profile-bookmarks = Bogmærker
 delete-profile-history = Historik (besøgte sider, cookies, webstedsdata)
 delete-profile-autofill = Data til autofyldning (adresser, betalingsmetoder)
 delete-profile-logins = Adgangskoder
+
+##
+
 # Button label
 delete-profile-cancel = Annuller
 # Button label

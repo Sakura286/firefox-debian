@@ -3,7 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 menu-view-genai-chat =
-    .label = AI klepetalnik
+    .label = UI-klepetalnik
 menu-view-review-checker =
     .label = Pregledovalnik mnenj
 sidebar-options-menu-button =
@@ -92,7 +92,7 @@ sidebar-history-context-menu-delete-page =
 ## Labels for sidebar menu items.
 
 sidebar-menu-genai-chat-label =
-    .label = AI klepetalnik
+    .label = UI-klepetalnik
 sidebar-menu-history-label =
     .label = Zgodovina
 sidebar-menu-synced-tabs-label =
@@ -103,6 +103,27 @@ sidebar-menu-customize-label =
     .label = Prilagodi stransko vrstico
 sidebar-menu-review-checker-label =
     .label = Pregledovalnik mnenj
+
+## Tooltips for sidebar menu items.
+
+# The tooltip to show over the history icon, when history is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-history-tooltip = Odpri zgodovino ({ $shortcut })
+# The tooltip to show over the history icon, when history is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-history-tooltip = Zapri zgodovino ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-bookmarks-tooltip = Odpri zaznamke ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-bookmarks-tooltip = Zapri zaznamke ({ $shortcut })
+sidebar-menu-open-ai-chatbot-tooltip = Odpri UI-klepetalnik
+sidebar-menu-close-ai-chatbot-tooltip = Zapri UI-klepetalnik
 
 ## Headings for sidebar menu panels.
 
@@ -129,6 +150,9 @@ sidebar-syncedtabs-title = Zavihki z drugih naprav
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = Zapri zavihek na napravi { $deviceName }
+show-sidebars =
+    .tooltiptext = Prikaži stranske vrstice
+    .label = Stranske vrstice
 
 ## Tooltips for the sidebar toolbar widget.
 
@@ -143,4 +167,24 @@ sidebar-widget-show-sidebar =
     .label = Stranske vrstice
 sidebar-widget-hide-sidebar =
     .tooltiptext = Skrij stransko vrstico
+    .label = Stranske vrstice
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-expand-sidebar2 =
+    .tooltiptext = Razširi stransko vrstico ({ $shortcut })
+    .label = Stranske vrstice
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-collapse-sidebar2 =
+    .tooltiptext = Skrči stransko vrstico ({ $shortcut })
+    .label = Stranske vrstice
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-show-sidebar2 =
+    .tooltiptext = Prikaži stransko vrstico ({ $shortcut })
+    .label = Stranske vrstice
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-hide-sidebar2 =
+    .tooltiptext = Skrij stransko vrstico ({ $shortcut })
     .label = Stranske vrstice

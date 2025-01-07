@@ -4,7 +4,7 @@
 
 fxa-toolbar-sync-syncing2 = Ҳамоҳангсозӣ…
 sync-disconnect-dialog-title2 = Пайвастро қатъ мекунед?
-sync-disconnect-dialog-body = { -brand-product-name } ҳамоҳангсозиро бо ҳисоби шумо қатъ мекунад, аммо ягон маълумоти тамошокунии шуморо дар ин дастгоҳ нест намекунад.
+sync-disconnect-dialog-body = { -brand-product-name } ҳамоҳангсозиро бо ҳисоби шумо қатъ мекунад, аммо ягон маълумоти тамошобинии шуморо дар ин дастгоҳ нест намекунад.
 sync-disconnect-dialog-button = Қатъ кардани пайваст
 fxa-signout-dialog2-title = Аз { -fxaccount-brand-name } мебароед?
 fxa-signout-dialog-title2 = Аз ҳисоби худ мебароед?
@@ -38,3 +38,28 @@ fxa-menu-sync-description = Дар ҳама ҷо ба сомонаҳои худ 
 sync-setup-verify-continue = Давом додан
 sync-setup-verify-title = Огоҳӣ оид ба муттаҳидшавӣ
 sync-setup-verify-heading = Шумо мутмаин ҳастед, ки мехоҳед ба ҳисоби ҳамоҳангсозӣ ворид шавед?
+
+## Sync warning strings that support the browser profiles feature, these will be shown when the user might be merging data
+
+# Dialog 1 - different account signing in without option to merge
+sync-profile-different-account-title = Ин профил то ҳадди аксари ҳисобҳо расид
+sync-profile-different-account-header = Ин профил қаблан бо ҳисоби дигар ҳамоҳанг карда шуд
+# Variables:
+#   $acctEmail (String) - Email of the account signing into sync.
+sync-profile-different-account-description = Барои ба таври муташаккил ва бехатар нигоҳ доштани маълумоти худ, ҳар як профили «{ -brand-product-name }» метавонад танҳо бо як ҳисоб ҳамоҳанг карда шавад. Барои ворид шудан ба воситаи { $acctEmail }, профили наверо эҷод намоед.
+# Dialog 1 - different account signing in with merge option
+sync-profile-different-account-title-merge = Профил бо ҳисоби дигар ҳамоҳанг карда шудааст
+# Dialog 2 - account signed in on another profile without option to merge
+sync-account-in-use-header = Ҳисоб аллакай истифода мешавад
+# Variables:
+#   $acctEmail (String) - Email of the account signing into sync.
+#   $otherProfile (String) - Name of the other profile that is associated with the account
+sync-account-in-use-header-merge = { $acctEmail } аллакай ба профили «{ $otherProfile }» ворид шудааст
+# Variables:
+#   $profileName (String) - Name of the profile to switch to
+sync-button-switch-profile = Гузариш ба «{ $profileName }»
+sync-button-create-profile = Эҷод кардани профили нав
+sync-button-sync-and-merge = Ҳамоҳангсозӣ ва муттаҳидсозии маълумот
+# Variables:
+#   $profileName (String) - Name of the profile to switch to
+sync-button-sync-profile = Ҳамоҳангсозии «{ $profileName }»

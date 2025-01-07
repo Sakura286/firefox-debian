@@ -6,6 +6,9 @@ profile-window-title = { -brand-short-name } - Välj användarprofil
 profile-window-heading = Välj en { -brand-short-name }-profil
 profile-window-body = Håll ditt arbete och din personliga surfning, inklusive saker som lösenord och bokmärken, helt åtskilda. Eller skapa profiler för alla som använder den här enheten.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
+profile-window-checkbox-label-2 =
+    .label = Välj en profil när { -brand-short-name } öppnas
+# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label =
     .label = Visa detta när { -brand-short-name } öppnas
 profile-window-create-profile = Skapa en profil
@@ -44,8 +47,9 @@ new-profile-page-input-placeholder =
     .placeholder = Välj ett namn som "Arbete" eller "Personligt"
 new-profile-page-done-button =
     .label = Klar med redigering
+profile-window-title-2 = { -brand-short-name } - Välj en profil
 
-## Delete profile page that allows users to review what they will lose if they choose to delete their profile.
+## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
 # Variables
 #   $profilename (String) - The name of the profile.
@@ -62,6 +66,9 @@ delete-profile-bookmarks = Bokmärken
 delete-profile-history = Historik (besökta sidor, kakor, webbplatsdata)
 delete-profile-autofill = Autofylldata (adresser, betalningsmetoder)
 delete-profile-logins = Lösenord
+
+##
+
 # Button label
 delete-profile-cancel = Avbryt
 # Button label

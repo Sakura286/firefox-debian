@@ -43,6 +43,10 @@ genai-prompts-quiz =
 genai-prompts-explain =
     .label = 설명
     .value = 간단한 단어를 사용하여 이 선택 항목의 주요 개념을 설명하세요. 또한 예제를 사용하세요.
+# Prompt purpose: writing tool that helps users with spelling and grammar mistakes and produce a response that identifies errors and rewrites the inputted text correctly
+genai-prompts-proofread =
+    .label = 교정
+    .value = 맞춤법 및 문법 오류가 있는지 선택 내용을 교정해 주세요. 실수를 확인하고 수정된 버전의 텍스트를 제공하세요. 의미와 사실의 정확성을 유지하면서 수정 제안 목록을 먼저 출력한 다음, 최종적으로 수정된 버전의 텍스트를 출력하세요.
 # This prompt is added to the beginning of selection prompts sent to a chatbot.
 # $tabTitle (string) - title of the webpage
 # $selection (string) - selected text
@@ -60,6 +64,17 @@ genai-input-ask-generic =
 # $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = { $provider }에게 물어보기...
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning-generic =
+    .heading = AI 챗봇이 사용자가 선택한 항목 전체를 받지는 않음
+    .message = 약 { $selectionLength }자를 선택하셨습니다. AI 챗봇에 보낼 수 있는 문자 수는 약 { $maxLength }자입니다.
+# $provider (string) - name of the provider
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning =
+    .heading = { $provider } 챗봇은 사용자가 선택한 항목 전체를 받지는 않음
+    .message = 약 { $selectionLength }자를 선택하셨습니다. { $provider } 챗봇에 보낼 수 있는 문자 수는 약 { $maxLength }자입니다.
 genai-shortcuts-hide =
     .label = 챗봇 바로 가기 숨기기
 
@@ -135,6 +150,5 @@ genai-onboarding-gemini-price = 무료 및 유료 옵션; 계정 필요
 genai-onboarding-huggingchat-generate = 텍스트와 코드 생성
 genai-onboarding-huggingchat-switch = 다양한 개방형 모델 간 전환
 genai-onboarding-huggingchat-price-2 = 무료; 특정 횟수의 요청 후 계정 필요
-genai-onboarding-huggingchat-price = 무료; 일부 작업에는 계정 필요
 genai-onboarding-lechat-generate = 텍스트와 코드 생성
 genai-onboarding-lechat-price = 무료; 계정 필요

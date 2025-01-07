@@ -80,6 +80,7 @@ tabbrowser-unblock-tab-audio-tooltip =
 #   $tabCount (Number): The number of tabs that will be closed.
 tabbrowser-confirm-close-tabs-title = Bezár { $tabCount } lapot?
 tabbrowser-confirm-close-tabs-button = Lapok bezárása
+tabbrowser-ask-close-tabs-checkbox = Rákérdezés több lap bezárása előtt
 tabbrowser-confirm-close-tabs-checkbox = Megerősítés több lap bezárása előtt
 
 ## Confirmation dialog when quitting using the menu and multiple windows are open.
@@ -102,7 +103,21 @@ tabbrowser-confirm-close-tabs-with-key-title = Bezárja az ablakot és kilép a 
 tabbrowser-confirm-close-tabs-with-key-button = Kilépés a { -brand-short-name }ból
 # Variables:
 #   $quitKey (String): the text of the keyboard shortcut for quitting.
+tabbrowser-ask-close-tabs-with-key-checkbox = Rákérdezés a { $quitKey } billentyűvel történő kilépés előtt
+# Variables:
+#   $quitKey (String): the text of the keyboard shortcut for quitting.
 tabbrowser-confirm-close-tabs-with-key-checkbox = Megerősítés a { $quitKey }ból történő kilépés előtt
+
+## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
+## and browser.warnOnQuitShortcut is true.
+
+tabbrowser-confirm-close-warn-shortcut-title = Kilép a { -brand-short-name(case: "elative") } vagy bezárja a jelenlegi lapot?
+tabbrowser-confirm-close-windows-warn-shortcut-button =
+    { PLATFORM() ->
+        [windows] Kilépés a { -brand-short-name(case: "elative") }
+       *[other] Kilépés a { -brand-short-name(case: "elative") }
+    }
+tabbrowser-confirm-close-tab-only-button = Jelenlegi lap bezárása
 
 ## Confirmation dialog when opening multiple tabs simultaneously
 
@@ -185,6 +200,52 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = Mégse
     .accesskey = M
-tab-group-editor-create =
-    .label = Létrehozás
-    .accesskey = L
+tab-group-menu-header = Lapcsoportok
+tab-context-unnamed-group =
+    .label = Névtelen csoport
+tab-group-name-default = Névtelen csoport
+
+## Variables:
+##  $tabCount (Number): the number of tabs that are affected by the action.
+
+tab-context-move-tab-to-new-group =
+    .label =
+        { $tabCount ->
+            [1] Lap hozzáadása új csoporthoz
+            [one] Lapok hozzáadása új csoporthoz
+           *[other] Lapok hozzáadása új csoporthoz
+        }
+    .accesskey = c
+tab-context-move-tab-to-group =
+    .label =
+        { $tabCount ->
+            [1] Lap hozzáadása csoporthoz
+            [one] Lapok hozzáadása csoporthoz
+           *[other] Lapok hozzáadása csoporthoz
+        }
+    .accesskey = c
+tab-group-editor-action-new-tab =
+    .label = Új lap a csoportban
+tab-group-editor-action-new-window =
+    .label = Csoport áthelyezése új ablakba
+tab-group-editor-action-save =
+    .label = Mentés és csoport bezárása
+tab-group-editor-action-ungroup =
+    .label = Lapok csoportosításának megszüntetése
+tab-group-editor-action-delete =
+    .label = Csoport törlése
+tab-group-editor-done =
+    .label = Kész
+    .accessKey = K
+tab-context-reopen-tab-group =
+    .label = Lapcsoport újranyitása
+# Variables:
+#  $groupCount (Number): the number of tab groups that are affected by the action.
+tab-context-ungroup-tab =
+    .label =
+        { $groupCount ->
+            [1] Eltávolítás a csoportból
+            [one] Eltávolítás a csoportokból
+           *[other] Eltávolítás a csoportokból
+        }
+    .accesskey = E

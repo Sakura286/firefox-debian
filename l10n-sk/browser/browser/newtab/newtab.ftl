@@ -117,6 +117,12 @@ newtab-menu-delete-pocket = Odstrániť z { -pocket-brand-name(case: "gen") }
 newtab-menu-archive-pocket = Archivovať v { -pocket-brand-name(case: "loc") }
 newtab-menu-show-privacy-info = Naši sponzori a vaše súkromie
 newtab-menu-about-fakespot = Čo je { -fakespot-brand-name }
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = Blokovať
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Prestať sledovať tému
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -382,6 +388,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ Sponzorované
 newtab-weather-menu-change-location = Zmeniť oblasť
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = Hľadať oblasť
+    .aria-label = Hľadať oblasť
 newtab-weather-change-location-search-input = Hľadať oblasť
 newtab-weather-menu-weather-display = Zobrazenie počasia
 # Display options are:
@@ -440,3 +449,18 @@ newtab-topic-selection-button-maybe-later = Možno neskôr
 newtab-topic-selection-privacy-link = Zistite, ako chránime a spravujeme údaje
 newtab-topic-selection-button-update-interests = Aktualizujte svoje záujmy
 newtab-topic-selection-button-pick-interests = Vyberte si svoje záujmy
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = Sledovať
+newtab-section-following-button = Sledované
+newtab-section-unfollow-button = Prestať sledovať
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = Naozaj chcete zablokovať túto sekciu?
+newtab-section-confirm-block-section-p2 = Blokovaná sekcia sa už nebude zobrazovať vo vašom informačnom kanáli.
+newtab-section-block-section-button = Blokovať túto sekciu
+newtab-section-cancel-button = Teraz nie

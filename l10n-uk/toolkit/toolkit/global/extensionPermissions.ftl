@@ -30,4 +30,6 @@ webext-perms-description-sessions = Доступ до нещодавно зак�
 webext-perms-description-tabs = Доступ до вкладок браузера
 webext-perms-description-tabHide = Приховування і показ вкладок браузера
 webext-perms-description-topSites = Доступ до історії перегляду
+webext-perms-description-trialML = Завантажуйте та запускайте моделі ШІ на своєму пристрої
+webext-perms-description-userScripts = Дозволити неперевіреним стороннім скриптам отримувати доступ до ваших даних
 webext-perms-description-webNavigation = Доступ до активності браузера під час навігації

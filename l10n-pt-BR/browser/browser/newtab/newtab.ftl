@@ -117,6 +117,12 @@ newtab-menu-delete-pocket = Excluir do { -pocket-brand-name }
 newtab-menu-archive-pocket = Arquivar no { -pocket-brand-name }
 newtab-menu-show-privacy-info = Nossos patrocinadores e sua privacidade
 newtab-menu-about-fakespot = Informações sobre o { -fakespot-brand-name }
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = Bloquear
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Deixar de seguir o tópico
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -381,6 +387,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ Patrocinado
 newtab-weather-menu-change-location = Mudar local
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = Pesquisar local
+    .aria-label = Pesquisar local
 newtab-weather-change-location-search-input = Pesquisar local
 newtab-weather-menu-weather-display = Exibição do tempo
 # Display options are:
@@ -439,3 +448,18 @@ newtab-topic-selection-button-maybe-later = Talvez mais tarde
 newtab-topic-selection-privacy-link = Saiba como protegemos e gerenciamos dados
 newtab-topic-selection-button-update-interests = Atualize seus interesses
 newtab-topic-selection-button-pick-interests = Escolha seus interesses
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = Seguir
+newtab-section-following-button = Seguindo
+newtab-section-unfollow-button = Parar de seguir
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = Tem certeza que quer bloquear esta seção?
+newtab-section-confirm-block-section-p2 = A seção bloqueada não aparecerá mais no seu canal de informações.
+newtab-section-block-section-button = Bloquear esta seção
+newtab-section-cancel-button = Agora não

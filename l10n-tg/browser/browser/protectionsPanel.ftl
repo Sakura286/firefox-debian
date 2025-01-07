@@ -23,6 +23,11 @@ protections-panel-etp-more-info =
     .aria-label = Маълумоти бештар оид ба муҳофизати такмилёфта аз пайгирӣ
 protections-panel-etp-on-header = Муҳофизати такмилёфта аз пайгирӣ барои ин сомона фаъол аст
 protections-panel-etp-off-header = Муҳофизати такмилёфта аз пайгирӣ барои ин сомона ғайрифаъол аст
+# The link to be clicked to open the sub-panel view
+protections-panel-site-not-working = Сомона кор намекунад?
+# The heading/title of the sub-panel view
+protections-panel-site-not-working-view =
+    .title = Сомона кор намекунад?
 
 ## Text for the toggles shown when ETP is enabled/disabled for a given site.
 ## .description is transferred into a separate paragraph by the moz-toggle
@@ -37,11 +42,6 @@ protections-panel-etp-toggle-off =
     .label = Муҳофизати такмилёфта аз пайгирӣ
     .description = Барои ин сомона хомӯш аст
     .aria-label = Муҳофизати такмилёфта аз пайгирӣ: Барои { $host } хомӯш аст
-# The link to be clicked to open the sub-panel view
-protections-panel-site-not-working = Сомона кор намекунад?
-# The heading/title of the sub-panel view
-protections-panel-site-not-working-view =
-    .title = Сомона кор намекунад?
 
 ## The "Allowed" header also includes a "Why?" link that, when hovered, shows
 ## a tooltip explaining why these items were not blocked in the page.
@@ -71,6 +71,18 @@ protections-panel-content-blocking-fingerprinters-label = Хонандаи на�
 protections-panel-blocking-label = Манъ карда мешавад
 protections-panel-not-blocking-label = Иҷозат дода мешавад
 protections-panel-not-found-label = Ҳеҷ чиз муайян карда нашудааст
+
+## Smartblock strings
+
+protections-panel-smartblock-desc-label = Вақте ки шумо дар ин сомона қарор доред ва агар иҷозат надиҳед, «{ -brand-short-name }» муҳтавои пайгирикунандаро манъ мекунад.
+# Variables
+#  $trackername (String): the name of the tracker that is currently being blocked.
+protections-panel-smartblock-blocking-toggle =
+    .label = Иҷозат додани «{ $trackername }»
+#  $trackername (String): the name of the tracker that is currently being blocked.
+smartblock-placeholder-title = Васоити пайгирӣ ва муҳтавои «{ $trackername }» манъ карда шудаанд
+#  $websitehost (String): host of website with blocked content.
+smartblock-placeholder-button-text = Иҷозат додан дар { $websitehost }
 
 ##
 
@@ -108,7 +120,6 @@ protections-panel-content-blocking-manage-settings =
 protections-panel-content-blocking-breakage-report-view =
     .title = Гузориш дар бораи сомонаи вайроншуда
 protections-panel-content-blocking-breakage-report-view-description = Амали манъкунии васоити пайгирии муайян метавонад нисбат ба баъзе сомонаҳо мушкилиҳо ба вуҷуд орад. Гузоришдиҳӣ оид ба чунин мушкилиҳо барои беҳтар кардани «{ -brand-short-name }» ба фоидаи ҳамаи корбарон кумак мерасонад. Ҳангоми ирсолкунии ин гузориш, нишонии «URL» ва маълумот дар бораи танзимоти браузери шумо ба ширкати «Mozilla» фиристода мешавад. <label data-l10n-name="learn-more">Маълумоти бештар</label>
-protections-panel-content-blocking-breakage-report-view-description2 = Амали манъкунии васоити пайгирии муайян метавонад нисбат ба баъзе сомонаҳо мушкилиҳо ба вуҷуд орад. Гузоришдиҳӣ оид ба чунин мушкилиҳо барои беҳтар кардани «{ -brand-short-name }» ба фоидаи ҳамаи корбарон кумак мерасонад. Ҳангоми ирсолкунии ин гузориш, нишонии «URL» ва маълумот дар бораи танзимоти браузери шумо ба ширкати «{ -vendor-short-name }» фиристода мешавад.
 protections-panel-content-blocking-breakage-report-view-collection-url = Нишонии URL
 protections-panel-content-blocking-breakage-report-view-collection-url-label =
     .aria-label = Нишонии URL
@@ -157,6 +168,6 @@ protections-panel-report-broken-site =
 
 ## Protections panel info message
 
-cfr-protections-panel-header = Тамошокунӣ бе пайгирӣ
+cfr-protections-panel-header = Тамошобинӣ бе пайгирӣ
 cfr-protections-panel-body = Маълумоти худро бо худ нигоҳ доред. «{ -brand-short-name }» шуморо аз бисёр васоити пайгирие, ки фаъолияти шуморо дар онлайн пайгирӣ мекунанд, муҳофизат менамояд.
 cfr-protections-panel-link-text = Маълумоти бештар

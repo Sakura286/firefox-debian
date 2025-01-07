@@ -225,7 +225,9 @@ mr2022-onboarding-set-default-subtitle = Használjon egy nonprofit szervezet ál
 mr2022-onboarding-get-started-primary-subtitle = A legfrissebb verziónk Ön köré épül fel, így minden eddiginél egyszerűbb a világhálón szörfölés. Tele van olyan funkciókkal, amelyekről úgy gondoljuk, hogy imádni fog.
 mr2022-onboarding-get-started-primary-button-label = Beállítás másodpercek alatt
 
-## MR2022 Import Settings screen strings
+## MR2022 Get Started screen strings.
+## These strings will be used on the welcome page
+## when Firefox is already set to default and pinned.
 
 mr2022-onboarding-import-header = Villámgyors beállítás
 mr2022-onboarding-import-subtitle = Állítsa be úgy a { -brand-short-name(case: "accusative") }, ahogy Önnek tetszik. Adja hozzá könyvjelzőit, jelszavait és egyebeket a régi böngészőjéből.
@@ -387,6 +389,14 @@ onboarding-new-user-survey-familiarity-based-option-4 = Régebben használtam, d
 onboarding-new-tabs-title = Mondja el, hová szeretné tenni a lapjait
 # Setup screen for vertical tabs - "Switch it up" refers to switching between horizontal and vertical tabs.
 onboarding-new-tabs-subtitle = Állítsa be bármikor az oldalsáv beállításaiban.
+# Setup screen for vertical tabs - too many tabs variation
+onboarding-many-tabs-title = Az Ön lapjai, az Ön útja
+# Setup screen for vertical tabs - subtitle for too many tabs variation
+onboarding-many-tabs-subtitle = Sok lapot tart nyitva? Próbálja ki az oldalra helyezett lapokat a letisztultabb nézet érdekében. Vagy tartsa meg a klasszikust, a fent lévő lapokkal. Váltson bármikor.
+# Setup screen for vertical tabs - focused variation
+onboarding-focused-tabs-title = Válassza ki a lapelrendezést
+# Setup screen for vertical tabs - subtitle for focused variation
+onboarding-focused-tabs-subtitle = A letisztultabb nézetért, amely segít koncentrálni, próbálja ki az oldalra helyezett lapokat. Vagy tartsa meg a klasszikust, a fent lévő lapokkal. Váltson bármikor.
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
 onboarding-new-vertical-tabs-label = Lapok oldalt
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
@@ -430,3 +440,17 @@ onboarding-checklist-pin = A { -brand-short-name } rögzítése a tálcára
 onboarding-checklist-import = Importálás az előző böngészőből
 onboarding-checklist-extension = Egy kiegészítő hozzáadása
 onboarding-checklist-sign-up = Regisztráljon vagy jelentkezzen be a fiókjába
+
+## Tab Groups feature onboarding strings
+
+tab-groups-onboarding-feature-callout-title = Próbálja ki a lapcsoportokat a kisebb zsúfoltság és a nagyobb fókusz érdekében
+tab-groups-onboarding-feature-callout-subtitle = Rendszerezzen a lapok egymásra húzásával, hozzon létre így csoportokat.
+
+## Multi Profiles feature onboarding messages
+
+multi-profile-spotlight-title = Köszöntse a { -brand-product-name }-profilokat
+multi-profile-spotlight-body = Váltson könnyen a munka és a szórakozás között. A profilok teljesen elkülönítik a böngészési információit, beleértve a keresési előzményeket és a jelszavakat, így rendszerezett lehet.
+multi-profile-spotlight-cta = Profil létrehozása
+multi-profile-callout-title = Hozzon létre különböző profilokat a munkához és a szórakozáshoz
+multi-profile-callout-subtitle = A profilok segítségével teljesen külön tárolhatja a böngészési adatait, mint a keresési előzményeket és a jelszavakat.
+multi-profile-callout-cta = Profil létrehozása

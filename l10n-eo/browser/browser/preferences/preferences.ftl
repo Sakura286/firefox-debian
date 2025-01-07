@@ -3,6 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = Sendi al retejoj sciigon, ke vi ne volas esti spurata
+do-not-track-removal = Ni ne plu subtenas la signalon “Do Not Track”
 do-not-track-description2 =
     .label = Sendi “Ne spuru min” petojn al retejoj
     .accesskey = S
@@ -154,6 +155,17 @@ ctrl-tab-recently-used-order =
 open-new-link-as-tabs =
     .label = Malfermi ligilojn en langetoj anstataŭ ol en nova fenestroj
     .accesskey = l
+ask-on-close-multiple-tabs =
+    .label = Demandi antaŭ ol fermi plurajn langetojn
+    .accesskey = D
+# This string is used for the confirm before quitting preference.
+# Variables:
+#   $quitKey (string) - the quit keyboard shortcut, and formatted
+#                       in the same manner as it would appear,
+#                       for example, in the File menu.
+ask-on-quit-with-key =
+    .label = Demandi antaŭ ol fini per { $quitKey }
+    .accesskey = a
 confirm-on-close-multiple-tabs =
     .label = Konfirmi antaŭ fermi plurajn langetojn
     .accesskey = p
@@ -569,8 +581,7 @@ home-prefs-shortcuts-description = Retejoj konservitaj aŭ vizititaj de vi
 home-prefs-shortcuts-by-option-sponsored =
     .label = Patronitaj ŝparvojoj
 
-## Variables:
-##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
+## Home Section - Firefox Home Content Customization
 
 home-prefs-recommended-by-header =
     .label = Rekomendita de { $provider }
@@ -788,6 +799,9 @@ sync-currently-syncing-creditcards = kreditkartojn
 sync-currently-syncing-payment-methods = Pagmetodoj
 sync-currently-syncing-addons = aldonaĵojn
 sync-currently-syncing-settings = Agordoj
+sync-manage-options =
+    .label = Administri speguladon…
+    .accesskey = A
 sync-change-options =
     .label = Ŝanĝi…
     .accesskey = a
@@ -840,6 +854,13 @@ sync-engine-settings =
     .label = Agordoj
     .tooltiptext = Ĝeneralaj, privatecaj kaj sekurecaj agordoj ŝanĝitaj de vi
     .accesskey = v
+sync-choose-what-to-sync-dialog4 =
+    .title = Administri kio estos spegulita en ĉiuj viaj konektitaj aparatoj
+    .style = min-width: 36em;
+    .buttonlabelaccept = Konservi
+    .buttonaccesskeyaccept = K
+    .buttonlabelextra2 = Malkonekti…
+    .buttonaccesskeyextra2 = M
 
 ## The device name controls.
 

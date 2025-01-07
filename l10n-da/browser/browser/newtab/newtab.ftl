@@ -117,6 +117,9 @@ newtab-menu-delete-pocket = Slet fra { -pocket-brand-name }
 newtab-menu-archive-pocket = Arkiver i { -pocket-brand-name }
 newtab-menu-show-privacy-info = Vores sponsorer og dit privatliv
 newtab-menu-about-fakespot = Om { -fakespot-brand-name }
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = Bloker
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -386,6 +389,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ Sponsoreret
 newtab-weather-menu-change-location = Skift sted
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = Søg efter sted
+    .aria-label = Søg efter sted
 newtab-weather-change-location-search-input = Søg efter sted
 newtab-weather-menu-weather-display = Visning af vejr
 # Display options are:
@@ -444,3 +450,11 @@ newtab-topic-selection-button-maybe-later = Måske senere
 newtab-topic-selection-privacy-link = Lær, hvordan vi beskytter og håndterer data
 newtab-topic-selection-button-update-interests = Opdater dine interesser
 newtab-topic-selection-button-pick-interests = Vælg dine interesser
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = Følg
+newtab-section-following-button = Følger
+newtab-section-unfollow-button = Stop med at følge

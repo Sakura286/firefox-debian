@@ -653,6 +653,9 @@ urlbar-result-action-search-bookmarks = Søg i bogmærker
 urlbar-result-action-search-history = Søg i historik
 urlbar-result-action-search-tabs = Søg i faneblade
 urlbar-result-action-search-actions = Søgehandlinger
+# Label for a quickaction result used to open a tab group.
+#  $group (String): the name of the tab group to open
+urlbar-result-action-search-tabgroups = Åbn { $group }
 
 ## Labels shown above groups of urlbar results
 
@@ -978,9 +981,6 @@ content-analysis-panel-title = Databeskyttelse
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
 content-analysis-panel-text-styled = Din organisation bruger <b>{ $agentName }</b> for at beskytte sig mod tab af data. <a data-l10n-name="info">Læs mere</a>
-# Variables:
-#   $agentName (String): The name of the DLP agent that is connected
-content-analysis-panel-text = Din organisation bruger { $agentName } til at beskytte mod tab af data. <a data-l10n-name="info">Læs mere</a>
 
 ## Unified extensions (toolbar) button
 
@@ -1005,6 +1005,15 @@ unified-extensions-button-quarantined =
     .tooltiptext =
         Udvidelser
         Nogle udvidelser er ikke tilladt
+
+## Unified extensions button when some extensions are disabled (e.g. through add-ons blocklist).
+## Note that the new line is intentionally part of the tooltip.
+
+unified-extensions-button-blocklisted =
+    .label = Udvidelser
+    .tooltiptext =
+        Udvidelser
+        Nogle udvidelser er deaktiveret
 
 ## Private browsing reset button
 

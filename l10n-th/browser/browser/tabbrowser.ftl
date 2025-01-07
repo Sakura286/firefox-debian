@@ -52,6 +52,7 @@ tabbrowser-unblock-tab-audio-tooltip =
 #   $tabCount (Number): The number of tabs that will be closed.
 tabbrowser-confirm-close-tabs-title = ต้องการปิด { $tabCount } แท็บหรือไม่?
 tabbrowser-confirm-close-tabs-button = ปิดแท็บ
+tabbrowser-ask-close-tabs-checkbox = ถามก่อนที่จะปิดหลายแท็บ
 tabbrowser-confirm-close-tabs-checkbox = ยืนยันก่อนปิดหลายแท็บ
 
 ## Confirmation dialog when quitting using the menu and multiple windows are open.
@@ -74,7 +75,21 @@ tabbrowser-confirm-close-tabs-with-key-title = ต้องการปิดห
 tabbrowser-confirm-close-tabs-with-key-button = ออกจาก { -brand-short-name }
 # Variables:
 #   $quitKey (String): the text of the keyboard shortcut for quitting.
+tabbrowser-ask-close-tabs-with-key-checkbox = ถามก่อนที่จะออกด้วย { $quitKey }
+# Variables:
+#   $quitKey (String): the text of the keyboard shortcut for quitting.
 tabbrowser-confirm-close-tabs-with-key-checkbox = ยืนยันก่อนออกด้วย { $quitKey }
+
+## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
+## and browser.warnOnQuitShortcut is true.
+
+tabbrowser-confirm-close-warn-shortcut-title = ต้องการออกจาก { -brand-short-name } หรือปิดแท็บปัจจุบัน?
+tabbrowser-confirm-close-windows-warn-shortcut-button =
+    { PLATFORM() ->
+        [windows] ออกจาก { -brand-short-name }
+       *[other] ออกจาก { -brand-short-name }
+    }
+tabbrowser-confirm-close-tab-only-button = ปิดแท็บปัจจุบัน
 
 ## Confirmation dialog when opening multiple tabs simultaneously
 
@@ -157,3 +172,49 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = ยกเลิก
     .accesskey = ย
+tab-group-menu-header = กลุ่มแท็บ
+tab-context-unnamed-group =
+    .label = กลุ่มที่ไม่มีชื่อ
+tab-group-name-default = กลุ่มที่ไม่มีชื่อ
+
+## Variables:
+##  $tabCount (Number): the number of tabs that are affected by the action.
+
+tab-context-move-tab-to-new-group =
+    .label =
+        { $tabCount ->
+            [1] เพิ่มแท็บไปยังกลุ่มใหม่
+           *[other] เพิ่มแท็บไปยังกลุ่มใหม่
+        }
+    .accesskey = ก
+tab-context-move-tab-to-group =
+    .label =
+        { $tabCount ->
+            [1] เพิ่มแท็บไปยังกลุ่ม
+           *[other] เพิ่มแท็บไปยังกลุ่ม
+        }
+    .accesskey = ก
+tab-group-editor-action-new-tab =
+    .label = แท็บใหม่ในกลุ่ม
+tab-group-editor-action-new-window =
+    .label = ย้ายกลุ่มไปยังหน้าต่างใหม่
+tab-group-editor-action-save =
+    .label = บันทึกและปิดกลุ่ม
+tab-group-editor-action-ungroup =
+    .label = เลิกจัดกลุ่มแท็บ
+tab-group-editor-action-delete =
+    .label = ลบกลุ่ม
+tab-group-editor-done =
+    .label = เสร็จสิ้น
+    .accessKey = ส
+tab-context-reopen-tab-group =
+    .label = เปิดกลุ่มแท็บอีกครั้ง
+# Variables:
+#  $groupCount (Number): the number of tab groups that are affected by the action.
+tab-context-ungroup-tab =
+    .label =
+        { $groupCount ->
+            [1] เอาออกจากกลุ่ม
+           *[other] เอาออกจากกลุ่ม
+        }
+    .accesskey = อ

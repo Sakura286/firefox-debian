@@ -43,6 +43,10 @@ genai-prompts-quiz =
 genai-prompts-explain =
     .label = Маънидод
     .value = Лутфан, маънои ин интихобро ба воситаи калимаҳои осонфаҳм фаҳмонед. Инчунин, аз мисолҳо истифода баред.
+# Prompt purpose: writing tool that helps users with spelling and grammar mistakes and produce a response that identifies errors and rewrites the inputted text correctly
+genai-prompts-proofread =
+    .label = Мутолиа
+    .value = Лутфан, матни интихобшударо барои ислоҳ кардани хатоҳои имлоӣ ва дурустнависӣ мутолиа намоед. Ҳар гуна хатоҳоро муайян кунед ва тарзи навишти матни дурустро пешниҳод намоед. Матни мафҳум ва дақиқии воқеиро нигоҳ доред ва пеш аз ҳама рӯйхати пешниҳодҳои матни ислоҳшуда ва пас аз матни ислоҳшудаи ниҳоиро чоп намоед.
 # This prompt is added to the beginning of selection prompts sent to a chatbot.
 # $tabTitle (string) - title of the webpage
 # $selection (string) - selected text
@@ -60,6 +64,23 @@ genai-input-ask-generic =
 # $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = Аз «{ $provider }» пурсед…
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning-generic =
+    .heading = Чат-боти зеҳни сунъӣ «AI» интихоби пурраи шуморо қабул намекунад
+    .message =
+        { $selectionLength ->
+           *[other] Шумо тахминан { $selectionLength } аломатро интихоб кардед. Шумораи аломатҳоеро, ки шумо метавонед ба чат-боти зеҳни сунъӣ «AI» ирсол кунед, тахминан аз { $maxLength } иборат аст.
+        }
+# $provider (string) - name of the provider
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning =
+    .heading = «{ $provider }» интихоби пурраи шуморо қабул намекунад
+    .message =
+        { $selectionLength ->
+           *[other] Шумо тахминан { $selectionLength } аломатро интихоб кардед. Шумораи аломатҳоеро, ки шумо метавонед ба «{ $provider }» ирсол кунед, тахминан аз { $maxLength } иборат аст.
+        }
 genai-shortcuts-hide =
     .label = Пинҳон кардани миёнбури чат-бот
 
@@ -90,6 +111,9 @@ genai-options-about-chatbot =
 
 ## Chatbot onboarding
 
+genai-onboarding-header = Ҳангоми истифодаи браузер натиҷаҳои худро ҷамъбаст кунед, барои ҳал кардани масъалаҳои гуногун маслиҳат кунед ё чизҳои дигар ба даст оред
+# "Switch anytime" refers to allowing the user to switch to a different chatbot.
+genai-onboarding-description = Чат-боти зеҳни сунъӣ «AI», ки мехоҳед дар навори ҷонибии «{ -brand-short-name }» истифода баред, интихоб намоед. Мо барои ҳар як чат-боти зеҳни сунъӣ тафсилотро нишон медиҳем вақте ки шумо онро интихоб мекунед. Дар вақти дилхоҳ онҳоро иваз кунед. <a data-l10n-name="learn-more">Маълумоти бештар</a>
 genai-onboarding-primary = Идома додан
 genai-onboarding-secondary = Пӯшидан
 genai-onboarding-claude-tooltip =
@@ -111,6 +135,7 @@ genai-onboarding-lechat-tooltip =
     .title = «Le Chat Mistral»
 genai-onboarding-lechat-learn = Маълумоти бештар дар бораи «Le Chat»
 genai-onboarding-select-header = Барои дидани пешниҳодҳо матнро интихоб намоед
+genai-onboarding-select-description = Вақте ки шумо матнро интихоб мекунед, мо пехниҳодҳоеро тавсия медиҳем, ки шумо метавонед ба чат-боти зеҳни сунъӣ ирсол кунед. Шумо, инчунин, метавонед дар пешниҳодҳо дархостҳои худро нависед.
 genai-onboarding-select-primary = Оғоз кардани чат
 
 ## Chatbot onboarding choices
@@ -130,6 +155,6 @@ genai-onboarding-gemini-analyze = Тасвирҳо (ройгон) ва ҳуҷҷ�
 genai-onboarding-gemini-price = Имконоти ройгон ва пулакӣ; ҳисоби шахсӣ талаб карда мешавад
 genai-onboarding-huggingchat-generate = Эҷод кардани матн ва рамз
 genai-onboarding-huggingchat-switch = Гузариш байни маҷмуи гуногуни моделҳои кушод
-genai-onboarding-huggingchat-price = Ройгон; ҳисоби шахсӣ барои баъзе вазифаҳо талаб карда мешавад
+genai-onboarding-huggingchat-price-2 = Ройгон; ҳангоми истифода пас аз якчанд дархост ҳисоби шахсӣ лозим мешавад
 genai-onboarding-lechat-generate = Эҷод кардани матн ва рамз
 genai-onboarding-lechat-price = Ройгон; ҳисоби шахсӣ талаб карда мешавад

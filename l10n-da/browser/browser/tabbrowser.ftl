@@ -80,6 +80,7 @@ tabbrowser-unblock-tab-audio-tooltip =
 #   $tabCount (Number): The number of tabs that will be closed.
 tabbrowser-confirm-close-tabs-title = Luk { $tabCount } faneblade?
 tabbrowser-confirm-close-tabs-button = Luk faneblade
+tabbrowser-ask-close-tabs-checkbox = Spørg, når jeg lukker flere faneblade
 tabbrowser-confirm-close-tabs-checkbox = Bekræft, når jeg lukker flere faneblade
 
 ## Confirmation dialog when quitting using the menu and multiple windows are open.
@@ -102,7 +103,21 @@ tabbrowser-confirm-close-tabs-with-key-title = Luk vindue og afslut { -brand-sho
 tabbrowser-confirm-close-tabs-with-key-button = Afslut { -brand-short-name }
 # Variables:
 #   $quitKey (String): the text of the keyboard shortcut for quitting.
+tabbrowser-ask-close-tabs-with-key-checkbox = Spørg. inden jeg afslutter med { $quitKey }
+# Variables:
+#   $quitKey (String): the text of the keyboard shortcut for quitting.
 tabbrowser-confirm-close-tabs-with-key-checkbox = Bekræft, inden jeg afslutter med { $quitKey }
+
+## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
+## and browser.warnOnQuitShortcut is true.
+
+tabbrowser-confirm-close-warn-shortcut-title = Afslut { -brand-short-name } eller luk det aktuelle faneblad?
+tabbrowser-confirm-close-windows-warn-shortcut-button =
+    { PLATFORM() ->
+        [windows] Afslut { -brand-short-name }
+       *[other] Afslut { -brand-short-name }
+    }
+tabbrowser-confirm-close-tab-only-button = Luk det aktuelle faneblad
 
 ## Confirmation dialog when opening multiple tabs simultaneously
 
@@ -185,6 +200,50 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = Annuller
     .accesskey = A
-tab-group-editor-create =
-    .label = Opret
-    .accesskey = O
+tab-context-unnamed-group =
+    .label = Unavngiven gruppe
+
+## Variables:
+##  $tabCount (Number): the number of tabs that are affected by the action.
+
+tab-context-move-tab-to-new-group =
+    .label =
+        { $tabCount ->
+            [1] Føj faneblad til en ny gruppe
+            [one] Føj faneblad til en ny gruppe
+           *[other] Føj faneblade til en ny gruppe
+        }
+    .accesskey = g
+tab-context-move-tab-to-group =
+    .label =
+        { $tabCount ->
+            [1] Føj faneblad til gruppe
+            [one] Føj faneblad til gruppe
+           *[other] Føj faneblade til gruppe
+        }
+    .accesskey = g
+tab-group-editor-action-new-tab =
+    .label = Nyt faneblad i gruppe
+tab-group-editor-action-new-window =
+    .label = Flyt gruppe til et nyt vindue
+tab-group-editor-action-save =
+    .label = Gem og luk gruppen
+tab-group-editor-action-ungroup =
+    .label = Ophæv gruppering af faneblade
+tab-group-editor-action-delete =
+    .label = Slet gruppe
+tab-group-editor-done =
+    .label = Færdig
+    .accessKey = F
+tab-context-reopen-tab-group =
+    .label = Åbn fanebladsgruppe igen
+# Variables:
+#  $groupCount (Number): the number of tab groups that are affected by the action.
+tab-context-ungroup-tab =
+    .label =
+        { $groupCount ->
+            [1] Fjern fra gruppe
+            [one] Fjern fra gruppe
+           *[other] Fjern fra grupper
+        }
+    .accesskey = F

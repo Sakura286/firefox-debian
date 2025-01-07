@@ -117,6 +117,12 @@ newtab-menu-delete-pocket = Aus { -pocket-brand-name } löschen
 newtab-menu-archive-pocket = In { -pocket-brand-name } archivieren
 newtab-menu-show-privacy-info = Unsere Sponsoren & Ihre Privatsphäre
 newtab-menu-about-fakespot = Über { -fakespot-brand-name }
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = Blockieren
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Thema nicht mehr folgen
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -385,6 +391,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ Gesponsert
 newtab-weather-menu-change-location = Standort ändern
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = Standort suchen
+    .aria-label = Standort suchen
 newtab-weather-change-location-search-input = Standort suchen
 newtab-weather-menu-weather-display = Wetteranzeige
 # Display options are:
@@ -443,3 +452,18 @@ newtab-topic-selection-button-maybe-later = Vielleicht später
 newtab-topic-selection-privacy-link = Erfahren Sie, wie wir Daten schützen und verwalten
 newtab-topic-selection-button-update-interests = Aktualisieren Sie Ihre Interessen
 newtab-topic-selection-button-pick-interests = Wählen Sie Ihre Interessen aus
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = Folgen
+newtab-section-following-button = Folgen
+newtab-section-unfollow-button = Nicht mehr folgen
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = Soll dieser Abschnitt wirklich blockiert werden?
+newtab-section-confirm-block-section-p2 = Ein blockierter Abschnitt erscheint nicht mehr in Ihrem Feed.
+newtab-section-block-section-button = Diesen Abschnitt blockieren
+newtab-section-cancel-button = Nicht jetzt

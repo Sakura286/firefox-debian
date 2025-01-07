@@ -6,6 +6,9 @@ profile-window-title = { -brand-short-name } - Zgjidhni Profil Përdoruesi
 profile-window-heading = Zgjidhni një profil { -brand-short-name }
 profile-window-body = Mbani punën tuaj dhe shfletimin personal, përfshi gjëra të tilla si fjalëkalime dhe faqerojtës, tërësish të ndarë nga njëri-tjetri. Ose krijoni profile për këdo që përdor këtë pajisje.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
+profile-window-checkbox-label-2 =
+    .label = Zgjidhni një profil të përdoret kur hapet { -brand-short-name }-i
+# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label =
     .label = Shfaqe këtë kur hapet { -brand-short-name }-i
 profile-window-create-profile = Krijoni profil
@@ -44,8 +47,9 @@ new-profile-page-input-placeholder =
     .placeholder = Zgjidhni një emër, fjala vjen, “Pune”, ose “Personal”
 new-profile-page-done-button =
     .label = Mbaroi përpunimi
+profile-window-title-2 = { -brand-short-name } - Zgjidhni një profil
 
-## Delete profile page that allows users to review what they will lose if they choose to delete their profile.
+## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
 # Variables
 #   $profilename (String) - The name of the profile.
@@ -62,6 +66,9 @@ delete-profile-bookmarks = Faqerojtës
 delete-profile-history = Historik (faqe të vizituara, “cookies”, të dhëna sajtesh)
 delete-profile-autofill = Të dhëna vetëplotësimesh (adresa, metoda pagesash)
 delete-profile-logins = Fjalëkalime
+
+##
+
 # Button label
 delete-profile-cancel = Anuloje
 # Button label
@@ -69,10 +76,14 @@ delete-profile-confirm = Fshije
 
 ## These strings are color themes available to select from the profile selection screen. Theme names should be localized.
 
+# This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-marigold-theme = Kumak
 # This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-lavender-theme = Livandë
 # This light theme features very pale green tones. Its name evokes the color of pale green lichen from the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-lichen-theme = Liken
+# This light theme features various shades of pink ranging from pale to bold. Its name evokes the color of a pink magnolia flower. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-magnolia-theme = E trëndafiltë
 # Ocean is a dark theme that features very dark blues and black. Its name evokes the color of the deep ocean water. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-ocean-theme = Oqean
 # This dark theme features warm oranges, dark mahogany browns, and earthy red/brown colors. The name evokes the earthy colors of terracotta tile. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.

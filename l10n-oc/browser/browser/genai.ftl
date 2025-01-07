@@ -18,11 +18,25 @@
 
 ## Chatbot header
 
+genai-header-options-button =
+    .title = Dobrir lo menú
 genai-header-close-button =
     .title = Tampar
 
 ## Chatbot onboarding
 
+genai-onboarding-primary = Contunhar
+genai-onboarding-secondary = Tampar
+genai-onboarding-claude-tooltip =
+    .title = Anthropic Claude
+genai-onboarding-chatgpt-tooltip =
+    .title = ChatGPT
+genai-onboarding-copilot-tooltip =
+    .title = Copilot
+genai-onboarding-gemini-tooltip =
+    .title = Google Gemini
+genai-onboarding-huggingchat-tooltip =
+    .title = HuggingChat
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.

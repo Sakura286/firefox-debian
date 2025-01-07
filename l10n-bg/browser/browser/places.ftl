@@ -108,6 +108,9 @@ managed-bookmarks-subfolder =
 # This label is used for the "Other Bookmarks" folder that appears in the bookmarks toolbar.
 other-bookmarks-folder =
     .label = Други отметки
+places-show-in-folder =
+    .label = Показване в папката
+    .accesskey = п
 # Variables:
 # $count (number) - The number of elements being selected for removal.
 places-delete-bookmark =
@@ -118,6 +121,18 @@ places-delete-bookmark =
            *[other] Изтриване на отметки
         }
     .accesskey = И
+# Variables:
+#   $count (number) - The number of bookmarks being added.
+places-create-bookmark =
+    .label =
+        { $count ->
+            [one] Отмятане на страница…
+           *[other] Отмятане на страници…
+        }
+    .accesskey = м
+places-untag-bookmark =
+    .label = Премахване на етикета
+    .accesskey = е
 places-manage-bookmarks =
     .label = Управление на отметки
     .accesskey = У

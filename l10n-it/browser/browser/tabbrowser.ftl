@@ -80,6 +80,7 @@ tabbrowser-unblock-tab-audio-tooltip =
 #   $tabCount (Number): The number of tabs that will be closed.
 tabbrowser-confirm-close-tabs-title = Chiudere { $tabCount } schede?
 tabbrowser-confirm-close-tabs-button = Chiudi schede
+tabbrowser-ask-close-tabs-checkbox = Chiedi prima di chiudere più schede
 tabbrowser-confirm-close-tabs-checkbox = Avvisa quando si tenta di chiudere più schede
 
 ## Confirmation dialog when quitting using the menu and multiple windows are open.
@@ -102,7 +103,21 @@ tabbrowser-confirm-close-tabs-with-key-title = Chiudere la finestra e uscire da 
 tabbrowser-confirm-close-tabs-with-key-button = Chiudi { -brand-short-name }
 # Variables:
 #   $quitKey (String): the text of the keyboard shortcut for quitting.
+tabbrowser-ask-close-tabs-with-key-checkbox = Chiedi prima di uscire con { $quitKey }
+# Variables:
+#   $quitKey (String): the text of the keyboard shortcut for quitting.
 tabbrowser-confirm-close-tabs-with-key-checkbox = Chiedi conferma prima di uscire con { $quitKey }
+
+## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
+## and browser.warnOnQuitShortcut is true.
+
+tabbrowser-confirm-close-warn-shortcut-title = Uscire da { -brand-short-name } o chiudere la scheda corrente?
+tabbrowser-confirm-close-windows-warn-shortcut-button =
+    { PLATFORM() ->
+        [windows] Esci da { -brand-short-name }
+       *[other] Chiudi { -brand-short-name }
+    }
+tabbrowser-confirm-close-tab-only-button = Chiudi la scheda corrente
 
 ## Confirmation dialog when opening multiple tabs simultaneously
 
@@ -183,3 +198,49 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = Annulla
     .accesskey = A
+tab-group-menu-header = Gruppi di schede
+tab-context-unnamed-group =
+    .label = Gruppo senza nome
+tab-group-name-default = Gruppo senza nome
+
+## Variables:
+##  $tabCount (Number): the number of tabs that are affected by the action.
+
+tab-context-move-tab-to-new-group =
+    .label =
+        { $tabCount ->
+            [1] Aggiungi scheda a un nuovo gruppo
+           *[other] Aggiungi schede a un nuovo gruppo
+        }
+    .accesskey = n
+tab-context-move-tab-to-group =
+    .label =
+        { $tabCount ->
+            [1] Aggiungi scheda a un gruppo
+           *[other] Aggiungi schede a un gruppo
+        }
+    .accesskey = u
+tab-group-editor-action-new-tab =
+    .label = Nuova scheda nel gruppo
+tab-group-editor-action-new-window =
+    .label = Sposta gruppo in una nuova finestra
+tab-group-editor-action-save =
+    .label = Salva e chiudi gruppo
+tab-group-editor-action-ungroup =
+    .label = Separa schede
+tab-group-editor-action-delete =
+    .label = Elimina gruppo
+tab-group-editor-done =
+    .label = Fatto
+    .accessKey = F
+tab-context-reopen-tab-group =
+    .label = Riapri gruppo di schede
+# Variables:
+#  $groupCount (Number): the number of tab groups that are affected by the action.
+tab-context-ungroup-tab =
+    .label =
+        { $groupCount ->
+            [1] Rimuovi dal gruppo
+           *[other] Rimuovi dai gruppi
+        }
+    .accesskey = R

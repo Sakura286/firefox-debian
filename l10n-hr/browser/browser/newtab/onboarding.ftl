@@ -51,7 +51,7 @@ mr1-onboarding-sign-in-button-label = Prijavi se
 #   $previous (Str) - Previous browser name, such as Edge, Chrome
 mr1-onboarding-import-primary-button-label-attribution = Uvezi iz { $previous }
 mr1-onboarding-theme-header = Učini ga svojim
-mr1-onboarding-theme-subtitle = Personaliziraj { -brand-short-name } temom.
+mr1-onboarding-theme-subtitle = Prilagodi { -brand-short-name } s temom.
 mr1-onboarding-theme-secondary-button-label = Ne sada
 newtab-wallpaper-onboarding-title = Dodaj nešto boje
 newtab-wallpaper-onboarding-subtitle = Odaberi sliku pozadinu kako bi tvoja nova kartica dobila svjež izgled.
@@ -229,7 +229,7 @@ mr2022-onboarding-get-started-primary-button-label = Postavi u tren oka
 ## MR2022 Import Settings screen strings
 
 mr2022-onboarding-import-header = Super brzo postavljanje
-mr2022-onboarding-import-subtitle = Postavi { -brand-short-name } kako te se sviđa. Dodaj oznake, lozinke i još mnogo toga iz svog starog preglednika.
+mr2022-onboarding-import-subtitle = Postavi { -brand-short-name } kako ti se sviđa. Dodaj zabilješke, lozinke i još mnogo toga iz svog starog preglednika.
 mr2022-onboarding-import-primary-button-label-no-attribution = Uvezi iz prethodnog preglednika
 
 ## If your language uses grammatical genders, in the description for the
@@ -291,7 +291,7 @@ mr2022-upgrade-onboarding-pin-private-window-primary-button-label =
 ## MR2022 Privacy Segmentation screen strings
 
 mr2022-onboarding-privacy-segmentation-title = Uvijek poštujemo tvoju privatnost
-mr2022-onboarding-privacy-segmentation-subtitle = Od inteligentnih prijedloga do pametnijeg pretraživanja, neprestano radimo na stvaranju boljeg, osobnijeg { -brand-product-name }.
+mr2022-onboarding-privacy-segmentation-subtitle = Od inteligentnih prijedloga do pametnijeg pretraživanja, neprestano radimo na stvaranju boljeg, osobnijeg { -brand-product-name(case: "gen") }.
 mr2022-onboarding-privacy-segmentation-text-cta = Što želiš vidjeti kada ponudimo nove funkcije koje koriste tvoje podatke za poboljšanje pregledavanja?
 mr2022-onboarding-privacy-segmentation-button-primary-label = Koristi { -brand-product-name } preporuke
 mr2022-onboarding-privacy-segmentation-button-secondary-label = Prikaži detaljne informacije
@@ -355,7 +355,7 @@ onboarding-easy-setup-security-and-privacy-subtitle = Naš neprofitni preglednik
 onboarding-mobile-download-security-and-privacy-title = Ostanite zaštićeni kada prenosite podatke između uređaja
 onboarding-mobile-download-security-and-privacy-subtitle = Kada ste sinkronizirani, { -brand-short-name } šifrira vaše lozinke, zabilješke i još mnogo toga. Osim toga, možete preuzeti kartice sa svojih drugih uređaja.
 # Gratitude screen
-onboarding-gratitude-security-and-privacy-title = { -brand-short-name } vam čuva leđa
+onboarding-gratitude-security-and-privacy-title = { -brand-short-name } te štiti
 onboarding-gratitude-security-and-privacy-subtitle = Hvala što koristiš { -brand-short-name } kojeg podupire Mozilla zaklada. Uz tvoju podršku, radimo na tome da učinimo Internet sigurnijim i dostupnijim za sve.
 # Sign up or Sign in screen
 onboarding-sign-up-title = Sinkroniziraj svoje podatke na svim uređajima
@@ -365,9 +365,9 @@ onboarding-sign-up-secondary-button = Počni pregledavati
 
 ## New user time and familiarity survey strings
 
-onboarding-new-user-time-based-survey-title = Koliko dugo koristite { -brand-short-name }?
-onboarding-new-user-familiarity-based-survey-title = Koliko ste upoznati s { -brand-short-name }?
-onboarding-new-user-survey-subtitle = Vaše povratne informacije pomažu nam da { -brand-short-name } postane još bolji.
+onboarding-new-user-time-based-survey-title = Kako dugo koristiš { -brand-short-name }?
+onboarding-new-user-familiarity-based-survey-title = Kako dobro poznaš { -brand-short-name }?
+onboarding-new-user-survey-subtitle = Tvoje povratne informacije pomažu poboljšati { -brand-short-name }.
 # When translating "next" it means the next screen in onboarding.
 onboarding-new-user-survey-next-button-label = Dalje
 onboarding-new-user-survey-legal-link-label = Odabirom „{ onboarding-new-user-survey-next-button-label }” prihvaćaš { -brand-product-name }<a data-l10n-name="privacy_notice">napomene o privatnosti</a>
@@ -394,6 +394,12 @@ onboarding-new-vertical-tabs-label = Kartice na strani
 onboarding-new-horizontal-tabs-label = Kartice gore
 # Setup screen for vertical tabs for existing users
 onboarding-existing-tabs-title = Sada postoje okomito poredane kartice
+# Tooltip displayed on hover for vertical tabs image
+onboarding-vertical-tabs-tooltip =
+    .title = Prozor preglednika koji prikazuje kartice uzduž ruba ekrana kao dio bočne trake { -brand-shorter-name(case: "gen") }.
+# Description for vertical tabs image
+onboarding-vertical-tabs-description =
+    .aria-description = Prozor preglednika koji prikazuje kartice uzduž ruba ekrana kao dio bočne trake { -brand-shorter-name(case: "gen") }.
 # Tooltip displayed on hover for horizontal tabs image
 onboarding-horizontal-tabs-tooltip =
     .title = Prozor preglednika koji prikazuje kartice u gornjem rubu.
@@ -404,7 +410,7 @@ onboarding-genai-sidebar-secondary-button = Počni pregledavati
 
 ## New user onboarding checklist
 
-onboarding-checklist-title = Dovršite postavljanje { -brand-short-name(case: "gen") }
+onboarding-checklist-title = Završi postavljanje { -brand-short-name(case: "gen") }
 onboarding-checklist-subtitle = Dovrši ove korake za što bolje pregledavanje.
 onboarding-checklist-set-default = Postavi { -brand-short-name } kao standardni preglednik
 onboarding-checklist-pin = Prikvači { -brand-short-name } na programsku traku

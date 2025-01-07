@@ -1,6 +1,5 @@
 fixes/Bug-1855960-MIPS64-Make-some-assembler-routines-retu.patch
 fixes/Bug-1855960-MIPS64-Implement-SummarizeTrapInstructio.patch
-fixes/Bug-1935621-Fix-virtual-environment-sysconfig-path-c.patch
 debian-hacks/Avoid-wrong-sessionstore-data-to-keep-windows-out-of.patch
 debian-hacks/Add-another-preferences-directory-for-applications-p.patch
 debian-hacks/Add-a-2-minutes-timeout-on-xpcshell-tests.patch

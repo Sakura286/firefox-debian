@@ -1,3 +1,14 @@
+firefox (134.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2025-01, also known as:
+    CVE-2025-0237, CVE-2025-0238, CVE-2025-0239, CVE-2025-0240,
+    CVE-2025-0241, CVE-2025-0242, CVE-2025-0243, CVE-2025-0247.
+
+  * debian/control*: Bump nss build dependency.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 08 Jan 2025 07:32:53 +0900
+
 firefox (133.0.3-1) unstable; urgency=medium
 
   * New upstream release.

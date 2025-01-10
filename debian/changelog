@@ -1,9 +1,9 @@
-firefox-esr (128.6.0esr-1~deb11u3) UNRELEASED; urgency=medium
+firefox-esr (128.6.0esr-1~deb11u3) bullseye-security; urgency=medium
 
   * Fix rule to select the appropriate compiler, which broke for older
     suites in 128.5.1esr-1.
 
- -- Emilio Pozuelo Monfort <pochu@debian.org>  Fri, 10 Jan 2025 19:37:28 +0100
+ -- Emilio Pozuelo Monfort <pochu@debian.org>  Fri, 10 Jan 2025 19:38:46 +0100
 
 firefox-esr (128.6.0esr-1~deb11u2) bullseye-security; urgency=medium
 

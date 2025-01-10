@@ -118,7 +118,7 @@ ifneq (,$(filter mips%,$(DEB_HOST_ARCH)))
 endif
 
 ifeq (default,$(origin CC))
-ifneq (,$(filter-out $(DIST),bullseye bookworm))
+ifeq (,$(filter $(DIST),bullseye bookworm))
 CC := clang
 else
 ifeq ($(DIST),bookworm)
@@ -129,7 +129,7 @@ endif
 endif
 endif
 ifeq (default,$(origin CXX))
-ifneq (,$(filter-out $(DIST),bullseye bookworm))
+ifeq (,$(filter $(DIST),bullseye bookworm))
 CXX := clang++
 else
 ifeq ($(DIST),bookworm)

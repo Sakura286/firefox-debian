@@ -1,3 +1,10 @@
+firefox-esr (128.6.0esr-1~deb11u2) UNRELEASED; urgency=medium
+
+  * Disable dwz, it causes build failures on various architectures in some
+    updates, requiring two uploads to -security.
+
+ -- Emilio Pozuelo Monfort <pochu@debian.org>  Fri, 10 Jan 2025 13:36:53 +0100
+
 firefox-esr (128.6.0esr-1~deb11u1) bullseye-security; urgency=medium
 
   * Backport to bullseye.

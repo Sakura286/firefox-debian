@@ -1,3 +1,14 @@
+firefox (134.0.1-1) unstable; urgency=medium
+
+  * New upstream release.
+
+  * debian/rules:
+    - Properly enable clang only on trixie. Thanks David Turner.
+    - Revert work around for some binutils change. Upstream has had a fix for
+      it for a while now.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 15 Jan 2025 06:13:16 +0900
+
 firefox (134.0-1) unstable; urgency=medium
 
   * New upstream release.

@@ -1,3 +1,11 @@
+firefox-esr (128.6.0esr-4) unstable; urgency=medium
+
+  * third_party/wasm2c/src/prebuilt/wasm2c_simd_source_declarations.cc,
+    third_party/wasm2c/src/prebuilt/wasm2c_source_declarations.cc: Apply
+    wasm2c upstream fix for clang targetting mips.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 22 Jan 2025 13:04:22 +0900
+
 firefox-esr (128.6.0esr-3) unstable; urgency=medium
 
   * gfx/ycbcr/yuv_convert_arm.cpp: Move the .fpu neon directive around.

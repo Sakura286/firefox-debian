@@ -1,3 +1,16 @@
+firefox (134.0.2-2) unstable; urgency=medium
+
+  * gfx/cairo/libpixman/src/moz.build: Don't use clang clang's integrated
+    assembler to compile pixman ARM neon code.
+  * gfx/ycbcr/yuv_convert_arm.cpp: Move the .fpu neon directive around.
+  * third_party/wasm2c/src/prebuilt/wasm2c_simd_source_declarations.cc,
+    third_party/wasm2c/src/prebuilt/wasm2c_source_declarations.cc: Apply
+    wasm2c upstream fix for clang targetting mips.
+  * media/libyuv/libyuv/libyuv.gyp: Apply the neon flags to libyuv_neon,
+    not libyuv.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 22 Jan 2025 13:44:47 +0900
+
 firefox (134.0.2-1) unstable; urgency=medium
 
   * New upstream release.

@@ -1,3 +1,7 @@
+fixes/Bug-1942738-Don-t-use-clang-s-integrated-assembler-t.patch
+fixes/Bug-1942738-Move-the-.fpu-neon-directive-around.patch
+fixes/Apply-wasm2c-upstream-fix-for-clang-targetting-mips.patch
+fixes/Bug-1910289-Apply-the-neon-flags-to-libyuv_neon-not-.patch
 debian-hacks/Avoid-wrong-sessionstore-data-to-keep-windows-out-of.patch
 debian-hacks/Add-another-preferences-directory-for-applications-p.patch
 debian-hacks/Add-a-2-minutes-timeout-on-xpcshell-tests.patch

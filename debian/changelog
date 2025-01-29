@@ -1,3 +1,10 @@
+firefox (134.0.2-3) unstable; urgency=medium
+
+  * mozglue/misc/StackWalk.cpp: Work around glibc issue leading to crash in
+    _Unwind_Backtrace on aarch64 linux with PAC. bz#1944461. Closes: #1094429.
+
+ -- Mike Hommey <glandium@debian.org>  Thu, 30 Jan 2025 05:53:20 +0900
+
 firefox (134.0.2-2) unstable; urgency=medium
 
   * gfx/cairo/libpixman/src/moz.build: Don't use clang clang's integrated

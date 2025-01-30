@@ -294,6 +294,14 @@ find-more-themes = Pronađi više tema
 # used for screen readers.
 addon-options-button =
     .aria-label = Više mogućnosti
+# Explanatory introduction to the list of recommended add-ons. The action word
+# ("recommends") in the final sentence is a link to external documentation.
+discopane-intro2 =
+    Proširenja i teme omogućuju da prilagodiš { -brand-product-name }. Mogu poboljšati privatnost,
+    povećati produktivnost, poboljšati medije, promijeniti način { -brand-product-name } izgleda i
+    još više. Ove male softverske programe često razvija treća strana. Ovo je
+    odabir koji { -brand-product-name } <a data-l10n-name="learn-more-trigger">preporučuje</a>
+    za iznimnu sigurnost, performansu i funkcionalnost.
 
 ## Add-on actions
 
@@ -427,6 +435,7 @@ available-updates-heading = Dostupne dopune
 recent-updates-heading = Nedavna aktualiziranja
 release-notes-loading = Učitavanje…
 release-notes-error = Došlo je do greške pri učitavanju napomena o izdanju.
+addon-permissions-empty2 = Ovaj proširenje ne zahtjeva dozvole.
 addon-permissions-empty = Ovaj dodatak ne zahtjeva nikakve dozvole.
 addon-permissions-required = Dozvole potrebne za osnovnu funkcionalnost:
 addon-permissions-optional = Opcionalne dozvole za dodatnu funkcionalnost:
@@ -476,11 +485,23 @@ details-notification-unsigned-and-disabled-link = Više informacija
 details-notification-unsigned = { $name } nije mogao biti verificiran za upotrebu u { -brand-short-name }. Nastavi s oprezom.
 details-notification-unsigned2 =
     .message = { $name } nije mogao biti verificiran za upotrebu u { -brand-short-name }. Nastavi s oprezom.
+details-notification-hard-blocked-extension =
+    .message = Ovo proširenje je blokirano jer krši Mozillina pravila te je deaktivirano.
+details-notification-hard-blocked-other =
+    .message = Ovaj dodatak je blokiran jer krši Mozillina pravila te je deaktiviran.
 details-notification-unsigned-link = Više informacija
 details-notification-blocked = Dodatak { $name } je blokiran zbog problema sa sigurnosti ili stabilnosti.
 details-notification-blocked2 =
     .message = Dodatak { $name } je blokiran zbog problema sa sigurnosti ili stabilnosti.
 details-notification-blocked-link2 = Pogledaj detalje
+details-notification-soft-blocked-extension-disabled =
+    .message = Ovo proširenje je ograničeno jer krši Mozillina pravila te je deaktivirano. Možeš ga aktivirati, ali to može biti riskantno.
+details-notification-soft-blocked-extension-enabled =
+    .message = Ovo proširenje krši Mozillina pravila. Korištenje može biti riskantno.
+details-notification-soft-blocked-other-disabled =
+    .message = Ovaj dodatak je ograničen jer krši Mozillina pravila te je deaktiviran. Možeš ga aktivirati, ali to može biti riskantno.
+details-notification-soft-blocked-other-enabled =
+    .message = Ovaj dodatak krši Mozillina pravila. Korištenje može biti riskantno.
 details-notification-softblocked-link2 = Pogledaj detalje
 details-notification-blocked-link = Više informacija
 details-notification-softblocked = Dodatak { $name } je poznat po problemima sa sigurnosti ili stabilnosti.

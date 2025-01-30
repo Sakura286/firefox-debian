@@ -256,6 +256,9 @@ newtab-pocket-thumbs-up-tooltip =
 # Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
 newtab-pocket-thumbs-down-tooltip =
     .title = Pas pour moi
+# Used to show the user a message upon clicking the thumbs up or down buttons
+newtab-toast-thumbs-up-or-down2 =
+    .message = Merci. Votre retour nous aide à améliorer votre flux.
 newtab-toast-thumbs-up-or-down = Merci. Votre retour nous aide à améliorer votre flux.
 newtab-toast-dismiss-button =
     .title = Ignorer
@@ -457,9 +460,25 @@ newtab-section-follow-button = Suivre
 newtab-section-following-button = Suivi
 newtab-section-unfollow-button = Ne plus suivre
 
+## Button to block/unblock listed topics
+## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
+## e.g. Blocked the politics section of stories.
+
+newtab-section-block-button = Bloquer
+newtab-section-blocked-button = Bloqué
+newtab-section-unblock-button = Débloquer
+
 ## Confirmation modal for blocking a section
 
 newtab-section-confirm-block-section-p1 = Voulez-vous vraiment bloquer cette section ?
 newtab-section-confirm-block-section-p2 = Les sections bloquées n’apparaîtront plus dans votre flux.
 newtab-section-block-section-button = Bloquer cette section
 newtab-section-cancel-button = Plus tard
+
+## Panel in the Customize menu section to manage followed and blocked topics
+
+newtab-section-mangage-topics-title = Sujets
+newtab-section-mangage-topics-button =
+    .label = Sujets suivis et bloqués
+newtab-section-mangage-topics-followed-topics-subtitle = Sujets suivis
+newtab-section-mangage-topics-blocked-topics-subtitle = Sujets bloqués

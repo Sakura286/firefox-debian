@@ -117,6 +117,12 @@ newtab-menu-delete-pocket = Izbriši iz { -pocket-brand-name(case: "gen") }
 newtab-menu-archive-pocket = Arhiviraj u { -pocket-brand-name }
 newtab-menu-show-privacy-info = Naši sponzori i tvoja privatnost
 newtab-menu-about-fakespot = O proširenju { -fakespot-brand-name }
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = Blokiraj
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Prestani pratiti temu
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -254,6 +260,9 @@ newtab-pocket-thumbs-up-tooltip =
 # Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
 newtab-pocket-thumbs-down-tooltip =
     .title = Nije za mene
+# Used to show the user a message upon clicking the thumbs up or down buttons
+newtab-toast-thumbs-up-or-down2 =
+    .message = Hvala. Vaše povratne informacije pomoći će nam da poboljšamo predlaganje tema.
 newtab-toast-thumbs-up-or-down = Hvala. Vaše povratne informacije pomoći će nam da poboljšamo predlaganje tema.
 newtab-toast-dismiss-button =
     .title = Odbaci
@@ -447,3 +456,36 @@ newtab-topic-selection-button-maybe-later = Možda kasnije
 newtab-topic-selection-privacy-link = Saznaj kako štitimo i upravljamo podacima
 newtab-topic-selection-button-update-interests = Aktualiziraj tvoje interese
 newtab-topic-selection-button-pick-interests = Odaberi tvoje interese
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = Prati
+newtab-section-following-button = Praćenje
+newtab-section-unfollow-button = Prestani pratiti
+
+## Button to block/unblock listed topics
+## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
+## e.g. Blocked the politics section of stories.
+
+newtab-section-block-button = Blokiraj
+newtab-section-blocked-button = Blokirano
+newtab-section-unblock-button = Odblokiraj
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = Stvarno želiš blokirati ovaj odjeljak?
+newtab-section-confirm-block-section-p2 = Blokirani odjeljak se više neće pojavljivati u tvom feedu.
+newtab-section-block-section-button = Blokiraj ovaj odjeljak
+newtab-section-cancel-button = Ne sada
+
+## Panel in the Customize menu section to manage followed and blocked topics
+
+newtab-section-mangage-topics-title = Teme
+newtab-section-mangage-topics-button =
+    .label = Praćene i blokirane teme
+newtab-section-mangage-topics-followed-topics-subtitle = Praćene teme
+newtab-section-mangage-topics-followed-topics-empty-state = Još nisi pratio/la nijednu temu.
+newtab-section-mangage-topics-blocked-topics-subtitle = Blokirane teme
+newtab-section-mangage-topics-blocked-topics-empty-state = Još nisi blokirao/la nijednu temu.

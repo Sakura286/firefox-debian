@@ -72,6 +72,16 @@ tabbrowser-unblock-tab-audio-tooltip =
            *[other] Avvia riproduzione in { $tabCount } schede
         }
 
+## Tooltips for tab audio control
+
+tabbrowser-unmute-tab-audio-aria-label =
+    .aria-label = Attiva audio nella scheda
+tabbrowser-mute-tab-audio-aria-label =
+    .aria-label = Disattiva audio nella scheda
+# Used to unblock a tab with audio from autoplaying
+tabbrowser-unblock-tab-audio-aria-label =
+    .aria-label = Riproduci audio nella scheda
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -180,6 +190,9 @@ tabbrowser-ctrl-tab-list-all-tabs =
     .label = Elenca tutte le { $tabCount } schede
 
 ## Tab manager menu buttons
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
 
 tabbrowser-manager-mute-tab =
     .tooltiptext = Disattiva audio nella scheda
@@ -187,6 +200,18 @@ tabbrowser-manager-unmute-tab =
     .tooltiptext = Attiva audio nella scheda
 tabbrowser-manager-close-tab =
     .tooltiptext = Chiudi scheda
+# This is for tab groups that have been "saved and closed" (see tab-group-editor-action-save). It does
+# not include "deleted" tab groups (see tab-group-editor-action-delete).
+tabbrowser-manager-closed-tab-group =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — Chiuso
+tabbrowser-manager-current-window-tab-group =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — Finestra corrente
+# "Show more" is for showing all open groups from other windows, as well as saved groups. Initially,
+# we only show up to six of these groups.
+tabbrowser-manager-tab-groups-show-more =
+    .label = Mostra altri
 
 ## Tab Groups
 
@@ -198,6 +223,26 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = Annulla
     .accesskey = A
+tab-group-editor-color-selector =
+    .aria-label = Colore del gruppo di schede
+tab-group-editor-color-selector2-blue = Blu
+    .title = Blu
+tab-group-editor-color-selector2-purple = Viola
+    .title = Viola
+tab-group-editor-color-selector2-cyan = Ciano
+    .title = Ciano
+tab-group-editor-color-selector2-orange = Arancio
+    .title = Arancio
+tab-group-editor-color-selector2-yellow = Giallo
+    .title = Giallo
+tab-group-editor-color-selector2-pink = Rosa
+    .title = Rosa
+tab-group-editor-color-selector2-green = Verde
+    .title = Verde
+tab-group-editor-color-selector2-gray = Grigio
+    .title = Grigio
+tab-group-editor-color-selector2-red = Rosso
+    .title = Rosso
 tab-group-menu-header = Gruppi di schede
 tab-context-unnamed-group =
     .label = Gruppo senza nome
@@ -244,3 +289,28 @@ tab-context-ungroup-tab =
            *[other] Rimuovi dai gruppi
         }
     .accesskey = R
+
+## Open/saved tab group context menu
+
+# For a tab group open in any window, clicking this will create a new
+# window and move this tab group to that new window.
+tab-group-context-move-to-new-window =
+    .label = Sposta gruppo in una nuova finestra
+# For a tab group open in a different window from the one that the
+# user is using to access the tab group menu, move that tab group into the
+# user's current window.
+tab-group-context-move-to-this-window =
+    .label = Sposta gruppo in questa finestra
+# For a tab group that is open in any window, close the tab group and
+# do not save it. For a tab group that is closed but saved by the user, clicking
+# this will forget the saved tab group.
+tab-group-context-delete =
+    .label = Elimina gruppo
+# For a saved tab group that is not open in any window, open the tab group
+# in the user's current window.
+tab-group-context-open-saved-group-in-this-window =
+    .label = Apri gruppo in questa finestra
+# For a saved tab group that is not open in any window, create a new window and
+# open the tab group in that window.
+tab-group-context-open-saved-group-in-new-window =
+    .label = Apri gruppo in nuova finestra

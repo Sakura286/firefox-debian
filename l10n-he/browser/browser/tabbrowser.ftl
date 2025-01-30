@@ -72,6 +72,16 @@ tabbrowser-unblock-tab-audio-tooltip =
            *[other] ניגון { $tabCount } לשוניות
         }
 
+## Tooltips for tab audio control
+
+tabbrowser-unmute-tab-audio-aria-label =
+    .aria-label = ביטול השתקת לשונית
+tabbrowser-mute-tab-audio-aria-label =
+    .aria-label = השתקת לשונית
+# Used to unblock a tab with audio from autoplaying
+tabbrowser-unblock-tab-audio-aria-label =
+    .aria-label = ניגון לשונית
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -198,6 +208,17 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = ביטול
     .accesskey = ב
+tab-group-editor-color-selector =
+    .aria-label = צבע קבוצת לשוניות
+tab-group-editor-color-selector-blue = כחול
+tab-group-editor-color-selector-purple = סגול
+tab-group-editor-color-selector-cyan = ציאן
+tab-group-editor-color-selector-orange = כתום
+tab-group-editor-color-selector-yellow = צהוב
+tab-group-editor-color-selector-pink = ורוד
+tab-group-editor-color-selector-green = ירוק
+tab-group-editor-color-selector-gray = אפור
+tab-group-editor-color-selector-red = אדום
 tab-group-menu-header = קבוצות לשוניות
 tab-context-unnamed-group =
     .label = קבוצה ללא שם
@@ -244,3 +265,28 @@ tab-context-ungroup-tab =
            *[other] הסרה מהקבוצות
         }
     .accesskey = ה
+
+## Open/saved tab group context menu
+
+# For a tab group open in any window, clicking this will create a new
+# window and move this tab group to that new window.
+tab-group-context-move-to-new-window =
+    .label = העברת הקבוצה לחלון חדש
+# For a tab group open in a different window from the one that the
+# user is using to access the tab group menu, move that tab group into the
+# user's current window.
+tab-group-context-move-to-this-window =
+    .label = העברת הקבוצה לחלון זה
+# For a tab group that is open in any window, close the tab group and
+# do not save it. For a tab group that is closed but saved by the user, clicking
+# this will forget the saved tab group.
+tab-group-context-delete =
+    .label = מחיקת קבוצה
+# For a saved tab group that is not open in any window, open the tab group
+# in the user's current window.
+tab-group-context-open-saved-group-in-this-window =
+    .label = פתיחת קבוצה בחלון זה
+# For a saved tab group that is not open in any window, create a new window and
+# open the tab group in that window.
+tab-group-context-open-saved-group-in-new-window =
+    .label = פתיחת קבוצה בחלון חדש

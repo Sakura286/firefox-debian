@@ -72,6 +72,16 @@ tabbrowser-unblock-tab-audio-tooltip =
            *[other] Пахш кардани садо дар { $tabCount } варақа
         }
 
+## Tooltips for tab audio control
+
+tabbrowser-unmute-tab-audio-aria-label =
+    .aria-label = Фаъол кардани садо дар варақа
+tabbrowser-mute-tab-audio-aria-label =
+    .aria-label = Хомӯш кардани садо дар варақа
+# Used to unblock a tab with audio from autoplaying
+tabbrowser-unblock-tab-audio-aria-label =
+    .aria-label = Пахш кардани варақа
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -142,6 +152,9 @@ tabbrowser-confirm-caretbrowsing-checkbox = Ин равзанаи гуфтугӯ
 tabbrowser-confirm-close-duplicate-tabs-title = Диққат
 tabbrowser-confirm-close-duplicate-tabs-text = Мо варақаи фаъоли охиринро кушода нигоҳ медорем
 tabbrowser-confirm-close-all-duplicate-tabs-title = Варақаҳои такрориро мепӯшед?
+tabbrowser-confirm-close-all-duplicate-tabs-text =
+    Мо дар ин равзана варақаҳои такрориро мепӯшем.
+    Варақаи фаъоли охирин кушода меистад.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Пӯшидани варақаҳо
 
 ##
@@ -197,6 +210,17 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = Бекор кардан
     .accesskey = Б
+tab-group-editor-color-selector =
+    .aria-label = Ранги гурӯҳи варақа
+tab-group-editor-color-selector-blue = Кабуд
+tab-group-editor-color-selector-purple = Лоҷувард
+tab-group-editor-color-selector-cyan = Осмонӣ
+tab-group-editor-color-selector-orange = Норинҷӣ
+tab-group-editor-color-selector-yellow = Зард
+tab-group-editor-color-selector-pink = Гулобӣ
+tab-group-editor-color-selector-green = Сабз
+tab-group-editor-color-selector-gray = Хокистарӣ
+tab-group-editor-color-selector-red = Сурх
 tab-group-menu-header = Гурӯҳҳои варақаҳо
 tab-context-unnamed-group =
     .label = Гурӯҳи беном
@@ -243,3 +267,28 @@ tab-context-ungroup-tab =
            *[other] Тоза кардан аз гурӯҳ
         }
     .accesskey = Т
+
+## Open/saved tab group context menu
+
+# For a tab group open in any window, clicking this will create a new
+# window and move this tab group to that new window.
+tab-group-context-move-to-new-window =
+    .label = Гузаронидани гурӯҳ ба равзанаи нав
+# For a tab group open in a different window from the one that the
+# user is using to access the tab group menu, move that tab group into the
+# user's current window.
+tab-group-context-move-to-this-window =
+    .label = Гузаронидани гурӯҳ ба ин равзана
+# For a tab group that is open in any window, close the tab group and
+# do not save it. For a tab group that is closed but saved by the user, clicking
+# this will forget the saved tab group.
+tab-group-context-delete =
+    .label = Нест кардани гурӯҳ
+# For a saved tab group that is not open in any window, open the tab group
+# in the user's current window.
+tab-group-context-open-saved-group-in-this-window =
+    .label = Кушодани гурӯҳ дар ин равзана
+# For a saved tab group that is not open in any window, create a new window and
+# open the tab group in that window.
+tab-group-context-open-saved-group-in-new-window =
+    .label = Кушодани гурӯҳ дар равзанаи нав

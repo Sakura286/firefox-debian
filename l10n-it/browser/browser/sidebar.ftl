@@ -125,6 +125,16 @@ sidebar-menu-close-bookmarks-tooltip = Chiudi segnalibri ({ $shortcut })
 sidebar-menu-open-ai-chatbot-tooltip = Apri chatbot IA
 sidebar-menu-close-ai-chatbot-tooltip = Chiudi chatbot AI
 
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-tooltip-generic = Apri chatbot IA ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = Apri { $provider } ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = Chiudi chatbot IA ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = Chiudi { $provider } ({ $shortcut })
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -133,6 +143,8 @@ sidebar-menu-history-header =
     .heading = Cronologia
 sidebar-menu-syncedtabs-header =
     .heading = Schede da altri dispositivi
+sidebar-menu-bookmarks-header =
+    .heading = Segnalibri
 sidebar-panel-header-close-button =
     .tooltiptext = Chiudi
 

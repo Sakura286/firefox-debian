@@ -72,6 +72,16 @@ tabbrowser-unblock-tab-audio-tooltip =
            *[other] Far ir il tun da { $tabCount } tabs
         }
 
+## Tooltips for tab audio control
+
+tabbrowser-unmute-tab-audio-aria-label =
+    .aria-label = Reactivar il tun dal tab
+tabbrowser-mute-tab-audio-aria-label =
+    .aria-label = Deactivar il tun dal tab
+# Used to unblock a tab with audio from autoplaying
+tabbrowser-unblock-tab-audio-aria-label =
+    .aria-label = Far ir il tun dal tab
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -200,8 +210,21 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = Interrumper
     .accesskey = I
+tab-group-editor-color-selector =
+    .aria-label = Colur da la gruppa da tabs
+tab-group-editor-color-selector-blue = Blau
+tab-group-editor-color-selector-purple = Violet
+tab-group-editor-color-selector-cyan = Cian
+tab-group-editor-color-selector-orange = Oransch
+tab-group-editor-color-selector-yellow = Mellen
+tab-group-editor-color-selector-pink = Rosa
+tab-group-editor-color-selector-green = Verd
+tab-group-editor-color-selector-gray = Grisch
+tab-group-editor-color-selector-red = Cotschen
+tab-group-menu-header = Gruppas da tabs
 tab-context-unnamed-group =
     .label = Gruppa senza num
+tab-group-name-default = Gruppa senza num
 
 ## Variables:
 ##  $tabCount (Number): the number of tabs that are affected by the action.
@@ -244,3 +267,28 @@ tab-context-ungroup-tab =
            *[other] Allontanar da las gruppas
         }
     .accesskey = A
+
+## Open/saved tab group context menu
+
+# For a tab group open in any window, clicking this will create a new
+# window and move this tab group to that new window.
+tab-group-context-move-to-new-window =
+    .label = Spustar la gruppa en ina nova fanestra
+# For a tab group open in a different window from the one that the
+# user is using to access the tab group menu, move that tab group into the
+# user's current window.
+tab-group-context-move-to-this-window =
+    .label = Spustar la gruppa en questa fanestra
+# For a tab group that is open in any window, close the tab group and
+# do not save it. For a tab group that is closed but saved by the user, clicking
+# this will forget the saved tab group.
+tab-group-context-delete =
+    .label = Stizzar la gruppa
+# For a saved tab group that is not open in any window, open the tab group
+# in the user's current window.
+tab-group-context-open-saved-group-in-this-window =
+    .label = Avrir la gruppa en questa fanestra
+# For a saved tab group that is not open in any window, create a new window and
+# open the tab group in that window.
+tab-group-context-open-saved-group-in-new-window =
+    .label = Avrir la gruppa en ina nova fanestra

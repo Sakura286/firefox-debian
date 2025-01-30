@@ -59,6 +59,7 @@ history-section-label = Cronologia
 item-history-and-downloads =
     .label = Cronologia navigazione e download
     .accesskey = z
+item-history-and-downloads-description = Cancella la cronologia di ricerca, navigazione e download
 item-history-form-data-downloads =
     .label = Cronologia
     .accesskey = C
@@ -98,6 +99,10 @@ item-form-search-history =
 item-site-prefs =
     .label = Impostazioni dei siti
     .accesskey = I
+item-formdata-prefs =
+    .label = Informazioni salvate nei moduli
+    .accesskey = u
+item-formdata-description = Elimina informazioni come nomi, indirizzi email ed altri elementi inseriti nei moduli
 item-site-prefs-description = Reimposta i permessi e le preferenze dei siti alle impostazioni originali
 data-section-label = Dati
 item-site-settings =
@@ -127,3 +132,4 @@ sanitize-everything-warning = Tutta la cronologia verrà eliminata.
 # Recent History dialog, provided that the user has modified the default set of
 # history items to clear.
 sanitize-selected-warning = Tutti gli elementi selezionati verranno eliminati.
+

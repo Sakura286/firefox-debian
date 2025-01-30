@@ -44,6 +44,16 @@ tabbrowser-unmute-tab-audio-background-tooltip =
 tabbrowser-unblock-tab-audio-tooltip =
     .label = 탭 { $tabCount }개 재생
 
+## Tooltips for tab audio control
+
+tabbrowser-unmute-tab-audio-aria-label =
+    .aria-label = 탭 음소거 해제
+tabbrowser-mute-tab-audio-aria-label =
+    .aria-label = 탭 음소거
+# Used to unblock a tab with audio from autoplaying
+tabbrowser-unblock-tab-audio-aria-label =
+    .aria-label = 탭 재생
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -172,6 +182,17 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = 취소
     .accesskey = C
+tab-group-editor-color-selector =
+    .aria-label = 탭 그룹 색상
+tab-group-editor-color-selector-blue = 파란색
+tab-group-editor-color-selector-purple = 보라색
+tab-group-editor-color-selector-cyan = 청록색
+tab-group-editor-color-selector-orange = 주황색
+tab-group-editor-color-selector-yellow = 노란색
+tab-group-editor-color-selector-pink = 분홍색
+tab-group-editor-color-selector-green = 초록색
+tab-group-editor-color-selector-gray = 회색
+tab-group-editor-color-selector-red = 빨간색
 tab-group-menu-header = 탭 그룹
 tab-context-unnamed-group =
     .label = 익명 그룹
@@ -218,3 +239,28 @@ tab-context-ungroup-tab =
            *[other] 그룹에서 제거
         }
     .accesskey = R
+
+## Open/saved tab group context menu
+
+# For a tab group open in any window, clicking this will create a new
+# window and move this tab group to that new window.
+tab-group-context-move-to-new-window =
+    .label = 그룹을 새 창으로 이동
+# For a tab group open in a different window from the one that the
+# user is using to access the tab group menu, move that tab group into the
+# user's current window.
+tab-group-context-move-to-this-window =
+    .label = 그룹을 이 창으로 이동
+# For a tab group that is open in any window, close the tab group and
+# do not save it. For a tab group that is closed but saved by the user, clicking
+# this will forget the saved tab group.
+tab-group-context-delete =
+    .label = 그룹 삭제
+# For a saved tab group that is not open in any window, open the tab group
+# in the user's current window.
+tab-group-context-open-saved-group-in-this-window =
+    .label = 그룹을 이 창에서 열기
+# For a saved tab group that is not open in any window, create a new window and
+# open the tab group in that window.
+tab-group-context-open-saved-group-in-new-window =
+    .label = 그룹을 새 창에서 열기

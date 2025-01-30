@@ -33,3 +33,10 @@ webext-perms-description-topSites = دسترسی به تاریخچه مرورک�
 webext-perms-description-trialML = دریافت و اجرای مدل‌های هوش مصنوعی بر روی دستگاه شما
 webext-perms-description-userScripts = اجازه دادن به اسکریپت‌های شخص ثالث تایید نشده برای دسترسی به داده‌های شما
 webext-perms-description-webNavigation = دسترسی به فعالیت ها در طی گشتن
+
+## The userScripts permission includes an additional explanation that is
+## displayed prominently near the usual permission description.
+
+webext-perms-extra-warning-userScripts-long = اسکریپت‌های تایید نشده می‌توانند خطرات امنیتی و حفظ حریم خصوصی ایجاد کنند، مانند اجرای کد مضر یا ردیابی فعالیت‌های وبگاه. فقط اسکریپت‌هایی را از افزونه‌ها یا منابعی که به آن‌ها اعتماد دارید، اجرا کنید.
+# A shorter warning is displayed in UI surfaces with little room, such as a permission prompt.
+webext-perms-extra-warning-userScripts-short = اسکریپت‌های تایید نشده می‌توانند خطرات امنیتی و حفظ حریم خصوصی ایجاد کنند. فقط اسکریپت‌هایی را از افزونه‌ها یا منابعی که به آن‌ها اعتماد دارید، اجرا کنید.

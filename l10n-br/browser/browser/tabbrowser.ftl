@@ -93,6 +93,9 @@ tabbrowser-unblock-tab-audio-tooltip =
            *[other] Lenn { $tabCount } ivinell
         }
 
+## Tooltips for tab audio control
+
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -138,6 +141,10 @@ tabbrowser-confirm-close-tabs-with-key-button = Kuitaat { -brand-short-name }
 # Variables:
 #   $quitKey (String): the text of the keyboard shortcut for quitting.
 tabbrowser-confirm-close-tabs-with-key-checkbox = Kadarnaat a-raok kuitaat gant { $quitKey }
+
+## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
+## and browser.warnOnQuitShortcut is true.
+
 
 ## Confirmation dialog when opening multiple tabs simultaneously
 
@@ -212,4 +219,11 @@ tabbrowser-manager-close-tab =
     .tooltiptext = Serriñ an ivinell
 
 ## Tab Groups
+
+
+## Variables:
+##  $tabCount (Number): the number of tabs that are affected by the action.
+
+
+## Open/saved tab group context menu
 

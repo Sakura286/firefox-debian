@@ -120,6 +120,9 @@ newtab-menu-about-fakespot = Σχετικά με το { -fakespot-brand-name }
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Φραγή
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Άρση παρακολούθησης θέματος
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -257,6 +260,9 @@ newtab-pocket-thumbs-up-tooltip =
 # Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
 newtab-pocket-thumbs-down-tooltip =
     .title = Όχι για μένα
+# Used to show the user a message upon clicking the thumbs up or down buttons
+newtab-toast-thumbs-up-or-down2 =
+    .message = Ευχαριστούμε. Τα σχόλιά σας θα μας βοηθήσουν να βελτιώσουμε τη ροή σας.
 newtab-toast-thumbs-up-or-down = Ευχαριστούμε. Τα σχόλιά σας θα μας βοηθήσουν να βελτιώσουμε τη ροή σας.
 newtab-toast-dismiss-button =
     .title = Απόρριψη
@@ -456,3 +462,29 @@ newtab-topic-selection-button-pick-interests = Επιλέξτε τα ενδια�
 
 newtab-section-follow-button = Ακολουθήστε
 newtab-section-following-button = Ακολουθείται
+newtab-section-unfollow-button = Άρση παρακολούθησης
+
+## Button to block/unblock listed topics
+## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
+## e.g. Blocked the politics section of stories.
+
+newtab-section-block-button = Φραγή
+newtab-section-blocked-button = Φραγή
+newtab-section-unblock-button = Άρση φραγής
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = Θέλετε σίγουρα να αποκλείσετε αυτήν την ενότητα;
+newtab-section-confirm-block-section-p2 = Η αποκλεισμένη ενότητα δεν θα εμφανίζεται πλέον στη ροή σας.
+newtab-section-block-section-button = Αποκλεισμός ενότητας
+newtab-section-cancel-button = Όχι τώρα
+
+## Panel in the Customize menu section to manage followed and blocked topics
+
+newtab-section-mangage-topics-title = Θέματα
+newtab-section-mangage-topics-button =
+    .label = Παρακολουθούμενα και αποκλεισμένα θέματα
+newtab-section-mangage-topics-followed-topics-subtitle = Παρακολουθούμενα θέματα
+newtab-section-mangage-topics-followed-topics-empty-state = Δεν έχετε παρακολουθήσει κανένα θέμα ακόμα.
+newtab-section-mangage-topics-blocked-topics-subtitle = Αποκλεισμένα θέματα
+newtab-section-mangage-topics-blocked-topics-empty-state = Δεν έχετε αποκλείσει κανένα θέμα ακόμα.

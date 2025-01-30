@@ -33,3 +33,10 @@ webext-perms-description-topSites = Доступ до історії перег�
 webext-perms-description-trialML = Завантажуйте та запускайте моделі ШІ на своєму пристрої
 webext-perms-description-userScripts = Дозволити неперевіреним стороннім скриптам отримувати доступ до ваших даних
 webext-perms-description-webNavigation = Доступ до активності браузера під час навігації
+
+## The userScripts permission includes an additional explanation that is
+## displayed prominently near the usual permission description.
+
+webext-perms-extra-warning-userScripts-long = Неперевірені скрипти можуть становити загрозу безпеці та приватності, наприклад запуск зловмисного коду або відстеження активності вебсайту. Запускайте скрипти лише з розширень або джерел, яким ви довіряєте.
+# A shorter warning is displayed in UI surfaces with little room, such as a permission prompt.
+webext-perms-extra-warning-userScripts-short = Неперевірені скрипти можуть становити загрозу безпеці та приватності. Запускайте скрипти лише з розширень або джерел, яким ви довіряєте.

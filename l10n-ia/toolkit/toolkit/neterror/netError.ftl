@@ -12,6 +12,7 @@ neterror-blocked-by-policy-page-title = Pagina blocate
 neterror-captive-portal-page-title = Aperir session in le rete
 neterror-dns-not-found-title = Servitor non trovate
 neterror-malformed-uri-page-title = URL invalide
+general-body-title = Attention! Alco non pare correcte.
 
 ## Error page actions
 
@@ -151,3 +152,7 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = Si tu non cognosce <b>{ $mi
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> ha un politica de securitate appellate HTTP Strict Transport Security (HSTS), le qual vole dicer que { -brand-short-name } solmente pote connecter se a illo de maniera secur. Tu pote adder un exception pro visitar iste sito.
 cert-error-trust-certificate-transparency-what-can-you-do-about-it = Probabilemente nihil, pois que il es probabile que il ha un problema con le sito mesme.
+# Variables:
+#   $responsestatus (string) - HTTP response status code (e.g., 500).
+#   $responsestatustext (string) - HTTP response status text (e.g., "Internal Server Error").
+neterror-response-status-code = Codice de error: { $responsestatus } { $responsestatustext }

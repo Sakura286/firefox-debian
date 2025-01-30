@@ -3,6 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = Šalji web stranicama signal „Ne prati me”, da ne želiš da te prate
+do-not-track-removal = Više ne podržavamo signal „Ne prati”
 do-not-track-description2 =
     .label = Šalji web stranicama zahtjev za „Ne prati me”
     .accesskey = d
@@ -154,6 +155,17 @@ ctrl-tab-recently-used-order =
 open-new-link-as-tabs =
     .label = Otvori poveznice u karticama umjesto u novim prozorima
     .accesskey = p
+ask-on-close-multiple-tabs =
+    .label = Pitaj prije zatvaranja više kartica
+    .accesskey = P
+# This string is used for the confirm before quitting preference.
+# Variables:
+#   $quitKey (string) - the quit keyboard shortcut, and formatted
+#                       in the same manner as it would appear,
+#                       for example, in the File menu.
+ask-on-quit-with-key =
+    .label = Pitaj prije zatvaranja s { $quitKey }
+    .accesskey = z
 confirm-on-close-multiple-tabs =
     .label = Potvrdi prije zatvaranja više kartica
     .accesskey = P
@@ -297,7 +309,7 @@ translate-exceptions =
 # Variables:
 #    $localeName (string) - Localized name of the locale to be used.
 use-system-locale =
-    .label = Koristi postavke operativnog sustava za “{ $localeName }” za oblikovanje datuma, vremena, brojeva i mjera.
+    .label = Koristi postavke operacijskog sustava za „{ $localeName }” za formatiranje datuma, vremena, brojeva i mjerenja.
 check-user-spelling =
     .label = Provjeri pravopis tijekom tipkanja
     .accesskey = v
@@ -422,7 +434,7 @@ update-application-auto =
     .label = Automatski instaliraj nove verzije (preporučeno)
     .accesskey = A
 update-application-check-choose =
-    .label = Traži nove verzije, ali pita prije instaliranja
+    .label = Traži nove verzije, ali pitaj prije instaliranja
     .accesskey = T
 update-application-manual =
     .label = Nikada ne traži nove verzije (ne preporučuje se)
@@ -443,7 +455,7 @@ update-setting-write-failure-title2 = Greška prilikom spremanja postavki aktual
 # The newlines between the main text and the line containing the path is
 # intentional so the path is easier to identify.
 update-setting-write-failure-message2 =
-    { -brand-short-name } je naišao na pogrešku i nije spremio ovu promjenu. Uzmite u obzir da mijenjanje postavki za ovo ažuriranje zahtjeva dozvole za pisanje u niže navedenu datoteku. Vi ili vaš administrator sustava možda ste u mogućnosti otkloniti ovu grešku tako da dozvolite grupi korisnika potpunu kontrolu nad ovom datotekom.
+    { -brand-short-name } je naišao na pogrešku i nije spremio ovu promjenu. Uzmi u obzir da mijenjanje postavki za ovo izdanje zahtijeva dozvole za pisanje u niže navedenu datoteku. Ti ili tvoj administrator sustava možda možete otkloniti ovu grešku tako da dozvolite grupi korisnika potpunu kontrolu nad ovom datotekom.
     
     Nije moguće pisati u datoteku: { $path }
 update-in-progress-title = Aktualiziranje u tijeku
@@ -572,8 +584,7 @@ home-prefs-shortcuts-description = Stranice koje spremiš ili posjetiš
 home-prefs-shortcuts-by-option-sponsored =
     .label = Sponzorirani prečaci
 
-## Variables:
-##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
+## Home Section - Firefox Home Content Customization
 
 home-prefs-recommended-by-header =
     .label = Preporučeno od { $provider }
@@ -1304,13 +1315,34 @@ collection-description = Želimo ti omogućiti izbor i prikupljati samo ono što
 collection-privacy-notice = Napomena o privatnosti
 collection-health-report-telemetry-disabled = Više ne dopuštaš { -vendor-short-name } snimanje tehničkih podataka i podataka o interakciji. Svi stari podaci biti će izbrisani u roku od 30 dana.
 collection-health-report-telemetry-disabled-link = Saznaj više
+collection-usage-ping =
+    .label = Šalji ping dnevnog korištenja za { -vendor-short-name }
+    .accesskey = k
+collection-usage-ping-description = Ovo pomaže da { -vendor-short-name } procijeni broj aktivnih korisnika.
+collection-health-report2 =
+    .label = Šalji tehničke podatke i podatke o interakciji na { -vendor-short-name }
+    .accesskey = r
 collection-health-report =
     .label = Dozvoli { -brand-short-name(case: "dat") } da šalje tehničke podatke i podatke o interakcijama organizaciji { -vendor-short-name }
     .accesskey = r
 collection-health-report-link = Saznaj više
+collection-health-report-description = To nam pomaže poboljšati { -brand-product-name } funkcije, performanse i stabilnost.
+collection-studies2 =
+    .label = Instaliraj i pokreni istraživanja
+collection-studies-description = Isprobaj funkcije i ideje prije nego što se objave.
 collection-studies =
     .label = Dozvoli { -brand-short-name(case: "dat") } da instalira i pokreće istraživanja
 collection-studies-link = Pregledaj { -brand-short-name } istraživanja
+addon-recommendations2 =
+    .label = Dozvoli personalizirane preporuke za proširenja
+addon-recommendations-description = Dobij preporuke za proširenja i poboljšaj svoj način pregledavanja interneta.
+# This message is displayed above disabled data sharing options in developer builds
+# or builds with no Telemetry support available.
+collection-health-report-disabled2 = Izvještavanje podataka je deaktivirano za ovu konfiguraciju izgradnje.
+collection-backlogged-crash-reports2 =
+    .label = Automatski šalji izvještaje o prekidu programa
+    .accesskey = A
+collection-backlogged-crash-reports-description = To pomaže da { -vendor-short-name } dijagnosticira i riješi probleme s preglednikom. Izvještaji mogu uključivati osobne ili osjetljive podatke.
 addon-recommendations =
     .label = Dozvoli { -brand-short-name(case: "dat") } izraditi personalizirane preporuke dodataka
 addon-recommendations-link = Saznaj više
@@ -1445,7 +1477,7 @@ preferences-doh-setting-off =
     .accesskey = I
 preferences-doh-off-desc = Koristi svoj standarni DNS server
 preferences-doh-checkbox-warn =
-    .label = Upozori ukoliko treća strana aktivno sprječava sigurni DNS
+    .label = Upozori ukoliko treća strana aktivno sprečava sigurni DNS
     .accesskey = U
 preferences-doh-select-resolver = Odaberi pružatelja usluge:
 preferences-doh-exceptions-description = { -brand-short-name } neće koristiti sigurni DNS na ovim stranicama

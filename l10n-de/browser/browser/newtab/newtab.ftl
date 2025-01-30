@@ -260,6 +260,9 @@ newtab-pocket-thumbs-up-tooltip =
 # Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
 newtab-pocket-thumbs-down-tooltip =
     .title = Nichts für mich
+# Used to show the user a message upon clicking the thumbs up or down buttons
+newtab-toast-thumbs-up-or-down2 =
+    .message = Vielen Dank. Ihr Feedback hilft uns, Ihren Feed zu verbessern.
 newtab-toast-thumbs-up-or-down = Vielen Dank. Ihr Feedback hilft uns, Ihren Feed zu verbessern.
 newtab-toast-dismiss-button =
     .title = Schließen
@@ -415,7 +418,7 @@ newtab-weather-error-not-available = Wetterdaten sind derzeit nicht verfügbar.
 
 ## Topic Labels
 
-newtab-topic-label-business = Geschäftliches
+newtab-topic-label-business = Wirtschaft
 newtab-topic-label-career = Karriere
 newtab-topic-label-education = Bildung
 newtab-topic-label-arts = Unterhaltung
@@ -461,9 +464,27 @@ newtab-section-follow-button = Folgen
 newtab-section-following-button = Folgen
 newtab-section-unfollow-button = Nicht mehr folgen
 
+## Button to block/unblock listed topics
+## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
+## e.g. Blocked the politics section of stories.
+
+newtab-section-block-button = Blockieren
+newtab-section-blocked-button = Blockiert
+newtab-section-unblock-button = Nicht mehr blockieren
+
 ## Confirmation modal for blocking a section
 
 newtab-section-confirm-block-section-p1 = Soll dieser Abschnitt wirklich blockiert werden?
 newtab-section-confirm-block-section-p2 = Ein blockierter Abschnitt erscheint nicht mehr in Ihrem Feed.
 newtab-section-block-section-button = Diesen Abschnitt blockieren
 newtab-section-cancel-button = Nicht jetzt
+
+## Panel in the Customize menu section to manage followed and blocked topics
+
+newtab-section-mangage-topics-title = Themen
+newtab-section-mangage-topics-button =
+    .label = Gefolgte und blockierte Themen
+newtab-section-mangage-topics-followed-topics-subtitle = Gefolgte Themen
+newtab-section-mangage-topics-followed-topics-empty-state = Sie folgen noch keinen Themen.
+newtab-section-mangage-topics-blocked-topics-subtitle = Blockierte Themen
+newtab-section-mangage-topics-blocked-topics-empty-state = Sie haben noch keine Themen blockiert.

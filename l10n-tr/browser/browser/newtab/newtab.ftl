@@ -256,6 +256,9 @@ newtab-pocket-thumbs-up-tooltip =
 # Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
 newtab-pocket-thumbs-down-tooltip =
     .title = Bana göre değil
+# Used to show the user a message upon clicking the thumbs up or down buttons
+newtab-toast-thumbs-up-or-down2 =
+    .message = Teşekkürler. Geri bildiriminiz akışınızı geliştirmemize yardımcı olacak.
 newtab-toast-thumbs-up-or-down = Teşekkürler. Geri bildiriminiz akışınızı geliştirmemize yardımcı olacak.
 newtab-toast-dismiss-button =
     .title = Kapat
@@ -457,9 +460,27 @@ newtab-section-follow-button = Takip et
 newtab-section-following-button = Takip ediliyor
 newtab-section-unfollow-button = Takibi bırak
 
+## Button to block/unblock listed topics
+## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
+## e.g. Blocked the politics section of stories.
+
+newtab-section-block-button = Engelle
+newtab-section-blocked-button = Engellendi
+newtab-section-unblock-button = Engeli kaldırın
+
 ## Confirmation modal for blocking a section
 
 newtab-section-confirm-block-section-p1 = Bu bölümü engellemek istediğinizden emin misiniz?
 newtab-section-confirm-block-section-p2 = Engellediğin bölüm artık akışında görünmeyecektir.
 newtab-section-block-section-button = Bu bölümü engelle
 newtab-section-cancel-button = Şimdi değil
+
+## Panel in the Customize menu section to manage followed and blocked topics
+
+newtab-section-mangage-topics-title = Konular
+newtab-section-mangage-topics-button =
+    .label = Takip edilen ve engellenen konular
+newtab-section-mangage-topics-followed-topics-subtitle = Takip edilen konular
+newtab-section-mangage-topics-followed-topics-empty-state = Henüz hiçbir konuyu takip etmiyorsunuz.
+newtab-section-mangage-topics-blocked-topics-subtitle = Engellenen konular
+newtab-section-mangage-topics-blocked-topics-empty-state = Henüz hiçbir konuyu engellemediniz.

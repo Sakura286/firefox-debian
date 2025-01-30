@@ -51,6 +51,64 @@ browser-main-window-title = { -brand-full-name }
 # The non-variable portion of this MUST match the translation of
 # "PRIVATE_BROWSING_SHORTCUT_TITLE" in custom.properties
 private-browsing-shortcut-text-2 = { -brand-shortcut-name } అంతరంగిక విహారణ
+# These are the default window titles everywhere except macOS.
+# .data-title-default and .data-title-private are used when the web content
+# opened has no title:
+#
+# default - "Mozilla Firefox"
+# private - "Mozilla Firefox (Private Browsing)"
+#
+# .data-content-title-default and .data-content-title-private are for use when
+# there *is* a content title.
+#
+# .*-with-profile are for use when there a SelectableProfileService.current profile exists.
+#
+# Variables:
+#  $content-title (String): the title of the web content.
+#  $profile-name (String): the name of the current profile.
+browser-main-window-titles =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = { -brand-full-name } ఆంతరంగిక విహారణ
+    .data-title-default-with-profile = { $profile-name } — { -brand-full-name }
+    .data-title-private-with-profile = { $profile-name } — { -brand-full-name } ఆంతరంగిక విహారణ
+    .data-content-title-default = { $content-title } — { -brand-full-name }
+    .data-content-title-private = { $content-title } — { -brand-full-name } ఆంతరంగిక విహారణ
+    .data-content-title-default-with-profile = { $content-title } — { $profile-name } — { -brand-full-name }
+    .data-content-title-private-with-profile = { $content-title } — { $profile-name } — { -brand-full-name } ఆంతరంగిక విహారణ
+# These are the default window titles on macOS.
+# .data-title-default and .data-title-private are used when the web content
+# opened has no title:
+#
+#
+# "default" - "Mozilla Firefox"
+# "private" - "Mozilla Firefox — (Private Browsing)"
+#
+# .data-content-title-default and .data-content-title-private are for use when
+# there *is* a content title.
+# Do not use the brand name in these, as we do on non-macOS.
+#
+# .*-with-profile are for use when there a SelectableProfileService.current profile exists.
+#
+# Also note the other subtle difference here: we use a `-` to separate the
+# brand name from `(Private Browsing)`, which does not happen on other OSes.
+#
+# Variables:
+#  $content-title (String): the title of the web content.
+#  $profile-name (String): the name of the current profile.
+browser-main-window-titles-mac =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = { -brand-full-name }— ఆంతరంగిక విహారణ
+    .data-title-default-with-profile = { $profile-name }—{ -brand-full-name }
+    .data-title-private-with-profile = { $profile-name }—{ -brand-full-name } ఆంతరంగిక విహారణ
+    .data-content-title-default = { $content-title }
+    .data-content-title-private = { $content-title }— ఆంతరంగిక విహారణ
+    .data-content-title-default-with-profile = { $content-title }—{ $profile-name }
+    .data-content-title-private-with-profile = { $content-title }—{ $profile-name }— ఆంతరంగిక విహారణ
+# This gets set as the initial title, and is overridden as soon as we start
+# updating the titlebar based on loaded tabs or private browsing state.
+# This should match the `data-title-default` attribute in both
+# `browser-main-window` and `browser-main-window-mac`.
+browser-main-window-default-title = { -brand-full-name }
 
 ##
 
@@ -106,6 +164,8 @@ urlbar-search-tips-confirm-short = అర్థమైంది
 # localized equivalent.
 urlbar-tip-icon-description =
     .alt = చిట్కా:
+urlbar-result-menu-button =
+    .title = మెనూని తెరువు
 urlbar-result-menu-button-feedback = ప్రతిస్పందన
     .title = మెనూని తెరువు
 urlbar-result-menu-learn-more =
@@ -238,8 +298,20 @@ quickactions-cmd-bookmarks = ఇష్టాంశాలు
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = చరిత్రను తుడిచివేయి
 quickactions-cmd-downloads = దింపుకోళ్ళు
+# Opens the print dialog at the save to PDF option
+quickactions-savepdf = పేజీని PDFగా భద్రపరుచు
 quickactions-cmd-private = అంతరంగిక విహారణ
+# Restarts the browser
+quickactions-restart = { -brand-short-name }‌ను పునఃప్రారంభించు
+# Opens the screenshot tool
+quickactions-screenshot3 = తెరపట్టు తీసుకోండి
+quickactions-cmd-settings = అమరికలు, ప్రాధాన్యతలు, ఎంపికలు
+# Opens about:addons page in the themes section
+quickactions-themes = అలంకారాల నిర్వహణ
 quickactions-cmd-themes = అలంకారాలు
+quickactions-cmd-update = తాజాకరించు
+# Opens the view-source UI with current pages source
+quickactions-viewsource2 = పేజీ మూలాన్ని చూడండి
 
 ## Bookmark Panel
 
@@ -282,6 +354,7 @@ identity-connection-secure = సురక్షిత అనుసంధాన�
 identity-connection-failure = అనుసంధాన వైఫల్యం
 identity-connection-internal = ఇది సురక్షిత { -brand-short-name } పేజీ.
 identity-connection-file = ఈ పేజీ మీ కంప్యూటర్లో భద్రమైవుంది.
+identity-connection-associated = ఈ పేజీ వేరొక పేజీ నుండి తెరవబడింది.
 identity-extension-page = ఈ పేజీ ఒక పొడగింత నుండి తెరవబడింది.
 identity-active-blocked = ఈ పేజీలో సురక్షితంకాని భాగాలను { -brand-short-name } నిరోధించింది.
 identity-custom-root = మొజిల్లాచే గుర్తించబడని ధ్రువపత్ర జారీదారు అనుసంధానాన్ని నిర్ధారించారు.
@@ -767,10 +840,18 @@ private-browsing-indicator-tooltip =
 
 ## Unified extensions (toolbar) button
 
+unified-extensions-button =
+    .label = పొడగింతలు
+    .tooltiptext = పొడగింతలు
 
 ## Unified extensions button when permission(s) are needed.
 ## Note that the new line is intentionally part of the tooltip.
 
+unified-extensions-button-permissions-needed =
+    .label = పొడగింతలు
+    .tooltiptext =
+        పొడగింతలు
+        అనుమతులు కావాలి
 
 ## Unified extensions button when some extensions are quarantined.
 ## Note that the new line is intentionally part of the tooltip.

@@ -72,6 +72,16 @@ tabbrowser-unblock-tab-audio-tooltip =
            *[other] Reproducer { $tabCount } schedas
         }
 
+## Tooltips for tab audio control
+
+tabbrowser-unmute-tab-audio-aria-label =
+    .aria-label = Non plus silentiar scheda
+tabbrowser-mute-tab-audio-aria-label =
+    .aria-label = Silentiar scheda
+# Used to unblock a tab with audio from autoplaying
+tabbrowser-unblock-tab-audio-aria-label =
+    .aria-label = Reproducer scheda
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -198,6 +208,15 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = Cancellar
     .accesskey = C
+tab-group-editor-color-selector-blue = Blau
+tab-group-editor-color-selector-purple = Violette
+tab-group-editor-color-selector-cyan = Cyano
+tab-group-editor-color-selector-orange = Orange
+tab-group-editor-color-selector-yellow = Jalne
+tab-group-editor-color-selector-pink = Rosate
+tab-group-editor-color-selector-green = Verde
+tab-group-editor-color-selector-gray = Gris
+tab-group-editor-color-selector-red = Rubie
 tab-group-menu-header = Gruppos de scheda
 tab-context-unnamed-group =
     .label = Gruppo sin nomine
@@ -245,3 +264,28 @@ tab-context-ungroup-tab =
            *[other] Remover del gruppos
         }
     .accesskey = R
+
+## Open/saved tab group context menu
+
+# For a tab group open in any window, clicking this will create a new
+# window and move this tab group to that new window.
+tab-group-context-move-to-new-window =
+    .label = Mover gruppo a nove fenestra
+# For a tab group open in a different window from the one that the
+# user is using to access the tab group menu, move that tab group into the
+# user's current window.
+tab-group-context-move-to-this-window =
+    .label = Mover gruppo a iste fenestra
+# For a tab group that is open in any window, close the tab group and
+# do not save it. For a tab group that is closed but saved by the user, clicking
+# this will forget the saved tab group.
+tab-group-context-delete =
+    .label = Deler gruppo
+# For a saved tab group that is not open in any window, open the tab group
+# in the user's current window.
+tab-group-context-open-saved-group-in-this-window =
+    .label = Aperir gruppo in iste fenestra
+# For a saved tab group that is not open in any window, create a new window and
+# open the tab group in that window.
+tab-group-context-open-saved-group-in-new-window =
+    .label = Aperir gruppo in nove fenestra

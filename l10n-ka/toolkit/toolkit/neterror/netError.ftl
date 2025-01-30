@@ -11,7 +11,8 @@ certerror-sts-page-title = ვერ დაუკავშირდა: უს�
 neterror-blocked-by-policy-page-title = გვერდი შეზღუდულია
 neterror-captive-portal-page-title = ქსელში შესვლა
 neterror-dns-not-found-title = გვერდი ვერ მოიძებნა
-neterror-malformed-uri-page-title = არასწორი URL
+neterror-malformed-uri-page-title = უმართებულო URL-ბმული
+general-body-title = სიფრთხილე გამოიჩინეთ. რაღაც რიგზე ვერაა.
 
 ## Error page actions
 
@@ -151,3 +152,10 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = თუ არ გეცნ�
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> იყენებს უსაფრთხოების დებულებას სახელწოდებით HTTP Strict Transport Security (HSTS), ეს კი ნიშნავს, რომ { -brand-short-name } მას მხოლოდ უსაფრთხო შეერთებით შეიძლება დაუკავშირდეს. გამონაკლისს ვერ დაამატებთ ამ საიტის მოსანახულებლად.
 cert-error-trust-certificate-transparency-what-can-you-do-about-it = შესაძლოა, არც არაფრის და თავად საიტს ჰქონდეს ხარვეზი.
+certerror-blocked-by-corp-headers-description = ზოგჯერ საიტები მიმართავენ უსაფრთხოების ზომებს საკუთარი თავის ან თქვენნაირი რიგითი მომხმარებლების მიერ სხვა საიტებთან არასასურველი ურთიერთქმედების ასარიდებლად.
+certerror-coop-learn-more = იხილეთ ვრცლად განსხვავებული წარმომავლობის მასალის გახსნის დებულებები (COOP)
+certerror-coep-learn-more = იხილეთ ვრცლად განსხვავებული წარმომავლობის მასალის ჩაშენების დებულებები (COOP)
+# Variables:
+#   $responsestatus (string) - HTTP response status code (e.g., 500).
+#   $responsestatustext (string) - HTTP response status text (e.g., "Internal Server Error").
+neterror-response-status-code = შეცდომის კოდი: { $responsestatus } { $responsestatustext }

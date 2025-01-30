@@ -202,10 +202,10 @@ mr2022-onboarding-set-default-only-subtitle = Započni s preglednikom koji podr�
 # Title used on multistage onboarding page for existing users when Firefox is not pinned
 mr2022-onboarding-existing-pin-header = Hvala vam što volite { -brand-product-name }
 # Subtitle is used on onboarding page for existing users when Firefox is not pinned
-mr2022-onboarding-existing-pin-subtitle = Pokrenite zdraviji Internet s bilo kojeg mjesta jednim klikom. Naše najnovije ažuriranje prepuno je novih stvari za koje mislimo da ćete ih obožavati.
+mr2022-onboarding-existing-pin-subtitle = Pokreni zdraviji internet s bilo kojeg mjesta jednim klikom. Naša najnovija izdanja su prepuna novih stvari za koje mislimo da ćeš ih obožavati.
 # Subtitle will be used on the welcome screen for existing users
 # when they already have Firefox pinned but not set as default
-mr2022-onboarding-existing-set-default-only-subtitle = Koristite preglednik koji štiti vašu privatnost dok jurite po webu. Naše najnovije ažuriranje prepuno je stvari koje ćete obožavati.
+mr2022-onboarding-existing-set-default-only-subtitle = Koristi preglednik koji štiti tvoju privatnost dok pregledavaš web. Naše najnovije izdanje je prepuno stvari koje ćeš obožavati.
 mr2022-onboarding-existing-pin-checkbox-label = Također dodajte { -brand-short-name } privatno pregledavanje
 
 ## MR2022 New User Set Default screen strings
@@ -226,7 +226,9 @@ mr2022-onboarding-set-default-subtitle = Koristite preglednik koji podržava nep
 mr2022-onboarding-get-started-primary-subtitle = Naša najnovija verzija je izgrađena oko tebe, što više nego ikad olakšava kretanje po webu. Prepun je funkcija za koje mislimo da ćeš ih obožavati.
 mr2022-onboarding-get-started-primary-button-label = Postavi u tren oka
 
-## MR2022 Import Settings screen strings
+## MR2022 Get Started screen strings.
+## These strings will be used on the welcome page
+## when Firefox is already set to default and pinned.
 
 mr2022-onboarding-import-header = Super brzo postavljanje
 mr2022-onboarding-import-subtitle = Postavi { -brand-short-name } kako ti se sviđa. Dodaj zabilješke, lozinke i još mnogo toga iz svog starog preglednika.
@@ -388,12 +390,29 @@ onboarding-new-user-survey-familiarity-based-option-4 = Koristio/la sam ga u pro
 onboarding-new-tabs-title = Reci nam gdje želiš prikazati kartice
 # Setup screen for vertical tabs - "Switch it up" refers to switching between horizontal and vertical tabs.
 onboarding-new-tabs-subtitle = Promijeni položaj kad god želiš u postavkama bočne trake.
+# Setup screen for vertical tabs - too many tabs variation
+onboarding-many-tabs-title = Tvoje kartice na tvoj način
+# Setup screen for vertical tabs - subtitle for too many tabs variation
+onboarding-many-tabs-subtitle = Imaš puno otvorenih kartica? Isprobaj prikaz kartica na strani. Ili ostavi klasični prikaz kartica u gornjem dijelu prozora. Promijeni bilo kada.
+# Setup screen for vertical tabs - focused variation
+onboarding-focused-tabs-title = Odaberi raspored kartica
+# Setup screen for vertical tabs - subtitle for focused variation
+onboarding-focused-tabs-subtitle = Isprobaj prikaz kartica na strani. Ili ostavi klasični prikaz kartica u gornjem dijelu prozora. Promijeni bilo kada.
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
 onboarding-new-vertical-tabs-label = Kartice na strani
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
 onboarding-new-horizontal-tabs-label = Kartice gore
 # Setup screen for vertical tabs for existing users
 onboarding-existing-tabs-title = Sada postoje okomito poredane kartice
+# Setup screen for vertical tabs for existing users
+onboarding-existing-tabs-title2 = Predstavljamo okomite kartice
+# Setup screen for vertical tabs for existing users - "Switch it up" refers to switching between horizontal and vertical tabs.
+onboarding-existing-tabs-subtitle = Isprobaj kartice na strani. Promijeni kad god želiš u postavkama bočne trake.
+# Text underneath an image used for selecting browser tabs to appear on the side of the browser.
+onboarding-existing-vertical-tabs-label = Isprobaj okomite kartice
+onboarding-flair-text = Novo!
+# Text underneath an image used for selecting browser tabs to appear at the top of the browser.
+onboarding-existing-horizontal-tabs-label = Zadrži vodoravne kartice
 # Tooltip displayed on hover for vertical tabs image
 onboarding-vertical-tabs-tooltip =
     .title = Prozor preglednika koji prikazuje kartice uzduž ruba ekrana kao dio bočne trake { -brand-shorter-name(case: "gen") }.
@@ -406,6 +425,11 @@ onboarding-horizontal-tabs-tooltip =
 # Description for horizontal tabs image
 onboarding-horizontal-tabs-description =
     .aria-description = Prozor preglednika koji prikazuje kartice u gornjem rubu.
+# Additional setup card for setting up aichatbot in the sidebar
+onboarding-genai-sidebar-title = Isprobaj UI chatbot u bočnoj traci
+# Setup card for setting up AI chatbot in the sidebar; "Providers" refers to AI chatbot providers (e.g. OpenAI, etc). "Switch anytime" refers to allowing the user to switch to a different chatbot.
+onboarding-genai-sidebar-subtitle = Sažmi web sadržaj, sakupljaj ideje, izradi predloške za poruke – sve to dok pregledavaš. Biraj između više usluga. Promijeni bilo kada. <a data-l10n-name="learn-more">Saznaj više</a>
+onboarding-genai-sidebar-primary-button = Odaberi chatbot
 onboarding-genai-sidebar-secondary-button = Počni pregledavati
 
 ## New user onboarding checklist
@@ -417,3 +441,17 @@ onboarding-checklist-pin = Prikvači { -brand-short-name } na programsku traku
 onboarding-checklist-import = Uvezi iz prethodnog preglednika
 onboarding-checklist-extension = Dodaj proširenje
 onboarding-checklist-sign-up = Registriraj se ili se prijavi na svoj račun
+
+## Tab Groups feature onboarding strings
+
+tab-groups-onboarding-feature-callout-title = Isprobaj grupe kartica za manje nereda, bolje fokusiranje
+tab-groups-onboarding-feature-callout-subtitle = Uredi popis kartica povlačenjem jedne kartice na drugu za stvaranje tvoje prve grupe.
+
+## Multi Profiles feature onboarding messages
+
+multi-profile-spotlight-title = Upoznaj { -brand-product-name } profile
+multi-profile-spotlight-body = Jednostavno promijeni način pregledavanja između posla i zabave. Profili čuvaju podatke o pregledavanju, uključujući povijest pretraživanja i lozinke odvojeno.
+multi-profile-spotlight-cta = Stvori profil
+multi-profile-callout-title = Stvori različite profile za posao i zabavu
+multi-profile-callout-subtitle = Profili omogućuju odvojiti podatke o pregledavanju, poput povijesti pretraživanja i lozinki.
+multi-profile-callout-cta = Stvori profil

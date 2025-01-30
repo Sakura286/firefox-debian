@@ -72,6 +72,16 @@ tabbrowser-unblock-tab-audio-tooltip =
            *[other] Αναπαραγωγή { $tabCount } καρτελών
         }
 
+## Tooltips for tab audio control
+
+tabbrowser-unmute-tab-audio-aria-label =
+    .aria-label = Άρση σίγασης καρτέλας
+tabbrowser-mute-tab-audio-aria-label =
+    .aria-label = Σίγαση καρτέλας
+# Used to unblock a tab with audio from autoplaying
+tabbrowser-unblock-tab-audio-aria-label =
+    .aria-label = Αναπαραγωγή καρτέλας
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -200,8 +210,21 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = Ακύρωση
     .accesskey = Α
+tab-group-editor-color-selector =
+    .aria-label = Χρώμα ομάδας καρτελών
+tab-group-editor-color-selector-blue = Μπλε
+tab-group-editor-color-selector-purple = Μοβ
+tab-group-editor-color-selector-cyan = Κυανό
+tab-group-editor-color-selector-orange = Πορτοκαλί
+tab-group-editor-color-selector-yellow = Κίτρινο
+tab-group-editor-color-selector-pink = Ροζ
+tab-group-editor-color-selector-green = Πράσινο
+tab-group-editor-color-selector-gray = Γκρι
+tab-group-editor-color-selector-red = Κόκκινο
+tab-group-menu-header = Ομάδες καρτελών
 tab-context-unnamed-group =
     .label = Ανώνυμη ομάδα
+tab-group-name-default = Ανώνυμη ομάδα
 
 ## Variables:
 ##  $tabCount (Number): the number of tabs that are affected by the action.
@@ -244,3 +267,28 @@ tab-context-ungroup-tab =
            *[other] Remove from Groups
         }
     .accesskey = Α
+
+## Open/saved tab group context menu
+
+# For a tab group open in any window, clicking this will create a new
+# window and move this tab group to that new window.
+tab-group-context-move-to-new-window =
+    .label = Μετακίνηση ομάδας σε νέο παράθυρο
+# For a tab group open in a different window from the one that the
+# user is using to access the tab group menu, move that tab group into the
+# user's current window.
+tab-group-context-move-to-this-window =
+    .label = Μετακίνηση ομάδας σε αυτό το παράθυρο
+# For a tab group that is open in any window, close the tab group and
+# do not save it. For a tab group that is closed but saved by the user, clicking
+# this will forget the saved tab group.
+tab-group-context-delete =
+    .label = Διαγραφή ομάδας
+# For a saved tab group that is not open in any window, open the tab group
+# in the user's current window.
+tab-group-context-open-saved-group-in-this-window =
+    .label = Άνοιγμα ομάδας σε αυτό το παράθυρο
+# For a saved tab group that is not open in any window, create a new window and
+# open the tab group in that window.
+tab-group-context-open-saved-group-in-new-window =
+    .label = Άνοιγμα ομάδας σε νέο παράθυρο

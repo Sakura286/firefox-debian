@@ -50,8 +50,8 @@ tabbrowser-mute-tab-audio-tooltip =
 tabbrowser-unmute-tab-audio-tooltip =
     .label =
         { $tabCount ->
-            [one] Stummschaltung für Tab beenden ({ $shortcut })
-           *[other] Stummschaltung { $tabCount } für Tabs beenden ({ $shortcut })
+            [one] Stummschaltung für Tab aufheben ({ $shortcut })
+           *[other] Stummschaltung { $tabCount } für Tabs aufheben ({ $shortcut })
         }
 tabbrowser-mute-tab-audio-background-tooltip =
     .label =
@@ -62,8 +62,8 @@ tabbrowser-mute-tab-audio-background-tooltip =
 tabbrowser-unmute-tab-audio-background-tooltip =
     .label =
         { $tabCount ->
-            [one] Stummschaltung für Tab beenden
-           *[other] Stummschaltung { $tabCount } für Tabs beenden
+            [one] Stummschaltung für Tab aufheben
+           *[other] Stummschaltung { $tabCount } für Tabs aufheben
         }
 tabbrowser-unblock-tab-audio-tooltip =
     .label =
@@ -71,6 +71,16 @@ tabbrowser-unblock-tab-audio-tooltip =
             [one] Audio des Tabs wiedergeben
            *[other] Audio der { $tabCount } Tabs wiedergeben
         }
+
+## Tooltips for tab audio control
+
+tabbrowser-unmute-tab-audio-aria-label =
+    .aria-label = Stummschaltung für Tab aufheben
+tabbrowser-mute-tab-audio-aria-label =
+    .aria-label = Tab stummschalten
+# Used to unblock a tab with audio from autoplaying
+tabbrowser-unblock-tab-audio-aria-label =
+    .aria-label = Tab wiedergeben
 
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
@@ -200,6 +210,17 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = Abbrechen
     .accesskey = A
+tab-group-editor-color-selector =
+    .aria-label = Farbe der Tap-Gruppe
+tab-group-editor-color-selector-blue = Blau
+tab-group-editor-color-selector-purple = Lila
+tab-group-editor-color-selector-cyan = Cyan
+tab-group-editor-color-selector-orange = Orange
+tab-group-editor-color-selector-yellow = Gelb
+tab-group-editor-color-selector-pink = Pink
+tab-group-editor-color-selector-green = Grün
+tab-group-editor-color-selector-gray = Grau
+tab-group-editor-color-selector-red = Rot
 tab-group-menu-header = Tab-Gruppen
 tab-context-unnamed-group =
     .label = Unbenannte Gruppe
@@ -246,3 +267,28 @@ tab-context-ungroup-tab =
            *[other] Aus Gruppen entfernen
         }
     .accesskey = e
+
+## Open/saved tab group context menu
+
+# For a tab group open in any window, clicking this will create a new
+# window and move this tab group to that new window.
+tab-group-context-move-to-new-window =
+    .label = Gruppe in neues Fenster verschieben
+# For a tab group open in a different window from the one that the
+# user is using to access the tab group menu, move that tab group into the
+# user's current window.
+tab-group-context-move-to-this-window =
+    .label = Gruppe in dieses Fenster verschieben
+# For a tab group that is open in any window, close the tab group and
+# do not save it. For a tab group that is closed but saved by the user, clicking
+# this will forget the saved tab group.
+tab-group-context-delete =
+    .label = Gruppe löschen
+# For a saved tab group that is not open in any window, open the tab group
+# in the user's current window.
+tab-group-context-open-saved-group-in-this-window =
+    .label = Gruppe in diesem Fenster öffnen
+# For a saved tab group that is not open in any window, create a new window and
+# open the tab group in that window.
+tab-group-context-open-saved-group-in-new-window =
+    .label = Gruppe in neuem Fenster öffnen

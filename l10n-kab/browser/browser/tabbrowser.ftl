@@ -72,6 +72,9 @@ tabbrowser-unblock-tab-audio-tooltip =
            *[other] Urar imesli n { $tabCount } waccaren
         }
 
+## Tooltips for tab audio control
+
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -223,3 +226,6 @@ tab-context-ungroup-tab =
            *[other] Kkes seg yigrawen
         }
     .accesskey = K
+
+## Open/saved tab group context menu
+

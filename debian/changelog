@@ -1,3 +1,13 @@
+firefox (135.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2025-07, also known as:
+    CVE-2025-1009, CVE-2025-1010, CVE-2025-1018, CVE-2025-1011,
+    CVE-2025-1012, CVE-2025-1019, CVE-2025-1013, CVE-2025-1014,
+    CVE-2025-1016, CVE-2025-1017, CVE-2025-1020.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 05 Feb 2025 06:42:43 +0900
+
 firefox (134.0.2-3) unstable; urgency=medium
 
   * mozglue/misc/StackWalk.cpp: Work around glibc issue leading to crash in

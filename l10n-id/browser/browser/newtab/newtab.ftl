@@ -120,6 +120,9 @@ newtab-menu-about-fakespot = Tentang { -fakespot-brand-name }
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Blokir
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Berhenti Mengikuti Topik
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -253,6 +256,9 @@ newtab-pocket-thumbs-up-tooltip =
 # Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
 newtab-pocket-thumbs-down-tooltip =
     .title = Bukan untuk saya
+# Used to show the user a message upon clicking the thumbs up or down buttons
+newtab-toast-thumbs-up-or-down2 =
+    .message = Terima kasih. Umpan balik Anda akan membantu kami meningkatkan umpan Anda.
 newtab-toast-thumbs-up-or-down = Terima kasih. Umpan balik Anda akan membantu kami meningkatkan umpan Anda.
 newtab-toast-dismiss-button =
     .title = Tutup
@@ -453,7 +459,27 @@ newtab-section-follow-button = Ikuti
 newtab-section-following-button = Mengikuti
 newtab-section-unfollow-button = Berhenti mengikuti
 
+## Button to block/unblock listed topics
+## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
+## e.g. Blocked the politics section of stories.
+
+newtab-section-block-button = Blokir
+newtab-section-blocked-button = Diblokir
+newtab-section-unblock-button = Buka blokir
+
 ## Confirmation modal for blocking a section
 
+newtab-section-confirm-block-section-p1 = Yakin ingin memblokir bagian ini?
+newtab-section-confirm-block-section-p2 = Bagian yang diblokir tidak akan muncul lagi di asupan Anda.
 newtab-section-block-section-button = Blokir bagian ini
 newtab-section-cancel-button = Jangan sekarang
+
+## Panel in the Customize menu section to manage followed and blocked topics
+
+newtab-section-mangage-topics-title = Topik
+newtab-section-mangage-topics-button =
+    .label = Topik yang diikuti dan diblokir
+newtab-section-mangage-topics-followed-topics-subtitle = Topik yang Diikuti
+newtab-section-mangage-topics-followed-topics-empty-state = Anda belum mengikuti topik apa pun.
+newtab-section-mangage-topics-blocked-topics-subtitle = Topik yang Diblokir
+newtab-section-mangage-topics-blocked-topics-empty-state = Anda belum memblokir topik apa pun.

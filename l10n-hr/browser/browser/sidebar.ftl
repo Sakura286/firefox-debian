@@ -3,7 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 menu-view-genai-chat =
-    .label = AI Chatbot
+    .label = UI chatbot
 menu-view-review-checker =
     .label = Provjera recenzija
 sidebar-options-menu-button =
@@ -92,7 +92,7 @@ sidebar-history-context-menu-delete-page =
 ## Labels for sidebar menu items.
 
 sidebar-menu-genai-chat-label =
-    .label = AI chatbot
+    .label = UI chatbot
 sidebar-menu-history-label =
     .label = Povijest
 sidebar-menu-synced-tabs-label =
@@ -106,6 +106,24 @@ sidebar-menu-review-checker-label =
 
 ## Tooltips for sidebar menu items.
 
+# The tooltip to show over the history icon, when history is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-history-tooltip = Otvori povijest ({ $shortcut })
+# The tooltip to show over the history icon, when history is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-history-tooltip = Zatvori povijest ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-bookmarks-tooltip = Otvori zabilješke ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-bookmarks-tooltip = Zatvori zabilješke ({ $shortcut })
+sidebar-menu-open-ai-chatbot-tooltip = Otvori UI chatbot
+sidebar-menu-close-ai-chatbot-tooltip = Zatvori UI chatbot
 
 ## Headings for sidebar menu panels.
 
@@ -115,6 +133,8 @@ sidebar-menu-history-header =
     .heading = Povijest
 sidebar-menu-syncedtabs-header =
     .heading = Kartice s drugih uređaja
+sidebar-menu-bookmarks-header =
+    .heading = Zabilješke
 sidebar-panel-header-close-button =
     .tooltiptext = Zatvori
 

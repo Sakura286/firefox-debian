@@ -72,6 +72,16 @@ tabbrowser-unblock-tab-audio-tooltip =
            *[other] Spila { $tabCount } flipa
         }
 
+## Tooltips for tab audio control
+
+tabbrowser-unmute-tab-audio-aria-label =
+    .aria-label = Kveikja á hljóði í flipa
+tabbrowser-mute-tab-audio-aria-label =
+    .aria-label = Slökkva á hljóði flipa
+# Used to unblock a tab with audio from autoplaying
+tabbrowser-unblock-tab-audio-aria-label =
+    .aria-label = Spila flipa
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -204,6 +214,17 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = Hætta við
     .accesskey = H
+tab-group-editor-color-selector =
+    .aria-label = Litur flipahóps
+tab-group-editor-color-selector-blue = Blátt
+tab-group-editor-color-selector-purple = Fjólublátt
+tab-group-editor-color-selector-cyan = Blágrænt
+tab-group-editor-color-selector-orange = Appelsínugult
+tab-group-editor-color-selector-yellow = Gult
+tab-group-editor-color-selector-pink = Bleikt
+tab-group-editor-color-selector-green = Grænt
+tab-group-editor-color-selector-gray = Grátt
+tab-group-editor-color-selector-red = Rautt
 tab-group-menu-header = Flipahópar
 tab-context-unnamed-group =
     .label = Ónefndur hópur
@@ -253,3 +274,28 @@ tab-context-ungroup-tab =
            *[other] Fjarlægja úr hópum
         }
     .accesskey = r
+
+## Open/saved tab group context menu
+
+# For a tab group open in any window, clicking this will create a new
+# window and move this tab group to that new window.
+tab-group-context-move-to-new-window =
+    .label = Færa hóp yfir í nýjan glugga
+# For a tab group open in a different window from the one that the
+# user is using to access the tab group menu, move that tab group into the
+# user's current window.
+tab-group-context-move-to-this-window =
+    .label = Færa hóp yfir í þennan glugga
+# For a tab group that is open in any window, close the tab group and
+# do not save it. For a tab group that is closed but saved by the user, clicking
+# this will forget the saved tab group.
+tab-group-context-delete =
+    .label = Eyða hópi
+# For a saved tab group that is not open in any window, open the tab group
+# in the user's current window.
+tab-group-context-open-saved-group-in-this-window =
+    .label = Opna hóp í þessum glugga
+# For a saved tab group that is not open in any window, create a new window and
+# open the tab group in that window.
+tab-group-context-open-saved-group-in-new-window =
+    .label = Opna hóp í nýjum glugga

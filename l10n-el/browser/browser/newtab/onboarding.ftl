@@ -225,7 +225,9 @@ mr2022-onboarding-set-default-subtitle = Χρησιμοποιήστε ένα π�
 mr2022-onboarding-get-started-primary-subtitle = Η πιο πρόσφατη έκδοσή μας έχει προσαρμοστεί στις ανάγκες σας, κάνοντας πιο εύκολη από ποτέ την περιήγησή σας στο διαδίκτυο. Είναι γεμάτη με λειτουργίες που πιστεύουμε ότι θα λατρέψετε.
 mr2022-onboarding-get-started-primary-button-label = Ρύθμιση σε δευτερόλεπτα
 
-## MR2022 Import Settings screen strings
+## MR2022 Get Started screen strings.
+## These strings will be used on the welcome page
+## when Firefox is already set to default and pinned.
 
 mr2022-onboarding-import-header = Αστραπιαία ρύθμιση
 mr2022-onboarding-import-subtitle = Ρυθμίστε το { -brand-short-name } όπως σας αρέσει. Προσθέστε σελιδοδείκτες, κωδικούς πρόσβασης και πολλά άλλα από το παλιό σας πρόγραμμα περιήγησης.
@@ -387,6 +389,10 @@ onboarding-new-user-survey-familiarity-based-option-4 = Το χρησιμοπο�
 onboarding-new-tabs-title = Πείτε μας πού θα θέλετε τις καρτέλες σας
 # Setup screen for vertical tabs - "Switch it up" refers to switching between horizontal and vertical tabs.
 onboarding-new-tabs-subtitle = Αλλάξτε την επιλογή ανά πάσα στιγμή από τις ρυθμίσεις της πλαϊνής γραμμής.
+# Setup screen for vertical tabs - too many tabs variation
+onboarding-many-tabs-title = Οι καρτέλες σας, με τον δικό σας τρόπο
+# Setup screen for vertical tabs - focused variation
+onboarding-focused-tabs-title = Επιλέξτε τη διάταξη καρτελών σας
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
 onboarding-new-vertical-tabs-label = Καρτέλες στο πλάι
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
@@ -430,3 +436,14 @@ onboarding-checklist-pin = Καρφίτσωμα του { -brand-short-name } σ�
 onboarding-checklist-import = Εισαγωγή από προηγούμενο πρόγραμμα περιήγησης
 onboarding-checklist-extension = Προσθήκη επέκτασης
 onboarding-checklist-sign-up = Εγγραφή ή σύνδεση σε λογαριασμό
+
+## Tab Groups feature onboarding strings
+
+tab-groups-onboarding-feature-callout-title = Δοκιμάστε τις ομάδες καρτελών για λιγότερη ακαταστασία, περισσότερη συγκέντρωση
+
+## Multi Profiles feature onboarding messages
+
+multi-profile-spotlight-title = Πείτε «γεια» στα προφίλ του { -brand-product-name }
+multi-profile-spotlight-cta = Δημιουργία προφίλ
+multi-profile-callout-title = Δημιουργήστε διαφορετικά προφίλ για εργασία και διασκέδαση
+multi-profile-callout-cta = Δημιουργία προφίλ

@@ -260,6 +260,9 @@ newtab-pocket-thumbs-up-tooltip =
 # Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
 newtab-pocket-thumbs-down-tooltip =
     .title = Inte för mig
+# Used to show the user a message upon clicking the thumbs up or down buttons
+newtab-toast-thumbs-up-or-down2 =
+    .message = Tack. Din feedback hjälper oss att förbättra ditt flöde.
 newtab-toast-thumbs-up-or-down = Tack. Din feedback hjälper oss att förbättra ditt flöde.
 newtab-toast-dismiss-button =
     .title = Ignorera
@@ -461,9 +464,27 @@ newtab-section-follow-button = Följ
 newtab-section-following-button = Följer
 newtab-section-unfollow-button = Sluta följa
 
+## Button to block/unblock listed topics
+## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
+## e.g. Blocked the politics section of stories.
+
+newtab-section-block-button = Blockera
+newtab-section-blocked-button = Blockerad
+newtab-section-unblock-button = Blockera inte
+
 ## Confirmation modal for blocking a section
 
 newtab-section-confirm-block-section-p1 = Är du säker på att du vill blockera denna sektion?
 newtab-section-confirm-block-section-p2 = Blockerad sektion kommer inte längre att visas i ditt flöde.
 newtab-section-block-section-button = Blockera denna sektion
 newtab-section-cancel-button = Inte nu
+
+## Panel in the Customize menu section to manage followed and blocked topics
+
+newtab-section-mangage-topics-title = Ämnen
+newtab-section-mangage-topics-button =
+    .label = Följda och blockerade ämnen
+newtab-section-mangage-topics-followed-topics-subtitle = Följda ämnen
+newtab-section-mangage-topics-followed-topics-empty-state = Du har inte följt några ämnen än.
+newtab-section-mangage-topics-blocked-topics-subtitle = Blockerade ämnen
+newtab-section-mangage-topics-blocked-topics-empty-state = Du har inte blockerat några ämnen än.

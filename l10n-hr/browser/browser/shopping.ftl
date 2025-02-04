@@ -185,7 +185,19 @@ shopping-survey-next-button-label = Dalje
 shopping-survey-submit-button-label = Pošalji
 shopping-survey-terms-link = Uvjeti korištenja
 shopping-survey-thanks =
-    .heading = Hvala Vam na Vašim povratnim informacijama!
+    .heading = Hvala ti na povratnim informacijama!
+
+## Shopping opted-out survey strings
+## Opt-out survey options are displayed as checkboxes and the user can select one or many.
+
+shopping-survey-opted-out-multiselect-label = Reci nam zašto si isključio/la provjeru recenzija. Ako trebaš, odaberi više odgovora.
+shopping-survey-thanks-title = Hvala ti na povratnim informacijama!
+shopping-survey-opted-out-hard-to-understand = Teško je razumjeti
+shopping-survey-opted-out-too-slow = Presporo je
+shopping-survey-opted-out-not-accurate = Nije točno
+shopping-survey-opted-out-not-helpful = Ne pomaže mi
+shopping-survey-opted-out-check-myself = Radije bih sam/a provjerio/la recenzije
+shopping-survey-opted-out-other = Drugo
 
 ## Shopping Feature Callout strings.
 ## "price tag" refers to the price tag icon displayed in the address bar to
@@ -210,7 +222,7 @@ shopping-callout-disabled-auto-open-title = Preglednik recenzija je sada standar
 shopping-callout-disabled-auto-open-subtitle = Klikni ikonu oznake cijene u adresnoj traci kad god želiš vidjeti je li možeš li vjerovati recenzijama proizvoda.
 shopping-callout-disabled-auto-open-button = Razumijem
 shopping-callout-opted-out-title = Provjera recenzija je isključena
-shopping-callout-opted-out-subtitle = Da biste ju uključili, kliknite ikonu oznake cijene u adresnoj traci i slijedite upute.
+shopping-callout-opted-out-subtitle = Za ponovno uključivanje, klikni ikonu oznake cijene u adresnoj traci i slijedi upute.
 shopping-callout-opted-out-button = Razumijem
 
 ## Onboarding message strings.

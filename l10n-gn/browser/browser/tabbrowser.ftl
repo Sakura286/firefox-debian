@@ -72,6 +72,9 @@ tabbrowser-unblock-tab-audio-tooltip =
            *[other] Emboheta { $tabCount } tendayke
         }
 
+## Tooltips for tab audio control
+
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -246,3 +249,6 @@ tab-context-ungroup-tab =
            *[other] Emboguete atykuéragui
         }
     .accesskey = R
+
+## Open/saved tab group context menu
+

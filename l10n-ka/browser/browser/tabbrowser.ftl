@@ -72,6 +72,16 @@ tabbrowser-unblock-tab-audio-tooltip =
            *[other] { $tabCount } ჩანართში ხმის გაშვება
         }
 
+## Tooltips for tab audio control
+
+tabbrowser-unmute-tab-audio-aria-label =
+    .aria-label = ჩანართის ახმოვანება
+tabbrowser-mute-tab-audio-aria-label =
+    .aria-label = ჩანართის დადუმება
+# Used to unblock a tab with audio from autoplaying
+tabbrowser-unblock-tab-audio-aria-label =
+    .aria-label = ჩანართში გაშვება
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -200,6 +210,17 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = გაუქმება
     .accesskey = ქ
+tab-group-editor-color-selector =
+    .aria-label = ჩანართის ჯგუფის ფერი
+tab-group-editor-color-selector-blue = ლურჯი
+tab-group-editor-color-selector-purple = იისფერი
+tab-group-editor-color-selector-cyan = მოცისფრო
+tab-group-editor-color-selector-orange = ნარინჯისფერი
+tab-group-editor-color-selector-yellow = ყვითელი
+tab-group-editor-color-selector-pink = ვარდისფერი
+tab-group-editor-color-selector-green = მწვანე
+tab-group-editor-color-selector-gray = რუხი
+tab-group-editor-color-selector-red = წითელი
 tab-group-menu-header = ჩანართის ჯგუფები
 tab-context-unnamed-group =
     .label = უსახელო ჯგუფი
@@ -246,3 +267,28 @@ tab-context-ungroup-tab =
            *[other] ჯგუფებიდან მოცილება
         }
     .accesskey = ც
+
+## Open/saved tab group context menu
+
+# For a tab group open in any window, clicking this will create a new
+# window and move this tab group to that new window.
+tab-group-context-move-to-new-window =
+    .label = ჯგუფის ახალ ფანჯარაში გადატანა
+# For a tab group open in a different window from the one that the
+# user is using to access the tab group menu, move that tab group into the
+# user's current window.
+tab-group-context-move-to-this-window =
+    .label = ჯგუფის ამ ფანჯარაში გადატანა
+# For a tab group that is open in any window, close the tab group and
+# do not save it. For a tab group that is closed but saved by the user, clicking
+# this will forget the saved tab group.
+tab-group-context-delete =
+    .label = ჯგუფის წაშლა
+# For a saved tab group that is not open in any window, open the tab group
+# in the user's current window.
+tab-group-context-open-saved-group-in-this-window =
+    .label = ჯგუფის გახსნა ამ ფანჯარაში
+# For a saved tab group that is not open in any window, create a new window and
+# open the tab group in that window.
+tab-group-context-open-saved-group-in-new-window =
+    .label = ჯგუფის გახსნა ახალ ფანჯარაში

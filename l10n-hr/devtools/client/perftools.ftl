@@ -62,6 +62,8 @@ perftools-button-edit-settings = Uredi postavke…
 
 perftools-thread-compositor =
     .title = Spaja različite obojene elemente na stranici
+perftools-thread-dom-worker =
+    .title = Ovo upravlja web workerima i service workerima
 
 ##
 
@@ -69,6 +71,7 @@ perftools-thread-compositor =
 ## Onboarding UI labels. These labels are displayed in the new performance panel UI, when
 ## devtools.performance.new-panel-onboarding preference is true.
 
+perftools-onboarding-message = <b>Novo</b>: { -profiler-brand-name } je sada integriran u alate za programere. <a>Saznaj više</a> o ovom moćnom novom alatu.
 
 ## Profiler presets
 

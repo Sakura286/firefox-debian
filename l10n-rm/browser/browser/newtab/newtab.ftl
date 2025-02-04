@@ -260,6 +260,9 @@ newtab-pocket-thumbs-up-tooltip =
 # Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
 newtab-pocket-thumbs-down-tooltip =
     .title = Na m’interessescha betg
+# Used to show the user a message upon clicking the thumbs up or down buttons
+newtab-toast-thumbs-up-or-down2 =
+    .message = Grazia. Tes resun ans vegn a gidar a meglierar tes pavel.
 newtab-toast-thumbs-up-or-down = Grazia. Tes resun ans vegn a gidar a meglierar tes pavel.
 newtab-toast-dismiss-button =
     .title = Serrar
@@ -460,3 +463,28 @@ newtab-topic-selection-button-pick-interests = Tscherna tes interess
 newtab-section-follow-button = Suandar
 newtab-section-following-button = Ti suondas
 newtab-section-unfollow-button = Chalar da suandar
+
+## Button to block/unblock listed topics
+## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
+## e.g. Blocked the politics section of stories.
+
+newtab-section-block-button = Bloccar
+newtab-section-blocked-button = Bloccà
+newtab-section-unblock-button = Debloccar
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = Vuls ti propi bloccar questa secziun?
+newtab-section-confirm-block-section-p2 = La secziun bloccada na vegn pli a cumparair en tes feed.
+newtab-section-block-section-button = Bloccar questa secziun
+newtab-section-cancel-button = Betg ussa
+
+## Panel in the Customize menu section to manage followed and blocked topics
+
+newtab-section-mangage-topics-title = Temas
+newtab-section-mangage-topics-button =
+    .label = Temas suandads e bloccads
+newtab-section-mangage-topics-followed-topics-subtitle = Temas suandads
+newtab-section-mangage-topics-followed-topics-empty-state = Ti na suondas anc nagins temas.
+newtab-section-mangage-topics-blocked-topics-subtitle = Temas bloccads
+newtab-section-mangage-topics-blocked-topics-empty-state = Ti n’has anc bloccà nagins temas.

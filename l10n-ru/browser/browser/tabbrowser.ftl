@@ -79,6 +79,16 @@ tabbrowser-unblock-tab-audio-tooltip =
            *[many] Воспроизвести звук { $tabCount } вкладок
         }
 
+## Tooltips for tab audio control
+
+tabbrowser-unmute-tab-audio-aria-label =
+    .aria-label = Восстановить звук во вкладке
+tabbrowser-mute-tab-audio-aria-label =
+    .aria-label = Убрать звук во вкладке
+# Used to unblock a tab with audio from autoplaying
+tabbrowser-unblock-tab-audio-aria-label =
+    .aria-label = Воспроизвести звук во вкладке
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -222,6 +232,17 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = Отмена
     .accesskey = С
+tab-group-editor-color-selector =
+    .aria-label = Цвет группы вкладок
+tab-group-editor-color-selector-blue = Синий
+tab-group-editor-color-selector-purple = Фиолетовый
+tab-group-editor-color-selector-cyan = Бирюзовый
+tab-group-editor-color-selector-orange = Оранжевый
+tab-group-editor-color-selector-yellow = Жёлтый
+tab-group-editor-color-selector-pink = Розовый
+tab-group-editor-color-selector-green = Зелёный
+tab-group-editor-color-selector-gray = Серый
+tab-group-editor-color-selector-red = Красный
 tab-group-menu-header = Группы вкладок
 tab-context-unnamed-group =
     .label = Безымянная группа
@@ -274,3 +295,28 @@ tab-context-ungroup-tab =
            *[many] Удалить из групп
         }
     .accesskey = к
+
+## Open/saved tab group context menu
+
+# For a tab group open in any window, clicking this will create a new
+# window and move this tab group to that new window.
+tab-group-context-move-to-new-window =
+    .label = Переместить группу в новое окно
+# For a tab group open in a different window from the one that the
+# user is using to access the tab group menu, move that tab group into the
+# user's current window.
+tab-group-context-move-to-this-window =
+    .label = Переместить группу в это окно
+# For a tab group that is open in any window, close the tab group and
+# do not save it. For a tab group that is closed but saved by the user, clicking
+# this will forget the saved tab group.
+tab-group-context-delete =
+    .label = Удалить группу
+# For a saved tab group that is not open in any window, open the tab group
+# in the user's current window.
+tab-group-context-open-saved-group-in-this-window =
+    .label = Открыть группу в этом окне
+# For a saved tab group that is not open in any window, create a new window and
+# open the tab group in that window.
+tab-group-context-open-saved-group-in-new-window =
+    .label = Открыть группу в новом окне

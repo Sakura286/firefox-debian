@@ -44,6 +44,16 @@ tabbrowser-unmute-tab-audio-background-tooltip =
 tabbrowser-unblock-tab-audio-tooltip =
     .label = 播放 { $tabCount } 個分頁的音效
 
+## Tooltips for tab audio control
+
+tabbrowser-unmute-tab-audio-aria-label =
+    .aria-label = 取消分頁靜音
+tabbrowser-mute-tab-audio-aria-label =
+    .aria-label = 分頁靜音
+# Used to unblock a tab with audio from autoplaying
+tabbrowser-unblock-tab-audio-aria-label =
+    .aria-label = 播放分頁
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -170,6 +180,17 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = 取消
     .accesskey = C
+tab-group-editor-color-selector =
+    .aria-label = 分頁群組色彩
+tab-group-editor-color-selector-blue = 藍色
+tab-group-editor-color-selector-purple = 紫色
+tab-group-editor-color-selector-cyan = 青色
+tab-group-editor-color-selector-orange = 橘色
+tab-group-editor-color-selector-yellow = 黃色
+tab-group-editor-color-selector-pink = 粉紅色
+tab-group-editor-color-selector-green = 綠色
+tab-group-editor-color-selector-gray = 灰色
+tab-group-editor-color-selector-red = 紅色
 tab-group-menu-header = 分頁群組
 tab-context-unnamed-group =
     .label = 未命名群組
@@ -216,3 +237,28 @@ tab-context-ungroup-tab =
            *[other] 從群組移除
         }
     .accesskey = R
+
+## Open/saved tab group context menu
+
+# For a tab group open in any window, clicking this will create a new
+# window and move this tab group to that new window.
+tab-group-context-move-to-new-window =
+    .label = 將群組移動至新視窗
+# For a tab group open in a different window from the one that the
+# user is using to access the tab group menu, move that tab group into the
+# user's current window.
+tab-group-context-move-to-this-window =
+    .label = 將群組移動至此視窗
+# For a tab group that is open in any window, close the tab group and
+# do not save it. For a tab group that is closed but saved by the user, clicking
+# this will forget the saved tab group.
+tab-group-context-delete =
+    .label = 刪除群組
+# For a saved tab group that is not open in any window, open the tab group
+# in the user's current window.
+tab-group-context-open-saved-group-in-this-window =
+    .label = 在此視窗開啟群組
+# For a saved tab group that is not open in any window, create a new window and
+# open the tab group in that window.
+tab-group-context-open-saved-group-in-new-window =
+    .label = 用新視窗開啟群組

@@ -72,6 +72,9 @@ tabbrowser-unblock-tab-audio-tooltip =
            *[other] Reproducir { $tabCount } pestañas
         }
 
+## Tooltips for tab audio control
+
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -247,3 +250,6 @@ tab-context-ungroup-tab =
            *[other] Eliminar de grupos
         }
     .accesskey = R
+
+## Open/saved tab group context menu
+

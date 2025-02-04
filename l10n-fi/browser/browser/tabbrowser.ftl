@@ -72,6 +72,9 @@ tabbrowser-unblock-tab-audio-tooltip =
            *[other] Toista { $tabCount } välilehden äänet
         }
 
+## Tooltips for tab audio control
+
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -200,8 +203,10 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = Peruuta
     .accesskey = P
+tab-group-menu-header = Välilehtiryhmät
 tab-context-unnamed-group =
     .label = Nimetön ryhmä
+tab-group-name-default = Nimetön ryhmä
 
 ## Variables:
 ##  $tabCount (Number): the number of tabs that are affected by the action.
@@ -247,3 +252,28 @@ tab-context-ungroup-tab =
            *[other] Poista ryhmistä
         }
     .accesskey = r
+
+## Open/saved tab group context menu
+
+# For a tab group open in any window, clicking this will create a new
+# window and move this tab group to that new window.
+tab-group-context-move-to-new-window =
+    .label = Siirrä ryhmä uuteen ikkunaan
+# For a tab group open in a different window from the one that the
+# user is using to access the tab group menu, move that tab group into the
+# user's current window.
+tab-group-context-move-to-this-window =
+    .label = Siirrä ryhmä tähän ikkunaan
+# For a tab group that is open in any window, close the tab group and
+# do not save it. For a tab group that is closed but saved by the user, clicking
+# this will forget the saved tab group.
+tab-group-context-delete =
+    .label = Poista ryhmä
+# For a saved tab group that is not open in any window, open the tab group
+# in the user's current window.
+tab-group-context-open-saved-group-in-this-window =
+    .label = Avaa ryhmä tässä ikkunassa
+# For a saved tab group that is not open in any window, create a new window and
+# open the tab group in that window.
+tab-group-context-open-saved-group-in-new-window =
+    .label = Avaa ryhmä uudessa ikkunassa

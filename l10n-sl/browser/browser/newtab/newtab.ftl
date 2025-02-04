@@ -259,6 +259,9 @@ newtab-pocket-thumbs-up-tooltip =
 # Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
 newtab-pocket-thumbs-down-tooltip =
     .title = Ni zame
+# Used to show the user a message upon clicking the thumbs up or down buttons
+newtab-toast-thumbs-up-or-down2 =
+    .message = Hvala. Povratne informacije nam bodo pomagale izboljšati vaš vir.
 newtab-toast-thumbs-up-or-down = Hvala. Povratne informacije nam bodo pomagale izboljšati vaš vir.
 newtab-toast-dismiss-button =
     .title = Skrij
@@ -462,9 +465,27 @@ newtab-section-follow-button = Sledi
 newtab-section-following-button = Sledite
 newtab-section-unfollow-button = Nehaj slediti
 
+## Button to block/unblock listed topics
+## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
+## e.g. Blocked the politics section of stories.
+
+newtab-section-block-button = Prepovej
+newtab-section-blocked-button = Prepovedano
+newtab-section-unblock-button = Dovoli
+
 ## Confirmation modal for blocking a section
 
 newtab-section-confirm-block-section-p1 = Ali ste prepričani, da želite blokirati ta razdelek?
 newtab-section-confirm-block-section-p2 = Blokirani razdelek se ne bo več prikazoval v vašem viru.
 newtab-section-block-section-button = Blokiraj ta razdelek
 newtab-section-cancel-button = Ne zdaj
+
+## Panel in the Customize menu section to manage followed and blocked topics
+
+newtab-section-mangage-topics-title = Teme
+newtab-section-mangage-topics-button =
+    .label = Spremljane in prepovedane teme
+newtab-section-mangage-topics-followed-topics-subtitle = Spremljane teme
+newtab-section-mangage-topics-followed-topics-empty-state = Ne spremljate še nobene teme.
+newtab-section-mangage-topics-blocked-topics-subtitle = Prepovedane teme
+newtab-section-mangage-topics-blocked-topics-empty-state = Prepovedali niste še nobene teme.

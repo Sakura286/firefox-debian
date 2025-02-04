@@ -14,17 +14,23 @@ experimental-features-devtools-compatibility-panel =
     .label = Alati za programere: ploča kompatibilnosti
 # "Service Worker" is an API name and is usually not translated.
 experimental-features-devtools-serviceworker-debugger-support =
-    .label = Alati za programere: Otklanjanje grešaka pomoću Service Worker
+    .label = Alati za programere: Otklanjanje grešaka pomoću Service workera
 # "Service Worker" is an API name and is usually not translated.
 experimental-features-devtools-serviceworker-debugger-support-description = Omogućuje eksperimentalnu podršku za Service Workers na ploči „Ispravljač grešaka”. Ova funkcija može usporiti programerske alate i povećati potrošnju memorije.
 experimental-features-webrtc-global-mute-toggles-description = Dodaj WebRTC indikatoru za globalno dijeljenje kontrole koje korisnicima omogućuju da globalno isključe mikrofon i kameru.
 # JS JIT Warp project
 experimental-features-js-warp =
     .label = JavaScript JIT: Warp
+# Search during IME
+experimental-features-ime-search =
+    .label = Adresna traka: prikaži rezultate tijekom sastavljanja pomoću IME-a
+experimental-features-ime-search-description = IME (Input Method Editor) je alat koji omogućuje unos složenih simbola, poput onih koji se koriste u istočnoazijskim ili indijskim pisanim jezicima pomoću standardne tipkovnice. Aktiviranjem ovog eksperimenta prozor s adresnom trakom će ostati otvoren, prikazujući rezultate pretraživanja i prijedloge, dok će se za unos teksta koristiti IME. Imaj na umu da će IME možda prikazati prozor koji prekriva rezultate adresne trake, stoga se ova postavka preporučuje samo za IME koji ne koristi ovu vrstu prozora.
 # Auto Picture-in-Picture
 experimental-features-auto-pip =
     .label = Slika-u-slici: automatsko otvaranje pri mijenjanju kartice
 experimental-features-auto-pip-description = Aktiviraj „Slika-u-slici” za aktivna videa prilikom mijenjanja kartica.
+genai-settings-chat-title =
+    .label = UI chatbot
 # Updated sidebar settings
 sidebar-title =
     .label = Bočna traka

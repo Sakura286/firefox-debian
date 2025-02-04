@@ -120,6 +120,9 @@ newtab-menu-about-fakespot = Пра { -fakespot-brand-name }
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Блакаваць
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Адпісацца ад тэмы
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -257,6 +260,9 @@ newtab-pocket-thumbs-up-tooltip =
 # Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
 newtab-pocket-thumbs-down-tooltip =
     .title = Не для мяне
+# Used to show the user a message upon clicking the thumbs up or down buttons
+newtab-toast-thumbs-up-or-down2 =
+    .message = Дзякуй. Ваш водгук дапаможа нам палепшыць вашу стужку.
 newtab-toast-thumbs-up-or-down = Дзякуй. Ваш водгук дапаможа нам палепшыць вашу стужку.
 newtab-toast-dismiss-button =
     .title = Схаваць
@@ -458,3 +464,28 @@ newtab-topic-selection-button-pick-interests = Выберыце свае зац�
 newtab-section-follow-button = Падпісацца
 newtab-section-following-button = Падпісаны
 newtab-section-unfollow-button = Адпісацца
+
+## Button to block/unblock listed topics
+## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
+## e.g. Blocked the politics section of stories.
+
+newtab-section-block-button = Блакаваць
+newtab-section-blocked-button = Заблакаваны
+newtab-section-unblock-button = Разблакаваць
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = Вы сапраўды хочаце заблакаваць гэты раздзел?
+newtab-section-confirm-block-section-p2 = Заблакаваны раздзел больш не будзе з'яўляцца ў вашай стужцы.
+newtab-section-block-section-button = Заблакаваць гэты раздзел
+newtab-section-cancel-button = Не зараз
+
+## Panel in the Customize menu section to manage followed and blocked topics
+
+newtab-section-mangage-topics-title = Тэмы
+newtab-section-mangage-topics-button =
+    .label = Тэмы, на якія вы падпісаліся, і заблакаваныя тэмы
+newtab-section-mangage-topics-followed-topics-subtitle = Тэмы, на якія вы падпісаліся
+newtab-section-mangage-topics-followed-topics-empty-state = Вы яшчэ не падпісаліся ні на адну тэму.
+newtab-section-mangage-topics-blocked-topics-subtitle = Заблакаваныя тэмы
+newtab-section-mangage-topics-blocked-topics-empty-state = Вы яшчэ не заблакавалі ніводнай тэмы.

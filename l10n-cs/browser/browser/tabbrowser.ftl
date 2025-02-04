@@ -79,6 +79,16 @@ tabbrowser-unblock-tab-audio-tooltip =
            *[other] Spustit v { $tabCount } panelech přehrávání
         }
 
+## Tooltips for tab audio control
+
+tabbrowser-unmute-tab-audio-aria-label =
+    .aria-label = Zapne zvuk panelu
+tabbrowser-mute-tab-audio-aria-label =
+    .aria-label = Vypne zvuk panelu
+# Used to unblock a tab with audio from autoplaying
+tabbrowser-unblock-tab-audio-aria-label =
+    .aria-label = Spustí v panelu přehrávání
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -249,6 +259,17 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = Zrušit
     .accesskey = Z
+tab-group-editor-color-selector =
+    .aria-label = Barva skupiny panelů
+tab-group-editor-color-selector-blue = Modrá
+tab-group-editor-color-selector-purple = Fialová
+tab-group-editor-color-selector-cyan = Azurová
+tab-group-editor-color-selector-orange = Oranžová
+tab-group-editor-color-selector-yellow = Žlutá
+tab-group-editor-color-selector-pink = Růžová
+tab-group-editor-color-selector-green = Zelená
+tab-group-editor-color-selector-gray = Šedivý
+tab-group-editor-color-selector-red = Červená
 tab-group-menu-header = Skupiny panelů
 tab-context-unnamed-group =
     .label = Nepojmenovaná skupina
@@ -304,3 +325,28 @@ tab-context-ungroup-tab =
            *[other] Odebrat ze skupin
         }
     .accesskey = d
+
+## Open/saved tab group context menu
+
+# For a tab group open in any window, clicking this will create a new
+# window and move this tab group to that new window.
+tab-group-context-move-to-new-window =
+    .label = Přesunout skupinu do nového okna
+# For a tab group open in a different window from the one that the
+# user is using to access the tab group menu, move that tab group into the
+# user's current window.
+tab-group-context-move-to-this-window =
+    .label = Přesunout skupinu do tohoto okna
+# For a tab group that is open in any window, close the tab group and
+# do not save it. For a tab group that is closed but saved by the user, clicking
+# this will forget the saved tab group.
+tab-group-context-delete =
+    .label = Smazat skupinu
+# For a saved tab group that is not open in any window, open the tab group
+# in the user's current window.
+tab-group-context-open-saved-group-in-this-window =
+    .label = Otevřít skupinu v tomto okně
+# For a saved tab group that is not open in any window, create a new window and
+# open the tab group in that window.
+tab-group-context-open-saved-group-in-new-window =
+    .label = Otevřít skupinu v novém okně

@@ -72,6 +72,9 @@ tabbrowser-unblock-tab-audio-tooltip =
            *[other] { $tabCount } ٹیباں چلاؤ
         }
 
+## Tooltips for tab audio control
+
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -202,3 +205,6 @@ tab-group-editor-cancel =
 tab-group-editor-done =
     .label = تھی ڳیا
     .accessKey = D
+
+## Open/saved tab group context menu
+

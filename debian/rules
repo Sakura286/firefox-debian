@@ -118,7 +118,7 @@ ifneq (,$(filter mips%,$(DEB_HOST_ARCH)))
 endif
 
 ifeq (default,$(origin CC))
-ifeq (,$(filter $(DIST),bullseye bookworm))
+ifneq (,$(filter-out bullseye bookworm,$(DIST)))
 CC := clang
 else
 ifeq ($(DIST),bookworm)
@@ -129,7 +129,7 @@ endif
 endif
 endif
 ifeq (default,$(origin CXX))
-ifeq (,$(filter $(DIST),bullseye bookworm))
+ifneq (,$(filter-out bullseye bookworm,$(DIST)))
 CXX := clang++
 else
 ifeq ($(DIST),bookworm)
@@ -158,12 +158,6 @@ ifneq (,$(filter mips mipsel,$(DEB_HOST_ARCH)))
 CONFIGURE_FLAGS += --disable-jit
 endif
 
-# Work around https://sourceware.org/bugzilla/show_bug.cgi?id=30578
-ifneq (,$(filter trixie,$(DIST)))
-ifneq (,$(filter amd64,$(DEB_HOST_ARCH)))
-CFLAGS += -DFFMPEG_DISABLE_INLINE_ASM
-endif
-endif
 RUSTFLAGS = --remap-path-prefix=$(CURDIR)=.
 
 EXPORTS := CC CXX CFLAGS CXXFLAGS CPPFLAGS LDFLAGS MOZILLA_OFFICIAL RUSTFLAGS

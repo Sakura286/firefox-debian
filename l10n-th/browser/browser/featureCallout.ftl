@@ -59,3 +59,38 @@ split-dismiss-button-dont-show-option-label = ไม่ต้องแสดง�
 split-dismiss-button-show-fewer-option-label = แสดงคำแนะนำน้อยลง
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = จัดการการตั้งค่า
+
+## Sidebar Strings
+
+sidebar-button-callout-title = แสดงชื่อแท็บในแถบข้าง
+sidebar-button-callout-subtitle = ใช้ปุ่มแถบข้างเพื่อขยายแถบข้างเพื่อให้คุณสามารถเห็นชื่อแท็บได้
+
+## Sidebar Callout Survey Strings
+
+sidebar-callout-survey-title = ช่วยปรับปรุง { -brand-short-name }
+sidebar-callout-survey-satisfaction-question = คุณพอใจกับประสบการณ์การใช้แถบข้างใน { -brand-short-name } มากแค่ไหน?
+sidebar-callout-survey-privacy-notice-link = ประกาศความเป็นส่วนตัว
+sidebar-callout-survey-very-satisfied = พึงพอใจมาก
+sidebar-callout-survey-satisfied = พึงพอใจ
+sidebar-callout-survey-neutral = เป็นกลาง
+sidebar-callout-survey-dissatisfied-2 = ไม่พอใจ
+sidebar-callout-survey-very-dissatisfied-2 = ไม่พอใจมาก
+sidebar-callout-survey-dont-use-it = ฉันไม่ได้ใช้มัน
+sidebar-callout-survey-productive-question =
+    คุณเห็นด้วยหรือไม่เห็นด้วยกับคำกล่าวนี้มากแค่ไหน:<br/>
+    “แถบข้างใน { -brand-short-name } ช่วยให้ฉันทำงานได้คล่องตัวมากขึ้น”?
+sidebar-callout-survey-strongly-agree = เห็นด้วยอย่างยิ่ง
+sidebar-callout-survey-agree = เห็นด้วย
+sidebar-callout-survey-disagree = ไม่เห็นด้วย
+sidebar-callout-survey-strongly-disagree = ไม่เห็นด้วยอย่างยิ่ง
+sidebar-callout-survey-features-question = ต่อไปนี้คือคุณลักษณะสำหรับแถบข้างที่อาจจะมีในอนาคต อยากทราบว่าคุณลักษณะที่จะช่วยเพิ่มประสิทธิภาพการทำงานของคุณใน { -brand-short-name } ได้มากที่สุดคือคุณลักษณะใด?
+sidebar-callout-survey-split-view = ดูสองเว็บไซต์ได้พร้อมกันในครั้งเดียว ด้วยมุมมองแยกแบบเรียงข้างกัน
+sidebar-callout-survey-keep-website-open = เปิดเว็บไซต์ เช่น อีเมล หรือปฏิทิน ทิ้งไว้ในแถบข้างขณะที่คุณเรียกดู
+sidebar-callout-survey-saved-websites-2 = เข้าถึงที่คั่นหน้าของคุณได้อย่างรวดเร็ว
+sidebar-callout-survey-none-of-above = ไม่มีข้อใดข้างต้น
+sidebar-callout-survey-submit = ส่ง
+sidebar-callout-survey-thank-you = ขอบคุณสำหรับข้อคิดเห็นของคุณ!
+sidebar-genai-survey-satisfaction-question = คุณพอใจกับการเข้าถึงบอตสนทนา AI ในแถบข้างมากแค่ไหน?
+sidebar-genai-survey-productive-question =
+    คุณเห็นด้วยหรือไม่เห็นด้วยกับคำกล่าวนี้มากแค่ไหน:<br/>
+    “บอตสนทนา AI ในแถบข้างช่วยให้ฉันทำงานได้คล่องตัวมากขึ้น”?

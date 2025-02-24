@@ -304,6 +304,13 @@ root-certificate-succession-infobar-secondary-button =
     .label = Pózdźej
     .accesskey = P
 
+## Root Certificate Succession Windows Background Notification
+
+root-certificate-windows-background-notification-title = Sćo zapasł wažnu aktualizaciju { -brand-short-name }
+root-certificate-windows-background-notification-subtitle = Źěle wobglědowaka skóro wěcej njefunkcioněruju, jolic njeaktualizěrujośo. Něnto jo dobry cas, aby naše nejnowše a funkcije dostał.
+root-certificate-windows-background-notification-learn-more-button = Dalšne informacije
+root-certificate-windows-background-notification-update-button = { -brand-short-name } aktualizěrowaś
+
 ## FxA Menu Message variants
 
 fxa-menu-message-close-button =
@@ -322,3 +329,23 @@ fxa-menu-message-backup-sync-collapsed-text = Daty synchronizěrowaś a zawěsć
 fxa-menu-message-mobile-primary-text = Sćelśo rejtariki na telefon
 fxa-menu-message-mobile-secondary-text = Cyńśo tam dalej, źož sćo ned zastał, gaž swóje rejtariki z mobilnym rědom synchronizěrujośo.
 fxa-menu-message-mobile-collapsed-text = Ze swójim telefonom synchronizěrowaś
+
+## Multi-CTA Fox Doodle Spotlight
+
+multi-cta-fox-doodle-title = Witajśo slědk
+multi-cta-fox-doodle-set-default-checkbox = { -brand-short-name } k swójomu standardnemu wobglědowakoju cyniś
+multi-cta-fox-doodle-pin-startmenu-checkbox = Pśipějśo { -brand-short-name } k startowemu menijoju
+multi-cta-fox-doodle-pin-checkbox =
+    { PLATFORM() ->
+        [macos] { -brand-short-name } w doku wóstajiś
+       *[other] Pśipějśo { -brand-short-name } k nadawkowej rědce
+    }
+multi-cta-fox-doodle-start-browsing-primary-button-label = Pśeglědowanje zachopiś
+multi-cta-fox-doodle-main-browser-primary-button-label = { -brand-short-name } ku głownemu wobglědowakoju cyniś
+multi-cta-fox-doodle-quick-reminder-subtitle = How jo krotke dopomnjeśe, až móžośo swój nejlubšy wobglědowak z fokusom na priwatnosć jano kliknjenje pśec měś.
+multi-cta-fox-doodle-privacy-focused-subtitle =
+    { PLATFORM() ->
+        [macos] Źaržćo swój nejlubšy wobglědowak z fokusom na priwatnosć jano jedno kliknjenje pšec. Nastajśo { -brand-short-name } ako swój standardny wobglědowak za wócynjanje wótkazow a źaržćo jen w swójom doku.
+       *[other] Źaržćo swój nejlubšy wobglědowak z fokusom na priwatnosć jano jedno kliknjenje pšec. Nastajśo { -brand-short-name } ako swój standardny wobglědowak za wócynjanje wótkazow a pśipnějśo jen na swóju nadawkowu rědku.
+    }
+multi-cta-fox-doodle-msix-privacy-focused-subtitle = Źaržćo swój nejlubšy wobglědowak z fokusom na priwatnosć jano jedno kliknjenje pšec. Nastajśo { -brand-short-name } ako swój standardny wobglědowak za wócynjanje wótkazow a pśipnějśo jen na swóju nadawkowu rědku a startowy meni.

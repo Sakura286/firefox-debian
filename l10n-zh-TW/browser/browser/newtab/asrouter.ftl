@@ -90,7 +90,7 @@ cfr-whatsnew-release-notes-link-text = 閱讀發行公告
 #   $date (Datetime) - The date we began recording the count of blocked trackers
 cfr-doorhanger-milestone-heading2 =
     { $blockedCount ->
-       *[other] 自 { DATETIME($date, month: "long", year: "numeric") } 起，{ -brand-short-name } 已封鎖超過 <b>{ $blockedCount }</b> 組追蹤器！
+       *[other] 自 { DATETIME($date, month: "long", year: "numeric") }起，{ -brand-short-name } 已封鎖超過 <b>{ $blockedCount }</b> 組追蹤器！
     }
 cfr-doorhanger-milestone-ok-button = 檢視全部
     .accesskey = S
@@ -295,6 +295,13 @@ root-certificate-succession-infobar-secondary-button =
     .label = 以後再更新
     .accesskey = L
 
+## Root Certificate Succession Windows Background Notification
+
+root-certificate-windows-background-notification-title = 您還沒有安裝 { -brand-short-name } 的重大更新
+root-certificate-windows-background-notification-subtitle = 若不更新的話，瀏覽器有部分功能將無法繼續使用。是時候更新，取得最新保護與功能了！
+root-certificate-windows-background-notification-learn-more-button = 更多資訊
+root-certificate-windows-background-notification-update-button = 更新 { -brand-short-name }
+
 ## FxA Menu Message variants
 
 fxa-menu-message-close-button =
@@ -313,3 +320,23 @@ fxa-menu-message-backup-sync-collapsed-text = 同步並備份資料
 fxa-menu-message-mobile-primary-text = 傳送分頁到手機
 fxa-menu-message-mobile-secondary-text = 將分頁同步到行動裝置上後，就可以從中斷的地方立即繼續瀏覽。
 fxa-menu-message-mobile-collapsed-text = 與手機同步
+
+## Multi-CTA Fox Doodle Spotlight
+
+multi-cta-fox-doodle-title = 歡迎回來
+multi-cta-fox-doodle-set-default-checkbox = 將 { -brand-short-name } 設為預設瀏覽器
+multi-cta-fox-doodle-pin-startmenu-checkbox = 將 { -brand-short-name } 釘選到開始選單
+multi-cta-fox-doodle-pin-checkbox =
+    { PLATFORM() ->
+        [macos] 將 { -brand-short-name } 放置於 Dock
+       *[other] 將 { -brand-short-name } 釘選到工具列
+    }
+multi-cta-fox-doodle-start-browsing-primary-button-label = 開始上網
+multi-cta-fox-doodle-main-browser-primary-button-label = 將 { -brand-short-name } 設為我的主要瀏覽器
+multi-cta-fox-doodle-quick-reminder-subtitle = 小提醒：您可以把最愛的隱私保護瀏覽器釘選起來，點一下即可開啟。
+multi-cta-fox-doodle-privacy-focused-subtitle =
+    { PLATFORM() ->
+        [macos] 把您最愛的隱私保護瀏覽器保留起來，點一下即可開啟。將 { -brand-short-name } 設定為您的預設瀏覽器，並放置於 Dock。
+       *[other] 把您最愛的隱私保護瀏覽器保留起來，點一下即可開啟。將 { -brand-short-name } 設定為您的預設瀏覽器，並釘選至工具列。
+    }
+multi-cta-fox-doodle-msix-privacy-focused-subtitle = 把您最愛的隱私保護瀏覽器保留起來，點一下即可開啟。將 { -brand-short-name } 設定為您的預設瀏覽器，並釘選至工具列與開始選單。

@@ -2,6 +2,8 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+sidebar-options-menu-button =
+    .title = Otwórz menu
 
 ## Labels for sidebar history panel
 
@@ -56,12 +58,6 @@ sidebar-visibility-setting-always-show =
     .label = Rozwiń i zwiń panel boczny
 sidebar-visibility-setting-hide-sidebar =
     .label = Wyświetl i ukryj panel boczny
-sidebar-customize-settings-header =
-    .label = Ustawienia panelu bocznego
-sidebar-visibility-always-show =
-    .label = Zawsze wyświetlaj
-sidebar-visibility-hide-sidebar =
-    .label = Ukryj panel boczny
 
 ## Labels for sidebar context menu items
 
@@ -100,6 +96,25 @@ sidebar-menu-bookmarks-label =
 sidebar-menu-customize-label =
     .label = Dostosuj panel boczny
 
+## Tooltips for sidebar menu items.
+
+# The tooltip to show over the history icon, when history is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-history-tooltip = Otwórz historię ({ $shortcut })
+# The tooltip to show over the history icon, when history is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-history-tooltip = Zamknij historię ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-bookmarks-tooltip = Otwórz zakładki ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-bookmarks-tooltip = Zamknij zakładki ({ $shortcut })
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -108,6 +123,8 @@ sidebar-menu-history-header =
     .heading = Historia
 sidebar-menu-syncedtabs-header =
     .heading = Karty z innych urządzeń
+sidebar-menu-bookmarks-header =
+    .heading = Zakładki
 sidebar-panel-header-close-button =
     .tooltiptext = Zamknij
 
@@ -125,6 +142,9 @@ sidebar-syncedtabs-title = Karty z innych urządzeń
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = Zamknij kartę na „{ $deviceName }”
+show-sidebars =
+    .tooltiptext = Wyświetl panele boczne
+    .label = Panele boczne
 
 ## Tooltips for the sidebar toolbar widget.
 
@@ -139,4 +159,24 @@ sidebar-widget-show-sidebar =
     .label = Panele boczne
 sidebar-widget-hide-sidebar =
     .tooltiptext = Ukryj panel boczny
+    .label = Panele boczne
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-expand-sidebar2 =
+    .tooltiptext = Rozwiń panel boczny ({ $shortcut })
+    .label = Panele boczne
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-collapse-sidebar2 =
+    .tooltiptext = Zwiń panel boczny ({ $shortcut })
+    .label = Panele boczne
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-show-sidebar2 =
+    .tooltiptext = Wyświetl panel boczny ({ $shortcut })
+    .label = Panele boczne
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-hide-sidebar2 =
+    .tooltiptext = Ukryj panel boczny ({ $shortcut })
     .label = Panele boczne

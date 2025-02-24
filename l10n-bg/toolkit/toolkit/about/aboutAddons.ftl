@@ -310,7 +310,7 @@ release-notes-addon-button = Бележки към изданието
 permissions-addon-button = Права
 extension-enabled-heading = Включени
 extension-disabled-heading = Изключени
-theme-enabled-heading = Активна
+theme-enabled-heading = Включена
 theme-disabled-heading2 = Запазени теми
 plugin-enabled-heading = Активни
 plugin-disabled-heading = Изключени
@@ -355,11 +355,11 @@ addon-detail-reviews-link =
 
 # Variables:
 #   $addon (string) - Name of the add-on
-pending-uninstall-description = <span data-l10n-name="addon-name">{ $addon }</span> е премахнато.
+pending-uninstall-description = Разширението <span data-l10n-name="addon-name">{ $addon }</span> е премахнато.
 # Variables:
 #   $addon (string) - Name of the add-on
 pending-uninstall-description2 =
-    .message = { $addon } е премахнато.
+    .message = Разширението { $addon } е премахнато.
 pending-uninstall-undo-button = Отменяне
 addon-detail-updates-label = Автоматично обновяване
 addon-detail-updates-radio-default = Стандартно
@@ -424,7 +424,7 @@ recommended-theme-1 = Чувствате се креативни? <a data-l10n-n
 
 ## Page headings
 
-extension-heading = Управлявайте вашите разширения
+extension-heading = Управление на разширения
 theme-heading = Управление на теми
 plugin-heading = Управление на приставки
 dictionary-heading = Управление на речници

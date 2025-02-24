@@ -7,6 +7,9 @@ sanitize-prefs2 =
     .style = min-width: 34em
 sanitize-prefs-style =
     .style = width: 17em
+sanitize-dialog-title2 =
+    .title = Escafar las donadas de navegacion e los cookies
+    .style = min-width: 34em
 sanitize-dialog-title =
     .title = Voidar l'istoric recent
     .style = min-width: 34em
@@ -37,6 +40,10 @@ clear-time-duration-value-last-2-hours =
     .label = las darrièras doas oras
 clear-time-duration-value-last-4-hours =
     .label = las darrièras quatre oras
+# Variables:
+#   $midnightTime (String) - Time of midnight (00:00 hours) - to inform the user that history will be cleared after midnight
+clear-time-duration-value-since-midnight =
+    .label = dempuèi { $midnightTime }
 clear-time-duration-value-today =
     .label = Uèi
 clear-time-duration-value-everything =

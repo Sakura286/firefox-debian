@@ -43,6 +43,10 @@ genai-prompts-quiz =
 genai-prompts-explain =
     .label = Erkläre das
     .value = Bitte erkläre die Schlüsselkonzepte in dieser Auswahl in einfachen Worten. Gib auch Beispiele.
+# Prompt purpose: writing tool that helps users with spelling and grammar mistakes and produce a response that identifies errors and rewrites the inputted text correctly
+genai-prompts-proofread =
+    .label = Korrekturlesen
+    .value = Bitte lies die Auswahl auf Rechtschreibung und Grammatik Korrektur. Identifiziere alle Fehler und stelle eine korrigierte Version des Textes zur Verfügung. Behalte die Bedeutung und Richtigkeit bei. Gib als Ausgabe zuerst eine Liste der vorgeschlagenen Korrekturen, dann eine finale, korrigierte Version des Textes.
 # This prompt is added to the beginning of selection prompts sent to a chatbot.
 # $tabTitle (string) - title of the webpage
 # $selection (string) - selected text
@@ -60,6 +64,25 @@ genai-input-ask-generic =
 # $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = { $provider } fragen…
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning-generic =
+    .heading = KI-Chatbot erhält nicht Ihre vollständige Auswahl
+    .message =
+        { $selectionLength ->
+            [one] Sie haben ein Zeichen gewählt. Die Anzahl an Zeichen, die wir an den KI-Chatbot senden können, ist etwa { $maxLength }.
+           *[other] Sie haben { $selectionLength } Zeichen gewählt. Die Anzahl an Zeichen, die wir an den KI-Chatbot senden können, ist etwa { $maxLength }.
+        }
+# $provider (string) - name of the provider
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning =
+    .heading = { $provider } erhält nicht Ihre vollständige Auswahl
+    .message =
+        { $selectionLength ->
+            [one] Sie haben ein Zeichen gewählt. Die Anzahl an Zeichen, die wir an { $provider } senden können, ist ewa { $maxLength }.
+           *[other] Sie haben { $selectionLength } Zeichen gewählt. Die Anzahl an Zeichen, die wir an { $provider } senden können, ist ewa { $maxLength }.
+        }
 genai-shortcuts-hide =
     .label = Chatbot-Verknüpfung ausblenden
 
@@ -135,6 +158,5 @@ genai-onboarding-gemini-price = Kostenlose und kostenpflichtige Optionen; Konto 
 genai-onboarding-huggingchat-generate = Text und Code erzeugen
 genai-onboarding-huggingchat-switch = Wechseln Sie zwischen einer Vielzahl offener Modelle
 genai-onboarding-huggingchat-price-2 = Kostenlos; Konto nach einer bestimmten Anzahl von Anfragen erforderlich
-genai-onboarding-huggingchat-price = Kostenlos; Konto für einige Aufgaben erforderlich
 genai-onboarding-lechat-generate = Text und Code erzeugen
 genai-onboarding-lechat-price = Kostenlos; Konto erforderlich

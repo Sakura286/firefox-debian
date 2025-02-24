@@ -225,7 +225,9 @@ mr2022-onboarding-set-default-subtitle = Используйте браузер, 
 mr2022-onboarding-get-started-primary-subtitle = Наша последняя версия создана специально для вас, что делает путешествия по Интернету проще, чем когда-либо. Она наполнена функциями, которые, как мы думаем, вам понравятся.
 mr2022-onboarding-get-started-primary-button-label = Настроить за считанные секунды
 
-## MR2022 Import Settings screen strings
+## MR2022 Get Started screen strings.
+## These strings will be used on the welcome page
+## when Firefox is already set to default and pinned.
 
 mr2022-onboarding-import-header = Молниеносная настройка
 mr2022-onboarding-import-subtitle = Настройте { -brand-short-name } так, как вам нравится. Добавьте свои закладки, пароли и многое другое из старого браузера.
@@ -356,6 +358,11 @@ onboarding-mobile-download-security-and-privacy-subtitle = При использ
 # Gratitude screen
 onboarding-gratitude-security-and-privacy-title = { -brand-short-name } прикрывает вашу спину
 onboarding-gratitude-security-and-privacy-subtitle = Благодарим вас за использование { -brand-short-name }, поддерживаемого Mozilla Foundation. При вашей поддержке мы работаем над тем, чтобы сделать Интернет безопаснее и доступнее для всех.
+# Sign up or Sign in screen
+onboarding-sign-up-title = Синхронизируйте свои данные между устройствами
+onboarding-sign-up-description = Зарегистрируйте аккаунт, и вся ваша важная информация — пароли, закладки и многое другое — будет надежно храниться и будет доступна после входа в систему на любом устройстве.
+onboarding-sign-up-button = Зарегистрироваться или войти
+onboarding-sign-up-secondary-button = Начать веб-сёрфинг
 
 ## New user time and familiarity survey strings
 
@@ -382,6 +389,14 @@ onboarding-new-user-survey-familiarity-based-option-4 = Я пользовалс�
 onboarding-new-tabs-title = Расскажите нам, где вы хотите видеть свои вкладки
 # Setup screen for vertical tabs - "Switch it up" refers to switching between horizontal and vertical tabs.
 onboarding-new-tabs-subtitle = Включите это, когда захотите, в настройках боковой панели.
+# Setup screen for vertical tabs - too many tabs variation
+onboarding-many-tabs-title = Ваши вкладки, ваш путь
+# Setup screen for vertical tabs - subtitle for too many tabs variation
+onboarding-many-tabs-subtitle = Держите много вкладок открытыми? Попробуйте разместить вкладки сбоку для более удобного просмотра. Или используйте классический вид с вкладками вверху. Переключайтесь в любое время.
+# Setup screen for vertical tabs - focused variation
+onboarding-focused-tabs-title = Выберите отображение вкладок
+# Setup screen for vertical tabs - subtitle for focused variation
+onboarding-focused-tabs-subtitle = Для удобного просмотра, который поможет вам сосредоточиться, попробуйте вкладки сбоку. Или используйте классический вид с вкладками наверху. Переключайтесь в любое время.
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
 onboarding-new-vertical-tabs-label = Вкладки сбоку
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
@@ -412,6 +427,30 @@ onboarding-horizontal-tabs-description =
 # Additional setup card for setting up aichatbot in the sidebar
 onboarding-genai-sidebar-title = Попробуйте ИИ-чат-бот в боковой панели
 # Setup card for setting up AI chatbot in the sidebar; "Providers" refers to AI chatbot providers (e.g. OpenAI, etc). "Switch anytime" refers to allowing the user to switch to a different chatbot.
-onboarding-genai-sidebar-subtitle = Суммируйте веб-содержимое, используйте идеи, черновики сообщений — и всё это во время интернет-сёрфинга. Выбирайте из множества провайдеров. Переключайтесь в любое время. <a data-l10n-name="learn-more">Подробнее</a>
+onboarding-genai-sidebar-subtitle = Резюмируйте веб-содержимое, проводите мозговые штурмы, готовьте черновики сообщений — и всё это во время интернет-сёрфинга. Выбирайте из множества провайдеров. Переключайтесь в любое время. <a data-l10n-name="learn-more">Подробнее</a>
 onboarding-genai-sidebar-primary-button = Выберите чат-бот
 onboarding-genai-sidebar-secondary-button = Начать веб-сёрфинг
+
+## New user onboarding checklist
+
+onboarding-checklist-title = Завершить настройку { -brand-short-name }
+onboarding-checklist-subtitle = Выполните эти шаги, чтобы получить максимальную отдачу от вашего веб-сёрфинга.
+onboarding-checklist-set-default = Установите { -brand-short-name } своим браузером по умолчанию
+onboarding-checklist-pin = Закрепите { -brand-short-name } на панели задач
+onboarding-checklist-import = Импорт из предыдущего браузера
+onboarding-checklist-extension = Добавить расширение
+onboarding-checklist-sign-up = Зарегистрируйтесь или войдите в свой аккаунт
+
+## Tab Groups feature onboarding strings
+
+tab-groups-onboarding-feature-callout-title = Попробуйте группы вкладок — меньше беспорядка, больше внимания
+tab-groups-onboarding-feature-callout-subtitle = Наведите порядок, перетащив одну вкладку на другую, чтобы создать свою первую группу.
+
+## Multi Profiles feature onboarding messages
+
+multi-profile-spotlight-title = Познакомьтесь с профилями { -brand-product-name }
+multi-profile-spotlight-body = Легко переключайтесь между веб-сёрфингом для работы и развлечений. Профили хранят вашу информацию в Интернете, включая историю поиска и пароли, полностью раздельно, что позволяет вам сохранять организованность
+multi-profile-spotlight-cta = Создать профиль
+multi-profile-callout-title = Создавайте разные профили для работы и развлечений
+multi-profile-callout-subtitle = Профили позволяют вам хранить информацию о вашем веб-сёрфинге, такую как история поиска и пароли, полностью раздельно.
+multi-profile-callout-cta = Создать профиль

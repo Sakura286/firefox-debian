@@ -112,6 +112,27 @@ sidebar-menu-customize-label =
 sidebar-menu-review-checker-label =
     .label = Kontrola recenzí
 
+## Tooltips for sidebar menu items.
+
+# The tooltip to show over the history icon, when history is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-history-tooltip = Otevřít historii ({ $shortcut })
+# The tooltip to show over the history icon, when history is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-history-tooltip = Zavřít historii ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-bookmarks-tooltip = Otevřít záložky ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-bookmarks-tooltip = Zavřít záložky ({ $shortcut })
+sidebar-menu-open-ai-chatbot-tooltip = Otevřít AI chatbota
+sidebar-menu-close-ai-chatbot-tooltip = Zavřít AI chatbota
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -120,6 +141,8 @@ sidebar-menu-history-header =
     .heading = Historie
 sidebar-menu-syncedtabs-header =
     .heading = Panely z jiných zařízení
+sidebar-menu-bookmarks-header =
+    .heading = Záložky
 sidebar-panel-header-close-button =
     .tooltiptext = Zavřít
 
@@ -137,6 +160,9 @@ sidebar-syncedtabs-title = Panely z jiných zařízení
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = Zavřít panel v { $deviceName }
+show-sidebars =
+    .tooltiptext = Zobrazí postranní lišty
+    .label = Postranní lišty
 
 ## Tooltips for the sidebar toolbar widget.
 
@@ -151,4 +177,24 @@ sidebar-widget-show-sidebar =
     .label = Postranní lišty
 sidebar-widget-hide-sidebar =
     .tooltiptext = Skrýt postranní lištu
+    .label = Postranní lišty
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-expand-sidebar2 =
+    .tooltiptext = Rozbalit postranní lištu ({ $shortcut })
+    .label = Postranní lišty
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-collapse-sidebar2 =
+    .tooltiptext = Sbalit postranní lištu ({ $shortcut })
+    .label = Postranní lišty
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-show-sidebar2 =
+    .tooltiptext = Zobrazit postranní lištu ({ $shortcut })
+    .label = Postranní lišty
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-hide-sidebar2 =
+    .tooltiptext = Skrýt postranní lištu ({ $shortcut })
     .label = Postranní lišty

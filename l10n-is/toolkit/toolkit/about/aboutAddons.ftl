@@ -298,6 +298,14 @@ find-more-themes = Finna fleiri þemu
 # used for screen readers.
 addon-options-button =
     .aria-label = Fleiri valkostir
+# Explanatory introduction to the list of recommended add-ons. The action word
+# ("recommends") in the final sentence is a link to external documentation.
+discopane-intro2 =
+    Forritsaukar og þemu gera þér kleift að sérsníða { -brand-product-name }. Þeir geta aukið friðhelgi einkalífsins,
+    aukið afköst, bætt margmiðlun, breyta því hvernig { -brand-product-name } lítur út og
+    margt fleira. Þessi litlu hugbúnaðarforrit eru oft þróuð af utanaðkomandi aðilum. Hér má sjá
+    úrval slíks sem{ -brand-product-name } <a data-l10n-name="learn-more-trigger">mælir með</a>
+    til að tryggja einstakt öryggi, afköst og aukna virkni.
 
 ## Add-on actions
 
@@ -401,7 +409,7 @@ addon-detail-group-label-private-browsing =
 # Used as a description for the option to allow or block an add-on on quarantined domains.
 addon-detail-quarantined-domains-label = Keyra á vefsvæðum með takmörkunum
 # Used as help text part of the quarantined domains UI controls row.
-addon-detail-quarantined-domains-help = Þegar það er leyft mun forritsaukinn hafa aðgang að vefsvæðum sem takmarkast af { -vendor-short-name }. Leyfa aðeins ef þú treystir þessum forritsaukia.
+addon-detail-quarantined-domains-help = Þegar það er leyft mun forritsaukinn hafa aðgang að vefsvæðum sem takmarkast af { -vendor-short-name }. Leyfa aðeins ef þú treystir þessum forritsauka.
 # Used as label and tooltip text on the radio inputs associated to the quarantined domains UI controls.
 addon-detail-quarantined-domains-allow = Leyfa
 addon-detail-quarantined-domains-disallow = Ekki leyfa

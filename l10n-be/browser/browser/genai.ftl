@@ -43,6 +43,10 @@ genai-prompts-quiz =
 genai-prompts-explain =
     .label = Патлумачыць гэта
     .value = Калі ласка, растлумачце ключавыя паняцці ў гэтым вылучэнні простымі словамі. Таксама выкарыстоўвайце прыклады.
+# Prompt purpose: writing tool that helps users with spelling and grammar mistakes and produce a response that identifies errors and rewrites the inputted text correctly
+genai-prompts-proofread =
+    .label = Карэктура
+    .value = Калі ласка, вычытайце вылучэнне на прадмет арфаграфічных і граматычных памылак. Вызначце памылкі і дайце выпраўлены варыянт тэксту. Захоўвайце сэнс і фактычную дакладнасць і выведзіце спачатку пералік прапанаваных выпраўленняў, а затым канчатковы, выпраўлены варыянт тэксту.
 # This prompt is added to the beginning of selection prompts sent to a chatbot.
 # $tabTitle (string) - title of the webpage
 # $selection (string) - selected text
@@ -60,6 +64,27 @@ genai-input-ask-generic =
 # $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = Спытаць { $provider }…
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning-generic =
+    .heading = Чат-бот ШІ не атрымае поўнага вылучэння
+    .message =
+        { $selectionLength ->
+            [one] Вы выбралі каля { $selectionLength } знака. Колькасць знакаў, якія мы можам адправіць чат-боту ШІ, складае каля { $maxLength }.
+            [few] Вы выбралі каля { $selectionLength } знакаў. Колькасць знакаў, якія мы можам адправіць чат-боту ШІ, складае каля { $maxLength }.
+           *[many] Вы выбралі каля { $selectionLength } знакаў. Колькасць знакаў, якія мы можам адправіць чат-боту ШІ, складае каля { $maxLength }.
+        }
+# $provider (string) - name of the provider
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning =
+    .heading = { $provider } не атрымае поўнага вылучэння
+    .message =
+        { $selectionLength ->
+            [one] Вы выбралі каля { $selectionLength } знакаў. Колькасць знакаў, якія мы можам адправіць { $provider }, складае каля { $maxLength }.
+            [few] Вы выбралі каля { $selectionLength } знакаў. Колькасць знакаў, якія мы можам адправіць { $provider }, складае каля { $maxLength }.
+           *[many] Вы выбралі каля { $selectionLength } знакаў. Колькасць знакаў, якія мы можам адправіць { $provider }, складае каля { $maxLength }.
+        }
 genai-shortcuts-hide =
     .label = Схаваць ярлык чат-бота
 
@@ -101,6 +126,9 @@ genai-onboarding-claude-learn = Даведацца больш пра Claude
 genai-onboarding-chatgpt-tooltip =
     .title = ChatGPT
 genai-onboarding-chatgpt-learn = Даведацца больш пра ChatGPT
+genai-onboarding-copilot-tooltip =
+    .title = Copilot
+genai-onboarding-copilot-learn = Даведацца больш пра Copilot
 genai-onboarding-gemini-tooltip =
     .title = Google Gemini
 genai-onboarding-gemini-learn = Даведацца больш пра Gemini
@@ -123,11 +151,14 @@ genai-onboarding-claude-price = Бясплатныя і платныя вары
 genai-onboarding-chatgpt-generate = Стварэнне тэксту, малюнкаў і коду
 genai-onboarding-chatgpt-analyze = Аналіз дакументаў і відарысаў
 genai-onboarding-chatgpt-price = Бясплатныя і платныя варыянты; уліковы запіс патрэбен для некаторых краін і задач
+genai-onboarding-copilot-generate = Стварэнне тэксту, малюнкаў і коду
+genai-onboarding-copilot-analyze = Аналіз відарысаў
+genai-onboarding-copilot-price = Бясплатныя і платныя варыянты; уліковы запіс патрэбен для некаторых задач
 genai-onboarding-gemini-generate = Стварэнне тэксту, малюнкаў і коду
 genai-onboarding-gemini-analyze = Аналіз відарысаў (бясплатна) і дакументаў (платна)
 genai-onboarding-gemini-price = Бясплатныя і платныя варыянты; патрэбен уліковы запіс
 genai-onboarding-huggingchat-generate = Стварэнне тэксту і коду
 genai-onboarding-huggingchat-switch = Пераключайцеся паміж разнастайным наборам адкрытых мадэляў
-genai-onboarding-huggingchat-price = Бясплатна; уліковы запіс патрэбен для некаторых задач
+genai-onboarding-huggingchat-price-2 = Бясплатна; уліковы запіс патрэбен пасля пэўнай колькасці запытаў
 genai-onboarding-lechat-generate = Стварэнне тэксту і коду
 genai-onboarding-lechat-price = Бясплатна; патрэбен уліковы запіс

@@ -104,6 +104,27 @@ sidebar-menu-customize-label =
 sidebar-menu-review-checker-label =
     .label = Arvostelujen tarkistin
 
+## Tooltips for sidebar menu items.
+
+# The tooltip to show over the history icon, when history is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-history-tooltip = Avaa historia ({ $shortcut })
+# The tooltip to show over the history icon, when history is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-history-tooltip = Sulje historia ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-bookmarks-tooltip = Avaa kirjanmerkit ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-bookmarks-tooltip = Sulje kirjanmerkit ({ $shortcut })
+sidebar-menu-open-ai-chatbot-tooltip = Avaa AI-chatbotti
+sidebar-menu-close-ai-chatbot-tooltip = Sulje AI-chatbotti
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -112,6 +133,8 @@ sidebar-menu-history-header =
     .heading = Historia
 sidebar-menu-syncedtabs-header =
     .heading = Välilehdet muista laitteista
+sidebar-menu-bookmarks-header =
+    .heading = Kirjanmerkit
 sidebar-panel-header-close-button =
     .tooltiptext = Sulje
 
@@ -129,6 +152,9 @@ sidebar-syncedtabs-title = Välilehdet muista laitteista
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = Sulje välilehti laitteella { $deviceName }
+show-sidebars =
+    .tooltiptext = Näytä sivupaneelit
+    .label = Sivupaneelit
 
 ## Tooltips for the sidebar toolbar widget.
 
@@ -143,4 +169,24 @@ sidebar-widget-show-sidebar =
     .label = Sivupaneelit
 sidebar-widget-hide-sidebar =
     .tooltiptext = Piilota sivupalkki
+    .label = Sivupaneelit
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-expand-sidebar2 =
+    .tooltiptext = Laajenna sivupalkki ({ $shortcut })
+    .label = Sivupaneelit
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-collapse-sidebar2 =
+    .tooltiptext = Supista sivupalkki ({ $shortcut })
+    .label = Sivupaneelit
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-show-sidebar2 =
+    .tooltiptext = Näytä sivupalkki ({ $shortcut })
+    .label = Sivupaneelit
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-hide-sidebar2 =
+    .tooltiptext = Piilota sivupalkki ({ $shortcut })
     .label = Sivupaneelit

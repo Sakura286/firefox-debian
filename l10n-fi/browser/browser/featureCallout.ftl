@@ -64,3 +64,33 @@ split-dismiss-button-manage-settings-option-label = Muokkaa asetuksia
 
 sidebar-button-callout-title = Näytä välilehtien otsikot sivupalkissa
 sidebar-button-callout-subtitle = Käytä sivupalkkipainiketta laajentaaksesi sivupalkkia, jotta näet välilehtien otsikot.
+
+## Sidebar Callout Survey Strings
+
+sidebar-callout-survey-title = Auta parantamaan { -brand-short-name }ia
+sidebar-callout-survey-satisfaction-question = Kuinka tyytyväinen olet sivupalkin käyttökokemukseen { -brand-short-name }issa?
+sidebar-callout-survey-privacy-notice-link = Tietosuojakäytäntö
+sidebar-callout-survey-very-satisfied = Hyvin tyytyväinen
+sidebar-callout-survey-satisfied = Tyytyväinen
+sidebar-callout-survey-neutral = Neutraali
+sidebar-callout-survey-dissatisfied-2 = Tyytymätön
+sidebar-callout-survey-very-dissatisfied-2 = Hyvin tyytymätön
+sidebar-callout-survey-dont-use-it = En käytä sitä
+sidebar-callout-survey-productive-question =
+    Missä määrin olet samaa tai eri mieltä tämän väitteen kanssa:<br/>
+    "{ -brand-short-name }in sivupalkki auttaa minua olemaan tuottavampi"?
+sidebar-callout-survey-strongly-agree = Vahvasti samaa mieltä
+sidebar-callout-survey-agree = Samaa mieltä
+sidebar-callout-survey-disagree = Eri mieltä
+sidebar-callout-survey-strongly-disagree = Vahvasti eri mieltä
+sidebar-callout-survey-features-question = Seuraavat ovat mahdollisia sivupalkin ominaisuuksia. Mikä parantaisi tuottavuuttasi { -brand-short-name }issa eniten?
+sidebar-callout-survey-split-view = Katsele kahta verkkosivustoa kerralla, vierekkäin jaettuna
+sidebar-callout-survey-keep-website-open = Pidä verkkosivusto, kuten sähköposti tai kalenteri, auki sivupalkissa selaamisen aikana
+sidebar-callout-survey-saved-websites-2 = Nopea pääsy kirjanmerkkeihin
+sidebar-callout-survey-none-of-above = Ei mikään yllä olevista
+sidebar-callout-survey-submit = Lähetä
+sidebar-callout-survey-thank-you = Kiitos palautteesta!
+sidebar-genai-survey-satisfaction-question = Kuinka tyytyväinen olet AI-chatbotin käyttöön sivupalkissa?
+sidebar-genai-survey-productive-question =
+    Missä määrin olet samaa tai eri mieltä tämän väitteen kanssa:<br/>
+    "Sivupalkin AI-chatbotti auttaa minua olemaan tuottavampi"?

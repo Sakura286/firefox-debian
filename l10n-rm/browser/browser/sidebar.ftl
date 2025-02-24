@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = Chatbot IA
 menu-view-review-checker =
     .label = Verificaziun da recensiuns
+sidebar-options-menu-button =
+    .title = Avrir il menu
 
 ## Labels for sidebar history panel
 
@@ -60,12 +62,6 @@ sidebar-visibility-setting-always-show =
     .label = Expander e reducir la trav laterala
 sidebar-visibility-setting-hide-sidebar =
     .label = Mussar e zuppentar la trav laterala
-sidebar-customize-settings-header =
-    .label = Parameters da la trav laterala
-sidebar-visibility-always-show =
-    .label = Adina mussar
-sidebar-visibility-hide-sidebar =
-    .label = Zuppentar la trav laterala
 
 ## Labels for sidebar context menu items
 
@@ -108,6 +104,27 @@ sidebar-menu-customize-label =
 sidebar-menu-review-checker-label =
     .label = Verificaziun da recensiuns
 
+## Tooltips for sidebar menu items.
+
+# The tooltip to show over the history icon, when history is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-history-tooltip = Avrir la cronologia ({ $shortcut })
+# The tooltip to show over the history icon, when history is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-history-tooltip = Serrar la cronologia ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-bookmarks-tooltip = Avrir ils segnapaginas ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-bookmarks-tooltip = Serrar ils segnapaginas ({ $shortcut })
+sidebar-menu-open-ai-chatbot-tooltip = Avrir il chatbot IA
+sidebar-menu-close-ai-chatbot-tooltip = Serrar il chatbot IA
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -116,6 +133,8 @@ sidebar-menu-history-header =
     .heading = Cronologia
 sidebar-menu-syncedtabs-header =
     .heading = Tabs dad auters apparats
+sidebar-menu-bookmarks-header =
+    .heading = Segnapaginas
 sidebar-panel-header-close-button =
     .tooltiptext = Serrar
 
@@ -133,6 +152,9 @@ sidebar-syncedtabs-title = Tabs dad auters apparats
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = Serrar il tab sin { $deviceName }
+show-sidebars =
+    .tooltiptext = Mussar ina trav laterala
+    .label = Travs lateralas
 
 ## Tooltips for the sidebar toolbar widget.
 
@@ -147,4 +169,24 @@ sidebar-widget-show-sidebar =
     .label = Travs lateralas
 sidebar-widget-hide-sidebar =
     .tooltiptext = Zuppentar la trav laterala
+    .label = Travs lateralas
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-expand-sidebar2 =
+    .tooltiptext = Expander la trav laterala ({ $shortcut })
+    .label = Travs lateralas
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-collapse-sidebar2 =
+    .tooltiptext = Reducir la trav laterala ({ $shortcut })
+    .label = Travs lateralas
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-show-sidebar2 =
+    .tooltiptext = Mussar la trav laterala ({ $shortcut })
+    .label = Travs lateralas
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-hide-sidebar2 =
+    .tooltiptext = Zuppentar la trav laterala ({ $shortcut })
     .label = Travs lateralas

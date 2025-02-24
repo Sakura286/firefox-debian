@@ -43,6 +43,10 @@ genai-prompts-quiz =
 genai-prompts-explain =
     .label = Förklara detta
     .value = Förklara nyckelbegreppen i detta urval med enkla ord. Använd också exempel.
+# Prompt purpose: writing tool that helps users with spelling and grammar mistakes and produce a response that identifies errors and rewrites the inputted text correctly
+genai-prompts-proofread =
+    .label = Korrekturläs
+    .value = Vänligen korrekturläs urvalet för stavnings- och grammatikfel. Identifiera eventuella fel och tillhandahåll en korrigerad version av texten. Behåll meningen och den faktiska noggrannheten och mata ut listan över föreslagna korrigeringar först, följt av den slutliga, korrigerade versionen av texten.
 # This prompt is added to the beginning of selection prompts sent to a chatbot.
 # $tabTitle (string) - title of the webpage
 # $selection (string) - selected text
@@ -60,6 +64,23 @@ genai-input-ask-generic =
 # $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = Fråga { $provider }…
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning-generic =
+    .heading = AI chatbot kommer inte att få ditt fullständiga urval
+    .message =
+        { $selectionLength ->
+           *[other] You’ve selected about { $selectionLength } characters. The number of characters we can send to the AI chatbot is about { $maxLength }.
+        }
+# $provider (string) - name of the provider
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning =
+    .heading = { $provider } får inte ditt fullständiga urval
+    .message =
+        { $selectionLength ->
+           *[other] You’ve selected about { $selectionLength } characters. The number of characters we can send to { $provider } is about { $maxLength }.
+        }
 genai-shortcuts-hide =
     .label = Dölj chatbot-genväg
 
@@ -135,6 +156,5 @@ genai-onboarding-gemini-price = Gratis och betalda alternativ; konto krävs
 genai-onboarding-huggingchat-generate = Skapa text och kod
 genai-onboarding-huggingchat-switch = Växla mellan en mångsidig uppsättning öppna modeller
 genai-onboarding-huggingchat-price-2 = Gratis; konto krävs efter ett visst antal förfrågningar
-genai-onboarding-huggingchat-price = Gratis; konto krävs för vissa uppgifter
 genai-onboarding-lechat-generate = Skapa text och kod
 genai-onboarding-lechat-price = Gratis; konto krävs

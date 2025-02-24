@@ -51,6 +51,11 @@ browser-main-window-title = { -brand-full-name }
 # The non-variable portion of this MUST match the translation of
 # "PRIVATE_BROWSING_SHORTCUT_TITLE" in custom.properties
 private-browsing-shortcut-text-2 = { -brand-shortcut-name } - Yksityinen selaus
+# This gets set as the initial title, and is overridden as soon as we start
+# updating the titlebar based on loaded tabs or private browsing state.
+# This should match the `data-title-default` attribute in both
+# `browser-main-window` and `browser-main-window-mac`.
+browser-main-window-default-title = { -brand-full-name }
 
 ##
 
@@ -485,6 +490,7 @@ sharing-warning-disable-for-session =
 
 ## DevTools F12 popup
 
+enable-devtools-popup-description2 = Käyttääksesi F12-pikanäppäintä, avaa ensin DevTools selaimen työkaluvalikosta.
 
 ## URL Bar
 
@@ -631,6 +637,16 @@ urlbar-searchmode-actions =
 urlbar-searchmode-exit-button =
     .tooltiptext = Sulje
 urlbar-searchmode-popup-description = Tällä kertaa käytä hakuun:
+urlbar-searchmode-popup-search-settings = Hakuasetukset
+# Searchmode Switcher button
+# Variables:
+#   $engine (String): the current default search engine.
+urlbar-searchmode-button2 =
+    .label = { $engine }, valitse hakukone
+    .tooltiptext = { $engine }, valitse hakukone
+urlbar-searchmode-button-no-engine =
+    .label = Oikotietä ei ole valittu, valitse oikotie
+    .tooltiptext = Oikotietä ei ole valittu, valitse oikotie
 
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".
@@ -640,6 +656,12 @@ urlbar-result-action-search-bookmarks = Etsi kirjanmerkeistä
 urlbar-result-action-search-history = Etsi historiasta
 urlbar-result-action-search-tabs = Etsi välilehdistä
 urlbar-result-action-search-actions = Etsi toimintoja
+# Label for a quickaction result used to switch to an open tab group.
+#  $group (String): the name of the tab group to switch to
+urlbar-result-action-switch-to-tabgroup = Vaihda ryhmään { $group }
+# Label for a quickaction result used to re-opan a saved tab group.
+#  $group (String): the name of the tab group to re-open
+urlbar-result-action-open-saved-tabgroup = Avaa { $group }
 
 ## Labels shown above groups of urlbar results
 
@@ -964,7 +986,7 @@ content-analysis-indicator-tooltip =
 content-analysis-panel-title = Tietojen suojaus
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
-content-analysis-panel-text = Organisaatiosi käyttää ohjelmistoa { $agentName } suojautuakseen tietojen menetykseltä. <a data-l10n-name="info">Lisätietoja</a>
+content-analysis-panel-text-styled = Organisaatiosi käyttää <b>{ $agentName }</b> tietojen menetyksen estämiseksi. <a data-l10n-name="info">Lisätietoja</a>
 
 ## Unified extensions (toolbar) button
 
@@ -989,6 +1011,15 @@ unified-extensions-button-quarantined =
     .tooltiptext =
         Laajennukset
         Joitain laajennuksia ei sallita
+
+## Unified extensions button when some extensions are disabled (e.g. through add-ons blocklist).
+## Note that the new line is intentionally part of the tooltip.
+
+unified-extensions-button-blocklisted =
+    .label = Laajennukset
+    .tooltiptext =
+        Laajennukset
+        Jotkin laajennukset on poistettu käytöstä
 
 ## Private browsing reset button
 

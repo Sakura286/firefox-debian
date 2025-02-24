@@ -93,6 +93,9 @@ genai-onboarding-claude-learn = Les meir om Claude
 genai-onboarding-chatgpt-tooltip =
     .title = ChatGPT
 genai-onboarding-chatgpt-learn = Les meir om ChatGPT
+genai-onboarding-copilot-tooltip =
+    .title = Copilot
+genai-onboarding-copilot-learn = Les meir om Copilot
 genai-onboarding-gemini-tooltip =
     .title = Google Gemini
 genai-onboarding-gemini-learn = Les meir om Gemini
@@ -109,6 +112,7 @@ genai-onboarding-select-primary = Begynn å chatte
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
 
 genai-onboarding-claude-generate = Lag tekst og kode
+genai-onboarding-copilot-analyze = Analyser bilde
 genai-onboarding-huggingchat-generate = Lag tekst og kode
 genai-onboarding-lechat-generate = Lag tekst og kode
 genai-onboarding-lechat-price = Gratis; konto påkravd

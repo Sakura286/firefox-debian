@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = Chatbot de inteligência artificial
 menu-view-review-checker =
     .label = Verificador de avaliações
+menu-view-contextual-password-manager =
+    .label = Senhas
 sidebar-options-menu-button =
     .title = Abrir menu
 
@@ -50,6 +52,18 @@ sidebar-position-right =
     .label = Mostrar à direita
 sidebar-vertical-tabs =
     .label = Abas na vertical
+sidebar-settings =
+    .label = Configurações do painel lateral
+sidebar-hide-tabs-and-sidebar =
+    .label = Ocultar abas e o painel lateral
+sidebar-show-on-the-right =
+    .label = Painel no lado direito
+sidebar-show-on-the-left =
+    .label = Mover o painel para a esquerda
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = Expandir painel lateral ao passar o cursor do mouse
 sidebar-horizontal-tabs =
     .label = Abas na horizontal
 sidebar-customize-tabs-header =
@@ -103,6 +117,8 @@ sidebar-menu-customize-label =
     .label = Personalizar painel lateral
 sidebar-menu-review-checker-label =
     .label = Verificador de avaliações
+sidebar-menu-contextual-password-manager-label =
+    .label = Senhas
 
 ## Tooltips for sidebar menu items.
 
@@ -125,6 +141,16 @@ sidebar-menu-close-bookmarks-tooltip = Fechar favoritos ({ $shortcut })
 sidebar-menu-open-ai-chatbot-tooltip = Abrir chatbot de inteligência artificial
 sidebar-menu-close-ai-chatbot-tooltip = Fechar chatbot de inteligência artificial
 
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-tooltip-generic = Abrir chatbot de inteligência artificial ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = Abrir { $provider } ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = Fechar chatbot de inteligência artificial ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = Fechar { $provider } ({ $shortcut })
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -135,6 +161,8 @@ sidebar-menu-syncedtabs-header =
     .heading = Abas de outros dispositivos
 sidebar-menu-bookmarks-header =
     .heading = Favoritos
+sidebar-menu-cpm-header =
+    .heading = Senhas
 sidebar-panel-header-close-button =
     .tooltiptext = Fechar
 
@@ -158,18 +186,6 @@ show-sidebars =
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = Expandir painel lateral
-    .label = Painel lateral
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = Recolher painel lateral
-    .label = Painel lateral
-sidebar-widget-show-sidebar =
-    .tooltiptext = Exibir painel lateral
-    .label = Painel lateral
-sidebar-widget-hide-sidebar =
-    .tooltiptext = Ocular painel lateral
-    .label = Painel lateral
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

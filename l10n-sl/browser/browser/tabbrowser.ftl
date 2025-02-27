@@ -221,6 +221,9 @@ tabbrowser-ctrl-tab-list-all-tabs =
         }
 
 ## Tab manager menu buttons
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
 
 tabbrowser-manager-mute-tab =
     .tooltiptext = Utišaj zavihek
@@ -228,6 +231,18 @@ tabbrowser-manager-unmute-tab =
     .tooltiptext = Povrni glasnost zavihka
 tabbrowser-manager-close-tab =
     .tooltiptext = Zapri zavihek
+# This is for tab groups that have been "saved and closed" (see tab-group-editor-action-save). It does
+# not include "deleted" tab groups (see tab-group-editor-action-delete).
+tabbrowser-manager-closed-tab-group =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } – Zaprta
+tabbrowser-manager-current-window-tab-group =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } – Trenutno okno
+# "Show more" is for showing all open groups from other windows, as well as saved groups. Initially,
+# we only show up to six of these groups.
+tabbrowser-manager-tab-groups-show-more =
+    .label = Prikaži več
 
 ## Tab Groups
 
@@ -241,15 +256,28 @@ tab-group-editor-cancel =
     .accesskey = P
 tab-group-editor-color-selector =
     .aria-label = Barva skupine zavihkov
-tab-group-editor-color-selector-blue = Modra
-tab-group-editor-color-selector-purple = Vijolična
-tab-group-editor-color-selector-cyan = Cian
-tab-group-editor-color-selector-orange = Oranžna
-tab-group-editor-color-selector-yellow = Rumena
-tab-group-editor-color-selector-pink = Roza
-tab-group-editor-color-selector-green = Zelena
-tab-group-editor-color-selector-gray = Siva
-tab-group-editor-color-selector-red = Rdeča
+tab-group-editor-color-selector2-blue = Modra
+    .title = Modra
+tab-group-editor-color-selector2-purple = Vijolična
+    .title = Vijolična
+tab-group-editor-color-selector2-cyan = Cian
+    .title = Cian
+tab-group-editor-color-selector2-orange = Oranžna
+    .title = Oranžna
+tab-group-editor-color-selector2-yellow = Rumena
+    .title = Rumena
+tab-group-editor-color-selector2-pink = Roza
+    .title = Roza
+tab-group-editor-color-selector2-green = Zelena
+    .title = Zelena
+tab-group-editor-color-selector2-gray = Siva
+    .title = Siva
+tab-group-editor-color-selector2-red = Rdeča
+    .title = Rdeča
+# Variables:
+#  $tabGroupName (String): The name of the tab group. Defaults to the value
+#                          of tab-group-name-default.
+tab-group-description = { $tabGroupName } – Skupina zavihkov
 tab-group-menu-header = Skupine zavihkov
 tab-context-unnamed-group =
     .label = Neimenovana skupina

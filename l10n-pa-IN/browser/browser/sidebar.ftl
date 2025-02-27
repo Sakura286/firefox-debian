@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = AI ਚੈਟਬੋਟ
 menu-view-review-checker =
     .label = ਰੀਵਿਊ ਚੈਕਰ
+menu-view-contextual-password-manager =
+    .label = ਪਾਸਵਰਡ
 sidebar-options-menu-button =
     .title = ਮੇਨੂ ਨੂੰ ਖੋਲ੍ਹੋ
 
@@ -50,6 +52,18 @@ sidebar-position-right =
     .label = ਸੱਜੇ ਪਾਸੇ ਵੇਖਾਓ
 sidebar-vertical-tabs =
     .label = ਖੜ੍ਹਵੀਆਂ ਟੈਬਾਂ
+sidebar-settings =
+    .label = ਬਾਹੀ ਦੀਆਂ ਸੈਟਿੰਗਾਂ
+sidebar-hide-tabs-and-sidebar =
+    .label = ਟੈਬਾਂ ਅਤੇ ਬਾਹੀ ਨੂੰ ਲੁਕਾਓ
+sidebar-show-on-the-right =
+    .label = ਬਾਹੀ ਨੂੰ ਸੱਜੇ ਭੇਜੋ
+sidebar-show-on-the-left =
+    .label = ਬਾਹੀ ਨੂੰ ਖੱਬੇ ਭੇਜੋ
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = ਮਾਊਸ ਕੋਲ ਲੈ ਜਾਣ ਉੱਤੇ ਬਾਹੀ ਨੂੰ ਫੈਲਾਓ
 sidebar-horizontal-tabs =
     .label = ਲੇਟਵੀਆਂ ਟੈਬਾਂ
 sidebar-customize-tabs-header =
@@ -103,6 +117,8 @@ sidebar-menu-customize-label =
     .label = ਬਾਹੀ ਨੂੰ ਕਸਟਮਾਈਜ਼ ਕਰੋ
 sidebar-menu-review-checker-label =
     .label = ਰੀਵਿਊ ਚੈਕਰ
+sidebar-menu-contextual-password-manager-label =
+    .label = ਪਾਸਵਰਡ
 
 ## Tooltips for sidebar menu items.
 
@@ -125,6 +141,16 @@ sidebar-menu-close-bookmarks-tooltip = ਬੁੱਕਮਾਰਕਾਂ ਨੂੰ 
 sidebar-menu-open-ai-chatbot-tooltip = AI ਚੈਟ-ਬੋਟ ਨੂੰ ਖੋਲ੍ਹੋ
 sidebar-menu-close-ai-chatbot-tooltip = AI ਚੈਟ-ਬੋਟ ਨੂੰ ਬੰਦ ਕਰੋ
 
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-tooltip-generic = AI ਚੈਟਬੋਟ ਨੂੰ ਖੋਲ੍ਹੋ ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = { $provider } ਨੂੰ ਖੋਲ੍ਹੋ ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = AI ਚੈਟਬੋਟ ਨੂੰ ਬੰਦ ਕਰੋ ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = { $provider } ਨੂੰ ਬੰਦ ਕਰੋ ({ $shortcut })
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -135,6 +161,8 @@ sidebar-menu-syncedtabs-header =
     .heading = ਹੋਰ ਡਿਵਾਈਸਾਂ ਤੋਂ ਟੈਬਾਂ
 sidebar-menu-bookmarks-header =
     .heading = ਬੁੱਕਮਾਰਕ
+sidebar-menu-cpm-header =
+    .heading = ਪਾਸਵਰਡ
 sidebar-panel-header-close-button =
     .tooltiptext = ਬੰਦ ਕਰੋ
 
@@ -158,18 +186,6 @@ show-sidebars =
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = ਬਾਹੀ ਨੂੰ ਫੈਲਾਓ
-    .label = ਬਾਹੀਆਂ
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = ਬਾਹੀ ਨੂੰ ਸਮੇਟੋ
-    .label = ਬਾਹੀਆਂ
-sidebar-widget-show-sidebar =
-    .tooltiptext = ਬਾਹੀ ਨੂੰ ਵੇਖਾਓ
-    .label = ਬਾਹੀਆਂ
-sidebar-widget-hide-sidebar =
-    .tooltiptext = ਬਾਹੀ ਨੂੰ ਓਹਲੇ ਕਰੋ
-    .label = ਬਾਹੀਆਂ
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

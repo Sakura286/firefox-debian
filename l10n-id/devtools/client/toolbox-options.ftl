@@ -38,6 +38,9 @@ options-collapse-attrs-tooltip =
 options-inspector-draggable-properties-label = Klik dan seret untuk mengedit nilai ukuran
 options-inspector-draggable-properties-tooltip =
     .title = Klik dan seret untuk mengedit nilai ukuran dalam tampilan rule inspektur.
+# The label for the checkbox option to make the Enter key move the focus to the next input
+# when editing a property name or value in the Inspector rules view
+options-inspector-rules-focus-next-on-enter-label = Fokuskan ke masukan berikutnya pada <kbd>Enter</kbd>
 
 ## "Default Color Unit" options for the Inspector
 
@@ -113,6 +116,10 @@ options-enable-chrome-tooltip =
 options-enable-remote-label = Aktifkan pendebugan jarak jauh
 options-enable-remote-tooltip2 =
     .title = Mengaktifkan opsi ini akan memungkinkan untuk mendebug instans peramban ini dari jarak jauh
+# The label for checkbox that enables F12 as a shortcut to open DevTools
+options-enable-f12-label = Pakai tombol F12 untuk membuka atau menutup DevTools
+options-enable-f12-tooltip =
+    .title = Mengaktifkan opsi ini akan mengikat kunci F12 untuk membuka atau menutup kotak alat DevTools
 # The label for checkbox that toggles custom formatters for objects
 options-enable-custom-formatters-label = Aktifkan pemformat khusus
 options-enable-custom-formatters-tooltip =

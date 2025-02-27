@@ -64,6 +64,7 @@ split-dismiss-button-manage-settings-option-label = Eñangareko ñemoĩporãre
 
 sidebar-button-callout-title = Ehechauka tendayke reratee tenda yképe
 sidebar-button-callout-subtitle = Eiporu tenda yke votõ emyasãi hag̃ua mba’erupa ha ehecha umi tendayke reratee.
+sidebar-button-callout-vertical-tabs = Ehechauka hag̃ua ne rendayke, eiporavo votõ tenda ykegua tembiporu rendápe.
 
 ## Sidebar Callout Survey Strings
 
@@ -88,3 +89,10 @@ sidebar-callout-survey-none-of-above = Mba’evete ymavegua
 sidebar-callout-survey-submit = Mondo
 sidebar-callout-survey-thank-you = ¡Aguyje ne remiandu rehe!
 sidebar-genai-survey-satisfaction-question = ¿Mba'éicha ehecharamo eguerekóvo peteĩ chatbot IA reheguáva tenda yképe?
+unified-search-callout-title = Emoambue jehekaha pa’ũme
+unified-search-callout-subtitle = Eiporavo oiko porãve hag̃ua pe jehekaha ha’etéva.
+unified-search-callout-primary-label = Tenonde
+unified-search-callout-secondary-label = Mboyke
+unified-search-engines-callout-title = Eheka jeike pya’eha ndive
+unified-search-engines-callout-primary-label = Aikũmby
+actions-callout-title = Ejapopa tembiapokuéra térã eike ñemboheko ñepyrũguápe

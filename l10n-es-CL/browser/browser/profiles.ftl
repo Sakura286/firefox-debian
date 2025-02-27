@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } - Selecciona un perfil de usuario
 profile-window-heading = Elige un perfil de { -brand-short-name }
 profile-window-body = Mantén tu navegación laboral y personal, incluidas las contraseñas y los marcadores, totalmente separadas. O bien, crea perfiles para todos los usuarios de este dispositivo.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Elige un perfil cuando se abra { -brand-short-name }
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = Mostrar esto cuando se abra { -brand-short-name }
 profile-window-create-profile = Crear un perfil
 profile-card-edit-button =
     .title = Editar perfil
@@ -31,8 +27,12 @@ original-profile-name = Perfil original
 edit-profile-page-title = Editar perfil
 edit-profile-page-header = Edita tu perfil
 edit-profile-page-profile-name-label = Nombre del perfil
+edit-profile-page-theme-header-2 =
+    .label = Tema
 edit-profile-page-theme-header = Tema
 edit-profile-page-explore-themes = Explorar más temas
+edit-profile-page-avatar-header-2 =
+    .label = Avatar
 edit-profile-page-avatar-header = Avatar
 edit-profile-page-delete-button =
     .label = Eliminar
@@ -48,6 +48,8 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = Edición terminada
 profile-window-title-2 = { -brand-short-name } - Selecciona un perfil
+profile-window-logo =
+    .alt = Logo de { -brand-short-name }
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -96,3 +98,27 @@ profiles-light-theme = Claro
 profiles-dark-theme = Oscuro
 # The default system theme
 profiles-system-theme = Sistema
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = Libro
+briefcase-avatar-alt =
+    .alt = Maletín
+flower-avatar-alt =
+    .alt = Flor
+heart-avatar-alt =
+    .alt = Corazón
+shopping-avatar-alt =
+    .alt = Carrito de compras
+star-avatar-alt =
+    .alt = Estrella
+
+## Labels for default avatar icons
+
+book-avatar = Libro
+briefcase-avatar = Maletín
+flower-avatar = Flor
+heart-avatar = Corazón
+shopping-avatar = Carrito de compras
+star-avatar = Estrella

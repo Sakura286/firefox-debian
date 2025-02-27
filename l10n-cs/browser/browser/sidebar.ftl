@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = AI Chatbot
 menu-view-review-checker =
     .label = Kontrola recenzí
+menu-view-contextual-password-manager =
+    .label = Hesla
 sidebar-options-menu-button =
     .title = Otevřít nabídku
 
@@ -58,6 +60,18 @@ sidebar-position-right =
     .label = Zobrazit vpravo
 sidebar-vertical-tabs =
     .label = Svislé panely
+sidebar-settings =
+    .label = Nastavení postranní lišty
+sidebar-hide-tabs-and-sidebar =
+    .label = Skrýt panely a postranní lištu
+sidebar-show-on-the-right =
+    .label = Přesunout postranní lištu doprava
+sidebar-show-on-the-left =
+    .label = Přesunout postranní lištu doleva
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = Rozbalit postranní panel při najetí myší
 sidebar-horizontal-tabs =
     .label = Vodorovné panely
 sidebar-customize-tabs-header =
@@ -111,6 +125,8 @@ sidebar-menu-customize-label =
     .label = Přizpůsobit postranní lištu
 sidebar-menu-review-checker-label =
     .label = Kontrola recenzí
+sidebar-menu-contextual-password-manager-label =
+    .label = Hesla
 
 ## Tooltips for sidebar menu items.
 
@@ -133,6 +149,16 @@ sidebar-menu-close-bookmarks-tooltip = Zavřít záložky ({ $shortcut })
 sidebar-menu-open-ai-chatbot-tooltip = Otevřít AI chatbota
 sidebar-menu-close-ai-chatbot-tooltip = Zavřít AI chatbota
 
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-tooltip-generic = Otevře AI chatbota ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = Otevře { $provider } ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = Zavře AI chatbota ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = Zavře { $provider } ({ $shortcut })
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -143,6 +169,8 @@ sidebar-menu-syncedtabs-header =
     .heading = Panely z jiných zařízení
 sidebar-menu-bookmarks-header =
     .heading = Záložky
+sidebar-menu-cpm-header =
+    .heading = Hesla
 sidebar-panel-header-close-button =
     .tooltiptext = Zavřít
 
@@ -166,18 +194,6 @@ show-sidebars =
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = Rozbalit postranní lištu
-    .label = Postranní lišty
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = Sbalit postranní lištu
-    .label = Postranní lišty
-sidebar-widget-show-sidebar =
-    .tooltiptext = Zobrazit postranní lištu
-    .label = Postranní lišty
-sidebar-widget-hide-sidebar =
-    .tooltiptext = Skrýt postranní lištu
-    .label = Postranní lišty
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

@@ -323,6 +323,12 @@ newtab-custom-settings = Další nastavení
 
 newtab-wallpaper-title = Tapety
 newtab-wallpaper-reset = Obnovit výchozí nastavení
+newtab-wallpaper-upload-image = Nahrát obrázek
+newtab-wallpaper-custom-color = Vybrat barvu
+# Variables
+#   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
+newtab-wallpaper-error-max-file-size = Obrázek překročil limit velikosti souboru { $file_size } MB. Zkuste nahrát menší soubor.
+newtab-wallpaper-error-file-type = Váš soubor se nám nepodařilo nahrát. Zkuste to prosím znovu s jiným typem souboru.
 newtab-wallpaper-light-red-panda = Panda červená
 newtab-wallpaper-light-mountain = Bílá hora
 newtab-wallpaper-light-sky = Obloha s fialovými a růžovými mraky
@@ -366,8 +372,12 @@ newtab-wallpaper-abstract-purple = Fialové tvary
 newtab-wallpaper-abstract-orange = Oranžové tvary
 newtab-wallpaper-gradient-orange = Přechod oranžové a růžové
 newtab-wallpaper-abstract-blue-purple = Modré a fialové tvary
+newtab-wallpaper-abstract-white-curves = Bílá se stínovanými křivkami
+newtab-wallpaper-abstract-purple-green = Přechod fialové a zelené barvy
+newtab-wallpaper-abstract-blue-purple-waves = Modré a fialové zvlněné tvary
+newtab-wallpaper-abstract-black-waves = Černé zvlněné tvary
 
-## Photographs
+## Celestial
 
 newtab-wallpaper-category-title-photographs = Fotografie
 newtab-wallpaper-beach-at-sunrise = Pláž při východu slunce
@@ -376,6 +386,12 @@ newtab-wallpaper-storm-sky = Bouřková obloha
 newtab-wallpaper-sky-with-pink-clouds = Obloha s růžovými obláčky
 newtab-wallpaper-red-panda-yawns-in-a-tree = Panda červená zívá na stromě
 newtab-wallpaper-white-mountains = Bílé hory
+newtab-wallpaper-hot-air-balloons = Různé barvy horkovzdušných balonů během dne
+newtab-wallpaper-starry-canyon = Modrá hvězdná noc
+newtab-wallpaper-suspension-bridge = Šedivé fotografování celé visuté můstky během dne
+newtab-wallpaper-sand-dunes = Bílé písečné duny
+newtab-wallpaper-palm-trees = Silueta kokosových palem během zlaté hodiny
+newtab-wallpaper-forest-trees = Stromy v mlze
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
@@ -390,6 +406,19 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .title = { -newtab-wallpaper-feature-highlight-header }
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
+
+## Celestial
+
+# “Celestial” referring to astronomy; positioned in or relating to the sky,
+# or outer space as observed in astronomy.
+# Not to be confused with religious definition of the word.
+newtab-wallpaper-category-title-celestial = Nebeská
+newtab-wallpaper-celestial-lunar-eclipse = Zatmění Měsíce
+newtab-wallpaper-celestial-earth-night = Noční fotografie z nízké oběžné dráhy Země
+newtab-wallpaper-celestial-starry-sky = Hvězdná obloha
+newtab-wallpaper-celestial-eclipse-time-lapse = Časosběrné snímání zatmění Měsíce
+newtab-wallpaper-celestial-black-hole = Ilustrace galaxie Černá díra
+newtab-wallpaper-celestial-river = Satelitní snímek řeky
 
 ## New Tab Weather
 
@@ -485,13 +514,22 @@ newtab-section-confirm-block-section-p1 = Jste si jisti, že chcete tuto sekci z
 newtab-section-confirm-block-section-p2 = Blokovaná sekce se již nebude zobrazovat ve vašem kanálu.
 newtab-section-block-section-button = Blokovat tuto sekci
 newtab-section-cancel-button = Teď ne
+newtab-section-confirm-block-topic-p1 = Opravdu chcete zablokovat toto téma?
+newtab-section-confirm-block-topic-p2 = Zablokovaná témata se již nebudou zobrazovat ve vašem kanálu.
+# Variables:
+#   $topic (string) - Name of topic that user is blocking
+newtab-section-block-topic-button = Blokovat { $topic }
 
 ## Panel in the Customize menu section to manage followed and blocked topics
 
 newtab-section-mangage-topics-title = Témata
+newtab-section-manage-topics-button-v2 =
+    .label = Správa témat
+newtab-section-mangage-topics-followed-topics = Sledováno
 newtab-section-mangage-topics-button =
     .label = Sledovaná a blokovaná témata
 newtab-section-mangage-topics-followed-topics-subtitle = Sledovaná témata
 newtab-section-mangage-topics-followed-topics-empty-state = Zatím nesledujete žádné téma.
+newtab-section-mangage-topics-blocked-topics = Blokováno
 newtab-section-mangage-topics-blocked-topics-subtitle = Blokovaná témata
 newtab-section-mangage-topics-blocked-topics-empty-state = Zatím jste nezablokovali žádná témata.

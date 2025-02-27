@@ -138,7 +138,7 @@ windows-launch-on-login =
     .label = Spustiť { -brand-short-name } automaticky po spustení počítača
     .accesskey = S
 windows-launch-on-login-disabled = Táto predvoľba bola v systéme Windows zakázaná. Ak to chcete zmeniť, navštívte stránku <a data-l10n-name="startup-link">Aplikácie pri spustení</a> v nastaveniach systému.
-windows-launch-on-login-profile-disabled = Povoľte túto predvoľbu začiarknutím položky “{ profile-manager-use-selected.label }” v okne „Výber používateľského profilu“.
+windows-launch-on-login-profile-disabled = Povoľte túto predvoľbu začiarknutím položky “{ profile-manager-use-selected.label }” v okne “Výber používateľského profilu”.
 startup-restore-warn-on-quit =
     .label = Upozorniť pri ukončení prehliadača
 disable-extension =
@@ -148,6 +148,11 @@ preferences-data-migration-description = Importujte záložky, heslá, históriu
 preferences-data-migration-button =
     .label = Importovať údaje
     .accesskey = m
+preferences-profiles-header = Profily
+preferences-manage-profiles-description = Každý profil má samostatné údaje a nastavenia prehliadania vrátane histórie, hesiel a ďalších.
+preferences-manage-profiles-learn-more = Ďalšie informácie
+preferences-manage-profiles-button =
+    .label = Spravovať profily
 tabs-group-header = Karty
 ctrl-tab-recently-used-order =
     .label = Prepínať karty pomocou Ctrl+Tab v poradí podľa posledného otvorenia
@@ -228,6 +233,16 @@ containers-remove-cancel-button = Neodstraňovať tento kontajner
 settings-tabs-show-image-in-preview =
     .label = Zobrazovať obrázok s náhľadom pri prejdení myši nad kartou
     .accessKey = h
+browser-layout-header = Rozloženie prehliadača
+browser-layout-horizontal-tabs =
+    .label = Karty v hornej časti
+browser-layout-horizontal-tabs-desc = Zobrazujú sa v hornej časti prehliadača
+browser-layout-vertical-tabs =
+    .label = Vertikálne karty
+browser-layout-vertical-tabs-desc = Zobrazujú sa v bočnom paneli
+browser-layout-show-sidebar =
+    .label = Zobraziť bočný panel
+browser-layout-show-sidebar-desc = Získajte rýchly prístup k záložkám, kartám z telefónu, AI chatbotom a ďalším bez toho, aby ste opustili hlavné okno.
 
 ## General Section - Language & Appearance
 
@@ -1311,6 +1326,8 @@ permissions-addon-exceptions =
 collection-header = Zber a použitie údajov o aplikácii { -brand-short-name }
 collection-header2 = Zber a použitie údajov o aplikácii { -brand-short-name }
     .searchkeywords = telemetria
+preferences-collection-description = Snažíme sa poskytnúť vám možnosti a zhromažďovať len minimum údajov potrebných na zlepšenie { -brand-product-name(case: "gen") } pre každého.
+preferences-collection-privacy-notice = Zobraziť Vyhlásenie o ochrane osobných údajov
 collection-description = Keď sa jedná o údaje, dávame vám vždy na výber. Zbierame len údaje, ktoré nám pomôžu aplikáciu { -brand-short-name } naďalej zlepšovať. Pred odoslaním osobných údajov vždy žiadame o váš súhlas.
 collection-privacy-notice = Vyhlásenie o ochrane osobných údajov
 collection-health-report-telemetry-disabled = Odosielanie technických údajov a údajov o interakciách spoločnosti { -vendor-short-name } nie je naďalej povolené. Všetky historické údaje budú odstránené v priebehu 30 dní.
@@ -1410,6 +1427,8 @@ space-alert-under-5gb-message2 = <strong>Aplikácii { -brand-short-name } dochá
 ## Privacy Section - HTTPS-Only
 
 httpsonly-header = Režim "Len HTTPS"
+httpsonly-description3 = Umožňuje iba zabezpečené pripojenie k webovým stránkam. { -brand-short-name } sa opýta pred použitím nezabezpečeného pripojenia.
+httpsonly-learn-more2 = Ako funguje režim Len HTTPS
 httpsonly-description = Protokol HTTPS poskytuje bezpečné a šifrované spojenie medzi aplikáciou { -brand-short-name } a webmi, ktoré navštevujete. Väčšina webových stránok podporuje protokol HTTPS a ak je povolený režim "Len HTTPS", { -brand-short-name } zmení všetky pripojenia na zabezpečené.
 httpsonly-description2 = { -brand-short-name } vytvára bezpečné a šifrované pripojenia k stránkam, ktoré navštevujete. { -brand-short-name } vás upozorní v prípade, že pripojenie nie je zabezpečené a vy chcete používať len HTTPS.
 httpsonly-learn-more = Ďalšie informácie
@@ -1419,6 +1438,9 @@ httpsonly-radio-enabled2 =
     .label = Používať výhradne HTTPS vo všetkých oknách
 httpsonly-radio-enabled-pbm =
     .label = Povoliť režim "Len HTTPS" iba v súkromných oknách
+httpsonly-radio-disabled3 =
+    .label = Nezapínať režim "Len HTTPS"
+    .description = { -brand-short-name } môže stále zmeniť niektoré pripojenia
 httpsonly-radio-enabled-pbm2 =
     .label = Používať HTTPS iba v súkromných oknách
 httpsonly-radio-disabled =

@@ -59,6 +59,11 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Consultar { $provider }
+genai-menu-remove-generic =
+    .label = Remover chatbot de inteligência artificial
+# $provider (string) - name of the provider
+genai-menu-remove-provider =
+    .label = Remover { $provider }
 genai-input-ask-generic =
     .placeholder = Perguntar ao chatbot de inteligência artificial…
 # $provider (string) - name of the provider
@@ -105,7 +110,7 @@ genai-options-reload-provider =
 genai-options-show-shortcut =
     .label = Exibir atalho ao selecionar texto
 genai-options-hide-shortcut =
-    .label = Ocultar atalho ao selecionar texto
+    .label = Não exibir atalho ao selecionar texto
 genai-options-about-chatbot =
     .label = Informações sobre chatbots de inteligência artificial no { -brand-short-name }
 

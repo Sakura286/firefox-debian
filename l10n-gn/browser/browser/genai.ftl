@@ -55,6 +55,11 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Eporandu { $provider }-pe
+genai-menu-remove-generic =
+    .label = Emboty IA chatbot
+# $provider (string) - name of the provider
+genai-menu-remove-provider =
+    .label = Emgoguete { $provider }
 genai-input-ask-generic =
     .placeholder = Eporandu chatbot-pe IA rehegua…
 # $provider (string) - name of the provider
@@ -73,7 +78,7 @@ genai-shortcuts-hide =
 
 ## Chatbot header
 
-genai-chatbot-title = Chatbot IA
+genai-chatbot-title = AI chatbot
 genai-header-provider-menu =
     .title = Eiporavo chatbot
 genai-header-options-button =
@@ -94,7 +99,7 @@ genai-options-show-shortcut =
 genai-options-hide-shortcut =
     .label = Eñomi jeike pya’eha eiporavóvo moñe’ẽrã
 genai-options-about-chatbot =
-    .label = Umi chatbot IA { -brand-short-name }-pe
+    .label = Umi AI chatbots in { -brand-short-name }
 
 ## Chatbot onboarding
 

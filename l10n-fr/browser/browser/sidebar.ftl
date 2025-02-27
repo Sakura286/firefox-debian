@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = Chatbot IA
 menu-view-review-checker =
     .label = Vérificateur d’avis
+menu-view-contextual-password-manager =
+    .label = Mots de passe
 sidebar-options-menu-button =
     .title = Ouvrir le menu
 
@@ -50,6 +52,18 @@ sidebar-position-right =
     .label = Afficher à droite
 sidebar-vertical-tabs =
     .label = Onglets verticaux
+sidebar-settings =
+    .label = Paramètres du panneau latéral
+sidebar-hide-tabs-and-sidebar =
+    .label = Masquer les onglets et le panneau latéral
+sidebar-show-on-the-right =
+    .label = Déplacer le panneau latéral à droite
+sidebar-show-on-the-left =
+    .label = Déplacer le panneau latéral à gauche
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = Déployer le panneau latéral au survol
 sidebar-horizontal-tabs =
     .label = Onglets horizontaux
 sidebar-customize-tabs-header =
@@ -103,6 +117,8 @@ sidebar-menu-customize-label =
     .label = Personnaliser le panneau latéral
 sidebar-menu-review-checker-label =
     .label = Vérificateur d’avis
+sidebar-menu-contextual-password-manager-label =
+    .label = Mots de passe
 
 ## Tooltips for sidebar menu items.
 
@@ -125,6 +141,16 @@ sidebar-menu-close-bookmarks-tooltip = Fermer les marque-pages ({ $shortcut })
 sidebar-menu-open-ai-chatbot-tooltip = Ouvrir le chatbot IA
 sidebar-menu-close-ai-chatbot-tooltip = Fermer le chatbot IA
 
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-tooltip-generic = Ouvrir le chatbot IA ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = Ouvrir { $provider } ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = Fermer le chatbot IA ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = Fermer { $provider } ({ $shortcut })
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -135,6 +161,8 @@ sidebar-menu-syncedtabs-header =
     .heading = Onglets d’autres appareils
 sidebar-menu-bookmarks-header =
     .heading = Marque-pages
+sidebar-menu-cpm-header =
+    .heading = Mots de passe
 sidebar-panel-header-close-button =
     .tooltiptext = Fermer
 
@@ -158,18 +186,6 @@ show-sidebars =
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = Développer le panneau latéral
-    .label = Panneau latéral
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = Réduire le panneau latéral
-    .label = Panneau latéral
-sidebar-widget-show-sidebar =
-    .tooltiptext = Afficher le panneau latéral
-    .label = Panneau latéral
-sidebar-widget-hide-sidebar =
-    .tooltiptext = Masquer le panneau latéral
-    .label = Panneau latéral
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

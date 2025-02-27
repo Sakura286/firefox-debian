@@ -50,6 +50,14 @@ sidebar-position-right =
     .label = Ammustra a sa dereta
 sidebar-vertical-tabs =
     .label = Ischedas verticales
+sidebar-settings =
+    .label = Cunfiguratzione de sa barra laterale
+sidebar-hide-tabs-and-sidebar =
+    .label = Cua is ischedas e sa barra laterale
+sidebar-show-on-the-right =
+    .label = Move sa barra laterale a manu dereta
+sidebar-show-on-the-left =
+    .label = Move sa barra laterale a manu manca
 sidebar-horizontal-tabs =
     .label = Ischedas orizontales
 sidebar-customize-tabs-header =
@@ -106,6 +114,34 @@ sidebar-menu-review-checker-label =
 
 ## Tooltips for sidebar menu items.
 
+# The tooltip to show over the history icon, when history is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-history-tooltip = Aberi sa cronologia ({ $shortcut })
+# The tooltip to show over the history icon, when history is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-history-tooltip = Serra sa cronologia ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-bookmarks-tooltip = Aberi is sinnalibros ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-bookmarks-tooltip = Serra is sinnalibros ({ $shortcut })
+sidebar-menu-open-ai-chatbot-tooltip = Aberi su chatbot IA
+sidebar-menu-close-ai-chatbot-tooltip = Serra su chatbot IA
+
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-tooltip-generic = Aberi su chatbot IA ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = Aberi { $provider } ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = Aberi su chatbot IA ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = Serra { $provider } ({ $shortcut })
 
 ## Headings for sidebar menu panels.
 
@@ -115,6 +151,8 @@ sidebar-menu-history-header =
     .heading = Cronologia
 sidebar-menu-syncedtabs-header =
     .heading = Ischedas dae àteros dispositivos
+sidebar-menu-bookmarks-header =
+    .heading = Sinnalibros
 sidebar-panel-header-close-button =
     .tooltiptext = Serra
 
@@ -138,18 +176,6 @@ show-sidebars =
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = Ismànnia sa barra laterale
-    .label = Barras laterales
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = Mìnima sa barra laterale
-    .label = Barras laterales
-sidebar-widget-show-sidebar =
-    .tooltiptext = Ammustra sa barra laterale
-    .label = Barras laterales
-sidebar-widget-hide-sidebar =
-    .tooltiptext = Cua sa barra laterale
-    .label = Barras laterales
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

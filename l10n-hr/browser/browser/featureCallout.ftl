@@ -64,6 +64,7 @@ split-dismiss-button-manage-settings-option-label = Upravljaj postavkama
 
 sidebar-button-callout-title = Prikaži naslove kartica u bočnoj traci
 sidebar-button-callout-subtitle = Koristi gumb bočne trake za prikaz naslova kartica.
+sidebar-button-callout-vertical-tabs = Za prikaz kartica odaberi gumb bočne trake u alatnoj traci.
 
 ## Sidebar Callout Survey Strings
 
@@ -94,3 +95,19 @@ sidebar-genai-survey-satisfaction-question = Koliko si zadovoljan/na s pristupom
 sidebar-genai-survey-productive-question =
     U kojoj se mjeri slažeš ili ne slažeš s ovom izjavom:<br/>
     „UI chatbot u bočnoj traci mi pomaže povećati produktivnost”?
+unified-search-callout-title = Prebacivanje između tražilica
+unified-search-callout-subtitle = Odaberi ono što najbolje funkcionira za tvoju specifičnu pretragu.
+unified-search-callout-primary-label = Dalje
+unified-search-callout-secondary-label = Odbaci
+unified-search-engines-callout-title = Traži pomoću prečaca
+unified-search-engines-callout-subtitle = Upiši „@” i ključnu riječ za pretraživanje povijesti, zabilješki, kartica ili za pretraživanje pomoću jedne druge tražilice.
+unified-search-engines-callout-primary-label = Razumijem
+actions-callout-title = Dovrši uobičajene zadatke ili pristupi osnovnim postavkama
+# The user can type "print" and "clear" and a button will appear in the
+# search bar (e.g. Print page) the user can click to initiate the action.
+# These example text inputs correlate to the the following strings
+# (either matching the whole string, or the first word of the string).
+# "print" - quickactions-cmd-print
+# "clear" - quickactions-cmd-clearhistory
+# When localizing, ensure the translations match to ensure the action button appears as expected.
+actions-callout-subtitle = Pokušaj upisati radnju poput „ispiši” za ispis stranice ili „izbriši” za brisanje povijesti.

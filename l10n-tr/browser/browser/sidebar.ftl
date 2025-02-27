@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = Yapay zekâ sohbet botu
 menu-view-review-checker =
     .label = Değerlendirme kontrolcüsü
+menu-view-contextual-password-manager =
+    .label = Parolalar
 sidebar-options-menu-button =
     .title = Menüyü aç
 
@@ -50,6 +52,18 @@ sidebar-position-right =
     .label = Sağda göster
 sidebar-vertical-tabs =
     .label = Dikey sekmeler
+sidebar-settings =
+    .label = Kenar çubuğu ayarları
+sidebar-hide-tabs-and-sidebar =
+    .label = Sekmeleri ve kenar çubuğunu gizle
+sidebar-show-on-the-right =
+    .label = Kenar çubuğunu sağa taşı
+sidebar-show-on-the-left =
+    .label = Kenar çubuğunu sola taşı
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = Üzerine gelince kenar çubuğunu genişlet
 sidebar-horizontal-tabs =
     .label = Yatay sekmeler
 sidebar-customize-tabs-header =
@@ -103,6 +117,8 @@ sidebar-menu-customize-label =
     .label = Kenar çubuğunu özelleştir
 sidebar-menu-review-checker-label =
     .label = Değerlendirme kontrolcüsü
+sidebar-menu-contextual-password-manager-label =
+    .label = Parolalar
 
 ## Tooltips for sidebar menu items.
 
@@ -125,6 +141,16 @@ sidebar-menu-close-bookmarks-tooltip = Yer imlerini kapat ({ $shortcut })
 sidebar-menu-open-ai-chatbot-tooltip = Yapay zekâ sohbet botunu aç
 sidebar-menu-close-ai-chatbot-tooltip = Yapay zekâ sohbet botunu kapat
 
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-tooltip-generic = YZ sohbet botunu aç ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = { $provider } servisini aç ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = YZ sohbet botunu kapat ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = { $provider } servisini kapat ({ $shortcut })
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -135,6 +161,8 @@ sidebar-menu-syncedtabs-header =
     .heading = Diğer cihazlardaki sekmeler
 sidebar-menu-bookmarks-header =
     .heading = Yer imleri
+sidebar-menu-cpm-header =
+    .heading = Parolalar
 sidebar-panel-header-close-button =
     .tooltiptext = Kapat
 
@@ -158,18 +186,6 @@ show-sidebars =
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = Kenar çubuğunu genişlet
-    .label = Kenar çubukları
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = Kenar çubuğunu daralt
-    .label = Kenar çubukları
-sidebar-widget-show-sidebar =
-    .tooltiptext = Kenar çubuğunu göster
-    .label = Kenar çubukları
-sidebar-widget-hide-sidebar =
-    .tooltiptext = Kenar çubuğunu gizle
-    .label = Kenar çubukları
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

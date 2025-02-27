@@ -8,6 +8,9 @@
 newtab-page-title = Ny fane
 newtab-settings-button =
     .title = Tilpass sida for Ny fane
+newtab-personalize-settings-icon-label =
+    .title = Tilpass ny fane
+    .aria-label = Innstillingar
 newtab-settings-dialog-label =
     .aria-label = Innstillingar
 newtab-personalize-icon-label =
@@ -117,6 +120,9 @@ newtab-menu-about-fakespot = Om { -fakespot-brand-name }
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Blokker
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Slutt å følgje emnet
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -309,6 +315,7 @@ newtab-custom-settings = Handsam fleire innstillingar
 
 newtab-wallpaper-title = Bakgrunnsbilde
 newtab-wallpaper-reset = Still tilbake til standard
+newtab-wallpaper-custom-color = Vel ein farge
 newtab-wallpaper-light-red-panda = Raudpanda
 newtab-wallpaper-light-mountain = Kvitt fjell
 newtab-wallpaper-light-sky = Himmel med lilla og rosa skyer
@@ -321,6 +328,8 @@ newtab-wallpaper-dark-panda = Raudpanda gøymt i skogen
 newtab-wallpaper-dark-sky = Bylandskap med nattehimmel
 newtab-wallpaper-dark-mountain = Fjellandskap
 newtab-wallpaper-dark-city = Lilla bylandskap
+newtab-wallpaper-dark-fox-anniversary = Ein rev på fortauet nær ein skog
+newtab-wallpaper-light-fox-anniversary = Ein rev i ei graskledd mark med eit tåkete fjellandskap
 
 ## Solid Colors
 
@@ -351,7 +360,7 @@ newtab-wallpaper-abstract-orange = Oransje former
 newtab-wallpaper-gradient-orange = Fargeovergang oransje og rosa
 newtab-wallpaper-abstract-blue-purple = Blå og lilla former
 
-## Photographs
+## Celestial
 
 newtab-wallpaper-category-title-photographs = Fotografi
 newtab-wallpaper-beach-at-sunrise = Strand ved soloppgang
@@ -374,6 +383,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .title = { -newtab-wallpaper-feature-highlight-header }
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
+
+## Celestial
+
 
 ## New Tab Weather
 
@@ -453,6 +465,7 @@ newtab-topic-selection-button-pick-interests = Vel interessene dine
 
 newtab-section-follow-button = Følg
 newtab-section-following-button = Følgjer
+newtab-section-unfollow-button = Slutt å følgje
 
 ## Button to block/unblock listed topics
 ## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
@@ -464,9 +477,24 @@ newtab-section-unblock-button = Opphev blokkeringa
 
 ## Confirmation modal for blocking a section
 
+newtab-section-confirm-block-section-p1 = Er du sikker på at du vil blokkere denne delen?
+newtab-section-confirm-block-section-p2 = Blokkert del vil ikkje lenger visast i kjelda di.
+newtab-section-block-section-button = Blokker denne delen
 newtab-section-cancel-button = Ikkje no
+# Variables:
+#   $topic (string) - Name of topic that user is blocking
+newtab-section-block-topic-button = Blokker { $topic }
 
 ## Panel in the Customize menu section to manage followed and blocked topics
 
 newtab-section-mangage-topics-title = Emne
+newtab-section-manage-topics-button-v2 =
+    .label = Handsam emne
+newtab-section-mangage-topics-followed-topics = Følgt
+newtab-section-mangage-topics-button =
+    .label = Følgde og blokkerte emne
+newtab-section-mangage-topics-followed-topics-subtitle = Følgde emne
+newtab-section-mangage-topics-followed-topics-empty-state = Du har ikkje følgt nokon emne enno.
+newtab-section-mangage-topics-blocked-topics = Blokkert
 newtab-section-mangage-topics-blocked-topics-subtitle = Blokkerte emne
+newtab-section-mangage-topics-blocked-topics-empty-state = Du har ikkje blokkert nokon emne enno.

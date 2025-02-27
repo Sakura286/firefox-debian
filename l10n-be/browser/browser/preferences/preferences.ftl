@@ -148,6 +148,11 @@ preferences-data-migration-description = Імпартаваць закладкі
 preferences-data-migration-button =
     .label = Імпартаваць дадзеныя
     .accesskey = І
+preferences-profiles-header = Профілі
+preferences-manage-profiles-description = Кожны профіль мае асобныя звесткі аглядання і налады, уключаючы гісторыю, паролі і многае іншае.
+preferences-manage-profiles-learn-more = Падрабязней
+preferences-manage-profiles-button =
+    .label = Кіраваць профілямі
 tabs-group-header = Карткі
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab пераключае паміж карткамі ў парадку апошняга выкарыстання
@@ -228,6 +233,16 @@ containers-remove-cancel-button = Не выдаляць гэты кантэйн�
 settings-tabs-show-image-in-preview =
     .label = Паказваць папярэдні прагляд выявы пры навядзенні курсора на картку
     .accessKey = р
+browser-layout-header = Выклад браўзера
+browser-layout-horizontal-tabs =
+    .label = Гарызантальныя карткі
+browser-layout-horizontal-tabs-desc = Паказваць уверсе браўзера
+browser-layout-vertical-tabs =
+    .label = Вертыкальныя карткі
+browser-layout-vertical-tabs-desc = Паказваць збоку, на бакавой панэлі
+browser-layout-show-sidebar =
+    .label = Паказваць бакавую панэль
+browser-layout-show-sidebar-desc = Атрымлівайце хуткі доступ да закладак, картак з вашага тэлефона, чат-ботаў са штучным інтэлектам і многага іншага, не пакідаючы галоўнага акна.
 
 ## General Section - Language & Appearance
 
@@ -1311,6 +1326,8 @@ permissions-addon-exceptions =
 collection-header = Збор і выкарыстанне звестак { -brand-short-name }
 collection-header2 = Збор і выкарыстанне звестак { -brand-short-name }
     .searchkeywords = тэлеметрыя
+preferences-collection-description = Мы імкнёмся прадстаўляць вам выбар і збіраем толькі мінімальныя звесткі, неабходныя для паляпшэння { -brand-product-name } для ўсіх.
+preferences-collection-privacy-notice = Паглядзець Паведамленне аб прыватнасці
 collection-description = Мы імкнёмся даць вам выбар і збіраць толькі тое, што патрэбна для ўсіх для выпуску і паляпшэння { -brand-short-name }. Мы заўсёды пытаемся дазволу, перш чым атрымаць асабістую інфармацыю.
 collection-privacy-notice = Паведамленне аб прыватнасці
 collection-health-report-telemetry-disabled = Вы больш не дазваляеце { -vendor-short-name } захоўваць тэхнічныя дадзеныя і звесткі аб узаемадзеянні. Усе мінулыя дадзеныя будуць выдалены на працягу 30 дзён.
@@ -1410,6 +1427,8 @@ space-alert-under-5gb-message2 = <strong>У { -brand-short-name } сканчае
 ## Privacy Section - HTTPS-Only
 
 httpsonly-header = Рэжым толькі HTTPS
+httpsonly-description3 = Дазваляе толькі бяспечнае злучэнне з вэб-сайтамі. { -brand-short-name } спытае перад небяспечным злучэннем.
+httpsonly-learn-more2 = Як працуе «Толькі HTTPS»
 httpsonly-description = HTTPS забяспечвае бяспечнае зашыфраванае злучэнне паміж { -brand-short-name } і вэб-сайтамі, якія вы наведваеце. Большасць сайтаў падтрымліваюць HTTPS, і калі ўключаны рэжым толькі HTTPS, { -brand-short-name } пераключа ўсе злучэнні на HTTPS.
 httpsonly-description2 = { -brand-short-name } стварае бяспечныя і зашыфраваныя злучэнні з сайтамі, якія вы наведваеце. { -brand-short-name } будзе папярэджваць, калі злучэнне не з'яўляецца бяспечным пры ўключаным «Толькі HTTPS».
 httpsonly-learn-more = Даведацца больш
@@ -1419,6 +1438,9 @@ httpsonly-radio-enabled2 =
     .label = Ва ўсіх вокнах выкарыстоўваць толькі HTTPS
 httpsonly-radio-enabled-pbm =
     .label = Уключыць рэжым толькі HTTPS толькі ў прыватных вокнах
+httpsonly-radio-disabled3 =
+    .label = Не ўключаць рэжым «Толькі HTTPS»
+    .description = { -brand-short-name } можа ўсё роўна павысіць некаторыя злучэнні
 httpsonly-radio-enabled-pbm2 =
     .label = У прыватных вокнах выкарыстоўваць толькі HTTPS
 httpsonly-radio-disabled =

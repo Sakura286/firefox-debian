@@ -195,6 +195,9 @@ tabbrowser-ctrl-tab-list-all-tabs =
     .label = Listar as { $tabCount } abas
 
 ## Tab manager menu buttons
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
 
 tabbrowser-manager-mute-tab =
     .tooltiptext = Silenciar aba
@@ -202,6 +205,18 @@ tabbrowser-manager-unmute-tab =
     .tooltiptext = Ativar som da aba
 tabbrowser-manager-close-tab =
     .tooltiptext = Fechar aba
+# This is for tab groups that have been "saved and closed" (see tab-group-editor-action-save). It does
+# not include "deleted" tab groups (see tab-group-editor-action-delete).
+tabbrowser-manager-closed-tab-group =
+    .label = 	{ $tabGroupName }
+    .tooltiptext = 	{ $tabGroupName } — Fechado
+tabbrowser-manager-current-window-tab-group =
+    .label = 	{ $tabGroupName }
+    .tooltiptext = 	{ $tabGroupName } — Janela atual
+# "Show more" is for showing all open groups from other windows, as well as saved groups. Initially,
+# we only show up to six of these groups.
+tabbrowser-manager-tab-groups-show-more =
+    .label = Mostrar mais
 
 ## Tab Groups
 
@@ -215,15 +230,28 @@ tab-group-editor-cancel =
     .accesskey = C
 tab-group-editor-color-selector =
     .aria-label = Cor do grupo de abas
-tab-group-editor-color-selector-blue = Azul
-tab-group-editor-color-selector-purple = Roxo
-tab-group-editor-color-selector-cyan = Ciano
-tab-group-editor-color-selector-orange = Laranja
-tab-group-editor-color-selector-yellow = Amarelo
-tab-group-editor-color-selector-pink = Rosa
-tab-group-editor-color-selector-green = Verde
-tab-group-editor-color-selector-gray = Cinza
-tab-group-editor-color-selector-red = Vermelho
+tab-group-editor-color-selector2-blue = Azul
+    .title = Azul
+tab-group-editor-color-selector2-purple = Roxo
+    .title = Roxo
+tab-group-editor-color-selector2-cyan = Ciano
+    .title = Ciano
+tab-group-editor-color-selector2-orange = Laranja
+    .title = Laranja
+tab-group-editor-color-selector2-yellow = Amarelo
+    .title = Amarelo
+tab-group-editor-color-selector2-pink = Rosa
+    .title = Rosa
+tab-group-editor-color-selector2-green = Verde
+    .title = Verde
+tab-group-editor-color-selector2-gray = Cinza
+    .title = Cinza
+tab-group-editor-color-selector2-red = Vermelho
+    .title = Vermelho
+# Variables:
+#  $tabGroupName (String): The name of the tab group. Defaults to the value
+#                          of tab-group-name-default.
+tab-group-description = { $tabGroupName } — Grupo de abas
 tab-group-menu-header = Grupos de abas
 tab-context-unnamed-group =
     .label = Grupo sem nome

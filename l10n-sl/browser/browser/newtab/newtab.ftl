@@ -317,6 +317,11 @@ newtab-custom-settings = Več nastavitev
 
 newtab-wallpaper-title = Ozadja
 newtab-wallpaper-reset = Ponastavi privzeto
+newtab-wallpaper-upload-image = Naloži sliko
+newtab-wallpaper-custom-color = Izberite barvo
+# Variables
+#   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
+newtab-wallpaper-error-max-file-size = Največja dovoljena velikost slike je { $file_size } MB. Poskusite naložiti manjšo datoteko.
 newtab-wallpaper-light-red-panda = Mačji panda
 newtab-wallpaper-light-mountain = Bela gora
 newtab-wallpaper-light-sky = Nebo z vijoličastimi in rožnatimi oblaki
@@ -361,7 +366,7 @@ newtab-wallpaper-abstract-orange = Oranžne oblike
 newtab-wallpaper-gradient-orange = Preliv oranžne in roza
 newtab-wallpaper-abstract-blue-purple = Modre in vijolične oblike
 
-## Photographs
+## Celestial
 
 newtab-wallpaper-category-title-photographs = Fotografije
 newtab-wallpaper-beach-at-sunrise = Plaža ob sončnem vzhodu
@@ -384,6 +389,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .title = { -newtab-wallpaper-feature-highlight-header }
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
+
+## Celestial
+
 
 ## New Tab Weather
 
@@ -479,13 +487,22 @@ newtab-section-confirm-block-section-p1 = Ali ste prepričani, da želite blokir
 newtab-section-confirm-block-section-p2 = Blokirani razdelek se ne bo več prikazoval v vašem viru.
 newtab-section-block-section-button = Blokiraj ta razdelek
 newtab-section-cancel-button = Ne zdaj
+newtab-section-confirm-block-topic-p1 = Ali ste prepričani, da želite blokirati to temo?
+newtab-section-confirm-block-topic-p2 = Blokirane teme se ne bodo več prikazovale v vašem viru.
+# Variables:
+#   $topic (string) - Name of topic that user is blocking
+newtab-section-block-topic-button = Blokiraj { $topic }
 
 ## Panel in the Customize menu section to manage followed and blocked topics
 
 newtab-section-mangage-topics-title = Teme
+newtab-section-manage-topics-button-v2 =
+    .label = Upravljanje tem
+newtab-section-mangage-topics-followed-topics = Spremljate
 newtab-section-mangage-topics-button =
     .label = Spremljane in prepovedane teme
 newtab-section-mangage-topics-followed-topics-subtitle = Spremljane teme
 newtab-section-mangage-topics-followed-topics-empty-state = Ne spremljate še nobene teme.
+newtab-section-mangage-topics-blocked-topics = Blokirano
 newtab-section-mangage-topics-blocked-topics-subtitle = Prepovedane teme
 newtab-section-mangage-topics-blocked-topics-empty-state = Prepovedali niste še nobene teme.

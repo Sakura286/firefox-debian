@@ -192,6 +192,9 @@ tabbrowser-ctrl-tab-list-all-tabs =
     .label = Παράθεση και των { $tabCount } καρτελών
 
 ## Tab manager menu buttons
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
 
 tabbrowser-manager-mute-tab =
     .tooltiptext = Σίγαση καρτέλας
@@ -199,6 +202,18 @@ tabbrowser-manager-unmute-tab =
     .tooltiptext = Άρση σίγασης καρτέλας
 tabbrowser-manager-close-tab =
     .tooltiptext = Κλείσιμο καρτέλας
+# This is for tab groups that have been "saved and closed" (see tab-group-editor-action-save). It does
+# not include "deleted" tab groups (see tab-group-editor-action-delete).
+tabbrowser-manager-closed-tab-group =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — Έκλεισε
+tabbrowser-manager-current-window-tab-group =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — Τρέχον παράθυρο
+# "Show more" is for showing all open groups from other windows, as well as saved groups. Initially,
+# we only show up to six of these groups.
+tabbrowser-manager-tab-groups-show-more =
+    .label = Εμφάνιση περισσότερων
 
 ## Tab Groups
 
@@ -212,15 +227,28 @@ tab-group-editor-cancel =
     .accesskey = Α
 tab-group-editor-color-selector =
     .aria-label = Χρώμα ομάδας καρτελών
-tab-group-editor-color-selector-blue = Μπλε
-tab-group-editor-color-selector-purple = Μοβ
-tab-group-editor-color-selector-cyan = Κυανό
-tab-group-editor-color-selector-orange = Πορτοκαλί
-tab-group-editor-color-selector-yellow = Κίτρινο
-tab-group-editor-color-selector-pink = Ροζ
-tab-group-editor-color-selector-green = Πράσινο
-tab-group-editor-color-selector-gray = Γκρι
-tab-group-editor-color-selector-red = Κόκκινο
+tab-group-editor-color-selector2-blue = Μπλε
+    .title = Μπλε
+tab-group-editor-color-selector2-purple = Μοβ
+    .title = Μοβ
+tab-group-editor-color-selector2-cyan = Κυανό
+    .title = Κυανό
+tab-group-editor-color-selector2-orange = Πορτοκαλί
+    .title = Πορτοκαλί
+tab-group-editor-color-selector2-yellow = Κίτρινο
+    .title = Κίτρινο
+tab-group-editor-color-selector2-pink = Ροζ
+    .title = Ροζ
+tab-group-editor-color-selector2-green = Πράσινο
+    .title = Πράσινο
+tab-group-editor-color-selector2-gray = Γκρι
+    .title = Γκρι
+tab-group-editor-color-selector2-red = Κόκκινο
+    .title = Κόκκινο
+# Variables:
+#  $tabGroupName (String): The name of the tab group. Defaults to the value
+#                          of tab-group-name-default.
+tab-group-description = { $tabGroupName } — Ομάδα καρτελών
 tab-group-menu-header = Ομάδες καρτελών
 tab-context-unnamed-group =
     .label = Ανώνυμη ομάδα

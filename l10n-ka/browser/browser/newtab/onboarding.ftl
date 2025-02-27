@@ -446,6 +446,10 @@ onboarding-checklist-sign-up = შექმენით ან შედით �
 
 tab-groups-onboarding-feature-callout-title = მოსინჯეთ ჩანართების დაჯგუფება არეულობის ასარიდებლად და ყურადღების მოსაკრებად
 tab-groups-onboarding-feature-callout-subtitle = დაალაგეთ ჩანართები ერთიმეორის ზემოთ მოქცევით, რომ შეიქმნას პირველი ჯგუფი.
+tab-groups-onboarding-create-group-title = მონახეთ გახსნილი ჯგუფები ჩანართების ზოლზე ან მოძებნეთ მისამართების ველიდან.
+tab-groups-onboarding-saved-groups-title = ჩანართის ჯგუფი დახურვის შემთხვევაში, აქედან შეგეძლებათ კვლავ გახსნათ ნებისმიერ დროს.
+tab-groups-onboarding-saved-groups-no-alltabs-button-title = მონახეთ თქვენი ჩანართების გახსნილი და დახურული ჯგუფები ნებისმიერ დროს მისამართების ველიდან მოძიებით.
+tab-groups-onboarding-dismiss = კარგი
 
 ## Multi Profiles feature onboarding messages
 
@@ -455,3 +459,12 @@ multi-profile-spotlight-cta = პროფილის შექმნა
 multi-profile-callout-title = შექმენით განსხვავებული პროფილები საქმისთვის და გასართობად
 multi-profile-callout-subtitle = პროფილები საშუალებას გაძლევთ, განაცალკევოთ თქვენი მონაცემები, მათ შორის ძიების ისტორია და პაროლები.
 multi-profile-callout-cta = პროფილის შექმნა
+
+## Desktop to Mobile Adoption feature callout strings
+
+# If translating the headline is challenging, consider using a simplified alternative as a reference: 'Sync your browsing with Firefox for mobile.'
+desktop-to-mobile-headline = ჩამოტვირთეთ, დაასინქრონეთ და გზას გაუდექით!
+# The phrase, 'on the go', is used to describe when people are very busy and are traveling from place to place.
+desktop-to-mobile-subtitle = წააკითხეთ QR-კოდი, რომ ჩამოტვირთოთ { -brand-product-name } მობილურზე. დაყენების შემდეგ აირჩიეთ „დასინქრონება მობილურზე“ თქვენს პაროლებთან, სანიშნებთან და სხვა მასალებთან წვდომისთვის ნებისმიერი ადგილიდან.
+dismiss-button-label = აცილება
+sync-to-mobile-button-label = დასინქრონება მობილურზე

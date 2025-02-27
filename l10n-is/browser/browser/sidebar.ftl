@@ -3,9 +3,11 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 menu-view-genai-chat =
-    .label = AI-gervigreindarspjall
+    .label = Gervigreindarspjallkerfi
 menu-view-review-checker =
     .label = Umsagnaskoðun
+menu-view-contextual-password-manager =
+    .label = Lykilorð
 sidebar-options-menu-button =
     .title = Opna valmynd
 
@@ -50,6 +52,18 @@ sidebar-position-right =
     .label = Birta hægra megin
 sidebar-vertical-tabs =
     .label = Lóðréttir flipar
+sidebar-settings =
+    .label = Stillingar hliðarstiku
+sidebar-hide-tabs-and-sidebar =
+    .label = Fela flipa og hliðarstiku
+sidebar-show-on-the-right =
+    .label = Færa hliðarstiku til hægri
+sidebar-show-on-the-left =
+    .label = Færa hliðarstiku til vinstri
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = Fella út hliðarstikuna við yfirsvif
 sidebar-horizontal-tabs =
     .label = Láréttir flipar
 sidebar-customize-tabs-header =
@@ -92,7 +106,7 @@ sidebar-history-context-menu-delete-page =
 ## Labels for sidebar menu items.
 
 sidebar-menu-genai-chat-label =
-    .label = AI-gervigreindarspjall
+    .label = Gervigreindarspjallkerfi
 sidebar-menu-history-label =
     .label = Ferill
 sidebar-menu-synced-tabs-label =
@@ -103,6 +117,8 @@ sidebar-menu-customize-label =
     .label = Sérsníða hliðarstiku
 sidebar-menu-review-checker-label =
     .label = Umsagnaskoðun
+sidebar-menu-contextual-password-manager-label =
+    .label = Lykilorð
 
 ## Tooltips for sidebar menu items.
 
@@ -122,8 +138,18 @@ sidebar-menu-open-bookmarks-tooltip = Opna bókamerki ({ $shortcut })
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-close-bookmarks-tooltip = Loka bókamerkjum ({ $shortcut })
-sidebar-menu-open-ai-chatbot-tooltip = Opna AI-gervigreindarspjallkerfi
-sidebar-menu-close-ai-chatbot-tooltip = Loka AI-gervigreindarspjallkerfi
+sidebar-menu-open-ai-chatbot-tooltip = Opna gervigreindarspjallkerfi
+sidebar-menu-close-ai-chatbot-tooltip = Loka gervigreindarspjallkerfi
+
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-tooltip-generic = Opna gervigreindarspjallkerfi ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = Opna { $provider } ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = Loka gervigreindarspjallkerfi ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = Loka { $provider } ({ $shortcut })
 
 ## Headings for sidebar menu panels.
 
@@ -135,6 +161,8 @@ sidebar-menu-syncedtabs-header =
     .heading = Flipar frá öðrum tækjum
 sidebar-menu-bookmarks-header =
     .heading = Bókamerki
+sidebar-menu-cpm-header =
+    .heading = Lykilorð
 sidebar-panel-header-close-button =
     .tooltiptext = Loka
 
@@ -153,23 +181,11 @@ sidebar-syncedtabs-title = Flipar frá öðrum tækjum
 synced-tabs-context-close-tab-title =
     .title = Loka flipa á { $deviceName }
 show-sidebars =
-    .tooltiptext = Sýna hliðarslár
-    .label = Hliðarslá
+    .tooltiptext = Sýna hliðarstikur
+    .label = Hliðarstika
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = Fella út hliðarstikuna
-    .label = Hliðarstikur
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = Fella saman hliðarstikuna
-    .label = Hliðarstikur
-sidebar-widget-show-sidebar =
-    .tooltiptext = Sýna hliðarstiku
-    .label = Hliðarstikur
-sidebar-widget-hide-sidebar =
-    .tooltiptext = Fela hliðarstiku
-    .label = Hliðarstikur
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

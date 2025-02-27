@@ -310,6 +310,12 @@ newtab-custom-settings = ניהול הגדרות נוספות
 
 newtab-wallpaper-title = תמונות רקע
 newtab-wallpaper-reset = איפוס לברירת מחדל
+newtab-wallpaper-upload-image = העלאת תמונה
+newtab-wallpaper-custom-color = בחירת צבע
+# Variables
+#   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
+newtab-wallpaper-error-max-file-size = התמונה חרגה ממגבלת גודל הקובץ של { $file_size } מ״ב. נא לנסות להעלות קובץ קטן יותר.
+newtab-wallpaper-error-file-type = לא הצלחנו להעלות את הקובץ שלך. נא לנסות שוב עם סוג קובץ אחר.
 newtab-wallpaper-light-red-panda = פנדה אדומה
 newtab-wallpaper-light-mountain = הר לבן
 newtab-wallpaper-light-sky = שמיים עם עננים סגולים וורודים
@@ -353,8 +359,12 @@ newtab-wallpaper-abstract-purple = צורות סגולות
 newtab-wallpaper-abstract-orange = צורות כתומות
 newtab-wallpaper-gradient-orange = מעברי צבע כתום וורוד
 newtab-wallpaper-abstract-blue-purple = צורות כחולות וסגולות
+newtab-wallpaper-abstract-white-curves = לבן עם קימורים מוצללים
+newtab-wallpaper-abstract-purple-green = שיפוע אור סגול וירוק
+newtab-wallpaper-abstract-blue-purple-waves = צורות גליות בצבע כחול וסגול
+newtab-wallpaper-abstract-black-waves = צורות גליות בצבע שחור
 
-## Photographs
+## Celestial
 
 newtab-wallpaper-category-title-photographs = תצלומים
 newtab-wallpaper-beach-at-sunrise = זריחה בחוף הים
@@ -363,6 +373,12 @@ newtab-wallpaper-storm-sky = שמיים סוערים
 newtab-wallpaper-sky-with-pink-clouds = שמיים עם עננים ורודים
 newtab-wallpaper-red-panda-yawns-in-a-tree = פנדה אדומה מפהקת בעץ
 newtab-wallpaper-white-mountains = הרים לבנים
+newtab-wallpaper-hot-air-balloons = מגוון צבעים של בלוני אוויר חם במהלך שעות היום
+newtab-wallpaper-starry-canyon = ליל כוכבים כחול
+newtab-wallpaper-suspension-bridge = תצלום של גשר תלוי אפור במהלך שעות היום
+newtab-wallpaper-sand-dunes = דיונות חול לבן
+newtab-wallpaper-palm-trees = צללית של עצי דקל קוקוס במהלך שעת הזהב
+newtab-wallpaper-forest-trees = עצים מכוסים בערפל
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
@@ -377,6 +393,19 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .title = { -newtab-wallpaper-feature-highlight-header }
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
+
+## Celestial
+
+# “Celestial” referring to astronomy; positioned in or relating to the sky,
+# or outer space as observed in astronomy.
+# Not to be confused with religious definition of the word.
+newtab-wallpaper-category-title-celestial = שמימי
+newtab-wallpaper-celestial-lunar-eclipse = ליקוי ירח
+newtab-wallpaper-celestial-earth-night = צילום לילה ממסלול לווייני נמוך של כדור הארץ
+newtab-wallpaper-celestial-starry-sky = שמי כוכבים
+newtab-wallpaper-celestial-eclipse-time-lapse = ליקוי ירח בהילוך מהיר
+newtab-wallpaper-celestial-black-hole = איור של גלקסיית חור שחור
+newtab-wallpaper-celestial-river = תמונת לוויין של נהר
 
 ## New Tab Weather
 
@@ -472,13 +501,22 @@ newtab-section-confirm-block-section-p1 = האם ברצונך לחסום מקט�
 newtab-section-confirm-block-section-p2 = המקטע החסום לא יופיע יותר בפיד שלך.
 newtab-section-block-section-button = חסימת מקטע זה
 newtab-section-cancel-button = לא כעת
+newtab-section-confirm-block-topic-p1 = האם ברצונך לחסום נושא זה?
+newtab-section-confirm-block-topic-p2 = נושאים חסומים לא יופיעו יותר בפיד שלך.
+# Variables:
+#   $topic (string) - Name of topic that user is blocking
+newtab-section-block-topic-button = חסימת { $topic }
 
 ## Panel in the Customize menu section to manage followed and blocked topics
 
 newtab-section-mangage-topics-title = נושאים
+newtab-section-manage-topics-button-v2 =
+    .label = ניהול נושאים
+newtab-section-mangage-topics-followed-topics = במעקב
 newtab-section-mangage-topics-button =
     .label = נושאים במעקב וחסומים
 newtab-section-mangage-topics-followed-topics-subtitle = נושאים במעקב
 newtab-section-mangage-topics-followed-topics-empty-state = עדיין לא עקבת אחר אף נושא.
+newtab-section-mangage-topics-blocked-topics = חסום
 newtab-section-mangage-topics-blocked-topics-subtitle = נושאים חסומים
 newtab-section-mangage-topics-blocked-topics-empty-state = עדיין לא חסמת אף נושא.

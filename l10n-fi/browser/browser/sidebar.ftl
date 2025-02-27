@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = AI-chatbotti
 menu-view-review-checker =
     .label = Arvostelujen tarkistin
+menu-view-contextual-password-manager =
+    .label = Salasanat
 sidebar-options-menu-button =
     .title = Avaa valikko
 
@@ -50,6 +52,18 @@ sidebar-position-right =
     .label = Näytä oikealla
 sidebar-vertical-tabs =
     .label = Pystysuuntaiset välilehdet
+sidebar-settings =
+    .label = Sivupalkin asetukset
+sidebar-hide-tabs-and-sidebar =
+    .label = Piilota välilehdet ja sivupalkki
+sidebar-show-on-the-right =
+    .label = Siirrä sivupalkki oikealle
+sidebar-show-on-the-left =
+    .label = Siirrä sivupalkki vasemmalle
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = Laajenna sivupalkki hiiren päällä
 sidebar-horizontal-tabs =
     .label = Vaakasuuntaiset välilehdet
 sidebar-customize-tabs-header =
@@ -103,6 +117,8 @@ sidebar-menu-customize-label =
     .label = Muokkaa sivupalkkia
 sidebar-menu-review-checker-label =
     .label = Arvostelujen tarkistin
+sidebar-menu-contextual-password-manager-label =
+    .label = Salasanat
 
 ## Tooltips for sidebar menu items.
 
@@ -125,6 +141,16 @@ sidebar-menu-close-bookmarks-tooltip = Sulje kirjanmerkit ({ $shortcut })
 sidebar-menu-open-ai-chatbot-tooltip = Avaa AI-chatbotti
 sidebar-menu-close-ai-chatbot-tooltip = Sulje AI-chatbotti
 
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-tooltip-generic = Avaa AI-chatbotti ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = Avaa { $provider } ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = Sulje AI-chatbotti ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = Sulje { $provider } ({ $shortcut })
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -135,6 +161,8 @@ sidebar-menu-syncedtabs-header =
     .heading = Välilehdet muista laitteista
 sidebar-menu-bookmarks-header =
     .heading = Kirjanmerkit
+sidebar-menu-cpm-header =
+    .heading = Salasanat
 sidebar-panel-header-close-button =
     .tooltiptext = Sulje
 
@@ -158,18 +186,6 @@ show-sidebars =
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = Laajenna sivupalkki
-    .label = Sivupaneelit
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = Supista sivupalkki
-    .label = Sivupaneelit
-sidebar-widget-show-sidebar =
-    .tooltiptext = Näytä sivupalkki
-    .label = Sivupaneelit
-sidebar-widget-hide-sidebar =
-    .tooltiptext = Piilota sivupalkki
-    .label = Sivupaneelit
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

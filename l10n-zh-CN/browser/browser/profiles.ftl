@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } - 选择用户配置文件
 profile-window-heading = 选择 { -brand-short-name } 配置文件
 profile-window-body = 全面分隔办公与私人浏览体验，包括密码和书签等数据。也可以为此设备的用户分别创建配置文件。
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = 打开 { -brand-short-name } 时选择配置文件
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = 打开 { -brand-short-name } 时显示此窗口
 profile-window-create-profile = 创建配置文件
 profile-card-edit-button =
     .title = 编辑配置文件
@@ -31,8 +27,12 @@ original-profile-name = 初始配置文件
 edit-profile-page-title = 编辑配置文件
 edit-profile-page-header = 编辑配置文件
 edit-profile-page-profile-name-label = 配置文件名称
+edit-profile-page-theme-header-2 =
+    .label = 主题
 edit-profile-page-theme-header = 主题
 edit-profile-page-explore-themes = 探索更多主题
+edit-profile-page-avatar-header-2 =
+    .label = 图标
 edit-profile-page-avatar-header = 图标
 edit-profile-page-delete-button =
     .label = 删除
@@ -48,6 +48,8 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = 完成编辑
 profile-window-title-2 = { -brand-short-name } - 选择配置文件
+profile-window-logo =
+    .alt = { -brand-short-name } 徽标
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -96,3 +98,27 @@ profiles-light-theme = 明亮
 profiles-dark-theme = 深邃
 # The default system theme
 profiles-system-theme = 系统
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = 书本
+briefcase-avatar-alt =
+    .alt = 公文包
+flower-avatar-alt =
+    .alt = 花朵
+heart-avatar-alt =
+    .alt = 爱心
+shopping-avatar-alt =
+    .alt = 购物车
+star-avatar-alt =
+    .alt = 星星
+
+## Labels for default avatar icons
+
+book-avatar = 书本
+briefcase-avatar = 公文包
+flower-avatar = 花朵
+heart-avatar = 爱心
+shopping-avatar = 购物车
+star-avatar = 星星

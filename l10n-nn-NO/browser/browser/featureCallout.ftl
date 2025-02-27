@@ -64,6 +64,7 @@ split-dismiss-button-manage-settings-option-label = Handsam innstillingar
 
 sidebar-button-callout-title = Vis fanetitlar i sidestolpen
 sidebar-button-callout-subtitle = Bruk sidestolpeknappen for å utvide sidestolpen, slik at du kan sjå fanetitlar.
+sidebar-button-callout-vertical-tabs = For å vise faneane dine, velg sidestolpe-knappen i verktøylinja.
 
 ## Sidebar Callout Survey Strings
 
@@ -94,3 +95,19 @@ sidebar-genai-survey-satisfaction-question = Kor fornøgd er du med å ha tilgan
 sidebar-genai-survey-productive-question =
     I kva grad er du samd eller usamd i denne påstanden:<br/>
     "AI-chatboten i sidestolpen hjelper meg å bli meir produktiv"?
+unified-search-callout-title = Byt mellom søkjemotorar
+unified-search-callout-subtitle = Vel det som fungerer best for ditt spesifikke søk.
+unified-search-callout-primary-label = Neste
+unified-search-callout-secondary-label = Ignorer
+unified-search-engines-callout-title = Søk med ein snarveg
+unified-search-engines-callout-subtitle = Skriv «@» følgd av eit nøkkelord for å søkje i historikk, bokmerkee, faner, eller med ein annan søkjekmotor.
+unified-search-engines-callout-primary-label = Eg forstår
+actions-callout-title = Fullfør vanlege oppgåver eller få tilgang til grunnleggjande innstillingar
+# The user can type "print" and "clear" and a button will appear in the
+# search bar (e.g. Print page) the user can click to initiate the action.
+# These example text inputs correlate to the the following strings
+# (either matching the whole string, or the first word of the string).
+# "print" - quickactions-cmd-print
+# "clear" - quickactions-cmd-clearhistory
+# When localizing, ensure the translations match to ensure the action button appears as expected.
+actions-callout-subtitle = Prøv å skrive inn ei handling som «skriv ut» for å skrive ut ei side, eller «tøm» for å fjerne historikken.

@@ -2,16 +2,12 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } - Perfil de usuário
 profile-window-heading = Escolha um perfil do { -brand-short-name }
-profile-window-body = Mantenha sua navegação profissional e pessoal totalmente separadas, incluindo coisas como senhas e favoritos. Ou crie um perfil para cada pessoa que usa este dispositivo.
+profile-window-body = Mantenha totalmente separada sua navegação profissional da pessoal, inclusive senhas e favoritos. Também pode criar um perfil para cada pessoa que usa este dispositivo.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Escolher um perfil ao abrir o { -brand-short-name }
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = Mostrar ao abrir o { -brand-short-name }
-profile-window-create-profile = Criar um perfil
+profile-window-create-profile = Criar perfil
 profile-card-edit-button =
     .title = Editar perfil
     .aria-label = Editar perfil
@@ -31,23 +27,29 @@ original-profile-name = Perfil original
 edit-profile-page-title = Editar perfil
 edit-profile-page-header = Editar seu perfil
 edit-profile-page-profile-name-label = Nome do perfil
+edit-profile-page-theme-header-2 =
+    .label = Tema
 edit-profile-page-theme-header = Tema
 edit-profile-page-explore-themes = Mais temas
-edit-profile-page-avatar-header = Avatar
+edit-profile-page-avatar-header-2 =
+    .label = Símbolo
+edit-profile-page-avatar-header = Símbolo
 edit-profile-page-delete-button =
     .label = Excluir
-edit-profile-page-no-name = Dê um nome a este perfil para ajudar a encontrar mais tarde. Renomeie quando quiser.
+edit-profile-page-no-name = Dê um nome a este perfil para ajudar a encontrar mais tarde. Pode mudar o nome quando quiser.
 edit-profile-page-duplicate-name = Nome de perfil já em uso. Escolha outro nome.
 edit-profile-page-profile-saved = Salvo
 new-profile-page-title = Novo perfil
-new-profile-page-header = Personalize seu novo perfil
+new-profile-page-header = Personalize o novo perfil
 new-profile-page-header-description = Cada perfil mantém seu próprio histórico de navegação e configurações, separado dos outros perfis. Além disso, as poderosas proteções de privacidade do { -brand-short-name } são ativadas por padrão.
 new-profile-page-learn-more = Saiba mais
 new-profile-page-input-placeholder =
     .placeholder = Escolha um nome como “Trabalho” ou “Pessoal”
 new-profile-page-done-button =
-    .label = Edição concluída
+    .label = Concluir edição
 profile-window-title-2 = { -brand-short-name } - Escolha um perfil
+profile-window-logo =
+    .alt = Logotipo do { -brand-short-name }
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -96,3 +98,27 @@ profiles-light-theme = Claro
 profiles-dark-theme = Escuro
 # The default system theme
 profiles-system-theme = Sistema
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = Livro
+briefcase-avatar-alt =
+    .alt = Maleta
+flower-avatar-alt =
+    .alt = Flor
+heart-avatar-alt =
+    .alt = Coração
+shopping-avatar-alt =
+    .alt = Carrinho de compras
+star-avatar-alt =
+    .alt = Estrela
+
+## Labels for default avatar icons
+
+book-avatar = Livro
+briefcase-avatar = Maleta
+flower-avatar = Flor
+heart-avatar = Coração
+shopping-avatar = Carrinho de compras
+star-avatar = Estrela

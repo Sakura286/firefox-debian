@@ -61,7 +61,10 @@ private-browsing-shortcut-text-2 = { -brand-shortcut-name } అంతరంగ�
 # .data-content-title-default and .data-content-title-private are for use when
 # there *is* a content title.
 #
-# .*-with-profile are for use when there a SelectableProfileService.current profile exists.
+# .data-title-default-with-profile, .data-title-private-with-profile,
+# .data-content-title-default-with-profile,
+# .data-content-title-private-with-profile are used when there a
+# SelectableProfileService.current profile exists.
 #
 # Variables:
 #  $content-title (String): the title of the web content.
@@ -87,7 +90,10 @@ browser-main-window-titles =
 # there *is* a content title.
 # Do not use the brand name in these, as we do on non-macOS.
 #
-# .*-with-profile are for use when there a SelectableProfileService.current profile exists.
+# .data-title-default-with-profile, .data-title-private-with-profile,
+# .data-content-title-default-with-profile,
+# .data-content-title-private-with-profile are used when there a
+# SelectableProfileService.current profile exists.
 #
 # Also note the other subtle difference here: we use a `-` to separate the
 # brand name from `(Private Browsing)`, which does not happen on other OSes.
@@ -297,9 +303,17 @@ search-one-offs-actions =
 quickactions-cmd-bookmarks = ఇష్టాంశాలు
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = చరిత్రను తుడిచివేయి
+# Opens about:downloads page
+quickactions-downloads2 = దింపుకోళ్ళను చూడండి
 quickactions-cmd-downloads = దింపుకోళ్ళు
+quickactions-cmd-extensions = పొడగింతలు
+quickactions-cmd-logins = ప్రవేశాలు, సంకేతపదాలు
+# Opens the print dialog
+quickactions-print2 = పేజీ ముద్రించు
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = పేజీని PDFగా భద్రపరుచు
+# Opens a new private browsing window
+quickactions-private2 = ఆంతరంగిక కిటికీ తెరువు
 quickactions-cmd-private = అంతరంగిక విహారణ
 # Restarts the browser
 quickactions-restart = { -brand-short-name }‌ను పునఃప్రారంభించు
@@ -563,7 +577,11 @@ urlbar-searchmode-actions =
     .label = చర్యలు
 urlbar-searchmode-exit-button =
     .tooltiptext = మూసివేయి
+# Label shown on the top of Searchmode Switcher popup. After this label, the
+# available search engines will be listed.
 urlbar-searchmode-popup-description = ఈసారి దీనితో వెతుకు:
+urlbar-searchmode-popup-search-settings-menuitem =
+    .label = వెతుకుడు అమరికలు
 urlbar-searchmode-popup-search-settings = వెతుకుడు అమరికలు
 
 ## Action text shown in urlbar results, usually appended after the search
@@ -856,10 +874,20 @@ unified-extensions-button-permissions-needed =
 ## Unified extensions button when some extensions are quarantined.
 ## Note that the new line is intentionally part of the tooltip.
 
+unified-extensions-button-quarantined =
+    .label = పొడగింతలు
+    .tooltiptext =
+        పొడగింతలు
+        కొన్ని పొడగింతలకు అనుమతిలేదు
 
 ## Unified extensions button when some extensions are disabled (e.g. through add-ons blocklist).
 ## Note that the new line is intentionally part of the tooltip.
 
+unified-extensions-button-blocklisted =
+    .label = పొడగింతలు
+    .tooltiptext =
+        పొడిగంతలు
+        కొన్ని పొడగింతలు అచేతనం చేయబడ్డాయి
 
 ## Private browsing reset button
 

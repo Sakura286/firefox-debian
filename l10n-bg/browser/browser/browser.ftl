@@ -630,7 +630,11 @@ urlbar-searchmode-actions =
     .label = Действия
 urlbar-searchmode-exit-button =
     .tooltiptext = Затваряне
+# Label shown on the top of Searchmode Switcher popup. After this label, the
+# available search engines will be listed.
 urlbar-searchmode-popup-description = Този път търсете с:
+urlbar-searchmode-popup-search-settings-menuitem =
+    .label = Настройки за търсене
 urlbar-searchmode-popup-search-settings = Настройки за търсене
 # Searchmode Switcher button
 # Variables:

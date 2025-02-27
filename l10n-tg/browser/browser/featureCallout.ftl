@@ -64,6 +64,7 @@ split-dismiss-button-manage-settings-option-label = Идоракунии тан�
 
 sidebar-button-callout-title = Нишон додани сарлавҳаҳои варақаҳо дар навори ҷонибӣ
 sidebar-button-callout-subtitle = Барои баркушодани навори ҷонибӣ ва дидани сарлавҳаҳои варақаҳо, лутфан, аз тугмаи навори ҷонибӣ истифода баред.
+sidebar-button-callout-vertical-tabs = Барои нишон додани варақаҳои шумо, тугмаи навори ҷонибиро дар навори абзорҳо интихоб кунед.
 
 ## Sidebar Callout Survey Strings
 
@@ -94,3 +95,19 @@ sidebar-genai-survey-satisfaction-question = Шумо аз таҷрибаи па
 sidebar-genai-survey-productive-question =
     Шумо то чӣ андоза бо изҳори зерин розӣ ҳастед ё нестед:<br/>
     «Чат-боти зеҳни сунъӣ «AI» дар навори ҷонибӣ ба ман барои самараноктар будан кумак мерасонад»?
+unified-search-callout-title = Гузариш байни низомҳои ҷустуҷӯӣ
+unified-search-callout-subtitle = Он чизеро, ки барои ҷустуҷӯи аниқи шумо беҳтар аст, интихоб намоед.
+unified-search-callout-primary-label = Навбатӣ
+unified-search-callout-secondary-label = Нодида гузарондан
+unified-search-engines-callout-title = Ҷустуҷӯ ба воситаи миёнбурҳо
+unified-search-engines-callout-subtitle = Барои ҷустуҷӯи аниқ дар таърих, хатбаракҳо, варақаҳо ё барои ҷустуҷӯ бо низоми ҷустуҷӯии дигар, лутфан, аломати «@»-ро дар ҳамроҳӣ бо калимаи калидӣ ворид намоед.
+unified-search-engines-callout-primary-label = Фаҳмидам
+actions-callout-title = Вазифаҳои умумиро иҷро кунед ё ба танзимоти асосӣ дастрасӣ пайдо намоед
+# The user can type "print" and "clear" and a button will appear in the
+# search bar (e.g. Print page) the user can click to initiate the action.
+# These example text inputs correlate to the the following strings
+# (either matching the whole string, or the first word of the string).
+# "print" - quickactions-cmd-print
+# "clear" - quickactions-cmd-clearhistory
+# When localizing, ensure the translations match to ensure the action button appears as expected.
+actions-callout-subtitle = Кӯшиш кунед, ки номи амалеро ба мисли «чоп кардан» барои чоп кардани саҳифа ё «тоза кардан» барои тоза кардани таърихи тамошобинӣ нависед.

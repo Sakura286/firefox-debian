@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = Chatbot AI
 menu-view-review-checker =
     .label = Trình kiểm tra đánh giá
+menu-view-contextual-password-manager =
+    .label = Mật khẩu
 sidebar-options-menu-button =
     .title = Mở menu
 
@@ -50,6 +52,18 @@ sidebar-position-right =
     .label = Hiển thị bên phải
 sidebar-vertical-tabs =
     .label = Thẻ dọc
+sidebar-settings =
+    .label = Cài đặt thanh lề
+sidebar-hide-tabs-and-sidebar =
+    .label = Ẩn thẻ và thanh lề
+sidebar-show-on-the-right =
+    .label = Di chuyển thanh lề sang phải
+sidebar-show-on-the-left =
+    .label = Di chuyển thanh lề sang trái
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = Mở rộng thanh lề khi di chuột tới nó
 sidebar-horizontal-tabs =
     .label = Thẻ ngang
 sidebar-customize-tabs-header =
@@ -103,6 +117,8 @@ sidebar-menu-customize-label =
     .label = Tùy biến thanh lề
 sidebar-menu-review-checker-label =
     .label = Trình kiểm tra đánh giá
+sidebar-menu-contextual-password-manager-label =
+    .label = Mật khẩu
 
 ## Tooltips for sidebar menu items.
 
@@ -125,6 +141,16 @@ sidebar-menu-close-bookmarks-tooltip = Đóng dấu trang ({ $shortcut })
 sidebar-menu-open-ai-chatbot-tooltip = Mở chatbot AI
 sidebar-menu-close-ai-chatbot-tooltip = Đóng chatbot AI
 
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-tooltip-generic = Mở chatbot AI ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = Mở { $provider } ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = Đóng chatbot AI ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = Đóng { $provider } ({ $shortcut })
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -133,6 +159,10 @@ sidebar-menu-history-header =
     .heading = Lịch sử
 sidebar-menu-syncedtabs-header =
     .heading = Thẻ từ thiết bị khác
+sidebar-menu-bookmarks-header =
+    .heading = Dấu trang
+sidebar-menu-cpm-header =
+    .heading = Mật khẩu
 sidebar-panel-header-close-button =
     .tooltiptext = Đóng
 
@@ -156,18 +186,6 @@ show-sidebars =
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = Mở rộng thanh lề
-    .label = Thanh lề
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = Thu gọn thanh lề
-    .label = Thanh lề
-sidebar-widget-show-sidebar =
-    .tooltiptext = Hiện thanh lề
-    .label = Thanh lề
-sidebar-widget-hide-sidebar =
-    .tooltiptext = Ẩn thanh lề
-    .label = Thanh lề
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

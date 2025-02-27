@@ -166,7 +166,7 @@ newtab-menu-open-file = Кушодани файл
 newtab-label-visited = Дидашуда
 newtab-label-bookmarked = Дар хатбаракҳо
 newtab-label-removed-bookmark = Хатбарак тоза карда шуд
-newtab-label-recommended = Тамоюл
+newtab-label-recommended = Ҳавасангез
 newtab-label-saved = Ба { -pocket-brand-name } нигоҳ дошта шуд
 newtab-label-download = Боргиришуда
 # This string is used in the story cards to indicate sponsored content
@@ -314,6 +314,12 @@ newtab-custom-settings = Идоракунии танзимоти бештар
 
 newtab-wallpaper-title = Тасвирҳои замина
 newtab-wallpaper-reset = Ба ҳолати пешфарз барқарор кунед
+newtab-wallpaper-upload-image = Бор кардани тасвир
+newtab-wallpaper-custom-color = Рангеро интихоб кунед
+# Variables
+#   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
+newtab-wallpaper-error-max-file-size = Андозаи тасвир зиёда аз маҳдудияти андозаи файли { $file_size } МБ мебошад. Лутфан, кӯшиш кунед, ки файлеро бо андозаи хурдтар бор намоед.
+newtab-wallpaper-error-file-type = Мо файли шуморо бор карда натавонистем. Лутфан, бо навъи дигари файл аз нав кӯшиш намоед.
 newtab-wallpaper-light-red-panda = Пандаи сурх
 newtab-wallpaper-light-mountain = Кӯҳи сафед
 newtab-wallpaper-light-sky = Осмон бо абрҳои лоҷувард ва гулобӣ
@@ -357,8 +363,12 @@ newtab-wallpaper-abstract-purple = Шаклҳои лоҷувард
 newtab-wallpaper-abstract-orange = Шаклҳои норинҷӣ
 newtab-wallpaper-gradient-orange = Тағйирёбии норинҷӣ ва голубӣ
 newtab-wallpaper-abstract-blue-purple = Шаклҳои кабуд ва норинҷӣ
+newtab-wallpaper-abstract-white-curves = Сафед бо хатҳои каҷи сояандоз
+newtab-wallpaper-abstract-purple-green = Тобиши лоҷувард ва сабзи равшан
+newtab-wallpaper-abstract-blue-purple-waves = Шаклҳои мавҷноки кабуд ва норинҷӣ
+newtab-wallpaper-abstract-black-waves = Шаклҳои мавҷноки сиёҳ
 
-## Photographs
+## Celestial
 
 newtab-wallpaper-category-title-photographs = Суратҳо
 newtab-wallpaper-beach-at-sunrise = Соҳил дар тулӯи офтоб
@@ -367,6 +377,12 @@ newtab-wallpaper-storm-sky = Осмони тӯфонӣ
 newtab-wallpaper-sky-with-pink-clouds = Осмон бо абрҳои гулобӣ
 newtab-wallpaper-red-panda-yawns-in-a-tree = Пандаи сурх дар дарахт хамёза мекашад
 newtab-wallpaper-white-mountains = Кӯҳҳои сафед
+newtab-wallpaper-hot-air-balloons = Рангҳои гуногуни пуфакҳои ҳавоӣ дар давоми рӯз
+newtab-wallpaper-starry-canyon = Шаби ситоразори кабуд
+newtab-wallpaper-suspension-bridge = Акси пули хокистариранги овезон дар давоми рӯз
+newtab-wallpaper-sand-dunes = Хомаҳои регии сафед
+newtab-wallpaper-palm-trees = Акси сиёҳи дарахтҳои ҷавзи ҳиндӣ дар соати тиллоӣ
+newtab-wallpaper-forest-trees = Дарахтҳои бо туман пӯшидашуда
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
@@ -381,6 +397,19 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .title = { -newtab-wallpaper-feature-highlight-header }
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
+
+## Celestial
+
+# “Celestial” referring to astronomy; positioned in or relating to the sky,
+# or outer space as observed in astronomy.
+# Not to be confused with religious definition of the word.
+newtab-wallpaper-category-title-celestial = Осмонӣ
+newtab-wallpaper-celestial-lunar-eclipse = Гирифти Моҳ
+newtab-wallpaper-celestial-earth-night = Акси шабона аз мадори пасти кураи Замин
+newtab-wallpaper-celestial-starry-sky = Осмони ситоразор
+newtab-wallpaper-celestial-eclipse-time-lapse = Вақти фарогирии гирифти Моҳ
+newtab-wallpaper-celestial-black-hole = Тасвири роҳи каҳкашон бо сӯрохи сиёҳ
+newtab-wallpaper-celestial-river = Акси дарё аз моҳвораи алоқа
 
 ## New Tab Weather
 
@@ -476,13 +505,22 @@ newtab-section-confirm-block-section-p1 = Шумо мутмаин ҳастед, 
 newtab-section-confirm-block-section-p2 = Қисмати манъшуда дигар дар навори хабарҳои шумо пайдо намешавад.
 newtab-section-block-section-button = Манъ кардани ин қисмат
 newtab-section-cancel-button = Ҳоло не
+newtab-section-confirm-block-topic-p1 = Шумо мутмаин ҳастед, ки мехоҳед ин мавзуъро манъ кунед?
+newtab-section-confirm-block-topic-p2 = Мавзуъҳои манъшуда дигар дар навори хабарҳои шумо пайдо намешаванд.
+# Variables:
+#   $topic (string) - Name of topic that user is blocking
+newtab-section-block-topic-button = Манъ кардани { $topic }
 
 ## Panel in the Customize menu section to manage followed and blocked topics
 
 newtab-section-mangage-topics-title = Мавзуъҳо
+newtab-section-manage-topics-button-v2 =
+    .label = Идоракунии мавзуъҳо
+newtab-section-mangage-topics-followed-topics = Пайгирӣ карда мешавад
 newtab-section-mangage-topics-button =
     .label = Мавзуъҳои пайгиришуда ва манъшуда
 newtab-section-mangage-topics-followed-topics-subtitle = Мавзуъҳои пайгиришуда
 newtab-section-mangage-topics-followed-topics-empty-state = Шумо то ҳол ягон мавзуъро пайгирӣ накардаед.
+newtab-section-mangage-topics-blocked-topics = Манъ карда мешавад
 newtab-section-mangage-topics-blocked-topics-subtitle = Мавзуъҳои пайгиришуда
 newtab-section-mangage-topics-blocked-topics-empty-state = Шумо то ҳол ягон мавзуъро манъ накардаед.

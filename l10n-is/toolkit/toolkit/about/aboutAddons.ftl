@@ -25,7 +25,7 @@ list-empty-recent-updates =
 list-empty-find-updates =
     .label = Athuga með uppfærslur
 list-empty-button =
-    .label = Fræðast meira um viðbætur
+    .label = Frekari upplýsingar um viðbætur
 help-button = Viðbótastuðningur
 sidebar-help-button-title =
     .title = Viðbótastuðningur
@@ -107,7 +107,7 @@ addon-restart-now =
 disabled-unsigned-heading =
     .value = Búið er að gera sumar viðbætur óvirkar
 disabled-unsigned-description = Ekki tókst að sannreyna eftirfarandi viðbætur fyrir notkun í { -brand-short-name }. Þú getur <label data-l10n-name="find-addons">reynt að finna aðrar viðbætur</label> eða beðið forritara um að staðfesta viðbót.
-disabled-unsigned-learn-more = Fræðast meira um hvað við gerum til að þú sért öruggur á netinu.
+disabled-unsigned-learn-more = Frekari upplýsingar um hvað við gerum til að þú sért öruggur á netinu.
 disabled-unsigned-devinfo = Þeir forritarar sem eru áhugasamir um að staðfesta viðbæturnar sínar geta prófað að lesa <label data-l10n-name="learn-more">handbókina</label> okkar.
 plugin-deprecation-description = Vantar eitthvað? Sum tengiforrit eru ekki lengur stutt af { -brand-short-name }. <label data-l10n-name="learn-more">Lesa meira.</label>
 legacy-warning-show-legacy = Sýna gamla forritsauka
@@ -392,6 +392,10 @@ addon-detail-group-label-updates =
     .aria-label = { addon-detail-updates-label }
 # This is the tooltip text for the private browsing badge in about:addons. The
 # badge is the private browsing icon included next to the extension's name.
+addon-badge-private-browsing-allowed3 =
+    .title = Leyfilegt í huliðsgluggum
+# This is the tooltip text for the private browsing badge in about:addons. The
+# badge is the private browsing icon included next to the extension's name.
 addon-badge-private-browsing-allowed2 =
     .title = Leyfilegt í huliðsgluggum
     .aria-label = { addon-badge-private-browsing-allowed2.title }
@@ -431,6 +435,14 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = Þessi forritsauki hefur verið yfirfarinn til að uppfylla staðla okkar um öryggi og afköst
     .aria-label = { addon-badge-verified2.title }
+addon-badge-recommended3 =
+    .title = { -brand-product-name } mælir aðeins með forritsaukum sem uppfylla staðla okkar um öryggi og afköst
+# We hard code "Mozilla" in the string below because the extensions are built
+# by Mozilla and we don't want forks to display "by Fork".
+addon-badge-line4 =
+    .title = Opinber forritsauki byggður af Mozilla. Uppfyllir öryggis- og afkastastaðla
+addon-badge-verified3 =
+    .title = Þessi forritsauki hefur verið yfirfarinn til að uppfylla staðla okkar um öryggi og afköst
 
 ##
 

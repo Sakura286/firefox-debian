@@ -2,8 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } - Vel brukarprofil
 profile-window-heading = Vel ein { -brand-short-name }-profil
+profile-window-body = Hald jobben og den personlege surfinga di, inkludert ting som passord og bokmerke, kvar for seg. Eller opprett profilar for alle som brukar denne eininga.
+# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
+profile-window-checkbox-label-2 =
+    .label = Vel ein profil, når { -brand-short-name } startar
 profile-window-create-profile = Opprett ein profil
 profile-card-edit-button =
     .title = Rediger profil
@@ -24,8 +27,12 @@ original-profile-name = original profil
 edit-profile-page-title = Rediger profil
 edit-profile-page-header = Rediger profilen din
 edit-profile-page-profile-name-label = Profilnamn
+edit-profile-page-theme-header-2 =
+    .label = Tema
 edit-profile-page-theme-header = Tema
 edit-profile-page-explore-themes = Utforsk fleire tema
+edit-profile-page-avatar-header-2 =
+    .label = Avatar
 edit-profile-page-avatar-header = Avatar
 edit-profile-page-delete-button =
     .label = Slett
@@ -34,8 +41,13 @@ edit-profile-page-profile-saved = Lagra
 new-profile-page-title = Ny profil
 new-profile-page-header = Tilpass den nye profilen din
 new-profile-page-learn-more = Les meir
+new-profile-page-input-placeholder =
+    .placeholder = Vel eit namn som «Arbeid» eller «Personleg»
 new-profile-page-done-button =
     .label = Ferdig med redigering
+profile-window-title-2 = { -brand-short-name } - Vel ein profil
+profile-window-logo =
+    .alt = { -brand-short-name }-logo
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -79,3 +91,27 @@ profiles-light-theme = Lyst
 profiles-dark-theme = Mørkt
 # The default system theme
 profiles-system-theme = System
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = Bok
+briefcase-avatar-alt =
+    .alt = Dokumentmappe
+flower-avatar-alt =
+    .alt = Blomster
+heart-avatar-alt =
+    .alt = Hjarte
+shopping-avatar-alt =
+    .alt = Handlevogn
+star-avatar-alt =
+    .alt = Stjerne
+
+## Labels for default avatar icons
+
+book-avatar = Bok
+briefcase-avatar = Dokumentmappe
+flower-avatar = Blomster
+heart-avatar = Hjarte
+shopping-avatar = Handlevogn
+star-avatar = Stjerne

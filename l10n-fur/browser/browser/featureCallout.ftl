@@ -64,6 +64,50 @@ split-dismiss-button-manage-settings-option-label = Gjestìs impostazions
 
 sidebar-button-callout-title = Mostre i titui des schedis te sbare laterâl
 sidebar-button-callout-subtitle = Dopre il boton de sbare laterâl par slargjâle e cussì di rivâ a viodi i titui des schedis.
+sidebar-button-callout-vertical-tabs = Par visualizâ lis schedis, selezione il boton te sbare laterâl te sbare dai struments.
 
 ## Sidebar Callout Survey Strings
 
+sidebar-callout-survey-title = Jude a miorâ { -brand-short-name }
+sidebar-callout-survey-satisfaction-question = Trop sêstu sodisfat/sodisfate de tô esperience cu la sbare laterâl di { -brand-short-name }?
+sidebar-callout-survey-privacy-notice-link = Informative su la riservatece
+sidebar-callout-survey-very-satisfied = Une vore sodisfat(e)
+sidebar-callout-survey-satisfied = Sodisfat(e)
+sidebar-callout-survey-neutral = Indiferent(e)
+sidebar-callout-survey-dissatisfied-2 = Insodisfat(e)
+sidebar-callout-survey-very-dissatisfied-2 = Une vore insodisfat(e)
+sidebar-callout-survey-dont-use-it = No dopri cheste funzion
+sidebar-callout-survey-productive-question =
+    In ce misure sêstu dacuardi o in disacuardi cun cheste afermazion:<br/>
+    “La sbare laterâl di { -brand-short-name } mi jude a jessi plui produtîf”?
+sidebar-callout-survey-strongly-agree = O concuardi ad in plen
+sidebar-callout-survey-agree = O concuardi
+sidebar-callout-survey-disagree = No concuardi
+sidebar-callout-survey-strongly-disagree = No concuardi par nuie
+sidebar-callout-survey-features-question = Chestis a son potenziâls funzionalitâts de sbare laterâl. Cualis di chestis mioraressino la tô produtivitât in { -brand-short-name }?
+sidebar-callout-survey-split-view = Viodi in contemporanie doi sîts web, un in bande di chel altri intune viodude dividude.
+sidebar-callout-survey-keep-website-open = Tignî un sît web, come par esempli la e-mail o il calendari, viert te sbare laterâl intant che tu navighis
+sidebar-callout-survey-saved-websites-2 = Acès rapit ai tiei segnelibris
+sidebar-callout-survey-none-of-above = Nissune di chestis
+sidebar-callout-survey-submit = Invie
+sidebar-callout-survey-thank-you = Graciis par vênus condividût la tô opinion!
+sidebar-genai-survey-satisfaction-question = Trop sêstu sodisfat(e) dal acès a un chatbot basât su la inteligjence artificiâl te sbare laterâl?
+sidebar-genai-survey-productive-question =
+    In ce misure sêstu dacuardi o in disacuardi cun cheste afermazion:<br/>
+    “Il chatbot IA te sbare laterâl mi jude a jessi plui produtîf”?
+unified-search-callout-title = Passe di un motôr di ricercje a chel altri
+unified-search-callout-subtitle = Sielç chel che al funzione miôr pe tô specifiche ricercje.
+unified-search-callout-primary-label = Sucessîf
+unified-search-callout-secondary-label = Siere
+unified-search-engines-callout-title = Cîr cuntune scurte
+unified-search-engines-callout-subtitle = Scrîf “@” cun daûr une peraule clâf par cirî te cronologjie, tai segnelibris, tes schedis o cuntun altri motôr di ricercje.
+unified-search-engines-callout-primary-label = Capît
+actions-callout-title = Completâ lis ativitâts plui comunis o acedi aes impostazions di base
+# The user can type "print" and "clear" and a button will appear in the
+# search bar (e.g. Print page) the user can click to initiate the action.
+# These example text inputs correlate to the the following strings
+# (either matching the whole string, or the first word of the string).
+# "print" - quickactions-cmd-print
+# "clear" - quickactions-cmd-clearhistory
+# When localizing, ensure the translations match to ensure the action button appears as expected.
+actions-callout-subtitle = Prove a scrivi une azion come “stampe” par stampâ une pagjine o “nete” par netâ la cronologjie.

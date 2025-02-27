@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = AI chatbot
 menu-view-review-checker =
     .label = Marandu’i rechajeyha
+menu-view-contextual-password-manager =
+    .label = Ñe’ẽñemikuéra
 sidebar-options-menu-button =
     .title = Eike poravorãme
 
@@ -50,6 +52,18 @@ sidebar-position-right =
     .label = Ehechauka akatúa gotyo
 sidebar-vertical-tabs =
     .label = Tendayke ñembo’y
+sidebar-settings =
+    .label = Emboheko ta’ãngarupa ykegua
+sidebar-hide-tabs-and-sidebar =
+    .label = Eñomi tendayke ha tenda yke
+sidebar-show-on-the-right =
+    .label = Emongu'e tenda yke akatúa gotyo
+sidebar-show-on-the-left =
+    .label = Emongu'e tenda yke asu gotyo
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = Emyasãi tenda yke embohasávo anguja’i
 sidebar-horizontal-tabs =
     .label = Tendayke ñeno
 sidebar-customize-tabs-header =
@@ -103,6 +117,8 @@ sidebar-menu-customize-label =
     .label = Embohéra ta’ãngarupa ykegua
 sidebar-menu-review-checker-label =
     .label = Marandu’i rechajeyha
+sidebar-menu-contextual-password-manager-label =
+    .label = Ñe’ẽñemi
 
 ## Tooltips for sidebar menu items.
 
@@ -125,6 +141,16 @@ sidebar-menu-close-bookmarks-tooltip = Emboty techaukaha ({ $shortcut })
 sidebar-menu-open-ai-chatbot-tooltip = Embojuruja IA chatbot ({ $shortcut })
 sidebar-menu-close-ai-chatbot-tooltip = Emboty IA chatbot ({ $shortcut })
 
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-tooltip-generic = Embojuruja chatbot IA ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = Embojuruja { $provider } ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = Emboty chatbot IA ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = Emboty { $provider } ({ $shortcut })
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -133,6 +159,10 @@ sidebar-menu-history-header =
     .heading = Tembiasakue
 sidebar-menu-syncedtabs-header =
     .heading = Tendaykekuéra ambue mba’e’okagua
+sidebar-menu-bookmarks-header =
+    .heading = Techaukaha
+sidebar-menu-cpm-header =
+    .heading = Ñe’ẽñemikuéra
 sidebar-panel-header-close-button =
     .tooltiptext = Mboty
 
@@ -156,18 +186,6 @@ show-sidebars =
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = Emyasãi tenda yke
-    .label = Tenda yke
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = Ta’ãngarupa yke momichĩ
-    .label = Tenda yke
-sidebar-widget-show-sidebar =
-    .tooltiptext = Ehechauka tenda yke
-    .label = Tenda yke
-sidebar-widget-hide-sidebar =
-    .tooltiptext = Eñomi tenda yke
-    .label = Tenda yke
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

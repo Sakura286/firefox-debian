@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = ‏{ -brand-short-name } - בחירת פרופיל משתמש
 profile-window-heading = בחירת פרופיל { -brand-short-name }
 profile-window-body = ניתן לבחור לשמור את העבודה והגלישה האישית שלך, כולל דברים כמו ססמאות או סימניות, מופרדים לחלוטין. או ליצור פרופילים עבור כל מי שמשתמש במכשיר זה.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = בחירת פרופיל כאשר { -brand-short-name } נפתח
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = להציג הודעה זו כאשר { -brand-short-name } נפתח
 profile-window-create-profile = יצירת פרופיל
 profile-card-edit-button =
     .title = עריכת פרופיל
@@ -31,8 +27,12 @@ original-profile-name = פרופיל ראשוני
 edit-profile-page-title = עריכת פרופיל
 edit-profile-page-header = עריכת הפרופיל שלך
 edit-profile-page-profile-name-label = שם פרופיל
+edit-profile-page-theme-header-2 =
+    .label = ערכת נושא
 edit-profile-page-theme-header = ערכת נושא
 edit-profile-page-explore-themes = עיון בערכות נושא נוספות
+edit-profile-page-avatar-header-2 =
+    .label = דמות מייצגת
 edit-profile-page-avatar-header = דמות מייצגת
 edit-profile-page-delete-button =
     .label = מחיקה
@@ -48,6 +48,8 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = סיום עריכה
 profile-window-title-2 = { -brand-short-name }‏ - בחירת פרופיל
+profile-window-logo =
+    .alt = הסמל של { -brand-short-name }
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -96,3 +98,27 @@ profiles-light-theme = בהיר
 profiles-dark-theme = כהה
 # The default system theme
 profiles-system-theme = מערכת
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = ספר
+briefcase-avatar-alt =
+    .alt = מזוודה
+flower-avatar-alt =
+    .alt = פרח
+heart-avatar-alt =
+    .alt = לב
+shopping-avatar-alt =
+    .alt = עגלת קניות
+star-avatar-alt =
+    .alt = כוכב
+
+## Labels for default avatar icons
+
+book-avatar = ספר
+briefcase-avatar = מזוודה
+flower-avatar = פרח
+heart-avatar = לב
+shopping-avatar = עגלת קניות
+star-avatar = כוכב

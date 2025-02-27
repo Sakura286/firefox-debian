@@ -50,6 +50,18 @@ sidebar-position-right =
     .label = Aan de rechterkant tonen
 sidebar-vertical-tabs =
     .label = Verticale tabbladen
+sidebar-settings =
+    .label = Zijbalkinstellingen
+sidebar-hide-tabs-and-sidebar =
+    .label = Tabbladen en zijbalk verbergen
+sidebar-show-on-the-right =
+    .label = Zijbalk naar rechts verplaatsen
+sidebar-show-on-the-left =
+    .label = Zijbalk naar links verplaatsen
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = Zijbalk bij aanwijzen uitvouwen
 sidebar-horizontal-tabs =
     .label = Horizontale tabbladen
 sidebar-customize-tabs-header =
@@ -125,6 +137,16 @@ sidebar-menu-close-bookmarks-tooltip = Bladwijzers sluiten ({ $shortcut })
 sidebar-menu-open-ai-chatbot-tooltip = AI-chatbot openen
 sidebar-menu-close-ai-chatbot-tooltip = AI-chatbot sluiten
 
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-tooltip-generic = AI-chatbot openen ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = { $provider } openen ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = AI-chatbot sluiten ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = { $provider } sluiten ({ $shortcut })
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -158,18 +180,6 @@ show-sidebars =
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = Zijbalk uitvouwen
-    .label = Zijbalken
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = Zijbalk samenvouwen
-    .label = Zijbalken
-sidebar-widget-show-sidebar =
-    .tooltiptext = Zijbalk tonen
-    .label = Zijbalken
-sidebar-widget-hide-sidebar =
-    .tooltiptext = Zijbalk verbergen
-    .label = Zijbalken
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

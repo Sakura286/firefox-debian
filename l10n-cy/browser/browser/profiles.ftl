@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } - Dewiswch Broffil Defnyddiwr
 profile-window-heading = Dewiswch broffil { -brand-short-name }
 profile-window-body = Cadwch eich pori gwaith a phersonol, gan gynnwys pethau fel cyfrineiriau a nodau tudalen, yn hollol ar wahân. Neu crëwch broffiliau ar gyfer pawb sy'n defnyddio'r ddyfais hon.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Dewiswch broffil pan fydd { -brand-short-name } yn agor
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = Dangoswch hwn pan fydd { -brand-short-name } yn agor
 profile-window-create-profile = Crëwch broffil
 profile-card-edit-button =
     .title = Golygu proffil
@@ -31,8 +27,12 @@ original-profile-name = Proffil gwreiddiol
 edit-profile-page-title = Golygu proffil
 edit-profile-page-header = Golygu eich proffil
 edit-profile-page-profile-name-label = Enw proffil
+edit-profile-page-theme-header-2 =
+    .label = Thema
 edit-profile-page-theme-header = Thema
 edit-profile-page-explore-themes = Edrych ar ragor o themâu
+edit-profile-page-avatar-header-2 =
+    .label = Afatar
 edit-profile-page-avatar-header = Afatar
 edit-profile-page-delete-button =
     .label = Dileu
@@ -48,6 +48,8 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = Wedi gorffen golygu
 profile-window-title-2 = { -brand-short-name } - Dewiswch broffil
+profile-window-logo =
+    .alt = Logo { -brand-short-name }
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -96,3 +98,27 @@ profiles-light-theme = Golau
 profiles-dark-theme = Tywyll
 # The default system theme
 profiles-system-theme = System
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = Llyfr
+briefcase-avatar-alt =
+    .alt = Bag Dogfennau
+flower-avatar-alt =
+    .alt = Blodyn
+heart-avatar-alt =
+    .alt = Calon
+shopping-avatar-alt =
+    .alt = Cart siopa
+star-avatar-alt =
+    .alt = Seren
+
+## Labels for default avatar icons
+
+book-avatar = Llyfr
+briefcase-avatar = Bag Dogfennau
+flower-avatar = Blodyn
+heart-avatar = Calon
+shopping-avatar = Cart siopa
+star-avatar = Seren

@@ -312,6 +312,12 @@ newtab-custom-settings = Diğer ayarları yönet
 
 newtab-wallpaper-title = Duvar kâğıtları
 newtab-wallpaper-reset = Varsayılana sıfırla
+newtab-wallpaper-upload-image = Resim yükle
+newtab-wallpaper-custom-color = Bir renk seçin
+# Variables
+#   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
+newtab-wallpaper-error-max-file-size = Bu resim, izin verilen { $file_size } MB boyut sınırını aşıyor. Lütfen daha küçük bir dosya yüklemeyi deneyin.
+newtab-wallpaper-error-file-type = Dosyanızı yükleyemedik. Lütfen farklı bir dosya türüyle tekrar deneyin.
 newtab-wallpaper-light-red-panda = Kızıl panda
 newtab-wallpaper-light-mountain = Beyaz dağ
 newtab-wallpaper-light-sky = Mor ve pembe bulutlu gökyüzü
@@ -356,7 +362,7 @@ newtab-wallpaper-abstract-orange = Turuncu şekiller
 newtab-wallpaper-gradient-orange = Turuncu ve pembe renk geçişi
 newtab-wallpaper-abstract-blue-purple = Mavi ve mor şekiller
 
-## Photographs
+## Celestial
 
 newtab-wallpaper-category-title-photographs = Fotoğraflar
 newtab-wallpaper-beach-at-sunrise = Gün doğumunda sahil
@@ -379,6 +385,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .title = { -newtab-wallpaper-feature-highlight-header }
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
+
+## Celestial
+
 
 ## New Tab Weather
 
@@ -474,10 +483,13 @@ newtab-section-confirm-block-section-p1 = Bu bölümü engellemek istediğinizde
 newtab-section-confirm-block-section-p2 = Engellediğin bölüm artık akışında görünmeyecektir.
 newtab-section-block-section-button = Bu bölümü engelle
 newtab-section-cancel-button = Şimdi değil
+newtab-section-confirm-block-topic-p1 = Bu konuyu engellemek istediğinizden emin misiniz?
 
 ## Panel in the Customize menu section to manage followed and blocked topics
 
 newtab-section-mangage-topics-title = Konular
+newtab-section-manage-topics-button-v2 =
+    .label = Konuları yönet
 newtab-section-mangage-topics-button =
     .label = Takip edilen ve engellenen konular
 newtab-section-mangage-topics-followed-topics-subtitle = Takip edilen konular

@@ -317,6 +317,12 @@ newtab-custom-settings = Управление дополнительными н�
 
 newtab-wallpaper-title = Обои
 newtab-wallpaper-reset = Восстановить по умолчанию
+newtab-wallpaper-upload-image = Загрузить изображение
+newtab-wallpaper-custom-color = Выберите цвет
+# Variables
+#   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
+newtab-wallpaper-error-max-file-size = Размер файла изображения превысил лимит в { $file_size }МБ. Пожалуйста, попробуйте загрузить файл меньшего размера.
+newtab-wallpaper-error-file-type = Мы не смогли загрузить ваш файл. Пожалуйста, попробуйте ещё раз с другим типом файла.
 newtab-wallpaper-light-red-panda = Красная панда
 newtab-wallpaper-light-mountain = Белая гора
 newtab-wallpaper-light-sky = Небо с фиолетовыми и розовыми облаками
@@ -360,8 +366,12 @@ newtab-wallpaper-abstract-purple = Фиолетовые формы
 newtab-wallpaper-abstract-orange = Оранжевые формы
 newtab-wallpaper-gradient-orange = Градиент оранжевого и розового
 newtab-wallpaper-abstract-blue-purple = Синие и фиолетовые формы
+newtab-wallpaper-abstract-white-curves = Белый с заштрихованными кривыми
+newtab-wallpaper-abstract-purple-green = Фиолетово-зеленый световой градиент
+newtab-wallpaper-abstract-blue-purple-waves = Синие и фиолетовые волнистые формы
+newtab-wallpaper-abstract-black-waves = Чёрные волнообразные формы
 
-## Photographs
+## Celestial
 
 newtab-wallpaper-category-title-photographs = Фотографии
 newtab-wallpaper-beach-at-sunrise = Пляж на восходе
@@ -370,6 +380,12 @@ newtab-wallpaper-storm-sky = Грозовое небо
 newtab-wallpaper-sky-with-pink-clouds = Небо с розовыми облаками
 newtab-wallpaper-red-panda-yawns-in-a-tree = Красная панда зевает на дереве
 newtab-wallpaper-white-mountains = Белые горы
+newtab-wallpaper-hot-air-balloons = Различные цвета воздушных шаров в дневное время
+newtab-wallpaper-starry-canyon = Синяя звёздная ночь
+newtab-wallpaper-suspension-bridge = Фотография серого подвесного моста в дневное время
+newtab-wallpaper-sand-dunes = Белые песчаные дюны
+newtab-wallpaper-palm-trees = Силуэт кокосовых пальм в золотой час
+newtab-wallpaper-forest-trees = Деревья, окутанные туманом
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
@@ -384,6 +400,19 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .title = { -newtab-wallpaper-feature-highlight-header }
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
+
+## Celestial
+
+# “Celestial” referring to astronomy; positioned in or relating to the sky,
+# or outer space as observed in astronomy.
+# Not to be confused with religious definition of the word.
+newtab-wallpaper-category-title-celestial = Небесный
+newtab-wallpaper-celestial-lunar-eclipse = Лунное затмение
+newtab-wallpaper-celestial-earth-night = Ночное фото с низкой околоземной орбиты
+newtab-wallpaper-celestial-starry-sky = Звёздное небо
+newtab-wallpaper-celestial-eclipse-time-lapse = Хронометраж лунного затмения
+newtab-wallpaper-celestial-black-hole = Иллюстрация галактики с черной дырой
+newtab-wallpaper-celestial-river = Космический снимок реки
 
 ## New Tab Weather
 
@@ -479,13 +508,22 @@ newtab-section-confirm-block-section-p1 = Вы уверены, что хотит
 newtab-section-confirm-block-section-p2 = Заблокированный раздел больше не будет отображаться в вашей ленте.
 newtab-section-block-section-button = Заблокировать этот раздел
 newtab-section-cancel-button = Не сейчас
+newtab-section-confirm-block-topic-p1 = Вы уверены, что хотите заблокировать эту тему?
+newtab-section-confirm-block-topic-p2 = Заблокированные темы больше не будут появляться в вашей ленте.
+# Variables:
+#   $topic (string) - Name of topic that user is blocking
+newtab-section-block-topic-button = Заблокировать { $topic }
 
 ## Panel in the Customize menu section to manage followed and blocked topics
 
 newtab-section-mangage-topics-title = Темы
+newtab-section-manage-topics-button-v2 =
+    .label = Управление темами
+newtab-section-mangage-topics-followed-topics = Подписки
 newtab-section-mangage-topics-button =
     .label = Отслеживаемые и заблокированные темы
 newtab-section-mangage-topics-followed-topics-subtitle = Отслеживаемые темы
 newtab-section-mangage-topics-followed-topics-empty-state = Вы пока не отслеживаете ни одну тему.
+newtab-section-mangage-topics-blocked-topics = Заблокированы
 newtab-section-mangage-topics-blocked-topics-subtitle = Заблокированные темы
 newtab-section-mangage-topics-blocked-topics-empty-state = Вы пока не заблокировали ни одной темы.

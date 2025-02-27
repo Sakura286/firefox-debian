@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } – Gebruikersprofiel kiezen
 profile-window-heading = Kies een { -brand-short-name }-profiel
 profile-window-body = Houd uw werk- en persoonlijke navigatie, inclusief zaken als wachtwoorden en bladwijzers, volledig gescheiden. Of maak profielen aan voor iedereen die dit apparaat gebruikt.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
-    .label = Kies een profiel wanneer { -brand-short-name } wordt geopend
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = Dit tonen wanneer { -brand-short-name } wordt geopend
+    .label = Een profiel kiezen wanneer { -brand-short-name } wordt geopend
 profile-window-create-profile = Een profiel aanmaken
 profile-card-edit-button =
     .title = Profiel bewerken
@@ -31,8 +27,12 @@ original-profile-name = Oorspronkelijk profiel
 edit-profile-page-title = Profiel bewerken
 edit-profile-page-header = Uw profiel bewerken
 edit-profile-page-profile-name-label = Profielnaam
+edit-profile-page-theme-header-2 =
+    .label = Thema
 edit-profile-page-theme-header = Thema
 edit-profile-page-explore-themes = Meer thema’s verkennen
+edit-profile-page-avatar-header-2 =
+    .label = Avatar
 edit-profile-page-avatar-header = Avatar
 edit-profile-page-delete-button =
     .label = Verwijderen
@@ -48,6 +48,8 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = Bewerken voltooid
 profile-window-title-2 = { -brand-short-name } – Profiel kiezen
+profile-window-logo =
+    .alt = { -brand-short-name }-logo
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -96,3 +98,27 @@ profiles-light-theme = Licht
 profiles-dark-theme = Donker
 # The default system theme
 profiles-system-theme = Systeem
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = Boek
+briefcase-avatar-alt =
+    .alt = Werkmap
+flower-avatar-alt =
+    .alt = Bloem
+heart-avatar-alt =
+    .alt = Hart
+shopping-avatar-alt =
+    .alt = Winkelwagen
+star-avatar-alt =
+    .alt = Ster
+
+## Labels for default avatar icons
+
+book-avatar = Boek
+briefcase-avatar = Werkmap
+flower-avatar = Bloem
+heart-avatar = Hart
+shopping-avatar = Winkelwagen
+star-avatar = Ster

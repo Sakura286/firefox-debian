@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = MI csevegőbot
 menu-view-review-checker =
     .label = Értékelés-ellenőrző
+menu-view-contextual-password-manager =
+    .label = Jelszavak
 sidebar-options-menu-button =
     .title = Menü megnyitása
 
@@ -50,6 +52,18 @@ sidebar-position-right =
     .label = Megjelenítés a jobb oldalon
 sidebar-vertical-tabs =
     .label = Függőleges lapok
+sidebar-settings =
+    .label = Oldalsáv-beállítások
+sidebar-hide-tabs-and-sidebar =
+    .label = Lapok és oldalsáv elrejtése
+sidebar-show-on-the-right =
+    .label = Oldalsáv áthelyezése jobbra
+sidebar-show-on-the-left =
+    .label = Oldalsáv áthelyezése balra
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = Oldalsáv kibontása rámutatáskor
 sidebar-horizontal-tabs =
     .label = Vízszintes lapok
 sidebar-customize-tabs-header =
@@ -103,6 +117,8 @@ sidebar-menu-customize-label =
     .label = Oldalsáv testreszabása
 sidebar-menu-review-checker-label =
     .label = Értékelés-ellenőrző
+sidebar-menu-contextual-password-manager-label =
+    .label = Jelszavak
 
 ## Tooltips for sidebar menu items.
 
@@ -125,6 +141,16 @@ sidebar-menu-close-bookmarks-tooltip = Könyvjelzők bezárása ({ $shortcut })
 sidebar-menu-open-ai-chatbot-tooltip = MI csevegőbot megnyitása
 sidebar-menu-close-ai-chatbot-tooltip = MI csevegőbot bezárása
 
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-tooltip-generic = MI csevegőbot megnyitása ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = { $provider } megnyitása ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = MI csevegőbot bezárása ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = A(z) { $provider } bezárása ({ $shortcut })
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -133,6 +159,10 @@ sidebar-menu-history-header =
     .heading = Előzmények
 sidebar-menu-syncedtabs-header =
     .heading = Lapok más eszközökről
+sidebar-menu-bookmarks-header =
+    .heading = Könyvjelzők
+sidebar-menu-cpm-header =
+    .heading = Jelszavak
 sidebar-panel-header-close-button =
     .tooltiptext = Bezárás
 
@@ -156,18 +186,6 @@ show-sidebars =
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = Oldalsáv kibontása
-    .label = Oldalsávok
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = Oldalsáv összecsukása
-    .label = Oldalsávok
-sidebar-widget-show-sidebar =
-    .tooltiptext = Oldalsáv megjelenítése
-    .label = Oldalsávok
-sidebar-widget-hide-sidebar =
-    .tooltiptext = Oldalsáv elrejtése
-    .label = Oldalsávok
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

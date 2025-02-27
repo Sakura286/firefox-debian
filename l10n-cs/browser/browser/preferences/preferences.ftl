@@ -192,6 +192,11 @@ preferences-data-migration-description =
 preferences-data-migration-button =
     .label = Import dat
     .accesskey = m
+preferences-profiles-header = Profily
+preferences-manage-profiles-description = Každý profil má samostatné údaje o procházení a nastavení, včetně historie, hesel a dalších údajů.
+preferences-manage-profiles-learn-more = Zjistit více
+preferences-manage-profiles-button =
+    .label = Správa profilů
 tabs-group-header = Panely
 ctrl-tab-recently-used-order =
     .label = Přepínat panely pomocí Ctrl+Tab v pořadí podle jejich posledního použití
@@ -276,6 +281,16 @@ containers-remove-cancel-button = Neodstraňovat tento kontejner
 settings-tabs-show-image-in-preview =
     .label = Zobrazit obrázek s náhledem při přejetí nad panelem
     .accessKey = o
+browser-layout-header = Rozložení prohlížeče
+browser-layout-horizontal-tabs =
+    .label = Vodorovné panely
+browser-layout-horizontal-tabs-desc = Zobrazují se v horní části prohlížeče
+browser-layout-vertical-tabs =
+    .label = Svislé panely
+browser-layout-vertical-tabs-desc = Zobrazují se v postranním panelu
+browser-layout-show-sidebar =
+    .label = Zobrazit postranní lištu
+browser-layout-show-sidebar-desc = Získejte rychlý přístup k záložkám, panelům z telefonu, AI chatbotu a dalším bez toho, abyste opustili hlavní okno.
 
 ## General Section - Language & Appearance
 
@@ -1451,6 +1466,12 @@ collection-header2 =
        *[no-cases] Sběr a používání dat o aplikaci { -brand-short-name }
     }
     .searchkeywords = telemetrie
+preferences-collection-description =
+    { -brand-product-name.case-status ->
+        [with-cases] Snažíme se vám poskytnout možnost volby a shromažďovat pouze minimum údajů nezbytných pro zlepšení { -brand-product-name(case: "gen") } pro všechny.
+       *[no-cases] Snažíme se vám poskytnout možnost volby a shromažďovat pouze minimum údajů nezbytných pro zlepšení aplikace { -brand-product-name } pro všechny.
+    }
+preferences-collection-privacy-notice = Zobrazit zásady ochrany osobních údajů
 collection-description =
     { -brand-short-name.case-status ->
         [with-cases] S daty vám dáváme vždy na výběr a sbíráme jen data potřebná pro vylepšování { -brand-short-name(case: "gen") }. Před odesíláním osobních dat vždy žádáme o váš souhlas.
@@ -1464,9 +1485,17 @@ collection-health-report-telemetry-disabled =
     }
 collection-health-report-telemetry-disabled-link = Zjistit více
 collection-usage-ping =
-    .label = Odeslat ping o denní frekvenci organizaci { -vendor-short-name }
+    .label =
+        { -vendor-short-name.case-status ->
+            [with-cases] Odeslat ping o denní frekvenci { -vendor-short-name(case: "dat") }
+           *[no-cases] Odeslat ping o denní frekvenci organizaci { -vendor-short-name }
+        }
     .accesskey = p
-collection-usage-ping-description = To organizaci { -vendor-short-name } pomáhá odhadnout počet aktivních uživatelů.
+collection-usage-ping-description =
+    { -vendor-short-name.case-status ->
+        [with-cases] To { -vendor-short-name(case: "dat") } pomáhá odhadnout počet aktivních uživatelů.
+       *[no-cases] To organizaci { -vendor-short-name } pomáhá odhadnout počet aktivních uživatelů.
+    }
 collection-health-report2 =
     .label = Odesílat technická data a data o interakcích organizaci { -vendor-short-name }
     .accesskey = t
@@ -1506,7 +1535,11 @@ collection-health-report-disabled2 = Pro tuto konfiguraci sestavení je hlášen
 collection-backlogged-crash-reports2 =
     .label = Automaticky odesílat hlášení o pádech
     .accesskey = m
-collection-backlogged-crash-reports-description = To pomáhá organizaci { -vendor-short-name } diagnostikovat a opravovat problémy s prohlížečem. Hlášení mohou obsahovat osobní nebo citlivé údaje.
+collection-backlogged-crash-reports-description =
+    { -vendor-short-name.case-status ->
+        [with-cases] To pomáhá { -vendor-short-name(case: "dat") } diagnostikovat a opravovat problémy s prohlížečem. Hlášení mohou obsahovat osobní nebo citlivé údaje.
+       *[no-cases] To pomáhá organizaci { -vendor-short-name } diagnostikovat a opravovat problémy s prohlížečem. Hlášení mohou obsahovat osobní nebo citlivé údaje.
+    }
 addon-recommendations =
     .label =
         { -brand-short-name.case-status ->
@@ -1602,6 +1635,8 @@ space-alert-under-5gb-message2 =
 ## Privacy Section - HTTPS-Only
 
 httpsonly-header = Režim „pouze HTTPS“
+httpsonly-description3 = Umožňuje pouze zabezpečená připojení k webovým stránkám. { -brand-short-name } se před použitím nezabezpečeným připojení zeptá.
+httpsonly-learn-more2 = Jak funguje režim „pouze HTTPS“.
 httpsonly-description =
     { -brand-short-name.case-status ->
         [with-cases] Protokol HTTPS poskytuje zabezpečené, šifrované spojení mezi { -brand-short-name(case: "ins") } a navštěvovanými webovými stránkami. Většina webů protokol HTTPS podporuje, a pokud je zapnut režim „pouze HTTPS“, bude { -brand-short-name } navazovat spojení jen skrze protokol HTTPS.
@@ -1615,6 +1650,9 @@ httpsonly-radio-enabled2 =
     .label = Použít ve všech oknech pouze HTTPS
 httpsonly-radio-enabled-pbm =
     .label = Zapnout režim „pouze HTTPS“ v anonymních oknech
+httpsonly-radio-disabled3 =
+    .label = Nezapínat režim „pouze HTTPS“.
+    .description = { -brand-short-name } může stále aktualizovat některá připojení
 httpsonly-radio-enabled-pbm2 =
     .label = Použít HTTPS pouze v anonymních oknech
 httpsonly-radio-disabled =

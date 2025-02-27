@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = ЖИ чатботы
 menu-view-review-checker =
     .label = Пікірлерді тексеру
+menu-view-contextual-password-manager =
+    .label = Парольдер
 sidebar-options-menu-button =
     .title = Мәзірді ашу
 
@@ -50,6 +52,14 @@ sidebar-position-right =
     .label = Оң жақта көрсету
 sidebar-vertical-tabs =
     .label = Вертикалды беттер
+sidebar-settings =
+    .label = Бүйір панель баптаулары
+sidebar-hide-tabs-and-sidebar =
+    .label = Беттер мен бүйірлік панельді жасыру
+sidebar-show-on-the-right =
+    .label = Бүйір панелін оңға жылжыту
+sidebar-show-on-the-left =
+    .label = Бүйір панелін солға жылжыту
 sidebar-horizontal-tabs =
     .label = Горизонталды беттер
 sidebar-customize-tabs-header =
@@ -103,6 +113,8 @@ sidebar-menu-customize-label =
     .label = Бүйір панелін баптау
 sidebar-menu-review-checker-label =
     .label = Пікірлерді тексеру
+sidebar-menu-contextual-password-manager-label =
+    .label = Парольдер
 
 ## Tooltips for sidebar menu items.
 
@@ -125,6 +137,15 @@ sidebar-menu-close-bookmarks-tooltip = Бетбелгілерді жабу ({ $s
 sidebar-menu-open-ai-chatbot-tooltip = ЖИ чат-ботын ашу
 sidebar-menu-close-ai-chatbot-tooltip = ЖИ чат-ботын жабу
 
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-provider-tooltip = { $provider } ашу ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = ЖИ чат-ботын жабу ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = { $provider } жабу ({ $shortcut })
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -135,6 +156,8 @@ sidebar-menu-syncedtabs-header =
     .heading = Басқа құрылғылардан беттер
 sidebar-menu-bookmarks-header =
     .heading = Бетбелгілер
+sidebar-menu-cpm-header =
+    .heading = Парольдер
 sidebar-panel-header-close-button =
     .tooltiptext = Жабу
 
@@ -158,18 +181,6 @@ show-sidebars =
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = Бүйір панелін жазық қылу
-    .label = Бүйір панельдер
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = Бүйір панелін бүктеу
-    .label = Бүйір панельдер
-sidebar-widget-show-sidebar =
-    .tooltiptext = Бүйір панелін көрсету
-    .label = Бүйір панельдер
-sidebar-widget-hide-sidebar =
-    .tooltiptext = Бүйір панелін жасыру
-    .label = Бүйір панельдер
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

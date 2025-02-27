@@ -29,6 +29,12 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Kapatılan sekmeleri yeniden aç
         }
     .accesskey = a
+toolbar-context-turn-on-vertical-tabs =
+    .label = Dikey sekmeleri aç
+toolbar-context-turn-off-vertical-tabs =
+    .label = Dikey sekmeleri kapat
+toolbar-context-customize-sidebar =
+    .label = Kenar çubuğunu özelleştir
 toolbar-context-menu-manage-extension =
     .label = Uzantıyı yönet
     .accesskey = U

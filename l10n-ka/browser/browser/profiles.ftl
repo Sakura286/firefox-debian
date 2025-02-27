@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } – პროფილის არჩევა
 profile-window-heading = აირჩიეთ პროფილი – { -brand-short-name }
 profile-window-body = გამიჯნეთ საქმიანობა და პირადი მოხმარება საჭირო მონაცემების განცალკევებით, როგორიცაა პაროლები და სანიშნები. ან შექმენით პროფილები თითოეული მომხმარებლისთვის, რომლებიც თქვენი მოწყობილობით სარგებლობენ.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = პროფილის არჩევა, როცა { -brand-short-name } გაეშვება
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = გამოჩნდეს, როცა { -brand-short-name } გაეშვება
 profile-window-create-profile = პროფილის შექმნა
 profile-card-edit-button =
     .title = პროფილის ჩასწორება
@@ -31,8 +27,12 @@ original-profile-name = საწყისი პროფილი
 edit-profile-page-title = პროფილის ჩასწორება
 edit-profile-page-header = ჩაასწორეთ პროფილი
 edit-profile-page-profile-name-label = პროფილის სახელი
+edit-profile-page-theme-header-2 =
+    .label = იერსახე
 edit-profile-page-theme-header = იერსახე
 edit-profile-page-explore-themes = სხვა გაფორმებების მოძიება
+edit-profile-page-avatar-header-2 =
+    .label = გამოსახულება
 edit-profile-page-avatar-header = გამოსახულება
 edit-profile-page-delete-button =
     .label = წაშლა
@@ -48,6 +48,8 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = ჩასწორება დასრულებულია
 profile-window-title-2 = { -brand-short-name } – პროფილის არჩევა
+profile-window-logo =
+    .alt = { -brand-short-name } – ლოგო
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -96,3 +98,27 @@ profiles-light-theme = ნათელი
 profiles-dark-theme = მუქი
 # The default system theme
 profiles-system-theme = სისტემის
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = წიგნი
+briefcase-avatar-alt =
+    .alt = პორტფელი
+flower-avatar-alt =
+    .alt = ყვავილი
+heart-avatar-alt =
+    .alt = გული
+shopping-avatar-alt =
+    .alt = საყიდლების კალათა
+star-avatar-alt =
+    .alt = ვარსკვლავი
+
+## Labels for default avatar icons
+
+book-avatar = წიგნი
+briefcase-avatar = პორტფელი
+flower-avatar = ყვავილი
+heart-avatar = გული
+shopping-avatar = საყიდლების კალათა
+star-avatar = ვარსკვლავი

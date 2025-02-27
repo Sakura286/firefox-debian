@@ -190,6 +190,9 @@ tabbrowser-ctrl-tab-list-all-tabs =
     .label = ਸਭ { $tabCount } ਟੈਬਾਂ ਦੀ ਸੂਚੀ ਦਿਖਾਓ
 
 ## Tab manager menu buttons
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
 
 tabbrowser-manager-mute-tab =
     .tooltiptext = ਟੈਬ ਨੂੰ ਮੌਨ ਕਰੋ
@@ -197,6 +200,18 @@ tabbrowser-manager-unmute-tab =
     .tooltiptext = ਟੈਬ ਤੋਂ ਸੁਣੋ
 tabbrowser-manager-close-tab =
     .tooltiptext = ਟੈਬ ਨੂੰ ਬੰਦ ਕਰੋ
+# This is for tab groups that have been "saved and closed" (see tab-group-editor-action-save). It does
+# not include "deleted" tab groups (see tab-group-editor-action-delete).
+tabbrowser-manager-closed-tab-group =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — ਬੰਦ ਕੀਤਾ
+tabbrowser-manager-current-window-tab-group =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — ਮੌਜੂਦਾ ਵਿੰਡੋ
+# "Show more" is for showing all open groups from other windows, as well as saved groups. Initially,
+# we only show up to six of these groups.
+tabbrowser-manager-tab-groups-show-more =
+    .label = ਹੋਰ ਵੇਖਾਓ
 
 ## Tab Groups
 
@@ -210,15 +225,28 @@ tab-group-editor-cancel =
     .accesskey = C
 tab-group-editor-color-selector =
     .aria-label = ਟੈਬ ਗਰੁੱਪ ਦਾ ਰੰਗ
-tab-group-editor-color-selector-blue = ਨੀਲਾ
-tab-group-editor-color-selector-purple = ਵੈਂਗਣੀ
-tab-group-editor-color-selector-cyan = ਸਿਯਾਨ
-tab-group-editor-color-selector-orange = ਸੰਤਰੀ
-tab-group-editor-color-selector-yellow = ਪੀਲਾ
-tab-group-editor-color-selector-pink = ਗੁਲਾਬੀ
-tab-group-editor-color-selector-green = ਹਰਾ
-tab-group-editor-color-selector-gray = ਸਲੇਟੀ
-tab-group-editor-color-selector-red = ਲਾਲ
+tab-group-editor-color-selector2-blue = ਨੀਲਾ
+    .title = ਨੀਲਾ
+tab-group-editor-color-selector2-purple = ਵੈਂਗਣੀ
+    .title = ਵੈਂਗਣੀ
+tab-group-editor-color-selector2-cyan = ਸਿਯਾਨ
+    .title = ਸਿਯਾਨ
+tab-group-editor-color-selector2-orange = ਸੰਤਰੀ
+    .title = ਸੰਤਰੀ
+tab-group-editor-color-selector2-yellow = ਪੀਲਾ
+    .title = ਪੀਲਾ
+tab-group-editor-color-selector2-pink = ਗੁਲਾਬੀ
+    .title = ਗੁਲਾਬੀ
+tab-group-editor-color-selector2-green = ਹਰਾ
+    .title = ਹਰਾ
+tab-group-editor-color-selector2-gray = ਸਲੇਟੀ
+    .title = ਸਲੇਟੀ
+tab-group-editor-color-selector2-red = ਲਾਲ
+    .title = ਲਾਲ
+# Variables:
+#  $tabGroupName (String): The name of the tab group. Defaults to the value
+#                          of tab-group-name-default.
+tab-group-description = { $tabGroupName } — ਟੈਬ ਗਰੁੱਪ
 tab-group-menu-header = ਟੈਬ ਗਰੁੱਪ
 tab-context-unnamed-group =
     .label = ਬੇਨਾਮਾ ਗਰੁੱਪ

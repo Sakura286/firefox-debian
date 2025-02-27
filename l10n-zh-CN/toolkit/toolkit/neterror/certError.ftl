@@ -134,7 +134,8 @@ contentEncodingError-title = 内容编码错误
 unsafeContentType-title = 不安全的文件类型
 netReset-title = 连接被重置
 netTimeout-title = 连接超时
-serverError-title = 此网站似乎出了点问题
+httpErrorPage-title = 此网站似乎存在问题
+serverError-title = 此网站似乎存在问题
 unknownProtocolFound-title = 无法理解该网址
 proxyConnectFailure-title = 代理服务器拒绝连接
 proxyResolveFailure-title = 无法找到代理服务器
@@ -166,5 +167,5 @@ fp-certerror-hide-advanced-button = 隐藏高级选项
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
 
 fp-certerror-override-exception-button = 继续前往 { $hostname }（存在风险）
-fp-certerror-intro = { -brand-short-name } 发现 <strong>{ $hostname }</strong> 存在严重的安全隐患。若有人冒充此网站，其可试图窃取您的信用卡信息、密码、邮箱地址等数据。
+fp-certerror-intro = { -brand-short-name } 发现 <strong>{ $hostname }</strong> 存在严重的安全隐患。若有人冒充此网站，其可试图窃取您的信用卡信息、密码、邮箱地址等信息。
 fp-certerror-expired-into = { -brand-short-name } 发现 <strong>{ $hostname }</strong> 存在安全问题。此网站可能未正确设置，或者您设备的日期/时间有误。

@@ -64,6 +64,7 @@ split-dismiss-button-manage-settings-option-label = Gesti sa cunfiguratzione
 
 sidebar-button-callout-title = Ammustra tìtulos de is ischedas in sa barra laterale
 sidebar-button-callout-subtitle = Imprea su butone pro ismanniare sa barra laterale, in manera chi potzas bìdere is tìtulos de is ischedas.
+sidebar-button-callout-vertical-tabs = Pro ammustrare is ischedas, sèbera su butone de sa barra laterale in sa barra de tareas.
 
 ## Sidebar Callout Survey Strings
 
@@ -75,6 +76,7 @@ sidebar-callout-survey-satisfied = Satisfatzione mèdia
 sidebar-callout-survey-neutral = Indiferente
 sidebar-callout-survey-dissatisfied-2 = Nissuna satisfatzione
 sidebar-callout-survey-very-dissatisfied-2 = Discuntentesa arta
+sidebar-callout-survey-dont-use-it = No dd’impreo
 sidebar-callout-survey-productive-question =
     Cantu ses de acordu cun s’afirmatzione:<br/>
     “Sa barra laterale de { -brand-short-name } m’agiudat cun sa produtividade”?
@@ -93,3 +95,19 @@ sidebar-genai-survey-satisfaction-question = Cale est su livellu de satisfatzion
 sidebar-genai-survey-productive-question =
     Cantu ses de acordu cun custa afirmatzione:<br/>
     “Su chatbot IA in sa barra laterale m’agiudadu cun sa produtividade”?
+unified-search-callout-title = Cola intre motores de chirca
+unified-search-callout-subtitle = Sèbera su chi funtzionat mègius pro sa chirca ispetzìfica tua.
+unified-search-callout-primary-label = Imbeniente
+unified-search-callout-secondary-label = Iscarta
+unified-search-engines-callout-title = Chirca cun unu curtzadòrgiu
+unified-search-engines-callout-subtitle = Iscrie “@” sighidu dae unu faeddu crae pro chircare a intro de sa cronologia, is sinnalibros, is ischedas o cun un’àteru motore de chirca.
+unified-search-engines-callout-primary-label = Apo cumprèndidu
+actions-callout-title = Cumpleta tareas fitianas o atzede a cunfiguratziones bàsicas
+# The user can type "print" and "clear" and a button will appear in the
+# search bar (e.g. Print page) the user can click to initiate the action.
+# These example text inputs correlate to the the following strings
+# (either matching the whole string, or the first word of the string).
+# "print" - quickactions-cmd-print
+# "clear" - quickactions-cmd-clearhistory
+# When localizing, ensure the translations match to ensure the action button appears as expected.
+actions-callout-subtitle = Proa a iscrìere un’atzione comente “imprenta” pro imprentare una pàgina o “cantzella” pro cantzellare sa cronologia tua.

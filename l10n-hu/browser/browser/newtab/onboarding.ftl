@@ -445,6 +445,10 @@ onboarding-checklist-sign-up = Regisztráljon vagy jelentkezzen be a fiókjába
 
 tab-groups-onboarding-feature-callout-title = Próbálja ki a lapcsoportokat a kisebb zsúfoltság és a nagyobb fókusz érdekében
 tab-groups-onboarding-feature-callout-subtitle = Rendszerezzen a lapok egymásra húzásával, hozzon létre így csoportokat.
+tab-groups-onboarding-create-group-title = Találja meg a nyitott csoportokat a lapsávban vagy úgy, hogy megkeresi őket a címsorban.
+tab-groups-onboarding-saved-groups-title = Ha bezár egy lapcsoportot, itt bármikor újra megnyithatja.
+tab-groups-onboarding-saved-groups-no-alltabs-button-title = Bármikor megtalálja a nyitott vagy bezárt lapcsoportokat a címsávban történő kereséssel.
+tab-groups-onboarding-dismiss = OK
 
 ## Multi Profiles feature onboarding messages
 
@@ -454,3 +458,14 @@ multi-profile-spotlight-cta = Profil létrehozása
 multi-profile-callout-title = Hozzon létre különböző profilokat a munkához és a szórakozáshoz
 multi-profile-callout-subtitle = A profilok segítségével teljesen külön tárolhatja a böngészési adatait, mint a keresési előzményeket és a jelszavakat.
 multi-profile-callout-cta = Profil létrehozása
+
+## Desktop to Mobile Adoption feature callout strings
+
+# If translating the headline is challenging, consider using a simplified alternative as a reference: 'Sync your browsing with Firefox for mobile.'
+desktop-to-mobile-headline = Töltse le, szinkronizáljon és hajrá!
+# The phrase, 'on the go', is used to describe when people are very busy and are traveling from place to place.
+desktop-to-mobile-subtitle = Olvassa le a QR-kódot a mobilos { -brand-product-name } letöltéséhez. A telepítés után válassza a „Szinkronizálás mobilra” lehetőséget, hogy útközben is elérje jelszavait, könyvjelzőit és egyebeit.
+dismiss-button-label = Eltüntetés
+sync-to-mobile-button-label = Szinkronizálás mobilra
+desktop-to-mobile-qr-code-alt =
+    .aria-label = QR-kód a mobilos { -brand-product-name } letöltéséhez

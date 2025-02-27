@@ -64,6 +64,7 @@ split-dismiss-button-manage-settings-option-label = Einstellungen verwalten
 
 sidebar-button-callout-title = Tab-Titel in der Sidebar anzeigen
 sidebar-button-callout-subtitle = Verwenden Sie die Sidebar-Schaltfläche, um die Sidebar einzuklappen, sodass Sie Tab-Titel sehen können.
+sidebar-button-callout-vertical-tabs = Um Ihre Tabs anzuzeigen, klicken Sie auf die Sidebar-Schaltfläche in der Symbolleiste.
 
 ## Sidebar Callout Survey Strings
 
@@ -94,3 +95,19 @@ sidebar-genai-survey-satisfaction-question = Wie zufrieden bist du damit, Zugrif
 sidebar-genai-survey-productive-question =
     Inwieweit stimmen Sie dieser Aussage zu oder nicht:<br/>
     „Der KI-Chatbot in der Sidebar hilft mir, produktiver zu sein“?
+unified-search-callout-title = Zwischen Suchmaschinen wechseln
+unified-search-callout-subtitle = Wählen Sie aus, was für Ihre spezifische Suche am besten funktioniert.
+unified-search-callout-primary-label = Weiter
+unified-search-callout-secondary-label = Verwerfen
+unified-search-engines-callout-title = Mit einem Kurzbefehl suchen
+unified-search-engines-callout-subtitle = Geben Sie "@" gefolgt von einem Schlüsselwort ein, um Ihre Chronik, Lesezeichen oder Tabs zu durchsuchen, oder um mit einer anderen Suchmaschine zu suchen.
+unified-search-engines-callout-primary-label = Verstanden
+actions-callout-title = Häufige Aufgaben erledigen oder auf grundlegende Einstellungen zugreifen
+# The user can type "print" and "clear" and a button will appear in the
+# search bar (e.g. Print page) the user can click to initiate the action.
+# These example text inputs correlate to the the following strings
+# (either matching the whole string, or the first word of the string).
+# "print" - quickactions-cmd-print
+# "clear" - quickactions-cmd-clearhistory
+# When localizing, ensure the translations match to ensure the action button appears as expected.
+actions-callout-subtitle = Versuchen Sie, Aktionen einzugeben; z. B. "drucken", um die Seite zu drucken, oder "Chronik löschen", um die Chronik zu löschen.

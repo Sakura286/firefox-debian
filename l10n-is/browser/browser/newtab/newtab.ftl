@@ -316,6 +316,12 @@ newtab-custom-settings = Sýsla með fleiri stillingar
 
 newtab-wallpaper-title = Bakgrunnar
 newtab-wallpaper-reset = Endurstilla á sjálfgefið
+newtab-wallpaper-upload-image = Senda inn mynd
+newtab-wallpaper-custom-color = Veldu lit
+# Variables
+#   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
+newtab-wallpaper-error-max-file-size = Myndin er stærri en takmörkin á stærð skráa { $file_size }MB. Reyndu að senda inn minni skrá.
+newtab-wallpaper-error-file-type = Ekki var hægt að senda inn skrána þína. Reyndu aftur með annarri skráartegund.
 newtab-wallpaper-light-red-panda = Rauð panda
 newtab-wallpaper-light-mountain = Hvítt fjall
 newtab-wallpaper-light-sky = Himinn með fjólubláum og bleikum skýjum
@@ -359,8 +365,12 @@ newtab-wallpaper-abstract-purple = Fjólublá form
 newtab-wallpaper-abstract-orange = Appelsínugul form
 newtab-wallpaper-gradient-orange = Litstigull appelsínugult og bleikt
 newtab-wallpaper-abstract-blue-purple = Blá og fjólublá form
+newtab-wallpaper-abstract-white-curves = Hvíttt með skyggðum línum
+newtab-wallpaper-abstract-purple-green = Fjólublár og grænn ljósleitur litstigull
+newtab-wallpaper-abstract-blue-purple-waves = Blá og fjólublá bylgjuform
+newtab-wallpaper-abstract-black-waves = Svört bylgjuform
 
-## Photographs
+## Celestial
 
 newtab-wallpaper-category-title-photographs = Ljósmyndir
 newtab-wallpaper-beach-at-sunrise = Strönd við sólarupprás
@@ -369,6 +379,12 @@ newtab-wallpaper-storm-sky = Stormský
 newtab-wallpaper-sky-with-pink-clouds = Himinn með bleikum skýjum
 newtab-wallpaper-red-panda-yawns-in-a-tree = Rauð panda geispar í tré
 newtab-wallpaper-white-mountains = Hvít fjöll
+newtab-wallpaper-hot-air-balloons = Fjölbreyttir litir á heitaloftbelgjum í dagsbirtu
+newtab-wallpaper-starry-canyon = Blá stjörnubjört nótt
+newtab-wallpaper-suspension-bridge = Ljósmynd af gráum hengibrúm í dagsbirtu
+newtab-wallpaper-sand-dunes = Hvítar sandöldur
+newtab-wallpaper-palm-trees = Skuggamynd af kókospálmatrjám við sólarlag
+newtab-wallpaper-forest-trees = Tré þakin þoku
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
@@ -383,6 +399,19 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .title = { -newtab-wallpaper-feature-highlight-header }
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
+
+## Celestial
+
+# “Celestial” referring to astronomy; positioned in or relating to the sky,
+# or outer space as observed in astronomy.
+# Not to be confused with religious definition of the word.
+newtab-wallpaper-category-title-celestial = Himneskt
+newtab-wallpaper-celestial-lunar-eclipse = Tunglmyrkvi
+newtab-wallpaper-celestial-earth-night = Næturmynd frá lágri braut um jörðu
+newtab-wallpaper-celestial-starry-sky = Stjörnubjartur himinn
+newtab-wallpaper-celestial-eclipse-time-lapse = Tímaruna tunglmyrkva
+newtab-wallpaper-celestial-black-hole = Svarthols-vetrarbrautarmynd
+newtab-wallpaper-celestial-river = Gervihnattamynd af fljóti
 
 ## New Tab Weather
 
@@ -478,13 +507,22 @@ newtab-section-confirm-block-section-p1 = Ertu viss um að þú viljir loka á �
 newtab-section-confirm-block-section-p2 = Hluti sem lokað er á mun ekki lengur birtast í streyminu þínu.
 newtab-section-block-section-button = Loka á þennan hluta
 newtab-section-cancel-button = Ekki núna
+newtab-section-confirm-block-topic-p1 = Ertu viss um að þú viljir loka á þetta umfjöllunarefni?
+newtab-section-confirm-block-topic-p2 = Umfjöllunarefni sem lokað er á munu ekki lengur birtast í streyminu þínu.
+# Variables:
+#   $topic (string) - Name of topic that user is blocking
+newtab-section-block-topic-button = Loka á { $topic }
 
 ## Panel in the Customize menu section to manage followed and blocked topics
 
 newtab-section-mangage-topics-title = Umfjöllunarefni
+newtab-section-manage-topics-button-v2 =
+    .label = Sýsla með umfjöllunarefni
+newtab-section-mangage-topics-followed-topics = Fylgst með
 newtab-section-mangage-topics-button =
     .label = Efni sem fylgst er með og lokað á
 newtab-section-mangage-topics-followed-topics-subtitle = Efni sem fylgst er með
 newtab-section-mangage-topics-followed-topics-empty-state = Þú hefur ekki fylgst með neinu umfjöllunarefni ennþá.
+newtab-section-mangage-topics-blocked-topics = Lokað á
 newtab-section-mangage-topics-blocked-topics-subtitle = Umfjöllunarefni sem lokað er á
 newtab-section-mangage-topics-blocked-topics-empty-state = Þú hefur ekki lokað á neitt umfjöllunarefni ennþá.

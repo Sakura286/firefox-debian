@@ -388,6 +388,10 @@ onboarding-new-user-survey-familiarity-based-option-4 = Aiporuva’kue yma, aré
 onboarding-new-tabs-title = Eremi moõpa eipota umi tendayke
 # Setup screen for vertical tabs - "Switch it up" refers to switching between horizontal and vertical tabs.
 onboarding-new-tabs-subtitle = Emoambue ejapose vove tenda yke ñembohekópe.
+# Setup screen for vertical tabs - too many tabs variation
+onboarding-many-tabs-title = Ne rendayke, ha’eháicha
+# Setup screen for vertical tabs - focused variation
+onboarding-focused-tabs-title = Eiporavo tendayke ra’ãngarã
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
 onboarding-new-vertical-tabs-label = Tendayke yke gotyo
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
@@ -434,6 +438,19 @@ onboarding-checklist-sign-up = Eike térã eñemboheraguapy ne mba’etépe
 
 tab-groups-onboarding-feature-callout-title = Eiporu tendayke aty eime porãve ha epayve hag̃ua
 tab-groups-onboarding-feature-callout-subtitle = Eñeorganisa emoĩvo peteĩ tendayke ambuéva ári emoheñói hag̃ua aty peteĩha.
+tab-groups-onboarding-dismiss = MONEĨ
 
 ## Multi Profiles feature onboarding messages
 
+multi-profile-spotlight-title = Emomaitei { -brand-product-name } mba’etekuéra
+multi-profile-spotlight-cta = Emoheñói mba’ete
+multi-profile-callout-cta = Emoheñói mba’ete
+
+## Desktop to Mobile Adoption feature callout strings
+
+# If translating the headline is challenging, consider using a simplified alternative as a reference: 'Sync your browsing with Firefox for mobile.'
+desktop-to-mobile-headline = ¡Emboguejy, embojuehe ha oĩma!
+dismiss-button-label = Mboyke
+sync-to-mobile-button-label = Ñembojuehe pumbyry ndive
+desktop-to-mobile-qr-code-alt =
+    .aria-label = QR ayvu emboguejy hag̃ua { -brand-product-name } pumbyrýpe

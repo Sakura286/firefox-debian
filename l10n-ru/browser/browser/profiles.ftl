@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } — выбор профиля пользователя
 profile-window-heading = Выберите профиль { -brand-short-name }
 profile-window-body = Полностью разделите работу и личный просмотр, включая пароли и закладки. Или создайте профили для всех, кто использует это устройство.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Выбрать профиль при открытии { -brand-short-name }
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = Показывать это при открытии { -brand-short-name }
 profile-window-create-profile = Создать профиль
 profile-card-edit-button =
     .title = Редактировать профиль
@@ -31,8 +27,12 @@ original-profile-name = Исходный файл
 edit-profile-page-title = Редактировать профиль
 edit-profile-page-header = Изменить ваш профиль
 edit-profile-page-profile-name-label = Имя профиля
+edit-profile-page-theme-header-2 =
+    .label = Тема
 edit-profile-page-theme-header = Тема
 edit-profile-page-explore-themes = Просмотреть больше тем
+edit-profile-page-avatar-header-2 =
+    .label = Аватар
 edit-profile-page-avatar-header = Аватар
 edit-profile-page-delete-button =
     .label = Удалить
@@ -48,6 +48,8 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = Завершить редактирование
 profile-window-title-2 = { -brand-short-name } - Выберите профиль
+profile-window-logo =
+    .alt = Логотип { -brand-short-name }
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -96,3 +98,27 @@ profiles-light-theme = Светлая
 profiles-dark-theme = Тёмная
 # The default system theme
 profiles-system-theme = Системная
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = Книга
+briefcase-avatar-alt =
+    .alt = Портфель
+flower-avatar-alt =
+    .alt = Цветок
+heart-avatar-alt =
+    .alt = Сердце
+shopping-avatar-alt =
+    .alt = Тележка покупателя
+star-avatar-alt =
+    .alt = Звёздочка
+
+## Labels for default avatar icons
+
+book-avatar = Книга
+briefcase-avatar = Портфель
+flower-avatar = Цветок
+heart-avatar = Сердце
+shopping-avatar = Тележка покупателя
+star-avatar = Звёздочка

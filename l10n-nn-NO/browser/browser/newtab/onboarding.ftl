@@ -386,6 +386,12 @@ onboarding-new-user-survey-familiarity-based-option-4 = Eg brukte den tidlegare,
 
 # Setup screen for vertical tabs
 onboarding-new-tabs-title = Fortel oss kvar du vil ha fanene dine
+# Setup screen for vertical tabs - too many tabs variation
+onboarding-many-tabs-title = Dine faner, på din måte
+# Setup screen for vertical tabs - focused variation
+onboarding-focused-tabs-title = Vel faneoppsett
+# Setup screen for vertical tabs - subtitle for focused variation
+onboarding-focused-tabs-subtitle = For ei straumlinjeforma vising som kan hjelpe deg med å halde fokus, prøv faner på sida. Eller behald det klassiske med faner på toppen. Byt når som helst.
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
 onboarding-new-vertical-tabs-label = Faner på sida
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
@@ -395,7 +401,7 @@ onboarding-existing-tabs-title = Vertikale faner er her
 # Setup screen for vertical tabs for existing users
 onboarding-existing-tabs-title2 = Introduserer vertikale faner
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
-onboarding-existing-vertical-tabs-label = Prøv verikale faner
+onboarding-existing-vertical-tabs-label = Prøv vertikale faner
 onboarding-flair-text = Nytt!
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
 onboarding-existing-horizontal-tabs-label = Behald horisontale faner
@@ -415,7 +421,18 @@ onboarding-checklist-sign-up = Registrer deg eller logg inn på kontoen din
 
 ## Tab Groups feature onboarding strings
 
+tab-groups-onboarding-feature-callout-title = Prøv fanegrupper for mindre rot, og meir fokus
+tab-groups-onboarding-feature-callout-subtitle = Bli organisert ved å dra ei fane oppå ei anna for å opprette den første gruppa di.
+tab-groups-onboarding-saved-groups-title = Dersom du lèt att ei fanegruppe, kan du når som helst opne henne på nytt her.
+tab-groups-onboarding-dismiss = OK
 
 ## Multi Profiles feature onboarding messages
 
+multi-profile-spotlight-title = Sei hei til { -brand-product-name }-profilar
+multi-profile-spotlight-cta = Opprett ein profil
 multi-profile-callout-cta = Opprett ein profil
+
+## Desktop to Mobile Adoption feature callout strings
+
+dismiss-button-label = Ignorer
+sync-to-mobile-button-label = Synkronisder til mobil

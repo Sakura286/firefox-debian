@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } - Välj användarprofil
 profile-window-heading = Välj en { -brand-short-name }-profil
 profile-window-body = Håll ditt arbete och din personliga surfning, inklusive saker som lösenord och bokmärken, helt åtskilda. Eller skapa profiler för alla som använder den här enheten.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Välj en profil när { -brand-short-name } öppnas
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = Visa detta när { -brand-short-name } öppnas
 profile-window-create-profile = Skapa en profil
 profile-card-edit-button =
     .title = Redigera profil
@@ -31,8 +27,12 @@ original-profile-name = Ursprunglig profil
 edit-profile-page-title = Redigera profil
 edit-profile-page-header = Redigera din profil
 edit-profile-page-profile-name-label = Profilnamn
+edit-profile-page-theme-header-2 =
+    .label = Tema
 edit-profile-page-theme-header = Tema
 edit-profile-page-explore-themes = Utforska fler teman
+edit-profile-page-avatar-header-2 =
+    .label = Avatar
 edit-profile-page-avatar-header = Avatar
 edit-profile-page-delete-button =
     .label = Ta bort
@@ -48,6 +48,8 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = Klar med redigering
 profile-window-title-2 = { -brand-short-name } - Välj en profil
+profile-window-logo =
+    .alt = { -brand-short-name } logotyp
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -96,3 +98,27 @@ profiles-light-theme = Ljust
 profiles-dark-theme = Mörkt
 # The default system theme
 profiles-system-theme = System
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = Bok
+briefcase-avatar-alt =
+    .alt = Portfölj
+flower-avatar-alt =
+    .alt = Blomma
+heart-avatar-alt =
+    .alt = Hjärta
+shopping-avatar-alt =
+    .alt = Varukorg
+star-avatar-alt =
+    .alt = Stjärna
+
+## Labels for default avatar icons
+
+book-avatar = Bok
+briefcase-avatar = Portfölj
+flower-avatar = Blomma
+heart-avatar = Hjärta
+shopping-avatar = Varukorg
+star-avatar = Stjärna

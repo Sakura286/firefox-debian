@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = AI 챗봇
 menu-view-review-checker =
     .label = 리뷰 검사기
+menu-view-contextual-password-manager =
+    .label = 비밀번호
 sidebar-options-menu-button =
     .title = 메뉴 열기
 
@@ -50,6 +52,18 @@ sidebar-position-right =
     .label = 오른쪽에 표시
 sidebar-vertical-tabs =
     .label = 세로 탭
+sidebar-settings =
+    .label = 사이드바 설정
+sidebar-hide-tabs-and-sidebar =
+    .label = 탭과 사이드바 숨기기
+sidebar-show-on-the-right =
+    .label = 사이드바를 오른쪽으로 이동
+sidebar-show-on-the-left =
+    .label = 사이드바를 왼쪽으로 이동
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = 마우스를 올려서 사이드바 펼치기
 sidebar-horizontal-tabs =
     .label = 가로 탭
 sidebar-customize-tabs-header =
@@ -103,6 +117,8 @@ sidebar-menu-customize-label =
     .label = 사이드바 사용자 지정
 sidebar-menu-review-checker-label =
     .label = 리뷰 검사기
+sidebar-menu-contextual-password-manager-label =
+    .label = 비밀번호
 
 ## Tooltips for sidebar menu items.
 
@@ -125,6 +141,16 @@ sidebar-menu-close-bookmarks-tooltip = 북마크 닫기 ({ $shortcut })
 sidebar-menu-open-ai-chatbot-tooltip = AI 챗봇 열기
 sidebar-menu-close-ai-chatbot-tooltip = AI 챗봇 닫기
 
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-tooltip-generic = AI 챗봇 열기 ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = { $provider } 열기 ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = AI 챗봇 닫기 ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = { $provider } 닫기 ({ $shortcut })
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -135,6 +161,8 @@ sidebar-menu-syncedtabs-header =
     .heading = 다른 기기의 탭
 sidebar-menu-bookmarks-header =
     .heading = 북마크
+sidebar-menu-cpm-header =
+    .heading = 비밀번호
 sidebar-panel-header-close-button =
     .tooltiptext = 닫기
 
@@ -158,18 +186,6 @@ show-sidebars =
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = 사이드바 펼치기
-    .label = 사이드바
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = 사이드바 접기
-    .label = 사이드바
-sidebar-widget-show-sidebar =
-    .tooltiptext = 사이드바 표시
-    .label = 사이드바
-sidebar-widget-hide-sidebar =
-    .tooltiptext = 사이드바 숨기기
-    .label = 사이드바
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

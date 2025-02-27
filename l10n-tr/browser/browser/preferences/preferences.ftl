@@ -148,6 +148,11 @@ preferences-data-migration-description = Yer imlerini, parolaları, gezinti geç
 preferences-data-migration-button =
     .label = Verileri içe aktar
     .accesskey = V
+preferences-profiles-header = Profiller
+preferences-manage-profiles-description = Her profilin gezinti verileri ve ayarları, geçmişi, parolaları ve diğer bilgileri birbirinden ayrıdır.
+preferences-manage-profiles-learn-more = Daha fazla bilgi al
+preferences-manage-profiles-button =
+    .label = Profilleri yönet
 tabs-group-header = Sekmeler
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab, sekmeler arasında son kullanıldıkları sırayla atlasın
@@ -225,6 +230,16 @@ containers-remove-cancel-button = Kapsayıcıyı silme
 settings-tabs-show-image-in-preview =
     .label = Bir sekmenin üzerine geldiğimde sekme ön izlemesini göster
     .accessKey = ö
+browser-layout-header = Tarayıcı düzeni
+browser-layout-horizontal-tabs =
+    .label = Yatay sekmeler
+browser-layout-horizontal-tabs-desc = Tarayıcının tepesinde göster
+browser-layout-vertical-tabs =
+    .label = Dikey sekmeler
+browser-layout-vertical-tabs-desc = Yanda, kenar çubuğunda göster
+browser-layout-show-sidebar =
+    .label = Kenar çubuğunu göster
+browser-layout-show-sidebar-desc = Ana görünümünüzden ayrılmadan yer imlerine, telefonunuzdaki sekmelere ve YZ sohbet botlarına hızlıca erişin.
 
 ## General Section - Language & Appearance
 
@@ -1307,6 +1322,8 @@ permissions-addon-exceptions =
 collection-header = { -brand-short-name } Veri Toplama ve Kullanma İzinleri
 collection-header2 = { -brand-short-name } veri toplama ve kullanma izinleri
     .searchkeywords = telemetri
+preferences-collection-description = Size tercih hakkı sunmaya ve { -brand-product-name } tarayıcısını tüm kullanıcılarımız için iyileştirmemizi sağlayacak minimum miktarda veri toplamaya özen gösteriyoruz.
+preferences-collection-privacy-notice = Gizlilik bildirimini görüntüle
 collection-description = Yalnızca { -brand-short-name } tarayıcınızı geliştirmemize yarayacak verileri topluyoruz ve istemezseniz onları da toplamıyoruz. Kişisel verilerinizi sunucularımıza göndermeden önce mutlaka izninizi istiyoruz.
 collection-privacy-notice = Gizlilik bildirimi
 collection-health-report-telemetry-disabled = Artık { -vendor-short-name }’nın teknik veri ve etkileşim verisi toplamasına izin vermiyorsunuz. Eski verilerinizin hepsi 30 gün içinde silinecektir.
@@ -1332,6 +1349,9 @@ collection-studies-link = { -brand-short-name } araştırmalarını göster
 addon-recommendations2 =
     .label = Kişiselleştirilmiş uzantı önerilerine izin ver
 addon-recommendations-description = Gezinti deneyiminizi geliştirmek için uzantı önerileri alın.
+# This message is displayed above disabled data sharing options in developer builds
+# or builds with no Telemetry support available.
+collection-health-report-disabled2 = Bu sürümün yapılandırmasında veri raporlama devre dışı bırakılmış.
 collection-backlogged-crash-reports2 =
     .label = Çökme raporlarını otomatik olarak gönder
     .accesskey = m
@@ -1403,6 +1423,8 @@ space-alert-under-5gb-message2 = <strong>{ -brand-short-name } tarafından kulll
 ## Privacy Section - HTTPS-Only
 
 httpsonly-header = Yalnızca HTTPS modu
+httpsonly-description3 = Web sitelerine yalnızca güvenli bağlantı kurulmasına izin verir. { -brand-short-name } güvensiz bir bağlantı kurmadan önce size sorar.
+httpsonly-learn-more2 = Yalnızca HTTPS modu nasıl çalışır?
 httpsonly-description = HTTPS, ziyaret ettiğiniz sitelerle { -brand-short-name } arasında güvenli ve şifrelenmiş bağlantı sağlar. Çoğu site HTTPS desteği sunar. “Yalnızca HTTPS” modunu açarsanız { -brand-short-name } tüm bağlantılarda HTTPS kullanmaya çalışır.
 httpsonly-description2 = { -brand-short-name }, ziyaret ettiğiniz sitelerle sizin aranızda güvenli ve şifrelenmiş bağlantılar kurar. Yalnızca HTTPS modu açıkken bir bağlantı güvenli değilse { -brand-short-name } sizi uyarır.
 httpsonly-learn-more = Daha fazla bilgi al
@@ -1412,6 +1434,9 @@ httpsonly-radio-enabled2 =
     .label = Tüm pencerelerde yalnızca HTTPS kullan
 httpsonly-radio-enabled-pbm =
     .label = Yalnızca HTTPS modunu yalnızca gizli pencerelerde etkinleştir
+httpsonly-radio-disabled3 =
+    .label = Yalnızca HTTPS modunu etkinleştirme
+    .description = { -brand-short-name } yine de bazı bağlantıları HTTPS’e yükseltebilir
 httpsonly-radio-enabled-pbm2 =
     .label = Gizli pencerelerde yalnızca HTTPS kullan
 httpsonly-radio-disabled =

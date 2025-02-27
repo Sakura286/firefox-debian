@@ -446,6 +446,10 @@ onboarding-checklist-sign-up = Ба ҳисоби худ ворид шавед ё
 
 tab-groups-onboarding-feature-callout-title = Гурӯҳҳои варақаҳоро кӯшиш кунед — камтар бесарусомонӣ, тамаркузи бештар
 tab-groups-onboarding-feature-callout-subtitle = Барои ба тартиб даровардани чизҳо ва эҷод кардани аввалин гурӯҳи варақаҳои худ, як варақаро кашида, ба варақаи дигар гузоред.
+tab-groups-onboarding-create-group-title = Гурӯҳҳои кушодаи худро дар навори варақаҳо ёбед ё онҳоро тавассути навори нишонӣ ҷустуҷӯ кунед.
+tab-groups-onboarding-saved-groups-title = Агар шумо гурӯҳи варақаҳоеро пӯшед, шумо метавонед онҳоро дар ин ҷой дар вақти дилхоҳ аз нав кушоед.
+tab-groups-onboarding-saved-groups-no-alltabs-button-title = Гурӯҳҳои варақаҳои кушода ё пӯшидаи худро дар вақти дилхоҳ тавассути навори нишонӣ ҷустуҷӯ кунед.
+tab-groups-onboarding-dismiss = ХУБ
 
 ## Multi Profiles feature onboarding messages
 
@@ -455,3 +459,14 @@ multi-profile-spotlight-cta = Эҷод кардани профил
 multi-profile-callout-title = Профилҳои гуногунро барои кор ва дилхушӣ эҷод намоед
 multi-profile-callout-subtitle = Профилҳо ба шумо имкон медиҳанд, то ки тавонед маълумоти тамошобинии худро, ба монанди таърих ва ниҳонвожаҳо, комилан ҷудо нигоҳ доред.
 multi-profile-callout-cta = Эҷод кардани профил
+
+## Desktop to Mobile Adoption feature callout strings
+
+# If translating the headline is challenging, consider using a simplified alternative as a reference: 'Sync your browsing with Firefox for mobile.'
+desktop-to-mobile-headline = Боргирӣ кунед, ҳамоҳанг созед ва ба пеш равед!
+# The phrase, 'on the go', is used to describe when people are very busy and are traveling from place to place.
+desktop-to-mobile-subtitle = Барои боргирӣ кардани «{ -brand-product-name }» рамзи «QR»-ро тасвирбардорӣ кунед. Пас аз насб кардани барнома, имкони «Ҳамоҳангсозӣ бо дастгоҳи мобилӣ»-ро интихоб кунед, то тавонед ба ниҳонвожаҳо, хатбаракҳо ва чизҳои дигар новобаста аз ҷойгиршавии худ дастрасӣ пайдо намоед.
+dismiss-button-label = Нодида гузарондан
+sync-to-mobile-button-label = Ҳамоҳангсозӣ бо дастгоҳи мобилӣ
+desktop-to-mobile-qr-code-alt =
+    .aria-label = Рамзи «QR» барои боргирӣ кардани версияи мобилии «{ -brand-product-name }»

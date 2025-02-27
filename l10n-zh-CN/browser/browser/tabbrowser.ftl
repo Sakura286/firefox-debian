@@ -162,6 +162,9 @@ tabbrowser-ctrl-tab-list-all-tabs =
     .label = 列出全部 { $tabCount } 个标签页
 
 ## Tab manager menu buttons
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
 
 tabbrowser-manager-mute-tab =
     .tooltiptext = 静音标签页
@@ -169,6 +172,18 @@ tabbrowser-manager-unmute-tab =
     .tooltiptext = 取消静音标签页
 tabbrowser-manager-close-tab =
     .tooltiptext = 关闭标签页
+# This is for tab groups that have been "saved and closed" (see tab-group-editor-action-save). It does
+# not include "deleted" tab groups (see tab-group-editor-action-delete).
+tabbrowser-manager-closed-tab-group =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — 已关闭
+tabbrowser-manager-current-window-tab-group =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — 当前窗口
+# "Show more" is for showing all open groups from other windows, as well as saved groups. Initially,
+# we only show up to six of these groups.
+tabbrowser-manager-tab-groups-show-more =
+    .label = 显示更多
 
 ## Tab Groups
 
@@ -182,15 +197,28 @@ tab-group-editor-cancel =
     .accesskey = C
 tab-group-editor-color-selector =
     .aria-label = 标签页群组颜色
-tab-group-editor-color-selector-blue = 蓝色
-tab-group-editor-color-selector-purple = 紫色
-tab-group-editor-color-selector-cyan = 青色
-tab-group-editor-color-selector-orange = 橘色
-tab-group-editor-color-selector-yellow = 黄色
-tab-group-editor-color-selector-pink = 粉色
-tab-group-editor-color-selector-green = 绿色
-tab-group-editor-color-selector-gray = 灰色
-tab-group-editor-color-selector-red = 红色
+tab-group-editor-color-selector2-blue = 蓝色
+    .title = 蓝色
+tab-group-editor-color-selector2-purple = 紫色
+    .title = 紫色
+tab-group-editor-color-selector2-cyan = 青色
+    .title = 青色
+tab-group-editor-color-selector2-orange = 橘色
+    .title = 橘色
+tab-group-editor-color-selector2-yellow = 黄色
+    .title = 黄色
+tab-group-editor-color-selector2-pink = 粉色
+    .title = 粉色
+tab-group-editor-color-selector2-green = 绿色
+    .title = 绿色
+tab-group-editor-color-selector2-gray = 灰色
+    .title = 灰色
+tab-group-editor-color-selector2-red = 红色
+    .title = 红色
+# Variables:
+#  $tabGroupName (String): The name of the tab group. Defaults to the value
+#                          of tab-group-name-default.
+tab-group-description = { $tabGroupName } — 标签页群组
 tab-group-menu-header = 标签页群组
 tab-context-unnamed-group =
     .label = 未命名群组

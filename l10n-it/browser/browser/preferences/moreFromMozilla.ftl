@@ -11,6 +11,7 @@ more-from-moz-category =
 more-from-moz-subtitle = Scopri gli altri prodotti { -vendor-short-name } pensati per sostenere un Internet più sano.
 more-from-moz-firefox-mobile-title = { -brand-product-name } per dispositivi mobili
 more-from-moz-firefox-mobile-description = Il browser per dispositivi mobili che mette la tua privacy al primo posto.
+more-from-moz-firefox-mobile-title-1 = { -brand-product-name } per dispositivi mobili
 more-from-moz-mozilla-vpn-title = { -mozilla-vpn-brand-name }
 more-from-moz-mozilla-vpn-description = Scopri un grado superiore di protezione e navigazione anonima.
 more-from-moz-qr-code-box-firefox-mobile-title = Scarica utilizzando un dispositivo mobile. Punta la tua fotocamera al codice QR e tocca il link quando viene visualizzato.
@@ -32,3 +33,10 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-us-description = Rimuovi automaticamente le tue informazioni personali esposte sul Web.
 more-from-moz-mozilla-monitor-global-description = Ricevi un avviso quando i tuoi dati sono coinvolti in una violazione di dati.
 more-from-moz-mozilla-monitor-button = Ottieni { -monitor-brand-short-name }
+
+## These strings are for the Solo card in about:preferences moreFromMozilla page
+
+more-from-moz-solo-title = { -solo-ai-brand-name } AI
+more-from-moz-solo-description = Crea subito il tuo sito web e connetti gratuitamente il tuo dominio personalizzato.
+more-from-moz-solo-button = Prova { -solo-ai-brand-name }
+

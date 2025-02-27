@@ -3,9 +3,11 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 menu-view-genai-chat =
-    .label = AI Chatbot
+    .label = Chatbot ΤΝ
 menu-view-review-checker =
     .label = Έλεγχος κριτικών
+menu-view-contextual-password-manager =
+    .label = Κωδικοί πρόσβασης
 sidebar-options-menu-button =
     .title = Άνοιγμα μενού
 
@@ -50,6 +52,18 @@ sidebar-position-right =
     .label = Εμφάνιση στα δεξιά
 sidebar-vertical-tabs =
     .label = Κάθετες καρτέλες
+sidebar-settings =
+    .label = Ρυθμίσεις πλαϊνής γραμμής
+sidebar-hide-tabs-and-sidebar =
+    .label = Απόκρυψη καρτελών και πλαϊνής γραμμής
+sidebar-show-on-the-right =
+    .label = Μετακίνηση πλαϊνής γραμμής στα δεξιά
+sidebar-show-on-the-left =
+    .label = Μετακίνηση πλαϊνής γραμμής στα αριστερά
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = Ανάπτυξη πλαϊνής γραμμής με το πέρασμα του κέρσορα
 sidebar-horizontal-tabs =
     .label = Οριζόντιες καρτέλες
 sidebar-customize-tabs-header =
@@ -92,7 +106,7 @@ sidebar-history-context-menu-delete-page =
 ## Labels for sidebar menu items.
 
 sidebar-menu-genai-chat-label =
-    .label = AI chatbot
+    .label = Chatbot ΤΝ
 sidebar-menu-history-label =
     .label = Ιστορικό
 sidebar-menu-synced-tabs-label =
@@ -103,6 +117,8 @@ sidebar-menu-customize-label =
     .label = Προσαρμογή πλαϊνής γραμμής
 sidebar-menu-review-checker-label =
     .label = Έλεγχος κριτικών
+sidebar-menu-contextual-password-manager-label =
+    .label = Κωδικοί πρόσβασης
 
 ## Tooltips for sidebar menu items.
 
@@ -122,8 +138,18 @@ sidebar-menu-open-bookmarks-tooltip = Άνοιγμα σελιδοδεικτών 
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-close-bookmarks-tooltip = Κλείσιμο σελιδοδεικτών ({ $shortcut })
-sidebar-menu-open-ai-chatbot-tooltip = Άνοιγμα AI chatbot
-sidebar-menu-close-ai-chatbot-tooltip = Κλείσιμο AI chatbot
+sidebar-menu-open-ai-chatbot-tooltip = Άνοιγμα chatbot ΤΝ
+sidebar-menu-close-ai-chatbot-tooltip = Κλείσιμο chatbot ΤΝ
+
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-tooltip-generic = Άνοιγμα chatbot ΤΝ ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = Άνοιγμα { $provider } ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = Κλείσιμο chatbot ΤΝ ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = Κλείσιμο { $provider } ({ $shortcut })
 
 ## Headings for sidebar menu panels.
 
@@ -135,6 +161,8 @@ sidebar-menu-syncedtabs-header =
     .heading = Καρτέλες από άλλες συσκευές
 sidebar-menu-bookmarks-header =
     .heading = Σελιδοδείκτες
+sidebar-menu-cpm-header =
+    .heading = Κωδικοί πρόσβασης
 sidebar-panel-header-close-button =
     .tooltiptext = Κλείσιμο
 
@@ -158,18 +186,6 @@ show-sidebars =
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = Ανάπτυξη πλαϊνής γραμμής
-    .label = Πλαϊνές γραμμές
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = Σύμπτυξη πλαϊνής γραμμής
-    .label = Πλαϊνές γραμμές
-sidebar-widget-show-sidebar =
-    .tooltiptext = Εμφάνιση πλαϊνής γραμμής
-    .label = Πλαϊνές γραμμές
-sidebar-widget-hide-sidebar =
-    .tooltiptext = Απόκρυψη πλαϊνής γραμμής
-    .label = Πλαϊνές γραμμές
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

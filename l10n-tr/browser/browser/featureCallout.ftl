@@ -64,6 +64,7 @@ split-dismiss-button-manage-settings-option-label = Ayarları yönet
 
 sidebar-button-callout-title = Sekme başlıklarını kenar çubuğunda göster
 sidebar-button-callout-subtitle = Sekme başlıklarını görmek için kenar çubuğu düğmesini kullanarak kenar çubuğunu genişletin.
+sidebar-button-callout-vertical-tabs = Sekmelerinizi göstermek için araç çubuğundaki kenar çubuğu düğmesine tıklayın.
 
 ## Sidebar Callout Survey Strings
 
@@ -94,3 +95,19 @@ sidebar-genai-survey-satisfaction-question = Kenar çubuğundan bir yapay zekâ 
 sidebar-genai-survey-productive-question =
     Aşağıdaki ifadeye katılıyor musunuz?:<br/>
     “Kenar çubuğundaki yapay zekâ sohbet botu daha verimli olmamı sağlıyor”
+unified-search-callout-title = Arama motorları arasında geçiş yapın
+unified-search-callout-subtitle = Aradığınız şeye en uygun arama motorunu seçin.
+unified-search-callout-primary-label = İleri
+unified-search-callout-secondary-label = Kapat
+unified-search-engines-callout-title = Kısayolla arama yapın
+unified-search-engines-callout-subtitle = Geçmişinizde, yer imlerinizde, sekmelerinizde veya başka bir arama motoruyla arama yapmak için “@” yazdıktan sonra anahtar kelimenizi yazın.
+unified-search-engines-callout-primary-label = Anladım
+actions-callout-title = Sık kullanılan görevlere ve temel ayarlara erişin
+# The user can type "print" and "clear" and a button will appear in the
+# search bar (e.g. Print page) the user can click to initiate the action.
+# These example text inputs correlate to the the following strings
+# (either matching the whole string, or the first word of the string).
+# "print" - quickactions-cmd-print
+# "clear" - quickactions-cmd-clearhistory
+# When localizing, ensure the translations match to ensure the action button appears as expected.
+actions-callout-subtitle = Sayfa yazdırmak için “yazdır” yazmayı veya geçmişinizi temizlemek için “geçmiş” yazmayı deneyin.

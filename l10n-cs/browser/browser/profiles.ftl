@@ -2,7 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } - Výběr profilu uživatele
 profile-window-heading =
     { -brand-short-name.case-status ->
         [with-cases] Vyberte profil { -brand-short-name(case: "gen") }
@@ -15,13 +14,6 @@ profile-window-checkbox-label-2 =
         { -brand-short-name.case-status ->
             [with-cases] Zvolit profil při spuštění { -brand-short-name(case: "gen") }
            *[no-cases] Zvolit profil při spuštění aplikace { -brand-short-name }
-        }
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label =
-        { -brand-short-name.case-status ->
-            [with-cases] Zobrazit vždy při spuštění { -brand-short-name(case: "gen") }
-           *[no-cases] Zobrazit vždy při spuštění aplikace { -brand-short-name }
         }
 profile-window-create-profile = Vytvořit profil
 profile-card-edit-button =
@@ -43,8 +35,12 @@ original-profile-name = Výchozí profil
 edit-profile-page-title = Upravit profil
 edit-profile-page-header = Upravit profil
 edit-profile-page-profile-name-label = Název profilu
+edit-profile-page-theme-header-2 =
+    .label = Motiv vzhledu
 edit-profile-page-theme-header = Motiv vzhledu
 edit-profile-page-explore-themes = Prozkoumejte další motivy
+edit-profile-page-avatar-header-2 =
+    .label = Avatar
 edit-profile-page-avatar-header = Avatar
 edit-profile-page-delete-button =
     .label = Smazat
@@ -64,6 +60,12 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = Dokončit úpravy
 profile-window-title-2 = { -brand-short-name } - Výběr profilu
+profile-window-logo =
+    .alt =
+        { -brand-short-name.case-status ->
+            [with-cases] Logo { -brand-short-name(case: "gen") }
+           *[no-cases] Logo aplikace { -brand-short-name }
+        }
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -112,3 +114,27 @@ profiles-light-theme = Světlý
 profiles-dark-theme = Tmavý
 # The default system theme
 profiles-system-theme = Systémový
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = Kniha
+briefcase-avatar-alt =
+    .alt = Kufřík
+flower-avatar-alt =
+    .alt = Květina
+heart-avatar-alt =
+    .alt = Srdce
+shopping-avatar-alt =
+    .alt = Nákupní košík
+star-avatar-alt =
+    .alt = Hvězdička
+
+## Labels for default avatar icons
+
+book-avatar = Kniha
+briefcase-avatar = Kufřík
+flower-avatar = Květina
+heart-avatar = Srdce
+shopping-avatar = Nákupní košík
+star-avatar = Hvězdička

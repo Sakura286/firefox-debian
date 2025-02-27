@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } - 選取使用者設定檔
 profile-window-heading = 選擇一份 { -brand-short-name } 設定檔
 profile-window-body = 讓您工作與個人使用的上網紀錄（包含網站密碼、書籤等）完全拆開；也可以幫使用這台裝置的每個人建立自己的設定檔。
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = 於 { -brand-short-name } 啟動時選擇設定檔
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = { -brand-short-name } 啟動時顯示本視窗
 profile-window-create-profile = 建立設定檔
 profile-card-edit-button =
     .title = 編輯設定檔
@@ -31,8 +27,12 @@ original-profile-name = 原始設定檔
 edit-profile-page-title = 編輯設定檔
 edit-profile-page-header = 編輯您的設定檔
 edit-profile-page-profile-name-label = 設定檔名稱
+edit-profile-page-theme-header-2 =
+    .label = 佈景主題
 edit-profile-page-theme-header = 佈景主題
 edit-profile-page-explore-themes = 探索更多佈景主題
+edit-profile-page-avatar-header-2 =
+    .label = 圖示
 edit-profile-page-avatar-header = 圖示
 edit-profile-page-delete-button =
     .label = 刪除
@@ -48,6 +48,8 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = 編輯完成
 profile-window-title-2 = { -brand-short-name } - 選擇設定檔
+profile-window-logo =
+    .alt = { -brand-short-name } 圖示
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -96,3 +98,27 @@ profiles-light-theme = 亮色
 profiles-dark-theme = 暗色
 # The default system theme
 profiles-system-theme = 系統
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = 書本
+briefcase-avatar-alt =
+    .alt = 公事包
+flower-avatar-alt =
+    .alt = 花朵
+heart-avatar-alt =
+    .alt = 愛心
+shopping-avatar-alt =
+    .alt = 購物車
+star-avatar-alt =
+    .alt = 星星
+
+## Labels for default avatar icons
+
+book-avatar = 書本
+briefcase-avatar = 公事包
+flower-avatar = 花朵
+heart-avatar = 愛心
+shopping-avatar = 購物車
+star-avatar = 星星

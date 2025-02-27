@@ -445,6 +445,10 @@ onboarding-checklist-sign-up = 계정 가입 또는 로그인
 
 tab-groups-onboarding-feature-callout-title = 덜 복잡하고 더 집중할 수 있도록 탭 그룹을 사용해 보세요
 tab-groups-onboarding-feature-callout-subtitle = 하나의 탭을 다른 탭 위에 드래그하여 첫 번째 그룹을 만들어 정리하세요.
+tab-groups-onboarding-create-group-title = 탭 표시줄이나 주소 표시줄에서 검색하여 열려 있는 그룹을 찾으세요.
+tab-groups-onboarding-saved-groups-title = 탭 그룹을 닫으면, 여기에서 언제든지 다시 열 수 있습니다.
+tab-groups-onboarding-saved-groups-no-alltabs-button-title = 주소 표시줄에서 검색하여 언제든지 열려 있거나 닫은 탭 그룹을 찾으세요.
+tab-groups-onboarding-dismiss = 확인
 
 ## Multi Profiles feature onboarding messages
 
@@ -454,3 +458,14 @@ multi-profile-spotlight-cta = 프로필 만들기
 multi-profile-callout-title = 업무와 여가를 위한 다양한 프로필 만들기
 multi-profile-callout-subtitle = 프로필을 사용하면 검색 기록이나 비밀번호와 같은 탐색 정보를 완전히 분리할 수 있습니다.
 multi-profile-callout-cta = 프로필 만들기
+
+## Desktop to Mobile Adoption feature callout strings
+
+# If translating the headline is challenging, consider using a simplified alternative as a reference: 'Sync your browsing with Firefox for mobile.'
+desktop-to-mobile-headline = 모바일용 Firefox와 탐색을 동기화하세요.
+# The phrase, 'on the go', is used to describe when people are very busy and are traveling from place to place.
+desktop-to-mobile-subtitle = QR 코드를 스캔하여 모바일용 { -brand-product-name }를 다운로드하세요. 설치가 완료되면, "모바일에 동기화"를 선택해서 이동 중에도 비밀번호, 북마크 등에 접근할 수 있습니다.
+dismiss-button-label = 닫기
+sync-to-mobile-button-label = 모바일에 동기화
+desktop-to-mobile-qr-code-alt =
+    .aria-label = 모바일용 { -brand-product-name } 다운로드를 위한 QR 코드

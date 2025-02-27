@@ -392,6 +392,8 @@ onboarding-new-tabs-title = Sekmelerinizi nerede görmek istersiniz?
 onboarding-new-tabs-subtitle = İstediğiniz zaman kenar çubuğu ayarlarından değiştirebilirsiniz.
 # Setup screen for vertical tabs - too many tabs variation
 onboarding-many-tabs-title = Senin sekmelerin, senin kararın
+# Setup screen for vertical tabs - subtitle for too many tabs variation
+onboarding-many-tabs-subtitle = Çok fazla açık sekmeniz mi var? Daha akıcı bir görünüm için sekmeleri kenara almayı deneyin. İsterseniz sekmelerinizi üstte tutmaya devam edebilir, tercihinizi istediğiniz zaman değiştirebilirsiniz.
 # Setup screen for vertical tabs - focused variation
 onboarding-focused-tabs-title = Sekme düzeninizi seçin
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
@@ -442,11 +444,25 @@ onboarding-checklist-sign-up = Hesap aç veya hesaba giriş yap
 
 tab-groups-onboarding-feature-callout-title = Dağınıklığı azaltarak daha iyi odaklanmak için sekme gruplarını deneyin
 tab-groups-onboarding-feature-callout-subtitle = İlk grubunuzu oluşturmak için sekmeleri üst üste sürükleyin.
+tab-groups-onboarding-create-group-title = Açık grupları sekme çubuğunda veya adres çubuğundan arayarak bulabilirsiniz.
+tab-groups-onboarding-saved-groups-title = Bir sekme grubunu kapatırsanız istediğiniz zaman buradan yeniden açabilirsiniz.
+tab-groups-onboarding-saved-groups-no-alltabs-button-title = İstediğiniz zaman adres çubuğunda arama yaparak açık ve kapalı sekme gruplarınızı bulabilirsiniz.
+tab-groups-onboarding-dismiss = Tamam
 
 ## Multi Profiles feature onboarding messages
 
 multi-profile-spotlight-title = { -brand-product-name } profilleriyle tanışın
+multi-profile-spotlight-body = İş ve eğlence amaçlı gezinti arasında kolayca geçiş yapın. Profiller, düzeninizi koruyabilmeniz için gezinti bilgilerinizi (arama geçmişi ve parolalar da dahil) tamamen ayrı tutar.
 multi-profile-spotlight-cta = Profil oluşturun
 multi-profile-callout-title = İş ve eğlence için farklı profiller oluşturun
 multi-profile-callout-subtitle = Profiller, arama geçmişi ve parolalar gibi gezinti bilgilerinizi tamamen ayrı tutmanızı sağlar.
 multi-profile-callout-cta = Profil oluştur
+
+## Desktop to Mobile Adoption feature callout strings
+
+# If translating the headline is challenging, consider using a simplified alternative as a reference: 'Sync your browsing with Firefox for mobile.'
+desktop-to-mobile-headline = İndirin, eşitleyin ve gezinmeye başlayın!
+# The phrase, 'on the go', is used to describe when people are very busy and are traveling from place to place.
+desktop-to-mobile-subtitle = { -brand-product-name } uygulamasını mobil cihazınıza indirmek için QR kodunu okutun. İndirdikten sonra parolalarınıza, yer imlerinize ve diğer bilgilerinize erişmek için “Mobil cihazla eşitle” seçeneğini seçin.
+dismiss-button-label = Kapat
+sync-to-mobile-button-label = Mobil cihazla eşitleyin

@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } – Výber používateľského profilu
 profile-window-heading = Vyberte profil { -brand-short-name(case: "gen") }
 profile-window-body = Udržujte svoje pracovné a osobné prehliadanie, vrátane vecí, ako sú heslá a záložky, úplne oddelené. Alebo vytvorte profily pre každého, kto používa toto zariadenie.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Pri spustení { -brand-short-name(case: "gen") } vždy ponúkať voľbu profilu
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = Zobrazovať vždy pri spustení { -brand-short-name(case: "gen") }
 profile-window-create-profile = Vytvoriť profil
 profile-card-edit-button =
     .title = Upraviť profil
@@ -31,8 +27,12 @@ original-profile-name = Pôvodný profil
 edit-profile-page-title = Úprava profilu
 edit-profile-page-header = Upravte svoj profil
 edit-profile-page-profile-name-label = Názov profilu
+edit-profile-page-theme-header-2 =
+    .label = Téma vzhľadu
 edit-profile-page-theme-header = Téma vzhľadu
 edit-profile-page-explore-themes = Preskúmajte ďalšie témy
+edit-profile-page-avatar-header-2 =
+    .label = Avatar
 edit-profile-page-avatar-header = Avatar
 edit-profile-page-delete-button =
     .label = Odstrániť
@@ -48,6 +48,8 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = Dokončiť úpravy
 profile-window-title-2 = { -brand-short-name } – Výber profilu
+profile-window-logo =
+    .alt = Logo { -brand-short-name(case: "gen") }
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -96,3 +98,27 @@ profiles-light-theme = Svetlá
 profiles-dark-theme = Tmavá
 # The default system theme
 profiles-system-theme = Systémová
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = Kniha
+briefcase-avatar-alt =
+    .alt = Aktovka
+flower-avatar-alt =
+    .alt = Kvetina
+heart-avatar-alt =
+    .alt = Srdce
+shopping-avatar-alt =
+    .alt = Nákupný košík
+star-avatar-alt =
+    .alt = Hviezdička
+
+## Labels for default avatar icons
+
+book-avatar = Kniha
+briefcase-avatar = Aktovka
+flower-avatar = Kvetina
+heart-avatar = Srdce
+shopping-avatar = Nákupný košík
+star-avatar = Hviezdička

@@ -315,6 +315,8 @@ newtab-custom-settings = Eñangareko hetave ñembohekóre
 
 newtab-wallpaper-title = Mba’erechaha rugua
 newtab-wallpaper-reset = Emoñerũjey ypyguáramo
+newtab-wallpaper-upload-image = Ehupi peteĩ ta’ãnga
+newtab-wallpaper-custom-color = Eiporavo peteĩ sa’y
 newtab-wallpaper-light-red-panda = Panda pytã
 newtab-wallpaper-light-mountain = Yvyty morotĩ
 newtab-wallpaper-light-sky = Ára taijarai pytãũ ha pytãngy
@@ -358,8 +360,9 @@ newtab-wallpaper-abstract-purple = Pytãũva rehegua
 newtab-wallpaper-abstract-orange = Ñarã rehegua
 newtab-wallpaper-gradient-orange = Oguejýva narãgui pytãngýpe
 newtab-wallpaper-abstract-blue-purple = Hovy ha pytãũva rehegua
+newtab-wallpaper-abstract-white-curves = Morotĩ mba’ekarẽ hi’ãva ndive
 
-## Photographs
+## Celestial
 
 newtab-wallpaper-category-title-photographs = Ta’ãnga
 newtab-wallpaper-beach-at-sunrise = Jejahuha ko’ẽmbotávo
@@ -368,6 +371,9 @@ newtab-wallpaper-storm-sky = Ára vai
 newtab-wallpaper-sky-with-pink-clouds = Ára arai pytãngy ndive
 newtab-wallpaper-red-panda-yawns-in-a-tree = Pánda pytã hopehýi yvyráre
 newtab-wallpaper-white-mountains = Yvytysyry morotĩ
+newtab-wallpaper-starry-canyon = Pyhare mbyjaita hovývareve
+newtab-wallpaper-sand-dunes = Yvyku’i morotĩ atýra
+newtab-wallpaper-forest-trees = Yvyramáta ojaho’íva arai
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
@@ -382,6 +388,16 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .title = { -newtab-wallpaper-feature-highlight-header }
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
+
+## Celestial
+
+# “Celestial” referring to astronomy; positioned in or relating to the sky,
+# or outer space as observed in astronomy.
+# Not to be confused with religious definition of the word.
+newtab-wallpaper-category-title-celestial = Araregua
+newtab-wallpaper-celestial-lunar-eclipse = Jasy ñemo’ã
+newtab-wallpaper-celestial-starry-sky = Ára imbyjapáva
+newtab-wallpaper-celestial-eclipse-time-lapse = Aravo jasy ñemo’ã aja
 
 ## New Tab Weather
 
@@ -467,9 +483,29 @@ newtab-section-unfollow-button = Ndahapykuehovéima
 ## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
 ## e.g. Blocked the politics section of stories.
 
+newtab-section-block-button = Joko
+newtab-section-blocked-button = Jokopyre
+newtab-section-unblock-button = Mbojera
 
 ## Confirmation modal for blocking a section
 
+newtab-section-confirm-block-section-p1 = ¿Ejokose añetehápepa ko tenda’i?
+newtab-section-block-section-button = Ejoko ko tenda’i
+newtab-section-cancel-button = Ani ko’ág̃a
+# Variables:
+#   $topic (string) - Name of topic that user is blocking
+newtab-section-block-topic-button = Ejoko { $topic }
 
 ## Panel in the Customize menu section to manage followed and blocked topics
 
+newtab-section-mangage-topics-title = Téma
+newtab-section-manage-topics-button-v2 =
+    .label = Eñangareko témare
+newtab-section-mangage-topics-followed-topics = Tapykueho
+newtab-section-mangage-topics-button =
+    .label = Téma jehapykueho ha jokopyre
+newtab-section-mangage-topics-followed-topics-subtitle = Téma jehapykuehopyre
+newtab-section-mangage-topics-followed-topics-empty-state = Ndohapykuehói gueteri téma.
+newtab-section-mangage-topics-blocked-topics = Bloqueado
+newtab-section-mangage-topics-blocked-topics-subtitle = Téma jokopyre
+newtab-section-mangage-topics-blocked-topics-empty-state = Ndojokói gueteri mba’evéichagua téma.

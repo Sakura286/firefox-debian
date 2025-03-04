@@ -104,6 +104,27 @@ sidebar-menu-customize-label =
 sidebar-menu-review-checker-label =
     .label = Beoardielingskontrôle
 
+## Tooltips for sidebar menu items.
+
+# The tooltip to show over the history icon, when history is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-history-tooltip = Skiednis iepenje ({ $shortcut })
+# The tooltip to show over the history icon, when history is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-history-tooltip = Skiednis slute ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-bookmarks-tooltip = Blêdwizers iepenje ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-bookmarks-tooltip = Blêdwizers slute ({ $shortcut })
+sidebar-menu-open-ai-chatbot-tooltip = AI-chatbot iepenje
+sidebar-menu-close-ai-chatbot-tooltip = AI-chatbot slute
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -112,6 +133,8 @@ sidebar-menu-history-header =
     .heading = Skiednis
 sidebar-menu-syncedtabs-header =
     .heading = Ljepblêden fan oare apparaten
+sidebar-menu-bookmarks-header =
+    .heading = Blêdwizers
 sidebar-panel-header-close-button =
     .tooltiptext = Slute
 
@@ -129,6 +152,9 @@ sidebar-syncedtabs-title = Ljepblêden fan oare apparaten
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = Ljepblêd op { $deviceName } slute
+show-sidebars =
+    .tooltiptext = Sidebalken toane
+    .label = Sidebalken
 
 ## Tooltips for the sidebar toolbar widget.
 
@@ -143,4 +169,24 @@ sidebar-widget-show-sidebar =
     .label = Sidebalken
 sidebar-widget-hide-sidebar =
     .tooltiptext = Sidebalke ferstopje
+    .label = Sidebalken
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-expand-sidebar2 =
+    .tooltiptext = Sidebalke útklappe ({ $shortcut })
+    .label = Sidebalken
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-collapse-sidebar2 =
+    .tooltiptext = Sidebalke ynklappe ({ $shortcut })
+    .label = Sidebalken
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-show-sidebar2 =
+    .tooltiptext = Sidebalke toane ({ $shortcut })
+    .label = Sidebalken
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-hide-sidebar2 =
+    .tooltiptext = Sidebalke ferstopje ({ $shortcut })
     .label = Sidebalken

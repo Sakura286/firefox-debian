@@ -71,6 +71,9 @@ tabbrowser-unblock-tab-audio-tooltip =
            *[other] { $tabCount } ta varaqdagi tovushni qoʻyish
         }
 
+## Tooltips for tab audio control
+
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -82,6 +85,10 @@ tabbrowser-confirm-close-tabs-checkbox = Bir nechta varaqlarni yopishdan oldin t
 
 ## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
 ## Windows does not show a prompt on quit when using the keyboard shortcut by default.
+
+
+## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
+## and browser.warnOnQuitShortcut is true.
 
 
 ## Confirmation dialog when opening multiple tabs simultaneously
@@ -123,4 +130,14 @@ tabbrowser-ctrl-tab-list-all-tabs =
     .label = Barcha { $tabCount } ta varaq roʻyxati
 
 ## Tab manager menu buttons
+
+
+## Tab Groups
+
+
+## Variables:
+##  $tabCount (Number): the number of tabs that are affected by the action.
+
+
+## Open/saved tab group context menu
 

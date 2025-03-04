@@ -59,7 +59,7 @@ sidebar-customize-button-header =
 sidebar-customize-position-header =
     .label = Pozicija bóčnicy
 sidebar-visibility-setting-always-show =
-    .label = Bóčnicu pokazać a schować
+    .label = Bóčnicu wočinić a złožić
 sidebar-visibility-setting-hide-sidebar =
     .label = Bóčnicu pokazać a schować
 
@@ -104,6 +104,27 @@ sidebar-menu-customize-label =
 sidebar-menu-review-checker-label =
     .label = Kontrola pohódnoćenjow
 
+## Tooltips for sidebar menu items.
+
+# The tooltip to show over the history icon, when history is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-history-tooltip = Historiju wočinić ({ $shortcut })
+# The tooltip to show over the history icon, when history is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-history-tooltip = Historiju začinić ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-bookmarks-tooltip = Zapołožki wočinić ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-bookmarks-tooltip = Zapołožki začinić ({ $shortcut })
+sidebar-menu-open-ai-chatbot-tooltip = KI chatbot wočinić
+sidebar-menu-close-ai-chatbot-tooltip = KI chatbot začinić
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -112,6 +133,8 @@ sidebar-menu-history-header =
     .heading = Historija
 sidebar-menu-syncedtabs-header =
     .heading = Rajtarki z druhich gratow
+sidebar-menu-bookmarks-header =
+    .heading = Zapołožki
 sidebar-panel-header-close-button =
     .tooltiptext = Začinić
 
@@ -129,6 +152,9 @@ sidebar-syncedtabs-title = Rajtarki z druhich gratow
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = Rajtark na { $deviceName } začinić
+show-sidebars =
+    .tooltiptext = Bóčnicy pokazać
+    .label = Bóčnicy
 
 ## Tooltips for the sidebar toolbar widget.
 
@@ -143,4 +169,24 @@ sidebar-widget-show-sidebar =
     .label = Bóčnicy
 sidebar-widget-hide-sidebar =
     .tooltiptext = Bóčnicu schować
+    .label = Bóčnicy
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-expand-sidebar2 =
+    .tooltiptext = Bóčnicu pokazać ({ $shortcut })
+    .label = Bóčnicy
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-collapse-sidebar2 =
+    .tooltiptext = Bóčnicu schować ({ $shortcut })
+    .label = Bóčnicy
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-show-sidebar2 =
+    .tooltiptext = Bóčnicu pokazać ({ $shortcut })
+    .label = Bóčnicy
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-hide-sidebar2 =
+    .tooltiptext = Bóčnicu schować ({ $shortcut })
     .label = Bóčnicy

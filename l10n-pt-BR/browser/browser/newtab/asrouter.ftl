@@ -253,7 +253,7 @@ device-migration-fxa-spotlight-sync-primary-button = Começar
 ## Set as Default PDF Reader Infobar
 
 # The question portion of the following message should have the <strong> and </strong> tags surrounding it.
-pdf-default-notification-message = <strong>Tornar o { -brand-short-name } seu leitor padrão de PDF?</strong> Use o { -brand-short-name } para ler e editar arquivos PDF salvos em seu computador.
+pdf-default-notification-message = <strong>Tornar o { -brand-short-name } seu leitor padrão de PDF?</strong> Use o { -brand-short-name } para ler e editar arquivos PDF salvos neste computador.
 pdf-default-notification-set-default-button =
     .label = Definir como padrão
 pdf-default-notification-decline-button =
@@ -298,6 +298,13 @@ root-certificate-succession-infobar-secondary-button =
     .label = Mais tarde
     .accesskey = t
 
+## Root Certificate Succession Windows Background Notification
+
+root-certificate-windows-background-notification-title = Você perdeu uma atualização importante do { -brand-short-name }
+root-certificate-windows-background-notification-subtitle = Partes do navegador irão parar de funcionar em breve se você não atualizar. Agora é um ótimo momento para obter nossas proteções e recursos mais recentes.
+root-certificate-windows-background-notification-learn-more-button = Saiba mais
+root-certificate-windows-background-notification-update-button = Atualizar o { -brand-short-name }
+
 ## FxA Menu Message variants
 
 fxa-menu-message-close-button =
@@ -305,6 +312,7 @@ fxa-menu-message-close-button =
     .aria-label = Fechar
 fxa-menu-message-sign-up-button = Criar uma conta
 fxa-menu-message-sync-devices-primary-text = Sincronize todos os seus dispositivos
+fxa-menu-message-sync-devices-secondary-text = Acesse imediatamente suas informações, como favoritos e senhas, onde quer que use o { -brand-short-name }.
 fxa-menu-message-sync-devices-collapsed-text = Sincronize todos os seus dispositivos
 fxa-menu-message-backup-data-primary-text = Faça backup dos dados do seu navegador
 fxa-menu-message-backup-data-secondary-text = Proteja automaticamente favoritos, senhas e outras informações em todos os seus dispositivos.
@@ -315,3 +323,23 @@ fxa-menu-message-backup-sync-collapsed-text = Sincronizar e fazer backup de dado
 fxa-menu-message-mobile-primary-text = Envie abas para seu celular
 fxa-menu-message-mobile-secondary-text = Continue de onde parou num instante ao ter suas abas sincronizadas com um dispositivo móvel.
 fxa-menu-message-mobile-collapsed-text = Sincronizar com celular
+
+## Multi-CTA Fox Doodle Spotlight
+
+multi-cta-fox-doodle-title = Bom ter você de volta
+multi-cta-fox-doodle-set-default-checkbox = Definir o { -brand-short-name } como padrão
+multi-cta-fox-doodle-pin-startmenu-checkbox = Fixar o { -brand-short-name } no menu Iniciar
+multi-cta-fox-doodle-pin-checkbox =
+    { PLATFORM() ->
+        [macos] Manter { -brand-short-name } no Dock
+       *[other] Fixar o { -brand-short-name } na barra de tarefas
+    }
+multi-cta-fox-doodle-start-browsing-primary-button-label = Iniciar navegação
+multi-cta-fox-doodle-main-browser-primary-button-label = Tornar o { -brand-short-name } meu navegador principal
+multi-cta-fox-doodle-quick-reminder-subtitle = Este é um lembrete rápido de que você pode ter seu navegador preferido, com foco em privacidade, a apenas um clique.
+multi-cta-fox-doodle-privacy-focused-subtitle =
+    { PLATFORM() ->
+        [macos] Tenha seu navegador preferido, com foco em privacidade, a apenas um clique. Defina o { -brand-short-name } como navegador padrão para abrir links e o mantenha no Dock.
+       *[other] Tenha seu navegador preferido, com foco em privacidade, a apenas um clique. Defina o { -brand-short-name } como navegador padrão para abrir links e fixe na barra de tarefas.
+    }
+multi-cta-fox-doodle-msix-privacy-focused-subtitle = Tenha seu navegador preferido, com foco em privacidade, a apenas um clique. Defina o { -brand-short-name } como navegador padrão para abrir links e fixe na barra de tarefas e no menu Iniciar.

@@ -3,9 +3,11 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 menu-view-genai-chat =
-    .label = AI klepetalnik
+    .label = UI-klepetalnik
 menu-view-review-checker =
     .label = Pregledovalnik mnenj
+sidebar-options-menu-button =
+    .title = Odpri meni
 
 ## Labels for sidebar history panel
 
@@ -60,12 +62,6 @@ sidebar-visibility-setting-always-show =
     .label = Razširi ali skrči stransko vrstico
 sidebar-visibility-setting-hide-sidebar =
     .label = Prikaži ali skrij stransko vrstico
-sidebar-customize-settings-header =
-    .label = Nastavitve stranske vrstice
-sidebar-visibility-always-show =
-    .label = Vedno prikaži
-sidebar-visibility-hide-sidebar =
-    .label = Skrij stransko vrstico
 
 ## Labels for sidebar context menu items
 
@@ -96,7 +92,7 @@ sidebar-history-context-menu-delete-page =
 ## Labels for sidebar menu items.
 
 sidebar-menu-genai-chat-label =
-    .label = AI klepetalnik
+    .label = UI-klepetalnik
 sidebar-menu-history-label =
     .label = Zgodovina
 sidebar-menu-synced-tabs-label =
@@ -108,6 +104,27 @@ sidebar-menu-customize-label =
 sidebar-menu-review-checker-label =
     .label = Pregledovalnik mnenj
 
+## Tooltips for sidebar menu items.
+
+# The tooltip to show over the history icon, when history is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-history-tooltip = Odpri zgodovino ({ $shortcut })
+# The tooltip to show over the history icon, when history is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-history-tooltip = Zapri zgodovino ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-bookmarks-tooltip = Odpri zaznamke ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-bookmarks-tooltip = Zapri zaznamke ({ $shortcut })
+sidebar-menu-open-ai-chatbot-tooltip = Odpri UI-klepetalnik
+sidebar-menu-close-ai-chatbot-tooltip = Zapri UI-klepetalnik
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -116,6 +133,8 @@ sidebar-menu-history-header =
     .heading = Zgodovina
 sidebar-menu-syncedtabs-header =
     .heading = Zavihki z drugih naprav
+sidebar-menu-bookmarks-header =
+    .heading = Zaznamki
 sidebar-panel-header-close-button =
     .tooltiptext = Zapri
 
@@ -133,17 +152,12 @@ sidebar-syncedtabs-title = Zavihki z drugih naprav
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = Zapri zavihek na napravi { $deviceName }
+show-sidebars =
+    .tooltiptext = Prikaži stranske vrstice
+    .label = Stranske vrstice
 
-## Tooltips for the sidebar toolbar button.
+## Tooltips for the sidebar toolbar widget.
 
-sidebar-toolbar-expand-sidebar =
-    .tooltiptext = Razširi stransko vrstico
-sidebar-toolbar-collapse-sidebar =
-    .tooltiptext = Skrči stransko vrstico
-sidebar-toolbar-show-sidebar =
-    .tooltiptext = Prikaži stransko vrstico
-sidebar-toolbar-hide-sidebar =
-    .tooltiptext = Skrij stransko vrstico
 sidebar-widget-expand-sidebar =
     .tooltiptext = Razširi stransko vrstico
     .label = Stranske vrstice
@@ -155,4 +169,24 @@ sidebar-widget-show-sidebar =
     .label = Stranske vrstice
 sidebar-widget-hide-sidebar =
     .tooltiptext = Skrij stransko vrstico
+    .label = Stranske vrstice
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-expand-sidebar2 =
+    .tooltiptext = Razširi stransko vrstico ({ $shortcut })
+    .label = Stranske vrstice
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-collapse-sidebar2 =
+    .tooltiptext = Skrči stransko vrstico ({ $shortcut })
+    .label = Stranske vrstice
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-show-sidebar2 =
+    .tooltiptext = Prikaži stransko vrstico ({ $shortcut })
+    .label = Stranske vrstice
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-hide-sidebar2 =
+    .tooltiptext = Skrij stransko vrstico ({ $shortcut })
     .label = Stranske vrstice

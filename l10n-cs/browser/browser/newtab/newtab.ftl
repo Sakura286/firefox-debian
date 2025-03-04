@@ -8,6 +8,11 @@
 newtab-page-title = Nový panel
 newtab-settings-button =
     .title = Přizpůsobení stránky nového panelu
+newtab-personalize-settings-icon-label =
+    .title = Přizpůsobení nového panelu
+    .aria-label = Nastavení
+newtab-settings-dialog-label =
+    .aria-label = Nastavení
 newtab-personalize-icon-label =
     .title = Přizpůsobení nového panelu
     .aria-label = Přizpůsobení nového panelu
@@ -112,6 +117,12 @@ newtab-menu-delete-pocket = Smazat z { -pocket-brand-name(case: "gen") }
 newtab-menu-archive-pocket = Archivovat do { -pocket-brand-name(case: "gen") }
 newtab-menu-show-privacy-info = Naši sponzoři a vaše soukromí
 newtab-menu-about-fakespot = Co je { -fakespot-brand-name }
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = Blokovat
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Přestat sledovat téma
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -251,6 +262,9 @@ newtab-pocket-thumbs-up-tooltip =
 # Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
 newtab-pocket-thumbs-down-tooltip =
     .title = Ne pro mě
+# Used to show the user a message upon clicking the thumbs up or down buttons
+newtab-toast-thumbs-up-or-down2 =
+    .message = Děkujeme. Vaše zpětná vazba nám pomůže váš informační kanál vylepšit.
 newtab-toast-thumbs-up-or-down = Děkujeme. Vaše zpětná vazba nám pomůže váš informační kanál vylepšit.
 newtab-toast-dismiss-button =
     .title = Zavřít
@@ -321,6 +335,8 @@ newtab-wallpaper-dark-panda = Panda červená ukrytá v lese
 newtab-wallpaper-dark-sky = Městská krajina s noční oblohou
 newtab-wallpaper-dark-mountain = Horská scenérie
 newtab-wallpaper-dark-city = Fialová krajina města
+newtab-wallpaper-dark-fox-anniversary = Liška na chodníku u lesa
+newtab-wallpaper-light-fox-anniversary = Liška na louce se zamlženou horskou krajinou
 
 ## Solid Colors
 
@@ -385,6 +401,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙Sponzorované
 newtab-weather-menu-change-location = Změnit místo
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = Hledat umístění
+    .aria-label = Hledat umístění
 newtab-weather-change-location-search-input = Hledat umístění
 newtab-weather-menu-weather-display = Zobrazení počasí
 # Display options are:
@@ -443,3 +462,36 @@ newtab-topic-selection-button-maybe-later = Možná později
 newtab-topic-selection-privacy-link = Zjistěte, jak chráníme a spravujeme data
 newtab-topic-selection-button-update-interests = Aktualizujte své zájmy
 newtab-topic-selection-button-pick-interests = Vyberte, co vás zajímá
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = Sledovat
+newtab-section-following-button = Sledované
+newtab-section-unfollow-button = Přestat sledovat
+
+## Button to block/unblock listed topics
+## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
+## e.g. Blocked the politics section of stories.
+
+newtab-section-block-button = Blokovat
+newtab-section-blocked-button = Blokováno
+newtab-section-unblock-button = Odblokovat
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = Jste si jisti, že chcete tuto sekci zablokovat?
+newtab-section-confirm-block-section-p2 = Blokovaná sekce se již nebude zobrazovat ve vašem kanálu.
+newtab-section-block-section-button = Blokovat tuto sekci
+newtab-section-cancel-button = Teď ne
+
+## Panel in the Customize menu section to manage followed and blocked topics
+
+newtab-section-mangage-topics-title = Témata
+newtab-section-mangage-topics-button =
+    .label = Sledovaná a blokovaná témata
+newtab-section-mangage-topics-followed-topics-subtitle = Sledovaná témata
+newtab-section-mangage-topics-followed-topics-empty-state = Zatím nesledujete žádné téma.
+newtab-section-mangage-topics-blocked-topics-subtitle = Blokovaná témata
+newtab-section-mangage-topics-blocked-topics-empty-state = Zatím jste nezablokovali žádná témata.

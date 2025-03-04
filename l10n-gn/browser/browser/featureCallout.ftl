@@ -64,3 +64,27 @@ split-dismiss-button-manage-settings-option-label = Eñangareko ñemoĩporãre
 
 sidebar-button-callout-title = Ehechauka tendayke reratee tenda yképe
 sidebar-button-callout-subtitle = Eiporu tenda yke votõ emyasãi hag̃ua mba’erupa ha ehecha umi tendayke reratee.
+
+## Sidebar Callout Survey Strings
+
+sidebar-callout-survey-title = Eipytyvõ { -brand-short-name } iporãve hag̃ua
+sidebar-callout-survey-satisfaction-question = Evy’ápa añetehápe tenda yke jeporúpe { -brand-short-name } ndive
+sidebar-callout-survey-privacy-notice-link = Marandu’i ñemiguáva
+sidebar-callout-survey-very-satisfied = Avy’aiterei
+sidebar-callout-survey-satisfied = Chembovy’a
+sidebar-callout-survey-neutral = Mbytegua
+sidebar-callout-survey-dissatisfied-2 = Nachembovy’ái
+sidebar-callout-survey-very-dissatisfied-2 = Nachembovy’aiete
+sidebar-callout-survey-dont-use-it = Ndaiporúi
+sidebar-callout-survey-strongly-agree = Amoneĩmbaite
+sidebar-callout-survey-agree = Amoneĩ
+sidebar-callout-survey-disagree = Namoneĩri
+sidebar-callout-survey-strongly-disagree = Namoneĩriete
+sidebar-callout-survey-features-question = Ko’ãva ha’e tuicha mba’evéva tenda yképe g̃uarã. ¿Mba’e pe omoporãvétava ne rembiapo { -brand-short-name }-pe?
+sidebar-callout-survey-split-view = Ahecha mokõi tenda peteĩcha, jehechaha mboja’opy ojoykére rupive
+sidebar-callout-survey-keep-website-open = Ereko ñanduti renda, taha’e ñanduti veve térã arapapaha, tenda yképe jurujápe eikundaha aja
+sidebar-callout-survey-saved-websites-2 = Jeike pya’erã techaukahápe
+sidebar-callout-survey-none-of-above = Mba’evete ymavegua
+sidebar-callout-survey-submit = Mondo
+sidebar-callout-survey-thank-you = ¡Aguyje ne remiandu rehe!
+sidebar-genai-survey-satisfaction-question = ¿Mba'éicha ehecharamo eguerekóvo peteĩ chatbot IA reheguáva tenda yképe?

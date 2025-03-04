@@ -104,6 +104,27 @@ sidebar-menu-customize-label =
 sidebar-menu-review-checker-label =
     .label = Gwirydd Adolygiadau
 
+## Tooltips for sidebar menu items.
+
+# The tooltip to show over the history icon, when history is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-history-tooltip = Agor hanes ( { $shortcut } )
+# The tooltip to show over the history icon, when history is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-history-tooltip = Cau hanes ( { $shortcut } )
+# The tooltip to show over the bookmarks icon, when bookmarks is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-bookmarks-tooltip = Agor nodau tudalen ( { $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-bookmarks-tooltip = Cau nodau tudalen ( { $shortcut } )
+sidebar-menu-open-ai-chatbot-tooltip = Agor sgwrsfot AI
+sidebar-menu-close-ai-chatbot-tooltip = Cau sgwrsfot AI
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -129,6 +150,9 @@ sidebar-syncedtabs-title = Tabiau o ddyfeisiau eraill
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = Cau tab ar { $deviceName }
+show-sidebars =
+    .tooltiptext = Dangos barau ochr
+    .label = Barrau Ochr
 
 ## Tooltips for the sidebar toolbar widget.
 
@@ -143,4 +167,24 @@ sidebar-widget-show-sidebar =
     .label = Barrau Ochr
 sidebar-widget-hide-sidebar =
     .tooltiptext = Cuddio'r bar ochr
+    .label = Barrau Ochr
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-expand-sidebar2 =
+    .tooltiptext = Ehangu'r bar ochr ({ $shortcut })
+    .label = Barrau Ochr
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-collapse-sidebar2 =
+    .tooltiptext = Cau'r bar ochr ({ $shortcut })
+    .label = Barrau Ochr
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-show-sidebar2 =
+    .tooltiptext = Dangos y bar ochr ({ $shortcut })
+    .label = Barrau Ochr
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-hide-sidebar2 =
+    .tooltiptext = Cuddio'r bar ochr ({ $shortcut })
     .label = Barrau Ochr

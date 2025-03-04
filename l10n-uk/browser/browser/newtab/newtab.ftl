@@ -8,6 +8,11 @@
 newtab-page-title = Нова вкладка
 newtab-settings-button =
     .title = Налаштуйте свою сторінку нової вкладки
+newtab-personalize-settings-icon-label =
+    .title = Персоналізувати нову вкладку
+    .aria-label = Налаштування
+newtab-settings-dialog-label =
+    .aria-label = Налаштування
 newtab-personalize-icon-label =
     .title = Персоналізувати нову вкладку
     .aria-label = Персоналізувати нову вкладку
@@ -112,6 +117,12 @@ newtab-menu-delete-pocket = Видалити з { -pocket-brand-name }
 newtab-menu-archive-pocket = Архівувати в { -pocket-brand-name }
 newtab-menu-show-privacy-info = Наші спонсори і ваша приватність
 newtab-menu-about-fakespot = Про { -fakespot-brand-name }
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = Блокувати
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Відписатися від теми
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -249,6 +260,9 @@ newtab-pocket-thumbs-up-tooltip =
 # Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
 newtab-pocket-thumbs-down-tooltip =
     .title = Не для мене
+# Used to show the user a message upon clicking the thumbs up or down buttons
+newtab-toast-thumbs-up-or-down2 =
+    .message = Дякуємо. Ваш відгук допоможе нам покращити вашу стрічку.
 newtab-toast-thumbs-up-or-down = Дякуємо. Ваш відгук допоможе нам покращити вашу стрічку.
 newtab-toast-dismiss-button =
     .title = Відхилити
@@ -381,6 +395,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ Спонсоровано
 newtab-weather-menu-change-location = Змінити розташування
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = Пошук розташування
+    .aria-label = Пошук розташування
 newtab-weather-change-location-search-input = Пошук розташування
 newtab-weather-menu-weather-display = Подання погоди
 # Display options are:
@@ -439,3 +456,36 @@ newtab-topic-selection-button-maybe-later = Можливо, пізніше
 newtab-topic-selection-privacy-link = Дізнайтеся, як ми захищаємо дані та керуємо ними
 newtab-topic-selection-button-update-interests = Оновіть свої інтереси
 newtab-topic-selection-button-pick-interests = Виберіть свої інтереси
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = Читати
+newtab-section-following-button = Ви читаєте
+newtab-section-unfollow-button = Відписатися
+
+## Button to block/unblock listed topics
+## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
+## e.g. Blocked the politics section of stories.
+
+newtab-section-block-button = Блокувати
+newtab-section-blocked-button = Заблоковано
+newtab-section-unblock-button = Розблокувати
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = Ви дійсно хочете заблокувати цей розділ?
+newtab-section-confirm-block-section-p2 = Заблокований розділ більше не з'являтиметься у вашій стрічці.
+newtab-section-block-section-button = Заблокувати цей розділ
+newtab-section-cancel-button = Не зараз
+
+## Panel in the Customize menu section to manage followed and blocked topics
+
+newtab-section-mangage-topics-title = Теми
+newtab-section-mangage-topics-button =
+    .label = Відстежувані та заблоковані теми
+newtab-section-mangage-topics-followed-topics-subtitle = Відстежувані теми
+newtab-section-mangage-topics-followed-topics-empty-state = Ви ще не стежите за жодною темою.
+newtab-section-mangage-topics-blocked-topics-subtitle = Заблоковані теми
+newtab-section-mangage-topics-blocked-topics-empty-state = Ви ще не заблокували жодної теми.

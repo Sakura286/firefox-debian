@@ -8,6 +8,11 @@
 newtab-page-title = Tab Newydd
 newtab-settings-button =
     .title = Cyfaddasu eich tudalen Tab Newydd
+newtab-personalize-settings-icon-label =
+    .title = Personoli Tab Newydd
+    .aria-label = Gosodiadau
+newtab-settings-dialog-label =
+    .aria-label = Gosodiadau
 newtab-personalize-icon-label =
     .title = Personoli tab newydd
     .aria-label = Personoli tab newydd
@@ -112,6 +117,12 @@ newtab-menu-delete-pocket = Dileu o { -pocket-brand-name }
 newtab-menu-archive-pocket = Archifo i { -pocket-brand-name }
 newtab-menu-show-privacy-info = Ein noddwyr a'ch preifatrwydd
 newtab-menu-about-fakespot = Ynghylch { -fakespot-brand-name }
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = Rhwystro
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Dad-ddilyn Pwnc
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -250,6 +261,9 @@ newtab-pocket-thumbs-up-tooltip =
 # Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
 newtab-pocket-thumbs-down-tooltip =
     .title = Nid i mi
+# Used to show the user a message upon clicking the thumbs up or down buttons
+newtab-toast-thumbs-up-or-down2 =
+    .message = Diolch. Bydd eich adborth yn ein helpu i wella'ch llif.
 newtab-toast-thumbs-up-or-down = Diolch. Bydd eich adborth yn ein helpu i wella'ch llif.
 newtab-toast-dismiss-button =
     .title = Cau
@@ -385,6 +399,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ Wedi'i noddi
 newtab-weather-menu-change-location = Newid lleoliad
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = Chwilio am leoliad
+    .aria-label = Chwilio am leoliad
 newtab-weather-change-location-search-input = Chwilio am leoliad
 newtab-weather-menu-weather-display = Dangos y tywydd
 # Display options are:
@@ -400,7 +417,7 @@ newtab-weather-menu-temperature-option-celsius = Celsius
 newtab-weather-menu-change-temperature-units-fahrenheit = Newid i Fahrenheit
 newtab-weather-menu-change-temperature-units-celsius = Newid i Celsius
 newtab-weather-menu-hide-weather = Cuddio'r tywydd ar Dab Newydd
-newtab-weather-menu-learn-more = Dysgu rhagor
+newtab-weather-menu-learn-more = Rhagor
 # This message is shown if user is working offline
 newtab-weather-error-not-available = Nid yw data tywydd ar gael ar hyn o bryd.
 
@@ -443,3 +460,26 @@ newtab-topic-selection-button-maybe-later = Rhywbryd eto
 newtab-topic-selection-privacy-link = Dyma sut rydym yn diogelu ac yn rheoli data
 newtab-topic-selection-button-update-interests = Diweddarwch eich diddordebau
 newtab-topic-selection-button-pick-interests = Dewiswch eich diddordebau
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = Dilyn
+newtab-section-following-button = Yn dilyn
+newtab-section-unfollow-button = Dad-ddilyn
+
+## Button to block/unblock listed topics
+## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
+## e.g. Blocked the politics section of stories.
+
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = Ydych chi'n siŵr eich bod am rwystro'r adran hon?
+newtab-section-confirm-block-section-p2 = Ni fydd adran sydd wedi'i rwystro'n ymddangos yn eich llif bellach.
+newtab-section-block-section-button = Rhwystro'r adran hon
+newtab-section-cancel-button = Nid nawr
+
+## Panel in the Customize menu section to manage followed and blocked topics
+

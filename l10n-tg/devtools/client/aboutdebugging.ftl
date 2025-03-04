@@ -112,6 +112,8 @@ about-debugging-setup-usb-step-enable-dev-menu2 = Менюи барномасо�
 # USB section step by step guide
 about-debugging-setup-usb-step-enable-debug2 = Реҷаи ислоҳкунии хатоҳои USB-ро дар менюи барномасози Android фаъол намоед.
 # USB section step by step guide
+about-debugging-setup-usb-step-enable-file-transfer = Интиқоли файлро фаъол созед ва боварӣ ҳосил кунед, ки дастгоҳи шумо дар реҷаи «Танҳо барқгирӣ» намебошад.
+# USB section step by step guide
 about-debugging-setup-usb-step-enable-debug-firefox2 = Реҷаи ислоҳкунии хатоҳои USB-ро ба воситаи Firefox дар дастгоҳи Android фаъол намоед.
 # USB section step by step guide
 about-debugging-setup-usb-step-plug-device = Дастгоҳи Android-ро ба компютери худ пайваст намоед.
@@ -179,7 +181,7 @@ about-debugging-runtime-processes =
     .name = Равандҳо
 # Label of the button opening the performance profiler panel in runtime pages for remote
 # runtimes.
-about-debugging-runtime-profile-button2 = Самаранокии профил
+about-debugging-runtime-profile-button2 = Профили самаранокӣ
 # This string is displayed in the runtime page if the current configuration of the
 # target runtime is incompatible with service workers. "Learn more" points to:
 # https://firefox-source-docs.mozilla.org/devtools-user/about_colon_debugging/index.html#service-workers-not-compatible

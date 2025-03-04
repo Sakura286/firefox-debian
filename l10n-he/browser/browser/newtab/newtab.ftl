@@ -8,6 +8,11 @@
 newtab-page-title = לשונית חדשה
 newtab-settings-button =
     .title = התאמה אישית של דף הלשונית החדשה שלך
+newtab-personalize-settings-icon-label =
+    .title = התאמה אישית של דף הלשונית החדשה
+    .aria-label = הגדרות
+newtab-settings-dialog-label =
+    .aria-label = הגדרות
 newtab-personalize-icon-label =
     .title = התאמה אישית של דף הלשונית החדשה
     .aria-label = התאמה אישית של דף הלשונית החדשה
@@ -111,6 +116,12 @@ newtab-menu-save-to-pocket = שמירה אל { -pocket-brand-name }
 newtab-menu-delete-pocket = מחיקה מ־{ -pocket-brand-name }
 newtab-menu-archive-pocket = העברה לארכיון ב־{ -pocket-brand-name }
 newtab-menu-about-fakespot = על אודות { -fakespot-brand-name }
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = חסימה
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = ביטול המעקב אחרי הנושא
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -243,6 +254,9 @@ newtab-pocket-thumbs-up-tooltip =
 # Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
 newtab-pocket-thumbs-down-tooltip =
     .title = לא בשבילי
+# Used to show the user a message upon clicking the thumbs up or down buttons
+newtab-toast-thumbs-up-or-down2 =
+    .message = תודה. המשוב שלך יעזור לנו לשפר את הפיד שלך.
 newtab-toast-thumbs-up-or-down = תודה. המשוב שלך יעזור לנו לשפר את הפיד שלך.
 newtab-toast-dismiss-button =
     .title = סגירה
@@ -374,6 +388,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = ‏{ $provider } ∙ ממומן
 newtab-weather-menu-change-location = שינוי מקום
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = חיפוש מקום
+    .aria-label = חיפוש מקום
 newtab-weather-change-location-search-input = חיפוש מקום
 newtab-weather-menu-weather-display = תצוגת מזג אוויר
 # Display options are:
@@ -432,3 +449,36 @@ newtab-topic-selection-button-maybe-later = אולי אחר כך
 newtab-topic-selection-privacy-link = כיצד אנו מגנים על נתונים ומנהלים אותם
 newtab-topic-selection-button-update-interests = עדכון תחומי העניין שלך
 newtab-topic-selection-button-pick-interests = בחירת תחומי העניין שלך
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = לעקוב
+newtab-section-following-button = במעקב
+newtab-section-unfollow-button = ביטול המעקב
+
+## Button to block/unblock listed topics
+## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
+## e.g. Blocked the politics section of stories.
+
+newtab-section-block-button = חסימה
+newtab-section-blocked-button = חסום
+newtab-section-unblock-button = הסרת חסימה
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = האם ברצונך לחסום מקטע זה?
+newtab-section-confirm-block-section-p2 = המקטע החסום לא יופיע יותר בפיד שלך.
+newtab-section-block-section-button = חסימת מקטע זה
+newtab-section-cancel-button = לא כעת
+
+## Panel in the Customize menu section to manage followed and blocked topics
+
+newtab-section-mangage-topics-title = נושאים
+newtab-section-mangage-topics-button =
+    .label = נושאים במעקב וחסומים
+newtab-section-mangage-topics-followed-topics-subtitle = נושאים במעקב
+newtab-section-mangage-topics-followed-topics-empty-state = עדיין לא עקבת אחר אף נושא.
+newtab-section-mangage-topics-blocked-topics-subtitle = נושאים חסומים
+newtab-section-mangage-topics-blocked-topics-empty-state = עדיין לא חסמת אף נושא.

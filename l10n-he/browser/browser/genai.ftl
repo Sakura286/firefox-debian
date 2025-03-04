@@ -35,8 +35,25 @@ genai-input-ask-generic =
 # $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = לשאול את { $provider }…
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning-generic =
+    .heading = צ’אטבוט AI לא יקבל את הבחירה המלאה שלך
+    .message =
+        { $selectionLength ->
+           *[other] בחרת בכ־{ $selectionLength } תווים. מספר התווים שניתן לשלוח לצ’אט בוט AI הוא כ־{ $maxLength }.
+        }
+# $provider (string) - name of the provider
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning =
+    .heading = ‏{ $provider } לא יקבל את הבחירה המלאה שלך
+    .message =
+        { $selectionLength ->
+           *[other] בחרת בכ־{ $selectionLength } תווים. מספר התווים שניתן לשלוח אל { $provider } הוא כ־{ $maxLength }.
+        }
 genai-shortcuts-hide =
-    .label = הסתרת קיצור דרך לצ'אט בוט
+    .label = הסתרת קיצור דרך לצ’אט בוט
 
 ## Chatbot header
 
@@ -48,11 +65,11 @@ genai-header-options-button =
 genai-header-close-button =
     .title = סגירה
 genai-provider-view-details =
-    .label = הצגת פרטי צ'אט בוט
+    .label = הצגת פרטי צ’אט בוט
 genai-provider-about-chatbots =
-    .label = על אודות הצ'אט בוטים האלו
+    .label = על אודות הצ’אט בוטים האלו
 genai-options-reload-generic =
-    .label = טעינה מחדש של צ'אט בוט AI
+    .label = טעינה מחדש של צ’אט בוט AI
 # $provider (string) - name of the provider
 genai-options-reload-provider =
     .label = טעינה מחדש של { $provider }
@@ -61,13 +78,13 @@ genai-options-show-shortcut =
 genai-options-hide-shortcut =
     .label = הסתרת קיצור דרך בעת בחירת טקסט
 genai-options-about-chatbot =
-    .label = על אודות צ'אט בוטים של AI ב־{ -brand-short-name }
+    .label = על אודות צ’אט בוטים של AI ב־{ -brand-short-name }
 
 ## Chatbot onboarding
 
 genai-onboarding-header = סיכום טקסט, סיעור מוחות ועוד תוך כדי גלישה
 # "Switch anytime" refers to allowing the user to switch to a different chatbot.
-genai-onboarding-description = יש לבחור בצ'אט בוט AI לשימוש בסרגל הצד של { -brand-short-name }. אנו נציג פרטים על כל צ'אט בוט לאחר בחירה בו. ניתן להחליף בינהם בכל עת. <a data-l10n-name="learn-more">מידע נוסף</a>
+genai-onboarding-description = יש לבחור בצ’אט בוט AI לשימוש בסרגל הצד של { -brand-short-name }. אנו נציג פרטים על כל צ’אט בוט לאחר בחירה בו. ניתן להחליף בינהם בכל עת. <a data-l10n-name="learn-more">מידע נוסף</a>
 genai-onboarding-primary = המשך
 genai-onboarding-secondary = סגירה
 genai-onboarding-claude-tooltip =
@@ -76,6 +93,9 @@ genai-onboarding-claude-learn = מידע נוסף על Claude
 genai-onboarding-chatgpt-tooltip =
     .title = ChatGPT
 genai-onboarding-chatgpt-learn = מידע נוסף על ChatGPT
+genai-onboarding-copilot-tooltip =
+    .title = Copilot
+genai-onboarding-copilot-learn = מידע נוסף על Copilot
 genai-onboarding-gemini-tooltip =
     .title = Google Gemini
 genai-onboarding-gemini-learn = מידע נוסף על Gemini
@@ -97,6 +117,8 @@ genai-onboarding-claude-price = אפשרויות בחינם ובתשלום; נד
 genai-onboarding-chatgpt-generate = יצירת טקסט, תמונות וקוד
 genai-onboarding-chatgpt-analyze = ניתוח מסמכים ותמונות
 genai-onboarding-chatgpt-price = אפשרויות בחינם ובתשלום; נדרש חשבון עבור מדינות ומשימות מסויימות
+genai-onboarding-copilot-generate = יצירת טקסט, תמונות וקוד
+genai-onboarding-copilot-analyze = ניתוח תמונות
 genai-onboarding-copilot-price = אפשרויות בחינם ובתשלום; נדרש חשבון עבור חלק מהמשימות
 genai-onboarding-gemini-generate = יצירת טקסט, תמונות וקוד
 genai-onboarding-gemini-analyze = ניתוח תמונות (בחינם) ומסמכים (בתשלום)
@@ -104,6 +126,5 @@ genai-onboarding-gemini-price = אפשרויות בחינם ובתשלום; נד
 genai-onboarding-huggingchat-generate = יצירת טקסט וקוד
 genai-onboarding-huggingchat-switch = מעבר בין סט מגוון של דגמים פתוחים
 genai-onboarding-huggingchat-price-2 = בחינם; נדרש חשבון לאחר מספר מסויים של בקשות
-genai-onboarding-huggingchat-price = בחינם; נדרש חשבון עבור משימות מסויימות
 genai-onboarding-lechat-generate = יצירת טקסט וקוד
 genai-onboarding-lechat-price = בחינם, נדרש חשבון

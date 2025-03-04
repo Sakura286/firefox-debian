@@ -104,6 +104,27 @@ sidebar-menu-customize-label =
 sidebar-menu-review-checker-label =
     .label = 商品評論檢查器
 
+## Tooltips for sidebar menu items.
+
+# The tooltip to show over the history icon, when history is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-history-tooltip = 開啟瀏覽紀錄（{ $shortcut }）
+# The tooltip to show over the history icon, when history is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-history-tooltip = 關閉瀏覽紀錄（{ $shortcut }）
+# The tooltip to show over the bookmarks icon, when bookmarks is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-bookmarks-tooltip = 開啟書籤（{ $shortcut }）
+# The tooltip to show over the bookmarks icon, when bookmarks is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-bookmarks-tooltip = 關閉書籤（{ $shortcut }）
+sidebar-menu-open-ai-chatbot-tooltip = 開啟 AI 聊天機器人
+sidebar-menu-close-ai-chatbot-tooltip = 關閉 AI 聊天機器人
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -112,6 +133,8 @@ sidebar-menu-history-header =
     .heading = 瀏覽紀錄
 sidebar-menu-syncedtabs-header =
     .heading = 來自其他裝置的分頁
+sidebar-menu-bookmarks-header =
+    .heading = 書籤
 sidebar-panel-header-close-button =
     .tooltiptext = 關閉
 
@@ -129,6 +152,9 @@ sidebar-syncedtabs-title = 來自其他裝置的分頁
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = 關閉 { $deviceName } 上的分頁
+show-sidebars =
+    .tooltiptext = 顯示側邊欄
+    .label = 側邊欄
 
 ## Tooltips for the sidebar toolbar widget.
 
@@ -143,4 +169,24 @@ sidebar-widget-show-sidebar =
     .label = 側邊欄
 sidebar-widget-hide-sidebar =
     .tooltiptext = 隱藏側邊欄
+    .label = 側邊欄
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-expand-sidebar2 =
+    .tooltiptext = 展開側邊欄 ({ $shortcut })
+    .label = 側邊欄
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-collapse-sidebar2 =
+    .tooltiptext = 摺疊側邊欄 ({ $shortcut })
+    .label = 側邊欄
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-show-sidebar2 =
+    .tooltiptext = 顯示側邊欄 ({ $shortcut })
+    .label = 側邊欄
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-hide-sidebar2 =
+    .tooltiptext = 隱藏側邊欄 ({ $shortcut })
     .label = 側邊欄

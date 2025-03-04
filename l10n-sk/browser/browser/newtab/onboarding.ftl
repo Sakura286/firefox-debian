@@ -225,7 +225,9 @@ mr2022-onboarding-set-default-subtitle = Použite prehliadač podporovaný nezis
 mr2022-onboarding-get-started-primary-subtitle = Naša najnovšia verzia je postavená okolo vás, vďaka čomu je prehliadanie webu jednoduchšie ako kedykoľvek predtým. Je nabitá funkciami, o ktorých si myslíme, že si ich zamilujete.
 mr2022-onboarding-get-started-primary-button-label = Nastavte si ju za pár sekúnd
 
-## MR2022 Import Settings screen strings
+## MR2022 Get Started screen strings.
+## These strings will be used on the welcome page
+## when Firefox is already set to default and pinned.
 
 mr2022-onboarding-import-header = Bleskové nastavenie
 mr2022-onboarding-import-subtitle = Nastavte si { -brand-short-name } podľa seba. Pridajte si záložky, heslá a ďalšie položky zo starého prehliadača.
@@ -356,6 +358,11 @@ onboarding-mobile-download-security-and-privacy-subtitle = Počas synchronizáci
 # Gratitude screen
 onboarding-gratitude-security-and-privacy-title = { -brand-short-name } vám kryje chrbát
 onboarding-gratitude-security-and-privacy-subtitle = Ďakujeme, že používate { -brand-short-name } podporovaný Mozilla Foundation. S vašou podporou pracujeme na tom, aby bol internet bezpečnejší a prístupnejší pre každého.
+# Sign up or Sign in screen
+onboarding-sign-up-title = Synchronizujte svoje údaje medzi zariadeniami
+onboarding-sign-up-description = Zaregistrujte si účet a všetky vaše dôležité informácie – heslá, záložky a ďalšie – budú bezpečne uložené a dostupné, keď sa prihlásite do akéhokoľvek zariadenia.
+onboarding-sign-up-button = Zaregistrujte sa alebo sa prihláste
+onboarding-sign-up-secondary-button = Začať prehliadať
 
 ## New user time and familiarity survey strings
 
@@ -382,6 +389,14 @@ onboarding-new-user-survey-familiarity-based-option-4 = Používal som ho v minu
 onboarding-new-tabs-title = Povedzte nám, kde by ste chceli mať svoje karty
 # Setup screen for vertical tabs - "Switch it up" refers to switching between horizontal and vertical tabs.
 onboarding-new-tabs-subtitle = V nastaveniach bočného panela voľbu kedykoľvek zmeníte.
+# Setup screen for vertical tabs - too many tabs variation
+onboarding-many-tabs-title = Vaše karty, vaša cesta
+# Setup screen for vertical tabs - subtitle for too many tabs variation
+onboarding-many-tabs-subtitle = Nechať otvorených veľa kariet? Vyskúšajte svoje karty na bočnej strane, aby ste získali efektívnejšie zobrazenie. Alebo to ponechajte klasické so záložkami navrchu. Prepnúť môžete kedykoľvek.
+# Setup screen for vertical tabs - focused variation
+onboarding-focused-tabs-title = Vyberte rozloženie kariet
+# Setup screen for vertical tabs - subtitle for focused variation
+onboarding-focused-tabs-subtitle = Ak chcete získať efektívnejší pohľad, ktorý vám pomôže sústrediť sa, vyskúšajte karty na boku. Alebo to ponechajte klasické so záložkami navrchu. Prepnúť to môžete kedykoľvek.
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
 onboarding-new-vertical-tabs-label = Karty na bočnej strane
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
@@ -410,8 +425,32 @@ onboarding-horizontal-tabs-tooltip =
 onboarding-horizontal-tabs-description =
     .aria-description = Okno prehliadača s kartami v hornej časti.
 # Additional setup card for setting up aichatbot in the sidebar
-onboarding-genai-sidebar-title = Vyskúšajte chatbota AI na bočnom paneli
+onboarding-genai-sidebar-title = Vyskúšajte AI chatbota na bočnom paneli
 # Setup card for setting up AI chatbot in the sidebar; "Providers" refers to AI chatbot providers (e.g. OpenAI, etc). "Switch anytime" refers to allowing the user to switch to a different chatbot.
 onboarding-genai-sidebar-subtitle = Získajte súhrn obsahu na stránkach, poraďte sa ohľadom vašich nápadov či píšte správy – to všetko počas prehliadania. Vyberte si z viacerých poskytovateľov. Meniť ich môžete kedykoľvek. <a data-l10n-name="learn-more">Ďalšie informácie</a>
 onboarding-genai-sidebar-primary-button = Vyberte si chatbota
 onboarding-genai-sidebar-secondary-button = Začať prehliadať
+
+## New user onboarding checklist
+
+onboarding-checklist-title = Dokončite nastavenie { -brand-short-name(case: "gen") }
+onboarding-checklist-subtitle = Vykonajte tieto kroky, aby ste z prehliadania vyťažili maximum.
+onboarding-checklist-set-default = Nastaviť { -brand-short-name } ako predvolený prehliadač
+onboarding-checklist-pin = Pripnúť { -brand-short-name } na hlavný panel úloh
+onboarding-checklist-import = Importovať z predchádzajúceho prehliadača
+onboarding-checklist-extension = Pridať rozšírenie
+onboarding-checklist-sign-up = Zaregistrujte sa alebo sa prihláste do svojho účtu
+
+## Tab Groups feature onboarding strings
+
+tab-groups-onboarding-feature-callout-title = Vyskúšajte skupiny kariet a získate menej neporiadku a viac pozornosti
+tab-groups-onboarding-feature-callout-subtitle = Urobte si poriadok presunutím jednej karty na druhú, čím vytvoríte svoju prvú skupinu.
+
+## Multi Profiles feature onboarding messages
+
+multi-profile-spotlight-title = Pozdravte profily { -brand-product-name(case: "gen") }
+multi-profile-spotlight-body = Jednoducho prepínajte medzi pracovným a zábavným prehliadaním. Profily uchovávajú vaše informácie o prehliadaní vrátane histórie vyhľadávania a hesiel úplne oddelené, aby ste mali prehľad.
+multi-profile-spotlight-cta = Vytvoriť profil
+multi-profile-callout-title = Vytvorte si rôzne profily pre prácu a zábavu
+multi-profile-callout-subtitle = Profily vám umožňujú uchovávať informácie o prehliadaní, ako je história vyhľadávania a heslá, úplne oddelené.
+multi-profile-callout-cta = Vytvoriť profil

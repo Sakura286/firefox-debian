@@ -346,7 +346,7 @@ pdfjs-editor-free-highlight-thickness-title =
 # .default-content is used as a placeholder in an empty text editor.
 pdfjs-free-text2 =
     .aria-label = Επεξεργασία κειμένου
-    .default-content = Ξεκινήστε την πληκτρολόγηση…
+    .default-content = Ξεκινήστε να πληκτρολογείτε…
 pdfjs-free-text =
     .aria-label = Επεξεργασία κειμένου
 pdfjs-free-text-default-content = Ξεκινήστε να πληκτρολογείτε…
@@ -357,8 +357,9 @@ pdfjs-ink-canvas =
 
 ## Alt-text dialog
 
-# Alternative text (alt text) helps when people can't see the image.
 pdfjs-editor-alt-text-button-label = Εναλλακτικό κείμενο
+pdfjs-editor-alt-text-edit-button =
+    .aria-label = Επεξεργασία εναλλακτικού κειμένου
 pdfjs-editor-alt-text-edit-button-label = Επεξεργασία εναλλακτικού κειμένου
 pdfjs-editor-alt-text-dialog-label = Διαλέξτε μια επιλογή
 pdfjs-editor-alt-text-dialog-description = Το εναλλακτικό κείμενο είναι χρήσιμο όταν οι άνθρωποι δεν μπορούν να δουν την εικόνα ή όταν αυτή δεν φορτώνεται.
@@ -372,6 +373,9 @@ pdfjs-editor-alt-text-decorative-tooltip = Επισημασμένο ως δια�
 # .placeholder: This is a placeholder for the alt text input area
 pdfjs-editor-alt-text-textarea =
     .placeholder = Για παράδειγμα, «Ένας νεαρός άνδρας κάθεται σε ένα τραπέζι για να φάει ένα γεύμα»
+# Alternative text (alt text) helps when people can't see the image.
+pdfjs-editor-alt-text-button =
+    .aria-label = Εναλλακτικό κείμενο
 
 ## Editor resizers
 ## This is used in an aria label to help to understand the role of the resizer.
@@ -453,10 +457,16 @@ pdfjs-editor-new-alt-text-error-close-button = Κλείσιμο
 pdfjs-editor-new-alt-text-ai-model-downloading-progress = Λήψη μοντέλου AI εναλλακτικού κειμένου ({ $downloadedSize } από { $totalSize } MB)
     .aria-valuetext = Λήψη μοντέλου AI εναλλακτικού κειμένου ({ $downloadedSize } από { $totalSize } MB)
 # This is a button that users can click to edit the alt text they have already added.
+pdfjs-editor-new-alt-text-added-button =
+    .aria-label = Προστέθηκε εναλλακτικό κείμενο
 pdfjs-editor-new-alt-text-added-button-label = Προστέθηκε εναλλακτικό κείμενο
 # This is a button that users can click to open the alt text editor and add alt text when it is not present.
+pdfjs-editor-new-alt-text-missing-button =
+    .aria-label = Απουσία εναλλακτικού κειμένου
 pdfjs-editor-new-alt-text-missing-button-label = Απουσία εναλλακτικού κειμένου
 # This is a button that opens up the alt text modal where users should review the alt text that was automatically generated.
+pdfjs-editor-new-alt-text-to-review-button =
+    .aria-label = Έλεγχος εναλλακτικού κειμένου
 pdfjs-editor-new-alt-text-to-review-button-label = Έλεγχος εναλλακτικού κειμένου
 # "Created automatically" is a prefix that will be added to the beginning of any alt text that has been automatically generated. After the colon, the user will see/hear the actual alt text description. If the alt text has been edited by a human, this prefix will not appear.
 # Variables:
@@ -483,3 +493,23 @@ pdfjs-editor-alt-text-settings-editor-title = Επεξεργασία εναλλ�
 pdfjs-editor-alt-text-settings-show-dialog-button-label = Άμεση εμφάνιση της επεξεργασίας εναλλακτικού κειμένου κατά την προσθήκη εικόνας
 pdfjs-editor-alt-text-settings-show-dialog-description = Σας βοηθά να βεβαιωθείτε ότι όλες οι εικόνες σας έχουν εναλλακτικό κείμενο.
 pdfjs-editor-alt-text-settings-close-button = Κλείσιμο
+
+## "Annotations removed" bar
+
+pdfjs-editor-undo-bar-message-highlight = Η επισήμανση αφαιρέθηκε
+pdfjs-editor-undo-bar-message-freetext = Το κείμενο αφαιρέθηκε
+pdfjs-editor-undo-bar-message-ink = Το σχέδιο αφαιρέθηκε
+pdfjs-editor-undo-bar-message-stamp = Η εικόνα αφαιρέθηκε
+# Variables:
+#   $count (Number) - the number of removed annotations.
+pdfjs-editor-undo-bar-message-multiple =
+    { $count ->
+        [one] Αφαιρέθηκε { $count } σχολιασμός
+       *[other] Αφαιρέθηκαν { $count } σχολιασμοί
+    }
+pdfjs-editor-undo-bar-undo-button =
+    .title = Αναίρεση
+pdfjs-editor-undo-bar-undo-button-label = Αναίρεση
+pdfjs-editor-undo-bar-close-button =
+    .title = Κλείσιμο
+pdfjs-editor-undo-bar-close-button-label = Κλείσιμο

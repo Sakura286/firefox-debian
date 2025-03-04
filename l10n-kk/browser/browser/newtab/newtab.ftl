@@ -8,6 +8,11 @@
 newtab-page-title = Жаңа бет
 newtab-settings-button =
     .title = Жаңа бетті баптаңыз
+newtab-personalize-settings-icon-label =
+    .title = Жаңа бетті жекелендіру
+    .aria-label = Баптаулар
+newtab-settings-dialog-label =
+    .aria-label = Баптаулар
 newtab-personalize-icon-label =
     .title = Жаңа бетті жекелендіру
     .aria-label = Жаңа бетті жекелендіру
@@ -112,6 +117,12 @@ newtab-menu-delete-pocket = { -pocket-brand-name }-тен өшіру
 newtab-menu-archive-pocket = { -pocket-brand-name }-те архивтеу
 newtab-menu-show-privacy-info = Біздің демеушілеріміз және сіздің жекелігіңіз
 newtab-menu-about-fakespot = { -fakespot-brand-name } туралы
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = Блоктау
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Тақырыпқа жазылудан бас тарту
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -249,6 +260,9 @@ newtab-pocket-thumbs-up-tooltip =
 # Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
 newtab-pocket-thumbs-down-tooltip =
     .title = Мен үшін емес
+# Used to show the user a message upon clicking the thumbs up or down buttons
+newtab-toast-thumbs-up-or-down2 =
+    .message = Рахмет. Сіздің пікіріңіз бізге арнаңызды жақсартуға көмектеседі.
 newtab-toast-thumbs-up-or-down = Рахмет. Сіздің пікіріңіз бізге арнаңызды жақсартуға көмектеседі.
 newtab-toast-dismiss-button =
     .title = Елемеу
@@ -379,6 +393,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ Демеушілік
 newtab-weather-menu-change-location = Орналасуды ауыстыру
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = Орналасуды іздеу
+    .aria-label = Орналасуды іздеу
 newtab-weather-change-location-search-input = Орналасуды іздеу
 newtab-weather-menu-weather-display = Ауа райын көрсету
 # Display options are:
@@ -437,3 +454,30 @@ newtab-topic-selection-button-maybe-later = Мүмкін, кейінірек
 newtab-topic-selection-privacy-link = Деректерді қалай қорғайтынымызды және басқаратынымызды біліңіз
 newtab-topic-selection-button-update-interests = Қызығушылықтарыңызды жаңартыңыз
 newtab-topic-selection-button-pick-interests = Қызығушылықтарыңызды таңдаңыз
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = Жазылу
+newtab-section-following-button = Жазылғандар
+newtab-section-unfollow-button = Жазылудан бас тарту
+
+## Button to block/unblock listed topics
+## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
+## e.g. Blocked the politics section of stories.
+
+newtab-section-block-button = Бұғаттау
+newtab-section-blocked-button = Бұғатталған
+newtab-section-unblock-button = Бұғаттаудан шығару
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = Бұл секцияны шынымен блоктағыңыз келе ме?
+newtab-section-confirm-block-section-p2 = Блокталған секция сіздің таспаңызда енді көрсетілмейді.
+newtab-section-block-section-button = Бұл бөлімді блоктау
+newtab-section-cancel-button = Қазір емес
+
+## Panel in the Customize menu section to manage followed and blocked topics
+
+newtab-section-mangage-topics-title = Тақырыптар

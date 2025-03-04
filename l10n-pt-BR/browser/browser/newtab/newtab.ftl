@@ -8,6 +8,11 @@
 newtab-page-title = Nova aba
 newtab-settings-button =
     .title = Personalizar sua página de nova aba
+newtab-personalize-settings-icon-label =
+    .title = Personalizar página de nova aba
+    .aria-label = Configurações
+newtab-settings-dialog-label =
+    .aria-label = Configurações
 newtab-personalize-icon-label =
     .title = Personalizar página de nova aba
     .aria-label = Personalizar página de nova aba
@@ -112,6 +117,12 @@ newtab-menu-delete-pocket = Excluir do { -pocket-brand-name }
 newtab-menu-archive-pocket = Arquivar no { -pocket-brand-name }
 newtab-menu-show-privacy-info = Nossos patrocinadores e sua privacidade
 newtab-menu-about-fakespot = Informações sobre o { -fakespot-brand-name }
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = Bloquear
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Deixar de seguir o tópico
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -245,6 +256,9 @@ newtab-pocket-thumbs-up-tooltip =
 # Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
 newtab-pocket-thumbs-down-tooltip =
     .title = Não me interessa
+# Used to show the user a message upon clicking the thumbs up or down buttons
+newtab-toast-thumbs-up-or-down2 =
+    .message = Obrigado. Sua opinião nos ajudará a melhorar seu canal de informações.
 newtab-toast-thumbs-up-or-down = Obrigado. Sua opinião nos ajudará a melhorar seu canal de informações.
 newtab-toast-dismiss-button =
     .title = Descartar
@@ -376,6 +390,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ Patrocinado
 newtab-weather-menu-change-location = Mudar local
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = Pesquisar local
+    .aria-label = Pesquisar local
 newtab-weather-change-location-search-input = Pesquisar local
 newtab-weather-menu-weather-display = Exibição do tempo
 # Display options are:
@@ -434,3 +451,36 @@ newtab-topic-selection-button-maybe-later = Talvez mais tarde
 newtab-topic-selection-privacy-link = Saiba como protegemos e gerenciamos dados
 newtab-topic-selection-button-update-interests = Atualize seus interesses
 newtab-topic-selection-button-pick-interests = Escolha seus interesses
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = Seguir
+newtab-section-following-button = Seguindo
+newtab-section-unfollow-button = Parar de seguir
+
+## Button to block/unblock listed topics
+## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
+## e.g. Blocked the politics section of stories.
+
+newtab-section-block-button = Bloquear
+newtab-section-blocked-button = Bloqueado
+newtab-section-unblock-button = Desbloquear
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = Tem certeza de que quer bloquear esta seção?
+newtab-section-confirm-block-section-p2 = A seção bloqueada não aparecerá mais no seu canal de informações.
+newtab-section-block-section-button = Bloquear esta seção
+newtab-section-cancel-button = Agora não
+
+## Panel in the Customize menu section to manage followed and blocked topics
+
+newtab-section-mangage-topics-title = Tópicos
+newtab-section-mangage-topics-button =
+    .label = Tópicos seguidos e bloqueados
+newtab-section-mangage-topics-followed-topics-subtitle = Tópicos seguidos
+newtab-section-mangage-topics-followed-topics-empty-state = Você ainda não seguiu nenhum tópico.
+newtab-section-mangage-topics-blocked-topics-subtitle = Tópicos bloqueados
+newtab-section-mangage-topics-blocked-topics-empty-state = Você ainda não bloqueou nenhum tópico.

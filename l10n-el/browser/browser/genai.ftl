@@ -38,7 +38,7 @@ genai-prompts-simplify =
 # Prompt purpose: test understanding of selection in an interactive way
 genai-prompts-quiz =
     .label = Ρώτησέ με
-    .value = Δημιουργία ερωτήσεων για αυτήν την επιλογή. Κάνε μου διάφορους τύπους ερωτήσεων, όπως πολλαπλών επιλογών, σωστού ή λάθους και σύντομων απαντήσεων. Περίμενε την απάντησή μου πριν προχωρήσεις στην επόμενη ερώτηση.
+    .value = Δημιούργησε ερωτήσεις για αυτήν την επιλογή. Κάνε μου διάφορους τύπους ερωτήσεων, όπως πολλαπλών επιλογών, σωστού ή λάθους και σύντομων απαντήσεων. Περίμενε την απάντησή μου πριν προχωρήσεις στην επόμενη ερώτηση.
 # Prompt purpose: helps users understand words, phrases, concepts
 genai-prompts-explain =
     .label = Εξήγησε αυτό
@@ -60,6 +60,23 @@ genai-input-ask-generic =
 # $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = Ερώτηση στο { $provider }…
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning-generic =
+    .heading = Το AI chatbot δεν θα λάβει την πλήρη επιλογή σας
+    .message =
+        { $selectionLength ->
+           *[other] Έχετε επιλέξει περίπου { $selectionLength } χαρακτήρες. Ο αριθμός των χαρακτήρων που μπορούμε να στείλουμε στο AI chatbot είναι περίπου { $maxLength }.
+        }
+# $provider (string) - name of the provider
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning =
+    .heading = Το { $provider } δεν θα λάβει την πλήρη επιλογή σας
+    .message =
+        { $selectionLength ->
+           *[other] Έχετε επιλέξει περίπου { $selectionLength } χαρακτήρες. Ο αριθμός των χαρακτήρων που μπορούμε να στείλουμε στο { $provider } είναι περίπου { $maxLength }.
+        }
 genai-shortcuts-hide =
     .label = Απόκρυψη συντόμευσης chatbot
 
@@ -135,6 +152,5 @@ genai-onboarding-gemini-price = Δωρεάν και επί πληρωμή επι
 genai-onboarding-huggingchat-generate = Δημιουργία κειμένου και κώδικα
 genai-onboarding-huggingchat-switch = Εναλλαγή ανάμεσα σε ένα ευρύ φάσμα ανοικτών μοντέλων
 genai-onboarding-huggingchat-price-2 = Δωρεάν· απαιτείται λογαριασμός μετά από έναν ορισμένο αριθμό αιτημάτων
-genai-onboarding-huggingchat-price = Δωρεάν· απαιτείται λογαριασμός για ορισμένες εργασίες
 genai-onboarding-lechat-generate = Δημιουργία κειμένου και κώδικα
 genai-onboarding-lechat-price = Δωρεάν· απαιτείται λογαριασμός

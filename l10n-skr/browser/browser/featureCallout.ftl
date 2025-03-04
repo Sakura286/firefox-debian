@@ -58,3 +58,22 @@ split-dismiss-button-dont-show-option-label = ایہ سفارش دوبارہ ن�
 split-dismiss-button-show-fewer-option-label = تھوڑیاں سفارشاں ݙکھاؤ
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = ترتیباں دا بندوبست کرو
+
+## Sidebar Strings
+
+
+## Sidebar Callout Survey Strings
+
+sidebar-callout-survey-privacy-notice-link = رازداری نوٹس
+sidebar-callout-survey-very-satisfied = ݙاڈھا تسلی بخش
+sidebar-callout-survey-satisfied = تسلی بخش
+sidebar-callout-survey-neutral = غیر جانبدار
+sidebar-callout-survey-dissatisfied-2 = غیر تسلی بخش
+sidebar-callout-survey-very-dissatisfied-2 = ݙاڈھا غیرتسلی بخش
+sidebar-callout-survey-dont-use-it = میں ایں کوں کائنی ورتیندا
+sidebar-callout-survey-strongly-agree = ݙاڈھا متفق
+sidebar-callout-survey-agree = متفق
+sidebar-callout-survey-disagree = اختلاف
+sidebar-callout-survey-strongly-disagree = ݙاڈھا اختلاف
+sidebar-callout-survey-submit = جمع کرواؤ
+sidebar-callout-survey-thank-you = تہاݙے فیڈبیک تے تھورائت ہیں!

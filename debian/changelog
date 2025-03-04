@@ -1,3 +1,18 @@
+firefox (136.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2025-15, also known as:
+    CVE-2025-1931, CVE-2025-1932, CVE-2025-1933, CVE-2025-1934,
+    CVE-2025-1942, CVE-2025-1935, CVE-2025-1936, CVE-2025-1937,
+    CVE-2025-1938, CVE-2025-1943.
+
+  * debian/control*: Bump nss build dependency.
+
+  * js/src/xsum/moz.build: Disable format-security warning when disabling
+    format warning.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 05 Mar 2025 07:17:24 +0900
+
 firefox (135.0.1-1) unstable; urgency=medium
 
   * New upstream release.

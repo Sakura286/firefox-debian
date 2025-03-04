@@ -10,7 +10,7 @@
 
 ## Welcome page strings
 
-onboarding-welcome-header = { -brand-short-name }에 오신 것을 환영합니다
+onboarding-welcome-header = { -brand-short-name } 사용을 환영합니다
 onboarding-start-browsing-button-label = 탐색 시작
 onboarding-not-now-button-label = 나중에
 mr1-onboarding-get-started-primary-button-label = 시작하기
@@ -153,7 +153,7 @@ fx100-thank-you-hero-text =
 fx100-thank-you-subtitle = 100번째 출시입니다! 더 나은 건강한 인터넷을 구축할 수 있도록 도와주셔서 감사합니다.
 fx100-thank-you-pin-primary-button-label =
     { PLATFORM() ->
-        [macos] { -brand-short-name }를 Dock에 넣기
+        [macos] { -brand-short-name }를 독에 넣기
        *[other] { -brand-short-name }를 작업 표시줄에 고정
     }
 fx100-upgrade-thanks-header = 100 감사합니다
@@ -185,7 +185,7 @@ mr2022-onboarding-welcome-pin-subtitle = 어디서나 클릭 한 번으로 { -br
 # Primary button string used on welcome page for when Firefox is not pinned.
 mr2022-onboarding-pin-primary-button-label =
     { PLATFORM() ->
-        [macos] { -brand-short-name }를 Dock에 넣기
+        [macos] { -brand-short-name }를 독에 넣기
        *[other] { -brand-short-name }를 작업 표시줄에 고정
     }
 # Primary button string used on welcome page for when Firefox is not pinned on MSIX
@@ -225,7 +225,9 @@ mr2022-onboarding-set-default-subtitle = 비영리 단체가 지원하는 브라
 mr2022-onboarding-get-started-primary-subtitle = 최신 버전이 사용자 중심으로 구축되어, 그 어느 때보다 쉽게 웹을 둘러볼 수 있습니다. 여러분이 좋아할 만한 기능으로 가득 차 있습니다.
 mr2022-onboarding-get-started-primary-button-label = 빠른 설정
 
-## MR2022 Import Settings screen strings
+## MR2022 Get Started screen strings.
+## These strings will be used on the welcome page
+## when Firefox is already set to default and pinned.
 
 mr2022-onboarding-import-header = 매우 빠른 설정
 mr2022-onboarding-import-subtitle = { -brand-short-name }를 원하는 대로 설정하세요. 기존 브라우저의 북마크, 비밀번호 등을 추가하세요.
@@ -283,7 +285,7 @@ mr2022-upgrade-onboarding-pin-private-window-header = 한 번의 클릭으로 �
 mr2022-upgrade-onboarding-pin-private-window-subtitle = 쿠키나 기록이 저장되지 않습니다. 아무도 보고 있지 않은 것처럼 탐색하세요.
 mr2022-upgrade-onboarding-pin-private-window-primary-button-label =
     { PLATFORM() ->
-        [macos] { -brand-short-name } 사생활 보호 모드를 Dock에 넣기
+        [macos] { -brand-short-name } 사생활 보호 모드를 독에 넣기
        *[other] { -brand-short-name } 사생활 보호 모드를 작업 표시줄에 고정
     }
 
@@ -356,6 +358,11 @@ onboarding-mobile-download-security-and-privacy-subtitle = 동기화되면 { -br
 # Gratitude screen
 onboarding-gratitude-security-and-privacy-title = { -brand-short-name }가 여러분을 도와드립니다.
 onboarding-gratitude-security-and-privacy-subtitle = Mozilla 재단이 지원하는 { -brand-short-name }를 사용해 주셔서 감사합니다. 여러분의 지원으로 우리는 인터넷을 더 안전하고 더 쉽게 이용할 수 있도록 노력하고 있습니다.
+# Sign up or Sign in screen
+onboarding-sign-up-title = 기기 간에 데이터 동기화
+onboarding-sign-up-description = 계정에 가입하면 비밀번호, 북마크 등 모든 중요한 정보가 안전하게 저장되며 모든 기기에서 로그인 할 때 사용할 수 있습니다.
+onboarding-sign-up-button = 가입 또는 로그인
+onboarding-sign-up-secondary-button = 탐색 시작
 
 ## New user time and familiarity survey strings
 
@@ -382,6 +389,14 @@ onboarding-new-user-survey-familiarity-based-option-4 = 예전에 사용했지�
 onboarding-new-tabs-title = 탭의 위치를 알려주세요
 # Setup screen for vertical tabs - "Switch it up" refers to switching between horizontal and vertical tabs.
 onboarding-new-tabs-subtitle = 사이드바 설정에서 원할 때마다 기능을 전환할 수 있습니다.
+# Setup screen for vertical tabs - too many tabs variation
+onboarding-many-tabs-title = 탭을 내 방식대로
+# Setup screen for vertical tabs - subtitle for too many tabs variation
+onboarding-many-tabs-subtitle = 탭을 많이 열어 놓으시겠습니까? 더 간소화된 보기를 위해 탭을 세로로 사용해 보세요. 또는 클래식하게 상단의 탭을 유지하세요. 언제든지 전환할 수 있습니다.
+# Setup screen for vertical tabs - focused variation
+onboarding-focused-tabs-title = 탭 레이아웃 선택
+# Setup screen for vertical tabs - subtitle for focused variation
+onboarding-focused-tabs-subtitle = 집중에 도움이 되는 간소화된 보기를 위해 탭을 세로로 사용해 보세요. 또는 클래식하게 상단의 탭을 유지하세요. 언제든지 전환할 수 있습니다.
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
 onboarding-new-vertical-tabs-label = 측면에 있는 탭
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
@@ -415,3 +430,27 @@ onboarding-genai-sidebar-title = 사이드바에서 AI 챗봇을 사용해 보�
 onboarding-genai-sidebar-subtitle = 탐색하는 동안 웹 콘텐츠를 요약하고, 아이디어를 브레인스토밍하고, 메시지 초안을 작성하세요. 여러 공급자 중에서 선택하세요. 언제든지 전환할 수 있습니다. <a data-l10n-name="learn-more">더 알아보기</a>
 onboarding-genai-sidebar-primary-button = 챗봇 선택
 onboarding-genai-sidebar-secondary-button = 탐색 시작
+
+## New user onboarding checklist
+
+onboarding-checklist-title = { -brand-short-name } 설정을 마치시겠습니까?
+onboarding-checklist-subtitle = 최고의 탐색 경험을 위해 다음 단계를 완료하세요.
+onboarding-checklist-set-default = { -brand-short-name }를 기본 브라우저로 설정
+onboarding-checklist-pin = { -brand-short-name }를 작업 표시줄에 고정
+onboarding-checklist-import = 이전 브라우저에서 가져오기
+onboarding-checklist-extension = 확장 기능 추가
+onboarding-checklist-sign-up = 계정 가입 또는 로그인
+
+## Tab Groups feature onboarding strings
+
+tab-groups-onboarding-feature-callout-title = 덜 복잡하고 더 집중할 수 있도록 탭 그룹을 사용해 보세요
+tab-groups-onboarding-feature-callout-subtitle = 하나의 탭을 다른 탭 위에 드래그하여 첫 번째 그룹을 만들어 정리하세요.
+
+## Multi Profiles feature onboarding messages
+
+multi-profile-spotlight-title = { -brand-product-name } 프로필 소개
+multi-profile-spotlight-body = 업무용과 여가용 탐색을 간편하게 전환하세요. 프로필은 검색 기록과 비밀번호를 포함한 탐색 정보를 완전히 분리하여 별도로 관리할 수 있도록 해줍니다.
+multi-profile-spotlight-cta = 프로필 만들기
+multi-profile-callout-title = 업무와 여가를 위한 다양한 프로필 만들기
+multi-profile-callout-subtitle = 프로필을 사용하면 검색 기록이나 비밀번호와 같은 탐색 정보를 완전히 분리할 수 있습니다.
+multi-profile-callout-cta = 프로필 만들기

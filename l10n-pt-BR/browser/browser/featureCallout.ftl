@@ -64,3 +64,33 @@ split-dismiss-button-manage-settings-option-label = Gerenciar configurações
 
 sidebar-button-callout-title = Mostrar títulos de abas no painel lateral
 sidebar-button-callout-subtitle = Use o botão do painel lateral para expandir e mostrar os títulos das abas.
+
+## Sidebar Callout Survey Strings
+
+sidebar-callout-survey-title = Ajude a melhorar o { -brand-short-name }
+sidebar-callout-survey-satisfaction-question = Qual é seu nível de satisfação com o painel lateral do { -brand-short-name }?
+sidebar-callout-survey-privacy-notice-link = Aviso de privacidade
+sidebar-callout-survey-very-satisfied = Muito satisfeito(a)
+sidebar-callout-survey-satisfied = Satisfeito(a)
+sidebar-callout-survey-neutral = Neutro(a)
+sidebar-callout-survey-dissatisfied-2 = Insatisfeito(a)
+sidebar-callout-survey-very-dissatisfied-2 = Muito insatisfeito(a)
+sidebar-callout-survey-dont-use-it = Não uso
+sidebar-callout-survey-productive-question =
+    Até que ponto você concorda ou discorda com esta declaração?<br/>
+    “O painel lateral do { -brand-short-name } me ajuda a ser mais produtivo”
+sidebar-callout-survey-strongly-agree = Concordo plenamente
+sidebar-callout-survey-agree = Concordo
+sidebar-callout-survey-disagree = Discordo
+sidebar-callout-survey-strongly-disagree = Discordo totalmente
+sidebar-callout-survey-features-question = Dentre os seguintes potenciais recursos do painel lateral, qual poderia melhorar mais sua produtividade no { -brand-short-name }?
+sidebar-callout-survey-split-view = Ver dois sites ao mesmo tempo, dividindo a janela lado a lado
+sidebar-callout-survey-keep-website-open = Manter um site, como de email ou agenda, aberto no painel lateral enquanto você navega em outros sites
+sidebar-callout-survey-saved-websites-2 = Acesso rápido aos seus favoritos
+sidebar-callout-survey-none-of-above = Nenhuma das opções acima
+sidebar-callout-survey-submit = Enviar
+sidebar-callout-survey-thank-you = Obrigado por sua opinião!
+sidebar-genai-survey-satisfaction-question = Qual é seu nível de satisfação em ter acesso a um chatbot de inteligência artificial no painel lateral?
+sidebar-genai-survey-productive-question =
+    Até que ponto você concorda ou discorda com esta declaração?<br/>
+    “O chatbot de inteligência artificial no painel lateral me ajuda a ser mais produtivo”

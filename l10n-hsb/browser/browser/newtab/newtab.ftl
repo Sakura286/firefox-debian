@@ -8,6 +8,11 @@
 newtab-page-title = Nowy rajtark
 newtab-settings-button =
     .title = Stronu wašeho noweho rajtarka přiměrić
+newtab-personalize-settings-icon-label =
+    .title = Nowy rajtark personalizować
+    .aria-label = Nastajenja
+newtab-settings-dialog-label =
+    .aria-label = Nastajenja
 newtab-personalize-icon-label =
     .title = Nowy rajtark personalizować
     .aria-label = Nowy rajtark personalizować
@@ -112,6 +117,12 @@ newtab-menu-delete-pocket = Z { -pocket-brand-name } zhašeć
 newtab-menu-archive-pocket = W { -pocket-brand-name } archiwować
 newtab-menu-show-privacy-info = Naši sponsorojo a waša priwatnosć
 newtab-menu-about-fakespot = Wo { -fakespot-brand-name }
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = Blokować
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Temje hižo njeslědować
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -249,6 +260,9 @@ newtab-pocket-thumbs-up-tooltip =
 # Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
 newtab-pocket-thumbs-down-tooltip =
     .title = Nic za mnje
+# Used to show the user a message upon clicking the thumbs up or down buttons
+newtab-toast-thumbs-up-or-down2 =
+    .message = Dźakujemy so. Waše měnjenje budźe nam pomhać, waš kanal polěpšić.
 newtab-toast-thumbs-up-or-down = Dźakujemy so. Waše měnjenje budźe nam pomhać, waš kanal polěpšić.
 newtab-toast-dismiss-button =
     .title = Zaćisnyć
@@ -382,6 +396,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ sponsorowany
 newtab-weather-menu-change-location = Městno změnić
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = Městno pytać
+    .aria-label = Městno pytać
 newtab-weather-change-location-search-input = Městno pytać
 newtab-weather-menu-weather-display = Wjedrowe pokazanje
 # Display options are:
@@ -440,3 +457,36 @@ newtab-topic-selection-button-maybe-later = Snano pozdźišo
 newtab-topic-selection-privacy-link = Zhońće, kak daty škitamy a rjadujemy
 newtab-topic-selection-button-update-interests = Zaktualizujće swoje zajimy
 newtab-topic-selection-button-pick-interests = Wubjerće swoje zajimy
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = Slědować
+newtab-section-following-button = Slědowacy
+newtab-section-unfollow-button = Hižo njeslědować
+
+## Button to block/unblock listed topics
+## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
+## e.g. Blocked the politics section of stories.
+
+newtab-section-block-button = Blokować
+newtab-section-blocked-button = Zablokowany
+newtab-section-unblock-button = Hižo njeblokować
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = Chceće woprawdźe tutón wotrězk blokować?
+newtab-section-confirm-block-section-p2 = Zablokowany wotrězk so hižo we wašim kanalu njejewi.
+newtab-section-block-section-button = Tutón wotrězk blokować
+newtab-section-cancel-button = Nic nětko
+
+## Panel in the Customize menu section to manage followed and blocked topics
+
+newtab-section-mangage-topics-title = Temy
+newtab-section-mangage-topics-button =
+    .label = Slědowane a zablokowane temy
+newtab-section-mangage-topics-followed-topics-subtitle = Slědowane temy
+newtab-section-mangage-topics-followed-topics-empty-state = Hišće žanym temam njeslědujeće.
+newtab-section-mangage-topics-blocked-topics-subtitle = Zablokowane temy
+newtab-section-mangage-topics-blocked-topics-empty-state = Hišće njejsće žane temy zablokował.

@@ -301,6 +301,13 @@ root-certificate-succession-infobar-secondary-button =
     .label = Пазней
     .accesskey = П
 
+## Root Certificate Succession Windows Background Notification
+
+root-certificate-windows-background-notification-title = Вы прапусцілі важнае абнаўленне { -brand-short-name }
+root-certificate-windows-background-notification-subtitle = Часткі браўзера хутка перастануць працаваць, калі вы не абновіце яго. Зараз выдатны час атрымаць нашы найноўшыя функцыі і сродкі абароны.
+root-certificate-windows-background-notification-learn-more-button = Падрабязней
+root-certificate-windows-background-notification-update-button = Абнавіць { -brand-short-name }
+
 ## FxA Menu Message variants
 
 fxa-menu-message-close-button =
@@ -319,3 +326,23 @@ fxa-menu-message-backup-sync-collapsed-text = Сінхранізацыя і р�
 fxa-menu-message-mobile-primary-text = Адправіць карткі на тэлефон
 fxa-menu-message-mobile-secondary-text = Імгненна працягвайце з таго месца, дзе спыніліся, калі вы сінхранізуеце карткі з мабільнай прыладай.
 fxa-menu-message-mobile-collapsed-text = Сінхранізуйцеся з вашым тэлефонам
+
+## Multi-CTA Fox Doodle Spotlight
+
+multi-cta-fox-doodle-title = З вяртаннем
+multi-cta-fox-doodle-set-default-checkbox = Усталяваць { -brand-short-name } як прадвызначаны
+multi-cta-fox-doodle-pin-startmenu-checkbox = Замацаваць { -brand-short-name } у стартавым меню
+multi-cta-fox-doodle-pin-checkbox =
+    { PLATFORM() ->
+        [macos] Трымаць { -brand-short-name } у доку
+       *[other] Замацаваць { -brand-short-name } на панэлі заданняў
+    }
+multi-cta-fox-doodle-start-browsing-primary-button-label = Пачаць агляданне
+multi-cta-fox-doodle-main-browser-primary-button-label = Зрабіць { -brand-short-name } маім асноўным браўзерам
+multi-cta-fox-doodle-quick-reminder-subtitle = Кароткі напамін аб тым, што вы можаце трымаць пад рукой свой любімы браўзер, арыентаваны на прыватнасць.
+multi-cta-fox-doodle-privacy-focused-subtitle =
+    { PLATFORM() ->
+        [macos] Трымайце пад рукой свой любімы браўзер, арыентаваны на прыватнасць. Усталюйце { -brand-short-name } як ваш прадвызначаны браўзер для адкрыцця спасылак і трымайце яго ў доку.
+       *[other] Трымайце пад рукой свой любімы браўзер, арыентаваны на прыватнасць. Усталюйце { -brand-short-name } як ваш прадвызначаны браўзер для адкрыцця спасылак і замацуйце яго на панэлі заданняў.
+    }
+multi-cta-fox-doodle-msix-privacy-focused-subtitle = Трымайце пад рукой свой любімы браўзер, арыентаваны на прыватнасць. Усталюйце { -brand-short-name } як ваш прадвызначаны браўзер для адкрыцця спасылак і замацуйце яго ў стартавым меню.

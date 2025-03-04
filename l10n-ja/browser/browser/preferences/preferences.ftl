@@ -3,6 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = ウェブサイトに “Do Not Track” 信号を送り、追跡されたくないことを知らせます。
+do-not-track-removal = “Do Not Track” 信号のサポートを終了します
 do-not-track-description2 =
     .label = ウェブサイトに “Do Not Track” 要求を送る
     .accesskey = d
@@ -137,6 +138,7 @@ windows-launch-on-login =
     .label = コンピューターの起動時に { -brand-short-name } を自動的に開く
     .accesskey = O
 windows-launch-on-login-disabled = この設定は Windows で無効化されています。変更するには、システム設定の <a data-l10n-name="startup-link">スタートアップ アプリ</a> から設定してください。
+windows-launch-on-login-profile-disabled = この設定を有効にするには、[ユーザープロファイルの選択] ウィンドウで [{ profile-manager-use-selected.label }] にチェックを入れてください。
 startup-restore-warn-on-quit =
     .label = ブラウザーを終了するときは確認する
 disable-extension =
@@ -153,6 +155,17 @@ ctrl-tab-recently-used-order =
 open-new-link-as-tabs =
     .label = 新しいウィンドウではなく新しいタブに開く
     .accesskey = w
+ask-on-close-multiple-tabs =
+    .label = 同時に複数のタブを閉じる前に確認する
+    .accesskey = m
+# This string is used for the confirm before quitting preference.
+# Variables:
+#   $quitKey (string) - the quit keyboard shortcut, and formatted
+#                       in the same manner as it would appear,
+#                       for example, in the File menu.
+ask-on-quit-with-key =
+    .label = { $quitKey } キーで終了する前に確認する
+    .accesskey = b
 confirm-on-close-multiple-tabs =
     .label = 同時に複数のタブを閉じる前に確認する
     .accesskey = m
@@ -535,7 +548,7 @@ home-homepage-custom-url =
 # be identical.
 use-current-pages =
     .label =
-        { NUMBER($tabCount) ->
+        { $tabCount ->
             [1] 現在のページを使用
            *[other] 現在のタブグループを使用
         }
@@ -556,8 +569,7 @@ home-prefs-shortcuts-description = 保存または訪問したサイト
 home-prefs-shortcuts-by-option-sponsored =
     .label = 広告ショートカット
 
-## Variables:
-##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
+## Home Section - Firefox Home Content Customization
 
 home-prefs-recommended-by-header =
     .label = { $provider } のおすすめ
@@ -624,6 +636,10 @@ search-show-suggestions-option =
 search-show-suggestions-url-bar-option =
     .label = アドレスバーに検索候補を表示する
     .accesskey = l
+# With this option enabled, on the search results page
+# the URL will be replaced by the search terms in the address bar.
+search-show-search-term-option-2 =
+    .label = 検索結果ページのアドレスバーに検索語句を表示する
 # With this option enabled, on the search results page
 # the URL will be replaced by the search terms in the address bar
 # when using the current default search engine.
@@ -767,6 +783,9 @@ sync-currently-syncing-creditcards = クレジットカード情報
 sync-currently-syncing-payment-methods = 支払い方法
 sync-currently-syncing-addons = アドオン
 sync-currently-syncing-settings = 個人設定
+sync-manage-options =
+    .label = 同期の管理...
+    .accesskey = M
 sync-change-options =
     .label = 変更...
     .accesskey = C
@@ -819,6 +838,13 @@ sync-engine-settings =
     .label = 個人設定
     .tooltiptext = 変更した一般設定、プライバシー設定、セキュリティ設定です
     .accesskey = s
+sync-choose-what-to-sync-dialog4 =
+    .title = 接続したすべての端末で同期するものを管理します
+    .style = min-width: 36em;
+    .buttonlabelaccept = 保存
+    .buttonaccesskeyaccept = S
+    .buttonlabelextra2 = 接続を解除...
+    .buttonaccesskeyextra2 = D
 
 ## The device name controls.
 
@@ -855,7 +881,7 @@ pane-privacy-logins-and-passwords-header = ログインとパスワード
     .searchkeywords = { -lockwise-brand-short-name }
 # Checkbox to control whether UI is shown to users to save or fill logins/passwords.
 forms-ask-to-save-logins =
-    .label = ウェブサイトのログイン情報とパスワードを保存する
+    .label = ウェブサイトのログイン情報とパスワードを保存するか確認する
     .accesskey = r
 
 ## Privacy Section - Passwords
@@ -866,7 +892,7 @@ pane-privacy-passwords-header = パスワード
     .searchkeywords = ログイン情報
 # Checkbox to control whether UI is shown to users to save or fill logins/passwords.
 forms-ask-to-save-passwords =
-    .label = パスワードの保存を尋ねる
+    .label = パスワードを保存するか確認する
     .accesskey = A
 forms-exceptions =
     .label = 例外サイト...

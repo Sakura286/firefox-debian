@@ -226,7 +226,9 @@ mr2022-onboarding-set-default-subtitle = Wužiwajće wobhladowak, kotryž so wot
 mr2022-onboarding-get-started-primary-subtitle = Naša najnowša wersija je wokoło was natwarjena, kotraž wam lóšo hdy do toho čini, web přehladować. Je połny funkcijow, wo kotrychž sej myslimy, zo so wam spodobaja.
 mr2022-onboarding-get-started-primary-button-label = Instalacija za sekundy
 
-## MR2022 Import Settings screen strings
+## MR2022 Get Started screen strings.
+## These strings will be used on the welcome page
+## when Firefox is already set to default and pinned.
 
 mr2022-onboarding-import-header = Błyskospěšna instalacija
 mr2022-onboarding-import-subtitle = Zarjadujće { -brand-short-name }, kak so wam spodoba. Přidajće swoje zapołožki, hesła a wjace ze swojeho stareho wobhladowaka.
@@ -357,6 +359,11 @@ onboarding-mobile-download-security-and-privacy-subtitle = Hdyž sće synchroniz
 # Gratitude screen
 onboarding-gratitude-security-and-privacy-title = { -brand-short-name } za wami steji
 onboarding-gratitude-security-and-privacy-subtitle = Wulki dźak, zo { -brand-short-name } wužiwaće, kotryž so wot załožby Mozilla Foundation spěchuje. Z wašej pomocu dźěłamy na tym, internet wěsćiši a přistupniši za kóždeho činić.
+# Sign up or Sign in screen
+onboarding-sign-up-title = Waše daty mjez gratami synchronizować
+onboarding-sign-up-description = Registrujće so za konto a wšě waše wažne informacije – hesła, zapołožki a wjace – so wěsće składuja a su k dispoziciji, hdyž so w někajkim graće přizjewjeće.
+onboarding-sign-up-button = Registrować abo přizjewić
+onboarding-sign-up-secondary-button = Přehladowanje započeć
 
 ## New user time and familiarity survey strings
 
@@ -383,6 +390,14 @@ onboarding-new-user-survey-familiarity-based-option-4 = Sym jón w zańdźenosć
 onboarding-new-tabs-title = Zdźělće nam, hdźež chceće swoje rajtarki měć
 # Setup screen for vertical tabs - "Switch it up" refers to switching between horizontal and vertical tabs.
 onboarding-new-tabs-subtitle = Přepinajće w nastajenjach bóčnicy, hdyžkuli chceće.
+# Setup screen for vertical tabs - too many tabs variation
+onboarding-many-tabs-title = Waše rajtarki, waša móžnosć
+# Setup screen for vertical tabs - subtitle for too many tabs variation
+onboarding-many-tabs-subtitle = Maće wjele rajtarkow wočinjene? Rjadujće swoje rajtarki na boku za racionelniši napohlad. Abo wužiwajće klasiski napohlad z rajtarkami horjeka. Přeměńće kóždy čas.
+# Setup screen for vertical tabs - focused variation
+onboarding-focused-tabs-title = Wubjerće swoje wuhotowanje rajtarkow
+# Setup screen for vertical tabs - subtitle for focused variation
+onboarding-focused-tabs-subtitle = Za racionelny napohlad, kotryž móže wam pomhać, koncentrowany wostać, wupruwujće swoje rajtarki na boku. Abo wužiwajće klasiski napohlad z rajtarkami horjeka. Přeměńće kóždy čas.
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
 onboarding-new-vertical-tabs-label = Rajtarki naboku
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
@@ -416,3 +431,27 @@ onboarding-genai-sidebar-title = Wupruwujće chatowy bot KI w bóčnicy.
 onboarding-genai-sidebar-subtitle = Zjimajće webwobsah, ideje namakanja idejow, naćiski powěsćow – wšitko, hdyž přehladujeće. Wubjerće z wjacorych poskićowarjow. Móžeće jeho kóždy raz změnić. <a data-l10n-name="learn-more">Dalše informacije</a>
 onboarding-genai-sidebar-primary-button = Wubjerće chatowy bot
 onboarding-genai-sidebar-secondary-button = Přehladowanje započeć
+
+## New user onboarding checklist
+
+onboarding-checklist-title = Konfiguraciju { -brand-short-name } skónčić
+onboarding-checklist-subtitle = Dokónčće tute kroki, zo byšće najwjace ze swojeho dožiwjenja přehladowanja wućahnyć.
+onboarding-checklist-set-default = Nastajće { -brand-short-name } jako standardny wobhladowak
+onboarding-checklist-pin = Připniće { -brand-short-name } k nadawkowej lajsće
+onboarding-checklist-import = Z předchadneho wobhladowaka importować
+onboarding-checklist-extension = Rozšěrjenje přidać
+onboarding-checklist-sign-up = Registrujće so abo přizjewće so pola swojeho konta
+
+## Tab Groups feature onboarding strings
+
+tab-groups-onboarding-feature-callout-title = Wupruwujće skupiny rajtarkow za mjenje njeporjada a wjace fokusa
+tab-groups-onboarding-feature-callout-subtitle = Organizujće so, ćehńće jedyn rajtark horjeka na druhi, zo byšće wašu prěnju skupinu wutworił.
+
+## Multi Profiles feature onboarding messages
+
+multi-profile-spotlight-title = Witajće profile { -brand-product-name }
+multi-profile-spotlight-body = Přeměńće lochko mjez přehladowanjom za dźěło a zabawu. Profile waše přehladowanske informacije, mjez nimi pytansku historiju a hesła, dospołnje separatne wobchowuja, zo byšće organizowany wostał.
+multi-profile-spotlight-cta = Profil załožić
+multi-profile-callout-title = Załožće rozdźělne profile za dźěło a zabawu
+multi-profile-callout-subtitle = Profile wam zmóžnjeja, waše přehladowanske informacije kaž pytansku historiju a hesła dospołnje separatnje wobchować.
+multi-profile-callout-cta = Profil załožić

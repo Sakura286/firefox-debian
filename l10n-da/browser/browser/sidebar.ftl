@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = AI-Chatbot
 menu-view-review-checker =
     .label = Verificering af anmeldelser
+sidebar-options-menu-button =
+    .title = Åbn menu
 
 ## Labels for sidebar history panel
 
@@ -60,12 +62,6 @@ sidebar-visibility-setting-always-show =
     .label = Udvid og sammenfold sidepanelet
 sidebar-visibility-setting-hide-sidebar =
     .label = Vis og skjul sidepanelet
-sidebar-customize-settings-header =
-    .label = Indstillinger for sidepanel
-sidebar-visibility-always-show =
-    .label = Vis altid
-sidebar-visibility-hide-sidebar =
-    .label = Skjul sidepanel
 
 ## Labels for sidebar context menu items
 
@@ -108,6 +104,27 @@ sidebar-menu-customize-label =
 sidebar-menu-review-checker-label =
     .label = Verificering af anmeldelser
 
+## Tooltips for sidebar menu items.
+
+# The tooltip to show over the history icon, when history is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-history-tooltip = Åbn historik ({ $shortcut })
+# The tooltip to show over the history icon, when history is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-history-tooltip = Luk historik ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-bookmarks-tooltip = Åbn bogmærker ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-bookmarks-tooltip = Luk bogmærker ({ $shortcut })
+sidebar-menu-open-ai-chatbot-tooltip = Åbn AI-chatbot
+sidebar-menu-close-ai-chatbot-tooltip = Luk AI-chatbot
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -133,6 +150,9 @@ sidebar-syncedtabs-title = Faneblade fra andre enheder
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = Luk fanebladet på { $deviceName }
+show-sidebars =
+    .tooltiptext = Vis sidepaneler
+    .label = Sidepaneler
 
 ## Tooltips for the sidebar toolbar widget.
 
@@ -147,4 +167,24 @@ sidebar-widget-show-sidebar =
     .label = Sidepaneler
 sidebar-widget-hide-sidebar =
     .tooltiptext = Skjul sidepanel
+    .label = Sidepaneler
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-expand-sidebar2 =
+    .tooltiptext = Udvid sidepanel ({ $shortcut })
+    .label = Sidepaneler
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-collapse-sidebar2 =
+    .tooltiptext = Sammenfold sidepanel ({ $shortcut })
+    .label = Sidepaneler
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-show-sidebar2 =
+    .tooltiptext = Vis sidepanel ({ $shortcut })
+    .label = Sidepaneler
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-hide-sidebar2 =
+    .tooltiptext = Skjul sidepanel ({ $shortcut })
     .label = Sidepaneler

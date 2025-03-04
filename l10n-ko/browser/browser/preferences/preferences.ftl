@@ -3,6 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = 웹 사이트에 “추적 안 함” 신호를 보내서 추적을 원하지 않는다고 알림
+do-not-track-removal = "추적 안 함" 신호를 더 이상 지원하지 않음
 do-not-track-description2 =
     .label = 웹 사이트에 “추적 안 함” 요청 보내기
     .accesskey = d
@@ -154,6 +155,17 @@ ctrl-tab-recently-used-order =
 open-new-link-as-tabs =
     .label = 링크를 새 창 대신 새 탭에서 열기
     .accesskey = w
+ask-on-close-multiple-tabs =
+    .label = 여러 탭을 닫기 전에 묻기
+    .accesskey = m
+# This string is used for the confirm before quitting preference.
+# Variables:
+#   $quitKey (string) - the quit keyboard shortcut, and formatted
+#                       in the same manner as it would appear,
+#                       for example, in the File menu.
+ask-on-quit-with-key =
+    .label = { $quitKey } 단축키로 종료하기 전에 묻기
+    .accesskey = b
 confirm-on-close-multiple-tabs =
     .label = 여러 탭을 닫기 전에 확인
     .accesskey = m
@@ -557,8 +569,7 @@ home-prefs-shortcuts-description = 저장하거나 방문한 사이트
 home-prefs-shortcuts-by-option-sponsored =
     .label = 스폰서 바로 가기
 
-## Variables:
-##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
+## Home Section - Firefox Home Content Customization
 
 home-prefs-recommended-by-header =
     .label = { $provider } 추천
@@ -772,6 +783,9 @@ sync-currently-syncing-creditcards = 신용카드
 sync-currently-syncing-payment-methods = 결제 방법
 sync-currently-syncing-addons = 부가 기능
 sync-currently-syncing-settings = 설정
+sync-manage-options =
+    .label = 동기화 관리…
+    .accesskey = M
 sync-change-options =
     .label = 변경…
     .accesskey = C
@@ -824,6 +838,13 @@ sync-engine-settings =
     .label = 설정
     .tooltiptext = 변경한 일반, 개인 정보 및 보안 설정
     .accesskey = s
+sync-choose-what-to-sync-dialog4 =
+    .title = 연결된 모든 기기에서 동기화 할 항목 관리
+    .style = min-width: 36em;
+    .buttonlabelaccept = 저장
+    .buttonaccesskeyaccept = S
+    .buttonlabelextra2 = 연결끊기…
+    .buttonaccesskeyextra2 = D
 
 ## The device name controls.
 
@@ -932,7 +953,7 @@ forms-windows-sso =
     .label = Microsoft, 회사 및 학교 계정에 Windows Single Sign-On을 허용
 forms-windows-sso-learn-more-link = 더 알아보기
 forms-windows-sso-desc = 기기 설정에서 계정 관리
-windows-passkey-settings-label = 시스템 설정에서 암호 키 관리
+windows-passkey-settings-label = 시스템 설정에서 패스키 관리
 
 ## OS Authentication dialog
 
@@ -1274,13 +1295,34 @@ collection-description = 저희는 사용자에게 선택권을 제공하고 모
 collection-privacy-notice = 개인정보 보호정책
 collection-health-report-telemetry-disabled = { -vendor-short-name }에서 더 이상 기술 및 상호 작용 데이터를 캡처할 수 없습니다. 모든 과거 데이터는 30일 이내에 삭제됩니다.
 collection-health-report-telemetry-disabled-link = 더 알아보기
+collection-usage-ping =
+    .label = { -vendor-short-name }에 일일 사용량 핑을 보내기
+    .accesskey = U
+collection-usage-ping-description = { -vendor-short-name }가 활성 사용자를 예측하는 데 도움이 됩니다.
+collection-health-report2 =
+    .label = { -vendor-short-name }로 기술 및 상호 작용 데이터 보내기
+    .accesskey = r
 collection-health-report =
     .label = { -brand-short-name }가 기술 및 상호 작용 데이터를 { -vendor-short-name }에 전송하도록 허용
     .accesskey = r
 collection-health-report-link = 더 알아보기
+collection-health-report-description = { -brand-product-name }의 기능, 성능, 안정성을 개선하는 데 도움이 됩니다.
+collection-studies2 =
+    .label = 연구 설치 및 실행
+collection-studies-description = 기능과 아이디어가 공개되기 전에 미리 사용해 보세요.
 collection-studies =
     .label = { -brand-short-name }가 연구를 설치하고 실행하도록 허용
 collection-studies-link = { -brand-short-name } 연구 보기
+addon-recommendations2 =
+    .label = 개인화된 확장 기능 추천 허용
+addon-recommendations-description = 탐색 경험을 향상시키기 위한 확장 기능 추천을 받으세요.
+# This message is displayed above disabled data sharing options in developer builds
+# or builds with no Telemetry support available.
+collection-health-report-disabled2 = 이 빌드 구성에서는 데이터 보고를 하지 않습니다.
+collection-backlogged-crash-reports2 =
+    .label = 자동으로 충돌 보고서 제출
+    .accesskey = c
+collection-backlogged-crash-reports-description = { -vendor-short-name }가 브라우저의 문제를 진단하고 해결하는데 도움이 됩니다. 보고서에는 개인 정보나 민감한 정보가 포함되어 있을 수 있습니다.
 addon-recommendations =
     .label = { -brand-short-name }가 개인화된 확장 기능 추천을 할 수 있도록 허용
 addon-recommendations-link = 더 알아보기

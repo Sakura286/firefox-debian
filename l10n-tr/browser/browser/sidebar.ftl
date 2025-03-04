@@ -104,6 +104,27 @@ sidebar-menu-customize-label =
 sidebar-menu-review-checker-label =
     .label = Değerlendirme kontrolcüsü
 
+## Tooltips for sidebar menu items.
+
+# The tooltip to show over the history icon, when history is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-history-tooltip = Geçmişi aç ({ $shortcut })
+# The tooltip to show over the history icon, when history is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-history-tooltip = Geçmişi kapat ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-bookmarks-tooltip = Yer imlerini aç ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-bookmarks-tooltip = Yer imlerini kapat ({ $shortcut })
+sidebar-menu-open-ai-chatbot-tooltip = Yapay zekâ sohbet botunu aç
+sidebar-menu-close-ai-chatbot-tooltip = Yapay zekâ sohbet botunu kapat
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -112,6 +133,8 @@ sidebar-menu-history-header =
     .heading = Geçmiş
 sidebar-menu-syncedtabs-header =
     .heading = Diğer cihazlardaki sekmeler
+sidebar-menu-bookmarks-header =
+    .heading = Yer imleri
 sidebar-panel-header-close-button =
     .tooltiptext = Kapat
 
@@ -129,6 +152,9 @@ sidebar-syncedtabs-title = Diğer cihazlardaki sekmeler
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = { $deviceName } cihazındaki sekmeyi kapat
+show-sidebars =
+    .tooltiptext = Kenar çubuklarını göster
+    .label = Kenar çubukları
 
 ## Tooltips for the sidebar toolbar widget.
 
@@ -143,4 +169,24 @@ sidebar-widget-show-sidebar =
     .label = Kenar çubukları
 sidebar-widget-hide-sidebar =
     .tooltiptext = Kenar çubuğunu gizle
+    .label = Kenar çubukları
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-expand-sidebar2 =
+    .tooltiptext = Kenar çubuğunu genişlet ({ $shortcut })
+    .label = Kenar çubukları
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-collapse-sidebar2 =
+    .tooltiptext = Kenar çubuğunu daralt ({ $shortcut })
+    .label = Kenar çubukları
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-show-sidebar2 =
+    .tooltiptext = Kenar çubuğunu göster ({ $shortcut })
+    .label = Kenar çubukları
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-hide-sidebar2 =
+    .tooltiptext = Kenar çubuğunu gizle ({ $shortcut })
     .label = Kenar çubukları

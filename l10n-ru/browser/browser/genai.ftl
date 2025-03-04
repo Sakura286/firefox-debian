@@ -43,6 +43,10 @@ genai-prompts-quiz =
 genai-prompts-explain =
     .label = Объяснить это
     .value = Пожалуйста, объясните ключевые понятия в выделенном тексте простыми словами. Также используйте примеры.
+# Prompt purpose: writing tool that helps users with spelling and grammar mistakes and produce a response that identifies errors and rewrites the inputted text correctly
+genai-prompts-proofread =
+    .label = Корректировка
+    .value = Пожалуйста, отредактируйте выделенное на предмет орфографических и грамматических ошибок. Выявите все ошибки и предоставьте исправленный вариант текста. Сохраняйте смысловую и фактологическую точность и сначала выведите список предлагаемых исправлений, а затем окончательный, исправленный вариант текста.
 # This prompt is added to the beginning of selection prompts sent to a chatbot.
 # $tabTitle (string) - title of the webpage
 # $selection (string) - selected text
@@ -60,6 +64,27 @@ genai-input-ask-generic =
 # $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = Спросить у { $provider }…
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning-generic =
+    .heading = ИИ-чат-бот не будет получать ваше полное выделение
+    .message =
+        { $selectionLength ->
+            [one] Вы выбрали примерно { $selectionLength } символ. Количество символов, которое мы можем отправить чат-боту с искусственным интеллектом, составляет примерно { $maxLength }.
+            [few] Вы выбрали примерно { $selectionLength } символа. Количество символов, которое мы можем отправить чат-боту с искусственным интеллектом, составляет примерно { $maxLength }.
+           *[many] Вы выбрали примерно { $selectionLength } символов. Количество символов, которое мы можем отправить чат-боту с искусственным интеллектом, составляет примерно { $maxLength }.
+        }
+# $provider (string) - name of the provider
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning =
+    .heading = { $provider } не получит ваше полное выделение
+    .message =
+        { $selectionLength ->
+            [one] Вы выбрали около { $selectionLength } символ. Количество символов, которое мы можем отправить { $provider }, равно примерно { $maxLength }.
+            [few] Вы выбрали около { $selectionLength } символа. Количество символов, которое мы можем отправить { $provider }, равно примерно { $maxLength }.
+           *[many] Вы выбрали около { $selectionLength } символов. Количество символов, которое мы можем отправить { $provider }, равно примерно { $maxLength }.
+        }
 genai-shortcuts-hide =
     .label = Скрыть ярлык чат-бота
 
@@ -90,7 +115,7 @@ genai-options-about-chatbot =
 
 ## Chatbot onboarding
 
-genai-onboarding-header = Подводите итоги, проводите мозговые штурмы и многое другое во время веб-сёрфинга
+genai-onboarding-header = Резюмируйте, проводите мозговые штурмы и многое другое во время веб-сёрфинга
 # "Switch anytime" refers to allowing the user to switch to a different chatbot.
 genai-onboarding-description = Выберите ИИ-чат-бот для использования в боковой панели { -brand-short-name }. Мы покажем подробности о каждом чат-боте, когда вы его выберете. Переключайтесь в любое время. <a data-l10n-name="learn-more">Подробнее</a>
 genai-onboarding-primary = Продолжить
@@ -135,6 +160,5 @@ genai-onboarding-gemini-price = Бесплатные и платные опци�
 genai-onboarding-huggingchat-generate = Генерация текста и кода
 genai-onboarding-huggingchat-switch = Переключайтесь между разнообразным набором открытых моделей
 genai-onboarding-huggingchat-price-2 = Бесплатно; аккаунт требуется после определенного числа запросов
-genai-onboarding-huggingchat-price = Бесплатно; для некоторых задач требуется аккаунт
 genai-onboarding-lechat-generate = Генерация текста и кода
 genai-onboarding-lechat-price = Бесплатно; требуется аккаунт

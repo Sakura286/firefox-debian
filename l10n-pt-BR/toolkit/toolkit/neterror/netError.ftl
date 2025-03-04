@@ -12,6 +12,7 @@ neterror-blocked-by-policy-page-title = Página bloqueada
 neterror-captive-portal-page-title = Autenticar na rede
 neterror-dns-not-found-title = Servidor não encontrado
 neterror-malformed-uri-page-title = URL inválida
+general-body-title = Tenha cuidado. Algo não parece estar certo.
 
 ## Error page actions
 
@@ -41,6 +42,8 @@ neterror-generic-error = O { -brand-short-name } não conseguiu carregar esta p�
 neterror-load-error-try-again = Este site pode estar temporariamente indisponível ou sobrecarregado. Tente novamente daqui a pouco.
 neterror-load-error-connection = Se você não conseguir carregar nenhuma página, verifique a conexão de rede do computador.
 neterror-load-error-firewall = Se a rede ou o computador estiver protegido por um firewall ou proxy, verifique se o { -brand-short-name } está autorizado a acessar a web.
+# This warning is only shown on macOS Sequoia and later (see bug 1929377)
+neterror-load-osx-permission = Se estiver tentando carregar uma página de rede local, verifique se o { -brand-short-name } recebeu permissões de rede local nas configurações de privacidade e segurança do macOS.
 neterror-captive-portal = Você deve se autenticar nessa rede antes de poder acessar a internet.
 # Variables:
 # $hostAndPath (String) - a suggested site (e.g. "www.example.com") that the user may have meant instead.
@@ -149,3 +152,10 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = Se você não está familia
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> tem uma diretiva de segurança chamada HTTP Strict Transport Security (HSTS), que significa que o { -brand-short-name } só pode se conectar a ele com segurança. Você não pode adicionar uma exceção para acessar este site.
 cert-error-trust-certificate-transparency-what-can-you-do-about-it = Provavelmente nada, pois parece ser um problema no próprio site.
+certerror-blocked-by-corp-headers-description = Às vezes, sites configuram proteções para si mesmos e para pessoas como você contra interações indesejadas com outros sites.
+certerror-coop-learn-more = Saiba mais sobre Cross Origin Opener Policies (COOP)
+certerror-coep-learn-more = Saiba mais sobre Cross Origin Embedder Policies (COEP)
+# Variables:
+#   $responsestatus (string) - HTTP response status code (e.g., 500).
+#   $responsestatustext (string) - HTTP response status text (e.g., "Internal Server Error").
+neterror-response-status-code = Código de erro: { $responsestatus } { $responsestatustext }

@@ -104,6 +104,27 @@ sidebar-menu-customize-label =
 sidebar-menu-review-checker-label =
     .label = Έλεγχος κριτικών
 
+## Tooltips for sidebar menu items.
+
+# The tooltip to show over the history icon, when history is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-history-tooltip = Άνοιγμα ιστορικού ({ $shortcut })
+# The tooltip to show over the history icon, when history is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-history-tooltip = Κλείσιμο ιστορικού ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-bookmarks-tooltip = Άνοιγμα σελιδοδεικτών ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-bookmarks-tooltip = Κλείσιμο σελιδοδεικτών ({ $shortcut })
+sidebar-menu-open-ai-chatbot-tooltip = Άνοιγμα AI chatbot
+sidebar-menu-close-ai-chatbot-tooltip = Κλείσιμο AI chatbot
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -112,6 +133,8 @@ sidebar-menu-history-header =
     .heading = Ιστορικό
 sidebar-menu-syncedtabs-header =
     .heading = Καρτέλες από άλλες συσκευές
+sidebar-menu-bookmarks-header =
+    .heading = Σελιδοδείκτες
 sidebar-panel-header-close-button =
     .tooltiptext = Κλείσιμο
 
@@ -129,6 +152,9 @@ sidebar-syncedtabs-title = Καρτέλες από άλλες συσκευές
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = Κλείσιμο καρτέλας στο «{ $deviceName }»
+show-sidebars =
+    .tooltiptext = Εμφάνιση πλαϊνών γραμμών
+    .label = Πλαϊνές γραμμές
 
 ## Tooltips for the sidebar toolbar widget.
 
@@ -143,4 +169,24 @@ sidebar-widget-show-sidebar =
     .label = Πλαϊνές γραμμές
 sidebar-widget-hide-sidebar =
     .tooltiptext = Απόκρυψη πλαϊνής γραμμής
+    .label = Πλαϊνές γραμμές
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-expand-sidebar2 =
+    .tooltiptext = Ανάπτυξη πλαϊνής γραμμής ({ $shortcut })
+    .label = Πλαϊνές γραμμές
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-collapse-sidebar2 =
+    .tooltiptext = Σύμπτυξη πλαϊνής γραμμής ({ $shortcut })
+    .label = Πλαϊνές γραμμές
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-show-sidebar2 =
+    .tooltiptext = Εμφάνιση πλαϊνής γραμμής ({ $shortcut })
+    .label = Πλαϊνές γραμμές
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-hide-sidebar2 =
+    .tooltiptext = Απόκρυψη πλαϊνής γραμμής ({ $shortcut })
     .label = Πλαϊνές γραμμές

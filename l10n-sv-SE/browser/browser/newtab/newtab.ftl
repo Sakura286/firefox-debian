@@ -8,6 +8,11 @@
 newtab-page-title = Ny flik
 newtab-settings-button =
     .title = Anpassa sidan för Ny flik
+newtab-personalize-settings-icon-label =
+    .title = Anpassa ny flik
+    .aria-label = Inställningar
+newtab-settings-dialog-label =
+    .aria-label = Inställningar
 newtab-personalize-icon-label =
     .title = Anpassa ny flik
     .aria-label = Anpassa ny flik
@@ -112,6 +117,12 @@ newtab-menu-delete-pocket = Ta bort från { -pocket-brand-name }
 newtab-menu-archive-pocket = Arkivera i { -pocket-brand-name }
 newtab-menu-show-privacy-info = Våra sponsorer & din integritet
 newtab-menu-about-fakespot = Om { -fakespot-brand-name }
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = Blockera
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Sluta följa ämne
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -249,6 +260,9 @@ newtab-pocket-thumbs-up-tooltip =
 # Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
 newtab-pocket-thumbs-down-tooltip =
     .title = Inte för mig
+# Used to show the user a message upon clicking the thumbs up or down buttons
+newtab-toast-thumbs-up-or-down2 =
+    .message = Tack. Din feedback hjälper oss att förbättra ditt flöde.
 newtab-toast-thumbs-up-or-down = Tack. Din feedback hjälper oss att förbättra ditt flöde.
 newtab-toast-dismiss-button =
     .title = Ignorera
@@ -380,6 +394,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ Sponsrad
 newtab-weather-menu-change-location = Ändra plats
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = Sök plats
+    .aria-label = Sök plats
 newtab-weather-change-location-search-input = Sök plats
 newtab-weather-menu-weather-display = Vädervisning
 # Display options are:
@@ -438,3 +455,36 @@ newtab-topic-selection-button-maybe-later = Kanske senare
 newtab-topic-selection-privacy-link = Lär dig hur vi skyddar och hanterar data
 newtab-topic-selection-button-update-interests = Uppdatera dina intressen
 newtab-topic-selection-button-pick-interests = Välj dina intressen
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = Följ
+newtab-section-following-button = Följer
+newtab-section-unfollow-button = Sluta följa
+
+## Button to block/unblock listed topics
+## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
+## e.g. Blocked the politics section of stories.
+
+newtab-section-block-button = Blockera
+newtab-section-blocked-button = Blockerad
+newtab-section-unblock-button = Blockera inte
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = Är du säker på att du vill blockera denna sektion?
+newtab-section-confirm-block-section-p2 = Blockerad sektion kommer inte längre att visas i ditt flöde.
+newtab-section-block-section-button = Blockera denna sektion
+newtab-section-cancel-button = Inte nu
+
+## Panel in the Customize menu section to manage followed and blocked topics
+
+newtab-section-mangage-topics-title = Ämnen
+newtab-section-mangage-topics-button =
+    .label = Följda och blockerade ämnen
+newtab-section-mangage-topics-followed-topics-subtitle = Följda ämnen
+newtab-section-mangage-topics-followed-topics-empty-state = Du har inte följt några ämnen än.
+newtab-section-mangage-topics-blocked-topics-subtitle = Blockerade ämnen
+newtab-section-mangage-topics-blocked-topics-empty-state = Du har inte blockerat några ämnen än.

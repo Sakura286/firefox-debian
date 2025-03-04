@@ -298,6 +298,13 @@ root-certificate-succession-infobar-secondary-button =
     .label = Síðar
     .accesskey = r
 
+## Root Certificate Succession Windows Background Notification
+
+root-certificate-windows-background-notification-title = Þú misstir af mikilvægri uppfærslu á { -brand-short-name }
+root-certificate-windows-background-notification-subtitle = Hlutar vafrans hætta fljótlega að virka ef þú uppfærir ekki. Núna er réttur tími til að fá bestu varnirnar okkar og nýjustu eiginleikana.
+root-certificate-windows-background-notification-learn-more-button = Fræðast meira
+root-certificate-windows-background-notification-update-button = Uppfæra { -brand-short-name }
+
 ## FxA Menu Message variants
 
 fxa-menu-message-close-button =
@@ -316,3 +323,23 @@ fxa-menu-message-backup-sync-collapsed-text = Samstilltu og afritaðu gögn
 fxa-menu-message-mobile-primary-text = Sendu flipa í símann þinn
 fxa-menu-message-mobile-secondary-text = Haltu áfram þar sem þú frá var horfið með því að þú samstillir flipana þína við farsíma.
 fxa-menu-message-mobile-collapsed-text = Samstilltu við símann þinn
+
+## Multi-CTA Fox Doodle Spotlight
+
+multi-cta-fox-doodle-title = Velkomin aftur
+multi-cta-fox-doodle-set-default-checkbox = Stilltu { -brand-short-name } á sjálfgefið
+multi-cta-fox-doodle-pin-startmenu-checkbox = Festu { -brand-short-name } á ræsivalmyndina
+multi-cta-fox-doodle-pin-checkbox =
+    { PLATFORM() ->
+        [macos] Festu { -brand-short-name } á verkefnastikuna
+       *[other] Festu { -brand-short-name } á verkefnastikuna
+    }
+multi-cta-fox-doodle-start-browsing-primary-button-label = Fara að vafra
+multi-cta-fox-doodle-main-browser-primary-button-label = Gera { -brand-short-name } að aðalvafranum mínum
+multi-cta-fox-doodle-quick-reminder-subtitle = Hér er vinsamleg áminning um að þú getur haldið áfram að nota eftirlætisvafrann þinn með einum smelli.
+multi-cta-fox-doodle-privacy-focused-subtitle =
+    { PLATFORM() ->
+        [macos] Hafðu eftirlætisvafrann þinn innan seilingar. Stilltu { -brand-short-name } sem sjálfgefinn vafra til að opna tengla og festu hann við verkefnastikuna þína og í ræsivalmyndina.
+       *[other] Hafðu eftirlætisvafrann þinn innan seilingar. Stilltu { -brand-short-name } sem sjálfgefinn vafra til að opna tengla og festu hann við verkefnastikuna þína og í ræsivalmyndina.
+    }
+multi-cta-fox-doodle-msix-privacy-focused-subtitle = Hafðu eftirlætisvafrann þinn innan seilingar. Stilltu { -brand-short-name } sem sjálfgefinn vafra til að opna tengla og festu hann við verkefnastikuna þína og í ræsivalmyndina.

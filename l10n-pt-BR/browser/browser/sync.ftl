@@ -43,3 +43,40 @@ sync-setup-verify-heading = Tem certeza que quer entrar na conta para sincroniza
 # Variables:
 #   $email - Email address of a user previously signed into sync.
 sync-setup-verify-description = Outro usuário entrou na conta para sincronizar neste computador. Se você entrar na sua conta, irá misturar favoritos, senhas e outras configurações deste navegador com { $email }
+
+## Sync warning strings that support the browser profiles feature, these will be shown when the user might be merging data
+
+# Dialog 1 - different account signing in without option to merge
+sync-profile-different-account-title = Limite de contas atingido neste perfil
+sync-profile-different-account-header = Este perfil foi sincronizado anteriormente com outra conta
+# Variables:
+#   $acctEmail (String) - Email of the account signing into sync.
+sync-profile-different-account-description = Para manter seus dados organizados e seguros, cada perfil do { -brand-product-name } só pode ser sincronizado com uma conta. Para entrar usando { $acctEmail }, crie outro perfil.
+# Dialog 1 - different account signing in with merge option
+sync-profile-different-account-title-merge = Perfil sincronizado com outra conta
+# Variables:
+#   $acctEmail (String) - Email of the account signing into sync.
+#   $profileName (String) - Name of the current profile
+sync-profile-different-account-description-merge = Para manter seus dados organizados e seguros, recomendamos criar outro perfil para entrar usando { $acctEmail }. Se você continuar a sincronização neste perfil, os dados das duas contas serão mesclados permanentemente em “{ $profileName }”.
+# Dialog 2 - account signed in on another profile without option to merge
+sync-account-in-use-header = Conta já está em uso
+# Variables:
+#   $acctEmail (String) - Email of the account signing into sync.
+#   $otherProfile (String) - Name of the other profile that is associated with the account
+sync-account-in-use-header-merge = { $acctEmail } já está conectado no perfil “{ $otherProfile }”
+sync-account-in-use-description = Você só pode associar esta conta a um perfil neste computador.
+# Dialog 2 - account signed in on another profile with merge option
+sync-account-already-signed-in-header = Esta conta está conectada a outro perfil. Sincronizar ambos os perfis?
+# Variables:
+#   $acctEmail (String) - Email of the account signing into sync.
+#   $currentProfile (String): Name of the current profile signing in
+#   $otherProfile (String): Name of the profile that is already signed in
+sync-account-in-use-description-merge = { $acctEmail } está conectado no perfil “{ $otherProfile }” neste computador. A sincronização do perfil “{ $currentProfile }” combinará permanentemente dados dos dois perfis, como senhas e favoritos.
+# Variables:
+#   $profileName (String) - Name of the profile to switch to
+sync-button-switch-profile = Mudar para “{ $profileName }”
+sync-button-create-profile = Criar novo perfil
+sync-button-sync-and-merge = Sincronizar e mesclar dados
+# Variables:
+#   $profileName (String) - Name of the profile to switch to
+sync-button-sync-profile = Sincronizar “{ $profileName }”

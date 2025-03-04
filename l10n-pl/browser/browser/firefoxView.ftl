@@ -127,7 +127,7 @@ firefoxview-history-context-delete = Usuń z historii
 
 firefoxview-opentabs-nav = Otwarte karty
     .title = Otwarte karty
-firefoxview-opentabs-header = Otwórz karty
+firefoxview-opentabs-header = Otwarte karty
 
 ## Recently closed tabs in this context refers to recently closed tabs from all windows
 
@@ -169,6 +169,9 @@ firefoxview-search-text-box-history =
 # Placeholder for the input field to search in recently closed tabs ("search" is a verb).
 firefoxview-search-text-box-recentlyclosed =
     .placeholder = Szukaj w ostatnio zamkniętych kartach
+# Placeholder for the input field to search in tabs from other devices ("search" is a verb).
+firefoxview-search-text-box-tabs =
+    .placeholder = Szukaj w kartach
 # Placeholder for the input field to search in tabs from other devices ("search" is a verb).
 firefoxview-search-text-box-syncedtabs =
     .placeholder = Szukaj w kartach z innych urządzeń

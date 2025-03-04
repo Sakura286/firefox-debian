@@ -207,7 +207,9 @@ mr2022-onboarding-set-default-subtitle = ලාභ නොලබන පිටු�
 mr2022-onboarding-get-started-primary-subtitle = අපගේ නවතම අනුවාදය ඔබ වෙනුවෙන්ම තනන ලදි. වියමන පුරා වේගයෙන් සැරිසැරීමට අන් කවරදාටත් වඩා පහසු කරයි. ඔබ ඇලුම් කරනු ඇතැයි සිතන විශේෂාංග වලින් පුරවා ඇත.
 mr2022-onboarding-get-started-primary-button-label = තත්පර කිහිපයකින් සකසන්න
 
-## MR2022 Import Settings screen strings
+## MR2022 Get Started screen strings.
+## These strings will be used on the welcome page
+## when Firefox is already set to default and pinned.
 
 mr2022-onboarding-import-subtitle = ඔබ කැමති ආකාරයට { -brand-short-name } සකසන්න. ඔබගේ පරණ අතිරික්සුවෙන් පොත්යොමු, මුරපද සහ තවත් දෑ එක් කරන්න.
 mr2022-onboarding-import-primary-button-label-no-attribution = කලින් අතිරික්සුවෙන් ආයාත කරන්න
@@ -316,7 +318,20 @@ onboarding-gratitude-security-and-privacy-subtitle = මොසිල්ලා �
 
 # When translating "next" it means the next screen in onboarding.
 onboarding-new-user-survey-next-button-label = ඊළඟ
+onboarding-new-user-survey-legal-link-label = “{ onboarding-new-user-survey-next-button-label }” තේරීමෙන් ඔබ { -brand-product-name } <a data-l10n-name="privacy_notice">රහස්‍යතා දැන්වීම</a> එකඟ වේ.
 
 ## UI strings for the sidebar and vertical tabs
 
 onboarding-flair-text = නව!
+# Additional setup card for setting up aichatbot in the sidebar
+onboarding-genai-sidebar-title = පැති තීරුවේ AI කතා ක්‍රමලේඛයක් තබා බලන්න
+onboarding-genai-sidebar-primary-button = කතා ක්‍රමලේඛයක් තෝරන්න
+
+## New user onboarding checklist
+
+
+## Tab Groups feature onboarding strings
+
+
+## Multi Profiles feature onboarding messages
+

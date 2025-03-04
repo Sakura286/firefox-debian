@@ -225,7 +225,9 @@ mr2022-onboarding-set-default-subtitle = Use um navegador respaldado por uma org
 mr2022-onboarding-get-started-primary-subtitle = Nossa versão mais recente foi construída com base em vocês, tornando mais fácil do que nunca passear pela web. Está repleto de recursos que achamos que você vai adorar.
 mr2022-onboarding-get-started-primary-button-label = Configure em segundos
 
-## MR2022 Import Settings screen strings
+## MR2022 Get Started screen strings.
+## These strings will be used on the welcome page
+## when Firefox is already set to default and pinned.
 
 mr2022-onboarding-import-header = Configuração extremamente rápida
 mr2022-onboarding-import-subtitle = Configure o { -brand-short-name } como você quiser. Adicione favoritos, senhas e muito mais do seu navegador antigo.
@@ -356,6 +358,11 @@ onboarding-mobile-download-security-and-privacy-subtitle = Quando você usa a si
 # Gratitude screen
 onboarding-gratitude-security-and-privacy-title = { -brand-short-name } protege você
 onboarding-gratitude-security-and-privacy-subtitle = Obrigado por usar o { -brand-short-name }, respaldado pela Fundação Mozilla. Com seu apoio, estamos trabalhando para tornar a internet mais segura e acessível a todos.
+# Sign up or Sign in screen
+onboarding-sign-up-title = Sincronize seus dados entre dispositivos
+onboarding-sign-up-description = Crie uma conta e todas as suas informações importantes (senhas, favoritos e outros dados) são armazenadas com segurança e ficam disponíveis quando você entra na conta em qualquer dispositivo.
+onboarding-sign-up-button = Entrar na sua conta ou criar uma
+onboarding-sign-up-secondary-button = Iniciar navegação
 
 ## New user time and familiarity survey strings
 
@@ -382,6 +389,14 @@ onboarding-new-user-survey-familiarity-based-option-4 = Já usei, mas faz um tem
 onboarding-new-tabs-title = Diga onde você prefere ter suas abas
 # Setup screen for vertical tabs - "Switch it up" refers to switching between horizontal and vertical tabs.
 onboarding-new-tabs-subtitle = Mude quando quiser nas configurações do painel lateral.
+# Setup screen for vertical tabs - too many tabs variation
+onboarding-many-tabs-title = Suas abas, do seu jeito
+# Setup screen for vertical tabs - subtitle for too many tabs variation
+onboarding-many-tabs-subtitle = Mantém muitas abas abertas? Experimente colocar as abas na lateral para ter uma visão mais simplificada. Ou mantenha o clássico com abas na parte superior. Mude quando quiser.
+# Setup screen for vertical tabs - focused variation
+onboarding-focused-tabs-title = Escolha uma disposição de abas
+# Setup screen for vertical tabs - subtitle for focused variation
+onboarding-focused-tabs-subtitle = Para uma visão simplificada que pode ajudar você a manter o foco, experimente suas abas na lateral. Ou mantenha o clássico com abas na parte superior. Mude quando quiser.
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
 onboarding-new-vertical-tabs-label = Abas na lateral
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
@@ -415,3 +430,27 @@ onboarding-genai-sidebar-title = Experimente um chatbot de inteligência artific
 onboarding-genai-sidebar-subtitle = Resuma conteúdo, tenha ideias, rascunhe mensagens, tudo isso enquanto navega. Escolha entre vários provedores. Mude quando quiser. <a data-l10n-name="learn-more">Saiba mais</a>
 onboarding-genai-sidebar-primary-button = Escolha um chatbot
 onboarding-genai-sidebar-secondary-button = Iniciar navegação
+
+## New user onboarding checklist
+
+onboarding-checklist-title = Conclua a configuração do { -brand-short-name }
+onboarding-checklist-subtitle = Complete estas etapas para aproveitar ao máximo sua experiência de navegação.
+onboarding-checklist-set-default = Defina o { -brand-short-name } como navegador padrão
+onboarding-checklist-pin = Fixe o { -brand-short-name } na barra de tarefas
+onboarding-checklist-import = Importe do navegador anterior
+onboarding-checklist-extension = Adicione uma extensão
+onboarding-checklist-sign-up = Entre na sua conta ou crie uma
+
+## Tab Groups feature onboarding strings
+
+tab-groups-onboarding-feature-callout-title = Experimente grupos de abas para reduzir a desordem e aumentar a concentração.
+tab-groups-onboarding-feature-callout-subtitle = Organize-se arrastando uma aba sobre outra para criar seu primeiro grupo.
+
+## Multi Profiles feature onboarding messages
+
+multi-profile-spotlight-title = Apresentamos perfis do { -brand-product-name }
+multi-profile-spotlight-body = Alterne facilmente entre navegação de trabalho ou diversão. Perfis mantêm suas informações de navegação totalmente separadas, inclusive histórico de pesquisa e senhas, para você se manter organizado.
+multi-profile-spotlight-cta = Criar um perfil
+multi-profile-callout-title = Crie perfis diferentes para trabalho e diversão
+multi-profile-callout-subtitle = Perfis permitem manter suas informações de navegação, como o histórico de pesquisa e as senhas, totalmente separadas.
+multi-profile-callout-cta = Criar um perfil

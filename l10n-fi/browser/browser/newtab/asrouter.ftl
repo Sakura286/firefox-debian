@@ -297,6 +297,13 @@ root-certificate-succession-infobar-secondary-button =
     .label = Myöhemmin
     .accesskey = M
 
+## Root Certificate Succession Windows Background Notification
+
+root-certificate-windows-background-notification-title = Sinulta jäi väliin tärkeä { -brand-short-name }-päivitys
+root-certificate-windows-background-notification-subtitle = Jotkin selaimen osat lakkaavat toimimasta pian, jos et päivitä. Nyt on hyvä aika hankkia uusimmat suojauksemme ja ominaisuudet.
+root-certificate-windows-background-notification-learn-more-button = Lue lisää
+root-certificate-windows-background-notification-update-button = Päivitä { -brand-short-name }
+
 ## FxA Menu Message variants
 
 fxa-menu-message-close-button =
@@ -315,3 +322,23 @@ fxa-menu-message-backup-sync-collapsed-text = Synkronoi ja varmuuskopioi tiedot
 fxa-menu-message-mobile-primary-text = Lähetä välilehdet puhelimeesi
 fxa-menu-message-mobile-secondary-text = Jatka heti siitä, mihin jäit, kun synkronoit välilehdet mobiililaitteen kanssa.
 fxa-menu-message-mobile-collapsed-text = Synkronoi puhelimesi kanssa
+
+## Multi-CTA Fox Doodle Spotlight
+
+multi-cta-fox-doodle-title = Tervetuloa takaisin
+multi-cta-fox-doodle-set-default-checkbox = Aseta { -brand-short-name } oletukseksi
+multi-cta-fox-doodle-pin-startmenu-checkbox = Kiinnitä { -brand-short-name } Käynnistä-valikkoon
+multi-cta-fox-doodle-pin-checkbox =
+    { PLATFORM() ->
+        [macos] Pidä { -brand-short-name } Dockissa
+       *[other] Kiinnitä { -brand-short-name } tehtäväpalkkiin
+    }
+multi-cta-fox-doodle-start-browsing-primary-button-label = Aloita selaaminen
+multi-cta-fox-doodle-main-browser-primary-button-label = Aseta { -brand-short-name } oletusselaimeksi
+multi-cta-fox-doodle-quick-reminder-subtitle = Tässä on pieni muistutus siitä, että voit pitää suosikkiselaimesi vain yhden napsautuksen päässä.
+multi-cta-fox-doodle-privacy-focused-subtitle =
+    { PLATFORM() ->
+        [macos] Pidä yksityisyyteen keskittyvä suosikkiselaimesi vain yhden napsautuksen päässä. Aseta { -brand-short-name } oletusselaimeksi linkkien avaamiseen ja pidä se Dockissa.
+       *[other] Pidä yksityisyyteen keskittyvä suosikkiselaimesi vain yhden napsautuksen päässä. Aseta { -brand-short-name } oletusselaimeksi linkkien avaamiseen ja kiinnitä se tehtäväpalkkiin.
+    }
+multi-cta-fox-doodle-msix-privacy-focused-subtitle = Pidä yksityisyyteen keskittyvä suosikkiselaimesi vain yhden napsautuksen päässä. Aseta { -brand-short-name } oletusselaimeksi linkkien avaamiseen ja kiinnitä se tehtäväpalkkiin sekä Käynnistä-valikkoon.

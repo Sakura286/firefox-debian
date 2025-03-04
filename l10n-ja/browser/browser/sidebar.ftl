@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = AI チャットボット
 menu-view-review-checker =
     .label = レビューチェッカー
+sidebar-options-menu-button =
+    .title = メニューを開く
 
 ## Labels for sidebar history panel
 
@@ -60,12 +62,6 @@ sidebar-visibility-setting-always-show =
     .label = サイドバーの開閉
 sidebar-visibility-setting-hide-sidebar =
     .label = サイドバーの表示
-sidebar-customize-settings-header =
-    .label = サイドバー設定
-sidebar-visibility-always-show =
-    .label = 常に表示
-sidebar-visibility-hide-sidebar =
-    .label = サイドバーを隠す
 
 ## Labels for sidebar context menu items
 
@@ -108,6 +104,27 @@ sidebar-menu-customize-label =
 sidebar-menu-review-checker-label =
     .label = レビューチェッカー
 
+## Tooltips for sidebar menu items.
+
+# The tooltip to show over the history icon, when history is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-history-tooltip = 履歴を開きます ({ $shortcut })
+# The tooltip to show over the history icon, when history is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-history-tooltip = 履歴を閉じます ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-bookmarks-tooltip = ブックマークを開きます ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-bookmarks-tooltip = ブックマークを閉じます ({ $shortcut })
+sidebar-menu-open-ai-chatbot-tooltip = AI チャットボットを開きます
+sidebar-menu-close-ai-chatbot-tooltip = AI チャットボットを閉じます
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -133,6 +150,9 @@ sidebar-syncedtabs-title = 他の端末からのタブ
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = { $deviceName } 端末上のタブを閉じる
+show-sidebars =
+    .tooltiptext = サイドバーを表示します
+    .label = サイドバー
 
 ## Tooltips for the sidebar toolbar widget.
 
@@ -147,4 +167,24 @@ sidebar-widget-show-sidebar =
     .label = サイドバー
 sidebar-widget-hide-sidebar =
     .tooltiptext = サイドバーを隠します
+    .label = サイドバー
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-expand-sidebar2 =
+    .tooltiptext = サイドバーを展開します ({ $shortcut })
+    .label = サイドバー
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-collapse-sidebar2 =
+    .tooltiptext = サイドバーを折りたたみます ({ $shortcut })
+    .label = サイドバー
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-show-sidebar2 =
+    .tooltiptext = サイドバーを表示します ({ $shortcut })
+    .label = サイドバー
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-hide-sidebar2 =
+    .tooltiptext = サイドバーを隠します ({ $shortcut })
     .label = サイドバー

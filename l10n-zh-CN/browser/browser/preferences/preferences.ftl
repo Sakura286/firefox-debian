@@ -3,6 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = 向网站发出“请勿跟踪”信号，示明您不想被跟踪
+do-not-track-removal = 我们已停止支持“请勿跟踪”信号
 do-not-track-description2 =
     .label = 向网站发出“请勿跟踪”请求
     .accesskey = d
@@ -154,6 +155,17 @@ ctrl-tab-recently-used-order =
 open-new-link-as-tabs =
     .label = 在标签页中打开链接而非新窗口
     .accesskey = w
+ask-on-close-multiple-tabs =
+    .label = 关闭多个标签页前先询问
+    .accesskey = m
+# This string is used for the confirm before quitting preference.
+# Variables:
+#   $quitKey (string) - the quit keyboard shortcut, and formatted
+#                       in the same manner as it would appear,
+#                       for example, in the File menu.
+ask-on-quit-with-key =
+    .label = 按 { $quitKey } 退出前先询问
+    .accesskey = b
 confirm-on-close-multiple-tabs =
     .label = 关闭多个标签页时向您确认
     .accesskey = m
@@ -565,8 +577,7 @@ home-prefs-shortcuts-description = 您保存或访问过的网站
 home-prefs-shortcuts-by-option-sponsored =
     .label = 赞助商网站
 
-## Variables:
-##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
+## Home Section - Firefox Home Content Customization
 
 home-prefs-recommended-by-header =
     .label = { $provider } 推荐
@@ -780,6 +791,9 @@ sync-currently-syncing-creditcards = 信用卡
 sync-currently-syncing-payment-methods = 付款方式
 sync-currently-syncing-addons = 附加组件
 sync-currently-syncing-settings = 设置
+sync-manage-options =
+    .label = 管理同步…
+    .accesskey = M
 sync-change-options =
     .label = 更改…
     .accesskey = C
@@ -832,6 +846,13 @@ sync-engine-settings =
     .label = 设置
     .tooltiptext = 您更改过的常规、隐私与安全等设置
     .accesskey = s
+sync-choose-what-to-sync-dialog4 =
+    .title = 管理需要同步到所有已连接设备上的项目
+    .style = min-width: 36em;
+    .buttonlabelaccept = 保存
+    .buttonaccesskeyaccept = S
+    .buttonlabelextra2 = 断开连接…
+    .buttonaccesskeyextra2 = D
 
 ## The device name controls.
 
@@ -1282,13 +1303,34 @@ collection-description = 我们力图为您提供选择权，并保证只收集�
 collection-privacy-notice = 隐私声明
 collection-health-report-telemetry-disabled = 您不再允许 { -vendor-short-name } 捕获技术和交互数据。过去收集的所有数据将在 30 天内删除。
 collection-health-report-telemetry-disabled-link = 详细了解
+collection-usage-ping =
+    .label = 向 { -vendor-short-name } 发送每日使用情况报告
+    .accesskey = u
+collection-usage-ping-description = 此数据可帮助 { -vendor-short-name } 估算活跃用户数量。
+collection-health-report2 =
+    .label = 向 { -vendor-short-name } 发送技术与交互数据
+    .accesskey = r
 collection-health-report =
     .label = 允许 { -brand-short-name } 向 { -vendor-short-name } 发送技术信息及交互数据
     .accesskey = r
 collection-health-report-link = 详细了解
+collection-health-report-description = 此数据可帮助我们改进 { -brand-product-name } 的功能、性能和稳定性。
+collection-studies2 =
+    .label = 安装并运行研究
+collection-studies-description = 抢先体验尚未全面推出的功能和概念。
 collection-studies =
     .label = 允许 { -brand-short-name } 安装并运行一些实验项目
 collection-studies-link = 查看 { -brand-short-name } 在进行的实验
+addon-recommendations2 =
+    .label = 允许进行个性化扩展推荐
+addon-recommendations-description = 获取扩展推荐，改进浏览体验。
+# This message is displayed above disabled data sharing options in developer builds
+# or builds with no Telemetry support available.
+collection-health-report-disabled2 = 在此构建配置下数据反馈被禁用。
+collection-backlogged-crash-reports2 =
+    .label = 自动发送崩溃报告
+    .accesskey = c
+collection-backlogged-crash-reports-description = 此信息可帮助 { -vendor-short-name } 诊断和修复浏览器的问题。报告中可能包含个人或敏感数据。
 addon-recommendations =
     .label = 允许 { -brand-short-name } 提供个性化扩展推荐
 addon-recommendations-link = 详细了解

@@ -558,14 +558,14 @@ urlbar-revert-button =
 # "Search", and we would like to avoid strings like "Search MSN Search".
 # Variables
 #  $engine (String): the name of a search engine
-urlbar-result-action-search-in-private-w-engine = Търсене с { $engine } в поверителен прозорец
+urlbar-result-action-search-in-private-w-engine = Търсене чрез { $engine } в поверителен прозорец
 # Used when the private browsing engine is the same as the default engine.
 urlbar-result-action-search-in-private = Търсене в поверителен прозорец
 # The "with" format was chosen because the search engine name can end with
 # "Search", and we would like to avoid strings like "Search MSN Search".
 # Variables
 #  $engine (String): the name of a search engine
-urlbar-result-action-search-w-engine = Търсене с { $engine }
+urlbar-result-action-search-w-engine = Търсене чрез { $engine }
 urlbar-result-action-sponsored = Спонсорирано
 urlbar-result-action-switch-tab = Превключване към раздел
 urlbar-result-action-visit = Посещаване
@@ -608,7 +608,7 @@ urlbar-result-action-calculator-result = = { $result }
 
 # Label prompting user to search with a particular search engine.
 #  $engine (String): the name of a search engine that searches a specific site
-urlbar-result-search-with = Търсене с { $engine }
+urlbar-result-search-with = Търсене чрез { $engine }
 # Label for the urlbar result row, prompting the user to use a local keyword to enter search mode.
 #  $keywords (String): the restrict keyword to enter search mode.
 #  $localSearchMode (String): the local search mode (history, tabs, bookmarks,
@@ -617,7 +617,7 @@ urlbar-result-search-with-local-search-mode = { $keywords } - Търсене в 
 # Label for the urlbar result row, prompting the user to use engine keywords to enter search mode.
 #  $keywords (String): the default keyword and user's set keyword if available
 #  $engine (String): the name of a search engine
-urlbar-result-search-with-engine-keywords = { $keywords } - Търсене с { $engine }
+urlbar-result-search-with-engine-keywords = { $keywords } – Търсене чрез { $engine }
 urlbar-searchmode-dropmarker =
     .tooltiptext = Изберете търсеща машина
 urlbar-searchmode-bookmarks =
@@ -650,6 +650,9 @@ urlbar-result-action-search-bookmarks = Търсене в отметките
 urlbar-result-action-search-history = Търсене в историята
 urlbar-result-action-search-tabs = Търсене на раздели
 urlbar-result-action-search-actions = Действия при търсене
+# Label for a quickaction result used to switch to an open tab group.
+#  $group (String): the name of the tab group to switch to
+urlbar-result-action-switch-to-tabgroup = Превключване към { $group }
 
 ## Labels shown above groups of urlbar results
 
@@ -827,7 +830,7 @@ toolbar-settings-button =
            *[other] Отваряне на настройките
         }
 toolbar-overflow-customize-button =
-    .label = Персонализиране на лентата…
+    .label = Приспособяване на лентата…
     .accesskey = П
 toolbar-button-email-link =
     .label = Препратка по имейл
@@ -975,9 +978,6 @@ content-analysis-panel-title = Защита на данните
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
 content-analysis-panel-text-styled = Вашата организация използва <b>{ $agentName }</b> за защита срещу загуба на данни. <a data-l10n-name="info">Научете повече</a>
-# Variables:
-#   $agentName (String): The name of the DLP agent that is connected
-content-analysis-panel-text = Вашата организация използва { $agentName } за защита срещу загубата на данни. <a data-l10n-name="info">Научете повече</a>
 
 ## Unified extensions (toolbar) button
 
@@ -1002,6 +1002,15 @@ unified-extensions-button-quarantined =
     .tooltiptext =
         Разширения
         Някои разширения не са позволени
+
+## Unified extensions button when some extensions are disabled (e.g. through add-ons blocklist).
+## Note that the new line is intentionally part of the tooltip.
+
+unified-extensions-button-blocklisted =
+    .label = Разширения
+    .tooltiptext =
+        Разширения
+        Някои разширения са изключени
 
 ## Private browsing reset button
 
@@ -1035,7 +1044,7 @@ firefox-relay-offer-why-to-use-relay = Нашите сигурни и лесни
 # Variables:
 #  $useremail (String): user email that will receive messages
 firefox-relay-offer-what-relay-provides = Всички имейли, изпратени до вашите имейл маски, ще бъдат препращани към <strong>{ $useremail }</strong> (освен ако не решите да ги блокирате).
-firefox-relay-offer-legal-notice = С натискането на „Използване на имейл маска“ вие се съгласявате с <label data-l10n-name="tos-url">Условията на услугата</label> и <label data-l10n-name="privacy-url">Политиката за лични данни </label>.
+firefox-relay-offer-legal-notice = С натискането на „Използване на маска за пощата“ вие се съгласявате с <label data-l10n-name="tos-url">Условията на услугата</label> и <label data-l10n-name="privacy-url">Политиката за лични данни</label>.
 
 ## Add-on Pop-up Notifications
 

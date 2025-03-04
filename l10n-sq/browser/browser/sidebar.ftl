@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = Robot IA Fjalosjesh
 menu-view-review-checker =
     .label = Kontrollor Shqyrtimesh
+sidebar-options-menu-button =
+    .title = Hape menunë
 
 ## Labels for sidebar history panel
 
@@ -60,12 +62,6 @@ sidebar-visibility-setting-always-show =
     .label = Zgjeroni dhe tkurrni anështyllën
 sidebar-visibility-setting-hide-sidebar =
     .label = Shfaqni dhe fshihni anështyllën
-sidebar-customize-settings-header =
-    .label = Rregullime anështylle
-sidebar-visibility-always-show =
-    .label = Shfaqe përherë
-sidebar-visibility-hide-sidebar =
-    .label = Fshihe anështyllën
 
 ## Labels for sidebar context menu items
 
@@ -108,6 +104,27 @@ sidebar-menu-customize-label =
 sidebar-menu-review-checker-label =
     .label = Kontrollor Shqyrtimesh
 
+## Tooltips for sidebar menu items.
+
+# The tooltip to show over the history icon, when history is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-history-tooltip = Hapni historikun ({ $shortcut })
+# The tooltip to show over the history icon, when history is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-history-tooltip = Mbylleni historikun ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-bookmarks-tooltip = Hapni faqerojtësit ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-bookmarks-tooltip = Mbyllni faqerojtësit ({ $shortcut })
+sidebar-menu-open-ai-chatbot-tooltip = Hapni robot IA
+sidebar-menu-close-ai-chatbot-tooltip = Mbyllni robot IA
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -133,6 +150,9 @@ sidebar-syncedtabs-title = Skeda prej pajisjesh të tjera
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = Mbylle skedën te { $deviceName }
+show-sidebars =
+    .tooltiptext = Shfaqni anështylla
+    .label = Anështylla
 
 ## Tooltips for the sidebar toolbar widget.
 
@@ -147,4 +167,24 @@ sidebar-widget-show-sidebar =
     .label = Anështylla
 sidebar-widget-hide-sidebar =
     .tooltiptext = Fshihe anështyllën
+    .label = Anështylla
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-expand-sidebar2 =
+    .tooltiptext = Zgjeroje anështyllën ({ $shortcut })
+    .label = Anështylla
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-collapse-sidebar2 =
+    .tooltiptext = Tkurre anështyllën ({ $shortcut })
+    .label = Anështylla
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-show-sidebar2 =
+    .tooltiptext = Shfaqe anështyllën ({ $shortcut })
+    .label = Anështylla
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-hide-sidebar2 =
+    .tooltiptext = Fshihe anështyllën ({ $shortcut })
     .label = Anështylla

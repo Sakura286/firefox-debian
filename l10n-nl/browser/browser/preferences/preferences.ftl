@@ -3,6 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = Websites een ‘Niet volgen’-signaal sturen om te laten weten dat u niet gevolgd wilt worden
+do-not-track-removal = We ondersteunen het ‘Niet volgen’-signaal niet meer
 do-not-track-description2 =
     .label = Stuur websites een ‘Niet-volgen’-verzoek
     .accesskey = v
@@ -153,6 +154,17 @@ ctrl-tab-recently-used-order =
     .accesskey = T
 open-new-link-as-tabs =
     .label = Koppelingen openen in tabbladen in plaats van nieuwe vensters
+    .accesskey = v
+ask-on-close-multiple-tabs =
+    .label = Vragen voor het sluiten van meerdere tabbladen
+    .accesskey = m
+# This string is used for the confirm before quitting preference.
+# Variables:
+#   $quitKey (string) - the quit keyboard shortcut, and formatted
+#                       in the same manner as it would appear,
+#                       for example, in the File menu.
+ask-on-quit-with-key =
+    .label = Vragen voor afsluiten met { $quitKey }
     .accesskey = v
 confirm-on-close-multiple-tabs =
     .label = Bevestigen voor het sluiten van meerdere tabbladen
@@ -569,8 +581,7 @@ home-prefs-shortcuts-description = Opgeslagen of bezochte websites
 home-prefs-shortcuts-by-option-sponsored =
     .label = Gesponsorde snelkoppelingen
 
-## Variables:
-##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
+## Home Section - Firefox Home Content Customization
 
 home-prefs-recommended-by-header =
     .label = Aanbevolen door { $provider }
@@ -788,6 +799,9 @@ sync-currently-syncing-creditcards = Creditcards
 sync-currently-syncing-payment-methods = Betalingsmethoden
 sync-currently-syncing-addons = Add-ons
 sync-currently-syncing-settings = Instellingen
+sync-manage-options =
+    .label = Synchronisatie beheren…
+    .accesskey = b
 sync-change-options =
     .label = Wijzigen…
     .accesskey = W
@@ -840,6 +854,13 @@ sync-engine-settings =
     .label = Instellingen
     .tooltiptext = Door u gewijzigde algemene, privacy- en beveiligingsinstellingen
     .accesskey = s
+sync-choose-what-to-sync-dialog4 =
+    .title = Beheren wat wordt gesynchroniseerd op al uw verbonden apparaten
+    .style = min-width: 36em;
+    .buttonlabelaccept = Opslaan
+    .buttonaccesskeyaccept = s
+    .buttonlabelextra2 = Verbinding verbreken…
+    .buttonaccesskeyextra2 = v
 
 ## The device name controls.
 
@@ -1290,13 +1311,34 @@ collection-description = We streven ernaar u keuzes te bieden en alleen te verza
 collection-privacy-notice = Privacyverklaring
 collection-health-report-telemetry-disabled = U staat { -vendor-short-name } niet langer toe technische en interactiegegevens vast te leggen. Alle eerdere gegevens worden binnen 30 dagen verwijderd.
 collection-health-report-telemetry-disabled-link = Meer info
+collection-usage-ping =
+    .label = Ping voor dagelijks gebruik naar { -vendor-short-name } verzenden
+    .accesskey = u
+collection-usage-ping-description = Dit helpt { -vendor-short-name } bij het schatten van actieve gebruikers.
+collection-health-report2 =
+    .label = Technische en interactiegegevens naar { -vendor-short-name } verzenden
+    .accesskey = r
 collection-health-report =
     .label = { -brand-short-name } toestaan om technische en interactiegegevens naar { -vendor-short-name } te verzenden
     .accesskey = r
 collection-health-report-link = Meer info
+collection-health-report-description = Dit helpt ons de functies, prestaties en stabiliteit van { -brand-product-name } te verbeteren.
+collection-studies2 =
+    .label = Onderzoeken installeren en uitvoeren
+collection-studies-description = Probeer functies en ideeën uit voordat ze voor iedereen beschikbaar zijn.
 collection-studies =
     .label = { -brand-short-name } toestaan om onderzoeken te installeren en uit te voeren
 collection-studies-link = { -brand-short-name }-onderzoeken weergeven
+addon-recommendations2 =
+    .label = Gepersonaliseerde extensieaanbevelingen toestaan
+addon-recommendations-description = Ontvang extensieaanbevelingen om uw surfervaring te verbeteren.
+# This message is displayed above disabled data sharing options in developer builds
+# or builds with no Telemetry support available.
+collection-health-report-disabled2 = Gegevensrapportage is uitgeschakeld voor deze buildconfiguratie.
+collection-backlogged-crash-reports2 =
+    .label = Automatisch crashrapporten verzenden
+    .accesskey = r
+collection-backlogged-crash-reports-description = Dit helpt { -vendor-short-name } problemen met de browser te analyseren en op te lossen. Rapporten kunnen persoonlijke of gevoelige gegevens bevatten.
 addon-recommendations =
     .label = { -brand-short-name } toestaan om gepersonaliseerde extensieaanbevelingen te doen
 addon-recommendations-link = Meer info

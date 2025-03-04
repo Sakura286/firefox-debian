@@ -284,6 +284,9 @@ find-more-themes = 寻找更多主题
 # used for screen readers.
 addon-options-button =
     .aria-label = 更多选项
+# Explanatory introduction to the list of recommended add-ons. The action word
+# ("recommends") in the final sentence is a link to external documentation.
+discopane-intro2 = 您可通过安装扩展和主题来定制 { -brand-product-name }，强化隐私保护、提升浏览效率、改进媒体体验、更改 { -brand-product-name } 外观，还有更多妙用。这些小型软件程序大多由第三方开发。以下是一些 { -brand-product-name } <a data-l10n-name="learn-more-trigger">推荐</a>的附加组件，它们在安全、性能、功能等方面表现优秀。
 
 ## Add-on actions
 
@@ -488,15 +491,15 @@ details-notification-softblocked = { $name } 已知会导致安全性或稳定�
 details-notification-softblocked2 =
     .message = { $name } 已知会导致安全性或稳定性问题。
 details-notification-softblocked-link = 了解详情
-details-notification-gmp-pending = { $name } 即将安装。
+details-notification-gmp-pending = “{ $name }”即将安装。
 details-notification-gmp-pending2 =
-    .message = { $name } 即将安装。
+    .message = “{ $name }”即将安装。
 
 ## Gecko Media Plugins (GMPs)
 
 plugins-gmp-license-info = 许可协议信息
 plugins-gmp-privacy-info = 隐私信息
-plugins-openh264-name = OpenH264 视频编码器，由思科系统公司提供
-plugins-openh264-description = 此插件由 Mozilla 自动安装，以遵从 WebRTC 技术标准，满足设备进行 WebRTC 通话所需要的 H.264 视频编码器。访问 http://www.openh264.org/ 可查看编码器的源代码和详细了解其实现。
+plugins-openh264-name = OpenH264 视频编解码器，由思科系统公司提供
+plugins-openh264-description = 此插件由 Mozilla 自动安装，以遵从 WebRTC 技术标准，满足设备进行 WebRTC 通话所需要的 H.264 视频编解码器。访问 http://www.openh264.org/ 可查看编解码器的源代码和详细了解其实现。
 plugins-widevine-name = Widevine 内容解密模块，由 Google 公司提供
 plugins-widevine-description = 此插件让您可播放符合加密媒体扩展（EME）规范的加密媒体内容。网站通常使用加密媒体内容来防止高质量媒体内容的非法复制。访问 https://www.w3.org/TR/encrypted-media/ 可获取加密媒体扩展（EME）的更多信息。

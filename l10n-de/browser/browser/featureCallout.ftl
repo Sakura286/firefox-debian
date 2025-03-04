@@ -64,3 +64,33 @@ split-dismiss-button-manage-settings-option-label = Einstellungen verwalten
 
 sidebar-button-callout-title = Tab-Titel in der Sidebar anzeigen
 sidebar-button-callout-subtitle = Verwenden Sie die Sidebar-Schaltfläche, um die Sidebar einzuklappen, sodass Sie Tab-Titel sehen können.
+
+## Sidebar Callout Survey Strings
+
+sidebar-callout-survey-title = Helfen Sie bei der Verbesserung von { -brand-short-name }
+sidebar-callout-survey-satisfaction-question = Wie zufrieden sind Sie mit der Sidebar-Erfahrung in { -brand-short-name }?
+sidebar-callout-survey-privacy-notice-link = Datenschutzhinweis
+sidebar-callout-survey-very-satisfied = Sehr zufrieden
+sidebar-callout-survey-satisfied = Zufrieden
+sidebar-callout-survey-neutral = Neutral
+sidebar-callout-survey-dissatisfied-2 = Unzufrieden
+sidebar-callout-survey-very-dissatisfied-2 = Sehr unzufrieden
+sidebar-callout-survey-dont-use-it = Ich verwende sie nicht
+sidebar-callout-survey-productive-question =
+    Inwieweit stimmst du folgender Aussage zu oder nicht zu:<br/>
+    „Die { -brand-short-name }-Sidebar hilft mir, produktiver zu sein“?
+sidebar-callout-survey-strongly-agree = Stimme voll zu
+sidebar-callout-survey-agree = Stimme zu
+sidebar-callout-survey-disagree = Stimme nicht zu
+sidebar-callout-survey-strongly-disagree = Stimme überhaupt nicht zu
+sidebar-callout-survey-features-question = Die folgenden Funktionen könnten der Sidebar hinzugefügt werden. Welche dieser Funktionen würde deine Produktivität in { -brand-short-name } am meisten verbessern?
+sidebar-callout-survey-split-view = Zwei beliebige Webseiten gleichzeitig anzeigen – in einer geteilten Ansicht nebeneinander
+sidebar-callout-survey-keep-website-open = Eine Webseite – wie E-Mail oder Kalender – in der Sidebar geöffnet halten, während du surfst
+sidebar-callout-survey-saved-websites-2 = Schneller Zugriff auf Ihre Lesezeichen
+sidebar-callout-survey-none-of-above = Keines der genannten
+sidebar-callout-survey-submit = Absenden
+sidebar-callout-survey-thank-you = Vielen Dank für dein Feedback!
+sidebar-genai-survey-satisfaction-question = Wie zufrieden bist du damit, Zugriff auf einen KI-Chatbot in der Sidebar zu haben?
+sidebar-genai-survey-productive-question =
+    Inwieweit stimmen Sie dieser Aussage zu oder nicht:<br/>
+    „Der KI-Chatbot in der Sidebar hilft mir, produktiver zu sein“?

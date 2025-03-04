@@ -619,6 +619,8 @@ urlbar-result-search-with-local-search-mode = { $keywords } - Nadi { $localSearc
 #  $keywords (String): the default keyword and user's set keyword if available
 #  $engine (String): the name of a search engine
 urlbar-result-search-with-engine-keywords = { $keywords } - Nadi s { $engine }
+urlbar-searchmode-dropmarker =
+    .tooltiptext = Fren amsedday n unadi
 urlbar-searchmode-bookmarks =
     .label = Ticraḍ n isebtar
 urlbar-searchmode-tabs =
@@ -976,6 +978,10 @@ unified-extensions-button-quarantined =
     .label = Isiɣzaf
     .tooltiptext = Asiɣzef
 
+## Unified extensions button when some extensions are disabled (e.g. through add-ons blocklist).
+## Note that the new line is intentionally part of the tooltip.
+
+
 ## Private browsing reset button
 
 reset-pbm-toolbar-button =
@@ -1010,6 +1016,7 @@ refresh-blocked-allow =
 popup-notification-addon-install-unsigned =
     .value = (Ur ittusenqed ara)
 popup-notification-xpinstall-prompt-learn-more = Issin ugar ɣef usbeddi n yizegrar s tɣellist
+popup-notification-xpinstall-prompt-block-url = Wali talqayt
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
     .label = Sker deg usfaylu uslig

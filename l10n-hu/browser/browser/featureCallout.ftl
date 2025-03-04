@@ -17,10 +17,10 @@ callout-firefox-view-recently-closed-title = Állítsa vissza a bezárt lapjait 
 callout-firefox-view-recently-closed-subtitle = Az összes bezárt lapja varázsütésre megjelenik itt. Sose aggódjon, ha véletlenül bezár egy webhelyet.
 callout-firefox-view-colorways-title = Adjon hozzá egy kis színt
 # "Shade" refer to different color options in each colorway.
-callout-firefox-view-colorways-subtitle = Válasszon egy Önhöz passzoló színvilágot. Csak a { -brand-product-name }ban.
+callout-firefox-view-colorways-subtitle = Válasszon egy Önhöz passzoló színvilágot. Csak a { -brand-product-name(case: "inessive") }.
 callout-firefox-view-colorways-reminder-title = Fedezze fel a legújabb színvilágainkat
 # “Shades” refers to the different color options in each colorways
-callout-firefox-view-colorways-reminder-subtitle = Színezze böngészőjét ezekkel az ikonikus árnyalatokkal, amelyeket független hangok ihlettek. Csak a { -brand-product-name }ban.
+callout-firefox-view-colorways-reminder-subtitle = Színezze böngészőjét ezekkel az ikonikus árnyalatokkal, amelyeket független hangok ihlettek. Csak a { -brand-product-name(case: "inessive") }.
 
 ## Continuous Onboarding - Firefox View: Tab pick up
 
@@ -64,6 +64,7 @@ split-dismiss-button-manage-settings-option-label = Beállítások kezelése
 
 sidebar-button-callout-title = Lapcímek megjelenítése az oldalsávban
 sidebar-button-callout-subtitle = Az oldalsáv gombjával bontsa ki az oldalsávot, így a lapok címét is láthatja.
+sidebar-button-callout-vertical-tabs = A lapok megjelenítéséhez válassza az oldalsáv gombot az eszköztáron.
 
 ## Sidebar Callout Survey Strings
 
@@ -94,3 +95,19 @@ sidebar-genai-survey-satisfaction-question = Mennyire elégedett azzal, hogy az 
 sidebar-genai-survey-productive-question =
     Mennyire ért egyet vagy nem ért egyet ezzel az állítással:<br/>
     „Az oldalsávban lévő MI csevegőbot segít abban, hogy hatékonyabb legyek”?
+unified-search-callout-title = Váltás a keresőszolgáltatások között
+unified-search-callout-subtitle = Válassza ki az adott kereséshez legmegfelelőbbet.
+unified-search-callout-primary-label = Következő
+unified-search-callout-secondary-label = Eltüntetés
+unified-search-engines-callout-title = Keresés gyorsparanccsal
+unified-search-engines-callout-subtitle = Írja be a „@” karaktert, majd egy kulcsszót az előzmények, a könyvjelzők és a lapok közti, vagy a más keresőszolgáltatással történő kereséshez.
+unified-search-engines-callout-primary-label = Megértettem
+actions-callout-title = Gyakori feladatok elvégzése vagy alapvető beállítások elérése
+# The user can type "print" and "clear" and a button will appear in the
+# search bar (e.g. Print page) the user can click to initiate the action.
+# These example text inputs correlate to the the following strings
+# (either matching the whole string, or the first word of the string).
+# "print" - quickactions-cmd-print
+# "clear" - quickactions-cmd-clearhistory
+# When localizing, ensure the translations match to ensure the action button appears as expected.
+actions-callout-subtitle = Próbáljon beírni egy műveletet, mint a „nyomtatás” az oldal kinyomtatásához, vagy a „törlés” az előzmények törléséhez.

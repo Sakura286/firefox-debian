@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = ИИ-чат-бот
 menu-view-review-checker =
     .label = Проверка отзывов
+menu-view-contextual-password-manager =
+    .label = Пароли
 sidebar-options-menu-button =
     .title = Открыть меню
 
@@ -50,6 +52,18 @@ sidebar-position-right =
     .label = Показать справа
 sidebar-vertical-tabs =
     .label = Вертикальные вкладки
+sidebar-settings =
+    .label = Настройки боковой панели
+sidebar-hide-tabs-and-sidebar =
+    .label = Скрыть вкладки и боковую панель
+sidebar-show-on-the-right =
+    .label = Переместить боковую панель вправо
+sidebar-show-on-the-left =
+    .label = Переместить боковую панель влево
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = Развернуть боковую панель при наведении
 sidebar-horizontal-tabs =
     .label = Горизонтальные вкладки
 sidebar-customize-tabs-header =
@@ -103,6 +117,8 @@ sidebar-menu-customize-label =
     .label = Настройка боковой панели
 sidebar-menu-review-checker-label =
     .label = Проверка отзывов
+sidebar-menu-contextual-password-manager-label =
+    .label = Пароли
 
 ## Tooltips for sidebar menu items.
 
@@ -125,6 +141,16 @@ sidebar-menu-close-bookmarks-tooltip = Закрыть закладки ({ $short
 sidebar-menu-open-ai-chatbot-tooltip = Открыть ИИ-чат-бот
 sidebar-menu-close-ai-chatbot-tooltip = Закрыть ИИ-чат-бот
 
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-tooltip-generic = Открыть ИИ-чат-бот ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = Открыть { $provider } ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = Закрыть ИИ-чат-бот ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = Закрыть { $provider } ({ $shortcut })
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -135,6 +161,8 @@ sidebar-menu-syncedtabs-header =
     .heading = Вкладки с других устройств
 sidebar-menu-bookmarks-header =
     .heading = Закладки
+sidebar-menu-cpm-header =
+    .heading = Пароли
 sidebar-panel-header-close-button =
     .tooltiptext = Закрыть
 
@@ -158,18 +186,6 @@ show-sidebars =
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = Развернуть боковую панель
-    .label = Боковые панели
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = Свернуть боковую панель
-    .label = Боковые панели
-sidebar-widget-show-sidebar =
-    .tooltiptext = Показать боковую панель
-    .label = Боковые панели
-sidebar-widget-hide-sidebar =
-    .tooltiptext = Скрыть боковую панель
-    .label = Боковые панели
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

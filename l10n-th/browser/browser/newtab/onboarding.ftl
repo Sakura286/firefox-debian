@@ -446,6 +446,10 @@ onboarding-checklist-sign-up = ลงทะเบียนหรือลงช�
 
 tab-groups-onboarding-feature-callout-title = ลองใช้กลุ่มแท็บเพื่อลดความยุ่งเหยิงและให้คุณมีสมาธิได้มากขึ้น
 tab-groups-onboarding-feature-callout-subtitle = จัดระเบียบได้ด้วยการลากแท็บหนึ่งไปไว้ด้านบนของอีกแท็บหนึ่งเพื่อสร้างกลุ่มแรกของคุณ
+tab-groups-onboarding-create-group-title = ค้นหากลุ่มที่เปิดอยู่ของคุณได้บนแถบแท็บหรือด้วยการค้นหากลุ่มเหล่านั้นในแถบที่อยู่
+tab-groups-onboarding-saved-groups-title = หากคุณปิดกลุ่มแท็บ คุณสามารถเปิดใหม่จากที่นี่เมื่อใดก็ได้
+tab-groups-onboarding-saved-groups-no-alltabs-button-title = ค้นหากลุ่มแท็บที่เปิดหรือปิดอยู่ของคุณได้ตลอดเวลาด้วยการค้นหาในแถบที่อยู่
+tab-groups-onboarding-dismiss = ตกลง
 
 ## Multi Profiles feature onboarding messages
 
@@ -455,3 +459,12 @@ multi-profile-spotlight-cta = สร้างโปรไฟล์
 multi-profile-callout-title = สร้างโปรไฟล์แยกกันสำหรับการทำงานและความบันเทิง
 multi-profile-callout-subtitle = โปรไฟล์ช่วยให้คุณสามารถเก็บข้อมูลการท่องเว็บ เช่น ประวัติการค้นหา และรหัสผ่าน แยกจากกันได้โดยสิ้นเชิง
 multi-profile-callout-cta = สร้างโปรไฟล์
+
+## Desktop to Mobile Adoption feature callout strings
+
+# If translating the headline is challenging, consider using a simplified alternative as a reference: 'Sync your browsing with Firefox for mobile.'
+desktop-to-mobile-headline = ดาวน์โหลด ซิงค์ แล้วไปต่อได้เลย!
+# The phrase, 'on the go', is used to describe when people are very busy and are traveling from place to place.
+desktop-to-mobile-subtitle = สแกนคิวอาร์โค้ดเพื่อดาวน์โหลด { -brand-product-name } สำหรับมือถือ เมื่อติดตั้งแล้ว ให้เลือก “ซิงค์กับมือถือ” เพื่อเข้าถึงรหัสผ่าน ที่คั่นหน้า และอีกหลายอย่างได้ทุกที่
+dismiss-button-label = ปิด
+sync-to-mobile-button-label = ซิงค์กับมือถือ

@@ -280,8 +280,11 @@ appmenuitem-monitor-title = { -monitor-brand-short-name }
 appmenuitem-monitor-description = Retzi avisos a subra de violatziones de datos
 appmenuitem-relay-title = { -relay-brand-short-name }
 appmenuitem-relay-description = Cua s'indiritzu de posta eletrònica e su nùmeru de telèfonu tuos reales
+appmenuitem-services-relay-description = Avia su pannellu de is alias de posta eletrònica
 appmenuitem-vpn-title = { -mozilla-vpn-brand-name }
 appmenuitem-vpn-description = Ampara sa faina tua in lìnia
+appmenu-services-header = Is servìtzios mios
+appmenu-other-protection-header = Proa àteras ainas de amparu dae { -vendor-short-name }:
 
 ## Profiles panel
 
@@ -293,3 +296,5 @@ appmenu-create-profile =
     .label = Profilu nou
 appmenu-edit-profile =
     .aria-label = Modifica su profilu
+appmenu-profiles-2 =
+    .label = Profilos

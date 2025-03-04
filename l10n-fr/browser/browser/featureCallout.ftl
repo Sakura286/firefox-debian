@@ -64,6 +64,7 @@ split-dismiss-button-manage-settings-option-label = Gérer les paramètres
 
 sidebar-button-callout-title = Afficher le titre des onglets dans le panneau latéral
 sidebar-button-callout-subtitle = Utilisez le bouton du panneau latéral pour développer le panneau latéral, afin de voir le titre des onglets.
+sidebar-button-callout-vertical-tabs = Pour afficher vos onglets, cliquez sur le bouton du panneau latéral dans la barre d’outils.
 
 ## Sidebar Callout Survey Strings
 
@@ -94,3 +95,19 @@ sidebar-genai-survey-satisfaction-question = Quel est votre degré de satisfacti
 sidebar-genai-survey-productive-question =
     Jusqu’à quel point êtes vous d’accord ou non avec cette affirmation :<br/>
     « Le chatbot IA dans le panneau latéral me permet d’être plus efficace » ?
+unified-search-callout-title = Changer de moteur de recherche
+unified-search-callout-subtitle = Choisissez ce qui correspond le mieux à votre recherche.
+unified-search-callout-primary-label = Suivant
+unified-search-callout-secondary-label = Fermer
+unified-search-engines-callout-title = Rechercher avec un raccourci
+unified-search-engines-callout-subtitle = Saisissez « @ » suivi d’un mot-clé pour rechercher dans votre historique, vos marque-pages, vos onglets ou avec un autre moteur de recherche.
+unified-search-engines-callout-primary-label = J’ai compris
+actions-callout-title = Effectuez des tâches courantes ou accédez aux paramètres de base
+# The user can type "print" and "clear" and a button will appear in the
+# search bar (e.g. Print page) the user can click to initiate the action.
+# These example text inputs correlate to the the following strings
+# (either matching the whole string, or the first word of the string).
+# "print" - quickactions-cmd-print
+# "clear" - quickactions-cmd-clearhistory
+# When localizing, ensure the translations match to ensure the action button appears as expected.
+actions-callout-subtitle = Essayez de saisir une action, comme « imprimer » pour imprimer une page ou « effacer » pour effacer votre historique.

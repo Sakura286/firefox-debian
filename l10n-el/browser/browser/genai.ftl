@@ -30,7 +30,7 @@ genai-settings-chat-shortcuts =
 # Prompt purpose: help users understand what a selection covers at a glance
 genai-prompts-summarize =
     .label = Περίληψη
-    .value = Κάνε περίληψη της επιλογής με ακριβή και περιεκτική γλώσσα, χρήση κεφαλίδων και λιστών με κουκκίδες στην περίληψη για να υπάρχει δυνατότητα σάρωσης. Διατήρησε τη σημασία και την ακρίβεια των δεδομένων.
+    .value = Κάνε περίληψη της επιλογής με ακριβή και περιεκτική γλώσσα, χρήση κεφαλίδων και λιστών με κουκκίδες στην περίληψη για να υπάρχει δυνατότητα σάρωσης. Διατήρησε το νόημα και την ακρίβεια των πληροφοριών.
 # Prompt purpose: make a selection easier to read
 genai-prompts-simplify =
     .label = Απλοποίηση γλώσσας
@@ -43,6 +43,10 @@ genai-prompts-quiz =
 genai-prompts-explain =
     .label = Εξήγησε αυτό
     .value = Εξήγησε τις βασικές ιδέες αυτής της επιλογής με απλές λέξεις και χρήση παραδειγμάτων.
+# Prompt purpose: writing tool that helps users with spelling and grammar mistakes and produce a response that identifies errors and rewrites the inputted text correctly
+genai-prompts-proofread =
+    .label = Έλεγχος κειμένου
+    .value = Έλεγξε το κείμενο για τυχόν ορθογραφικά και γραμματικά λάθη. Διατήρησε το νόημα και την ακρίβεια των πληροφοριών. Παρουσίασε πρώτα τη λίστα των διορθώσεων και στη συνέχεια, την τελική διορθωμένη εκδοχή του κειμένου.
 # This prompt is added to the beginning of selection prompts sent to a chatbot.
 # $tabTitle (string) - title of the webpage
 # $selection (string) - selected text
@@ -51,22 +55,27 @@ genai-prompt-prefix-selection = Βρίσκομαι στη σελίδα «{ $tabT
 ## Chatbot menu shortcuts
 
 genai-menu-ask-generic =
-    .label = Ερώτηση στο AI chatbot
+    .label = Ερώτηση στο chatbot ΤΝ
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Ερώτηση στο { $provider }
+genai-menu-remove-generic =
+    .label = Αφαίρεση chatbot ΤΝ
+# $provider (string) - name of the provider
+genai-menu-remove-provider =
+    .label = Αφαίρεση του { $provider }
 genai-input-ask-generic =
-    .placeholder = Ερώτηση στο AI chatbot…
+    .placeholder = Ερώτηση στο chatbot ΤΝ…
 # $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = Ερώτηση στο { $provider }…
 # $selectionLength (number) - selected text length
 # $maxLength (number) - max length of what can be selected
 genai-shortcuts-selected-warning-generic =
-    .heading = Το AI chatbot δεν θα λάβει την πλήρη επιλογή σας
+    .heading = Το chatbot ΤΝ δεν θα λάβει την πλήρη επιλογή σας
     .message =
         { $selectionLength ->
-           *[other] Έχετε επιλέξει περίπου { $selectionLength } χαρακτήρες. Ο αριθμός των χαρακτήρων που μπορούμε να στείλουμε στο AI chatbot είναι περίπου { $maxLength }.
+           *[other] Έχετε επιλέξει περίπου { $selectionLength } χαρακτήρες. Ο αριθμός των χαρακτήρων που μπορούμε να στείλουμε στο chatbot ΤΝ είναι περίπου { $maxLength }.
         }
 # $provider (string) - name of the provider
 # $selectionLength (number) - selected text length
@@ -82,7 +91,7 @@ genai-shortcuts-hide =
 
 ## Chatbot header
 
-genai-chatbot-title = AI chatbot
+genai-chatbot-title = Chatbot ΤΝ
 genai-header-provider-menu =
     .title = Επιλέξτε ένα chatbot
 genai-header-options-button =
@@ -94,7 +103,7 @@ genai-provider-view-details =
 genai-provider-about-chatbots =
     .label = Σχετικά με αυτά τα chatbot
 genai-options-reload-generic =
-    .label = Επαναφόρτωση AI chatbot
+    .label = Επαναφόρτωση chatbot ΤΝ
 # $provider (string) - name of the provider
 genai-options-reload-provider =
     .label = Επαναφόρτωση του { $provider }
@@ -103,13 +112,13 @@ genai-options-show-shortcut =
 genai-options-hide-shortcut =
     .label = Απόκρυψη συντόμευσης κατά την επιλογή κειμένου
 genai-options-about-chatbot =
-    .label = Σχετικά με τα ΑΙ chatbot στο { -brand-short-name }
+    .label = Σχετικά με τα chatbot ΤΝ στο { -brand-short-name }
 
 ## Chatbot onboarding
 
 genai-onboarding-header = Περιλήψεις, νέες ιδέες και πολλά άλλα κατά την περιήγηση
 # "Switch anytime" refers to allowing the user to switch to a different chatbot.
-genai-onboarding-description = Επιλέξτε ένα AI chatbot για χρήση στην πλαϊνή γραμμή του { -brand-short-name }. Θα σας εμφανίζουμε λεπτομέρειες για κάθε chatbot όταν το επιλέγετε. Αλλάξτε το ανά πάσα στιγμή. <a data-l10n-name="learn-more">Μάθετε περισσότερα</a>
+genai-onboarding-description = Επιλέξτε ένα chatbot ΤΝ για χρήση στην πλαϊνή γραμμή του { -brand-short-name }. Θα σας εμφανίζουμε λεπτομέρειες για κάθε chatbot όταν το επιλέγετε. Αλλάξτε το ανά πάσα στιγμή. <a data-l10n-name="learn-more">Μάθετε περισσότερα</a>
 genai-onboarding-primary = Συνέχεια
 genai-onboarding-secondary = Κλείσιμο
 genai-onboarding-claude-tooltip =

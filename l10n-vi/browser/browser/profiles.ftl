@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } - Chọn hồ sơ người dùng
 profile-window-heading = Chọn một hồ sơ { -brand-short-name }
 profile-window-body = Giữ công việc và duyệt web cá nhân của bạn, bao gồm những thứ như mật khẩu và dấu trang, hoàn toàn tách biệt. Hoặc tạo hồ sơ cho tất cả những người sử dụng thiết bị này.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
-    .label = Chọn một hồ sơ khi { -brand-short-name } khởi động
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = Hiển thị điều này khi { -brand-short-name } mở
+    .label = Hiện cửa sổ chọn hồ sơ khi { -brand-short-name } khởi động
 profile-window-create-profile = Tạo hồ sơ
 profile-card-edit-button =
     .title = Chỉnh sửa hồ sơ
@@ -31,8 +27,12 @@ original-profile-name = Hồ sơ gốc
 edit-profile-page-title = Sửa hồ sơ
 edit-profile-page-header = Chỉnh sửa hồ sơ của bạn
 edit-profile-page-profile-name-label = Tên hồ sơ
+edit-profile-page-theme-header-2 =
+    .label = Chủ đề
 edit-profile-page-theme-header = Chủ đề
 edit-profile-page-explore-themes = Khám phá chủ đề khác
+edit-profile-page-avatar-header-2 =
+    .label = Hình đại diện
 edit-profile-page-avatar-header = Hình đại diện
 edit-profile-page-delete-button =
     .label = Xóa
@@ -48,6 +48,8 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = Hoàn tất sửa
 profile-window-title-2 = { -brand-short-name } - Chọn một hồ sơ
+profile-window-logo =
+    .alt = Logo { -brand-short-name }
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -96,3 +98,27 @@ profiles-light-theme = Sáng
 profiles-dark-theme = Tối
 # The default system theme
 profiles-system-theme = Hệ thống
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = Sách
+briefcase-avatar-alt =
+    .alt = Cặp tài liệu
+flower-avatar-alt =
+    .alt = Hoa
+heart-avatar-alt =
+    .alt = Trái tim
+shopping-avatar-alt =
+    .alt = Giỏ hàng
+star-avatar-alt =
+    .alt = Dấu sao
+
+## Labels for default avatar icons
+
+book-avatar = Sách
+briefcase-avatar = Cặp tài liệu
+flower-avatar = Hoa
+heart-avatar = Trái tim
+shopping-avatar = Giỏ hàng
+star-avatar = Dấu sao

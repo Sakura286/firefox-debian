@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } - Brûkersprofyl kieze
 profile-window-heading = Kies in { -brand-short-name }-profyl
 profile-window-body = Hâld jo wurk en persoanlike navigaasje, ynklusyf saken lykas wachtwurden en blêdwizers, folslein skieden. Of meitsje profilen foar elkenien dy’t dit apparaat brûkt.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Kies in profyl wannear { -brand-short-name } iepene wurdt
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = Dit toane wannear’t { -brand-short-name } iepene wurdt
 profile-window-create-profile = In profyl oanmeitsje
 profile-card-edit-button =
     .title = Profyl bewurkje
@@ -31,8 +27,12 @@ original-profile-name = Oarspronklik profyl
 edit-profile-page-title = Profyl bewurkje
 edit-profile-page-header = Jo profyl bewurkje
 edit-profile-page-profile-name-label = Profylnamme
+edit-profile-page-theme-header-2 =
+    .label = Tema
 edit-profile-page-theme-header = Tema
 edit-profile-page-explore-themes = Mear tema’s ferkenne
+edit-profile-page-avatar-header-2 =
+    .label = Avatar
 edit-profile-page-avatar-header = Avatar
 edit-profile-page-delete-button =
     .label = Fuortsmite
@@ -48,6 +48,8 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = Bewurkjen foltôge
 profile-window-title-2 = { -brand-short-name } – Profyl kieze
+profile-window-logo =
+    .alt = { -brand-short-name }-logo
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -96,3 +98,27 @@ profiles-light-theme = Ljocht
 profiles-dark-theme = Donker
 # The default system theme
 profiles-system-theme = Systeem
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = Boek
+briefcase-avatar-alt =
+    .alt = Wurkmap
+flower-avatar-alt =
+    .alt = Blom
+heart-avatar-alt =
+    .alt = Hert
+shopping-avatar-alt =
+    .alt = Winkelwein
+star-avatar-alt =
+    .alt = Stjer
+
+## Labels for default avatar icons
+
+book-avatar = Boek
+briefcase-avatar = Wurkmap
+flower-avatar = Blom
+heart-avatar = Hert
+shopping-avatar = Winkelwein
+star-avatar = Stjer

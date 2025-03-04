@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } - Veldu notandasnið
 profile-window-heading = Veldu { -brand-short-name } notkunarsnið
 profile-window-body = Haltu vinnu þinni og persónulegu vafri, þar á meðal atriðum eins og lykilorðum og bókamerkjum, algjörlega aðskildum. Eða búðu til notkunarsnið fyrir alla sem nota þetta tæki.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Velja notkunarsnið þegar { -brand-short-name } opnast
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = Birta þetta þegar { -brand-short-name } opnast
 profile-window-create-profile = Búa til notkunarsnið
 profile-card-edit-button =
     .title = Breyta notkunarsniði
@@ -31,8 +27,12 @@ original-profile-name = Upprunalegt notkunarsnið
 edit-profile-page-title = Breyta notkunarsniði
 edit-profile-page-header = Breyttu notkunarsniðinu þínu
 edit-profile-page-profile-name-label = Heiti notkunarsniðs
+edit-profile-page-theme-header-2 =
+    .label = Þema
 edit-profile-page-theme-header = Þema
 edit-profile-page-explore-themes = Skoða fleiri þemu
+edit-profile-page-avatar-header-2 =
+    .label = Auðkennismynd
 edit-profile-page-avatar-header = Auðkennismynd
 edit-profile-page-delete-button =
     .label = Eyða
@@ -42,12 +42,14 @@ edit-profile-page-profile-saved = Vistað
 new-profile-page-title = Nýtt notkunarsnið
 new-profile-page-header = Sérsníddu nýja notkunarsniðið þitt
 new-profile-page-header-description = Hvert notkunarsnið heldur sínu sérstaka vafrurferli og stillingum aðskildum frá öðrum notkunarsniðum þínum. Auk þess er sjálfgefið virk ströng persónuvernd { -brand-short-name }.
-new-profile-page-learn-more = Fræðast meira
+new-profile-page-learn-more = Kanna nánar
 new-profile-page-input-placeholder =
     .placeholder = Veldu heiti á borð við „Vinna“ eða „Persónulegt“
 new-profile-page-done-button =
     .label = Búið að breyta
 profile-window-title-2 = { -brand-short-name } - Veldu notkunarsnið
+profile-window-logo =
+    .alt = { -brand-short-name }-táknmerki
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -96,3 +98,27 @@ profiles-light-theme = Ljóst
 profiles-dark-theme = Dökkt
 # The default system theme
 profiles-system-theme = Kerfi
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = Bók
+briefcase-avatar-alt =
+    .alt = Skjalataska
+flower-avatar-alt =
+    .alt = Blóm
+heart-avatar-alt =
+    .alt = Hjarta
+shopping-avatar-alt =
+    .alt = Innkaupakarfa
+star-avatar-alt =
+    .alt = Stjarna
+
+## Labels for default avatar icons
+
+book-avatar = Bók
+briefcase-avatar = Skjalataska
+flower-avatar = Blóm
+heart-avatar = Hjarta
+shopping-avatar = Innkaupakarfa
+star-avatar = Stjarna

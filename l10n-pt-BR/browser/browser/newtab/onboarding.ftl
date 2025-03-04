@@ -445,6 +445,10 @@ onboarding-checklist-sign-up = Entre na sua conta ou crie uma
 
 tab-groups-onboarding-feature-callout-title = Experimente grupos de abas para reduzir a desordem e aumentar a concentração.
 tab-groups-onboarding-feature-callout-subtitle = Organize-se arrastando uma aba sobre outra para criar seu primeiro grupo.
+tab-groups-onboarding-create-group-title = Encontre seus grupos abertos na barra de abas, ou pesquisando na barra de endereços.
+tab-groups-onboarding-saved-groups-title = Se você fechar um grupo de abas, pode reabrir aqui quando quiser.
+tab-groups-onboarding-saved-groups-no-alltabs-button-title = Encontre seus grupos de abas, abertos ou fechados, quando quiser pesquisando na barra de endereços.
+tab-groups-onboarding-dismiss = OK
 
 ## Multi Profiles feature onboarding messages
 
@@ -453,4 +457,15 @@ multi-profile-spotlight-body = Alterne facilmente entre navegação de trabalho 
 multi-profile-spotlight-cta = Criar um perfil
 multi-profile-callout-title = Crie perfis diferentes para trabalho e diversão
 multi-profile-callout-subtitle = Perfis permitem manter suas informações de navegação, como o histórico de pesquisa e as senhas, totalmente separadas.
-multi-profile-callout-cta = Criar um perfil
+multi-profile-callout-cta = Criar perfil
+
+## Desktop to Mobile Adoption feature callout strings
+
+# If translating the headline is challenging, consider using a simplified alternative as a reference: 'Sync your browsing with Firefox for mobile.'
+desktop-to-mobile-headline = Instale, sincronize e pronto!
+# The phrase, 'on the go', is used to describe when people are very busy and are traveling from place to place.
+desktop-to-mobile-subtitle = Capture o código QR para instalar o { -brand-product-name } para dispositivos móveis. Após instalar, selecione “Sincronizar com dispositivos móveis” para acessar suas senhas, favoritos e muito mais em qualquer lugar.
+dismiss-button-label = Descartar
+sync-to-mobile-button-label = Sincronização com dispositivos móveis
+desktop-to-mobile-qr-code-alt =
+    .aria-label = Código QR para baixar o { -brand-product-name } para dispositivos móveis

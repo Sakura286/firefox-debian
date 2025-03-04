@@ -2,7 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } - Aukeratu erabiltzailearen profila
 profile-window-create-profile = Sortu profila
 profile-card-edit-button =
     .title = Editatu profila
@@ -23,8 +22,12 @@ original-profile-name = Jatorrizko profila
 edit-profile-page-title = Editatu profila
 edit-profile-page-header = Editatu zure profila
 edit-profile-page-profile-name-label = Profilaren izena
+edit-profile-page-theme-header-2 =
+    .label = Itxura
 edit-profile-page-theme-header = Itxura
 edit-profile-page-explore-themes = Arakatu itxura gehiago
+edit-profile-page-avatar-header-2 =
+    .label = Abatarra
 edit-profile-page-avatar-header = Abatarra
 edit-profile-page-delete-button =
     .label = Ezabatu
@@ -55,4 +58,10 @@ delete-profile-cancel = Utzi
 delete-profile-confirm = Ezabatu
 
 ## These strings are color themes available to select from the profile selection screen. Theme names should be localized.
+
+
+## Alternative text for default profile icons
+
+
+## Labels for default avatar icons
 

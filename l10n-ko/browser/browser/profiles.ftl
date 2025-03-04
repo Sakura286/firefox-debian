@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } - 사용자 프로필 선택
 profile-window-heading = { -brand-short-name } 프로필 선택
 profile-window-body = 비밀번호와 북마크를 포함한 개인 탐색과 업무를 완전히 분리하세요. 또는 이 기기를 사용하는 모든 사람들의 프로필을 만들 수 있습니다.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = { -brand-short-name }가 열릴 때 프로필 선택
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = { -brand-short-name }가 열릴 때 표시
 profile-window-create-profile = 프로필 만들기
 profile-card-edit-button =
     .title = 프로필 편집
@@ -31,8 +27,12 @@ original-profile-name = 원본 프로필
 edit-profile-page-title = 프로필 편집
 edit-profile-page-header = 프로필 편집
 edit-profile-page-profile-name-label = 프로필 이름
+edit-profile-page-theme-header-2 =
+    .label = 테마
 edit-profile-page-theme-header = 테마
 edit-profile-page-explore-themes = 더 많은 테마 살펴보기
+edit-profile-page-avatar-header-2 =
+    .label = 아바타
 edit-profile-page-avatar-header = 아바타
 edit-profile-page-delete-button =
     .label = 삭제
@@ -48,6 +48,8 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = 편집 완료
 profile-window-title-2 = { -brand-short-name } - 프로필 선택
+profile-window-logo =
+    .alt = { -brand-short-name } 로고
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -96,3 +98,27 @@ profiles-light-theme = 밝게
 profiles-dark-theme = 어둡게
 # The default system theme
 profiles-system-theme = 시스템
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = 책
+briefcase-avatar-alt =
+    .alt = 서류 가방
+flower-avatar-alt =
+    .alt = 꽃
+heart-avatar-alt =
+    .alt = 하트
+shopping-avatar-alt =
+    .alt = 장바구니
+star-avatar-alt =
+    .alt = 별
+
+## Labels for default avatar icons
+
+book-avatar = 책
+briefcase-avatar = 서류 가방
+flower-avatar = 꽃
+heart-avatar = 하트
+shopping-avatar = 장바구니
+star-avatar = 별

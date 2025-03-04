@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = UI-klepetalnik
 menu-view-review-checker =
     .label = Pregledovalnik mnenj
+menu-view-contextual-password-manager =
+    .label = Gesla
 sidebar-options-menu-button =
     .title = Odpri meni
 
@@ -50,6 +52,18 @@ sidebar-position-right =
     .label = Prikaži na desni
 sidebar-vertical-tabs =
     .label = Navpični zavihki
+sidebar-settings =
+    .label = Nastavitve stranske vrstice
+sidebar-hide-tabs-and-sidebar =
+    .label = Skrij zavihke in stransko vrstico
+sidebar-show-on-the-right =
+    .label = Premakni stransko vrstico na desno
+sidebar-show-on-the-left =
+    .label = Premakni stransko vrstico na levo
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = Razširi stransko vrstico ob preletu z miško
 sidebar-horizontal-tabs =
     .label = Vodoravni zavihki
 sidebar-customize-tabs-header =
@@ -103,6 +117,8 @@ sidebar-menu-customize-label =
     .label = Prilagodi stransko vrstico
 sidebar-menu-review-checker-label =
     .label = Pregledovalnik mnenj
+sidebar-menu-contextual-password-manager-label =
+    .label = Gesla
 
 ## Tooltips for sidebar menu items.
 
@@ -125,6 +141,12 @@ sidebar-menu-close-bookmarks-tooltip = Zapri zaznamke ({ $shortcut })
 sidebar-menu-open-ai-chatbot-tooltip = Odpri UI-klepetalnik
 sidebar-menu-close-ai-chatbot-tooltip = Zapri UI-klepetalnik
 
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -135,6 +157,8 @@ sidebar-menu-syncedtabs-header =
     .heading = Zavihki z drugih naprav
 sidebar-menu-bookmarks-header =
     .heading = Zaznamki
+sidebar-menu-cpm-header =
+    .heading = Gesla
 sidebar-panel-header-close-button =
     .tooltiptext = Zapri
 
@@ -158,18 +182,6 @@ show-sidebars =
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = Razširi stransko vrstico
-    .label = Stranske vrstice
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = Skrči stransko vrstico
-    .label = Stranske vrstice
-sidebar-widget-show-sidebar =
-    .tooltiptext = Prikaži stransko vrstico
-    .label = Stranske vrstice
-sidebar-widget-hide-sidebar =
-    .tooltiptext = Skrij stransko vrstico
-    .label = Stranske vrstice
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

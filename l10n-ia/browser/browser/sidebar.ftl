@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = Chatbot IA
 menu-view-review-checker =
     .label = Verificator de recension
+menu-view-contextual-password-manager =
+    .label = Contrasignos
 sidebar-options-menu-button =
     .title = Aperir menu
 
@@ -50,6 +52,18 @@ sidebar-position-right =
     .label = Monstrar al dextra
 sidebar-vertical-tabs =
     .label = Schedas vertical
+sidebar-settings =
+    .label = Configurationes del barra lateral
+sidebar-hide-tabs-and-sidebar =
+    .label = Celar schedas e barra lateral
+sidebar-show-on-the-right =
+    .label = Mover le barra lateral a dextra
+sidebar-show-on-the-left =
+    .label = Mover le barra lateral a sinistra
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = Expander barra lateral al survolo
 sidebar-horizontal-tabs =
     .label = Schedas horizontal
 sidebar-customize-tabs-header =
@@ -103,6 +117,8 @@ sidebar-menu-customize-label =
     .label = Personalisar le barra lateral
 sidebar-menu-review-checker-label =
     .label = Verificator de recension
+sidebar-menu-contextual-password-manager-label =
+    .label = Contrasignos
 
 ## Tooltips for sidebar menu items.
 
@@ -125,6 +141,16 @@ sidebar-menu-close-bookmarks-tooltip = Clauder marcapaginas ({ $shortcut })
 sidebar-menu-open-ai-chatbot-tooltip = Aperir AI chatbot
 sidebar-menu-close-ai-chatbot-tooltip = Clauder AI chatbot
 
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-tooltip-generic = Aperir robot confabulator IA ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = Aperir { $provider } ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = Clauder robot confabulator IA ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = Clauder { $provider } ({ $shortcut })
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -135,6 +161,8 @@ sidebar-menu-syncedtabs-header =
     .heading = Schedas ab altere apparatos
 sidebar-menu-bookmarks-header =
     .heading = Marcapaginas
+sidebar-menu-cpm-header =
+    .heading = Contrasignos
 sidebar-panel-header-close-button =
     .tooltiptext = Clauder
 
@@ -158,18 +186,6 @@ show-sidebars =
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = Expander barra lateral
-    .label = Barras lateral
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = Collaber barra lateral
-    .label = Barras lateral
-sidebar-widget-show-sidebar =
-    .tooltiptext = Monstrar barra lateral
-    .label = Barras lateral
-sidebar-widget-hide-sidebar =
-    .tooltiptext = Celar barra lateral
-    .label = Barras lateral
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

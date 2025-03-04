@@ -214,6 +214,9 @@ tabbrowser-ctrl-tab-list-all-tabs =
         }
 
 ## Tab manager menu buttons
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
 
 tabbrowser-manager-mute-tab =
     .tooltiptext = Stlmiť zvuk na tejto karte
@@ -221,6 +224,18 @@ tabbrowser-manager-unmute-tab =
     .tooltiptext = Zapnúť zvuk na tejto karte
 tabbrowser-manager-close-tab =
     .tooltiptext = Zavrieť kartu
+# This is for tab groups that have been "saved and closed" (see tab-group-editor-action-save). It does
+# not include "deleted" tab groups (see tab-group-editor-action-delete).
+tabbrowser-manager-closed-tab-group =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — zatvorená
+tabbrowser-manager-current-window-tab-group =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — aktuálne okno
+# "Show more" is for showing all open groups from other windows, as well as saved groups. Initially,
+# we only show up to six of these groups.
+tabbrowser-manager-tab-groups-show-more =
+    .label = Zobraziť ďalšie
 
 ## Tab Groups
 
@@ -234,15 +249,28 @@ tab-group-editor-cancel =
     .accesskey = Z
 tab-group-editor-color-selector =
     .aria-label = Farba skupiny kariet
-tab-group-editor-color-selector-blue = Modrá
-tab-group-editor-color-selector-purple = Fialová
-tab-group-editor-color-selector-cyan = Azúrová
-tab-group-editor-color-selector-orange = Oranžová
-tab-group-editor-color-selector-yellow = Žltá
-tab-group-editor-color-selector-pink = Ružová
-tab-group-editor-color-selector-green = Zelená
-tab-group-editor-color-selector-gray = Sivá
-tab-group-editor-color-selector-red = Červená
+tab-group-editor-color-selector2-blue = Modrá
+    .title = Modrá
+tab-group-editor-color-selector2-purple = Fialová
+    .title = Fialová
+tab-group-editor-color-selector2-cyan = Azúrová
+    .title = Azúrová
+tab-group-editor-color-selector2-orange = Oranžová
+    .title = Oranžová
+tab-group-editor-color-selector2-yellow = Žltá
+    .title = Žltá
+tab-group-editor-color-selector2-pink = Ružová
+    .title = Ružová
+tab-group-editor-color-selector2-green = Zelená
+    .title = Zelená
+tab-group-editor-color-selector2-gray = Sivá
+    .title = Sivá
+tab-group-editor-color-selector2-red = Červená
+    .title = Červená
+# Variables:
+#  $tabGroupName (String): The name of the tab group. Defaults to the value
+#                          of tab-group-name-default.
+tab-group-description = { $tabGroupName } — Skupina kariet
 tab-group-menu-header = Skupiny kariet
 tab-context-unnamed-group =
     .label = Nepomenovaná skupina

@@ -50,6 +50,18 @@ sidebar-position-right =
     .label = მარჯვნივ ჩვენება
 sidebar-vertical-tabs =
     .label = შვეული ჩანართები
+sidebar-settings =
+    .label = გვერდითი ზოლის გამართვა
+sidebar-hide-tabs-and-sidebar =
+    .label = ჩანართების და გვერდითი ზოლის დამალვა
+sidebar-show-on-the-right =
+    .label = გვერდითი ზოლის მარჯვნივ გადატანა
+sidebar-show-on-the-left =
+    .label = გვერდითი ზოლის მარჯვნივ გადატანა
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = გვერდითი ზოლის გაშლა მაჩვენებლის გადატარებისას
 sidebar-horizontal-tabs =
     .label = თარაზული ჩანართები
 sidebar-customize-tabs-header =
@@ -125,6 +137,16 @@ sidebar-menu-close-bookmarks-tooltip = სანიშნების დახ�
 sidebar-menu-open-ai-chatbot-tooltip = AI-თანამოსაუბრის გახსნა
 sidebar-menu-close-ai-chatbot-tooltip = AI-თანამოსაუბრის დახურვა
 
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-tooltip-generic = გაიხსნას AI-თანამოსაუბრე ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = გაიხსნას { $provider } ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = დაიხუროს AI-თანამოსაუბრე ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = დაიხუროს { $provider } ({ $shortcut })
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -158,18 +180,6 @@ show-sidebars =
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = გვერდითი ზოლის გაშლა
-    .label = გვერდითი ზოლები
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = გვერდითი ზოლის ჩაკეცვა
-    .label = გვერდითი ზოლები
-sidebar-widget-show-sidebar =
-    .tooltiptext = გვერდითი ზოლის ჩვენება
-    .label = გვერდითი ზოლები
-sidebar-widget-hide-sidebar =
-    .tooltiptext = გვერდითი ზოლის დამალვა
-    .label = გვერდითი ზოლები
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

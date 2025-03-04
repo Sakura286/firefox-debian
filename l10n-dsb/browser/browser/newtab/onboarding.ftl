@@ -446,6 +446,10 @@ onboarding-checklist-sign-up = Registrěrujśo se abo pśizjawśo se pla swójog
 
 tab-groups-onboarding-feature-callout-title = Wopytajśo kupki rejtarikow za mjenjej njepórěda a wěcej fokusa
 tab-groups-onboarding-feature-callout-subtitle = Organizěrujśo se, śěgniśo jaden rejtarik górjejce na drugi, aby wašu prědnu kupku napórał.
+tab-groups-onboarding-create-group-title = Pytajśo swóje wócynjone kupli na rědce rejtarikow abo pytajśo je w adresowem pólu.
+tab-groups-onboarding-saved-groups-title = Jolic kupku rejtarikow zacynjaśo, móžośo ju how kuždy cas zasej wócyniś.
+tab-groups-onboarding-saved-groups-no-alltabs-button-title = Pytajśo kuždy cas w adresowem pólu za wócynjonymi abo zacynjonymi kupkami rejtarikow.
+tab-groups-onboarding-dismiss = W pórěźe
 
 ## Multi Profiles feature onboarding messages
 
@@ -455,3 +459,14 @@ multi-profile-spotlight-cta = Profil załožyś
 multi-profile-callout-title = Załožćo rozdźělne profile za źěło a wjasele
 multi-profile-callout-subtitle = Profile wam zmóžnjaju, waše pśeglědowańske informacije ako pytańsku historiju a gronidła dopołnje separatnje wobchowaś.
 multi-profile-callout-cta = Profil załožyś
+
+## Desktop to Mobile Adoption feature callout strings
+
+# If translating the headline is challenging, consider using a simplified alternative as a reference: 'Sync your browsing with Firefox for mobile.'
+desktop-to-mobile-headline = Ześěgniśo, synchronizěrujśo, start!
+# The phrase, 'on the go', is used to describe when people are very busy and are traveling from place to place.
+desktop-to-mobile-subtitle = Scannujśo QR-kod, aby { -brand-product-name } za mobilne rědy ześěgnuł. Gaž sćo jen instalěrował, wubjeŕśo „Z mobilnym rědom synchronizěrowaś“, aby ducy pśistup k swójim gronidłam, cytańskim znamjenjam a wěcej dostał.
+dismiss-button-label = Zachyśiś
+sync-to-mobile-button-label = Z mobilnym rědom synchronizěrowaś
+desktop-to-mobile-qr-code-alt =
+    .aria-label = QR-kod za ześěgnjenje { -brand-product-name } za mobilne rědy

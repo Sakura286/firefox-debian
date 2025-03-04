@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } – Tscherner in profil d’utilisader
 profile-window-heading = Tscherna in profil da { -brand-short-name }
 profile-window-body = Tegna dapart tia navigaziun persunala e quella professiunala, era quai che pertutga pleds-clav e segnapaginas. U creescha in profil per mintgin che utilisescha quest apparat.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Tscherner in profil cura che { -brand-short-name } s’avra
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = Mussar cun avrir { -brand-short-name }
 profile-window-create-profile = Crear in profil
 profile-card-edit-button =
     .title = Modifitgar il profil
@@ -31,8 +27,12 @@ original-profile-name = Profil original
 edit-profile-page-title = Modifitgar il profil
 edit-profile-page-header = Modifitgescha tes profil
 edit-profile-page-profile-name-label = Num dal profil
+edit-profile-page-theme-header-2 =
+    .label = Design
 edit-profile-page-theme-header = Design
 edit-profile-page-explore-themes = Scuvra ulteriurs designs
+edit-profile-page-avatar-header-2 =
+    .label = Avatar
 edit-profile-page-avatar-header = Avatar
 edit-profile-page-delete-button =
     .label = Stizzar
@@ -48,6 +48,8 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = Finì la modificaziun
 profile-window-title-2 = { -brand-short-name } – Tscherner in profil
+profile-window-logo =
+    .alt = Logo da { -brand-short-name }
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -96,3 +98,27 @@ profiles-light-theme = Cler
 profiles-dark-theme = Stgir
 # The default system theme
 profiles-system-theme = Sistem
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = Cudesch
+briefcase-avatar-alt =
+    .alt = Valischetta
+flower-avatar-alt =
+    .alt = Flur
+heart-avatar-alt =
+    .alt = Cor
+shopping-avatar-alt =
+    .alt = Charret da cumpras
+star-avatar-alt =
+    .alt = Staila
+
+## Labels for default avatar icons
+
+book-avatar = Cudesch
+briefcase-avatar = Valischetta
+flower-avatar = Flur
+heart-avatar = Cor
+shopping-avatar = Charret da cumpras
+star-avatar = Staila

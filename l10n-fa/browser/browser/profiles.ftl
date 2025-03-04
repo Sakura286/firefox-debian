@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } - انتخاب نمایه کاربری
 profile-window-heading = انتخاب نمایه { -brand-short-name }
 profile-window-body = مرورگری‌های کاری و شخصی خود، شامل گذرواژه‌ها و نشانک‌ها را کاملا جدا نگه دارید. یا نمایه‌هایی متفاوتی برای هر فردی که از این دستگاه استفاده می‌کند، ایجاد کنید.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = هنگامی که { -brand-short-name } باز می‌شود، یک نمایه انتخاب کنید.
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = هنگامی که { -brand-short-name } باز می‌شود، این را باز کنید
 profile-window-create-profile = ایجاد نمایه
 profile-card-edit-button =
     .title = ویرایش نمایه
@@ -31,8 +27,12 @@ original-profile-name = نمایه اصلی
 edit-profile-page-title = ویرایش نمایه
 edit-profile-page-header = ویرایش نمایه خود
 edit-profile-page-profile-name-label = نام نمایه
+edit-profile-page-theme-header-2 =
+    .label = پوسته
 edit-profile-page-theme-header = پوسته
 edit-profile-page-explore-themes = جستجوی پوسته‌های بیشتر
+edit-profile-page-avatar-header-2 =
+    .label = چهرک
 edit-profile-page-avatar-header = چهرک
 edit-profile-page-delete-button =
     .label = حذف
@@ -96,3 +96,9 @@ profiles-light-theme = روشن
 profiles-dark-theme = تیره
 # The default system theme
 profiles-system-theme = سیستم
+
+## Alternative text for default profile icons
+
+
+## Labels for default avatar icons
+

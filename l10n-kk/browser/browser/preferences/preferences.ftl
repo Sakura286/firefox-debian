@@ -225,6 +225,15 @@ containers-remove-cancel-button = Бұл контейнерді өшірмеу
 settings-tabs-show-image-in-preview =
     .label = Бетке курсорды апарған кезде суреттің алдын ала қарауын көрсету
     .accessKey = с
+browser-layout-header = Браузер жаймасы
+browser-layout-horizontal-tabs =
+    .label = Горизонталды беттер
+browser-layout-horizontal-tabs-desc = Браузердің жоғарғы жағында көрсету
+browser-layout-vertical-tabs =
+    .label = Вертикалды беттер
+browser-layout-vertical-tabs-desc = Жанында, бүйірлік панельде көрсету
+browser-layout-show-sidebar =
+    .label = Бүйір панелін көрсету
 
 ## General Section - Language & Appearance
 
@@ -1315,9 +1324,21 @@ collection-health-report =
     .label = { -brand-short-name } үшін { -vendor-short-name } адресіне техникалық және әрекеттесу деректерін жіберуді рұқсат ету
     .accesskey = р
 collection-health-report-link = Көбірек білу
+collection-studies2 =
+    .label = Зерттеулерді орнату және жөнелту
+collection-studies-description = Мүмкіндіктер мен идеяларды барлығына шығарар алдында қолданып көріңіз.
 collection-studies =
     .label = { -brand-short-name } үшін зерттеулерді орнатып, орындауды рұқсат ету
 collection-studies-link = { -brand-short-name } зерттеулерін қарау
+addon-recommendations2 =
+    .label = Жекелендірілген кеңейу ұсыныстарына рұқсат ету
+# This message is displayed above disabled data sharing options in developer builds
+# or builds with no Telemetry support available.
+collection-health-report-disabled2 = Деректер есептемесін беру бұл жинақта сөндірілген.
+collection-backlogged-crash-reports2 =
+    .label = Құлау хабарламаларын автоматты түрде жіберу
+    .accesskey = л
+collection-backlogged-crash-reports-description = Бұл { -vendor-short-name } үшін браузердегі ақауларды диагностикалауға және түзетуге мүмкіндік береді. Есептемелер жеке немесе сезімтал деректерді қамтуы мүмкін.
 addon-recommendations =
     .label = { -brand-short-name } үшін жекеленген кеңейтулер ұсыныстарын жасауға рұқсат ету
 addon-recommendations-link = Көбірек білу

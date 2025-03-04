@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } - Επιλογή προφίλ χρήστη
 profile-window-heading = Επιλέξτε ένα προφίλ του { -brand-short-name }
 profile-window-body = Διαχωρίστε την επαγγελματική από την προσωπική περιήγηση, συμπεριλαμβανομένων των κωδικών πρόσβασης και των σελιδοδεικτών. Ή δημιουργήστε προφίλ για όλους τους χρήστες αυτής της συσκευής.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
-    .label = Επιλέξτε ένα προφίλ κατά το άνοιγμα του { -brand-short-name }
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = Εμφάνιση κατά το άνοιγμα του { -brand-short-name }
+    .label = Επιλογή προφίλ κατά το άνοιγμα του { -brand-short-name }
 profile-window-create-profile = Δημιουργία προφίλ
 profile-card-edit-button =
     .title = Επεξεργασία προφίλ
@@ -31,9 +27,13 @@ original-profile-name = Αρχικό προφίλ
 edit-profile-page-title = Επεξεργασία προφίλ
 edit-profile-page-header = Επεξεργαστείτε το προφίλ σας
 edit-profile-page-profile-name-label = Όνομα προφίλ
+edit-profile-page-theme-header-2 =
+    .label = Θέμα
 edit-profile-page-theme-header = Θέμα
 edit-profile-page-explore-themes = Εξερευνήστε περισσότερα θέματα
-edit-profile-page-avatar-header = Εικόνα χρήστη
+edit-profile-page-avatar-header-2 =
+    .label = Εικόνα προφίλ
+edit-profile-page-avatar-header = Εικόνα προφίλ
 edit-profile-page-delete-button =
     .label = Διαγραφή
 edit-profile-page-no-name = Δώστε ένα όνομα στο προφίλ για να το βρείτε πιο εύκολα αργότερα. Μπορείτε να το μετονομάσετε ανά πάσα στιγμή.
@@ -48,6 +48,8 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = Τέλος επεξεργασίας
 profile-window-title-2 = { -brand-short-name } - Επιλογή προφίλ
+profile-window-logo =
+    .alt = Λογότυπο { -brand-short-name }
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -77,7 +79,7 @@ delete-profile-confirm = Διαγραφή
 ## These strings are color themes available to select from the profile selection screen. Theme names should be localized.
 
 # This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
-profiles-marigold-theme = Marigold
+profiles-marigold-theme = Κατιφές
 # This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-lavender-theme = Λεβάντα
 # This light theme features very pale green tones. Its name evokes the color of pale green lichen from the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
@@ -87,12 +89,36 @@ profiles-magnolia-theme = Μανόλια
 # Ocean is a dark theme that features very dark blues and black. Its name evokes the color of the deep ocean water. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-ocean-theme = Ωκεανός
 # This dark theme features warm oranges, dark mahogany browns, and earthy red/brown colors. The name evokes the earthy colors of terracotta tile. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
-profiles-terracotta-theme = Τερακότα
+profiles-terracotta-theme = Κεραμιδί
 # This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-moss-theme = Βρύα
 # The default light theme
-profiles-light-theme = Φωτεινό
+profiles-light-theme = Ανοιχτόχρωμο
 # The default dark theme
 profiles-dark-theme = Σκοτεινό
 # The default system theme
-profiles-system-theme = Συστήματος
+profiles-system-theme = Σύστημα
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = Βιβλίο
+briefcase-avatar-alt =
+    .alt = Χαρτοφύλακας
+flower-avatar-alt =
+    .alt = Λουλούδι
+heart-avatar-alt =
+    .alt = Καρδιά
+shopping-avatar-alt =
+    .alt = Καλάθι αγορών
+star-avatar-alt =
+    .alt = Αστέρι
+
+## Labels for default avatar icons
+
+book-avatar = Βιβλίο
+briefcase-avatar = Χαρτοφύλακας
+flower-avatar = Λουλούδι
+heart-avatar = Καρδιά
+shopping-avatar = Καλάθι αγορών
+star-avatar = Αστέρι

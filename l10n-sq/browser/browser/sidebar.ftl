@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = Robot IA Fjalosjesh
 menu-view-review-checker =
     .label = Kontrollor Shqyrtimesh
+menu-view-contextual-password-manager =
+    .label = Fjalëkalime
 sidebar-options-menu-button =
     .title = Hape menunë
 
@@ -50,6 +52,18 @@ sidebar-position-right =
     .label = Shfaqe djathtas
 sidebar-vertical-tabs =
     .label = Skeda vertikale
+sidebar-settings =
+    .label = Rregullime anështylle
+sidebar-hide-tabs-and-sidebar =
+    .label = Fshih skeda dhe anështyllë
+sidebar-show-on-the-right =
+    .label = Shpjere anështyllën djathtas
+sidebar-show-on-the-left =
+    .label = Shpjere anështyllën majtas
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = Zgjeroje anështyllën, kur i kalohet kursori përsipër
 sidebar-horizontal-tabs =
     .label = Skeda horizontale
 sidebar-customize-tabs-header =
@@ -103,6 +117,8 @@ sidebar-menu-customize-label =
     .label = Përshtatni anështyllën
 sidebar-menu-review-checker-label =
     .label = Kontrollor Shqyrtimesh
+sidebar-menu-contextual-password-manager-label =
+    .label = Fjalëkalime
 
 ## Tooltips for sidebar menu items.
 
@@ -125,6 +141,16 @@ sidebar-menu-close-bookmarks-tooltip = Mbyllni faqerojtësit ({ $shortcut })
 sidebar-menu-open-ai-chatbot-tooltip = Hapni robot IA
 sidebar-menu-close-ai-chatbot-tooltip = Mbyllni robot IA
 
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-tooltip-generic = Hapni robot IA fjalosjeje ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = Hapni { $provider } ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = Mbylleni robotin IA të fjalosjes ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = Mbylleni { $provider } ({ $shortcut })
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -133,6 +159,10 @@ sidebar-menu-history-header =
     .heading = Historik
 sidebar-menu-syncedtabs-header =
     .heading = Skeda prej pajisjesh të tjera
+sidebar-menu-bookmarks-header =
+    .heading = Faqerojtës
+sidebar-menu-cpm-header =
+    .heading = Fjalëkalime
 sidebar-panel-header-close-button =
     .tooltiptext = Mbylle
 
@@ -156,18 +186,6 @@ show-sidebars =
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = Zgjeroje anështyllën
-    .label = Anështylla
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = Tkurre anështyllën
-    .label = Anështylla
-sidebar-widget-show-sidebar =
-    .tooltiptext = Shfaqe anështyllën
-    .label = Anështylla
-sidebar-widget-hide-sidebar =
-    .tooltiptext = Fshihe anështyllën
-    .label = Anështylla
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

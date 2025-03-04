@@ -199,6 +199,7 @@ profiler-popup-presets-power-description = Preestablecido para investigar erros 
 # "Power" is used in the sense of energy (electricity used by the computer).
 profiler-popup-presets-power-label =
     .label = Enerxía
+profiler-popup-presets-debug-description = Predefinido para a depuración en { -brand-shorter-name }. Alta sobrecarga, non o uses para traballos de rendemento, senón para centrarte na comprensión do comportamento do navegador.
 profiler-popup-presets-debug-label =
     .label = Depurar
 profiler-popup-presets-custom-label =
@@ -279,8 +280,11 @@ appmenuitem-monitor-title = { -monitor-brand-short-name }
 appmenuitem-monitor-description = Recibir alertas sobre filtracións de datos
 appmenuitem-relay-title = { -relay-brand-short-name }
 appmenuitem-relay-description = Oculte o seu correo electrónico e teléfono reais
+appmenuitem-services-relay-description = Inicia o panel de máscaras de correo electrónico
 appmenuitem-vpn-title = { -mozilla-vpn-brand-name }
 appmenuitem-vpn-description = Protexa a súa actividade en liña
+appmenu-services-header = Os meus servizos
+appmenu-other-protection-header = Proba outras ferramentas de protección de { -vendor-short-name }:
 
 ## Profiles panel
 
@@ -292,3 +296,5 @@ appmenu-create-profile =
     .label = Novo perfil
 appmenu-edit-profile =
     .aria-label = Editar perfil
+appmenu-profiles-2 =
+    .label = Perfís

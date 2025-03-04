@@ -192,6 +192,9 @@ tabbrowser-ctrl-tab-list-all-tabs =
     .label = Enumerar tut ils { $tabCount } tabs
 
 ## Tab manager menu buttons
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
 
 tabbrowser-manager-mute-tab =
     .tooltiptext = Deactivar il tun dal tab
@@ -199,6 +202,18 @@ tabbrowser-manager-unmute-tab =
     .tooltiptext = Reactivar il tun dal tab
 tabbrowser-manager-close-tab =
     .tooltiptext = Serrar il tab
+# This is for tab groups that have been "saved and closed" (see tab-group-editor-action-save). It does
+# not include "deleted" tab groups (see tab-group-editor-action-delete).
+tabbrowser-manager-closed-tab-group =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } – Serrà
+tabbrowser-manager-current-window-tab-group =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } – Fanestra actuala
+# "Show more" is for showing all open groups from other windows, as well as saved groups. Initially,
+# we only show up to six of these groups.
+tabbrowser-manager-tab-groups-show-more =
+    .label = Mussar dapli
 
 ## Tab Groups
 
@@ -212,15 +227,28 @@ tab-group-editor-cancel =
     .accesskey = I
 tab-group-editor-color-selector =
     .aria-label = Colur da la gruppa da tabs
-tab-group-editor-color-selector-blue = Blau
-tab-group-editor-color-selector-purple = Violet
-tab-group-editor-color-selector-cyan = Cian
-tab-group-editor-color-selector-orange = Oransch
-tab-group-editor-color-selector-yellow = Mellen
-tab-group-editor-color-selector-pink = Rosa
-tab-group-editor-color-selector-green = Verd
-tab-group-editor-color-selector-gray = Grisch
-tab-group-editor-color-selector-red = Cotschen
+tab-group-editor-color-selector2-blue = Blau
+    .title = Blau
+tab-group-editor-color-selector2-purple = Violet
+    .title = Violet
+tab-group-editor-color-selector2-cyan = Cian
+    .title = Cian
+tab-group-editor-color-selector2-orange = Oransch
+    .title = Oransch
+tab-group-editor-color-selector2-yellow = Mellen
+    .title = Mellen
+tab-group-editor-color-selector2-pink = Rosa
+    .title = Rosa
+tab-group-editor-color-selector2-green = Verd
+    .title = Verd
+tab-group-editor-color-selector2-gray = Grisch
+    .title = Grisch
+tab-group-editor-color-selector2-red = Cotschen
+    .title = Cotschen
+# Variables:
+#  $tabGroupName (String): The name of the tab group. Defaults to the value
+#                          of tab-group-name-default.
+tab-group-description = { $tabGroupName } – Gruppa da tabs
 tab-group-menu-header = Gruppas da tabs
 tab-context-unnamed-group =
     .label = Gruppa senza num

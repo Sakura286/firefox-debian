@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } — Scelta del profilo utente
 profile-window-heading = Scegli un profilo di { -brand-short-name }
 profile-window-body = Mantieni separate le attività lavorative da quelle personali durante la navigazione, inclusi dettagli come password e segnalibri. Puoi anche creare un profilo per ogni persona che utilizza questo dispositivo.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Scegli un profilo all’apertura di { -brand-short-name }
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = Mostra all’apertura di { -brand-short-name }
 profile-window-create-profile = Crea un profilo
 profile-card-edit-button =
     .title = Modifica profilo
@@ -31,8 +27,12 @@ original-profile-name = Profilo originale
 edit-profile-page-title = Modifica profilo
 edit-profile-page-header = Modifica il tuo profilo
 edit-profile-page-profile-name-label = Nome del profilo
+edit-profile-page-theme-header-2 =
+    .label = Tema
 edit-profile-page-theme-header = Tema
 edit-profile-page-explore-themes = Esplora altri temi
+edit-profile-page-avatar-header-2 =
+    .label = Icona
 edit-profile-page-avatar-header = Icona
 edit-profile-page-delete-button =
     .label = Elimina
@@ -48,6 +48,8 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = Modifica completata
 profile-window-title-2 = { -brand-short-name } - Scelta del profilo
+profile-window-logo =
+    .alt = Logo di { -brand-short-name }
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -96,3 +98,28 @@ profiles-light-theme = Chiaro
 profiles-dark-theme = Scuro
 # The default system theme
 profiles-system-theme = Sistema
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = Libro
+briefcase-avatar-alt =
+    .alt = Valigetta
+flower-avatar-alt =
+    .alt = Fiore
+heart-avatar-alt =
+    .alt = Cuore
+shopping-avatar-alt =
+    .alt = Carrello
+star-avatar-alt =
+    .alt = Stella
+
+## Labels for default avatar icons
+
+book-avatar = Libro
+briefcase-avatar = Valigetta
+flower-avatar = Fiore
+heart-avatar = Cuore
+shopping-avatar = Carrello
+star-avatar = Stella
+

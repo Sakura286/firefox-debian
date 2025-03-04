@@ -3,7 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 menu-view-genai-chat =
-    .label = บอตสนทนา AI
+    .label = แชทบอต AI
 menu-view-review-checker =
     .label = เครื่องมือตรวจสอบบทวิจารณ์
 sidebar-options-menu-button =
@@ -50,6 +50,18 @@ sidebar-position-right =
     .label = แสดงทางด้านขวา
 sidebar-vertical-tabs =
     .label = แท็บแนวตั้ง
+sidebar-settings =
+    .label = การตั้งค่าแถบข้าง
+sidebar-hide-tabs-and-sidebar =
+    .label = ซ่อนแท็บและแถบข้าง
+sidebar-show-on-the-right =
+    .label = ย้ายแถบข้างไปด้านขวา
+sidebar-show-on-the-left =
+    .label = ย้ายแถบข้างไปด้านซ้าย
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = ขยายแถบข้างเมื่อเลื่อนเมาส์ไปวางแช่
 sidebar-horizontal-tabs =
     .label = แท็บแนวนอน
 sidebar-customize-tabs-header =
@@ -92,7 +104,7 @@ sidebar-history-context-menu-delete-page =
 ## Labels for sidebar menu items.
 
 sidebar-menu-genai-chat-label =
-    .label = บอตสนทนา AI
+    .label = แชทบอต AI
 sidebar-menu-history-label =
     .label = ประวัติ
 sidebar-menu-synced-tabs-label =
@@ -122,8 +134,18 @@ sidebar-menu-open-bookmarks-tooltip = เปิดที่คั่นหน้
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-close-bookmarks-tooltip = ปิดที่คั่นหน้า ({ $shortcut })
-sidebar-menu-open-ai-chatbot-tooltip = เปิดบอตสนทนา AI
-sidebar-menu-close-ai-chatbot-tooltip = ปิดบอตสนทนา AI
+sidebar-menu-open-ai-chatbot-tooltip = เปิดแชทบอต AI
+sidebar-menu-close-ai-chatbot-tooltip = ปิดแชทบอต AI
+
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-tooltip-generic = เปิดแชทบอต AI ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = เปิด { $provider } ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = ปิดแชทบอต AI ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = ปิด { $provider } ({ $shortcut })
 
 ## Headings for sidebar menu panels.
 
@@ -133,6 +155,8 @@ sidebar-menu-history-header =
     .heading = ประวัติ
 sidebar-menu-syncedtabs-header =
     .heading = แท็บจากอุปกรณ์อื่น ๆ
+sidebar-menu-bookmarks-header =
+    .heading = ที่คั่นหน้า
 sidebar-panel-header-close-button =
     .tooltiptext = ปิด
 
@@ -156,18 +180,6 @@ show-sidebars =
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = ขยายแถบข้าง
-    .label = แถบข้าง
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = ยุบแถบข้าง
-    .label = แถบข้าง
-sidebar-widget-show-sidebar =
-    .tooltiptext = แสดงแถบข้าง
-    .label = แถบข้าง
-sidebar-widget-hide-sidebar =
-    .tooltiptext = ซ่อนแถบข้าง
-    .label = แถบข้าง
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

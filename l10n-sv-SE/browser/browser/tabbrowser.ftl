@@ -190,6 +190,9 @@ tabbrowser-ctrl-tab-list-all-tabs =
     .label = Lista alla { $tabCount } flikar
 
 ## Tab manager menu buttons
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
 
 tabbrowser-manager-mute-tab =
     .tooltiptext = Ljud av för flik
@@ -197,6 +200,18 @@ tabbrowser-manager-unmute-tab =
     .tooltiptext = Ljud på för flik
 tabbrowser-manager-close-tab =
     .tooltiptext = Stäng flik
+# This is for tab groups that have been "saved and closed" (see tab-group-editor-action-save). It does
+# not include "deleted" tab groups (see tab-group-editor-action-delete).
+tabbrowser-manager-closed-tab-group =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — Stängd
+tabbrowser-manager-current-window-tab-group =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — Aktuellt fönster
+# "Show more" is for showing all open groups from other windows, as well as saved groups. Initially,
+# we only show up to six of these groups.
+tabbrowser-manager-tab-groups-show-more =
+    .label = Visa mer
 
 ## Tab Groups
 
@@ -210,15 +225,28 @@ tab-group-editor-cancel =
     .accesskey = A
 tab-group-editor-color-selector =
     .aria-label = Färg på flikgrupp
-tab-group-editor-color-selector-blue = Blå
-tab-group-editor-color-selector-purple = Lila
-tab-group-editor-color-selector-cyan = Cyan
-tab-group-editor-color-selector-orange = Orange
-tab-group-editor-color-selector-yellow = Gul
-tab-group-editor-color-selector-pink = Rosa
-tab-group-editor-color-selector-green = Grön
-tab-group-editor-color-selector-gray = Grå
-tab-group-editor-color-selector-red = Röd
+tab-group-editor-color-selector2-blue = Blå
+    .title = Blå
+tab-group-editor-color-selector2-purple = Lila
+    .title = Lila
+tab-group-editor-color-selector2-cyan = Cyan
+    .title = Cyan
+tab-group-editor-color-selector2-orange = Orange
+    .title = Orange
+tab-group-editor-color-selector2-yellow = Gul
+    .title = Gul
+tab-group-editor-color-selector2-pink = Rosa
+    .title = Rosa
+tab-group-editor-color-selector2-green = Grön
+    .title = Grön
+tab-group-editor-color-selector2-gray = Grå
+    .title = Grå
+tab-group-editor-color-selector2-red = Röd
+    .title = Röd
+# Variables:
+#  $tabGroupName (String): The name of the tab group. Defaults to the value
+#                          of tab-group-name-default.
+tab-group-description = { $tabGroupName } — Flikgrupp
 tab-group-menu-header = Flikgrupper
 tab-context-unnamed-group =
     .label = Namnlös grupp

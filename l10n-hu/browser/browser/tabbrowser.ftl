@@ -74,6 +74,13 @@ tabbrowser-unblock-tab-audio-tooltip =
 
 ## Tooltips for tab audio control
 
+tabbrowser-unmute-tab-audio-aria-label =
+    .aria-label = Lap visszahangosítása
+tabbrowser-mute-tab-audio-aria-label =
+    .aria-label = Lap némítása
+# Used to unblock a tab with audio from autoplaying
+tabbrowser-unblock-tab-audio-aria-label =
+    .aria-label = Lap lejátszása
 
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
@@ -185,6 +192,9 @@ tabbrowser-ctrl-tab-list-all-tabs =
     .label = Minden lap ({ $tabCount }) felsorolása
 
 ## Tab manager menu buttons
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
 
 tabbrowser-manager-mute-tab =
     .tooltiptext = Lap némítása
@@ -192,6 +202,18 @@ tabbrowser-manager-unmute-tab =
     .tooltiptext = Lap visszahangosítása
 tabbrowser-manager-close-tab =
     .tooltiptext = Lap bezárása
+# This is for tab groups that have been "saved and closed" (see tab-group-editor-action-save). It does
+# not include "deleted" tab groups (see tab-group-editor-action-delete).
+tabbrowser-manager-closed-tab-group =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } – Bezárva
+tabbrowser-manager-current-window-tab-group =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } – Jelenlegi ablak
+# "Show more" is for showing all open groups from other windows, as well as saved groups. Initially,
+# we only show up to six of these groups.
+tabbrowser-manager-tab-groups-show-more =
+    .label = Több megjelenítése
 
 ## Tab Groups
 
@@ -203,6 +225,30 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = Mégse
     .accesskey = M
+tab-group-editor-color-selector =
+    .aria-label = Lapcsoport színe
+tab-group-editor-color-selector2-blue = Kék
+    .title = Kék
+tab-group-editor-color-selector2-purple = Lila
+    .title = Lila
+tab-group-editor-color-selector2-cyan = Cián
+    .title = Cián
+tab-group-editor-color-selector2-orange = Narancs
+    .title = Narancs
+tab-group-editor-color-selector2-yellow = Sárga
+    .title = Sárga
+tab-group-editor-color-selector2-pink = Rózsaszín
+    .title = Rózsaszín
+tab-group-editor-color-selector2-green = Zöld
+    .title = Zöld
+tab-group-editor-color-selector2-gray = Szürke
+    .title = Szürke
+tab-group-editor-color-selector2-red = Vörös
+    .title = Vörös
+# Variables:
+#  $tabGroupName (String): The name of the tab group. Defaults to the value
+#                          of tab-group-name-default.
+tab-group-description = { $tabGroupName } – lapcsoport
 tab-group-menu-header = Lapcsoportok
 tab-context-unnamed-group =
     .label = Névtelen csoport

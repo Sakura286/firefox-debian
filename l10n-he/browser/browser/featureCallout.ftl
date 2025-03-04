@@ -49,6 +49,7 @@ split-dismiss-button-manage-settings-option-label = ניהול הגדרות
 
 sidebar-button-callout-title = הצגת כותרות של לשוניות בסרגל הצד
 sidebar-button-callout-subtitle = ניתן להשתמש בכפתור סרגל הצד כדי להרחב את סרגל הצד, כדי שיהיה באפשרותך לראות את הכותרות של הלשוניות.
+sidebar-button-callout-vertical-tabs = כדי לצפות בלשוניות שלך, יש לבחור בכפתור סרגל הצד בסרגל הכלים.
 
 ## Sidebar Callout Survey Strings
 
@@ -79,3 +80,19 @@ sidebar-genai-survey-satisfaction-question = עד כמה הינך מרוצה מ�
 sidebar-genai-survey-productive-question =
     באיזו מידה היית נוטה להסכים או לא להסכים עם הצהרה זו:<br/>
     ״צ’אט בוט AI בסרגל הצד מסייע לי להיות יותר פרודקטיבי״?
+unified-search-callout-title = מעבר בין מנועי חיפוש
+unified-search-callout-subtitle = באפשרותך לבחור במה שהכי מתאים לחיפוש הספציפי שלך.
+unified-search-callout-primary-label = הבא
+unified-search-callout-secondary-label = סגירה
+unified-search-engines-callout-title = חיפוש באמצעות קיצור דרך
+unified-search-engines-callout-subtitle = יש להקליד ״@״ ואחריו מילת מפתח כדי לחפש בהיסטוריה, בסימניות ובלשוניות שלך, או באמצעות מנוע חיפוש אחר.
+unified-search-engines-callout-primary-label = הבנתי
+actions-callout-title = השלמת משימות נפוצות או קבלת גישה להגדרות בסיסיות
+# The user can type "print" and "clear" and a button will appear in the
+# search bar (e.g. Print page) the user can click to initiate the action.
+# These example text inputs correlate to the the following strings
+# (either matching the whole string, or the first word of the string).
+# "print" - quickactions-cmd-print
+# "clear" - quickactions-cmd-clearhistory
+# When localizing, ensure the translations match to ensure the action button appears as expected.
+actions-callout-subtitle = ניתן לנסות להקליד פעולה כמו ״הדפס״ או ״הדפסה״ כדי להדפיס עמוד, או ״ניקוי״ כדי למחוק את ההיסטוריה שלך.

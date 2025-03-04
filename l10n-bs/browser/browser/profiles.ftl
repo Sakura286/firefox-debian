@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } - Izaberite korisnički profil
 profile-window-heading = Odaberite { -brand-short-name } profil
 profile-window-body = Neka vaše radno i lično pregledavanje, uključujući stvari kao što su lozinke i zabilješke, budu potpuno odvojene. Ili kreirajte profile za sve koji koriste ovaj uređaj.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Odaberite profil kada se { -brand-short-name } otvori
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = Prikaži ovo kada se { -brand-short-name } otvori
 profile-window-create-profile = Kreirajte profil
 profile-card-edit-button =
     .title = Uredi profil
@@ -31,8 +27,12 @@ original-profile-name = Originalni profil
 edit-profile-page-title = Uredi profil
 edit-profile-page-header = Uredite svoj profil
 edit-profile-page-profile-name-label = Ime profila
+edit-profile-page-theme-header-2 =
+    .label = Tema
 edit-profile-page-theme-header = Tema
 edit-profile-page-explore-themes = Istražite više tema
+edit-profile-page-avatar-header-2 =
+    .label = Avatar
 edit-profile-page-avatar-header = Avatar
 edit-profile-page-delete-button =
     .label = Izbriši
@@ -96,3 +96,9 @@ profiles-light-theme = Svijetla
 profiles-dark-theme = Tamna
 # The default system theme
 profiles-system-theme = Sistem
+
+## Alternative text for default profile icons
+
+
+## Labels for default avatar icons
+

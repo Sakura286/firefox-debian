@@ -311,6 +311,12 @@ newtab-custom-settings = 管理更多设置
 
 newtab-wallpaper-title = 壁纸
 newtab-wallpaper-reset = 重置为默认设置
+newtab-wallpaper-upload-image = 上传图像
+newtab-wallpaper-custom-color = 选择颜色
+# Variables
+#   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
+newtab-wallpaper-error-max-file-size = 图像超出文件大小上限（{ $file_size }MB），请尝试上传较小的文件。
+newtab-wallpaper-error-file-type = 无法上传文件，请尝试使用其他文件类型。
 newtab-wallpaper-light-red-panda = 小熊猫
 newtab-wallpaper-light-mountain = 白山山脉
 newtab-wallpaper-light-sky = 漂浮着粉紫色云的天空
@@ -354,8 +360,12 @@ newtab-wallpaper-abstract-purple = 紫色形状
 newtab-wallpaper-abstract-orange = 橙色形状
 newtab-wallpaper-gradient-orange = 橙粉渐变
 newtab-wallpaper-abstract-blue-purple = 蓝紫渐变
+newtab-wallpaper-abstract-white-curves = 白色带阴影曲线
+newtab-wallpaper-abstract-purple-green = 紫绿光渐变
+newtab-wallpaper-abstract-blue-purple-waves = 蓝色和紫色的波浪形状
+newtab-wallpaper-abstract-black-waves = 黑色波浪形状
 
-## Photographs
+## Celestial
 
 newtab-wallpaper-category-title-photographs = 摄影
 newtab-wallpaper-beach-at-sunrise = 海滩日出
@@ -364,6 +374,12 @@ newtab-wallpaper-storm-sky = 电闪雷鸣
 newtab-wallpaper-sky-with-pink-clouds = 飘着粉色云朵的天空
 newtab-wallpaper-red-panda-yawns-in-a-tree = 在树上打哈欠的小熊猫
 newtab-wallpaper-white-mountains = 皑白山脉
+newtab-wallpaper-hot-air-balloons = 白天各种颜色的热气球
+newtab-wallpaper-starry-canyon = 蓝色星空
+newtab-wallpaper-suspension-bridge = 白天时的灰色全悬索桥照片
+newtab-wallpaper-sand-dunes = 白色沙丘
+newtab-wallpaper-palm-trees = 魔术光下的椰子树侧影
+newtab-wallpaper-forest-trees = 浓雾掩映的树木
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
@@ -378,6 +394,19 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .title = { -newtab-wallpaper-feature-highlight-header }
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
+
+## Celestial
+
+# “Celestial” referring to astronomy; positioned in or relating to the sky,
+# or outer space as observed in astronomy.
+# Not to be confused with religious definition of the word.
+newtab-wallpaper-category-title-celestial = 天体
+newtab-wallpaper-celestial-lunar-eclipse = 月食
+newtab-wallpaper-celestial-earth-night = 从近地轨道拍摄的夜晚照片
+newtab-wallpaper-celestial-starry-sky = 星空
+newtab-wallpaper-celestial-eclipse-time-lapse = 月食延时照片
+newtab-wallpaper-celestial-black-hole = 黑洞星空图
+newtab-wallpaper-celestial-river = 河流卫星图
 
 ## New Tab Weather
 
@@ -473,13 +502,22 @@ newtab-section-confirm-block-section-p1 = 确定要屏蔽此部分吗？
 newtab-section-confirm-block-section-p2 = 将不再向您推送被屏蔽的部分。
 newtab-section-block-section-button = 屏蔽此部分
 newtab-section-cancel-button = 暂时不要
+newtab-section-confirm-block-topic-p1 = 确定要屏蔽此主题吗？
+newtab-section-confirm-block-topic-p2 = 将不再向您推送被屏蔽的主题。
+# Variables:
+#   $topic (string) - Name of topic that user is blocking
+newtab-section-block-topic-button = 屏蔽“{ $topic }”
 
 ## Panel in the Customize menu section to manage followed and blocked topics
 
 newtab-section-mangage-topics-title = 主题
+newtab-section-manage-topics-button-v2 =
+    .label = 管理主题
+newtab-section-mangage-topics-followed-topics = 已关注
 newtab-section-mangage-topics-button =
     .label = 关注和屏蔽的主题
 newtab-section-mangage-topics-followed-topics-subtitle = 关注的主题
 newtab-section-mangage-topics-followed-topics-empty-state = 没有已关注的主题。
+newtab-section-mangage-topics-blocked-topics = 已屏蔽
 newtab-section-mangage-topics-blocked-topics-subtitle = 屏蔽的主题
 newtab-section-mangage-topics-blocked-topics-empty-state = 没有已屏蔽的主题

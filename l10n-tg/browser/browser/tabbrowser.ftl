@@ -192,6 +192,9 @@ tabbrowser-ctrl-tab-list-all-tabs =
     .label = Рӯйхати пурра бо { $tabCount } варақа
 
 ## Tab manager menu buttons
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
 
 tabbrowser-manager-mute-tab =
     .tooltiptext = Хомӯш кардани садо дар варақа
@@ -199,6 +202,18 @@ tabbrowser-manager-unmute-tab =
     .tooltiptext = Фаъол кардани садо дар варақа
 tabbrowser-manager-close-tab =
     .tooltiptext = Пӯшидани варақа
+# This is for tab groups that have been "saved and closed" (see tab-group-editor-action-save). It does
+# not include "deleted" tab groups (see tab-group-editor-action-delete).
+tabbrowser-manager-closed-tab-group =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — Пӯшида шуд
+tabbrowser-manager-current-window-tab-group =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — Равзанаи ҷорӣ
+# "Show more" is for showing all open groups from other windows, as well as saved groups. Initially,
+# we only show up to six of these groups.
+tabbrowser-manager-tab-groups-show-more =
+    .label = Бештар нишон диҳед
 
 ## Tab Groups
 
@@ -211,16 +226,29 @@ tab-group-editor-cancel =
     .label = Бекор кардан
     .accesskey = Б
 tab-group-editor-color-selector =
-    .aria-label = Ранги гурӯҳи варақа
-tab-group-editor-color-selector-blue = Кабуд
-tab-group-editor-color-selector-purple = Лоҷувард
-tab-group-editor-color-selector-cyan = Осмонӣ
-tab-group-editor-color-selector-orange = Норинҷӣ
-tab-group-editor-color-selector-yellow = Зард
-tab-group-editor-color-selector-pink = Гулобӣ
-tab-group-editor-color-selector-green = Сабз
-tab-group-editor-color-selector-gray = Хокистарӣ
-tab-group-editor-color-selector-red = Сурх
+    .aria-label = Ранги гурӯҳи варақаҳо
+tab-group-editor-color-selector2-blue = Кабуд
+    .title = Кабуд
+tab-group-editor-color-selector2-purple = Лоҷувард
+    .title = Лоҷувард
+tab-group-editor-color-selector2-cyan = Осмонӣ
+    .title = Осмонӣ
+tab-group-editor-color-selector2-orange = Норинҷӣ
+    .title = Норинҷӣ
+tab-group-editor-color-selector2-yellow = Зард
+    .title = Зард
+tab-group-editor-color-selector2-pink = Гулобӣ
+    .title = Гулобӣ
+tab-group-editor-color-selector2-green = Сабз
+    .title = Сабз
+tab-group-editor-color-selector2-gray = Хокистарӣ
+    .title = Хокистарӣ
+tab-group-editor-color-selector2-red = Сурх
+    .title = Сурх
+# Variables:
+#  $tabGroupName (String): The name of the tab group. Defaults to the value
+#                          of tab-group-name-default.
+tab-group-description = { $tabGroupName } — Гурӯҳи варақаҳо
 tab-group-menu-header = Гурӯҳҳои варақаҳо
 tab-context-unnamed-group =
     .label = Гурӯҳи беном

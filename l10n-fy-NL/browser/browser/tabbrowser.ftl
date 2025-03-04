@@ -192,6 +192,9 @@ tabbrowser-ctrl-tab-list-all-tabs =
     .label = Alle { $tabCount } ljepblêdtitels toane
 
 ## Tab manager menu buttons
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
 
 tabbrowser-manager-mute-tab =
     .tooltiptext = Ljepblêd dôvje
@@ -199,6 +202,18 @@ tabbrowser-manager-unmute-tab =
     .tooltiptext = Ljepblêd dôvje opheffe
 tabbrowser-manager-close-tab =
     .tooltiptext = Ljepblêd slute
+# This is for tab groups that have been "saved and closed" (see tab-group-editor-action-save). It does
+# not include "deleted" tab groups (see tab-group-editor-action-delete).
+tabbrowser-manager-closed-tab-group =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } – Sluten
+tabbrowser-manager-current-window-tab-group =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } – Aktueel finster
+# "Show more" is for showing all open groups from other windows, as well as saved groups. Initially,
+# we only show up to six of these groups.
+tabbrowser-manager-tab-groups-show-more =
+    .label = Mear toane
 
 ## Tab Groups
 
@@ -212,15 +227,28 @@ tab-group-editor-cancel =
     .accesskey = A
 tab-group-editor-color-selector =
     .aria-label = Ljepblêdgroepkleur
-tab-group-editor-color-selector-blue = Blau
-tab-group-editor-color-selector-purple = Pears
-tab-group-editor-color-selector-cyan = Syaan
-tab-group-editor-color-selector-orange = Oranje
-tab-group-editor-color-selector-yellow = Giel
-tab-group-editor-color-selector-pink = Roze
-tab-group-editor-color-selector-green = Grien
-tab-group-editor-color-selector-gray = Griis
-tab-group-editor-color-selector-red = Read
+tab-group-editor-color-selector2-blue = Blau
+    .title = Blau
+tab-group-editor-color-selector2-purple = Pears
+    .title = Pears
+tab-group-editor-color-selector2-cyan = Syaan
+    .title = Syaan
+tab-group-editor-color-selector2-orange = Oranje
+    .title = Oranje
+tab-group-editor-color-selector2-yellow = Giel
+    .title = Giel
+tab-group-editor-color-selector2-pink = Roze
+    .title = Roze
+tab-group-editor-color-selector2-green = Grien
+    .title = Grien
+tab-group-editor-color-selector2-gray = Griis
+    .title = Griis
+tab-group-editor-color-selector2-red = Read
+    .title = Read
+# Variables:
+#  $tabGroupName (String): The name of the tab group. Defaults to the value
+#                          of tab-group-name-default.
+tab-group-description = { $tabGroupName } – Ljepblêdgroep
 tab-group-menu-header = Ljepblêdgroepen
 tab-context-unnamed-group =
     .label = Nammeleaze groep

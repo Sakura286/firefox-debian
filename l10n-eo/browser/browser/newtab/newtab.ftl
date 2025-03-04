@@ -312,6 +312,12 @@ newtab-custom-settings = Administri aliajn agordojn
 
 newtab-wallpaper-title = Ekranfonoj
 newtab-wallpaper-reset = Reŝargi normajn valorojn
+newtab-wallpaper-upload-image = Alŝuti bildon
+newtab-wallpaper-custom-color = Elekti koloron
+# Variables
+#   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
+newtab-wallpaper-error-max-file-size = La grando de la bildo superas la maksimuman grandon de dosiero, kiu estas { $file_size }MO. Bonvolu provi alŝuti pli etan dosieron.
+newtab-wallpaper-error-file-type = Ni ne povis alŝuti vian dosieron. Bonvolu provi denove per alia tipo de dosiero.
 newtab-wallpaper-light-red-panda = Ruĝa pando
 newtab-wallpaper-light-mountain = Blanka monto
 newtab-wallpaper-light-sky = Ĉielo kun purpuraj kaj rozkoloraj nuboj
@@ -355,8 +361,12 @@ newtab-wallpaper-abstract-purple = Purpuraj formoj
 newtab-wallpaper-abstract-orange = Oranĝaj formoj
 newtab-wallpaper-gradient-orange = Gamo oranĝa kaj roza
 newtab-wallpaper-abstract-blue-purple = Bluaj kaj purpuraj formoj
+newtab-wallpaper-abstract-white-curves = Blanka kun ombritaj kurboj
+newtab-wallpaper-abstract-purple-green = Gradiento luma purpura kaj verda
+newtab-wallpaper-abstract-blue-purple-waves = Bluaj kaj purpuraj ondaj formoj
+newtab-wallpaper-abstract-black-waves = Nigraj ondaj formoj
 
-## Photographs
+## Celestial
 
 newtab-wallpaper-category-title-photographs = Fotoj
 newtab-wallpaper-beach-at-sunrise = Strando dum suneliro
@@ -365,6 +375,12 @@ newtab-wallpaper-storm-sky = Ŝtorma ĉielo
 newtab-wallpaper-sky-with-pink-clouds = Ĉielo kun rozkoloraj nuboj
 newtab-wallpaper-red-panda-yawns-in-a-tree = Ruĝa pando oscedas sur arbo
 newtab-wallpaper-white-mountains = Blankaj montoj
+newtab-wallpaper-hot-air-balloons = Plurkoloraj balonoj dum tago
+newtab-wallpaper-starry-canyon = Blua steloplena nokto
+newtab-wallpaper-suspension-bridge = Griza foto de pendponto dum tago
+newtab-wallpaper-sand-dunes = Blankaj sablomontetoj
+newtab-wallpaper-palm-trees = Konturo de kokosaj palmarboj dum sunsubiro
+newtab-wallpaper-forest-trees = Arboj kovritaj de nebulo
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
@@ -379,6 +395,19 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .title = { -newtab-wallpaper-feature-highlight-header }
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
+
+## Celestial
+
+# “Celestial” referring to astronomy; positioned in or relating to the sky,
+# or outer space as observed in astronomy.
+# Not to be confused with religious definition of the word.
+newtab-wallpaper-category-title-celestial = Ĉiela
+newtab-wallpaper-celestial-lunar-eclipse = Luneklipso
+newtab-wallpaper-celestial-earth-night = Nokta foto el malalta Tera orbito
+newtab-wallpaper-celestial-starry-sky = Steloplena ĉielo
+newtab-wallpaper-celestial-eclipse-time-lapse = Tempopasa filmado de luneklipso
+newtab-wallpaper-celestial-black-hole = Ilustraĵo de galaksio kun nigra truo
+newtab-wallpaper-celestial-river = Satelita bildo de rivero
 
 ## New Tab Weather
 
@@ -474,13 +503,22 @@ newtab-section-confirm-block-section-p1 = Ĉu vi certe volas bloki tiun ĉi sekc
 newtab-section-confirm-block-section-p2 = Blokitaj sekcioj ne plu aperos en via informa fonto
 newtab-section-block-section-button = Bloki tiun ĉi sekcion
 newtab-section-cancel-button = Ne nun
+newtab-section-confirm-block-topic-p1 = Ĉu vi certe volas bloki tiun ĉi temon?
+newtab-section-confirm-block-topic-p2 = Blokitaj temoj ne plu aperos en via informa fonto
+# Variables:
+#   $topic (string) - Name of topic that user is blocking
+newtab-section-block-topic-button = Bloki { $topic }
 
 ## Panel in the Customize menu section to manage followed and blocked topics
 
 newtab-section-mangage-topics-title = Temoj
+newtab-section-manage-topics-button-v2 =
+    .label = Administri temojn
+newtab-section-mangage-topics-followed-topics = Sekvataj
 newtab-section-mangage-topics-button =
     .label = Sekvataj kaj blokitaj temoj
 newtab-section-mangage-topics-followed-topics-subtitle = Sekvataj temoj
 newtab-section-mangage-topics-followed-topics-empty-state = Vi ankoraŭ sekvas neniun temon.
+newtab-section-mangage-topics-blocked-topics = Blokitaj
 newtab-section-mangage-topics-blocked-topics-subtitle = Blokitaj temoj
 newtab-section-mangage-topics-blocked-topics-empty-state = Vi ankoraŭ blokas neniun temon.

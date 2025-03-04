@@ -312,6 +312,12 @@ newtab-custom-settings = Gerenciar mais configurações
 
 newtab-wallpaper-title = Fundo de tela
 newtab-wallpaper-reset = Restaurar padrão
+newtab-wallpaper-upload-image = Enviar uma imagem
+newtab-wallpaper-custom-color = Escolher uma cor
+# Variables
+#   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
+newtab-wallpaper-error-max-file-size = A imagem excedeu o limite de tamanho de arquivo de { $file_size }MB. Tente enviar um arquivo menor.
+newtab-wallpaper-error-file-type = Não foi possível enviar o arquivo. Tente novamente com outro tipo de arquivo.
 newtab-wallpaper-light-red-panda = Panda vermelho
 newtab-wallpaper-light-mountain = Montanha branca
 newtab-wallpaper-light-sky = Céu com nuvens violeta e rosa
@@ -355,8 +361,12 @@ newtab-wallpaper-abstract-purple = Formas em tons de roxo
 newtab-wallpaper-abstract-orange = Formas em tons de laranja
 newtab-wallpaper-gradient-orange = Gradiente laranja e rosa
 newtab-wallpaper-abstract-blue-purple = Formas em tons de azul e roxo
+newtab-wallpaper-abstract-white-curves = Branco com curvas sombreadas
+newtab-wallpaper-abstract-purple-green = Gradiente de luz roxo e verde
+newtab-wallpaper-abstract-blue-purple-waves = Formas onduladas em azul e roxo
+newtab-wallpaper-abstract-black-waves = Formas onduladas pretas
 
-## Photographs
+## Celestial
 
 newtab-wallpaper-category-title-photographs = Fotos
 newtab-wallpaper-beach-at-sunrise = Praia ao ao nascer do sol
@@ -365,6 +375,12 @@ newtab-wallpaper-storm-sky = Céu de tempestade
 newtab-wallpaper-sky-with-pink-clouds = Céu com nuvens cor-de-rosa.
 newtab-wallpaper-red-panda-yawns-in-a-tree = Panda vermelho boceja em uma árvore
 newtab-wallpaper-white-mountains = Montanhas brancas
+newtab-wallpaper-hot-air-balloons = Cores variadas de balões de ar quente durante o dia
+newtab-wallpaper-starry-canyon = Noite estrelada azul
+newtab-wallpaper-suspension-bridge = Fotografia de ponte totalmente suspensa cinza durante o dia
+newtab-wallpaper-sand-dunes = Dunas de areia branca
+newtab-wallpaper-palm-trees = Silhueta de coqueiros durante o entardecer
+newtab-wallpaper-forest-trees = Árvores cobertas de neblina
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
@@ -379,6 +395,19 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .title = { -newtab-wallpaper-feature-highlight-header }
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
+
+## Celestial
+
+# “Celestial” referring to astronomy; positioned in or relating to the sky,
+# or outer space as observed in astronomy.
+# Not to be confused with religious definition of the word.
+newtab-wallpaper-category-title-celestial = Celestial
+newtab-wallpaper-celestial-lunar-eclipse = Eclipse lunar
+newtab-wallpaper-celestial-earth-night = Foto noturna de órbita baixa da Terra
+newtab-wallpaper-celestial-starry-sky = Céu estrelado
+newtab-wallpaper-celestial-eclipse-time-lapse = Lapso de tempo de eclipse lunar
+newtab-wallpaper-celestial-black-hole = Ilustração de galáxia com buraco negro
+newtab-wallpaper-celestial-river = Imagem de satélite de rio
 
 ## New Tab Weather
 
@@ -474,13 +503,22 @@ newtab-section-confirm-block-section-p1 = Tem certeza de que quer bloquear esta 
 newtab-section-confirm-block-section-p2 = A seção bloqueada não aparecerá mais no seu canal de informações.
 newtab-section-block-section-button = Bloquear esta seção
 newtab-section-cancel-button = Agora não
+newtab-section-confirm-block-topic-p1 = Tem certeza que quer bloquear este tópico?
+newtab-section-confirm-block-topic-p2 = Tópicos bloqueados não aparecerão mais no seu canal de informações.
+# Variables:
+#   $topic (string) - Name of topic that user is blocking
+newtab-section-block-topic-button = Bloquear { $topic }
 
 ## Panel in the Customize menu section to manage followed and blocked topics
 
 newtab-section-mangage-topics-title = Tópicos
+newtab-section-manage-topics-button-v2 =
+    .label = Gerenciar tópicos
+newtab-section-mangage-topics-followed-topics = Seguido
 newtab-section-mangage-topics-button =
     .label = Tópicos seguidos e bloqueados
 newtab-section-mangage-topics-followed-topics-subtitle = Tópicos seguidos
 newtab-section-mangage-topics-followed-topics-empty-state = Você ainda não seguiu nenhum tópico.
+newtab-section-mangage-topics-blocked-topics = Bloqueado
 newtab-section-mangage-topics-blocked-topics-subtitle = Tópicos bloqueados
 newtab-section-mangage-topics-blocked-topics-empty-state = Você ainda não bloqueou nenhum tópico.

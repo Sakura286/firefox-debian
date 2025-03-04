@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } - Selecciona un perfil de usuario
 profile-window-heading = Selecciona un perfil de { -brand-short-name }
 profile-window-body = Mantén tu trabajo y tu navegación personal, incluyendo contraseñas y marcadores totalmente separados. O crea perfiles para cualquiera que use este dispositivo.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Selecciona un perfil cuando abras { -brand-short-name }
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = Mostrar esto cuando abras { -brand-short-name }
 profile-window-create-profile = Crear un perfil
 profile-card-edit-button =
     .title = Edit perfil
@@ -31,8 +27,12 @@ original-profile-name = Perfil original
 edit-profile-page-title = Editar perfil
 edit-profile-page-header = Editar tu perfil
 edit-profile-page-profile-name-label = Nombre del perfil
+edit-profile-page-theme-header-2 =
+    .label = Tema
 edit-profile-page-theme-header = Tema
 edit-profile-page-explore-themes = Explorar más temas
+edit-profile-page-avatar-header-2 =
+    .label = Avatar
 edit-profile-page-avatar-header = Avatar
 edit-profile-page-delete-button =
     .label = Eliminar
@@ -96,3 +96,9 @@ profiles-light-theme = Claro
 profiles-dark-theme = Oscuro
 # The default system theme
 profiles-system-theme = Sistema
+
+## Alternative text for default profile icons
+
+
+## Labels for default avatar icons
+

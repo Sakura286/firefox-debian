@@ -61,7 +61,10 @@ private-browsing-shortcut-text-2 = Тамошобинии хусусӣ бо «{ 
 # .data-content-title-default and .data-content-title-private are for use when
 # there *is* a content title.
 #
-# .*-with-profile are for use when there a SelectableProfileService.current profile exists.
+# .data-title-default-with-profile, .data-title-private-with-profile,
+# .data-content-title-default-with-profile,
+# .data-content-title-private-with-profile are used when there a
+# SelectableProfileService.current profile exists.
 #
 # Variables:
 #  $content-title (String): the title of the web content.
@@ -87,7 +90,10 @@ browser-main-window-titles =
 # there *is* a content title.
 # Do not use the brand name in these, as we do on non-macOS.
 #
-# .*-with-profile are for use when there a SelectableProfileService.current profile exists.
+# .data-title-default-with-profile, .data-title-private-with-profile,
+# .data-content-title-default-with-profile,
+# .data-content-title-private-with-profile are used when there a
+# SelectableProfileService.current profile exists.
 #
 # Also note the other subtle difference here: we use a `-` to separate the
 # brand name from `(Private Browsing)`, which does not happen on other OSes.
@@ -665,6 +671,19 @@ urlbar-result-action-copy-to-clipboard = Нусха бардоштан
 # Variables
 #  $result (String): the string representation for a formula result
 urlbar-result-action-calculator-result = = { $result }
+# The string returned for an undefined calculator result such as when dividing by 0
+urlbar-result-action-undefined-calculator-result = номуайян
+# Shows the result of a formula expression being calculated, to a maximum of 9 significant
+# digits. The last = sign will be shown as part of the result (e.g. "= 2").
+# Variables
+#  $result (String): the string representation for a formula result
+urlbar-result-action-calculator-result-2 = = { NUMBER($result, maximumSignificantDigits: 9) }
+# Shows the result of a formula expression being calculated, in scientific notation.
+# The last = sign will be shown as part of the result (e.g. "= 1.0e17").
+# Variables
+#  $result (String): the string representation for a result in scientific notation
+#  (e.g. "1.0e17").
+urlbar-result-action-calculator-result-scientific-notation = = { $result }
 
 ## Strings used for buttons in the urlbar
 
@@ -692,7 +711,11 @@ urlbar-searchmode-actions =
     .label = Амалҳо
 urlbar-searchmode-exit-button =
     .tooltiptext = Пӯшидан
+# Label shown on the top of Searchmode Switcher popup. After this label, the
+# available search engines will be listed.
 urlbar-searchmode-popup-description = Ин дафъа бо зерин ҷустуҷӯ кунед:
+urlbar-searchmode-popup-search-settings-menuitem =
+    .label = Танзимоти ҷустуҷӯ
 urlbar-searchmode-popup-search-settings = Танзимоти ҷустуҷӯ
 # Searchmode Switcher button
 # Variables:
@@ -743,17 +766,17 @@ urlbar-group-recent-searches =
 # Variables:
 #  $engine (String): the name of the search engine providing the trending suggestions
 urlbar-group-trending =
-    .label = Тамоюл дар «{ $engine }»
+    .label = Ҳавасангез дар «{ $engine }»
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
-    .label = Ҷустуҷӯҳои тамоюл дигар нишон дода нашаванд
+    .label = Ҷустуҷӯҳои ҳавасангез дигар нишон дода нашаванд
     .accesskey = D
 urlbar-result-menu-trending-why =
     .label = Чаро ман инро дида истодаам?
     .accesskey = Ч
 # A message that replaces a result when the user dismisses all suggestions of a
 # particular type.
-urlbar-trending-dismissal-acknowledgment = Ташаккур барои фикру мулоҳизаи шумо. Ба шумо дигар ҷустуҷӯҳои тамоюл нишон дода намешаванд.
+urlbar-trending-dismissal-acknowledgment = Ташаккур барои фикру мулоҳизаи шумо. Ба шумо дигар ҷустуҷӯҳои ҳавасангез нишон дода намешаванд.
 
 ## Reader View toolbar buttons
 

@@ -445,6 +445,8 @@ onboarding-checklist-sign-up = Registrirajte se ali se prijavite v svoj račun
 
 tab-groups-onboarding-feature-callout-title = Preizkusite skupine zavihkov za manj nereda in več osredotočenosti
 tab-groups-onboarding-feature-callout-subtitle = Organizirajte se: povlecite en zavihek na drugega in ustvarite svojo prvo skupino.
+tab-groups-onboarding-saved-groups-title = Skupine zavihkov, ki ste jih zaprli, lahko tukaj kadarkoli znova odprete.
+tab-groups-onboarding-dismiss = V redu
 
 ## Multi Profiles feature onboarding messages
 
@@ -454,3 +456,8 @@ multi-profile-spotlight-cta = Ustvari profil
 multi-profile-callout-title = Ustvarite ločena profila za delo in zabavo
 multi-profile-callout-subtitle = Profili vam omogočajo, da ločite podatke o brskanju, kot so zgodovina iskanja in gesla.
 multi-profile-callout-cta = Ustvari profil
+
+## Desktop to Mobile Adoption feature callout strings
+
+dismiss-button-label = Skrij
+sync-to-mobile-button-label = Sinhronizacija z mobilno napravo

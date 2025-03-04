@@ -61,7 +61,10 @@ private-browsing-shortcut-text-2 = { -brand-shortcut-name } – პირად�
 # .data-content-title-default and .data-content-title-private are for use when
 # there *is* a content title.
 #
-# .*-with-profile are for use when there a SelectableProfileService.current profile exists.
+# .data-title-default-with-profile, .data-title-private-with-profile,
+# .data-content-title-default-with-profile,
+# .data-content-title-private-with-profile are used when there a
+# SelectableProfileService.current profile exists.
 #
 # Variables:
 #  $content-title (String): the title of the web content.
@@ -87,7 +90,10 @@ browser-main-window-titles =
 # there *is* a content title.
 # Do not use the brand name in these, as we do on non-macOS.
 #
-# .*-with-profile are for use when there a SelectableProfileService.current profile exists.
+# .data-title-default-with-profile, .data-title-private-with-profile,
+# .data-content-title-default-with-profile,
+# .data-content-title-private-with-profile are used when there a
+# SelectableProfileService.current profile exists.
 #
 # Also note the other subtle difference here: we use a `-` to separate the
 # brand name from `(Private Browsing)`, which does not happen on other OSes.
@@ -692,7 +698,11 @@ urlbar-searchmode-actions =
     .label = მოქმედებები
 urlbar-searchmode-exit-button =
     .tooltiptext = დახურვა
+# Label shown on the top of Searchmode Switcher popup. After this label, the
+# available search engines will be listed.
 urlbar-searchmode-popup-description = ძიებისთვის ამჯერად გამოიყენეთ:
+urlbar-searchmode-popup-search-settings-menuitem =
+    .label = ძიების პარამეტრები
 urlbar-searchmode-popup-search-settings = ძიების პარამეტრები
 # Searchmode Switcher button
 # Variables:
@@ -746,7 +756,7 @@ urlbar-group-trending =
     .label = { $engine } გთავაზობთ ხშირად მოძიებულს
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
-    .label = ხშირად მოძიებულის ჩვენების გარეშე
+    .label = არ გამოჩნდეს ხშირად მოძიებული
     .accesskey = გ
 urlbar-result-menu-trending-why =
     .label = რატომ ვხედავ ამას?

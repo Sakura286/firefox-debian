@@ -311,6 +311,12 @@ newtab-custom-settings = Kelola pengaturan lainnya
 
 newtab-wallpaper-title = Gambar latar
 newtab-wallpaper-reset = Setel ulang ke bawaan
+newtab-wallpaper-upload-image = Unggah gambar
+newtab-wallpaper-custom-color = Pilih warna
+# Variables
+#   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
+newtab-wallpaper-error-max-file-size = Gambar melebihi batas ukuran berkas sebesar { $file_size }MB. Coba unggah berkas yang lebih kecil.
+newtab-wallpaper-error-file-type = Kami tidak dapat mengunggah berkas Anda. Silakan coba lagi dengan jenis berkas yang berbeda.
 newtab-wallpaper-light-red-panda = Panda merah
 newtab-wallpaper-light-mountain = Pegunungan putih
 newtab-wallpaper-light-sky = Langit dengan awan ungu dan merah muda
@@ -354,8 +360,12 @@ newtab-wallpaper-abstract-purple = Bentuk ungu
 newtab-wallpaper-abstract-orange = Bentuk jingga
 newtab-wallpaper-gradient-orange = Gradien jingga dan merah muda
 newtab-wallpaper-abstract-blue-purple = Bentuk biru dan ungu
+newtab-wallpaper-abstract-white-curves = Putih dengan kurva berbayang
+newtab-wallpaper-abstract-purple-green = Gradien ungu dan hijau terang
+newtab-wallpaper-abstract-blue-purple-waves = Bentuk bergelombang biru dan ungu
+newtab-wallpaper-abstract-black-waves = Bentuk hitam bergelombang
 
-## Photographs
+## Celestial
 
 newtab-wallpaper-category-title-photographs = Foto
 newtab-wallpaper-beach-at-sunrise = Pantai saat matahari terbit
@@ -364,6 +374,10 @@ newtab-wallpaper-storm-sky = Langit badai
 newtab-wallpaper-sky-with-pink-clouds = Langit dengan awan merah muda
 newtab-wallpaper-red-panda-yawns-in-a-tree = Panda merah menguap di pohon
 newtab-wallpaper-white-mountains = Pegunungan putih
+newtab-wallpaper-hot-air-balloons = Aneka warna balon udara panas di siang hari
+newtab-wallpaper-starry-canyon = Malam biru berbintang
+newtab-wallpaper-sand-dunes = Bukit pasir putih
+newtab-wallpaper-forest-trees = Pepohonan tertutup kabut
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
@@ -378,6 +392,14 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .title = { -newtab-wallpaper-feature-highlight-header }
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
+
+## Celestial
+
+newtab-wallpaper-celestial-lunar-eclipse = Gerhana bulan
+newtab-wallpaper-celestial-earth-night = Foto malam dari orbit rendah Bumi
+newtab-wallpaper-celestial-starry-sky = Langit berbintang
+newtab-wallpaper-celestial-black-hole = Ilustrasi galaksi lubang hitam
+newtab-wallpaper-celestial-river = Citra satelit sungai
 
 ## New Tab Weather
 
@@ -473,6 +495,8 @@ newtab-section-confirm-block-section-p1 = Yakin ingin memblokir bagian ini?
 newtab-section-confirm-block-section-p2 = Bagian yang diblokir tidak akan muncul lagi di asupan Anda.
 newtab-section-block-section-button = Blokir bagian ini
 newtab-section-cancel-button = Jangan sekarang
+newtab-section-confirm-block-topic-p1 = Yakin ingin memblokir topik ini?
+newtab-section-confirm-block-topic-p2 = Topik yang diblokir tidak akan muncul lagi di asupan Anda.
 
 ## Panel in the Customize menu section to manage followed and blocked topics
 

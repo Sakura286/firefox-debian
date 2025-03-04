@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } – вибір профілю користувача
 profile-window-heading = Виберіть профіль { -brand-short-name }
 profile-window-body = Відокремте робочий та особистий простір, зокрема паролі й закладки. Або створіть профілі для всіх, хто використовує цей пристрій.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Вибирати профіль під час відкриття { -brand-short-name }
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = Показувати це вікно під час відкриття { -brand-short-name }
 profile-window-create-profile = Створити профіль
 profile-card-edit-button =
     .title = Редагувати профіль
@@ -31,8 +27,12 @@ original-profile-name = Оригінальний профіль
 edit-profile-page-title = Редагувати профіль
 edit-profile-page-header = Редагувати свій профіль
 edit-profile-page-profile-name-label = Назва профілю
+edit-profile-page-theme-header-2 =
+    .label = Тема
 edit-profile-page-theme-header = Тема
 edit-profile-page-explore-themes = Знайти інші теми
+edit-profile-page-avatar-header-2 =
+    .label = Аватар
 edit-profile-page-avatar-header = Аватар
 edit-profile-page-delete-button =
     .label = Видалити
@@ -96,3 +96,9 @@ profiles-light-theme = Світла
 profiles-dark-theme = Темна
 # The default system theme
 profiles-system-theme = Система
+
+## Alternative text for default profile icons
+
+
+## Labels for default avatar icons
+

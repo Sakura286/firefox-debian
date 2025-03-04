@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } - Valitse käyttäjäprofiili
 profile-window-heading = Valitse { -brand-short-name }-profiili
 profile-window-body = Pidä työsi ja henkilökohtainen selaus, mukaan lukien salasanat ja kirjanmerkit, täysin erillään. Tai luo profiileja kaikille tämän laitteen käyttäjille.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Valitse profiili, kun { -brand-short-name } avautuu
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = Näytä tämä, kun { -brand-short-name } avautuu
 profile-window-create-profile = Luo profiili
 profile-card-edit-button =
     .title = Muokkaa profiilia
@@ -31,8 +27,12 @@ original-profile-name = Alkuperäinen profiili
 edit-profile-page-title = Muokkaa profiilia
 edit-profile-page-header = Muokkaa profiiliasi
 edit-profile-page-profile-name-label = Profiilin nimi
+edit-profile-page-theme-header-2 =
+    .label = Teema
 edit-profile-page-theme-header = Teema
 edit-profile-page-explore-themes = Tutustu muihin teemoihin
+edit-profile-page-avatar-header-2 =
+    .label = Profiilikuva
 edit-profile-page-avatar-header = Profiilikuva
 edit-profile-page-delete-button =
     .label = Poista
@@ -48,6 +48,8 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = Muokkaus valmis
 profile-window-title-2 = { -brand-short-name } - Valitse profiili
+profile-window-logo =
+    .alt = { -brand-short-name }in logo
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -96,3 +98,27 @@ profiles-light-theme = Vaalea
 profiles-dark-theme = Tumma
 # The default system theme
 profiles-system-theme = Järjestelmä
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = Kirja
+briefcase-avatar-alt =
+    .alt = Salkku
+flower-avatar-alt =
+    .alt = Kukka
+heart-avatar-alt =
+    .alt = Sydän
+shopping-avatar-alt =
+    .alt = Ostoskärryt
+star-avatar-alt =
+    .alt = Tähti
+
+## Labels for default avatar icons
+
+book-avatar = Kirja
+briefcase-avatar = Salkku
+flower-avatar = Kukka
+heart-avatar = Sydän
+shopping-avatar = Ostoskärryt
+star-avatar = Tähti

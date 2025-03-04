@@ -2,7 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } - اختر ملف المستخدم الشخصي
 profile-window-heading = { -brand-short-name } - اختر ملف شخصي
 profile-window-create-profile = أنشئ ملفًا شخصيًا
 profile-card-edit-button =
@@ -24,8 +23,12 @@ original-profile-name = الملف الشخصي الأصلي
 edit-profile-page-title = حرّر الملف الشخصي
 edit-profile-page-header = حرّر ملفك الشخصي
 edit-profile-page-profile-name-label = اسم الملف الشخصي
+edit-profile-page-theme-header-2 =
+    .label = السمة
 edit-profile-page-theme-header = السمة
 edit-profile-page-explore-themes = استكشاف المزيد من السمات
+edit-profile-page-avatar-header-2 =
+    .label = الصورة
 edit-profile-page-avatar-header = الصورة
 edit-profile-page-delete-button =
     .label = احذف
@@ -82,3 +85,9 @@ profiles-light-theme = فاتح
 profiles-dark-theme = داكن
 # The default system theme
 profiles-system-theme = النظام
+
+## Alternative text for default profile icons
+
+
+## Labels for default avatar icons
+

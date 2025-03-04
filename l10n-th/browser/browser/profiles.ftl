@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } - เลือกโปรไฟล์ผู้ใช้
 profile-window-heading = เลือกโปรไฟล์ { -brand-short-name }
 profile-window-body = เก็บงานและข้อมูลการเรียกดูส่วนตัวของคุณ รวมถึงสิ่งต่างๆ เช่น รหัสผ่าน และที่คั่นหน้าของคุณไว้โดยแยกจากกันทั้งหมด หรือสร้างโปรไฟล์ให้กับทุกคนที่ใช้อุปกรณ์นี้
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = เลือกโปรไฟล์เมื่อ { -brand-short-name } เปิด
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = แสดงหน้าต่างนี้เมื่อเปิด { -brand-short-name }
 profile-window-create-profile = สร้างโปรไฟล์
 profile-card-edit-button =
     .title = แก้ไขโปรไฟล์
@@ -31,8 +27,12 @@ original-profile-name = โปรไฟล์ดั้งเดิม
 edit-profile-page-title = แก้ไขโปรไฟล์
 edit-profile-page-header = แก้ไขโปรไฟล์ของคุณ
 edit-profile-page-profile-name-label = ชื่อโปรไฟล์
+edit-profile-page-theme-header-2 =
+    .label = ชุดตกแต่ง
 edit-profile-page-theme-header = ชุดตกแต่ง
 edit-profile-page-explore-themes = สำรวจชุดตกแต่งเพิ่มเติม
+edit-profile-page-avatar-header-2 =
+    .label = อวตาร
 edit-profile-page-avatar-header = อวตาร
 edit-profile-page-delete-button =
     .label = ลบ
@@ -48,6 +48,8 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = เสร็จสิ้นการแก้ไข
 profile-window-title-2 = { -brand-short-name } - เลือกโปรไฟล์
+profile-window-logo =
+    .alt = โลโก้ { -brand-short-name }
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -96,3 +98,27 @@ profiles-light-theme = สว่าง
 profiles-dark-theme = มืด
 # The default system theme
 profiles-system-theme = ระบบ
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = หนังสือ
+briefcase-avatar-alt =
+    .alt = กระเป๋าเอกสาร
+flower-avatar-alt =
+    .alt = ดอกไม้
+heart-avatar-alt =
+    .alt = หัวใจ
+shopping-avatar-alt =
+    .alt = รถเข็นซื้อของ
+star-avatar-alt =
+    .alt = ดาว
+
+## Labels for default avatar icons
+
+book-avatar = หนังสือ
+briefcase-avatar = กระเป๋าเอกสาร
+flower-avatar = ดอกไม้
+heart-avatar = หัวใจ
+shopping-avatar = รถเข็นซื้อของ
+star-avatar = ดาว

@@ -312,6 +312,12 @@ newtab-custom-settings = Administroni më tepër rregullime
 
 newtab-wallpaper-title = Sfonde
 newtab-wallpaper-reset = Riktheje te parazgjedhjet
+newtab-wallpaper-upload-image = Ngarkoni një figurë
+newtab-wallpaper-custom-color = Zgjidhni një ngjyrë
+# Variables
+#   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
+newtab-wallpaper-error-max-file-size = Figura tejkalonte kufirin { $file_size }MB e madhësive të kartelave. Ju lutemi, provoni të ngarkoni një kartelë më të vogël.
+newtab-wallpaper-error-file-type = S’e ngarkuam dot kartelën tuaj. Ju lutemi, riprovoni me një lloj tjetër kartele.
 newtab-wallpaper-light-red-panda = Panda e kuqe
 newtab-wallpaper-light-mountain = Mal i bardhë
 newtab-wallpaper-light-sky = Qiell me re të purpurta dhe të trëndafilta
@@ -355,8 +361,12 @@ newtab-wallpaper-abstract-purple = Forma të purpurta
 newtab-wallpaper-abstract-orange = Forma portokalli
 newtab-wallpaper-gradient-orange = Gradient portokalli dhe rozë
 newtab-wallpaper-abstract-blue-purple = Forma blu dhe të purpurta
+newtab-wallpaper-abstract-white-curves = E bardhë me lakore të hijezuara
+newtab-wallpaper-abstract-purple-green = Gradient ndriçimi të purpur dhe të gjelbër
+newtab-wallpaper-abstract-blue-purple-waves = Forma të valëzuara blu dhe të purpurta
+newtab-wallpaper-abstract-black-waves = Forma të valëzuara të zeza
 
-## Photographs
+## Celestial
 
 newtab-wallpaper-category-title-photographs = Fotografi
 newtab-wallpaper-beach-at-sunrise = Plazh në agim
@@ -365,6 +375,12 @@ newtab-wallpaper-storm-sky = Qiell me furtunë
 newtab-wallpaper-sky-with-pink-clouds = Qiell me re rozë
 newtab-wallpaper-red-panda-yawns-in-a-tree = Pandë e kuqe në majë të pemës
 newtab-wallpaper-white-mountains = Male të bardhë
+newtab-wallpaper-hot-air-balloons = Aerostate me ngjyra të ndryshme të parë gjatë ditës
+newtab-wallpaper-starry-canyon = Natë blu me yje
+newtab-wallpaper-suspension-bridge = Fotografi e një ure të varur gri gjatë ditës
+newtab-wallpaper-sand-dunes = Duna ranore të bardha
+newtab-wallpaper-palm-trees = Siluetë pemësh arrash kokosi gjatë orës së artë
+newtab-wallpaper-forest-trees = Pemë të mbuluara nga mjegull
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
@@ -379,6 +395,19 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .title = { -newtab-wallpaper-feature-highlight-header }
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
+
+## Celestial
+
+# “Celestial” referring to astronomy; positioned in or relating to the sky,
+# or outer space as observed in astronomy.
+# Not to be confused with religious definition of the word.
+newtab-wallpaper-category-title-celestial = Qiellor
+newtab-wallpaper-celestial-lunar-eclipse = Eklips hënor
+newtab-wallpaper-celestial-earth-night = Foto nate nga orbitë e ulët e Tokës
+newtab-wallpaper-celestial-starry-sky = Qiell me yje
+newtab-wallpaper-celestial-eclipse-time-lapse = Rrjedhë kohore eklipsi hënor
+newtab-wallpaper-celestial-black-hole = Ilustrim galaktike vrimë e zezë
+newtab-wallpaper-celestial-river = Pamje satelitore e një lumi
 
 ## New Tab Weather
 
@@ -463,6 +492,9 @@ newtab-section-unfollow-button = Hiqi Ndjekjen
 ## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
 ## e.g. Blocked the politics section of stories.
 
+newtab-section-block-button = Bllokoje
+newtab-section-blocked-button = E bllokuar
+newtab-section-unblock-button = Zhbllokoje
 
 ## Confirmation modal for blocking a section
 
@@ -470,6 +502,22 @@ newtab-section-confirm-block-section-p1 = Jeni i sigurt se doni të bllokohet kj
 newtab-section-confirm-block-section-p2 = Pjesa e bllokuar s’do të shfaqet më në prurjen tuaj.
 newtab-section-block-section-button = Bllokoje këtë pjesë
 newtab-section-cancel-button = Jo tani
+newtab-section-confirm-block-topic-p1 = Jeni i sigurt se doni të bllokohet ky subjekt?
+newtab-section-confirm-block-topic-p2 = Subjektet e bllokuar s’do të shfaqen më në prurjen tuaj.
+# Variables:
+#   $topic (string) - Name of topic that user is blocking
+newtab-section-block-topic-button = Bllokoje { $topic }
 
 ## Panel in the Customize menu section to manage followed and blocked topics
 
+newtab-section-mangage-topics-title = Tema
+newtab-section-manage-topics-button-v2 =
+    .label = Administroni subjekte
+newtab-section-mangage-topics-followed-topics = Të ndjekur
+newtab-section-mangage-topics-button =
+    .label = Tema të ndjekura dhe të bllokuara
+newtab-section-mangage-topics-followed-topics-subtitle = Tema të Ndjekura
+newtab-section-mangage-topics-followed-topics-empty-state = S’keni ende ndonjë temë të ndjekur.
+newtab-section-mangage-topics-blocked-topics = Të bllokuar
+newtab-section-mangage-topics-blocked-topics-subtitle = Tema të Bllokuara
+newtab-section-mangage-topics-blocked-topics-empty-state = S’’keni ende ndonjë temë të bllokuar.

@@ -312,6 +312,12 @@ newtab-custom-settings = Gérer plus de paramètres
 
 newtab-wallpaper-title = Fonds d’écran
 newtab-wallpaper-reset = Réinitialiser
+newtab-wallpaper-upload-image = Envoyer une image
+newtab-wallpaper-custom-color = Choisir une couleur
+# Variables
+#   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
+newtab-wallpaper-error-max-file-size = La taille de l’image dépasse la limite de { $file_size } Mo. Veuillez essayer d’envoyer un fichier plus petit.
+newtab-wallpaper-error-file-type = Nous n’avons pas pu envoyer votre fichier. Veuillez réessayer avec un type de fichier différent.
 newtab-wallpaper-light-red-panda = Panda roux
 newtab-wallpaper-light-mountain = Montagne blanche
 newtab-wallpaper-light-sky = Ciel avec des nuages violets et roses
@@ -356,7 +362,7 @@ newtab-wallpaper-abstract-orange = Formes oranges
 newtab-wallpaper-gradient-orange = Dégradé d’orange et de rose
 newtab-wallpaper-abstract-blue-purple = Formes bleues et violettes
 
-## Photographs
+## Celestial
 
 newtab-wallpaper-category-title-photographs = Photos
 newtab-wallpaper-beach-at-sunrise = Plage au lever du soleil
@@ -379,6 +385,9 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .title = { -newtab-wallpaper-feature-highlight-header }
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
+
+## Celestial
+
 
 ## New Tab Weather
 
@@ -474,11 +483,22 @@ newtab-section-confirm-block-section-p1 = Voulez-vous vraiment bloquer cette sec
 newtab-section-confirm-block-section-p2 = Les sections bloquées n’apparaîtront plus dans votre flux.
 newtab-section-block-section-button = Bloquer cette section
 newtab-section-cancel-button = Plus tard
+newtab-section-confirm-block-topic-p1 = Voulez-vous vraiment bloquer ce sujet ?
+newtab-section-confirm-block-topic-p2 = Les sujets bloqués n’apparaîtront plus dans votre flux.
+# Variables:
+#   $topic (string) - Name of topic that user is blocking
+newtab-section-block-topic-button = Bloquer { $topic }
 
 ## Panel in the Customize menu section to manage followed and blocked topics
 
 newtab-section-mangage-topics-title = Sujets
+newtab-section-manage-topics-button-v2 =
+    .label = Gérer les sujets
+newtab-section-mangage-topics-followed-topics = Suivis
 newtab-section-mangage-topics-button =
     .label = Sujets suivis et bloqués
 newtab-section-mangage-topics-followed-topics-subtitle = Sujets suivis
+newtab-section-mangage-topics-followed-topics-empty-state = Vous n’avez pas encore suivi de sujet.
+newtab-section-mangage-topics-blocked-topics = Bloqués
 newtab-section-mangage-topics-blocked-topics-subtitle = Sujets bloqués
+newtab-section-mangage-topics-blocked-topics-empty-state = Vous n’avez pas encore bloqué de sujet.

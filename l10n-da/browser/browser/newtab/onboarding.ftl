@@ -405,11 +405,11 @@ onboarding-new-horizontal-tabs-label = Faneblade i toppen
 # Setup screen for vertical tabs for existing users
 onboarding-existing-tabs-title = Lodrette faneblade er her
 # Setup screen for vertical tabs for existing users
-onboarding-existing-tabs-title2 = Nyt: Vandrette faneblade
+onboarding-existing-tabs-title2 = Nyt: Lodrette faneblade
 # Setup screen for vertical tabs for existing users - "Switch it up" refers to switching between horizontal and vertical tabs.
 onboarding-existing-tabs-subtitle = Prøv at have dine faneblade i siden af skærmen. Du kan altid ændre det igen i indstillinger for sidepaneler.
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
-onboarding-existing-vertical-tabs-label = Prøv vandrette faneblade
+onboarding-existing-vertical-tabs-label = Prøv lodrette faneblade
 onboarding-flair-text = Nyt!
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
 onboarding-existing-horizontal-tabs-label = Behold vandrette faneblade
@@ -446,6 +446,10 @@ onboarding-checklist-sign-up = Tilmeld dig eller log ind på din konto
 
 tab-groups-onboarding-feature-callout-title = Prøv fanebladsgrupper for at skabe mere orden og fokus
 tab-groups-onboarding-feature-callout-subtitle = Organiser dine faneblade ved at trække et faneblad hen oven på et andet for at skabe din første gruppe.
+tab-groups-onboarding-create-group-title = Find dine åbne grupper i fanebladslinjen - eller ved at søge efter dem i adressefeltet.
+tab-groups-onboarding-saved-groups-title = Hvis du lukker en fanebladsgruppe, kan du når som helst genåbne den her.
+tab-groups-onboarding-saved-groups-no-alltabs-button-title = Find dine åbne eller lukkede fanebladsgrupper ved at søge efter dem i adressefeltet.
+tab-groups-onboarding-dismiss = OK
 
 ## Multi Profiles feature onboarding messages
 
@@ -455,3 +459,14 @@ multi-profile-spotlight-cta = Opret en profil
 multi-profile-callout-title = Opret forskellige profiler til arbejde og fritid
 multi-profile-callout-subtitle = Profiler holder dine browsingdata som søgehistorik og adgangskoder helt adskilte.
 multi-profile-callout-cta = Opret en profil
+
+## Desktop to Mobile Adoption feature callout strings
+
+# If translating the headline is challenging, consider using a simplified alternative as a reference: 'Sync your browsing with Firefox for mobile.'
+desktop-to-mobile-headline = Synkroniser med Firefox til mobilen
+# The phrase, 'on the go', is used to describe when people are very busy and are traveling from place to place.
+desktop-to-mobile-subtitle = Skan QR-koden for at hente { -brand-product-name } til mobilen. Vælg "Synkroniser til mobilen" når installationen er færdig for at få adgang til dine adgangskoder, bogmærker og mere, når du er på farten.
+dismiss-button-label = Afvis
+sync-to-mobile-button-label = Synkroniser til mobilen
+desktop-to-mobile-qr-code-alt =
+    .aria-label = QR-kode til at hente { -brand-product-name } til mobilen

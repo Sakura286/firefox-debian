@@ -445,6 +445,10 @@ onboarding-checklist-sign-up = Зарэгіструйцеся або ўвайд�
 
 tab-groups-onboarding-feature-callout-title = Паспрабуйце групы картак — менш мітусні, больш увагі
 tab-groups-onboarding-feature-callout-subtitle = Навядзіце парадак, перацягнуўшы адну картку на другую, каб стварыць сваю першую групу.
+tab-groups-onboarding-create-group-title = Знаходзьце свае адкрытыя групы на паліцы картак або з дапамогай пошуку ў адрасным радку.
+tab-groups-onboarding-saved-groups-title = Калі вы закрыеце групу картак, вы можаце зноў адкрыць яе тут у любы час.
+tab-groups-onboarding-saved-groups-no-alltabs-button-title = У любы час знаходзьце свае адкрытыя або закрытыя групы картак з дапамогай пошуку ў адрасным радку.
+tab-groups-onboarding-dismiss = Добра
 
 ## Multi Profiles feature onboarding messages
 
@@ -454,3 +458,14 @@ multi-profile-spotlight-cta = Стварыць профіль
 multi-profile-callout-title = Стварыце розныя профілі для працы і забавы
 multi-profile-callout-subtitle = Профілі дазваляюць захоўваць вашу інфармацыю аб агляданні, напрыклад гісторыю пошуку і паролі, цалкам асобна.
 multi-profile-callout-cta = Стварыць профіль
+
+## Desktop to Mobile Adoption feature callout strings
+
+# If translating the headline is challenging, consider using a simplified alternative as a reference: 'Sync your browsing with Firefox for mobile.'
+desktop-to-mobile-headline = Сцягніце, сінхранізуйце і наперад!
+# The phrase, 'on the go', is used to describe when people are very busy and are traveling from place to place.
+desktop-to-mobile-subtitle = Адскануйце QR-код, каб сцягнуць { -brand-product-name } для мабільнага апарата. Пасля ўсталявання абярыце «Сінхранізаваць з мабільным», каб атрымаць доступ да сваіх пароляў, закладак і іншага ў дарозе.
+dismiss-button-label = Адхіліць
+sync-to-mobile-button-label = Сінхранізаваць з мабільным
+desktop-to-mobile-qr-code-alt =
+    .aria-label = QR-код для сцягвання { -brand-product-name } для мабільных прылад

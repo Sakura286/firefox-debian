@@ -64,6 +64,7 @@ split-dismiss-button-manage-settings-option-label = จัดการการ�
 
 sidebar-button-callout-title = แสดงชื่อแท็บในแถบข้าง
 sidebar-button-callout-subtitle = ใช้ปุ่มแถบข้างเพื่อขยายแถบข้างเพื่อให้คุณสามารถเห็นชื่อแท็บได้
+sidebar-button-callout-vertical-tabs = เมื่อต้องการแสดงแท็บของคุณ ให้เลือกปุ่มแถบข้างในแถบเครื่องมือ
 
 ## Sidebar Callout Survey Strings
 
@@ -94,3 +95,19 @@ sidebar-genai-survey-satisfaction-question = คุณพอใจกับก�
 sidebar-genai-survey-productive-question =
     คุณเห็นด้วยหรือไม่เห็นด้วยกับคำกล่าวนี้มากแค่ไหน:<br/>
     “บอตสนทนา AI ในแถบข้างช่วยให้ฉันทำงานได้คล่องตัวมากขึ้น”?
+unified-search-callout-title = สลับไปมาระหว่างเครื่องมือค้นหา
+unified-search-callout-subtitle = เลือกสิ่งที่เหมาะที่สุดสำหรับการค้นหาที่เฉพาะเจาะจงของคุณ
+unified-search-callout-primary-label = ถัดไป
+unified-search-callout-secondary-label = ยกเลิก
+unified-search-engines-callout-title = ค้นหาด้วยทางลัด
+unified-search-engines-callout-subtitle = พิมพ์ “@” ตามด้วยคำสำคัญเพื่อค้นหาประวัติ ที่คั่นหน้า แท็บ หรือเครื่องมือค้นหาอื่นๆ
+unified-search-engines-callout-primary-label = เข้าใจแล้ว
+actions-callout-title = ทำงานทั่วไปให้เสร็จสิ้นหรือเข้าถึงการตั้งค่าพื้นฐาน
+# The user can type "print" and "clear" and a button will appear in the
+# search bar (e.g. Print page) the user can click to initiate the action.
+# These example text inputs correlate to the the following strings
+# (either matching the whole string, or the first word of the string).
+# "print" - quickactions-cmd-print
+# "clear" - quickactions-cmd-clearhistory
+# When localizing, ensure the translations match to ensure the action button appears as expected.
+actions-callout-subtitle = ลองพิมพ์การกระทำ อย่างเช่น “print” เพื่อพิมพ์หน้าเว็บ หรือ “clear” เพื่อล้างประวัติของคุณ

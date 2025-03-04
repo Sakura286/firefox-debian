@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = AI Chatbot
 menu-view-review-checker =
     .label = Kontrola pohódnoćenjow
+menu-view-contextual-password-manager =
+    .label = Hesła
 sidebar-options-menu-button =
     .title = Meni wočinić
 
@@ -50,6 +52,18 @@ sidebar-position-right =
     .label = Naprawo pokazać
 sidebar-vertical-tabs =
     .label = Wertikalne rajtarki
+sidebar-settings =
+    .label = Nastajenja bóčnicy
+sidebar-hide-tabs-and-sidebar =
+    .label = Rajtarki a bóčnicu schować
+sidebar-show-on-the-right =
+    .label = Bóčnicu doprawa přesunyć
+sidebar-show-on-the-left =
+    .label = Bóčnicu dolěwa přesunyć
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = Bóčnicu pod kursorom pokazać
 sidebar-horizontal-tabs =
     .label = Horicontalne rajtarki
 sidebar-customize-tabs-header =
@@ -103,6 +117,8 @@ sidebar-menu-customize-label =
     .label = Bóčnicu přiměrić
 sidebar-menu-review-checker-label =
     .label = Kontrola pohódnoćenjow
+sidebar-menu-contextual-password-manager-label =
+    .label = Hesła
 
 ## Tooltips for sidebar menu items.
 
@@ -125,6 +141,16 @@ sidebar-menu-close-bookmarks-tooltip = Zapołožki začinić ({ $shortcut })
 sidebar-menu-open-ai-chatbot-tooltip = KI chatbot wočinić
 sidebar-menu-close-ai-chatbot-tooltip = KI chatbot začinić
 
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-tooltip-generic = AI chatbot ({ $shortcut }) wočinić
+sidebar-menu-open-ai-chatbot-provider-tooltip = { $provider } ({ $shortcut }) wočinić
+sidebar-menu-close-ai-chatbot-tooltip-generic = AI chatbot ({ $shortcut }) začinić
+sidebar-menu-close-ai-chatbot-provider-tooltip = { $provider } ({ $shortcut }) začinić
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -135,6 +161,8 @@ sidebar-menu-syncedtabs-header =
     .heading = Rajtarki z druhich gratow
 sidebar-menu-bookmarks-header =
     .heading = Zapołožki
+sidebar-menu-cpm-header =
+    .heading = Hesła
 sidebar-panel-header-close-button =
     .tooltiptext = Začinić
 
@@ -158,18 +186,6 @@ show-sidebars =
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = Bóčnicu pokazać
-    .label = Bóčnicy
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = Bóčnicu schować
-    .label = Bóčnicy
-sidebar-widget-show-sidebar =
-    .tooltiptext = Bóčnicu pokazać
-    .label = Bóčnicy
-sidebar-widget-hide-sidebar =
-    .tooltiptext = Bóčnicu schować
-    .label = Bóčnicy
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

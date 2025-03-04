@@ -441,6 +441,7 @@ onboarding-checklist-sign-up = Тіркеліңіз немесе тіркелг�
 
 ## Tab Groups feature onboarding strings
 
+tab-groups-onboarding-dismiss = ОК
 
 ## Multi Profiles feature onboarding messages
 
@@ -448,3 +449,8 @@ multi-profile-spotlight-title = { -brand-product-name } профильдерін
 multi-profile-spotlight-cta = Профиль жасау
 multi-profile-callout-title = Жұмыс және көңіл көтеру үшін әртүрлі профильдер жасау
 multi-profile-callout-cta = Профиль жасау
+
+## Desktop to Mobile Adoption feature callout strings
+
+dismiss-button-label = Елемеу
+sync-to-mobile-button-label = Мобильді құрылғымен синхрондау

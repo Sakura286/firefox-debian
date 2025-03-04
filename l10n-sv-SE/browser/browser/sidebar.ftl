@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = AI Chatbot
 menu-view-review-checker =
     .label = Recensionsgranskare
+menu-view-contextual-password-manager =
+    .label = Lösenord
 sidebar-options-menu-button =
     .title = Öppna meny
 
@@ -50,6 +52,18 @@ sidebar-position-right =
     .label = Visa till höger
 sidebar-vertical-tabs =
     .label = Vertikala flikar
+sidebar-settings =
+    .label = Inställningar för sidofält
+sidebar-hide-tabs-and-sidebar =
+    .label = Dölj flikar och sidofält
+sidebar-show-on-the-right =
+    .label = Flytta sidofältet till höger
+sidebar-show-on-the-left =
+    .label = Flytta sidofältet till vänster
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = Expandera sidofält vid hovring
 sidebar-horizontal-tabs =
     .label = Horisontella flikar
 sidebar-customize-tabs-header =
@@ -103,6 +117,8 @@ sidebar-menu-customize-label =
     .label = Anpassa sidofält
 sidebar-menu-review-checker-label =
     .label = Recensionsgranskare
+sidebar-menu-contextual-password-manager-label =
+    .label = Lösenord
 
 ## Tooltips for sidebar menu items.
 
@@ -125,6 +141,16 @@ sidebar-menu-close-bookmarks-tooltip = Stäng bokmärken ({ $shortcut })
 sidebar-menu-open-ai-chatbot-tooltip = Öppna AI chatbot
 sidebar-menu-close-ai-chatbot-tooltip = Stäng AI chatbot
 
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-tooltip-generic = Öppna AI chatbot ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = Öppna { $provider } ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = Stäng AI chatbot ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = Stäng { $provider } ({ $shortcut })
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -135,6 +161,8 @@ sidebar-menu-syncedtabs-header =
     .heading = Flikar från andra enheter
 sidebar-menu-bookmarks-header =
     .heading = Bokmärken
+sidebar-menu-cpm-header =
+    .heading = Lösenord
 sidebar-panel-header-close-button =
     .tooltiptext = Stäng
 
@@ -158,18 +186,6 @@ show-sidebars =
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = Expandera sidofältet
-    .label = Sidofält
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = Komprimera sidofältet
-    .label = Sidofält
-sidebar-widget-show-sidebar =
-    .tooltiptext = Visa sidofält
-    .label = Sidofält
-sidebar-widget-hide-sidebar =
-    .tooltiptext = Dölj sidofält
-    .label = Sidofält
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

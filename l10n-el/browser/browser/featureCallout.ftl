@@ -64,6 +64,7 @@ split-dismiss-button-manage-settings-option-label = Διαχείριση ρυθ�
 
 sidebar-button-callout-title = Εμφάνιση τίτλων καρτελών στην πλαϊνή γραμμή
 sidebar-button-callout-subtitle = Χρησιμοποιήστε το κουμπί της πλαϊνής γραμμής για να αναπτύξετε την πλαϊνή γραμμή, ώστε να βλέπετε τους τίτλους καρτελών.
+sidebar-button-callout-vertical-tabs = Για να εμφανιστούν οι καρτέλες σας, επιλέξτε το κουμπί της πλαϊνής γραμμής στη γραμμή εργαλείων.
 
 ## Sidebar Callout Survey Strings
 
@@ -90,7 +91,23 @@ sidebar-callout-survey-saved-websites-2 = Γρήγορη πρόσβαση στο
 sidebar-callout-survey-none-of-above = Κανένα από τα παραπάνω
 sidebar-callout-survey-submit = Υποβολή
 sidebar-callout-survey-thank-you = Ευχαριστούμε για τα σχόλιά σας!
-sidebar-genai-survey-satisfaction-question = Πόσο ικανοποιημένοι είστε με την πρόσβαση σε ένα chatbot με AI στην πλευρική γραμμή;
+sidebar-genai-survey-satisfaction-question = Πόσο ικανοποιημένοι είστε με την πρόσβαση σε ένα chatbot ΤΝ στην πλαϊνή γραμμή;
 sidebar-genai-survey-productive-question =
-    Σε ποιο βαθμό συμφωνείτε ή διαφωνείτε με τη δήλωση:<br/>
-    “Με βοηθά το chatbot AI στην πλευρική γραμμή να είμαι πιο παραγωγικός/-ή”;
+    Σε ποιο βαθμό συμφωνείτε ή διαφωνείτε με αυτήν τη δήλωση:<br/>
+    «Με βοηθά το chatbot ΤΝ στην πλαϊνή γραμμή να είμαι πιο παραγωγικός/-ή»;
+unified-search-callout-title = Εναλλαγή μεταξύ μηχανών αναζήτησης
+unified-search-callout-subtitle = Επιλέξτε αυτή που λειτουργεί καλύτερα για τη συγκεκριμένη αναζήτηση.
+unified-search-callout-primary-label = Επόμενο
+unified-search-callout-secondary-label = Απόρριψη
+unified-search-engines-callout-title = Αναζήτηση με συντόμευση
+unified-search-engines-callout-subtitle = Πληκτρολογήστε «@» και έπειτα, μια λέξη-κλειδί για να κάνετε αναζήτηση στο ιστορικό, τους σελιδοδείκτες, τις καρτέλες ή με κάποια άλλη μηχανή αναζήτησης.
+unified-search-engines-callout-primary-label = Το κατάλαβα
+actions-callout-title = Ολοκληρώστε κοινές εργασίες ή αποκτήστε πρόσβαση σε βασικές ρυθμίσεις
+# The user can type "print" and "clear" and a button will appear in the
+# search bar (e.g. Print page) the user can click to initiate the action.
+# These example text inputs correlate to the the following strings
+# (either matching the whole string, or the first word of the string).
+# "print" - quickactions-cmd-print
+# "clear" - quickactions-cmd-clearhistory
+# When localizing, ensure the translations match to ensure the action button appears as expected.
+actions-callout-subtitle = Δοκιμάστε να πληκτρολογήστε «εκτύπωση» για να εκτυπώσετε μια σελίδα ή «απαλοιφή» για να διαγράψετε το ιστορικό σας.

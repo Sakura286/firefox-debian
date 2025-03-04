@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = Chatbot IA
 menu-view-review-checker =
     .label = Verificaziun da recensiuns
+menu-view-contextual-password-manager =
+    .label = Pleds-clav
 sidebar-options-menu-button =
     .title = Avrir il menu
 
@@ -50,6 +52,18 @@ sidebar-position-right =
     .label = Mussar a dretga
 sidebar-vertical-tabs =
     .label = Tabs verticals
+sidebar-settings =
+    .label = Parameters da la trav laterala
+sidebar-hide-tabs-and-sidebar =
+    .label = Zuppentar ils tabs e la trav laterala
+sidebar-show-on-the-right =
+    .label = Spustar la trav laterala a dretga
+sidebar-show-on-the-left =
+    .label = Spustar la trav laterala a sanestra
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = Extender la trav laterala cun passar cun la mieur
 sidebar-horizontal-tabs =
     .label = Tabs orizontals
 sidebar-customize-tabs-header =
@@ -103,6 +117,8 @@ sidebar-menu-customize-label =
     .label = Persunalisar la trav laterala
 sidebar-menu-review-checker-label =
     .label = Verificaziun da recensiuns
+sidebar-menu-contextual-password-manager-label =
+    .label = Pleds-clav
 
 ## Tooltips for sidebar menu items.
 
@@ -125,6 +141,16 @@ sidebar-menu-close-bookmarks-tooltip = Serrar ils segnapaginas ({ $shortcut })
 sidebar-menu-open-ai-chatbot-tooltip = Avrir il chatbot IA
 sidebar-menu-close-ai-chatbot-tooltip = Serrar il chatbot IA
 
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-tooltip-generic = Avrir il chatbot IA ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = Avrir { $provider } ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = Serrar il chatbot IA ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = Serrar { $provider } ({ $shortcut })
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -135,6 +161,8 @@ sidebar-menu-syncedtabs-header =
     .heading = Tabs dad auters apparats
 sidebar-menu-bookmarks-header =
     .heading = Segnapaginas
+sidebar-menu-cpm-header =
+    .heading = Pleds-clav
 sidebar-panel-header-close-button =
     .tooltiptext = Serrar
 
@@ -158,18 +186,6 @@ show-sidebars =
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = Expander la trav laterala
-    .label = Travs lateralas
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = Reducir la trav laterala
-    .label = Travs lateralas
-sidebar-widget-show-sidebar =
-    .tooltiptext = Mussar la trav laterala
-    .label = Travs lateralas
-sidebar-widget-hide-sidebar =
-    .tooltiptext = Zuppentar la trav laterala
-    .label = Travs lateralas
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

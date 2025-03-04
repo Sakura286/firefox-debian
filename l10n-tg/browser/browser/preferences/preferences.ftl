@@ -148,6 +148,11 @@ preferences-data-migration-description = Хатбаракҳо, ниҳонвож�
 preferences-data-migration-button =
     .label = Ворид кардани маълумот
     .accesskey = В
+preferences-profiles-header = Профилҳо
+preferences-manage-profiles-description = Ҳар як профил дорои маълумоти тамошобинӣ ва танзимоти алоҳида мебошад, аз он ҷумла таърих, ниҳонвожаҳо ва ғайра.
+preferences-manage-profiles-learn-more = Маълумоти бештар
+preferences-manage-profiles-button =
+    .label = Идоракунии профилҳо
 tabs-group-header = Варақаҳо
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab варақаҳоро аз рӯи тартиби истифодаи охирин иваз мекунад
@@ -225,6 +230,16 @@ containers-remove-cancel-button = Ин дарбаргиранда тоза ка�
 settings-tabs-show-image-in-preview =
     .label = Нишон додани пешнамоиши тасвир ҳангоми гузоштани муш ба болои варақа
     .accessKey = h
+browser-layout-header = Тарҳбандии браузер
+browser-layout-horizontal-tabs =
+    .label = Варақаҳои уфуқӣ
+browser-layout-horizontal-tabs-desc = Намоиш дар болои браузер
+browser-layout-vertical-tabs =
+    .label = Варақаҳои амудӣ
+browser-layout-vertical-tabs-desc = Намоиш дар паҳлуи браузер, дар навори ҷонибӣ
+browser-layout-show-sidebar =
+    .label = Намоиш додани навори ҷонибӣ
+browser-layout-show-sidebar-desc = Аз саҳифаи асосии худ нарафта, ба хатбаракҳо, варақаҳо дар телефони худ, чат-боти зеҳни сунъӣ «AI» ва имкониятҳои дигар зуд дастрасӣ пайдо намоед.
 
 ## General Section - Language & Appearance
 
@@ -1141,7 +1156,7 @@ addressbar-locbar-showrecentsearches-option =
     .label = Намоиш додани ҷустуҷӯҳои охирин
     .accesskey = Н
 addressbar-locbar-showtrendingsuggestions-option =
-    .label = Намоиш додани пешниҳодҳои ҷустуҷӯи тамоюл
+    .label = Намоиши пешниҳодҳои ҷустуҷӯи ҳавасангез
     .accesskey = Н
 addressbar-quickactions-learn-more = Маълумоти бештар
 
@@ -1306,6 +1321,8 @@ permissions-addon-exceptions =
 collection-header = Ҷамъоварӣ ва истифодаи маълумот аз ҷониби «{ -brand-short-name }»
 collection-header2 = Ҷамъоварӣ ва истифодабарии маълумоти «{ -brand-short-name }»
     .searchkeywords = телеметрия
+preferences-collection-description = Мо cаъю кӯшиш мекунем, ки ба шумо имконияти интихобро таъмин намоем ва танҳо он маълумоти камтаринеро ҷамъ мекунем, ки барои беҳтар кардани «{ -brand-product-name }» барои ҳамаи мо лозим мешавад.
+preferences-collection-privacy-notice = Намоиш додани «Огоҳномаи махфият»
 collection-description = Мо мекӯшем, ки ба шумо имконотро пешниҳод намоем ва танҳо он чизеро ҷамъ кунем, ки барои таъмин ва такмил додани «{ -brand-short-name }» барои ҳамаи мо лозим мебошад. Мо ҳамеша пеш аз гирифтани маълумоти шахсӣ иҷозат мепурсем.
 collection-privacy-notice = Огоҳномаи махфият
 collection-health-report-telemetry-disabled = Шумо дигар ба { -vendor-short-name } барои ҷамъ кардани маълумоти техникӣ ва ҳамкорӣ иҷозат намедиҳед. Ҳамаи маълумот дар ҳудуди 30 рӯзи охир нест карда мешавад.
@@ -1405,6 +1422,8 @@ space-alert-under-5gb-message2 = <strong>Фазои диски «{ -brand-short-
 ## Privacy Section - HTTPS-Only
 
 httpsonly-header = Реҷаи «Танҳо HTTPS»
+httpsonly-description3 = Ин имкон танҳо ба пайвастҳои бехатар ба сомонаҳо иҷозат медиҳад. «{ -brand-short-name }» пеш аз сохтани пайвастшавии ҳифзнашуда иҷозат мепурсад.
+httpsonly-learn-more2 = Чӣ тавр реҷаи «Танҳо HTTPS» кор мекунад
 httpsonly-description = HTTPS байни «{ -brand-short-name }» ва сомонаҳое, ки шумо истифода мебаред, пайвастшавии бехатар ва рамзгузоришударо таъмин менамояд. Бисёр сомонаҳо «HTTPS»-ро дастгирӣ менамоянд, ва агар Реҷаи «Танҳо HTTPS» фаъол шуда бошад, он гоҳ браузери «{ -brand-short-name }» ҳамаи пайвастҳоро ба «HTTPS» такмил медиҳад.
 httpsonly-description2 = «{ -brand-short-name }» ба сомонаҳое, ки шумо ташриф меоред, пайвастҳои бехатар ва рамзгузоришударо эҷод мекунад. «{ -brand-short-name }» шуморо огоҳ мекунад, агар пайвастшавӣ ҳатто ҳангоми фаъол будани реҷаи «Танҳо HTTPS» бехатар набошад.
 httpsonly-learn-more = Маълумоти бештар
@@ -1414,6 +1433,9 @@ httpsonly-radio-enabled2 =
     .label = Танҳо HTTPS бояд дар ҳамаи равзанаҳо истифода карда шавад
 httpsonly-radio-enabled-pbm =
     .label = Фаъол кардани реҷаи «Танҳо HTTPS» танҳо дар равзанаҳои хусусӣ
+httpsonly-radio-disabled3 =
+    .label = Реҷаи «Танҳо HTTPS» фаъол карда нашавад
+    .description = «{ -brand-short-name }» то ҳол метавонад баъзе пайвастҳоро такмид диҳад
 httpsonly-radio-enabled-pbm2 =
     .label = Танҳо HTTPS бояд дар равзанаҳои хусусӣ истифода карда шавад
 httpsonly-radio-disabled =

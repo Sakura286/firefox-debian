@@ -64,6 +64,7 @@ split-dismiss-button-manage-settings-option-label = Spravovať nastavenia
 
 sidebar-button-callout-title = Zobrazovať názvy kariet na bočnom paneli
 sidebar-button-callout-subtitle = Pomocou tlačidla bočného panela rozbaľte bočný panel, aby ste videli názvy kariet.
+sidebar-button-callout-vertical-tabs = Ak chcete zobraziť svoje karty, použíte tlačidlo bočného panela na paneli s nástrojmi.
 
 ## Sidebar Callout Survey Strings
 
@@ -78,7 +79,7 @@ sidebar-callout-survey-very-dissatisfied-2 = veľmi nespokojný
 sidebar-callout-survey-dont-use-it = nepoužívam ho
 sidebar-callout-survey-productive-question =
     Do akej miery súhlasíte alebo nesúhlasíte s týmto tvrdením:<br/>
-    „Bočný panel { -brand-short-name(case: "gen") } mi pomáha byť produktívnejší“?
+    “Bočný panel { -brand-short-name(case: "gen") } mi pomáha byť produktívnejší”?
 sidebar-callout-survey-strongly-agree = rozhodne súhlasím
 sidebar-callout-survey-agree = súhlasím
 sidebar-callout-survey-disagree = nesúhlasím
@@ -93,4 +94,20 @@ sidebar-callout-survey-thank-you = Ďakujeme za vašu spätnú väzbu.
 sidebar-genai-survey-satisfaction-question = Ako ste spokojní s prístupom k AI chatbotu na bočnom paneli?
 sidebar-genai-survey-productive-question =
     Do akej miery súhlasíte alebo nesúhlasíte s týmto tvrdením:<br/>
-    „AI chatbot na bočnom paneli mi pomáha byť produktívnejší“?
+    “AI chatbot na bočnom paneli mi pomáha byť produktívnejší”?
+unified-search-callout-title = Prepínajte medzi vyhľadávačmi
+unified-search-callout-subtitle = Vyberte si, čo najlepšie vyhovuje vášmu konkrétnemu vyhľadávaniu.
+unified-search-callout-primary-label = Ďalej
+unified-search-callout-secondary-label = Zavrieť
+unified-search-engines-callout-title = Hľadajte pomocou skratky
+unified-search-engines-callout-subtitle = Ak chcete vyhľadávať v histórii, záložkách, kartách alebo pomocou iného vyhľadávacieho nástroja, napíšte “@” a za ním kľúčové slovo.
+unified-search-engines-callout-primary-label = Rozumiem
+actions-callout-title = Dokončite bežné úlohy alebo získajte prístup k základným nastaveniam
+# The user can type "print" and "clear" and a button will appear in the
+# search bar (e.g. Print page) the user can click to initiate the action.
+# These example text inputs correlate to the the following strings
+# (either matching the whole string, or the first word of the string).
+# "print" - quickactions-cmd-print
+# "clear" - quickactions-cmd-clearhistory
+# When localizing, ensure the translations match to ensure the action button appears as expected.
+actions-callout-subtitle = Skúste zadať akciu, napríklad “tlačiť”, ak chcete vytlačiť stránku, alebo “vymazať”, ak chcete vymazať históriu.

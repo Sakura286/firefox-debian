@@ -59,6 +59,11 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = { $provider } so prašeć
+genai-menu-remove-generic =
+    .label = Chatbot KI wotstronić
+# $provider (string) - name of the provider
+genai-menu-remove-provider =
+    .label = { $provider } wotstronić
 genai-input-ask-generic =
     .placeholder = Prašejće so AI chatbot
 # $provider (string) - name of the provider

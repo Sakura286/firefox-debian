@@ -2,7 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } -Fren amaɣnu n useqdac
 profile-window-heading = Fren amaɣnu { -brand-short-name }
 profile-window-create-profile = Rnu amaɣnu
 profile-card-edit-button =
@@ -24,8 +23,12 @@ original-profile-name = Amaɣnu aɣbalu
 edit-profile-page-title = Ẓreg amaɣnu
 edit-profile-page-header = Ẓreg amaɣnu-k
 edit-profile-page-profile-name-label = Isem n umaɣnu
+edit-profile-page-theme-header-2 =
+    .label = Asentel
 edit-profile-page-theme-header = Asentel
 edit-profile-page-explore-themes = Snirem ugar n yisental
+edit-profile-page-avatar-header-2 =
+    .label = Avataṛ
 edit-profile-page-avatar-header = Avataṛ
 edit-profile-page-delete-button =
     .label = Kkes
@@ -66,3 +69,9 @@ profiles-light-theme = Aceɛlal
 profiles-dark-theme = Aberkan
 # The default system theme
 profiles-system-theme = Anagraw
+
+## Alternative text for default profile icons
+
+
+## Labels for default avatar icons
+

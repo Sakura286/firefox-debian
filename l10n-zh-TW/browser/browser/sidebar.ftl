@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = AI 聊天機器人
 menu-view-review-checker =
     .label = 商品評論檢查器
+menu-view-contextual-password-manager =
+    .label = 密碼
 sidebar-options-menu-button =
     .title = 開啟選單
 
@@ -50,6 +52,18 @@ sidebar-position-right =
     .label = 在右邊顯示
 sidebar-vertical-tabs =
     .label = 垂直分頁標籤
+sidebar-settings =
+    .label = 側邊欄選項
+sidebar-hide-tabs-and-sidebar =
+    .label = 隱藏分頁與側邊欄
+sidebar-show-on-the-right =
+    .label = 將側邊欄移至右方
+sidebar-show-on-the-left =
+    .label = 將側邊欄移至左方
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = 在滑鼠移到上方時展開
 sidebar-horizontal-tabs =
     .label = 水平分頁標籤
 sidebar-customize-tabs-header =
@@ -103,6 +117,8 @@ sidebar-menu-customize-label =
     .label = 自訂側邊欄
 sidebar-menu-review-checker-label =
     .label = 商品評論檢查器
+sidebar-menu-contextual-password-manager-label =
+    .label = 密碼
 
 ## Tooltips for sidebar menu items.
 
@@ -125,6 +141,16 @@ sidebar-menu-close-bookmarks-tooltip = 關閉書籤（{ $shortcut }）
 sidebar-menu-open-ai-chatbot-tooltip = 開啟 AI 聊天機器人
 sidebar-menu-close-ai-chatbot-tooltip = 關閉 AI 聊天機器人
 
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-tooltip-generic = 開啟 AI 聊天機器人（{ $shortcut }）
+sidebar-menu-open-ai-chatbot-provider-tooltip = 開啟 { $provider }（{ $shortcut }）
+sidebar-menu-close-ai-chatbot-tooltip-generic = 關閉 AI 聊天機器人（{ $shortcut }）
+sidebar-menu-close-ai-chatbot-provider-tooltip = 關閉 { $provider }（{ $shortcut }）
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -135,6 +161,8 @@ sidebar-menu-syncedtabs-header =
     .heading = 來自其他裝置的分頁
 sidebar-menu-bookmarks-header =
     .heading = 書籤
+sidebar-menu-cpm-header =
+    .heading = 密碼
 sidebar-panel-header-close-button =
     .tooltiptext = 關閉
 
@@ -158,18 +186,6 @@ show-sidebars =
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = 展開側邊欄
-    .label = 側邊欄
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = 摺疊側邊欄
-    .label = 側邊欄
-sidebar-widget-show-sidebar =
-    .tooltiptext = 顯示側邊欄
-    .label = 側邊欄
-sidebar-widget-hide-sidebar =
-    .tooltiptext = 隱藏側邊欄
-    .label = 側邊欄
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

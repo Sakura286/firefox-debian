@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = «{ -brand-short-name }» - Интихоби профили корбар
 profile-window-heading = Интихоби профили «{ -brand-short-name }»
 profile-window-body = Тамошобинии худро барои фаъолияти корӣ ё шахсӣ, аз он ҷумла чизҳои дигар ба монанди ниҳонвожаҳо ё хатбаракҳо, комилан ҷудо нигоҳ доред. Ё барои ҳар касе, ки ин дастгоҳро истифода мебарад, профилҳои алоҳидаро эҷод намоед.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Интихоб кардани профил ҳангоми кушодани «{ -brand-short-name }»
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = Вақте ки «{ -brand-short-name }» кушода мешавад, инро нишон диҳед
 profile-window-create-profile = Эҷод кардани профил
 profile-card-edit-button =
     .title = Таҳрир кардани профил
@@ -31,8 +27,12 @@ original-profile-name = Профили аслӣ
 edit-profile-page-title = Таҳрир кардани профил
 edit-profile-page-header = Таҳрир кардани профили худ
 edit-profile-page-profile-name-label = Номи профил
+edit-profile-page-theme-header-2 =
+    .label = Мавзуъ
 edit-profile-page-theme-header = Мавзуъ
 edit-profile-page-explore-themes = Дидани мавзуъҳои бештар
+edit-profile-page-avatar-header-2 =
+    .label = Аватар
 edit-profile-page-avatar-header = Аватар
 edit-profile-page-delete-button =
     .label = Нест кардан
@@ -48,6 +48,8 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = Ба анҷом расонидани таҳрир
 profile-window-title-2 = { -brand-short-name } - Профилеро интихоб намоед
+profile-window-logo =
+    .alt = Ангораи «{ -brand-short-name }»
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -96,3 +98,27 @@ profiles-light-theme = Равшан
 profiles-dark-theme = Торик
 # The default system theme
 profiles-system-theme = Низом
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = Китоб
+briefcase-avatar-alt =
+    .alt = Ҷузвгир
+flower-avatar-alt =
+    .alt = Гул
+heart-avatar-alt =
+    .alt = Дил
+shopping-avatar-alt =
+    .alt = Сабади харидорӣ
+star-avatar-alt =
+    .alt = Ситора
+
+## Labels for default avatar icons
+
+book-avatar = Китоб
+briefcase-avatar = Ҷузвгир
+flower-avatar = Гул
+heart-avatar = Дил
+shopping-avatar = Сабади харидорӣ
+star-avatar = Ситора

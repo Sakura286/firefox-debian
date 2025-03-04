@@ -631,9 +631,15 @@ urlbar-searchmode-tabs =
     .label = زبانه‌ها
 urlbar-searchmode-history =
     .label = تاریخچه
+urlbar-searchmode-actions =
+    .label = کنش‌ها
 urlbar-searchmode-exit-button =
     .tooltiptext = بستن
+# Label shown on the top of Searchmode Switcher popup. After this label, the
+# available search engines will be listed.
 urlbar-searchmode-popup-description = این بار جستجو با:
+urlbar-searchmode-popup-search-settings-menuitem =
+    .label = تنظیمات جستجو
 urlbar-searchmode-popup-search-settings = تنظیمات جستجو
 
 ## Action text shown in urlbar results, usually appended after the search

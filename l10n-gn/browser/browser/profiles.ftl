@@ -2,14 +2,10 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } - Eiporavo poruhára mba’ete
 profile-window-heading = Eiporavo poruhára mba’ete { -brand-short-name }
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Eiporavo mba’ete ijurujávo { -brand-short-name }
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = Ehechauka kóva ijurujávo { -brand-short-name }
 profile-window-create-profile = Emoheñói mba’ete
 profile-card-edit-button =
     .title = Embosako’i mba’ete
@@ -30,8 +26,12 @@ original-profile-name = Mba’ete ha’etéva
 edit-profile-page-title = Embosako’i mba’ete
 edit-profile-page-header = Embosako’i ne mba’ete
 edit-profile-page-profile-name-label = Mba’ete réra
+edit-profile-page-theme-header-2 =
+    .label = Téma
 edit-profile-page-theme-header = Téma
 edit-profile-page-explore-themes = Ehapykueho hetave téma
+edit-profile-page-avatar-header-2 =
+    .label = Avatar
 edit-profile-page-avatar-header = Avatar
 edit-profile-page-delete-button =
     .label = Mboguete
@@ -46,6 +46,8 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = Emohu’ã mbasako’i
 profile-window-title-2 = { -brand-short-name } - Eiporavo mba’ete
+profile-window-logo =
+    .alt = { -brand-short-name } ra’ãnga’i
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -94,3 +96,27 @@ profiles-light-theme = Tesakã
 profiles-dark-theme = Ypytũ
 # The default system theme
 profiles-system-theme = Apopyvusu
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = Aranduka
+briefcase-avatar-alt =
+    .alt = Kuatiaryru
+flower-avatar-alt =
+    .alt = Yvoty
+heart-avatar-alt =
+    .alt = Korasõ
+shopping-avatar-alt =
+    .alt = Mba’yruguata’i jejoguaha
+star-avatar-alt =
+    .alt = Mbyja
+
+## Labels for default avatar icons
+
+book-avatar = Aranduka
+briefcase-avatar = Kuatiaryru
+flower-avatar = Yvoty
+heart-avatar = Korasõ
+shopping-avatar = Mba’yruguata’i jejoguaha
+star-avatar = Mbyja

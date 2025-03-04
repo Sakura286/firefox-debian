@@ -448,6 +448,11 @@ onboarding-checklist-sign-up = Registrati o accedi al tuo account
 
 tab-groups-onboarding-feature-callout-title = Prova i gruppi di schede per ridurre il disordine e aumentare la concentrazione.
 tab-groups-onboarding-feature-callout-subtitle = Organizzati trascinando una scheda sopra l’altra per creare il tuo primo gruppo.
+tab-groups-onboarding-create-group-title-2 = Trova qui i tuoi gruppi di schede in qualsiasi momento.
+tab-groups-onboarding-create-group-no-alltabs-button-title = Trova i tuoi gruppi cercandoli nella barra degli indirizzi.
+tab-groups-onboarding-saved-groups-title-2 = Quando chiudi un gruppo di schede, puoi riaprirlo qui in qualsiasi momento.
+tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Trova i gruppi che hai chiuso cercandoli nella barra degli indirizzi.
+tab-groups-onboarding-session-restore-title = Riapri qui i gruppi di schede in qualsiasi momento.
 tab-groups-onboarding-saved-groups-title = Se chiudi un gruppo di schede, puoi riaprirlo qui in qualsiasi momento.
 tab-groups-onboarding-dismiss = OK
 
@@ -459,3 +464,14 @@ multi-profile-spotlight-cta = Crea un profilo
 multi-profile-callout-title = Crea profili diversi per lavoro e divertimento
 multi-profile-callout-subtitle = I profili ti consentono di mantenere le informazioni relative alla navigazione, come la cronologia delle ricerche e le password, completamente separate.
 multi-profile-callout-cta = Crea un profilo
+
+## Desktop to Mobile Adoption feature callout strings
+
+# If translating the headline is challenging, consider using a simplified alternative as a reference: 'Sync your browsing with Firefox for mobile.'
+desktop-to-mobile-headline = Scarica, sincronizza e vai!
+# The phrase, 'on the go', is used to describe when people are very busy and are traveling from place to place.
+desktop-to-mobile-subtitle = Scansiona il codice QR per scaricare { -brand-product-name } per dispositivi mobili. Una volta installato, seleziona “Sincronizza con dispositivi mobili” per accedere alle tue password, ai tuoi segnalibri e altro ancora ovunque ti trovi.
+dismiss-button-label = Chiudi
+sync-to-mobile-button-label = Sincronizza con dispositivi mobili
+desktop-to-mobile-qr-code-alt =
+    .aria-label = Codice QR per scaricare { -brand-product-name } per dispositivi mobili

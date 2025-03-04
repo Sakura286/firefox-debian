@@ -148,6 +148,11 @@ preferences-data-migration-description = Uvezi zabilješke, lozinke, povijest i 
 preferences-data-migration-button =
     .label = Uvezi podatke
     .accesskey = U
+preferences-profiles-header = Profili
+preferences-manage-profiles-description = Svaki profil ima zasebne podatke o pregledavanju i postavke, uključujući povijest, lozinke i drugo.
+preferences-manage-profiles-learn-more = Saznaj više
+preferences-manage-profiles-button =
+    .label = Upravljaj profilima
 tabs-group-header = Kartice
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab kruži kroz kartice redoslijedom zadnjeg korištenja
@@ -228,6 +233,16 @@ containers-remove-cancel-button = Nemoj ukloniti ovaj kontejner
 settings-tabs-show-image-in-preview =
     .label = Prikaži pregled slike kada prelaziš pokazivačem na kartici
     .accessKey = P
+browser-layout-header = Raspored preglednika
+browser-layout-horizontal-tabs =
+    .label = Vodoravne kartice
+browser-layout-horizontal-tabs-desc = Prikaži u gornjem dijelu preglednika
+browser-layout-vertical-tabs =
+    .label = Okomite kartice
+browser-layout-vertical-tabs-desc = Prikaži na strani, u bočnoj traci
+browser-layout-show-sidebar =
+    .label = Prikaži bočnu traku
+browser-layout-show-sidebar-desc = Brzo pristupi zabilješkama, karticama s telefona, UI chatbotovima i još mnogo toga bez napuštanja glavnog prikaza.
 
 ## General Section - Language & Appearance
 
@@ -588,7 +603,7 @@ home-prefs-shortcuts-by-option-sponsored =
 
 home-prefs-recommended-by-header =
     .label = Preporučeno od { $provider }
-home-prefs-recommended-by-description-new = Izuzetan sadržaj kojeg odabire { $provider }, dio obitelji { -brand-product-name }
+home-prefs-recommended-by-description-new = Izuzetan sadržaj kojeg odabire { $provider }, dio { -brand-product-name } obitelji
 home-prefs-recommended-by-header-generic =
     .label = Preporučene priče
 home-prefs-recommended-by-description-generic = Izniman sadržaj koji je pripremila { -brand-product-name } obitelj
@@ -617,7 +632,7 @@ home-prefs-recent-activity-description = Izbor nedavno posjećenih stranica i sa
 # and non-essential but also not entirely trivial and useless.
 home-prefs-snippets-header =
     .label = Kratke obavijesti
-home-prefs-snippets-description-new = Savjeti i vijesti od { -vendor-short-name } i { -brand-product-name }
+home-prefs-snippets-description-new = { -vendor-short-name } i { -brand-product-name } savijeti i novosti
 home-prefs-weather-header =
     .label = Vremenska prognoza
 home-prefs-weather-description = Današnja prognoza ukratko
@@ -1311,6 +1326,8 @@ permissions-addon-exceptions =
 collection-header = { -brand-short-name } – prikupljanje i upotreba podataka
 collection-header2 = { -brand-short-name } – prikupljanje i upotreba podataka
     .searchkeywords = telemetrija
+preferences-collection-description = Nastojimo pružiti izbor i prikupiti samo potrebne podatke za poboljšanje { -brand-product-name }a za sve.
+preferences-collection-privacy-notice = Pogledaj napomenu o privatnosti
 collection-description = Želimo ti omogućiti izbor i prikupljati samo ono što nam treba da bismo pružali i unaprijedili { -brand-short-name } za sve. Uvijek pitamo za dozvolu prije nego što počnemo primati osobne informacije.
 collection-privacy-notice = Napomena o privatnosti
 collection-health-report-telemetry-disabled = Više ne dopuštaš { -vendor-short-name } snimanje tehničkih podataka i podataka o interakciji. Svi stari podaci biti će izbrisani u roku od 30 dana.
@@ -1410,6 +1427,8 @@ space-alert-under-5gb-message2 = <strong>{ -brand-short-name(case: "dat") } pone
 ## Privacy Section - HTTPS-Only
 
 httpsonly-header = „Samo HTTPS” modus
+httpsonly-description3 = Dozvoljava samo sigurne veze s web-stranicama. { -brand-short-name } će pitati prije nesigurnog povezivanja.
+httpsonly-learn-more2 = Kako funkcionira modus „Samo HTTPS”
 httpsonly-description = HTTPS pruža sigurnu, šifriranu vezu između { -brand-short-name(case: "gen") } i web stranica koje posjećuješ. Većina web stranica podržava HTTPS, a ako je aktiviran „Samo HTTPS” modus, tada će { -brand-short-name } nadograditi sve veze na HTTPS.
 httpsonly-description2 = { -brand-short-name } stvara sigurne i šifrirane veze sa stranicama koje posjećuješ. { -brand-short-name } će te upozoriti ukoliko veza nije sigurna kada je uključena opcija „Samo HTTPS”.
 httpsonly-learn-more = Saznaj više
@@ -1419,6 +1438,9 @@ httpsonly-radio-enabled2 =
     .label = Koristi samo HTTPS u svim prozorima
 httpsonly-radio-enabled-pbm =
     .label = Aktiviraj „Samo HTTPS” modus samo u privatnim prozorima
+httpsonly-radio-disabled3 =
+    .label = Ne aktiviraj modus „Samo HTTPS”
+    .description = { -brand-short-name } će možda i nadalje nadograditi neke veze
 httpsonly-radio-enabled-pbm2 =
     .label = Koristi samo HTTPS u privatnim prozorima
 httpsonly-radio-disabled =

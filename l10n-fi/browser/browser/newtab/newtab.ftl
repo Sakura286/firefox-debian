@@ -316,6 +316,12 @@ newtab-custom-settings = Muokkaa lisää asetuksia
 
 newtab-wallpaper-title = Taustakuvat
 newtab-wallpaper-reset = Palauta oletusarvo
+newtab-wallpaper-upload-image = Lähetä kuva
+newtab-wallpaper-custom-color = Valitse väri
+# Variables
+#   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
+newtab-wallpaper-error-max-file-size = Kuvan koko ylitti tiedostokokorajan { $file_size } Mt. Yritä ladata pienempi tiedosto.
+newtab-wallpaper-error-file-type = Tiedostoa ei voitu lähettää. Yritä uudelleen toisella tiedostotyypillä.
 newtab-wallpaper-light-red-panda = Kultapanda
 newtab-wallpaper-light-mountain = Valkoinen vuori
 newtab-wallpaper-light-sky = Taivas violettien ja vaaleanpunaisten pilvien kera
@@ -359,8 +365,12 @@ newtab-wallpaper-abstract-purple = Violetit muodot
 newtab-wallpaper-abstract-orange = Oranssit muodot
 newtab-wallpaper-gradient-orange = Oranssi ja pinkki liukuväreissä
 newtab-wallpaper-abstract-blue-purple = Sinisiä ja violetteja muotoja
+newtab-wallpaper-abstract-white-curves = Valkoista ja varjostettuja kaaria
+newtab-wallpaper-abstract-purple-green = Violetin ja vihreän valon liukuväriä
+newtab-wallpaper-abstract-blue-purple-waves = Sinisiä ja violetteja aaltoilevia muotoja
+newtab-wallpaper-abstract-black-waves = Mustia aaltoilevia muotoja
 
-## Photographs
+## Celestial
 
 newtab-wallpaper-category-title-photographs = Valokuvat
 newtab-wallpaper-beach-at-sunrise = Ranta auringonnousun aikaan
@@ -369,6 +379,12 @@ newtab-wallpaper-storm-sky = Myrskyinen taivas
 newtab-wallpaper-sky-with-pink-clouds = Taivas ja vaaleanpunaiset pilvet
 newtab-wallpaper-red-panda-yawns-in-a-tree = Kultapanda haukottelee puussa
 newtab-wallpaper-white-mountains = Valkoiset vuoret
+newtab-wallpaper-hot-air-balloons = Värikkäitä kuumailmapalloja päiväsaikaan
+newtab-wallpaper-starry-canyon = Sininen tähtiyö
+newtab-wallpaper-suspension-bridge = Harmaa riippusilta päiväsaikaan
+newtab-wallpaper-sand-dunes = Valkoiset hiekkadyynit
+newtab-wallpaper-palm-trees = Kookospalmujen siluetti auringonnousun aikana
+newtab-wallpaper-forest-trees = Puut sumun peitossa
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
@@ -383,6 +399,19 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .title = { -newtab-wallpaper-feature-highlight-header }
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
+
+## Celestial
+
+# “Celestial” referring to astronomy; positioned in or relating to the sky,
+# or outer space as observed in astronomy.
+# Not to be confused with religious definition of the word.
+newtab-wallpaper-category-title-celestial = Taivaallinen
+newtab-wallpaper-celestial-lunar-eclipse = Kuunpimennys
+newtab-wallpaper-celestial-earth-night = Yökuva matalalta Maan kiertoradalta
+newtab-wallpaper-celestial-starry-sky = Tähtitaivas
+newtab-wallpaper-celestial-eclipse-time-lapse = Kuunpimennyksen kuvasarja
+newtab-wallpaper-celestial-black-hole = Mustan aukon galaksikuvitus
+newtab-wallpaper-celestial-river = Satelliittikuva joesta
 
 ## New Tab Weather
 
@@ -478,13 +507,22 @@ newtab-section-confirm-block-section-p1 = Haluatko varmasti estää tämän osio
 newtab-section-confirm-block-section-p2 = Estetty osio ei enää näy syötteessäsi.
 newtab-section-block-section-button = Estä tämä osio
 newtab-section-cancel-button = Ei nyt
+newtab-section-confirm-block-topic-p1 = Haluatko varmasti estää tämän aiheen?
+newtab-section-confirm-block-topic-p2 = Estetyt aiheet eivät enää näy syötteessäsi.
+# Variables:
+#   $topic (string) - Name of topic that user is blocking
+newtab-section-block-topic-button = Estä { $topic }
 
 ## Panel in the Customize menu section to manage followed and blocked topics
 
 newtab-section-mangage-topics-title = Aiheet
+newtab-section-manage-topics-button-v2 =
+    .label = Hallinnoi aiheita
+newtab-section-mangage-topics-followed-topics = Seurattu
 newtab-section-mangage-topics-button =
     .label = Seuratut ja estetyt aiheet
 newtab-section-mangage-topics-followed-topics-subtitle = Seuratut aiheet
 newtab-section-mangage-topics-followed-topics-empty-state = Et ole vielä seurannut yhtäkään aihetta.
+newtab-section-mangage-topics-blocked-topics = Estetty
 newtab-section-mangage-topics-blocked-topics-subtitle = Estetyt aiheet
 newtab-section-mangage-topics-blocked-topics-empty-state = Et ole vielä estänyt yhtäkään aihetta.

@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } - Wužywaŕski profil wubraś
 profile-window-heading = Wubjeŕśo profil { -brand-short-name }
 profile-window-body = Źaržćo swójo źěło a wósobinske pśeglědowanje, mjazy nimi na pśikład gronidła a cytańske znamjenja, cele separatne. Abo załožćo profile za kuždego, kenž toś ten rěd wužywa.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Wubjeŕśo profil, gaž se { -brand-short-name } wócynja
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = To pokazaś, gaž se { -brand-short-name } wócynja
 profile-window-create-profile = Profil załožyś
 profile-card-edit-button =
     .title = Profil wobźěłaś
@@ -31,8 +27,12 @@ original-profile-name = Originalny profil
 edit-profile-page-title = Profil wobźěłaś
 edit-profile-page-header = Wobźěłajśo swój profil
 edit-profile-page-profile-name-label = Profilowe mě
+edit-profile-page-theme-header-2 =
+    .label = Drastwa
 edit-profile-page-theme-header = Drastwa
 edit-profile-page-explore-themes = Wuslěźćo dalšne drastwy
+edit-profile-page-avatar-header-2 =
+    .label = Awatar
 edit-profile-page-avatar-header = Awatar
 edit-profile-page-delete-button =
     .label = Lašowaś
@@ -48,6 +48,8 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = Wobźěłanje dokóńcone
 profile-window-title-2 = { -brand-short-name } – Profil wubraś
+profile-window-logo =
+    .alt = Logo { -brand-short-name }
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -96,3 +98,27 @@ profiles-light-theme = Swětły
 profiles-dark-theme = Śamny
 # The default system theme
 profiles-system-theme = System
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = Knigły
+briefcase-avatar-alt =
+    .alt = Listowka
+flower-avatar-alt =
+    .alt = Kwětk
+heart-avatar-alt =
+    .alt = Wutšoba
+shopping-avatar-alt =
+    .alt = Nakupowański wózyk
+star-avatar-alt =
+    .alt = Gwězda
+
+## Labels for default avatar icons
+
+book-avatar = Knigły
+briefcase-avatar = Listowka
+flower-avatar = Kwětk
+heart-avatar = Wutšoba
+shopping-avatar = Nakupowański wózyk
+star-avatar = Gwězda

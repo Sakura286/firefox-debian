@@ -2,11 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } - Causissètz un perfil d'utilizaire
 profile-window-heading = Causissètz un perfil { -brand-short-name }
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = Afichar a la dobertura de { -brand-short-name }
 profile-window-create-profile = Crear un perfil
 profile-card-edit-button =
     .title = Modificar lo perfil
@@ -27,8 +23,12 @@ original-profile-name = Perfil d’origina
 edit-profile-page-title = Modificar lo perfil
 edit-profile-page-header = Modificar vòstre perfil
 edit-profile-page-profile-name-label = Nom del perfil
+edit-profile-page-theme-header-2 =
+    .label = Tèma
 edit-profile-page-theme-header = Tèma
 edit-profile-page-explore-themes = Descobrir mai de tèmas
+edit-profile-page-avatar-header-2 =
+    .label = Avatar
 edit-profile-page-avatar-header = Avatar
 edit-profile-page-delete-button =
     .label = Suprimir
@@ -70,3 +70,9 @@ profiles-light-theme = Clar
 profiles-dark-theme = Escur
 # The default system theme
 profiles-system-theme = Sistèma
+
+## Alternative text for default profile icons
+
+
+## Labels for default avatar icons
+

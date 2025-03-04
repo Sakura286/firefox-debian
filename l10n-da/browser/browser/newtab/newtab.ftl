@@ -317,6 +317,12 @@ newtab-custom-settings = Håndter flere indstillinger
 
 newtab-wallpaper-title = Baggrunde
 newtab-wallpaper-reset = Nulstil til standard
+newtab-wallpaper-upload-image = Upload et billede
+newtab-wallpaper-custom-color = Vælg en farve
+# Variables
+#   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
+newtab-wallpaper-error-max-file-size = Billedet overskrider grænsen for filstørrelse på { $file_size } MB. Prøv at uploade en mindre fil.
+newtab-wallpaper-error-file-type = Vi kunne ikke uploade din fil. Prøv igen med en anden filtype.
 newtab-wallpaper-light-red-panda = Rød panda
 newtab-wallpaper-light-mountain = Hvidt bjerg
 newtab-wallpaper-light-sky = Himmel med lilla og lyserøde skyer
@@ -360,8 +366,12 @@ newtab-wallpaper-abstract-purple = Lilla former
 newtab-wallpaper-abstract-orange = Orange former
 newtab-wallpaper-gradient-orange = Farveforløb i orange og pink
 newtab-wallpaper-abstract-blue-purple = Blå og lilla former
+newtab-wallpaper-abstract-white-curves = Hvid med skraverede kurver
+newtab-wallpaper-abstract-purple-green = Gradient med lilla og grønt lys
+newtab-wallpaper-abstract-blue-purple-waves = Blå og lilla bølgeformer
+newtab-wallpaper-abstract-black-waves = Sorte bølgeformer
 
-## Photographs
+## Celestial
 
 newtab-wallpaper-category-title-photographs = Fotografier
 newtab-wallpaper-beach-at-sunrise = Strand ved solopgang
@@ -370,6 +380,12 @@ newtab-wallpaper-storm-sky = Stormfuld himmel
 newtab-wallpaper-sky-with-pink-clouds = Himmel med lyserøde skyer
 newtab-wallpaper-red-panda-yawns-in-a-tree = Rød panda gaber i et træ
 newtab-wallpaper-white-mountains = Hvide bjerge
+newtab-wallpaper-hot-air-balloons = Luftballoner i forskellige farver om dagen
+newtab-wallpaper-starry-canyon = Blå stjernehimmel
+newtab-wallpaper-suspension-bridge = Fotografi af grå hængebro om dagen
+newtab-wallpaper-sand-dunes = Hvide klitter
+newtab-wallpaper-palm-trees = Silhuet med kokospalmer i den gyldne time
+newtab-wallpaper-forest-trees = Træer indhyllet i tåge
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
@@ -384,6 +400,19 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .title = { -newtab-wallpaper-feature-highlight-header }
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
+
+## Celestial
+
+# “Celestial” referring to astronomy; positioned in or relating to the sky,
+# or outer space as observed in astronomy.
+# Not to be confused with religious definition of the word.
+newtab-wallpaper-category-title-celestial = Rummet
+newtab-wallpaper-celestial-lunar-eclipse = Måneformørkelse
+newtab-wallpaper-celestial-earth-night = Nattefotografi fra lavt kredsløb om Jorden
+newtab-wallpaper-celestial-starry-sky = Stjernehimmel
+newtab-wallpaper-celestial-eclipse-time-lapse = Tidsforløb måneformørkelse
+newtab-wallpaper-celestial-black-hole = Illustration af galakse med sort hul
+newtab-wallpaper-celestial-river = Satellitfotografi af flod
 
 ## New Tab Weather
 
@@ -475,14 +504,26 @@ newtab-section-unblock-button = Fjern blokering
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = Er du sikker på, at du vil blokere dette afsnit
+newtab-section-confirm-block-section-p1 = Er du sikker på, at du vil blokere dette afsnit?
 newtab-section-confirm-block-section-p2 = Det blokerede afsnit vil ikke længere blive vist i dit feed.
 newtab-section-block-section-button = Bloker dette afsnit
 newtab-section-cancel-button = Ikke nu
+newtab-section-confirm-block-topic-p1 = Er du sikker på, at du vil blokere dette emne?
+newtab-section-confirm-block-topic-p2 = Det blokerede emner vil ikke længere blive vist i dit feed.
+# Variables:
+#   $topic (string) - Name of topic that user is blocking
+newtab-section-block-topic-button = Bloker { $topic }
 
 ## Panel in the Customize menu section to manage followed and blocked topics
 
 newtab-section-mangage-topics-title = Emner
+newtab-section-manage-topics-button-v2 =
+    .label = Håndter emner
+newtab-section-mangage-topics-followed-topics = Fulgt
+newtab-section-mangage-topics-button =
+    .label = Fulgte og blokerede emner
+newtab-section-mangage-topics-followed-topics-subtitle = Fulgte emner
 newtab-section-mangage-topics-followed-topics-empty-state = Du har ikke fulgt nogle emner endnu.
+newtab-section-mangage-topics-blocked-topics = Blokeret
 newtab-section-mangage-topics-blocked-topics-subtitle = Blokerede emner
 newtab-section-mangage-topics-blocked-topics-empty-state = Du har ikke blokeret nogen emner endnu.

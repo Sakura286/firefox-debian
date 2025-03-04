@@ -190,6 +190,9 @@ tabbrowser-ctrl-tab-list-all-tabs =
     .label = הצגת כל { $tabCount } הלשוניות
 
 ## Tab manager menu buttons
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
 
 tabbrowser-manager-mute-tab =
     .tooltiptext = השתקת לשונית
@@ -197,6 +200,18 @@ tabbrowser-manager-unmute-tab =
     .tooltiptext = ביטול השתקת לשונית
 tabbrowser-manager-close-tab =
     .tooltiptext = סגירת לשונית
+# This is for tab groups that have been "saved and closed" (see tab-group-editor-action-save). It does
+# not include "deleted" tab groups (see tab-group-editor-action-delete).
+tabbrowser-manager-closed-tab-group =
+    .label = { $tabGroupName }
+    .tooltiptext = ‏{ $tabGroupName } - נסגר
+tabbrowser-manager-current-window-tab-group =
+    .label = { $tabGroupName }
+    .tooltiptext = ‏{ $tabGroupName } - חלון נוכחי
+# "Show more" is for showing all open groups from other windows, as well as saved groups. Initially,
+# we only show up to six of these groups.
+tabbrowser-manager-tab-groups-show-more =
+    .label = להציג יותר
 
 ## Tab Groups
 
@@ -210,15 +225,28 @@ tab-group-editor-cancel =
     .accesskey = ב
 tab-group-editor-color-selector =
     .aria-label = צבע קבוצת לשוניות
-tab-group-editor-color-selector-blue = כחול
-tab-group-editor-color-selector-purple = סגול
-tab-group-editor-color-selector-cyan = ציאן
-tab-group-editor-color-selector-orange = כתום
-tab-group-editor-color-selector-yellow = צהוב
-tab-group-editor-color-selector-pink = ורוד
-tab-group-editor-color-selector-green = ירוק
-tab-group-editor-color-selector-gray = אפור
-tab-group-editor-color-selector-red = אדום
+tab-group-editor-color-selector2-blue = כחול
+    .title = כחול
+tab-group-editor-color-selector2-purple = סגול
+    .title = סגול
+tab-group-editor-color-selector2-cyan = ציאן
+    .title = ציאן
+tab-group-editor-color-selector2-orange = כתום
+    .title = כתום
+tab-group-editor-color-selector2-yellow = צהוב
+    .title = צהוב
+tab-group-editor-color-selector2-pink = ורוד
+    .title = ורוד
+tab-group-editor-color-selector2-green = ירוק
+    .title = ירוק
+tab-group-editor-color-selector2-gray = אפור
+    .title = אפור
+tab-group-editor-color-selector2-red = אדום
+    .title = אדום
+# Variables:
+#  $tabGroupName (String): The name of the tab group. Defaults to the value
+#                          of tab-group-name-default.
+tab-group-description = ‏{ $tabGroupName } - קבוצת לשוניות
 tab-group-menu-header = קבוצות לשוניות
 tab-context-unnamed-group =
     .label = קבוצה ללא שם

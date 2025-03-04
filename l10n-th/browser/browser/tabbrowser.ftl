@@ -46,6 +46,13 @@ tabbrowser-unblock-tab-audio-tooltip =
 
 ## Tooltips for tab audio control
 
+tabbrowser-unmute-tab-audio-aria-label =
+    .aria-label = เปิดเสียงแท็บ
+tabbrowser-mute-tab-audio-aria-label =
+    .aria-label = ปิดเสียงแท็บ
+# Used to unblock a tab with audio from autoplaying
+tabbrowser-unblock-tab-audio-aria-label =
+    .aria-label = เล่นแท็บ
 
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
@@ -157,6 +164,9 @@ tabbrowser-ctrl-tab-list-all-tabs =
     .label = แสดงรายการ { $tabCount } แท็บทั้งหมด
 
 ## Tab manager menu buttons
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
 
 tabbrowser-manager-mute-tab =
     .tooltiptext = ปิดเสียงแท็บ
@@ -164,6 +174,18 @@ tabbrowser-manager-unmute-tab =
     .tooltiptext = เปิดเสียงแท็บ
 tabbrowser-manager-close-tab =
     .tooltiptext = ปิดแท็บ
+# This is for tab groups that have been "saved and closed" (see tab-group-editor-action-save). It does
+# not include "deleted" tab groups (see tab-group-editor-action-delete).
+tabbrowser-manager-closed-tab-group =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — ปิดแล้ว
+tabbrowser-manager-current-window-tab-group =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — หน้าต่างปัจจุบัน
+# "Show more" is for showing all open groups from other windows, as well as saved groups. Initially,
+# we only show up to six of these groups.
+tabbrowser-manager-tab-groups-show-more =
+    .label = แสดงเพิ่มเติม
 
 ## Tab Groups
 
@@ -175,6 +197,30 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = ยกเลิก
     .accesskey = ย
+tab-group-editor-color-selector =
+    .aria-label = สีกลุ่มแท็บ
+tab-group-editor-color-selector2-blue = น้ำเงิน
+    .title = น้ำเงิน
+tab-group-editor-color-selector2-purple = สีม่วง
+    .title = สีม่วง
+tab-group-editor-color-selector2-cyan = น้ำเงินเขียว
+    .title = น้ำเงินเขียว
+tab-group-editor-color-selector2-orange = สีส้ม
+    .title = สีส้ม
+tab-group-editor-color-selector2-yellow = สีเหลือง
+    .title = สีเหลือง
+tab-group-editor-color-selector2-pink = สีชมพู
+    .title = สีชมพู
+tab-group-editor-color-selector2-green = สีเขียว
+    .title = สีเขียว
+tab-group-editor-color-selector2-gray = สีเทา
+    .title = สีเทา
+tab-group-editor-color-selector2-red = สีแดง
+    .title = สีแดง
+# Variables:
+#  $tabGroupName (String): The name of the tab group. Defaults to the value
+#                          of tab-group-name-default.
+tab-group-description = { $tabGroupName } — กลุ่มแท็บ
 tab-group-menu-header = กลุ่มแท็บ
 tab-context-unnamed-group =
     .label = กลุ่มที่ไม่มีชื่อ

@@ -638,7 +638,11 @@ urlbar-searchmode-actions =
     .label = Radnje
 urlbar-searchmode-exit-button =
     .tooltiptext = Zatvori
+# Label shown on the top of Searchmode Switcher popup. After this label, the
+# available search engines will be listed.
 urlbar-searchmode-popup-description = Ovaj put traži sa:
+urlbar-searchmode-popup-search-settings-menuitem =
+    .label = Postavke pretraživanja
 urlbar-searchmode-popup-search-settings = Postavke pretraživanja
 # Searchmode Switcher button
 # Variables:

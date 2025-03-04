@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } - Zgjidhni Profil Përdoruesi
 profile-window-heading = Zgjidhni një profil { -brand-short-name }
 profile-window-body = Mbani punën tuaj dhe shfletimin personal, përfshi gjëra të tilla si fjalëkalime dhe faqerojtës, tërësish të ndarë nga njëri-tjetri. Ose krijoni profile për këdo që përdor këtë pajisje.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Zgjidhni një profil të përdoret kur hapet { -brand-short-name }-i
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = Shfaqe këtë kur hapet { -brand-short-name }-i
 profile-window-create-profile = Krijoni profil
 profile-card-edit-button =
     .title = Përpunoni profil
@@ -31,8 +27,12 @@ original-profile-name = Profili origjinal
 edit-profile-page-title = Përpunoni profil
 edit-profile-page-header = Përpunoni profilin tuaj
 edit-profile-page-profile-name-label = Emër profili
+edit-profile-page-theme-header-2 =
+    .label = Temë
 edit-profile-page-theme-header = Temë
 edit-profile-page-explore-themes = Eksploroni më tepër tema
+edit-profile-page-avatar-header-2 =
+    .label = Avatar
 edit-profile-page-avatar-header = Avatar
 edit-profile-page-delete-button =
     .label = Fshije
@@ -48,6 +48,8 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = Mbaroi përpunimi
 profile-window-title-2 = { -brand-short-name } - Zgjidhni një profil
+profile-window-logo =
+    .alt = Stemë e { -brand-short-name }-it
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -96,3 +98,27 @@ profiles-light-theme = E çelët
 profiles-dark-theme = E errët
 # The default system theme
 profiles-system-theme = Sistem
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = Libër
+briefcase-avatar-alt =
+    .alt = Dosje
+flower-avatar-alt =
+    .alt = Lule
+heart-avatar-alt =
+    .alt = Zemër
+shopping-avatar-alt =
+    .alt = Shportë blerjesh
+star-avatar-alt =
+    .alt = Yll
+
+## Labels for default avatar icons
+
+book-avatar = Libër
+briefcase-avatar = Dosje
+flower-avatar = Lule
+heart-avatar = Zemër
+shopping-avatar = Shportë blerjesh
+star-avatar = Yll

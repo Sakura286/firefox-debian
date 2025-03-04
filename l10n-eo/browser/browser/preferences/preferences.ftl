@@ -148,6 +148,11 @@ preferences-data-migration-description = Enporti legosignojn, pasvortojn, histor
 preferences-data-migration-button =
     .label = Enporti datumojn
     .accesskey = E
+preferences-profiles-header = Profiloj
+preferences-manage-profiles-description = Ĉiu profilo havas apartigitajn retumajn datumojn kaj agordojn, kio inkluzivas historion, pasvortojn kaj pli.
+preferences-manage-profiles-learn-more = Pli da informo
+preferences-manage-profiles-button =
+    .label = Administri profilojn
 tabs-group-header = Langetoj
 ctrl-tab-recently-used-order =
     .label = Stir+Tabo rondiras inter langetoj ordigitaj laŭ ĵuseco
@@ -225,6 +230,16 @@ containers-remove-cancel-button = Ne forigi tiun ĉi ingon
 settings-tabs-show-image-in-preview =
     .label = Montri antaŭvidon kiam vi movas la muson super langeto
     .accessKey = a
+browser-layout-header = Aranĝo de la retumilo
+browser-layout-horizontal-tabs =
+    .label = Horizontalaj langetoj
+browser-layout-horizontal-tabs-desc = Langetoj supre
+browser-layout-vertical-tabs =
+    .label = Vertikalaj langetoj
+browser-layout-vertical-tabs-desc = Langetoj flanke, en la flanka strio
+browser-layout-show-sidebar =
+    .label = Montri flankan strion
+browser-layout-show-sidebar-desc = Rapide aliru legosignojn aŭ langetojn el via telefono, dialogantojn A.I. kaj pli sen devi eliri el la ĉefa vido.
 
 ## General Section - Language & Appearance
 
@@ -1307,6 +1322,8 @@ permissions-addon-exceptions =
 collection-header = Kolekto kaj uzo de datumojn de { -brand-short-name }
 collection-header2 = Kolekto kaj uzo de datumojn de { -brand-short-name }
     .searchkeywords = telemezuro
+preferences-collection-description = Ni strebas lasi vin decidi, kaj nur kolektas la minimumajn datumojn bezonatajn por plibonigi { -brand-product-name } por ĉiuj.
+preferences-collection-privacy-notice = Vidi rimarkon pri privateco
 collection-description = Ni penas doni al vi plurajn eblojn, kaj kolekti nur tion, kion ni bezonas por fari kaj plibonigi { -brand-short-name } por ĉiuj. Ni ĉiam petos permeson antaŭ ol ricevi personajn informojn.
 collection-privacy-notice = Rimarko pri privateco
 collection-health-report-telemetry-disabled = Vi ne plu permesas al { -vendor-short-name } kapti teĥnikajn kaj interagajn datumojn. Ĉiuj antaŭaj datumoj estos forigitaj dum la venontaj 30 tagoj.
@@ -1406,6 +1423,8 @@ space-alert-under-5gb-message2 = <strong>Elĉerpiĝas la diska spaco por { -bran
 ## Privacy Section - HTTPS-Only
 
 httpsonly-header = HTTPS-nura reĝimo
+httpsonly-description3 = Nur permesi sekurajn konektojn al retejoj. { -brand-short-name } demandos antaŭ ol konektiĝi nesekure.
+httpsonly-learn-more2 = Kiel funkcias HTTPS-nura reĝimo
 httpsonly-description = HTTPS provizas sekuran, ĉifritan konekton inter { -brand-short-name } kaj la vizitataj retejoj. Plimulto de la retejoj subtenas HTTPS kaj, se la HTTPS-nura reĝimo estas aktiva, { -brand-short-name } movos ĉiujn konektojn al HTTPS.
 httpsonly-description2 = { -brand-short-name } kreas sekurajn kaj ĉifritajn konektojn al la retejoj, kiujn vi vizitas. Se la HTTPS-nura reĝimo estas ŝaltita { -brand-short-name } avertos vin se konekto ne estas sekura.
 httpsonly-learn-more = Pli da informo
@@ -1415,6 +1434,9 @@ httpsonly-radio-enabled2 =
     .label = Nur uzi HTTPS en ĉiuj fenestroj
 httpsonly-radio-enabled-pbm =
     .label = Aktivigi HTTPS-nuran reĝimon nur en privataj fenestroj
+httpsonly-radio-disabled3 =
+    .label = Ne aktivigi HTTPS-nuran reĝimon
+    .description = { -brand-short-name } povus tamen plisekurigi kelkajn konektojn
 httpsonly-radio-enabled-pbm2 =
     .label = Nur uzi HTTPS en privataj fenestroj
 httpsonly-radio-disabled =

@@ -318,6 +318,12 @@ newtab-custom-settings = Dalšne nastajenja zastojaś
 
 newtab-wallpaper-title = Slězynowe wobraze
 newtab-wallpaper-reset = Na standard slědk stajiś
+newtab-wallpaper-upload-image = Wobraz nagraś
+newtab-wallpaper-custom-color = Barwu wubraś
+# Variables
+#   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
+newtab-wallpaper-error-max-file-size = Wobraz jo pśekšocył limit datajoweje wjelikosći { $file_size }. Nagrajśo pšosym mjeńšu dataju.
+newtab-wallpaper-error-file-type = Njejsmy mógli wašu dataju nagraś. Wopytajśo pšosym z drugim datajowym typom hyšći raz.
 newtab-wallpaper-light-red-panda = Cerwjeny panda
 newtab-wallpaper-light-mountain = Běła góra
 newtab-wallpaper-light-sky = Njebjo z wioletnymi a rožowymi mrokawami
@@ -361,8 +367,12 @@ newtab-wallpaper-abstract-purple = Wioletne formy
 newtab-wallpaper-abstract-orange = Oranžowe formy
 newtab-wallpaper-gradient-orange = Woběžk oranžowy a pink
 newtab-wallpaper-abstract-blue-purple = Módre a wioletne formy
+newtab-wallpaper-abstract-white-curves = Běły z wósenjonymi wukulowaśenjami
+newtab-wallpaper-abstract-purple-green = Wioletny a zeleny swětłowy pśeběg
+newtab-wallpaper-abstract-blue-purple-waves = Módre a wioletne žwałkate formy
+newtab-wallpaper-abstract-black-waves = Carne žwałkate formy
 
-## Photographs
+## Celestial
 
 newtab-wallpaper-category-title-photographs = Fota
 newtab-wallpaper-beach-at-sunrise = Pśibrjog pśi zejźenju słyńca
@@ -371,6 +381,12 @@ newtab-wallpaper-storm-sky = Wichorowe njebjo
 newtab-wallpaper-sky-with-pink-clouds = Njebjo z rožowymi mrokami
 newtab-wallpaper-red-panda-yawns-in-a-tree = Cerwjeny panda w bomje zewa
 newtab-wallpaper-white-mountains = Běłe góry
+newtab-wallpaper-hot-air-balloons = Rozdźělna barwa górucopówětšowych balonow wódnjo
+newtab-wallpaper-starry-canyon = Módra gwězdna noc
+newtab-wallpaper-suspension-bridge = Šera fotografija wisatego mosta wódnjo
+newtab-wallpaper-sand-dunes = Běłe změty pěska
+newtab-wallpaper-palm-trees = Silueta bomow kokosowych palmow w złotej góźinje
+newtab-wallpaper-forest-trees = Z kurjawu pókšyte bomy
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
@@ -385,6 +401,19 @@ feature-highlight-dismiss-button =
 feature-highlight-wallpaper =
     .title = { -newtab-wallpaper-feature-highlight-header }
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
+
+## Celestial
+
+# “Celestial” referring to astronomy; positioned in or relating to the sky,
+# or outer space as observed in astronomy.
+# Not to be confused with religious definition of the word.
+newtab-wallpaper-category-title-celestial = Njebjaski
+newtab-wallpaper-celestial-lunar-eclipse = Zajśmiśe mjaseca
+newtab-wallpaper-celestial-earth-night = Nocne foto z dolnego orbita zemje
+newtab-wallpaper-celestial-starry-sky = Gwězdne njebjo
+newtab-wallpaper-celestial-eclipse-time-lapse = Casowy wótběg zajśmiśa mjaseca
+newtab-wallpaper-celestial-black-hole = Zwobraznjenje galaksije z carneju źěru
+newtab-wallpaper-celestial-river = Satelitowy wobraz rěki
 
 ## New Tab Weather
 
@@ -480,13 +509,22 @@ newtab-section-confirm-block-section-p1 = Cośo napšawdu toś ten wótrězk blo
 newtab-section-confirm-block-section-p2 = Blokěrowany wótrězk se wěcej we wašom kanalu njezjawijo.
 newtab-section-block-section-button = Toś ten wótrězk blokěrowaś
 newtab-section-cancel-button = Nic něnto
+newtab-section-confirm-block-topic-p1 = Cośo napšawdu toś tu temu blokěrowaś?
+newtab-section-confirm-block-topic-p2 = Blokěrowane temy se wěcej we wašom kanalu njezjawiju.
+# Variables:
+#   $topic (string) - Name of topic that user is blocking
+newtab-section-block-topic-button = { $topic } blokěrowaś
 
 ## Panel in the Customize menu section to manage followed and blocked topics
 
 newtab-section-mangage-topics-title = Temy
+newtab-section-manage-topics-button-v2 =
+    .label = Temy zastojaś
+newtab-section-mangage-topics-followed-topics = Slědowany
 newtab-section-mangage-topics-button =
     .label = Slědowane a blokěrowane temy
 newtab-section-mangage-topics-followed-topics-subtitle = Slědowane temy
 newtab-section-mangage-topics-followed-topics-empty-state = Hyšći žednym temam njeslědujośo.
+newtab-section-mangage-topics-blocked-topics = Blokěrowany
 newtab-section-mangage-topics-blocked-topics-subtitle = Blokěrowane temy
 newtab-section-mangage-topics-blocked-topics-empty-state = Hyšći njejsćo blokěrował temy.

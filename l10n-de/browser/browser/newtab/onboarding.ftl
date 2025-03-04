@@ -446,6 +446,10 @@ onboarding-checklist-sign-up = Registriere dich oder melde dich mit deinem Konto
 
 tab-groups-onboarding-feature-callout-title = Probiere Tab-Gruppen für weniger Unordnung und mehr Fokus
 tab-groups-onboarding-feature-callout-subtitle = Schaffe Ordnung, indem du einen Tab über den anderen ziehst, um deine erste Gruppe zu erstellen.
+tab-groups-onboarding-create-group-title = Finden Sie Ihre offenen Gruppen in der Tab-Leiste, oder suchen Sie in der Adressleiste danach.
+tab-groups-onboarding-saved-groups-title = Wenn Sie eine Tab-Gruppe schließen, können Sie diese hier jederzeit wieder öffnen.
+tab-groups-onboarding-saved-groups-no-alltabs-button-title = Finden Sie jederzeit Ihre offenen oder geschlossenen Tab-Gruppen, indem Sie in der Adressleiste suchen.
+tab-groups-onboarding-dismiss = OK
 
 ## Multi Profiles feature onboarding messages
 
@@ -455,3 +459,14 @@ multi-profile-spotlight-cta = Ein Profil erstellen
 multi-profile-callout-title = Erstelle unterschiedliche Profile für Arbeit und Freizeit
 multi-profile-callout-subtitle = Mit Profilen kannst du deine Surf-Daten, wie Suchchronik und Passwörter, komplett trennen.
 multi-profile-callout-cta = Ein Profil erstellen
+
+## Desktop to Mobile Adoption feature callout strings
+
+# If translating the headline is challenging, consider using a simplified alternative as a reference: 'Sync your browsing with Firefox for mobile.'
+desktop-to-mobile-headline = Herunterladen, synchronisieren und loslegen!
+# The phrase, 'on the go', is used to describe when people are very busy and are traveling from place to place.
+desktop-to-mobile-subtitle = Scannen Sie den QR-Code, um { -brand-product-name } für Mobilgeräte herunterzuladen. Wählen Sie nach der Installation "Mit Mobilgerät synchronisieren", um unterwegs auf Ihre Passwörter, Lesezeichen und mehr zuzugreifen.
+dismiss-button-label = Verwerfen
+sync-to-mobile-button-label = Mit Mobilgerät synchronisieren
+desktop-to-mobile-qr-code-alt =
+    .aria-label = QR-Code zum Herunterladen von { -brand-product-name } für Mobilgeräte

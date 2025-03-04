@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } - Elekti profilon de uzanto
 profile-window-heading = Elektu profilon de { -brand-short-name }
 profile-window-body = Tute apartigu vian personan kaj laborejan retumon, eĉ pasvortojn kaj legosignojn. Aŭ kreu profilojn por ĉiu uzanto de tiu ĉi aparato.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Elekti profilon kiam { -brand-short-name } malfermiĝas
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = Montri tion ĉi kiam { -brand-short-name } malfermiĝas
 profile-window-create-profile = Krei profilon
 profile-card-edit-button =
     .title = Modifi profilon
@@ -31,8 +27,12 @@ original-profile-name = Originala profilo
 edit-profile-page-title = Modifi profilon
 edit-profile-page-header = Modifi vian profilon
 edit-profile-page-profile-name-label = Nomo de profilo
+edit-profile-page-theme-header-2 =
+    .label = Etoso
 edit-profile-page-theme-header = Etoso
 edit-profile-page-explore-themes = Malkovri aliajn etosojn
+edit-profile-page-avatar-header-2 =
+    .label = Avataro
 edit-profile-page-avatar-header = Avataro
 edit-profile-page-delete-button =
     .label = Forigi
@@ -48,6 +48,8 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = Modifo finita
 profile-window-title-2 = { -brand-short-name } - Elekti profilon
+profile-window-logo =
+    .alt = Emblemo de { -brand-short-name }
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -96,3 +98,27 @@ profiles-light-theme = Hela
 profiles-dark-theme = Malhela
 # The default system theme
 profiles-system-theme = Sistemo
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = Libro
+briefcase-avatar-alt =
+    .alt = Teko
+flower-avatar-alt =
+    .alt = Floro
+heart-avatar-alt =
+    .alt = Koro
+shopping-avatar-alt =
+    .alt = Aĉetĉareto
+star-avatar-alt =
+    .alt = Stelo
+
+## Labels for default avatar icons
+
+book-avatar = Libro
+briefcase-avatar = Teko
+flower-avatar = Floro
+heart-avatar = Koro
+shopping-avatar = Aĉetĉareto
+star-avatar = Stelo

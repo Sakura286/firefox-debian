@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } – Odaberi korisnički profil
 profile-window-heading = Odaberi { -brand-short-name } profil
 profile-window-body = Zadrži svoj rad i osobno pregledavanje, uključujući stvari poput lozinki i zabilješki, potpuno odvojene. Ili izradi profile za svakoga tko koristi ovaj uređaj.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Odaberi profil kada se { -brand-short-name } otvori
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = Prikaži ovo kada se otvori { -brand-short-name }
 profile-window-create-profile = Stvori profil
 profile-card-edit-button =
     .title = Uredi profil
@@ -31,8 +27,12 @@ original-profile-name = Početni profil
 edit-profile-page-title = Uredi profil
 edit-profile-page-header = Uredi svoj profil
 edit-profile-page-profile-name-label = Ime profila
+edit-profile-page-theme-header-2 =
+    .label = Tema
 edit-profile-page-theme-header = Tema
 edit-profile-page-explore-themes = Otkrij još tema
+edit-profile-page-avatar-header-2 =
+    .label = Avatar
 edit-profile-page-avatar-header = Avatar
 edit-profile-page-delete-button =
     .label = Izbriši
@@ -48,6 +48,8 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = Uređivanje završeno
 profile-window-title-2 = { -brand-short-name } – Odaberi profil
+profile-window-logo =
+    .alt = { -brand-short-name } logotip
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -96,3 +98,27 @@ profiles-light-theme = Svijetla
 profiles-dark-theme = Tamna
 # The default system theme
 profiles-system-theme = Sustav
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = Knjiga
+briefcase-avatar-alt =
+    .alt = Aktovka
+flower-avatar-alt =
+    .alt = Cvijet
+heart-avatar-alt =
+    .alt = Srce
+shopping-avatar-alt =
+    .alt = Kolica za kupnju
+star-avatar-alt =
+    .alt = Zvijezda
+
+## Labels for default avatar icons
+
+book-avatar = Knjiga
+briefcase-avatar = Aktovka
+flower-avatar = Cvijet
+heart-avatar = Srce
+shopping-avatar = Kolica za kupnju
+star-avatar = Zvijezda

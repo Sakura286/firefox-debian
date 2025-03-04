@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = Chatbot IA
 menu-view-review-checker =
     .label = Verifica recensioni
+menu-view-contextual-password-manager =
+    .label = Password
 sidebar-options-menu-button =
     .title = Apri menu
 
@@ -50,6 +52,18 @@ sidebar-position-right =
     .label = Mostra a destra
 sidebar-vertical-tabs =
     .label = Schede verticali
+sidebar-settings =
+    .label = Impostazioni barra laterale
+sidebar-hide-tabs-and-sidebar =
+    .label = Nascondi schede e barra laterale
+sidebar-show-on-the-right =
+    .label = Sposta barra laterale a destra
+sidebar-show-on-the-left =
+    .label = Sposta barra laterale a sinistra
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = Espandi la barra laterale al passaggio del mouse
 sidebar-horizontal-tabs =
     .label = Schede orizzontali
 sidebar-customize-tabs-header =
@@ -79,6 +93,12 @@ sidebar-context-menu-bookmark-tab =
     .label = Aggiungi scheda ai segnalibri…
 sidebar-context-menu-copy-link =
     .label = Copia link
+sidebar-context-menu-hide-sidebar =
+    .label = Nascondi barra laterale
+sidebar-context-menu-enable-vertical-tabs =
+    .label = Attiva schede verticali
+sidebar-context-menu-customize-sidebar =
+    .label = Personalizza barra laterale
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
@@ -103,6 +123,8 @@ sidebar-menu-customize-label =
     .label = Personalizza barra laterale
 sidebar-menu-review-checker-label =
     .label = Verifica recensioni
+sidebar-menu-contextual-password-manager-label =
+    .label = Password
 
 ## Tooltips for sidebar menu items.
 
@@ -123,7 +145,7 @@ sidebar-menu-open-bookmarks-tooltip = Apri segnalibri ({ $shortcut })
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-close-bookmarks-tooltip = Chiudi segnalibri ({ $shortcut })
 sidebar-menu-open-ai-chatbot-tooltip = Apri chatbot IA
-sidebar-menu-close-ai-chatbot-tooltip = Chiudi chatbot AI
+sidebar-menu-close-ai-chatbot-tooltip = Chiudi chatbot IA
 
 ## Tooltips displayed over the AI chatbot icon.
 ## Variables:
@@ -145,6 +167,8 @@ sidebar-menu-syncedtabs-header =
     .heading = Schede da altri dispositivi
 sidebar-menu-bookmarks-header =
     .heading = Segnalibri
+sidebar-menu-cpm-header =
+    .heading = Password
 sidebar-panel-header-close-button =
     .tooltiptext = Chiudi
 
@@ -168,18 +192,6 @@ show-sidebars =
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = Espandi la barra laterale
-    .label = Barre laterali
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = Comprimi la barra laterale
-    .label = Barre laterali
-sidebar-widget-show-sidebar =
-    .tooltiptext = Mostra la barra laterale
-    .label = Barre laterali
-sidebar-widget-hide-sidebar =
-    .tooltiptext = Nascondi la barra laterale
-    .label = Barre laterali
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

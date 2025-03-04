@@ -225,6 +225,16 @@ containers-remove-cancel-button = לא להסיר מגירה זו
 settings-tabs-show-image-in-preview =
     .label = הצגת תצוגה מקדימה בעת ריחוף על לשונית
     .accessKey = ת
+browser-layout-header = פריסת דפדפן
+browser-layout-horizontal-tabs =
+    .label = לשוניות אופקיות
+browser-layout-horizontal-tabs-desc = להציג בחלק העליון של הדפדפן
+browser-layout-vertical-tabs =
+    .label = לשוניות אנוכיות
+browser-layout-vertical-tabs-desc = להציג בצד, בסרגל הכלים
+browser-layout-show-sidebar =
+    .label = הצגת סרגל צד
+browser-layout-show-sidebar-desc = קבלת גישה מהירה לסימניות, ללשוניות מהטלפון שלך, לצ’אטבוטים של AI ועוד מבלי לעזוב את התצוגה הראשית שלך.
 
 ## General Section - Language & Appearance
 
@@ -693,7 +703,7 @@ search-find-more-link = מנועי חיפוש נוספים
 search-keyword-warning-title = מילת מפתח כפולה
 # Variables:
 #   $name (string) - Name of a search engine.
-search-keyword-warning-engine = בחרת להשתמש במילת מפתח שנמצאת כרגע בשימוש עבור "{ $name }". אנא בחר במילה אחרת.
+search-keyword-warning-engine = בחרת להשתמש במילת מפתח שנמצאת כרגע בשימוש על־ידי ״{ $name }״. נא לבחור במילה אחרת.
 search-keyword-warning-bookmark = בחרת להשתמש במילת מפתח שנמצאת כרגע בשימוש על־ידי סימנייה. נא לבחור במילה אחרת.
 
 ## Containers Section
@@ -1304,16 +1314,31 @@ permissions-addon-exceptions =
 collection-header = איסוף המידע של { -brand-short-name }
 collection-header2 = איסוף המידע של { -brand-short-name }
     .searchkeywords = טלמטריה
+preferences-collection-description = אנו שואפים לספק לך אפשרויות בחירה ולאסוף רק את הנתונים המינימליים הדרושים כדי לשפר את { -brand-product-name } עבור כולם.
+preferences-collection-privacy-notice = הצגת הצהרת הפרטיות
 collection-description = אנו חותרים לספק לך זכות בחירה ולאסוף רק מה שנדרש לנו כדי לספק ולשפר את { -brand-short-name } לטובת הכלל. אנו תמיד נבקש את רשותך לפני קבלת פרטים אישיים.
 collection-privacy-notice = הצהרת פרטיות
 collection-health-report-telemetry-disabled-link = מידע נוסף
+collection-usage-ping =
+    .label = שליחת פינג שימוש יומי אל { -vendor-short-name }
+    .accesskey = פ
+collection-usage-ping-description = זה מסייע ל־{ -vendor-short-name } להעריך כמה יש משתמשים פעילים.
+collection-health-report2 =
+    .label = שליחת נתונים טכניים ונתוני אינטראקציה אל { -vendor-short-name }
+    .accesskey = ט
 collection-health-report =
     .label = לאפשר ל־{ -brand-short-name } לשלוח אל { -vendor-short-name } מידע טכני ופעולות שבוצעו בדפדפן
     .accesskey = ד
 collection-health-report-link = מידע נוסף
+collection-health-report-description = זה מסייע לנו לשפר את היכולות, הביצועים והיציבות של { -brand-product-name }.
+collection-studies2 =
+    .label = התקנה והרצת מחקרים
+collection-studies-description = נסו תכונות ורעיונות לפני שהם משוחררים לכולם.
 collection-studies =
     .label = לאפשר ל־{ -brand-short-name } להתקין ולהריץ מחקרים
 collection-studies-link = הצגת המחקרים של { -brand-short-name }
+addon-recommendations2 =
+    .label = לאפשר המלצות מותאמות אישית על הרחבות
 addon-recommendations-description = קבלת המלצות על הרחבות לשיפור חווית הגלישה שלך.
 # This message is displayed above disabled data sharing options in developer builds
 # or builds with no Telemetry support available.
@@ -1389,6 +1414,8 @@ space-alert-under-5gb-message2 = <strong>ל־{ -brand-short-name } אוזל שט
 ## Privacy Section - HTTPS-Only
 
 httpsonly-header = מצב HTTPS בלבד
+httpsonly-description3 = מאפשר רק חיבורים מאובטחים לאתרי אינטרנט. { -brand-short-name } ישאל לפני התחברות באמצעות חיבור לא מאובטח.
+httpsonly-learn-more2 = כיצד עובד מצב HTTPS בלבד
 httpsonly-description = ‏HTTPS מספק חיבור מאובטח ומוצפן בין { -brand-short-name } לבין האתרים שמבקרים בהם. רוב האתרים תומכים ב־HTTPS, ואם מצב HTTPS בלבד מופעל, { -brand-short-name } ישדרג את כל החיבורים ל־HTTPS.
 httpsonly-description2 = ‏{ -brand-short-name } יוצר חיבורים מאובטחים ומוצפנים לאתרים שנכנסים אליהם. { -brand-short-name } יזהיר אותך אם החיבור אינו מאובטח כאשר מצב HTTPS בלבד מופעל.
 httpsonly-learn-more = מידע נוסף
@@ -1398,6 +1425,9 @@ httpsonly-radio-enabled2 =
     .label = להשתמש ב־HTTPS בלבד בכל החלונות
 httpsonly-radio-enabled-pbm =
     .label = הפעלת מצב HTTPS בלבד אך ורק בחלונות פרטיים
+httpsonly-radio-disabled3 =
+    .label = לא להפעיל מצב HTTPS בלבד
+    .description = ‏ייתכן ש־{ -brand-short-name } עדיין ישדרג חלק מהחיבורים
 httpsonly-radio-enabled-pbm2 =
     .label = להשתמש ב־HTTPS בלבד בחלונות פרטיים
 httpsonly-radio-disabled =

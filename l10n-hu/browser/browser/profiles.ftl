@@ -2,15 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-profile-window-title = { -brand-short-name } – Felhasználói profil kiválasztása
 profile-window-heading = Válasszon egy { -brand-short-name }-profilt
 profile-window-body = Tartsa teljesen külön a munkahelyi és a személyes böngészését, beleértve a jelszavait és a könyvjelzőit. Vagy hozzon létre profilt mindenki számára, aki ezt az eszközt használja.
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Profil kiválasztása a { -brand-short-name } megnyitásakor
-# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
-profile-window-checkbox-label =
-    .label = Megjelenítés a { -brand-short-name } megnyitásakor
 profile-window-create-profile = Profil létrehozása
 profile-card-edit-button =
     .title = Profil szerkesztése
@@ -31,8 +27,12 @@ original-profile-name = Eredeti profil
 edit-profile-page-title = Profil szerkesztése
 edit-profile-page-header = Saját profil szerkesztése
 edit-profile-page-profile-name-label = Profil neve
+edit-profile-page-theme-header-2 =
+    .label = Téma
 edit-profile-page-theme-header = Téma
 edit-profile-page-explore-themes = További témák felfedezése
+edit-profile-page-avatar-header-2 =
+    .label = Profilkép
 edit-profile-page-avatar-header = Profilkép
 edit-profile-page-delete-button =
     .label = Törlés
@@ -48,6 +48,8 @@ new-profile-page-input-placeholder =
 new-profile-page-done-button =
     .label = Szerkesztés kész
 profile-window-title-2 = { -brand-short-name } – Profil kiválasztása
+profile-window-logo =
+    .alt = { -brand-short-name } logó
 
 ## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
@@ -96,3 +98,27 @@ profiles-light-theme = Világos
 profiles-dark-theme = Sötét
 # The default system theme
 profiles-system-theme = Rendszer
+
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = Könyv
+briefcase-avatar-alt =
+    .alt = Aktatáska
+flower-avatar-alt =
+    .alt = Virág
+heart-avatar-alt =
+    .alt = Szív
+shopping-avatar-alt =
+    .alt = Bevásárlókosár
+star-avatar-alt =
+    .alt = Csillag
+
+## Labels for default avatar icons
+
+book-avatar = Könyv
+briefcase-avatar = Aktatáska
+flower-avatar = Virág
+heart-avatar = Szív
+shopping-avatar = Bevásárlókosár
+star-avatar = Csillag

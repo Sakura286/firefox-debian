@@ -64,6 +64,7 @@ split-dismiss-button-manage-settings-option-label = Gerenciar configurações
 
 sidebar-button-callout-title = Mostrar títulos de abas no painel lateral
 sidebar-button-callout-subtitle = Use o botão do painel lateral para expandir e mostrar os títulos das abas.
+sidebar-button-callout-vertical-tabs = Para exibir suas abas, clique no botão de painel lateral na barra de ferramentas.
 
 ## Sidebar Callout Survey Strings
 
@@ -94,3 +95,19 @@ sidebar-genai-survey-satisfaction-question = Qual é seu nível de satisfação 
 sidebar-genai-survey-productive-question =
     Até que ponto você concorda ou discorda com esta declaração?<br/>
     “O chatbot de inteligência artificial no painel lateral me ajuda a ser mais produtivo”
+unified-search-callout-title = Mudar de mecanismo de pesquisa
+unified-search-callout-subtitle = Escolha o que funciona melhor para sua pesquisa específica.
+unified-search-callout-primary-label = Avançar
+unified-search-callout-secondary-label = Descartar
+unified-search-engines-callout-title = Pesquisar com um atalho
+unified-search-engines-callout-subtitle = Digite “@” seguido de um termo de busca para pesquisar no histórico, favoritos, abas ou com outro mecanismo de pesquisa.
+unified-search-engines-callout-primary-label = Entendi
+actions-callout-title = Conclua tarefas comuns ou acesse as configurações básicas
+# The user can type "print" and "clear" and a button will appear in the
+# search bar (e.g. Print page) the user can click to initiate the action.
+# These example text inputs correlate to the the following strings
+# (either matching the whole string, or the first word of the string).
+# "print" - quickactions-cmd-print
+# "clear" - quickactions-cmd-clearhistory
+# When localizing, ensure the translations match to ensure the action button appears as expected.
+actions-callout-subtitle = Experimente digitar uma ação como “imprimir” para imprimir uma página, ou “limpar” para limpar o histórico.

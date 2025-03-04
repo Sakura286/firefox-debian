@@ -50,6 +50,18 @@ sidebar-position-right =
     .label = Oan de rjochterkant toane
 sidebar-vertical-tabs =
     .label = Fertikale ljepblêden
+sidebar-settings =
+    .label = Sidebalke-ynstellingen
+sidebar-hide-tabs-and-sidebar =
+    .label = Ljepblêden en sidebalke ferstopje
+sidebar-show-on-the-right =
+    .label = Sidebalke nei rjochts ferpleatse
+sidebar-show-on-the-left =
+    .label = Sidebalke nei links ferpleatse
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = Sydbalke by oanwizen útklappe
 sidebar-horizontal-tabs =
     .label = Horizontale ljepblêden
 sidebar-customize-tabs-header =
@@ -125,6 +137,16 @@ sidebar-menu-close-bookmarks-tooltip = Blêdwizers slute ({ $shortcut })
 sidebar-menu-open-ai-chatbot-tooltip = AI-chatbot iepenje
 sidebar-menu-close-ai-chatbot-tooltip = AI-chatbot slute
 
+## Tooltips displayed over the AI chatbot icon.
+## Variables:
+##   $shortcut (String) - The OS specific keyboard shortcut.
+##   $provider (String) - The name of the AI chatbot provider (if available).
+
+sidebar-menu-open-ai-chatbot-tooltip-generic = AI-chatbot iepenje ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = { $provider } iepenje ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = AI-chatbot slute ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = { $provider } slute ({ $shortcut })
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -158,18 +180,6 @@ show-sidebars =
 
 ## Tooltips for the sidebar toolbar widget.
 
-sidebar-widget-expand-sidebar =
-    .tooltiptext = Sidebalke útklappe
-    .label = Sidebalken
-sidebar-widget-collapse-sidebar =
-    .tooltiptext = Sidebalke ynklappe
-    .label = Sidebalken
-sidebar-widget-show-sidebar =
-    .tooltiptext = Sidebalke toane
-    .label = Sidebalken
-sidebar-widget-hide-sidebar =
-    .tooltiptext = Sidebalke ferstopje
-    .label = Sidebalken
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-expand-sidebar2 =

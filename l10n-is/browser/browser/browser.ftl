@@ -61,7 +61,10 @@ private-browsing-shortcut-text-2 = Huliðsvafur { -brand-shortcut-name }
 # .data-content-title-default and .data-content-title-private are for use when
 # there *is* a content title.
 #
-# .*-with-profile are for use when there a SelectableProfileService.current profile exists.
+# .data-title-default-with-profile, .data-title-private-with-profile,
+# .data-content-title-default-with-profile,
+# .data-content-title-private-with-profile are used when there a
+# SelectableProfileService.current profile exists.
 #
 # Variables:
 #  $content-title (String): the title of the web content.
@@ -87,7 +90,10 @@ browser-main-window-titles =
 # there *is* a content title.
 # Do not use the brand name in these, as we do on non-macOS.
 #
-# .*-with-profile are for use when there a SelectableProfileService.current profile exists.
+# .data-title-default-with-profile, .data-title-private-with-profile,
+# .data-content-title-default-with-profile,
+# .data-content-title-private-with-profile are used when there a
+# SelectableProfileService.current profile exists.
 #
 # Also note the other subtle difference here: we use a `-` to separate the
 # brand name from `(Private Browsing)`, which does not happen on other OSes.
@@ -437,7 +443,7 @@ identity-https-only-info-turn-off3 = Ef síðan virðist biluð gætirðu vilja�
 identity-https-only-info-no-upgrade = Ekki er hægt að uppfæra tengingu úr HTTP.
 identity-permissions-storage-access-header = Vefkökur á milli vefsvæða
 identity-permissions-storage-access-hint = Þessir aðilar geta notað vefkökur milli vefsvæða og vefgögn á meðan þú ert á þessu vefsvæði.
-identity-permissions-storage-access-learn-more = Fræðast meira
+identity-permissions-storage-access-learn-more = Kanna nánar
 identity-permissions-reload-hint = Þú gætir þurft að endurhlaða síðuna til að virkja breytingar.
 identity-clear-site-data =
     .label = Hreinsa vefkökur og síðugögn…
@@ -668,6 +674,19 @@ urlbar-result-action-copy-to-clipboard = Afrita
 # Variables
 #  $result (String): the string representation for a formula result
 urlbar-result-action-calculator-result = = { $result }
+# The string returned for an undefined calculator result such as when dividing by 0
+urlbar-result-action-undefined-calculator-result = óskilgreint
+# Shows the result of a formula expression being calculated, to a maximum of 9 significant
+# digits. The last = sign will be shown as part of the result (e.g. "= 2").
+# Variables
+#  $result (String): the string representation for a formula result
+urlbar-result-action-calculator-result-2 = = { NUMBER($result, maximumSignificantDigits: 9) }
+# Shows the result of a formula expression being calculated, in scientific notation.
+# The last = sign will be shown as part of the result (e.g. "= 1.0e17").
+# Variables
+#  $result (String): the string representation for a result in scientific notation
+#  (e.g. "1.0e17").
+urlbar-result-action-calculator-result-scientific-notation = = { $result }
 
 ## Strings used for buttons in the urlbar
 
@@ -695,7 +714,11 @@ urlbar-searchmode-actions =
     .label = Aðgerðir
 urlbar-searchmode-exit-button =
     .tooltiptext = Loka
+# Label shown on the top of Searchmode Switcher popup. After this label, the
+# available search engines will be listed.
 urlbar-searchmode-popup-description = Að þessu sinni leita með:
+urlbar-searchmode-popup-search-settings-menuitem =
+    .label = Leitarstillingar
 urlbar-searchmode-popup-search-settings = Leitarstillingar
 # Searchmode Switcher button
 # Variables:
@@ -820,8 +843,8 @@ bookmarks-mobile-bookmarks-menu =
 bookmarks-tools-sidebar-visibility =
     .label =
         { $isVisible ->
-            [true] Fela bókamerki á hliðarspjaldi
-           *[other] Birta bókamerki á hliðarspjaldi
+            [true] Fela bókamerki á hliðarstiku
+           *[other] Birta bókamerki á hliðarstiku
         }
 bookmarks-tools-toolbar-visibility-menuitem =
     .label =

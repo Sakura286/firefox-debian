@@ -5,13 +5,29 @@
 profile-window-title = { -brand-short-name } - Chọn hồ sơ người dùng
 profile-window-heading = Chọn một hồ sơ { -brand-short-name }
 profile-window-body = Giữ công việc và duyệt web cá nhân của bạn, bao gồm những thứ như mật khẩu và dấu trang, hoàn toàn tách biệt. Hoặc tạo hồ sơ cho tất cả những người sử dụng thiết bị này.
-# This checkbox appears in the choose profile window that appears when the browser is opened. "Show this" refers to choose profile window being shown when the checkbox is enabled.
+# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
+profile-window-checkbox-label-2 =
+    .label = Chọn một hồ sơ khi { -brand-short-name } khởi động
+# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label =
     .label = Hiển thị điều này khi { -brand-short-name } mở
 profile-window-create-profile = Tạo hồ sơ
+profile-card-edit-button =
+    .title = Chỉnh sửa hồ sơ
+    .aria-label = Chỉnh sửa hồ sơ
+profile-card-delete-button =
+    .title = Xoá hồ sơ
+    .aria-label = Xoá hồ sơ
+# Variables
+#   $profileName (string) - The name of the profile
+profile-card =
+    .title = Mở { $profileName }
+    .aria-label = Mở { $profileName }
 # Variables
 #   $number (number) - The number of the profile
 default-profile-name = Hồ sơ { $number }
+# The word 'original' is used in the sense that it is the initial or starting profile when you install Firefox.
+original-profile-name = Hồ sơ gốc
 edit-profile-page-title = Sửa hồ sơ
 edit-profile-page-header = Chỉnh sửa hồ sơ của bạn
 edit-profile-page-profile-name-label = Tên hồ sơ
@@ -31,8 +47,9 @@ new-profile-page-input-placeholder =
     .placeholder = Chọn một tên như “Công việc” hoặc “Cá nhân”
 new-profile-page-done-button =
     .label = Hoàn tất sửa
+profile-window-title-2 = { -brand-short-name } - Chọn một hồ sơ
 
-## Delete profile page that allows users to review what they will lose if they choose to delete their profile.
+## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
 # Variables
 #   $profilename (String) - The name of the profile.
@@ -41,19 +58,41 @@ delete-profile-page-title = Xoá hồ sơ { $profilename }
 #   $profilename (String) - The name of the profile.
 delete-profile-header = Xoá hồ sơ { $profilename }?
 delete-profile-description = { -brand-short-name } sẽ xóa vĩnh viễn dữ liệu sau khỏi thiết bị này:
-# Opened browser windows saved to a profile. This is followed by a column with the number of open windows associated to the profile.
+# Open is an adjective, as in "browser windows currently open".
 delete-profile-windows = Cửa sổ đang mở
-# Opened browser tabs saved to a profile. This is followed by a column with the number of open tabs associated to the profile.
+# Open is an adjective, as in "browser tabs currently open".
 delete-profile-tabs = Thẻ đang mở
-# Bookmarks saved to a profile. This is followed by a column with the number of bookmarks associated to the profile.
 delete-profile-bookmarks = Dấu trang
-# History saved to a profile. This is followed by a column with the number of visited pages / cookies / site data associated to the profile.
 delete-profile-history = Lịch sử (các trang đã truy cập, cookie, dữ liệu trang web)
-# Autofill data saved to a profile. This is followed by a column with the number of addresses / payment methods associated to the profile.
 delete-profile-autofill = Tự động điền dữ liệu (địa chỉ, phương thức thanh toán)
-# Passwords saved to a profile. This is followed by a column with the number of saved passwords associated to the profile.
 delete-profile-logins = Mật khẩu
+
+##
+
 # Button label
 delete-profile-cancel = Hủy bỏ
 # Button label
 delete-profile-confirm = Xóa
+
+## These strings are color themes available to select from the profile selection screen. Theme names should be localized.
+
+# This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-marigold-theme = Cúc vạn thọ
+# This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-lavender-theme = Hoa oải hương
+# This light theme features very pale green tones. Its name evokes the color of pale green lichen from the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-lichen-theme = Địa y
+# This light theme features various shades of pink ranging from pale to bold. Its name evokes the color of a pink magnolia flower. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-magnolia-theme = Hoa mộc lan
+# Ocean is a dark theme that features very dark blues and black. Its name evokes the color of the deep ocean water. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-ocean-theme = Đại dương
+# This dark theme features warm oranges, dark mahogany browns, and earthy red/brown colors. The name evokes the earthy colors of terracotta tile. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-terracotta-theme = Đất nung
+# This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-moss-theme = Rêu
+# The default light theme
+profiles-light-theme = Sáng
+# The default dark theme
+profiles-dark-theme = Tối
+# The default system theme
+profiles-system-theme = Hệ thống

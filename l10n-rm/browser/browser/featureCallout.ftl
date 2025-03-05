@@ -59,3 +59,38 @@ split-dismiss-button-dont-show-option-label = Betg pli mussar questa recumandazi
 split-dismiss-button-show-fewer-option-label = Mussar pli paucas recumandaziuns
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Administrar ils parameters
+
+## Sidebar Strings
+
+sidebar-button-callout-title = Mussar ils titels dals tabs en la panela laterala
+sidebar-button-callout-subtitle = Utilisescha il buttun da la trav laterala per expander la trav laterala e vesair ils titels dals tabs.
+
+## Sidebar Callout Survey Strings
+
+sidebar-callout-survey-title = Gida a meglierar { -brand-short-name }
+sidebar-callout-survey-satisfaction-question = Quant satisfatg es ti da l’experientscha cun la trav laterala en { -brand-short-name }?
+sidebar-callout-survey-privacy-notice-link = Infurmaziuns davart la protecziun da datas
+sidebar-callout-survey-very-satisfied = Fitg satisfatg
+sidebar-callout-survey-satisfied = Satisfatg
+sidebar-callout-survey-neutral = Neutral
+sidebar-callout-survey-dissatisfied-2 = Betg satisfatg
+sidebar-callout-survey-very-dissatisfied-2 = N’insumma betg satisfatg
+sidebar-callout-survey-dont-use-it = Jau n’utilisesch betg questa funcziun
+sidebar-callout-survey-productive-question =
+    Quant enavant es ti d’accord u betg d’accord cun suandanta constataziun :<br/>
+    «La trav laterala da { -brand-short-name } ma gida dad esser pli productiv»?
+sidebar-callout-survey-strongly-agree = Dal tuttafatg d’accord
+sidebar-callout-survey-agree = D’accord
+sidebar-callout-survey-disagree = Betg d’accord
+sidebar-callout-survey-strongly-disagree = N’insumma betg d’accord
+sidebar-callout-survey-features-question = Qua suondan funcziuns potenzialas per la trav laterala. Tgenina augmentass il pli fitg tia productivitad en { -brand-short-name }?
+sidebar-callout-survey-split-view = Visualisar duas websites en ina giada, ina sper l’autra en ina vista dividida
+sidebar-callout-survey-keep-website-open = Laschar averta ina website – per exempel cun e-mail u chalender – en la trav laterala durant la navigaziun
+sidebar-callout-survey-saved-websites-2 = Svelt access a tes segnapaginas
+sidebar-callout-survey-none-of-above = Nagina da questas
+sidebar-callout-survey-submit = Trametter
+sidebar-callout-survey-thank-you = Grazia per tes resun!
+sidebar-genai-survey-satisfaction-question = Quant satisfatg es ti da l’access ad in chatbot IA en la trav laterala?
+sidebar-genai-survey-productive-question =
+    Quant enavant es ti d’accord u betg d’accord cun suandanta constataziun :<br/>
+    «Il chatbot IA en la trav laterala ma gida dad esser pli productiv»?

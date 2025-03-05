@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = MI csevegőbot
 menu-view-review-checker =
     .label = Értékelés-ellenőrző
+sidebar-options-menu-button =
+    .title = Menü megnyitása
 
 ## Labels for sidebar history panel
 
@@ -60,12 +62,6 @@ sidebar-visibility-setting-always-show =
     .label = Oldalsáv kibontása és összecsukása
 sidebar-visibility-setting-hide-sidebar =
     .label = Oldalsáv megjelenítése és elrejtése
-sidebar-customize-settings-header =
-    .label = Oldalsáv-beállítások
-sidebar-visibility-always-show =
-    .label = Megjelenítés mindig
-sidebar-visibility-hide-sidebar =
-    .label = Oldalsáv elrejtése
 
 ## Labels for sidebar context menu items
 
@@ -108,6 +104,27 @@ sidebar-menu-customize-label =
 sidebar-menu-review-checker-label =
     .label = Értékelés-ellenőrző
 
+## Tooltips for sidebar menu items.
+
+# The tooltip to show over the history icon, when history is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-history-tooltip = Előzmények megnyitása ({ $shortcut })
+# The tooltip to show over the history icon, when history is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-history-tooltip = Előzmények bezárása ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-bookmarks-tooltip = Könyvjelzők megnyitása ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-bookmarks-tooltip = Könyvjelzők bezárása ({ $shortcut })
+sidebar-menu-open-ai-chatbot-tooltip = MI csevegőbot megnyitása
+sidebar-menu-close-ai-chatbot-tooltip = MI csevegőbot bezárása
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -133,17 +150,12 @@ sidebar-syncedtabs-title = Lapok más eszközökről
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = Lap bezárása itt: { $deviceName }
+show-sidebars =
+    .tooltiptext = Oldalsávok megjelenítése
+    .label = Oldalsávok
 
-## Tooltips for the sidebar toolbar button.
+## Tooltips for the sidebar toolbar widget.
 
-sidebar-toolbar-expand-sidebar =
-    .tooltiptext = Oldalsáv kibontása
-sidebar-toolbar-collapse-sidebar =
-    .tooltiptext = Oldalsáv összecsukása
-sidebar-toolbar-show-sidebar =
-    .tooltiptext = Oldalsáv megjelenítése
-sidebar-toolbar-hide-sidebar =
-    .tooltiptext = Oldalsáv elrejtése
 sidebar-widget-expand-sidebar =
     .tooltiptext = Oldalsáv kibontása
     .label = Oldalsávok
@@ -155,4 +167,24 @@ sidebar-widget-show-sidebar =
     .label = Oldalsávok
 sidebar-widget-hide-sidebar =
     .tooltiptext = Oldalsáv elrejtése
+    .label = Oldalsávok
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-expand-sidebar2 =
+    .tooltiptext = Oldalsáv kibontása ({ $shortcut })
+    .label = Oldalsávok
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-collapse-sidebar2 =
+    .tooltiptext = Oldalsáv összecsukása ({ $shortcut })
+    .label = Oldalsávok
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-show-sidebar2 =
+    .tooltiptext = Oldalsáv megjelenítése ({ $shortcut })
+    .label = Oldalsávok
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-hide-sidebar2 =
+    .tooltiptext = Oldalsáv elrejtése ({ $shortcut })
     .label = Oldalsávok

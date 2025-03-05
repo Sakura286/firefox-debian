@@ -59,3 +59,38 @@ split-dismiss-button-dont-show-option-label = Tega priporočila ne prikazuj več
 split-dismiss-button-show-fewer-option-label = Prikazuj manj priporočil
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Nastavitve
+
+## Sidebar Strings
+
+sidebar-button-callout-title = V stranski vrstici prikaži naslove zavihkov
+sidebar-button-callout-subtitle = S klikom na gumb lahko razširite stransko vrstico in prikažete naslove zavihkov.
+
+## Sidebar Callout Survey Strings
+
+sidebar-callout-survey-title = Pomagajte izboljšati { -brand-short-name(sklon: "tozilnik") }
+sidebar-callout-survey-satisfaction-question = Kako zadovoljni ste z izkušnjo stranske vrstice v { -brand-short-name(sklon: "mestnik") }?
+sidebar-callout-survey-privacy-notice-link = Obvestilo o zasebnosti
+sidebar-callout-survey-very-satisfied = zelo zadovoljen/-na
+sidebar-callout-survey-satisfied = zadovoljen/-na
+sidebar-callout-survey-neutral = neodločen/-a
+sidebar-callout-survey-dissatisfied-2 = Nezadovoljen/-na
+sidebar-callout-survey-very-dissatisfied-2 = Zelo nezadovoljen/-na
+sidebar-callout-survey-dont-use-it = ne uporabljam je
+sidebar-callout-survey-productive-question =
+    V kolikšni meri se strinjate oziroma ne strinjate s to izjavo:<br/>
+    “Stranska vrstica { -brand-short-name(sklon: "rodilnik") } veča mojo produktivnost”?
+sidebar-callout-survey-strongly-agree = se popolnoma strinjam
+sidebar-callout-survey-agree = se strinjam
+sidebar-callout-survey-disagree = se ne strinjam
+sidebar-callout-survey-strongly-disagree = se sploh ne strinjam
+sidebar-callout-survey-features-question = V nadaljevanju so naštete možne nadgradnje stranske vrstice. Katera bi vam v { -brand-short-name(sklon: "mestnik") } najbolj koristila?
+sidebar-callout-survey-split-view = hkraten prikaz poljubnih dveh spletnih strani v razdeljenem pogledu
+sidebar-callout-survey-keep-website-open = možnost ves čas odprte spletne strani, na primer e-pošte ali koledarja, ob strani
+sidebar-callout-survey-saved-websites-2 = hiter dostop do zaznamkov
+sidebar-callout-survey-none-of-above = nič od naštetega
+sidebar-callout-survey-submit = Pošlji
+sidebar-callout-survey-thank-you = Hvala za vaše povratne informacije!
+sidebar-genai-survey-satisfaction-question = Kako ste zadovoljni z dostopom do UI-klepetalnika v stranski vrstici?
+sidebar-genai-survey-productive-question =
+    V kolikšni meri se strinjate oziroma ne strinjate s to izjavo:<br/>
+    “UI-klepetalnik veča mojo produktivnost”?

@@ -173,7 +173,7 @@ newtab-section-menu-manage-webext = දිගුව කළමනාකරණය
 newtab-section-menu-add-search-engine = සෙවුම් යන්ත්‍රයක් යොදන්න
 newtab-section-menu-move-up = ඉහළට ගෙනයන්න
 newtab-section-menu-move-down = පහළට ගෙනයන්න
-newtab-section-menu-privacy-notice = පෞද්ගලිකත්‍ව දැන්වීම
+newtab-section-menu-privacy-notice = රහස්‍යතා දැන්වීම
 
 ## Section aria-labels
 
@@ -294,6 +294,9 @@ feature-highlight-wallpaper =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ අනුග්‍රහය
 newtab-weather-menu-change-location = ස්ථානය වෙනස් කරන්න
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = ස්ථානයක් සොයන්න
+    .aria-label = ස්ථානයක් සොයන්න
 newtab-weather-change-location-search-input = ස්ථානයක් සොයන්න
 # Display options are:
 # - Simple: Displays a current weather condition icon and the current temperature
@@ -313,4 +316,20 @@ newtab-weather-error-not-available = කාලගුණ දත්ත දැන�
 
 
 ## Topic Selection Modal
+
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+
+## Button to block/unblock listed topics
+## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
+## e.g. Blocked the politics section of stories.
+
+
+## Confirmation modal for blocking a section
+
+
+## Panel in the Customize menu section to manage followed and blocked topics
 

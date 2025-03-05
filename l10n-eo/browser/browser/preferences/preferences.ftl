@@ -3,6 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = Sendi al retejoj sciigon, ke vi ne volas esti spurata
+do-not-track-removal = Ni ne plu subtenas la signalon “Do Not Track”
 do-not-track-description2 =
     .label = Sendi “Ne spuru min” petojn al retejoj
     .accesskey = S
@@ -154,6 +155,17 @@ ctrl-tab-recently-used-order =
 open-new-link-as-tabs =
     .label = Malfermi ligilojn en langetoj anstataŭ ol en nova fenestroj
     .accesskey = l
+ask-on-close-multiple-tabs =
+    .label = Demandi antaŭ ol fermi plurajn langetojn
+    .accesskey = D
+# This string is used for the confirm before quitting preference.
+# Variables:
+#   $quitKey (string) - the quit keyboard shortcut, and formatted
+#                       in the same manner as it would appear,
+#                       for example, in the File menu.
+ask-on-quit-with-key =
+    .label = Demandi antaŭ ol fini per { $quitKey }
+    .accesskey = a
 confirm-on-close-multiple-tabs =
     .label = Konfirmi antaŭ fermi plurajn langetojn
     .accesskey = p
@@ -569,8 +581,7 @@ home-prefs-shortcuts-description = Retejoj konservitaj aŭ vizititaj de vi
 home-prefs-shortcuts-by-option-sponsored =
     .label = Patronitaj ŝparvojoj
 
-## Variables:
-##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
+## Home Section - Firefox Home Content Customization
 
 home-prefs-recommended-by-header =
     .label = Rekomendita de { $provider }
@@ -788,6 +799,9 @@ sync-currently-syncing-creditcards = kreditkartojn
 sync-currently-syncing-payment-methods = Pagmetodoj
 sync-currently-syncing-addons = aldonaĵojn
 sync-currently-syncing-settings = Agordoj
+sync-manage-options =
+    .label = Administri speguladon…
+    .accesskey = A
 sync-change-options =
     .label = Ŝanĝi…
     .accesskey = a
@@ -840,6 +854,13 @@ sync-engine-settings =
     .label = Agordoj
     .tooltiptext = Ĝeneralaj, privatecaj kaj sekurecaj agordoj ŝanĝitaj de vi
     .accesskey = v
+sync-choose-what-to-sync-dialog4 =
+    .title = Administri kio estos spegulita en ĉiuj viaj konektitaj aparatoj
+    .style = min-width: 36em;
+    .buttonlabelaccept = Konservi
+    .buttonaccesskeyaccept = K
+    .buttonlabelextra2 = Malkonekti…
+    .buttonaccesskeyextra2 = M
 
 ## The device name controls.
 
@@ -1290,13 +1311,34 @@ collection-description = Ni penas doni al vi plurajn eblojn, kaj kolekti nur tio
 collection-privacy-notice = Rimarko pri privateco
 collection-health-report-telemetry-disabled = Vi ne plu permesas al { -vendor-short-name } kapti teĥnikajn kaj interagajn datumojn. Ĉiuj antaŭaj datumoj estos forigitaj dum la venontaj 30 tagoj.
 collection-health-report-telemetry-disabled-link = Pli da informo
+collection-usage-ping =
+    .label = Sendi ping pri taga uzo al { -vendor-short-name }
+    .accesskey = u
+collection-usage-ping-description = Tio helpas { -vendor-short-name } taksi la nombron de aktivaj uzantoj.
+collection-health-report2 =
+    .label = Sendi teknikajn kaj interagajn datumojn al { -vendor-short-name }
+    .accesskey = r
 collection-health-report =
     .label = Permesi al { -brand-short-name } sendi teĥnikajn kaj interagajn datumojn al { -vendor-short-name }
     .accesskey = P
 collection-health-report-link = Pli da informo
+collection-health-report-description = Tio helpas nin plibonigi la trajtojn, efikecon kaj stabilecon de { -brand-product-name }.
+collection-studies2 =
+    .label = Instali kaj ruli esplorojn
+collection-studies-description = Testu trajtojn kaj ideojn antaŭ ol ili estos liveritaj al ĉiuj.
 collection-studies =
     .label = Permesi al { -brand-short-name } instali kaj fari studojn
 collection-studies-link = Vidi studojn de { -brand-short-name }
+addon-recommendations2 =
+    .label = Permesi personecigitajn rekomendojn pri etendaĵoj
+addon-recommendations-description = Ricevu rekomendojn pri etendaĵoj por plibonigi vian retuman sperton.
+# This message is displayed above disabled data sharing options in developer builds
+# or builds with no Telemetry support available.
+collection-health-report-disabled2 = La raporto de datumoj estas malŝaltita pro la agordoj de konstruo.
+collection-backlogged-crash-reports2 =
+    .label = Aŭtomate sendi raportojn pri paneoj
+    .accesskey = p
+collection-backlogged-crash-reports-description = Tio ĉi helpas { -vendor-short-name } diagnozi kaj solvi problemojn en la retumilo. Raportoj povus inkluzivi personajn aŭ delikatajn datumojn.
 addon-recommendations =
     .label = Permesi al { -brand-short-name } fari personecigitajn proponojn pri etendaĵoj
 addon-recommendations-link = Pli da informo
@@ -1418,7 +1460,7 @@ preferences-doh-setting-enabled =
     .accesskey = P
 preferences-doh-enabled-desc = Vi decidas kiam uzi sekuran DNS kaj mem elektas la provizanton.
 preferences-doh-enabled-detailed-desc-1 = Uzi la provizanton elektita de vi
-preferences-doh-enabled-detailed-desc-2 = Nur uzi vian normal serĉilon DNS se estas problemo kun la sekura DNS
+preferences-doh-enabled-detailed-desc-2 = Nur uzi vian norman DNS serĉilon se estas problemo kun sekura DNS
 preferences-doh-setting-strict =
     .label = Plej forta protekto
     .accesskey = f
@@ -1429,7 +1471,7 @@ preferences-doh-strict-detailed-desc-3 = Se sekura DNS ne estas disponebla, rete
 preferences-doh-setting-off =
     .label = Malŝaltita
     .accesskey = M
-preferences-doh-off-desc = Uzi vian normal serĉilon DNS
+preferences-doh-off-desc = Uzi vian norman DNS serĉilon
 preferences-doh-checkbox-warn =
     .label = Averti se iu alia aktive evitas la uzon de sekura DNS
     .accesskey = A

@@ -8,6 +8,11 @@
 newtab-page-title = Uusi välilehti
 newtab-settings-button =
     .title = Muokkaa Uusi välilehti -sivua
+newtab-personalize-settings-icon-label =
+    .title = Mukauta uutta välilehteä
+    .aria-label = Asetukset
+newtab-settings-dialog-label =
+    .aria-label = Asetukset
 newtab-personalize-icon-label =
     .title = Muokkaa uutta välilehteä
     .aria-label = Muokkaa uutta välilehteä
@@ -112,6 +117,12 @@ newtab-menu-delete-pocket = Poista { -pocket-brand-name }-palvelusta
 newtab-menu-archive-pocket = Arkistoi { -pocket-brand-name }-palveluun
 newtab-menu-show-privacy-info = Tukijamme ja yksityisyytesi
 newtab-menu-about-fakespot = Tietoja { -fakespot-brand-name }ista
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = Estä
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Lopeta aiheen seuraaminen
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -249,6 +260,9 @@ newtab-pocket-thumbs-up-tooltip =
 # Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
 newtab-pocket-thumbs-down-tooltip =
     .title = Ei minulle
+# Used to show the user a message upon clicking the thumbs up or down buttons
+newtab-toast-thumbs-up-or-down2 =
+    .message = Kiitos. Palautteesi auttaa meitä parantamaan syötettäsi.
 newtab-toast-thumbs-up-or-down = Kiitos. Palautteesi auttaa meitä parantamaan syötettäsi.
 newtab-toast-dismiss-button =
     .title = Hylkää
@@ -380,6 +394,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ Sponsoroitu
 newtab-weather-menu-change-location = Vaihda sijaintia
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = Hae sijaintia
+    .aria-label = Hae sijaintia
 newtab-weather-change-location-search-input = Hae sijaintia
 newtab-weather-menu-weather-display = Sään näkymä
 # Display options are:
@@ -438,3 +455,36 @@ newtab-topic-selection-button-maybe-later = Ehkä myöhemmin
 newtab-topic-selection-privacy-link = Lue lisää, kuinka suojaamme ja hallitsemme tietoja
 newtab-topic-selection-button-update-interests = Päivitä kiinnostuksen kohteesi
 newtab-topic-selection-button-pick-interests = Valitse kiinnostuksen kohteesi
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = Seuraa
+newtab-section-following-button = Seurataan
+newtab-section-unfollow-button = Lopeta seuraaminen
+
+## Button to block/unblock listed topics
+## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
+## e.g. Blocked the politics section of stories.
+
+newtab-section-block-button = Estä
+newtab-section-blocked-button = Estetty
+newtab-section-unblock-button = Poista esto
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = Haluatko varmasti estää tämän osion?
+newtab-section-confirm-block-section-p2 = Estetty osio ei enää näy syötteessäsi.
+newtab-section-block-section-button = Estä tämä osio
+newtab-section-cancel-button = Ei nyt
+
+## Panel in the Customize menu section to manage followed and blocked topics
+
+newtab-section-mangage-topics-title = Aiheet
+newtab-section-mangage-topics-button =
+    .label = Seuratut ja estetyt aiheet
+newtab-section-mangage-topics-followed-topics-subtitle = Seuratut aiheet
+newtab-section-mangage-topics-followed-topics-empty-state = Et ole vielä seurannut yhtäkään aihetta.
+newtab-section-mangage-topics-blocked-topics-subtitle = Estetyt aiheet
+newtab-section-mangage-topics-blocked-topics-empty-state = Et ole vielä estänyt yhtäkään aihetta.

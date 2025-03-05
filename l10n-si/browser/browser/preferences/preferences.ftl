@@ -15,6 +15,10 @@ global-privacy-control-description =
     .label = මාගේ දත්ත විකිණීමෙන් හෝ බෙදා ගැනීමෙන් වළකින ලෙස අඩවි වලට පවසන්න
     .accesskey = s
 non-technical-privacy-header = අඩවි‌ සඳහා පෞද්ගලිකත්ව අභිප්‍රේත
+# Do not translate.
+# "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
+# included to facilitate power-user search of the about:preferences page.
+global-privacy-control-search = ගෝලීය රහස්‍යතා පාලනය (GPC)
 settings-page-title = සැකසුම්
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
@@ -132,6 +136,7 @@ startup-restore-windows-and-tabs =
 windows-launch-on-login =
     .label = ඔබගේ පරිගණකය ඇරඹෙන විට ස්වයංක්‍රීයව { -brand-short-name } අරින්න
     .accesskey = O
+windows-launch-on-login-disabled = මෙම අභිප්‍රේතය වින්ඩෝස් හි අබල කර ඇත. සංශෝධනය සඳහා පද්ධති සැකසුම් තුළ <a data-l10n-name="startup-link">ආරම්භක යෙදුම්</a> වෙත යන්න.
 startup-restore-warn-on-quit =
     .label = අතිරික්සුවෙන් ඉවත් වන විට දන්වන්න
 disable-extension =
@@ -559,8 +564,7 @@ home-prefs-shortcuts-description = ඔබ සුරකින හෝ ගොඩ
 home-prefs-shortcuts-by-option-sponsored =
     .label = අනුග්‍රහය ලද කෙටිමං
 
-## Variables:
-##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
+## Home Section - Firefox Home Content Customization
 
 home-prefs-recommended-by-header =
     .label = { $provider } විසින් නිර්දේශිතයි
@@ -773,6 +777,9 @@ sync-currently-syncing-creditcards = ණය පත්
 sync-currently-syncing-payment-methods = ගෙවීම් ක්‍රම
 sync-currently-syncing-addons = එක්කහු
 sync-currently-syncing-settings = සැකසුම්
+sync-manage-options =
+    .label = සමමුහූර්තය කළමනාකරණය…
+    .accesskey = M
 sync-change-options =
     .label = සංශෝධනය…
     .accesskey = C
@@ -1259,8 +1266,10 @@ permissions-addon-exceptions =
 ## Privacy Section - Data Collection
 
 collection-header = { -brand-short-name } දත්ත රැස් කිරීම හා භාවිතය
+collection-header2 = { -brand-short-name } දත්ත රැස් කිරීම හා භාවිතය
+    .searchkeywords = telemetry
 collection-description = අපි බොහෝ විට ඔබට තෝරාගැනීම් ලබා දීමට වෙහෙසෙන අතර සැමට { -brand-short-name } වැඩිදියුණු කිරීමට හා සැපයීමට අවශ්‍ය දෑ පමණක් රැස් කරන්නෙමු. පෞද්ගලික තොරතුරු ලැබීමට පෙර ද සැමවිට අවසර ඉල්ලා සිටින්නෙමු.
-collection-privacy-notice = පෞද්ගලිකත්‍ව දැන්වීම
+collection-privacy-notice = රහස්‍යතා දැන්වීම
 collection-health-report-telemetry-disabled = ඔබ තවදුරටත් { -vendor-short-name } සඳහා තාක්‍ෂණික සහ අන්තර්ක්‍රියා දත්ත ග්‍රහණය කර ගැනීමට ඉඩ නොදේ. සියළුම අතීත දත්ත දවස් 30 ක් ඇතුළත මකා දැමෙනු ඇත.
 collection-health-report-telemetry-disabled-link = තව දැනගන්න
 collection-health-report =
@@ -1337,8 +1346,8 @@ space-alert-under-5gb-message2 = <strong>{ -brand-short-name } සඳහා ත�
 ## Privacy Section - HTTPS-Only
 
 httpsonly-header = HTTPS-පමණි ප්‍රකාරය
-httpsonly-description = HTTPS මගින් { -brand-short-name } හා ඔබ ගොඩවදින අඩවි අතර ආරක්‍ෂිත, සංකේතිත සම්බන්ධතාවයක්  ගොඩනගයි. බොහෝ අඩවි HTTPS සඳහා සහාය දක්වයි. HTTPS-පමණි ප්‍රකාරය සබල කර ඇත්නම්, { -brand-short-name } සියළුම සම්බන්ධතා HTTPS වෙත උත්ශ්‍රේණි කරයි.
-httpsonly-description2 = { -brand-short-name } ඔබ ගොඩවදින අඩවි වලට ආරක්‍ෂිත සහ සංකේතිත සම්බන්ධතා සාදයි. HTTPS-පමණි සක්‍රිය විට සම්බන්ධතාවක් ආරක්‍ෂිත නැතිනම් { -brand-short-name } ඔබට අනතුරු අඟවයි.
+httpsonly-description = HTTPS මගින් { -brand-short-name } හා ඔබ ගොඩවදින අඩවි අතර ආරක්‍ෂිත, සංකේතිත සම්බන්‍ධතාවක් ගොඩනගයි. බොහෝ අඩවි HTTPS සඳහා සහාය දක්වයි. HTTPS-පමණි ප්‍රකාරය සබල කර ඇත්නම්, { -brand-short-name } සියළුම සම්බන්‍ධතා HTTPS වෙත උත්ශ්‍රේණි කරයි.
+httpsonly-description2 = { -brand-short-name } ඔබ ගොඩවදින අඩවි වලට ආරක්‍ෂිත සහ සංකේතිත සම්බන්‍ධතා සාදයි. HTTPS-පමණි සක්‍රිය විට සම්බන්‍ධතාවක් ආරක්‍ෂිත නැතිනම් { -brand-short-name } ඔබට අනතුරු අඟවයි.
 httpsonly-learn-more = තව දැනගන්න
 httpsonly-radio-enabled =
     .label = සියළුම කවුළු වලට HTTPS-පමණි ප්‍රකාරය සබල කරන්න
@@ -1351,13 +1360,13 @@ httpsonly-radio-enabled-pbm2 =
 httpsonly-radio-disabled =
     .label = HTTPS-පමණි ප්‍රකාරය සබල නොකරන්න
 httpsonly-radio-disabled2 =
-    .label = පළමුව HTTPS සඳහා උත්සාහ කරන්න, නමුත් අනාරක්‍ෂිත සම්බන්ධතා වලට ඉඩ දෙන්න
+    .label = පළමුව HTTPS සඳහා උත්සාහ කරන්න, නමුත් අනාරක්‍ෂිත සම්බන්‍ධතා වලට ඉඩ දෙන්න
 
 ## DoH Section
 
 preferences-doh-header = HTTPS හරහා ව.නා.ප.
-preferences-doh-description = HTTPS හරහා ව.නා.ප. සංකේතිත සම්බන්ධතාවයක් මගින් වසම් නාම සඳහා ඔබගේ ඉල්ලීම් යවයි. එය ආරක්‍ෂිත වසම් නාම පද්ධතියක් (DNS) සාදමින් ඔබ ගොඩවැදීමට සැරසෙන අඩවි මොනවාදැයි අන් අයට බැලීමට අපහසු කරයි.
-preferences-doh-description2 = HTTPS හරහා ව.නා.ප. සංකේතිත සම්බන්ධතාවයක් මගින් වසම් නාම සඳහා ඔබගේ ඉල්ලීම් යවයි. එය ආරක්‍ෂිත වසම් නාම පද්ධතියක් (DNS) සපයමින් ඔබ ගොඩවැදීමට සැරසෙන අඩවි මොනවාදැයි අන් අයට බැලීමට අපහසු කරයි.
+preferences-doh-description = HTTPS හරහා ව.නා.ප. සංකේතිත සම්බන්‍ධතාවක් මගින් වසම් නාම සඳහා ඔබගේ ඉල්ලීම් යවයි. එය ආරක්‍ෂිත වසම් නාම පද්ධතියක් (DNS) සාදමින් ඔබ ගොඩවැදීමට සැරසෙන අඩවි මොනවාදැයි අන් අයට බැලීමට අපහසු කරයි.
+preferences-doh-description2 = HTTPS හරහා ව.නා.ප. සංකේතිත සම්බන්‍ධතාවක් මගින් වසම් නාම සඳහා ඔබගේ ඉල්ලීම් යවයි. එය ආරක්‍ෂිත වසම් නාම පද්ධතියක් (DNS) සපයමින් ඔබ ගොඩවැදීමට සැරසෙන අඩවි මොනවාදැයි අන් අයට බැලීමට අපහසු කරයි.
 # Variables:
 #   $status (string) - The status of the DoH connection
 preferences-doh-status = තත්‍වය: { $status }

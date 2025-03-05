@@ -104,6 +104,27 @@ sidebar-menu-customize-label =
 sidebar-menu-review-checker-label =
     .label = Засіб перевірки відгуків
 
+## Tooltips for sidebar menu items.
+
+# The tooltip to show over the history icon, when history is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-history-tooltip = Відкрити історію ({ $shortcut })
+# The tooltip to show over the history icon, when history is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-history-tooltip = Закрити історію ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-bookmarks-tooltip = Відкрити закладки ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-bookmarks-tooltip = Закрити закладки ({ $shortcut })
+sidebar-menu-open-ai-chatbot-tooltip = Відкрити чат-бот з ШІ
+sidebar-menu-close-ai-chatbot-tooltip = Закрити чат-бот з ШІ
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -112,6 +133,8 @@ sidebar-menu-history-header =
     .heading = Історія
 sidebar-menu-syncedtabs-header =
     .heading = Вкладки з інших пристроїв
+sidebar-menu-bookmarks-header =
+    .heading = Закладки
 sidebar-panel-header-close-button =
     .tooltiptext = Закрити
 
@@ -129,6 +152,9 @@ sidebar-syncedtabs-title = Вкладки з інших пристроїв
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = Закрити вкладку на { $deviceName }
+show-sidebars =
+    .tooltiptext = Показати бічні панелі
+    .label = Бічні панелі
 
 ## Tooltips for the sidebar toolbar widget.
 
@@ -143,4 +169,24 @@ sidebar-widget-show-sidebar =
     .label = Бічні панелі
 sidebar-widget-hide-sidebar =
     .tooltiptext = Сховати бічну панель
+    .label = Бічні панелі
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-expand-sidebar2 =
+    .tooltiptext = Розгорнути бічну панель ({ $shortcut })
+    .label = Бічні панелі
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-collapse-sidebar2 =
+    .tooltiptext = Згорнути бічну панель ({ $shortcut })
+    .label = Бічні панелі
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-show-sidebar2 =
+    .tooltiptext = Показати бічну панель ({ $shortcut })
+    .label = Бічні панелі
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-hide-sidebar2 =
+    .tooltiptext = Сховати бічну панель ({ $shortcut })
     .label = Бічні панелі

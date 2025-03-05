@@ -27,17 +27,17 @@ cfr-doorhanger-extension-learn-more-link = ਹੋਰ ਸਿੱਖੋ
 cfr-doorhanger-extension-author = { $name } ਰਾਹੀਂ
 # This is a notification displayed in the address bar.
 # When clicked it opens a panel with a message for the user.
-cfr-doorhanger-extension-notification = ਸਿਫ਼ਾਰਸ਼ੀ
+cfr-doorhanger-extension-notification = ਸਿਫ਼ਾਰਸ਼ਾਂ
 # .a11y-announcement is extracted in JS and announced via A11y.announce.
-cfr-doorhanger-extension-notification2 = ਸਿਫਾਰਸ਼ੀ
+cfr-doorhanger-extension-notification2 = ਸਿਫਾਰਸ਼ਾਂ
     .tooltiptext = ਇਕਸਟੈਨਸ਼ਨ ਸਿਫਾਰਸ਼ਾਂ
     .a11y-announcement = ਇਕਸਟੈਨਸ਼ਨ ਸਿਫਾਰਸ਼ਾਂ ਮੌਜੂਦ ਹਨ
 # This is a notification displayed in the address bar.
 # When clicked it opens a panel with a message for the user.
 # .a11y-announcement is extracted in JS and announced via A11y.announce.
-cfr-doorhanger-feature-notification = ਸਿਫਾਰਸ਼ੀ
-    .tooltiptext = ਭਵਿੱਖ ਦੀ ਸਿਫਾਰਸ਼
-    .a11y-announcement = ਭਵਿੱਖ ਦੀ ਸਿਫਾਰਸ਼ ਮੌਜੂਦ ਹੈ
+cfr-doorhanger-feature-notification = ਸਿਫਾਰਸ਼ਾਂ
+    .tooltiptext = ਫ਼ੀਚਰ ਦੀ ਸਿਫਾਰਸ਼
+    .a11y-announcement = ਫ਼ੀਚਰ ਦੀ ਸਿਫਾਰਸ਼ ਮੌਜੂਦ ਹੈ
 
 ## Add-on statistics
 ## These strings are used to display the total number of
@@ -64,7 +64,7 @@ cfr-doorhanger-extension-total-users =
 cfr-doorhanger-bookmark-fxa-header = ਆਪਣੇ ਬੁੱਕਮਾਰਕ ਹਰ ਥਾਂ ਉੱਤੇ ਸਿੰਕ ਕਰੋ।
 cfr-doorhanger-bookmark-fxa-body = ਵਧੀਆ ਲੱਭੋ! ਹੁਣ ਆਪਣੇ ਮੋਬਾਈਲ ਡਿਵਾਈਸਾਂ ਉੱਤੇ ਇਸ ਬੁੱਕਮਾਰਕ ਬਿਨਾਂ ਨਾ ਰਹੋ। { -fxaccount-brand-name } ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ।
 cfr-doorhanger-bookmark-fxa-body-2 = ਵਧੀਆ ਖੋਜ! ਹੁਣ ਆਪਣੇ ਮੋਬਾਈਲ ਡਿਵਾਈਸਾਂ ਉੱਤੇ ਇਸ ਬੁੱਕਮਾਰਕ ਬਿਨਾਂ ਨਾ ਰਹੋ। ਖਾਤੇ ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ।
-cfr-doorhanger-bookmark-fxa-link-text = …ਬੁੱਕਮਾਰਕ ਹੁਣੇ ਸਿੰਕ ਕਰੋ
+cfr-doorhanger-bookmark-fxa-link-text = …ਬੁੱਕਮਾਰਕਾਂ ਨੂੰ ਹੁਣੇ ਸਿੰਕ ਕਰੋ
 cfr-doorhanger-bookmark-fxa-close-btn-tooltip =
     .aria-label = ਬੰਦ ਕਰੋ ਬਟਨ
     .title = ਬੰਦ ਕਰੋ
@@ -111,7 +111,7 @@ cfr-doorhanger-doh-secondary-button = ਅਸਮਰੱਥ ਕਰੋ
 ## Full Video Support CFR message
 
 cfr-doorhanger-video-support-body = ਇਸ ਸਾਈਟ ਤੋਂ ਵੀਡੀਓ ਨੂੰ { -brand-short-name } ਦੇ ਇਸ ਵਰਜ਼ਨ ਉੱਤੇ ਠੀਕ ਤਰ੍ਹਾਂ ਸ਼ਾਇਦ ਚਲਾਇਆ ਨਾ ਜਾ ਸਕੇ। ਪੂਰੇ ਵੀਡੀਓ ਸਹਿਯੋਗ ਲਈ { -brand-short-name } ਨੂੰ ਹੁਣੇ ਅੱਪਡੇਟ ਕਰੋ।
-cfr-doorhanger-video-support-header = ਵੀਡੀਓ ਚਲਾਉਣ ਲਈ{ -brand-short-name } ਅੱਪਡੇਟ ਕਰੋ
+cfr-doorhanger-video-support-header = ਵੀਡੀਓ ਚਲਾਉਣ ਲਈ { -brand-short-name } ਨੂੰ ਅੱਪਡੇਟ ਕਰੋ
 cfr-doorhanger-video-support-primary-button = ਹੁਣੇ ਅੱਪਡੇਟ ਕਰੋ
     .accesskey = U
 
@@ -204,20 +204,20 @@ cfr-cbh-confirm-button = ਕੂਕੀਜ਼ ਬੈਨਰ ਖ਼ਾਰਜ ਕਰੋ
     .accesskey = R
 cfr-cbh-dismiss-button = ਹੁਣੇ ਨਹੀਂ
     .accesskey = N
-cookie-banner-blocker-onboarding-header = { -brand-short-name } ਨੇ ਹੁਣੇ ਹੀ ਤੁਹਾਡੇ ਲਈ ਕੂਕੀ ਬੈਨਰ ਤੋਂ ਇਨਕਾਰ ਕੀਤਾ
+cookie-banner-blocker-onboarding-header = { -brand-short-name } ਨੇ ਹੁਣੇ ਹੀ ਤੁਹਾਡੇ ਲਈ ਕੂਕੀ ਬੈਨਰ ਉੱਤੇ ਰੋਕ ਲਾਈ
 cookie-banner-blocker-onboarding-body = ਇਸ ਸਾਈਟ ਲਈ ਤੁਹਾਡੇ ਲਈ ਘੱਟ ਧਿਆਨ ਭਟਕਣਾ, ਘੱਟ ਕੂਕੀਜ਼ ਟਰੈਕਿੰਗ ਹੈ।
 cookie-banner-blocker-onboarding-learn-more = ਹੋਰ ਜਾਣੋ
 
 ## These strings are used in the Fox doodle Pin/set default spotlights
 
 july-jam-headline = ਅਸੀਂ ਤੁਹਾਡੇ ਲਈ ਢਾਲ ਬਣ ਕੇ ਖੜ੍ਹੇ ਹਾਂ
-july-jam-body = ਹਰ ਮਹੀਨੇ { -brand-short-name } ਹਰ ਵਰਤੋਂਕਾਰ ਲਈ ਔਸਤਨ 3,000+  ਟਰੈਕਾਂ ਉੱਤੇ ਪਾਬੰਦੀ ਲਾ ਕੇ ਤੁਹਾਨੂੰ ਸੁਰੱਖਿਅਤ, ਤੇਜ਼ ਇੰਟਰਨੈੱਟ ਪਹੁੰਚਾਉਣ ਲਈ ਮਦਦ ਕਰਦਾ ਹੈ।
+july-jam-body = ਹਰ ਮਹੀਨੇ { -brand-short-name } ਹਰ ਵਰਤੋਂਕਾਰ ਲਈ ਔਸਤਨ 3,000+ ਟਰੈਕਾਂ ਉੱਤੇ ਪਾਬੰਦੀ ਲਾ ਕੇ ਤੁਹਾਨੂੰ ਸੁਰੱਖਿਅਤ, ਤੇਜ਼ ਇੰਟਰਨੈੱਟ ਪਹੁੰਚਾਉਣ ਲਈ ਮਦਦ ਕਰਦਾ ਹੈ।
 july-jam-set-default-primary = ਮੇਰੇ ਲਿੰਕ { -brand-short-name } ਨਾਲ ਖੋਲ੍ਹੋ
 fox-doodle-pin-headline = ਫਿਰ ਜੀ ਆਇਆਂ ਨੂੰ
 # “indie” is short for the term “independent”.
 # In this instance, free from outside influence or control.
 fox-doodle-pin-body = ਤੁਹਾਨੂੰ ਯਾਦ ਕਰਵਾਉਣਾ ਚਾਹੁੰਦੇ ਹਾਂ ਕਿ ਤੁੁਹਾਡਾ ਆਜ਼ਾਦ ਬਰਾਊਜ਼ਰ ਸਿਰਫ਼ ਇੱਕ ਕਲਿੱਕ ਜਿੰਨੀ ਦੂਰ ਹੈ।
-fox-doodle-pin-primary = ਮੇਰੇ ਲਿੰਕ { -brand-short-name } ਨਾਲ ਖੋਲ੍ਹੋ
+fox-doodle-pin-primary = ਮੇਰੇ ਲਿੰਕਾਂ ਨੂੰ { -brand-short-name } ਨਾਲ ਖੋਲ੍ਹੋ
 fox-doodle-pin-secondary = ਹੁਣੇ ਨਹੀਂ
 
 ## These strings are used in the Set Firefox as Default PDF Handler for Existing Users experiment
@@ -227,8 +227,8 @@ set-default-pdf-handler-primary = ਸਮਝੇ
 
 ## FxA sync CFR
 
-fxa-sync-cfr-header = ਤੁਹਾਡੇ ਭਵਿੱਖ ਲਈ ਨਵਾਂ ਡਿਵਾਈਸ?
-fxa-sync-cfr-body = ਪੱਕਾ ਕਰੋ ਕਿ ਤੁਹਾਡੇ ਨਵੇਂ ਬੁੱਕਮਾਰਕ, ਪਾਸਵਰਡ ਅਤੇ ਟੈਬਾਂ ਤੁਹਾਡੇ ਵਲੋਂ ਨਵੇਂ { -brand-product-name } ਬਰਾਊਜ਼ਰ ਖੋਲ੍ਹਣ ਦੌਰਾਨ ਮਿਲ ਰਹੇ ਹਨ।
+fxa-sync-cfr-header = ਭਵਿੱਖ ਲਈ ਨਵਾਂ ਡਿਵਾਈਸ ਲੈਣਾ ਚਾਹੋਗੇ?
+fxa-sync-cfr-body = ਜਦੋਂ ਵੀ ਤੁਸੀਂ ਨਵਾਂ { -brand-product-name } ਬਰਾਊਜ਼ਰ ਖੋਲ੍ਹੋ ਤਾਂ ਪੱਕਾ ਕਰੋ ਕਿ ਤੁਹਾਡੇ ਨਵੇਂ ਬੁੱਕਮਾਰਕ, ਪਾਸਵਰਡ ਅਤੇ ਟੈਬਾਂ ਤੁਹਾਡੇ ਲਈ ਮੌਜੂਦ ਹਨ।
 fxa-sync-cfr-primary = ਹੋਰ ਜਾਣੋ
     .accesskey = L
 fxa-sync-cfr-secondary = ਮੈਨੂੰ ਬਾਅਦ ਵਿੱਚ ਚੇਤੇ ਕਰਵਾਓ
@@ -242,7 +242,7 @@ device-migration-fxa-spotlight-heavy-user-primary-button = ਸ਼ੁਰੂ ਕਰ�
 device-migration-fxa-spotlight-older-device-header = { -brand-product-name } ਵਲੋਂ, ਮਨ ਦੀ ਤਸੱਲੀ
 device-migration-fxa-spotlight-older-device-body = ਖਾਤਾ ਤੁਹਾਡੀ ਖਾਸ ਜਾਣਕਾਰੀ ਨੂੰ ਤੁਹਾਡੇ ਵਲੋਂ ਕਨੈਕਟ ਕੀਤੇ ਕਿਸੇ ਵੀ ਡਿਵਾਈਸ ਉੱਤੇ ਅੱਪਡੇਟ ਅਤੇ ਸੁਰੱਖਿਅਤ ਰੱਖਦਾ ਹੈ।
 device-migration-fxa-spotlight-older-device-primary-button = ਖਾਤਾ ਬਣਾਓ
-device-migration-fxa-spotlight-getting-new-device-header-2 = ਤੁਹਾਡੇ ਭਵਿੱਖ ਲਈ ਨਵਾਂ ਡਿਵਾਈਸ?
+device-migration-fxa-spotlight-getting-new-device-header-2 = ਭਵਿੱਖ ਲਈ ਨਵਾਂ ਡਿਵਾਈਸ ਲੈਣਾ ਚਾਹੋਗੇ?
 device-migration-fxa-spotlight-getting-new-device-body-2 = ਜਦੋਂ ਤੁਸੀਂ ਨਵੇਂ ਡਿਵਾਈਸ ਨੂੰ ਵਰਤਣਾ ਸ਼ੁਰੂ ਕਰਦੇ ਹੋ ਤਾਂ ਆਪਣੇ ਬੁੱਕਮਾਰਕ, ਅਤੀਤ ਅਤੇ ਪਾਸਵਰਡ ਲਿਆਉਣ ਲਈ ਅੱਗੇ ਦਿੱਤੇ ਕੁਝ ਪੜਾਅ ਪੂਰੇ ਕਰੋ।
 device-migration-fxa-spotlight-getting-new-device-primary-button = ਆਪਣੇ ਡਾਟੇ ਦਾ ਬੈਕਅੱਪ ਕਿਵੇਂ ਲਈਏ
 device-migration-fxa-spotlight-sync-header = ਬਿਨਾਂ ਪਲ਼ ਖੁੰਝਾਏ ਬਰਾਊਜ਼ ਕਰੋ
@@ -282,20 +282,27 @@ launch-on-login-infobar-final-reject-button = ਨਹੀਂ, ਧੰਨਵਾਦ
 # alternative as a reference for translation: 'Keep unwanted trackers away'.
 tail-fox-spotlight-title = ਬੇਲੋੜੇ ਟਰੈਕਾਂ ਤੋਂ ਪਿੱਛੋਂ ਲਾਹੋ
 tail-fox-spotlight-subtitle = ਖਿਝਾਉਣ ਵਾਲੇ ਇਸ਼ਤਿਹਾਰੀ ਟਰੈਕਰਾਂ ਨੂੰ ਕਹੋ ਅਲਵਿਦਾ ਅਤੇ ਵੱਧ ਸੁਰੱਖਿਅਤ, ਤੇਜ਼ ਇੰਟਰਨੈੱਟ ਦੇ ਲਵੋ ਨਜ਼ਾਰੇ।
-tail-fox-spotlight-primary-button = ਮੇਰੇ ਲਿੰਕ { -brand-short-name } ਨਾਲ ਖੋਲ੍ਹੋ
+tail-fox-spotlight-primary-button = ਮੇਰੇ ਲਿੰਕਾਂ ਨੂੰ { -brand-short-name } ਨਾਲ ਖੋਲ੍ਹੋ
 tail-fox-spotlight-secondary-button = ਹੁਣੇ ਨਹੀਂ
 
 ## Root Certificate Succession Infobar
 
 root-certificate-succession-infobar-january-message = <strong>{ -brand-short-name } ਦੇ ਪੁਰਾਣੇ ਵਰਜ਼ਨਾਂ ਨੂੰ 14 ਜਨਵਰੀ 2024 ਤੋਂ ਸਮੱਸਿਆਵਾਂ ਆਉਣੀਆਂ ਸ਼ੁਰੂ ਹੋ ਸਕਦੀਆਂ ਹਨ।</strong>
 root-certificate-succession-infobar-march-message = <strong>14 ਮਾਰਚ 2025 ਤੋਂ ਬਾਅਦ { -brand-short-name } ਵਰਤਣ ਲਈ ਅੱਪਡੇਟ ਕਰੋ।</strong>
-root-certificate-succession-infobar-link = ਮੈਨੂੰ ਅੱਪਡੇਟ ਕਰਨ ਦੀ ਕੀ ਲੋੜ ਹੈ?
+root-certificate-succession-infobar-link = ਮੈਨੂੰ ਅੱਪਡੇਟ ਕਰਨ ਦੀ ਲੋੜ ਕਿਉਂ ਹੈ?
 root-certificate-succession-infobar-primary-button =
     .label = ਹੁਣੇ ਅੱਪਡੇਟ ਕਰੋ
     .accesskey = U
 root-certificate-succession-infobar-secondary-button =
     .label = ਬਾਅਦ 'ਚ
     .accesskey = L
+
+## Root Certificate Succession Windows Background Notification
+
+root-certificate-windows-background-notification-title = ਤੁਸੀਂ ਇੱਕ ਜ਼ਰੂਰੀ { -brand-short-name } ਅੱਪਡੇਟ ਖੁੰਝ ਗਏ ਹੋ
+root-certificate-windows-background-notification-subtitle = ਜੇ ਤੁਸੀਂ ਅੱਪਡੇਟ ਨਾ ਕੀਤਾ ਤਾਂ ਬਰਾਊਜ਼ਰ ਕੰਮ ਕਰਨਾ ਬੰਦ ਕਰ ਦੇਵੇਗਾ। ਸਾਡੀ ਨਵੀਂ ਸੁਰੱਖਿਆ ਅਤੇ ਫ਼ੀਚਰ ਲੈਣ ਦਾ ਸਭ ਤੋਂ ਵਧੀਆ ਵਕਤ ਹੁਣ ਹੈ।
+root-certificate-windows-background-notification-learn-more-button = ਹੋਰ ਜਾਣੋ
+root-certificate-windows-background-notification-update-button = { -brand-short-name } ਨੂੰ ਅੱਪਡੇਟ ਕਰੋ
 
 ## FxA Menu Message variants
 
@@ -315,3 +322,23 @@ fxa-menu-message-backup-sync-collapsed-text = ਡਾਟੇ ਨੂੰ ਸਿੰ�
 fxa-menu-message-mobile-primary-text = ਟੈਬਾਂ ਨੂੰ ਆਪਣੇ ਫ਼ੋਨ ਉੱਤੇ ਭੇਜੋ
 fxa-menu-message-mobile-secondary-text = ਆਪਣੀਆਂ ਟੈਬਾਂ ਨੂੰ ਮੋਬਾਈਲ ਡਿਵਾਈਸ ਨਾਲ ਸਿੰਕ ਕਰਨ ਨਾਲ ਤੁਸੀਂ ਜਿੱਥੇ ਛੱਡਦੇ ਹੋ, ਓਥੋਂ ਹੀ ਵਾਪਸ ਸ਼ੁਰੂ ਕਰ ਸਕਦੇ ਹੋ।
 fxa-menu-message-mobile-collapsed-text = ਆਪਣੇ ਫ਼ੋਨ ਨਾਲ ਸਿੰਕ ਕਰੋ
+
+## Multi-CTA Fox Doodle Spotlight
+
+multi-cta-fox-doodle-title = ਫਿਰ ਜੀ ਆਇਆਂ ਨੂੰ
+multi-cta-fox-doodle-set-default-checkbox = { -brand-short-name } ਨੂੰ ਮੂਲ ਬਣਾਓ
+multi-cta-fox-doodle-pin-startmenu-checkbox = { -brand-short-name } ਨੂੰ ਸਟਾਰਟ ਮੇਨੂ ਵਿੱਚ ਟੰਗੋ
+multi-cta-fox-doodle-pin-checkbox =
+    { PLATFORM() ->
+        [macos] { -brand-short-name } ਨੂੰ ਡੌਕ ਵਿੱਚ ਰੱਖੋ
+       *[other] { -brand-short-name } ਨੂੰ ਟਾਸਕਬਾਰ ਵਿੱਚ ਟੰਗੋ
+    }
+multi-cta-fox-doodle-start-browsing-primary-button-label = ਬਰਾਊਜ਼ ਕਰਨਾ ਸ਼ੁਰੂ ਕਰੋ
+multi-cta-fox-doodle-main-browser-primary-button-label = { -brand-short-name } ਨੂੰ ਮੇਰਾ ਮੁੱਖ ਬਰਾਊਜ਼ਰ ਬਣਾਓ
+multi-cta-fox-doodle-quick-reminder-subtitle = ਯਾਦ ਰੱਖੋ ਕਿ ਤੁੁਸੀਂ ਆਪਣੇ ਮਨਪਸੰਦ ਪਰਦੇਦਾਰੀ ਨੂੰ ਪਹਿਲ ਦੇਣ ਵਾਲੇ ਬਰਾਊਜ਼ਰ ਨੂੰ ਇੱਕ ਕਲਿੱਕ ਜਿੰਨੀ ਨੇੜੇ ਰੱਖ ਸਕਦੇ ਹੋ।
+multi-cta-fox-doodle-privacy-focused-subtitle =
+    { PLATFORM() ->
+        [macos] ਆਪਣੇ ਮਨਪਸੰਦ ਪਰਦੇਦਾਰੀ ਨੂੰ ਪਹਿਲ ਦੇਣ ਵਾਲੇ ਬਰਾਊਜ਼ਰ ਨੂੰ ਇੱਕ ਕਲਿੱਕ ਦੀ ਪਹੁੰਚ ਵਿੱਚ ਰੱਖੋ। ਲਿੰਕਾਂ ਨੂੰ ਖੋਲ੍ਹਣ ਲਈ { -brand-short-name } ਨੂੰ ਆਪਣਾ ਮੂਲ ਬਰਾਊਜ਼ਰ ਬਣਾਓ ਅਤੇ ਇਸ ਨੂੰ ਆਪਣੇ ਡੌਕ ਵਿੱਚ ਰੱਖੋ।
+       *[other] ਆਪਣੇ ਮਨਪਸੰਦ ਪਰਦੇਦਾਰੀ ਨੂੰ ਪਹਿਲ ਦੇਣ ਵਾਲੇ ਬਰਾਊਜ਼ਰ ਨੂੰ ਇੱਕ ਕਲਿੱਕ ਦੀ ਪਹੁੰਚ ਵਿੱਚ ਰੱਖੋ। ਲਿੰਕਾਂ ਨੂੰ ਖੋਲ੍ਹਣ ਲਈ { -brand-short-name } ਨੂੰ ਆਪਣਾ ਮੂਲ ਬਰਾਊਜ਼ਰ ਬਣਾਓ ਅਤੇ ਇਸ ਨੂੰ ਆਪਣੀ ਟਾਸਕ-ਬਾਰ ਵਿੱਚ ਟੰਗੋ।
+    }
+multi-cta-fox-doodle-msix-privacy-focused-subtitle = ਆਪਣੇ ਮਨਪਸੰਦ ਪਰਦੇਦਾਰੀ ਨੂੰ ਪਹਿਲ ਦੇਣ ਵਾਲੇ ਬਰਾਊਜ਼ਰ ਨੂੰ ਇੱਕ ਕਲਿੱਕ ਦੀ ਪਹੁੰਚ ਵਿੱਚ ਰੱਖੋ। ਲਿੰਕਾਂ ਨੂੰ ਖੋਲ੍ਹਣ ਲਈ { -brand-short-name } ਨੂੰ ਆਪਣਾ ਮੂਲ ਬਰਾਊਜ਼ਰ ਬਣਾਓ ਅਤੇ ਇਸ ਨੂੰ ਆਪਣੀ ਟਾਸਕ-ਬਾਰ ਤੇ ਸਟਾਰਟ ਮੇਨੂ ਵਿੱਚ ਟੰਗੋ।

@@ -71,7 +71,7 @@ cfr-doorhanger-bookmark-fxa-close-btn-tooltip =
 
 ## Protections panel
 
-cfr-protections-panel-header = Тамошокунӣ бе пайгирӣ
+cfr-protections-panel-header = Тамошобинӣ бе пайгирӣ
 cfr-protections-panel-body = Маълумоти худро бо худ нигоҳ доред. «{ -brand-short-name }» шуморо аз бисёр васоити пайгирие, ки фаъолияти шуморо дар онлайн пайгирӣ мекунанд, муҳофизат менамояд.
 cfr-protections-panel-link-text = Маълумоти бештар
 
@@ -101,7 +101,7 @@ cfr-doorhanger-milestone-close-button = Пӯшидан
 
 ## DOH Message
 
-cfr-doorhanger-doh-body = Махфияти шумо муҳим аст. Акнун браузери «{ -brand-short-name }» дархостҳои «DNS»-и шуморо ба хидмати шарик ба таври бехатар интиқол медиҳад, то ки шуморо ҳангоми тамошокунӣ муҳофизат кунад.
+cfr-doorhanger-doh-body = Махфияти шумо муҳим аст. Акнун браузери «{ -brand-short-name }» дархостҳои «DNS»-и шуморо ба хидмати шарик ба таври бехатар интиқол медиҳад, то ки шуморо ҳангоми тамошобинӣ муҳофизат кунад.
 cfr-doorhanger-doh-header = Ҷустуҷӯҳои DNS-и рамзгузоришуда ва бехатартар
 cfr-doorhanger-doh-primary-button-2 = Хуб
     .accesskey = Х
@@ -123,7 +123,7 @@ cfr-doorhanger-video-support-primary-button = Ҳозир навсозӣ куне
 
 # This header text can be explicitly wrapped.
 spotlight-public-wifi-vpn-header = Чунин менамояд, ки шумо Wi-Fi-и ҷамъиятиро истифода мебаред
-spotlight-public-wifi-vpn-body = Барои пинҳон кардани ҷойгиршавӣ ва фаъолияти тамошокунии худ, истифодаи шабакаи хусусии маҷозиро ба назар гиред. Он барои муҳофизат кардани шумо ҳангоми кор бо сомонаҳо дар ҷойҳои ҷамъиятӣ, масалан дар фурудгоҳҳо ва қаҳвахонаҳо, кумак мерасонад.
+spotlight-public-wifi-vpn-body = Барои пинҳон кардани ҷойгиршавӣ ва фаъолияти тамошобинии худ, истифодаи шабакаи хусусии маҷозиро ба назар гиред. Он барои муҳофизат кардани шумо ҳангоми кор бо сомонаҳо дар ҷойҳои ҷамъиятӣ, масалан дар фурудгоҳҳо ва қаҳвахонаҳо, кумак мерасонад.
 spotlight-public-wifi-vpn-primary-button = Бо { -mozilla-vpn-brand-name } хусусияти худро нигоҳ доред
     .accesskey = Б
 spotlight-public-wifi-vpn-link = Ҳоло не
@@ -190,7 +190,7 @@ firefoxview-spotlight-promo-secondarybutton = Нодида гузарондан
 colorways-cfr-primarybutton = Нақшу нигореро интихоб намоед
     .accesskey = Н
 # "shades" refers to the different color options available to users in colorways.
-colorways-cfr-body = Браузери худро бо ин сояҳои истисноии «{ -brand-short-name }» ранг кунед, аз садоҳое, ки фарҳанги тамошокуниро дигаргун карданд, илҳом гирифтанд.
+colorways-cfr-body = Браузери худро бо ин сояҳои истисноии «{ -brand-short-name }» ранг кунед, аз садоҳое, ки фарҳанги тамошобиниро дигаргун карданд, илҳом гирифтанд.
 colorways-cfr-header-28days = Нақшу нигорҳои садоҳои мустақил дар 16 январ хомӯш мешаванд
 colorways-cfr-header-14days = Нақшу нигорҳои садоҳои мустақил пас аз ду ҳафта хомӯш мешаванд
 colorways-cfr-header-7days = Нақшу нигорҳои садоҳои мустақил дар охири ҳафтаи ҷорӣ хомӯш мешаванд
@@ -245,6 +245,8 @@ device-migration-fxa-spotlight-older-device-primary-button = Эҷод карда
 device-migration-fxa-spotlight-getting-new-device-header-2 = Шумо мехоҳед, ки дар оянда аз дастгоҳи дигари нав истифода баред?
 device-migration-fxa-spotlight-getting-new-device-body-2 = Ҳангоми оғози кор бо дастгоҳи нав шумо метавонед бо иҷро кардани якчанд қадами одӣ ҳамаи хатбаракҳо, таърих ва ниҳонвожаҳои худро ба браузери нав бурда расонед.
 device-migration-fxa-spotlight-getting-new-device-primary-button = Тарзи таҳия кардани нусхаи эҳтиётии маълумоти ман
+device-migration-fxa-spotlight-sync-header = Ҳатто як сонияро аз даст надода, Интернетро истифода баред
+device-migration-fxa-spotlight-sync-body = Ҳамаи маълумоти муҳими худро бо рамзгузорӣ ҳамоҳанг созед - масалан, хатбаракҳо ва ниҳонвожаҳо. Дар ҳар ҷое, ки шумо аз «{ -brand-product-name }» истифода мебаред, шумо метавонед ҳар гуна маводро ба даст оред.
 device-migration-fxa-spotlight-sync-primary-button = Оғози кор
 
 ## Set as Default PDF Reader Infobar
@@ -285,6 +287,8 @@ tail-fox-spotlight-secondary-button = Ҳоло не
 
 ## Root Certificate Succession Infobar
 
+root-certificate-succession-infobar-january-message = <strong>Аз санаи 14 январи соли 2025 сар карда, версияҳои куҳнаи браузери «{ -brand-short-name }» метавонанд бо мушкилиҳо кор кунанд.</strong>
+root-certificate-succession-infobar-march-message = <strong>Барои идома додани истифодаи «{ -brand-short-name }» пас аз 14 марти соли 2025 браузери худро навсозӣ кунед.</strong>
 root-certificate-succession-infobar-link = Чаро ба ман навсозӣ лозим аст?
 root-certificate-succession-infobar-primary-button =
     .label = Ҳозир навсозӣ кунед
@@ -293,6 +297,13 @@ root-certificate-succession-infobar-secondary-button =
     .label = Дертар
     .accesskey = Д
 
+## Root Certificate Succession Windows Background Notification
+
+root-certificate-windows-background-notification-title = Шумо як навсозии муҳимро барои «{ -brand-short-name }» аз даст додед
+root-certificate-windows-background-notification-subtitle = Агар шумо навсозӣ накунед, баъзе қисмҳои браузер ба наздикӣ кор намекунанд. Ҳоли ҳозир барои гирифтани муҳофизат ва хусусиятҳои охирини мо вақти мувофиқ омад.
+root-certificate-windows-background-notification-learn-more-button = Маълумоти бештар
+root-certificate-windows-background-notification-update-button = Навсозӣ кардани «{ -brand-short-name }»
+
 ## FxA Menu Message variants
 
 fxa-menu-message-close-button =
@@ -300,9 +311,34 @@ fxa-menu-message-close-button =
     .aria-label = Пӯшидан
 fxa-menu-message-sign-up-button = Бақайдгирӣ
 fxa-menu-message-sync-devices-primary-text = Ҳамаи дастгоҳҳои худро ҳамоҳанг созед
+fxa-menu-message-sync-devices-secondary-text = Маълумоти худро дарҳол ба даст оред — барои мисол, хатбаракҳо ва ниҳонвожаҳо — дар ҳамаи ҷойҳое, ки шумо аз «{ -brand-short-name }» истифода мебаред.
 fxa-menu-message-sync-devices-collapsed-text = Ҳамаи дастгоҳҳои худро ҳамоҳанг созед
 fxa-menu-message-backup-data-primary-text = Сохтани нусхаи эҳтиётии маълумоти браузери шумо
+fxa-menu-message-backup-data-secondary-text = Хатбаракҳо, ниҳонвожаҳо ва маълумоти дигарро дар ҳамаи дастгоҳҳои худ ба таври худкор муҳофизат намоед.
 fxa-menu-message-backup-data-collapsed-text = Сохтани нусхаи эҳтиётии маълумоти браузер
+fxa-menu-message-backup-sync-primary-text = Маълумоти худро ба таври бехатар нигоҳ доред ва ҳамоҳанг созед
+fxa-menu-message-backup-sync-secondary-text = Ҳамоҳангсозӣ барои қисми зиёди маълумоти шумо нусхаи эҳтиётиро эҷод мекунад, то шумо тавонед дар ҳамаи ҷойҳое, ки шумо аз «{ -brand-short-name }» истифода мебаред, ба онҳо дастрасӣ пайдо намоед.
 fxa-menu-message-backup-sync-collapsed-text = Ҳамоҳангсозӣ ва сохтани нусхаи эҳтиётии маълумот
 fxa-menu-message-mobile-primary-text = Варақаҳоро ба талефони худ фиристонед
+fxa-menu-message-mobile-secondary-text = Ҳангоми ҳамоҳангсозии варақаҳои браузери худ бо дастгоҳи мобилӣ, фавран аз он ҷое, ки шумо мондаед, идома диҳед.
 fxa-menu-message-mobile-collapsed-text = Бо телефони худ ҳамоҳанг созед
+
+## Multi-CTA Fox Doodle Spotlight
+
+multi-cta-fox-doodle-title = Бозгаштатон муборак
+multi-cta-fox-doodle-set-default-checkbox = Танзим кардани «{ -brand-short-name }» ба сурати пешфарз
+multi-cta-fox-doodle-pin-startmenu-checkbox = Васл кардани «{ -brand-short-name }» ба менюи «Оғоз»
+multi-cta-fox-doodle-pin-checkbox =
+    { PLATFORM() ->
+        [macos] Нигоҳ доштани «{ -brand-short-name }» дар қароргоҳ
+       *[other] Васл кардани «{ -brand-short-name }» ба навори вазифа
+    }
+multi-cta-fox-doodle-start-browsing-primary-button-label = Оғоз кардани тамошо
+multi-cta-fox-doodle-main-browser-primary-button-label = Таъин кардани «{ -brand-short-name }» ҳамчун браузери асосии ман
+multi-cta-fox-doodle-quick-reminder-subtitle = Ин хотиррасонии фаврӣ дар бораи он аст, ки шумо ҳамеша метавонед браузери дӯстдоштаи худро, ки ба махфият нигаронида шудааст, танҳо бо зер кардани як тугма ба даст оред.
+multi-cta-fox-doodle-privacy-focused-subtitle =
+    { PLATFORM() ->
+        [macos] Браузери дӯстдоштаи худро, ки ба махфият нигаронида шудааст, танҳо бо зер кардани як тугма ба даст оред. Браузери «{ -brand-short-name }»-ро ҳамчун браузери пешфарзии худ барои кушодани пайвандҳо таъин кунед ва онро ба мустақари худ пайваст намоед.
+       *[other] Браузери дӯстдоштаи худро, ки ба махфият нигаронида шудааст, танҳо бо зер кардани як тугма ба даст оред. Браузери «{ -brand-short-name }»-ро ҳамчун браузери пешфарзии худ барои кушодани пайвандҳо таъин кунед ва онро ба навори вазифаҳои худ васл намоед.
+    }
+multi-cta-fox-doodle-msix-privacy-focused-subtitle = Браузери дӯстдоштаи худро, ки ба махфият нигаронида шудааст, танҳо бо зер кардани як тугма ба даст оред. Браузери «{ -brand-short-name }»-ро ҳамчун браузери пешфарзии худ барои кушодани пайвандҳо таъин кунед ва онро ба навори вазифаҳо ва менюи «Оғози кор» васл намоед.

@@ -43,6 +43,10 @@ genai-prompts-quiz =
 genai-prompts-explain =
     .label = Explain this
     .value = Please explain the key concepts in this selection, using simple words. Also, use examples.
+# Prompt purpose: writing tool that helps users with spelling and grammar mistakes and produce a response that identifies errors and rewrites the inputted text correctly
+genai-prompts-proofread =
+    .label = Proofread
+    .value = Please proofread the selection for spelling and grammar errors. Identify any mistakes and provide a corrected version of the text. Maintain the meaning and factual accuracy and output the list of proposed corrections first, followed by the final, corrected version of the text.
 # This prompt is added to the beginning of selection prompts sent to a chatbot.
 # $tabTitle (string) - title of the webpage
 # $selection (string) - selected text
@@ -60,6 +64,23 @@ genai-input-ask-generic =
 # $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = Ask { $provider }…
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning-generic =
+    .heading = AI chatbot won’t get your full selection
+    .message =
+        { $selectionLength ->
+           *[other] You’ve selected about { $selectionLength } characters. The number of characters we can send to the AI chatbot is about { $maxLength }.
+        }
+# $provider (string) - name of the provider
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning =
+    .heading = { $provider } won’t get your full selection
+    .message =
+        { $selectionLength ->
+           *[other] You’ve selected about { $selectionLength } characters. The number of characters we can send to { $provider } is about { $maxLength }.
+        }
 genai-shortcuts-hide =
     .label = Hide chatbot shortcut
 
@@ -109,7 +130,31 @@ genai-onboarding-gemini-tooltip =
 genai-onboarding-gemini-learn = Learn more about Gemini
 genai-onboarding-huggingchat-tooltip =
     .title = HuggingChat
+genai-onboarding-huggingchat-learn = Learn more about HuggingChat
+genai-onboarding-lechat-tooltip =
+    .title = Le Chat Mistral
+genai-onboarding-lechat-learn = Learn more about Le Chat
+genai-onboarding-select-header = Select text to see suggestions
+genai-onboarding-select-description = When you select text, we’ll suggest prompts you can send to the chatbot. You can also write in your own prompts.
+genai-onboarding-select-primary = Start chatting
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
 
+genai-onboarding-claude-generate = Generate text and code
+genai-onboarding-claude-analyze = Analyze documents and images
+genai-onboarding-claude-price = Free and paid options; account required
+genai-onboarding-chatgpt-generate = Generate text, images, and code
+genai-onboarding-chatgpt-analyze = Analyze documents and images
+genai-onboarding-chatgpt-price = Free and paid options; account required for some countries and tasks
+genai-onboarding-copilot-generate = Generate text, images, and code
+genai-onboarding-copilot-analyze = Analyze images
+genai-onboarding-copilot-price = Free and paid options; account required for some tasks
+genai-onboarding-gemini-generate = Generate text, images, and code
+genai-onboarding-gemini-analyze = Analyze images (free) and documents (paid)
+genai-onboarding-gemini-price = Free and paid options; account required
+genai-onboarding-huggingchat-generate = Generate text and code
+genai-onboarding-huggingchat-switch = Switch between a diverse set of open models
+genai-onboarding-huggingchat-price-2 = Free; account required after a certain number of requests
+genai-onboarding-lechat-generate = Generate text and code
+genai-onboarding-lechat-price = Free; account required

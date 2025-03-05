@@ -64,3 +64,33 @@ split-dismiss-button-manage-settings-option-label = Gérer les paramètres
 
 sidebar-button-callout-title = Afficher le titre des onglets dans le panneau latéral
 sidebar-button-callout-subtitle = Utilisez le bouton du panneau latéral pour développer le panneau latéral, afin de voir le titre des onglets.
+
+## Sidebar Callout Survey Strings
+
+sidebar-callout-survey-title = Aidez à améliorer { -brand-short-name }
+sidebar-callout-survey-satisfaction-question = Êtes-vous satisfait·e du panneau latéral de { -brand-short-name } ?
+sidebar-callout-survey-privacy-notice-link = Politique de confidentialité
+sidebar-callout-survey-very-satisfied = Très satisfait·e
+sidebar-callout-survey-satisfied = Satisfait·e
+sidebar-callout-survey-neutral = Indifférent·e
+sidebar-callout-survey-dissatisfied-2 = Insatisfait·e
+sidebar-callout-survey-very-dissatisfied-2 = Très insatisfait·e
+sidebar-callout-survey-dont-use-it = Je ne l’utilise pas
+sidebar-callout-survey-productive-question =
+    Jusqu’à quel point êtes vous d’accord ou non avec cette affirmation :</br>
+    « Le panneau latéral de { -brand-short-name } m’aide à être plus productif·tive » ?
+sidebar-callout-survey-strongly-agree = Tout à fait d’accord
+sidebar-callout-survey-agree = D’accord
+sidebar-callout-survey-disagree = Pas d’accord
+sidebar-callout-survey-strongly-disagree = Pas du tout d’accord
+sidebar-callout-survey-features-question = Voici les fonctionnalités potentielles du panneau latéral. Lesquelles améliorent le plus votre productivité dans { -brand-short-name } ?
+sidebar-callout-survey-split-view = Afficher deux sites web à la fois, côte à côte, dans une vue scindée
+sidebar-callout-survey-keep-website-open = Garder ouvert dans le panneau latéral un site web, comme une messagerie ou un agenda, pendant que vous poursuivez votre navigation
+sidebar-callout-survey-saved-websites-2 = Accéder rapidement à vos marque-pages
+sidebar-callout-survey-none-of-above = Aucune de ces propositions
+sidebar-callout-survey-submit = Envoyer
+sidebar-callout-survey-thank-you = Merci de votre retour !
+sidebar-genai-survey-satisfaction-question = Quel est votre degré de satisfaction d’avoir accès à un chatbot IA dans le panneau latéral ?
+sidebar-genai-survey-productive-question =
+    Jusqu’à quel point êtes vous d’accord ou non avec cette affirmation :<br/>
+    « Le chatbot IA dans le panneau latéral me permet d’être plus efficace » ?

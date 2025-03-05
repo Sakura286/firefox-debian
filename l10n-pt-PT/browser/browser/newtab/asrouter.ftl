@@ -298,6 +298,13 @@ root-certificate-succession-infobar-secondary-button =
     .label = Mais tarde
     .accesskey = t
 
+## Root Certificate Succession Windows Background Notification
+
+root-certificate-windows-background-notification-title = Perdeu uma atualização importante do { -brand-short-name }
+root-certificate-windows-background-notification-subtitle = Partes do navegador vão deixar de funcionar brevemente se não atualizar. Agora é uma ótima altura para obter as nossas proteções e funcionalidades mais recentes.
+root-certificate-windows-background-notification-learn-more-button = Saber mais
+root-certificate-windows-background-notification-update-button = Atualizar o { -brand-short-name }
+
 ## FxA Menu Message variants
 
 fxa-menu-message-close-button =
@@ -316,3 +323,23 @@ fxa-menu-message-backup-sync-collapsed-text = Sincronize e faça a cópia de seg
 fxa-menu-message-mobile-primary-text = Envie separadores para o seu telemóvel
 fxa-menu-message-mobile-secondary-text = Continue de onde parou instantaneamente quando sincroniza os seus separadores com um dispositivo móvel.
 fxa-menu-message-mobile-collapsed-text = Sincronize com o seu telefone
+
+## Multi-CTA Fox Doodle Spotlight
+
+multi-cta-fox-doodle-title = Olá novamente
+multi-cta-fox-doodle-set-default-checkbox = Definir o { -brand-short-name } como a predefinição
+multi-cta-fox-doodle-pin-startmenu-checkbox = Fixar o { -brand-short-name } ao menu Iniciar
+multi-cta-fox-doodle-pin-checkbox =
+    { PLATFORM() ->
+        [macos] Manter o { -brand-short-name } na Dock
+       *[other] Fixar o { -brand-short-name } à barra de tarefas
+    }
+multi-cta-fox-doodle-start-browsing-primary-button-label = Começar a navegar
+multi-cta-fox-doodle-main-browser-primary-button-label = Definir o { -brand-short-name } como o meu navegador principal
+multi-cta-fox-doodle-quick-reminder-subtitle = Eis uma nota rápida para lembrar que pode manter o seu navegador privado favorito apenas a um clique de distância.
+multi-cta-fox-doodle-privacy-focused-subtitle =
+    { PLATFORM() ->
+        [macos] Mantenha o seu navegador privado favorito, apenas a um clique de distância. Defina o { -brand-short-name } como o seu navegador predefinido para abrir ligações e mantenha-o na sua Dock.
+       *[other] Mantenha o seu navegador privado favorito, apenas a um clique de distância. Defina o { -brand-short-name } como o seu navegador predefinido para abrir ligações e fixe-o à sua barra de ferramentas.
+    }
+multi-cta-fox-doodle-msix-privacy-focused-subtitle = Mantenha o seu navegador privado favorito, apenas a um clique de distância. Defina o { -brand-short-name } como o seu navegador predefinido para abrir ligações e fixe-o à sua barra de ferramentas e menu Iniciar.

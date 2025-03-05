@@ -104,6 +104,27 @@ sidebar-menu-customize-label =
 sidebar-menu-review-checker-label =
     .label = Пікірлерді тексеру
 
+## Tooltips for sidebar menu items.
+
+# The tooltip to show over the history icon, when history is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-history-tooltip = Тарихты ашу ({ $shortcut })
+# The tooltip to show over the history icon, when history is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-history-tooltip = Тарихты жабу ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-bookmarks-tooltip = Бетбелгілерді ашу ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-bookmarks-tooltip = Бетбелгілерді жабу ({ $shortcut })
+sidebar-menu-open-ai-chatbot-tooltip = ЖИ чат-ботын ашу
+sidebar-menu-close-ai-chatbot-tooltip = ЖИ чат-ботын жабу
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -112,6 +133,8 @@ sidebar-menu-history-header =
     .heading = Тарих
 sidebar-menu-syncedtabs-header =
     .heading = Басқа құрылғылардан беттер
+sidebar-menu-bookmarks-header =
+    .heading = Бетбелгілер
 sidebar-panel-header-close-button =
     .tooltiptext = Жабу
 
@@ -129,6 +152,9 @@ sidebar-syncedtabs-title = Басқа құрылғылардан беттер
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = { $deviceName } құрылғыдағы бетті жабу
+show-sidebars =
+    .tooltiptext = Бүйір панельдерін көрсету
+    .label = Бүйір панельдер
 
 ## Tooltips for the sidebar toolbar widget.
 
@@ -143,4 +169,24 @@ sidebar-widget-show-sidebar =
     .label = Бүйір панельдер
 sidebar-widget-hide-sidebar =
     .tooltiptext = Бүйір панелін жасыру
+    .label = Бүйір панельдер
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-expand-sidebar2 =
+    .tooltiptext = Бүйір панелін жазық қылу ({ $shortcut })
+    .label = Бүйір панельдер
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-collapse-sidebar2 =
+    .tooltiptext = Бүйір панелін бүктеу ({ $shortcut })
+    .label = Бүйір панельдер
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-show-sidebar2 =
+    .tooltiptext = Бүйір панелін көрсету ({ $shortcut })
+    .label = Бүйір панельдер
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-hide-sidebar2 =
+    .tooltiptext = Бүйір панелін жасыру ({ $shortcut })
     .label = Бүйір панельдер

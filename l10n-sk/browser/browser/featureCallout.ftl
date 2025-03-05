@@ -64,3 +64,33 @@ split-dismiss-button-manage-settings-option-label = Spravovať nastavenia
 
 sidebar-button-callout-title = Zobrazovať názvy kariet na bočnom paneli
 sidebar-button-callout-subtitle = Pomocou tlačidla bočného panela rozbaľte bočný panel, aby ste videli názvy kariet.
+
+## Sidebar Callout Survey Strings
+
+sidebar-callout-survey-title = Pomôžte vylepšiť { -brand-short-name }
+sidebar-callout-survey-satisfaction-question = Ako ste spokojný so skúsenosťami s bočným panelom vo { -brand-short-name(case: "loc") }?
+sidebar-callout-survey-privacy-notice-link = Zásady ochrany súkromia
+sidebar-callout-survey-very-satisfied = veľmi spokojný
+sidebar-callout-survey-satisfied = spokojný
+sidebar-callout-survey-neutral = neutrálny
+sidebar-callout-survey-dissatisfied-2 = nespokojný
+sidebar-callout-survey-very-dissatisfied-2 = veľmi nespokojný
+sidebar-callout-survey-dont-use-it = nepoužívam ho
+sidebar-callout-survey-productive-question =
+    Do akej miery súhlasíte alebo nesúhlasíte s týmto tvrdením:<br/>
+    „Bočný panel { -brand-short-name(case: "gen") } mi pomáha byť produktívnejší“?
+sidebar-callout-survey-strongly-agree = rozhodne súhlasím
+sidebar-callout-survey-agree = súhlasím
+sidebar-callout-survey-disagree = nesúhlasím
+sidebar-callout-survey-strongly-disagree = rozhodne nesúhlasím
+sidebar-callout-survey-features-question = Nasledujú potenciálne funkcie bočného panela. Čo by najviac zlepšilo vašu produktivitu vo { -brand-short-name(case: "loc") }?
+sidebar-callout-survey-split-view = Zobraziť si ľubovoľné dve webové stránky naraz v rozdelenom zobrazení vedľa seba
+sidebar-callout-survey-keep-website-open = Ponechať webovú stránku, napríklad e‑mail alebo kalendár, otvorenú na bočnom paneli počas prehliadania
+sidebar-callout-survey-saved-websites-2 = Rýchly prístup k vašim záložkám
+sidebar-callout-survey-none-of-above = Nič z vyššie uvedeného
+sidebar-callout-survey-submit = Odoslať
+sidebar-callout-survey-thank-you = Ďakujeme za vašu spätnú väzbu.
+sidebar-genai-survey-satisfaction-question = Ako ste spokojní s prístupom k AI chatbotu na bočnom paneli?
+sidebar-genai-survey-productive-question =
+    Do akej miery súhlasíte alebo nesúhlasíte s týmto tvrdením:<br/>
+    „AI chatbot na bočnom paneli mi pomáha byť produktívnejší“?

@@ -3,6 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = Web sitelerine izlenmek istemediğimi bildiren “Do Not Track” sinyalini gönder
+do-not-track-removal = Artık “Do Not Track” sinyalini desteklemiyoruz
 do-not-track-description2 =
     .label = Web sitelerine “Do Not Track” isteği gönder
     .accesskey = d
@@ -154,6 +155,17 @@ ctrl-tab-recently-used-order =
 open-new-link-as-tabs =
     .label = Bağlantıları yeni pencere yerine yeni sekmede aç
     .accesskey = B
+ask-on-close-multiple-tabs =
+    .label = Birden fazla sekmeyi kapatırken bana sor
+    .accesskey = i
+# This string is used for the confirm before quitting preference.
+# Variables:
+#   $quitKey (string) - the quit keyboard shortcut, and formatted
+#                       in the same manner as it would appear,
+#                       for example, in the File menu.
+ask-on-quit-with-key =
+    .label = { $quitKey } ile çıkış yaparken bana sor
+    .accesskey = ı
 confirm-on-close-multiple-tabs =
     .label = Birden fazla sekmeyi kapatırken onay iste
     .accesskey = o
@@ -569,8 +581,7 @@ home-prefs-shortcuts-description = Kaydettiğiniz veya ziyaret ettiğiniz sitele
 home-prefs-shortcuts-by-option-sponsored =
     .label = Sponsorlu kısayollar
 
-## Variables:
-##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
+## Home Section - Firefox Home Content Customization
 
 home-prefs-recommended-by-header =
     .label = { $provider } öneriyor
@@ -788,6 +799,9 @@ sync-currently-syncing-creditcards = Kredi kartları
 sync-currently-syncing-payment-methods = Ödeme yöntemleri
 sync-currently-syncing-addons = Eklentiler
 sync-currently-syncing-settings = Ayarlar
+sync-manage-options =
+    .label = Eşitlemeyi yönet…
+    .accesskey = E
 sync-change-options =
     .label = Değiştir…
     .accesskey = D
@@ -840,6 +854,13 @@ sync-engine-settings =
     .label = Ayarlar
     .tooltiptext = Değiştirdiğiniz genel ayarlar, gizlilik ayarları ve güvenlik ayarları
     .accesskey = A
+sync-choose-what-to-sync-dialog4 =
+    .title = Bağlı tüm cihazlarınızda nelerin eşitleneceğini yönetin
+    .style = min-width: 36em;
+    .buttonlabelaccept = Kaydet
+    .buttonaccesskeyaccept = K
+    .buttonlabelextra2 = Bağlantıyı kes…
+    .buttonaccesskeyextra2 = B
 
 ## The device name controls.
 
@@ -1290,13 +1311,31 @@ collection-description = Yalnızca { -brand-short-name } tarayıcınızı geliş
 collection-privacy-notice = Gizlilik bildirimi
 collection-health-report-telemetry-disabled = Artık { -vendor-short-name }’nın teknik veri ve etkileşim verisi toplamasına izin vermiyorsunuz. Eski verilerinizin hepsi 30 gün içinde silinecektir.
 collection-health-report-telemetry-disabled-link = Daha fazla bilgi al
+collection-usage-ping =
+    .label = Günlük kullanım ping’ini { -vendor-short-name }’ya gönder
+    .accesskey = u
+collection-usage-ping-description = Bu sayede { -vendor-short-name } aktif kullanıcı sayısını tahmin edebilir.
+collection-health-report2 =
+    .label = Teknik verileri ve etkileşim verilerini { -vendor-short-name }’ya gönder
+    .accesskey = r
 collection-health-report =
     .label = { -brand-short-name }, teknik ve etkileşim verilerimi { -vendor-short-name }’ya gönderebilir
     .accesskey = r
 collection-health-report-link = Daha fazla bilgi al
+collection-health-report-description = Bu, { -brand-product-name } tarayıcısının özelliklerini, performansını ve kararlılığını geliştirmemize yardımcı olur.
+collection-studies2 =
+    .label = Araştırmaları yükle ve çalıştır
+collection-studies-description = Yeni özellikleri ve fikirleri herkesin kullanımına açılmadan önce deneyin.
 collection-studies =
     .label = { -brand-short-name }, araştırmalar yükleyip çalıştırabilir
 collection-studies-link = { -brand-short-name } araştırmalarını göster
+addon-recommendations2 =
+    .label = Kişiselleştirilmiş uzantı önerilerine izin ver
+addon-recommendations-description = Gezinti deneyiminizi geliştirmek için uzantı önerileri alın.
+collection-backlogged-crash-reports2 =
+    .label = Çökme raporlarını otomatik olarak gönder
+    .accesskey = m
+collection-backlogged-crash-reports-description = Bu sayede { -vendor-short-name }, tarayıcıyla ilgili sorunları tanılayıp düzeltebilir. Raporlar kişisel veya hassas veriler içerebilir.
 addon-recommendations =
     .label = { -brand-short-name }, bana özel uzantı tavsiyelerinde bulunabilir
 addon-recommendations-link = Daha fazla bilgi al

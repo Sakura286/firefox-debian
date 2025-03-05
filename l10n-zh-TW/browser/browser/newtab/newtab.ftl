@@ -8,6 +8,11 @@
 newtab-page-title = 新分頁
 newtab-settings-button =
     .title = 自訂您的新分頁頁面
+newtab-personalize-settings-icon-label =
+    .title = 個人化新分頁
+    .aria-label = 設定
+newtab-settings-dialog-label =
+    .aria-label = 設定
 newtab-personalize-icon-label =
     .title = 個人化新分頁
     .aria-label = 個人化新分頁
@@ -112,6 +117,12 @@ newtab-menu-delete-pocket = 從 { -pocket-brand-name } 刪除
 newtab-menu-archive-pocket = 在 { -pocket-brand-name } 裡封存
 newtab-menu-show-privacy-info = 我們的贊助商與您的隱私權
 newtab-menu-about-fakespot = 關於 { -fakespot-brand-name }
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = 封鎖
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = 取消追蹤主題
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -245,6 +256,9 @@ newtab-pocket-thumbs-up-tooltip =
 # Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
 newtab-pocket-thumbs-down-tooltip =
     .title = 我沒興趣
+# Used to show the user a message upon clicking the thumbs up or down buttons
+newtab-toast-thumbs-up-or-down2 =
+    .message = 感謝您。您的意見可幫助我們改善顯示的內容。
 newtab-toast-thumbs-up-or-down = 感謝您。您的意見可幫助我們改善顯示的內容。
 newtab-toast-dismiss-button =
     .title = 知道了！
@@ -376,6 +390,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ 贊助資訊
 newtab-weather-menu-change-location = 更改位置
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = 搜尋位置
+    .aria-label = 搜尋位置
 newtab-weather-change-location-search-input = 搜尋位置
 newtab-weather-menu-weather-display = 顯示天氣
 # Display options are:
@@ -434,3 +451,36 @@ newtab-topic-selection-button-maybe-later = 之後再說
 newtab-topic-selection-privacy-link = 了解我們如何保護與管理資料
 newtab-topic-selection-button-update-interests = 更新您有興趣的項目
 newtab-topic-selection-button-pick-interests = 挑選您有興趣的項目
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = 追蹤
+newtab-section-following-button = 追蹤中
+newtab-section-unfollow-button = 取消追蹤
+
+## Button to block/unblock listed topics
+## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
+## e.g. Blocked the politics section of stories.
+
+newtab-section-block-button = 封鎖
+newtab-section-blocked-button = 已封鎖
+newtab-section-unblock-button = 解除封鎖
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = 您確定要封鎖這個段落嗎？
+newtab-section-confirm-block-section-p2 = 將從資訊來源隱藏封鎖的段落。
+newtab-section-block-section-button = 封鎖此段落
+newtab-section-cancel-button = 現在不要
+
+## Panel in the Customize menu section to manage followed and blocked topics
+
+newtab-section-mangage-topics-title = 主題
+newtab-section-mangage-topics-button =
+    .label = 已關注並封鎖的主題
+newtab-section-mangage-topics-followed-topics-subtitle = 關注的主題
+newtab-section-mangage-topics-followed-topics-empty-state = 您並未關注任何主題。
+newtab-section-mangage-topics-blocked-topics-subtitle = 封鎖的主題
+newtab-section-mangage-topics-blocked-topics-empty-state = 您並未封鎖任何主題。

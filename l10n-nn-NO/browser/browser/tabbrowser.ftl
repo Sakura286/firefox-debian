@@ -72,6 +72,16 @@ tabbrowser-unblock-tab-audio-tooltip =
            *[other] Spel av { $tabCount } faner
         }
 
+## Tooltips for tab audio control
+
+tabbrowser-unmute-tab-audio-aria-label =
+    .aria-label = Lyd på i fane
+tabbrowser-mute-tab-audio-aria-label =
+    .aria-label = Lyd av i fane
+# Used to unblock a tab with audio from autoplaying
+tabbrowser-unblock-tab-audio-aria-label =
+    .aria-label = Spel fane
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -103,6 +113,16 @@ tabbrowser-confirm-close-tabs-with-key-button = Avslutt { -brand-short-name }
 # Variables:
 #   $quitKey (String): the text of the keyboard shortcut for quitting.
 tabbrowser-confirm-close-tabs-with-key-checkbox = Stadfest før du avsluttar med { $quitKey }
+
+## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
+## and browser.warnOnQuitShortcut is true.
+
+tabbrowser-confirm-close-windows-warn-shortcut-button =
+    { PLATFORM() ->
+        [windows] Avslutt { -brand-short-name }
+       *[other] Avslutt { -brand-short-name }
+    }
+tabbrowser-confirm-close-tab-only-button = Lat att denne fana
 
 ## Confirmation dialog when opening multiple tabs simultaneously
 
@@ -177,8 +197,38 @@ tabbrowser-manager-close-tab =
 
 ## Tab Groups
 
+tab-group-editor-title-create = Opprett fanegruppe
 tab-group-editor-title-edit = Handsam fanegruppe
 tab-group-editor-name-label = Namn
+tab-group-editor-name-field =
+    .placeholder = Døme: Shopping
 tab-group-editor-cancel =
     .label = Avbryt
     .accesskey = A
+tab-group-editor-color-selector-blue = Blå
+tab-group-editor-color-selector-purple = Lilla
+tab-group-editor-color-selector-pink = Rosa
+tab-group-editor-color-selector-green = Grøn
+tab-group-editor-color-selector-gray = Grå
+tab-group-editor-color-selector-red = Raud
+tab-group-menu-header = Fanegrupper
+tab-context-unnamed-group =
+    .label = Namnlaus gruppe
+tab-group-name-default = Namnlaus gruppe
+
+## Variables:
+##  $tabCount (Number): the number of tabs that are affected by the action.
+
+tab-group-editor-action-delete =
+    .label = Slett gruppe
+tab-group-editor-done =
+    .label = Ferdig
+    .accessKey = F
+
+## Open/saved tab group context menu
+
+# For a tab group that is open in any window, close the tab group and
+# do not save it. For a tab group that is closed but saved by the user, clicking
+# this will forget the saved tab group.
+tab-group-context-delete =
+    .label = Slett gruppe

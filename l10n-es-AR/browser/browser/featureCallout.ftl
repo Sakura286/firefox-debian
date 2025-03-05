@@ -64,3 +64,33 @@ split-dismiss-button-manage-settings-option-label = Administrar preferencias
 
 sidebar-button-callout-title = Mostrar los títulos de las pestañas en la barra lateral
 sidebar-button-callout-subtitle = Use el botón de la barra lateral para expandir la barra y poder ver los títulos de las pestañas.
+
+## Sidebar Callout Survey Strings
+
+sidebar-callout-survey-title = Ayude a mejorar { -brand-short-name }
+sidebar-callout-survey-satisfaction-question = ¿Qué tan satisfecho está con la experiencia de la barra lateral en { -brand-short-name }?
+sidebar-callout-survey-privacy-notice-link = Nota de privacidad
+sidebar-callout-survey-very-satisfied = Muy satisfecho
+sidebar-callout-survey-satisfied = Satisfecho
+sidebar-callout-survey-neutral = Neutral
+sidebar-callout-survey-dissatisfied-2 = Insatisfecho
+sidebar-callout-survey-very-dissatisfied-2 = Muy insatisfecho
+sidebar-callout-survey-dont-use-it = No lo uso
+sidebar-callout-survey-productive-question =
+    ¿Hasta qué punto está de acuerdo o en desacuerdo con esta afirmación?:<br/>
+    “La barra lateral de { -brand-short-name } me ayuda a ser más productivo”
+sidebar-callout-survey-strongly-agree = Totalmente de acuerdo
+sidebar-callout-survey-agree = De acuerdo
+sidebar-callout-survey-disagree = En desacuerdo
+sidebar-callout-survey-strongly-disagree = Totalmente en desacuerdo
+sidebar-callout-survey-features-question = Las siguientes son características potenciales de la barra lateral. ¿Qué mejoraría más su productividad en { -brand-short-name }?
+sidebar-callout-survey-split-view = Ver dos sitios web a la vez, en una vista dividida lado a lado
+sidebar-callout-survey-keep-website-open = Mantener un sitio web, como un correo electrónico o un calendario, abierto en la barra lateral mientras se navega
+sidebar-callout-survey-saved-websites-2 = Acceso rápido a los marcadores
+sidebar-callout-survey-none-of-above = Ninguno de los mencionados
+sidebar-callout-survey-submit = Enviar
+sidebar-callout-survey-thank-you = ¡Gracias por tu opinión!
+sidebar-genai-survey-satisfaction-question = ¿Qué tan satisfecho está con tener acceso a un chatbot de IA en la barra lateral?
+sidebar-genai-survey-productive-question =
+    ¿Hasta qué punto está de acuerdo o en desacuerdo con esta afirmación?:<br/>
+    “El chatbot de IA me ayuda a ser más productivo”

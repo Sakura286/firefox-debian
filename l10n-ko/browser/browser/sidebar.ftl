@@ -104,6 +104,27 @@ sidebar-menu-customize-label =
 sidebar-menu-review-checker-label =
     .label = 리뷰 검사기
 
+## Tooltips for sidebar menu items.
+
+# The tooltip to show over the history icon, when history is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-history-tooltip = 기록 열기 ({ $shortcut })
+# The tooltip to show over the history icon, when history is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-history-tooltip = 기록 닫기 ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-bookmarks-tooltip = 북마크 열기 ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-bookmarks-tooltip = 북마크 닫기 ({ $shortcut })
+sidebar-menu-open-ai-chatbot-tooltip = AI 챗봇 열기
+sidebar-menu-close-ai-chatbot-tooltip = AI 챗봇 닫기
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -112,6 +133,8 @@ sidebar-menu-history-header =
     .heading = 기록
 sidebar-menu-syncedtabs-header =
     .heading = 다른 기기의 탭
+sidebar-menu-bookmarks-header =
+    .heading = 북마크
 sidebar-panel-header-close-button =
     .tooltiptext = 닫기
 
@@ -129,6 +152,9 @@ sidebar-syncedtabs-title = 다른 기기의 탭
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = { $deviceName }의 탭 닫기
+show-sidebars =
+    .tooltiptext = 사이드바 표시
+    .label = 사이드바
 
 ## Tooltips for the sidebar toolbar widget.
 
@@ -143,4 +169,24 @@ sidebar-widget-show-sidebar =
     .label = 사이드바
 sidebar-widget-hide-sidebar =
     .tooltiptext = 사이드바 숨기기
+    .label = 사이드바
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-expand-sidebar2 =
+    .tooltiptext = 사이드바 펼치기 ({ $shortcut })
+    .label = 사이드바
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-collapse-sidebar2 =
+    .tooltiptext = 사이드바 접기 ({ $shortcut })
+    .label = 사이드바
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-show-sidebar2 =
+    .tooltiptext = 사이드바 표시 ({ $shortcut })
+    .label = 사이드바
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-hide-sidebar2 =
+    .tooltiptext = 사이드바 숨기기 ({ $shortcut })
     .label = 사이드바

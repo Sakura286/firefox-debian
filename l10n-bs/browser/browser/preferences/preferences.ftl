@@ -3,6 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = Web stranicama šalji “Ne prati” signal da ne želite biti praćeni
+do-not-track-removal = Više ne podržavamo signal “Ne prati”.
 do-not-track-description2 =
     .label = Pošaljite web lokacijama zahtjev “Ne prati”.
     .accesskey = d
@@ -154,6 +155,17 @@ ctrl-tab-recently-used-order =
 open-new-link-as-tabs =
     .label = Otvori linkove u tabovima umjesto u novim prozorima
     .accesskey = p
+ask-on-close-multiple-tabs =
+    .label = Pitaj prije zatvaranja više tabova
+    .accesskey = m
+# This string is used for the confirm before quitting preference.
+# Variables:
+#   $quitKey (string) - the quit keyboard shortcut, and formatted
+#                       in the same manner as it would appear,
+#                       for example, in the File menu.
+ask-on-quit-with-key =
+    .label = Pitaj prije odustajanja sa { $quitKey }
+    .accesskey = b
 confirm-on-close-multiple-tabs =
     .label = Zatraži potvrdu pri zatvaranju više tabova
     .accesskey = d
@@ -572,8 +584,7 @@ home-prefs-shortcuts-description = Web stranice koje sačuvate ili posjetite
 home-prefs-shortcuts-by-option-sponsored =
     .label = Sponzorisane prečice
 
-## Variables:
-##  $provider (string) - Name of the corresponding content provider, e.g "Pocket".
+## Home Section - Firefox Home Content Customization
 
 home-prefs-recommended-by-header =
     .label = Preporučeno od { $provider }
@@ -792,6 +803,9 @@ sync-currently-syncing-creditcards = Kreditne kartice
 sync-currently-syncing-payment-methods = Načini plaćanja
 sync-currently-syncing-addons = Dodaci
 sync-currently-syncing-settings = Postavke
+sync-manage-options =
+    .label = Upravljaj sinhronizacijom…
+    .accesskey = M
 sync-change-options =
     .label = Promijeni…
     .accesskey = C
@@ -844,6 +858,13 @@ sync-engine-settings =
     .label = Postavke
     .tooltiptext = Opće postavke, postavke privatnosti i sigurnosti koje ste promijenili
     .accesskey = s
+sync-choose-what-to-sync-dialog4 =
+    .title = Upravljajte onim što se sinhronizira na svim vašim povezanim uređajima
+    .style = min-width: 36em;
+    .buttonlabelaccept = Sačuvaj
+    .buttonaccesskeyaccept = S
+    .buttonlabelextra2 = Odspoji…
+    .buttonaccesskeyextra2 = D
 
 ## The device name controls.
 
@@ -1083,6 +1104,13 @@ cookie-banner-handling-description = { -brand-short-name } automatski pokušava 
 
 ## Privacy Section - Cookie Banner Blocking
 
+cookie-banner-blocker-header = Blokiranje pojavljivanja dijaloga kolačića
+cookie-banner-blocker-description = Kada web lokacija pita da li može koristiti kolačiće u načinu privatnog pretraživanja, { -brand-short-name } automatski odbija umjesto vas. Samo na podržanim stranicama.
+cookie-banner-learn-more = Saznajte više
+forms-handle-cookie-banners =
+    .label = Smanji pojavljivanje dijaloga kolačića
+cookie-banner-blocker-checkbox-label =
+    .label = Automatski odbijte kolačiće natpisa
 
 ## Privacy Section - Address Bar
 
@@ -1094,23 +1122,88 @@ addressbar-locbar-history-option =
 addressbar-locbar-bookmarks-option =
     .label = Zabilješke
     .accesskey = k
+addressbar-locbar-clipboard-option =
+    .label = Privremena memorija
+    .accesskey = C
 addressbar-locbar-openpage-option =
     .label = Otvori tabove
     .accesskey = O
+# Shortcuts refers to the shortcut tiles on the new tab page, previously known as top sites. Translation should be consistent.
+addressbar-locbar-shortcuts-option =
+    .label = Prečice
+    .accesskey = S
+addressbar-locbar-topsites-option =
+    .label = Najpopularnije stranice
+    .accesskey = T
+addressbar-locbar-engines-option =
+    .label = Pretraživači
+    .accesskey = a
+addressbar-locbar-quickactions-option =
+    .label = Brze akcije
+    .accesskey = Q
 addressbar-suggestions-settings = Promijenite postavke prijedloga pretraživača
+addressbar-locbar-showrecentsearches-option =
+    .label = Prikaži nedavna pretraživanja
+    .accesskey = r
+addressbar-locbar-showtrendingsuggestions-option =
+    .label = Prikaži prijedloge za pretraživanje u trendu
+    .accesskey = t
+addressbar-quickactions-learn-more = Saznajte više
 
 ## Privacy Section - Content Blocking
 
+content-blocking-enhanced-tracking-protection = Napredna zaštita od praćenja
+content-blocking-section-top-level-description = Trakeri vas prate na mreži kako bi prikupili informacije o vašim navikama i interesovanjima pretraživanja. { -brand-short-name } blokira mnoge od ovih tragača i drugih zlonamjernih skripti.
+content-blocking-learn-more = Saznajte više
+content-blocking-fpi-incompatibility-warning = Koristite izolaciju prve strane (FPI), koja poništava neke od postavki kolačića { -brand-short-name }.
+# There is no need to translate "Resist Fingerprinting (RFP)". This is a
+# feature that can only be enabled via about:config, and it's not exposed to
+# standard users (e.g. via Settings).
+content-blocking-rfp-incompatibility-warning = Koristite otpor otiska prsta (RFP), koji zamjenjuje neke od postavki zaštite otiska prsta { -brand-short-name }. To može uzrokovati kvar nekih web stranica.
 
 ## These strings are used to define the different levels of
 ## Enhanced Tracking Protection.
 
+# "Standard" in this case is an adjective, meaning "default" or "normal".
+enhanced-tracking-protection-setting-standard =
+    .label = Standardno
+    .accesskey = d
+enhanced-tracking-protection-setting-strict =
+    .label = Striktno
+    .accesskey = r
+enhanced-tracking-protection-setting-custom =
+    .label = Prilagođeno
+    .accesskey = C
 
 ##
 
+content-blocking-etp-standard-desc = Izbalansiran za zaštitu i performanse. Stranice će se normalno učitavati.
+content-blocking-etp-strict-desc = Jača zaštita, ali može uzrokovati kvar nekih web stranica ili sadržaja.
+content-blocking-etp-custom-desc = Odaberite koje tragače i skripte želite blokirati.
+content-blocking-etp-blocking-desc = { -brand-short-name } blokira sljedeće:
+content-blocking-private-windows = Praćenje sadržaja u privatnom prozoru
+content-blocking-cross-site-cookies-in-all-windows2 = Međustranični kolačići u svim prozorima
+content-blocking-cross-site-tracking-cookies = Međustranični kolačići za praćenje
+content-blocking-all-cross-site-cookies-private-windows = Međustranični kolačići u privatnim prozorima
+content-blocking-cross-site-tracking-cookies-plus-isolate = Međustranični kolačići za praćenje i izolacija preostalih kolačića
+content-blocking-social-media-trackers = Programi za praćenje na društvenim mrežama
+content-blocking-all-cookies = Svi kolačići
+content-blocking-unvisited-cookies = Kolačići s neposjećenih stranica
+content-blocking-all-windows-tracking-content = Praćenje sadržaja u svim prozorima
+content-blocking-all-cross-site-cookies = Svi međustranični kolačići
+content-blocking-cryptominers = Kriptorudari
+content-blocking-fingerprinters = Sakupljači digitalnih otisaka
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices. And
+# the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-known-and-suspected-fingerprinters = Poznati i sumnjivi sakupljači digitalnih otisaka
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 
+# "Contains" here means "isolates", "limits".
+content-blocking-etp-standard-tcp-rollout-description = Totalna zaštita kolačića sadrži kolačiće za web stranicu na kojoj se nalazite, tako da ih programi za praćenje ne mogu koristiti da vas prate između web stranica.
+content-blocking-etp-standard-tcp-rollout-learn-more = Saznajte više
+content-blocking-etp-standard-tcp-title = Uključuje potpunu zaštitu od kolačića, našu najmoćniju funkciju privatnosti ikada
 content-blocking-warning-title = Oprez!
 content-blocking-and-isolating-etp-warning-description-2 = Ova postavka može uzrokovati da neke web stranice ne prikazuju sadržaj ili ne rade ispravno. Ako se čini da je web stranica pokvarena, možda ćete htjeti da isključite zaštitu od praćenja za tu web stranicu da učita sav sadržaj.
 content-blocking-warning-learn-how = Saznajte kako
@@ -1309,9 +1402,67 @@ httpsonly-radio-enabled-pbm2 =
     .label = Koristite samo HTTPS u privatnim prozorima
 httpsonly-radio-disabled =
     .label = Ne omogućavajte samo HTTPS način rada
+httpsonly-radio-disabled2 =
+    .label = Prvo isprobajte HTTPS, ali dozvolite veze koje nisu sigurne
 
 ## DoH Section
 
+preferences-doh-header = DNS preko HTTPS-a
+preferences-doh-description = Sistem imena domena (DNS) preko HTTPS-a šalje vaš zahtjev za ime domene putem šifrirane veze, stvarajući siguran DNS i otežavajući drugima da vide kojoj web stranici ćete pristupiti.
+preferences-doh-description2 = Sistem imena domena (DNS) preko HTTPS-a šalje vaš zahtjev za ime domene putem šifrirane veze, pružajući siguran DNS i otežavajući drugima da vide kojoj web stranici ćete pristupiti.
+# Variables:
+#   $status (string) - The status of the DoH connection
+preferences-doh-status = Status: { $status }
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = Pružaoc usluge: { $name }
+# This is displayed instead of $name in preferences-doh-resolver
+# when the DoH URL is not a valid URL
+preferences-doh-bad-url = Neispravan URL
+preferences-doh-steering-status = Korištenje lokalnog pružaoca usluga
+preferences-doh-status-active = Aktivno
+preferences-doh-status-disabled = Isključeno
+# Variables:
+#   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
+preferences-doh-status-not-active = Nije aktivno ({ $reason })
+preferences-doh-group-message = Omogućite siguran DNS koristeći:
+preferences-doh-group-message2 = Omogućite DNS preko HTTPS-a koristeći:
+preferences-doh-expand-section =
+    .tooltiptext = Više informacija
+preferences-doh-setting-default =
+    .label = Zadana zaštita
+    .accesskey = D
+preferences-doh-default-desc = { -brand-short-name } odlučuje kada će koristiti siguran DNS za zaštitu vaše privatnosti.
+preferences-doh-default-detailed-desc-1 = Koristite siguran DNS u regijama u kojima je dostupan
+preferences-doh-default-detailed-desc-2 = Koristi standarni DNS server ako postoji problem sa sigurnim pružaocem DNS-a
+preferences-doh-default-detailed-desc-3 = Koristite lokalnog pružaoca usluge, ako je moguće
+preferences-doh-default-detailed-desc-4 = Isključite kada su aktivni VPN, roditeljska kontrola ili pravila preduzeća
+preferences-doh-default-detailed-desc-5 = Isključite kada mreža kaže { -brand-short-name } da ne bi trebala koristiti siguran DNS
+preferences-doh-setting-enabled =
+    .label = Povećana zaštita
+    .accesskey = I
+preferences-doh-enabled-desc = Vi kontrolišete kada ćete koristiti sigurni DNS i birate svog pružaoca usluge.
+preferences-doh-enabled-detailed-desc-1 = Koristite pružaoca usluge kojeg odaberete
+preferences-doh-enabled-detailed-desc-2 = Koristi samo standarni DNS server ako postoji problem sa sigurnim DNS-om
+preferences-doh-setting-strict =
+    .label = Maksimalna zaštita
+    .accesskey = M
+preferences-doh-strict-desc = { -brand-short-name } će uvijek koristiti siguran DNS. Vidjet ćete upozorenje o sigurnosnim rizicima prije nego što koristimo vaš sistemski DNS.
+preferences-doh-strict-detailed-desc-1 = Koristite samo pružaoca usluge kojeg odaberete
+preferences-doh-strict-detailed-desc-2 = Uvijek upozori ako sigurni DNS nije dostupan
+preferences-doh-strict-detailed-desc-3 = Ako sigurni DNS nije dostupan, web stranice se neće učitavati niti pravilno funkcionirati
+preferences-doh-setting-off =
+    .label = Isključeno
+    .accesskey = O
+preferences-doh-off-desc = Koristite svoj standarni DNS server
+preferences-doh-checkbox-warn =
+    .label = Upozori ukoliko treća strana aktivno sprječava sigurni DNS
+    .accesskey = W
+preferences-doh-select-resolver = Odaberi pružaoca usluge:
+preferences-doh-exceptions-description = { -brand-short-name } neće koristiti siguran DNS na ovim stranicama
+preferences-doh-manage-exceptions =
+    .label = Upravljaj izuzecima…
+    .accesskey = x
 
 ## The following strings are used in the Download section of settings
 

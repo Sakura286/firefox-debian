@@ -83,3 +83,48 @@ split-dismiss-button-manage-settings-option-label = Spravovat nastavení
 ## Sidebar Strings
 
 sidebar-button-callout-title = Zobrazovat názvy panelů v postranní liště
+sidebar-button-callout-subtitle = Pomocí tlačítka postranního panelu rozbalte postranní panel, abyste viděli názvy panelů..
+
+## Sidebar Callout Survey Strings
+
+sidebar-callout-survey-title =
+    { -brand-short-name.case-status ->
+        [with-cases] Pomozte vylepšit { -brand-short-name(case: "acc") }
+       *[no-cases] Pomozte vylepšit aplikaci { -brand-short-name }
+    }
+sidebar-callout-survey-satisfaction-question =
+    { -brand-short-name.case-status ->
+        [with-cases] Jak jste spokojeni s postranním panelem ve { -brand-short-name(case: "loc") }?
+       *[no-cases] Jak jste spokojeni s postranním panelem v aplikaci { -brand-short-name }?
+    }
+sidebar-callout-survey-privacy-notice-link = Zásady ochrany osobních údajů
+sidebar-callout-survey-very-satisfied = Velmi spokojený
+sidebar-callout-survey-satisfied = Spokojený
+sidebar-callout-survey-neutral = Neutrální
+sidebar-callout-survey-dissatisfied-2 = Nespokojený
+sidebar-callout-survey-very-dissatisfied-2 = Velmi nespokojený
+sidebar-callout-survey-dont-use-it = Nepoužívám
+sidebar-callout-survey-productive-question =
+    { -brand-short-name.case-status ->
+        [with-cases] Do jaké míry souhlasíte nebo nesouhlasíte s tímto tvrzením:<br/>"Postranní panel { -brand-short-name(case: "gen") } mi pomáhá být produktivnější"?
+       *[no-cases] Do jaké míry souhlasíte nebo nesouhlasíte s tímto tvrzením:<br/>"Postranní panel aplikace { -brand-short-name } mi pomáhá být produktivnější"?
+    }
+sidebar-callout-survey-strongly-agree = Rozhodně souhlasím
+sidebar-callout-survey-agree = Souhlasím
+sidebar-callout-survey-disagree = Nesouhlasím
+sidebar-callout-survey-strongly-disagree = Rozhodně nesouhlasím
+sidebar-callout-survey-features-question =
+    { -brand-short-name.case-status ->
+        [with-cases] Potenciální funkce postranního panelu jsou následující. Která z nich by nejvíce zvýšila vaši produktivitu ve { -brand-short-name(case: "loc") }?
+       *[no-cases] Potenciální funkce postranního panelu jsou následující. Která z nich by nejvíce zvýšila vaši produktivitu v aplikaci { -brand-short-name }?
+    }
+sidebar-callout-survey-split-view = Zobrazení libovolných dvou webových stránek najednou v rozděleném zobrazení vedle sebe
+sidebar-callout-survey-keep-website-open = Ponechat webovou stránku, například e-mail nebo kalendář, otevřený v postranním panelu po dobu prohlížení.
+sidebar-callout-survey-saved-websites-2 = Rychlý přístup k vašim záložkám
+sidebar-callout-survey-none-of-above = Nic z výše uvedeného
+sidebar-callout-survey-submit = Odeslat
+sidebar-callout-survey-thank-you = Děkujeme za zpětnou vazbu!
+sidebar-genai-survey-satisfaction-question = Jak jste spokojeni s přístupem k chatbotu s umělou inteligencí v postranním panelu?
+sidebar-genai-survey-productive-question =
+    Do jaké míry souhlasíte nebo nesouhlasíte s tímto tvrzením:<br/>
+    "Chatbot s umělou inteligencí v postranním panelu mi pomáhá být produktivnější"?

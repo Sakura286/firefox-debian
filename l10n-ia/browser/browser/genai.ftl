@@ -43,6 +43,10 @@ genai-prompts-quiz =
 genai-prompts-explain =
     .label = Explica isto
     .value = Explica le conceptos clave in iste selection, usa parolas simple. Alsi, usa exemplos.
+# Prompt purpose: writing tool that helps users with spelling and grammar mistakes and produce a response that identifies errors and rewrites the inputted text correctly
+genai-prompts-proofread =
+    .label = Releger
+    .value = Relege le selection pro errores de orthographia e de grammatica. Identifica ulle errores e forni un version correcte del texto. Mantene le significato e precision objective, e primo emitte le lista de correctiones proponite, sequite per le correcte version del texto final.
 # This prompt is added to the beginning of selection prompts sent to a chatbot.
 # $tabTitle (string) - title of the webpage
 # $selection (string) - selected text
@@ -60,6 +64,25 @@ genai-input-ask-generic =
 # $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = Demandar a  { $provider }…
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning-generic =
+    .heading = Le robot confabulator IA non obtenera tu plen selection
+    .message =
+        { $selectionLength ->
+            [one] Tu ha seligite re { $selectionLength } characteres.
+           *[other] Le numero de characteres que nos pote inviar al robot confabulator IA es circa { $maxLength }
+        }
+# $provider (string) - name of the provider
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning =
+    .heading = { $provider } non recipera tu selection complete
+    .message =
+        { $selectionLength ->
+            [one] Tu ha seligite circa { $selectionLength } character. Le numero de characteres que nos pote inviar a { $provider } es circa { $maxLength }.
+           *[other] Tu ha seligite circa { $selectionLength } characteres. Le numero de characteres que nos pote inviar a { $provider } es circa { $maxLength }.
+        }
 genai-shortcuts-hide =
     .label = Celar via breve pro chatbot
 
@@ -135,6 +158,5 @@ genai-onboarding-gemini-price = Optiones gratuite e pagate; conto obligatori
 genai-onboarding-huggingchat-generate = Generar texto e codice
 genai-onboarding-huggingchat-switch = Passar a un diverse insimul de modellos aperte
 genai-onboarding-huggingchat-price-2 = Gratuite; conto obligatori post un certe numero de requestas
-genai-onboarding-huggingchat-price = Gratuite; conto necessari pro alcun activitates
 genai-onboarding-lechat-generate = Generar texto e codice
 genai-onboarding-lechat-price = Gratuite; conto obligatori

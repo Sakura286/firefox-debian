@@ -27,7 +27,7 @@ callout-firefox-view-colorways-reminder-subtitle = Браузери худро �
 # “Boost your browsing” refers to the added benefit the user receives from having
 # access to the same browsing experience when moving from one browser to another.
 # Alternative: ”Improve your browsing experience with tab pickup”
-continuous-onboarding-firefox-view-tab-pickup-title = Тамошокунии худро бо интихоби варақаҳо ба мартабаи баланд бардоред
+continuous-onboarding-firefox-view-tab-pickup-title = Тамошобинии худро бо интихоби варақаҳо ба мартабаи баланд бардоред
 continuous-onboarding-firefox-view-tab-pickup-subtitle = Ба варақаҳои кушодаи худ аз дастгоҳи дилхоҳ дастрасӣ пайдо кунед. Илова бар ин, хатбаракҳо, ниҳонвожаҳо ва чизҳои дигари худро ҳамоҳанг кунед.
 continuous-onboarding-firefox-view-tab-pickup-primary-button-label = Оғози кор
 
@@ -59,3 +59,38 @@ split-dismiss-button-dont-show-option-label = Ин тавсия дигар ни�
 split-dismiss-button-show-fewer-option-label = Камтар нишон додани тавсияҳо
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Идоракунии танзимот
+
+## Sidebar Strings
+
+sidebar-button-callout-title = Нишон додани сарлавҳаҳои варақаҳо дар навори ҷонибӣ
+sidebar-button-callout-subtitle = Барои баркушодани навори ҷонибӣ ва дидани сарлавҳаҳои варақаҳо, лутфан, аз тугмаи навори ҷонибӣ истифода баред.
+
+## Sidebar Callout Survey Strings
+
+sidebar-callout-survey-title = Барои такмил додани «{ -brand-short-name }» кумак расонед
+sidebar-callout-survey-satisfaction-question = Шумо аз таҷрибаи истифодаи навори ҷонибӣ дар «{ -brand-short-name }» то чӣ андоза қаноатмандед?
+sidebar-callout-survey-privacy-notice-link = Огоҳномаи махфият
+sidebar-callout-survey-very-satisfied = Хеле қаноатманд
+sidebar-callout-survey-satisfied = Қаноатманд
+sidebar-callout-survey-neutral = Бетараф
+sidebar-callout-survey-dissatisfied-2 = Дарғазаб
+sidebar-callout-survey-very-dissatisfied-2 = Хеле дарғазаб
+sidebar-callout-survey-dont-use-it = Ман онро истифода намебарам
+sidebar-callout-survey-productive-question =
+    Шумо то чӣ андоза бо изҳори зерин розӣ ҳастед ё нестед:<br/>
+    «Навори ҷонибии браузери «{ -brand-short-name }» ба ман барои самараноктар будан кумак мерасонад»?
+sidebar-callout-survey-strongly-agree = Далерона розӣ ҳастам
+sidebar-callout-survey-agree = Розӣ ҳастам
+sidebar-callout-survey-disagree = Розӣ нестам
+sidebar-callout-survey-strongly-disagree = Далерона розӣ нестам
+sidebar-callout-survey-features-question = Дар зер хусусиятҳои навори ҷонибӣ имконпазир мебошанд. Кадоме аз онҳо самаранокии шуморо дар «{ -brand-short-name }» бештар баланд мебардорад?
+sidebar-callout-survey-split-view = Ду сомонаи дилхоҳро ба воситаи намуди ҷудои паҳлӯ ба паҳлӯ дар як вақт тамошо кунед
+sidebar-callout-survey-keep-website-open = Нигоҳ доштани сомона, монанди почтаи электронӣ ё тақвим, дар навори ҷонибӣ ҳангоми намоиши сомонаҳои дигар
+sidebar-callout-survey-saved-websites-2 = Дастрасии зуд ба хатбаракҳои шумо
+sidebar-callout-survey-none-of-above = Ҳеҷ чиз аз зикршуда
+sidebar-callout-survey-submit = Пешниҳод кардан
+sidebar-callout-survey-thank-you = Ташаккур барои изҳори назари шумо!
+sidebar-genai-survey-satisfaction-question = Шумо аз таҷрибаи пайдо кардани дастрасӣ ба чат-боти зеҳни сунъӣ «AI» дар навори ҷонибӣ то чӣ андоза қаноатмандед?
+sidebar-genai-survey-productive-question =
+    Шумо то чӣ андоза бо изҳори зерин розӣ ҳастед ё нестед:<br/>
+    «Чат-боти зеҳни сунъӣ «AI» дар навори ҷонибӣ ба ман барои самараноктар будан кумак мерасонад»?

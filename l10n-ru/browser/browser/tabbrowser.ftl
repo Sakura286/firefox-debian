@@ -79,6 +79,16 @@ tabbrowser-unblock-tab-audio-tooltip =
            *[many] Воспроизвести звук { $tabCount } вкладок
         }
 
+## Tooltips for tab audio control
+
+tabbrowser-unmute-tab-audio-aria-label =
+    .aria-label = Восстановить звук во вкладке
+tabbrowser-mute-tab-audio-aria-label =
+    .aria-label = Убрать звук во вкладке
+# Used to unblock a tab with audio from autoplaying
+tabbrowser-unblock-tab-audio-aria-label =
+    .aria-label = Воспроизвести звук во вкладке
+
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -92,6 +102,7 @@ tabbrowser-confirm-close-tabs-title =
        *[many] Закрыть { $tabCount } вкладок?
     }
 tabbrowser-confirm-close-tabs-button = Закрыть вкладки
+tabbrowser-ask-close-tabs-checkbox = Спрашивать перед закрытием нескольких вкладок
 tabbrowser-confirm-close-tabs-checkbox = Подтверждать закрытие нескольких вкладок
 
 ## Confirmation dialog when quitting using the menu and multiple windows are open.
@@ -119,7 +130,21 @@ tabbrowser-confirm-close-tabs-with-key-title = Закрыть окно и вый
 tabbrowser-confirm-close-tabs-with-key-button = Выйти из { -brand-short-name }
 # Variables:
 #   $quitKey (String): the text of the keyboard shortcut for quitting.
+tabbrowser-ask-close-tabs-with-key-checkbox = Спрашивать перед выходом с помощью { $quitKey }
+# Variables:
+#   $quitKey (String): the text of the keyboard shortcut for quitting.
 tabbrowser-confirm-close-tabs-with-key-checkbox = Подтверждать выход с помощью { $quitKey }
+
+## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
+## and browser.warnOnQuitShortcut is true.
+
+tabbrowser-confirm-close-warn-shortcut-title = Выйти из { -brand-short-name } или закрыть текущую вкладку?
+tabbrowser-confirm-close-windows-warn-shortcut-button =
+    { PLATFORM() ->
+        [windows] Выйти из { -brand-short-name }
+       *[other] Выйти из { -brand-short-name }
+    }
+tabbrowser-confirm-close-tab-only-button = Закрыть текущую вкладку
 
 ## Confirmation dialog when opening multiple tabs simultaneously
 
@@ -207,6 +232,91 @@ tab-group-editor-name-field =
 tab-group-editor-cancel =
     .label = Отмена
     .accesskey = С
-tab-group-editor-create =
-    .label = Создать
+tab-group-editor-color-selector =
+    .aria-label = Цвет группы вкладок
+tab-group-editor-color-selector-blue = Синий
+tab-group-editor-color-selector-purple = Фиолетовый
+tab-group-editor-color-selector-cyan = Бирюзовый
+tab-group-editor-color-selector-orange = Оранжевый
+tab-group-editor-color-selector-yellow = Жёлтый
+tab-group-editor-color-selector-pink = Розовый
+tab-group-editor-color-selector-green = Зелёный
+tab-group-editor-color-selector-gray = Серый
+tab-group-editor-color-selector-red = Красный
+tab-group-menu-header = Группы вкладок
+tab-context-unnamed-group =
+    .label = Безымянная группа
+tab-group-name-default = Безымянная группа
+
+## Variables:
+##  $tabCount (Number): the number of tabs that are affected by the action.
+
+tab-context-move-tab-to-new-group =
+    .label =
+        { $tabCount ->
+            [1] Добавить вкладку в новую группу
+            [one] Добавить вкладку в новую группу
+            [few] Добавить вкладки в новую группу
+           *[many] Добавить вкладки в новую группу
+        }
+    .accesskey = п
+tab-context-move-tab-to-group =
+    .label =
+        { $tabCount ->
+            [1] Добавить вкладку в группу
+            [one] Добавить вкладку в группу
+            [few] Добавить вкладки в группу
+           *[many] Добавить вкладки в группу
+        }
+    .accesskey = п
+tab-group-editor-action-new-tab =
+    .label = Новая вкладка в группе
+tab-group-editor-action-new-window =
+    .label = Переместить группу в новое окно
+tab-group-editor-action-save =
+    .label = Сохранить и закрыть группу
+tab-group-editor-action-ungroup =
+    .label = Разгруппировать вкладки
+tab-group-editor-action-delete =
+    .label = Удалить группу
+tab-group-editor-done =
+    .label = Готово
+    .accessKey = в
+tab-context-reopen-tab-group =
+    .label = Восстановить группу вкладок
+# Variables:
+#  $groupCount (Number): the number of tab groups that are affected by the action.
+tab-context-ungroup-tab =
+    .label =
+        { $groupCount ->
+            [1] Удалить из группы
+            [one] Удалить из группы
+            [few] Удалить из групп
+           *[many] Удалить из групп
+        }
     .accesskey = к
+
+## Open/saved tab group context menu
+
+# For a tab group open in any window, clicking this will create a new
+# window and move this tab group to that new window.
+tab-group-context-move-to-new-window =
+    .label = Переместить группу в новое окно
+# For a tab group open in a different window from the one that the
+# user is using to access the tab group menu, move that tab group into the
+# user's current window.
+tab-group-context-move-to-this-window =
+    .label = Переместить группу в это окно
+# For a tab group that is open in any window, close the tab group and
+# do not save it. For a tab group that is closed but saved by the user, clicking
+# this will forget the saved tab group.
+tab-group-context-delete =
+    .label = Удалить группу
+# For a saved tab group that is not open in any window, open the tab group
+# in the user's current window.
+tab-group-context-open-saved-group-in-this-window =
+    .label = Открыть группу в этом окне
+# For a saved tab group that is not open in any window, create a new window and
+# open the tab group in that window.
+tab-group-context-open-saved-group-in-new-window =
+    .label = Открыть группу в новом окне

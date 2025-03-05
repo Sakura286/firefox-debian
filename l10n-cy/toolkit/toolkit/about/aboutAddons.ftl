@@ -65,7 +65,7 @@ detail-private-disallowed-label = Heb ei ganiatáu mewn Ffenestri Preifat
 detail-private-disallowed-description2 = Nid yw'r estyniad hwn yn rhedeg tra'n pori'n preifat. <a data-l10n-name="learn-more">Darllen rhagor</a>
 # Some special add-ons are privileged, run in private windows automatically, and this permission can't be revoked
 detail-private-required-label = Angen Mynediad at Ffenestri Preifat
-detail-private-required-description2 = Mae gan yr estyniad hwn fynediad i'ch gweithgareddau ar-lein wrth bori'n breifat. <a data-l10n-name="learn-more">Dysgu mwy</a>
+detail-private-required-description2 = Mae gan yr estyniad hwn fynediad i'ch gweithgareddau ar-lein wrth bori'n breifat. <a data-l10n-name="learn-more">Rhagor</a>
 detail-private-browsing-on =
     .label = Caniatáu
     .tooltiptext = Caniatáu wrth Bori Preifat
@@ -297,6 +297,14 @@ find-more-themes = Canfod themâu eraill
 # used for screen readers.
 addon-options-button =
     .aria-label = Rhagor o Ddewisiadau
+# Explanatory introduction to the list of recommended add-ons. The action word
+# ("recommends") in the final sentence is a link to external documentation.
+discopane-intro2 =
+    Mae estyniadau a themâu yn gadael i chi addasu { -brand-product-name }. Gallan nhw hybu preifatrwydd,
+    gwella cynhyrchiant, gwella cyfryngau, newid y ffordd y mae { -brand-product-name } yn edrych, a
+    cymaint mwy. Mae'r rhaglenni meddalwedd bach hyn yn aml yn cael eu datblygu gan drydydd parti. Dyma
+    mae detholiad { -brand-product-name } <a data-l10n-name="learn-more-trigger">yn eu hargymell</a>
+    ar gyfer diogelwch, perfformiad, ac ymarferoldeb eithriadol.
 
 ## Add-on actions
 

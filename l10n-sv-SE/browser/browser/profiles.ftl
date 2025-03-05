@@ -5,13 +5,29 @@
 profile-window-title = { -brand-short-name } - Välj användarprofil
 profile-window-heading = Välj en { -brand-short-name }-profil
 profile-window-body = Håll ditt arbete och din personliga surfning, inklusive saker som lösenord och bokmärken, helt åtskilda. Eller skapa profiler för alla som använder den här enheten.
-# This checkbox appears in the choose profile window that appears when the browser is opened. "Show this" refers to choose profile window being shown when the checkbox is enabled.
+# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
+profile-window-checkbox-label-2 =
+    .label = Välj en profil när { -brand-short-name } öppnas
+# This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label =
     .label = Visa detta när { -brand-short-name } öppnas
 profile-window-create-profile = Skapa en profil
+profile-card-edit-button =
+    .title = Redigera profil
+    .aria-label = Redigera profil
+profile-card-delete-button =
+    .title = Ta bort profil
+    .aria-label = Ta bort profil
+# Variables
+#   $profileName (string) - The name of the profile
+profile-card =
+    .title = Öppna { $profileName }
+    .aria-label = Öppna { $profileName }
 # Variables
 #   $number (number) - The number of the profile
 default-profile-name = Profil { $number }
+# The word 'original' is used in the sense that it is the initial or starting profile when you install Firefox.
+original-profile-name = Ursprunglig profil
 edit-profile-page-title = Redigera profil
 edit-profile-page-header = Redigera din profil
 edit-profile-page-profile-name-label = Profilnamn
@@ -31,8 +47,9 @@ new-profile-page-input-placeholder =
     .placeholder = Välj ett namn som "Arbete" eller "Personligt"
 new-profile-page-done-button =
     .label = Klar med redigering
+profile-window-title-2 = { -brand-short-name } - Välj en profil
 
-## Delete profile page that allows users to review what they will lose if they choose to delete their profile.
+## Delete profile dialogue that allows users to review what they will lose if they choose to delete their profile. Each item (open windows, etc.) is displayed in a table, followed by a column with the number of items.
 
 # Variables
 #   $profilename (String) - The name of the profile.
@@ -41,19 +58,41 @@ delete-profile-page-title = Ta bort profilen { $profilename }
 #   $profilename (String) - The name of the profile.
 delete-profile-header = Ta bort profil { $profilename }?
 delete-profile-description = { -brand-short-name } tar bort följande data permanent från den här enheten:
-# Opened browser windows saved to a profile. This is followed by a column with the number of open windows associated to the profile.
+# Open is an adjective, as in "browser windows currently open".
 delete-profile-windows = Öppna fönster
-# Opened browser tabs saved to a profile. This is followed by a column with the number of open tabs associated to the profile.
+# Open is an adjective, as in "browser tabs currently open".
 delete-profile-tabs = Öppna flikar
-# Bookmarks saved to a profile. This is followed by a column with the number of bookmarks associated to the profile.
 delete-profile-bookmarks = Bokmärken
-# History saved to a profile. This is followed by a column with the number of visited pages / cookies / site data associated to the profile.
 delete-profile-history = Historik (besökta sidor, kakor, webbplatsdata)
-# Autofill data saved to a profile. This is followed by a column with the number of addresses / payment methods associated to the profile.
 delete-profile-autofill = Autofylldata (adresser, betalningsmetoder)
-# Passwords saved to a profile. This is followed by a column with the number of saved passwords associated to the profile.
 delete-profile-logins = Lösenord
+
+##
+
 # Button label
 delete-profile-cancel = Avbryt
 # Button label
 delete-profile-confirm = Ta bort
+
+## These strings are color themes available to select from the profile selection screen. Theme names should be localized.
+
+# This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-marigold-theme = Ringblomma
+# This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-lavender-theme = Lavendel
+# This light theme features very pale green tones. Its name evokes the color of pale green lichen from the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-lichen-theme = Lavar
+# This light theme features various shades of pink ranging from pale to bold. Its name evokes the color of a pink magnolia flower. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-magnolia-theme = Magnolia
+# Ocean is a dark theme that features very dark blues and black. Its name evokes the color of the deep ocean water. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-ocean-theme = Hav
+# This dark theme features warm oranges, dark mahogany browns, and earthy red/brown colors. The name evokes the earthy colors of terracotta tile. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-terracotta-theme = Terrakotta
+# This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-moss-theme = Mossa
+# The default light theme
+profiles-light-theme = Ljust
+# The default dark theme
+profiles-dark-theme = Mörkt
+# The default system theme
+profiles-system-theme = System

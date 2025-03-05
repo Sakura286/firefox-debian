@@ -8,6 +8,11 @@
 newtab-page-title = 新标签页
 newtab-settings-button =
     .title = 定制您的新标签页
+newtab-personalize-settings-icon-label =
+    .title = 个性化新标签页
+    .aria-label = 设置
+newtab-settings-dialog-label =
+    .aria-label = 设置
 newtab-personalize-icon-label =
     .title = 个性化标签页
     .aria-label = 个性化标签页
@@ -69,7 +74,7 @@ newtab-topsites-add-button = 添加
 
 ## Top Sites - Delete history confirmation dialog.
 
-newtab-confirm-delete-history-p1 = 确定删除此页面在您的历史记录中的所有记录？
+newtab-confirm-delete-history-p1 = 您确定要删除此页面在您的历史记录中的所有记录吗？
 # "This action" refers to deleting a page from history.
 newtab-confirm-delete-history-p2 = 此操作无法撤销。
 
@@ -112,6 +117,12 @@ newtab-menu-delete-pocket = 从 { -pocket-brand-name } 删除
 newtab-menu-archive-pocket = 在 { -pocket-brand-name } 中存档
 newtab-menu-show-privacy-info = 我们的赞助商＆您的隐私
 newtab-menu-about-fakespot = 关于 { -fakespot-brand-name }
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = 屏蔽
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = 取消关注主题
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -245,6 +256,9 @@ newtab-pocket-thumbs-up-tooltip =
 # Clicking the thumbs down button for this story informs us that the user does not feel like the story is interesting for them
 newtab-pocket-thumbs-down-tooltip =
     .title = 不感兴趣
+# Used to show the user a message upon clicking the thumbs up or down buttons
+newtab-toast-thumbs-up-or-down2 =
+    .message = 谢谢，您的反馈有助于我们改进为您提供的推送。
 newtab-toast-thumbs-up-or-down = 谢谢，您的反馈有助于我们改进为您提供的推送。
 newtab-toast-dismiss-button =
     .title = 知道了
@@ -375,6 +389,9 @@ newtab-weather-see-forecast =
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ 赞助
 newtab-weather-menu-change-location = 更改位置
+newtab-weather-change-location-search-input-placeholder =
+    .placeholder = 搜索位置
+    .aria-label = 搜索位置
 newtab-weather-change-location-search-input = 搜索位置
 newtab-weather-menu-weather-display = 天气信息显示方式
 # Display options are:
@@ -433,3 +450,36 @@ newtab-topic-selection-button-maybe-later = 以后再说
 newtab-topic-selection-privacy-link = 了解我们保护和管理数据的方式
 newtab-topic-selection-button-update-interests = 更新您感兴趣的主题
 newtab-topic-selection-button-pick-interests = 选择您感兴趣的主题
+
+## Content Feed Sections
+## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+## e.g. Following the travel section of stories.
+
+newtab-section-follow-button = 关注
+newtab-section-following-button = 正在关注
+newtab-section-unfollow-button = 取消关注
+
+## Button to block/unblock listed topics
+## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
+## e.g. Blocked the politics section of stories.
+
+newtab-section-block-button = 屏蔽
+newtab-section-blocked-button = 已屏蔽
+newtab-section-unblock-button = 取消屏蔽
+
+## Confirmation modal for blocking a section
+
+newtab-section-confirm-block-section-p1 = 确定要屏蔽此部分吗？
+newtab-section-confirm-block-section-p2 = 将不再向您推送被屏蔽的部分。
+newtab-section-block-section-button = 屏蔽此部分
+newtab-section-cancel-button = 暂时不要
+
+## Panel in the Customize menu section to manage followed and blocked topics
+
+newtab-section-mangage-topics-title = 主题
+newtab-section-mangage-topics-button =
+    .label = 关注和屏蔽的主题
+newtab-section-mangage-topics-followed-topics-subtitle = 关注的主题
+newtab-section-mangage-topics-followed-topics-empty-state = 没有已关注的主题。
+newtab-section-mangage-topics-blocked-topics-subtitle = 屏蔽的主题
+newtab-section-mangage-topics-blocked-topics-empty-state = 没有已屏蔽的主题

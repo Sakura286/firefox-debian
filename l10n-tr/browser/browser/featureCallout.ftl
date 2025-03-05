@@ -64,3 +64,33 @@ split-dismiss-button-manage-settings-option-label = Ayarları yönet
 
 sidebar-button-callout-title = Sekme başlıklarını kenar çubuğunda göster
 sidebar-button-callout-subtitle = Sekme başlıklarını görmek için kenar çubuğu düğmesini kullanarak kenar çubuğunu genişletin.
+
+## Sidebar Callout Survey Strings
+
+sidebar-callout-survey-title = { -brand-short-name } uygulamasını geliştirmemize yardım edin
+sidebar-callout-survey-satisfaction-question = { -brand-short-name } tarayıcısındaki kenar çubuğu deneyiminden ne kadar memnunsunuz?
+sidebar-callout-survey-privacy-notice-link = Gizlilik Bildirimi
+sidebar-callout-survey-very-satisfied = Çok memnunum
+sidebar-callout-survey-satisfied = Memnunum
+sidebar-callout-survey-neutral = Orta
+sidebar-callout-survey-dissatisfied-2 = Memnun değilim
+sidebar-callout-survey-very-dissatisfied-2 = Hiç memnun değilim
+sidebar-callout-survey-dont-use-it = Kullanmıyorum
+sidebar-callout-survey-productive-question =
+    Aşağıdaki ifadeye katılıyor musunuz?:<br/>
+    “{ -brand-short-name } kenar çubuğu daha verimli olmamı sağlıyor”
+sidebar-callout-survey-strongly-agree = Kesinlikle katılıyorum
+sidebar-callout-survey-agree = Katılıyorum
+sidebar-callout-survey-disagree = Katılmıyorum
+sidebar-callout-survey-strongly-disagree = Kesinlikle katılmıyorum
+sidebar-callout-survey-features-question = Aşağıda bazı potansiyel kenar çubuğu özelliklerini görüyorsunuz. Hangisi { -brand-short-name } tarayıcınızda verimliliğinizi en çok artırır?
+sidebar-callout-survey-split-view = İstediğiniz iki web sitesini yan yana bölünmüş görünümde görüntüleme
+sidebar-callout-survey-keep-website-open = İnternette gezinirken e-posta veya takvim gibi bir web sitesini kenar çubuğunda açık tutma
+sidebar-callout-survey-saved-websites-2 = Yer imlerine hızlı erişim
+sidebar-callout-survey-none-of-above = Yukarıdakilerin hiçbiri
+sidebar-callout-survey-submit = Gönder
+sidebar-callout-survey-thank-you = Geri bildiriminiz için teşekkür ederiz.
+sidebar-genai-survey-satisfaction-question = Kenar çubuğundan bir yapay zekâ sohbet botuna erişebilmenizden ne kadar memnunsunuz?
+sidebar-genai-survey-productive-question =
+    Aşağıdaki ifadeye katılıyor musunuz?:<br/>
+    “Kenar çubuğundaki yapay zekâ sohbet botu daha verimli olmamı sağlıyor”

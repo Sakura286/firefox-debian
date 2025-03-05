@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = Чат-боти зеҳни сунъӣ «AI»
 menu-view-review-checker =
     .label = Абзори тафтиши тақризҳо
+sidebar-options-menu-button =
+    .title = Кушодани меню
 
 ## Labels for sidebar history panel
 
@@ -60,12 +62,6 @@ sidebar-visibility-setting-always-show =
     .label = Баркушодан ва пеҷондани навори ҷонибӣ
 sidebar-visibility-setting-hide-sidebar =
     .label = Намоиш ва пинҳон кардани навори ҷонибӣ
-sidebar-customize-settings-header =
-    .label = Танзимоти навори ҷонибӣ
-sidebar-visibility-always-show =
-    .label = Ҳамеша нигоҳ дошта шавад
-sidebar-visibility-hide-sidebar =
-    .label = Пинҳон кардани навори ҷонибӣ
 
 ## Labels for sidebar context menu items
 
@@ -108,6 +104,27 @@ sidebar-menu-customize-label =
 sidebar-menu-review-checker-label =
     .label = Абзори тафтиши тақризҳо
 
+## Tooltips for sidebar menu items.
+
+# The tooltip to show over the history icon, when history is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-history-tooltip = Кушодани таърих ({ $shortcut })
+# The tooltip to show over the history icon, when history is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-history-tooltip = Пӯшидани таърих ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-bookmarks-tooltip = Кушодани хатбаракҳо ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-bookmarks-tooltip = Пӯшидани хатбаракҳо ({ $shortcut })
+sidebar-menu-open-ai-chatbot-tooltip = Кушодани чат-боти зеҳни сунъӣ «AI»
+sidebar-menu-close-ai-chatbot-tooltip = Пӯшидани чат-боти зеҳни сунъӣ «AI»
+
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
@@ -116,6 +133,8 @@ sidebar-menu-history-header =
     .heading = Таърих
 sidebar-menu-syncedtabs-header =
     .heading = Варақаҳо аз дастгоҳҳои дигар
+sidebar-menu-bookmarks-header =
+    .heading = Хатбаракҳо
 sidebar-panel-header-close-button =
     .tooltiptext = Пӯшидан
 
@@ -133,6 +152,9 @@ sidebar-syncedtabs-title = Варақаҳо аз дастгоҳҳои дигар
 #   $deviceName (String) - the name of the device the user is closing a tab for
 synced-tabs-context-close-tab-title =
     .title = Пӯшидани варақа дар «{ $deviceName }»
+show-sidebars =
+    .tooltiptext = Намоиш додани наворҳои ҷонибӣ
+    .label = Наворҳои ҷонибӣ
 
 ## Tooltips for the sidebar toolbar widget.
 
@@ -147,4 +169,24 @@ sidebar-widget-show-sidebar =
     .label = Наворҳои ҷонибӣ
 sidebar-widget-hide-sidebar =
     .tooltiptext = Пинҳон кардани навори ҷонибӣ
+    .label = Наворҳои ҷонибӣ
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-expand-sidebar2 =
+    .tooltiptext = Баркушодани навори ҷонибӣ ({ $shortcut })
+    .label = Наворҳои ҷонибӣ
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-collapse-sidebar2 =
+    .tooltiptext = Печондани навори ҷонибӣ ({ $shortcut })
+    .label = Наворҳои ҷонибӣ
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-show-sidebar2 =
+    .tooltiptext = Намоиш додани навори ҷонибӣ ({ $shortcut })
+    .label = Наворҳои ҷонибӣ
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-hide-sidebar2 =
+    .tooltiptext = Пинҳон кардани навори ҷонибӣ ({ $shortcut })
     .label = Наворҳои ҷонибӣ

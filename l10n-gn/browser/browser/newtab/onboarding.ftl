@@ -226,7 +226,9 @@ mr2022-onboarding-set-default-subtitle = Eiporu peteĩ kundahára atyguasu viru�
 mr2022-onboarding-get-started-primary-subtitle = Ore rembiapo ipyahuvéva rojapo ndéve g̃uarã, eikundaha hag̃ua apañuai’ỹre. Oreko heta tembiapoite ro’éva ehayhutaha.
 mr2022-onboarding-get-started-primary-button-label = Emboheko sapy’aitépe
 
-## MR2022 Import Settings screen strings
+## MR2022 Get Started screen strings.
+## These strings will be used on the welcome page
+## when Firefox is already set to default and pinned.
 
 mr2022-onboarding-import-header = Emboheko pya’eterei
 mr2022-onboarding-import-subtitle = Emboheko { -brand-short-name } eipotaháicha. Embojuaju techaukaha, ñe’ẽñemi ha hetave ne kundahára itujavéva guive.
@@ -356,6 +358,10 @@ onboarding-mobile-download-security-and-privacy-subtitle = Embojuehepaite vove, 
 # Gratitude screen
 onboarding-gratitude-security-and-privacy-title = { -brand-short-name } oĩ tapiaite nendive
 onboarding-gratitude-security-and-privacy-subtitle = Aguyje eiporu haguére { -brand-short-name }, oykekóva Fundación Mozilla. Nepytyvõ rupive, romba’apo Ñanduti hekorosã ha ijuruja hag̃ua opavavetépe g̃uarã.
+# Sign up or Sign in screen
+onboarding-sign-up-title = Embojuehe opavave mba’e’oka ndive
+onboarding-sign-up-button = Emoinge térã eñemboheraguapy
+onboarding-sign-up-secondary-button = Eñepyrũ eikundaha
 
 ## New user time and familiarity survey strings
 
@@ -413,3 +419,21 @@ onboarding-horizontal-tabs-description =
 onboarding-genai-sidebar-title = Eiporu peteĩ chatbot IA tenda yképe
 onboarding-genai-sidebar-primary-button = Eiporavo chatbot
 onboarding-genai-sidebar-secondary-button = Eñepyrũ eikundaha
+
+## New user onboarding checklist
+
+onboarding-checklist-title = Embohekopákatu { -brand-short-name }
+onboarding-checklist-subtitle = Emoĩmba ko’ã mba’e eiporu porãve hag̃ua kundahára.
+onboarding-checklist-set-default = Ajapo { -brand-short-name }-gui kundahára ypyguáva
+onboarding-checklist-pin = Emboja { -brand-short-name } tembiaporã rendápe
+onboarding-checklist-import = Emba’egueru kundahára itujavévagui
+onboarding-checklist-extension = Embojuaju jepysokue
+onboarding-checklist-sign-up = Eike térã eñemboheraguapy ne mba’etépe
+
+## Tab Groups feature onboarding strings
+
+tab-groups-onboarding-feature-callout-title = Eiporu tendayke aty eime porãve ha epayve hag̃ua
+tab-groups-onboarding-feature-callout-subtitle = Eñeorganisa emoĩvo peteĩ tendayke ambuéva ári emoheñói hag̃ua aty peteĩha.
+
+## Multi Profiles feature onboarding messages
+

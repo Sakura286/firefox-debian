@@ -401,9 +401,12 @@ onboarding-checklist-sign-up = הרשמה או התחברות לחשבון של�
 
 tab-groups-onboarding-feature-callout-title = ניתן לנסות קבוצות לשוניות עבור עומס מופחת וקבלת מיקוד טוב יותר
 tab-groups-onboarding-feature-callout-subtitle = ניתן לעשות סדר בבלאגן על־ידי גרירת לשונית אחת על גבי לשונית אחרת כדי ליצור את הקבוצה הראשונה שלך.
-tab-groups-onboarding-create-group-title = ניתן למצוא את הקבוצות הפתוחות שלך בסרגל הלשוניות או על־ידי חיפושן בשורת הכתובת.
+tab-groups-onboarding-create-group-title-2 = ניתן למצוא את קבוצות הלשוניות שלך כאן בכל עת.
+tab-groups-onboarding-create-group-no-alltabs-button-title = ניתן למצוא את הקבוצות שלך על־ידי חיפושן בשורת הכתובת.
+tab-groups-onboarding-saved-groups-title-2 = לאחר סגירת קבוצת לשוניות, באפשרותך לפתוח אותה מחדש כאן בכל עת.
+tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = ניתן למצוא את הקבוצות הסגורות שלך על־ידי חיפושן בשורת הכתובת.
+tab-groups-onboarding-session-restore-title = ניתן לפתוח את קבוצות הלשוניות שלך כאן בכל עת.
 tab-groups-onboarding-saved-groups-title = לאחר סגירת קבוצת לשוניות, באפשרותך לפתוח אותה מחדש כאן בכל עת.
-tab-groups-onboarding-saved-groups-no-alltabs-button-title = ניתן למצוא את קבוצות הלשוניות הפתוחות או הסגורות שלך בכל עת על־ידי חיפושן בשורת הכתובת.
 tab-groups-onboarding-dismiss = אישור
 
 ## Multi Profiles feature onboarding messages
@@ -423,3 +426,5 @@ desktop-to-mobile-headline = מורידים, מסנכרנים ויוצאים ל�
 desktop-to-mobile-subtitle = יש לסרוק את קוד ה־QR כדי להוריד את { -brand-product-name } לנייד. לאחר ההתקנה, יש לבחור ב״סנכרון לנייד״ כדי לגשת לססמאות והלשוניות שלך ועוד בדרכים.
 dismiss-button-label = סגירה
 sync-to-mobile-button-label = סנכרון לנייד
+desktop-to-mobile-qr-code-alt =
+    .aria-label = קוד QR להורדת { -brand-product-name } לנייד

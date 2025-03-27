@@ -396,6 +396,8 @@ onboarding-many-tabs-title = Senin sekmelerin, senin kararın
 onboarding-many-tabs-subtitle = Çok fazla açık sekmeniz mi var? Daha akıcı bir görünüm için sekmeleri kenara almayı deneyin. İsterseniz sekmelerinizi üstte tutmaya devam edebilir, tercihinizi istediğiniz zaman değiştirebilirsiniz.
 # Setup screen for vertical tabs - focused variation
 onboarding-focused-tabs-title = Sekme düzeninizi seçin
+# Setup screen for vertical tabs - subtitle for focused variation
+onboarding-focused-tabs-subtitle = Odaklanmanızı kolaylaştıracak, akıcı bir görünüm için sekmeleri kenara almayı deneyin. İsterseniz sekmelerinizi üstte tutmaya devam edebilir, tercihinizi istediğiniz zaman değiştirebilirsiniz.
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
 onboarding-new-vertical-tabs-label = Kenarda
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
@@ -444,9 +446,12 @@ onboarding-checklist-sign-up = Hesap aç veya hesaba giriş yap
 
 tab-groups-onboarding-feature-callout-title = Dağınıklığı azaltarak daha iyi odaklanmak için sekme gruplarını deneyin
 tab-groups-onboarding-feature-callout-subtitle = İlk grubunuzu oluşturmak için sekmeleri üst üste sürükleyin.
-tab-groups-onboarding-create-group-title = Açık grupları sekme çubuğunda veya adres çubuğundan arayarak bulabilirsiniz.
+tab-groups-onboarding-create-group-title-2 = Sekme gruplarınıza istediğiniz zaman buradan ulaşabilirsiniz.
+tab-groups-onboarding-create-group-no-alltabs-button-title = Gruplarınızı adres çubuğundan arayarak bulabilirsiniz.
+tab-groups-onboarding-saved-groups-title-2 = Bir sekme grubunu kapatırsanız istediğiniz zaman buradan yeniden açabilirsiniz.
+tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Kapattığınız grupları adres çubuğundan arayarak bulabilirsiniz.
+tab-groups-onboarding-session-restore-title = Sekme gruplarınızı istediğiniz zaman buradan yeniden açabilirsiniz.
 tab-groups-onboarding-saved-groups-title = Bir sekme grubunu kapatırsanız istediğiniz zaman buradan yeniden açabilirsiniz.
-tab-groups-onboarding-saved-groups-no-alltabs-button-title = İstediğiniz zaman adres çubuğunda arama yaparak açık ve kapalı sekme gruplarınızı bulabilirsiniz.
 tab-groups-onboarding-dismiss = Tamam
 
 ## Multi Profiles feature onboarding messages
@@ -466,3 +471,5 @@ desktop-to-mobile-headline = İndirin, eşitleyin ve gezinmeye başlayın!
 desktop-to-mobile-subtitle = { -brand-product-name } uygulamasını mobil cihazınıza indirmek için QR kodunu okutun. İndirdikten sonra parolalarınıza, yer imlerinize ve diğer bilgilerinize erişmek için “Mobil cihazla eşitle” seçeneğini seçin.
 dismiss-button-label = Kapat
 sync-to-mobile-button-label = Mobil cihazla eşitleyin
+desktop-to-mobile-qr-code-alt =
+    .aria-label = Mobil cihazlar için { -brand-product-name }’u indirebileceğiniz QR kodu

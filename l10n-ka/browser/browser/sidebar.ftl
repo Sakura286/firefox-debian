@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = AI-თანამოსაუბრე
 menu-view-review-checker =
     .label = მიმოხილვის შემმოწმებელი
+menu-view-contextual-password-manager =
+    .label = პაროლები
 sidebar-options-menu-button =
     .title = მენიუს გახსნა
 
@@ -44,10 +46,6 @@ sidebar-customize-extensions-header = გვერდითი ზოლის �
 sidebar-customize-firefox-tools-header =
     .label = { -brand-product-name } – ხელსაწყოები
 sidebar-customize-firefox-settings = გამართეთ { -brand-short-name }
-sidebar-position-left =
-    .label = მარცხნივ ჩვენება
-sidebar-position-right =
-    .label = მარჯვნივ ჩვენება
 sidebar-vertical-tabs =
     .label = შვეული ჩანართები
 sidebar-settings =
@@ -62,18 +60,9 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = გვერდითი ზოლის გაშლა მაჩვენებლის გადატარებისას
-sidebar-horizontal-tabs =
-    .label = თარაზული ჩანართები
-sidebar-customize-tabs-header =
-    .label = ჩანართის პარამეტრები
-sidebar-customize-button-header =
-    .label = გვერდითი ზოლის ღილაკი
-sidebar-customize-position-header =
-    .label = გვერდითი ზოლის მდებარეობა
-sidebar-visibility-setting-always-show =
-    .label = გვერდითი ზოლის გაშლა და ჩაკეცვა
-sidebar-visibility-setting-hide-sidebar =
-    .label = გვერდითი ზოლის გამოჩენა და დამალვა
+expand-on-hover-message =
+    .heading = მაჩვენებლის გადატარებით გაშლა – მალე
+    .message = მომავალ განახლებაში შეგეძლებათ გვერდითი ზოლის გაშლა გადატარებით
 
 ## Labels for sidebar context menu items
 
@@ -91,6 +80,12 @@ sidebar-context-menu-bookmark-tab =
     .label = ჩანართის ჩანიშვნა…
 sidebar-context-menu-copy-link =
     .label = ბმულის ასლი
+sidebar-context-menu-hide-sidebar =
+    .label = გვერდითი ზოლის დამალვა
+sidebar-context-menu-enable-vertical-tabs =
+    .label = შვეული ჩანართების ჩართვა
+sidebar-context-menu-customize-sidebar =
+    .label = გვერდითი ზოლის მორგება
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
@@ -115,6 +110,8 @@ sidebar-menu-customize-label =
     .label = გვერდითი ზოლის მორგება
 sidebar-menu-review-checker-label =
     .label = მიმოხილვის შემმოწმებელი
+sidebar-menu-contextual-password-manager-label =
+    .label = პაროლები
 
 ## Tooltips for sidebar menu items.
 
@@ -134,8 +131,6 @@ sidebar-menu-open-bookmarks-tooltip = სანიშნების გახ�
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-close-bookmarks-tooltip = სანიშნების დახურვა ({ $shortcut })
-sidebar-menu-open-ai-chatbot-tooltip = AI-თანამოსაუბრის გახსნა
-sidebar-menu-close-ai-chatbot-tooltip = AI-თანამოსაუბრის დახურვა
 
 ## Tooltips displayed over the AI chatbot icon.
 ## Variables:
@@ -157,6 +152,8 @@ sidebar-menu-syncedtabs-header =
     .heading = ჩანართები სხვა მოწყობილობებიდან
 sidebar-menu-bookmarks-header =
     .heading = სანიშნები
+sidebar-menu-cpm-header =
+    .heading = პაროლები
 sidebar-panel-header-close-button =
     .tooltiptext = დახურვა
 

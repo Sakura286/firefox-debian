@@ -5,14 +5,10 @@
 
 ## Generative AI (GenAI) Settings section
 
-genai-settings-chat-description = Embojuaju chatbot eiporavóva tenda yképe, eike pya’e hag̃ua eikundaha aja. <a data-l10n-name="connect">Emoherakuã ne remiandu</a>
-genai-settings-chat-choose = Eiporavo chatbot
-genai-settings-chat-choose-one-menuitem =
-    .label = Eiporavo peteĩ
-genai-settings-chat-links = Eiporúvo peteĩ chatbot, emoneĩma upe ijeporu reko ha avei ime’ẽhára jeporureko ñemigua.
 genai-settings-chat-chatgpt-links = Eiporavóvo ChatGPT, emoneĩ ko’ã <a data-l10n-name="link1">mba’epytyvõrã ñemboguata</a> ha <a data-l10n-name="link2">Porureko ñemigua</a> OpenAI rehegua.
 genai-settings-chat-claude-links = Eiporavóvo Anthropic Claude, emoneĩ ko’ã <a data-l10n-name="link1">mba’epytyvõrã ñemboguata poruhárape g̃uarã</a>, <a data-l10n-name="link2">porureko rehegua</a> ha <a data-l10n-name="link3">porureko ñemigua</a>.
 genai-settings-chat-copilot-links = Eiporavóvo Copilot, emoneĩ ko’ã <a data-l10n-name="link1">IA Copilot mba’epytyvõrã ñemboguata</a> ha <a data-l10n-name="link2">Microsoft porureko ñemigua</a>.
+genai-settings-chat-gemini-links = Eiporavóvo Google Gemini, emoneĩ ko’ã <a data-l10n-name="link1">Google mba’epytyvõrã ñemboguata</a>, pe <a data-l10n-name="link2">porureko oñemoneĩ’ỹva IA generativa rehegua</a> ha <a data-l10n-name="link3">Gemini Apps porureko ñemiguáva</a>.
 genai-settings-chat-huggingchat-links = Eiporavóvo HuggingChat, emoneĩ ko’ã <a data-l10n-name="link1">HuggingChat mba’epytyvõrã ñemboguata</a> ha <a data-l10n-name="link2">HuggingChat porureko ñemigua</a>.
 genai-settings-chat-lechat-links = Eiporavóvo Le Chat Mistral, emoneĩ ko’ã <a data-l10n-name="link1">mba’epytyvõrã ñemboguata</a> Mistral AI rehegua ha <a data-l10n-name="link2">Porureko ñemigua</a>.
 genai-settings-chat-localhost-links = Egueru chatbot teéva, ikatúva <a data-l10n-name="link1">llamafile</a> aty pyahuguáva { -vendor-short-name } rehegua.
@@ -72,6 +68,16 @@ genai-shortcuts-selected-warning-generic =
     .message =
         { $selectionLength ->
            *[other] Eiporavo haimete { $selectionLength } tai. Tai hetakue romondokuaáva chatbot IA reheguávape ohupytykuaa { $maxLength }.
+        }
+# $provider (string) - name of the provider
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning =
+    .heading = { $provider } ndorekomo’ãi poravopy tuichavéva
+    .message =
+        { $selectionLength ->
+            [one] Eiporavo { $selectionLength } taikuéra rupi. Pe taikuéra retakue roguerahaukakuaáva { $provider } ohupytykuaa { $maxLength } rupi.
+           *[other] Eiporavo { $selectionLength } taikuéra rupi. Pe taikuéra retakue roguerahaukakuaáva { $provider } ohupytykuaa { $maxLength } rupi.
         }
 genai-shortcuts-hide =
     .label = Eñomi jeike pya’eha chatbot-pe
@@ -148,3 +154,12 @@ genai-onboarding-huggingchat-switch = Emombue peteĩ ijurujáva aty apytépe
 genai-onboarding-huggingchat-price-2 = Reigua; eikotevẽ peteĩ mba’ete oĩ rire heta mba’ejerure
 genai-onboarding-lechat-generate = Emoheñói moñe’ẽrã ha ayvu
 genai-onboarding-lechat-price = Reigua; eikotevẽ mba’ete
+
+## Model Optin Component
+
+genai-model-optin-continue =
+    .label = Eku’ejey
+genai-model-optin-optout =
+    .label = Heja
+genai-model-optin-cancel =
+    .label = Heja

@@ -59,12 +59,45 @@ split-dismiss-button-dont-show-option-label = Να μην εμφανιστεί �
 split-dismiss-button-show-fewer-option-label = Εμφάνιση λιγότερων προτάσεων
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Διαχείριση ρυθμίσεων
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Να μην εμφανιστεί ξανά αυτή η πρόταση
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Εμφάνιση λιγότερων προτάσεων
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Διαχείριση ρυθμίσεων
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Εμφάνιση τίτλων καρτελών στην πλαϊνή γραμμή
 sidebar-button-callout-subtitle = Χρησιμοποιήστε το κουμπί της πλαϊνής γραμμής για να αναπτύξετε την πλαϊνή γραμμή, ώστε να βλέπετε τους τίτλους καρτελών.
 sidebar-button-callout-vertical-tabs = Για να εμφανιστούν οι καρτέλες σας, επιλέξτε το κουμπί της πλαϊνής γραμμής στη γραμμή εργαλείων.
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = Έχετε κατακλυστεί από καρτέλες;
+vertical-tabs-callout-1-subtitle = Δοκιμάστε τη νέα διάταξη κάθετων καρτελών για γρήγορη επισκόπηση της λίστας καρτελών. Οι δοκιμαστές αναφέρουν ότι αυτή η διάταξη τούς βοηθά με την οργάνωση των καρτελών. Μπορείτε να κάνετε εναλλαγή ανά πάσα στιγμή.
+vertical-tabs-callout-1-cta-button = Δοκιμή κάθετων καρτελών
+vertical-tabs-callout-2-cta-button = Δοκιμή τώρα
+vertical-tabs-callout-2-title = Έχετε πολλές ανοικτές καρτέλες; Δοκιμάστε την κάθετη διάταξη.
+vertical-tabs-callout-2-subtitle = Αυτή η διάταξη διευκολύνει τη γρήγορη επισκόπηση της λίστας των καρτελών σας. Μπορείτε επίσης να προσαρμόσετε το πλάτος της για να βλέπετε μεγαλύτερα ή μικρότερα τμήματα των τίτλων.
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = Χάνετε τις σημαντικές σας καρτέλες;
+sidebar-pins-callout-subtitle = Δοκιμάστε να τις καρφιτσώσετε, ώστε να παραμένουν στο πάνω μέρος της λίστας των καρτελών. Κάντε δεξί κλικ στην καρτέλα που θέλετε να καρφιτσώσετε και επιλέξτε «Καρφίτσωμα καρτέλας».
+sidebar-pins-callout-cta-button = Καρφίτσωμα καρτέλας
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = Πλαϊνή γραμμή: ένα σημείο για όλα τα εργαλεία και τις καρτέλες σας
+sidebar-customization-callout-1-subtitle = Η πλαϊνή γραμμή του { -brand-product-name } παρέχει γρήγορη πρόσβαση στο ιστορικό περιήγησης, σε καρτέλες από άλλες συσκευές και σε ένα chatbot ΤΝ — όλα αυτά χωρίς να απομακρυνθείτε από την κύρια προβολή.
+sidebar-customization-callout-callout-button = Προσαρμογή πλαϊνής γραμμής
+sidebar-customization-callout-dismiss-button = Απόκρυψη πλαϊνής γραμμής
+sidebar-customization-callout-2-title = Κάντε την πλαϊνή γραμμή του { -brand-product-name } δική σας
+sidebar-customization-callout-2-subtitle = Προσθέστε και αφαιρέστε εργαλεία. Τοποθετήστε τις καρτέλες σας στην πλαϊνή γραμμή. Δοκιμάστε ένα chatbot ΤΝ. Εσείς επιλέγετε πώς θα προσαρμόσετε την πλαϊνή γραμμή σας.
 
 ## Sidebar Callout Survey Strings
 

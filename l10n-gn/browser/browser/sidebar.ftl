@@ -46,10 +46,6 @@ sidebar-customize-extensions-header = Jepysokue ta’ãngarupa ykegua
 sidebar-customize-firefox-tools-header =
     .label = { -brand-product-name } rembiporu
 sidebar-customize-firefox-settings = Eñangareko { -brand-short-name } ñemboheko rehe
-sidebar-position-left =
-    .label = Ehechauka asu gotyo
-sidebar-position-right =
-    .label = Ehechauka akatúa gotyo
 sidebar-vertical-tabs =
     .label = Tendayke ñembo’y
 sidebar-settings =
@@ -64,18 +60,9 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Emyasãi tenda yke embohasávo anguja’i
-sidebar-horizontal-tabs =
-    .label = Tendayke ñeno
-sidebar-customize-tabs-header =
-    .label = Tendayke mboheko
-sidebar-customize-button-header =
-    .label = Votõ tenda ykegua
-sidebar-customize-position-header =
-    .label = Tenda ykegua oĩha
-sidebar-visibility-setting-always-show =
-    .label = Emyasãi ha emyanyhẽrasa tenda yke
-sidebar-visibility-setting-hide-sidebar =
-    .label = Ehechauka ha eñomi tenda yke
+expand-on-hover-message =
+    .heading = Og̃uahẽmbotáma tuichavétaha embohasávo anguja’i
+    .message = Og̃uahẽmbotaitéma ñemyasãi embohasávo anguja’i púnta hi’ári
 
 ## Labels for sidebar context menu items
 
@@ -93,6 +80,12 @@ sidebar-context-menu-bookmark-tab =
     .label = Embojuaju kuatiarogue techaukaháre…
 sidebar-context-menu-copy-link =
     .label = Emonguatia juajuha
+sidebar-context-menu-hide-sidebar =
+    .label = Eñomi tenda yke
+sidebar-context-menu-enable-vertical-tabs =
+    .label = Emyandy tendayke oñembo’ýva
+sidebar-context-menu-customize-sidebar =
+    .label = Embohéra pe tenda yke
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
@@ -138,8 +131,6 @@ sidebar-menu-open-bookmarks-tooltip = Embojuruja techaukaha ({ $shortcut })
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-close-bookmarks-tooltip = Emboty techaukaha ({ $shortcut })
-sidebar-menu-open-ai-chatbot-tooltip = Embojuruja IA chatbot ({ $shortcut })
-sidebar-menu-close-ai-chatbot-tooltip = Emboty IA chatbot ({ $shortcut })
 
 ## Tooltips displayed over the AI chatbot icon.
 ## Variables:

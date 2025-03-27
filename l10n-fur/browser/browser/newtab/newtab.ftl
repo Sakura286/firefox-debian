@@ -124,6 +124,11 @@ newtab-menu-section-block = Bloche
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow = Smet di sta daûr al argoment
 
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+newtab-menu-manage-sponsored-content = Gjestìs contignûts sponsorizâts
+newtab-menu-our-sponsors-and-your-privacy = I nestris sponsors e la tô riservatece
+
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
 newtab-privacy-modal-button-done = Fat
@@ -264,7 +269,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = Graciis. La tô opinion nus judarà a miorâ il to feed.
-newtab-toast-thumbs-up-or-down = Graciis. La tô opinion nus judarà a miorâ il to feed.
 newtab-toast-dismiss-button =
     .title = Siere
     .aria-label = Scarte
@@ -317,6 +321,12 @@ newtab-custom-settings = Gjestìs plui impostazions
 
 newtab-wallpaper-title = Fonts
 newtab-wallpaper-reset = Ripristine predefinît
+newtab-wallpaper-upload-image = Cjame une imagjin
+newtab-wallpaper-custom-color = Sielç un colôr
+# Variables
+#   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
+newtab-wallpaper-error-max-file-size = La imagjin e va fûr de dimension massime ametude ({ $file_size } MB). Prove a cjariâ un file plui piçul.
+newtab-wallpaper-error-file-type = No rivìn a cjariâ il to file. Torne prove cuntun altri gjenar di file.
 newtab-wallpaper-light-red-panda = Panda ros
 newtab-wallpaper-light-mountain = Montagne blancje
 newtab-wallpaper-light-sky = Cîl cun nui viole e rose
@@ -360,6 +370,10 @@ newtab-wallpaper-abstract-purple = Formis viole
 newtab-wallpaper-abstract-orange = Formis naranç
 newtab-wallpaper-gradient-orange = Gradient naranç e rose
 newtab-wallpaper-abstract-blue-purple = Formis blu e viole
+newtab-wallpaper-abstract-white-curves = Blanc cun curvis sfumadis
+newtab-wallpaper-abstract-purple-green = Sfumadure di lûs viole e verde
+newtab-wallpaper-abstract-blue-purple-waves = Formis ondadis blu e viole
+newtab-wallpaper-abstract-black-waves = Formis ondadis neris
 
 ## Celestial
 
@@ -370,6 +384,13 @@ newtab-wallpaper-storm-sky = Cîl di tampieste
 newtab-wallpaper-sky-with-pink-clouds = Cîl cun nui rose
 newtab-wallpaper-red-panda-yawns-in-a-tree = Panda ros che al sossede suntun arbul
 newtab-wallpaper-white-mountains = Montagnis blancjis
+newtab-wallpaper-hot-air-balloons = Mongolfieris cun colôrs assortîts cjapadis in plen dì
+newtab-wallpaper-starry-canyon = Gnot stelade blu
+newtab-wallpaper-suspension-bridge = Fotografie di un puint grîs sospindût fate vie pal dì
+newtab-wallpaper-sand-dunes = Dunis di savalon blanc
+newtab-wallpaper-palm-trees = Sacume di palme di coco cjapade vie pe ore di aur
+newtab-wallpaper-blue-flowers = Fotografie fate di dongje di rosis cun pics blu in floridure
+newtab-wallpaper-forest-trees = Arbui cuvierts de fumate
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
@@ -387,6 +408,16 @@ feature-highlight-wallpaper =
 
 ## Celestial
 
+# “Celestial” referring to astronomy; positioned in or relating to the sky,
+# or outer space as observed in astronomy.
+# Not to be confused with religious definition of the word.
+newtab-wallpaper-category-title-celestial = Spazi celest
+newtab-wallpaper-celestial-lunar-eclipse = Eclìs lunâr
+newtab-wallpaper-celestial-earth-night = Foto di gnot de orbite de tiere basse
+newtab-wallpaper-celestial-starry-sky = Cîl di stelis
+newtab-wallpaper-celestial-eclipse-time-lapse = Dade di timp de eclìs lunâr
+newtab-wallpaper-celestial-black-hole = Ilustrazion de galassie di un bûs neri
+newtab-wallpaper-celestial-river = Imagjin satelitâr di un flum
 
 ## New Tab Weather
 
@@ -482,13 +513,22 @@ newtab-section-confirm-block-section-p1 = Blocâ pardabon cheste sezion?
 newtab-section-confirm-block-section-p2 = La sezion blocade no vignarà plui fûr tai tiei feed.
 newtab-section-block-section-button = Bloche cheste sezion
 newtab-section-cancel-button = No cumò
+newtab-section-confirm-block-topic-p1 = Blocâ pardabon chest argoment?
+newtab-section-confirm-block-topic-p2 = I argoments blocâts no vignaran plui mostrâts tal to feed.
+# Variables:
+#   $topic (string) - Name of topic that user is blocking
+newtab-section-block-topic-button = Bloche { $topic }
 
 ## Panel in the Customize menu section to manage followed and blocked topics
 
 newtab-section-mangage-topics-title = Argoments
+newtab-section-manage-topics-button-v2 =
+    .label = Gjestìs argoments
+newtab-section-mangage-topics-followed-topics = Tu vâs daûr
 newtab-section-mangage-topics-button =
     .label = Argoments che tu stâs daûr e blocâts
 newtab-section-mangage-topics-followed-topics-subtitle = Argoments che tu stâs daûr
 newtab-section-mangage-topics-followed-topics-empty-state = No tu sês ancjemò daûr a nissun argoment.
+newtab-section-mangage-topics-blocked-topics = Blocât
 newtab-section-mangage-topics-blocked-topics-subtitle = Argoments blocâts
 newtab-section-mangage-topics-blocked-topics-empty-state = No tu âs ancjemò blocât nissun argoment.

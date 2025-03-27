@@ -124,6 +124,11 @@ newtab-menu-section-block = Estä
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow = Lopeta aiheen seuraaminen
 
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+newtab-menu-manage-sponsored-content = Hallinnoi sponsoroitua sisältöä
+newtab-menu-our-sponsors-and-your-privacy = Tukijamme ja yksityisyytesi
+
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
 newtab-privacy-modal-button-done = Valmis
@@ -263,7 +268,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = Kiitos. Palautteesi auttaa meitä parantamaan syötettäsi.
-newtab-toast-thumbs-up-or-down = Kiitos. Palautteesi auttaa meitä parantamaan syötettäsi.
 newtab-toast-dismiss-button =
     .title = Hylkää
     .aria-label = Hylkää
@@ -384,6 +388,7 @@ newtab-wallpaper-starry-canyon = Sininen tähtiyö
 newtab-wallpaper-suspension-bridge = Harmaa riippusilta päiväsaikaan
 newtab-wallpaper-sand-dunes = Valkoiset hiekkadyynit
 newtab-wallpaper-palm-trees = Kookospalmujen siluetti auringonnousun aikana
+newtab-wallpaper-blue-flowers = Lähikuva siniterälehtisistä kukista
 newtab-wallpaper-forest-trees = Puut sumun peitossa
 # Variables
 #   $author_string (String) - The name of the creator of the photo.

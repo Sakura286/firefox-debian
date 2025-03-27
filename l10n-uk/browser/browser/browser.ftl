@@ -187,6 +187,15 @@ urlbar-result-menu-remove-from-history =
 urlbar-result-menu-tip-get-help =
     .label = Отримати допомогу
     .accesskey = г
+urlbar-result-menu-dismiss-suggestion =
+    .label = Відхилити цю пропозицію
+    .accesskey = х
+urlbar-result-menu-learn-more-about-firefox-suggest =
+    .label = Докладніше про { -firefox-suggest-brand-name }
+    .accesskey = л
+urlbar-result-menu-manage-firefox-suggest =
+    .label = Керувати { -firefox-suggest-brand-name }
+    .accesskey = К
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -675,6 +684,14 @@ urlbar-result-action-copy-to-clipboard = Копіювати
 # Variables
 #  $result (String): the string representation for a formula result
 urlbar-result-action-calculator-result = = { $result }
+# The string returned for an undefined calculator result such as when dividing by 0
+urlbar-result-action-undefined-calculator-result = не визначено
+# Shows the result of a formula expression being calculated, in scientific notation.
+# The last = sign will be shown as part of the result (e.g. "= 1.0e17").
+# Variables
+#  $result (String): the string representation for a result in scientific notation
+#  (e.g. "1.0e17").
+urlbar-result-action-calculator-result-scientific-notation = = { $result }
 
 ## Strings used for buttons in the urlbar
 
@@ -685,11 +702,11 @@ urlbar-result-search-with = Шукати за допомогою { $engine }
 #  $keywords (String): the restrict keyword to enter search mode.
 #  $localSearchMode (String): the local search mode (history, tabs, bookmarks,
 #  or actions) to search with.
-urlbar-result-search-with-local-search-mode = { $keywords } - Пошук у { $localSearchMode }
+urlbar-result-search-with-local-search-mode = { $keywords } – пошук у { $localSearchMode }
 # Label for the urlbar result row, prompting the user to use engine keywords to enter search mode.
 #  $keywords (String): the default keyword and user's set keyword if available
 #  $engine (String): the name of a search engine
-urlbar-result-search-with-engine-keywords = { $keywords } - Пошук за допомогою { $engine }
+urlbar-result-search-with-engine-keywords = { $keywords } – пошук за допомогою { $engine }
 urlbar-searchmode-dropmarker =
     .tooltiptext = Вибрати пошукову систему
 urlbar-searchmode-bookmarks =

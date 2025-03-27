@@ -59,12 +59,45 @@ split-dismiss-button-dont-show-option-label = Não mostrar esta recomendação n
 split-dismiss-button-show-fewer-option-label = Mostrar menos recomendações
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Gerenciar configurações
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Não mostrar esta recomendação novamente
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Mostrar menos recomendações
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Gerenciar configurações
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Mostrar títulos de abas no painel lateral
 sidebar-button-callout-subtitle = Use o botão do painel lateral para expandir e mostrar os títulos das abas.
 sidebar-button-callout-vertical-tabs = Para exibir suas abas, clique no botão de painel lateral na barra de ferramentas.
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = Sobrecarregado com muitas abas?
+vertical-tabs-callout-1-subtitle = Experimente nosso novo layout de abas na vertical para analisar rapidamente a lista de abas. Os primeiros a testar relatam que este layout os ajuda a se sentir mais organizados. Mude quando quiser.
+vertical-tabs-callout-1-cta-button = Experimentar abas na vertical
+vertical-tabs-callout-2-cta-button = Experimentar agora
+vertical-tabs-callout-2-title = Tem sempre muitas abas abertas? Experimente abas na vertical.
+vertical-tabs-callout-2-subtitle = Esse layout facilita examinar rapidamente a lista de abas. Além disso, você pode ajustar a largura para escolher o quanto ver dos títulos das abas.
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = Está difícil encontrar suas abas mais importantes?
+sidebar-pins-callout-subtitle = Experimente fixar, mantendo no topo da lista de abas. Clique com o botão direito em uma aba e escolha Fixar aba.
+sidebar-pins-callout-cta-button = Fixar aba
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = Painel lateral: sua área de ferramentas e abas
+sidebar-customization-callout-1-subtitle = O painel lateral do { -brand-product-name } oferece acesso rápido ao histórico de navegação, abas de outros dispositivos e um robô de conversa de inteligência artificial, tudo sem sair da visão principal.
+sidebar-customization-callout-callout-button = Personalizar painel lateral
+sidebar-customization-callout-dismiss-button = Ocultar painel lateral
+sidebar-customization-callout-2-title = Deixe o painel lateral do { -brand-product-name } do seu jeito
+sidebar-customization-callout-2-subtitle = Adicione e remova ferramentas. Posicione suas abas no painel lateral. Experimente um chatbot de inteligência artificial. Você decide como personalizar o painel lateral.
 
 ## Sidebar Callout Survey Strings
 

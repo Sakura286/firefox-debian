@@ -112,6 +112,9 @@ newtab-menu-delete-pocket = Изтриване от { -pocket-brand-name }
 newtab-menu-archive-pocket = Архивиране в { -pocket-brand-name }
 newtab-menu-show-privacy-info = Спонсори и поверителност
 
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
 newtab-privacy-modal-button-done = Готово
@@ -251,7 +254,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = Благодаря! Вашата обратна връзка ще ни помогне в подбора за новини.
-newtab-toast-thumbs-up-or-down = Благодаря! Вашата обратна връзка ще ни помогне в подбора за новини.
 newtab-toast-dismiss-button =
     .title = Отхвърляне
     .aria-label = Отхвърляне

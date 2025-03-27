@@ -124,6 +124,11 @@ newtab-menu-section-block = Joko
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow = Anive ehapykueho téma
 
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+newtab-menu-manage-sponsored-content = Emboguata tetepy ykekopyre
+newtab-menu-our-sponsors-and-your-privacy = Ore pytyvõhára ha nemigua
+
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
 newtab-privacy-modal-button-done = Oĩma
@@ -262,7 +267,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = Aguyje. Nde jehai ore pytyvõta iporãve hag̃ua ne marandurã.
-newtab-toast-thumbs-up-or-down = Aguyje. Nde jehai ore pytyvõta iporãve hag̃ua ne marandurã.
 newtab-toast-dismiss-button =
     .title = Emboyke
     .aria-label = Emboyke
@@ -317,6 +321,10 @@ newtab-wallpaper-title = Mba’erechaha rugua
 newtab-wallpaper-reset = Emoñerũjey ypyguáramo
 newtab-wallpaper-upload-image = Ehupi peteĩ ta’ãnga
 newtab-wallpaper-custom-color = Eiporavo peteĩ sa’y
+# Variables
+#   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
+newtab-wallpaper-error-max-file-size = Ta’ãnga ohasáma tuichakuépe { $file_size } MB rehegua. Eñeha’ã ehupi marandurenda michĩvéva.
+newtab-wallpaper-error-file-type = Ndaikatúi rohupi marandurenda. Eha’ã jey marandurenda ambuéva reheve.
 newtab-wallpaper-light-red-panda = Panda pytã
 newtab-wallpaper-light-mountain = Yvyty morotĩ
 newtab-wallpaper-light-sky = Ára taijarai pytãũ ha pytãngy
@@ -361,6 +369,9 @@ newtab-wallpaper-abstract-orange = Ñarã rehegua
 newtab-wallpaper-gradient-orange = Oguejýva narãgui pytãngýpe
 newtab-wallpaper-abstract-blue-purple = Hovy ha pytãũva rehegua
 newtab-wallpaper-abstract-white-curves = Morotĩ mba’ekarẽ hi’ãva ndive
+newtab-wallpaper-abstract-purple-green = Sa’ykuéra pytãũ ha hovyũ rehegua
+newtab-wallpaper-abstract-blue-purple-waves = Hovy ha pytãũva rehegua
+newtab-wallpaper-abstract-black-waves = Hũ ikarẽkarẽva
 
 ## Celestial
 
@@ -371,8 +382,12 @@ newtab-wallpaper-storm-sky = Ára vai
 newtab-wallpaper-sky-with-pink-clouds = Ára arai pytãngy ndive
 newtab-wallpaper-red-panda-yawns-in-a-tree = Pánda pytã hopehýi yvyráre
 newtab-wallpaper-white-mountains = Yvytysyry morotĩ
+newtab-wallpaper-hot-air-balloons = Globo aerostático sa’ykuéra arakuépe.
 newtab-wallpaper-starry-canyon = Pyhare mbyjaita hovývareve
+newtab-wallpaper-suspension-bridge = Jehasaha osãingóva ra’ãnga isa’y tanimbúva arakuépe
 newtab-wallpaper-sand-dunes = Yvyku’i morotĩ atýra
+newtab-wallpaper-palm-trees = Jata’i ra’ãnga aravo itajúva aja
+newtab-wallpaper-blue-flowers = Yvoty hovy ra’ãnga ag̃uietégui ipotyjeráva
 newtab-wallpaper-forest-trees = Yvyramáta ojaho’íva arai
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
@@ -396,8 +411,11 @@ feature-highlight-wallpaper =
 # Not to be confused with religious definition of the word.
 newtab-wallpaper-category-title-celestial = Araregua
 newtab-wallpaper-celestial-lunar-eclipse = Jasy ñemo’ã
+newtab-wallpaper-celestial-earth-night = Ta’ãnga pyharegua yvyguasu ikarapeveha guive
 newtab-wallpaper-celestial-starry-sky = Ára imbyjapáva
 newtab-wallpaper-celestial-eclipse-time-lapse = Aravo jasy ñemo’ã aja
+newtab-wallpaper-celestial-black-hole = Galaxia peteĩ kuára hũva reheve
+newtab-wallpaper-celestial-river = Ysyryguasu ra’ãnga satélite guive
 
 ## New Tab Weather
 
@@ -490,8 +508,11 @@ newtab-section-unblock-button = Mbojera
 ## Confirmation modal for blocking a section
 
 newtab-section-confirm-block-section-p1 = ¿Ejokose añetehápepa ko tenda’i?
+newtab-section-confirm-block-section-p2 = Umi vore jokopyre nosẽmo’ãvéima canal-kuérape.
 newtab-section-block-section-button = Ejoko ko tenda’i
 newtab-section-cancel-button = Ani ko’ág̃a
+newtab-section-confirm-block-topic-p1 = ¿Ejokose añetehápe ko téma?
+newtab-section-confirm-block-topic-p2 = Umi téma jokopyre nosẽmo’ãvéima canal-kuérape.
 # Variables:
 #   $topic (string) - Name of topic that user is blocking
 newtab-section-block-topic-button = Ejoko { $topic }

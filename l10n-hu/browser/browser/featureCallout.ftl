@@ -59,12 +59,45 @@ split-dismiss-button-dont-show-option-label = Ne jelenítse meg újra ezt a java
 split-dismiss-button-show-fewer-option-label = Kevesebb javaslat megjelenítése
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Beállítások kezelése
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Ne jelenítse meg újra ezt a javaslatot
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Kevesebb javaslat megjelenítése
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Beállítások kezelése
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Lapcímek megjelenítése az oldalsávban
 sidebar-button-callout-subtitle = Az oldalsáv gombjával bontsa ki az oldalsávot, így a lapok címét is láthatja.
 sidebar-button-callout-vertical-tabs = A lapok megjelenítéséhez válassza az oldalsáv gombot az eszköztáron.
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = Zavarja a túl sok lap?
+vertical-tabs-callout-1-subtitle = Próbálja ki az új függőleges lapelrendezést, hogy gyorsan átnézhesse a lapokat. A korai tesztelők arról számoltak be, hogy ez az elrendezés segít abban, hogy szervezettebbnek érezzék magukat. Váltson bármikor.
+vertical-tabs-callout-1-cta-button = Függőleges lapok kipróbálása
+vertical-tabs-callout-2-cta-button = Kipróbálás most
+vertical-tabs-callout-2-title = Sok lapot tart nyitva? Próbálja ki a függőleges lapokat.
+vertical-tabs-callout-2-subtitle = Ez az elrendezés megkönnyíti a lapok listájának gyors áttekintését. Sőt, beállíthatja a szélességet, hogy többé vagy kevésbé lássa a lapcímeket.
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = Nem tudja követni a fontos lapjait?
+sidebar-pins-callout-subtitle = Próbálja meg őket rögzíteni, így a laplista tetején maradnak. Kattintson jobb gombbal a rögzítendő lapra, majd válassza a Lap rögzítése menüpontot.
+sidebar-pins-callout-cta-button = Lap rögzítése
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = Oldalsáv: az eszközök és lapok helye
+sidebar-customization-callout-1-subtitle = A { -brand-product-name } oldalsáv gyors hozzáférést biztosít a böngészési előzményeihez, a más eszközökről származó lapokhoz, valamint egy MI csevegőbothoz – mindezt a fő nézet elhagyása nélkül.
+sidebar-customization-callout-callout-button = Oldalsáv testreszabása
+sidebar-customization-callout-dismiss-button = Oldalsáv elrejtése
+sidebar-customization-callout-2-title = Tegye sajátjává a { -brand-product-name } oldalsávot
+sidebar-customization-callout-2-subtitle = Eszközök hozzáadása és eltávolítása. Helyezze a lapjait az oldalsávba. Próbálja ki egy MI chatbotot. Önön múlik, hogy hogyan szabja testre az oldalsávot.
 
 ## Sidebar Callout Survey Strings
 

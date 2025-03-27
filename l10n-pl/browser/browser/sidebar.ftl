@@ -42,10 +42,6 @@ sidebar-customize-extensions-header = Rozszerzenia panelu bocznego
 sidebar-customize-firefox-tools-header =
     .label = Narzędzia { -brand-product-name(case: "gen") }
 sidebar-customize-firefox-settings = Ustawienia { -brand-short-name(case: "gen") }
-sidebar-position-left =
-    .label = Wyświetlaj po lewej stronie
-sidebar-position-right =
-    .label = Wyświetlaj po prawej stronie
 sidebar-vertical-tabs =
     .label = Karty pionowe
 sidebar-settings =
@@ -60,18 +56,9 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Rozwijaj panel boczny po najechaniu kursorem
-sidebar-horizontal-tabs =
-    .label = Karty poziome
-sidebar-customize-tabs-header =
-    .label = Ustawienia kart
-sidebar-customize-button-header =
-    .label = Przycisk panelu bocznego
-sidebar-customize-position-header =
-    .label = Położenie panelu bocznego
-sidebar-visibility-setting-always-show =
-    .label = Rozwiń i zwiń panel boczny
-sidebar-visibility-setting-hide-sidebar =
-    .label = Wyświetl i ukryj panel boczny
+expand-on-hover-message =
+    .heading = Rozwijanie panelu po najechaniu kursorem już niedługo
+    .message = Przyszła aktualizacja umożliwi rozwijanie panelu bocznego po najechaniu kursorem.
 
 ## Labels for sidebar context menu items
 
@@ -89,6 +76,12 @@ sidebar-context-menu-bookmark-tab =
     .label = Dodaj zakładkę do karty…
 sidebar-context-menu-copy-link =
     .label = Kopiuj odnośnik
+sidebar-context-menu-hide-sidebar =
+    .label = Ukryj panel boczny
+sidebar-context-menu-enable-vertical-tabs =
+    .label = Włącz pionowe karty
+sidebar-context-menu-customize-sidebar =
+    .label = Dostosuj panel boczny
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =

@@ -59,12 +59,45 @@ split-dismiss-button-dont-show-option-label = ไม่ต้องแสดง�
 split-dismiss-button-show-fewer-option-label = แสดงคำแนะนำน้อยลง
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = จัดการการตั้งค่า
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = ไม่ต้องแสดงคำแนะนำนี้อีก
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = แสดงคำแนะนำน้อยลง
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = จัดการการตั้งค่า
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = แสดงชื่อแท็บในแถบข้าง
 sidebar-button-callout-subtitle = ใช้ปุ่มแถบข้างเพื่อขยายแถบข้างเพื่อให้คุณสามารถเห็นชื่อแท็บได้
 sidebar-button-callout-vertical-tabs = เมื่อต้องการแสดงแท็บของคุณ ให้เลือกปุ่มแถบข้างในแถบเครื่องมือ
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = รู้สึกว่าแท็บเยอะเกินไปใช่ไหม?
+vertical-tabs-callout-1-subtitle = ลองใช้เค้าโครงแท็บแนวตั้งใหม่ของเราเพื่อดูรายการแท็บของคุณอย่างรวดเร็ว ผู้ทดสอบในช่วงแรกรายงานว่าเค้าโครงนี้ช่วยให้แท็บของตนเองดูเป็นระเบียบมากขึ้น คุณสามารถเลือกสลับได้ตลอดเวลา
+vertical-tabs-callout-1-cta-button = ลองใช้แท็บแนวตั้ง
+vertical-tabs-callout-2-cta-button = ลองเลยตอนนี้
+vertical-tabs-callout-2-title = มีแท็บเปิดไว้เยอะใช่ไหม? ลองใช้แท็บแนวตั้งดูสิ
+vertical-tabs-callout-2-subtitle = เค้าโครงนี้ทำให้การดูรายการแท็บของคุณทำได้อย่างรวดเร็วและง่ายดาย นอกจากนี้ คุณยังสามารถปรับความกว้างเพื่อดูชื่อแท็บแบบยาวขึ้นหรือสั้นลงได้
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = พลาดข้อมูลข่าวสารจากแท็บสำคัญของคุณไปใช่ไหม?
+sidebar-pins-callout-subtitle = ลองปักหมุดแท็บเหล่านั้น ซึ่งจะเก็บแท็บเหล่านั้นไว้ด้านบนสุดของรายการแท็บของคุณ คลิกขวาที่แท็บซึ่งคุณต้องการปักหมุด แล้วเลือก "ปักหมุดแท็บ"
+sidebar-pins-callout-cta-button = ปักหมุดแท็บ
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = แถบข้าง: พื้นที่สำหรับเครื่องมือและแท็บของคุณ
+sidebar-customization-callout-1-subtitle = แถบข้างของ { -brand-product-name } ให้คุณเข้าถึงประวัติการเรียกดู แท็บจากอุปกรณ์อื่น และบอตสนทนา AI ของคุณได้อย่างรวดเร็ว โดยไม่ต้องออกจากมุมมองหลักของคุณ
+sidebar-customization-callout-callout-button = ปรับแต่งแถบข้าง
+sidebar-customization-callout-dismiss-button = ซ่อนแถบข้าง
+sidebar-customization-callout-2-title = ทำให้แถบข้างของ { -brand-product-name } เป็นของคุณ
+sidebar-customization-callout-2-subtitle = เพิ่มและลบเครื่องมือ วางแท็บของคุณในแถบข้าง ลองใช้บอตสนทนา AI ดู คุณจะปรับแต่งแถบข้างของคุณอย่างไรก็ขึ้นอยู่กับคุณ
 
 ## Sidebar Callout Survey Strings
 

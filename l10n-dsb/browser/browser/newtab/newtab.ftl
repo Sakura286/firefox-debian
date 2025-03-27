@@ -124,6 +124,11 @@ newtab-menu-section-block = Blokěrowaś
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow = Temje wěcej njeslědowaś
 
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+newtab-menu-manage-sponsored-content = Sponsorowane wopśimjeśe zastojaś
+newtab-menu-our-sponsors-and-your-privacy = Naše sponsory a waša priwatnosć
+
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
 newtab-privacy-modal-button-done = Dokóńcone
@@ -263,7 +268,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = Źěkujomy se. Wašo měnjenje buźo nam pomagaś, waš kanal pólěpšyś.
-newtab-toast-thumbs-up-or-down = Źěkujomy se. Wašo měnjenje buźo nam pomagaś, waš kanal pólěpšyś.
 newtab-toast-dismiss-button =
     .title = Zachyśiś
     .aria-label = Zachyśiś
@@ -386,6 +390,7 @@ newtab-wallpaper-starry-canyon = Módra gwězdna noc
 newtab-wallpaper-suspension-bridge = Šera fotografija wisatego mosta wódnjo
 newtab-wallpaper-sand-dunes = Běłe změty pěska
 newtab-wallpaper-palm-trees = Silueta bomow kokosowych palmow w złotej góźinje
+newtab-wallpaper-blue-flowers = Fotografija kwětkow z módrymi łopjenkami w kwiśenju z bliskosći
 newtab-wallpaper-forest-trees = Z kurjawu pókšyte bomy
 # Variables
 #   $author_string (String) - The name of the creator of the photo.

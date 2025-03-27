@@ -360,6 +360,7 @@ onboarding-gratitude-security-and-privacy-title = { -brand-short-name } passar p
 onboarding-gratitude-security-and-privacy-subtitle = Takk for at du brukar { -brand-short-name }, støtta av Mozilla Foundation. Med di støtte jobbar vi for å gjere internett tryggare og meir tilgjengelig for alle.
 # Sign up or Sign in screen
 onboarding-sign-up-title = Synkroniser data på tvers av einingar
+onboarding-sign-up-description = Registrer ein konto, så vert all den viktige informasjonen din — passord, bokmerke, og meir — trygt lagra og tilgjengeleg i alle einingar du loggar inn på.
 onboarding-sign-up-button = Registrer deg eller logg inn
 onboarding-sign-up-secondary-button = Begynn å surfe
 
@@ -386,8 +387,12 @@ onboarding-new-user-survey-familiarity-based-option-4 = Eg brukte den tidlegare,
 
 # Setup screen for vertical tabs
 onboarding-new-tabs-title = Fortel oss kvar du vil ha fanene dine
+# Setup screen for vertical tabs - "Switch it up" refers to switching between horizontal and vertical tabs.
+onboarding-new-tabs-subtitle = Byt fram og tilbake når som helst i sidestolpeinnstillingane.
 # Setup screen for vertical tabs - too many tabs variation
 onboarding-many-tabs-title = Dine faner, på din måte
+# Setup screen for vertical tabs - subtitle for too many tabs variation
+onboarding-many-tabs-subtitle = Har du mange faner opne? Prøv med fanene på sida for ei meir straumlinjeforma vising. Eller hald på det klassiske med faner på toppen. Byt når som helst.
 # Setup screen for vertical tabs - focused variation
 onboarding-focused-tabs-title = Vel faneoppsett
 # Setup screen for vertical tabs - subtitle for focused variation
@@ -400,13 +405,23 @@ onboarding-new-horizontal-tabs-label = Faner på toppen
 onboarding-existing-tabs-title = Vertikale faner er her
 # Setup screen for vertical tabs for existing users
 onboarding-existing-tabs-title2 = Introduserer vertikale faner
+# Setup screen for vertical tabs for existing users - "Switch it up" refers to switching between horizontal and vertical tabs.
+onboarding-existing-tabs-subtitle = Prøv med faner på sida. Byt når du vil i sidestolpeinnstillingane.
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
 onboarding-existing-vertical-tabs-label = Prøv vertikale faner
 onboarding-flair-text = Nytt!
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
 onboarding-existing-horizontal-tabs-label = Behald horisontale faner
+# Tooltip displayed on hover for vertical tabs image
+onboarding-vertical-tabs-tooltip =
+    .title = Eit nettlesarvindauge som viser faner langs sida av skjermen som del av { -brand-shorter-name }-sidestolpen.
+# Description for vertical tabs image
+onboarding-vertical-tabs-description =
+    .aria-description = Eit nettlesarvindauge som viser faner langs sida av skjermen som del av { -brand-shorter-name }-sidestolpen.
 # Additional setup card for setting up aichatbot in the sidebar
 onboarding-genai-sidebar-title = Prøv ein samtalerobot i sidefeltet
+# Setup card for setting up AI chatbot in the sidebar; "Providers" refers to AI chatbot providers (e.g. OpenAI, etc). "Switch anytime" refers to allowing the user to switch to a different chatbot.
+onboarding-genai-sidebar-subtitle = Samanfatt, ha ein idédugnad, kladd meldingar — alt medan du surfar. Vel frå fleire leverandørar. Byt når som helst. <a data-l10n-name="learn-more">Les meir</a>
 onboarding-genai-sidebar-primary-button = Vel ein samtalerobot
 onboarding-genai-sidebar-secondary-button = Start nettlesinga
 
@@ -423,6 +438,8 @@ onboarding-checklist-sign-up = Registrer deg eller logg inn på kontoen din
 
 tab-groups-onboarding-feature-callout-title = Prøv fanegrupper for mindre rot, og meir fokus
 tab-groups-onboarding-feature-callout-subtitle = Bli organisert ved å dra ei fane oppå ei anna for å opprette den første gruppa di.
+tab-groups-onboarding-create-group-title-2 = Finn fanegruppene dine her når som helst.
+tab-groups-onboarding-session-restore-title = Opne fanegruppene dine på nytt her, når som helst.
 tab-groups-onboarding-saved-groups-title = Dersom du lèt att ei fanegruppe, kan du når som helst opne henne på nytt her.
 tab-groups-onboarding-dismiss = OK
 
@@ -436,3 +453,5 @@ multi-profile-callout-cta = Opprett ein profil
 
 dismiss-button-label = Ignorer
 sync-to-mobile-button-label = Synkronisder til mobil
+desktop-to-mobile-qr-code-alt =
+    .aria-label = QR-kode for å laste ned { -brand-product-name } for mobil

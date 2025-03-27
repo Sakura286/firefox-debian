@@ -255,10 +255,21 @@ preferences-web-appearance-override-warning = 您選擇的配色會蓋過網站�
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning2 =
-    .message = 您選擇的配色會蓋過網站外觀的配色。。
+    .message = 您選擇的配色會蓋過網站外觀的配色。
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = 到<a data-l10n-name="themes-link">擴充套件與佈景主題</a>管理 { -brand-short-name } 的佈景主題
+preferences-contrast-control-header = 對比控制
+preferences-contrast-control-description = 網站會使用不同的前景與背景色。可設定 { -brand-short-name } 在不同網站間使用相同色彩，以改進可讀性。
+preferences-contrast-control-use-platform-settings =
+    .label = 自動（使用系統設定）
+    .accesskey = A
+preferences-contrast-control-off =
+    .label = 關閉
+    .accesskey = O
+preferences-contrast-control-custom =
+    .label = 自訂
+    .accesskey = C
 preferences-colors-header = 色彩
 preferences-colors-description = 覆蓋 { -brand-short-name } 的預設文字、網站背景、鏈結色彩。
 preferences-colors-manage-button =
@@ -1115,6 +1126,13 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = 網址列
 addressbar-suggest = 在使用網址列時提供建議
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = 網址列 — { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
+addressbar-suggest-firefox-suggest = 選擇要在網址列看到的建議類型。
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = 更多資訊
 addressbar-locbar-history-option =
     .label = 瀏覽紀錄
     .accesskey = H
@@ -1147,7 +1165,18 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = 顯示熱門搜尋建議
     .accesskey = t
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = 來自 { -brand-short-name } 的建議
+addressbar-locbar-suggest-nonsponsored-desc = 取得您搜尋內容的相關建議。
+addressbar-locbar-suggest-sponsored-option =
+    .label = 來自贊助商的建議
+addressbar-locbar-suggest-sponsored-desc = 讓贊助商偶爾顯示廣告，支持 { -brand-short-name } 的發展。
 addressbar-quickactions-learn-more = 了解更多
+addressbar-dismissed-suggestions-label = 忽略的建議
+addressbar-restore-dismissed-suggestions-description = 還原顯示被忽略的贊助商與 { -brand-short-name } 建議。
+addressbar-restore-dismissed-suggestions-button =
+    .label = 還原
 
 ## Privacy Section - Content Blocking
 
@@ -1414,23 +1443,16 @@ httpsonly-header = 純 HTTPS 模式
 httpsonly-description3 = 僅允許對網站使用安全連線。{ -brand-short-name } 會在進行不安全連線前先詢問。
 httpsonly-learn-more2 = 純 HTTPS 模式的運作原理是什麼？
 httpsonly-description = HTTPS 讓您與要造訪的網站間，能夠有安全而加密過的連線。大部分的網站都支援 HTTPS，開啟純 HTTPS 模式後，{ -brand-short-name } 就會將所有的連線都升級為 HTTPS 連線。
-httpsonly-description2 = { -brand-short-name } 會以安全、加密過的方式連線到您要造訪的網站。開啟純 HTTPS 模式後，若遇到不安全連線，{ -brand-short-name } 會警告您。
 httpsonly-learn-more = 了解更多
 httpsonly-radio-enabled =
     .label = 在所有視窗都開啟純 HTTPS 模式
-httpsonly-radio-enabled2 =
-    .label = 在所有視窗都只使用 HTTPS 連線
 httpsonly-radio-enabled-pbm =
     .label = 僅在隱私瀏覽視窗開啟純 HTTPS 模式
 httpsonly-radio-disabled3 =
     .label = 不要開啟純 HTTPS 模式
     .description = { -brand-short-name } 可能還是會將某些連線升級為 HTTPS 連線
-httpsonly-radio-enabled-pbm2 =
-    .label = 在隱私視窗僅使用 HTTPS 連線
 httpsonly-radio-disabled =
     .label = 不開啟純 HTTPS 模式
-httpsonly-radio-disabled2 =
-    .label = 優先使用 HTTPS 連線，但也允許不安全的連線
 
 ## DoH Section
 

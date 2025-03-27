@@ -340,7 +340,7 @@ onboarding-device-migration-primary-button-label = Entrar
 ## Add-ons Picker screen
 
 amo-picker-title = Personalize o seu { -brand-short-name }
-amo-picker-subtitle = As extensões funcionam como aplicações para o seu navegador, permitindo-lhe proteger as suas palavras-passe, descarregar vídeos, descobrir promoções, bloquear anúncios incómodos, modificar a aparência do seu navegador, entre outras funcionalidades.
+amo-picker-subtitle = As extensões funcionam como aplicações para o seu navegador, permitindo-lhe proteger as suas palavras-passe, transferir vídeos, descobrir promoções, bloquear anúncios incómodos, modificar o aspeto do seu navegador, entre outras funcionalidades.
 amo-picker-install-button-label = Adicionar ao { -brand-short-name }
 amo-picker-install-complete-label = Instalado
 amo-picker-collection-link = Explorar mais extras
@@ -443,9 +443,12 @@ onboarding-checklist-sign-up = Registar ou iniciar sessão na sua conta
 
 tab-groups-onboarding-feature-callout-title = Grupos de separadores: menos confusão, mais concentração
 tab-groups-onboarding-feature-callout-subtitle = Organize-se arrastando um separador sobre o outro para criar o seu primeiro grupo.
-tab-groups-onboarding-create-group-title = Encontre os seus grupos abertos na barra de separadores ou ao procurar pelos mesmos na barra de endereços.
+tab-groups-onboarding-create-group-title-2 = Encontre os seus grupos de separadores a qualquer momento aqui.
+tab-groups-onboarding-create-group-no-alltabs-button-title = Encontre os seus grupos ao procurar pelos mesmos na barra de endereço.
+tab-groups-onboarding-saved-groups-title-2 = Quando fecha um grupo de separadores, pode reabri-lo aqui a qualquer momento.
+tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Encontre os seus grupos fechados ao procurar pelos mesmos na barra de endereço.
+tab-groups-onboarding-session-restore-title = Reabra os seus grupos de separadores a qualquer momento aqui.
 tab-groups-onboarding-saved-groups-title = Se fechar um grupo de separadores, pode reabri-lo aqui a qualquer momento.
-tab-groups-onboarding-saved-groups-no-alltabs-button-title = Encontre os seus grupos de separadores abertos ou fechados a qualquer momento, pesquisando na barra de endereços.
 tab-groups-onboarding-dismiss = Ok
 
 ## Multi Profiles feature onboarding messages
@@ -465,3 +468,5 @@ desktop-to-mobile-headline = Transferir, sincronizar e pronto!
 desktop-to-mobile-subtitle = Digitalize o código QR para transferir o { -brand-product-name } para dispositivos móveis. Depois de instalado, selecione “Sincronizar com o telemóvel” para aceder às suas palavras-passe, marcadores e muito mais, em qualquer lugar.
 dismiss-button-label = Dispensar
 sync-to-mobile-button-label = Sincronizar com o telemóvel
+desktop-to-mobile-qr-code-alt =
+    .aria-label = Código QR para transferir o { -brand-product-name } para dispositivos móveis

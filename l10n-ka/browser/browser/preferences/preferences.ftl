@@ -148,6 +148,11 @@ preferences-data-migration-description = გადმოიტანეთ ს�
 preferences-data-migration-button =
     .label = მონაცემთა გადმოტანა
     .accesskey = ტ
+preferences-profiles-header = პროფილები
+preferences-manage-profiles-description = თითოეულ პროფილს დათვალიერების განცალკევებული მონაცემები და პარამეტრები აქვს, მათ შორის ისტორია, პაროლები და სხვ.
+preferences-manage-profiles-learn-more = ვრცლად
+preferences-manage-profiles-button =
+    .label = პროფილების მართვა
 tabs-group-header = ჩანართები
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab წრიულად გადართვა ჩანართებზე ბოლო გამოყენების რიგითობით.
@@ -266,6 +271,17 @@ preferences-web-appearance-override-warning2 =
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = გააფორმეთ { -brand-short-name } <a data-l10n-name="themes-link">გაფართოებებისა და თემების</a> განყოფილებიდან
+preferences-contrast-control-header = გამოკვეთილობის მართვა
+preferences-contrast-control-description = საიტებს გააჩნია სხვადასხვა სახის წინა და ფონური ფერები. მომართეთ { -brand-short-name }, რომ ერთი და იგივე ფერები გამოიყენოს საიტებზე კითხვის გასაიოლებლად.
+preferences-contrast-control-use-platform-settings =
+    .label = თვითშერჩევა (სისტემის მიხედვით)
+    .accesskey = ვ
+preferences-contrast-control-off =
+    .label = გამორთ.
+    .accesskey = ო
+preferences-contrast-control-custom =
+    .label = მორგებული
+    .accesskey = რ
 preferences-colors-header = ფერები
 preferences-colors-description = ყოველთვის ჩანაცვლდეს ნაწერის, საიტის ფონისა და ბმულების გაფორმება იმ ნაგულისხმევი ფერებით, რომელთაც { -brand-short-name } იყენებს.
 preferences-colors-manage-button =
@@ -589,7 +605,7 @@ home-prefs-shortcuts-header =
     .label = მალსახმობები
 home-prefs-shortcuts-description = საიტები, რომლებსაც ინახავთ ან სტუმრობთ
 home-prefs-shortcuts-by-option-sponsored =
-    .label = დამკვეთის მალსახმობები
+    .label = მალსახმობები დამკვეთებისგან
 
 ## Home Section - Firefox Home Content Customization
 
@@ -604,7 +620,7 @@ home-prefs-recommended-by-description-generic = გამორჩეული �
 
 home-prefs-recommended-by-learn-more = როგორ მუშაობს
 home-prefs-recommended-by-option-sponsored-stories =
-    .label = ამბები დამკვეთისგან
+    .label = ამბები დამკვეთებისგან
 home-prefs-recommended-by-option-recent-saves =
     .label = ბოლოს შენახულის ჩვენება
 home-prefs-highlights-option-visited-pages =
@@ -748,7 +764,7 @@ sync-profile-picture-with-alt =
     .tooltiptext = პროფილის სურათის შეცვლა
     .alt = პროფილის სურათის შეცვლა
 sync-profile-picture-account-problem =
-    .alt = ანგარიშის ახალი სურათი
+    .alt = ანგარიშის პროფილის სურათი
 fxa-login-rejected-warning =
     .alt = გაფრთხილება
 sync-sign-out =
@@ -1122,6 +1138,13 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = მისამართების ველი
 addressbar-suggest = შემოთავაზებები მისამართების ველით სარგებლობისას
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = მისამართების ველი — { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
+addressbar-suggest-firefox-suggest = მიუთითეთ შემოთავაზებების სახეობა, რომელიც გამოჩნდება მისამართების ველში.
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = ვრცლად
 addressbar-locbar-history-option =
     .label = დათვალიერების ისტორია
     .accesskey = ი
@@ -1154,7 +1177,18 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = ხშირად მოძიებულის შემოთავაზებები
     .accesskey = ხ
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = გთავაზობთ { -brand-short-name }
+addressbar-locbar-suggest-nonsponsored-desc = შემოთავაზებები ვებსივრციდან თქვენ მიერ მოძიებულის შესაბამისად.
+addressbar-locbar-suggest-sponsored-option =
+    .label = შემოთავაზებები დამკვეთებისგან
+addressbar-locbar-suggest-sponsored-desc = თანადგომისთვის იხილეთ შემოთავაზებები დამკვეთებისგან, { -brand-short-name } დროდადრო რომ მოგაწვდით
 addressbar-quickactions-learn-more = ვრცლად
+addressbar-dismissed-suggestions-label = შეთავაზებების აცილება
+addressbar-restore-dismissed-suggestions-description = აცილებული შემოთავაზებების დაბრუნება, რომელთაც გაწვდით დამკვეთები და { -brand-short-name }.
+addressbar-restore-dismissed-suggestions-button =
+    .label = დაბრუნება
 
 ## Privacy Section - Content Blocking
 
@@ -1324,7 +1358,7 @@ collection-privacy-notice = პირადი მონაცემების
 collection-health-report-telemetry-disabled = თქვენ გააუქმეთ ნებართვა და შედეგად { -vendor-short-name } ვეღარ შეძლებს ტექნიკური და გამოყენების მონაცემების აღრიცხვას. აქამდე შეგროვებული ყველა მონაცემი წაიშლება 30 დღეში.
 collection-health-report-telemetry-disabled-link = ვრცლად
 collection-usage-ping =
-    .label = გაეგზავნოს დღიური მოხმარება უწყება { -vendor-short-name }-ს
+    .label = გაეგზავნოს დღიური მოხმარების უწყება { -vendor-short-name }-ს
     .accesskey = ზ
 collection-usage-ping-description = ამით { -vendor-short-name } მიახლოებით ითვლის მოქმედ მომხმარებლებს.
 collection-health-report2 =
@@ -1421,27 +1455,20 @@ httpsonly-header = მხოლოდ-HTTPS-რეჟიმი
 httpsonly-description3 = მხოლოდ დაცული კავშირის მქონე საიტებთან წვდომა. { -brand-short-name } ნებართვას მოითხოვს დაუცველი კავშირის დამყარებამდე.
 httpsonly-learn-more2 = როგორ მუშაობს მხოლოდ-HTTPS
 httpsonly-description = HTTPS საშუალებას იძლევა, რომ { -brand-short-name } უსაფრთხოდ და მონაცემთა დაშიფვრით დაუკავშირდეს საიტს, რომელსაც ეწვევით. უმეტეს ვებსაიტზე HTTPS მხარდაჭერილია და როცა მხოლოდ-HTTPS-რეჟიმი ჩართულია, { -brand-short-name } ყველა კავშირს ატარებს HTTPS-ით.
-httpsonly-description2 = { -brand-short-name } ქმნის დაცულ და დაშიფრულ კავშირებს მონახულებულ საიტებთან. { -brand-short-name } გაგაფრთხილებთ, თუ კავშირი დაუცველი იქნება, როცა ჩართულია მხოლოდ-HTTPS.
 httpsonly-learn-more = ვრცლად
 httpsonly-radio-enabled =
     .label = მხოლოდ-HTTPS-რეჟიმი ყველა ფანჯარაში
-httpsonly-radio-enabled2 =
-    .label = მხოლოდ HTTPS ყველა ფანჯარაში
 httpsonly-radio-enabled-pbm =
     .label = მხოლოდ-HTTPS-რეჟიმი პირად ფანჯრებში
 httpsonly-radio-disabled3 =
     .label = არ ამოქმედდეს მხოლოდ-HTTPS-რეჟიმი
     .description = { -brand-short-name } ზოგ კავშირს მაინც გადაიყვანს დაცულზე
-httpsonly-radio-enabled-pbm2 =
-    .label = მხოლოდ HTTPS პირად ფანჯრებში
 httpsonly-radio-disabled =
     .label = მხოლოდ-HTTPS-რეჟიმის გარეშე
-httpsonly-radio-disabled2 =
-    .label = ჯერ მოისინჯოს HTTPS, მაგრამ ნება მიეცეს კავშირებს, რომლებიც დაუცველია
 
 ## DoH Section
 
-preferences-doh-header = DNS-ის HTTPS-ით გადაცემა
+preferences-doh-header = DNS-მოთხოვნა HTTPS-ით
 preferences-doh-description = საიტთა სახელების გადამყვანი (DNS) მომსახურების HTTPS-ით გატარებისას საიტის მისამართის მოთხოვნები იგზავნება დაშიფრული არხით, შედეგად იქმნება დაცული DNS და გარეშე პირებს უძნელდებათ გაარკვიონ, რომელ ვებსაიტებთან ცდილობთ წვდომას.
 preferences-doh-description2 = საიტთა სახელების გადამყვანი (DNS) მომსახურების HTTPS-ით გატარებისას საიტის მისამართის მოთხოვნები იგზავნება დაშიფრული არხით, შედეგად იქმნება დაცული DNS და გარეშე პირებს უძნელდებათ გაარკვიონ, რომელ ვებსაიტებთან ცდილობთ წვდომას.
 # Variables:
@@ -1460,7 +1487,7 @@ preferences-doh-status-disabled = გამორთ.
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 preferences-doh-status-not-active = უქმი ({ $reason })
 preferences-doh-group-message = დაცული DNS:
-preferences-doh-group-message2 = DNS-ის გადაცემა HTTPS-ით:
+preferences-doh-group-message2 = ჩაირთოს DNS-მოთხოვნა HTTPS-ით:
 preferences-doh-expand-section =
     .tooltiptext = ვრცლად
 preferences-doh-setting-default =

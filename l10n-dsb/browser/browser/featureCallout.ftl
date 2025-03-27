@@ -59,12 +59,45 @@ split-dismiss-button-dont-show-option-label = Toś to pórucenje wěcej njepokaz
 split-dismiss-button-show-fewer-option-label = Mjenjej pórucenjow pokazaś
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Nastajenja zastojaś
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Toś to pórucenje wěcej njepokazaś
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Mjenjej pórucenjow pokazaś
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Nastajenja zastojaś
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Titele rejtarikow w bocnicy pokazaś
 sidebar-button-callout-subtitle = Wužywajśo tłocašk bocnice, aby bocnicu pokazał, aby titele rejtarikow wiźeł.
 sidebar-button-callout-vertical-tabs = Aby swóje rejtariki pokazał, wubjeŕśo tłocašk bocnice w symbolowej rědce.
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = Z pśewjele rejtarikami zasypany?
+vertical-tabs-callout-1-subtitle = Wopytajśo našo wugótowanje wertikalnych rejtarikow, aby swóju lisćinu rejtarikow malsnje scannował. Jěsne testarje rozpšawjaju, až se lěpjej organizěrowane cuju. Móžośo kuždy cas pśeměniś.
+vertical-tabs-callout-1-cta-button = Wopytajśo wertikalne rejtariki
+vertical-tabs-callout-2-cta-button = Něnto wopytaś
+vertical-tabs-callout-2-title = Maśo wjele rejtarikow wócynjone? Wopytajśo wertikalne rejtariki.
+vertical-tabs-callout-2-subtitle = Toś to wugótowanje wam malsne scannowanje wašeje lisćiny rejtarikow wólažcujo. Mimo togo móžośo šyrokosć pśiměriś, aby wy wěcej abo mjenjej wót titelow rejtarikow wiźeł.
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = Zgubujośo ceru swójich wažnych rejtarikow?
+sidebar-pins-callout-subtitle = Wopytajśo je pśipněś, což je górjejce w swójej lisćinje rejtarikow wóstajijo. Klikniśo z pšaweju tastu na rejtarik, kótaryž cośo pśipněś a wubjeŕśo pón Rejtarik pśipněś.
+sidebar-pins-callout-cta-button = Rejtarik pśipěś
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = Bocnica: wašo městno za rědy a rejtariki
+sidebar-customization-callout-1-subtitle = Z bocnicu { -brand-product-name } maśo malsny pśistup k swójej pśeglědowańskej historiji, rejtariki z drugich rědow a chatbot KI – wšykno, bźez togo, aby musał swój głowny naglěd spušćiś.
+sidebar-customization-callout-callout-button = Bocnicu pśiměriś
+sidebar-customization-callout-dismiss-button = Bocnicu schowaś
+sidebar-customization-callout-2-title = Pśiswójśo sebje bocnicu { -brand-product-name }
+sidebar-customization-callout-2-subtitle = Pśidajśo a wótwónoźćo rědy. Stajśo swóje rejtariki do bocnice. Wopytajśo chatbot KI. Kak swóju bocnicu pśiměrjujośo, wót was wótwisujo.
 
 ## Sidebar Callout Survey Strings
 

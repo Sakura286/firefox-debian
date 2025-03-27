@@ -274,6 +274,17 @@ preferences-web-appearance-override-warning2 =
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Кіруйце тэмамі { -brand-short-name } у <a data-l10n-name="themes-link">пашырэннях і тэмах</a>
+preferences-contrast-control-header = Рэгуляванне кантрасту
+preferences-contrast-control-description = Сайты маюць разнастайныя колеры пярэдняга плана і фону. Наладзьце { -brand-short-name } на выкарыстанне аднолькавых колераў на вэб-сайтах для паляпшэння чытальнасці.
+preferences-contrast-control-use-platform-settings =
+    .label = Аўтаматычнае (выкарыстоўваць налады сістэмы)
+    .accesskey = А
+preferences-contrast-control-off =
+    .label = Выключана
+    .accesskey = В
+preferences-contrast-control-custom =
+    .label = Уласнае
+    .accesskey = с
 preferences-colors-header = Колеры
 preferences-colors-description = Перавызначыць звычайныя колеры { -brand-short-name } для тэксту, фону вэб-сайтаў, і спасылак.
 preferences-colors-manage-button =
@@ -1131,6 +1142,13 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = Адрасны радок
 addressbar-suggest = Пры выкарыстанні адраснага радка, прапаноўваць
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = Адрасны радок — { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
+addressbar-suggest-firefox-suggest = Выберыце тып прапаноў, якія з'явяцца ў адрасным радку.
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = Даведацца больш
 addressbar-locbar-history-option =
     .label = Гісторыю аглядання
     .accesskey = Г
@@ -1163,7 +1181,18 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = Паказваць папулярныя пошукавыя прапановы
     .accesskey = п
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = Прапановы ад { -brand-short-name }
+addressbar-locbar-suggest-nonsponsored-desc = Атрымлівайце прапановы з інтэрнэту, звязаныя з вашым пошукам.
+addressbar-locbar-suggest-sponsored-option =
+    .label = Прапановы ад спонсараў
+addressbar-locbar-suggest-sponsored-desc = Падтрымлівайце { -brand-short-name } выпадковымі спонсарскімі прапановамі.
 addressbar-quickactions-learn-more = Падрабязней
+addressbar-dismissed-suggestions-label = Адхіленыя прапановы
+addressbar-restore-dismissed-suggestions-description = Аднавіць адхіленыя прапановы ад спонсараў і { -brand-short-name }.
+addressbar-restore-dismissed-suggestions-button =
+    .label = Аднавіць
 
 ## Privacy Section - Content Blocking
 
@@ -1430,23 +1459,16 @@ httpsonly-header = Рэжым толькі HTTPS
 httpsonly-description3 = Дазваляе толькі бяспечнае злучэнне з вэб-сайтамі. { -brand-short-name } спытае перад небяспечным злучэннем.
 httpsonly-learn-more2 = Як працуе «Толькі HTTPS»
 httpsonly-description = HTTPS забяспечвае бяспечнае зашыфраванае злучэнне паміж { -brand-short-name } і вэб-сайтамі, якія вы наведваеце. Большасць сайтаў падтрымліваюць HTTPS, і калі ўключаны рэжым толькі HTTPS, { -brand-short-name } пераключа ўсе злучэнні на HTTPS.
-httpsonly-description2 = { -brand-short-name } стварае бяспечныя і зашыфраваныя злучэнні з сайтамі, якія вы наведваеце. { -brand-short-name } будзе папярэджваць, калі злучэнне не з'яўляецца бяспечным пры ўключаным «Толькі HTTPS».
 httpsonly-learn-more = Даведацца больш
 httpsonly-radio-enabled =
     .label = Уключыць рэжым толькі HTTPS ва ўсіх вокнах
-httpsonly-radio-enabled2 =
-    .label = Ва ўсіх вокнах выкарыстоўваць толькі HTTPS
 httpsonly-radio-enabled-pbm =
     .label = Уключыць рэжым толькі HTTPS толькі ў прыватных вокнах
 httpsonly-radio-disabled3 =
     .label = Не ўключаць рэжым «Толькі HTTPS»
     .description = { -brand-short-name } можа ўсё роўна павысіць некаторыя злучэнні
-httpsonly-radio-enabled-pbm2 =
-    .label = У прыватных вокнах выкарыстоўваць толькі HTTPS
 httpsonly-radio-disabled =
     .label = Не ўключаць рэжым толькі HTTPS
-httpsonly-radio-disabled2 =
-    .label = Спрабаваць спачатку HTTPS, але дазваляць злучэнні, якія не з'яўляюцца бяспечнымі
 
 ## DoH Section
 

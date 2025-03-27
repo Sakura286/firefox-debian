@@ -148,6 +148,11 @@ preferences-data-migration-description = ייבוא סימניות, ססמאות
 preferences-data-migration-button =
     .label = ייבוא נתונים
     .accesskey = י
+preferences-profiles-header = פרופילים
+preferences-manage-profiles-description = לכל פרופיל יש נתוני גלישה והגדרות נפרדים, כולל היסטוריה, ססמאות ועוד.
+preferences-manage-profiles-learn-more = מידע נוסף
+preferences-manage-profiles-button =
+    .label = ניהול פרופילים
 tabs-group-header = לשוניות
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab מחליף את הלשוניות לפי סדר השימוש בהן
@@ -266,6 +271,17 @@ preferences-web-appearance-override-warning2 =
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = ניהול ערכות נושא של { -brand-short-name } ב<a data-l10n-name="themes-link">הרחבות וערכות נושא</a>
+preferences-contrast-control-header = בקרת ניגודיות
+preferences-contrast-control-description = לאתרים יש מגוון צבעי קדמה ורקע. ניתן להגדיר ל־{ -brand-short-name } להשתמש באותם צבעים באתרי אינטרנט לשיפור יכולת הקריאה.
+preferences-contrast-control-use-platform-settings =
+    .label = אוטומטי (שימוש בהגדרות מערכת)
+    .accesskey = א
+preferences-contrast-control-off =
+    .label = כבוי
+    .accesskey = כ
+preferences-contrast-control-custom =
+    .label = התאמה אישית
+    .accesskey = ה
 preferences-colors-header = צבעים
 preferences-colors-description = דריסת צבעי ברירת המחדל של { -brand-short-name } עבור טקסט, רקעי אתרים וקישורים.
 preferences-colors-manage-button =
@@ -1119,6 +1135,13 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = שורת כתובת
 addressbar-suggest = כאשר משתמשים בסרגל החיפוש, יוצגו המלצות עבור
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = שורת הכתובת - { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
+addressbar-suggest-firefox-suggest = ניתן לבחור את סוג ההצעות המופיעות בשורת הכתובת.
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = מידע נוסף
 addressbar-locbar-history-option =
     .label = היסטוריית גלישה
     .accesskey = ג
@@ -1151,7 +1174,18 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = הצגת הצעות חיפוש פופולריים
     .accesskey = פ
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = הצעות מ־{ -brand-short-name }
+addressbar-locbar-suggest-nonsponsored-desc = קבלת הצעות מהאינטרנט הקשורות לחיפוש שלך.
+addressbar-locbar-suggest-sponsored-option =
+    .label = הצעות מנותני חסות
+addressbar-locbar-suggest-sponsored-desc = תמיכה ב־{ -brand-short-name } עם הצעות ממומנות מדי פעם.
 addressbar-quickactions-learn-more = מידע נוסף
+addressbar-dismissed-suggestions-label = הצעות שנדחו
+addressbar-restore-dismissed-suggestions-description = שחזור הצעות שנדחו מנותני חסות ומ־{ -brand-short-name }.
+addressbar-restore-dismissed-suggestions-button =
+    .label = שחזור
 
 ## Privacy Section - Content Blocking
 
@@ -1417,23 +1451,16 @@ httpsonly-header = מצב HTTPS בלבד
 httpsonly-description3 = מאפשר רק חיבורים מאובטחים לאתרי אינטרנט. { -brand-short-name } ישאל לפני התחברות באמצעות חיבור לא מאובטח.
 httpsonly-learn-more2 = כיצד עובד מצב HTTPS בלבד
 httpsonly-description = ‏HTTPS מספק חיבור מאובטח ומוצפן בין { -brand-short-name } לבין האתרים שמבקרים בהם. רוב האתרים תומכים ב־HTTPS, ואם מצב HTTPS בלבד מופעל, { -brand-short-name } ישדרג את כל החיבורים ל־HTTPS.
-httpsonly-description2 = ‏{ -brand-short-name } יוצר חיבורים מאובטחים ומוצפנים לאתרים שנכנסים אליהם. { -brand-short-name } יזהיר אותך אם החיבור אינו מאובטח כאשר מצב HTTPS בלבד מופעל.
 httpsonly-learn-more = מידע נוסף
 httpsonly-radio-enabled =
     .label = הפעלת מצב HTTPS בלבד בכל החלונות
-httpsonly-radio-enabled2 =
-    .label = להשתמש ב־HTTPS בלבד בכל החלונות
 httpsonly-radio-enabled-pbm =
     .label = הפעלת מצב HTTPS בלבד אך ורק בחלונות פרטיים
 httpsonly-radio-disabled3 =
     .label = לא להפעיל מצב HTTPS בלבד
     .description = ‏ייתכן ש־{ -brand-short-name } עדיין ישדרג חלק מהחיבורים
-httpsonly-radio-enabled-pbm2 =
-    .label = להשתמש ב־HTTPS בלבד בחלונות פרטיים
 httpsonly-radio-disabled =
     .label = לא להפעיל מצב HTTPS בלבד
-httpsonly-radio-disabled2 =
-    .label = לנסות תחילה את HTTPS, אבל לאפשר חיבורים שאינם מאובטחים
 
 ## DoH Section
 

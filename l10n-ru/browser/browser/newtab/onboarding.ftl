@@ -445,9 +445,12 @@ onboarding-checklist-sign-up = Зарегистрируйтесь или вой�
 
 tab-groups-onboarding-feature-callout-title = Попробуйте группы вкладок — меньше беспорядка, больше внимания
 tab-groups-onboarding-feature-callout-subtitle = Наведите порядок, перетащив одну вкладку на другую, чтобы создать свою первую группу.
-tab-groups-onboarding-create-group-title = Находите открытые группы на панели вкладок или выполнив поиск в адресной строке.
+tab-groups-onboarding-create-group-title-2 = Найдите здесь свои группы вкладок в любое время.
+tab-groups-onboarding-create-group-no-alltabs-button-title = Находите свои группы, совершая их поиск в адресной строке.
+tab-groups-onboarding-saved-groups-title-2 = Когда вы закрываете группу вкладок, вы можете в любое время восстановить её здесь.
+tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Найдите свои закрытые группы, выполнив поиск в адресной строке.
+tab-groups-onboarding-session-restore-title = Восстанавливайте здесь ваши группы вкладок в любое время.
 tab-groups-onboarding-saved-groups-title = Если вы закрыли группу вкладок, вы можете в любое время открыть её здесь.
-tab-groups-onboarding-saved-groups-no-alltabs-button-title = Находите открытые или закрытые группы вкладок в любое время, выполнив поиск в адресной строке.
 tab-groups-onboarding-dismiss = OK
 
 ## Multi Profiles feature onboarding messages

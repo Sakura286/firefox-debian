@@ -118,6 +118,9 @@ newtab-menu-archive-pocket = Архивирај у { -pocket-brand-name(case: "l
 newtab-menu-show-privacy-info = Наши спонзори и ваша приватност
 newtab-menu-about-fakespot = О { -fakespot-brand-name }-у
 
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
 newtab-privacy-modal-button-done = Готово
@@ -252,7 +255,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = Хвала. Ваше повратне информације помоћи ће нам да побољшамо предлоге.
-newtab-toast-thumbs-up-or-down = Хвала. Ваше повратне информације помоћи ће нам да побољшамо предлоге.
 newtab-toast-dismiss-button =
     .title = Одбаци
     .aria-label = Одбаци

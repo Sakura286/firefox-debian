@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = Чат-бот з ШІ
 menu-view-review-checker =
     .label = Засіб перевірки відгуків
+menu-view-contextual-password-manager =
+    .label = Паролі
 sidebar-options-menu-button =
     .title = Відкрити меню
 
@@ -44,24 +46,23 @@ sidebar-customize-extensions-header = Розширення бічної пане
 sidebar-customize-firefox-tools-header =
     .label = Інструменти { -brand-product-name }
 sidebar-customize-firefox-settings = Керувати налаштуваннями { -brand-short-name }
-sidebar-position-left =
-    .label = Показати ліворуч
-sidebar-position-right =
-    .label = Показати праворуч
 sidebar-vertical-tabs =
     .label = Вертикальні вкладки
-sidebar-horizontal-tabs =
-    .label = Горизонтальні вкладки
-sidebar-customize-tabs-header =
-    .label = Налаштування вкладок
-sidebar-customize-button-header =
-    .label = Кнопка бічної панелі
-sidebar-customize-position-header =
-    .label = Розташування бічної панелі
-sidebar-visibility-setting-always-show =
-    .label = Розгорнути та згорнути бічну панель
-sidebar-visibility-setting-hide-sidebar =
-    .label = Показати та приховати бічну панель
+sidebar-settings =
+    .label = Налаштування бічної панелі
+sidebar-hide-tabs-and-sidebar =
+    .label = Приховати вкладки та бічну панель
+sidebar-show-on-the-right =
+    .label = Перемістити бічну панель вправо
+sidebar-show-on-the-left =
+    .label = Перемістити бічну панель вліво
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = Розгортати бічну панель при наведенні
+expand-on-hover-message =
+    .heading = Незабаром з'явиться розкриття при наведенні
+    .message = У майбутньому оновленні ви зможете розгортати бічну панель, навівши на неї курсор.
 
 ## Labels for sidebar context menu items
 
@@ -79,6 +80,12 @@ sidebar-context-menu-bookmark-tab =
     .label = Додати вкладку до закладок…
 sidebar-context-menu-copy-link =
     .label = Копіювати посилання
+sidebar-context-menu-hide-sidebar =
+    .label = Приховати бічну панель
+sidebar-context-menu-enable-vertical-tabs =
+    .label = Увімкнути вертикальні вкладки
+sidebar-context-menu-customize-sidebar =
+    .label = Налаштувати бічну панель
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
@@ -103,6 +110,8 @@ sidebar-menu-customize-label =
     .label = Налаштувати бічну панель
 sidebar-menu-review-checker-label =
     .label = Засіб перевірки відгуків
+sidebar-menu-contextual-password-manager-label =
+    .label = Паролі
 
 ## Tooltips for sidebar menu items.
 
@@ -122,14 +131,16 @@ sidebar-menu-open-bookmarks-tooltip = Відкрити закладки ({ $shor
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-close-bookmarks-tooltip = Закрити закладки ({ $shortcut })
-sidebar-menu-open-ai-chatbot-tooltip = Відкрити чат-бот з ШІ
-sidebar-menu-close-ai-chatbot-tooltip = Закрити чат-бот з ШІ
 
 ## Tooltips displayed over the AI chatbot icon.
 ## Variables:
 ##   $shortcut (String) - The OS specific keyboard shortcut.
 ##   $provider (String) - The name of the AI chatbot provider (if available).
 
+sidebar-menu-open-ai-chatbot-tooltip-generic = Відкрити чат-бот з ШІ ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = Відкрити { $provider } ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = Закрити чат-бот з ШІ ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = Закрити { $provider } ({ $shortcut })
 
 ## Headings for sidebar menu panels.
 
@@ -141,6 +152,8 @@ sidebar-menu-syncedtabs-header =
     .heading = Вкладки з інших пристроїв
 sidebar-menu-bookmarks-header =
     .heading = Закладки
+sidebar-menu-cpm-header =
+    .heading = Паролі
 sidebar-panel-header-close-button =
     .tooltiptext = Закрити
 

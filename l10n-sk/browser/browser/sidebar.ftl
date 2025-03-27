@@ -46,10 +46,6 @@ sidebar-customize-extensions-header = Rozšírenia pre bočný panel
 sidebar-customize-firefox-tools-header =
     .label = Nástroje { -brand-product-name(case: "gen") }
 sidebar-customize-firefox-settings = Spravovať nastavenia { -brand-short-name(case: "gen") }
-sidebar-position-left =
-    .label = Zobraziť vľavo
-sidebar-position-right =
-    .label = Zobraziť vpravo
 sidebar-vertical-tabs =
     .label = Vertikálne karty
 sidebar-settings =
@@ -64,18 +60,9 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Po umiestnení kurzora myši rozbaliť bočný panel
-sidebar-horizontal-tabs =
-    .label = Karty v hornej časti
-sidebar-customize-tabs-header =
-    .label = Nastavenia kariet
-sidebar-customize-button-header =
-    .label = Tlačidlo na bočnom paneli
-sidebar-customize-position-header =
-    .label = Umiestnenie bočného panela
-sidebar-visibility-setting-always-show =
-    .label = Rozbaliť a zbaliť bočný panel
-sidebar-visibility-setting-hide-sidebar =
-    .label = Zobraziť a skryť bočný panel
+expand-on-hover-message =
+    .heading = Rozbalenie pri prejdení myšou už čoskoro
+    .message = V budúcich verziách budete môcť rozbaliť bočný panel prejdením kurzorom myši.
 
 ## Labels for sidebar context menu items
 
@@ -93,6 +80,12 @@ sidebar-context-menu-bookmark-tab =
     .label = Pridať kartu medzi záložky…
 sidebar-context-menu-copy-link =
     .label = Kopírovať odkaz
+sidebar-context-menu-hide-sidebar =
+    .label = Skryť bočný panel
+sidebar-context-menu-enable-vertical-tabs =
+    .label = Zapnúť vertikálne karty
+sidebar-context-menu-customize-sidebar =
+    .label = Prispôsobiť bočný panel
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
@@ -138,8 +131,6 @@ sidebar-menu-open-bookmarks-tooltip = Otvoriť záložky ({ $shortcut })
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-close-bookmarks-tooltip = Zavrieť záložky ({ $shortcut })
-sidebar-menu-open-ai-chatbot-tooltip = Otvoriť AI chatbota
-sidebar-menu-close-ai-chatbot-tooltip = Zavrieť AI chatbota
 
 ## Tooltips displayed over the AI chatbot icon.
 ## Variables:
@@ -154,7 +145,7 @@ sidebar-menu-close-ai-chatbot-provider-tooltip = Zavrieť { $provider } ({ $shor
 ## Headings for sidebar menu panels.
 
 sidebar-menu-customize-header =
-    .heading = Prispôsobiť bočný panel
+    .heading = Prispôsobenie bočného panela
 sidebar-menu-history-header =
     .heading = História
 sidebar-menu-syncedtabs-header =

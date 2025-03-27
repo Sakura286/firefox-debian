@@ -187,6 +187,15 @@ urlbar-result-menu-remove-from-history =
 urlbar-result-menu-tip-get-help =
     .label = Tuki
     .accesskey = T
+urlbar-result-menu-dismiss-suggestion =
+    .label = Hylkää tämä ehdotus
+    .accesskey = ä
+urlbar-result-menu-learn-more-about-firefox-suggest =
+    .label = Lisätietoja: { -firefox-suggest-brand-name }
+    .accesskey = L
+urlbar-result-menu-manage-firefox-suggest =
+    .label = Hallitse { -firefox-suggest-brand-name }ia
+    .accesskey = H
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -674,11 +683,6 @@ urlbar-result-action-copy-to-clipboard = Kopioi
 urlbar-result-action-calculator-result = = { $result }
 # The string returned for an undefined calculator result such as when dividing by 0
 urlbar-result-action-undefined-calculator-result = määrittämätön
-# Shows the result of a formula expression being calculated, to a maximum of 9 significant
-# digits. The last = sign will be shown as part of the result (e.g. "= 2").
-# Variables
-#  $result (String): the string representation for a formula result
-urlbar-result-action-calculator-result-2 = = { NUMBER($result, maximumSignificantDigits: 9) }
 # Shows the result of a formula expression being calculated, in scientific notation.
 # The last = sign will be shown as part of the result (e.g. "= 1.0e17").
 # Variables
@@ -964,6 +968,9 @@ panel-save-update-password = Salasana
 # "More" item in macOS share menu
 menu-share-more =
     .label = Lisää…
+menu-share-copy-link =
+    .label = Kopioi linkki
+    .accesskey = l
 ui-tour-info-panel-close =
     .tooltiptext = Sulje
 

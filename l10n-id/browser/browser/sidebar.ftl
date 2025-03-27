@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = Bot Obrolan AI
 menu-view-review-checker =
     .label = Pemeriksa Ulasan
+menu-view-contextual-password-manager =
+    .label = Sandi
 sidebar-options-menu-button =
     .title = Buka menu
 
@@ -44,24 +46,23 @@ sidebar-customize-extensions-header = Ekstensi bilah sisi
 sidebar-customize-firefox-tools-header =
     .label = Alat { -brand-product-name }
 sidebar-customize-firefox-settings = Kelola pengaturan { -brand-short-name }
-sidebar-position-left =
-    .label = Tampilkan di sebelah kiri
-sidebar-position-right =
-    .label = Tampilkan di sebelah kanan
 sidebar-vertical-tabs =
     .label = Tab vertikal
-sidebar-horizontal-tabs =
-    .label = Tab horizontal
-sidebar-customize-tabs-header =
-    .label = Pengaturan tab
-sidebar-customize-button-header =
-    .label = Tombol bilah samping
-sidebar-customize-position-header =
-    .label = Posisi bilah samping
-sidebar-visibility-setting-always-show =
-    .label = Bentangkan dan ciutkan bilah samping
-sidebar-visibility-setting-hide-sidebar =
-    .label = Tampilkan dan sembunyikan bilah samping
+sidebar-settings =
+    .label = Pengaturan bilah samping
+sidebar-hide-tabs-and-sidebar =
+    .label = Sembunyikan tab dan bilah samping
+sidebar-show-on-the-right =
+    .label = Pindahkan bilah samping ke kanan
+sidebar-show-on-the-left =
+    .label = Pindahkan bilah samping ke kiri
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = Bentangkan bilah samping saat sorot
+expand-on-hover-message =
+    .heading = Bentangkan saat sorot segera hadir
+    .message = Dalam pembaruan mendatang, Anda akan dapat memperluas bilah sisi saat mengarahkan kursor ke atasnya.
 
 ## Labels for sidebar context menu items
 
@@ -79,6 +80,12 @@ sidebar-context-menu-bookmark-tab =
     .label = Markahi Tab…
 sidebar-context-menu-copy-link =
     .label = Salin Tautan
+sidebar-context-menu-hide-sidebar =
+    .label = Sembunyikan Bilah Samping
+sidebar-context-menu-enable-vertical-tabs =
+    .label = Aktifkan Tab Vertikal
+sidebar-context-menu-customize-sidebar =
+    .label = Ubahsuai Bilah Sisi
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
@@ -103,6 +110,8 @@ sidebar-menu-customize-label =
     .label = Sesuaikan bilah sisi
 sidebar-menu-review-checker-label =
     .label = Pemeriksa Ulasan
+sidebar-menu-contextual-password-manager-label =
+    .label = Sandi
 
 ## Tooltips for sidebar menu items.
 
@@ -122,8 +131,6 @@ sidebar-menu-open-bookmarks-tooltip = Buka markah ({ $shortcut })
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-close-bookmarks-tooltip = Tutup markah ({ $shortcut })
-sidebar-menu-open-ai-chatbot-tooltip = Buka obrolan AI
-sidebar-menu-close-ai-chatbot-tooltip = Tutup obrolan AI
 
 ## Tooltips displayed over the AI chatbot icon.
 ## Variables:
@@ -145,6 +152,8 @@ sidebar-menu-syncedtabs-header =
     .heading = Tab dari perangkat lain
 sidebar-menu-bookmarks-header =
     .heading = Markah
+sidebar-menu-cpm-header =
+    .heading = Kata Sandi
 sidebar-panel-header-close-button =
     .tooltiptext = Tutup
 

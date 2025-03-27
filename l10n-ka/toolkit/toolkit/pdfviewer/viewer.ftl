@@ -316,6 +316,22 @@ pdfjs-highlight-floating-button1 =
     .title = მონიშვნა
     .aria-label = მონიშვნა
 pdfjs-highlight-floating-button-label = მონიშვნა
+pdfjs-editor-signature-button =
+    .title = ხელმოწერის დამატება
+pdfjs-editor-signature-button-label = ხელმოწერის დამატება
+
+## Default editor aria labels
+
+# “Highlight” is a noun, the string is used on the editor for highlights.
+pdfjs-editor-highlight-editor =
+    .aria-label = მონიშვნის ჩასწორება
+# “Drawing” is a noun, the string is used on the editor for drawings.
+pdfjs-editor-ink-editor =
+    .aria-label = ნახაზის ჩასწორება
+pdfjs-editor-signature-editor =
+    .aria-label = ხელმოწერის ჩასწორება
+pdfjs-editor-stamp-editor =
+    .aria-label = სურათის ჩასწორება
 
 ## Remove button for the various kind of editor.
 
@@ -345,6 +361,16 @@ pdfjs-editor-stamp-add-image-button-label = სურათის დამა�
 pdfjs-editor-free-highlight-thickness-input = სისქე
 pdfjs-editor-free-highlight-thickness-title =
     .title = სისქის შეცვლა წარწერის გარდა სხვა ნაწილების მონიშვნისას
+pdfjs-editor-add-signature-container =
+    .aria-label = ხელმოწერის მართვა და შენახული ხელმოწერები
+pdfjs-editor-signature-add-signature-button =
+    .title = ახალი ხელმოწერის დამატება
+pdfjs-editor-signature-add-signature-button-label = ახალი ხელმოწერის დამატება
+# Used on the button to use an already saved signature.
+# Variables:
+#   $description (String) - a string describing/labeling the signature.
+pdfjs-editor-add-saved-signature-button =
+    .title = შენახული ხელმოწერა: { $description }
 # .default-content is used as a placeholder in an empty text editor.
 pdfjs-free-text2 =
     .aria-label = ნაწერის ჩასწორება
@@ -570,12 +596,21 @@ pdfjs-editor-add-signature-error-close-button = დახურვა
 
 pdfjs-editor-add-signature-cancel-button = გაუქმება
 pdfjs-editor-add-signature-add-button = დამატება
+pdfjs-editor-edit-signature-update-button = განახლება
 
 ## Main menu for adding/removing signatures
 
+pdfjs-editor-delete-signature-button =
+    .title = ხელმოწერის მოცილება
+pdfjs-editor-delete-signature-button-label = ხელმოწერის მოცილება
+pdfjs-editor-delete-signature-button1 =
+    .title = შენახული ხელმოწერის მოცილება
+pdfjs-editor-delete-signature-button-label1 = შენახული ხელმოწერის მოცილება
 
 ## Editor toolbar
 
+pdfjs-editor-add-signature-edit-button-label = აღწერილობის ჩასწორება
 
 ## Edit signature description dialog
 
+pdfjs-editor-edit-signature-dialog-title = აღწერილობის ჩასწორება

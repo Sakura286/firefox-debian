@@ -124,6 +124,11 @@ newtab-menu-section-block = Манъ кардан
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow = Бекор кардани обуна аз мавзуъ
 
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+newtab-menu-manage-sponsored-content = Идоракунии муҳтавои сарпарастӣ
+newtab-menu-our-sponsors-and-your-privacy = Сарпарастони мо ва махфияти шумо
+
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
 newtab-privacy-modal-button-done = Тайёр
@@ -261,7 +266,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = Ташаккур. Фикру мулоҳизаҳои шумо ба мо барои беҳтар кардани навори хабарҳои шумо ёрӣ медиҳанд.
-newtab-toast-thumbs-up-or-down = Ташаккур. Фикру мулоҳизаҳои шумо ба мо барои беҳтар кардани навори хабарҳои шумо ёрӣ медиҳанд.
 newtab-toast-dismiss-button =
     .title = Нодида гузарондан
     .aria-label = Нодида гузарондан
@@ -382,6 +386,7 @@ newtab-wallpaper-starry-canyon = Шаби ситоразори кабуд
 newtab-wallpaper-suspension-bridge = Акси пули хокистариранги овезон дар давоми рӯз
 newtab-wallpaper-sand-dunes = Хомаҳои регии сафед
 newtab-wallpaper-palm-trees = Акси сиёҳи дарахтҳои ҷавзи ҳиндӣ дар соати тиллоӣ
+newtab-wallpaper-blue-flowers = Аксҳои наздиктарини гулҳо бо гулбаргҳои кабуд дар гулгулшукуфоӣ
 newtab-wallpaper-forest-trees = Дарахтҳои бо туман пӯшидашуда
 # Variables
 #   $author_string (String) - The name of the creator of the photo.

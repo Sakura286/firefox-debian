@@ -124,6 +124,11 @@ newtab-menu-section-block = Blokkearje
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow = Underwerp net mear folgje
 
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+newtab-menu-manage-sponsored-content = Sponsore ynhâld beheare
+newtab-menu-our-sponsors-and-your-privacy = Us sponsors en jo privacy
+
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
 newtab-privacy-modal-button-done = Dien
@@ -263,7 +268,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = Tank. Jo feedback sil ús helpe om jo feed te ferbetterjen.
-newtab-toast-thumbs-up-or-down = Tank. Jo feedback sil ús helpe om jo feed te ferbetterjen.
 newtab-toast-dismiss-button =
     .title = Slute
     .aria-label = Slute
@@ -316,6 +320,12 @@ newtab-custom-settings = Mear ynstellingen beheare
 
 newtab-wallpaper-title = Eftergrûnen
 newtab-wallpaper-reset = Standertwearden
+newtab-wallpaper-upload-image = In ôfbylding oplade
+newtab-wallpaper-custom-color = Kies in kleur
+# Variables
+#   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
+newtab-wallpaper-error-max-file-size = De ôfbylding giet oer de limyt fan { $file_size } MB. Probearje in lytser bestân op te laden.
+newtab-wallpaper-error-file-type = Wy koene jo bestân net oplade. Probearje it nochris mei in oar bestânstype.
 newtab-wallpaper-light-red-panda = Reade panda
 newtab-wallpaper-light-mountain = Wite berch
 newtab-wallpaper-light-sky = Himel mei pearze en rôze wolken
@@ -359,6 +369,10 @@ newtab-wallpaper-abstract-purple = Pearze foarmen
 newtab-wallpaper-abstract-orange = Oranje foarmen
 newtab-wallpaper-gradient-orange = Ferrin oranje en rôze
 newtab-wallpaper-abstract-blue-purple = Blauwe en pearze foarmen
+newtab-wallpaper-abstract-white-curves = Wyt mei arsearre rûningen
+newtab-wallpaper-abstract-purple-green = Pears en griene ljochtgradiïnt
+newtab-wallpaper-abstract-blue-purple-waves = Blauwe en pearze golvjende foarmen
+newtab-wallpaper-abstract-black-waves = Swarte golvjende foarmen
 
 ## Celestial
 
@@ -369,6 +383,13 @@ newtab-wallpaper-storm-sky = Tongerloft
 newtab-wallpaper-sky-with-pink-clouds = Loft mei rôze wolken
 newtab-wallpaper-red-panda-yawns-in-a-tree = Reade panda gappet yn in beam
 newtab-wallpaper-white-mountains = Wite bergen
+newtab-wallpaper-hot-air-balloons = Hjitteluchtballonnen in ferskate kleuren oerdeis
+newtab-wallpaper-starry-canyon = Blauwe stjerrenacht
+newtab-wallpaper-suspension-bridge = Foto’s fan in folsleine hingbrêge oerdeis
+newtab-wallpaper-sand-dunes = Wite sândunen
+newtab-wallpaper-palm-trees = Silhûet fan kokospalms wylst gouden oere
+newtab-wallpaper-blue-flowers = Close-upfotografy fan blauwe blommen yn bloei
+newtab-wallpaper-forest-trees = Beammen bedekt mei mist
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
@@ -386,6 +407,16 @@ feature-highlight-wallpaper =
 
 ## Celestial
 
+# “Celestial” referring to astronomy; positioned in or relating to the sky,
+# or outer space as observed in astronomy.
+# Not to be confused with religious definition of the word.
+newtab-wallpaper-category-title-celestial = Kosmysk
+newtab-wallpaper-celestial-lunar-eclipse = Moannefertsjustering
+newtab-wallpaper-celestial-earth-night = Nachtfoto fan in lege baan om de ierde út
+newtab-wallpaper-celestial-starry-sky = Stjerrehimel
+newtab-wallpaper-celestial-eclipse-time-lapse = Time-lapse fan moannefertsjustering
+newtab-wallpaper-celestial-black-hole = Yllustraasje fan in swart-gatstjerrestelsel
+newtab-wallpaper-celestial-river = Satellytfoto fan rivier
 
 ## New Tab Weather
 
@@ -481,13 +512,22 @@ newtab-section-confirm-block-section-p1 = Binne jo wis dat jo dizze seksje blokk
 newtab-section-confirm-block-section-p2 = Blokkearre seksje sil net mear yn jo feed. ferskine
 newtab-section-block-section-button = Dizze seksje blokkearje
 newtab-section-cancel-button = No net
+newtab-section-confirm-block-topic-p1 = Binne jo wis dat jo dit ûnderwerp blokkearje wolle?
+newtab-section-confirm-block-topic-p2 = Blokkearre ûnderwerpen ferskine net mear yn jo feed.
+# Variables:
+#   $topic (string) - Name of topic that user is blocking
+newtab-section-block-topic-button = { $topic } blokkearje
 
 ## Panel in the Customize menu section to manage followed and blocked topics
 
 newtab-section-mangage-topics-title = Underwerpen
+newtab-section-manage-topics-button-v2 =
+    .label = Underwerpen beheare
+newtab-section-mangage-topics-followed-topics = Folge
 newtab-section-mangage-topics-button =
     .label = Folge en blokkearre ûnderwerpen
 newtab-section-mangage-topics-followed-topics-subtitle = Folge ûnderwerpen
 newtab-section-mangage-topics-followed-topics-empty-state = Jo hawwe noch gjin ûnderwerpen folge.
+newtab-section-mangage-topics-blocked-topics = Blokkearre
 newtab-section-mangage-topics-blocked-topics-subtitle = Blokkearre ûnderwerpen
 newtab-section-mangage-topics-blocked-topics-empty-state = Jo hawwe noch gjin ûnderwerpen blokkearre.

@@ -148,6 +148,11 @@ preferences-data-migration-description = นำเข้าที่คั่น
 preferences-data-migration-button =
     .label = นำเข้าข้อมูล
     .accesskey = น
+preferences-profiles-header = โปรไฟล์
+preferences-manage-profiles-description = แต่ละโปรไฟล์จะมีข้อมูลการเรียกดูและการตั้งค่าแยกจากกัน รวมถึงประวัติ รหัสผ่าน และอื่นๆ
+preferences-manage-profiles-learn-more = เรียนรู้เพิ่มเติม
+preferences-manage-profiles-button =
+    .label = จัดการโปรไฟล์
 tabs-group-header = แท็บ
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab เพื่อสลับเปลี่ยนแท็บตามลำดับที่ใช้ล่าสุด
@@ -254,6 +259,17 @@ preferences-web-appearance-override-warning2 =
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = จัดการชุดตกแต่งของ { -brand-short-name } ใน <a data-l10n-name="themes-link">ส่วนขยายและชุดตกแต่ง</a>
+preferences-contrast-control-header = การควบคุมความคมชัด
+preferences-contrast-control-description = เว็บไซต์ใช้สีพื้นหน้าและพื้นหลังที่หลากหลาย กำหนดค่า { -brand-short-name } ให้ใช้สีเดียวกันทั่วทั้งเว็บไซต์ เพื่อให้อ่านง่ายขึ้น
+preferences-contrast-control-use-platform-settings =
+    .label = อัตโนมัติ (ใช้การตั้งค่าระบบ)
+    .accesskey = อ
+preferences-contrast-control-off =
+    .label = ปิด
+    .accesskey = ป
+preferences-contrast-control-custom =
+    .label = กำหนดเอง
+    .accesskey = ก
 preferences-colors-header = สี
 preferences-colors-description = แทนที่สีเริ่มต้นของ { -brand-short-name } สำหรับข้อความ พื้นหลังของเว็บไซต์ และลิงก์
 preferences-colors-manage-button =
@@ -1106,6 +1122,13 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = แถบที่อยู่
 addressbar-suggest = เมื่อใช้แถบที่อยู่ เสนอแนะ
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = แถบที่อยู่ — { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
+addressbar-suggest-firefox-suggest = เลือกประเภทข้อเสนอแนะที่ปรากฏในแถบที่อยู่
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = เรียนรู้เพิ่มเติม
 addressbar-locbar-history-option =
     .label = ประวัติการเรียกดู
     .accesskey = ว
@@ -1138,7 +1161,18 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = แสดงข้อเสนอแนะการค้นหาที่กำลังมาแรง
     .accesskey = ม
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = ข้อเสนอแนะจาก { -brand-short-name }
+addressbar-locbar-suggest-nonsponsored-desc = รับคำแนะนำจากเว็บที่เกี่ยวข้องกับการค้นหาของคุณ
+addressbar-locbar-suggest-sponsored-option =
+    .label = คำแนะนำจากผู้สนับสนุน
+addressbar-locbar-suggest-sponsored-desc = สนับสนุน { -brand-short-name } ด้วยคำแนะนำจากผู้สนับสนุนซึ่งแสดงเป็นครั้งคราว
 addressbar-quickactions-learn-more = เรียนรู้เพิ่มเติม
+addressbar-dismissed-suggestions-label = ข้อเสนอแนะที่ถูกปิด
+addressbar-restore-dismissed-suggestions-description = เรียกคืนข้อเสนอแนะที่ถูกปิดจากผู้สนับสนุนและ { -brand-short-name }
+addressbar-restore-dismissed-suggestions-button =
+    .label = เรียกคืน
 
 ## Privacy Section - Content Blocking
 
@@ -1405,23 +1439,16 @@ httpsonly-header = โหมด HTTPS-Only
 httpsonly-description3 = อนุญาตเฉพาะการเชื่อมต่อที่ปลอดภัยกับเว็บไซต์เท่านั้น { -brand-short-name } จะถามก่อนเชื่อมต่อแบบไม่ปลอดภัย
 httpsonly-learn-more2 = HTTPS-Only ทำงานอย่างไร
 httpsonly-description = HTTPS จะจัดให้มีการเชื่อมต่อแบบเข้ารหัสที่ปลอดภัยระหว่าง { -brand-short-name } และเว็บไซต์ที่คุณเยี่ยมชม เว็บไซต์ส่วนใหญ่จะรองรับ HTTPS และถ้าเปิดใช้งานโหมด HTTPS-Only แล้ว { -brand-short-name } จะอัปเกรดการเชื่อมต่อทั้งหมดเป็น HTTPS
-httpsonly-description2 = { -brand-short-name } จะสร้างการเชื่อมต่อที่ปลอดภัยและผ่านการเข้ารหัสลับไปยังไซต์ที่คุณเยี่ยมชม { -brand-short-name } จะแจ้งเตือนคุณหากการเชื่อมต่อไม่มีความปลอดภัยเมื่อเปิดใช้งาน HTTPS-Only
 httpsonly-learn-more = เรียนรู้เพิ่มเติม
 httpsonly-radio-enabled =
     .label = เปิดใช้งานโหมด HTTPS-Only ในหน้าต่างทั้งหมด
-httpsonly-radio-enabled2 =
-    .label = ใช้ HTTPS ในทุกหน้าต่างเท่านั้น
 httpsonly-radio-enabled-pbm =
     .label = เปิดใช้งานโหมด HTTPS-Only ในหน้าต่างส่วนตัวเท่านั้น
 httpsonly-radio-disabled3 =
     .label = ไม่ต้องเปิดใช้งานโหมด HTTPS-Only
     .description = { -brand-short-name } อาจจะยังคงอัปเกรดการเชื่อมต่อบางอย่าง
-httpsonly-radio-enabled-pbm2 =
-    .label = ใช้ HTTPS ในหน้าต่างส่วนตัวเท่านั้น
 httpsonly-radio-disabled =
     .label = ไม่ต้องเปิดใช้งานโหมด HTTPS-Only
-httpsonly-radio-disabled2 =
-    .label = ลองใช้ HTTPS ก่อน แต่อนุญาตการเชื่อมต่อที่ไม่ปลอดภัย
 
 ## DoH Section
 

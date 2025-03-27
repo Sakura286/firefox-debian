@@ -59,12 +59,45 @@ split-dismiss-button-dont-show-option-label = Non monstrar de novo iste recommen
 split-dismiss-button-show-fewer-option-label = Monstrar minus recommendationes
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Gerer parametros
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Non monstrar de novo iste recommendation
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Monstrar minus recommendationes
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Gerer parametros
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Monstrar titulos de scheda in le barra lateral
 sidebar-button-callout-subtitle = Usa le button del barra lateral pro expander le barra lateral, assi que tu pote vider le titulos de scheda.
-sidebar-button-callout-vertical-tabs = Pro monstrar tu schedas, selige le button del barra lateral in le barra del instrumentos.
+sidebar-button-callout-vertical-tabs = Pro monstrar tu schedas, selige le button del barra lateral in le barra de instrumentos.
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = Opprimite per troppe schedas?
+vertical-tabs-callout-1-subtitle = Tenta nostre nove disposition vertical del schedas pro rapidemente scander tu lista de schedas. Le probatores precoce reporta que iste mappa adjuta illes a sentir se plus organisate. Muta lo quandocunque tu vole.
+vertical-tabs-callout-1-cta-button = Tenta schedas vertical
+vertical-tabs-callout-2-cta-button = Tenta ora
+vertical-tabs-callout-2-title = Tene tu multe schedas aperte?
+vertical-tabs-callout-2-subtitle = Iste disposition rende facile scander rapidemente tu lista de schedas.In ultra, tu pote adjustar le largessa pro vider plus o minus de tu titulos de scheda.
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = Perde tu tracia de tu schedas importante?
+sidebar-pins-callout-subtitle = Tentar fixar los, que los mantene al culmine de tu lista de schedas. Clicca dextre sur un scheda que tu vole fixar, pois selige Fixar scheda.
+sidebar-pins-callout-cta-button = Clavar le scheda
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = Barra lateral: tu posto pro utensiles e schedas
+sidebar-customization-callout-1-subtitle = Le barra lateral de { -brand-product-name } te da accesso rapide a tu chronologia de navigation, tu schedas de altere apparatos, e a un robot confabulator IA: toto sin exir de tu vista principal.
+sidebar-customization-callout-callout-button = Personalisar le barra lateral
+sidebar-customization-callout-dismiss-button = Celar le barra lateral
+sidebar-customization-callout-2-title = Face le barra lateral de { -brand-product-name } tu proprie
+sidebar-customization-callout-2-subtitle = Adde e remove instrumentos. Pone tu schedas in le barra lateral. Essaya un robot confabulator IA. Como tu personalisa tu barra lateral es onere tue.
 
 ## Sidebar Callout Survey Strings
 
@@ -91,14 +124,14 @@ sidebar-callout-survey-submit = Inviar
 sidebar-callout-survey-thank-you = Gratias pro tu commentario!
 sidebar-genai-survey-satisfaction-question = Quanto es tu satisfacite de haber accesso a un robot confabulator IA in le barra lateral?
 sidebar-genai-survey-productive-question = In que mesura concorda tu o dissenti de iste declaration:<br/> “Le robot confabulator IA in le barra lateral me adjuta a esser plus productive”?
-unified-search-callout-title = Muta motores de recerca
+unified-search-callout-title = Cambiar de motor de recerca
 unified-search-callout-subtitle = Selige lo que functiona melio pro tu recerca specific.
 unified-search-callout-primary-label = Sequente
-unified-search-callout-secondary-label = Dimitter
-unified-search-engines-callout-title = Cerca con un via-breve
-unified-search-engines-callout-subtitle = Typa “@” sequite per un parola clave pro cercar tu chronologia, marcapaginas, schedas, o con un altere motor de recerca.
+unified-search-callout-secondary-label = Clauder
+unified-search-engines-callout-title = Cercar con un accesso directe
+unified-search-engines-callout-subtitle = Scribe “@” sequite per un parola clave pro cercar in tu chronologia, marcapaginas o schedas, o pro usar un altere motor de recerca.
 unified-search-engines-callout-primary-label = Comprendite
-actions-callout-title = Completar cargas commun o acceder parametros basic
+actions-callout-title = Realisar cargas commun o acceder al parametros de base
 # The user can type "print" and "clear" and a button will appear in the
 # search bar (e.g. Print page) the user can click to initiate the action.
 # These example text inputs correlate to the the following strings
@@ -106,4 +139,4 @@ actions-callout-title = Completar cargas commun o acceder parametros basic
 # "print" - quickactions-cmd-print
 # "clear" - quickactions-cmd-clearhistory
 # When localizing, ensure the translations match to ensure the action button appears as expected.
-actions-callout-subtitle = Tenta typar un action como “imprimer” pro imprimer un pagina, o “vacuar” pro vacuar tu chronologia.
+actions-callout-subtitle = Tenta scriber un action como “imprimer” pro imprimer un pagina, o “vacuar” pro vacuar tu chronologia.

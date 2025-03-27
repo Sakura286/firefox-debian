@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = AI-chatbot
 menu-view-review-checker =
     .label = Beoardielingskontrôle
+menu-view-contextual-password-manager =
+    .label = Wachtwurden
 sidebar-options-menu-button =
     .title = Menu iepenje
 
@@ -44,10 +46,6 @@ sidebar-customize-extensions-header = Sidebalke-útwreidingen
 sidebar-customize-firefox-tools-header =
     .label = { -brand-product-name }-ark
 sidebar-customize-firefox-settings = { -brand-short-name }-ynstellingen beheare
-sidebar-position-left =
-    .label = Oan de linkerkant toane
-sidebar-position-right =
-    .label = Oan de rjochterkant toane
 sidebar-vertical-tabs =
     .label = Fertikale ljepblêden
 sidebar-settings =
@@ -62,18 +60,9 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Sydbalke by oanwizen útklappe
-sidebar-horizontal-tabs =
-    .label = Horizontale ljepblêden
-sidebar-customize-tabs-header =
-    .label = Ljepblêdynstellingen
-sidebar-customize-button-header =
-    .label = Sidebalkeknop
-sidebar-customize-position-header =
-    .label = Posysje sidebalke
-sidebar-visibility-setting-always-show =
-    .label = Sidebalke útklappe en ynklappe
-sidebar-visibility-setting-hide-sidebar =
-    .label = Sidebalke toane en ferstopje
+expand-on-hover-message =
+    .heading = Utklappe by oanwizen folget ynkoarten
+    .message = Yn in takomstige fernijing kinne jo de sydbalke útklappe troch dizze oan te wizen.
 
 ## Labels for sidebar context menu items
 
@@ -91,6 +80,12 @@ sidebar-context-menu-bookmark-tab =
     .label = Blêdwizer foar ljepblêd meitsje…
 sidebar-context-menu-copy-link =
     .label = Keppeling kopiearje
+sidebar-context-menu-hide-sidebar =
+    .label = Sidebalke ferstopje
+sidebar-context-menu-enable-vertical-tabs =
+    .label = Fertikale ljepblêden ynskeakelje
+sidebar-context-menu-customize-sidebar =
+    .label = Sidebalke oanpasse
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
@@ -115,6 +110,8 @@ sidebar-menu-customize-label =
     .label = Sidebalke oanpasse
 sidebar-menu-review-checker-label =
     .label = Beoardielingskontrôle
+sidebar-menu-contextual-password-manager-label =
+    .label = Wachtwurden
 
 ## Tooltips for sidebar menu items.
 
@@ -134,8 +131,6 @@ sidebar-menu-open-bookmarks-tooltip = Blêdwizers iepenje ({ $shortcut })
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-close-bookmarks-tooltip = Blêdwizers slute ({ $shortcut })
-sidebar-menu-open-ai-chatbot-tooltip = AI-chatbot iepenje
-sidebar-menu-close-ai-chatbot-tooltip = AI-chatbot slute
 
 ## Tooltips displayed over the AI chatbot icon.
 ## Variables:
@@ -157,6 +152,8 @@ sidebar-menu-syncedtabs-header =
     .heading = Ljepblêden fan oare apparaten
 sidebar-menu-bookmarks-header =
     .heading = Blêdwizers
+sidebar-menu-cpm-header =
+    .heading = Wachtwurden
 sidebar-panel-header-close-button =
     .tooltiptext = Slute
 

@@ -59,12 +59,40 @@ split-dismiss-button-dont-show-option-label = Anive ehechauka ko ñemoñe’ẽ
 split-dismiss-button-show-fewer-option-label = Ehechauka’ive ñemoñe’ẽ
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Eñangareko ñemoĩporãre
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Anive ehechauka ko ñemoñe’ẽ
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Ehechauka’ive ñemoñe’ẽ
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Eñangareko ñemoĩporãre
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Ehechauka tendayke reratee tenda yképe
 sidebar-button-callout-subtitle = Eiporu tenda yke votõ emyasãi hag̃ua mba’erupa ha ehecha umi tendayke reratee.
 sidebar-button-callout-vertical-tabs = Ehechauka hag̃ua ne rendayke, eiporavo votõ tenda ykegua tembiporu rendápe.
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = ¿Chemokañy hetaiterei tendayke?
+vertical-tabs-callout-1-cta-button = Eiporu tendayke oñembo’ýva
+vertical-tabs-callout-2-cta-button = Eiporu ko’ág̃a
+vertical-tabs-callout-2-title = ¿Ereko heta tendayke ijurujáva? Eiporu tendayke oñembo’ýva.
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = ¿Okañy tendayke ojeporuvéva rapykuere?
+sidebar-pins-callout-cta-button = Emboja tendayke
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = Tenda yke: tembiporu ha tendayke renda
+sidebar-customization-callout-callout-button = Embohéra ta’ãngarupa ykegua
+sidebar-customization-callout-dismiss-button = Eñomi tenda yke
+sidebar-customization-callout-2-title = Eñemomba’e tenda yke { -brand-product-name } mba’évare
 
 ## Sidebar Callout Survey Strings
 
@@ -96,3 +124,11 @@ unified-search-callout-secondary-label = Mboyke
 unified-search-engines-callout-title = Eheka jeike pya’eha ndive
 unified-search-engines-callout-primary-label = Aikũmby
 actions-callout-title = Ejapopa tembiapokuéra térã eike ñemboheko ñepyrũguápe
+# The user can type "print" and "clear" and a button will appear in the
+# search bar (e.g. Print page) the user can click to initiate the action.
+# These example text inputs correlate to the the following strings
+# (either matching the whole string, or the first word of the string).
+# "print" - quickactions-cmd-print
+# "clear" - quickactions-cmd-clearhistory
+# When localizing, ensure the translations match to ensure the action button appears as expected.
+actions-callout-subtitle = Ehai mba’e ikatúva “monguatia” emonguatia hag̃ua kuatiarogue térã “mbogue” embogue hag̃ua tembiasakue.

@@ -44,12 +44,45 @@ split-dismiss-button-dont-show-option-label = לא להציג המלצה זו ש
 split-dismiss-button-show-fewer-option-label = להציג פחות המלצות
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = ניהול הגדרות
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = לא להציג המלצה זו שוב
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = להציג פחות המלצות
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = ניהול הגדרות
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = הצגת כותרות של לשוניות בסרגל הצד
 sidebar-button-callout-subtitle = ניתן להשתמש בכפתור סרגל הצד כדי להרחב את סרגל הצד, כדי שיהיה באפשרותך לראות את הכותרות של הלשוניות.
 sidebar-button-callout-vertical-tabs = כדי לצפות בלשוניות שלך, יש לבחור בכפתור סרגל הצד בסרגל הכלים.
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = התחלת ללכת לאיבוד מרוב לשוניות?
+vertical-tabs-callout-1-subtitle = ניתן לנסות את פריסת הלשוניות האנכיות החדשה שלנו כדי לסרוק במהירות את רשימת הלשוניות שלך. נסיינים מוקדמים מדווחים שהפריסה הזו עוזרת להם להרגיש מאורגנים יותר. ניתן להחזיר בחזרה לפריסה הקודמת בכל עת.
+vertical-tabs-callout-1-cta-button = נסו לשוניות אנוכיות
+vertical-tabs-callout-2-cta-button = לנסות כעת
+vertical-tabs-callout-2-title = יש לך הרבה לשוניות פתוחות? אולי כדאי לנסות לשוניות אנוכיות.
+vertical-tabs-callout-2-subtitle = פריסה זו מקלה על סריקה מהירה של רשימת הלשוניות שלך. בנוסף, באפשרותך להתאים את הרוחב כדי לראות יותר או פחות מכותרות הלשוניות שלך.
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = התחלת לאבד מעקב אחרי הלשוניות החשובות שלך?
+sidebar-pins-callout-subtitle = ניתן לנסות לנעוץ אותם, מה שמשאיר אותם בראש רשימת הלשוניות שלך. עושים זאת על־ידי לחיצה על לחצן העכבר הימני על לשונית שברצונך להצמיד, ולאחר מכן בחירה באפשרות ״נעיצת לשונית״.
+sidebar-pins-callout-cta-button = נעיצת לשונית
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = סרגל הצד: המקום שלך עבור כלים ולשוניות
+sidebar-customization-callout-1-subtitle = סרגל הצד של { -brand-product-name } מעניק לך גישה מהירה להיסטוריית הגלישה שלך, ללשוניות ממכשירים אחרים ולצ’אטבוט AI - הכל מבלי לעזוב את התצוגה הראשית שלך.
+sidebar-customization-callout-callout-button = התאמה אישית של סרגל הצד
+sidebar-customization-callout-dismiss-button = הסתרת סרגל הצד
+sidebar-customization-callout-2-title = הפיכת סרגל הצד של { -brand-product-name } לשלך
+sidebar-customization-callout-2-subtitle = ניתן להוסיף ולהסיר כלים. למקם את הלשוניות שלך בסרגל הצד. לנסות צ’אטבוט של AI. האופן שבו תתאים אישית את סרגל הצד שלך תלוי בך.
 
 ## Sidebar Callout Survey Strings
 

@@ -59,11 +59,29 @@ split-dismiss-button-dont-show-option-label = ᱱᱚᱶᱟ ᱵᱟᱛᱟᱣᱟᱜ
 split-dismiss-button-show-fewer-option-label = ᱠᱚᱢ ᱥᱮ ᱠᱚᱢ ᱵᱟᱛᱟᱣᱟᱜ ᱫᱮᱠᱷᱟᱣ ᱢᱮ
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = ᱥᱟᱡᱟᱣ ᱠᱚ ᱢᱮᱱᱮᱡᱽ ᱢᱮ
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = ᱱᱚᱶᱟ ᱵᱟᱛᱟᱣᱟᱜ ᱟᱨ ᱫᱩᱦᱲᱟᱹ ᱟᱞᱚᱢ ᱫᱮᱠᱷᱟᱣᱟ
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = ᱠᱚᱢ ᱥᱮ ᱠᱚᱢ ᱵᱟᱛᱟᱣᱟᱜ ᱫᱮᱠᱷᱟᱣ ᱢᱮ
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = ᱥᱟᱡᱟᱣ ᱠᱚ ᱢᱮᱱᱮᱡᱽ ᱢᱮ
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = ᱥᱟᱭᱤᱰᱵᱟᱨ ᱨᱮ ᱴᱮᱵᱽ ᱴᱟᱭᱤᱴᱟᱞ ᱩᱫᱩᱜ ᱢᱮ
 sidebar-button-callout-subtitle = ᱥᱟᱭᱤᱰᱵᱟᱨ ᱯᱟᱥᱱᱟᱣ ᱞᱟᱹᱜᱤᱫ ᱥᱟᱭᱤᱰᱵᱟᱨ ᱵᱩᱛᱟᱢ ᱵᱮᱵᱷᱟᱨ ᱢᱮ, ᱡᱮᱢᱚᱱ ᱟᱢ ᱴᱮᱵᱽ ᱴᱟᱭᱤᱴᱟᱞ ᱠᱚᱢ ᱧᱮᱞ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱾
+
+## Sidebar Vertical Tabs Strings
+
+
+## Sidebar Vertical Tabs Pinning Strings
+
+
+## Sidebar Onboarding Strings
+
 
 ## Sidebar Callout Survey Strings
 

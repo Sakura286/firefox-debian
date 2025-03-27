@@ -46,10 +46,6 @@ sidebar-customize-extensions-header = Extensiones del barra lateral
 sidebar-customize-firefox-tools-header =
     .label = Utensiles de { -brand-product-name }
 sidebar-customize-firefox-settings = Gerer parametros de { -brand-short-name }
-sidebar-position-left =
-    .label = Monstrar al sinistra
-sidebar-position-right =
-    .label = Monstrar al dextra
 sidebar-vertical-tabs =
     .label = Schedas vertical
 sidebar-settings =
@@ -64,18 +60,9 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Expander barra lateral al survolo
-sidebar-horizontal-tabs =
-    .label = Schedas horizontal
-sidebar-customize-tabs-header =
-    .label = Configurationes del schedas
-sidebar-customize-button-header =
-    .label = Button barra lateral
-sidebar-customize-position-header =
-    .label = Position barra lateral
-sidebar-visibility-setting-always-show =
-    .label = Expander e collaber barra lateral
-sidebar-visibility-setting-hide-sidebar =
-    .label = Monstrar e celar le barra lateral
+expand-on-hover-message =
+    .heading = Expansion al sur-volo tosto veniente
+    .message = In un futur actualisation, tu potera expander le barra lateral al survolo.
 
 ## Labels for sidebar context menu items
 
@@ -93,6 +80,12 @@ sidebar-context-menu-bookmark-tab =
     .label = Adder le scheda al marcapaginas
 sidebar-context-menu-copy-link =
     .label = Copiar ligamine
+sidebar-context-menu-hide-sidebar =
+    .label = Celar le barra lateral
+sidebar-context-menu-enable-vertical-tabs =
+    .label = Activar le schedas vertical
+sidebar-context-menu-customize-sidebar =
+    .label = Personalisar le barra lateral
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
@@ -138,8 +131,6 @@ sidebar-menu-open-bookmarks-tooltip = Aperir marcapaginas ({ $shortcut })
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-close-bookmarks-tooltip = Clauder marcapaginas ({ $shortcut })
-sidebar-menu-open-ai-chatbot-tooltip = Aperir AI chatbot
-sidebar-menu-close-ai-chatbot-tooltip = Clauder AI chatbot
 
 ## Tooltips displayed over the AI chatbot icon.
 ## Variables:

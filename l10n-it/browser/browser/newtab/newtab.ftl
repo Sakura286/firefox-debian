@@ -124,6 +124,11 @@ newtab-menu-section-block = Blocca
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow = Smetti di seguire l’argomento
 
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+newtab-menu-manage-sponsored-content = Gestisci contenuti sponsorizzati
+newtab-menu-our-sponsors-and-your-privacy = I nostri sponsor e la tua privacy
+
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
 newtab-privacy-modal-button-done = Fatto
@@ -265,7 +270,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = Grazie. Conoscere la tua opinione ci aiuta a migliorare il tuo feed.
-newtab-toast-thumbs-up-or-down = Grazie. Conoscere la tua opinione ci aiuta a migliorare il tuo feed.
 newtab-toast-dismiss-button =
     .title = Chiudi
     .aria-label = Chiudi
@@ -365,7 +369,7 @@ newtab-wallpaper-abstract-green = Forme verdi
 newtab-wallpaper-abstract-blue = Forme blu
 newtab-wallpaper-abstract-purple = Forme viola
 newtab-wallpaper-abstract-orange = Forme arancioni
-newtab-wallpaper-gradient-orange = Gradiente arancione e rosa
+newtab-wallpaper-gradient-orange = Sfumatura arancione e rosa
 newtab-wallpaper-abstract-blue-purple = Forme blu e viola
 newtab-wallpaper-abstract-white-curves = Bianco con curve sfumate
 newtab-wallpaper-abstract-purple-green = Sfumatura di luce viola e verde
@@ -386,6 +390,7 @@ newtab-wallpaper-starry-canyon = Notte stellata blu
 newtab-wallpaper-suspension-bridge = Fotografia di un ponte grigio sospeso scattata durante il giorno
 newtab-wallpaper-sand-dunes = Dune di sabbia bianca
 newtab-wallpaper-palm-trees = Sagome di palme da cocco riprese durante l’ora d’oro
+newtab-wallpaper-blue-flowers = Fotografia ravvicinata di fiori con petali blu in fioritura
 newtab-wallpaper-forest-trees = Alberi avvolti nella nebbia
 # Variables
 #   $author_string (String) - The name of the creator of the photo.

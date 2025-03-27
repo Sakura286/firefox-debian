@@ -13,6 +13,7 @@ neterror-captive-portal-page-title = Eñepyrũ tembiapo ñandutípe
 neterror-dns-not-found-title = Mohendahavusu ndojejuhúiva
 neterror-malformed-uri-page-title = URL ndoikóiva
 general-body-title = Ema’ẽke. Oĩvaicha iporãmba’ỹva.
+problem-with-this-site-title = Ha’eténte ku oĩva apañuái ko tenda ndive
 
 ## Error page actions
 
@@ -42,6 +43,7 @@ neterror-generic-error = { -brand-short-name } ndaikatúi omyanyhẽ ko kuatiaro
 neterror-load-error-try-again = Pe tenda ikatu hína ndojeporukuaái sapy’aitemi térã ojeporuetereihína. Eha’ãjey ag̃amieve.
 neterror-load-error-connection = Ndaikatúiramo emyanyhẽ mba’eveichagua kuatiarogue, ehechajey ijeikekatu nemohendaha ñanduti peguápe.
 neterror-load-error-firewall = Nemohendaha térã ñanduti omo’ã chupe tatakytĩha térã proxy, ehecháke { -brand-short-name } oguerekópa moneĩ oike hag̃ua ñandutípe.
+neterror-http-error-page = Ehechajey ehai porãpa ñanduti renda réra.
 neterror-captive-portal = Eñepyrũ tembiapo ko ñandutípe eike mboyve ambue ñandutípe.
 # Variables:
 # $hostAndPath (String) - a suggested site (e.g. "www.example.com") that the user may have meant instead.
@@ -150,6 +152,8 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = Ndereikuaa porãiramo ko <b
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> oguereko tekorosã porureko hérava HTTP Strict transporte Security (HSTS), he’iséva { -brand-short-name } oiketaha hendive tekorosãme. Ndaikatúi embojuaju oĩ’ỹva eike hag̃ua ko tendápe.
 cert-error-trust-certificate-transparency-what-can-you-do-about-it = Ikatuhína ndaha’éi mba’evete, oikokuaa haguére apañuái upe tenda ndive.
+certerror-coop-learn-more = Eikuaave teñoiha juasáva porureko rehegua (COOP)
+certerror-coep-learn-more = Eikuaave teñoiha juasáva porureko oñondivegua rehegua (COOP)
 # Variables:
 #   $responsestatus (string) - HTTP response status code (e.g., 500).
 #   $responsestatustext (string) - HTTP response status text (e.g., "Internal Server Error").

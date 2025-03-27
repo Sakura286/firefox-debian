@@ -11,27 +11,27 @@
 opensearch-error-duplicate-title = Chyba instalace
 opensearch-error-duplicate-desc =
     { -brand-short-name.gender ->
-        [masculine] { -brand-short-name } nemohl
-        [feminine] { -brand-short-name } nemohla
-        [neuter] { -brand-short-name } nemohlo
-       *[other] Aplikace { -brand-short-name } nemohla
-    } nainstalovat vyhledávač z „{ $location-url }“, protože už existuje jiný se stejným názvem.
+        [masculine] { -brand-short-name } nemohl nainstalovat vyhledávač z „{ $location-url }“, protože už existuje jiný se stejným názvem.
+        [feminine] { -brand-short-name } nemohla nainstalovat vyhledávač z „{ $location-url }“, protože už existuje jiný se stejným názvem.
+        [neuter] { -brand-short-name } nemohlo nainstalovat vyhledávač z „{ $location-url }“, protože už existuje jiný se stejným názvem.
+       *[other] Aplikace { -brand-short-name } nemohla nainstalovat vyhledávač z „{ $location-url }“, protože už existuje jiný se stejným názvem.
+    }
 opensearch-error-format-title = Neplatný formát
 opensearch-error-format-desc =
     { -brand-short-name.gender ->
-        [masculine] { -brand-short-name } nemohl
-        [feminine] { -brand-short-name } nemohla
-        [neuter] { -brand-short-name } nemohlo
-       *[other] Aplikace { -brand-short-name } nemohla
-    } nainstalovat vyhledávač z „{ $location-url }“
+        [masculine] { -brand-short-name } nemohl nainstalovat vyhledávač z „{ $location-url }“
+        [feminine] { -brand-short-name } nemohla nainstalovat vyhledávač z „{ $location-url }“
+        [neuter] { -brand-short-name } nemohlo nainstalovat vyhledávač z „{ $location-url }“
+       *[other] Aplikace { -brand-short-name } nemohla nainstalovat vyhledávač z „{ $location-url }“
+    }
 opensearch-error-download-title = Chyba stahování
 opensearch-error-download-desc =
     { -brand-short-name.gender ->
-        [masculine] { -brand-short-name } nemohl
-        [feminine] { -brand-short-name } nemohla
-        [neuter] { -brand-short-name } nemohlo
-       *[other] Aplikace { -brand-short-name } nemohla
-    } stáhnout vyhledávač z „{ $location-url }“
+        [masculine] { -brand-short-name } nemohl stáhnout vyhledávač z „{ $location-url }“
+        [feminine] { -brand-short-name } nemohla stáhnout vyhledávač z „{ $location-url }“
+        [neuter] { -brand-short-name } nemohlo stáhnout vyhledávač z „{ $location-url }“
+       *[other] Aplikace { -brand-short-name } nemohla stáhnout vyhledávač z „{ $location-url }“
+    }
 
 ##
 
@@ -67,3 +67,19 @@ remove-search-engine-button = OK
 install-search-engine = Přidat { $engineName } jako vyhledávač?
 install-search-engine-add = Přidat
 install-search-engine-no = Ne
+
+## These strings are used for the add engine dialog when adding a custom search engine
+## in settings or when adding an HTML form as a search engine.
+
+add-engine-window =
+    .title = Přidat vyhledávač
+    .style = min-width: 32em;
+add-engine-button = Přidat vlastní vyhledávač
+add-engine-name = Název vyhledávače
+add-engine-keyword = Klíčové slovo
+add-engine-url = URL vyhledávače, dotaz nahraďte „%s“
+add-engine-dialog =
+    .buttonlabelaccept = Přidat vyhledávač
+    .buttonaccesskeyaccept = P
+engine-name-exists = Vyhledávač s tímto názvem už máte nastavený
+engine-keyword-exists = Vyhledávač s tímto klíčovým slovem již existuje

@@ -445,9 +445,12 @@ onboarding-checklist-sign-up = Regisztráljon vagy jelentkezzen be a fiókjába
 
 tab-groups-onboarding-feature-callout-title = Próbálja ki a lapcsoportokat a kisebb zsúfoltság és a nagyobb fókusz érdekében
 tab-groups-onboarding-feature-callout-subtitle = Rendszerezzen a lapok egymásra húzásával, hozzon létre így csoportokat.
-tab-groups-onboarding-create-group-title = Találja meg a nyitott csoportokat a lapsávban vagy úgy, hogy megkeresi őket a címsorban.
+tab-groups-onboarding-create-group-title-2 = Itt bármikor megtalálja a lapcsoportjait.
+tab-groups-onboarding-create-group-no-alltabs-button-title = Találja meg a csoportjait a címsorban keresve.
+tab-groups-onboarding-saved-groups-title-2 = Ha bezár egy lapcsoportot, itt bármikor újra megnyithatja.
+tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Találja meg a bezárt csoportjait a címsorban keresve.
+tab-groups-onboarding-session-restore-title = Nyissa meg újra a lapcsoportjait itt.
 tab-groups-onboarding-saved-groups-title = Ha bezár egy lapcsoportot, itt bármikor újra megnyithatja.
-tab-groups-onboarding-saved-groups-no-alltabs-button-title = Bármikor megtalálja a nyitott vagy bezárt lapcsoportokat a címsávban történő kereséssel.
 tab-groups-onboarding-dismiss = OK
 
 ## Multi Profiles feature onboarding messages

@@ -59,11 +59,29 @@ split-dismiss-button-dont-show-option-label = Не приказуј више о�
 split-dismiss-button-show-fewer-option-label = Приказуј мање препорука
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Управљај подешавањима
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Не приказуј више ову препоруку
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Приказуј мање препорука
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Управљај подешавањима
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Прикажи наслове картица у бочном панелу
 sidebar-button-callout-subtitle = Користите тастер за бочни панел да проширите исти и видите наслове картица.
+
+## Sidebar Vertical Tabs Strings
+
+
+## Sidebar Vertical Tabs Pinning Strings
+
+
+## Sidebar Onboarding Strings
+
 
 ## Sidebar Callout Survey Strings
 

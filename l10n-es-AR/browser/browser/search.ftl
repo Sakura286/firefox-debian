@@ -11,7 +11,7 @@
 opensearch-error-duplicate-title = Error de instalación
 opensearch-error-duplicate-desc = { -brand-short-name } no pudo instalar el complemento de búsqueda de “{ $location-url }” porque ya existe un motor con el mismo nombre.
 opensearch-error-format-title = Formato inválido
-opensearch-error-format-desc = { -brand-short-name } no pudo instalar el motor de búsqueda desde: { $location-url }
+opensearch-error-format-desc = { -brand-short-name } no pudo instalar el buscador desde: { $location-url }
 opensearch-error-download-title = Error de descarga
 opensearch-error-download-desc = { -brand-short-name } no pudo descargar el plugin de búsqueda desde: { $location-url }
 
@@ -41,3 +41,19 @@ remove-search-engine-button = Aceptar
 install-search-engine = ¿Agregar { $engineName } como buscador?
 install-search-engine-add = Agregar
 install-search-engine-no = No
+
+## These strings are used for the add engine dialog when adding a custom search engine
+## in settings or when adding an HTML form as a search engine.
+
+add-engine-window =
+    .title = Agregar buscador
+    .style = min-width: 32em;
+add-engine-button = Agregar buscador personalizado
+add-engine-name = Nombre del buscador
+add-engine-keyword = Palabra clave
+add-engine-url = URL del buscador, use %s en el lugar del término a buscar
+add-engine-dialog =
+    .buttonlabelaccept = Agregar buscador
+    .buttonaccesskeyaccept = A
+engine-name-exists = Ya existe un buscador con ese nombre
+engine-keyword-exists = Ya existe un buscador con esa palabra clave

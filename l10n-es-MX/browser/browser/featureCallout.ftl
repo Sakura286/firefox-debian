@@ -59,11 +59,30 @@ split-dismiss-button-dont-show-option-label = No mostrar esta recomendación otr
 split-dismiss-button-show-fewer-option-label = Mostrar menos recomendaciones
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Administrar ajustes
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = No mostrar esta recomendación otra vez.
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Mostrar menos recomendaciones
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Administrar ajustes
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Mostrar títulos de las pestañas en la barra lateral
 sidebar-button-callout-subtitle = Usa el botón de la barra lateral para expandirla y poder ver los títulos de las pestañas.
+sidebar-button-callout-vertical-tabs = Para mostrar tus pestañas, selecciona el botón de la barra lateral en la barra de herramientas.
+
+## Sidebar Vertical Tabs Strings
+
+
+## Sidebar Vertical Tabs Pinning Strings
+
+
+## Sidebar Onboarding Strings
+
 
 ## Sidebar Callout Survey Strings
 
@@ -94,3 +113,19 @@ sidebar-genai-survey-satisfaction-question = ¿En qué medida estás satisfecho 
 sidebar-genai-survey-productive-question =
     ¿En qué medida estás de acuerdo o en desacuerdo con esta afirmación:<br/>
     “El chatbot de IA de la barra lateral de me ayuda a ser más productivo”?
+unified-search-callout-title = Cambiar entre motores de búsqueda
+unified-search-callout-subtitle = Elija lo que funcione mejor para su búsqueda específica.
+unified-search-callout-primary-label = Siguiente
+unified-search-callout-secondary-label = Descartar
+unified-search-engines-callout-title = Buscar con un atajo
+unified-search-engines-callout-subtitle = Escriba “@” seguido de una palabra clave para buscar en su historial, marcadores, pestañas o con otro motor de búsqueda.
+unified-search-engines-callout-primary-label = Lo tengo
+actions-callout-title = Realice tareas comunes o acceda a configuraciones básicas
+# The user can type "print" and "clear" and a button will appear in the
+# search bar (e.g. Print page) the user can click to initiate the action.
+# These example text inputs correlate to the the following strings
+# (either matching the whole string, or the first word of the string).
+# "print" - quickactions-cmd-print
+# "clear" - quickactions-cmd-clearhistory
+# When localizing, ensure the translations match to ensure the action button appears as expected.
+actions-callout-subtitle = Intenta escribir una acción como “imprimir” para imprimir una página, o “borrar” para borrar tu historial.

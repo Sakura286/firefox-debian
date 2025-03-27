@@ -59,11 +59,29 @@ split-dismiss-button-dont-show-option-label = Nemoj više prikazivati ovu prepor
 split-dismiss-button-show-fewer-option-label = Prikaži manje preporuka
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Upravljaj postavkama
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Nemoj više prikazivati ovu preporuku
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Prikaži manje preporuka
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Upravljaj postavkama
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Prikaži naslove tabove na bočnoj traci
 sidebar-button-callout-subtitle = Koristite dugme bočne trake da proširite bočnu traku, tako da možete videti naslove tabova.
+
+## Sidebar Vertical Tabs Strings
+
+
+## Sidebar Vertical Tabs Pinning Strings
+
+
+## Sidebar Onboarding Strings
+
 
 ## Sidebar Callout Survey Strings
 

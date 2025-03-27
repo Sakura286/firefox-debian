@@ -79,12 +79,53 @@ split-dismiss-button-dont-show-option-label = Toto doporučení už nezobrazovat
 split-dismiss-button-show-fewer-option-label = Zobrazovat méně doporučení
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Spravovat nastavení
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Toto doporučení už nezobrazovat
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Zobrazovat méně doporučení
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Spravovat nastavení
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Zobrazovat názvy panelů v postranní liště
 sidebar-button-callout-subtitle = Pomocí tlačítka postranního panelu rozbalte postranní panel, abyste viděli názvy panelů..
 sidebar-button-callout-vertical-tabs = Chcete-li zobrazit své panely, zvolte na panelu nástrojů tlačítko postranní lišty.
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = Jste zahlceni velkým množstvím panelů?
+vertical-tabs-callout-1-subtitle = Vyzkoušejte nové vertikální rozložení karet a rychle prohledejte seznam panelů. První testeři hlásí, že jim toto rozložení umožňuje lepší organizaci. Přepnout můžete kdykoliv.
+vertical-tabs-callout-1-cta-button = Vyzkoušejte svislé panely
+vertical-tabs-callout-2-cta-button = Vyzkoušet nyní
+vertical-tabs-callout-2-title = Máte mnoho otevřených panelů? Zkuste svislé panely.
+vertical-tabs-callout-2-subtitle = Toto rozložení usnadňuje rychlé procházení seznamu panelů. Navíc si můžete upravit šířku pro zobrazení více či méně nadpisů panelů.
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = Ztrácíte přehled o důležitých panelech?
+sidebar-pins-callout-subtitle = Zkuste si je připnout, abyste je měli na začátku seznamu panelů. Klepněte pravým tlačítkem myši na panel, který chcete připnout, a vyberte možnost Připnout panel.
+sidebar-pins-callout-cta-button = Připnout panel
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = Postranní lišta: vaše místo pro nástroje a panely
+sidebar-customization-callout-1-subtitle =
+    { -brand-full-name.case-status ->
+        [with-cases] Postranní lišta { -brand-product-name(case: "gen") } poskytuje rychlý přístup k vaší historii prohlížení, panelům z jiných zařízení a k AI chatbotu — to vše bez opuštění hlavního okna.
+       *[no-cases] Postranní lišta aplikace { -brand-product-name } poskytuje rychlý přístup k vaší historii prohlížení, panelům z jiných zařízení a k AI chatbotu — to vše bez opuštění hlavního okna.
+    }
+sidebar-customization-callout-callout-button = Přizpůsobit postranní lištu
+sidebar-customization-callout-dismiss-button = Skrýt postranní lištu
+sidebar-customization-callout-2-title =
+    { -brand-full-name.case-status ->
+        [with-cases] Přizpůsobte si postranní lištu { -brand-product-name(case: "gen") }
+       *[no-cases] Přizpůsobte si postranní lištu aplikace { -brand-product-name }
+    }
+sidebar-customization-callout-2-subtitle = Přidejte nebo odeberte nástroje. Umístěte panely na postranní panel. Vyzkoušejte chatbota s umělou inteligencí. Záleží jen na vás, jak si přizpůsobíte postranní panel.
 
 ## Sidebar Callout Survey Strings
 

@@ -124,6 +124,11 @@ newtab-menu-section-block = Tiltás
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow = Téma követésének megszüntetése
 
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+newtab-menu-manage-sponsored-content = Szponzorált tartalmak kezelése
+newtab-menu-our-sponsors-and-your-privacy = Támogatóink és az Ön adatvédelme
+
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
 newtab-privacy-modal-button-done = Kész
@@ -263,7 +268,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = Köszönjük. Visszajelzése segít nekünk a hírforrás fejlesztésében.
-newtab-toast-thumbs-up-or-down = Köszönjük. Visszajelzése segít nekünk a hírforrás fejlesztésében.
 newtab-toast-dismiss-button =
     .title = Eltüntetés
     .aria-label = Eltüntetés
@@ -384,6 +388,7 @@ newtab-wallpaper-starry-canyon = Kék csillagos éjszaka
 newtab-wallpaper-suspension-bridge = Fénykép egy szürke függőhídról, napközben
 newtab-wallpaper-sand-dunes = Fehér homokdűnék
 newtab-wallpaper-palm-trees = Kókuszpálmák sziluettje alkonyatkor
+newtab-wallpaper-blue-flowers = Közeli fénykép kék szirmú virágokról virágzás közben
 newtab-wallpaper-forest-trees = Fák ködben
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
@@ -409,6 +414,8 @@ newtab-wallpaper-category-title-celestial = Mennyei
 newtab-wallpaper-celestial-lunar-eclipse = Holdfogyatkozás
 newtab-wallpaper-celestial-earth-night = Éjszakai fénykép alacsony Föld körüli pályáról
 newtab-wallpaper-celestial-starry-sky = Csillagos égbolt
+newtab-wallpaper-celestial-eclipse-time-lapse = Holdfogyatkozás gyorsítva
+newtab-wallpaper-celestial-black-hole = Illusztráció egy galaxisról egy fekete lyukkal
 newtab-wallpaper-celestial-river = Folyó műholdképe
 
 ## New Tab Weather

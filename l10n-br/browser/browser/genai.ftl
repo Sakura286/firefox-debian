@@ -5,7 +5,6 @@
 
 ## Generative AI (GenAI) Settings section
 
-genai-settings-chat-choose = Dibab un chatbot
 
 ## Chatbot prompts
 ## Prompts are plain language ‘instructions’ sent to a chatbot.
@@ -62,3 +61,6 @@ genai-onboarding-claude-analyze = Dielfennañ teulioù ha skeudennoù
 genai-onboarding-chatgpt-analyze = Dielfennañ teulioù ha skeudennoù
 genai-onboarding-copilot-analyze = Dielfennañ skeudennoù
 genai-onboarding-gemini-analyze = Dielfennañ skeudennoù (digoust) ha teulioù (da baeañ)
+
+## Model Optin Component
+

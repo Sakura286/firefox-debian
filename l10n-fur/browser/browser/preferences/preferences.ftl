@@ -148,6 +148,11 @@ preferences-data-migration-description = Impuarte segnelibris, passwords, cronol
 preferences-data-migration-button =
     .label = Impuarte dâts
     .accesskey = m
+preferences-profiles-header = Profîi
+preferences-manage-profiles-description = Ogni profîl al manten dâts di navigazion e impostazions indipendentis, includûts cronologjie, passwords e altris dâts.
+preferences-manage-profiles-learn-more = Plui informazions
+preferences-manage-profiles-button =
+    .label = Gjestìs profîi
 tabs-group-header = Schedis
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab al fâs scori lis schedis lant daûr l'ordin di chês dopradis plui di resint
@@ -266,6 +271,17 @@ preferences-web-appearance-override-warning2 =
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Gjestìs i temis di { -brand-short-name } in <a data-l10n-name="themes-link">Estensions e temis</a>
+preferences-contrast-control-header = Gjestion dal contrast
+preferences-contrast-control-description = I sîts web a doprin une schirie di colôrs di prin plan e di fonts. Configure { -brand-short-name } par doprâ i stes colôrs su ducj i sîts web e miorâ la facilitât di leture.
+preferences-contrast-control-use-platform-settings =
+    .label = Automatic (dopre lis impostazions di sisteme)
+    .accesskey = A
+preferences-contrast-control-off =
+    .label = Disativât
+    .accesskey = D
+preferences-contrast-control-custom =
+    .label = Personalizât
+    .accesskey = P
 preferences-colors-header = Colôrs
 preferences-colors-description = Sostituìs i colôrs predefinîts di { -brand-short-name } par test, fonts di sît web e colegaments.
 preferences-colors-manage-button =
@@ -1122,6 +1138,13 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = Sbare de direzion
 addressbar-suggest = Cuant che tu dopris la sbare de direzion, sugjerìs
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = Sbare de direzion — { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
+addressbar-suggest-firefox-suggest = Sielç il gjenar di sugjeriments di visualizâ te sbare de direzion.
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = Plui informazions
 addressbar-locbar-history-option =
     .label = Cronologjie di navigazion
     .accesskey = r
@@ -1154,7 +1177,18 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = Mostre sugjeriments di ricercje di tindince
     .accesskey = t
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = Sugjeriments di { -brand-short-name }
+addressbar-locbar-suggest-nonsponsored-desc = Ricêf sugjeriments dal web relatîfs ae tô ricercje.
+addressbar-locbar-suggest-sponsored-option =
+    .label = Sugjeriments dai sponsors
+addressbar-locbar-suggest-sponsored-desc = Supuarte { -brand-short-name } cun sugjeriments sponsorizâts ocasionâi.
 addressbar-quickactions-learn-more = Plui informazions
+addressbar-dismissed-suggestions-label = Sugjeriments ignorâts
+addressbar-restore-dismissed-suggestions-description = Ripristine i sugjeriments ignorâts dai sponsors e di { -brand-short-name }.
+addressbar-restore-dismissed-suggestions-button =
+    .label = Ripristine
 
 ## Privacy Section - Content Blocking
 
@@ -1421,23 +1455,16 @@ httpsonly-header = Modalitât Dome-HTTPS
 httpsonly-description3 = Permet dome conessions siguris ai sîts web. { -brand-short-name } al domandarà prime di stabilî une conession che no je sigure.
 httpsonly-learn-more2 = Cemût che e funzione la modalitât dome-HTTPS
 httpsonly-description = HTTPS al da une conession sigure e cifrade tra { -brand-short-name } e i sîts web che tu visitis. La plui part dai sîts web e supuarte HTTPS e se la modalitât Dome-HTTPS e je ative, alore { -brand-short-name } al doprarà HTTPS in dutis lis conessions.
-httpsonly-description2 = { -brand-short-name } al cree conessions siguris e cifradis ai sîts che tu visitis. Se la modalitât dome-HTTPS e je ative, { -brand-short-name } ti visarà se une conession no je sigure.
 httpsonly-learn-more = Plui informazions
 httpsonly-radio-enabled =
     .label = Abilite la modalitât Dome-HTTPS in ducj i barcons
-httpsonly-radio-enabled2 =
-    .label = Dopre nome HTTPS in ducj i barcons
 httpsonly-radio-enabled-pbm =
     .label = Abilite la modalitât Dome-HTTPS dome intai barcons privâts
 httpsonly-radio-disabled3 =
     .label = No sta ativâ la modalitât dome-HTTPS
     .description = Al è pussibil che { -brand-short-name } al inzorni distès cualchi conession
-httpsonly-radio-enabled-pbm2 =
-    .label = Dopre dome HTTPS tai barcons privâts
 httpsonly-radio-disabled =
     .label = No sta abilitâ la modalitât Dome-HTTPS
-httpsonly-radio-disabled2 =
-    .label = Prime prove HTTPS, ma permet conessions che no son siguris
 
 ## DoH Section
 

@@ -124,6 +124,11 @@ newtab-menu-section-block = Bloquer
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow = Ne plus suivre ce sujet
 
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+newtab-menu-manage-sponsored-content = Gérer le contenu sponsorisé
+newtab-menu-our-sponsors-and-your-privacy = Nos sponsors et votre vie privée
+
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
 newtab-privacy-modal-button-done = Terminé
@@ -259,7 +264,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = Merci. Votre retour nous aide à améliorer votre flux.
-newtab-toast-thumbs-up-or-down = Merci. Votre retour nous aide à améliorer votre flux.
 newtab-toast-dismiss-button =
     .title = Ignorer
     .aria-label = Ignorer
@@ -361,6 +365,10 @@ newtab-wallpaper-abstract-purple = Formes violettes
 newtab-wallpaper-abstract-orange = Formes oranges
 newtab-wallpaper-gradient-orange = Dégradé d’orange et de rose
 newtab-wallpaper-abstract-blue-purple = Formes bleues et violettes
+newtab-wallpaper-abstract-white-curves = Blanc avec des courbes ombrées
+newtab-wallpaper-abstract-purple-green = Dégradé violet et vert clair
+newtab-wallpaper-abstract-blue-purple-waves = Formes ondulées bleues et violettes
+newtab-wallpaper-abstract-black-waves = Formes ondulées noires
 
 ## Celestial
 
@@ -371,6 +379,7 @@ newtab-wallpaper-storm-sky = Ciel orageux
 newtab-wallpaper-sky-with-pink-clouds = Ciel avec des nuages roses
 newtab-wallpaper-red-panda-yawns-in-a-tree = Un panda roux qui baille sur un arbre
 newtab-wallpaper-white-mountains = Montagnes blanches
+newtab-wallpaper-hot-air-balloons = Diverses montgolfières colorées en plein jour
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.

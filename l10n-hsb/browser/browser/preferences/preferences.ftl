@@ -277,6 +277,17 @@ preferences-web-appearance-override-warning2 =
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Drasty { -brand-short-name } w <a data-l10n-name="themes-link">Rozšěrjenja a drasty</a> rjadować
+preferences-contrast-control-header = Kontrastowe wodźenje
+preferences-contrast-control-description = Websydła maja wšelakorosć prědkowych a pozadkowych barbow. Konfigurujće { -brand-short-name }, zo byšće za lěpšu čitajomnosć na wšěch websydłach samsne barby wužiwał.
+preferences-contrast-control-use-platform-settings =
+    .label = Awtomatiski (systemowe nastajenja wužiwać)
+    .accesskey = A
+preferences-contrast-control-off =
+    .label = Wupinjeny
+    .accesskey = u
+preferences-contrast-control-custom =
+    .label = Swójski
+    .accesskey = S
 preferences-colors-header = Barby
 preferences-colors-description = Standardne barby { -brand-short-name } za tekst, pozadki websydłow a wotkazy přepisać.
 preferences-colors-manage-button =
@@ -1135,6 +1146,13 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = Adresowe polo
 addressbar-suggest = Při wužiwanju adresoweho pola ma so namjetować
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = Adresowe polo – { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
+addressbar-suggest-firefox-suggest = Wubjerće typ namjetow, kotrež so w adresowym polu jewi.
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = Dalše informacije
 addressbar-locbar-history-option =
     .label = Přehladowanska historija
     .accesskey = h
@@ -1167,7 +1185,18 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = Trendowe pytanske namjety pokazać
     .accesskey = d
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = Namjety wot { -brand-short-name }
+addressbar-locbar-suggest-nonsponsored-desc = Wobstarajće sej namjety z weba nastupajo waše pytanje.
+addressbar-locbar-suggest-sponsored-option =
+    .label = Namjety wot sponsorow
+addressbar-locbar-suggest-sponsored-desc = Podpěrajće { -brand-short-name } ze składnostnymi sponserowanymi namjetami
 addressbar-quickactions-learn-more = Dalše informacije
+addressbar-dismissed-suggestions-label = Zaćisnjenje namjety
+addressbar-restore-dismissed-suggestions-description = Zaćisnjene namjety wot sponsorow a { -brand-short-name } wobnowić.
+addressbar-restore-dismissed-suggestions-button =
+    .label = Wobnowić
 
 ## Privacy Section - Content Blocking
 
@@ -1434,23 +1463,16 @@ httpsonly-header = Modus Jenož-HTTPS
 httpsonly-description3 = Zmóžnja jenož wěste zwiski z websydłami. { -brand-short-name } budźe so was prašeć, prjedy hač njewěsće zwjazuje.
 httpsonly-learn-more2 = Kak Jenož-HTTPS funguje
 httpsonly-description = HTTPS wěsty, zaklučowany zwisk mjez { -brand-short-name } a websydłami skići, kotrež wopytujeće. Najwjace websydłow HTTPS podpěruje, a jeli modus Jenož-HTTPS je zmóžnjeny, { -brand-short-name } budźe wšě zwiski na HTTPS aktualizować.
-httpsonly-description2 = { -brand-short-name } wěste a zaklučowane zwiski ze sydłami, kotrež wopytujeće, wutworja. { -brand-short-name } budźe was warnować, jeli zwisk wěsty njeje, hdyž Jenož-HTTPS je aktiwny.
 httpsonly-learn-more = Dalše informacije
 httpsonly-radio-enabled =
     .label = Modus Jenož-HTTPS we wšěch woknach zmóžnić
-httpsonly-radio-enabled2 =
-    .label = HTTPS jenož we wšěch woknach wužiwać
 httpsonly-radio-enabled-pbm =
     .label = Modus Jenož-HTTPS jenož w priwatnych woknach zmóžnić
 httpsonly-radio-disabled3 =
     .label = Modus Jenož-HTTPS njezmóžnić
     .description = { -brand-short-name } snano někotre zwiski aktualizuje
-httpsonly-radio-enabled-pbm2 =
-    .label = HTTPS jenož w priwatnych woknach wužiwać
 httpsonly-radio-disabled =
     .label = Modus Jenož-HTTPS njezmóžnić
-httpsonly-radio-disabled2 =
-    .label = HTTPS najprjedy wupruwować, ale zwiski dowolić, kotrež wěste njejsu
 
 ## DoH Section
 

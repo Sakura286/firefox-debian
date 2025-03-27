@@ -6,13 +6,14 @@
 ## Error page titles
 
 neterror-page-title = 頁面載入發生問題
-certerror-page-title = 警告: 本網站可能有安全性風險
+certerror-page-title = 警告：本網站可能有安全性風險
 certerror-sts-page-title = 未連線: 潛在的安全性問題
 neterror-blocked-by-policy-page-title = 已封鎖頁面
 neterror-captive-portal-page-title = 登入到網路
 neterror-dns-not-found-title = 找不到伺服器
 neterror-malformed-uri-page-title = 網址無效
 general-body-title = 請小心，有些東西不對勁。
+problem-with-this-site-title = 看來此網站有點問題
 
 ## Error page actions
 

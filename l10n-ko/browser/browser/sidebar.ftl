@@ -46,10 +46,6 @@ sidebar-customize-extensions-header = 사이드바 확장 기능
 sidebar-customize-firefox-tools-header =
     .label = { -brand-product-name } 도구
 sidebar-customize-firefox-settings = { -brand-short-name } 설정 관리
-sidebar-position-left =
-    .label = 왼쪽에 표시
-sidebar-position-right =
-    .label = 오른쪽에 표시
 sidebar-vertical-tabs =
     .label = 세로 탭
 sidebar-settings =
@@ -64,18 +60,9 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = 마우스를 올려서 사이드바 펼치기
-sidebar-horizontal-tabs =
-    .label = 가로 탭
-sidebar-customize-tabs-header =
-    .label = 탭 설정
-sidebar-customize-button-header =
-    .label = 사이드바 버튼
-sidebar-customize-position-header =
-    .label = 사이드바 위치
-sidebar-visibility-setting-always-show =
-    .label = 사이드바 펼치기 및 접기
-sidebar-visibility-setting-hide-sidebar =
-    .label = 사이드바 표시 및 숨기기
+expand-on-hover-message =
+    .heading = 마우스를 올려서 펼치기 기능 곧 제공 예정
+    .message = 향후 업데이트에서는 마우스를 올려서 사이드바를 펼칠 수 있습니다.
 
 ## Labels for sidebar context menu items
 
@@ -93,6 +80,12 @@ sidebar-context-menu-bookmark-tab =
     .label = 탭 북마크…
 sidebar-context-menu-copy-link =
     .label = 링크 복사
+sidebar-context-menu-hide-sidebar =
+    .label = 사이드바 숨기기
+sidebar-context-menu-enable-vertical-tabs =
+    .label = 세로 탭 켜기
+sidebar-context-menu-customize-sidebar =
+    .label = 사이드바 사용자 지정
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
@@ -138,8 +131,6 @@ sidebar-menu-open-bookmarks-tooltip = 북마크 열기 ({ $shortcut })
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-close-bookmarks-tooltip = 북마크 닫기 ({ $shortcut })
-sidebar-menu-open-ai-chatbot-tooltip = AI 챗봇 열기
-sidebar-menu-close-ai-chatbot-tooltip = AI 챗봇 닫기
 
 ## Tooltips displayed over the AI chatbot icon.
 ## Variables:

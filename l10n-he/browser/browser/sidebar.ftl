@@ -46,10 +46,6 @@ sidebar-customize-extensions-header = הרחבות סרגל צד
 sidebar-customize-firefox-tools-header =
     .label = כלים של { -brand-product-name }
 sidebar-customize-firefox-settings = ניהול הגדרות { -brand-short-name }
-sidebar-position-left =
-    .label = להציג בצד שמאל
-sidebar-position-right =
-    .label = להציג בצד ימין
 sidebar-vertical-tabs =
     .label = לשוניות אנוכיות
 sidebar-settings =
@@ -64,18 +60,9 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = הרחבת סרגל הצד בעת ריחוף העכבר עליו
-sidebar-horizontal-tabs =
-    .label = לשוניות אופקיות
-sidebar-customize-tabs-header =
-    .label = הגדרות לשוניות
-sidebar-customize-button-header =
-    .label = כפתור סרגל הצד
-sidebar-customize-position-header =
-    .label = מיקום סרגל הצד
-sidebar-visibility-setting-always-show =
-    .label = מרחיב ומכווץ את סרגל הצד
-sidebar-visibility-setting-hide-sidebar =
-    .label = מציג ומסתיר את סרגל הצד
+expand-on-hover-message =
+    .heading = הרחבה בריחוף עם העכבר תגיע בקרוב
+    .message = בעדכון עתידי, תהיה לך אפשרות להרחיב את סרגל הצד באמצעות ריחוף העכבר עליו
 
 ## Labels for sidebar context menu items
 
@@ -93,6 +80,12 @@ sidebar-context-menu-bookmark-tab =
     .label = יצירת סימנייה ללשונית…
 sidebar-context-menu-copy-link =
     .label = העתקת קישור
+sidebar-context-menu-hide-sidebar =
+    .label = הסתרת סרגל הצד
+sidebar-context-menu-enable-vertical-tabs =
+    .label = הפעלת לשוניות אנוכיות
+sidebar-context-menu-customize-sidebar =
+    .label = התאמה אישית של סרגל הצד
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
@@ -138,8 +131,6 @@ sidebar-menu-open-bookmarks-tooltip = פתיחת סימניות ({ $shortcut })
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-close-bookmarks-tooltip = סגירת סימניות ({ $shortcut })
-sidebar-menu-open-ai-chatbot-tooltip = פתיחת צ’אט בוט AI
-sidebar-menu-close-ai-chatbot-tooltip = סגירת צ’אט בוט AI
 
 ## Tooltips displayed over the AI chatbot icon.
 ## Variables:

@@ -109,7 +109,7 @@ mr1-onboarding-theme-description-alpenglow =
         Օգտագործեք փոփոխական, գույնային ոճ կոճակների,
         ցանկերի և պատուհանների համար:
 # Selector description for default themes
-mr2-onboarding-default-theme-label = Ուսումնասիրեք սկզբնադիր ոճերը:
+mr2-onboarding-default-theme-label = Ուսումնասիրել սկզբնադիր ոճերը:
 
 ## Strings for Thank You page
 
@@ -132,7 +132,7 @@ mr2022-language-mismatch-subtitle = Մեր համայնքի շնորհիվ { -br
 onboarding-live-language-button-label-downloading = Լեզվի փաթեթի ներբեռնում { $negotiatedLanguage }-ի համար…
 onboarding-live-language-waiting-button = Հասանելի լեզուների ստացում…
 onboarding-live-language-installing = Լեզվի փաթեթի տեղադրում { $negotiatedLanguage }-ի համար…
-mr2022-onboarding-live-language-switch-to = Անցնել { $negotiatedLanguage }-ի
+mr2022-onboarding-live-language-switch-to = Փոխարկվել { $negotiatedLanguage }-ին
 mr2022-onboarding-live-language-continue-in = Շարունակել { $appLanguage }-ով
 onboarding-live-language-secondary-cancel-download = Չեղարկել
 onboarding-live-language-skip-button-label = Բաց թողնել
@@ -168,7 +168,7 @@ mr2022-onboarding-secondary-skip-button-label = Բաց թողնել այս քա�
 # Primary button string used on new user onboarding first screen showing multiple actions such as Set Default, Import from previous browser.
 mr2022-onboarding-easy-setup-primary-button-label = Պահել և շարունակել
 # Set Default action checkbox label used on new user onboarding first screen
-mr2022-onboarding-easy-setup-set-default-checkbox-label = Կայել { -brand-short-name }-ը որպես սկզբնադիր զննիչ
+mr2022-onboarding-easy-setup-set-default-checkbox-label = Կայել { -brand-short-name }-ը որպես սկզբնադիր դիտարկիչ
 # Import action checkbox label used on new user onboarding first screen
 mr2022-onboarding-easy-setup-import-checkbox-label = Ներմուծել նախորդ դիտարկիչից
 
@@ -209,8 +209,8 @@ mr2022-onboarding-existing-pin-checkbox-label = Նաև ավելացրեք { -bra
 ## MR2022 New User Set Default screen strings
 
 # This string is the title used when the user already has pinned the browser, but has not set default.
-mr2022-onboarding-set-default-title = Դարձրեք { -brand-short-name }-ը ձեր հիմնական զննիչը
-mr2022-onboarding-set-default-primary-button-label = Կայեք { -brand-short-name }-ը որպես սկզբնադիր զննիչ
+mr2022-onboarding-set-default-title = Դարձրեք { -brand-short-name }-ը Ձեր հիմնական դիտարկիչը
+mr2022-onboarding-set-default-primary-button-label = Կայեք { -brand-short-name }-ը որպես սկզբնադիր դիտարկիչ
 
 ## MR2022 Get Started screen strings.
 ## These strings will be used on the welcome page
@@ -351,6 +351,8 @@ onboarding-existing-vertical-tabs-label = Փորձեք ուղղահայաց նե
 onboarding-flair-text = Նոր
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
 onboarding-existing-horizontal-tabs-label = Պահել հորիզոնական ներդիրները
+# Additional setup card for setting up aichatbot in the sidebar
+onboarding-genai-sidebar-title = Փորձեք ԱԲ չաթբոտը Կողագոտում
 onboarding-genai-sidebar-primary-button = Ընտրեք չաթ բոտ
 onboarding-genai-sidebar-secondary-button = Սկսել դիտարկումը
 

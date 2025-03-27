@@ -259,6 +259,17 @@ preferences-web-appearance-override-warning2 =
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = <a data-l10n-name="themes-link">アドオンとテーマ</a> で { -brand-short-name } のテーマを管理する
+preferences-contrast-control-header = コントラスト制御
+preferences-contrast-control-description = ウェブサイトは様々な前景色と背景色を使用しています。読みやすさを向上させるため、ウェブサイトが同じ配色を使用するように { -brand-short-name } を設定します。
+preferences-contrast-control-use-platform-settings =
+    .label = 自動 (システム設定を使用)
+    .accesskey = A
+preferences-contrast-control-off =
+    .label = オフ
+    .accesskey = O
+preferences-contrast-control-custom =
+    .label = カスタム
+    .accesskey = C
 preferences-colors-header = 配色
 preferences-colors-description = ウェブサイトのテキスト、背景、リンクを、{ -brand-short-name } の既定の配色で上書きします。
 preferences-colors-manage-button =
@@ -1111,7 +1122,14 @@ cookie-banner-blocker-checkbox-label =
 ## Privacy Section - Address Bar
 
 addressbar-header = アドレスバー
-addressbar-suggest = アドレスバーの使用時に表示する候補
+addressbar-suggest = アドレスバーの使用時に表示する候補を選択してください。
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = アドレスバー — { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
+addressbar-suggest-firefox-suggest = アドレスバーに表示する候補の種類を選択してください。
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = 詳細情報
 addressbar-locbar-history-option =
     .label = 閲覧履歴
     .accesskey = h
@@ -1144,7 +1162,18 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = トレンド検索の候補を表示する
     .accesskey = t
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = { -brand-short-name } からの検索候補
+addressbar-locbar-suggest-nonsponsored-desc = 検索語句に関連する候補をウェブから取得します
+addressbar-locbar-suggest-sponsored-option =
+    .label = スポンサーからの提案
+addressbar-locbar-suggest-sponsored-desc = スポンサーからの提案を随時表示して { -brand-short-name } を支援します
 addressbar-quickactions-learn-more = 詳細情報
+addressbar-dismissed-suggestions-label = 閉じた提案
+addressbar-restore-dismissed-suggestions-description = スポンサーと { -brand-short-name } からの閉じてしまった提案を復元します。
+addressbar-restore-dismissed-suggestions-button =
+    .label = 復元
 
 ## Privacy Section - Content Blocking
 
@@ -1409,23 +1438,16 @@ httpsonly-header = HTTPS-Only モード
 httpsonly-description3 = 安全な接続だけをウェブサイトに許可します。接続が安全でない場合は { -brand-short-name } に確認を求められます。
 httpsonly-learn-more2 = HTTPS-Only モードの動作について
 httpsonly-description = HTTPS は { -brand-short-name } とあなたが訪れるウェブサイトとの間に、暗号化された安全な接続を提供します。多くのウェブサイトは HTTPS に対応しており、HTTPS-Only モードを有効にすると { -brand-short-name } はすべての接続を HTTPS に切り替えます。
-httpsonly-description2 = あなたが訪れたサイトとの間で { -brand-short-name } が暗号化された安全な接続を確立します。HTTPS-Only モードが有効のときに接続が安全でない場合は { -brand-short-name } が警告します。
 httpsonly-learn-more = 詳細
 httpsonly-radio-enabled =
     .label = すべてのウィンドウで HTTPS-Only モードを有効にする
-httpsonly-radio-enabled2 =
-    .label = すべてのウィンドウで HTTPS のみを使用する
 httpsonly-radio-enabled-pbm =
     .label = プライベートウィンドウのみ HTTPS-Only モードを有効にする
 httpsonly-radio-disabled3 =
     .label = HTTPS-Only モードを有効にしない
     .description = 設定に関わらず { -brand-short-name } は一部の通信を安全な接続にアップグレードすることがあります。
-httpsonly-radio-enabled-pbm2 =
-    .label = プライベートウィンドウで HTTPS のみを使用する
 httpsonly-radio-disabled =
     .label = HTTPS-Only モードを有効にしない
-httpsonly-radio-disabled2 =
-    .label = HTTPS を優先するが安全でない接続も許可する
 
 ## DoH Section
 

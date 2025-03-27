@@ -11,6 +11,7 @@ experimental-features-css-masonry-description = Mengaktifkan dukungan untuk fitu
 # by various online articles and is technical in nature.
 experimental-features-web-gpu2 =
     .label = API Web: WebGPU
+experimental-features-web-gpu-description3 = <a data-l10n-name="wikipedia-webgpu">WebGPU API</a> mendukung komputasi dan rendering grafis tingkat rendah dengan <a data-l10n-name="wikipedia-gpu">Graphics Processing Unit (GPU)</a> pada perangkat atau komputer pengguna. Versi pertama <a data-l10n-name="spec">spesifikasi</a> hampir final. Lihat <a data-l10n-name="bugzilla">bug 1616739</a> untuk detail lebih lanjut.
 # The title of the experiment should be kept in English as it may be referenced
 # by various online articles and is technical in nature.
 experimental-features-media-jxl =
@@ -45,3 +46,14 @@ experimental-features-js-warp-description = Aktifkan Warp, sebuah proyek untuk m
 experimental-features-ime-search =
     .label = Bilah Alamat: Tampilkan hasil selama komposisi IME
 experimental-features-ime-search-description = IME (Input Method Editor) adalah alat yang memungkinkan Anda memasukkan simbol kompleks, seperti yang digunakan dalam bahasa tulis Asia Timur atau India, menggunakan papan ketik standar. Mengaktifkan eksperimen ini akan membuat panel alamat terbuka, menampilkan hasil pencarian dan saran, ketika menggunakan IME untuk memasukkan teks. Perhatikan bahwa IME mungkin menampilkan panel yang menutupi hasil bilah alamat, karena itu preferensi ini hanya disarankan bagi IME tidak menggunakan panel jenis ini.
+# Auto Picture-in-Picture
+experimental-features-auto-pip =
+    .label = Gambar-dalam-Gambar: buka otomatis pada sakelar tab
+experimental-features-auto-pip-description = Aktifkan Gambar-dalam-Gambar pada video yang sedang diputar saat beralih tab.
+experimental-features-group-developer-tools =
+    .label = Perangkat Pengembang
+experimental-features-group-webpage-display =
+    .label = Tampilan Laman Web
+experimental-features-group-customize-browsing =
+    .label = Ubahsuai penjelajahan Anda
+experimental-features-group-customize-browsing-description = Jika Anda mencoba fitur ini, <a data-l10n-name="connect">bagikan pendapat Anda tentang Connect</a>

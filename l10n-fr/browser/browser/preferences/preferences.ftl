@@ -271,6 +271,16 @@ preferences-web-appearance-override-warning2 =
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Gérez les thèmes de { -brand-short-name } depuis la section <a data-l10n-name="themes-link">Extensions et thèmes</a>
+preferences-contrast-control-header = Contrôle du contraste
+preferences-contrast-control-use-platform-settings =
+    .label = Automatique (utiliser les paramètres système)
+    .accesskey = A
+preferences-contrast-control-off =
+    .label = Désactivé
+    .accesskey = D
+preferences-contrast-control-custom =
+    .label = Personnalisé
+    .accesskey = P
 preferences-colors-header = Couleurs
 preferences-colors-description = Remplacez les couleurs par défaut de { -brand-short-name } pour le texte, les arrière-plans de sites web et les liens.
 preferences-colors-manage-button =
@@ -1127,6 +1137,13 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = Barre d’adresse
 addressbar-suggest = Lors de l’utilisation de la barre d’adresse, afficher des suggestions depuis
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = Barre d’adresse — { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
+addressbar-suggest-firefox-suggest = Choisissez le type de suggestions qui apparaîtront dans la barre d’adresse.
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = En savoir plus
 addressbar-locbar-history-option =
     .label = L’historique de navigation
     .accesskey = H
@@ -1159,7 +1176,18 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = Afficher les suggestions de recherche populaires
     .accesskey = s
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = Suggestions de { -brand-short-name }
+addressbar-locbar-suggest-nonsponsored-desc = Obtenir des suggestions du Web en rapport avec votre recherche.
+addressbar-locbar-suggest-sponsored-option =
+    .label = Suggestions de sponsors
+addressbar-locbar-suggest-sponsored-desc = Soutenez { -brand-short-name } en affichant de temps en temps des suggestions sponsorisées.
 addressbar-quickactions-learn-more = En savoir plus
+addressbar-dismissed-suggestions-label = Suggestions rejetées
+addressbar-restore-dismissed-suggestions-description = Restaurer les suggestions rejetées des sponsors et de { -brand-short-name }.
+addressbar-restore-dismissed-suggestions-button =
+    .label = Restaurer
 
 ## Privacy Section - Content Blocking
 
@@ -1426,23 +1454,16 @@ httpsonly-header = Mode HTTPS uniquement
 httpsonly-description3 = Ce mode autorise seulement les connexions sécurisées aux sites web. { -brand-short-name } demande avant d’établir une connexion non sécurisée.
 httpsonly-learn-more2 = Fonctionnement du mode HTTPS uniquement
 httpsonly-description = HTTPS procure une connexion sûre et chiffrée entre { -brand-short-name } et les sites web sur lesquels vous vous rendez. La plupart des sites web prennent en charge HTTPS. Si le mode HTTPS uniquement est activé, { -brand-short-name } surclassera alors toutes les connexions en HTTPS.
-httpsonly-description2 = { -brand-short-name } établit des connexions sécurisées et chiffrées avec les sites que vous visitez. { -brand-short-name } vous avertira si une connexion n’est pas sécurisée lorsque « HTTPS uniquement » est activé.
 httpsonly-learn-more = En savoir plus
 httpsonly-radio-enabled =
     .label = Activer le mode HTTPS uniquement dans toutes les fenêtres
-httpsonly-radio-enabled2 =
-    .label = Utiliser uniquement HTTPS dans toutes les fenêtres
 httpsonly-radio-enabled-pbm =
     .label = Activer le mode HTTPS uniquement dans les fenêtres privées seulement
 httpsonly-radio-disabled3 =
     .label = Ne pas activer le mode HTTPS uniquement
     .description = { -brand-short-name } peut tout de même surclasser certaines connexions
-httpsonly-radio-enabled-pbm2 =
-    .label = Utiliser uniquement HTTPS dans les fenêtres de navigation privée
 httpsonly-radio-disabled =
     .label = Ne pas activer le mode HTTPS uniquement
-httpsonly-radio-disabled2 =
-    .label = Essayer d’abord HTTPS, mais autoriser les connexions non sécurisées
 
 ## DoH Section
 

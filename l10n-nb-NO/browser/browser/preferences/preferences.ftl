@@ -3,6 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = Send nettsteder et «Ikke spor»-signal om at du ikke vil bli sporet
+do-not-track-removal = Vi støtter ikke lenger «Ikke spor»-signalet
 do-not-track-description2 =
     .label = Send nettsteder en «Ikke spor»-forespørsel
     .accesskey = d
@@ -147,6 +148,11 @@ preferences-data-migration-description = Importer bokmerker, passord, historikk 
 preferences-data-migration-button =
     .label = Importer data
     .accesskey = m
+preferences-profiles-header = Profiler
+preferences-manage-profiles-description = Hver profil har separate nettlesingsdata og innstillinger, inkludert historikk, passord med mer.
+preferences-manage-profiles-learn-more = Les mer
+preferences-manage-profiles-button =
+    .label = Behandle profiler
 tabs-group-header = Faner
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab veksler mellom faner i nylig brukt-rekkefølge
@@ -154,6 +160,17 @@ ctrl-tab-recently-used-order =
 open-new-link-as-tabs =
     .label = Åpne lenker i faner istedenfor nye vindu
     .accesskey = f
+ask-on-close-multiple-tabs =
+    .label = Spør før lukking av flere faner
+    .accesskey = p
+# This string is used for the confirm before quitting preference.
+# Variables:
+#   $quitKey (string) - the quit keyboard shortcut, and formatted
+#                       in the same manner as it would appear,
+#                       for example, in the File menu.
+ask-on-quit-with-key =
+    .label = Spør før du avslutter med { $quitKey }
+    .accesskey = a
 confirm-on-close-multiple-tabs =
     .label = Bekreft før lukking av flere faner
     .accesskey = B
@@ -213,6 +230,15 @@ containers-remove-cancel-button = Ikke fjern denne beholderen
 settings-tabs-show-image-in-preview =
     .label = Vis en forhåndsvisning når du holder musepekeren over en fane
     .accessKey = f
+browser-layout-header = Nettleserutforming
+browser-layout-horizontal-tabs =
+    .label = Horisontale faner
+browser-layout-horizontal-tabs-desc = Vis øverst i nettleseren
+browser-layout-vertical-tabs =
+    .label = Vertikale faner
+browser-layout-vertical-tabs-desc = Vis på siden, i sidestolpen
+browser-layout-show-sidebar =
+    .label = Vis sidestolpe
 
 ## General Section - Language & Appearance
 
@@ -787,6 +813,9 @@ sync-currently-syncing-creditcards = Betalingskort
 sync-currently-syncing-payment-methods = Betalingsmåter
 sync-currently-syncing-addons = Utvidelser
 sync-currently-syncing-settings = Innstillinger
+sync-manage-options =
+    .label = Behandle synkronisering …
+    .accesskey = B
 sync-change-options =
     .label = Endre…
     .accesskey = E
@@ -839,6 +868,13 @@ sync-engine-settings =
     .label = Innstillinger
     .tooltiptext = Generelle, personvern- og sikkerhetsinnstillinger du har endret
     .accesskey = n
+sync-choose-what-to-sync-dialog4 =
+    .title = Behandle hva som synkroniseres på alle de tilkoblede enhetene dine
+    .style = min-width: 36em;
+    .buttonlabelaccept = Lagre
+    .buttonaccesskeyaccept = L
+    .buttonlabelextra2 = Koble fra …
+    .buttonaccesskeyextra2 = K
 
 ## The device name controls.
 
@@ -1090,6 +1126,13 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = Adresselinje
 addressbar-suggest = Når du bruker adresselinjen, føreslå
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = Adresselinje — { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
+addressbar-suggest-firefox-suggest = Velg typen forslag som vises i adresselinjen.
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = Les mer
 addressbar-locbar-history-option =
     .label = Nettleserhistorikk
     .accesskey = h
@@ -1122,7 +1165,15 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = Vis populære søkeforslag
     .accesskey = s
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = Forslag fra { -brand-short-name }
+addressbar-locbar-suggest-nonsponsored-desc = Få forslag fra nettet relatert til søket ditt
+addressbar-locbar-suggest-sponsored-option =
+    .label = Forslag fra sponsorer
 addressbar-quickactions-learn-more = Les mer
+addressbar-restore-dismissed-suggestions-button =
+    .label = Gjenopprett
 
 ## Privacy Section - Content Blocking
 
@@ -1285,17 +1336,31 @@ permissions-addon-exceptions =
 collection-header = Datainnsamling og bruk for { -brand-short-name }
 collection-header2 = Datainnsamling og bruk for { -brand-short-name }
     .searchkeywords = telemetri
+preferences-collection-description = Vi streber etter å gi deg valg og samler bare inn minimalt med data som er nødvendig for å forbedre { -brand-product-name } for alle.
+preferences-collection-privacy-notice = Vis personvernbestemmelser
 collection-description = Vi prøver alltid å gi deg valg og samler bare det vi trenger for å levere og forbedre { -brand-short-name } for alle. Vi ber alltid om tillatelse før vi aksepterer personopplysninger.
 collection-privacy-notice = Personvernbestemmelser
 collection-health-report-telemetry-disabled = Du tillater ikke lenger { -vendor-short-name } å samle inn teknisk data og data om bruk. Alle tidligere data vil bli slettet innen 30 dager.
 collection-health-report-telemetry-disabled-link = Les mer
+collection-usage-ping =
+    .label = Send ping for daglig bruk til { -vendor-short-name }
+    .accesskey = u
+collection-usage-ping-description = Dette hjelper { -vendor-short-name } med å beregne aktive brukere.
+collection-health-report2 =
+    .label = Send tekniske data og data om bruk til { -vendor-short-name }
+    .accesskey = e
 collection-health-report =
     .label = Tillat { -brand-short-name } å sende tekniske data og data for bruk til { -vendor-short-name }
     .accesskey = r
 collection-health-report-link = Les mer
+collection-studies2 =
+    .label = Installer og kjør studier
 collection-studies =
     .label = Tillat { -brand-short-name } å installere og kjøre studier
 collection-studies-link = Vis { -brand-short-name }-studier
+collection-backlogged-crash-reports2 =
+    .label = Send inn krasjrapporter automatisk
+    .accesskey = k
 addon-recommendations =
     .label = Tillat { -brand-short-name } å komme med tilpassede utvidelsesanbefalinger
 addon-recommendations-link = Les mer
@@ -1363,21 +1428,18 @@ space-alert-under-5gb-message2 = <strong>{ -brand-short-name } er i ferd med å 
 ## Privacy Section - HTTPS-Only
 
 httpsonly-header = Kun-HTTPS-modus
+httpsonly-learn-more2 = Hvordan kun-HTTPS-modus fungerer
 httpsonly-description = HTTPS gir en sikker, kryptert forbindelse mellom { -brand-short-name } og nettstedene du besøker. De fleste nettsteder støtter HTTPS, og hvis kun-HTTPS er aktivert, vil { -brand-short-name } oppgradere alle tilkoblinger til HTTPS.
-httpsonly-description2 = { -brand-short-name } oppretter sikre og krypterte forbindelser til nettsteder du besøker. { -brand-short-name } vil advare deg hvis en tilkobling ikke er sikker når Kun-HTTPS er på.
 httpsonly-learn-more = Les mer
 httpsonly-radio-enabled =
     .label = Aktiver kun-HTTPS i alle vinduer
-httpsonly-radio-enabled2 =
-    .label = Bruk kun HTTPS i alle vinduer
 httpsonly-radio-enabled-pbm =
     .label = Aktiver kun-HTTPS kun i private vinduer
-httpsonly-radio-enabled-pbm2 =
-    .label = Bruk kun HTTPS i private vinduer
+httpsonly-radio-disabled3 =
+    .label = Ikke aktiver kun-HTTPS-modus
+    .description = { -brand-short-name } kan fortsatt oppgradere noen tilkoblinger
 httpsonly-radio-disabled =
     .label = Ikke aktiver kun-HTTPS
-httpsonly-radio-disabled2 =
-    .label = Prøv HTTPS først, men tillat tilkoblinger som ikke er sikre
 
 ## DoH Section
 

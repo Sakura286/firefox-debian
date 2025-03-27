@@ -445,6 +445,11 @@ onboarding-checklist-sign-up = Daftar atau masuk ke akun Anda
 
 tab-groups-onboarding-feature-callout-title = Coba grup tab untuk mengurangi tercecer, lebih fokus
 tab-groups-onboarding-feature-callout-subtitle = Atur dengan menyeret satu tab di atas tab lainnya untuk membuat grup pertama Anda.
+tab-groups-onboarding-create-group-title-2 = Temukan grup tab Anda di sini kapan saja.
+tab-groups-onboarding-create-group-no-alltabs-button-title = Temukan grup Anda dengan mencarinya di bilah alamat.
+tab-groups-onboarding-saved-groups-title-2 = Saat Anda menutup grup tab, Anda dapat membukanya kembali di sini kapan saja.
+tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Temukan grup tertutup Anda dengan mencarinya di bilah alamat.
+tab-groups-onboarding-session-restore-title = Buka kembali grup tab Anda di sini kapan saja.
 tab-groups-onboarding-saved-groups-title = Jika Anda menutup grup tab, Anda dapat membukanya kembali di sini kapan saja.
 tab-groups-onboarding-dismiss = Oke
 
@@ -459,3 +464,11 @@ multi-profile-callout-cta = Buat profil
 
 ## Desktop to Mobile Adoption feature callout strings
 
+# If translating the headline is challenging, consider using a simplified alternative as a reference: 'Sync your browsing with Firefox for mobile.'
+desktop-to-mobile-headline = Unduh, sinkronkan, dan mulai!
+# The phrase, 'on the go', is used to describe when people are very busy and are traveling from place to place.
+desktop-to-mobile-subtitle = Pindai kode QR untuk mengunduh { -brand-product-name } untuk seluler. Setelah dipasang, pilih “Sinkronkan ke seluler” untuk mengakses kata sandi, markah, dan lainnya saat bepergian.
+dismiss-button-label = Tutup
+sync-to-mobile-button-label = Sinkronkan ke ponsel
+desktop-to-mobile-qr-code-alt =
+    .aria-label = Kode QR untuk mengunduh { -brand-product-name } untuk seluler

@@ -5,11 +5,6 @@
 
 ## Generative AI (GenAI) Settings section
 
-genai-settings-chat-description = Thêm chatbot bạn chọn vào thanh lề để truy cập nhanh khi bạn duyệt. <a data-l10n-name="connect">Chia sẻ phản hồi</a>
-genai-settings-chat-choose = Chọn một chatbot
-genai-settings-chat-choose-one-menuitem =
-    .label = Chọn một
-genai-settings-chat-links = Khi bạn chọn chatbot, bạn đồng ý với các điều khoản sử dụng và chính sách quyền riêng tư của nhà cung cấp.
 genai-settings-chat-chatgpt-links = Bằng cách chọn ChatGPT, bạn đồng ý với <a data-l10n-name="link1">điều khoản sử dụng</a> và <a data-l10n-name="link2">chính sách riêng tư</a> của OpenAI.
 genai-settings-chat-claude-links = Bằng việc chọn Anthropic Claude, bạn đồng ý với <a data-l10n-name="link1">điều khoản dịch vụ của người dùng</a>, <a data-l10n-name="link2">chính sách sử dụng</a> và <a data-l10n-name="link3">chính sách riêng tư</a> của Anthropic.
 genai-settings-chat-copilot-links = Bằng cách chọn Copilot, bạn đồng ý với <a data-l10n-name="link1">điều khoản trải nghiệm của Copilot AI</a> và <a data-l10n-name="link2">cam kết quyền riêng tư của Microsoft</a>.
@@ -17,9 +12,6 @@ genai-settings-chat-gemini-links = Bằng cách chọn Google Gemini, bạn đ�
 genai-settings-chat-huggingchat-links = Bằng cách sử dụng HuggingChat, bạn đồng ý với <a data-l10n-name="link1">thông báo về quyền riêng tư của HuggingChat</a> và <a data-l10n-name="link2">chính sách riêng tư của Hugging Face</a>.
 genai-settings-chat-lechat-links = Bằng cách sử dụng Le Chat Mistral, bạn đồng ý với <a data-l10n-name="link1">điều khoản dịch vụ</a> và <a data-l10n-name="link2">chính sách riêng tư</a> của Mistral AI.
 genai-settings-chat-localhost-links = Mang theo chatbot cục bộ của riêng bạn, chẳng hạn như <a data-l10n-name="link1">llamafile</a> từ nhóm Innovation của { -vendor-short-name }.
-genai-settings-chat-shortcuts =
-    .description = Hiển thị lối tắt đến lời nhắc khi bạn chọn văn bản. { -brand-short-name } gửi văn bản, tiêu đề trang và lời nhắc đến chatbot.
-    .label = Hiển thị lời nhắc khi chọn văn bản
 
 ## Chatbot prompts
 ## Prompts are plain language ‘instructions’ sent to a chatbot.
@@ -163,3 +155,12 @@ genai-onboarding-huggingchat-switch = Chuyển đổi giữa tập hợp các m�
 genai-onboarding-huggingchat-price-2 = Miễn phí; yêu cầu tài khoản cho một số lượng yêu cầu nhất định
 genai-onboarding-lechat-generate = Tạo văn bản và mã
 genai-onboarding-lechat-price = Miễn phí; yêu cầu tài khoản
+
+## Model Optin Component
+
+genai-model-optin-continue =
+    .label = Tiếp tục
+genai-model-optin-optout =
+    .label = Hủy bỏ
+genai-model-optin-cancel =
+    .label = Hủy bỏ

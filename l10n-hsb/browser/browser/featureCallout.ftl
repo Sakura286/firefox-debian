@@ -59,12 +59,45 @@ split-dismiss-button-dont-show-option-label = Tute poručenje hižo njepokazać
 split-dismiss-button-show-fewer-option-label = Mjenje poručenjow pokazać
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Nastajenja rjadować
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Tute poručenje hižo njepokazać
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Mjenje poručenjow pokazać
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Nastajenja rjadować
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Titule rajtarkow w bóčnicy pokazać
 sidebar-button-callout-subtitle = Wužiwajće tłóčatko bóčnicy, zo byšće bóčnicu pokazał, zo byšće titule rajtarkow widźał.
 sidebar-button-callout-vertical-tabs = Zo byšće swoje rajtarki pokazał, wubjerće tłóčatko bóčnicy w symbolowej lajsće.
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = Z přewjele rajtarkami překopjeny?
+vertical-tabs-callout-1-subtitle = Wupruwujće naše wuhotowanje wertikalnych rajtarkow, zo byšće swoju lisćinu rajtarkow spěšnje skenował. Zažne testowarjo rozprawjeja, zo so lěpje organizowane čuja. Móžeće kóždy čas přeměnić.
+vertical-tabs-callout-1-cta-button = Wupruwujće wertikalne rajtarki
+vertical-tabs-callout-2-cta-button = Nětko wupruwować
+vertical-tabs-callout-2-title = Maće wjele rajtarkow wočinjenych? Wupruwujće wertikalne rajtarki.
+vertical-tabs-callout-2-subtitle = Tute wuhotowanje wam spěšne skenowanje wašeje lisćiny rajtarkow wosnadnja. Nimo toho móžeće šěrokosć přiměrić, zo byšće wjace abo mjenje wot titulow rajtarkow widźał.
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = Zhubjeće čaru swojich wažnych rajtarkow?
+sidebar-pins-callout-subtitle = Spytajśo je připjeć, štož je horjeka we wašej lisćinje rajtarkow wostaji. Klikńće z prawej tastu na rajtark, kotryž chceće připjeć a wubjerće potom Rajtark připjeć.
+sidebar-pins-callout-cta-button = Rajtark připinyć
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = Bóčnica: waše městno za nastroje a rajtarki
+sidebar-customization-callout-1-subtitle = Z bóčnicu { -brand-product-name } maće spěšny přistup k swojej přehladowanskej historiji, rajtarki z druhich gratow a chatbot KI – wšitko, bjeztoho zo byšće dyrbjał swój hłowny napohlad wopušćić.
+sidebar-customization-callout-callout-button = Bóčnicu přiměrić
+sidebar-customization-callout-dismiss-button = Bóčnicu schować
+sidebar-customization-callout-2-title = Přiswojće sej bóčnicu { -brand-product-name }
+sidebar-customization-callout-2-subtitle = Přidajće a wotstrońće nastroje. Stajće swoje rajtarki do bóčnicy. Wupruwujće chatbot KI. Kak swoju bóčnicu přiměrjeće, wot was wotwisuje.
 
 ## Sidebar Callout Survey Strings
 

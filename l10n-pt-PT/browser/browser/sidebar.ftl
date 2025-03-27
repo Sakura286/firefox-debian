@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = Chatbot de IA
 menu-view-review-checker =
     .label = Verificador de avaliações
+menu-view-contextual-password-manager =
+    .label = Palavras-passe
 sidebar-options-menu-button =
     .title = Abrir menu
 
@@ -44,10 +46,6 @@ sidebar-customize-extensions-header = Extensões da barra lateral
 sidebar-customize-firefox-tools-header =
     .label = Ferramentas do { -brand-product-name }
 sidebar-customize-firefox-settings = Gerir as definições do { -brand-short-name }
-sidebar-position-left =
-    .label = Mostrar à esquerda
-sidebar-position-right =
-    .label = Mostrar à direita
 sidebar-vertical-tabs =
     .label = Separadores verticais
 sidebar-settings =
@@ -62,18 +60,9 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Expandir barra lateral ao pairar
-sidebar-horizontal-tabs =
-    .label = Separadores horizontais
-sidebar-customize-tabs-header =
-    .label = Definições dos separadores
-sidebar-customize-button-header =
-    .label = Botão da barra lateral
-sidebar-customize-position-header =
-    .label = Posição da barra lateral
-sidebar-visibility-setting-always-show =
-    .label = Expandir e colapsar a barra lateral
-sidebar-visibility-setting-hide-sidebar =
-    .label = Mostrar e ocultar a barra lateral
+expand-on-hover-message =
+    .heading = Expandir ao pairar em breve
+    .message = Numa futura atualização poderá expandir a barra lateral ao pairar.
 
 ## Labels for sidebar context menu items
 
@@ -91,6 +80,12 @@ sidebar-context-menu-bookmark-tab =
     .label = Adicionar separador aos marcadores…
 sidebar-context-menu-copy-link =
     .label = Copiar ligação
+sidebar-context-menu-hide-sidebar =
+    .label = Ocultar barra lateral
+sidebar-context-menu-enable-vertical-tabs =
+    .label = Ativar separadores verticais
+sidebar-context-menu-customize-sidebar =
+    .label = Personalizar barra lateral
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
@@ -115,6 +110,8 @@ sidebar-menu-customize-label =
     .label = Personalizar barra lateral
 sidebar-menu-review-checker-label =
     .label = Verificador de avaliações
+sidebar-menu-contextual-password-manager-label =
+    .label = Palavras-passe
 
 ## Tooltips for sidebar menu items.
 
@@ -134,8 +131,6 @@ sidebar-menu-open-bookmarks-tooltip = Abrir os marcadores ({ $shortcut })
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-close-bookmarks-tooltip = Fechar os marcadores ({ $shortcut })
-sidebar-menu-open-ai-chatbot-tooltip = Abrir o chatbot de IA
-sidebar-menu-close-ai-chatbot-tooltip = Fechar o chatbot de IA
 
 ## Tooltips displayed over the AI chatbot icon.
 ## Variables:
@@ -157,6 +152,8 @@ sidebar-menu-syncedtabs-header =
     .heading = Separadores de outros dispositivos
 sidebar-menu-bookmarks-header =
     .heading = Marcadores
+sidebar-menu-cpm-header =
+    .heading = Palavras-passe
 sidebar-panel-header-close-button =
     .tooltiptext = Fechar
 

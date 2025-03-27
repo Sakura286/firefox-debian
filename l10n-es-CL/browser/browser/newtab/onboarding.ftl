@@ -445,9 +445,12 @@ onboarding-checklist-sign-up = Registrarse o conectarse a tu cuenta
 
 tab-groups-onboarding-feature-callout-title = Prueba los grupos de pestañas para lograr menos desorden y más concentración
 tab-groups-onboarding-feature-callout-subtitle = Organízate arrastrando una pestaña sobre otra para crear tu primer grupo.
-tab-groups-onboarding-create-group-title = Encuentra tus grupos abiertos en la barra de pestañas o buscándolos en la barra de direcciones.
+tab-groups-onboarding-create-group-title-2 = Encuentra tus grupos de pestañas aquí en cualquier momento.
+tab-groups-onboarding-create-group-no-alltabs-button-title = Encuentra tus grupos buscándolos en la barra de direcciones.
+tab-groups-onboarding-saved-groups-title-2 = Cuando cierras un grupo de pestañas, puedes reabrirlo aquí en cualquier momento.
+tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Encuentra tus grupos cerrados buscándolos en la barra de direcciones.
+tab-groups-onboarding-session-restore-title = Reabre tus grupos de pestañas aquí en cualquier momento.
 tab-groups-onboarding-saved-groups-title = Si cierras un grupo de pestañas, puedes reabrirlo aquí en cualquier momento.
-tab-groups-onboarding-saved-groups-no-alltabs-button-title = Encuentre tus grupos de pestañas abiertas o cerradas en cualquier momento buscando en la barra de direcciones.
 tab-groups-onboarding-dismiss = Aceptar
 
 ## Multi Profiles feature onboarding messages

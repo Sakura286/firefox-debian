@@ -5,9 +5,6 @@
 
 ## Generative AI (GenAI) Settings section
 
-genai-settings-chat-choose = Fren chatbot
-genai-settings-chat-choose-one-menuitem =
-    .label = Fren yiwen
 
 ## Chatbot prompts
 ## Prompts are plain language ‘instructions’ sent to a chatbot.
@@ -98,3 +95,6 @@ genai-onboarding-huggingchat-generate = Sirew aḍris akked tengalt
 genai-onboarding-huggingchat-switch = Senfel gar tegrumma yemgaraden n tmudmin yeldin
 genai-onboarding-lechat-generate = Sirew aḍris akked tengalt
 genai-onboarding-lechat-price = D ilelli: amiḍan yettwasra
+
+## Model Optin Component
+

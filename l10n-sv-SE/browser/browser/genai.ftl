@@ -5,11 +5,6 @@
 
 ## Generative AI (GenAI) Settings section
 
-genai-settings-chat-description = Lägger till valfri chatbot i sidofältet, för snabb åtkomst när du surfar. <a data-l10n-name="connect">Dela feedback</a>
-genai-settings-chat-choose = Välj en chatbot
-genai-settings-chat-choose-one-menuitem =
-    .label = Välj en
-genai-settings-chat-links = När du väljer en chatbot godkänner du leverantörens användarvillkor och sekretesspolicy.
 genai-settings-chat-chatgpt-links = Genom att välja ChatGPT godkänner du <a data-l10n-name="link1">användarvillkor</a> och <a data-l10n-name="link2">sekretesspolicy</a> för OpenAI.
 genai-settings-chat-claude-links = Genom att välja Antropic Claude, godkänner du <a data-l10n-name="link1">användarvillkor</a>, <a data-l10n-name="link2">användarpolicy</a> och <a data-l10n-name="link3">sekretesspolicy</a> för Antropics.
 genai-settings-chat-copilot-links = Genom att välja Copilot godkänner du <a data-l10n-name="link1">villkoren för Copilot AI Experiences</a> och <a data-l10n-name="link2">Microsofts sekretesspolicy</a>.
@@ -17,9 +12,6 @@ genai-settings-chat-gemini-links = Genom att välja Google Gemini godkänner du 
 genai-settings-chat-huggingchat-links = Genom att välja HuggingChat godkänner du <a data-l10n-name="link1">HuggingChat sekretesspolicy</a> och <a data-l10n-name="link2">Hugging Face sekretesspolicy</a>.
 genai-settings-chat-lechat-links = Genom att välja Le Chat Mistral godkänner du <a data-l10n-name="link1">användarvillkoren</a> och <a data-l10n-name="link2">sekretesspolicy</a> för Mistral AI .
 genai-settings-chat-localhost-links = Ta med din egen privata lokala chatbot som <a data-l10n-name="link1">llamafile</a> från { -vendor-short-name }:s innovationsgrupp.
-genai-settings-chat-shortcuts =
-    .description = Visar en genväg till uppmaningar när du markerar text. { -brand-short-name } skickar texten, sidtiteln och uppmaningen till chatboten.
-    .label = Visa uppmaningar vid textval
 
 ## Chatbot prompts
 ## Prompts are plain language ‘instructions’ sent to a chatbot.
@@ -163,3 +155,12 @@ genai-onboarding-huggingchat-switch = Växla mellan en mångsidig uppsättning �
 genai-onboarding-huggingchat-price-2 = Gratis; konto krävs efter ett visst antal förfrågningar
 genai-onboarding-lechat-generate = Skapa text och kod
 genai-onboarding-lechat-price = Gratis; konto krävs
+
+## Model Optin Component
+
+genai-model-optin-continue =
+    .label = Fortsätt
+genai-model-optin-optout =
+    .label = Avbryt
+genai-model-optin-cancel =
+    .label = Avbryt

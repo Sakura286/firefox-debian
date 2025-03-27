@@ -27,6 +27,7 @@ learn-more = <span data-l10n-name="link">Pelajari lebih lanjut</span>
 inactive-css-not-grid-or-flex-container = <strong>{ $property }</strong> tidak berdampak pada elemen ini karena bukan kontainer flex atau kontainer grid.
 inactive-css-not-grid-or-flex-container-or-multicol-container = <strong>{ $property }</strong> tidak berdampak pada elemen ini karena bukan kontainer flex, atau kontainer grid, atau kontainer muli-kolom.
 inactive-css-not-multicol-container = <strong>{ $property }</strong> tidak berpengaruh pada elemen ini karena bukan kontainer multi-kolom.
+inactive-css-column-span = <strong>{ $property }</strong> tidak memiliki efek rentang pada elemen ini karena tidak berada dalam kontainer multi-kolom.
 inactive-css-not-grid-or-flex-item = <strong>{ $property }</strong> tidak berdampak pada elemen ini karena bukan grid atau item flex.
 inactive-css-not-grid-item = <strong>{ $property }</strong> tidak berdampak pada elemen ini karena bukan item grid.
 inactive-css-not-grid-container = <strong>{ $property }</strong> tidak berdampak pada elemen ini karena bukan kontainer grid.
@@ -46,9 +47,11 @@ inactive-css-property-is-impossible-to-override-in-visited = Tidak mungkin menim
 inactive-css-position-property-on-unpositioned-box = <strong>{ $property }</strong> tidak berdampak pada elemen ini karena bukan elemen dengan posisi.
 inactive-css-only-replaced-elements = <strong>{ $property }</strong> tidak berpengaruh pada elemen ini karena hanya dapat diterapkan pada elemen yang digantikan.
 inactive-text-overflow-when-no-overflow = <strong>{ $property }</strong> tidak berdampak pada elemen ini karena <strong>overflow:hidden</strong> tidak diatur.
+inactive-css-no-size-containment = <strong>{ $property }</strong> tidak berpengaruh pada elemen ini karena tidak memiliki penahanan ukuran.
 inactive-css-not-for-internal-table-elements = <strong>{ $property }</strong> tidak berpengaruh pada elemen tabel internal.
 inactive-css-not-for-internal-table-elements-except-table-cells = <strong>{ $property }</strong> tidak berpengaruh pada elemen tabel internal kecuali sel tabel.
 inactive-css-not-table = <strong>{ $property }</strong> tidak berpengaruh pada elemen ini karena bukan tabel.
+inactive-css-collapsed-table-borders = <strong>{ $property }</strong> tidak berpengaruh karena elemen ini adalah tabel dengan batas yang dilipat.
 inactive-css-not-table-cell = <strong>{ $property }</strong> tidak berpengaruh pada elemen ini karena bukan sel tabel.
 inactive-scroll-padding-when-not-scroll-container = <strong>{ $property }</strong> tidak berpengaruh pada elemen ini tidak menggulir.
 inactive-css-border-image = <strong>{ $property }</strong> tidak berdampak pada elemen ini karena tidak dapat diterapkan pada elemen tabel internal di mana <strong>border-collapse</strong> disetel menjadi <strong>collapse</strong> pada elemen tabel induk.
@@ -64,7 +67,11 @@ inactive-css-ruby-element = <strong>{ $property }</strong> tidak berpengaruh pad
 ##   $property (string) - A CSS property name e.g. "color".
 ##   $display (string) - A CSS display value e.g. "inline-block".
 
+inactive-css-highlight-pseudo-elements-not-supported = <strong>{ $property }</strong> tidak didukung pada pseudo-elemen highlight.
 inactive-css-cue-pseudo-element-not-supported = <strong>{ $property }</strong> tidak didukung pada pseudo-elemen ::cue.
+# Variables:
+#   $lineCount (integer) - The number of lines the element has.
+inactive-css-text-wrap-balance-lines-exceeded = <strong>{ $property }</strong> tidak berpengaruh pada elemen ini karena memiliki lebih dari { $lineCount } baris.
 inactive-css-text-wrap-balance-fragmented = <strong>{ $property }</strong> tidak berpengaruh pada elemen ini karena terfragmentasi, yaitu isinya dibagi menjadi beberapa kolom atau laman.
 inactive-css-no-width-height = <strong>{ $property }</strong> tidak berpengaruh pada elemen ini karena lebar dan tingginya tidak dapat diatur.
 
@@ -74,7 +81,10 @@ inactive-css-no-width-height = <strong>{ $property }</strong> tidak berpengaruh 
 ## not be translated.
 
 inactive-css-not-grid-or-flex-container-fix = Coba tambahkan <strong>display:grid</strong> atau <strong>display:flex</strong>. { learn-more }
+inactive-css-not-grid-or-flex-or-block-container-fix = Coba tambahkan <strong>display:grid</strong>, <strong>display:flex</strong>, atau <strong>display:block</strong>. { learn-more }
 inactive-css-not-grid-or-flex-container-or-multicol-container-fix = Coba tambahkan baik <strong>display:grid</strong>, <strong>display:flex</strong>, maupun <strong>columns:2</strong>. { learn-more }
+inactive-css-not-multicol-container-fix = Coba tambahkan <strong>jumlah kolom</strong> atau <strong>lebar kolom</strong>. { learn-more }
+inactive-css-column-span-fix = Coba tambahkan <strong>column-count</strong> atau <strong>column-width</strong> ke salah satu elemen pendahulunya. { learn-more }
 inactive-css-not-grid-or-flex-item-fix-3 = Coba tambahkan <strong>display:grid</strong>, <strong>display:flex</strong>, <strong>display:inline-grid</strong>, atau <strong>display:inline-flex</strong> ke induk elemen. { learn-more }
 inactive-css-not-grid-item-fix-2 = Coba tambahkan <strong>display:grid</strong> atau <strong>display:inline-grid</strong> pada induk elemen. { learn-more }
 inactive-css-not-grid-container-fix = Coba tambahkan <strong>display:grid</strong> atau <strong>display:inline-grid</strong>. { learn-more }
@@ -84,8 +94,13 @@ inactive-css-not-inline-or-tablecell-fix = Coba tambahkan baik <strong>display:i
 inactive-css-non-replaced-inline-or-table-row-or-row-group-fix = Coba tambahkan baik <strong>display:inline-block</strong> maupun <strong>display:block</strong>. { learn-more }
 inactive-css-non-replaced-inline-or-table-column-or-column-group-fix = Coba tambahkan <strong>display:inline-block</strong>. { learn-more }
 inactive-css-not-display-block-on-floated-fix = Coba hapus <strong>float</strong> atau menambahkan <strong>display:block</strong>. { learn-more }
+inactive-css-only-non-grid-or-flex-item-fix = Coba ubah nilai <strong>display</strong> pada kontainer elemen ke selain <strong>flex</strong>, <strong>grid</strong>, <strong>inline-flex</strong>, atau <strong>inline-grid</strong>, atau hapus <strong>float</strong>. { learn-more }
+inactive-css-not-block-fix = Coba tambahkan properti seperti <strong>display:block</strong> atau <strong>float:left</strong>. { learn-more }
+inactive-css-not-floated-fix = Coba tambahkan properti <strong>float</strong> dengan nilai selain <strong>none</strong>. { learn-more }
 inactive-css-position-property-on-unpositioned-box-fix = Coba atur properti <strong>position</strong> menjadi selain <strong>static</strong>. { learn-more }
+inactive-css-only-replaced-elements-fix = Pastikan Anda menambahkan properti ke elemen tergantikan. { learn-more }
 inactive-text-overflow-when-no-overflow-fix = Coba tambahkan <strong>overflow:hidden</strong>. { learn-more }
+inactive-css-no-size-containment-fix = Coba atur properti <strong>display</strong>-nya ke selain <strong>none</strong>, <strong>contents</strong>, <strong>table</strong>, atau <strong>inline-table</strong>, dan pastikan elemen tersebut tidak berada dalam tabel atau segmen ruby. { learn-more }
 inactive-css-not-for-internal-table-elements-fix = Cobalah menyetel properti <strong>display</strong>-nya ke nilai lain selain <strong>table-cell</strong>, <strong>table-column</strong>, <strong>table-row</strong>, <strong>table-column-group</strong>, <strong>table-row-group</strong>, atau <strong>tabel-footer-group</strong>. { learn-more }
 inactive-css-not-for-internal-table-elements-except-table-cells-fix = Cobalah menyetel properti <strong>display</strong>-nya ke nilai lain selain <strong>table-column</strong>, <strong>table-row</strong>, <strong>table-column-group</strong>, <strong>table-row-group</strong>, atau <strong>tabel-footer-group</strong>. { learn-more }
 inactive-css-not-table-fix = Coba tambahkan <strong>display:table</strong> atau <strong>display:inline-table</strong>. { learn-more }
@@ -118,3 +133,5 @@ css-compatibility-learn-more-message = <span data-l10n-name="link">Pelajari lebi
 ## When this icon is hovered one or more of those messages are displayed to explain what
 ## the issue are.
 
+# :has() should not be translated
+css-selector-warning-unconstrained-has = Selektor ini menggunakan <strong>:has()</strong> tanpa batasan, yang dapat memperlambat kinerja

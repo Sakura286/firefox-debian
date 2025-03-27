@@ -41,3 +41,19 @@ remove-search-engine-button = Добра
 install-search-engine = Дадаць { $engineName } як пошукавую сістэму?
 install-search-engine-add = Дадаць
 install-search-engine-no = Не
+
+## These strings are used for the add engine dialog when adding a custom search engine
+## in settings or when adding an HTML form as a search engine.
+
+add-engine-window =
+    .title = Дадаць пашукавік
+    .style = min-width: 32em;
+add-engine-button = Дадаць уласны пашукавік
+add-engine-name = Назва пашукавіка
+add-engine-keyword = Ключавое слова
+add-engine-url = URL-адрас пашукавіка, выкарыстоўвайце %s замест пошукавага тэрміна
+add-engine-dialog =
+    .buttonlabelaccept = Дадаць рухавік
+    .buttonaccesskeyaccept = Д
+engine-name-exists = Рухавік з такою назваю ўжо існуе.
+engine-keyword-exists = Рухавік з такім ключавым словам ужо ёсць

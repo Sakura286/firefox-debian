@@ -59,12 +59,45 @@ split-dismiss-button-dont-show-option-label = 이 추천을 다시 표시 안 �
 split-dismiss-button-show-fewer-option-label = 추천 적게 표시
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = 설정 관리
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = 이 추천을 다시 표시 안 함
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = 추천 적게 표시
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = 설정 관리
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = 사이드바에 탭 제목 표시
 sidebar-button-callout-subtitle = 사이드바 버튼을 사용하여 탭 제목을 볼 수 있도록 사이드바를 확장하세요.
 sidebar-button-callout-vertical-tabs = 탭을 표시하려면, 도구 모음에서 사이드바 버튼 을 선택하세요.
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = 탭이 너무 많으신가요?
+vertical-tabs-callout-1-subtitle = 새로운 세로 탭 레이아웃을 사용하여 탭 목록을 빠르게 스캔하세요. 초기 테스터들은 이 레이아웃이 보다 정리된 느낌을 받았다고 합니다. 언제든지 전환할 수 있습니다.
+vertical-tabs-callout-1-cta-button = 세로 탭 사용해보기
+vertical-tabs-callout-2-cta-button = 지금 사용해보기
+vertical-tabs-callout-2-title = 탭을 많이 열어 놓으시겠습니까? 세로 탭을 사용해 보세요.
+vertical-tabs-callout-2-subtitle = 이 레이아웃을 사용하면 탭 목록을 쉽고 빠르게 스캔 할 수 있습니다. 또한 탭 제목이 더 많이 또는 적게 표시되도록 너비를 조정할 수 있습니다.
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = 중요한 탭을 잃어버리셨나요?
+sidebar-pins-callout-subtitle = 탭 목록 상단에 유지되도록 고정해 보세요. 고정하려는 탭을 마우스 오른쪽 버튼으로 누른 다음 탭 고정을 선택하세요.
+sidebar-pins-callout-cta-button = 탭 고정
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = 사이드바: 도구와 탭이 있는 곳
+sidebar-customization-callout-1-subtitle = { -brand-product-name } 사이드바를 사용하면 주 화면을 떠나지 않고도 방문 기록, 다른 기기의 탭 및 AI 챗봇에 빠르게 접근할 수 있습니다.
+sidebar-customization-callout-callout-button = 사이드바 사용자 지정
+sidebar-customization-callout-dismiss-button = 사이드바 숨기기
+sidebar-customization-callout-2-title = 나만의 { -brand-product-name } 사이드바 만들기
+sidebar-customization-callout-2-subtitle = 도구를 추가하고 제거하세요. 사이드바에 탭을 배치하세요. AI 챗봇을 사용해보세요. 사이드바를 사용자 지정하는 방법은 사용자에게 달려 있습니다.
 
 ## Sidebar Callout Survey Strings
 

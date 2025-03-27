@@ -59,11 +59,45 @@ split-dismiss-button-dont-show-option-label = Älä näytä tätä suositusta uu
 split-dismiss-button-show-fewer-option-label = Näytä vähemmän suosituksia
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Muokkaa asetuksia
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Älä näytä tätä suositusta uudelleen
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Näytä vähemmän suosituksia
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Muokkaa asetuksia
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Näytä välilehtien otsikot sivupalkissa
 sidebar-button-callout-subtitle = Käytä sivupalkkipainiketta laajentaaksesi sivupalkkia, jotta näet välilehtien otsikot.
+sidebar-button-callout-vertical-tabs = Näytä välilehdet valitsemalla sivupalkin painikkeen työkalupalkista.
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = Aiheuttavatko liian monet välilehdet hämmennystä?
+vertical-tabs-callout-1-subtitle = Kokeile uutta pystysuuntaisten välilehtien asettelua, jotta näet välilehtiluettelosi nopeasti. Varhaiset testaajat kertovat, että tämä asettelu auttaa heitä tuntemaan olonsa organisoidummaksi. Vaihda milloin tahansa.
+vertical-tabs-callout-1-cta-button = Kokeile pystysuuntaisia välilehtiä
+vertical-tabs-callout-2-cta-button = Kokeile nyt
+vertical-tabs-callout-2-title = Onko sinulla paljon välilehtiä auki? Kokeile pystysuuntaisia välilehtiä.
+vertical-tabs-callout-2-subtitle = Tämän asettelun avulla välilehtiluettelosi silmäily on helppoa. Lisäksi voit säätää leveyttä nähdäksesi enemmän tai vähemmän välilehtien otsikoista.
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = Ovatko tärkeät välilehdet kateissa?
+sidebar-pins-callout-subtitle = Kokeile kiinnittää välilehdet, jolloin ne pysyvät välilehtiluettelosi kärjessä. Napsauta hiiren oikealla painikkeella välilehteä, jonka haluat kiinnittää, ja valitse sitten Kiinnitä välilehti.
+sidebar-pins-callout-cta-button = Kiinnitä välilehti
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = Sivupalkki: paikka työkaluille ja välilehdille
+sidebar-customization-callout-1-subtitle = { -brand-product-name }-sivupalkin avulla pääset nopeasti selaushistoriaasi, muiden laitteiden välilehtiin ja AI-chatbottiin – kaikki poistumatta päänäkymästä.
+sidebar-customization-callout-callout-button = Muokkaa sivupalkkia
+sidebar-customization-callout-dismiss-button = Piilota sivupalkki
+sidebar-customization-callout-2-title = Tee { -brand-product-name }-sivupalkista omasi
+sidebar-customization-callout-2-subtitle = Lisää ja poista työkaluja. Aseta välilehdet sivupalkkiin. Kokeile AI-chatbottia. Sivupalkin mukauttaminen on sinun päätettävissäsi.
 
 ## Sidebar Callout Survey Strings
 

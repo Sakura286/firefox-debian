@@ -124,6 +124,11 @@ newtab-menu-section-block = Chặn
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow = Bỏ theo dõi chủ đề
 
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+newtab-menu-manage-sponsored-content = Quản lý nội dung được tài trợ
+newtab-menu-our-sponsors-and-your-privacy = Nhà tài trợ của chúng tôi và sự riêng tư của bạn
+
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
 newtab-privacy-modal-button-done = Xong
@@ -263,7 +268,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = Cảm ơn. Những phản hồi của bạn sẽ giúp chúng tôi cải thiện bản tin của bạn.
-newtab-toast-thumbs-up-or-down = Cảm ơn. Những phản hồi của bạn sẽ giúp chúng tôi cải thiện bản tin của bạn.
 newtab-toast-dismiss-button =
     .title = Bỏ qua
     .aria-label = Bỏ qua
@@ -362,10 +366,10 @@ newtab-wallpaper-abstract-green = Hình dạng màu xanh lục
 newtab-wallpaper-abstract-blue = Hình dạng màu xanh dương
 newtab-wallpaper-abstract-purple = Hình dạng màu tím
 newtab-wallpaper-abstract-orange = Hình dạng màu cam
-newtab-wallpaper-gradient-orange = Gradient màu cam và màu hồng
+newtab-wallpaper-gradient-orange = Chuyển sắc màu cam và màu hồng
 newtab-wallpaper-abstract-blue-purple = Hình dạng màu xanh dương và màu tím
 newtab-wallpaper-abstract-white-curves = Màu trắng với các đường cong bóng mờ
-newtab-wallpaper-abstract-purple-green = Độ dốc (gradient) ánh sáng tím và xanh lá cây
+newtab-wallpaper-abstract-purple-green = Chuyển sắc ánh sáng tím và xanh lá cây
 newtab-wallpaper-abstract-blue-purple-waves = Hình dạng gợn sóng màu xanh dương và tím
 newtab-wallpaper-abstract-black-waves = Hình dạng gợn sóng màu đen
 
@@ -383,6 +387,7 @@ newtab-wallpaper-starry-canyon = Đêm sao màu xanh
 newtab-wallpaper-suspension-bridge = Ảnh cầu treo màu xám chụp vào ban ngày
 newtab-wallpaper-sand-dunes = Đồi cát trắng
 newtab-wallpaper-palm-trees = Hình bóng của cây cọ dừa trong giờ vàng
+newtab-wallpaper-blue-flowers = Ảnh chụp cận cảnh những bông hoa cánh xanh đang nở
 newtab-wallpaper-forest-trees = Cây phủ đầy sương mù
 # Variables
 #   $author_string (String) - The name of the creator of the photo.

@@ -229,12 +229,16 @@ containers-remove-cancel-button = Ikkje fjern denne behaldaren
 settings-tabs-show-image-in-preview =
     .label = Vis ei førehandsvising når du held musepeikaren over ei fane
     .accessKey = f
+browser-layout-header = Nettlesarutforming
 browser-layout-horizontal-tabs =
     .label = Horisontale faner
+browser-layout-horizontal-tabs-desc = Vis øvst i nettlesaren
 browser-layout-vertical-tabs =
     .label = Vertikale faner
+browser-layout-vertical-tabs-desc = Vis på sida, i sidestolpen
 browser-layout-show-sidebar =
     .label = Vis sidestolpe
+browser-layout-show-sidebar-desc = Få rask tilgang til bokmerke, faner frå mobilen din, AI-chatbotar og meir utan å forlate hovudvisinga.
 
 ## General Section - Language & Appearance
 
@@ -266,6 +270,17 @@ preferences-web-appearance-override-warning2 =
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Handsam { -brand-short-name }-tema i <a data-l10n-name="themes-link">Utvidingar og tema</a>
+preferences-contrast-control-header = Kontrastkontroll
+preferences-contrast-control-description = Nettstadar har ei rekkje forgrunns- og bakgrunnsfargar. Konfigurer { -brand-short-name } for å bruke dei same fargane på tvers av nettstadar for forbetra lesbarheit.
+preferences-contrast-control-use-platform-settings =
+    .label = Automatisk (bruk systeminnstillingar)
+    .accesskey = A
+preferences-contrast-control-off =
+    .label = Av
+    .accesskey = A
+preferences-contrast-control-custom =
+    .label = Tilpassa
+    .accesskey = T
 preferences-colors-header = Fargar
 preferences-colors-description = Overstyr { -brand-short-name } sine standardfargar for tekst, nettsidebakgrunnar og lenker.
 preferences-colors-manage-button =
@@ -1122,6 +1137,13 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = Adresselinje
 addressbar-suggest = Når du brukar adresselinja, føreslå
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = Adresselinje — { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
+addressbar-suggest-firefox-suggest = Vel typen forslag som skal visast i adresselinja.
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = Les meir
 addressbar-locbar-history-option =
     .label = Nettlesarhistorikk
     .accesskey = h
@@ -1154,7 +1176,18 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = Vi populære søkjeforslag
     .accesskey = V
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = Forslag frå { -brand-short-name }
+addressbar-locbar-suggest-nonsponsored-desc = Få forslag frå nettet relatert til søkinga di.
+addressbar-locbar-suggest-sponsored-option =
+    .label = Forslag frå sponsorar
+addressbar-locbar-suggest-sponsored-desc = Støtt { -brand-short-name } med sporadiske sponsa forslag.
 addressbar-quickactions-learn-more = Les meir
+addressbar-dismissed-suggestions-label = Avviste forslag
+addressbar-restore-dismissed-suggestions-description = Gjenopprett avviste forslag frå sponsorar og { -brand-short-name }.
+addressbar-restore-dismissed-suggestions-button =
+    .label = Bygg oppatt
 
 ## Privacy Section - Content Blocking
 
@@ -1269,7 +1302,7 @@ permissions-location-settings =
     .accesskey = t
 permissions-xr = Virtuell røyndom
 permissions-xr-settings =
-    .label = Innstillingear…
+    .label = Innstillingar…
     .accesskey = s
 permissions-camera = Kamera
 permissions-camera-settings =
@@ -1317,20 +1350,40 @@ permissions-addon-exceptions =
 collection-header = Datainnsamling og bruk for { -brand-short-name }
 collection-header2 = Datainnsamling og bruk for { -brand-short-name }
     .searchkeywords = telemetri
+preferences-collection-description = Vi strevar etter å gi deg valmoglegheiter og samlar berre inn minimalt med data som er nødvendig for å forbetre { -brand-product-name } for alle.
 preferences-collection-privacy-notice = Vis personvernerklæring
 collection-description = Vi prøver alltid å gje deg val og samlar inn berre det vi treng for å levere og forbetre { -brand-short-name } for alle. Vi ber alltid om løyve før vi får personopplysningar.
 collection-privacy-notice = Personvernpraksis
 collection-health-report-telemetry-disabled = Du tillèt ikkje lenger { -vendor-short-name } å samle inn teknisk- og interaksjonsdata. Alle tidlegare data vil bli sletta innan 30 dagar.
 collection-health-report-telemetry-disabled-link = Les meir
+collection-usage-ping =
+    .label = Send ping for dagleg bruk til { -vendor-short-name }
+    .accesskey = e
+collection-usage-ping-description = Dette hjelper { -vendor-short-name } med å berekne aktive brukarar.
+collection-health-report2 =
+    .label = Send tekniske data og data om bruk til { -vendor-short-name }
+    .accesskey = e
 collection-health-report =
     .label = Tillat { -brand-short-name } å sende tekniske data og data for bruk til { -vendor-short-name }
     .accesskey = r
 collection-health-report-link = Les meir
+collection-health-report-description = Dette hjelper oss med å forbetre { -brand-product-name }-funksjonar, yting og stabilitet.
 collection-studies2 =
     .label = Installer og køyr studium
+collection-studies-description = Prøv nye funksjonar og idéar før dei blir tilgjengelege for alle.
 collection-studies =
     .label = Tillat { -brand-short-name } å installere og køyre studium
 collection-studies-link = Vis { -brand-short-name }-studium
+addon-recommendations2 =
+    .label = Tillat personleg tilpassa utvidingstilrådingar
+addon-recommendations-description = Få utvidingstilrådingar for å forbetre nettlesaropplevinga di.
+# This message is displayed above disabled data sharing options in developer builds
+# or builds with no Telemetry support available.
+collection-health-report-disabled2 = Datarapportering er deaktivert for denne byggekonfigurasjonen.
+collection-backlogged-crash-reports2 =
+    .label = Send inn krasjrapportar automatisk
+    .accesskey = k
+collection-backlogged-crash-reports-description = Dette hjelper { -vendor-short-name } med å diagnostisere og løyse problem med nettlesaren. Rapportar kan innehalde personlege eller sensitive data.
 addon-recommendations =
     .label = Tillat { -brand-short-name } å kome med tilpassa utvidingstilrådingar
 addon-recommendations-link = Les meir
@@ -1398,25 +1451,19 @@ space-alert-under-5gb-message2 = <strong>{ -brand-short-name } er i ferd med å 
 ## Privacy Section - HTTPS-Only
 
 httpsonly-header = Berre HTTPS-modus
+httpsonly-description3 = Tillèt berre sikre tilkoplingar til nettstadar. { -brand-short-name } vil spørje før du koplar til på ein usikker måte.
 httpsonly-learn-more2 = Korleis Berre-HTTPS fungerer
 httpsonly-description = HTTPS gir eit trygt, kryptert samband mellom { -brand-short-name } og nettstadane du besøkjer. Dei fleste nettstadar støttar HTTPS, og dersom berre HTTPS-modus er slått på, vil { -brand-short-name } oppgradere alle tilkoplingar til HTTPS.
-httpsonly-description2 = { -brand-short-name } opprettar sikre og krypterte tilkoplingar til nettstadar du besøkjer. { -brand-short-name } vil åtvare deg dersom ei tilkopling ikkje er sikker når Berre-HTTPS er på.
 httpsonly-learn-more = Les meir
 httpsonly-radio-enabled =
     .label = Slå på berre HTTPS-modus i alle vindauge
-httpsonly-radio-enabled2 =
-    .label = Bruk berre HTTPS i alle vindauge
 httpsonly-radio-enabled-pbm =
     .label = Slå på berre HTTPS-modus kun i private vindauge
 httpsonly-radio-disabled3 =
     .label = Ikkje slå på Berre-HTTPS-modus
     .description = { -brand-short-name } kan framleis oppgradere nokre tilkoplingar
-httpsonly-radio-enabled-pbm2 =
-    .label = Bruk berre HTTPS i private vindauge
 httpsonly-radio-disabled =
     .label = Ikkje slå på berre HTTPS-modus
-httpsonly-radio-disabled2 =
-    .label = Prøv HTTPS først, bmen tillat tilkoplingar som ikkje er trygge
 
 ## DoH Section
 
@@ -1443,7 +1490,7 @@ preferences-doh-group-message2 = Aktiver DNS-over-HTTPS med:
 preferences-doh-expand-section =
     .tooltiptext = Meir informasjon
 preferences-doh-setting-default =
-    .label = Standard vern
+    .label = Standardvern
     .accesskey = S
 preferences-doh-default-desc = { -brand-short-name } avgjer når sikker DNS skal brukast for å ta vare på personvernet ditt.
 preferences-doh-default-detailed-desc-1 = Bruk sikker DNS i regionar der det er tilgjengeleg

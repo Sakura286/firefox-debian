@@ -148,6 +148,11 @@ preferences-data-migration-description = Імпорт закладок, паро
 preferences-data-migration-button =
     .label = Імпорт даних
     .accesskey = м
+preferences-profiles-header = Профілі
+preferences-manage-profiles-description = Кожен профіль має окремі дані перегляду і налаштування, зокрема історію, паролі тощо.
+preferences-manage-profiles-learn-more = Докладніше
+preferences-manage-profiles-button =
+    .label = Керувати профілями
 tabs-group-header = Вкладки
 ctrl-tab-recently-used-order =
     .label = Перемикати вкладки натисканням Ctrl+Tab у порядку недавнього їх використання
@@ -228,6 +233,16 @@ containers-remove-cancel-button = Не вилучати цей контейне�
 settings-tabs-show-image-in-preview =
     .label = Показувати зображення сторінки під час наведення курсора на вкладку
     .accessKey = з
+browser-layout-header = Подання браузера
+browser-layout-horizontal-tabs =
+    .label = Горизонтальні вкладки
+browser-layout-horizontal-tabs-desc = Показувати у верхній частині браузера
+browser-layout-vertical-tabs =
+    .label = Вертикальні вкладки
+browser-layout-vertical-tabs-desc = Показувати збоку, в бічній панелі
+browser-layout-show-sidebar =
+    .label = Показати бічну панель
+browser-layout-show-sidebar-desc = Швидкий доступ до закладок, вкладок з телефона, чат-ботів з ШІ й інших можливостей, не виходячи з основного вікна.
 
 ## General Section - Language & Appearance
 
@@ -259,6 +274,17 @@ preferences-web-appearance-override-warning2 =
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Керуйте темами { -brand-short-name } у розділі <a data-l10n-name="themes-link">Розширення й теми</a>
+preferences-contrast-control-header = Керування контрастом
+preferences-contrast-control-description = Вебсайти мають різні кольори переднього і заднього плану. Налаштуйте { -brand-short-name } на використання однакових кольорів на вебсайтах для кращої читабельності.
+preferences-contrast-control-use-platform-settings =
+    .label = Автоматично (налаштування системи)
+    .accesskey = А
+preferences-contrast-control-off =
+    .label = Вимкнено
+    .accesskey = В
+preferences-contrast-control-custom =
+    .label = Власне
+    .accesskey = л
 preferences-colors-header = Кольори
 preferences-colors-description = Замінити усталені кольори { -brand-short-name } для тексту, тла вебсайтів та посилань.
 preferences-colors-manage-button =
@@ -677,11 +703,11 @@ search-show-suggestions-private-windows =
 suggestions-addressbar-settings-generic2 = Змінити налаштування для інших пропозицій панелі адреси
 search-suggestions-cant-show = Пошукові пропозиції не будуть показуватись в панелі адреси, тому що ви налаштували { -brand-short-name } ніколи не запам'ятовувати історію.
 search-one-click-header2 = Пошукові скорочення
-search-one-click-desc = Оберіть альтернативні пошукові системи, що з'являються під рядками адреси і пошуку, коли ви починаєте вводити запит.
+search-one-click-desc = Оберіть альтернативні пошукові системи, що з'являються під рядками адреси і пошуку, коли ви починаєте вводити ключове слово.
 search-choose-engine-column =
     .label = Пошукова система
 search-choose-keyword-column =
-    .label = Скорочення
+    .label = Ключове слово
 search-restore-default =
     .label = Відновити типові пошукові системи
     .accesskey = с
@@ -694,11 +720,11 @@ search-add-engine =
 search-find-more-link = Знайти інші пошукові системи
 # This warning is displayed when the chosen keyword is already in use
 # ('Duplicate' is an adjective)
-search-keyword-warning-title = Це скорочення вже використовується
+search-keyword-warning-title = Ключове слово вже використовується
 # Variables:
 #   $name (string) - Name of a search engine.
-search-keyword-warning-engine = Ви вибрали скорочення, яке вже використовується “{ $name }”. Будь ласка, вкажіть інше.
-search-keyword-warning-bookmark = Ви вибрали скорочення, котре вже використовується закладкою. Будь ласка, вкажіть інше.
+search-keyword-warning-engine = Ви вибрали ключове слово, яке вже використовується для “{ $name }”. Вкажіть інше.
+search-keyword-warning-bookmark = Ви вибрали ключове слово, яке вже використовується для закладки. Вкажіть інше.
 
 ## Containers Section
 
@@ -1116,6 +1142,13 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = Панель адреси
 addressbar-suggest = При використанні панелі адреси, пропонувати
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = Панель адреси – { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
+addressbar-suggest-firefox-suggest = Виберіть тип пропозицій, які з'являтимуться в панелі адреси.
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = Докладніше
 addressbar-locbar-history-option =
     .label = Історію перегляду
     .accesskey = т
@@ -1148,7 +1181,18 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = Показувати популярні пошукові пропозиції
     .accesskey = П
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = Пропозиції від { -brand-short-name }
+addressbar-locbar-suggest-nonsponsored-desc = Отримувати пропозиції з інтернету, пов'язані з вашим пошуком.
+addressbar-locbar-suggest-sponsored-option =
+    .label = Пропозиції від спонсорів
+addressbar-locbar-suggest-sponsored-desc = Підтримайте { -brand-short-name } за допомогою періодичних спонсорованих пропозицій.
 addressbar-quickactions-learn-more = Докладніше
+addressbar-dismissed-suggestions-label = Відхилені пропозиції
+addressbar-restore-dismissed-suggestions-description = Відновити відхилені пропозиції від спонсорів і { -brand-short-name }.
+addressbar-restore-dismissed-suggestions-button =
+    .label = Відновити
 
 ## Privacy Section - Content Blocking
 
@@ -1311,6 +1355,8 @@ permissions-addon-exceptions =
 collection-header = Збір та використання даних { -brand-short-name }
 collection-header2 = Збір та використання даних { -brand-short-name }
     .searchkeywords = телеметрія
+preferences-collection-description = Ми прагнемо забезпечити вибір і збираємо лише дані, необхідні для вдосконалення { -brand-product-name }.
+preferences-collection-privacy-notice = Переглянути Положення про приватність
 collection-description = Ми прагнемо надати вам вибір і збирати лише дані, необхідні для роботи і вдосконалення { -brand-short-name }. Ми завжди запитуємо дозвіл перед отриманням особистої інформації.
 collection-privacy-notice = Положення про приватність
 collection-health-report-telemetry-disabled = Ви більше не дозволяєте { -vendor-short-name } збирати технічні дані й інформацію про взаємодію. Всі минулі дані будуть видалені протягом 30 днів.
@@ -1410,21 +1456,19 @@ space-alert-under-5gb-message2 = <strong>Для { -brand-short-name } закін
 ## Privacy Section - HTTPS-Only
 
 httpsonly-header = HTTPS-режим
+httpsonly-description3 = Дозволяє лише захищені з'єднання з вебсайтами. { -brand-short-name } запитає перш ніж встановлювати незахищене з'єднання.
+httpsonly-learn-more2 = Як працює HTTPS-режим
 httpsonly-description = HTTPS забезпечує захищене, зашифроване з'єднання між { -brand-short-name } та відвідуваними вебсайтами. Більшість вебсайтів підтримують HTTPS, тому якщо увімкнено HTTPS-режим, { -brand-short-name } перенаправлятиме усі з'єднання до HTTPS.
-httpsonly-description2 = { -brand-short-name } створює захищені й зашифровані з'єднання з сайтами, які ви відвідуєте. Якщо увімкнено HTTPS-режим, а з'єднання не захищене, { -brand-short-name } попередить вас.
 httpsonly-learn-more = Докладніше
 httpsonly-radio-enabled =
     .label = Увімкнути HTTPS-режим у всіх вікнах
-httpsonly-radio-enabled2 =
-    .label = Використовувати HTTPS-режим у всіх вікнах
 httpsonly-radio-enabled-pbm =
     .label = Увімкнути HTTPS-режим лише у приватних вікнах
-httpsonly-radio-enabled-pbm2 =
-    .label = Використовувати HTTPS-режим у приватних вікнах
+httpsonly-radio-disabled3 =
+    .label = Не вмикати HTTPS-режим
+    .description = { -brand-short-name } все одно може оновлювати деякі з'єднання
 httpsonly-radio-disabled =
     .label = Не вмикати HTTPS-режим
-httpsonly-radio-disabled2 =
-    .label = Спершу спробувати HTTPS, але дозволяти незахищені з'єднання
 
 ## DoH Section
 

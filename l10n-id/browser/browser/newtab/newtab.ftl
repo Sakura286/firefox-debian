@@ -124,6 +124,11 @@ newtab-menu-section-block = Blokir
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow = Berhenti Mengikuti Topik
 
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+newtab-menu-manage-sponsored-content = Kelola konten bersponsor
+newtab-menu-our-sponsors-and-your-privacy = Sponsor kami dan privasi Anda
+
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
 newtab-privacy-modal-button-done = Selesai
@@ -259,7 +264,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = Terima kasih. Umpan balik Anda akan membantu kami meningkatkan umpan Anda.
-newtab-toast-thumbs-up-or-down = Terima kasih. Umpan balik Anda akan membantu kami meningkatkan umpan Anda.
 newtab-toast-dismiss-button =
     .title = Tutup
     .aria-label = Tutup
@@ -376,7 +380,10 @@ newtab-wallpaper-red-panda-yawns-in-a-tree = Panda merah menguap di pohon
 newtab-wallpaper-white-mountains = Pegunungan putih
 newtab-wallpaper-hot-air-balloons = Aneka warna balon udara panas di siang hari
 newtab-wallpaper-starry-canyon = Malam biru berbintang
+newtab-wallpaper-suspension-bridge = Fotografi jembatan full-suspension abu-abu di siang hari
 newtab-wallpaper-sand-dunes = Bukit pasir putih
+newtab-wallpaper-palm-trees = Siluet pohon kelapa saat golden hour
+newtab-wallpaper-blue-flowers = Foto jarak dekat bunga berkelopak biru yang sedang mekar
 newtab-wallpaper-forest-trees = Pepohonan tertutup kabut
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
@@ -395,9 +402,14 @@ feature-highlight-wallpaper =
 
 ## Celestial
 
+# “Celestial” referring to astronomy; positioned in or relating to the sky,
+# or outer space as observed in astronomy.
+# Not to be confused with religious definition of the word.
+newtab-wallpaper-category-title-celestial = Celestial
 newtab-wallpaper-celestial-lunar-eclipse = Gerhana bulan
 newtab-wallpaper-celestial-earth-night = Foto malam dari orbit rendah Bumi
 newtab-wallpaper-celestial-starry-sky = Langit berbintang
+newtab-wallpaper-celestial-eclipse-time-lapse = Selang waktu gerhana bulan
 newtab-wallpaper-celestial-black-hole = Ilustrasi galaksi lubang hitam
 newtab-wallpaper-celestial-river = Citra satelit sungai
 
@@ -497,13 +509,20 @@ newtab-section-block-section-button = Blokir bagian ini
 newtab-section-cancel-button = Jangan sekarang
 newtab-section-confirm-block-topic-p1 = Yakin ingin memblokir topik ini?
 newtab-section-confirm-block-topic-p2 = Topik yang diblokir tidak akan muncul lagi di asupan Anda.
+# Variables:
+#   $topic (string) - Name of topic that user is blocking
+newtab-section-block-topic-button = Blokir { $topic }
 
 ## Panel in the Customize menu section to manage followed and blocked topics
 
 newtab-section-mangage-topics-title = Topik
+newtab-section-manage-topics-button-v2 =
+    .label = Kelola topik
+newtab-section-mangage-topics-followed-topics = Diikuti
 newtab-section-mangage-topics-button =
     .label = Topik yang diikuti dan diblokir
 newtab-section-mangage-topics-followed-topics-subtitle = Topik yang Diikuti
 newtab-section-mangage-topics-followed-topics-empty-state = Anda belum mengikuti topik apa pun.
+newtab-section-mangage-topics-blocked-topics = Diblokir
 newtab-section-mangage-topics-blocked-topics-subtitle = Topik yang Diblokir
 newtab-section-mangage-topics-blocked-topics-empty-state = Anda belum memblokir topik apa pun.

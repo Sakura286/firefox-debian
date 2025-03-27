@@ -46,10 +46,6 @@ sidebar-customize-extensions-header = Extensiuns da la trav laterala
 sidebar-customize-firefox-tools-header =
     .label = Utensils da { -brand-product-name }
 sidebar-customize-firefox-settings = Administrar ils parameters da { -brand-short-name }
-sidebar-position-left =
-    .label = Mussar a sanestra
-sidebar-position-right =
-    .label = Mussar a dretga
 sidebar-vertical-tabs =
     .label = Tabs verticals
 sidebar-settings =
@@ -64,18 +60,9 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Extender la trav laterala cun passar cun la mieur
-sidebar-horizontal-tabs =
-    .label = Tabs orizontals
-sidebar-customize-tabs-header =
-    .label = Parameters dals tabs
-sidebar-customize-button-header =
-    .label = Buttun trav laterala
-sidebar-customize-position-header =
-    .label = Posiziun trav laterala
-sidebar-visibility-setting-always-show =
-    .label = Expander e reducir la trav laterala
-sidebar-visibility-setting-hide-sidebar =
-    .label = Mussar e zuppentar la trav laterala
+expand-on-hover-message =
+    .heading = La funcziun d’extender cun passar cun la mieur è prest disponibla
+    .message = Suenter in’actualisaziun futura vegns ti a pudair extender la trav laterala cun passar suravi cun la mieur.
 
 ## Labels for sidebar context menu items
 
@@ -93,6 +80,12 @@ sidebar-context-menu-bookmark-tab =
     .label = Agiuntar in segnapagina per il tab…
 sidebar-context-menu-copy-link =
     .label = Copiar la colliaziun
+sidebar-context-menu-hide-sidebar =
+    .label = Zuppentar la trav laterala
+sidebar-context-menu-enable-vertical-tabs =
+    .label = Activar ils tabs verticals
+sidebar-context-menu-customize-sidebar =
+    .label = Persunalisar la trav laterala
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
@@ -138,8 +131,6 @@ sidebar-menu-open-bookmarks-tooltip = Avrir ils segnapaginas ({ $shortcut })
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-close-bookmarks-tooltip = Serrar ils segnapaginas ({ $shortcut })
-sidebar-menu-open-ai-chatbot-tooltip = Avrir il chatbot IA
-sidebar-menu-close-ai-chatbot-tooltip = Serrar il chatbot IA
 
 ## Tooltips displayed over the AI chatbot icon.
 ## Variables:

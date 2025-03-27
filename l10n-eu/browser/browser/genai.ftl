@@ -5,11 +5,6 @@
 
 ## Generative AI (GenAI) Settings section
 
-genai-settings-chat-description = Zuk aukeratutako txaterako bota alboko barran gehitzen du, nabigatu ahala sarbide azkarra izateko. <a data-l10n-name="connect">Eman iritzia</a>
-genai-settings-chat-choose = Aukeratu txaterako bota
-genai-settings-chat-choose-one-menuitem =
-    .label = Aukeratu bat
-genai-settings-chat-links = Txaterako bota aukeratzean, hornitzailearen erabilera-baldintzak eta pribatutasun-politikak onartzen dituzu.
 genai-settings-chat-chatgpt-links = ChatGTP aukeratuta, OpenAI-ren <a data-l10n-name="link1">erabilera-baldintzak</a> eta <a data-l10n-name="link2">pribatutasun-politika</a> onartzen dituzu.
 genai-settings-chat-claude-links = Anthropic Claude aukeratuta, Anthropic-en <a data-l10n-name="link1">kontsumitzailearen zerbitzu-baldintzak</a>, <a data-l10n-name="link2">erabilpen-politika</a> eta <a data-l10n-name="link3">pribatutasun-politika</a> onartzen dituzu.
 genai-settings-chat-copilot-links = Copilot aukeratuta, <a data-l10n-name="link1">Copilot AA esperientzien baldintzak</a> eta <a data-l10n-name="link2">pribatutasun-adierazpena</a> onartzen dituzu.
@@ -17,9 +12,6 @@ genai-settings-chat-gemini-links = Google Gemini aukeratuta, <a data-l10n-name="
 genai-settings-chat-huggingchat-links = HuggingChat aukeratuta, <a data-l10n-name="link1">HuggingChat pribatutasun-oharra</a> eta <a data-l10n-name="link2">Hugging Face pribatutasun-politika</a> onartzen dituzu.
 genai-settings-chat-lechat-links = Le Chat Mistral aukeratuta, Mistral AI-ren <a data-l10n-name="link1">zerbitzu-baldintzak</a> eta <a data-l10n-name="link2">pribatutasun-politika</a> onartzen dituzu.
 genai-settings-chat-localhost-links = Ekarri zure txaterako bot pribatu lokala, adibidez { -vendor-short-name }ko berrikuntza taldeko <a data-l10n-name="link1">llamafile</a>.
-genai-settings-chat-shortcuts =
-    .description = Gonbitetarako lasterbidea bistaratzen du testua hautatzean. { -brand-short-name }(e)k testua, orriaren izenburua eta gonbita bidaltzen dizkio txaterako botari.
-    .label = Erakutsi gonbitak testua hautatzean
 
 ## Chatbot prompts
 ## Prompts are plain language ‘instructions’ sent to a chatbot.
@@ -55,6 +47,11 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Galdetu { $provider } hornitzaileari
+genai-menu-remove-generic =
+    .label = Kendu AA txaterako bota
+# $provider (string) - name of the provider
+genai-menu-remove-provider =
+    .label = Kendu { $provider }
 genai-input-ask-generic =
     .placeholder = Galdetu AA txaterako botari…
 # $provider (string) - name of the provider
@@ -137,3 +134,12 @@ genai-onboarding-huggingchat-switch = Aldatu modelo irekien sorta anitzen artean
 genai-onboarding-huggingchat-price-2 = Doakoa; kontua behar da eskaera kopuru jakin baten ondoren
 genai-onboarding-lechat-generate = Sortu testua eta kodea
 genai-onboarding-lechat-price = Doakoa; kontua beharrezkoa da
+
+## Model Optin Component
+
+genai-model-optin-continue =
+    .label = Jarraitu
+genai-model-optin-optout =
+    .label = Utzi
+genai-model-optin-cancel =
+    .label = Utzi

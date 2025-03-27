@@ -124,6 +124,11 @@ newtab-menu-section-block = Φραγή
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow = Άρση παρακολούθησης θέματος
 
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+newtab-menu-manage-sponsored-content = Διαχείριση χορηγούμενου περιεχομένου
+newtab-menu-our-sponsors-and-your-privacy = Οι χορηγοί μας και το απόρρητό σας
+
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
 newtab-privacy-modal-button-done = Τέλος
@@ -263,7 +268,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = Ευχαριστούμε. Τα σχόλιά σας θα μας βοηθήσουν να βελτιώσουμε τη ροή σας.
-newtab-toast-thumbs-up-or-down = Ευχαριστούμε. Τα σχόλιά σας θα μας βοηθήσουν να βελτιώσουμε τη ροή σας.
 newtab-toast-dismiss-button =
     .title = Απόρριψη
     .aria-label = Απόρριψη
@@ -384,6 +388,7 @@ newtab-wallpaper-starry-canyon = Μπλε έναστρη νύχτα
 newtab-wallpaper-suspension-bridge = Γκρι φωτογραφία με μια κρεμαστή γέφυρα κατά τη διάρκεια της ημέρας
 newtab-wallpaper-sand-dunes = Λευκοί αμμόλοφοι
 newtab-wallpaper-palm-trees = Φιγούρες κοκοφοινίκων κατά τη «χρυσή ώρα»
+newtab-wallpaper-blue-flowers = Κοντινή φωτογραφία ανθισμένων λουλουδιών με μπλε πέταλα
 newtab-wallpaper-forest-trees = Δέντρα που καλύπτονται από ομίχλη
 # Variables
 #   $author_string (String) - The name of the creator of the photo.

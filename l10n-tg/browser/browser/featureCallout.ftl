@@ -59,12 +59,45 @@ split-dismiss-button-dont-show-option-label = Ин тавсия дигар ни�
 split-dismiss-button-show-fewer-option-label = Камтар нишон додани тавсияҳо
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Идоракунии танзимот
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Ин тавсия дигар нишон дода нашавад
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Камтар нишон додани тавсияҳо
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Идоракунии танзимот
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Нишон додани сарлавҳаҳои варақаҳо дар навори ҷонибӣ
 sidebar-button-callout-subtitle = Барои баркушодани навори ҷонибӣ ва дидани сарлавҳаҳои варақаҳо, лутфан, аз тугмаи навори ҷонибӣ истифода баред.
 sidebar-button-callout-vertical-tabs = Барои нишон додани варақаҳои шумо, тугмаи навори ҷонибиро дар навори абзорҳо интихоб кунед.
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = Аз шумораи барзиёди варақаҳо безор шудед?
+vertical-tabs-callout-1-subtitle = Барои ҷустуҷӯи зудамал дар рӯйхати варақаҳои худ аз тарҳбандии нави варақаҳои амудӣ истифода баред. Озмояндагони аввалини мо гузориш медиҳанд, ки ин тарҳбандӣ ба онҳо кумак мекунад, то онҳо тавонанд худро боз ҳам муташаккил ҳис кунанд. Шумо метавонед ин танзимро дар вақти дилхоҳ иваз кунед.
+vertical-tabs-callout-1-cta-button = Варақаҳои амудиро кӯшиш кунед
+vertical-tabs-callout-2-cta-button = Ҳозир кӯшиш кунед
+vertical-tabs-callout-2-title = Варақаҳоро дар шумораи зиёд кушода нигоҳ медоред? Варақаҳои амудиро кӯшиш кунед.
+vertical-tabs-callout-2-subtitle = Ин тарҳбандӣ ҷустуҷӯи зудамалро дар рӯйхати варақаҳои шумо осон мекунад. Илова бар ин, шумо метавонед паҳни намоишро танзим кунед, то тавонед сарлавҳаҳои варақаҳои худро бештар ё камтар аз назар гузаронед.
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = Варақаҳои муҳим ё лозимаи худро доим гум мекунед?
+sidebar-pins-callout-subtitle = Кӯшиш кунед, ки онҳоро васл намоед, то онҳо дар ин ҳолат дар болои рӯйхати варақаҳои шумо ҷойи аввал гиранд. Ба варақае, ки мехоҳед васл кунед, бо тугмаи рости муш зер намоед, баъд имкони «Васл кардани варақа»-ро интихоб намоед.
+sidebar-pins-callout-cta-button = Васл кардани варақа
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = Навори ҷонибӣ: нуқтаи асосии шумо барои абзорҳо ва варақаҳои шумо
+sidebar-customization-callout-1-subtitle = Навори ҷонибии «{ -brand-product-name }» ба шумо ба таърихи тамошобинӣ, варақаҳо аз дастгоҳҳои дигар ва чат-боти зеҳни сунъӣ «AI» дастрасии зудамалро медиҳад — дастрасӣ ба ҳамаи онҳо аз намуди асосии ягона нарафта.
+sidebar-customization-callout-callout-button = Фармоишдиҳии навори ҷонибӣ
+sidebar-customization-callout-dismiss-button = Пинҳон кардани навори ҷонибӣ
+sidebar-customization-callout-2-title = Навори ҷонибии «{ -brand-product-name }»-ро ба таври худ танзим намоед
+sidebar-customization-callout-2-subtitle = Абзорҳоро илова ё тоза намоед. Варақаҳои худро дар навори ҷонибӣ ҷойгир намоед. Чат-боти зеҳни сунъӣ «AI»-ро кӯшиш кунед. Он тавре, ки шумо навори ҷонибии худро танзим мекунед, ба шумо вобаста аст.
 
 ## Sidebar Callout Survey Strings
 

@@ -59,12 +59,42 @@ split-dismiss-button-dont-show-option-label = Ekki birta þessi meðmæli aftur
 split-dismiss-button-show-fewer-option-label = Birta færri meðmæli
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Sýsla með stillingar
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Ekki birta þessi meðmæli aftur
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Birta færri meðmæli
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Sýsla með stillingar
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Sýndu titla flipa í hliðarstikunni
 sidebar-button-callout-subtitle = Notaðu hliðarstikuhnappinn til að stækka hliðarstikuna, svo þú getir séð titlana á flipunum.
 sidebar-button-callout-vertical-tabs = Til að sýna flipana þína skaltu velja hliðarstikuhnappinn á verkfærastikunni.
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = Er of mikið af flipum?
+vertical-tabs-callout-1-subtitle = Prófaðu nýju lóðréttu flipauppsetninguna okkar til að geta skoðað listann þinn yfir flipa á einfaldan máta. Prófunaraðilar segja að þetta bæti skipulagið hjá þeim. Skiptu svo hvenær sem er á milli uppsetninga.
+vertical-tabs-callout-1-cta-button = Prófa lóðrétta flipa
+vertical-tabs-callout-2-cta-button = Prófa núna
+vertical-tabs-callout-2-title = Ertu með marga opna flipa? Prófaðu lóðrétta flipa.
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = Ertu að missa yfirsýn yfir mikilvæga flipa?
+sidebar-pins-callout-cta-button = Festa flipa
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = Hliðarstikan: staðurinn þinn fyrir verkfæri og flipa
+sidebar-customization-callout-1-subtitle = { -brand-product-name } hliðarstikan veitir þér skjótan aðgang að vafurferlinum þínum, flipum úr öðrum tækjum og gervigreindar-spjallkerfi - allt án þess að fara af aðalskjánum.
+sidebar-customization-callout-callout-button = Sérsníða hliðarstiku
+sidebar-customization-callout-dismiss-button = Fela hliðarstiku
+sidebar-customization-callout-2-title = Lagaðu { -brand-product-name } hliðarstikuna að þínm smekk
 
 ## Sidebar Callout Survey Strings
 

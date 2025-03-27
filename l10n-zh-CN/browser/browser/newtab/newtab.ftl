@@ -124,6 +124,11 @@ newtab-menu-section-block = 屏蔽
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow = 取消关注主题
 
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+newtab-menu-manage-sponsored-content = 管理赞助内容
+newtab-menu-our-sponsors-and-your-privacy = 我们的赞助商与您的隐私
+
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
 newtab-privacy-modal-button-done = 完成
@@ -259,7 +264,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = 谢谢，您的反馈有助于我们改进为您提供的推送。
-newtab-toast-thumbs-up-or-down = 谢谢，您的反馈有助于我们改进为您提供的推送。
 newtab-toast-dismiss-button =
     .title = 知道了
     .aria-label = 知道了
@@ -379,6 +383,7 @@ newtab-wallpaper-starry-canyon = 蓝色星空
 newtab-wallpaper-suspension-bridge = 白天时的灰色全悬索桥照片
 newtab-wallpaper-sand-dunes = 白色沙丘
 newtab-wallpaper-palm-trees = 魔术光下的椰子树侧影
+newtab-wallpaper-blue-flowers = 蓝瓣花绽放的近景照片
 newtab-wallpaper-forest-trees = 浓雾掩映的树木
 # Variables
 #   $author_string (String) - The name of the creator of the photo.

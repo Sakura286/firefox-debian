@@ -59,12 +59,42 @@ split-dismiss-button-dont-show-option-label = Ikkje vis denne tilrådinga igjen
 split-dismiss-button-show-fewer-option-label = Vis færre tilrådingar
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Handsam innstillingar
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Ikkje vis denne tilrådinga igjen
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Vis færre tilrådingar
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Handsam innstillingar
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Vis fanetitlar i sidestolpen
 sidebar-button-callout-subtitle = Bruk sidestolpeknappen for å utvide sidestolpen, slik at du kan sjå fanetitlar.
 sidebar-button-callout-vertical-tabs = For å vise faneane dine, velg sidestolpe-knappen i verktøylinja.
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = Overvelda av for mange faner?
+vertical-tabs-callout-1-cta-button = Prøv vertikale faner
+vertical-tabs-callout-2-cta-button = Prøv no
+vertical-tabs-callout-2-title = Har du mange faner opne? Prøv vertikale faner.
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-subtitle = Prøv å feste dei, så held dei seg på toppen av lista. Høgreklikk på ei fane du vil feste, og vel Fest fane.
+sidebar-pins-callout-cta-button = Fest fane
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = Sidestolpe: staden din for verktøy og faner
+sidebar-customization-callout-1-subtitle = { -brand-product-name }-sidestolpen gir deg rask tilgang til nettlesarhistorikken din, faner frå andre einingar samt ein AI-chatbot — utan å forlate hovudvisinga.
+sidebar-customization-callout-callout-button = Tilpass sidestolpe
+sidebar-customization-callout-dismiss-button = Skjul sidestolpe
+sidebar-customization-callout-2-title = Gjer { -brand-product-name }-sidestolpen til din eigen
+sidebar-customization-callout-2-subtitle = Legg til og fjern verktøy. Plasser fanene dine i sidestolpen. Prøv ein AI-chatbot. Korleis du tilpassar sidestolpen er opp til deg.
 
 ## Sidebar Callout Survey Strings
 

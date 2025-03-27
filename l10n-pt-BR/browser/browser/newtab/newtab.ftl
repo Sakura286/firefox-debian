@@ -124,6 +124,11 @@ newtab-menu-section-block = Bloquear
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow = Deixar de seguir o tópico
 
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+newtab-menu-manage-sponsored-content = Gerenciar conteúdo patrocinado
+newtab-menu-our-sponsors-and-your-privacy = Nossos patrocinadores e sua privacidade
+
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
 newtab-privacy-modal-button-done = Concluído
@@ -259,7 +264,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = Obrigado. Sua opinião nos ajudará a melhorar seu canal de informações.
-newtab-toast-thumbs-up-or-down = Obrigado. Sua opinião nos ajudará a melhorar seu canal de informações.
 newtab-toast-dismiss-button =
     .title = Descartar
     .aria-label = Descartar
@@ -380,6 +384,7 @@ newtab-wallpaper-starry-canyon = Noite estrelada azul
 newtab-wallpaper-suspension-bridge = Fotografia de ponte totalmente suspensa cinza durante o dia
 newtab-wallpaper-sand-dunes = Dunas de areia branca
 newtab-wallpaper-palm-trees = Silhueta de coqueiros durante o entardecer
+newtab-wallpaper-blue-flowers = Fotografia de perto de flores de pétalas azuis a desabrochar
 newtab-wallpaper-forest-trees = Árvores cobertas de neblina
 # Variables
 #   $author_string (String) - The name of the creator of the photo.

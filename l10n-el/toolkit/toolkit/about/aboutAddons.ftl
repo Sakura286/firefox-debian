@@ -167,7 +167,7 @@ extensions-warning-update-security2 =
 extensions-warning-update-security-button = Ενεργοποίηση
     .title = Ενεργοποίηση ελέγχου ασφαλείας ενημερώσεων προσθέτων
 extensions-warning-imported-addons2 =
-    .message = Παρακαλώ ολοκληρώστε την εγκατάσταση των επεκτάσεων που εισήχθησαν στο { -brand-short-name }.
+    .message = Ολοκληρώστε την εγκατάσταση των επεκτάσεων που εισήχθησαν στο { -brand-short-name }.
 extensions-warning-imported-addons-button = Εγκατάσταση επεκτάσεων
 
 ## Strings connected to add-on updates
@@ -490,13 +490,13 @@ details-notification-incompatible = Το { $name } είναι ασύμβατο �
 details-notification-incompatible2 =
     .message = Το { $name } είναι ασύμβατο με τον { -brand-short-name } { $version }.
 details-notification-incompatible-link = Περισσότερες πληροφορίες
-details-notification-unsigned-and-disabled = Το { $name } δεν ήταν δυνατό να επαληθευτεί για χρήση στο { -brand-short-name } και έχει απενεργοποιηθεί.
+details-notification-unsigned-and-disabled = Δεν ήταν δυνατή η επαλήθευση του { $name } για χρήση στο { -brand-short-name }, οπότε απενεργοποιήθηκε.
 details-notification-unsigned-and-disabled2 =
-    .message = Το { $name } δεν ήταν δυνατό να επαληθευτεί για χρήση στο { -brand-short-name } και έχει απενεργοποιηθεί.
+    .message = Δεν ήταν δυνατή η επαλήθευση του { $name } για χρήση στο { -brand-short-name }, οπότε απενεργοποιήθηκε.
 details-notification-unsigned-and-disabled-link = Περισσότερες πληροφορίες
-details-notification-unsigned = Το { $name } δεν ήταν δυνατό να επαληθευτεί για χρήση στο { -brand-short-name }. Συνεχίστε με προσοχή.
+details-notification-unsigned = Δεν ήταν δυνατή η επαλήθευση του { $name } για χρήση στο { -brand-short-name }. Συνεχίστε με προσοχή.
 details-notification-unsigned2 =
-    .message = Το { $name } δεν ήταν δυνατό να επαληθευτεί για χρήση στο { -brand-short-name }. Συνεχίστε με προσοχή.
+    .message = Δεν ήταν δυνατή η επαλήθευση του { $name } για χρήση στο { -brand-short-name }. Συνεχίστε με προσοχή.
 details-notification-hard-blocked-extension =
     .message = Αυτή η επέκταση έχει αποκλειστεί επειδή παραβιάζει τις πολιτικές της Mozilla και έχει απενεργοποιηθεί.
 details-notification-hard-blocked-other =

@@ -46,10 +46,6 @@ sidebar-customize-extensions-header = Sidebar-Erweiterungen
 sidebar-customize-firefox-tools-header =
     .label = { -brand-product-name }-Werkzeuge
 sidebar-customize-firefox-settings = { -brand-short-name }-Einstellungen verwalten
-sidebar-position-left =
-    .label = Links anzeigen
-sidebar-position-right =
-    .label = Rechts anzeigen
 sidebar-vertical-tabs =
     .label = Vertikale Tabs
 sidebar-settings =
@@ -64,18 +60,9 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Sidebar ausklappen, wenn der Mauszeiger darauf liegt
-sidebar-horizontal-tabs =
-    .label = Horizontale Tabs
-sidebar-customize-tabs-header =
-    .label = Tab-Einstellungen
-sidebar-customize-button-header =
-    .label = Sidebar-Schaltfläche
-sidebar-customize-position-header =
-    .label = Sidebar-Position
-sidebar-visibility-setting-always-show =
-    .label = Sidebar aus- und einklappen
-sidebar-visibility-setting-hide-sidebar =
-    .label = Sidebar anzeigen und ausblenden
+expand-on-hover-message =
+    .heading = Ausklappen, wenn der Mauszeiger darauf liegt, kommt bald
+    .message = In einem zukünftigen Update kann die Sidebar ausgeklappt werden, wenn der Mauszeiger darauf liegt.
 
 ## Labels for sidebar context menu items
 
@@ -93,6 +80,12 @@ sidebar-context-menu-bookmark-tab =
     .label = Tab als Lesezeichen hinzufügen…
 sidebar-context-menu-copy-link =
     .label = Link kopieren
+sidebar-context-menu-hide-sidebar =
+    .label = Sidebar ausblenden
+sidebar-context-menu-enable-vertical-tabs =
+    .label = Vertikale Tabs aktivieren
+sidebar-context-menu-customize-sidebar =
+    .label = Sidebar anpassen
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
@@ -138,8 +131,6 @@ sidebar-menu-open-bookmarks-tooltip = Lesezeichen öffnen ({ $shortcut })
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-close-bookmarks-tooltip = Lesezeichen schließen ({ $shortcut })
-sidebar-menu-open-ai-chatbot-tooltip = KI-Chatbot öffnen
-sidebar-menu-close-ai-chatbot-tooltip = KI-Chatbot schließen
 
 ## Tooltips displayed over the AI chatbot icon.
 ## Variables:

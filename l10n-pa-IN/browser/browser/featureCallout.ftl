@@ -59,12 +59,41 @@ split-dismiss-button-dont-show-option-label = ਇਹ ਸਿਫ਼ਾਰਸ਼ ਮੁ�
 split-dismiss-button-show-fewer-option-label = ਸਿਫ਼ਾਰਸ਼ਾਂ ਥੋੜ੍ਹੀਆਂ ਘੱਟ ਦਿਖਾਓ
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = ਸੈਟਿੰਗਾਂ ਦਾ ਇੰਤਜ਼ਾਮ ਕਰੋ
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = ਇਹ ਸਿਫ਼ਾਰਸ਼ ਮੁੜ ਕੇ ਨਾ ਦਿਖਾਓ
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = ਸਿਫ਼ਾਰਸ਼ਾਂ ਥੋੜ੍ਹੀਆਂ ਘੱਟ ਦਿਖਾਓ
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = ਸੈਟਿੰਗਾਂ ਦਾ ਇੰਤਜ਼ਾਮ ਕਰੋ
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = ਬਾਹੀ ਵਿੱਚ ਟੈਬਾਂ ਦੇ ਟਾਈਟਲ ਵੇਖਾਓ
 sidebar-button-callout-subtitle = ਟੈਬਾਂ ਦੇ ਟਾਈਟਲ ਵੇਖਣ ਵਾਸਤੇ ਬਾਹੀ ਵਾਲੇ ਬਟਨ ਨੂੰ ਬਾਹੀ ਫੈਲਾਉਣ ਲਈ ਵਰਤੋ।
 sidebar-button-callout-vertical-tabs = ਆਪਣੀਆਂ ਟੈਬਾਂ ਨੂੰ ਵੇਖਾਉਣ ਲਈ, ਟੂਲ-ਪੱਟੀ ਵਿੱਚ ਬਾਹੀ ਬਟਨ ਨੂੰ ਚੁਣੋ।
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = ਬਹੁਤ ਸਾਰੀਆਂ ਟੈਬਾਂ ਵਿੱਚ ਉਲਝੇ ਹੋਏ ਹੋ?
+vertical-tabs-callout-1-cta-button = ਖੜ੍ਹਵੀਆਂ ਟੈਬਾਂ ਨੂੰ ਅਜ਼ਮਾਓ
+vertical-tabs-callout-2-cta-button = ਹੁਣੇ ਅਜ਼ਮਾਓ
+vertical-tabs-callout-2-title = ਬਹੁਤ ਸਾਰੀਆਂ ਟੈਬਾਂ ਨੂੰ ਖੁੱਲ੍ਹਾ ਰੱਖਦੇ ਹੋ? ਖੜ੍ਹਵੀਆਂ ਟੈਬਾਂ ਨੂੰ ਅਜ਼ਮਾਓ।
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = ਆਪਣੀਆਂ ਖ਼ਾਸ ਟੈਬਾਂ ਉੱਤੇ ਧਿਆਨ ਨਹੀਂ ਰਹਿੰਦਾ ਹੈ?
+sidebar-pins-callout-cta-button = ਟੈਬ ਨੂੰ ਟੰਗੋ
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = ਬਾਹੀ: ਟੂਲ ਅਤੇ ਟੈਬਾਂ ਰੱਖਣ ਲਈ ਤੁਹਾਡੀ ਥਾਂ
+sidebar-customization-callout-callout-button = ਬਾਹੀ ਨੂੰ ਕਸਟਮਾਈਜ਼ ਕਰੋ
+sidebar-customization-callout-dismiss-button = ਬਾਹੀ ਨੂੰ ਓਹਲੇ ਕਰੋ
+sidebar-customization-callout-2-title = { -brand-product-name } ਬਾਹੀ ਨੂੰ ਆਪਣੇ ਮੁਤਾਬਕ ਢਾਲੋ
+sidebar-customization-callout-2-subtitle = ਟੂਲਾਂ ਨੂੰ ਜੋੜ ਅਤੇ ਹਟਾਓ। ਬਾਹੀ ਵਿੱਚ ਆਪਣੀਆਂ ਟੈਬਾਂ ਨੂੰ ਰੱਖੋ। AI ਚੈਟਬੋਟ ਨੂੰ ਅਜ਼ਮਾਓ। ਆਪਣੀ ਬਾਹੀ ਨੂੰ ਜਿਵੇਂ ਤੁਹਾਨੂੰ ਪਸੰਦ ਹੋਵੇ, ਓਵੇਂ ਬਣਾਓ।
 
 ## Sidebar Callout Survey Strings
 

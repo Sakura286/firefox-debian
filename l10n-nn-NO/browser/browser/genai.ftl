@@ -5,11 +5,6 @@
 
 ## Generative AI (GenAI) Settings section
 
-genai-settings-chat-description = Legg til valfri samtalerobot i sidestolpen, for rask tilgang når du surfar. <a data-l10n-name="connect">Del tilbakemelding</a>
-genai-settings-chat-choose = Vel ein samtalerobot
-genai-settings-chat-choose-one-menuitem =
-    .label = Vel ein
-genai-settings-chat-links = Når du vel ein samtalerobot godkjenner du brukarvilkåra og personvernerklæringa til leverandøren.
 genai-settings-chat-chatgpt-links = Ved å velje ChatGPT, godkjenner du <a data-l10n-name="link1">brukarvilkåra</a> og <a data-l10n-name="link2">personvernerklæringa</a> for OpenAI.
 genai-settings-chat-claude-links = Ved å velje Antropic Claude, godkjenner du <a data-l10n-name="link1">brukarvilkåra</a>, <a data-l10n-name="link2">användarpolicy</a> og <a data-l10n-name="link3">personvernerklæringa</a> for Antropics.
 genai-settings-chat-copilot-links = Ved å velje Copilot godkjenner du <a data-l10n-name="link1">vilklåra for Copilot AI Experiences</a> og <a data-l10n-name="link2">personvernerklæringa til Microsoft</a>.
@@ -40,6 +35,10 @@ genai-prompts-quiz =
 genai-prompts-explain =
     .label = Forklar dette
     .value = Forklar nøkkelomgrepa i dette utvalet ved å bruke enkle ord. Bruk også døme.
+# Prompt purpose: writing tool that helps users with spelling and grammar mistakes and produce a response that identifies errors and rewrites the inputted text correctly
+genai-prompts-proofread =
+    .label = Les korrektur
+    .value = Sjå etter stave- og grammatikkfeil i den utvalde teksten. Finn eventuelle feil og foreslå ein korrigert versjon av teksten. Behald same tyding og presisjon med omsyn til fakta, og returner lista med forslag til rettingar først, og den endelege, korrigerte versjonen av teksten etterpå.
 # This prompt is added to the beginning of selection prompts sent to a chatbot.
 # $tabTitle (string) - title of the webpage
 # $selection (string) - selected text
@@ -92,6 +91,7 @@ genai-options-about-chatbot =
 
 ## Chatbot onboarding
 
+genai-onboarding-header = Samanfatt, ha ein idédugnad, og meir medan du surfar
 # "Switch anytime" refers to allowing the user to switch to a different chatbot.
 genai-onboarding-description = Vel ein AI-samtalerobot du vil bruke i sidestopen { -brand-short-name }. Vi viser detaljar om kvar samtalerobot når du vel han. Byt når som helst. <a data-l10n-name="learn-more">Les meir</a>
 genai-onboarding-primary = Hald fram
@@ -123,10 +123,27 @@ genai-onboarding-select-primary = Begynn å chatte
 
 genai-onboarding-claude-generate = Lag tekst og kode
 genai-onboarding-claude-analyze = Analyser dokument og bilde
+genai-onboarding-claude-price = Gratis og betalte alternativ; konto påkravd
+genai-onboarding-chatgpt-generate = Generer tekst, bilde og kode
 genai-onboarding-chatgpt-analyze = Analyser dokument og bilde
+genai-onboarding-chatgpt-price = Gratis og betalte alternativ; konto påkravd for enkelte land og oppgåver
+genai-onboarding-copilot-generate = Generer tekst, bilde og kode
 genai-onboarding-copilot-analyze = Analyser bilde
 genai-onboarding-copilot-price = Gratis og betalte alternativ; konto er påkravd for enkelte oppgåver
 genai-onboarding-gemini-generate = Generer tekst, bilde og kode
+genai-onboarding-gemini-analyze = Analyser bilde (gratis) og dokument (betalt)
+genai-onboarding-gemini-price = Gratis og betalte alternativ; konto påkravd
 genai-onboarding-huggingchat-generate = Lag tekst og kode
+genai-onboarding-huggingchat-switch = Byt mellom eit mangfaldig utval av opne modellar
+genai-onboarding-huggingchat-price-2 = Gratis; krev ein konto etter eit visst antal førespurnadar
 genai-onboarding-lechat-generate = Lag tekst og kode
 genai-onboarding-lechat-price = Gratis; konto påkravd
+
+## Model Optin Component
+
+genai-model-optin-continue =
+    .label = Hald fram
+genai-model-optin-optout =
+    .label = Avbryt
+genai-model-optin-cancel =
+    .label = Avbryt

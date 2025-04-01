@@ -428,7 +428,7 @@ onboarding-horizontal-tabs-description =
 # Additional setup card for setting up aichatbot in the sidebar
 onboarding-genai-sidebar-title = Спробуйте чат-бота ШІ на бічній панелі
 # Setup card for setting up AI chatbot in the sidebar; "Providers" refers to AI chatbot providers (e.g. OpenAI, etc). "Switch anytime" refers to allowing the user to switch to a different chatbot.
-onboarding-genai-sidebar-subtitle = Узагальнюйте вебвміст, обмірковуйте ідеї, чернетки повідомлень — і все це під час перегляду. Виберіть з кількох постачальників та перемикайтеся будь-коли. <a data-l10n-name="learn-more">Докладніше</a>
+onboarding-genai-sidebar-subtitle = Узагальнюйте вебвміст, обмірковуйте ідеї, чернетки повідомлень – і все це під час перегляду. Виберіть з кількох постачальників та перемикайтеся будь-коли. <a data-l10n-name="learn-more">Докладніше</a>
 onboarding-genai-sidebar-primary-button = Виберіть чат-бота
 onboarding-genai-sidebar-secondary-button = Почати перегляд
 
@@ -446,6 +446,13 @@ onboarding-checklist-sign-up = Зареєструйте обліковий за�
 
 tab-groups-onboarding-feature-callout-title = Спробуйте групи вкладок – менше безладу й більше уваги
 tab-groups-onboarding-feature-callout-subtitle = Впорядкуйте свою роботу, перетягнувши одну вкладку на іншу, щоб створити групу.
+tab-groups-onboarding-create-group-title-2 = Знайдіть свої групи вкладок тут будь-коли.
+tab-groups-onboarding-create-group-no-alltabs-button-title = Знайдіть свої групи за допомогою пошуку в панелі адреси.
+tab-groups-onboarding-saved-groups-title-2 = Коли ви закриєте групу вкладок, то зможете будь-коли знову відкрити її тут.
+tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Знайдіть закриті групи за допомогою пошуку в панелі адреси.
+tab-groups-onboarding-session-restore-title = Повторно відкривайте свої групи вкладок тут будь-коли.
+tab-groups-onboarding-saved-groups-title = Якщо ви закриєте групу вкладок, то зможете будь-коли знову відкрити її тут.
+tab-groups-onboarding-dismiss = OK
 
 ## Multi Profiles feature onboarding messages
 
@@ -458,3 +465,11 @@ multi-profile-callout-cta = Створити профіль
 
 ## Desktop to Mobile Adoption feature callout strings
 
+# If translating the headline is challenging, consider using a simplified alternative as a reference: 'Sync your browsing with Firefox for mobile.'
+desktop-to-mobile-headline = Завантажте, синхронізуйте і користуйтесь!
+# The phrase, 'on the go', is used to describe when people are very busy and are traveling from place to place.
+desktop-to-mobile-subtitle = Скануйте QR-код, щоб завантажити { -brand-product-name } для мобільного пристрою. Після встановлення виберіть “Синхронізувати з мобільним”, щоб отримати доступ до своїх паролів, закладок та інших даних.
+dismiss-button-label = Відхилити
+sync-to-mobile-button-label = Синхронізувати з мобільним
+desktop-to-mobile-qr-code-alt =
+    .aria-label = QR-код для завантаження { -brand-product-name } для мобільних пристроїв

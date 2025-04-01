@@ -421,6 +421,8 @@ onboarding-horizontal-tabs-description =
     .aria-description = Kundahára rovetã ohechaukáva tendayke yvate gotyo.
 # Additional setup card for setting up aichatbot in the sidebar
 onboarding-genai-sidebar-title = Eiporu peteĩ chatbot IA tenda yképe
+# Setup card for setting up AI chatbot in the sidebar; "Providers" refers to AI chatbot providers (e.g. OpenAI, etc). "Switch anytime" refers to allowing the user to switch to a different chatbot.
+onboarding-genai-sidebar-subtitle = Eiporavo hetaiterei me’ẽhára pa’ũgui. Emoambue ne ñanduti me’ẽhára ejaposete vovénte. <a data-l10n-name="learn-more">Eikuaave</a>
 onboarding-genai-sidebar-primary-button = Eiporavo chatbot
 onboarding-genai-sidebar-secondary-button = Eñepyrũ eikundaha
 
@@ -438,12 +440,20 @@ onboarding-checklist-sign-up = Eike térã eñemboheraguapy ne mba’etépe
 
 tab-groups-onboarding-feature-callout-title = Eiporu tendayke aty eime porãve ha epayve hag̃ua
 tab-groups-onboarding-feature-callout-subtitle = Eñeorganisa emoĩvo peteĩ tendayke ambuéva ári emoheñói hag̃ua aty peteĩha.
+tab-groups-onboarding-create-group-title-2 = Ag̃aite ejuhukuaátama ne rendayke aty ko’ápe.
+tab-groups-onboarding-create-group-no-alltabs-button-title = Ejuhu nde atykuéra ehekávo ñeikundaha rupápe.
+tab-groups-onboarding-saved-groups-title-2 = Emboty vove tendayke aty, embojurujakuaa jey ko’ápe ejapose vove.
+tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Ejuhu nde atykuéra oñembotýva ehekávo ñeikundaha rupápe.
+tab-groups-onboarding-session-restore-title = Embojuruja jey ne rendayke aty ápe ejapose vove.
+tab-groups-onboarding-saved-groups-title = Embotýramo tendayke aty, embojurujakuaa jey ko’ápe ejapose vove.
 tab-groups-onboarding-dismiss = MONEĨ
 
 ## Multi Profiles feature onboarding messages
 
 multi-profile-spotlight-title = Emomaitei { -brand-product-name } mba’etekuéra
 multi-profile-spotlight-cta = Emoheñói mba’ete
+multi-profile-callout-title = Emoheñói heta mba’ete emba’apo ha ñembosarairã
+multi-profile-callout-subtitle = Umi mba’ete omoneĩ eikuaavévo marandu ñeikundaha rehegua, ikatúva jeheka rembiasakue ha ñe’ẽñemi, oñondive’ỹva.
 multi-profile-callout-cta = Emoheñói mba’ete
 
 ## Desktop to Mobile Adoption feature callout strings

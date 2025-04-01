@@ -274,6 +274,17 @@ preferences-web-appearance-override-warning2 =
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Управляйте темами { -brand-short-name } в разделе <a data-l10n-name="themes-link">«Расширения и темы»</a>
+preferences-contrast-control-header = Управление контрастом
+preferences-contrast-control-description = Веб-сайты имеют различные цвета переднего плана и фона. Настройте { -brand-short-name } на использование одинаковых цветов на всех веб-сайтах для улучшения читабельности.
+preferences-contrast-control-use-platform-settings =
+    .label = Автоматически (использовать системные настройки)
+    .accesskey = Ф
+preferences-contrast-control-off =
+    .label = Выкл.
+    .accesskey = Щ
+preferences-contrast-control-custom =
+    .label = Персональная
+    .accesskey = Ц
 preferences-colors-header = Цвета
 preferences-colors-description = Переопределяйте цвета { -brand-short-name } по умолчанию для текста, фона сайтов и ссылок.
 preferences-colors-manage-button =
@@ -1131,6 +1142,13 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = Адресная строка
 addressbar-suggest = При использовании адресной строки предлагать ссылки
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = Адресная строка — { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
+addressbar-suggest-firefox-suggest = Выберите тип предложений, которые отображаются в адресной строке.
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = Подробнее
 addressbar-locbar-history-option =
     .label = из журнала посещений
     .accesskey = ж
@@ -1163,7 +1181,18 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = Отображать популярные поисковые предложения
     .accesskey = е
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = Предложения от { -brand-short-name }
+addressbar-locbar-suggest-nonsponsored-desc = Получать предложения из сети на основе вашего поиска.
+addressbar-locbar-suggest-sponsored-option =
+    .label = Предложения от спонсоров
+addressbar-locbar-suggest-sponsored-desc = Поддержите { -brand-short-name } периодическими предложениями от спонсоров.
 addressbar-quickactions-learn-more = Подробнее
+addressbar-dismissed-suggestions-label = Скрытые предложения
+addressbar-restore-dismissed-suggestions-description = Восстановить отклонённые предложения от спонсоров и { -brand-short-name }.
+addressbar-restore-dismissed-suggestions-button =
+    .label = Восстановить
 
 ## Privacy Section - Content Blocking
 
@@ -1345,7 +1374,7 @@ collection-health-report =
 collection-health-report-link = Подробнее
 collection-health-report-description = Это поможет нам улучшить возможности, производительность и стабильность { -brand-product-name }.
 collection-studies2 =
-    .label = Установите и запускайте исследования
+    .label = Установка и запуск исследований
 collection-studies-description = Опробуйте функции и идеи перед тем, как они станут доступны для всех и каждого.
 collection-studies =
     .label = Разрешить { -brand-short-name } устанавливать и проводить исследования
@@ -1430,23 +1459,16 @@ httpsonly-header = Режим «Только HTTPS»
 httpsonly-description3 = Разрешает только защищённые соединения с веб-сайтами. { -brand-short-name } будет спрашивать перед незащищённым соединением.
 httpsonly-learn-more2 = Как работает «Только HTTPS»
 httpsonly-description = HTTPS обеспечивает безопасное и зашифрованное соединение между { -brand-short-name } и сайтами, которые вы посещаете. Большинство сайтов поддерживают HTTPS, и если включён режим «Только HTTPS», то { -brand-short-name } переключит все соединения на HTTPS.
-httpsonly-description2 = { -brand-short-name } создает безопасные и зашифрованные соединения с посещаемыми вами сайтами. { -brand-short-name } будет предупреждать вас, если соединение не защищено при включенном «Только HTTPS».
 httpsonly-learn-more = Подробнее
 httpsonly-radio-enabled =
     .label = Включить режим «Только HTTPS» во всех окнах
-httpsonly-radio-enabled2 =
-    .label = Во всех окнах использовать только HTTPS
 httpsonly-radio-enabled-pbm =
     .label = Включить режим «Только HTTPS» только в приватных окнах
 httpsonly-radio-disabled3 =
     .label = Не включать режим «Только HTTPS»
     .description = { -brand-short-name } сможет всё ещё переключать некоторые соединения
-httpsonly-radio-enabled-pbm2 =
-    .label = В приватных окнах использовать только HTTPS
 httpsonly-radio-disabled =
     .label = Не включать режим «Только HTTPS»
-httpsonly-radio-disabled2 =
-    .label = Попробовать сначала HTTPS, но разрешить незащищённые соединения
 
 ## DoH Section
 

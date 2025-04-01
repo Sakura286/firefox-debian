@@ -245,6 +245,7 @@ browser-layout-vertical-tabs =
 browser-layout-vertical-tabs-desc = Prikaži zavihke ob strani, v stranski vrstici
 browser-layout-show-sidebar =
     .label = Prikaži stransko vrstico
+browser-layout-show-sidebar-desc = Hitro dostopajte do zaznamkov in zavihkov na telefonu, do UI-klepetalnikov in še več, ne da bi zapustili svoj glavni pogled.
 
 ## General Section - Language & Appearance
 
@@ -276,6 +277,17 @@ preferences-web-appearance-override-warning2 =
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Upravljajte teme { -brand-short-name(sklon: "rodilnik") } na strani <a data-l10n-name="themes-link">Razširitve in teme</a>
+preferences-contrast-control-header = Nadzor kontrasta
+preferences-contrast-control-description = Spletne strani uporabljajo različne barve ospredja in ozadja. Nastavite { -brand-short-name(sklon: "tozilnik") } tako, da bo za večjo berljivost na vseh spletnih mestih uporabljal enake barve.
+preferences-contrast-control-use-platform-settings =
+    .label = Samodejno (uporabi sistemske nastavitve)
+    .accesskey = a
+preferences-contrast-control-off =
+    .label = Izklopljeno
+    .accesskey = I
+preferences-contrast-control-custom =
+    .label = Po meri
+    .accesskey = m
 preferences-colors-header = Barve
 preferences-colors-description = Preglasi privzete barve { -brand-short-name(sklon: "rodilnik") } za besedilo, ozadja strani in povezave.
 preferences-colors-manage-button =
@@ -538,10 +550,10 @@ browsing-media-control =
     .accesskey = v
 browsing-media-control-learn-more = Več o tem
 browsing-cfr-recommendations =
-    .label = Med brskanjem priporoči razširitve
+    .label = Med brskanjem priporočaj razširitve
     .accesskey = r
 browsing-cfr-features =
-    .label = Med brskanjem priporoči možnosti
+    .label = Med brskanjem priporočaj možnosti
     .accesskey = m
 browsing-cfr-recommendations-learn-more = Več o tem
 
@@ -1134,6 +1146,13 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = Naslovna vrstica
 addressbar-suggest = Pri uporabi naslovne vrstice predlagaj
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = Naslovna vrstica – { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
+addressbar-suggest-firefox-suggest = Izberite, kakšni predlogi naj se prikazujejo v naslovni vrstici.
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = Več o tem
 addressbar-locbar-history-option =
     .label = zgodovino brskanja
     .accesskey = Z
@@ -1166,7 +1185,18 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = Prikaži priljubljene predloge iskanja
     .accesskey = p
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = Predlogi { -brand-short-name(sklon: "rodilnik") }
+addressbar-locbar-suggest-nonsponsored-desc = Prejemajte predloge s spleta, povezane z vašim iskanjem.
+addressbar-locbar-suggest-sponsored-option =
+    .label = Predlogi sponzorjev
+addressbar-locbar-suggest-sponsored-desc = Podprite { -brand-short-name } z občasnimi sponzoriranimi predlogi
 addressbar-quickactions-learn-more = Več o tem
+addressbar-dismissed-suggestions-label = Skriti predlogi
+addressbar-restore-dismissed-suggestions-description = Obnovi opuščene predloge oglaševalcev in { -brand-short-name(sklon: "rodilnik") }.
+addressbar-restore-dismissed-suggestions-button =
+    .label = Obnovi
 
 ## Privacy Section - Content Blocking
 
@@ -1433,23 +1463,16 @@ httpsonly-header = Način "samo HTTPS"
 httpsonly-description3 = Dovoli samo varne povezave na spletna mesta. Pred vzpostavitvijo nezavarovane povezave naj { -brand-short-name } vpraša
 httpsonly-learn-more2 = Kako deluje način "samo HTTPS"
 httpsonly-description = HTTPS zagotavlja varno, šifrirano povezavo med { -brand-short-name(sklon: "orodnik") } in spletnimi mesti, ki jih obiščete. Večina spletnih mest podpira HTTPS in če je omogočen način "samo HTTPS", bo { -brand-short-name } nadgradil vse povezave na HTTPS.
-httpsonly-description2 = { -brand-short-name } ustvarja varne in šifrirane povezave na spletna mesta, ki jih obiščete. { -brand-short-name } vas bo opozoril, če povezava ni varna, ko je vklopljen HTTPS-Only.
 httpsonly-learn-more = Več o tem
 httpsonly-radio-enabled =
     .label = Omogoči način "samo HTTPS" v vseh oknih
-httpsonly-radio-enabled2 =
-    .label = Uporabljaj samo HTTPS v vseh oknih
 httpsonly-radio-enabled-pbm =
     .label = Omogoči način "samo HTTPS" samo v zasebnih oknih
 httpsonly-radio-disabled3 =
     .label = Ne omogoči načina "samo HTTPS"
     .description = { -brand-short-name } bo nekatere povezave vseeno nadgradil
-httpsonly-radio-enabled-pbm2 =
-    .label = Uporabljaj samo HTTPS v zasebnih oknih
 httpsonly-radio-disabled =
     .label = Ne omogoči načina "samo HTTPS"
-httpsonly-radio-disabled2 =
-    .label = Najprej preizkusite HTTPS, vendar dovolite povezave, ki niso varne
 
 ## DoH Section
 
@@ -1472,7 +1495,7 @@ preferences-doh-status-disabled = izključeno
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 preferences-doh-status-not-active = nedejavno ({ $reason })
 preferences-doh-group-message = Omogoči zavarovan DNS. Stopnja zaščite:
-preferences-doh-group-message2 = Omogoči DNS preko HTTPS z uporabo:
+preferences-doh-group-message2 = Omogoči DNS preko HTTPS. Raven zaščite:
 preferences-doh-expand-section =
     .tooltiptext = Več informacij
 preferences-doh-setting-default =

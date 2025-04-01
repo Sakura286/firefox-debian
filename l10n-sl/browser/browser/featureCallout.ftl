@@ -59,12 +59,45 @@ split-dismiss-button-dont-show-option-label = Tega priporočila ne prikazuj več
 split-dismiss-button-show-fewer-option-label = Prikazuj manj priporočil
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Nastavitve
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Tega priporočila ne prikazuj več
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Prikazuj manj priporočil
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Nastavitve
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = V stranski vrstici prikaži naslove zavihkov
 sidebar-button-callout-subtitle = S klikom na gumb lahko razširite stransko vrstico in prikažete naslove zavihkov.
 sidebar-button-callout-vertical-tabs = Za prikaz zavihkov v orodni vrstici izberite gumb stranske vrstice.
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = Se izgubljate v poplavi zavihkov?
+vertical-tabs-callout-1-subtitle = Preizkusite našo novo, preglednejšo navpično postavitev zavihkov. Zgodnji preizkuševalci poročajo, da se s takšno postavitvijo počutijo bolj organizirano. Kadarkoli si lahko premislite.
+vertical-tabs-callout-1-cta-button = Preizkusite navpične zavihke
+vertical-tabs-callout-2-cta-button = Poskusi zdaj
+vertical-tabs-callout-2-title = Imate odprtih veliko zavihkov? Poskusite z navpičnimi zavihki.
+vertical-tabs-callout-2-subtitle = Ta postavitev olajša hitro pregledovanje seznama zavihkov. Poleg tega lahko nastavite širino in vidite večji ali manjši del naslovov zavihkov.
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = Izgubljate pregled nad pomembnimi zavihki?
+sidebar-pins-callout-subtitle = Poskusite jih pripeti na začetek seznama zavihkov. Z desno miškino tipko kliknite zavihek, ki ga želite pripeti, in izberite Pripni zavihek.
+sidebar-pins-callout-cta-button = Pripni zavihek
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = Stranska vrstica: vaše mesto za orodja in zavihke
+sidebar-customization-callout-1-subtitle = Stranska vrstica { -brand-product-name(sklon: "rodilnik") } vam omogoča hiter dostop do zgodovine brskanja, zavihkov iz drugih naprav in UI-klepetalnika, ne da bi zapustili glavni pogled.
+sidebar-customization-callout-callout-button = Prilagodi stransko vrstico
+sidebar-customization-callout-dismiss-button = Skrij stransko vrstico
+sidebar-customization-callout-2-title = Uredite si stransko vrstico { -brand-product-name(sklon: "rodilnik") } po svoji meri
+sidebar-customization-callout-2-subtitle = Dodajte orodja, ki jih potrebujete, in odstranite tista, ki jih ne. Postavite zavihke v stransko vrstico. Preizkusite klepetalnik z umetno inteligenco. Izbira je vaša.
 
 ## Sidebar Callout Survey Strings
 
@@ -100,4 +133,14 @@ unified-search-callout-subtitle = Izberite, kar se za vaše trenutno iskanje naj
 unified-search-callout-primary-label = Naprej
 unified-search-callout-secondary-label = V redu
 unified-search-engines-callout-title = Iščite z bližnjico
+unified-search-engines-callout-subtitle = Vtipkajte "@" in nato ključno besedo za iskanje po zgodovini, zaznamkih, zavihkih ali z drugim iskalnikom.
 unified-search-engines-callout-primary-label = Razumem
+actions-callout-title = Opravljajte pogosta opravila ali spreminjajte osnovne nastavitve
+# The user can type "print" and "clear" and a button will appear in the
+# search bar (e.g. Print page) the user can click to initiate the action.
+# These example text inputs correlate to the the following strings
+# (either matching the whole string, or the first word of the string).
+# "print" - quickactions-cmd-print
+# "clear" - quickactions-cmd-clearhistory
+# When localizing, ensure the translations match to ensure the action button appears as expected.
+actions-callout-subtitle = Vnesite dejanje, kot sta “print” za natis strani ali “clear” za brisanje zgodovine.

@@ -46,28 +46,23 @@ sidebar-customize-extensions-header = Sidestolpeutvidingar
 sidebar-customize-firefox-tools-header =
     .label = { -brand-product-name }-verktøy
 sidebar-customize-firefox-settings = Handsame { -brand-short-name }-innstillingar
-sidebar-position-left =
-    .label = Vis på venstre side
-sidebar-position-right =
-    .label = Vis på høgre side
 sidebar-vertical-tabs =
     .label = Vertikale faner
 sidebar-settings =
     .label = Innstillingar for sidestolpe
+sidebar-hide-tabs-and-sidebar =
+    .label = Skjul faner og sidestolpe
 sidebar-show-on-the-right =
     .label = Flytt sidestolpe til høgre
 sidebar-show-on-the-left =
     .label = Flytt sidestolpe til venstre
-sidebar-horizontal-tabs =
-    .label = Horisontale faner
-sidebar-customize-tabs-header =
-    .label = Faneinnstillingar
-sidebar-customize-button-header =
-    .label = Sidestolpeknapp
-sidebar-customize-position-header =
-    .label = Sidestolpe-plassering
-sidebar-visibility-setting-hide-sidebar =
-    .label = Vis og skjul sidestolpen
+# Option to automatically expand the collapsed sidebar when the mouse pointer
+# hovers over it.
+expand-sidebar-on-hover =
+    .label = Utvid sidestolpen ved å halde musepeikaren over
+expand-on-hover-message =
+    .heading = Utvid ved å halde musepeikaren over, kjem snart
+    .message = I ein framtidig oppdatering vil du kunne utvide sidemenyen når du held musen over
 
 ## Labels for sidebar context menu items
 
@@ -85,6 +80,12 @@ sidebar-context-menu-bookmark-tab =
     .label = Bokmerk fane…
 sidebar-context-menu-copy-link =
     .label = Kopier lenke
+sidebar-context-menu-hide-sidebar =
+    .label = Skjul sidestolpe
+sidebar-context-menu-enable-vertical-tabs =
+    .label = Slå på vertikale faner
+sidebar-context-menu-customize-sidebar =
+    .label = Tilpass sidestolpe
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
@@ -130,8 +131,6 @@ sidebar-menu-open-bookmarks-tooltip = Opne bokmerke ({ $shortcut })
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-close-bookmarks-tooltip = Lat att bokmerke ({ $shortcut })
-sidebar-menu-open-ai-chatbot-tooltip = Opne AI chatbot
-sidebar-menu-close-ai-chatbot-tooltip = Lat att AI chatbot
 
 ## Tooltips displayed over the AI chatbot icon.
 ## Variables:

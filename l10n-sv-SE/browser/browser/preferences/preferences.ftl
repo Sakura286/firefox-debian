@@ -271,6 +271,17 @@ preferences-web-appearance-override-warning2 =
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Hantera { -brand-short-name } teman i <a data-l10n-name="themes-link">Tillägg och teman</a>
+preferences-contrast-control-header = Kontrastkontroll
+preferences-contrast-control-description = Webbplatser har en mängd olika förgrunds- och bakgrundsfärger. Konfigurera { -brand-short-name } att använda samma färger på alla webbplatser för förbättrad läsbarhet.
+preferences-contrast-control-use-platform-settings =
+    .label = Automatisk (använd systeminställningar)
+    .accesskey = A
+preferences-contrast-control-off =
+    .label = Av
+    .accesskey = A
+preferences-contrast-control-custom =
+    .label = Anpassad
+    .accesskey = A
 preferences-colors-header = Färger
 preferences-colors-description = Åsidosätt { -brand-short-name }s standardfärger för text, webbplatsbakgrunder och länkar.
 preferences-colors-manage-button =
@@ -1127,6 +1138,13 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = Adressfält
 addressbar-suggest = När du använder adressfältet, föreslå
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = Adressfält — { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
+addressbar-suggest-firefox-suggest = Välj vilken typ av förslag som ska visas i adressfältet.
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = Läs mer
 addressbar-locbar-history-option =
     .label = Webbläsarhistorik
     .accesskey = W
@@ -1159,7 +1177,18 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = Visa populära sökförslag
     .accesskey = p
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = Förslag från { -brand-short-name }
+addressbar-locbar-suggest-nonsponsored-desc = Få förslag från webben relaterade till din sökning.
+addressbar-locbar-suggest-sponsored-option =
+    .label = Förslag från sponsorer
+addressbar-locbar-suggest-sponsored-desc = Stöd { -brand-short-name } med enstaka sponsrade förslag.
 addressbar-quickactions-learn-more = Läs mer
+addressbar-dismissed-suggestions-label = Avvisade förslag
+addressbar-restore-dismissed-suggestions-description = Återställ avvisade förslag från sponsorer och { -brand-short-name }.
+addressbar-restore-dismissed-suggestions-button =
+    .label = Återställ
 
 ## Privacy Section - Content Blocking
 
@@ -1426,23 +1455,16 @@ httpsonly-header = Endast HTTPS-läge
 httpsonly-description3 = Tillåter endast säkra anslutningar till webbplatser. { -brand-short-name } kommer att fråga innan du ansluter osäkert.
 httpsonly-learn-more2 = Hur endast HTTPS fungerar
 httpsonly-description = HTTPS ger en säker, krypterad anslutning mellan { -brand-short-name } och de webbplatser du besöker. De flesta webbplatser stöder HTTPS och om endast HTTPS-läget är aktiverat kommer { -brand-short-name } att uppgradera alla anslutningar till HTTPS.
-httpsonly-description2 = { -brand-short-name } skapar säkra och krypterade förbindelser till webbplatser du besöker. { -brand-short-name } varnar om en anslutning inte är säker när läget endast HTTPS är på.
 httpsonly-learn-more = Läs mer
 httpsonly-radio-enabled =
     .label = Aktivera endast HTTPS-läge i alla fönster
-httpsonly-radio-enabled2 =
-    .label = Använd endast HTTPS i alla fönster
 httpsonly-radio-enabled-pbm =
     .label = Aktivera endast HTTPS-läge i privata fönster
 httpsonly-radio-disabled3 =
     .label = Aktivera inte endast HTTPS-läge
     .description = { -brand-short-name } kan fortfarande uppgradera vissa anslutningar
-httpsonly-radio-enabled-pbm2 =
-    .label = Använd endast HTTPS i privata fönster
 httpsonly-radio-disabled =
     .label = Aktivera inte endast HTTPS-läge
-httpsonly-radio-disabled2 =
-    .label = Prova HTTPS först, men tillåt anslutningar som inte är säkra
 
 ## DoH Section
 

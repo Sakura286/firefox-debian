@@ -283,6 +283,17 @@ preferences-web-appearance-override-warning2 =
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Rheoli themâu { -brand-short-name } yn <a data-l10n-name="themes-link">Estyniadau a Themâu</a>
+preferences-contrast-control-header = Rheoli Cyferbyniad
+preferences-contrast-control-description = Mae gan wefannau amrywiaeth o liwiau blaendir a chefndir. Ffurfweddwch { -brand-short-name } i ddefnyddio'r un lliwiau ar draws gwefannau i wella darllenadwyedd.
+preferences-contrast-control-use-platform-settings =
+    .label = Awtomatig (defnyddiwch osodiadau system)
+    .accesskey = A
+preferences-contrast-control-off =
+    .label = Diffodd
+    .accesskey = D
+preferences-contrast-control-custom =
+    .label = Cyfaddas
+    .accesskey = C
 preferences-colors-header = Lliwiau
 preferences-colors-description = Diystyru lliwiau rhagosodedig { -brand-short-name } mewn perthynas â thestun, cefndiroedd gwefannau a dolenni.
 preferences-colors-manage-button =
@@ -1143,6 +1154,13 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = Bar Cyfeiriadau
 addressbar-suggest = Pan yn defnyddio'r bar cyfeiriad, cynnig
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = Bar Cyfeiriad — { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
+addressbar-suggest-firefox-suggest = Dewiswch y math o awgrymiadau sy'n ymddangos yn y bar cyfeiriad.
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = Dysgu rhagor
 addressbar-locbar-history-option =
     .label = Hanes pori
     .accesskey = p
@@ -1175,7 +1193,18 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = Dangos awgrymiadau chwilio tuedd
     .accesskey = t
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = Awgrymiadau gan { -brand-short-name }
+addressbar-locbar-suggest-nonsponsored-desc = Derbyn awgrymiadau o'r we am eich chwilio.
+addressbar-locbar-suggest-sponsored-option =
+    .label = Awgrymiadau gan ein noddwyr
+addressbar-locbar-suggest-sponsored-desc = Cefnogwch { -brand-short-name } drwy'r awgrymiadau noddedig achlysurol.
 addressbar-quickactions-learn-more = Darllen rhagor
+addressbar-dismissed-suggestions-label = Awgrymiadau wedi'u cau
+addressbar-restore-dismissed-suggestions-description = Adfer awgrymiadau wedi'u cau gan noddwyr a { -brand-short-name }.
+addressbar-restore-dismissed-suggestions-button =
+    .label = Adfer
 
 ## Privacy Section - Content Blocking
 
@@ -1442,23 +1471,16 @@ httpsonly-header = Modd HTTPS-yn-Unig
 httpsonly-description3 = Dim ond yn caniatáu cysylltiadau diogel â gwefannau. Bydd { -brand-short-name } yn gofyn cyn cysylltu'n anniogel.
 httpsonly-learn-more2 = Sut mae HTTPS-yn Unig yn gweithio
 httpsonly-description = Mae HTTPS yn darparu cysylltiad diogel, wedi'i amgryptio rhwng  { -brand-short-name } a'r gwefannau rydych chi'n ymweld â nhw. Mae'r mwyafrif o wefannau yn cefnogi HTTPS, ac os yw Modd HTTPS-yn-Unig wedi'i alluogi, yna bydd { -brand-short-name } yn uwchraddio'r holl gysylltiadau â HTTPS.
-httpsonly-description2 = Mae { -brand-short-name } yn creu cysylltiadau diogel ac wedi'u hamgryptio i wefannau rydych yn ymweld â nhw. Bydd { -brand-short-name } yn eich rhybuddio os nad yw cysylltiad yn ddiogel pan fydd Dim-ond-HTTPS ymlaen.
 httpsonly-learn-more = Darllen rhagor
 httpsonly-radio-enabled =
     .label = Galluogi Modd HTTPS-yn-Unig ym mhob ffenestr
-httpsonly-radio-enabled2 =
-    .label = Defnyddio dim ond HTTPS ym mhob ffenestr
 httpsonly-radio-enabled-pbm =
     .label = Galluogi Modd HTTPS-yn-Unig mewn ffenestri preifat yn unig
 httpsonly-radio-disabled3 =
     .label = Peidio â galluogi'r Modd HTTPS yn Unig
     .description = Gall { -brand-short-name } uwchraddio rhai cysylltiadau
-httpsonly-radio-enabled-pbm2 =
-    .label = Defnyddio dim ond HTTPS ym mhob ffenestr breifat
 httpsonly-radio-disabled =
     .label = Peidio â galluogi Modd HTTPS-yn-Unig
-httpsonly-radio-disabled2 =
-    .label = Rhowch gynnig ar HTTPS yn gyntaf, ond caniatewch gysylltiadau heb fod yn ddiogel
 
 ## DoH Section
 

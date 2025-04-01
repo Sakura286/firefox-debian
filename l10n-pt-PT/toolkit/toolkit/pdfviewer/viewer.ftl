@@ -316,6 +316,22 @@ pdfjs-highlight-floating-button1 =
     .title = Realçar
     .aria-label = Realçar
 pdfjs-highlight-floating-button-label = Realçar
+pdfjs-editor-signature-button =
+    .title = Adicionar assinatura
+pdfjs-editor-signature-button-label = Adicionar assinatura
+
+## Default editor aria labels
+
+# “Highlight” is a noun, the string is used on the editor for highlights.
+pdfjs-editor-highlight-editor =
+    .aria-label = Editor de realce
+# “Drawing” is a noun, the string is used on the editor for drawings.
+pdfjs-editor-ink-editor =
+    .aria-label = Editor de desenho
+pdfjs-editor-signature-editor =
+    .aria-label = Editor de assinatura
+pdfjs-editor-stamp-editor =
+    .aria-label = Editor de imagem
 
 ## Remove button for the various kind of editor.
 
@@ -345,6 +361,16 @@ pdfjs-editor-stamp-add-image-button-label = Adicionar imagem
 pdfjs-editor-free-highlight-thickness-input = Espessura
 pdfjs-editor-free-highlight-thickness-title =
     .title = Alterar espessura quando destacar itens que não sejam texto
+pdfjs-editor-add-signature-container =
+    .aria-label = Controlos de assinatura e assinaturas guardadas
+pdfjs-editor-signature-add-signature-button =
+    .title = Adicionar nova assinatura
+pdfjs-editor-signature-add-signature-button-label = Adicionar nova assinatura
+# Used on the button to use an already saved signature.
+# Variables:
+#   $description (String) - a string describing/labeling the signature.
+pdfjs-editor-add-saved-signature-button =
+    .title = Assinatura guardada: { $description }
 # .default-content is used as a placeholder in an empty text editor.
 pdfjs-free-text2 =
     .aria-label = Editor de texto
@@ -570,12 +596,21 @@ pdfjs-editor-add-signature-error-close-button = Fechar
 
 pdfjs-editor-add-signature-cancel-button = Cancelar
 pdfjs-editor-add-signature-add-button = Adicionar
+pdfjs-editor-edit-signature-update-button = Atualizar
 
 ## Main menu for adding/removing signatures
 
+pdfjs-editor-delete-signature-button =
+    .title = Remover assinatura
+pdfjs-editor-delete-signature-button-label = Remover assinatura
+pdfjs-editor-delete-signature-button1 =
+    .title = Remover assinatura guardada
+pdfjs-editor-delete-signature-button-label1 = Remover assinatura guardada
 
 ## Editor toolbar
 
+pdfjs-editor-add-signature-edit-button-label = Editar descrição
 
 ## Edit signature description dialog
 
+pdfjs-editor-edit-signature-dialog-title = Editar descrição

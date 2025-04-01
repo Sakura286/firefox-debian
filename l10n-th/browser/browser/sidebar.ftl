@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = แชทบอต AI
 menu-view-review-checker =
     .label = เครื่องมือตรวจสอบบทวิจารณ์
+menu-view-contextual-password-manager =
+    .label = รหัสผ่าน
 sidebar-options-menu-button =
     .title = เปิดเมนู
 
@@ -44,10 +46,6 @@ sidebar-customize-extensions-header = ส่วนขยายแถบข้า
 sidebar-customize-firefox-tools-header =
     .label = เครื่องมือ { -brand-product-name }
 sidebar-customize-firefox-settings = จัดการการตั้งค่า { -brand-short-name }
-sidebar-position-left =
-    .label = แสดงทางด้านซ้าย
-sidebar-position-right =
-    .label = แสดงทางด้านขวา
 sidebar-vertical-tabs =
     .label = แท็บแนวตั้ง
 sidebar-settings =
@@ -62,18 +60,9 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = ขยายแถบข้างเมื่อเลื่อนเมาส์ไปวางแช่
-sidebar-horizontal-tabs =
-    .label = แท็บแนวนอน
-sidebar-customize-tabs-header =
-    .label = การตั้งค่าแท็บ
-sidebar-customize-button-header =
-    .label = ปุ่มแถบข้าง
-sidebar-customize-position-header =
-    .label = ตำแหน่งแถบข้าง
-sidebar-visibility-setting-always-show =
-    .label = ขยายและยุบแถบข้าง
-sidebar-visibility-setting-hide-sidebar =
-    .label = แสดงและซ่อนแถบข้าง
+expand-on-hover-message =
+    .heading = ขยายความเมื่อวางเมาส์เร็วๆ นี้
+    .message = ในอัปเดตในอนาคต คุณจะสามารถขยายแถบข้างได้เมื่อวางเมาส์ไว้
 
 ## Labels for sidebar context menu items
 
@@ -91,6 +80,12 @@ sidebar-context-menu-bookmark-tab =
     .label = เพิ่มที่คั่นหน้าสำหรับแท็บ…
 sidebar-context-menu-copy-link =
     .label = คัดลอกลิงก์
+sidebar-context-menu-hide-sidebar =
+    .label = ซ่อนแถบข้าง
+sidebar-context-menu-enable-vertical-tabs =
+    .label = เปิดใช้งานแท็บแนวตั้ง
+sidebar-context-menu-customize-sidebar =
+    .label = ปรับแต่งแถบข้าง
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
@@ -115,6 +110,8 @@ sidebar-menu-customize-label =
     .label = ปรับแต่งแถบข้าง
 sidebar-menu-review-checker-label =
     .label = เครื่องมือตรวจสอบบทวิจารณ์
+sidebar-menu-contextual-password-manager-label =
+    .label = รหัสผ่าน
 
 ## Tooltips for sidebar menu items.
 
@@ -134,8 +131,6 @@ sidebar-menu-open-bookmarks-tooltip = เปิดที่คั่นหน้
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-close-bookmarks-tooltip = ปิดที่คั่นหน้า ({ $shortcut })
-sidebar-menu-open-ai-chatbot-tooltip = เปิดแชทบอต AI
-sidebar-menu-close-ai-chatbot-tooltip = ปิดแชทบอต AI
 
 ## Tooltips displayed over the AI chatbot icon.
 ## Variables:
@@ -157,6 +152,8 @@ sidebar-menu-syncedtabs-header =
     .heading = แท็บจากอุปกรณ์อื่น ๆ
 sidebar-menu-bookmarks-header =
     .heading = ที่คั่นหน้า
+sidebar-menu-cpm-header =
+    .heading = รหัสผ่าน
 sidebar-panel-header-close-button =
     .tooltiptext = ปิด
 

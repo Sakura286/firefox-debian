@@ -46,10 +46,6 @@ sidebar-customize-extensions-header = Extensiones de la barra lateral
 sidebar-customize-firefox-tools-header =
     .label = Herramientas de { -brand-product-name }
 sidebar-customize-firefox-settings = Administrar los ajustes de { -brand-short-name }
-sidebar-position-left =
-    .label = Mostrar a la izquierda
-sidebar-position-right =
-    .label = Mostrar a la derecha
 sidebar-vertical-tabs =
     .label = Pestañas verticales
 sidebar-settings =
@@ -64,18 +60,9 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Expandir la barra lateral al pasar el mouse
-sidebar-horizontal-tabs =
-    .label = Pestañas horizontales
-sidebar-customize-tabs-header =
-    .label = Ajustes de pestañas
-sidebar-customize-button-header =
-    .label = Botón de la barra lateral
-sidebar-customize-position-header =
-    .label = Posición de la barra lateral
-sidebar-visibility-setting-always-show =
-    .label = Expandir y contraer la barra lateral
-sidebar-visibility-setting-hide-sidebar =
-    .label = Mostrar y ocultar la barra lateral
+expand-on-hover-message =
+    .heading = Próximamente expande el pasar el mouse
+    .message = En una actualización futura, podrás expandir la barra lateral al pasar el mouse.
 
 ## Labels for sidebar context menu items
 
@@ -93,6 +80,12 @@ sidebar-context-menu-bookmark-tab =
     .label = Marcar pestaña…
 sidebar-context-menu-copy-link =
     .label = Copiar enlace
+sidebar-context-menu-hide-sidebar =
+    .label = Ocultar barra lateral
+sidebar-context-menu-enable-vertical-tabs =
+    .label = Activar pestañas verticales
+sidebar-context-menu-customize-sidebar =
+    .label = Personalizar barra lateral
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
@@ -138,8 +131,6 @@ sidebar-menu-open-bookmarks-tooltip = Abrir marcadores ({ $shortcut })
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-close-bookmarks-tooltip = Cerrar marcadores ({ $shortcut })
-sidebar-menu-open-ai-chatbot-tooltip = Abrir chatbot de IA
-sidebar-menu-close-ai-chatbot-tooltip = Cerrar chatbot de IA
 
 ## Tooltips displayed over the AI chatbot icon.
 ## Variables:

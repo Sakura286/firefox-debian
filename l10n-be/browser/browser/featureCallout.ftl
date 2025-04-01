@@ -59,12 +59,45 @@ split-dismiss-button-dont-show-option-label = Больш не паказваць
 split-dismiss-button-show-fewer-option-label = Паказваць менш рэкамендацый
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Кіраваць наладамі
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Больш не паказваць гэту рэкамендацыю
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Паказваць менш рэкамендацый
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Кіраваць наладамі
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Паказваць назвы картак у бакавой панэлі
 sidebar-button-callout-subtitle = Выкарыстоўвайце кнопку бакавой панэлі, каб разгарнуць бакавую панэль, каб вы маглі бачыць загалоўкі картак.
 sidebar-button-callout-vertical-tabs = Каб паказаць карткі, абярыце кнопку бакавой панэлі на паліцы прылад.
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = Завалены вялікай колькасцю картак?
+vertical-tabs-callout-1-subtitle = Паспрабуйце наш новы вертыкальны выклад картак, каб хутка сканаваць свой спіс картак. Першыя выпрабавальнікі паведамляюць, што гэты выклад дапамагае ім адчуваць сябе больш арганізаванымі. Пераключайцеся ў любы час.
+vertical-tabs-callout-1-cta-button = Паспрабуйце вертыкальныя карткі
+vertical-tabs-callout-2-cta-button = Паспрабаваць зараз
+vertical-tabs-callout-2-title = Трымаеце шмат картак адкрытымі? Паспрабуйце вертыкальныя карткі.
+vertical-tabs-callout-2-subtitle = Гэты выклад дазваляе лёгка і хутка сканаваць спіс картак. Акрамя таго, вы можаце наладзіць шырыню, каб бачыць больш ці менш літар у загалоўках картак.
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = Губляеце важныя карткі?
+sidebar-pins-callout-subtitle = Паспрабуйце замацаваць іх, каб яны заставаліся ў верхняй частцы спісу картак. Націсніце правай кнопкай мышы на картцы, якую хочаце замацаваць, а затым выберыце «Прышпіліць картку».
+sidebar-pins-callout-cta-button = Замацаваць картку
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = Бакавая панэль: месца для прылад і картак
+sidebar-customization-callout-1-subtitle = Бакавая панэль { -brand-product-name } дае вам хуткі доступ да вашай гісторыі аглядання, картак з іншых прылад і чат-ботаў са штучным інтэлектам — і ўсё гэта, не пакідаючы галоўнага акна.
+sidebar-customization-callout-callout-button = Уладкаванне бакавой панэлі
+sidebar-customization-callout-dismiss-button = Схаваць бакавую панэль
+sidebar-customization-callout-2-title = Наладзьце бакавую панэль { -brand-product-name } на свой густ
+sidebar-customization-callout-2-subtitle = Дадавайце і выдаляйце прылады. Размясціце карткі на бакавой панэлі. Паспрабуйце чат-бота са штучным інтэлектам. Як наладзіць бакавую панэль, вырашаць вам.
 
 ## Sidebar Callout Survey Strings
 

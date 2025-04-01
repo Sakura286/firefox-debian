@@ -123,6 +123,11 @@ newtab-menu-section-block = חסימה
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow = ביטול המעקב אחרי הנושא
 
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+newtab-menu-manage-sponsored-content = ניהול תוכן ממומן
+newtab-menu-our-sponsors-and-your-privacy = נותני החסות שלנו והפרטיות שלך
+
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
 newtab-privacy-modal-button-done = סיום
@@ -257,7 +262,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = תודה. המשוב שלך יעזור לנו לשפר את הפיד שלך.
-newtab-toast-thumbs-up-or-down = תודה. המשוב שלך יעזור לנו לשפר את הפיד שלך.
 newtab-toast-dismiss-button =
     .title = סגירה
     .aria-label = סגירה
@@ -360,7 +364,7 @@ newtab-wallpaper-abstract-orange = צורות כתומות
 newtab-wallpaper-gradient-orange = מעברי צבע כתום וורוד
 newtab-wallpaper-abstract-blue-purple = צורות כחולות וסגולות
 newtab-wallpaper-abstract-white-curves = לבן עם קימורים מוצללים
-newtab-wallpaper-abstract-purple-green = שיפוע אור סגול וירוק
+newtab-wallpaper-abstract-purple-green = מעברי צבע סגול וירוק
 newtab-wallpaper-abstract-blue-purple-waves = צורות גליות בצבע כחול וסגול
 newtab-wallpaper-abstract-black-waves = צורות גליות בצבע שחור
 
@@ -378,6 +382,7 @@ newtab-wallpaper-starry-canyon = ליל כוכבים כחול
 newtab-wallpaper-suspension-bridge = תצלום של גשר תלוי אפור במהלך שעות היום
 newtab-wallpaper-sand-dunes = דיונות חול לבן
 newtab-wallpaper-palm-trees = צללית של עצי דקל קוקוס במהלך שעת הזהב
+newtab-wallpaper-blue-flowers = צילום תקריב של פרחים כחולי כותרת בפריחה
 newtab-wallpaper-forest-trees = עצים מכוסים בערפל
 # Variables
 #   $author_string (String) - The name of the creator of the photo.

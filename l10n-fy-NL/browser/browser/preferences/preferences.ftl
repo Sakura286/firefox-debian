@@ -148,6 +148,11 @@ preferences-data-migration-description = Blêdwizers, wachtwurden, skiednis en g
 preferences-data-migration-button =
     .label = Gegevens ymportearje
     .accesskey = m
+preferences-profiles-header = Profilen
+preferences-manage-profiles-description = Elk profyl hat aparte navigaasjejegegevens en -ynstellingen, wêrûnder skiednis, wachtwurden en mear.
+preferences-manage-profiles-learn-more = Mear ynfo
+preferences-manage-profiles-button =
+    .label = Profilen beheare
 tabs-group-header = Ljepblêden
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab rint troch ljepblêden yn koartlyn brûkte folchoarder
@@ -266,6 +271,17 @@ preferences-web-appearance-override-warning2 =
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Jo kinne { -brand-short-name }-tema’s beheare yn <a data-l10n-name="themes-link">Utwreidingen en tema’s</a>
+preferences-contrast-control-header = Kontrastregeling
+preferences-contrast-control-description = Websiden hawwe in ferskaat oan foargrûn- en eftergrûnkleuren. Konfigurearje { -brand-short-name } om op ferskate websites deselde kleuren te brûken foar ferbettere lêsberens.
+preferences-contrast-control-use-platform-settings =
+    .label = Automatysk (systeemynstellingen brûke)
+    .accesskey = A
+preferences-contrast-control-off =
+    .label = Ut
+    .accesskey = U
+preferences-contrast-control-custom =
+    .label = Oanpast
+    .accesskey = p
 preferences-colors-header = Kleuren
 preferences-colors-description = De standertkleuren fan { -brand-short-name } oerskriuwe foar tekst, website-eftergrûnen en keppelingen.
 preferences-colors-manage-button =
@@ -1122,6 +1138,13 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = Adresbalke
 addressbar-suggest = By gebrûk fan de adresbalke, suggestjes werjaan út
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = Adresbalke – { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
+addressbar-suggest-firefox-suggest = Kies it type suggestjes dat yn de adresbalke ferskynt.
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = Mear ynfo
 addressbar-locbar-history-option =
     .label = Navigaasjeskiednis
     .accesskey = N
@@ -1154,7 +1177,18 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = Trending syksuggestjes toane
     .accesskey = T
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = Suggestjes fan { -brand-short-name }
+addressbar-locbar-suggest-nonsponsored-desc = Untfang suggestjes fan it web relatearre oan jo sykopdracht.
+addressbar-locbar-suggest-sponsored-option =
+    .label = Suggestjes fan sponsors
+addressbar-locbar-suggest-sponsored-desc = Stypje { -brand-short-name } mei sa no en dan sponsore suggestjes.
 addressbar-quickactions-learn-more = Mear ynfo
+addressbar-dismissed-suggestions-label = Sletten suggestjes
+addressbar-restore-dismissed-suggestions-description = Sletten suggestjes fan sponsors en { -brand-short-name } opnij ynstelle.
+addressbar-restore-dismissed-suggestions-button =
+    .label = Werom bringe
 
 ## Privacy Section - Content Blocking
 
@@ -1421,23 +1455,16 @@ httpsonly-header = Allinnich-HTTPS-modus
 httpsonly-description3 = Stiet allinnich befeilige ferbiningen mei websites ta. { -brand-short-name } sil freegje eardat in ûnfeilige ferbining makke wurdt.
 httpsonly-learn-more2 = Hoe Allinnich-HTTPS wurket
 httpsonly-description = HTTPS biedt in feilige, fersifere ferbining tusken { -brand-short-name } en de troch jo besochte websites. De measte websites stypje HTTPS en as de Allinnich-HTTPS-modus ynskeakele is, sil { -brand-short-name } alle ferbiningen fernije nei HTTPS.
-httpsonly-description2 = { -brand-short-name } makket feilige en fersifere ferbiningen mei websites dy’t jo besykje. { -brand-short-name } warskôget jo as in ferbining net feilich is wannear Allinnich-HTTPS ynskeakele is.
 httpsonly-learn-more = Mear ynfo
 httpsonly-radio-enabled =
     .label = Allinnich-HTTPS-modus yn alle finsters ynskeakelje
-httpsonly-radio-enabled2 =
-    .label = Allinnich HTTPS yn alle finsters brûke
 httpsonly-radio-enabled-pbm =
     .label = Allinnich-HTTPS-modus yn alle priveefinsters ynskeakelje
 httpsonly-radio-disabled3 =
     .label = Allinnich-HTTPS-modus net ynskeakelje
     .description = { -brand-short-name } kin noch hieltyd guon ferbiningen opwurdearje
-httpsonly-radio-enabled-pbm2 =
-    .label = Allinnich HTTPS yn priveefinsters brûke
 httpsonly-radio-disabled =
     .label = Allinnich-HTTPS-modus net ynskeakelje
-httpsonly-radio-disabled2 =
-    .label = Earst HTTPS probearje, mar net-befeilige ferbiningen tastean
 
 ## DoH Section
 

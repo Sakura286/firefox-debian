@@ -271,6 +271,17 @@ preferences-web-appearance-override-warning2 =
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Gere le themas de { -brand-short-name } in <a data-l10n-name="themes-link">Extensiones e themas</a>
+preferences-contrast-control-header = Controlo de contrasto
+preferences-contrast-control-description = Le sitos web ha plure colores de prime plano e de fundo. Configura { -brand-short-name } pro usar le mesme colores a transverso sitos web pro legibilitate meliorate.
+preferences-contrast-control-use-platform-settings =
+    .label = Automatic (usar parametros de systema)
+    .accesskey = A
+preferences-contrast-control-off =
+    .label = Disactivar
+    .accesskey = D
+preferences-contrast-control-custom =
+    .label = Personalisar
+    .accesskey = P
 preferences-colors-header = Colores
 preferences-colors-description = Supplanta le colores predefinite de { -brand-short-name } pro texto, fundos e ligamines de sito web.
 preferences-colors-manage-button =
@@ -1127,6 +1138,13 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = Barra de adresse
 addressbar-suggest = Durante que tu usa le barra de adresse, suggerer
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = Barra del adresses — { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
+addressbar-suggest-firefox-suggest = Elige le typo de suggestiones que appare in le barra de adresse.
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = Pro saper plus
 addressbar-locbar-history-option =
     .label = Chronologia de navigation
     .accesskey = H
@@ -1159,7 +1177,18 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = Monstrar suggestiones de recercas popular
     .accesskey = p
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = Suggestiones ab { -brand-short-name }
+addressbar-locbar-suggest-nonsponsored-desc = Recipe le suggestiones ab le web correlate a tu recerca.
+addressbar-locbar-suggest-sponsored-option =
+    .label = Suggestiones ab sponsores
+addressbar-locbar-suggest-sponsored-desc = Supporta { -brand-short-name } con suggestiones sponsorisate occasional.
 addressbar-quickactions-learn-more = Pro saper plus
+addressbar-dismissed-suggestions-label = Suggestiones rejectate
+addressbar-restore-dismissed-suggestions-description = Restaurar suggestiones rejectate de sponsores e { -brand-short-name }.
+addressbar-restore-dismissed-suggestions-button =
+    .label = Restaurar
 
 ## Privacy Section - Content Blocking
 
@@ -1426,23 +1455,16 @@ httpsonly-header = Modo solo HTTPS
 httpsonly-description3 = Solo permitte connexiones secur a sitos web. { -brand-short-name } demandara ante connecter in maniera non secur.
 httpsonly-learn-more2 = Como functiona Solo-HTTPS
 httpsonly-description = HTTPS offere un connexion secur e cryptate inter { -brand-short-name } e le sitos web que tu visita. Le major parte del sitos web supporta le HTTPS, e si es activate Modo HTTPS-solo, alora { -brand-short-name } promovera tote le connexiones a HTTPS.
-httpsonly-description2 = { -brand-short-name } crea connexiones secur e cryptate al sitos que tu visita. Quando le modalitate sol HTTPS ex active, { -brand-short-name } ti avisara si un connexion non es secur.
 httpsonly-learn-more = Saper plus
 httpsonly-radio-enabled =
     .label = Activar le Modo solo HTTPS in tote le fenestras
-httpsonly-radio-enabled2 =
-    .label = Usar solo HTTPS in tote le fenestras
 httpsonly-radio-enabled-pbm =
     .label = Activar le Modo solo HTTPS in le fenestras private solmente
 httpsonly-radio-disabled3 =
     .label = Non activar le modo Solo-HTTPS
     .description = { -brand-short-name } pote ancora promover alcun connexiones
-httpsonly-radio-enabled-pbm2 =
-    .label = Usar solo HTTPS in fenestras private
 httpsonly-radio-disabled =
     .label = Non activar le Modo solo HTTPS
-httpsonly-radio-disabled2 =
-    .label = Prova primo HTTPS, ma consenti connexiones non secur
 
 ## DoH Section
 

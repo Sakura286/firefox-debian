@@ -59,12 +59,45 @@ split-dismiss-button-dont-show-option-label = Toto odporúčanie už nezobrazova
 split-dismiss-button-show-fewer-option-label = Zobrazovať menej odporúčaní
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Spravovať nastavenia
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Toto odporúčanie už nezobrazovať
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Zobrazovať menej odporúčaní
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Spravovať nastavenia
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Zobrazovať názvy kariet na bočnom paneli
 sidebar-button-callout-subtitle = Pomocou tlačidla bočného panela rozbaľte bočný panel, aby ste videli názvy kariet.
 sidebar-button-callout-vertical-tabs = Ak chcete zobraziť svoje karty, použíte tlačidlo bočného panela na paneli s nástrojmi.
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = Ste zahltení príliš veľkým počtom kariet?
+vertical-tabs-callout-1-subtitle = Vyskúšajte naše nové zvislé rozloženie kariet na rýchle prehľadanie zoznamu kariet. Prví testeri uvádzajú, že toto rozloženie im pomáha cítiť sa organizovanejšie. Prepnúť môžete kedykoľvek.
+vertical-tabs-callout-1-cta-button = Vyskúšajte vertikálne karty
+vertical-tabs-callout-2-cta-button = Vyskúšať teraz
+vertical-tabs-callout-2-title = Zvyknete mať otvorených veľa kariet? Vyskúšajte vertikálne karty.
+vertical-tabs-callout-2-subtitle = Toto rozloženie uľahčuje rýchle skenovanie zoznamu kariet. Navyše môžete upraviť šírku, aby ste videli viac alebo menej názvov kariet.
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = Strácate prehľad o svojich dôležitých kartách?
+sidebar-pins-callout-subtitle = Skúste ich pripnúť, vďaka čomu budú na začiatku zoznamu kariet. Kliknite pravým tlačidlom myši na kartu, ktorú chcete pripnúť, a potom vyberte položku Pripnúť kartu.
+sidebar-pins-callout-cta-button = Pripnúť kartu
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = Bočný panel: miesto pre vaše nástroje a karty
+sidebar-customization-callout-1-subtitle = Bočný panel { -brand-product-name(case: "gen") } vám poskytuje rýchly prístup k vašej histórii prehliadania, kartám z iných zariadení a AI chatbota – to všetko bez opustenia hlavného okna.
+sidebar-customization-callout-callout-button = Prispôsobiť bočný panel
+sidebar-customization-callout-dismiss-button = Skryť bočný panel
+sidebar-customization-callout-2-title = Prispôsobte si bočný panel { -brand-product-name(case: "gen") }
+sidebar-customization-callout-2-subtitle = Pridajte alebo odstráňte nástroje. Umiestnite karty na bočný panel. Vyskúšajte AI chatbota. Je len na vás, ako si prispôsobíte bočný panel.
 
 ## Sidebar Callout Survey Strings
 

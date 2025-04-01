@@ -124,6 +124,9 @@ newtab-menu-section-block = Blokker
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow = Slutt å følge emnet
 
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
 newtab-privacy-modal-button-done = Ferdig
@@ -262,7 +265,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = Takk. Tilbakemeldingen din vil hjelpe oss med å forbedre kilden din.
-newtab-toast-thumbs-up-or-down = Takk. Tilbakemeldingen din vil hjelpe oss med å forbedre kilden din.
 newtab-toast-dismiss-button =
     .title = Lukk
     .aria-label = Lukk
@@ -315,6 +317,12 @@ newtab-custom-settings = Behandle flere innstillinger
 
 newtab-wallpaper-title = Bakgrunnsbilder
 newtab-wallpaper-reset = Tilbakestill til standard
+newtab-wallpaper-upload-image = Last opp et bilde
+newtab-wallpaper-custom-color = Velg en farge
+# Variables
+#   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
+newtab-wallpaper-error-max-file-size = Bildet overskred filstørrelsesgrensen på { $file_size } MB. Prøv å laste opp en mindre fil.
+newtab-wallpaper-error-file-type = Vi kunne ikke laste opp filen din. Prøv igjen med en annen filtype.
 newtab-wallpaper-light-red-panda = Rødpanda
 newtab-wallpaper-light-mountain = Hvitt fjell
 newtab-wallpaper-light-sky = Himmel med lilla og rosa skyer
@@ -358,6 +366,8 @@ newtab-wallpaper-abstract-purple = Lilla former
 newtab-wallpaper-abstract-orange = Oransje former
 newtab-wallpaper-gradient-orange = Fargeovergang oransje og rosa
 newtab-wallpaper-abstract-blue-purple = Blå og lilla former
+newtab-wallpaper-abstract-white-curves = Hvit med skraverte kurver
+newtab-wallpaper-abstract-purple-green = Fargeovergang med lilla og grønt lys
 
 ## Celestial
 
@@ -368,6 +378,10 @@ newtab-wallpaper-storm-sky = Stormhimmel
 newtab-wallpaper-sky-with-pink-clouds = Himmel med rosa skyer
 newtab-wallpaper-red-panda-yawns-in-a-tree = Rød panda som gjesper i et tre
 newtab-wallpaper-white-mountains = Hvite fjell
+newtab-wallpaper-starry-canyon = Blå stjerneklar natt
+newtab-wallpaper-sand-dunes = Hvite sanddyner
+newtab-wallpaper-palm-trees = Silhuett av kokospalmer under den gyldne timen
+newtab-wallpaper-forest-trees = Trær dekket med tåke
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
@@ -385,6 +399,14 @@ feature-highlight-wallpaper =
 
 ## Celestial
 
+# “Celestial” referring to astronomy; positioned in or relating to the sky,
+# or outer space as observed in astronomy.
+# Not to be confused with religious definition of the word.
+newtab-wallpaper-category-title-celestial = Rommet
+newtab-wallpaper-celestial-lunar-eclipse = Måneformørkelse
+newtab-wallpaper-celestial-earth-night = Nattbilde fra lav jordbane
+newtab-wallpaper-celestial-starry-sky = Stjernehimmel
+newtab-wallpaper-celestial-river = Satellittbilde av elv
 
 ## New Tab Weather
 
@@ -470,6 +492,9 @@ newtab-section-unfollow-button = Slutt å følge
 ## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
 ## e.g. Blocked the politics section of stories.
 
+newtab-section-block-button = Blokker
+newtab-section-blocked-button = Blokkert
+newtab-section-unblock-button = Opphev blokkering
 
 ## Confirmation modal for blocking a section
 
@@ -477,6 +502,22 @@ newtab-section-confirm-block-section-p1 = Er du sikker på at du vil blokkere de
 newtab-section-confirm-block-section-p2 = Blokkert del vil ikke lenger vises i kilden din.
 newtab-section-block-section-button = Blokker denne delen
 newtab-section-cancel-button = Ikke nå
+newtab-section-confirm-block-topic-p1 = Er du sikker på at du vil blokkere dette emnet?
+newtab-section-confirm-block-topic-p2 = Blokkerte emner vil ikke lenger vises i kilden din.
+# Variables:
+#   $topic (string) - Name of topic that user is blocking
+newtab-section-block-topic-button = Blokker { $topic }
 
 ## Panel in the Customize menu section to manage followed and blocked topics
 
+newtab-section-mangage-topics-title = Emner
+newtab-section-manage-topics-button-v2 =
+    .label = Behandle emner
+newtab-section-mangage-topics-followed-topics = Fulgt
+newtab-section-mangage-topics-button =
+    .label = Følgte og blokkerte emner
+newtab-section-mangage-topics-followed-topics-subtitle = Følgte emner
+newtab-section-mangage-topics-followed-topics-empty-state = Du har ikke fulgt noen emner ennå.
+newtab-section-mangage-topics-blocked-topics = Blokkert
+newtab-section-mangage-topics-blocked-topics-subtitle = Blokkerte emner
+newtab-section-mangage-topics-blocked-topics-empty-state = Du har ikke blokkert noen emner ennå.

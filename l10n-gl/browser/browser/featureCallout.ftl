@@ -58,10 +58,28 @@ split-dismiss-button-dont-show-option-label = Non volver mostrar esta recomendac
 split-dismiss-button-show-fewer-option-label = Mostra menos recomendacións
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Xestionar a configuración
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Non volver mostrar esta recomendación
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Mostra menos recomendacións
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Xestionar a configuración
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Mostra os títulos das lapelas na barra lateral
+
+## Sidebar Vertical Tabs Strings
+
+
+## Sidebar Vertical Tabs Pinning Strings
+
+
+## Sidebar Onboarding Strings
+
 
 ## Sidebar Callout Survey Strings
 

@@ -271,6 +271,17 @@ preferences-web-appearance-override-warning2 =
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Kezelje a { -brand-short-name } témáit a <a data-l10n-name="themes-link">Kiegészítők és témák</a> lapon
+preferences-contrast-control-header = Kontrasztvezérlés
+preferences-contrast-control-description = A weboldalak előtér- és háttérszínei változatosak. Állítsa be a { -brand-short-name(case: "accusative") } úgy, hogy ugyanazokat a színeket használja a webhelyeken a jobb olvashatóság érdekében.
+preferences-contrast-control-use-platform-settings =
+    .label = Automatikus (rendszerbeállítások használata)
+    .accesskey = A
+preferences-contrast-control-off =
+    .label = Ki
+    .accesskey = K
+preferences-contrast-control-custom =
+    .label = Egyéni
+    .accesskey = E
 preferences-colors-header = Színek
 preferences-colors-description = A { -brand-short-name } alapértelmezett színeinek felülírása a szövegnél, a webhelyek hátterénél és a hivatkozásoknál.
 preferences-colors-manage-button =
@@ -1127,6 +1138,13 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = Címsáv
 addressbar-suggest = A címsáv használatakor jelenjen meg
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = Címsor – { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
+addressbar-suggest-firefox-suggest = Válassza ki a címsávban megjelenő javaslatok típusát.
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = További tudnivalók
 addressbar-locbar-history-option =
     .label = Böngészési előzmények
     .accesskey = e
@@ -1159,7 +1177,18 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = Felkapott keresési javaslatok megjelenítése
     .accesskey = F
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = Javaslatok a { -brand-short-name(case: "ablative") }
+addressbar-locbar-suggest-nonsponsored-desc = Kapjon a kereséséhez kapcsolódó javaslatokat a webről.
+addressbar-locbar-suggest-sponsored-option =
+    .label = Szponzorált javaslatok
+addressbar-locbar-suggest-sponsored-desc = A { -brand-short-name(case: "accusative") } támogatása az alkalmankénti szponzorált javaslatokkal
 addressbar-quickactions-learn-more = További tudnivalók
+addressbar-dismissed-suggestions-label = Elutasított javaslatok
+addressbar-restore-dismissed-suggestions-description = A szponzoroktól és a { -brand-short-name(case: "ablative") } származó elutasított javaslatok helyreállítása.
+addressbar-restore-dismissed-suggestions-button =
+    .label = Helyreállítás
 
 ## Privacy Section - Content Blocking
 
@@ -1426,23 +1455,16 @@ httpsonly-header = Csak HTTPS mód
 httpsonly-description3 = Csak a biztonságos kapcsolatokat engedélyezi. A { -brand-short-name } megkérdezi, mielőtt nem biztonságosan csatlakozna.
 httpsonly-learn-more2 = Hogyan működik a Csak HTTPS mód
 httpsonly-description = A HTTPS biztonságos, titkosított kapcsolatot biztosít a { -brand-short-name } és a meglátogatott webhelyek között. A legtöbb webhely támogatja a HTTPS-t, és ha a Csak HTTPS mód engedélyezve van, akkor a { -brand-short-name } HTTPS-re frissíti az összes kapcsolatot.
-httpsonly-description2 = A { -brand-short-name } biztonságos és titkosított kapcsolatokat hoz létre a felkeresett webhelyekkel. A „csak HTTPS” mód esetén a { -brand-short-name } figyelmeztet, ha a kapcsolat nem biztonságos.
 httpsonly-learn-more = További tudnivalók
 httpsonly-radio-enabled =
     .label = A Csak HTTPS mód engedélyezése az összes ablakban
-httpsonly-radio-enabled2 =
-    .label = Csak HTTPS mód használata az összes ablakban
 httpsonly-radio-enabled-pbm =
     .label = A Csak HTTPS mód engedélyezése csak privát ablakokban
 httpsonly-radio-disabled3 =
     .label = Ne engedélyezze a Csak HTTPS módot
     .description = A { -brand-short-name } továbbra is frissítheti az egyes kapcsolatokat
-httpsonly-radio-enabled-pbm2 =
-    .label = Csak HTTPS mód használata a privát ablakokban
 httpsonly-radio-disabled =
     .label = Ne engedélyezze a Csak HTTPS módot
-httpsonly-radio-disabled2 =
-    .label = Először próbálja ki a HTTPS-t, de engedélyezze a nem biztonságos kapcsolatokat
 
 ## DoH Section
 
@@ -1486,7 +1508,7 @@ preferences-doh-enabled-detailed-desc-2 = Csak akkor használja az alapértelmez
 preferences-doh-setting-strict =
     .label = Maximális védelem
     .accesskey = M
-preferences-doh-strict-desc = A { -brand-short-name } mindig biztonságos DNS-t fog használni. A rendszer DNS-ének használata előtt egy biztonsági kockázatra figyelmeztetést fog látni.
+preferences-doh-strict-desc = A { -brand-short-name } mindig biztonságos DNS-t fog használni. A rendszer DNS-ének használata előtt egy biztonsági kockázati figyelmeztetést fog látni.
 preferences-doh-strict-detailed-desc-1 = Csak a kiválasztott szolgáltató használata
 preferences-doh-strict-detailed-desc-2 = Figyelmeztetés mindig, ha a biztonságos DNS nem érhető el
 preferences-doh-strict-detailed-desc-3 = Ha a biztonságos DNS nem érhető el, akkor a helyek nem fognak betöltődni és működni

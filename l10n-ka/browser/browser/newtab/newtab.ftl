@@ -80,7 +80,7 @@ newtab-confirm-delete-history-p2 = ეს ქმედება შეუქც�
 
 ## Top Sites - Sponsored label
 
-newtab-topsite-sponsored = დამკვეთისგან
+newtab-topsite-sponsored = დამკვეთებისგან
 
 ## Context Menu - Action Tooltips.
 
@@ -123,6 +123,11 @@ newtab-menu-section-block = აკრძალვა
 # "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow = თემის მიდევნების შეწყვეტა
+
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+newtab-menu-manage-sponsored-content = შეკვეთილი მასალების მართვა
+newtab-menu-our-sponsors-and-your-privacy = ჩვენი დამკვეთები და თქვენი პირადულობა
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -212,7 +217,7 @@ newtab-section-header-recent-activity = ბოლო მოქმედებე
 # Variables:
 #   $provider (string) - Name of the corresponding content provider.
 newtab-section-header-pocket = { $provider } გირჩევთ
-newtab-section-header-stories = ღრმად ჩამაფიქრებელი ამბები
+newtab-section-header-stories = ფიქრების აღმძვრელი ამბები
 # "picks" refers to recommended articles
 newtab-section-header-todays-picks = დღეს შერჩეული თქვენთვის
 
@@ -262,7 +267,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = გმადლობთ. თქვენი გამოხმაურება დაგვეხმარება სიახლეების არხის გაუმჯობესებაში.
-newtab-toast-thumbs-up-or-down = გმადლობთ. თქვენი გამოხმაურება დაგვეხმარება სიახლეების არხის გაუმჯობესებაში.
 newtab-toast-dismiss-button =
     .title = აცილება
     .aria-label = აცილება
@@ -292,13 +296,13 @@ newtab-custom-row-selector =
         [one] { $num } რიგი
        *[other] { $num } რიგი
     }
-newtab-custom-sponsored-sites = დამკვეთის მალსახმობები
+newtab-custom-sponsored-sites = მალსახმობები დამკვეთებისგან
 newtab-custom-pocket-title = გთავაზობთ { -pocket-brand-name }
 newtab-custom-pocket-subtitle = გამორჩეული მასალები, რომელთაც { -pocket-brand-name } გთავაზობთ, { -brand-product-name }-ოჯახის ნაწილი.
 newtab-custom-stories-toggle =
     .label = შემოთავაზებული ამბები
     .description = გამორჩეული მასალები, რომელთაც შეგირჩევთ { -brand-product-name }
-newtab-custom-pocket-sponsored = ამბები დამკვეთისგან
+newtab-custom-pocket-sponsored = ამბები დამკვეთებისგან
 newtab-custom-pocket-show-recent-saves = ბოლოს შენახულის ჩვენება
 newtab-custom-recent-title = ბოლო მოქმედებები
 newtab-custom-recent-subtitle = ბოლოს ნანახი საიტებისა და მასალებიდან შერჩეული
@@ -315,6 +319,12 @@ newtab-custom-settings = დამატებითი პარამეტრ
 
 newtab-wallpaper-title = ფონები
 newtab-wallpaper-reset = ნაგულისხმევზე ჩამოყრა
+newtab-wallpaper-upload-image = სურათის ატვირთვა
+newtab-wallpaper-custom-color = ფერის არჩევა
+# Variables
+#   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
+newtab-wallpaper-error-max-file-size = სურათის ფაილის ზომა აღემატება ზღვარს { $file_size }ᲛᲑ. გთხოვთ, სცადოთ უფრო მცირე ფაილის ატვირთვა.
+newtab-wallpaper-error-file-type = ვერ მოხერხდა თქვენი ფაილის ატვირთვა. გთხოვთ, კვლავ სცადოთ სხვა სახის ფაილით.
 newtab-wallpaper-light-red-panda = წითელი პანდა
 newtab-wallpaper-light-mountain = თეთრი მთა
 newtab-wallpaper-light-sky = ცა მოიისფრო და მოვარდისფრო ღრუბლებით
@@ -358,6 +368,10 @@ newtab-wallpaper-abstract-purple = იისფერი ფორმები
 newtab-wallpaper-abstract-orange = ნარინჯისფერი ფორმები
 newtab-wallpaper-gradient-orange = ნარინჯისფერი ვარდისფერში გადასული
 newtab-wallpaper-abstract-blue-purple = ლურჯი და იისფერი ფორმები
+newtab-wallpaper-abstract-white-curves = თეთრი ფერის ჩამუქებული მრუდებით
+newtab-wallpaper-abstract-purple-green = იისფრიდან თანდათანობით მწვანე ნათებაში გადასული
+newtab-wallpaper-abstract-blue-purple-waves = ლურჯი და იისფერი ტალღოვანი ფორმები
+newtab-wallpaper-abstract-black-waves = შავი ტალღოვანი ფორმები
 
 ## Celestial
 
@@ -368,6 +382,13 @@ newtab-wallpaper-storm-sky = ქარიშხლის ცა
 newtab-wallpaper-sky-with-pink-clouds = ცა მოვარდისფრო ღრუბლებით
 newtab-wallpaper-red-panda-yawns-in-a-tree = წითელი პანდა ამთქნარებს ხეზე
 newtab-wallpaper-white-mountains = თოვლიანი მთები
+newtab-wallpaper-hot-air-balloons = ფერადი საჰაერო ბუშტები დღისით
+newtab-wallpaper-starry-canyon = ლურჯვარსკვლავთა ღამე
+newtab-wallpaper-suspension-bridge = ნაცრისფერი კიდული ხიდის დღისით გადაღებული სურათი
+newtab-wallpaper-sand-dunes = თეთრი ქვიშიანი ბორცვები
+newtab-wallpaper-palm-trees = ქოქოსის პალმის ხეების მოხაზულობა შეღამებისას
+newtab-wallpaper-blue-flowers = ახლო ხედით გადაღებული ლურჯგვირვინა ყვავილები გაფურჩქნისას
+newtab-wallpaper-forest-trees = ნისლით დაფარული ხეები
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
@@ -385,6 +406,16 @@ feature-highlight-wallpaper =
 
 ## Celestial
 
+# “Celestial” referring to astronomy; positioned in or relating to the sky,
+# or outer space as observed in astronomy.
+# Not to be confused with religious definition of the word.
+newtab-wallpaper-category-title-celestial = ციური სხეულები
+newtab-wallpaper-celestial-lunar-eclipse = მთვარის დაბნელება
+newtab-wallpaper-celestial-earth-night = ღამის სურათი დედამიწის ახლო ორბიტიდან
+newtab-wallpaper-celestial-starry-sky = ვარსკვლავებიანი ცა
+newtab-wallpaper-celestial-eclipse-time-lapse = მთვარის მიმდევრობითი დაბნელება
+newtab-wallpaper-celestial-black-hole = შავი ხვრელის გალაქტიკური გამოსახულება
+newtab-wallpaper-celestial-river = მდინარის თანამგზავრული გამოსახულება
 
 ## New Tab Weather
 
@@ -480,13 +511,22 @@ newtab-section-confirm-block-section-p1 = გსურთ ამ ნაწილ
 newtab-section-confirm-block-section-p2 = შეზღუდული ნაწილები აღარ გამოჩნდება თქვენს არხში.
 newtab-section-block-section-button = ამ ნაწილის შეზღუდვა
 newtab-section-cancel-button = ახლა არა
+newtab-section-confirm-block-topic-p1 = ნამდვილად გსურთ ამ თემის შეზღუდვა?
+newtab-section-confirm-block-topic-p2 = შეზღუდული თემები აღარ გამოჩნდება თქვენს არხში.
+# Variables:
+#   $topic (string) - Name of topic that user is blocking
+newtab-section-block-topic-button = შეიზღუდოს { $topic }
 
 ## Panel in the Customize menu section to manage followed and blocked topics
 
 newtab-section-mangage-topics-title = თემები
+newtab-section-manage-topics-button-v2 =
+    .label = თემების მართვა
+newtab-section-mangage-topics-followed-topics = მიდევნებული
 newtab-section-mangage-topics-button =
     .label = მიდევნებული და შეზღუდული თემები
 newtab-section-mangage-topics-followed-topics-subtitle = მიდევნებული თემები
 newtab-section-mangage-topics-followed-topics-empty-state = თქვენ ჯერ არცერთ თემას არ ადევნებთ თვალს.
+newtab-section-mangage-topics-blocked-topics = შეზღუდული
 newtab-section-mangage-topics-blocked-topics-subtitle = შეზღუდული თემები
 newtab-section-mangage-topics-blocked-topics-empty-state = თქვენ ჯერ არცერთი თემა არ შეგიზღუდავთ.

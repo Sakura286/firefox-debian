@@ -1,0 +1,35 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+# The title of the experiment should be kept in English as it may be referenced
+# by various online articles and is technical in nature.
+experimental-features-media-jxl =
+    .label = Медиа: JPEG XL
+experimental-features-media-jxl-description = При включении этой функции, { -brand-short-name } начнёт поддерживать формат JPEG XL (JXL). Это улучшенный формат файлов изображений, который поддерживает сжатие без потерь обычных файлов JPEG. Дополнительная информация доступна в <a data-l10n-name="bugzilla">баге 1539075</a>.
+# JS JIT Warp project
+experimental-features-js-warp =
+    .label = JavaScript JIT: Warp
+experimental-features-js-warp-description = Активирует проект Warp, повышающий производительность JavaScript и снижающий потребление памяти.
+# Search during IME
+experimental-features-ime-search =
+    .label = Адресная строка: показывать результаты при составлении IME
+experimental-features-ime-search-description = IME (Input Method Editor - Редактор методов ввода) — это инструмент, позволяющий вводить сложные символы, например, используемые в письменности языков Восточной Азии или Индии, с помощью стандартной клавиатуры. Включение этого эксперимента позволит держать панель адресной строки открытой, показывая результаты поиска и предложения при использовании IME для ввода текста. Обратите внимание, что IME может отображать панель, закрывающую результаты адресной строки, поэтому данная настройка предлагается только для IME не использующего этот тип панели.
+# Auto Picture-in-Picture
+experimental-features-auto-pip =
+    .label = Картинка в картинке: автоматически открывать при переключении вкладок
+experimental-features-auto-pip-description = Включать «Картинку в картинке» для активных видео при переключении вкладок.
+experimental-features-group-developer-tools =
+    .label = Инструменты разработчика
+experimental-features-group-webpage-display =
+    .label = Отображение веб-страницы
+experimental-features-group-customize-browsing =
+    .label = Настройте свой просмотр
+# Contextual Password Manager in sidebar
+experimental-features-contextual-password-manager =
+    .label = Пароли на боковой панели
+experimental-features-contextual-password-manager-description = Получайте доступ к своим паролям прямо на боковой панели. Больше не нужно искать или сбрасывать пароли, когда вы пытаетесь войти. Чтобы использовать эту функцию, выберите пароли на боковой панели. Затем перейдите в общие настройки и в разделе внешнего вида браузера выберите показать боковую панель. Затем настройте боковую панель, выбрав пароли. Если вы попробуете это сделать, <a data-l10n-name="connect">сообщите нам, что вы думаете</a>.
+# New Tab Custom Wallpapers
+experimental-features-custom-wallpaper =
+    .label = Выберите собственные обои или цвет для Новой вкладки
+experimental-features-custom-wallpaper-description = Загрузите свои обои или выберите цвет для фона Новой вкладки.

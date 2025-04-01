@@ -323,6 +323,9 @@ main-context-menu-manage-passwords =
 main-context-menu-keyword =
     .label = Aggiungi una parola chiave per questa ricerca…
     .accesskey = p
+main-context-menu-add-engine =
+    .label = Aggiungi motore di ricerca
+    .accesskey = m
 main-context-menu-link-send-to-device =
     .label = Invia link a dispositivo
     .accesskey = I
@@ -393,3 +396,4 @@ main-context-menu-open-link-in-container-tab =
 main-context-menu-reveal-password =
     .label = Rivela password
     .accesskey = v
+

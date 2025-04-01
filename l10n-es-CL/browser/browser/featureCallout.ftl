@@ -59,12 +59,45 @@ split-dismiss-button-dont-show-option-label = No volver a mostrar esta recomenda
 split-dismiss-button-show-fewer-option-label = Mostrar menos recomendaciones
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Administrar ajustes
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = No volver a mostrar esta recomendación
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Mostrar menos recomendaciones
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Administrar ajustes
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Mostrar títulos de pestañas en la barra lateral
 sidebar-button-callout-subtitle = Utiliza el botón de la barra lateral para expandir la barra lateral, de modo que puedas ver los títulos de las pestañas.
 sidebar-button-callout-vertical-tabs = Para mostrar tus pestañas, selecciona el botón de la barra lateral en la barra de herramientas.
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = ¿Te abrumas con tantas pestañas?
+vertical-tabs-callout-1-subtitle = Prueba nuestro nuevo diseño de pestañas verticales para explorar rápidamente tu lista de pestañas. Los primeros evaluadores informan que este diseño les ayuda a sentirse más organizados. Cambia en cualquier momento.
+vertical-tabs-callout-1-cta-button = Prueba las pestañas verticales
+vertical-tabs-callout-2-cta-button = Probar ahora
+vertical-tabs-callout-2-title = ¿Mantienes muchas pestañas abiertas? Prueba las pestañas verticales
+vertical-tabs-callout-2-subtitle = Este diseño hace que sea fácil escanear tu lista de pestañas. Además, puedes ajustar el ancho para ver más o menos de los títulos de tus pestañas
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = ¿Le estás perdiendo el rastro a tus pestañas importantes?
+sidebar-pins-callout-subtitle = Intenta fijarlas para que se mantengan en la parte superior de la lista de pestañas. Haz clic derecho en la pestaña que desees fijar y luego selecciona Fijar pestaña.
+sidebar-pins-callout-cta-button = Fijar pestaña
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = Barra lateral: tu lugar para herramientas y pestañas
+sidebar-customization-callout-1-subtitle = La barra lateral de { -brand-product-name } te brinda acceso rápido a tu historial de navegación, pestañas de otros dispositivos y un chatbot de IA, todo sin salir de tu vista principal.
+sidebar-customization-callout-callout-button = Personalizar barra lateral
+sidebar-customization-callout-dismiss-button = Ocultar barra lateral
+sidebar-customization-callout-2-title = Haz tuya la barra lateral de { -brand-product-name }
+sidebar-customization-callout-2-subtitle = Añade y quita herramientas. Coloca tus pestañas en la barra lateral. Prueba un chatbot con inteligencia artificial. La forma en que personalizas tu barra lateral depende de ti.
 
 ## Sidebar Callout Survey Strings
 

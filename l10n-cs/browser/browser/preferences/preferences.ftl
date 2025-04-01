@@ -330,6 +330,17 @@ preferences-web-appearance-footer =
         [with-cases] Vzhled { -brand-short-name(case: "gen") } nastavíte ve <a data-l10n-name="themes-link">správci doplňků</a>
        *[no-cases] Vzhled aplikace { -brand-short-name } nastavíte ve <a data-l10n-name="themes-link">správci doplňků</a>
     }
+preferences-contrast-control-header = Nastavení kontrastu
+preferences-contrast-control-description = Webové stránky mají různé barvy popředí a pozadí. Nastavte { -brand-short-name } tak, aby se na všech webových stránkách používaly stejné barvy a zlepšila se tak čitelnost.
+preferences-contrast-control-use-platform-settings =
+    .label = Automaticky (použít systémové nastavení)
+    .accesskey = A
+preferences-contrast-control-off =
+    .label = Vypnuto
+    .accesskey = V
+preferences-contrast-control-custom =
+    .label = Vlastní
+    .accesskey = V
 preferences-colors-header = Barvy
 preferences-colors-description = Nastavení výchozích barev pro text, odkazy a pozadí webových stránek.
 preferences-colors-manage-button =
@@ -560,13 +571,23 @@ update-setting-write-failure-title2 = Chyba při ukládání nastavení aktualiz
 # intentional so the path is easier to identify.
 update-setting-write-failure-message2 =
     { -brand-short-name.gender ->
-        [masculine] { -brand-short-name } zaznamenal
-        [feminine] { -brand-short-name } zaznamenala
-        [neuter] { -brand-short-name } zaznamenalo
-       *[other] Aplikace { -brand-short-name } zaznamenala
-    } problém při ukládání změny nastavení. Změna těchto nastavení vyžaduje oprávnění k zápisu do níže uvedeného souboru. Vy nebo správce vašeho systému můžete tento problém vyřešit přidělením úplných oprávnění k tomuto souboru pro skupinu Users.
-    
-        Není možný zápis do souboru: { $path }
+        [masculine]
+            { -brand-short-name } zaznamenal problém při ukládání změny nastavení. Změna těchto nastavení vyžaduje oprávnění k zápisu do níže uvedeného souboru. Vy nebo správce vašeho systému můžete tento problém vyřešit přidělením úplných oprávnění k tomuto souboru pro skupinu Users.
+            
+                Není možný zápis do souboru: { $path }
+        [feminine]
+            { -brand-short-name } zaznamenala problém při ukládání změny nastavení. Změna těchto nastavení vyžaduje oprávnění k zápisu do níže uvedeného souboru. Vy nebo správce vašeho systému můžete tento problém vyřešit přidělením úplných oprávnění k tomuto souboru pro skupinu Users.
+            
+                Není možný zápis do souboru: { $path }
+        [neuter]
+            { -brand-short-name } zaznamenalo problém při ukládání změny nastavení. Změna těchto nastavení vyžaduje oprávnění k zápisu do níže uvedeného souboru. Vy nebo správce vašeho systému můžete tento problém vyřešit přidělením úplných oprávnění k tomuto souboru pro skupinu Users.
+            
+                Není možný zápis do souboru: { $path }
+       *[other]
+            Aplikace { -brand-short-name } zaznamenala problém při ukládání změny nastavení. Změna těchto nastavení vyžaduje oprávnění k zápisu do níže uvedeného souboru. Vy nebo správce vašeho systému můžete tento problém vyřešit přidělením úplných oprávnění k tomuto souboru pro skupinu Users.
+            
+                Není možný zápis do souboru: { $path }
+    }
 update-in-progress-title = Probíhá aktualizace
 update-in-progress-message =
     { -brand-short-name.gender ->
@@ -1255,6 +1276,13 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = Adresní řádek
 addressbar-suggest = V adresním řádku našeptávat
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = Adresní řádek — { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
+addressbar-suggest-firefox-suggest = Vyberte typ návrhů, které se zobrazí v adresním řádku.
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = Zjistit více
 addressbar-locbar-history-option =
     .label = Historii prohlížení
     .accesskey = H
@@ -1287,7 +1315,26 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = Našeptávat návrhy populárních vyhledávání
     .accesskey = p
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label =
+        { -brand-full-name.case-status ->
+            [with-cases] Návrhy od { -brand-short-name(case: "gen") }
+           *[no-cases] Návrhy od aplikace { -brand-short-name }
+        }
+addressbar-locbar-suggest-nonsponsored-desc = Získat návrhy z webu související s vaším vyhledáváním.
+addressbar-locbar-suggest-sponsored-option =
+    .label = Návrhy od sponzorů
+addressbar-locbar-suggest-sponsored-desc = Podpořte { -brand-short-name } zobrazením občasných sponzorovaných návrhů.
 addressbar-quickactions-learn-more = Zjistit více
+addressbar-dismissed-suggestions-label = Odmítnuté návrhy
+addressbar-restore-dismissed-suggestions-description =
+    { -brand-short-name.case-status ->
+        [with-cases] Obnovit odmítnuté návrhy od sponzorů a { -brand-short-name(case: "gen") }.
+       *[no-cases] Obnovit odmítnuté návrhy od sponzorů a aplikace { -brand-short-name }.
+    }
+addressbar-restore-dismissed-suggestions-button =
+    .label = Obnovit
 
 ## Privacy Section - Content Blocking
 
@@ -1642,23 +1689,16 @@ httpsonly-description =
         [with-cases] Protokol HTTPS poskytuje zabezpečené, šifrované spojení mezi { -brand-short-name(case: "ins") } a navštěvovanými webovými stránkami. Většina webů protokol HTTPS podporuje, a pokud je zapnut režim „pouze HTTPS“, bude { -brand-short-name } navazovat spojení jen skrze protokol HTTPS.
        *[no-cases] Protokol HTTPS poskytuje zabezpečené, šifrované spojení mezi aplikací { -brand-short-name } a navštěvovanými webovými stránkami. Většina webů protokol HTTPS podporuje, a pokud je zapnut režim „pouze HTTPS“, bude { -brand-short-name } navazovat spojení jen skrze protokol HTTPS.
     }
-httpsonly-description2 = { -brand-short-name } vytváří bezpečné a šifrované spojení se stránkami, které navštěvujete. { -brand-short-name } vás upozorní, pokud připojení není zabezpečené, když je zapnuto „pouze HTTPS“.
 httpsonly-learn-more = Zjistit více
 httpsonly-radio-enabled =
     .label = Zapnout režim „pouze HTTPS“ ve všech oknech
-httpsonly-radio-enabled2 =
-    .label = Použít ve všech oknech pouze HTTPS
 httpsonly-radio-enabled-pbm =
     .label = Zapnout režim „pouze HTTPS“ v anonymních oknech
 httpsonly-radio-disabled3 =
     .label = Nezapínat režim „pouze HTTPS“.
     .description = { -brand-short-name } může stále aktualizovat některá připojení
-httpsonly-radio-enabled-pbm2 =
-    .label = Použít HTTPS pouze v anonymních oknech
 httpsonly-radio-disabled =
     .label = Nezapínat režim „pouze HTTPS“
-httpsonly-radio-disabled2 =
-    .label = Nejprve zkusit HTTPS, ale povolit i nezabezpečená připojení
 
 ## DoH Section
 

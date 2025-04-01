@@ -59,12 +59,30 @@ split-dismiss-button-dont-show-option-label = Ne plu montri tiun ĉi rekomendon
 split-dismiss-button-show-fewer-option-label = Montri malpli da rekomendoj
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Administri agordojn
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Ne plu montri tiun ĉi rekomendon
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Montri malpli da rekomendoj
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Administri agordojn
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Montri titolojn de langetoj en la flanka strio
 sidebar-button-callout-subtitle = Uzu la butonon de la flanka strio por malfaldi ĝin, tiel ke vi povos vidi titolojn de langetoj.
 sidebar-button-callout-vertical-tabs = Por montri viajn langetojn, alklaku la butonon de la flanka strio en la ilaro.
+
+## Sidebar Vertical Tabs Strings
+
+
+## Sidebar Vertical Tabs Pinning Strings
+
+
+## Sidebar Onboarding Strings
+
 
 ## Sidebar Callout Survey Strings
 

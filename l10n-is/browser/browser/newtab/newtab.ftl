@@ -124,6 +124,11 @@ newtab-menu-section-block = Loka á
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow = Hætta að fylgjast með viðfangsefni
 
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+newtab-menu-manage-sponsored-content = Sýsla með kostað efni
+newtab-menu-our-sponsors-and-your-privacy = Styrktaraðilar okkar og friðhelgi þín
+
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
 newtab-privacy-modal-button-done = Lokið
@@ -263,7 +268,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = Takk. Álit þitt mun hjálpa okkur að bæta streymið þitt.
-newtab-toast-thumbs-up-or-down = Takk. Álit þitt mun hjálpa okkur að bæta streymið þitt.
 newtab-toast-dismiss-button =
     .title = Afgreiða
     .aria-label = Afgreiða
@@ -384,6 +388,7 @@ newtab-wallpaper-starry-canyon = Blá stjörnubjört nótt
 newtab-wallpaper-suspension-bridge = Ljósmynd af gráum hengibrúm í dagsbirtu
 newtab-wallpaper-sand-dunes = Hvítar sandöldur
 newtab-wallpaper-palm-trees = Skuggamynd af kókospálmatrjám við sólarlag
+newtab-wallpaper-blue-flowers = Nærmynd af bláblöðóttum blómum í blóma
 newtab-wallpaper-forest-trees = Tré þakin þoku
 # Variables
 #   $author_string (String) - The name of the creator of the photo.

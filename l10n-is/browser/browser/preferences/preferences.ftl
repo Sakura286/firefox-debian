@@ -271,6 +271,16 @@ preferences-web-appearance-override-warning2 =
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Sýslaðu með { -brand-short-name } þemu í <a data-l10n-name="themes-link">Forritsaukar og þemu</a>
+preferences-contrast-control-header = Stýring birtuskila
+preferences-contrast-control-use-platform-settings =
+    .label = Sjálfvirkt (nota kerfisstillingar)
+    .accesskey = a
+preferences-contrast-control-off =
+    .label = Óvirkt
+    .accesskey = k
+preferences-contrast-control-custom =
+    .label = Sérsniðið
+    .accesskey = S
 preferences-colors-header = Litir
 preferences-colors-description = Taka yfir sjálfgefna liti { -brand-short-name } fyrir texta, bakgrunn vefsíðna og tengla.
 preferences-colors-manage-button =
@@ -1127,6 +1137,11 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = Veffangastika
 addressbar-suggest = Þegar veffangastikan er notuð skal stinga upp á
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = Vistfangastika — { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = Kanna nánar
 addressbar-locbar-history-option =
     .label = Vafurferill
     .accesskey = f
@@ -1159,7 +1174,18 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = Sýna vinsælar leitartillögur
     .accesskey = t
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = Tillögur frá { -brand-short-name }
+addressbar-locbar-suggest-nonsponsored-desc = Fáðu tillögur af vefnum sem tengjast leitinni þinni.
+addressbar-locbar-suggest-sponsored-option =
+    .label = Tillögur frá styrktaraðilum
+addressbar-locbar-suggest-sponsored-desc = Styddu við { -brand-short-name } með einstaka kostuðum tillögum
 addressbar-quickactions-learn-more = Kanna nánar
+addressbar-dismissed-suggestions-label = Tillögum vísað frá
+addressbar-restore-dismissed-suggestions-description = Endurheimta hafnaðar tillögur frá styrktaraðilum og { -brand-short-name }.
+addressbar-restore-dismissed-suggestions-button =
+    .label = Endurheimta
 
 ## Privacy Section - Content Blocking
 
@@ -1426,23 +1452,16 @@ httpsonly-header = Einungis-HTTPS-hamur
 httpsonly-description3 = Leyfir aðeins öruggar tengingar við vefsvæði. { -brand-short-name } mun spyrja áður en þú tengist á óöruggan hátt.
 httpsonly-learn-more2 = Hvernig virkar Einungis-HTTPS
 httpsonly-description = HTTPS veitir örugga, dulkóðaða tengingu milli { -brand-short-name } og vefsvæðanna sem þú heimsækir. Flest vefsvæði styðja HTTPS og ef Einungis-HTTPS-hamur er virkt mun { -brand-short-name } verða allar tengingar uppfærðar í HTTPS.
-httpsonly-description2 = { -brand-short-name } útbýr öruggar og dulritaðar tengingar við vefsvæði sem þú skoðar. { -brand-short-name } mun vara þig við ef tenging er ekki örugg þegar kveikt er á Einungis-HTTPS.
 httpsonly-learn-more = Kanna nánar
 httpsonly-radio-enabled =
     .label = Virkja Einungis-HTTPS-ham í öllum gluggum
-httpsonly-radio-enabled2 =
-    .label = Nota einungis HTTPS í öllum gluggum
 httpsonly-radio-enabled-pbm =
     .label = Virkja Einungis-HTTPS-ham aðeins í huliðsgluggum
 httpsonly-radio-disabled3 =
     .label = Ekki virkja Einungis-HTTPS-ham
     .description = { -brand-short-name } gæti samt uppfært sumar tengingar
-httpsonly-radio-enabled-pbm2 =
-    .label = Nota einungis HTTPS í huliðsgluggum
 httpsonly-radio-disabled =
     .label = Ekki virkja Einungis-HTTPS-ham
-httpsonly-radio-disabled2 =
-    .label = Prófa fyrst HTTPS, en leyfa tengingar sem eru ekki öruggar
 
 ## DoH Section
 

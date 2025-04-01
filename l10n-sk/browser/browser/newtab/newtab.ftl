@@ -124,6 +124,11 @@ newtab-menu-section-block = Blokovať
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow = Prestať sledovať tému
 
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+newtab-menu-manage-sponsored-content = Spravovať sponzorovaný obsah
+newtab-menu-our-sponsors-and-your-privacy = Naši sponzori a vaše súkromie
+
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
 newtab-privacy-modal-button-done = Hotovo
@@ -259,7 +264,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = Vďaka. Vaša spätná väzba nám pomôže zlepšiť váš informačný kanál.
-newtab-toast-thumbs-up-or-down = Vďaka. Vaša spätná väzba nám pomôže zlepšiť váš informačný kanál.
 newtab-toast-dismiss-button =
     .title = Zavrieť
     .aria-label = Zavrieť
@@ -381,6 +385,7 @@ newtab-wallpaper-starry-canyon = Modrá hviezdna noc
 newtab-wallpaper-suspension-bridge = Sivá fotografia celoodpruženého mosta počas dňa
 newtab-wallpaper-sand-dunes = Biele pieskové duny
 newtab-wallpaper-palm-trees = Silueta kokosových paliem počas zlatej hodiny
+newtab-wallpaper-blue-flowers = Detailná fotografia kvetov s modrými okvetnými lístkami
 newtab-wallpaper-forest-trees = Stromy pokryté hmlou
 # Variables
 #   $author_string (String) - The name of the creator of the photo.

@@ -1268,6 +1268,7 @@ permissions-addon-exceptions =
 collection-header = { -brand-short-name } දත්ත රැස් කිරීම හා භාවිතය
 collection-header2 = { -brand-short-name } දත්ත රැස් කිරීම හා භාවිතය
     .searchkeywords = telemetry
+preferences-collection-privacy-notice = රහස්‍යතා දැන්වීම බලන්න
 collection-description = අපි බොහෝ විට ඔබට තෝරාගැනීම් ලබා දීමට වෙහෙසෙන අතර සැමට { -brand-short-name } වැඩිදියුණු කිරීමට හා සැපයීමට අවශ්‍ය දෑ පමණක් රැස් කරන්නෙමු. පෞද්ගලික තොරතුරු ලැබීමට පෙර ද සැමවිට අවසර ඉල්ලා සිටින්නෙමු.
 collection-privacy-notice = රහස්‍යතා දැන්වීම
 collection-health-report-telemetry-disabled = ඔබ තවදුරටත් { -vendor-short-name } සඳහා තාක්‍ෂණික සහ අන්තර්ක්‍රියා දත්ත ග්‍රහණය කර ගැනීමට ඉඩ නොදේ. සියළුම අතීත දත්ත දවස් 30 ක් ඇතුළත මකා දැමෙනු ඇත.
@@ -1347,20 +1348,13 @@ space-alert-under-5gb-message2 = <strong>{ -brand-short-name } සඳහා ත�
 
 httpsonly-header = HTTPS-පමණි ප්‍රකාරය
 httpsonly-description = HTTPS මගින් { -brand-short-name } හා ඔබ ගොඩවදින අඩවි අතර ආරක්‍ෂිත, සංකේතිත සම්බන්‍ධතාවක් ගොඩනගයි. බොහෝ අඩවි HTTPS සඳහා සහාය දක්වයි. HTTPS-පමණි ප්‍රකාරය සබල කර ඇත්නම්, { -brand-short-name } සියළුම සම්බන්‍ධතා HTTPS වෙත උත්ශ්‍රේණි කරයි.
-httpsonly-description2 = { -brand-short-name } ඔබ ගොඩවදින අඩවි වලට ආරක්‍ෂිත සහ සංකේතිත සම්බන්‍ධතා සාදයි. HTTPS-පමණි සක්‍රිය විට සම්බන්‍ධතාවක් ආරක්‍ෂිත නැතිනම් { -brand-short-name } ඔබට අනතුරු අඟවයි.
 httpsonly-learn-more = තව දැනගන්න
 httpsonly-radio-enabled =
     .label = සියළුම කවුළු වලට HTTPS-පමණි ප්‍රකාරය සබල කරන්න
-httpsonly-radio-enabled2 =
-    .label = සියළුම කවුළු වල HTTPS පමණක් භාවිතා කරන්න
 httpsonly-radio-enabled-pbm =
     .label = පෞද්. කවුළු වලට පමණක් HTTPS-පමණි ප්‍රකාරය
-httpsonly-radio-enabled-pbm2 =
-    .label = පෞද්. කවුළු වල පමණක් HTTPS භාවිතා කරන්න
 httpsonly-radio-disabled =
     .label = HTTPS-පමණි ප්‍රකාරය සබල නොකරන්න
-httpsonly-radio-disabled2 =
-    .label = පළමුව HTTPS සඳහා උත්සාහ කරන්න, නමුත් අනාරක්‍ෂිත සම්බන්‍ධතා වලට ඉඩ දෙන්න
 
 ## DoH Section
 

@@ -124,6 +124,11 @@ newtab-menu-section-block = Blokker
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow = Slutt å følgje emnet
 
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+newtab-menu-manage-sponsored-content = Handsam sponsa innhald
+newtab-menu-our-sponsors-and-your-privacy = Sponsorane våre og ditt personvern
+
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
 newtab-privacy-modal-button-done = Ferdig
@@ -262,7 +267,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = Takk. Tilbakemeldinga di  vil hjelpe oss med å gjere kjelda di betre.
-newtab-toast-thumbs-up-or-down = Takk. Tilbakemeldinga di  vil hjelpe oss med å gjere kjelda di betre.
 newtab-toast-dismiss-button =
     .title = Avvis
     .aria-label = Avvis
@@ -315,7 +319,11 @@ newtab-custom-settings = Handsam fleire innstillingar
 
 newtab-wallpaper-title = Bakgrunnsbilde
 newtab-wallpaper-reset = Still tilbake til standard
+newtab-wallpaper-upload-image = Last opp eit bilde
 newtab-wallpaper-custom-color = Vel ein farge
+# Variables
+#   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
+newtab-wallpaper-error-max-file-size = Bildet overskreid filstorleiksgrensa på { $file_size }MB. Prøv å laste opp ei mindre fil.
 newtab-wallpaper-light-red-panda = Raudpanda
 newtab-wallpaper-light-mountain = Kvitt fjell
 newtab-wallpaper-light-sky = Himmel med lilla og rosa skyer
@@ -359,6 +367,10 @@ newtab-wallpaper-abstract-purple = Lilla former
 newtab-wallpaper-abstract-orange = Oransje former
 newtab-wallpaper-gradient-orange = Fargeovergang oransje og rosa
 newtab-wallpaper-abstract-blue-purple = Blå og lilla former
+newtab-wallpaper-abstract-white-curves = Kvit med skraverte kurver
+newtab-wallpaper-abstract-purple-green = Fargeovergang med lilla og grønt lys
+newtab-wallpaper-abstract-blue-purple-waves = Blå og lilla bølgjeformer
+newtab-wallpaper-abstract-black-waves = Svarte bølgjeformer
 
 ## Celestial
 
@@ -369,6 +381,13 @@ newtab-wallpaper-storm-sky = Stormhimmel
 newtab-wallpaper-sky-with-pink-clouds = Himmel med rosa skyer
 newtab-wallpaper-red-panda-yawns-in-a-tree = Raud panda som geispar i eit tre
 newtab-wallpaper-white-mountains = Kvite fjell
+newtab-wallpaper-hot-air-balloons = Fargespel av luftballongar på dagtid
+newtab-wallpaper-starry-canyon = Blå stjerneklar kveld
+newtab-wallpaper-suspension-bridge = Foto av grå hengebru på dagtid
+newtab-wallpaper-sand-dunes = Kvite sanddyner
+newtab-wallpaper-palm-trees = Silhuett av kokospalmar i den gylne timen
+newtab-wallpaper-blue-flowers = Nærbiletfotografering av blåblada blomstrar i bløming
+newtab-wallpaper-forest-trees = Tre dekte av tåke
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
@@ -386,6 +405,16 @@ feature-highlight-wallpaper =
 
 ## Celestial
 
+# “Celestial” referring to astronomy; positioned in or relating to the sky,
+# or outer space as observed in astronomy.
+# Not to be confused with religious definition of the word.
+newtab-wallpaper-category-title-celestial = Verdsrommet
+newtab-wallpaper-celestial-lunar-eclipse = Måneformørking
+newtab-wallpaper-celestial-earth-night = Nattfoto frå låg bane rundt jorda
+newtab-wallpaper-celestial-starry-sky = Stjerneklar himmel
+newtab-wallpaper-celestial-eclipse-time-lapse = Intervallfoto av måneformørking
+newtab-wallpaper-celestial-black-hole = Illustrasjon av galakse med svart hol
+newtab-wallpaper-celestial-river = Satellittbilde av elv
 
 ## New Tab Weather
 
@@ -481,6 +510,7 @@ newtab-section-confirm-block-section-p1 = Er du sikker på at du vil blokkere de
 newtab-section-confirm-block-section-p2 = Blokkert del vil ikkje lenger visast i kjelda di.
 newtab-section-block-section-button = Blokker denne delen
 newtab-section-cancel-button = Ikkje no
+newtab-section-confirm-block-topic-p1 = Er du sikker på at du vil blokkere dette emnet?
 # Variables:
 #   $topic (string) - Name of topic that user is blocking
 newtab-section-block-topic-button = Blokker { $topic }

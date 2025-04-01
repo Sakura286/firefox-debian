@@ -274,6 +274,17 @@ preferences-web-appearance-override-warning2 =
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Témy vzhľadu { -brand-short-name(case: "gen") } môžete spravovať v okne <a data-l10n-name="themes-link">Správcu doplnkov</a>.
+preferences-contrast-control-header = Nastavenie kontrastu
+preferences-contrast-control-description = Webové stránky majú rôzne farby popredia a pozadia. Nakonfigurujte si { -brand-short-name } tak, aby používal rovnaké farby na webových stránkach pre ich lepšiu čitateľnosť.
+preferences-contrast-control-use-platform-settings =
+    .label = Automaticky (použiť systémové nastavenia)
+    .accesskey = A
+preferences-contrast-control-off =
+    .label = Vypnuté
+    .accesskey = V
+preferences-contrast-control-custom =
+    .label = Vlastné
+    .accesskey = l
 preferences-colors-header = Farby
 preferences-colors-description = Umožňuje zmeniť predvolené farby textu, pozadia webových stránok a odkazov vo { -brand-short-name(case: "loc") }.
 preferences-colors-manage-button =
@@ -1131,31 +1142,38 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = Panel s adresou
 addressbar-suggest = Pri používaní panela s adresou ponúkať
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = Panel s adresou — { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
+addressbar-suggest-firefox-suggest = Vyberte typ návrhov, ktoré sa zobrazia v paneli s adresou.
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = Ďalšie informácie
 addressbar-locbar-history-option =
-    .label = históriu prehliadania
-    .accesskey = h
+    .label = História prehliadania
+    .accesskey = H
 addressbar-locbar-bookmarks-option =
-    .label = záložky
-    .accesskey = z
+    .label = Záložky
+    .accesskey = Z
 addressbar-locbar-clipboard-option =
     .label = Schránka
     .accesskey = c
 addressbar-locbar-openpage-option =
-    .label = otvorené karty
-    .accesskey = e
+    .label = Otvorené karty
+    .accesskey = O
 # Shortcuts refers to the shortcut tiles on the new tab page, previously known as top sites. Translation should be consistent.
 addressbar-locbar-shortcuts-option =
-    .label = skratky
+    .label = Skratky
     .accesskey = S
 addressbar-locbar-topsites-option =
-    .label = top stránky
-    .accesskey = t
+    .label = Top stránky
+    .accesskey = T
 addressbar-locbar-engines-option =
-    .label = vyhľadávacie moduly
-    .accesskey = v
+    .label = Vyhľadávacie moduly
+    .accesskey = V
 addressbar-locbar-quickactions-option =
-    .label = rýchle akcie
-    .accesskey = r
+    .label = Rýchle akcie
+    .accesskey = R
 addressbar-suggestions-settings = Zmeniť nastavenia pre návrhy vyhľadávania
 addressbar-locbar-showrecentsearches-option =
     .label = Zobrazovať nedávne vyhľadávania
@@ -1163,7 +1181,18 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = Zobrazovať návrhy populárnych vyhľadávaní
     .accesskey = n
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = Návrhy od { -brand-short-name(case: "gen") }
+addressbar-locbar-suggest-nonsponsored-desc = Získajte návrhy z webu súvisiace s vaším vyhľadávaním.
+addressbar-locbar-suggest-sponsored-option =
+    .label = Návrhy od sponzorov
+addressbar-locbar-suggest-sponsored-desc = Podporte { -brand-short-name } príležitostnými sponzorovanými návrhmi.
 addressbar-quickactions-learn-more = Ďalšie informácie
+addressbar-dismissed-suggestions-label = Odmietnuté návrhy
+addressbar-restore-dismissed-suggestions-description = Obnovte odmietnuté návrhy od sponzorov a { -brand-short-name(case: "gen") }.
+addressbar-restore-dismissed-suggestions-button =
+    .label = Obnoviť
 
 ## Privacy Section - Content Blocking
 
@@ -1430,23 +1459,16 @@ httpsonly-header = Režim "Len HTTPS"
 httpsonly-description3 = Umožňuje iba zabezpečené pripojenie k webovým stránkam. { -brand-short-name } sa opýta pred použitím nezabezpečeného pripojenia.
 httpsonly-learn-more2 = Ako funguje režim Len HTTPS
 httpsonly-description = Protokol HTTPS poskytuje bezpečné a šifrované spojenie medzi aplikáciou { -brand-short-name } a webmi, ktoré navštevujete. Väčšina webových stránok podporuje protokol HTTPS a ak je povolený režim "Len HTTPS", { -brand-short-name } zmení všetky pripojenia na zabezpečené.
-httpsonly-description2 = { -brand-short-name } vytvára bezpečné a šifrované pripojenia k stránkam, ktoré navštevujete. { -brand-short-name } vás upozorní v prípade, že pripojenie nie je zabezpečené a vy chcete používať len HTTPS.
 httpsonly-learn-more = Ďalšie informácie
 httpsonly-radio-enabled =
     .label = Povoliť režim "Len HTTPS" vo všetkých oknách
-httpsonly-radio-enabled2 =
-    .label = Používať výhradne HTTPS vo všetkých oknách
 httpsonly-radio-enabled-pbm =
     .label = Povoliť režim "Len HTTPS" iba v súkromných oknách
 httpsonly-radio-disabled3 =
     .label = Nezapínať režim "Len HTTPS"
     .description = { -brand-short-name } môže stále zmeniť niektoré pripojenia
-httpsonly-radio-enabled-pbm2 =
-    .label = Používať HTTPS iba v súkromných oknách
 httpsonly-radio-disabled =
     .label = Nezapínať režim "Len HTTPS"
-httpsonly-radio-disabled2 =
-    .label = Najprv vyskúšať HTTPS, ale povoliť pripojenia, ktoré nie sú zabezpečené
 
 ## DoH Section
 

@@ -259,6 +259,17 @@ preferences-web-appearance-override-warning2 =
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = <a data-l10n-name="themes-link">확장 기능 및 테마</a>에서 { -brand-short-name } 테마 관리
+preferences-contrast-control-header = 대비 제어
+preferences-contrast-control-description = 웹 사이트는 다양한 전경색과 배경색을 가지고 있습니다. 가독성을 높이기 위해 웹 사이트에서 동일한 색상을 사용하도록 { -brand-short-name }를 구성합니다.
+preferences-contrast-control-use-platform-settings =
+    .label = 자동 (시스템 설정 사용)
+    .accesskey = A
+preferences-contrast-control-off =
+    .label = 끄기
+    .accesskey = O
+preferences-contrast-control-custom =
+    .label = 사용자 지정
+    .accesskey = C
 preferences-colors-header = 색상
 preferences-colors-description = 텍스트, 웹 사이트 배경 및 링크에 대한 { -brand-short-name }의 기본 색상을 재정의합니다.
 preferences-colors-manage-button =
@@ -1111,6 +1122,13 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = 주소 표시줄
 addressbar-suggest = 주소 표시줄에서 제안할 항목
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = 주소 표시줄 — { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
+addressbar-suggest-firefox-suggest = 주소 표시줄에 나타나는 제안 유형을 선택하세요.
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = 더 알아보기
 addressbar-locbar-history-option =
     .label = 방문 기록
     .accesskey = H
@@ -1143,7 +1161,18 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = 인기 검색어 제안 표시
     .accesskey = t
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = { -brand-short-name }의 제안
+addressbar-locbar-suggest-nonsponsored-desc = 사용자 검색과 관련된 웹 제안을 받으세요.
+addressbar-locbar-suggest-sponsored-option =
+    .label = 스폰서 제안
+addressbar-locbar-suggest-sponsored-desc = 가끔씩 스폰서 제안으로 { -brand-short-name }를 지원합니다.
 addressbar-quickactions-learn-more = 더 알아보기
+addressbar-dismissed-suggestions-label = 닫은 제안
+addressbar-restore-dismissed-suggestions-description = 스폰서와 { -brand-short-name }로부터 닫은 제안을 복원합니다.
+addressbar-restore-dismissed-suggestions-button =
+    .label = 복원
 
 ## Privacy Section - Content Blocking
 
@@ -1410,23 +1439,16 @@ httpsonly-header = HTTPS 전용 모드
 httpsonly-description3 = 웹 사이트에 보안 연결만 허용합니다. { -brand-short-name }는 안전하지 않은 연결을 하기 전에 묻습니다.
 httpsonly-learn-more2 = HTTPS 전용 모드 작동 방식
 httpsonly-description = HTTPS는 { -brand-short-name }와 사용자가 방문한 웹 사이트 간에 안전한 암호화된 연결을 제공합니다. 대부분의 웹 사이트는 HTTPS를 지원하며, HTTPS 전용 모드를 사용하도록 설정한 경우 { -brand-short-name }는 모든 연결을 HTTPS로 업그레이드합니다.
-httpsonly-description2 = { -brand-short-name }는 사용자가 방문하는 사이트에 대해 안전하고 암호화된 연결을 생성합니다. { -brand-short-name }는 HTTPS 전용이 켜져 있을 때 연결이 안전하지 않으면 경고합니다.
 httpsonly-learn-more = 더 알아보기
 httpsonly-radio-enabled =
     .label = 모든 창에서 HTTPS 전용 모드 사용
-httpsonly-radio-enabled2 =
-    .label = 모든 창에서 HTTPS만 사용
 httpsonly-radio-enabled-pbm =
     .label = 사생활 보호 창에서만 HTTPS 전용 모드 사용
 httpsonly-radio-disabled3 =
     .label = HTTPS 전용 모드 사용 안 함
     .description = { -brand-short-name }는 여전히 ​​일부 연결을 업그레이드 할 수 있음
-httpsonly-radio-enabled-pbm2 =
-    .label = 사생활 보호 창에서 HTTPS만 사용
 httpsonly-radio-disabled =
     .label = HTTPS 전용 모드 사용 안 함
-httpsonly-radio-disabled2 =
-    .label = 먼저 HTTPS를 시도하되, 안전하지 않은 연결을 허용
 
 ## DoH Section
 
@@ -1449,7 +1471,7 @@ preferences-doh-status-disabled = 꺼짐
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 preferences-doh-status-not-active = 활성 안 됨 ({ $reason })
 preferences-doh-group-message = 보안 DNS 활성화 수준:
-preferences-doh-group-message2 = 다음을 사용하여 DNS over HTTPS 활성화:
+preferences-doh-group-message2 = DNS over HTTPS 방식:
 preferences-doh-expand-section =
     .tooltiptext = 추가 정보
 preferences-doh-setting-default =

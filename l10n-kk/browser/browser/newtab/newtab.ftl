@@ -124,6 +124,9 @@ newtab-menu-section-block = Блоктау
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow = Тақырыпқа жазылудан бас тарту
 
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
 newtab-privacy-modal-button-done = Дайын
@@ -263,7 +266,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = Рахмет. Сіздің пікіріңіз бізге арнаңызды жақсартуға көмектеседі.
-newtab-toast-thumbs-up-or-down = Рахмет. Сіздің пікіріңіз бізге арнаңызды жақсартуға көмектеседі.
 newtab-toast-dismiss-button =
     .title = Елемеу
     .aria-label = Елемеу

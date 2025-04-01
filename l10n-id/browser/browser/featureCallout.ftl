@@ -59,12 +59,45 @@ split-dismiss-button-dont-show-option-label = Jangan tampilkan rekomendasi ini l
 split-dismiss-button-show-fewer-option-label = Tampilkan lebih sedikit rekomendasi
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Kelola pengaturan
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Jangan tampilkan rekomendasi ini lagi
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Tampilkan lebih sedikit rekomendasi
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Kelola pengaturan
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Tampilkan judul tab di bilah samping
 sidebar-button-callout-subtitle = Gunakan tombol bilah samping untuk memperluas bilah samping, sehingga Anda dapat melihat judul tab.
 sidebar-button-callout-vertical-tabs = Untuk menampilkan tab Anda, pilih tombol bilah samping di bilah alat.
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = Kewalahan dengan terlalu banyak tab?
+vertical-tabs-callout-1-subtitle = Coba tata letak tab vertikal baru kami untuk memindai daftar tab Anda dengan cepat. Penguji awal melaporkan tata letak ini membantu mereka merasa lebih teratur. Beralih kapan saja.
+vertical-tabs-callout-1-cta-button = Coba tab vertikal
+vertical-tabs-callout-2-cta-button = Coba sekarang
+vertical-tabs-callout-2-title = Tetap membuka banyak tab? Coba tab vertikal.
+vertical-tabs-callout-2-subtitle = Tata letak ini memudahkan untuk memindai daftar tab Anda dengan cepat. Selain itu, Anda dapat menyesuaikan lebar untuk melihat lebih banyak atau lebih sedikit judul tab Anda.
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = Kehilangan jejak tab penting Anda?
+sidebar-pins-callout-subtitle = Coba sematkan, yang membuatnya tetap di bagian atas daftar tab Anda. Klik kanan pada tab yang ingin Anda sematkan, lalu pilih Sematkan Tab.
+sidebar-pins-callout-cta-button = Sematkan tab
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = Bilah Samping: tempat Anda untuk alat dan tab
+sidebar-customization-callout-1-subtitle = Bilah samping { -brand-product-name } memberi Anda akses cepat ke riwayat penjelajahan Anda, tab dari perangkat lain, dan chatbot AI — semuanya tanpa meninggalkan tampilan utama Anda.
+sidebar-customization-callout-callout-button = Sesuaikan bilah sisi
+sidebar-customization-callout-dismiss-button = Sembunyikan bilah sisi
+sidebar-customization-callout-2-title = Buat bilah sisi { -brand-product-name } Anda sendiri
+sidebar-customization-callout-2-subtitle = Tambah dan hapus alat. Tempatkan tab Anda di bilah sisi. Coba chatbot AI. Bagaimana Anda menyesuaikan bilah sisi terserah Anda.
 
 ## Sidebar Callout Survey Strings
 
@@ -95,7 +128,10 @@ sidebar-genai-survey-satisfaction-question = Seberapa puaskah Anda dengan akses 
 sidebar-genai-survey-productive-question =
     Sejauh mana Anda setuju atau tidak setuju dengan pernyataan ini:<br/>
     “Bot obrolan AI di bilah samping membantu saya menjadi lebih produktif”?
+unified-search-callout-title = Beralih di antara mesin pencari
+unified-search-callout-subtitle = Pilih yang terbaik untuk pencarian spesifik Anda.
 unified-search-callout-primary-label = Selanjutnya
+unified-search-callout-secondary-label = Tutup
 unified-search-engines-callout-title = Cari dengan pintasan
 unified-search-engines-callout-subtitle = Ketik “@” diikuti dengan kata kunci untuk mencari riwayat, markah, tab, atau dengan mesin pencari lainnya.
 unified-search-engines-callout-primary-label = Paham

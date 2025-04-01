@@ -271,6 +271,17 @@ preferences-web-appearance-override-warning2 =
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Мавзуъҳои «{ -brand-short-name }»-ро дар бахши <a data-l10n-name="themes-link">Васеъшавиҳо ва мавзуъҳо</a> идора кунед
+preferences-contrast-control-header = Идоракунии тазоди рангҳо
+preferences-contrast-control-description = Сомонаҳо дорои рангҳои гуногун барои пешзамина ва пасзамина мебошанд. Браузери «{ -brand-short-name }»-ро барои истифодаи рангҳои яксон байни сомонаҳо ба самти хонданбоби такмилёфта танзим намоед.
+preferences-contrast-control-use-platform-settings =
+    .label = Худкор (истифода аз танзимоти низом)
+    .accesskey = Х
+preferences-contrast-control-off =
+    .label = Ғайрифаъол
+    .accesskey = Ғ
+preferences-contrast-control-custom =
+    .label = Фармоишӣ
+    .accesskey = Ф
 preferences-colors-header = Рангҳо
 preferences-colors-description = Рангҳои пешфарзи «{ -brand-short-name }»-ро барои матн, заминаҳои сомонаҳо ва пайвандҳо иваз намоед.
 preferences-colors-manage-button =
@@ -1126,6 +1137,13 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = Навори нишонӣ
 addressbar-suggest = Ҳангоми истифодаи навори нишонӣ, имконоти зерин пешниҳод карда мешавад
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = Навори нишонӣ — { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
+addressbar-suggest-firefox-suggest = Навъи пешниҳодҳоеро, ки дар навори нишонӣ пайдо мешаванд, интихоб намоед.
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = Маълумоти бештар
 addressbar-locbar-history-option =
     .label = Таърихи тамошо
     .accesskey = Т
@@ -1158,7 +1176,18 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = Намоиши пешниҳодҳои ҷустуҷӯи ҳавасангез
     .accesskey = Н
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = Пешниҳодҳо аз «{ -brand-short-name }»
+addressbar-locbar-suggest-nonsponsored-desc = Гирифтани пешниҳодҳо аз Интернет дар асоси ҷустуҷӯи шумо.
+addressbar-locbar-suggest-sponsored-option =
+    .label = Пешниҳодҳо аз сарпарастон
+addressbar-locbar-suggest-sponsored-desc = Дастгирӣ кардани «{ -brand-short-name }» бо пешниҳодҳои тасодуфӣ аз сарпарастон
 addressbar-quickactions-learn-more = Маълумоти бештар
+addressbar-dismissed-suggestions-label = Пешниҳодҳои пинҳоншуда
+addressbar-restore-dismissed-suggestions-description = Барқарор кардани пешниҳодҳои пинҳоншуда аз сарпарастон ва «{ -brand-short-name }».
+addressbar-restore-dismissed-suggestions-button =
+    .label = Барқарор кардан
 
 ## Privacy Section - Content Blocking
 
@@ -1425,23 +1454,16 @@ httpsonly-header = Реҷаи «Танҳо HTTPS»
 httpsonly-description3 = Ин имкон танҳо ба пайвастҳои бехатар ба сомонаҳо иҷозат медиҳад. «{ -brand-short-name }» пеш аз сохтани пайвастшавии ҳифзнашуда иҷозат мепурсад.
 httpsonly-learn-more2 = Чӣ тавр реҷаи «Танҳо HTTPS» кор мекунад
 httpsonly-description = HTTPS байни «{ -brand-short-name }» ва сомонаҳое, ки шумо истифода мебаред, пайвастшавии бехатар ва рамзгузоришударо таъмин менамояд. Бисёр сомонаҳо «HTTPS»-ро дастгирӣ менамоянд, ва агар Реҷаи «Танҳо HTTPS» фаъол шуда бошад, он гоҳ браузери «{ -brand-short-name }» ҳамаи пайвастҳоро ба «HTTPS» такмил медиҳад.
-httpsonly-description2 = «{ -brand-short-name }» ба сомонаҳое, ки шумо ташриф меоред, пайвастҳои бехатар ва рамзгузоришударо эҷод мекунад. «{ -brand-short-name }» шуморо огоҳ мекунад, агар пайвастшавӣ ҳатто ҳангоми фаъол будани реҷаи «Танҳо HTTPS» бехатар набошад.
 httpsonly-learn-more = Маълумоти бештар
 httpsonly-radio-enabled =
     .label = Фаъол кардани реҷаи «Танҳо HTTPS» дар ҳамаи равзанаҳо
-httpsonly-radio-enabled2 =
-    .label = Танҳо HTTPS бояд дар ҳамаи равзанаҳо истифода карда шавад
 httpsonly-radio-enabled-pbm =
     .label = Фаъол кардани реҷаи «Танҳо HTTPS» танҳо дар равзанаҳои хусусӣ
 httpsonly-radio-disabled3 =
     .label = Реҷаи «Танҳо HTTPS» фаъол карда нашавад
     .description = «{ -brand-short-name }» то ҳол метавонад баъзе пайвастҳоро такмид диҳад
-httpsonly-radio-enabled-pbm2 =
-    .label = Танҳо HTTPS бояд дар равзанаҳои хусусӣ истифода карда шавад
 httpsonly-radio-disabled =
     .label = Реҷаи «Танҳо HTTPS» фаъол карда нашавад
-httpsonly-radio-disabled2 =
-    .label = Аввал аз HTTPS истифода баред, аммо ба пайвастҳое, ки бехатар намебошанд, иҷозат диҳед
 
 ## DoH Section
 

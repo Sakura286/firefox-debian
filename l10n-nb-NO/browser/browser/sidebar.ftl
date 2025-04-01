@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = AI-chatbot
 menu-view-review-checker =
     .label = Vurderingskontrollør
+menu-view-contextual-password-manager =
+    .label = Passord
 sidebar-options-menu-button =
     .title = Åpne meny
 
@@ -44,24 +46,16 @@ sidebar-customize-extensions-header = Sidestolpeutvidelser
 sidebar-customize-firefox-tools-header =
     .label = { -brand-product-name }-verktøy
 sidebar-customize-firefox-settings = Behandle { -brand-short-name }-innstillinger
-sidebar-position-left =
-    .label = Vis på venstre side
-sidebar-position-right =
-    .label = Vis på høyre side
 sidebar-vertical-tabs =
     .label = Vertikale faner
-sidebar-horizontal-tabs =
-    .label = Horisontale faner
-sidebar-customize-tabs-header =
-    .label = Fane-innstillinger
-sidebar-customize-button-header =
-    .label = Sidestolpeknapp
-sidebar-customize-position-header =
-    .label = Sidestolpe-plassering
-sidebar-visibility-setting-always-show =
-    .label = Utvid og skjul sidestolpen
-sidebar-visibility-setting-hide-sidebar =
-    .label = Vis og skjul sidestolpen
+sidebar-settings =
+    .label = Innstillinger for sidestolpe
+sidebar-hide-tabs-and-sidebar =
+    .label = Skjul faner og sidestolpe
+sidebar-show-on-the-right =
+    .label = Flytt sidestolpe til høyre
+sidebar-show-on-the-left =
+    .label = Flytt sidestolpe til venstre
 
 ## Labels for sidebar context menu items
 
@@ -79,6 +73,12 @@ sidebar-context-menu-bookmark-tab =
     .label = Bokmerk fane…
 sidebar-context-menu-copy-link =
     .label = Kopier lenke
+sidebar-context-menu-hide-sidebar =
+    .label = Skjul sidestolpe
+sidebar-context-menu-enable-vertical-tabs =
+    .label = Slå på vertikale faner
+sidebar-context-menu-customize-sidebar =
+    .label = Tilpass sidestolpe
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
@@ -103,6 +103,8 @@ sidebar-menu-customize-label =
     .label = Tilpass sidestolpe
 sidebar-menu-review-checker-label =
     .label = Vurderingskontrollør
+sidebar-menu-contextual-password-manager-label =
+    .label = Passord
 
 ## Tooltips for sidebar menu items.
 
@@ -122,14 +124,16 @@ sidebar-menu-open-bookmarks-tooltip = Åpne bokmerker ({ $shortcut })
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-close-bookmarks-tooltip = Lukk bokmerker ({ $shortcut })
-sidebar-menu-open-ai-chatbot-tooltip = Åpne AI-chatbot
-sidebar-menu-close-ai-chatbot-tooltip = Lukk AI-chatbot
 
 ## Tooltips displayed over the AI chatbot icon.
 ## Variables:
 ##   $shortcut (String) - The OS specific keyboard shortcut.
 ##   $provider (String) - The name of the AI chatbot provider (if available).
 
+sidebar-menu-open-ai-chatbot-tooltip-generic = Åpne AI-chatbot ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = Åpne { $provider } ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = Lukk AI-chatbot ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = Lukk { $provider } ({ $shortcut })
 
 ## Headings for sidebar menu panels.
 
@@ -139,6 +143,10 @@ sidebar-menu-history-header =
     .heading = Historikk
 sidebar-menu-syncedtabs-header =
     .heading = Faner fra andre enheter
+sidebar-menu-bookmarks-header =
+    .heading = Bokmerker
+sidebar-menu-cpm-header =
+    .heading = Passord
 sidebar-panel-header-close-button =
     .tooltiptext = Lukk
 

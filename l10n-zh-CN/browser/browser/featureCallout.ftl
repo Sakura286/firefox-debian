@@ -59,12 +59,45 @@ split-dismiss-button-dont-show-option-label = 不再显示此建议
 split-dismiss-button-show-fewer-option-label = 减少显示建议
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = 管理设置
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = 不再显示此建议
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = 减少显示建议
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = 管理设置
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = 在侧栏中显示标签页标题
 sidebar-button-callout-subtitle = 使用侧栏按钮展开侧栏，即可查看标签页标题。
 sidebar-button-callout-vertical-tabs = 选择工具栏中的侧栏图标，即可显示标签页栏。
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = 标签页太多，看得心里乱？
+vertical-tabs-callout-1-subtitle = 试试全新垂直标签页布局，一目纵览标签页列。尝鲜用户认为此布局更具条理。以后可随时切换。
+vertical-tabs-callout-1-cta-button = 试试垂直标签页
+vertical-tabs-callout-2-cta-button = 立即试用
+vertical-tabs-callout-2-title = 标签页开得多？试试垂直标签页。
+vertical-tabs-callout-2-subtitle = 此布局可让您轻松纵览标签页列。您还可以调整宽度，以增减标签页标题的显示长度。
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = 重要的标签页总在躲猫猫？
+sidebar-pins-callout-subtitle = 试试把它们固定起来，保持显示在标签页列顶部。只需右键点击需要固定的标签页，然后选择“固定标签页”即可。
+sidebar-pins-callout-cta-button = 固定标签页
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = 侧栏：工具和标签页集于一处
+sidebar-customization-callout-1-subtitle = 可通过 { -brand-product-name } 侧栏快捷打开浏览历史、其他设备上的标签页，以及 AI 聊天机器人，无需分心于其他界面。
+sidebar-customization-callout-callout-button = 定制侧栏
+sidebar-customization-callout-dismiss-button = 隐藏侧栏
+sidebar-customization-callout-2-title = 个性化 { -brand-product-name } 侧栏
+sidebar-customization-callout-2-subtitle = 您可随心定制侧栏，例如添加或移除工具、将标签页置于侧栏、试用 AI 聊天机器人。
 
 ## Sidebar Callout Survey Strings
 

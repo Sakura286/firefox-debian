@@ -124,6 +124,11 @@ newtab-menu-section-block = Blocar
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow = Non plus sequer le argumento
 
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+newtab-menu-manage-sponsored-content = Gerer contentos sponsorisate
+newtab-menu-our-sponsors-and-your-privacy = Nostre sponsores e tu confidentialitate
+
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
 newtab-privacy-modal-button-done = Facite
@@ -259,7 +264,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = Gratias. Cognoscer tu opinion nos adjuta a meliorar tu canal.
-newtab-toast-thumbs-up-or-down = Gratias. Cognoscer tu opinion nos adjuta a meliorar tu canal.
 newtab-toast-dismiss-button =
     .title = Dimitter
     .aria-label = Dimitter
@@ -312,12 +316,12 @@ newtab-custom-settings = Gerer altere parametros
 
 newtab-wallpaper-title = Fundos
 newtab-wallpaper-reset = Restaurar le predefinition
-newtab-wallpaper-upload-image = Cargar un imagine
+newtab-wallpaper-upload-image = Incargar un imagine
 newtab-wallpaper-custom-color = Eliger un color
 # Variables
 #   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
-newtab-wallpaper-error-max-file-size = Le imagine excedeva le limite de dimension de file de { $file_size }MB. Tenta cargar un file minus grande.
-newtab-wallpaper-error-file-type = Impossibile cargar tu file. Retenta con typo de file differente.
+newtab-wallpaper-error-max-file-size = Le dimension del imagine excede le limite de { $file_size }MB. Tenta incargar un file minus grande.
+newtab-wallpaper-error-file-type = Impossibile incargar tu file. Retenta con un altere typo de file.
 newtab-wallpaper-light-red-panda = Panda rubie
 newtab-wallpaper-light-mountain = Montania blanc
 newtab-wallpaper-light-sky = Celo con nubes purpuree e rosate
@@ -377,9 +381,10 @@ newtab-wallpaper-red-panda-yawns-in-a-tree = Un panda rubie que balla sur un arb
 newtab-wallpaper-white-mountains = Montanias blanc
 newtab-wallpaper-hot-air-balloons = Aerostatos de colores assortite durante le die
 newtab-wallpaper-starry-canyon = Nocte stellate blau
-newtab-wallpaper-suspension-bridge = Photographia de un ponte suspendite durante le die
+newtab-wallpaper-suspension-bridge = Photographia de un ponte suspendite gris durante le die
 newtab-wallpaper-sand-dunes = Dunas de arena blanc
 newtab-wallpaper-palm-trees = Silhouette de palmas de coco durante le hora aurate
+newtab-wallpaper-blue-flowers = Photographia in prime plano de flores con petalos blau florescente
 newtab-wallpaper-forest-trees = Arbores coperte de bruma
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
@@ -407,7 +412,7 @@ newtab-wallpaper-celestial-earth-night = Photo nocturne ab orbita terrestre bass
 newtab-wallpaper-celestial-starry-sky = Celo stellate
 newtab-wallpaper-celestial-eclipse-time-lapse = Time-lapse de eclipse lunar
 newtab-wallpaper-celestial-black-hole = Illustration de galaxia con foramine nigre
-newtab-wallpaper-celestial-river = Imagine ab satellite de fluvio
+newtab-wallpaper-celestial-river = Imagine de satellite de un fluvio
 
 ## New Tab Weather
 
@@ -503,22 +508,22 @@ newtab-section-confirm-block-section-p1 = Desira tu vermente blocar iste section
 newtab-section-confirm-block-section-p2 = Le section blocate non plus apparera in tu fluxo.
 newtab-section-block-section-button = Blocar iste section
 newtab-section-cancel-button = Non ora
-newtab-section-confirm-block-topic-p1 = Desira tu vermente blocar iste argumento?
-newtab-section-confirm-block-topic-p2 = Le argumentos blocate non plus apparera in tu fluxo.
+newtab-section-confirm-block-topic-p1 = Desira tu vermente blocar iste topico?
+newtab-section-confirm-block-topic-p2 = Le topicos blocate non apparera plus in tu fluxo.
 # Variables:
 #   $topic (string) - Name of topic that user is blocking
 newtab-section-block-topic-button = Blocar { $topic }
 
 ## Panel in the Customize menu section to manage followed and blocked topics
 
-newtab-section-mangage-topics-title = Argumentos
+newtab-section-mangage-topics-title = Topicos
 newtab-section-manage-topics-button-v2 =
-    .label = Gerer argumentos
+    .label = Gerer topicos
 newtab-section-mangage-topics-followed-topics = Sequite
 newtab-section-mangage-topics-button =
-    .label = Themas sequite e blocate
-newtab-section-mangage-topics-followed-topics-subtitle = Themas sequite
-newtab-section-mangage-topics-followed-topics-empty-state = Tu non ha sequite alcun thema ancora.
+    .label = Topicos sequite e blocate
+newtab-section-mangage-topics-followed-topics-subtitle = Topicos sequite
+newtab-section-mangage-topics-followed-topics-empty-state = Tu non ha ancora sequite alcun topico.
 newtab-section-mangage-topics-blocked-topics = Blocate
-newtab-section-mangage-topics-blocked-topics-subtitle = Themas blocate
-newtab-section-mangage-topics-blocked-topics-empty-state = Tu non ha blocate alcun thema ancora.
+newtab-section-mangage-topics-blocked-topics-subtitle = Topicos blocate
+newtab-section-mangage-topics-blocked-topics-empty-state = Tu non ha ancora blocate alcun topico.

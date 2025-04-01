@@ -59,11 +59,29 @@ split-dismiss-button-dont-show-option-label = Без повторно показ
 split-dismiss-button-show-fewer-option-label = По-малко препоръки
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Настройки
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Без повторно показване на препоръката
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = По-малко препоръки
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Настройки
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Заглавия на разделите в страничната лента
 sidebar-button-callout-subtitle = Използвайте бутона на страничната лента, за да я разширите и да виждате заглавията на разделите.
+
+## Sidebar Vertical Tabs Strings
+
+
+## Sidebar Vertical Tabs Pinning Strings
+
+
+## Sidebar Onboarding Strings
+
 
 ## Sidebar Callout Survey Strings
 

@@ -59,12 +59,45 @@ split-dismiss-button-dont-show-option-label = Ne plus afficher cette recommandat
 split-dismiss-button-show-fewer-option-label = Afficher moins de recommandations
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Gérer les paramètres
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Ne plus afficher cette recommandation
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Afficher moins de recommandations
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Gérer les paramètres
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Afficher le titre des onglets dans le panneau latéral
 sidebar-button-callout-subtitle = Utilisez le bouton du panneau latéral pour développer le panneau latéral, afin de voir le titre des onglets.
 sidebar-button-callout-vertical-tabs = Pour afficher vos onglets, cliquez sur le bouton du panneau latéral dans la barre d’outils.
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = Vous êtes submergé·e par un trop grand nombre d’onglets ?
+vertical-tabs-callout-1-subtitle = Essayez notre nouvelle disposition verticale des onglets pour parcourir rapidement votre liste d’onglets. Les premières personnes qui l’ont testée ont trouvé qu’elle les aidait à se sentir mieux organisées. Changez de disposition à tout moment.
+vertical-tabs-callout-1-cta-button = Essayer les onglets verticaux
+vertical-tabs-callout-2-cta-button = Essayer
+vertical-tabs-callout-2-title = Vous gardez beaucoup d’onglets ouverts ? Essayez les onglets verticaux.
+vertical-tabs-callout-2-subtitle = Cette disposition facilite le contrôle rapide de votre liste d’onglets. De plus, vous pouvez ajuster la largeur pour afficher plus ou moins les titres.
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = Vous perdez la trace de vos onglets importants ?
+sidebar-pins-callout-subtitle = Essayez de les épingler pour les conserver en haut de la liste des onglets. Effectuez un clic droit sur un onglet que vous souhaitez épingler, puis choisissez Épingler cet onglet.
+sidebar-pins-callout-cta-button = Épingler cet onglet
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = Le panneau latéral : l’emplacement de vos outils et onglets
+sidebar-customization-callout-1-subtitle = Le panneau latéral de { -brand-product-name } vous donne un accès rapide à votre historique de navigation, aux onglets d’autres appareils et à un chatbot IA, le tout sans quitter la vue principale.
+sidebar-customization-callout-callout-button = Personnaliser le panneau latéral
+sidebar-customization-callout-dismiss-button = Masquer le panneau latéral
+sidebar-customization-callout-2-title = Personnalisez le panneau latéral de { -brand-product-name }
+sidebar-customization-callout-2-subtitle = Ajouter et supprimer des outils. Placez vos onglets dans le panneau latéral. Essayez un chatbot IA. C’est vous qui décidez comment vous personnalisez votre panneau latéral.
 
 ## Sidebar Callout Survey Strings
 

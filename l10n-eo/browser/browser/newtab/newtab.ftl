@@ -124,6 +124,9 @@ newtab-menu-section-block = Bloki
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow = Ne plu sekvi temon
 
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
 newtab-privacy-modal-button-done = Farita
@@ -259,7 +262,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = Dankon, viaj komentoj helpos nin plibonigi vian informan fonton.
-newtab-toast-thumbs-up-or-down = Dankon, viaj komentoj helpos nin plibonigi vian informan fonton.
 newtab-toast-dismiss-button =
     .title = Ignori
     .aria-label = I

@@ -59,11 +59,29 @@ split-dismiss-button-dont-show-option-label = No tornis a mostrar aquesta recoma
 split-dismiss-button-show-fewer-option-label = Mostra menys recomanacions
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Gestiona els paràmetres
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = No tornis a mostrar aquesta recomanació
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Mostra menys recomanacions
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Gestiona els paràmetres
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Mostra els títols de les pestanyes a la barra lateral
 sidebar-button-callout-subtitle = Utilitzeu el botó de la barra lateral per a ampliar la barra lateral i poder veure els títols de les pestanyes.
+
+## Sidebar Vertical Tabs Strings
+
+
+## Sidebar Vertical Tabs Pinning Strings
+
+
+## Sidebar Onboarding Strings
+
 
 ## Sidebar Callout Survey Strings
 

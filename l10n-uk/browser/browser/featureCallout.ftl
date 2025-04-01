@@ -59,11 +59,45 @@ split-dismiss-button-dont-show-option-label = Більше не показува
 split-dismiss-button-show-fewer-option-label = Показувати менше рекомендацій
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Керувати налаштуваннями
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Більше не показувати цю рекомендацію
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Показувати менше рекомендацій
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Керувати налаштуваннями
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Показувати заголовки вкладок на бічній панелі
 sidebar-button-callout-subtitle = Натисніть кнопку бічної панелі, щоб розгорнути бічну панель і бачити заголовки вкладок.
+sidebar-button-callout-vertical-tabs = Щоб показати вкладки, натисніть кнопку бічної панелі на панелі інструментів.
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = Вас обтяжує забагато вкладок?
+vertical-tabs-callout-1-subtitle = Спробуйте наше нове подання вертикальних вкладок, щоб швидко переглядати список вкладок. Перші тестувальники повідомляють, що таке подання допомагає їм почуватися більш організованими. Перемикайтеся будь-коли.
+vertical-tabs-callout-1-cta-button = Спробуйте вертикальні вкладки
+vertical-tabs-callout-2-cta-button = Спробувати зараз
+vertical-tabs-callout-2-title = Маєте багато відкритих вкладок? Спробуйте вертикальні вкладки.
+vertical-tabs-callout-2-subtitle = Це подання дає змогу бачити весь список вкладок. Крім того, ви можете налаштувати ширину, щоб адаптувати показ заголовків вкладок.
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = Важко зосередитися на важливих вкладках?
+sidebar-pins-callout-subtitle = Спробуйте прикріпити їх, щоб бачити у верхній частині списку вкладок. Клацніть правою кнопкою миші вкладку, а потім виберіть "Прикріпити вкладку".
+sidebar-pins-callout-cta-button = Прикріпити вкладку
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = Бічна панель: місце для інструментів і вкладок
+sidebar-customization-callout-1-subtitle = Бічна панель { -brand-product-name } забезпечує швидкий доступ до вашої історії перегляду, вкладок з інших пристроїв і чат-бота з ШІ – і все це, не виходячи з головного вікна.
+sidebar-customization-callout-callout-button = Налаштувати бічну панель
+sidebar-customization-callout-dismiss-button = Приховати бічну панель
+sidebar-customization-callout-2-title = Налаштуйте бічну панель { -brand-product-name } на свій смак
+sidebar-customization-callout-2-subtitle = Додавайте і вилучайте інструменти. Розмістіть свої вкладки в бічній панелі. Спробуйте чат-бот з ШІ. Налаштуйте бічну панель відповідно до своїх потреб.
 
 ## Sidebar Callout Survey Strings
 
@@ -94,3 +128,19 @@ sidebar-genai-survey-satisfaction-question = Як ви оцінюєте взає
 sidebar-genai-survey-productive-question =
     Наскільки ви згодні чи не згодні з цим твердженням:<br/>
     “Чат-бот з ШІ на бічній панелі підвищує мою продуктивність”?
+unified-search-callout-title = Перемикання пошукових систем
+unified-search-callout-subtitle = Виберіть те, що найкраще підходить для вашого конкретного пошуку.
+unified-search-callout-primary-label = Далі
+unified-search-callout-secondary-label = Відхилити
+unified-search-engines-callout-title = Пошук за допомогою ярликів
+unified-search-engines-callout-subtitle = Введіть “@”, а потім ключове слово для пошуку в історії, закладках, вкладках або в іншій пошуковій системі.
+unified-search-engines-callout-primary-label = Зрозуміло
+actions-callout-title = Виконання типових завдань або доступ до основних налаштувань
+# The user can type "print" and "clear" and a button will appear in the
+# search bar (e.g. Print page) the user can click to initiate the action.
+# These example text inputs correlate to the the following strings
+# (either matching the whole string, or the first word of the string).
+# "print" - quickactions-cmd-print
+# "clear" - quickactions-cmd-clearhistory
+# When localizing, ensure the translations match to ensure the action button appears as expected.
+actions-callout-subtitle = Спробуйте ввести дію, наприклад, “друк”, щоб надрукувати сторінку, або “очистити”, щоб стерти історію.

@@ -59,12 +59,45 @@ split-dismiss-button-dont-show-option-label = მომავალში შე
 split-dismiss-button-show-fewer-option-label = ნაკლები ამგვარი შემოთავაზებები
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = პარამეტრების მართვა
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = მომავალში შემოთავაზების გარეშე
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = ნაკლები ამგვარი შემოთავაზებები
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = პარამეტრების მართვა
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = ჩანართების სათაურების ჩვენება გვერდით ზოლზე
 sidebar-button-callout-subtitle = გამოიყენეთ გვერდითი ზოლის ღილაკი გვერდითი ზოლის გასაშლელად, რათა იხილოთ ჩანართების დასახელებები.
 sidebar-button-callout-vertical-tabs = თქვენი ჩანართების სანახავად აირჩიეთ გვერდითი ზოლის ღილაკი ხელსაწყოთა ზოლზე.
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = გაწუხებთ ზედმეტად ბევრი ჩანართი?
+vertical-tabs-callout-1-subtitle = მოსინჯეთ ჩვენი ახალი შვეული განლაგება ჩანართებისთვის, რომ სწრაფად შეგეძლოთ მათთვის თვალის შევლება. ადრეული შემმოწმებლების აზრით, ამგვარი განლაგება მოწესრიგებულობის განცდას უტოვებდათ. გადართვას ნებისმიერ დროს შეძლებთ.
+vertical-tabs-callout-1-cta-button = მოსინჯეთ შვეული ჩანართები
+vertical-tabs-callout-2-cta-button = ახლავე მოსინჯვა
+vertical-tabs-callout-2-title = ბევრი ჩანართის დატოვება გიწევთ? მოსინჯეთ შვეული ჩანართები.
+vertical-tabs-callout-2-subtitle = ამგვარი განლაგება აადვილებს ჩანართებისთვის თვალის უცებ შევლებას. გარდა ამისა, შეგიძლიათ სიგანის მორგება სახელების სრულად ან ნაკლებად გამოსაჩენად.
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = თვალთახედვიდან გეკარგებათ მნიშვნელოვანი ჩანართები?
+sidebar-pins-callout-subtitle = სცადეთ მათი მიმაგრება, რის შედეგადაც მუდმივად დარჩება ჩანართების რიგის სათავეში. მარჯვენა წკაპით იმ ჩანართზე, რომლის შენარჩუნებაც გსურთ, აირჩიეთ ჩანართის მიმაგრება.
+sidebar-pins-callout-cta-button = ჩანართის მიმაგრება
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = გვერდითი ზოლი: საერთო ადგილი ხელსაწყოებისა და ჩანართებისთვის
+sidebar-customization-callout-1-subtitle = { -brand-product-name } გვერდითი ზოლით სწრაფი წვდომის საშუალებას გაძლევთ თქვენი გვერდების ისტორიასთან, ჩანართებთან სხვა მოწყობილობებიდან და ხელოვნური ინტელექტის მქონე თანამოსაუბრესთან — ეს ყველაფერი კი მთავარი ხედის დაუტოვებლად.
+sidebar-customization-callout-callout-button = გვერდითი ზოლის მორგება
+sidebar-customization-callout-dismiss-button = გვერდითი ზოლის დამალვა
+sidebar-customization-callout-2-title = გახადეთ გვერდითი { -brand-product-name }-ზოლი მეტად თქვენებური
+sidebar-customization-callout-2-subtitle = დაამატეთ ან მოაცილეთ ხელსაწყოები. განათავსეთ თქვენი ჩანართები გვერდით ზოლზე. მოსინჯეთ AI-თანამოსაუბრე. თუ როგორ მოირგებთ გვერდით ზოლს, თქვენი გადასაწყვეტია.
 
 ## Sidebar Callout Survey Strings
 

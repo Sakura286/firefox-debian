@@ -445,9 +445,12 @@ onboarding-checklist-sign-up = Зарэгіструйцеся або ўвайд�
 
 tab-groups-onboarding-feature-callout-title = Паспрабуйце групы картак — менш мітусні, больш увагі
 tab-groups-onboarding-feature-callout-subtitle = Навядзіце парадак, перацягнуўшы адну картку на другую, каб стварыць сваю першую групу.
-tab-groups-onboarding-create-group-title = Знаходзьце свае адкрытыя групы на паліцы картак або з дапамогай пошуку ў адрасным радку.
+tab-groups-onboarding-create-group-title-2 = Знаходзьце свае групы картак тут у любы час.
+tab-groups-onboarding-create-group-no-alltabs-button-title = Знайдзіце свае групы, пашакаўшы іх у адрасным радку.
+tab-groups-onboarding-saved-groups-title-2 = Калі вы закрываеце групу картак, вы можаце зноў адкрыць яе тут у любы час.
+tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Знайдзіце свае закрытыя групы, пашакаўшы іх у адрасным радку.
+tab-groups-onboarding-session-restore-title = Паўторна адкрывайце свае групы картак тут у любы час.
 tab-groups-onboarding-saved-groups-title = Калі вы закрыеце групу картак, вы можаце зноў адкрыць яе тут у любы час.
-tab-groups-onboarding-saved-groups-no-alltabs-button-title = У любы час знаходзьце свае адкрытыя або закрытыя групы картак з дапамогай пошуку ў адрасным радку.
 tab-groups-onboarding-dismiss = Добра
 
 ## Multi Profiles feature onboarding messages

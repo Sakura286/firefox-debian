@@ -59,11 +59,29 @@ split-dismiss-button-dont-show-option-label = Vairs nerādīt šo ieteikumu
 split-dismiss-button-show-fewer-option-label = Rādīt mazāk ieteikumu
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Pārvaldīt iestatījumus
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Vairs nerādīt šo ieteikumu
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Rādīt mazāk ieteikumu
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Pārvaldīt iestatījumus
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Sānjoslā rādīt ciļņu virsrakstus
 sidebar-button-callout-subtitle = Izmantojiet sānjoslas pogu, lai izvērstu sānjoslu, lai varētu redzēt ciļņu virsrakstus.
+
+## Sidebar Vertical Tabs Strings
+
+
+## Sidebar Vertical Tabs Pinning Strings
+
+
+## Sidebar Onboarding Strings
+
 
 ## Sidebar Callout Survey Strings
 

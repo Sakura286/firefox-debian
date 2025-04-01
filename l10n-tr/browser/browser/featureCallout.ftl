@@ -59,12 +59,45 @@ split-dismiss-button-dont-show-option-label = Bu öneriyi bir daha gösterme
 split-dismiss-button-show-fewer-option-label = Daha az öneri göster
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Ayarları yönet
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Bu öneriyi bir daha gösterme
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Daha az öneri göster
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Ayarları yönet
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Sekme başlıklarını kenar çubuğunda göster
 sidebar-button-callout-subtitle = Sekme başlıklarını görmek için kenar çubuğu düğmesini kullanarak kenar çubuğunu genişletin.
 sidebar-button-callout-vertical-tabs = Sekmelerinizi göstermek için araç çubuğundaki kenar çubuğu düğmesine tıklayın.
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = Çok fazla sekmeden bunaldınız mı?
+vertical-tabs-callout-1-subtitle = Sekme listenize hızlıca göz atmak için yeni dikey sekme düzenimizi deneyin. İlk deneyenler bu düzeni faydalı bulduklarını bildiriyor. İstediğiniz zaman eski haline dönebilirsiniz.
+vertical-tabs-callout-1-cta-button = Dikey sekmeleri dene
+vertical-tabs-callout-2-cta-button = Şimdi dene
+vertical-tabs-callout-2-title = Çok fazla açık sekmeniz mi var? Dikey sekmeleri deneyin.
+vertical-tabs-callout-2-subtitle = Bu düzen, sekme listenize hızlıca göz atmanızı kolaylaştıracak. Ayrıca genişliği ayarlayarak sekme başlıklarını daha az veya daha çok görmeyi tercih edebilirsiniz.
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = Önemli sekmelerinizi gözden kaçırıyor musunuz?
+sidebar-pins-callout-subtitle = Sekmeleri sabitleyerek onları listenin en başına alabilirsiniz. Sabitlemek istediğiniz sekmeye sağ tıklayıp “Sekmeyi sabitle”yi seçin.
+sidebar-pins-callout-cta-button = Sekmeyi sabitle
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = Kenar çubuğu: Araçlarınız ve sekmeleriniz burada
+sidebar-customization-callout-1-subtitle = { -brand-product-name } kenar çubuğundan gezinti geçmişinize, diğer cihazlardaki sekmelere ve yapay zekâ sohbet botlarına hızlıca erişebilirsiniz. Ana görünümünüzden ayrılmanıza hiç gerek yok.
+sidebar-customization-callout-callout-button = Kenar çubuğunu özelleştir
+sidebar-customization-callout-dismiss-button = Kenar çubuğunu gizle
+sidebar-customization-callout-2-title = { -brand-product-name } kenar çubuğunu kişiselleştirin
+sidebar-customization-callout-2-subtitle = Araçları ekleyip kaldırın. Sekmelerinizi kenar çubuğuna yerleştirin. Yapay zekâ sohbet botlarını deneyin. Kenar çubuğunuzu nasıl özelleştireceğiniz size kalmış.
 
 ## Sidebar Callout Survey Strings
 

@@ -15,6 +15,10 @@ support-addons-type = Kiểu
 support-addons-enabled = Đã bật
 support-addons-version = Phiên bản
 support-addons-id = ID
+# In the add-on world, locations are where the addon files are stored. Each
+# location has name. For instance: app-system-addons, app-builtin,
+# app-temporary, etc.
+support-addons-location-name = Vị trí
 legacy-user-stylesheets-title = Stylesheet của người dùng (cũ)
 legacy-user-stylesheets-enabled = Hoạt động
 legacy-user-stylesheets-stylesheet-types = Stylesheet
@@ -191,7 +195,9 @@ media-codec-support-lack-of-extension = Cài đặt tiện ích mở rộng
 ## See EME Spec for more explanation for following technical terms
 ## https://w3c.github.io/encrypted-media/
 
-media-content-decryption-modules-title = Thông tin module giải mã nội dung
+media-content-decryption-modules-title = Thông tin về module giải mã nội dung - Content Decryption Modules (CDM)
+media-key-system-name = Tên khoá hệ thống
+media-cdm-capabilities = Khả năng
 # We choose 2.2 as this is the version which the video provider usually want to have in order to stream 4K video securely
 # HDCP version https://w3c.github.io/encrypted-media/#idl-def-hdcpversion
 media-hdcp-22-compatible = Tương thích HDCP 2.2

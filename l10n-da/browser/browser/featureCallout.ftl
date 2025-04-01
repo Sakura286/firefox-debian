@@ -59,12 +59,45 @@ split-dismiss-button-dont-show-option-label = Vis ikke denne anbefaling igen
 split-dismiss-button-show-fewer-option-label = Vis færre anbefalinger
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Håndter indstillinger
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Vis ikke denne anbefaling igen
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Vis færre anbefalinger
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Håndter indstillinger
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Vis titler på faneblade i sidepanelet
 sidebar-button-callout-subtitle = Brug sidepanels-knappen til at udvide sidepanelet, så du kan se titler på faneblade.
 sidebar-button-callout-vertical-tabs = For at se dine faneblade skal du klikke på sidepanels-knappen i værktøjslinjen.
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = Har du for mange åbne faneblade?
+vertical-tabs-callout-1-subtitle = Prøv de nye lodrette faneblade for at få et bedre overblik. Folk som har testet funktionen siger, at den har gjort det nemmere for dem at holde styr på sine faneblade.  Skift når som helst.
+vertical-tabs-callout-1-cta-button = Prøv lodrette faneblade
+vertical-tabs-callout-2-cta-button = Prøv nu
+vertical-tabs-callout-2-title = Har du mange åbne faneblade? Prøv lodrette faneblade.
+vertical-tabs-callout-2-subtitle = Denne måde at vise faneblade på gør det nemmere for dig at overskue dem. Og du kan ændre bredden for at se mere eller mindre af titlerne på dine faneblade.
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = Har du mistet overblikket over dine vigtigste faneblade?
+sidebar-pins-callout-subtitle = Prøv at fastgøre dem. Så bliver de i toppen af din liste med faneblade. Højreklik på et faneblad, du vil fastgøre, og klik så på Fastgør faneblad.
+sidebar-pins-callout-cta-button = Fastgør faneblad
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = Sidepanel: Dit overblik over funktioner og faneblade
+sidebar-customization-callout-1-subtitle = Sidepanelet i { -brand-product-name } giver dig hurtig adgang til din browserhistorik, faneblade fra andre enheder og en AI-chatbot - helt uden at forlade din primære visning.
+sidebar-customization-callout-callout-button = Tilpas sidepanel
+sidebar-customization-callout-dismiss-button = Skjul sidepanel
+sidebar-customization-callout-2-title = Tilpas sidepanelet i { -brand-product-name }
+sidebar-customization-callout-2-subtitle = Tilføj og fjern funktioner. Placer dine faneblade i sidepanelet. Prøv en AI-chatbot. Det er helt op til dig, hvad der skal være i sidepanelet.
 
 ## Sidebar Callout Survey Strings
 

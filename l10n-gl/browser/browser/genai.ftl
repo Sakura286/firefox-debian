@@ -5,9 +5,6 @@
 
 ## Generative AI (GenAI) Settings section
 
-genai-settings-chat-choose = Escoller un chatbot
-genai-settings-chat-choose-one-menuitem =
-    .label = Escoller un
 
 ## Chatbot prompts
 ## Prompts are plain language ‘instructions’ sent to a chatbot.
@@ -29,4 +26,7 @@ genai-menu-ask-generic =
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
+
+
+## Model Optin Component
 

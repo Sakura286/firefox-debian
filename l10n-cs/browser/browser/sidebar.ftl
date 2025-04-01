@@ -54,10 +54,6 @@ sidebar-customize-firefox-settings =
         [with-cases] Spravovat nastavení { -brand-short-name(case: "gen") }
        *[no-cases] Spravovat nastavení aplikace { -brand-short-name }
     }
-sidebar-position-left =
-    .label = Zobrazit nalevo
-sidebar-position-right =
-    .label = Zobrazit vpravo
 sidebar-vertical-tabs =
     .label = Svislé panely
 sidebar-settings =
@@ -72,18 +68,9 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Rozbalit postranní panel při najetí myší
-sidebar-horizontal-tabs =
-    .label = Vodorovné panely
-sidebar-customize-tabs-header =
-    .label = Nastavení panelů
-sidebar-customize-button-header =
-    .label = Tlačítko v postranní liště
-sidebar-customize-position-header =
-    .label = Umístění postranní lišty
-sidebar-visibility-setting-always-show =
-    .label = Rozbalit a sbalit postranní lištu
-sidebar-visibility-setting-hide-sidebar =
-    .label = Zobrazit a skrýt postranní lištu
+expand-on-hover-message =
+    .heading = Rozbalení po přejetí myší již brzy
+    .message = V budoucí aktualizaci bude možné postranní lištu rozbalit při najetí myší.
 
 ## Labels for sidebar context menu items
 
@@ -101,6 +88,12 @@ sidebar-context-menu-bookmark-tab =
     .label = Přidat panel do záložek…
 sidebar-context-menu-copy-link =
     .label = Kopírovat odkaz
+sidebar-context-menu-hide-sidebar =
+    .label = Skrýt postranní lištu
+sidebar-context-menu-enable-vertical-tabs =
+    .label = Zapnout svislé panely
+sidebar-context-menu-customize-sidebar =
+    .label = Přizpůsobit postranní lištu
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
@@ -146,8 +139,6 @@ sidebar-menu-open-bookmarks-tooltip = Otevřít záložky ({ $shortcut })
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-close-bookmarks-tooltip = Zavřít záložky ({ $shortcut })
-sidebar-menu-open-ai-chatbot-tooltip = Otevřít AI chatbota
-sidebar-menu-close-ai-chatbot-tooltip = Zavřít AI chatbota
 
 ## Tooltips displayed over the AI chatbot icon.
 ## Variables:

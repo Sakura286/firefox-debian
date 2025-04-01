@@ -149,6 +149,7 @@ preferences-data-migration-button =
     .label = Mba’ekuaarã Mba’egueru
     .accesskey = m
 preferences-profiles-header = Mba’etekuéra
+preferences-manage-profiles-description = Peteĩteĩva mba’ete oreko ñeikundaha mba’ekuaarã ha ñemboheko oñondive’ỹva, oĩhápe tembiasakue, ñe’ẽñemi ha hetave.
 preferences-manage-profiles-learn-more = Kuaave
 preferences-manage-profiles-button =
     .label = Eñangareko Mba’etekuérare
@@ -269,6 +270,16 @@ preferences-web-appearance-override-warning2 =
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Eñangareko téma { -brand-short-name } mba’ére <a data-l10n-name="themes-link">Jepysokue ha téma</a> rupi
+preferences-contrast-control-header = Mbojovake rehegua
+preferences-contrast-control-use-platform-settings =
+    .label = Ijeheguíva (oiporu apopyvusu ñemboheko)
+    .accesskey = A
+preferences-contrast-control-off =
+    .label = Mbogue
+    .accesskey = O
+preferences-contrast-control-custom =
+    .label = Mboherapyre
+    .accesskey = C
 preferences-colors-header = Sa’y
 preferences-colors-description = Emboyke sa’y ypyguáva { -brand-short-name } mba’e moñe’ẽrã, ñanduti renda rugua ha juajuhápe g̃uarã.
 preferences-colors-manage-button =
@@ -1125,6 +1136,13 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = Kundaharape renda
 addressbar-suggest = Eiporúramo kundaharape renda, eñemoñe’ẽ
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = Kundaharape rupa — { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
+addressbar-suggest-firefox-suggest = Eiporavo umi ñemoñe’ẽ ojehecháva upe kundaha rupápe.
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = Eikuaave
 addressbar-locbar-history-option =
     .label = Kundaha rembiasakue
     .accesskey = h
@@ -1157,7 +1175,18 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = Ehechauka jehekarã ojeporuvévape
     .accesskey = t
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = { -brand-short-name } ñemoñe’ẽ
+addressbar-locbar-suggest-nonsponsored-desc = Erekóta ñanduti ñemoñe’ẽ ojokupytýva rehekáva ndive.
+addressbar-locbar-suggest-sponsored-option =
+    .label = Pytyvõhára ñemoñe’ẽ
+addressbar-locbar-suggest-sponsored-desc = Eykeko { -brand-short-name } ñemoñe’ẽ jehepyme’ẽrã sapy’apy’agua.
 addressbar-quickactions-learn-more = Kuaave
+addressbar-dismissed-suggestions-label = Ñemoñe’ẽ mboykepyre
+addressbar-restore-dismissed-suggestions-description = Eguerujey ñe’ẽporã omboykémava jeykekohára ha { -brand-short-name }.
+addressbar-restore-dismissed-suggestions-button =
+    .label = Mbojevy
 
 ## Privacy Section - Content Blocking
 
@@ -1336,11 +1365,19 @@ collection-health-report =
     .label = Toñemoneĩ { -brand-short-name } omondo hag̃ua kuaapy aporeko rehegua { -vendor-short-name }-pe
     .accesskey = r
 collection-health-report-link = Kuaave
+collection-health-report-description = Kóva ñanepytyvõta oiko porãve, ha’eve ha hekopyta hag̃ua { -brand-product-name }.
 collection-studies2 =
-    .label = Emohenda ha emongu’e mba’ekuarã
+    .label = Emohenda ha emongu’e mba’ekuaarã
+collection-studies-description = Eiporu tembiapoite ha temimo’ã opavavete oiporukuaa mboyve.
 collection-studies =
     .label = Emoneĩ { -brand-short-name } omohenda ha omongu’e hag̃ua kuaarã
 collection-studies-link = Ehecha kuaarã { -brand-short-name } mba’éva
+addon-recommendations2 =
+    .label = Emoneĩ jepysokue mboherapyre ñemoñe’ẽ
+addon-recommendations-description = Erekokuaa jepysokuégui ñe’ẽporã oiko porãve hag̃ua ne kundahára.
+# This message is displayed above disabled data sharing options in developer builds
+# or builds with no Telemetry support available.
+collection-health-report-disabled2 = Pe mba’ekuaarã ñemondo oñemboguéma ko ñemboheko guasúpe g̃uarã.
 collection-backlogged-crash-reports2 =
     .label = Toho ijehegui marandu jejavy rehegua
     .accesskey = c
@@ -1411,24 +1448,19 @@ space-alert-under-5gb-message2 = <strong>{ -brand-short-name } opyta disco pa’
 ## Privacy Section - HTTPS-Only
 
 httpsonly-header = HTTPS año ayvu
+httpsonly-description3 = Omoneĩ jeike tekorosãme añoite ñanduti roguépe. { -brand-short-name } oporandúta eike mboyve tekorosã’ỹme.
 httpsonly-learn-more2 = Mba’éichapa oku’e HTTPS ayvu ha’eño
 httpsonly-description = HTTPS ome’ẽ jeikekatu ha ipapapýva { -brand-short-name } ha ñanduti renda eike hague pa’ũme. Heta ñanduti renda omoneĩ HTTPS, ha pe ayvu ha’eñóva-HTTPS oñemoneĩma, upévare { -brand-short-name } ombohekopyahúta opaite HTTPS-pe jeike.
 httpsonly-learn-more = Eikuaave
 httpsonly-radio-enabled =
     .label = Emyandy HTTPS año ayvu opaite ovetãme
-httpsonly-radio-enabled2 =
-    .label = Eiporu HTTPS año opaite ovetãme
 httpsonly-radio-enabled-pbm =
     .label = Embojuruja HTTPS año ayvu opaite ovetãme
 httpsonly-radio-disabled3 =
     .label = Ani emyandy HTTPS ayvu ha’eño
     .description = { -brand-short-name } ombohekopyahukuaa gueteri heta juajurã
-httpsonly-radio-enabled-pbm2 =
-    .label = Eiporu HTTPS año umi ovetã ñemiguápe
 httpsonly-radio-disabled =
     .label = Ani embojuruja HTTPS año ayvu
-httpsonly-radio-disabled2 =
-    .label = Eiporu HTTPS, hákatu emoneĩkuaa umi jeike hekorosã’ỹva
 
 ## DoH Section
 
@@ -1455,7 +1487,7 @@ preferences-doh-group-message2 = Emyandy DNS HTTPS ári eiporúvo:
 preferences-doh-expand-section =
     .tooltiptext = Maranduve
 preferences-doh-setting-default =
-    .label = Ñemoã ijypyguáva
+    .label = Ñemo’ã ijypyguáva
     .accesskey = D
 preferences-doh-default-desc = { -brand-short-name } oikuaa oiporúta vove DNS hekorosãva omo’ã hag̃ua nde rekoñemi.
 preferences-doh-default-detailed-desc-1 = Eiporu DNS hekorosãva tendaguasu ikatuhápe

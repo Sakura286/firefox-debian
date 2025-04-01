@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = AI-chatbot
 menu-view-review-checker =
     .label = Beoordelingscontrole
+menu-view-contextual-password-manager =
+    .label = Wachtwoorden
 sidebar-options-menu-button =
     .title = Menu openen
 
@@ -44,10 +46,6 @@ sidebar-customize-extensions-header = Zijbalkextensies
 sidebar-customize-firefox-tools-header =
     .label = { -brand-product-name }-hulpmiddelen
 sidebar-customize-firefox-settings = { -brand-short-name }-instellingen beheren
-sidebar-position-left =
-    .label = Aan de linkerkant tonen
-sidebar-position-right =
-    .label = Aan de rechterkant tonen
 sidebar-vertical-tabs =
     .label = Verticale tabbladen
 sidebar-settings =
@@ -62,18 +60,9 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Zijbalk bij aanwijzen uitvouwen
-sidebar-horizontal-tabs =
-    .label = Horizontale tabbladen
-sidebar-customize-tabs-header =
-    .label = Tabbladinstellingen
-sidebar-customize-button-header =
-    .label = Zijbalkknop
-sidebar-customize-position-header =
-    .label = Positie zijbalk
-sidebar-visibility-setting-always-show =
-    .label = Zijbalk uitvouwen en samenvouwen
-sidebar-visibility-setting-hide-sidebar =
-    .label = Zijbalk tonen en verbergen
+expand-on-hover-message =
+    .heading = Uitvouwen bij aanwijzen volgt binnenkort
+    .message = In een toekomstige update kunt u de zijbalk uitvouwen door deze aan te wijzen.
 
 ## Labels for sidebar context menu items
 
@@ -91,6 +80,12 @@ sidebar-context-menu-bookmark-tab =
     .label = Bladwijzer voor tabblad maken…
 sidebar-context-menu-copy-link =
     .label = Koppeling kopiëren
+sidebar-context-menu-hide-sidebar =
+    .label = Zijbalk verbergen
+sidebar-context-menu-enable-vertical-tabs =
+    .label = Verticale tabbladen inschakelen
+sidebar-context-menu-customize-sidebar =
+    .label = Zijbalk aanpassen
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
@@ -115,6 +110,8 @@ sidebar-menu-customize-label =
     .label = Zijbalk aanpassen
 sidebar-menu-review-checker-label =
     .label = Beoordelingscontrole
+sidebar-menu-contextual-password-manager-label =
+    .label = Wachtwoorden
 
 ## Tooltips for sidebar menu items.
 
@@ -134,8 +131,6 @@ sidebar-menu-open-bookmarks-tooltip = Bladwijzers openen ({ $shortcut })
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-close-bookmarks-tooltip = Bladwijzers sluiten ({ $shortcut })
-sidebar-menu-open-ai-chatbot-tooltip = AI-chatbot openen
-sidebar-menu-close-ai-chatbot-tooltip = AI-chatbot sluiten
 
 ## Tooltips displayed over the AI chatbot icon.
 ## Variables:
@@ -157,6 +152,8 @@ sidebar-menu-syncedtabs-header =
     .heading = Tabbladen van andere apparaten
 sidebar-menu-bookmarks-header =
     .heading = Bladwijzers
+sidebar-menu-cpm-header =
+    .heading = Wachtwoorden
 sidebar-panel-header-close-button =
     .tooltiptext = Sluiten
 

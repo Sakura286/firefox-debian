@@ -59,11 +59,29 @@ split-dismiss-button-dont-show-option-label = Na seall am moladh seo a-rithist
 split-dismiss-button-show-fewer-option-label = Seall nas lugha de mholaidhean
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Stiùirich na roghainnean
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Na seall am moladh seo a-rithist
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Seall nas lugha de mholaidhean
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Stiùirich na roghainnean
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Seall ainmean nan tabaichean air a’ bhàr-taoibh
 sidebar-button-callout-subtitle = Cleachd putan a’ bhàr-taoibh airson am bàr-taoibh a leudachadh ach am faic thu ainmean nan tabaichean.
+
+## Sidebar Vertical Tabs Strings
+
+
+## Sidebar Vertical Tabs Pinning Strings
+
+
+## Sidebar Onboarding Strings
+
 
 ## Sidebar Callout Survey Strings
 

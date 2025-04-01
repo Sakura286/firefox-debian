@@ -148,6 +148,11 @@ preferences-data-migration-description = Bladwijzers, wachtwoorden, geschiedenis
 preferences-data-migration-button =
     .label = Gegevens importeren
     .accesskey = m
+preferences-profiles-header = Profielen
+preferences-manage-profiles-description = Elk profiel heeft aparte navigatiegegevens en -instellingen, waaronder geschiedenis, wachtwoorden en meer.
+preferences-manage-profiles-learn-more = Meer info
+preferences-manage-profiles-button =
+    .label = Profielen beheren
 tabs-group-header = Tabbladen
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab doorloopt tabbladen in onlangs gebruikte volgorde
@@ -266,6 +271,17 @@ preferences-web-appearance-override-warning2 =
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = U kunt { -brand-short-name }-thema’s beheren in <a data-l10n-name="themes-link">Extensies en thema’s</a>
+preferences-contrast-control-header = Contrastregeling
+preferences-contrast-control-description = Websites hebben een verscheidenheid aan voor- en achtergrondkleuren. Configureer { -brand-short-name } om op verschillende websites dezelfde kleuren te gebruiken voor verbeterde leesbaarheid.
+preferences-contrast-control-use-platform-settings =
+    .label = Automatisch (systeeminstellingen gebruiken)
+    .accesskey = A
+preferences-contrast-control-off =
+    .label = Uit
+    .accesskey = U
+preferences-contrast-control-custom =
+    .label = Aangepast
+    .accesskey = g
 preferences-colors-header = Kleuren
 preferences-colors-description = De standaardkleuren van { -brand-short-name } overschrijven voor tekst, website-achtergronden en koppelingen.
 preferences-colors-manage-button =
@@ -1122,6 +1138,13 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = Adresbalk
 addressbar-suggest = Bij gebruik van de adresbalk, suggesties weergeven uit
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = Adresbalk – { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
+addressbar-suggest-firefox-suggest = Kies het type suggesties dat in de adresbalk verschijnt.
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = Meer info
 addressbar-locbar-history-option =
     .label = Navigatiegeschiedenis
     .accesskey = g
@@ -1154,7 +1177,18 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = Trending zoeksuggesties tonen
     .accesskey = T
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = Suggesties van { -brand-short-name }
+addressbar-locbar-suggest-nonsponsored-desc = Ontvang suggesties van het web gerelateerd aan uw zoekopdracht.
+addressbar-locbar-suggest-sponsored-option =
+    .label = Suggesties van sponsors
+addressbar-locbar-suggest-sponsored-desc = Ondersteun { -brand-short-name } met af en toe gesponsorde suggesties.
 addressbar-quickactions-learn-more = Meer info
+addressbar-dismissed-suggestions-label = Gesloten suggesties
+addressbar-restore-dismissed-suggestions-description = Gesloten suggesties van sponsors en { -brand-short-name } herstellen.
+addressbar-restore-dismissed-suggestions-button =
+    .label = Herstellen
 
 ## Privacy Section - Content Blocking
 
@@ -1421,23 +1455,16 @@ httpsonly-header = Alleen-HTTPS-modus
 httpsonly-description3 = Staat alleen beveiligde verbindingen met websites toe. { -brand-short-name } zal vragen voordat een onveilige verbinding wordt gemaakt.
 httpsonly-learn-more2 = Hoe Alleen-HTTPS werkt
 httpsonly-description = HTTPS biedt een veilige, versleutelde verbinding tussen { -brand-short-name } en de door u bezochte websites. De meeste websites ondersteunen HTTPS en als de Alleen-HTTPS-modus is ingeschakeld, zal { -brand-short-name } alle verbindingen upgraden naar HTTPS.
-httpsonly-description2 = { -brand-short-name } maakt veilige en versleutelde verbindingen met websites die u bezoekt. { -brand-short-name } waarschuwt u als een verbinding niet veilig is wanneer Alleen-HTTPS is ingeschakeld.
 httpsonly-learn-more = Meer info
 httpsonly-radio-enabled =
     .label = Alleen-HTTPS-modus in alle vensters inschakelen
-httpsonly-radio-enabled2 =
-    .label = Alleen HTTPS gebruiken in alle vensters
 httpsonly-radio-enabled-pbm =
     .label = Alleen-HTTPS-modus uitsluitend in privévensters inschakelen
 httpsonly-radio-disabled3 =
     .label = Alleen-HTTPS-modus niet inschakelen
     .description = { -brand-short-name } kan nog steeds sommige verbindingen upgraden
-httpsonly-radio-enabled-pbm2 =
-    .label = Alleen HTTPS gebruiken in privévensters
 httpsonly-radio-disabled =
     .label = Alleen-HTTPS-modus niet inschakelen
-httpsonly-radio-disabled2 =
-    .label = Eerst HTTPS proberen, maar niet-beveiligde verbindingen toestaan
 
 ## DoH Section
 

@@ -124,6 +124,11 @@ newtab-menu-section-block = Blokuj
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow = Przestań obserwować temat
 
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+newtab-menu-manage-sponsored-content = Zarządzaj sponsorowanymi treściami
+newtab-menu-our-sponsors-and-your-privacy = Nasi sponsorzy i Twoja prywatność
+
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
 newtab-privacy-modal-button-done = OK
@@ -262,7 +267,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = Dziękujemy. Twoja opinia pomoże nam ulepszyć treści dla Ciebie.
-newtab-toast-thumbs-up-or-down = Dziękujemy. Twoja opinia pomoże nam ulepszyć treści dla Ciebie.
 newtab-toast-dismiss-button =
     .title = Zamknij
     .aria-label = Zamknij
@@ -384,6 +388,7 @@ newtab-wallpaper-starry-canyon = Niebieska gwiaździsta noc
 newtab-wallpaper-suspension-bridge = Szary most wiszący sfotografowany w ciągu dnia
 newtab-wallpaper-sand-dunes = Białe wydmy
 newtab-wallpaper-palm-trees = Sylwetka palm kokosowych przed zachodem słońca
+newtab-wallpaper-blue-flowers = Zbliżenie na kwitnące niebieskie kwiatki
 newtab-wallpaper-forest-trees = Drzewa pokryte mgłą
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
@@ -405,7 +410,7 @@ feature-highlight-wallpaper =
 # “Celestial” referring to astronomy; positioned in or relating to the sky,
 # or outer space as observed in astronomy.
 # Not to be confused with religious definition of the word.
-newtab-wallpaper-category-title-celestial = Niebo
+newtab-wallpaper-category-title-celestial = Astronomiczne
 newtab-wallpaper-celestial-lunar-eclipse = Zaćmienie Księżyca
 newtab-wallpaper-celestial-earth-night = Zdjęcie nocne z niskiej orbity okołoziemskiej
 newtab-wallpaper-celestial-starry-sky = Gwiaździste niebo

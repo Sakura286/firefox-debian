@@ -176,6 +176,13 @@ about-logins-edit-login-os-auth-dialog-message-win = أدخِل معلومات �
 # This message can be seen when attempting to edit a login in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-edit-login-os-auth-dialog-message-macosx = تحرير جلسة الولوج المحفوظة
+# The macOS strings are preceded by the operating system with "Firefox is trying to ".
+# This message can be seen when attempting to disable osauth in about:preferences.
+about-logins-os-auth-dialog-message =
+    { PLATFORM() ->
+        [macos] تغيير إعدادات كلمات السر
+       *[other] يحاول { -brand-short-name } تغيير إعدادات كلمات السر. استخدم الولوج لجهازك للسماح بذلك.
+    }
 # This message can be seen when attempting to edit a login in about:logins on Windows.
 about-logins-edit-login-os-auth-dialog-message2-win = لتحرير كلمة سرك، أدخل بيانات ولوجك بنظام ويندوز. يساعد هذا في حماية أمان حساباتك.
 # This message can be seen when attempting to edit a login in about:logins
@@ -282,6 +289,27 @@ about-logins-confirm-remove-all-sync-dialog-message =
         [few] بهذا تحذف جلسات الولوج المحفوظة في { -brand-short-name } من كلّ الأجهزة المتزامنة مع { -fxaccount-brand-name } لديك. كما سيُزيل أيّ تحذيرات أخرى تظهر هنا عن تسريبات البيانات. لا يمكنك العودة عن هذا الإجراء.
         [many] بهذا تحذف جلسات الولوج المحفوظة في { -brand-short-name } من كلّ الأجهزة المتزامنة مع { -fxaccount-brand-name } لديك. كما سيُزيل أيّ تحذيرات أخرى تظهر هنا عن تسريبات البيانات. لا يمكنك العودة عن هذا الإجراء.
        *[other] بهذا تحذف جلسات الولوج المحفوظة في { -brand-short-name } من كلّ الأجهزة المتزامنة مع { -fxaccount-brand-name } لديك. كما سيُزيل أيّ تحذيرات أخرى تظهر هنا عن تسريبات البيانات. لا يمكنك العودة عن هذا الإجراء.
+    }
+# Checkbox for modal to confirm the removal of saved passwords
+about-logins-confirm-remove-all-dialog-checkbox-label2 =
+    { $count ->
+        [1] نعم، أزل كلمة المرور
+        [zero] نعم، أزل كلمات المرور
+        [one] نعم، أزل كلمة المرور
+        [two] نعم، أزل كلمتي المرور
+        [few] نعم، أزل كلمات المرور
+        [many] نعم، أزل كلمات المرور
+       *[other] نعم، أزل كلمات المرور
+    }
+# Title for modal to confirm the removal of all saved passwords when user is NOT synced
+about-logins-confirm-remove-all-dialog-title2 =
+    { $count ->
+        [zero] أتريد إزالة { $count } كلمة مرور؟
+        [one] أتريد إزالة كلمة المرور؟
+        [two] أتريد إزالة كلمتي المرور؟
+        [few] أتريد إزالة { $count } كلمات مرور؟
+        [many] أتريد إزالة { $count } كلمة مرور؟
+       *[other] أتريد إزالة { $count } كلمة مرور؟
     }
 
 ##
@@ -438,6 +466,7 @@ about-logins-import-report-row-description-modified = حُدّثت جلسة ال
 about-logins-import-report-row-description-added = أُضيفت جلسة ولوج جديدة
 about-logins-import-report-row-description-no-change2 = متكرّر: مطابقة تامة للولوج الحالي
 about-logins-import-report-row-description-modified2 = حُدّثت الولوج الموجودة
+about-logins-import-report-row-description-added2 = أضيفت كلمة مرور جديدة
 about-logins-import-report-row-description-error = خطأ: حقل مفقود
 
 ##

@@ -46,10 +46,6 @@ sidebar-customize-extensions-header = Razširitve za stransko vrstico
 sidebar-customize-firefox-tools-header =
     .label = Orodja za { -brand-product-name(sklon: "tozilnik") }
 sidebar-customize-firefox-settings = Upravljanje nastavitev { -brand-short-name(sklon: "rodilnik") }
-sidebar-position-left =
-    .label = Prikaži na levi
-sidebar-position-right =
-    .label = Prikaži na desni
 sidebar-vertical-tabs =
     .label = Navpični zavihki
 sidebar-settings =
@@ -64,18 +60,9 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Razširi stransko vrstico ob preletu z miško
-sidebar-horizontal-tabs =
-    .label = Vodoravni zavihki
-sidebar-customize-tabs-header =
-    .label = Nastavitve zavihkov
-sidebar-customize-button-header =
-    .label = Gumb stranske vrstice
-sidebar-customize-position-header =
-    .label = Položaj stranske vrstice
-sidebar-visibility-setting-always-show =
-    .label = Razširi ali skrči stransko vrstico
-sidebar-visibility-setting-hide-sidebar =
-    .label = Prikaži ali skrij stransko vrstico
+expand-on-hover-message =
+    .heading = Kmalu: razširitev ob premiku kazalca
+    .message = V eni od prihodnjih posodobitev boste lahko stransko vrstico razširili s premikom kazalca miške.
 
 ## Labels for sidebar context menu items
 
@@ -93,6 +80,12 @@ sidebar-context-menu-bookmark-tab =
     .label = Dodaj zavihek med zaznamke …
 sidebar-context-menu-copy-link =
     .label = Kopiraj povezavo
+sidebar-context-menu-hide-sidebar =
+    .label = Skrij stransko vrstico
+sidebar-context-menu-enable-vertical-tabs =
+    .label = Vklopi navpične zavihke
+sidebar-context-menu-customize-sidebar =
+    .label = Prilagodi stransko vrstico
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
@@ -138,14 +131,16 @@ sidebar-menu-open-bookmarks-tooltip = Odpri zaznamke ({ $shortcut })
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-menu-close-bookmarks-tooltip = Zapri zaznamke ({ $shortcut })
-sidebar-menu-open-ai-chatbot-tooltip = Odpri UI-klepetalnik
-sidebar-menu-close-ai-chatbot-tooltip = Zapri UI-klepetalnik
 
 ## Tooltips displayed over the AI chatbot icon.
 ## Variables:
 ##   $shortcut (String) - The OS specific keyboard shortcut.
 ##   $provider (String) - The name of the AI chatbot provider (if available).
 
+sidebar-menu-open-ai-chatbot-tooltip-generic = Odpri UI-klepetalnik ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = Odpri { $provider } ({ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = Zapri UI-klepetalnik ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = Zapri { $provider } ({ $shortcut })
 
 ## Headings for sidebar menu panels.
 

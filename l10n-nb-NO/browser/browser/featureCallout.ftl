@@ -59,11 +59,41 @@ split-dismiss-button-dont-show-option-label = Ikke vis denne anbefalingen igjen
 split-dismiss-button-show-fewer-option-label = Vis færre anbefalinger
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option-label = Behandle innstillinger
+# Blocks the message from showing again
+split-dismiss-button-dont-show-option =
+    .label = Ikke vis denne anbefalingen igjen
+# Dismisses message and reduces frequency of message
+split-dismiss-button-show-fewer-option =
+    .label = Vis færre anbefalinger
+# Opens about:preferences#general-cfrfeatures
+split-dismiss-button-manage-settings-option =
+    .label = Behandle innstillinger
 
 ## Sidebar Strings
 
 sidebar-button-callout-title = Vis fanetitler i sidestolpen
 sidebar-button-callout-subtitle = Bruk sidestolpeknappen for å utvide sidestolpen, slik at du kan se fanetitler.
+sidebar-button-callout-vertical-tabs = For å vise fanene dine, velg sidestolpe-knappen på verktøylinjen.
+
+## Sidebar Vertical Tabs Strings
+
+vertical-tabs-callout-1-title = Overveldet av for mange faner?
+vertical-tabs-callout-1-cta-button = Prøv vertikale faner
+vertical-tabs-callout-2-cta-button = Prøv nå
+vertical-tabs-callout-2-title = Har du mange faner åpne? Prøv vertikale faner.
+
+## Sidebar Vertical Tabs Pinning Strings
+
+sidebar-pins-callout-title = Mister du oversikten over viktige faner?
+sidebar-pins-callout-subtitle = Prøv å feste dem, noe som holder dem øverst på listen over faner. Høyreklikk på en fane du vil feste, og velg Fest fane.
+sidebar-pins-callout-cta-button = Fest fane
+
+## Sidebar Onboarding Strings
+
+sidebar-customization-callout-1-title = Sidestolpe: stedet for verktøy og faner
+sidebar-customization-callout-callout-button = Tilpass sidestolpe
+sidebar-customization-callout-dismiss-button = Skjul sidestolpe
+sidebar-customization-callout-2-title = Gjør { -brand-product-name }-sidestolpen til din egen
 
 ## Sidebar Callout Survey Strings
 
@@ -94,3 +124,19 @@ sidebar-genai-survey-satisfaction-question = Hvor fornøyd er du med å ha tilga
 sidebar-genai-survey-productive-question =
     I hvilken grad er du enig eller uenig i denne påstanden:<br/>
     "AI-chatboten i sidestolpen hjelper meg å bli mer produktiv"?
+unified-search-callout-title = Bytt mellom søkemotorer
+unified-search-callout-subtitle = Velg det som fungerer best for ditt spesifikke søk.
+unified-search-callout-primary-label = Neste
+unified-search-callout-secondary-label = Ignorer
+unified-search-engines-callout-title = Søk med en snarvei
+unified-search-engines-callout-subtitle = Skriv «@» etterfulgt av et nøkkelord for å søke i historikken, bokmerker, faner eller med en annen søkemotor.
+unified-search-engines-callout-primary-label = Jeg forstår
+actions-callout-title = Fullfør vanlige oppgaver eller få tilgang til grunnleggende innstillinger
+# The user can type "print" and "clear" and a button will appear in the
+# search bar (e.g. Print page) the user can click to initiate the action.
+# These example text inputs correlate to the the following strings
+# (either matching the whole string, or the first word of the string).
+# "print" - quickactions-cmd-print
+# "clear" - quickactions-cmd-clearhistory
+# When localizing, ensure the translations match to ensure the action button appears as expected.
+actions-callout-subtitle = Prøv å skrive en handling som «skriv ut» for å skrive ut en side, eller «tøm» for å fjerne historikken.

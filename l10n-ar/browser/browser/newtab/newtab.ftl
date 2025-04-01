@@ -124,6 +124,9 @@ newtab-menu-section-block = احجب
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow = ألغِ متابعة الموضوع
 
+## Context menu options for sponsored stories and new ad formats on New Tab.
+
+
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
 newtab-privacy-modal-button-done = تمّ
@@ -256,7 +259,6 @@ newtab-pocket-thumbs-down-tooltip =
 # Used to show the user a message upon clicking the thumbs up or down buttons
 newtab-toast-thumbs-up-or-down2 =
     .message = شكرًا لك. ستساعدنا تعليقاتك في تحسين خلاصتك.
-newtab-toast-thumbs-up-or-down = شكرًا لك. ستساعدنا تعليقاتك في تحسين خلاصتك.
 newtab-toast-dismiss-button =
     .title = أهمِل
     .aria-label = أهمِل

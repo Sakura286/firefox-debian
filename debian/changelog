@@ -1,3 +1,18 @@
+firefox (137.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2025-20, also known as:
+    CVE-2025-3028, CVE-2025-3031, CVE-2025-3032, CVE-2025-3029,
+    CVE-2025-3035, CVE-2025-3030, CVE-2025-3034.
+
+  * debian/control*: Bump nss and rustc build dependencies.
+  * debian/browser.dirs.in, debian/browser.links.in, debian/rules: Move
+    desktop icons to /usr/share/icons/hicolor/* and symlink them from
+    /usr/lib/$browser/browser/chrome/icons/default.
+  * debian/browser.install.in: Remove libipcclientcerts.so and libnssckbi.so.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 02 Apr 2025 06:09:15 +0900
+
 firefox (136.0.3-1) unstable; urgency=medium
 
   * New upstream release.

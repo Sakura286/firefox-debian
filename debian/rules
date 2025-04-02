@@ -305,6 +305,7 @@ $(L10N_DH_INSTALL_STAMPS):: stamps/dh_install-l10n-%: stamps/build-l10n-%
 
 stamps/dh_install:: debian/noinstall debian/$($(PRODUCT))-symbolic.svg
 	awk '{print "debian/tmp/" $$1 }' < debian/noinstall | xargs rm -r
+	$(foreach size,16 32 48 64 128,mv debian/tmp/usr/lib/$($(PRODUCT))/browser/chrome/icons/default/default$(size).png debian/$($(PRODUCT))/usr/share/icons/hicolor/$(size)x$(size)/apps/$(PRODUCT).png;)
 	dh_install
 	dh_missing --fail-missing
 

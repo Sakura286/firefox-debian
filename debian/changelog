@@ -1,3 +1,15 @@
+firefox-esr (128.9.0esr-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2025-22, also known as:
+    CVE-2025-3028, CVE-2025-3029, CVE-2025-3030.
+
+  * debian/browser.dirs.in, debian/browser.links.in, debian/rules: Move
+    desktop icons to /usr/share/icons/hicolor/* and symlink them from
+    /usr/lib/$browser/browser/chrome/icons/default. Closes: #1091523.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 02 Apr 2025 05:45:12 +0900
+
 firefox-esr (128.8.0esr-1~deb11u1) bullseye-security; urgency=medium
 
   * Backport to bullseye.

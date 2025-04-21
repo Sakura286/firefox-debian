@@ -25,6 +25,8 @@ return-to-amo-subtitle = Wjelicnje, maśo { -brand-short-name }
 return-to-amo-addon-title = Wobstarajśo se něnto <img data-l10n-name="icon"/> <b>{ $addon-name }</b>.
 return-to-amo-add-extension-label = Rozšyrjenje pśidaś
 return-to-amo-add-theme-label = Drastwu pśidaś
+return-to-amo-theme-install-complete-label = Drastwa jo instalěrowana
+return-to-amo-extension-install-complete-label = Rozšyrjenje jo instalěrowane
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
@@ -451,7 +453,6 @@ tab-groups-onboarding-create-group-no-alltabs-button-title = Pytajśo za swójim
 tab-groups-onboarding-saved-groups-title-2 = Gaž kupku rejtarikow zacynjaśo, móžośo ju how kuždy cas zasej wócyniś.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Pytajśo za swójimi zacynjonymi kupkami, aby je w adresowem pólu namakał.
 tab-groups-onboarding-session-restore-title = Wócyńśo zasej swóje kupki rejtarikow how kuždy cas.
-tab-groups-onboarding-saved-groups-title = Jolic kupku rejtarikow zacynjaśo, móžośo ju how kuždy cas zasej wócyniś.
 tab-groups-onboarding-dismiss = W pórěźe
 
 ## Multi Profiles feature onboarding messages

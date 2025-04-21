@@ -332,6 +332,9 @@ quickactions-cmd-addons2 = tilføjelser
 quickactions-bookmarks2 = Håndter bogmærker
 quickactions-cmd-bookmarks = bogmærker
 # Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = Ryd seneste historik
+quickactions-cmd-clearrecenthistory = ryd seneste historik, historik
+# Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Ryd historik
 quickactions-cmd-clearhistory = ryd historik
 # Opens about:downloads page
@@ -340,8 +343,18 @@ quickactions-cmd-downloads = hentede filer, filhentninger
 # Opens about:addons page in the extensions section
 quickactions-extensions = Håndter udvidelser
 quickactions-cmd-extensions = udvidelser
+# Opens Firefox View
+quickactions-firefoxview = Åbn { -firefoxview-brand-name }
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = åbn { -firefoxview-brand-name }, { -firefoxview-brand-name }, åbn view, view
+# Opens SUMO home page
+quickactions-help = Hjælp til { -brand-product-name }
+quickactions-cmd-help = hjælp, support
 # Opens the devtools web inspector
 quickactions-inspector2 = Åbn udviklerværktøj
+quickactions-cmd-inspector2 = inspektør, udviklerværktøj, værktøj til udviklere
 quickactions-cmd-inspector = inspektør, udviklerværktøj
 # Opens about:logins
 quickactions-logins2 = Håndter adgangskoder
@@ -366,6 +379,7 @@ quickactions-restart = Genstart { -brand-short-name }
 quickactions-cmd-restart = genstart
 # Opens the screenshot tool
 quickactions-screenshot3 = Tag et skærmbillede
+quickactions-cmd-screenshot2 = skærmbillede, tag et skærmbillede
 quickactions-cmd-screenshot = skærmbillede
 # Opens about:preferences
 quickactions-settings2 = Håndter indstillinger
@@ -378,6 +392,7 @@ quickactions-update = Opdater { -brand-short-name }
 quickactions-cmd-update = opdater
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Vis sidens kildekode
+quickactions-cmd-viewsource2 = vis kildekode, kildekode, kildekode for webside
 quickactions-cmd-viewsource = vis kildekode, kildekode
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -734,7 +749,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = Søg denne gang med:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Søgeindstillinger
-urlbar-searchmode-popup-search-settings = Søgeindstillinger
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.

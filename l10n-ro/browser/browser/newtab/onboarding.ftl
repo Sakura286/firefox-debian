@@ -88,7 +88,7 @@ onboarding-live-language-waiting-button = Se obțin limbile disponibile…
 onboarding-live-language-installing = Se instalează pachetul lingvistic pentru { $negotiatedLanguage }…
 mr2022-onboarding-live-language-switch-to = Comută pe { $negotiatedLanguage }
 mr2022-onboarding-live-language-continue-in = Continuă în { $appLanguage }
-onboarding-live-language-secondary-cancel-download = Renunță
+onboarding-live-language-secondary-cancel-download = Anulează
 onboarding-live-language-skip-button-label = Omite
 
 ## Firefox 100 Thank You screens
@@ -213,6 +213,10 @@ onboarding-easy-setup-security-and-privacy-title = Ne place să te protejăm
 
 ## Multi Profiles feature onboarding messages
 
+multi-profile-spotlight-title = Fă cunoștință cu profilurile { -brand-product-name }
+multi-profile-spotlight-cta = Creează un profil
+multi-profile-callout-title = Creează profiluri diferite pentru muncă și distracție
+multi-profile-callout-cta = Creează un profil
 
 ## Desktop to Mobile Adoption feature callout strings
 

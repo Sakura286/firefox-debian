@@ -7,6 +7,8 @@ profile-window-body = Тамошобинии худро барои фаъоли�
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Интихоб кардани профил ҳангоми кушодани «{ -brand-short-name }»
+# This subcopy appears below the checkbox when it is unchecked
+profile-window-checkbox-subcopy = «{ -brand-short-name }» профилеро мекушояд, ки шумо дар навбати охирин истифода кардед.
 profile-window-create-profile = Эҷод кардани профил
 profile-card-edit-button =
     .title = Таҳрир кардани профил
@@ -29,11 +31,9 @@ edit-profile-page-header = Таҳрир кардани профили худ
 edit-profile-page-profile-name-label = Номи профил
 edit-profile-page-theme-header-2 =
     .label = Мавзуъ
-edit-profile-page-theme-header = Мавзуъ
 edit-profile-page-explore-themes = Дидани мавзуъҳои бештар
 edit-profile-page-avatar-header-2 =
     .label = Аватар
-edit-profile-page-avatar-header = Аватар
 edit-profile-page-delete-button =
     .label = Нест кардан
 edit-profile-page-no-name = Ин профилро номгузорӣ кунед, то тавонед онро дертар ба осонӣ пайдо кунед. Шумо метавонед номро дар вақти дилхоҳ иваз намоед.
@@ -98,6 +98,20 @@ profiles-light-theme = Равшан
 profiles-dark-theme = Торик
 # The default system theme
 profiles-system-theme = Низом
+# This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-marigold-theme-2 = Аббосии зард
+# This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-lavender-theme-2 = Лавандаи камранг
+# This light theme features very pale green tones. Its name evokes the color of pale green mint ice cream. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-lichen-theme-2 = Пудинаи сабз
+# This light theme features various shades of pink ranging from pale to bold. Its name evokes the color of a pink magnolia flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-magnolia-theme-2 = Магнолияи гулобӣ
+# Ocean blue is a dark theme that features very dark blues and black. Its name evokes the color of the deep ocean water. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-ocean-theme-2 = Кабуди уқёнусӣ
+# This dark theme features warm oranges, dark mahogany browns, and earthy red/brown colors. The name evokes the earthy colors of brick masonry. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-terracotta-theme-2 = Хишти сурх
+# This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-moss-theme-2 = Ушнаи сабз
 
 ## Alternative text for default profile icons
 

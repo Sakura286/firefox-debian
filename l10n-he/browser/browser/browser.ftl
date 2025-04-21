@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = ניהול { -firefox-suggest-brand-name }
     .accesskey = נ
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = דיווח על מיקום לא מדויק
+urlbar-result-menu-show-less-frequently =
+    .label = להציג בתדירות נמוכה יותר
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = לא להציג הצעות מזג אוויר
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = תודה על המשוב שלך
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = תודה על המשוב שלך. לא יוצגו עוד הצעות מזג אוויר.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -332,6 +349,9 @@ quickactions-cmd-addons2 = הרחבות, תוספות, תוספים
 quickactions-bookmarks2 = ניהול סימניות
 quickactions-cmd-bookmarks = סימניות, מועדפים
 # Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = ניקוי היסטוריה אחרונה
+quickactions-cmd-clearrecenthistory = ניקוי היסטוריה אחרונה, מחק היסטוריה, למחוק היסטוריה, מחיקת היסטוריה, היסטוריה
+# Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = מחיקת היסטוריה
 quickactions-cmd-clearhistory = מחיקת היסטוריה, ניקוי היסטוריה, מחק היסטוריה, נקה היסטוריה, למחוק היסטוריה, לנקות היסטוריה
 # Opens about:downloads page
@@ -340,8 +360,18 @@ quickactions-cmd-downloads = הורדות
 # Opens about:addons page in the extensions section
 quickactions-extensions = ניהול הרחבות
 quickactions-cmd-extensions = הרחבות, תוספות, תוספים
+# Opens Firefox View
+quickactions-firefoxview = פתיחת { -firefoxview-brand-name }
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = פתיחת { -firefoxview-brand-name }, לפתוח את { -firefoxview-brand-name }, לפתוח את view, view
+# Opens SUMO home page
+quickactions-help = עזרה עבור { -brand-product-name }
+quickactions-cmd-help = עזרה, תמיכה
 # Opens the devtools web inspector
 quickactions-inspector2 = פתיחת כלי פיתוח
+quickactions-cmd-inspector2 = מפקח, inspector, כלי פיתוח, כלי מפתחים, devtools, dev tools
 quickactions-cmd-inspector = מפקח, inspector, כלי פיתוח, כלי מפתח, devtools
 # Opens about:logins
 quickactions-logins2 = ניהול ססמאות
@@ -366,6 +396,7 @@ quickactions-restart = הפעלת { -brand-short-name } מחדש
 quickactions-cmd-restart = הפעלה מחדש, הפעל מחדש, להפעיל מחדש
 # Opens the screenshot tool
 quickactions-screenshot3 = צילום מסך
+quickactions-cmd-screenshot2 = צילום מסך, screenshot, לקיחת צילום מסך, צלם את המסך
 quickactions-cmd-screenshot = צילום מסך, צלם מסך, לצלם מסך, לצלם את המסך, לקחת צילום מסך
 # Opens about:preferences
 quickactions-settings2 = ניהול הגדרות
@@ -378,6 +409,7 @@ quickactions-update = עדכון { -brand-short-name }
 quickactions-cmd-update = עדכון, עדכן, לעדכן
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = הצגת מקור הדף
+quickactions-cmd-viewsource2 = הצגת מקור, הצג מקור, מקור, מקור הדף
 quickactions-cmd-viewsource = הצגת קוד מקור, הצג קוד מקור, להציג קוד מקור, קוד מקור, מקור
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -731,7 +763,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = הפעם לחפש באמצעות:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = הגדרות חיפוש
-urlbar-searchmode-popup-search-settings = הגדרות חיפוש
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.

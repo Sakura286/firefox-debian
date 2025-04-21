@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = { -firefox-suggest-brand-name } yönet
     .accesskey = n
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = Hatalı konum bildir
+urlbar-result-menu-show-less-frequently =
+    .label = Daha az göster
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = Hava durumu önerilerini gösterme
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = Geri bildiriminiz için teşekkürler
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = Geri bildiriminiz için teşekkür ederiz. Artık hava durumu önerilerini görmeyeceksiniz.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -332,6 +349,9 @@ quickactions-cmd-addons2 = eklentiler
 quickactions-bookmarks2 = Yer imlerini yönet
 quickactions-cmd-bookmarks = yer imleri
 # Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = Yakın geçmişi temizle
+quickactions-cmd-clearrecenthistory = yakın geçmişi temizle, geçmiş
+# Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Geçmişi temizle
 quickactions-cmd-clearhistory = geçmişi temizle
 # Opens about:downloads page
@@ -340,8 +360,18 @@ quickactions-cmd-downloads = indirilenler
 # Opens about:addons page in the extensions section
 quickactions-extensions = Uzantıları yönet
 quickactions-cmd-extensions = uzantılar
+# Opens Firefox View
+quickactions-firefoxview = { -firefoxview-brand-name }’u aç
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = { -firefoxview-brand-name }’u aç, { -firefoxview-brand-name }, view’u aç, view
+# Opens SUMO home page
+quickactions-help = { -brand-product-name } yardımı
+quickactions-cmd-help = yardım, destek
 # Opens the devtools web inspector
 quickactions-inspector2 = Geliştirici araçlarını aç
+quickactions-cmd-inspector2 = denetçi, geliştirici araçları, inspector, devtools, dev tools
 quickactions-cmd-inspector = denetçi, geliştirici araçları
 # Opens about:logins
 quickactions-logins2 = Parolaları yönet
@@ -366,6 +396,7 @@ quickactions-restart = { -brand-short-name } tarayıcısını yeniden başlat
 quickactions-cmd-restart = yeniden başlat
 # Opens the screenshot tool
 quickactions-screenshot3 = Ekran görüntüsü al
+quickactions-cmd-screenshot2 = ekran görüntüsü al
 quickactions-cmd-screenshot = ekran görüntüsü
 # Opens about:preferences
 quickactions-settings2 = Ayarları yönet
@@ -378,6 +409,7 @@ quickactions-update = { -brand-short-name } tarayıcısını güncelle
 quickactions-cmd-update = güncelle
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Sayfa kaynağını göster
+quickactions-cmd-viewsource2 = kaynağı göster, kaynak, sayfa kaynağı
 quickactions-cmd-viewsource = kaynağı görüntüle, kaynak
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -733,7 +765,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = Burada ara:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Arama ayarları
-urlbar-searchmode-popup-search-settings = Arama ayarları
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.

@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = { -firefox-suggest-brand-name } zastojaś
     .accesskey = z
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = Njedokradne stojnišćo k wěsći daś
+urlbar-result-menu-show-less-frequently =
+    .label = Mjenjej cesto pokazaś
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = Wjedrowe daty njepokazaś
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = Źěkujomy se za waš komentar
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = Wjeliki źěk za waš komentar. Njebuźośo wěcej wjedrowe daty wiźeś.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -332,6 +349,9 @@ quickactions-cmd-addons2 = dodanki
 quickactions-bookmarks2 = Cytańske znamjenja zastojaś
 quickactions-cmd-bookmarks = cytańske znamjenja
 # Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = Aktualnu historiju wuprozniś
+quickactions-cmd-clearrecenthistory = Aktualnu historiju wuprozniś, historija
+# Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Historiju wuprozniś
 quickactions-cmd-clearhistory = historiju wuprozniś
 # Opens about:downloads page
@@ -340,8 +360,18 @@ quickactions-cmd-downloads = ześěgnjenja
 # Opens about:addons page in the extensions section
 quickactions-extensions = Rozšyrjenja zastojaś
 quickactions-cmd-extensions = rozšyrjenja
+# Opens Firefox View
+quickactions-firefoxview = { -firefoxview-brand-name } wócyniś
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = { -firefoxview-brand-name } wócyniś, { -firefoxview-brand-name }, view wócyniś, view
+# Opens SUMO home page
+quickactions-help = Pomoc { -brand-product-name }
+quickactions-cmd-help = pomoc, pódpěra
 # Opens the devtools web inspector
 quickactions-inspector2 = Wuwijaŕske rědy wócyniś
+quickactions-cmd-inspector2 = inspektor, wuwijaŕske rědy, devtools
 quickactions-cmd-inspector = inspektor, wuwijaŕske rědy
 # Opens about:logins
 quickactions-logins2 = Gronidła zastojaś
@@ -366,6 +396,7 @@ quickactions-restart = { -brand-short-name } znowego startowaś
 quickactions-cmd-restart = znowego startowaś
 # Opens the screenshot tool
 quickactions-screenshot3 = Foto wobrazowki cyniś
+quickactions-cmd-screenshot2 = foto wobrazowki, foto wobrazowki gótowaś
 quickactions-cmd-screenshot = foto wobrazowki
 # Opens about:preferences
 quickactions-settings2 = Nastajenja zastojaś
@@ -378,6 +409,7 @@ quickactions-update = { -brand-short-name } aktualizěrowaś
 quickactions-cmd-update = aktualizěrowaś
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Žrědłowy tekst boka pokazaś
+quickactions-cmd-viewsource2 = žrědło pokazaś, žrědło, žrědło boka
 quickactions-cmd-viewsource = žrědło pokazaś, žrědło
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -742,7 +774,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = Tenraz pytaś z:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Pytańske nastajenja
-urlbar-searchmode-popup-search-settings = Pytańske nastajenja
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.

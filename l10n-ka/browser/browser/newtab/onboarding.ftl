@@ -25,6 +25,8 @@ return-to-amo-subtitle = მშვენიერია, თქვენ უკ�
 return-to-amo-addon-title = ახლა, მოდით დავამატოთ <img data-l10n-name="icon"/> <b>{ $addon-name }</b>.
 return-to-amo-add-extension-label = გაფართოების დამატება
 return-to-amo-add-theme-label = დაამატეთ გაფორმება
+return-to-amo-theme-install-complete-label = თემა ჩადგმულია
+return-to-amo-extension-install-complete-label = გაფართოება ჩადგმულია
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
@@ -451,7 +453,6 @@ tab-groups-onboarding-create-group-no-alltabs-button-title = მონახე�
 tab-groups-onboarding-saved-groups-title-2 = ჩანართის ჯგუფი დახურვის შემთხვევაში, აქედან შეგეძლებათ კვლავ გახსნათ ნებისმიერ დროს.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = მონახეთ დახურული ჯგუფები მისამართების ველში მოძიებით.
 tab-groups-onboarding-session-restore-title = კვლავ გახსენით აქედან თქვენი ჩანართების ჯგუფები ნებისმიერ დროს.
-tab-groups-onboarding-saved-groups-title = ჩანართის ჯგუფი დახურვის შემთხვევაში, აქედან შეგეძლებათ კვლავ გახსნათ ნებისმიერ დროს.
 tab-groups-onboarding-dismiss = კარგი
 
 ## Multi Profiles feature onboarding messages

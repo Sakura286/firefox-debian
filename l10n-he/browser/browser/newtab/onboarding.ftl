@@ -25,6 +25,8 @@ return-to-amo-subtitle = מצוין, השגת לך את { -brand-short-name }
 return-to-amo-addon-title = כעת הבה נשיג לך את <img data-l10n-name="icon"/> <b>{ $addon-name }</b>.
 return-to-amo-add-extension-label = הוספת ההרחבה
 return-to-amo-add-theme-label = הוספת ערכת הנושא
+return-to-amo-theme-install-complete-label = ערכת הנושא הותקנה
+return-to-amo-extension-install-complete-label = ההרחבה הותקנה
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
@@ -406,7 +408,6 @@ tab-groups-onboarding-create-group-no-alltabs-button-title = ניתן למצוא
 tab-groups-onboarding-saved-groups-title-2 = לאחר סגירת קבוצת לשוניות, באפשרותך לפתוח אותה מחדש כאן בכל עת.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = ניתן למצוא את הקבוצות הסגורות שלך על־ידי חיפושן בשורת הכתובת.
 tab-groups-onboarding-session-restore-title = ניתן לפתוח את קבוצות הלשוניות שלך כאן בכל עת.
-tab-groups-onboarding-saved-groups-title = לאחר סגירת קבוצת לשוניות, באפשרותך לפתוח אותה מחדש כאן בכל עת.
 tab-groups-onboarding-dismiss = אישור
 
 ## Multi Profiles feature onboarding messages

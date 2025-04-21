@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = 管理 { -firefox-suggest-brand-name }
     .accesskey = M
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = 报告位置不准确
+urlbar-result-menu-show-less-frequently =
+    .label = 减少显示
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = 不再显示天气建议
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = 感谢反馈
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = 感谢反馈，天气建议将不再显示。
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -332,6 +349,9 @@ quickactions-cmd-addons2 = 附加组件
 quickactions-bookmarks2 = 管理书签
 quickactions-cmd-bookmarks = 书签, bookmarks
 # Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = 清除最近的历史记录
+quickactions-cmd-clearrecenthistory = 清除最近的历史记录, 历史记录
+# Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = 清除历史
 quickactions-cmd-clearhistory = 清除历史, clear history
 # Opens about:downloads page
@@ -339,9 +359,19 @@ quickactions-downloads2 = 查看下载
 quickactions-cmd-downloads = 下载, downloads
 # Opens about:addons page in the extensions section
 quickactions-extensions = 管理扩展
-quickactions-cmd-extensions = 扩展
+quickactions-cmd-extensions = 扩展, extensions
+# Opens Firefox View
+quickactions-firefoxview = 打开 { -firefoxview-brand-name }
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = 打开 { -firefoxview-brand-name }, { -firefoxview-brand-name }, 打开 view, view
+# Opens SUMO home page
+quickactions-help = { -brand-product-name } 帮助
+quickactions-cmd-help = 帮助, 支持
 # Opens the devtools web inspector
 quickactions-inspector2 = 打开开发者工具
+quickactions-cmd-inspector2 = 检查器, 开发者工具, inspector, devtools, dev tools
 quickactions-cmd-inspector = 查看器, 开发工具, inspector, devtools
 # Opens about:logins
 quickactions-logins2 = 管理密码
@@ -366,6 +396,7 @@ quickactions-restart = 重启 { -brand-short-name }
 quickactions-cmd-restart = 重新启动, 重启, restart
 # Opens the screenshot tool
 quickactions-screenshot3 = 截图
+quickactions-cmd-screenshot2 = 截图, 截屏, 屏幕截图, screenshot, take a screenshot
 quickactions-cmd-screenshot = 截图, screenshot
 # Opens about:preferences
 quickactions-settings2 = 管理设置
@@ -378,6 +409,7 @@ quickactions-update = 更新 { -brand-short-name }
 quickactions-cmd-update = 更新, update
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = 查看页面源代码
+quickactions-cmd-viewsource2 = 查看源代码, 源代码, 页面源代码, 查看源码, 源码, 页面源码, view source, source, page source
 quickactions-cmd-viewsource = 查看源代码, 源代码, view source, source
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -727,7 +759,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = 本次搜索使用：
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = 搜索设置
-urlbar-searchmode-popup-search-settings = 搜索设置
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -787,7 +818,7 @@ urlbar-result-menu-trending-why =
     .accesskey = W
 # A message that replaces a result when the user dismisses all suggestions of a
 # particular type.
-urlbar-trending-dismissal-acknowledgment = 感谢反馈，您将不会再看到热门搜索。
+urlbar-trending-dismissal-acknowledgment = 感谢反馈，热门搜索将不再显示。
 
 ## Reader View toolbar buttons
 

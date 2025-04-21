@@ -29,11 +29,9 @@ edit-profile-page-header = Përpunoni profilin tuaj
 edit-profile-page-profile-name-label = Emër profili
 edit-profile-page-theme-header-2 =
     .label = Temë
-edit-profile-page-theme-header = Temë
 edit-profile-page-explore-themes = Eksploroni më tepër tema
 edit-profile-page-avatar-header-2 =
     .label = Avatar
-edit-profile-page-avatar-header = Avatar
 edit-profile-page-delete-button =
     .label = Fshije
 edit-profile-page-no-name = I vini emër këtij profili, për t’ju ndihmuar ta gjeni më vonë. Riemërtojeni kur të doni.
@@ -98,6 +96,18 @@ profiles-light-theme = E çelët
 profiles-dark-theme = E errët
 # The default system theme
 profiles-system-theme = Sistem
+# This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-marigold-theme-2 = E verdhë kashte
+# This light theme features very pale green tones. Its name evokes the color of pale green mint ice cream. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-lichen-theme-2 = E gjelbër mendre
+# This light theme features various shades of pink ranging from pale to bold. Its name evokes the color of a pink magnolia flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-magnolia-theme-2 = E trëndafiltë e çelët
+# Ocean blue is a dark theme that features very dark blues and black. Its name evokes the color of the deep ocean water. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-ocean-theme-2 = Blu oqeani
+# This dark theme features warm oranges, dark mahogany browns, and earthy red/brown colors. The name evokes the earthy colors of brick masonry. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-terracotta-theme-2 = Bojëtulle
+# This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-moss-theme-2 = E gjelbër myshku
 
 ## Alternative text for default profile icons
 

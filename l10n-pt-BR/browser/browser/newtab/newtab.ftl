@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = Excluir do { -pocket-brand-name }
 newtab-menu-archive-pocket = Arquivar no { -pocket-brand-name }
 newtab-menu-show-privacy-info = Nossos patrocinadores e sua privacidade
 newtab-menu-about-fakespot = Informações sobre o { -fakespot-brand-name }
+newtab-menu-report-content = Relatar este conteúdo
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Bloquear
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = Deixar de seguir o tópico
 
 newtab-menu-manage-sponsored-content = Gerenciar conteúdo patrocinado
 newtab-menu-our-sponsors-and-your-privacy = Nossos patrocinadores e sua privacidade
+newtab-menu-report-this-ad = Relatar este anúncio
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -504,9 +506,6 @@ newtab-section-unblock-button = Desbloquear
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = Tem certeza de que quer bloquear esta seção?
-newtab-section-confirm-block-section-p2 = A seção bloqueada não aparecerá mais no seu canal de informações.
-newtab-section-block-section-button = Bloquear esta seção
 newtab-section-cancel-button = Agora não
 newtab-section-confirm-block-topic-p1 = Tem certeza que quer bloquear este tópico?
 newtab-section-confirm-block-topic-p2 = Tópicos bloqueados não aparecerão mais no seu canal de informações.
@@ -520,10 +519,33 @@ newtab-section-mangage-topics-title = Tópicos
 newtab-section-manage-topics-button-v2 =
     .label = Gerenciar tópicos
 newtab-section-mangage-topics-followed-topics = Seguido
-newtab-section-mangage-topics-button =
-    .label = Tópicos seguidos e bloqueados
-newtab-section-mangage-topics-followed-topics-subtitle = Tópicos seguidos
 newtab-section-mangage-topics-followed-topics-empty-state = Você ainda não seguiu nenhum tópico.
 newtab-section-mangage-topics-blocked-topics = Bloqueado
-newtab-section-mangage-topics-blocked-topics-subtitle = Tópicos bloqueados
 newtab-section-mangage-topics-blocked-topics-empty-state = Você ainda não bloqueou nenhum tópico.
+newtab-custom-wallpaper-title = Agora você pode usar fundos de tela personalizados
+# 'Make firefox yours" means to customize or personalize
+newtab-custom-wallpaper-subtitle = Envie seu próprio fundo de tela ou escolha uma cor personalizada para deixar o { -brand-product-name } do seu jeito.
+newtab-custom-wallpaper-cta = Experimentar
+
+## Strings for reporting ads and content
+
+newtab-report-content-why-reporting-this =
+    .label = Por que você está relatando isto?
+newtab-report-ads-reason-not-interested =
+    .label = Não estou interessado
+newtab-report-ads-reason-inappropriate =
+    .label = É inapropriado
+newtab-report-ads-reason-seen-it-too-many-times =
+    .label = Já vi isso demais.
+newtab-report-content-wrong-category =
+    .label = Categoria errada
+newtab-report-content-outdated =
+    .label = Desatualizado
+newtab-report-content-inappropriate-offensive =
+    .label = Impróprio ou ofensivo
+newtab-report-content-spam-misleading =
+    .label = Spam ou enganoso
+newtab-report-cancel = Cancelar
+newtab-report-submit = Enviar
+newtab-toast-thanks-for-feedback =
+    .message = Obrigado por seu relato.

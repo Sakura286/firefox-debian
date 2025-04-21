@@ -25,6 +25,8 @@ return-to-amo-subtitle = Bagus, Anda mendapat { -brand-short-name }
 return-to-amo-addon-title = Sekarang dapatkan <img data-l10n-name="icon"/><b>{ $addon-name }</b>.
 return-to-amo-add-extension-label = Tambahkan Ekstensi
 return-to-amo-add-theme-label = Tambahkan Tema
+return-to-amo-theme-install-complete-label = Tema terpasang
+return-to-amo-extension-install-complete-label = Ekstensi terpasang
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
@@ -450,7 +452,6 @@ tab-groups-onboarding-create-group-no-alltabs-button-title = Temukan grup Anda d
 tab-groups-onboarding-saved-groups-title-2 = Saat Anda menutup grup tab, Anda dapat membukanya kembali di sini kapan saja.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Temukan grup tertutup Anda dengan mencarinya di bilah alamat.
 tab-groups-onboarding-session-restore-title = Buka kembali grup tab Anda di sini kapan saja.
-tab-groups-onboarding-saved-groups-title = Jika Anda menutup grup tab, Anda dapat membukanya kembali di sini kapan saja.
 tab-groups-onboarding-dismiss = Oke
 
 ## Multi Profiles feature onboarding messages

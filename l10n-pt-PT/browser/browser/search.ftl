@@ -34,6 +34,13 @@ removed-search-engine-message = <strong>O seu motor de pesquisa padrão foi alte
 removed-search-engine-message2 = <strong>O seu motor de pesquisa padrão foi alterado.</strong> O { $oldEngine } não está mais disponível como motor de pesquisa padrão no { -brand-short-name }. O { $newEngine } é agora o seu motor de pesquisa padrão. Para mudar para outro motor de pesquisa padrão, vá às configurações.
 remove-search-engine-button = OK
 
+## Infobar shown when default search engine is reset due to an issue reading the settings file.
+## Variables
+## $newEngine (String) - the name of the new default search engine.
+
+reset-search-settings-message = Devido a um problema técnico, o seu motor de pesquisa predefinido foi alterado para o { $newEngine }. Para alterar o motor de pesquisa predefinido, aceda às definições.
+reset-search-settings-button = Ok
+
 ## Infobar shown when user is prompted to install search engine.
 ## Variables
 ## $engineName (String) - the name of the search engine to install.

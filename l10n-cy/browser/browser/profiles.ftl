@@ -7,6 +7,8 @@ profile-window-body = Cadwch eich pori gwaith a phersonol, gan gynnwys pethau fe
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Dewiswch broffil pan fydd { -brand-short-name } yn agor
+# This subcopy appears below the checkbox when it is unchecked
+profile-window-checkbox-subcopy = Bydd { -brand-short-name } yn agor i'ch proffil a ddefnyddiwyd yn fwyaf diweddar.
 profile-window-create-profile = Crëwch broffil
 profile-card-edit-button =
     .title = Golygu proffil
@@ -29,11 +31,9 @@ edit-profile-page-header = Golygu eich proffil
 edit-profile-page-profile-name-label = Enw proffil
 edit-profile-page-theme-header-2 =
     .label = Thema
-edit-profile-page-theme-header = Thema
 edit-profile-page-explore-themes = Edrych ar ragor o themâu
 edit-profile-page-avatar-header-2 =
     .label = Afatar
-edit-profile-page-avatar-header = Afatar
 edit-profile-page-delete-button =
     .label = Dileu
 edit-profile-page-no-name = Rhowch enw i'r proffil hwn i'ch helpu i ddod o hyd iddo yn nes ymlaen. Gallwch ei ail-enwi ef unrhyw bryd.
@@ -98,6 +98,20 @@ profiles-light-theme = Golau
 profiles-dark-theme = Tywyll
 # The default system theme
 profiles-system-theme = System
+# This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-marigold-theme-2 = Melyn llachar
+# This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-lavender-theme-2 = Lafant golau
+# This light theme features very pale green tones. Its name evokes the color of pale green mint ice cream. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-lichen-theme-2 = Gwyrdd mintys
+# This light theme features various shades of pink ranging from pale to bold. Its name evokes the color of a pink magnolia flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-magnolia-theme-2 = Pinc magnolia
+# Ocean blue is a dark theme that features very dark blues and black. Its name evokes the color of the deep ocean water. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-ocean-theme-2 = Cefnfor glas
+# This dark theme features warm oranges, dark mahogany browns, and earthy red/brown colors. The name evokes the earthy colors of brick masonry. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-terracotta-theme-2 = Coch brics
+# This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-moss-theme-2 = Gwyrdd mwsogl
 
 ## Alternative text for default profile icons
 

@@ -34,6 +34,13 @@ removed-search-engine-message = <strong>Waša standardna pytnica jo se změniła
 removed-search-engine-message2 = <strong>Waša standardna pytnica jo se změniła.</strong> { $oldEngine } njejo wěcej ako standardna pytnica w { -brand-short-name } k dispoziciji. { $newEngine } jo něnto waša standardna pytnica. Aby standardnu pytnicu změnił, źiśo do nastajenjow.
 remove-search-engine-button = W pórěźe
 
+## Infobar shown when default search engine is reset due to an issue reading the settings file.
+## Variables
+## $newEngine (String) - the name of the new default search engine.
+
+reset-search-settings-message = Techniskego problema dla jo se standardna pytnica slědk do { $newEngine } změniła. Źiśo k nastajenjam, aby standardnu pytnicu změnił.
+reset-search-settings-button = W pórěźe
+
 ## Infobar shown when user is prompted to install search engine.
 ## Variables
 ## $engineName (String) - the name of the search engine to install.

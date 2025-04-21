@@ -34,10 +34,17 @@ removed-search-engine-message = <strong>Ձեր սկզբնադիր որոնիչը
 removed-search-engine-message2 = <strong>Ձեր որոնիչը համակարգը փոխվել է:</strong> { $oldEngine }-ն այլևս չի հանդիսանում սկզբնադիր որոնիչ { -brand-short-name }-ում: { $newEngine }-ն այժմ Ձեր սկզբնադիր որոնիչն է: Որոնիչը մեկ այլով փոխելու համար՝ գնացեք կարգավորումներ:
 remove-search-engine-button = Լավ
 
+## Infobar shown when default search engine is reset due to an issue reading the settings file.
+## Variables
+## $newEngine (String) - the name of the new default search engine.
+
+
 ## Infobar shown when user is prompted to install search engine.
 ## Variables
 ## $engineName (String) - the name of the search engine to install.
 
+install-search-engine-add = Հավելել
+install-search-engine-no = Ոչ
 
 ## These strings are used for the add engine dialog when adding a custom search engine
 ## in settings or when adding an HTML form as a search engine.
@@ -47,6 +54,7 @@ add-engine-window =
     .style = min-width: 32em;
 add-engine-button = Ավելացնել հարմարեցված որոնիչ
 add-engine-name = Որոնիչի անունը
+add-engine-keyword = Հիմնաբառ
 add-engine-url = Որոնիչի URL, օգտագործեք %s-ը որոնման եզրույթի փոխարեն
 add-engine-dialog =
     .buttonlabelaccept = Հավելել որոնիչը

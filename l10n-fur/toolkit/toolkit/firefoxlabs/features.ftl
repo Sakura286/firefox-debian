@@ -33,3 +33,11 @@ experimental-features-contextual-password-manager-description = Dopre lis tôs p
 experimental-features-custom-wallpaper =
     .label = Sielç un fonts o un colôr personalizât pe pagjine Gnove schede
 experimental-features-custom-wallpaper-description = Cjame il to fondâl o sielç un colôr personalizât pal fonts des gnovis schedis.
+# Link Previews with AI
+experimental-features-link-previews =
+    .label = Anteprimis dai colegaments
+experimental-features-link-previews-description =
+    { PLATFORM() ->
+        [macos] Par vê plui informazions suntune pagjine web prime di fâ clic, passe il mouse parsore di un colegament e frache Maiusc (⇧) plui Opzion (⌥) o Alt. Lis anteprimis a puedin includi detais come il titul e il timp di leture. Par cualchi pagjine web, la IA e pues ancje lei il test de pagjine e creâ une liste cui ponts significatîfs. La IA e je perfezionade par lei e gjenerâ tescj par inglês. Par dâ prioritât ae tô riservatece, la IA e ven eseguide in locâl sul to computer. <a data-l10n-name="connect">Condivît la tô opinion</a>
+       *[other] Par vê plui informazions suntune pagjine web prime di fâ clic, passe il mouse parsore di un colegament e frache Maiusc + Alt. Lis anteprimis a puedin includi detais come il titul e il timp di leture. Par cualchi pagjine web, la IA e pues ancje lei il test de pagjine e creâ une liste cui ponts significatîfs. La IA e je perfezionade par lei e gjenerâ tescj par inglês. Par dâ prioritât ae tô riservatece, la IA e ven eseguide in locâl sul to computer. <a data-l10n-name="connect">Condivît la tô opinion</a>
+    }

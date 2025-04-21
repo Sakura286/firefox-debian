@@ -54,12 +54,6 @@ fx-view-discoverability-secondary-button-label = Tutup
 ## Split Dismiss Button Labels
 
 # Blocks the message from showing again
-split-dismiss-button-dont-show-option-label = Jangan tampilkan rekomendasi ini lagi
-# Dismisses message and reduces frequency of message
-split-dismiss-button-show-fewer-option-label = Tampilkan lebih sedikit rekomendasi
-# Opens about:preferences#general-cfrfeatures
-split-dismiss-button-manage-settings-option-label = Kelola pengaturan
-# Blocks the message from showing again
 split-dismiss-button-dont-show-option =
     .label = Jangan tampilkan rekomendasi ini lagi
 # Dismisses message and reduces frequency of message
@@ -68,6 +62,9 @@ split-dismiss-button-show-fewer-option =
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option =
     .label = Kelola pengaturan
+# Accessibility label for dropdown menu button
+split-dismiss-button-default-label =
+    .title = Opsi lainnya
 
 ## Sidebar Strings
 
@@ -141,6 +138,6 @@ actions-callout-title = Selesaikan tugas umum atau akses pengaturan dasar
 # These example text inputs correlate to the the following strings
 # (either matching the whole string, or the first word of the string).
 # "print" - quickactions-cmd-print
-# "clear" - quickactions-cmd-clearhistory
+# "clear" - quickactions-cmd-clearrecenthistory
 # When localizing, ensure the translations match to ensure the action button appears as expected.
 actions-callout-subtitle = Coba ketikkan tindakan seperti "cetak" untuk mencetak laman, atau "hapus" untuk menghapus riwayat Anda.

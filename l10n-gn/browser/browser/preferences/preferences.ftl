@@ -239,6 +239,7 @@ browser-layout-vertical-tabs =
 browser-layout-vertical-tabs-desc = Ehechauka peteĩ yképe, tenda yképe
 browser-layout-show-sidebar =
     .label = Ehechauka tenda yke
+browser-layout-show-sidebar-desc = Eike pya’e techaukaha, pumbyry rendayke, chatbots IA ha ko’ãva esẽ mboyve  mba’erechaha tuichavévagui.
 
 ## General Section - Language & Appearance
 
@@ -1350,6 +1351,8 @@ collection-header = { -brand-short-name } Ñembyaty ha mba’ekuaarã jeporu
 collection-header2 = { -brand-short-name } Ñembyaty ha mba’ekuaarã jeporu
     .searchkeywords = telemetría
 preferences-collection-privacy-notice = Ehecha marandu’i ñemi rehegua
+preferences-across-profiles = Ño ñemboheko oiko opaite mba’ete { -brand-product-name } pegua ko mba’e’okápe.
+preferences-view-profiles = Ehechapa mba’etekuéra
 collection-description = Roñeha’ãmbaite rome’ẽ hag̃ua jeporavorã ha rombyaty roikotevẽva rome’ẽ ha romoĩporãve { -brand-short-name } arapy tuichakue javépe g̃uarã. Rojerure ñemoneĩ marandu og̃uahẽ mboyve oréve.
 collection-privacy-notice = Marandu Ñemigua
 collection-health-report-telemetry-disabled = Nomoneĩvéima { -vendor-short-name } ojapyhývo mba’ekuaarã aporekogua ha oñondiveguáva. Opaite mba’ekuaarã itujavéva oguéta 30 ára ohasávo.
@@ -1381,6 +1384,7 @@ collection-health-report-disabled2 = Pe mba’ekuaarã ñemondo oñemboguéma ko
 collection-backlogged-crash-reports2 =
     .label = Toho ijehegui marandu jejavy rehegua
     .accesskey = c
+collection-backlogged-crash-reports-description = Kóva oipytyvõ { -vendor-short-name }-pe roikuaa ha romyatyrõvo apañuái kundahára ndive. Umi marandu’ípe oĩkuaa mba’ekuaarã nemba’ete ha ñemiguáva.
 addon-recommendations =
     .label = Emoneĩ { -brand-short-name } ojapóvo ñe’ẽporã jepysokue momba’epyrépe
 addon-recommendations-link = Kuaave

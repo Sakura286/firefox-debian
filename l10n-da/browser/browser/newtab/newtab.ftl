@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = Slet fra { -pocket-brand-name }
 newtab-menu-archive-pocket = Arkiver i { -pocket-brand-name }
 newtab-menu-show-privacy-info = Vores sponsorer og dit privatliv
 newtab-menu-about-fakespot = Om { -fakespot-brand-name }
+newtab-menu-report-content = Rapporter indholdet
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Bloker
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = Stop med at følge emne
 
 newtab-menu-manage-sponsored-content = Håndter sponsoreret indhold
 newtab-menu-our-sponsors-and-your-privacy = Vores sponsorer og dit privatliv
+newtab-menu-report-this-ad = Rapporter reklamen
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -509,9 +511,6 @@ newtab-section-unblock-button = Fjern blokering
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = Er du sikker på, at du vil blokere dette afsnit?
-newtab-section-confirm-block-section-p2 = Det blokerede afsnit vil ikke længere blive vist i dit feed.
-newtab-section-block-section-button = Bloker dette afsnit
 newtab-section-cancel-button = Ikke nu
 newtab-section-confirm-block-topic-p1 = Er du sikker på, at du vil blokere dette emne?
 newtab-section-confirm-block-topic-p2 = Det blokerede emner vil ikke længere blive vist i dit feed.
@@ -525,10 +524,13 @@ newtab-section-mangage-topics-title = Emner
 newtab-section-manage-topics-button-v2 =
     .label = Håndter emner
 newtab-section-mangage-topics-followed-topics = Fulgt
-newtab-section-mangage-topics-button =
-    .label = Fulgte og blokerede emner
-newtab-section-mangage-topics-followed-topics-subtitle = Fulgte emner
 newtab-section-mangage-topics-followed-topics-empty-state = Du har ikke fulgt nogle emner endnu.
 newtab-section-mangage-topics-blocked-topics = Blokeret
-newtab-section-mangage-topics-blocked-topics-subtitle = Blokerede emner
 newtab-section-mangage-topics-blocked-topics-empty-state = Du har ikke blokeret nogen emner endnu.
+newtab-custom-wallpaper-title = Nu kan du vælge din egen baggrund
+# 'Make firefox yours" means to customize or personalize
+newtab-custom-wallpaper-subtitle = Upload din egen baggrund eller vælg en farve for at gøre { -brand-product-name } til din egen.
+newtab-custom-wallpaper-cta = Prøv det
+
+## Strings for reporting ads and content
+

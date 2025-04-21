@@ -31,6 +31,15 @@ sidebar-history-sort-by-site =
     .label = 依照網站排序
 sidebar-history-clear =
     .label = 清除瀏覽紀錄
+sidebar-history-sort-by-heading = 排序依照：
+sidebar-history-sort-option-date =
+    .label = 日期
+sidebar-history-sort-option-site =
+    .label = 網站
+sidebar-history-sort-option-date-and-site =
+    .label = 日期與網站
+sidebar-history-sort-option-last-visited =
+    .label = 上次瀏覽
 
 ## Labels for sidebar search
 
@@ -103,7 +112,7 @@ sidebar-menu-genai-chat-label =
 sidebar-menu-history-label =
     .label = 瀏覽紀錄
 sidebar-menu-synced-tabs-label =
-    .label = 來自其他裝置的分頁
+    .label = 其他裝置的分頁
 sidebar-menu-bookmarks-label =
     .label = 書籤
 sidebar-menu-customize-label =
@@ -149,7 +158,7 @@ sidebar-menu-customize-header =
 sidebar-menu-history-header =
     .heading = 瀏覽紀錄
 sidebar-menu-syncedtabs-header =
-    .heading = 來自其他裝置的分頁
+    .heading = 其他裝置的分頁
 sidebar-menu-bookmarks-header =
     .heading = 書籤
 sidebar-menu-cpm-header =
@@ -161,7 +170,7 @@ sidebar-panel-header-close-button =
 
 sidebar-customize-title = 自訂側邊欄
 sidebar-history-title = 瀏覽紀錄
-sidebar-syncedtabs-title = 來自其他裝置的分頁
+sidebar-syncedtabs-title = 其他裝置的分頁
 
 ## Context for closing synced tabs when hovering over the items
 

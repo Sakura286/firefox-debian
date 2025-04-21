@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = Handsam { -firefox-suggest-brand-name }
     .accesskey = H
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = Rapporter unøyaktig plassering
+urlbar-result-menu-show-less-frequently =
+    .label = Vis sjeldnare
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = Ikkje vis vêrforslag
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = Takk for tilbakemeldinga di
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = Takk for tilbakemeldinga di. Du vil ikkje sjå vêrforslag lenger.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -332,6 +349,9 @@ quickactions-cmd-addons2 = tillegg
 quickactions-bookmarks2 = Handsam bokmerke
 quickactions-cmd-bookmarks = bokmerke
 # Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = Tøm nyleg historikk
+quickactions-cmd-clearrecenthistory = Tøm nyleg historikk, historikk
+# Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Tøm historikk
 quickactions-cmd-clearhistory = tøm historikk
 # Opens about:downloads page
@@ -340,8 +360,14 @@ quickactions-cmd-downloads = nedlastingar
 # Opens about:addons page in the extensions section
 quickactions-extensions = Handsam utviding
 quickactions-cmd-extensions = Utvidingar
+# Opens Firefox View
+quickactions-firefoxview = Opne { -firefoxview-brand-name }
+# Opens SUMO home page
+quickactions-help = { -brand-product-name }-hjelp
+quickactions-cmd-help = hjelp, brukarstøtte
 # Opens the devtools web inspector
 quickactions-inspector2 = Opne utviklarverktøy
+quickactions-cmd-inspector2 = inspector, devtools, dev tools
 quickactions-cmd-inspector = inspektør, utviklarverktøy
 # Opens about:logins
 quickactions-logins2 = Handsam passord
@@ -366,6 +392,7 @@ quickactions-restart = Start { -brand-short-name } på nytt
 quickactions-cmd-restart = Start på nytt
 # Opens the screenshot tool
 quickactions-screenshot3 = Ta eit skjermbilde
+quickactions-cmd-screenshot2 = skjermbilde, ta eit skjermbilde
 quickactions-cmd-screenshot = skjermbilete
 # Opens about:preferences
 quickactions-settings2 = Handsam innstillingar
@@ -378,6 +405,7 @@ quickactions-update = Oppdater { -brand-short-name }
 quickactions-cmd-update = oppdater
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Vis kjeldekode
+quickactions-cmd-viewsource2 = vis kjelde, kjelde, sidekjelde
 quickactions-cmd-viewsource = vis kjelde, kjelde
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -731,7 +759,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = Søk denne gong med:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Søkjeinnstillingar
-urlbar-searchmode-popup-search-settings = Søkjeinnstillingar
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.

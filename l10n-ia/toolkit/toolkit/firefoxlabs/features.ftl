@@ -33,3 +33,11 @@ experimental-features-contextual-password-manager-description = Accede a tu cont
 experimental-features-custom-wallpaper =
     .label = Seliger un fundo o un color personalisate pro le nove scheda
 experimental-features-custom-wallpaper-description = Carga tu proprie fundo o selige un color personalisate pro le fundo de tu Nove scheda.
+# Link Previews with AI
+experimental-features-link-previews =
+    .label = Vistas preliminar de ligamine
+experimental-features-link-previews-description =
+    { PLATFORM() ->
+        [macos] Pro saper plus re un pagina web ante que tu clicca, survola un ligamine e pulsa Majusc (⇧) plus option (⌥) o Alt. Le vistas preliminar pote includer detalios como titulo e tempore de lectura. Pro alcun paginas web, IA pote alsi leger le texto del pagina e generar le punctos clave. Le IA es optimisate a leger e generar texto anglese. Pro dar major prioritate a tu confidentialitate, le IA functiona localmente sur tu computator. <a data-l10n-name="connect">Comparti tu commentario</a>
+       *[other] Pro saper plus re un pagina web ante que tu clicca, survola un ligamine e pulsa Majusc + Alt. Le vistas preliminar pote includer detalios como titulo e tempore de lectura. Pro alcun paginas web, IA pote alsi leger le texto del pagina e generar le punctos clave. Le IA es optimisate a leger e generar texto anglese. Pro dar major prioritate a tu confidentialitate, le IA functiona localmente sur tu computator. <a data-l10n-name="connect">Comparti tu commentario</a>
+    }

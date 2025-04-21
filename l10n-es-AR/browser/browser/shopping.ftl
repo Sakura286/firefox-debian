@@ -251,3 +251,79 @@ shopping-onboarding-dialog-close-button =
 #   $total (Int) - Total number of pages
 shopping-onboarding-welcome-steps-indicator-label =
     .aria-label = Progreso: paso { $current } de { $total }
+
+## Review Checker in Integrated sidebar
+
+# Opt-in message strings for Review Checker when it is integrated into the global sidebar.
+shopping-opt-in-integrated-headline = Comprar con confianza
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-opt-in-integrated-subtitle = Active el Verificador de revisiones de { -brand-product-name } para ver qué tan confiables son las revisiones de un producto antes de comprarlo. Usa tecnología de IA para analizar las revisiones y funciona al comprar en { $firstSite }, { $secondSite } y { $thirdSite }. <a data-l10n-name="learn_more">Conocer más</a>
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-opt-in-integrated-subtitle-unsupported-site = El verificador de revisiones de { -brand-product-name } ayuda a sber qué tan confiables son las revisiones de un producto antes de comprarlo. Usa tecnología de IA para analizar las revisiones y funciona al comprar en { $firstSite }, { $secondSite } y { $thirdSite }. <a data-l10n-name="learn_more">Conocer más</a>
+
+## Messages for callout for users not opted into the sidebar integrated version of Review Checker.
+
+shopping-callout-opt-in-integrated-headline = ¿Se puede confiar en estás revisiones?
+# Appears underneath shopping-opt-in-integrated-headline to answer the question 'Can you trust these reviews?'
+shopping-callout-not-opted-in-integrated-paragraph1 = Active el verificador de revisiones desde { -brand-product-name } para averiguarlo. Funciona con tecnología de { -fakespot-brand-full-name } y usa tecnología de IA para analizar las revisiones.
+shopping-callout-not-opted-in-integrated-paragraph2 = Al seleccionar “{ shopping-opt-in-integrated-button }“, acepta la <a data-l10n-name="privacy_policy">nota de privacidad</a> de { -brand-product-name } y los <a data-l10n-name="terms_of_use">términos de uso</a> de { -fakespot-brand-full-name }.
+shopping-callout-not-opted-in-integrated-reminder-dismiss-button = Descartar
+shopping-callout-not-opted-in-integrated-reminder-accept-button = Activar verificador de revisiones
+shopping-callout-not-opted-in-integrated-reminder-do-not-show = No mostrar esta recomendación nuevamente
+shopping-callout-not-opted-in-integrated-reminder-show-fewer = Mostrar menos recomendaciones
+shopping-callout-not-opted-in-integrated-reminder-manage-settings = Administrar preferencias
+shopping-opt-in-integrated-privacy-policy-and-terms-of-use = El verificador de revisiones funciona con tecnología de{ -fakespot-brand-full-name }. Al seleccionar “{ shopping-opt-in-integrated-button }“, acepta la <a data-l10n-name="privacy_policy">nota de privacidad</a> de { -brand-product-name } y los <a data-l10n-name="terms_of_use">términos de uso</a> de { -fakespot-brand-name }.
+shopping-opt-in-integrated-button = Probar el verificador de revisiones
+
+## Message strings for Review Checker's empty states.
+
+shopping-empty-state-header = Listo para verificar revisiones
+shopping-empty-state-supported-site = Vea un producto y { -brand-product-name } verificará si las revisiones son confiables.
+# We show a list of sites supported by Review Checker whenever a user opens the feature in an unsupported site.
+# This string will be displayed above the list of sites. The list will be hardcoded and does not require localization.
+shopping-empty-state-non-supported-site = El verificador de revisiones funciona al comprar en:
+
+## Confirm disabling Review Checker for newly opted out users
+
+shopping-integrated-callout-opted-out-title = El verificador de revisiones está desactivado
+shopping-integrated-callout-opted-out-subtitle = Para volver a activarlo, seleccione la etiqueta de precio en la barra lateral y active el verificador de revisiones.
+
+## Callout for where to find Review Checker when the sidebar closes
+
+shopping-integrated-callout-sidebar-closed-title = Volver al verificador de revisiones
+shopping-integrated-callout-sidebar-closed-subtitle = Seleccione la etiqueta de precio en la barra lateral para ver si se puede confiar en las revisiones de un producto.
+shopping-integrated-callout-no-logo-sidebar-closed-subtitle = Seleccione el botón de la barra lateral para ver si se puede confiar en las revisiones de un producto.
+
+## Strings for a notification card about Review Checker's new position in the sidebar.
+## The card will only appear for users that have the default sidebar position, which is on the left side for non RTL locales.
+## Review Checker in the sidebar is only available to US users at this time, so we can assume that the default position is on the left side.
+
+shopping-integrated-new-position-notification-title = Mismo verificador de revisiones, nueva ubicación
+shopping-integrated-new-position-notification-move-right-subtitle = Mantenga el verificador de revisiones y el resto de la barra lateral de { -brand-product-name } aquí o muévalos hacia la derecha. Cambie ahora o en cualquier momento en la <a data-l10n-name="sidebar_settings">configuración de la barra lateral</a>.
+shopping-integrated-new-position-notification-move-left-subtitle = Mantenga el verificador de revisiones y el resto de la barra lateral de { -brand-product-name } aquí o muévalos hacia la izquierda. Cambie ahora o en cualquier momento en la <a data-l10n-name="sidebar_settings">configuración de la barra lateral</a>.
+shopping-integrated-new-position-notification-move-right-button = Mover a la derecha
+shopping-integrated-new-position-notification-move-left-button = Mover a la izquierda
+shopping-integrated-new-position-notification-dismiss-button = Entendido
+
+## Combined setting for auto-open and auto-close.
+
+shopping-settings-auto-open-and-close-toggle =
+    .label = Abrir y cerrar automáticamente el verificador de revisiones
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-settings-auto-open-and-close-description-three-sites = Abrir al mirar productos en { $firstSite }, { $secondSite } y { $thirdSite } y cerrar al abandonar
+# Description text for regions where we support only one site (e.g. currently used in FR/DE with Amazon).
+# Variables:
+#   $currentSite (String) - The current shopping page name
+shopping-settings-auto-open-and-close-description-single-site = Abrir al mirar productos en { $currentSite }  y cerrar al bandonar

@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = Deler de { -pocket-brand-name }
 newtab-menu-archive-pocket = Archivar in { -pocket-brand-name }
 newtab-menu-show-privacy-info = Nostre sponsores e tu vita private
 newtab-menu-about-fakespot = A proposito de { -fakespot-brand-name }
+newtab-menu-report-content = Reportar iste contento
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Blocar
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = Non plus sequer le argumento
 
 newtab-menu-manage-sponsored-content = Gerer contentos sponsorisate
 newtab-menu-our-sponsors-and-your-privacy = Nostre sponsores e tu confidentialitate
+newtab-menu-report-this-ad = Reportar iste annuncio publicitari
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -504,9 +506,6 @@ newtab-section-unblock-button = Disblocar
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = Desira tu vermente blocar iste section?
-newtab-section-confirm-block-section-p2 = Le section blocate non plus apparera in tu fluxo.
-newtab-section-block-section-button = Blocar iste section
 newtab-section-cancel-button = Non ora
 newtab-section-confirm-block-topic-p1 = Desira tu vermente blocar iste topico?
 newtab-section-confirm-block-topic-p2 = Le topicos blocate non apparera plus in tu fluxo.
@@ -520,10 +519,33 @@ newtab-section-mangage-topics-title = Topicos
 newtab-section-manage-topics-button-v2 =
     .label = Gerer topicos
 newtab-section-mangage-topics-followed-topics = Sequite
-newtab-section-mangage-topics-button =
-    .label = Topicos sequite e blocate
-newtab-section-mangage-topics-followed-topics-subtitle = Topicos sequite
 newtab-section-mangage-topics-followed-topics-empty-state = Tu non ha ancora sequite alcun topico.
 newtab-section-mangage-topics-blocked-topics = Blocate
-newtab-section-mangage-topics-blocked-topics-subtitle = Topicos blocate
 newtab-section-mangage-topics-blocked-topics-empty-state = Tu non ha ancora blocate alcun topico.
+newtab-custom-wallpaper-title = Ecce le fundos personalisate
+# 'Make firefox yours" means to customize or personalize
+newtab-custom-wallpaper-subtitle = Carga tu proprie fundo o selige un color personalisate pro tu { -brand-product-name }.
+newtab-custom-wallpaper-cta = Prova lo
+
+## Strings for reporting ads and content
+
+newtab-report-content-why-reporting-this =
+    .label = Proque reporta tu isto?
+newtab-report-ads-reason-not-interested =
+    .label = Io non es interessate
+newtab-report-ads-reason-inappropriate =
+    .label = Il es inappropriate
+newtab-report-ads-reason-seen-it-too-many-times =
+    .label = Io lo ha vidite troppe vices
+newtab-report-content-wrong-category =
+    .label = Mal categoria
+newtab-report-content-outdated =
+    .label = Obsolete
+newtab-report-content-inappropriate-offensive =
+    .label = Inappropriate o offensive
+newtab-report-content-spam-misleading =
+    .label = Spam o fallace
+newtab-report-cancel = Cancellar
+newtab-report-submit = Inviar
+newtab-toast-thanks-for-feedback =
+    .message = Gratias pro tu commentario.

@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = Ta bort från { -pocket-brand-name }
 newtab-menu-archive-pocket = Arkivera i { -pocket-brand-name }
 newtab-menu-show-privacy-info = Våra sponsorer & din integritet
 newtab-menu-about-fakespot = Om { -fakespot-brand-name }
+newtab-menu-report-content = Rapportera detta innehåll
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Blockera
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = Sluta följa ämne
 
 newtab-menu-manage-sponsored-content = Hantera sponsrat innehåll
 newtab-menu-our-sponsors-and-your-privacy = Våra sponsorer och din integritet
+newtab-menu-report-this-ad = Rapportera denna annons
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -508,9 +510,6 @@ newtab-section-unblock-button = Blockera inte
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = Är du säker på att du vill blockera denna sektion?
-newtab-section-confirm-block-section-p2 = Blockerad sektion kommer inte längre att visas i ditt flöde.
-newtab-section-block-section-button = Blockera denna sektion
 newtab-section-cancel-button = Inte nu
 newtab-section-confirm-block-topic-p1 = Är du säker på att du vill blockera det här ämnet?
 newtab-section-confirm-block-topic-p2 = Blockerade ämnen kommer inte längre att visas i ditt flöde.
@@ -524,10 +523,33 @@ newtab-section-mangage-topics-title = Ämnen
 newtab-section-manage-topics-button-v2 =
     .label = Hantera ämnen
 newtab-section-mangage-topics-followed-topics = Följd
-newtab-section-mangage-topics-button =
-    .label = Följda och blockerade ämnen
-newtab-section-mangage-topics-followed-topics-subtitle = Följda ämnen
 newtab-section-mangage-topics-followed-topics-empty-state = Du har inte följt några ämnen än.
 newtab-section-mangage-topics-blocked-topics = Blockerad
-newtab-section-mangage-topics-blocked-topics-subtitle = Blockerade ämnen
 newtab-section-mangage-topics-blocked-topics-empty-state = Du har inte blockerat några ämnen än.
+newtab-custom-wallpaper-title = Anpassade bakgrundsbilder finns här
+# 'Make firefox yours" means to customize or personalize
+newtab-custom-wallpaper-subtitle = Ladda upp din egen bakgrundsbild eller välj en anpassad färg för att göra { -brand-product-name } till din.
+newtab-custom-wallpaper-cta = Prova den
+
+## Strings for reporting ads and content
+
+newtab-report-content-why-reporting-this =
+    .label = Varför anmäler du detta?
+newtab-report-ads-reason-not-interested =
+    .label = Jag är inte intresserad
+newtab-report-ads-reason-inappropriate =
+    .label = Det är olämpligt
+newtab-report-ads-reason-seen-it-too-many-times =
+    .label = Jag har sett den alldeles för många gånger
+newtab-report-content-wrong-category =
+    .label = Fel kategori
+newtab-report-content-outdated =
+    .label = Föråldrad
+newtab-report-content-inappropriate-offensive =
+    .label = Olämplig eller kränkande
+newtab-report-content-spam-misleading =
+    .label = Skräppost eller vilseledande
+newtab-report-cancel = Avbryt
+newtab-report-submit = Skicka in
+newtab-toast-thanks-for-feedback =
+    .message = Tack för din feedback.

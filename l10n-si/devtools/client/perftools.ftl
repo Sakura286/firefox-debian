@@ -33,6 +33,7 @@ perftools-devtools-settings-label = සැකසුම්
 
 ## Various statuses that affect the current state of profiling, not typically displayed.
 
+perftools-status-restart-required = මෙම විශේෂාංගය සබල කිරීමට අතිරික්සුව යළි ඇරඹිය යුතුයි.
 
 ## These are shown briefly when the user is waiting for the profiler to respond.
 
@@ -48,6 +49,9 @@ perftools-button-restart = යළි අරඹන්න
 perftools-button-add-directory = නාමාවලියක් එක් කරන්න
 perftools-button-remove-directory = තේරූ දෑ ඉවත් කරන්න
 perftools-button-edit-settings = සැකසුම් සංස්කරණය...
+
+## More actions menu
+
 
 ## These messages are descriptions of the threads that can be enabled for the profiler.
 

@@ -60,9 +60,7 @@ about-logging-preset-custom-description = Модулҳои сабти рӯйдо
 # Error handling
 about-logging-error = Хато:
 
-## Variables:
-##   $k (String) - Variable name
-##   $v (String) - Variable value
+##
 
 about-logging-invalid-output = Қимати «{ $v }» барои калиди «{ $k }» нодуруст аст
 about-logging-unknown-logging-preset = Танзими пешфарз барои сабти рӯйдодҳои «{ $v }» номаълум аст
@@ -70,4 +68,30 @@ about-logging-unknown-profiler-preset = Танзими пешфарз барои
 about-logging-unknown-option = Имкони about:logging барои «{ $k }» номаълум аст
 about-logging-configuration-url-ignored = Нишонии URL-и танзимот рад карда шуд
 about-logging-file-and-profiler-override = Дар як вақт ба таври маҷбурӣ баровардани сабт ба файл ва аз нав танзим кардани имконоти профилсоз ғайриимкон аст
+# Variables:
+#   $errorText (string) - The received error message, inserted as is.
+about-logging-unknown-error = Хато ба миён омад: { $errorText }
 about-logging-configured-via-url = Имкон тавассути нишонии URL танзим шуд
+
+## The upload interface is shown only with the preference toolkit.aboutLogging.uploadProfileToCloud
+## set to true. It is false by default, except on Android.
+
+about-logging-upload-question = Маълумоти профил забт карда шудааст. Шумо мехоҳед, ки онро нигоҳ доред ё бор кунед?
+about-logging-save-button = Нигоҳ доштан
+about-logging-upload-button = Бор кардан
+# Variables:
+#   $path (string) - The path where the profile can be found.
+about-logging-saved = Дар { $path } нигоҳ дошта шуд
+# Variables:
+#   $percent (number) - The upload completion progress, to be displayed as a percentage. This is a value between 0 and 1.
+about-logging-uploading-progress = Боркунии маълумоти профил: { NUMBER($percent, maximumSignificantDigits: 2, style: "percent") }
+# Variables:
+#   $url (string) - The URL where the profile can be found
+about-logging-uploaded = Ба <a data-l10n-name="uploaded-message-url">{ $url }</a> бор карда шуд
+about-logging-share-uploaded-url = <img data-l10n-name="share-image"/> Мубодилаи нишонии «URL»
+# Variables:
+#   $errorText (string) - The received error message, inserted as is.
+about-logging-upload-error = Ҳангоми боркунии профил хато ба миён омад: { $errorText }
+# Variables:
+#   $errorText (string) - The received error message, inserted as is.
+about-logging-save-error = Ҳангоми нигоҳ доштани файл хато ба миён омад: { $errorText }

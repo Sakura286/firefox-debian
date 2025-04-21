@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = A { -firefox-suggest-brand-name } kezelése
     .accesskey = k
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = Pontatlan hely jelentése
+urlbar-result-menu-show-less-frequently =
+    .label = Megjelenítés ritkábban
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = Ne jelenítsen meg időjárási javaslatokat
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = Köszönjük a visszajelzését
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = Köszönjük a visszajelzését. Többé nem fogja látni az időjárási javaslatokat.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -332,6 +349,9 @@ quickactions-cmd-addons2 = kiegészítők
 quickactions-bookmarks2 = Könyvjelzők kezelése
 quickactions-cmd-bookmarks = könyvjelzők
 # Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = Előzmények törlése
+quickactions-cmd-clearrecenthistory = előzmények törlése, előzmények
+# Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Előzmények törlése
 quickactions-cmd-clearhistory = előzmények törlése
 # Opens about:downloads page
@@ -340,8 +360,18 @@ quickactions-cmd-downloads = letöltések
 # Opens about:addons page in the extensions section
 quickactions-extensions = Kiegészítők kezelése
 quickactions-cmd-extensions = kiegészítők
+# Opens Firefox View
+quickactions-firefoxview = { -firefoxview-brand-name } megnyitása
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = { -firefoxview-brand-name } megnyitása, { -firefoxview-brand-name }, nézet megnyitása, nézet
+# Opens SUMO home page
+quickactions-help = { -brand-product-name } súgó
+quickactions-cmd-help = súgó, támogatás
 # Opens the devtools web inspector
 quickactions-inspector2 = Fejlesztői eszközök megnyitása
+quickactions-cmd-inspector2 = inspector, vizsgáló, devtools, fejlesztői eszközök
 quickactions-cmd-inspector = vizsgáló, fejlesztői eszközök
 # Opens about:logins
 quickactions-logins2 = Jelszavak kezelése
@@ -366,6 +396,7 @@ quickactions-restart = A { -brand-short-name } újraindítása
 quickactions-cmd-restart = újraindítás
 # Opens the screenshot tool
 quickactions-screenshot3 = Képernyőkép készítése
+quickactions-cmd-screenshot2 = screenshot, képernyőkép, képernyőkép készítése
 quickactions-cmd-screenshot = képernyőkép
 # Opens about:preferences
 quickactions-settings2 = Beállítások kezelése
@@ -378,6 +409,7 @@ quickactions-update = A { -brand-short-name } frissítése
 quickactions-cmd-update = frissítés
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Oldal forrásának megtekintése
+quickactions-cmd-viewsource2 = source, forrás megtekintése, forrás, oldal forrása
 quickactions-cmd-viewsource = forrás megtekintése, forrás, forráskód
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -555,7 +587,7 @@ popup-all-windows-shared = A képernyő minden látható ablaka meg lesz osztva.
 
 ## WebRTC window or screen share tab switch warning
 
-sharing-warning-window = Ön megosztja a { -brand-short-name(case: "accusative") }. Mások is láthatják, ha új lapra vált.
+sharing-warning-window = Ön megosztja a { -brand-short-name }ot. Mások is láthatják, ha új lapra vált.
 sharing-warning-screen = Ön megosztja a teljes képernyőjét. Mások is láthatják, ha új lapra vált.
 sharing-warning-proceed-to-tab =
     .label = Tovább a laphoz
@@ -734,7 +766,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = Ezúttal keressen a következővel:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Keresési beállítások
-urlbar-searchmode-popup-search-settings = Keresési beállítások
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.

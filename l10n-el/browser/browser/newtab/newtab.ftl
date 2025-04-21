@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = Διαγραφή από το { -pocket-brand-name }
 newtab-menu-archive-pocket = Αρχειοθέτηση στο { -pocket-brand-name }
 newtab-menu-show-privacy-info = Οι χορηγοί μας και το απόρρητό σας
 newtab-menu-about-fakespot = Σχετικά με το { -fakespot-brand-name }
+newtab-menu-report-content = Αναφορά περιεχομένου
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Φραγή
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = Άρση παρακολούθησης θέματ�
 
 newtab-menu-manage-sponsored-content = Διαχείριση χορηγούμενου περιεχομένου
 newtab-menu-our-sponsors-and-your-privacy = Οι χορηγοί μας και το απόρρητό σας
+newtab-menu-report-this-ad = Αναφορά διαφήμισης
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -508,9 +510,6 @@ newtab-section-unblock-button = Άρση φραγής
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = Θέλετε σίγουρα να αποκλείσετε αυτήν την ενότητα;
-newtab-section-confirm-block-section-p2 = Η αποκλεισμένη ενότητα δεν θα εμφανίζεται πλέον στη ροή σας.
-newtab-section-block-section-button = Αποκλεισμός ενότητας
 newtab-section-cancel-button = Όχι τώρα
 newtab-section-confirm-block-topic-p1 = Θέλετε σίγουρα να αποκλείσετε αυτό το θέμα;
 newtab-section-confirm-block-topic-p2 = Τα αποκλεισμένα θέματα δεν θα εμφανίζονται πλέον στη ροή σας.
@@ -524,10 +523,33 @@ newtab-section-mangage-topics-title = Θέματα
 newtab-section-manage-topics-button-v2 =
     .label = Διαχείριση θεμάτων
 newtab-section-mangage-topics-followed-topics = Ακολουθούνται
-newtab-section-mangage-topics-button =
-    .label = Παρακολουθούμενα και αποκλεισμένα θέματα
-newtab-section-mangage-topics-followed-topics-subtitle = Παρακολουθούμενα θέματα
 newtab-section-mangage-topics-followed-topics-empty-state = Δεν έχετε παρακολουθήσει κανένα θέμα ακόμα.
 newtab-section-mangage-topics-blocked-topics = Αποκλεισμένα
-newtab-section-mangage-topics-blocked-topics-subtitle = Αποκλεισμένα θέματα
 newtab-section-mangage-topics-blocked-topics-empty-state = Δεν έχετε αποκλείσει κανένα θέμα ακόμα.
+newtab-custom-wallpaper-title = Οι προσαρμοσμένες ταπετσαρίες έφτασαν
+# 'Make firefox yours" means to customize or personalize
+newtab-custom-wallpaper-subtitle = Μεταφορτώστε τη δική σας ταπετσαρία ή επιλέξτε ένα προσαρμοσμένο χρώμα για να κάνετε το { -brand-product-name } δικό σας.
+newtab-custom-wallpaper-cta = Δοκιμή
+
+## Strings for reporting ads and content
+
+newtab-report-content-why-reporting-this =
+    .label = Γιατί το αναφέρετε αυτό;
+newtab-report-ads-reason-not-interested =
+    .label = Δεν ενδιαφέρομαι
+newtab-report-ads-reason-inappropriate =
+    .label = Είναι ακατάλληλο
+newtab-report-ads-reason-seen-it-too-many-times =
+    .label = Το έχω δει πάρα πολλές φορές
+newtab-report-content-wrong-category =
+    .label = Λάθος κατηγορία
+newtab-report-content-outdated =
+    .label = Παρωχημένο
+newtab-report-content-inappropriate-offensive =
+    .label = Ακατάλληλο ή προσβλητικό
+newtab-report-content-spam-misleading =
+    .label = Ανεπιθύμητο ή παραπλανητικό
+newtab-report-cancel = Ακύρωση
+newtab-report-submit = Υποβολή
+newtab-toast-thanks-for-feedback =
+    .message = Ευχαριστούμε για τα σχόλιά σας.

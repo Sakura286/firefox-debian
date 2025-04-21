@@ -94,13 +94,6 @@ contextual-manager-passwords-export-file-picker-csv-filter-title =
         [macos] Documento CSV
        *[other] File CSV
     }
-# Variables
-#   $count (number) - Number of passwords
-contextual-manager-passwords-count = { $count } password
-# Variables
-#   $count (number) - Number of filtered passwords
-#   $total (number) - Total number of passwords
-contextual-manager-passwords-filtered-count = { $count } di { $total } password
 # Confirm the removal of all saved passwords
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-remove-all-title =
@@ -224,7 +217,9 @@ contextual-manager-website-icon =
     .alt = Icona del sito web
 contextual-manager-copy-icon =
     .alt = Copia
-contextual-manager-check-icon =
+contextual-manager-check-icon-username =
+    .alt = Copiato
+contextual-manager-check-icon-password =
     .alt = Copiata
 contextual-manager-alert-icon =
     .alt = Avviso
@@ -295,3 +290,4 @@ contextual-manager-passwords-discard-changes-heading-and-message =
     .message = Le modifiche non verranno salvate.
 contextual-manager-passwords-discard-changes-close-button = Chiudi
 contextual-manager-passwords-discard-changes-go-back-button = Torna indietro
+

@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = 從 { -pocket-brand-name } 刪除
 newtab-menu-archive-pocket = 在 { -pocket-brand-name } 裡封存
 newtab-menu-show-privacy-info = 我們的贊助商與您的隱私權
 newtab-menu-about-fakespot = 關於 { -fakespot-brand-name }
+newtab-menu-report-content = 回報此內容
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = 封鎖
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = 取消追蹤主題
 
 newtab-menu-manage-sponsored-content = 管理贊助內容
 newtab-menu-our-sponsors-and-your-privacy = 我們的贊助商與您的隱私權
+newtab-menu-report-this-ad = 回報此廣告
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -504,9 +506,6 @@ newtab-section-unblock-button = 解除封鎖
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = 您確定要封鎖這個段落嗎？
-newtab-section-confirm-block-section-p2 = 將從資訊來源隱藏封鎖的段落。
-newtab-section-block-section-button = 封鎖此段落
 newtab-section-cancel-button = 現在不要
 newtab-section-confirm-block-topic-p1 = 您確定要封鎖這個主題的內容嗎？
 newtab-section-confirm-block-topic-p2 = 將主題封鎖後就不會再顯示於資訊來源中。
@@ -520,10 +519,33 @@ newtab-section-mangage-topics-title = 主題
 newtab-section-manage-topics-button-v2 =
     .label = 管理主題
 newtab-section-mangage-topics-followed-topics = 已追蹤
-newtab-section-mangage-topics-button =
-    .label = 已關注並封鎖的主題
-newtab-section-mangage-topics-followed-topics-subtitle = 關注的主題
 newtab-section-mangage-topics-followed-topics-empty-state = 您並未關注任何主題。
 newtab-section-mangage-topics-blocked-topics = 已封鎖
-newtab-section-mangage-topics-blocked-topics-subtitle = 封鎖的主題
 newtab-section-mangage-topics-blocked-topics-empty-state = 您並未封鎖任何主題。
+newtab-custom-wallpaper-title = 可以在這裡自訂背景圖片
+# 'Make firefox yours" means to customize or personalize
+newtab-custom-wallpaper-subtitle = 上傳您自己的背景圖，或挑選一組色彩，讓 { -brand-product-name } 有您的風格。
+newtab-custom-wallpaper-cta = 試試看
+
+## Strings for reporting ads and content
+
+newtab-report-content-why-reporting-this =
+    .label = 為什麼您會如此回報？
+newtab-report-ads-reason-not-interested =
+    .label = 我對此資訊沒興趣
+newtab-report-ads-reason-inappropriate =
+    .label = 此資訊不適當
+newtab-report-ads-reason-seen-it-too-many-times =
+    .label = 我看到此資訊太多次
+newtab-report-content-wrong-category =
+    .label = 分類不正確
+newtab-report-content-outdated =
+    .label = 已過時
+newtab-report-content-inappropriate-offensive =
+    .label = 不正當或者冒犯人
+newtab-report-content-spam-misleading =
+    .label = 是垃圾內容或誤導性內容
+newtab-report-cancel = 取消
+newtab-report-submit = 送出
+newtab-toast-thanks-for-feedback =
+    .message = 感謝您的意見回饋！

@@ -205,6 +205,10 @@ addon-updates-manual-updates-found = K dispoziciji stojece aktualizacije se wogl
 
 addon-install-from-file = Dodank z dataje instalěrowaś…
     .accesskey = D
+# Like `addon-install-from-file` but used when the `extensions.webextensions.prefer-update-over-install-for-existing-addon`
+# pref is set.
+addon-install-or-update-from-file = Dodank z dataje instalěrowaś abo aktualizěrowaś…
+    .accesskey = D
 addon-install-from-file-dialog-title = Dodank za instalaciju wubraś
 addon-install-from-file-filter-name = Dodanki
 addon-open-about-debugging = Dodanki za zmólkami pśepytowaś
@@ -297,6 +301,16 @@ discopane-intro2 =
     wjele wěcej. Toś te małe programy se cesto wót tśeśich wuwijaju. How jo
     wuběrk, kótaryž { -brand-product-name } <a data-l10n-name="learn-more-trigger">dopórucujo</a>
     za wósebnjejšu wěstotu, wósebnjejše wugbaśe a wósebnjejšu funkcionalnosć.
+# Explanatory introduction to the list of recommended add-ons. The action word
+# ("recommends") in the final sentence is a link to external documentation.
+# We hard code "Firefox" because we do not want to imply that a Firefox fork is
+# making this recommendation.
+discopane-intro3 =
+    Rozšyrjenja a drastwy wam zmóžnjaju, { -brand-product-name } pśiměriś. Mógu priwatnosć pówušyś,
+    produktiwitu pówušyś, medije pólěpšyś, naglěd { -brand-product-name } změniś a
+    wjele wěcej. Toś te małe programy se cesto wót tśeśich wuwijaju. How jo
+    wuběrk, kótaryž Firefox <a data-l10n-name="learn-more-trigger">dopórucujo</a> za
+    wósebnjejšu wěstotu, wósebnjejše wugbaśe a wósebnjejšu funkcionalnosć.
 
 ## Add-on actions
 
@@ -434,8 +448,22 @@ addon-badge-recommended3 =
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
     .title = Oficielne rozšyrjenje, wuwite wót Mozilla. Docynja wěstotne a wugbaśowe standardy.
+# This string needs to work in the context of other forks that are not Firefox
+# or built by Mozilla. In particular, we do not want to imply that an
+# organisation other than Mozilla or the Firefox team are performing the
+# security or performance reviews. As such, we avoid personalising language
+# like the words "our" or "we".
+addon-badge-verified4 =
+    .title = Toś to rozšyrjenje jo se pśeglědało, aby standardam za wěstotu a wugbaśe wótpowědował.
 addon-badge-verified3 =
     .title = Toś to rozšyrjenje jo se pśeglědało, aby našym standardam za wěstotu a wugbaśe wótpowědował.
+# This string needs to work in the context of other forks that are not Firefox
+# or built by Mozilla. In particular, we do not want to imply that an
+# organisation other than Mozilla or the Firefox team are making the
+# recommendation. As such, we hard code "Firefox" and avoid personalising
+# language like the words "our" or "we".
+addon-badge-recommended4 =
+    .title = Firefox jano rozšyrjenja dopórucujo, kótarež standardam za wěstotu a wugbaśe wótpowěduju.
 
 ##
 

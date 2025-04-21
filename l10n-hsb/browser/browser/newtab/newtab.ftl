@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = Z { -pocket-brand-name } zhašeć
 newtab-menu-archive-pocket = W { -pocket-brand-name } archiwować
 newtab-menu-show-privacy-info = Naši sponsorojo a waša priwatnosć
 newtab-menu-about-fakespot = Wo { -fakespot-brand-name }
+newtab-menu-report-content = Tutón wobsah zdźělić
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Blokować
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = Temje hižo njeslědować
 
 newtab-menu-manage-sponsored-content = Sponsorowany wobsah rjadować
 newtab-menu-our-sponsors-and-your-privacy = Naši sponsorojo a waša priwatnosć
+newtab-menu-report-this-ad = Tute wabjenje zdźělić
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -510,9 +512,6 @@ newtab-section-unblock-button = Hižo njeblokować
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = Chceće woprawdźe tutón wotrězk blokować?
-newtab-section-confirm-block-section-p2 = Zablokowany wotrězk so hižo we wašim kanalu njejewi.
-newtab-section-block-section-button = Tutón wotrězk blokować
 newtab-section-cancel-button = Nic nětko
 newtab-section-confirm-block-topic-p1 = Chceće woprawdźe tutu temu blokować?
 newtab-section-confirm-block-topic-p2 = Zablokowane temy so hižo we wašim kanalu njejewja.
@@ -526,10 +525,33 @@ newtab-section-mangage-topics-title = Temy
 newtab-section-manage-topics-button-v2 =
     .label = Temy rjadować
 newtab-section-mangage-topics-followed-topics = Slědowany
-newtab-section-mangage-topics-button =
-    .label = Slědowane a zablokowane temy
-newtab-section-mangage-topics-followed-topics-subtitle = Slědowane temy
 newtab-section-mangage-topics-followed-topics-empty-state = Hišće žanym temam njeslědujeće.
 newtab-section-mangage-topics-blocked-topics = Zablokowany
-newtab-section-mangage-topics-blocked-topics-subtitle = Zablokowane temy
 newtab-section-mangage-topics-blocked-topics-empty-state = Hišće njejsće žane temy zablokował.
+newtab-custom-wallpaper-title = Tu su swójske pozadkowe wobrazy
+# 'Make firefox yours" means to customize or personalize
+newtab-custom-wallpaper-subtitle = Nahrajće swójski pozadkowy wobraz abo wubjerće swójsku barbu, zo byšće sej { -brand-product-name } přiswojił.
+newtab-custom-wallpaper-cta = Wupruwujće jón
+
+## Strings for reporting ads and content
+
+newtab-report-content-why-reporting-this =
+    .label = Čehodla to zdźěleće?
+newtab-report-ads-reason-not-interested =
+    .label = Njejsym zajimowany
+newtab-report-ads-reason-inappropriate =
+    .label = Je njepřihódne
+newtab-report-ads-reason-seen-it-too-many-times =
+    .label = Sym to přečasto widźał
+newtab-report-content-wrong-category =
+    .label = Wopačna kategorija
+newtab-report-content-outdated =
+    .label = Zestarjeny
+newtab-report-content-inappropriate-offensive =
+    .label = Njepřistojny abo křiwdźacy
+newtab-report-content-spam-misleading =
+    .label = Spam abo zamylacy
+newtab-report-cancel = Přetorhnyć
+newtab-report-submit = Wotpósłać
+newtab-toast-thanks-for-feedback =
+    .message = Dźakujemy so za waš komentar.

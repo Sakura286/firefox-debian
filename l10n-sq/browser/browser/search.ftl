@@ -34,6 +34,11 @@ removed-search-engine-message = <strong>Motori juaj parazgjedhje i kërkimeve ë
 removed-search-engine-message2 = <strong>Motori juaj parazgjedhje i kërkimeve është ndryshuar.</strong> { $oldEngine } s’është më motor parazgjedhje kërkimesh në { -brand-short-name }. { $newEngine } është tani motori juaj parazgjedhje i kërkimeve. Që ta ndryshoni në një tjetër motor parazgjedhje kërkimesh, kaloni te rregullimet.
 remove-search-engine-button = OK
 
+## Infobar shown when default search engine is reset due to an issue reading the settings file.
+## Variables
+## $newEngine (String) - the name of the new default search engine.
+
+
 ## Infobar shown when user is prompted to install search engine.
 ## Variables
 ## $engineName (String) - the name of the search engine to install.
@@ -50,8 +55,10 @@ add-engine-window =
     .style = min-width: 32em;
 add-engine-button = Shtoni Motor Vetjak
 add-engine-name = Emër motori kërkimesh
+add-engine-keyword = Fjalëkyç
 add-engine-url = URL motori, përdorni %s në vend të termit të kërkimit
 add-engine-dialog =
     .buttonlabelaccept = Shtoni Motor
     .buttonaccesskeyaccept = S
 engine-name-exists = Ka tashmë një motor me këtë emër
+engine-keyword-exists = Ka tashmë një motor me këtë fjalëkyç

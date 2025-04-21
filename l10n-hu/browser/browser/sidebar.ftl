@@ -31,6 +31,15 @@ sidebar-history-sort-by-site =
     .label = Rendezés webhely szerint
 sidebar-history-clear =
     .label = Előzmények törlése
+sidebar-history-sort-by-heading = Rendezés szempontja:
+sidebar-history-sort-option-date =
+    .label = Dátum
+sidebar-history-sort-option-site =
+    .label = Webhely
+sidebar-history-sort-option-date-and-site =
+    .label = Dátum és idő
+sidebar-history-sort-option-last-visited =
+    .label = Utoljára látogatva
 
 ## Labels for sidebar search
 

@@ -116,6 +116,7 @@ newtab-menu-save-to-pocket = שמירה אל { -pocket-brand-name }
 newtab-menu-delete-pocket = מחיקה מ־{ -pocket-brand-name }
 newtab-menu-archive-pocket = העברה לארכיון ב־{ -pocket-brand-name }
 newtab-menu-about-fakespot = על אודות { -fakespot-brand-name }
+newtab-menu-report-content = דיווח על תוכן זה
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = חסימה
@@ -127,6 +128,7 @@ newtab-menu-section-unfollow = ביטול המעקב אחרי הנושא
 
 newtab-menu-manage-sponsored-content = ניהול תוכן ממומן
 newtab-menu-our-sponsors-and-your-privacy = נותני החסות שלנו והפרטיות שלך
+newtab-menu-report-this-ad = דיווח על פרסומת זו
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -502,9 +504,6 @@ newtab-section-unblock-button = הסרת חסימה
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = האם ברצונך לחסום מקטע זה?
-newtab-section-confirm-block-section-p2 = המקטע החסום לא יופיע יותר בפיד שלך.
-newtab-section-block-section-button = חסימת מקטע זה
 newtab-section-cancel-button = לא כעת
 newtab-section-confirm-block-topic-p1 = האם ברצונך לחסום נושא זה?
 newtab-section-confirm-block-topic-p2 = נושאים חסומים לא יופיעו יותר בפיד שלך.
@@ -518,10 +517,33 @@ newtab-section-mangage-topics-title = נושאים
 newtab-section-manage-topics-button-v2 =
     .label = ניהול נושאים
 newtab-section-mangage-topics-followed-topics = במעקב
-newtab-section-mangage-topics-button =
-    .label = נושאים במעקב וחסומים
-newtab-section-mangage-topics-followed-topics-subtitle = נושאים במעקב
 newtab-section-mangage-topics-followed-topics-empty-state = עדיין לא עקבת אחר אף נושא.
 newtab-section-mangage-topics-blocked-topics = חסום
-newtab-section-mangage-topics-blocked-topics-subtitle = נושאים חסומים
 newtab-section-mangage-topics-blocked-topics-empty-state = עדיין לא חסמת אף נושא.
+newtab-custom-wallpaper-title = טפטים מותאמים אישית נמצאים כאן
+# 'Make firefox yours" means to customize or personalize
+newtab-custom-wallpaper-subtitle = ניתן להעלות טפט משלך או לבחור בצבע מותאם אישית כדי להפוך את { -brand-product-name } לשלך.
+newtab-custom-wallpaper-cta = בואו ננסה
+
+## Strings for reporting ads and content
+
+newtab-report-content-why-reporting-this =
+    .label = על מה הדיווח?
+newtab-report-ads-reason-not-interested =
+    .label = אין לי עניין בזה
+newtab-report-ads-reason-inappropriate =
+    .label = זה לא הולם
+newtab-report-ads-reason-seen-it-too-many-times =
+    .label = ראיתי את זה יותר מדי פעמים
+newtab-report-content-wrong-category =
+    .label = קטגוריה שגויה
+newtab-report-content-outdated =
+    .label = מיושן
+newtab-report-content-inappropriate-offensive =
+    .label = בלתי הולם או פוגעני
+newtab-report-content-spam-misleading =
+    .label = ספאם או הטעיה
+newtab-report-cancel = ביטול
+newtab-report-submit = שליחה
+newtab-toast-thanks-for-feedback =
+    .message = תודה על המשוב שלך.

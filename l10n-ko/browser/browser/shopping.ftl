@@ -253,3 +253,79 @@ shopping-onboarding-dialog-close-button =
 #   $total (Int) - Total number of pages
 shopping-onboarding-welcome-steps-indicator-label =
     .aria-label = 진행률: { $current } / { $total } 단계
+
+## Review Checker in Integrated sidebar
+
+# Opt-in message strings for Review Checker when it is integrated into the global sidebar.
+shopping-opt-in-integrated-headline = 자신있게 쇼핑하세요
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-opt-in-integrated-subtitle = 구매하기 전에 { -brand-product-name }의 리뷰 검사기를 켜서 제품 리뷰가 얼마나 신뢰할 수 있는지 확인하세요. AI 기술을 사용하여 { $firstSite }, { $secondSite } 및 { $thirdSite }에서 쇼핑할 때 리뷰를 분석합니다. <a data-l10n-name="learn_more">더 알아보기</a>
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-opt-in-integrated-subtitle-unsupported-site = { -brand-product-name }의 리뷰 검사기는 구매하기 전에 제품 리뷰가 얼마나 신뢰할 수 있는지 확인하는 데 도움이 됩니다. AI 기술을 사용하여 { $firstSite }, { $secondSite } 및 { $thirdSite }에서 쇼핑할 때 리뷰를 분석합니다. <a data-l10n-name="learn_more">더 알아보기</a>
+
+## Messages for callout for users not opted into the sidebar integrated version of Review Checker.
+
+shopping-callout-opt-in-integrated-headline = 이 리뷰들을 신뢰할 수 있습니까?
+# Appears underneath shopping-opt-in-integrated-headline to answer the question 'Can you trust these reviews?'
+shopping-callout-not-opted-in-integrated-paragraph1 = { -brand-product-name }의 리뷰 검사기를 켜서 확인해 보세요. { -fakespot-brand-full-name }에 의해 구동되며 AI 기술을 사용하여 리뷰를 분석합니다.
+shopping-callout-not-opted-in-integrated-paragraph2 = “{ shopping-opt-in-integrated-button }”을 선택하면 { -brand-product-name }의 <a data-l10n-name="privacy_policy">개인정보처리방침</a> 및 { -fakespot-brand-full-name }의 <a data-l10n-name="terms_of_use">이용 약관</a>에 동의하게 됩니다.
+shopping-callout-not-opted-in-integrated-reminder-dismiss-button = 닫기
+shopping-callout-not-opted-in-integrated-reminder-accept-button = 리뷰 검사기 켜기
+shopping-callout-not-opted-in-integrated-reminder-do-not-show = 이 추천을 다시 표시 안 함
+shopping-callout-not-opted-in-integrated-reminder-show-fewer = 추천 적게 표시
+shopping-callout-not-opted-in-integrated-reminder-manage-settings = 설정 관리
+shopping-opt-in-integrated-privacy-policy-and-terms-of-use = 리뷰 검사기는 { -fakespot-brand-full-name }에 의해 구동됩니다.  "{ shopping-opt-in-integrated-button }"을 선택하면 { -brand-product-name }의 <a data-l10n-name="privacy_policy">개인정보처리방침</a> 및 { -fakespot-brand-name }의 <a data-l10n-name="terms_of_use">이용 약관</a>에 동의하게 됩니다.
+shopping-opt-in-integrated-button = 리뷰 검사기 사용해보기
+
+## Message strings for Review Checker's empty states.
+
+shopping-empty-state-header = 리뷰 확인 준비 완료
+shopping-empty-state-supported-site = 제품을 보고 { -brand-product-name }가 리뷰가 신뢰할 수 있는지 확인합니다.
+# We show a list of sites supported by Review Checker whenever a user opens the feature in an unsupported site.
+# This string will be displayed above the list of sites. The list will be hardcoded and does not require localization.
+shopping-empty-state-non-supported-site = 리뷰 검사기는 쇼핑할 때 작동합니다:
+
+## Confirm disabling Review Checker for newly opted out users
+
+shopping-integrated-callout-opted-out-title = 리뷰 검사기가 꺼짐
+shopping-integrated-callout-opted-out-subtitle = 다시 켜려면, 사이드바에서 가격표를 선택하고 리뷰 검사기를 켜세요.
+
+## Callout for where to find Review Checker when the sidebar closes
+
+shopping-integrated-callout-sidebar-closed-title = 리뷰 검사기로 돌아가기
+shopping-integrated-callout-sidebar-closed-subtitle = 사이드바에서 가격표를 선택하여 신뢰할 수 있는 제품 리뷰인지 확인하세요.
+shopping-integrated-callout-no-logo-sidebar-closed-subtitle = 사이드바 버튼을 선택하여 제품 리뷰를 신뢰할 수 있는지 확인하세요.
+
+## Strings for a notification card about Review Checker's new position in the sidebar.
+## The card will only appear for users that have the default sidebar position, which is on the left side for non RTL locales.
+## Review Checker in the sidebar is only available to US users at this time, so we can assume that the default position is on the left side.
+
+shopping-integrated-new-position-notification-title = 같은 리뷰 검사기, 새 지점
+shopping-integrated-new-position-notification-move-right-subtitle = 리뷰 검사기와 나머지 { -brand-product-name } 사이드바를 여기에 유지하거나 오른쪽으로 이동하세요. <a data-l10n-name="sidebar_settings">사이드바 설정</a>에서 지금 또는 언제든지 전환할 수 있습니다.
+shopping-integrated-new-position-notification-move-left-subtitle = 리뷰 검사기와 나머지 { -brand-product-name } 사이드바를 여기에 유지하거나 왼쪽으로 이동하세요. <a data-l10n-name="sidebar_settings">사이드바 설정</a>에서 지금 또는 언제든지 전환할 수 있습니다.
+shopping-integrated-new-position-notification-move-right-button = 오른쪽으로 이동
+shopping-integrated-new-position-notification-move-left-button = 왼쪽으로 이동
+shopping-integrated-new-position-notification-dismiss-button = 확인
+
+## Combined setting for auto-open and auto-close.
+
+shopping-settings-auto-open-and-close-toggle =
+    .label = 리뷰 검사기를 자동으로 열고 닫기
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-settings-auto-open-and-close-description-three-sites = { $firstSite }, { $secondSite } 및 { $thirdSite }에서 제품을 볼 때 열고, 떠나면 닫음
+# Description text for regions where we support only one site (e.g. currently used in FR/DE with Amazon).
+# Variables:
+#   $currentSite (String) - The current shopping page name
+shopping-settings-auto-open-and-close-description-single-site = { $currentSite }에서 제품을 볼 때 열고, 나갈 때 닫음

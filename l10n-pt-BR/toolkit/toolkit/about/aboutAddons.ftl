@@ -206,6 +206,10 @@ addon-updates-manual-updates-found = Ver atualizações disponíveis
 
 addon-install-from-file = Instalar de um arquivo…
     .accesskey = I
+# Like `addon-install-from-file` but used when the `extensions.webextensions.prefer-update-over-install-for-existing-addon`
+# pref is set.
+addon-install-or-update-from-file = Instalar ou atualizar extensão a partir de arquivo…
+    .accesskey = I
 addon-install-from-file-dialog-title = Selecionar extensão para instalar
 addon-install-from-file-filter-name = Extensões
 addon-open-about-debugging = Depurar extensões
@@ -300,6 +304,11 @@ addon-options-button =
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
 discopane-intro2 = Extensões e temas permitem personalizar o { -brand-product-name }. Elas podem melhorar a privacidade, aumentar a produtividade, aprimorar mídias, mudar a aparência do { -brand-product-name } e muito mais. Esses pequenos programas de software geralmente são desenvolvidos por terceiros. Eis uma seleção que o { -brand-product-name } <a data-l10n-name="learn-more-trigger">recomenda</a> por ter excepcional segurança, desempenho e funcionalidade.
+# Explanatory introduction to the list of recommended add-ons. The action word
+# ("recommends") in the final sentence is a link to external documentation.
+# We hard code "Firefox" because we do not want to imply that a Firefox fork is
+# making this recommendation.
+discopane-intro3 = Extensões e temas permitem personalizar o { -brand-product-name }. Elas podem melhorar a privacidade, aumentar a produtividade, aprimorar mídias, mudar a aparência do { -brand-product-name } e muito mais. Esses pequenos programas geralmente são desenvolvidos por terceiros. Eis uma seleção que o Firefox <a data-l10n-name="learn-more-trigger">recomenda</a> por ter excepcional segurança, desempenho e funcionalidade.
 
 ## Add-on actions
 
@@ -435,8 +444,22 @@ addon-badge-recommended3 =
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
     .title = Extensão oficial desenvolvida pela Mozilla. Atende aos padrões de desempenho e segurança
+# This string needs to work in the context of other forks that are not Firefox
+# or built by Mozilla. In particular, we do not want to imply that an
+# organisation other than Mozilla or the Firefox team are performing the
+# security or performance reviews. As such, we avoid personalising language
+# like the words "our" or "we".
+addon-badge-verified4 =
+    .title = Esta extensão foi revisada para atender aos padrões de segurança e desempenho
 addon-badge-verified3 =
     .title = Esta extensão foi revisada para atender aos nossos padrões de segurança e desempenho.
+# This string needs to work in the context of other forks that are not Firefox
+# or built by Mozilla. In particular, we do not want to imply that an
+# organisation other than Mozilla or the Firefox team are making the
+# recommendation. As such, we hard code "Firefox" and avoid personalising
+# language like the words "our" or "we".
+addon-badge-recommended4 =
+    .title = O Firefox só recomenda extensões que atendem aos padrões de segurança e desempenho
 
 ##
 

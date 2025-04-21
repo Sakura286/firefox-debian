@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = Управление { -firefox-suggest-brand-name }
     .accesskey = Ь
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = Сообщить о некорректном местоположении
+urlbar-result-menu-show-less-frequently =
+    .label = Показывать реже
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = Не показывать предложения о погоде
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = Спасибо за ваш отзыв
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = Спасибо за ваш отзыв. Вы больше не увидите предложения о погоде.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -332,6 +349,9 @@ quickactions-cmd-addons2 = дополнения
 quickactions-bookmarks2 = Управление закладками
 quickactions-cmd-bookmarks = закладки
 # Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = Очистить недавнюю историю
+quickactions-cmd-clearrecenthistory = очистить недавнюю историю, история
+# Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Удаление истории
 quickactions-cmd-clearhistory = удалить историю
 # Opens about:downloads page
@@ -340,8 +360,18 @@ quickactions-cmd-downloads = загрузки
 # Opens about:addons page in the extensions section
 quickactions-extensions = Управление расширениями
 quickactions-cmd-extensions = расширения
+# Opens Firefox View
+quickactions-firefoxview = Открыть { -firefoxview-brand-name }
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = открыть { -firefoxview-brand-name }, { -firefoxview-brand-name }, открыть view, view
+# Opens SUMO home page
+quickactions-help = Справка по { -brand-product-name }
+quickactions-cmd-help = справка, поддержка
 # Opens the devtools web inspector
 quickactions-inspector2 = Открыть Инструменты разработчика
+quickactions-cmd-inspector2 = инспектор, devtools, инструменты разработчика
 quickactions-cmd-inspector = инспектор, инструменты разработки
 # Opens about:logins
 quickactions-logins2 = Управление паролями
@@ -366,6 +396,7 @@ quickactions-restart = Перезапустить { -brand-short-name }
 quickactions-cmd-restart = перезапустить
 # Opens the screenshot tool
 quickactions-screenshot3 = Сделать снимок экрана
+quickactions-cmd-screenshot2 = скриншот, сделать скриншот
 quickactions-cmd-screenshot = скриншот
 # Opens about:preferences
 quickactions-settings2 = Управление настройками
@@ -378,6 +409,7 @@ quickactions-update = Обновить { -brand-short-name }
 quickactions-cmd-update = обновление
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Исходный код страницы
+quickactions-cmd-viewsource2 = просмотр кода, исходный код, код страницы
 quickactions-cmd-viewsource = просмотр исходного текста, кода
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -736,7 +768,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = В этот раз искать в:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Параметры поиска
-urlbar-searchmode-popup-search-settings = Параметры поиска
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.

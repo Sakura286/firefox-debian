@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = მართეთ { -firefox-suggest-brand-name }
     .accesskey = მ
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = არაზუსტი მდებარეობის მოხსენება
+urlbar-result-menu-show-less-frequently =
+    .label = იშვიათად ჩვენება
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = ამინდის შემოთავაზებების გარეშე
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = გმადლობთ გამოხმაურებისთვის
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = გმადლობთ გამოხმაურებისთვის. ამინდის შემოთავაზებებს აღარ იხილავთ.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -332,6 +349,9 @@ quickactions-cmd-addons2 = დამატებები
 quickactions-bookmarks2 = სანიშნების მართვა
 quickactions-cmd-bookmarks = სანიშნები
 # Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = უახლესი ისტორიის გასუფთავება
+quickactions-cmd-clearrecenthistory = უახლესი ისტორიის გასუფთავება, ისტორია
+# Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = ისტორიის გასუფთავება
 quickactions-cmd-clearhistory = ისტორიის გასუფთავება
 # Opens about:downloads page
@@ -340,8 +360,18 @@ quickactions-cmd-downloads = ჩამოტვირთვები
 # Opens about:addons page in the extensions section
 quickactions-extensions = გაფართოებების მართვა
 quickactions-cmd-extensions = გაფართოებები
+# Opens Firefox View
+quickactions-firefoxview = გაიხსნას { -firefoxview-brand-name }
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = გაიხსნას { -firefoxview-brand-name }, { -firefoxview-brand-name }, ხედის გახსნა, ხედი
+# Opens SUMO home page
+quickactions-help = { -brand-product-name } – დახმარება
+quickactions-cmd-help = დახმარება, მხარდაჭერა
 # Opens the devtools web inspector
 quickactions-inspector2 = შემმუშავებლის ხელსაწყოების გახსნა
+quickactions-cmd-inspector2 = დაკვირვება, გამოკვლევა, devtools, dev tools
 quickactions-cmd-inspector = გამოკვლევა, შემუშავება
 # Opens about:logins
 quickactions-logins2 = პაროლების მართვა
@@ -366,6 +396,7 @@ quickactions-restart = ხელახლა გაეშვას { -brand-shor
 quickactions-cmd-restart = ხელახლა გაშვება
 # Opens the screenshot tool
 quickactions-screenshot3 = ეკრანის სურათის გადაღება
+quickactions-cmd-screenshot2 = ეკრანის სურათი, ეკრანის სურათის გადაღება
 quickactions-cmd-screenshot = ეკრანის ანაბეჭდი
 # Opens about:preferences
 quickactions-settings2 = პარამეტრების მართვა
@@ -378,6 +409,7 @@ quickactions-update = განახლდეს { -brand-short-name }
 quickactions-cmd-update = განახლება
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = გვერდის წყაროს ჩვენება
+quickactions-cmd-viewsource2 = წყაროს ნახვა, წყარო, გვერდის წყარო
 quickactions-cmd-viewsource = წყაროს ნახვა, პირველწყარო
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -731,7 +763,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = ძიებისთვის ამჯერად გამოიყენეთ:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = ძიების პარამეტრები
-urlbar-searchmode-popup-search-settings = ძიების პარამეტრები
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.

@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = Gestisci { -firefox-suggest-brand-name }
     .accesskey = G
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = Segnala posizione non precisa
+urlbar-result-menu-show-less-frequently =
+    .label = Mostra meno frequentemente
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = Non mostrare suggerimenti sul meteo
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = Grazie per il tuo feedback
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = Grazie per il tuo feedback. I suggerimenti sul meteo non verranno più visualizzati.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -354,6 +371,7 @@ quickactions-help = Supporto per { -brand-product-name }
 quickactions-cmd-help = supporto, aiuto, assistenza
 # Opens the devtools web inspector
 quickactions-inspector2 = Apri strumenti di sviluppo
+quickactions-cmd-inspector2 = analisi pagina, strumenti di sviluppo, sviluppo, inspector, devtools
 quickactions-cmd-inspector = analisi pagina, devtools, sviluppatori
 # Opens about:logins
 quickactions-logins2 = Gestisci password
@@ -378,6 +396,7 @@ quickactions-restart = Riavvia { -brand-short-name }
 quickactions-cmd-restart = riavvia
 # Opens the screenshot tool
 quickactions-screenshot3 = Cattura schermata
+quickactions-cmd-screenshot2 = screenshot, schermata, cattura schermata
 quickactions-cmd-screenshot = schermata, screenshot
 # Opens about:preferences
 quickactions-settings2 = Gestisci impostazioni
@@ -390,6 +409,7 @@ quickactions-update = Aggiorna { -brand-short-name }
 quickactions-cmd-update = aggiorna
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Visualizza sorgente pagina
+quickactions-cmd-viewsource2 = Visualizza sorgente, sorgente, sorgente pagina
 quickactions-cmd-viewsource = visualizza sorgente, sorgente
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -743,7 +763,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = Adesso cerca con:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Impostazioni ricerca
-urlbar-searchmode-popup-search-settings = Impostazioni ricerca
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1170,6 +1189,10 @@ popup-notification-addon-install-unsigned =
     .value = (non verificato)
 popup-notification-xpinstall-prompt-learn-more = Scopri come installare componenti aggiuntivi in completa sicurezza
 popup-notification-xpinstall-prompt-block-url = Mostra dettagli
+# Note: Access key is set to p to match "private" in the corresponding localized label.
+popup-notification-addon-privatebrowsing-checkbox2 =
+    .label = Consenti il funzionamento dell’estensione in finestre anonime
+    .accesskey = a
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
     .label = Esegui in finestre anonime

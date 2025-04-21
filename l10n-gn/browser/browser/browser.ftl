@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = Eñangareko { -firefox-suggest-brand-name }
     .accesskey = M
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = Emombe’u tendaite oĩ’ỹha
+urlbar-result-menu-show-less-frequently =
+    .label = Ehechauka sa’ive eikóvo
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = Ani ehechauka je’epy arapytu rehegua
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = Aguyje nde jehaipyrére
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = Aguyje ne remiandu rehe. Nderehechamoʼãvéima je’epy arapytu rehegua.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -332,6 +349,9 @@ quickactions-cmd-addons2 = moĩmbaha
 quickactions-bookmarks2 = Eñangareko techaukaháre
 quickactions-cmd-bookmarks = techaukaha
 # Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = Tembiasakue ramovéva ñembogue
+quickactions-cmd-clearrecenthistory = Embogue tembiasakue ramovéva, tembiasakue
+# Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Embogue Tembiasakue
 quickactions-cmd-clearhistory = embogue tembiasakue
 # Opens about:downloads page
@@ -340,8 +360,18 @@ quickactions-cmd-downloads = ñemboguejy
 # Opens about:addons page in the extensions section
 quickactions-extensions = Eñangareko jepysokuére
 quickactions-cmd-extensions = jepysokue
+# Opens Firefox View
+quickactions-firefoxview = Embojuruja { -firefoxview-brand-name }
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = Embojuruja { -firefoxview-brand-name }, { -firefoxview-brand-name }, mbojuruja recha, jehecha
+# Opens SUMO home page
+quickactions-help = { -brand-product-name } ñepytyvõ
+quickactions-cmd-help = pytyvõ, pytyvõha
 # Opens the devtools web inspector
 quickactions-inspector2 = Embojuruja tembiporu mboguatahárape g̃uarã
+quickactions-cmd-inspector2 = hechahára, devtools, tembiporu mboguatahárape g̃uarã
 quickactions-cmd-inspector = moambuekuaaha, ñemboguata rembiporu
 # Opens about:logins
 quickactions-logins2 = Eñangareko ñe’ẽñemíre
@@ -366,6 +396,7 @@ quickactions-restart = Emoñepyrũjey { -brand-short-name }
 quickactions-cmd-restart = Moñepyrũjey
 # Opens the screenshot tool
 quickactions-screenshot3 = Ejapyhy mba’erechaha
+quickactions-cmd-screenshot2 = mba’erechaha japyhy, ejapyhy mba’erechaha
 quickactions-cmd-screenshot = Ta’ãnga japyhy
 # Opens about:preferences
 quickactions-settings2 = Eñangareko ehayhuvévare
@@ -378,6 +409,7 @@ quickactions-update = Embohekopyahu { -brand-short-name }
 quickactions-cmd-update = mbohekopyahu
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Ehecha ayvu reñoiha
+quickactions-cmd-viewsource2 = ehecha ayvu reñoiha, teñoiha, kuatiarogue ayvu reñoiha
 quickactions-cmd-viewsource = ehecha teñoiha, teñoiha
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -734,7 +766,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = Ko’ág̃a eheka hendive:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Jehekaha ñemboheko
-urlbar-searchmode-popup-search-settings = Jehekaha ñemboheko
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -981,6 +1012,9 @@ panel-save-update-password = Ñe’ẽñemi
 # "More" item in macOS share menu
 menu-share-more =
     .label = Hetave…
+menu-share-copy-link =
+    .label = Embokuatia juajuha
+    .accesskey = L
 ui-tour-info-panel-close =
     .tooltiptext = Mboty
 

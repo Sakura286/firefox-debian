@@ -196,6 +196,21 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = Kelola { -firefox-suggest-brand-name }
     .accesskey = K
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = Laporkan lokasi yang tidak akurat
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = Jangan tampilkan saran cuaca
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = Terima kasih atas masukan Anda
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = Terima kasih atas masukan Anda. Anda tidak akan melihat saran cuaca lagi.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -332,6 +347,9 @@ quickactions-cmd-addons2 = pengaya
 quickactions-bookmarks2 = Kelola markah
 quickactions-cmd-bookmarks = markah
 # Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = Bersihkan riwayat terakhir
+quickactions-cmd-clearrecenthistory = bersihkan riwayat terkini, riwayat
+# Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Bersihkan Riwayat
 quickactions-cmd-clearhistory = bersihkan riwayat
 # Opens about:downloads page
@@ -340,6 +358,15 @@ quickactions-cmd-downloads = unduhan
 # Opens about:addons page in the extensions section
 quickactions-extensions = Kelola ekstensi
 quickactions-cmd-extensions = ekstensi
+# Opens Firefox View
+quickactions-firefoxview = Buka { -firefoxview-brand-name }
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = buka { -firefoxview-brand-name }, { -firefoxview-brand-name }, buka tampilan, lihat
+# Opens SUMO home page
+quickactions-help = Bantuan { -brand-product-name }
+quickactions-cmd-help = bantuan, dukungan
 # Opens the devtools web inspector
 quickactions-inspector2 = Buka Perangkat Pengembang
 quickactions-cmd-inspector = inspektur, perangkat pengembang
@@ -366,6 +393,7 @@ quickactions-restart = Mulai Ulang { -brand-short-name }
 quickactions-cmd-restart = mulai ulang
 # Opens the screenshot tool
 quickactions-screenshot3 = Ambil tangkapan layar
+quickactions-cmd-screenshot2 = tangkapan layar, ambil tangkapan layar
 quickactions-cmd-screenshot = tangkapan layar
 # Opens about:preferences
 quickactions-settings2 = Kelola pengaturan
@@ -378,6 +406,7 @@ quickactions-update = Perbarui { -brand-short-name }
 quickactions-cmd-update = versi baru
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Lihat Kode Sumber Laman
+quickactions-cmd-viewsource2 = lihat sumber, sumber, sumber laman
 quickactions-cmd-viewsource = lihat kode sumber, sumber
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -727,7 +756,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = Kali ini, cari dengan:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Setelan Pencarian
-urlbar-searchmode-popup-search-settings = Setelan Pencarian
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.

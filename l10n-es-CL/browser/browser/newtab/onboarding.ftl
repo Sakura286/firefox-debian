@@ -25,6 +25,8 @@ return-to-amo-subtitle = ¡Que bien! Has obtenido { -brand-short-name }
 return-to-amo-addon-title = Ahora obtengamos <img data-l10n-name="icon"/> <b>{ $addon-name }</b> para ti.
 return-to-amo-add-extension-label = Añadir la extensión
 return-to-amo-add-theme-label = Añadir el tema
+return-to-amo-theme-install-complete-label = Tema instalado
+return-to-amo-extension-install-complete-label = Extensión instalada
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
@@ -450,7 +452,6 @@ tab-groups-onboarding-create-group-no-alltabs-button-title = Encuentra tus grupo
 tab-groups-onboarding-saved-groups-title-2 = Cuando cierras un grupo de pestañas, puedes reabrirlo aquí en cualquier momento.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Encuentra tus grupos cerrados buscándolos en la barra de direcciones.
 tab-groups-onboarding-session-restore-title = Reabre tus grupos de pestañas aquí en cualquier momento.
-tab-groups-onboarding-saved-groups-title = Si cierras un grupo de pestañas, puedes reabrirlo aquí en cualquier momento.
 tab-groups-onboarding-dismiss = Aceptar
 
 ## Multi Profiles feature onboarding messages

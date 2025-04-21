@@ -25,6 +25,8 @@ return-to-amo-subtitle = Stupent, ussa has ti { -brand-short-name }
 return-to-amo-addon-title = Pertge n'emprovas ti ussa betg <img data-l10n-name="icon"/> <b>{ $addon-name }</b>?
 return-to-amo-add-extension-label = Agiuntar l'extensiun
 return-to-amo-add-theme-label = Agiuntar il design
+return-to-amo-theme-install-complete-label = Installà il design
+return-to-amo-extension-install-complete-label = Installà l’extensiun
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
@@ -451,7 +453,6 @@ tab-groups-onboarding-create-group-no-alltabs-button-title = Chatta tias gruppas
 tab-groups-onboarding-saved-groups-title-2 = Sche ti serras ina gruppa da tabs, pos ti la reavrir qua da tut temp.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Chatta tias gruppas serradas cun las tschertgar en la trav d’adressas.
 tab-groups-onboarding-session-restore-title = Reavra qua tias gruppas da tabs da tut temp.
-tab-groups-onboarding-saved-groups-title = Sche ti serras ina gruppa da tabs, pos ti la reavrir qua da tut temp.
 tab-groups-onboarding-dismiss = OK
 
 ## Multi Profiles feature onboarding messages

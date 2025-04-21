@@ -251,3 +251,65 @@ shopping-onboarding-dialog-close-button =
 #   $total (Int) - Total number of pages
 shopping-onboarding-welcome-steps-indicator-label =
     .aria-label = Progression : étape { $current } sur { $total }
+
+## Review Checker in Integrated sidebar
+
+# Opt-in message strings for Review Checker when it is integrated into the global sidebar.
+shopping-opt-in-integrated-headline = Achetez en toute confiance
+
+## Messages for callout for users not opted into the sidebar integrated version of Review Checker.
+
+shopping-callout-opt-in-integrated-headline = Pouvez-vous faire confiance à ces avis ?
+# Appears underneath shopping-opt-in-integrated-headline to answer the question 'Can you trust these reviews?'
+shopping-callout-not-opted-in-integrated-paragraph1 = Activez le vérificateur d’avis de { -brand-product-name } pour le savoir. Il fonctionne grâce à { -fakespot-brand-full-name } et utilise l’IA pour analyser les avis.
+shopping-callout-not-opted-in-integrated-paragraph2 = En sélectionnant « { shopping-opt-in-integrated-button } », vous acceptez la <a data-l10n-name="privacy_policy">politique de confidentialité</a> de { -brand-product-name } et les <a data-l10n-name="terms_of_use">conditions d’utilisation</a> de { -fakespot-brand-full-name }.
+shopping-callout-not-opted-in-integrated-reminder-dismiss-button = Ignorer
+shopping-callout-not-opted-in-integrated-reminder-accept-button = Activer le vérificateur d’avis
+shopping-callout-not-opted-in-integrated-reminder-do-not-show = Ne plus afficher cette recommandation
+shopping-callout-not-opted-in-integrated-reminder-show-fewer = Afficher moins de recommandations
+shopping-callout-not-opted-in-integrated-reminder-manage-settings = Gérer les paramètres
+shopping-opt-in-integrated-privacy-policy-and-terms-of-use = Le vérificateur d’avis fonctionne grâce à { -fakespot-brand-full-name }. En sélectionnant « { shopping-opt-in-integrated-button } », vous acceptez la <a data-l10n-name="privacy_policy">politique de confidentialité</a> de { -brand-product-name } et les <a data-l10n-name="terms_of_use">conditions d’utilisation</a> de { -fakespot-brand-name }.
+shopping-opt-in-integrated-button = Essayer le vérificateur d’avis
+
+## Message strings for Review Checker's empty states.
+
+shopping-empty-state-header = Prêt à vérifier les avis
+shopping-empty-state-supported-site = Consultez un produit et { -brand-product-name } vérifiera si les avis sont fiables.
+# We show a list of sites supported by Review Checker whenever a user opens the feature in an unsupported site.
+# This string will be displayed above the list of sites. The list will be hardcoded and does not require localization.
+shopping-empty-state-non-supported-site = Le vérificateur d’avis fonctionne lorsque vous achetez sur :
+
+## Confirm disabling Review Checker for newly opted out users
+
+shopping-integrated-callout-opted-out-title = Le vérificateur d’avis est désactivé
+shopping-integrated-callout-opted-out-subtitle = Pour le réactiver, sélectionnez l’étiquette de prix dans le panneau latéral et réactivez le vérificateur d’avis.
+
+## Callout for where to find Review Checker when the sidebar closes
+
+shopping-integrated-callout-sidebar-closed-title = Rouvrir le vérificateur d’avis
+shopping-integrated-callout-sidebar-closed-subtitle = Sélectionnez l’étiquette de prix dans le panneau latéral pour vérifier la fiabilité des avis d’un produit.
+shopping-integrated-callout-no-logo-sidebar-closed-subtitle = Cliquez sur le bouton dans le panneau latéral pour vérifier la fiabilité des avis d’un produit.
+
+## Strings for a notification card about Review Checker's new position in the sidebar.
+## The card will only appear for users that have the default sidebar position, which is on the left side for non RTL locales.
+## Review Checker in the sidebar is only available to US users at this time, so we can assume that the default position is on the left side.
+
+shopping-integrated-new-position-notification-title = Le même vérificateur d’avis, à un nouvel emplacement
+shopping-integrated-new-position-notification-move-right-button = Déplacer à droite
+shopping-integrated-new-position-notification-move-left-button = Déplacer à gauche
+shopping-integrated-new-position-notification-dismiss-button = J’ai compris
+
+## Combined setting for auto-open and auto-close.
+
+shopping-settings-auto-open-and-close-toggle =
+    .label = Ouvrir et fermer automatiquement le vérificateur d’avis
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-settings-auto-open-and-close-description-three-sites = S’ouvre lorsque vous consultez des produits sur { $firstSite }, { $secondSite } et { $thirdSite } et se ferme lorsque vous quittez le site
+# Description text for regions where we support only one site (e.g. currently used in FR/DE with Amazon).
+# Variables:
+#   $currentSite (String) - The current shopping page name
+shopping-settings-auto-open-and-close-description-single-site = S’ouvre lorsque vous consultez des produits sur { $currentSite } et se ferme lorsque vous quittez le site

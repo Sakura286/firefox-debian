@@ -4,7 +4,7 @@
 
 
 ## Error messages for failed HTTP web requests.
-## https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#client_error_responses
+## https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status#client_error_responses
 ## Variables:
 ##   $status (Number) - HTTP status code, for example 403
 
@@ -42,7 +42,7 @@ firefox-relay-opt-in-confirmation-postpone =
     .label = Most nem
     .accesskey = n
 firefox-relay-and-fxa-opt-in-confirmation-enable-button =
-    .label = Bejelentkezés a { -brand-product-name(case: "illative") } és egy maszk használata
+    .label = Bejelentkezés a { -brand-product-name }-be és egy maszk használata
     .accesskey = B
 firefox-relay-and-fxa-opt-in-confirmation-enable-button-sign-up =
     .label = Regisztráció

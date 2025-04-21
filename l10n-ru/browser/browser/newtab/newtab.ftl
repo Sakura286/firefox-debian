@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = Удалить из { -pocket-brand-name }
 newtab-menu-archive-pocket = Архивировать в { -pocket-brand-name }
 newtab-menu-show-privacy-info = Наши спонсоры и ваша приватность
 newtab-menu-about-fakespot = О { -fakespot-brand-name }
+newtab-menu-report-content = Пожаловаться на этот контент
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Блокировать
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = Отписаться от темы
 
 newtab-menu-manage-sponsored-content = Управление рекламным содержимым
 newtab-menu-our-sponsors-and-your-privacy = Наши спонсоры и ваша приватность
+newtab-menu-report-this-ad = Пожаловаться на эту рекламу
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -509,9 +511,6 @@ newtab-section-unblock-button = Разблокировать
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = Вы уверены, что хотите заблокировать этот раздел?
-newtab-section-confirm-block-section-p2 = Заблокированный раздел больше не будет отображаться в вашей ленте.
-newtab-section-block-section-button = Заблокировать этот раздел
 newtab-section-cancel-button = Не сейчас
 newtab-section-confirm-block-topic-p1 = Вы уверены, что хотите заблокировать эту тему?
 newtab-section-confirm-block-topic-p2 = Заблокированные темы больше не будут появляться в вашей ленте.
@@ -525,10 +524,33 @@ newtab-section-mangage-topics-title = Темы
 newtab-section-manage-topics-button-v2 =
     .label = Управление темами
 newtab-section-mangage-topics-followed-topics = Подписки
-newtab-section-mangage-topics-button =
-    .label = Отслеживаемые и заблокированные темы
-newtab-section-mangage-topics-followed-topics-subtitle = Отслеживаемые темы
 newtab-section-mangage-topics-followed-topics-empty-state = Вы пока не отслеживаете ни одну тему.
 newtab-section-mangage-topics-blocked-topics = Заблокированы
-newtab-section-mangage-topics-blocked-topics-subtitle = Заблокированные темы
 newtab-section-mangage-topics-blocked-topics-empty-state = Вы пока не заблокировали ни одной темы.
+newtab-custom-wallpaper-title = Пользовательские обои здесь
+# 'Make firefox yours" means to customize or personalize
+newtab-custom-wallpaper-subtitle = Загрузите свои обои или выберите цвет оформления, чтобы настроить { -brand-product-name } под себя.
+newtab-custom-wallpaper-cta = Попробовать
+
+## Strings for reporting ads and content
+
+newtab-report-content-why-reporting-this =
+    .label = Почему вы сообщаете об этом?
+newtab-report-ads-reason-not-interested =
+    .label = Мне не интересно
+newtab-report-ads-reason-inappropriate =
+    .label = Это неуместно
+newtab-report-ads-reason-seen-it-too-many-times =
+    .label = Я вижу это слишком много раз
+newtab-report-content-wrong-category =
+    .label = Неверная категория
+newtab-report-content-outdated =
+    .label = Неактуальное
+newtab-report-content-inappropriate-offensive =
+    .label = Неуместное или оскорбительное
+newtab-report-content-spam-misleading =
+    .label = Спам или вводящее в заблуждение
+newtab-report-cancel = Отмена
+newtab-report-submit = Отправить
+newtab-toast-thanks-for-feedback =
+    .message = Спасибо за ваш отзыв.

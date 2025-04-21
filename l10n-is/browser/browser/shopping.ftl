@@ -253,3 +253,37 @@ shopping-onboarding-dialog-close-button =
 #   $total (Int) - Total number of pages
 shopping-onboarding-welcome-steps-indicator-label =
     .aria-label = Framvinda: skref { $current } af { $total }
+
+## Review Checker in Integrated sidebar
+
+# Opt-in message strings for Review Checker when it is integrated into the global sidebar.
+shopping-opt-in-integrated-headline = Verslaðu áhyggjulaust
+
+## Messages for callout for users not opted into the sidebar integrated version of Review Checker.
+
+shopping-callout-opt-in-integrated-headline = Geturðu treyst þessum umsögnum?
+shopping-callout-not-opted-in-integrated-reminder-dismiss-button = Afgreiða
+shopping-callout-not-opted-in-integrated-reminder-accept-button = Kveikja á umsagnaskoðun
+shopping-callout-not-opted-in-integrated-reminder-do-not-show = Ekki birta þessi meðmæli aftur
+shopping-callout-not-opted-in-integrated-reminder-show-fewer = Birta færri meðmæli
+shopping-callout-not-opted-in-integrated-reminder-manage-settings = Sýsla með stillingar
+shopping-opt-in-integrated-button = Prófaðu umsagnaskoðun
+
+## Message strings for Review Checker's empty states.
+
+shopping-empty-state-header = Tilbúið í að yfirfara umsagnir
+
+## Confirm disabling Review Checker for newly opted out users
+
+
+## Callout for where to find Review Checker when the sidebar closes
+
+
+## Strings for a notification card about Review Checker's new position in the sidebar.
+## The card will only appear for users that have the default sidebar position, which is on the left side for non RTL locales.
+## Review Checker in the sidebar is only available to US users at this time, so we can assume that the default position is on the left side.
+
+shopping-integrated-new-position-notification-move-right-button = Færa til hægri
+
+## Combined setting for auto-open and auto-close.
+

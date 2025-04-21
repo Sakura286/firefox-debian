@@ -251,3 +251,45 @@ shopping-onboarding-dialog-close-button =
 #   $total (Int) - Total number of pages
 shopping-onboarding-welcome-steps-indicator-label =
     .aria-label = ਤਰੱਕੀ: { $total } ਵਿੱਚੋਂ { $current } ਪੜਾਅ
+
+## Review Checker in Integrated sidebar
+
+# Opt-in message strings for Review Checker when it is integrated into the global sidebar.
+shopping-opt-in-integrated-headline = ਭਰੋਸੇ ਨਾਲ ਖਰੀਦਦਾਰੀ ਕਰੋ
+
+## Messages for callout for users not opted into the sidebar integrated version of Review Checker.
+
+shopping-callout-opt-in-integrated-headline = ਕੀ ਤੁਸੀਂ ਇਹ ਰੀਵਿਊ ਉੱਤੇ ਭਰੋਸਾ ਕਰ ਸਕਦੇ ਹੋ?
+shopping-callout-not-opted-in-integrated-reminder-dismiss-button = ਖ਼ਾਰਜ ਕਰੋ
+shopping-callout-not-opted-in-integrated-reminder-accept-button = ਰੀਵਿਊ ਚੈਕਰ ਨੂੰ ਚਾਲੂ ਕਰੋ
+shopping-callout-not-opted-in-integrated-reminder-do-not-show = ਇਹ ਸਿਫ਼ਾਰਸ਼ ਮੁੜ ਕੇ ਨਾ ਦਿਖਾਓ
+shopping-callout-not-opted-in-integrated-reminder-show-fewer = ਸਿਫ਼ਾਰਸ਼ਾਂ ਥੋੜ੍ਹੀਆਂ ਘੱਟ ਦਿਖਾਓ
+shopping-callout-not-opted-in-integrated-reminder-manage-settings = ਸੈਟਿੰਗਾਂ ਦਾ ਇੰਤਜ਼ਾਮ ਕਰੋ
+shopping-opt-in-integrated-button = ਰੀਵਿਊ ਚੈਕਰ ਅਜ਼ਮਾਓ
+
+## Message strings for Review Checker's empty states.
+
+shopping-empty-state-header = ਰੀਵਿਊ ਦੀ ਜਾਂਚ ਲਈ ਤਿਆਰ
+# We show a list of sites supported by Review Checker whenever a user opens the feature in an unsupported site.
+# This string will be displayed above the list of sites. The list will be hardcoded and does not require localization.
+shopping-empty-state-non-supported-site = ਜਦੋਂ ਵੀ ਤੁਸੀਂ ਇੱਥੇ ਖਰੀਦਦਾਰੀ ਕਰਦੇ ਹੋ ਤਾਂ ਰੀਵਿਊ ਚੈਕਰ ਕੰਮ ਕਰਦਾ ਹੈ:
+
+## Confirm disabling Review Checker for newly opted out users
+
+shopping-integrated-callout-opted-out-title = ਰੀਵਿਊ ਚੈਕਰ ਬੰਦ ਹੈ
+
+## Callout for where to find Review Checker when the sidebar closes
+
+
+## Strings for a notification card about Review Checker's new position in the sidebar.
+## The card will only appear for users that have the default sidebar position, which is on the left side for non RTL locales.
+## Review Checker in the sidebar is only available to US users at this time, so we can assume that the default position is on the left side.
+
+shopping-integrated-new-position-notification-move-right-button = ਸੱਜੇ ਭੇਜੋ
+shopping-integrated-new-position-notification-move-left-button = ਖੱਬੇ ਭੇਜੋ
+shopping-integrated-new-position-notification-dismiss-button = ਸਮਝੇ
+
+## Combined setting for auto-open and auto-close.
+
+shopping-settings-auto-open-and-close-toggle =
+    .label = ਆਪਣੇ-ਆਪ ਰੀਵਿਊ ਚੈਕਰ ਨੂੰ ਖੋਲ੍ਹੋ ਅਤੇ ਬੰਦ ਕਰੋ

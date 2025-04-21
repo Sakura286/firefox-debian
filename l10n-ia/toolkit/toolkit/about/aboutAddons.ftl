@@ -201,6 +201,10 @@ addon-updates-manual-updates-found = Vider le actualisationes disponibile
 
 addon-install-from-file = Installar additivo ab un file…
     .accesskey = I
+# Like `addon-install-from-file` but used when the `extensions.webextensions.prefer-update-over-install-for-existing-addon`
+# pref is set.
+addon-install-or-update-from-file = Installar o promover additivos ab le file…
+    .accesskey = I
 addon-install-from-file-dialog-title = Selige le additivo a installar
 addon-install-from-file-filter-name = Additivos
 addon-open-about-debugging = Depurar le additivos
@@ -291,6 +295,16 @@ discopane-intro2 =
     tanto plus. Iste micre programmas software es sovente disveloppate per un tertie parte. Ecce
     un selection { -brand-product-name } <a data-l10n-name="learn-more-trigger">consiliate</a>
     pro securitate, prestation, e functionalitate exceptional.
+# Explanatory introduction to the list of recommended add-ons. The action word
+# ("recommends") in the final sentence is a link to external documentation.
+# We hard code "Firefox" because we do not want to imply that a Firefox fork is
+# making this recommendation.
+discopane-intro3 =
+    Extensiones e themas te permitte de personalisar { -brand-product-name }. Illos pote potentiar le confidentialitate,
+    augmentar le productivitate, meliorar le medios, cambiar le apparentia de { -brand-product-name }, e
+    tanto plus. Iste micre programmas software es sovente disveloppate per un tertie parte. Ecce
+    un selection { -brand-product-name } <a data-l10n-name="learn-more-trigger">consiliate</a> pro
+    securitate, prestation, e functionalitate exceptional.
 
 ## Add-on actions
 
@@ -426,8 +440,22 @@ addon-badge-recommended3 =
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
     .title = Extension official producite per Mozilla. Satisface le standards de securitate e rendimento
+# This string needs to work in the context of other forks that are not Firefox
+# or built by Mozilla. In particular, we do not want to imply that an
+# organisation other than Mozilla or the Firefox team are performing the
+# security or performance reviews. As such, we avoid personalising language
+# like the words "our" or "we".
+addon-badge-verified4 =
+    .title = Iste extension ha essite revidite pro satisfacer le standards de securitate e prestation
 addon-badge-verified3 =
     .title = Iste extension ha essite revidite pro satisfacer nostre standards de securitate e rendimento
+# This string needs to work in the context of other forks that are not Firefox
+# or built by Mozilla. In particular, we do not want to imply that an
+# organisation other than Mozilla or the Firefox team are making the
+# recommendation. As such, we hard code "Firefox" and avoid personalising
+# language like the words "our" or "we".
+addon-badge-recommended4 =
+    .title = Firefox recommenda solmente le extensiones que satisface le standards de securitate e prestation
 
 ##
 

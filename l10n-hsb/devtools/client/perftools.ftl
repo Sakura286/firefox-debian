@@ -68,6 +68,14 @@ perftools-button-add-directory = Zapis přidać
 perftools-button-remove-directory = Wubrane wotstronić
 perftools-button-edit-settings = Nastajenja wobdźěłać…
 
+## More actions menu
+
+perftools-menu-more-actions-button =
+    .title = Dalše akcije
+perftools-menu-more-actions-restart-with-profiling = { -brand-shorter-name } ze zmóžnjenym startowym profilowanjom znowa startować
+perftools-menu-more-actions-copy-for-startup = Wokolinowe wariable za startowe profilowanje kopěrować
+perftools-menu-more-actions-copy-for-perf-tests = Parametry za wukonowe testy kopěrować
+
 ## These messages are descriptions of the threads that can be enabled for the profiler.
 
 perftools-thread-gecko-main =

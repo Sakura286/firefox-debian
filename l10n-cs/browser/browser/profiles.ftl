@@ -15,6 +15,12 @@ profile-window-checkbox-label-2 =
             [with-cases] Zvolit profil při spuštění { -brand-short-name(case: "gen") }
            *[no-cases] Zvolit profil při spuštění aplikace { -brand-short-name }
         }
+# This subcopy appears below the checkbox when it is unchecked
+profile-window-checkbox-subcopy =
+    { -brand-short-name.case-status ->
+        [with-cases] { -brand-short-name } otevře váš naposledy použitý profil.
+       *[no-cases] Aplikace { -brand-short-name } otevře váš naposledy použitý profil.
+    }
 profile-window-create-profile = Vytvořit profil
 profile-card-edit-button =
     .title = Upravit profil
@@ -37,11 +43,9 @@ edit-profile-page-header = Upravit profil
 edit-profile-page-profile-name-label = Název profilu
 edit-profile-page-theme-header-2 =
     .label = Motiv vzhledu
-edit-profile-page-theme-header = Motiv vzhledu
 edit-profile-page-explore-themes = Prozkoumejte další motivy
 edit-profile-page-avatar-header-2 =
     .label = Avatar
-edit-profile-page-avatar-header = Avatar
 edit-profile-page-delete-button =
     .label = Smazat
 edit-profile-page-no-name = Tento profil pojmenujte, abyste jej později mohli najít. Kdykoli jej můžete přejmenovat.
@@ -114,6 +118,20 @@ profiles-light-theme = Světlý
 profiles-dark-theme = Tmavý
 # The default system theme
 profiles-system-theme = Systémový
+# This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-marigold-theme-2 = Měsíčková žlutá
+# This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-lavender-theme-2 = Světle levandulová
+# This light theme features very pale green tones. Its name evokes the color of pale green mint ice cream. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-lichen-theme-2 = Mátově zelená
+# This light theme features various shades of pink ranging from pale to bold. Its name evokes the color of a pink magnolia flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-magnolia-theme-2 = Magnolie růžová
+# Ocean blue is a dark theme that features very dark blues and black. Its name evokes the color of the deep ocean water. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-ocean-theme-2 = Modrý oceán
+# This dark theme features warm oranges, dark mahogany browns, and earthy red/brown colors. The name evokes the earthy colors of brick masonry. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-terracotta-theme-2 = Cihlově červená
+# This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-moss-theme-2 = Mechově zelená
 
 ## Alternative text for default profile icons
 

@@ -196,6 +196,20 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = Διαχείριση { -firefox-suggest-brand-name(case: "gen") }
     .accesskey = Δ
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = Αναφορά ανακριβούς τοποθεσίας
+urlbar-result-menu-show-less-frequently =
+    .label = Εμφάνιση σπανιότερα
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = Να μην εμφανίζονται προτάσεις καιρού
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = Ευχαριστούμε για τα σχόλιά σας
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -327,28 +341,41 @@ search-one-offs-actions =
 
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = Προβολή προσθέτων
-quickactions-cmd-addons2 = πρόσθετα
+quickactions-cmd-addons2 = πρόσθετα, add-ons
 # Opens the bookmarks library window
 quickactions-bookmarks2 = Διαχείριση σελιδοδεικτών
-quickactions-cmd-bookmarks = σελιδοδείκτες
+quickactions-cmd-bookmarks = σελιδοδείκτες, αγαπημένα
+# Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = Απαλοιφή πρόσφατου ιστορικού
+quickactions-cmd-clearrecenthistory = απαλοιφή πρόσφατου ιστορικού, ιστορικό
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Απαλοιφή ιστορικού
 quickactions-cmd-clearhistory = απαλοιφή ιστορικού, εκκαθάριση ιστορικού, διαγραφή ιστορικού
 # Opens about:downloads page
 quickactions-downloads2 = Προβολή λήψεων
-quickactions-cmd-downloads = λήψεις
+quickactions-cmd-downloads = λήψεις, αρχεία λήψης
 # Opens about:addons page in the extensions section
 quickactions-extensions = Διαχείριση επεκτάσεων
 quickactions-cmd-extensions = επεκτάσεις
+# Opens Firefox View
+quickactions-firefoxview = Άνοιγμα { -firefoxview-brand-name(case: "gen") }
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = άνοιγμα { -firefoxview-brand-name(case: "gen") }, { -firefoxview-brand-name(case: "nom") }, άνοιγμα προβολής, προβολή
+# Opens SUMO home page
+quickactions-help = Βοήθεια { -brand-product-name }
+quickactions-cmd-help = βοήθεια, υποστήριξη
 # Opens the devtools web inspector
 quickactions-inspector2 = Άνοιγμα εργαλείων ανάπτυξης
+quickactions-cmd-inspector2 = επιθεώρηση, επιθεώρηση σελίδας, εργαλεία ανάπτυξης, ανάπτυξη, devtools
 quickactions-cmd-inspector = επιθεώρηση, εργαλεία προγραμματιστή, εργαλεία ανάπτυξης, devtools
 # Opens about:logins
 quickactions-logins2 = Διαχείριση κωδικών πρόσβασης
-quickactions-cmd-logins = συνδέσεις, στοιχεία σύνδεσης, διαπιστευτήρια, κωδικοί πρόσβασης
+quickactions-cmd-logins = συνδέσεις, στοιχεία σύνδεσης, διαπιστευτήρια, κωδικοί πρόσβασης, κωδικοί
 # Opens about:addons page in the plugins section
 quickactions-plugins = Διαχείριση αρθρωμάτων
-quickactions-cmd-plugins = αρθρώματα
+quickactions-cmd-plugins = αρθρώματα, plugins
 # Opens the print dialog
 quickactions-print2 = Εκτύπωση σελίδας
 quickactions-cmd-print = εκτύπωση
@@ -357,7 +384,7 @@ quickactions-savepdf = Αποθήκευση σελίδας ως PDF
 quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Άνοιγμα ιδιωτικού παραθύρου
-quickactions-cmd-private = ιδιωτική περιήγηση
+quickactions-cmd-private = ιδιωτική περιήγηση, ανώνυμη περιήγηση
 # Opens a SUMO article explaining how to refresh
 quickactions-refresh = Ανανέωση του { -brand-short-name }
 quickactions-cmd-refresh = ανανέωση, επαναφόρτωση
@@ -366,7 +393,8 @@ quickactions-restart = Επανεκκίνηση του { -brand-short-name }
 quickactions-cmd-restart = επανεκκίνηση
 # Opens the screenshot tool
 quickactions-screenshot3 = Λήψη στιγμιότυπου
-quickactions-cmd-screenshot = στιγμιότυπο
+quickactions-cmd-screenshot2 = στιγμιότυπο, στιγμιότυπο οθόνης, λήψη στιγμιότυπου, screenshot
+quickactions-cmd-screenshot = στιγμιότυπο, στιγμιότυπο οθόνης, screenshot
 # Opens about:preferences
 quickactions-settings2 = Διαχείριση ρυθμίσεων
 quickactions-cmd-settings = ρυθμίσεις, προτιμήσεις, επιλογές
@@ -375,10 +403,11 @@ quickactions-themes = Διαχείριση θεμάτων
 quickactions-cmd-themes = θέματα
 # Opens a SUMO article explaining how to update the browser
 quickactions-update = Ενημέρωση του { -brand-short-name }
-quickactions-cmd-update = ενημέρωση
+quickactions-cmd-update = ενημέρωση, αναβάθμιση
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Προβολή πηγαίου κώδικα σελίδας
-quickactions-cmd-viewsource = προβολή πηγής, πηγαίος κώδικας
+quickactions-cmd-viewsource2 = προβολή πηγής, πηγή, πηγή σελίδας
+quickactions-cmd-viewsource = προβολή πηγής, πηγαίος κώδικας, πηγή
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
     .title = Μάθετε περισσότερα για τις γρήγορες ενέργειες
@@ -731,7 +760,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = Αυτήν τη φορά αναζήτηση με:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Ρυθμίσεις αναζήτησης
-urlbar-searchmode-popup-search-settings = Ρυθμίσεις αναζήτησης
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.

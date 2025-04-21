@@ -216,6 +216,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = Spravovat { -firefox-suggest-brand-name }
     .accesskey = S
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = Nahlásit nepřesnou polohu
+urlbar-result-menu-show-less-frequently =
+    .label = Zobrazit méně často
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = Nezobrazovat návrhy počasí
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = Děkujeme za vaši zpětnou vazbu
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = Děkujeme za vaši zpětnou vazbu. Návrhy počasí už neuvidíte.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -352,6 +369,9 @@ quickactions-cmd-addons2 = doplňky
 quickactions-bookmarks2 = Správa záložek
 quickactions-cmd-bookmarks = záložky
 # Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = Vymazat nedávnou historii
+quickactions-cmd-clearrecenthistory = vymazat nedávnou historii, historii
+# Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Vymazat historii
 quickactions-cmd-clearhistory = vymazat historii
 # Opens about:downloads page
@@ -360,8 +380,22 @@ quickactions-cmd-downloads = stahování
 # Opens about:addons page in the extensions section
 quickactions-extensions = Správa rozšíření
 quickactions-cmd-extensions = rozšíření
+# Opens Firefox View
+quickactions-firefoxview = Otevřít { -firefoxview-brand-name(case: "acc") }
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = otevřít { -firefoxview-brand-name }, { -firefoxview-brand-name }, otevřít přehled, přehled
+# Opens SUMO home page
+quickactions-help =
+    { -brand-product-name.case-status ->
+        [with-cases] Nápověda { -brand-product-name(case: "gen") }
+       *[no-cases] Nápověda aplikace { -brand-product-name }
+    }
+quickactions-cmd-help = nápověda, podpora
 # Opens the devtools web inspector
 quickactions-inspector2 = Otevřít nástroje pro vývojáře
+quickactions-cmd-inspector2 = inspektor, inspector, devtools, vývojářské nástroje
 quickactions-cmd-inspector = průzkumník, nástroje pro vývojáře, devtools
 # Opens about:logins
 quickactions-logins2 = Správa hesel
@@ -394,6 +428,7 @@ quickactions-restart =
 quickactions-cmd-restart = restart, restartovat
 # Opens the screenshot tool
 quickactions-screenshot3 = Pořídit snímek stránky
+quickactions-cmd-screenshot2 = snímek obrazovky, pořízení snímku obrazovky
 quickactions-cmd-screenshot = snímek obrazovky, stránky
 # Opens about:preferences
 quickactions-settings2 = Nastavení
@@ -410,6 +445,7 @@ quickactions-update =
 quickactions-cmd-update = aktualizace, aktualizovat
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Zobrazit zdrojový kód stránky
+quickactions-cmd-viewsource2 = zobrazit zdrojový kód, zdrojový kód, zdrojový kód stránky
 quickactions-cmd-viewsource = zdrojový kód
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -812,7 +848,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = Vyhledat pomocí:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Nastavení vyhledávání
-urlbar-searchmode-popup-search-settings = Nastavení vyhledávání
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.

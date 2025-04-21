@@ -332,6 +332,9 @@ quickactions-cmd-addons2 = components adizionâi
 quickactions-bookmarks2 = Gjestìs segnelibris
 quickactions-cmd-bookmarks = segnelibris
 # Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = Nete la cronologjie resinte
+quickactions-cmd-clearrecenthistory = nete cronologjie resinte, cronologjie
+# Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Nete la cronologjie
 quickactions-cmd-clearhistory = nete la cronologjie
 # Opens about:downloads page
@@ -340,8 +343,18 @@ quickactions-cmd-downloads = discjamâts
 # Opens about:addons page in the extensions section
 quickactions-extensions = Gjestìs estensions
 quickactions-cmd-extensions = estensions
+# Opens Firefox View
+quickactions-firefoxview = Vierç { -firefoxview-brand-name }
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = vierç { -firefoxview-brand-name }, { -firefoxview-brand-name }, vierç view, view
+# Opens SUMO home page
+quickactions-help = Jutori par { -brand-product-name }
+quickactions-cmd-help = jutori, supuart, assistence
 # Opens the devtools web inspector
 quickactions-inspector2 = Vierç struments di disvilup
+quickactions-cmd-inspector2 = ispetôr, struments di svilup, devtools
 quickactions-cmd-inspector = ispetôr, struments dai disvilupadôrs
 # Opens about:logins
 quickactions-logins2 = Gjestìs passwords
@@ -366,6 +379,7 @@ quickactions-restart = Torne invie { -brand-short-name }
 quickactions-cmd-restart = torne invie
 # Opens the screenshot tool
 quickactions-screenshot3 = Cature une videade
+quickactions-cmd-screenshot2 = schermade, videade, cature une schermade
 quickactions-cmd-screenshot = videade
 # Opens about:preferences
 quickactions-settings2 = Gjestìs impostazions
@@ -378,6 +392,7 @@ quickactions-update = Inzorne { -brand-short-name }
 quickactions-cmd-update = inzorne
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Viôt codiç sorzint de pagjine
+quickactions-cmd-viewsource2 = visualize sorzint, sorzint, sorzint pagjine
 quickactions-cmd-viewsource = visualize sorzint, sorzint
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -732,7 +747,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = Cheste volte cîr cun:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Impostazions ricercje
-urlbar-searchmode-popup-search-settings = Impostazions ricercje
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.

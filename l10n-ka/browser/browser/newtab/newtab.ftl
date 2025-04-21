@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = წაშლა { -pocket-brand-name }-იდან
 newtab-menu-archive-pocket = დაარქივება { -pocket-brand-name }-ში
 newtab-menu-show-privacy-info = ჩვენი დამკვეთები და თქვენი პირადულობა
 newtab-menu-about-fakespot = გაიცანით { -fakespot-brand-name }
+newtab-menu-report-content = ამ მასალის გასაჩივრება
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = აკრძალვა
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = თემის მიდევნების �
 
 newtab-menu-manage-sponsored-content = შეკვეთილი მასალების მართვა
 newtab-menu-our-sponsors-and-your-privacy = ჩვენი დამკვეთები და თქვენი პირადულობა
+newtab-menu-report-this-ad = ამ რეკლამის გასაჩივრება
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -507,9 +509,6 @@ newtab-section-unblock-button = შეზღუდვის მოხსნა
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = გსურთ ამ ნაწილის შეზღუდვა?
-newtab-section-confirm-block-section-p2 = შეზღუდული ნაწილები აღარ გამოჩნდება თქვენს არხში.
-newtab-section-block-section-button = ამ ნაწილის შეზღუდვა
 newtab-section-cancel-button = ახლა არა
 newtab-section-confirm-block-topic-p1 = ნამდვილად გსურთ ამ თემის შეზღუდვა?
 newtab-section-confirm-block-topic-p2 = შეზღუდული თემები აღარ გამოჩნდება თქვენს არხში.
@@ -523,10 +522,33 @@ newtab-section-mangage-topics-title = თემები
 newtab-section-manage-topics-button-v2 =
     .label = თემების მართვა
 newtab-section-mangage-topics-followed-topics = მიდევნებული
-newtab-section-mangage-topics-button =
-    .label = მიდევნებული და შეზღუდული თემები
-newtab-section-mangage-topics-followed-topics-subtitle = მიდევნებული თემები
 newtab-section-mangage-topics-followed-topics-empty-state = თქვენ ჯერ არცერთ თემას არ ადევნებთ თვალს.
 newtab-section-mangage-topics-blocked-topics = შეზღუდული
-newtab-section-mangage-topics-blocked-topics-subtitle = შეზღუდული თემები
 newtab-section-mangage-topics-blocked-topics-empty-state = თქვენ ჯერ არცერთი თემა არ შეგიზღუდავთ.
+newtab-custom-wallpaper-title = მორგებული ფონები აქაა
+# 'Make firefox yours" means to customize or personalize
+newtab-custom-wallpaper-subtitle = ატვირთეთ საკუთარი ფონი ან შეარჩიეთ სასურველი ფერი, რომ გახადოთ { -brand-product-name } მეტად თქვენებური.
+newtab-custom-wallpaper-cta = მოსინჯვა
+
+## Strings for reporting ads and content
+
+newtab-report-content-why-reporting-this =
+    .label = რა არის მოხსენების მიზეზი?
+newtab-report-ads-reason-not-interested =
+    .label = არ იქცევს ჩემს ყურადღებას
+newtab-report-ads-reason-inappropriate =
+    .label = შეუსაბამოა
+newtab-report-ads-reason-seen-it-too-many-times =
+    .label = ზედმეტად ხშირად ვხედავ
+newtab-report-content-wrong-category =
+    .label = უმართებულოდაა დაჯგუფებული
+newtab-report-content-outdated =
+    .label = მოძველებულია
+newtab-report-content-inappropriate-offensive =
+    .label = შუსაბამო ან უხამსი შინაარსისაა
+newtab-report-content-spam-misleading =
+    .label = უსარგებლო ან თაღლითურია
+newtab-report-cancel = გაუქმება
+newtab-report-submit = გაგზავნა
+newtab-toast-thanks-for-feedback =
+    .message = გმადლობთ გამოხმაურებისთვის.

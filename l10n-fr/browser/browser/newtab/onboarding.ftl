@@ -25,6 +25,8 @@ return-to-amo-subtitle = Parfait, vous disposez de { -brand-short-name }
 return-to-amo-addon-title = À présent, installons <img data-l10n-name="icon"/> <b>{ $addon-name }</b>.
 return-to-amo-add-extension-label = Ajouter l’extension
 return-to-amo-add-theme-label = Ajouter le thème
+return-to-amo-theme-install-complete-label = Thème installé
+return-to-amo-extension-install-complete-label = Extension installée
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
@@ -451,7 +453,6 @@ tab-groups-onboarding-create-group-no-alltabs-button-title = Retrouvez vos group
 tab-groups-onboarding-saved-groups-title-2 = Lorsque vous fermez un groupe d’onglets, vous pouvez le rouvrir ici à tout moment.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Retrouvez les groupes fermés en les recherchant dans la barre d’adresse.
 tab-groups-onboarding-session-restore-title = Rouvrez à tout moment vos groupes d’onglets ici.
-tab-groups-onboarding-saved-groups-title = Si vous fermez un groupe d’onglets, vous pouvez le rouvrir ici à tout moment.
 tab-groups-onboarding-dismiss = OK
 
 ## Multi Profiles feature onboarding messages

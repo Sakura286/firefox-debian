@@ -20,6 +20,11 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Ssuter { $provider }
+genai-menu-remove-generic =
+    .label = Kkes AI chatbot
+# $provider (string) - name of the provider
+genai-menu-remove-provider =
+    .label = Kkes { $provider }
 genai-input-ask-generic =
     .placeholder = Ssuter deg AI chatbot…
 # $provider (string) - name of the provider
@@ -88,6 +93,7 @@ genai-onboarding-chatgpt-generate = Sirew aḍris, tugniwin akked tengalt
 genai-onboarding-chatgpt-analyze = Sleḍ isemliyen d tugniwin
 genai-onboarding-chatgpt-price = Tixtiṛyin tilelliyin d tid n lexlaṣ; amiḍan yettwasra i kra n tmura akked twuriwin
 genai-onboarding-copilot-generate = Sirew aḍris, tugniwin akked tengalt
+genai-onboarding-copilot-analyze = Sleḍ tugniwin
 genai-onboarding-gemini-generate = Sirew aḍris, tugniwin akked tengalt
 genai-onboarding-gemini-analyze = Sleḍ tugniwin (tileliyin) akked yisemliyen (n lexlaṣ)
 genai-onboarding-gemini-price = Tixtiṛyin tilelliyin d tid n lexlaṣ; amiḍan yettwasra
@@ -98,3 +104,9 @@ genai-onboarding-lechat-price = D ilelli: amiḍan yettwasra
 
 ## Model Optin Component
 
+genai-model-optin-continue =
+    .label = Kemmel
+genai-model-optin-optout =
+    .label = Sefsex
+genai-model-optin-cancel =
+    .label = Sefsex

@@ -85,6 +85,13 @@ client-auth-cert-details-issued-by = Rilasciato da: { $issuedBy }
 # Variables:
 # $storedOn (String) - The name of the token holding the certificate (for example, "OS Client Cert Token (Modern)")
 client-auth-cert-details-stored-on = Archiviato in: { $storedOn }
+client-auth-cert-remember-label = Ricorda questa scelta:
+client-auth-cert-remember-never =
+    .label = Una volta
+client-auth-cert-remember-always =
+    .label = In modo permanente
+client-auth-cert-remember-temporarily =
+    .label = Per questa sessione
 client-auth-cert-remember-box =
     .label = Ricorda questa scelta
 
@@ -104,3 +111,4 @@ set-password-reminder = Importante: se si dovesse scordare la password della cop
 # Variables:
 # $tokenName (String) - The name of the token to authenticate to (for example, "OS Client Cert Token (Modern)")
 protected-auth-alert = Effettuare l’autenticazione utilizzando il token “{ $tokenName }”. La modalità precisa dipende dal token, ad esempio potrebbe essere necessario utilizzare un lettore di impronte digitali o inserire un codice con un tastierino numerico.
+

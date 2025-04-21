@@ -251,3 +251,79 @@ shopping-onboarding-dialog-close-button =
 #   $total (Int) - Total number of pages
 shopping-onboarding-welcome-steps-indicator-label =
     .aria-label = Avanzament: pas { $current } di { $total }
+
+## Review Checker in Integrated sidebar
+
+# Opt-in message strings for Review Checker when it is integrated into the global sidebar.
+shopping-opt-in-integrated-headline = Fâs compris cun fidance
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-opt-in-integrated-subtitle = Ative Verifiche recensions in { -brand-product-name } par valutâ la afidabilitât des recensions sui prodots prime di comprâju. Cheste funzion e sfrute la tecnologjie IA par analizâ lis recensions e e funzione cuant che tu fasis compris su { $firstSite }, { $secondSite } e { $thirdSite }. <a data-l10n-name="learn_more">Plui informazions</a>
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-opt-in-integrated-subtitle-unsupported-site = Verifiche recensions in { -brand-product-name } ti jude a valutâ la afidabilitât des recensions sui prodots prime di comprâju. Cheste funzion e sfrute la tecnologjie IA par analizâ lis recensions e e funzione cuant che tu fasis compris su { $firstSite }, { $secondSite } e { $thirdSite }. <a data-l10n-name="learn_more">Plui informazions</a>
+
+## Messages for callout for users not opted into the sidebar integrated version of Review Checker.
+
+shopping-callout-opt-in-integrated-headline = Puedistu fidâti di chestis recensions?
+# Appears underneath shopping-opt-in-integrated-headline to answer the question 'Can you trust these reviews?'
+shopping-callout-not-opted-in-integrated-paragraph1 = Ative Verifiche recensions in { -brand-product-name } par scuvierzilu. Cheste funzion e je basade su { -fakespot-brand-full-name } e e dopre la tecnologjie IA par analizâ lis recensions.
+shopping-callout-not-opted-in-integrated-paragraph2 = Selezionant “{ shopping-opt-in-integrated-button }” tu acetis la <a data-l10n-name="privacy_policy">informative su la riservatece</a> di { -brand-product-name } e lis <a data-l10n-name="terms_of_use">cundizions di utilizazion</a> di { -fakespot-brand-full-name }.
+shopping-callout-not-opted-in-integrated-reminder-dismiss-button = Siere
+shopping-callout-not-opted-in-integrated-reminder-accept-button = Ative Verifiche recensions
+shopping-callout-not-opted-in-integrated-reminder-do-not-show = No sta mostrâ di gnûf cheste racomandazion
+shopping-callout-not-opted-in-integrated-reminder-show-fewer = Mostre mancul racomandazions
+shopping-callout-not-opted-in-integrated-reminder-manage-settings = Gjestìs impostazions
+shopping-opt-in-integrated-privacy-policy-and-terms-of-use = Verifiche recensions e je realizade di { -fakespot-brand-full-name }. Selezionant “{ shopping-opt-in-integrated-button }“ tu acetis la <a data-l10n-name="privacy_policy">informative su la riservatece</a> di { -brand-product-name } e lis <a data-l10n-name="terms_of_use">cundizions di utilizazion</a> di { -fakespot-brand-name }.
+shopping-opt-in-integrated-button = Prove Verifiche recensions
+
+## Message strings for Review Checker's empty states.
+
+shopping-empty-state-header = Pront par controlâ lis recensions
+shopping-empty-state-supported-site = Visualize un prodot e { -brand-product-name } al controlarà se lis recensions a son afidabilis.
+# We show a list of sites supported by Review Checker whenever a user opens the feature in an unsupported site.
+# This string will be displayed above the list of sites. The list will be hardcoded and does not require localization.
+shopping-empty-state-non-supported-site = La Verifiche recensions e funzione cuant che tu fasis compris su:
+
+## Confirm disabling Review Checker for newly opted out users
+
+shopping-integrated-callout-opted-out-title = La Verifiche recensions e je disativade
+shopping-integrated-callout-opted-out-subtitle = Par tornâ a ativâle, selezione il cartelin dal presit te sbare laterâl e ative Verifiche recensions.
+
+## Callout for where to find Review Checker when the sidebar closes
+
+shopping-integrated-callout-sidebar-closed-title = Torne a Verifiche recensions
+shopping-integrated-callout-sidebar-closed-subtitle = Selezione il cartelin dal presit te sbare laterâl par controlâ se tu puedis fidâti des recensions di un prodot.
+shopping-integrated-callout-no-logo-sidebar-closed-subtitle = Selezione il boton te sbare laterâl par contolâ se tu puedis fidâti des recensions di un prodot.
+
+## Strings for a notification card about Review Checker's new position in the sidebar.
+## The card will only appear for users that have the default sidebar position, which is on the left side for non RTL locales.
+## Review Checker in the sidebar is only available to US users at this time, so we can assume that the default position is on the left side.
+
+shopping-integrated-new-position-notification-title = Stesse Verifiche recensions, gnove posizion
+shopping-integrated-new-position-notification-move-right-subtitle = Manten in cheste posizion Verifiche recensions e il rest de sbare laterâl di { -brand-product-name } o spostilis a diestre. Cambie daurman o cuant che tu vûs tes <a data-l10n-name="sidebar_settings">impostazions de sbare laterâl</a>.
+shopping-integrated-new-position-notification-move-left-subtitle = Manten in cheste posizion Verifiche recensions e il rest de sbare laterâl di { -brand-product-name } o spostilis a çampe. Cambie daurman o cuant che tu vûs tes <a data-l10n-name="sidebar_settings">impostazions de sbare laterâl</a>.
+shopping-integrated-new-position-notification-move-right-button = Sposte a diestre
+shopping-integrated-new-position-notification-move-left-button = Sposte a çampe
+shopping-integrated-new-position-notification-dismiss-button = Capît
+
+## Combined setting for auto-open and auto-close.
+
+shopping-settings-auto-open-and-close-toggle =
+    .label = Vierç e siere in automatic Verifiche recensions
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-settings-auto-open-and-close-description-three-sites = Si vierç cuant che tu visualizis prodots su { $firstSite }, { $secondSite } e { $thirdSite } e si siere cuant che tu jessis
+# Description text for regions where we support only one site (e.g. currently used in FR/DE with Amazon).
+# Variables:
+#   $currentSite (String) - The current shopping page name
+shopping-settings-auto-open-and-close-description-single-site = Si vierç cuant che tu visualizis prodots su { $currentSite } e si siere cuant che tu jessis

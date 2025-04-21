@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = Delete from { -pocket-brand-name }
 newtab-menu-archive-pocket = Archive in { -pocket-brand-name }
 newtab-menu-show-privacy-info = Our sponsors & your privacy
 newtab-menu-about-fakespot = About { -fakespot-brand-name }
+newtab-menu-report-content = Report this content
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Block
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = Unfollow Topic
 
 newtab-menu-manage-sponsored-content = Manage sponsored content
 newtab-menu-our-sponsors-and-your-privacy = Our sponsors and your privacy
+newtab-menu-report-this-ad = Report this ad
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -508,9 +510,6 @@ newtab-section-unblock-button = Unblock
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = Are you sure you want to block this section?
-newtab-section-confirm-block-section-p2 = Blocked section will no longer appear in your feed.
-newtab-section-block-section-button = Block this section
 newtab-section-cancel-button = Not now
 newtab-section-confirm-block-topic-p1 = Are you sure you want to block this topic?
 newtab-section-confirm-block-topic-p2 = Blocked topics will no longer appear in your feed.
@@ -524,10 +523,33 @@ newtab-section-mangage-topics-title = Topics
 newtab-section-manage-topics-button-v2 =
     .label = Manage topics
 newtab-section-mangage-topics-followed-topics = Followed
-newtab-section-mangage-topics-button =
-    .label = Followed and blocked topics
-newtab-section-mangage-topics-followed-topics-subtitle = Followed Topics
 newtab-section-mangage-topics-followed-topics-empty-state = You have not followed any topics yet.
 newtab-section-mangage-topics-blocked-topics = Blocked
-newtab-section-mangage-topics-blocked-topics-subtitle = Blocked Topics
 newtab-section-mangage-topics-blocked-topics-empty-state = You have not blocked any topics yet.
+newtab-custom-wallpaper-title = Custom wallpapers are here
+# 'Make firefox yours" means to customize or personalize
+newtab-custom-wallpaper-subtitle = Upload your own wallpaper or pick a custom colour to make { -brand-product-name } yours.
+newtab-custom-wallpaper-cta = Try it
+
+## Strings for reporting ads and content
+
+newtab-report-content-why-reporting-this =
+    .label = Why are you reporting this?
+newtab-report-ads-reason-not-interested =
+    .label = I’m not interested
+newtab-report-ads-reason-inappropriate =
+    .label = It’s inappropriate
+newtab-report-ads-reason-seen-it-too-many-times =
+    .label = I’ve seen it too many times
+newtab-report-content-wrong-category =
+    .label = Wrong category
+newtab-report-content-outdated =
+    .label = Outdated
+newtab-report-content-inappropriate-offensive =
+    .label = Inappropriate or offensive
+newtab-report-content-spam-misleading =
+    .label = Spam or misleading
+newtab-report-cancel = Cancel
+newtab-report-submit = Submit
+newtab-toast-thanks-for-feedback =
+    .message = Thanks for your feedback.

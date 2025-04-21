@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = Gérer { -firefox-suggest-brand-name }
     .accesskey = G
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = Signaler une localisation inexacte
+urlbar-result-menu-show-less-frequently =
+    .label = Afficher moins souvent
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = Ne pas afficher les suggestions météo
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = Merci de votre retour
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = Merci de votre retour. Vous ne verrez plus de suggestions météo.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -332,6 +349,9 @@ quickactions-cmd-addons2 = modules complémentaires
 quickactions-bookmarks2 = Organiser les marque-pages
 quickactions-cmd-bookmarks = marque-pages
 # Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = Effacer l’historique récent
+quickactions-cmd-clearrecenthistory = effacer l’historique récent, historique
+# Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Effacer l’historique
 quickactions-cmd-clearhistory = effacer l’historique
 # Opens about:downloads page
@@ -340,8 +360,18 @@ quickactions-cmd-downloads = téléchargements
 # Opens about:addons page in the extensions section
 quickactions-extensions = Gérer les extensions
 quickactions-cmd-extensions = extensions
+# Opens Firefox View
+quickactions-firefoxview = Ouvrir { -firefoxview-brand-name }
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = ouvrir { -firefoxview-brand-name }, { -firefoxview-brand-name }, ouvrir view, view
+# Opens SUMO home page
+quickactions-help = Aide de { -brand-product-name }
+quickactions-cmd-help = aide, assistance
 # Opens the devtools web inspector
 quickactions-inspector2 = Ouvrir les outils de développement
+quickactions-cmd-inspector2 = inspecteur, outils de développement
 quickactions-cmd-inspector = inspecteur, outils de développement
 # Opens about:logins
 quickactions-logins2 = Gérer les mots de passe
@@ -366,6 +396,7 @@ quickactions-restart = Redémarrer { -brand-short-name }
 quickactions-cmd-restart = redémarrer
 # Opens the screenshot tool
 quickactions-screenshot3 = Effectuer une capture d’écran
+quickactions-cmd-screenshot2 = capture d’écran, prendre une capture d’écran
 quickactions-cmd-screenshot = capture d’écran
 # Opens about:preferences
 quickactions-settings2 = Gérer les paramètres
@@ -378,6 +409,7 @@ quickactions-update = Mettre à jour { -brand-short-name }
 quickactions-cmd-update = mettre à jour
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Afficher le code source de la page
+quickactions-cmd-viewsource2 = afficher la source, code source, code source de la page
 quickactions-cmd-viewsource = afficher la source, source
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -734,7 +766,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = Pour cette fois-ci, rechercher avec :
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Paramètres de recherche
-urlbar-searchmode-popup-search-settings = Paramètres de recherche
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.

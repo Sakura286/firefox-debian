@@ -25,6 +25,8 @@ return-to-amo-subtitle = Τέλεια, αποκτήσατε το { -brand-short-
 return-to-amo-addon-title = Τώρα, προτείνουμε το <img data-l10n-name="icon"/> <b>{ $addon-name }</b>.
 return-to-amo-add-extension-label = Προσθήκη επέκτασης
 return-to-amo-add-theme-label = Προσθήκη θέματος
+return-to-amo-theme-install-complete-label = Το θέμα εγκαταστάθηκε
+return-to-amo-extension-install-complete-label = Η επέκταση εγκαταστάθηκε
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
@@ -450,7 +452,6 @@ tab-groups-onboarding-create-group-no-alltabs-button-title = Βρείτε τις
 tab-groups-onboarding-saved-groups-title-2 = Όταν κλείσετε μια ομάδα καρτελών, μπορείτε να την ανοίξετε ξανά εδώ, ανά πάσα στιγμή.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Βρείτε τις ομάδες που κλείσατε αναζητώντας τες στη γραμμή διευθύνσεων.
 tab-groups-onboarding-session-restore-title = Ανοίξτε ξανά τις ομάδες καρτελών σας εδώ, ανά πάσα στιγμή.
-tab-groups-onboarding-saved-groups-title = Αν κλείσετε μια ομάδα καρτελών, μπορείτε να την ανοίξετε ξανά εδώ ανά πάσα στιγμή.
 tab-groups-onboarding-dismiss = OK
 
 ## Multi Profiles feature onboarding messages

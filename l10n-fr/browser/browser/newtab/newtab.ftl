@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = Supprimer de { -pocket-brand-name }
 newtab-menu-archive-pocket = Archiver dans { -pocket-brand-name }
 newtab-menu-show-privacy-info = Nos sponsors et votre vie privée
 newtab-menu-about-fakespot = À propos de { -fakespot-brand-name }
+newtab-menu-report-content = Signaler ce contenu
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Bloquer
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = Ne plus suivre ce sujet
 
 newtab-menu-manage-sponsored-content = Gérer le contenu sponsorisé
 newtab-menu-our-sponsors-and-your-privacy = Nos sponsors et votre vie privée
+newtab-menu-report-this-ad = Signaler cette annonce
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -380,6 +382,12 @@ newtab-wallpaper-sky-with-pink-clouds = Ciel avec des nuages roses
 newtab-wallpaper-red-panda-yawns-in-a-tree = Un panda roux qui baille sur un arbre
 newtab-wallpaper-white-mountains = Montagnes blanches
 newtab-wallpaper-hot-air-balloons = Diverses montgolfières colorées en plein jour
+newtab-wallpaper-starry-canyon = Nuit étoilée bleue
+newtab-wallpaper-suspension-bridge = Photographie diurne en noir et blanc d’un pont suspendu
+newtab-wallpaper-sand-dunes = Dunes de sable blanc
+newtab-wallpaper-palm-trees = Silhouette de cocotiers pendant un crépuscule doré
+newtab-wallpaper-blue-flowers = Macrophotographie d’une fleur éclose aux pétales bleus
+newtab-wallpaper-forest-trees = Arbres dans le brouillard
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
@@ -397,6 +405,16 @@ feature-highlight-wallpaper =
 
 ## Celestial
 
+# “Celestial” referring to astronomy; positioned in or relating to the sky,
+# or outer space as observed in astronomy.
+# Not to be confused with religious definition of the word.
+newtab-wallpaper-category-title-celestial = Céleste
+newtab-wallpaper-celestial-lunar-eclipse = Éclipse de lune
+newtab-wallpaper-celestial-earth-night = Photo de nuit depuis une orbite terrestre basse
+newtab-wallpaper-celestial-starry-sky = Ciel étoilé
+newtab-wallpaper-celestial-eclipse-time-lapse = Phases d’éclipse de lune superposées
+newtab-wallpaper-celestial-black-hole = Illustration d’une galaxie avec un trou noir
+newtab-wallpaper-celestial-river = Image satellite d’une rivière
 
 ## New Tab Weather
 
@@ -488,9 +506,6 @@ newtab-section-unblock-button = Débloquer
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = Voulez-vous vraiment bloquer cette section ?
-newtab-section-confirm-block-section-p2 = Les sections bloquées n’apparaîtront plus dans votre flux.
-newtab-section-block-section-button = Bloquer cette section
 newtab-section-cancel-button = Plus tard
 newtab-section-confirm-block-topic-p1 = Voulez-vous vraiment bloquer ce sujet ?
 newtab-section-confirm-block-topic-p2 = Les sujets bloqués n’apparaîtront plus dans votre flux.
@@ -504,10 +519,30 @@ newtab-section-mangage-topics-title = Sujets
 newtab-section-manage-topics-button-v2 =
     .label = Gérer les sujets
 newtab-section-mangage-topics-followed-topics = Suivis
-newtab-section-mangage-topics-button =
-    .label = Sujets suivis et bloqués
-newtab-section-mangage-topics-followed-topics-subtitle = Sujets suivis
 newtab-section-mangage-topics-followed-topics-empty-state = Vous n’avez pas encore suivi de sujet.
 newtab-section-mangage-topics-blocked-topics = Bloqués
-newtab-section-mangage-topics-blocked-topics-subtitle = Sujets bloqués
 newtab-section-mangage-topics-blocked-topics-empty-state = Vous n’avez pas encore bloqué de sujet.
+newtab-custom-wallpaper-cta = Essayer
+
+## Strings for reporting ads and content
+
+newtab-report-content-why-reporting-this =
+    .label = Pourquoi signalez-vous ce contenu ?
+newtab-report-ads-reason-not-interested =
+    .label = Je ne suis pas intéressé·e
+newtab-report-ads-reason-inappropriate =
+    .label = Il est inapproprié
+newtab-report-ads-reason-seen-it-too-many-times =
+    .label = Je l’ai vu trop de fois
+newtab-report-content-wrong-category =
+    .label = Mauvaise catégorie
+newtab-report-content-outdated =
+    .label = Obsolète
+newtab-report-content-inappropriate-offensive =
+    .label = Inapproprié ou choquant
+newtab-report-content-spam-misleading =
+    .label = Spam ou trompeur
+newtab-report-cancel = Annuler
+newtab-report-submit = Envoyer
+newtab-toast-thanks-for-feedback =
+    .message = Merci de votre retour.

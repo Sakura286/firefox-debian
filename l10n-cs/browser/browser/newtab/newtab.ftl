@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = Smazat z { -pocket-brand-name(case: "gen") }
 newtab-menu-archive-pocket = Archivovat do { -pocket-brand-name(case: "gen") }
 newtab-menu-show-privacy-info = Naši sponzoři a vaše soukromí
 newtab-menu-about-fakespot = Co je { -fakespot-brand-name }
+newtab-menu-report-content = Nahlásit tento obsah
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Blokovat
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = Přestat sledovat téma
 
 newtab-menu-manage-sponsored-content = Správa sponzorovaného obsahu
 newtab-menu-our-sponsors-and-your-privacy = Naši sponzoři a vaše soukromí
+newtab-menu-report-this-ad = Nahlásit tento inzerát
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -515,9 +517,6 @@ newtab-section-unblock-button = Odblokovat
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = Jste si jisti, že chcete tuto sekci zablokovat?
-newtab-section-confirm-block-section-p2 = Blokovaná sekce se již nebude zobrazovat ve vašem kanálu.
-newtab-section-block-section-button = Blokovat tuto sekci
 newtab-section-cancel-button = Teď ne
 newtab-section-confirm-block-topic-p1 = Opravdu chcete zablokovat toto téma?
 newtab-section-confirm-block-topic-p2 = Zablokovaná témata se již nebudou zobrazovat ve vašem kanálu.
@@ -531,10 +530,37 @@ newtab-section-mangage-topics-title = Témata
 newtab-section-manage-topics-button-v2 =
     .label = Správa témat
 newtab-section-mangage-topics-followed-topics = Sledováno
-newtab-section-mangage-topics-button =
-    .label = Sledovaná a blokovaná témata
-newtab-section-mangage-topics-followed-topics-subtitle = Sledovaná témata
 newtab-section-mangage-topics-followed-topics-empty-state = Zatím nesledujete žádné téma.
 newtab-section-mangage-topics-blocked-topics = Blokováno
-newtab-section-mangage-topics-blocked-topics-subtitle = Blokovaná témata
 newtab-section-mangage-topics-blocked-topics-empty-state = Zatím jste nezablokovali žádná témata.
+newtab-custom-wallpaper-title = Vlastní tapety jsou zde
+# 'Make firefox yours" means to customize or personalize
+newtab-custom-wallpaper-subtitle =
+    { -brand-product-name.case-status ->
+        [with-cases] Nahrajte si vlastní tapetu nebo si vyberte vlastní barvu, aby { -brand-product-name } byl podle vás.
+       *[no-cases] Nahrajte si vlastní tapetu nebo si vyberte vlastní barvu, aby aplikace { -brand-product-name } byla podle vás.
+    }
+newtab-custom-wallpaper-cta = Vyzkoušejte ho
+
+## Strings for reporting ads and content
+
+newtab-report-content-why-reporting-this =
+    .label = Proč to nahlašujete?
+newtab-report-ads-reason-not-interested =
+    .label = Nemám zájem
+newtab-report-ads-reason-inappropriate =
+    .label = Je to nevhodné
+newtab-report-ads-reason-seen-it-too-many-times =
+    .label = Už jsem to viděl(a) mockrát
+newtab-report-content-wrong-category =
+    .label = Špatná kategorie
+newtab-report-content-outdated =
+    .label = Zastaralé
+newtab-report-content-inappropriate-offensive =
+    .label = Nevhodné nebo urážlivé
+newtab-report-content-spam-misleading =
+    .label = Nevyžádaný příspěvek nebo klamavá zpráva
+newtab-report-cancel = Zrušit
+newtab-report-submit = Odeslat
+newtab-toast-thanks-for-feedback =
+    .message = Děkujeme za vaši zpětnou vazbu.

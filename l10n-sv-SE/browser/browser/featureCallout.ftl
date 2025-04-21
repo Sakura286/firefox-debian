@@ -54,12 +54,6 @@ fx-view-discoverability-secondary-button-label = Ignorera
 ## Split Dismiss Button Labels
 
 # Blocks the message from showing again
-split-dismiss-button-dont-show-option-label = Visa inte den här rekommendationen igen
-# Dismisses message and reduces frequency of message
-split-dismiss-button-show-fewer-option-label = Visa färre rekommendationer
-# Opens about:preferences#general-cfrfeatures
-split-dismiss-button-manage-settings-option-label = Hantera inställningar
-# Blocks the message from showing again
 split-dismiss-button-dont-show-option =
     .label = Visa inte den här rekommendationen igen
 # Dismisses message and reduces frequency of message
@@ -68,6 +62,9 @@ split-dismiss-button-show-fewer-option =
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option =
     .label = Hantera inställningar
+# Accessibility label for dropdown menu button
+split-dismiss-button-default-label =
+    .title = Fler alternativ
 
 ## Sidebar Strings
 
@@ -139,6 +136,6 @@ actions-callout-title = Utför vanliga uppgifter eller komma åt grundinställni
 # These example text inputs correlate to the the following strings
 # (either matching the whole string, or the first word of the string).
 # "print" - quickactions-cmd-print
-# "clear" - quickactions-cmd-clearhistory
+# "clear" - quickactions-cmd-clearrecenthistory
 # When localizing, ensure the translations match to ensure the action button appears as expected.
 actions-callout-subtitle = Prova att skriva en åtgärd som "skriv ut" för att skriva ut en sida eller "rensa" för att rensa historiken.

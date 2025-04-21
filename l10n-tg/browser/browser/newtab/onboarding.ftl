@@ -25,6 +25,8 @@ return-to-amo-subtitle = Аҷоиб, шумо «{ -brand-short-name }» доре
 return-to-amo-addon-title = Акнун биёед <img data-l10n-name="icon"/> <b>{ $addon-name }</b>-ро насб намоед.
 return-to-amo-add-extension-label = Илова кардани васеъшавӣ
 return-to-amo-add-theme-label = Илова кардани мавзуъ
+return-to-amo-theme-install-complete-label = Мавзуъ насб карда шуд
+return-to-amo-extension-install-complete-label = Васеъшавӣ насб карда шуд
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
@@ -451,7 +453,6 @@ tab-groups-onboarding-create-group-no-alltabs-button-title = Гурӯҳҳои х
 tab-groups-onboarding-saved-groups-title-2 = Вақте ки шумо гурӯҳи варақаҳоеро мепӯшед, шумо метавонед онҳоро дар ин ҷой дар вақти дилхоҳ аз нав кушоед.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Гурӯҳҳои пӯшидаи худро тавассути ҷустуҷӯи онҳо дар навори нишонӣ пайдо намоед.
 tab-groups-onboarding-session-restore-title = Дар ин ҷой гурӯҳҳои варақаҳои худро дар вақти дилхоҳ аз нав кушоед.
-tab-groups-onboarding-saved-groups-title = Агар шумо гурӯҳи варақаҳоеро пӯшед, шумо метавонед онҳоро дар ин ҷой дар вақти дилхоҳ аз нав кушоед.
 tab-groups-onboarding-dismiss = ХУБ
 
 ## Multi Profiles feature onboarding messages

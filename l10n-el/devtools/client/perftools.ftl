@@ -69,6 +69,14 @@ perftools-button-add-directory = Προσθήκη καταλόγου
 perftools-button-remove-directory = Αφαίρεση επιλεγμένων
 perftools-button-edit-settings = Επεξεργασία ρυθμίσεων…
 
+## More actions menu
+
+perftools-menu-more-actions-button =
+    .title = Περισσότερες ενέργειες
+perftools-menu-more-actions-restart-with-profiling = Επανεκκίνηση του { -brand-shorter-name } με ενεργή τη δημιουργία προφίλ εκκίνησης
+perftools-menu-more-actions-copy-for-startup = Αντιγραφή μεταβλητών περιβάλλοντος για τη δημιουργία προφίλ εκκίνησης
+perftools-menu-more-actions-copy-for-perf-tests = Αντιγραφή παραμέτρων για δοκιμές επιδόσεων
+
 ## These messages are descriptions of the threads that can be enabled for the profiler.
 
 perftools-thread-gecko-main =

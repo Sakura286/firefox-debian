@@ -39,10 +39,15 @@ shopping-letter-grade-tooltip =
 
 shopping-message-bar-warning-stale-analysis-message-2 = معلومات جديدة للتحقق منها
 shopping-message-bar-warning-stale-analysis-button = تحقق الآن
+shopping-message-bar-keep-closed-header =
+    .heading = ابقى مغلقا؟
+    .message = يمكنك تحديث إعداداتك للحفاظ على مدقق المراجعة مغلق بشكل افتراضي. الآن، يُفتح تلقائيًا.
 shopping-message-bar-keep-closed-dismiss-button = لا، شكرًا
 
 ## Strings for the product review snippets card
 
+shopping-highlights-label =
+    .label = أبرز ما جاء في المراجعات الأخيرة
 shopping-highlight-price = السعر
 shopping-highlight-quality = الجودة
 shopping-highlight-shipping = الشحن
@@ -153,6 +158,7 @@ shopping-survey-thanks =
 shopping-callout-closed-opted-in-subtitle = ارجع إلى <strong>مدقق المراجعة</strong> عندما ترى بطاقة السعر.
 shopping-callout-pdp-opted-in-title = هل هذه المراجعات موثوقة؟ اكتشف ذلك بسرعة.
 shopping-callout-closed-not-opted-in-revised-button = فهمت
+shopping-callout-not-opted-in-reminder-open-button = افتح مدقق المراجعة
 shopping-callout-not-opted-in-reminder-close-button = أهمِل
 
 ## Onboarding message strings.
@@ -168,3 +174,26 @@ shopping-onboarding-dialog-close-button =
 #   $total (Int) - Total number of pages
 shopping-onboarding-welcome-steps-indicator-label =
     .aria-label = التقدم: الخطوة { $current } من { $total }
+
+## Review Checker in Integrated sidebar
+
+
+## Messages for callout for users not opted into the sidebar integrated version of Review Checker.
+
+
+## Message strings for Review Checker's empty states.
+
+
+## Confirm disabling Review Checker for newly opted out users
+
+
+## Callout for where to find Review Checker when the sidebar closes
+
+
+## Strings for a notification card about Review Checker's new position in the sidebar.
+## The card will only appear for users that have the default sidebar position, which is on the left side for non RTL locales.
+## Review Checker in the sidebar is only available to US users at this time, so we can assume that the default position is on the left side.
+
+
+## Combined setting for auto-open and auto-close.
+

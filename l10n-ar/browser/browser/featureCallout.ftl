@@ -54,12 +54,6 @@ fx-view-discoverability-secondary-button-label = أهمِل
 ## Split Dismiss Button Labels
 
 # Blocks the message from showing again
-split-dismiss-button-dont-show-option-label = لا تظهر هذه التوصية مرة أخرى
-# Dismisses message and reduces frequency of message
-split-dismiss-button-show-fewer-option-label = أظهر توصيات أقل
-# Opens about:preferences#general-cfrfeatures
-split-dismiss-button-manage-settings-option-label = أدِر الإعدادات
-# Blocks the message from showing again
 split-dismiss-button-dont-show-option =
     .label = لا تظهر هذه التوصية مرة أخرى
 # Dismisses message and reduces frequency of message
@@ -76,12 +70,15 @@ sidebar-button-callout-subtitle = استخدم زر الشريط الجانبي 
 
 ## Sidebar Vertical Tabs Strings
 
+vertical-tabs-callout-2-cta-button = جرّب الآن
 
 ## Sidebar Vertical Tabs Pinning Strings
 
 
 ## Sidebar Onboarding Strings
 
+sidebar-customization-callout-callout-button = خصّص الشريط الجانبي
+sidebar-customization-callout-dismiss-button = أخفِ الشريط الجانبي
 
 ## Sidebar Callout Survey Strings
 

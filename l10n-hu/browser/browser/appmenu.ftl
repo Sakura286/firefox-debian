@@ -95,7 +95,7 @@ appmenu-remote-tabs-connectdevice =
 appmenu-remote-tabs-welcome = Tekintse meg a más eszközökről származó lapok listáját.
 appmenu-remote-tabs-unverified = A fiókját ellenőrizni kell.
 appmenuitem-fxa-toolbar-sync-now2 = Szinkronizálás most
-appmenuitem-fxa-sign-in = Jelentkezzen be a { -brand-product-name(case: "illative") }
+appmenuitem-fxa-sign-in = Jelentkezzen be a { -brand-product-name }ba
 appmenuitem-fxa-manage-account = Fiók kezelése
 appmenu-fxa-header2 = { -fxaccount-brand-name }
 appmenu-account-header = Fiók
@@ -288,7 +288,6 @@ appmenu-other-protection-header = Próbálja ki a { -vendor-short-name } egyéb 
 
 ## Profiles panel
 
-appmenu-profiles = Profilok
 appmenu-other-profiles = Egyéb profilok
 appmenu-manage-profiles =
     .label = Profilok kezelése

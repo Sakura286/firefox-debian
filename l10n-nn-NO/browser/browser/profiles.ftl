@@ -7,6 +7,8 @@ profile-window-body = Hald jobben og den personlege surfinga di, inkludert ting 
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Vel ein profil, når { -brand-short-name } startar
+# This subcopy appears below the checkbox when it is unchecked
+profile-window-checkbox-subcopy = { -brand-short-name } vil opne med profilen du nytta sist.
 profile-window-create-profile = Opprett ein profil
 profile-card-edit-button =
     .title = Rediger profil
@@ -29,11 +31,9 @@ edit-profile-page-header = Rediger profilen din
 edit-profile-page-profile-name-label = Profilnamn
 edit-profile-page-theme-header-2 =
     .label = Tema
-edit-profile-page-theme-header = Tema
 edit-profile-page-explore-themes = Utforsk fleire tema
 edit-profile-page-avatar-header-2 =
     .label = Avatar
-edit-profile-page-avatar-header = Avatar
 edit-profile-page-delete-button =
     .label = Slett
 edit-profile-page-no-name = Gi denne profilen eit namn for å hjelpe deg med å finne han seinare. Byt namn når som helst.
@@ -98,6 +98,12 @@ profiles-light-theme = Lyst
 profiles-dark-theme = Mørkt
 # The default system theme
 profiles-system-theme = System
+# This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-marigold-theme-2 = Gul ringblom
+# Ocean blue is a dark theme that features very dark blues and black. Its name evokes the color of the deep ocean water. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-ocean-theme-2 = Havblå
+# This dark theme features warm oranges, dark mahogany browns, and earthy red/brown colors. The name evokes the earthy colors of brick masonry. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-terracotta-theme-2 = Mursteinsraud
 
 ## Alternative text for default profile icons
 

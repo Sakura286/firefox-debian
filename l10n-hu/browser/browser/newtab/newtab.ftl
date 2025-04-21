@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = Törlés a { -pocket-brand-name }ből
 newtab-menu-archive-pocket = Archiválás a { -pocket-brand-name }ben
 newtab-menu-show-privacy-info = Támogatóink és az Ön adatvédelme
 newtab-menu-about-fakespot = A { -fakespot-brand-name } névjegye
+newtab-menu-report-content = Tartalom jelentése
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Tiltás
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = Téma követésének megszüntetése
 
 newtab-menu-manage-sponsored-content = Szponzorált tartalmak kezelése
 newtab-menu-our-sponsors-and-your-privacy = Támogatóink és az Ön adatvédelme
+newtab-menu-report-this-ad = Hirdetés jelentése
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -508,9 +510,6 @@ newtab-section-unblock-button = Blokkolás feloldása
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = Biztos, hogy blokkolja ezt a szakaszt?
-newtab-section-confirm-block-section-p2 = A blokkolt szakasz nem fog megjelenni a hírfolyamában.
-newtab-section-block-section-button = Szakasz blokkolása
 newtab-section-cancel-button = Most nem
 newtab-section-confirm-block-topic-p1 = Biztos, hogy blokkolja ezt a témát?
 newtab-section-confirm-block-topic-p2 = A blokkolt témák többé nem fognak megjelenni a hírfolyamában.
@@ -524,10 +523,33 @@ newtab-section-mangage-topics-title = Témák
 newtab-section-manage-topics-button-v2 =
     .label = Témák kezelése
 newtab-section-mangage-topics-followed-topics = Követve
-newtab-section-mangage-topics-button =
-    .label = Követett és blokkolt témák
-newtab-section-mangage-topics-followed-topics-subtitle = Követett témák
 newtab-section-mangage-topics-followed-topics-empty-state = Még nem követ egyetlen témát sem.
 newtab-section-mangage-topics-blocked-topics = Blokkolva
-newtab-section-mangage-topics-blocked-topics-subtitle = Blokkolt témák
 newtab-section-mangage-topics-blocked-topics-empty-state = Még nem blokkol egyetlen témát sem.
+newtab-custom-wallpaper-title = Itt vannak az egyéni háttérképek
+# 'Make firefox yours" means to customize or personalize
+newtab-custom-wallpaper-subtitle = Töltse fel a saját háttérképét, vagy válasszon egy egyéni háttérszínt, hogy a { -brand-product-name } a sajátja legyen.
+newtab-custom-wallpaper-cta = Próbálja ki
+
+## Strings for reporting ads and content
+
+newtab-report-content-why-reporting-this =
+    .label = Miért jelenti ezt be?
+newtab-report-ads-reason-not-interested =
+    .label = Nem érdekel
+newtab-report-ads-reason-inappropriate =
+    .label = Nem megfelelő
+newtab-report-ads-reason-seen-it-too-many-times =
+    .label = Túl sokszor láttam
+newtab-report-content-wrong-category =
+    .label = Hibás kategória
+newtab-report-content-outdated =
+    .label = Elavult
+newtab-report-content-inappropriate-offensive =
+    .label = Nem megfelelő vagy sértő
+newtab-report-content-spam-misleading =
+    .label = Kéretlen vagy félrevezető
+newtab-report-cancel = Mégse
+newtab-report-submit = Elküldés
+newtab-toast-thanks-for-feedback =
+    .message = Köszönjük a visszajelzését.

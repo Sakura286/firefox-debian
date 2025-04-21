@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = Нест кардан аз { -pocket-brand-name }
 newtab-menu-archive-pocket = Бойгонӣ кардан ба { -pocket-brand-name }
 newtab-menu-show-privacy-info = Сарпарастони мо ва махфияти шумо
 newtab-menu-about-fakespot = Дар бораи «{ -fakespot-brand-name }»
+newtab-menu-report-content = Гузориш дар бораи ин муҳтаво
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Манъ кардан
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = Бекор кардани обуна аз мав�
 
 newtab-menu-manage-sponsored-content = Идоракунии муҳтавои сарпарастӣ
 newtab-menu-our-sponsors-and-your-privacy = Сарпарастони мо ва махфияти шумо
+newtab-menu-report-this-ad = Гузориш дар бораи ин таблиғ
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -506,9 +508,6 @@ newtab-section-unblock-button = Кушодан
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = Шумо мутмаин ҳастед, ки мехоҳед ин қисматро манъ кунед?
-newtab-section-confirm-block-section-p2 = Қисмати манъшуда дигар дар навори хабарҳои шумо пайдо намешавад.
-newtab-section-block-section-button = Манъ кардани ин қисмат
 newtab-section-cancel-button = Ҳоло не
 newtab-section-confirm-block-topic-p1 = Шумо мутмаин ҳастед, ки мехоҳед ин мавзуъро манъ кунед?
 newtab-section-confirm-block-topic-p2 = Мавзуъҳои манъшуда дигар дар навори хабарҳои шумо пайдо намешаванд.
@@ -522,10 +521,33 @@ newtab-section-mangage-topics-title = Мавзуъҳо
 newtab-section-manage-topics-button-v2 =
     .label = Идоракунии мавзуъҳо
 newtab-section-mangage-topics-followed-topics = Пайгирӣ карда мешавад
-newtab-section-mangage-topics-button =
-    .label = Мавзуъҳои пайгиришуда ва манъшуда
-newtab-section-mangage-topics-followed-topics-subtitle = Мавзуъҳои пайгиришуда
 newtab-section-mangage-topics-followed-topics-empty-state = Шумо то ҳол ягон мавзуъро пайгирӣ накардаед.
 newtab-section-mangage-topics-blocked-topics = Манъ карда мешавад
-newtab-section-mangage-topics-blocked-topics-subtitle = Мавзуъҳои пайгиришуда
 newtab-section-mangage-topics-blocked-topics-empty-state = Шумо то ҳол ягон мавзуъро манъ накардаед.
+newtab-custom-wallpaper-title = Тасвирҳои заминаи фармоишӣ дар ин ҷой мебошанд
+# 'Make firefox yours" means to customize or personalize
+newtab-custom-wallpaper-subtitle = Барои ба таври худ танзим кардани «{ -brand-product-name }», тасвири заминаи худро бор кунед ё ранги дилхоҳеро интихоб намоед.
+newtab-custom-wallpaper-cta = Озмоед
+
+## Strings for reporting ads and content
+
+newtab-report-content-why-reporting-this =
+    .label = Чаро шумо дар бораи ин гузориш медиҳед?
+newtab-report-ads-reason-not-interested =
+    .label = Ман шавқманд нестам
+newtab-report-ads-reason-inappropriate =
+    .label = Ин номуносиб аст
+newtab-report-ads-reason-seen-it-too-many-times =
+    .label = Ман онро аз ҳад зиёд дидаам
+newtab-report-content-wrong-category =
+    .label = Категорияи нодуруст
+newtab-report-content-outdated =
+    .label = Ғайримуҳим
+newtab-report-content-inappropriate-offensive =
+    .label = Номуносиб ё таҳқиромез
+newtab-report-content-spam-misleading =
+    .label = Маълумоти номатлуб ё фиребанда
+newtab-report-cancel = Бекор кардан
+newtab-report-submit = Пешниҳод кардан
+newtab-toast-thanks-for-feedback =
+    .message = Ташаккур барои изҳори назари шумо.

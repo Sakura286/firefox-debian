@@ -25,6 +25,8 @@ return-to-amo-subtitle = Gwych, mae { -brand-short-name } gennych
 return-to-amo-addon-title = Nawr gadewch i ni gael <img data-l10n-name="icon"/> <b>{ $addon-name }</b> i chi.
 return-to-amo-add-extension-label = Ychwanegwch yr Estyniad
 return-to-amo-add-theme-label = Ychwanegu'r Thema
+return-to-amo-theme-install-complete-label = Thema wedi'i gosod
+return-to-amo-extension-install-complete-label = Estyniad wedi'i osod
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
@@ -451,7 +453,6 @@ tab-groups-onboarding-create-group-no-alltabs-button-title = Dewch o hyd i'ch gr
 tab-groups-onboarding-saved-groups-title-2 = Pan fyddwch yn cau grŵp tabiau, gallwch ei ailagor yma unrhyw bryd.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Dewch o hyd i'ch grwpiau agored ar y bar tab neu drwy chwilio amdanyn nhw yn y bar cyfeiriad.
 tab-groups-onboarding-session-restore-title = Ailagorwch eich grwpiau tab yma unrhyw bryd.
-tab-groups-onboarding-saved-groups-title = Os byddwch yn cau grŵp tab, gallwch ei ailagor yma unrhyw bryd.
 tab-groups-onboarding-dismiss = Iawn
 
 ## Multi Profiles feature onboarding messages

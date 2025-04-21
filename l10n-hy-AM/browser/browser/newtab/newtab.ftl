@@ -117,6 +117,9 @@ newtab-menu-delete-pocket = Ջնջել { -pocket-brand-name }-ից
 newtab-menu-archive-pocket = Արխիվացնել { -pocket-brand-name }-ում
 newtab-menu-show-privacy-info = Մեր հովանավորները և ձեր գաղտնիությունը
 newtab-menu-about-fakespot = { -fakespot-brand-name }-ի մասին
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = Արգելափակել
 
 ## Context menu options for sponsored stories and new ad formats on New Tab.
 
@@ -301,6 +304,8 @@ newtab-custom-settings = Կառավարել լրացուցիչ կարգավոր�
 
 newtab-wallpaper-title = Պաստառներ
 newtab-wallpaper-reset = Վերակայել սկզբնադիրը
+newtab-wallpaper-upload-image = Վերբեռնել պատկեր
+newtab-wallpaper-custom-color = Ընտրել գույն
 newtab-wallpaper-light-red-panda = Կարմիր պանդա
 newtab-wallpaper-light-mountain = Սպիտակ լեռ
 newtab-wallpaper-light-sky = Երկինք մանուշակագույն և վարդագույն ամպերով
@@ -420,6 +425,10 @@ newtab-topic-label-finance = Փող
 newtab-topic-label-society-parenting = Դաստիարակություն
 newtab-topic-label-government = Քաղաքականություն
 newtab-topic-label-education-science = Գիտություն
+# ”Life Hacks” = “Self Improvement”, refers to articles and stories aimed at helping readers improve various
+# aspects of their lives – from mental health to  productivity. See the “Curated by our editors“ section
+# at the top of https://getpocket.com/explore/self-improvement for more context.
+newtab-topic-label-society = Լայֆ-հաքներ
 newtab-topic-label-sports = Սպորտ
 newtab-topic-label-tech = Տեխ
 newtab-topic-label-travel = Ճամփորդություն
@@ -441,14 +450,33 @@ newtab-topic-selection-button-pick-interests = Ընտրեք ձեր հետաքր�
 ## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
 ## e.g. Following the travel section of stories.
 
+newtab-section-follow-button = Հետևել
+newtab-section-following-button = Հետևում
+newtab-section-unfollow-button = Ապահետևել
 
 ## Button to block/unblock listed topics
 ## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
 ## e.g. Blocked the politics section of stories.
 
+newtab-section-block-button = Արգելափակել
+newtab-section-blocked-button = Արգելափակված
+newtab-section-unblock-button = Ապակողպել
 
 ## Confirmation modal for blocking a section
 
+newtab-section-cancel-button = Ոչ հիմա
+# Variables:
+#   $topic (string) - Name of topic that user is blocking
+newtab-section-block-topic-button = Արգելափակել { $topic }-ը
 
 ## Panel in the Customize menu section to manage followed and blocked topics
+
+newtab-section-mangage-topics-title = Թեմաներ
+newtab-section-manage-topics-button-v2 =
+    .label = Կառավարել թեմաները
+newtab-section-mangage-topics-followed-topics = Հետևված
+newtab-section-mangage-topics-blocked-topics = Արգելափակված
+newtab-custom-wallpaper-cta = Փորձել
+
+## Strings for reporting ads and content
 

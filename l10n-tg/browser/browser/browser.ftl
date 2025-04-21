@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = Идоракунии «{ -firefox-suggest-brand-name }»
     .accesskey = И
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = Фиристодани гузориш дар бораи ҷойгиршавии нодуруст
+urlbar-result-menu-show-less-frequently =
+    .label = Бисёр маротиба нишон дода нашавад
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = Пешниҳодҳои обу ҳаво нишон дода нашаванд
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = Ташаккур барои изҳори назари шумо
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = Ташаккур барои изҳори назари шумо. Ба шумо дигар пешниҳодҳои обу ҳаво нишон дода намешаванд.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -332,6 +349,9 @@ quickactions-cmd-addons2 = ҷузъҳои иловагӣ
 quickactions-bookmarks2 = Идоракунии хатбаракҳо
 quickactions-cmd-bookmarks = хатбаракҳо
 # Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = Пок кардани таърихи охирин
+quickactions-cmd-clearrecenthistory = пок кардани таърихи охирин, таърих
+# Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Пок кардани таърих
 quickactions-cmd-clearhistory = пок кардани таърих
 # Opens about:downloads page
@@ -340,8 +360,18 @@ quickactions-cmd-downloads = боргириҳо
 # Opens about:addons page in the extensions section
 quickactions-extensions = Идоракунии васеъшавиҳо
 quickactions-cmd-extensions = васеъшавиҳо
+# Opens Firefox View
+quickactions-firefoxview = Кушодани «{ -firefoxview-brand-name }»
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = кушодани «{ -firefoxview-brand-name }», «{ -firefoxview-brand-name }», кушодани намоиш, намоиш
+# Opens SUMO home page
+quickactions-help = Кумаки «{ -brand-product-name }»
+quickactions-cmd-help = кумак, дастгирӣ
 # Opens the devtools web inspector
 quickactions-inspector2 = Кушодани абзорҳои барномарезӣ
+quickactions-cmd-inspector2 = тафтишкунанда, абзорҳои барномарезӣ, inspector, devtools, dev tools
 quickactions-cmd-inspector = тафтишкунанда, абзорҳои барномарезӣ
 # Opens about:logins
 quickactions-logins2 = Идоракунии ниҳонвожаҳо
@@ -366,6 +396,7 @@ quickactions-restart = Аз нав оғоз кардани «{ -brand-short-name
 quickactions-cmd-restart = аз нав оғоз кардан
 # Opens the screenshot tool
 quickactions-screenshot3 = Гирифтани акси экран
+quickactions-cmd-screenshot2 = акси экран, гирифтани акси экран, screenshot, take a screenshot
 quickactions-cmd-screenshot = акси экран
 # Opens about:preferences
 quickactions-settings2 = Идоракунии танзимот
@@ -378,6 +409,7 @@ quickactions-update = Навсозӣ кардани «{ -brand-short-name }»
 quickactions-cmd-update = навсозӣ кардан
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Дидани манбаи саҳифа
+quickactions-cmd-viewsource2 = дидани манбаъ, манбаъ, манбаи саҳифа, view source, source, page source
 quickactions-cmd-viewsource = намоиши манбаъ, манбаъ
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -731,7 +763,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = Ин дафъа бо зерин ҷустуҷӯ кунед:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Танзимоти ҷустуҷӯ
-urlbar-searchmode-popup-search-settings = Танзимоти ҷустуҷӯ
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.

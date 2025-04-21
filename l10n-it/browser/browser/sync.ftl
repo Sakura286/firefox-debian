@@ -35,6 +35,10 @@ fxa-menu-sign-out =
     .label = Disconnetti…
 fxa-menu-sync-title = Sincronizzazione
 fxa-menu-sync-description = Il tuo Web, ovunque ti trovi
+fxa-avatar-sign-in = Accedi
+fxa-avatar-sign-up = Registrati
+fxa-avatar-tooltip =
+    .tooltiptext = Accedi al tuo account
 sync-setup-verify-continue = Continua
 sync-setup-verify-title = Avviso unione dati
 sync-setup-verify-heading = Procedere con l’accesso per la sincronizzazione?
@@ -80,3 +84,4 @@ sync-button-sync-and-merge = Sincronizza e unisci i dati
 # Variables:
 #   $profileName (String) - Name of the profile to switch to
 sync-button-sync-profile = Sincronizza “{ $profileName }”
+

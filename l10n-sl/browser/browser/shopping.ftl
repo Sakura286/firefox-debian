@@ -251,3 +251,37 @@ shopping-onboarding-dialog-close-button =
 #   $total (Int) - Total number of pages
 shopping-onboarding-welcome-steps-indicator-label =
     .aria-label = Napredek: korak { $current } od { $total }
+
+## Review Checker in Integrated sidebar
+
+
+## Messages for callout for users not opted into the sidebar integrated version of Review Checker.
+
+shopping-callout-not-opted-in-integrated-reminder-dismiss-button = Zapri
+shopping-callout-not-opted-in-integrated-reminder-accept-button = Vklopi pregledovalnik mnenj
+shopping-callout-not-opted-in-integrated-reminder-do-not-show = Tega priporočila ne prikazuj več
+shopping-callout-not-opted-in-integrated-reminder-show-fewer = Prikazuj manj priporočil
+shopping-callout-not-opted-in-integrated-reminder-manage-settings = Nastavitve
+shopping-opt-in-integrated-button = Preizkusite pregledovalnik mnenj
+
+## Message strings for Review Checker's empty states.
+
+
+## Confirm disabling Review Checker for newly opted out users
+
+
+## Callout for where to find Review Checker when the sidebar closes
+
+
+## Strings for a notification card about Review Checker's new position in the sidebar.
+## The card will only appear for users that have the default sidebar position, which is on the left side for non RTL locales.
+## Review Checker in the sidebar is only available to US users at this time, so we can assume that the default position is on the left side.
+
+shopping-integrated-new-position-notification-move-right-button = Premakni desno
+shopping-integrated-new-position-notification-move-left-button = Premakni levo
+shopping-integrated-new-position-notification-dismiss-button = Razumem
+
+## Combined setting for auto-open and auto-close.
+
+shopping-settings-auto-open-and-close-toggle =
+    .label = Samodejno odpri in zapri pregledovalnik mnenj

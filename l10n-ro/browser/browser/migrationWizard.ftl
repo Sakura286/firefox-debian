@@ -51,6 +51,8 @@ migration-imported-edge-reading-list = Listă de lectură (din Edge)
 ## In practice, this tends to only occur on Linux when Firefox
 ## is installed as a Snap.
 
+migration-no-permissions-message = { -brand-short-name } nu are acces la profilurile altor browsere instalate pe acest dispozitiv.
+migration-no-permissions-instructions = Pentru a continua importarea datelor dintr-un alt browser, acordă acces lui { -brand-short-name } la dosarul profilului acestuia.
 
 ## These strings will be displayed based on how many resources are selected to import
 
@@ -85,7 +87,7 @@ migration-passwords-from-file-tsv-filter-title =
 migration-import-button-label = Importă
 migration-choose-to-import-from-file-button-label = Importă din fișier
 migration-import-from-file-button-label = Selectează un fișier
-migration-cancel-button-label = Renunță
+migration-cancel-button-label = Anulează
 migration-done-button-label = Terminat
 migration-continue-button-label = Continuă
 

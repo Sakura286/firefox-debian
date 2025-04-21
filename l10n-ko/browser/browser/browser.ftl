@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = { -firefox-suggest-brand-name } 관리
     .accesskey = M
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = 부정확한 위치 신고
+urlbar-result-menu-show-less-frequently =
+    .label = 덜 자주 보기
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = 날씨 제안을 표시하지 않음
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = 의견을 보내 주셔서 감사합니다
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = 의견을 보내 주셔서 감사합니다. 날씨 제안이 더 이상 표시되지 않습니다.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -332,6 +349,9 @@ quickactions-cmd-addons2 = 부가 기능, add-ons
 quickactions-bookmarks2 = 북마크 관리
 quickactions-cmd-bookmarks = 북마크, bookmarks
 # Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = 최근 기록 지우기
+quickactions-cmd-clearrecenthistory = 최근 기록 지우기, 기록, history
+# Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = 기록 지우기
 quickactions-cmd-clearhistory = 기록 지우기, clear history
 # Opens about:downloads page
@@ -340,8 +360,18 @@ quickactions-cmd-downloads = 다운로드, downloads
 # Opens about:addons page in the extensions section
 quickactions-extensions = 확장 기능 관리
 quickactions-cmd-extensions = 확장 기능, extensions
+# Opens Firefox View
+quickactions-firefoxview = { -firefoxview-brand-name } 열기
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = { -firefoxview-brand-name } 열기, { -firefoxview-brand-name }, View 열기, View
+# Opens SUMO home page
+quickactions-help = { -brand-product-name } 도움말
+quickactions-cmd-help = 도움, 지원, help, support
 # Opens the devtools web inspector
 quickactions-inspector2 = 개발자 도구 열기
+quickactions-cmd-inspector2 = inspector, devtools, dev tools, 검사기, 개발자 도구, 개발자
 quickactions-cmd-inspector = 검사기, 개발자 도구, inspector, devtools
 # Opens about:logins
 quickactions-logins2 = 비밀번호 관리
@@ -366,6 +396,7 @@ quickactions-restart = { -brand-short-name } 다시 시작
 quickactions-cmd-restart = 다시 시작, restart
 # Opens the screenshot tool
 quickactions-screenshot3 = 스크린샷 찍기
+quickactions-cmd-screenshot2 = screenshot, take a screenshot, 스크린샷, 스크린샷 찍기
 quickactions-cmd-screenshot = 스크린샷, screenshot
 # Opens about:preferences
 quickactions-settings2 = 설정 관리
@@ -378,6 +409,7 @@ quickactions-update = { -brand-short-name } 업데이트
 quickactions-cmd-update = 업데이트, update
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = 페이지 소스 보기
+quickactions-cmd-viewsource2 = view source, source, page source, 소스 보기, 소스, 페이지 소스
 quickactions-cmd-viewsource = 소스 보기, 소스, view source, source
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -727,7 +759,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = 이번만 검색:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = 검색 설정
-urlbar-searchmode-popup-search-settings = 검색 설정
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.

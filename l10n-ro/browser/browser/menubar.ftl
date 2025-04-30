@@ -92,7 +92,7 @@ menu-file-print =
     .label = Tipărește…
     .accesskey = P
 menu-file-import-from-another-browser =
-    .label = Importă din alt browser…
+    .label = Importă dintr-un alt browser…
     .accesskey = I
 menu-file-go-offline =
     .label = Lucrează offline
@@ -234,6 +234,12 @@ menu-bookmarks-mobile =
 
 ## Profiles Menu
 
+menu-profiles =
+    .label = Profiluri
+menu-profiles-manage-profiles =
+    .label = Gestionează profilurile
+menu-profiles-new-profile =
+    .label = Profil nou
 
 ## Tools Menu
 

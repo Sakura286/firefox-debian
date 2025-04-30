@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = Hallitse { -firefox-suggest-brand-name }ia
     .accesskey = H
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = Ilmoita epätarkasta sijainnista
+urlbar-result-menu-show-less-frequently =
+    .label = Näytä harvemmin
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = Älä näytä sääehdotuksia
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = Kiitos palautteestasi
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = Kiitos palautteestasi. Et näe enää sääehdotuksia.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -332,6 +349,8 @@ quickactions-cmd-addons2 = lisäosat
 quickactions-bookmarks2 = Hallitse kirjanmerkkejä
 quickactions-cmd-bookmarks = kirjanmerkit
 # Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = Tyhjennä viimeaikainen historia
+# Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Tyhjennä historia
 quickactions-cmd-clearhistory = tyhjennä historia
 # Opens about:downloads page
@@ -340,6 +359,8 @@ quickactions-cmd-downloads = lataukset
 # Opens about:addons page in the extensions section
 quickactions-extensions = Hallitse laajennuksia
 quickactions-cmd-extensions = laajennukset
+# Opens Firefox View
+quickactions-firefoxview = Avaa { -firefoxview-brand-name }
 # Opens the devtools web inspector
 quickactions-inspector2 = Avaa kehittäjätyökalut
 quickactions-cmd-inspector = tarkastaja, inspector, devtools
@@ -721,7 +742,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = Tällä kertaa käytä hakuun:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Hakuasetukset
-urlbar-searchmode-popup-search-settings = Hakuasetukset
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.

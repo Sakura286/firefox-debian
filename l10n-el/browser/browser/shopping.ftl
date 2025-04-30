@@ -251,3 +251,79 @@ shopping-onboarding-dialog-close-button =
 #   $total (Int) - Total number of pages
 shopping-onboarding-welcome-steps-indicator-label =
     .aria-label = Πρόοδος: βήμα { $current } από { $total }
+
+## Review Checker in Integrated sidebar
+
+# Opt-in message strings for Review Checker when it is integrated into the global sidebar.
+shopping-opt-in-integrated-headline = Αγοράστε με αυτοπεποίθηση
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-opt-in-integrated-subtitle = Ενεργοποιήστε τον έλεγχο κριτικών από το { -brand-product-name } για να δείτε πόσο αξιόπιστες είναι οι κριτικές ενός προϊόντος, πριν το αγοράσετε. Χρησιμοποιεί τεχνολογία τεχνητής νοημοσύνης για την ανάλυση των κριτικών και λειτουργεί όταν κάνετε αγορές από το { $firstSite }, το { $secondSite } και το { $thirdSite }. <a data-l10n-name="learn_more">Μάθετε περισσότερα</a>
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-opt-in-integrated-subtitle-unsupported-site = Ο έλεγχος κριτικών από το { -brand-product-name } σάς βοηθά να μάθετε πόσο αξιόπιστες είναι οι κριτικές ενός προϊόντος, πριν το αγοράσετε. Χρησιμοποιεί τεχνολογία τεχνητής νοημοσύνης για την ανάλυση των κριτικών και λειτουργεί όταν κάνετε αγορές από το { $firstSite }, το { $secondSite } και το { $thirdSite }. <a data-l10n-name="learn_more">Μάθετε περισσότερα</a>
+
+## Messages for callout for users not opted into the sidebar integrated version of Review Checker.
+
+shopping-callout-opt-in-integrated-headline = Μπορείτε να εμπιστευτείτε αυτές τις κριτικές;
+# Appears underneath shopping-opt-in-integrated-headline to answer the question 'Can you trust these reviews?'
+shopping-callout-not-opted-in-integrated-paragraph1 = Ενεργοποιήστε τον έλεγχο κριτικών από το { -brand-product-name } για να το διαπιστώσετε. Υποστηρίζεται από το { -fakespot-brand-full-name } και χρησιμοποιεί τεχνολογία τεχνητής νοημοσύνης για την ανάλυση των κριτικών.
+shopping-callout-not-opted-in-integrated-paragraph2 = Επιλέγοντας «{ shopping-opt-in-integrated-button }», συμφωνείτε με τη <a data-l10n-name="privacy_policy">Σημείωση απορρήτου</a> του { -brand-product-name } και τους <a data-l10n-name="terms_of_use">Όρους χρήσης</a> του { -fakespot-brand-full-name }.
+shopping-callout-not-opted-in-integrated-reminder-dismiss-button = Απόρριψη
+shopping-callout-not-opted-in-integrated-reminder-accept-button = Ενεργοποίηση ελέγχου κριτικών
+shopping-callout-not-opted-in-integrated-reminder-do-not-show = Να μην εμφανιστεί ξανά αυτή η πρόταση
+shopping-callout-not-opted-in-integrated-reminder-show-fewer = Εμφάνιση λιγότερων προτάσεων
+shopping-callout-not-opted-in-integrated-reminder-manage-settings = Διαχείριση ρυθμίσεων
+shopping-opt-in-integrated-privacy-policy-and-terms-of-use = Ο έλεγχος κριτικών λειτουργεί με την υποστήριξη του { -fakespot-brand-full-name }. Επιλέγοντας «{ shopping-opt-in-integrated-button }» συμφωνείτε με την <a data-l10n-name="privacy_policy">σημείωση απορρήτου</a> του { -brand-product-name } και με τους <a data-l10n-name="terms_of_use">όρους χρήσης</a> του { -fakespot-brand-name }.
+shopping-opt-in-integrated-button = Δοκιμή ελέγχου κριτικών
+
+## Message strings for Review Checker's empty states.
+
+shopping-empty-state-header = Ο έλεγχος κριτικών είναι έτοιμος
+shopping-empty-state-supported-site = Δείτε ένα προϊόν και το { -brand-product-name } θα ελέγξει αν οι κριτικές είναι αξιόπιστες.
+# We show a list of sites supported by Review Checker whenever a user opens the feature in an unsupported site.
+# This string will be displayed above the list of sites. The list will be hardcoded and does not require localization.
+shopping-empty-state-non-supported-site = Ο έλεγχος κριτικών λειτουργεί όταν κάνετε αγορές στα:
+
+## Confirm disabling Review Checker for newly opted out users
+
+shopping-integrated-callout-opted-out-title = Ο έλεγχος κριτικών είναι ανενεργός
+shopping-integrated-callout-opted-out-subtitle = Για να τον ενεργοποιήσετε ξανά, επιλέξτε το εικονίδιο-ετικέτα στην πλαϊνή γραμμή και ενεργοποιήστε τον έλεγχο κριτικών.
+
+## Callout for where to find Review Checker when the sidebar closes
+
+shopping-integrated-callout-sidebar-closed-title = Επιστροφή στον έλεγχο κριτικών
+shopping-integrated-callout-sidebar-closed-subtitle = Επιλέξτε την ετικέτα τιμής στην πλαϊνή γραμμή για να δείτε αν μπορείτε να εμπιστευτείτε τις κριτικές ενός προϊόντος.
+shopping-integrated-callout-no-logo-sidebar-closed-subtitle = Επιλέξτε το κουμπί της πλαϊνής γραμμής για να δείτε αν μπορείτε να εμπιστευτείτε τις κριτικές ενός προϊόντος.
+
+## Strings for a notification card about Review Checker's new position in the sidebar.
+## The card will only appear for users that have the default sidebar position, which is on the left side for non RTL locales.
+## Review Checker in the sidebar is only available to US users at this time, so we can assume that the default position is on the left side.
+
+shopping-integrated-new-position-notification-title = Ο ίδιος έλεγχος κριτικών, σε νέο μέρος
+shopping-integrated-new-position-notification-move-right-subtitle = Διατηρήστε τον έλεγχο κριτικών και τα υπόλοιπα εργαλεία της πλαϊνής γραμμής του { -brand-product-name } εδώ ή μετακινήστε τα στα δεξιά. Αλλάξτε τη θέση τώρα ή ανά πάσα στιγμή στις <a data-l10n-name="sidebar_settings">ρυθμίσεις της πλαϊνής γραμμής</a>.
+shopping-integrated-new-position-notification-move-left-subtitle = Διατηρήστε τον έλεγχο κριτικών και τα υπόλοιπα εργαλεία της πλαϊνής γραμμής του { -brand-product-name } εδώ ή μετακινήστε τα στα αριστερά. Αλλάξτε τη θέση τώρα ή ανά πάσα στιγμή στις <a data-l10n-name="sidebar_settings">ρυθμίσεις της πλαϊνής γραμμής</a>.
+shopping-integrated-new-position-notification-move-right-button = Μετακίνηση δεξιά
+shopping-integrated-new-position-notification-move-left-button = Μετακίνηση αριστερά
+shopping-integrated-new-position-notification-dismiss-button = Το κατάλαβα
+
+## Combined setting for auto-open and auto-close.
+
+shopping-settings-auto-open-and-close-toggle =
+    .label = Αυτόματο άνοιγμα και κλείσιμο ελέγχου κριτικών
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-settings-auto-open-and-close-description-three-sites = Ανοίγει όταν βλέπετε προϊόντα στα { $firstSite }, { $secondSite } και { $thirdSite } και κλείνει όταν αποχωρείτε
+# Description text for regions where we support only one site (e.g. currently used in FR/DE with Amazon).
+# Variables:
+#   $currentSite (String) - The current shopping page name
+shopping-settings-auto-open-and-close-description-single-site = Ανοίγει όταν βλέπετε προϊόντα στο { $currentSite } και κλείνει όταν αποχωρείτε

@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = 从 { -pocket-brand-name } 删除
 newtab-menu-archive-pocket = 在 { -pocket-brand-name } 中存档
 newtab-menu-show-privacy-info = 我们的赞助商＆您的隐私
 newtab-menu-about-fakespot = 关于 { -fakespot-brand-name }
+newtab-menu-report-content = 举报此内容
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = 屏蔽
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = 取消关注主题
 
 newtab-menu-manage-sponsored-content = 管理赞助内容
 newtab-menu-our-sponsors-and-your-privacy = 我们的赞助商与您的隐私
+newtab-menu-report-this-ad = 举报此广告
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -503,9 +505,6 @@ newtab-section-unblock-button = 取消屏蔽
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = 确定要屏蔽此部分吗？
-newtab-section-confirm-block-section-p2 = 将不再向您推送被屏蔽的部分。
-newtab-section-block-section-button = 屏蔽此部分
 newtab-section-cancel-button = 暂时不要
 newtab-section-confirm-block-topic-p1 = 确定要屏蔽此主题吗？
 newtab-section-confirm-block-topic-p2 = 将不再向您推送被屏蔽的主题。
@@ -519,10 +518,33 @@ newtab-section-mangage-topics-title = 主题
 newtab-section-manage-topics-button-v2 =
     .label = 管理主题
 newtab-section-mangage-topics-followed-topics = 已关注
-newtab-section-mangage-topics-button =
-    .label = 关注和屏蔽的主题
-newtab-section-mangage-topics-followed-topics-subtitle = 关注的主题
 newtab-section-mangage-topics-followed-topics-empty-state = 没有已关注的主题。
 newtab-section-mangage-topics-blocked-topics = 已屏蔽
-newtab-section-mangage-topics-blocked-topics-subtitle = 屏蔽的主题
 newtab-section-mangage-topics-blocked-topics-empty-state = 没有已屏蔽的主题
+newtab-custom-wallpaper-title = 在此处自定义壁纸
+# 'Make firefox yours" means to customize or personalize
+newtab-custom-wallpaper-subtitle = 自行上传壁纸或选取自定义颜色，让 { -brand-product-name } 更有个性。
+newtab-custom-wallpaper-cta = 试试看
+
+## Strings for reporting ads and content
+
+newtab-report-content-why-reporting-this =
+    .label = 此内容存在什么问题？
+newtab-report-ads-reason-not-interested =
+    .label = 不感兴趣
+newtab-report-ads-reason-inappropriate =
+    .label = 内容不当
+newtab-report-ads-reason-seen-it-too-many-times =
+    .label = 推荐次数过多
+newtab-report-content-wrong-category =
+    .label = 分类错误
+newtab-report-content-outdated =
+    .label = 过时
+newtab-report-content-inappropriate-offensive =
+    .label = 不适宜或具有冒犯性
+newtab-report-content-spam-misleading =
+    .label = 垃圾信息或具有误导性
+newtab-report-cancel = 取消
+newtab-report-submit = 提交
+newtab-toast-thanks-for-feedback =
+    .message = 感谢反馈。

@@ -4,10 +4,10 @@
 
 page-title = දොස් සෙවීමේ තොරතුරු
 page-subtitle = ඔබ ගැටලුවක් විසඳීමට උත්සාහ කරමින් සිටින විට ප්‍රයෝජනවත් විය හැකි තාක්‍ෂණික තොරතුරු මෙම පිටුවෙහි අඩංගු වේ. { -brand-short-name } ගැන සරල ප්‍රශ්නවලට පිළිතුරු සොයන්නේ නම්, අපගේ <a data-l10n-name="support-link">සහාය අඩවිය</a> බලන්න.
-crashes-title = බිඳ වැටීමේ වාර්තා
+crashes-title = බිඳවැටීම් වාර්තා
 crashes-id = වාර්තාවේ හැඳු.
 crashes-send-date = යොමුකළ
-crashes-all-reports = සියළුම බිඳවැටීම් වාර්තා
+crashes-all-reports = සියළු බිඳවැටීම් වාර්තා
 crashes-no-config = මෙම යෙදුම බිඳ වැටීම් වාර්තා පෙන්වීමට වින්‍යාසගත කර නැත.
 support-addons-title = එක්කහු
 support-addons-name = නම
@@ -185,6 +185,7 @@ text-copied = පෙළ පසුරු පුවරුවට පිටපත්
 
 ## The verb "blocked" here refers to a graphics feature such as "Direct2D" or "OpenGL layers".
 
+blocked-driver = ඔබගේ චිත්‍රණ ධාවක අනුවාදය සඳහා අවහිර කර ඇත.
 blocked-os-version = ඔබගේ මෙහෙයුම් පද්ධතියේ අනුවාදය සඳහා අවහිරයි.
 hardware-h264 = දෘඩාංග H264 විකේතනය
 yes = ඔව්
@@ -223,6 +224,9 @@ target-frame-rate = ඉලක්කගත රාමු අනුපා.
 min-lib-versions = අපේක්‍ෂිත අවම අනුවාදය
 loaded-lib-versions = භාවිතා වන අනුවාදය
 has-seccomp-bpf = Seccomp-BPF (පද්ධතියේ ඇමතුම් පෙරීීම)
+# Variables
+# $status (string) - Boolean value of hasUserNamespaces (should only be false when support-user-namespaces-unavailable is used)
+support-user-namespaces-unavailable = { $status } — මෙම විශේෂාංගයට ඔබගේ පද්ධතියෙන් ඉඩ නොදේ. මෙයින් { -brand-short-name } ආරක්‍ෂණ විශේෂාංග සීමාවට හැකිය.
 sandbox-proc-type-content = අන්තර්ගතය
 sandbox-proc-type-media-plugin = මාධ්‍ය පේනුව
 sandbox-proc-type-data-decoder = දත්ත විකේතකය

@@ -34,6 +34,13 @@ removed-search-engine-message = <strong>Via norma serĉilo estis ŝanĝita.</str
 removed-search-engine-message2 = <strong>Via norma serĉilo estis ŝanĝita.</strong> { $oldEngine } ne plu estas disponebla kiel norma serĉilo en { -brand-short-name }. { $newEngine } estas nun via norma serĉilo. Por elekti alian norma serĉilon, iru al agordoj.
 remove-search-engine-button = Akcepti
 
+## Infobar shown when default search engine is reset due to an issue reading the settings file.
+## Variables
+## $newEngine (String) - the name of the new default search engine.
+
+reset-search-settings-message = Pro teknika problemo via norma serĉilo estis ŝanĝita denove al { $newEngine }. Iru al la agordoj por ŝanĝi la norman serĉilon.
+reset-search-settings-button = Akcepti
+
 ## Infobar shown when user is prompted to install search engine.
 ## Variables
 ## $engineName (String) - the name of the search engine to install.
@@ -50,8 +57,10 @@ add-engine-window =
     .style = min-width: 32em;
 add-engine-button = Aldoni personecigitan serĉilon
 add-engine-name = Nomo de serĉilo
+add-engine-keyword = Ŝlosilvorto
 add-engine-url = Retadreso de serĉilo, uzu %s anstataŭ la serĉan tekston
 add-engine-dialog =
     .buttonlabelaccept = Aldoni serĉilon
     .buttonaccesskeyaccept = A
 engine-name-exists = Jam ekzistas serĉilo kun tiu nomo
+engine-keyword-exists = Jam ekzistas serĉilo kun tiu ŝlosilvorto

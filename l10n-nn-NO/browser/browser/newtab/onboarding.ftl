@@ -25,6 +25,8 @@ return-to-amo-subtitle = Bra, du har { -brand-short-name }
 return-to-amo-addon-title = Lat oss no hente <img data-l10n-name="icon"/> <b>{ $addon-name }</b>.
 return-to-amo-add-extension-label = Legg til utvidinga
 return-to-amo-add-theme-label = Legg til temaet
+return-to-amo-theme-install-complete-label = Tema installert
+return-to-amo-extension-install-complete-label = Utviding installert
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
@@ -440,7 +442,6 @@ tab-groups-onboarding-feature-callout-title = Prøv fanegrupper for mindre rot, 
 tab-groups-onboarding-feature-callout-subtitle = Bli organisert ved å dra ei fane oppå ei anna for å opprette den første gruppa di.
 tab-groups-onboarding-create-group-title-2 = Finn fanegruppene dine her når som helst.
 tab-groups-onboarding-session-restore-title = Opne fanegruppene dine på nytt her, når som helst.
-tab-groups-onboarding-saved-groups-title = Dersom du lèt att ei fanegruppe, kan du når som helst opne henne på nytt her.
 tab-groups-onboarding-dismiss = OK
 
 ## Multi Profiles feature onboarding messages

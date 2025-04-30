@@ -253,3 +253,79 @@ shopping-onboarding-dialog-close-button =
 #   $total (Int) - Total number of pages
 shopping-onboarding-welcome-steps-indicator-label =
     .aria-label = Postup: krok { $current } z { $total }
+
+## Review Checker in Integrated sidebar
+
+# Opt-in message strings for Review Checker when it is integrated into the global sidebar.
+shopping-opt-in-integrated-headline = Nakupujće z dowěru
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-opt-in-integrated-subtitle = Zmóžńće kontrolu pohódnoćenjow z { -brand-product-name }, zo byšće widźał, kak spušćomne pohódnoćenja produktow su, prjedy hač kupujeće. Wužiwa technologiju KI, zo by pohódnoćenja analyzowała a funguje, hdyž na { $firstSite }, { $secondSite } a { $thirdSite } nakupujeće. <a data-l10n-name="learn_more">Dalše informacije</a>
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-opt-in-integrated-subtitle-unsupported-site = Kontrola pohódnoćenjow z { -brand-product-name } wam pomha zhonić, kak spušćomne pohódnoćenja produkta su, prjedy hač kupujeće. Wužiwa technologiju KI, zo by pohódnoćenja a analyzowała a funguje, hdyž na { $firstSite }, { $secondSite } a { $thirdSite } nakupujeće. <a data-l10n-name="learn_more">Dalše informacije</a>
+
+## Messages for callout for users not opted into the sidebar integrated version of Review Checker.
+
+shopping-callout-opt-in-integrated-headline = Móžeće tutym pohódnoćenjam dowěrić?
+# Appears underneath shopping-opt-in-integrated-headline to answer the question 'Can you trust these reviews?'
+shopping-callout-not-opted-in-integrated-paragraph1 = Zmóžńće kontrolu pohódnoćenjow z { -brand-product-name } a namakajće to won. Spěchuje so přez { -fakespot-brand-full-name } a wužiwa technologiju KI, zo by pohódnoćenja analyzowała.
+shopping-callout-not-opted-in-integrated-paragraph2 = Hdyž “{ shopping-opt-in-integrated-button }“ wuběraće, zwoliće do <a data-l10n-name="privacy_policy">zdźělenki priwatnosće</a> { -brand-product-name } a <a data-l10n-name="terms_of_use">wužiwanskich wuměnjenjow</a> { -fakespot-brand-full-name }.
+shopping-callout-not-opted-in-integrated-reminder-dismiss-button = Zaćisnyć
+shopping-callout-not-opted-in-integrated-reminder-accept-button = Kontrolu pohódnoćenjow zmóžnić
+shopping-callout-not-opted-in-integrated-reminder-do-not-show = Tute poručenje hižo njepokazać
+shopping-callout-not-opted-in-integrated-reminder-show-fewer = Mjenje poručenjow pokazać
+shopping-callout-not-opted-in-integrated-reminder-manage-settings = Nastajenja rjadować
+shopping-opt-in-integrated-privacy-policy-and-terms-of-use = Kontrola pohódnoćenjow so wot { -fakespot-brand-full-name } podpěruje. Hdyž “{ shopping-opt-in-integrated-button }“ wuběraće, zwoliće do <a data-l10n-name="privacy_policy">zdźělenki priwatnosće</a> { -brand-product-name } a <a data-l10n-name="terms_of_use">wužiwanskich wuměnjenjow</a> { -fakespot-brand-name }.
+shopping-opt-in-integrated-button = Kontrolu pohódnoćenjow wupruwować
+
+## Message strings for Review Checker's empty states.
+
+shopping-empty-state-header = Hotowy, zo byšće pohódnoćenja kontrolował
+shopping-empty-state-supported-site = Wobhladajće sej produkt a { -brand-product-name } budźe kontrolować, hač pohódnoćenja su spušćomne.
+# We show a list of sites supported by Review Checker whenever a user opens the feature in an unsupported site.
+# This string will be displayed above the list of sites. The list will be hardcoded and does not require localization.
+shopping-empty-state-non-supported-site = Kontrola pohódnoćenjow funguje, hdyž nakupujeće na:
+
+## Confirm disabling Review Checker for newly opted out users
+
+shopping-integrated-callout-opted-out-title = Kontrola pohódnoćenjow je znjemóžnjena
+shopping-integrated-callout-opted-out-subtitle = Zo byšće ju znowa zmóžnił, wubjerće płaćiznowu značku w bóčnicy a zmóžńće kontrolu pohódnoćenjow.
+
+## Callout for where to find Review Checker when the sidebar closes
+
+shopping-integrated-callout-sidebar-closed-title = Wróćo ke kontroli pohódnoćenjow
+shopping-integrated-callout-sidebar-closed-subtitle = Wubjerće płaćiznowu značku w bóčnicy, zo byšće widźał, hač móžeće pohódnoćenjam produkta dowěrić.
+shopping-integrated-callout-no-logo-sidebar-closed-subtitle = Wubjerće tłóčatko bóčnicy, zo byšće widźał, hač móžeće pohódnoćenjam produkta dowěrić.
+
+## Strings for a notification card about Review Checker's new position in the sidebar.
+## The card will only appear for users that have the default sidebar position, which is on the left side for non RTL locales.
+## Review Checker in the sidebar is only available to US users at this time, so we can assume that the default position is on the left side.
+
+shopping-integrated-new-position-notification-title = Samsna kontrola pohódnoćenjow, nowe městno
+shopping-integrated-new-position-notification-move-right-subtitle = Wostajće kontrolu pohódnoćenjow a zbytk bóčnicy { -brand-product-name } tu – abo přesuńće jej doprawa. Změńće nětko abo kóždy čas w <a data-l10n-name="sidebar_settings">nastajenjach bóčnicy</a>.
+shopping-integrated-new-position-notification-move-left-subtitle = Wostajće kontrolu pohódnoćenjow a zbytk bóčnicy { -brand-product-name } tu – abo přesuńće jej dolěwa. Změńće nětko abo kóždy čas w <a data-l10n-name="sidebar_settings">nastajenjach bóčnicy</a>.
+shopping-integrated-new-position-notification-move-right-button = Naprawo přesunyć
+shopping-integrated-new-position-notification-move-left-button = Nalěwo přesunyć
+shopping-integrated-new-position-notification-dismiss-button = Sym zrozumił
+
+## Combined setting for auto-open and auto-close.
+
+shopping-settings-auto-open-and-close-toggle =
+    .label = Kontrolu pohódnoćenjow awtomatisce wočinić a začinić
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-settings-auto-open-and-close-description-three-sites = Wočinja so, hdyž sej produkty na { $firstSite }, { $secondSite } a { $thirdSite } wobhladujeće a začinja so, hdyž ju wopušćeće
+# Description text for regions where we support only one site (e.g. currently used in FR/DE with Amazon).
+# Variables:
+#   $currentSite (String) - The current shopping page name
+shopping-settings-auto-open-and-close-description-single-site = Wočinja so, hdyž so na { $currentSite } produkty wobhladujeće a začinja so, hdyž sydło wopušćeće

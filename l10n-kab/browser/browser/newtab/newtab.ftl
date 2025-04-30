@@ -8,6 +8,9 @@
 newtab-page-title = Iccer amaynut
 newtab-settings-button =
     .title = Sagen asebter n yiccer-ik amaynut
+newtab-personalize-settings-icon-label =
+    .title = Sagen iccer amaynut
+    .aria-label = Iɣewwaren
 newtab-settings-dialog-label =
     .aria-label = Iɣewwaṛen
 newtab-personalize-icon-label =
@@ -114,9 +117,18 @@ newtab-menu-delete-pocket = Kkes si { -pocket-brand-name }
 newtab-menu-archive-pocket = Ḥrez di { -pocket-brand-name }
 newtab-menu-show-privacy-info = Wid yettbeddan fell-aɣ akked tudert-ik tabaḍnit
 newtab-menu-about-fakespot = Γef { -fakespot-brand-name }
+newtab-menu-report-content = Ccetki ɣef ugbur-a
+# Context menu option to personalize New Tab recommended stories by blocking a section of stories,
+# e.g. "Sports". "Block" is a verb here.
+newtab-menu-section-block = Sewḥel
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow = Ur ṭṭafar ara asentel-a
 
 ## Context menu options for sponsored stories and new ad formats on New Tab.
 
+newtab-menu-manage-sponsored-content = Sefrek agbur yesεan bab
+newtab-menu-report-this-ad = Ccetki ɣef udellel-a
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -298,6 +310,8 @@ newtab-custom-settings = Sefrek ugar n yiɣewwaṛen
 
 newtab-wallpaper-title = Tugniwin n ugilal
 newtab-wallpaper-reset = Wennez ɣer umezwer
+newtab-wallpaper-upload-image = Sali n tugna
+newtab-wallpaper-custom-color = Fren ini
 newtab-wallpaper-light-red-panda = Apunda azewwaɣ
 newtab-wallpaper-light-mountain = Adrar amellal
 newtab-wallpaper-dark-mountain = Tugna n yidurar
@@ -403,4 +417,8 @@ newtab-topic-selection-button-update-interests = Leqqem ismenyaf-ik
 
 
 ## Panel in the Customize menu section to manage followed and blocked topics
+
+newtab-section-mangage-topics-blocked-topics = Iwḥel
+
+## Strings for reporting ads and content
 

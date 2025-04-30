@@ -25,6 +25,8 @@ return-to-amo-subtitle = Hienoa, sinulla on { -brand-short-name }
 return-to-amo-addon-title = Hankitaanpa sinulle nyt <img data-l10n-name="icon"/> <b>{ $addon-name }</b>.
 return-to-amo-add-extension-label = Lisää laajennus
 return-to-amo-add-theme-label = Lisää teema
+return-to-amo-theme-install-complete-label = Teema asennettu
+return-to-amo-extension-install-complete-label = Laajennus asennettu
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
@@ -451,7 +453,6 @@ tab-groups-onboarding-create-group-no-alltabs-button-title = Löydä ryhmäsi et
 tab-groups-onboarding-saved-groups-title-2 = Kun suljet välilehtiryhmän, voit avata sen uudelleen milloin tahansa täältä.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Löydä suljetut ryhmät etsimällä niitä osoitepalkista.
 tab-groups-onboarding-session-restore-title = Avaa välilehtiryhmät uudelleen milloin tahansa täältä.
-tab-groups-onboarding-saved-groups-title = Jos suljet välilehtiryhmän, voit avata sen uudelleen täällä milloin tahansa.
 tab-groups-onboarding-dismiss = OK
 
 ## Multi Profiles feature onboarding messages

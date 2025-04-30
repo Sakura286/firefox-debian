@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = { -firefox-suggest-brand-name } beheare
     .accesskey = b
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = Net sekuere lokaasje melde
+urlbar-result-menu-show-less-frequently =
+    .label = Minder faaks toane
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = Gjin waarsuggestjes toane
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = Tank foar jo kommentaar
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = Tank foar jo kommentaar. Jo sjogge gjin waarsuggestjes mear.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -332,6 +349,9 @@ quickactions-cmd-addons2 = add-ons
 quickactions-bookmarks2 = Blêdwizers beheare
 quickactions-cmd-bookmarks = blêdwizers
 # Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = Resinte skiednis wiskje
+quickactions-cmd-clearrecenthistory = resinte skiednis wiskje, skiednis
+# Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Skiednis wiskje
 quickactions-cmd-clearhistory = skiednis wiskje
 # Opens about:downloads page
@@ -340,8 +360,18 @@ quickactions-cmd-downloads = downloads
 # Opens about:addons page in the extensions section
 quickactions-extensions = Utwreidingen beheare
 quickactions-cmd-extensions = útwreidingen
+# Opens Firefox View
+quickactions-firefoxview = { -firefoxview-brand-name } iepenje
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = { -firefoxview-brand-name } iepenje, { -firefoxview-brand-name }, byld iepenje, besjen
+# Opens SUMO home page
+quickactions-help = Help foar { -brand-product-name }
+quickactions-cmd-help = help, stipe
 # Opens the devtools web inspector
 quickactions-inspector2 = Developer Tools iepenje
+quickactions-cmd-inspector2 = inspector, devtools, ûntwikkelersark
 quickactions-cmd-inspector = inspector, devtools
 # Opens about:logins
 quickactions-logins2 = Wachtwurden beheare
@@ -366,6 +396,7 @@ quickactions-restart = { -brand-short-name } opnij starte
 quickactions-cmd-restart = opnij starte
 # Opens the screenshot tool
 quickactions-screenshot3 = In skermôfbylding meitsje
+quickactions-cmd-screenshot2 = skermôfdruk, in skermôfdruk nimme
 quickactions-cmd-screenshot = skermôfdruk
 # Opens about:preferences
 quickactions-settings2 = Ynstellingen beheare
@@ -378,6 +409,7 @@ quickactions-update = { -brand-short-name } bywurkje
 quickactions-cmd-update = bywurkje
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Sideboarne besjen
+quickactions-cmd-viewsource2 = boarne besjen, boarne, sideboarne
 quickactions-cmd-viewsource = boarne besjen, boarne
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -734,7 +766,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = Diskear sykje mei:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Sykynstellingen
-urlbar-searchmode-popup-search-settings = Sykynstellingen
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.

@@ -52,12 +52,6 @@ fx-view-discoverability-secondary-button-label = Բաց թողնել
 ## Split Dismiss Button Labels
 
 # Blocks the message from showing again
-split-dismiss-button-dont-show-option-label = Այլևս չցուցադրել այս երաշխավորությունը
-# Dismisses message and reduces frequency of message
-split-dismiss-button-show-fewer-option-label = Ցուցադրել ավելի քիչ երաշխավորություններ
-# Opens about:preferences#general-cfrfeatures
-split-dismiss-button-manage-settings-option-label = Կառավարել կարգավորումները
-# Blocks the message from showing again
 split-dismiss-button-dont-show-option =
     .label = Այլևս չցուցադրել այս երաշխավորությունը
 # Dismisses message and reduces frequency of message
@@ -76,15 +70,19 @@ sidebar-button-callout-vertical-tabs = Ձեր ներդիրները ցուցադ�
 ## Sidebar Vertical Tabs Strings
 
 vertical-tabs-callout-1-subtitle = Փորձեք մեր նոր ուղղահայաց ներդիրների դասավորությունը՝ ձեր ներդիրների ցանկը արագ սկանավորելու համար: Վաղ փորձարկողները հայտնում են, որ այս դասավորությունը օգնում է նրանց ավելի կազմակերպված զգալ: Անցեք ցանկացած ժամանակ:
+vertical-tabs-callout-1-cta-button = Փորձեք ուղղահայաց ներդիրները
+vertical-tabs-callout-2-cta-button = Փորձել հիմա
 
 ## Sidebar Vertical Tabs Pinning Strings
 
+sidebar-pins-callout-cta-button = Ամրացնել ներդիրը
 
 ## Sidebar Onboarding Strings
 
 sidebar-customization-callout-1-title = Կողագոտի. գործիքների և ներդիրների ձեր տարածքը
 sidebar-customization-callout-1-subtitle = { -brand-product-name }-ի կողագոտին հնարավորություն է տալիս արագորեն մատչել դիտարկումների պատմությանը, ներդիրներին այլ սարքերից և ԱԲ չաթբոտին՝ առանց հիմնական ցանկը լքելու:
 sidebar-customization-callout-callout-button = Հարմարեցնել կողագոտին
+sidebar-customization-callout-dismiss-button = Թաքցնել կողագոտին
 sidebar-customization-callout-2-subtitle = Ավելացրեք և հեռացրեք գործիքներ: Ձեր ներդիրները դրեք կողագոտիում: Փորձեք ԱԲ չաթբոտը: Հարմարեցրեք կողագոտին ըստ ձեր ցանկության:
 
 ## Sidebar Callout Survey Strings
@@ -108,3 +106,6 @@ sidebar-callout-survey-none-of-above = Վերը նշվածներից ոչ մեկ
 sidebar-callout-survey-submit = Ուղարկել
 sidebar-callout-survey-thank-you = Շնորհակալությո՜ւն Ձեր արձագանքի համար:
 sidebar-genai-survey-satisfaction-question = Որքա՞ն գոհ եք կողագոտու ԱԲ չաթբոտի հասանելիությունից:
+unified-search-callout-primary-label = Հաջորդը
+unified-search-callout-secondary-label = Բաց թողնել
+unified-search-engines-callout-title = Որոնել դյուրանցումով

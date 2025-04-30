@@ -7,6 +7,8 @@ profile-window-body = Kişisel ve iş amaçlı gezintilerinizi, parolalarınız�
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = { -brand-short-name } açıldığında profil seç
+# This subcopy appears below the checkbox when it is unchecked
+profile-window-checkbox-subcopy = { -brand-short-name } son kullandığınız profil ile açılacaktır.
 profile-window-create-profile = Profil oluştur
 profile-card-edit-button =
     .title = Profili düzenle
@@ -29,11 +31,9 @@ edit-profile-page-header = Profilinizi düzenleyin
 edit-profile-page-profile-name-label = Profil adı
 edit-profile-page-theme-header-2 =
     .label = Tema
-edit-profile-page-theme-header = Tema
 edit-profile-page-explore-themes = Daha fazla tema keşfedin
 edit-profile-page-avatar-header-2 =
     .label = Avatar
-edit-profile-page-avatar-header = Avatar
 edit-profile-page-delete-button =
     .label = Sil
 edit-profile-page-no-name = Daha sonra bulmanıza yardımcı olması için bu profile bir ad verin. Daha sonra adını değiştirebilirsiniz.
@@ -98,6 +98,20 @@ profiles-light-theme = Açık
 profiles-dark-theme = Koyu
 # The default system theme
 profiles-system-theme = Sistem
+# This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-marigold-theme-2 = Kadifeçiçeği sarısı
+# This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-lavender-theme-2 = Solgun lavanta
+# This light theme features very pale green tones. Its name evokes the color of pale green mint ice cream. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-lichen-theme-2 = Nane yeşili
+# This light theme features various shades of pink ranging from pale to bold. Its name evokes the color of a pink magnolia flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-magnolia-theme-2 = Manolya pembesi
+# Ocean blue is a dark theme that features very dark blues and black. Its name evokes the color of the deep ocean water. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-ocean-theme-2 = Okyanus mavisi
+# This dark theme features warm oranges, dark mahogany browns, and earthy red/brown colors. The name evokes the earthy colors of brick masonry. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-terracotta-theme-2 = Tuğla kırmızısı
+# This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-moss-theme-2 = Yosun yeşili
 
 ## Alternative text for default profile icons
 

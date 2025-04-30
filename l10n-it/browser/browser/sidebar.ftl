@@ -31,6 +31,15 @@ sidebar-history-sort-by-site =
     .label = Ordina per sito
 sidebar-history-clear =
     .label = Cancella cronologia
+sidebar-history-sort-by-heading = Ordina per:
+sidebar-history-sort-option-date =
+    .label = Data
+sidebar-history-sort-option-site =
+    .label = Sito
+sidebar-history-sort-option-date-and-site =
+    .label = Data e sito
+sidebar-history-sort-option-last-visited =
+    .label = Ultima visita
 
 ## Labels for sidebar search
 
@@ -72,10 +81,16 @@ sidebar-context-menu-remove-extension =
     .label = Rimuovi estensione
 sidebar-context-menu-report-extension =
     .label = Segnala estensione
+sidebar-context-menu-open-in-tab =
+    .label = Apri in nuova scheda
+sidebar-context-menu-open-in-container-tab =
+    .label = Apri in nuova scheda contenitore
 sidebar-context-menu-open-in-window =
     .label = Apri in nuova finestra
 sidebar-context-menu-open-in-private-window =
     .label = Apri in nuova finestra anonima
+sidebar-context-menu-forget-site =
+    .label = Elimina tutti i dati per il sito web…
 sidebar-context-menu-bookmark-tab =
     .label = Aggiungi scheda ai segnalibri…
 sidebar-context-menu-copy-link =
@@ -95,6 +110,10 @@ sidebar-context-menu-close-remote-tab =
 
 sidebar-history-context-menu-delete-page =
     .label = Elimina dalla cronologia
+sidebar-history-context-menu-delete-page-2 =
+    .label = Elimina pagina dalla cronologia
+sidebar-history-context-menu-bookmark-page =
+    .label = Aggiungi pagina ai segnalibri…
 
 ## Labels for sidebar menu items.
 
@@ -197,4 +216,3 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .tooltiptext = Nascondi la barra laterale ({ $shortcut })
     .label = Barre laterali
-

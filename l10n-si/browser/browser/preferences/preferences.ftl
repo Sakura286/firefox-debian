@@ -153,6 +153,17 @@ ctrl-tab-recently-used-order =
 open-new-link-as-tabs =
     .label = නව කවුළුවල වෙනුවට පටිති තුළ සබැඳි අරින්න
     .accesskey = w
+ask-on-close-multiple-tabs =
+    .label = පටිති කිහිපයක් වැසීමට පෙර අසන්න
+    .accesskey = m
+# This string is used for the confirm before quitting preference.
+# Variables:
+#   $quitKey (string) - the quit keyboard shortcut, and formatted
+#                       in the same manner as it would appear,
+#                       for example, in the File menu.
+ask-on-quit-with-key =
+    .label = { $quitKey } මඟින් ඉවත් වීමට පෙර අසන්න.
+    .accesskey = b
 confirm-on-close-multiple-tabs =
     .label = පටිති කිහිපයක් වැසීමට පෙර තහවුරු කරන්න
     .accesskey = m
@@ -212,6 +223,8 @@ containers-remove-cancel-button = මෙම අඩංගුව ඉවත් න�
 settings-tabs-show-image-in-preview =
     .label = ඔබ පටිති මතින් යන විට රූප වල පෙරදසුන් පෙන්වන්න
     .accessKey = h
+browser-layout-header = අතිරික්සුවේ පිරිසැලසුම
+browser-layout-show-sidebar-desc = ඔබගේ ප්‍රධාන දැක්ම හැර නොයා පොත්යොමු, දුරකථනයේ පටිති, කෘතිම බුද්ධි කතා ක්‍රමලේඛ සහ තවත් දෑ වෙත ඉක්මනින් ප්‍රවේශ වන්න.
 
 ## General Section - Language & Appearance
 
@@ -1268,18 +1281,37 @@ permissions-addon-exceptions =
 collection-header = { -brand-short-name } දත්ත රැස් කිරීම හා භාවිතය
 collection-header2 = { -brand-short-name } දත්ත රැස් කිරීම හා භාවිතය
     .searchkeywords = telemetry
+preferences-collection-description = අපි ඔබට තේරීම් ලබා දීමට වෙහෙසෙන අතර සැමට { -brand-product-name } වැඩිදියුණුවට වුවමනා අවම දත්ත පමණක් රැස් කරන්නෙමු.
 preferences-collection-privacy-notice = රහස්‍යතා දැන්වීම බලන්න
 collection-description = අපි බොහෝ විට ඔබට තෝරාගැනීම් ලබා දීමට වෙහෙසෙන අතර සැමට { -brand-short-name } වැඩිදියුණු කිරීමට හා සැපයීමට අවශ්‍ය දෑ පමණක් රැස් කරන්නෙමු. පෞද්ගලික තොරතුරු ලැබීමට පෙර ද සැමවිට අවසර ඉල්ලා සිටින්නෙමු.
 collection-privacy-notice = රහස්‍යතා දැන්වීම
 collection-health-report-telemetry-disabled = ඔබ තවදුරටත් { -vendor-short-name } සඳහා තාක්‍ෂණික සහ අන්තර්ක්‍රියා දත්ත ග්‍රහණය කර ගැනීමට ඉඩ නොදේ. සියළුම අතීත දත්ත දවස් 30 ක් ඇතුළත මකා දැමෙනු ඇත.
 collection-health-report-telemetry-disabled-link = තව දැනගන්න
+collection-usage-ping =
+    .label = දෛනික භාවිත හැඬවීම { -vendor-short-name } වෙත යවන්න.
+    .accesskey = u
+collection-usage-ping-description = මෙය { -vendor-short-name } සඳහා සක්‍රිය පරිශ්‍රීලකයින් තක්සේරුවට උපකාරී වේ.
+collection-health-report2 =
+    .label = තාක්‍ෂණික සහ අන්තර්ක්‍රියා දත්ත { -vendor-short-name } වෙත යවන්න
+    .accesskey = r
 collection-health-report =
     .label = තාක්‍ෂණික හා අන්තර්ක්‍රියා දත්ත { -vendor-short-name } වෙත යැවීමට ඉඩ දෙන්න
     .accesskey = r
 collection-health-report-link = තව දැනගන්න
+collection-health-report-description = මෙය { -brand-product-name } විශේෂාංග, කාර්ය සාධනය සහ ස්ථායීතාව වැඩිදියුණුවට උපකාරී වේ.
+collection-studies2 =
+    .label = අධ්‍යයන ස්ථාපනය කර ධාවනය කරන්න
+collection-studies-description = විශේෂාංග සහ අදහස් සැමට නිකුත් කිරීමට පෙර අත්හදා බලන්න.
 collection-studies =
     .label = { -brand-short-name } වෙත අධ්‍යන ස්ථාපනයට හා ධාවනයට ඉඩ දෙන්න
 collection-studies-link = { -brand-short-name } අධ්‍යන බලන්න
+addon-recommendations2 =
+    .label = පුද්ගලීකරණ දිගු නිර්දේශයට ඉඩ දෙන්න
+addon-recommendations-description = ඔබගේ පිරික්සුම් අත්දැකීම ඉහළ නැංවීමට දිගු නිර්දේශ ලබා ගන්න.
+collection-backlogged-crash-reports2 =
+    .label = බිඳවැටීම් වාර්තා ස්වයංක්‍රීයව යවන්න
+    .accesskey = c
+collection-backlogged-crash-reports-description = මෙය { -vendor-short-name } අතිරික්සුවේ දෝෂ හඳුනාගෙන ඒවා නිරාකරණයට උපකාරී වේ. වාර්තා වල පෞද්ගලික හෝ සංවේදී දත්ත ඇතුළත් විය හැකිය.
 addon-recommendations =
     .label = { -brand-short-name } වෙත පුද්ගලීකරණ දිගු නිර්දේශ සැකසීමට ඉඩ දෙන්න
 addon-recommendations-link = තව දැනගන්න
@@ -1347,12 +1379,16 @@ space-alert-under-5gb-message2 = <strong>{ -brand-short-name } සඳහා ත�
 ## Privacy Section - HTTPS-Only
 
 httpsonly-header = HTTPS-පමණි ප්‍රකාරය
+httpsonly-description3 = අඩවි වලට ආරක්‍ෂිත සම්බන්ධතා පමණක් ඉඩ දෙයි. අනාරක්‍ෂිතව සබැඳීමට පෙර { -brand-short-name } අසනු ඇත.
 httpsonly-description = HTTPS මගින් { -brand-short-name } හා ඔබ ගොඩවදින අඩවි අතර ආරක්‍ෂිත, සංකේතිත සම්බන්‍ධතාවක් ගොඩනගයි. බොහෝ අඩවි HTTPS සඳහා සහාය දක්වයි. HTTPS-පමණි ප්‍රකාරය සබල කර ඇත්නම්, { -brand-short-name } සියළුම සම්බන්‍ධතා HTTPS වෙත උත්ශ්‍රේණි කරයි.
 httpsonly-learn-more = තව දැනගන්න
 httpsonly-radio-enabled =
     .label = සියළුම කවුළු වලට HTTPS-පමණි ප්‍රකාරය සබල කරන්න
 httpsonly-radio-enabled-pbm =
     .label = පෞද්. කවුළු වලට පමණක් HTTPS-පමණි ප්‍රකාරය
+httpsonly-radio-disabled3 =
+    .label = HTTPS-පමණි ප්‍රකාරය සබල නොකරන්න
+    .description = { -brand-short-name } තවදුරටත් සමහර සම්බන්ධතා උත්ශ්‍රේණි කරනු ඇත.
 httpsonly-radio-disabled =
     .label = HTTPS-පමණි ප්‍රකාරය සබල නොකරන්න
 

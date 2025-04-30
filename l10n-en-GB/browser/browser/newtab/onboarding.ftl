@@ -25,6 +25,8 @@ return-to-amo-subtitle = Great, you’ve got { -brand-short-name }
 return-to-amo-addon-title = Now let’s get you <img data-l10n-name="icon"/> <b>{ $addon-name }</b>.
 return-to-amo-add-extension-label = Add the Extension
 return-to-amo-add-theme-label = Add the Theme
+return-to-amo-theme-install-complete-label = Theme installed
+return-to-amo-extension-install-complete-label = Extension installed
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
@@ -451,7 +453,6 @@ tab-groups-onboarding-create-group-no-alltabs-button-title = Find your groups by
 tab-groups-onboarding-saved-groups-title-2 = When you close a tab group, you can reopen it here anytime.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Find your closed groups by searching for them in the address bar.
 tab-groups-onboarding-session-restore-title = Reopen your tab groups here anytime.
-tab-groups-onboarding-saved-groups-title = If you close a tab group, you can reopen it here anytime.
 tab-groups-onboarding-dismiss = OK
 
 ## Multi Profiles feature onboarding messages

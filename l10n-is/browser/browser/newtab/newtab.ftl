@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = Eyða úr { -pocket-brand-name }
 newtab-menu-archive-pocket = Safna í { -pocket-brand-name }
 newtab-menu-show-privacy-info = Styrktaraðilar okkar og friðhelgi þín
 newtab-menu-about-fakespot = Um { -fakespot-brand-name }
+newtab-menu-report-content = Tilkynna þetta efni
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Loka á
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = Hætta að fylgjast með viðfangsefni
 
 newtab-menu-manage-sponsored-content = Sýsla með kostað efni
 newtab-menu-our-sponsors-and-your-privacy = Styrktaraðilar okkar og friðhelgi þín
+newtab-menu-report-this-ad = Tilkynna þessa auglýsingu
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -508,9 +510,6 @@ newtab-section-unblock-button = Opna fyrir
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = Ertu viss um að þú viljir loka á þennan hluta?
-newtab-section-confirm-block-section-p2 = Hluti sem lokað er á mun ekki lengur birtast í streyminu þínu.
-newtab-section-block-section-button = Loka á þennan hluta
 newtab-section-cancel-button = Ekki núna
 newtab-section-confirm-block-topic-p1 = Ertu viss um að þú viljir loka á þetta umfjöllunarefni?
 newtab-section-confirm-block-topic-p2 = Umfjöllunarefni sem lokað er á munu ekki lengur birtast í streyminu þínu.
@@ -524,10 +523,29 @@ newtab-section-mangage-topics-title = Umfjöllunarefni
 newtab-section-manage-topics-button-v2 =
     .label = Sýsla með umfjöllunarefni
 newtab-section-mangage-topics-followed-topics = Fylgst með
-newtab-section-mangage-topics-button =
-    .label = Efni sem fylgst er með og lokað á
-newtab-section-mangage-topics-followed-topics-subtitle = Efni sem fylgst er með
 newtab-section-mangage-topics-followed-topics-empty-state = Þú hefur ekki fylgst með neinu umfjöllunarefni ennþá.
 newtab-section-mangage-topics-blocked-topics = Lokað á
-newtab-section-mangage-topics-blocked-topics-subtitle = Umfjöllunarefni sem lokað er á
 newtab-section-mangage-topics-blocked-topics-empty-state = Þú hefur ekki lokað á neitt umfjöllunarefni ennþá.
+newtab-custom-wallpaper-title = Sérsniðnir bakgrunnar eru hér
+newtab-custom-wallpaper-cta = Prófaðu það
+
+## Strings for reporting ads and content
+
+newtab-report-ads-reason-not-interested =
+    .label = Ég hef ekki áhuga
+newtab-report-ads-reason-inappropriate =
+    .label = Þetta er óviðeigandi
+newtab-report-ads-reason-seen-it-too-many-times =
+    .label = Ég hef séð það of oft
+newtab-report-content-wrong-category =
+    .label = Rangur flokkur
+newtab-report-content-outdated =
+    .label = Úrelt
+newtab-report-content-inappropriate-offensive =
+    .label = Óviðeigandi eða særandi
+newtab-report-content-spam-misleading =
+    .label = Ruslpóstur eða villandi
+newtab-report-cancel = Hætta við
+newtab-report-submit = Senda inn
+newtab-toast-thanks-for-feedback =
+    .message = Takk fyrir álit þitt.

@@ -7,6 +7,8 @@ profile-window-body = Eipe’a ojuehegui ne ñeikundaha mba’apoha ha mba’ete
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Eiporavo mba’ete ijurujávo { -brand-short-name }
+# This subcopy appears below the checkbox when it is unchecked
+profile-window-checkbox-subcopy = { -brand-short-name } ijurujáta pe mba’ete eiporuramovévape.
 profile-window-create-profile = Emoheñói mba’ete
 profile-card-edit-button =
     .title = Embosako’i mba’ete
@@ -29,11 +31,9 @@ edit-profile-page-header = Embosako’i ne mba’ete
 edit-profile-page-profile-name-label = Mba’ete réra
 edit-profile-page-theme-header-2 =
     .label = Téma
-edit-profile-page-theme-header = Téma
 edit-profile-page-explore-themes = Ehapykueho hetave téma
 edit-profile-page-avatar-header-2 =
     .label = Avatar
-edit-profile-page-avatar-header = Avatar
 edit-profile-page-delete-button =
     .label = Mboguete
 edit-profile-page-no-name = Embohéra ko mba’ete ejuhu hag̃ua upéi. Embohéra ambuekuaa uperire.
@@ -97,6 +97,20 @@ profiles-light-theme = Tesakã
 profiles-dark-theme = Ypytũ
 # The default system theme
 profiles-system-theme = Apopyvusu
+# This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-marigold-theme-2 = Sa’yju narã overáva
+# This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-lavender-theme-2 = Líla kangy
+# This light theme features very pale green tones. Its name evokes the color of pale green mint ice cream. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-lichen-theme-2 = Menta hovyũva
+# This light theme features various shades of pink ranging from pale to bold. Its name evokes the color of a pink magnolia flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-magnolia-theme-2 = Pytãngymíva
+# Ocean blue is a dark theme that features very dark blues and black. Its name evokes the color of the deep ocean water. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-ocean-theme-2 = Hovy mbarete
+# This dark theme features warm oranges, dark mahogany browns, and earthy red/brown colors. The name evokes the earthy colors of brick masonry. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-terracotta-theme-2 = Pytã ladríllo
+# This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-moss-theme-2 = Ehecha ygáu
 
 ## Alternative text for default profile icons
 

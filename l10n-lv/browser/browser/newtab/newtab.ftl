@@ -133,10 +133,9 @@ newtab-privacy-modal-button-done = Gatavs
 newtab-privacy-modal-button-manage = Pārvaldīt apmaksāta satura iestatījumus
 newtab-privacy-modal-header = Jūsu privātumam ir nozīme.
 newtab-privacy-modal-paragraph-2 =
-    Papildus aizraujošiem stāstiem mēs jums parādām arī atbilstošu,
-    pārbaudītu saturu no atsevišķiem sponsoriem. Varat būt drošs, ka <strong>jūsu pārlūkošanas
-    dati nekad neatstāj jūsu personīgo { -brand-product-name }</strong> kopiju — mēs tos neredzam, un mūsu
-    sponsori arī nē.
+    Papildus aizraujošiem stāstiem mēs rādām arī atbilstošu,
+    kārtīgi pārbaudītu saturu no atlasītiem sponsoriem. Satraukumam nav pamata, jo <strong>pārlūkošanas
+    dati nekad neatstāj personīgo { -brand-product-name } kopiju</strong> — ne mēs, ne mūsu sponsori tos neredz.
 newtab-privacy-modal-link = Jaunā cilnē uzziniet, kā darbojas privātums
 
 ##
@@ -477,10 +476,10 @@ newtab-section-unfollow-button = Pārtraukt sekošanu
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = Vai tiešām vēlaties bloķēt šo sadaļu?
-newtab-section-confirm-block-section-p2 = Bloķētā sadaļa vairs neparādīsies jūsu plūsmā.
-newtab-section-block-section-button = Bloķēt šo sadaļu
 newtab-section-cancel-button = Ne tagad
 
 ## Panel in the Customize menu section to manage followed and blocked topics
+
+
+## Strings for reporting ads and content
 

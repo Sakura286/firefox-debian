@@ -251,3 +251,79 @@ shopping-onboarding-dialog-close-button =
 #   $total (Int) - Total number of pages
 shopping-onboarding-welcome-steps-indicator-label =
     .aria-label = 進度：第 { $current } 步，共 { $total } 步
+
+## Review Checker in Integrated sidebar
+
+# Opt-in message strings for Review Checker when it is integrated into the global sidebar.
+shopping-opt-in-integrated-headline = 購物更放心
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-opt-in-integrated-subtitle = 開啟 { -brand-product-name } 商品評論檢查器，讓您在購物前可以確認購物網站上的商品評論有多可靠。商品評論檢查器可透過 AI 技術分析 { $firstSite }、{ $secondSite } 及 { $thirdSite } 上的評論內容。<a data-l10n-name="learn_more">更多資訊</a>
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-opt-in-integrated-subtitle-unsupported-site = { -brand-product-name } 商品評論檢查器，可幫助您確認購物網站上的商品評論有多可靠。商品評論檢查器可透過 AI 技術分析 { $firstSite }、{ $secondSite } 及 { $thirdSite } 上的評論內容。<a data-l10n-name="learn_more">更多資訊</a>
+
+## Messages for callout for users not opted into the sidebar integrated version of Review Checker.
+
+shopping-callout-opt-in-integrated-headline = 這些商品評論可信嗎？
+# Appears underneath shopping-opt-in-integrated-headline to answer the question 'Can you trust these reviews?'
+shopping-callout-not-opted-in-integrated-paragraph1 = 開啟 { -brand-product-name } 的商品評論檢查器即可確認。本服務是由 { -fakespot-brand-full-name } 推出，使用 AI 技術分析商品評價。
+shopping-callout-not-opted-in-integrated-paragraph2 = 選擇「{ shopping-opt-in-integrated-button }」，代表您同意 { -brand-product-name } 的<a data-l10n-name="privacy_policy">隱私權公告</a>與 { -fakespot-brand-full-name } 的<a data-l10n-name="terms_of_use">使用條款</a>。
+shopping-callout-not-opted-in-integrated-reminder-dismiss-button = 知道了！
+shopping-callout-not-opted-in-integrated-reminder-accept-button = 開啟商品評論檢查器
+shopping-callout-not-opted-in-integrated-reminder-do-not-show = 不要再顯示此建議
+shopping-callout-not-opted-in-integrated-reminder-show-fewer = 減少顯示建議
+shopping-callout-not-opted-in-integrated-reminder-manage-settings = 管理設定
+shopping-opt-in-integrated-privacy-policy-and-terms-of-use = 商品評論檢查器是由 { -fakespot-brand-full-name } 提供。選擇「{ shopping-opt-in-integrated-button }」，代表您同意 { -brand-product-name } 的<a data-l10n-name="privacy_policy">隱私權公告</a>與 { -fakespot-brand-name } 的<a data-l10n-name="terms_of_use">使用條款</a>。
+shopping-opt-in-integrated-button = 試用商品評論檢查器
+
+## Message strings for Review Checker's empty states.
+
+shopping-empty-state-header = 已可檢查商品評論
+shopping-empty-state-supported-site = 打開一套商品，{ -brand-product-name } 會為您檢查評論是否可靠。
+# We show a list of sites supported by Review Checker whenever a user opens the feature in an unsupported site.
+# This string will be displayed above the list of sites. The list will be hardcoded and does not require localization.
+shopping-empty-state-non-supported-site = 您在下列網站購物時，可使用商品評論檢查器：
+
+## Confirm disabling Review Checker for newly opted out users
+
+shopping-integrated-callout-opted-out-title = 商品評論檢查器已關閉
+shopping-integrated-callout-opted-out-subtitle = 若要再次開啟，請在側邊欄選擇價格標籤，即可開啟商品評論檢查器。
+
+## Callout for where to find Review Checker when the sidebar closes
+
+shopping-integrated-callout-sidebar-closed-title = 返回商品評論檢查器
+shopping-integrated-callout-sidebar-closed-subtitle = 在側邊欄選擇價格標籤，即可看看商品評論是否可信。
+shopping-integrated-callout-no-logo-sidebar-closed-subtitle = 選擇側邊欄中的按鈕，即可看看商品評論是否可信。
+
+## Strings for a notification card about Review Checker's new position in the sidebar.
+## The card will only appear for users that have the default sidebar position, which is on the left side for non RTL locales.
+## Review Checker in the sidebar is only available to US users at this time, so we can assume that the default position is on the left side.
+
+shopping-integrated-new-position-notification-title = 一樣的商品評論檢查器，全新位置
+shopping-integrated-new-position-notification-move-right-subtitle = 將商品評論檢查器及其他 { -brand-product-name } 側邊欄保留於此處，或移動至右方。可以現在切換，也可以之後隨時再到<a data-l10n-name="sidebar_settings">側邊欄選項</a>切換。
+shopping-integrated-new-position-notification-move-left-subtitle = 將商品評論檢查器及其他 { -brand-product-name } 側邊欄保留於此處，或移動至左方。可以現在切換，也可以之後隨時再到<a data-l10n-name="sidebar_settings">側邊欄選項</a>切換。
+shopping-integrated-new-position-notification-move-right-button = 移到右邊
+shopping-integrated-new-position-notification-move-left-button = 移到左邊
+shopping-integrated-new-position-notification-dismiss-button = 知道了！
+
+## Combined setting for auto-open and auto-close.
+
+shopping-settings-auto-open-and-close-toggle =
+    .label = 自動開啟與關閉商品評論檢查器
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-settings-auto-open-and-close-description-three-sites = 當您在 { $firstSite }、{ $secondSite } 或 { $thirdSite } 檢視商品時自動開啟，結束後自動關閉
+# Description text for regions where we support only one site (e.g. currently used in FR/DE with Amazon).
+# Variables:
+#   $currentSite (String) - The current shopping page name
+shopping-settings-auto-open-and-close-description-single-site = 當您在 { $currentSite } 檢視商品時開啟，並在離開時關閉

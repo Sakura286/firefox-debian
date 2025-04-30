@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = Poista { -pocket-brand-name }-palvelusta
 newtab-menu-archive-pocket = Arkistoi { -pocket-brand-name }-palveluun
 newtab-menu-show-privacy-info = Tukijamme ja yksityisyytesi
 newtab-menu-about-fakespot = Tietoja { -fakespot-brand-name }ista
+newtab-menu-report-content = Ilmoita tästä sisällöstä
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Estä
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = Lopeta aiheen seuraaminen
 
 newtab-menu-manage-sponsored-content = Hallinnoi sponsoroitua sisältöä
 newtab-menu-our-sponsors-and-your-privacy = Tukijamme ja yksityisyytesi
+newtab-menu-report-this-ad = Ilmoita tästä mainoksesta
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -508,9 +510,6 @@ newtab-section-unblock-button = Poista esto
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = Haluatko varmasti estää tämän osion?
-newtab-section-confirm-block-section-p2 = Estetty osio ei enää näy syötteessäsi.
-newtab-section-block-section-button = Estä tämä osio
 newtab-section-cancel-button = Ei nyt
 newtab-section-confirm-block-topic-p1 = Haluatko varmasti estää tämän aiheen?
 newtab-section-confirm-block-topic-p2 = Estetyt aiheet eivät enää näy syötteessäsi.
@@ -524,10 +523,33 @@ newtab-section-mangage-topics-title = Aiheet
 newtab-section-manage-topics-button-v2 =
     .label = Hallinnoi aiheita
 newtab-section-mangage-topics-followed-topics = Seurattu
-newtab-section-mangage-topics-button =
-    .label = Seuratut ja estetyt aiheet
-newtab-section-mangage-topics-followed-topics-subtitle = Seuratut aiheet
 newtab-section-mangage-topics-followed-topics-empty-state = Et ole vielä seurannut yhtäkään aihetta.
 newtab-section-mangage-topics-blocked-topics = Estetty
-newtab-section-mangage-topics-blocked-topics-subtitle = Estetyt aiheet
 newtab-section-mangage-topics-blocked-topics-empty-state = Et ole vielä estänyt yhtäkään aihetta.
+newtab-custom-wallpaper-title = Mukautetut taustakuvat ovat täällä
+# 'Make firefox yours" means to customize or personalize
+newtab-custom-wallpaper-subtitle = Valitse oma taustakuvasi tai mukautettu väri ja tee { -brand-product-name }ista mieluisesi.
+newtab-custom-wallpaper-cta = Kokeile
+
+## Strings for reporting ads and content
+
+newtab-report-content-why-reporting-this =
+    .label = Miksi ilmoitat tästä?
+newtab-report-ads-reason-not-interested =
+    .label = En ole kiinnostunut
+newtab-report-ads-reason-inappropriate =
+    .label = Se on sopimatonta
+newtab-report-ads-reason-seen-it-too-many-times =
+    .label = Olen nähnyt sen liian monta kertaa
+newtab-report-content-wrong-category =
+    .label = Väärä luokka
+newtab-report-content-outdated =
+    .label = Vanhentunut
+newtab-report-content-inappropriate-offensive =
+    .label = Sopimaton tai loukkaava
+newtab-report-content-spam-misleading =
+    .label = Roskapostia tai harhaanjohtavaa
+newtab-report-cancel = Peruuta
+newtab-report-submit = Lähetä
+newtab-toast-thanks-for-feedback =
+    .message = Kiitos palautteestasi.

@@ -57,9 +57,7 @@ about-logging-preset-custom-description = Mboheraguapy ra’ãha pópe poravopyr
 # Error handling
 about-logging-error = Javy:
 
-## Variables:
-##   $k (String) - Variable name
-##   $v (String) - Variable value
+##
 
 about-logging-invalid-output = Tepykue oiko’ỹva “{ $v }“ “{ $k }“ mba’eñemíme g̃uarã
 about-logging-unknown-logging-preset = Tepykue ypygua tembiapo ñepyrũ ojekuaa’ỹva “{ $v }“
@@ -67,4 +65,20 @@ about-logging-unknown-profiler-preset = Mbohapeha ypygua ojekuaa’ỹva “{ $v
 about-logging-unknown-option = Poravopyrã about:logging ojekuaa’ỹva “{ $k }“
 about-logging-configuration-url-ignored = Ñembohekopyahu hejapyre URL
 about-logging-file-and-profiler-override = Nerenohẽkuaái mbaretépe marandurendágui ha emboyke mbohapeha poravopyrã oñondive
+# Variables:
+#   $errorText (string) - The received error message, inserted as is.
+about-logging-unknown-error = Oiko jejavy: { $errorText }
 about-logging-configured-via-url = Poravopyrã mbohekopyahupyre URL rupive
+
+## The upload interface is shown only with the preference toolkit.aboutLogging.uploadProfileToCloud
+## set to true. It is false by default, except on Android.
+
+about-logging-save-button = Ñongatu
+about-logging-upload-button = Hupi
+# Variables:
+#   $path (string) - The path where the profile can be found.
+about-logging-saved = Ñongatupyre { $path }-pe
+# Variables:
+#   $url (string) - The URL where the profile can be found
+about-logging-uploaded = Ojehupíva <a data-l10n-name="uploaded-message-url">{ $url }</a>
+about-logging-share-uploaded-url = <img data-l10n-name="share-image"/> Emoherakuã URL

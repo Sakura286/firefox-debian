@@ -58,9 +58,7 @@ about-logging-preset-custom-description = Módulos de log selecionados manualmen
 # Error handling
 about-logging-error = Erro:
 
-## Variables:
-##   $k (String) - Variable name
-##   $v (String) - Variable value
+##
 
 about-logging-invalid-output = Valor inválido “{ $v }“ na chave “{ $k }“
 about-logging-unknown-logging-preset = Ajuste prévio de registro de log desconhecido “{ $v }“
@@ -68,4 +66,30 @@ about-logging-unknown-profiler-preset = Ajuste prévio de profiler desconhecido 
 about-logging-unknown-option = Opção de about:logging desconhecida “{ $k }“
 about-logging-configuration-url-ignored = URL de configuração ignorada
 about-logging-file-and-profiler-override = Não é possível forçar saída em arquivo e substituir opções do profiler ao mesmo tempo
+# Variables:
+#   $errorText (string) - The received error message, inserted as is.
+about-logging-unknown-error = Aconteceu um erro: { $errorText }
 about-logging-configured-via-url = Opção configurada via URL
+
+## The upload interface is shown only with the preference toolkit.aboutLogging.uploadProfileToCloud
+## set to true. It is false by default, except on Android.
+
+about-logging-upload-question = Os dados do profile foram capturados. Quer salvar ou enviar?
+about-logging-save-button = Salvar
+about-logging-upload-button = Enviar
+# Variables:
+#   $path (string) - The path where the profile can be found.
+about-logging-saved = Salvo em { $path }
+# Variables:
+#   $percent (number) - The upload completion progress, to be displayed as a percentage. This is a value between 0 and 1.
+about-logging-uploading-progress = Enviando dados do profile: { NUMBER($percent, maximumSignificantDigits: 2, style: "percent") }
+# Variables:
+#   $url (string) - The URL where the profile can be found
+about-logging-uploaded = Enviado para <a data-l10n-name="uploaded-message-url">{ $url }</a>
+about-logging-share-uploaded-url = <img data-l10n-name="share-image"/> Compartilhar URL
+# Variables:
+#   $errorText (string) - The received error message, inserted as is.
+about-logging-upload-error = Aconteceu um erro ao enviar o profile: { $errorText }
+# Variables:
+#   $errorText (string) - The received error message, inserted as is.
+about-logging-save-error = Aconteceu um erro ao salvar o arquivo: { $errorText }

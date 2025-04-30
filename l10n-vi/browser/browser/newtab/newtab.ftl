@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = Xóa khỏi { -pocket-brand-name }
 newtab-menu-archive-pocket = Lưu trữ trong { -pocket-brand-name }
 newtab-menu-show-privacy-info = Nhà tài trợ của chúng tôi và sự riêng tư của bạn
 newtab-menu-about-fakespot = Về { -fakespot-brand-name }
+newtab-menu-report-content = Báo cáo nội dung này
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Chặn
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = Bỏ theo dõi chủ đề
 
 newtab-menu-manage-sponsored-content = Quản lý nội dung được tài trợ
 newtab-menu-our-sponsors-and-your-privacy = Nhà tài trợ của chúng tôi và sự riêng tư của bạn
+newtab-menu-report-this-ad = Báo cáo quảng cáo này
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -507,9 +509,6 @@ newtab-section-unblock-button = Bỏ chặn
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = Bạn có chắc chắn muốn chặn phần này không?
-newtab-section-confirm-block-section-p2 = Phần bị chặn sẽ không còn xuất hiện trong nguồn cấp dữ liệu của bạn nữa.
-newtab-section-block-section-button = Chặn phần này
 newtab-section-cancel-button = Không phải bây giờ
 newtab-section-confirm-block-topic-p1 = Bạn có chắc là bạn muốn chặn chủ đề này?
 newtab-section-confirm-block-topic-p2 = Chủ đề bị chặn sẽ không còn xuất hiện trong nguồn cấp dữ liệu của bạn.
@@ -523,10 +522,33 @@ newtab-section-mangage-topics-title = Các chủ đề
 newtab-section-manage-topics-button-v2 =
     .label = Quản lý chủ đề
 newtab-section-mangage-topics-followed-topics = Đã theo dõi
-newtab-section-mangage-topics-button =
-    .label = Chủ đề đã theo dõi và đã chặn
-newtab-section-mangage-topics-followed-topics-subtitle = Chủ đề đã theo dõi
 newtab-section-mangage-topics-followed-topics-empty-state = Bạn chưa theo dõi bất kỳ chủ đề nào.
 newtab-section-mangage-topics-blocked-topics = Đã chặn
-newtab-section-mangage-topics-blocked-topics-subtitle = Chủ đề đã chặn
 newtab-section-mangage-topics-blocked-topics-empty-state = Bạn chưa chặn bất kỳ chủ đề nào.
+newtab-custom-wallpaper-title = Hình nền tùy chỉnh ở đây
+# 'Make firefox yours" means to customize or personalize
+newtab-custom-wallpaper-subtitle = Tải lên hình nền của bạn hoặc chọn một màu tùy chỉnh để biến { -brand-product-name } thành của riêng bạn.
+newtab-custom-wallpaper-cta = Thử ngay
+
+## Strings for reporting ads and content
+
+newtab-report-content-why-reporting-this =
+    .label = Tại sao bạn báo cáo điều này?
+newtab-report-ads-reason-not-interested =
+    .label = Tôi không quan tâm
+newtab-report-ads-reason-inappropriate =
+    .label = Không phù hợp
+newtab-report-ads-reason-seen-it-too-many-times =
+    .label = Tôi đã nhìn thấy nó quá nhiều lần
+newtab-report-content-wrong-category =
+    .label = Sai danh mục
+newtab-report-content-outdated =
+    .label = Đã lỗi thời
+newtab-report-content-inappropriate-offensive =
+    .label = Không phù hợp hoặc xúc phạm
+newtab-report-content-spam-misleading =
+    .label = Spam hoặc gây hiểu lầm
+newtab-report-cancel = Hủy bỏ
+newtab-report-submit = Gửi
+newtab-toast-thanks-for-feedback =
+    .message = Cảm ơn phản hồi của bạn.

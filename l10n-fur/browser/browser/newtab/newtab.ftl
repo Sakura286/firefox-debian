@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = Elimine di { -pocket-brand-name }
 newtab-menu-archive-pocket = Archivie in { -pocket-brand-name }
 newtab-menu-show-privacy-info = I nestris patrocinadôrs e la tô riservatece
 newtab-menu-about-fakespot = Informazions su { -fakespot-brand-name }
+newtab-menu-report-content = Segnale chest contignût
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Bloche
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = Smet di sta daûr al argoment
 
 newtab-menu-manage-sponsored-content = Gjestìs contignûts sponsorizâts
 newtab-menu-our-sponsors-and-your-privacy = I nestris sponsors e la tô riservatece
+newtab-menu-report-this-ad = Segnale chest anunci
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -509,9 +511,6 @@ newtab-section-unblock-button = Sbloche
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = Blocâ pardabon cheste sezion?
-newtab-section-confirm-block-section-p2 = La sezion blocade no vignarà plui fûr tai tiei feed.
-newtab-section-block-section-button = Bloche cheste sezion
 newtab-section-cancel-button = No cumò
 newtab-section-confirm-block-topic-p1 = Blocâ pardabon chest argoment?
 newtab-section-confirm-block-topic-p2 = I argoments blocâts no vignaran plui mostrâts tal to feed.
@@ -525,10 +524,13 @@ newtab-section-mangage-topics-title = Argoments
 newtab-section-manage-topics-button-v2 =
     .label = Gjestìs argoments
 newtab-section-mangage-topics-followed-topics = Tu vâs daûr
-newtab-section-mangage-topics-button =
-    .label = Argoments che tu stâs daûr e blocâts
-newtab-section-mangage-topics-followed-topics-subtitle = Argoments che tu stâs daûr
 newtab-section-mangage-topics-followed-topics-empty-state = No tu sês ancjemò daûr a nissun argoment.
 newtab-section-mangage-topics-blocked-topics = Blocât
-newtab-section-mangage-topics-blocked-topics-subtitle = Argoments blocâts
 newtab-section-mangage-topics-blocked-topics-empty-state = No tu âs ancjemò blocât nissun argoment.
+newtab-custom-wallpaper-title = I fonts personalizâts a son achì
+# 'Make firefox yours" means to customize or personalize
+newtab-custom-wallpaper-subtitle = Cjame il to font o sielç un colôr personalizât par fâ to { -brand-product-name }.
+newtab-custom-wallpaper-cta = Provilu
+
+## Strings for reporting ads and content
+

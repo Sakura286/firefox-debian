@@ -25,6 +25,8 @@ return-to-amo-subtitle = Skvelé, odteraz máte { -brand-short-name }
 return-to-amo-addon-title = Teraz naspäť k doplnku <img data-l10n-name="icon"/> <b>{ $addon-name }.</b>
 return-to-amo-add-extension-label = Pridať rozšírenie
 return-to-amo-add-theme-label = Pridať tému vzhľadu
+return-to-amo-theme-install-complete-label = Téma nainštalovaná
+return-to-amo-extension-install-complete-label = Rozšírenie nainštalované
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
@@ -450,7 +452,6 @@ tab-groups-onboarding-create-group-no-alltabs-button-title = Svoje skupiny nájd
 tab-groups-onboarding-saved-groups-title-2 = Keď zatvoríte skupinu kariet, môžete ju tu kedykoľvek znova otvoriť.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Svoje zatvorené skupiny nájdete tak, že ich vyhľadáte v paneli s adresou.
 tab-groups-onboarding-session-restore-title = Tu môžete kedykoľvek znova otvoriť svoje skupiny kariet.
-tab-groups-onboarding-saved-groups-title = Ak zatvoríte skupinu kariet, môžete ju tu kedykoľvek znova otvoriť.
 tab-groups-onboarding-dismiss = OK
 
 ## Multi Profiles feature onboarding messages

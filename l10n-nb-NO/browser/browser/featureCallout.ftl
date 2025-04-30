@@ -54,12 +54,6 @@ fx-view-discoverability-secondary-button-label = Avvis
 ## Split Dismiss Button Labels
 
 # Blocks the message from showing again
-split-dismiss-button-dont-show-option-label = Ikke vis denne anbefalingen igjen
-# Dismisses message and reduces frequency of message
-split-dismiss-button-show-fewer-option-label = Vis færre anbefalinger
-# Opens about:preferences#general-cfrfeatures
-split-dismiss-button-manage-settings-option-label = Behandle innstillinger
-# Blocks the message from showing again
 split-dismiss-button-dont-show-option =
     .label = Ikke vis denne anbefalingen igjen
 # Dismisses message and reduces frequency of message
@@ -78,9 +72,11 @@ sidebar-button-callout-vertical-tabs = For å vise fanene dine, velg sidestolpe-
 ## Sidebar Vertical Tabs Strings
 
 vertical-tabs-callout-1-title = Overveldet av for mange faner?
+vertical-tabs-callout-1-subtitle = Prøv vårt nye vertikale faneoppsett for å få bedre oversikt. Folk som har testet funksjonen sier at det har gjort det lettere for dem å holde styr på fanene sine.  Endre når som helst.
 vertical-tabs-callout-1-cta-button = Prøv vertikale faner
 vertical-tabs-callout-2-cta-button = Prøv nå
 vertical-tabs-callout-2-title = Har du mange faner åpne? Prøv vertikale faner.
+vertical-tabs-callout-2-subtitle = Denne måten å vise faner på gjør det lettere for deg å se dem. Dessuten kan du endre bredden for å se mer eller mindre av fanetitlene.
 
 ## Sidebar Vertical Tabs Pinning Strings
 
@@ -137,6 +133,6 @@ actions-callout-title = Fullfør vanlige oppgaver eller få tilgang til grunnleg
 # These example text inputs correlate to the the following strings
 # (either matching the whole string, or the first word of the string).
 # "print" - quickactions-cmd-print
-# "clear" - quickactions-cmd-clearhistory
+# "clear" - quickactions-cmd-clearrecenthistory
 # When localizing, ensure the translations match to ensure the action button appears as expected.
 actions-callout-subtitle = Prøv å skrive en handling som «skriv ut» for å skrive ut en side, eller «tøm» for å fjerne historikken.

@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = Hantera { -firefox-suggest-brand-name }
     .accesskey = H
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = Rapportera felaktig plats
+urlbar-result-menu-show-less-frequently =
+    .label = Visas mer sällan
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = Visa inte väderförslag
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = Tack för din feedback
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = Tack för din feedback. Du kommer inte att se väderförslag längre.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -332,6 +349,9 @@ quickactions-cmd-addons2 = tillägg
 quickactions-bookmarks2 = Hantera bokmärken
 quickactions-cmd-bookmarks = bokmärken
 # Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = Rensa senaste historik
+quickactions-cmd-clearrecenthistory = rensa närliggande historik, historik
+# Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Rensa historik
 quickactions-cmd-clearhistory = rensa historik
 # Opens about:downloads page
@@ -340,8 +360,18 @@ quickactions-cmd-downloads = hämtningar
 # Opens about:addons page in the extensions section
 quickactions-extensions = Hantera tillägg
 quickactions-cmd-extensions = tillägg
+# Opens Firefox View
+quickactions-firefoxview = Öppna { -firefoxview-brand-name }
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = öppna { -firefoxview-brand-name }, { -firefoxview-brand-name }, öppen vy, vy
+# Opens SUMO home page
+quickactions-help = { -brand-product-name } hjälp
+quickactions-cmd-help = hjälp, stöd
 # Opens the devtools web inspector
 quickactions-inspector2 = Öppna utvecklarverktyg
+quickactions-cmd-inspector2 = inspektör, utvecklingsverktyg, devtools
 quickactions-cmd-inspector = inspektör, utvecklarverktyg
 # Opens about:logins
 quickactions-logins2 = Hantera lösenord
@@ -366,6 +396,7 @@ quickactions-restart = Starta om { -brand-short-name }
 quickactions-cmd-restart = omstart
 # Opens the screenshot tool
 quickactions-screenshot3 = Ta en skärmdump
+quickactions-cmd-screenshot2 = skärmdump, ta en skärmdump
 quickactions-cmd-screenshot = skärmbild
 # Opens about:preferences
 quickactions-settings2 = Hantera inställningar
@@ -378,6 +409,7 @@ quickactions-update = Uppdatera { -brand-short-name }
 quickactions-cmd-update = uppdatera
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Visa källkod
+quickactions-cmd-viewsource2 = visa källa, källa, sidkälla
 quickactions-cmd-viewsource = visa källa, källa
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -731,7 +763,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = Denna gång, sök med:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Sökinställningar
-urlbar-searchmode-popup-search-settings = Sökinställningar
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.

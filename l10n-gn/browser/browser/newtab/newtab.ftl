@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = Embogue { -pocket-brand-name }-pe
 newtab-menu-archive-pocket = Eñongatu { -pocket-brand-name }-pe
 newtab-menu-show-privacy-info = Ore pytyvõhára ha iñemigua
 newtab-menu-about-fakespot = { -fakespot-brand-name } rehegua
+newtab-menu-report-content = Emomarandu ko tetepy rehegua
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Joko
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = Anive ehapykueho téma
 
 newtab-menu-manage-sponsored-content = Emboguata tetepy ykekopyre
 newtab-menu-our-sponsors-and-your-privacy = Ore pytyvõhára ha nemigua
+newtab-menu-report-this-ad = Emomarandu ko ñemurã rehegua
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -507,9 +509,6 @@ newtab-section-unblock-button = Mbojera
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = ¿Ejokose añetehápepa ko tenda’i?
-newtab-section-confirm-block-section-p2 = Umi vore jokopyre nosẽmo’ãvéima canal-kuérape.
-newtab-section-block-section-button = Ejoko ko tenda’i
 newtab-section-cancel-button = Ani ko’ág̃a
 newtab-section-confirm-block-topic-p1 = ¿Ejokose añetehápe ko téma?
 newtab-section-confirm-block-topic-p2 = Umi téma jokopyre nosẽmo’ãvéima canal-kuérape.
@@ -523,10 +522,33 @@ newtab-section-mangage-topics-title = Téma
 newtab-section-manage-topics-button-v2 =
     .label = Eñangareko témare
 newtab-section-mangage-topics-followed-topics = Tapykueho
-newtab-section-mangage-topics-button =
-    .label = Téma jehapykueho ha jokopyre
-newtab-section-mangage-topics-followed-topics-subtitle = Téma jehapykuehopyre
 newtab-section-mangage-topics-followed-topics-empty-state = Ndohapykuehói gueteri téma.
 newtab-section-mangage-topics-blocked-topics = Bloqueado
-newtab-section-mangage-topics-blocked-topics-subtitle = Téma jokopyre
 newtab-section-mangage-topics-blocked-topics-empty-state = Ndojokói gueteri mba’evéichagua téma.
+newtab-custom-wallpaper-title = Ko’ápe oĩ mba’erechaha rugua
+# 'Make firefox yours" means to customize or personalize
+newtab-custom-wallpaper-subtitle = Ehupi ne mba’erechaha teéva térã eiporavo sa’yete embohéra hag̃ua ne { -brand-product-name }.
+newtab-custom-wallpaper-cta = Eha’ãjey
+
+## Strings for reporting ads and content
+
+newtab-report-content-why-reporting-this =
+    .label = ¿Mba’ére emombe’u kóva rehegua?
+newtab-report-ads-reason-not-interested =
+    .label = Ndaipotái mba’eve
+newtab-report-ads-reason-inappropriate =
+    .label = Péva nahendái
+newtab-report-ads-reason-seen-it-too-many-times =
+    .label = Ahecha hetaitereirasa jey
+newtab-report-content-wrong-category =
+    .label = Mboja’opy oĩvaíva
+newtab-report-content-outdated =
+    .label = Hekopyahu’ỹva
+newtab-report-content-inappropriate-offensive =
+    .label = Nahendái térã oporoja’óva
+newtab-report-content-spam-misleading =
+    .label = Spam térã japúva
+newtab-report-cancel = Heja
+newtab-report-submit = Mondo
+newtab-toast-thanks-for-feedback =
+    .message = Aguyje ne remiandu rehe.

@@ -69,6 +69,14 @@ perftools-button-add-directory = Legg til ei mappe
 perftools-button-remove-directory = Fjern valde
 perftools-button-edit-settings = Edit Settings…
 
+## More actions menu
+
+perftools-menu-more-actions-button =
+    .title = Fleire handlingar
+perftools-menu-more-actions-restart-with-profiling = Restart { -brand-shorter-name } with startup profiling enabled
+perftools-menu-more-actions-copy-for-startup = Copy environment variables for startup profiling
+perftools-menu-more-actions-copy-for-perf-tests = Copy parameters for performance tests
+
 ## These messages are descriptions of the threads that can be enabled for the profiler.
 
 perftools-thread-gecko-main =

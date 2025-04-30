@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = Quản lý { -firefox-suggest-brand-name }
     .accesskey = M
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = Báo cáo vị trí không chính xác
+urlbar-result-menu-show-less-frequently =
+    .label = Hiển thị ít thường xuyên hơn
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = Không hiển thị đề xuất về thời tiết
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = Cảm ơn phản hồi của bạn
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = Cảm ơn phản hồi của bạn. Bạn sẽ không thấy đề xuất về thời tiết nữa.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -332,6 +349,9 @@ quickactions-cmd-addons2 = xem tiện ích, xem tien ich, tiện ích, tien ich,
 quickactions-bookmarks2 = Quản lý dấu trang
 quickactions-cmd-bookmarks = quản lý dấu trang, quan ly dau trang, quản lí dấu trang, quan li dau trang, dấu trang, dau trang, bookmarks
 # Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = Xoá lịch sử gần đây
+quickactions-cmd-clearrecenthistory = xoá lịch sử gần đây, xóa lịch sử gần đây, xoa lich su gan day, lich su
+# Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Xóa lịch sử
 quickactions-cmd-clearhistory = xóa lịch sử, xoá lịch sử, xoa lich su, lịch sử, lich su
 # Opens about:downloads page
@@ -340,8 +360,18 @@ quickactions-cmd-downloads = xem tải xuống, xem tai xuong, tải xuống, ta
 # Opens about:addons page in the extensions section
 quickactions-extensions = Quản lý tiện ích
 quickactions-cmd-extensions = quản lý tiện ích, quan ly tien ich, tiện ích mở rộng, tien ich mo rong, tiện ích, tien ich
+# Opens Firefox View
+quickactions-firefoxview = Mở { -firefoxview-brand-name }
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = mở { -firefoxview-brand-name }, { -firefoxview-brand-name }, mở view, view, mo { -firefoxview-brand-name }, mo view,
+# Opens SUMO home page
+quickactions-help = Trợ giúp về { -brand-product-name }
+quickactions-cmd-help = trợ giúp, hỗ trợ, tro giup, ho tro
 # Opens the devtools web inspector
 quickactions-inspector2 = Mở Công cụ dành cho nhà phát triển
+quickactions-cmd-inspector2 = trình kiểm tra, trinh kiem tra, devtools, dev tools
 quickactions-cmd-inspector = trình kiểm tra, devtools, trinh kiem tra, nhà phát triển, nha phat trien
 # Opens about:logins
 quickactions-logins2 = Quản lý mật khẩu
@@ -366,6 +396,7 @@ quickactions-restart = Khởi động lại { -brand-short-name }
 quickactions-cmd-restart = khởi động lại, khoi dong lai
 # Opens the screenshot tool
 quickactions-screenshot3 = Chụp ảnh màn hình
+quickactions-cmd-screenshot2 = chụp màn hình, chup man hinh, ảnh chụp màn hình, anh chup man hinh, screenshot
 quickactions-cmd-screenshot = chụp ảnh màn hình, chup anh man hinh
 # Opens about:preferences
 quickactions-settings2 = Quản lý cài đặt
@@ -378,6 +409,7 @@ quickactions-update = Cập nhật { -brand-short-name }
 quickactions-cmd-update = cập nhật, cap nhat, update
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Xem mã nguồn trang
+quickactions-cmd-viewsource2 = xem mã nguồn trang, xem ma nguon trang, trang, source, mã nguồn trang, ma nguon trang
 quickactions-cmd-viewsource = xem mã nguồn trang, xem ma nguon trang, xem mã nguồn, xem ma nguon, xem nguồn, xem nguon, mã nguồn, ma nguon, source code page, code
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -727,7 +759,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = Lần này, tìm kiếm với:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Cài đặt tìm kiếm
-urlbar-searchmode-popup-search-settings = Cài đặt tìm kiếm
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -974,6 +1005,9 @@ panel-save-update-password = Mật khẩu
 # "More" item in macOS share menu
 menu-share-more =
     .label = Xem thêm…
+menu-share-copy-link =
+    .label = Sao chép liên kết
+    .accesskey = L
 ui-tour-info-panel-close =
     .tooltiptext = Đóng
 

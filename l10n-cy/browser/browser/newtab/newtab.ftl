@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = Dileu o { -pocket-brand-name }
 newtab-menu-archive-pocket = Archifo i { -pocket-brand-name }
 newtab-menu-show-privacy-info = Ein noddwyr a'ch preifatrwydd
 newtab-menu-about-fakespot = Ynghylch { -fakespot-brand-name }
+newtab-menu-report-content = Adrodd am y cynnwys hwn
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Rhwystro
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = Dad-ddilyn Pwnc
 
 newtab-menu-manage-sponsored-content = Rheoli cynnwys noddedig
 newtab-menu-our-sponsors-and-your-privacy = Ein noddwyr a’ch preifatrwydd chi
+newtab-menu-report-this-ad = Adrodd am yr hysbyseb hwn
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -513,9 +515,6 @@ newtab-section-unblock-button = Dadrwystro
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = Ydych chi'n siŵr eich bod am rwystro'r adran hon?
-newtab-section-confirm-block-section-p2 = Ni fydd adran sydd wedi'i rwystro'n ymddangos yn eich llif bellach.
-newtab-section-block-section-button = Rhwystro'r adran hon
 newtab-section-cancel-button = Nid nawr
 newtab-section-confirm-block-topic-p1 = Ydych chi'n siŵr eich bod am rwystro'r pwnc hwn?
 newtab-section-confirm-block-topic-p2 = Ni fydd pynciau sydd wedi'u rhwystro yn ymddangos yn eich llif bellach.
@@ -529,10 +528,33 @@ newtab-section-mangage-topics-title = Pynciau
 newtab-section-manage-topics-button-v2 =
     .label = Rheoli pynciau
 newtab-section-mangage-topics-followed-topics = Dilynwyd
-newtab-section-mangage-topics-button =
-    .label = Pynciau wedi'u dilyn a'u rhwystro
-newtab-section-mangage-topics-followed-topics-subtitle = Pynciau'n Cael eu Dilyn
 newtab-section-mangage-topics-followed-topics-empty-state = Nid ydych wedi dilyn unrhyw bynciau eto.
 newtab-section-mangage-topics-blocked-topics = Rhwystrwyd
-newtab-section-mangage-topics-blocked-topics-subtitle = Pynciau wedi'u Rhwystro
 newtab-section-mangage-topics-blocked-topics-empty-state = Nid ydych wedi rhwystro unrhyw bynciau eto.
+newtab-custom-wallpaper-title = Mae papurau wal cyfaddas yma
+# 'Make firefox yours" means to customize or personalize
+newtab-custom-wallpaper-subtitle = Llwythwch i fyny eich papur wal eich hun neu dewiswch liw cyfaddas i wneud { -brand-product-name } deimlo'n gartrefol.
+newtab-custom-wallpaper-cta = Rhowch gynnig arni
+
+## Strings for reporting ads and content
+
+newtab-report-content-why-reporting-this =
+    .label = Pam ydych chi'n adrodd ar hyn?
+newtab-report-ads-reason-not-interested =
+    .label = Does gen i ddim diddordeb
+newtab-report-ads-reason-inappropriate =
+    .label = Mae'n amhriodol
+newtab-report-ads-reason-seen-it-too-many-times =
+    .label = Rwyf wedi ei weld ormod o weithiau
+newtab-report-content-wrong-category =
+    .label = Categori anghywir
+newtab-report-content-outdated =
+    .label = Wedi dyddio
+newtab-report-content-inappropriate-offensive =
+    .label = Anaddas neu sarhaus
+newtab-report-content-spam-misleading =
+    .label = Sbam neu gamarweiniol
+newtab-report-cancel = Diddymu
+newtab-report-submit = Cyflwyno
+newtab-toast-thanks-for-feedback =
+    .message = Diolch am eich adborth!

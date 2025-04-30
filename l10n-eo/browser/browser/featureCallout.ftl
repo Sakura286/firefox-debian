@@ -54,12 +54,6 @@ fx-view-discoverability-secondary-button-label = Ignori
 ## Split Dismiss Button Labels
 
 # Blocks the message from showing again
-split-dismiss-button-dont-show-option-label = Ne plu montri tiun ĉi rekomendon
-# Dismisses message and reduces frequency of message
-split-dismiss-button-show-fewer-option-label = Montri malpli da rekomendoj
-# Opens about:preferences#general-cfrfeatures
-split-dismiss-button-manage-settings-option-label = Administri agordojn
-# Blocks the message from showing again
 split-dismiss-button-dont-show-option =
     .label = Ne plu montri tiun ĉi rekomendon
 # Dismisses message and reduces frequency of message
@@ -68,6 +62,9 @@ split-dismiss-button-show-fewer-option =
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option =
     .label = Administri agordojn
+# Accessibility label for dropdown menu button
+split-dismiss-button-default-label =
+    .title = Pli da ebloj
 
 ## Sidebar Strings
 
@@ -77,12 +74,27 @@ sidebar-button-callout-vertical-tabs = Por montri viajn langetojn, alklaku la bu
 
 ## Sidebar Vertical Tabs Strings
 
+vertical-tabs-callout-1-title = Ĉu superŝutita de langetoj?
+vertical-tabs-callout-1-subtitle = Provu nian novan aranĝon de vertikalaj langetoj por rapide trarigardi vian liston de langetoj. Fruaj testantoj raportas, ke tiu ĉi aranĝo helpas ilin senti sin pli organizitaj. Ŝanĝu iam ajn.
+vertical-tabs-callout-1-cta-button = Provi vertikalajn langetojn
+vertical-tabs-callout-2-cta-button = Provi nun
+vertical-tabs-callout-2-title = Ĉu vi gardas amason de malfermitaj langetoj? Provu vertikalajn langetojn.
+vertical-tabs-callout-2-subtitle = Tiu aranĝo permesas rapidan trarigardon de via listo de langetoj. Cetere, vi povas agordi la larĝon por vidi pli aŭ malpli longan parton de la titoloj.
 
 ## Sidebar Vertical Tabs Pinning Strings
 
+sidebar-pins-callout-title = Ĉu vi ne plu facile retrovas viajn gravajn langetojn?
+sidebar-pins-callout-subtitle = Provu alplingli ilin, kio tenas ilin ĉe la komenco de via listo de langetoj. Alklaku per la deksta butono la alpinglotan langeton kaj poste elektu Alpingli langeton.
+sidebar-pins-callout-cta-button = Alpingli langeton
 
 ## Sidebar Onboarding Strings
 
+sidebar-customization-callout-1-title = Flanka strio: via loko por iloj kaj langetoj
+sidebar-customization-callout-1-subtitle = La flanka strio de { -brand-product-name } proponas al vi rapidan aliron al via retuma historio, langetoj el aliaj aparatoj kaj al A.I. dialoganto — sen devi forlasi la ĉefan vidon.
+sidebar-customization-callout-callout-button = Personecigi la flankan strion
+sidebar-customization-callout-dismiss-button = Kaŝi flankan strion
+sidebar-customization-callout-2-title = Personecigi la flankan strion de { -brand-product-name }
+sidebar-customization-callout-2-subtitle = Aldoni kaj forigi ilojn. Metu viajn langetojn en la flankan strion. Testu A.I. dialoganton. Kiel vi personecigas la flankan ilaron, tio estas via decido.
 
 ## Sidebar Callout Survey Strings
 
@@ -122,6 +134,6 @@ actions-callout-title = Plenumu oftajn taskojn aŭ aliru bazajn agordojn
 # These example text inputs correlate to the the following strings
 # (either matching the whole string, or the first word of the string).
 # "print" - quickactions-cmd-print
-# "clear" - quickactions-cmd-clearhistory
+# "clear" - quickactions-cmd-clearrecenthistory
 # When localizing, ensure the translations match to ensure the action button appears as expected.
 actions-callout-subtitle = Provu tajpi agon kiel “presi” por presi paĝon aŭ “viŝi” por viŝi vian historion.

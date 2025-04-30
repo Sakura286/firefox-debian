@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = Gerer { -firefox-suggest-brand-name }
     .accesskey = G
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = Reportar un localisation inexacte
+urlbar-result-menu-show-less-frequently =
+    .label = Monstrar minus frequentemente
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = Non monstrar suggestiones meteorologic
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = Gratias pro tu commentario.
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = Gratias pro tu commentario. Tu non plus videra suggestiones meteorologic.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -332,6 +349,9 @@ quickactions-cmd-addons2 = additivos
 quickactions-bookmarks2 = Gerer marcapaginas
 quickactions-cmd-bookmarks = marcapaginas
 # Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = Vacuar le chronologia recente
+quickactions-cmd-clearrecenthistory = Vacuar le chronologia recente, chronologia
+# Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Vacuar le chronologia
 quickactions-cmd-clearhistory = vacuar chronologia
 # Opens about:downloads page
@@ -340,8 +360,18 @@ quickactions-cmd-downloads = discargamentos
 # Opens about:addons page in the extensions section
 quickactions-extensions = Gerer extensiones
 quickactions-cmd-extensions = extensiones
+# Opens Firefox View
+quickactions-firefoxview = Aperir { -firefoxview-brand-name }
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = aperir { -firefoxview-brand-name }, { -firefoxview-brand-name }, aperir view, view
+# Opens SUMO home page
+quickactions-help = Adjuta pro { -brand-product-name }
+quickactions-cmd-help = adjuta, supporto
 # Opens the devtools web inspector
 quickactions-inspector2 = Aperir utensiles de disveloppator
+quickactions-cmd-inspector2 = inspector, devtools, utensiles pro disveloppatores
 quickactions-cmd-inspector = analyse pagina, utensiles de disveloppatores
 # Opens about:logins
 quickactions-logins2 = Gerer contrasignos
@@ -366,6 +396,7 @@ quickactions-restart = Reinitiar { -brand-short-name }
 quickactions-cmd-restart = reinitiar
 # Opens the screenshot tool
 quickactions-screenshot3 = Capturar un instantaneo
+quickactions-cmd-screenshot2 = instantaneo, prender un instantaneo
 quickactions-cmd-screenshot = instantaneo de schermo
 # Opens about:preferences
 quickactions-settings2 = Gerer parametros
@@ -378,6 +409,7 @@ quickactions-update = Actualisar { -brand-short-name }
 quickactions-cmd-update = actualisar
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Vider le codice fonte del pagina
+quickactions-cmd-viewsource2 = vider fonte, fonte, pagina fonte
 quickactions-cmd-viewsource = vider fonte, fonte
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -731,7 +763,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = Iste vice cerca con:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Parametros de recerca
-urlbar-searchmode-popup-search-settings = Parametros de recerca
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.

@@ -8,6 +8,9 @@
 newtab-page-title = නව පටිත්ත
 newtab-settings-button =
     .title = නව පටිත්ත පිටුව අභිරුචිකරණය
+newtab-personalize-settings-icon-label =
+    .title = නව පටිත්ත පුද්ගලීකරණය
+    .aria-label = සැකසුම්
 newtab-personalize-icon-label =
     .title = නව පටිත්ත පුද්ගලීකරණය
     .aria-label = නව පටිත්ත පුද්ගලීකරණය
@@ -333,9 +336,14 @@ newtab-weather-error-not-available = කාලගුණ දත්ත දැන�
 ## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
 ## e.g. Blocked the politics section of stories.
 
+newtab-section-blocked-button = අවහිරයි
 
 ## Confirmation modal for blocking a section
 
 
 ## Panel in the Customize menu section to manage followed and blocked topics
+
+newtab-section-mangage-topics-blocked-topics = අවහිරයි
+
+## Strings for reporting ads and content
 

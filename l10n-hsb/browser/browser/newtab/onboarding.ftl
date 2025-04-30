@@ -25,6 +25,8 @@ return-to-amo-subtitle = Wulkotnje, maće { -brand-short-name }
 return-to-amo-addon-title = Wobstarajće sej nětko <img data-l10n-name="icon"/> <b>{ $addon-name }</b>.
 return-to-amo-add-extension-label = Rozšěrjenje přidać
 return-to-amo-add-theme-label = Drastu přidać
+return-to-amo-theme-install-complete-label = Drasta je instalowana
+return-to-amo-extension-install-complete-label = Rozšěrjenje je instalowane
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
@@ -451,7 +453,6 @@ tab-groups-onboarding-create-group-no-alltabs-button-title = Pytajće za swojimi
 tab-groups-onboarding-saved-groups-title-2 = Hdyž skupinu rajtarkow začinjeće, móžeće ju tu kóždy čas zaso wočinić.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Pytajće za swojimi začinjenymi skupinami, zo byšće je w adresowym polu namakał.
 tab-groups-onboarding-session-restore-title = Wočińće zaso swoje skupiny rajtarkow tu kóždy čas.
-tab-groups-onboarding-saved-groups-title = Jeli skupinu rajtarkow začinjeće, móžeće ju tu kóždy čas zaso wočinić.
 tab-groups-onboarding-dismiss = W porjadku
 
 ## Multi Profiles feature onboarding messages

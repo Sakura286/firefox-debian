@@ -25,6 +25,8 @@ return-to-amo-subtitle = Geweldig, u hebt { -brand-short-name }
 return-to-amo-addon-title = Laten we nu <img data-l10n-name="icon"/> <b>{ $addon-name }</b> ophalen.
 return-to-amo-add-extension-label = De extensie toevoegen
 return-to-amo-add-theme-label = Het thema toevoegen
+return-to-amo-theme-install-complete-label = Thema geïnstalleerd
+return-to-amo-extension-install-complete-label = Extensie geïnstalleerd
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
@@ -451,7 +453,6 @@ tab-groups-onboarding-create-group-no-alltabs-button-title = Vind uw groepen doo
 tab-groups-onboarding-saved-groups-title-2 = Wanneer u een tabbladgroep sluit, kunt u deze hier altijd opnieuw openen.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Vind uw gesloten groepen door ernaar te zoeken in de adresbalk.
 tab-groups-onboarding-session-restore-title = Open hier altijd uw tabbladgroepen.
-tab-groups-onboarding-saved-groups-title = Als u een tabbladgroep sluit, kunt u deze hier altijd opnieuw openen.
 tab-groups-onboarding-dismiss = OK
 
 ## Multi Profiles feature onboarding messages

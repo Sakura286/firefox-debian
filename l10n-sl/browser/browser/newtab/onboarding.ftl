@@ -25,6 +25,8 @@ return-to-amo-subtitle = Odlično, imate { -brand-short-name }
 return-to-amo-addon-title = Zdaj pa dodajte <img data-l10n-name="icon"/> <b>{ $addon-name }</b>.
 return-to-amo-add-extension-label = Dodaj razširitev
 return-to-amo-add-theme-label = Dodaj temo
+return-to-amo-theme-install-complete-label = Tema nameščena
+return-to-amo-extension-install-complete-label = Razširitev nameščena
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
@@ -450,7 +452,6 @@ tab-groups-onboarding-create-group-no-alltabs-button-title = Svoje skupine zavih
 tab-groups-onboarding-saved-groups-title-2 = Skupine zavihkov, ki ste jih zaprli, lahko tukaj kadarkoli znova odprete.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Zaprte skupine lahko najdete z iskanjem v naslovni vrstici.
 tab-groups-onboarding-session-restore-title = Tukaj lahko ponovno odprete skupine zavihkov.
-tab-groups-onboarding-saved-groups-title = Skupine zavihkov, ki ste jih zaprli, lahko tukaj kadarkoli znova odprete.
 tab-groups-onboarding-dismiss = V redu
 
 ## Multi Profiles feature onboarding messages

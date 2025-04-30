@@ -33,3 +33,11 @@ experimental-features-contextual-password-manager-description = Accede a tus con
 experimental-features-custom-wallpaper =
     .label = Elige un fondo de pantalla o color personalizado para la nueva pestaña
 experimental-features-custom-wallpaper-description = Sube tu propio fondo de pantalla o elige un color personalizado para el fondo de tu nueva pestaña.
+# Link Previews with AI
+experimental-features-link-previews =
+    .label = Vistas previas de enlaces
+experimental-features-link-previews-description =
+    { PLATFORM() ->
+        [macos] Para obtener más información acerca de una página web antes de hacer clic, pasa el cursor sobre un enlace y presiona Shift (⇧) más Option (⌥) o Alt. Las vistas previas pueden incluir detalles como el título y el tiempo de lectura. En algunas páginas web, la IA también puede leer el texto y generar puntos clave. La IA está optimizada para leer y generar texto en inglés. Para priorizar su privacidad, la IA se ejecuta localmente en tu computador. <a data-l10n-name="connect">Compartir comentarios</a>
+       *[other] Para obtener más información acerca de una página web antes de hacer clic, pasa el cursor sobre un enlace y presiona Shift + Alt. Las vistas previas pueden incluir detalles como el título y el tiempo de lectura. En algunas páginas web, la IA también puede leer el texto y generar puntos clave. La IA está optimizada para leer y generar texto en inglés. Para priorizar su privacidad, la IA se ejecuta localmente en tu computador. <a data-l10n-name="connect">Compartir comentarios</a>
+    }

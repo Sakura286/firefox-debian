@@ -45,6 +45,7 @@ about-logging-preset-media-playback-description = Loggmoduler for å diagnostise
 about-logging-preset-webrtc-label = WebRTC
 about-logging-preset-webrtc-description = Loggmoduler for å diagnostisere WebRTC-anrop
 about-logging-preset-webcodecs-label = WebCodecs
+about-logging-preset-webcodecs-description = Loggmoduler for å diagnostisere problemer med WebCodecs lyd-/videodekodere og -kodere, og bildedekodere
 about-logging-preset-webgpu-label = WebGPU
 about-logging-preset-webgpu-description = Loggmoduler for å diagnostisere WebGPU-problemer
 about-logging-preset-gfx-label = Grafikk
@@ -57,9 +58,7 @@ about-logging-preset-custom-description = Loggmoduler valgt manuelt
 # Error handling
 about-logging-error = Feil:
 
-## Variables:
-##   $k (String) - Variable name
-##   $v (String) - Variable value
+##
 
 about-logging-invalid-output = Ugyldig verdi «{ $v }» for nøkkel «{ $k }»
 about-logging-unknown-logging-preset = Ukjent forhåndsvalg for logging «{ $v }»
@@ -68,3 +67,7 @@ about-logging-unknown-option = Ukjent alternativ for about:logging «{ $k }»
 about-logging-configuration-url-ignored = Konfigurasjons-URL ignorert
 about-logging-file-and-profiler-override = Kan ikke tvinge utdata for fil og overstyre innstillinger for profilering samtidig
 about-logging-configured-via-url = Alternativ satt opp via URL
+
+## The upload interface is shown only with the preference toolkit.aboutLogging.uploadProfileToCloud
+## set to true. It is false by default, except on Android.
+

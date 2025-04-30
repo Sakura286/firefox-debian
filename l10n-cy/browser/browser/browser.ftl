@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = Rheoli { -firefox-suggest-brand-name }
     .accesskey = R
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = Rhoi gwybod am leoliad anghywir
+urlbar-result-menu-show-less-frequently =
+    .label = Dangos yn llai aml
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = Peidio â dangos awgrymiadau tywydd
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = Diolch am eich adborth!
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = Diolch am eich adborth. Fyddwch chi ddim yn gweld awgrymiadau tywydd bellach.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -332,6 +349,9 @@ quickactions-cmd-addons2 = ychwanegion
 quickactions-bookmarks2 = Rheoli nodau tudalen
 quickactions-cmd-bookmarks = nodau tudalen
 # Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = Clirio hanes diweddar
+quickactions-cmd-clearrecenthistory = clirio hanes diweddar, hanes
+# Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Clirio Hanes
 quickactions-cmd-clearhistory = clirio hanes
 # Opens about:downloads page
@@ -340,8 +360,18 @@ quickactions-cmd-downloads = llwythi i lawr
 # Opens about:addons page in the extensions section
 quickactions-extensions = Rheoli estyniadau
 quickactions-cmd-extensions = estyniadau
+# Opens Firefox View
+quickactions-firefoxview = Agor { -firefoxview-brand-name }
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = agor { -firefoxview-brand-name }, { -firefoxview-brand-name }, agor golwg, gweld
+# Opens SUMO home page
+quickactions-help = Cymorth { -brand-product-name }
+quickactions-cmd-help = cymorth, cefnogaeth
 # Opens the devtools web inspector
 quickactions-inspector2 = Agor Offer Datblygwyr
+quickactions-cmd-inspector2 = arolygydd, devtools, offer datblygwr
 quickactions-cmd-inspector = arolygydd, devtools
 # Opens about:logins
 quickactions-logins2 = Rheoli cyfrineiriau
@@ -366,6 +396,7 @@ quickactions-restart = Ailgychwyn { -brand-short-name }
 quickactions-cmd-restart = ailgychwyn
 # Opens the screenshot tool
 quickactions-screenshot3 = Cymryd llun sgrin
+quickactions-cmd-screenshot2 = llun sgrin, cymryd llun sgrin
 quickactions-cmd-screenshot = llun sgrin
 # Opens about:preferences
 quickactions-settings2 = Rheoli gosodiadau
@@ -378,6 +409,7 @@ quickactions-update = Diweddaru { -brand-short-name }
 quickactions-cmd-update = diweddaru
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Darllen Cod Gwreiddiol y Dudalen
+quickactions-cmd-viewsource2 = gweld y ffynhonnell, ffynhonnell, ffynhonnell dudalen
 quickactions-cmd-viewsource = gweld ffynhonnell, ffynhonnell
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -750,7 +782,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = Y tro hwn, chwilio gyda:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Gosodiadau chwilio
-urlbar-searchmode-popup-search-settings = Gosodiadau chwilio
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.

@@ -183,6 +183,9 @@ urlbar-result-menu-remove-from-history =
 urlbar-result-menu-tip-get-help =
     .label = సహాయం పొందండి
     .accesskey = h
+urlbar-result-menu-dismiss-suggestion =
+    .label = ఈ సూచనను తీసివేయి
+    .accesskey = D
 urlbar-result-menu-learn-more-about-firefox-suggest =
     .label = { -firefox-suggest-brand-name } గురించి మరింత తెలుసుకోండి
     .accesskey = L
@@ -591,7 +594,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = ఈసారి దీనితో వెతుకు:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = వెతుకుడు అమరికలు
-urlbar-searchmode-popup-search-settings = వెతుకుడు అమరికలు
 
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".

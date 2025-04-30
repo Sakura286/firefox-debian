@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = Verwijderen uit { -pocket-brand-name }
 newtab-menu-archive-pocket = Archiveren in { -pocket-brand-name }
 newtab-menu-show-privacy-info = Onze sponsors en uw privacy
 newtab-menu-about-fakespot = Over { -fakespot-brand-name }
+newtab-menu-report-content = Deze inhoud rapporteren
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Blokkeren
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = Onderwerp niet meer volgen
 
 newtab-menu-manage-sponsored-content = Gesponsorde inhoud beheren
 newtab-menu-our-sponsors-and-your-privacy = Onze sponsors en uw privacy
+newtab-menu-report-this-ad = Deze advertentie rapporteren
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -508,9 +510,6 @@ newtab-section-unblock-button = Blokkering opheffen
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = Weet u zeker dat u deze sectie wilt blokkeren?
-newtab-section-confirm-block-section-p2 = Geblokkeerde sectie verschijnt niet meer in uw feed.
-newtab-section-block-section-button = Deze sectie blokkeren
 newtab-section-cancel-button = Niet nu
 newtab-section-confirm-block-topic-p1 = Weet u zeker dat u dit onderwerp wilt blokkeren?
 newtab-section-confirm-block-topic-p2 = Geblokkeerde onderwerpen verschijnen niet meer in uw feed.
@@ -524,10 +523,33 @@ newtab-section-mangage-topics-title = Onderwerpen
 newtab-section-manage-topics-button-v2 =
     .label = Onderwerpen beheren
 newtab-section-mangage-topics-followed-topics = Gevolgd
-newtab-section-mangage-topics-button =
-    .label = Gevolgde en geblokkeerde onderwerpen
-newtab-section-mangage-topics-followed-topics-subtitle = Gevolgde onderwerpen
 newtab-section-mangage-topics-followed-topics-empty-state = U hebt nog geen onderwerpen gevolgd.
 newtab-section-mangage-topics-blocked-topics = Geblokkeerd
-newtab-section-mangage-topics-blocked-topics-subtitle = Geblokkeerde onderwerpen
 newtab-section-mangage-topics-blocked-topics-empty-state = U hebt nog geen onderwerpen geblokkeerd.
+newtab-custom-wallpaper-title = Hier vindt u aangepaste achtergronden
+# 'Make firefox yours" means to customize or personalize
+newtab-custom-wallpaper-subtitle = Upload uw eigen achtergrond of kies een aangepaste kleur om { -brand-product-name } van uzelf te maken.
+newtab-custom-wallpaper-cta = Uitproberen
+
+## Strings for reporting ads and content
+
+newtab-report-content-why-reporting-this =
+    .label = Waarom meldt u dit?
+newtab-report-ads-reason-not-interested =
+    .label = Ik ben niet geïnteresseerd
+newtab-report-ads-reason-inappropriate =
+    .label = Het is ongepast
+newtab-report-ads-reason-seen-it-too-many-times =
+    .label = Ik heb het te vaak gezien
+newtab-report-content-wrong-category =
+    .label = Verkeerde categorie
+newtab-report-content-outdated =
+    .label = Verouderd
+newtab-report-content-inappropriate-offensive =
+    .label = Ongepast of beledigend
+newtab-report-content-spam-misleading =
+    .label = Spam of misleidend
+newtab-report-cancel = Annuleren
+newtab-report-submit = Indienen
+newtab-toast-thanks-for-feedback =
+    .message = Bedankt voor uw feedback.

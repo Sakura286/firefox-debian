@@ -239,7 +239,7 @@ shopping-onboarding-dynamic-subtitle-1 = გადაამოწმეთ შ�
 #   $currentSite (str) - The current shopping page name
 shopping-onboarding-single-subtitle = გადაამოწმეთ შეძენამდე, თუ რამდენად სანდო მიმოხილვებს გიჩვენებთ გასაყიდი ნაწარმის შესახებ <b>{ $currentSite }</b>. მიმოხილვის შემმოწმებელი, საცდელი შესაძლებლობა, რომელსაც გთავაზობთ { -brand-product-name }, პირდაპირ ბრაუზერშივეა ჩაშენებული.
 shopping-onboarding-body = ყოველისშემძლე { -fakespot-brand-full-name } დაგეხმარებათ აირიდოთ მიკერძოებული და ყალბი მიმოხილვები. ჩვენი AI-მოდელი მუდმივად თქვენს დასაცავად საყიდლების შეძენისას. <a data-l10n-name="learn_more">ვრცლად</a>
-shopping-onboarding-opt-in-privacy-policy-and-terms-of-use3 = „{ shopping-onboarding-opt-in-button }“ ღილაკზე დაჭერით ეთანხმებით { -brand-product-name }-ის <a data-l10n-name="privacy_policy">პირადულობის დებულებასა</a> და { -fakespot-brand-name }-ის <a data-l10n-name="terms_of_use">მომსახურების პირობებს.</a>
+shopping-onboarding-opt-in-privacy-policy-and-terms-of-use3 = თუ მზად ხართ აირჩიოთ „{ shopping-onboarding-opt-in-button }“, ამით ეთანხმებით <a data-l10n-name="privacy_policy">პირადულობის დებულებას</a>, რომელსაც ადგენს { -brand-product-name } და <a data-l10n-name="terms_of_use">გამოყენების პირობებს</a>, რომელსაც გთავაზობთ { -fakespot-brand-name }.
 shopping-onboarding-opt-in-button = დიახ, მოისინჯოს
 shopping-onboarding-not-now-button = ახლა არა
 shopping-onboarding-dialog-close-button =
@@ -251,3 +251,79 @@ shopping-onboarding-dialog-close-button =
 #   $total (Int) - Total number of pages
 shopping-onboarding-welcome-steps-indicator-label =
     .aria-label = წინსვლა: ნაბიჯი { $current }, სულ { $total }
+
+## Review Checker in Integrated sidebar
+
+# Opt-in message strings for Review Checker when it is integrated into the global sidebar.
+shopping-opt-in-integrated-headline = შეიძინეთ თავდაჯერებულად
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-opt-in-integrated-subtitle = ჩართეთ მიმოხილვების შემმოწმებელი, რომელსაც { -brand-product-name } გთავაზობთ, რომ შეძენამდე გაარკვიოთ, რამდენად სანდოა ნაწარმის მიმოხილვები. იყენებს ხელოვნური ინტელექტის საშუალებებს მიმოხილვების გასარჩევად და მუშაობს, როცა საყიდლებისთვის გამოიყენება { $firstSite }, { $secondSite } და { $thirdSite }. <a data-l10n-name="learn_more">იხილეთ ვრცლად</a>
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-opt-in-integrated-subtitle-unsupported-site = მიმოხილვების შემმოწმებელი, რომელსაც { -brand-product-name } გთავაზობთ, გეხმარებათ გაარკვიოთ, რამდენად სანდოა შესაძენი ნაწარმის მიმოხილვები. იყენებს ხელოვნური ინტელექტის საშუალებებს მიმოხილვების გასარჩევად და მუშაობს, როცა საყიდლებისთვის გამოიყენება { $firstSite }, { $secondSite } და { $thirdSite }. <a data-l10n-name="learn_more">იხილეთ ვრცლად</a>
+
+## Messages for callout for users not opted into the sidebar integrated version of Review Checker.
+
+shopping-callout-opt-in-integrated-headline = შეგიძლიათ ენდოთ ამ მიმოხილვებს?
+# Appears underneath shopping-opt-in-integrated-headline to answer the question 'Can you trust these reviews?'
+shopping-callout-not-opted-in-integrated-paragraph1 = ჩართეთ მიმოხილვების შემმოწმებელი, რომელსაც გთავაზობთ { -brand-product-name } და გაარკვიეთ. მის მუშაობას უზრუნველყოფს { -fakespot-brand-full-name } და იყენებს ხელოვნური ინტელექტის საშუალებებს მიმოხილვების გასარჩევად.
+shopping-callout-not-opted-in-integrated-paragraph2 = თუ მზად ხართ აირჩიოთ „{ shopping-opt-in-integrated-button }“, ამით ეთანხმებით <a data-l10n-name="privacy_policy">პირადულობის განაცხადს</a>, რომელსაც ადგენს { -brand-product-name } და <a data-l10n-name="terms_of_use">გამოყენების პირობებს</a>, რომელსაც გთავაზობთ { -fakespot-brand-full-name }.
+shopping-callout-not-opted-in-integrated-reminder-dismiss-button = აცილება
+shopping-callout-not-opted-in-integrated-reminder-accept-button = ჩართეთ მიმოხილვის შემმოწმებელი
+shopping-callout-not-opted-in-integrated-reminder-do-not-show = მომავალში შემოთავაზების გარეშე
+shopping-callout-not-opted-in-integrated-reminder-show-fewer = ნაკლები ამგვარი შემოთავაზებები
+shopping-callout-not-opted-in-integrated-reminder-manage-settings = პარამეტრების მართვა
+shopping-opt-in-integrated-privacy-policy-and-terms-of-use = მიმოხილვების შემმოწმებლის მუშაობას უზრუნველყოფს { -fakespot-brand-full-name }. თუ მზად ხართ აირჩიოთ „{ shopping-opt-in-integrated-button }“, ამით ეთანხმებით <a data-l10n-name="privacy_policy">პირადულობის განაცხადს</a>, რომელსაც ადგენს { -brand-product-name } და <a data-l10n-name="terms_of_use">გამოყენების პირობებს</a>, რომელსაც გთავაზობთ { -fakespot-brand-name }.
+shopping-opt-in-integrated-button = გამოცადეთ მიმოხილვის შემმოწმებელი
+
+## Message strings for Review Checker's empty states.
+
+shopping-empty-state-header = მზადაა მიმოხილვების შესამოწმებლად
+shopping-empty-state-supported-site = დაათვალიერეთ საყიდლები და { -brand-product-name } გადაამოწმებს მიმოხილვების სანდოობას.
+# We show a list of sites supported by Review Checker whenever a user opens the feature in an unsupported site.
+# This string will be displayed above the list of sites. The list will be hardcoded and does not require localization.
+shopping-empty-state-non-supported-site = მიმოხილვის შემმოწმებელი იმუშავებს, როცა საყიდლებისთვის გახსნილია:
+
+## Confirm disabling Review Checker for newly opted out users
+
+shopping-integrated-callout-opted-out-title = მიმოხილვის შემმოწმებელი გამორთულია
+shopping-integrated-callout-opted-out-subtitle = დასაბრუნებლად აირჩიეთ ფასის ნიშანი გვერდით ზოლზე და ჩართეთ მიმოხილვის შემმოწმებელი.
+
+## Callout for where to find Review Checker when the sidebar closes
+
+shopping-integrated-callout-sidebar-closed-title = დაბრუნება მიმოხილვის შემმოწმებელზე
+shopping-integrated-callout-sidebar-closed-subtitle = აირჩიეთ ფასის ნიშანი გვერდით ზოლში, რომ ნახოთ, სანდოა თუ არა ნაწარმის მიმოხილვები.
+shopping-integrated-callout-no-logo-sidebar-closed-subtitle = აირჩიეთ გვერდით ზოლის ღილაკი, რომ ნახოთ, სანდოა თუ არა ნაწარმის მიმოხილვები.
+
+## Strings for a notification card about Review Checker's new position in the sidebar.
+## The card will only appear for users that have the default sidebar position, which is on the left side for non RTL locales.
+## Review Checker in the sidebar is only available to US users at this time, so we can assume that the default position is on the left side.
+
+shopping-integrated-new-position-notification-title = მიმოხილვის ნაცნობი შემმოწმებელი ახალ ადგილას
+shopping-integrated-new-position-notification-move-right-subtitle = დატოვეთ მიმოხილვების შემმოწმებელი და მთლიანად { -brand-product-name } გვერდითი ზოლი აქ — ან გადაიტანეთ მარჯვნივ. შეგიძლიათ ახლავე ან ნებისმიერ დროს <a data-l10n-name="sidebar_settings">გვერდითი ზოლის პარამეტრებიდან</a>.
+shopping-integrated-new-position-notification-move-left-subtitle = დატოვეთ მიმოხილვების შემმოწმებელი და მთლიანად { -brand-product-name } გვერდითი ზოლი აქ — ან გადაიტანეთ მარცხნივ. შეგიძლიათ ახლავე ან ნებისმიერ დროს <a data-l10n-name="sidebar_settings">გვერდითი ზოლის პარამეტრებიდან</a>.
+shopping-integrated-new-position-notification-move-right-button = მარჯვნივ გადატანა
+shopping-integrated-new-position-notification-move-left-button = მარცხნივ გადატანა
+shopping-integrated-new-position-notification-dismiss-button = გასაგებია
+
+## Combined setting for auto-open and auto-close.
+
+shopping-settings-auto-open-and-close-toggle =
+    .label = მიმოხილვების შემმოწმებლის თავისით გახსნა და დახურვა
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-settings-auto-open-and-close-description-three-sites = გაიხსნება, როცა საყიდლებისთვის გამოიყენება { $firstSite }, { $secondSite } და { $thirdSite }, ხოლო დაიხურება მათი დატოვებისთანავე
+# Description text for regions where we support only one site (e.g. currently used in FR/DE with Amazon).
+# Variables:
+#   $currentSite (String) - The current shopping page name
+shopping-settings-auto-open-and-close-description-single-site = გაიხსნება, როცა საყიდლებისთვის გამოიყენება { $currentSite } და დაიხურება დატოვებისთანავე

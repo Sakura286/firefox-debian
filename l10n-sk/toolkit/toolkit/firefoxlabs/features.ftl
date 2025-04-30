@@ -33,3 +33,11 @@ experimental-features-contextual-password-manager-description = Pristupujte k sv
 experimental-features-custom-wallpaper =
     .label = Vyberte si vlastnú tapetu alebo farbu pre novú kartu
 experimental-features-custom-wallpaper-description = Nahrajte vlastnú tapetu alebo si vyberte vlastnú farbu pozadia na novej karte.
+# Link Previews with AI
+experimental-features-link-previews =
+    .label = Náhľady odkazov
+experimental-features-link-previews-description =
+    { PLATFORM() ->
+        [macos] Ak sa chcete dozvedieť viac o webovej stránke pred kliknutím, umiestnite kurzor myši na odkaz a stlačte Shift (⇧) plus Option (⌥) alebo Alt. Náhľady môžu obsahovať podrobnosti, ako je názov a čas čítania. Pri niektorých webových stránkach dokáže AI prečítať aj text stránky a generovať kľúčové body. AI je optimalizovaná na čítanie a generovanie anglického textu. A keďže na vašom súkromí nám záleží, AI beží lokálne vo vašom počítači. <a data-l10n-name="connect">Dajte nám vedieť svoju spätnú väzbu</a>
+       *[other] Ak sa chcete dozvedieť viac o webovej stránke pred kliknutím, umiestnite kurzor myši na odkaz a stlačte Shift + Alt. Náhľady môžu obsahovať podrobnosti, ako je názov a čas čítania. Pri niektorých webových stránkach dokáže AI prečítať aj text stránky a generovať kľúčové body. AI je optimalizovaná na čítanie a generovanie anglického textu. A keďže na vašom súkromí nám záleží, AI beží lokálne vo vašom počítači. <a data-l10n-name="connect">Dajte nám vedieť svoju spätnú väzbu</a>
+    }

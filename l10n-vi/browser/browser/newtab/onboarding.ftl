@@ -25,6 +25,8 @@ return-to-amo-subtitle = Thật tuyệt, bạn đã có { -brand-short-name }
 return-to-amo-addon-title = Bây giờ, bạn có thể cài đặt <img data-l10n-name="icon"/> <b>{ $addon-name }</b>.
 return-to-amo-add-extension-label = Thêm tiện ích mở rộng
 return-to-amo-add-theme-label = Thêm chủ đề
+return-to-amo-theme-install-complete-label = Đã cài đặt chủ đề
+return-to-amo-extension-install-complete-label = Đã cài đặt tiện ích
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
@@ -450,7 +452,6 @@ tab-groups-onboarding-create-group-no-alltabs-button-title = Tìm nhóm của b�
 tab-groups-onboarding-saved-groups-title-2 = Khi đóng một nhóm thẻ, bạn có thể mở lại nhóm đó tại đây bất cứ lúc nào.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Tìm các nhóm mà bạn đã đóng bằng cách tìm kiếm chúng trong thanh địa chỉ.
 tab-groups-onboarding-session-restore-title = Mở lại các nhóm thẻ của bạn tại đây bất cứ lúc nào.
-tab-groups-onboarding-saved-groups-title = Nếu bạn đóng một nhóm thẻ, bạn có thể mở lại nó ở đây bất cứ lúc nào.
 tab-groups-onboarding-dismiss = OK
 
 ## Multi Profiles feature onboarding messages

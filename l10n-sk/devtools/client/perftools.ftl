@@ -66,6 +66,14 @@ perftools-button-add-directory = Pridať priečinok
 perftools-button-remove-directory = Odstrániť vybraté
 perftools-button-edit-settings = Upraviť nastavenia…
 
+## More actions menu
+
+perftools-menu-more-actions-button =
+    .title = Ďalšie akcie
+perftools-menu-more-actions-restart-with-profiling = Reštartovať { -brand-shorter-name } so zapnutým profilovaním spustenia
+perftools-menu-more-actions-copy-for-startup = Skopírovať premenné prostredia pri profilovaní spustenia
+perftools-menu-more-actions-copy-for-perf-tests = Kopírovať parametre pre testy výkonu
+
 ## These messages are descriptions of the threads that can be enabled for the profiler.
 
 perftools-thread-gecko-main =

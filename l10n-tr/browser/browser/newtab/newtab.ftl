@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = { -pocket-brand-name }’tan sil
 newtab-menu-archive-pocket = { -pocket-brand-name }’ta arşivle
 newtab-menu-show-privacy-info = Sponsorlarımız ve gizliliğiniz
 newtab-menu-about-fakespot = { -fakespot-brand-name } hakkında
+newtab-menu-report-content = Bu içeriği rapor et
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Engelle
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = Konuyu takip etmeyi bırak
 
 newtab-menu-manage-sponsored-content = Sponsorlu içerikleri yönet
 newtab-menu-our-sponsors-and-your-privacy = Sponsorlarımız ve gizliliğiniz
+newtab-menu-report-this-ad = Bu reklamı rapor et
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -317,7 +319,7 @@ newtab-custom-settings = Diğer ayarları yönet
 newtab-wallpaper-title = Duvar kâğıtları
 newtab-wallpaper-reset = Varsayılana sıfırla
 newtab-wallpaper-upload-image = Resim yükle
-newtab-wallpaper-custom-color = Bir renk seçin
+newtab-wallpaper-custom-color = Renk seç
 # Variables
 #   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
 newtab-wallpaper-error-max-file-size = Bu resim, izin verilen { $file_size } MB boyut sınırını aşıyor. Lütfen daha küçük bir dosya yüklemeyi deneyin.
@@ -504,9 +506,6 @@ newtab-section-unblock-button = Engeli kaldırın
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = Bu bölümü engellemek istediğinizden emin misiniz?
-newtab-section-confirm-block-section-p2 = Engellediğin bölüm artık akışında görünmeyecektir.
-newtab-section-block-section-button = Bu bölümü engelle
 newtab-section-cancel-button = Şimdi değil
 newtab-section-confirm-block-topic-p1 = Bu konuyu engellemek istediğinizden emin misiniz?
 newtab-section-confirm-block-topic-p2 = Engellenen konular artık akışınızda görünmeyecektir.
@@ -520,10 +519,33 @@ newtab-section-mangage-topics-title = Konular
 newtab-section-manage-topics-button-v2 =
     .label = Konuları yönet
 newtab-section-mangage-topics-followed-topics = Takip ediliyor
-newtab-section-mangage-topics-button =
-    .label = Takip edilen ve engellenen konular
-newtab-section-mangage-topics-followed-topics-subtitle = Takip edilen konular
 newtab-section-mangage-topics-followed-topics-empty-state = Henüz hiçbir konuyu takip etmiyorsunuz.
 newtab-section-mangage-topics-blocked-topics = Engellendi
-newtab-section-mangage-topics-blocked-topics-subtitle = Engellenen konular
 newtab-section-mangage-topics-blocked-topics-empty-state = Henüz hiçbir konuyu engellemediniz.
+newtab-custom-wallpaper-title = Artık kendi duvar kâğıtlarınızı kullanabilirsiniz
+# 'Make firefox yours" means to customize or personalize
+newtab-custom-wallpaper-subtitle = { -brand-product-name } tarayıcınızı kişiselleştirmek için kendi duvar kâğıdınızı yükleyin veya istediğiniz rengi seçin.
+newtab-custom-wallpaper-cta = Deneyin
+
+## Strings for reporting ads and content
+
+newtab-report-content-why-reporting-this =
+    .label = Bunu neden rapor ediyorsunuz?
+newtab-report-ads-reason-not-interested =
+    .label = İlgimi çekmiyor
+newtab-report-ads-reason-inappropriate =
+    .label = Uygunsuz içerik
+newtab-report-ads-reason-seen-it-too-many-times =
+    .label = Çok fazla gördüm
+newtab-report-content-wrong-category =
+    .label = Yanlış kategori
+newtab-report-content-outdated =
+    .label = Güncel değil
+newtab-report-content-inappropriate-offensive =
+    .label = Uygunsuz veya saldırgan
+newtab-report-content-spam-misleading =
+    .label = Spam veya yanıltıcı
+newtab-report-cancel = Vazgeç
+newtab-report-submit = Gönder
+newtab-toast-thanks-for-feedback =
+    .message = Görüşleriniz için teşekkür ederiz.

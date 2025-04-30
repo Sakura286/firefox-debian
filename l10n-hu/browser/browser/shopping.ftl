@@ -253,3 +253,79 @@ shopping-onboarding-dialog-close-button =
 #   $total (Int) - Total number of pages
 shopping-onboarding-welcome-steps-indicator-label =
     .aria-label = Haladás: { $current }. / { $total } lépés
+
+## Review Checker in Integrated sidebar
+
+# Opt-in message strings for Review Checker when it is integrated into the global sidebar.
+shopping-opt-in-integrated-headline = Vásároljon magabiztosan
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-opt-in-integrated-subtitle = Kapcsolja be a { -brand-product-name } értékelés-ellenőrzőjét, hogy vásárlás előtt lássa, mennyire megbízhatóak a termékértékelések. MI technológiát használ az értékelések elemzéséhez, és akkor működik, ha az { $firstSite }, a { $secondSite } és a { $thirdSite } oldalakon vásárol. <a data-l10n-name="learn_more">További információk</a>
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-opt-in-integrated-subtitle-unsupported-site = A { -brand-product-name } értékelés-ellenőrzője segít, hogy vásárlás előtt tudja, mennyire megbízhatóak a termékértékelések. MI technológiát használ az értékelések elemzéséhez, és akkor működik, ha az { $firstSite }, a { $secondSite } és a { $thirdSite } oldalakon vásárol. <a data-l10n-name="learn_more">További információk</a>
+
+## Messages for callout for users not opted into the sidebar integrated version of Review Checker.
+
+shopping-callout-opt-in-integrated-headline = Megbízhat ezekben az értékelésekben?
+# Appears underneath shopping-opt-in-integrated-headline to answer the question 'Can you trust these reviews?'
+shopping-callout-not-opted-in-integrated-paragraph1 = Kapcsolja be a { -brand-product-name } értékelések-ellenőrzőjét, hogy megtudja. A { -fakespot-brand-full-name }ra épül, és MI technológiát használ az értékelések elemzéséhez.
+shopping-callout-not-opted-in-integrated-paragraph2 = Az „{ shopping-opt-in-integrated-button }” kiválasztásával elfogadja a { -brand-product-name } <a data-l10n-name="privacy_policy">adatvédelmi nyilatkozatát</a> és a { -fakespot-brand-full-name } <a data-l10n-name="terms_of_use">felhasználási feltételeit.</a>
+shopping-callout-not-opted-in-integrated-reminder-dismiss-button = Eltüntetés
+shopping-callout-not-opted-in-integrated-reminder-accept-button = Értékelés-ellenőrző bekapcsolása
+shopping-callout-not-opted-in-integrated-reminder-do-not-show = Ne jelenítse meg újra ezt a javaslatot
+shopping-callout-not-opted-in-integrated-reminder-show-fewer = Kevesebb javaslat megjelenítése
+shopping-callout-not-opted-in-integrated-reminder-manage-settings = Beállítások kezelése
+shopping-opt-in-integrated-privacy-policy-and-terms-of-use = Az Értékelés-ellenőrző a { -fakespot-brand-full-name }ra épül Az „{ shopping-opt-in-integrated-button }” kiválasztásával elfogadja a { -brand-product-name } <a data-l10n-name="privacy_policy">adatvédelmi nyilatkozatát</a> és a { -fakespot-brand-name } <a data-l10n-name="terms_of_use">felhasználási feltételeit.</a>
+shopping-opt-in-integrated-button = Próbálja ki az értékelés-ellenőrzőt
+
+## Message strings for Review Checker's empty states.
+
+shopping-empty-state-header = Készen áll az értékelések ellenőrzésére
+shopping-empty-state-supported-site = Nézzen meg egy terméket, és a { -brand-product-name } ellenőrzi, hogy az értékelések megbízhatóak-e.
+# We show a list of sites supported by Review Checker whenever a user opens the feature in an unsupported site.
+# This string will be displayed above the list of sites. The list will be hardcoded and does not require localization.
+shopping-empty-state-non-supported-site = Az értékelés-ellenőrző akkor működik, ha a következő helyeken vásárol:
+
+## Confirm disabling Review Checker for newly opted out users
+
+shopping-integrated-callout-opted-out-title = Az értékelés-ellenőrző ki van kapcsolva
+shopping-integrated-callout-opted-out-subtitle = A visszakapcsoláshoz válassza ki az árcédulát az oldalsávban, és kapcsolja be az értékelés-ellenőrzőt.
+
+## Callout for where to find Review Checker when the sidebar closes
+
+shopping-integrated-callout-sidebar-closed-title = Térjen vissza az értékelés-ellenőrzőhöz
+shopping-integrated-callout-sidebar-closed-subtitle = Válassza az árcédulát az oldalsávban, hogy megnézze, megbízhat-e egy termék értékelésében.
+shopping-integrated-callout-no-logo-sidebar-closed-subtitle = Válassza az oldalsávgombot, hogy megnézze, megbízhat-e egy termék értékelésében.
+
+## Strings for a notification card about Review Checker's new position in the sidebar.
+## The card will only appear for users that have the default sidebar position, which is on the left side for non RTL locales.
+## Review Checker in the sidebar is only available to US users at this time, so we can assume that the default position is on the left side.
+
+shopping-integrated-new-position-notification-title = Ugyanaz az értékelés-ellenőrző, új helyen
+shopping-integrated-new-position-notification-move-right-subtitle = Tartsa itt az Értékelés-ellenőrzőt és a { -brand-product-name } oldalsáv többi részét – vagy helyezze át jobbra. Váltson most vagy bármikor az <a data-l10n-name="sidebar_settings">oldalsáv beállításaiban</a>.
+shopping-integrated-new-position-notification-move-left-subtitle = Tartsa itt az Értékelés-ellenőrzőt és a { -brand-product-name } oldalsáv többi részét – vagy helyezze át balra. Váltson most vagy bármikor az <a data-l10n-name="sidebar_settings">oldalsáv beállításaiban</a>.
+shopping-integrated-new-position-notification-move-right-button = Áthelyezés jobbra
+shopping-integrated-new-position-notification-move-left-button = Áthelyezés balra
+shopping-integrated-new-position-notification-dismiss-button = Megértettem!
+
+## Combined setting for auto-open and auto-close.
+
+shopping-settings-auto-open-and-close-toggle =
+    .label = Értékelés-ellenőrző automatikus megnyitása és bezárása
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-settings-auto-open-and-close-description-three-sites = A termékek megtekintésekor nyílik meg ezeken a webhelyeken: { $firstSite }, { $secondSite } és { $thirdSite }. Távozáskor bezárul.
+# Description text for regions where we support only one site (e.g. currently used in FR/DE with Amazon).
+# Variables:
+#   $currentSite (String) - The current shopping page name
+shopping-settings-auto-open-and-close-description-single-site = Megnyílik, ha termékeket néz a(z) { $currentSite } oldalon, és bezárul, ha kilép onnan

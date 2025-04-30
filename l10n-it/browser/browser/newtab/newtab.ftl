@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = Elimina da { -pocket-brand-name }
 newtab-menu-archive-pocket = Archivia in { -pocket-brand-name }
 newtab-menu-show-privacy-info = I nostri sponsor e la tua privacy
 newtab-menu-about-fakespot = Informazioni su { -fakespot-brand-name }
+newtab-menu-report-content = Segnala questo contenuto
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Blocca
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = Smetti di seguire l’argomento
 
 newtab-menu-manage-sponsored-content = Gestisci contenuti sponsorizzati
 newtab-menu-our-sponsors-and-your-privacy = I nostri sponsor e la tua privacy
+newtab-menu-report-this-ad = Segnala questo annuncio
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -322,7 +324,7 @@ newtab-custom-settings = Gestisci altre impostazioni
 
 newtab-wallpaper-title = Sfondi
 newtab-wallpaper-reset = Ripristina predefinito
-newtab-wallpaper-upload-image = Carica un’immagine
+newtab-wallpaper-upload-image = Carica immagine
 newtab-wallpaper-custom-color = Scegli un colore
 # Variables
 #   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
@@ -364,7 +366,7 @@ newtab-wallpaper-brown = Marrone
 
 ## Abstract
 
-newtab-wallpaper-category-title-abstract = Astratto
+newtab-wallpaper-category-title-abstract = Astratti
 newtab-wallpaper-abstract-green = Forme verdi
 newtab-wallpaper-abstract-blue = Forme blu
 newtab-wallpaper-abstract-purple = Forme viola
@@ -510,9 +512,6 @@ newtab-section-unblock-button = Sblocca
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = Bloccare questa sezione?
-newtab-section-confirm-block-section-p2 = Una volta bloccata, la sezione non verrà più visualizzata nel feed.
-newtab-section-block-section-button = Blocca questa sezione
 newtab-section-cancel-button = Non adesso
 newtab-section-confirm-block-topic-p1 = Bloccare questo argomento?
 newtab-section-confirm-block-topic-p2 = Gli argomenti bloccati non verranno più visualizzati nel feed.
@@ -520,17 +519,49 @@ newtab-section-confirm-block-topic-p2 = Gli argomenti bloccati non verranno più
 #   $topic (string) - Name of topic that user is blocking
 newtab-section-block-topic-button = Blocca { $topic }
 
-## Panel in the Customize menu section to manage followed and blocked topics
+## Strings for custom wallpaper highlight
 
 newtab-section-mangage-topics-title = Argomenti
 newtab-section-manage-topics-button-v2 =
     .label = Gestisci argomenti
 newtab-section-mangage-topics-followed-topics = Seguito
-newtab-section-mangage-topics-button =
-    .label = Argomenti seguiti e bloccati
-newtab-section-mangage-topics-followed-topics-subtitle = Argomenti seguiti
 newtab-section-mangage-topics-followed-topics-empty-state = Non hai ancora seguito alcun argomento.
 newtab-section-mangage-topics-blocked-topics = Bloccato
-newtab-section-mangage-topics-blocked-topics-subtitle = Argomenti bloccati
 newtab-section-mangage-topics-blocked-topics-empty-state = Non hai ancora bloccato alcun argomento.
+newtab-custom-wallpaper-title = Ora puoi utilizzare sfondi personalizzati
+# 'Make firefox yours" means to customize or personalize
+newtab-custom-wallpaper-subtitle = Carica il tuo sfondo o scegli un colore personalizzato per personalizzare { -brand-product-name }.
+newtab-custom-wallpaper-cta = Prova
 
+## Strings for download mobile highlight
+
+newtab-download-mobile-highlight-title = Scarica { -brand-product-name } per dispositivi mobili
+# "Scan the code" refers to scanning the QR code that appears above the body text that leads to Firefox for mobile download.
+newtab-download-mobile-highlight-body-variant-a = Scansiona il codice per navigare in sicurezza, ovunque ti trovi.
+newtab-download-mobile-highlight-body-variant-b = Riprendi da dove eri rimasto sincronizzando schede, password e altro ancora.
+newtab-download-mobile-highlight-body-variant-c = Lo sapevi che puoi portare { -brand-product-name } sempre con te? Lo stesso browser, nella tua tasca.
+newtab-download-mobile-highlight-image =
+    .aria-label = Codice QR per scaricare { -brand-product-name } per dispositivi mobili
+
+## Strings for reporting ads and content
+
+newtab-report-content-why-reporting-this =
+    .label = Perché stai segnalando questa pubblicità?
+newtab-report-ads-reason-not-interested =
+    .label = Non mi interessa
+newtab-report-ads-reason-inappropriate =
+    .label = È inappropriata
+newtab-report-ads-reason-seen-it-too-many-times =
+    .label = L’ho vista troppe volte
+newtab-report-content-wrong-category =
+    .label = Categoria errata
+newtab-report-content-outdated =
+    .label = Obsoleta
+newtab-report-content-inappropriate-offensive =
+    .label = Inappropriata o offensiva
+newtab-report-content-spam-misleading =
+    .label = Spam o ingannevole
+newtab-report-cancel = Annulla
+newtab-report-submit = Invia
+newtab-toast-thanks-for-feedback =
+    .message = Grazie per il tuo feedback.

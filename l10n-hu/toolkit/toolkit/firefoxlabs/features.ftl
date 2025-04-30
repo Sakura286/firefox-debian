@@ -33,3 +33,11 @@ experimental-features-contextual-password-manager-description = Férjen hozzá a
 experimental-features-custom-wallpaper =
     .label = Válasszon egyéni háttérképet vagy színt az Új lap oldalhoz
 experimental-features-custom-wallpaper-description = Töltse fel a saját háttérképét, vagy válasszon egy egyéni háttérszínt az Új lap oldalhoz.
+# Link Previews with AI
+experimental-features-link-previews =
+    .label = Hivatkozás-előnézetek
+experimental-features-link-previews-description =
+    { PLATFORM() ->
+        [macos] Ha többet szeretne megtudni a weboldalról, még mielőtt rákattintana, vigye az egeret a hivatkozás fölé, és nyomja meg a Shift (⇧) és az Option (⌥) vagy az Alt billentyűket. Az előnézetek olyan részleteket tartalmazhatnak, mint a cím és az olvasási idő. Néhány weboldal esetén a mesterséges intelligencia el tudja olvasni az oldal szövegét is, és kulcspontokat generál. Az MI angol szöveg olvasására és előállítására van optimalizálva. Az adatvédelem érdekében az MI helyben fut a számítógépén. <a data-l10n-name="connect">Visszajelzés megosztása</a>
+       *[other] Ha többet szeretne megtudni a weboldalról, még mielőtt rákattintana, vigye az egeret a hivatkozás fölé, és nyomja meg a Shift + Alt billentyűkombinációt. Az előnézetek olyan részleteket tartalmazhatnak, mint a cím és az olvasási idő. Néhány weboldal esetén a mesterséges intelligencia el tudja olvasni az oldal szövegét is, és kulcspontokat generál. Az MI angol szöveg olvasására és előállítására van optimalizálva. Az adatvédelem érdekében az MI helyben fut a számítógépén. <a data-l10n-name="connect">Visszajelzés megosztása</a>
+    }

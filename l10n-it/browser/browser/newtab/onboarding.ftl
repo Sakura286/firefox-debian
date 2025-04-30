@@ -25,6 +25,8 @@ return-to-amo-subtitle = Ottimo, ora hai installato { -brand-short-name }
 return-to-amo-addon-title = Perché adesso non provi <img data-l10n-name="icon"/> <b>{ $addon-name }</b>?
 return-to-amo-add-extension-label = Aggiungi l’estensione
 return-to-amo-add-theme-label = Aggiungi il tema
+return-to-amo-theme-install-complete-label = Tema installato
+return-to-amo-extension-install-complete-label = Estensione installata
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
@@ -453,7 +455,6 @@ tab-groups-onboarding-create-group-no-alltabs-button-title = Trova i tuoi gruppi
 tab-groups-onboarding-saved-groups-title-2 = Quando chiudi un gruppo di schede, puoi riaprirlo qui in qualsiasi momento.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Trova i gruppi che hai chiuso cercandoli nella barra degli indirizzi.
 tab-groups-onboarding-session-restore-title = Riapri qui i gruppi di schede in qualsiasi momento.
-tab-groups-onboarding-saved-groups-title = Se chiudi un gruppo di schede, puoi riaprirlo qui in qualsiasi momento.
 tab-groups-onboarding-dismiss = OK
 
 ## Multi Profiles feature onboarding messages
@@ -475,3 +476,4 @@ dismiss-button-label = Chiudi
 sync-to-mobile-button-label = Sincronizza con dispositivi mobili
 desktop-to-mobile-qr-code-alt =
     .aria-label = Codice QR per scaricare { -brand-product-name } per dispositivi mobili
+

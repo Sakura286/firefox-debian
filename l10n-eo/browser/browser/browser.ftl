@@ -187,6 +187,32 @@ urlbar-result-menu-remove-from-history =
 urlbar-result-menu-tip-get-help =
     .label = Helpo
     .accesskey = H
+urlbar-result-menu-dismiss-suggestion =
+    .label = Ignori tiun ĉi sugeston
+    .accesskey = I
+urlbar-result-menu-learn-more-about-firefox-suggest =
+    .label = Pli da informo pri { -firefox-suggest-brand-name }
+    .accesskey = P
+urlbar-result-menu-manage-firefox-suggest =
+    .label = Administri { -firefox-suggest-brand-name }
+    .accesskey = A
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = Raporti neprecizan lokon
+urlbar-result-menu-show-less-frequently =
+    .label = Montri malpli ofte
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = Ne montri sugestojn pri veterprognozo
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = Dankon pro via opinio
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = Dankon pro viaj komentoj. Vi ne plu vidos sugestojn pri veterprognozo.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -323,6 +349,9 @@ quickactions-cmd-addons2 = aldonaĵoj
 quickactions-bookmarks2 = Administri legosignojn
 quickactions-cmd-bookmarks = legosignojn
 # Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = Viŝi ĵusan historio
+quickactions-cmd-clearrecenthistory = viŝi ĵusan historion, historio
+# Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Viŝi historion
 quickactions-cmd-clearhistory = viŝi historion
 # Opens about:downloads page
@@ -331,8 +360,18 @@ quickactions-cmd-downloads = elŝutojn
 # Opens about:addons page in the extensions section
 quickactions-extensions = Administri etendaĵojn
 quickactions-cmd-extensions = etendaĵoj
+# Opens Firefox View
+quickactions-firefoxview = Malfermi { -firefoxview-brand-name }
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = malfermi { -firefoxview-brand-name }, { -firefoxview-brand-name }, malfermi vidon, vidi
+# Opens SUMO home page
+quickactions-help = Helpo de { -brand-product-name }
+quickactions-cmd-help = helpo, subteno
 # Opens the devtools web inspector
 quickactions-inspector2 = Malfermi la ilojn por programistoj
+quickactions-cmd-inspector2 = inspektilo, iloj por programistoj
 quickactions-cmd-inspector = inspektilo, iloj por programistoj
 # Opens about:logins
 quickactions-logins2 = Administri pasvortojn
@@ -357,6 +396,7 @@ quickactions-restart = Restartigi { -brand-short-name }
 quickactions-cmd-restart = restartigi
 # Opens the screenshot tool
 quickactions-screenshot3 = Fari ekrankopion
+quickactions-cmd-screenshot2 = ekrankopio, fari ekrankopion
 quickactions-cmd-screenshot = ekrankopio
 # Opens about:preferences
 quickactions-settings2 = Administri agordojn
@@ -369,6 +409,7 @@ quickactions-update = Ĝisdatigi { -brand-short-name }
 quickactions-cmd-update = ĝisdatigi
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Vidi fonton de paĝo
+quickactions-cmd-viewsource2 = Vidi fonton, fonto, fonto de paĝo
 quickactions-cmd-viewsource = vidi fonton, fonton
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -679,6 +720,17 @@ urlbar-result-action-undefined-calculator-result = nedifinita
 #  $result (String): the string representation for a result in scientific notation
 #  (e.g. "1.0e17").
 urlbar-result-action-calculator-result-scientific-notation = = { $result }
+# Shows the result of a formula expression being calculated, this is used for numbers >= 1.
+# The last = sign will be shown as part of the result (e.g. "= 2").
+# Variables
+#  $result (String): the string representation for a formula result
+urlbar-result-action-calculator-result-3 = = { NUMBER($result, useGrouping: "false", maximumFractionDigits: 8) }
+# Shows the result of a formula expression being calculated, to a maximum of 9 significant
+# digits. This is used for numbers < 1.
+# The last = sign will be shown as part of the result (e.g. "= 0.333333333").
+# Variables
+#  $result (String): the string representation for a formula result
+urlbar-result-action-calculator-result-decimal = = { NUMBER($result, maximumSignificantDigits: 9) }
 
 ## Strings used for buttons in the urlbar
 
@@ -711,7 +763,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = Ĉi foje serĉi per:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Agordoj de serĉo
-urlbar-searchmode-popup-search-settings = Agordoj de serĉo
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -958,6 +1009,9 @@ panel-save-update-password = Pasvorto
 # "More" item in macOS share menu
 menu-share-more =
     .label = Pli…
+menu-share-copy-link =
+    .label = Kopii ligilon
+    .accesskey = l
 ui-tour-info-panel-close =
     .tooltiptext = Fermi
 

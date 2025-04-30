@@ -183,7 +183,7 @@ profiler-popup-capture-shortcut =
 profiler-popup-presets-web-developer-description = Configuración recomendada para depuración de la mayoría de aplicaciones web, con poca sobrecarga.
 profiler-popup-presets-web-developer-label =
     .label = Desarrollador web
-profiler-popup-presets-firefox-description = Valor predeterminado recomendado para la creación de perfiles { -brand-shorter-name }
+profiler-popup-presets-firefox-description = Valor predeterminado recomendado para el perfilado de { -brand-shorter-name }
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
 profiler-popup-presets-graphics-description = Preestablecido para investigar errores gráficos en { -brand-shorter-name }.
@@ -288,7 +288,6 @@ appmenu-other-protection-header = Pruebe otras herramientas de protección de { 
 
 ## Profiles panel
 
-appmenu-profiles = Perfiles
 appmenu-other-profiles = Otros perfiles
 appmenu-manage-profiles =
     .label = Administrar los perfiles

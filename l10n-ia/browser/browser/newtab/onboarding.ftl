@@ -25,6 +25,8 @@ return-to-amo-subtitle = Multo bon, tu ha installate { -brand-short-name }
 return-to-amo-addon-title = Ora que nos installa tu <img data-l10n-name="icon"/> <b>{ $addon-name }</b>.
 return-to-amo-add-extension-label = Adder le extension
 return-to-amo-add-theme-label = Adder le thema
+return-to-amo-theme-install-complete-label = Thema installate
+return-to-amo-extension-install-complete-label = Extension installate
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
@@ -450,7 +452,6 @@ tab-groups-onboarding-create-group-no-alltabs-button-title = Pro trovar tu grupp
 tab-groups-onboarding-saved-groups-title-2 = Quando tu claude un gruppo de schedas, tu pote reaperir lo hic in omne momento.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Pro trovar tu gruppos claudite, cerca los in le barra de adresse.
 tab-groups-onboarding-session-restore-title = Reaperi tu gruppos de schedas hic in omne momento.
-tab-groups-onboarding-saved-groups-title = Si tu claude un gruppo de schedas, tu poter reaperir lo ci quando tu lo vole.
 tab-groups-onboarding-dismiss = OK
 
 ## Multi Profiles feature onboarding messages

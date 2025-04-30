@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = Slett frå { -pocket-brand-name }
 newtab-menu-archive-pocket = Arkiver i { -pocket-brand-name }
 newtab-menu-show-privacy-info = Våre sponsorar og ditt personvern
 newtab-menu-about-fakespot = Om { -fakespot-brand-name }
+newtab-menu-report-content = Rapporter dette innhaldet
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Blokker
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = Slutt å følgje emnet
 
 newtab-menu-manage-sponsored-content = Handsam sponsa innhald
 newtab-menu-our-sponsors-and-your-privacy = Sponsorane våre og ditt personvern
+newtab-menu-report-this-ad = Rapporter denne annonsen
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -506,9 +508,6 @@ newtab-section-unblock-button = Opphev blokkeringa
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = Er du sikker på at du vil blokkere denne delen?
-newtab-section-confirm-block-section-p2 = Blokkert del vil ikkje lenger visast i kjelda di.
-newtab-section-block-section-button = Blokker denne delen
 newtab-section-cancel-button = Ikkje no
 newtab-section-confirm-block-topic-p1 = Er du sikker på at du vil blokkere dette emnet?
 # Variables:
@@ -521,10 +520,31 @@ newtab-section-mangage-topics-title = Emne
 newtab-section-manage-topics-button-v2 =
     .label = Handsam emne
 newtab-section-mangage-topics-followed-topics = Følgt
-newtab-section-mangage-topics-button =
-    .label = Følgde og blokkerte emne
-newtab-section-mangage-topics-followed-topics-subtitle = Følgde emne
 newtab-section-mangage-topics-followed-topics-empty-state = Du har ikkje følgt nokon emne enno.
 newtab-section-mangage-topics-blocked-topics = Blokkert
-newtab-section-mangage-topics-blocked-topics-subtitle = Blokkerte emne
 newtab-section-mangage-topics-blocked-topics-empty-state = Du har ikkje blokkert nokon emne enno.
+newtab-custom-wallpaper-title = No får du tilpassa bakgrunnsbilde
+newtab-custom-wallpaper-cta = Prøv det
+
+## Strings for reporting ads and content
+
+newtab-report-content-why-reporting-this =
+    .label = Kvifor rapporterer du dette?
+newtab-report-ads-reason-not-interested =
+    .label = Eg er ikkje interessert
+newtab-report-ads-reason-inappropriate =
+    .label = Det er upassande
+newtab-report-ads-reason-seen-it-too-many-times =
+    .label = Eg har sett den altfor mange gongar
+newtab-report-content-wrong-category =
+    .label = Feil kategori
+newtab-report-content-outdated =
+    .label = Utdatert
+newtab-report-content-inappropriate-offensive =
+    .label = Upassande eller krenkande
+newtab-report-content-spam-misleading =
+    .label = Spam eller villeiande
+newtab-report-cancel = Avbryt
+newtab-report-submit = Send inn
+newtab-toast-thanks-for-feedback =
+    .message = Takk for tilbakemeldinga di.

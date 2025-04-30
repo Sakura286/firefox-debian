@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = { -firefox-suggest-brand-name } rjadować
     .accesskey = r
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = Njedokładne stejnišćo zdźělić
+urlbar-result-menu-show-less-frequently =
+    .label = Mjenje často pokazać
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = Wjedrowe daty njepokazać
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = Dźakujemy so za waš komentar
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = Wulki dźak za waš komentar. Njebudźeće hižo wjedrowe namjety widźeć.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -332,6 +349,9 @@ quickactions-cmd-addons2 = přidatki
 quickactions-bookmarks2 = Zapołožki rjadować
 quickactions-cmd-bookmarks = zapołožki
 # Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = Aktualnu historiju wuprózdnić
+quickactions-cmd-clearrecenthistory = aktualnu historiju wuprózdnić, historija
+# Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Historiju zhašeć
 quickactions-cmd-clearhistory = historiju zhašeć
 # Opens about:downloads page
@@ -340,8 +360,18 @@ quickactions-cmd-downloads = sćehnjenja
 # Opens about:addons page in the extensions section
 quickactions-extensions = Rozšěrjenja rjadować
 quickactions-cmd-extensions = rozšěrjenja
+# Opens Firefox View
+quickactions-firefoxview = { -firefoxview-brand-name } wočinić
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = { -firefoxview-brand-name } wočinić, { -firefoxview-brand-name }, view wočinić, view
+# Opens SUMO home page
+quickactions-help = Pomoc { -brand-product-name }
+quickactions-cmd-help = pomoc, podpěra
 # Opens the devtools web inspector
 quickactions-inspector2 = Wuwiwarske nastroje wočinić
+quickactions-cmd-inspector2 = inspektor, wuwiwarske nastroje, devtools
 quickactions-cmd-inspector = inspektor, wuwiwarske nastroje
 # Opens about:logins
 quickactions-logins2 = Hesła rjadować
@@ -366,6 +396,7 @@ quickactions-restart = { -brand-short-name } znowa startować
 quickactions-cmd-restart = znowa startować
 # Opens the screenshot tool
 quickactions-screenshot3 = Foto wobrazowki činić
+quickactions-cmd-screenshot2 = foto wobrazowki, foto wobrazowki činić
 quickactions-cmd-screenshot = foto wobrazowki
 # Opens about:preferences
 quickactions-settings2 = Nastajenja rjadować
@@ -378,6 +409,7 @@ quickactions-update = { -brand-short-name } aktualizować
 quickactions-cmd-update = aktualizować
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Žórłowy tekst strony pokazać
+quickactions-cmd-viewsource2 = žórło pokazać, žórło, žórło strony
 quickactions-cmd-viewsource = žórło pokazać, žórło
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -742,7 +774,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = Tónkróć pytać z:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Pytanske nastajenja
-urlbar-searchmode-popup-search-settings = Pytanske nastajenja
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.

@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = { -firefox-suggest-brand-name } beheren
     .accesskey = b
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = Onjuiste locatie melden
+urlbar-result-menu-show-less-frequently =
+    .label = Minder vaak tonen
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = Geen weersuggesties tonen
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = Bedankt voor uw feedback
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = Bedankt voor uw feedback. U ziet geen weersuggesties meer.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -332,6 +349,9 @@ quickactions-cmd-addons2 = add-ons
 quickactions-bookmarks2 = Bladwijzers beheren
 quickactions-cmd-bookmarks = bladwijzers
 # Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = Recente geschiedenis wissen
+quickactions-cmd-clearrecenthistory = recente geschiedenis wissen, geschiedenis
+# Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Geschiedenis wissen
 quickactions-cmd-clearhistory = geschiedenis wissen
 # Opens about:downloads page
@@ -340,8 +360,18 @@ quickactions-cmd-downloads = downloads
 # Opens about:addons page in the extensions section
 quickactions-extensions = Extensies beheren
 quickactions-cmd-extensions = extensies
+# Opens Firefox View
+quickactions-firefoxview = { -firefoxview-brand-name } openen
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = { -firefoxview-brand-name } openen, { -firefoxview-brand-name }, beeld openen, bekijken
+# Opens SUMO home page
+quickactions-help = Hulp voor { -brand-product-name }
+quickactions-cmd-help = hulp, ondersteuning
 # Opens the devtools web inspector
 quickactions-inspector2 = Ontwikkelaarshulpmiddelen openen
+quickactions-cmd-inspector2 = inspector, devtools, ontwikkelaarshulpmiddelen
 quickactions-cmd-inspector = inspector, devtools
 # Opens about:logins
 quickactions-logins2 = Wachtwoorden beheren
@@ -366,6 +396,7 @@ quickactions-restart = { -brand-short-name } herstarten
 quickactions-cmd-restart = herstarten
 # Opens the screenshot tool
 quickactions-screenshot3 = Een schermafbeelding maken
+quickactions-cmd-screenshot2 = schermafdruk, een schermafdruk nemen
 quickactions-cmd-screenshot = schermafbeelding
 # Opens about:preferences
 quickactions-settings2 = Instellingen beheren
@@ -378,6 +409,7 @@ quickactions-update = { -brand-short-name } bijwerken
 quickactions-cmd-update = bijwerken
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Paginabron bekijken
+quickactions-cmd-viewsource2 = bron bekijken, bron, paginabron
 quickactions-cmd-viewsource = bron bekijken, bron
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -734,7 +766,6 @@ urlbar-searchmode-exit-button =
 urlbar-searchmode-popup-description = Deze keer zoeken met:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Zoekinstellingen
-urlbar-searchmode-popup-search-settings = Zoekinstellingen
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.

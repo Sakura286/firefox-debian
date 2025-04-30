@@ -7,7 +7,7 @@ Subject: Add a 2 minutes timeout on xpcshell tests
  1 file changed, 18 insertions(+), 3 deletions(-)
 
 diff --git a/testing/xpcshell/runxpcshelltests.py b/testing/xpcshell/runxpcshelltests.py
-index 482a39d..3169c1d 100755
+index ff88ff9..30e908f 100755
 --- a/testing/xpcshell/runxpcshelltests.py
 +++ b/testing/xpcshell/runxpcshelltests.py
 @@ -10,6 +10,7 @@ import os
@@ -18,7 +18,7 @@ index 482a39d..3169c1d 100755
  import shlex
  import shutil
  import signal
-@@ -886,9 +887,23 @@ class XPCShellTestThread(Thread):
+@@ -920,9 +921,23 @@ class XPCShellTestThread(Thread):
              if self.interactive:
                  self.log.info("%s | Process ID: %d" % (name, self.proc_ident))
  

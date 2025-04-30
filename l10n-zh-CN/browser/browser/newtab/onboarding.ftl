@@ -25,6 +25,8 @@ return-to-amo-subtitle = 恭喜，您已经安装好 { -brand-short-name }
 return-to-amo-addon-title = 现在来安装 <img data-l10n-name="icon"/><b>{ $addon-name }</b> 吧。
 return-to-amo-add-extension-label = 添加扩展
 return-to-amo-add-theme-label = 安装主题
+return-to-amo-theme-install-complete-label = 主题已安装
+return-to-amo-extension-install-complete-label = 扩展已安装
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
@@ -434,7 +436,6 @@ tab-groups-onboarding-create-group-no-alltabs-button-title = 在地址栏搜索�
 tab-groups-onboarding-saved-groups-title-2 = 关闭的标签页群组可随时在此处重新打开。
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = 在地址栏中搜索即可查找已关闭的群组。
 tab-groups-onboarding-session-restore-title = 可随时在此重新打开您的标签页群组。
-tab-groups-onboarding-saved-groups-title = 关闭的标签页群组可随时在此处重新打开。
 tab-groups-onboarding-dismiss = 确定
 
 ## Multi Profiles feature onboarding messages

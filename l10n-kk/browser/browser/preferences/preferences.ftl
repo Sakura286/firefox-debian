@@ -148,6 +148,11 @@ preferences-data-migration-description = Бетбелгілер, парольд�
 preferences-data-migration-button =
     .label = Деректерді импорттау
     .accesskey = м
+preferences-profiles-header = Профильдер
+preferences-manage-profiles-description = Әрбір профильде бөлек шолу деректері мен параметрлері, соның ішінде тарих, парольдер және т.б. бар.
+preferences-manage-profiles-learn-more = Көбірек білу
+preferences-manage-profiles-button =
+    .label = Профильдерді басқару
 tabs-group-header = Беттер
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab беттер арасында соңғы қолданылу реті бойынша ауысады
@@ -234,6 +239,7 @@ browser-layout-vertical-tabs =
 browser-layout-vertical-tabs-desc = Жанында, бүйірлік панельде көрсету
 browser-layout-show-sidebar =
     .label = Бүйір панелін көрсету
+browser-layout-show-sidebar-desc = Бетбелгілерге, телефоннан беттерге, ЖИ чат-боттарына және т.б. негізгі көріністен шықпай-ақ жылдам қол жеткізіңіз.
 
 ## General Section - Language & Appearance
 
@@ -265,6 +271,7 @@ preferences-web-appearance-override-warning2 =
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = { -brand-short-name } темаларын <a data-l10n-name="themes-link">Кеңейтулер және темалар</a> ішінен басқарыңыз
+preferences-contrast-control-header = Контрастты басқару
 preferences-colors-header = Түстер
 preferences-colors-description = Мәтін, веб-сайттар фоны және сілтемелер үшін { -brand-short-name } үнсіз келісім бойынша түстерін үстінен басу.
 preferences-colors-manage-button =
@@ -1121,6 +1128,9 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = Адрес жолағы
 addressbar-suggest = Адрес жолағын қолдану кезінде, ұсыну
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = Көбірек білу
 addressbar-locbar-history-option =
     .label = Шолулар тарихы
     .accesskey = Ш
@@ -1153,7 +1163,12 @@ addressbar-locbar-showrecentsearches-option =
 addressbar-locbar-showtrendingsuggestions-option =
     .label = Танымал іздеу ұсыныстарын көрсету
     .accesskey = т
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = { -brand-short-name } ұсыныстары
 addressbar-quickactions-learn-more = Көбірек білу
+addressbar-restore-dismissed-suggestions-button =
+    .label = Қалпына келтіру
 
 ## Privacy Section - Content Blocking
 
@@ -1316,6 +1331,7 @@ permissions-addon-exceptions =
 collection-header = { -brand-short-name } деректер жинауы және қолдануы
 collection-header2 = { -brand-short-name } деректер жинауы және қолдануы
     .searchkeywords = телеметрия
+preferences-view-profiles = Барлық профильдерді қарау
 collection-description = Біз сізге таңдауды қолыңызға беріп, тек әркім үшін { -brand-short-name } өнімін ұсыну және жақсарту мақсатында керек деректерді жинаймыз. Жеке ақпаратты алу алдында біз әрқашан рұқсатты сұраймыз.
 collection-privacy-notice = Жекелік ескертуі
 collection-health-report-telemetry-disabled = Сіз { -vendor-short-name } үшін ешбір техникалық және әрекеттесу мәліметтерін жинауға енді рұқсат етпейсіз. Барлық бұрыңғы деректер 30 күннің ішінде өшірілетін болады.

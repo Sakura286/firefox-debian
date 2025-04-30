@@ -17,10 +17,10 @@ callout-firefox-view-recently-closed-title = Állítsa vissza a bezárt lapjait 
 callout-firefox-view-recently-closed-subtitle = Az összes bezárt lapja varázsütésre megjelenik itt. Sose aggódjon, ha véletlenül bezár egy webhelyet.
 callout-firefox-view-colorways-title = Adjon hozzá egy kis színt
 # "Shade" refer to different color options in each colorway.
-callout-firefox-view-colorways-subtitle = Válasszon egy Önhöz passzoló színvilágot. Csak a { -brand-product-name(case: "inessive") }.
+callout-firefox-view-colorways-subtitle = Válasszon egy Önhöz passzoló színvilágot. Csak a { -brand-product-name }ban.
 callout-firefox-view-colorways-reminder-title = Fedezze fel a legújabb színvilágainkat
 # “Shades” refers to the different color options in each colorways
-callout-firefox-view-colorways-reminder-subtitle = Színezze böngészőjét ezekkel az ikonikus árnyalatokkal, amelyeket független hangok ihlettek. Csak a { -brand-product-name(case: "inessive") }.
+callout-firefox-view-colorways-reminder-subtitle = Színezze böngészőjét ezekkel az ikonikus árnyalatokkal, amelyeket független hangok ihlettek. Csak a { -brand-product-name }ban.
 
 ## Continuous Onboarding - Firefox View: Tab pick up
 
@@ -54,12 +54,6 @@ fx-view-discoverability-secondary-button-label = Eltüntetés
 ## Split Dismiss Button Labels
 
 # Blocks the message from showing again
-split-dismiss-button-dont-show-option-label = Ne jelenítse meg újra ezt a javaslatot
-# Dismisses message and reduces frequency of message
-split-dismiss-button-show-fewer-option-label = Kevesebb javaslat megjelenítése
-# Opens about:preferences#general-cfrfeatures
-split-dismiss-button-manage-settings-option-label = Beállítások kezelése
-# Blocks the message from showing again
 split-dismiss-button-dont-show-option =
     .label = Ne jelenítse meg újra ezt a javaslatot
 # Dismisses message and reduces frequency of message
@@ -68,6 +62,9 @@ split-dismiss-button-show-fewer-option =
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option =
     .label = Beállítások kezelése
+# Accessibility label for dropdown menu button
+split-dismiss-button-default-label =
+    .title = További beállítások
 
 ## Sidebar Strings
 
@@ -102,7 +99,7 @@ sidebar-customization-callout-2-subtitle = Eszközök hozzáadása és eltávol�
 ## Sidebar Callout Survey Strings
 
 sidebar-callout-survey-title = Segítsen a { -brand-short-name } fejlesztésében
-sidebar-callout-survey-satisfaction-question = Mennyire elégedett az oldalsávval kapcsolatos tapasztalatával a { -brand-short-name(case: "inessive") }?
+sidebar-callout-survey-satisfaction-question = Mennyire elégedett az oldalsávval kapcsolatos tapasztalatával a { -brand-short-name }ban?
 sidebar-callout-survey-privacy-notice-link = Adatvédelmi nyilatkozat
 sidebar-callout-survey-very-satisfied = Nagyon elégedett
 sidebar-callout-survey-satisfied = Elégedett
@@ -117,7 +114,7 @@ sidebar-callout-survey-strongly-agree = Teljesen egyetért
 sidebar-callout-survey-agree = Egyetért
 sidebar-callout-survey-disagree = Nem ért egyet
 sidebar-callout-survey-strongly-disagree = Egyáltalán nem ért egyet
-sidebar-callout-survey-features-question = A következők lehetséges oldalsáv-funkciók. Melyik javítaná a leginkább a hatékonyságát a { -brand-short-name(case: "inessive") }?
+sidebar-callout-survey-features-question = A következők lehetséges oldalsáv-funkciók. Melyik javítaná a leginkább a hatékonyságát a { -brand-short-name }ban?
 sidebar-callout-survey-split-view = Két weboldal megtekintése egyszerre, egymás melletti osztott nézetben
 sidebar-callout-survey-keep-website-open = Egy weboldal, például a levelezés vagy a naptár, maradjon nyitva böngészés közben az oldalsávon
 sidebar-callout-survey-saved-websites-2 = Gyors hozzáférés a könyvjelzőkhöz
@@ -141,6 +138,6 @@ actions-callout-title = Gyakori feladatok elvégzése vagy alapvető beállítá
 # These example text inputs correlate to the the following strings
 # (either matching the whole string, or the first word of the string).
 # "print" - quickactions-cmd-print
-# "clear" - quickactions-cmd-clearhistory
+# "clear" - quickactions-cmd-clearrecenthistory
 # When localizing, ensure the translations match to ensure the action button appears as expected.
 actions-callout-subtitle = Próbáljon beírni egy műveletet, mint a „nyomtatás” az oldal kinyomtatásához, vagy a „törlés” az előzmények törléséhez.

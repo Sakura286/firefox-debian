@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = Hapus dari { -pocket-brand-name }
 newtab-menu-archive-pocket = Arsip di { -pocket-brand-name }
 newtab-menu-show-privacy-info = Sponsor kami & privasi Anda
 newtab-menu-about-fakespot = Tentang { -fakespot-brand-name }
+newtab-menu-report-content = Laporkan konten ini
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Blokir
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = Berhenti Mengikuti Topik
 
 newtab-menu-manage-sponsored-content = Kelola konten bersponsor
 newtab-menu-our-sponsors-and-your-privacy = Sponsor kami dan privasi Anda
+newtab-menu-report-this-ad = Laporkan iklan ini
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -503,9 +505,6 @@ newtab-section-unblock-button = Buka blokir
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = Yakin ingin memblokir bagian ini?
-newtab-section-confirm-block-section-p2 = Bagian yang diblokir tidak akan muncul lagi di asupan Anda.
-newtab-section-block-section-button = Blokir bagian ini
 newtab-section-cancel-button = Jangan sekarang
 newtab-section-confirm-block-topic-p1 = Yakin ingin memblokir topik ini?
 newtab-section-confirm-block-topic-p2 = Topik yang diblokir tidak akan muncul lagi di asupan Anda.
@@ -519,10 +518,23 @@ newtab-section-mangage-topics-title = Topik
 newtab-section-manage-topics-button-v2 =
     .label = Kelola topik
 newtab-section-mangage-topics-followed-topics = Diikuti
-newtab-section-mangage-topics-button =
-    .label = Topik yang diikuti dan diblokir
-newtab-section-mangage-topics-followed-topics-subtitle = Topik yang Diikuti
 newtab-section-mangage-topics-followed-topics-empty-state = Anda belum mengikuti topik apa pun.
 newtab-section-mangage-topics-blocked-topics = Diblokir
-newtab-section-mangage-topics-blocked-topics-subtitle = Topik yang Diblokir
 newtab-section-mangage-topics-blocked-topics-empty-state = Anda belum memblokir topik apa pun.
+newtab-custom-wallpaper-title = Wallpaper kustom ada di sini
+# 'Make firefox yours" means to customize or personalize
+newtab-custom-wallpaper-subtitle = Unggah wallpaper sendiri atau pilih warna kustom untuk menjadikan { -brand-product-name } lebih personal.
+newtab-custom-wallpaper-cta = Coba sekarang
+
+## Strings for reporting ads and content
+
+newtab-report-content-why-reporting-this =
+    .label = Mengapa Anda melaporkan ini?
+newtab-report-ads-reason-not-interested =
+    .label = Saya tidak tertarik
+newtab-report-ads-reason-inappropriate =
+    .label = Tidak pantas
+newtab-report-cancel = Batal
+newtab-report-submit = Kirim
+newtab-toast-thanks-for-feedback =
+    .message = Terima kasih atas masukan Anda

@@ -25,6 +25,8 @@ return-to-amo-subtitle = Frábært, þú ert með { -brand-short-name }
 return-to-amo-addon-title = Nú skulum við ná í handa þér <img data-l10n-name="icon"/> <b>{ $addon-name }</b>.
 return-to-amo-add-extension-label = Bæta inn forritsaukanum
 return-to-amo-add-theme-label = Bæta við þemanu
+return-to-amo-theme-install-complete-label = Þema sett upp
+return-to-amo-extension-install-complete-label = Forritsauki settur upp
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
@@ -451,7 +453,6 @@ tab-groups-onboarding-create-group-no-alltabs-button-title = Finndu hópana þí
 tab-groups-onboarding-saved-groups-title-2 = Ef þú lokar flipahópi geturðu opnað hann aftur hér hvenær sem er.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Finndu hópana sem þú hefur lokað með því að leita að þeim í veffangastikunni.
 tab-groups-onboarding-session-restore-title = Opnaðu flipahópana þína aftur hér.
-tab-groups-onboarding-saved-groups-title = Ef þú lokar flipahópi geturðu opnað hann aftur hér hvenær sem er.
 tab-groups-onboarding-dismiss = Í lagi
 
 ## Multi Profiles feature onboarding messages

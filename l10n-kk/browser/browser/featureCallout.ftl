@@ -54,12 +54,6 @@ fx-view-discoverability-secondary-button-label = Елемеу
 ## Split Dismiss Button Labels
 
 # Blocks the message from showing again
-split-dismiss-button-dont-show-option-label = Бұл ұсынысты қайта көрсетпеу
-# Dismisses message and reduces frequency of message
-split-dismiss-button-show-fewer-option-label = Азырақ ұсыныстарды көрсету
-# Opens about:preferences#general-cfrfeatures
-split-dismiss-button-manage-settings-option-label = Баптауларды басқару
-# Blocks the message from showing again
 split-dismiss-button-dont-show-option =
     .label = Бұл ұсынысты қайта көрсетпеу
 # Dismisses message and reduces frequency of message
@@ -77,6 +71,8 @@ sidebar-button-callout-vertical-tabs = Бертерді көрсету үшін 
 
 ## Sidebar Vertical Tabs Strings
 
+vertical-tabs-callout-1-cta-button = Вертикалды беттерді қолданып көру
+vertical-tabs-callout-2-cta-button = Қазір қолданып көру
 
 ## Sidebar Vertical Tabs Pinning Strings
 

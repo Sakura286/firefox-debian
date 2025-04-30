@@ -117,6 +117,7 @@ newtab-menu-delete-pocket = { -pocket-brand-name }에서 삭제
 newtab-menu-archive-pocket = { -pocket-brand-name }에 보관
 newtab-menu-show-privacy-info = 우리의 스폰서와 개인 정보 보호
 newtab-menu-about-fakespot = { -fakespot-brand-name } 정보
+newtab-menu-report-content = 이 콘텐츠 신고
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = 차단
@@ -128,6 +129,7 @@ newtab-menu-section-unfollow = 주제 팔로우 취소
 
 newtab-menu-manage-sponsored-content = 스폰서 콘텐츠 관리
 newtab-menu-our-sponsors-and-your-privacy = 스폰서와 개인 정보 보호
+newtab-menu-report-this-ad = 이 광고 신고
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -507,9 +509,6 @@ newtab-section-unblock-button = 차단 해제
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-section-p1 = 정말로 이 섹션을 차단하시겠습니까?
-newtab-section-confirm-block-section-p2 = 차단된 섹션은 더 이상 피드에 나타나지 않습니다.
-newtab-section-block-section-button = 이 섹션 차단
 newtab-section-cancel-button = 나중에
 newtab-section-confirm-block-topic-p1 = 정말로 이 주제를 차단하시겠습니까?
 newtab-section-confirm-block-topic-p2 = 차단된 주제는 더 이상 피드에 나타나지 않습니다.
@@ -523,10 +522,33 @@ newtab-section-mangage-topics-title = 주제
 newtab-section-manage-topics-button-v2 =
     .label = 주제 관리
 newtab-section-mangage-topics-followed-topics = 팔로우됨
-newtab-section-mangage-topics-button =
-    .label = 팔로우 및 차단한 주제
-newtab-section-mangage-topics-followed-topics-subtitle = 팔로우한 주제
 newtab-section-mangage-topics-followed-topics-empty-state = 아직 주제를 팔로우하지 않았습니다.
 newtab-section-mangage-topics-blocked-topics = 차단됨
-newtab-section-mangage-topics-blocked-topics-subtitle = 차단한 주제
 newtab-section-mangage-topics-blocked-topics-empty-state = 아직 주제를 차단하지 않았습니다.
+newtab-custom-wallpaper-title = 사용자 지정 배경 화면이 있습니다
+# 'Make firefox yours" means to customize or personalize
+newtab-custom-wallpaper-subtitle = 자신만의 배경 화면을 업로드하거나 사용자 지정 색상을 선택하여 나만의 { -brand-product-name }로 만들 수 있습니다.
+newtab-custom-wallpaper-cta = 사용해 보기
+
+## Strings for reporting ads and content
+
+newtab-report-content-why-reporting-this =
+    .label = 보고하는 이유?
+newtab-report-ads-reason-not-interested =
+    .label = 관심 없음
+newtab-report-ads-reason-inappropriate =
+    .label = 부적절함
+newtab-report-ads-reason-seen-it-too-many-times =
+    .label = 너무 많이 본 경우
+newtab-report-content-wrong-category =
+    .label = 잘못된 분류
+newtab-report-content-outdated =
+    .label = 오래됨
+newtab-report-content-inappropriate-offensive =
+    .label = 부적절하거나 불쾌감을 주는 내용
+newtab-report-content-spam-misleading =
+    .label = 스팸 또는 오해의 소지가 있는 내용
+newtab-report-cancel = 취소
+newtab-report-submit = 보내기
+newtab-toast-thanks-for-feedback =
+    .message = 의견을 보내 주셔서 감사합니다.

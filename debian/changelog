@@ -1,3 +1,18 @@
+firefox (138.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2025-28, also known as:
+    CVE-2025-4083, CVE-2025-4085, CVE-2025-4087, CVE-2025-4088,
+    CVE-2025-4089, CVE-2025-4091, CVE-2025-4092.
+
+  * debian/control*: Bump nss and cbindgen build dependencies.
+  * debian/browser.install.in: Don't install now removed
+    /usr/lib/firefox/browser/features.
+
+  * build/moz.configure/bindgen.configure: Relax cbindgen build dependency.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 30 Apr 2025 09:50:07 +0900
+
 firefox (137.0.2-1) unstable; urgency=medium
 
   * New upstream release.

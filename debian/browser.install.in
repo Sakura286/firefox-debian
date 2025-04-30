@@ -51,8 +51,6 @@ debian/vendor.js usr/share/@browser@/browser/defaults/preferences
 
 debian/debsearch.xml usr/share/@browser@/distribution/searchplugins/common
 
-usr/lib/@browser@/browser/features usr/lib/@browser@/browser
-
 %if browser != firefox
 debian/firefox usr/bin
 %endif

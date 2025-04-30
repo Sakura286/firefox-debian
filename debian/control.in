@@ -57,7 +57,7 @@ Build-Depends: debhelper-compat (= 12),
                libclang-rt-dev-wasm32,
                lld,
 %endif
-%define CBINDGEN_VERSION 0.26.0
+%define CBINDGEN_VERSION 0.28.0
 %if DIST == bookworm || DIST == bullseye
                cbindgen-web (>= @CBINDGEN_VERSION@),
 %else

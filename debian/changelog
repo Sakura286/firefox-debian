@@ -1,3 +1,13 @@
+firefox (138.0.3-1) unstable; urgency=medium
+
+  * New upstream release.
+
+  * debian/browser.mozconfig.in, debian/rules: Disable wasm sandboxing on big
+    endian architectures. Thanks John Paul Adrian Glaubitz. Closes: #1105086
+  * debian/rules: Force-use BFD ld on ppc64. Closes: #1105090
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 14 May 2025 05:53:10 +0900
+
 firefox (138.0.1-1) unstable; urgency=medium
 
   * New upstream release.

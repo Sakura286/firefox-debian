@@ -113,6 +113,9 @@ endif
 ifneq (,$(filter mips%,$(DEB_HOST_ARCH)))
 	CONFIGURE_FLAGS += --disable-webrtc
 endif
+ifneq (,$(filter ppc64,$(DEB_HOST_ARCH)))
+	CONFIGURE_FLAGS += --enable-linker=bfd
+endif
 
 ifeq (default,$(origin CC))
 ifneq (,$(filter-out bullseye bookworm,$(DIST)))

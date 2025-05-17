@@ -1,3 +1,10 @@
+firefox (138.0.4-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2025-36, also known as CVE-2025-4920, CVE-2025-4921.
+
+ -- Mike Hommey <glandium@debian.org>  Sun, 18 May 2025 06:50:18 +0900
+
 firefox (138.0.3-1) unstable; urgency=medium
 
   * New upstream release.

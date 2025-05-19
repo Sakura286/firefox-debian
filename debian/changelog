@@ -1,8 +1,15 @@
-firefox-esr (128.10.0esr-1~deb11u1) UNRELEASED; urgency=medium
+firefox-esr (128.10.1esr-1~deb11u1) UNRELEASED; urgency=medium
 
   * Backport to bullseye.
 
  -- Emilio Pozuelo Monfort <pochu@debian.org>  Thu, 15 May 2025 09:43:50 +0200
+
+firefox-esr (128.10.1esr-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2025-37, also known as CVE-2025-4920, CVE-2025-4921.
+
+ -- Mike Hommey <glandium@debian.org>  Sun, 18 May 2025 06:41:48 +0900
 
 firefox-esr (128.10.0esr-1) unstable; urgency=medium
 

@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = Zarządzaj { -firefox-suggest-brand-name(case: "ins", capitalization: "lower") }
     .accesskey = Z
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = Zgłoś niewłaściwe położenie
+urlbar-result-menu-show-less-frequently =
+    .label = Pokazuj rzadziej
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = Nie pokazuj podpowiedzi dotyczących pogody
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = Dziękujemy za opinię
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = Dziękujemy za opinię. Nie będziemy już pokazywać podpowiedzi dotyczących pogody.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -327,10 +344,17 @@ search-one-offs-actions =
 
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = Wyświetl dodatki
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-addons3 = rozszerzenia, motywy, dodatki
 quickactions-cmd-addons2 = dodatki
 # Opens the bookmarks library window
 quickactions-bookmarks2 = Zarządzaj zakładkami
 quickactions-cmd-bookmarks = zakładki, ulubione
+# Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = Wyczyść historię przeglądania
+quickactions-cmd-clearrecenthistory = wyczyść historię przeglądania, historia
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Wyczyść historię
 quickactions-cmd-clearhistory = wyczyść historię, usuń historię
@@ -340,8 +364,18 @@ quickactions-cmd-downloads = pobrane pliki, pobrane, pobierane, pobieranie
 # Opens about:addons page in the extensions section
 quickactions-extensions = Zarządzaj rozszerzeniami
 quickactions-cmd-extensions = rozszerzenia
+# Opens Firefox View
+quickactions-firefoxview = Otwórz { -firefoxview-brand-name(case: "acc", capitalization: "lower") }
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = otwórz { -firefoxview-brand-name(case: "acc", capitalization: "lower") }, { -firefoxview-brand-name(case: "nom", capitalization: "lower") }, otwórz przegląd, przegląd
+# Opens SUMO home page
+quickactions-help = Pomoc { -brand-product-name(case: "gen") }
+quickactions-cmd-help = pomoc, wsparcie
 # Opens the devtools web inspector
 quickactions-inspector2 = Otwórz narzędzia dla programistów
+quickactions-cmd-inspector2 = inspektor, narzędzia dla programistów, narzędzia dla deweloperów, narzędzia dla twórców witryn, devtools, dev tools
 quickactions-cmd-inspector = inspektor, narzędzia dla programistów, narzędzia dla deweloperów, narzędzia dla twórców witryn, devtools
 # Opens about:logins
 quickactions-logins2 = Zarządzaj hasłami
@@ -354,6 +388,7 @@ quickactions-print2 = Drukuj stronę
 quickactions-cmd-print = drukuj, wydrukuj
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Zapisz stronę jako PDF
+quickactions-cmd-savepdf2 = pdf, zapisz stronę
 quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Otwórz okno prywatne
@@ -366,9 +401,12 @@ quickactions-restart = Uruchom { -brand-short-name(case: "acc") } ponownie
 quickactions-cmd-restart = uruchom ponownie, ponowne uruchomienie, zrestartuj, restart
 # Opens the screenshot tool
 quickactions-screenshot3 = Wykonaj zrzut ekranu
+quickactions-cmd-screenshot2 = zrzut ekranu, wykonaj zrzut ekranu
 quickactions-cmd-screenshot = zrzut ekranu, screenshot, skrin
 # Opens about:preferences
 quickactions-settings2 = Zarządzaj ustawieniami
+# "manage" should match the corresponding command, which is “Manage settings” in English.
+quickactions-cmd-settings2 = ustawienia, preferencje, opcje, zarządzaj
 quickactions-cmd-settings = ustawienia, preferencje, opcje
 # Opens about:addons page in the themes section
 quickactions-themes = Zarządzaj motywami
@@ -378,6 +416,7 @@ quickactions-update = Uaktualnij { -brand-short-name(case: "acc") }
 quickactions-cmd-update = uaktualnij, uaktualnienie, zaktualizuj, aktualizuj, aktualizacja, apdejt
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Pokaż źródło strony
+quickactions-cmd-viewsource2 = wyświetl źródło, źródło, źródło strony
 quickactions-cmd-viewsource = pokaż źródło, źródło, wyświetl źródło
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -1164,6 +1203,15 @@ popup-notification-addon-install-unsigned =
     .value = (niezweryfikowany)
 popup-notification-xpinstall-prompt-learn-more = Więcej informacji o bezpiecznym instalowaniu dodatków
 popup-notification-xpinstall-prompt-block-url = Szczegóły
+# Note: Access key is set to p to match "private" in the corresponding localized label.
+popup-notification-addon-privatebrowsing-checkbox2 =
+    .label = To rozszerzenie może działać w oknach prywatnych
+    .accesskey = p
+# This string is similar to `webext-perms-description-data-long-technicalAndInteraction`
+# but it is used in the install prompt, and it needs an access key.
+popup-notification-addon-technical-and-interaction-checkbox =
+    .label = Udostępniaj dane techniczne i o interakcjach autorom rozszerzenia
+    .accesskey = U
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
     .label = Działanie w oknach prywatnych
@@ -1224,3 +1272,7 @@ file-picker-crashed-save-nowhere = Okno wyboru pliku systemu Windows uległo awa
 file-picker-crashed-show-in-folder =
     .label = Pokaż w folderze
     .accessKey = P
+
+## Onboarding Finish Setup checklist
+
+onboarding-checklist-button-label = Dokończ konfigurację

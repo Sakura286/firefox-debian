@@ -263,6 +263,10 @@ preferences-web-appearance-choice-input-dark =
     .aria-description = { preferences-web-appearance-choice-tooltip-dark.title }
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
+preferences-web-appearance-override-warning3 =
+    .message = Uw instellingen voor contrastregeling hebben voorrang op het uiterlijk van de website.
+# This can appear when using windows HCM or "Override colors: always" without
+# system colors.
 preferences-web-appearance-override-warning = Uw kleurselecties hebben voorrang op het uiterlijk van de website. <a data-l10n-name="colors-link">Kleuren beheren</a>
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
@@ -645,6 +649,8 @@ home-prefs-weather-header =
     .label = Weer
 home-prefs-weather-description = De weersverwachting van vandaag in een oogopslag.
 home-prefs-weather-learn-more-link = Meer info
+home-prefs-mission-message = Onze sponsors steunen onze missie om een beter web te bouwen
+home-prefs-mission-message-learn-more-link = Lees hier hoe
 # Variables:
 #   $num (number) - Number of rows displayed
 home-prefs-sections-rows-option =
@@ -721,6 +727,9 @@ search-keyword-warning-title = Dubbel sleutelwoord
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = U hebt een sleutelwoord gekozen dat momenteel wordt gebruikt door ‘{ $name }’. Kies een ander.
 search-keyword-warning-bookmark = U hebt een sleutelwoord gekozen dat momenteel wordt gebruikt door een bladwijzer. Kies een ander.
+remove-engine-confirmation = Weet u zeker dat u deze zoekmachine wilt verwijderen?
+remove-engine-remove = Verwijderen
+remove-addon-engine-alert = Verwijder de geassocieerde add-on om deze zoekmachine te verwijderen.
 
 ## Containers Section
 

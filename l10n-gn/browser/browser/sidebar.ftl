@@ -69,9 +69,6 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Emyasãi tenda yke embohasávo anguja’i
-expand-on-hover-message =
-    .heading = Og̃uahẽmbotáma tuichavétaha embohasávo anguja’i
-    .message = Og̃uahẽmbotaitéma ñemyasãi embohasávo anguja’i púnta hi’ári
 
 ## Labels for sidebar context menu items
 
@@ -81,10 +78,16 @@ sidebar-context-menu-remove-extension =
     .label = Emboguete jepysokue
 sidebar-context-menu-report-extension =
     .label = Marandu’i pukukue
+sidebar-context-menu-open-in-tab =
+    .label = Embojuruja tendayke pyahúpe
+sidebar-context-menu-open-in-container-tab =
+    .label = Embojuruja tendayke pyahu mbyatyhápe
 sidebar-context-menu-open-in-window =
     .label = Eike Ovetã Pyahúpe
 sidebar-context-menu-open-in-private-window =
     .label = Eike Ovetã Ñemigua Pyahúpe
+sidebar-context-menu-forget-site =
+    .label = Emboguepa mba’ekuaarã ñanduti roguégui…
 sidebar-context-menu-bookmark-tab =
     .label = Embojuaju kuatiarogue techaukaháre…
 sidebar-context-menu-copy-link =
@@ -104,6 +107,10 @@ sidebar-context-menu-close-remote-tab =
 
 sidebar-history-context-menu-delete-page =
     .label = Emboguete tembiasakuégui
+sidebar-history-context-menu-delete-page-2 =
+    .label = Emboguete tembiasakue kuatiaroguégui
+sidebar-history-context-menu-bookmark-page =
+    .label = Embojuaju kuatiarogue techaukaháre…
 
 ## Labels for sidebar menu items.
 

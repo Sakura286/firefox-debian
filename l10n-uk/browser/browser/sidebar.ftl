@@ -31,6 +31,15 @@ sidebar-history-sort-by-site =
     .label = Сортувати за сайтом
 sidebar-history-clear =
     .label = Стерти історію
+sidebar-history-sort-by-heading = Сортувати:
+sidebar-history-sort-option-date =
+    .label = За датою
+sidebar-history-sort-option-site =
+    .label = За сайтом
+sidebar-history-sort-option-date-and-site =
+    .label = За датою і сайтом
+sidebar-history-sort-option-last-visited =
+    .label = За останнім відвідуванням
 
 ## Labels for sidebar search
 
@@ -60,9 +69,6 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Розгортати бічну панель при наведенні
-expand-on-hover-message =
-    .heading = Незабаром з'явиться розкриття при наведенні
-    .message = У майбутньому оновленні ви зможете розгортати бічну панель, навівши на неї курсор.
 
 ## Labels for sidebar context menu items
 
@@ -72,10 +78,16 @@ sidebar-context-menu-remove-extension =
     .label = Вилучити розширення
 sidebar-context-menu-report-extension =
     .label = Поскаржитись на розширення
+sidebar-context-menu-open-in-tab =
+    .label = Відкрити в новій вкладці
+sidebar-context-menu-open-in-container-tab =
+    .label = Відкрити в новій вкладці контейнера
 sidebar-context-menu-open-in-window =
     .label = Відкрити в новому вікні
 sidebar-context-menu-open-in-private-window =
     .label = Відкрити в приватному вікні
+sidebar-context-menu-forget-site =
+    .label = Очистити всі дані для вебсайту…
 sidebar-context-menu-bookmark-tab =
     .label = Додати вкладку до закладок…
 sidebar-context-menu-copy-link =
@@ -95,6 +107,10 @@ sidebar-context-menu-close-remote-tab =
 
 sidebar-history-context-menu-delete-page =
     .label = Видалити з історії
+sidebar-history-context-menu-delete-page-2 =
+    .label = Видалити сторінку з історії
+sidebar-history-context-menu-bookmark-page =
+    .label = Додати сторінку до закладок…
 
 ## Labels for sidebar menu items.
 

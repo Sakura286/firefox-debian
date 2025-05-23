@@ -98,8 +98,6 @@ genai-header-close-button =
     .title = Zapri
 genai-provider-view-details =
     .label = Podrobnosti klepetalnika
-genai-provider-about-chatbots =
-    .label = O teh klepetalnikih
 genai-options-reload-generic =
     .label = Ponovno naloži UI-klepetalnik
 # $provider (string) - name of the provider
@@ -115,8 +113,11 @@ genai-options-about-chatbot =
 ## Chatbot onboarding
 
 genai-onboarding-header = Povzemajte, razmišljajte in drugo med brskanjem
+genai-onboarding-choose-header = Izberite UI-klepetalnik, ki ga želite uporabljati v stranski vrstici { -brand-short-name(sklon: "rodilnik") }
 # "Switch anytime" refers to allowing the user to switch to a different chatbot.
 genai-onboarding-description = Izberite UI-klepetalnik, ki ga želite uporabiti v stranski vrstici { -brand-short-name(sklon: "rodilnik") }. Ko ga izberete, bomo prikazali podrobnosti o klepetalniku. Preklopite kadarkoli. <a data-l10n-name="learn-more">Več o tem</a>
+# "Switch anytime" refers to allowing the user to switch to a different chatbot.
+genai-onboarding-choose-description = Preklopite kadarkoli. Za pomoč pri izbiri <a data-l10n-name="learn-more">preberite več o posameznem klepetalniku</a>.
 genai-onboarding-primary = Nadaljuj
 genai-onboarding-secondary = Zapri
 genai-onboarding-claude-tooltip =
@@ -140,6 +141,9 @@ genai-onboarding-lechat-learn = Več o Le Chat
 genai-onboarding-select-header = Izberite besedilo za prikaz predlogov
 genai-onboarding-select-description = Ko izberete besedilo, bomo predlagali pozive, ki jih lahko pošljete klepetalniku. Napišete lahko tudi svoje pozive.
 genai-onboarding-select-primary = Začni klepetati
+genai-chatbot-contextual-title = Uporabite UI-klepetalnik brez preklapljanja zavihkov
+genai-chatbot-contextual-subtitle = Vzporedno klepetajte in brskajte, ko v stransko vrstico { -brand-short-name(sklon: "rodilnik") } dodate UI-klepetalnik.
+genai-chatbot-contextual-button = Izberite klepetalnik
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -170,3 +174,20 @@ genai-model-optin-optout =
     .label = Prekliči
 genai-model-optin-cancel =
     .label = Prekliči
+
+## Link previews
+
+# ‘min’ is short for “minute”
+# ‘mins’ is short for “minutes”
+# An estimate for how long it takes to read an article,
+# expressed as a range covering both slow and fast readers.
+# Variables:
+#   $rangePlural (String): The plural category of the range, using the same set as for numbers.
+#   $range (String): The range of minutes as a localised string. Examples: "3-7", "~1".
+link-preview-reading-time =
+    { $rangePlural ->
+        [one] Čas branja: { $range } minuta
+        [two] Čas branja: { $range } minuti
+        [few] Čas branja: { $range } minute
+       *[other] Čas branja: { $range } minut
+    }

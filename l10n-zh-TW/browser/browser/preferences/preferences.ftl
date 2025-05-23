@@ -251,6 +251,10 @@ preferences-web-appearance-choice-input-dark =
     .aria-description = { preferences-web-appearance-choice-tooltip-dark.title }
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
+preferences-web-appearance-override-warning3 =
+    .message = 您選擇的對比設定會蓋過網站外觀的配色。
+# This can appear when using windows HCM or "Override colors: always" without
+# system colors.
 preferences-web-appearance-override-warning = 您選擇的配色會蓋過網站外觀的配色。<a data-l10n-name="colors-link">管理色彩</a>。
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
@@ -633,6 +637,8 @@ home-prefs-weather-header =
     .label = 天氣
 home-prefs-weather-description = 讓您一目了然今天的天氣預報
 home-prefs-weather-learn-more-link = 更多資訊
+home-prefs-mission-message = 贊助商支持我們打造出一個更好的網路環境的使命
+home-prefs-mission-message-learn-more-link = 看看是如何達成的
 # Variables:
 #   $num (number) - Number of rows displayed
 home-prefs-sections-rows-option =
@@ -709,6 +715,9 @@ search-keyword-warning-title = 關鍵字重複
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = 您選用的關鍵字目前正被「{ $name }」所使用，請另選一個。
 search-keyword-warning-bookmark = 您選用的關鍵字目前正被書籤項目所使用，請另選一個。
+remove-engine-confirmation = 您確定要刪除此搜尋引擎嗎？
+remove-engine-remove = 移除
+remove-addon-engine-alert = 若要移除此搜尋引擎，請先移除相關的附加元件。
 
 ## Containers Section
 

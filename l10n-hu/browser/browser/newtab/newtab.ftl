@@ -117,6 +117,8 @@ newtab-menu-delete-pocket = Törlés a { -pocket-brand-name }ből
 newtab-menu-archive-pocket = Archiválás a { -pocket-brand-name }ben
 newtab-menu-show-privacy-info = Támogatóink és az Ön adatvédelme
 newtab-menu-about-fakespot = A { -fakespot-brand-name } névjegye
+# Report is a verb (i.e. report issue with the content).
+newtab-menu-report = Jelentés
 newtab-menu-report-content = Tartalom jelentése
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
@@ -253,9 +255,6 @@ newtab-pocket-learn-more = További tudnivalók
 newtab-pocket-cta-button = { -pocket-brand-name } beszerzése
 newtab-pocket-cta-text = Mentse az Ön által kedvelt történeteket a { -pocket-brand-name }be, és töltse fel elméjét lebilincselő olvasnivalókkal.
 newtab-pocket-pocket-firefox-family = A { -pocket-brand-name } a { -brand-product-name } család része
-# A save to Pocket button that shows over the card thumbnail on hover.
-newtab-pocket-image =
-    .aria-label = { -pocket-brand-name }
 newtab-pocket-save = Mentés
 newtab-pocket-saved = Mentve
 
@@ -391,7 +390,6 @@ newtab-wallpaper-suspension-bridge = Fénykép egy szürke függőhídról, napk
 newtab-wallpaper-sand-dunes = Fehér homokdűnék
 newtab-wallpaper-palm-trees = Kókuszpálmák sziluettje alkonyatkor
 newtab-wallpaper-blue-flowers = Közeli fénykép kék szirmú virágokról virágzás közben
-newtab-wallpaper-forest-trees = Fák ködben
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
@@ -517,7 +515,7 @@ newtab-section-confirm-block-topic-p2 = A blokkolt témák többé nem fognak me
 #   $topic (string) - Name of topic that user is blocking
 newtab-section-block-topic-button = { $topic } blokkolása
 
-## Panel in the Customize menu section to manage followed and blocked topics
+## Strings for custom wallpaper highlight
 
 newtab-section-mangage-topics-title = Témák
 newtab-section-manage-topics-button-v2 =
@@ -530,6 +528,16 @@ newtab-custom-wallpaper-title = Itt vannak az egyéni háttérképek
 # 'Make firefox yours" means to customize or personalize
 newtab-custom-wallpaper-subtitle = Töltse fel a saját háttérképét, vagy válasszon egy egyéni háttérszínt, hogy a { -brand-product-name } a sajátja legyen.
 newtab-custom-wallpaper-cta = Próbálja ki
+
+## Strings for download mobile highlight
+
+newtab-download-mobile-highlight-title = Töltse le a mobilos { -brand-product-name }ot
+# "Scan the code" refers to scanning the QR code that appears above the body text that leads to Firefox for mobile download.
+newtab-download-mobile-highlight-body-variant-a = Olvassa le a kódot, hogy biztonságosan böngésszen útközben.
+newtab-download-mobile-highlight-body-variant-b = Folytassa ott, ahol abbahagyta, és szinkronizálja lapjait, jelszavait és egyebeit.
+newtab-download-mobile-highlight-body-variant-c = Tudta, hogy magával viheti a { -brand-product-name }ot? Ugyanaz a böngésző. A zsebében.
+newtab-download-mobile-highlight-image =
+    .aria-label = QR-kód a mobilos { -brand-product-name } letöltéséhez
 
 ## Strings for reporting ads and content
 
@@ -551,5 +559,5 @@ newtab-report-content-spam-misleading =
     .label = Kéretlen vagy félrevezető
 newtab-report-cancel = Mégse
 newtab-report-submit = Elküldés
-newtab-toast-thanks-for-feedback =
-    .message = Köszönjük a visszajelzését.
+newtab-toast-thanks-for-reporting =
+    .message = Köszönjük, hogy bejelentette.

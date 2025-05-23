@@ -312,6 +312,12 @@ discopane-notice-recommendations2 =
         Některá z těchto doporučení se zobrazují na základě informací o ostatních
         vámi nainstalovaných rozšíření, nastavení profilu a statistik o používání.
 discopane-notice-learn-more = Zjistit více
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = Vaše palety barev byly odstraněny.
+    .message = { -brand-product-name } aktualizoval svoji kolekci palet barev. Odstranili jsme staré verze z vašeho listu „Uložené motivy“. Získejte nové verze na stránce doplňků.
+colorway-removal-notice-learn-more = Zjistit více
+colorway-removal-notice-button = Získejte aktualizované palety barev
 privacy-policy = Zásady ochrany osobních údajů
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -650,3 +656,11 @@ plugins-openh264-name = Video kodek OpenH264 od společnosti Cisco Systems
 plugins-openh264-description = Tento zásuvný modul je automaticky instalován, aby tato aplikace vyhověla specifikaci WebRTC a umožnila WebRTC hovory se zařízeními, která vyžadují použití video kodeku H.264. Pro zobrazení zdrojového kódu a více informací o implementaci navštivte https://www.openh264.org/.
 plugins-widevine-name = Modul Widevine od společnosti Google pro dešifrování obsahu
 plugins-widevine-description = Tento zásuvný modul umožňuje přehrávání šifrovaných médií podle specifikace Encrypted Media Extensions. Šifrovaná média jsou typicky používána pro ochranu prémiového nebo placeného obsahu před kopírováním. Více informací o Encrypted Media Extensions najdete na adrese https://www.w3.org/TR/encrypted-media/.
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+
+addon-permissions-required-data-collection = Požadovaný sběr dat:
+addon-permissions-optional-data-collection = Volitelný sběr dat:
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = Oprávnění a data

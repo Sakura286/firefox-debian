@@ -266,6 +266,12 @@ discopane-notice-recommendations = 某些項目是根據您安裝的其他擴充
 discopane-notice-recommendations2 =
     .message = 某些項目是根據您安裝的其他擴充套件、偏好設定、使用統計推導而出的個人化建議。
 discopane-notice-learn-more = 了解更多
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = 已移除您的配色佈景主題。
+    .message = { -brand-product-name } 已更新配色收藏集。已從您的「儲存的佈景主題」清單移除舊版配色主題，請到附加元件站下載新版主題。
+colorway-removal-notice-learn-more = 更多資訊
+colorway-removal-notice-button = 下載新版配色佈景主題
 privacy-policy = 隱私權保護政策
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -536,3 +542,11 @@ plugins-openh264-name = Cisco Systems, Inc. 提供的 OpenH264 視訊解碼器
 plugins-openh264-description = 此外掛程式是由 Mozilla 自動安裝，以符合 WebRTC 規範，並讓您能夠與需要使用 H.264 視訊解碼器的裝置溝通。您可至 http://www.openh264.org/ 取得解碼器的原始碼，並了解此實作的相關資訊。
 plugins-widevine-name = Google Inc. 提供的 Widevine 內容解碼模組
 plugins-widevine-description = 此外掛程式讓您可播放相容於 Encrypted Media Extensions 規格的加密媒體內容。加密媒體內容通常用於防止複製，或是需收費的媒體內容。可到 https://www.w3.org/TR/encrypted-media/ 取得 Encrypted Media Extensions 的更多資訊。
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+
+addon-permissions-required-data-collection = 必需收集的資料：
+addon-permissions-optional-data-collection = 選擇性收集的資料：
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = 權限與資料

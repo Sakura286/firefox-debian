@@ -263,6 +263,10 @@ preferences-web-appearance-choice-input-dark =
     .aria-description = { preferences-web-appearance-choice-tooltip-dark.title }
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
+preferences-web-appearance-override-warning3 =
+    .message = As suas definições do controlo de contraste estão a sobrepor-se à aparência do site.
+# This can appear when using windows HCM or "Override colors: always" without
+# system colors.
 preferences-web-appearance-override-warning = As suas seleções de cores estão a substituir o aspeto do website. <a data-l10n-name="colors-link">Gerir cores</a>
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
@@ -645,6 +649,8 @@ home-prefs-weather-header =
     .label = Meteorologia
 home-prefs-weather-description = Um relance da previsão para hoje
 home-prefs-weather-learn-more-link = Saber mais
+home-prefs-mission-message = Os nossos patrocinadores apoiam a nossa missão para construir uma Internet melhor
+home-prefs-mission-message-learn-more-link = Descubra como
 # Variables:
 #   $num (number) - Number of rows displayed
 home-prefs-sections-rows-option =
@@ -720,7 +726,10 @@ search-keyword-warning-title = Palavra-chave duplicada
 # Variables:
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Escolheu uma palavra-chave que está atualmente a ser utilizada por “{ $name }”. Por favor, selecione outra.
-search-keyword-warning-bookmark = Escolheu uma palavra chave que está a ser utilizada por um marcador. Por favor, escolha outra.
+search-keyword-warning-bookmark = Escolheu uma palavra-chave que está a ser utilizada por um marcador. Por favor, escolha outra.
+remove-engine-confirmation = Tem a certeza de que pretende remover este motor de pesquisa?
+remove-engine-remove = Remover
+remove-addon-engine-alert = Para remover este motor de pesquisa, remova o extra associado.
 
 ## Containers Section
 

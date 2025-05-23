@@ -25,6 +25,8 @@ return-to-amo-subtitle = Тамаша, сіз { -brand-short-name } орнатт
 return-to-amo-addon-title = Енді сізге <img data-l10n-name="icon"/> <b>{ $addon-name }</b> орнатайық.
 return-to-amo-add-extension-label = Кеңейтуді қосу
 return-to-amo-add-theme-label = Теманы қосу
+return-to-amo-theme-install-complete-label = Тема орнатылды
+return-to-amo-extension-install-complete-label = Кеңейту орнатылды
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
@@ -441,6 +443,7 @@ onboarding-checklist-sign-up = Тіркеліңіз немесе тіркелг�
 
 ## Tab Groups feature onboarding strings
 
+tab-groups-onboarding-session-restore-title = Беттер топтарын осы жерден кез келген уақытта қайта ашыңыз.
 tab-groups-onboarding-dismiss = ОК
 
 ## Multi Profiles feature onboarding messages
@@ -452,5 +455,7 @@ multi-profile-callout-cta = Профиль жасау
 
 ## Desktop to Mobile Adoption feature callout strings
 
+# If translating the headline is challenging, consider using a simplified alternative as a reference: 'Sync your browsing with Firefox for mobile.'
+desktop-to-mobile-headline = Жүктеп алыңыз, синхрондаңыз және алға жүріңіз!
 dismiss-button-label = Елемеу
 sync-to-mobile-button-label = Мобильді құрылғымен синхрондау

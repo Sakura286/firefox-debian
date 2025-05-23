@@ -205,9 +205,14 @@ urlbar-result-menu-report-inaccurate-location =
     .label = Tilkynna ónákvæma staðsetningu
 urlbar-result-menu-show-less-frequently =
     .label = Sýna sjaldnar
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = Ekki sýna tillögur um veður
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Takk fyrir álit þitt
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = Takk fyrir álit þitt. Þú munt ekki lengur sjá tillögur um veðurupplýsingar.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -339,12 +344,17 @@ search-one-offs-actions =
 
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = Skoða viðbætur
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-addons3 = forritsaukar, þemu, viðbætur
 quickactions-cmd-addons2 = viðbætur
 # Opens the bookmarks library window
 quickactions-bookmarks2 = Sýsla með bókamerki
 quickactions-cmd-bookmarks = bókamerki
 # Opens a SUMO article explaining how to clear history
 quickactions-clearrecenthistory = Hreinsa nýlega ferla
+quickactions-cmd-clearrecenthistory = Hreinsa nýlega ferla, vafurferill, ferlar
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Hreinsa feril
 quickactions-cmd-clearhistory = hreinsa feril
@@ -356,11 +366,16 @@ quickactions-extensions = Sýsla með forritsauka
 quickactions-cmd-extensions = forritsaukar
 # Opens Firefox View
 quickactions-firefoxview = Opna { -firefoxview-brand-name }
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = opna { -firefoxview-brand-name }, { -firefoxview-brand-name }, opna sýn, skoða
 # Opens SUMO home page
 quickactions-help = { -brand-product-name } hjálp
 quickactions-cmd-help = hjálp, aðstoð
 # Opens the devtools web inspector
 quickactions-inspector2 = Opna forritunarverkfæri
+quickactions-cmd-inspector2 = skoðunaverkfæri, þróunartól, verkfæri fyrir forritara
 quickactions-cmd-inspector = inspector, devtools
 # Opens about:logins
 quickactions-logins2 = Sýsla með lykilorð
@@ -373,6 +388,7 @@ quickactions-print2 = Prenta síðu
 quickactions-cmd-print = prenta
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Vista síðu sem PDF
+quickactions-cmd-savepdf2 = pdf, vista síðu
 quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Opna huliðsglugga
@@ -389,6 +405,8 @@ quickactions-cmd-screenshot2 = skjámynd, taka skjámynd
 quickactions-cmd-screenshot = skjámynd
 # Opens about:preferences
 quickactions-settings2 = Sýsla með stillingar
+# "manage" should match the corresponding command, which is “Manage settings” in English.
+quickactions-cmd-settings2 = stillingar, kjörstillingar, valkostir, sýsla með, breyta
 quickactions-cmd-settings = stillingar, kjörstillingar, valkostir
 # Opens about:addons page in the themes section
 quickactions-themes = Sýsla með þemu
@@ -398,6 +416,7 @@ quickactions-update = Uppfæra { -brand-short-name }
 quickactions-cmd-update = uppfærsla
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Skoða frumkóða síðu
+quickactions-cmd-viewsource2 = skoða frumkóða, frumkóði, frumkóði síðu
 quickactions-cmd-viewsource = skoða frumkóða, frumkóði
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -594,7 +613,7 @@ urlbar-search-mode-indicator-close =
 # This placeholder is used when not in search mode and the user's default search
 # engine is unknown.
 urlbar-placeholder =
-    .placeholder = Leita eða sláðu inn veffang
+    .placeholder = Leitaðu eða settu inn vistfang
 # This placeholder is used in search mode with search engines that search the
 # entire web.
 # Variables
@@ -630,7 +649,7 @@ urlbar-placeholder-search-mode-other-actions =
 # Variables
 #  $name (String): the name of the user's default search engine
 urlbar-placeholder-with-name =
-    .placeholder = Leitaðu með { $name } eða sláðu inn vistfang
+    .placeholder = Leitaðu með { $name } eða settu inn vistfang
 # Variables
 #  $component (String): the name of the component which forces remote control.
 #    Example: "DevTools", "Marionette", "RemoteAgent".
@@ -1180,6 +1199,15 @@ popup-notification-addon-install-unsigned =
     .value = (Óstaðfest)
 popup-notification-xpinstall-prompt-learn-more = Sjáðu meira um að setja upp viðbætur á öruggan hátt
 popup-notification-xpinstall-prompt-block-url = Sjá nánar
+# Note: Access key is set to p to match "private" in the corresponding localized label.
+popup-notification-addon-privatebrowsing-checkbox2 =
+    .label = Leyfa forritsaukum að keyra í huliðsgluggum
+    .accesskey = y
+# This string is similar to `webext-perms-description-data-long-technicalAndInteraction`
+# but it is used in the install prompt, and it needs an access key.
+popup-notification-addon-technical-and-interaction-checkbox =
+    .label = Deildu tæknilegum gögnum og gagnvirknigögnum með höfundi forritsaukans
+    .accesskey = k
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
     .label = Keyra í huliðsgluggum
@@ -1234,3 +1262,7 @@ file-picker-crashed-save-nowhere = Windows-skráaglugginn hefur hrunið. Engin s
 file-picker-crashed-show-in-folder =
     .label = Sýna í möppu
     .accessKey = m
+
+## Onboarding Finish Setup checklist
+
+onboarding-checklist-button-label = Ljúka uppsetningu

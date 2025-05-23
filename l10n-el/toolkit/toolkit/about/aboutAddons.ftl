@@ -279,6 +279,15 @@ discopane-notice-recommendations2 =
         Μερικές από αυτές τις προτάσεις είναι εξατομικευμένες. Βασίζονται σε άλλες
         επεκτάσεις που έχετε εγκαταστήσει, σε προτιμήσεις προφίλ και σε στατιστικά χρήσης.
 discopane-notice-learn-more = Μάθετε περισσότερα
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = Τα θέματα χρωματικών συνδυασμών σας αφαιρέθηκαν.
+    .message =
+        Το { -brand-product-name } ενημέρωσε τη συλλογή χρωματικών συνδυασμών του.
+        Αφαιρέσαμε τις παλιές εκδόσεις από τη λίστα «Αποθηκευμένα θέματα». Λάβετε τις
+        νέες εκδόσεις από τον ιστότοπο των προσθέτων.
+colorway-removal-notice-learn-more = Μάθετε περισσότερα
+colorway-removal-notice-button = Αποκτήστε τα νέα θέματα χρωματικών συνδυασμών
 privacy-policy = Πολιτική απορρήτου
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -307,6 +316,17 @@ discopane-intro2 =
     του { -brand-product-name } και πολλά άλλα. Αυτά τα μικρά προγράμματα αναπτύσσονται συνήθως από
     τρίτους δημιουργούς. Ακολουθεί μια συλλογή από <a data-l10n-name="learn-more-trigger">προτάσεις</a> του { -brand-product-name }
     για μέγιστη ασφάλεια, παραγωγικότητα και λειτουργικότητα.
+# Explanatory introduction to the list of recommended add-ons. The action word
+# ("recommends") in the final sentence is a link to external documentation.
+# We hard code "Firefox" because we do not want to imply that a Firefox fork is
+# making this recommendation.
+discopane-intro3 =
+    Οι επεκτάσεις και τα θέματα σάς επιτρέπουν να προσαρμόσετε το { -brand-product-name }. Μπορούν να
+    αναβαθμίσουν την ιδιωτικότητα, να ενισχύσουν την παραγωγικότητα, να βελτιώσουν την αναπαραγωγή
+    πολυμέσων, να αλλάξουν την εμφάνιση του { -brand-product-name } και πολλά ακόμα. Αυτά τα μικρά
+    προγράμματα αναπτύσσονται συνήθως από τρίτους δημιουργούς. Ακολουθεί μια συλλογή από
+    <a data-l10n-name="learn-more-trigger">προτάσεις</a> του Firefox για απαράμιλλη
+    ασφάλεια, επιδόσεις και λειτουργικότητα.
 
 ## Add-on actions
 
@@ -442,8 +462,22 @@ addon-badge-recommended3 =
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
     .title = Επίσημη επέκταση από τη Mozilla. Πληροί τα πρότυπα ασφαλείας και επιδόσεων
+# This string needs to work in the context of other forks that are not Firefox
+# or built by Mozilla. In particular, we do not want to imply that an
+# organisation other than Mozilla or the Firefox team are performing the
+# security or performance reviews. As such, we avoid personalising language
+# like the words "our" or "we".
+addon-badge-verified4 =
+    .title = Αυτή η επέκταση έχει ελεγχθεί και πληροί τα πρότυπα ασφαλείας και επιδόσεων
 addon-badge-verified3 =
     .title = Αυτή η επέκταση έχει ελεγχθεί και πληροί τα πρότυπα ασφαλείας και επιδόσεών μας
+# This string needs to work in the context of other forks that are not Firefox
+# or built by Mozilla. In particular, we do not want to imply that an
+# organisation other than Mozilla or the Firefox team are making the
+# recommendation. As such, we hard code "Firefox" and avoid personalising
+# language like the words "our" or "we".
+addon-badge-recommended4 =
+    .title = Το Firefox προτείνει μόνο τις επεκτάσεις που πληρούν τα πρότυπα ασφαλείας και επιδόσεων
 
 ##
 
@@ -536,3 +570,11 @@ plugins-openh264-name = Κωδικοποιητής βίντεο OpenH264 από 
 plugins-openh264-description = Αυτό το άρθρωμα εγκαθίσταται αυτόματα από τη Mozilla για τη συμμόρφωση με τις προδιαγραφές WebRTC και την ενεργοποίηση κλήσεων WebRTC με συσκευές που απαιτούν την κωδικοποίηση βίντεο H.264. Επισκεφθείτε το http://www.openh264.org/ για να δείτε τον πηγαίο κώδικα του κωδικοποιητή και για να μάθετε περισσότερα σχετικά με την υλοποίηση.
 plugins-widevine-name = Πρόσθετο αποκρυπτογράφησης περιεχομένου Widevine από την Google Inc.
 plugins-widevine-description = Αυτό το άρθρωμα ενεργοποιεί την αναπαραγωγή κρυπτογραφημένων πολυμέσων σύμφωνα με τις προδιαγραφές Encrypted Media Extensions. Τα κρυπτογραφημένα πολυμέσα χρησιμοποιούνται συνήθως από ιστοτόπους για προστασία ενάντια στην αντιγραφή προνομιακού περιεχομένου πολυμέσων. Επισκεφθείτε το https://www.w3.org/TR/encrypted-media/ για περισσότερες πληροφορίες σχετικά με το Encrypted Media Extensions.
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+
+addon-permissions-required-data-collection = Συλλογή υποχρεωτικών δεδομένων:
+addon-permissions-optional-data-collection = Συλλογή προαιρετικών δεδομένων:
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = Δικαιώματα και δεδομένα

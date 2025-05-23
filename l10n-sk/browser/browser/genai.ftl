@@ -98,8 +98,6 @@ genai-header-close-button =
     .title = Zavrieť
 genai-provider-view-details =
     .label = Zobraziť podrobnosti o chatbotovi
-genai-provider-about-chatbots =
-    .label = O týchto chatbotoch
 genai-options-reload-generic =
     .label = Znova načítať AI chatbota
 # $provider (string) - name of the provider
@@ -143,6 +141,9 @@ genai-onboarding-lechat-learn = Ďalšie informácie o Le Chat
 genai-onboarding-select-header = Ak chcete zobraziť návrhy, vyberte text
 genai-onboarding-select-description = Keď vyberiete text, navrhneme vám výzvy, ktoré môžete poslať chatbotovi. Môžete tiež napísať svoje vlastné výzvy.
 genai-onboarding-select-primary = Začnite četovať
+genai-chatbot-contextual-title = Používajte chatbota s umelou inteligenciou bez prepínania kariet
+genai-chatbot-contextual-subtitle = Chatujte a prehliadajte web vedľa seba tak, že si do bočného panela { -brand-short-name(case: "gen") } pridáte chatbota s umelou inteligenciou.
+genai-chatbot-contextual-button = Vyberte si chatbota
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -173,3 +174,20 @@ genai-model-optin-optout =
     .label = Zrušiť
 genai-model-optin-cancel =
     .label = Zrušiť
+
+## Link previews
+
+# ‘min’ is short for “minute”
+# ‘mins’ is short for “minutes”
+# An estimate for how long it takes to read an article,
+# expressed as a range covering both slow and fast readers.
+# Variables:
+#   $rangePlural (String): The plural category of the range, using the same set as for numbers.
+#   $range (String): The range of minutes as a localised string. Examples: "3-7", "~1".
+link-preview-reading-time =
+    { $rangePlural ->
+        [one] Čas čítania: { $range } minúta
+        [few] Čas čítania: { $range } minúty
+        [many] Čas čítania: { $range } minút
+       *[other] Čas čítania: { $range } minút
+    }

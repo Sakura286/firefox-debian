@@ -344,6 +344,10 @@ search-one-offs-actions =
 
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = Ehecha Moĩmbaha
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-addons3 = jepysokue, téma, tembiporu’i, tembiporu’ikuéra
 quickactions-cmd-addons2 = moĩmbaha
 # Opens the bookmarks library window
 quickactions-bookmarks2 = Eñangareko techaukaháre
@@ -384,6 +388,7 @@ quickactions-print2 = Emonguatia kuatiarogue
 quickactions-cmd-print = Mbokuatia
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Eñongatu kuatiarogue PDF ramo
+quickactions-cmd-savepdf2 = pdf, eñongatu kuatiarogue
 quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Embojuruja ovetã ñemi
@@ -400,6 +405,8 @@ quickactions-cmd-screenshot2 = mba’erechaha japyhy, ejapyhy mba’erechaha
 quickactions-cmd-screenshot = Ta’ãnga japyhy
 # Opens about:preferences
 quickactions-settings2 = Eñangareko ehayhuvévare
+# "manage" should match the corresponding command, which is “Manage settings” in English.
+quickactions-cmd-settings2 = ñemboheko, guerohory, poravorã, ñangareko
 quickactions-cmd-settings = moĩporã, guerohoryvéva, poravorã
 # Opens about:addons page in the themes section
 quickactions-themes = Eñangareko témare
@@ -1190,6 +1197,15 @@ popup-notification-addon-install-unsigned =
     .value = (Ndojehechajeýiva)
 popup-notification-xpinstall-prompt-learn-more = Eñemomaranduve mba’éichapa emohendáta moĩmbaha tekorosãkuápe
 popup-notification-xpinstall-prompt-block-url = Mba’emimi jehechauka
+# Note: Access key is set to p to match "private" in the corresponding localized label.
+popup-notification-addon-privatebrowsing-checkbox2 =
+    .label = Emoneĩ upe jepysokue toku’e tendayke ñemiguápe
+    .accesskey = p
+# This string is similar to `webext-perms-description-data-long-technicalAndInteraction`
+# but it is used in the install prompt, and it needs an access key.
+popup-notification-addon-technical-and-interaction-checkbox =
+    .label = Emoherakuã mba’ekuaarã aporekogua ha ñomongeta jepysokue mboguatahára ndive
+    .accesskey = S
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
     .label = Emongu’e Windows ñemiguápe
@@ -1244,3 +1260,7 @@ file-picker-crashed-save-nowhere = Marandurenda ñemongetaha Windows ndoikói. N
 file-picker-crashed-show-in-folder =
     .label = Ehechauka ñongatuhápe
     .accessKey = F
+
+## Onboarding Finish Setup checklist
+
+onboarding-checklist-button-label = Emohu’ã ñemboheko

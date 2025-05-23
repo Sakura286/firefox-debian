@@ -92,6 +92,18 @@ bookmarks-toolbar-callout-2b-primary-button-label = Mantieni aperta
 # Reverts the bookmarks toolbar to the default setting
 bookmarks-toolbar-callout-2b-secondary-button-label = No grazie
 
+## Perplexity callout strings
+
+perplexity-callout-theme-1-title = Hai bisogno della risposta giusta, subito?
+perplexity-callout-theme-2-title = Prova Perplexity: un nuovo modo per cercare
+perplexity-callout-theme-1-subtitle-1 = Prova Perplexity. Sceglilo dal pulsante di ricerca quando vuoi risposte complete, fonti incluse.
+perplexity-callout-theme-1-subtitle-2 = Fai domande. Ottieni risposte risposte complete con fonti ben documentate. Per provare Perplexity, selezionalo dal pulsante di ricerca.
+perplexity-callout-theme-2-subtitle-1 = Chiedi a Perplexity. Riceverai risposte complete, fonti incluse.
+perplexity-callout-theme-2-subtitle-2 = Fai domande. Ottieni risposte complete con fonti ben documentate.
+perplexity-callout-primary-label = Chiedi a Perplexity
+perplexity-callout-secondary-label-1 = Chiudi
+perplexity-callout-secondary-label-2 = OK
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Mostra i titoli delle schede nella barra laterale
@@ -163,3 +175,4 @@ actions-callout-title = Completa le attività più comuni o accedi alle impostaz
 # "clear" - quickactions-cmd-clearrecenthistory
 # When localizing, ensure the translations match to ensure the action button appears as expected.
 actions-callout-subtitle = Prova a digitare un’azione come “stampa” per stampare una pagina o “cancella” per cancellare la cronologia.
+

@@ -18,6 +18,9 @@ cert-error-trust-signature-algorithm-disabled = Aselkin d araɣelsan acku ittuzm
 cert-error-trust-expired-issuer = Aselkin d araqelsan acku aselkin n ubadu it-id-yefkan izri.
 cert-error-trust-self-signed = Aselkin-agi d aranelkan acku d uzmilman.
 cert-error-trust-symantec = Iselkinen id-ssufuɣen GeoTrust, RapidSSL, Symantec, Thawte, akked VeriSign uɣalen ttwaḥsaben d araɣelsanen acku iduba n iselkinen-agi ur sawḍen ara ad ḍefren insayen n tɣellist.
+# Variables:
+#   $hostname (string) - Hostname of the website with cert error.
+cert-error-revoked = Ismal web sssebganen-d timagit-nsen s yiselkinen. { -brand-short-name } ur yumin ara asmel { $hostname }  acku yesseqdac aselkin yettwagedlen.
 cert-error-untrusted-default = Aselkin-agi ur d yusi ara seg uɣbalu anelkan.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -68,6 +71,7 @@ open-in-new-window-for-csp-or-xfo-error = Ldi asmel deg usfaylu amaynut
 # Variables:
 #   $hostname (string) - Hostname of the website blocked by csp or xfo error.
 csp-xfo-blocked-long-desc = Akken ad tḥarzeḍ taɣellist-inek, { $hostname } ur isirig ara i { -brand-short-name } ad d-yesken asebter ma yella i isuleɣ-it usmel-nniḍen. Akken ad twaliḍ asebter-a, ilaq-ak ad t-teldiḍ deg usfaylu-nniḍen.
+fp-certerror-view-certificate-link = Sken aselkin n usmel
 fp-certerror-return-to-previous-page-recommended-button = Uɣal ɣer deffir (Yelha)
 # Variables:
 #   $error (string) - NSS error code string that specifies type of cert error. e.g. unknown issuer, invalid cert, etc.
@@ -85,6 +89,7 @@ deniedPortAccess-title = Tansa-yagi tegdel
 # "Hmm" is a sound made when considering or puzzling over something.
 # You don't have to include it in your translation if your language does not have a written word like this.
 dnsNotFound-title = Hmm. Nesɛa uguren akken ad naf asmel.
+internet-connection-offline-title = Yettban yella wugur akked tuqqna-k Internet.
 dns-not-found-trr-only-title2 = Yezmer ad yili wugur n tɣellist lawan n uṣeggem n taɣult-a
 dns-not-found-native-fallback-title2 = Yezmer ad yili wugur n tɣellist lawan n uṣeggem n taɣult-a
 fileNotFound-title = Ulac afaylu
@@ -101,6 +106,8 @@ contentEncodingError-title = Tuccḍa n usettengel n ugbur
 unsafeContentType-title = Tawsit n ufaylu aranelkan
 netReset-title = Tuqqna tettuwennez tikelt nniḍen.
 netTimeout-title = Tanzagt n uraǧu tezri
+httpErrorPage-title = Waqil yella wugur deg usmel-a
+serverError-title = Waqil yella wugur deg usmel-a
 unknownProtocolFound-title = Ur nessin ara tansa
 proxyConnectFailure-title = Aqeddac apṛuksi yugi tuqqniwin.
 proxyResolveFailure-title = Aqeddac apṛuksi ulac-it
@@ -120,7 +127,13 @@ certerror-mitm-title = Aseɣzan ad yini i { -brand-short-name } ɣef tuqqna taɣ
 
 ## Felt Privacy V1 Strings
 
+fp-certerror-body-title = Ḥader. Yella wayen ur nteddu ara akken ilaq.
+fp-certerror-what-can-you-do = D acu i tzemreḍ ad txedmeḍ i waya?
+fp-certerror-advanced-title = Talqayt
+fp-certerror-advanced-button = Talqayt
+fp-certerror-hide-advanced-button = Ffer talqayt
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
 
+fp-certerror-override-exception-button = Kemmel ɣer { $hostname } (Yella imihi)

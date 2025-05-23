@@ -69,9 +69,6 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = 마우스를 올려서 사이드바 펼치기
-expand-on-hover-message =
-    .heading = 마우스를 올려서 펼치기 기능 곧 제공 예정
-    .message = 향후 업데이트에서는 마우스를 올려서 사이드바를 펼칠 수 있습니다.
 
 ## Labels for sidebar context menu items
 
@@ -81,10 +78,16 @@ sidebar-context-menu-remove-extension =
     .label = 확장 기능 제거
 sidebar-context-menu-report-extension =
     .label = 확장 기능 신고
+sidebar-context-menu-open-in-tab =
+    .label = 새 탭에서 열기
+sidebar-context-menu-open-in-container-tab =
+    .label = 새 컨테이너 탭에서 열기
 sidebar-context-menu-open-in-window =
     .label = 새 창에서 열기
 sidebar-context-menu-open-in-private-window =
     .label = 새 사생활 보호 창에서 열기
+sidebar-context-menu-forget-site =
+    .label = 웹 사이트의 모든 데이터 지우기…
 sidebar-context-menu-bookmark-tab =
     .label = 탭 북마크…
 sidebar-context-menu-copy-link =
@@ -104,6 +107,10 @@ sidebar-context-menu-close-remote-tab =
 
 sidebar-history-context-menu-delete-page =
     .label = 기록에서 삭제
+sidebar-history-context-menu-delete-page-2 =
+    .label = 기록에서 페이지 삭제
+sidebar-history-context-menu-bookmark-page =
+    .label = 페이지 북마크…
 
 ## Labels for sidebar menu items.
 

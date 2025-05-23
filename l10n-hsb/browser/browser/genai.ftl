@@ -98,8 +98,6 @@ genai-header-close-button =
     .title = Začinić
 genai-provider-view-details =
     .label = Podrobnosće chatoweho bota pokazać
-genai-provider-about-chatbots =
-    .label = Wo tutych chatowych botach
 genai-options-reload-generic =
     .label = Chatowy bot KI znowa začitać
 # $provider (string) - name of the provider
@@ -143,6 +141,9 @@ genai-onboarding-lechat-learn = Zhońće wjace wo Le Chat
 genai-onboarding-select-header = Wubjerće tekst, zo byšće namjety widźał
 genai-onboarding-select-description = Hdyž tekst wuběraće, namjetujemy wam namołwy, kotrež móžeće na chatowy bot pósłać. Móžeće tež do swójskich namołwow pisać.
 genai-onboarding-select-primary = Chattować započeć
+genai-chatbot-contextual-title = Wužiwajće chatbot KI, bjeztoho zo byšće rajtarki přepinał
+genai-chatbot-contextual-subtitle = Chattujće a přehladujće bok po boku, hdyž chatbox KI w bócnicy { -brand-short-name } přidawaće.
+genai-chatbot-contextual-button = Wubjerće chatbot
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -173,3 +174,20 @@ genai-model-optin-optout =
     .label = Přetorhnyć
 genai-model-optin-cancel =
     .label = Přetorhnyć
+
+## Link previews
+
+# ‘min’ is short for “minute”
+# ‘mins’ is short for “minutes”
+# An estimate for how long it takes to read an article,
+# expressed as a range covering both slow and fast readers.
+# Variables:
+#   $rangePlural (String): The plural category of the range, using the same set as for numbers.
+#   $range (String): The range of minutes as a localised string. Examples: "3-7", "~1".
+link-preview-reading-time =
+    { $rangePlural ->
+        [one] { $range } mjeńšina čitanskeho časa
+        [two] { $range } mjeńšinje čitanskeho časa
+        [few] { $range } mjeńšiny čitanskeho časa
+       *[other] { $range } mjeńšin čitanskeho časa
+    }

@@ -66,6 +66,44 @@ split-dismiss-button-manage-settings-option =
 split-dismiss-button-default-label =
     .title = სხვა პარამეტრები
 
+## Login Status Advisory Callout (points to the account icon)
+
+# The 'account icon' is the toolbar button with a 'profile' icon of a human
+# head/shoulders. It's for dealing with your Mozilla account. When hovering the
+# icon, the tooltip says 'Account'.
+login-status-advisory-title = გამოსული ხართ. შესასვლელად დაწკაპეთ ანგარიშის ხატულას.
+
+## Bookmarks toolbar callout strings
+
+bookmarks-toolbar-callout-1-title = დაემატოს ეს საიტი თქვენი სანიშნების ზოლზე?
+bookmarks-toolbar-callout-1-subtitle = თქვენი სანიშნი შეინახება მისამართების ველის ქვეშ სწრაფი წვდომისთვის.
+bookmarks-toolbar-callout-1-primary-button-label = სანიშნის დამატება
+bookmarks-toolbar-callout-1-secondary-button-label = არა, გმადლობთ
+# Visible if user adds a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2a-title = იოლად დაამატეთ სხვა სანიშნებიც
+bookmarks-toolbar-callout-2a-subtitle = შეგიძლიათ ჩავლებით გადმოიტანოთ ჩანართები და განათავსოთ აქ რჩეული საიტების ხელმისაწვდომობისთვის.
+bookmarks-toolbar-callout-2a-primary-button-label = გასაგებია
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2a-secondary-button-label = ხელსაწყოთა ზოლის დამალვა
+# Visible if user declines to add a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2b-title = დარჩეს სანიშნების ზოლი?
+bookmarks-toolbar-callout-2b-subtitle = შეგიძლიათ დაამატოთ ხშირად მონახულებული სხვა საიტებიც. ჩავლებით გადმოიტანეთ ჩანართები და განათავსეთ აქ რჩეული საიტების ხელმისაწვდომობისთვის.
+bookmarks-toolbar-callout-2b-primary-button-label = დარჩეს
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2b-secondary-button-label = არა, გმადლობთ
+
+## Perplexity callout strings
+
+perplexity-callout-theme-1-title = გესაჭიროებათ მართებული პასუხი დაუყოვნებლივ?
+perplexity-callout-theme-2-title = გამოცადეთ Perplexity: ძიების ახალი საშუალება
+perplexity-callout-theme-1-subtitle-1 = მოსინჯეთ Perplexity. აირჩიეთ ძიების ღილაკიდან, როცა გსურთ სრული პასუხები წყაროების დართვით.
+perplexity-callout-theme-1-subtitle-2 = დასვით კითხვები. მიიღეთ სრული, წყაროებით გამყარებული პასუხები. Perplexity რომ გამოცადოთ, უნდა აირჩიოთ ძიების ღილაკიდან.
+perplexity-callout-theme-2-subtitle-1 = ჰკითხეთ და გიპასუხებთ Perplexity. თქვენ მიიღებთ სრულყოფილ ახსნას წყაროების დართვით.
+perplexity-callout-theme-2-subtitle-2 = დასვით კითხვები. მიიღეთ სრული, წყაროებით გამყარებული პასუხები.
+perplexity-callout-primary-label = გიპასუხებთ Perplexity
+perplexity-callout-secondary-label-1 = აცილება
+perplexity-callout-secondary-label-2 = გასაგებია
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = ჩანართების სათაურების ჩვენება გვერდით ზოლზე

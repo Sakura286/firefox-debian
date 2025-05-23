@@ -27,6 +27,15 @@ sidebar-history-sort-by-site =
     .label = Sortuj według witryn
 sidebar-history-clear =
     .label = Wyczyść historię
+sidebar-history-sort-by-heading = Sortuj według:
+sidebar-history-sort-option-date =
+    .label = Data
+sidebar-history-sort-option-site =
+    .label = Witryna
+sidebar-history-sort-option-date-and-site =
+    .label = Data i witryna
+sidebar-history-sort-option-last-visited =
+    .label = Ostatnio odwiedzane
 
 ## Labels for sidebar search
 
@@ -56,9 +65,6 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Rozwijaj panel boczny po najechaniu kursorem
-expand-on-hover-message =
-    .heading = Rozwijanie panelu po najechaniu kursorem już niedługo
-    .message = Przyszła aktualizacja umożliwi rozwijanie panelu bocznego po najechaniu kursorem.
 
 ## Labels for sidebar context menu items
 
@@ -68,10 +74,16 @@ sidebar-context-menu-remove-extension =
     .label = Usuń rozszerzenie
 sidebar-context-menu-report-extension =
     .label = Zgłoś rozszerzenie
+sidebar-context-menu-open-in-tab =
+    .label = Otwórz w nowej karcie
+sidebar-context-menu-open-in-container-tab =
+    .label = Otwórz w nowej karcie z kontekstem
 sidebar-context-menu-open-in-window =
     .label = Otwórz w nowym oknie
 sidebar-context-menu-open-in-private-window =
     .label = Otwórz w nowym oknie prywatnym
+sidebar-context-menu-forget-site =
+    .label = Usuń wszystkie dane witryny…
 sidebar-context-menu-bookmark-tab =
     .label = Dodaj zakładkę do karty…
 sidebar-context-menu-copy-link =
@@ -91,6 +103,10 @@ sidebar-context-menu-close-remote-tab =
 
 sidebar-history-context-menu-delete-page =
     .label = Usuń z historii
+sidebar-history-context-menu-delete-page-2 =
+    .label = Usuń stronę z historii
+sidebar-history-context-menu-bookmark-page =
+    .label = Dodaj zakładkę do tej strony…
 
 ## Labels for sidebar menu items.
 

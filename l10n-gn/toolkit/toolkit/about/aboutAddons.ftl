@@ -271,6 +271,15 @@ discopane-notice-recommendations = Heta ko’ã ñe’ẽporã ha’e ñemomba�
 discopane-notice-recommendations2 =
     .message = Heta ko’ã ñe’ẽporã ha’e ñemomba’epyre. Ojehecha ambue jepysokue ñemohendapyre, ne mba’ete erohoryvéva ha ijeporukue.
 discopane-notice-learn-more = Kuaave
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = Ne téma sa’y ojueheguáva oñemboguéma.
+    .message =
+        { -brand-product-name } ombohekopyahu isa’y ojueheguáva. Romboguéma
+        umi oĩva’ekue "Téma ñongatupyre" rysýi. Eporandu umi apopy ipyahuvéva rehe
+        tembiporu’i tembiporu’i ñanduti roguépe.
+colorway-removal-notice-learn-more = Eikuaave
+colorway-removal-notice-button = Ereko téma sa’y ojuehegua ag̃agua rehegua
 privacy-policy = Temiñemi porureko
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -426,8 +435,22 @@ addon-badge-recommended3 =
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
     .title = Jepysokue Mozilla ojapopyréva. Orekopaite tekorosã ha ha’eve
+# This string needs to work in the context of other forks that are not Firefox
+# or built by Mozilla. In particular, we do not want to imply that an
+# organisation other than Mozilla or the Firefox team are performing the
+# security or performance reviews. As such, we avoid personalising language
+# like the words "our" or "we".
+addon-badge-verified4 =
+    .title = Ko jepysokue ojehechajey jahecha oguerekópa tekorosã ha oikoporãpa.
 addon-badge-verified3 =
     .title = Ko jepysokue ojehechajey oguerekópa tekorosã ha oikoporãpa.
+# This string needs to work in the context of other forks that are not Firefox
+# or built by Mozilla. In particular, we do not want to imply that an
+# organisation other than Mozilla or the Firefox team are making the
+# recommendation. As such, we hard code "Firefox" and avoid personalising
+# language like the words "our" or "we".
+addon-badge-recommended4 =
+    .title = Firefox omomba’e jepysokue oguerekóva tekorosã ha ñemboguataporã añónte
 
 ##
 
@@ -520,3 +543,11 @@ plugins-openh264-name = Openh264 Video Codec ome’ẽva Cisco Systems, Inc.
 plugins-openh264-description = Ko mba’ejoajurã Mozilla oñemohendáta ijeheguiete ojapo hag̃ua WebRTC ojeruréva ha omoneĩta WebRTC ohenói mba’e’oka ndive oikotevẽva ta’ãngamýi H.264 codec. Eike http://www.openh264.org/ ehecha codec ayvu reñoiha ha eikuaave hag̃ua ko tembiporu’i rehegua.
 plugins-widevine-name = Widevine Content Decryption Module ome’ẽva Google Inc.
 plugins-widevine-description = Ko mboguejyrã’i omoneĩta ipapapy kañýva ñemboheta Encrypted Media Extensions oipotaháicha. Umi tenda oiporu jepi ipapapy kañýva oñemo’ã hag̃ua tetepy hekoetáva monguatia iporãvévagui. Eike https://www.w3.org/TR/encrypted-media/ eikuaave hag̃ua Encrypted Media Extensions rehegua.
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+
+addon-permissions-required-data-collection = Mba’ekuaarã ñembyaty tekotevẽva:
+addon-permissions-optional-data-collection = Mba’ekuaarã ñembyaty eipotáronte:
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = Ñemoneĩ ha mba’ekuaarã

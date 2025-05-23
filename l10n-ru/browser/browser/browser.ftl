@@ -344,6 +344,10 @@ search-one-offs-actions =
 
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = Просмотр дополнений
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-addons3 = расширения, темы, дополнения
 quickactions-cmd-addons2 = дополнения
 # Opens the bookmarks library window
 quickactions-bookmarks2 = Управление закладками
@@ -384,6 +388,7 @@ quickactions-print2 = Распечатать страницу
 quickactions-cmd-print = печать
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Сохранить страницу как PDF
+quickactions-cmd-savepdf2 = pdf, сохранить страницу
 quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Открыть приватное окно
@@ -400,6 +405,8 @@ quickactions-cmd-screenshot2 = скриншот, сделать скриншот
 quickactions-cmd-screenshot = скриншот
 # Opens about:preferences
 quickactions-settings2 = Управление настройками
+# "manage" should match the corresponding command, which is “Manage settings” in English.
+quickactions-cmd-settings2 = настройки, параметры, опции, управление
 quickactions-cmd-settings = настройки, параметры, опции
 # Opens about:addons page in the themes section
 quickactions-themes = Управление темами
@@ -1194,6 +1201,15 @@ popup-notification-addon-install-unsigned =
     .value = (Не проверено)
 popup-notification-xpinstall-prompt-learn-more = Узнайте больше о безопасной установке дополнений
 popup-notification-xpinstall-prompt-block-url = Узнать подробнее
+# Note: Access key is set to p to match "private" in the corresponding localized label.
+popup-notification-addon-privatebrowsing-checkbox2 =
+    .label = Разрешить расширению работать в приватных окнах
+    .accesskey = р
+# This string is similar to `webext-perms-description-data-long-technicalAndInteraction`
+# but it is used in the install prompt, and it needs an access key.
+popup-notification-addon-technical-and-interaction-checkbox =
+    .label = Делиться техническими данными и данными взаимодействия с разработчиком расширений
+    .accesskey = Ы
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
     .label = Запуск в приватных окнах
@@ -1254,3 +1270,7 @@ file-picker-crashed-save-nowhere = Произошло падение диало�
 file-picker-crashed-show-in-folder =
     .label = Показать в папке
     .accessKey = А
+
+## Onboarding Finish Setup checklist
+
+onboarding-checklist-button-label = Завершить настройку

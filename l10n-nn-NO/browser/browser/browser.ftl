@@ -344,6 +344,10 @@ search-one-offs-actions =
 
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = Vis tillegg
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-addons3 = utvidingar, tema, tillegg
 quickactions-cmd-addons2 = tillegg
 # Opens the bookmarks library window
 quickactions-bookmarks2 = Handsam bokmerke
@@ -362,6 +366,10 @@ quickactions-extensions = Handsam utviding
 quickactions-cmd-extensions = Utvidingar
 # Opens Firefox View
 quickactions-firefoxview = Opne { -firefoxview-brand-name }
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = opne { -firefoxview-brand-name }, { -firefoxview-brand-name }, opne oversyn, oversyn
 # Opens SUMO home page
 quickactions-help = { -brand-product-name }-hjelp
 quickactions-cmd-help = hjelp, brukarstøtte
@@ -380,6 +388,7 @@ quickactions-print2 = Skriv ut sida
 quickactions-cmd-print = utskrift, skriv ut
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Lagre side som PDF
+quickactions-cmd-savepdf2 = pdf, lagre side
 quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Opne privat vindauge
@@ -1185,6 +1194,10 @@ popup-notification-addon-install-unsigned =
     .value = (Ikkje stadfesta)
 popup-notification-xpinstall-prompt-learn-more = Les meir om sikker installering av tillegg
 popup-notification-xpinstall-prompt-block-url = Sjå detaljar
+# Note: Access key is set to p to match "private" in the corresponding localized label.
+popup-notification-addon-privatebrowsing-checkbox2 =
+    .label = Tillat utvidingar å køyre i private vindauge
+    .accesskey = u
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
     .label = Køyr i privat vindauge
@@ -1239,3 +1252,7 @@ file-picker-crashed-save-nowhere = Windows-fildialogvindauget har krasja. Fann i
 file-picker-crashed-show-in-folder =
     .label = Vis i mappe
     .accessKey = i
+
+## Onboarding Finish Setup checklist
+
+onboarding-checklist-button-label = Fullfør oppsett

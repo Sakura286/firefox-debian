@@ -344,6 +344,10 @@ search-one-offs-actions =
 
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = Visualizza componenti aggiuntivi
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-addons3 = estensioni, temi, componenti aggiuntivi
 quickactions-cmd-addons2 = componenti aggiuntivi
 # Opens the bookmarks library window
 quickactions-bookmarks2 = Gestisci segnalibri
@@ -384,6 +388,7 @@ quickactions-print2 = Stampa pagina
 quickactions-cmd-print = stampa
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Salva pagina come PDF
+quickactions-cmd-savepdf2 = pdf, salva pagina
 quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Apri finestra anonima
@@ -400,6 +405,8 @@ quickactions-cmd-screenshot2 = screenshot, schermata, cattura schermata
 quickactions-cmd-screenshot = schermata, screenshot
 # Opens about:preferences
 quickactions-settings2 = Gestisci impostazioni
+# "manage" should match the corresponding command, which is “Manage settings” in English.
+quickactions-cmd-settings2 = impostazioni, preferenze, opzioni, gestisci
 quickactions-cmd-settings = impostazioni, preferenze, opzioni
 # Opens about:addons page in the themes section
 quickactions-themes = Gestisci temi
@@ -1193,6 +1200,11 @@ popup-notification-xpinstall-prompt-block-url = Mostra dettagli
 popup-notification-addon-privatebrowsing-checkbox2 =
     .label = Consenti il funzionamento dell’estensione in finestre anonime
     .accesskey = a
+# This string is similar to `webext-perms-description-data-long-technicalAndInteraction`
+# but it is used in the install prompt, and it needs an access key.
+popup-notification-addon-technical-and-interaction-checkbox =
+    .label = Condividi dati tecnici e di interazione con lo sviluppatore dell’estensione
+    .accesskey = v
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
     .label = Esegui in finestre anonime
@@ -1247,3 +1259,8 @@ file-picker-crashed-save-nowhere = La finestra di selezione file di Windows si �
 file-picker-crashed-show-in-folder =
     .label = Mostra nella cartella
     .accessKey = M
+
+## Onboarding Finish Setup checklist
+
+onboarding-checklist-button-label = Completa la configurazione
+

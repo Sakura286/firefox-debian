@@ -266,6 +266,10 @@ preferences-web-appearance-choice-input-dark =
     .aria-description = { preferences-web-appearance-choice-tooltip-dark.title }
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
+preferences-web-appearance-override-warning3 =
+    .message = Ваши настройки контрастности переопределяют внешний вид сайтов.
+# This can appear when using windows HCM or "Override colors: always" without
+# system colors.
 preferences-web-appearance-override-warning = Выбранные вами цвета изменяют внешний вид сайтов. <a data-l10n-name="colors-link">Управлять цветами</a>
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
@@ -648,6 +652,8 @@ home-prefs-weather-header =
     .label = Погода
 home-prefs-weather-description = Краткий прогноз на сегодня
 home-prefs-weather-learn-more-link = Подробнее
+home-prefs-mission-message = Наши спонсоры поддерживают нашу миссию по построению лучшего Интернета
+home-prefs-mission-message-learn-more-link = Узнать как
 # Variables:
 #   $num (number) - Number of rows displayed
 home-prefs-sections-rows-option =
@@ -725,6 +731,9 @@ search-keyword-warning-title = Ключевое слово уже использ
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Выбранное ключевое слово уже используется «{ $name }». Пожалуйста, выберите другое.
 search-keyword-warning-bookmark = Выбранное ключевое слово уже используется одной из закладок. Пожалуйста, выберите другое.
+remove-engine-confirmation = Вы уверены, что хотите удалить эту поисковую систему?
+remove-engine-remove = Удалить
+remove-addon-engine-alert = Чтобы удалить эту поисковую систему, удалите связанное с ней дополнение.
 
 ## Containers Section
 

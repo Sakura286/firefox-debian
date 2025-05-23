@@ -94,6 +94,13 @@ contextual-manager-passwords-export-file-picker-csv-filter-title =
         [macos] CSV-dokument
        *[other] CSV-fil
     }
+# Confirm the removal of all saved passwords
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-remove-all-title =
+    { $total ->
+        [1] Fjerne passord?
+       *[other] Fjerne alle { $total } passorda?
+    }
 # Checkbox label to confirm the removal of saved passwords
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-remove-all-confirm =
@@ -107,6 +114,20 @@ contextual-manager-passwords-remove-all-confirm-button =
     { $total ->
         [1] Fjern
        *[other] Fjern alle
+    }
+# Message to confirm the removal of all saved passwords when user DOES NOT HAVE SYNC
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-remove-all-message =
+    { $total ->
+        [1] Dette vil fjerne passordet som er lagra i { -brand-short-name } og eventuelle varslingar om datalekkasjar. Du kan ikkje angre denne handlinga.
+       *[other] Dette vil fjerne passorda som er lagra i { -brand-short-name } og eventuelle varslingar om datalekkasjar. Du kan ikkje angre denne handlinga.
+    }
+# Message for modal to confirm the removal of all saved passwords when user HAS SYNC
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-remove-all-message-sync =
+    { $total ->
+        [1] Dette vil fjerne passordet lagra i { -brand-short-name } på alle dei synkroniserte einingane dine, samt eventuelle varslingar om datalekkasjar. Du kan ikkje angre denne handlinga.
+       *[other] Dette vil fjerne alle passorda lagra i { -brand-short-name } på alle dei synkroniserte einingane dine, samt eventuelle varslingar om datalekkasjar. Du kan ikkje angre denne handlinga.
     }
 contextual-manager-passwords-origin-label = Nettstad
 # The attribute .data-after describes the text that should be displayed for the ::after pseudo-selector

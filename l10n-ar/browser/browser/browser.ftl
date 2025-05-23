@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = أدر { -firefox-suggest-brand-name }
     .accesskey = د
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = بلّغ عن موقع غير دقيق
+urlbar-result-menu-show-less-frequently =
+    .label = اعرض أقل تواترا
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = لا تعرض اقتراحات الطقس
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = شكرًا على تعليقك
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = شكرًا على تعليقك. لن ترى اقتراحات الطقس بعد الآن.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -327,13 +344,17 @@ search-one-offs-actions =
 
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = اعرض الإضافات
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-addons3 = الإضافات, اﻹمتدادات, إمتداد, extensions, themes, addons, add-ons
 quickactions-cmd-addons2 = الإضافات
 # Opens the bookmarks library window
 quickactions-bookmarks2 = أدِر العلامات
 quickactions-cmd-bookmarks = العلامات
 # Opens a SUMO article explaining how to clear history
 quickactions-clearrecenthistory = امسح التأريخ الحالي
-quickactions-cmd-clearrecenthistory = امسح التأريخ الحالي، التأريخ
+quickactions-cmd-clearrecenthistory = امسح التأريخ الحالي, التأريخ, clear recent history, history
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = امسح التأريخ
 quickactions-cmd-clearhistory = امسح التأريخ
@@ -354,6 +375,7 @@ quickactions-help = مساعدة { -brand-product-name }
 quickactions-cmd-help = المساعدة والدعم
 # Opens the devtools web inspector
 quickactions-inspector2 = افتح أدوات المطورين
+quickactions-cmd-inspector2 = المفتش, أدوات التطوير, أدوات التطوير, inspector, devtools, dev tools
 quickactions-cmd-inspector = الفاحص، أدوات تطوير
 # Opens about:logins
 quickactions-logins2 = أدِر كلمات السر
@@ -366,6 +388,7 @@ quickactions-print2 = اطبع الصفحة
 quickactions-cmd-print = اطبع
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = احفظ الصفحة بصيغة PDF
+quickactions-cmd-savepdf2 = pdf, احفظ الصفحة, save page
 quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = افتح نافذة خاصة
@@ -378,10 +401,13 @@ quickactions-restart = أعِد تشغيل { -brand-short-name }
 quickactions-cmd-restart = أعِد التشغيل
 # Opens the screenshot tool
 quickactions-screenshot3 = خذ لقطة شاشة
+quickactions-cmd-screenshot2 = لقطة الشاشة, خذ لقطة شاشة, screenshot, take a screenshot
 quickactions-cmd-screenshot = لقطة شاشة
 # Opens about:preferences
 quickactions-settings2 = أدِر الإعدادات
-quickactions-cmd-settings = الإعدادات، التفضيلات، الخيارات
+# "manage" should match the corresponding command, which is “Manage settings” in English.
+quickactions-cmd-settings2 = الإعدادات, التفضيلات, الخيارات, الإدارة, settings, preferences, options, manage
+quickactions-cmd-settings = الإعدادات, التفضيلات, الخيارات, settings, preferences, options
 # Opens about:addons page in the themes section
 quickactions-themes = أدِر السمات
 quickactions-cmd-themes = السمات
@@ -390,7 +416,8 @@ quickactions-update = حدِّث { -brand-short-name }
 quickactions-cmd-update = حدّث
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = اعرض مصدر هذه الصفحة
-quickactions-cmd-viewsource = اعرض المصدر، مصدر
+quickactions-cmd-viewsource2 = عرض المصدر, المصدر, مصدر الصفحة, view source, source, page source
+quickactions-cmd-viewsource = اعرض المصدر, مصدر, view source, source
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
     .title = تعرف على المزيد حول الإجراءات السريعة
@@ -1188,6 +1215,10 @@ popup-notification-addon-install-unsigned =
     .value = (لم يُتحقق منها)
 popup-notification-xpinstall-prompt-learn-more = اطّلع على المزيد حول طريقة تثبيت الإضافات بأمان تام
 popup-notification-xpinstall-prompt-block-url = اعرض التفاصيل
+# Note: Access key is set to p to match "private" in the corresponding localized label.
+popup-notification-addon-privatebrowsing-checkbox2 =
+    .label = اسمح لامتداد بأن يعمل في النوافذ الخاصة
+    .accesskey = م
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
     .label = تشغيله في النوافذ الخاصة
@@ -1251,3 +1282,7 @@ file-picker-crashed-save-nowhere = انهار مربع حوار ملف ويند�
 file-picker-crashed-show-in-folder =
     .label = اعرض في المجلد
     .accessKey = م
+
+## Onboarding Finish Setup checklist
+
+onboarding-checklist-button-label = أنهِ الإعداد

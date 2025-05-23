@@ -69,9 +69,6 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = 在滑鼠移到上方時展開
-expand-on-hover-message =
-    .heading = 滑鼠停留即展開
-    .message = 未來更新後，將加入滑鼠停留就自動展開側邊欄的功能。
 
 ## Labels for sidebar context menu items
 
@@ -81,10 +78,16 @@ sidebar-context-menu-remove-extension =
     .label = 移除擴充套件
 sidebar-context-menu-report-extension =
     .label = 檢舉擴充套件
+sidebar-context-menu-open-in-tab =
+    .label = 用新分頁開啟
+sidebar-context-menu-open-in-container-tab =
+    .label = 用新容器分頁開啟
 sidebar-context-menu-open-in-window =
     .label = 用新視窗開啟
 sidebar-context-menu-open-in-private-window =
     .label = 用新隱私視窗開啟
+sidebar-context-menu-forget-site =
+    .label = 清除網站所有資料…
 sidebar-context-menu-bookmark-tab =
     .label = 將分頁加入書籤…
 sidebar-context-menu-copy-link =
@@ -104,6 +107,10 @@ sidebar-context-menu-close-remote-tab =
 
 sidebar-history-context-menu-delete-page =
     .label = 從瀏覽紀錄刪除
+sidebar-history-context-menu-delete-page-2 =
+    .label = 從瀏覽紀錄刪除頁面
+sidebar-history-context-menu-bookmark-page =
+    .label = 將頁面加入書籤…
 
 ## Labels for sidebar menu items.
 

@@ -42,7 +42,7 @@ detail-last-updated =
     .label = Hizivadur diwezhañ
 addon-detail-description-expand = Diskouez muioc’h
 addon-detail-description-collapse = Diskouez nebeutoc’h
-detail-contributions-description = Goulenn a ra paotr an diorren ma vefe skoazellet diorroadur an askouezh-mañ ganeoc'h dre ur perzhiadur-arc'hant vihan.
+detail-contributions-description = Goulenn a ra an diorroer ma vefe skoazellet diorroadur an askouezh-mañ ganeoc'h dre ur perzhiadur-arc'hant vihan.
 detail-contributions-button = Kemer perzh
     .title = Kemer perzh e diorren an enlugellad
     .accesskey = K
@@ -484,3 +484,7 @@ plugins-openh264-name = Enboneger-ezvoneger Video OpenH264 pourchaset gant Cisco
 plugins-openh264-description = Ent emgefreek eo staliet an enlugellad-mañ gant Mozilla evit heuliañ despizadur WebRTC hag evit aotreañ galvadennoù WebRTC gant trevnadoù a hegerz ar bonez video H.264. Gweladennit http://www.openh264.org/ evit gwelet boneg tarzh ar bonez hag evit deskiñ hiroc'h diwar-benn e c'heflouerañ.
 plugins-widevine-name = Widevine Content Decryption Module pourchaset gant Google Inc.
 plugins-widevine-description = An enlugellad-mañ a ro an tu da lenn media enrineget a zouj ouzh erspizadur an enlugelladoù media enrineget. Ar media enrineget a zo arveret gant lec'hiennoù evit en em wareziñ ouzh eiladur danvez media paeus. Gweladennit https://www.w3.org/TR/encrypted-media/ evit kaout muioc'h a ditouroù war an enlugelladoù media enrineget.
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+

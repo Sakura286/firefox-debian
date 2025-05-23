@@ -40,3 +40,36 @@ webext-perms-description-webNavigation = გვერდებზე გად�
 webext-perms-extra-warning-userScripts-long = გადაუმოწმებელ სკრიპტებს შეუძლია საფრთხე შეუქმნას უსაფრთხოებასა და პირადულობას, სახიფათო კოდის გაშვებით ან ვებსაიტზე მოქმედებების თვალის დევნებით. სკრიპტების გაშვების ნება დართეთ მხოლოდ იმ გაფართოებებსა თუ წყაროებს, რომელთაც ენდობით.
 # A shorter warning is displayed in UI surfaces with little room, such as a permission prompt.
 webext-perms-extra-warning-userScripts-short = გადაუმოწმებელ სკრიპტებს შეუძლია საფრთხე შეუქმნას უსაფრთხოებასა და პირადულობას. სკრიპტების გაშვების ნება დართეთ მხოლოდ იმ გაფართოებებსა თუ წყაროებს, რომელთაც ენდობით.
+
+## Short form to be used in lists or in a string (`webext-perms-description-data-some`)
+## that formats some of the data collection permissions below using `Intl.ListFormat`.
+##
+## This is used when the data collection permissions are required.
+
+webext-perms-description-data-short-authenticationInfo = ანგარიშის დამოწმების მონაცემები
+webext-perms-description-data-short-bookmarksInfo = სანიშნები
+webext-perms-description-data-short-browsingActivity = მონახულებული გვერდები
+webext-perms-description-data-short-financialAndPaymentInfo = ფინანსური და საგადასახადო მონაცემები
+webext-perms-description-data-short-healthInfo = ჯანმრთელობის მონაცემები
+webext-perms-description-data-short-locationInfo = ადგილმდებარეობა
+webext-perms-description-data-short-personalCommunications = პირადი კავშირები
+webext-perms-description-data-short-personallyIdentifyingInfo = პირის ამოსაცნობი მონაცემები
+webext-perms-description-data-short-searchTerms = საძიებო ფრაზები
+webext-perms-description-data-short-technicalAndInteraction = ტექნიკური და გამოყენების მონაცემები
+webext-perms-description-data-short-websiteActivity = ვებსაიტზე მოქმედებები
+webext-perms-description-data-short-websiteContent = ვებშიგთავსი
+
+## Long form to be used in `about:addons` when these data collection permissions are optional.
+
+webext-perms-description-data-long-authenticationInfo = ტექნიკური და ურთიერთქმედების მონაცემების გაზიარება გაფართოების შემმუშავებლისთვის
+webext-perms-description-data-long-bookmarksInfo = სანიშნების მონაცემების გაზიარება გაფართოების შემმუშავებლისთვის
+webext-perms-description-data-long-browsingActivity = მონახულებული გვერდების გაზიარება გაფართოების შემმუშავებლისთვის
+webext-perms-description-data-long-financialAndPaymentInfo = ფინანსური და გადახდის მონაცემების გაზიარება გაფართოების შემმუშავებლისთვის
+webext-perms-description-data-long-healthInfo = ჯანმრთელობის მონაცემების გაზიარება გაფართოების შემმუშავებლისთვის
+webext-perms-description-data-long-locationInfo = ადგილმდებარეობის მონაცემების გაზიარება გაფართოების შემმუშავებლისთვის
+webext-perms-description-data-long-personalCommunications = პირადი კავშირების გაზიარება გაფართოების შემმუშავებლისთვის
+webext-perms-description-data-long-personallyIdentifyingInfo = პირის ამოსაცნობი მონაცემების გაზიარება გაფართოების შემმუშავებლისთვის
+webext-perms-description-data-long-searchTerms = საძიებო ფრაზების გაზიარება გაფართოების შემმუშავებლისთვის
+webext-perms-description-data-long-technicalAndInteraction = ტექნიკური და ურთიერთქმედების მონაცემების გაზიარება გაფართოების შემმუშავებლისთვის
+webext-perms-description-data-long-websiteActivity = ვებსაიტზე მოქმედებების გაზიარება გაფართოების შემმუშავებლისთვის
+webext-perms-description-data-long-websiteContent = ვებსაიტის შიგთავსის გაზიარება გაფართოების შემმუშავებლისთვის

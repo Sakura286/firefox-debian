@@ -73,12 +73,22 @@ about-logging-configured-via-url = Poravopyrã mbohekopyahupyre URL rupive
 ## The upload interface is shown only with the preference toolkit.aboutLogging.uploadProfileToCloud
 ## set to true. It is false by default, except on Android.
 
+about-logging-upload-question = Umi mba’ete mba’ekuaarã ojejapyhýma. ¿Eñongatuse térã ehupise?
 about-logging-save-button = Ñongatu
 about-logging-upload-button = Hupi
 # Variables:
 #   $path (string) - The path where the profile can be found.
 about-logging-saved = Ñongatupyre { $path }-pe
 # Variables:
+#   $percent (number) - The upload completion progress, to be displayed as a percentage. This is a value between 0 and 1.
+about-logging-uploading-progress = Mba’ete mba’ekuaarã jehupi: { NUMBER($percent, maximumSignificantDigits: 2, style: "percent") }
+# Variables:
 #   $url (string) - The URL where the profile can be found
 about-logging-uploaded = Ojehupíva <a data-l10n-name="uploaded-message-url">{ $url }</a>
 about-logging-share-uploaded-url = <img data-l10n-name="share-image"/> Emoherakuã URL
+# Variables:
+#   $errorText (string) - The received error message, inserted as is.
+about-logging-upload-error = Oiko peteĩ jejavy ehupikuévo pe mba’ete: { $errorText }
+# Variables:
+#   $errorText (string) - The received error message, inserted as is.
+about-logging-save-error = Oiko peteĩ jejavy eñongatukuévo mba’ete: { $errorText }

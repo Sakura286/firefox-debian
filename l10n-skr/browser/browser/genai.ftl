@@ -55,8 +55,6 @@ genai-header-close-button =
     .title = بند کرو
 genai-provider-view-details =
     .label = چیٹ بوٹ تفصیلاں ݙیکھو
-genai-provider-about-chatbots =
-    .label = انہاں چیٹ بوٹاں بارے
 genai-options-reload-generic =
     .label = اے آئی چیٹ بوٹ ولدا لوڈ کرو
 # $provider (string) - name of the provider
@@ -95,4 +93,7 @@ genai-onboarding-lechat-generate = عبارت تے کوڈ جنریٹ کرو
 genai-onboarding-lechat-price = مفت: کھاتہ ضروری ہے
 
 ## Model Optin Component
+
+
+## Link previews
 

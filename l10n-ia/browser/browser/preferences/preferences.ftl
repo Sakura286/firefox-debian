@@ -263,6 +263,10 @@ preferences-web-appearance-choice-input-dark =
     .aria-description = { preferences-web-appearance-choice-tooltip-dark.title }
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
+preferences-web-appearance-override-warning3 =
+    .message = Tu configurationes del controlo de contrasto substitue illos del apparentia del sitos web.
+# This can appear when using windows HCM or "Override colors: always" without
+# system colors.
 preferences-web-appearance-override-warning = Tu selectiones color supplanta le apparentia del sito web.<a data-l10n-name="colors-link">Gere le colores</a>
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
@@ -645,6 +649,8 @@ home-prefs-weather-header =
     .label = Meteo
 home-prefs-weather-description = Prevision hodierne a un colpo de oculos
 home-prefs-weather-learn-more-link = Pro saper plus
+home-prefs-mission-message = Nostre patrocinatores supporta nostre mission pro construer un web melior
+home-prefs-mission-message-learn-more-link = Discoperi como
 # Variables:
 #   $num (number) - Number of rows displayed
 home-prefs-sections-rows-option =
@@ -721,6 +727,9 @@ search-keyword-warning-title = Parola clave duplicate
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Tu ha eligite un parola clave que es actualmente usate per “{ $name }”. Per favor selige un altere.
 search-keyword-warning-bookmark = Tu ha eligite un parola clave que es actualmente usate per un marcapagina. Per favor selige un altere.
+remove-engine-confirmation = Desira tu vermente remover iste motor de recerca?
+remove-engine-remove = Remover
+remove-addon-engine-alert = Pro remover iste motor de recerca, remove le additivo associate.
 
 ## Containers Section
 
@@ -950,9 +959,9 @@ forms-breach-alerts =
     .accesskey = v
 forms-breach-alerts-learn-more-link = Saper plus
 preferences-relay-integration-checkbox =
-    .label = Suggerer mascas email { -relay-brand-name } pro proteger tu adresse email
+    .label = Suggerer mascas de e-mail de { -relay-brand-name } pro proteger tu adresse de e-mail
 preferences-relay-integration-checkbox2 =
-    .label = Suggerer mascas de email { -relay-brand-name } pro proteger tu adresse email
+    .label = Suggerer mascas de e-mail de { -relay-brand-name } pro proteger tu adresse de e-mail
     .accesskey = S
 relay-integration-learn-more-link = Pro saper plus
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.

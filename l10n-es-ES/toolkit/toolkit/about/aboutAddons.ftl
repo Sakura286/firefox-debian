@@ -278,6 +278,15 @@ discopane-notice-recommendations = Algunas de estas recomendaciones son personal
 discopane-notice-recommendations2 =
     .message = Algunas de estas recomendaciones son personalizadas. Se basan en otras extensiones que tiene instaladas, preferencias de su perfil y estadísticas de uso.
 discopane-notice-learn-more = Saber más
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = Su(s) tema(s) de combinación de colores fueron eliminados.
+    .message =
+        { -brand-product-name } actualizó su colección de combinación de colores. Hemos eliminado 
+        las versiones antiguas de la lista de “Temas guardados”. Obtenga las nuevas versiones en
+        el sitio de complementos.
+colorway-removal-notice-learn-more = Saber más
+colorway-removal-notice-button = Obtenga temas de combinaciones de colores actualizados
 privacy-policy = Política de privacidad
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -559,3 +568,7 @@ plugins-openh264-name = OpenH264 Video Codec proporcionado por Cisco Systems, In
 plugins-openh264-description = Este plugin se ha instalado automáticamente por Mozilla para cumplir con la especificación WebRTC y para permitir llamadas WebRTC con dispositivos que requieren el códec de vídeo H.264. Visite http://www.openh264.org/ para ver el código fuente del códec y saber más sobre la implementación.
 plugins-widevine-name = Módulo de descifrado de contenido Widevine proporcionado por Google Inc.
 plugins-widevine-description = Este complemento permite la reproducción de medios cifrados de acuerdo con la especificación Encrypted Media Extensions. Los sitios suelen utilizar medios cifrados para protegerse contra la copia de contenido multimedia premium. Visite https://www.w3.org/TR/encrypted-media/ para obtener más información sobre Encrypted Media Extensions.
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+

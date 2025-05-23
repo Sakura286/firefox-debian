@@ -77,9 +77,6 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Rozbalit postranní panel při najetí myší
-expand-on-hover-message =
-    .heading = Rozbalení po přejetí myší již brzy
-    .message = V budoucí aktualizaci bude možné postranní lištu rozbalit při najetí myší.
 
 ## Labels for sidebar context menu items
 
@@ -89,10 +86,16 @@ sidebar-context-menu-remove-extension =
     .label = Odebrat rozšíření
 sidebar-context-menu-report-extension =
     .label = Nahlásit rozšíření
+sidebar-context-menu-open-in-tab =
+    .label = Otevřít v novém panelu
+sidebar-context-menu-open-in-container-tab =
+    .label = Otevřít v novém kontejnerovém panelu
 sidebar-context-menu-open-in-window =
     .label = Otevřít v novém okně
 sidebar-context-menu-open-in-private-window =
     .label = Otevřít v novém anonymním okně
+sidebar-context-menu-forget-site =
+    .label = Vymazat všechna data stránky…
 sidebar-context-menu-bookmark-tab =
     .label = Přidat panel do záložek…
 sidebar-context-menu-copy-link =
@@ -112,6 +115,10 @@ sidebar-context-menu-close-remote-tab =
 
 sidebar-history-context-menu-delete-page =
     .label = Smazat z historie
+sidebar-history-context-menu-delete-page-2 =
+    .label = Smazat stránku z historie
+sidebar-history-context-menu-bookmark-page =
+    .label = Přidat stránku do záložek…
 
 ## Labels for sidebar menu items.
 

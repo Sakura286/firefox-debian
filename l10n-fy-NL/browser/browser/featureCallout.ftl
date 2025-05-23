@@ -66,6 +66,44 @@ split-dismiss-button-manage-settings-option =
 split-dismiss-button-default-label =
     .title = Mear opsjes
 
+## Login Status Advisory Callout (points to the account icon)
+
+# The 'account icon' is the toolbar button with a 'profile' icon of a human
+# head/shoulders. It's for dealing with your Mozilla account. When hovering the
+# icon, the tooltip says 'Account'.
+login-status-advisory-title = Jo binne ôfmeld. Klik op it accountpiktogram om jo oan te melden.
+
+## Bookmarks toolbar callout strings
+
+bookmarks-toolbar-callout-1-title = Dizze website oan jo blêdwizerarkbalke tafoegje?
+bookmarks-toolbar-callout-1-subtitle = Jo blêdwizer wurdt foar flugge tagong krekt ûnder de adresbalke bewarre.
+bookmarks-toolbar-callout-1-primary-button-label = Blêdwizer tafoegje
+bookmarks-toolbar-callout-1-secondary-button-label = Nee tanke
+# Visible if user adds a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2a-title = Ienfâldich mear blêdwizers tafoegje
+bookmarks-toolbar-callout-2a-subtitle = Jo kinne ljepblêden hjirhinne slepe om mear fan jo favorite websites foar de hân te hâlden.
+bookmarks-toolbar-callout-2a-primary-button-label = Begrepen
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2a-secondary-button-label = Arkbalke ferstopje
+# Visible if user declines to add a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2b-title = Jo blêdwizerakbalke iepen hâlde?
+bookmarks-toolbar-callout-2b-subtitle = Jo kinne oare websites dy’t jo faker besykje tafoegje. Fersleep gewoanwei ljepblêden hjirhinne om favorite websites foar de hân te hâlden.
+bookmarks-toolbar-callout-2b-primary-button-label = Iepen hâlde
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2b-secondary-button-label = Nee tank
+
+## Perplexity callout strings
+
+perplexity-callout-theme-1-title = Daliks it krekte antwurd nedich?
+perplexity-callout-theme-2-title = Probearje Perplexity: in nije manier fan sykjen
+perplexity-callout-theme-1-subtitle-1 = Probearje Perplexity. Kies dit fan de sykknop út as jo folsleine antwurden wolle, ynklusyf boarnen.
+perplexity-callout-theme-1-subtitle-2 = Stel fragen. Krij folsleine, goed sitearre antwurden. Kies Perplexity fan de sykknop út om it te probearjen.
+perplexity-callout-theme-2-subtitle-1 = Freegje it Perplexity. Jo krije folsleine antwurden, ynklusyf boarnen.
+perplexity-callout-theme-2-subtitle-2 = Stel fragen. Krij folsleine antwurden mei goede boarnefermelding.
+perplexity-callout-primary-label = Freegje it Perplexity
+perplexity-callout-secondary-label-1 = Slute
+perplexity-callout-secondary-label-2 = Begrepen
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Ljepblêdtitels yn de sydbalke toane

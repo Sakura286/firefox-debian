@@ -251,6 +251,10 @@ preferences-web-appearance-choice-input-dark =
     .aria-description = { preferences-web-appearance-choice-tooltip-dark.title }
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
+preferences-web-appearance-override-warning3 =
+    .message = 대비 제어 설정이 웹 사이트 화면 배색보다 우선합니다.
+# This can appear when using windows HCM or "Override colors: always" without
+# system colors.
 preferences-web-appearance-override-warning = 선택한 색상이 웹 사이트 화면 배색보다 우선합니다. <a data-l10n-name="colors-link">색상 관리</a>
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
@@ -633,6 +637,8 @@ home-prefs-weather-header =
     .label = 날씨
 home-prefs-weather-description = 오늘의 일기예보를 한눈에
 home-prefs-weather-learn-more-link = 더 알아보기
+home-prefs-mission-message = 스폰서는 더 나은 웹을 구축하는 우리의 사명을 지원합니다
+home-prefs-mission-message-learn-more-link = 방법 알아보기
 # Variables:
 #   $num (number) - Number of rows displayed
 home-prefs-sections-rows-option =
@@ -705,6 +711,9 @@ search-keyword-warning-title = 키워드 복사
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = "{ $name }"에서 이미 사용 중인 키워드를 선택했습니다. 다른 것을 선택하세요.
 search-keyword-warning-bookmark = 북마크에서 이미 사용 중인 키워드를 선택했습니다. 다른 것을 선택하세요.
+remove-engine-confirmation = 이 검색 엔진을 제거하시겠습니까?
+remove-engine-remove = 제거
+remove-addon-engine-alert = 이 검색 엔진을 제거하려면 관련 부가 기능도 삭제하세요.
 
 ## Containers Section
 

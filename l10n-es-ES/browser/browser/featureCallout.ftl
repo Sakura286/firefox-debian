@@ -66,6 +66,44 @@ split-dismiss-button-manage-settings-option =
 split-dismiss-button-default-label =
     .title = Más opciones
 
+## Login Status Advisory Callout (points to the account icon)
+
+# The 'account icon' is the toolbar button with a 'profile' icon of a human
+# head/shoulders. It's for dealing with your Mozilla account. When hovering the
+# icon, the tooltip says 'Account'.
+login-status-advisory-title = Ha cerrado sesión. Haga clic en el icono de la cuenta para iniciar sesión.
+
+## Bookmarks toolbar callout strings
+
+bookmarks-toolbar-callout-1-title = ¿Añadir este sitio a su barra de marcadores?
+bookmarks-toolbar-callout-1-subtitle = Su marcador se guardará justo debajo de la barra de direcciones para un acceso rápido.
+bookmarks-toolbar-callout-1-primary-button-label = Añadir marcador
+bookmarks-toolbar-callout-1-secondary-button-label = No, gracias
+# Visible if user adds a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2a-title = Añadir más marcadores fácilmente
+bookmarks-toolbar-callout-2a-subtitle = Puede arrastrar y soltar pestañas aquí para tener más sitios favoritos a su alcance.
+bookmarks-toolbar-callout-2a-primary-button-label = Entendido
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2a-secondary-button-label = Ocultar barra de herramientas
+# Visible if user declines to add a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2b-title = ¿Mantener abierta la barra de marcadores?
+bookmarks-toolbar-callout-2b-subtitle = Puede añadir otros sitios que visite con mayor frecuencia. Simplemente arrastre y suelte las pestañas aquí para mantener sus sitios web favoritos al alcance de la mano.
+bookmarks-toolbar-callout-2b-primary-button-label = Mantener abierto
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2b-secondary-button-label = No, gracias
+
+## Perplexity callout strings
+
+perplexity-callout-theme-1-title = ¿Necesita la respuesta correcta de inmediato?
+perplexity-callout-theme-2-title = Pruebe Perplexity: una nueva forma de buscar
+perplexity-callout-theme-1-subtitle-1 = Pruebe Perplexity. Selecciónelo desde el botón de búsqueda cuando quiera respuestas completas, fuentes incluidas.
+perplexity-callout-theme-1-subtitle-2 = Pregunte. Obtenga respuestas completas y bien documentadas. Para probar Perplexity, selecciónelo en el botón de búsqueda.
+perplexity-callout-theme-2-subtitle-1 = Pregunte a Perplexity. Obtendrá respuestas completas, fuentes incluidas.
+perplexity-callout-theme-2-subtitle-2 = Pregunte a Perplexity. Obtendrá respuestas completas y bien documentadas.
+perplexity-callout-primary-label = Preguntar a Perplexity
+perplexity-callout-secondary-label-1 = Descartar
+perplexity-callout-secondary-label-2 = Entendido
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Mostrar títulos de pestañas en la barra lateral

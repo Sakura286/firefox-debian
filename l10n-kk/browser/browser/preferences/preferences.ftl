@@ -272,6 +272,15 @@ preferences-web-appearance-override-warning2 =
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = { -brand-short-name } темаларын <a data-l10n-name="themes-link">Кеңейтулер және темалар</a> ішінен басқарыңыз
 preferences-contrast-control-header = Контрастты басқару
+preferences-contrast-control-use-platform-settings =
+    .label = Автоматты (жүйе параметрлерін пайдалану)
+    .accesskey = А
+preferences-contrast-control-off =
+    .label = Сөндірулі
+    .accesskey = С
+preferences-contrast-control-custom =
+    .label = Таңдауыңызша
+    .accesskey = Т
 preferences-colors-header = Түстер
 preferences-colors-description = Мәтін, веб-сайттар фоны және сілтемелер үшін { -brand-short-name } үнсіз келісім бойынша түстерін үстінен басу.
 preferences-colors-manage-button =
@@ -635,6 +644,7 @@ home-prefs-weather-header =
     .label = Ауа райы
 home-prefs-weather-description = Бүгінгі қысқаша болжам
 home-prefs-weather-learn-more-link = Көбірек білу
+home-prefs-mission-message-learn-more-link = Қалай екенін білу
 # Variables:
 #   $num (number) - Number of rows displayed
 home-prefs-sections-rows-option =
@@ -711,6 +721,8 @@ search-keyword-warning-title = Қысқаша атау қазір қолдану
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Сіз таңдаған қысқаша атау қазір "{ $name }" қолдануда. Басқасын таңдаңыз.
 search-keyword-warning-bookmark = Сіз таңдаған қысқаша атауды қазір бетбелгілердің біреуі қолданады. Басқасын таңдаңыз.
+remove-engine-confirmation = Бұл іздеу жүйесін өшіруді шынымен қалайсыз ба?
+remove-engine-remove = Өшіру
 
 ## Containers Section
 
@@ -1128,6 +1140,8 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = Адрес жолағы
 addressbar-suggest = Адрес жолағын қолдану кезінде, ұсыну
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = Адрестік жолақ — { -firefox-suggest-brand-name }
 # When Firefox Suggest is enabled, a "Learn more" link appears at the end of
 # `addressbar-suggest-firefox-suggest`.
 addressbar-locbar-firefox-suggest-learn-more = Көбірек білу
@@ -1166,7 +1180,12 @@ addressbar-locbar-showtrendingsuggestions-option =
 # Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
 addressbar-locbar-suggest-nonsponsored-option =
     .label = { -brand-short-name } ұсыныстары
+addressbar-locbar-suggest-sponsored-option =
+    .label = Демеушілердің ұсыныстары
+addressbar-locbar-suggest-sponsored-desc = Кездейсоқ демеушілік ұсыныстармен { -brand-short-name } өніміне қолдау көрсету.
 addressbar-quickactions-learn-more = Көбірек білу
+addressbar-dismissed-suggestions-label = Қабылданбаған ұсыныстар
+addressbar-restore-dismissed-suggestions-description = Демеушілер мен { -brand-short-name } жіберген қабылданбаған ұсыныстарды қалпына келтіру.
 addressbar-restore-dismissed-suggestions-button =
     .label = Қалпына келтіру
 

@@ -2,6 +2,10 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+
+## Variables:
+##  $tabCount (Number): the number of tabs that are affected by the action.
+
 tab-context-new-tab =
     .label = Νέα καρτέλα
     .accesskey = κ
@@ -126,3 +130,10 @@ tab-context-send-tabs-to-device =
            *[other] Αποστολή { $tabCount } καρτελών σε συσκευή
         }
     .accesskey = π
+tab-context-unload-n-tabs =
+    .label =
+        { $tabCount ->
+            [1] Εκφόρτωση καρτέλας
+           *[other] Εκφόρτωση { $tabCount } καρτελών
+        }
+    .accesskey = Ε

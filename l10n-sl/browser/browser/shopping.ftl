@@ -254,29 +254,61 @@ shopping-onboarding-welcome-steps-indicator-label =
 
 ## Review Checker in Integrated sidebar
 
+# Opt-in message strings for Review Checker when it is integrated into the global sidebar.
+shopping-opt-in-integrated-headline = Nakupujte z zaupanjem
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-opt-in-integrated-subtitle = Vključite pregledovalnik mnenj v { -brand-product-name(sklon: "mestnik") } in pred nakupom preverite, kako zanesljiva so mnenja o izdelkih. Za analizo mnenj uporablja tehnologijo umetne inteligence in deluje, ko nakupujete v trgovinah { $firstSite }, { $secondSite } in { $thirdSite }. <a data-l10n-name="learn_more">Več o tem</a>
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-opt-in-integrated-subtitle-unsupported-site = Pregledovalnik mnenj v { -brand-product-name(sklon: "mestnik") } vam pomaga pred nakupom preveriti, kako zanesljiva so mnenja o izdelkih. Za analizo mnenj uporablja tehnologijo umetne inteligence in deluje, ko nakupujete v trgovinah { $firstSite }, { $secondSite } in { $thirdSite }. <a data-l10n-name="learn_more">Več o tem</a>
 
 ## Messages for callout for users not opted into the sidebar integrated version of Review Checker.
 
+shopping-callout-opt-in-integrated-headline = Lahko zaupate tem mnenjem?
+# Appears underneath shopping-opt-in-integrated-headline to answer the question 'Can you trust these reviews?'
+shopping-callout-not-opted-in-integrated-paragraph1 = Vključite pregledovalnik mnenj za { -brand-product-name } in ugotovite. Poganja ga { -fakespot-brand-full-name } in za analizo mnenj uporablja tehnologijo umetne inteligence.
+shopping-callout-not-opted-in-integrated-paragraph2 = Z izbiro “{ shopping-opt-in-integrated-button }“ se strinjate z <a data-l10n-name="privacy_policy">obvestilom o zasebnosti { -brand-product-name(sklon: "rodilnik") }</a> in <a data-l10n-name="terms_of_use">pogoji uporabe { -fakespot-brand-full-name(sklon: "rodilnik") }</a>.
 shopping-callout-not-opted-in-integrated-reminder-dismiss-button = Zapri
 shopping-callout-not-opted-in-integrated-reminder-accept-button = Vklopi pregledovalnik mnenj
 shopping-callout-not-opted-in-integrated-reminder-do-not-show = Tega priporočila ne prikazuj več
 shopping-callout-not-opted-in-integrated-reminder-show-fewer = Prikazuj manj priporočil
 shopping-callout-not-opted-in-integrated-reminder-manage-settings = Nastavitve
+shopping-opt-in-integrated-privacy-policy-and-terms-of-use = Pregledovalnik mnenj poganja { -fakespot-brand-full-name }. Z izbiro “{ shopping-opt-in-integrated-button }“ se strinjate z <a data-l10n-name="privacy_policy">obvestilom o zasebnosti { -brand-product-name(sklon: "rodilnik") }</a> in <a data-l10n-name="terms_of_use">pogoji uporabe { -fakespot-brand-name(sklon: "rodilnik") }</a>.
 shopping-opt-in-integrated-button = Preizkusite pregledovalnik mnenj
 
 ## Message strings for Review Checker's empty states.
 
+shopping-empty-state-header = Pripravljen na pregled mnenj
+shopping-empty-state-supported-site = Oglejte si izdelek in { -brand-product-name } bo preveril, ali so mnenja zanesljiva.
+# We show a list of sites supported by Review Checker whenever a user opens the feature in an unsupported site.
+# This string will be displayed above the list of sites. The list will be hardcoded and does not require localization.
+shopping-empty-state-non-supported-site = Pregledovalnik mnenj deluje, ko nakupujete v naslednjih trgovinah:
 
 ## Confirm disabling Review Checker for newly opted out users
 
+shopping-integrated-callout-opted-out-title = Pregledovalnik mnenj je izključen
+shopping-integrated-callout-opted-out-subtitle = Če ga želite znova vklopiti, v stranski vrstici izberite listek s ceno in vklopite pregledovalnik mnenj.
 
 ## Callout for where to find Review Checker when the sidebar closes
 
+shopping-integrated-callout-sidebar-closed-title = Nazaj na pregledovalnik mnenj
+shopping-integrated-callout-sidebar-closed-subtitle = Izberite listek s ceno v stranski vrstici in preverite, ali lahko zaupate mnenjem o izdelku.
+shopping-integrated-callout-no-logo-sidebar-closed-subtitle = Izberite gumb v stranski vrstici in preverite, ali lahko zaupate mnenjem o izdelku.
 
 ## Strings for a notification card about Review Checker's new position in the sidebar.
 ## The card will only appear for users that have the default sidebar position, which is on the left side for non RTL locales.
 ## Review Checker in the sidebar is only available to US users at this time, so we can assume that the default position is on the left side.
 
+shopping-integrated-new-position-notification-title = Isti pregledovalnik mnenj, novo mesto
+shopping-integrated-new-position-notification-move-right-subtitle = Pregledovalnik mnenj in preostalo vsebino stranske vrstice { -brand-product-name(sklon: "rodilnik") } lahko obdržite tukaj ali premaknete na desno. Preklopite zdaj ali kadarkoli pozneje v <a data-l10n-name="sidebar_settings">nastavitvah stranske vrstice</a>.
+shopping-integrated-new-position-notification-move-left-subtitle = Pregledovalnik mnenj in preostalo vsebino stranske vrstice { -brand-product-name(sklon: "rodilnik") } lahko obdržite tukaj ali premaknete na levo. Preklopite zdaj ali kadarkoli pozneje v <a data-l10n-name="sidebar_settings">nastavitvah stranske vrstice</a>.
 shopping-integrated-new-position-notification-move-right-button = Premakni desno
 shopping-integrated-new-position-notification-move-left-button = Premakni levo
 shopping-integrated-new-position-notification-dismiss-button = Razumem
@@ -285,3 +317,13 @@ shopping-integrated-new-position-notification-dismiss-button = Razumem
 
 shopping-settings-auto-open-and-close-toggle =
     .label = Samodejno odpri in zapri pregledovalnik mnenj
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-settings-auto-open-and-close-description-three-sites = Odpre se ob ogledu izdelkov v trgovinah { $firstSite }, { $secondSite } ter { $thirdSite } in se zapre, ko jih zapustite
+# Description text for regions where we support only one site (e.g. currently used in FR/DE with Amazon).
+# Variables:
+#   $currentSite (String) - The current shopping page name
+shopping-settings-auto-open-and-close-description-single-site = Odpre se ob ogledu izdelkov na strani { $currentSite } in se zapre, ko jih zapustite

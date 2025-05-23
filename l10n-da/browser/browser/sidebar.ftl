@@ -31,6 +31,15 @@ sidebar-history-sort-by-site =
     .label = Sorter efter websted
 sidebar-history-clear =
     .label = Ryd historik
+sidebar-history-sort-by-heading = Sorter efter:
+sidebar-history-sort-option-date =
+    .label = Dato
+sidebar-history-sort-option-site =
+    .label = Websted
+sidebar-history-sort-option-date-and-site =
+    .label = Dato og websted
+sidebar-history-sort-option-last-visited =
+    .label = Senest besøgt
 
 ## Labels for sidebar search
 
@@ -60,9 +69,6 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Udvid sidepanel, når markøren holdes over
-expand-on-hover-message =
-    .heading = Funktionen "udvid, når markøren holdes over" kommer snart
-    .message = I en kommende opdatering kan du udvide sidepanelet, når du holder musemarkøren over den.
 
 ## Labels for sidebar context menu items
 
@@ -72,10 +78,16 @@ sidebar-context-menu-remove-extension =
     .label = Fjern udvidelse
 sidebar-context-menu-report-extension =
     .label = Rapporter udvidelse
+sidebar-context-menu-open-in-tab =
+    .label = Åbn i nyt faneblad
+sidebar-context-menu-open-in-container-tab =
+    .label = Åbn i nyt kontekst-faneblad
 sidebar-context-menu-open-in-window =
     .label = Åbn i et nyt vindue
 sidebar-context-menu-open-in-private-window =
     .label = Åbn i et nyt privat vindue
+sidebar-context-menu-forget-site =
+    .label = Ryd alle data for websted…
 sidebar-context-menu-bookmark-tab =
     .label = Bogmærk faneblad…
 sidebar-context-menu-copy-link =
@@ -95,6 +107,10 @@ sidebar-context-menu-close-remote-tab =
 
 sidebar-history-context-menu-delete-page =
     .label = Slet fra historik
+sidebar-history-context-menu-delete-page-2 =
+    .label = Slet side fra historik
+sidebar-history-context-menu-bookmark-page =
+    .label = Bogmærk side…
 
 ## Labels for sidebar menu items.
 

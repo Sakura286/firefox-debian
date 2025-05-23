@@ -17,6 +17,9 @@ webext-perms-header-unsigned-with-perms = Ավելացնե՞լ { $extension }-ը
 webext-perms-sideload-header = { $extension }-ը ավելացվել է
 webext-perms-optional-perms-header = { $extension }-ը պահանջում է լրացուցիչ թույլտվություններ:
 
+## Headers used in the webextension permissions dialog, inside the content.
+
+
 ##
 
 webext-perms-add =
@@ -82,6 +85,9 @@ webext-perms-host-description-multiple-domains =
        *[other] Մատչել ձեր տվյալներին { $domainCount } տիրույթի կայքերի համար
     }
 
+## Strings for data collection permissions in the permission prompt.
+
+
 ## Headers used in the webextension permissions dialog for synthetic add-ons.
 ## The part of the string describing what privileges the extension gives should be consistent
 ## with the value of webext-site-perms-description-gated-perms-{sitePermission}.
@@ -102,4 +108,7 @@ webext-perms-host-description-multiple-domains =
 webext-site-perms-header-unsigned-with-perms = Ավելացնե՞լ { $extension }-ը: Այս ընդլայնումը չստուգված է: Վնասակար ընդլայնումները կարող են գողանալ Ձեր անձնական տվյալները կամ վտանգել Ձեր համակարգիչը: Ավելացրեք միայն եթե վստահում եք աղբյուրին: Այս ընդլայնումը շնորհում է հետևյալ կարողությունները { $hostname }-ին՝
 
 ## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+
+
+## Colorway theme migration
 

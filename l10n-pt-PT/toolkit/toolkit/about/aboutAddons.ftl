@@ -281,6 +281,14 @@ discopane-notice-recommendations2 =
         Algumas destas recomendações são personalizadas. Estas são baseadas noutras
         extensões que instalou, preferências de perfil e estatísticas de utilização.
 discopane-notice-learn-more = Saber mais
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = O(s) seu(s) tema(s) de estilos de cor foram removidos.
+    .message =
+        O { -brand-product-name } atualizou a coleção dos estilos de cor. Removemos
+        a(s) versão(ões) antiga(s) da sua lista de “Temas Guardados”. Obtenha as novas versões no site de extras.
+colorway-removal-notice-learn-more = Saber mais
+colorway-removal-notice-button = Obter os temas de estilos de cor atualizados
 privacy-policy = Política de privacidade
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -562,3 +570,11 @@ plugins-openh264-name = Codec de vídeo OpenH264 disponibilizado por Cisco Syste
 plugins-openh264-description = Este plugin é instalado automaticamente pela Mozilla para cumprir com a especificação WebRTC e para ativar chamadas WebRTC com dispositivos que requeiram a codificação de vídeo H.264. Visite http://www.openh264.org/ para ver o código fonte do codec e saber mais acerca da implementação.
 plugins-widevine-name = Módulo Widevine Content Decryption disponibilizado por Google Inc.
 plugins-widevine-description = Este plugin ativa a reprodução de multimédia encriptada em conformidade com a especificação Encrypted Media Extensions. A multimédia encriptada é tipicamente utilizada por sites para proteger contra a cópia de conteúdo multimédia premium. Visite https://www.w3.org/TR/encrypted-media/ para mais informação sobre Encrypted Media Extensions.
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+
+addon-permissions-required-data-collection = Recolha de dados necessária:
+addon-permissions-optional-data-collection = Recolha de dados opcional:
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = Permissões e dados

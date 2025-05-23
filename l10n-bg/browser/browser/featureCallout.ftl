@@ -63,6 +63,15 @@ split-dismiss-button-show-fewer-option =
 split-dismiss-button-manage-settings-option =
     .label = Настройки
 
+## Login Status Advisory Callout (points to the account icon)
+
+
+## Bookmarks toolbar callout strings
+
+
+## Perplexity callout strings
+
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Заглавия на разделите в страничната лента
@@ -70,6 +79,10 @@ sidebar-button-callout-subtitle = Използвайте бутона на ст�
 
 ## Sidebar Vertical Tabs Strings
 
+vertical-tabs-callout-1-subtitle = Изпробвайте вертикалното оформление на разделите, за да ги преглеждате по-бързо. Първите потребители тестващи системата съобщават, че това оформление им помага да се чувстват по-организирани. Можете да превключите разположението по всяко време.
+vertical-tabs-callout-1-cta-button = Изпробвайте вертикалните раздели
+vertical-tabs-callout-2-cta-button = Опитайте сега
+vertical-tabs-callout-2-title = Дръжте ли много отворени раздели? Опитайте с вертикални раздели.
 
 ## Sidebar Vertical Tabs Pinning Strings
 
@@ -106,3 +119,11 @@ sidebar-genai-survey-satisfaction-question = Доколко сте доволн�
 sidebar-genai-survey-productive-question =
     До каква степен сте съгласни или не с твърдението:<br/>
     „Чатбота с AI в страничната лента ме прави по-продуктивен/а“?
+# The user can type "print" and "clear" and a button will appear in the
+# search bar (e.g. Print page) the user can click to initiate the action.
+# These example text inputs correlate to the the following strings
+# (either matching the whole string, or the first word of the string).
+# "print" - quickactions-cmd-print
+# "clear" - quickactions-cmd-clearrecenthistory
+# When localizing, ensure the translations match to ensure the action button appears as expected.
+actions-callout-subtitle = Опитайте да въведете действие като „print“, за да отпечатате страница, или „clear“, за да изчистите историята си.

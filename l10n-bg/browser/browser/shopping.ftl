@@ -34,12 +34,15 @@ shopping-message-bar-keep-closed-header =
 
 ## Strings for the product review snippets card
 
+shopping-highlight-shipping = Доставка
 
 ## Strings for show more card
 
 
 ## Strings for the settings card
 
+shopping-settings-recommendations-toggle2 =
+    .label = Показване на препоръки и спонсорирано съдържание
 shopping-settings-recommendations-toggle =
     .label = Показване на реклами при проверка на отзиви
 shopping-settings-opt-out-button = Изключване на проверката на отзиви
@@ -112,6 +115,7 @@ shopping-onboarding-dynamic-subtitle-1 = Вижте колко надеждни 
 # Variables:
 #   $currentSite (str) - The current shopping page name
 shopping-onboarding-single-subtitle = Вижте колко надеждни са отзивите за продукта в <b>{ $currentSite }</b>, преди да купите. Проверка на отзиви, експериментално от { -brand-product-name }, е възможност вградена директно в четеца.
+shopping-onboarding-opt-in-button = Да, опитай
 shopping-onboarding-not-now-button = Не сега
 # Aria-label to make the "steps" of the shopping onboarding container visible to screen readers.
 # Variables:
@@ -125,6 +129,7 @@ shopping-onboarding-welcome-steps-indicator-label =
 
 ## Messages for callout for users not opted into the sidebar integrated version of Review Checker.
 
+shopping-callout-not-opted-in-integrated-reminder-show-fewer = По-малко препоръки
 
 ## Message strings for Review Checker's empty states.
 

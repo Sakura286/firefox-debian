@@ -277,6 +277,12 @@ discopane-notice-recommendations2 =
         Några av dessa rekommendationer är personliga. De är baserade på andra
         tillägg som du har installerat, profilinställningar och användarstatistik.
 discopane-notice-learn-more = Lär dig mer
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = Dina colorway-teman togs bort.
+    .message = { -brand-product-name } har uppdaterat sin colorways-kollektion. Vi tog bort den gamla versionen från listan "Sparade teman". Hämta nya versioner på webbplatsen för tillägg.
+colorway-removal-notice-learn-more = Läs mer
+colorway-removal-notice-button = Få uppdaterade colorways-teman
 privacy-policy = Sekretesspolicy
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -553,3 +559,11 @@ plugins-openh264-name = OpenH264 Video Codec tillhandahållen av Cisco Systems, 
 plugins-openh264-description = Denna insticksmodul installeras automatiskt av Mozilla för att följa WebRTC-specifikationen och möjliggöra WebRTC-samtal med enheter som kräver H.264 video codec. Besök http://www.openh264.org/ för att visa källkoden för codec och lära dig mer om implementationen.
 plugins-widevine-name = Widevine Content dekrypteringsmodul tillhandahålls av Google Inc.
 plugins-widevine-description = Denna insticksmodul möjliggör uppspelning av krypterade media i enlighet med specifikationen för krypterad mediautökning. Krypterade medier används vanligtvis av webbplatser för att skydda mot kopiering av premiummedieinnehåll. Besök https://www.w3.org/TR/encrypted-media/ för mer information om Krypterade Media Extensions.
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+
+addon-permissions-required-data-collection = Obligatorisk datainsamling:
+addon-permissions-optional-data-collection = Valfri datainsamling:
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = Behörigheter och data

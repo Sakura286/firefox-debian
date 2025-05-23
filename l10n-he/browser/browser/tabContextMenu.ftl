@@ -2,6 +2,10 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+
+## Variables:
+##  $tabCount (Number): the number of tabs that are affected by the action.
+
 tab-context-new-tab =
     .label = לשונית חדשה
     .accesskey = ל
@@ -127,3 +131,10 @@ tab-context-send-tabs-to-device =
            *[other] שליחת { $tabCount } לשוניות למכשיר
         }
     .accesskey = ש
+tab-context-unload-n-tabs =
+    .label =
+        { $tabCount ->
+            [1] ביטול טעינת לשונית
+           *[other] ביטול טעינת { $tabCount } לשוניות
+        }
+    .accesskey = ב

@@ -63,6 +63,17 @@ split-dismiss-button-show-fewer-option =
 split-dismiss-button-manage-settings-option =
     .label = مدیریت تنظیمات
 
+## Login Status Advisory Callout (points to the account icon)
+
+
+## Bookmarks toolbar callout strings
+
+bookmarks-toolbar-callout-1-primary-button-label = افزودن نشانک
+
+## Perplexity callout strings
+
+perplexity-callout-primary-label = از پرپلکسیتی بپرسید
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = عنوان زبانه‌ها را در نوار کناری نشان بده

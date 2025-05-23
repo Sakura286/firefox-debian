@@ -117,6 +117,8 @@ newtab-menu-delete-pocket = { -pocket-brand-name }’tan sil
 newtab-menu-archive-pocket = { -pocket-brand-name }’ta arşivle
 newtab-menu-show-privacy-info = Sponsorlarımız ve gizliliğiniz
 newtab-menu-about-fakespot = { -fakespot-brand-name } hakkında
+# Report is a verb (i.e. report issue with the content).
+newtab-menu-report = Raporla
 newtab-menu-report-content = Bu içeriği rapor et
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
@@ -249,9 +251,6 @@ newtab-pocket-learn-more = Daha fazla bilgi al
 newtab-pocket-cta-button = { -pocket-brand-name }’ı edinin
 newtab-pocket-cta-text = Sevdiğiniz yazıları { -pocket-brand-name }’a kaydedin, aklınızı okumaya değer şeylerle doldurun.
 newtab-pocket-pocket-firefox-family = { -pocket-brand-name }, { -brand-product-name } ailesinin bir parçasıdır
-# A save to Pocket button that shows over the card thumbnail on hover.
-newtab-pocket-image =
-    .aria-label = { -pocket-brand-name }
 newtab-pocket-save = Kaydet
 newtab-pocket-saved = Kaydedildi
 
@@ -387,7 +386,6 @@ newtab-wallpaper-suspension-bridge = Gündüz vakti gri asma köprü fotoğrafı
 newtab-wallpaper-sand-dunes = Beyaz kumullar
 newtab-wallpaper-palm-trees = Tan vaktinde hindistancevizi ağaçlarının silueti
 newtab-wallpaper-blue-flowers = Açmış mavi renkli çiçeklerin yakın plan fotoğrafı
-newtab-wallpaper-forest-trees = Sisle kaplı ağaçlar
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
@@ -513,7 +511,7 @@ newtab-section-confirm-block-topic-p2 = Engellenen konular artık akışınızda
 #   $topic (string) - Name of topic that user is blocking
 newtab-section-block-topic-button = { $topic } konusunu engelle
 
-## Panel in the Customize menu section to manage followed and blocked topics
+## Strings for custom wallpaper highlight
 
 newtab-section-mangage-topics-title = Konular
 newtab-section-manage-topics-button-v2 =
@@ -526,6 +524,16 @@ newtab-custom-wallpaper-title = Artık kendi duvar kâğıtlarınızı kullanabi
 # 'Make firefox yours" means to customize or personalize
 newtab-custom-wallpaper-subtitle = { -brand-product-name } tarayıcınızı kişiselleştirmek için kendi duvar kâğıdınızı yükleyin veya istediğiniz rengi seçin.
 newtab-custom-wallpaper-cta = Deneyin
+
+## Strings for download mobile highlight
+
+newtab-download-mobile-highlight-title = Mobil cihazlar için { -brand-product-name }’u indirin
+# "Scan the code" refers to scanning the QR code that appears above the body text that leads to Firefox for mobile download.
+newtab-download-mobile-highlight-body-variant-a = Her yerde güvenle gezinmek için kodu okutun.
+newtab-download-mobile-highlight-body-variant-b = Sekmelerinizi, parolalarınızı ve diğer verilerinizi eşitleyerek kaldığınız yerden devam edin.
+newtab-download-mobile-highlight-body-variant-c = { -brand-product-name } tarayıcınızı yanınızda taşıyabileceğinizi biliyor muydunuz? Aynı tarayıcı artık cebinizde.
+newtab-download-mobile-highlight-image =
+    .aria-label = Mobil cihazlar için { -brand-product-name }’u indirebileceğiniz QR kodu
 
 ## Strings for reporting ads and content
 
@@ -547,5 +555,5 @@ newtab-report-content-spam-misleading =
     .label = Spam veya yanıltıcı
 newtab-report-cancel = Vazgeç
 newtab-report-submit = Gönder
-newtab-toast-thanks-for-feedback =
-    .message = Görüşleriniz için teşekkür ederiz.
+newtab-toast-thanks-for-reporting =
+    .message = Raporunuz için teşekkür ederiz.

@@ -3,6 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 do-not-track-description = Ad yazen asɣal “ur sfuɣul ara” ɣer ismal web akken ad gzun belli ur tebɣiḍ ara asfuɣel
+do-not-track-removal = Dayen, ur nettεawan ara tamuli “Ur ṭṭafar ara”
 do-not-track-description2 =
     .label = Ssuter i yismal web “Ur yi-ṭṭafaren ara”
     .accesskey = s
@@ -60,6 +61,7 @@ pane-experimental-description2 = Abeddel n yiɣewwaren n twila lqayen zemren ad 
 settings-pane-labs-title = { -firefoxlabs-brand-name }
 settings-category-labs =
     .tooltiptext = { -firefoxlabs-brand-name }
+pane-experimental-description3 = Ɛreḍ timahilin-nneɣ tirmitanin! Ha-tent-an deg usnefli, la ttnernint. Ayen i izemren ad d-yeglu s usemdu ɣef wamek iteddu { -brand-short-name }.
 pane-experimental-reset =
     .label = Err-d iɣewwaren imezwer
     .accesskey = R
@@ -136,6 +138,7 @@ windows-launch-on-login =
     .label = Ldi { -brand-short-name } s wudem awurman mi ara yekker uselkim-ik·im
     .accesskey = L
 windows-launch-on-login-disabled = Asmenyif-a yensa deg Windows. I ubeddel-is, rzu ɣer <a data-l10n-name="startup-link">Asnas n usenker</a> deg yiɣewwaren n unagraw.
+windows-launch-on-login-profile-disabled = Rmed taxtiṛt-a s uṛcem n “{ profile-manager-use-selected.label }” deg usfaylu “Fren amaɣnu n useqdac”.
 startup-restore-warn-on-quit =
     .label = Lɣu ticki tettefɣeḍ seg iminig
 disable-extension =
@@ -145,6 +148,11 @@ preferences-data-migration-description = Kter ticraḍ n yisebtar, awalen uffire
 preferences-data-migration-button =
     .label = Kter isefka
     .accesskey = t
+preferences-profiles-header = Imeɣna
+preferences-manage-profiles-description = Yal amaɣnu yessemgired gar yisefka n tunigin d yiɣewwaren , gar-asen azray, awalen n uɛeddi d wayen niḍen.
+preferences-manage-profiles-learn-more = Issin ugar
+preferences-manage-profiles-button =
+    .label = Sefrek imaɣunen
 tabs-group-header = Iccaren
 ctrl-tab-recently-used-order =
     .label = Ctrl+Tab yessezray-d accaren n umizzwer yettwasqedcen melmi kan
@@ -152,6 +160,17 @@ ctrl-tab-recently-used-order =
 open-new-link-as-tabs =
     .label = Ldi iseɣwan deg iccaren deg umḍiq n isfuyla imaynuten
     .accesskey = L
+ask-on-close-multiple-tabs =
+    .label = Ssuter send amdal n waṭas n waccaren
+    .accesskey = m
+# This string is used for the confirm before quitting preference.
+# Variables:
+#   $quitKey (string) - the quit keyboard shortcut, and formatted
+#                       in the same manner as it would appear,
+#                       for example, in the File menu.
+ask-on-quit-with-key =
+    .label = Ssuter send ad teffɣeḍ s { $quitKey }
+    .accesskey = s
 confirm-on-close-multiple-tabs =
     .label = Sentem send amdal n waṭas n waccaren
     .accesskey = ṭ
@@ -208,6 +227,18 @@ containers-remove-alert-msg =
     }
 containers-remove-ok-button = Kkes amagbar-a
 containers-remove-cancel-button = Ur tekkes ara amagbar-a
+settings-tabs-show-image-in-preview =
+    .label = Sken-d taskant mi ara tettezziḍ ɣef yiccer
+    .accessKey = k
+browser-layout-header = Taneɣruft n yiminig
+browser-layout-horizontal-tabs =
+    .label = Accaren iglawanen
+browser-layout-horizontal-tabs-desc = Sken i usawen n yiminig
+browser-layout-vertical-tabs =
+    .label = Accaren ubdiden
+browser-layout-vertical-tabs-desc = Sken deg yidis n yiminig, deg ufeggag adisan
+browser-layout-show-sidebar =
+    .label = Sken afeggag adisan
 
 ## General Section - Language & Appearance
 
@@ -231,6 +262,10 @@ preferences-web-appearance-choice-input-dark =
     .aria-description = { preferences-web-appearance-choice-tooltip-dark.title }
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
+preferences-web-appearance-override-warning3 =
+    .message = Iɣewwaren n usenqed ugnil ttbeddilent arwes n usmel web.
+# This can appear when using windows HCM or "Override colors: always" without
+# system colors.
 preferences-web-appearance-override-warning = Tifranin-ik•im n yiniten ttbeddilent arwes n usmel web. <a data-l10n-name="colors-link">Sefrek initen</a>
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
@@ -239,6 +274,16 @@ preferences-web-appearance-override-warning2 =
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Sefrek isental n { -brand-short-name } deg <a data-l10n-name="themes-link">yiseɣzaf & yisental</a>
+preferences-contrast-control-header = Asenqed n ugnil
+preferences-contrast-control-use-platform-settings =
+    .label = Awurman (seqdec iɣewwaren n unagraw)
+    .accesskey = A
+preferences-contrast-control-off =
+    .label = Yensa
+    .accesskey = Y
+preferences-contrast-control-custom =
+    .label = Sagen
+    .accesskey = S
 preferences-colors-header = Initen
 preferences-colors-description = Snefli initen n wudem amezwer n { -brand-short-name } i uḍris, igilalen n yismal web akked yiseɣwan.
 preferences-colors-manage-button =
@@ -597,6 +642,7 @@ home-prefs-snippets-header =
 home-prefs-snippets-description-new = Iwellihen d yisallen sɣur { -vendor-short-name } akked { -brand-product-name }
 home-prefs-weather-header =
     .label = Tagnawt
+home-prefs-weather-description = Taḥawact ɣef liḥala n tegnawt assa
 home-prefs-weather-learn-more-link = Issin ugar
 # Variables:
 #   $num (number) - Number of rows displayed
@@ -774,6 +820,9 @@ sync-currently-syncing-creditcards = Tikarḍiwin n usmad
 sync-currently-syncing-payment-methods = Tarrayin n uxelleṣ
 sync-currently-syncing-addons = Izegrar
 sync-currently-syncing-settings = Iɣewwaren
+sync-manage-options =
+    .label = Sefrek amtawi…
+    .accesskey = S
 sync-change-options =
     .label = Snifel…
     .accesskey = f
@@ -961,6 +1010,9 @@ autofill-payment-methods-checkbox-submessage = Deg-s tikarḍiwin n lbenkat
     .accesskey = D
 autofill-saved-payment-methods-button = Isseklas tarrayin n uxelleṣ
     .accesskey = s
+# This operation requires the user to authenticate with the operating system (device sign-in)
+autofill-reauth-payment-methods-checkbox = Ssuter tuqqna ɣer yibenk i wakken ad tesferkeḍ tarrayin n uxelleṣ
+    .accesskey = u
 
 ## Privacy Section - History
 
@@ -1066,6 +1118,13 @@ cookie-banner-blocker-checkbox-label =
 
 addressbar-header = Afeggag n tansa
 addressbar-suggest = Ticki tesqedceḍ afeggag n tansa, sumer
+# When Firefox Suggest is enabled, this replaces `addressbar-header`.
+addressbar-header-firefox-suggest = Afeggag n tansiwin — { -firefox-suggest-brand-name }
+# When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
+addressbar-suggest-firefox-suggest = Fren anaw n yisumar ara d-ibanen deg ufeggag n tansiwin.
+# When Firefox Suggest is enabled, a "Learn more" link appears at the end of
+# `addressbar-suggest-firefox-suggest`.
+addressbar-locbar-firefox-suggest-learn-more = Issin ugar
 addressbar-locbar-history-option =
     .label = Azray n tunigin
     .accesskey = M
@@ -1095,7 +1154,20 @@ addressbar-suggestions-settings = Snifel ismenyifen i yisumar n umsedday n unadi
 addressbar-locbar-showrecentsearches-option =
     .label = Sken inadiyen imaynuten
     .accesskey = m
+addressbar-locbar-showtrendingsuggestions-option =
+    .label = Sken isumar n unadi i yettuɛelqen
+    .accesskey = t
+# Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
+addressbar-locbar-suggest-nonsponsored-option =
+    .label = Isumar seg { -brand-short-name }
+addressbar-locbar-suggest-nonsponsored-desc = Awi isumar seg web yeqqnen ɣer unadi-k·m.
+addressbar-locbar-suggest-sponsored-option =
+    .label = Isumar sɣur imendaden
+addressbar-locbar-suggest-sponsored-desc = Mudd tallalt i { -brand-short-name } s uskan n yisumar i d-yettuwellhen sya ɣer da
 addressbar-quickactions-learn-more = Issin ugar
+addressbar-dismissed-suggestions-label = Isumar i yettwanfen
+addressbar-restore-dismissed-suggestions-button =
+    .label = Err-d
 
 ## Privacy Section - Content Blocking
 
@@ -1181,6 +1253,11 @@ content-blocking-fingerprinters-label =
 content-blocking-known-fingerprinters-label =
     .label = Idsilen umḍinen ussinen
     .accesskey = U
+# The suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-suspected-fingerprinters-label =
+    .label = Idlisen umḍinen yella ccek deg-sen
+    .accesskey = I
 
 ## Privacy Section - Tracking
 
@@ -1245,17 +1322,34 @@ permissions-addon-exceptions =
 collection-header = Alqqaḍ d useqdec n isefka { -brand-short-name }
 collection-header2 = Alqqaḍ d useqdec n yisefka { -brand-short-name }
     .searchkeywords = telemetry
+preferences-collection-privacy-notice = Wali tasertit n tbaḍnit
+preferences-across-profiles = Iɣewwaren-a ttwasnasen ɣef meṛṛa imaɣnuten n { -brand-product-name } ɣef yibenk-a.
+preferences-view-profiles = Sken akk imaɣnuten
 collection-description = Ad k-d-nefk afus akken ad tferneḍ aleqqwaḍ n wayen kan ilaqen i weqaεed n { -brand-short-name } i yal yiwen. Ad k-d-nsuter yal tikkelt tasiregt send ad nawi talɣut tudmawant.
 collection-privacy-notice = Tasertit n tbaḍnit
 collection-health-report-telemetry-disabled = Ur tezgiḍ teǧǧiḍ { -vendor-short-name } ad d-yelqeḍ isefka itiknikanen akked wid n temyigawt. Meṛṛa isefka yezrin ad ttwakksen deg 30 n wussan.
 collection-health-report-telemetry-disabled-link = Issin ugar
+collection-usage-ping-description = Aya yettallel { -vendor-short-name } ad tessekyed amḍan n yiseqdacen urmiden.
+collection-health-report2 =
+    .label = Azen isefka itiknikanen d yimyigawen ɣer { -vendor-short-name }
+    .accesskey = r
 collection-health-report =
     .label = Sireg { -brand-short-name } ad yazen isefka itiknikanen ɣer { -vendor-short-name }
     .accesskey = r
 collection-health-report-link = Lmed ugar
+collection-studies2 =
+    .label = Sbedd syen bdu almad
+collection-studies-description = Ɛreḍ timahilin d tektiwin send ma ad asent-nserrḥen akk i medden.
 collection-studies =
     .label = Sireg { -brand-short-name } ad yessebded sakin ad isenker tizrawin
 collection-studies-link = Wali tizrawin n { -brand-short-name }
+# This message is displayed above disabled data sharing options in developer builds
+# or builds with no Telemetry support available.
+collection-health-report-disabled2 = Aneqqis n isefka ur irmid ara i uswel-a n usefsu.
+collection-backlogged-crash-reports2 =
+    .label = Azen s wudem awurman ineqqisen n truẓi
+    .accesskey = i
+collection-backlogged-crash-reports-description = Tallalt-a { -vendor-short-name } ad tesnined syen ad tṣeggem uguren akked yiminig. Ineqqisen zemren ad d-skecmen isefka udmawanen neɣ imḥulfa.
 addon-recommendations =
     .label = Sireg { -brand-short-name } ad yeg iwellihen n usiɣzef udmawan
 addon-recommendations-link = Issin ugar
@@ -1275,6 +1369,7 @@ privacy-segmentation-radio-on =
 
 ## Privacy Section - Website Advertising Preferences
 
+website-advertising-header = Ismenyifen n udellel n yismal web
 
 ## Privacy Section - Security
 ##

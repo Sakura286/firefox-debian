@@ -273,6 +273,15 @@ discopane-notice-recommendations = Někotre z tutych doporučenjow su personaliz
 discopane-notice-recommendations2 =
     .message = Někotre z tutych doporučenjow su personalizowane. Bazuja na rozšěrjenjach, kotrež sće instalował, profilowych nastajenjach a wužiwanskej statistice.
 discopane-notice-learn-more = Dalše informacije
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = Waše drasty barbowych kombinacijow su so wotstronili.
+    .message =
+        { -brand-product-name } je swoju zběrku barbowych kombinacijow zaktualizował. Smy stare wersije
+        z wašeje lisćiny „Składowane drasty“ wotstronili. Wobstarajće sej nowe wersije ze
+        sydła přidatkow
+colorway-removal-notice-learn-more = Dalše informacije
+colorway-removal-notice-button = Wobstarajće sej zaktualizowane drasty barbowych kombinacijow
 privacy-policy = Prawidła priwatnosće
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -556,3 +565,11 @@ plugins-openh264-name = OpenH264 Video Codec wot Cisco Systems, Inc.
 plugins-openh264-description = Tutón tykač so wot Mozilla awtomatisce instaluje, zo by specifikaciji WebRTC wotpowědował a wołanja WebRTC z gratami zmóžnił, kotrež sej widejocodec H.264 wužaduja. Wopytajće http://www.openh264.org/, zo byšće sej codecowy žórłowy kod wobhladał a wjace wo implementaciji zhonił.
 plugins-widevine-name = Modul Widevine za dekodowanje wobsaha wot Google Inc.
 plugins-widevine-description = Tutón tykač wothrawanje zaklučowanych medijow po specifikaciji za rozšěrjenja zaklučowanych medijow zmóžnja. Zaklučowane medije so zwjetša wot sydła k škitu před kopěrowanjom premijoweho medijoweho wobsaha wužiwaja. Wopytajće https://www.w3.org/TR/encrypted-media/ za dalše informacije wo rozšěrjenjach zaklučowanych medijow.
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+
+addon-permissions-required-data-collection = Trěbne hromadźenje datow:
+addon-permissions-optional-data-collection = Opcionalne hromadźenje datow:
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = Prawa a daty

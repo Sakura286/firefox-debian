@@ -66,6 +66,44 @@ split-dismiss-button-manage-settings-option =
 split-dismiss-button-default-label =
     .title = Ďalšie možnosti
 
+## Login Status Advisory Callout (points to the account icon)
+
+# The 'account icon' is the toolbar button with a 'profile' icon of a human
+# head/shoulders. It's for dealing with your Mozilla account. When hovering the
+# icon, the tooltip says 'Account'.
+login-status-advisory-title = Ste odhlásení. Kliknutím na ikonu účtu sa prihláste.
+
+## Bookmarks toolbar callout strings
+
+bookmarks-toolbar-callout-1-title = Chcete pridať túto stránku na panel Záložiek?
+bookmarks-toolbar-callout-1-subtitle = Vaša záložka bude uložená hneď pod panelom s adresou, aby ste k nej mali rýchly prístup.
+bookmarks-toolbar-callout-1-primary-button-label = Pridať záložku
+bookmarks-toolbar-callout-1-secondary-button-label = Nie, ďakujem
+# Visible if user adds a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2a-title = Jednoducho pridajte ďalšie záložky
+bookmarks-toolbar-callout-2a-subtitle = Karty tu môžete presúvať myšou, aby ste mali viac svojich obľúbených stránok na dosah.
+bookmarks-toolbar-callout-2a-primary-button-label = Rozumiem
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2a-secondary-button-label = Skryť panel nástrojov
+# Visible if user declines to add a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2b-title = Ponechať panel so záložkami otvorený?
+bookmarks-toolbar-callout-2b-subtitle = Môžete pridať ďalšie stránky, ktoré navštevujete častejšie. Karty sem jednoducho presuňte myšou, aby ste mali obľúbené webové stránky na dosah.
+bookmarks-toolbar-callout-2b-primary-button-label = Ponechať otvorený
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2b-secondary-button-label = Nie, ďakujem
+
+## Perplexity callout strings
+
+perplexity-callout-theme-1-title = Potrebujete správnu odpoveď, hneď?
+perplexity-callout-theme-2-title = Vyskúšajte Perplexity: nový spôsob vyhľadávania
+perplexity-callout-theme-1-subtitle-1 = Vyskúšajte Perplexity. Zvolíte si ho pomocou tlačidla vyhľadávania a dostanete úplné odpovede vrátane zdrojov.
+perplexity-callout-theme-1-subtitle-2 = Pýtajte sa. Získajte úplné a dobre citované odpovede. Ak chcete vyskúšať Perplexity, zvolíte si ho pomocou tlačidla vyhľadávania.
+perplexity-callout-theme-2-subtitle-1 = Opýtajte sa Perplexity. Dostanete kompletné odpovede vrátane zdrojov.
+perplexity-callout-theme-2-subtitle-2 = Pýtajte sa. Získajte úplné a dobre citované odpovede.
+perplexity-callout-primary-label = Opýtajte sa Perplexity
+perplexity-callout-secondary-label-1 = Zavrieť
+perplexity-callout-secondary-label-2 = Rozumiem
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Zobrazovať názvy kariet na bočnom paneli

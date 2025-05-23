@@ -117,6 +117,8 @@ newtab-menu-delete-pocket = Supprimer de { -pocket-brand-name }
 newtab-menu-archive-pocket = Archiver dans { -pocket-brand-name }
 newtab-menu-show-privacy-info = Nos sponsors et votre vie privée
 newtab-menu-about-fakespot = À propos de { -fakespot-brand-name }
+# Report is a verb (i.e. report issue with the content).
+newtab-menu-report = Signaler
 newtab-menu-report-content = Signaler ce contenu
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
@@ -249,9 +251,6 @@ newtab-pocket-learn-more = En savoir plus
 newtab-pocket-cta-button = Installer { -pocket-brand-name }
 newtab-pocket-cta-text = Enregistrez les articles que vous aimez dans { -pocket-brand-name }, et stimulez votre imagination avec des lectures fascinantes.
 newtab-pocket-pocket-firefox-family = { -pocket-brand-name } fait partie de la famille { -brand-product-name }
-# A save to Pocket button that shows over the card thumbnail on hover.
-newtab-pocket-image =
-    .aria-label = { -pocket-brand-name }
 newtab-pocket-save = Enregistrer
 newtab-pocket-saved = Enregistrée
 
@@ -387,7 +386,6 @@ newtab-wallpaper-suspension-bridge = Photographie diurne en noir et blanc d’un
 newtab-wallpaper-sand-dunes = Dunes de sable blanc
 newtab-wallpaper-palm-trees = Silhouette de cocotiers pendant un crépuscule doré
 newtab-wallpaper-blue-flowers = Macrophotographie d’une fleur éclose aux pétales bleus
-newtab-wallpaper-forest-trees = Arbres dans le brouillard
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
@@ -513,7 +511,7 @@ newtab-section-confirm-block-topic-p2 = Les sujets bloqués n’apparaîtront pl
 #   $topic (string) - Name of topic that user is blocking
 newtab-section-block-topic-button = Bloquer { $topic }
 
-## Panel in the Customize menu section to manage followed and blocked topics
+## Strings for custom wallpaper highlight
 
 newtab-section-mangage-topics-title = Sujets
 newtab-section-manage-topics-button-v2 =
@@ -522,7 +520,20 @@ newtab-section-mangage-topics-followed-topics = Suivis
 newtab-section-mangage-topics-followed-topics-empty-state = Vous n’avez pas encore suivi de sujet.
 newtab-section-mangage-topics-blocked-topics = Bloqués
 newtab-section-mangage-topics-blocked-topics-empty-state = Vous n’avez pas encore bloqué de sujet.
+newtab-custom-wallpaper-title = Les fonds d’écran personnalisés sont disponibles
+# 'Make firefox yours" means to customize or personalize
+newtab-custom-wallpaper-subtitle = Téléchargez votre propre fond d’écran ou choisissez votre couleur, et appropriez-vous { -brand-product-name }.
 newtab-custom-wallpaper-cta = Essayer
+
+## Strings for download mobile highlight
+
+newtab-download-mobile-highlight-title = Téléchargez { -brand-product-name } pour mobile
+# "Scan the code" refers to scanning the QR code that appears above the body text that leads to Firefox for mobile download.
+newtab-download-mobile-highlight-body-variant-a = Scannez le code pour naviguer en sécurité où que vous soyez.
+newtab-download-mobile-highlight-body-variant-b = Reprenez là où vous en étiez lorsque vous synchronisez vos onglets, mots de passe, et bien plus.
+newtab-download-mobile-highlight-body-variant-c = Saviez-vous que vous pouvez emporter { -brand-product-name } avec vous ? Le même navigateur, dans votre poche.
+newtab-download-mobile-highlight-image =
+    .aria-label = Code QR pour télécharger { -brand-product-name } pour mobile
 
 ## Strings for reporting ads and content
 
@@ -544,5 +555,5 @@ newtab-report-content-spam-misleading =
     .label = Spam ou trompeur
 newtab-report-cancel = Annuler
 newtab-report-submit = Envoyer
-newtab-toast-thanks-for-feedback =
-    .message = Merci de votre retour.
+newtab-toast-thanks-for-reporting =
+    .message = Merci pour votre signalement.

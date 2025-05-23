@@ -282,6 +282,12 @@ discopane-notice-recommendations2 =
         Некоторые из этих рекомендаций персонализированы. Они основаны на других
         установленных вами расширениях, настройках профиля и статистике использования.
 discopane-notice-learn-more = Подробнее
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = Ваши темы с расцветками были удалены.
+    .message = { -brand-product-name } обновил коллекцию расцветок. Старые версии удалены из списка «Сохранённые темы». Получите новые версии на сайте дополнений.
+colorway-removal-notice-learn-more = Подробнее
+colorway-removal-notice-button = Получить обновлённые темы с расцветками
 privacy-policy = Политика приватности
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -564,3 +570,11 @@ plugins-openh264-name = Видеокодек OpenH264, предоставлен�
 plugins-openh264-description = Плагин автоматически установлен Mozilla для реализации спецификации WebRTC и выполнения звонков через WebRTC на устройства, требующие использования видеокодека H.264. Посетите https://www.openh264.org/ для просмотра исходного кода кодека и получения подробной информации о его реализации.
 plugins-widevine-name = Плагин расшифровки контента Widevine, предоставленный Google Inc.
 plugins-widevine-description = Плагин включает поддержку воспроизведения зашифрованного медиа в соответствии со спецификацией Encrypted Media Extensions (EME). Зашифрованные медиа обычно используются сайтами для защиты от копирования премиум медиа-контента. Посетите https://www.w3.org/TR/encrypted-media/ для получения подробной информации об Encrypted Media Extensions (EME).
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+
+addon-permissions-required-data-collection = Требуемый сбор данных:
+addon-permissions-optional-data-collection = Необязательный сбор данных:
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = Разрешения и данные

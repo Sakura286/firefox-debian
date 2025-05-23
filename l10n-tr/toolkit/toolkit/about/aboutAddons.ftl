@@ -278,6 +278,12 @@ discopane-notice-recommendations2 =
         Bu önerilerden bazıları size özeldir. Önerilerimiz; yüklediğiniz
         diğer uzantıları, profil tercihlerinizi ve kullanım istatistiklerinizi temel alır.
 discopane-notice-learn-more = Daha fazla bilgi al
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = Renk kuşağı temalarınız kaldırıldı.
+    .message = { -brand-product-name } renk kuşağı koleksiyonu güncellendi. “Kayıtlı temalar” listenizdeki eski sürümleri kaldırdık. Yeni sürümler eklenti sitemizden indirebilirsiniz.
+colorway-removal-notice-learn-more = Daha fazla bilgi alın
+colorway-removal-notice-button = Güncellenen renk kuşağı temalarını indirin
 privacy-policy = Gizlilik İlkeleri
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -549,3 +555,11 @@ plugins-openh264-name = OpenH264 Video Çözücü (sağlayan: Cisco Systems, Inc
 plugins-openh264-description = Bu yan uygulama, WebRTC şartnamesine uyum sağlamak ve H.264 video çözücüye ihtiyaç duyan cihazlarda WebRTC görüşmeleri yapabilmek amacıyla Mozilla tarafından otomatik yüklenir. Çözücünün kaynak kodlarını görmek ve daha fazla bilgi almak için http://www.openh264.org/ adresini ziyaret edin.
 plugins-widevine-name = Widevine İçerik Çözme Modülü (sağlayan: Google Inc.)
 plugins-widevine-description = Bu yan uygulama, Encrypted Media Extensions şartnamesine uygun olarak şifrelenmiş ortamların oynatılmasını sağlar. Şifrelenmiş ortamlar genellikle ücretli içeriklerin kopyalanmasını engellemek isteyen siteler tarafından kullanılır. Encrypted Media Extensions hakkında daha fazla bilgi için https://www.w3.org/TR/encrypted-media/ adresini ziyaret edebilirsiniz.
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+
+addon-permissions-required-data-collection = Toplanması gereken veriler:
+addon-permissions-optional-data-collection = Toplanması isteğe bağlı veriler:
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = İzinler ve veriler

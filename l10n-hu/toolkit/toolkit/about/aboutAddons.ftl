@@ -283,6 +283,15 @@ discopane-notice-recommendations2 =
         Ezen javaslatok egy része személyre szabott. Ennek alapja a telepített kiegészítői,
         a profilbeállításai és a használati statisztikái.
 discopane-notice-learn-more = További tudnivalók
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = A színvilágtémái el lettek távolítva.
+    .message =
+        A { -brand-product-name } frissítette a színvilág-gyűjteményét. Eltávolítottuk
+        a régi verziókat a „Mentett témák” listából. Szerezzen be új verziókat
+        a kiegészítők oldalán.
+colorway-removal-notice-learn-more = További tudnivalók
+colorway-removal-notice-button = Frissített színvilágtémák beszerzése
 privacy-policy = Adatvédelmi irányelvek
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -554,3 +563,11 @@ plugins-openh264-name = OpenH264 videokodek a Cisco Systems, Inc.-től
 plugins-openh264-description = Ezt a bővítményt a Mozilla automatikusan telepítette a WebRTC specifikációnak való megfelelés érdekében, és a WebRTC hívások lehetővé tételéhez olyan eszközökkel, amelyek a H.264 videokodeket igénylik. Keresse fel a http://www.openh264.org/ oldalt a megvalósítással kapcsolatos további tudnivalókért.
 plugins-widevine-name = Widevine tartalom-visszafejtő modul a Google Inc.-től
 plugins-widevine-description = Ez a bővítmény lehetővé teszi a titkosított médiák lejátszását, az Encrypted Media Extensions specifikációnak megfelelően. Titkosított médiát jellemzően azok az oldalak használnak, amelyek a prémium médiatartalmak másolása ellen védekeznek. A titkosított médiakiterjesztésekről szóló további információkért keresse fel az https://www.w3.org/TR/encrypted-media/ oldalt.
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+
+addon-permissions-required-data-collection = Szükséges adatgyűjtés:
+addon-permissions-optional-data-collection = Nem kötelező adatgyűjtés:
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = Engedélyek és adatok

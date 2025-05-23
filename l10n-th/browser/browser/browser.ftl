@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = จัดการ { -firefox-suggest-brand-name }
     .accesskey = M
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = รายงานตำแหน่งที่ไม่แม่นยำ
+urlbar-result-menu-show-less-frequently =
+    .label = แสดงน้อยลง
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = ไม่ต้องแสดงคำแนะนำเกี่ยวกับสภาพอากาศ
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = ขอบคุณสำหรับข้อคิดเห็นของคุณ
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = ขอบคุณสำหรับข้อคิดเห็นของคุณ คุณจะไม่เห็นคำแนะนำเกี่ยวกับสภาพอากาศอีกต่อไป
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -327,10 +344,17 @@ search-one-offs-actions =
 
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = ดูส่วนเสริม
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-addons3 = ส่วนขยาย, ชุดตกแต่ง, ส่วนเสริม
 quickactions-cmd-addons2 = ส่วนเสริม
 # Opens the bookmarks library window
 quickactions-bookmarks2 = จัดการที่คั่นหน้า
 quickactions-cmd-bookmarks = ที่คั่นหน้าที่คั่นหน้า
+# Opens a SUMO article explaining how to clear history
+quickactions-clearrecenthistory = ล้างประวัติล่าสุด
+quickactions-cmd-clearrecenthistory = ล้างประวัติล่าสุด, ประวัติ
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = ล้างประวัติ
 quickactions-cmd-clearhistory = ล้างประวัติ
@@ -340,8 +364,18 @@ quickactions-cmd-downloads = ดาวน์โหลด
 # Opens about:addons page in the extensions section
 quickactions-extensions = จัดการส่วนขยาย
 quickactions-cmd-extensions = ส่วนขยาย
+# Opens Firefox View
+quickactions-firefoxview = เปิด { -firefoxview-brand-name }
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = เปิด { -firefoxview-brand-name }, { -firefoxview-brand-name }, เปิด view, view
+# Opens SUMO home page
+quickactions-help = ความช่วยเหลือของ { -brand-product-name }
+quickactions-cmd-help = ความช่วยเหลือ, สนับสนุน
 # Opens the devtools web inspector
 quickactions-inspector2 = เปิดเครื่องมือนักพัฒนา
+quickactions-cmd-inspector2 = ตัวตรวจสอบ, devtools, เครื่องมือนักพัฒนา
 quickactions-cmd-inspector = ตัวตรวจสอบ, devtools
 # Opens about:logins
 quickactions-logins2 = จัดการรหัสผ่าน
@@ -354,6 +388,7 @@ quickactions-print2 = พิมพ์หน้า
 quickactions-cmd-print = พิมพ์
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = บันทึกหน้าเป็น PDF
+quickactions-cmd-savepdf2 = pdf, บันทึกหน้า
 quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = เปิดหน้าต่างส่วนตัว
@@ -366,9 +401,12 @@ quickactions-restart = เริ่มการทำงาน { -brand-short-na
 quickactions-cmd-restart = เริ่มการทำงานใหม่
 # Opens the screenshot tool
 quickactions-screenshot3 = จับภาพหน้าจอ
+quickactions-cmd-screenshot2 = ภาพหน้าจอ, เก็บภาพหน้าจอ
 quickactions-cmd-screenshot = ภาพหน้าจอ
 # Opens about:preferences
 quickactions-settings2 = จัดการการตั้งค่า
+# "manage" should match the corresponding command, which is “Manage settings” in English.
+quickactions-cmd-settings2 = การตั้งค่า, ค่าปรับแต่ง, ตัวเลือก, จัดการ
 quickactions-cmd-settings = การตั้งค่า, ค่าปรับแต่ง, ตัวเลือก
 # Opens about:addons page in the themes section
 quickactions-themes = จัดการชุดตกแต่ง
@@ -378,6 +416,7 @@ quickactions-update = อัปเดต { -brand-short-name }
 quickactions-cmd-update = อัปเดต
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = ดูต้นฉบับหน้า
+quickactions-cmd-viewsource2 = ดูต้นฉบับ, ต้นฉบับ, ต้นฉบับหน้า
 quickactions-cmd-viewsource = ดูต้นฉบับ, ต้นฉบับ
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -684,6 +723,17 @@ urlbar-result-action-undefined-calculator-result = ไม่นิยาม
 #  $result (String): the string representation for a result in scientific notation
 #  (e.g. "1.0e17").
 urlbar-result-action-calculator-result-scientific-notation = = { $result }
+# Shows the result of a formula expression being calculated, this is used for numbers >= 1.
+# The last = sign will be shown as part of the result (e.g. "= 2").
+# Variables
+#  $result (String): the string representation for a formula result
+urlbar-result-action-calculator-result-3 = = { NUMBER($result, useGrouping: "false", maximumFractionDigits: 8) }
+# Shows the result of a formula expression being calculated, to a maximum of 9 significant
+# digits. This is used for numbers < 1.
+# The last = sign will be shown as part of the result (e.g. "= 0.333333333").
+# Variables
+#  $result (String): the string representation for a formula result
+urlbar-result-action-calculator-result-decimal = = { NUMBER($result, maximumSignificantDigits: 9) }
 
 ## Strings used for buttons in the urlbar
 
@@ -962,6 +1012,9 @@ panel-save-update-password = รหัสผ่าน
 # "More" item in macOS share menu
 menu-share-more =
     .label = เพิ่มเติม…
+menu-share-copy-link =
+    .label = คัดลอกลิงก์
+    .accesskey = ง
 ui-tour-info-panel-close =
     .tooltiptext = ปิด
 
@@ -1139,6 +1192,10 @@ popup-notification-addon-install-unsigned =
     .value = (ไม่ได้รับการยืนยัน)
 popup-notification-xpinstall-prompt-learn-more = เรียนรู้เพิ่มเติมเกี่ยวกับการติดตั้งส่วนเสริมอย่างปลอดภัย
 popup-notification-xpinstall-prompt-block-url = ดูรายละเอียด
+# Note: Access key is set to p to match "private" in the corresponding localized label.
+popup-notification-addon-privatebrowsing-checkbox2 =
+    .label = อนุญาตให้ส่วนขยายทำงานในหน้าต่างส่วนตัว
+    .accesskey = อ
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
     .label = เรียกใช้ในหน้าต่างส่วนตัว
@@ -1189,3 +1246,7 @@ file-picker-crashed-save-nowhere = กล่องโต้ตอบไฟล์
 file-picker-crashed-show-in-folder =
     .label = แสดงในโฟลเดอร์
     .accessKey = F
+
+## Onboarding Finish Setup checklist
+
+onboarding-checklist-button-label = ตั้งค่าให้เสร็จสิ้น

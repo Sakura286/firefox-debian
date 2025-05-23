@@ -61,6 +61,20 @@ genai-input-ask-generic =
 # $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = Spør { $provider }…
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning-generic =
+    .heading = AI-chatboten vil ikkje få heile utvalet ditt
+    .message = Du har valt { $selectionLength } teikn. Maksimalt antal teikn vi kan sende til AI-chatboten er omtrent { $maxLength }.
+# $provider (string) - name of the provider
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning =
+    .heading = { $provider } vil ikkje få heile utvalet ditt
+    .message =
+        { $selectionLength ->
+           *[other] Du har valt { $selectionLength } teikn. Maksimalt antal teikn vi kan sende til { $provider } er omtrent { $maxLength }.
+        }
 genai-shortcuts-hide =
     .label = Skjul samtalerobot-snarveg
 
@@ -75,8 +89,6 @@ genai-header-close-button =
     .title = Lat att
 genai-provider-view-details =
     .label = Vis samtalerobot-detaljar
-genai-provider-about-chatbots =
-    .label = Om desse samtalerobotane
 genai-options-reload-generic =
     .label = Oppdater AI chatbot
 # $provider (string) - name of the provider
@@ -120,6 +132,7 @@ genai-onboarding-lechat-learn = Les meir om Le Chat
 genai-onboarding-select-header = Marker tekst for å sjå forslag
 genai-onboarding-select-description = Når du vel tekst føreslår vi spørsmål du kan sende til samtaleroboten. Du kan òg skrive eigne spørsmål.
 genai-onboarding-select-primary = Begynn å chatte
+genai-chatbot-contextual-button = Vel ein samtalerobot
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -150,3 +163,6 @@ genai-model-optin-optout =
     .label = Avbryt
 genai-model-optin-cancel =
     .label = Avbryt
+
+## Link previews
+

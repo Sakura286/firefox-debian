@@ -21,6 +21,9 @@ cert-error-trust-symantec = Umi mboajepyre oguenohẽva GeoTrust, RapidSSL, Syma
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-trust-certificate-transparency = { -brand-short-name } ndojeroviái { $hostname } rehe ndaikatúire ohechauka ojapoha he’íva pe mboajepyre opavaveguáva rekosakã.
+# Variables:
+#   $hostname (string) - Hostname of the website with cert error.
+cert-error-revoked = Umi ñanduti rogue ohechauka heratee mboajepyre rupive. { -brand-short-name } ndojeroviái ko { $hostname } oipuru rupi mboajepyre ndoikóivape g̃uarã.
 cert-error-untrusted-default = Pe mboajepyre ndoúi peteĩ teñoiha ijeroviahávagui.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -92,6 +95,7 @@ deniedPortAccess-title = Ko kundaharape ndaikatúi eiporu
 # "Hmm" is a sound made when considering or puzzling over something.
 # You don't have to include it in your translation if your language does not have a written word like this.
 dnsNotFound-title = Hmm. Oĩ apañuái ejuhu hag̃ua ko tenda.
+internet-connection-offline-title = Ha’eténte ku oĩva apañuái eikundaha hag̃ua ñandutípe.
 dns-not-found-trr-only-title2 = Tekorosã imarãkuaa ehekakuévo ko tendatee
 dns-not-found-native-fallback-title2 = Tekorosã imarãkuaa ehekakuévo ko tendatee
 fileNotFound-title = Marandurenda ndojejuhúiva

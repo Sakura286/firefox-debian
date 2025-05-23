@@ -344,6 +344,10 @@ search-one-offs-actions =
 
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = Gweld Ychwanegion
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-addons3 = estyniadau, themâu, ategion, ychwanegion
 quickactions-cmd-addons2 = ychwanegion
 # Opens the bookmarks library window
 quickactions-bookmarks2 = Rheoli nodau tudalen
@@ -384,6 +388,7 @@ quickactions-print2 = Argraffu tudalen
 quickactions-cmd-print = argraffu
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Cadw tudalen fel PDF
+quickactions-cmd-savepdf2 = pdf, cadw tudalen
 quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Agor ffenestr breifat
@@ -400,6 +405,8 @@ quickactions-cmd-screenshot2 = llun sgrin, cymryd llun sgrin
 quickactions-cmd-screenshot = llun sgrin
 # Opens about:preferences
 quickactions-settings2 = Rheoli gosodiadau
+# "manage" should match the corresponding command, which is “Manage settings” in English.
+quickactions-cmd-settings2 = gosodiadau, dewisiadau, opsiynau, rheoli
 quickactions-cmd-settings = gosodiadau, dewisiadau, opsiynau
 # Opens about:addons page in the themes section
 quickactions-themes = Rheoli themâu
@@ -1208,6 +1215,15 @@ popup-notification-addon-install-unsigned =
     .value = (Heb eu gwirio)
 popup-notification-xpinstall-prompt-learn-more = Rhagor am osod ategion yn ddiogel
 popup-notification-xpinstall-prompt-block-url = Gweld manylion
+# Note: Access key is set to p to match "private" in the corresponding localized label.
+popup-notification-addon-privatebrowsing-checkbox2 =
+    .label = Caniatáu i estyniad redeg mewn ffenestri preifat
+    .accesskey = e
+# This string is similar to `webext-perms-description-data-long-technicalAndInteraction`
+# but it is used in the install prompt, and it needs an access key.
+popup-notification-addon-technical-and-interaction-checkbox =
+    .label = Rhannwch ddata technegol a rhyngweithio â datblygwr yr estyniad
+    .accesskey = R
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
     .label = Rhedeg mewn Ffenestri Preifat
@@ -1274,3 +1290,7 @@ file-picker-crashed-save-nowhere = Mae deialog ffeil Windows wedi chwalu. Nid oe
 file-picker-crashed-show-in-folder =
     .label = Dangos mewn Ffolder
     .accessKey = F
+
+## Onboarding Finish Setup checklist
+
+onboarding-checklist-button-label = Gorffen gosod

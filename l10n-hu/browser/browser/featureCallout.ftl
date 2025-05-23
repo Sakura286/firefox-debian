@@ -66,6 +66,44 @@ split-dismiss-button-manage-settings-option =
 split-dismiss-button-default-label =
     .title = További beállítások
 
+## Login Status Advisory Callout (points to the account icon)
+
+# The 'account icon' is the toolbar button with a 'profile' icon of a human
+# head/shoulders. It's for dealing with your Mozilla account. When hovering the
+# icon, the tooltip says 'Account'.
+login-status-advisory-title = Kijelentkezve. A bejelentkezéshez kattintson a fiók ikonra.
+
+## Bookmarks toolbar callout strings
+
+bookmarks-toolbar-callout-1-title = Hozzáadja ezt a webhelyet a könyvjelző eszköztárhoz?
+bookmarks-toolbar-callout-1-subtitle = A könyvjelzője közvetlenül a címsor alá lesz mentve a gyors elérés érdekében.
+bookmarks-toolbar-callout-1-primary-button-label = Könyvjelző hozzáadása
+bookmarks-toolbar-callout-1-secondary-button-label = Köszönöm, nem
+# Visible if user adds a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2a-title = Adjon hozzá további könyvjelzőket könnyedén
+bookmarks-toolbar-callout-2a-subtitle = Idehúzhatja a lapokat, hogy kéznél legyenek a kedvenc webhelyei.
+bookmarks-toolbar-callout-2a-primary-button-label = Megértettem
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2a-secondary-button-label = Eszköztár elrejtése
+# Visible if user declines to add a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2b-title = Nyitva tartja a könyvjelző eszköztárat?
+bookmarks-toolbar-callout-2b-subtitle = Hozzáadhat további webhelyeket, melyeket gyakrabban látogat. Egyszerűen húzza át a lapokat ide, hogy kéznél legyenek a kedvenc webhelyei.
+bookmarks-toolbar-callout-2b-primary-button-label = Nyitva tartás
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2b-secondary-button-label = Köszönöm, nem
+
+## Perplexity callout strings
+
+perplexity-callout-theme-1-title = Azonnal a helyes válaszra van szüksége?
+perplexity-callout-theme-2-title = Próbálja ki a Perplexityt: a keresés új módját
+perplexity-callout-theme-1-subtitle-1 = Próbálja ki a Perplexityt. Válassza ezt a keresést, ha teljes válaszokat szeretne, forrásokkal együtt.
+perplexity-callout-theme-1-subtitle-2 = Tegyen fel kérdéseket. Kapjon teljes, forrásolt válaszokat. A Perplexity kipróbálásához válassza ki a keresési gombról.
+perplexity-callout-theme-2-subtitle-1 = Kérdezze a Perplexityt. Teljes válaszokat fog kapni, forrásokkal együtt.
+perplexity-callout-theme-2-subtitle-2 = Kérdezzen. Kapjon teljes, forrásolt válaszokat.
+perplexity-callout-primary-label = Kérdezze a Perplexityt
+perplexity-callout-secondary-label-1 = Eltüntetés
+perplexity-callout-secondary-label-2 = Megértettem
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Lapcímek megjelenítése az oldalsávban

@@ -14,6 +14,9 @@ webext-perms-header = Azonzi { $extension }?
 webext-perms-sideload-header = { $extension } azonto
 webext-perms-optional-perms-header = { $extension } o domanda di permissi in ciù.
 
+## Headers used in the webextension permissions dialog, inside the content.
+
+
 ##
 
 webext-perms-add =
@@ -64,6 +67,9 @@ webext-perms-host-description-too-many-sites =
        *[other] Acedi a-i teu dæti inti atri { $domainCount } sciti
     }
 
+## Strings for data collection permissions in the permission prompt.
+
+
 ## Headers used in the webextension permissions dialog for synthetic add-ons.
 ## The part of the string describing what privileges the extension gives should be consistent
 ## with the value of webext-site-perms-description-gated-perms-{sitePermission}.
@@ -83,4 +89,7 @@ webext-perms-host-description-too-many-sites =
 
 
 ## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+
+
+## Colorway theme migration
 

@@ -890,6 +890,9 @@ panel-save-update-password = Лозинка
 # "More" item in macOS share menu
 menu-share-more =
     .label = Више…
+menu-share-copy-link =
+    .label = Копирај везу
+    .accesskey = у
 ui-tour-info-panel-close =
     .tooltiptext = Затвори
 
@@ -1109,4 +1112,7 @@ file-picker-crashed-save-nowhere = Windows дијалошки оквир за и
 #
 # The wording here should be consistent with the Windows variant of
 # `downloads-cmd-show-menuitem-2` and similar messages.
+
+
+## Onboarding Finish Setup checklist
 

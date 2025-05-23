@@ -17,6 +17,9 @@ webext-perms-header-unsigned-with-perms = Dodati { $extension }? Ovo proširenje
 webext-perms-sideload-header = { $extension } dodano
 webext-perms-optional-perms-header = { $extension } zahtjeva dodatne dozvole
 
+## Headers used in the webextension permissions dialog, inside the content.
+
+
 ##
 
 webext-perms-add =
@@ -88,6 +91,9 @@ webext-perms-host-description-multiple-domains =
        *[other] Pristupi svojim podacima za stranice u { $domainCount } domena
     }
 
+## Strings for data collection permissions in the permission prompt.
+
+
 ## Headers used in the webextension permissions dialog for synthetic add-ons.
 ## The part of the string describing what privileges the extension gives should be consistent
 ## with the value of webext-site-perms-description-gated-perms-{sitePermission}.
@@ -121,3 +127,6 @@ webext-site-perms-header-unsigned-with-perms = Dodaj { $extension }? Ovaj dodata
 
 webext-site-perms-midi = Pristup MIDI uređajima
 webext-site-perms-midi-sysex = Pristup MIDI uređajima sa SysEx podrškom
+
+## Colorway theme migration
+

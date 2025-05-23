@@ -264,6 +264,7 @@ shopping-callout-not-opted-in-integrated-reminder-accept-button = Emyandy hechaj
 shopping-callout-not-opted-in-integrated-reminder-do-not-show = Anive ehechauka ko ñemoñe’ẽ
 shopping-callout-not-opted-in-integrated-reminder-show-fewer = Ehechauka’ive ñemoñe’ẽ
 shopping-callout-not-opted-in-integrated-reminder-manage-settings = Eñangareko ehayhuvévare
+shopping-opt-in-integrated-privacy-policy-and-terms-of-use = Pe marandu’i rechajeyha oku’e { -fakespot-brand-full-name } ndive. Eiporavóvo “{ shopping-opt-in-integrated-button }“, emoneĩ <a data-l10n-name="privacy_policy">ñemigua marandu’i</a> { -brand-product-name } ha <a data-l10n-name="terms_of_use">jeporurã reko</a> { -fakespot-brand-name }-pegua.
 shopping-opt-in-integrated-button = Eiporu hechajey rechaha
 
 ## Message strings for Review Checker's empty states.
@@ -304,3 +305,7 @@ shopping-settings-auto-open-and-close-toggle =
 #   $secondSite (String) - The second shopping page name
 #   $thirdSite (String) - The third shopping page name
 shopping-settings-auto-open-and-close-description-three-sites = Embojuruja ehechávo apopyre { $firstSite }, { $secondSite }, ha { $thirdSite }-pe ha emboty esẽnguévo
+# Description text for regions where we support only one site (e.g. currently used in FR/DE with Amazon).
+# Variables:
+#   $currentSite (String) - The current shopping page name
+shopping-settings-auto-open-and-close-description-single-site = Embojuruja ema’ẽvo apopyre rehe { $currentSite } ha emboty esẽnguévo

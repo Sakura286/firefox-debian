@@ -24,18 +24,19 @@ sidebar-vertical-tabs =
     .label = Ուղղահայաց ներդիրներ
 sidebar-hide-tabs-and-sidebar =
     .label = Թաքցնել ներդիրները և կողագոտին
+sidebar-show-on-the-right =
+    .label = Տեղափոխել Կողագոտին աջ
 # Option to automatically expand the collapsed sidebar when the mouse pointer
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Ընդարձակել կողագոտին վրան պահելիս
-expand-on-hover-message =
-    .heading = «Ընդարձակել վրան պահելիս»-ը շուտով հասանելի կլինի
-    .message = Հետագա թարմացումից հետո կկարողանաք ընդարձակել կողագոտին վրան պահելիս:
 
 ## Labels for sidebar context menu items
 
 sidebar-context-menu-manage-extension =
     .label = Կառավարել ընդլայնումը
+sidebar-context-menu-hide-sidebar =
+    .label = Թաքցնել կողագոտին
 sidebar-context-menu-enable-vertical-tabs =
     .label = Միացնել ուղղահայաց ներդիրները
 sidebar-context-menu-customize-sidebar =
@@ -132,4 +133,9 @@ sidebar-widget-expand-sidebar2 =
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-show-sidebar2 =
     .tooltiptext = Ցուցադրել ({ $shortcut }) կողագոտին
+    .label = Կողագոտիներ
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-widget-hide-sidebar2 =
+    .tooltiptext = Թաքցնել կողագոտին ({ $shortcut })
     .label = Կողագոտիներ

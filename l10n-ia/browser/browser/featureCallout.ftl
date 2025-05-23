@@ -66,6 +66,44 @@ split-dismiss-button-manage-settings-option =
 split-dismiss-button-default-label =
     .title = Altere optiones
 
+## Login Status Advisory Callout (points to the account icon)
+
+# The 'account icon' is the toolbar button with a 'profile' icon of a human
+# head/shoulders. It's for dealing with your Mozilla account. When hovering the
+# icon, the tooltip says 'Account'.
+login-status-advisory-title = Tu es disconnexe. Clicca le icone del conto pro aperir session.
+
+## Bookmarks toolbar callout strings
+
+bookmarks-toolbar-callout-1-title = Adder iste sito a tu barra del marcapaginas?
+bookmarks-toolbar-callout-1-subtitle = Tu marcapagina sera salvate justo sub le barra del adresses pro accesso rapide.
+bookmarks-toolbar-callout-1-primary-button-label = Adder marcapagina
+bookmarks-toolbar-callout-1-secondary-button-label = No, gratias
+# Visible if user adds a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2a-title = Facilemente adde altere marcapaginas
+bookmarks-toolbar-callout-2a-subtitle = Tu poter traher e deponer schedas ci pro mantener altere de tu sitos favorite a portata.
+bookmarks-toolbar-callout-2a-primary-button-label = Comprendite
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2a-secondary-button-label = Celar le barra de instrumentos
+# Visible if user declines to add a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2b-title = Mantener tu barra del marcapaginas aperte?
+bookmarks-toolbar-callout-2b-subtitle = Tu pote adder altere sitos que tu visita plus sovente. Simplemente trahe e depone schedas ci pro mantener le sitos web favorite a portata.
+bookmarks-toolbar-callout-2b-primary-button-label = Mantener aperte
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2b-secondary-button-label = No, gratias
+
+## Perplexity callout strings
+
+perplexity-callout-theme-1-title = Besonia tu le responsa juste, immediatemente?
+perplexity-callout-theme-2-title = Essaya Perplexity: un nove maniera de cercar
+perplexity-callout-theme-1-subtitle-1 = Essaya Perplexity. Elige lo ab le button de recerca quando tu vole responsas complete, fontes incluse.
+perplexity-callout-theme-1-subtitle-2 = Pone questiones. Obtene responsas complete, con bon citationes. Pro essayar Perplexity, elige lo ab le button Cercar.
+perplexity-callout-theme-2-subtitle-1 = Demanda a Perplexity. Tu obtenera responsas complete, fontes incluse.
+perplexity-callout-theme-2-subtitle-2 = Pone questiones.  Obtene responsas complete, con bon citationes.
+perplexity-callout-primary-label = Demanda a Perplexity.
+perplexity-callout-secondary-label-1 = Dimitter
+perplexity-callout-secondary-label-2 = Comprendite
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Monstrar titulos de scheda in le barra lateral

@@ -14,6 +14,9 @@ webext-perms-header = { $extension } समाविष्ट करायचे
 webext-perms-sideload-header = { $extension } जोडले
 webext-perms-optional-perms-header = { $extension } आणखी परवानग्यांची मागणी करत आहे.
 
+## Headers used in the webextension permissions dialog, inside the content.
+
+
 ##
 
 webext-perms-add =
@@ -64,6 +67,9 @@ webext-perms-host-description-too-many-sites =
        *[other] इतर { $domainCount } साइट्स वरील आपली माहिती पहा
     }
 
+## Strings for data collection permissions in the permission prompt.
+
+
 ## Headers used in the webextension permissions dialog for synthetic add-ons.
 ## The part of the string describing what privileges the extension gives should be consistent
 ## with the value of webext-site-perms-description-gated-perms-{sitePermission}.
@@ -83,4 +89,7 @@ webext-perms-host-description-too-many-sites =
 
 
 ## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+
+
+## Colorway theme migration
 

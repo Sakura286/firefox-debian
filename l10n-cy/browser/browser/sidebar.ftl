@@ -69,9 +69,6 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Ehangu'r bar ochr wrth hofran
-expand-on-hover-message =
-    .heading = Ehangu ar hofran yn dod cyn hir
-    .message = Mewn diweddariad i ddod, byddwch yn gallu ehangu'r bar ochr wrth i chi hofran.
 
 ## Labels for sidebar context menu items
 
@@ -81,10 +78,16 @@ sidebar-context-menu-remove-extension =
     .label = Tynnu'r estyniad
 sidebar-context-menu-report-extension =
     .label = Adrodd ar yr estyniad
+sidebar-context-menu-open-in-tab =
+    .label = Agor mewn Tab Newydd
+sidebar-context-menu-open-in-container-tab =
+    .label = Agor mewn Tab Cynhwysydd Newydd
 sidebar-context-menu-open-in-window =
     .label = Agor mewn Ffenestr Newydd
 sidebar-context-menu-open-in-private-window =
     .label = Agor mewn Ffenestr Breifat Newydd
+sidebar-context-menu-forget-site =
+    .label = Clirio'r Holl Ddata ar gyfer y Wefan…
 sidebar-context-menu-bookmark-tab =
     .label = Gosod Nod Tudalen i'r Tab…
 sidebar-context-menu-copy-link =
@@ -104,6 +107,10 @@ sidebar-context-menu-close-remote-tab =
 
 sidebar-history-context-menu-delete-page =
     .label = Dileu o'r Hanes
+sidebar-history-context-menu-delete-page-2 =
+    .label = Dileu Tudalen o Hanes
+sidebar-history-context-menu-bookmark-page =
+    .label = Gosod Nod i Dudalen…
 
 ## Labels for sidebar menu items.
 

@@ -344,6 +344,10 @@ search-one-offs-actions =
 
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = 查看附加组件
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-addons3 = 扩展, 主题, 附加组件, extensions, themes, addons, add-ons
 quickactions-cmd-addons2 = 附加组件
 # Opens the bookmarks library window
 quickactions-bookmarks2 = 管理书签
@@ -384,6 +388,7 @@ quickactions-print2 = 打印页面
 quickactions-cmd-print = 打印, print
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = 另存页面为 PDF
+quickactions-cmd-savepdf2 = pdf, 保存页面, save page
 quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = 打开隐私窗口
@@ -400,6 +405,8 @@ quickactions-cmd-screenshot2 = 截图, 截屏, 屏幕截图, screenshot, take a 
 quickactions-cmd-screenshot = 截图, screenshot
 # Opens about:preferences
 quickactions-settings2 = 管理设置
+# "manage" should match the corresponding command, which is “Manage settings” in English.
+quickactions-cmd-settings2 = 设置, 首选项, 偏好设置, 选项, 管理, settings, preferences, options, manage
 quickactions-cmd-settings = 设置, 偏好设置, 选项, settings, preferences, options
 # Opens about:addons page in the themes section
 quickactions-themes = 管理主题
@@ -1078,8 +1085,8 @@ tabs-toolbar =
 tabs-toolbar-new-tab =
     .label = 新建标签页
 tabs-toolbar-list-all-tabs =
-    .label = 列出全部标签页
-    .tooltiptext = 列出全部标签页
+    .label = 列出所有标签页
+    .tooltiptext = 列出所有标签页
 
 ## Infobar shown at startup to suggest session-restore
 
@@ -1183,6 +1190,15 @@ popup-notification-addon-install-unsigned =
     .value = （未验证）
 popup-notification-xpinstall-prompt-learn-more = 详细了解如何安全地安装附加组件
 popup-notification-xpinstall-prompt-block-url = 查阅详情
+# Note: Access key is set to p to match "private" in the corresponding localized label.
+popup-notification-addon-privatebrowsing-checkbox2 =
+    .label = 允许扩展在隐私窗口中运行
+    .accesskey = p
+# This string is similar to `webext-perms-description-data-long-technicalAndInteraction`
+# but it is used in the install prompt, and it needs an access key.
+popup-notification-addon-technical-and-interaction-checkbox =
+    .label = 与扩展开发者分享技术和交互数据
+    .accesskey = S
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
     .label = 在隐私窗口中运行
@@ -1233,3 +1249,7 @@ file-picker-crashed-save-nowhere = Windows 文件对话框发生崩溃，且找�
 file-picker-crashed-show-in-folder =
     .label = 在文件夹中显示
     .accessKey = F
+
+## Onboarding Finish Setup checklist
+
+onboarding-checklist-button-label = 完成设置

@@ -66,6 +66,44 @@ split-dismiss-button-manage-settings-option =
 split-dismiss-button-default-label =
     .title = Fler alternativ
 
+## Login Status Advisory Callout (points to the account icon)
+
+# The 'account icon' is the toolbar button with a 'profile' icon of a human
+# head/shoulders. It's for dealing with your Mozilla account. When hovering the
+# icon, the tooltip says 'Account'.
+login-status-advisory-title = Du är utloggad. Klicka på kontoikonen för att logga in.
+
+## Bookmarks toolbar callout strings
+
+bookmarks-toolbar-callout-1-title = Vill du lägga till den här webbplatsen i ditt bokmärkesfält?
+bookmarks-toolbar-callout-1-subtitle = Ditt bokmärke sparas precis nedanför adressfältet för snabb åtkomst.
+bookmarks-toolbar-callout-1-primary-button-label = Lägg till bokmärke
+bookmarks-toolbar-callout-1-secondary-button-label = Nej tack
+# Visible if user adds a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2a-title = Lägg enkelt till fler bokmärken
+bookmarks-toolbar-callout-2a-subtitle = Du kan dra och släppa flikar här för att hålla fler av dina favoritwebbplatser inom räckhåll.
+bookmarks-toolbar-callout-2a-primary-button-label = Jag förstår
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2a-secondary-button-label = Dölj verktygsfält
+# Visible if user declines to add a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2b-title = Vill du behålla bokmärkesfältet öppet?
+bookmarks-toolbar-callout-2b-subtitle = Du kan lägga till andra webbplatser du besöker oftare. Dra och släpp flikar här för att hålla favoritwebbplatser inom räckhåll.
+bookmarks-toolbar-callout-2b-primary-button-label = Behåll öppet
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2b-secondary-button-label = Nej tack
+
+## Perplexity callout strings
+
+perplexity-callout-theme-1-title = Behöver du rätt svar, direkt?
+perplexity-callout-theme-2-title = Testa Perplexity: ett nytt sätt att söka
+perplexity-callout-theme-1-subtitle-1 = Testa Perplexity. Välj det från sökknappen när du vill ha fullständiga svar, inklusive källor.
+perplexity-callout-theme-1-subtitle-2 = Ställ frågor. Få fullständiga, väl citerade svar. För att testa Perplexity, välj det från sökknappen.
+perplexity-callout-theme-2-subtitle-1 = Fråga Perplexity. Du får fullständiga svar, inklusive källor.
+perplexity-callout-theme-2-subtitle-2 = Ställ frågor. Få fullständiga, välciterade svar.
+perplexity-callout-primary-label = Fråga Perplexity
+perplexity-callout-secondary-label-1 = Ignorera
+perplexity-callout-secondary-label-2 = Jag förstår
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Visa fliktitlar i sidofältet

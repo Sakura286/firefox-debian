@@ -279,6 +279,12 @@ discopane-notice-recommendations2 =
         Баъзе аз ин тавсияҳо шахсӣ карда шудаанд. Онҳо дар омори истифодабарӣ, бартариҳои
         профил ва васеъшавиҳои дигаре, ки шумо насб кардед, асос меёбанд.
 discopane-notice-learn-more = Маълумоти бештар
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = Мавзуъҳои нақшу нигори шумо тоза карда шудаанд.
+    .message = «{ -brand-product-name }» маҷмуаи нақшу нигорҳоро нав кард. Мо версия(ҳои) куҳнаро аз рӯйхати «Мавзуъҳои нигоҳдошташуда»-и шумо тоза кардем. Шаклҳои нави онҳоро дар сомонаи ҷузъҳои иловагӣ гиред.
+colorway-removal-notice-learn-more = Маълумоти бештар
+colorway-removal-notice-button = Мавзуъҳои нақшу нигори навшударо гиред
 privacy-policy = Сиёсати махфият
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -558,3 +564,11 @@ plugins-openh264-name = Кодеки видеоии «OpenH264» аз тараф
 plugins-openh264-description = Барои мувофиқат кардан ба хусусиятҳои «WebRTC» ва фаъол кардани зангҳои «WebRTC» бо дастгоҳҳое, ки кодеки видеоии «H.264»-ро талаб мекунанд, ин плагин аз тарафи «Mozilla» ба таври худкор насб карда мешавад. Барои дидани рамзи манбаи кодек ва гирифтани маълумоти муфассал оид ба амалисозӣ, ба сомонаи https://www.openh264.org/ ворид шавед.
 plugins-widevine-name = Плагини рамзкушоии муҳтавои «Widevine» аз тарафи Google Inc.
 plugins-widevine-description = Ин плагин пахшкунии расонаи рамзгузоришударо мувофиқи талаботи «Encrypted Media Extensions» фаъол мекунад. Одатан, расонаи рамзгузоришуда аз тарафи сомонаҳо барои муҳофизат кардани муҳтавои мултимедиаи пулакӣ бар зидди нусхабардорӣ истифода мешавад. Барои гирифтани маълумоти бештар оид ба «Encrypted Media Extensions», ба сомонаи https://www.w3.org/TR/encrypted-media/ ворид шавед.
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+
+addon-permissions-required-data-collection = Ҷамъоварии маълумоти зарурӣ:
+addon-permissions-optional-data-collection = Ҷамъоварии маълумоти иловагӣ:
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = Иҷозатҳо ва маълумот

@@ -93,8 +93,6 @@ genai-header-close-button =
     .title = Mboty
 genai-provider-view-details =
     .label = Ehecha mba’emimi chatbot rehegua
-genai-provider-about-chatbots =
-    .label = Ko’ã chatbot rehegua
 genai-options-reload-generic =
     .label = Emyanyhẽjey chatbot IA
 # $provider (string) - name of the provider
@@ -136,6 +134,9 @@ genai-onboarding-lechat-learn = Eikuaave Le Chat rehegua
 genai-onboarding-select-header = Eiporavo moñe’ẽrã ehecha hag̃ua ñemoñe’ẽ
 genai-onboarding-select-description = Embosa’ývo moñe’ẽrã, roikuave’ẽ prompts oñemondokuaáva chatbot-pe. Ehaikuaa avei ne prompts teetéva.
 genai-onboarding-select-primary = Eñepyrũ echatea
+genai-chatbot-contextual-title = Eiporu chatbot IA emoambue’ỹre tendayke
+genai-chatbot-contextual-subtitle = Echatea ha eikundaha embojuajukuévo peteĩ chatbot IA { -brand-short-name } tenda yképe.
+genai-chatbot-contextual-button = Eiporavo chatbot
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -166,3 +167,18 @@ genai-model-optin-optout =
     .label = Heja
 genai-model-optin-cancel =
     .label = Heja
+
+## Link previews
+
+# ‘min’ is short for “minute”
+# ‘mins’ is short for “minutes”
+# An estimate for how long it takes to read an article,
+# expressed as a range covering both slow and fast readers.
+# Variables:
+#   $rangePlural (String): The plural category of the range, using the same set as for numbers.
+#   $range (String): The range of minutes as a localised string. Examples: "3-7", "~1".
+link-preview-reading-time =
+    { $rangePlural ->
+        [one] { $range } aravo amoñe’ẽha
+       *[other] { $range } aravokuéra amoñe’ẽha
+    }

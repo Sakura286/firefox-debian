@@ -66,6 +66,44 @@ split-dismiss-button-manage-settings-option =
 split-dismiss-button-default-label =
     .title = Jeporavorãve
 
+## Login Status Advisory Callout (points to the account icon)
+
+# The 'account icon' is the toolbar button with a 'profile' icon of a human
+# head/shoulders. It's for dealing with your Mozilla account. When hovering the
+# icon, the tooltip says 'Account'.
+login-status-advisory-title = Embotýma ne rembiapo. Eikutu mba’ete ra’ãnga’i eike hag̃ua.
+
+## Bookmarks toolbar callout strings
+
+bookmarks-toolbar-callout-1-title = ¿Embojuaju ko tenda techaukaha rupa rehe?
+bookmarks-toolbar-callout-1-subtitle = Nde rechaukaha opytáta pe kundaharape rupa guýpe eike pya’ekuaa hag̃ua.
+bookmarks-toolbar-callout-1-primary-button-label = Embojuaju techaukaha
+bookmarks-toolbar-callout-1-secondary-button-label = Nahániri, aguyje
+# Visible if user adds a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2a-title = Embojuaju techaukaha hasy’ỹre
+bookmarks-toolbar-callout-2a-subtitle = Embosyryry ha epoi tendayke ko’ápe erekove hag̃ua tenda erohoryvéva nde ykére.
+bookmarks-toolbar-callout-2a-primary-button-label = Aikũmby
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2a-secondary-button-label = Eñomi tembiporu renda
+# Visible if user declines to add a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2b-title = ¿Ereko jurujápe techaukaha rembiporu rupa?
+bookmarks-toolbar-callout-2b-subtitle = Embojuajukuaa ambue tenda eike memeha. Embosyryry ha epoi tendayke ápe ereko hag̃ua ñanduti rogue erohoryvéva nde ykére.
+bookmarks-toolbar-callout-2b-primary-button-label = Ereko jurujápe
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2b-secondary-button-label = Nahániri, aguyje
+
+## Perplexity callout strings
+
+perplexity-callout-theme-1-title = ¿Eikotevẽ ñembohovái porã, pya’e?
+perplexity-callout-theme-2-title = Eiporu Perplexity: peteĩ jehekarã ipyahúva
+perplexity-callout-theme-1-subtitle-1 = Eiporu Perplexity. Eiporavo votõ jehekaha guive eikotevẽvo ñembohovái oĩháicha, teñoiha reheve.
+perplexity-callout-theme-1-subtitle-2 = Eporandu. Eñembohovaipáta ha avei ikuatiáta. Eiporukuaa hag̃ua Perplexity, eiporavo pe jehekaha votõ.
+perplexity-callout-theme-2-subtitle-1 = Eporandu Perplexity. Og̃uahẽta mbohovái oĩháicha, teñoiha reheve.
+perplexity-callout-theme-2-subtitle-2 = Eporandu. Erekóta mbohovái oĩháicha ha oje’eporãva.
+perplexity-callout-primary-label = Eporandu Perplexity-pe
+perplexity-callout-secondary-label-1 = Mboyke
+perplexity-callout-secondary-label-2 = Aikũmby
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Ehechauka tendayke reratee tenda yképe
@@ -90,6 +128,7 @@ sidebar-customization-callout-1-title = Tenda yke: tembiporu ha tendayke renda
 sidebar-customization-callout-callout-button = Embohéra ta’ãngarupa ykegua
 sidebar-customization-callout-dismiss-button = Eñomi tenda yke
 sidebar-customization-callout-2-title = Eñemomba’e tenda yke { -brand-product-name } mba’évare
+sidebar-customization-callout-2-subtitle = Embojuaju ha embogue tembieporu. Emoĩ umi tendayke tenda yképe. Eiporu chatbot IA ndive. Mba’éicha embohérata pe tenda yképe emoĩ eipotaháicha.
 
 ## Sidebar Callout Survey Strings
 
@@ -125,6 +164,7 @@ unified-search-callout-subtitle = Eiporavo oiko porãve hag̃ua pe jehekaha ha�
 unified-search-callout-primary-label = Tenonde
 unified-search-callout-secondary-label = Mboyke
 unified-search-engines-callout-title = Eheka jeike pya’eha ndive
+unified-search-engines-callout-subtitle = Ehai “@” ha upéi peteĩ ñe’ẽñemi eheka hag̃ua ne rembiasakue, techaukaha, tendayke térã ambue hekaha.
 unified-search-engines-callout-primary-label = Aikũmby
 actions-callout-title = Ejapopa tembiapokuéra térã eike ñemboheko ñepyrũguápe
 # The user can type "print" and "clear" and a button will appear in the

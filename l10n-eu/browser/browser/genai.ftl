@@ -71,8 +71,6 @@ genai-header-close-button =
     .title = Itxi
 genai-provider-view-details =
     .label = Ikusi txaterako botaren xehetasunak
-genai-provider-about-chatbots =
-    .label = Txaterako bot hauei buruz
 genai-options-reload-generic =
     .label = Berritu AA txaterako bota
 # $provider (string) - name of the provider
@@ -113,6 +111,7 @@ genai-onboarding-lechat-learn = Le Chat-i buruzko argibide gehiago
 genai-onboarding-select-header = Hautatu testua gomendioak ikusteko
 genai-onboarding-select-description = Testua hautatzean, txaterako botari bidal diezazkiozun gonbitak gomendatuko dizkizugu. Zure gonbit propioak ere idatz ditzakezu.
 genai-onboarding-select-primary = Hasi txateatzen
+genai-chatbot-contextual-button = Aukeratu txaterako bota
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -143,3 +142,6 @@ genai-model-optin-optout =
     .label = Utzi
 genai-model-optin-cancel =
     .label = Utzi
+
+## Link previews
+

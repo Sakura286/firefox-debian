@@ -318,6 +318,10 @@ preferences-web-appearance-choice-input-dark =
     .aria-description = { preferences-web-appearance-choice-tooltip-dark.title }
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
+preferences-web-appearance-override-warning3 =
+    .message = Vaše nastavení kontrastu má přednost před vzhledem webu.
+# This can appear when using windows HCM or "Override colors: always" without
+# system colors.
 preferences-web-appearance-override-warning = Vaše nastavení upravuje vzhled stránky. <a data-l10n-name="colors-link">Nastavit barvy</a>
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
@@ -770,6 +774,8 @@ home-prefs-weather-header =
     .label = Počasí
 home-prefs-weather-description = Přehled dnešní předpovědi
 home-prefs-weather-learn-more-link = Zjistit více
+home-prefs-mission-message = Naši sponzoři podporují naši misi budovat lepší web
+home-prefs-mission-message-learn-more-link = Zjistěte jak
 # Variables:
 #   $num (number) - Number of rows displayed
 home-prefs-sections-rows-option =
@@ -851,6 +857,9 @@ search-keyword-warning-title = Použité klíčové slovo
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Zvolili jste klíčové slovo, které už je použito pro „{ $name }“. Zvolte prosím jiné.
 search-keyword-warning-bookmark = Zvolili jste klíčové slovo, které už je použito pro záložku. Zvolte prosím jiné.
+remove-engine-confirmation = Opravdu chcete odstranit tento vyhledávač?
+remove-engine-remove = Odebrat
+remove-addon-engine-alert = Chcete-li tento vyhledávač odstranit, odstraňte související doplněk.
 
 ## Containers Section
 

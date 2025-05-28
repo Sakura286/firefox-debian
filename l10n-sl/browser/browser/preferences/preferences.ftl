@@ -269,6 +269,10 @@ preferences-web-appearance-choice-input-dark =
     .aria-description = { preferences-web-appearance-choice-tooltip-dark.title }
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
+preferences-web-appearance-override-warning3 =
+    .message = Vaše nastavitve kontrasta vplivajo na videz spletnih strani.
+# This can appear when using windows HCM or "Override colors: always" without
+# system colors.
 preferences-web-appearance-override-warning = Vaše izbire barv so nastavljene, da preglasijo videz spletnih strani. <a data-l10n-name="colors-link">Upravljanje barv</a>
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
@@ -651,6 +655,8 @@ home-prefs-weather-header =
     .label = Vreme
 home-prefs-weather-description = Kratek pogled na današnjo napoved
 home-prefs-weather-learn-more-link = Več o tem
+home-prefs-mission-message = Naši sponzorji podpirajo naše poslanstvo ustvarjanja boljšega spleta
+home-prefs-mission-message-learn-more-link = Spoznajte, kako
 # Variables:
 #   $num (number) - Number of rows displayed
 home-prefs-sections-rows-option =
@@ -729,6 +735,9 @@ search-keyword-warning-title = Podvojena ključna beseda
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Izbrali ste ključno besedo, ki jo trenutno uporablja "{ $name }". Prosim, izberite drugo.
 search-keyword-warning-bookmark = Izbrali ste ključno besedo, ki jo trenutno uporablja zaznamek. Prosim, izberite drugo.
+remove-engine-confirmation = Ali ste prepričani, da želite odstraniti ta iskalnik?
+remove-engine-remove = Odstrani
+remove-addon-engine-alert = Za odstranitev tega iskalnika odstranite z njim povezan dodatek.
 
 ## Containers Section
 

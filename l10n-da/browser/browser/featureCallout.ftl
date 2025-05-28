@@ -62,6 +62,47 @@ split-dismiss-button-show-fewer-option =
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option =
     .label = Håndter indstillinger
+# Accessibility label for dropdown menu button
+split-dismiss-button-default-label =
+    .title = Flere indstillinger
+
+## Login Status Advisory Callout (points to the account icon)
+
+# The 'account icon' is the toolbar button with a 'profile' icon of a human
+# head/shoulders. It's for dealing with your Mozilla account. When hovering the
+# icon, the tooltip says 'Account'.
+login-status-advisory-title = Du er logget ud. Klik på konto-ikonet for at logge ind.
+
+## Bookmarks toolbar callout strings
+
+bookmarks-toolbar-callout-1-title = Føj dette websted til din bogmærkelinje?
+bookmarks-toolbar-callout-1-subtitle = Dit bogmærke bliver gemt lige under adresselinjen, så du hurtigt kan finde det igen.
+bookmarks-toolbar-callout-1-primary-button-label = Tilføj bogmærke
+bookmarks-toolbar-callout-1-secondary-button-label = Nej tak
+# Visible if user adds a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2a-title = Tilføj nemt flere bogmærker
+bookmarks-toolbar-callout-2a-subtitle = Du kan trække og slippe faneblade her for at have flere af dine foretrukne websteder inden for rækkevidde.
+bookmarks-toolbar-callout-2a-primary-button-label = Forstået
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2a-secondary-button-label = Skjul værktøjslinjen
+# Visible if user declines to add a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2b-title = Behold din bogmærkelinje åben?
+bookmarks-toolbar-callout-2b-subtitle = Du kan tilføje andre websteder, du besøger ofte. Træk og slip faneblade her for at have dine foretrukne websteder indenfor rækkevidde.
+bookmarks-toolbar-callout-2b-primary-button-label = Behold åben
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2b-secondary-button-label = Nej tak
+
+## Perplexity callout strings
+
+perplexity-callout-theme-1-title = Har du brug for det rigtige svar med det samme?
+perplexity-callout-theme-2-title = Prøv Perplexity: en ny måde at søge på
+perplexity-callout-theme-1-subtitle-1 = Prøv Perplexity. Vælg fra søgeknappen, når du vil have komplette svar inklusive kilder.
+perplexity-callout-theme-1-subtitle-2 = Stil spørgsmål og få svar med kildeangivelser. Vælg Perplexity fra søgeknappen for at prøve funktionen.
+perplexity-callout-theme-2-subtitle-1 = Spørg Perplexity. Du får komplette svar, inklusive kilder.
+perplexity-callout-theme-2-subtitle-2 = Stil spørgsmål. Få komplette svar med kildeangivelser.
+perplexity-callout-primary-label = Spørg Perplexity
+perplexity-callout-secondary-label-1 = Afvis
+perplexity-callout-secondary-label-2 = Forstået
 
 ## Sidebar Strings
 

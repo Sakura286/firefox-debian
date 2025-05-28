@@ -66,6 +66,44 @@ split-dismiss-button-manage-settings-option =
 split-dismiss-button-default-label =
     .title = Dalše nastajenja
 
+## Login Status Advisory Callout (points to the account icon)
+
+# The 'account icon' is the toolbar button with a 'profile' icon of a human
+# head/shoulders. It's for dealing with your Mozilla account. When hovering the
+# icon, the tooltip says 'Account'.
+login-status-advisory-title = Sće wotzjewjeny. Klikńće na kontowy symbol, zo byšće so přizjewił.
+
+## Bookmarks toolbar callout strings
+
+bookmarks-toolbar-callout-1-title = Swojej symbolowej lajsće zapołožkow tute sydło přidać?
+bookmarks-toolbar-callout-1-subtitle = Waša zapołožka budźe so direktnje pod adresowej lajstu za spěšny přistup składować.
+bookmarks-toolbar-callout-1-primary-button-label = Zapołožku přidać
+bookmarks-toolbar-callout-1-secondary-button-label = Ně, dźakuju so
+# Visible if user adds a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2a-title = Dalše zapołožki lochko přidać
+bookmarks-toolbar-callout-2a-subtitle = Móžeće rajtarki ćahnyć a tu pušćić, zo byšće wjace swojich najlubšich sydłow k ruce měł.
+bookmarks-toolbar-callout-2a-primary-button-label = Sym zrozumił
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2a-secondary-button-label = Symbolowu lajstu schować
+# Visible if user declines to add a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2b-title = Wašu symbolowu lajstu zapołožkow wočinjenu dźeržeć?
+bookmarks-toolbar-callout-2b-subtitle = Móžeće druhe sydła přidać, kotrež časćišo wopytujeće. Ćehńće a pušćće prosće rajtarki tu, zo byšće najlubše websydła k ruce měł.
+bookmarks-toolbar-callout-2b-primary-button-label = Wočinjeny dźeržeć
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2b-secondary-button-label = Ně, dźakuju so
+
+## Perplexity callout strings
+
+perplexity-callout-theme-1-title = Trjebaće hnydom prawu wotmołwu?
+perplexity-callout-theme-2-title = Spytajće Perplexity: nowe wašnje pytanja
+perplexity-callout-theme-1-subtitle-1 = Spytajće Perplexity. Wubjerće jón z pytanskeho tłóčatka, hdyž chceće dospołne wotmołwy dóstać, inkluziwnje žórła.
+perplexity-callout-theme-1-subtitle-2 = Stajće prašenja. Dóstańće dospołne, derje citowane wotmołwy. Zo byšće Perplexity spytał, wubjerće jón z pytanskeho tłóčatka.
+perplexity-callout-theme-2-subtitle-1 = Prašejće so Perplexity. Dóstanjeće dospołne wotmołwy, inkluziwnje žórła.
+perplexity-callout-theme-2-subtitle-2 = Stajće prašenja. Dóstańće dospołne, derje citowane wotmołwy.
+perplexity-callout-primary-label = Perplexity so prašeć
+perplexity-callout-secondary-label-1 = Zaćisnyć
+perplexity-callout-secondary-label-2 = Sym zrozumił
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Titule rajtarkow w bóčnicy pokazać

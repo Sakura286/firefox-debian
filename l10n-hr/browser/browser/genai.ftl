@@ -96,8 +96,6 @@ genai-header-close-button =
     .title = Zatvori
 genai-provider-view-details =
     .label = Pogledaj detalje chatbota
-genai-provider-about-chatbots =
-    .label = O ovim chatbotovima
 genai-options-reload-generic =
     .label = Ponovo učitaj UI chatbot
 # $provider (string) - name of the provider
@@ -161,4 +159,7 @@ genai-onboarding-lechat-generate = Generiraj tekst i kod
 genai-onboarding-lechat-price = Besplatno; potreban je račun
 
 ## Model Optin Component
+
+
+## Link previews
 

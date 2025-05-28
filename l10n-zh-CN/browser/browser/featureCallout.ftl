@@ -66,6 +66,44 @@ split-dismiss-button-manage-settings-option =
 split-dismiss-button-default-label =
     .title = 更多选项
 
+## Login Status Advisory Callout (points to the account icon)
+
+# The 'account icon' is the toolbar button with a 'profile' icon of a human
+# head/shoulders. It's for dealing with your Mozilla account. When hovering the
+# icon, the tooltip says 'Account'.
+login-status-advisory-title = 您已退出登录，点击账户图标可登录。
+
+## Bookmarks toolbar callout strings
+
+bookmarks-toolbar-callout-1-title = 要添加此网站到书签工具栏吗？
+bookmarks-toolbar-callout-1-subtitle = 您的书签将保存在地址栏下方，以便取用。
+bookmarks-toolbar-callout-1-primary-button-label = 添加书签
+bookmarks-toolbar-callout-1-secondary-button-label = 不用了
+# Visible if user adds a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2a-title = 轻松添加更多书签
+bookmarks-toolbar-callout-2a-subtitle = 将标签页拖放到此处，方便访问更多常用网站。
+bookmarks-toolbar-callout-2a-primary-button-label = 知道了
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2a-secondary-button-label = 隐藏工具栏
+# Visible if user declines to add a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2b-title = 要保持打开书签工具栏吗？
+bookmarks-toolbar-callout-2b-subtitle = 您还可添加其他经常访问的网站。将标签页拖放到此处，以后就能轻松打开常用网站。
+bookmarks-toolbar-callout-2b-primary-button-label = 保持打开
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2b-secondary-button-label = 不用了
+
+## Perplexity callout strings
+
+perplexity-callout-theme-1-title = 需要立刻知道正确答案？
+perplexity-callout-theme-2-title = 试试 Perplexity：全新搜索方式
+perplexity-callout-theme-1-subtitle-1 = 欢迎试用 Perplexity。需要获取附来源的详尽回答时，可在搜索按钮处选择使用该工具。
+perplexity-callout-theme-1-subtitle-2 = 提出您的问题，获取详尽回答，附带详细出处。在搜索按钮处选择 Perplexity 即可试用。
+perplexity-callout-theme-2-subtitle-1 = 询问 Perplexity，获取附来源的详尽回答。
+perplexity-callout-theme-2-subtitle-2 = 提出您的问题，获取详尽回答，附带详细出处。
+perplexity-callout-primary-label = 询问 Perplexity
+perplexity-callout-secondary-label-1 = 知道了
+perplexity-callout-secondary-label-2 = 明白了
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = 在侧栏中显示标签页标题

@@ -92,8 +92,6 @@ genai-header-close-button =
     .title = Fermer
 genai-provider-view-details =
     .label = Afficher le détail des chatbots
-genai-provider-about-chatbots =
-    .label = À propos de ces chatbots
 genai-options-reload-generic =
     .label = Recharger le chatbot IA
 # $provider (string) - name of the provider
@@ -137,6 +135,9 @@ genai-onboarding-lechat-learn = En savoir plus à propos de Le Chat
 genai-onboarding-select-header = Sélectionnez du texte pour afficher des suggestions
 genai-onboarding-select-description = Lorsque vous sélectionnez du texte, nous vous suggérons des prompts à envoyer au chatbot. Vous pouvez également écrire vos propres prompts.
 genai-onboarding-select-primary = Commencez à discuter
+genai-chatbot-contextual-title = Utilisez un chatbot IA sans changer d’onglet
+genai-chatbot-contextual-subtitle = Discutez et naviguez côte à côte en ajoutant un chatbot IA dans le panneau latéral de { -brand-short-name }.
+genai-chatbot-contextual-button = Choisir un chatbot
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -167,3 +168,14 @@ genai-model-optin-optout =
     .label = Annuler
 genai-model-optin-cancel =
     .label = Annuler
+
+## Link previews
+
+# ‘min’ is short for “minute”
+# ‘mins’ is short for “minutes”
+# An estimate for how long it takes to read an article,
+# expressed as a range covering both slow and fast readers.
+# Variables:
+#   $rangePlural (String): The plural category of the range, using the same set as for numbers.
+#   $range (String): The range of minutes as a localised string. Examples: "3-7", "~1".
+link-preview-reading-time = { $range } min de lecture

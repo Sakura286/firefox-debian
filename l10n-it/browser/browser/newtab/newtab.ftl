@@ -117,6 +117,8 @@ newtab-menu-delete-pocket = Elimina da { -pocket-brand-name }
 newtab-menu-archive-pocket = Archivia in { -pocket-brand-name }
 newtab-menu-show-privacy-info = I nostri sponsor e la tua privacy
 newtab-menu-about-fakespot = Informazioni su { -fakespot-brand-name }
+# Report is a verb (i.e. report issue with the content).
+newtab-menu-report = Segnala
 newtab-menu-report-content = Segnala questo contenuto
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
@@ -193,6 +195,8 @@ newtab-label-sponsored-by = Sponsorizzata da { $sponsor }
 #   $source (string) - The name of a company or their domain
 #   $timeToRead (number) - The estimated number of minutes to read this story
 newtab-label-source-read-time = { $source } · { $timeToRead } min
+# This string is used under fixed size ads to indicate sponsored content
+newtab-label-sponsored-fixed = Sponsorizzato
 
 ## Section Menu: These strings are displayed in the section context menu and are
 ## meant as a call to action for the given section.
@@ -255,9 +259,6 @@ newtab-pocket-learn-more = Ulteriori informazioni
 newtab-pocket-cta-button = Ottieni { -pocket-brand-name }
 newtab-pocket-cta-text = Salva le storie che ami in { -pocket-brand-name } e nutri la tua mente con letture appassionanti.
 newtab-pocket-pocket-firefox-family = { -pocket-brand-name } è parte della famiglia { -brand-product-name }
-# A save to Pocket button that shows over the card thumbnail on hover.
-newtab-pocket-image =
-    .aria-label = { -pocket-brand-name }
 newtab-pocket-save = Salva
 newtab-pocket-saved = Salvato
 
@@ -393,7 +394,6 @@ newtab-wallpaper-suspension-bridge = Fotografia di un ponte grigio sospeso scatt
 newtab-wallpaper-sand-dunes = Dune di sabbia bianca
 newtab-wallpaper-palm-trees = Sagome di palme da cocco riprese durante l’ora d’oro
 newtab-wallpaper-blue-flowers = Fotografia ravvicinata di fiori con petali blu in fioritura
-newtab-wallpaper-forest-trees = Alberi avvolti nella nebbia
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
@@ -563,5 +563,5 @@ newtab-report-content-spam-misleading =
     .label = Spam o ingannevole
 newtab-report-cancel = Annulla
 newtab-report-submit = Invia
-newtab-toast-thanks-for-feedback =
-    .message = Grazie per il tuo feedback.
+newtab-toast-thanks-for-reporting =
+    .message = Grazie per la segnalazione.

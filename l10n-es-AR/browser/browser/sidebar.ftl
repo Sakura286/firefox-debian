@@ -69,9 +69,6 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Expandir la barra lateral al pasar el mouse
-expand-on-hover-message =
-    .heading = Próximamente llega expandir al pasar el puntero del mouse por encima
-    .message = En una próxima actualización, se podrá expandir la barra lateral al pasar el puntero del mouse por encima.
 
 ## Labels for sidebar context menu items
 
@@ -81,10 +78,16 @@ sidebar-context-menu-remove-extension =
     .label = Eliminar extensión
 sidebar-context-menu-report-extension =
     .label = Informar extensión
+sidebar-context-menu-open-in-tab =
+    .label = Abrir en nueva pestaña
+sidebar-context-menu-open-in-container-tab =
+    .label = Abrir en una nueva pestaña contenedora
 sidebar-context-menu-open-in-window =
     .label = Abrir en nueva ventana
 sidebar-context-menu-open-in-private-window =
     .label = Abrir en nueva ventana privada
+sidebar-context-menu-forget-site =
+    .label = Eliminar todos los datos del sitio web…
 sidebar-context-menu-bookmark-tab =
     .label = Agregar pestaña a marcadores…
 sidebar-context-menu-copy-link =
@@ -104,6 +107,10 @@ sidebar-context-menu-close-remote-tab =
 
 sidebar-history-context-menu-delete-page =
     .label = Eliminar del historial
+sidebar-history-context-menu-delete-page-2 =
+    .label = Eliminar página del historial
+sidebar-history-context-menu-bookmark-page =
+    .label = Agregar página a marcadores…
 
 ## Labels for sidebar menu items.
 

@@ -55,8 +55,6 @@ genai-header-close-button =
     .title = Lukk
 genai-provider-view-details =
     .label = Vis samtalerobot-detaljer
-genai-provider-about-chatbots =
-    .label = Om disse samtalerobotene
 genai-options-show-shortcut =
     .label = Vis snarvei når du velger tekst
 genai-options-hide-shortcut =
@@ -98,4 +96,7 @@ genai-onboarding-lechat-generate = Generer tekst og kode
 genai-onboarding-lechat-price = Gratis; konto kreves
 
 ## Model Optin Component
+
+
+## Link previews
 

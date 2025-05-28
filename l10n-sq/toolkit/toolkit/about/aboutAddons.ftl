@@ -204,6 +204,10 @@ addon-updates-manual-updates-found = Shihni Përditësimet e Gatshme
 
 addon-install-from-file = Instaloni Shtesë Prej Kartele…
     .accesskey = I
+# Like `addon-install-from-file` but used when the `extensions.webextensions.prefer-update-over-install-for-existing-addon`
+# pref is set.
+addon-install-or-update-from-file = Instaloni ose Përditësoni Shtesë Nga Kartelë…
+    .accesskey = I
 addon-install-from-file-dialog-title = Përzgjidhni shtesë për instalim
 addon-install-from-file-filter-name = Shtesa
 addon-open-about-debugging = Diagnostikoni Shtesa
@@ -273,6 +277,15 @@ discopane-notice-recommendations = Disa nga këto rekomandime janë të personal
 discopane-notice-recommendations2 =
     .message = Disa nga këto rekomandime janë të personalizuara. Ato bazohen në zgjerime të tjera që keni instaluar, në parapëlqime profili dhe statistika përdorimi.
 discopane-notice-learn-more = Mësoni më tepër
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = Tema(t) juaj me ngjyrim u hoq.
+    .message =
+        { -brand-product-name }-i përditësoi koleksionin e vet të ngjyrimeve.
+        Hoqëm versionin(et) e vjetër nga lista juaj“Tema të Ruajtura”. Merrni
+        te sajti i shtesave versione të rinj.
+colorway-removal-notice-learn-more = Mësoni më tepër
+colorway-removal-notice-button = Merrni tema ngjyrimesh të përditësuara
 privacy-policy = Rregulla Privatësie
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -302,6 +315,17 @@ discopane-intro2 =
     të veckël software-i shpesh zhvillohen nga një palë e tretë. Ja një përzgjedhje që
     { -brand-product-name } <a data-l10n-name="learn-more-trigger">rekomandon</a> për siguri,
     funksionim dhe funksione jashtë të zakonshmes.
+# Explanatory introduction to the list of recommended add-ons. The action word
+# ("recommends") in the final sentence is a link to external documentation.
+# We hard code "Firefox" because we do not want to imply that a Firefox fork is
+# making this recommendation.
+discopane-intro3 =
+    Zgjerimet dhe tema ju lejojnë të përshtatnii { -brand-product-name }-in. Mund
+    të përforcojnë privatësinë, të thellojnë aftësitë produktive, të përmirësojnë media,
+    të ndryshojnë mënyrën se si duket { -brand-product-name }-i dhe mjaft gjëra të tjera.
+    Këto programe vockla shpesh zhvillohen nga një palë e tretë. Ja një përzgjedhje që
+    Firefox-i <a data-l10n-name="learn-more-trigger">rekomandon</a> për siguri, punim
+    dhe funksione të veçantë.
 
 ## Add-on actions
 
@@ -437,8 +461,22 @@ addon-badge-recommended3 =
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
     .title = Zgjerim zyrtar i ndërtuar nga Mozilla. Plotëson standarde sigurie dhe funksionimi.
+# This string needs to work in the context of other forks that are not Firefox
+# or built by Mozilla. In particular, we do not want to imply that an
+# organisation other than Mozilla or the Firefox team are performing the
+# security or performance reviews. As such, we avoid personalising language
+# like the words "our" or "we".
+addon-badge-verified4 =
+    .title = Ky zgjerim është shqyrtuar për të qenë në pajtim me standarde për sigurinë dhe punimin
 addon-badge-verified3 =
     .title = Ky zgjerim është shqyrtuar për të qenë në pajtim me standardet tona për sigurinë dhe punimin.
+# This string needs to work in the context of other forks that are not Firefox
+# or built by Mozilla. In particular, we do not want to imply that an
+# organisation other than Mozilla or the Firefox team are making the
+# recommendation. As such, we hard code "Firefox" and avoid personalising
+# language like the words "our" or "we".
+addon-badge-recommended4 =
+    .title = Firefox-i rekomandon vetëm zgjerime që pajtohen me standarde për sigurinë dhe punimin.
 
 ##
 
@@ -531,3 +569,7 @@ plugins-openh264-name = Kodek Videosh OpenH264, i ofruar nga Cisco Systems, Inc.
 plugins-openh264-description = Kjo shtojcë është instaluar automatikisht nga Mozilla për përputhje me specifikimet WebRTC dhe për të bërë të mundur thirrje WebRTC me pajisje që lypin kodekun H.264 për video. Vizitoni http://www.openh264.org/ që të shihni kodin burim të kodekut dhe për të mësuar më tepër rreth sendërtimit të tij.
 plugins-widevine-name = Widevine Content Decryption Module ofruar nga Google Inc.
 plugins-widevine-description = Kjo shtojcë bën të mundur luajtje mediash të fshehtëzuara në përputhje me specifikimet Encrypted Media Extensions. Mediat e fshehtëzuara zakonisht përdoren nga sajtet për t’i mbrojtur kundër kopjimesh lënde media me pagesë. Vizitoni https://www.w3.org/TR/encrypted-media/ për më tepër hollësi mbi Encrypted Media Extensions.
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+

@@ -69,9 +69,6 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Oldalsáv kibontása rámutatáskor
-expand-on-hover-message =
-    .heading = Ráhúzásra kibontás, hamarosan
-    .message = Egy jövőbeli frissítés után ráhúzásra ki fogja tudni bontani az oldalsávot.
 
 ## Labels for sidebar context menu items
 
@@ -81,10 +78,16 @@ sidebar-context-menu-remove-extension =
     .label = Kiegészítő eltávolítása
 sidebar-context-menu-report-extension =
     .label = Kiegészítő jelentése
+sidebar-context-menu-open-in-tab =
+    .label = Megnyitás új lapon
+sidebar-context-menu-open-in-container-tab =
+    .label = Megnyitás új konténerlapban
 sidebar-context-menu-open-in-window =
     .label = Megnyitás új ablakban
 sidebar-context-menu-open-in-private-window =
     .label = Megnyitás új privát ablakban
+sidebar-context-menu-forget-site =
+    .label = Webhely összes adatának törlése…
 sidebar-context-menu-bookmark-tab =
     .label = Lap könyvjelzőzése…
 sidebar-context-menu-copy-link =
@@ -104,6 +107,10 @@ sidebar-context-menu-close-remote-tab =
 
 sidebar-history-context-menu-delete-page =
     .label = Törlés az előzményekből
+sidebar-history-context-menu-delete-page-2 =
+    .label = Oldal törlése az előzményekből
+sidebar-history-context-menu-bookmark-page =
+    .label = Lap könyvjelzőzése…
 
 ## Labels for sidebar menu items.
 

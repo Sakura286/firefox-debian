@@ -344,6 +344,10 @@ search-one-offs-actions =
 
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = Přidatki pokazać
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-addons3 = rozšerjenja, drasty, přidatki
 quickactions-cmd-addons2 = přidatki
 # Opens the bookmarks library window
 quickactions-bookmarks2 = Zapołožki rjadować
@@ -384,6 +388,7 @@ quickactions-print2 = Stronu ćišćeć
 quickactions-cmd-print = ćišćeć
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Stronu jako PDF składować
+quickactions-cmd-savepdf2 = pdf, stronu składować
 quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Priwatne wokno wočinić
@@ -400,6 +405,8 @@ quickactions-cmd-screenshot2 = foto wobrazowki, foto wobrazowki činić
 quickactions-cmd-screenshot = foto wobrazowki
 # Opens about:preferences
 quickactions-settings2 = Nastajenja rjadować
+# "manage" should match the corresponding command, which is “Manage settings” in English.
+quickactions-cmd-settings2 = nastajenja, rjadować
 quickactions-cmd-settings = nastajenja
 # Opens about:addons page in the themes section
 quickactions-themes = Drasty rjadować
@@ -1200,6 +1207,15 @@ popup-notification-addon-install-unsigned =
     .value = (Njewobkrućeny)
 popup-notification-xpinstall-prompt-learn-more = Zhońće wjace wo wěstym instalowanju přidatkow
 popup-notification-xpinstall-prompt-block-url = Hlejće podrobnosće
+# Note: Access key is set to p to match "private" in the corresponding localized label.
+popup-notification-addon-privatebrowsing-checkbox2 =
+    .label = Wuwjedźenje rozšěrjenja w priwatnych woknach dowolić
+    .accesskey = W
+# This string is similar to `webext-perms-description-data-long-technicalAndInteraction`
+# but it is used in the install prompt, and it needs an access key.
+popup-notification-addon-technical-and-interaction-checkbox =
+    .label = Techniske daty a daty interakcije z wuwiwarjom rozšěrjenja dźělić
+    .accesskey = T
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
     .label = W priwatnych woknach wuwjesć
@@ -1262,3 +1278,7 @@ file-picker-crashed-save-nowhere = Datajowy dialog Windows je spadnył. Standard
 file-picker-crashed-show-in-folder =
     .label = W rjadowaku pokazać
     .accessKey = r
+
+## Onboarding Finish Setup checklist
+
+onboarding-checklist-button-label = Konfiguraciju dokončić

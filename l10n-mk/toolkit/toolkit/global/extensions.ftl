@@ -14,6 +14,9 @@ webext-perms-header = Додај { $extension }?
 webext-perms-sideload-header = { $extension } е додаден
 webext-perms-optional-perms-header = { $extension } бара дополнителни дозволи.
 
+## Headers used in the webextension permissions dialog, inside the content.
+
+
 ##
 
 webext-perms-add =
@@ -62,6 +65,9 @@ webext-perms-host-description-too-many-sites =
        *[other] Пристапува до вашите податоци на { $domainCount } други места
     }
 
+## Strings for data collection permissions in the permission prompt.
+
+
 ## Headers used in the webextension permissions dialog for synthetic add-ons.
 ## The part of the string describing what privileges the extension gives should be consistent
 ## with the value of webext-site-perms-description-gated-perms-{sitePermission}.
@@ -81,4 +87,7 @@ webext-perms-host-description-too-many-sites =
 
 
 ## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+
+
+## Colorway theme migration
 

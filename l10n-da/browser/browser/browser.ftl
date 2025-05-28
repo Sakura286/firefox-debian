@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = Håndter { -firefox-suggest-brand-name }
     .accesskey = H
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = Rapporter unøjagtigt sted
+urlbar-result-menu-show-less-frequently =
+    .label = Vis sjældnere
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = Vis ikke vejr-forslag
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = Tak for tilbagemeldingen
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = Tak for tilbagemeldingen. Du vil ikke længere se vejr-forslag.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -327,6 +344,10 @@ search-one-offs-actions =
 
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = Vis tilføjelser
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-addons3 = udvidelser, temaer, tilføjelser
 quickactions-cmd-addons2 = tilføjelser
 # Opens the bookmarks library window
 quickactions-bookmarks2 = Håndter bogmærker
@@ -367,6 +388,7 @@ quickactions-print2 = Udskriv side
 quickactions-cmd-print = udskriv
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Gem side som PDF
+quickactions-cmd-savepdf2 = pdf, gem side
 quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Åbn privat vindue
@@ -383,6 +405,8 @@ quickactions-cmd-screenshot2 = skærmbillede, tag et skærmbillede
 quickactions-cmd-screenshot = skærmbillede
 # Opens about:preferences
 quickactions-settings2 = Håndter indstillinger
+# "manage" should match the corresponding command, which is “Manage settings” in English.
+quickactions-cmd-settings2 = indstillinger, præferencer, håndter
 quickactions-cmd-settings = indstillinger
 # Opens about:addons page in the themes section
 quickactions-themes = Håndter temaer
@@ -1175,6 +1199,15 @@ popup-notification-addon-install-unsigned =
     .value = (Uverificeret)
 popup-notification-xpinstall-prompt-learn-more = Læs mere om sikker installering af tilføjelser
 popup-notification-xpinstall-prompt-block-url = Vis detaljer
+# Note: Access key is set to p to match "private" in the corresponding localized label.
+popup-notification-addon-privatebrowsing-checkbox2 =
+    .label = Tillad udvidelse at virke i private vinduer
+    .accesskey = p
+# This string is similar to `webext-perms-description-data-long-technicalAndInteraction`
+# but it is used in the install prompt, and it needs an access key.
+popup-notification-addon-technical-and-interaction-checkbox =
+    .label = Del tekniske data og data om brug med udvikleren af udvidelsen
+    .accesskey = D
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
     .label = Anvend i private vinduer
@@ -1229,3 +1262,7 @@ file-picker-crashed-save-nowhere = Fildialogboksen i Windows er gået ned. Der b
 file-picker-crashed-show-in-folder =
     .label = Vis i mappe
     .accessKey = F
+
+## Onboarding Finish Setup checklist
+
+onboarding-checklist-button-label = Afslut opsætning

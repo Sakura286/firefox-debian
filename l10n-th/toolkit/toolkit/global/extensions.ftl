@@ -17,6 +17,9 @@ webext-perms-header-unsigned-with-perms = เพิ่ม { $extension } หร�
 webext-perms-sideload-header = เพิ่ม { $extension } แล้ว
 webext-perms-optional-perms-header = { $extension } ร้องขอสิทธิ์เพิ่มเติม
 
+## Headers used in the webextension permissions dialog, inside the content.
+
+
 ##
 
 webext-perms-add =
@@ -73,6 +76,9 @@ webext-perms-host-description-one-domain = เข้าถึงข้อมู�
 #     (the list of domains will follow this string).
 webext-perms-host-description-multiple-domains = เข้าถึงข้อมูลของคุณสำหรับไซต์ต่างๆ ใน { $domainCount } โดเมน
 
+## Strings for data collection permissions in the permission prompt.
+
+
 ## Headers used in the webextension permissions dialog for synthetic add-ons.
 ## The part of the string describing what privileges the extension gives should be consistent
 ## with the value of webext-site-perms-description-gated-perms-{sitePermission}.
@@ -106,3 +112,6 @@ webext-site-perms-header-unsigned-with-perms = เพิ่ม { $extension } �
 
 webext-site-perms-midi = เข้าถึงอุปกรณ์ MIDI
 webext-site-perms-midi-sysex = เข้าถึงอุปกรณ์ MIDI พร้อมการรองรับ SysEx
+
+## Colorway theme migration
+

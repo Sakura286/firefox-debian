@@ -206,6 +206,10 @@ addon-updates-manual-updates-found = ดูการอัปเดตที่�
 
 addon-install-from-file = ติดตั้งส่วนเสริมจากไฟล์…
     .accesskey = ง
+# Like `addon-install-from-file` but used when the `extensions.webextensions.prefer-update-over-install-for-existing-addon`
+# pref is set.
+addon-install-or-update-from-file = ติดตั้งหรืออัปเดตส่วนเสริมจากไฟล์…
+    .accesskey = ต
 addon-install-from-file-dialog-title = เลือกส่วนเสริมที่จะติดตั้ง
 addon-install-from-file-filter-name = ส่วนเสริม
 addon-open-about-debugging = ดีบั๊กส่วนเสริม
@@ -276,6 +280,7 @@ discopane-notice-recommendations2 =
         บางคำแนะนำเหล่านี้ถูกปรับเปลี่ยนตามแบบส่วนบุคคล ซึ่งขึ้นอยู่กับส่วนขยายอื่นที่คุณติดตั้ง
         ค่าปรับแต่งโปรไฟล์ และสถิติการใช้งาน
 discopane-notice-learn-more = เรียนรู้เพิ่มเติม
+colorway-removal-notice-learn-more = เรียนรู้เพิ่มเติม
 privacy-policy = นโยบายความเป็นส่วนตัว
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -299,6 +304,11 @@ addon-options-button =
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
 discopane-intro2 = ส่วนขยายและชุดตกแต่งให้คุณปรับแต่ง { -brand-product-name } และสามารถเพิ่มประสิทธิภาพด้านความเป็นส่วนตัว การทำงาน สื่อ รวมทั้งเปลี่ยนรูปแบบหน้าตาของ { -brand-product-name } และอีกมากมาย โปรแกรมซอฟต์แวร์ขนาดเล็กเหล่านี้มักจะพัฒนาโดยบุคคลที่สาม และต่อไปนี้คือชุดส่วนขยายที่คัดสรรมาซึ่ง { -brand-product-name } <a data-l10n-name="learn-more-trigger">แนะนำ</a>เพื่อความปลอดภัย ประสิทธิภาพ และฟังก์ชันการทำงานที่เหนือชั้นยิ่งขึ้น
+# Explanatory introduction to the list of recommended add-ons. The action word
+# ("recommends") in the final sentence is a link to external documentation.
+# We hard code "Firefox" because we do not want to imply that a Firefox fork is
+# making this recommendation.
+discopane-intro3 = ส่วนขยายและชุดตกแต่งให้คุณปรับแต่ง { -brand-product-name } และสามารถเพิ่มประสิทธิภาพด้านความเป็นส่วนตัว การทำงาน สื่อ รวมทั้งเปลี่ยนรูปแบบหน้าตาของ { -brand-product-name } และอีกมากมาย โปรแกรมซอฟต์แวร์ขนาดเล็กเหล่านี้มักจะพัฒนาโดยบุคคลที่สาม และต่อไปนี้คือชุดส่วนขยายที่คัดสรรมาซึ่ง Firefox <a data-l10n-name="learn-more-trigger">แนะนำ</a>เพื่อความปลอดภัย ประสิทธิภาพ และฟังก์ชันการทำงานที่เหนือชั้นยิ่งขึ้น
 
 ## Add-on actions
 
@@ -433,8 +443,22 @@ addon-badge-recommended3 =
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
     .title = ส่วนขยายอย่างเป็นทางการที่สร้างขึ้นโดย Mozilla ซึ่งตรงตามมาตรฐานความปลอดภัยและประสิทธิภาพ
+# This string needs to work in the context of other forks that are not Firefox
+# or built by Mozilla. In particular, we do not want to imply that an
+# organisation other than Mozilla or the Firefox team are performing the
+# security or performance reviews. As such, we avoid personalising language
+# like the words "our" or "we".
+addon-badge-verified4 =
+    .title = ส่วนขยายนี้ได้รับการตรวจสอบว่าเป็นไปตามมาตรฐานด้านความปลอดภัยและประสิทธิภาพ
 addon-badge-verified3 =
     .title = ส่วนขยายนี้ได้รับการตรวจสอบว่าเป็นไปตามมาตรฐานด้านความปลอดภัยและประสิทธิภาพของเรา
+# This string needs to work in the context of other forks that are not Firefox
+# or built by Mozilla. In particular, we do not want to imply that an
+# organisation other than Mozilla or the Firefox team are making the
+# recommendation. As such, we hard code "Firefox" and avoid personalising
+# language like the words "our" or "we".
+addon-badge-recommended4 =
+    .title = Firefox แนะนำเฉพาะส่วนขยายที่ตรงตามมาตรฐานเท่านั้นเพื่อความปลอดภัยและประสิทธิภาพ
 
 ##
 
@@ -527,3 +551,7 @@ plugins-openh264-name = ตัวแปลงสัญญาณวิดีโ�
 plugins-openh264-description = ปลั๊กอินนี้ติดตั้งโดยอัตโนมัติโดย Mozilla เพื่อให้สอดคล้องกับข้อกำหนด WebRTC และเปิดใช้งานการเรียก WebRTC ด้วยอุปกรณ์ที่ต้องใช้ตัวแปลงสัญญาณวิดีโอ H.264 เยี่ยมชม https://www.openh264.org/ เพื่อดูรหัสต้นฉบับของตัวแปลงสัญญาณและเรียนรู้เพิ่มเติมเกี่ยวกับการใช้งาน
 plugins-widevine-name = โมดูลถอดรหัสเนื้อหา Widevine ให้บริการโดย Google Inc.
 plugins-widevine-description = ปลั๊กอินนี้ช่วยให้สามารถเล่นสื่อที่เข้ารหัสตามข้อกำหนดของ Encrypted Media Extensions ได้ โดยทั่วไปแล้วสื่อที่เข้ารหัสจะถูกใช้โดยไซต์เพื่อป้องกันการคัดลอกเนื้อหาสื่อพรีเมียม เยี่ยมชม https://www.w3.org/TR/encrypted-media/ สำหรับข้อมูลเพิ่มเติมเกี่ยวกับ Encrypted Media Extensions
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+

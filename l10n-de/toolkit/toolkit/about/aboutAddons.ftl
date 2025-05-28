@@ -281,6 +281,15 @@ discopane-notice-recommendations2 =
         Einige dieser Empfehlungen sind personalisiert, da sie auf Ihren bereits installierten Erweiterungen,
         Profileinstellungen und Nutzungsstatistiken basieren.
 discopane-notice-learn-more = Weitere Informationen
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = Ihre Farbwelt-Themes wurden entfernt.
+    .message =
+        { -brand-product-name } hat die Farbwelt-Sammlung aktualisiert. Wir haben
+        alte Versionen aus Ihrer Liste "Gespeicherte Themes" entfernt. Holen Sie sich
+        neue Versionen auf der Add-ons-Seite.
+colorway-removal-notice-learn-more = Weitere Informationen
+colorway-removal-notice-button = Aktualisierte Farbwelt-Themes holen
 privacy-policy = Datenschutzrichtlinie
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -562,3 +571,11 @@ plugins-openh264-name = OpenH264-Videocodec zur Verfügung gestellt von Cisco Sy
 plugins-openh264-description = Dieses Plugin wird automatisch von Mozilla installiert, um die WebRTC-Spezifikation zu befolgen und WebRTC-Anrufe mit Geräten zu ermöglichen, die das H.264-Codec benötigen. Besuchen Sie http://www.openh264.org/ um den Quelltext des Plugins zu sehen und mehr über die Implementierung zu erfahren.
 plugins-widevine-name = Widevine Content Decryption Module zur Verfügung gestellt von Google Inc.
 plugins-widevine-description = Dieses Plugin ermöglicht die Wiedergabe von verschlüsselten Mediendateien, welche nach der Spezifikation für Encrypted Media Extensions erstellt wurden. Verschlüsselte Mediendateien werden meist von Websites verwendet, um das Kopieren von Medieninhalten zu verhindern. Weitere Informationen zu Encrypted Media Extensions stehen unter https://www.w3.org/TR/encrypted-media/ zur Verfügung.
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+
+addon-permissions-required-data-collection = Benötigte Datenerhebung:
+addon-permissions-optional-data-collection = Optionale Datenerhebung:
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = Berechtigungen und Daten

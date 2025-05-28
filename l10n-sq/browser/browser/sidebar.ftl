@@ -31,6 +31,15 @@ sidebar-history-sort-by-site =
     .label = Renditi sipas sajtesh
 sidebar-history-clear =
     .label = Spastro historikun
+sidebar-history-sort-by-heading = Renditi sipas:
+sidebar-history-sort-option-date =
+    .label = Datash
+sidebar-history-sort-option-site =
+    .label = Sajtesh
+sidebar-history-sort-option-date-and-site =
+    .label = Datash dhe Sajtesh
+sidebar-history-sort-option-last-visited =
+    .label = Vizituar së fundi më
 
 ## Labels for sidebar search
 
@@ -60,9 +69,6 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Zgjeroje anështyllën, kur i kalohet kursori përsipër
-expand-on-hover-message =
-    .heading = Zgjerimi, kur i kalohet kursori përsipër, vjen së shpejti
-    .message = Në një përditësim të ardhshëm, do të jeni në gjendje të zgjeroni anështyllën, kur i kaloni kursorin përsipër.
 
 ## Labels for sidebar context menu items
 
@@ -72,10 +78,16 @@ sidebar-context-menu-remove-extension =
     .label = Hiqe zgjerimin
 sidebar-context-menu-report-extension =
     .label = Raportojeni zgjerimin
+sidebar-context-menu-open-in-tab =
+    .label = Hape në Skedë të Re
+sidebar-context-menu-open-in-container-tab =
+    .label = Hape në Skedë të Re Kontejneri
 sidebar-context-menu-open-in-window =
     .label = Hape në Dritare të Re
 sidebar-context-menu-open-in-private-window =
     .label = Hape në Dritare të Re Private
+sidebar-context-menu-forget-site =
+    .label = Spastroni Krejt të Dhënat për Sajtin…
 sidebar-context-menu-bookmark-tab =
     .label = Faqeruaje Skedën…
 sidebar-context-menu-copy-link =
@@ -95,6 +107,10 @@ sidebar-context-menu-close-remote-tab =
 
 sidebar-history-context-menu-delete-page =
     .label = Fshije prej Historiku
+sidebar-history-context-menu-delete-page-2 =
+    .label = Fshije Faqen nga Historiku
+sidebar-history-context-menu-bookmark-page =
+    .label = Faqeruani Faqe…
 
 ## Labels for sidebar menu items.
 

@@ -16,6 +16,7 @@ contextual-manager-more-options-popup =
 contextual-manager-passwords-command-create = rnu awal uffir
 contextual-manager-passwords-command-import-from-browser = Kter seg iminig nniḍen…
 contextual-manager-passwords-command-import = Kter seg ufaylu…
+contextual-manager-passwords-command-export = Sifeḍ awalen n uεeddi
 contextual-manager-passwords-command-remove-all = Kkes akk awalen uffiren
 contextual-manager-passwords-command-settings = Iɣewwaṛen
 contextual-manager-passwords-command-help = Tallalt
@@ -58,10 +59,22 @@ contextual-manager-passwords-import-file-picker-tsv-filter-title =
         [macos] Asemli TSV
        *[other] Afaylu TSV
     }
+contextual-manager-passwords-import-success-heading =
+    .heading = Awalen n uεeddi ttwaktaren-d
+# Variables
+#   $added (number) - Number of added passwords
+#   $modified (number) - Number of modified passwords
+contextual-manager-passwords-import-success-message = Amaynut: { $added }, yettwaleqqem: { $modified }
+contextual-manager-passwords-import-detailed-report = Wali talqayt n uneqqis
 contextual-manager-passwords-import-success-button = Immed
 contextual-manager-passwords-import-error-button-try-again = Ɛreḍ tikkelt niḍen
 contextual-manager-passwords-import-error-button-cancel = Sefsex
+contextual-manager-passwords-import-learn-more = Issin amek ttwaktaren wawalen n uεedd
+contextual-manager-passwords-export-success-heading =
+    .heading = Awale n uεeddi ttwasifḍen-d
 contextual-manager-passwords-export-success-button = Immed
+# Export passwords to file dialog
+contextual-manager-export-passwords-dialog-title = Sifeḍ awalen n uεeddi ɣer ufaylu?
 contextual-manager-export-passwords-dialog-confirm-button = Kemmel asifeḍ
 # Title of the file picker dialog
 contextual-manager-passwords-export-file-picker-title = Sifeḍ awalen n uεeddi seg { -brand-short-name }
@@ -94,50 +107,150 @@ contextual-manager-passwords-remove-all-confirm-button =
     }
 contextual-manager-passwords-origin-label = Asmel Web
 # The attribute .data-after describes the text that should be displayed for the ::after pseudo-selector
+contextual-manager-passwords-username-label = Isem n useqdac
+    .data-after = Yettwanɣal
+# The attribute .data-after describes the text that should be displayed for the ::after pseudo-selector
 contextual-manager-passwords-password-label = Awal n uεeddi
     .data-after = Yettwanɣel
+contextual-manager-passwords-radiogroup-label =
+    .aria-label = Sizdeg awalen n uεeddi
+# Variables
+#   $url (string) - The url associated with the new login
+contextual-manager-passwords-add-password-success-heading =
+    .heading = Yettwarna wawal n uεeddi i { $url }
 contextual-manager-passwords-add-password-success-button = Sken
+# Variables
+#   $url (string) - The url associated with the existing login
+contextual-manager-passwords-password-already-exists-error-heading =
+    .heading = Awal n uεeddi d yisem n useqdac llan yakan i { $url }
+contextual-manager-passwords-password-already-exists-error-button = Ddu ɣer wawal n εeddi
 contextual-manager-passwords-update-password-success-heading =
     .heading = Awal uffir yettwasekles
 contextual-manager-passwords-update-password-success-button = Immed
+# Message to confirm successful removal of a password/passwords.
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-delete-password-success-heading =
+    .heading =
+        { $total ->
+            [1] Awal n uεeddi yettwakkes
+            [one] Awal n uεeddi yettwakkes
+           *[other] Awalen n uεeddittwakksen
+        }
 contextual-manager-passwords-delete-password-success-button = Immed
 #
 # Radiobutton label to display total number of passwords
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-radiobutton-all = Akk ({ $total })
+# Radiobutton label to display total number of alerts
+#   $total (number) - Total number of alerts
+contextual-manager-passwords-radiobutton-alerts = Alɣu ({ $total })
 # This message is displayed to make sure that a user wants to delete an existing login.
 contextual-manager-passwords-remove-login-card-title = Kkes awal uffir ?
+# This message warns the user that deleting a login is permanent.
+contextual-manager-passwords-remove-login-card-message = Ur tezmireḍ ara ad tesfesxeḍ aya.
 # This message gives the user an option to go back to the edit login form.
 contextual-manager-passwords-remove-login-card-back-message = Ɣer deffir
 # This message confirms that the user wants to remove an existing login.
 contextual-manager-passwords-remove-login-card-remove-button = Kkes
 # This message gives the user the option to cancel their attempt to remove a login.
 contextual-manager-passwords-remove-login-card-cancel-button = Sefsex
+contextual-manager-passwords-alert-card =
+    .aria-label = Ḥader awal n uεeddi
 contextual-manager-passwords-alert-back-button =
     .label = Ɣer deffir
+contextual-manager-passwords-breached-origin-link-message = Amek i yeẓra { -brand-product-name } ɣef trewla n yisefka?
 contextual-manager-passwords-change-password-button = Snifel awal n uεeddi
+contextual-manager-passwords-vulnerable-password-link-message = Amek i yeẓra { -brand-product-name } awal n uεeddi ur yeǧhid ara?
+contextual-manager-passwords-no-username-heading-and-message =
+    .heading = Rnu isem n useqdac
+    .message = Rnu wayeḍ i tuqqna s zzerb
+contextual-manager-passwords-add-username-button = Rnu isem n useqdac
 
 ## Login Form
 
 contextual-manager-passwords-create-label =
     .label = rnu awal uffir
+contextual-manager-passwords-edit-label =
+    .label = Ẓreg awal uffir
+contextual-manager-passwords-remove-label =
+    .title = Kkes awal n uεeddi
 
 ## Password Card
 
 contextual-manager-passwords-list-label =
     .aria-label = Awalen uffiren
+contextual-manager-website-icon =
+    .alt = Tignit n usmel web
 contextual-manager-copy-icon =
     .alt = Nɣel
+contextual-manager-check-icon-username =
+    .alt = Yettwanɣel
+contextual-manager-check-icon-password =
+    .alt = Yettwanɣel
+contextual-manager-alert-icon =
+    .alt = Alɣu
+# Variables
+#   $url (string) - The url associated with the login
+contextual-manager-origin-login-line =
+    .aria-label = Rzu ɣer { $url }
+    .title = Rzu ɣer { $url }
+# Variables
+#   $username (string) - The username associated with the login
+contextual-manager-username-login-line =
+    .aria-label = Nɣel isem n useqdac { $username }
+    .title = Nɣel isem n useqdac { $username }
+# "(Warning)" indicates that a login's username field has an alert icon.
+# Variables
+#   $username (string) - The username associated with the login
+contextual-manager-username-login-line-with-alert =
+    .aria-label = Nɣel isem n useqdac { $username } (ḥader)
+    .title = Nɣel isem n useqdac { $username } (ḥader)
+contextual-manager-password-login-line =
+    .aria-label = Nɣel awal n uεeddi
+    .title = Nɣel awal n uεeddi
+# "(Warning)" indicates that a login's password field has an alert icon.
+contextual-manager-password-login-line-with-alert =
+    .aria-label = Nɣel isem n useqdac (ḥ)
+    .title = Nɣel isem n useqdac (ḥader)
+contextual-manager-edit-login-button = Ẓreg
+    .tooltiptext = Ẓreg awal n uεeddi
+contextual-manager-view-alert-heading =
+    .heading = Wali alɣu
+contextual-manager-view-alert-button =
+    .tooltiptext = Senqed alɣu
+contextual-manager-show-password-button =
+    .aria-label = Sken awal n uεeddi
+    .title = Sken awal n uεeddi
+contextual-manager-hide-password-button =
+    .aria-label = Ffer awal n uεeddi
+    .title = Ffer awal n uεeddi
 # The message displayed when the search text does not match any of the user's saved logins.
 contextual-manager-passwords-no-passwords-found-header =
     .heading = Ulac awalen uffiren i yettwafen
+contextual-manager-passwords-no-passwords-found-message = Ulac awalen n uεeddi i yettwafen. Nadi s wawal niḍen.
 
 ## When the user has no saved passwords, we display the following messages to inform the user they can save
 ## their passwords safely and securely in Firefox:
 
+# This string encourages the user to save their passwords in Firefox (the "safe spot").
+contextual-manager-passwords-no-passwords-header = Sekles awalen-ik uffiren deg wadeg aɣellsan.
+# This string encourages the user to save their passwords to Firefox again.
+contextual-manager-passwords-no-passwords-get-started-message = Rnu-ten dagi i wakken ad tebduḍ.
+# This string is displayed in a button. If the user clicks it, they will be taken to a form to create a new password.
+contextual-manager-passwords-add-manually = Rnu s ufus
 
 ## When the user cancels a login that's currently being edited, we display a message to confirm whether
 ## or not the user wants to discard their current edits to the login.
 
+contextual-manager-passwords-discard-changes-heading-and-message =
+    .heading = Mdel war asekles?
+    .message = Isenfal-ik ur ttwaskelsen ara.
 contextual-manager-passwords-discard-changes-close-button = Mdel
 contextual-manager-passwords-discard-changes-go-back-button = Uɣal
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-remove-all-passwords-checkbox =
+    { $total ->
+        [1] Ih, kkes awal n uεeddi
+        [one] Ih, kkes awal n uεeddi
+       *[other] Ih, kkes awalen n uεeddi
+    }

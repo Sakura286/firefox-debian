@@ -66,6 +66,38 @@ split-dismiss-button-manage-settings-option =
 split-dismiss-button-default-label =
     .title = Fleire innstillingar
 
+## Login Status Advisory Callout (points to the account icon)
+
+# The 'account icon' is the toolbar button with a 'profile' icon of a human
+# head/shoulders. It's for dealing with your Mozilla account. When hovering the
+# icon, the tooltip says 'Account'.
+login-status-advisory-title = Du er utlogga. Trykk på kontoikonet for å logge inn.
+
+## Bookmarks toolbar callout strings
+
+bookmarks-toolbar-callout-1-title = Leggje til denne nettstaden i bokmerkeverktøylinja?
+bookmarks-toolbar-callout-1-subtitle = Bokmerket ditt vil bli lagra rett under adresselinja for rask tilgang.
+bookmarks-toolbar-callout-1-primary-button-label = Legg til bokmerke
+bookmarks-toolbar-callout-1-secondary-button-label = Nei takk
+# Visible if user adds a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2a-title = Legg enkelt til fleire bokmerke.
+bookmarks-toolbar-callout-2a-subtitle = Du kan drage og sleppe faner her for å ha fleire av fanene dine innan rekkjevidde.
+bookmarks-toolbar-callout-2a-primary-button-label = Eg forstår
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2a-secondary-button-label = Gøym verktøylinje
+# Visible if user declines to add a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2b-title = Halde bokmerkeverktøylinja open?
+bookmarks-toolbar-callout-2b-subtitle = Du kan leggje til andre nettstadar du besøkjer oftare. Berre dra og slepp faner her for å halde favorittnettstadane dine innan rekkjevidde.
+bookmarks-toolbar-callout-2b-primary-button-label = Hald open
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2b-secondary-button-label = Nei takk
+
+## Perplexity callout strings
+
+perplexity-callout-primary-label = Spør Perplexity
+perplexity-callout-secondary-label-1 = Ignorer
+perplexity-callout-secondary-label-2 = Eg forstår
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Vis fanetitlar i sidestolpen
@@ -75,12 +107,15 @@ sidebar-button-callout-vertical-tabs = For å vise faneane dine, velg sidestolpe
 ## Sidebar Vertical Tabs Strings
 
 vertical-tabs-callout-1-title = Overvelda av for mange faner?
+vertical-tabs-callout-1-subtitle = Prøv det nye vertikale faneoppsettet vårt for kvikk oversikt over fanene dine. Testarar rapporterar at dette oppsettet hjelper dei å kjenne seg meir organiserte. Byt når som helst.
 vertical-tabs-callout-1-cta-button = Prøv vertikale faner
 vertical-tabs-callout-2-cta-button = Prøv no
 vertical-tabs-callout-2-title = Har du mange faner opne? Prøv vertikale faner.
+vertical-tabs-callout-2-subtitle = Dette oppsettet gjer det enkelt å få oversikt over fanene dine. Dessutan kan du justere breidda for å sjå meir eller mindre av fanetitlane.
 
 ## Sidebar Vertical Tabs Pinning Strings
 
+sidebar-pins-callout-title = Vanskeleg å finne att viktige faner?
 sidebar-pins-callout-subtitle = Prøv å feste dei, så held dei seg på toppen av lista. Høgreklikk på ei fane du vil feste, og vel Fest fane.
 sidebar-pins-callout-cta-button = Fest fane
 

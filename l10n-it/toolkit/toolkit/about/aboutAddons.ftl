@@ -284,6 +284,12 @@ discopane-notice-recommendations2 =
         estensioni già installate, le impostazioni del profilo e statistiche
         d’utilizzo.
 discopane-notice-learn-more = Ulteriori informazioni
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = Le tonalità sono state rimosse.
+    .message = { -brand-product-name } ha aggiornato la sua collezione di tonalità. Le versioni precedenti sono state rimosse dall’elenco “Temi salvati”. Scarica le nuove versioni sul sito dei componenti aggiuntivi.
+colorway-removal-notice-learn-more = Ulteriori informazioni
+colorway-removal-notice-button = Ottieni tonalità aggiornate
 privacy-policy = Informativa sulla privacy
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -555,4 +561,12 @@ plugins-openh264-name = Codec video OpenH264 realizzato da Cisco Systems, Inc.
 plugins-openh264-description = Questo plugin viene installato automaticamente da Mozilla, in conformità con le specifiche WebRTC, per consentire chiamate con dispositivi che richiedono un codec video H.264. Visitare https://www.openh264.org/ per visualizzare il codice sorgente e scoprire ulteriori informazioni sull’implementazione.
 plugins-widevine-name = Modulo Widevine Content Decryption fornito da Google Inc.
 plugins-widevine-description = Questo plugin consente la riproduzione di file multimediali crittati, nel rispetto delle specifiche Encrypted Media Extensions. Questo tipo di file è normalmente utilizzato dai siti per proteggere contenuti di alta qualità contro la copia. Consultare https://www.w3.org/TR/encrypted-media/ per ulteriori informazioni relative a Encrypted Media Extensions.
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+
+addon-permissions-required-data-collection = Raccolta dati obbligatoria:
+addon-permissions-optional-data-collection = Raccolta dati facoltativa:
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = Permessi e dati
 

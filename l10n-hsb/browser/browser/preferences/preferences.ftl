@@ -269,6 +269,10 @@ preferences-web-appearance-choice-input-dark =
     .aria-description = { preferences-web-appearance-choice-tooltip-dark.title }
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
+preferences-web-appearance-override-warning3 =
+    .message = Waše nastajenja kontrastoweje kontrole napohlad websydła přepisuja.
+# This can appear when using windows HCM or "Override colors: always" without
+# system colors.
 preferences-web-appearance-override-warning = Waše barbowe wuběry napohlad websydła přepisuja. <a data-l10n-name="colors-link">Barby rjadować</a>
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
@@ -651,6 +655,8 @@ home-prefs-weather-header =
     .label = Wjedro
 home-prefs-weather-description = Dźensniša wjedrowa předpowědź na jedyn pohlad
 home-prefs-weather-learn-more-link = Dalše informacije
+home-prefs-mission-message = Naši sponsorojo našu misiju podpěruja, zo bychu lěpši web tworili
+home-prefs-mission-message-learn-more-link = Zhońće kak
 # Variables:
 #   $num (number) - Number of rows displayed
 home-prefs-sections-rows-option =
@@ -729,6 +735,9 @@ search-keyword-warning-title = Klučowe słowo podwojić
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Sće klučowe słowo wubrał, kotrež so runje wot "{ $name }" wužiwa. Prošu wubjerće druhe.
 search-keyword-warning-bookmark = Sće klučowe słowo wubrał, kotrež so runje wot zapołožkow wužiwa. Prošu wubjerće druhe.
+remove-engine-confirmation = Chceće woprawdźe tutu pytawu wotstronić?
+remove-engine-remove = Wotstronić
+remove-addon-engine-alert = Zo byšće tutu pytawu wotstronił, wotstrońće zwjazany přidatk.
 
 ## Containers Section
 

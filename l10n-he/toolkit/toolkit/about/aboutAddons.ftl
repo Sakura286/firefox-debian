@@ -269,6 +269,12 @@ discopane-notice-recommendations = חלק מהמלצות אלה מותאמות �
 discopane-notice-recommendations2 =
     .message = חלק מהמלצות אלה מותאמות אישית. הן מבוססות על הרחבות אחרות שהתקנת, העדפות פרופיל וסטטיסטיקת שימוש.
 discopane-notice-learn-more = מידע נוסף
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = ערכות הצבעים שלך הוסרו.
+    .message = ‏{ -brand-product-name } עדכן את אוסף ערכות הצבעים שלו. הסרנו את הגרסאות הישנות מרשימת ה״ערכות נושא שמורות״. ניתן לקבל את הגרסאות החדשות מאתר התוספות.
+colorway-removal-notice-learn-more = מידע נוסף
+colorway-removal-notice-button = קבלת ערכות צבעים מעודכנות
 privacy-policy = מדיניות פרטיות
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -531,3 +537,11 @@ plugins-openh264-name = OpenH264 Video Codec סופק על־ידי Cisco Systems
 plugins-openh264-description = תוסף חיצוני זה מותקן באופן אוטומטי על־ידי Mozilla כדי לעמוד במפרט ה־WebRTC ולאפשר קריאות WebRTC מול התקנים הדורשים קידוד וידאו H.264. ניתן לבקר באתר https://www.openh264.org לצפייה בקוד המקור ולקבלת מידע נוסף על המימוש.
 plugins-widevine-name = Widevine Content Decryption Module סופק על־ידי Google Inc.
 plugins-widevine-description = תוסף חיצוני זה מאפשר הפעלה של מדיה מוצפנת בהתאם למפרט Encrypted Media Extensions. מדיה מוצפנת משמשת בדרך כלל אתרים שמגנים מפני העתקה של תוכן בתשלום. ניתן לבקר באתר https://www.w3.org/TR/encrypted-media למידע נוסף על Encrypted Media Extensions.
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+
+addon-permissions-required-data-collection = איסוף נתונים נדרש:
+addon-permissions-optional-data-collection = איסוף נתונים אופציונלי:
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = הרשאות ונתונים

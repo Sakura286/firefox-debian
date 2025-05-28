@@ -69,9 +69,6 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = 悬停时展开侧栏
-expand-on-hover-message =
-    .heading = 即将添加：悬停时展开
-    .message = 未来更新后，在侧栏上悬停时可展开侧栏。
 
 ## Labels for sidebar context menu items
 
@@ -81,10 +78,16 @@ sidebar-context-menu-remove-extension =
     .label = 移除扩展
 sidebar-context-menu-report-extension =
     .label = 举报扩展
+sidebar-context-menu-open-in-tab =
+    .label = 新建标签页打开
+sidebar-context-menu-open-in-container-tab =
+    .label = 新建身份标签页打开
 sidebar-context-menu-open-in-window =
     .label = 新建窗口打开
 sidebar-context-menu-open-in-private-window =
     .label = 新建隐私窗口打开
+sidebar-context-menu-forget-site =
+    .label = 清除网站的所有数据…
 sidebar-context-menu-bookmark-tab =
     .label = 将标签页加入书签…
 sidebar-context-menu-copy-link =
@@ -104,6 +107,10 @@ sidebar-context-menu-close-remote-tab =
 
 sidebar-history-context-menu-delete-page =
     .label = 从历史记录中删除
+sidebar-history-context-menu-delete-page-2 =
+    .label = 从历史记录中删除页面
+sidebar-history-context-menu-bookmark-page =
+    .label = 将页面加入书签…
 
 ## Labels for sidebar menu items.
 

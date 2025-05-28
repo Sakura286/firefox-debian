@@ -17,6 +17,9 @@ webext-perms-header-unsigned-with-perms = ¿La nitz'aqatisäx { $extension }? Ma
 webext-perms-sideload-header = { $extension } tz'aqatisan
 webext-perms-optional-perms-header = { $extension } nuk'utuj rutz'aqat taq ya'oj q'ij.
 
+## Headers used in the webextension permissions dialog, inside the content.
+
+
 ##
 
 webext-perms-add =
@@ -70,6 +73,9 @@ webext-perms-host-description-too-many-sites =
        *[other] Katok pa ri taq atzij pa { $domainCount } ch'aqa' chik taq ruxaq k'amaya'l
     }
 
+## Strings for data collection permissions in the permission prompt.
+
+
 ## Headers used in the webextension permissions dialog for synthetic add-ons.
 ## The part of the string describing what privileges the extension gives should be consistent
 ## with the value of webext-site-perms-description-gated-perms-{sitePermission}.
@@ -92,3 +98,6 @@ webext-perms-host-description-too-many-sites =
 
 webext-site-perms-midi = Tok pa MIDI taq okisaxel
 webext-site-perms-midi-sysex = Tok pa MIDI okisaxel rik'in SysEx to'ïk
+
+## Colorway theme migration
+

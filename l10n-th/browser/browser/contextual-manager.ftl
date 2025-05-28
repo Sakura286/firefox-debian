@@ -61,7 +61,15 @@ contextual-manager-passwords-import-file-picker-tsv-filter-title =
     }
 contextual-manager-passwords-import-success-heading =
     .heading = นำเข้ารหัสผ่านแล้ว
+# Variables
+#   $added (number) - Number of added passwords
+#   $modified (number) - Number of modified passwords
+contextual-manager-passwords-import-success-message = ใหม่: { $added }, อัปเดต: { $modified }
+contextual-manager-passwords-import-detailed-report = ดูรายงานแบบละเอียด
 contextual-manager-passwords-import-success-button = เสร็จสิ้น
+contextual-manager-passwords-import-error-heading-and-message =
+    .heading = ไม่สามารถนำเข้ารหัสผ่านได้
+    .message = ตรวจสอบให้แน่ใจว่าไฟล์ของคุณมีคอลัมน์สำหรับเว็บไซต์ ชื่อผู้ใช้ และรหัสผ่าน
 contextual-manager-passwords-import-error-button-try-again = ลองอีกครั้ง
 contextual-manager-passwords-import-error-button-cancel = ยกเลิก
 contextual-manager-passwords-import-learn-more = เรียนรู้เกี่ยวกับการนำเข้ารหัสผ่าน
@@ -70,6 +78,8 @@ contextual-manager-passwords-export-success-heading =
 contextual-manager-passwords-export-success-button = เสร็จสิ้น
 # Export passwords to file dialog
 contextual-manager-export-passwords-dialog-title = ส่งออกรหัสผ่านไปยังไฟล์?
+# This string recommends to the user that they delete the exported password file that is saved on their local machine.
+contextual-manager-export-passwords-dialog-message = หลังจากที่คุณส่งออก เราแนะนำให้ลบรหัสผ่านนั้นออกเพื่อไม่ให้คนอื่นที่อาจใช้อุปกรณ์นี้เห็นรหัสผ่านของคุณได้
 contextual-manager-export-passwords-dialog-confirm-button = ทำการส่งออกต่อไป
 # Title of the file picker dialog
 contextual-manager-passwords-export-file-picker-title = ส่งออกรหัสผ่านจาก { -brand-short-name }
@@ -83,6 +93,13 @@ contextual-manager-passwords-export-file-picker-csv-filter-title =
     { PLATFORM() ->
         [macos] เอกสาร CSV
        *[other] ไฟล์ CSV
+    }
+# Confirm the removal of all saved passwords
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-remove-all-title =
+    { $total ->
+        [1] ลบรหัสผ่านหรือไม่?
+       *[other] ลบทั้งหมด { $total } รหัสผ่านหรือไม่?
     }
 # Checkbox label to confirm the removal of saved passwords
 #   $total (number) - Total number of passwords
@@ -98,31 +115,180 @@ contextual-manager-passwords-remove-all-confirm-button =
         [1] ลบ
        *[other] ลบทั้งหมด
     }
+# Message to confirm the removal of all saved passwords when user DOES NOT HAVE SYNC
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-remove-all-message =
+    { $total ->
+        [1] การกระทำนี้จะลบรหัสผ่านของคุณที่บันทึกลงใน { -brand-short-name } และการแจ้งเตือนการรั่วไหลทั้งหมด คุณจะไม่สามารถเรียกคืนการกระทำนี้ได้
+       *[other] การกระทำนี้จะลบรหัสผ่านต่างๆ ที่บันทึกลงใน { -brand-short-name } และการแจ้งเตือนการรั่วไหลทั้งหมด คุณจะไม่สามารถเรียกคืนการกระทำนี้ได้
+    }
+# Message for modal to confirm the removal of all saved passwords when user HAS SYNC
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-remove-all-message-sync =
+    { $total ->
+        [1] การกระทำนี้จะลบรหัสผ่านที่บันทึกลงใน { -brand-short-name } บนอุปกรณ์ที่ซิงค์ของคุณทั้งหมดและลบการแจ้งเตือนการรั่วไหลทั้งหมด คุณจะไม่สามารถเรียกคืนการกระทำนี้ได้
+       *[other] การกระทำนี้จะลบรหัสผ่านทั้งหมดที่บันทึกลงใน { -brand-short-name } บนอุปกรณ์ที่ซิงค์ของคุณทั้งหมดและลบการแจ้งเตือนการรั่วไหลทั้งหมด คุณจะไม่สามารถเรียกคืนการกระทำนี้ได้
+    }
+contextual-manager-passwords-origin-label = เว็บไซต์
+# The attribute .data-after describes the text that should be displayed for the ::after pseudo-selector
+contextual-manager-passwords-username-label = ชื่อผู้ใช้
+    .data-after = คัดลอกแล้ว
+# The attribute .data-after describes the text that should be displayed for the ::after pseudo-selector
+contextual-manager-passwords-password-label = รหัสผ่าน
+    .data-after = คัดลอกแล้ว
+contextual-manager-passwords-radiogroup-label =
+    .aria-label = กรองรหัสผ่าน
+# Variables
+#   $url (string) - The url associated with the new login
+contextual-manager-passwords-add-password-success-heading =
+    .heading = เพิ่มรหัสผ่านสำหรับ { $url } แล้ว
+contextual-manager-passwords-add-password-success-button = ดู
+# Variables
+#   $url (string) - The url associated with the existing login
+contextual-manager-passwords-password-already-exists-error-heading =
+    .heading = มีรหัสผ่านและชื่อผู้ใช้สำหรับ { $url } อยู่แล้ว
+contextual-manager-passwords-password-already-exists-error-button = ไปที่รหัสผ่าน
+contextual-manager-passwords-update-password-success-heading =
+    .heading = บันทึกรหัสผ่านแล้ว
 contextual-manager-passwords-update-password-success-button = เสร็จสิ้น
+# Message to confirm successful removal of a password/passwords.
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-delete-password-success-heading =
+    .heading =
+        { $total ->
+            [1] ลบรหัสผ่านแล้ว
+           *[other] ลบรหัสผ่านแล้ว
+        }
 contextual-manager-passwords-delete-password-success-button = เสร็จสิ้น
+#
+# Radiobutton label to display total number of passwords
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-radiobutton-all = ทั้งหมด ({ $total })
+# Radiobutton label to display total number of alerts
+#   $total (number) - Total number of alerts
+contextual-manager-passwords-radiobutton-alerts = การแจ้งเตือน ({ $total })
 # This message is displayed to make sure that a user wants to delete an existing login.
 contextual-manager-passwords-remove-login-card-title = ลบรหัสผ่านหรือไม่?
+# This message warns the user that deleting a login is permanent.
+contextual-manager-passwords-remove-login-card-message = คุณไม่สามารถเรียกคืนการกระทำนี้ได้
+# This message gives the user an option to go back to the edit login form.
+contextual-manager-passwords-remove-login-card-back-message = ย้อนกลับ
 # This message confirms that the user wants to remove an existing login.
 contextual-manager-passwords-remove-login-card-remove-button = ลบ
 # This message gives the user the option to cancel their attempt to remove a login.
 contextual-manager-passwords-remove-login-card-cancel-button = ยกเลิก
+contextual-manager-passwords-alert-card =
+    .aria-label = การแจ้งเตือนเกี่ยวกับรหัสผ่าน
+contextual-manager-passwords-alert-back-button =
+    .label = ย้อนกลับ
+contextual-manager-passwords-alert-list =
+    .aria-label = รายการการแจ้งเตือน
+contextual-manager-passwords-change-password-button = เปลี่ยนรหัสผ่าน
+contextual-manager-passwords-vulnerable-password-heading-and-message =
+    .heading = แนะนำให้เปลี่ยนรหัสผ่าน
+    .message = รหัสผ่านนี้คาดเดาได้ง่าย ให้เปลี่ยนรหัสผ่านของคุณเพื่อปกป้องบัญชีของคุณ
+contextual-manager-passwords-vulnerable-password-link-message = { -brand-product-name } ทราบเกี่ยวกับรหัสผ่านที่อ่อนแอได้อย่างไร?
+contextual-manager-passwords-no-username-heading-and-message =
+    .heading = เพิ่มชื่อผู้ใช้
+    .message = เพิ่มมาหนึ่งชื่อเพื่อลงชื่อเข้าได้เร็วขึ้น
+contextual-manager-passwords-add-username-button = เพิ่มชื่อผู้ใช้
 
 ## Login Form
 
 contextual-manager-passwords-create-label =
     .label = เพิ่มรหัสผ่าน
+contextual-manager-passwords-edit-label =
+    .label = แก้ไขรหัสผ่าน
+contextual-manager-passwords-remove-label =
+    .title = ลบรหัสผ่าน
+contextual-manager-passwords-origin-tooltip = ป้อนที่อยู่จริงที่คุณใช้ลงชื่อเข้าไซต์นี้
+contextual-manager-passwords-username-tooltip = ป้อนชื่อผู้ใช้ ที่อยู่อีเมล หรือหมายเลขบัญชีที่คุณใช้ลงชื่อเข้า
+contextual-manager-passwords-password-tooltip = ป้อนรหัสผ่านที่คุณใช้ลงชื่อเข้าบัญชีนี้
 
 ## Password Card
 
 contextual-manager-passwords-list-label =
     .aria-label = รหัสผ่าน
+contextual-manager-website-icon =
+    .alt = ไอคอนเว็บไซต์
 contextual-manager-copy-icon =
     .alt = คัดลอก
+contextual-manager-check-icon-username =
+    .alt = คัดลอกแล้ว
+contextual-manager-check-icon-password =
+    .alt = คัดลอกแล้ว
+contextual-manager-alert-icon =
+    .alt = คำเตือน
+# Variables
+#   $url (string) - The url associated with the login
+contextual-manager-origin-login-line =
+    .aria-label = เยี่ยมชม { $url }
+    .title = เยี่ยมชม { $url }
+# "(Warning)" indicates that a login's origin field has an alert icon.
+# Variables
+#   $url (string) - The url associated with the login
+contextual-manager-origin-login-line-with-alert =
+    .aria-label = เยี่ยมชม { $url } (คำเตือน)
+    .title = เยี่ยมชม { $url } (คำเตือน)
+# Variables
+#   $username (string) - The username associated with the login
+contextual-manager-username-login-line =
+    .aria-label = คัดลอกชื่อผู้ใช้ { $username }
+    .title = คัดลอกชื่อผู้ใช้ { $username }
+# "(Warning)" indicates that a login's username field has an alert icon.
+# Variables
+#   $username (string) - The username associated with the login
+contextual-manager-username-login-line-with-alert =
+    .aria-label = คัดลอกชื่อผู้ใช้ { $username } (คำเตือน)
+    .title = คัดลอกชื่อผู้ใช้ { $username } (คำเตือน)
+contextual-manager-password-login-line =
+    .aria-label = คัดลอกรหัสผ่าน
+    .title = คัดลอกรหัสผ่าน
+# "(Warning)" indicates that a login's password field has an alert icon.
+contextual-manager-password-login-line-with-alert =
+    .aria-label = คัดลอกรหัสผ่าน (คำเตือน)
+    .title = คัดลอกรหัสผ่าน (คำเตือน)
+contextual-manager-edit-login-button = แก้ไข
+    .tooltiptext = แก้ไขรหัสผ่าน
+contextual-manager-view-alert-heading =
+    .heading = ดูการแจ้งเตือน
+contextual-manager-view-alert-button =
+    .tooltiptext = ตรวจสอบการแจ้งเตือน
+contextual-manager-show-password-button =
+    .aria-label = แสดงรหัสผ่าน
+    .title = แสดงรหัสผ่าน
+contextual-manager-hide-password-button =
+    .aria-label = ซ่อนรหัสผ่าน
+    .title = ซ่อนรหัสผ่าน
+# The message displayed when the search text does not match any of the user's saved logins.
+contextual-manager-passwords-no-passwords-found-header =
+    .heading = ไม่พบรหัสผ่าน
+contextual-manager-passwords-no-passwords-found-message = ไม่พบรหัสผ่าน โปรดค้นหาด้วยคำอื่นแล้วลองอีกครั้ง
 
 ## When the user has no saved passwords, we display the following messages to inform the user they can save
 ## their passwords safely and securely in Firefox:
 
+# This string encourages the user to save their passwords in Firefox (the "safe spot").
+contextual-manager-passwords-no-passwords-header = บันทึกรหัสผ่านของคุณไว้ในที่ปลอดภัย
+# This string informs that we (Firefox) store all passwords securely and will notify them of any breaches and alerts their
+# passwords may be involved in.
+contextual-manager-passwords-no-passwords-message = รหัสผ่านทั้งหมดจะถูกเข้ารหัสลับและเราจะคอยเฝ้าสังเกตการรั่วไหลและจะแจ้งเตือนเมื่อคุณได้รับผลกระทบ
+# This string encourages the user to save their passwords to Firefox again.
+contextual-manager-passwords-no-passwords-get-started-message = เพิ่มรหัสผ่านเหล่านั้นที่นี่เพื่อเริ่มต้นใช้งาน
+# This string is displayed in a button. If the user clicks it, they will be taken to a form to create a new password.
+contextual-manager-passwords-add-manually = เพิ่มด้วยตนเอง
 
 ## When the user cancels a login that's currently being edited, we display a message to confirm whether
 ## or not the user wants to discard their current edits to the login.
 
+contextual-manager-passwords-discard-changes-heading-and-message =
+    .heading = ปิดโดยไม่บันทึกหรือไม่?
+    .message = การเปลี่ยนแปลงของคุณจะไม่ถูกบันทึก
+contextual-manager-passwords-discard-changes-close-button = ปิด
+contextual-manager-passwords-discard-changes-go-back-button = ย้อนกลับ
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-remove-all-passwords-checkbox =
+    { $total ->
+        [1] ใช่ ลบรหัสผ่าน
+       *[other] ใช่ ลบรหัสผ่าน
+    }

@@ -17,6 +17,9 @@ webext-perms-header-unsigned-with-perms = Të shtohet { $extension }? Ky zgjerim
 webext-perms-sideload-header = { $extension } u shtua
 webext-perms-optional-perms-header = { $extension } lyp leje shtesë.
 
+## Headers used in the webextension permissions dialog, inside the content.
+
+
 ##
 
 webext-perms-add =
@@ -85,6 +88,9 @@ webext-perms-host-description-multiple-domains =
        *[other] Të hyjë në të dhënat tuaja për sajte në përkatësi { $domainCount }
     }
 
+## Strings for data collection permissions in the permission prompt.
+
+
 ## Headers used in the webextension permissions dialog for synthetic add-ons.
 ## The part of the string describing what privileges the extension gives should be consistent
 ## with the value of webext-site-perms-description-gated-perms-{sitePermission}.
@@ -118,3 +124,8 @@ webext-site-perms-header-unsigned-with-perms = Të shtohet { $extension }? Ky zg
 
 webext-site-perms-midi = Të përdorë pajisje MIDI
 webext-site-perms-midi-sysex = Të përdorë pajisje MIDI me Mbulim për SysEx
+
+## Colorway theme migration
+
+webext-colorway-theme-migration-notification-message = <b>Tema juaj e ngjyrimit u hoq.</b> { -brand-shorter-name }-i përditësoi koleksionin e vet të ngjyrimeve. Versionet më të reja i gjeni te saji i shtesave.
+webext-colorway-theme-migration-notification-button = Merrni ngjyrime të përditësuara

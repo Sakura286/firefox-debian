@@ -281,6 +281,15 @@ discopane-notice-recommendations2 =
         Inkelde fan dizze oanrekommandaasjes binne personalisearre. Se binne basearre op oare
         troch jo ynstallearre útwreidingen, profylfoarkarren en brûksstatistiken.
 discopane-notice-learn-more = Mear ynfo
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = Jo kleurstellingentema(’s) is/binne fuortsmiten.
+    .message =
+        { -brand-product-name } hat har kleurstellingenkolleksje bywurke. Wy hawwe
+        de âlde ferzje(s) út jo list ‘Bewarre tema’s’ fuortsmiten. Download nije ferzjes op
+        de add-onswebsite.
+colorway-removal-notice-learn-more = Mear ynfo
+colorway-removal-notice-button = Bywurke kleurstellingentema’s krije
 privacy-policy = Privacybelied
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -562,3 +571,11 @@ plugins-openh264-name = OpenH264-fideocodec útjûn troch Cisco Systems, Inc.
 plugins-openh264-description = Dizze ynstekker wurdt automatysk troch Mozilla ynstallearre om oan de WebRTC-spesifikaasje te foldwaan en WebRTC-petearen mei apparaten dy’t de H.264-fideocodec fereaskje mooglik te meitsjen. Besykje http://www.openh264.org/ foar de boarnekoade fan de codec en mear ynfo oer de ymplemintaasje.
 plugins-widevine-name = Widevine Content Decryption Module levere troch Google Inc.
 plugins-widevine-description = Dizze ynstekker soarget foar it ôfspyljen fan fersifere media mei achtslaan fan de Encrypted Media Extensions-spesifikaasje. Fersifere media wurde trochgeans troch websites brûkt ta beskerming tsjin it kopiearjen fan premium-media-ynhâld. Besykje https://www.w3.org/TR/encrypted-media/ foar mear ynformaasje oer Encrypted Media Extensions.
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+
+addon-permissions-required-data-collection = Fereaske gegevenssammeling:
+addon-permissions-optional-data-collection = Opsjonele gegevenssammeling:
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = Tastimmingen en gegevens

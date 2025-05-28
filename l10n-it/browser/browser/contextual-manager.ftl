@@ -194,7 +194,7 @@ contextual-manager-passwords-vulnerable-password-heading-and-message =
 contextual-manager-passwords-vulnerable-password-link-message = Come fa { -brand-product-name } a stabilire che una password è debole?
 contextual-manager-passwords-no-username-heading-and-message =
     .heading = Aggiungi un nome utente
-    .message = Aggiungine uno per accedere in modo più rapido.
+    .message = Aggiungilo per accedere in modo più rapido.
 contextual-manager-passwords-add-username-button = Aggiungi nome utente
 
 ## Login Form
@@ -290,4 +290,9 @@ contextual-manager-passwords-discard-changes-heading-and-message =
     .message = Le modifiche non verranno salvate.
 contextual-manager-passwords-discard-changes-close-button = Chiudi
 contextual-manager-passwords-discard-changes-go-back-button = Torna indietro
-
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-remove-all-passwords-checkbox =
+    { $total ->
+        [1] Sì, elimina la password
+       *[other] Sì, elimina le password
+    }

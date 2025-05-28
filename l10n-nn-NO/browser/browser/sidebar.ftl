@@ -69,9 +69,6 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Utvid sidestolpen ved å halde musepeikaren over
-expand-on-hover-message =
-    .heading = Utvid ved å halde musepeikaren over, kjem snart
-    .message = I ein framtidig oppdatering vil du kunne utvide sidemenyen når du held musen over
 
 ## Labels for sidebar context menu items
 
@@ -81,6 +78,10 @@ sidebar-context-menu-remove-extension =
     .label = Fjern utviding
 sidebar-context-menu-report-extension =
     .label = Rapporter utviding
+sidebar-context-menu-open-in-tab =
+    .label = Opne i ny fane
+sidebar-context-menu-open-in-container-tab =
+    .label = Opne i ny behaldarfane
 sidebar-context-menu-open-in-window =
     .label = Opne i nytt vindauge
 sidebar-context-menu-open-in-private-window =
@@ -104,6 +105,8 @@ sidebar-context-menu-close-remote-tab =
 
 sidebar-history-context-menu-delete-page =
     .label = Slett frå historikk
+sidebar-history-context-menu-bookmark-page =
+    .label = Bokmerk side…
 
 ## Labels for sidebar menu items.
 

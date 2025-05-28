@@ -267,6 +267,12 @@ discopane-notice-recommendations = Algunas de estas recomendaciones son personal
 discopane-notice-recommendations2 =
     .message = Algunas de estas recomendaciones son personalizadas. Están basadas en qué extensiones has instalado, preferencias del perfil y estadísticas de uso.
 discopane-notice-learn-more = Aprender más
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = Tu(s) tema(s) de combinación de colores fueron eliminados.
+    .message = { -brand-product-name } ha actualizado su colección de combinaciones de colores. Hemos eliminado la versión anterior de tu lista de "Temas guardados". Obtén las nuevas versiones en el sitio de complementos.
+colorway-removal-notice-learn-more = Más información
+colorway-removal-notice-button = Obtén temas de combinaciones de colores actualizados
 privacy-policy = Política de privacidad
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -538,3 +544,11 @@ plugins-openh264-name = Códec de video OpenH264 proveído por Cisco Systems, In
 plugins-openh264-description = Este complemento es instalado automáticamente por Mozilla para cumplir con la especificación WebRTC y para permitir las llamadas WebRTC con dispositivos que requieren el códec de video H.264. Visite http://www.openh264.org/ para ver el código fuente del códec y aprender más sobre la implementación.
 plugins-widevine-name = Módulo de desencriptación de contenido Widevine proveído por Google Inc.
 plugins-widevine-description = Este complemento habilita la reproducción de medios cifrados en concordancia con la especificación de extensiones de medios cifrados. Los medios cifrados son usualmente utilizados por sitios para protegerse de la copia de contenido premium. Visita https://www.w3.org/TR/encrypted-media/ para más información sobre las extensiones de medios cifrados.
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+
+addon-permissions-required-data-collection = Recolección de datos requerida:
+addon-permissions-optional-data-collection = Recolección de datos opcional:
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = Permisos y datos

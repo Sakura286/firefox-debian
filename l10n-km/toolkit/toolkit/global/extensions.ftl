@@ -14,6 +14,9 @@ webext-perms-header = បញ្ចូល { $extension }?
 webext-perms-sideload-header = បាន​បញ្ចូល { $extension }
 webext-perms-optional-perms-header = { $extension } ស្នើ​សុំ​ការអនុញ្ញាត​បន្ថែម។
 
+## Headers used in the webextension permissions dialog, inside the content.
+
+
 ##
 
 webext-perms-add =
@@ -56,6 +59,9 @@ webext-perms-host-description-one-site = ចូលប្រើប្រាស់
 #     hosts for which this webextension is requesting permission.
 webext-perms-host-description-too-many-sites = ចូលប្រើប្រាស់​ទិន្នន័យ​របស់​អ្នក​នៅ​លើ​ទំព័រ​​ផ្សេង { $domainCount }
 
+## Strings for data collection permissions in the permission prompt.
+
+
 ## Headers used in the webextension permissions dialog for synthetic add-ons.
 ## The part of the string describing what privileges the extension gives should be consistent
 ## with the value of webext-site-perms-description-gated-perms-{sitePermission}.
@@ -75,4 +81,7 @@ webext-perms-host-description-too-many-sites = ចូលប្រើប្រា
 
 
 ## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+
+
+## Colorway theme migration
 

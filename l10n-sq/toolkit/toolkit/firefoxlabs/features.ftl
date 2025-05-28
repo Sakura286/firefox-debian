@@ -30,3 +30,17 @@ experimental-features-contextual-password-manager-description = Përdorini fjal�
 experimental-features-custom-wallpaper =
     .label = Zgjidhni një sfond vetjak, ose ngjyrë për Skedë të Re
 experimental-features-custom-wallpaper-description = Ngarkoni sfondin tuaj, ose zgjidhni një ngjyrë vetjake për sfondin e Skedave tuaj të Reja.
+# Link Previews with AI
+experimental-features-link-previews =
+    .label = Paraparje lidhjesh
+experimental-features-link-previews-description =
+    { PLATFORM() ->
+        [macos] Që të mësoni më tepër mbi një faqe, para se të klikoni, kalojeni kursorin sipër një lidhjeje dhe shtypni Shift (⇧) plus Option (⌥) ose Alt. Paraparjet mund të përfshijnë hollësi të tilla si titulli dhe kohë leximi. Për disa faqe, IA mundet edhe të lexojë tekstin e faqes dhe të përftojë pikat kyçe. IA është optimizuar për të lexuar dhe prodhuar tekst në anglisht. Që t’i jepet përparësi privatësisë tuaj, IA xhiron lokalisht në kompjuterin tuaj. <a data-l10n-name="connect">Jepni përshtypje</a>
+       *[other] Që të mësoni më tepër mbi një faqe, para se të klikoni, kalojeni kursorin sipër një lidhjeje dhe shtypnni Shift + Alt. Paraparjet mund të përfshijnë hollësi të tilla si titulli dhe kohë leximi. Për disa faqe, IA mundet edhe të lexojë tekstin e faqes dhe të përftojë pikat kyçe. IA është optimizuar për të lexuar dhe prodhuar tekst në anglisht. Që t’i jepet përparësi privatësisë tuaj, IA xhiron lokalisht në kompjuterin tuaj. <a data-l10n-name="connect">Jepni përshtypje</a>
+    }
+# This version of the link previews description does not mention AI.
+experimental-features-link-previews-description-no-ai =
+    { PLATFORM() ->
+        [macos] Që të mësoni më tepër mbi një faqe, para se të klikoni, kalojeni kursorin sipër një lidhjeje dhe shtypnni Shift + Alt (⇧) plus Option (⌥) ose Alt. Paraparjet mund të përfshijnë hollësi të tilla si titulli dhe kohë leximi. <a data-l10n-name="connect">Jepni përshtypje</a>
+       *[other] Që të mësoni më tepër mbi një faqe, para se të klikoni, kalojeni kursorin sipër një lidhjeje dhe shtypnni Shift + Alt. Paraparjet mund të përfshijnë hollësi të tilla si titulli dhe kohë leximi. <a data-l10n-name="connect">Jepni përshtypje</a>
+    }

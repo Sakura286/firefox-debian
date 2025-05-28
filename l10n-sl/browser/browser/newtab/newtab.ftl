@@ -117,6 +117,8 @@ newtab-menu-delete-pocket = Izbriši iz { -pocket-brand-name }a
 newtab-menu-archive-pocket = Arhiviraj v { -pocket-brand-name }
 newtab-menu-show-privacy-info = Naši pokrovitelji in vaša zasebnost
 newtab-menu-about-fakespot = O { -fakespot-brand-name(sklon: "mestnik") }
+# Report is a verb (i.e. report issue with the content).
+newtab-menu-report = Prijavi
 newtab-menu-report-content = Prijavi to vsebino
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
@@ -252,9 +254,6 @@ newtab-pocket-learn-more = Več o tem
 newtab-pocket-cta-button = Prenesi { -pocket-brand-name }
 newtab-pocket-cta-text = Shranite zgodbe, ki jih imate radi, v { -pocket-brand-name }, in napolnite svoje misli z navdušujočim branjem.
 newtab-pocket-pocket-firefox-family = { -pocket-brand-name } je del družine { -brand-product-name }
-# A save to Pocket button that shows over the card thumbnail on hover.
-newtab-pocket-image =
-    .aria-label = { -pocket-brand-name }
 newtab-pocket-save = Shrani
 newtab-pocket-saved = Shranjeno
 
@@ -392,7 +391,6 @@ newtab-wallpaper-suspension-bridge = Siva fotografija visečega mostu podnevi
 newtab-wallpaper-sand-dunes = Bele peščene sipine
 newtab-wallpaper-palm-trees = Silhueta kokosovih palm med zlato uro
 newtab-wallpaper-blue-flowers = Posnetek cvetočih rož z modrimi listi od blizu
-newtab-wallpaper-forest-trees = Drevesa, prekrita z meglo
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
@@ -518,7 +516,7 @@ newtab-section-confirm-block-topic-p2 = Blokirane teme se ne bodo več prikazova
 #   $topic (string) - Name of topic that user is blocking
 newtab-section-block-topic-button = Blokiraj { $topic }
 
-## Panel in the Customize menu section to manage followed and blocked topics
+## Strings for custom wallpaper highlight
 
 newtab-section-mangage-topics-title = Teme
 newtab-section-manage-topics-button-v2 =
@@ -531,6 +529,16 @@ newtab-custom-wallpaper-title = Ozadja po meri so tu
 # 'Make firefox yours" means to customize or personalize
 newtab-custom-wallpaper-subtitle = Naložite lastno ozadje ali izberite poljubno barvo, ki bo { -brand-product-name(sklon: "dajalnik") } dodala vašo osebno noto.
 newtab-custom-wallpaper-cta = Preizkusite
+
+## Strings for download mobile highlight
+
+newtab-download-mobile-highlight-title = Prenesite { -brand-product-name } za mobilne naprave
+# "Scan the code" refers to scanning the QR code that appears above the body text that leads to Firefox for mobile download.
+newtab-download-mobile-highlight-body-variant-a = Skenirajte kodo in si zagotovite varno prenosno brskanje.
+newtab-download-mobile-highlight-body-variant-b = Nadaljujte, kjer ste končali, s sinhroniziranimi zavihki, gesli in drugimi podatki.
+newtab-download-mobile-highlight-body-variant-c = Ali ste vedeli, da lahko { -brand-product-name } vzamete s seboj? Isti brskalnik. V vašem žepu.
+newtab-download-mobile-highlight-image =
+    .aria-label = Koda QR za prenos { -brand-product-name(sklon: "rodilnik") } za mobilne naprave
 
 ## Strings for reporting ads and content
 
@@ -552,5 +560,5 @@ newtab-report-content-spam-misleading =
     .label = Vsiljivo ali zavajajoče
 newtab-report-cancel = Prekliči
 newtab-report-submit = Pošlji
-newtab-toast-thanks-for-feedback =
-    .message = Hvala za vaše povratne informacije.
+newtab-toast-thanks-for-reporting =
+    .message = Hvala za prijavo.

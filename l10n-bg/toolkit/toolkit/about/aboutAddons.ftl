@@ -144,6 +144,10 @@ addon-category-recent-updates-title =
 addon-category-sitepermission = Права на страницата
 addon-category-sitepermission-title =
     .title = Права на страницата
+# String displayed in about:addons in the Site Permissions section
+# Variables:
+#  $host (string) - DNS host name for which the webextension enables permissions
+addon-sitepermission-host = Права на страници за { $host }
 
 ## These are global warnings
 
@@ -491,3 +495,7 @@ plugins-openh264-name = Видео кодек OpenH264, доставен от Ci
 plugins-openh264-description = Тази приставка се инсталира автоматично от Mozilla за съвместимост със спецификацията на WebRTC, и за да направи възможни обаждания към устройства изискващи видео кодек H.264. Посетете http://www.openh264.org/, за да разгледате изходния код и да научите повече за реализацията.
 plugins-widevine-name = Модул за декриптиране на съдържание Widevine, предоставен от Google Inc.
 plugins-widevine-description = Тази приставка позволява възпроизвеждане на шифрована медия в съответствие със съответната спецификация. Шифровани (кодирани) медии обикновено се използват от сайтовете за защита срещу копиране на платено медийно съдържание. Посетете https://www.w3.org/TR/encrypted-media/ за повече информация относно разширенията за шифровани медии.
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+

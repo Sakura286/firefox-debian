@@ -117,6 +117,9 @@ newtab-menu-delete-pocket = Видалити з { -pocket-brand-name }
 newtab-menu-archive-pocket = Архівувати в { -pocket-brand-name }
 newtab-menu-show-privacy-info = Наші спонсори і ваша приватність
 newtab-menu-about-fakespot = Про { -fakespot-brand-name }
+# Report is a verb (i.e. report issue with the content).
+newtab-menu-report = Повідомити
+newtab-menu-report-content = Повідомити про цей вміст
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Блокувати
@@ -128,6 +131,7 @@ newtab-menu-section-unfollow = Відписатися від теми
 
 newtab-menu-manage-sponsored-content = Керувати спонсорованим вмістом
 newtab-menu-our-sponsors-and-your-privacy = Наші спонсори і ваша приватність
+newtab-menu-report-this-ad = Повідомити про це оголошення
 
 ## Message displayed in a modal window to explain privacy and provide context for sponsored content.
 
@@ -251,9 +255,6 @@ newtab-pocket-learn-more = Докладніше
 newtab-pocket-cta-button = Отримати { -pocket-brand-name }
 newtab-pocket-cta-text = Зберігайте улюблені статті в { -pocket-brand-name } і задовольніть себе захопливим читанням.
 newtab-pocket-pocket-firefox-family = { -pocket-brand-name } є частиною родини { -brand-product-name }
-# A save to Pocket button that shows over the card thumbnail on hover.
-newtab-pocket-image =
-    .aria-label = { -pocket-brand-name }
 newtab-pocket-save = Зберегти
 newtab-pocket-saved = Збережено
 
@@ -390,7 +391,6 @@ newtab-wallpaper-suspension-bridge = Фотографія сірого підв�
 newtab-wallpaper-sand-dunes = Білі піщані дюни
 newtab-wallpaper-palm-trees = Силует кокосових пальм у час золотої години
 newtab-wallpaper-blue-flowers = Фотографія блакитних квітів у розквіті
-newtab-wallpaper-forest-trees = Дерева вкриті туманом
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
@@ -516,7 +516,7 @@ newtab-section-confirm-block-topic-p2 = Заблоковані теми біль
 #   $topic (string) - Name of topic that user is blocking
 newtab-section-block-topic-button = Заблокувати { $topic }
 
-## Panel in the Customize menu section to manage followed and blocked topics
+## Strings for custom wallpaper highlight
 
 newtab-section-mangage-topics-title = Теми
 newtab-section-manage-topics-button-v2 =
@@ -530,5 +530,35 @@ newtab-custom-wallpaper-title = Користувацькі шпалери
 newtab-custom-wallpaper-subtitle = Вивантажте власне зображення або виберіть особливий колір, щоб персоналізувати { -brand-product-name }.
 newtab-custom-wallpaper-cta = Спробувати
 
+## Strings for download mobile highlight
+
+newtab-download-mobile-highlight-title = Завантажити { -brand-product-name } для мобільних пристроїв
+# "Scan the code" refers to scanning the QR code that appears above the body text that leads to Firefox for mobile download.
+newtab-download-mobile-highlight-body-variant-a = Скануйте код, щоб безпечно переглядати вебсторінки в дорозі.
+newtab-download-mobile-highlight-body-variant-b = Продовжуйте з того місця, де зупинилися, синхронізуючи вкладки, паролі тощо.
+newtab-download-mobile-highlight-body-variant-c = Чи знаєте ви, що { -brand-product-name } можна використовувати де б ви не були? Той самий браузер у вашій кишені.
+newtab-download-mobile-highlight-image =
+    .aria-label = QR-код для завантаження { -brand-product-name } для мобільних пристроїв
+
 ## Strings for reporting ads and content
 
+newtab-report-content-why-reporting-this =
+    .label = Чому ви повідомляєте про це?
+newtab-report-ads-reason-not-interested =
+    .label = Мене це не цікавить
+newtab-report-ads-reason-inappropriate =
+    .label = Це недоречно
+newtab-report-ads-reason-seen-it-too-many-times =
+    .label = Показується занадто часто
+newtab-report-content-wrong-category =
+    .label = Невідповідна категорія
+newtab-report-content-outdated =
+    .label = Застаріле
+newtab-report-content-inappropriate-offensive =
+    .label = Недоречно або образливо
+newtab-report-content-spam-misleading =
+    .label = Спам або введення в оману
+newtab-report-cancel = Скасувати
+newtab-report-submit = Надіслати
+newtab-toast-thanks-for-reporting =
+    .message = Дякуємо, що повідомили про це.

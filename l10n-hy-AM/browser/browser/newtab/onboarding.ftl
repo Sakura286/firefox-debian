@@ -25,6 +25,8 @@ return-to-amo-subtitle = Հիանալի է, դուք ստացել եք { -brand-
 return-to-amo-addon-title = Այժմ ստացեք ձեր <img data-l10n-name="icon"/> <b>{ $addon-name }</b>:
 return-to-amo-add-extension-label = Ավելացնել ընդլայնում
 return-to-amo-add-theme-label = Ավելացնել ոճ
+return-to-amo-theme-install-complete-label = Ոճը տեղադրվել է
+return-to-amo-extension-install-complete-label = Ընդլայնումը տեղադրվել է
 
 ##  Variables: $addon-name (String) - Name of the add-on to be installed
 
@@ -368,6 +370,9 @@ onboarding-checklist-sign-up = Գրանցվեք կամ մուտք գործեք �
 
 ## Tab Groups feature onboarding strings
 
+tab-groups-onboarding-feature-callout-title = Փորձեք ներդիրի խմբերը ավելի քիչ առաջնահերթության, ավելի շատ կիզակետի համար
+tab-groups-onboarding-feature-callout-subtitle = Կազմակերպվեք՝ մեկ ներդիրը մյուսի վրա քաշելով՝ ձեր առաջին խումբը ստեղծելու համար։
+tab-groups-onboarding-create-group-title-2 = Գտեք ձեր ներդիրների խմբերը ցանկացած ժամանակ:
 tab-groups-onboarding-dismiss = Լավ
 
 ## Multi Profiles feature onboarding messages

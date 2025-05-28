@@ -281,6 +281,15 @@ discopane-notice-recommendations2 =
         Mae rhai o'r argymhellion hyn wedi'u dewis yn benodol ar eich cyfer chi. Maen nhw'n seiliedig ar 
         estyniadau eraill rydych chi wedi'u gosod, eich proffil dewisiadau, a'ch ystadegau defnydd.
 discopane-notice-learn-more = Darllen rhagor
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = Cafodd eich thema(au) llwybrau lliw eu dileu.
+    .message =
+        Mae { -brand-product-name } wedi diweddaru ei gasgliad llwybrau lliw. Rydym wedi dileu'r
+        hen fersiwn o'ch rhestr “Themâu wedi'u Cadw”.
+        Mae modd cael fersiynau newydd yn y wefan ychwanegion.
+colorway-removal-notice-learn-more = Dysgu rhagor
+colorway-removal-notice-button = Cael y themâu llwybrau lliw diweddaraf
 privacy-policy = Polisi Preifatrwydd
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -567,3 +576,11 @@ plugins-openh264-name = OpenH264 Video Codec wedi ei ddarparu gan Cisco Systems,
 plugins-openh264-description = Mae'r ategyn hwn yn cael ei osod yn awtomatig gan Mozilla er mwyn cyd-fynd â manyleb y WebRTC ac i alluogi galwadau WebRTC gyda dyfeisiau sydd angen y codec fideo H.264. Ewch i http://www.openh264.org/ i weld y cod ffynhonnell a darllen rhagor am ei ddefnyddio.
 plugins-widevine-name = Mae'r Widevine Content Decryption Module wedi ei ddarparu gan Google Inc.
 plugins-widevine-description = Mae'r ategyn hwn yn galluogi chwarae cyfryngau amgryptiedig yn unol â manyleb Estyniadau Cyfryngau Amgryptiedig. Fel rheol defnyddir cyfryngau wedi'i amgryptio gan wefannau i ddiogelu rhag copïo cynnwys cyfryngau premiwm. Ewch i https://www.w3.org/TR/encrypted-media/ am fwy o wybodaeth ar Estyniadau Cyfryngau Amgryptiedig.
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+
+addon-permissions-required-data-collection = Casglu data gofynnol:
+addon-permissions-optional-data-collection = Casglu data dewisol:
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = Caniatâd a data

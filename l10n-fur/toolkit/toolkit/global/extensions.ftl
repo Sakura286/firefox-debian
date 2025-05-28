@@ -17,6 +17,9 @@ webext-perms-header-unsigned-with-perms = Zontâ { $extension }? Cheste estensio
 webext-perms-sideload-header = { $extension } zontât
 webext-perms-optional-perms-header = { $extension } al domande permès adizionâi.
 
+## Headers used in the webextension permissions dialog, inside the content.
+
+
 ##
 
 webext-perms-add =
@@ -85,6 +88,9 @@ webext-perms-host-description-multiple-domains =
        *[other] Acedi ai tiei dâts par sîts in { $domainCount } dominis
     }
 
+## Strings for data collection permissions in the permission prompt.
+
+
 ## Headers used in the webextension permissions dialog for synthetic add-ons.
 ## The part of the string describing what privileges the extension gives should be consistent
 ## with the value of webext-site-perms-description-gated-perms-{sitePermission}.
@@ -118,3 +124,6 @@ webext-site-perms-header-unsigned-with-perms = Zontâ { $extension }? Cheste est
 
 webext-site-perms-midi = Acedi a dispositîfs MIDI
 webext-site-perms-midi-sysex = Acedi a dispositîfs MIDI cun supuart SysEx
+
+## Colorway theme migration
+

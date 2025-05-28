@@ -281,6 +281,15 @@ discopane-notice-recommendations2 =
         Some of these recommendations are personalised. They are based on other
         extensions you’ve installed, profile preferences, and usage statistics.
 discopane-notice-learn-more = Learn more
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = Your colourway theme(s) were removed.
+    .message =
+        { -brand-product-name } updated its colourways collection. We removed
+        the old version(s) from your “Saved Themes” list. Get new versions on
+        the add-ons site.
+colorway-removal-notice-learn-more = Learn more
+colorway-removal-notice-button = Get updated colourways themes
 privacy-policy = Privacy Policy
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -562,3 +571,11 @@ plugins-openh264-name = OpenH264 Video Codec provided by Cisco Systems, Inc.
 plugins-openh264-description = This plugin is automatically installed by Mozilla to comply with the WebRTC specification and to enable WebRTC calls with devices that require the H.264 video codec. Visit https://www.openh264.org/ to view the codec source code and learn more about the implementation.
 plugins-widevine-name = Widevine Content Decryption Module provided by Google Inc.
 plugins-widevine-description = This plugin enables playback of encrypted media in compliance with the Encrypted Media Extensions specification. Encrypted media is typically used by sites to protect against copying of premium media content. Visit https://www.w3.org/TR/encrypted-media/ for more information on Encrypted Media Extensions.
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+
+addon-permissions-required-data-collection = Required data collection:
+addon-permissions-optional-data-collection = Optional data collection:
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = Permissions and data

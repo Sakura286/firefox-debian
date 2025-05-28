@@ -51,13 +51,11 @@ genai-header-close-button =
     .title = Փակել
 genai-provider-view-details =
     .label = Դիտեք չաթբոտի մանրամասները
-genai-provider-about-chatbots =
-    .label = Այս չաթ-բոտերի մասին
 genai-options-reload-generic =
     .label = Կրկին բեռնեք ԱԲ չաթբոտը
 # $provider (string) - name of the provider
 genai-options-reload-provider =
-    .label = Կրկին բեռնեք { $provider }-ը
+    .label = Կրկին բեռնել { $provider }-ը
 genai-options-show-shortcut =
     .label = Գրվածքն ընտրելիս ցուցադրել դյուրանցումը
 genai-options-hide-shortcut =
@@ -88,6 +86,7 @@ genai-onboarding-lechat-tooltip =
     .title = Le Chat Mistral
 genai-onboarding-lechat-learn = Իմացեք ավելին Le Chat-ի մասին
 genai-onboarding-select-primary = Սկսել զրուցել
+genai-chatbot-contextual-button = Ընտրեք չաթ բոտ
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -111,4 +110,13 @@ genai-onboarding-lechat-generate = Ստեղծեք գրվածք և կոդ
 genai-onboarding-lechat-price = Անվճար; անհրաժեշտ է հաշիվ
 
 ## Model Optin Component
+
+genai-model-optin-continue =
+    .label = Շարունակել
+genai-model-optin-optout =
+    .label = Չեղարկել
+genai-model-optin-cancel =
+    .label = Չեղարկել
+
+## Link previews
 

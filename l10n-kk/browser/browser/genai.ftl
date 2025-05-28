@@ -47,6 +47,11 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = { $provider } сұрау
+genai-menu-remove-generic =
+    .label = ЖИ чат-ботын өшіру
+# $provider (string) - name of the provider
+genai-menu-remove-provider =
+    .label = { $provider } өшіру
 genai-input-ask-generic =
     .placeholder = ЖИ чат-ботынан сұрау…
 # $provider (string) - name of the provider
@@ -66,8 +71,6 @@ genai-header-close-button =
     .title = Жабу
 genai-provider-view-details =
     .label = Чат-бот мәліметтерін қарау
-genai-provider-about-chatbots =
-    .label = Бұл чат-боттар туралы
 genai-options-reload-generic =
     .label = ЖИ чат-ботын қайта жүктеу
 # $provider (string) - name of the provider
@@ -108,6 +111,7 @@ genai-onboarding-lechat-learn = Le Chat туралы көбірек білу
 genai-onboarding-select-header = Ұсыныстарды көру үшін мәтінді таңдаңыз
 genai-onboarding-select-description = Мәтінді таңдаған кезде чат-ботқа жіберуге болатын ескертулерді ұсынамыз. Сіз өзіңіздің сұрауларыңызды да жаза аласыз.
 genai-onboarding-select-primary = Чатты бастау
+genai-chatbot-contextual-button = Чат-ботты таңдау
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -138,3 +142,6 @@ genai-model-optin-optout =
     .label = Бас тарту
 genai-model-optin-cancel =
     .label = Бас тарту
+
+## Link previews
+

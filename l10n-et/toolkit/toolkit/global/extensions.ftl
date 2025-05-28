@@ -17,6 +17,9 @@ webext-perms-header-unsigned-with-perms = Kas lisada { $extension }? See lisa po
 webext-perms-sideload-header = Paigaldati lisa { $extension }
 webext-perms-optional-perms-header = Lisa { $extension } nõuab täiendavaid õigusi.
 
+## Headers used in the webextension permissions dialog, inside the content.
+
+
 ##
 
 webext-perms-add =
@@ -39,7 +42,7 @@ webext-perms-update-text = Laiendus { $extension } on uuendatud. Uuendatud versi
 webext-perms-update-accept =
     .label = Uuenda
     .accesskey = U
-webext-perms-optional-perms-list-intro = Nõutavad õigused:
+webext-perms-optional-perms-list-intro = Nõutud õigused:
 webext-perms-optional-perms-allow =
     .label = Luba
     .accesskey = L
@@ -70,6 +73,9 @@ webext-perms-host-description-too-many-sites =
        *[other] ligipääs veel { $domainCount } saidi andmetele
     }
 
+## Strings for data collection permissions in the permission prompt.
+
+
 ## Headers used in the webextension permissions dialog for synthetic add-ons.
 ## The part of the string describing what privileges the extension gives should be consistent
 ## with the value of webext-site-perms-description-gated-perms-{sitePermission}.
@@ -94,3 +100,6 @@ webext-site-perms-header-unsigned-with-perms = Kas lisada laiendus { $extension 
 
 webext-site-perms-midi = Ligipääsemine MIDI-seadmetele
 webext-site-perms-midi-sysex = Ligipääsemine MIDI-seadmetele SysEx toega
+
+## Colorway theme migration
+

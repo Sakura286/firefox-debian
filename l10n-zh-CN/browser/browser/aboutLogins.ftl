@@ -205,7 +205,7 @@ master-password-reload-button =
 confirmation-dialog-cancel-button = 取消
 confirmation-dialog-dismiss-button =
     .title = 取消
-about-logins-confirm-remove-dialog-title = 要移除此登录信息吗？
+about-logins-confirm-remove-dialog-title = 确定要移除此登录信息吗？
 confirm-delete-dialog-message = 此操作不可撤销。
 # Title for modal to confirm the removal of one saved password
 about-logins-confirm-delete-dialog-title = 确定要移除密码吗？
@@ -228,8 +228,8 @@ about-logins-confirm-remove-all-dialog-checkbox-label =
     }
 about-logins-confirm-remove-all-dialog-title =
     { $count ->
-        [one] 要移除 { $count } 条登录信息吗？
-       *[other] 要移除全部共 { $count } 条登录信息吗？
+        [one] 确定要移除 { $count } 条登录信息吗？
+       *[other] 确定要移除全部共 { $count } 条登录信息吗？
     }
 about-logins-confirm-remove-all-dialog-message =
     { $count ->
@@ -429,9 +429,9 @@ about-logins-import-report-no-change =
     { $count ->
        *[other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">重复的登录信息</div> <div data-l10n-name="not-imported">（未导入）</div>
     }
-about-logins-import-report-added2 = <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details"> 个新密码已添加</div>
-about-logins-import-report-modified2 = <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details"> 个现有项已更新</div>
-about-logins-import-report-no-change2 = <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details"> 个重复项</div><div data-l10n-name="not-imported">（未导入）</div>
+about-logins-import-report-added2 = <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details">新增的密码</div>
+about-logins-import-report-modified2 = <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details">更新的现有密码</div>
+about-logins-import-report-no-change2 = <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details">重复的密码</div><div data-l10n-name="not-imported">（未导入）</div>
 about-logins-import-report-error =
     { $count ->
        *[other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">错误</div> <div data-l10n-name="not-imported">（未导入）</div>

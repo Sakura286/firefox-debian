@@ -344,6 +344,10 @@ search-one-offs-actions =
 
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = Visa tillägg
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-addons3 = tillägg, teman
 quickactions-cmd-addons2 = tillägg
 # Opens the bookmarks library window
 quickactions-bookmarks2 = Hantera bokmärken
@@ -384,6 +388,7 @@ quickactions-print2 = Skriv ut sida
 quickactions-cmd-print = skriva ut
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Spara sida som PDF
+quickactions-cmd-savepdf2 = pdf, spara sida
 quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Öppna privat fönster
@@ -400,6 +405,8 @@ quickactions-cmd-screenshot2 = skärmdump, ta en skärmdump
 quickactions-cmd-screenshot = skärmbild
 # Opens about:preferences
 quickactions-settings2 = Hantera inställningar
+# "manage" should match the corresponding command, which is “Manage settings” in English.
+quickactions-cmd-settings2 = inställningar, alternativ, hantera
 quickactions-cmd-settings = inställningar, alternativ
 # Opens about:addons page in the themes section
 quickactions-themes = Hantera teman
@@ -1189,6 +1196,15 @@ popup-notification-addon-install-unsigned =
     .value = (Overifierad)
 popup-notification-xpinstall-prompt-learn-more = Läs mer om hur du installerar tillägg säkert
 popup-notification-xpinstall-prompt-block-url = Se detaljer
+# Note: Access key is set to p to match "private" in the corresponding localized label.
+popup-notification-addon-privatebrowsing-checkbox2 =
+    .label = Tillåt att tillägg körs i privata fönster
+    .accesskey = T
+# This string is similar to `webext-perms-description-data-long-technicalAndInteraction`
+# but it is used in the install prompt, and it needs an access key.
+popup-notification-addon-technical-and-interaction-checkbox =
+    .label = Dela teknisk data och interaktionsdata med tilläggsutvecklare
+    .accesskey = D
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
     .label = Kör i privata fönster
@@ -1243,3 +1259,7 @@ file-picker-crashed-save-nowhere = Windows fildialog har kraschat. Ingen standar
 file-picker-crashed-show-in-folder =
     .label = Visa i mapp
     .accessKey = m
+
+## Onboarding Finish Setup checklist
+
+onboarding-checklist-button-label = Slutför installationen

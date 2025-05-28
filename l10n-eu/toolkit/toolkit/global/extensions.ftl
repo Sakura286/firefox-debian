@@ -17,6 +17,9 @@ webext-perms-header-unsigned-with-perms = { $extension } gehitu? Hedapen hau egi
 webext-perms-sideload-header = { $extension } gehitu da
 webext-perms-optional-perms-header = { $extension } hedapenak aparteko baimenak eskatzen ditu.
 
+## Headers used in the webextension permissions dialog, inside the content.
+
+
 ##
 
 webext-perms-add =
@@ -85,6 +88,9 @@ webext-perms-host-description-multiple-domains =
        *[other] { $domainCount } domeinuetako zure datuak atzitzea
     }
 
+## Strings for data collection permissions in the permission prompt.
+
+
 ## Headers used in the webextension permissions dialog for synthetic add-ons.
 ## The part of the string describing what privileges the extension gives should be consistent
 ## with the value of webext-site-perms-description-gated-perms-{sitePermission}.
@@ -118,3 +124,8 @@ webext-site-perms-header-unsigned-with-perms = { $extension } gehitu? Hedapen ha
 
 webext-site-perms-midi = MIDI gailuak atzitzea
 webext-site-perms-midi-sysex = SysEx euskarria duten MIDI gailuak atzitzea
+
+## Colorway theme migration
+
+webext-colorway-theme-migration-notification-message = <b>Zure kolore-konbinazio itxura ezabatu egin da.</b> { -brand-shorter-name }(e)k bere kolore-konbinazioen bilduma eguneratu du. Azken bertsioak gehigarrien gunean aurki ditzakezu.
+webext-colorway-theme-migration-notification-button = Eskuratu eguneratutako kolore-konbinazioak

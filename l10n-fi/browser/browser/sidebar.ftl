@@ -69,9 +69,6 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Laajenna sivupalkki hiiren päällä
-expand-on-hover-message =
-    .heading = Laajenna kohdistaessa tulossa pian
-    .message = Tulevan päivityksen myötä voit laajentaa sivupalkin kohdistamalla osoittimen siihen.
 
 ## Labels for sidebar context menu items
 
@@ -81,10 +78,16 @@ sidebar-context-menu-remove-extension =
     .label = Poista laajennus
 sidebar-context-menu-report-extension =
     .label = Raportoi laajennus
+sidebar-context-menu-open-in-tab =
+    .label = Avaa uuteen välilehteen
+sidebar-context-menu-open-in-container-tab =
+    .label = Avaa uuteen eristettyyn välilehteen
 sidebar-context-menu-open-in-window =
     .label = Avaa uudessa ikkunassa
 sidebar-context-menu-open-in-private-window =
     .label = Avaa uuteen yksityiseen ikkunaan
+sidebar-context-menu-forget-site =
+    .label = Tyhjennä kaikki verkkosivuston tiedot…
 sidebar-context-menu-bookmark-tab =
     .label = Lisää välilehti kirjanmerkkeihin…
 sidebar-context-menu-copy-link =
@@ -104,6 +107,10 @@ sidebar-context-menu-close-remote-tab =
 
 sidebar-history-context-menu-delete-page =
     .label = Poista historiasta
+sidebar-history-context-menu-delete-page-2 =
+    .label = Poista sivu historiasta
+sidebar-history-context-menu-bookmark-page =
+    .label = Lisää sivu kirjanmerkkeihin…
 
 ## Labels for sidebar menu items.
 

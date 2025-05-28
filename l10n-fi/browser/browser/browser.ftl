@@ -344,12 +344,17 @@ search-one-offs-actions =
 
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = Näytä lisäosat
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-addons3 = laajennukset, teemat, lisäosat
 quickactions-cmd-addons2 = lisäosat
 # Opens the bookmarks library window
 quickactions-bookmarks2 = Hallitse kirjanmerkkejä
 quickactions-cmd-bookmarks = kirjanmerkit
 # Opens a SUMO article explaining how to clear history
 quickactions-clearrecenthistory = Tyhjennä viimeaikainen historia
+quickactions-cmd-clearrecenthistory = tyhjennä historia, historia
 # Opens a SUMO article explaining how to clear history
 quickactions-clearhistory = Tyhjennä historia
 quickactions-cmd-clearhistory = tyhjennä historia
@@ -361,8 +366,16 @@ quickactions-extensions = Hallitse laajennuksia
 quickactions-cmd-extensions = laajennukset
 # Opens Firefox View
 quickactions-firefoxview = Avaa { -firefoxview-brand-name }
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = avaa { -firefoxview-brand-name }, { -firefoxview-brand-name }, avaa näkymä, näkymä
+# Opens SUMO home page
+quickactions-help = { -brand-product-name }-tuki
+quickactions-cmd-help = ohje, tuki
 # Opens the devtools web inspector
 quickactions-inspector2 = Avaa kehittäjätyökalut
+quickactions-cmd-inspector2 = inspector, devtools, dev tools
 quickactions-cmd-inspector = tarkastaja, inspector, devtools
 # Opens about:logins
 quickactions-logins2 = Hallitse salasanoja
@@ -375,6 +388,7 @@ quickactions-print2 = Tulosta sivu
 quickactions-cmd-print = tulosta
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Tallenna sivu PDF-muodossa
+quickactions-cmd-savepdf2 = pdf, tallenna sivu
 quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Avaa yksityinen ikkuna
@@ -387,9 +401,12 @@ quickactions-restart = Käynnistä { -brand-short-name } uudelleen
 quickactions-cmd-restart = käynnistä uudelleen
 # Opens the screenshot tool
 quickactions-screenshot3 = Ota kuvakaappaus
+quickactions-cmd-screenshot2 = kuvakaappaus, ota kuvakaappaus
 quickactions-cmd-screenshot = kuvakaappaus
 # Opens about:preferences
 quickactions-settings2 = Hallitse asetuksia
+# "manage" should match the corresponding command, which is “Manage settings” in English.
+quickactions-cmd-settings2 = asetukset, valinnat, hallitse
 quickactions-cmd-settings = asetukset, valinnat
 # Opens about:addons page in the themes section
 quickactions-themes = Hallitse teemoja
@@ -399,6 +416,7 @@ quickactions-update = Päivitä { -brand-short-name }
 quickactions-cmd-update = päivitä
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Näytä sivun lähdekoodi
+quickactions-cmd-viewsource2 = näytä lähdekoodi, lähde, sivun lähdekoodi
 quickactions-cmd-viewsource = näytä lähde, lähdekoodi
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -1168,6 +1186,15 @@ popup-notification-addon-install-unsigned =
     .value = (Varmentamaton)
 popup-notification-xpinstall-prompt-learn-more = Lue lisää lisäosien asentamisesta turvallisesti
 popup-notification-xpinstall-prompt-block-url = Näytä yksityiskohdat
+# Note: Access key is set to p to match "private" in the corresponding localized label.
+popup-notification-addon-privatebrowsing-checkbox2 =
+    .label = Salli laajennuksen suorittaminen yksityisissä ikkunoissa
+    .accesskey = ä
+# This string is similar to `webext-perms-description-data-long-technicalAndInteraction`
+# but it is used in the install prompt, and it needs an access key.
+popup-notification-addon-technical-and-interaction-checkbox =
+    .label = Jaa teknisiä ja vuorovaikutustietoja laajennuskehittäjän kanssa
+    .accesskey = s
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
     .label = Suorita yksityisissä ikkunoissa
@@ -1222,3 +1249,7 @@ file-picker-crashed-save-nowhere = Windowsin tiedostovalintaikkuna on kaatunut. 
 file-picker-crashed-show-in-folder =
     .label = Näytä kansiossa
     .accessKey = K
+
+## Onboarding Finish Setup checklist
+
+onboarding-checklist-button-label = Viimeistele määritys

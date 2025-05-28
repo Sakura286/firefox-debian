@@ -31,6 +31,15 @@ sidebar-history-sort-by-site =
     .label = サイト名で並べ替え
 sidebar-history-clear =
     .label = 履歴を消去
+sidebar-history-sort-by-heading = 並べ替え:
+sidebar-history-sort-option-date =
+    .label = 日付
+sidebar-history-sort-option-site =
+    .label = サイト名
+sidebar-history-sort-option-date-and-site =
+    .label = 日付とサイト名
+sidebar-history-sort-option-last-visited =
+    .label = 最後に表示した日時
 
 ## Labels for sidebar search
 
@@ -60,9 +69,6 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = カーソルを合わせた時にサイドバーを展開する
-expand-on-hover-message =
-    .heading = カーソルを合わせて展開する機能がまもなく実装されます
-    .message = 将来の更新で、カーソルを合わせた時にサイドバーを展開できるようになります。
 
 ## Labels for sidebar context menu items
 
@@ -72,12 +78,18 @@ sidebar-context-menu-remove-extension =
     .label = 拡張機能を削除
 sidebar-context-menu-report-extension =
     .label = 拡張機能を報告
+sidebar-context-menu-open-in-tab =
+    .label = 新しいタブで開く
+sidebar-context-menu-open-in-container-tab =
+    .label = 新しいコンテナータブで開く
 sidebar-context-menu-open-in-window =
     .label = 新しいウィンドウで開く
 sidebar-context-menu-open-in-private-window =
     .label = 新しいプライベートウィンドウで開く
+sidebar-context-menu-forget-site =
+    .label = ウェブサイトのデータをすべて消去...
 sidebar-context-menu-bookmark-tab =
-    .label = タブをブックマーク...
+    .label = タブをブックマークに追加...
 sidebar-context-menu-copy-link =
     .label = リンクをコピー
 sidebar-context-menu-hide-sidebar =
@@ -95,6 +107,10 @@ sidebar-context-menu-close-remote-tab =
 
 sidebar-history-context-menu-delete-page =
     .label = 履歴から削除
+sidebar-history-context-menu-delete-page-2 =
+    .label = ページを履歴から削除
+sidebar-history-context-menu-bookmark-page =
+    .label = ページをブックマークに追加...
 
 ## Labels for sidebar menu items.
 

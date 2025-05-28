@@ -253,6 +253,7 @@ mr2022-onboarding-no-mobile-download-cta-text = Сканирайте QR кода
 ## MR2022 Privacy Segmentation screen strings
 
 mr2022-onboarding-privacy-segmentation-title = Ние винаги уважаваме вашата поверителност
+mr2022-onboarding-privacy-segmentation-button-primary-label = Използвайте препоръките от { -brand-product-name }
 mr2022-onboarding-privacy-segmentation-button-secondary-label = Показване на подробна информация
 
 ## MR2022 Multistage Gratitude screen strings
@@ -312,6 +313,8 @@ onboarding-new-user-survey-familiarity-based-option-4 = Ползвал съм г
 onboarding-new-tabs-title = Кажете ни къде искате да са разделите
 # Setup screen for vertical tabs - too many tabs variation
 onboarding-many-tabs-title = Вашите раздели, по ваш начин
+# Text underneath an image used for selecting browser tabs to appear on the side of the browser.
+onboarding-existing-vertical-tabs-label = Изпробвайте вертикалните раздели
 # Additional setup card for setting up aichatbot in the sidebar
 onboarding-genai-sidebar-title = Опитайте чатбот с AI в страничната лента
 

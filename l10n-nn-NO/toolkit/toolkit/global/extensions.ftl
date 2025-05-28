@@ -16,6 +16,15 @@ webext-perms-header-unsigned = Leggje til { $extension }? Denne utvidinga er ikk
 webext-perms-header-unsigned-with-perms = Leggje til { $extension }? Denne utvidinga er ikkje stadfesta. Skadelege utvidingar kan stele privatopplysningane dine eller kompromittere datamaskina di. Legg berre til denne utvidinga om du stolar på kjelda. Denne utvidinga vil ha løyve til å:
 webext-perms-sideload-header = { $extension } lagt til
 webext-perms-optional-perms-header = { $extension } ber om ytterlegare løyve.
+webext-perms-header2 = Legg til { $extension }
+
+## Headers used in the webextension permissions dialog, inside the content.
+
+webext-perms-header-required-perms = Påkravde løyve
+webext-perms-header-optional-settings = Valfrie innstillingar
+webext-perms-header-update-required-perms = Nye påkravde løyve:
+webext-perms-header-optional-required-perms = Nye løyve:
+webext-perms-header-data-collection-is-none = Datainnsamling:
 
 ##
 
@@ -74,6 +83,9 @@ webext-perms-host-description-too-many-sites =
 #     $domain should be treated as plural (because it may also include all subdomains, e.g www.mozilla.org, ftp.mozilla.org).
 webext-perms-host-description-one-domain = Få tilgang til dine data frå nettstadar under { $domain }-domenet
 
+## Strings for data collection permissions in the permission prompt.
+
+
 ## Headers used in the webextension permissions dialog for synthetic add-ons.
 ## The part of the string describing what privileges the extension gives should be consistent
 ## with the value of webext-site-perms-description-gated-perms-{sitePermission}.
@@ -107,3 +119,6 @@ webext-site-perms-header-unsigned-with-perms = Leggje til { $extension }? Denne 
 
 webext-site-perms-midi = Tilgang til MIDI-einingar
 webext-site-perms-midi-sysex = Tilgang til MIDI-einingar med SysEx-sttte
+
+## Colorway theme migration
+

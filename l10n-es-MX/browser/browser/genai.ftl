@@ -94,8 +94,6 @@ genai-header-close-button =
     .title = Cerrar
 genai-provider-view-details =
     .label = Ver detalles del chatbot
-genai-provider-about-chatbots =
-    .label = Acerca de estos chatbots
 genai-options-reload-generic =
     .label = Recargar chatbot de IA
 # $provider (string) - name of the provider
@@ -159,4 +157,7 @@ genai-onboarding-lechat-generate = Generar texto y código
 genai-onboarding-lechat-price = Gratis; se requiere cuenta
 
 ## Model Optin Component
+
+
+## Link previews
 

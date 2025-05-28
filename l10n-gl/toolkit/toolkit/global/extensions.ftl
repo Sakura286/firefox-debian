@@ -17,6 +17,9 @@ webext-perms-header-unsigned-with-perms = Engadir { $extension }? Esta extensió
 webext-perms-sideload-header = Engadiuse { $extension }
 webext-perms-optional-perms-header = { $extension } solicita permisos adicionais.
 
+## Headers used in the webextension permissions dialog, inside the content.
+
+
 ##
 
 webext-perms-add =
@@ -70,6 +73,9 @@ webext-perms-host-description-too-many-sites =
        *[other] Acceder aos seus datos noutros { $domainCount } sitios
     }
 
+## Strings for data collection permissions in the permission prompt.
+
+
 ## Headers used in the webextension permissions dialog for synthetic add-ons.
 ## The part of the string describing what privileges the extension gives should be consistent
 ## with the value of webext-site-perms-description-gated-perms-{sitePermission}.
@@ -103,3 +109,6 @@ webext-site-perms-header-unsigned-with-perms = Engadir { $extension }? Esta exte
 
 webext-site-perms-midi = Acceder a dispositivos MIDI
 webext-site-perms-midi-sysex = Acceder a dispositivos MIDI compatíbeis con SysEx
+
+## Colorway theme migration
+

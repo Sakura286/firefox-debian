@@ -94,8 +94,6 @@ genai-header-close-button =
     .title = Kapat
 genai-provider-view-details =
     .label = Sohbet botu ayrıntılarını göster
-genai-provider-about-chatbots =
-    .label = Bu sohbet botları hakkında
 genai-options-reload-generic =
     .label = Yapay zekâ sohbet botunu tazele
 # $provider (string) - name of the provider
@@ -139,6 +137,9 @@ genai-onboarding-lechat-learn = Le Chat hakkında bilgi alın
 genai-onboarding-select-header = Önerileri görmek istediğiniz metni seçin
 genai-onboarding-select-description = Metin seçtiğinizde sohbet botuna gönderebileceğiniz istemler önereceğiz. Kendi istemlerinizi de yazabilirsiniz.
 genai-onboarding-select-primary = Sohbete başlayın
+genai-chatbot-contextual-title = Sekme değiştirmeden yapay zekâ sohbet botlarını kullanın
+genai-chatbot-contextual-subtitle = { -brand-short-name } kenar çubuğuna yapay zekâ sohbet botu ekleyin, bir yanda sohbet ederken öbür yanda internette gezinin.
+genai-chatbot-contextual-button = Bir sohbet botu seçin
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -169,3 +170,18 @@ genai-model-optin-optout =
     .label = Vazgeç
 genai-model-optin-cancel =
     .label = Vazgeç
+
+## Link previews
+
+# ‘min’ is short for “minute”
+# ‘mins’ is short for “minutes”
+# An estimate for how long it takes to read an article,
+# expressed as a range covering both slow and fast readers.
+# Variables:
+#   $rangePlural (String): The plural category of the range, using the same set as for numbers.
+#   $range (String): The range of minutes as a localised string. Examples: "3-7", "~1".
+link-preview-reading-time =
+    { $rangePlural ->
+        [one] Okuma süresi: { $range } dakika
+       *[other] Okuma süresi: { $range } dakika
+    }

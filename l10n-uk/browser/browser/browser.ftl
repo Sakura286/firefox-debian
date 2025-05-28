@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = Керувати { -firefox-suggest-brand-name }
     .accesskey = К
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative region (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = Повідомити про неточне розташування
+urlbar-result-menu-show-less-frequently =
+    .label = Показувати рідше
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = Не показувати пропозиції погоди
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = Дякуємо за ваш відгук
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = Дякуємо за відгук. Ви більше не бачитимете пропозицій погоди.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -327,6 +344,10 @@ search-one-offs-actions =
 
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = Переглянути додатки
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-addons3 = розширення, теми, додатки, доповнення
 quickactions-cmd-addons2 = додатки
 # Opens the bookmarks library window
 quickactions-bookmarks2 = Керувати закладками
@@ -354,6 +375,7 @@ quickactions-help = Довідка { -brand-product-name }
 quickactions-cmd-help = довідка, підтримка
 # Opens the devtools web inspector
 quickactions-inspector2 = Відкрити інструменти розробника
+quickactions-cmd-inspector2 = інспектор, devtools, інструменти розробника
 quickactions-cmd-inspector = інспектор, інструменти розробника
 # Opens about:logins
 quickactions-logins2 = Керувати паролями
@@ -366,6 +388,7 @@ quickactions-print2 = Друкувати сторінку
 quickactions-cmd-print = друк
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Зберегти сторінку як PDF
+quickactions-cmd-savepdf2 = pdf, зберегти сторінку
 quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Відкрити приватне вікно
@@ -378,9 +401,12 @@ quickactions-restart = Перезапустити { -brand-short-name }
 quickactions-cmd-restart = перезапустити
 # Opens the screenshot tool
 quickactions-screenshot3 = Зробити знімок екрана
+quickactions-cmd-screenshot2 = скріншот, знімок екрана, зробити знімок екрана
 quickactions-cmd-screenshot = знімок екрана
 # Opens about:preferences
 quickactions-settings2 = Керувати налаштуваннями
+# "manage" should match the corresponding command, which is “Manage settings” in English.
+quickactions-cmd-settings2 = налаштування, уподобання, опції, керування
 quickactions-cmd-settings = налаштування, уподобання, параметри
 # Opens about:addons page in the themes section
 quickactions-themes = Керувати темами
@@ -390,6 +416,7 @@ quickactions-update = Оновити { -brand-short-name }
 quickactions-cmd-update = оновити
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Програмний код сторінки
+quickactions-cmd-viewsource2 = переглянути джерело, програмний код, код сторінки
 quickactions-cmd-viewsource = переглянути джерело, джерело
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -1173,6 +1200,15 @@ popup-notification-addon-install-unsigned =
     .value = (Не перевірено)
 popup-notification-xpinstall-prompt-learn-more = Дізнайтеся більше про безпечне встановлення додатків
 popup-notification-xpinstall-prompt-block-url = Показати подробиці
+# Note: Access key is set to p to match "private" in the corresponding localized label.
+popup-notification-addon-privatebrowsing-checkbox2 =
+    .label = Дозволити розширенню виконуватися в приватних вікнах
+    .accesskey = п
+# This string is similar to `webext-perms-description-data-long-technicalAndInteraction`
+# but it is used in the install prompt, and it needs an access key.
+popup-notification-addon-technical-and-interaction-checkbox =
+    .label = Надсилати технічні й аналітичні дані розробнику розширення
+    .accesskey = с
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
     .label = Виконувати в приватних вікнах
@@ -1233,3 +1269,7 @@ file-picker-crashed-save-nowhere = Стався збій діалогового 
 file-picker-crashed-show-in-folder =
     .label = Показати у теці
     .accessKey = П
+
+## Onboarding Finish Setup checklist
+
+onboarding-checklist-button-label = Завершити налаштування

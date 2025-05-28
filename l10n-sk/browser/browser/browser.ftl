@@ -344,6 +344,10 @@ search-one-offs-actions =
 
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = Zobraziť doplnky
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-addons3 = rozšírenia, témy, doplnky
 quickactions-cmd-addons2 = doplnky
 # Opens the bookmarks library window
 quickactions-bookmarks2 = Spravovať záložky
@@ -384,6 +388,7 @@ quickactions-print2 = Tlačiť stránku
 quickactions-cmd-print = tlačiť
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Uložiť stránku ako PDF
+quickactions-cmd-savepdf2 = pdf, uložiť stránku
 quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Otvoriť Súkromné okno
@@ -400,6 +405,8 @@ quickactions-cmd-screenshot2 = snímka obrazovky, urobiť snímku obrazovky
 quickactions-cmd-screenshot = snímka obrazovky
 # Opens about:preferences
 quickactions-settings2 = Spravovať nastavenia
+# "manage" should match the corresponding command, which is “Manage settings” in English.
+quickactions-cmd-settings2 = nastavenia, preferencie, možnosti, spravovať
 quickactions-cmd-settings = nastavenia, preferencie, možnosti
 # Opens about:addons page in the themes section
 quickactions-themes = Spravovať témy
@@ -1196,6 +1203,15 @@ popup-notification-addon-install-unsigned =
     .value = (neoverený)
 popup-notification-xpinstall-prompt-learn-more = Ďalšie informácie o bezpečnej inštalácii doplnkov
 popup-notification-xpinstall-prompt-block-url = Podrobnosti
+# Note: Access key is set to p to match "private" in the corresponding localized label.
+popup-notification-addon-privatebrowsing-checkbox2 =
+    .label = Povoliť spustenie rozšírenia v súkromných oknách
+    .accesskey = s
+# This string is similar to `webext-perms-description-data-long-technicalAndInteraction`
+# but it is used in the install prompt, and it needs an access key.
+popup-notification-addon-technical-and-interaction-checkbox =
+    .label = Zdieľať technické údaje a údaje o interakciách s vývojárom rozšírenia
+    .accesskey = Z
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
     .label = Povoliť v súkromných oknách
@@ -1256,3 +1272,7 @@ file-picker-crashed-save-nowhere = Súborové dialógové okno systému Windows 
 file-picker-crashed-show-in-folder =
     .label = Zobraziť v priečinku
     .accessKey = b
+
+## Onboarding Finish Setup checklist
+
+onboarding-checklist-button-label = Dokončiť nastavenie

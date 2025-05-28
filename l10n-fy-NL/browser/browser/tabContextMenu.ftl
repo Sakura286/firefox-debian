@@ -2,6 +2,10 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+
+## Variables:
+##  $tabCount (Number): the number of tabs that are affected by the action.
+
 tab-context-new-tab =
     .label = Nij ljepblêd
     .accesskey = i
@@ -129,3 +133,11 @@ tab-context-send-tabs-to-device =
            *[other] { $tabCount } ljepblêden nei apparaat ferstjoere
         }
     .accesskey = s
+tab-context-unload-n-tabs =
+    .label =
+        { $tabCount ->
+            [1] Ljepblêd ûntlade
+            [one] { $tabCount } ljepblêd ûntlade
+           *[other] { $tabCount } ljepblêden ûntlade
+        }
+    .accesskey = l

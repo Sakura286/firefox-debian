@@ -62,6 +62,47 @@ split-dismiss-button-show-fewer-option =
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option =
     .label = Кіраваць наладамі
+# Accessibility label for dropdown menu button
+split-dismiss-button-default-label =
+    .title = Дадатковыя налады
+
+## Login Status Advisory Callout (points to the account icon)
+
+# The 'account icon' is the toolbar button with a 'profile' icon of a human
+# head/shoulders. It's for dealing with your Mozilla account. When hovering the
+# icon, the tooltip says 'Account'.
+login-status-advisory-title = Вы выйшлі з сістэмы. Націсніце на значок уліковага запісу, каб увайсці.
+
+## Bookmarks toolbar callout strings
+
+bookmarks-toolbar-callout-1-title = Дадаць гэты сайт на паліцу закладак?
+bookmarks-toolbar-callout-1-subtitle = Ваша закладка будзе захавана крыху ніжэй адраснага радка для хуткага доступу.
+bookmarks-toolbar-callout-1-primary-button-label = Дадаць закладку
+bookmarks-toolbar-callout-1-secondary-button-label = Не, дзякуй
+# Visible if user adds a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2a-title = Лёгка дадавайце больш закладак
+bookmarks-toolbar-callout-2a-subtitle = Вы можаце перацягваць карткі сюды, каб трымаць пад рукой больш сваіх улюбёных сайтаў.
+bookmarks-toolbar-callout-2a-primary-button-label = Зразумела
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2a-secondary-button-label = Схаваць паліцу прылад
+# Visible if user declines to add a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2b-title = Трымаць паліцу закладак адкрытай?
+bookmarks-toolbar-callout-2b-subtitle = Вы можаце дадаць іншыя сайты, якія наведваеце найчасцей. Проста перацягніце карткі сюды, каб мець пад рукой любімыя вэб-сайты.
+bookmarks-toolbar-callout-2b-primary-button-label = Трымаць адкрытай
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2b-secondary-button-label = Не, дзякуй
+
+## Perplexity callout strings
+
+perplexity-callout-theme-1-title = Патрэбен правільны адказ, неадкладна?
+perplexity-callout-theme-2-title = Паспрабуйце Perplexity: новы спосаб пошуку
+perplexity-callout-theme-1-subtitle-1 = Паспрабуйце Perplexity. Выберыце яго з дапамогай кнопкі пошуку, калі вам патрэбныя поўныя адказы, уключаючы крыніцы.
+perplexity-callout-theme-1-subtitle-2 = Задавайце пытанні. Атрымлівайце поўныя, добра цытаваныя адказы. Каб паспрабаваць Perplexity, выберыце яго з дапамогай кнопкі пошуку.
+perplexity-callout-theme-2-subtitle-1 = Спытайце ў Perplexity. Вы атрымаеце поўныя адказы, уключна з крыніцамі.
+perplexity-callout-theme-2-subtitle-2 = Задавайце пытанні. Атрымлівайце поўныя, добра цытаваныя адказы.
+perplexity-callout-primary-label = Спытаць Perplexity
+perplexity-callout-secondary-label-1 = Адхіліць
+perplexity-callout-secondary-label-2 = Зразумела
 
 ## Sidebar Strings
 
@@ -81,7 +122,7 @@ vertical-tabs-callout-2-subtitle = Гэты выклад дазваляе лёг
 ## Sidebar Vertical Tabs Pinning Strings
 
 sidebar-pins-callout-title = Губляеце важныя карткі?
-sidebar-pins-callout-subtitle = Паспрабуйце замацаваць іх, каб яны заставаліся ў верхняй частцы спісу картак. Націсніце правай кнопкай мышы на картцы, якую хочаце замацаваць, а затым выберыце «Прышпіліць картку».
+sidebar-pins-callout-subtitle = Паспрабуйце прымацаваць іх, каб яны заставаліся ў верхняй частцы спісу картак. Націсніце правай кнопкай мышы на картцы, якую хочаце замацаваць, а затым выберыце «Замацаваць картку».
 sidebar-pins-callout-cta-button = Замацаваць картку
 
 ## Sidebar Onboarding Strings

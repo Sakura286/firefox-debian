@@ -281,6 +281,15 @@ discopane-notice-recommendations2 =
         Một số trong những khuyến nghị được cá nhân hóa. Nó dựa trên khác
         tiện ích mở rộng mà bạn đã cài đặt, tùy chọn hồ sơ và thống kê sử dụng.
 discopane-notice-learn-more = Tìm hiểu thêm
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = Chủ đề phối màu của bạn đã bị xóa.
+    .message =
+        { -brand-product-name } đã cập nhật bộ sưu tập phối màu của mình.
+        Chúng tôi đã xóa phiên bản cũ từ danh sách “Chủ đề đã lưu” của bạn.
+        Nhận phiên bản mới trên trang tiện ích.
+colorway-removal-notice-learn-more = Tìm hiểu thêm
+colorway-removal-notice-button = Nhận chủ đề phối màu được cập nhật
 privacy-policy = Chính sách riêng tư
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -561,3 +570,11 @@ plugins-openh264-name = Bộ giải mã OpenH264 được cung cấp bởi Cisco
 plugins-openh264-description = Phần bổ trợ này được Mozilla cài đặt tự động để tương thích với quy chuẩn WebRTC và để cho phép tạo cuộc gọi WebRTC với các thiết bị yêu cầu sử dụng mã hóa H.264. Xin hãy truy cập http://www.openh264.org/ để xem mã nguồn của bộ giải mã và tìm hiểu thêm.
 plugins-widevine-name = Mô-đun giải mã nội dung Widevine được cung cấp bởi Google Inc.
 plugins-widevine-description = Phần bổ trợ này cho phép phát lại phương tiện được mã hóa tuân thủ theo thông số kỹ thuật của phần mở rộng phương tiện được mã hóa. Phương tiện được mã hóa thường được sử dụng bởi các trang web để bảo vệ chống sao chép nội dung phương tiện cao cấp. Truy cập https://www.w3.org/TR/encrypted-media/ để biết thêm thông tin về tiện ích mở rộng phương tiện được mã hóa.
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+
+addon-permissions-required-data-collection = Thu thập dữ liệu bắt buộc:
+addon-permissions-optional-data-collection = Thu thập dữ liệu tùy chọn:
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = Quyền hạn và dữ liệu

@@ -2,6 +2,10 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+
+## Variables:
+##  $tabCount (Number): the number of tabs that are affected by the action.
+
 tab-context-new-tab =
     .label = 開新分頁
     .accesskey = w
@@ -125,3 +129,10 @@ tab-context-send-tabs-to-device =
            *[other] 將 { $tabCount } 個分頁傳送到其他裝置
         }
     .accesskey = n
+tab-context-unload-n-tabs =
+    .label =
+        { $tabCount ->
+            [1] 卸載分頁
+           *[other] 卸載 { $tabCount } 個分頁
+        }
+    .accesskey = U

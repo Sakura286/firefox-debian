@@ -17,6 +17,9 @@ webext-perms-header-unsigned-with-perms = Boles agiùnghere { $extension }? Cust
 webext-perms-sideload-header = { $extension } agiuntu
 webext-perms-optional-perms-header = { $extension } pedit permissos agiuntivos.
 
+## Headers used in the webextension permissions dialog, inside the content.
+
+
 ##
 
 webext-perms-add =
@@ -70,6 +73,9 @@ webext-perms-host-description-too-many-sites =
        *[other] Atzèdere a is datos de { $domainCount } àteros domìnios
     }
 
+## Strings for data collection permissions in the permission prompt.
+
+
 ## Headers used in the webextension permissions dialog for synthetic add-ons.
 ## The part of the string describing what privileges the extension gives should be consistent
 ## with the value of webext-site-perms-description-gated-perms-{sitePermission}.
@@ -103,3 +109,6 @@ webext-site-perms-header-unsigned-with-perms = Boles agiùnghere { $extension }?
 
 webext-site-perms-midi = Atzèdere a dispositivos MIDI
 webext-site-perms-midi-sysex = Atzèdere a dispositivos MIDI cumpatìbiles cun SysEx
+
+## Colorway theme migration
+

@@ -8,6 +8,19 @@ tabbrowser-menuitem-close-tab =
     .label = Sekmeyi kapat
 tabbrowser-menuitem-close =
     .label = Kapat
+# Displayed within the tooltip on tabs inside of a tab group.
+# Variables:
+#   $tabGroupName (String): the user-defined name of the current tab group.
+tabbrowser-tab-tooltip-tab-group = { $tabGroupName }
+# Displayed within the tooltip on tabs in a container.
+# Variables:
+#   $containerName (String): the name of the current container.
+tabbrowser-tab-tooltip-container = { $containerName }
+# Displayed within the tooltip on tabs inside of a tab group if the tab is also in a container.
+# Variables:
+#   $tabGroupName (String): the user-defined name of the current tab group.
+#   $containerName (String): the name of the current container.
+tabbrowser-tab-tooltip-tab-group-container = { $tabGroupName } — { $containerName }
 # Displayed as a tooltip on container tabs
 # Variables:
 #   $title (String): the title of the current tab.
@@ -177,14 +190,14 @@ tabbrowser-customizemode-tab-title = { -brand-short-name } tarayıcısını öze
 
 tabbrowser-context-mute-tab =
     .label = Sekmenin sesini kapat
-    .accesskey = m
+    .accesskey = i
 tabbrowser-context-unmute-tab =
     .label = Sekmenin sesini aç
     .accesskey = m
 # The accesskey should match the accesskey for tabbrowser-context-mute-tab
 tabbrowser-context-mute-selected-tabs =
     .label = Sekmelerin sesini kapat
-    .accesskey = m
+    .accesskey = i
 # The accesskey should match the accesskey for tabbrowser-context-unmute-tab
 tabbrowser-context-unmute-selected-tabs =
     .label = Sekmelerin sesini aç

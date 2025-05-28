@@ -2,6 +2,10 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+
+## Variables:
+##  $tabCount (Number): the number of tabs that are affected by the action.
+
 tab-context-new-tab =
     .label = Nowy rejtarik
     .accesskey = N
@@ -135,5 +139,15 @@ tab-context-send-tabs-to-device =
             [two] { $tabCount } rejtarika na rěd pósłaś
             [few] { $tabCount } rejtariki na rěd pósłaś
            *[other] { $tabCount } rejtarikow na rěd pósłaś
+        }
+    .accesskey = r
+tab-context-unload-n-tabs =
+    .label =
+        { $tabCount ->
+            [1] Rejtarik pušćiś
+            [one] { $tabCount } rejtarik pušćiś
+            [two] { $tabCount } rejtarika pušćiś
+            [few] { $tabCount } rejtariki pušćiś
+           *[other] { $tabCount } rejtarikow pušćiś
         }
     .accesskey = r

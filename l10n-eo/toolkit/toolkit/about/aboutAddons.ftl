@@ -157,9 +157,9 @@ extensions-warning-check-compatibility2 =
     .message = La kontrolado de kongrueco de aldonaĵoj estas malaktiva.  Vi povus havi nekongruajn aldonaĵojn.
 extensions-warning-check-compatibility-button = Aktivigi
     .title = Aktivigi la kontroladon de kongrueco de aldonaĵoj
-extensions-warning-update-security = La kontrolado de sekurecaj ĝisdatigoj de aldonaĵoj ne estas aktiva.  Vi povus esti kompromitita de ĝisdatigoj.
+extensions-warning-update-security = La kontrolado de sekurecaj ĝisdatigoj de aldonaĵoj ne estas aktiva.  Vi povus esti elmetita de ĝisdatigoj.
 extensions-warning-update-security2 =
-    .message = La kontrolado de sekurecaj ĝisdatigoj de aldonaĵoj ne estas aktiva.  Vi povus esti kompromitita de ĝisdatigoj.
+    .message = La kontrolado de sekurecaj ĝisdatigoj de aldonaĵoj ne estas aktiva.  Vi povus esti elmetita de ĝisdatigoj.
 extensions-warning-update-security-button = Aktivigi
     .title = Aktivigi la kontroladon de sekurecaj ĝisdatigoj de aldonaĵoj
 extensions-warning-imported-addons2 =
@@ -267,6 +267,12 @@ discopane-notice-recommendations = Kelkaj el tiuj ĉi rekomendoj estas personeci
 discopane-notice-recommendations2 =
     .message = Kelkaj el tiuj ĉi rekomendoj estas personecigitaj. Ili baziĝas sur la listo de viaj nunaj etendaĵoj, preferoj de profilo kaj statistikoj de uzo.
 discopane-notice-learn-more = Pli da informo
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = Via(j) kolorara(j) etoso(j) estis forigita(j).
+    .message = { -brand-product-name } ĝisdatigis sian kolekton de koloraroj. Ni forigis la malnova(j)n versio(j)n el viaj listo de konservitaj etosoj. Ricevu novajn versiojn en la retejo por aldonaĵoj.
+colorway-removal-notice-learn-more = Pli da informo
+colorway-removal-notice-button = Ricevu ĝisdatigitajn kolorarajn etosojn
 privacy-policy = Politiko pri privateco
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -538,3 +544,11 @@ plugins-openh264-name = OpenH264 videa kodeko provizita de Cisco Systems, Inc.
 plugins-openh264-description = Tiu ĉi kromprogramo estas aŭtomate instalita de Mozilla por esti konforma kun la specifoj de WebRTC kaj por ebligi vokojn WebRTC kun aparatoj kiuj postulas la videan kodekon H.264. Vizitu http://www.openh264.org/ por vidi la fontan kodon de la kodeko kaj por havi pli da informo pri la aplikado.
 plugins-widevine-name = La malĉifra modulo de enhavo «Widevine» estas provizita de Google Inc.
 plugins-widevine-description = Tiu ĉi kromprogramo ebligas ludadon de ĉifritaj aŭdvidaĵoj kongruaj kun la specifo “Encrypted Media Extensions”. Retejoj uzas ĉifritajn aŭdvidaĵojn por protekti enhavon kontraŭ kopiado. Pli da informo pri “Encrypted Media Extensions” troviĝas ĉe https://www.w3.org/TR/encrypted-media/
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+
+addon-permissions-required-data-collection = Postulata kolekto de datumoj:
+addon-permissions-optional-data-collection = Nedeviga kolekto de datumoj:
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = Permesoj kaj datumoj

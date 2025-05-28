@@ -281,6 +281,12 @@ discopane-notice-recommendations2 =
         Nekatera od teh priporočil so prilagojena za vas. Temeljijo na vaših
         ostalih razširitvah, nastavitvah profila in statistiki uporabe.
 discopane-notice-learn-more = Več o tem
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = Vaše teme barvne kombinacije so bile odstranjene.
+    .message = { -brand-product-name } je posodobil svojo zbirko barvnih kombinacije. Stare različice smo odstranili s seznama “Shranjene teme”. Poiščite nove različice na spletnem mestu dodatkov.
+colorway-removal-notice-learn-more = Več o tem
+colorway-removal-notice-button = Odkrijte posodobljene barvne kombinacije
 privacy-policy = Politika zasebnosti
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -564,3 +570,11 @@ plugins-openh264-name = Video kodek OpenH264 podjetja Cisco Systems, Inc.
 plugins-openh264-description = Vtičnik samodejno namesti Mozilla za ustreznost s specifikacijo WebRTC in za izvajanje klicev WebRTC na napravah, ki zahtevajo kodek H.264. Obiščite http://www.openh264.org/ za ogled izvorne kode kodeka in več informacij o implementaciji.
 plugins-widevine-name = Modul Widevine Content Decryption podjetja Google Inc.
 plugins-widevine-description = Ta vtičnik omogoča predvajanje šifrirane predstavnosti v skladu s specifikacijo Encrypted Media Extensions. Strani šifrirano predstavnost običajno uporabljajo, da bi preprečile prilaščanje vsebine s predstavnostjo. Za več informacij o Encrypted Media Extensions obiščite https://www.w3.org/TR/encrypted-media/.
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+
+addon-permissions-required-data-collection = Zahtevano zbiranje podatkov:
+addon-permissions-optional-data-collection = Izbirno zbiranje podatkov:
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = Dovoljenja in podatki

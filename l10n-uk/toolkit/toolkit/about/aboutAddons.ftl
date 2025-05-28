@@ -206,6 +206,10 @@ addon-updates-manual-updates-found = Переглянути доступні о�
 
 addon-install-from-file = Встановити додаток з файлу…
     .accesskey = В
+# Like `addon-install-from-file` but used when the `extensions.webextensions.prefer-update-over-install-for-existing-addon`
+# pref is set.
+addon-install-or-update-from-file = Встановити чи оновити додаток з файлу…
+    .accesskey = с
 addon-install-from-file-dialog-title = Виберіть додаток для встановлення
 addon-install-from-file-filter-name = Додатки
 addon-open-about-debugging = Налагодження додатків
@@ -274,6 +278,15 @@ discopane-notice-recommendations = Деякі з цих рекомендацій
 discopane-notice-recommendations2 =
     .message = Деякі з цих рекомендацій персоналізовані. Вони базуються на ваших вже встановлених розширеннях, налаштуваннях профілю і статистиці використання.
 discopane-notice-learn-more = Докладніше
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = Ваші теми забарвлень вилучено.
+    .message =
+        Колекцію забарвлень для { -brand-product-name } оновлено. Ми вилучили
+        застарілі версії зі списку "Збережені теми". Отримайте нові версії на
+        на сайті додатків.
+colorway-removal-notice-learn-more = Докладніше
+colorway-removal-notice-button = Отримайте оновлені теми забарвлень
 privacy-policy = Політика приватності
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -301,6 +314,16 @@ discopane-intro2 =
     підвищити продуктивність, вдосконалити медіа, змінити вигляд { -brand-product-name }, і
     ще багато іншого. Ці невеликі програми часто розробляються третіми особами. Ось
     перелік <a data-l10n-name="learn-more-trigger">рекомендованих розширень</a> { -brand-product-name }
+    для виняткової безпеки, продуктивності та функціональності.
+# Explanatory introduction to the list of recommended add-ons. The action word
+# ("recommends") in the final sentence is a link to external documentation.
+# We hard code "Firefox" because we do not want to imply that a Firefox fork is
+# making this recommendation.
+discopane-intro3 =
+    Розширення й теми дозволяють налаштувати { -brand-product-name }. Вони можуть покращити приватність,
+    підвищити продуктивність, вдосконалити медіа, змінити вигляд { -brand-product-name }, і
+    ще багато іншого. Ці невеликі програми часто розробляються третіми особами. Ось
+    перелік <a data-l10n-name="learn-more-trigger">рекомендованих розширень</a> Firefox
     для виняткової безпеки, продуктивності та функціональності.
 
 ## Add-on actions
@@ -438,8 +461,22 @@ addon-badge-recommended3 =
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
     .title = Офіційне розширення, створене Mozilla. Відповідає стандартам безпеки та продуктивності.
+# This string needs to work in the context of other forks that are not Firefox
+# or built by Mozilla. In particular, we do not want to imply that an
+# organisation other than Mozilla or the Firefox team are performing the
+# security or performance reviews. As such, we avoid personalising language
+# like the words "our" or "we".
+addon-badge-verified4 =
+    .title = Це розширення перевірено на відповідність стандартам безпеки та продуктивності.
 addon-badge-verified3 =
     .title = Це розширення перевірено на відповідність нашим стандартам безпеки та швидкодії.
+# This string needs to work in the context of other forks that are not Firefox
+# or built by Mozilla. In particular, we do not want to imply that an
+# organisation other than Mozilla or the Firefox team are making the
+# recommendation. As such, we hard code "Firefox" and avoid personalising
+# language like the words "our" or "we".
+addon-badge-recommended4 =
+    .title = Firefox рекомендує лише ті розширення, які відповідають стандартам безпеки та продуктивності.
 
 ##
 
@@ -532,3 +569,11 @@ plugins-openh264-name = Відеокодек OpenH264 наданий Cisco Syste
 plugins-openh264-description = Цей плагін автоматично встановлений Mozilla для взаємодії зі специфікацією WebRTC та увімкнення викликів WebRTC з пристроями, які потребують відеокодек H.264. Відвідайте http://www.openh264.org/ для перегляду програмного коду кодека та докладної інформації про його застосування.
 plugins-widevine-name = Модуль розшифрування вмісту Widevine наданий Google Inc.
 plugins-widevine-description = Цей плагін активує відтворення зашифрованого медіа у відповідності до специфікації Encrypted Media Extensions (EME). Зашифровані медіа зазвичай використовуються сайтами для захисту від копіювання преміум медіа-вмісту. Відвідайте https://www.w3.org/TR/encrypted-media/ для отримання докладної інформації про Encrypted Media Extensions (EME).
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+
+addon-permissions-required-data-collection = Необхідний збір даних:
+addon-permissions-optional-data-collection = Необов'язковий збір даних:
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = Дозволи й дані

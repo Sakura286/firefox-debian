@@ -22,6 +22,8 @@ list-empty-button =
     .label = အက်အွန်တွေ အကြောင်း လေ့လာကြမယ်
 show-unsigned-extensions-button =
     .label = အချို့သော ထပ်တိုးအပို သည် အတည်မပြုနိုင်ပါ
+show-all-extensions-button =
+    .label = ထပ်တိုးအပို အားလုံးကို ရန်
 detail-version =
     .label = မူအဆင့်
 detail-last-updated =
@@ -39,7 +41,7 @@ detail-update-manual =
     .label = ပိတ်ပါ
     .tooltiptext = အဆင့်မြင်တင်မှုများအား အလိုအလျောက် မသွင်းပါနှင့်
 detail-home =
-    .label = မူလအစ
+    .label = အဖွင့်စာမျက်နှာ
 detail-home-value =
     .value = { detail-home.label }
 detail-repository =
@@ -159,6 +161,7 @@ addon-open-about-debugging = အတ်အွန်များကို အမ�
 
 ## Add-on actions
 
+addon-detail-homepage-label = အဖွင့်စာမျက်နှာ
 
 ## Pending uninstall message bar
 
@@ -217,3 +220,7 @@ plugins-gmp-privacy-info = ကိုယ်ရေးကာကွယ်မှု�
 plugins-openh264-name = Cisco Systems, Inc. မှ စီစဉ်ပေးသော OpenH264 Video Codec
 plugins-openh264-description = WebRTC သတ်မှတ်ချက်များနှင့် ကိုက်ညီစေရန် ဒီပလဂ်အင်ကို Mozilla မှ အလိုအလျောက် တပ်ဆင်ပါမည်။ ထို့ပြင် WebRTC ခေါ်ဆိုမှုများကို H.264 ဗွီဒီယို ကိုဒက်လိုအပ်သော ကိရိယာများတွင် အသုံးပြုနိုင်စေမည်။ ကိုဒက် ရင်းမြစ်ကုဒ်ကို ကြည့်ရန်နှင့် အကောင်အထည်ဖော်ခြင်းနှင့် ပတ်သက်သည်များကို ပိုမိုလေ့လာရန် https://www.openh264.org/ ကို သွားရောက်ကြည့်ရှုပါ။
 plugins-widevine-name = Google Inc  မှ Widevine Content Decryption Module
+
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+

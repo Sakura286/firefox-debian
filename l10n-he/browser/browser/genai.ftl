@@ -66,8 +66,6 @@ genai-header-close-button =
     .title = סגירה
 genai-provider-view-details =
     .label = הצגת פרטי צ’אט בוט
-genai-provider-about-chatbots =
-    .label = על אודות הצ’אט בוטים האלו
 genai-options-reload-generic =
     .label = טעינה מחדש של צ’אט בוט AI
 # $provider (string) - name of the provider
@@ -110,6 +108,9 @@ genai-onboarding-lechat-tooltip =
 genai-onboarding-lechat-learn = מידע נוסף על Le Chat
 genai-onboarding-select-header = יש לבחור בטקסט כדי לראות הצעות
 genai-onboarding-select-primary = התחלה בשיחוח
+genai-chatbot-contextual-title = שימוש בצ’אטבוט AI מבלי להחליף לשוניות
+genai-chatbot-contextual-subtitle = ניתן להתכתב עם AI ולגלוש בו זמנית, זה לצד זה, כאשר מוסיפים צ’אטבוט AI בסרגל הצד של { -brand-short-name }.
+genai-chatbot-contextual-button = בחירת צ’אט בוט
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -140,3 +141,18 @@ genai-model-optin-optout =
     .label = ביטול
 genai-model-optin-cancel =
     .label = ביטול
+
+## Link previews
+
+# ‘min’ is short for “minute”
+# ‘mins’ is short for “minutes”
+# An estimate for how long it takes to read an article,
+# expressed as a range covering both slow and fast readers.
+# Variables:
+#   $rangePlural (String): The plural category of the range, using the same set as for numbers.
+#   $range (String): The range of minutes as a localised string. Examples: "3-7", "~1".
+link-preview-reading-time =
+    { $rangePlural ->
+        [one] זמן קריאה של דקה אחת
+       *[other] זמן קריאה של { $range } דקות
+    }

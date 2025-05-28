@@ -14,6 +14,9 @@ webext-perms-header = Tambah { $extension }?
 webext-perms-sideload-header = { $extension } ditambah
 webext-perms-optional-perms-header = { $extension } perlukan izin tambahan.
 
+## Headers used in the webextension permissions dialog, inside the content.
+
+
 ##
 
 webext-perms-add =
@@ -56,6 +59,9 @@ webext-perms-host-description-one-site = Akses data anda untuk { $domain }
 #     hosts for which this webextension is requesting permission.
 webext-perms-host-description-too-many-sites = Akses data anda dalam { $domainCount } laman lain
 
+## Strings for data collection permissions in the permission prompt.
+
+
 ## Headers used in the webextension permissions dialog for synthetic add-ons.
 ## The part of the string describing what privileges the extension gives should be consistent
 ## with the value of webext-site-perms-description-gated-perms-{sitePermission}.
@@ -75,4 +81,7 @@ webext-perms-host-description-too-many-sites = Akses data anda dalam { $domainCo
 
 
 ## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+
+
+## Colorway theme migration
 

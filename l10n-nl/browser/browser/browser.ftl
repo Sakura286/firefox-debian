@@ -344,6 +344,10 @@ search-one-offs-actions =
 
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = Add-ons bekijken
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-addons3 = extensies, thema’s, add-ons
 quickactions-cmd-addons2 = add-ons
 # Opens the bookmarks library window
 quickactions-bookmarks2 = Bladwijzers beheren
@@ -384,6 +388,7 @@ quickactions-print2 = Pagina afdrukken
 quickactions-cmd-print = afdrukken
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Pagina opslaan als PDF
+quickactions-cmd-savepdf2 = pdf, pagina opslaan
 quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Privévenster openen
@@ -400,6 +405,8 @@ quickactions-cmd-screenshot2 = schermafdruk, een schermafdruk nemen
 quickactions-cmd-screenshot = schermafbeelding
 # Opens about:preferences
 quickactions-settings2 = Instellingen beheren
+# "manage" should match the corresponding command, which is “Manage settings” in English.
+quickactions-cmd-settings2 = instellingen, voorkeuren, opties, beheren
 quickactions-cmd-settings = instellingen, voorkeuren, opties
 # Opens about:addons page in the themes section
 quickactions-themes = Thema’s beheren
@@ -1192,6 +1199,15 @@ popup-notification-addon-install-unsigned =
     .value = (Niet geverifieerd)
 popup-notification-xpinstall-prompt-learn-more = Meer info over het veilig installeren van add-ons
 popup-notification-xpinstall-prompt-block-url = Details bekijken
+# Note: Access key is set to p to match "private" in the corresponding localized label.
+popup-notification-addon-privatebrowsing-checkbox2 =
+    .label = Toestaan dat extensie in privévensters wordt uitgevoerd
+    .accesskey = p
+# This string is similar to `webext-perms-description-data-long-technicalAndInteraction`
+# but it is used in the install prompt, and it needs an access key.
+popup-notification-addon-technical-and-interaction-checkbox =
+    .label = Technische en interactiegegevens delen met extensieontwikkelaar
+    .accesskey = d
 # Note: Access key is set to P to match "Private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox =
     .label = Uitvoeren in privévensters
@@ -1246,3 +1262,7 @@ file-picker-crashed-save-nowhere = Het Windows-bestandsdialoogvenster is gecrash
 file-picker-crashed-show-in-folder =
     .label = In map tonen
     .accessKey = m
+
+## Onboarding Finish Setup checklist
+
+onboarding-checklist-button-label = Instellen voltooien

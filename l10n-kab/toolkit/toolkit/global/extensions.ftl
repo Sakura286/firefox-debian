@@ -15,7 +15,24 @@ webext-perms-header-with-perms = Rnu { $extension }? Asiɣzef-a ad yesεu tasire
 webext-perms-header-unsigned = Rnu { $extension }? Asiɣzef-a ur yettwasenqed ara. Yir iseɣzaf zemren ad akren talɣut-ik·im tusligt neɣ ad d-glun s wayen n dir i uselkim-ik·im. Rnu-t kan ma yella tettekleḍ ɣef uɣbalu-ines.
 webext-perms-header-unsigned-with-perms = Rnu { $extension }? Asiɣzef-a ur yettwasenqed ara. Yir iseɣzaf zemren ad akren talɣut-ik·im tusligt neɣ ad d-glun s wayen n dir i uselkim-ik·im. Rnu-t kan ma yella tettekleḍ ɣef uɣbalu-ines. Asiɣzef-a ad yesεu tasiregt ɣer:
 webext-perms-sideload-header = { $extension } ittwarna
+webext-perms-optional-perms-header2 = { $extension } yesra tisirag niḍen
 webext-perms-optional-perms-header = { $extension } yesra tisirag-nniḍen
+webext-perms-header2 = Rnu { $extension }
+
+## Headers used in the webextension permissions dialog, inside the content.
+
+webext-perms-header-required-perms = Yesra tisira:
+webext-perms-header-optional-settings = Iɣewwaren arnawen:
+webext-perms-header-update-required-perms = Yesra tisira timaynutin:
+webext-perms-header-optional-required-perms = Tisirag timaynutin:
+webext-perms-header-data-collection-perms = Yesra alqaḍ n yisefka:
+webext-perms-header-data-collection-is-none = Alqaḍ n yisefka:
+# This is a header used in the add-ons "update" prompt, shown when the new
+# version requires new data collection permissions.
+webext-perms-header-update-data-collection-perms = Yesra alqaḍ n yisefka amaynut:
+# This is a header used in the add-ons "optional" prompt, shown when the
+# extension requests new data collection permissions programmatically.
+webext-perms-header-optional-data-collection-perms = Alqaḍ n yisefka amaynut:
 
 ##
 
@@ -33,6 +50,9 @@ webext-perms-sideload-enable =
 webext-perms-sideload-cancel =
     .label = Sefsex
     .accesskey = F
+# Variables:
+#   $extension (String): replaced with the localized name of the extension.
+webext-perms-update-text2 = { $extension } ittwalqem.Issefk ad tqebleḍ tisirag timaynutin akken ad tesbeddeḍ lqem. Fren "Sefsex" akken ad teǧǧeḍ lqem n tura n usiɣzef.
 # Variables:
 #   $extension (String): replaced with the localized name of the extension.
 webext-perms-update-text = { $extension } ittwalqem. Issefk ad tqebleḍ tisirag timaynutin send ad tesbeddeḍ lqem yettwalleqmen. Afran n "Sefsex" ad yeǧǧ lqem n usiɣzef-a amiran. Asiɣzef-a ad yesεu tasiregt ɣer:
@@ -69,6 +89,30 @@ webext-perms-host-description-too-many-sites =
         [one] Kcem ɣer yisefka-k deg { $domainCount } usmel-nniḍen
        *[other] Kcem ɣer yisefka-k deg { $domainCount } yismal-nniḍen
     }
+# Variables:
+#   $domain (String): will be replaced by the DNS host name for which a webextension is requesting access (e.g., mozilla.org),
+#     $domain should be treated as plural (because it may also include all subdomains, e.g www.mozilla.org, ftp.mozilla.org).
+webext-perms-host-description-one-domain = Kcem ɣer yisefka-inek i yismal di taɣulin { $domain }
+# Permission string used for webextensions requesting access to 2 or more domains (and so $domainCount is expected to always
+# be >= 2, for webextensions requesting access to only one domain the `webext-perms-host-description-one-domain` string is
+# used instead).
+# Variables:
+#   $domainCount (Number): Integer indicating the number of websites domains for which this webextension is requesting permission
+#     (the list of domains will follow this string).
+webext-perms-host-description-multiple-domains =
+    { $domainCount ->
+        [one] Kcem ɣer yisefka-inek i yismal deg { $domainCount } taɣult
+       *[other] Kcem ɣer yisefka-inek i yismal deg { $domainCount } taɣulin
+    }
+
+## Strings for data collection permissions in the permission prompt.
+
+# Variables:
+#   $extension (String): replaced with the localized name of the extension.
+webext-perms-optional-text-with-data-collection = { $extension } yesra iɣewwaren niḍen
+# Variables:
+#   $extension (String): replaced with the localized name of the extension.
+webext-perms-optional-text-with-data-collection-only = { $extension } yesra alqaḍ n yisefka niḍen
 
 ## Headers used in the webextension permissions dialog for synthetic add-ons.
 ## The part of the string describing what privileges the extension gives should be consistent
@@ -96,3 +140,6 @@ webext-site-perms-header-unsigned-with-perms = Rnu { $extension }? Asiɣzef-a ur
 
 webext-site-perms-midi = Kcem ibenkan MIDI
 webext-site-perms-midi-sysex = Kcem ɣer yibenkan MIDI s tallelt SysEx
+
+## Colorway theme migration
+

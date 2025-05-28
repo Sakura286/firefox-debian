@@ -62,6 +62,33 @@ split-dismiss-button-show-fewer-option =
 # Opens about:preferences#general-cfrfeatures
 split-dismiss-button-manage-settings-option =
     .label = Баптауларды басқару
+# Accessibility label for dropdown menu button
+split-dismiss-button-default-label =
+    .title = Көбірек опциялар
+
+## Login Status Advisory Callout (points to the account icon)
+
+# The 'account icon' is the toolbar button with a 'profile' icon of a human
+# head/shoulders. It's for dealing with your Mozilla account. When hovering the
+# icon, the tooltip says 'Account'.
+login-status-advisory-title = Сіз жүйеден шықтыңыз. Жүйеге кіру үшін тіркелгі таңбашасын басыңыз.
+
+## Bookmarks toolbar callout strings
+
+bookmarks-toolbar-callout-1-title = Бұл сайтты сіздің бетбелгілер панеліне қосу керек пе?
+bookmarks-toolbar-callout-1-primary-button-label = Бетбелгіні қосу
+bookmarks-toolbar-callout-1-secondary-button-label = Жоқ, рахмет
+bookmarks-toolbar-callout-2a-primary-button-label = Түсіндім
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2a-secondary-button-label = Құралдар панелін жасыру
+bookmarks-toolbar-callout-2b-primary-button-label = Ашық ұстау
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2b-secondary-button-label = Жоқ, рахмет
+
+## Perplexity callout strings
+
+perplexity-callout-theme-2-title = Perplexity қолданып көріңіз: іздеудің жаңа әдісі
+perplexity-callout-primary-label = Perplexity сұрау
 
 ## Sidebar Strings
 
@@ -73,12 +100,16 @@ sidebar-button-callout-vertical-tabs = Бертерді көрсету үшін 
 
 vertical-tabs-callout-1-cta-button = Вертикалды беттерді қолданып көру
 vertical-tabs-callout-2-cta-button = Қазір қолданып көру
+vertical-tabs-callout-2-title = Көптеген беттерді ашық ұстау керек пе? Тік беттерді қолданып көріңіз.
 
 ## Sidebar Vertical Tabs Pinning Strings
 
+sidebar-pins-callout-cta-button = Бетті бекіту
 
 ## Sidebar Onboarding Strings
 
+sidebar-customization-callout-callout-button = Бүйір панелін баптау
+sidebar-customization-callout-dismiss-button = Бүйір панельді жасыру
 
 ## Sidebar Callout Survey Strings
 

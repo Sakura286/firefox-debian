@@ -92,8 +92,6 @@ genai-header-close-button =
     .title = Κλείσιμο
 genai-provider-view-details =
     .label = Προβολή λεπτομερειών chatbot
-genai-provider-about-chatbots =
-    .label = Σχετικά με αυτά τα chatbot
 genai-options-reload-generic =
     .label = Επαναφόρτωση chatbot ΤΝ
 # $provider (string) - name of the provider
@@ -137,6 +135,9 @@ genai-onboarding-lechat-learn = Μάθετε περισσότερα σχετικ
 genai-onboarding-select-header = Επιλέξτε κείμενο για να δείτε προτάσεις
 genai-onboarding-select-description = Όταν επιλέγετε κείμενο, θα προτείνουμε εντολές που μπορείτε να στείλετε στο chatbot. Μπορείτε επίσης να γράψετε τις δικές σας.
 genai-onboarding-select-primary = Έναρξη συνομιλίας
+genai-chatbot-contextual-title = Χρησιμοποιήστε ένα chatbot ΤΝ χωρίς να αλλάξετε καρτέλες
+genai-chatbot-contextual-subtitle = Συνομιλήστε και περιηγηθείτε παράλληλα, προσθέτοντας ένα chatbot ΤΝ στην πλαϊνή γραμμή του { -brand-short-name }.
+genai-chatbot-contextual-button = Επιλέξτε ένα chatbot
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -167,3 +168,18 @@ genai-model-optin-optout =
     .label = Ακύρωση
 genai-model-optin-cancel =
     .label = Ακύρωση
+
+## Link previews
+
+# ‘min’ is short for “minute”
+# ‘mins’ is short for “minutes”
+# An estimate for how long it takes to read an article,
+# expressed as a range covering both slow and fast readers.
+# Variables:
+#   $rangePlural (String): The plural category of the range, using the same set as for numbers.
+#   $range (String): The range of minutes as a localised string. Examples: "3-7", "~1".
+link-preview-reading-time =
+    { $rangePlural ->
+        [one] Χρόνος ανάγνωσης: { $range } λεπτό
+       *[other] Χρόνος ανάγνωσης: { $range } λεπτά
+    }

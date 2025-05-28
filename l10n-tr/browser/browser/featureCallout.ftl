@@ -66,6 +66,41 @@ split-dismiss-button-manage-settings-option =
 split-dismiss-button-default-label =
     .title = Diğer seçenekler
 
+## Login Status Advisory Callout (points to the account icon)
+
+# The 'account icon' is the toolbar button with a 'profile' icon of a human
+# head/shoulders. It's for dealing with your Mozilla account. When hovering the
+# icon, the tooltip says 'Account'.
+login-status-advisory-title = Çıkış yaptınız. Giriş yapmak için hesap simgesine tıklayın.
+
+## Bookmarks toolbar callout strings
+
+bookmarks-toolbar-callout-1-title = Bu site yer imleri araç çubuğunuza eklensin mi?
+bookmarks-toolbar-callout-1-subtitle = Yer iminiz hızlıca erişebilmeniz için adres çubuğunun hemen altına kaydedilecektir.
+bookmarks-toolbar-callout-1-primary-button-label = Yer imi ekle
+bookmarks-toolbar-callout-1-secondary-button-label = Hayır
+# Visible if user adds a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2a-title = Kolayca daha fazla yer imi ekleyin
+bookmarks-toolbar-callout-2a-subtitle = Sevdiğiniz sitelere anında erişmek için sekmelerinizi buraya sürükleyip bırakabilirsiniz.
+bookmarks-toolbar-callout-2a-primary-button-label = Anladım
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2a-secondary-button-label = Araç çubuğunu gizle
+# Visible if user declines to add a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2b-title = Yer imleri araç çubuğu açık kalsın mı?
+bookmarks-toolbar-callout-2b-subtitle = Sık ziyaret ettiğiniz diğer siteleri de ekleyebilirsiniz. Sevdiğiniz siteleri elinizin altında tutmak için sekmelerinizi buraya sürükleyip bırakmanız yeterli.
+bookmarks-toolbar-callout-2b-primary-button-label = Açık kalsın
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2b-secondary-button-label = Hayır
+
+## Perplexity callout strings
+
+perplexity-callout-theme-1-title = Hemen doğru cevaba mı ihtiyacınız var?
+perplexity-callout-theme-2-title = Perplexity’yi deneyin: Arama yapmanın yeni bir yolu
+perplexity-callout-theme-2-subtitle-1 = Perplexity’ye sorun. Kaynaklarıyla birlikte eksiksiz cevaplar alacaksınız.
+perplexity-callout-primary-label = Perplexity’ye sorun
+perplexity-callout-secondary-label-1 = Kapat
+perplexity-callout-secondary-label-2 = Anladım
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Sekme başlıklarını kenar çubuğunda göster

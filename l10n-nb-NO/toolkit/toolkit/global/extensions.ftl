@@ -17,6 +17,9 @@ webext-perms-header-unsigned-with-perms = Legge til { $extension }? Denne utvide
 webext-perms-sideload-header = { $extension } lagt til
 webext-perms-optional-perms-header = { $extension } ber om ytterligere tillatelser.
 
+## Headers used in the webextension permissions dialog, inside the content.
+
+
 ##
 
 webext-perms-add =
@@ -84,6 +87,9 @@ webext-perms-host-description-multiple-domains =
        *[other] Få tilgang til dine data fra nettsteder under { $domainCount } domener
     }
 
+## Strings for data collection permissions in the permission prompt.
+
+
 ## Headers used in the webextension permissions dialog for synthetic add-ons.
 ## The part of the string describing what privileges the extension gives should be consistent
 ## with the value of webext-site-perms-description-gated-perms-{sitePermission}.
@@ -117,3 +123,6 @@ webext-site-perms-header-unsigned-with-perms = Legge til { $extension }? Denne u
 
 webext-site-perms-midi = Tilgang til MIDI-enheter
 webext-site-perms-midi-sysex = Tilgang til MIDI-enheter med SysEx-støtte
+
+## Colorway theme migration
+

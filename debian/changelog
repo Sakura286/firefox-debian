@@ -1,3 +1,14 @@
+firefox (139.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fixes for mfsa2025-42, also known as:
+    CVE-2025-5263, CVE-2025-5264, CVE-2025-5266, CVE-2025-5270,
+    CVE-2025-5271, CVE-2025-5267, CVE-2025-5268, CVE-2025-5272.
+
+  * debian/browser.install.in: Add crashhelper binary.
+
+ -- Mike Hommey <glandium@debian.org>  Wed, 28 May 2025 11:15:15 +0900
+
 firefox (138.0.4-1) unstable; urgency=medium
 
   * New upstream release.

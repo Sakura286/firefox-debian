@@ -1,3 +1,9 @@
+firefox-esr (128.11.0esr-1~deb11u1) bullseye-security; urgency=medium
+
+  * Backport to bullseye.
+
+ -- Emilio Pozuelo Monfort <pochu@debian.org>  Thu, 29 May 2025 12:51:01 +0200
+
 firefox-esr (128.11.0esr-1) unstable; urgency=medium
 
   * New upstream release.

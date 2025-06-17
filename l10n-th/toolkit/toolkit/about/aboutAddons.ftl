@@ -280,7 +280,12 @@ discopane-notice-recommendations2 =
         บางคำแนะนำเหล่านี้ถูกปรับเปลี่ยนตามแบบส่วนบุคคล ซึ่งขึ้นอยู่กับส่วนขยายอื่นที่คุณติดตั้ง
         ค่าปรับแต่งโปรไฟล์ และสถิติการใช้งาน
 discopane-notice-learn-more = เรียนรู้เพิ่มเติม
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = ชุดตกแต่งชุดรูปแบบสีของคุณถูกเอาออกแล้ว
+    .message = { -brand-product-name } ได้อัปเดตคอลเลกชันชุดรูปแบบสีใหม่ เราได้เอารุ่นเก่าออกจากรายชื่อ “ชุดตกแต่งที่บันทึกไว้” ของคุณแล้ว ให้รับรุ่นใหม่บนไซต์ส่วนเสริม
 colorway-removal-notice-learn-more = เรียนรู้เพิ่มเติม
+colorway-removal-notice-button = รับชุดตกแต่งชุดรูปแบบสีที่อัปเดตแล้ว
 privacy-policy = นโยบายความเป็นส่วนตัว
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -301,9 +306,6 @@ find-more-themes = ค้นหาชุดตกแต่งเพิ่มเ�
 # used for screen readers.
 addon-options-button =
     .aria-label = ตัวเลือกเพิ่มเติม
-# Explanatory introduction to the list of recommended add-ons. The action word
-# ("recommends") in the final sentence is a link to external documentation.
-discopane-intro2 = ส่วนขยายและชุดตกแต่งให้คุณปรับแต่ง { -brand-product-name } และสามารถเพิ่มประสิทธิภาพด้านความเป็นส่วนตัว การทำงาน สื่อ รวมทั้งเปลี่ยนรูปแบบหน้าตาของ { -brand-product-name } และอีกมากมาย โปรแกรมซอฟต์แวร์ขนาดเล็กเหล่านี้มักจะพัฒนาโดยบุคคลที่สาม และต่อไปนี้คือชุดส่วนขยายที่คัดสรรมาซึ่ง { -brand-product-name } <a data-l10n-name="learn-more-trigger">แนะนำ</a>เพื่อความปลอดภัย ประสิทธิภาพ และฟังก์ชันการทำงานที่เหนือชั้นยิ่งขึ้น
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
 # We hard code "Firefox" because we do not want to imply that a Firefox fork is
@@ -437,8 +439,6 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = ส่วนขยายนี้ได้รับการตรวจสอบว่าเป็นไปตามมาตรฐานด้านความปลอดภัยและประสิทธิภาพของเรา
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = { -brand-product-name } แนะนำเฉพาะส่วนขยายที่ตรงตามมาตรฐานของเราเท่านั้นเพื่อความปลอดภัยและประสิทธิภาพ
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
@@ -450,8 +450,6 @@ addon-badge-line4 =
 # like the words "our" or "we".
 addon-badge-verified4 =
     .title = ส่วนขยายนี้ได้รับการตรวจสอบว่าเป็นไปตามมาตรฐานด้านความปลอดภัยและประสิทธิภาพ
-addon-badge-verified3 =
-    .title = ส่วนขยายนี้ได้รับการตรวจสอบว่าเป็นไปตามมาตรฐานด้านความปลอดภัยและประสิทธิภาพของเรา
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
 # organisation other than Mozilla or the Firefox team are making the
@@ -554,4 +552,11 @@ plugins-widevine-description = ปลั๊กอินนี้ช่วยใ�
 
 ## Headings for the Permissions tab in `about:addons` when the data collection
 ## feature is enabled.
+
+addon-permissions-required-data-collection = การรวบรวมข้อมูลที่ต้องการ:
+addon-permissions-optional-data-collection = การรวบรวมข้อมูลที่เป็นทางเลือก:
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = การกำหนดสิทธิ์และข้อมูล
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 

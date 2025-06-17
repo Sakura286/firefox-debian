@@ -43,7 +43,13 @@ crashreporter-checkbox-send-report =
                 [neuter] Upozornit { -vendor-short-name(case: "acc") } na tento pád, aby ho mohlo opravit.
                *[other] Upozornit organizaci { -vendor-short-name } na tento pád, aby ho mohla opravit.
             }
-       *[no-cases] Upozornit organizaci { -vendor-short-name } na tento pád, aby ho mohla opravit.
+       *[no-cases]
+            { -vendor-short-name.gender ->
+                [masculine] Upozornit organizaci { -vendor-short-name } na tento pád, aby ho mohla opravit.
+                [feminine] Upozornit organizaci { -vendor-short-name } na tento pád, aby ho mohla opravit.
+                [neuter] Upozornit organizaci { -vendor-short-name } na tento pád, aby ho mohla opravit.
+               *[other] Upozornit organizaci { -vendor-short-name } na tento pád, aby ho mohla opravit.
+            }
     }
 crashreporter-checkbox-include-url = Zahrnout i adresu stránky, kde došlo k pádu.
 crashreporter-send-report =
@@ -91,3 +97,4 @@ crashreporter-error-no-home-dir = Chybějící domovský adresář
 # $to (String) - the destination path
 crashreporter-error-moving-path = Nepodařilo se přesunout z { $from } do { $to }
 crashreporter-error-version-eol = Nepodporovaná verze: hlášení jejích pádů už nejsou přijímána.
+crashreporter-error-failed-to-generate-minidump = Aplikaci se nepodařilo vygenerovat informace o pádu.

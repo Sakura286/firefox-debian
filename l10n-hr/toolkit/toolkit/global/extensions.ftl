@@ -121,7 +121,7 @@ webext-site-perms-description-gated-perms-midi =
 ##   $hostname (String): will be replaced by the DNS host name for which a webextension enables permissions.
 
 webext-site-perms-header-with-perms = Dodaj { $extension }? Ovaj dodatak daje sljedeće mogućnosti { $hostname }:
-webext-site-perms-header-unsigned-with-perms = Dodaj { $extension }? Ovaj dodatak nije provjeren. Zlonamjerni dodaci mogu ukrasti vaše privatne podatke ili ugroziti računalo. Dodajte ga samo ako vjerujete njegovom izvoru. Ovaj dodatak daje sljedeće mogućnosti { $hostname }:
+webext-site-perms-header-unsigned-with-perms = Dodati { $extension }? Ovaj dodatak nije provjeren. Zlonamjerni dodaci mogu ukrasti tvoje privatne podatke ili ugroziti tvoje računalo. Dodaj ga samo ako vjeruješ njegovom izvoru. Ovaj dodatak pruža sljedeće mogućnosti { $hostname }:
 
 ## These should remain in sync with permissions.NAME.label in sitePermissions.properties
 
@@ -130,3 +130,5 @@ webext-site-perms-midi-sysex = Pristup MIDI uređajima sa SysEx podrškom
 
 ## Colorway theme migration
 
+webext-colorway-theme-migration-notification-message = <b>Tvoja tema kolorita je uklonjena.</b> { -brand-shorter-name } je aktualizirao svoju zbirku kolorita. Najnovije verzije možeš pronaći na stranici s dodacima.
+webext-colorway-theme-migration-notification-button = Nabavi aktualizirane kolorite

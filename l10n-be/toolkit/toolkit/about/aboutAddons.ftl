@@ -314,14 +314,6 @@ addon-options-button =
     .aria-label = Дадатковыя параметры
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
-discopane-intro2 =
-    Пашырэнні і тэмы дазваляюць уладкаваць { -brand-product-name }. Яны могуць павысіць
-    прыватнасць, павялічыць прадукцыйнасць, палепшыць мультымедыя, змяніць выгляд
-    { -brand-product-name } і багата чаго яшчэ. Гэтыя невялікія праграмы часта распрацаваныя
-    трэцімі асобамі. Вось падборка, якую { -brand-product-name } <a data-l10n-name="learn-more-trigger">рэкамендуе</a>
-    для выключнай бяспекі, прадукцыйнасці і функцыянальнасці.
-# Explanatory introduction to the list of recommended add-ons. The action word
-# ("recommends") in the final sentence is a link to external documentation.
 # We hard code "Firefox" because we do not want to imply that a Firefox fork is
 # making this recommendation.
 discopane-intro3 =
@@ -460,8 +452,6 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = Гэта пашырэнне праверана на адпаведнасць нашым стандартам бяспекі і прадукцыйнасці
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = { -brand-product-name } рэкамендуе толькі пашырэнні, якія адпавядаюць нашым стандартам бяспекі і прадукцыйнасці
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
@@ -473,8 +463,6 @@ addon-badge-line4 =
 # like the words "our" or "we".
 addon-badge-verified4 =
     .title = Гэта пашырэнне праверана на адпаведнасць стандартам бяспекі і прадукцыйнасці
-addon-badge-verified3 =
-    .title = Гэта пашырэнне праверана на адпаведнасць нашым стандартам бяспекі і прадукцыйнасці
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
 # organisation other than Mozilla or the Firefox team are making the
@@ -517,6 +505,9 @@ shortcuts-heading = Кіраваць спалучэннямі клавіш па�
 default-heading-search-label = Знайсці больш дадаткаў
 addons-heading-search-input =
     .placeholder = Пошук на addons.mozilla.org
+addons-heading-search-button =
+    .title = Пошук на addons.mozilla.org
+    .aria-label = Пошук па сайце addons.mozilla.org
 addon-page-options-button =
     .title = Прылады для ўсіх дадаткаў
 
@@ -582,3 +573,33 @@ addon-permissions-required-data-collection = Неабходны збор дад�
 addon-permissions-optional-data-collection = Неабавязковы збор дадзеных:
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = Дазволы і дадзеныя
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = Выкарыстоўваецца пашырэннем { $extensionName }
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+mlmodel-about-inference = { -brand-short-name } выкарыстоўвае гэта на about:inference
+mlmodel-link-preview = { -brand-short-name } выкарыстоўвае гэта, каб пералічваць ключавыя моманты пры папярэднім праглядзе спасылак
+mlmodel-pdfjs = { -brand-short-name } выкарыстоўвае гэта, каб ствараць альтэрнатыўны тэкст для выяў, якія вы дадаяце ў файлы PDF
+mlmodel-smart-tab-topic-engine = { -brand-short-name } выкарыстоўвае гэта, каб прапаноўваць назвы для вашых груп картак
+mlmodel-smart-tab-embedding-engine = { -brand-short-name } выкарыстоўвае гэта, каб прапаноўваць карткі для вашых груп картак
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = Штучны інтэлект на прыладзе
+addon-category-mlmodel-title =
+    .title = Штучны інтэлект на прыладзе
+mlmodel-heading = Кіраванне мадэлямі штучнага інтэлекту на прыладзе
+mlmodel-description = Некаторыя функцыі і пашырэнні ў { -brand-short-name } працуюць на аснове мадэляў штучнага інтэлекту, якія працуюць лакальна на вашай прыладзе. Такі падыход ахоўвае вашу прыватнасць і ў многіх выпадках павышае прадукцыйнасць. <a data-l10n-name="learn-more">Даведацца больш</a>
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = Выдаліць
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = Памер файла
+mlmodel-addon-detail-last-used-label = Апошняе выкарыстанне
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = Выкарыстоўваецца
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = Карта мадэлі
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = Адкрыць на Hugging Face

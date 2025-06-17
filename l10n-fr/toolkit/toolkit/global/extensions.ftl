@@ -117,9 +117,13 @@ webext-perms-description-data-some-optional = Le développeur indique que l’ex
 # Variables:
 #   $extension (String): replaced with the localized name of the extension.
 webext-perms-update-text-with-data-collection = { $extension } demande de nouveaux paramètres pour être mis à jour
+webext-perms-update-list-intro-with-data-collection = Annulez pour conserver la version et les paramètres actuels, mettez à jour pour obtenir la nouvelle version et approuver les changements.
 # Variables:
 #   $extension (String): replaced with the localized name of the extension.
 webext-perms-optional-text-with-data-collection = { $extension } demande des paramètres supplémentaires
+# Variables:
+#   $extension (String): replaced with the localized name of the extension.
+webext-perms-optional-text-with-data-collection-only = { $extension } demande une collecte de données supplémentaire
 
 ## Headers used in the webextension permissions dialog for synthetic add-ons.
 ## The part of the string describing what privileges the extension gives should be consistent
@@ -157,3 +161,5 @@ webext-site-perms-midi-sysex = Accéder aux appareils MIDI prenant en charge Sys
 
 ## Colorway theme migration
 
+webext-colorway-theme-migration-notification-message = <b>Votre thème de coloris a été supprimé.</b> { -brand-shorter-name } a mis à jour sa collection de coloris. Vous pouvez trouver les dernières versions sur le site des modules.
+webext-colorway-theme-migration-notification-button = Obtenir des coloris mis à jour

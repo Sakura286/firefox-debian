@@ -193,6 +193,8 @@ newtab-label-sponsored-by = Sponsorina { $sponsor }
 #   $source (string) - The name of a company or their domain
 #   $timeToRead (number) - The estimated number of minutes to read this story
 newtab-label-source-read-time = { $source } · { $timeToRead } min
+# This string is used under fixed size ads to indicate sponsored content
+newtab-label-sponsored-fixed = Sponsoroitu
 
 ## Section Menu: These strings are displayed in the section context menu and are
 ## meant as a call to action for the given section.
@@ -314,6 +316,9 @@ newtab-custom-recent-toggle =
 newtab-custom-weather-toggle =
     .label = Sää
     .description = Päivän sääennuste yhdellä vilkaisulla
+newtab-custom-trending-search-toggle =
+    .label = Nousussa olevat haut
+    .description = Suosittuja ja usein haettuja aiheita
 newtab-custom-close-button = Sulje
 newtab-custom-settings = Muokkaa lisää asetuksia
 
@@ -561,3 +566,14 @@ newtab-report-cancel = Peruuta
 newtab-report-submit = Lähetä
 newtab-toast-thanks-for-reporting =
     .message = Kiitos, että ilmoitit tästä.
+
+## Strings for trending searches
+
+# "Trending on Google" refers to the trending topics coming from Google Search, usually seen when a user is focused on the search bar
+newtab-trending-searches-trending-on-google = Nousussa Googlessa
+newtab-trending-searches-show-trending =
+    .title = Näytä nousussa olevat haut
+newtab-trending-searches-hide-trending =
+    .title = Piilota nousussa olevat haut
+newtab-trending-searches-learn-more = Lue lisää
+newtab-trending-searches-dismiss = Piilota nousussa olevat haut

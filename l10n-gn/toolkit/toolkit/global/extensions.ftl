@@ -18,6 +18,7 @@ webext-perms-sideload-header = { $extension } mbojuajupyre
 webext-perms-optional-perms-header2 = { $extension } oikotevẽ ñemoneĩ jo’ávare
 webext-perms-optional-perms-header = { $extension } oikotevẽ moneĩ jo’ávare.
 webext-perms-header2 = Embojuaju { $extension }
+webext-perms-list-intro-unsigned = Ko jepysokue ojehechajey’ỹva ombyaikuaa nde rekoñemi térã mba’e’oka ñemomarã. Embojuaju ejeroviáramo añoite teñoiháre.
 
 ## Headers used in the webextension permissions dialog, inside the content.
 
@@ -103,6 +104,20 @@ webext-perms-host-description-multiple-domains =
 
 ## Strings for data collection permissions in the permission prompt.
 
+webext-perms-description-data-none = Mboguatahára he’i ko jepysokue noikotevẽiha mba’ekuaarã ñembyaty.
+# Variables:
+#    $permissions (String): a list of data collection permissions formatted with `Intl.ListFormat` using the "narrow" style.
+webext-perms-description-data-some = Mboguatahára he’i ko jepysokue ombyatyha: { $permissions }
+# Variables:
+#    $permissions (String): a list of data collection permissions formatted with `Intl.ListFormat` using the "narrow" style.
+webext-perms-description-data-some-update = Mboguatahára he’i ko jepysokue ombyatýta: { $permissions }
+# Variables:
+#    $permissions (String): a list of data collection permissions formatted with `Intl.ListFormat` using the "narrow" style.
+webext-perms-description-data-some-optional = Mboguatahára he’i ko jepysokue ombyatyseha: { $permissions }
+# Variables:
+#   $extension (String): replaced with the localized name of the extension.
+webext-perms-update-text-with-data-collection = { $extension } oikotevẽ ñemboheko pyahu hekopyahu hag̃ua
+webext-perms-update-list-intro-with-data-collection = Ehejarei ereko hag̃ua apopyre ha ñemboheko ag̃agua, térã embohekopyahu apopyre ha emoneĩ umi ambuepyre.
 # Variables:
 #   $extension (String): replaced with the localized name of the extension.
 webext-perms-optional-text-with-data-collection = { $extension } ojerure ñemboheko jo’ávare

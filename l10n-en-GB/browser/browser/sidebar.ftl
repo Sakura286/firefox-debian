@@ -23,12 +23,13 @@ sidebar-history-date-this-month =
     .heading = { DATETIME($date, dateStyle: "full") }
 sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+sidebar-history-site-localhost =
+    .heading = (local files)
 sidebar-history-delete =
     .title = Delete from History
-sidebar-history-sort-by-date =
-    .label = Sort by date
-sidebar-history-sort-by-site =
-    .label = Sort by site
 sidebar-history-clear =
     .label = Clear history
 sidebar-history-sort-by-heading = Sort by:
@@ -105,12 +106,12 @@ sidebar-context-menu-close-remote-tab =
 
 ## Labels for sidebar history context menu items
 
-sidebar-history-context-menu-delete-page =
-    .label = Delete from History
 sidebar-history-context-menu-delete-page-2 =
     .label = Delete Page from History
 sidebar-history-context-menu-bookmark-page =
     .label = Bookmark Page…
+sidebar-history-context-menu-delete-pages =
+    .label = Delete Pages from History
 
 ## Labels for sidebar menu items.
 
@@ -166,8 +167,6 @@ sidebar-menu-history-header =
     .heading = History
 sidebar-menu-syncedtabs-header =
     .heading = Tabs from other devices
-sidebar-menu-bookmarks-header =
-    .heading = Bookmarks
 sidebar-menu-cpm-header =
     .heading = Passwords
 sidebar-panel-header-close-button =

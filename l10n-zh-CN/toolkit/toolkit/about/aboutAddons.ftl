@@ -296,9 +296,6 @@ addon-options-button =
     .aria-label = 更多选项
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
-discopane-intro2 = 您可通过安装扩展和主题来定制 { -brand-product-name }，强化隐私保护、提升浏览效率、改进媒体体验、更改 { -brand-product-name } 外观，还有更多妙用。这些小型软件程序大多由第三方开发。以下是一些 { -brand-product-name } <a data-l10n-name="learn-more-trigger">推荐</a>的附加组件，它们在安全、性能、功能等方面表现优秀。
-# Explanatory introduction to the list of recommended add-ons. The action word
-# ("recommends") in the final sentence is a link to external documentation.
 # We hard code "Firefox" because we do not want to imply that a Firefox fork is
 # making this recommendation.
 discopane-intro3 = 您可通过安装扩展和主题来定制 { -brand-product-name }，强化隐私保护、提升浏览效率、改进媒体体验、更改 { -brand-product-name } 外观，还有更多妙用。这些小型软件程序大多由第三方开发。以下是一些 Firefox <a data-l10n-name="learn-more-trigger">推荐</a>的附加组件，它们在安全、性能、功能等方面表现优秀。
@@ -430,8 +427,6 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = 此扩展已通过审核，符合我们的安全和性能标准
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = { -brand-product-name } 只推荐符合我们的安全和性能标准的扩展。
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
@@ -442,8 +437,6 @@ addon-badge-line4 =
 # security or performance reviews. As such, we avoid personalising language
 # like the words "our" or "we".
 addon-badge-verified4 =
-    .title = 此扩展已通过审核，符合我们的安全和性能标准
-addon-badge-verified3 =
     .title = 此扩展已通过审核，符合我们的安全和性能标准
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
@@ -487,6 +480,9 @@ shortcuts-heading = 管理扩展快捷键
 default-heading-search-label = 寻找更多附加组件
 addons-heading-search-input =
     .placeholder = 搜索 addons.mozilla.org
+addons-heading-search-button =
+    .title = 搜索 addons.mozilla.org
+    .aria-label = 搜索 addons.mozilla.org
 addon-page-options-button =
     .title = 用于所有附加组件的工具
 
@@ -552,3 +548,33 @@ addon-permissions-required-data-collection = 必要的数据收集：
 addon-permissions-optional-data-collection = 可选的数据收集：
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = 权限与数据
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = 扩展“{ $extensionName }”使用此模型
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+mlmodel-about-inference = { -brand-short-name } 在 about:inference 中使用此模型
+mlmodel-link-preview = { -brand-short-name } 使用此模型在您预览链接时列举要点
+mlmodel-pdfjs = { -brand-short-name } 使用此模型为您添加到 PDF 的图像创建替换文字
+mlmodel-smart-tab-topic-engine = { -brand-short-name } 使用此模型建议标签页群组名称
+mlmodel-smart-tab-embedding-engine = { -brand-short-name } 使用此模型为标签页群组建议标签页
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = 端侧 AI
+addon-category-mlmodel-title =
+    .title = 端侧 AI
+mlmodel-heading = 管理端侧 AI 模型
+mlmodel-description = { -brand-short-name } 的部分功能和扩展由运行在您设备本地的 AI 模型驱动。这种做法可以保护您的隐私，并提升多个场景下的性能。 <a data-l10n-name="learn-more">详细了解</a>
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = 移除
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = 文件大小
+mlmodel-addon-detail-last-used-label = 上次使用
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = 用于
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = 模型卡片
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = 到 Hugging Face 查看

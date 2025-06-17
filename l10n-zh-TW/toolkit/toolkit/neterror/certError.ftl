@@ -114,6 +114,26 @@ fp-learn-more-about-secure-connection-failures = 了解安全連線失敗的更�
 fp-learn-more-about-cert-issues = 了解這些憑證問題的更多資訊
 fp-learn-more-about-time-related-errors = 了解如何排除時間錯誤的問題
 
+## Variables:
+##   $hostname (string) - Hostname of the website with cert error.
+
+cert-error-revoked-certificate = 由於簽發給 { $hostname } 的憑證已遭撤銷，不再受信任，{ -brand-short-name } 封鎖了您對此網站的造訪。
+cert-error-bad-signature = 由於簽發給 { $hostname } 的憑證簽章無效，{ -brand-short-name } 封鎖了您對此網站的造訪。
+cert-error-key-pinning-failure = 由於簽發給 { $hostname } 的憑證使用了未預期的公鑰，{ -brand-short-name } 封鎖了您對此網站的造訪。
+cert-error-bad-der = 由於簽發給 { $hostname } 的憑證並未正確編碼，{ -brand-short-name } 封鎖了您對此網站的造訪。
+cert-error-cert-not-in-name-space = 由於簽發給 { $hostname } 的憑證並未遵循簽發憑證的名稱限制，{ -brand-short-name } 封鎖了您對此網站的造訪。
+cert-error-inadequate-cert-type = 由於簽發給 { $hostname } 的憑證並未被允許做為網站伺服器使用，{ -brand-short-name } 封鎖了您對此網站的造訪。
+cert-error-path-len-constraint-invalid = 由於簽發給 { $hostname } 的憑證與根憑證間的路徑有太多中介憑證，{ -brand-short-name } 封鎖了您對此網站的造訪。
+cert-error-invalid-key = 由於簽發給 { $hostname } 的憑證金鑰無效（最常見的原因是金鑰太小，不夠安全），{ -brand-short-name } 封鎖了您對此網站的造訪。
+cert-error-unknown-critical-extension = 由於簽發給 { $hostname } 的憑證包含不受支援的 Critical 擴充欄位，{ -brand-short-name } 封鎖了您對此網站的造訪。
+cert-error-extension-value-invalid = 由於簽發給 { $hostname } 的憑證包含無效擴充欄位，{ -brand-short-name } 封鎖了您對此網站的造訪。
+cert-error-untrusted-issuer = 由於提供給 { $hostname } 的憑證是由不再受信任的憑證機構所簽發的，{ -brand-short-name } 封鎖了您對此網站的造訪。
+cert-error-untrusted-cert = 由於簽發給 { $hostname } 的憑證被標示為不可信任，{ -brand-short-name } 封鎖了您對此網站的造訪。
+cert-error-invalid-integer-encoding = 由於簽發給 { $hostname } 的憑證包含無效整數編碼（常見的原因可能是用了負數的序號、負的 RSA moduli，以及比需要長度還長的編碼），{ -brand-short-name } 封鎖了您對此網站的造訪。
+cert-error-unsupported-keyalg = 由於簽發給 { $hostname } 的憑證使用了不受支援的金鑰類型，{ -brand-short-name } 封鎖了您對此網站的造訪。
+cert-error-issuer-no-longer-trusted = 由於簽發憑證給 { $hostname } 的憑證機構已不再受信任，{ -brand-short-name } 封鎖了您對此網站的造訪。
+cert-error-signature-algorithm-mismatch = 由於簽發給 { $hostname } 的憑證使用的簽章演算法與憑證中的欄位內容不符，{ -brand-short-name } 封鎖了您對此網站的造訪。
+
 ## Messages used for certificate error titles
 
 connectionFailure-title = 連線失敗

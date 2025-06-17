@@ -361,6 +361,9 @@ download-choose-folder =
 download-always-ask-where =
     .label = Kysy aina tiedoston tallennuskansio
     .accesskey = n
+download-private-browsing-delete =
+    .label = Poista yksityisessä selauksessa ladatut tiedostot, kun kaikki yksityiset ikkunat on suljettu
+    .accesskey = d
 applications-header = Ohjelmat
 applications-description = Valitse, miten { -brand-short-name } käsittelee verkosta lataamasi tiedostot tai verkkoa selatessa käyttämäsi ohjelmat.
 applications-filter =
@@ -515,6 +518,8 @@ performance-default-content-process-count =
 ## General Section - Browsing
 
 browsing-title = Selaus
+browsing-group-label =
+    .aria-label = Selaus
 browsing-use-autoscroll =
     .label = Vieritä sivua automaattisesti
     .accesskey = V
@@ -649,6 +654,12 @@ home-prefs-weather-header =
     .label = Sää
 home-prefs-weather-description = Tämän päivän ennuste yhdellä vilkaisulla
 home-prefs-weather-learn-more-link = Lue lisää
+home-prefs-trending-search-header =
+    .label = Nousussa olevat haut
+home-prefs-trending-search-description = Suosittuja ja usein haettuja aiheita
+# "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
+home-prefs-support-firefox-header =
+    .label = Tue { -brand-product-name }ia
 home-prefs-mission-message = Sponsorimme tukevat tehtäväämme rakentaa parempaa Internetiä
 home-prefs-mission-message-learn-more-link = Lue lisää
 # Variables:
@@ -719,6 +730,9 @@ search-remove-engine =
 search-add-engine =
     .label = Lisää
     .accesskey = L
+search-edit-engine =
+    .label = Muokkaa
+    .accesskey = M
 search-find-more-link = Etsi lisää hakukoneita
 # This warning is displayed when the chosen keyword is already in use
 # ('Duplicate' is an adjective)
@@ -727,6 +741,10 @@ search-keyword-warning-title = Pikakomento jo käytössä
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Annettu pikakomento on jo kirjanmerkillä ”{ $name }”. Kirjoita uusi pikakomento.
 search-keyword-warning-bookmark = Annettu pikakomento on jo toisella kirjanmerkillä. Kirjoita uusi pikakomento.
+# This warning is displayed when the chosen name is already in use.
+# Variables:
+#   $name (string) - Name of a search engine.
+edit-engine-name-warning-duplicate = Hakukone nimeltä ”{ $name }” on jo olemassa. Valitse toinen nimi.
 remove-engine-confirmation = Haluatko varmasti poistaa tämän hakukoneen?
 remove-engine-remove = Poista
 remove-addon-engine-alert = Poistaaksesi tämän hakukoneen, poista siihen liittyvä lisäosa.

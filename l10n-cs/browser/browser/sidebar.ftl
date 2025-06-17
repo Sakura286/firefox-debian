@@ -23,12 +23,13 @@ sidebar-history-date-this-month =
     .heading = { DATETIME($date, dateStyle: "full") }
 sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+sidebar-history-site-localhost =
+    .heading = (místní soubor)
 sidebar-history-delete =
     .title = Smazat z historie
-sidebar-history-sort-by-date =
-    .label = Řadit podle data
-sidebar-history-sort-by-site =
-    .label = Řadit podle serveru
 sidebar-history-clear =
     .label = Vymazat historii
 sidebar-history-sort-by-heading = Řazení:
@@ -113,12 +114,12 @@ sidebar-context-menu-close-remote-tab =
 
 ## Labels for sidebar history context menu items
 
-sidebar-history-context-menu-delete-page =
-    .label = Smazat z historie
 sidebar-history-context-menu-delete-page-2 =
     .label = Smazat stránku z historie
 sidebar-history-context-menu-bookmark-page =
     .label = Přidat stránku do záložek…
+sidebar-history-context-menu-delete-pages =
+    .label = Smazat stránky z historie
 
 ## Labels for sidebar menu items.
 
@@ -174,8 +175,6 @@ sidebar-menu-history-header =
     .heading = Historie
 sidebar-menu-syncedtabs-header =
     .heading = Panely z jiných zařízení
-sidebar-menu-bookmarks-header =
-    .heading = Záložky
 sidebar-menu-cpm-header =
     .heading = Hesla
 sidebar-panel-header-close-button =

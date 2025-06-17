@@ -23,12 +23,13 @@ sidebar-history-date-this-month =
     .heading = { DATETIME($date, dateStyle: "full") }
 sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+sidebar-history-site-localhost =
+    .heading = (로컬 파일)
 sidebar-history-delete =
     .title = 기록에서 삭제
-sidebar-history-sort-by-date =
-    .label = 날짜순 정렬
-sidebar-history-sort-by-site =
-    .label = 사이트순 정렬
 sidebar-history-clear =
     .label = 기록 지우기
 sidebar-history-sort-by-heading = 정렬 기준:
@@ -105,12 +106,12 @@ sidebar-context-menu-close-remote-tab =
 
 ## Labels for sidebar history context menu items
 
-sidebar-history-context-menu-delete-page =
-    .label = 기록에서 삭제
 sidebar-history-context-menu-delete-page-2 =
     .label = 기록에서 페이지 삭제
 sidebar-history-context-menu-bookmark-page =
     .label = 페이지 북마크…
+sidebar-history-context-menu-delete-pages =
+    .label = 기록에서 페이지 삭제
 
 ## Labels for sidebar menu items.
 
@@ -166,8 +167,6 @@ sidebar-menu-history-header =
     .heading = 기록
 sidebar-menu-syncedtabs-header =
     .heading = 다른 기기의 탭
-sidebar-menu-bookmarks-header =
-    .heading = 북마크
 sidebar-menu-cpm-header =
     .heading = 비밀번호
 sidebar-panel-header-close-button =

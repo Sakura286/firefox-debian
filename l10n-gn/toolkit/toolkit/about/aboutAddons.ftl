@@ -429,8 +429,6 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = Ko jepysokue ojehechajey oguerekópa tekorosã ha oikoporãpa.
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = { -brand-product-name } omoneĩ jepysokue oguerekóva tekorosã ha tembiapokue
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
@@ -442,8 +440,6 @@ addon-badge-line4 =
 # like the words "our" or "we".
 addon-badge-verified4 =
     .title = Ko jepysokue ojehechajey jahecha oguerekópa tekorosã ha oikoporãpa.
-addon-badge-verified3 =
-    .title = Ko jepysokue ojehechajey oguerekópa tekorosã ha oikoporãpa.
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
 # organisation other than Mozilla or the Firefox team are making the
@@ -486,6 +482,9 @@ shortcuts-heading = Eñangareko jepysokue jeike pya’eháre
 default-heading-search-label = Ehekave moĩmbaha
 addons-heading-search-input =
     .placeholder = Eheka addons.mozilla.org
+addons-heading-search-button =
+    .title = Eheka addons.mozilla.org
+    .aria-label = Eheka addons.mozilla.org
 addon-page-options-button =
     .title = Tembiporu opaite moĩmbahápe g̃uarã
 
@@ -551,3 +550,32 @@ addon-permissions-required-data-collection = Mba’ekuaarã ñembyaty tekotevẽ
 addon-permissions-optional-data-collection = Mba’ekuaarã ñembyaty eipotáronte:
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = Ñemoneĩ ha mba’ekuaarã
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = Oiporúva pe jepysokue { $extensionName }
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+mlmodel-about-inference = { -brand-short-name } oiporu kóva about:inference ndive
+mlmodel-link-preview = { -brand-short-name } oiporu kóva oguereko hag̃ua kyta ohecha ypývo juajuha
+mlmodel-pdfjs = { -brand-short-name } oiporu kóva omoheñói hag̃ua moñe’ẽrã mokõiháva ta’ãngakuéra oñembojuajúva PDF rehe
+mlmodel-smart-tab-topic-engine = { -brand-short-name } oiporu kóva he’i hag̃ua téra tendayke atýpe g̃uarã
+mlmodel-smart-tab-embedding-engine = { -brand-short-name } oiporu kóva he’i hag̃ua tendayke tendayke atýpe g̃uarã
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = IA mba’e’okápe
+addon-category-mlmodel-title =
+    .title = IA mba’e’okápe
+mlmodel-heading = Eñangareko peteĩva IA rehe mba’e’okápe
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = Mboguete
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = Marandurenda tuichakue
+mlmodel-addon-detail-last-used-label = Ojeporúva ipahápe
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = Oiporúva upe
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = Peteĩva kuatia’atã
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = Ehecha Hugging Face-pe

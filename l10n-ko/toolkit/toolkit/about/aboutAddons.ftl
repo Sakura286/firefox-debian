@@ -301,14 +301,6 @@ addon-options-button =
     .aria-label = 추가 옵션
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
-discopane-intro2 =
-    확장 기능과 테마를 사용하면 { -brand-product-name }를 사용자 지정할 수 있습니다.
-    개인정보 보호 강화, 생산성 향상, 미디어 개선, { -brand-product-name } 외관 변경 등 
-    다양한 작업을 수행할 수 있습니다. 이 작은 소프트웨어 프로그램은 종종 
-    제3자에 의해 개발됩니다. 여기에 뛰어난 보안, 성능 및 기능을 위해 { -brand-product-name }가 
-    <a data-l10n-name="learn-more-trigger">추천</a>하는 선정된 부가 기능들이 있습니다.
-# Explanatory introduction to the list of recommended add-ons. The action word
-# ("recommends") in the final sentence is a link to external documentation.
 # We hard code "Firefox" because we do not want to imply that a Firefox fork is
 # making this recommendation.
 discopane-intro3 =
@@ -445,8 +437,6 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = 이 확장 기능은 보안 및 성능 표준을 충족하는 것으로 검토되었습니다
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = { -brand-product-name }는 보안 및 성능 표준을 충족하는 확장 기능만 추천함
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
@@ -457,8 +447,6 @@ addon-badge-line4 =
 # security or performance reviews. As such, we avoid personalising language
 # like the words "our" or "we".
 addon-badge-verified4 =
-    .title = 이 확장 기능은 보안 및 성능 표준을 충족하는 것으로 검토되었습니다
-addon-badge-verified3 =
     .title = 이 확장 기능은 보안 및 성능 표준을 충족하는 것으로 검토되었습니다
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
@@ -502,6 +490,9 @@ shortcuts-heading = 확장 기능 단축키 관리
 default-heading-search-label = 부가 기능 더 찾기
 addons-heading-search-input =
     .placeholder = addons.mozilla.org 검색
+addons-heading-search-button =
+    .title = addons.mozilla.org 검색
+    .aria-label = addons.mozilla.org 검색
 addon-page-options-button =
     .title = 부가 기능 도구
 
@@ -567,3 +558,33 @@ addon-permissions-required-data-collection = 필수 데이터 수집:
 addon-permissions-optional-data-collection = 선택적 정보 수집:
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = 권한 및 데이터
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = { $extensionName } 확장 기능에서 사용됨
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+mlmodel-about-inference = { -brand-short-name }가 about:inference에 이것을 사용함
+mlmodel-link-preview = { -brand-short-name }는 사용자가 링크를 미리 볼 때 요점을 생성하기 위해 이것을 사용함
+mlmodel-pdfjs = { -brand-short-name }는 사용자가 PDF에 추가하는 이미지에 대한 대체 텍스트를 생성하기 위해 이것을 사용함
+mlmodel-smart-tab-topic-engine = { -brand-short-name }는 탭 그룹의 이름을 제안하는데 이것을 사용함
+mlmodel-smart-tab-embedding-engine = { -brand-short-name }는 탭 그룹에 탭을 제안하는데 이것을 사용함
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = 온디바이스 AI
+addon-category-mlmodel-title =
+    .title = 온디바이스 AI
+mlmodel-heading = 온디바이스 AI 모델 관리
+mlmodel-description = { -brand-short-name }의 일부 기능 및 확장 기능은 사용자 기기에서 로컬로 작동하는 AI 모델에 의해 제공됩니다. 이 접근 방식은 개인 정보를 보호하고, 많은 경우 성능을 향상시킵니다. <a data-l10n-name="learn-more">더 알아보기</a>
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = 제거
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = 파일 크기
+mlmodel-addon-detail-last-used-label = 마지막 사용
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = 사용됨
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = 모델 카드
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = Hugging Face에서 보기

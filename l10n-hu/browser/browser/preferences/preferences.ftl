@@ -361,6 +361,9 @@ download-choose-folder =
 download-always-ask-where =
     .label = Mindig kérdezzen rá a fájlok letöltési helyére
     .accesskey = r
+download-private-browsing-delete =
+    .label = Privát böngészésben letöltött fájlok törlése, ha minden privát ablak be lett zárva
+    .accesskey = t
 applications-header = Alkalmazások
 applications-description = Válassza ki, hogy a { -brand-short-name } hogyan kezelje az internetről letöltött fájlokat vagy a böngészéskor használt alkalmazásokat.
 applications-filter =
@@ -515,6 +518,8 @@ performance-default-content-process-count =
 ## General Section - Browsing
 
 browsing-title = Böngészés
+browsing-group-label =
+    .aria-label = Böngészés
 browsing-use-autoscroll =
     .label = Automatikus görgetés
     .accesskey = u
@@ -649,6 +654,14 @@ home-prefs-weather-header =
     .label = Időjárás
 home-prefs-weather-description = A mai előrejelzés egy pillantásnyira
 home-prefs-weather-learn-more-link = További tudnivalók
+home-prefs-trending-search-header =
+    .label = Felkapott keresések
+home-prefs-trending-search-description = Népszerű és gyakran keresett témák
+# "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
+home-prefs-support-firefox-header =
+    .label = Támogassa a { -brand-product-name }ot
+home-prefs-mission-message = Szponzoraink támogatják a küldetésünket, hogy jobb webet építsünk
+home-prefs-mission-message-learn-more-link = Tudja meg hogyan
 # Variables:
 #   $num (number) - Number of rows displayed
 home-prefs-sections-rows-option =
@@ -717,6 +730,9 @@ search-remove-engine =
 search-add-engine =
     .label = Hozzáadás
     .accesskey = a
+search-edit-engine =
+    .label = Szerkesztés
+    .accesskey = e
 search-find-more-link = További keresőszolgáltatások felvétele
 # This warning is displayed when the chosen keyword is already in use
 # ('Duplicate' is an adjective)
@@ -725,6 +741,10 @@ search-keyword-warning-title = Duplikált kulcsszó
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Olyan kulcsszót választott, amelyet jelenleg „{ $name }” használ. Válasszon másikat.
 search-keyword-warning-bookmark = Olyan kulcsszót választott, amelyet jelenleg egy könyvjelző használ. Válasszon másikat.
+# This warning is displayed when the chosen name is already in use.
+# Variables:
+#   $name (string) - Name of a search engine.
+edit-engine-name-warning-duplicate = Már van „{ $name }” nevű keresőszolgáltatás. Válasszon másik nevet.
 remove-engine-confirmation = Biztos, hogy törli ezt a keresőszolgáltatást?
 remove-engine-remove = Eltávolítás
 remove-addon-engine-alert = A keresőszolgáltatás törléséhez távolítsa el a kapcsolódó kiegészítőt.

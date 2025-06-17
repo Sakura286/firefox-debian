@@ -8,6 +8,7 @@
 -fog-brand-name = FOG
 -glean-brand-name = Glean
 glean-sdk-brand-name = { -glean-brand-name } SDK
+glean-debug-ping-viewer-brand-name = { -glean-brand-name } preglednik pingova za otklanjanje grešaka
 about-glean-page-title2 = O { -glean-brand-name }
 about-glean-header = O { -glean-brand-name }
 about-glean-interface-description =
@@ -15,6 +16,10 @@ about-glean-interface-description =
     je biblioteka za prikupljanje podataka koja se koristi u { -vendor-short-name } projektima.
     Ovo je sučelje dizajnirano za ručno korištenje programera i testera za
     <a data-l10n-name="fog-link">ručno testiranje instrumentacije</a>.
+about-glean-category-about-glean = Informacije o { -glean-brand-name }
+about-glean-category-manual-testing = Ručno testiranje
+about-glean-category-adhoc-testing = Ad hoc testiranje
+about-glean-category-about-data = Informacije o podacima
 about-glean-upload-enabled = Prijenos podataka je aktiviran.
 about-glean-upload-disabled = Prijenos podataka je deaktiviran.
 about-glean-upload-enabled-local = Prijenos podataka je aktiviran samo za slanje na lokalni server.
@@ -31,6 +36,13 @@ about-glean-glean-android = <code>MOZ_GLEAN_ANDROID</code>: { $glean-android-def
 # Do not translate strings between <code> </code> tags.
 about-glean-moz-official = <code>MOZILLA_OFFICIAL</code>: { $moz-official-define-value }
 about-glean-about-testing-header = O testiranju
+# This message is an option in a dropdown filled with untranslated names of pings.
+about-glean-no-ping-label = (ne šalji nijedan ping)
+controls-button-label-verbose = Primijeni postavke i pošalji ping
+about-glean-feedback-settings-only =
+    .message = Postavke su primijenjene!
+about-glean-feedback-settings-and-ping =
+    .message = Postavke su primijenjene i ping je poslan!
 about-glean-about-data-header = O podacima
 about-glean-about-data-list-item-about-telemetry =
     Za pregledavanje podataka koji se prikupljaju starom telemetrijom, pogledaj

@@ -15,6 +15,8 @@ about-logging-set-log-file = Protokolowu dataju postajić
 about-logging-set-log-modules = Protokolowe module postajić
 about-logging-start-logging = Protokolowanje započeć
 about-logging-stop-logging = Protokolowanje skónčić
+about-logging-copy-as-url = Aktualne nastajenja jako URL kopěrować
+about-logging-url-copied = Přizjewjenske nastajenja su so do mjezyskłada jako přednastajeny URL kopěrowali.
 about-logging-buttons-disabled = Protokolowanje je přez wokolinowe wariable skonfigurowane, dynamiska konfiguracija k dispoziciji njeje.
 about-logging-some-elements-disabled = Protokolowanje je přez URL skonfigurowane, někotre konfiguraciske nastajenja k dispoziciji njejsu
 about-logging-info = Info:
@@ -27,6 +29,8 @@ about-logging-no-log-modules = Žadyn
 about-logging-no-log-file = Žadyn
 about-logging-logging-preset-selector-text = Přednastajenje za protokolowanje:
 about-logging-with-profiler-stacks-checkbox = Staplowe přesćěhanja za protokolowe zdźělenki zmóžnić
+about-logging-menu =
+    .title = Rozšěrjene nastajenja
 
 ## Logging presets
 

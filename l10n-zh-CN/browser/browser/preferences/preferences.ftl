@@ -357,6 +357,9 @@ download-choose-folder =
 download-always-ask-where =
     .label = 总是询问保存至何处
     .accesskey = A
+download-private-browsing-delete =
+    .label = 关闭所有隐私窗口时删除在隐私浏览中下载的文件
+    .accesskey = D
 applications-header = 应用程序
 applications-description = 选择 { -brand-short-name } 如何处理这些文件。
 applications-filter =
@@ -511,6 +514,8 @@ performance-default-content-process-count =
 ## General Section - Browsing
 
 browsing-title = 浏览
+browsing-group-label =
+    .aria-label = 浏览
 browsing-use-autoscroll =
     .label = 使用自动滚屏
     .accesskey = a
@@ -645,7 +650,13 @@ home-prefs-weather-header =
     .label = 天气
 home-prefs-weather-description = 速览今日天气预报
 home-prefs-weather-learn-more-link = 详细了解
-home-prefs-mission-message = 我们的赞助商可支持我们的使命，即建设更好的互联网
+home-prefs-trending-search-header =
+    .label = 热门搜索
+home-prefs-trending-search-description = 流行及常搜主题
+# "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
+home-prefs-support-firefox-header =
+    .label = 支持 { -brand-product-name }
+home-prefs-mission-message = 建设一个更好的互联网的使命，离不开我们赞助商的支持
 home-prefs-mission-message-learn-more-link = 了解其方式
 # Variables:
 #   $num (number) - Number of rows displayed
@@ -711,6 +722,9 @@ search-remove-engine =
 search-add-engine =
     .label = 添加
     .accesskey = A
+search-edit-engine =
+    .label = 编辑
+    .accesskey = E
 search-find-more-link = 寻找更多搜索引擎
 # This warning is displayed when the chosen keyword is already in use
 # ('Duplicate' is an adjective)
@@ -719,6 +733,10 @@ search-keyword-warning-title = 关键词重复
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = 您选择的关键词已用于“{ $name }”，请换一个。
 search-keyword-warning-bookmark = 您选择的关键词已用于某个书签，请换一个。
+# This warning is displayed when the chosen name is already in use.
+# Variables:
+#   $name (string) - Name of a search engine.
+edit-engine-name-warning-duplicate = 已有名为“{ $name }”的搜索引擎，请选择其他名称。
 remove-engine-confirmation = 您确定要移除此搜索引擎吗？
 remove-engine-remove = 移除
 remove-addon-engine-alert = 若要移除此搜索引擎，请先移除关联的附加组件。

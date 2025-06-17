@@ -107,9 +107,32 @@ fp-certerror-expired-what-can-you-do-body = Laitteesi kello on asetettu { DATETI
 # Variables:
 #   $error (string) - NSS error code string that specifies type of cert error. e.g. unknown issuer, invalid cert, etc.
 fp-cert-error-code = Virhekoodi: { $error }
+# Variables:
+#   $datetime (Date) - Current datetime.
+fp-datetime = { DATETIME($datetime, month: "short", year: "numeric", day: "numeric") } { DATETIME($datetime, timeStyle: "long") }
 fp-learn-more-about-secure-connection-failures = Lue lisää suojatun yhteyden virheistä
 fp-learn-more-about-cert-issues = Lue lisää tällaisista varmenneongelmista
 fp-learn-more-about-time-related-errors = Lue lisää aikaan liittyvien virheiden vianetsinnästä
+
+## Variables:
+##   $hostname (string) - Hostname of the website with cert error.
+
+cert-error-revoked-certificate = { -brand-short-name } esti vierailusi tälle sivustolle, koska sivustolle { $hostname } annettu varmenne on kumottu eikä siihen enää luoteta.
+cert-error-bad-signature = { -brand-short-name } esti vierailusi tälle sivustolle, koska sivustolle { $hostname } annetun varmenteen allekirjoitus ei ole kelvollinen.
+cert-error-key-pinning-failure = { -brand-short-name } esti vierailusi tälle sivustolle, koska sivustolle { $hostname } annettu varmenne käyttää erilaista julkista avainta kuin mitä odotettiin.
+cert-error-bad-der = { -brand-short-name } esti vierailusi tälle sivustolle, koska sivustolle { $hostname } annettua varmennetta ei ole koodattu oikein.
+cert-error-cert-not-in-name-space = { -brand-short-name } esti vierailusi tälle sivustolle, koska sivustolle { $hostname } annettu varmenne ei noudata sen myöntäneen varmenteen nimirajoituksia.
+cert-error-inadequate-cert-type = { -brand-short-name } esti vierailusi tälle sivustolle, koska sivustolle { $hostname } annettua varmennetta ei sallita käytettävän verkkopalvelimen toimesta.
+cert-error-path-len-constraint-invalid = { -brand-short-name } esti vierailusi tälle sivustolle, koska sivustolle { $hostname } annetulla varmenteella on liian monta välivarmennetta juurivarmenteen polussa.
+cert-error-invalid-key = { -brand-short-name } esti vierailusi tälle sivustolle, koska sivustolle { $hostname } annetussa varmenteessa on virheellinen avain. Todennäköisesti se on liian pieni ollakseen turvallinen.
+cert-error-unknown-critical-extension = { -brand-short-name } esti vierailusi tälle sivustolle, koska sivustolle { $hostname } annettu varmenne sisältää ei-tuetun kriittisen päätteen.
+cert-error-extension-value-invalid = { -brand-short-name } esti vierailusi tälle sivustolle, koska sivustolle { $hostname } annettu varmenne sisältää virheellisen laajennuksen.
+cert-error-untrusted-issuer = { -brand-short-name } esti vierailusi tälle sivustolle, koska sivustolle { $hostname } annetun varmenteen on myöntänyt varmentaja, johon ei enää luoteta.
+cert-error-untrusted-cert = { -brand-short-name } esti vierailusi tälle sivustolle, koska sivustolle { $hostname } annettu varmenne on merkitty epäluotettavaksi.
+cert-error-invalid-integer-encoding = { -brand-short-name } esti vierailusi tälle sivustolle, koska sivustolle { $hostname } annettu varmenne sisältää virheellisen kokonaisluvun koodauksen. Yleisiä syitä ovat negatiiviset sarjanumerot, negatiivinen RSA-moduuli ja tarpeettoman pitkät koodaukset.
+cert-error-unsupported-keyalg = { -brand-short-name } esti vierailusi tälle sivustolle, koska sivustolle { $hostname } annetulla varmenteella on ei-tuettu avaintyyppi.
+cert-error-issuer-no-longer-trusted = { -brand-short-name } esti vierailusi tälle sivustolle, koska sivuston { $hostname } varmenteen myöntäjään ei enää luoteta.
+cert-error-signature-algorithm-mismatch = { -brand-short-name } esti vierailusi tälle sivustolle, koska sivustolle { $hostname } annetun varmenteen allekirjoitusalgoritmi ei vastaa sen allekirjoituksen algoritmikenttää.
 
 ## Messages used for certificate error titles
 

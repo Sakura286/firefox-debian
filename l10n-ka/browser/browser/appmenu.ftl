@@ -27,6 +27,10 @@ appmenuitem-downloads =
     .label = ჩამოტვირთვები
 appmenuitem-passwords =
     .label = პაროლები
+appmenuitem-extensions-and-themes =
+    .label = გაფართოებები და თემები
+appmenuitem-extensions =
+    .label = გაფართოებები
 appmenuitem-addons-and-themes =
     .label = დამატებები და თემები
 appmenuitem-print =
@@ -271,7 +275,7 @@ appmenu-developer-tools-subheader = ბრაუზერის ხელსა�
 appmenu-developer-tools-extensions =
     .label = გაფართოებები შემმუშავებელთათვის
 appmenuitem-report-broken-site =
-    .label = საიტზე გაუმართაობის მოხსენება
+    .label = არეული საიტის მოხსენება
 
 ## Panel for privacy and security products
 

@@ -53,7 +53,7 @@ toolbar-context-menu-report-extension =
 # ("Menu Bar") and personalbarCmd ("Bookmarks Toolbar"), so they should
 # have different access keys.
 toolbar-context-menu-pin-to-overflow-menu =
-    .label = Zakači u dodatni izbornik
+    .label = Prikvači u dodatni izbornik
     .accesskey = Z
 toolbar-context-menu-auto-hide-downloads-button-2 =
     .label = Sakrij tipku kada je prazno (H)
@@ -61,6 +61,10 @@ toolbar-context-menu-auto-hide-downloads-button-2 =
 toolbar-context-menu-always-open-downloads-panel =
     .label = Prikaži ploču kada preuzimanje počne
     .accesskey = P
+# Label of checkbox menu item to toggle visibility of Extensions Button.
+toolbar-context-menu-always-show-extensions-button =
+    .label = Uvijek prikaži u alatnoj traci
+    .accesskey = U
 toolbar-context-menu-remove-from-toolbar =
     .label = Ukloni iz alatne trake
     .accesskey = r
@@ -73,7 +77,7 @@ toolbar-context-menu-view-customize-toolbar-2 =
 # This is only ever shown when toolbar-context-menu-pin-to-overflow-menu
 # is hidden, so they can share access keys.
 toolbar-context-menu-pin-to-toolbar =
-    .label = Prikači na alatnu traku
+    .label = Prikvači na alatnu traku
     .accesskey = P
 toolbar-context-menu-bookmarks-toolbar-always-show-2 =
     .label = Uvijek prikaži

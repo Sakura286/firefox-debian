@@ -361,6 +361,9 @@ download-choose-folder =
 download-always-ask-where =
     .label = Sempre perguntar onde salvar arquivos
     .accesskey = a
+download-private-browsing-delete =
+    .label = Excluir arquivos baixados na navegação privativa quando todas as janelas privativas forem fechadas
+    .accesskey = x
 applications-header = Aplicativos
 applications-description = Escolha o que o { -brand-short-name } deve fazer com os arquivos que você baixa e aplicativos que você usa ao navegar.
 applications-filter =
@@ -515,6 +518,8 @@ performance-default-content-process-count =
 ## General Section - Browsing
 
 browsing-title = Navegação
+browsing-group-label =
+    .aria-label = Navegação
 browsing-use-autoscroll =
     .label = Usar rolagem automática
     .accesskey = a
@@ -649,6 +654,12 @@ home-prefs-weather-header =
     .label = Tempo
 home-prefs-weather-description = Visão geral da previsão para hoje
 home-prefs-weather-learn-more-link = Saiba mais
+home-prefs-trending-search-header =
+    .label = Pesquisas em alta
+home-prefs-trending-search-description = Tópicos populares e pesquisados com frequência
+# "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
+home-prefs-support-firefox-header =
+    .label = Apoie o { -brand-product-name }
 home-prefs-mission-message = Nossos patrocinadores apoiam nossa missão de construir uma web melhor
 home-prefs-mission-message-learn-more-link = Descubra como
 # Variables:
@@ -719,6 +730,9 @@ search-remove-engine =
 search-add-engine =
     .label = Adicionar
     .accesskey = A
+search-edit-engine =
+    .label = Editar
+    .accesskey = E
 search-find-more-link = Procurar mais mecanismos de pesquisa
 # This warning is displayed when the chosen keyword is already in use
 # ('Duplicate' is an adjective)
@@ -727,6 +741,10 @@ search-keyword-warning-title = Atalho duplicado
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Este atalho já está sendo usado para o “{ $name }”. Escolha outro.
 search-keyword-warning-bookmark = Este atalho já está sendo usado em um favorito. Escolha outro.
+# This warning is displayed when the chosen name is already in use.
+# Variables:
+#   $name (string) - Name of a search engine.
+edit-engine-name-warning-duplicate = Já existe um mecanismo de pesquisa com o nome “{ $name }”. Escolha outro nome.
 remove-engine-confirmation = Tem certeza que quer remover este mecanismo de pesquisa?
 remove-engine-remove = Remover
 remove-addon-engine-alert = Para remover este mecanismo de pesquisa, remova a extensão associada.

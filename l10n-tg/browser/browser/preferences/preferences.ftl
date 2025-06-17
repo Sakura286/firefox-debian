@@ -361,6 +361,9 @@ download-choose-folder =
 download-always-ask-where =
     .label = Ҳамеша аз шумо пурсида мешавад, ки файлҳо дар куҷо нигоҳ дошта мешаванд
     .accesskey = Ҳ
+download-private-browsing-delete =
+    .label = Нест кардани файлҳои боргиришуда дар реҷаи «Тамошобинии хусусӣ» пас аз он, ки ҳамаи равзанаҳои хусусӣ пӯшида мешаванд
+    .accesskey = Н
 applications-header = Барномаҳо
 applications-description = Интихоб кунед, ки чӣ тавр браузери «{ -brand-short-name }» файлҳоеро, ки шумо аз сомонаҳо боргирӣ мекунед коркард менамояд ё барномаҳоеро, ки шумо ҳангоми тамошобинӣ истифода мебаред ба кор медарорад.
 applications-filter =
@@ -514,6 +517,8 @@ performance-default-content-process-count =
 ## General Section - Browsing
 
 browsing-title = Тамошобинӣ
+browsing-group-label =
+    .aria-label = Тамошобинӣ
 browsing-use-autoscroll =
     .label = Истифодаи варақзании худкор
     .accesskey = И
@@ -648,6 +653,12 @@ home-prefs-weather-header =
     .label = Обу ҳаво
 home-prefs-weather-description = Ҳолати обу ҳаво барои имрӯз
 home-prefs-weather-learn-more-link = Маълумоти бештар
+home-prefs-trending-search-header =
+    .label = Ҷустуҷӯҳои ҳавасангез
+home-prefs-trending-search-description = Мавзуъҳои маъмул ва ҷустуҷӯшавандаи такрорӣ
+# "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
+home-prefs-support-firefox-header =
+    .label = Дастгирӣ кардани «{ -brand-product-name }»
 home-prefs-mission-message = Сарпарастони мо рисолати моро барои ташкили таҷрибаи беҳтарини Интернет дастгирӣ менамоянд
 home-prefs-mission-message-learn-more-link = Бифаҳмед, ки чӣ тавр
 # Variables:
@@ -718,6 +729,9 @@ search-remove-engine =
 search-add-engine =
     .label = Илова кардан
     .accesskey = И
+search-edit-engine =
+    .label = Таҳрир кардан
+    .accesskey = Т
 search-find-more-link = Ёфтани низомҳои ҷустуҷӯии бештар
 # This warning is displayed when the chosen keyword is already in use
 # ('Duplicate' is an adjective)
@@ -726,6 +740,10 @@ search-keyword-warning-title = Калимаи калидии такрорӣ
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Шумо калимаи калидиеро интихоб кардед, ки айни замон аз ҷониби «{ $name }» истифода мешавад. Лутфан калимаи дигареро интихоб кунед.
 search-keyword-warning-bookmark = Шумо калимаи калидиеро интихоб кардед, ки айни замон аз ҷониби хатбарак истифода мешавад. Лутфан калимаи дигареро интихоб кунед.
+# This warning is displayed when the chosen name is already in use.
+# Variables:
+#   $name (string) - Name of a search engine.
+edit-engine-name-warning-duplicate = Низоми ҷустуҷӯӣ бо чунин ном «{ $name }» аллакай вуҷуд дорад. Лутфан, номи дигареро интихоб кунед.
 remove-engine-confirmation = Шумо мутмаин ҳастед, ки мехоҳед ин низоми ҷустуҷӯиро тоза намоед?
 remove-engine-remove = Тоза кардан
 remove-addon-engine-alert = Барои тоза кардани ин низоми ҷустуҷӯӣ, ҷузъи иловагии алоқамандро тоза намоед.

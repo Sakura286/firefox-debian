@@ -312,12 +312,6 @@ addon-options-button =
     .aria-label = დამატებითი პარამეტრები
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
-discopane-intro2 =
-    გაფართოებებითა და გაფორმებებით შეგიძლიათ მეტად მოირგოთ { -brand-product-name }. საშუალებას გაძლევთ, გააუმჯობესოთ პირადულობა,
-    შედეგიანობა, მასალებით სარგებლობა, შეამკოთ { -brand-product-name } სურვილისამებრ და გააკეთოთ უამრავი რამ. ეს მცირე პროგრამები უმეტესად გარეშე პირების შექმნილია. იხილეთ მათგან საუკეთესო, რომელთაც  <a data-l10n-name="learn-more-trigger">გთავაზობთ</a> { -brand-product-name }
-    მათი გამორჩეულობის გამო უსაფრთხოების, წარმადობისა და შესაძლებლობების კუთხით.
-# Explanatory introduction to the list of recommended add-ons. The action word
-# ("recommends") in the final sentence is a link to external documentation.
 # We hard code "Firefox" because we do not want to imply that a Firefox fork is
 # making this recommendation.
 discopane-intro3 =
@@ -453,8 +447,6 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = მოცემული გაფართოება შემოწმებულია და აკმაყოფილებს უსაფრთხოებისა და წარმადობის სათანადო მოთხოვნებს.
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = { -brand-product-name } მხოლოდ იმ გაფართოებებს გირჩევთ, რომლებიც აკმაყოფილებს უსაფრთხოებისა და წარმადობის მაღალ მოთხოვნებს.
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
@@ -466,8 +458,6 @@ addon-badge-line4 =
 # like the words "our" or "we".
 addon-badge-verified4 =
     .title = მოცემული გაფართოება შემოწმებულია და აკმაყოფილებს უსაფრთხოებისა და წარმადობის სათანადო მოთხოვნებს
-addon-badge-verified3 =
-    .title = მოცემული გაფართოება შემოწმებულია და აკმაყოფილებს უსაფრთხოებისა და წარმადობის სათანადო მოთხოვნებს.
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
 # organisation other than Mozilla or the Firefox team are making the
@@ -510,6 +500,9 @@ shortcuts-heading = გაფართოებების ღილაკე�
 default-heading-search-label = სხვა დამატებების მონახვა
 addons-heading-search-input =
     .placeholder = addons.mozilla.org საიტზე მოძიება
+addons-heading-search-button =
+    .title = addons.mozilla.org საიტზე ძიება
+    .aria-label = addons.mozilla.org საიტზე ძიება
 addon-page-options-button =
     .title = ხელსაწყოები ყველა დამატებისთვის
 
@@ -575,3 +568,33 @@ addon-permissions-required-data-collection = მნიშვნელოვა�
 addon-permissions-optional-data-collection = უმნიშვნელო მონაცემთა აღრიცხვა:
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = ნებართვები და მონაცემები
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = იყენებს გაფართოება { $extensionName }
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+mlmodel-about-inference = { -brand-short-name } იყენებს გვერდისთვის about:inference
+mlmodel-link-preview = { -brand-short-name } იყენებს ბმულების შეთვალიერებისას საკვანძო საკითხების გამოსაყოფად.
+mlmodel-pdfjs = { -brand-short-name } იყენებს PDF-ში ჩასასმელ სურათზე დართული წარწერის შესაქმნელად
+mlmodel-smart-tab-topic-engine = { -brand-short-name } იყენებს თქვენი ჩანართების ჯგუფებისთვის სახელების შემოსათავაზებლად
+mlmodel-smart-tab-embedding-engine = { -brand-short-name } იყენებს ჩანართების ჯგუფებში დასამატებელი ჩანართების შემოსათავაზებლად
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = მოწყობილობაზე გაშვებული AI
+addon-category-mlmodel-title =
+    .title = მოწყობილობაზე გაშვებული AI
+mlmodel-heading = მოწყობილობაზე გაშვებული AI-მოდელების მართვა
+mlmodel-description = { -brand-short-name } ზოგიერთი შესაძლებლობისა თუ გაფართოების მუშაობისთვის იყენებს ხელოვნური ინტელექტის მოდელებს, რომლებიც ადგილობრივადაა განთავსებული თქვენს მოწყობილობაზე. ამგვარი მიდგომა უზრუნველყოფს პირადულობის დაცვას და ხშირ შემთხვევაში ზრდის კიდეც წარმადობას. <a data-l10n-name="learn-more">ვრცლად</a>
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = მოცილება
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = ფაილის მოცულობა
+mlmodel-addon-detail-last-used-label = ბოლო გამოყენება
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = მომხმარებელი
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = მოდელის ბარათი
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = გაიხსნას Hugging Face

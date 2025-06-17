@@ -149,9 +149,7 @@ main-context-menu-save-link-to-pocket =
     .label = שמירת קישור אל { -pocket-brand-name }
     .accesskey = מ
 
-## The access keys for "Copy Link" and "Copy Email Address"
-## should be the same if possible; the two context menu items
-## are mutually exclusive.
+##
 
 main-context-menu-copy-email =
     .label = העתקת כתובת דוא״ל
@@ -161,6 +159,9 @@ main-context-menu-copy-phone =
     .accesskey = ה
 main-context-menu-copy-link-simple =
     .label = העתקת קישור
+    .accesskey = ה
+main-context-menu-preview-link =
+    .label = תצוגה מקדימה לקישור
     .accesskey = ה
 # "Copy Clean Link" means that Firefox will remove things from the link you
 # copied, like items that identify you for advertising purposes, and other items

@@ -361,6 +361,9 @@ download-choose-folder =
 download-always-ask-where =
     .label = ფაილების შენახვისას ადგილმდებარეობის ყოველ ჯერზე მითითება
     .accesskey = ყ
+download-private-browsing-delete =
+    .label = პირადი თვალიერებისას ჩამოტვირთული ფაილების წაშლა ყველა პირადი ფანჯრის დახურვისას
+    .accesskey = წ
 applications-header = პროგრამები
 applications-description = აირჩიეთ, როგორ მოეპყრას { -brand-short-name } ინტერნეტიდან ჩამოტვირთულ ფაილებს ან იმ პროგრამებს, რომელთაც გვერდების მონახულებისას იყენებთ.
 applications-filter =
@@ -515,6 +518,8 @@ performance-default-content-process-count =
 ## General Section - Browsing
 
 browsing-title = გვერდების მონახულება
+browsing-group-label =
+    .aria-label = გვერდების მონახულება
 browsing-use-autoscroll =
     .label = თვითგადაადგილების გამოყენება
     .accesskey = თ
@@ -649,6 +654,12 @@ home-prefs-weather-header =
     .label = ამინდი
 home-prefs-weather-description = მოსალოდნელი ამინდისთვის თვალის შევლება
 home-prefs-weather-learn-more-link = ვრცლად
+home-prefs-trending-search-header =
+    .label = ხშირად მოძიებული
+home-prefs-trending-search-description = ფართოდ გავრცელებული და ხშირად მოძიებული
+# "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
+home-prefs-support-firefox-header =
+    .label = შეეწიეთ – { -brand-product-name }
 home-prefs-mission-message = ჩვენი დამკვეთები მხარს უჭერენ ჩვენს მიზანს უკეთესი ვებსივრცის ჩამოსაყალიბებლად
 home-prefs-mission-message-learn-more-link = იხილეთ, როგორ
 # Variables:
@@ -719,6 +730,9 @@ search-remove-engine =
 search-add-engine =
     .label = დამატება
     .accesskey = ტ
+search-edit-engine =
+    .label = ჩასწორება
+    .accesskey = წ
 search-find-more-link = სხვა საძიებო სისტემების მონახვა
 # This warning is displayed when the chosen keyword is already in use
 # ('Duplicate' is an adjective)
@@ -727,6 +741,10 @@ search-keyword-warning-title = საკვანძო სიტყვა უ�
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = თქვენ მიერ შერჩეულ საკვანძო სიტყვას უკვე იყენებს "{ $name }". გთხოვთ, შეარჩიოთ სხვა.
 search-keyword-warning-bookmark = თქვენ მიერ შერჩეულ საკვანძო სიტყვას უკვე იყენებს სანიშნი. გთხოვთ, შეარჩიოთ სხვა.
+# This warning is displayed when the chosen name is already in use.
+# Variables:
+#   $name (string) - Name of a search engine.
+edit-engine-name-warning-duplicate = საძიებო უკვე არსებობს სახელით „{ $name }“. გთხოვთ, აირჩიოთ სხვა სახელი.
 remove-engine-confirmation = ნამდვილად გსურთ ამ საძიებოს მოცილება?
 remove-engine-remove = მოცილება
 remove-addon-engine-alert = ამ საძიებო სისტემის მოსაცილებლად მოაცილეთ შესაბამისი დამატება.

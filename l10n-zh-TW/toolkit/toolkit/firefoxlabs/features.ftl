@@ -47,3 +47,7 @@ experimental-features-link-previews-description-no-ai =
         [macos] 要在點擊連結前就先了解網頁內容，請將滑鼠游標移到該鏈結上，按下 Shift (⇧) + Option (⌥) 或 Alt。預覽資訊可能會包含標題、閱讀時間長度等等。<a data-l10n-name="connect">提供意見回饋</a>
        *[other] 要在點擊連結前就先了解網頁內容，請將滑鼠游標移到該鏈結上，按下 Shift + Alt。預覽資訊可能會包含標題、閱讀時間長度等等。<a data-l10n-name="connect">提供意見回饋</a>
     }
+# New Tab Sections with follow and block
+experimental-features-newtab-sections-follow-block =
+    .label = 主題區段與關注/封鎖新分頁文章
+experimental-features-newtab-sections-follow-block-description = 將「新分頁」頁面中的文章整理成不同主題區塊（體育、美食、娛樂等），讓您獲得更有條理的上網體驗。使用全新的關注或封鎖元件來自訂您要看到的內容。<a data-l10n-name="connect">分享意見回饋</a>

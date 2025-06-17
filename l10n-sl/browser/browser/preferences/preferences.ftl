@@ -367,6 +367,9 @@ download-choose-folder =
 download-always-ask-where =
     .label = Vedno vprašaj, kam shraniti datoteko
     .accesskey = v
+download-private-browsing-delete =
+    .label = Izbriši datoteke, prenesene v zasebnem brskanju, ko se zaprejo vsa zasebna okna
+    .accesskey = I
 applications-header = Programi
 applications-description = Izberite, kako naj { -brand-short-name } ravna z datotekami, ki jih prenesete s spleta, ter aplikacijami, ki jih uporabljate med brskanjem.
 applications-filter =
@@ -521,6 +524,8 @@ performance-default-content-process-count =
 ## General Section - Browsing
 
 browsing-title = Brskanje
+browsing-group-label =
+    .aria-label = Brskanje
 browsing-use-autoscroll =
     .label = Uporabljaj samodrsenje
     .accesskey = a
@@ -655,6 +660,12 @@ home-prefs-weather-header =
     .label = Vreme
 home-prefs-weather-description = Kratek pogled na današnjo napoved
 home-prefs-weather-learn-more-link = Več o tem
+home-prefs-trending-search-header =
+    .label = Trenutno iskano
+home-prefs-trending-search-description = Priljubljene in pogosto iskane teme
+# "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
+home-prefs-support-firefox-header =
+    .label = Podprite { -brand-product-name(sklon: "tozilnik") }
 home-prefs-mission-message = Naši sponzorji podpirajo naše poslanstvo ustvarjanja boljšega spleta
 home-prefs-mission-message-learn-more-link = Spoznajte, kako
 # Variables:
@@ -727,6 +738,9 @@ search-remove-engine =
 search-add-engine =
     .label = Dodaj
     .accesskey = D
+search-edit-engine =
+    .label = Uredi
+    .accesskey = U
 search-find-more-link = Najdi več iskalnikov
 # This warning is displayed when the chosen keyword is already in use
 # ('Duplicate' is an adjective)
@@ -735,6 +749,10 @@ search-keyword-warning-title = Podvojena ključna beseda
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Izbrali ste ključno besedo, ki jo trenutno uporablja "{ $name }". Prosim, izberite drugo.
 search-keyword-warning-bookmark = Izbrali ste ključno besedo, ki jo trenutno uporablja zaznamek. Prosim, izberite drugo.
+# This warning is displayed when the chosen name is already in use.
+# Variables:
+#   $name (string) - Name of a search engine.
+edit-engine-name-warning-duplicate = Iskalnik z imenom "{ $name }" že obstaja. Izberite drugačno ime.
 remove-engine-confirmation = Ali ste prepričani, da želite odstraniti ta iskalnik?
 remove-engine-remove = Odstrani
 remove-addon-engine-alert = Za odstranitev tega iskalnika odstranite z njim povezan dodatek.
@@ -1401,7 +1419,7 @@ addon-recommendations-description = Prejemajte priporočila za razširitve, ki b
 # or builds with no Telemetry support available.
 collection-health-report-disabled2 = Pošiljanje podatkov je za to nastavitev graditve onemogočeno.
 collection-backlogged-crash-reports2 =
-    .label = Samodejno pošlji poročila o sesutjih
+    .label = Samodejno pošiljaj poročila o sesutjih
     .accesskey = č
 collection-backlogged-crash-reports-description = To { -vendor-short-name(sklon: "dajalnik") } omogoča ugotoviti vzroke težav z brskalnikom in jih odpraviti. Poročila lahko vključujejo osebne ali občutljive podatke.
 addon-recommendations =

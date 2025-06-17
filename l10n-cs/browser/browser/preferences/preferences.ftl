@@ -428,6 +428,9 @@ download-choose-folder =
 download-always-ask-where =
     .label = U každého souboru se zeptat, kam ho uložit
     .accesskey = a
+download-private-browsing-delete =
+    .label = Smazat soubory stažené v anonymním prohlížení při zavření všech anonymních oken
+    .accesskey = S
 applications-header = Aplikace
 applications-description = Co má { -brand-short-name } dělat se staženými soubory, nebo s aplikacemi, které používáte při prohlížení?
 applications-filter =
@@ -632,6 +635,8 @@ performance-default-content-process-count =
 ## General Section - Browsing
 
 browsing-title = Prohlížení
+browsing-group-label =
+    .aria-label = Prohlížení
 browsing-use-autoscroll =
     .label = Použít automatické posouvání
     .accesskey = a
@@ -774,6 +779,16 @@ home-prefs-weather-header =
     .label = Počasí
 home-prefs-weather-description = Přehled dnešní předpovědi
 home-prefs-weather-learn-more-link = Zjistit více
+home-prefs-trending-search-header =
+    .label = Trendy ve vyhledávání
+home-prefs-trending-search-description = Populární a často vyhledávaná témata
+# "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
+home-prefs-support-firefox-header =
+    .label =
+        { -brand-product-name.case-status ->
+            [with-cases] Podpořte { -brand-product-name(case: "acc") }
+           *[no-cases] Podpořte aplikaci { -brand-product-name }
+        }
 home-prefs-mission-message = Naši sponzoři podporují naši misi budovat lepší web
 home-prefs-mission-message-learn-more-link = Zjistěte jak
 # Variables:
@@ -849,6 +864,9 @@ search-remove-engine =
 search-add-engine =
     .label = Přidat
     .accesskey = P
+search-edit-engine =
+    .label = Upravit
+    .accesskey = U
 search-find-more-link = Přidat další vyhledávače
 # This warning is displayed when the chosen keyword is already in use
 # ('Duplicate' is an adjective)
@@ -857,6 +875,10 @@ search-keyword-warning-title = Použité klíčové slovo
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Zvolili jste klíčové slovo, které už je použito pro „{ $name }“. Zvolte prosím jiné.
 search-keyword-warning-bookmark = Zvolili jste klíčové slovo, které už je použito pro záložku. Zvolte prosím jiné.
+# This warning is displayed when the chosen name is already in use.
+# Variables:
+#   $name (string) - Name of a search engine.
+edit-engine-name-warning-duplicate = Vyhledávač s názvem „{ $name }“ už existuje. Zvolte prosím jiný název.
 remove-engine-confirmation = Opravdu chcete odstranit tento vyhledávač?
 remove-engine-remove = Odebrat
 remove-addon-engine-alert = Chcete-li tento vyhledávač odstranit, odstraňte související doplněk.
@@ -953,7 +975,7 @@ prefs-syncing-button =
 
 ## The list of things currently syncing.
 
-sync-syncing-across-devices-heading = Synchronizujete tyto položky ve všech připojených zařízeních:
+sync-syncing-across-devices-heading = Tyto položky synchronizujete ve všech připojených zařízeních:
 sync-currently-syncing-bookmarks = Záložky
 sync-currently-syncing-history = Historie
 sync-currently-syncing-tabs = Otevřené panely

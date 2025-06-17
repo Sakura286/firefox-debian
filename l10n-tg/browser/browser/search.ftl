@@ -49,14 +49,21 @@ install-search-engine = «{ $engineName }»-ро ҳамчун низоми ҷу�
 install-search-engine-add = Илова кардан
 install-search-engine-no = Не
 
-## These strings are used for the add engine dialog when adding a custom search engine
-## in settings or when adding an HTML form as a search engine.
+## The following strings are used as input labels.
 
 add-engine-window =
     .title = Илова кардани низоми ҷустуҷӯӣ
     .style = min-width: 32em;
+edit-engine-window =
+    .title = Таҳрир кардани низоми ҷустуҷӯӣ
+    .style = min-width: 32em;
 add-engine-button = Илова кардани низоми ҷустуҷӯии фармоишӣ
 add-engine-name = Номи низоми ҷустуҷӯӣ
+add-engine-url2 = Нишонии «URL» бо «%s» дар ҷойи вожаи ҷустуҷӯӣ
+add-engine-keyword2 = Калимаи калидӣ (интихобӣ)
+# POST and GET refer to the HTTP methods.
+add-engine-post-data = Маълумоти «POST» бо «%s» дар ҷойи вожаи ҷустуҷӯӣ (барои «GET» холӣ монед)
+add-engine-suggest-url = Нишонии «URL»-ро бо «%s» дар ҷойи вожаи ҷустуҷӯӣ пешниҳод мекунад (интихобӣ)
 add-engine-keyword = Калимаи калидӣ
 add-engine-url = Нишонии URL-и низоми ҷустуҷӯӣ, ба ҷойи вожаи ҷустуҷӯӣ аз %s истифода баред
 add-engine-dialog =
@@ -64,3 +71,40 @@ add-engine-dialog =
     .buttonaccesskeyaccept = И
 engine-name-exists = Низоми ҷустуҷӯӣ бо чунин ном аллакай вуҷуд дорад
 engine-keyword-exists = Низоми ҷустуҷӯӣ бо чунин калимаи калидӣ аллакай вуҷуд дорад
+
+## The following placeholders are shown in the inputs when adding a new engine.
+
+add-engine-name-placeholder =
+    .placeholder = барои мисол, Шабакаи барномасозони «Mozilla»
+add-engine-url-placeholder =
+    .placeholder = барои мисол, https://developer.mozilla.com/search?q=%s
+add-engine-keyword-placeholder =
+    .placeholder = барои мисол, @mdn
+
+## The following strings are used as error messages.
+
+add-engine-keyword-exists = Ин калимаи калидӣ аллакай истифода мешавад. Калимаи дигареро кӯшиш кунед.
+add-engine-name-exists = Ин ном аллакай истифода мешавад. Лутфан, номи дигареро кӯшиш кунед.
+add-engine-no-name = Лутфан, номеро илова кунед.
+add-engine-no-url = Лутфан, нишонии «URL»-ро ворид кунед.
+add-engine-invalid-url = Чунин ба назар мерасад, ки ин нишонии «URL» нодуруст аст. Лутфан, онро санҷед ва аз нав кӯшиш намоед.
+add-engine-invalid-protocol = Чунин ба назар мерасад, ки ин нишонии «URL» нодуруст аст. Лутфан, нишонии «URL»-ро истифода баред, ки бо «http» ё «https» сар мешавад.
+# This error is shown when the user typed URL is missing %s.
+add-engine-missing-terms-url = Кӯшиш кунед, ки «%s» ба ҷойи вожаи ҷустуҷӯӣ ҷойгир намоед.
+# This error is shown when the user typed post data is missing %s.
+add-engine-missing-terms-post-data = Кӯшиш кунед, ки «%s» ба ҷойи вожаи ҷустуҷӯӣ ҷойгир намоед.
+
+## The following strings are used as labels for the dialog's buttons.
+
+# buttonlabelextra1 is the label of a button to open the advanced section
+# of the dialog.
+add-engine-dialog2 =
+    .buttonlabelaccept = Илова кардани низоми ҷустуҷӯӣ
+    .buttonaccesskeyaccept = И
+    .buttonlabelextra1 = Иловагӣ
+# buttonlabelextra1 is the label of a button to open the advanced section
+# of the dialog.
+edit-engine-dialog =
+    .buttonlabelaccept = Нигоҳ доштани низоми ҷустуҷӯӣ
+    .buttonaccesskeyaccept = Н
+    .buttonlabelextra1 = Иловагӣ

@@ -149,9 +149,7 @@ main-context-menu-save-link-to-pocket =
     .label = Gardar ligazón en { -pocket-brand-name }
     .accesskey = G
 
-## The access keys for "Copy Link" and "Copy Email Address"
-## should be the same if possible; the two context menu items
-## are mutually exclusive.
+##
 
 main-context-menu-copy-email =
     .label = Copiar correo electrónico
@@ -323,6 +321,9 @@ main-context-menu-manage-passwords =
 main-context-menu-keyword =
     .label = Engadir unha palabra clave para esta busca…
     .accesskey = b
+main-context-menu-add-engine =
+    .label = Engadir buscador
+    .accesskey = s
 main-context-menu-link-send-to-device =
     .label = Enviar a ligazón ao dispositivo
     .accesskey = n

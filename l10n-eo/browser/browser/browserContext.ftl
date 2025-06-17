@@ -149,9 +149,7 @@ main-context-menu-save-link-to-pocket =
     .label = Konservi ligilon en { -pocket-brand-name }
     .accesskey = l
 
-## The access keys for "Copy Link" and "Copy Email Address"
-## should be the same if possible; the two context menu items
-## are mutually exclusive.
+##
 
 main-context-menu-copy-email =
     .label = Kopii retpoŝtan adreson
@@ -161,6 +159,9 @@ main-context-menu-copy-phone =
     .accesskey = t
 main-context-menu-copy-link-simple =
     .label = Kopii ligilon
+    .accesskey = l
+main-context-menu-preview-link =
+    .label = Antaŭvidi ligilon
     .accesskey = l
 # "Copy Clean Link" means that Firefox will remove things from the link you
 # copied, like items that identify you for advertising purposes, and other items

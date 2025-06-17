@@ -364,6 +364,9 @@ download-choose-folder =
 download-always-ask-where =
     .label = Всегда выдавать запрос на сохранение файлов
     .accesskey = е
+download-private-browsing-delete =
+    .label = Удалять файлы, загруженные в приватном режиме, когда все приватные окна закрыты
+    .accesskey = В
 applications-header = Приложения
 applications-description = Выберите, как { -brand-short-name } будет обрабатывать файлы, загружаемые из Интернета, или приложения, используемые при работе в Интернете.
 applications-filter =
@@ -518,6 +521,8 @@ performance-default-content-process-count =
 ## General Section - Browsing
 
 browsing-title = Просмотр сети
+browsing-group-label =
+    .aria-label = Просмотр сайтов
 browsing-use-autoscroll =
     .label = Использовать автоматическую прокрутку
     .accesskey = а
@@ -652,6 +657,12 @@ home-prefs-weather-header =
     .label = Погода
 home-prefs-weather-description = Краткий прогноз на сегодня
 home-prefs-weather-learn-more-link = Подробнее
+home-prefs-trending-search-header =
+    .label = Популярные поисковые запросы
+home-prefs-trending-search-description = Популярные и часто запрашиваемые темы
+# "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
+home-prefs-support-firefox-header =
+    .label = Поддержите { -brand-product-name }
 home-prefs-mission-message = Наши спонсоры поддерживают нашу миссию по построению лучшего Интернета
 home-prefs-mission-message-learn-more-link = Узнать как
 # Variables:
@@ -723,6 +734,9 @@ search-remove-engine =
 search-add-engine =
     .label = Добавить
     .accesskey = в
+search-edit-engine =
+    .label = Изменить
+    .accesskey = У
 search-find-more-link = Найти другие поисковые системы
 # This warning is displayed when the chosen keyword is already in use
 # ('Duplicate' is an adjective)
@@ -731,6 +745,10 @@ search-keyword-warning-title = Ключевое слово уже использ
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Выбранное ключевое слово уже используется «{ $name }». Пожалуйста, выберите другое.
 search-keyword-warning-bookmark = Выбранное ключевое слово уже используется одной из закладок. Пожалуйста, выберите другое.
+# This warning is displayed when the chosen name is already in use.
+# Variables:
+#   $name (string) - Name of a search engine.
+edit-engine-name-warning-duplicate = Поисковая система с именем «{ $name }» уже существует. Пожалуйста, выберите другое имя.
 remove-engine-confirmation = Вы уверены, что хотите удалить эту поисковую систему?
 remove-engine-remove = Удалить
 remove-addon-engine-alert = Чтобы удалить эту поисковую систему, удалите связанное с ней дополнение.

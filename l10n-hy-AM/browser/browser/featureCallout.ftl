@@ -71,9 +71,13 @@ split-dismiss-button-default-label =
 
 bookmarks-toolbar-callout-1-primary-button-label = Ավելացնել Էջանիշ
 bookmarks-toolbar-callout-1-secondary-button-label = Ոչ, շնորհակալ եմ
+# Visible if user adds a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2a-title = Հեշտությամբ ավելացրեք ավելի շատ էջանիշներ
 bookmarks-toolbar-callout-2a-primary-button-label = Հասկացա
 # Reverts the bookmarks toolbar to the default setting
 bookmarks-toolbar-callout-2a-secondary-button-label = Թաքցնել գործիքաշերտը
+# Visible if user declines to add a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2b-title = Բաց պահե՞լ էջանիշների գործիքագոտին:
 bookmarks-toolbar-callout-2b-primary-button-label = Բաց պահել
 # Reverts the bookmarks toolbar to the default setting
 bookmarks-toolbar-callout-2b-secondary-button-label = Ոչ, շնորհակալ եմ
@@ -81,6 +85,8 @@ bookmarks-toolbar-callout-2b-secondary-button-label = Ոչ, շնորհակալ �
 ## Perplexity callout strings
 
 perplexity-callout-theme-1-title = Անմիջապես ճիշտ պատասխանն է պետք՞։
+perplexity-callout-secondary-label-1 = Բաց թողնել
+perplexity-callout-secondary-label-2 = Հասկացա
 
 ## Sidebar Strings
 
@@ -90,6 +96,7 @@ sidebar-button-callout-vertical-tabs = Ձեր ներդիրները ցուցադ�
 
 ## Sidebar Vertical Tabs Strings
 
+vertical-tabs-callout-1-title = Ծանրաբեռնվա՞ծ եք չափազանց շատ ներդիրներով։
 vertical-tabs-callout-1-subtitle = Փորձեք մեր նոր ուղղահայաց ներդիրների դասավորությունը՝ ձեր ներդիրների ցանկը արագ սկանավորելու համար: Վաղ փորձարկողները հայտնում են, որ այս դասավորությունը օգնում է նրանց ավելի կազմակերպված զգալ: Անցեք ցանկացած ժամանակ:
 vertical-tabs-callout-1-cta-button = Փորձեք ուղղահայաց ներդիրները
 vertical-tabs-callout-2-cta-button = Փորձել հիմա
@@ -128,6 +135,10 @@ sidebar-callout-survey-none-of-above = Վերը նշվածներից ոչ մեկ
 sidebar-callout-survey-submit = Ուղարկել
 sidebar-callout-survey-thank-you = Շնորհակալությո՜ւն Ձեր արձագանքի համար:
 sidebar-genai-survey-satisfaction-question = Որքա՞ն գոհ եք կողագոտու ԱԲ չաթբոտի հասանելիությունից:
+unified-search-callout-title = Փոխարկել որոնիչների միջև
+unified-search-callout-subtitle = Ընտրեք, թե ինչն է լավ ձեր հատկորոշած որոնման համար:
 unified-search-callout-primary-label = Հաջորդը
 unified-search-callout-secondary-label = Բաց թողնել
 unified-search-engines-callout-title = Որոնել դյուրանցումով
+unified-search-engines-callout-subtitle = “@”-ից հետո մուտքագրեք հիմնաբառը՝ պատմությունում, էջանիշերում, ներդիրներում կամ այլ որոնիչով որոնելու համար:
+unified-search-engines-callout-primary-label = Հասկացա

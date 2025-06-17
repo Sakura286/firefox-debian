@@ -15,6 +15,8 @@ about-logging-set-log-file = 设置日志文件
 about-logging-set-log-modules = 设置日志模块
 about-logging-start-logging = 开始记录日志
 about-logging-stop-logging = 停止记录日志
+about-logging-copy-as-url = 将当前设置复制为 URL
+about-logging-url-copied = 已将日志记录设置作为预设 URL 复制到剪贴板
 about-logging-buttons-disabled = 已通过环境变量配置日志记录，动态配置不可用。
 about-logging-some-elements-disabled = 已通过 URL 配置日志记录，部分配置选项不可用
 about-logging-info = 信息：
@@ -27,6 +29,8 @@ about-logging-no-log-modules = 无
 about-logging-no-log-file = 无
 about-logging-logging-preset-selector-text = 日志预设置：
 about-logging-with-profiler-stacks-checkbox = 启用日志消息的堆栈跟踪
+about-logging-menu =
+    .title = 高级选项
 
 ## Logging presets
 

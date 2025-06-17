@@ -192,6 +192,8 @@ newtab-label-sponsored-by = Sponsa av { $sponsor }
 #   $source (string) - The name of a company or their domain
 #   $timeToRead (number) - The estimated number of minutes to read this story
 newtab-label-source-read-time = { $source } · { $timeToRead } min
+# This string is used under fixed size ads to indicate sponsored content
+newtab-label-sponsored-fixed = Sponsa
 
 ## Section Menu: These strings are displayed in the section context menu and are
 ## meant as a call to action for the given section.
@@ -558,3 +560,9 @@ newtab-report-content-spam-misleading =
     .label = Spam eller villeiande
 newtab-report-cancel = Avbryt
 newtab-report-submit = Send inn
+newtab-toast-thanks-for-reporting =
+    .message = Takk for at du rapporterte dette.
+
+## Strings for trending searches
+
+newtab-trending-searches-learn-more = Les meir

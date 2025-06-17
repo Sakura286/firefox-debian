@@ -361,6 +361,7 @@ quickactions-print2 = Moullañ ar bajenn
 quickactions-cmd-print = moullañ
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Enrollañ ar bajenn evel PDF
+quickactions-cmd-savepdf2 = pdf, enrollañ ar bajenn
 quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Digeriñ ur prenestr prevez
@@ -1152,10 +1153,6 @@ popup-notification-xpinstall-prompt-block-url = Gwelet ar munudoù
 # Note: Access key is set to p to match "private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox2 =
     .label = Aotren an askouezhioù da vezañ lañset er prenestroù merdeiñ prevez
-    .accesskey = p
-# Note: Access key is set to P to match "Private" in the corresponding localized label.
-popup-notification-addon-privatebrowsing-checkbox =
-    .label = Lañsañ en ur prenestr prevez
     .accesskey = p
 
 ## Pop-up warning

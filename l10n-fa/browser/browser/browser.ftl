@@ -78,6 +78,38 @@ browser-main-window-titles =
     .data-content-title-private = مرور خصوصی { $content-title } — { -brand-full-name }
     .data-content-title-default-with-profile = { $content-title } — { $profile-name } — { -brand-full-name }
     .data-content-title-private-with-profile = مرور خصوصی { $content-title } — { $profile-name } — { -brand-full-name }
+# These are the default window titles on macOS.
+# .data-title-default and .data-title-private are used when the web content
+# opened has no title:
+#
+#
+# "default" - "Mozilla Firefox"
+# "private" - "Mozilla Firefox — (Private Browsing)"
+#
+# .data-content-title-default and .data-content-title-private are for use when
+# there *is* a content title.
+# Do not use the brand name in these, as we do on non-macOS.
+#
+# .data-title-default-with-profile, .data-title-private-with-profile,
+# .data-content-title-default-with-profile,
+# .data-content-title-private-with-profile are used when there a
+# SelectableProfileService.current profile exists.
+#
+# Also note the other subtle difference here: we use a `-` to separate the
+# brand name from `(Private Browsing)`, which does not happen on other OSes.
+#
+# Variables:
+#  $content-title (String): the title of the web content.
+#  $profile-name (String): the name of the current profile.
+browser-main-window-titles-mac =
+    .data-title-default = { -brand-full-name }
+    .data-title-private = { -brand-full-name } — مرور خصوصی
+    .data-title-default-with-profile = { $profile-name } — { -brand-full-name }
+    .data-title-private-with-profile = { $profile-name } — { -brand-full-name } مرور خصوصی
+    .data-content-title-default = { $content-title }
+    .data-content-title-private = { $content-title } — مرور خصوصی
+    .data-content-title-default-with-profile = { $content-title } — { $profile-name }
+    .data-content-title-private-with-profile = { $content-title } — { $profile-name } — مرور خصوصی
 # This gets set as the initial title, and is overridden as soon as we start
 # updating the titlebar based on loaded tabs or private browsing state.
 # This should match the `data-title-default` attribute in both
@@ -87,7 +119,7 @@ browser-main-window-default-title = { -brand-full-name }
 ##
 
 urlbar-identity-button =
-    .aria-label = نمایش اطلاعات سایت
+    .aria-label = نمایش اطلاعات وبگاه
 
 ## Tooltips for images appearing in the address bar
 
@@ -155,11 +187,20 @@ urlbar-result-menu-remove-from-history =
 urlbar-result-menu-tip-get-help =
     .label = دریافت راهنما
     .accesskey = h
+urlbar-result-menu-dismiss-suggestion =
+    .label = رد این پیشنهاد
+    .accesskey = ر
+urlbar-result-menu-learn-more-about-firefox-suggest =
+    .label = دربارهٔ { -firefox-suggest-brand-name } بیشتر بدانید
+    .accesskey = ب
+urlbar-result-menu-manage-firefox-suggest =
+    .label = مدیریت { -firefox-suggest-brand-name }
+    .accesskey = م
 # Some urlbar suggestions show the user's approximate location as automatically
 # detected by Firefox (e.g., weather suggestions), and this menu item lets the
 # user tell Firefox that the location is not accurate. Typically the location
 # will be a city name, or a city name combined with the name of its parent
-# administrative region (e.g., a province, prefecture, or state).
+# administrative division (e.g., a province, prefecture, or state).
 urlbar-result-menu-report-inaccurate-location =
     .label = گزارش موقعیت مکانی نادقیق
 urlbar-result-menu-show-less-frequently =
@@ -322,8 +363,10 @@ quickactions-cmd-extensions = افزونه‌ها
 quickactions-firefoxview = باز کردن { -firefoxview-brand-name }
 # Opens SUMO home page
 quickactions-help = راهنمای { -brand-product-name }
+quickactions-cmd-help = کمک, پشتیبانی
 # Opens the devtools web inspector
 quickactions-inspector2 = گشایش ابزارهای توسعه دهنده
+quickactions-cmd-inspector2 = بازرس, بازرسی, ابزارهای توسعه
 quickactions-cmd-inspector = بازرسی, ابزارهای توسعه
 # Opens about:logins
 quickactions-logins2 = مدیریت گذرواژه‌ها
@@ -360,6 +403,7 @@ quickactions-update = به‌روز رسانی { -brand-short-name }
 quickactions-cmd-update = به‌روز رسانی
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = نمایش کدمنبع صفحه
+quickactions-cmd-viewsource2 = مشاهده منبع, منبع, منبع صفحه
 quickactions-cmd-viewsource = مشاهدهٔ منبع, منبع
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =

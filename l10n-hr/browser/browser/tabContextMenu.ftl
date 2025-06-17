@@ -50,16 +50,16 @@ reload-tabs =
     .label = Ponovo učitaj kartice
     .accesskey = r
 pin-tab =
-    .label = Zakači karticu
+    .label = Prikvači karticu
     .accesskey = k
 unpin-tab =
-    .label = Otkači karticu
+    .label = Otkvači karticu
     .accesskey = O
 pin-selected-tabs =
-    .label = Zakači kartice
+    .label = Prikvači kartice
     .accesskey = a
 unpin-selected-tabs =
-    .label = Otkači kartice
+    .label = Otkvači kartice
     .accesskey = t
 bookmark-selected-tabs =
     .label = Zabilježi kartice…
@@ -137,3 +137,12 @@ tab-context-send-tabs-to-device =
            *[other] Pošalji { $tabCount } kartica na uređaj
         }
     .accesskey = o
+tab-context-unload-n-tabs =
+    .label =
+        { $tabCount ->
+            [1] Isključi { $tabCount } karticu
+            [one] Isključi { $tabCount } karticu
+            [few] Isključi { $tabCount } kartice
+           *[other] Isključi { $tabCount } kartica
+        }
+    .accesskey = I

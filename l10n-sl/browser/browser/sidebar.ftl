@@ -23,12 +23,13 @@ sidebar-history-date-this-month =
     .heading = { DATETIME($date, dateStyle: "full") }
 sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+sidebar-history-site-localhost =
+    .heading = (krajevne datoteke)
 sidebar-history-delete =
     .title = Izbriši iz zgodovine
-sidebar-history-sort-by-date =
-    .label = Razvrsti po datumu
-sidebar-history-sort-by-site =
-    .label = Razvrsti po spletnem mestu
 sidebar-history-clear =
     .label = Počisti zgodovino
 sidebar-history-sort-by-heading = Razvrsti po:
@@ -105,12 +106,12 @@ sidebar-context-menu-close-remote-tab =
 
 ## Labels for sidebar history context menu items
 
-sidebar-history-context-menu-delete-page =
-    .label = Izbriši iz zgodovine
 sidebar-history-context-menu-delete-page-2 =
     .label = Izbriši stran iz zgodovine
 sidebar-history-context-menu-bookmark-page =
     .label = Dodaj stran med zaznamke …
+sidebar-history-context-menu-delete-pages =
+    .label = Izbriši strani iz zgodovine
 
 ## Labels for sidebar menu items.
 
@@ -166,8 +167,6 @@ sidebar-menu-history-header =
     .heading = Zgodovina
 sidebar-menu-syncedtabs-header =
     .heading = Zavihki z drugih naprav
-sidebar-menu-bookmarks-header =
-    .heading = Zaznamki
 sidebar-menu-cpm-header =
     .heading = Gesla
 sidebar-panel-header-close-button =

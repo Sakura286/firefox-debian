@@ -312,14 +312,6 @@ addon-options-button =
     .aria-label = Mear opsjes
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
-discopane-intro2 =
-    Me útwreidingen en tema’s kinne jo { -brand-product-name } oanpasse. Se kinne privacy,
-    produktiviteit en media ferbetterje, it uterlik fan { -brand-product-name } wizigje, en
-    sa folle mear. Dizze lytse softwareprogramma’s wurde faak troch in tredde partij ûntwikkele. Dit is
-    in seleksje dy’t { -brand-product-name } <a data-l10n-name="learn-more-trigger">oanrekommandearret</a>
-    foar útsûnderlike befeiliging, prestaasjes en funksjonaliteit.
-# Explanatory introduction to the list of recommended add-ons. The action word
-# ("recommends") in the final sentence is a link to external documentation.
 # We hard code "Firefox" because we do not want to imply that a Firefox fork is
 # making this recommendation.
 discopane-intro3 =
@@ -457,8 +449,6 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = Dizze útwreiding is beoardiele en foldocht oan ús noarms foar befeiliging en prestaasjes
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = { -brand-product-name } rekommandearret allinnich útwreidingen oan dy’t foldogge oan ús noarms foar feilichheid en prestaasjes.
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
@@ -470,8 +460,6 @@ addon-badge-line4 =
 # like the words "our" or "we".
 addon-badge-verified4 =
     .title = Dizze útwreiding is beoardiele en foldocht oan noarms foar befeiliging en prestaasjes
-addon-badge-verified3 =
-    .title = Dizze útwreiding is beoardiele en foldocht oan ús noarms foar befeiliging en prestaasjes
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
 # organisation other than Mozilla or the Firefox team are making the
@@ -514,6 +502,9 @@ shortcuts-heading = Utwreidingsfluchtoetsen beheare
 default-heading-search-label = Mear add-ons sykje
 addons-heading-search-input =
     .placeholder = addons.mozilla.org trochsykje
+addons-heading-search-button =
+    .title = addons.mozilla.org trochsykje
+    .aria-label = addons.mozilla.org trochsykje
 addon-page-options-button =
     .title = Ark foar alle add-ons
 
@@ -579,3 +570,33 @@ addon-permissions-required-data-collection = Fereaske gegevenssammeling:
 addon-permissions-optional-data-collection = Opsjonele gegevenssammeling:
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = Tastimmingen en gegevens
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = Brûkt troch de útwreiding { $extensionName }
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+mlmodel-about-inference = { -brand-short-name } brûkt dit op about:inference
+mlmodel-link-preview = { -brand-short-name } brûkt dit om wichtige punten te generearjen as jo foarbylden fan keppelingen besjogge
+mlmodel-pdfjs = { -brand-short-name } brûkt dit om alt-tekst te meitsjen foar ôfbyldingen dy’t jo oan PDF’s tafoegje
+mlmodel-smart-tab-topic-engine = { -brand-short-name } brûkt dit om nammen foar jo ljepblêdgroepen foar te stellen
+mlmodel-smart-tab-embedding-engine = { -brand-short-name } brûkt dit om ljepblêden foar jo ljepblêdgroepen foar te stellen
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = AI op apparaat
+addon-category-mlmodel-title =
+    .title = AI op apparaat
+mlmodel-heading = AI-modellen op apparaat beheare
+mlmodel-description = Guon funksjes en útwreidingen yn { -brand-short-name } wurde mooglik makke troch AI-modellen dy’t lokaal op jo apparaat wurkje. Dizze oanpak beskermet jo privacy en ferbetteret yn in protte gefallen de prestaasjes. <a data-l10n-name="learn-more">Mear ynfo</a>
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = Fuortsmite
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = Bestânsgrutte
+mlmodel-addon-detail-last-used-label = Lêst brûkt
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = Brûkt troch
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = Modelkaart
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = Besjen op Hugging Face

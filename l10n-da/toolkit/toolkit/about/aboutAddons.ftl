@@ -316,14 +316,6 @@ addon-options-button =
     .aria-label = Flere indstillinger
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
-discopane-intro2 =
-    Med udvidelser og temaer kan du tilpasse { -brand-product-name } for at beskytte dit privatliv bedre, 
-    få mere arbejde fra hånden, gøre det lettere at håndtere mediefiler, ændre hvordan 
-    { -brand-product-name } ser ud - og meget mere. Udvidelser er små software-programmer, som ofte 
-    er udviklet af tredjepart. Hér er et udvalg, som { -brand-product-name } <a data-l10n-name="learn-more-trigger">anbefaler</a> 
-    for at forbedre din sikkerhed, give dig bedre ydelse og flere nyttige funktioner.
-# Explanatory introduction to the list of recommended add-ons. The action word
-# ("recommends") in the final sentence is a link to external documentation.
 # We hard code "Firefox" because we do not want to imply that a Firefox fork is
 # making this recommendation.
 discopane-intro3 =
@@ -462,8 +454,6 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = Denne udvidelse er blevet tjekket for, om den overholder vores standarder for sikkerhed og ydelse
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = { -brand-product-name } anbefaler kun udvidelser, der overholder vores krav til sikkerhed og ydelse.
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
@@ -475,8 +465,6 @@ addon-badge-line4 =
 # like the words "our" or "we".
 addon-badge-verified4 =
     .title = Denne udvidelse er blevet tjekket for, om den overholder standarderne for sikkerhed og ydelse
-addon-badge-verified3 =
-    .title = Denne udvidelse er blevet tjekket for, om den overholder vores standarder for sikkerhed og ydelse
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
 # organisation other than Mozilla or the Firefox team are making the
@@ -519,6 +507,9 @@ shortcuts-heading = Håndter genveje til dine udvidelser
 default-heading-search-label = Find flere udvidelser
 addons-heading-search-input =
     .placeholder = Søg på addons.mozilla.org
+addons-heading-search-button =
+    .title = Søg på addons.mozilla.org
+    .aria-label = Søg på addons.mozilla.org
 addon-page-options-button =
     .title = Indstillinger for alle tilføjelser
 
@@ -584,3 +575,33 @@ addon-permissions-required-data-collection = Påkrævet indsamling af data:
 addon-permissions-optional-data-collection = Valgfri indsamling af data:
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = Tilladelser og data
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = Brugt af udvidelsen { $extensionName }
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+mlmodel-about-inference = { -brand-short-name } bruger denne model på about:inference
+mlmodel-link-preview = { -brand-short-name } bruger denne model til at oprette hovedpunkter, når du forhåndsviser links
+mlmodel-pdfjs = { -brand-short-name } bruger denne model til at oprette alternative tekster til billeder, du føjer til PDF-filer
+mlmodel-smart-tab-topic-engine = { -brand-short-name } bruger denne model til at foreslå navne til dine fanebladsgrupper
+mlmodel-smart-tab-embedding-engine = { -brand-short-name } bruger denne model til at forslå faneblade til dine fanebladsgrupper
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = AI på enheden
+addon-category-mlmodel-title =
+    .title = AI på enheden
+mlmodel-heading = Håndter AI-modeller på enheden
+mlmodel-description = Nogle funktioner og udvidelser i { -brand-short-name } bruger AI-modeller, der afvikles lokalt på din enhed. Denne måde at gøre det på beskytter dit privatliv og gør i mange tilfælde ydelsen bedre. <a data-l10n-name="learn-more">Læs mere </a>
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = Fjern
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = Filstørrelse
+mlmodel-addon-detail-last-used-label = Senest brugt
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = Brugt af
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = Model-kort
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = Vis på Hugging Face

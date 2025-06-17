@@ -149,9 +149,7 @@ main-context-menu-save-link-to-pocket =
     .label = 링크를 { -pocket-brand-name }에 저장
     .accesskey = o
 
-## The access keys for "Copy Link" and "Copy Email Address"
-## should be the same if possible; the two context menu items
-## are mutually exclusive.
+##
 
 main-context-menu-copy-email =
     .label = 메일 주소 복사
@@ -162,6 +160,9 @@ main-context-menu-copy-phone =
 main-context-menu-copy-link-simple =
     .label = 링크 복사
     .accesskey = L
+main-context-menu-preview-link =
+    .label = 링크 미리보기
+    .accesskey = r
 # "Copy Clean Link" means that Firefox will remove things from the link you
 # copied, like items that identify you for advertising purposes, and other items
 # sites add into URLs to help them deliver a certain browsing experience.

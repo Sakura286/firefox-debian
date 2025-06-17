@@ -305,14 +305,6 @@ addon-options-button =
     .aria-label = Fler alternativ
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
-discopane-intro2 =
-    Tillägg och teman låter dig anpassa { -brand-product-name }. De kan stärka integriteten,
-    förbättra produktiviteten, förbättra media, ändra hur { -brand-product-name } ser ut och
-    så mycket mer. Dessa små program är ofta utvecklade av en tredje part. Här är
-    ett urval { -brand-product-name } <a data-l10n-name="learn-more-trigger">rekommenderar</a>
-    för exceptionell säkerhet, prestanda och funktionalitet.
-# Explanatory introduction to the list of recommended add-ons. The action word
-# ("recommends") in the final sentence is a link to external documentation.
 # We hard code "Firefox" because we do not want to imply that a Firefox fork is
 # making this recommendation.
 discopane-intro3 = Tillägg och teman låter dig anpassa { -brand-product-name }. De kan öka integriteten och förbättra produktiviteten, ändra hur { -brand-product-name } ser ut och så mycket mer. Dessa små program är ofta utvecklade av en tredje part. Här är ett urval som Firefox <a data-l10n-name="learn-more-trigger">rekommenderar</a> för exceptionell säkerhet, prestanda och funktionalitet.
@@ -445,8 +437,6 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = Denna tillägg har granskats för att uppfylla våra standarder för säkerhet och prestanda
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = { -brand-product-name } rekommenderar endast tillägg som uppfyller våra standarder för säkerhet och prestanda
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
@@ -458,8 +448,6 @@ addon-badge-line4 =
 # like the words "our" or "we".
 addon-badge-verified4 =
     .title = Detta tillägg har granskats för att uppfylla standarder för säkerhet och prestanda
-addon-badge-verified3 =
-    .title = Denna tillägg har granskats för att uppfylla våra standarder för säkerhet och prestanda
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
 # organisation other than Mozilla or the Firefox team are making the
@@ -502,6 +490,9 @@ shortcuts-heading = Hantera genvägar för tillägg
 default-heading-search-label = Hitta fler tillägg
 addons-heading-search-input =
     .placeholder = Sök på addons.mozilla.org
+addons-heading-search-button =
+    .title = Sök på addons.mozilla.org
+    .aria-label = Sök på addons.mozilla.org
 addon-page-options-button =
     .title = Verktyg för alla tillägg
 
@@ -567,3 +558,33 @@ addon-permissions-required-data-collection = Obligatorisk datainsamling:
 addon-permissions-optional-data-collection = Valfri datainsamling:
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = Behörigheter och data
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = Används av tillägget { $extensionName }
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+mlmodel-about-inference = { -brand-short-name } använder detta på about:inference
+mlmodel-link-preview = { -brand-short-name } använder detta för att generera viktiga punkter när du förhandsgranskar länkar
+mlmodel-pdfjs = { -brand-short-name } använder detta för att skapa alternativ text för bilder du lägger till i PDF-filer
+mlmodel-smart-tab-topic-engine = { -brand-short-name } använder detta för att föreslå namn för dina flikgrupper
+mlmodel-smart-tab-embedding-engine = { -brand-short-name } använder detta för att föreslå flikar för dina flikgrupper
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = AI på enheten
+addon-category-mlmodel-title =
+    .title = AI på enheten
+mlmodel-heading = Hantera AI-modeller på enheten
+mlmodel-description = Vissa funktioner och tillägg i { -brand-short-name } drivs av AI-modeller som fungerar lokalt på din enhet. Detta tillvägagångssätt skyddar din integritet och i många fall, snabbar upp prestanda. <a data-l10n-name="learn-more">Läs mer</a>
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = Ta bort
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = Filstorlek
+mlmodel-addon-detail-last-used-label = Senast använd
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = Används av
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = Modellkort
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = Visa på Hugging Face

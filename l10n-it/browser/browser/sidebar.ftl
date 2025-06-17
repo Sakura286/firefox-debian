@@ -23,12 +23,13 @@ sidebar-history-date-this-month =
     .heading = { DATETIME($date, dateStyle: "full") }
 sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+sidebar-history-site-localhost =
+    .heading = (file locali)
 sidebar-history-delete =
     .title = Elimina dalla cronologia
-sidebar-history-sort-by-date =
-    .label = Ordina per data
-sidebar-history-sort-by-site =
-    .label = Ordina per sito
 sidebar-history-clear =
     .label = Cancella cronologia
 sidebar-history-sort-by-heading = Ordina per:
@@ -105,12 +106,12 @@ sidebar-context-menu-close-remote-tab =
 
 ## Labels for sidebar history context menu items
 
-sidebar-history-context-menu-delete-page =
-    .label = Elimina dalla cronologia
 sidebar-history-context-menu-delete-page-2 =
     .label = Elimina pagina dalla cronologia
 sidebar-history-context-menu-bookmark-page =
     .label = Aggiungi pagina ai segnalibri…
+sidebar-history-context-menu-delete-pages =
+    .label = Elimina pagine dalla cronologia
 
 ## Labels for sidebar menu items.
 
@@ -128,6 +129,8 @@ sidebar-menu-review-checker-label =
     .label = Verifica recensioni
 sidebar-menu-contextual-password-manager-label =
     .label = Password
+sidebar-menu-more-tools-label =
+    .label = Altri strumenti
 
 ## Tooltips for sidebar menu items.
 
@@ -166,8 +169,6 @@ sidebar-menu-history-header =
     .heading = Cronologia
 sidebar-menu-syncedtabs-header =
     .heading = Schede da altri dispositivi
-sidebar-menu-bookmarks-header =
-    .heading = Segnalibri
 sidebar-menu-cpm-header =
     .heading = Password
 sidebar-panel-header-close-button =
@@ -213,4 +214,3 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .tooltiptext = Nascondi la barra laterale ({ $shortcut })
     .label = Barre laterali
-

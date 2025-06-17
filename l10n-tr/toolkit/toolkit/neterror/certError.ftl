@@ -114,6 +114,26 @@ fp-learn-more-about-secure-connection-failures = Güvenli bağlantı hataları h
 fp-learn-more-about-cert-issues = Bu tür sertifika sorunları hakkında daha fazla bilgi alın
 fp-learn-more-about-time-related-errors = Saatle ilgili hataları giderme hakkında daha fazla bilgi
 
+## Variables:
+##   $hostname (string) - Hostname of the website with cert error.
+
+cert-error-revoked-certificate = { $hostname } için sağlanan sertifika iptal edildiği için ve artık güvenilir olmadığı için { -brand-short-name } bu siteyi ziyaret etmenizi engelledi.
+cert-error-bad-signature = { $hostname } için sağlanan sertifika imzası geçerli olmadığı için { -brand-short-name } bu siteyi ziyaret etmenizi engelledi.
+cert-error-key-pinning-failure = { $hostname } için sağlanan sertifika beklenenden farklı bir ortak anahtar kullandığı için { -brand-short-name } bu siteyi ziyaret etmenizi engelledi.
+cert-error-bad-der = { $hostname } için sağlanan sertifika düzgün kodlanmadığından { -brand-short-name } bu siteyi ziyaret etmenizi engelledi.
+cert-error-cert-not-in-name-space = { $hostname } için sağlanan sertifika kendisini düzenleyen bir sertifikanın adlandırma kısıtlarına uymadığı için { -brand-short-name } bu siteyi ziyaret etmenizi engelledi.
+cert-error-inadequate-cert-type = { $hostname } için sağlanan sertifikanın hiçbir web sunucusu tarafından kullanılmasına izin verilmediği için { -brand-short-name } bu siteyi ziyaret etmenizi engelledi.
+cert-error-path-len-constraint-invalid = { $hostname } için sağlanan sertifikanın kök sertifikasına giden yolda çok fazla ara sertifika olduğu için { -brand-short-name } bu siteyi ziyaret etmenizi engelledi.
+cert-error-invalid-key = { $hostname } için sağlanan sertifika geçersiz bir anahtara sahip olduğu için { -brand-short-name } bu siteyi ziyaret etmenizi engelledi. Büyük olasılıkla anahtar güvenli olamayacak kadar küçük.
+cert-error-unknown-critical-extension = { $hostname } için sağlanan sertifika desteklenmeyen kritik bir uzantı içerdiğinden { -brand-short-name } bu siteyi ziyaret etmenizi engelledi.
+cert-error-extension-value-invalid = { $hostname } için sağlanan sertifika geçersiz bir uzantı içerdiğinden { -brand-short-name } bu siteyi ziyaret etmenizi engelledi.
+cert-error-untrusted-issuer = { $hostname } için sağlanan sertifika artık güvenilmeyen bir sertifika makamı tarafından verildiği için { -brand-short-name } bu siteyi ziyaret etmenizi engelledi.
+cert-error-untrusted-cert = { $hostname } için sağlanan sertifika güvenilmez olarak işaretlendiği için { -brand-short-name } bu siteyi ziyaret etmenizi engelledi.
+cert-error-invalid-integer-encoding = { $hostname } için sağlanan sertifika geçersiz bir tamsayı kodlaması içerdiğinden { -brand-short-name } bu siteyi ziyaret etmenizi engelledi. Bunun sebepleri arasında negatif seri numaraları, negatif RSA modülleri ve gereğinden daha uzun kodlamalar olabilir.
+cert-error-unsupported-keyalg = { $hostname } için sağlanan sertifika desteklenmeyen bir anahtar türüne sahip olduğu için { -brand-short-name } bu siteye ziyaret etmenizi engelledi.
+cert-error-issuer-no-longer-trusted = { $hostname } için sağlanan sertifikayı yayımlayan sertifika makamına artık güvenilmediği için { -brand-short-name } bu siteyi ziyaret etmenizi engelledi.
+cert-error-signature-algorithm-mismatch = { $hostname } için sağlanan sertifikanın imza algoritması sitenin imza algoritması alanıyla eşleşmediği için { -brand-short-name } bu siteyi ziyaret etmenizi engelledi.
+
 ## Messages used for certificate error titles
 
 connectionFailure-title = Bağlanılamadı

@@ -15,6 +15,8 @@ about-logging-set-log-file = Als Protokolldatei festlegen
 about-logging-set-log-modules = Als zu protokollierende Module festlegen
 about-logging-start-logging = Aufzeichnung starten
 about-logging-stop-logging = Aufzeichnung beenden
+about-logging-copy-as-url = Aktuelle Einstellungen als Adresse kopieren
+about-logging-url-copied = Protokollierungseinstellungen als voreingestellte Adresse in die Zwischenablage kopiert
 about-logging-buttons-disabled = Protokollierung über Umgebungsvariablen konfiguriert, dynamische Konfiguration nicht verfügbar.
 about-logging-some-elements-disabled = Protokollierung über URL konfiguriert, einige Konfigurationsoptionen sind nicht verfügbar
 about-logging-info = Info:
@@ -27,6 +29,8 @@ about-logging-no-log-modules = Keine
 about-logging-no-log-file = Keine
 about-logging-logging-preset-selector-text = Voreinstellung für die Protokollierung:
 about-logging-with-profiler-stacks-checkbox = Stack-Traces für Log-Meldungen aktivieren
+about-logging-menu =
+    .title = Erweiterte Optionen
 
 ## Logging presets
 

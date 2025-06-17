@@ -310,14 +310,6 @@ addon-options-button =
     .aria-label = Другие настройки
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
-discopane-intro2 =
-    Расширения и темы позволяют вам настроить { -brand-product-name }. Они могут повысить приватность,
-    повысить производительность, улучшить мультимедиа, изменить внешний вид { -brand-product-name } и
-    ещё много чего. Эти небольшие программы часто разрабатываются сторонними разработчиками. Вот
-    выборка <a data-l10n-name="learn-more-trigger">рекомендуемого</a> { -brand-product-name }
-    для исключительной безопасности, производительности и функциональности.
-# Explanatory introduction to the list of recommended add-ons. The action word
-# ("recommends") in the final sentence is a link to external documentation.
 # We hard code "Firefox" because we do not want to imply that a Firefox fork is
 # making this recommendation.
 discopane-intro3 =
@@ -456,8 +448,6 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = Это расширение было проверено на соответствие нашим стандартам безопасности и производительности
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = { -brand-product-name } рекомендует только те расширения, которые соответствуют нашим стандартам по безопасности и производительности
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
@@ -469,8 +459,6 @@ addon-badge-line4 =
 # like the words "our" or "we".
 addon-badge-verified4 =
     .title = Это расширение было проверено на соответствие стандартам безопасности и производительности
-addon-badge-verified3 =
-    .title = Это расширение было проверено на соответствие нашим стандартам безопасности и производительности
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
 # organisation other than Mozilla or the Firefox team are making the
@@ -513,6 +501,9 @@ shortcuts-heading = Управление горячими клавишами р�
 default-heading-search-label = Найти больше дополнений
 addons-heading-search-input =
     .placeholder = Поиск на addons.mozilla.org
+addons-heading-search-button =
+    .title = Поиск на addons.mozilla.org
+    .aria-label = Поиск на addons.mozilla.org
 addon-page-options-button =
     .title = Инструменты для всех дополнений
 
@@ -578,3 +569,33 @@ addon-permissions-required-data-collection = Требуемый сбор дан�
 addon-permissions-optional-data-collection = Необязательный сбор данных:
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = Разрешения и данные
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = Используется расширением { $extensionName }
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+mlmodel-about-inference = { -brand-short-name } использует это на about:inference
+mlmodel-link-preview = { -brand-short-name } использует это для генерации ключевых точек при предпросмотре ссылок
+mlmodel-pdfjs = { -brand-short-name } использует это для создания альтернативного текста для изображений, которые вы добавляете в PDF-файлы.
+mlmodel-smart-tab-topic-engine = { -brand-short-name } использует это, чтобы предлагать имена для ваших групп вкладок
+mlmodel-smart-tab-embedding-engine = { -brand-short-name } использует это, чтобы предлагать вкладки для ваших групп вкладок
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = ИИ на устройстве
+addon-category-mlmodel-title =
+    .title = ИИ на устройстве
+mlmodel-heading = Управление моделями ИИ на устройстве
+mlmodel-description = Некоторые функции и расширения в { -brand-short-name } созданы на основе моделей ИИ, которые работают локально на вашем устройстве. Этот подход защищает вашу приватность и во многих случаях повышает производительность. <a data-l10n-name="learn-more">Подробнее</a>
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = Удалить
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = Размер файла
+mlmodel-addon-detail-last-used-label = Последнее использование
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = Используется
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = Карточка модели
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = Открыть на Hugging Face

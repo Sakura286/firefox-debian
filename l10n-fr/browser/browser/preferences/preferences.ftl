@@ -361,6 +361,9 @@ download-choose-folder =
 download-always-ask-where =
     .label = Toujours demander où enregistrer les fichiers
     .accesskey = T
+download-private-browsing-delete =
+    .label = Supprimer les fichiers téléchargés en navigation privée quand toutes les fenêtres de navigation privée sont fermées
+    .accesskey = S
 applications-header = Applications
 applications-description = Définissez le comportement de { -brand-short-name } avec les fichiers que vous téléchargez et les applications que vous utilisez lorsque vous naviguez.
 applications-filter =
@@ -515,6 +518,8 @@ performance-default-content-process-count =
 ## General Section - Browsing
 
 browsing-title = Navigation
+browsing-group-label =
+    .aria-label = Navigation
 browsing-use-autoscroll =
     .label = Utiliser le défilement automatique
     .accesskey = U
@@ -649,6 +654,12 @@ home-prefs-weather-header =
     .label = Météo
 home-prefs-weather-description = Les prévisions du jour en un clin d’œil
 home-prefs-weather-learn-more-link = En savoir plus
+home-prefs-trending-search-header =
+    .label = Recherches populaires
+home-prefs-trending-search-description = Sujets populaires et fréquemment recherchés
+# "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
+home-prefs-support-firefox-header =
+    .label = Apportez votre soutien à { -brand-product-name }
 home-prefs-mission-message = Nos sponsors soutiennent notre mission de créer un meilleur Web
 home-prefs-mission-message-learn-more-link = Découvrir comment
 # Variables:
@@ -719,6 +730,9 @@ search-remove-engine =
 search-add-engine =
     .label = Ajouter
     .accesskey = A
+search-edit-engine =
+    .label = Modifier
+    .accesskey = M
 search-find-more-link = Découvrir d’autres moteurs de recherche
 # This warning is displayed when the chosen keyword is already in use
 # ('Duplicate' is an adjective)
@@ -727,6 +741,10 @@ search-keyword-warning-title = Doublon de mot-clé
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Vous avez choisi un mot-clé qui est déjà utilisé par « { $name } ». Veuillez en choisir un autre.
 search-keyword-warning-bookmark = Vous avez choisi un mot-clé qui est déjà utilisé par un marque-page. Veuillez en choisir un autre.
+# This warning is displayed when the chosen name is already in use.
+# Variables:
+#   $name (string) - Name of a search engine.
+edit-engine-name-warning-duplicate = Un moteur de recherche nommé « { $name } » existe déjà. Choisissez un autre nom.
 remove-engine-confirmation = Voulez-vous vraiment supprimer ce moteur de recherche ?
 remove-engine-remove = Supprimer
 remove-addon-engine-alert = Pour supprimer ce moteur de recherche, supprimez le module associé.

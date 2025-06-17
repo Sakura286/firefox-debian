@@ -49,14 +49,21 @@ install-search-engine = { $engineName } arama motoru olarak eklensin mi?
 install-search-engine-add = Ekle
 install-search-engine-no = Ekleme
 
-## These strings are used for the add engine dialog when adding a custom search engine
-## in settings or when adding an HTML form as a search engine.
+## The following strings are used as input labels.
 
 add-engine-window =
     .title = Arama motoru ekle
     .style = min-width: 32em;
+edit-engine-window =
+    .title = Arama motorunu düzenle
+    .style = min-width: 32em;
 add-engine-button = Özel motor ekle
 add-engine-name = Arama motoru adı
+add-engine-url2 = Aranacak terimin yerine %s gelecek şekilde URL
+add-engine-keyword2 = Anahtar kelime (isteğe bağlı)
+# POST and GET refer to the HTTP methods.
+add-engine-post-data = Aranacak terimin yerine %s gelecek şekilde POST verisi (GET için boş bırakın)
+add-engine-suggest-url = Aranacak terimin yerine %s gelecek şekilde öneri URL’si (isteğe bağlı)
 add-engine-keyword = Anahtar kelime
 add-engine-url = Motor adresi. Aranacak terim yerine %s koyun
 add-engine-dialog =
@@ -64,3 +71,40 @@ add-engine-dialog =
     .buttonaccesskeyaccept = e
 engine-name-exists = Bu isimde bir motor zaten var
 engine-keyword-exists = Bu anahtar kelimeyi kullanan bir motor zaten var
+
+## The following placeholders are shown in the inputs when adding a new engine.
+
+add-engine-name-placeholder =
+    .placeholder = örnek: Mozilla Developer Network
+add-engine-url-placeholder =
+    .placeholder = örnek: https://developer.mozilla.com/search?q=%s
+add-engine-keyword-placeholder =
+    .placeholder = örnek: @mdn
+
+## The following strings are used as error messages.
+
+add-engine-keyword-exists = Bu anahtar kelime zaten kullanılıyor. Farklı bir anahtar kelime deneyin.
+add-engine-name-exists = Bu ad zaten kullanılıyor. Lütfen başka bir ad seçin.
+add-engine-no-name = Lütfen bir ad ekleyin.
+add-engine-no-url = Lütfen bir URL yazın.
+add-engine-invalid-url = Bu URL doğru görünmüyor. Lütfen kontrol edip yeniden deneyin.
+add-engine-invalid-protocol = Bu URL doğru görünmüyor. http veya https ile başlayan bir URL kullanın.
+# This error is shown when the user typed URL is missing %s.
+add-engine-missing-terms-url = Arama teriminin yerine %s eklemeyi deneyin.
+# This error is shown when the user typed post data is missing %s.
+add-engine-missing-terms-post-data = Arama teriminin yerine %s eklemeyi deneyin.
+
+## The following strings are used as labels for the dialog's buttons.
+
+# buttonlabelextra1 is the label of a button to open the advanced section
+# of the dialog.
+add-engine-dialog2 =
+    .buttonlabelaccept = Motoru ekle
+    .buttonaccesskeyaccept = M
+    .buttonlabelextra1 = Gelişmiş
+# buttonlabelextra1 is the label of a button to open the advanced section
+# of the dialog.
+edit-engine-dialog =
+    .buttonlabelaccept = Motoru kaydet
+    .buttonaccesskeyaccept = M
+    .buttonlabelextra1 = Gelişmiş

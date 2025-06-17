@@ -48,17 +48,34 @@ install-search-engine = { $engineName } іздеу жүйесі ретінде �
 install-search-engine-add = Қосу
 install-search-engine-no = Жоқ
 
-## These strings are used for the add engine dialog when adding a custom search engine
-## in settings or when adding an HTML form as a search engine.
+## The following strings are used as input labels.
 
 add-engine-window =
     .title = Іздеу жүйесін қосу
     .style = min-width: 32em;
+edit-engine-window =
+    .title = Іздеу жүйесін түзету
+    .style = min-width: 32em;
 add-engine-button = Таңдауыңызша жүйені қосу
 add-engine-name = Іздеу жүйесінің аты
+add-engine-keyword2 = Кілт сөз (міндетті емес)
 add-engine-keyword = Кілтсөз
 add-engine-url = Жүйенің URL адресі, ізделетін жолдың орнына %s қолданыңыз
 add-engine-dialog =
     .buttonlabelaccept = Жүйені қосу
     .buttonaccesskeyaccept = о
 engine-name-exists = Осылай аталатын іздеу жүйесі бар болып тұр
+engine-keyword-exists = Бұл кілт сөзбен іздеу жүйесі бар болып тұр
+
+## The following placeholders are shown in the inputs when adding a new engine.
+
+add-engine-url-placeholder =
+    .placeholder = мыс., https://developer.mozilla.com/search?q=%s
+add-engine-keyword-placeholder =
+    .placeholder = мыс., @mdn
+
+## The following strings are used as error messages.
+
+
+## The following strings are used as labels for the dialog's buttons.
+

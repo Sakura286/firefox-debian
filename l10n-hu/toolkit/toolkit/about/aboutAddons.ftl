@@ -314,9 +314,6 @@ addon-options-button =
     .aria-label = További beállítások
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
-discopane-intro2 = A kiegészítők és témák lehetővé teszik a { -brand-product-name } testreszabását. Elősegíthetik az adatvédelmet, növelhetik a hatékonyságot, jobbá tehetik a médiatartalmakat, módosíthatják a { -brand-product-name } megjelenését, és még sok másra képesek. Ezeket a kis szoftvereket gyakran harmadik felek fejlesztik. Itt egy válogatás, melyet a { -brand-product-name } <a data-l10n-name="learn-more-trigger">ajánl</a> a kivételes biztonság, teljesítmény és funkcionalitás érdekében.
-# Explanatory introduction to the list of recommended add-ons. The action word
-# ("recommends") in the final sentence is a link to external documentation.
 # We hard code "Firefox" because we do not want to imply that a Firefox fork is
 # making this recommendation.
 discopane-intro3 = A kiegészítők és témák lehetővé teszik a { -brand-product-name } testreszabását. Elősegíthetik az adatvédelmet, növelhetik a hatékonyságot, jobbá tehetik a médiatartalmakat, módosíthatják a { -brand-product-name } megjelenését, és még sok másra képesek. Ezeket a kis szoftvereket gyakran harmadik felek fejlesztik. Itt egy válogatás, melyet a Firefox <a data-l10n-name="learn-more-trigger">ajánl</a> a kivételes biztonság, teljesítmény és funkcionalitás érdekében.
@@ -449,8 +446,6 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = Megvizsgáltuk ezt a kiegészítőt, és megfelelt a biztonsági és a teljesítménybeli követelményeinknek.
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = A { -brand-product-name } csak olyan kiegészítőket ajánl, amelyek megfelelnek a biztonsági és a teljesítménybeli követelményeinknek.
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
@@ -462,8 +457,6 @@ addon-badge-line4 =
 # like the words "our" or "we".
 addon-badge-verified4 =
     .title = Megvizsgáltuk ezt a kiegészítőt, és megfelelt a biztonsági és a teljesítménybeli követelményeknek.
-addon-badge-verified3 =
-    .title = Megvizsgáltuk ezt a kiegészítőt, és megfelelt a biztonsági és a teljesítménybeli követelményeinknek.
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
 # organisation other than Mozilla or the Firefox team are making the
@@ -506,6 +499,9 @@ shortcuts-heading = Kiegészítő-gyorsbillentyűk kezelése
 default-heading-search-label = Több kiegészítő keresése
 addons-heading-search-input =
     .placeholder = Keresés itt: addons.mozilla.org
+addons-heading-search-button =
+    .title = Keresés itt: addons.mozilla.org
+    .aria-label = Keresés itt: addons.mozilla.org
 addon-page-options-button =
     .title = Eszközök minden kiegészítőhöz
 
@@ -571,3 +567,33 @@ addon-permissions-required-data-collection = Szükséges adatgyűjtés:
 addon-permissions-optional-data-collection = Nem kötelező adatgyűjtés:
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = Engedélyek és adatok
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = A(z) { $extensionName } kiegészítő használja
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+mlmodel-about-inference = A { -brand-short-name } használja az about:inference oldalon
+mlmodel-link-preview = A { -brand-short-name } használja a kulcspontok előállításakor a hivatkozások előnézetekor
+mlmodel-pdfjs = A { -brand-short-name } használja arra, hogy alternatív szövegeket hozzon létre a PDF-hez hozzáadott képekhez
+mlmodel-smart-tab-topic-engine = A { -brand-short-name } használja, hogy neveket javasoljon a lapcsoportjaihoz
+mlmodel-smart-tab-embedding-engine = A { -brand-short-name } használja, hogy lapokat javasoljon a lapcsoportjaihoz
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = Eszközön lévő MI
+addon-category-mlmodel-title =
+    .title = Eszközön lévő MI
+mlmodel-heading = Eszközön lévő MI modellek kezelése
+mlmodel-description = A { -brand-short-name } egyes funkciói és kiegészítői helyben működő MI modelleket használnak. Ez a megoldás védi a magánszféráját, és számos esetben nagyobb teljesítményt eredményez. <a data-l10n-name="learn-more">További tudnivalók</a>
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = Eltávolítás
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = Fájlméret
+mlmodel-addon-detail-last-used-label = Legutóbbi használat
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = Használja:
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = Modellkártya
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = Megtekintés a Hugging Face-en

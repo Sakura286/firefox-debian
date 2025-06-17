@@ -431,14 +431,10 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = Denne utvidinga er gjennomgått for å oppfylle standardane våre for sikkerheit og yting.
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = { -brand-product-name } tilrår berre utvidingar som oppfyller standardane våre for sikkerheit og yting
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
     .title = Offisiell utviding utvikla av Mozilla. Oppfyller sikkerheits- og ytingsstandardar.
-addon-badge-verified3 =
-    .title = Denne utvidinga er gjennomgått for å oppfylle standardane våre for sikkerheit og yting.
 
 ##
 
@@ -535,3 +531,16 @@ plugins-widevine-description = Dette programtillegget gjer det mogleg å spele a
 ## Headings for the Permissions tab in `about:addons` when the data collection
 ## feature is enabled.
 
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = Fjern
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = Filstorleik
+mlmodel-addon-detail-last-used-label = Sist brukt
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = Brukt av
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = Modellkort

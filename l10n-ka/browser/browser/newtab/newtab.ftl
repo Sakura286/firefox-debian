@@ -192,6 +192,8 @@ newtab-label-sponsored-by = დამკვეთია { $sponsor }
 #   $source (string) - The name of a company or their domain
 #   $timeToRead (number) - The estimated number of minutes to read this story
 newtab-label-source-read-time = { $source } · { $timeToRead } წთ
+# This string is used under fixed size ads to indicate sponsored content
+newtab-label-sponsored-fixed = დამკვეთისგან
 
 ## Section Menu: These strings are displayed in the section context menu and are
 ## meant as a call to action for the given section.
@@ -313,6 +315,9 @@ newtab-custom-recent-toggle =
 newtab-custom-weather-toggle =
     .label = ამინდი
     .description = დღევანდელი ამინდისთვის თვალის შევლება
+newtab-custom-trending-search-toggle =
+    .label = ხშირად მოძიებული
+    .description = საყოველთაოდ მოდებული და ფართოდ გავრცელებული
 newtab-custom-close-button = დახურვა
 newtab-custom-settings = დამატებითი პარამეტრების მართვა
 
@@ -560,3 +565,14 @@ newtab-report-cancel = გაუქმება
 newtab-report-submit = გაგზავნა
 newtab-toast-thanks-for-reporting =
     .message = გმადლობთ, რომ მოგვახსენეთ.
+
+## Strings for trending searches
+
+# "Trending on Google" refers to the trending topics coming from Google Search, usually seen when a user is focused on the search bar
+newtab-trending-searches-trending-on-google = Google ხშირად მოძიებულით
+newtab-trending-searches-show-trending =
+    .title = ხშირად მოძიებულის ჩვენება
+newtab-trending-searches-hide-trending =
+    .title = ხშირად მოძიებულის დამალვა
+newtab-trending-searches-learn-more = ვრცლად
+newtab-trending-searches-dismiss = ხშირად მოძიებულის დამალვა

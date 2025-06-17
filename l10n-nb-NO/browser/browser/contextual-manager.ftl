@@ -122,6 +122,13 @@ contextual-manager-passwords-remove-all-message =
         [1] Dette vil fjerne passordet som er lagret i { -brand-short-name } og eventuelle varsler om datalekkasjer. Du kan ikke angre denne handlingen.
        *[other] Dette vil fjerne passordene som er lagret i { -brand-short-name } og eventuelle varsler om datalekkasjer. Du kan ikke angre denne handlingen.
     }
+# Message for modal to confirm the removal of all saved passwords when user HAS SYNC
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-remove-all-message-sync =
+    { $total ->
+        [1] Dette vil fjerne passordet som er lagret på { -brand-short-name } på alle dine synkroniserte enheter og fjerne eventuelle varsler om datalekkasjer. Du kan ikke angre denne handlingen.
+       *[other] Dette vil fjerne alle passord som er lagret på { -brand-short-name } på alle dine synkroniserte enheter og fjerne eventuelle varsler om datalekkasjer. Du kan ikke angre denne handlingen.
+    }
 contextual-manager-passwords-origin-label = Nettsted
 # The attribute .data-after describes the text that should be displayed for the ::after pseudo-selector
 contextual-manager-passwords-username-label = Brukernavn
@@ -176,6 +183,10 @@ contextual-manager-passwords-alert-back-button =
     .label = Tilbake
 contextual-manager-passwords-alert-list =
     .aria-label = Varslingsliste
+contextual-manager-passwords-breached-origin-heading-and-message =
+    .heading = Passordendring anbefales
+    .message = Passord fra dette nettstedet ble rapportert stjålet eller lekket. Endre passordet ditt for å beskytte kontoen din.
+contextual-manager-passwords-breached-origin-link-message = Hvordan vet { -brand-product-name } om datalekkasjer?
 contextual-manager-passwords-change-password-button = Endre passord
 contextual-manager-passwords-vulnerable-password-heading-and-message =
     .heading = Passordendring anbefales
@@ -256,12 +267,16 @@ contextual-manager-hide-password-button =
 # The message displayed when the search text does not match any of the user's saved logins.
 contextual-manager-passwords-no-passwords-found-header =
     .heading = Ingen passord funnet
+contextual-manager-passwords-no-passwords-found-message = Ingen passord funnet. Søk etter et annet ord og prøv på nytt.
 
 ## When the user has no saved passwords, we display the following messages to inform the user they can save
 ## their passwords safely and securely in Firefox:
 
 # This string encourages the user to save their passwords in Firefox (the "safe spot").
 contextual-manager-passwords-no-passwords-header = Lagre passordene dine på et trygt sted.
+# This string informs that we (Firefox) store all passwords securely and will notify them of any breaches and alerts their
+# passwords may be involved in.
+contextual-manager-passwords-no-passwords-message = Alle passord er kryptert, og vi vil følge med på datalekkasjer og varsler hvis du blir berørt.
 # This string encourages the user to save their passwords to Firefox again.
 contextual-manager-passwords-no-passwords-get-started-message = Legg dem til her for å komme i gang.
 # This string is displayed in a button. If the user clicks it, they will be taken to a form to create a new password.
@@ -275,3 +290,9 @@ contextual-manager-passwords-discard-changes-heading-and-message =
     .message = Endringene dine blir ikke lagret.
 contextual-manager-passwords-discard-changes-close-button = Lukk
 contextual-manager-passwords-discard-changes-go-back-button = Gå tilbake
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-remove-all-passwords-checkbox =
+    { $total ->
+        [1] Ja, fjern passordet
+       *[other] Ja, fjern passordene
+    }

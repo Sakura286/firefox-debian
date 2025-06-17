@@ -189,6 +189,8 @@ newtab-label-sponsored-by = Patronita de { $sponsor }
 #   $source (string) - The name of a company or their domain
 #   $timeToRead (number) - The estimated number of minutes to read this story
 newtab-label-source-read-time = { $source } · { $timeToRead } min
+# This string is used under fixed size ads to indicate sponsored content
+newtab-label-sponsored-fixed = Patronita
 
 ## Section Menu: These strings are displayed in the section context menu and are
 ## meant as a call to action for the given section.
@@ -310,6 +312,9 @@ newtab-custom-recent-toggle =
 newtab-custom-weather-toggle =
     .label = Vetero
     .description = Rapida rigardo al la veterprognozo hodiaŭa
+newtab-custom-trending-search-toggle =
+    .label = Popularaj serĉoj
+    .description = Popularaj kaj ofte serĉitaj temoj
 newtab-custom-close-button = Fermi
 newtab-custom-settings = Administri aliajn agordojn
 
@@ -557,3 +562,14 @@ newtab-report-cancel = Nuligi
 newtab-report-submit = Sendi
 newtab-toast-thanks-for-reporting =
     .message = Dankon pro via raporto.
+
+## Strings for trending searches
+
+# "Trending on Google" refers to the trending topics coming from Google Search, usually seen when a user is focused on the search bar
+newtab-trending-searches-trending-on-google = Popularaĵoj en Google
+newtab-trending-searches-show-trending =
+    .title = Montri popularajn serĉojn
+newtab-trending-searches-hide-trending =
+    .title = Kaŝi popularajn serĉojn
+newtab-trending-searches-learn-more = Pli da informo
+newtab-trending-searches-dismiss = Kaŝi popularajn serĉojn

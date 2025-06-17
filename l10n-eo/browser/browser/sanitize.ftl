@@ -60,7 +60,6 @@ item-history-and-downloads =
     .label = Retuma kaj elŝuta historio
     .accesskey = e
 item-history-and-downloads-description2 = Viŝi serĉan kaj elŝutan historion
-item-history-and-downloads-description = Viŝi serĉan, retejan kaj elŝutan historion
 item-history-form-data-downloads =
     .label = Historio
     .accesskey = H
@@ -82,8 +81,8 @@ item-active-logins =
     .label = Aktivaj akreditadoj
     .accesskey = A
 item-cache =
-    .label = Staplo
-    .accesskey = A
+    .label = Stokejo
+    .accesskey = S
 # Variables:
 #   $amount (Number) - Amount of cached data
 #   $unit (String) - Abbreviation of the unit that $amount is in, e.g. "MB"

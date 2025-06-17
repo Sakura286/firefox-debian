@@ -23,12 +23,13 @@ sidebar-history-date-this-month =
     .heading = { DATETIME($date, dateStyle: "full") }
 sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+sidebar-history-site-localhost =
+    .heading = (файлҳои маҳаллӣ)
 sidebar-history-delete =
     .title = Нест кардан аз таърих
-sidebar-history-sort-by-date =
-    .label = Мураттаб кардан аз рӯи ном
-sidebar-history-sort-by-site =
-    .label = Мураттаб кардан аз рӯи сомона
 sidebar-history-clear =
     .label = Пок кардани таърих
 sidebar-history-sort-by-heading = Мураттаб аз рӯи:
@@ -105,12 +106,12 @@ sidebar-context-menu-close-remote-tab =
 
 ## Labels for sidebar history context menu items
 
-sidebar-history-context-menu-delete-page =
-    .label = Нест кардан аз таърих
 sidebar-history-context-menu-delete-page-2 =
     .label = Нест кардани саҳифа аз таърих
 sidebar-history-context-menu-bookmark-page =
     .label = Гузоштани хатбарак барои ин саҳифа…
+sidebar-history-context-menu-delete-pages =
+    .label = Нест кардани саҳифаҳо аз таърих
 
 ## Labels for sidebar menu items.
 
@@ -166,8 +167,6 @@ sidebar-menu-history-header =
     .heading = Таърих
 sidebar-menu-syncedtabs-header =
     .heading = Варақаҳо аз дастгоҳҳои дигар
-sidebar-menu-bookmarks-header =
-    .heading = Хатбаракҳо
 sidebar-menu-cpm-header =
     .heading = Ниҳонвожаҳо
 sidebar-panel-header-close-button =

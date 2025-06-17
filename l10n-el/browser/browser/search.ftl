@@ -49,14 +49,21 @@ install-search-engine = Προσθήκη του { $engineName } ως μηχαν�
 install-search-engine-add = Προσθήκη
 install-search-engine-no = Όχι
 
-## These strings are used for the add engine dialog when adding a custom search engine
-## in settings or when adding an HTML form as a search engine.
+## The following strings are used as input labels.
 
 add-engine-window =
     .title = Προσθήκη μηχανής αναζήτησης
     .style = min-width: 32em;
+edit-engine-window =
+    .title = Επεξεργασία μηχανής αναζήτησης
+    .style = min-width: 32em;
 add-engine-button = Προσθήκη προσαρμοσμένης μηχανής
 add-engine-name = Όνομα μηχανής αναζήτησης
+add-engine-url2 = URL με το «%s» στη θέση του όρου αναζήτησης
+add-engine-keyword2 = Λέξη-κλειδί (προαιρετικό)
+# POST and GET refer to the HTTP methods.
+add-engine-post-data = Δεδομένα POST με το «%s» στη θέση του όρου αναζήτησης (αφήστε το κενό για το GET)
+add-engine-suggest-url = URL προτάσεων με το «%s» στη θέση του όρου αναζήτησης (προαιρετικό)
 add-engine-keyword = Λέξη-κλειδί
 add-engine-url = URL μηχανής, χρησιμοποιήστε το %s αντί του όρου αναζήτησης
 add-engine-dialog =
@@ -64,3 +71,40 @@ add-engine-dialog =
     .buttonaccesskeyaccept = A
 engine-name-exists = Υπάρχει ήδη μια μηχανή με το ίδιο όνομα
 engine-keyword-exists = Υπάρχει ήδη μια μηχανή με αυτήν τη λέξη-κλειδί
+
+## The following placeholders are shown in the inputs when adding a new engine.
+
+add-engine-name-placeholder =
+    .placeholder = π.χ. Mozilla Developer Network
+add-engine-url-placeholder =
+    .placeholder = π.χ. https://developer.mozilla.com/search?q=%s
+add-engine-keyword-placeholder =
+    .placeholder = π.χ. @mdn
+
+## The following strings are used as error messages.
+
+add-engine-keyword-exists = Αυτή η λέξη-κλειδί χρησιμοποιείται ήδη. Δοκιμάστε μια άλλη.
+add-engine-name-exists = Αυτό το όνομα χρησιμοποιείται ήδη. Δοκιμάστε ένα άλλο.
+add-engine-no-name = Παρακαλούμε προσθέστε όνομα.
+add-engine-no-url = Παρακαλώ εισάγετε ένα URL.
+add-engine-invalid-url = Αυτό το URL δεν φαίνεται σωστό. Παρακαλούμε ελέγξτε το και δοκιμάστε ξανά.
+add-engine-invalid-protocol = Αυτό το URL δεν φαίνεται σωστό. Χρησιμοποιήστε URL που ξεκινά με http ή https.
+# This error is shown when the user typed URL is missing %s.
+add-engine-missing-terms-url = Δοκιμάστε να συμπεριλάβετε το %s στη θέση του όρου αναζήτησης.
+# This error is shown when the user typed post data is missing %s.
+add-engine-missing-terms-post-data = Δοκιμάστε να συμπεριλάβετε το %s στη θέση του όρου αναζήτησης.
+
+## The following strings are used as labels for the dialog's buttons.
+
+# buttonlabelextra1 is the label of a button to open the advanced section
+# of the dialog.
+add-engine-dialog2 =
+    .buttonlabelaccept = Προσθήκη μηχανής
+    .buttonaccesskeyaccept = Π
+    .buttonlabelextra1 = Σύνθετα
+# buttonlabelextra1 is the label of a button to open the advanced section
+# of the dialog.
+edit-engine-dialog =
+    .buttonlabelaccept = Αποθήκευση μηχανής
+    .buttonaccesskeyaccept = Α
+    .buttonlabelextra1 = Σύνθετα

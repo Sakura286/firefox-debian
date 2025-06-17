@@ -32,7 +32,7 @@ settings-page-title = Nastavenia
 search-input-box2 =
     .style = width: 15.4em
     .placeholder = Hľadať v nastaveniach
-managed-notice = Váš prehliadač spravuje vaša organizácia.
+managed-notice = Váš prehliadač je spravovaný vašou organizáciou.
 managed-notice-info-icon =
     .alt = Informácia
 category-list =
@@ -364,6 +364,9 @@ download-choose-folder =
 download-always-ask-where =
     .label = Vždy sa opýtať, kam uložiť súbory
     .accesskey = k
+download-private-browsing-delete =
+    .label = Odstrániť súbory stiahnuté v režime súkromného prehliadania po zatvorení všetkých súkromných okien
+    .accesskey = r
 applications-header = Aplikácie
 applications-description = Čo má { -brand-short-name } urobiť so súbormi stiahnutými z webu alebo s aplikáciami, ktoré používate pri prehliadaní.
 applications-filter =
@@ -518,6 +521,8 @@ performance-default-content-process-count =
 ## General Section - Browsing
 
 browsing-title = Prehliadanie
+browsing-group-label =
+    .aria-label = Prehliadanie
 browsing-use-autoscroll =
     .label = Použiť automatický posun
     .accesskey = a
@@ -652,6 +657,12 @@ home-prefs-weather-header =
     .label = Počasie
 home-prefs-weather-description = Dnešná predpoveď v skratke
 home-prefs-weather-learn-more-link = Ďalšie informácie
+home-prefs-trending-search-header =
+    .label = Populárne vyhľadávania
+home-prefs-trending-search-description = Populárne a často vyhľadávané témy
+# "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
+home-prefs-support-firefox-header =
+    .label = Podporiť { -brand-product-name }
 home-prefs-mission-message = Naši sponzori podporujú našu misiu budovať lepší web
 home-prefs-mission-message-learn-more-link = Pozrite sa ako
 # Variables:
@@ -723,6 +734,9 @@ search-remove-engine =
 search-add-engine =
     .label = Pridať
     .accesskey = P
+search-edit-engine =
+    .label = Upraviť
+    .accesskey = U
 search-find-more-link = Nájsť ďalšie vyhľadávacie moduly
 # This warning is displayed when the chosen keyword is already in use
 # ('Duplicate' is an adjective)
@@ -731,6 +745,10 @@ search-keyword-warning-title = Duplicitné kľúčové slovo
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Zadali ste kľúčové slovo, ktoré je v súčasnosti používané modulom "{ $name }". Vyberte nejaké iné.
 search-keyword-warning-bookmark = Zadali ste kľúčové slovo, ktoré je v súčasnosti používané jednou zo záložiek. Vyberte nejaké iné.
+# This warning is displayed when the chosen name is already in use.
+# Variables:
+#   $name (string) - Name of a search engine.
+edit-engine-name-warning-duplicate = Vyhľadávač s názvom “{ $name }” už existuje. Vyberte si iný názov.
 remove-engine-confirmation = Naozaj chcete odstrániť tento vyhľadávací modul?
 remove-engine-remove = Odstrániť
 remove-addon-engine-alert = Ak chcete odstrániť tento vyhľadávací modul, odstráňte príslušný doplnok.

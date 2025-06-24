@@ -367,6 +367,9 @@ download-choose-folder =
 download-always-ask-where =
     .label = Pśecej se pšašaś, źož dataje maju se składowaś
     .accesskey = P
+download-private-browsing-delete =
+    .label = Dataje lašowaś, kótarež su se ześěgnuli w priwatnem modusu, gaž se wšykne priwatne wokna zacynjaju
+    .accesskey = D
 applications-header = Nałoženja
 applications-description = Wubjeŕśo, kak { -brand-short-name } ma z datajami wobchadaś, kótarež z interneta ześěgujośo abo z nałoženjami, kótarež pśi pśeglědowanju wužywaśo.
 applications-filter =
@@ -521,6 +524,8 @@ performance-default-content-process-count =
 ## General Section - Browsing
 
 browsing-title = Pśeglědowanje
+browsing-group-label =
+    .aria-label = Pśeglědowanje
 browsing-use-autoscroll =
     .label = Awtomatiske pśesuwanje wužywaś
     .accesskey = A
@@ -655,6 +660,12 @@ home-prefs-weather-header =
     .label = Wjedro
 home-prefs-weather-description = Źinsajšna wjedrowa pśedpowěsć na jadno póglědnjenje
 home-prefs-weather-learn-more-link = Dalšne informacije
+home-prefs-trending-search-header =
+    .label = Woblubowane pytanja
+home-prefs-trending-search-description = Popularne a cesto pytane temy
+# "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
+home-prefs-support-firefox-header =
+    .label = { -brand-product-name } pódpěraś
 home-prefs-mission-message = Naše sponsory našu misiju pódpěraju, aby lěpšy web twórili
 home-prefs-mission-message-learn-more-link = Zgóńśo kak
 # Variables:
@@ -727,6 +738,9 @@ search-remove-engine =
 search-add-engine =
     .label = Pśidaś
     .accesskey = P
+search-edit-engine =
+    .label = Wobźěłaś
+    .accesskey = b
 search-find-more-link = Dalšne pytnice pytaś
 # This warning is displayed when the chosen keyword is already in use
 # ('Duplicate' is an adjective)
@@ -735,6 +749,10 @@ search-keyword-warning-title = Klucowe słowo duplicěrowaś
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Sćo klucowe słowo wubrał, kótarež wužywa se rowno wót "{ $name }". Pšosym wubjeŕśo druge.
 search-keyword-warning-bookmark = Sćo klucowe słowo wubrał, kótarež wužiwa se rowno wót cytańskich znemjenjow. Pšosym wubjeŕśo druge.
+# This warning is displayed when the chosen name is already in use.
+# Variables:
+#   $name (string) - Name of a search engine.
+edit-engine-name-warning-duplicate = Dajo južo pytnica z mjenim „{ $name }“. Pšosym wubjeŕśo druge mě.
 remove-engine-confirmation = Cośo toś tu pytnicu napšawdu wótwónoźeś?
 remove-engine-remove = Wótwónoźeś
 remove-addon-engine-alert = Aby toś tu pytnicu wótwónoźeł, wótwónoźćo zwězany dodank.

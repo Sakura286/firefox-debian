@@ -281,7 +281,7 @@ discopane-notice-learn-more = Daha fazla bilgi al
 # Notice for the colorway theme removal
 colorway-removal-notice-message =
     .heading = Renk kuşağı temalarınız kaldırıldı.
-    .message = { -brand-product-name } renk kuşağı koleksiyonu güncellendi. “Kayıtlı temalar” listenizdeki eski sürümleri kaldırdık. Yeni sürümler eklenti sitemizden indirebilirsiniz.
+    .message = { -brand-product-name } renk kuşağı koleksiyonu güncellendi. “Kayıtlı temalar” listenizdeki eski sürümleri kaldırdık. Yeni sürümleri eklenti sitemizden indirebilirsiniz.
 colorway-removal-notice-learn-more = Daha fazla bilgi alın
 colorway-removal-notice-button = Güncellenen renk kuşağı temalarını indirin
 privacy-policy = Gizlilik İlkeleri
@@ -304,9 +304,6 @@ find-more-themes = Daha fazla tema bul
 # used for screen readers.
 addon-options-button =
     .aria-label = Diğer seçenekler
-# Explanatory introduction to the list of recommended add-ons. The action word
-# ("recommends") in the final sentence is a link to external documentation.
-discopane-intro2 = Uzantılar ve temalar { -brand-product-name } tarayıcınızı özelleştirmenizi sağlar. Gizliliğinizi artırabilir, veriminizi yükseltebilir, multimedya oynatmayı iyileştirebilir, { -brand-product-name } tarayıcısının görünümünü değiştirebilir ve çok daha fazlasını yapabilirler. Bu küçük yazılım programları genellikle üçüncü şahıslar tarafından geliştirilir. Mükemmel güvenlik, performans ve işlevsellik için { -brand-product-name } ekibinin <a data-l10n-name="learn-more-trigger">önerdiği</a> bazı uzantı ve temaları keşfedin.
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
 # We hard code "Firefox" because we do not want to imply that a Firefox fork is
@@ -441,8 +438,6 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = Bu uzantı incelendi, güvenlik ve performans standartlarımızı karşıladığı onaylandı
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = { -brand-product-name } yalnızca güvenlik ve performans standartlarımızı karşılayan uzantıları önerir
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
@@ -454,8 +449,6 @@ addon-badge-line4 =
 # like the words "our" or "we".
 addon-badge-verified4 =
     .title = Bu uzantı incelendi, güvenlik ve performans standartlarını karşıladığı onaylandı
-addon-badge-verified3 =
-    .title = Bu uzantı incelendi, güvenlik ve performans standartlarımızı karşıladığı onaylandı
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
 # organisation other than Mozilla or the Firefox team are making the
@@ -498,6 +491,9 @@ shortcuts-heading = Uzantı kısayollarını yönet
 default-heading-search-label = Daha fazla eklenti bul
 addons-heading-search-input =
     .placeholder = addons.mozilla.org’da ara
+addons-heading-search-button =
+    .title = addons.mozilla.org’da ara
+    .aria-label = addons.mozilla.org’da ara
 addon-page-options-button =
     .title = Tüm eklentiler için araçlar
 
@@ -563,3 +559,33 @@ addon-permissions-required-data-collection = Toplanması gereken veriler:
 addon-permissions-optional-data-collection = Toplanması isteğe bağlı veriler:
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = İzinler ve veriler
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = { $extensionName } uzantısı tarafından kullanılıyor
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+mlmodel-about-inference = { -brand-short-name }, about:inference sayfasında bunu kullanır
+mlmodel-link-preview = { -brand-short-name }, bağlantıları ön izlediğinizde önemli noktaları oluşturmak için bunu kullanır
+mlmodel-pdfjs = { -brand-short-name }, PDF’lere eklediğiniz resimlere alternatif metin oluşturmak için bunu kullanır
+mlmodel-smart-tab-topic-engine = { -brand-short-name }, sekme gruplarınıza isim önermek için bunu kullanır
+mlmodel-smart-tab-embedding-engine = { -brand-short-name }, sekme gruplarınıza sekme önermek için bunu kullanır
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = Yerel YZ
+addon-category-mlmodel-title =
+    .title = Yerel YZ
+mlmodel-heading = Cihazınızdaki yapay zekâ modellerini yönetin
+mlmodel-description = Bazı { -brand-short-name } özellikleri ve uzantıları, cihazınızda yerel olarak çalışan yapay zekâ modellerine dayanır. Bu yaklaşım hem gizliliğinizi korur hem de çoğu zaman performansı artırır. <a data-l10n-name="learn-more">Daha fazla bilgi alın</a>
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = Kaldır
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = Dosya boyutu
+mlmodel-addon-detail-last-used-label = Son kullanım
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = Kullanan
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = Model kartı
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = Hugging Face’te görüntüle

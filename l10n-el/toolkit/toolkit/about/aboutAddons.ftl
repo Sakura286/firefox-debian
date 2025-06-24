@@ -310,14 +310,6 @@ addon-options-button =
     .aria-label = Περισσότερες επιλογές
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
-discopane-intro2 =
-    Οι επεκτάσεις και τα θέματα σάς επιτρέπουν να προσαρμόσετε το { -brand-product-name }. Μπορούν να
-    ενισχύσουν το απόρρητο και την παραγωγικότητα, να βελτιώσουν τα πολυμέσα, να αλλάξουν την εμφάνιση
-    του { -brand-product-name } και πολλά άλλα. Αυτά τα μικρά προγράμματα αναπτύσσονται συνήθως από
-    τρίτους δημιουργούς. Ακολουθεί μια συλλογή από <a data-l10n-name="learn-more-trigger">προτάσεις</a> του { -brand-product-name }
-    για μέγιστη ασφάλεια, παραγωγικότητα και λειτουργικότητα.
-# Explanatory introduction to the list of recommended add-ons. The action word
-# ("recommends") in the final sentence is a link to external documentation.
 # We hard code "Firefox" because we do not want to imply that a Firefox fork is
 # making this recommendation.
 discopane-intro3 =
@@ -456,8 +448,6 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = Αυτή η επέκταση έχει ελεγχθεί και πληροί τα πρότυπα ασφαλείας και επιδόσεών μας
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = Το { -brand-product-name } προτείνει μόνο επεκτάσεις που πληρούν τα πρότυπα ασφαλείας και επιδόσεών μας
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
@@ -469,8 +459,6 @@ addon-badge-line4 =
 # like the words "our" or "we".
 addon-badge-verified4 =
     .title = Αυτή η επέκταση έχει ελεγχθεί και πληροί τα πρότυπα ασφαλείας και επιδόσεων
-addon-badge-verified3 =
-    .title = Αυτή η επέκταση έχει ελεγχθεί και πληροί τα πρότυπα ασφαλείας και επιδόσεών μας
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
 # organisation other than Mozilla or the Firefox team are making the
@@ -513,6 +501,9 @@ shortcuts-heading = Διαχείριση συντομεύσεων επεκτάσ
 default-heading-search-label = Εύρεση περισσότερων προσθέτων
 addons-heading-search-input =
     .placeholder = Αναζήτηση στο addons.mozilla.org
+addons-heading-search-button =
+    .title = Αναζήτηση στο addons.mozilla.org
+    .aria-label = Αναζήτηση στο addons.mozilla.org
 addon-page-options-button =
     .title = Εργαλεία για όλα τα πρόσθετα
 
@@ -578,3 +569,33 @@ addon-permissions-required-data-collection = Συλλογή υποχρεωτικ
 addon-permissions-optional-data-collection = Συλλογή προαιρετικών δεδομένων:
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = Δικαιώματα και δεδομένα
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = Χρησιμοποιείται από την επέκταση { $extensionName }
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+mlmodel-about-inference = Χρησιμοποιείται από το { -brand-short-name } στο about:inference
+mlmodel-link-preview = Χρησιμοποιείται από το { -brand-short-name } για τη δημιουργία βασικών σημείων κατά την προεπισκόπηση συνδέσμων
+mlmodel-pdfjs = Χρησιμοποιείται από το { -brand-short-name } για τη δημιουργία εναλλακτικού κειμένου για τις εικόνες που προσθέτετε σε αρχεία PDF
+mlmodel-smart-tab-topic-engine = Χρησιμοποιείται από το { -brand-short-name } για την πρόταση ονομάτων για τις ομάδες καρτελών σας
+mlmodel-smart-tab-embedding-engine = Χρησιμοποιείται από το { -brand-short-name } για την πρόταση καρτελών για τις ομάδες καρτελών σας
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = ΤΝ συσκευής
+addon-category-mlmodel-title =
+    .title = ΤΝ συσκευής
+mlmodel-heading = Διαχείριση μοντέλων ΤΝ συσκευής
+mlmodel-description = Ορισμένες δυνατότητες και επεκτάσεις του { -brand-short-name } βασίζονται σε μοντέλα τεχνητής νοημοσύνης, τα οποία λειτουργούν τοπικά στη συσκευή σας. Αυτή η προσέγγιση προστατεύει το απόρρητό σας και, σε πολλές περιπτώσεις, βελτιώνει τις επιδόσεις. <a data-l10n-name="learn-more">Μάθετε περισσότερα</a>
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = Αφαίρεση
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = Μέγεθος αρχείου
+mlmodel-addon-detail-last-used-label = Τελευταία χρήση
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = Χρήση από
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = Κάρτα μοντέλου
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = Προβολή στο Hugging Face

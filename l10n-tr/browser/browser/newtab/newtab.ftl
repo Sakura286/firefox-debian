@@ -189,6 +189,8 @@ newtab-label-sponsored-by = { $sponsor } sponsorluğunda
 #   $source (string) - The name of a company or their domain
 #   $timeToRead (number) - The estimated number of minutes to read this story
 newtab-label-source-read-time = { $source } · { $timeToRead } dk
+# This string is used under fixed size ads to indicate sponsored content
+newtab-label-sponsored-fixed = Sponsorlu
 
 ## Section Menu: These strings are displayed in the section context menu and are
 ## meant as a call to action for the given section.
@@ -310,6 +312,9 @@ newtab-custom-recent-toggle =
 newtab-custom-weather-toggle =
     .label = Hava durumu
     .description = Bugünkü hava durumu tahmini
+newtab-custom-trending-search-toggle =
+    .label = Gündemdeki aramalar
+    .description = Popüler ve sıkça aranan konular
 newtab-custom-close-button = Kapat
 newtab-custom-settings = Diğer ayarları yönet
 
@@ -557,3 +562,14 @@ newtab-report-cancel = Vazgeç
 newtab-report-submit = Gönder
 newtab-toast-thanks-for-reporting =
     .message = Raporunuz için teşekkür ederiz.
+
+## Strings for trending searches
+
+# "Trending on Google" refers to the trending topics coming from Google Search, usually seen when a user is focused on the search bar
+newtab-trending-searches-trending-on-google = Google Gündeminde
+newtab-trending-searches-show-trending =
+    .title = Arama trendlerini göster
+newtab-trending-searches-hide-trending =
+    .title = Arama trendlerini gizle
+newtab-trending-searches-learn-more = Daha fazla bilgi al
+newtab-trending-searches-dismiss = Arama trendlerini gizle

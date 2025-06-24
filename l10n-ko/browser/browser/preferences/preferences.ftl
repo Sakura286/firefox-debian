@@ -349,6 +349,9 @@ download-choose-folder =
 download-always-ask-where =
     .label = 파일을 저장할 위치를 항상 묻기
     .accesskey = A
+download-private-browsing-delete =
+    .label = 모든 사생활 보호 창이 닫힐 때, 사생활 보호 모드에서 다운로드한 파일 삭제
+    .accesskey = D
 applications-header = 애플리케이션
 applications-description = { -brand-short-name }가 웹에서 다운로드한 파일이나 탐색하는 동안에 사용하는 애플리케이션을 처리하는 방법을 선택하세요.
 applications-filter =
@@ -503,6 +506,8 @@ performance-default-content-process-count =
 ## General Section - Browsing
 
 browsing-title = 탐색
+browsing-group-label =
+    .aria-label = 탐색
 browsing-use-autoscroll =
     .label = 자동 스크롤 사용
     .accesskey = a
@@ -637,7 +642,13 @@ home-prefs-weather-header =
     .label = 날씨
 home-prefs-weather-description = 오늘의 일기예보를 한눈에
 home-prefs-weather-learn-more-link = 더 알아보기
-home-prefs-mission-message = 스폰서는 더 나은 웹을 구축하는 우리의 사명을 지원합니다
+home-prefs-trending-search-header =
+    .label = 인기 검색어
+home-prefs-trending-search-description = 인기 있고 자주 검색되는 주제
+# "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
+home-prefs-support-firefox-header =
+    .label = { -brand-product-name } 지원
+home-prefs-mission-message = 스폰서는 더 나은 웹을 만들려는 우리의 사명을 지원합니다
 home-prefs-mission-message-learn-more-link = 방법 알아보기
 # Variables:
 #   $num (number) - Number of rows displayed
@@ -703,6 +714,9 @@ search-remove-engine =
 search-add-engine =
     .label = 추가
     .accesskey = A
+search-edit-engine =
+    .label = 편집
+    .accesskey = E
 search-find-more-link = 검색 엔진 더 찾기
 # This warning is displayed when the chosen keyword is already in use
 # ('Duplicate' is an adjective)
@@ -711,6 +725,10 @@ search-keyword-warning-title = 키워드 복사
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = "{ $name }"에서 이미 사용 중인 키워드를 선택했습니다. 다른 것을 선택하세요.
 search-keyword-warning-bookmark = 북마크에서 이미 사용 중인 키워드를 선택했습니다. 다른 것을 선택하세요.
+# This warning is displayed when the chosen name is already in use.
+# Variables:
+#   $name (string) - Name of a search engine.
+edit-engine-name-warning-duplicate = 이미 “{ $name }” 이름의 검색 엔진이 있습니다. 다른 이름을 선택해 주세요.
 remove-engine-confirmation = 이 검색 엔진을 제거하시겠습니까?
 remove-engine-remove = 제거
 remove-addon-engine-alert = 이 검색 엔진을 제거하려면 관련 부가 기능도 삭제하세요.

@@ -47,7 +47,7 @@ detail-contributions-button = Wspomóż
     .title = Wspomóż rozwój tego dodatku
     .accesskey = s
 detail-update-type =
-    .value = Aktualizacje automatyczne
+    .value = Aktualizacje automatyczne:
 detail-update-default =
     .label = ustawienia domyślne
     .tooltiptext = Instaluj aktualizacje automatycznie tylko, jeśli takie jest domyślne ustawienie
@@ -307,9 +307,6 @@ addon-options-button =
     .aria-label = Więcej opcji
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
-discopane-intro2 = Rozszerzenia i motywy pozwalają dostosować { -brand-product-name(case: "acc") }. Mogą polepszać prywatność, zwiększać produktywność, ulepszać multimedia, zmieniać wygląd { -brand-product-name(case: "gen") } i wiele więcej. Te małe programy są często tworzone przez osoby trzecie. Poniżej znajduje się wybór wyjątkowo bezpiecznych, wydajnych i funkcjonalnych dodatków <a data-l10n-name="learn-more-trigger">polecanych</a> przez { -brand-product-name(case: "acc") }.
-# Explanatory introduction to the list of recommended add-ons. The action word
-# ("recommends") in the final sentence is a link to external documentation.
 # We hard code "Firefox" because we do not want to imply that a Firefox fork is
 # making this recommendation.
 discopane-intro3 = Rozszerzenia i motywy pozwalają dostosować { -brand-product-name(case: "acc") }. Mogą polepszać prywatność, zwiększać produktywność, ulepszać multimedia, zmieniać wygląd { -brand-product-name(case: "gen") } i wiele więcej. Te małe programy są często tworzone przez osoby trzecie. Poniżej znajduje się wybór wyjątkowo bezpiecznych, wydajnych i funkcjonalnych dodatków <a data-l10n-name="learn-more-trigger">polecanych</a> przez Firefoksa.
@@ -419,12 +416,12 @@ addon-detail-group-label-private-browsing =
 ## where add-ons are normally blocked for security reasons.
 
 # Used as a description for the option to allow or block an add-on on quarantined domains.
-addon-detail-quarantined-domains-label = Działanie na witrynach z ograniczeniami
+addon-detail-quarantined-domains-label = Działanie na witrynach z ograniczeniami:
 # Used as help text part of the quarantined domains UI controls row.
 addon-detail-quarantined-domains-help = Zezwolenie spowoduje, że rozszerzenie będzie miało dostęp do witryn z ograniczeniami nałożonymi przez { -vendor-short-name(case: "acc") }. Zezwalaj tylko wtedy, gdy ufasz temu rozszerzeniu.
 # Used as label and tooltip text on the radio inputs associated to the quarantined domains UI controls.
-addon-detail-quarantined-domains-allow = Zezwól
-addon-detail-quarantined-domains-disallow = Nie zezwalaj
+addon-detail-quarantined-domains-allow = zezwól
+addon-detail-quarantined-domains-disallow = nie zezwalaj
 # aria-label associated to the quarantined domains exempt row to help screen readers to announce the group.
 addon-detail-group-label-quarantined-domains =
     .aria-label = { addon-detail-quarantined-domains-label }
@@ -443,8 +440,6 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = To rozszerzenie zostało sprawdzone pod kątem zgodności z naszymi standardami bezpieczeństwa i wydajności
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = { -brand-product-name } poleca wyłącznie rozszerzenia spełniające nasze standardy bezpieczeństwa i wydajności
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
@@ -456,8 +451,6 @@ addon-badge-line4 =
 # like the words "our" or "we".
 addon-badge-verified4 =
     .title = To rozszerzenie zostało sprawdzone pod kątem zgodności ze standardami bezpieczeństwa i wydajności
-addon-badge-verified3 =
-    .title = To rozszerzenie zostało sprawdzone pod kątem zgodności z naszymi standardami bezpieczeństwa i wydajności
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
 # organisation other than Mozilla or the Firefox team are making the
@@ -500,6 +493,9 @@ shortcuts-heading = Zarządzanie skrótami rozszerzeń
 default-heading-search-label = Znajdź więcej dodatków
 addons-heading-search-input =
     .placeholder = Szukaj na stronie addons.mozilla.org
+addons-heading-search-button =
+    .title = Szukaj na stronie addons.mozilla.org
+    .aria-label = Szukaj na stronie addons.mozilla.org
 addon-page-options-button =
     .title = Narzędzia dla wszystkich dodatków
 
@@ -565,3 +561,33 @@ addon-permissions-required-data-collection = Wymagane zbieranie danych:
 addon-permissions-optional-data-collection = Opcjonalne zbieranie danych:
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = Uprawnienia i dane
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = Używane przez rozszerzenie { $extensionName }
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+mlmodel-about-inference = { -brand-short-name } używa tego na about:inference
+mlmodel-link-preview = { -brand-short-name } używa tego do generowania punktów kluczowych podczas podglądu odnośników
+mlmodel-pdfjs = { -brand-short-name } używa tego do tworzenia tekstu alternatywnego dla obrazów dodawanych do plików PDF
+mlmodel-smart-tab-topic-engine = { -brand-short-name } używa tego do podpowiadania nazw grup kart
+mlmodel-smart-tab-embedding-engine = { -brand-short-name } używa tego do podpowiadania kart grup kart
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = Sztuczna inteligencja na urządzeniu
+addon-category-mlmodel-title =
+    .title = Sztuczna inteligencja na urządzeniu
+mlmodel-heading = Zarządzaj modelami sztucznej inteligencji na urządzeniu
+mlmodel-description = Niektóre funkcje i rozszerzenia { -brand-short-name(case: "gen") } korzystają z modeli sztucznej inteligencji działających lokalnie na Twoim urządzeniu. Takie podejście chroni Twoją prywatność i w wielu przypadkach przyspiesza działanie. <a data-l10n-name="learn-more">Więcej informacji</a>
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = Usuń
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = Rozmiar pliku
+mlmodel-addon-detail-last-used-label = Ostatnie użycie
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = Używane przez
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = Karta modelu
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = Otwórz na Hugging Face

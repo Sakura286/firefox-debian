@@ -312,9 +312,6 @@ addon-options-button =
     .aria-label = Altre opzioni
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
-discopane-intro2 = Estensioni e temi ti consentono di personalizzare { -brand-product-name }. Possono aiutarti a potenziare la tua privacy, incrementare la produttività, migliorare l’esperienza con i contenuti multimediali, cambiare l’aspetto di { -brand-product-name } e molto altro ancora. Queste piccole applicazioni software sono spesso sviluppate da terze parti. Qui trovi una selezione di elementi <a data-l10n-name="learn-more-trigger">consigliati</a> da { -brand-product-name } per sicurezza, prestazioni e funzionalità eccezionali.
-# Explanatory introduction to the list of recommended add-ons. The action word
-# ("recommends") in the final sentence is a link to external documentation.
 # We hard code "Firefox" because we do not want to imply that a Firefox fork is
 # making this recommendation.
 discopane-intro3 = Estensioni e temi ti consentono di personalizzare { -brand-product-name }. Possono aiutarti a potenziare la tua privacy, incrementare la produttività, migliorare l’esperienza con i contenuti multimediali, cambiare l’aspetto di { -brand-product-name } e molto altro ancora. Queste piccole applicazioni software sono spesso sviluppate da terze parti. Qui trovi una selezione di elementi <a data-l10n-name="learn-more-trigger">consigliati</a> da Firefox per sicurezza, prestazioni e funzionalità eccezionali.
@@ -425,7 +422,7 @@ addon-detail-group-label-private-browsing =
 # Used as a description for the option to allow or block an add-on on quarantined domains.
 addon-detail-quarantined-domains-label = Funzionamento in siti con restrizioni
 # Used as help text part of the quarantined domains UI controls row.
-addon-detail-quarantined-domains-help = Se viene garantito il permesso, l’estensione avrà accesso a siti con restrizioni identificati da { -vendor-short-name }. Consentire solo se si considera l’estensione affidabile.
+addon-detail-quarantined-domains-help = Se viene garantito il permesso, l’estensione avrà accesso a siti con restrizioni identificati da { -vendor-short-name }. Consentire solo se si considera l’estensione attendibile.
 # Used as label and tooltip text on the radio inputs associated to the quarantined domains UI controls.
 addon-detail-quarantined-domains-allow = Consenti
 addon-detail-quarantined-domains-disallow = Non consentire
@@ -447,8 +444,6 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = Questa estensione è stata verificata per garantire il rispetto dei nostri standard in materia di sicurezza e prestazioni
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = Vengono consigliate solo estensioni che soddisfano i requisiti di sicurezza e prestazioni di { -brand-product-name }
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
@@ -460,8 +455,6 @@ addon-badge-line4 =
 # like the words "our" or "we".
 addon-badge-verified4 =
     .title = Questa estensione è stata verificata per garantire il rispetto degli standard in materia di sicurezza e prestazioni
-addon-badge-verified3 =
-    .title = Questa estensione è stata verificata per garantire il rispetto dei nostri standard in materia di sicurezza e prestazioni
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
 # organisation other than Mozilla or the Firefox team are making the
@@ -504,6 +497,9 @@ shortcuts-heading = Gestione scorciatoie da tastiera
 default-heading-search-label = Trova altri componenti aggiuntivi
 addons-heading-search-input =
     .placeholder = Cerca in addons.mozilla.org
+addons-heading-search-button =
+    .title = Cerca in addons.mozilla.org
+    .aria-label = Cerca in addons.mozilla.org
 addon-page-options-button =
     .title = Strumenti per tutti i componenti aggiuntivi
 
@@ -569,4 +565,34 @@ addon-permissions-required-data-collection = Raccolta dati obbligatoria:
 addon-permissions-optional-data-collection = Raccolta dati facoltativa:
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = Permessi e dati
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = Utilizzato dall’estensione { $extensionName }
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+mlmodel-about-inference = { -brand-short-name } utilizza questo modello in about:inference
+mlmodel-link-preview = { -brand-short-name } utilizza questo modello per generare punti chiave quando visualizzi l’anteprima dei link
+mlmodel-pdfjs = { -brand-short-name } utilizza questo modello per creare testo alternativo per le immagini che aggiungi ai PDF
+mlmodel-smart-tab-topic-engine = { -brand-short-name } utilizza questo modello per suggerire nomi per i gruppi di schede
+mlmodel-smart-tab-embedding-engine = { -brand-short-name } utilizza questo modello per suggerire schede per i gruppi di schede
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = IA sul dispositivo
+addon-category-mlmodel-title =
+    .title = IA sul dispositivo
+mlmodel-heading = Gestisci i modelli di IA sul dispositivo
+mlmodel-description = Alcune funzioni ed estensioni di { -brand-short-name } utilizzano modelli di intelligenza artificiale che funzionano localmente sul tuo dispositivo. Questo approccio protegge la tua privacy e, in molti casi, velocizza le prestazioni. <a data-l10n-name="learn-more">Ulteriori informazioni</a>
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = Rimuovi
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = Dimensione file
+mlmodel-addon-detail-last-used-label = Ultimo utilizzo
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = Utilizzato da
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = Scheda modello
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = Visualizza su Hugging Face
 

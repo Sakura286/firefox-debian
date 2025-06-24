@@ -49,14 +49,21 @@ install-search-engine = { $engineName } tafoegje as sykmasine?
 install-search-engine-add = Tafoegje
 install-search-engine-no = Nee
 
-## These strings are used for the add engine dialog when adding a custom search engine
-## in settings or when adding an HTML form as a search engine.
+## The following strings are used as input labels.
 
 add-engine-window =
     .title = Sykmasine tafoegje
     .style = min-width: 32em;
+edit-engine-window =
+    .title = Sykmasine bewurkje
+    .style = min-width: 32em;
 add-engine-button = Oanpaste sykmasine tafoegje…
 add-engine-name = Namme sykmasine
+add-engine-url2 = URL mei %s op it plak fan de sykterm
+add-engine-keyword2 = Trefwurd (opsjoneel)
+# POST and GET refer to the HTTP methods.
+add-engine-post-data = POST-gegevens mei %s yn stee fan de sykterm (leech litte foar GET)
+add-engine-suggest-url = URL foar suggestjes mei %s op plak fan sykterm (opsjoneel)
 add-engine-keyword = Trefwurd
 add-engine-url = URL fan sykmasine, brûk %s op it plak fan de sykterm
 add-engine-dialog =
@@ -64,3 +71,40 @@ add-engine-dialog =
     .buttonaccesskeyaccept = t
 engine-name-exists = Der bestiet al in sykmasine mei dy namme
 engine-keyword-exists = Der bestiet al in sykmasine mei dat trefwurd
+
+## The following placeholders are shown in the inputs when adding a new engine.
+
+add-engine-name-placeholder =
+    .placeholder = byg. Mozilla Developer Network
+add-engine-url-placeholder =
+    .placeholder = byg. https://developer.mozilla.com/search?q=%s
+add-engine-keyword-placeholder =
+    .placeholder = byg. @mdn
+
+## The following strings are used as error messages.
+
+add-engine-keyword-exists = Dat trefwurd wurdt al brûkt. Probearje in oare.
+add-engine-name-exists = Dy namme wurdt al brûkt. Kies in oare.
+add-engine-no-name = Foegje in namme ta.
+add-engine-no-url = Fier in URL yn.
+add-engine-invalid-url = Dy URL sjocht der net goed út. Kontrolearje dizze en probearje it opnij.
+add-engine-invalid-protocol = Dy URL sjocht der net goed út. Brûk in URL dy’t begjint mei http of https.
+# This error is shown when the user typed URL is missing %s.
+add-engine-missing-terms-url = Probearje %s op te nimmen op it plak fan de sykterm.
+# This error is shown when the user typed post data is missing %s.
+add-engine-missing-terms-post-data = Probearje %s op te nimmen op it plak fan de sykterm.
+
+## The following strings are used as labels for the dialog's buttons.
+
+# buttonlabelextra1 is the label of a button to open the advanced section
+# of the dialog.
+add-engine-dialog2 =
+    .buttonlabelaccept = Sykmasine tafoegje
+    .buttonaccesskeyaccept = t
+    .buttonlabelextra1 = Avansearre
+# buttonlabelextra1 is the label of a button to open the advanced section
+# of the dialog.
+edit-engine-dialog =
+    .buttonlabelaccept = Sykmasine bewarje
+    .buttonaccesskeyaccept = y
+    .buttonlabelextra1 = Avansearre

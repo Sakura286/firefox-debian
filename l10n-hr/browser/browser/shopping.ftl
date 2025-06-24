@@ -239,8 +239,8 @@ shopping-onboarding-dynamic-subtitle-1 = Provjeri pouzdanost recenzija proizvoda
 #   $currentSite (str) - The current shopping page name
 shopping-onboarding-single-subtitle = Provjeri pouzdanost recenzija proizvoda na <b>{ $currentSite }</b> prije kupnje. Provjera recenzija, eksperimentalna { -brand-product-name } funkcija je ugrađena izravno u preglednik.
 shopping-onboarding-body = Koristeći snagu { -fakespot-brand-full-name }, pomažemo vam da izbjegnete pristrane i neautentične recenzije. Naš AI model stalno se poboljšava kako bi vas zaštitio dok kupujete. <a data-l10n-name="learn_more">Saznajte više</a>
-shopping-onboarding-opt-in-privacy-policy-and-terms-of-use3 = Označavanjem gumba „{ shopping-onboarding-opt-in-button }” prihvaćaš { -brand-product-name } <a data-l10n-name="privacy_policy">pravila privatnosti</a> i { -fakespot-brand-name } <a data-l10n-name="terms_of_use">uvjete korištenja.</a>
-shopping-onboarding-opt-in-button = Da, probaj
+shopping-onboarding-opt-in-privacy-policy-and-terms-of-use3 = Odabirom opcije „{ shopping-onboarding-opt-in-button }” prihvaćaš { -brand-product-name } <a data-l10n-name="privacy_policy">politiku privatnosti</a> i { -fakespot-brand-name } <a data-l10n-name="terms_of_use">uvjete korištenja.</a>
+shopping-onboarding-opt-in-button = Da, isprobaj
 shopping-onboarding-not-now-button = Ne sada
 shopping-onboarding-dialog-close-button =
     .title = Zatvori
@@ -254,23 +254,73 @@ shopping-onboarding-welcome-steps-indicator-label =
 
 ## Review Checker in Integrated sidebar
 
+# Opt-in message strings for Review Checker when it is integrated into the global sidebar.
+shopping-opt-in-integrated-headline = Kupuj s povjerenjem
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-opt-in-integrated-subtitle = Uključi provjeru recenzija od { -brand-product-name }a za prikaz pouzdanosti recenzija proizvoda prije kupnje. Provjera recenzija koristi UI tehnologiju za analizu recenzija i radi kada kupuješ na { $firstSite }, { $secondSite } i { $thirdSite }. <a data-l10n-name="learn_more">Saznaj više</a>
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-opt-in-integrated-subtitle-unsupported-site = Provjera recenzija od { -brand-product-name }a pomaže saznati pouzdanost recenzija proizvoda prije kupnje. Ona koristi UI tehnologiju za analizu recenzija i radi kada kupuješ na { $firstSite }, { $secondSite } i { $thirdSite }. <a data-l10n-name="learn_more">Saznaj više</a>
 
 ## Messages for callout for users not opted into the sidebar integrated version of Review Checker.
 
+shopping-callout-opt-in-integrated-headline = Možeš li vjerovati ovim recenzijama?
+# Appears underneath shopping-opt-in-integrated-headline to answer the question 'Can you trust these reviews?'
+shopping-callout-not-opted-in-integrated-paragraph1 = Uključi provjeru recenzija od { -brand-product-name }a da bi to saznao/la. Pokreće ga { -fakespot-brand-full-name } i koristi UI tehnologiju za analizu recenzija.
+shopping-callout-not-opted-in-integrated-paragraph2 = Odabirom opcije „{ shopping-opt-in-integrated-button }” prihvaćaš { -brand-product-name } <a data-l10n-name="privacy_policy">napomenu o privatnosti</a> i { -fakespot-brand-full-name } <a data-l10n-name="terms_of_use">uvjete korištenja</a>.
+shopping-callout-not-opted-in-integrated-reminder-dismiss-button = Odbaci
+shopping-callout-not-opted-in-integrated-reminder-accept-button = Uključi provjeru recenzija
+shopping-opt-in-integrated-privacy-policy-and-terms-of-use = Provjeru recenzija pokreće { -fakespot-brand-full-name }. Odabirom opcije „{ shopping-opt-in-integrated-button }” prihvaćaš { -brand-product-name } <a data-l10n-name="privacy_policy">napomenu o privatnosti</a> i { -fakespot-brand-name } <a data-l10n-name="terms_of_use">uvjete korištenja</a>.
+shopping-opt-in-integrated-button = Isprobaj provjeru recenzija
 
 ## Message strings for Review Checker's empty states.
 
+shopping-empty-state-header = Spremno za provjeru recenzija
+shopping-empty-state-supported-site = Pogledaj proizvod i { -brand-product-name } će provjeriti jesu li recenzije pouzdane.
+# We show a list of sites supported by Review Checker whenever a user opens the feature in an unsupported site.
+# This string will be displayed above the list of sites. The list will be hardcoded and does not require localization.
+shopping-empty-state-non-supported-site = Provjera recenzija radi kada kupuješ na:
 
 ## Confirm disabling Review Checker for newly opted out users
 
+shopping-integrated-callout-opted-out-title = Provjera recenzija je isključena
+shopping-integrated-callout-opted-out-subtitle = Za ponovno uključivanje odaberi oznaku sa cijenom u bočnoj traci i uključi provjeru recenzija.
 
 ## Callout for where to find Review Checker when the sidebar closes
 
+shopping-integrated-callout-sidebar-closed-title = Vrati se na provjeru recenzija
+shopping-integrated-callout-sidebar-closed-subtitle = Odaberi oznaku sa cijenom u bočnoj traci i pogledaj je li možeš vjerovati recenzijama proizvoda.
+shopping-integrated-callout-no-logo-sidebar-closed-subtitle = Odaberi gumb bočne trake i pogledaj je li možeš vjerovati recenzijama proizvoda.
 
 ## Strings for a notification card about Review Checker's new position in the sidebar.
 ## The card will only appear for users that have the default sidebar position, which is on the left side for non RTL locales.
 ## Review Checker in the sidebar is only available to US users at this time, so we can assume that the default position is on the left side.
 
+shopping-integrated-new-position-notification-title = Ista provjera recenzija, novo mjesto
+shopping-integrated-new-position-notification-move-right-subtitle = Zadrži alat za provjeru recenzija i ostatak { -brand-product-name } bočne trake ovdje – ili ih premjesti na desnu stranu. Prebaci sada ili bilo kada u <a data-l10n-name="sidebar_settings">postavkama bočne trake</a>.
+shopping-integrated-new-position-notification-move-left-subtitle = Zadrži alat za provjeru recenzija i ostatak { -brand-product-name } bočne trake ovdje – ili ih premjesti na lijevu stranu. Prebaci sada ili bilo kada u <a data-l10n-name="sidebar_settings">postavkama bočne trake</a>.
+shopping-integrated-new-position-notification-move-right-button = Premjesti desno
+shopping-integrated-new-position-notification-move-left-button = Premjesti lijevo
+shopping-integrated-new-position-notification-dismiss-button = Razumijem
 
 ## Combined setting for auto-open and auto-close.
 
+shopping-settings-auto-open-and-close-toggle =
+    .label = Automatski otvori i zatvori provjeru recenzija
+# Description text for regions where we support three sites. Sites are limited to Amazon, Walmart and Best Buy.
+# Variables:
+#   $firstSite (String) - The first shopping page name
+#   $secondSite (String) - The second shopping page name
+#   $thirdSite (String) - The third shopping page name
+shopping-settings-auto-open-and-close-description-three-sites = Otvara se kada gledaš proizvode na { $firstSite }, { $secondSite } i { $thirdSite } i zatvara se kada te stranice napustiš
+# Description text for regions where we support only one site (e.g. currently used in FR/DE with Amazon).
+# Variables:
+#   $currentSite (String) - The current shopping page name
+shopping-settings-auto-open-and-close-description-single-site = Otvara se kada gledaš proizvode na { $currentSite } i zatvara se kada tu stranicu napustiš

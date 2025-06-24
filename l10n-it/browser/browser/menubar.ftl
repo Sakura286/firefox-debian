@@ -263,6 +263,9 @@ menu-tools =
 menu-tools-downloads =
     .label = Download
     .accesskey = D
+menu-tools-extensions-and-themes =
+    .label = Estensioni e temi
+    .accesskey = E
 menu-tools-addons-and-themes =
     .label = Estensioni e temi
     .accesskey = E
@@ -352,3 +355,4 @@ menu-help-not-deceptive =
     .accesskey = e
 menu-report-broken-site =
     .label = Segnala problemi con il sito
+

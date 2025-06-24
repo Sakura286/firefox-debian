@@ -298,14 +298,6 @@ addon-options-button =
     .aria-label = Altere optiones
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
-discopane-intro2 =
-    Extensiones e themas te permitte de personalisar { -brand-product-name }. Illos pote potentiar le confidentialitate,
-    augmentar le productivitate, meliorar le medios, cambiar le apparentia de { -brand-product-name }, e
-    tanto plus. Iste micre programmas software es sovente disveloppate per un tertie parte. Ecce
-    un selection { -brand-product-name } <a data-l10n-name="learn-more-trigger">consiliate</a>
-    pro securitate, prestation, e functionalitate exceptional.
-# Explanatory introduction to the list of recommended add-ons. The action word
-# ("recommends") in the final sentence is a link to external documentation.
 # We hard code "Firefox" because we do not want to imply that a Firefox fork is
 # making this recommendation.
 discopane-intro3 =
@@ -443,8 +435,6 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = Iste extension ha essite revidite pro satisfacer nostre standards de securitate e rendimento
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = { -brand-product-name } recommenda solmente le extensiones que satisface nostre normas de securitate e efficientia.
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
@@ -456,8 +446,6 @@ addon-badge-line4 =
 # like the words "our" or "we".
 addon-badge-verified4 =
     .title = Iste extension ha essite revidite pro satisfacer le standards de securitate e prestation
-addon-badge-verified3 =
-    .title = Iste extension ha essite revidite pro satisfacer nostre standards de securitate e rendimento
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
 # organisation other than Mozilla or the Firefox team are making the
@@ -500,6 +488,9 @@ shortcuts-heading = Gerer le accessos directe al extensiones
 default-heading-search-label = Cercar altere additivos
 addons-heading-search-input =
     .placeholder = Cercar sur addons.mozilla.org
+addons-heading-search-button =
+    .title = Cercar sur addons.mozilla.org
+    .aria-label = Cercar sur addons.mozilla.org
 addon-page-options-button =
     .title = Instrumentos pro tote le additivos
 
@@ -565,3 +556,33 @@ addon-permissions-required-data-collection = Collection de datos necessari:
 addon-permissions-optional-data-collection = Collection de datos optional:
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = Permissos e datos
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = Usate per le extension { $extensionName }
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+mlmodel-about-inference = { -brand-short-name } usa isto in about:inference
+mlmodel-link-preview = { -brand-short-name } usa isto pro generar punctos clave quando tu vide preliminarmente ligamines
+mlmodel-pdfjs = { -brand-short-name } usa isto pro crear texto alternative pro imagines addite a files PDF
+mlmodel-smart-tab-topic-engine = { -brand-short-name } usa isto pro suggerer nomines pro tu gruppos de schedas
+mlmodel-smart-tab-embedding-engine = { -brand-short-name } usa isto pro suggerer schedas pro tu gruppos de schedas
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = IA sur apparato
+addon-category-mlmodel-title =
+    .title = IA sur apparato
+mlmodel-heading = Gerer modellos de IA sur apparato
+mlmodel-description = Alcun functiones e extensiones in { -brand-short-name } es supportate per modellos de IA que functiona localmente sur tu apparato. Iste approche protege tu confidentialitate e, in multe casos, accelera le prestationes. <a data-l10n-name="learn-more">Pro saper plus</a>
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = Remover
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = Dimension de file
+mlmodel-addon-detail-last-used-label = Ultimemente usate
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = Usate per
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = Scheda modello
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = Vider sur Hugging Face

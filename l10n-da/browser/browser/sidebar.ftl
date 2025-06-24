@@ -23,12 +23,13 @@ sidebar-history-date-this-month =
     .heading = { DATETIME($date, dateStyle: "full") }
 sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+sidebar-history-site-localhost =
+    .heading = (lokale filer)
 sidebar-history-delete =
     .title = Slet fra historik
-sidebar-history-sort-by-date =
-    .label = Sorter efter dato
-sidebar-history-sort-by-site =
-    .label = Sorter efter websted
 sidebar-history-clear =
     .label = Ryd historik
 sidebar-history-sort-by-heading = Sorter efter:
@@ -105,12 +106,12 @@ sidebar-context-menu-close-remote-tab =
 
 ## Labels for sidebar history context menu items
 
-sidebar-history-context-menu-delete-page =
-    .label = Slet fra historik
 sidebar-history-context-menu-delete-page-2 =
     .label = Slet side fra historik
 sidebar-history-context-menu-bookmark-page =
     .label = Bogmærk side…
+sidebar-history-context-menu-delete-pages =
+    .label = Slet sider fra historik
 
 ## Labels for sidebar menu items.
 
@@ -166,8 +167,6 @@ sidebar-menu-history-header =
     .heading = Historik
 sidebar-menu-syncedtabs-header =
     .heading = Faneblade fra andre enheder
-sidebar-menu-bookmarks-header =
-    .heading = Bogmærker
 sidebar-menu-cpm-header =
     .heading = Adgangskoder
 sidebar-panel-header-close-button =

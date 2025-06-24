@@ -114,6 +114,26 @@ fp-learn-more-about-secure-connection-failures = מידע נוסף על כשלי
 fp-learn-more-about-cert-issues = מידע נוסף על סוגים אלה של בעיות אישורי אבטחה
 fp-learn-more-about-time-related-errors = מידע נוסף על פתרון בעיות של שגיאות הקשורות לזמן
 
+## Variables:
+##   $hostname (string) - Hostname of the website with cert error.
+
+cert-error-revoked-certificate = ‏{ -brand-short-name } חסם את הביקור שלך לאתר זה מכיוון שאישור האבטחה שסופק עבור { $hostname } נשלל ואינו מהימן יותר.
+cert-error-bad-signature = ‏{ -brand-short-name } חסם את הביקור שלך לאתר זה מכיוון שהחתימה על אישור האבטחה שסופק עבור { $hostname } אינה חוקית.
+cert-error-key-pinning-failure = ‏{ -brand-short-name } חסם את הביקור שלך לאתר זה מכיוון שאישור האבטחה שסופק עבור { $hostname } משתמש במפתח ציבורי שונה מהמצופה.
+cert-error-bad-der = ‏{ -brand-short-name } חסם את הביקור שלך לאתר זה מכיוון שאישור האבטחה שסופק עבור { $hostname } אינו מקודד כראוי.
+cert-error-cert-not-in-name-space = ‏{ -brand-short-name } חסם את הביקור שלך לאתר זה מכיוון שאישור האבטחה שסופק עבור { $hostname } אינו עומד באילוצי השם של אישור אבטחה שהנפיק אותו.
+cert-error-inadequate-cert-type = ‏{ -brand-short-name } חסם את הביקור שלך לאתר זה מכיוון שאישור האבטחה שסופק עבור { $hostname } אינו מורשה לשימוש על־ידי שרת אינטרנט.
+cert-error-path-len-constraint-invalid = ‏{ -brand-short-name } חסם את הביקור שלך לאתר זה מכיוון שאישור האבטחה שסופק עבור { $hostname } מכיל יותר מדי אישורי ביניים בנתיב לאישור הבסיס.
+cert-error-invalid-key = ‏{ -brand-short-name } חסם את הביקור שלך לאתר זה מכיוון שלאישור האבטחה שסופק עבור { $hostname } יש מפתח שאינו חוקי. סביר להניח שהוא קטן מדי כדי להיות מאובטח.
+cert-error-unknown-critical-extension = ‏{ -brand-short-name } חסם את הביקור שלך לאתר זה מכיוון שאישור האבטחה שסופק עבור { $hostname } מכיל הרחבה קריטית שאינה נתמכת.
+cert-error-extension-value-invalid = ‏{ -brand-short-name } חסם את הביקור שלך לאתר זה מכיוון שאישור האבטחה שסופק עבור { $hostname } מכיל הרחבה לא חוקית.
+cert-error-untrusted-issuer = ‏{ -brand-short-name } חסם את הביקור שלך לאתר זה מכיוון שאישור האבטחה שסופק עבור { $hostname } סופק על־ידי רשות אישורים שאינה מהימנה יותר.
+cert-error-untrusted-cert = ‏{ -brand-short-name } חסם את הביקור שלך לאתר זה מכיוון שאישור האבטחה שסופק עבור { $hostname } מסומן כלא מהימן.
+cert-error-invalid-integer-encoding = ‏{ -brand-short-name } חסם את הביקור שלך לאתר זה מכיוון שאישור האבטחה שסופק עבור { $hostname } מכיל קידוד שגוי של מספר שלם וחיובי. הסיבות הנפוצות לכך הן מספרי סידוריים שליליים, שאריות שליליות של RSA וקידודים ארוכים מהנדרש.
+cert-error-unsupported-keyalg = ‏{ -brand-short-name } חסם את הביקור שלך לאתר זה מכיוון שאישור האבטחה שסופק עבור { $hostname } מכיל סוג מפתח שאינו נתמך.
+cert-error-issuer-no-longer-trusted = ‏{ -brand-short-name } חסם את הביקור שלך לאתר זה מכיוון שרשות האישורים שהנפיקה את אישור האבטחה שסופק עבור { $hostname } אינה מהימנה יותר.
+cert-error-signature-algorithm-mismatch = ‏{ -brand-short-name } חסם את הביקור שלך לאתר זה מכיוון שאלגוריתם החתימה של אישור האבטחה שסופק עבור { $hostname } אינו תואם לשדה אלגוריתם החתימה שלו.
+
 ## Messages used for certificate error titles
 
 connectionFailure-title = כישלון בהתחברות

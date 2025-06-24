@@ -193,6 +193,8 @@ newtab-label-sponsored-by = Χορηγία από { $sponsor }
 #   $source (string) - The name of a company or their domain
 #   $timeToRead (number) - The estimated number of minutes to read this story
 newtab-label-source-read-time = { $source } · { $timeToRead } λεπ.
+# This string is used under fixed size ads to indicate sponsored content
+newtab-label-sponsored-fixed = Χορηγία
 
 ## Section Menu: These strings are displayed in the section context menu and are
 ## meant as a call to action for the given section.
@@ -314,6 +316,9 @@ newtab-custom-recent-toggle =
 newtab-custom-weather-toggle =
     .label = Καιρός
     .description = Σημερινή πρόγνωση με μια ματιά
+newtab-custom-trending-search-toggle =
+    .label = Δημοφιλείς αναζητήσεις
+    .description = Δημοφιλή και συνήθη θέματα αναζήτησης
 newtab-custom-close-button = Κλείσιμο
 newtab-custom-settings = Διαχείριση περισσότερων ρυθμίσεων
 
@@ -561,3 +566,14 @@ newtab-report-cancel = Ακύρωση
 newtab-report-submit = Υποβολή
 newtab-toast-thanks-for-reporting =
     .message = Ευχαριστούμε για την αναφορά σας.
+
+## Strings for trending searches
+
+# "Trending on Google" refers to the trending topics coming from Google Search, usually seen when a user is focused on the search bar
+newtab-trending-searches-trending-on-google = Τάσεις Google
+newtab-trending-searches-show-trending =
+    .title = Εμφάνιση δημοφιλών αναζητήσεων
+newtab-trending-searches-hide-trending =
+    .title = Απόκρυψη δημοφιλών αναζητήσεων
+newtab-trending-searches-learn-more = Μάθετε περισσότερα
+newtab-trending-searches-dismiss = Απόκρυψη δημοφιλών αναζητήσεων

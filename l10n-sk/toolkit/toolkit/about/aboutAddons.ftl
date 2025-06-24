@@ -310,14 +310,6 @@ addon-options-button =
     .aria-label = Ďalšie možnosti
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
-discopane-intro2 =
-    Rozšírenia a témy vzhľadu vám umožňujú prispôsobiť { -brand-product-name }. Môžu zlepšiť súkromie,
-    zvýšiť produktivitu, vylepšiť médiá, zmeniť vzhľad { -brand-product-name(case: "gen") } a
-    mnoho ďalšieho. Tieto malé softvérové programy sú často vyvíjané tretími stranami. Tu je
-    výber { -brand-product-name(case: "ins") } <a data-l10n-name="learn-more-trigger">odporúčaných</a> doplnkov
-    pre výnimočné zabezpečenie, výkon a funkčnosť.
-# Explanatory introduction to the list of recommended add-ons. The action word
-# ("recommends") in the final sentence is a link to external documentation.
 # We hard code "Firefox" because we do not want to imply that a Firefox fork is
 # making this recommendation.
 discopane-intro3 =
@@ -456,8 +448,6 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = Toto rozšírenie bolo skontrolované a spĺňa naše štandardy bezpečnosti a výkonu
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = { -brand-product-name } odporúča len rozšírenia, ktoré spĺňajú naše štandardy pre bezpečnosť a výkon.
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
@@ -469,8 +459,6 @@ addon-badge-line4 =
 # like the words "our" or "we".
 addon-badge-verified4 =
     .title = Toto rozšírenie bolo skontrolované a spĺňa štandardy pre bezpečnosť a výkon
-addon-badge-verified3 =
-    .title = Toto rozšírenie bolo skontrolované a spĺňa naše štandardy bezpečnosti a výkonu
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
 # organisation other than Mozilla or the Firefox team are making the
@@ -513,6 +501,9 @@ shortcuts-heading = Správa klávesových skratiek pre rozšírenia
 default-heading-search-label = Zobraziť ďalšie doplnky
 addons-heading-search-input =
     .placeholder = Hľadať na addons.mozilla.org
+addons-heading-search-button =
+    .title = Hľadať na addons.mozilla.org
+    .aria-label = Hľadať na addons.mozilla.org
 addon-page-options-button =
     .title = Nástroje pre všetky doplnky
 
@@ -578,3 +569,33 @@ addon-permissions-required-data-collection = Požadovaný zber údajov:
 addon-permissions-optional-data-collection = Voliteľný zber údajov:
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = Povolenia a údaje
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = Používané rozšírením { $extensionName }
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+mlmodel-about-inference = { -brand-short-name } toto používa na podstránke about:inference
+mlmodel-link-preview = { -brand-short-name } toto používa na generovanie kľúčových bodov pri zobrazovaní ukážok odkazov
+mlmodel-pdfjs = { -brand-short-name } toto používa na vytvorenie alternatívneho textu pre obrázky, ktoré pridávate do súborov PDF
+mlmodel-smart-tab-topic-engine = { -brand-short-name } toto používa na navrhovanie názvov pre vaše skupiny kariet
+mlmodel-smart-tab-embedding-engine = { -brand-short-name } toto používa na navrhovanie kariet pre vaše skupiny kariet
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = Umelá inteligencia v zariadení
+addon-category-mlmodel-title =
+    .title = Umelá inteligencia v zariadení
+mlmodel-heading = Spravovať modely umelej inteligencie v zariadení
+mlmodel-description = Niektoré funkcie a rozšírenia vo { -brand-short-name(case: "loc") } sú poháňané modelmi umelej inteligencie, ktoré fungujú lokálne na vašom zariadení. Tento prístup chráni vaše súkromie a v mnohých prípadoch zrýchľuje výkon. <a data-l10n-name="learn-more">Ďalšie informácie</a>
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = Odstrániť
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = Veľkosť súboru
+mlmodel-addon-detail-last-used-label = Naposledy použité
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = Využívaný čím
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = Karta modelu
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = Zobraziť na Hugging Face

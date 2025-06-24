@@ -7,6 +7,8 @@ profile-window-body = Zadrži svoj rad i osobno pregledavanje, uključujući stv
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Odaberi profil kada se { -brand-short-name } otvori
+# This subcopy appears below the checkbox when it is unchecked
+profile-window-checkbox-subcopy = { -brand-short-name } će se otvoriti s tvojim zadnjim korištenim profilom.
 profile-window-create-profile = Stvori profil
 profile-card-edit-button =
     .title = Uredi profil
@@ -34,6 +36,9 @@ edit-profile-page-avatar-header-2 =
     .label = Avatar
 edit-profile-page-delete-button =
     .label = Izbriši
+edit-profile-page-avatar-selector-opener-link = Uredi
+avatar-selector-icon-tab = Ikona
+avatar-selector-custom-tab = Prilagođeno
 edit-profile-page-no-name = Zadaj ime ovom profilu kako bi ga kasnije lakše pronašao/la. Preimenuj ga bilo kada.
 edit-profile-page-duplicate-name = Ime profila se već koristi. Pokušaj s novim imenom.
 edit-profile-page-profile-saved = Spremljeno
@@ -82,6 +87,20 @@ profiles-light-theme = Svijetla
 profiles-dark-theme = Tamna
 # The default system theme
 profiles-system-theme = Sustav
+# This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-marigold-theme-2 = Žuto-narančasta
+# This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-lavender-theme-2 = Blijeda lavanda
+# This light theme features very pale green tones. Its name evokes the color of pale green mint ice cream. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-lichen-theme-2 = Zelena metvica
+# This light theme features various shades of pink ranging from pale to bold. Its name evokes the color of a pink magnolia flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-magnolia-theme-2 = Ružičasta magnolija
+# Ocean blue is a dark theme that features very dark blues and black. Its name evokes the color of the deep ocean water. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-ocean-theme-2 = Oceansko plava
+# This dark theme features warm oranges, dark mahogany browns, and earthy red/brown colors. The name evokes the earthy colors of brick masonry. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-terracotta-theme-2 = Ciglasto crvena
+# This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-moss-theme-2 = Mahovinasto zelena
 
 ## Alternative text for default profile icons
 

@@ -200,7 +200,7 @@ urlbar-result-menu-manage-firefox-suggest =
 # detected by Firefox (e.g., weather suggestions), and this menu item lets the
 # user tell Firefox that the location is not accurate. Typically the location
 # will be a city name, or a city name combined with the name of its parent
-# administrative region (e.g., a province, prefecture, or state).
+# administrative division (e.g., a province, prefecture, or state).
 urlbar-result-menu-report-inaccurate-location =
     .label = Njoftoni për vendndodhje të pasaktë
 urlbar-result-menu-show-less-frequently =
@@ -820,6 +820,9 @@ urlbar-group-recent-searches =
 #  $engine (String): the name of the search engine providing the trending suggestions
 urlbar-group-trending =
     .label = Prirje te { $engine }
+# Label shown above sponsored suggestions in the urlbar results.
+urlbar-group-sponsored =
+    .label = Të sponsorizuar
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = Mos shfaq prirje kërkimesh
@@ -1198,10 +1201,6 @@ popup-notification-xpinstall-prompt-block-url = Shihni hollësitë
 popup-notification-addon-privatebrowsing-checkbox2 =
     .label = Lejoje zgjerimin të xhirojë në dritare private
     .accesskey = p
-# Note: Access key is set to P to match "Private" in the corresponding localized label.
-popup-notification-addon-privatebrowsing-checkbox =
-    .label = Xhiroje në Dritare Private
-    .accesskey = P
 
 ## Pop-up warning
 

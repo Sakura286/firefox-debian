@@ -23,12 +23,13 @@ sidebar-history-date-this-month =
     .heading = { DATETIME($date, dateStyle: "full") }
 sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+sidebar-history-site-localhost =
+    .heading = (ffeiliau lleol)
 sidebar-history-delete =
     .title = Dileu o'r Hanes
-sidebar-history-sort-by-date =
-    .label = Trefnu yn ôl dyddiad
-sidebar-history-sort-by-site =
-    .label = Trefnu yn ôl gwefan
 sidebar-history-clear =
     .label = Clirio'r hanes
 sidebar-history-sort-by-heading = Trefnu yn ôl:
@@ -105,12 +106,12 @@ sidebar-context-menu-close-remote-tab =
 
 ## Labels for sidebar history context menu items
 
-sidebar-history-context-menu-delete-page =
-    .label = Dileu o'r Hanes
 sidebar-history-context-menu-delete-page-2 =
     .label = Dileu Tudalen o Hanes
 sidebar-history-context-menu-bookmark-page =
     .label = Gosod Nod i Dudalen…
+sidebar-history-context-menu-delete-pages =
+    .label = Dileu Tudalennau o Hanes
 
 ## Labels for sidebar menu items.
 
@@ -166,8 +167,6 @@ sidebar-menu-history-header =
     .heading = Hanes
 sidebar-menu-syncedtabs-header =
     .heading = Tabiau o ddyfeisiau eraill
-sidebar-menu-bookmarks-header =
-    .heading = Nodau Tudalen
 sidebar-menu-cpm-header =
     .heading = Cyfrineiriau
 sidebar-panel-header-close-button =

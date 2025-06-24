@@ -307,12 +307,6 @@ addon-options-button =
     .aria-label = Имконоти бештар
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
-discopane-intro2 =
-    Васеъшавиҳо ва мавзуъҳо ба шумо барои татбиқи танзимоти шахсӣ дар «{ -brand-product-name }» имкон медиҳанд.
-    Онҳо метавонанд махфияти шуморо афзоиш диҳанд, расонаҳоро беҳтар кунанд, намуди зоҳирии «{ -brand-product-name }» иваз кунанд
-    ва имкониятҳои дигар пешниҳод намоянд. Ин барномаҳои нармафзории хурд  аксари вақт аз ҷониби тарафҳои сеюм таҳия карда мешаванд. Дар ин маҷмуъ аз ҷониби «{ -brand-product-name }» чизҳои беҳтарин барои амнияти махсус, самаранокӣ ва қобилиятнокӣ <a data-l10n-name="learn-more-trigger">тавсия дода мешаванд</a>.
-# Explanatory introduction to the list of recommended add-ons. The action word
-# ("recommends") in the final sentence is a link to external documentation.
 # We hard code "Firefox" because we do not want to imply that a Firefox fork is
 # making this recommendation.
 discopane-intro3 =
@@ -450,8 +444,6 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = Ин васеъшавӣ нисбат ба мувофиқат ба стандартҳои мо оид ба амният ва самаранокӣ тасдиқ карда шудааст
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = { -brand-product-name } танҳо он васеъшавиҳоро тавсия медиҳад, ки ба стандартҳои мо оид ба амният ва самаранокӣ ҷавобгӯ мебошанд
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
@@ -463,8 +455,6 @@ addon-badge-line4 =
 # like the words "our" or "we".
 addon-badge-verified4 =
     .title = Ин васеъшавӣ нисбат ба мувофиқат ба стандартҳои амният ва самаранокӣ баррасӣ карда шудааст
-addon-badge-verified3 =
-    .title = Ин васеъшавӣ нисбат ба мувофиқат ба стандартҳои мо оид ба амният ва самаранокӣ тасдиқ карда шудааст
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
 # organisation other than Mozilla or the Firefox team are making the
@@ -507,6 +497,9 @@ shortcuts-heading = Идоракунии миёнбурҳои васеъшавӣ
 default-heading-search-label = Ёфтани ҷузъҳои иловагии бештар
 addons-heading-search-input =
     .placeholder = Ҷустуҷӯ дар addons.mozilla.org
+addons-heading-search-button =
+    .title = Ҷустуҷӯ дар addons.mozilla.org
+    .aria-label = Ҷустуҷӯ дар addons.mozilla.org
 addon-page-options-button =
     .title = Абзорҳо барои ҳамаи ҷузъҳои иловагӣ
 
@@ -572,3 +565,33 @@ addon-permissions-required-data-collection = Ҷамъоварии маълумо
 addon-permissions-optional-data-collection = Ҷамъоварии маълумоти иловагӣ:
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = Иҷозатҳо ва маълумот
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = Аз ҷониби васеъшавии «{ $extensionName }» истифода мешавад
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+mlmodel-about-inference = «{ -brand-short-name }» инро дар «about:inference» истифода мебарад
+mlmodel-link-preview = «{ -brand-short-name }» инро барои эҷод кардани нуқтаҳои асосӣ ҳангоми пешнамоиши пайвандҳо истифода мебарад
+mlmodel-pdfjs = «{ -brand-short-name }» инро барои эҷод кардани матни иловагӣ дар тасвирҳое, ки шумо ба файлҳои «PDF» илова мекунед, истифода мебарад
+mlmodel-smart-tab-topic-engine = «{ -brand-short-name }» инро барои пешниҳод кардани номҳо дар гурӯҳҳои варақаҳои шумо истифода мебарад
+mlmodel-smart-tab-embedding-engine = «{ -brand-short-name }» инро барои пешниҳод кардани варақаҳо дар гурӯҳҳои варақаҳои шумо истифода мебарад
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = Зеҳни сунъӣ (AI) дар дастгоҳ
+addon-category-mlmodel-title =
+    .title = Зеҳни сунъӣ (AI) дар дастгоҳ
+mlmodel-heading = Идоракунии моделҳои зеҳни сунъӣ (AI) дар дастгоҳ
+mlmodel-description = Баъзе хусусиятҳо ва васеъшавиҳо дар «{ -brand-short-name }» дар асоси моделҳои зеҳни сунъӣ (AI) сохта шудаанд, ки дар дастгоҳи шумо ба таври маҳаллӣ кор мекунанд. Ин равиш махфияти шуморо муҳофизат мекунад ва дар бисёр мавридҳо иҷроишро суръат мебахшад. <a data-l10n-name="learn-more">Маълумоти бештар</a>
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = Тоза кардан
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = Андозаи файл
+mlmodel-addon-detail-last-used-label = Истифодашудаи охирин
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = Истифода аз ҷониби
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = Корти модел
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = Намоиш додан дар «Hugging Face»

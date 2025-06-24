@@ -114,6 +114,26 @@ fp-learn-more-about-secure-connection-failures = Mear ynfo oer mislearre befeili
 fp-learn-more-about-cert-issues = Mear ynfo oer dit soarte fan sertifikaatproblemen
 fp-learn-more-about-time-related-errors = Mear ynfo oer it oplossen fan tiidrelatearre flaters
 
+## Variables:
+##   $hostname (string) - Hostname of the website with cert error.
+
+cert-error-revoked-certificate = { -brand-short-name } hat jo besite oan dizze website blokkearre, omdat it sertifikaat foar { $hostname } ynlutsen is en net mear fertroud wurdt.
+cert-error-bad-signature = { -brand-short-name } hat jo besite oan dizze website blokkearre, omdat de ûndertekening op it foar { $hostname } levere sertifikaat net jildich is.
+cert-error-key-pinning-failure = { -brand-short-name } hat jo besite oan dizze website blokkearre, omdat it foar { $hostname } levere sertifikaat in oare publike kaai brûkt as ferwachte.
+cert-error-bad-der = { -brand-short-name } hat jo besite oan dizze website blokkearre, omdat it foar { $hostname } levere sertifikaat net krekt fersifere is.
+cert-error-cert-not-in-name-space = { -brand-short-name } hat jo besite oan dizze website blokkearre, omdat it foar { $hostname } levere sertifikaat net de nammebeheiningen folget fan in sertifikaat dat it útjûn hat.
+cert-error-inadequate-cert-type = { -brand-short-name } hat jo besite oan dizze website blokkearre, omdat it foar { $hostname } levere sertifikaat net brûkt wurde mei troch in webserver.
+cert-error-path-len-constraint-invalid = { -brand-short-name } hat jo besite oan dizze website blokkearre, omdat it foar { $hostname } levere sertifikaat te folle tuskensertifikaten yn it paad nei it rootsertifikaat befettet.
+cert-error-invalid-key = { -brand-short-name } hat jo besite oan dizze website blokkearre, omdat it foar { $hostname } levere sertifikaat in ûnjildige kaai befettet. Heechstwierskynlik is dizze te lyts om feilich te wêzen.
+cert-error-unknown-critical-extension = { -brand-short-name } hat jo besite oan dizze website blokkearre, omdat it foar { $hostname } levere sertifikaat in net-stipe kritike ekstinsje befettet.
+cert-error-extension-value-invalid = { -brand-short-name } hat jo besite oan dizze website blokkearre, omdat it foar { $hostname } levere sertifikaat in ûnjildige ekstinsje befettet.
+cert-error-untrusted-issuer = { -brand-short-name } hat jo besite oan dizze website blokkearre, omdat it foar { $hostname } levere sertifikaat útjûn is troch in sertifikaatautoriteit dy’t net mear fertroud wurdt.
+cert-error-untrusted-cert = { -brand-short-name } hat jo besite oan dizze website blokkearre, omdat it foar { $hostname } levere sertifikaat as net fertroud markearre is.
+cert-error-invalid-integer-encoding = { -brand-short-name } hat jo besite oan dizze side blokkearre, omdat it foar { $hostname } levere sertifikaat in ûnjildige kodearring fan in hiel getal befettet. Gebrûklike oarsaken binne negative searjenûmers, negative RSA-moduli en kodearringen dy’t langer binne as nedich.
+cert-error-unsupported-keyalg = { -brand-short-name } hat jo besite oan dizze website blokkearre, omdat it foar { $hostname } levere sertifikaat in net-stipe kaaitype hat.
+cert-error-issuer-no-longer-trusted = { -brand-short-name } hat jo besite oan dizze website blokkearre, omdat de sertifikaatautoriteit dy’t it foar { $hostname } levere sertifikaat útjûn hat net mear fertroud wurdt.
+cert-error-signature-algorithm-mismatch = { -brand-short-name } hat jo besite oan dizze website blokkearre, omdat it ûndertekeningsalgoritme fan it foar { $hostname } levere sertifikaat net oerienkomt mei it fjild foar it ûndertekeningsalgoritme.
+
 ## Messages used for certificate error titles
 
 connectionFailure-title = Kin gjin ferbining meitsje

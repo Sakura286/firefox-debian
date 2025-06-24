@@ -295,9 +295,6 @@ addon-options-button =
     .aria-label = Pli da ebloj
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
-discopane-intro2 = Etendaĵoj kaj etosoj permesas al vi personcecigi { -brand-product-name }. Ili povas pliigi privatecon, plialtigi produktadon, plibonigi aŭvidaĵojn, ŝanĝi la aspekton de { -brand-product-name }, kaj multe, multe pli. Tiuj etaj programoj estas ofte disvolvitaj de aliaj. Jen kelkaj <a data-l10n-name="learn-more-trigger">rekomendoj</a> de { -brand-product-name } por havi eksterordinaran sekurecon, efikecon kaj aldonajn funkciojn.
-# Explanatory introduction to the list of recommended add-ons. The action word
-# ("recommends") in the final sentence is a link to external documentation.
 # We hard code "Firefox" because we do not want to imply that a Firefox fork is
 # making this recommendation.
 discopane-intro3 = Etendaĵoj kaj etosoj permesas al vi personcecigi { -brand-product-name }. Ili povas pliigi privatecon, plialtigi produktadon, plibonigi aŭvidaĵojn, ŝanĝi la aspekton de { -brand-product-name }, kaj multe, multe pli. Tiuj etaj programoj estas ofte disvolvitaj de aliaj. Jen kelkaj <a data-l10n-name="learn-more-trigger">rekomendoj</a> de Firefox por havi eksterordinaran sekurecon, efikecon kaj aldonajn funkciojn.
@@ -430,8 +427,6 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = Tiu ĉi etendaĵo estis reviziita por kontroli ke ĝi kongruas kun niaj sekurecaj kaj efikecaj normoj.
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = { -brand-product-name } nur rekomendas etendaĵojn, kiuj konformas al niaj normoj pri sekureco kaj efikeco
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
@@ -443,8 +438,6 @@ addon-badge-line4 =
 # like the words "our" or "we".
 addon-badge-verified4 =
     .title = Tiu ĉi etendaĵo estis reviziita por kontroli ke ĝi kongruas kun sekurecaj kaj efikecaj normoj.
-addon-badge-verified3 =
-    .title = Tiu ĉi etendaĵo estis reviziita por kontroli ke ĝi kongruas kun niaj sekurecaj kaj efikecaj normoj.
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
 # organisation other than Mozilla or the Firefox team are making the
@@ -487,6 +480,9 @@ shortcuts-heading = Administri alirklavojn de etendaĵoj
 default-heading-search-label = Serĉi pli da aldonaĵoj
 addons-heading-search-input =
     .placeholder = Serĉi en addons.mozilla.org
+addons-heading-search-button =
+    .title = Serĉi en addons.mozilla.org
+    .aria-label = Serĉi en addons.mozilla.org
 addon-page-options-button =
     .title = Iloj por ĉiuj aldonaĵoj
 
@@ -552,3 +548,33 @@ addon-permissions-required-data-collection = Postulata kolekto de datumoj:
 addon-permissions-optional-data-collection = Nedeviga kolekto de datumoj:
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = Permesoj kaj datumoj
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = Uzita de la etendaĵo { $extensionName }
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+mlmodel-about-inference = { -brand-short-name } uzas tion ĉi en about:inference
+mlmodel-link-preview = { -brand-short-name } uzas tion ĉi por eltiri ĉefajn punktojn kiam vi antaŭvidas ligilojn
+mlmodel-pdfjs = { -brand-short-name } uzas tion ĉi por krei alternativajn tekstojn por bildoj, kiujn vi aldonas al dosieroj PDF
+mlmodel-smart-tab-topic-engine = { -brand-short-name } uzas tion ĉi por sugesti nomojn por viaj grupoj de langetoj
+mlmodel-smart-tab-embedding-engine = { -brand-short-name } uzas tion ĉi por sugesti langetojn por viaj grupoj de langetoj
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = AI en la aparato
+addon-category-mlmodel-title =
+    .title = AI en la aparato
+mlmodel-heading = Administri modelojn de AI en la aparato
+mlmodel-description = Kelkaj trajtoj kaj etendaĵoj en { -brand-short-name } funkcias danke al modelo A.I. kiu ruliĝas surloke, en via aparato. La surloka funkciado protektas vian privatecon kaj, en pluraj okazoj, estas pli rapida. <a data-l10n-name="learn-more">Pli da informo</a>
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = Forigi
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = Grando de dosiero
+mlmodel-addon-detail-last-used-label = Laste uzita
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = Uzita de
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = Karto de la modelo
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = Montri en Hugging Face

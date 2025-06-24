@@ -7,25 +7,54 @@ menu-view-genai-chat =
 
 ## Labels for sidebar history panel
 
+# Variables:
+#   $date (string) - Date to be formatted based on locale
+sidebar-history-date-today =
+    .heading = Այսօր՝ { DATETIME($date, dateStyle: "full") }
+sidebar-history-date-yesterday =
+    .heading = Երեկ՝ { DATETIME($date, dateStyle: "full") }
+sidebar-history-date-this-month =
+    .heading = { DATETIME($date, dateStyle: "full") }
+sidebar-history-date-prev-month =
+    .heading = { DATETIME($date, month: "long", year: "numeric") }
 sidebar-history-delete =
     .title = Ջնջել պատմությունից
 sidebar-history-clear =
     .label = Մաքրել պատմությունը
+sidebar-history-sort-by-heading = Տեսակավարել ըստ՝
+sidebar-history-sort-option-date =
+    .label = Ամսաթվի
+sidebar-history-sort-option-site =
+    .label = Կայքի
+sidebar-history-sort-option-date-and-site =
+    .label = Ամսաթվի և կայքի
+sidebar-history-sort-option-last-visited =
+    .label = Վերջին այցելության
 
 ## Labels for sidebar search
 
+# "Search" is a noun (as in "Results of the search for")
+# Variables:
+#   $query (String) - The search query used for searching through browser history.
+sidebar-search-results-header =
+    .heading = «{ $query }»-ի որոնման արդյունքները
 
 ## Labels for sidebar customize panel
 
+sidebar-customize-extensions-header = Կողագոտու ընդլայնումներ
 sidebar-customize-firefox-tools-header =
     .label = { -brand-product-name }--ի գործիքներ
 sidebar-customize-firefox-settings = Կառավարել { -brand-short-name }-ի կարգավորումները
 sidebar-vertical-tabs =
     .label = Ուղղահայաց ներդիրներ
+sidebar-settings =
+    .label = Կողագոտու կարգավորումներ
 sidebar-hide-tabs-and-sidebar =
     .label = Թաքցնել ներդիրները և կողագոտին
 sidebar-show-on-the-right =
     .label = Տեղափոխել Կողագոտին աջ
+sidebar-show-on-the-left =
+    .label = Տեղափոխել Կողագոտին ձախ
 # Option to automatically expand the collapsed sidebar when the mouse pointer
 # hovers over it.
 expand-sidebar-on-hover =
@@ -35,17 +64,33 @@ expand-sidebar-on-hover =
 
 sidebar-context-menu-manage-extension =
     .label = Կառավարել ընդլայնումը
+sidebar-context-menu-remove-extension =
+    .label = Հեռացնել ընդլայնումը
+sidebar-context-menu-report-extension =
+    .label = Զեկուցել ընդլայնման մասին
+sidebar-context-menu-open-in-tab =
+    .label = Բացել նոր ներդիրում
+sidebar-context-menu-open-in-window =
+    .label = Բացել նոր պատուհանում
+sidebar-context-menu-open-in-private-window =
+    .label = Բացել նոր գաղտնի պատուհանում
+sidebar-context-menu-bookmark-tab =
+    .label = Էջանշել ներդիրը...
+sidebar-context-menu-copy-link =
+    .label = Պատճենել հղումը
 sidebar-context-menu-hide-sidebar =
     .label = Թաքցնել կողագոտին
 sidebar-context-menu-enable-vertical-tabs =
     .label = Միացնել ուղղահայաց ներդիրները
 sidebar-context-menu-customize-sidebar =
     .label = Հարմարեցնել կողագոտին
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab =
+    .label = Փակել ներդիրը { $deviceName }-ում
 
 ## Labels for sidebar history context menu items
 
-sidebar-history-context-menu-delete-page =
-    .label = Ջնջել պատմությունից
 
 ## Labels for sidebar menu items.
 
@@ -99,8 +144,6 @@ sidebar-menu-history-header =
     .heading = Պատմություն
 sidebar-menu-syncedtabs-header =
     .heading = Ներդիրներ այլ սարքերից
-sidebar-menu-bookmarks-header =
-    .heading = Էջանիշեր
 sidebar-panel-header-close-button =
     .tooltiptext = Փակել
 

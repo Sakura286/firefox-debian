@@ -49,14 +49,21 @@ install-search-engine = Дадаць { $engineName } як пошукавую с�
 install-search-engine-add = Дадаць
 install-search-engine-no = Не
 
-## These strings are used for the add engine dialog when adding a custom search engine
-## in settings or when adding an HTML form as a search engine.
+## The following strings are used as input labels.
 
 add-engine-window =
     .title = Дадаць пашукавік
     .style = min-width: 32em;
+edit-engine-window =
+    .title = Змяніць пашукавік
+    .style = min-width: 32em;
 add-engine-button = Дадаць уласны пашукавік
 add-engine-name = Назва пашукавіка
+add-engine-url2 = URL-адрас з %s на месцы пошукавага тэрміна
+add-engine-keyword2 = Ключавое слова (неабавязкова)
+# POST and GET refer to the HTTP methods.
+add-engine-post-data = POST-дадзеныя з %s замест пошукавага тэрміна (пакіньце пустым для GET)
+add-engine-suggest-url = URL-адрас прапаноў з %s замест пошукавага тэрміна (неабавязкова)
 add-engine-keyword = Ключавое слова
 add-engine-url = URL-адрас пашукавіка, выкарыстоўвайце %s замест пошукавага тэрміна
 add-engine-dialog =
@@ -64,3 +71,40 @@ add-engine-dialog =
     .buttonaccesskeyaccept = Д
 engine-name-exists = Рухавік з такою назваю ўжо існуе.
 engine-keyword-exists = Рухавік з такім ключавым словам ужо ёсць
+
+## The following placeholders are shown in the inputs when adding a new engine.
+
+add-engine-name-placeholder =
+    .placeholder = напр., Сетка распрацоўшчыкаў Mozilla
+add-engine-url-placeholder =
+    .placeholder = напр., https://developer.mozilla.com/search?q=%s
+add-engine-keyword-placeholder =
+    .placeholder = напр., @mdn
+
+## The following strings are used as error messages.
+
+add-engine-keyword-exists = Гэта ключавое слова ўжо ўжываецца. Паспрабуйце іншае.
+add-engine-name-exists = Гэта назва ўжо выкарыстоўваецца. Калі ласка, выберыце іншую.
+add-engine-no-name = Калі ласка, дадайце назву.
+add-engine-no-url = Увядзіце, калі ласка, URL.
+add-engine-invalid-url = Гэты URL-адрас выглядае няправільным. Праверце яго і паспрабуйце яшчэ раз.
+add-engine-invalid-protocol = Гэты URL выглядае няправільным. Выкарыстайце URL, які пачынаецца з http або https.
+# This error is shown when the user typed URL is missing %s.
+add-engine-missing-terms-url = Паспрабуйце замест пошукавага тэрміна ўключыць %s.
+# This error is shown when the user typed post data is missing %s.
+add-engine-missing-terms-post-data = Паспрабуйце замест пошукавага тэрміна ўключыць %s.
+
+## The following strings are used as labels for the dialog's buttons.
+
+# buttonlabelextra1 is the label of a button to open the advanced section
+# of the dialog.
+add-engine-dialog2 =
+    .buttonlabelaccept = Дадаць сістэму
+    .buttonaccesskeyaccept = Д
+    .buttonlabelextra1 = Адмыслова
+# buttonlabelextra1 is the label of a button to open the advanced section
+# of the dialog.
+edit-engine-dialog =
+    .buttonlabelaccept = Захаваць сістэму
+    .buttonaccesskeyaccept = З
+    .buttonlabelextra1 = Адмыслова

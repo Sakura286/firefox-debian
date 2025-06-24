@@ -31,7 +31,7 @@ settings-page-title = Налады
 # Do not translate.
 search-input-box2 =
     .style = width: 15.4em
-    .placeholder = Шукаць у наладах
+    .placeholder = Пошук у наладах
 managed-notice = Вашым браўзерам кіруе ваша арганізацыя.
 managed-notice-info-icon =
     .alt = інфармацыя
@@ -364,6 +364,9 @@ download-choose-folder =
 download-always-ask-where =
     .label = Заўжды пытацца, куды запісваць файлы
     .accesskey = З
+download-private-browsing-delete =
+    .label = Выдаляць файлы, сцягнутыя ў рэжыме прыватнага аглядання, калі ўсе прыватныя вокны закрытыя
+    .accesskey = В
 applications-header = Праграмы
 applications-description = Выберыце, як { -brand-short-name } мусіць апрацоўваць сцягнутыя з Сеціва файлы або праграмы, якія вы выкарыстоўваеце ў часе аглядання.
 applications-filter =
@@ -518,6 +521,8 @@ performance-default-content-process-count =
 ## General Section - Browsing
 
 browsing-title = Агляданне
+browsing-group-label =
+    .aria-label = Агляданне
 browsing-use-autoscroll =
     .label = Выкарыстоўваць аўтаматычную пракрутку
     .accesskey = с
@@ -652,6 +657,12 @@ home-prefs-weather-header =
     .label = Надвор'е
 home-prefs-weather-description = Кароткі прагноз на сёння
 home-prefs-weather-learn-more-link = Падрабязней
+home-prefs-trending-search-header =
+    .label = Папулярныя пошукавыя запыты
+home-prefs-trending-search-description = Папулярныя і часта запытаныя тэмы
+# "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
+home-prefs-support-firefox-header =
+    .label = Падтрымаць { -brand-product-name }
 home-prefs-mission-message = Нашы спонсары падтрымліваюць нашу місію па стварэнні лепшага Інтэрнэту
 home-prefs-mission-message-learn-more-link = Даведацца, як
 # Variables:
@@ -723,6 +734,9 @@ search-remove-engine =
 search-add-engine =
     .label = Дадаць
     .accesskey = Д
+search-edit-engine =
+    .label = Змяніць
+    .accesskey = З
 search-find-more-link = Знайсці іншыя пашукавікі
 # This warning is displayed when the chosen keyword is already in use
 # ('Duplicate' is an adjective)
@@ -731,6 +745,10 @@ search-keyword-warning-title = Паўторнае ключавое слова
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Вы выбралі ключавое слова, якое зараз ужываецца для "{ $name }". Выберыце, калі ласка, іншае.
 search-keyword-warning-bookmark = Вы выбралі ключавое слова, якое зараз ужываецца закладкай. Выберыце, калі ласка, іншае.
+# This warning is displayed when the chosen name is already in use.
+# Variables:
+#   $name (string) - Name of a search engine.
+edit-engine-name-warning-duplicate = Пошукавая сістэма з назвай «{ $name }» ужо ёсць. Калі ласка, выберыце іншую назву.
 remove-engine-confirmation = Вы ўпэўнены, што хочаце выдаліць гэту пошукавую сістэму?
 remove-engine-remove = Выдаліць
 remove-addon-engine-alert = Каб выдаліць гэтую пошукавую сістэму, выдаліце адпаведны дадатак.
@@ -1219,13 +1237,13 @@ content-blocking-rfp-incompatibility-warning = Вы выкарыстоўваец
 
 # "Standard" in this case is an adjective, meaning "default" or "normal".
 enhanced-tracking-protection-setting-standard =
-    .label = Стандартна
+    .label = Стандартная
     .accesskey = т
 enhanced-tracking-protection-setting-strict =
-    .label = Строга
+    .label = Строгая
     .accesskey = р
 enhanced-tracking-protection-setting-custom =
-    .label = Адмыслова
+    .label = Адмысловая
     .accesskey = с
 
 ##

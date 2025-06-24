@@ -95,6 +95,12 @@ bookmarks-toolbar-callout-2b-secondary-button-label = Ei kiitos
 ## Perplexity callout strings
 
 perplexity-callout-theme-1-title = Tarvitsetko oikean vastauksen heti?
+perplexity-callout-theme-2-title = Kokeile Perplexityä: uusi tapa hakea
+perplexity-callout-theme-1-subtitle-1 = Kokeile Perplexityä. Valitse se hakupainikkeesta, kun haluat täydelliset vastaukset lähteineen.
+perplexity-callout-theme-1-subtitle-2 = Esitä kysymyksiä. Saat kattavia, hyvin siteerattuja vastauksia. Kokeile Perplexityä valitsemalla se hakupainikkeesta.
+perplexity-callout-theme-2-subtitle-1 = Kysy Perplexityltä. Saat täydelliset vastaukset, lähteet mukaan lukien.
+perplexity-callout-theme-2-subtitle-2 = Esitä kysymyksiä. Saat kattavia ja hyvin siteerattuja vastauksia.
+perplexity-callout-primary-label = Kysy Perplexityltä
 perplexity-callout-secondary-label-1 = Hylkää
 perplexity-callout-secondary-label-2 = Selvä
 
@@ -161,6 +167,8 @@ unified-search-callout-title = Vaihda hakukoneiden välillä
 unified-search-callout-subtitle = Valitse, mikä sopii parhaiten yksittäiseen hakuusi.
 unified-search-callout-primary-label = Seuraava
 unified-search-callout-secondary-label = Hylkää
+unified-search-engines-callout-title = Haku pikakomentoa käyttäen
+unified-search-engines-callout-subtitle = Kirjoita @-merkki ja sen perään avainsana hakeaksesi historiasta, kirjanmerkeistä, välilehdistä tai toisella hakukoneella.
 unified-search-engines-callout-primary-label = Selvä
 actions-callout-title = Suorita yleisiä tehtäviä tai käytä perusasetuksia
 # The user can type "print" and "clear" and a button will appear in the

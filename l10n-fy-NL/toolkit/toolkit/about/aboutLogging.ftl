@@ -15,6 +15,8 @@ about-logging-set-log-file = Lochbestân ynstelle
 about-logging-set-log-modules = Lochmodules ynstelle
 about-logging-start-logging = Loggen starte
 about-logging-stop-logging = Loggen stopje
+about-logging-copy-as-url = Aktuele ynstellingen as URL kopiearje
+about-logging-url-copied = Lochboekynstellingen as in yn it foar ynstelde URL nei it klamboerd kopiearre
 about-logging-buttons-disabled = Logging konfigurearre fia omjouwingsfariabelen, dynamyske konfiguraasje net beskikber.
 about-logging-some-elements-disabled = Logging konfigurearre fia URL, guon konfiguraasje-opsjes binne net beskikber
 about-logging-info = Ynfo:
@@ -27,6 +29,8 @@ about-logging-no-log-modules = Gjin
 about-logging-no-log-file = Gjin
 about-logging-logging-preset-selector-text = Foarynstelling logging:
 about-logging-with-profiler-stacks-checkbox = Stacktraces foar lochboekberjochten ynskeakelje
+about-logging-menu =
+    .title = Avansearre opsjes
 
 ## Logging presets
 

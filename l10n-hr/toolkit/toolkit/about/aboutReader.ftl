@@ -55,11 +55,11 @@ about-reader-toolbar-lineheightplus =
 
 about-reader-font-type-serif = Serifni
 about-reader-font-type-sans-serif = Bezserifni
-about-reader-font-type-monospace = Monospace
+about-reader-font-type-monospace = Fiksne širine
 
 ## Reader View toolbar buttons
 
-about-reader-toolbar-close = Zatvori pregled čitača
+about-reader-toolbar-close = Zatvori prikaz čitača
 about-reader-toolbar-type-controls = Kontrole tipova
 about-reader-toolbar-text-layout-controls = Tekst i raspored
 about-reader-toolbar-theme-controls = Tema
@@ -85,7 +85,7 @@ about-reader-custom-colors-visited-links = Posjećene poveznice
     .title = Uredi boju
 about-reader-custom-colors-selection-highlight = Marker za čitanje naglas
     .title = Uredi boju
-about-reader-reset-button = Obnovi standardne
+about-reader-reset-button = Obnovi standardne vrijednosti
 about-reader-custom-colors-foreground2 =
     .label = Tekst
     .title = Uredi boju
@@ -113,7 +113,7 @@ about-reader-font-weight-regular = Normalno
 about-reader-font-weight-bold = Podebljano
 about-reader-layout-header = Raspored
 about-reader-slider-label-spacing-standard = Standardno
-about-reader-slider-label-spacing-wide = Širok
+about-reader-slider-label-spacing-wide = Široko
 about-reader-content-width-label =
     .label = Širina sadržaja
 about-reader-line-spacing-label =
@@ -130,3 +130,5 @@ about-reader-text-alignment-center =
     .title = Centriraj tekst
 about-reader-text-alignment-right =
     .title = Poravnaj tekst desno
+about-reader-text-alignment-justify =
+    .title = Poravnaj tekst

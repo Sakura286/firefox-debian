@@ -68,9 +68,14 @@ split-dismiss-button-default-label =
 
 ## Login Status Advisory Callout (points to the account icon)
 
+# The 'account icon' is the toolbar button with a 'profile' icon of a human
+# head/shoulders. It's for dealing with your Mozilla account. When hovering the
+# icon, the tooltip says 'Account'.
+login-status-advisory-title = ਤੁਸੀਂ ਸਾਈਨ-ਆਉਟ ਹੋ। ਸਾਈਨ ਇਨ ਕਰਨ ਵਾਸਤੇ ਖਾਤੇ ਦੇ ਆਈਕਾਨ ਨੂੰ ਕਲਿੱਕ ਕਰੋ।
 
 ## Bookmarks toolbar callout strings
 
+bookmarks-toolbar-callout-1-title = ਇਸ ਸਾਈਟ ਨੂੰ ਆਪਣੀ ਬੁੱਕਮਾਰਕ ਟੂਲ-ਬਾਰ ਵਿੱਚ ਜੋੜਨਾ ਹੈ?
 bookmarks-toolbar-callout-1-primary-button-label = ਬੁੱਕਮਾਰਕ ਨੂੰ ਜੋੜੋ
 bookmarks-toolbar-callout-1-secondary-button-label = ਨਹੀਂ ਜੀ, ਧੰਨਵਾਦ
 # Visible if user adds a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
@@ -86,6 +91,7 @@ bookmarks-toolbar-callout-2b-secondary-button-label = ਨਹੀਂ ਜੀ, ਧ�
 
 ## Perplexity callout strings
 
+perplexity-callout-theme-1-title = ਸਹੀ ਜਵਾਬ ਚਾਹੀਦਾ ਹੈ ਤੇ ਹੁਣੇ ਚਾਹੀਦਾ ਹੈ?
 perplexity-callout-theme-2-title = ਪਰਪਲਿਕਸਟੀ ਨੂੰ ਅਜ਼ਮਾਓ: ਲੱਭਣ ਦਾ ਨਵਾਂ ਢੰਗ
 perplexity-callout-theme-2-subtitle-1 = ਪਰਪਲਿਕਸਟੀ ਨੂੰ ਪੁੱਛੋ: ਤੁਹਾਨੂੰ ਪੂਰੇ ਜਵਾਬ ਮਿਲਣਗੇ, ਸਰੋਤ ਦੇ ਸਮੇਤ।
 perplexity-callout-theme-2-subtitle-2 = ਸਵਾਲ ਪੁੱਛੋ: ਪੂਰੇ, ਹਵਾਲਿਆਂ ਦੇ ਨਾਲ ਜਵਾਬ ਲਵੋ।

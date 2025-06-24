@@ -286,6 +286,15 @@ discopane-notice-recommendations2 =
         Cualchidun di chescj conseis al è personalizât. A son basâts su lis altris
         estensions instaladis, preferencis dal profîl e statistichis di utilizazion.
 discopane-notice-learn-more = Plui informazions
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = Lis tonalitâts a son stadis gjavadis.
+    .message =
+        { -brand-product-name } al à inzornât la racuelte di tonalitâts. O vin gjavât
+        lis versions vecjis de tô liste “Temis salvâts”. Oten lis gnovis versions sul
+        sît dai components adizionâi.
+colorway-removal-notice-learn-more = Plui informazions
+colorway-removal-notice-button = Oten tonalitâts inzornadis
 privacy-policy = Politiche pe riservatece
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -308,7 +317,14 @@ addon-options-button =
     .aria-label = Plui opzions
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
-discopane-intro2 = Estensions e temis ti permetin di personalizâ { -brand-product-name }. A puedin judâti a potenziâ la tô riservatece, incressi la produtivitât, miorâ la esperience cui contignûts multimediâi, cambiâ l’aspiet di { -brand-product-name } e tant altri. Chestis piçulis aplicazions software a son dispès svilupadis di tiercis parts. Chi tu cjatis une selezion di elements <a data-l10n-name="learn-more-trigger">conseâts</a> di { -brand-product-name } pe sigurece, prestazions e funzionalitâts ecezionâls.
+# We hard code "Firefox" because we do not want to imply that a Firefox fork is
+# making this recommendation.
+discopane-intro3 =
+    Estensions e temis ti permetin di personalizâ { -brand-product-name }. A puedin judâti a potenziâ la tô riservatece,
+    incressi la produtivitât, miorâ la esperience cui contignûts multimediâi, cambiâ l’aspiet di { -brand-product-name } e
+    tant altri. Chestis piçulis aplicazions software a son dispès svilupadis di tierçs. Chi
+    tu cjatis une selezion di elements <a data-l10n-name="learn-more-trigger">conseâts</a> di Firefox
+    par vê sigurece, prestazions e funzionalitâts ecezionâls.
 
 ## Add-on actions
 
@@ -438,14 +454,24 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = Cheste estension e je stade verificade pal rispiet dai standards di sigurece e prestazions
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = { -brand-product-name } al permet dome lis estensions che a sodisfin i nestris standards di sigurece e prestazions
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
     .title = Estension uficiâl realizade di Mozilla. E rispiete i standards di sigurece e prestazions
-addon-badge-verified3 =
-    .title = Cheste estension e je stade verificade pal rispiet dai standards di sigurece e prestazions
+# This string needs to work in the context of other forks that are not Firefox
+# or built by Mozilla. In particular, we do not want to imply that an
+# organisation other than Mozilla or the Firefox team are performing the
+# security or performance reviews. As such, we avoid personalising language
+# like the words "our" or "we".
+addon-badge-verified4 =
+    .title = Cheste estension e je stade verificade par garantî il rispiet dai standards di sigurece e des prestazions
+# This string needs to work in the context of other forks that are not Firefox
+# or built by Mozilla. In particular, we do not want to imply that an
+# organisation other than Mozilla or the Firefox team are making the
+# recommendation. As such, we hard code "Firefox" and avoid personalising
+# language like the words "our" or "we".
+addon-badge-recommended4 =
+    .title = Firefox al consee dome estensions che a sodisfin i standards di sigurece e di prestazion
 
 ##
 
@@ -481,6 +507,9 @@ shortcuts-heading = Gjestìs lis scurtis des estensions
 default-heading-search-label = Cjate altris components adizionâi
 addons-heading-search-input =
     .placeholder = Cîr in addons.mozilla.org
+addons-heading-search-button =
+    .title = Cîr in addons.mozilla.org
+    .aria-label = Cîr in addons.mozilla.org
 addon-page-options-button =
     .title = Struments par ducj i components adizionâi
 
@@ -542,3 +571,37 @@ plugins-widevine-description = Chest plugin al abilite la riproduzion di flus mu
 ## Headings for the Permissions tab in `about:addons` when the data collection
 ## feature is enabled.
 
+addon-permissions-required-data-collection = Racuelte di dâts obligatorie:
+addon-permissions-optional-data-collection = Racuelte dâts facoltative:
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = Permès e dâts
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = Doprât de estension { $extensionName }
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+mlmodel-about-inference = { -brand-short-name } al dopre chest model in about:inference
+mlmodel-link-preview = { -brand-short-name } al dopre chest model par gjenerâ ponts clâf cuant che tu visualizis in anteprime i colegaments
+mlmodel-pdfjs = { -brand-short-name } al dopre chest model par creâ test alternatîf pes imagjis che tu zontis ai PDFs
+mlmodel-smart-tab-topic-engine = { -brand-short-name } al dopre chest model par sugjerî nons pai grups di schedis
+mlmodel-smart-tab-embedding-engine = { -brand-short-name } al dopre chest model par sugjerî schedis pai grups di schedis
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = IA sul dispositîf
+addon-category-mlmodel-title =
+    .title = IA sul dispositîf
+mlmodel-heading = Gjestìs i modei di IA sul dispositîf
+mlmodel-description = Cualchi funzion e estension di { -brand-short-name } e dopre modei di inteligjence artificiâl che a funzionin in locâl sul to dispositîf. Cheste metodiche e protêç la tô riservatece e in tancj câs e sveltìs lis prestazions. <a data-l10n-name="learn-more">Altris informazions</a>
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = Gjave
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = Dimension file
+mlmodel-addon-detail-last-used-label = Ultime doprade
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = Doprât di
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = Schede model
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = Viôt su Hugging Face

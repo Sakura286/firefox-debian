@@ -23,12 +23,13 @@ sidebar-history-date-this-month =
     .heading = { DATETIME($date, dateStyle: "full") }
 sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+sidebar-history-site-localhost =
+    .heading = (yerel dosyalar)
 sidebar-history-delete =
     .title = Geçmişten sil
-sidebar-history-sort-by-date =
-    .label = Tarihe göre sırala
-sidebar-history-sort-by-site =
-    .label = Siteye göre sırala
 sidebar-history-clear =
     .label = Geçmişi temizle
 sidebar-history-sort-by-heading = Sıralama:
@@ -105,12 +106,12 @@ sidebar-context-menu-close-remote-tab =
 
 ## Labels for sidebar history context menu items
 
-sidebar-history-context-menu-delete-page =
-    .label = Geçmişten sil
 sidebar-history-context-menu-delete-page-2 =
     .label = Sayfayı geçmişten sil
 sidebar-history-context-menu-bookmark-page =
     .label = Yer imlerine ekle…
+sidebar-history-context-menu-delete-pages =
+    .label = Sayfaları geçmişten sil
 
 ## Labels for sidebar menu items.
 
@@ -166,8 +167,6 @@ sidebar-menu-history-header =
     .heading = Geçmiş
 sidebar-menu-syncedtabs-header =
     .heading = Diğer cihazlardaki sekmeler
-sidebar-menu-bookmarks-header =
-    .heading = Yer imleri
 sidebar-menu-cpm-header =
     .heading = Parolalar
 sidebar-panel-header-close-button =

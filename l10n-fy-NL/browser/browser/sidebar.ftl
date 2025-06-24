@@ -23,12 +23,13 @@ sidebar-history-date-this-month =
     .heading = { DATETIME($date, dateStyle: "full") }
 sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+sidebar-history-site-localhost =
+    .heading = (lokale bestannen)
 sidebar-history-delete =
     .title = Fuortsmite út skiednis
-sidebar-history-sort-by-date =
-    .label = Sortearje op datum
-sidebar-history-sort-by-site =
-    .label = Sortearje op website
 sidebar-history-clear =
     .label = Skiednis wiskje
 sidebar-history-sort-by-heading = Sortearje op:
@@ -105,12 +106,12 @@ sidebar-context-menu-close-remote-tab =
 
 ## Labels for sidebar history context menu items
 
-sidebar-history-context-menu-delete-page =
-    .label = Fuortsmite út skiednis
 sidebar-history-context-menu-delete-page-2 =
     .label = Side út skiednis fuortsmite
 sidebar-history-context-menu-bookmark-page =
     .label = Blêdwizer foar side meitsje…
+sidebar-history-context-menu-delete-pages =
+    .label = Siden út skiednis fuortsmite
 
 ## Labels for sidebar menu items.
 
@@ -166,8 +167,6 @@ sidebar-menu-history-header =
     .heading = Skiednis
 sidebar-menu-syncedtabs-header =
     .heading = Ljepblêden fan oare apparaten
-sidebar-menu-bookmarks-header =
-    .heading = Blêdwizers
 sidebar-menu-cpm-header =
     .heading = Wachtwurden
 sidebar-panel-header-close-button =

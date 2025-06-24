@@ -27,6 +27,10 @@ appmenuitem-downloads =
     .label = Download
 appmenuitem-passwords =
     .label = Password
+appmenuitem-extensions-and-themes =
+    .label = Estensioni e temi
+appmenuitem-extensions =
+    .label = Estensioni
 appmenuitem-addons-and-themes =
     .label = Estensioni e temi
 appmenuitem-print =
@@ -151,7 +155,7 @@ profiler-popup-start-recording-button =
 profiler-popup-discard-button =
     .label = Rimuovi
 profiler-popup-capture-button =
-    .label = Acquisisci
+    .label = Cattura
 profiler-popup-start-shortcut =
     { PLATFORM() ->
         [macos] ⌃⇧1

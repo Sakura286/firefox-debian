@@ -310,14 +310,6 @@ addon-options-button =
     .aria-label = Lisää valintoja
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
-discopane-intro2 =
-    Laajennusten ja teemojen avulla voit muokata { -brand-product-name }ia. Ne voivat lisätä yksityisyyttä,
-    tehostaa tuottavuutta, parantaa mediaa, muuttaa { -brand-product-name }in ulkoasua ja
-    niin paljon muuta. Nämä pienet ohjelmistot ovat usein kolmannen osapuolen kehittämiä. Tässä
-    valikoima { -brand-product-name }in <a data-l10n-name="learn-more-trigger">suosittelemia</a>
-    turvallisuuden, suorituskyvyn ja toiminnallisuuden takaamiseksi.
-# Explanatory introduction to the list of recommended add-ons. The action word
-# ("recommends") in the final sentence is a link to external documentation.
 # We hard code "Firefox" because we do not want to imply that a Firefox fork is
 # making this recommendation.
 discopane-intro3 =
@@ -451,8 +443,6 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = Tämä laajennnus on katselmoitu, ja se täyttää standardimme turvallisuuden ja suorituskyvyn suhteen.
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = { -brand-product-name } suosittelee vain laajennuksia, jotka täyttävät standardimme turvallisuuden ja suorituskyvyn suhteen
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
@@ -464,8 +454,6 @@ addon-badge-line4 =
 # like the words "our" or "we".
 addon-badge-verified4 =
     .title = Tämä laajennnus on katselmoitu, ja se täyttää turvallisuuden ja suorituskyvyn standardit
-addon-badge-verified3 =
-    .title = Tämä laajennnus on katselmoitu, ja se täyttää standardimme turvallisuuden ja suorituskyvyn suhteen.
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
 # organisation other than Mozilla or the Firefox team are making the
@@ -508,6 +496,9 @@ shortcuts-heading = Laajennusten pikanäppäinten hallinta
 default-heading-search-label = Etsi lisää lisäosia
 addons-heading-search-input =
     .placeholder = Etsi addons.mozilla.org-sivustolta
+addons-heading-search-button =
+    .title = Etsi addons.mozilla.org-sivustolta
+    .aria-label = Etsi addons.mozilla.org-sivustolta
 addon-page-options-button =
     .title = Työkaluja kaikille lisäosille
 
@@ -569,3 +560,37 @@ plugins-widevine-description = Tämä liitännäinen mahdollistaa Encrypted Medi
 ## Headings for the Permissions tab in `about:addons` when the data collection
 ## feature is enabled.
 
+addon-permissions-required-data-collection = Pakollinen tiedonkeruu:
+addon-permissions-optional-data-collection = Valinnainen tiedonkeruu:
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = Käyttöoikeudet ja data
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = Käytetään laajennuksessa { $extensionName }
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+mlmodel-about-inference = { -brand-short-name } käyttää tätä sivulla about:inference
+mlmodel-link-preview = { -brand-short-name } käyttää tätä keskeisimpien asioiden luomiseen, kun esikatselet linkkejä
+mlmodel-pdfjs = { -brand-short-name } käyttää tätä luodakseen vaihtoehtoisen alt-tekstin PDF-tiedostoihin lisättäville kuville
+mlmodel-smart-tab-topic-engine = { -brand-short-name } käyttää tätä ehdottaakseen nimiä välilehtiryhmille
+mlmodel-smart-tab-embedding-engine = { -brand-short-name } käyttää tätä ehdottaakseen välilehtiä välilehtiryhmiin
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = Laitteessa sijaitseva tekoäly
+addon-category-mlmodel-title =
+    .title = Laitteessa sijaitseva tekoäly
+mlmodel-heading = Hallitse laitteessa sijaitsevia tekoälymalleja
+mlmodel-description = Jotkin { -brand-short-name }in ominaisuudet ja laajennukset perustuvat tekoälymalleihin, jotka toimivat paikallisesti laitteellasi. Tämä lähestymistapa suojaa yksityisyyttäsi ja monissa tapauksissa nopeuttaa suorituskykyä. <a data-l10n-name="learn-more">Lisätietoja</a>
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = Poista
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = Tiedoston koko
+mlmodel-addon-detail-last-used-label = Viimeksi käytetty
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = Käyttänyt
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = Mallikortti
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = Näytä Hugging Face -sivustolla

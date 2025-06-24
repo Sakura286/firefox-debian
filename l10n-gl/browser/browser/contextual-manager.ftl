@@ -6,13 +6,21 @@ contextual-manager-filter-input =
     .placeholder = Buscar contrasinais
     .key = F
     .aria-label = Buscar contrasinais
+contextual-manager-menu-more-options-button =
+    .title = Máis opcións
+contextual-manager-more-options-popup =
+    .aria-label = Máis opcións
 
 ## Passwords
 
 contextual-manager-passwords-command-create = Engadir contrasinal
 contextual-manager-passwords-command-import-from-browser = Importar desde outro navegador…
 contextual-manager-passwords-command-import = Importar dun ficheiro ...
+contextual-manager-passwords-command-export = Exportar contrasinais
+contextual-manager-passwords-command-remove-all = Retirar todos os contrasinais
+contextual-manager-passwords-command-settings = Configuración
 contextual-manager-passwords-command-help = Axuda
+contextual-manager-passwords-os-auth-dialog-caption = { -brand-full-name }
 # This message can be seen when attempting to export a password in about:logins on Windows.
 contextual-manager-passwords-export-os-auth-dialog-message-win = Para exportar os teus contrasinais, introduce as túas credenciais de inicio de sesión de Windows. Isto axuda a protexer a seguridade das túas contas.
 # This message can be seen when attempting to export a password in about:logins
@@ -35,6 +43,7 @@ contextual-manager-passwords-copy-password-os-auth-dialog-message-win = Para cop
 # The MacOS string is preceded by the operating system with "Firefox is trying to ".
 # Only provide the reason that account verification is needed. Do not put a complete sentence here.
 contextual-manager-passwords-copy-password-os-auth-dialog-message-macosx = copiar o contrasinal gardado
+contextual-manager-passwords-import-file-picker-title = Importar contrasinais
 contextual-manager-passwords-import-file-picker-import-button = Importar
 # A description for the .csv file format that may be shown as the file type
 # filter by the operating system.
@@ -50,7 +59,15 @@ contextual-manager-passwords-import-file-picker-tsv-filter-title =
         [macos] Documento TSV
        *[other] Ficheiro TSV
     }
+contextual-manager-passwords-import-success-heading =
+    .heading = Contrasinais importados
+# Variables
+#   $added (number) - Number of added passwords
+#   $modified (number) - Number of modified passwords
+contextual-manager-passwords-import-success-message = Novos: { $added }, Actualizados: { $modified }
+contextual-manager-passwords-import-detailed-report = Ver informe detallado
 contextual-manager-passwords-import-success-button = Feito
+contextual-manager-passwords-import-error-button-try-again = Tentar de novo
 contextual-manager-passwords-import-error-button-cancel = Cancelar
 contextual-manager-passwords-import-learn-more = Aprende sobre a importación de contrasinais
 contextual-manager-passwords-export-success-heading =
@@ -98,24 +115,46 @@ contextual-manager-passwords-remove-all-confirm-button =
         [one] Retirar
        *[other] Retirar todo
     }
+contextual-manager-passwords-origin-label = Sitio web
+contextual-manager-passwords-radiogroup-label =
+    .aria-label = Filtrar contrasinais
+# Variables
+#   $url (string) - The url associated with the new login
+contextual-manager-passwords-add-password-success-heading =
+    .heading = Contrasinal engadido para { $url }
+contextual-manager-passwords-add-password-success-button = Ver
 contextual-manager-passwords-update-password-success-button = Feito
 contextual-manager-passwords-delete-password-success-button = Feito
 # This message is displayed to make sure that a user wants to delete an existing login.
 contextual-manager-passwords-remove-login-card-title = Eliminar o contrasinal?
+# This message gives the user an option to go back to the edit login form.
+contextual-manager-passwords-remove-login-card-back-message = Atrás
 # This message confirms that the user wants to remove an existing login.
 contextual-manager-passwords-remove-login-card-remove-button = Eliminar
 # This message gives the user the option to cancel their attempt to remove a login.
 contextual-manager-passwords-remove-login-card-cancel-button = Cancelar
+contextual-manager-passwords-alert-back-button =
+    .label = Atrás
+contextual-manager-passwords-alert-list =
+    .aria-label = Lista de alertas
+contextual-manager-passwords-change-password-button = Cambiar contrasinal
+contextual-manager-passwords-add-username-button = Engadir nome de usuario
 
 ## Login Form
 
 contextual-manager-passwords-create-label =
     .label = Engadir contrasinal
+contextual-manager-passwords-edit-label =
+    .label = Editar contrasinal
+contextual-manager-passwords-remove-label =
+    .title = Eliminar contrasinal
 
 ## Password Card
 
 contextual-manager-passwords-list-label =
     .aria-label = Contrasinais
+contextual-manager-website-icon =
+    .alt = Icona do sitio web
 contextual-manager-copy-icon =
     .alt = Copiar
 contextual-manager-check-icon-username =
@@ -131,6 +170,10 @@ contextual-manager-origin-login-line =
     .title = Visita { $url }
 contextual-manager-edit-login-button = Editar
     .tooltiptext = Editar contrasinal
+contextual-manager-view-alert-heading =
+    .heading = Ver alerta
+contextual-manager-view-alert-button =
+    .tooltiptext = Revisar alerta
 contextual-manager-show-password-button =
     .aria-label = Mostrar contrasinal
     .title = Mostrar contrasinal

@@ -193,6 +193,8 @@ newtab-label-sponsored-by = Styrkt af { $sponsor }
 #   $source (string) - The name of a company or their domain
 #   $timeToRead (number) - The estimated number of minutes to read this story
 newtab-label-source-read-time = { $source } · { $timeToRead } mín
+# This string is used under fixed size ads to indicate sponsored content
+newtab-label-sponsored-fixed = Kostað
 
 ## Section Menu: These strings are displayed in the section context menu and are
 ## meant as a call to action for the given section.
@@ -529,6 +531,11 @@ newtab-custom-wallpaper-cta = Prófaðu það
 
 ## Strings for download mobile highlight
 
+newtab-download-mobile-highlight-title = Sækja { -brand-product-name } fyrir farsíma
+newtab-download-mobile-highlight-body-variant-b = Taktu upp þráðinn þar sem frá var horfið þegar þú samstillir flipa, lykilorð og fleira.
+newtab-download-mobile-highlight-body-variant-c = Vissir þú að þú getur tekið { -brand-product-name } með þér hvert sem er? Sami vafrinn, í vasanum þínum.
+newtab-download-mobile-highlight-image =
+    .aria-label = QR-kóði til að sækja { -brand-product-name } fyrir farsíma
 
 ## Strings for reporting ads and content
 
@@ -552,3 +559,6 @@ newtab-report-cancel = Hætta við
 newtab-report-submit = Senda inn
 newtab-toast-thanks-for-reporting =
     .message = Takk fyrir að tilkynna þetta.
+
+## Strings for trending searches
+

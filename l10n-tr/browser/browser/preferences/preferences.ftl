@@ -361,6 +361,9 @@ download-choose-folder =
 download-always-ask-where =
     .label = Dosyaların nereye kaydedileceğini her zaman sor
     .accesskey = o
+download-private-browsing-delete =
+    .label = Tüm gizli pencereler kapatıldığında gizli gezintide indirilen dosyaları sil
+    .accesskey = T
 applications-header = Uygulamalar
 applications-description = { -brand-short-name } tarayıcısının web’den indirdiğiniz dosyaları veya web’de gezinirken kullandığınız uygulamaları nasıl ele alacağını seçin.
 applications-filter =
@@ -515,6 +518,8 @@ performance-default-content-process-count =
 ## General Section - Browsing
 
 browsing-title = Gezinti
+browsing-group-label =
+    .aria-label = Gezinti
 browsing-use-autoscroll =
     .label = Otomatik kaydırmayı kullan
     .accesskey = a
@@ -649,6 +654,12 @@ home-prefs-weather-header =
     .label = Hava durumu
 home-prefs-weather-description = Bugünkü hava durumu tahmini
 home-prefs-weather-learn-more-link = Daha fazla bilgi al
+home-prefs-trending-search-header =
+    .label = Gündemdeki aramalar
+home-prefs-trending-search-description = Popüler ve sıkça aranan konular
+# "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
+home-prefs-support-firefox-header =
+    .label = { -brand-product-name } tarayıcısını destekleyin
 home-prefs-mission-message = Sponsorlarımız daha iyi bir web inşa etme misyonumuzu destekliyor
 home-prefs-mission-message-learn-more-link = Nasıl mı?
 # Variables:
@@ -719,6 +730,9 @@ search-remove-engine =
 search-add-engine =
     .label = Ekle
     .accesskey = E
+search-edit-engine =
+    .label = Düzenle
+    .accesskey = D
 search-find-more-link = Daha fazla arama motoru bul
 # This warning is displayed when the chosen keyword is already in use
 # ('Duplicate' is an adjective)
@@ -727,6 +741,10 @@ search-keyword-warning-title = Tekrarlanan Anahtar Kelime
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Şu anda “{ $name }” tarafından kullanılan bir anahtar kelime seçtiniz. Lütfen başka bir şey seçin.
 search-keyword-warning-bookmark = Şu anda bir yer imi tarafından kullanılan bir anahtar kelime seçtiniz. Lütfen başka bir şey seçin.
+# This warning is displayed when the chosen name is already in use.
+# Variables:
+#   $name (string) - Name of a search engine.
+edit-engine-name-warning-duplicate = “{ $name }” adında bir arama motoru zaten var. Lütfen başka bir ad seçin.
 remove-engine-confirmation = Bu arama motorunu silmek istediğinizden emin misiniz?
 remove-engine-remove = Sil
 remove-addon-engine-alert = Bu arama motorunu silebilmek için ilgili eklentiyi kaldırın.

@@ -38,6 +38,7 @@ remove-search-engine-button = OK
 ## Variables
 ## $newEngine (String) - the name of the new default search engine.
 
+reset-search-settings-message = På grunn av eit teknisk problem vart standard søkemotor endra attende til { $newEngine }. For å endre standard søkemotor, gå til innstillingar.
 reset-search-settings-button = OK
 
 ## Infobar shown when user is prompted to install search engine.
@@ -48,8 +49,7 @@ install-search-engine = Leggje til { $engineName } som søkjemotor?
 install-search-engine-add = Legg til
 install-search-engine-no = Nei
 
-## These strings are used for the add engine dialog when adding a custom search engine
-## in settings or when adding an HTML form as a search engine.
+## The following strings are used as input labels.
 
 add-engine-window =
     .title = Legg til søkjemotor
@@ -63,3 +63,20 @@ add-engine-dialog =
     .buttonaccesskeyaccept = L
 engine-name-exists = Ein søkjemotor med det namnet finst allereie
 engine-keyword-exists = Det finst allereie ein søkjemotor med det søkjeordet
+
+## The following placeholders are shown in the inputs when adding a new engine.
+
+add-engine-name-placeholder =
+    .placeholder = til dømes Mozilla Developer Network
+add-engine-url-placeholder =
+    .placeholder = til dømes https://developer.mozilla.com/search?q=%s
+add-engine-keyword-placeholder =
+    .placeholder = til dømes @mdn
+
+## The following strings are used as error messages.
+
+add-engine-no-name = Legg til eit namn.
+add-engine-no-url = Skriv inn ein URL.
+
+## The following strings are used as labels for the dialog's buttons.
+

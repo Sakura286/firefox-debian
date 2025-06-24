@@ -35,7 +35,7 @@ experimental-features-custom-wallpaper =
 experimental-features-custom-wallpaper-description = Kendi duvar kâğıdınızı yükleyin veya Yeni Sekme arka planınız için özel bir renk seçin.
 # Link Previews with AI
 experimental-features-link-previews =
-    .label = Bağlantı önizlemeleri
+    .label = Bağlantı ön izlemeleri
 experimental-features-link-previews-description =
     { PLATFORM() ->
         [macos] Bir web sayfasına tıklamadan önce sayfayla ilgili bilgi almak için bağlantının üzerine gelip Shift (⇧) ve Option (⌥) veya Alt tuşlarına basın. Ön izlemeler, başlık ve okuma süresi gibi ayrıntıları içerebilir. Bazı sayfalarda yapay zekâ sayfa metnini okuyup önemli noktaları özetleyebilir. Yapay zekâ, İngilizce metinler için optimize edilmiştir. Gizliliğinize öncelik veren bu yapay zekâ, bilgisayarınızda yerel olarak çalışır. <a data-l10n-name="connect">Görüşlerinizi paylaşın</a>
@@ -47,3 +47,7 @@ experimental-features-link-previews-description-no-ai =
         [macos] Bir web sayfasına tıklamadan önce sayfa hakkında bilgi almak isterseniz bağlantının üzerine gelip  Shift (⇧) + Option (⌥) veya Alt tuşlarına basın. Ön izlemede sayfa başlığı ve okuma süresi gibi ayrıntıları görebilirsiniz. <a data-l10n-name="connect">Görüşlerinizi paylaşın</a>
        *[other] Bir web sayfasına tıklamadan önce sayfa hakkında bilgi almak isterseniz bağlantının üzerine gelip Shift + Alt tuşlarına basın. Ön izlemede sayfa başlığı ve okuma süresi gibi ayrıntıları görebilirsiniz. <a data-l10n-name="connect">Görüşlerinizi paylaşın</a>
     }
+# New Tab Sections with follow and block
+experimental-features-newtab-sections-follow-block =
+    .label = Yeni Sekme makaleleri için konu bölümleri ve takip etme/engelleme
+experimental-features-newtab-sections-follow-block-description = Daha yapılandırılmış ve göz atması kolay bir deneyim için Yeni Sekme sayfanızdaki makaleleri konulara (Spor, Yemek, Eğlence vb.) ayırın. Yeni “Takip et” ve “Engelle” düğmelerimizi kullanarak hangi içerikleri görmek istediğinizi özelleştirebilirsiniz. <a data-l10n-name="connect">Görüşlerinizi paylaşın</a>

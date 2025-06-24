@@ -23,12 +23,13 @@ sidebar-history-date-this-month =
     .heading = { DATETIME($date, dateStyle: "full") }
 sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+sidebar-history-site-localhost =
+    .heading = (files local)
 sidebar-history-delete =
     .title = Deler ab chronologia
-sidebar-history-sort-by-date =
-    .label = Ordinar per data
-sidebar-history-sort-by-site =
-    .label = Ordinar per sito
 sidebar-history-clear =
     .label = Vacuar le chronologia
 sidebar-history-sort-by-heading = Ordinar per:
@@ -105,12 +106,12 @@ sidebar-context-menu-close-remote-tab =
 
 ## Labels for sidebar history context menu items
 
-sidebar-history-context-menu-delete-page =
-    .label = Deler ab le chronologia
 sidebar-history-context-menu-delete-page-2 =
     .label = Deler pagina de chronologia
 sidebar-history-context-menu-bookmark-page =
     .label = Adder pagina al marcapaginas…
+sidebar-history-context-menu-delete-pages =
+    .label = Deler paginas ab chronologia
 
 ## Labels for sidebar menu items.
 
@@ -166,8 +167,6 @@ sidebar-menu-history-header =
     .heading = Chronologia
 sidebar-menu-syncedtabs-header =
     .heading = Schedas ab altere apparatos
-sidebar-menu-bookmarks-header =
-    .heading = Marcapaginas
 sidebar-menu-cpm-header =
     .heading = Contrasignos
 sidebar-panel-header-close-button =

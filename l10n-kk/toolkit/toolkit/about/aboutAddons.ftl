@@ -293,13 +293,6 @@ find-more-themes = Көбірек темаларды табу
 # used for screen readers.
 addon-options-button =
     .aria-label = Көбірек опциялар
-# Explanatory introduction to the list of recommended add-ons. The action word
-# ("recommends") in the final sentence is a link to external documentation.
-discopane-intro2 =
-    Кеңейтулер мен темалар сізге { -brand-product-name } баптауға мүмкіндік береді. Олар жекелікті мен өнімділікті арттыруға,
-    мультимедианы жақсартуға, { -brand-product-name } сыртқы түрін өзгертуге және т.б. мүмкіндік береді. Бұл шағын
-    бағдарламалық қамтаманы көбінесе үшінші тарап әзірлейді. Мұнда ерекше қауіпсіздік, өнімділік және функционалдылық үшін
-    { -brand-product-name } <a data-l10n-name="learn-more-trigger">ұсынатын таңдау</a> берілген.
 
 ## Add-on actions
 
@@ -428,14 +421,10 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = Бұл кеңейту қауіпсіздік пен өнімділік стандарттарына сай келетініне тексерілді
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = { -brand-product-name } тек біздің қауіпсіздік және өнімділік стандарттарына сай келетін кеңейтулерді ұсынады
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
     .title = Mozilla компаниясы жасаған ресми кеңейту. Қауіпсіздік және өнімділік стандарттарына сәйкес келеді
-addon-badge-verified3 =
-    .title = Бұл кеңейту қауіпсіздік пен өнімділік стандарттарына сай келетініне тексерілді
 
 ##
 
@@ -471,6 +460,9 @@ shortcuts-heading = Кеңейтудің пернетақта жарлықтар
 default-heading-search-label = Көбірек қосымшаларды табу
 addons-heading-search-input =
     .placeholder = addons.mozilla.org-ға іздеу
+addons-heading-search-button =
+    .title = addons.mozilla.org сайтынан іздеу
+    .aria-label = addons.mozilla.org сайтынан іздеу
 addon-page-options-button =
     .title = Барлық қосымшалар үшін құралдар
 
@@ -532,3 +524,23 @@ plugins-widevine-description = Бұл плагин шифрленген меди
 ## Headings for the Permissions tab in `about:addons` when the data collection
 ## feature is enabled.
 
+addon-permissions-required-data-collection = Міндетті деректерді жинау:
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = { $extensionName } кеңейтуімен қолданылуда
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = Өшіру
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = Файл өлшемі
+mlmodel-addon-detail-last-used-label = Соңғы қолданылған
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = Қолданған
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = Модель картасы
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = Hugging Face ішінде ашу

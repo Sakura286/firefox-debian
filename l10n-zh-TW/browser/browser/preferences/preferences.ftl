@@ -349,6 +349,9 @@ download-choose-folder =
 download-always-ask-where =
     .label = 每次都問您要存到何處
     .accesskey = A
+download-private-browsing-delete =
+    .label = 關閉所有隱私瀏覽視窗時，刪除於隱私瀏覽模式中下載的檔案
+    .accesskey = D
 applications-header = 應用程式
 applications-description = 選擇 { -brand-short-name } 要如何處理您上網時下載的檔案。
 applications-filter =
@@ -503,6 +506,8 @@ performance-default-content-process-count =
 ## General Section - Browsing
 
 browsing-title = 瀏覽
+browsing-group-label =
+    .aria-label = 瀏覽
 browsing-use-autoscroll =
     .label = 使用自動捲動
     .accesskey = a
@@ -637,6 +642,12 @@ home-prefs-weather-header =
     .label = 天氣
 home-prefs-weather-description = 讓您一目了然今天的天氣預報
 home-prefs-weather-learn-more-link = 更多資訊
+home-prefs-trending-search-header =
+    .label = 熱門搜尋
+home-prefs-trending-search-description = 熱門與常見搜尋主題
+# "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
+home-prefs-support-firefox-header =
+    .label = 支持 { -brand-product-name }
 home-prefs-mission-message = 贊助商支持我們打造出一個更好的網路環境的使命
 home-prefs-mission-message-learn-more-link = 看看是如何達成的
 # Variables:
@@ -707,6 +718,9 @@ search-remove-engine =
 search-add-engine =
     .label = 新增
     .accesskey = A
+search-edit-engine =
+    .label = 編輯
+    .accesskey = E
 search-find-more-link = 尋找更多搜尋引擎
 # This warning is displayed when the chosen keyword is already in use
 # ('Duplicate' is an adjective)
@@ -715,6 +729,10 @@ search-keyword-warning-title = 關鍵字重複
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = 您選用的關鍵字目前正被「{ $name }」所使用，請另選一個。
 search-keyword-warning-bookmark = 您選用的關鍵字目前正被書籤項目所使用，請另選一個。
+# This warning is displayed when the chosen name is already in use.
+# Variables:
+#   $name (string) - Name of a search engine.
+edit-engine-name-warning-duplicate = 已有名稱為「{ $name }」的搜尋引擎，請改用其他名稱。
 remove-engine-confirmation = 您確定要刪除此搜尋引擎嗎？
 remove-engine-remove = 移除
 remove-addon-engine-alert = 若要移除此搜尋引擎，請先移除相關的附加元件。

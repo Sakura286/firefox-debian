@@ -361,6 +361,9 @@ download-choose-folder =
 download-always-ask-where =
     .label = Sempre questionar ubi salvar le files
     .accesskey = q
+download-private-browsing-delete =
+    .label = Deler files discargate in navigation private quando tote le fenestras private es claudite
+    .accesskey = D
 applications-header = Applicationes
 applications-description = Elige como { -brand-short-name } manipula le files que tu discarga ab le web o le applicationes que tu usa durante que tu naviga.
 applications-filter =
@@ -515,6 +518,8 @@ performance-default-content-process-count =
 ## General Section - Browsing
 
 browsing-title = Navigation
+browsing-group-label =
+    .aria-label = Navigar
 browsing-use-autoscroll =
     .label = Usar le rolamento automatic
     .accesskey = a
@@ -649,6 +654,12 @@ home-prefs-weather-header =
     .label = Meteo
 home-prefs-weather-description = Prevision hodierne a un colpo de oculos
 home-prefs-weather-learn-more-link = Pro saper plus
+home-prefs-trending-search-header =
+    .label = Recercas popular
+home-prefs-trending-search-description = Themas popular e frequentemente recercate
+# "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
+home-prefs-support-firefox-header =
+    .label = Supporta { -brand-product-name }
 home-prefs-mission-message = Nostre patrocinatores supporta nostre mission pro construer un web melior
 home-prefs-mission-message-learn-more-link = Discoperi como
 # Variables:
@@ -719,6 +730,9 @@ search-remove-engine =
 search-add-engine =
     .label = Adder
     .accesskey = A
+search-edit-engine =
+    .label = Rediger
+    .accesskey = R
 search-find-more-link = Adder plus motores de recerca
 # This warning is displayed when the chosen keyword is already in use
 # ('Duplicate' is an adjective)
@@ -727,6 +741,10 @@ search-keyword-warning-title = Parola clave duplicate
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Tu ha eligite un parola clave que es actualmente usate per “{ $name }”. Per favor selige un altere.
 search-keyword-warning-bookmark = Tu ha eligite un parola clave que es actualmente usate per un marcapagina. Per favor selige un altere.
+# This warning is displayed when the chosen name is already in use.
+# Variables:
+#   $name (string) - Name of a search engine.
+edit-engine-name-warning-duplicate = Jam il ha un motor de recerca con le nomine “{ $name }”. Selige un altere nomine.
 remove-engine-confirmation = Desira tu vermente remover iste motor de recerca?
 remove-engine-remove = Remover
 remove-addon-engine-alert = Pro remover iste motor de recerca, remove le additivo associate.

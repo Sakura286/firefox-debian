@@ -114,6 +114,26 @@ fp-learn-more-about-secure-connection-failures = ვრცლად უსაფ
 fp-learn-more-about-cert-issues = ვრცლად ამ სახის სერტიფიკატების საკითხების შესახებ
 fp-learn-more-about-time-related-errors = ვრცლად არეული საათით გამოწვეული ხარვეზების მოგვარების შესახებ
 
+## Variables:
+##   $hostname (string) - Hostname of the website with cert error.
+
+cert-error-revoked-certificate = { -brand-short-name } გიზღუდავთ ამ საიტზე შესვლას, ვინაიდან სერტიფიკატი, რომელსაც იძლევა { $hostname }, გაუქმებულია და აღარ მიიჩნევა სანდოდ.
+cert-error-bad-signature = { -brand-short-name } გიზღუდავთ ამ საიტზე შესვლას, ვინაიდან ხელმოწერა სერტიფიკატზე, რომელსაც იძლევა { $hostname }, დაუმოწმებელია.
+cert-error-key-pinning-failure = { -brand-short-name } გიზღუდავთ ამ საიტზე შესვლას, ვინაიდან სერტიფიკატი, რომელსაც იძლევა { $hostname }, იყენებს მოსალოდნელისგან განსხვავებულ საჯარო გასაღებს.
+cert-error-bad-der = { -brand-short-name } გიზღუდავთ ამ საიტზე შესვლას, ვინაიდან სერტიფიკატი, რომელსაც იძლევა { $hostname }, არაა სათანადოდ დაშიფრული.
+cert-error-cert-not-in-name-space = { -brand-short-name } გიზღუდავთ ამ საიტზე შესვლას, ვინაიდან სერტიფიკატი, რომელსაც იძლევა { $hostname }, არაა სათანადოდ დაშიფრული.
+cert-error-inadequate-cert-type = { -brand-short-name } გიზღუდავთ ამ საიტზე შესვლას, ვინაიდან სერტიფიკატი, რომელსაც იძლევა { $hostname }, არაა ნებადართული ვებსერვერისთვის.
+cert-error-path-len-constraint-invalid = { -brand-short-name } გიზღუდავთ ამ საიტზე შესვლას, ვინაიდან სერტიფიკატი, რომელსაც იძლევა { $hostname }, უამრავი შუალედური სერტიფიკატითაა წარმოდგენილი ძირეულ მისამართამდე.
+cert-error-invalid-key = { -brand-short-name } გიზღუდავთ ამ საიტზე შესვლას, ვინაიდან სერტიფიკატი, რომელსაც იძლევა { $hostname }, უმართებულო გასაღებითაა. სავარაუდოდ, მეტად მცირე ზომისაა უსაფრთხოებისთვის.
+cert-error-unknown-critical-extension = { -brand-short-name } გიზღუდავთ ამ საიტზე შესვლას, ვინაიდან სერტიფიკატი, რომელსაც იძლევა { $hostname }, შეიცავს უკიდურესად საჭირო მხარდაუჭერელ გაფართოებას.
+cert-error-extension-value-invalid = { -brand-short-name } გიზღუდავთ ამ საიტზე შესვლას, ვინაიდან სერტიფიკატი, რომელსაც იძლევა { $hostname }, შეიცავს უმართებულო გაფართოებას.
+cert-error-untrusted-issuer = { -brand-short-name } გიზღუდავთ ამ საიტზე შესვლას, ვინაიდან სერტიფიკატი, რომელსაც იძლევა { $hostname }, გაცემულია უფლებამოსილი მხარისგან, რომელიც სანდოდ აღარაა მიჩნეული.
+cert-error-untrusted-cert = { -brand-short-name } გიზღუდავთ ამ საიტზე შესვლას, ვინაიდან სერტიფიკატი, რომელსაც იძლევა { $hostname }, მონიშნულია არასანდოდ.
+cert-error-invalid-integer-encoding = { -brand-short-name } გიზღუდავთ ამ საიტზე შესვლას, ვინაიდან სერტიფიკატი, რომელსაც იძლევა { $hostname }, შეიცავს მთელი რიცხვის არასწორ დაშიფვრას. ჩვეულებრივ, ამის გამომწვევია დართული უარყოფითი სერიული ნომრები, უარყოფითი RSA-მოდულები და საჭიროზე გრძელი დაშიფვრები.
+cert-error-unsupported-keyalg = { -brand-short-name } გიზღუდავთ ამ საიტზე შესვლას, ვინაიდან სერტიფიკატი, რომელსაც იძლევა { $hostname }, მხარდაუჭერელი სახის გასაღებითაა.
+cert-error-issuer-no-longer-trusted = { -brand-short-name } გიზღუდავთ ამ საიტზე შესვლას, ვინაიდან სერტიფიკატი, რომელსაც იძლევა { $hostname }, გაცემულია უფლებამოსილი მხარის მიერ, რომელიც აღარ მიიჩნევა სანდოდ.
+cert-error-signature-algorithm-mismatch = { -brand-short-name } გიზღუდავთ ამ საიტზე შესვლას, ვინაიდან იმ სერტიფიკატის ხელმოწერის ალგორითმი, რომელსაც იძლევა { $hostname }, არ ეკუთვნის მისი ხელმოწერის ალგორითმის სივრცეს.
+
 ## Messages used for certificate error titles
 
 connectionFailure-title = დაკავშირება ვერ მოხერხდა
@@ -141,8 +161,8 @@ netTimeout-title = კავშირის დრო ამოიწურა
 httpErrorPage-title = როგორც ჩანს, ხარვეზი საიტის მხრიდანაა
 serverError-title = როგორც ჩანს, ხარვეზი საიტის მხრიდანაა
 unknownProtocolFound-title = მისამართი გაუგებარია
-proxyConnectFailure-title = პროქსი სერვერმა კავშირი უარყო
-proxyResolveFailure-title = პროქსი სერვერის პოვნა ვერ ხერხდება
+proxyConnectFailure-title = შუამავალმა სერვერმა კავშირი უარყო
+proxyResolveFailure-title = შუამავალი სერვერის პოვნა ვერ ხერხდება
 redirectLoop-title = გვერდი არამართებულად გადამისამართდა
 unknownSocketType-title = გაუთვალისწინებელი პასუხი სერვერიდან
 nssFailure2-title = უსაფრთხო დაკავშირება ვერ მოხერხდა

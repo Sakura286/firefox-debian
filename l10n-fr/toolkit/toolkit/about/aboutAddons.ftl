@@ -272,7 +272,12 @@ discopane-notice-recommendations = Certaines de ces recommandations sont personn
 discopane-notice-recommendations2 =
     .message = Certaines de ces recommandations sont personnalisées. Cette sélection se fonde sur d’autres extensions que vous avez installées, les préférences de votre profil et les statistiques d’utilisation.
 discopane-notice-learn-more = En savoir plus
+# Notice for the colorway theme removal
+colorway-removal-notice-message =
+    .heading = Vos thèmes de coloris ont été supprimés.
+    .message = { -brand-product-name } a mis à jour sa collection de coloris. Nous avons supprimé la ou les anciennes versions de votre liste « Thèmes enregistrés ». Obtenez les nouvelles versions sur le site des modules complémentaires.
 colorway-removal-notice-learn-more = En savoir plus
+colorway-removal-notice-button = Obtenir des thèmes de coloris mis à jour
 privacy-policy = Politique de confidentialité
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -293,9 +298,6 @@ find-more-themes = Trouver d’autres thèmes
 # used for screen readers.
 addon-options-button =
     .aria-label = Plus d’options
-# Explanatory introduction to the list of recommended add-ons. The action word
-# ("recommends") in the final sentence is a link to external documentation.
-discopane-intro2 = Les extensions et les thèmes vous permettent de personnaliser { -brand-product-name }. Ils peuvent renforcer la protection de votre vie privée, améliorer la productivité, améliorer l’expérience multimédia, changer l’apparence de { -brand-product-name }, et bien plus encore. Ces petits logiciels sont souvent développés par des entreprises tierces. Voici une sélection que { -brand-product-name } <a data-l10n-name="learn-more-trigger">recommande</a> pour leur sécurité, leurs performances et leurs fonctionnalités exceptionnelles.
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
 # We hard code "Firefox" because we do not want to imply that a Firefox fork is
@@ -430,8 +432,6 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = Après examen, cette extension a été reconnue conforme à nos normes de sécurité et de performance
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = { -brand-product-name } ne recommande que des extensions conformes à nos normes en matière de sécurité et de performances.
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
@@ -443,8 +443,6 @@ addon-badge-line4 =
 # like the words "our" or "we".
 addon-badge-verified4 =
     .title = Après examen, cette extension a été reconnue conforme aux normes de sécurité et de performances
-addon-badge-verified3 =
-    .title = Après examen, cette extension a été reconnue conforme à nos normes de sécurité et de performance
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
 # organisation other than Mozilla or the Firefox team are making the
@@ -487,6 +485,9 @@ shortcuts-heading = Gestion des raccourcis d’extensions
 default-heading-search-label = Découvrez davantage de modules
 addons-heading-search-input =
     .placeholder = Rechercher sur addons.mozilla.org
+addons-heading-search-button =
+    .title = Rechercher sur addons.mozilla.org
+    .aria-label = Rechercher sur addons.mozilla.org
 addon-page-options-button =
     .title = Outils pour tous les modules
 
@@ -548,5 +549,37 @@ plugins-widevine-description = Ce plugin permet la lecture de contenus chiffrés
 ## Headings for the Permissions tab in `about:addons` when the data collection
 ## feature is enabled.
 
+addon-permissions-required-data-collection = Collecte de données obligatoire :
+addon-permissions-optional-data-collection = Collecte de données facultative :
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = Autorisations et données
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = Utilisé par l’extension { $extensionName }
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+mlmodel-about-inference = { -brand-short-name } l’utilise dans about:inference
+mlmodel-link-preview = { -brand-short-name } l’utilise pour générer des points clés quand vous prévisualisez des liens
+mlmodel-pdfjs = { -brand-short-name } l’utilise pour créer le texte alternatif des images que vous ajoutez aux fichiers PDF
+mlmodel-smart-tab-topic-engine = { -brand-short-name } l’utilise pour suggérer les noms de vos groupes d’onglets
+mlmodel-smart-tab-embedding-engine = { -brand-short-name } l’utilise pour suggérer des onglets à ajouter à vos groupes d’onglets
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = IA sur l’appareil
+addon-category-mlmodel-title =
+    .title = IA sur l’appareil
+mlmodel-heading = Gérer les modèles d’IA sur l’appareil
+mlmodel-description = Certaines fonctionnalités et extensions de { -brand-short-name } s’appuient sur des modèles d’IA qui fonctionnent localement sur votre appareil. Cette approche protège votre vie privée et, dans de nombreux cas, améliore les performances. <a data-l10n-name="learn-more">En savoir plus</a>
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = Supprimer
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = Taille du fichier
+mlmodel-addon-detail-last-used-label = Dernière utilisation
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = Utilisé par
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = Carte du modèle
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = Voir sur Hugging Face

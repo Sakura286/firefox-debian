@@ -15,6 +15,8 @@ about-logging-set-log-file = Nastavi dnevniško datoteko
 about-logging-set-log-modules = Nastavi dnevniške module
 about-logging-start-logging = Začni beleženje
 about-logging-stop-logging = Končaj beleženje
+about-logging-copy-as-url = Kopiraj trenutne nastavitve kot URL
+about-logging-url-copied = Nastavitve beleženja so bile kopirane v odložišče v obliki prednastavljenega URL
 about-logging-buttons-disabled = Beleženje je nastavljeno prek spremenljivk okolja, dinamična konfiguracija ni na voljo.
 about-logging-some-elements-disabled = Beleženje je nastavljeno prek URL-ja, nekatere možnosti niso na voljo
 about-logging-info = Podatki:
@@ -27,6 +29,8 @@ about-logging-no-log-modules = brez
 about-logging-no-log-file = brez
 about-logging-logging-preset-selector-text = Prednastavitev beleženja:
 about-logging-with-profiler-stacks-checkbox = Omogoči sledi skladov za dnevniška sporočila
+about-logging-menu =
+    .title = Napredne možnosti
 
 ## Logging presets
 

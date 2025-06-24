@@ -23,12 +23,13 @@ sidebar-history-date-this-month =
     .heading = { DATETIME($date, dateStyle: "full") }
 sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+sidebar-history-site-localhost =
+    .heading = (τοπικά αρχεία)
 sidebar-history-delete =
     .title = Διαγραφή από ιστορικό
-sidebar-history-sort-by-date =
-    .label = Ταξινόμηση κατά ημερομηνία
-sidebar-history-sort-by-site =
-    .label = Ταξινόμηση κατά ιστότοπο
 sidebar-history-clear =
     .label = Απαλοιφή ιστορικού
 sidebar-history-sort-by-heading = Ταξινόμηση κατά:
@@ -105,12 +106,12 @@ sidebar-context-menu-close-remote-tab =
 
 ## Labels for sidebar history context menu items
 
-sidebar-history-context-menu-delete-page =
-    .label = Διαγραφή από ιστορικό
 sidebar-history-context-menu-delete-page-2 =
     .label = Διαγραφή σελίδας από το ιστορικό
 sidebar-history-context-menu-bookmark-page =
     .label = Προσθήκη σελιδοδείκτη…
+sidebar-history-context-menu-delete-pages =
+    .label = Διαγραφή σελίδων από το ιστορικό
 
 ## Labels for sidebar menu items.
 
@@ -166,8 +167,6 @@ sidebar-menu-history-header =
     .heading = Ιστορικό
 sidebar-menu-syncedtabs-header =
     .heading = Καρτέλες από άλλες συσκευές
-sidebar-menu-bookmarks-header =
-    .heading = Σελιδοδείκτες
 sidebar-menu-cpm-header =
     .heading = Κωδικοί πρόσβασης
 sidebar-panel-header-close-button =

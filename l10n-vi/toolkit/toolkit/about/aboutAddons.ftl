@@ -312,14 +312,6 @@ addon-options-button =
     .aria-label = Tùy chọn khác
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
-discopane-intro2 =
-    Tiện ích mở rộng và chủ đề cho phép bạn tùy chỉnh { -brand-product-name }. Nó có thể tăng cường
-    quyền riêng tư, nâng cao năng suất, cải thiện phương tiện, thay đổi giao diện { -brand-product-name }, và
-    hơn thế nữa. Những chương trình phần mềm nhỏ này thường được phát triển bởi bên thứ ba. Đây là
-    lựa chọn <a data-l10n-name="learn-more-trigger">được đề xuất</a> của { -brand-product-name }
-    để có được tính bảo mật, hiệu suất và chức năng đặc biệt.
-# Explanatory introduction to the list of recommended add-ons. The action word
-# ("recommends") in the final sentence is a link to external documentation.
 # We hard code "Firefox" because we do not want to imply that a Firefox fork is
 # making this recommendation.
 discopane-intro3 =
@@ -456,8 +448,6 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = Tiện ích mở rộng này đã được xem xét để đáp ứng các tiêu chuẩn của chúng tôi về bảo mật và hiệu suất
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = { -brand-product-name } chỉ đề xuất các tiện ích mở rộng đáp ứng các tiêu chuẩn của chúng tôi về bảo mật và hiệu suất
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
@@ -469,8 +459,6 @@ addon-badge-line4 =
 # like the words "our" or "we".
 addon-badge-verified4 =
     .title = Tiện ích mở rộng này đã được xem xét để đáp ứng các tiêu chuẩn về bảo mật và hiệu suất
-addon-badge-verified3 =
-    .title = Tiện ích mở rộng này đã được xem xét để đáp ứng các tiêu chuẩn của chúng tôi về bảo mật và hiệu suất
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
 # organisation other than Mozilla or the Firefox team are making the
@@ -578,3 +566,33 @@ addon-permissions-required-data-collection = Thu thập dữ liệu bắt buộc
 addon-permissions-optional-data-collection = Thu thập dữ liệu tùy chọn:
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = Quyền hạn và dữ liệu
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = Được sử dụng bởi tiện ích mở rộng { $extensionName }
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+mlmodel-about-inference = { -brand-short-name } sử dụng cái này trên about:inference
+mlmodel-link-preview = { -brand-short-name } sử dụng cái này để tạo ra các điểm chính khi bạn xem trước các liên kết
+mlmodel-pdfjs = { -brand-short-name } sử dụng cái này để tạo văn bản thay thế cho hình ảnh bạn thêm vào PDF
+mlmodel-smart-tab-topic-engine = { -brand-short-name } sử dụng cái này để gợi ý tên cho nhóm thẻ của bạn
+mlmodel-smart-tab-embedding-engine = { -brand-short-name } sử dụng cái này để đề xuất các thẻ cho nhóm thẻ của bạn
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = AI trên thiết bị
+addon-category-mlmodel-title =
+    .title = AI trên thiết bị
+mlmodel-heading = Quản lý mô hình AI trên thiết bị
+mlmodel-description = Một số tính năng và tiện ích mở rộng trong { -brand-short-name } được hỗ trợ bởi các mô hình AI hoạt động cục bộ trên thiết bị của bạn. Cách tiếp cận này bảo vệ quyền riêng tư của bạn và trong nhiều trường hợp, tăng tốc hiệu suất. <a data-l10n-name="learn-more">Tìm hiểu thêm</a>
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = Xóa
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = Kích cỡ tập tin
+mlmodel-addon-detail-last-used-label = Sử dụng lần cuối
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = Được sử dụng bởi
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = Model card
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = Xem trên Hugging Face

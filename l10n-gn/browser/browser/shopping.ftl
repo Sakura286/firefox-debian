@@ -42,7 +42,7 @@ shopping-message-bar-warning-stale-analysis-message-2 = Marandu pyahu ehechajey 
 shopping-message-bar-warning-stale-analysis-button = Ehechajey ko’ág̃a
 shopping-message-bar-generic-error =
     .heading = Ndaipóri marandu ko’ag̃aite
-    .message = Romba’apo opa hag̃ua apañuãi. Ikatúpiko, eha’ãjey ag̃ave.
+    .message = Romba’apo opa hag̃ua apañuái. Ikatúpiko, eha’ãjey ag̃ave.
 shopping-message-bar-warning-not-enough-reviews =
     .heading = Noĩri gueteri heta marandu’i
     .message = Ko apopyre ojehecha hetajey rire, rohesa’ỹijóta iporãngue.
@@ -261,9 +261,6 @@ shopping-opt-in-integrated-headline = Ejogua jeroviápe
 shopping-callout-opt-in-integrated-headline = ¿Ejeroviáta ko jehechajeypyrére?
 shopping-callout-not-opted-in-integrated-reminder-dismiss-button = Mboyke
 shopping-callout-not-opted-in-integrated-reminder-accept-button = Emyandy hechajey rechaha
-shopping-callout-not-opted-in-integrated-reminder-do-not-show = Anive ehechauka ko ñemoñe’ẽ
-shopping-callout-not-opted-in-integrated-reminder-show-fewer = Ehechauka’ive ñemoñe’ẽ
-shopping-callout-not-opted-in-integrated-reminder-manage-settings = Eñangareko ehayhuvévare
 shopping-opt-in-integrated-privacy-policy-and-terms-of-use = Pe marandu’i rechajeyha oku’e { -fakespot-brand-full-name } ndive. Eiporavóvo “{ shopping-opt-in-integrated-button }“, emoneĩ <a data-l10n-name="privacy_policy">ñemigua marandu’i</a> { -brand-product-name } ha <a data-l10n-name="terms_of_use">jeporurã reko</a> { -fakespot-brand-name }-pegua.
 shopping-opt-in-integrated-button = Eiporu hechajey rechaha
 

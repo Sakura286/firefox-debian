@@ -312,14 +312,6 @@ addon-options-button =
     .aria-label = Rhagor o Ddewisiadau
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
-discopane-intro2 =
-    Mae estyniadau a themâu yn gadael i chi addasu { -brand-product-name }. Gallan nhw hybu preifatrwydd,
-    gwella cynhyrchiant, gwella cyfryngau, newid y ffordd y mae { -brand-product-name } yn edrych, a
-    cymaint mwy. Mae'r rhaglenni meddalwedd bach hyn yn aml yn cael eu datblygu gan drydydd parti. Dyma
-    mae detholiad { -brand-product-name } <a data-l10n-name="learn-more-trigger">yn eu hargymell</a>
-    ar gyfer diogelwch, perfformiad, ac ymarferoldeb eithriadol.
-# Explanatory introduction to the list of recommended add-ons. The action word
-# ("recommends") in the final sentence is a link to external documentation.
 # We hard code "Firefox" because we do not want to imply that a Firefox fork is
 # making this recommendation.
 discopane-intro3 =
@@ -462,8 +454,6 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = Mae'r estyniad hwn wedi'i adolygu i fodloni ein safonau ar gyfer diogelwch a pherfformiad
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = Dim ond estyniadau sy'n cwrdd â'n safonau ar gyfer diogelwch a pherfformiad y mae { -brand-product-name } yn eu hargymell
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
@@ -475,8 +465,6 @@ addon-badge-line4 =
 # like the words "our" or "we".
 addon-badge-verified4 =
     .title = Mae'r estyniad hwn wedi'i adolygu i fodloni safonau diogelwch a pherfformiad
-addon-badge-verified3 =
-    .title = Mae'r estyniad hwn wedi'i adolygu i fodloni ein safonau ar gyfer diogelwch a pherfformiad
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
 # organisation other than Mozilla or the Firefox team are making the
@@ -519,6 +507,9 @@ shortcuts-heading = Rheoli Estyniad Llwybrau Byr
 default-heading-search-label = Canfod rhagor o ychwanegion
 addons-heading-search-input =
     .placeholder = Search addons.mozilla.org
+addons-heading-search-button =
+    .title = Chwilio addons.mozilla.org
+    .aria-label = Chwilio addons.mozilla.org
 addon-page-options-button =
     .title = Offer ar gyfer pob ychwanegyn
 
@@ -584,3 +575,33 @@ addon-permissions-required-data-collection = Casglu data gofynnol:
 addon-permissions-optional-data-collection = Casglu data dewisol:
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = Caniatâd a data
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = Yn cael ei defnyddio gan yr estyniad { $extensionName }
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+mlmodel-about-inference = Mae { -brand-short-name } yn defnyddio hwn ar about:inference
+mlmodel-link-preview = Mae { -brand-short-name } yn defnyddio hwn i gynhyrchu pwyntiau allweddol pan fyddwch yn cael rhagolwg o ddolenni
+mlmodel-pdfjs = Mae { -brand-short-name } yn defnyddio hwn i greu testun amgen ar gyfer delweddau rydych yn eu hychwanegu at ffeiliau PDF
+mlmodel-smart-tab-topic-engine = Mae { -brand-short-name } yn defnyddio hwn i awgrymu enwau ar gyfer eich grwpiau tab
+mlmodel-smart-tab-embedding-engine = Mae { -brand-short-name } yn defnyddio hwn i awgrymu tabiau ar gyfer eich grwpiau tabiau
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = AI Ar-ddyfais
+addon-category-mlmodel-title =
+    .title = AI Ar-ddyfais
+mlmodel-heading = Rheoli Modelau AI Ar-Ddyfais
+mlmodel-description = Mae rhai nodweddion ac estyniadau yn { -brand-short-name } yn cael eu pweru gan fodelau AI sy'n gweithio'n lleol ar eich dyfais. Mae'r dull hwn yn amddiffyn eich preifatrwydd ac, mewn llawer o achosion, yn cyflymu perfformiad. <a data-l10n-name="learn-more">Dysgu rhagor</a>
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = Tynnu
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = Maint ffeil
+mlmodel-addon-detail-last-used-label = Defnyddiwyd Diwethaf
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = Defnyddiwyd gan
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = Cerdyn model
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = Gweld ar Hugging Face

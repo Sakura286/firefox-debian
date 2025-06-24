@@ -196,6 +196,23 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = Behandle { -firefox-suggest-brand-name }
     .accesskey = B
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative division (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = Rapporter unøyaktig plassering
+urlbar-result-menu-show-less-frequently =
+    .label = Vis sjeldnere
+urlbar-result-menu-dont-show-weather-suggestions =
+    .label = Ikke vis værforslag
+# A message shown in the urlbar when the user submits feedback on a suggestion
+# (e.g., it shows an inaccurate location, it's shown too often, etc.).
+urlbar-feedback-acknowledgment = Takk for tilbakemeldingen
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = Takk for tilbakemeldingen din. Du vil ikke lenger se værforslag.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -327,6 +344,10 @@ search-one-offs-actions =
 
 # Opens the about:addons page in the home / recommendations section
 quickactions-addons = Vis tillegg
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-addons3 = utvidelser, temaer, tillegg
 quickactions-cmd-addons2 = tillegg
 # Opens the bookmarks library window
 quickactions-bookmarks2 = Behandle bokmerker
@@ -345,6 +366,10 @@ quickactions-extensions = Behandle utvidelser
 quickactions-cmd-extensions = utvidelser
 # Opens Firefox View
 quickactions-firefoxview = Åpne { -firefoxview-brand-name }
+# English is using "view" and "open view", since the feature name is
+# "Firefox View". If you have translated the name in your language, you
+# should use a word related to the existing translation.
+quickactions-cmd-firefoxview = åpne { -firefoxview-brand-name }, { -firefoxview-brand-name }, åpne oversikt, oversikt
 # Opens SUMO home page
 quickactions-help = { -brand-product-name }-hjelp
 quickactions-cmd-help = hjelp, støtte, support
@@ -363,6 +388,7 @@ quickactions-print2 = Skriv ut side
 quickactions-cmd-print = utskrift, skriv ut
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Lagre side som PDF
+quickactions-cmd-savepdf2 = pdf, lagre side
 quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Åpne privat vindu
@@ -379,6 +405,8 @@ quickactions-cmd-screenshot2 = skjermbilde, ta et skjermbilde
 quickactions-cmd-screenshot = skjermbilde, skjermdump
 # Opens about:preferences
 quickactions-settings2 = Behandle innstillinger
+# "manage" should match the corresponding command, which is “Manage settings” in English.
+quickactions-cmd-settings2 = innstillinger, preferanser, alternativer, behandle
 quickactions-cmd-settings = valg, innstillinger, alternativer
 # Opens about:addons page in the themes section
 quickactions-themes = Behandle temaer
@@ -388,6 +416,7 @@ quickactions-update = Oppdater { -brand-short-name }
 quickactions-cmd-update = oppdater
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Vis kildekode
+quickactions-cmd-viewsource2 = vis kilde, kilde, sidekilde
 quickactions-cmd-viewsource = se kilde, kilde
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
@@ -661,6 +690,8 @@ urlbar-result-action-visit = Besøk
 # Variables
 # $container (String): the name of the target container
 urlbar-result-action-switch-tab-with-container = Bytt til fane · <span>{ $container }</span>
+# Used when the target tab is in a tab group that doesn't have a label.
+urlbar-result-action-tab-group-unnamed = Navnløs gruppe
 # Allows the user to visit a URL that was previously copied to the clipboard.
 urlbar-result-action-visit-from-clipboard = Besøk fra utklippstavlen
 # Directs a user to press the Tab key to perform a search with the specified
@@ -709,6 +740,25 @@ urlbar-result-action-calculator-result-3 = = { NUMBER($result, useGrouping: "fal
 # Variables
 #  $result (String): the string representation for a formula result
 urlbar-result-action-calculator-result-decimal = = { NUMBER($result, maximumSignificantDigits: 9) }
+# The title of a weather suggestion in the urlbar. The temperature and unit
+# substring should be inside a <strong> tag. If the temperature and unit are not
+# adjacent in the localization, it's OK to include only the temperature in the
+# tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+#   $region (String) - The name of the city's region. Depending on the user's
+#       location in relation to the city, this may be the name or abbreviation
+#       of one of the city's administrative divisions like a province or state,
+#       or it may be the name of the city's country.
+urlbar-result-weather-title = <strong>{ $temperature } °{ $unit }</strong> i { $city }, { $region }
+# Shows the name of the provider of weather data in a weather suggestion in the
+# urlbar.
+# Variables:
+#   $provider (String) - The name of the weather-data provider. It will be the
+#       name of a company, organization, or service.
+urlbar-result-weather-provider-sponsored = { $provider } · Sponset
 
 ## Strings used for buttons in the urlbar
 
@@ -791,6 +841,9 @@ urlbar-group-recent-searches =
 #  $engine (String): the name of the search engine providing the trending suggestions
 urlbar-group-trending =
     .label = Populær på { $engine }
+# Label shown above sponsored suggestions in the urlbar results.
+urlbar-group-sponsored =
+    .label = Sponset
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = Ikke vis populære søk
@@ -1167,10 +1220,15 @@ popup-notification-addon-install-unsigned =
     .value = (Ubekreftet)
 popup-notification-xpinstall-prompt-learn-more = Les mer om sikker installering av utvidelser
 popup-notification-xpinstall-prompt-block-url = Se detaljer
-# Note: Access key is set to P to match "Private" in the corresponding localized label.
-popup-notification-addon-privatebrowsing-checkbox =
-    .label = Kjør i private vindu
+# Note: Access key is set to p to match "private" in the corresponding localized label.
+popup-notification-addon-privatebrowsing-checkbox2 =
+    .label = Tillat at utvidelsen kjører i private vinduer
     .accesskey = p
+# This string is similar to `webext-perms-description-data-long-technicalAndInteraction`
+# but it is used in the install prompt, and it needs an access key.
+popup-notification-addon-technical-and-interaction-checkbox =
+    .label = Del tekniske data og interaksjonsdata med utvidelsesutvikleren
+    .accesskey = D
 
 ## Pop-up warning
 
@@ -1224,3 +1282,6 @@ file-picker-crashed-show-in-folder =
 
 ## Onboarding Finish Setup checklist
 
+onboarding-checklist-button-label = Fullfør oppsettet
+onboarding-finish-setup-button-label =
+    .label = Fullfør oppsettet

@@ -304,14 +304,6 @@ addon-options-button =
     .aria-label = Dalše nastajenja
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
-discopane-intro2 =
-    Rozšěrjenja a drasty wam zmóžnjeja, { -brand-product-name } přiměrić. Móža priwatnosć  powyšić,
-    produktiwitu powyšić, medije polěpšić, napohlad { -brand-product-name } změnić a
-    wjele wjace. Tute małe programy so husto wot třećich wuwiwaja. Tu je
-    wuběr, kotryž { -brand-product-name } <a data-l10n-name="learn-more-trigger">doporučuje</a>
-    za wurjadnu wěstotu, wurjadny wukon a wurjadnu funkcionalnosć.
-# Explanatory introduction to the list of recommended add-ons. The action word
-# ("recommends") in the final sentence is a link to external documentation.
 # We hard code "Firefox" because we do not want to imply that a Firefox fork is
 # making this recommendation.
 discopane-intro3 =
@@ -451,8 +443,6 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = Tute rozšěrjenje je so přepruwowało, zo by našim standardam za wěstotu a wukon wotpowědowało.
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = { -brand-product-name } jenož rozšěrjenja doporučuje, kotrež našim standardam za wěstotu a wukon wotpowěduja.
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
@@ -464,8 +454,6 @@ addon-badge-line4 =
 # like the words "our" or "we".
 addon-badge-verified4 =
     .title = Tute rozšěrjenje je so přepruwowało, zo by standardam za wěstotu a wukon wotpowědowało.
-addon-badge-verified3 =
-    .title = Tute rozšěrjenje je so přepruwowało, zo by našim standardam za wěstotu a wukon wotpowědowało.
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
 # organisation other than Mozilla or the Firefox team are making the
@@ -508,6 +496,9 @@ shortcuts-heading = Tastowe skrótšenki rozšěrjenjow rjadować
 default-heading-search-label = Dalše přidatki pytać
 addons-heading-search-input =
     .placeholder = Na addons.mozilla.org pytać
+addons-heading-search-button =
+    .title = addons.mozilla.org přepytać
+    .aria-label = addons.mozilla.org přepytać
 addon-page-options-button =
     .title = Nastroje za wšě přidatki
 
@@ -573,3 +564,33 @@ addon-permissions-required-data-collection = Trěbne hromadźenje datow:
 addon-permissions-optional-data-collection = Opcionalne hromadźenje datow:
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = Prawa a daty
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = Přez rozšěrjenje { $extensionName } wužiwany
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+mlmodel-about-inference = { -brand-short-name } to w about:inference wužiwa
+mlmodel-link-preview = { -brand-short-name } to wužiwa, zo by klučowe dypki generěrował, hdyž sej přehlad wotkazow wobhladujeće
+mlmodel-pdfjs = { -brand-short-name } to wužiwa, zo by alternatiwny tekst za wobrazy wutworił, kotrež datajam PDF přidawaće
+mlmodel-smart-tab-topic-engine = { -brand-short-name } to wužiwa, zo by mjeno za waše skupiny rajtarkow namjetował
+mlmodel-smart-tab-embedding-engine = { -brand-short-name } to wužiwa, zo by rajtarki za waše skupiny rajtarkow namjetował
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = KI na graće
+addon-category-mlmodel-title =
+    .title = KI na graće
+mlmodel-heading = Modele KI na graće rjadować
+mlmodel-description = Někotre funkcije a rozšěrjenja w { -brand-short-name } so přez modele KI podpěruja, kotrež lokalnje na wašim graće funguja. Tute wašnje postupowanja wašu priwatnosć škita a, we wjele padach, wukon pospěšuje. <a data-l10n-name="learn-more">Dalše informacije</a>
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = Wotstronić
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = Datajowa wulkosć
+mlmodel-addon-detail-last-used-label = Posledni raz wužity
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = Wužity wot
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = Modelowa karta
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = Na Hugging Face pokazać

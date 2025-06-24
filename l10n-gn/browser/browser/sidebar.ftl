@@ -23,12 +23,13 @@ sidebar-history-date-this-month =
     .heading = { DATETIME($date, dateStyle: "full") }
 sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+sidebar-history-site-localhost =
+    .heading = (marandurenda pypegua)
 sidebar-history-delete =
     .title = Emboguete tembiasakuégui
-sidebar-history-sort-by-date =
-    .label = Arange rupive
-sidebar-history-sort-by-site =
-    .label = Tenda rupive
 sidebar-history-clear =
     .label = Embogue tembiasakue
 sidebar-history-sort-by-heading = Oñemoĩporã:
@@ -105,12 +106,12 @@ sidebar-context-menu-close-remote-tab =
 
 ## Labels for sidebar history context menu items
 
-sidebar-history-context-menu-delete-page =
-    .label = Emboguete tembiasakuégui
 sidebar-history-context-menu-delete-page-2 =
     .label = Emboguete tembiasakue kuatiaroguégui
 sidebar-history-context-menu-bookmark-page =
     .label = Embojuaju kuatiarogue techaukaháre…
+sidebar-history-context-menu-delete-pages =
+    .label = Emboguete kuatiarogu rembiasakue
 
 ## Labels for sidebar menu items.
 
@@ -166,8 +167,6 @@ sidebar-menu-history-header =
     .heading = Tembiasakue
 sidebar-menu-syncedtabs-header =
     .heading = Tendaykekuéra ambue mba’e’okagua
-sidebar-menu-bookmarks-header =
-    .heading = Techaukaha
 sidebar-menu-cpm-header =
     .heading = Ñe’ẽñemikuéra
 sidebar-panel-header-close-button =

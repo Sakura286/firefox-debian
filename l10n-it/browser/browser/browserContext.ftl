@@ -149,9 +149,7 @@ main-context-menu-save-link-to-pocket =
     .label = Salva link in { -pocket-brand-name }
     .accesskey = o
 
-## The access keys for "Copy Link" and "Copy Email Address"
-## should be the same if possible; the two context menu items
-## are mutually exclusive.
+##
 
 main-context-menu-copy-email =
     .label = Copia indirizzo email
@@ -284,7 +282,7 @@ main-context-menu-audio-save-as =
     .label = Salva audio come…
     .accesskey = S
 main-context-menu-video-take-snapshot =
-    .label = Acquisisci istantanea…
+    .label = Cattura istantanea…
     .accesskey = s
 main-context-menu-video-email =
     .label = Invia video per email…
@@ -369,10 +367,10 @@ main-context-menu-view-selection-source =
     .label = Visualizza sorgente selezione
     .accesskey = u
 main-context-menu-take-screenshot =
-    .label = Acquisisci schermata
+    .label = Cattura schermata
     .accesskey = e
 main-context-menu-take-frame-screenshot =
-    .label = Acquisisci schermata
+    .label = Cattura schermata
     .accesskey = e
 main-context-menu-view-page-source =
     .label = Visualizza sorgente pagina

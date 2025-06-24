@@ -114,6 +114,26 @@ fp-learn-more-about-secure-connection-failures = En savoir plus sur les échecs 
 fp-learn-more-about-cert-issues = En savoir plus sur ces types de problèmes de certificat
 fp-learn-more-about-time-related-errors = En savoir plus sur le dépannage des erreurs temporelles
 
+## Variables:
+##   $hostname (string) - Hostname of the website with cert error.
+
+cert-error-revoked-certificate = { -brand-short-name } a bloqué votre visite sur ce site, car le certificat fourni pour { $hostname } a été révoqué et n’est plus digne de confiance.
+cert-error-bad-signature = { -brand-short-name } a bloqué votre visite sur ce site, car la signature du certificat fourni pour { $hostname } n’est pas valide.
+cert-error-key-pinning-failure = { -brand-short-name } a bloqué votre visite sur ce site, car le certificat fourni pour { $hostname } utilise une clé publique autre que celle attendue.
+cert-error-bad-der = { -brand-short-name } a bloqué votre visite sur ce site, car le certificat fourni pour { $hostname } n’est pas correctement encodé.
+cert-error-cert-not-in-name-space = { -brand-short-name } a bloqué votre visite sur ce site, car le certificat fourni pour { $hostname } ne suit pas les contraintes de nom d’un certificat qui l’a délivré.
+cert-error-inadequate-cert-type = { -brand-short-name } a bloqué votre visite sur ce site, car le certificat fourni pour { $hostname } n’est pas autorisé pour l’utilisation par un serveur web.
+cert-error-path-len-constraint-invalid = { -brand-short-name } a bloqué votre visite sur ce site, car le certificat fourni pour { $hostname } contient trop de certificats intermédiaires sur le chemin vers le certificat racine.
+cert-error-invalid-key = { -brand-short-name } a bloqué votre visite sur ce site, car le certificat fourni pour { $hostname } possède une clé invalide. Elle est très probablement trop petite pour être sécurisée.
+cert-error-unknown-critical-extension = { -brand-short-name } a bloqué votre visite sur ce site, car le certificat fourni pour { $hostname } contient une extension critique non prise en charge.
+cert-error-extension-value-invalid = { -brand-short-name } a bloqué votre visite sur ce site, car le certificat fourni pour { $hostname } contient une extension invalide.
+cert-error-untrusted-issuer = { -brand-short-name } a bloqué votre visite sur ce site, car le certificat fourni pour { $hostname } a été émis par une autorité de certification qui n’est plus digne de confiance.
+cert-error-untrusted-cert = { -brand-short-name } a bloqué votre visite sur ce site, car le certificat fourni pour { $hostname } est marqué comme non digne de confiance.
+cert-error-invalid-integer-encoding = { -brand-short-name } a bloqué votre visite sur ce site, car le certificat fourni pour { $hostname } contient un entier mal encodé. Les raisons les plus fréquentes sont des numéros de série négatifs, des modules RSA négatifs ou des encodages plus longs que nécessaire.
+cert-error-unsupported-keyalg = { -brand-short-name } a bloqué votre visite sur ce site, car le certificat fourni pour { $hostname } possède un type de clé non pris en charge.
+cert-error-issuer-no-longer-trusted = { -brand-short-name } a bloqué votre visite sur ce site, car l’autorité de certification qui a délivré le certificat fourni pour { $hostname } n’est plus digne de confiance.
+cert-error-signature-algorithm-mismatch = { -brand-short-name } a bloqué votre visite sur ce site, car l’algorithme de signature du certificat fourni pour { $hostname } ne correspond pas au champ d’algorithme de signature.
+
 ## Messages used for certificate error titles
 
 connectionFailure-title = La connexion a échoué

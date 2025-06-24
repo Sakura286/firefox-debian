@@ -49,14 +49,21 @@ install-search-engine = Adicionar { $engineName } como mecanismo de pesquisa?
 install-search-engine-add = Adicionar
 install-search-engine-no = Não
 
-## These strings are used for the add engine dialog when adding a custom search engine
-## in settings or when adding an HTML form as a search engine.
+## The following strings are used as input labels.
 
 add-engine-window =
     .title = Adicionar mecanismo de pesquisa
     .style = min-width: 32em;
+edit-engine-window =
+    .title = Editar mecanismo de pesquisa
+    .style = min-width: 32em;
 add-engine-button = Adicionar mecanismo personalizado
 add-engine-name = Nome do mecanismo de pesquisa
+add-engine-url2 = URL com %s no lugar do termo de pesquisa
+add-engine-keyword2 = Palavra-chave (opcional)
+# POST and GET refer to the HTTP methods.
+add-engine-post-data = Dados POST com %s no lugar do termo de pesquisa (deixe vazio para GET)
+add-engine-suggest-url = URL de sugestões com %s no lugar do termo de pesquisa (opcional)
 add-engine-keyword = Atalho
 add-engine-url = URL do mecanismo, use %s no lugar do termo de pesquisa
 add-engine-dialog =
@@ -64,3 +71,40 @@ add-engine-dialog =
     .buttonaccesskeyaccept = A
 engine-name-exists = Já existe um mecanismo com este nome
 engine-keyword-exists = Já existe um mecanismo com este atalho
+
+## The following placeholders are shown in the inputs when adding a new engine.
+
+add-engine-name-placeholder =
+    .placeholder = por exemplo, Mozilla Developer Network
+add-engine-url-placeholder =
+    .placeholder = por exemplo, https://developer.mozilla.com/search?q=%s
+add-engine-keyword-placeholder =
+    .placeholder = por exemplo, @mdn
+
+## The following strings are used as error messages.
+
+add-engine-keyword-exists = Esta palavra-chave já está sendo usada. Tente outra.
+add-engine-name-exists = Este nome já está em uso. Escolha outro.
+add-engine-no-name = Adicione um nome.
+add-engine-no-url = Insira uma URL.
+add-engine-invalid-url = Esta URL não parece correta. Verifique e tente novamente.
+add-engine-invalid-protocol = Esta URL não parece correta. Use uma URL que comece com http ou https.
+# This error is shown when the user typed URL is missing %s.
+add-engine-missing-terms-url = Experimente incluir %s no lugar do termo de pesquisa.
+# This error is shown when the user typed post data is missing %s.
+add-engine-missing-terms-post-data = Experimente incluir %s no lugar do termo de pesquisa.
+
+## The following strings are used as labels for the dialog's buttons.
+
+# buttonlabelextra1 is the label of a button to open the advanced section
+# of the dialog.
+add-engine-dialog2 =
+    .buttonlabelaccept = Adicionar mecanismo
+    .buttonaccesskeyaccept = A
+    .buttonlabelextra1 = Avançado
+# buttonlabelextra1 is the label of a button to open the advanced section
+# of the dialog.
+edit-engine-dialog =
+    .buttonlabelaccept = Salvar mecanismo
+    .buttonaccesskeyaccept = S
+    .buttonlabelextra1 = Avançado

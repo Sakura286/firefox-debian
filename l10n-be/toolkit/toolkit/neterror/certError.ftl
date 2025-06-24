@@ -114,6 +114,26 @@ fp-learn-more-about-secure-connection-failures = Падрабязней пра �
 fp-learn-more-about-cert-issues = Падрабязней пра падобныя праблемы з сертыфікатамі
 fp-learn-more-about-time-related-errors = Падрабязней пра вырашэнне праблем, звязаных з часам
 
+## Variables:
+##   $hostname (string) - Hostname of the website with cert error.
+
+cert-error-revoked-certificate = { -brand-short-name } заблакаваў наведванне гэтага сайта, бо сертыфікат, прадстаўлены для { $hostname }, быў адкліканы і больш не з'яўляецца давераным.
+cert-error-bad-signature = { -brand-short-name } заблакаваў наведванне гэтага сайта, таму што подпіс на сертыфікаце, прадстаўленым для { $hostname }, несапраўдны.
+cert-error-key-pinning-failure = { -brand-short-name } заблакаваў наведванне гэтага сайта, таму што сертыфікат, прадстаўлены для { $hostname }, выкарыстоўвае іншы адкрыты ключ, чым чакалася.
+cert-error-bad-der = { -brand-short-name } заблакаваў наведванне гэтага сайта, таму што сертыфікат, прадстаўлены для { $hostname }, не закадаваны належным чынам.
+cert-error-cert-not-in-name-space = { -brand-short-name } заблакаваў наведванне гэтага сайт, таму што сертыфікат, прадстаўлены для { $hostname }, не адпавядае абмежаванням назвы ад сертыфіката, які яго выдаў.
+cert-error-inadequate-cert-type = { -brand-short-name } заблакаваў наведванне гэтага сайта, бо сертыфікат, прадстаўлены для { $hostname }, не дазволены для выкарыстання вэб-серверам.
+cert-error-path-len-constraint-invalid = { -brand-short-name } заблакаваў наведванне гэтага сайта, таму што сертыфікат, прадстаўлены для { $hostname }, мае занадта шмат прамежкавых сертыфікатаў на шляху да каранёвага сертыфіката.
+cert-error-invalid-key = { -brand-short-name } заблакаваў наведванне гэтага сайта, таму што сертыфікат, прадстаўлены для { $hostname }, мае нядзейсны ключ. Хутчэй за ўсё, ён занадта малы, каб быць бяспечным.
+cert-error-unknown-critical-extension = { -brand-short-name } заблакаваў наведванне гэтага сайта, бо сертыфікат, прадстаўлены для { $hostname }, змяшчае непадтрыманае крытычнае пашырэнне.
+cert-error-extension-value-invalid = { -brand-short-name } заблакаваў наведванне гэтага сайта, таму што сертыфікат, прадстаўлены для { $hostname }, змяшчае нядзейснае пашырэнне.
+cert-error-untrusted-issuer = { -brand-short-name } заблакаваў наведванне гэтага сайта, таму што сертыфікат, прадстаўлены для { $hostname }, быў выдадзены органам сертыфікацыі, якому больш не давяраюць.
+cert-error-untrusted-cert = { -brand-short-name } заблакаваў наведванне гэтага сайта, бо сертыфікат, прадстаўлены для { $hostname }, пазначаны як ненадзейны.
+cert-error-invalid-integer-encoding = { -brand-short-name } заблакаваў наведванне гэтага сайта, таму што сертыфікат, прадстаўлены для { $hostname }, змяшчае няправільнае кадаванне цэлага ліку. Распаўсюджаныя прычыны ўключаюць адмоўныя серыйныя нумары, адмоўныя модулі RSA і кадаванні даўжэйшыя, чым неабходна.
+cert-error-unsupported-keyalg = { -brand-short-name } заблакаваў наведванне гэтага сайта, таму што сертыфікат, прадстаўлены для { $hostname }, мае непадтрыманы тып ключа.
+cert-error-issuer-no-longer-trusted = { -brand-short-name } заблакаваў наведванне гэтага сайта, бо орган сертыфікацыі, які выдаў сертыфікат, прадстаўлены для { $hostname }, больш не з'яўляецца давераным.
+cert-error-signature-algorithm-mismatch = { -brand-short-name } заблакаваў наведванне гэтага сайта, таму што алгарытм подпісу сертыфіката, прадстаўленага для { $hostname }, не адпавядае яго полю алгарытму подпісу.
+
 ## Messages used for certificate error titles
 
 connectionFailure-title = Нельга злучыцца

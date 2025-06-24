@@ -5,6 +5,12 @@
 
 ## Generative AI (GenAI) Settings section
 
+genai-settings-chat-chatgpt-links = Ved å velge ChatGPT samtykker du i OpenAIs <a data-l10n-name="link1">bruksvilkår</a> og <a data-l10n-name="link2">personvernsbestemmelser</a>.
+genai-settings-chat-claude-links = Ved å velge Anthropic Claude samtykker du i Anthropics <a data-l10n-name="link1">bruksvilkår for forbrukere</a>, <a data-l10n-name="link2">bruksbestemmelser</a> og <a data-l10n-name="link3">personvernsbestemmelser</a>.
+genai-settings-chat-copilot-links = Ved å velge Copilot godtar du <a data-l10n-name="link1">vilkårene for Copilot AI-opplevelser</a> og <a data-l10n-name="link2">Microsofts personvernerklæring</a>.
+genai-settings-chat-gemini-links = Ved å velge Google Gemini godtar du <a data-l10n-name="link1">Googles tjenestevilkår</a>, <a data-l10n-name="link2">retningslinjene for forbudt bruk av generativ AI</a> og <a data-l10n-name="link3">personvernerklæringen for Gemini-apper</a>.
+genai-settings-chat-huggingchat-links = Ved å velge HuggingChat godtar du <a data-l10n-name="link1">HuggingChats personvernerklæring</a> og <a data-l10n-name="link2">personvernerklæringen for Hugging Face</a>.
+genai-settings-chat-lechat-links = Ved å velge Le Chat Mistral godtar du Mistral AIs <a data-l10n-name="link1">tjenestevilkår</a> og <a data-l10n-name="link2">personvernerklæring</a>.
 genai-settings-chat-localhost-links = Ta med din egen private lokale samtalerobot som <a data-l10n-name="link1">llamafile</a> fra { -vendor-short-name }s innovasjonsgruppe.
 
 ## Chatbot prompts
@@ -29,6 +35,10 @@ genai-prompts-quiz =
 genai-prompts-explain =
     .label = Forklar dette
     .value = Forklar nøkkelbegrepene i dette utvalget ved å bruke enkle ord. Bruk også eksempler.
+# Prompt purpose: writing tool that helps users with spelling and grammar mistakes and produce a response that identifies errors and rewrites the inputted text correctly
+genai-prompts-proofread =
+    .label = Korrekturlesing
+    .value = Korrekturles teksten for stave- og grammatikkfeil. Identifiser eventuelle feil og legg ved en korrigert versjon av teksten. Oppretthold meningsfullheten og den faktiske nøyaktigheten, og skriv ut listen over foreslåtte rettelser først, etterfulgt av den endelige, korrigerte versjonen av teksten.
 # This prompt is added to the beginning of selection prompts sent to a chatbot.
 # $tabTitle (string) - title of the webpage
 # $selection (string) - selected text
@@ -41,27 +51,67 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Spør { $provider }
+genai-menu-remove-generic =
+    .label = Fjern AI-chatbot
+# $provider (string) - name of the provider
+genai-menu-remove-provider =
+    .label = Fjern { $provider }
 genai-input-ask-generic =
     .placeholder = Spør AI chatbot…
 # $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = Spør { $provider }…
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning-generic =
+    .heading = AI-chatboten vil ikke få hele utvalget ditt
+    .message =
+        { $selectionLength ->
+           *[other] Du har valgt omtrent { $selectionLength } tegn. Maksimalt antall tegn vi kan sende til AI-chatboten er omtrent { $maxLength }.
+        }
+# $provider (string) - name of the provider
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning =
+    .heading = { $provider } vil ikke motta hele utvalget ditt.
+    .message =
+        { $selectionLength ->
+           *[other] Du har valgt omtrent { $selectionLength } tegn. Maksimalt antall tegn vi kan sende til { $provider } er omtrent { $maxLength }.
+        }
+genai-shortcuts-hide =
+    .label = Skjul chatbot-snarvei
 
 ## Chatbot header
 
+genai-chatbot-title = AI-chatbot
+genai-header-provider-menu =
+    .title = Velg en chatbot
 genai-header-options-button =
     .title = Åpne meny
 genai-header-close-button =
     .title = Lukk
 genai-provider-view-details =
     .label = Vis samtalerobot-detaljer
+genai-options-reload-generic =
+    .label = Last inn AI-chatboten på nytt
+# $provider (string) - name of the provider
+genai-options-reload-provider =
+    .label = Oppdater { $provider }
 genai-options-show-shortcut =
     .label = Vis snarvei når du velger tekst
 genai-options-hide-shortcut =
     .label = Skjul snarvei når du velger tekst
+genai-options-about-chatbot =
+    .label = Om AI-chatboter i { -brand-short-name }
 
 ## Chatbot onboarding
 
+genai-onboarding-header = Oppsummer, idémyldre og mer mens du surfer
+genai-onboarding-choose-header = Velg en AI-chatbot som skal brukes i { -brand-short-name }-sidestolpen
+# "Switch anytime" refers to allowing the user to switch to a different chatbot.
+genai-onboarding-description = Velg en AI-chatbot du vil bruke i { -brand-short-name }-sidestolpen. Vi viser detaljer om hver chatbot når du velger den. Bytt når som helst. <a data-l10n-name="learn-more">Les mer</a>
+# "Switch anytime" refers to allowing the user to switch to a different chatbot.
+genai-onboarding-choose-description = Bytt når som helst. For hjelp med å velge, <a data-l10n-name="learn-more">les mer om hver chatbot</a>.
 genai-onboarding-primary = Fortsett
 genai-onboarding-secondary = Lukk
 genai-onboarding-claude-tooltip =
@@ -83,20 +133,53 @@ genai-onboarding-lechat-tooltip =
     .title = Le Chat Mistral
 genai-onboarding-lechat-learn = Les mer om Le Chat
 genai-onboarding-select-header = Marker tekst for å se forslag
+genai-onboarding-select-description = Når du velger tekst, foreslår vi spørsmål du kan sende til chatboten. Du kan også skrive inn dine egne spørsmål.
+genai-onboarding-select-primary = Begynn å chatte
+genai-chatbot-contextual-title = Bruk en AI-chatbot uten å bytte faner
+genai-chatbot-contextual-subtitle = Chat og surf side om side når du legger til en AI-chatbot i { -brand-short-name }-sidestolpen.
+genai-chatbot-contextual-button = Velg en chatbot
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
 
+genai-onboarding-claude-generate = Generer tekst og kode
 genai-onboarding-claude-analyze = Analyser dokumenter og bilder
+genai-onboarding-claude-price = Gratis og betalte alternativer; konto kreves
+genai-onboarding-chatgpt-generate = Generer tekst, bilder og kode
+genai-onboarding-chatgpt-analyze = Analyser dokumenter og bilder
+genai-onboarding-chatgpt-price = Gratis og betalte alternativer; konto kreves for enkelte land og oppgaver
+genai-onboarding-copilot-generate = Generer tekst, bilder og kode
 genai-onboarding-copilot-analyze = Analyser bilder
 genai-onboarding-copilot-price = Gratis og betalte alternativer; konto kreves for enkelte oppgaver
 genai-onboarding-gemini-generate = Generer tekst, bilder og kode
+genai-onboarding-gemini-analyze = Analyser bilder (gratis) og dokumenter (betalt)
+genai-onboarding-gemini-price = Gratis og betalte alternativer; konto kreves
 genai-onboarding-huggingchat-generate = Generer tekst og kode
+genai-onboarding-huggingchat-switch = Veksle mellom et mangfoldig sett med åpne modeller
+genai-onboarding-huggingchat-price-2 = Gratis; konto kreves etter et visst antall forespørsler
 genai-onboarding-lechat-generate = Generer tekst og kode
 genai-onboarding-lechat-price = Gratis; konto kreves
 
 ## Model Optin Component
 
+genai-model-optin-continue =
+    .label = Fortsett
+genai-model-optin-optout =
+    .label = Avbryt
+genai-model-optin-cancel =
+    .label = Avbryt
 
 ## Link previews
 
+# ‘min’ is short for “minute”
+# ‘mins’ is short for “minutes”
+# An estimate for how long it takes to read an article,
+# expressed as a range covering both slow and fast readers.
+# Variables:
+#   $rangePlural (String): The plural category of the range, using the same set as for numbers.
+#   $range (String): The range of minutes as a localised string. Examples: "3-7", "~1".
+link-preview-reading-time =
+    { $rangePlural ->
+        [one] { $range } minutt lesetid
+       *[other] { $range } minutter lesetid
+    }

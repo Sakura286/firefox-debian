@@ -200,7 +200,7 @@ urlbar-result-menu-manage-firefox-suggest =
 # detected by Firefox (e.g., weather suggestions), and this menu item lets the
 # user tell Firefox that the location is not accurate. Typically the location
 # will be a city name, or a city name combined with the name of its parent
-# administrative region (e.g., a province, prefecture, or state).
+# administrative division (e.g., a province, prefecture, or state).
 urlbar-result-menu-report-inaccurate-location =
     .label = Sinnala una positzione non pretzisa
 urlbar-result-menu-show-less-frequently =
@@ -1199,10 +1199,6 @@ popup-notification-xpinstall-prompt-block-url = Ammustra detàllios
 # Note: Access key is set to p to match "private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox2 =
     .label = Permite chi custa estensione funtzionet in ventanas privadas
-    .accesskey = p
-# Note: Access key is set to P to match "Private" in the corresponding localized label.
-popup-notification-addon-privatebrowsing-checkbox =
-    .label = Imprea in is ventanas privadas
     .accesskey = p
 
 ## Pop-up warning

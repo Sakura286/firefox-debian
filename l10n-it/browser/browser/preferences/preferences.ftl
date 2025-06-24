@@ -361,6 +361,9 @@ download-choose-folder =
 download-always-ask-where =
     .label = Chiedi dove salvare ogni file
     .accesskey = e
+download-private-browsing-delete =
+    .label = Elimina i file scaricati in modalità Navigazione anonima quando tutte le finestre anonime vengono chiuse
+    .accesskey = h
 applications-header = Applicazioni
 applications-description = Scegli come gestire in { -brand-short-name } i file scaricati da Internet e le applicazioni da utilizzare durante la navigazione.
 applications-filter =
@@ -651,6 +654,12 @@ home-prefs-weather-header =
     .label = Meteo
 home-prefs-weather-description = Panoramica delle previsioni meteo per oggi
 home-prefs-weather-learn-more-link = Ulteriori informazioni
+home-prefs-trending-search-header =
+    .label = Ricerche di tendenza
+home-prefs-trending-search-description = Argomenti popolari e cercati di frequente
+# "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
+home-prefs-support-firefox-header =
+    .label = Sostieni { -brand-product-name }
 home-prefs-mission-message = I nostri sponsor sostengono la nostra missione di costruire un Web migliore
 home-prefs-mission-message-learn-more-link = Scopri come
 # Variables:
@@ -721,6 +730,9 @@ search-remove-engine =
 search-add-engine =
     .label = Aggiungi
     .accesskey = A
+search-edit-engine =
+    .label = Modifica
+    .accesskey = M
 search-find-more-link = Trova altri motori di ricerca
 # This warning is displayed when the chosen keyword is already in use
 # ('Duplicate' is an adjective)
@@ -729,6 +741,10 @@ search-keyword-warning-title = Parola chiave duplicata
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = La parola chiave scelta è già utilizzata da “{ $name }”. Selezionarne una diversa.
 search-keyword-warning-bookmark = La parola chiave scelta è già utilizzata da un segnalibro. Selezionarne una diversa.
+# This warning is displayed when the chosen name is already in use.
+# Variables:
+#   $name (string) - Name of a search engine.
+edit-engine-name-warning-duplicate = Esiste già un motore di ricerca con il nome “{ $name }”. Scegli un altro nome.
 remove-engine-confirmation = Rimuovere questo motore di ricerca?
 remove-engine-remove = Rimuovi
 remove-addon-engine-alert = Per rimuovere questo motore di ricerca rimuovi il componente aggiuntivo associato.
@@ -1454,7 +1470,7 @@ certs-devices =
     .label = Dispositivi di sicurezza…
     .accesskey = D
 certs-thirdparty-toggle =
-    .label = Considera automaticamente affidabili i certificati radice installati dall’utente in { -brand-short-name }
+    .label = Considera automaticamente attendibili i certificati radice installati dall’utente in { -brand-short-name }
     .accesskey = t
 space-alert-over-5gb-settings-button =
     .label = Apri impostazioni
@@ -1543,3 +1559,4 @@ preferences-doh-manage-exceptions =
 desktop-folder-name = Desktop
 downloads-folder-name = Download
 choose-download-folder-title = Selezionare la cartella di download:
+

@@ -276,6 +276,7 @@ preferences-web-appearance-override-warning2 =
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Eñangareko téma { -brand-short-name } mba’ére <a data-l10n-name="themes-link">Jepysokue ha téma</a> rupi
 preferences-contrast-control-header = Mbojovake rehegua
+preferences-contrast-control-description = Umi ñanduti rogue oreko heta sa’y tenondegua ha tuguápe. Emboheko { -brand-short-name } eiporu hag̃ua erekovavoi opaite ñanduti roguépe ha péicha taiporãve.
 preferences-contrast-control-use-platform-settings =
     .label = Ijeheguíva (oiporu apopyvusu ñemboheko)
     .accesskey = A
@@ -360,6 +361,9 @@ download-choose-folder =
 download-always-ask-where =
     .label = Eporandumeméke chéve moõpa añongatúta marandurenda
     .accesskey = A
+download-private-browsing-delete =
+    .label = Embogue marandurenda mboguejypyre kundahára ñemiguápe oñemboty vove opaite ovetã ñemigua
+    .accesskey = D
 applications-header = Tembiporu’i
 applications-description = Eiporavo { -brand-short-name } eiporu marandurenda ñemboguejy ñanduti guive térã umi tembiporu’i eiporúva eikundaha aja.
 applications-filter =
@@ -514,6 +518,8 @@ performance-default-content-process-count =
 ## General Section - Browsing
 
 browsing-title = Kundaha
+browsing-group-label =
+    .aria-label = Kundaha
 browsing-use-autoscroll =
     .label = Oku’éva ijehegui jeporu
     .accesskey = a
@@ -648,6 +654,12 @@ home-prefs-weather-header =
     .label = Arapytu
 home-prefs-weather-description = Ehecha arapytu reko ko ára rehegua
 home-prefs-weather-learn-more-link = Eikuaave
+home-prefs-trending-search-header =
+    .label = Jeheka ojejapovéva
+home-prefs-trending-search-description = Umi téma ojeguerohory ha ojehekavéva
+# "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
+home-prefs-support-firefox-header =
+    .label = Eipytyvõ { -brand-product-name }
 home-prefs-mission-message = Ore ykekohára oipytyvõ romombareteve hag̃ua ñanduti rogue
 home-prefs-mission-message-learn-more-link = Eikuaa mba’éichapa
 # Variables:
@@ -718,6 +730,9 @@ search-remove-engine =
 search-add-engine =
     .label = Mbojuaju
     .accesskey = A
+search-edit-engine =
+    .label = Mbosako’i
+    .accesskey = E
 search-find-more-link = Ejuhu hetave hekaha mongu’eha
 # This warning is displayed when the chosen keyword is already in use
 # ('Duplicate' is an adjective)
@@ -726,6 +741,10 @@ search-keyword-warning-title = Jehero jo’apyre
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Eiporavókuri peteĩ jehero oiporúmava "{ $name }". Ikatúpiko eiporavo ambue.
 search-keyword-warning-bookmark = Eiporavókuri peteĩ jehero oiporúmava ambue techaukaha. Ikatúpiko eiporavo ambue.
+# This warning is displayed when the chosen name is already in use.
+# Variables:
+#   $name (string) - Name of a search engine.
+edit-engine-name-warning-duplicate = Oĩma peteĩ hekaha hérava “{ $name }”. Ikatúnepa eiporavomi ambue téra.
 remove-engine-confirmation = Emboguese añetehápepa ko jehekaha
 remove-engine-remove = Mboguete
 remove-addon-engine-alert = Emboguete hag̃ua ko jehekaha, embogue pe moĩmbaha hesegua.
@@ -1359,6 +1378,7 @@ permissions-addon-exceptions =
 collection-header = { -brand-short-name } Ñembyaty ha mba’ekuaarã jeporu
 collection-header2 = { -brand-short-name } Ñembyaty ha mba’ekuaarã jeporu
     .searchkeywords = telemetría
+preferences-collection-description = Roñeha’ãmbaite heta mba’erã ha rombyaty umi mba’ekuaarã tekotevẽvante oiko porãve hag̃ua { -brand-product-name } opavavépe g̃uarã.
 preferences-collection-privacy-notice = Ehecha marandu’i ñemi rehegua
 preferences-across-profiles = Ño ñemboheko oiko opaite mba’ete { -brand-product-name } pegua ko mba’e’okápe.
 preferences-view-profiles = Ehechapa mba’etekuéra

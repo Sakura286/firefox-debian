@@ -49,14 +49,21 @@ install-search-engine = 要将“{ $engineName }”添加为搜索引擎吗？
 install-search-engine-add = 添加
 install-search-engine-no = 取消
 
-## These strings are used for the add engine dialog when adding a custom search engine
-## in settings or when adding an HTML form as a search engine.
+## The following strings are used as input labels.
 
 add-engine-window =
     .title = 添加搜索引擎
     .style = min-width: 32em;
+edit-engine-window =
+    .title = 编辑搜索引擎
+    .style = min-width: 32em;
 add-engine-button = 添加自定义引擎
 add-engine-name = 搜索引擎名称
+add-engine-url2 = 在网址中用 %s 代替搜索词
+add-engine-keyword2 = 关键字（选填）
+# POST and GET refer to the HTTP methods.
+add-engine-post-data = POST 数据，用 %s 代替搜索词（若使用 GET 方法请留空）
+add-engine-suggest-url = 搜索建议网址，用 %s 代替搜索词（选填）
 add-engine-keyword = 关键词
 add-engine-url = 搜索引擎 URL，用 %s 替换搜索词
 add-engine-dialog =
@@ -64,3 +71,40 @@ add-engine-dialog =
     .buttonaccesskeyaccept = A
 engine-name-exists = 已存在同名搜索引擎
 engine-keyword-exists = 其他搜索引擎已使用此关键词
+
+## The following placeholders are shown in the inputs when adding a new engine.
+
+add-engine-name-placeholder =
+    .placeholder = 例如：Mozilla 开发者网络
+add-engine-url-placeholder =
+    .placeholder = 例如：https://developer.mozilla.com/search?q=%s
+add-engine-keyword-placeholder =
+    .placeholder = 例如：@mdn
+
+## The following strings are used as error messages.
+
+add-engine-keyword-exists = 此关键词已被占用，请尝试使用其他关键词。
+add-engine-name-exists = 此名称已被占用，请选择其他名称。
+add-engine-no-name = 请添加名称。
+add-engine-no-url = 请输入网址。
+add-engine-invalid-url = 此网址似乎有误，请检查后重试。
+add-engine-invalid-protocol = 此网址似乎有误，请使用以 http 或 https 开头的网址。
+# This error is shown when the user typed URL is missing %s.
+add-engine-missing-terms-url = 请尝试用 %s 代替搜索词。
+# This error is shown when the user typed post data is missing %s.
+add-engine-missing-terms-post-data = 请尝试用 %s 代替搜索词。
+
+## The following strings are used as labels for the dialog's buttons.
+
+# buttonlabelextra1 is the label of a button to open the advanced section
+# of the dialog.
+add-engine-dialog2 =
+    .buttonlabelaccept = 添加引擎
+    .buttonaccesskeyaccept = A
+    .buttonlabelextra1 = 高级
+# buttonlabelextra1 is the label of a button to open the advanced section
+# of the dialog.
+edit-engine-dialog =
+    .buttonlabelaccept = 保存引擎
+    .buttonaccesskeyaccept = S
+    .buttonlabelextra1 = 高级

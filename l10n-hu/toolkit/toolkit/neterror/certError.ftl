@@ -114,6 +114,26 @@ fp-learn-more-about-secure-connection-failures = Tudjon meg többet a biztonság
 fp-learn-more-about-cert-issues = Tudjon meg többet az ilyen tanúsítványproblémákról
 fp-learn-more-about-time-related-errors = Tudjon meg többet az idővel kapcsolatos hibák elhárításáról
 
+## Variables:
+##   $hostname (string) - Hostname of the website with cert error.
+
+cert-error-revoked-certificate = A { -brand-short-name } blokkolta az oldalt, mert a(z) { $hostname } tanúsítványát visszavonták, és már nem megbízható.
+cert-error-bad-signature = A { -brand-short-name } blokkolta az oldalt, mert a(z) { $hostname } tanúsítványának aláírása nem érvényes.
+cert-error-key-pinning-failure = A { -brand-short-name } blokkolta az oldal felkeresését, mert a(z) { $hostname } számára megadott tanúsítvány a várttól eltérő nyilvános kulcsot használ.
+cert-error-bad-der = A { -brand-short-name } blokkolta az oldalt, mert a(z) { $hostname } tanúsítványa nem megfelelően van kódolva.
+cert-error-cert-not-in-name-space = A { -brand-short-name } blokkolta az oldalt, mert a(z) { $hostname } számára megadott tanúsítvány nem követi az azt kibocsátó tanúsítvány névkorlátozásait.
+cert-error-inadequate-cert-type = A { -brand-short-name } blokkolta az oldal felkeresését, mert a(z) { $hostname } számára megadott tanúsítvány nem engedélyezi, hogy webkiszolgáló használja.
+cert-error-path-len-constraint-invalid = A { -brand-short-name } blokkolta az oldal felkeresését, mert a(z) { $hostname } számára megadott tanúsítvány túl sok közbülső tanúsítványt tartalmaz a gyökértanúsítvány útvonalában.
+cert-error-invalid-key = A { -brand-short-name } blokkolta az oldal felkeresését, mert a(z) { $hostname } számára megadott tanúsítvány kulcsa érvénytelen. Valószínűleg túl kicsi ahhoz, hogy biztonságos legyen.
+cert-error-unknown-critical-extension = A { -brand-short-name } blokkolta az oldalt, mert a(z) { $hostname } tanúsítványkibocsátója nem támogatott kritikus kiegészítést tartalmaz.
+cert-error-extension-value-invalid = A { -brand-short-name } blokkolta az oldalt, mert a(z) { $hostname } tanúsítványkibocsátója érvénytelen kiegészítést tartalmaz.
+cert-error-untrusted-issuer = A { -brand-short-name } blokkolta az oldalt, mert a(z) { $hostname } tanúsítványát olyan kibocsátó állította ki, amelyik már nem megbízható.
+cert-error-untrusted-cert = A { -brand-short-name } blokkolta az oldalt, mert a(z) { $hostname } tanúsítványa nincs megbízhatónak jelölve.
+cert-error-invalid-integer-encoding = A { -brand-short-name } blokkolta az oldalt, mert a(z) { $hostname } érvénytelen egészszám-kódolást tartalmazó tanúsítványt mutatott be. Ezt gyakran negatív sorozatszámok, negatív RSA modulusok, és a szükségesnél hosszabb kódolások okozzák.
+cert-error-unsupported-keyalg = A { -brand-short-name } blokkolta az oldalt, mert a(z) { $hostname } tanúsítványának kulcstípusa nem támogatott.
+cert-error-issuer-no-longer-trusted = A { -brand-short-name } blokkolta az oldalt, mert a(z) { $hostname } tanúsítványának hitelesítésszolgáltatója már nem megbízható.
+cert-error-signature-algorithm-mismatch = A { -brand-short-name } blokkolta ezt az oldalt, mert a(z) { $hostname } számára megadott tanúsítvány aláírási algoritmusa nem egyezik meg az aláírásának algoritmus mezőjével.
+
 ## Messages used for certificate error titles
 
 connectionFailure-title = A kapcsolódás sikertelen

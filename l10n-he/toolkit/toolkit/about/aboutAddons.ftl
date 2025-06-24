@@ -297,9 +297,6 @@ addon-options-button =
     .aria-label = אפשרויות נוספות
 # Explanatory introduction to the list of recommended add-ons. The action word
 # ("recommends") in the final sentence is a link to external documentation.
-discopane-intro2 = הרחבות וערכות נושא מאפשרות לך להתאים אישית את { -brand-product-name }. הן יכולות להגביר את הפרטיות, לשפר את הפרודוקטיביות, לשפר את המדיה, לשנות את האופן שבו { -brand-product-name } נראה, ועוד כל כך הרבה. תוכנות קטנות אלו מפותחות לרוב על־ידי גורם צד שלישי. הנה מבחר של הרחבות ש־{ -brand-product-name } <a data-l10n-name="learn-more-trigger">ממליץ</a> עליהם לאבטחה, ביצועים ופונקציונליות יוצאי דופן.
-# Explanatory introduction to the list of recommended add-ons. The action word
-# ("recommends") in the final sentence is a link to external documentation.
 # We hard code "Firefox" because we do not want to imply that a Firefox fork is
 # making this recommendation.
 discopane-intro3 = הרחבות וערכות נושא מאפשרות לך להתאים אישית את { -brand-product-name }. הן יכולות להגביר את הפרטיות, לשפר את הפרודוקטיביות, לשפר את המדיה, לשנות את האופן שבו { -brand-product-name } נראה, ועוד כל כך הרבה. תוכנות קטנות אלו מפותחות לרוב על־ידי גורם צד שלישי. הנה מבחר של הרחבות ש־Firefox <a data-l10n-name="learn-more-trigger">ממליץ</a> עליהם לאבטחה, ביצועים ופונקציונליות יוצאי דופן.
@@ -423,8 +420,6 @@ addon-badge-line3 =
 addon-badge-verified2 =
     .title = הרחבה זו נסקרה לטובת עמידה בתקנים שלנו לאבטחה וביצועים
     .aria-label = { addon-badge-verified2.title }
-addon-badge-recommended3 =
-    .title = ‏{ -brand-product-name } ממליץ רק על הרחבות שעומדות בתקנים שלנו לאבטחה וביצועים
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
@@ -436,8 +431,6 @@ addon-badge-line4 =
 # like the words "our" or "we".
 addon-badge-verified4 =
     .title = הרחבה זו נסקרה לטובת עמידה בתקנים לאבטחה וביצועים
-addon-badge-verified3 =
-    .title = הרחבה זו נסקרה לטובת עמידה בתקנים שלנו לאבטחה וביצועים
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
 # organisation other than Mozilla or the Firefox team are making the
@@ -480,6 +473,9 @@ shortcuts-heading = ניהול קיצורי דרך להרחבות
 default-heading-search-label = חיפוש תוספות נוספות
 addons-heading-search-input =
     .placeholder = חיפוש ב־addons.mozilla.org
+addons-heading-search-button =
+    .title = חיפוש ב־addons.mozilla.org
+    .aria-label = חיפוש ב־addons.mozilla.org
 addon-page-options-button =
     .title = כלים עבור כל התוספות
 
@@ -545,3 +541,33 @@ addon-permissions-required-data-collection = איסוף נתונים נדרש:
 addon-permissions-optional-data-collection = איסוף נתונים אופציונלי:
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = הרשאות ונתונים
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = בשימוש על־ידי ההרחבה { $extensionName }
+
+## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
+
+mlmodel-about-inference = ‏{ -brand-short-name } משתמש בזה ב־about:inference
+mlmodel-link-preview = ‏{ -brand-short-name } משתמש בזה כדי לייצר נקודות מפתח בעת ריחוף על קישורים
+mlmodel-pdfjs = ‏{ -brand-short-name } משתמש בזה כדי לייצר טקסט חלופי עבור תמונות שמוסיפים לקובצי PDF
+mlmodel-smart-tab-topic-engine = ‏{ -brand-short-name } משתמש בזה כדי להציע שמות עבור קבוצות הלשוניות שלך
+mlmodel-smart-tab-embedding-engine = ‏{ -brand-short-name } משתמש בזה כדי להציע לשוניות עבור קבוצות הלשוניות שלך
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = בינה מלאכותית במכשיר
+addon-category-mlmodel-title =
+    .title = בינה מלאכותית במכשיר
+mlmodel-heading = ניהול מודלים של בינה מלאכותית במכשיר
+mlmodel-description = חלק מהאפשרויות וההרחבות ב־{ -brand-short-name } מופעלות על־ידי מודלים של בינה מלאכותית שעובדים באופן מקומי במכשיר שלך. גישה זו מגינה על הפרטיות שלך, וברוב המקרים מאיצה את הביצועים. <a data-l10n-name="learn-more">מידע נוסף</a>
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = הסרה
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = גודל הקובץ
+mlmodel-addon-detail-last-used-label = שימוש אחרון
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = בשימוש על־ידי
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = כרטיס מודל
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = הצגה ב־Hugging Face

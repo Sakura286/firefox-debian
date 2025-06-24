@@ -189,6 +189,8 @@ newtab-label-sponsored-by = Sponzorované spoločnosťou { $sponsor }
 #   $source (string) - The name of a company or their domain
 #   $timeToRead (number) - The estimated number of minutes to read this story
 newtab-label-source-read-time = { $source } · { $timeToRead } min.
+# This string is used under fixed size ads to indicate sponsored content
+newtab-label-sponsored-fixed = Sponzorované
 
 ## Section Menu: These strings are displayed in the section context menu and are
 ## meant as a call to action for the given section.
@@ -311,6 +313,9 @@ newtab-custom-recent-toggle =
 newtab-custom-weather-toggle =
     .label = Počasie
     .description = Dnešná predpoveď v skratke
+newtab-custom-trending-search-toggle =
+    .label = Populárne vyhľadávania
+    .description = Populárne a často hľadané témy
 newtab-custom-close-button = Zavrieť
 newtab-custom-settings = Ďalšie nastavenia
 
@@ -558,3 +563,14 @@ newtab-report-cancel = Zrušiť
 newtab-report-submit = Odoslať
 newtab-toast-thanks-for-reporting =
     .message = Ďakujeme za nahlásenie.
+
+## Strings for trending searches
+
+# "Trending on Google" refers to the trending topics coming from Google Search, usually seen when a user is focused on the search bar
+newtab-trending-searches-trending-on-google = Trendy na Googli
+newtab-trending-searches-show-trending =
+    .title = Zobraziť populárne vyhľadávania
+newtab-trending-searches-hide-trending =
+    .title = Skryť populárne vyhľadávania
+newtab-trending-searches-learn-more = Ďalšie informácie
+newtab-trending-searches-dismiss = Skryť populárne vyhľadávania

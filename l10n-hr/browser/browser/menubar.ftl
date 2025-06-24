@@ -273,6 +273,9 @@ menu-tools =
 menu-tools-downloads =
     .label = Preuzimanja
     .accesskey = r
+menu-tools-extensions-and-themes =
+    .label = Proširenja i teme
+    .accesskey = P
 menu-tools-addons-and-themes =
     .label = Dodaci i teme
     .accesskey = a
@@ -355,7 +358,7 @@ menu-help-switch-device =
 # Label of the Help menu item. Either this or
 # menu-help-notdeceptive is shown.
 menu-help-report-deceptive-site =
-    .label = Prijavi obmanjujuću stranicu…
+    .label = Prijavi obmanjujuću stranicu …
     .accesskey = b
 menu-help-not-deceptive =
     .label = Ovo nije obmanjujuća stranica…

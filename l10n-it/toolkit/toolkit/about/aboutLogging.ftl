@@ -15,6 +15,8 @@ about-logging-set-log-file = Imposta file di log
 about-logging-set-log-modules = Imposta moduli di log
 about-logging-start-logging = Avvia registrazione
 about-logging-stop-logging = Interrompi registrazione
+about-logging-copy-as-url = Copia le impostazioni correnti come URL
+about-logging-url-copied = Impostazioni di registrazione copiate negli appunti come URL
 about-logging-buttons-disabled = Registrazione disattivata tramite variabile d’ambiente, configurazione dinamica non disponibile.
 about-logging-some-elements-disabled = Registrazione configurata tramite URL, alcune opzioni non sono disponibili
 about-logging-info = Informazioni:
@@ -27,6 +29,8 @@ about-logging-no-log-modules = Nessuno
 about-logging-no-log-file = Nessuno
 about-logging-logging-preset-selector-text = Preset di registrazione:
 about-logging-with-profiler-stacks-checkbox = Attiva analisi dello stack per messaggi di log
+about-logging-menu =
+    .title = Opzioni avanzate
 
 ## Logging presets
 

@@ -1,2 +1,2 @@
-20250519114620
-https://hg.mozilla.org/releases/mozilla-esr128/rev/c6fae8e73635b58fac8a4536e34f63c8518a350d
+20250616190003
+https://hg.mozilla.org/releases/mozilla-esr128/rev/f3f836bf735d55fcfdf97dd3788f7952419dea1f

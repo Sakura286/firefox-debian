@@ -140,7 +140,7 @@ urlbar-web-rtc-share-microphone-notification-anchor =
 urlbar-default-notification-anchor =
     .tooltiptext = Άνοιγμα πλαισίου μηνυμάτων
 urlbar-geolocation-notification-anchor =
-    .tooltiptext = Άνοιγμα πλαισίου αίτησης τοποθεσίας
+    .tooltiptext = Άνοιγμα πίνακα αιτήματος τοποθεσίας
 urlbar-xr-notification-anchor =
     .tooltiptext = Άνοιγμα πίνακα δικαιωμάτων εικονικής πραγματικότητας
 urlbar-storage-access-anchor =
@@ -150,7 +150,7 @@ urlbar-web-rtc-share-screen-notification-anchor =
 urlbar-indexed-db-notification-anchor =
     .tooltiptext = Άνοιγμα πλαισίου μηνυμάτων αποθηκευμένων εκτός σύνδεσης
 urlbar-password-notification-anchor =
-    .tooltiptext = Άνοιγμα πλαισίου μηνυμάτων αποθήκευσης συνθηματικού
+    .tooltiptext = Άνοιγμα πλαισίου μηνύματος αποθήκευσης κωδικού πρόσβασης
 urlbar-plugins-notification-anchor =
     .tooltiptext = Διαχείριση χρήσης αρθρωμάτων
 urlbar-web-rtc-share-devices-notification-anchor =
@@ -167,7 +167,7 @@ urlbar-addons-notification-anchor =
     .tooltiptext = Άνοιγμα πλαισίου μηνυμάτων εγκατάστασης προσθέτων
 urlbar-tip-help-icon =
     .title = Λάβετε βοήθεια
-urlbar-search-tips-confirm = Εντάξει, το 'πιασα
+urlbar-search-tips-confirm = Εντάξει, το κατάλαβα
 urlbar-search-tips-confirm-short = Το κατάλαβα
 # Read out before Urlbar Tip text content so screenreader users know the
 # subsequent text is a tip offered by the browser. It should end in a colon or
@@ -363,6 +363,7 @@ quickactions-downloads2 = Προβολή λήψεων
 quickactions-cmd-downloads = λήψεις, αρχεία λήψης
 # Opens about:addons page in the extensions section
 quickactions-extensions = Διαχείριση επεκτάσεων
+quickactions-cmd-extensions2 = επεκτάσεις, πρόσθετα
 quickactions-cmd-extensions = επεκτάσεις
 # Opens Firefox View
 quickactions-firefoxview = Άνοιγμα { -firefoxview-brand-name(case: "gen") }
@@ -410,6 +411,10 @@ quickactions-cmd-settings2 = ρυθμίσεις, προτιμήσεις, επι�
 quickactions-cmd-settings = ρυθμίσεις, προτιμήσεις, επιλογές
 # Opens about:addons page in the themes section
 quickactions-themes = Διαχείριση θεμάτων
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-themes2 = θέματα, πρόσθετα
 quickactions-cmd-themes = θέματα
 # Opens a SUMO article explaining how to update the browser
 quickactions-update = Ενημέρωση του { -brand-short-name }
@@ -611,6 +616,10 @@ urlbar-search-mode-indicator-close =
 # engine is unknown.
 urlbar-placeholder =
     .placeholder = Αναζήτηση όρου ή εισαγωγή διεύθυνσης
+# This placeholder is used when not in search mode and searching in the urlbar
+# is disabled via the keyword.enabled pref.
+urlbar-placeholder-keyword-disabled =
+    .placeholder = Εισαγάγετε διεύθυνση
 # This placeholder is used in search mode with search engines that search the
 # entire web.
 # Variables
@@ -748,11 +757,32 @@ urlbar-result-action-calculator-result-decimal = = { NUMBER($result, maximumSign
 #   $temperature (number) - The temperature value
 #   $unit (String) - The unit for the temperature, either "C" or "F"
 #   $city (String) - The name of the city the weather data is for
-#   $region (String) - The name of the city's region. Depending on the user's
-#       location in relation to the city, this may be the name or abbreviation
-#       of one of the city's administrative divisions like a province or state,
-#       or it may be the name of the city's country.
-urlbar-result-weather-title = <strong>{ $temperature }°{ $unit }</strong> στην τοποθεσία { $city }, { $region }
+#   $region (String) - The name of the city's region or country. Depending on
+#       the user's location in relation to the city, this may be the name or
+#       abbreviation of one of the city's administrative divisions like a
+#       province or state, or it may be the name of the city's country.
+urlbar-result-weather-title = <strong>{ $temperature }°{ $unit }</strong> — { $city }, { $region }
+# The title of a weather suggestion in the urlbar including a region and
+# country. The temperature and unit substring should be inside a <strong> tag.
+# If the temperature and unit are not adjacent in the localization, it's OK to
+# include only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+#   $region (String) - The name or abbreviation of one of the city's
+#       administrative divisions like a province or state.
+#   $country (String) - The name of the city's country.
+urlbar-result-weather-title-with-country = <strong>{ $temperature }°{ $unit }</strong> — { $city }, { $region }, { $country }
+# The title of a weather suggestion in the urlbar only including the city. The
+# temperature and unit substring should be inside a <strong> tag. If the
+# temperature and unit are not adjacent in the localization, it's OK to include
+# only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</strong> — { $city }
 # Shows the name of the provider of weather data in a weather suggestion in the
 # urlbar.
 # Variables:
@@ -786,6 +816,8 @@ urlbar-searchmode-actions =
     .label = Ενέργειες
 urlbar-searchmode-exit-button =
     .tooltiptext = Κλείσιμο
+urlbar-searchmode-default =
+    .tooltiptext = Προεπιλεγμένη μηχανή αναζήτησης
 # Label shown on the top of Searchmode Switcher popup. After this label, the
 # available search engines will be listed.
 urlbar-searchmode-popup-description = Αυτήν τη φορά αναζήτηση με:
@@ -1090,6 +1122,8 @@ navbar-accessible =
     .aria-label = Πλοήγηση
 navbar-downloads =
     .label = Λήψεις
+navbar-overflow-2 =
+    .tooltiptext = Περισσότερα εργαλεία
 navbar-overflow =
     .tooltiptext = Περισσότερα εργαλεία…
 # Variables:
@@ -1283,5 +1317,6 @@ file-picker-crashed-show-in-folder =
 ## Onboarding Finish Setup checklist
 
 onboarding-checklist-button-label = Ολοκλήρωση ρύθμισης
-onboarding-finish-setup-button-label =
+onboarding-aw-finish-setup-button =
     .label = Ολοκλήρωση ρύθμισης
+    .tooltiptext = Ολοκλήρωση της ρύθμισης του { -brand-short-name }

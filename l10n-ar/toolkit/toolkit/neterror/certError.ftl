@@ -21,9 +21,6 @@ cert-error-trust-symantec = لم تعد الشهادات التي تُصدرها
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-trust-certificate-transparency = لا يثق { -brand-short-name } في { $hostname } لأنه لم يتمكن من إثبات أنه يلبي متطلبات شفافية الشهادة العامة.
-# Variables:
-#   $hostname (string) - Hostname of the website with cert error.
-cert-error-revoked = تثبت مواقع الويب هويتها عبر الشهادات. لا يثق { -brand-short-name } في { $hostname } لأنه يستخدم شهادة نُقضت.
 cert-error-untrusted-default = لم تأت هذه الشهادة من مصدر موثوق.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -117,6 +114,22 @@ fp-learn-more-about-time-related-errors = اعرف المزيد عن مواجه�
 ## Variables:
 ##   $hostname (string) - Hostname of the website with cert error.
 
+cert-error-revoked-certificate = حظر { -brand-short-name } زيارتك لهذا الموقع لأن الشهادة المقدمة لـ { $hostname } باطلة ولم تعد موثوقة بعد الآن.
+cert-error-bad-signature = حظر { -brand-short-name } زيارتك لهذا الموقع لأن التوقيع الموجود على الشهادة المقدمة لـ { $hostname } غير صالح.
+cert-error-key-pinning-failure = حظر { -brand-short-name } زيارتك لهذا الموقع لأن الشهادة المقدمة لـ { $hostname } تستخدم مفتاحًا عامًا مختلفًا عن المتوقع.
+cert-error-bad-der = حظر { -brand-short-name } زيارتك لهذا الموقع لأن الشهادة المقدمة لـ { $hostname } لم ترمّز بشكل صحيح.
+cert-error-cert-not-in-name-space = حظر { -brand-short-name } زيارتك لهذا الموقع لأن الشهادة المقدمة لـ { $hostname } لا تتبع قيود الاسم الخاصة بالشهادة التي أصدرتها.
+cert-error-inadequate-cert-type = حظر { -brand-short-name } زيارتك لهذا الموقع لأن الشهادة المقدمة لـ { $hostname } غير مسموح باستخدامها بواسطة خادم الوِب.
+cert-error-path-len-constraint-invalid = حظر { -brand-short-name } زيارتك لهذا الموقع لأن الشهادة المقدمة لـ { $hostname } تحتوي على عدد كبير جدًا من الشهادات الوسيطة في المسار إلى شهادة الجذر.
+cert-error-invalid-key = حظر { -brand-short-name } زيارتك لهذا الموقع لأن الشهادة المُقدمة لـ { $hostname } تحتوي على مفتاح غير صالح. على الأرجح، حجمها صغير جدًا بحيث لا يمكن تأمينها.
+cert-error-unknown-critical-extension = حظر { -brand-short-name } زيارتك لهذا الموقع لأن الشهادة المقدمة لـ { $hostname } تحتوي على امتداد حرِج غير مدعوم.
+cert-error-extension-value-invalid = حظر { -brand-short-name } زيارتك لهذا الموقع لأن الشهادة المقدمة لـ { $hostname } تحتوي على امتداد غير صالح.
+cert-error-untrusted-issuer = حظر { -brand-short-name } زيارتك لهذا الموقع لأن الشهادة المقدمة لـ { $hostname } أصدُرت بواسطة سُلطة الشهادات لم تعد موثوقة.
+cert-error-untrusted-cert = حظر { -brand-short-name } زيارتك لهذا الموقع لأن الشهادة المقدمة لـ { $hostname } وضعت علامة عليها على أنها غير موثوقة.
+cert-error-invalid-integer-encoding = حظر { -brand-short-name } زيارتك لهذا الموقع لأن الشهادة المقدمة لـ { $hostname } تحتوي على ترميز غير صحيح لعدد صحيح. من الأسباب الشائعة أرقام تسلسلية سالبة، ومعاملات RSA سالبة، وترميزات أطول من اللازم.
+cert-error-unsupported-keyalg = حظر { -brand-short-name } زيارتك لهذا الموقع لأن الشهادة المقدمة لـ { $hostname } تحتوي على نوع مفتاح غير مدعوم.
+cert-error-issuer-no-longer-trusted = حظر { -brand-short-name } زيارتك لهذا الموقع لأن سُلطة الشهادات التي أصدُرت الشهادة المقدمة لـ { $hostname } لم تعد موثوقة.
+cert-error-signature-algorithm-mismatch = حظر { -brand-short-name } زيارتك لهذا الموقع لأن خوارزمية التوقيع للشهادة المقدمة لـ { $hostname } لا تتطابق مع حقل خوارزمية توقيعها.
 
 ## Messages used for certificate error titles
 

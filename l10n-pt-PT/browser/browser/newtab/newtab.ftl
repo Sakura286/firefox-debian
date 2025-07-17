@@ -119,7 +119,6 @@ newtab-menu-show-privacy-info = Os nossos patrocinadores e a sua privacidade
 newtab-menu-about-fakespot = Sobre o { -fakespot-brand-name }
 # Report is a verb (i.e. report issue with the content).
 newtab-menu-report = Reportar
-newtab-menu-report-content = Reportar este conteúdo
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Bloquear
@@ -543,6 +542,9 @@ newtab-download-mobile-highlight-body-variant-b = Continue de onde parou quando 
 newtab-download-mobile-highlight-body-variant-c = Sabia que pode levar o { -brand-product-name } para qualquer lugar? O mesmo navegador. No seu bolso.
 newtab-download-mobile-highlight-image =
     .aria-label = Código QR para transferir o { -brand-product-name } para dispositivos móveis
+
+## Strings for shortcuts highlight
+
 
 ## Strings for reporting ads and content
 

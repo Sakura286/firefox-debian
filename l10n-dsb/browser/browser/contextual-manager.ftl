@@ -166,6 +166,8 @@ contextual-manager-passwords-password-already-exists-error-button = Ku gronidło
 contextual-manager-passwords-update-password-success-heading =
     .heading = Gronidło jo se składło
 contextual-manager-passwords-update-password-success-button = Dokóńcone
+contextual-manager-passwords-update-username-success-heading =
+    .heading = Wužywaŕske mě jo se składło
 # Message to confirm successful removal of a password/passwords.
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-delete-password-success-heading =
@@ -214,6 +216,7 @@ contextual-manager-passwords-no-username-heading-and-message =
     .heading = Pśidajśo wužywaŕske mě
     .message = Pśidajśo take, aby se malsnjej pśizjawił.
 contextual-manager-passwords-add-username-button = Pśidajśo wužywaŕske mě
+contextual-manager-passwords-title = Gronidła
 
 ## Login Form
 
@@ -276,6 +279,28 @@ contextual-manager-view-alert-heading =
     .heading = Warnowanje pokazaś
 contextual-manager-view-alert-button =
     .tooltiptext = Warnowanje pógódnośiś
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-heading-2 =
+    .heading =
+        { $count ->
+            [1] Warnowanje pokazaś
+            [one] { $count } warnowanje pokazaś
+            [two] { $count } warnowani pokazaś
+            [few] { $count } warnowanja pokazaś
+           *[other] { $count } warnowanjow pokazaś
+        }
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-button-2 =
+    .tooltiptext =
+        { $count ->
+            [1] Warnowanje pśeglědowaś
+            [one] { $count } warnowanje pśeglědowaś
+            [two] { $count } warnowani pśeglědowaś
+            [few] { $count } warnowanja pśeglědowaś
+           *[other] { $count } warnowanjow pśeglědowaś
+        }
 contextual-manager-show-password-button =
     .aria-label = Gronidło pokazaś
     .title = Gronidło pokazaś

@@ -363,6 +363,7 @@ quickactions-downloads2 = Prikaži prenose
 quickactions-cmd-downloads = prenosi
 # Opens about:addons page in the extensions section
 quickactions-extensions = Upravljanje razširitev
+quickactions-cmd-extensions2 = razširitve, dodatki, vtičniki, vstavki
 quickactions-cmd-extensions = razširitve
 # Opens Firefox View
 quickactions-firefoxview = Odpri { -firefoxview-brand-name }
@@ -410,6 +411,10 @@ quickactions-cmd-settings2 = nastavitve, možnosti, upravljanje
 quickactions-cmd-settings = nastavitve, možnosti
 # Opens about:addons page in the themes section
 quickactions-themes = Upravljanje tem
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-themes2 = teme, dodatki, vstavki
 quickactions-cmd-themes = teme
 # Opens a SUMO article explaining how to update the browser
 quickactions-update = Posodobi { -brand-short-name }
@@ -622,6 +627,10 @@ urlbar-search-mode-indicator-close =
 # engine is unknown.
 urlbar-placeholder =
     .placeholder = Iskanje ali naslov strani
+# This placeholder is used when not in search mode and searching in the urlbar
+# is disabled via the keyword.enabled pref.
+urlbar-placeholder-keyword-disabled =
+    .placeholder = Vnesite naslov
 # This placeholder is used in search mode with search engines that search the
 # entire web.
 # Variables
@@ -759,11 +768,32 @@ urlbar-result-action-calculator-result-decimal = = { NUMBER($result, maximumSign
 #   $temperature (number) - The temperature value
 #   $unit (String) - The unit for the temperature, either "C" or "F"
 #   $city (String) - The name of the city the weather data is for
-#   $region (String) - The name of the city's region. Depending on the user's
-#       location in relation to the city, this may be the name or abbreviation
-#       of one of the city's administrative divisions like a province or state,
-#       or it may be the name of the city's country.
+#   $region (String) - The name of the city's region or country. Depending on
+#       the user's location in relation to the city, this may be the name or
+#       abbreviation of one of the city's administrative divisions like a
+#       province or state, or it may be the name of the city's country.
 urlbar-result-weather-title = <strong>{ $temperature } °{ $unit }</strong> v kraju { $city }, { $region }
+# The title of a weather suggestion in the urlbar including a region and
+# country. The temperature and unit substring should be inside a <strong> tag.
+# If the temperature and unit are not adjacent in the localization, it's OK to
+# include only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+#   $region (String) - The name or abbreviation of one of the city's
+#       administrative divisions like a province or state.
+#   $country (String) - The name of the city's country.
+urlbar-result-weather-title-with-country = <strong>{ $temperature } °{ $unit }</strong> v kraju { $city }, { $region }, { $country }
+# The title of a weather suggestion in the urlbar only including the city. The
+# temperature and unit substring should be inside a <strong> tag. If the
+# temperature and unit are not adjacent in the localization, it's OK to include
+# only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+urlbar-result-weather-title-city-only = <strong>{ $temperature } °{ $unit }</strong> v kraju { $city }
 # Shows the name of the provider of weather data in a weather suggestion in the
 # urlbar.
 # Variables:
@@ -797,6 +827,8 @@ urlbar-searchmode-actions =
     .label = Dejanja
 urlbar-searchmode-exit-button =
     .tooltiptext = Zapri
+urlbar-searchmode-default =
+    .tooltiptext = Privzeti iskalnik
 # Label shown on the top of Searchmode Switcher popup. After this label, the
 # available search engines will be listed.
 urlbar-searchmode-popup-description = Tokrat išči z iskalnikom:
@@ -1101,6 +1133,8 @@ navbar-accessible =
     .aria-label = Navigacija
 navbar-downloads =
     .label = Prenosi
+navbar-overflow-2 =
+    .tooltiptext = Več orodij
 navbar-overflow =
     .tooltiptext = Več orodij …
 # Variables:
@@ -1302,5 +1336,6 @@ file-picker-crashed-show-in-folder =
 ## Onboarding Finish Setup checklist
 
 onboarding-checklist-button-label = Dokončaj nastavitev
-onboarding-finish-setup-button-label =
+onboarding-aw-finish-setup-button =
     .label = Dokončaj nastavitev
+    .tooltiptext = Dokončaj nastavitev { -brand-short-name(sklon: "rodilnik") }

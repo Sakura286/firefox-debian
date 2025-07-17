@@ -166,6 +166,8 @@ contextual-manager-passwords-password-already-exists-error-button = K hesle
 contextual-manager-passwords-update-password-success-heading =
     .heading = Hesło je so składowało
 contextual-manager-passwords-update-password-success-button = Dokónčene
+contextual-manager-passwords-update-username-success-heading =
+    .heading = Wužiwarske mjeno je so składowało
 # Message to confirm successful removal of a password/passwords.
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-delete-password-success-heading =
@@ -214,6 +216,7 @@ contextual-manager-passwords-no-username-heading-and-message =
     .heading = Přidajće wužiwarske mjeno
     .message = Přidajće jo, zo byšće so spěšnišo přizjewił
 contextual-manager-passwords-add-username-button = Wužiwarske mjeno přidać
+contextual-manager-passwords-title = Hesła
 
 ## Login Form
 
@@ -276,6 +279,28 @@ contextual-manager-view-alert-heading =
     .heading = Warnowanje pokazać
 contextual-manager-view-alert-button =
     .tooltiptext = Warnowanje přepruwować
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-heading-2 =
+    .heading =
+        { $count ->
+            [1] Warnowanje pokazać
+            [one] { $count } warnowanje pokazać
+            [two] { $count } warnowani pokazać
+            [few] { $count } warnowanja pokazać
+           *[other] { $count } warnowanjow pokazać
+        }
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-button-2 =
+    .tooltiptext =
+        { $count ->
+            [1] Warnowanje přepruwować
+            [one] { $count } warnowanje přepruwować
+            [two] { $count } warnowani přepruwować
+            [few] { $count } warnowanja přepruwować
+           *[other] { $count } warnowanjow přepruwować
+        }
 contextual-manager-show-password-button =
     .aria-label = Hesło pokazać
     .title = Hesło pokazać

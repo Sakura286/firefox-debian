@@ -104,6 +104,14 @@ perplexity-callout-primary-label = Аз «Perplexity» пурсед
 perplexity-callout-secondary-label-1 = Нодида гузарондан
 perplexity-callout-secondary-label-2 = Фаҳмидам
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Ниҳонвожа нигоҳ дошта шуд. Биёед нусхаи эҳтиётии онро созем.
+fxa-adoption-passwords-subtitle = Ниҳонвожаҳои худро тавассути ҳамоҳангсозии онҳо бо дастгоҳҳои худ ва истифода аз рамзгузорӣ муҳофизат намоед.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Бақайдгирӣ
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Нишон додани сарлавҳаҳои варақаҳо дар навори ҷонибӣ
@@ -124,6 +132,17 @@ vertical-tabs-callout-2-subtitle = Ин тарҳбандӣ ҷустуҷӯи зу
 sidebar-pins-callout-title = Варақаҳои муҳим ё лозимаи худро доим гум мекунед?
 sidebar-pins-callout-subtitle = Кӯшиш кунед, ки онҳоро васл намоед, то онҳо дар ин ҳолат дар болои рӯйхати варақаҳои шумо ҷойи аввал гиранд. Ба варақае, ки мехоҳед васл кунед, бо тугмаи рости муш зер намоед, баъд имкони «Васл кардани варақа»-ро интихоб намоед.
 sidebar-pins-callout-cta-button = Васл кардани варақа
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Варақаҳои муҳимро ба таври дастрас нигоҳ доред
+pin-tabs-callout-1-subtitle = Варақаро ба оғози навори варақаҳо кашида баред, то он васл шавад. Ё бо зер кардани тугмаи рости муш дар болои варақа, имкони «Васл кардани варақа»-ро интихоб намоед.
+pin-tabs-callout-cta-1-button = Васл кардани ин варақа
+pin-tabs-callout-2-title = Варақаҳоеро, ки шумо аз ҳама бештар дидан мекунед, васл намоед
+pin-tabs-callout-2-subtitle = Барои васл кардани варақаи дилҳол, онро ба оғози навори варақаҳо кашида баред. Ё бо зер кардани тугмаи рости муш дар болои варақа, имкони «Васл кардани варақа»-ро интихоб намоед.
+pin-tabs-callout-cta-2-button = Васл кардани ин варақа
+pin-tabs-callout-3-title = Сомонаҳои муҳимро ба таври дастрас нигоҳ доред
+pin-tabs-callout-4-title = Сомонаҳоеро, ки шумо аз ҳама бештар дидан мекунед, васл намоед
 
 ## Sidebar Onboarding Strings
 

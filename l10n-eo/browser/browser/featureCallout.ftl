@@ -104,6 +104,14 @@ perplexity-callout-primary-label = Demandu al Perplexity
 perplexity-callout-secondary-label-1 = Ignori
 perplexity-callout-secondary-label-2 = Mi komprenis
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Pasvorto konservita. Ni faru sekurkopion.
+fxa-adoption-passwords-subtitle = Protektu viajn pasvortojn per ĉifrado kaj konservado en viaj aparatoj.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Registriĝi
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Montri titolojn de langetoj en la flanka strio
@@ -124,6 +132,17 @@ vertical-tabs-callout-2-subtitle = Tiu aranĝo permesas rapidan trarigardon de v
 sidebar-pins-callout-title = Ĉu vi ne plu facile retrovas viajn gravajn langetojn?
 sidebar-pins-callout-subtitle = Provu alplingli ilin, kio tenas ilin ĉe la komenco de via listo de langetoj. Alklaku per la deksta butono la alpinglotan langeton kaj poste elektu Alpingli langeton.
 sidebar-pins-callout-cta-button = Alpingli langeton
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Tenu gravajn langetojn ĉemane
+pin-tabs-callout-1-subtitle = Trenu langeon al la komenco de la langeta strio por alpingli ĝin. Aŭ alklaku ĝin per la dekstra butono kaj elektu Alpingli langeton.
+pin-tabs-callout-cta-1-button = Alpingli tiun ĉi langeton
+pin-tabs-callout-2-title = Alpingli viajn plej ofte vizititajn langetojn
+pin-tabs-callout-2-subtitle = Por alpingli iun ajn langeton, trenu ĝin al la komeno de la langeta strio. Aŭ alklaku ĝin per la dekstra butono kaj elektu Alpingli langeton.
+pin-tabs-callout-cta-2-button = Alpingli tiun ĉi langeton
+pin-tabs-callout-3-title = Tenu gravajn retejojn ĉemane
+pin-tabs-callout-4-title = Alpingli viajn plej ofte vizititajn retejojn
 
 ## Sidebar Onboarding Strings
 

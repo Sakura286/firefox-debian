@@ -42,7 +42,7 @@ callout-pdfjs-draw-title = Υπογράψτε έγγραφα με το νέο μ
 callout-pdfjs-draw-body-a = Δημιουργήστε σημειώσεις σε αρχεία PDF και αποθηκεύστε τις αλλαγές σας.
 # “Mark up” refers to the process of “annotating” or adding free hand text or diagramming to the document.
 callout-pdfjs-draw-body-b = Όχι άλλη εκτύπωση και σάρωση. Δημιουργήστε σημειώσεις σε αρχεία PDF και αποθηκεύστε τις αλλαγές σας.
-callout-pdfjs-draw-button = Το 'πιασα!
+callout-pdfjs-draw-button = Το κατάλαβα!
 
 ## Firefox View Discoverability Strings
 
@@ -104,6 +104,14 @@ perplexity-callout-primary-label = Ρωτήστε το Perplexity
 perplexity-callout-secondary-label-1 = Απόρριψη
 perplexity-callout-secondary-label-2 = Το κατάλαβα
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Ο κωδικός πρόσβασης αποθηκεύτηκε. Ας δημιουργήσουμε ένα αντίγραφο ασφαλείας.
+fxa-adoption-passwords-subtitle = Προστατέψτε τους κωδικούς πρόσβασής σας συγχρονίζοντάς τους με κρυπτογράφηση στις συσκευές σας.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Εγγραφή
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Εμφάνιση τίτλων καρτελών στην πλαϊνή γραμμή
@@ -124,6 +132,17 @@ vertical-tabs-callout-2-subtitle = Αυτή η διάταξη διευκολύν
 sidebar-pins-callout-title = Χάνετε τις σημαντικές σας καρτέλες;
 sidebar-pins-callout-subtitle = Δοκιμάστε να τις καρφιτσώσετε, ώστε να παραμένουν στο πάνω μέρος της λίστας των καρτελών. Κάντε δεξί κλικ στην καρτέλα που θέλετε να καρφιτσώσετε και επιλέξτε «Καρφίτσωμα καρτέλας».
 sidebar-pins-callout-cta-button = Καρφίτσωμα καρτέλας
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Κρατήστε κοντά σας τις σημαντικές καρτέλες
+pin-tabs-callout-1-subtitle = Σύρετε μια καρτέλα στην αρχή της λωρίδας καρτελών για να την καρφιτσώσετε. Ή κάντε δεξί κλικ και επιλέξτε «Καρφίτσωμα καρτέλας».
+pin-tabs-callout-cta-1-button = Καρφίτσωμα καρτέλας
+pin-tabs-callout-2-title = Καρφιτσώστε τις καρτέλες που επισκέπτεστε συχνότερα
+pin-tabs-callout-2-subtitle = Για να καρφιτσώσετε οποιαδήποτε καρτέλα, σύρετέ τη στην αρχή της λωρίδας καρτελών. Ή κάντε δεξί κλικ και επιλέξτε «Καρφίτσωμα καρτέλας».
+pin-tabs-callout-cta-2-button = Καρφίτσωμα καρτέλας
+pin-tabs-callout-3-title = Κρατήστε κοντά σας τους σημαντικούς ιστοτόπους
+pin-tabs-callout-4-title = Καρφιτσώστε τους ιστοτόπους που επισκέπτεστε συχνότερα
 
 ## Sidebar Onboarding Strings
 
@@ -146,8 +165,8 @@ sidebar-callout-survey-dissatisfied-2 = Δυσαρεστημένος/-η
 sidebar-callout-survey-very-dissatisfied-2 = Πολύ δυσαρεστημένος/-η
 sidebar-callout-survey-dont-use-it = Δεν το χρησιμοποιώ
 sidebar-callout-survey-productive-question =
-    Σε ποιο βαθμό συμφωνείτε ή διαφωνείτε με τη δήλωση:<br/>
-    “Με βοηθά η πλευρική γραμμή του { -brand-short-name } να γίνω πιο παραγωγικός/-ή”;
+    Σε ποιο βαθμό συμφωνείτε ή διαφωνείτε με αυτήν τη δήλωση:<br/>
+    «Η πλαϊνή γραμμή του { -brand-short-name } με βοηθά να γίνω πιο παραγωγικός/-ή»;
 sidebar-callout-survey-strongly-agree = Συμφωνώ απόλυτα
 sidebar-callout-survey-agree = Συμφωνώ
 sidebar-callout-survey-disagree = Διαφωνώ

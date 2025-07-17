@@ -78,9 +78,37 @@ login-status-advisory-title = As serradu sa sessione. Incarca s’icona de su co
 bookmarks-toolbar-callout-1-title = Boles agiùnghere custu situ a sa barra de ainas de is sinnalibros?
 bookmarks-toolbar-callout-1-subtitle = Su sinnalibru tuo at a èssere sarvadu pròpiu a suta de sa barra de indiritzos pro un’atzessu prus lestru.
 bookmarks-toolbar-callout-1-primary-button-label = Agiunghe sinnalibru
+bookmarks-toolbar-callout-1-secondary-button-label = No, gràtzias
+# Visible if user adds a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2a-title = Agiunghe àteros sinnalibros in manera fàtzile
+bookmarks-toolbar-callout-2a-primary-button-label = Apo cumprèndidu
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2a-secondary-button-label = Cua sa barra de ainas
+# Visible if user declines to add a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2b-title = Boles mantènnere sa barra de sinnalibros aberta?
+bookmarks-toolbar-callout-2b-primary-button-label = Lassa·dda aberta
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2b-secondary-button-label = No, gràtzias
 
 ## Perplexity callout strings
 
+perplexity-callout-theme-1-title = Ti serbit una risposta lestra?
+perplexity-callout-theme-2-title = Proa Perplexity: una manera noa de chircare
+perplexity-callout-theme-1-subtitle-1 = Proa Perplexity. Sèbera·ddu dae su butone de chirca cando ti serbant rispostas cumpletas e documentadas.
+perplexity-callout-theme-1-subtitle-2 = Faghe preguntas. Otene rispostas cumpletas e documentadas. Pro proare Perplexity, sèbera·ddu dae su butone de chirca.
+perplexity-callout-theme-2-subtitle-1 = Pregunta a Perplexity. As a otènnere rispostas cumpletas e documentadas.
+perplexity-callout-theme-2-subtitle-2 = Faghe preguntas. Otene rispostas cumpletas e documentadas.
+perplexity-callout-primary-label = Pregunta a Perplexity
+perplexity-callout-secondary-label-1 = Iscarta
+perplexity-callout-secondary-label-2 = Apo cumprèndidu
+
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Crae sarvada. Immoe nde faghimus una còpia de seguresa.
+fxa-adoption-passwords-subtitle = Ampara is craes tuas sincronizende·ddas e tzifrende·ddas cun is dispositivos tuos.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Registra·ti
 
 ## Sidebar Strings
 
@@ -102,6 +130,11 @@ vertical-tabs-callout-2-subtitle = Custa dispositzione ti permitit de bìdere a 
 sidebar-pins-callout-title = Ti ses perdende is ischedas de importu?
 sidebar-pins-callout-subtitle = Proa a ddas apicare, pro chi abarrent in artu de sa lista de ischedas. Incarca cun su butone deretu in s’ischeda chi boles apicare, e pustis sèbera Apica s’ischeda.
 sidebar-pins-callout-cta-button = Apica s’ischeda
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-cta-1-button = Apica custa ischeda
+pin-tabs-callout-2-title = Apica is ischedas chi bìsitas de prus
 
 ## Sidebar Onboarding Strings
 

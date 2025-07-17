@@ -39,3 +39,9 @@ more-from-moz-mozilla-monitor-button = { -monitor-brand-short-name } downloade
 more-from-moz-solo-title = { -solo-ai-brand-name }-AI
 more-from-moz-solo-description = Meitsje daliks jo website en keppelje fergees jo eigen oanpaste domein.
 more-from-moz-solo-button = { -solo-ai-brand-name } probearje
+
+## These strings are for the MDN card in about:preferences moreFromMozilla page
+
+more-from-moz-mdn-title = MDN Web Docs
+more-from-moz-mdn-description = Lear webûntwikkeling mei fergese, wiidweidige hantliedingen en referinsjes.
+more-from-moz-mdn-button = Webûntwikkeling leare

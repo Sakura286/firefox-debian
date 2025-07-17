@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = AI Chatbot
-menu-view-review-checker =
-    .label = Kontrola recenzií
 menu-view-contextual-password-manager =
     .label = Heslá
 sidebar-options-menu-button =
@@ -70,6 +68,7 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Po umiestnení kurzora myši rozbaliť bočný panel
+sidebar-manage-extensions = Spravovať rozšírenia
 
 ## Labels for sidebar context menu items
 
@@ -103,6 +102,10 @@ sidebar-context-menu-customize-sidebar =
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Zavrieť kartu v zariadení { $deviceName }
+sidebar-context-menu-remove-extension2 =
+    .label = Odstrániť z { -brand-short-name(case: "gen") }
+sidebar-context-menu-unpin-extension =
+    .label = Odstrániť z bočného panela
 
 ## Labels for sidebar history context menu items
 
@@ -125,10 +128,10 @@ sidebar-menu-bookmarks-label =
     .label = Záložky
 sidebar-menu-customize-label =
     .label = Prispôsobiť bočný panel
-sidebar-menu-review-checker-label =
-    .label = Kontrola recenzií
 sidebar-menu-contextual-password-manager-label =
     .label = Heslá
+sidebar-menu-more-tools-label =
+    .label = Ďalšie nástroje
 
 ## Tooltips for sidebar menu items.
 

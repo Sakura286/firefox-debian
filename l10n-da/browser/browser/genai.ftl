@@ -51,11 +51,20 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Spørg { $provider }
+genai-menu-open-generic =
+    .label = Åbn AI-chatbot
+# $provider (string) - name of the provider
+genai-menu-open-provider =
+    .label = Åbn { $provider }
 genai-menu-remove-generic =
     .label = Fjern AI-chatbot
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = Fjern { $provider }
+genai-menu-remove-sidebar =
+    .label = Fjern fra sidepanel
+genai-menu-new-badge = Ny
+genai-menu-summarize-page = Sammenfat side
 genai-input-ask-generic =
     .placeholder = Spørg AI-chatbot...
 # $provider (string) - name of the provider
@@ -82,6 +91,10 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Skjul genvej til chatbot
+genai-menu-no-provider =
+    .label = Spørg en AI-chatbot
+genai-menu-choose-chatbot =
+    .label = Vælg en AI-chatbot
 
 ## Chatbot header
 
@@ -106,9 +119,13 @@ genai-options-hide-shortcut =
 genai-options-about-chatbot =
     .label = Om AI-chatbots i { -brand-short-name }
 
+## Chatbot footer
+
+genai-page-button-summarize = Sammenfat side
+
 ## Chatbot onboarding
 
-genai-onboarding-header = Opsummer, find nye idéer og mere mens du browser
+genai-onboarding-header = Sammenfat, find nye idéer og mere mens du browser
 genai-onboarding-choose-header = Vælg en AI-chatbot at bruge i sidepanelet i { -brand-short-name }
 # "Switch anytime" refers to allowing the user to switch to a different chatbot.
 genai-onboarding-description = Vælg en AI-chatbot at anvende i sidepanelet i { -brand-short-name }. Vi viser detaljer om en chatbot, når du vælger den. Skift når som helst. <a data-l10n-name="learn-more">Læs mere</a>
@@ -140,6 +157,15 @@ genai-onboarding-select-primary = Gå i gang med at chatte
 genai-chatbot-contextual-title = Brug en AI-chatbot uden at skifte faneblade
 genai-chatbot-contextual-subtitle = Chat og surf på samme tid, når du føjer en AI-chatbot til sidepanelet i { -brand-short-name }.
 genai-chatbot-contextual-button = Vælg en chatbot
+genai-chatbot-summarize-title = Nyhed: Sammenfat sider med et enkelt klik
+genai-chatbot-summarize-button = Sammenfat side
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-provider-subtitle = Højreklik på din AI-chatbot i sidepanelet og vælg "Sammenfat side".
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-generic-subtitle = Højreklik på knappen med stjernen i sidepanelet og vælg "Sammenfat side". Første gang, du bruger funktionen, skal du desuden vælge en AI-chatbot.
+# “Summarize page” should be consistent with the translation for the string genai-page-button-summarize
+genai-chatbot-summarize-footer-provider-subtitle = Åbn din AI-chatbot i sidepanelet og vælg "Sammenfat side" i bunden.
+genai-chatbot-summarize-footer-generic-subtitle = Tilføj en AI-chatbot i { -brand-short-name }' sidepanel for hurtigt at sammenfatte sider.
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.

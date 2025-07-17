@@ -30,12 +30,13 @@ firefoxview-tabpickup-description = افتح الصفحات من الأجهزة 
 #  $percentValue (Number): the percentage value for setup completion
 firefoxview-tabpickup-progress-label = اكتمل { $percentValue }٪
 firefoxview-tabpickup-step-signin-header = بدِّل بسلاسة بين الأجهزة
-firefoxview-tabpickup-step-signin-description = للحصول على علامات تبويب هاتفك هنا، قم أولاً بتسجيل الدخول أو إنشاء حساب.
+firefoxview-tabpickup-step-signin-description = للحصول على ألسنة هاتفك هنا، لِج أولاً أو أنشئ حساب.
 firefoxview-tabpickup-step-signin-primarybutton = واصِل
 firefoxview-syncedtabs-signin-header-2 = { -brand-product-name } الخاص بك على جميع أجهزتك
 firefoxview-syncedtabs-signin-description-2 = لرؤية الألسنة المفتوحة على هاتفك وعلى الأجهزة الأخرى، لِج أو سجِّل حساب. باستخدام الحساب، يمكنك أيضًا مزامنة كلمات السر، والتأريخ، وغير ذلك.
 firefoxview-syncedtabs-signin-primarybutton-2 = لج
 firefoxview-syncedtabs-signin-header = اسحب الألسنة من أي مكان
+firefoxview-syncedtabs-signin-description = لرؤية ألسنتك من أي مكان تستخدم فيه { -brand-product-name }، لِج إلى حسابك. إذا لم يكن لديك حساب، فسنقوم بإرشادك خلال خطوات التسجيل.
 firefoxview-syncedtabs-signin-primarybutton = لج أو سجل حسابًا
 firefoxview-tabpickup-adddevice-header = زامن { -brand-product-name } على هاتفك أو جهازك اللوحي
 firefoxview-tabpickup-adddevice-description = قم بتنزيل { -brand-product-name } للجوال وقم بتسجيل الدخول من هناك.
@@ -43,17 +44,17 @@ firefoxview-tabpickup-adddevice-learn-how = اطّلع على الطريقة
 firefoxview-tabpickup-adddevice-primarybutton = احصل على { -brand-product-name } للجوال
 firefoxview-syncedtabs-adddevice-header-2 = اسحب الألسنة من أي مكان
 firefoxview-syncedtabs-adddevice-primarybutton = جرّب { -brand-product-name } للجوال
-firefoxview-tabpickup-synctabs-header = فعّل مزامنة علامات التبويب
-firefoxview-tabpickup-synctabs-description = السماح لـ{ -brand-short-name } بمشاركة علامات التبويب بين الأجهزة.
+firefoxview-tabpickup-synctabs-header = فعّل مزامنة اللسان
+firefoxview-tabpickup-synctabs-description = اسمح لـ{ -brand-short-name } بمشاركة الألسنة بين الأجهزة.
 firefoxview-tabpickup-synctabs-learn-how = اطّلع على الطريقة
 firefoxview-tabpickup-synctabs-primarybutton = زامن الألسنة المفتوحة
 firefoxview-syncedtabs-synctabs-header = تحديث إعداداتك للمزامنة
-firefoxview-syncedtabs-synctabs-description = لرؤية علامات التبويب من أجهزة أخرى، يتعين عليك مزامنة ألسنتك المفتوحة.
+firefoxview-syncedtabs-synctabs-description = لرؤية الألسنة من أجهزة أخرى، يتعين عليك مزامنة ألسنتك المفتوحة.
 firefoxview-syncedtabs-synctabs-checkbox = السماح بمزامنة الألسنة المفتوحة
 firefoxview-syncedtabs-loading-header = جارً المزامنة
 firefoxview-syncedtabs-loading-description = عند الانتهاء، سترى أي ألسنة مفتوحة على أجهزة أخرى. تحقق مرة أخرى قريبًا.
 firefoxview-tabpickup-fxa-admin-disabled-header = لقد قامت مؤسستك بتعطيل المزامنة
-firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } غير قادر على مزامنة علامات التبويب بين الأجهزة لأن مسؤولك عطّل المزامنة.
+firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } غير قادر على مزامنة الألسنة بين الأجهزة لأن مسؤولك عطّل المزامنة.
 firefoxview-tabpickup-fxa-disabled-by-policy-description = { -brand-short-name } غير قادر على مزامنة ألسنتك بين الأجهزة لأن مؤسستك عطّلت المزامنة.
 firefoxview-tabpickup-network-offline-header = تحقَّق من اتصالك بالإنترنت
 firefoxview-tabpickup-network-offline-description = إذا كنت تستخدم جدار حماية أو وكيلًا، فتأكد من أن { -brand-short-name } لديه إذن للوصول إلى الوب.
@@ -62,6 +63,8 @@ firefoxview-tabpickup-sync-error-header = نواجه مشكلة في المزا�
 firefoxview-tabpickup-sync-error-primarybutton = حاول مجددًا
 firefoxview-tabpickup-sync-disconnected-header = فعل المزامنة للمتابعة
 firefoxview-tabpickup-sync-disconnected-primarybutton = شغّل المزامنة في الإعدادات
+firefoxview-tabpickup-password-locked-header = أدخل كلمة السر الرئيسية لعرض الألسنة
+firefoxview-tabpickup-password-locked-description = للحصول على ألسنتك، ستحتاج إلى إدخال كلمة السر الرئيسية لـ { -brand-short-name }.
 firefoxview-tabpickup-password-locked-link = اطّلع على المزيد
 firefoxview-tabpickup-password-locked-primarybutton = أدخل كلمة السر الرئيسية
 firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">اطّلع على المزيد</a>
@@ -88,6 +91,10 @@ firefoxview-collapse-button-show =
     .title = اعرض القائمة
 firefoxview-collapse-button-hide =
     .title = أخفِ القائمة
+firefoxview-overview-nav = التصفح الأخير
+    .title = التصفح الأخير
+firefoxview-overview-header = التصفح الأخير
+    .title = التصفح الأخير
 
 ## History in this context refers to browser history
 
@@ -113,6 +120,7 @@ firefoxview-recently-closed-header = الألسنة المُغلقة مؤخرً�
 
 firefoxview-synced-tabs-nav = ألسنة من أجهزة أخرى
     .title = ألسنة من أجهزة أخرى
+firefoxview-synced-tabs-header = ألسنة من أجهزة أخرى
 
 ##
 

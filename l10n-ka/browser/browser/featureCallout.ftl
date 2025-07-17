@@ -104,6 +104,14 @@ perplexity-callout-primary-label = გიპასუხებთ Perplexity
 perplexity-callout-secondary-label-1 = აცილება
 perplexity-callout-secondary-label-2 = გასაგებია
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = პაროლი შენახულია. მოდი, დავამარქაფოთ.
+fxa-adoption-passwords-subtitle = დაიცავით თქვენი პაროლები დაშიფრულად დასინქრონებით სხვადასხვა მოწყობილობაზე.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = ანგარიშის შექმნა
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = ჩანართების სათაურების ჩვენება გვერდით ზოლზე
@@ -124,6 +132,17 @@ vertical-tabs-callout-2-subtitle = ამგვარი განლაგე�
 sidebar-pins-callout-title = თვალთახედვიდან გეკარგებათ მნიშვნელოვანი ჩანართები?
 sidebar-pins-callout-subtitle = სცადეთ მათი მიმაგრება, რის შედეგადაც მუდმივად დარჩება ჩანართების რიგის სათავეში. მარჯვენა წკაპით იმ ჩანართზე, რომლის შენარჩუნებაც გსურთ, აირჩიეთ ჩანართის მიმაგრება.
 sidebar-pins-callout-cta-button = ჩანართის მიმაგრება
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = მნიშვნელოვანი ჩანართები მუდამ თან იქონიეთ
+pin-tabs-callout-1-subtitle = ჩანართი მისამაგრებლად ჩავლებით გადაიტანეთ ჩანართის ზოლზე. ანდაც მარჯვენა წკაპით აირჩიეთ ჩანართის მიმაგრება.
+pin-tabs-callout-cta-1-button = ამ ჩანართის მიმაგრება
+pin-tabs-callout-2-title = მიამაგრეთ ჩანართები, რომელთაც ხშირად სტუმრობთ
+pin-tabs-callout-2-subtitle = მისამაგრებლად ნებისმიერი ჩანართი ჩავლებით გადაიტანეთ ჩანართის ზოლზე. ანდაც მარჯვენა წკაპით აირჩიეთ ჩანართის მიმაგრება.
+pin-tabs-callout-cta-2-button = ამ ჩანართის მიმაგრება
+pin-tabs-callout-3-title = მნიშვნელოვანი საიტები მუდამ თან იქონიეთ
+pin-tabs-callout-4-title = მიამაგრეთ საიტები, რომელთაც ხშირად სტუმრობთ
 
 ## Sidebar Onboarding Strings
 

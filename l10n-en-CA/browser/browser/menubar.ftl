@@ -262,6 +262,10 @@ menu-profiles-manage-profiles =
     .label = Manage profiles
 menu-profiles-new-profile =
     .label = New profile
+# Variables:
+#  $profileName (String): the name of the users profile
+menu-profiles-current =
+    .label = { $profileName } (current)
 
 ## Tools Menu
 
@@ -271,6 +275,9 @@ menu-tools =
 menu-tools-downloads =
     .label = Downloads
     .accesskey = D
+menu-tools-extensions-and-themes =
+    .label = Extensions and Themes
+    .accesskey = E
 menu-tools-addons-and-themes =
     .label = Add-ons and Themes
     .accesskey = A

@@ -51,11 +51,20 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Gofyn i { $provider }
+genai-menu-open-generic =
+    .label = Agor Sgwrsfot AI
+# $provider (string) - name of the provider
+genai-menu-open-provider =
+    .label = Agor { $provider }
 genai-menu-remove-generic =
     .label = Tynnu'r sgwrsfot AI
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = Tynnu { $provider }
+genai-menu-remove-sidebar =
+    .label = Tynnu o'r Bar Ochr
+genai-menu-new-badge = Newydd
+genai-menu-summarize-page = Crynhoi Tudalen
 genai-input-ask-generic =
     .placeholder = Gofyn i'r sgwrsfot AI…
 # $provider (string) - name of the provider
@@ -90,6 +99,10 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Cuddio llwybr byr sgwrsfot
+genai-menu-no-provider =
+    .label = Gofyn i'r Sgwrsfot AI
+genai-menu-choose-chatbot =
+    .label = Dewis Sgwrsfot
 
 ## Chatbot header
 
@@ -113,6 +126,10 @@ genai-options-hide-shortcut =
     .label = Cuddio llwybr byr wrth ddewis testun
 genai-options-about-chatbot =
     .label = Ynghylch y sgyrsfotiau AI yn { -brand-short-name }
+
+## Chatbot footer
+
+genai-page-button-summarize = Crynhoi Tudalen
 
 ## Chatbot onboarding
 
@@ -148,6 +165,15 @@ genai-onboarding-select-primary = Dechrau sgwrsio
 genai-chatbot-contextual-title = Defnyddiwch sgwrsfot AI heb newid tabiau
 genai-chatbot-contextual-subtitle = Sgwrsio a phori ochr yn ochr pan fyddwch chi'n ychwanegu sgwrsfot AI ym mar ochr { -brand-short-name }.
 genai-chatbot-contextual-button = Dewiswch sgwrsfot
+genai-chatbot-summarize-title = Newydd! Crynhoi tudalennau gydag un clic
+genai-chatbot-summarize-button = Crynhoi tudalen
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-provider-subtitle = De-glicio ar eich sgwrsfot AI yn y bar ochr a dewis “Crynhoi Tudalen”.
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-generic-subtitle = De-glicio ar y botwm pefriog yn y bar ochr a dewis “Crynhoi Tudalen”. Y tro cyntaf, byddwch hefyd yn dewis sgwrsfot AI.
+# “Summarize page” should be consistent with the translation for the string genai-page-button-summarize
+genai-chatbot-summarize-footer-provider-subtitle = Agor eich sgwrsfot AI yn y bar ochr a dewis “Crynhoi Tudalen” ar y gwaelod.
+genai-chatbot-summarize-footer-generic-subtitle = Ychwanegu sgwrsfot AI at y bar ochr { -brand-short-name } i grynhoi tudalennau'n gyflym.
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.

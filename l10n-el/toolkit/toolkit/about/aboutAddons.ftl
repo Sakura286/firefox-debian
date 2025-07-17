@@ -233,7 +233,7 @@ shortcuts-modifier-mac = Συμπεριλάβετε Ctrl, Alt, ή ⌘
 shortcuts-modifier-other = Συμπεριλάβετε Ctrl ή Alt
 shortcuts-invalid = Άκυρος συνδυασμός
 shortcuts-letter = Πληκτρολογήστε ένα γράμμα
-shortcuts-system = Αδυναμία αντικατάστασης συντόμευσης του { -brand-short-name }
+shortcuts-system = Δεν είναι δυνατή η αντικατάσταση μιας συντόμευσης του { -brand-short-name }
 # String displayed in warning label when there is a duplicate shortcut
 shortcuts-duplicate = Διπλή συντόμευση
 # String displayed when a keyboard shortcut is already assigned to more than one add-on
@@ -325,7 +325,7 @@ discopane-intro3 =
 report-addon-button = Αναφορά
 remove-addon-button = Αφαίρεση
 # The link will always be shown after the other text.
-remove-addon-disabled-button = Δεν μπορεί να αφαιρεθεί <a data-l10n-name="link">Γιατί;</a>
+remove-addon-disabled-button = Δεν είναι δυνατή η αφαίρεση. <a data-l10n-name="link">Γιατί;</a>
 disable-addon-button = Απενεργοποίηση
 enable-addon-button = Ενεργοποίηση
 # This is used for the toggle on the extension card, it's a checkbox and this
@@ -582,10 +582,10 @@ mlmodel-pdfjs = Χρησιμοποιείται από το { -brand-short-name }
 mlmodel-smart-tab-topic-engine = Χρησιμοποιείται από το { -brand-short-name } για την πρόταση ονομάτων για τις ομάδες καρτελών σας
 mlmodel-smart-tab-embedding-engine = Χρησιμοποιείται από το { -brand-short-name } για την πρόταση καρτελών για τις ομάδες καρτελών σας
 # AI Model will be downloaded on the users device and used locally
-addon-category-mlmodel = ΤΝ συσκευής
+addon-category-mlmodel = Τοπική ΤΝ
 addon-category-mlmodel-title =
-    .title = ΤΝ συσκευής
-mlmodel-heading = Διαχείριση μοντέλων ΤΝ συσκευής
+    .title = Τοπική ΤΝ
+mlmodel-heading = Διαχείριση τοπικών μοντέλων τεχνητής νοημοσύνης
 mlmodel-description = Ορισμένες δυνατότητες και επεκτάσεις του { -brand-short-name } βασίζονται σε μοντέλα τεχνητής νοημοσύνης, τα οποία λειτουργούν τοπικά στη συσκευή σας. Αυτή η προσέγγιση προστατεύει το απόρρητό σας και, σε πολλές περιπτώσεις, βελτιώνει τις επιδόσεις. <a data-l10n-name="learn-more">Μάθετε περισσότερα</a>
 # Label for button that when clicked removed local model
 mlmodel-remove-addon-button =

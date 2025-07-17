@@ -104,6 +104,14 @@ perplexity-callout-primary-label = Demandez à Perplexity
 perplexity-callout-secondary-label-1 = Ignorer
 perplexity-callout-secondary-label-2 = J’ai compris
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Mot de passe enregistré. Maintenant, sauvegardons-le.
+fxa-adoption-passwords-subtitle = Protégez vos mots de passe en les chiffrant et en les synchronisant avec vos appareils.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Créer un compte
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Afficher le titre des onglets dans le panneau latéral
@@ -124,6 +132,15 @@ vertical-tabs-callout-2-subtitle = Cette disposition facilite le contrôle rapid
 sidebar-pins-callout-title = Vous perdez la trace de vos onglets importants ?
 sidebar-pins-callout-subtitle = Essayez de les épingler pour les conserver en haut de la liste des onglets. Effectuez un clic droit sur un onglet que vous souhaitez épingler, puis choisissez Épingler cet onglet.
 sidebar-pins-callout-cta-button = Épingler cet onglet
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Gardez les onglets importants à portée de main
+pin-tabs-callout-cta-1-button = Épingler cet onglet
+pin-tabs-callout-2-title = Épinglez les onglets que vous ouvrez le plus souvent
+pin-tabs-callout-cta-2-button = Épingler cet onglet
+pin-tabs-callout-3-title = Gardez les sites importants à portée de main
+pin-tabs-callout-4-title = Épinglez les sites que vous ouvrez le plus souvent
 
 ## Sidebar Onboarding Strings
 

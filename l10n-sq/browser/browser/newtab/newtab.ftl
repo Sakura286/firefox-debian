@@ -117,7 +117,6 @@ newtab-menu-delete-pocket = Fshije nga { -pocket-brand-name }
 newtab-menu-archive-pocket = Arkivoje në { -pocket-brand-name }
 newtab-menu-show-privacy-info = Sponsorët tanë & privatësia jonë
 newtab-menu-about-fakespot = Mvi { -fakespot-brand-name }
-newtab-menu-report-content = Njoftoni për këtë lëndë
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Bllokoje
@@ -531,6 +530,9 @@ newtab-download-mobile-highlight-body-variant-b = Vazhdoni ku e lata, kur njëko
 newtab-download-mobile-highlight-body-variant-c = E dinit se mund ta merrni { -brand-product-name } me vete kudo që gjendeni? Po ai shfletues. Në xhep.
 newtab-download-mobile-highlight-image =
     .aria-label = Kod QR për të shkarkuar { -brand-product-name } për celular
+
+## Strings for shortcuts highlight
+
 
 ## Strings for reporting ads and content
 

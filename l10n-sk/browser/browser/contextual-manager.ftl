@@ -165,6 +165,8 @@ contextual-manager-passwords-password-already-exists-error-button = Prejsť na h
 contextual-manager-passwords-update-password-success-heading =
     .heading = Heslo bolo uložené
 contextual-manager-passwords-update-password-success-button = Hotovo
+contextual-manager-passwords-update-username-success-heading =
+    .heading = Používateľské meno bolo uložené
 # Message to confirm successful removal of a password/passwords.
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-delete-password-success-heading =
@@ -213,6 +215,7 @@ contextual-manager-passwords-no-username-heading-and-message =
     .heading = Pridajte používateľské meno
     .message = Pridajte ho, aby ste sa mohli rýchlejšie prihlásiť.
 contextual-manager-passwords-add-username-button = Pridať používateľské meno
+contextual-manager-passwords-title = Heslá
 
 ## Login Form
 
@@ -275,6 +278,28 @@ contextual-manager-view-alert-heading =
     .heading = Zobraziť upozornenie
 contextual-manager-view-alert-button =
     .tooltiptext = Skontrolovať upozornenie
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-heading-2 =
+    .heading =
+        { $count ->
+            [1] Zobraziť upozornenie
+            [one] Zobraziť upozornenie
+            [few] Zobraziť upozornenia
+            [many] Zobraziť upozornenia
+           *[other] Zobraziť upozornenia
+        }
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-button-2 =
+    .tooltiptext =
+        { $count ->
+            [1] Skontrolovať upozornenie
+            [one] Skontrolovať upozornenie
+            [few] Skontrolovať upozornenia
+            [many] Skontrolovať upozornenia
+           *[other] Skontrolovať upozornenia
+        }
 contextual-manager-show-password-button =
     .aria-label = Zobraziť heslo
     .title = Zobraziť heslo

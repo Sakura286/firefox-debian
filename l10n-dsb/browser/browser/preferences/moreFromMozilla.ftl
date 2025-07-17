@@ -39,3 +39,9 @@ more-from-moz-mozilla-monitor-button = { -monitor-brand-short-name } wobstaraś
 more-from-moz-solo-title = KI { -solo-ai-brand-name }
 more-from-moz-solo-description = Napórajśo swójo websedło ned a zwěžćo swójsku domenu zadermo.
 more-from-moz-solo-button = Wopytajśo { -solo-ai-brand-name }
+
+## These strings are for the MDN card in about:preferences moreFromMozilla page
+
+more-from-moz-mdn-title = Web-dokumentacija MDN
+more-from-moz-mdn-description = Wukniśo webwuwiśe z dermotnymi, wobšyrnymi rozpokazanjami a referencami.
+more-from-moz-mdn-button = Webwuwiśe wuknuś

@@ -104,6 +104,14 @@ perplexity-callout-primary-label = Kérdezze a Perplexityt
 perplexity-callout-secondary-label-1 = Eltüntetés
 perplexity-callout-secondary-label-2 = Megértettem
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Jelszó mentve. Készítsünk róla biztonsági mentést.
+fxa-adoption-passwords-subtitle = Védje meg a jelszavait azáltal, hogy titkosítva szinkronizálja azokat az eszközeire.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Regisztráció
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Lapcímek megjelenítése az oldalsávban
@@ -124,6 +132,17 @@ vertical-tabs-callout-2-subtitle = Ez az elrendezés megkönnyíti a lapok list�
 sidebar-pins-callout-title = Nem tudja követni a fontos lapjait?
 sidebar-pins-callout-subtitle = Próbálja meg őket rögzíteni, így a laplista tetején maradnak. Kattintson jobb gombbal a rögzítendő lapra, majd válassza a Lap rögzítése menüpontot.
 sidebar-pins-callout-cta-button = Lap rögzítése
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Tartsa kéznél a fontos lapjait
+pin-tabs-callout-1-subtitle = Húzzon egy lapot a lapsáv elejére a rögzítéséhez. Vagy kattintson rá jobb gombbal, és válassza a Lap rögzítését.
+pin-tabs-callout-cta-1-button = Lap rögzítése
+pin-tabs-callout-2-title = Rögzítse a leggyakrabban látogatott lapokat
+pin-tabs-callout-2-subtitle = Egy lap rögzítéséhez húzza a lapsáv elejére. Vagy kattintson rá jobb gombbal, és válassza a Lap rögzítését.
+pin-tabs-callout-cta-2-button = Lap rögzítése
+pin-tabs-callout-3-title = Tartsa kéznél a fontos webhelyeket
+pin-tabs-callout-4-title = Rögzítse a leggyakrabban látogatott webhelyeket
 
 ## Sidebar Onboarding Strings
 

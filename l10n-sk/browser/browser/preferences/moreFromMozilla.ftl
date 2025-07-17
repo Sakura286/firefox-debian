@@ -39,3 +39,9 @@ more-from-moz-mozilla-monitor-button = Získajte { -monitor-brand-short-name }
 more-from-moz-solo-title = { -solo-ai-brand-name } AI
 more-from-moz-solo-description = Okamžite vytvorte svoju webovú stránku a pripojte svoju vlastnú doménu zadarmo.
 more-from-moz-solo-button = Vyskúšajte { -solo-ai-brand-name }
+
+## These strings are for the MDN card in about:preferences moreFromMozilla page
+
+more-from-moz-mdn-title = Webová dokumentácia MDN
+more-from-moz-mdn-description = Naučte sa vývoj webových stránok s bezplatnými a komplexnými sprievodcami a referenciami.
+more-from-moz-mdn-button = Naučte sa vývoj webových stránok

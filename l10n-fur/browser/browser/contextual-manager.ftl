@@ -32,7 +32,7 @@ contextual-manager-passwords-export-os-auth-dialog-message-macosx = espuartâ li
 contextual-manager-passwords-reveal-password-os-auth-dialog-message-win = Par visualizâ la tô password, inserìs lis tôs credenziâls di acès di Windows. Chest al jude a protezi la sigurece dai tiei accounts.
 # The MacOS string is preceded by the operating system with "Firefox is trying to ".
 # Only provide the reason that account verification is needed. Do not put a complete sentence here.
-contextual-manager-passwords-reveal-password-os-auth-dialog-message-macosx = rivelâ la password salvade
+contextual-manager-passwords-reveal-password-os-auth-dialog-message-macosx = palesâ la password salvade
 # This message can be seen when attempting to edit a login in contextual password manager on Windows.
 contextual-manager-passwords-edit-password-os-auth-dialog-message-win = Par modificâ la password, inserìs lis credenziâls di acès a Windows. Chest al jude a garantî la sigurece dai tiei accounts.
 # The MacOS string is preceded by the operating system with "Firefox is trying to ".
@@ -156,6 +156,8 @@ contextual-manager-passwords-password-already-exists-error-button = Va ae passwo
 contextual-manager-passwords-update-password-success-heading =
     .heading = Password salvade
 contextual-manager-passwords-update-password-success-button = Fat
+contextual-manager-passwords-update-username-success-heading =
+    .heading = Non utent salvât
 # Message to confirm successful removal of a password/passwords.
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-delete-password-success-heading =
@@ -202,6 +204,7 @@ contextual-manager-passwords-no-username-heading-and-message =
     .heading = Zonte un non utent
     .message = Zontânt un al sveltìs l'acès.
 contextual-manager-passwords-add-username-button = Zonte non utent
+contextual-manager-passwords-title = Passwords
 
 ## Login Form
 
@@ -264,6 +267,24 @@ contextual-manager-view-alert-heading =
     .heading = Visualize avîs
 contextual-manager-view-alert-button =
     .tooltiptext = Esamine avîs
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-heading-2 =
+    .heading =
+        { $count ->
+            [1] Visualize avîs
+            [one] Visualize avîs
+           *[other] Visualize avîs
+        }
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-button-2 =
+    .tooltiptext =
+        { $count ->
+            [1] Esamine avîs
+            [one] Esamine avîs
+           *[other] Esamine avîs
+        }
 contextual-manager-show-password-button =
     .aria-label = Mostre password
     .title = Mostre password

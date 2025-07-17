@@ -15,6 +15,8 @@ about-logging-set-log-file = Встановити файл журналу
 about-logging-set-log-modules = Встановити модулі журналу
 about-logging-start-logging = Почати журналювання
 about-logging-stop-logging = Зупинити журналювання
+about-logging-copy-as-url = Копіювати поточні налаштування як URL-адресу
+about-logging-url-copied = Налаштування журналювання скопійовано в буфер обміну як URL-адресу заданих параметрів
 about-logging-buttons-disabled = Журналювання налаштовано за допомогою змінних середовища, динамічна конфігурація недоступна.
 about-logging-some-elements-disabled = Журналювання налаштовано через URL-адресу, деякі параметри конфігурації недоступні
 about-logging-info = Інформація:
@@ -25,8 +27,10 @@ about-logging-logging-to-file = Запис у файл
 about-logging-logging-to-profiler = Запис до { -profiler-brand-name }
 about-logging-no-log-modules = Немає
 about-logging-no-log-file = Немає
-about-logging-logging-preset-selector-text = Попереднє налаштування журналювання:
+about-logging-logging-preset-selector-text = Заданий параметр журналювання:
 about-logging-with-profiler-stacks-checkbox = Увімкнути трасування стека для повідомлень журналу
+about-logging-menu =
+    .title = Розширені налаштування
 
 ## Logging presets
 
@@ -46,6 +50,8 @@ about-logging-preset-webrtc-label = WebRTC
 about-logging-preset-webrtc-description = Модулі журналу для діагностики викликів WebRTC
 about-logging-preset-webcodecs-label = WebCodecs
 about-logging-preset-webcodecs-description = Модулі журналу для діагностики проблем із декодерами та кодерами аудіо/відео WebCodecs, а також декодерами зображень
+about-logging-preset-ml-label = Машинне навчання
+about-logging-preset-ml-description = Модулі журналу для діагностики проблем з машинним навчанням
 about-logging-preset-webgpu-label = WebGPU
 about-logging-preset-webgpu-description = Зберігати журнали модулів для діагностики проблем з WebGPU
 about-logging-preset-gfx-label = Графіка
@@ -61,8 +67,8 @@ about-logging-error = Помилка:
 ##
 
 about-logging-invalid-output = Недійсне значення “{ $v }“ для ключа “{ $k }“
-about-logging-unknown-logging-preset = Невідоме попереднє налаштування журналювання “{ $v }“
-about-logging-unknown-profiler-preset = Невідоме попереднє налаштування профайлера “{ $v }“
+about-logging-unknown-logging-preset = Невідомий заданий параметр журналювання “{ $v }“
+about-logging-unknown-profiler-preset = Невідомий заданий параметр профайлера “{ $v }“
 about-logging-unknown-option = Невідомий параметр about:logging “{ $k }“
 about-logging-configuration-url-ignored = URL конфігурації проігноровано
 about-logging-file-and-profiler-override = Не можна примусово виводити файл і одночасно перевизначати параметри профайлера

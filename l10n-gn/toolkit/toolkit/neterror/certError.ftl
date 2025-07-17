@@ -21,9 +21,6 @@ cert-error-trust-symantec = Umi mboajepyre oguenohẽva GeoTrust, RapidSSL, Syma
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-trust-certificate-transparency = { -brand-short-name } ndojeroviái { $hostname } rehe ndaikatúire ohechauka ojapoha he’íva pe mboajepyre opavaveguáva rekosakã.
-# Variables:
-#   $hostname (string) - Hostname of the website with cert error.
-cert-error-revoked = Umi ñanduti rogue ohechauka heratee mboajepyre rupive. { -brand-short-name } ndojeroviái ko { $hostname } oiporu rupi mboajepyre ndoikóivape g̃uarã.
 cert-error-untrusted-default = Pe mboajepyre ndoúi peteĩ teñoiha ijeroviahávagui.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -78,6 +75,11 @@ fp-certerror-view-certificate-link = Ehecha tenda kuatia’atã
 fp-certerror-return-to-previous-page-recommended-button = Eguevi (ñemoñe’ẽmbyre)
 # This string appears after the following string: "What can you do about it?" (fp-certerror-what-can-you-do)
 fp-certerror-self-signed-what-can-you-do-body = Ndahetái. Ikatuhína iñapañuái upe tendaite ndivevoi.
+fp-certerror-self-signed-important-note = JEHAIPY TUICHAMBA’ÉVA: Eñeha’ãrõ eike ko tendápe peintranet atyguasugua rupi, IT mba’apohára ikatu oiporu kuatia’atã heraguapyjeheguíva. Ha’ekuéra oipytyvõta ha'épa añetegua.
+# This string appears after the following string: "What can you do about it?" (fp-certerror-what-can-you-do)
+# Variables:
+#   $date (Date) - Clock date.
+fp-certerror-expired-what-can-you-do-body = Aravopapaha mba’e’oka pegua oñemboheko { DATETIME($date, month: "numeric", day: "numeric", year: "numeric") } ramo. Oĩ porãramo, oiméne apañuái tekorosãgua oĩhína pe tendapevoi. Oĩvaíramo, ikatu emoambue apopyvusu mba’e’oka ñembohekohápe.
 # Variables:
 #   $error (string) - NSS error code string that specifies type of cert error. e.g. unknown issuer, invalid cert, etc.
 fp-cert-error-code = Ayvu jejavy: { $error }
@@ -91,6 +93,9 @@ fp-learn-more-about-time-related-errors = Eikuaave mba’éichapa emoĩporãta j
 ## Variables:
 ##   $hostname (string) - Hostname of the website with cert error.
 
+cert-error-revoked-certificate = { -brand-short-name } ojoko nde jeike ko tendápe upe kuatia’atã oñeme’ẽva { $hostname }-pe oñemboguevíma ha mavave ndojeroviavéima hese.
+cert-error-bad-signature = { -brand-short-name } ojoko nde jeike ko tendápe pe kuatia’atã ñemboheraguapy oñeme’ẽva { $hostname }-pe g̃uarã ndoikói.
+cert-error-key-pinning-failure = { -brand-short-name } ojoko nde jeike ko tendápe upe kuatia’atã oñeme’ẽva { $hostname }-pe g̃uarã oiporu rupi ñe’ẽñemi iñambuéva oñeha’ãrõvagui.
 cert-error-bad-der = { -brand-short-name } ojoko nde jeike ko tendápe ndojejapóigui hekopete pe kuatia’atã oñeme’ẽva { $hostname }-pe g̃uarã.
 cert-error-cert-not-in-name-space = { -brand-short-name } ojoko nde jeike ko tendápe ndojejapóigui hekopete pe kuatia’atã oñeme’ẽva { $hostname }-pe g̃uarã ndohapykuehói téra jejoko pe kuatia’atã ome’ẽva’ekue.
 cert-error-inadequate-cert-type = { -brand-short-name } ojoko nde jeike ko tendápe ndojejapóigui hekopete kuatia’atã oñeme’ẽva { $hostname }-pe g̃uarã ndoiporukuaái ñanduti apopyvusu.
@@ -98,6 +103,10 @@ cert-error-path-len-constraint-invalid = { -brand-short-name } ojoko nde jeike k
 cert-error-invalid-key = { -brand-short-name } ojoko nde jeike ko tendápe ndojejapóigui hekopete kuatia’atã oñeme’ẽva { $hostname }-pe orekóre ñe’ẽñemi oiko’ỹva. Ikatúre, michĩeterei hekorosã hag̃ua.
 cert-error-unknown-critical-extension = { -brand-short-name } ojoko nde jeike ko tendápe ndojejapóigui hekopete pe kuatia’atã oñeme’ẽva { $hostname }-pe oreko jepysokue vai ndojokupytýiva.
 cert-error-extension-value-invalid = { -brand-short-name } ojoko nde jeike ko tendápe ndojejapóigui hekopete pe kuatia’atã oñeme’ẽva { $hostname }-pe oreko jepysokue oiko’ỹva.
+cert-error-untrusted-issuer = { -brand-short-name } ojoko nde jeike ko tendápe upe kuatia’atã oñeme’ẽva { $hostname }-pe g̃uarã oguenohẽkuri mburuvicha kuatia’atã omoheñóiva ndojejeroviavéima hese.
+cert-error-untrusted-cert = { -brand-short-name } ojoko nde jeike ko tendápe upe kuatia’atã oñeme’ẽva { $hostname }-pe oñembokurusu rehe hekorosã’ỹvaramo.
+cert-error-invalid-integer-encoding = { -brand-short-name } ojoko nde jeike ko tendápe upe kuatia’atã oñeme’ẽva { $hostname }-pe g̃uarã oguereko rehe ñembopapapy oiko’ỹva. Ko’ãva ikatu oiko oguerekóramo papapy syryry mbotovéva, RSA ayvu mbotovéva ra’ãha ha mbopapapy ipukuetereíva oikotevẽ’ỹre.
+cert-error-unsupported-keyalg = { -brand-short-name } ojoko nde jeike ko tendápe upe kuatia’atã oñeme’ẽva { $hostname }-pe g̃uarã oguereko rupi ñe’ẽñemi ojokupyty’ỹva.
 cert-error-issuer-no-longer-trusted = { -brand-short-name } ojoko nde jeike ko tendápe ndojejapóigui hekopete pe kuatia’atã oñeme’ẽva { $hostname }-pe g̃uarã ndaha’evéima jeroviaha.
 cert-error-signature-algorithm-mismatch = { -brand-short-name } ojoko nde jeike ko tendápe algoritmo teraguapyha kuatia’atã oñeme’ẽva { $hostname }-pe g̃uarã ndojokupytýi rehe pe algoritmo teraguapyha kora rehe.
 
@@ -158,4 +167,5 @@ fp-certerror-hide-advanced-button = Eñomi opapotáva
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
 
 fp-certerror-override-exception-button = Ejapo { $hostname } ndive (ivaikuaa)
+fp-certerror-intro = { -brand-short-name } ohecha apañuái tekorosãgua ivaikuaáva <strong>{ $hostname }</strong> ndive. Oĩrõ oñembohasáva tenda rendaguépe ikatuhína omonda marandu kuatia’atã ñemurãgui, ñe’ẽñemi térã ñanduti veve.
 fp-certerror-expired-into = { -brand-short-name } ohechakuaa tekorosã apañuái <strong>{ $hostname }</strong> ndive. Térã tenda noñembohekoporãi térã mba’e’oka aravopapaha oñemohenda arange/aravo oĩvaívape.

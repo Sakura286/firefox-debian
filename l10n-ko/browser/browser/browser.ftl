@@ -363,6 +363,7 @@ quickactions-downloads2 = 다운로드 보기
 quickactions-cmd-downloads = 다운로드, downloads
 # Opens about:addons page in the extensions section
 quickactions-extensions = 확장 기능 관리
+quickactions-cmd-extensions2 = extensions, addons, add-ons, 확장 기능, 부가 기능
 quickactions-cmd-extensions = 확장 기능, extensions
 # Opens Firefox View
 quickactions-firefoxview = { -firefoxview-brand-name } 열기
@@ -410,6 +411,10 @@ quickactions-cmd-settings2 = settings, preferences, options, manage, 설정, 옵
 quickactions-cmd-settings = 설정, 옵션, settings, preferences, options
 # Opens about:addons page in the themes section
 quickactions-themes = 테마 관리
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-themes2 = themes, add-ons, addons, 테마, 부가 기능
 quickactions-cmd-themes = 테마, themes
 # Opens a SUMO article explaining how to update the browser
 quickactions-update = { -brand-short-name } 업데이트
@@ -607,6 +612,10 @@ urlbar-search-mode-indicator-close =
 # engine is unknown.
 urlbar-placeholder =
     .placeholder = 검색어 또는 주소 입력
+# This placeholder is used when not in search mode and searching in the urlbar
+# is disabled via the keyword.enabled pref.
+urlbar-placeholder-keyword-disabled =
+    .placeholder = 주소 입력
 # This placeholder is used in search mode with search engines that search the
 # entire web.
 # Variables
@@ -744,11 +753,32 @@ urlbar-result-action-calculator-result-decimal = = { NUMBER($result, maximumSign
 #   $temperature (number) - The temperature value
 #   $unit (String) - The unit for the temperature, either "C" or "F"
 #   $city (String) - The name of the city the weather data is for
-#   $region (String) - The name of the city's region. Depending on the user's
-#       location in relation to the city, this may be the name or abbreviation
-#       of one of the city's administrative divisions like a province or state,
-#       or it may be the name of the city's country.
+#   $region (String) - The name of the city's region or country. Depending on
+#       the user's location in relation to the city, this may be the name or
+#       abbreviation of one of the city's administrative divisions like a
+#       province or state, or it may be the name of the city's country.
 urlbar-result-weather-title = <strong>{ $temperature }°{ $unit }</strong> - { $region }, { $city }
+# The title of a weather suggestion in the urlbar including a region and
+# country. The temperature and unit substring should be inside a <strong> tag.
+# If the temperature and unit are not adjacent in the localization, it's OK to
+# include only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+#   $region (String) - The name or abbreviation of one of the city's
+#       administrative divisions like a province or state.
+#   $country (String) - The name of the city's country.
+urlbar-result-weather-title-with-country = <strong>{ $temperature }°{ $unit }</strong> - { $country }, { $region }, { $city }
+# The title of a weather suggestion in the urlbar only including the city. The
+# temperature and unit substring should be inside a <strong> tag. If the
+# temperature and unit are not adjacent in the localization, it's OK to include
+# only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</strong> - { $city }
 # Shows the name of the provider of weather data in a weather suggestion in the
 # urlbar.
 # Variables:
@@ -782,6 +812,8 @@ urlbar-searchmode-actions =
     .label = 작업
 urlbar-searchmode-exit-button =
     .tooltiptext = 닫기
+urlbar-searchmode-default =
+    .tooltiptext = 기본 검색 엔진
 # Label shown on the top of Searchmode Switcher popup. After this label, the
 # available search engines will be listed.
 urlbar-searchmode-popup-description = 이번만 검색:
@@ -1086,6 +1118,8 @@ navbar-accessible =
     .aria-label = 탐색
 navbar-downloads =
     .label = 다운로드
+navbar-overflow-2 =
+    .tooltiptext = 도구 더보기
 navbar-overflow =
     .tooltiptext = 도구 더보기…
 # Variables:
@@ -1275,5 +1309,6 @@ file-picker-crashed-show-in-folder =
 ## Onboarding Finish Setup checklist
 
 onboarding-checklist-button-label = 설정 완료
-onboarding-finish-setup-button-label =
+onboarding-aw-finish-setup-button =
     .label = 설정 완료
+    .tooltiptext = { -brand-short-name } 설정 완료

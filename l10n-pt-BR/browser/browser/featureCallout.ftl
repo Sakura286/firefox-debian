@@ -104,6 +104,14 @@ perplexity-callout-primary-label = Pergunte ao Perplexity
 perplexity-callout-secondary-label-1 = Descartar
 perplexity-callout-secondary-label-2 = Entendi
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Senha salva. Vamos fazer uma cópia de segurança.
+fxa-adoption-passwords-subtitle = Proteja suas senhas, sincronizando com seus dispositivos usando criptografia.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Criar uma conta
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Mostrar títulos de abas no painel lateral
@@ -124,6 +132,17 @@ vertical-tabs-callout-2-subtitle = Esse layout facilita examinar rapidamente a l
 sidebar-pins-callout-title = Está difícil encontrar suas abas mais importantes?
 sidebar-pins-callout-subtitle = Experimente fixar, mantendo no topo da lista de abas. Clique com o botão direito em uma aba e escolha Fixar aba.
 sidebar-pins-callout-cta-button = Fixar aba
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Tenha acesso rápido a abas importantes
+pin-tabs-callout-1-subtitle = Arraste uma aba para o início da barra de abas para fixar. Ou clique com o botão direito e escolha 'Fixar aba'.
+pin-tabs-callout-cta-1-button = Fixar esta aba
+pin-tabs-callout-2-title = Fixe abas que você mais visita
+pin-tabs-callout-2-subtitle = Para fixar qualquer aba, arraste para o início da barra de abas. Ou clique com o botão direito e escolha  'Fixar aba'.
+pin-tabs-callout-cta-2-button = Fixar esta aba
+pin-tabs-callout-3-title = Tenha acesso rápido a sites importantes
+pin-tabs-callout-4-title = Fixe os sites que você mais visita
 
 ## Sidebar Onboarding Strings
 

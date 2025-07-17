@@ -104,6 +104,14 @@ perplexity-callout-primary-label = Gofynnwch i Perplexity
 perplexity-callout-secondary-label-1 = Cau
 perplexity-callout-secondary-label-2 = Iawn
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Cyfrinair wedi'i gadw. Gadewch i ni wneud copi wrth gefn
+fxa-adoption-passwords-subtitle = Diogelwch eich cyfrineiriau trwy eu cydweddu â'ch dyfeisiau gydag amgryptio.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Ymuno
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Dangos teitlau tabiau yn y bar ochr
@@ -124,6 +132,17 @@ vertical-tabs-callout-2-subtitle = Mae'r cynllun hwn yn ei gwneud hi'n hawdd sga
 sidebar-pins-callout-title = Colli golwg ar eich tabiau pwysig?
 sidebar-pins-callout-subtitle = Ceisiwch eu pinio, sy'n eu cadw ar frig eich rhestr o dabiau. De-gliciwch ar dab i'w binio, yna dewis Pinio Tab.
 sidebar-pins-callout-cta-button = Pinio Tab
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Cadwch dabiau pwysig o fewn cyrraedd
+pin-tabs-callout-1-subtitle = Llusgwch dab i ddechrau'r stribed tab i'w binio. Neu de-gliciwch a dewis Pinio Tab.
+pin-tabs-callout-cta-1-button = Pinio'r tab hwn
+pin-tabs-callout-2-title = Pinio'r tabiau rydych chi'n ymweld â nhw fwyaf
+pin-tabs-callout-2-subtitle = I binio unrhyw dab, llusgwch ef i ddechrau'r stribed tab. Neu de-gliciwch a dewis Pinio Tab.
+pin-tabs-callout-cta-2-button = Pinio'r tab hwn
+pin-tabs-callout-3-title = Cadw gwefannau pwysig o fewn cyrraedd
+pin-tabs-callout-4-title = Pinio'r tabiau rydych chi'n ymweld â nhw fwyaf
 
 ## Sidebar Onboarding Strings
 

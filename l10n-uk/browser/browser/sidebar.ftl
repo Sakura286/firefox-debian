@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = Чат-бот з ШІ
-menu-view-review-checker =
-    .label = Засіб перевірки відгуків
 menu-view-contextual-password-manager =
     .label = Паролі
 sidebar-options-menu-button =
@@ -23,6 +21,11 @@ sidebar-history-date-this-month =
     .heading = { DATETIME($date, dateStyle: "full") }
 sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+sidebar-history-site-localhost =
+    .heading = (локальні файли)
 sidebar-history-delete =
     .title = Видалити з історії
 sidebar-history-clear =
@@ -65,6 +68,7 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Розгортати бічну панель при наведенні
+sidebar-manage-extensions = Керувати розширеннями
 
 ## Labels for sidebar context menu items
 
@@ -98,6 +102,10 @@ sidebar-context-menu-customize-sidebar =
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Закрити вкладку на { $deviceName }
+sidebar-context-menu-remove-extension2 =
+    .label = Вилучити з { -brand-short-name }
+sidebar-context-menu-unpin-extension =
+    .label = Вилучити з бічної панелі
 
 ## Labels for sidebar history context menu items
 
@@ -105,6 +113,8 @@ sidebar-history-context-menu-delete-page-2 =
     .label = Видалити сторінку з історії
 sidebar-history-context-menu-bookmark-page =
     .label = Додати сторінку до закладок…
+sidebar-history-context-menu-delete-pages =
+    .label = Видалити сторінки з історії
 
 ## Labels for sidebar menu items.
 
@@ -118,10 +128,10 @@ sidebar-menu-bookmarks-label =
     .label = Закладки
 sidebar-menu-customize-label =
     .label = Налаштувати бічну панель
-sidebar-menu-review-checker-label =
-    .label = Засіб перевірки відгуків
 sidebar-menu-contextual-password-manager-label =
     .label = Паролі
+sidebar-menu-more-tools-label =
+    .label = Інші інструменти
 
 ## Tooltips for sidebar menu items.
 

@@ -104,6 +104,14 @@ perplexity-callout-primary-label = Perplexity fragen
 perplexity-callout-secondary-label-1 = Verwerfen
 perplexity-callout-secondary-label-2 = Verstanden
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Passwort gespeichert. Jetzt sichern wir es.
+fxa-adoption-passwords-subtitle = Schützen Sie Ihre Passwörter, indem Sie diese verschlüsselt mit Ihren Geräten synchronisieren.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Registrieren
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Tab-Titel in der Sidebar anzeigen
@@ -124,6 +132,17 @@ vertical-tabs-callout-2-subtitle = Dieses Layout erleichtert das schnelle Scanne
 sidebar-pins-callout-title = Verlieren Sie die Übersicht über Ihre wichtigen Tabs?
 sidebar-pins-callout-subtitle = Versuchen Sie, die Tabs anzuheften, damit sie weiter oben in der Liste Ihrer Tabs angezeigt werden. Klicken Sie mit der rechten Maustaste auf den Tab, den Sie anheften möchten, und wählen Sie dann "Tab anheften".
 sidebar-pins-callout-cta-button = Tab anheften
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Halten Sie wichtige Tabs griffbereit
+pin-tabs-callout-1-subtitle = Ziehen Sie einen Tab an den Anfang der Tab-Leiste, um ihn anzuheften. Oder klicken Sie mit der rechten Maustaste und wählen Sie Tab anheften.
+pin-tabs-callout-cta-1-button = Diesen Tab anheften
+pin-tabs-callout-2-title = Heften Sie die Tabs an, die Sie am häufigsten besuchen
+pin-tabs-callout-2-subtitle = Um einen Tab anzuheften, ziehen Sie ihn an den Anfang der Tab-Leiste. Oder klicken Sie mit der rechten Maustaste und wählen Sie Tab anheften.
+pin-tabs-callout-cta-2-button = Diesen Tab anheften
+pin-tabs-callout-3-title = Halten Sie wichtige Webseiten griffbereit
+pin-tabs-callout-4-title = Heften Sie die Websites an, die Sie am häufigsten besuchen
 
 ## Sidebar Onboarding Strings
 

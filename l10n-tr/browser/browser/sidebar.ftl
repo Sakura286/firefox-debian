@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = Yapay zekâ sohbet botu
-menu-view-review-checker =
-    .label = Değerlendirme kontrolcüsü
 menu-view-contextual-password-manager =
     .label = Parolalar
 sidebar-options-menu-button =
@@ -70,6 +68,7 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Üzerine gelince kenar çubuğunu genişlet
+sidebar-manage-extensions = Uzantıları yönet
 
 ## Labels for sidebar context menu items
 
@@ -103,6 +102,10 @@ sidebar-context-menu-customize-sidebar =
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = { $deviceName } cihazındaki sekmeyi kapat
+sidebar-context-menu-remove-extension2 =
+    .label = { -brand-short-name } tarayıcısından kaldır
+sidebar-context-menu-unpin-extension =
+    .label = Kenar çubuğundan kaldır
 
 ## Labels for sidebar history context menu items
 
@@ -125,10 +128,10 @@ sidebar-menu-bookmarks-label =
     .label = Yer imleri
 sidebar-menu-customize-label =
     .label = Kenar çubuğunu özelleştir
-sidebar-menu-review-checker-label =
-    .label = Değerlendirme kontrolcüsü
 sidebar-menu-contextual-password-manager-label =
     .label = Parolalar
+sidebar-menu-more-tools-label =
+    .label = Daha fazla araç
 
 ## Tooltips for sidebar menu items.
 

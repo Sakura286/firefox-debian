@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = Чат-боти зеҳни сунъӣ «AI»
-menu-view-review-checker =
-    .label = Абзори тафтиши тақризҳо
 menu-view-contextual-password-manager =
     .label = Ниҳонвожаҳо
 sidebar-options-menu-button =
@@ -70,6 +68,7 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Баркушодани навори ҷонибӣ ҳангоми гузоштани нишондиҳандаи муш ба болои он
+sidebar-manage-extensions = Идоракунии васеъшавиҳо
 
 ## Labels for sidebar context menu items
 
@@ -103,6 +102,10 @@ sidebar-context-menu-customize-sidebar =
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Пӯшидани варақа дар «{ $deviceName }»
+sidebar-context-menu-remove-extension2 =
+    .label = Тоза кардан аз «{ -brand-short-name }»
+sidebar-context-menu-unpin-extension =
+    .label = Тоза кардан аз навори ҷонибӣ
 
 ## Labels for sidebar history context menu items
 
@@ -125,10 +128,10 @@ sidebar-menu-bookmarks-label =
     .label = Хатбаракҳо
 sidebar-menu-customize-label =
     .label = Фармоишдиҳии навори ҷонибӣ
-sidebar-menu-review-checker-label =
-    .label = Абзори тафтиши тақризҳо
 sidebar-menu-contextual-password-manager-label =
     .label = Ниҳонвожаҳо
+sidebar-menu-more-tools-label =
+    .label = Абзорҳои бештар
 
 ## Tooltips for sidebar menu items.
 

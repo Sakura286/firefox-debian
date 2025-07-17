@@ -166,6 +166,9 @@ profiler-popup-capture-shortcut =
         [macos] ⌃⇧2
        *[other] Ctrl+Maiusc+2
     }
+profiler-button-dropmarker =
+    .label = Apri pannello del profiler
+    .tooltiptext = Apri pannello del profiler
 
 ## Profiler presets
 ## They are shown in the popup's select box.
@@ -192,6 +195,9 @@ profiler-popup-presets-graphics-label =
 profiler-popup-presets-media-description2 = Preset per la diagnosi di problemi audio e video in { -brand-shorter-name }.
 profiler-popup-presets-media-label =
     .label = Multimediale
+profiler-popup-presets-ml-description = Preset per la diagnosi di problemi relativi a machine learning in { -brand-shorter-name }.
+profiler-popup-presets-ml-label =
+    .label = Machine learning
 profiler-popup-presets-networking-description = Preset per la diagnosi di problemi di rete in { -brand-shorter-name }.
 profiler-popup-presets-networking-label =
     .label = Rete

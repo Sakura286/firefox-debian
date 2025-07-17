@@ -155,6 +155,8 @@ contextual-manager-passwords-password-already-exists-error-button = Перейт
 contextual-manager-passwords-update-password-success-heading =
     .heading = Пароль збережено
 contextual-manager-passwords-update-password-success-button = Готово
+contextual-manager-passwords-update-username-success-heading =
+    .heading = Ім'я користувача збережено
 # Message to confirm successful removal of a password/passwords.
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-delete-password-success-heading =
@@ -202,6 +204,7 @@ contextual-manager-passwords-no-username-heading-and-message =
     .heading = Додайте ім'я користувача
     .message = Додайте ім'я користувача, щоб швидше виконувати вхід.
 contextual-manager-passwords-add-username-button = Додати ім'я користувача
+contextual-manager-passwords-title = Паролі
 
 ## Login Form
 
@@ -264,6 +267,24 @@ contextual-manager-view-alert-heading =
     .heading = Переглянути попередження
 contextual-manager-view-alert-button =
     .tooltiptext = Попередження щодо перевірки
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-heading-2 =
+    .heading =
+        { $count ->
+            [one] Переглянути попередження
+            [few] Переглянути $count попередження
+           *[many] Переглянути $count попереджень
+        }
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-button-2 =
+    .tooltiptext =
+        { $count ->
+            [one] Переглянути попередження
+            [few] Переглянути $count попередження
+           *[many] Переглянути $count попереджень
+        }
 contextual-manager-show-password-button =
     .aria-label = Показати пароль
     .title = Показати пароль

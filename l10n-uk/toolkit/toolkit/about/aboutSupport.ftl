@@ -142,7 +142,7 @@ a11y-force-disabled = Блокувати можливості доступнос
 a11y-handler-used = Використовується обробник доступності
 a11y-instantiator = Виконуваний файл доступності
 library-version-title = Версії бібліотек
-copy-text-to-clipboard-label = Копіювати текст у буфер
+copy-text-to-clipboard-label = Копіювати текст у буфер обміну
 copy-raw-data-to-clipboard-label = Копіювати необроблені дані в буфер
 sandbox-title = Пісочниця
 sandbox-sys-call-log-title = Відхилені системні виклики
@@ -188,6 +188,8 @@ media-capabilities-enumerate = Перерахувати базу даних
 
 media-codec-support-sw-decoding = Програмне декодування
 media-codec-support-hw-decoding = Апаратне декодування
+media-codec-support-sw-encoding = Програмне кодування
+media-codec-support-hw-encoding = Апаратне кодування
 media-codec-support-codec-name = Назва кодека
 media-codec-support-supported = Підтримується
 media-codec-support-unsupported = Не підтримується

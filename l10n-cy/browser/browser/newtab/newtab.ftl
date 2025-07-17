@@ -8,6 +8,9 @@
 newtab-page-title = Tab Newydd
 newtab-settings-button =
     .title = Cyfaddasu eich tudalen Tab Newydd
+newtab-customize-panel-icon-button =
+    .title = Cyfaddasu’r dudalen hon
+newtab-customize-panel-icon-button-label = Cyfaddasu
 newtab-personalize-settings-icon-label =
     .title = Personoli Tab Newydd
     .aria-label = Gosodiadau
@@ -119,7 +122,6 @@ newtab-menu-show-privacy-info = Ein noddwyr a'ch preifatrwydd
 newtab-menu-about-fakespot = Ynghylch { -fakespot-brand-name }
 # Report is a verb (i.e. report issue with the content).
 newtab-menu-report = Adrodd
-newtab-menu-report-content = Adrodd am y cynnwys hwn
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Rhwystro
@@ -507,6 +509,9 @@ newtab-topic-selection-button-pick-interests = Dewiswch eich diddordebau
 newtab-section-follow-button = Dilyn
 newtab-section-following-button = Yn dilyn
 newtab-section-unfollow-button = Dad-ddilyn
+# A modal may appear next to the Follow button, directing users to try out the feature
+newtab-section-follow-highlight-title = Mireinio'ch ffrwd
+newtab-section-follow-highlight-subtitle = Dilynwch eich diddordebau i weld mwy o'r hyn rydych yn ei hoffi.
 
 ## Button to block/unblock listed topics
 ## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
@@ -549,6 +554,11 @@ newtab-download-mobile-highlight-body-variant-c = Oeddech chi'n gwybod y gallwch
 newtab-download-mobile-highlight-image =
     .aria-label = Cod QR i lwytho { -brand-product-name } i lawr ar gyfer ffôn symudol
 
+## Strings for shortcuts highlight
+
+newtab-shortcuts-highlight-title = Eich ffefrynnau ar flaenau eich bysedd
+newtab-shortcuts-highlight-subtitle = Ychwanegwch lwybr byr i gadw'ch hoff wefannau un clic i ffwrdd.
+
 ## Strings for reporting ads and content
 
 newtab-report-content-why-reporting-this =
@@ -582,3 +592,5 @@ newtab-trending-searches-hide-trending =
     .title = Cuddio'r tuedd chwilio
 newtab-trending-searches-learn-more = Dysgu rhagor
 newtab-trending-searches-dismiss = Cuddio'r tuedd chwilio
+# "Trending searches refers to popular searches from search engines
+newtab-trending-searches-title = Tueddiadau chwilio

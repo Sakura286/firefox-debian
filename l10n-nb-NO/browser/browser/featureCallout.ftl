@@ -104,6 +104,14 @@ perplexity-callout-primary-label = Spør Perplexity
 perplexity-callout-secondary-label-1 = Ignorer
 perplexity-callout-secondary-label-2 = Jeg forstår
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Passordet er lagret. La oss sikkerhetskopiere det.
+fxa-adoption-passwords-subtitle = Beskytt passordene dine ved å synkronisere dem med enhetene dine med kryptering.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Registrer deg
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Vis fanetitler i sidestolpen
@@ -124,6 +132,17 @@ vertical-tabs-callout-2-subtitle = Denne måten å vise faner på gjør det lett
 sidebar-pins-callout-title = Mister du oversikten over viktige faner?
 sidebar-pins-callout-subtitle = Prøv å feste dem, noe som holder dem øverst på listen over faner. Høyreklikk på en fane du vil feste, og velg Fest fane.
 sidebar-pins-callout-cta-button = Fest fane
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Hold viktige faner innen rekkevidde
+pin-tabs-callout-1-subtitle = Dra en fane til starten av fanestripen for å feste den. Eller høyreklikk og velg Fest fane.
+pin-tabs-callout-cta-1-button = Fest denne fanen
+pin-tabs-callout-2-title = Fest faner du besøker oftest
+pin-tabs-callout-2-subtitle = For å feste en fane, dra den til starten av fanestripen. Eller høyreklikk og velg Fest fane.
+pin-tabs-callout-cta-2-button = Fest denne fanen
+pin-tabs-callout-3-title = Hold viktige nettsteder innen rekkevidde
+pin-tabs-callout-4-title = Fest nettsteder du besøker oftest
 
 ## Sidebar Onboarding Strings
 

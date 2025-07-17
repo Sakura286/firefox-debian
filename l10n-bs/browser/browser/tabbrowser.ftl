@@ -52,6 +52,45 @@ tabbrowser-close-tabs-tooltip =
 ## Variables:
 ##   $tabCount (Number): The number of tabs that will be affected.
 
+# Variables:
+#   $shortcut (String): The keyboard shortcut for "Mute tab".
+tabbrowser-mute-tab-audio-tooltip =
+    .label =
+        { $tabCount ->
+            [one] Isključi zvuk na tabu ({ $shortcut })
+            [few] Isključi zvuk na { $tabCount } taba ({ $shortcut })
+           *[other] Isključi zvuk na { $tabCount } tabova ({ $shortcut })
+        }
+# Variables:
+#   $shortcut (String): The keyboard shortcut for "Unmute tab".
+tabbrowser-unmute-tab-audio-tooltip =
+    .label =
+        { $tabCount ->
+            [one] Uključi zvuk na tabu ({ $shortcut })
+            [few] Uključi zvuk na { $tabCount } taba ({ $shortcut })
+           *[other] Uključi zvuk na { $tabCount } tabova ({ $shortcut })
+        }
+tabbrowser-mute-tab-audio-background-tooltip =
+    .label =
+        { $tabCount ->
+            [one] Isključi zvuk na tabu
+            [few] Isključi zvuk na { $tabCount } tabova
+           *[other] Isključi zvuk na { $tabCount } tabova
+        }
+tabbrowser-unmute-tab-audio-background-tooltip =
+    .label =
+        { $tabCount ->
+            [one] Uključi zvuk na tabu
+            [few] Uključi zvuk na { $tabCount } tabova
+           *[other] Uključi zvuk na { $tabCount } tabova
+        }
+tabbrowser-unblock-tab-audio-tooltip =
+    .label =
+        { $tabCount ->
+            [one] Reproduciraj tab
+            [few] Reproduciraj { $tabCount } taba
+           *[other] Reproduciraj { $tabCount } taba
+        }
 
 ## Tooltips for tab audio control
 
@@ -123,6 +162,14 @@ tabbrowser-confirm-close-tab-only-button = Zatvori trenutni tab
 ## Confirmation dialog when opening multiple tabs simultaneously
 
 tabbrowser-confirm-open-multiple-tabs-title = Potvrdi otvaranje
+# Variables:
+#   $tabCount (Number): The number of tabs that will be opened.
+tabbrowser-confirm-open-multiple-tabs-message =
+    { $tabCount ->
+        [one] Upravo ćete otvoriti 1 tab. Ovo može usporiti { -brand-short-name } dok se stranice učitavaju. Jeste li sigurni da želite nastaviti?
+        [few] Upravo ćete otvoriti { $tabCount } taba. Ovo može usporiti { -brand-short-name } dok se stranice učitavaju. Jeste li sigurni da želite nastaviti?
+       *[other] Upravo ćete otvoriti { $tabCount } tabova. Ovo može usporiti { -brand-short-name } dok se stranice učitavaju. Jeste li sigurni da želite nastaviti?
+    }
 tabbrowser-confirm-open-multiple-tabs-button = Otvori tabove
 tabbrowser-confirm-open-multiple-tabs-checkbox = Upozori me kada otvaranje više tabova može usporiti { -brand-short-name }
 
@@ -210,6 +257,24 @@ tab-group-editor-color-selector2-blue = Plava
     .title = Plava
 tab-group-editor-color-selector2-purple = Ljubičasta
     .title = Ljubičasta
+tab-group-editor-color-selector2-cyan = Cijan
+    .title = Cijan
+tab-group-editor-color-selector2-orange = Narandžasta
+    .title = Narandžasta
+tab-group-editor-color-selector2-yellow = Žuta
+    .title = Žuta
+tab-group-editor-color-selector2-pink = Roza
+    .title = Roza
+tab-group-editor-color-selector2-green = Zelena
+    .title = Zelena
+tab-group-editor-color-selector2-gray = Siva
+    .title = Siva
+tab-group-editor-color-selector2-red = Crvena
+    .title = Crvena
+# Variables:
+#  $tabGroupName (String): The name of the tab group. Defaults to the value
+#                          of tab-group-name-default.
+tab-group-description = { $tabGroupName } — Grupa tabova
 tab-context-unnamed-group =
     .label = Neimenovana grupa
 tab-group-name-default = Neimenovana grupa
@@ -235,6 +300,8 @@ tab-context-move-tab-to-group =
            *[other] Dodaj tabova u grupu
         }
     .accesskey = G
+tab-context-move-tab-to-group-saved-groups =
+    .label = Zatvorene grupe
 tab-group-editor-action-new-tab =
     .label = Novi tab u grupi
 tab-group-editor-action-new-window =
@@ -245,6 +312,44 @@ tab-group-editor-action-ungroup =
     .label = Razgrupiraj tabove
 tab-group-editor-action-delete =
     .label = Izbriši grupu
+tab-group-editor-done =
+    .label = Gotovo
+    .accessKey = D
+tab-context-reopen-tab-group =
+    .label = Ponovo otvori grupu tabova
+# Variables:
+#  $groupCount (Number): the number of tab groups that are affected by the action.
+tab-context-ungroup-tab =
+    .label =
+        { $groupCount ->
+            [1] Ukloni iz grupe
+            [one] Ukloni iz grupe
+            [few] Ukloni iz grupa
+           *[other] Ukloni iz grupa
+        }
+    .accesskey = R
 
 ## Open/saved tab group context menu
 
+# For a tab group open in any window, clicking this will create a new
+# window and move this tab group to that new window.
+tab-group-context-move-to-new-window =
+    .label = Premjesti grupu u novi prozor
+# For a tab group open in a different window from the one that the
+# user is using to access the tab group menu, move that tab group into the
+# user's current window.
+tab-group-context-move-to-this-window =
+    .label = Premjesti grupu u ovaj prozor
+# For a tab group that is open in any window, close the tab group and
+# do not save it. For a tab group that is closed but saved by the user, clicking
+# this will forget the saved tab group.
+tab-group-context-delete =
+    .label = Izbriši grupu
+# For a saved tab group that is not open in any window, open the tab group
+# in the user's current window.
+tab-group-context-open-saved-group-in-this-window =
+    .label = Otvori grupu u ovom prozoru
+# For a saved tab group that is not open in any window, create a new window and
+# open the tab group in that window.
+tab-group-context-open-saved-group-in-new-window =
+    .label = Otvori grupu u novom prozoru

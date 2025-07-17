@@ -51,11 +51,20 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Аз «{ $provider }» пурсед
+genai-menu-open-generic =
+    .label = Кушодани чат-боти зеҳни сунъӣ «AI»
+# $provider (string) - name of the provider
+genai-menu-open-provider =
+    .label = Кушодани «{ $provider }»
 genai-menu-remove-generic =
     .label = Тоза кардани чат-боти зеҳни сунъӣ «AI»
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = Тоза кардани «{ $provider }»
+genai-menu-remove-sidebar =
+    .label = Тоза кардан аз навори ҷонибӣ
+genai-menu-new-badge = Нав
+genai-menu-summarize-page = Баровардани хулоса дар бораи ин саҳифа
 genai-input-ask-generic =
     .placeholder = Аз чат-боти зеҳни сунъӣ «AI» пурсед…
 # $provider (string) - name of the provider
@@ -80,6 +89,10 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Пинҳон кардани миёнбури чат-бот
+genai-menu-no-provider =
+    .label = Аз чат-боти зеҳни сунъӣ «AI» пурсед
+genai-menu-choose-chatbot =
+    .label = Интихоби чат-боти зеҳни сунъӣ «AI»
 
 ## Chatbot header
 
@@ -103,6 +116,10 @@ genai-options-hide-shortcut =
     .label = Пинҳон кардани миёнбур ҳангоми интихоби матн
 genai-options-about-chatbot =
     .label = Дар бораи чат-ботҳои зеҳни сунъӣ «AI» дар «{ -brand-short-name }»
+
+## Chatbot footer
+
+genai-page-button-summarize = Баровардани хулоса дар бораи ин саҳифа
 
 ## Chatbot onboarding
 
@@ -138,6 +155,15 @@ genai-onboarding-select-primary = Оғоз кардани чат
 genai-chatbot-contextual-title = Аз чат-боти зеҳни сунъӣ («AI») истифода баред — гузаштан аз варақа ба варақа лозим нест
 genai-chatbot-contextual-subtitle = Ҳангоми илова кардани чат-боти зеҳни сунъӣ «AI» дар навори ҷонибии «{ -brand-short-name }», метавонед ҳамзамон суҳбат кунед ва дар паҳлӯи он дар Интернет сомонаҳоро тамошо кунед.
 genai-chatbot-contextual-button = Чат-ботеро интихоб намоед
+genai-chatbot-summarize-title = Навигарӣ! Бо зер кардани танҳо як тугма, ба саҳифаҳо хулоса бароред
+genai-chatbot-summarize-button = Баровардани хулоса дар бораи ин саҳифа
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-provider-subtitle = Дар навори ҷонибӣ бо тугмаи рости муш ба чат-боти зеҳни сунъӣ «AI»-и худ зер кунед ва имкони «Баровардани хулоса дар бораи ин саҳифа»-ро интихоб намоед.
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-generic-subtitle = Бо тугмаи рости муш тугмаи дурахшонро дар навори ҷонибӣ зер кунед ва имкони «Баровардани хулоса дар бораи ин саҳифа»-ро интихоб намоед. Бори аввал, шумо инчунин бояд чат-боти зеҳни сунъӣ «AI»-ро интихоб кунед.
+# “Summarize page” should be consistent with the translation for the string genai-page-button-summarize
+genai-chatbot-summarize-footer-provider-subtitle = Дар навори ҷонибӣ чат-боти зеҳни сунъӣ «AI»-и худро кушоед ва имкони «Баровардани хулоса дар бораи ин саҳифа»-ро интихоб намоед.
+genai-chatbot-summarize-footer-generic-subtitle = Барои зуд баровардани хулосаҳо дар бораи саҳифаҳо, чат-боти зеҳни сунъӣ «AI»-ро ба навори ҷонибии «{ -brand-short-name }» илова намоед.
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.

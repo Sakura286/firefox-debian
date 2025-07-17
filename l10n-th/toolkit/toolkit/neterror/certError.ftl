@@ -21,9 +21,6 @@ cert-error-trust-symantec = ใบรับรองที่ออกโดย 
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-trust-certificate-transparency = { -brand-short-name } ไม่เชื่อถือ { $hostname } เนื่องจากไม่สามารถพิสูจน​์ได้ว่าสอดคล้องตามข้อกำหนดความโปร่งใสสำหรับใบรับรองสาธารณะ
-# Variables:
-#   $hostname (string) - Hostname of the website with cert error.
-cert-error-revoked = เว็บไซต์จะพิสูจน์ข้อมูลประจำตัวของตนเองผ่านใบรับรอง { -brand-short-name } ไม่เชื่อถือ { $hostname } เนื่องจากใช้ใบรับรองที่ถูกเพิกถอนแล้ว
 cert-error-untrusted-default = ใบรับรองไม่ได้มาจากแหล่งที่ได้รับความเชื่อถือ
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -117,6 +114,22 @@ fp-learn-more-about-time-related-errors = เรียนรู้เพิ่�
 ## Variables:
 ##   $hostname (string) - Hostname of the website with cert error.
 
+cert-error-revoked-certificate = { -brand-short-name } ได้ปิดกั้นการเยี่ยมชมไซต์นี้ของคุณเนื่องจากใบรับรองที่ให้ไว้สำหรับ { $hostname } ถูกเพิกถอนแล้ว และเชื่อถือไม่ได้อีกต่อไป
+cert-error-bad-signature = { -brand-short-name } ได้ปิดกั้นการเยี่ยมชมไซต์นี้ของคุณเนื่องจากลายเซ็นบนใบรับรองที่ให้ไว้สำหรับ { $hostname } ไม่ถูกต้อง
+cert-error-key-pinning-failure = { -brand-short-name } ได้ปิดกั้นการเยี่ยมชมไซต์นี้ของคุณเนื่องจากใบรับรองที่ให้ไว้สำหรับ { $hostname } ใช้คีย์สาธารณะคีย์อื่นซึ่งแตกต่างจากที่คาดไว้
+cert-error-bad-der = { -brand-short-name } ได้ปิดกั้นการเยี่ยมชมไซต์นี้ของคุณเนื่องจากใบรับรองที่ให้ไว้สำหรับ { $hostname } ไม่ได้มีการเข้ารหัสอย่างเหมาะสม
+cert-error-cert-not-in-name-space = { -brand-short-name } ได้ปิดกั้นการเยี่ยมชมไซต์นี้ของคุณเนื่องจากใบรับรองที่ให้ไว้สำหรับ { $hostname } ไม่สอดคล้องตามข้อจำกัดสำหรับชื่อของใบรับรอง
+cert-error-inadequate-cert-type = { -brand-short-name } ได้ปิดกั้นการเยี่ยมชมไซต์นี้ของคุณเนื่องจากใบรับรองที่ให้ไว้สำหรับ { $hostname } ไม่ได้รับอนุญาตให้ใช้โดยเว็บเซิร์ฟเวอร์
+cert-error-path-len-constraint-invalid = { -brand-short-name } ได้ปิดกั้นการเยี่ยมชมไซต์นี้ของคุณเนื่องจากใบรับรองที่ให้ไว้สำหรับ { $hostname } มีใบรับรองระดับกลางมากเกินไปในพาธไปยังใบรับรอง root
+cert-error-invalid-key = { -brand-short-name } ได้ปิดกั้นการเยี่ยมชมไซต์นี้ของคุณเนื่องจากใบรับรองที่ให้ไว้สำหรับ { $hostname } มีคีย์ที่ไม่ถูกต้อง ซึ่งเป็นไปได้อย่างมากว่าใบรับรองนั้นมีขนาดเล็กเกินกว่าจะถือว่าปลอดภัยได้
+cert-error-unknown-critical-extension = { -brand-short-name } ได้ปิดกั้นการเยี่ยมชมไซต์นี้ของคุณเนื่องจากใบรับรองที่ให้ไว้สำหรับ { $hostname } มีส่วนขยาย critical ที่ไม่รองรับ
+cert-error-extension-value-invalid = { -brand-short-name } ได้ปิดกั้นการเยี่ยมชมไซต์นี้ของคุณเนื่องจากใบรับรองที่ให้ไว้สำหรับ { $hostname } มีส่วนขยายที่ไม่ถูกต้อง
+cert-error-untrusted-issuer = { -brand-short-name } ได้ปิดกั้นการเยี่ยมชมไซต์นี้ของคุณเนื่องจากใบรับรองที่ให้ไว้สำหรับ { $hostname } ออกโดยผู้ออกใบรับรองที่เชื่อถือไม่ได้อีกต่อไป
+cert-error-untrusted-cert = { -brand-short-name } ได้ปิดกั้นการเยี่ยมชมไซต์นี้ของคุณเนื่องจากใบรับรองที่ให้ไว้สำหรับ { $hostname } ถูกทำเครื่องหมายว่าเชื่อถือไม่ได้
+cert-error-invalid-integer-encoding = { -brand-short-name } ได้ปิดกั้นการเยี่ยมชมไซต์นี้ของคุณเนื่องจากใบรับรองที่ให้ไว้สำหรับ { $hostname } มีการเข้ารหัสจำนวนเต็มที่ไม่ถูกต้อง สาเหตุที่พบบ่อย ได้แก่ หมายเลขซีเรียลเป็นค่าลบ โมดูลัส RSA เป็นค่าลบ และการเข้ารหัสที่ยาวเกินความจำเป็น
+cert-error-unsupported-keyalg = { -brand-short-name } ได้ปิดกั้นการเยี่ยมชมไซต์นี้ของคุณเนื่องจากใบรับรองที่ให้ไว้สำหรับ { $hostname } มีชนิดคีย์ที่ไม่รองรับ
+cert-error-issuer-no-longer-trusted = { -brand-short-name } ได้ปิดกั้นการเยี่ยมชมไซต์นี้ของคุณเนื่องจากผู้ออกใบรับรองที่ออกใบรับรองที่ให้ไว้สำหรับ { $hostname } เชื่อถือไม่ได้อีกต่อไป
+cert-error-signature-algorithm-mismatch = { -brand-short-name } ได้ปิดกั้นการเยี่ยมชมไซต์นี้ของคุณเนื่องจากอัลกอริทึมลายเซ็นของใบรับรองที่ให้ไว้สำหรับ { $hostname } ไม่ตรงกับฟิลด์อัลกอริทึมลายเซ็นของไซต์
 
 ## Messages used for certificate error titles
 

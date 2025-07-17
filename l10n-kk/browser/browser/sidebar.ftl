@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = ЖИ чатботы
-menu-view-review-checker =
-    .label = Пікірлерді тексеру
 menu-view-contextual-password-manager =
     .label = Парольдер
 sidebar-options-menu-button =
@@ -23,6 +21,11 @@ sidebar-history-date-this-month =
     .heading = { DATETIME($date, dateStyle: "full") }
 sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+sidebar-history-site-localhost =
+    .heading = (жергілікті файлдар)
 sidebar-history-delete =
     .title = Тарихтан өшіру
 sidebar-history-clear =
@@ -110,8 +113,6 @@ sidebar-menu-bookmarks-label =
     .label = Бетбелгілер
 sidebar-menu-customize-label =
     .label = Бүйір панелін баптау
-sidebar-menu-review-checker-label =
-    .label = Пікірлерді тексеру
 sidebar-menu-contextual-password-manager-label =
     .label = Парольдер
 

@@ -8,7 +8,7 @@
 ## Variables
 ## $location-url (String) - the URL of the OpenSearch engine that was attempted to be installed.
 
-opensearch-error-duplicate-title = Installations-Fehler
+opensearch-error-duplicate-title = Installationsfehler
 opensearch-error-duplicate-desc = { -brand-short-name } konnte die Suchmaschine von "{ $location-url }" nicht herunterladen, da bereits eine Suchmaschine mit demselben Namen existiert.
 opensearch-error-format-title = Ungültiges Format
 opensearch-error-format-desc = { -brand-short-name } konnte die Suchmaschine unter { $location-url } nicht installieren.
@@ -64,13 +64,6 @@ add-engine-keyword2 = Schlüsselwort (optional)
 # POST and GET refer to the HTTP methods.
 add-engine-post-data = POST-Daten mit %s anstelle des Suchbegriffs (für GET leer lassen)
 add-engine-suggest-url = Vorschlags-URL mit %s anstelle des Suchbegriffs (optional)
-add-engine-keyword = Schlüsselwort
-add-engine-url = Suchmaschinen-URL, %s anstelle des Suchbegriffs verwenden
-add-engine-dialog =
-    .buttonlabelaccept = Suchmaschine hinzufügen
-    .buttonaccesskeyaccept = h
-engine-name-exists = Eine Suchmaschine mit diesem Namen existiert bereits
-engine-keyword-exists = Eine Suchmaschine mit diesem Schlüsselwort existiert bereits
 
 ## The following placeholders are shown in the inputs when adding a new engine.
 

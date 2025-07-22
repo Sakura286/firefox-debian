@@ -8,6 +8,9 @@
 newtab-page-title = Ny fane
 newtab-settings-button =
     .title = Tilpass sida for Ny fane
+newtab-customize-panel-icon-button =
+    .title = Tilpass denne sida
+newtab-customize-panel-icon-button-label = Tilpass
 newtab-personalize-settings-icon-label =
     .title = Tilpass ny fane
     .aria-label = Innstillingar
@@ -119,7 +122,6 @@ newtab-menu-show-privacy-info = Våre sponsorar og ditt personvern
 newtab-menu-about-fakespot = Om { -fakespot-brand-name }
 # Report is a verb (i.e. report issue with the content).
 newtab-menu-report = Rapporter
-newtab-menu-report-content = Rapporter dette innhaldet
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Blokker
@@ -315,6 +317,9 @@ newtab-custom-recent-toggle =
 newtab-custom-weather-toggle =
     .label = Vêr
     .description = Dagens vêrmelding i korte trekk
+newtab-custom-trending-search-toggle =
+    .label = Populære søk
+    .description = Populære og ofte søkte emne
 newtab-custom-close-button = Lat att
 newtab-custom-settings = Handsam fleire innstillingar
 
@@ -498,6 +503,9 @@ newtab-topic-selection-button-pick-interests = Vel interessene dine
 newtab-section-follow-button = Følg
 newtab-section-following-button = Følgjer
 newtab-section-unfollow-button = Slutt å følgje
+# A modal may appear next to the Follow button, directing users to try out the feature
+newtab-section-follow-highlight-title = Finjuster kjelda di
+newtab-section-follow-highlight-subtitle = Følg interessene dine for å sjå meir av det du likar.
 
 ## Button to block/unblock listed topics
 ## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
@@ -540,6 +548,9 @@ newtab-download-mobile-highlight-body-variant-c = Visste du at du kan ta med { -
 newtab-download-mobile-highlight-image =
     .aria-label = QR-kode for å laste ned { -brand-product-name } for mobil
 
+## Strings for shortcuts highlight
+
+
 ## Strings for reporting ads and content
 
 newtab-report-content-why-reporting-this =
@@ -565,4 +576,13 @@ newtab-toast-thanks-for-reporting =
 
 ## Strings for trending searches
 
+# "Trending on Google" refers to the trending topics coming from Google Search, usually seen when a user is focused on the search bar
+newtab-trending-searches-trending-on-google = Populært på Google
+newtab-trending-searches-show-trending =
+    .title = Vis populære søk
+newtab-trending-searches-hide-trending =
+    .title = Skjul populære søk
 newtab-trending-searches-learn-more = Les meir
+newtab-trending-searches-dismiss = Skjul populære søk
+# "Trending searches refers to popular searches from search engines
+newtab-trending-searches-title = Populære søk

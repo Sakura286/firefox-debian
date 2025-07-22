@@ -51,11 +51,20 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Spør { $provider }
+genai-menu-open-generic =
+    .label = Opne AI Chatbot
+# $provider (string) - name of the provider
+genai-menu-open-provider =
+    .label = Opne { $provider }
 genai-menu-remove-generic =
     .label = Fjern AI chatbot
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = Fjern { $provider }
+genai-menu-remove-sidebar =
+    .label = Fjern frå sidestolpe
+genai-menu-new-badge = Ny
+genai-menu-summarize-page = Samanfatt side
 genai-input-ask-generic =
     .placeholder = Spør AI chatbot…
 # $provider (string) - name of the provider
@@ -77,6 +86,10 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Skjul samtalerobot-snarveg
+genai-menu-no-provider =
+    .label = Spør ein AI Chatbot
+genai-menu-choose-chatbot =
+    .label = Vel ein AI Chatbot
 
 ## Chatbot header
 
@@ -100,6 +113,10 @@ genai-options-hide-shortcut =
     .label = Skjul snarveg når du vel tekst
 genai-options-about-chatbot =
     .label = Om AI-samtalerobotar i { -brand-short-name }
+
+## Chatbot footer
+
+genai-page-button-summarize = Samanfatt side
 
 ## Chatbot onboarding
 
@@ -132,7 +149,18 @@ genai-onboarding-lechat-learn = Les meir om Le Chat
 genai-onboarding-select-header = Marker tekst for å sjå forslag
 genai-onboarding-select-description = Når du vel tekst føreslår vi spørsmål du kan sende til samtaleroboten. Du kan òg skrive eigne spørsmål.
 genai-onboarding-select-primary = Begynn å chatte
+genai-chatbot-contextual-title = Bruk ein AI-chatbot utan å byte faner
+genai-chatbot-contextual-subtitle = Chat og surf side om side når du legg til ein AI-chatbot i { -brand-short-name }-sidestolpen.
 genai-chatbot-contextual-button = Vel ein samtalerobot
+genai-chatbot-summarize-title = Nyheit! Samanfatt sider med eitt klikk
+genai-chatbot-summarize-button = Samanfatt side
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-provider-subtitle = Høgreklikk på AI-chatboten din i sidestolpen og vel «Samanfatt side».
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-generic-subtitle = Høgreklikk på sparkles-knappen i sidestolpen og vel «Samanfatt side». Første gong vel du også ein AI-chatbot.
+# “Summarize page” should be consistent with the translation for the string genai-page-button-summarize
+genai-chatbot-summarize-footer-provider-subtitle = Opne AI-chatboten din i sidestolpen og vel «Samanfatt side» nedst.
+genai-chatbot-summarize-footer-generic-subtitle = Legg til ein AI-chatbot i { -brand-short-name }-sidestolpen for å raskt samanfatte sider.
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -166,3 +194,15 @@ genai-model-optin-cancel =
 
 ## Link previews
 
+# ‘min’ is short for “minute”
+# ‘mins’ is short for “minutes”
+# An estimate for how long it takes to read an article,
+# expressed as a range covering both slow and fast readers.
+# Variables:
+#   $rangePlural (String): The plural category of the range, using the same set as for numbers.
+#   $range (String): The range of minutes as a localised string. Examples: "3-7", "~1".
+link-preview-reading-time =
+    { $rangePlural ->
+        [one] { $range } minutt lesetid
+       *[other] { $range } minutt lesetid
+    }

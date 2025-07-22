@@ -71,38 +71,46 @@ split-dismiss-button-default-label =
 # The 'account icon' is the toolbar button with a 'profile' icon of a human
 # head/shoulders. It's for dealing with your Mozilla account. When hovering the
 # icon, the tooltip says 'Account'.
-login-status-advisory-title = Tu es disconnexe. Clicca le icone del conto pro aperir session.
+login-status-advisory-title = Tu session ha essite claudite. Clicca sur le icone de conto pro aperir session.
 
 ## Bookmarks toolbar callout strings
 
-bookmarks-toolbar-callout-1-title = Adder iste sito a tu barra del marcapaginas?
-bookmarks-toolbar-callout-1-subtitle = Tu marcapagina sera salvate justo sub le barra del adresses pro accesso rapide.
+bookmarks-toolbar-callout-1-title = Adder iste sito a tu barra de marcapaginas?
+bookmarks-toolbar-callout-1-subtitle = Tu marcapagina essera salvate justo sub le barra de adresse pro accesso rapide.
 bookmarks-toolbar-callout-1-primary-button-label = Adder marcapagina
 bookmarks-toolbar-callout-1-secondary-button-label = No, gratias
 # Visible if user adds a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
 bookmarks-toolbar-callout-2a-title = Facilemente adde altere marcapaginas
-bookmarks-toolbar-callout-2a-subtitle = Tu poter traher e deponer schedas ci pro mantener altere de tu sitos favorite a portata.
+bookmarks-toolbar-callout-2a-subtitle = Tu poter traher e deponer schedas ci pro mantener plus de tu sitos favorite a portata de mano.
 bookmarks-toolbar-callout-2a-primary-button-label = Comprendite
 # Reverts the bookmarks toolbar to the default setting
 bookmarks-toolbar-callout-2a-secondary-button-label = Celar le barra de instrumentos
 # Visible if user declines to add a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
-bookmarks-toolbar-callout-2b-title = Mantener tu barra del marcapaginas aperte?
-bookmarks-toolbar-callout-2b-subtitle = Tu pote adder altere sitos que tu visita plus sovente. Simplemente trahe e depone schedas ci pro mantener le sitos web favorite a portata.
+bookmarks-toolbar-callout-2b-title = Mantener tu barra de marcapaginas aperte?
+bookmarks-toolbar-callout-2b-subtitle = Tu pote adder altere sitos que tu visita plus sovente. Simplemente trahe e depone schedas ci pro mantener le sitos web favorite a portata de mano.
 bookmarks-toolbar-callout-2b-primary-button-label = Mantener aperte
 # Reverts the bookmarks toolbar to the default setting
 bookmarks-toolbar-callout-2b-secondary-button-label = No, gratias
 
 ## Perplexity callout strings
 
-perplexity-callout-theme-1-title = Besonia tu le responsa juste, immediatemente?
+perplexity-callout-theme-1-title = Require tu le responsa juste, immediatemente?
 perplexity-callout-theme-2-title = Essaya Perplexity: un nove maniera de cercar
-perplexity-callout-theme-1-subtitle-1 = Essaya Perplexity. Elige lo ab le button de recerca quando tu vole responsas complete, fontes incluse.
-perplexity-callout-theme-1-subtitle-2 = Pone questiones. Obtene responsas complete, con bon citationes. Pro essayar Perplexity, elige lo ab le button Cercar.
-perplexity-callout-theme-2-subtitle-1 = Demanda a Perplexity. Tu obtenera responsas complete, fontes incluse.
-perplexity-callout-theme-2-subtitle-2 = Pone questiones.  Obtene responsas complete, con bon citationes.
+perplexity-callout-theme-1-subtitle-1 = Essaya Perplexity. Elige lo desde le button de recerca quando tu vole responsas complete, fontes incluse.
+perplexity-callout-theme-1-subtitle-2 = Pone questiones. Obtene responsas complete, con bon citationes. Pro essayar Perplexity, elige lo desde le button Cercar.
+perplexity-callout-theme-2-subtitle-1 = Demanda a Perplexity. Tu recipera responsas complete, fontes incluse.
+perplexity-callout-theme-2-subtitle-2 = Pone questiones. Recipe responsas complete, con bon citationes.
 perplexity-callout-primary-label = Demanda a Perplexity.
-perplexity-callout-secondary-label-1 = Dimitter
+perplexity-callout-secondary-label-1 = Clauder
 perplexity-callout-secondary-label-2 = Comprendite
+
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Contrasigno salvate. Que nos face un copia de securitate.
+fxa-adoption-passwords-subtitle = Protege tu contrasignos synchronisante los a tu apparatos con cryptation.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Inscriber se
 
 ## Sidebar Strings
 
@@ -112,27 +120,38 @@ sidebar-button-callout-vertical-tabs = Pro monstrar tu schedas, selige le button
 
 ## Sidebar Vertical Tabs Strings
 
-vertical-tabs-callout-1-title = Opprimite per troppe schedas?
-vertical-tabs-callout-1-subtitle = Tenta nostre nove disposition vertical del schedas pro rapidemente scander tu lista de schedas. Le probatores precoce reporta que iste mappa adjuta illes a sentir se plus organisate. Muta lo quandocunque tu vole.
+vertical-tabs-callout-1-title = Supercargate per tante schedas?
+vertical-tabs-callout-1-subtitle = Tenta nostre nove disposition vertical de schedas pro un vista rapide de tu lista de schedas. Le prime personas qui lo ha essayate reporta que iste disposition les adjuta a sentir se plus organisate. Cambia de disposition a tote momento.
 vertical-tabs-callout-1-cta-button = Tenta schedas vertical
-vertical-tabs-callout-2-cta-button = Tenta ora
-vertical-tabs-callout-2-title = Tene tu multe schedas aperte?
-vertical-tabs-callout-2-subtitle = Iste disposition rende facile scander rapidemente tu lista de schedas.In ultra, tu pote adjustar le largessa pro vider plus o minus de tu titulos de scheda.
+vertical-tabs-callout-2-cta-button = Tentar ora
+vertical-tabs-callout-2-title = Ha tu multe schedas aperte? Tenta le schedas vertical.
+vertical-tabs-callout-2-subtitle = Iste disposition facilita un vista rapide de tu lista de schedas. In ultra, tu pote adjustar le largessa pro vider plus o minus del titulos de tu schedas.
 
 ## Sidebar Vertical Tabs Pinning Strings
 
-sidebar-pins-callout-title = Perde tu tracia de tu schedas importante?
-sidebar-pins-callout-subtitle = Tentar fixar los, que los mantene al culmine de tu lista de schedas. Clicca dextre sur un scheda que tu vole fixar, pois selige Fixar scheda.
-sidebar-pins-callout-cta-button = Clavar le scheda
+sidebar-pins-callout-title = Es difficile trovar tu schedas importante?
+sidebar-pins-callout-subtitle = Tentar clavar los, que los mantene al culmine de tu lista de schedas. Clicca con le button dextre sur un scheda que tu vole clavar, pois selige Clavar scheda.
+sidebar-pins-callout-cta-button = Clavar scheda
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Tene le schedas importante a portata de mano
+pin-tabs-callout-1-subtitle = Trahe un scheda al initio del banda de schedas pro clavar lo. O clicca con le button dextre e selige Clavar scheda.
+pin-tabs-callout-cta-1-button = Clavar iste scheda
+pin-tabs-callout-2-title = Clava schedas que tu visita plus
+pin-tabs-callout-2-subtitle = Pro clavar un scheda, trahe lo al initio del banda de schedas. O clicca con le button dextre e selige Clavar scheda.
+pin-tabs-callout-cta-2-button = Clavar iste scheda
+pin-tabs-callout-3-title = Tene le schedas importante a portata de mano
+pin-tabs-callout-4-title = Clava sitos que tu visita plus
 
 ## Sidebar Onboarding Strings
 
-sidebar-customization-callout-1-title = Barra lateral: tu posto pro utensiles e schedas
-sidebar-customization-callout-1-subtitle = Le barra lateral de { -brand-product-name } te da accesso rapide a tu chronologia de navigation, tu schedas de altere apparatos, e a un robot confabulator IA: toto sin exir de tu vista principal.
+sidebar-customization-callout-1-title = Barra lateral: tu spatio pro utensiles e schedas
+sidebar-customization-callout-1-subtitle = Le barra lateral de { -brand-product-name } te da accesso rapide a tu chronologia de navigation, tu schedas de altere apparatos, e a un chatbot IA – toto sin exir de tu vista principal.
 sidebar-customization-callout-callout-button = Personalisar le barra lateral
 sidebar-customization-callout-dismiss-button = Celar le barra lateral
 sidebar-customization-callout-2-title = Face le barra lateral de { -brand-product-name } tu proprie
-sidebar-customization-callout-2-subtitle = Adde e remove instrumentos. Pone tu schedas in le barra lateral. Essaya un robot confabulator IA. Como tu personalisa tu barra lateral es onere tue.
+sidebar-customization-callout-2-subtitle = Adde e remove instrumentos. Pone tu schedas in le barra lateral. Essaya un chatbot IA. Es tu qui decide como tu personalisa tu barra lateral.
 
 ## Sidebar Callout Survey Strings
 

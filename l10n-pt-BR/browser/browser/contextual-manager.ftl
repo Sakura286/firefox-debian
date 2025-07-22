@@ -153,6 +153,8 @@ contextual-manager-passwords-password-already-exists-error-button = Ir para a se
 contextual-manager-passwords-update-password-success-heading =
     .heading = Senha salva
 contextual-manager-passwords-update-password-success-button = Concluído
+contextual-manager-passwords-update-username-success-heading =
+    .heading = Nome de usuário salvo
 # Message to confirm successful removal of a password/passwords.
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-delete-password-success-heading =
@@ -198,6 +200,7 @@ contextual-manager-passwords-no-username-heading-and-message =
     .heading = Adicionar nome de usuário
     .message = Adicione para entrar na conta mais rápido.
 contextual-manager-passwords-add-username-button = Adicionar nome de usuário
+contextual-manager-passwords-title = Senhas
 
 ## Login Form
 
@@ -260,6 +263,22 @@ contextual-manager-view-alert-heading =
     .heading = Ver alerta
 contextual-manager-view-alert-button =
     .tooltiptext = Revisar alerta
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-heading-2 =
+    .heading =
+        { $count ->
+            [1] Ver alerta
+           *[other] View alerts
+        }
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-button-2 =
+    .tooltiptext =
+        { $count ->
+            [1] Revisar alerta
+           *[other] Review alerts
+        }
 contextual-manager-show-password-button =
     .aria-label = Mostrar senha
     .title = Mostrar senha

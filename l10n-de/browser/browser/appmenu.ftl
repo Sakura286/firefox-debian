@@ -170,6 +170,9 @@ profiler-popup-capture-shortcut =
         [macos] ⌃⇧2
        *[other] Strg+Umschalt+2
     }
+profiler-button-dropmarker =
+    .label = Laufzeitanalyse-Ansicht öffnen
+    .tooltiptext = Laufzeitanalyse-Ansicht öffnen
 
 ## Profiler presets
 ## They are shown in the popup's select box.
@@ -196,6 +199,9 @@ profiler-popup-presets-graphics-label =
 profiler-popup-presets-media-description2 = Voreinstellung für die Untersuchung von Audio- und Videoproblemen in { -brand-shorter-name }.
 profiler-popup-presets-media-label =
     .label = Medien
+profiler-popup-presets-ml-description = Voreinstellung für die Untersuchung von Problemen mit maschinellem Lernen in { -brand-shorter-name }.
+profiler-popup-presets-ml-label =
+    .label = Maschinelles Lernen
 profiler-popup-presets-networking-description = Voreinstellung für die Untersuchung von Problemen mit Netzwerkverbindungen in { -brand-shorter-name }.
 profiler-popup-presets-networking-label =
     .label = Netzwerkverbindungen

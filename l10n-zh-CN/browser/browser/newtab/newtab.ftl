@@ -8,6 +8,9 @@
 newtab-page-title = 新标签页
 newtab-settings-button =
     .title = 定制您的新标签页
+newtab-customize-panel-icon-button =
+    .title = 定制此页面
+newtab-customize-panel-icon-button-label = 定制
 newtab-personalize-settings-icon-label =
     .title = 个性化新标签页
     .aria-label = 设置
@@ -119,7 +122,6 @@ newtab-menu-show-privacy-info = 我们的赞助商＆您的隐私
 newtab-menu-about-fakespot = 关于 { -fakespot-brand-name }
 # Report is a verb (i.e. report issue with the content).
 newtab-menu-report = 反馈
-newtab-menu-report-content = 举报此内容
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = 屏蔽
@@ -497,6 +499,9 @@ newtab-topic-selection-button-pick-interests = 选择您感兴趣的主题
 newtab-section-follow-button = 关注
 newtab-section-following-button = 正在关注
 newtab-section-unfollow-button = 取消关注
+# A modal may appear next to the Follow button, directing users to try out the feature
+newtab-section-follow-highlight-title = 优化推荐内容
+newtab-section-follow-highlight-subtitle = 随心所好，悦见更多。
 
 ## Button to block/unblock listed topics
 ## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
@@ -539,6 +544,11 @@ newtab-download-mobile-highlight-body-variant-c = 您还可以将 { -brand-produ
 newtab-download-mobile-highlight-image =
     .aria-label = 移动版 { -brand-product-name } 的下载二维码
 
+## Strings for shortcuts highlight
+
+newtab-shortcuts-highlight-title = 顺手就能打开常用网站
+newtab-shortcuts-highlight-subtitle = 添加快捷方式，一键打开常用网站。
+
 ## Strings for reporting ads and content
 
 newtab-report-content-why-reporting-this =
@@ -572,3 +582,5 @@ newtab-trending-searches-hide-trending =
     .title = 隐藏热门搜索
 newtab-trending-searches-learn-more = 详细了解
 newtab-trending-searches-dismiss = 隐藏热门搜索
+# "Trending searches refers to popular searches from search engines
+newtab-trending-searches-title = 热门搜索

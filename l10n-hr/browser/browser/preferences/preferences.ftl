@@ -277,9 +277,9 @@ preferences-web-appearance-override-warning2 =
     .message = Tvoj izbor boja nadvladava izgled web stranice.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
-preferences-web-appearance-footer = Upravljaj temama za { -brand-short-name } u sekciji <a data-l10n-name="themes-link">Dodaci i teme</a>
+preferences-web-appearance-footer = Upravljaj temama za { -brand-short-name } u odjeljku <a data-l10n-name="themes-link">Dodaci i teme</a>
 preferences-contrast-control-header = Kontrola kontrasta
-preferences-contrast-control-description = Web stranice imaju razne prednje i pozadinske boje. Konfiguriraj { -brand-short-name } tako da koristiš iste boje na svim web stranicama radi bolje čitljivosti.
+preferences-contrast-control-description = Web stranice imaju razne prednje i pozadinske boje. Konfiguriraj { -brand-short-name } tako da koristi iste boje na svim web stranicama radi bolje čitljivosti.
 preferences-contrast-control-use-platform-settings =
     .label = Automatski (koristi postavke sustava)
     .accesskey = A
@@ -1415,7 +1415,7 @@ addon-recommendations-description = Dobij preporuke za proširenja i poboljšaj 
 # or builds with no Telemetry support available.
 collection-health-report-disabled2 = Izvještavanje podataka je deaktivirano za ovu konfiguraciju izgradnje.
 collection-backlogged-crash-reports2 =
-    .label = Automatski šalji izvještaje o prekidu programa
+    .label = Automatski šalji izvještaje o prekidu rada programa
     .accesskey = A
 collection-backlogged-crash-reports-description = To pomaže da { -vendor-short-name } dijagnosticira i riješi probleme s preglednikom. Izvještaji mogu uključivati osobne ili osjetljive podatke.
 addon-recommendations =
@@ -1424,9 +1424,9 @@ addon-recommendations-link = Saznaj više
 # This message is displayed above disabled data sharing options in developer builds
 # or builds with no Telemetry support available.
 collection-health-report-disabled = Izvještaji o podacima su deaktivirani za konfiguraciju za izgradnju
-collection-backlogged-crash-reports-with-link = Dozvoli { -brand-short-name(case: "dat") } slanje zaostalih zapisa o rušenju u tvoje ime <a data-l10n-name="crash-reports-link">Saznaj više</a>
+collection-backlogged-crash-reports-with-link = Dozvoli da { -brand-short-name } pošalje zaostale izvještaje o prekidu rada programa u tvoje ime <a data-l10n-name="crash-reports-link">Saznaj više</a>
     .accesskey = D
-collection-backlogged-crash-reports = Dozvoli { -brand-short-name(case: "dat") } da šalje zaostale zapise o rušenju u tvoje ime
+collection-backlogged-crash-reports = Dozvoli da { -brand-short-name } pošalje zaostale izvještaje o prekidu rada programa u tvoje ime
     .accesskey = D
 privacy-segmentation-section-header = Nove funkcije koje poboljšavaju tvoje pregledavanje interneta
 privacy-segmentation-section-description = Kada nudimo funkcije koje koriste tvoje podatke za pružanje osobnijeg iskustva:
@@ -1528,7 +1528,7 @@ preferences-doh-setting-default =
     .accesskey = d
 preferences-doh-default-desc = { -brand-short-name } odlučuje kada koristiti sigurni DNS za zaštitu tvoje privatnosti.
 preferences-doh-default-detailed-desc-1 = Koristi sigurni DNS u regijama gdje je dostupan
-preferences-doh-default-detailed-desc-2 = Koristi standarni DNS server ako postoji problem sa sigurnim pružateljem DNS-a
+preferences-doh-default-detailed-desc-2 = Koristi svoj standarni DNS pretvarač, ako postoji problem s pružateljem sigurnog DNS-a
 preferences-doh-default-detailed-desc-3 = Koristi lokalnog pružatelja usluga, ukoliko je moguće
 preferences-doh-default-detailed-desc-4 = Isključi kada su VPN, roditeljska kontrola ili pravila poduzeća aktivna
 preferences-doh-default-detailed-desc-5 = Isključi kada mreža kaže { -brand-short-name(case: "dat") } da ne bi trebao koristiti sigurni DNS
@@ -1537,7 +1537,7 @@ preferences-doh-setting-enabled =
     .accesskey = i
 preferences-doh-enabled-desc = Ti određuješ kada koristiti sigurni DNS i izbor tvog pružatelja usluge.
 preferences-doh-enabled-detailed-desc-1 = Koristi odabranog pružatelja usluge
-preferences-doh-enabled-detailed-desc-2 = Koristi samo standarni DNS server ako postoji problem sa sigurnim DNS-om
+preferences-doh-enabled-detailed-desc-2 = Koristi svoj standarni DNS pretvarač samo ako postoji problem sa sigurnim DNS-om
 preferences-doh-setting-strict =
     .label = Maksimalna zaštita
     .accesskey = M
@@ -1548,7 +1548,7 @@ preferences-doh-strict-detailed-desc-3 = Ako sigurni DNS nije dostupan stranice 
 preferences-doh-setting-off =
     .label = Isključeno
     .accesskey = I
-preferences-doh-off-desc = Koristi svoj standarni DNS server
+preferences-doh-off-desc = Koristi svoj standarni DNS pretvarač
 preferences-doh-checkbox-warn =
     .label = Upozori ukoliko treća strana aktivno sprečava sigurni DNS
     .accesskey = U

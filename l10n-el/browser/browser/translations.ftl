@@ -53,12 +53,12 @@ translations-panel-settings-always-offer-translation =
 # Variables:
 #   $language (string) - The localized display name of the detected language
 translations-panel-settings-never-translate-language =
-    .label = Να μη μεταφράζονται ποτέ τα { $language }
+    .label = Να μην μεταφράζονται ποτέ τα { $language }
 translations-panel-settings-never-translate-unknown-language =
-    .label = Να μη μεταφράζεται ποτέ αυτή η γλώσσα
+    .label = Να μην μεταφράζεται ποτέ αυτή η γλώσσα
 # Text displayed for the option to never translate this website
 translations-panel-settings-never-translate-site =
-    .label = Να μη μεταφράζεται ποτέ αυτός ο ιστότοπος
+    .label = Να μην μεταφράζεται ποτέ αυτός ο ιστότοπος
 
 ## The translation panel appears from the url bar, and this view is the default
 ## translation view.
@@ -224,7 +224,7 @@ select-translations-panel-idle-placeholder-text = Το μεταφρασμένο 
 # Text displayed as a placeholder when the panel is actively translating.
 select-translations-panel-translating-placeholder-text = Μετάφραση…
 select-translations-panel-init-failure-message =
-    .message = Αδυναμία φόρτωσης γλωσσών. Ελέγξτε τη σύνδεσή σας στο διαδίκτυο και δοκιμάστε ξανά.
+    .message = Δεν ήταν δυνατή η φόρτωση των γλωσσών. Ελέγξτε τη σύνδεσή σας στο διαδίκτυο και δοκιμάστε ξανά.
 # Text displayed when the translation fails to complete.
 select-translations-panel-translation-failure-message =
     .message = Προέκυψε πρόβλημα με τη μετάφραση. Δοκιμάστε ξανά.

@@ -170,6 +170,9 @@ profiler-popup-capture-shortcut =
         [macos] ⌃⇧2
        *[other] Ctrl+Shift+2
     }
+profiler-button-dropmarker =
+    .label = Avaa profilointipaneeli
+    .tooltiptext = Avaa profilointipaneeli
 
 ## Profiler presets
 ## They are shown in the popup's select box.
@@ -196,6 +199,9 @@ profiler-popup-presets-graphics-label =
 profiler-popup-presets-media-description2 = Esiasetus ääni- ja videovirheiden tutkimiseen { -brand-shorter-name }issa.
 profiler-popup-presets-media-label =
     .label = Media
+profiler-popup-presets-ml-description = Esiasetus koneoppimisvirheiden tutkimiseen { -brand-shorter-name }issa.
+profiler-popup-presets-ml-label =
+    .label = Koneoppiminen
 profiler-popup-presets-networking-description = Esiasetus verkkovirheiden tutkimiseen { -brand-shorter-name }issa.
 profiler-popup-presets-networking-label =
     .label = Verkko

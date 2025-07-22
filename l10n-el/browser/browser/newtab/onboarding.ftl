@@ -284,7 +284,7 @@ mr2022-onboarding-no-mobile-download-cta-text = Σαρώστε τον κωδικ
 ## Pin private window screen shown only for users who don't have Firefox private pinned
 
 mr2022-upgrade-onboarding-pin-private-window-header = Η ελευθερία της ιδιωτικής περιήγησης, με ένα κλικ
-mr2022-upgrade-onboarding-pin-private-window-subtitle = Χωρίς αποθήκευση cookie ή ιστορικού, απευθείας από την επιφάνεια εργασίας σας. Περιηγηθείτε σαν να μη σας παρακολουθεί κανείς.
+mr2022-upgrade-onboarding-pin-private-window-subtitle = Χωρίς αποθήκευση cookie ή ιστορικού, απευθείας από την επιφάνεια εργασίας σας. Περιηγηθείτε σαν να μην σας παρακολουθεί κανείς.
 mr2022-upgrade-onboarding-pin-private-window-primary-button-label =
     { PLATFORM() ->
         [macos] Διατήρηση της ιδιωτικής περιήγησης του { -brand-short-name } στο Dock
@@ -330,7 +330,7 @@ mr2022-onboarding-privacy-segmentation-image-alt =
 mr2022-onboarding-gratitude-image-alt =
     .aria-label = Άποψη ενός ηλιοβασιλέματος μέσα από ένα παράθυρο με μια αλεπού και ένα φυτό σε περβάζι
 mr2022-onboarding-colorways-image-alt =
-    .aria-label = Ένα χέρι ζωγραφίζει με σπρέι ένα πολύχρωμο κολάζ με ένα πράσινο μάτι, ένα πορτοκαλί παπούτσι, μια κόκκινη μπάλα μπάσκετ, μωβ ακουστικά, μια μπλε καρδιά και ένα κίτρινο στέμμα
+    .aria-label = Ένα χέρι ζωγραφίζει με σπρέι ένα πολύχρωμο κολάζ με ένα πράσινο μάτι, ένα πορτοκαλί παπούτσι, μια κόκκινη μπάλα μπάσκετ, μοβ ακουστικά, μια μπλε καρδιά και ένα κίτρινο στέμμα
 
 ## Device migration onboarding
 
@@ -376,9 +376,9 @@ onboarding-new-user-survey-next-button-label = Επόμενο
 onboarding-new-user-survey-legal-link-label = Επιλέγοντας «{ onboarding-new-user-survey-next-button-label }», συμφωνείτε με τη <a data-l10n-name="privacy_notice">Σημείωση απορρήτου</a> του { -brand-product-name }
 # When translating "brand new" it means completely new.
 onboarding-new-user-survey-time-based-option-1 = Είμαι αρχάριος
-onboarding-new-user-survey-time-based-option-2 = Λιγότερο από ένα μήνα
-onboarding-new-user-survey-time-based-option-3 = Περισσότερο από ένα μήνα, τακτικά
-onboarding-new-user-survey-time-based-option-4 = Περισσότερο από ένα μήνα, περιστασιακά
+onboarding-new-user-survey-time-based-option-2 = Λιγότερο από έναν μήνα
+onboarding-new-user-survey-time-based-option-3 = Περισσότερο από έναν μήνα, τακτικά
+onboarding-new-user-survey-time-based-option-4 = Περισσότερο από έναν μήνα, περιστασιακά
 # When translating "brand new" it means completely new.
 onboarding-new-user-survey-familiarity-based-option-1 = Είμαι αρχάριος
 onboarding-new-user-survey-familiarity-based-option-2 = Το έχω χρησιμοποιήσει λίγο

@@ -39,3 +39,9 @@ more-from-moz-mozilla-monitor-button = Αποκτήστε το { -monitor-brand-
 more-from-moz-solo-title = { -solo-ai-brand-name } AI
 more-from-moz-solo-description = Δημιουργήστε άμεσα τον ιστότοπό σας και συνδέστε τον δικό σας προσαρμοσμένο τομέα δωρεάν.
 more-from-moz-solo-button = Δοκιμή του { -solo-ai-brand-name }
+
+## These strings are for the MDN card in about:preferences moreFromMozilla page
+
+more-from-moz-mdn-title = MDN Web Docs
+more-from-moz-mdn-description = Μάθετε προγραμματισμό web με δωρεάν, ολοκληρωμένους οδηγούς και αναφορές.
+more-from-moz-mdn-button = Εκμάθηση προγραμματισμού web

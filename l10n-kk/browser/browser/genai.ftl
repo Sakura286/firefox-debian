@@ -47,11 +47,20 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = { $provider } сұрау
+genai-menu-open-generic =
+    .label = ЖИ чат-ботын ашу
+# $provider (string) - name of the provider
+genai-menu-open-provider =
+    .label = { $provider } ашу
 genai-menu-remove-generic =
     .label = ЖИ чат-ботын өшіру
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = { $provider } өшіру
+genai-menu-remove-sidebar =
+    .label = Құралдар панелінен өшіру
+genai-menu-new-badge = Жаңа
+genai-menu-summarize-page = Бет қорытындысы
 genai-input-ask-generic =
     .placeholder = ЖИ чат-ботынан сұрау…
 # $provider (string) - name of the provider
@@ -83,6 +92,9 @@ genai-options-hide-shortcut =
 genai-options-about-chatbot =
     .label = { -brand-short-name } ішіндегі ЖИ чат-боттары туралы
 
+## Chatbot footer
+
+
 ## Chatbot onboarding
 
 genai-onboarding-header = Шолу кезінде қорытындылау, ми шабуылын жасау және т.б
@@ -112,6 +124,8 @@ genai-onboarding-select-header = Ұсыныстарды көру үшін мәт
 genai-onboarding-select-description = Мәтінді таңдаған кезде чат-ботқа жіберуге болатын ескертулерді ұсынамыз. Сіз өзіңіздің сұрауларыңызды да жаза аласыз.
 genai-onboarding-select-primary = Чатты бастау
 genai-chatbot-contextual-button = Чат-ботты таңдау
+genai-chatbot-summarize-title = Жаңа! Бір шерту арқылы беттерді қорытындылау
+genai-chatbot-summarize-button = Бетті қорытындылау
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.

@@ -52,6 +52,9 @@ genai-menu-remove-generic =
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = Kendu { $provider }
+genai-menu-remove-sidebar =
+    .label = Kendu alboko barratik
+genai-menu-new-badge = Berria
 genai-input-ask-generic =
     .placeholder = Galdetu AA txaterako botari…
 # $provider (string) - name of the provider
@@ -82,6 +85,9 @@ genai-options-hide-shortcut =
     .label = Ezkutatu lasterbidea testua hautatzean
 genai-options-about-chatbot =
     .label = { -brand-short-name }(e)ko AA txaterako botei buruz
+
+## Chatbot footer
+
 
 ## Chatbot onboarding
 

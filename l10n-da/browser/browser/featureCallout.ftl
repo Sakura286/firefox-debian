@@ -104,6 +104,14 @@ perplexity-callout-primary-label = Spørg Perplexity
 perplexity-callout-secondary-label-1 = Afvis
 perplexity-callout-secondary-label-2 = Forstået
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Adgangskode gemt. Lad os lave en sikkerhedskopi af den.
+fxa-adoption-passwords-subtitle = Beskyt dine adgangskoder ved at kryptere og synkronisere dem med dine andre enheder.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Tilmeld dig
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Vis titler på faneblade i sidepanelet
@@ -113,7 +121,7 @@ sidebar-button-callout-vertical-tabs = For at se dine faneblade skal du klikke p
 ## Sidebar Vertical Tabs Strings
 
 vertical-tabs-callout-1-title = Har du for mange åbne faneblade?
-vertical-tabs-callout-1-subtitle = Prøv de nye lodrette faneblade for at få et bedre overblik. Folk som har testet funktionen siger, at den har gjort det nemmere for dem at holde styr på sine faneblade.  Skift når som helst.
+vertical-tabs-callout-1-subtitle = Prøv de nye lodrette faneblade for at få et bedre overblik. Folk som har testet funktionen siger, at den har gjort det nemmere for dem at holde styr på deres faneblade.  Skift når som helst.
 vertical-tabs-callout-1-cta-button = Prøv lodrette faneblade
 vertical-tabs-callout-2-cta-button = Prøv nu
 vertical-tabs-callout-2-title = Har du mange åbne faneblade? Prøv lodrette faneblade.
@@ -124,6 +132,17 @@ vertical-tabs-callout-2-subtitle = Denne måde at vise faneblade på gør det ne
 sidebar-pins-callout-title = Har du mistet overblikket over dine vigtigste faneblade?
 sidebar-pins-callout-subtitle = Prøv at fastgøre dem. Så bliver de i toppen af din liste med faneblade. Højreklik på et faneblad, du vil fastgøre, og klik så på Fastgør faneblad.
 sidebar-pins-callout-cta-button = Fastgør faneblad
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Hav vigtige faneblade inden for rækkevidde
+pin-tabs-callout-1-subtitle = Træk et faneblad til starten af fanebladslisten for at fastgøre det. Eller højreklik og vælg Fastgør faneblad.
+pin-tabs-callout-cta-1-button = Fastgør dette faneblad
+pin-tabs-callout-2-title = Fastgør de faneblade, du bruger mest
+pin-tabs-callout-2-subtitle = For at fastgøre et faneblad skal du trække det til starten af fanebladslisten. Eller højreklik og vælg Fastgør faneblad.
+pin-tabs-callout-cta-2-button = Fastgør dette faneblad
+pin-tabs-callout-3-title = Hav vigtige websteder inden for rækkevidde
+pin-tabs-callout-4-title = Fastgør de faneblade, du bruger mest
 
 ## Sidebar Onboarding Strings
 

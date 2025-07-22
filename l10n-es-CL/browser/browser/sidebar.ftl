@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = Chatbot de IA
-menu-view-review-checker =
-    .label = Verificador de reseñas
 menu-view-contextual-password-manager =
     .label = Contraseñas
 sidebar-options-menu-button =
@@ -70,6 +68,7 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Expandir la barra lateral al pasar el mouse
+sidebar-manage-extensions = Gestionar extensiones
 
 ## Labels for sidebar context menu items
 
@@ -103,6 +102,10 @@ sidebar-context-menu-customize-sidebar =
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Cerrar pestaña en { $deviceName }
+sidebar-context-menu-remove-extension2 =
+    .label = Eliminar de { -brand-short-name }
+sidebar-context-menu-unpin-extension =
+    .label = Eliminar de la barra lateral
 
 ## Labels for sidebar history context menu items
 
@@ -125,10 +128,10 @@ sidebar-menu-bookmarks-label =
     .label = Marcadores
 sidebar-menu-customize-label =
     .label = Personalizar barra lateral
-sidebar-menu-review-checker-label =
-    .label = Verificador de reseñas
 sidebar-menu-contextual-password-manager-label =
     .label = Contraseñas
+sidebar-menu-more-tools-label =
+    .label = Más herramientas
 
 ## Tooltips for sidebar menu items.
 

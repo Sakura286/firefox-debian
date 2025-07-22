@@ -104,6 +104,14 @@ perplexity-callout-primary-label = Perplexity se pšašaś
 perplexity-callout-secondary-label-1 = Zachyśiś
 perplexity-callout-secondary-label-2 = Som zrozměł
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Gronidło jo se składło. Zawěsćmy jo.
+fxa-adoption-passwords-subtitle = Synchronizěrujśo swóje gronidła ze swójimi rědami ze skoděrowanim, aby swóje gronidła šćitał.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Registrěrowaś
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Titele rejtarikow w bocnicy pokazaś
@@ -124,6 +132,17 @@ vertical-tabs-callout-2-subtitle = Toś to wugótowanje wam malsne scannowanje w
 sidebar-pins-callout-title = Zgubujośo ceru swójich wažnych rejtarikow?
 sidebar-pins-callout-subtitle = Wopytajśo je pśipněś, což je górjejce w swójej lisćinje rejtarikow wóstajijo. Klikniśo z pšaweju tastu na rejtarik, kótaryž cośo pśipněś a wubjeŕśo pón Rejtarik pśipněś.
 sidebar-pins-callout-cta-button = Rejtarik pśipěś
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Źaržćo wažne rejtariki k ruce
+pin-tabs-callout-1-subtitle = Śěgniśo rejtarik k zachopjeńkoju rědki rejtarikow, aby jen pśipěł. Abo klikniśo z pšaweju tastu a wubjeŕśo Rejtarik pśipěś.
+pin-tabs-callout-cta-1-button = Toś ten rejtarik pśipěś
+pin-tabs-callout-2-title = Pśipniśo rejtariki, kótarež se nejcesćej woglědujośo
+pin-tabs-callout-2-subtitle = Aby rejtarik pśipěł, śěgniśo rejtarik k zachopjeńkoju rědki rejtarikow. Abo klikniśo z pšaweju tastu a wubjeŕśo Rejtarik pśipěś.
+pin-tabs-callout-cta-2-button = Toś ten rejtarik pśipěś
+pin-tabs-callout-3-title = Źaržćo wažne sedła k ruce
+pin-tabs-callout-4-title = Pśipniśo sedła, kótarež se nejcesćej woglědujośo
 
 ## Sidebar Onboarding Strings
 

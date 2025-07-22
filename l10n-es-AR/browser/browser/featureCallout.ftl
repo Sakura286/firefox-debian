@@ -104,6 +104,14 @@ perplexity-callout-primary-label = Preguntar a Perplexity
 perplexity-callout-secondary-label-1 = Descartar
 perplexity-callout-secondary-label-2 = Entendido
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Contraseña guardada. Hagamos una copia de seguridad.
+fxa-adoption-passwords-subtitle = Proteja sus contraseñas sincronizándolas a sus dispositivos con cifrado.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Registrarse
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Mostrar los títulos de las pestañas en la barra lateral
@@ -124,6 +132,17 @@ vertical-tabs-callout-2-subtitle = Este diseño facilita escanear rápidamente s
 sidebar-pins-callout-title = ¿Perdiendo el rastro de las pestañas importantes?
 sidebar-pins-callout-subtitle = Pruebe pegarlas, lo que las mantendrá en la parte superior de la lista de pestañas. Haga clic con el botón derecho en la pestaña que quiera pegar y seleccione Pegar pestaña.
 sidebar-pins-callout-cta-button = Pegar pestaña
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Mantenga las pestañas importantes a su alcance
+pin-tabs-callout-1-subtitle = Arrastre una pestaña al comienzo de la barra de pestañas para pegarla. O haga clic con el botón derecho y elija Pegar pestaña.
+pin-tabs-callout-cta-1-button = Pegar esta pestaña
+pin-tabs-callout-2-title = Pegar las pestañas más visitadas
+pin-tabs-callout-2-subtitle = Para pegar cualquier pestaña, arrastrela al comienzo de la barra de pestañas. O haga clic con el botón derecho y elija Pegar pestaña.
+pin-tabs-callout-cta-2-button = Pegar esta pestaña
+pin-tabs-callout-3-title = Mantenga los sitios importantes a su alcance
+pin-tabs-callout-4-title = Pegar los sitios más visitados
 
 ## Sidebar Onboarding Strings
 

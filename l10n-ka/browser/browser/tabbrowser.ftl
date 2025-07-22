@@ -279,6 +279,8 @@ tab-context-move-tab-to-group =
            *[other] ჩანართების დამატება ჯგუფში
         }
     .accesskey = ჯ
+tab-context-move-tab-to-group-saved-groups =
+    .label = დახურული ჯგუფები
 tab-group-editor-action-new-tab =
     .label = ახალი ჩანართი ჯგუფში
 tab-group-editor-action-new-window =
@@ -299,8 +301,8 @@ tab-context-reopen-tab-group =
 tab-context-ungroup-tab =
     .label =
         { $groupCount ->
-            [one] ჯგუფიდან მოცილება
-           *[other] ჯგუფებიდან მოცილება
+            [one] მოცილება ჯგუფიდან
+           *[other] მოცილება ჯგუფებიდან
         }
     .accesskey = ც
 

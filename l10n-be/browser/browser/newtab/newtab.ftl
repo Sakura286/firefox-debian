@@ -119,7 +119,6 @@ newtab-menu-show-privacy-info = Нашы спонсары і ваша прыва
 newtab-menu-about-fakespot = Пра { -fakespot-brand-name }
 # Report is a verb (i.e. report issue with the content).
 newtab-menu-report = Паведаміць
-newtab-menu-report-content = Паскардзіцца на гэта змесціва
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Блакаваць
@@ -544,6 +543,9 @@ newtab-download-mobile-highlight-body-variant-b = Працягвайце з т�
 newtab-download-mobile-highlight-body-variant-c = Ці ведаеце вы, што { -brand-product-name } можна браць у дарогу? Той жа браўзер. У кішэні.
 newtab-download-mobile-highlight-image =
     .aria-label = QR-код для сцягвання { -brand-product-name } для мабільных прылад
+
+## Strings for shortcuts highlight
+
 
 ## Strings for reporting ads and content
 

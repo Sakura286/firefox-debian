@@ -51,11 +51,20 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Eporandu { $provider }-pe
+genai-menu-open-generic =
+    .label = Embojuruja IA chatbot
+# $provider (string) - name of the provider
+genai-menu-open-provider =
+    .label = Embojuruja { $provider }
 genai-menu-remove-generic =
     .label = Emboty IA chatbot
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = Emgoguete { $provider }
+genai-menu-remove-sidebar =
+    .label = Embogue tenda ykegua
+genai-menu-new-badge = Pyahu
+genai-menu-summarize-page = Emombyky kuatiarogue
 genai-input-ask-generic =
     .placeholder = Eporandu chatbot-pe IA rehegua…
 # $provider (string) - name of the provider
@@ -81,6 +90,10 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Eñomi jeike pya’eha chatbot-pe
+genai-menu-no-provider =
+    .label = Eporandu chatbot IA reheguápe
+genai-menu-choose-chatbot =
+    .label = Eiporavo IA Chatbot
 
 ## Chatbot header
 
@@ -104,6 +117,10 @@ genai-options-hide-shortcut =
     .label = Eñomi jeike pya’eha eiporavóvo moñe’ẽrã
 genai-options-about-chatbot =
     .label = Umi AI chatbots in { -brand-short-name }
+
+## Chatbot footer
+
+genai-page-button-summarize = Emombyky kuatiarogue
 
 ## Chatbot onboarding
 
@@ -139,6 +156,15 @@ genai-onboarding-select-primary = Eñepyrũ echatea
 genai-chatbot-contextual-title = Eiporu chatbot IA emoambue’ỹre tendayke
 genai-chatbot-contextual-subtitle = Echatea ha eikundaha embojuajukuévo peteĩ chatbot IA { -brand-short-name } tenda yképe.
 genai-chatbot-contextual-button = Eiporavo chatbot
+genai-chatbot-summarize-title = ¡Pyahu! Emombyky kuatiarogue peteĩ jekutúpe
+genai-chatbot-summarize-button = Emombyky kuatiarogue
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-provider-subtitle = Eikutu akatúa IA chatbot tenda ykegua ha eiporavo “Kuatiarogue mombyky”.
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-generic-subtitle = Eikutu atatúa gotyo pe votõ hendýva tenda yképe ha eiporavo " Kuatiarogue mombyky". Peteĩhápe, avei oiporavóta chatbot IA.
+# “Summarize page” should be consistent with the translation for the string genai-page-button-summarize
+genai-chatbot-summarize-footer-provider-subtitle = Embojuruja IA chatbot tenda ykegua ha eiporavo “Kuatiarogue mombyky” oĩva yvy gotyo.
+genai-chatbot-summarize-footer-generic-subtitle = Embojuaju IA chatbot { -brand-short-name } renda ykére emombyky hag̃ua umi kuatiarogue.
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.

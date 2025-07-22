@@ -104,6 +104,14 @@ perplexity-callout-primary-label = 詢問 Perplexity
 perplexity-callout-secondary-label-1 = 知道了！
 perplexity-callout-secondary-label-2 = 知道了！
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = 已儲存密碼，一起來備份它。
+fxa-adoption-passwords-subtitle = 加密後同步到其他裝置中，以保護您的密碼。
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = 註冊
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = 在側邊欄顯示分頁標題
@@ -124,6 +132,17 @@ vertical-tabs-callout-2-subtitle = 此版面設計讓您可以只需一眼就輕
 sidebar-pins-callout-title = 覺得不容易管理重要分頁嗎？
 sidebar-pins-callout-subtitle = 可以對分頁按右鍵，選擇「釘選分頁」，讓這些重要分頁保留在清單頂部。
 sidebar-pins-callout-cta-button = 釘選分頁
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = 讓重要分頁觸手可及
+pin-tabs-callout-1-subtitle = 將分頁拖曳到分頁列開頭，或按右鍵選擇「釘選分頁」即可釘選起來。
+pin-tabs-callout-cta-1-button = 釘選此分頁
+pin-tabs-callout-2-title = 釘選您最常造訪的分頁
+pin-tabs-callout-2-subtitle = 若要釘選任何分頁，將分頁拖曳到分頁列開頭，或按右鍵選擇「釘選分頁」即可釘選起來。
+pin-tabs-callout-cta-2-button = 釘選此分頁
+pin-tabs-callout-3-title = 讓重要網站觸手可及
+pin-tabs-callout-4-title = 釘選您最常造訪的網站
 
 ## Sidebar Onboarding Strings
 

@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = AI-თანამოსაუბრე
-menu-view-review-checker =
-    .label = მიმოხილვის შემმოწმებელი
 menu-view-contextual-password-manager =
     .label = პაროლები
 sidebar-options-menu-button =
@@ -70,6 +68,7 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = გვერდითი ზოლის გაშლა მაჩვენებლის გადატარებისას
+sidebar-manage-extensions = გაფართოებების მართვა
 
 ## Labels for sidebar context menu items
 
@@ -103,6 +102,10 @@ sidebar-context-menu-customize-sidebar =
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = ჩანართის დახურვა – { $deviceName }
+sidebar-context-menu-remove-extension2 =
+    .label = მოიცილებს { -brand-short-name }
+sidebar-context-menu-unpin-extension =
+    .label = მოცილება გვერდითი ზოლიდან
 
 ## Labels for sidebar history context menu items
 
@@ -125,10 +128,10 @@ sidebar-menu-bookmarks-label =
     .label = სანიშნები
 sidebar-menu-customize-label =
     .label = გვერდითი ზოლის მორგება
-sidebar-menu-review-checker-label =
-    .label = მიმოხილვის შემმოწმებელი
 sidebar-menu-contextual-password-manager-label =
     .label = პაროლები
+sidebar-menu-more-tools-label =
+    .label = სხვა ხელსაწყოები
 
 ## Tooltips for sidebar menu items.
 

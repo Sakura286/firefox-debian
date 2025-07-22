@@ -363,6 +363,7 @@ quickactions-downloads2 = Mostra download
 quickactions-cmd-downloads = download
 # Opens about:addons page in the extensions section
 quickactions-extensions = Gestisci estensioni
+quickactions-cmd-extensions2 = estensioni, componenti aggiuntivi
 quickactions-cmd-extensions = estensioni
 # Opens Firefox View
 quickactions-firefoxview = Apri { -firefoxview-brand-name }
@@ -410,6 +411,10 @@ quickactions-cmd-settings2 = impostazioni, preferenze, opzioni, gestisci
 quickactions-cmd-settings = impostazioni, preferenze, opzioni
 # Opens about:addons page in the themes section
 quickactions-themes = Gestisci temi
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-themes2 = temi, componenti aggiuntivi
 quickactions-cmd-themes = temi
 # Opens a SUMO article explaining how to update the browser
 quickactions-update = Aggiorna { -brand-short-name }
@@ -611,6 +616,10 @@ urlbar-search-mode-indicator-close =
 # engine is unknown.
 urlbar-placeholder =
     .placeholder = Cerca o inserisci un indirizzo
+# This placeholder is used when not in search mode and searching in the urlbar
+# is disabled via the keyword.enabled pref.
+urlbar-placeholder-keyword-disabled =
+    .placeholder = Inserisci un indirizzo
 # This placeholder is used in search mode with search engines that search the
 # entire web.
 # Variables
@@ -807,6 +816,8 @@ urlbar-searchmode-actions =
     .label = Azioni
 urlbar-searchmode-exit-button =
     .tooltiptext = Chiudi
+urlbar-searchmode-default =
+    .tooltiptext = Motore di ricerca predefinito
 # Label shown on the top of Searchmode Switcher popup. After this label, the
 # available search engines will be listed.
 urlbar-searchmode-popup-description = Adesso cerca con:
@@ -1306,5 +1317,6 @@ file-picker-crashed-show-in-folder =
 ## Onboarding Finish Setup checklist
 
 onboarding-checklist-button-label = Completa la configurazione
-onboarding-finish-setup-button-label =
-    .label = Completa la configurazione
+onboarding-aw-finish-setup-button =
+    .label = Completa configurazione
+    .tooltiptext = Completa la configurazione di { -brand-short-name }

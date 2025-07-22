@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = AI Chatbot
-menu-view-review-checker =
-    .label = Recensionsgranskare
 menu-view-contextual-password-manager =
     .label = Lösenord
 sidebar-options-menu-button =
@@ -70,6 +68,7 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Expandera sidofält vid hovring
+sidebar-manage-extensions = Hantera tillägg
 
 ## Labels for sidebar context menu items
 
@@ -103,6 +102,10 @@ sidebar-context-menu-customize-sidebar =
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Stäng fliken på { $deviceName }
+sidebar-context-menu-remove-extension2 =
+    .label = Ta bort från { -brand-short-name }
+sidebar-context-menu-unpin-extension =
+    .label = Ta bort från sidofält
 
 ## Labels for sidebar history context menu items
 
@@ -125,10 +128,10 @@ sidebar-menu-bookmarks-label =
     .label = Bokmärken
 sidebar-menu-customize-label =
     .label = Anpassa sidofält
-sidebar-menu-review-checker-label =
-    .label = Recensionsgranskare
 sidebar-menu-contextual-password-manager-label =
     .label = Lösenord
+sidebar-menu-more-tools-label =
+    .label = Fler verktyg
 
 ## Tooltips for sidebar menu items.
 

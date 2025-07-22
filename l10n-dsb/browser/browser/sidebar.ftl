@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = AI Chatbot
-menu-view-review-checker =
-    .label = Kontrola pógódnośenjow
 menu-view-contextual-password-manager =
     .label = Gronidła
 sidebar-options-menu-button =
@@ -70,6 +68,7 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Bocnicu pód kursorom pokazaś
+sidebar-manage-extensions = Rozšyrjenja zastojaś
 
 ## Labels for sidebar context menu items
 
@@ -103,6 +102,10 @@ sidebar-context-menu-customize-sidebar =
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Rejtarik na { $deviceName } zacyniś
+sidebar-context-menu-remove-extension2 =
+    .label = Z { -brand-short-name } wótwónoźeś
+sidebar-context-menu-unpin-extension =
+    .label = Z bocnice wótwónoźeś
 
 ## Labels for sidebar history context menu items
 
@@ -125,10 +128,10 @@ sidebar-menu-bookmarks-label =
     .label = Cytańske znamjenja
 sidebar-menu-customize-label =
     .label = Bocnicu pśiměriś
-sidebar-menu-review-checker-label =
-    .label = Kontrola pógódnośenjow
 sidebar-menu-contextual-password-manager-label =
     .label = Gronidła
+sidebar-menu-more-tools-label =
+    .label = Dalšne rědy
 
 ## Tooltips for sidebar menu items.
 

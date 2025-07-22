@@ -104,6 +104,14 @@ perplexity-callout-primary-label = Kysy Perplexityltä
 perplexity-callout-secondary-label-1 = Hylkää
 perplexity-callout-secondary-label-2 = Selvä
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Salasana tallennettu. Varmuuskopioidaan se.
+fxa-adoption-passwords-subtitle = Suojaa salasanasi synkronoimalla ne laitteillesi salattuna.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Rekisteröidy
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Näytä välilehtien otsikot sivupalkissa
@@ -124,6 +132,17 @@ vertical-tabs-callout-2-subtitle = Tämän asettelun avulla välilehtiluettelosi
 sidebar-pins-callout-title = Ovatko tärkeät välilehdet kateissa?
 sidebar-pins-callout-subtitle = Kokeile kiinnittää välilehdet, jolloin ne pysyvät välilehtiluettelosi kärjessä. Napsauta hiiren oikealla painikkeella välilehteä, jonka haluat kiinnittää, ja valitse sitten Kiinnitä välilehti.
 sidebar-pins-callout-cta-button = Kiinnitä välilehti
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Pidä tärkeät välilehdet käden ulottuvilla
+pin-tabs-callout-1-subtitle = Vedä välilehti välilehtirivin alkuun kiinnittääksesi sen. Tai napsauta hiiren oikealla painikkeella ja valitse Kiinnitä välilehti.
+pin-tabs-callout-cta-1-button = Kiinnitä tämä välilehti
+pin-tabs-callout-2-title = Kiinnitä useimmin käyttämäsi välilehdet
+pin-tabs-callout-2-subtitle = Voit kiinnittää minkä tahansa välilehden vetämällä sen välilehtirivin alkuun. Tai napsauta hiiren oikealla painikkeella ja valitse Kiinnitä välilehti.
+pin-tabs-callout-cta-2-button = Kiinnitä tämä välilehti
+pin-tabs-callout-3-title = Pidä tärkeät sivustot käden ulottuvilla
+pin-tabs-callout-4-title = Kiinnitä useimmin vierailemasi sivustot
 
 ## Sidebar Onboarding Strings
 

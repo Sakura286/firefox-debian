@@ -611,6 +611,10 @@ urlbar-search-mode-indicator-close =
 # engine is unknown.
 urlbar-placeholder =
     .placeholder = Іздеу немесе адрес
+# This placeholder is used when not in search mode and searching in the urlbar
+# is disabled via the keyword.enabled pref.
+urlbar-placeholder-keyword-disabled =
+    .placeholder = Адресті енгізу
 # This placeholder is used in search mode with search engines that search the
 # entire web.
 # Variables
@@ -748,10 +752,10 @@ urlbar-result-action-calculator-result-decimal = = { NUMBER($result, maximumSign
 #   $temperature (number) - The temperature value
 #   $unit (String) - The unit for the temperature, either "C" or "F"
 #   $city (String) - The name of the city the weather data is for
-#   $region (String) - The name of the city's region. Depending on the user's
-#       location in relation to the city, this may be the name or abbreviation
-#       of one of the city's administrative divisions like a province or state,
-#       or it may be the name of the city's country.
+#   $region (String) - The name of the city's region or country. Depending on
+#       the user's location in relation to the city, this may be the name or
+#       abbreviation of one of the city's administrative divisions like a
+#       province or state, or it may be the name of the city's country.
 urlbar-result-weather-title = { $city }, { $region } аймағында <strong>{ $temperature }°{ $unit }</strong>
 # Shows the name of the provider of weather data in a weather suggestion in the
 # urlbar.
@@ -786,6 +790,8 @@ urlbar-searchmode-actions =
     .label = Әрекеттер
 urlbar-searchmode-exit-button =
     .tooltiptext = Жабу
+urlbar-searchmode-default =
+    .tooltiptext = Негізгі іздеу жүйесі
 # Label shown on the top of Searchmode Switcher popup. After this label, the
 # available search engines will be listed.
 urlbar-searchmode-popup-description = Осы рет, келесімен іздеу:
@@ -1090,6 +1096,8 @@ navbar-accessible =
     .aria-label = Навигация
 navbar-downloads =
     .label = Жүктемелер
+navbar-overflow-2 =
+    .tooltiptext = Көбірек құралдар
 navbar-overflow =
     .tooltiptext = Көбірек құралдар…
 # Variables:
@@ -1283,5 +1291,3 @@ file-picker-crashed-show-in-folder =
 ## Onboarding Finish Setup checklist
 
 onboarding-checklist-button-label = Орнатуды аяқтау
-onboarding-finish-setup-button-label =
-    .label = Орнатуды аяқтау

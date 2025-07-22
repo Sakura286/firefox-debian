@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = AI chatbot
-menu-view-review-checker =
-    .label = Marandu’i rechajeyha
 menu-view-contextual-password-manager =
     .label = Ñe’ẽñemikuéra
 sidebar-options-menu-button =
@@ -70,6 +68,7 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Emyasãi tenda yke embohasávo anguja’i
+sidebar-manage-extensions = Eñangareko jepysokuére
 
 ## Labels for sidebar context menu items
 
@@ -103,6 +102,10 @@ sidebar-context-menu-customize-sidebar =
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Emboty tendayke { $deviceName }-pe
+sidebar-context-menu-remove-extension2 =
+    .label = Embogue { -brand-short-name }-gui
+sidebar-context-menu-unpin-extension =
+    .label = Embogue tenda ykégui
 
 ## Labels for sidebar history context menu items
 
@@ -125,10 +128,10 @@ sidebar-menu-bookmarks-label =
     .label = Techaukaha
 sidebar-menu-customize-label =
     .label = Embohéra ta’ãngarupa ykegua
-sidebar-menu-review-checker-label =
-    .label = Marandu’i rechajeyha
 sidebar-menu-contextual-password-manager-label =
     .label = Ñe’ẽñemi
+sidebar-menu-more-tools-label =
+    .label = Heta tembiporu
 
 ## Tooltips for sidebar menu items.
 

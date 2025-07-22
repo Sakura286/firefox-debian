@@ -572,12 +572,12 @@ mlmodel-about-inference = { -brand-short-name } używa tego na about:inference
 mlmodel-link-preview = { -brand-short-name } używa tego do generowania punktów kluczowych podczas podglądu odnośników
 mlmodel-pdfjs = { -brand-short-name } używa tego do tworzenia tekstu alternatywnego dla obrazów dodawanych do plików PDF
 mlmodel-smart-tab-topic-engine = { -brand-short-name } używa tego do podpowiadania nazw grup kart
-mlmodel-smart-tab-embedding-engine = { -brand-short-name } używa tego do podpowiadania kart grup kart
+mlmodel-smart-tab-embedding-engine = { -brand-short-name } używa tego do proponowania organizacji kart w grupach kart
 # AI Model will be downloaded on the users device and used locally
 addon-category-mlmodel = Sztuczna inteligencja na urządzeniu
 addon-category-mlmodel-title =
     .title = Sztuczna inteligencja na urządzeniu
-mlmodel-heading = Zarządzaj modelami sztucznej inteligencji na urządzeniu
+mlmodel-heading = Zarządzanie modelami sztucznej inteligencji na urządzeniu
 mlmodel-description = Niektóre funkcje i rozszerzenia { -brand-short-name(case: "gen") } korzystają z modeli sztucznej inteligencji działających lokalnie na Twoim urządzeniu. Takie podejście chroni Twoją prywatność i w wielu przypadkach przyspiesza działanie. <a data-l10n-name="learn-more">Więcej informacji</a>
 # Label for button that when clicked removed local model
 mlmodel-remove-addon-button =

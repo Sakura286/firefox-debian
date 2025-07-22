@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = Chatbot IA
-menu-view-review-checker =
-    .label = Verifiche recensions
 menu-view-contextual-password-manager =
     .label = Passwords
 sidebar-options-menu-button =
@@ -70,6 +68,7 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Slargje la sbare laterâl passant sore cul mouse
+sidebar-manage-extensions = Gjestìs estensions
 
 ## Labels for sidebar context menu items
 
@@ -103,6 +102,10 @@ sidebar-context-menu-customize-sidebar =
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Siere schede su { $deviceName }
+sidebar-context-menu-remove-extension2 =
+    .label = Gjave di { -brand-short-name }
+sidebar-context-menu-unpin-extension =
+    .label = Gjave de sbare laterâl
 
 ## Labels for sidebar history context menu items
 
@@ -125,8 +128,6 @@ sidebar-menu-bookmarks-label =
     .label = Segnelibris
 sidebar-menu-customize-label =
     .label = Personalize sbare laterâl
-sidebar-menu-review-checker-label =
-    .label = Verifiche recensions
 sidebar-menu-contextual-password-manager-label =
     .label = Passwords
 

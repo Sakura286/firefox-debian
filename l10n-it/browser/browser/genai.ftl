@@ -51,11 +51,20 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Chiedi a { $provider }
+genai-menu-open-generic =
+    .label = Apri chatbot IA
+# $provider (string) - name of the provider
+genai-menu-open-provider =
+    .label = Apri { $provider }
 genai-menu-remove-generic =
     .label = Rimuovi chatbot IA
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = Rimuovi { $provider }
+genai-menu-remove-sidebar =
+    .label = Rimuovi dalla barra laterale
+genai-menu-new-badge = Novità
+genai-menu-summarize-page = Riassumi pagina
 genai-input-ask-generic =
     .placeholder = Chiedi al chatbot IA…
 # $provider (string) - name of the provider
@@ -74,6 +83,20 @@ genai-shortcuts-selected-warning =
     .message = Hai selezionato circa { $selectionLength } caratteri. Il numero di caratteri che possiamo inviare a { $provider } è di circa { $maxLength }.
 genai-shortcuts-hide =
     .label = Nascondi scorciatoia per i chatbot
+genai-menu-no-provider =
+    .label = Chiedi a un chatbot IA
+genai-menu-choose-chatbot =
+    .label = Scegli un chatbot IA
+genai-menu-ask-generic-2 =
+    .label = Chiedi al chatbot IA
+    .accesskey = h
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = Chiedi a { $provider }
+    .accesskey = h
+genai-menu-no-provider-2 =
+    .label = Chiedi a un chatbot IA
+    .accesskey = h
 
 ## Chatbot header
 
@@ -97,6 +120,10 @@ genai-options-hide-shortcut =
     .label = Nascondi scorciatoia quando si seleziona del testo
 genai-options-about-chatbot =
     .label = Informazioni sui chatbot IA in { -brand-short-name }
+
+## Chatbot footer
+
+genai-page-button-summarize = Riassumi pagina
 
 ## Chatbot onboarding
 
@@ -132,6 +159,15 @@ genai-onboarding-select-primary = Avvia la chat
 genai-chatbot-contextual-title = Utilizza un chatbot IA senza cambiare scheda
 genai-chatbot-contextual-subtitle = Scrivi nella chat e naviga fianco a fianco quando aggiungi un chatbot IA nella barra laterale di { -brand-short-name }.
 genai-chatbot-contextual-button = Scegli un chatbot
+genai-chatbot-summarize-title = Novità! Riassumi le pagine in un clic
+genai-chatbot-summarize-button = Riassumi pagina
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-provider-subtitle = Fai clic con il tasto destro del mouse sul chatbot IA nella barra laterale e scegli “Riassumi pagina”.
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-generic-subtitle = Fai clic con il tasto destro del mouse sul pulsante con l’immagine di una scintilla nella barra laterale e scegli “Riassumi pagina”. La prima volta dovrai scegliere quale chatbot IA usare.
+# “Summarize page” should be consistent with the translation for the string genai-page-button-summarize
+genai-chatbot-summarize-footer-provider-subtitle = Apri il chatbot IA nella barra laterale e scegli “Riassumi pagina” in basso.
+genai-chatbot-summarize-footer-generic-subtitle = Aggiungi un chatbot IA alla barra laterale di { -brand-short-name } per riassumere rapidamente le pagine.
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.

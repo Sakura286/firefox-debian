@@ -32,14 +32,20 @@ firefoxview-tabpickup-progress-label = { $percentValue }% completado
 firefoxview-tabpickup-step-signin-header = Cambiar sen problemas entre dispositivos
 firefoxview-tabpickup-step-signin-description = Para ver as lapelas do seu teléfono aquí, primeiro inicie sesión ou cree unha conta.
 firefoxview-tabpickup-step-signin-primarybutton = Continuar
+firefoxview-syncedtabs-signin-header-2 = O teu { -brand-product-name } en todos os teus dispositivos
+firefoxview-syncedtabs-signin-description-2 = Para ver as pestanas que tes abertas no teu teléfono e noutros dispositivos, accede ou crea unha conta. Cunha conta, tamén podes sincronizar os teus contrasinais, o historial e moito máis.
 firefoxview-syncedtabs-signin-primarybutton-2 = Identificarse
 firefoxview-syncedtabs-signin-header = Colla pestanas desde calquera lugar
+firefoxview-syncedtabs-signin-description = Para ver as túas pestanas desde onde uses { -brand-product-name }, accede á túa conta. Se non tes unha conta, guiarémoste a través dos pasos de rexistro.
 firefoxview-syncedtabs-signin-primarybutton = Acceder ou rexistrarse
 firefoxview-tabpickup-adddevice-header = Sincronice { -brand-product-name } no seu teléfono ou tableta
 firefoxview-tabpickup-adddevice-description = Descargar { -brand-product-name } para móbil e iniciar sesión alí.
 firefoxview-tabpickup-adddevice-learn-how = Aprender como
 firefoxview-tabpickup-adddevice-primarybutton = Obter { -brand-product-name } para móbiles
+firefoxview-syncedtabs-adddevice-header-2 = Coller pestanas desde calquera lugar
+firefoxview-syncedtabs-adddevice-description-2 = Accede con { -brand-product-name } no teu teléfono ou noutro ordenador para ver as pestanas aquí. Obtén información sobre como <a data-l10n-name="url">conectar dispositivos adicionais</a>.
 firefoxview-syncedtabs-adddevice-header = Acceda en { -brand-product-name } nos seus outros dispositivos
+firefoxview-syncedtabs-adddevice-description = Para ver as túas pestanas desde onde uses { -brand-product-name }, inicia sesión en todos os teus dispositivos. Obtén información sobre como <a data-l10n-name="url">conectar dispositivos adicionais</a>.
 firefoxview-syncedtabs-adddevice-primarybutton = Probe { -brand-product-name } para móbiles
 firefoxview-tabpickup-synctabs-header = Activar a sincronización de lapelas
 firefoxview-tabpickup-synctabs-description = Permitir que { -brand-short-name } comparta lapelas entre dispositivos.
@@ -49,8 +55,10 @@ firefoxview-syncedtabs-synctabs-header = Actualizar a súa configuración de sin
 firefoxview-syncedtabs-synctabs-description = Para ver as lapelas doutros dispositivos, cómpre sincronizar as lapelas abertas.
 firefoxview-syncedtabs-synctabs-checkbox = Permitir que se sincronicen as pestanas abertas
 firefoxview-syncedtabs-loading-header = Sincronización en curso
+firefoxview-syncedtabs-loading-description = Cando remate, verás todas as pestanas que teñas abertas noutros dispositivos. Volve a consultar pronto.
 firefoxview-tabpickup-fxa-admin-disabled-header = A súa organización desactivou a sincronización
 firefoxview-tabpickup-fxa-admin-disabled-description = { -brand-short-name } non pode sincronizar lapelas entre dispositivos porque a persoa administradora do seu sistema desactivou a sincronización.
+firefoxview-tabpickup-fxa-disabled-by-policy-description = { -brand-short-name } non pode sincronizar as pestanas entre os dispositivos porque a túa organización desactivou a sincronización.
 firefoxview-tabpickup-network-offline-header = Comprobe a súa conexión a internet
 firefoxview-tabpickup-network-offline-description = Se está a usar unha devasa ou un proxy, comprobe que { -brand-short-name } teña permiso para acceder á web.
 firefoxview-tabpickup-network-offline-primarybutton = Tentar de novo
@@ -215,6 +223,7 @@ firefoxview-view-more-browsing-history = Ver máis historial de navegación
 
 firefoxview-history-empty-header = Volva a onde estivo
 firefoxview-history-empty-description = A medida que navegues, as páxinas que visites listaranse aquí.
+firefoxview-history-empty-description-two = Protexer a túa privacidade é o centro do que facemos. É por iso que podes controlar a actividade que { -brand-short-name } lembra na <a data-l10n-name="history-settings-url">configuración do historial</a>.
 
 ##
 
@@ -225,6 +234,10 @@ firefoxview-choose-browser-button = Escoller o navegador
 ## Message displayed in Firefox View when the user has chosen to never remember History
 
 firefoxview-dont-remember-history-empty-header = Nada que mostrar
+firefoxview-dont-remember-history-empty-description = Protexer a túa privacidade é o centro do que facemos. É por iso que podes controlar a actividade que { -brand-short-name } lembra.
+firefoxview-dont-remember-history-empty-description-two = Segundo a túa configuración actual, { -brand-short-name } non lembra a túa actividade mentres navegas. Para cambialo, <a data-l10n-name="history-settings-url-two">cambia a configuración do teu historial para lembrar o teu historial</a>.
+firefoxview-dont-remember-history-empty-header-2 = Tes o control do que { -brand-short-name } lembra
+firefoxview-dont-remember-history-empty-description-one = Nestes momentos, { -brand-short-name } non lembra a túa actividade de navegación. Para cambialo, <a data-l10n-name="history-settings-url-two">actualiza a configuración do teu historial</a>.
 
 ##
 
@@ -236,10 +249,13 @@ firefoxview-import-history-close-button =
 ## Text displayed in a dismissable banner to import bookmarks/history from another browser
 
 firefoxview-import-history-header = Importar o historial desde outro navegador
+firefoxview-import-history-description = Fai de { -brand-short-name } o teu navegador de referencia. Importa o historial de navegación, os marcadores e moito máis.
 
 ## Message displayed in Firefox View when the user has no recently closed tabs data
 
 firefoxview-recentlyclosed-empty-header = Pechou unha pestana demasiado pronto?
+firefoxview-recentlyclosed-empty-description = Aquí atoparás as pestanas que pechaches recentemente, para que poidas volver abrir calquera delas rapidamente.
+firefoxview-recentlyclosed-empty-description-two = Para buscar pestanas de hai moito tempo, consulta o teu <a data-l10n-name="history-url">historial de navegación</a>.
 
 ## This message is displayed below the name of another connected device when it doesn't have any open tabs.
 

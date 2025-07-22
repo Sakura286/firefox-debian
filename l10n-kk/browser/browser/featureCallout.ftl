@@ -95,6 +95,11 @@ perplexity-callout-primary-label = Perplexity сұрау
 perplexity-callout-secondary-label-1 = Елемеу
 perplexity-callout-secondary-label-2 = Түсіндім
 
+## Account Adoption Passwords callout strings
+
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Тіркелу
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Беттер атауларын бүйір панельде көрсету
@@ -112,6 +117,13 @@ vertical-tabs-callout-2-title = Көптеген беттерді ашық ұс�
 ## Sidebar Vertical Tabs Pinning Strings
 
 sidebar-pins-callout-cta-button = Бетті бекіту
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-cta-1-button = Бұл бетті бекіту
+pin-tabs-callout-2-title = Жиі кіретін беттерді бекітіңіз
+pin-tabs-callout-cta-2-button = Бұл бетті бекіту
+pin-tabs-callout-3-title = Маңызды сайттарды қол жетімді жерде сақтаңыз
 
 ## Sidebar Onboarding Strings
 

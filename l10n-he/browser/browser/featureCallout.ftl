@@ -89,6 +89,14 @@ perplexity-callout-primary-label = לשאול את Perplexity
 perplexity-callout-secondary-label-1 = סגירה
 perplexity-callout-secondary-label-2 = הבנתי
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = הססמה נשמרה. בואו נגבה אותה.
+fxa-adoption-passwords-subtitle = ניתן להגן על הססמאות שלך על־ידי סנכרונם למכשירים שלך באמצעות הצפנה.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = הרשמה
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = הצגת כותרות של לשוניות בסרגל הצד
@@ -99,9 +107,9 @@ sidebar-button-callout-vertical-tabs = כדי לצפות בלשוניות שלך
 
 vertical-tabs-callout-1-title = התחלת ללכת לאיבוד מרוב לשוניות?
 vertical-tabs-callout-1-subtitle = ניתן לנסות את פריסת הלשוניות האנכיות החדשה שלנו כדי לסרוק במהירות את רשימת הלשוניות שלך. נסיינים מוקדמים מדווחים שהפריסה הזו עוזרת להם להרגיש מאורגנים יותר. ניתן להחזיר בחזרה לפריסה הקודמת בכל עת.
-vertical-tabs-callout-1-cta-button = נסו לשוניות אנוכיות
+vertical-tabs-callout-1-cta-button = נסו לשוניות אנכיות
 vertical-tabs-callout-2-cta-button = לנסות כעת
-vertical-tabs-callout-2-title = יש לך הרבה לשוניות פתוחות? אולי כדאי לנסות לשוניות אנוכיות.
+vertical-tabs-callout-2-title = יש לך הרבה לשוניות פתוחות? אולי כדאי לנסות לשוניות אנכיות.
 vertical-tabs-callout-2-subtitle = פריסה זו מקלה על סריקה מהירה של רשימת הלשוניות שלך. בנוסף, באפשרותך להתאים את הרוחב כדי לראות יותר או פחות מכותרות הלשוניות שלך.
 
 ## Sidebar Vertical Tabs Pinning Strings
@@ -109,6 +117,17 @@ vertical-tabs-callout-2-subtitle = פריסה זו מקלה על סריקה מה
 sidebar-pins-callout-title = התחלת לאבד מעקב אחרי הלשוניות החשובות שלך?
 sidebar-pins-callout-subtitle = ניתן לנסות לנעוץ אותם, מה שמשאיר אותם בראש רשימת הלשוניות שלך. עושים זאת על־ידי לחיצה על לחצן העכבר הימני על לשונית שברצונך להצמיד, ולאחר מכן בחירה באפשרות ״נעיצת לשונית״.
 sidebar-pins-callout-cta-button = נעיצת לשונית
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = לשמור על לשוניות חשובות בהישג יד
+pin-tabs-callout-1-subtitle = ניתן לגרור לשונית לתחילת רצועת הלשוניות כדי לנעוץ אותה. או ללחוץ לחיצה ימנית ולבחור באפשרות ״נעיצת לשונית״.
+pin-tabs-callout-cta-1-button = נעיצת לשונית זו
+pin-tabs-callout-2-title = נעיצת לשוניות שבהן מבקרים הכי הרבה
+pin-tabs-callout-2-subtitle = כדי לנעוץ כל לשונית, יש לגרור אותה לתחילת רצועת הלשוניות. או ללחוץ לחיצה ימנית ולבחור באפשרות ״נעיצת לשונית״.
+pin-tabs-callout-cta-2-button = נעיצת לשונית זו
+pin-tabs-callout-3-title = לשמור על אתרים חשובים בהישג יד
+pin-tabs-callout-4-title = נעיצת אתרים שבהם מבקרים הכי הרבה
 
 ## Sidebar Onboarding Strings
 

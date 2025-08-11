@@ -47,20 +47,29 @@ genai-prompt-prefix-selection = Jeg er på siden «{ $tabTitle }» med «{ $sele
 ## Chatbot menu shortcuts
 
 genai-menu-ask-generic =
-    .label = Spør AI chatbot
+    .label = Spør AI-chatbot
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Spør { $provider }
+genai-menu-open-generic =
+    .label = Open AI Chatbot
+# $provider (string) - name of the provider
+genai-menu-open-provider =
+    .label = Åpne { $provider }
 genai-menu-remove-generic =
     .label = Fjern AI-chatbot
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = Fjern { $provider }
+genai-menu-remove-sidebar =
+    .label = Fjern fra sidestolpe
+genai-menu-new-badge = Ny
+genai-menu-summarize-page = Oppsummer side
 genai-input-ask-generic =
     .placeholder = Spør AI chatbot…
 # $provider (string) - name of the provider
 genai-input-ask-provider =
-    .placeholder = Spør { $provider }…
+    .placeholder = Spør { $provider } …
 # $selectionLength (number) - selected text length
 # $maxLength (number) - max length of what can be selected
 genai-shortcuts-selected-warning-generic =
@@ -80,6 +89,10 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Skjul chatbot-snarvei
+genai-menu-no-provider =
+    .label = Spør en AI-chatbot
+genai-menu-choose-chatbot =
+    .label = Velg en AI-chatbot
 
 ## Chatbot header
 
@@ -91,7 +104,7 @@ genai-header-options-button =
 genai-header-close-button =
     .title = Lukk
 genai-provider-view-details =
-    .label = Vis samtalerobot-detaljer
+    .label = Vis chatbot-detaljer
 genai-options-reload-generic =
     .label = Last inn AI-chatboten på nytt
 # $provider (string) - name of the provider
@@ -103,6 +116,10 @@ genai-options-hide-shortcut =
     .label = Skjul snarvei når du velger tekst
 genai-options-about-chatbot =
     .label = Om AI-chatboter i { -brand-short-name }
+
+## Chatbot footer
+
+genai-page-button-summarize = Oppsummer side
 
 ## Chatbot onboarding
 
@@ -133,11 +150,20 @@ genai-onboarding-lechat-tooltip =
     .title = Le Chat Mistral
 genai-onboarding-lechat-learn = Les mer om Le Chat
 genai-onboarding-select-header = Marker tekst for å se forslag
-genai-onboarding-select-description = Når du velger tekst, foreslår vi spørsmål du kan sende til chatboten. Du kan også skrive inn dine egne spørsmål.
+genai-onboarding-select-description = Når du velger tekst, foreslår vi instrukser du kan sende til chatboten. Du kan også skrive inn dine egne instrukser.
 genai-onboarding-select-primary = Begynn å chatte
 genai-chatbot-contextual-title = Bruk en AI-chatbot uten å bytte faner
 genai-chatbot-contextual-subtitle = Chat og surf side om side når du legger til en AI-chatbot i { -brand-short-name }-sidestolpen.
 genai-chatbot-contextual-button = Velg en chatbot
+genai-chatbot-summarize-title = Nyhet! Oppsummer sider med ett klikk
+genai-chatbot-summarize-button = Oppsummer side
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-provider-subtitle = Høyreklikk på AI-chatboten din i sidestolpen og velg «Oppsummer side».
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-generic-subtitle = Høyreklikk på sparkles-knappen i sidestolpen og velg «Oppsummer side». Første gang velger du også en AI-chatbot.
+# “Summarize page” should be consistent with the translation for the string genai-page-button-summarize
+genai-chatbot-summarize-footer-provider-subtitle = Åpne AI-chatboten din i sidestolpen og velg «Oppsummer side» nederst.
+genai-chatbot-summarize-footer-generic-subtitle = Legg til en AI-chatbot i { -brand-short-name }-sidestolpen for å raskt oppsummere sider.
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.

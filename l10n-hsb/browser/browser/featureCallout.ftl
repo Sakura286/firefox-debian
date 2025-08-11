@@ -104,6 +104,14 @@ perplexity-callout-primary-label = Perplexity so prašeć
 perplexity-callout-secondary-label-1 = Zaćisnyć
 perplexity-callout-secondary-label-2 = Sym zrozumił
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Hesło je so składowało. Zawěsćmy jo.
+fxa-adoption-passwords-subtitle = Synchronizujće swoje hesła ze swojimi gratami ze zaklučowanjom, zo byšće swoje hesła škitał.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Registrować
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Titule rajtarkow w bóčnicy pokazać
@@ -124,6 +132,17 @@ vertical-tabs-callout-2-subtitle = Tute wuhotowanje wam spěšne skenowanje waš
 sidebar-pins-callout-title = Zhubjeće čaru swojich wažnych rajtarkow?
 sidebar-pins-callout-subtitle = Spytajśo je připjeć, štož je horjeka we wašej lisćinje rajtarkow wostaji. Klikńće z prawej tastu na rajtark, kotryž chceće připjeć a wubjerće potom Rajtark připjeć.
 sidebar-pins-callout-cta-button = Rajtark připinyć
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Dźeržće wažne rajtarki k ruce
+pin-tabs-callout-1-subtitle = Ćehńće rajtark k spočatkej lajsty rajtarkow, zo byšće jón připjał. Abo klikńće z prawej tastu a wubjerće Rajtark připjeć.
+pin-tabs-callout-cta-1-button = Tutón rajtark připjeć
+pin-tabs-callout-2-title = Připniće rajtarki, kotrež najhusćišo wopytujeće
+pin-tabs-callout-2-subtitle = Zo byšće rajtark připjał, ćehńće rajtark k spočatkej lajsty rajtarkow. Abo klikńće z prawej tastu a wubjerće Rajtark připjeć.
+pin-tabs-callout-cta-2-button = Tutón rajtark připjeć
+pin-tabs-callout-3-title = Dźeržće wažne sydła k ruce
+pin-tabs-callout-4-title = Připniće sydła, kotrež najhusćišo wopytujeće
 
 ## Sidebar Onboarding Strings
 

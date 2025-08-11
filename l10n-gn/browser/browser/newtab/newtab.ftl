@@ -8,6 +8,9 @@
 newtab-page-title = Tendayke Pyahu
 newtab-settings-button =
     .title = Eñemomba’e ne Tendayke Pyahu roguére
+newtab-customize-panel-icon-button =
+    .title = Emboava ko kuatiarogue
+newtab-customize-panel-icon-button-label = Ñemomba’ete
 newtab-personalize-settings-icon-label =
     .title = Eñemomba’e tendayke pyahúre
     .aria-label = Ñemboheko
@@ -119,7 +122,6 @@ newtab-menu-show-privacy-info = Ore pytyvõhára ha iñemigua
 newtab-menu-about-fakespot = { -fakespot-brand-name } rehegua
 # Report is a verb (i.e. report issue with the content).
 newtab-menu-report = Momarandu
-newtab-menu-report-content = Emomarandu ko tetepy rehegua
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Joko
@@ -501,6 +503,9 @@ newtab-topic-selection-button-pick-interests = Eiporavo eipotáva
 newtab-section-follow-button = Tapykueho
 newtab-section-following-button = Ahapykueho
 newtab-section-unfollow-button = Ndahapykuehovéima
+# A modal may appear next to the Follow button, directing users to try out the feature
+newtab-section-follow-highlight-title = Eiporuporã nde feed
+newtab-section-follow-highlight-subtitle = Ehapykueho ndegustáva ehecha hag̃ua hetave mbaʼe.
 
 ## Button to block/unblock listed topics
 ## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
@@ -543,6 +548,11 @@ newtab-download-mobile-highlight-body-variant-c = ¿Eikuaápa ikatuha eraha { -b
 newtab-download-mobile-highlight-image =
     .aria-label = QR ayvu emboguejy hag̃ua { -brand-product-name } pumbyrýpe
 
+## Strings for shortcuts highlight
+
+newtab-shortcuts-highlight-title = Eguerohoryvéva ne kuã ykerete
+newtab-shortcuts-highlight-subtitle = Embojuaju jeike pya’eha ereko hag̃ua erohoryvéva nde ykére.
+
 ## Strings for reporting ads and content
 
 newtab-report-content-why-reporting-this =
@@ -576,3 +586,5 @@ newtab-trending-searches-hide-trending =
     .title = Eñomi jeheka ojejapovéva
 newtab-trending-searches-learn-more = Eikuaave
 newtab-trending-searches-dismiss = Eñomi jeheka ojejapovéva
+# "Trending searches refers to popular searches from search engines
+newtab-trending-searches-title = Jeheka ojejapovéva

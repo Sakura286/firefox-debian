@@ -19,6 +19,13 @@
 genai-menu-ask-provider =
     .label = Goulenn digant { $provider }
 # $provider (string) - name of the provider
+genai-menu-open-provider =
+    .label = Digeriñ { $provider }
+# $provider (string) - name of the provider
+genai-menu-remove-provider =
+    .label = Lemel { $provider }
+genai-menu-new-badge = Nevez
+# $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = Goulenn digant { $provider }…
 
@@ -31,6 +38,9 @@ genai-header-close-button =
 # $provider (string) - name of the provider
 genai-options-reload-provider =
     .label = Adkargañ { $provider }
+
+## Chatbot footer
+
 
 ## Chatbot onboarding
 

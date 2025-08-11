@@ -8,6 +8,9 @@
 newtab-page-title = Novo separador
 newtab-settings-button =
     .title = Personalizar a sua página de novo separador
+newtab-customize-panel-icon-button =
+    .title = Personalizar esta página
+newtab-customize-panel-icon-button-label = Personalizar
 newtab-personalize-settings-icon-label =
     .title = Personalizar o novo separador
     .aria-label = Definições
@@ -119,7 +122,6 @@ newtab-menu-show-privacy-info = Os nossos patrocinadores e a sua privacidade
 newtab-menu-about-fakespot = Sobre o { -fakespot-brand-name }
 # Report is a verb (i.e. report issue with the content).
 newtab-menu-report = Reportar
-newtab-menu-report-content = Reportar este conteúdo
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Bloquear
@@ -502,6 +504,9 @@ newtab-topic-selection-button-pick-interests = Escolha os seus interesses
 newtab-section-follow-button = Seguir
 newtab-section-following-button = A seguir
 newtab-section-unfollow-button = Deixar de seguir
+# A modal may appear next to the Follow button, directing users to try out the feature
+newtab-section-follow-highlight-title = Ajuste a sua feed
+newtab-section-follow-highlight-subtitle = Siga os seus interesses para ver mais do que gosta.
 
 ## Button to block/unblock listed topics
 ## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
@@ -544,6 +549,11 @@ newtab-download-mobile-highlight-body-variant-c = Sabia que pode levar o { -bran
 newtab-download-mobile-highlight-image =
     .aria-label = Código QR para transferir o { -brand-product-name } para dispositivos móveis
 
+## Strings for shortcuts highlight
+
+newtab-shortcuts-highlight-title = Os seus favoritos na ponta dos seus dedos
+newtab-shortcuts-highlight-subtitle = Adicione um atalho para manter os seus sites favoritos a um clique de distância.
+
 ## Strings for reporting ads and content
 
 newtab-report-content-why-reporting-this =
@@ -577,3 +587,5 @@ newtab-trending-searches-hide-trending =
     .title = Ocultar pesquisas em alta
 newtab-trending-searches-learn-more = Saber mais
 newtab-trending-searches-dismiss = Ocultar pesquisas em alta
+# "Trending searches refers to popular searches from search engines
+newtab-trending-searches-title = Pesquisas populares

@@ -263,6 +263,10 @@ preferences-web-appearance-choice-input-dark =
     .aria-description = { preferences-web-appearance-choice-tooltip-dark.title }
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
+preferences-web-appearance-override-warning3 =
+    .message = Kontrastinnstillingane dine overstyrer utsjånaden til nettstaden.
+# This can appear when using windows HCM or "Override colors: always" without
+# system colors.
 preferences-web-appearance-override-warning = Fargevala dine overstyrer utsjånaden til nettstaden. <a data-l10n-name="colors-link">Handsam fargar</a>
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
@@ -357,6 +361,9 @@ download-choose-folder =
 download-always-ask-where =
     .label = Spør alltid om kvar eg vil lagre filer
     .accesskey = a
+download-private-browsing-delete =
+    .label = Slett filer som er lasta ned i privat nettlesing når alle private vindauge er attlatne
+    .accesskey = S
 applications-header = Program
 applications-description = Vel korleis { -brand-short-name } handsamar filer du hentar frå nettet eller programma du brukar når du surfar.
 applications-filter =
@@ -647,6 +654,9 @@ home-prefs-weather-header =
     .label = Vêr
 home-prefs-weather-description = Vêrmeldinga i dag, i korte trekk
 home-prefs-weather-learn-more-link = Les meir
+home-prefs-trending-search-header =
+    .label = Populære søk
+home-prefs-trending-search-description = Populære og ofte søkte emne
 # "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
 home-prefs-support-firefox-header =
     .label = Støtt { -brand-product-name }
@@ -1262,8 +1272,13 @@ content-blocking-etp-standard-tcp-rollout-description = Totalt vern mot infokaps
 content-blocking-etp-standard-tcp-rollout-learn-more = Les meir
 content-blocking-etp-standard-tcp-title = Inkluderer totalt vern mot infokapslar, den kraftigaste personvernfunksjonen vår nokon gong
 content-blocking-warning-title = Viktig!
+content-blocking-and-isolating-etp-warning-description-3 = Denne innstillinga kan føre til at enkelte nettstadar ikkje viser innhald eller fungerer som dei skal. Vi tilbyr valfrie unntak for nettstadar som vi veit kan bli påverka av konfigurasjonen din. For å redusere sjansen for nettstadar som ikkje fungerer, bør du tillate desse sporingsunntaka. Om ein nettstad ser ut til å vere øydelagt, kan du slå av sporingsvern for den nettstaden for å laste inn alt innhald og rapportere problemet, slik at vi kan hjelpe til med å fikse det for alle.
 content-blocking-and-isolating-etp-warning-description-2 = Denne innstillinga kan føre til at enkelte nettstadar ikkje viser innhald eller fungerer rett. Dersom ein nettstad verkar øydelagd, kan det vere lurt å slå av sporingsvernet for nettsaden for å få laste inn alt innhaldet.
 content-blocking-warning-learn-how = Les korleis
+content-blocking-baseline-exceptions =
+    .label = Tillat at { -brand-short-name } automatisk brukar unntak som trengst for å unngå større nettstadfeil.
+content-blocking-convenience-exceptions =
+    .label = Bruk også unntak automatisk som berre er nødvendige for å fikse mindre problem og gjere praktiske funksjonar tilgjengelege.
 content-blocking-reload-description = Du må oppdatere fanene dine for å kunne bruke desse endringane.
 content-blocking-reload-tabs-button =
     .label = Oppdater alle faner

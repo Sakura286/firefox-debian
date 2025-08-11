@@ -104,6 +104,14 @@ perplexity-callout-primary-label = Perplexity에 질문
 perplexity-callout-secondary-label-1 = 닫기
 perplexity-callout-secondary-label-2 = 확인
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = 암호가 저장되었습니다. 백업하세요.
+fxa-adoption-passwords-subtitle = 암호화를 통해 비밀번호를 기기에 동기화하여 보호하세요.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = 가입
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = 사이드바에 탭 제목 표시
@@ -124,6 +132,17 @@ vertical-tabs-callout-2-subtitle = 이 레이아웃을 사용하면 탭 목록�
 sidebar-pins-callout-title = 중요한 탭을 잃어버리셨나요?
 sidebar-pins-callout-subtitle = 탭 목록 상단에 유지되도록 고정해 보세요. 고정하려는 탭을 마우스 오른쪽 버튼으로 누른 다음 탭 고정을 선택하세요.
 sidebar-pins-callout-cta-button = 탭 고정
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = 중요한 탭을 가까운 곳에 두기
+pin-tabs-callout-1-subtitle = 탭을 고정하려면, 탭을 탭 표시줄의 시작 부분으로 드래그하세요. 또는 마우스 오른쪽 버튼을 클릭하고 탭 고정을 선택하세요.
+pin-tabs-callout-cta-1-button = 이 탭 고정
+pin-tabs-callout-2-title = 가장 많이 방문한 탭 고정
+pin-tabs-callout-2-subtitle = 탭을 고정하려면, 탭을 탭 표시줄의 시작 부분으로 드래그하세요. 또는 마우스 오른쪽 버튼을 클릭하고 탭 고정을 선택하세요.
+pin-tabs-callout-cta-2-button = 이 탭 고정
+pin-tabs-callout-3-title = 중요한 사이트를 가까운 곳에 두기
+pin-tabs-callout-4-title = 가장 많이 방문하는 사이트 고정
 
 ## Sidebar Onboarding Strings
 

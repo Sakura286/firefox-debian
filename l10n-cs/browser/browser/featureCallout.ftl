@@ -124,6 +124,14 @@ perplexity-callout-primary-label = Zeptejte se Perplexity
 perplexity-callout-secondary-label-1 = Zavřít
 perplexity-callout-secondary-label-2 = Rozumím
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Heslo uloženo. Pojďme ho zazálohovat.
+fxa-adoption-passwords-subtitle = Chraňte svá hesla synchronizací se zařízeními pomocí šifrování.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Přihlásit se
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Zobrazovat názvy panelů v postranní liště
@@ -144,6 +152,17 @@ vertical-tabs-callout-2-subtitle = Toto rozložení usnadňuje rychlé procháze
 sidebar-pins-callout-title = Ztrácíte přehled o důležitých panelech?
 sidebar-pins-callout-subtitle = Zkuste si je připnout, abyste je měli na začátku seznamu panelů. Klepněte pravým tlačítkem myši na panel, který chcete připnout, a vyberte možnost Připnout panel.
 sidebar-pins-callout-cta-button = Připnout panel
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Mějte důležité panely po ruce
+pin-tabs-callout-1-subtitle = Přetažením panelu na začátek lišty panelů jej připnete. Nebo klepněte pravým tlačítkem myši a vyberte možnost Připnout panel.
+pin-tabs-callout-cta-1-button = Připnout tento panel
+pin-tabs-callout-2-title = Připněte si nejnavštěvovanější panely
+pin-tabs-callout-2-subtitle = Chcete-li připnout libovolný panel, přetáhněte ji na začátek lišty panelů. Nebo klepněte pravým tlačítkem myši a vyberte možnost Připnout panel.
+pin-tabs-callout-cta-2-button = Připnout tento panel
+pin-tabs-callout-3-title = Mějte důležité stránky pořád po ruce
+pin-tabs-callout-4-title = Připněte si nejnavštěvovanější stránky
 
 ## Sidebar Onboarding Strings
 

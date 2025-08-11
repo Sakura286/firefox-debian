@@ -39,3 +39,9 @@ more-from-moz-mozilla-monitor-button = Erekóke { -monitor-brand-short-name }
 more-from-moz-solo-title = { -solo-ai-brand-name } AI
 more-from-moz-solo-description = Emoheñói ne ñanduti rendarã ha eiporu hendatee voi viru’ỹetére.
 more-from-moz-solo-button = Eiporu { -solo-ai-brand-name }
+
+## These strings are for the MDN card in about:preferences moreFromMozilla page
+
+more-from-moz-mdn-title = MDN ñandutigua kuatiatee
+more-from-moz-mdn-description = Eikuaa ñanduti ñemboguata kuaukaha ndive ha opamba’e reigua ha tuichaháicha.
+more-from-moz-mdn-button = Eñembokatupyry ñanduti mboguatarãme

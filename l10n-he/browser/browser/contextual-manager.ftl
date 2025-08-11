@@ -152,6 +152,8 @@ contextual-manager-passwords-password-already-exists-error-button = מעבר ל�
 contextual-manager-passwords-update-password-success-heading =
     .heading = הססמה נשמרה
 contextual-manager-passwords-update-password-success-button = סיום
+contextual-manager-passwords-update-username-success-heading =
+    .heading = שם המשתמש נשמר
 # Message to confirm successful removal of a password/passwords.
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-delete-password-success-heading =
@@ -197,6 +199,7 @@ contextual-manager-passwords-no-username-heading-and-message =
     .heading = הוספת שם משתמש
     .message = מומלץ להוסיף שם משתמש כדי להתחבר מהר יותר.
 contextual-manager-passwords-add-username-button = הוספת שם משתמש
+contextual-manager-passwords-title = ססמאות
 
 ## Login Form
 
@@ -259,6 +262,22 @@ contextual-manager-view-alert-heading =
     .heading = הצגת התרעה
 contextual-manager-view-alert-button =
     .tooltiptext = סקירת התרעה
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-heading-2 =
+    .heading =
+        { $count ->
+            [1] הצגת התרעה
+           *[other] הצגת התרעות
+        }
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-button-2 =
+    .tooltiptext =
+        { $count ->
+            [1] סקירת התרעה
+           *[other] סקירת התרעות
+        }
 contextual-manager-show-password-button =
     .aria-label = הצגת הססמה
     .title = הצגת הססמה

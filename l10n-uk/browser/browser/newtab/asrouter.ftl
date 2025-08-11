@@ -256,7 +256,7 @@ device-migration-fxa-spotlight-sync-primary-button = Розпочати
 ## Set as Default PDF Reader Infobar
 
 # The question portion of the following message should have the <strong> and </strong> tags surrounding it.
-pdf-default-notification-message = <strong>Зробити { -brand-short-name } типовою  програмою читання PDF?</strong> Використовуйте { -brand-short-name }, щоб читати та редагувати PDF-файли, збережені на вашому комп’ютері.
+pdf-default-notification-message = <strong>Зробити { -brand-short-name } типовою програмою читання PDF?</strong> Використовуйте { -brand-short-name }, щоб читати й редагувати PDF-файли, збережені на вашому комп'ютері.
 pdf-default-notification-set-default-button =
     .label = Установити типовим
 pdf-default-notification-decline-button =
@@ -312,7 +312,7 @@ root-certificate-windows-background-notification-update-button = Оновити 
 
 fxa-menu-message-close-button =
     .title = Закрити
-    .aria-label = З
+    .aria-label = Закрити
 fxa-menu-message-sign-up-button = Зареєструватись
 fxa-menu-message-sync-devices-primary-text = Синхронізуйте всі свої пристрої
 fxa-menu-message-sync-devices-secondary-text = Миттєво отримуйте свої дані, як-от закладки та паролі, всюди, де ви використовуєте { -brand-short-name }.

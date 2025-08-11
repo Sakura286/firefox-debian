@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = Chatbot IA
-menu-view-review-checker =
-    .label = Verificator de recension
 menu-view-contextual-password-manager =
     .label = Contrasignos
 sidebar-options-menu-button =
@@ -59,7 +57,7 @@ sidebar-customize-firefox-settings = Gerer parametros de { -brand-short-name }
 sidebar-vertical-tabs =
     .label = Schedas vertical
 sidebar-settings =
-    .label = Configurationes del barra lateral
+    .label = Parametros del barra lateral
 sidebar-hide-tabs-and-sidebar =
     .label = Celar schedas e barra lateral
 sidebar-show-on-the-right =
@@ -69,7 +67,8 @@ sidebar-show-on-the-left =
 # Option to automatically expand the collapsed sidebar when the mouse pointer
 # hovers over it.
 expand-sidebar-on-hover =
-    .label = Expander barra lateral al survolo
+    .label = Expander le barra lateral al passage del mouse
+sidebar-manage-extensions = Gerer extensiones
 
 ## Labels for sidebar context menu items
 
@@ -103,6 +102,10 @@ sidebar-context-menu-customize-sidebar =
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Clauder schedas in { $deviceName }
+sidebar-context-menu-remove-extension2 =
+    .label = Remover de { -brand-short-name }
+sidebar-context-menu-unpin-extension =
+    .label = Remover del barra lateral
 
 ## Labels for sidebar history context menu items
 
@@ -111,7 +114,7 @@ sidebar-history-context-menu-delete-page-2 =
 sidebar-history-context-menu-bookmark-page =
     .label = Adder pagina al marcapaginas…
 sidebar-history-context-menu-delete-pages =
-    .label = Deler paginas ab chronologia
+    .label = Deler paginas del chronologia
 
 ## Labels for sidebar menu items.
 
@@ -125,10 +128,10 @@ sidebar-menu-bookmarks-label =
     .label = Marcapaginas
 sidebar-menu-customize-label =
     .label = Personalisar le barra lateral
-sidebar-menu-review-checker-label =
-    .label = Verificator de recension
 sidebar-menu-contextual-password-manager-label =
     .label = Contrasignos
+sidebar-menu-more-tools-label =
+    .label = Altere utensiles
 
 ## Tooltips for sidebar menu items.
 

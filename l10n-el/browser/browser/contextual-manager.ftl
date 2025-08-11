@@ -99,7 +99,7 @@ contextual-manager-passwords-export-file-picker-csv-filter-title =
 contextual-manager-passwords-remove-all-title =
     { $total ->
         [1] Αφαίρεση κωδικού πρόσβασης;
-       *[other] Remove all { $total } passwords?
+       *[other] Αφαίρεση και των { $total } κωδικών πρόσβασης;
     }
 # Checkbox label to confirm the removal of saved passwords
 #   $total (number) - Total number of passwords
@@ -151,6 +151,8 @@ contextual-manager-passwords-password-already-exists-error-button = Μετάβα
 contextual-manager-passwords-update-password-success-heading =
     .heading = Ο κωδικός πρόσβασης αποθηκεύτηκε
 contextual-manager-passwords-update-password-success-button = Τέλος
+contextual-manager-passwords-update-username-success-heading =
+    .heading = Το όνομα χρήστη αποθηκεύτηκε
 # Message to confirm successful removal of a password/passwords.
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-delete-password-success-heading =
@@ -196,6 +198,7 @@ contextual-manager-passwords-no-username-heading-and-message =
     .heading = Προσθήκη ονόματος χρήστη
     .message = Προσθέστε ένα για ταχύτερη σύνδεση.
 contextual-manager-passwords-add-username-button = Προσθήκη ονόματος χρήστη
+contextual-manager-passwords-title = Κωδικοί πρόσβασης
 
 ## Login Form
 
@@ -258,6 +261,22 @@ contextual-manager-view-alert-heading =
     .heading = Προβολή ειδοποίησης
 contextual-manager-view-alert-button =
     .tooltiptext = Έλεγχος ειδοποίησης
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-heading-2 =
+    .heading =
+        { $count ->
+            [1] Προβολή ειδοποίησης
+           *[other] View alerts
+        }
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-button-2 =
+    .tooltiptext =
+        { $count ->
+            [1] Έλεγχος ειδοποίησης
+           *[other] Review alerts
+        }
 contextual-manager-show-password-button =
     .aria-label = Εμφάνιση κωδικού πρόσβασης
     .title = Εμφάνιση κωδικού πρόσβασης

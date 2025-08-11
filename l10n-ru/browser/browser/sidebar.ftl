@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = ИИ-чат-бот
-menu-view-review-checker =
-    .label = Проверка отзывов
 menu-view-contextual-password-manager =
     .label = Пароли
 sidebar-options-menu-button =
@@ -70,6 +68,7 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Развернуть боковую панель при наведении
+sidebar-manage-extensions = Управление расширениями
 
 ## Labels for sidebar context menu items
 
@@ -103,6 +102,10 @@ sidebar-context-menu-customize-sidebar =
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Закрыть вкладку на { $deviceName }
+sidebar-context-menu-remove-extension2 =
+    .label = Удалить из { -brand-short-name }
+sidebar-context-menu-unpin-extension =
+    .label = Удалить с боковой панели
 
 ## Labels for sidebar history context menu items
 
@@ -125,10 +128,10 @@ sidebar-menu-bookmarks-label =
     .label = Закладки
 sidebar-menu-customize-label =
     .label = Настройка боковой панели
-sidebar-menu-review-checker-label =
-    .label = Проверка отзывов
 sidebar-menu-contextual-password-manager-label =
     .label = Пароли
+sidebar-menu-more-tools-label =
+    .label = Другие инструменты
 
 ## Tooltips for sidebar menu items.
 

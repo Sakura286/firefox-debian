@@ -104,6 +104,14 @@ perplexity-callout-primary-label = Pregúntale a Perplexity
 perplexity-callout-secondary-label-1 = Ocultar
 perplexity-callout-secondary-label-2 = Entendido
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Contraseña guardada. Ahora hagamos una copia de seguridad.
+fxa-adoption-passwords-subtitle = Protege tus contraseñas sincronizándolas con tus dispositivos cifradas.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Registrarse
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Mostrar títulos de pestañas en la barra lateral
@@ -124,6 +132,17 @@ vertical-tabs-callout-2-subtitle = Este diseño hace que sea fácil escanear tu 
 sidebar-pins-callout-title = ¿Le estás perdiendo el rastro a tus pestañas importantes?
 sidebar-pins-callout-subtitle = Intenta fijarlas para que se mantengan en la parte superior de la lista de pestañas. Haz clic derecho en la pestaña que desees fijar y luego selecciona Fijar pestaña.
 sidebar-pins-callout-cta-button = Fijar pestaña
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Mantén las pestañas importantes a tu alcance
+pin-tabs-callout-1-subtitle = Arrastra una pestaña al inicio de la barra de pestañas para fijarla. O haz clic derecho y selecciona "Fijar pestaña".
+pin-tabs-callout-cta-1-button = Fijar esta pestaña
+pin-tabs-callout-2-title = Fija las pestañas que visitas con más frecuencia
+pin-tabs-callout-2-subtitle = Para fijar una pestaña, arrástrala al inicio de la barra de pestañas. O haz clic derecho y selecciona "Fijar pestaña".
+pin-tabs-callout-cta-2-button = Fijar esta pestaña
+pin-tabs-callout-3-title = Mantén los sitios importantes a tu alcance
+pin-tabs-callout-4-title = Fija los sitios que visitas con más frecuencia
 
 ## Sidebar Onboarding Strings
 

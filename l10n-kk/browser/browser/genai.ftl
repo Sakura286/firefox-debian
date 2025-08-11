@@ -35,6 +35,10 @@ genai-prompts-quiz =
 genai-prompts-explain =
     .label = Мұны түсіндіру
     .value = Қарапайым сөздерді қолдана отырып, осы таңдаудағы негізгі ұғымдарды түсіндіріңіз. Сондай-ақ, мысалдарды қолданыңыз.
+# Prompt purpose: writing tool that helps users with spelling and grammar mistakes and produce a response that identifies errors and rewrites the inputted text correctly
+genai-prompts-proofread =
+    .label = Түзету
+    .value = Мәтінді емле және грамматикалық қателерге тексеріңіз. Қателерді анықтап, түзетілген нұсқасын ұсыныңыз. Мәтіннің мағынасы мен нақты мазмұны сақталуы тиіс. Алдымен ұсынылған түзетулер тізімін, содан кейін соңғы, түзетілген нұсқасын көрсетіңіз.
 # This prompt is added to the beginning of selection prompts sent to a chatbot.
 # $tabTitle (string) - title of the webpage
 # $selection (string) - selected text
@@ -47,11 +51,20 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = { $provider } сұрау
+genai-menu-open-generic =
+    .label = ЖИ чат-ботын ашу
+# $provider (string) - name of the provider
+genai-menu-open-provider =
+    .label = { $provider } ашу
 genai-menu-remove-generic =
     .label = ЖИ чат-ботын өшіру
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = { $provider } өшіру
+genai-menu-remove-sidebar =
+    .label = Құралдар панелінен өшіру
+genai-menu-new-badge = Жаңа
+genai-menu-summarize-page = Бет қорытындысы
 genai-input-ask-generic =
     .placeholder = ЖИ чат-ботынан сұрау…
 # $provider (string) - name of the provider
@@ -59,6 +72,10 @@ genai-input-ask-provider =
     .placeholder = { $provider } сұрау…
 genai-shortcuts-hide =
     .label = Чат-бот жарлығын жасыру
+genai-menu-no-provider =
+    .label = ЖИ чат-ботын сұрау
+genai-menu-choose-chatbot =
+    .label = ЖИ чат-ботын таңдау
 
 ## Chatbot header
 
@@ -83,11 +100,18 @@ genai-options-hide-shortcut =
 genai-options-about-chatbot =
     .label = { -brand-short-name } ішіндегі ЖИ чат-боттары туралы
 
+## Chatbot footer
+
+genai-page-button-summarize = Бетті қорытындылау
+
 ## Chatbot onboarding
 
 genai-onboarding-header = Шолу кезінде қорытындылау, ми шабуылын жасау және т.б
+genai-onboarding-choose-header = { -brand-short-name } бүйір панелінде пайдалану үшін ЖИ чат-ботын таңдаңыз
 # "Switch anytime" refers to allowing the user to switch to a different chatbot.
 genai-onboarding-description = { -brand-short-name } бүйір панелінде пайдалану үшін ЖИ чат-ботын таңдаңыз. Сіз таңдаған кезде біз әрбір чат-бот туралы мәліметтерді көрсетеміз. Кез келген уақытта ауысуға болады. <a data-l10n-name="learn-more">Көбірек білу</a>
+# "Switch anytime" refers to allowing the user to switch to a different chatbot.
+genai-onboarding-choose-description = Кез келген уақытта ауысыңыз. Таңдау бойынша анықтама алу үшін <a data-l10n-name="learn-more">әр чат-бот туралы қосымша мәліметтер алыңыз</a>.
 genai-onboarding-primary = Жалғастыру
 genai-onboarding-secondary = Жабу
 genai-onboarding-claude-tooltip =
@@ -112,6 +136,8 @@ genai-onboarding-select-header = Ұсыныстарды көру үшін мәт
 genai-onboarding-select-description = Мәтінді таңдаған кезде чат-ботқа жіберуге болатын ескертулерді ұсынамыз. Сіз өзіңіздің сұрауларыңызды да жаза аласыз.
 genai-onboarding-select-primary = Чатты бастау
 genai-chatbot-contextual-button = Чат-ботты таңдау
+genai-chatbot-summarize-title = Жаңа! Бір шерту арқылы беттерді қорытындылау
+genai-chatbot-summarize-button = Бетті қорытындылау
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -142,6 +168,3 @@ genai-model-optin-optout =
     .label = Бас тарту
 genai-model-optin-cancel =
     .label = Бас тарту
-
-## Link previews
-

@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = AI-Chatbot
-menu-view-review-checker =
-    .label = Verificering af anmeldelser
 menu-view-contextual-password-manager =
     .label = Adgangskoder
 sidebar-options-menu-button =
@@ -70,6 +68,7 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Udvid sidepanel, når markøren holdes over
+sidebar-manage-extensions = Håndter udvidelser
 
 ## Labels for sidebar context menu items
 
@@ -103,6 +102,10 @@ sidebar-context-menu-customize-sidebar =
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Luk fanebladet på { $deviceName }
+sidebar-context-menu-remove-extension2 =
+    .label = Fjern fra { -brand-short-name }
+sidebar-context-menu-unpin-extension =
+    .label = Fjern fra sidepanel
 
 ## Labels for sidebar history context menu items
 
@@ -125,10 +128,10 @@ sidebar-menu-bookmarks-label =
     .label = Bogmærker
 sidebar-menu-customize-label =
     .label = Tilpas sidepanel
-sidebar-menu-review-checker-label =
-    .label = Verificering af anmeldelser
 sidebar-menu-contextual-password-manager-label =
     .label = Adgangskoder
+sidebar-menu-more-tools-label =
+    .label = Flere værktøjer
 
 ## Tooltips for sidebar menu items.
 

@@ -28,6 +28,7 @@ experimental-features-group-customize-browsing =
 # Contextual Password Manager in sidebar
 experimental-features-contextual-password-manager =
     .label = Passord i sidestolpen
+experimental-features-contextual-password-manager-description = Få tilgang til passordene dine direkte fra sidefeltet. Du trenger ikke lenger å lete eller tilbakestille passord når du prøver å logge inn. For å bruke denne funksjonen, velg passord i sidestolpen. Gå deretter til de generelle innstillingene og velg Vis sidestolpe under nettleseroppsett. Tilpass deretter sidestolpen ved å velge passord. Hvis du prøver funksjonen, <a data-l10n-name="connect">gi oss beskjed om hva du synes</a>.
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = Velg en egendefinert bakgrunn eller farge for Ny fane
@@ -40,3 +41,13 @@ experimental-features-link-previews-description =
         [macos] For å lære mer om en nettside før du klikker, hold musepekeren over en kobling og trykk Shift (⇧) pluss Option (⌥) eller Alt. Forhåndsvisninger kan inneholde detaljer som tittel og lesetid. For noen nettsider kan AI også lese sideteksten og generere nøkkelpunkter. AI er optimalisert for å lese og generere engelsk tekst. For å prioritere personvernet ditt, kjører AI lokalt på datamaskinen din. <a data-l10n-name="connect">Del tilbakemelding</a>
        *[other] For å lære mer om en nettside før du klikker, hold musepekeren over en kobling og trykk Shift + Alt. Forhåndsvisninger kan inneholde detaljer som tittel og lesetid. For noen nettsider kan AI også lese sideteksten og generere nøkkelpunkter. AI er optimalisert for å lese og generere engelsk tekst. For å prioritere personvernet ditt, kjører AI lokalt på datamaskinen din. <a data-l10n-name="connect">Del tilbakemelding</a>
     }
+# This version of the link previews description does not mention AI.
+experimental-features-link-previews-description-no-ai =
+    { PLATFORM() ->
+        [macos] For å lære mer om en nettside før du klikker, hold musepekeren over en lenke og trykk Shift (⇧) pluss Option (⌥) eller Alt. Forhåndsvisninger kan inkludere detaljer som tittel og lesetid. <a data-l10n-name="connect">Del tilbakemeldinger</a>
+       *[other] For å lære mer om en nettside før du klikker, hold musepekeren over en lenke og trykk Shift + Alt. Forhåndsvisninger kan inneholde detaljer som tittel og lesetid. <a data-l10n-name="connect">Del tilbakemeldinger</a>
+    }
+# New Tab Sections with follow and block
+experimental-features-newtab-sections-follow-block =
+    .label = Emneseksjoner og følg/blokker for artikler på ny fane-siden
+experimental-features-newtab-sections-follow-block-description = Organiser artiklene på ny fane-siden din i emneseksjoner (sport, mat, underholdning og mer) for en mer strukturert og brukervennlig opplevelse. Bruk de nye følg- og blokker-kontrollene våre for å tilpasse hvilket innhold du ser. <a data-l10n-name="connect">Del tilbakemeldinger</a>

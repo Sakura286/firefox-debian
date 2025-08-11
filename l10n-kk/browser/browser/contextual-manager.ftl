@@ -67,13 +67,19 @@ contextual-manager-passwords-import-success-heading =
 contextual-manager-passwords-import-success-message = Жаңа: { $added }, Жаңартылды: { $modified }
 contextual-manager-passwords-import-detailed-report = Толық есепті қарау
 contextual-manager-passwords-import-success-button = Дайын
+contextual-manager-passwords-import-error-heading-and-message =
+    .heading = Парольдерді импорттау мүмкін емес
+    .message = Файлыңызда веб-сайт, пайдаланушы аты мен пароль үшін бағандардың бар болғанына көз жеткізіңіз.
 contextual-manager-passwords-import-error-button-try-again = Қайтадан көру
 contextual-manager-passwords-import-error-button-cancel = Бас тарту
+contextual-manager-passwords-import-learn-more = Парольдерді импорттау туралы білу
 contextual-manager-passwords-export-success-heading =
     .heading = Парольдер экспортталды
 contextual-manager-passwords-export-success-button = Дайын
 # Export passwords to file dialog
 contextual-manager-export-passwords-dialog-title = Парольдерді файлға экспорттау керек пе?
+# This string recommends to the user that they delete the exported password file that is saved on their local machine.
+contextual-manager-export-passwords-dialog-message = Экспорттаудан кейін осы құрылғыны пайдаланатын басқа адамдар парольдеріңізді көре алмау үшін оны өшіруді ұсынамыз.
 contextual-manager-export-passwords-dialog-confirm-button = Экспорттауды жалғастыру
 # Title of the file picker dialog
 contextual-manager-passwords-export-file-picker-title = { -brand-short-name } ішінен парольдерді экспорттау
@@ -87,6 +93,13 @@ contextual-manager-passwords-export-file-picker-csv-filter-title =
     { PLATFORM() ->
         [macos] CSV құжаты
        *[other] CSV файлы
+    }
+# Confirm the removal of all saved passwords
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-remove-all-title =
+    { $total ->
+        [1] Парольді өшіру керек пе?
+       *[other] Remove all { $total } passwords?
     }
 # Checkbox label to confirm the removal of saved passwords
 #   $total (number) - Total number of passwords
@@ -102,6 +115,20 @@ contextual-manager-passwords-remove-all-confirm-button =
     { $total ->
         [1] Өшіру
        *[other] Барлығын өшіру
+    }
+# Message to confirm the removal of all saved passwords when user DOES NOT HAVE SYNC
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-remove-all-message =
+    { $total ->
+        [1] Бұл { -brand-short-name } ішінде сақталған пароліңізді және кез келген бұзу ескертулерін өшіреді. Бұл әрекетті болдырмау мүмкін емес.
+       *[other] This will remove the passwords saved to { -brand-short-name } and any breach alerts. You cannot undo this action.
+    }
+# Message for modal to confirm the removal of all saved passwords when user HAS SYNC
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-remove-all-message-sync =
+    { $total ->
+        [1] Бұл барлық синхрондалған құрылғыларыңызда { -brand-short-name } ішіне сақталған парольді өшіреді және кез келген бұзушылық туралы ескертулерді өшіреді. Бұл әрекетті болдырмау мүмкін емес.
+       *[other] Бұл барлық синхрондалған құрылғыларыңызда { -brand-short-name } ішіне сақталған барлық парольдерді өшіреді және кез келген бұзушылық туралы ескертулерді өшіреді. Бұл әрекетті болдырмау мүмкін емес.
     }
 contextual-manager-passwords-origin-label = Вебсайт
 # The attribute .data-after describes the text that should be displayed for the ::after pseudo-selector
@@ -125,6 +152,8 @@ contextual-manager-passwords-password-already-exists-error-button = Пароль
 contextual-manager-passwords-update-password-success-heading =
     .heading = Пароль сақталды
 contextual-manager-passwords-update-password-success-button = Дайын
+contextual-manager-passwords-update-username-success-heading =
+    .heading = Пайдаланушы аты сақталды
 # Message to confirm successful removal of a password/passwords.
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-delete-password-success-heading =
@@ -152,17 +181,26 @@ contextual-manager-passwords-remove-login-card-back-message = Артқа
 contextual-manager-passwords-remove-login-card-remove-button = Өшіру
 # This message gives the user the option to cancel their attempt to remove a login.
 contextual-manager-passwords-remove-login-card-cancel-button = Бас тарту
+contextual-manager-passwords-alert-card =
+    .aria-label = Парольдер туралы ескертулер
 contextual-manager-passwords-alert-back-button =
     .label = Артқа
+contextual-manager-passwords-alert-list =
+    .aria-label = Ескертулер тізімі
 contextual-manager-passwords-breached-origin-heading-and-message =
     .heading = Парольді өзгерту ұсынылады
     .message = Осы веб-сайт парольдері ұрланған немесе жария болып кеткені хабарланды. Тіркелгіңізді қорғау үшін пароліңізді өзгертіңіз.
 contextual-manager-passwords-breached-origin-link-message = { -brand-product-name } бұзушылықтар туралы қалай біледі?
 contextual-manager-passwords-change-password-button = Парольді өзгерту
+contextual-manager-passwords-vulnerable-password-heading-and-message =
+    .heading = Парольді өзгерту ұсынылады
+    .message = Бұл парольді оңай табуға болады. Тіркелгіңізді қорғау үшін пароліңізді өзгертіңіз.
+contextual-manager-passwords-vulnerable-password-link-message = { -brand-product-name } әлсіз парольдер туралы қайдан біледі?
 contextual-manager-passwords-no-username-heading-and-message =
     .heading = Пайдаланушы атын қосу
     .message = Жылдамырақ кіру үшін оны қосыңыз.
 contextual-manager-passwords-add-username-button = Пайдаланушы атын қосу
+contextual-manager-passwords-title = Парольдер
 
 ## Login Form
 
@@ -172,6 +210,9 @@ contextual-manager-passwords-edit-label =
     .label = Парольді түзету
 contextual-manager-passwords-remove-label =
     .title = Парольді өшіру
+contextual-manager-passwords-origin-tooltip = Осы сайтқа кіретін нақты адресті енгізіңіз.
+contextual-manager-passwords-username-tooltip = Жүйеге кіру үшін пайдаланатын пайдаланушы атын, эл. пошта адресі немесе тіркелгі нөмірін енгізіңіз.
+contextual-manager-passwords-password-tooltip = Осы тіркелгіге кіру үшін пайдаланылатын парольді енгізіңіз.
 
 ## Password Card
 
@@ -222,6 +263,22 @@ contextual-manager-view-alert-heading =
     .heading = Ескертуді қарау
 contextual-manager-view-alert-button =
     .tooltiptext = Ескертуді қарап шығу
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-heading-2 =
+    .heading =
+        { $count ->
+            [1] Ескертуді қарау
+           *[other] Ескертулерді қарау
+        }
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-button-2 =
+    .tooltiptext =
+        { $count ->
+            [1] Ескертуді қарап шығу
+           *[other] Ескертулерді қарап шығу
+        }
 contextual-manager-show-password-button =
     .aria-label = Парольді көрсету
     .title = Парольді көрсету

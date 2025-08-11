@@ -104,6 +104,14 @@ perplexity-callout-primary-label = Pitaj Perplexity
 perplexity-callout-secondary-label-1 = Odbaci
 perplexity-callout-secondary-label-2 = Razumijem
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Lozinka je spremljena. Izradimo sigurnosnu kopiju lozinke.
+fxa-adoption-passwords-subtitle = Zaštiti svoje lozinke sinkronizacijom s uređajima pomoću šifriranja.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Registriraj se
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Prikaži naslove kartica u bočnoj traci
@@ -124,6 +132,17 @@ vertical-tabs-callout-2-subtitle = Ovaj raspored olakšava brzo pregledavanje tv
 sidebar-pins-callout-title = Gubiš pregled nad tvojim važnim karticama?
 sidebar-pins-callout-subtitle = Pokušaj ih prikvačiti, što će ih zadržati na vrhu popisa kartica. Desnom tipkom miša klikni karticu koju želiš prikvačiti, a zatim odaberi funkciju „Prikvači karticu”.
 sidebar-pins-callout-cta-button = Prikvači karticu
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Drži važne kartice nadohvat ruke
+pin-tabs-callout-1-subtitle = Prikvači karticu povlačeći je na početak trake kartica. Ili klikni desnom tipkom miša i odaberi „Prikvači karticu”.
+pin-tabs-callout-cta-1-button = Prikvači ovu karticu
+pin-tabs-callout-2-title = Prikvači kartice koje najčešće posjećuješ
+pin-tabs-callout-2-subtitle = Prikvači karticu povlačeći je na početak trake kartica. Ili klikni desnom tipkom miša i odaberi „Prikvači karticu”.
+pin-tabs-callout-cta-2-button = Prikvači ovu karticu
+pin-tabs-callout-3-title = Drži važne web stranice nadohvat ruke
+pin-tabs-callout-4-title = Prikvači web stranice koje najčešće posjećuješ
 
 ## Sidebar Onboarding Strings
 

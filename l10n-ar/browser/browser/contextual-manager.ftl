@@ -37,7 +37,7 @@ contextual-manager-passwords-reveal-password-os-auth-dialog-message-macosx = ع�
 contextual-manager-passwords-edit-password-os-auth-dialog-message-win = لتحرير كلمة سرك، أدخل بيانات ولوجك بنظام ويندوز. يساعد هذا في حماية أمان حساباتك.
 # The MacOS string is preceded by the operating system with "Firefox is trying to ".
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
-contextual-manager-passwords-edit-password-os-auth-dialog-message-macosx = تحرير كلمة المرور المحفوظة
+contextual-manager-passwords-edit-password-os-auth-dialog-message-macosx = حرّر كلمة السر المحفوظة
 # This message can be seen when attempting to copy a password in contextual password manager on Windows.
 contextual-manager-passwords-copy-password-os-auth-dialog-message-win = أدخِل معلومات ولوج وِندوز لتنسخ كلمة السر. يساعد هذا الأمر على حماية أمن حساباتك.
 # The MacOS string is preceded by the operating system with "Firefox is trying to ".
@@ -120,11 +120,17 @@ contextual-manager-passwords-username-label = اسم المستخدم
 # The attribute .data-after describes the text that should be displayed for the ::after pseudo-selector
 contextual-manager-passwords-password-label = كلمة السر
     .data-after = نُسخ
+# Variables
+#   $url (string) - The url associated with the new login
+contextual-manager-passwords-add-password-success-heading =
+    .heading = أُضيفت كلمة سر لـ { $url }
 contextual-manager-passwords-add-password-success-button = اعرض
 contextual-manager-passwords-password-already-exists-error-button = انتقل إلى كلمة السرّ
 contextual-manager-passwords-update-password-success-heading =
     .heading = حُفظت كلمة السر
 contextual-manager-passwords-update-password-success-button = تمّ
+contextual-manager-passwords-update-username-success-heading =
+    .heading = حُفظ اسم المستخدم
 contextual-manager-passwords-delete-password-success-button = تمّ
 #
 # Radiobutton label to display total number of passwords
@@ -164,8 +170,14 @@ contextual-manager-passwords-remove-label =
 
 contextual-manager-passwords-list-label =
     .aria-label = كلمات السر
+contextual-manager-website-icon =
+    .alt = أيقونة الموقع
 contextual-manager-copy-icon =
     .alt = انسخ
+contextual-manager-check-icon-username =
+    .alt = نُسخ
+contextual-manager-check-icon-password =
+    .alt = نُسخ
 contextual-manager-alert-icon =
     .alt = تحذير
 # Variables
@@ -173,14 +185,42 @@ contextual-manager-alert-icon =
 contextual-manager-origin-login-line =
     .aria-label = زُر { $url }
     .title = زُر { $url }
+contextual-manager-password-login-line =
+    .aria-label = انسخ كلمة السر
+    .title = انسخ كلمة السر
+# "(Warning)" indicates that a login's password field has an alert icon.
+contextual-manager-password-login-line-with-alert =
+    .aria-label = انسخ كلمة السر (تحذير)
+    .title = انسخ كلمة السر (تحذير)
 contextual-manager-edit-login-button = حرّر
     .tooltiptext = حرّر كلمة السر
 contextual-manager-view-alert-heading =
     .heading = اعرض التنبيه
+contextual-manager-view-alert-button =
+    .tooltiptext = تنبيه المراجعة
+contextual-manager-show-password-button =
+    .aria-label = أظهر كلمة السر
+    .title = أظهر كلمة السر
+contextual-manager-hide-password-button =
+    .aria-label = أخفِ كلمة السر
+    .title = أخفِ كلمة السر
+# The message displayed when the search text does not match any of the user's saved logins.
+contextual-manager-passwords-no-passwords-found-header =
+    .heading = لم يُعثر على كلمات السر
+contextual-manager-passwords-no-passwords-found-message = لم يُعثر على كلمات السر. ابحث عن مصطلح آخر وحاول مرة أخرى.
 
 ## When the user has no saved passwords, we display the following messages to inform the user they can save
 ## their passwords safely and securely in Firefox:
 
+# This string encourages the user to save their passwords in Firefox (the "safe spot").
+contextual-manager-passwords-no-passwords-header = احفظ كلمات سرك في مكان آمن.
+# This string informs that we (Firefox) store all passwords securely and will notify them of any breaches and alerts their
+# passwords may be involved in.
+contextual-manager-passwords-no-passwords-message = جميع كلمات سرك مُعمّاة وسنراقب أي تسريبات ونرسل لك تنبيهات في حالة تأثرك بها.
+# This string encourages the user to save their passwords to Firefox again.
+contextual-manager-passwords-no-passwords-get-started-message = أضفهم هنا للبدء.
+# This string is displayed in a button. If the user clicks it, they will be taken to a form to create a new password.
+contextual-manager-passwords-add-manually = أضف يدويًا
 
 ## When the user cancels a login that's currently being edited, we display a message to confirm whether
 ## or not the user wants to discard their current edits to the login.

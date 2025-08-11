@@ -8,6 +8,9 @@
 newtab-page-title = Nowa karta
 newtab-settings-button =
     .title = Dostosuj stronę nowej karty
+newtab-customize-panel-icon-button =
+    .title = Dostosuj tę stronę
+newtab-customize-panel-icon-button-label = Dostosuj
 newtab-personalize-settings-icon-label =
     .title = Personalizuj nową kartę
     .aria-label = Ustawienia
@@ -119,7 +122,6 @@ newtab-menu-show-privacy-info = Nasi sponsorzy i Twoja prywatność
 newtab-menu-about-fakespot = Informacje o { -fakespot-brand-name }
 # Report is a verb (i.e. report issue with the content).
 newtab-menu-report = Zgłoś
-newtab-menu-report-content = Zgłoś tę treść
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Blokuj
@@ -502,6 +504,9 @@ newtab-topic-selection-button-pick-interests = Wybierz swoje zainteresowania
 newtab-section-follow-button = Obserwuj
 newtab-section-following-button = Obserwowane
 newtab-section-unfollow-button = Przestań obserwować
+# A modal may appear next to the Follow button, directing users to try out the feature
+newtab-section-follow-highlight-title = Dostrój swoje treści
+newtab-section-follow-highlight-subtitle = Obserwuj swoje zainteresowania, aby widzieć więcej tego, co lubisz.
 
 ## Button to block/unblock listed topics
 ## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
@@ -544,6 +549,11 @@ newtab-download-mobile-highlight-body-variant-c = Czy wiesz, że możesz zabrać
 newtab-download-mobile-highlight-image =
     .aria-label = Kod QR do pobrania { -brand-product-name(case: "gen") } na telefon
 
+## Strings for shortcuts highlight
+
+newtab-shortcuts-highlight-title = Ulubione zawsze pod ręką
+newtab-shortcuts-highlight-subtitle = Dodaj skrót, aby mieć ulubione witryny pod jednym kliknięciem.
+
 ## Strings for reporting ads and content
 
 newtab-report-content-why-reporting-this =
@@ -577,3 +587,5 @@ newtab-trending-searches-hide-trending =
     .title = Nie wyświetlaj popularnych wyszukiwań
 newtab-trending-searches-learn-more = Więcej informacji
 newtab-trending-searches-dismiss = Ukryj popularne wyszukiwania
+# "Trending searches refers to popular searches from search engines
+newtab-trending-searches-title = Popularne wyszukiwania

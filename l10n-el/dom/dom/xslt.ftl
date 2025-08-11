@@ -5,17 +5,17 @@
 
 ## XSLT and XPath specific errors.
 
-xslt-parse-failure = Αποτυχία ανάλυσης  XSLT stylesheet
+xslt-parse-failure = Η ανάλυση φύλλου μορφοποίησης XSLT απέτυχε.
 xpath-parse-failure = Αποτυχία ανάλυσης έκφρασης XPath
 xslt-execution-failure = Αποτυχία μετατροπής XSLT
 xpath-unknown-function = XSLT/XPath προσπάθησε να καλέσει μια άγνωστη λειτουργία.
-xslt-bad-recursion = XSLT Stylesheet (πιθανώς) να περιέχει μια αναδρομή.
+xslt-bad-recursion = Το φύλλο μορφοποίησης XSLT (πιθανώς) περιέχει αναδρομή.
 xslt-bad-value = Η τιμή γνωρίσματος δεν είναι έγκυρη στο XSLT 1.0.
 xslt-nodeset-expected = Αναμενόταν μια έκφραση XPath για επιστροφή ενός NodeSet.
 xslt-aborted = Η μετατροπή XSLT τερματίστηκε από <xsl:message>.
 xslt-network-error = Σφάλμα δικτύου κατά τη φόρτωση ενός  XSLT stylesheet
-xslt-wrong-mime-type = Ένα XSLT stylesheet  δεν έχει ένα τύπο mime XML:
-xslt-load-recursion = Ένα XSLT stylesheet  έμμεσα ή άμεσα περιλαμβάνει τον εαυτό του:
+xslt-wrong-mime-type = Ένα φύλλο μορφοποίησης XSLT δεν διαθέτει τύπο mime XML:
+xslt-load-recursion = Ένα φύλλο μορφοποίησης XSLT περιλαμβάνει έμμεσα ή άμεσα τον εαυτό του:
 xpath-bad-argument-count = Μια λειτουργία XPath  κλήθηκε με εσφαλμένο αριθμό παραμέτρων
 xpath-bad-extension-function = Κλήθηκε μια άγνωστη λειτουργία επέκτασης XPath.
 xpath-paren-expected = Αποτυχία λήψης XPath: ‘)’ αναμενόμενο:
@@ -30,7 +30,7 @@ xpath-bad-colon = Αποτυχία λήψης XPath: ‘:’ μη αναμενό
 xpath-bad-bang = Αποτυχία ανάλυσης XPath: μη αναμενόμενο «!», η άρνηση είναι το not():
 xpath-illegal-char = Αποτυχία λήψης XPath: βρέθηκε μη αποδεκτός χαρακτήρας:
 xpath-binary-expected = Αποτυχία ανάλυσης XPath: αναμενόταν δυαδικός τελεστής:
-xslt-load-blocked-error = Η φόρτωση ενός φύλλου στυλ XSLT αποκλείστηκε για λόγους ασφαλείας.
+xslt-load-blocked-error = Η φόρτωση ενός φύλλου μορφοποίησης XSLT αποκλείστηκε για λόγους ασφαλείας.
 xpath-invalid-expression-evaluated = Αξιολόγηση μη έγκυρης έκφρασης.
 xpath-unbalanced-curly-brace = Μη ταιριαστό άγκιστρο.
 xslt-bad-node-name = Δημιουργία στοιχείου με μη έγκυρο QName.

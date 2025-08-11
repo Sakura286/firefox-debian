@@ -182,7 +182,7 @@ urlbar-result-menu-learn-more =
     .label = ვრცლად
     .accesskey = ლ
 urlbar-result-menu-remove-from-history =
-    .label = ისტორიიდან ამოშლა
+    .label = მოცილება ისტორიიდან
     .accesskey = მ
 urlbar-result-menu-tip-get-help =
     .label = დახმარების მიღება
@@ -363,6 +363,7 @@ quickactions-downloads2 = ჩამოტვირთვების ჩვე�
 quickactions-cmd-downloads = ჩამოტვირთვები
 # Opens about:addons page in the extensions section
 quickactions-extensions = გაფართოებების მართვა
+quickactions-cmd-extensions2 = გაფართოებები, დანამატები, დამატებები
 quickactions-cmd-extensions = გაფართოებები
 # Opens Firefox View
 quickactions-firefoxview = გაიხსნას { -firefoxview-brand-name }
@@ -410,6 +411,10 @@ quickactions-cmd-settings2 = პარამეტრები, მახას�
 quickactions-cmd-settings = პარამეტრები, მახასიათებლები, გამართვა
 # Opens about:addons page in the themes section
 quickactions-themes = თემების მართვა
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-themes2 = თემები, გაფორმებები, დამატებები, დანამატები
 quickactions-cmd-themes = თემები
 # Opens a SUMO article explaining how to update the browser
 quickactions-update = განახლდეს { -brand-short-name }
@@ -611,6 +616,10 @@ urlbar-search-mode-indicator-close =
 # engine is unknown.
 urlbar-placeholder =
     .placeholder = მოძებნეთ ან შეიყვანეთ მისამართი
+# This placeholder is used when not in search mode and searching in the urlbar
+# is disabled via the keyword.enabled pref.
+urlbar-placeholder-keyword-disabled =
+    .placeholder = შეიყვანეთ მისამართი
 # This placeholder is used in search mode with search engines that search the
 # entire web.
 # Variables
@@ -748,11 +757,32 @@ urlbar-result-action-calculator-result-decimal = = { NUMBER($result, maximumSign
 #   $temperature (number) - The temperature value
 #   $unit (String) - The unit for the temperature, either "C" or "F"
 #   $city (String) - The name of the city the weather data is for
-#   $region (String) - The name of the city's region. Depending on the user's
-#       location in relation to the city, this may be the name or abbreviation
-#       of one of the city's administrative divisions like a province or state,
-#       or it may be the name of the city's country.
+#   $region (String) - The name of the city's region or country. Depending on
+#       the user's location in relation to the city, this may be the name or
+#       abbreviation of one of the city's administrative divisions like a
+#       province or state, or it may be the name of the city's country.
 urlbar-result-weather-title = <strong>{ $temperature }°{ $unit }</strong> { $city }, { $region }
+# The title of a weather suggestion in the urlbar including a region and
+# country. The temperature and unit substring should be inside a <strong> tag.
+# If the temperature and unit are not adjacent in the localization, it's OK to
+# include only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+#   $region (String) - The name or abbreviation of one of the city's
+#       administrative divisions like a province or state.
+#   $country (String) - The name of the city's country.
+urlbar-result-weather-title-with-country = <strong>{ $temperature }°{ $unit }</strong> { $city }, { $region }, { $country }
+# The title of a weather suggestion in the urlbar only including the city. The
+# temperature and unit substring should be inside a <strong> tag. If the
+# temperature and unit are not adjacent in the localization, it's OK to include
+# only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</strong> { $city }
 # Shows the name of the provider of weather data in a weather suggestion in the
 # urlbar.
 # Variables:
@@ -786,6 +816,8 @@ urlbar-searchmode-actions =
     .label = მოქმედებები
 urlbar-searchmode-exit-button =
     .tooltiptext = დახურვა
+urlbar-searchmode-default =
+    .tooltiptext = ნაგულისხმევი საძიებო
 # Label shown on the top of Searchmode Switcher popup. After this label, the
 # available search engines will be listed.
 urlbar-searchmode-popup-description = ძიებისთვის ამჯერად გამოიყენეთ:
@@ -1090,6 +1122,8 @@ navbar-accessible =
     .aria-label = გადაადგილება
 navbar-downloads =
     .label = ჩამოტვირთვები
+navbar-overflow-2 =
+    .tooltiptext = სხვა ხელსაწყოები
 navbar-overflow =
     .tooltiptext = დამატებითი ხელსაწყოები...
 # Variables:
@@ -1283,5 +1317,6 @@ file-picker-crashed-show-in-folder =
 ## Onboarding Finish Setup checklist
 
 onboarding-checklist-button-label = გამართვის დასრულება
-onboarding-finish-setup-button-label =
+onboarding-aw-finish-setup-button =
     .label = გამართვის დასრულება
+    .tooltiptext = სრულადაა გამართული { -brand-short-name }

@@ -170,6 +170,9 @@ profiler-popup-capture-shortcut =
         [macos] ⌃⇧2
        *[other] Ctrl+Shift+2
     }
+profiler-button-dropmarker =
+    .label = 프로파일러 패널 열기
+    .tooltiptext = 프로파일러 패널 열기
 
 ## Profiler presets
 ## They are shown in the popup's select box.
@@ -196,6 +199,9 @@ profiler-popup-presets-graphics-label =
 profiler-popup-presets-media-description2 = { -brand-shorter-name }의 오디오 및 비디오 버그를 조사하기 위한 프리셋입니다.
 profiler-popup-presets-media-label =
     .label = 미디어
+profiler-popup-presets-ml-description = { -brand-shorter-name }의 기계 학습 버그를 조사하기 위한 프리셋입니다.
+profiler-popup-presets-ml-label =
+    .label = 기계 학습
 profiler-popup-presets-networking-description = { -brand-shorter-name }의 네트워킹 버그를 조사하기 위한 프리셋입니다.
 profiler-popup-presets-networking-label =
     .label = 네트워킹

@@ -87,7 +87,7 @@ devinfo-label =
 devinfo-serialnum =
     .label = Σειριακός αριθμός
 fips-nonempty-primary-password-required = Η λειτουργία FIPS απαιτεί τον ορισμό ενός κύριου κωδικού πρόσβασης για κάθε συσκευή ασφαλείας. Ορίστε τον κωδικό πρόσβασης πριν από την ενεργοποίηση της λειτουργίας FIPS.
-unable-to-toggle-fips = Δεν ήταν δυνατή η αλλαγή κατάστασης λειτουργίας FIPS για την συσκευή ασφαλείας. Προτείνεται να κάνετε έξοδο και επανεκκίνηση της εφαρμογής.
+unable-to-toggle-fips = Δεν είναι δυνατή η αλλαγή της λειτουργίας FIPS για τη συσκευή ασφαλείας. Προτείνεται να κάνετε έξοδο και επανεκκίνηση της εφαρμογής.
 load-pk11-module-file-picker-title = Επιλέξτε ένα πρόγραμμα οδήγησης συσκευής PKCS#11 για φόρτωση
 # Load Module Dialog
 load-module-help-empty-module-name =
@@ -96,5 +96,5 @@ load-module-help-empty-module-name =
 load-module-help-root-certs-module-name =
     .value = Το ‘Πιστοποιητικά Ρίζας‘ είναι δεσμευμένο και δεν μπορεί να χρησιμοποιηθεί ως όνομα αρθρώματος.
 add-module-failure = Δεν ήταν δυνατή η προσθήκη μονάδας
-del-module-warning = Θέλετε σίγουρα να διαγράψετε αυτή τη μονάδα ασφάλειας;
+del-module-warning = Θέλετε σίγουρα να διαγράψετε αυτήν τη μονάδα ασφάλειας;
 del-module-error = Δεν ήταν δυνατή η διαγραφή μονάδας

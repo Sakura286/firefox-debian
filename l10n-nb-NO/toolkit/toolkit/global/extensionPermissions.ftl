@@ -46,6 +46,7 @@ webext-perms-extra-warning-userScripts-short = Ubekreftede skript kan utgjøre s
 ##
 ## This is used when the data collection permissions are required.
 
+webext-perms-description-data-short-authenticationInfo = autentiseringsinformasjon
 webext-perms-description-data-short-bookmarksInfo = bokmerker
 webext-perms-description-data-short-browsingActivity = nettleseraktivitet
 webext-perms-description-data-short-financialAndPaymentInfo = finansiell- og betalingsinformasjon
@@ -60,3 +61,15 @@ webext-perms-description-data-short-websiteContent = nettstedsinnhold
 
 ## Long form to be used in `about:addons` when these data collection permissions are optional.
 
+webext-perms-description-data-long-authenticationInfo = Del autentiseringsinformasjon med utvikler av utvidelsen
+webext-perms-description-data-long-bookmarksInfo = Del bokmerkeinformasjon med utvikler av utvidelsen
+webext-perms-description-data-long-browsingActivity = Del nettleseraktivitet med utvikler av utvidelsen
+webext-perms-description-data-long-financialAndPaymentInfo = Del finansielle opplysninger og betalingsinformasjon med utvikler av utvidelsen
+webext-perms-description-data-long-healthInfo = Del helseinformasjon med utvikler av utvidelsen
+webext-perms-description-data-long-locationInfo = Del posisjonsinformasjon med utvikler av utvidelsen
+webext-perms-description-data-long-personalCommunications = Del personlig kommunikasjon med utvikler av utvidelsen
+webext-perms-description-data-long-personallyIdentifyingInfo = Del personlig identifiserbar informasjon med utvikler av utvidelsen
+webext-perms-description-data-long-searchTerms = Del søkeord med utvikler av utvidelsen
+webext-perms-description-data-long-technicalAndInteraction = Del tekniske data og interaksjonsdata med utvikler av utvidelsen
+webext-perms-description-data-long-websiteActivity = Del nettstedsaktivitet med utvikler av utvidelsen
+webext-perms-description-data-long-websiteContent = Del nettstedsinnhold med utvidelsesutvikler

@@ -8,6 +8,9 @@
 newtab-page-title = Nouvel onglet
 newtab-settings-button =
     .title = Personnaliser la page Nouvel onglet
+newtab-customize-panel-icon-button =
+    .title = Personnaliser cette page
+newtab-customize-panel-icon-button-label = Personnaliser
 newtab-personalize-settings-icon-label =
     .title = Personnaliser la page Nouvel onglet
     .aria-label = Paramètres
@@ -119,7 +122,6 @@ newtab-menu-show-privacy-info = Nos sponsors et votre vie privée
 newtab-menu-about-fakespot = À propos de { -fakespot-brand-name }
 # Report is a verb (i.e. report issue with the content).
 newtab-menu-report = Signaler
-newtab-menu-report-content = Signaler ce contenu
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Bloquer
@@ -498,6 +500,7 @@ newtab-topic-selection-button-pick-interests = Choisir vos centres d’intérêt
 newtab-section-follow-button = Suivre
 newtab-section-following-button = Suivi
 newtab-section-unfollow-button = Ne plus suivre
+newtab-section-follow-highlight-subtitle = Suivez vos centres d’intérêt pour découvrir davantage de contenus qui vous plaisent.
 
 ## Button to block/unblock listed topics
 ## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
@@ -540,6 +543,10 @@ newtab-download-mobile-highlight-body-variant-c = Saviez-vous que vous pouvez em
 newtab-download-mobile-highlight-image =
     .aria-label = Code QR pour télécharger { -brand-product-name } pour mobile
 
+## Strings for shortcuts highlight
+
+newtab-shortcuts-highlight-subtitle = Ajoutez un raccourci pour accéder à vos sites préférés en un clic.
+
 ## Strings for reporting ads and content
 
 newtab-report-content-why-reporting-this =
@@ -573,3 +580,5 @@ newtab-trending-searches-hide-trending =
     .title = Masquer les recherches populaires
 newtab-trending-searches-learn-more = En savoir plus
 newtab-trending-searches-dismiss = Masquer les recherches populaires
+# "Trending searches refers to popular searches from search engines
+newtab-trending-searches-title = Recherches populaires

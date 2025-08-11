@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = AI Chatbot
-menu-view-review-checker =
-    .label = Amsenqad n tamawt
 menu-view-contextual-password-manager =
     .label = Awalen n uεeddi
 sidebar-options-menu-button =
@@ -101,6 +99,8 @@ sidebar-history-context-menu-delete-page-2 =
     .label = Kkes asebter seg uzray
 sidebar-history-context-menu-bookmark-page =
     .label = Creḍ asebter…
+sidebar-history-context-menu-delete-pages =
+    .label = Kkes isebtar seg uzray
 
 ## Labels for sidebar menu items.
 
@@ -114,8 +114,6 @@ sidebar-menu-bookmarks-label =
     .label = Ticraḍ n isebtar
 sidebar-menu-customize-label =
     .label = Sagen afeggag adigan
-sidebar-menu-review-checker-label =
-    .label = Amsenqad n tamawt
 sidebar-menu-contextual-password-manager-label =
     .label = Awalen n uεeddi
 

@@ -525,6 +525,8 @@ plugins-widevine-description = Бұл плагин шифрленген меди
 ## feature is enabled.
 
 addon-permissions-required-data-collection = Міндетті деректерді жинау:
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = Рұқсаттар мен деректер
 # This is a description for extension that use this AI model
 # Variables:
 #   $extensionName (String) - Name of the extension
@@ -532,6 +534,11 @@ mlmodel-extension-label = { $extensionName } кеңейтуімен қолдан
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = Құрылғыдағы ЖИ
+addon-category-mlmodel-title =
+    .title = Құрылғыдағы ЖИ
+mlmodel-heading = Құрылғыдағы ЖИ модельдерін басқару
 # Label for button that when clicked removed local model
 mlmodel-remove-addon-button =
     .aria-label = Өшіру

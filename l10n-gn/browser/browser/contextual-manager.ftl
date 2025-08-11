@@ -156,6 +156,8 @@ contextual-manager-passwords-password-already-exists-error-button = Eho ñe’�
 contextual-manager-passwords-update-password-success-heading =
     .heading = Ñe’ẽñemi ñongatupyre
 contextual-manager-passwords-update-password-success-button = Apopyre
+contextual-manager-passwords-update-username-success-heading =
+    .heading = Poruhára réra ñongatupyre
 # Message to confirm successful removal of a password/passwords.
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-delete-password-success-heading =
@@ -202,6 +204,7 @@ contextual-manager-passwords-no-username-heading-and-message =
     .heading = Embojuaju poruhára réra
     .message = Embojuaju peteĩ eike hag̃ua pya’e.
 contextual-manager-passwords-add-username-button = Embojuaju poruhára réra
+contextual-manager-passwords-title = Ñe’ẽñemi
 
 ## Login Form
 
@@ -264,6 +267,24 @@ contextual-manager-view-alert-heading =
     .heading = Ehecha kyhyjerã
 contextual-manager-view-alert-button =
     .tooltiptext = Ehechajey kyhyjerã
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-heading-2 =
+    .heading =
+        { $count ->
+            [1] Ehecha kyhyjerã
+            [one] Ehecha kyhyjerã
+           *[other] Ehecha kyhyjerãkuéra
+        }
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-button-2 =
+    .tooltiptext =
+        { $count ->
+            [1] Ehecha jey kyhyjerã
+            [one] Ehecha jey kyhyjerã
+           *[other] Ehecha jey kyhyjerãkuéra
+        }
 contextual-manager-show-password-button =
     .aria-label = Ehechauka Ñe’ẽñemi
     .title = Ehechauka Ñe’ẽñemi

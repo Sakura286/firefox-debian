@@ -4,10 +4,13 @@
 
 sidebar-menu-bookmarks =
     .label = Marcaje
+sidebar-menu-bookmarks-2 = Marcaje
 sidebar-menu-history =
     .label = Istoric
 sidebar-menu-synced-tabs =
     .label = File sincronizate
+sidebar-menu-megalist =
+    .label = Parole
 sidebar-menu-close =
     .label = Închide bara laterală
 sidebar-close-button =

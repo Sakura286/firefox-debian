@@ -17,8 +17,8 @@ contentanalysis-slow-agent-dialog-body-file = { $agent } recense “{ $filename 
 #   $count (number) - The number of additional items in the request for analysis
 contentanalysis-slow-agent-dialog-body-file-and-more =
     { $count ->
-        [one] { $agent } recense “{ $filename }” e { $count } additional elemento con le directivas del datos de tu organisation. Isto pote prender un momento.
-       *[other] { $agent } recense “{ $filename }” e { $count } additional elementos contra le directivas del datos de tu organisation. Isto pote prender un momento.
+        [one] { $agent } verifica le conformitate de “{ $filename }” e { $count } altere elemento con le politicas de datos de tu organisation. Isto pote prender un momento.
+       *[other] { $agent } verifica le conformitate de “{ $filename }” e { $count } altere elementos con le politicas de datos de tu organisation. Isto pote prender un momento.
     }
 # Variables:
 #   $agent - The name of the DLP agent doing the analysis
@@ -33,6 +33,10 @@ contentanalysis-slow-agent-dialog-body-print = { $agent } recense lo que tu impr
 contentanalysis-operationtype-clipboard = area de transferentia
 contentanalysis-operationtype-dropped-text = texto deponite
 contentanalysis-operationtype-print = imprimer
+#   $filename - The filename associated with the request, such as "aFile.txt"
+contentanalysis-upload-description = incargamento de “{ $filename }”
+#   $filename - The filename associated with the request, such as "aFile.txt"
+contentanalysis-download-description = discargamento de “{ $filename }”
 #   $filename - The filename associated with the request, such as "aFile.txt"
 contentanalysis-customdisplaystring-description = cargamento de “{ $filename }”
 contentanalysis-warndialogtitle = Iste contento pote esser non secur
@@ -75,6 +79,10 @@ contentanalysis-block-dialog-title-upload-file = Tu non ha permisso de cargar is
 # Variables:
 #   $filename - Name of the file that was blocked, such as "aFile.txt"
 contentanalysis-block-dialog-body-upload-file = Sub le politicas de protection de datos de tu organisation, tu non ha le permisso de cargar le file  “{ $filename }”. Contacta tu administrator pro altere informationes.
+contentanalysis-block-dialog-title-download-file = Tu non ha le permission de discargar iste file
+# Variables:
+#   $filename - Name of the file that was blocked, such as "aFile.txt"
+contentanalysis-block-dialog-body-download-file = Sub le politicas de protection de datos de tu organisation, tu non ha le permission de discargar le file  “{ $filename }”. Contacta tu administrator pro plus informationes.
 contentanalysis-block-dialog-title-clipboard = Tu non ha permisso de collar iste contento
 contentanalysis-block-dialog-body-clipboard = Sub le politicas de protection de datos de tu organisation, tu non ha le permisso de collar iste contento. Contacta tu administrator pro altere informationes.
 contentanalysis-block-dialog-title-dropped-text = Tu non ha permisso de deponer iste contento

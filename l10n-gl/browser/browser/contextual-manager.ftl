@@ -67,6 +67,9 @@ contextual-manager-passwords-import-success-heading =
 contextual-manager-passwords-import-success-message = Novos: { $added }, Actualizados: { $modified }
 contextual-manager-passwords-import-detailed-report = Ver informe detallado
 contextual-manager-passwords-import-success-button = Feito
+contextual-manager-passwords-import-error-heading-and-message =
+    .heading = Non se puideron importar os contrasinais
+    .message = Asegúrate de que o teu archivo inclúe unha columna para sitios web, nomes de usuario e contrasinais.
 contextual-manager-passwords-import-error-button-try-again = Tentar de novo
 contextual-manager-passwords-import-error-button-cancel = Cancelar
 contextual-manager-passwords-import-learn-more = Aprende sobre a importación de contrasinais
@@ -115,7 +118,29 @@ contextual-manager-passwords-remove-all-confirm-button =
         [one] Retirar
        *[other] Retirar todo
     }
+# Message to confirm the removal of all saved passwords when user DOES NOT HAVE SYNC
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-remove-all-message =
+    { $total ->
+        [1] Isto eliminará o contrasinal gardado en { -brand-short-name } e calquera alerta de violación. Non podes desfacer esta acción.
+        [one] Isto eliminará o contrasinal gardado en { -brand-short-name } e calquera alerta de violación. Non podes desfacer esta acción.
+       *[other] Isto eliminará os contrasinais gardados en { -brand-short-name } e calquera alerta de violación. Non podes desfacer esta acción.
+    }
+# Message for modal to confirm the removal of all saved passwords when user HAS SYNC
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-remove-all-message-sync =
+    { $total ->
+        [1] Isto eliminará o contrasinal gardado en { -brand-short-name } en todos os teus dispositivos sincronizados e eliminaranse as alertas de quebra. Non podes desfacer esta acción.
+        [one] Isto eliminará o contrasinal gardado en { -brand-short-name } en todos os teus dispositivos sincronizados e eliminaranse as alertas de quebra. Non podes desfacer esta acción.
+       *[other] Isto eliminará todos os contrasinais gardados en { -brand-short-name } en todos os teus dispositivos sincronizados e eliminaranse as alertas de quebra. Non podes desfacer esta acción.
+    }
 contextual-manager-passwords-origin-label = Sitio web
+# The attribute .data-after describes the text that should be displayed for the ::after pseudo-selector
+contextual-manager-passwords-username-label = Nome de usuario
+    .data-after = Copiado
+# The attribute .data-after describes the text that should be displayed for the ::after pseudo-selector
+contextual-manager-passwords-password-label = Contrasinal
+    .data-after = Copiado
 contextual-manager-passwords-radiogroup-label =
     .aria-label = Filtrar contrasinais
 # Variables
@@ -123,22 +148,63 @@ contextual-manager-passwords-radiogroup-label =
 contextual-manager-passwords-add-password-success-heading =
     .heading = Contrasinal engadido para { $url }
 contextual-manager-passwords-add-password-success-button = Ver
+# Variables
+#   $url (string) - The url associated with the existing login
+contextual-manager-passwords-password-already-exists-error-heading =
+    .heading = Xa existe un contrasinal e un nome de usuario para { $url }
+contextual-manager-passwords-password-already-exists-error-button = Ir ao contrasinal
+contextual-manager-passwords-update-password-success-heading =
+    .heading = Contrasinal gardado
 contextual-manager-passwords-update-password-success-button = Feito
+contextual-manager-passwords-update-username-success-heading =
+    .heading = Nome de usuario gardado
+# Message to confirm successful removal of a password/passwords.
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-delete-password-success-heading =
+    .heading =
+        { $total ->
+            [1] Contrasinal eliminado
+            [one] Contrasinal eliminado
+           *[other] Contrasinais eliminados
+        }
 contextual-manager-passwords-delete-password-success-button = Feito
+#
+# Radiobutton label to display total number of passwords
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-radiobutton-all = Todos ({ $total })
+# Radiobutton label to display total number of alerts
+#   $total (number) - Total number of alerts
+contextual-manager-passwords-radiobutton-alerts = Alertas ({ $total })
 # This message is displayed to make sure that a user wants to delete an existing login.
 contextual-manager-passwords-remove-login-card-title = Eliminar o contrasinal?
+# This message warns the user that deleting a login is permanent.
+contextual-manager-passwords-remove-login-card-message = Non podes desfacer isto.
 # This message gives the user an option to go back to the edit login form.
 contextual-manager-passwords-remove-login-card-back-message = Atrás
 # This message confirms that the user wants to remove an existing login.
 contextual-manager-passwords-remove-login-card-remove-button = Eliminar
 # This message gives the user the option to cancel their attempt to remove a login.
 contextual-manager-passwords-remove-login-card-cancel-button = Cancelar
+contextual-manager-passwords-alert-card =
+    .aria-label = Alertas de contrasinais
 contextual-manager-passwords-alert-back-button =
     .label = Atrás
 contextual-manager-passwords-alert-list =
     .aria-label = Lista de alertas
+contextual-manager-passwords-breached-origin-heading-and-message =
+    .heading = Recoméndase cambiar o contrasinal
+    .message = Denunciouse o roubo ou a filtración de contrasinais deste sitio web. Cambia o teu contrasinal para protexer a túa conta.
+contextual-manager-passwords-breached-origin-link-message = Como sabe { -brand-product-name } sobre a filtracións?
 contextual-manager-passwords-change-password-button = Cambiar contrasinal
+contextual-manager-passwords-vulnerable-password-heading-and-message =
+    .heading = Recoméndase cambiar o contrasinal
+    .message = Este contrasinal é fácil de adiviñar. Cambia o teu contrasinal para protexer a túa conta.
+contextual-manager-passwords-vulnerable-password-link-message = Como sabe { -brand-product-name } sobre contrasinais débiles?
+contextual-manager-passwords-no-username-heading-and-message =
+    .heading = Engade un nome de usuario
+    .message = Engade un para acceder máis rápido.
 contextual-manager-passwords-add-username-button = Engadir nome de usuario
+contextual-manager-passwords-title = Contrasinais
 
 ## Login Form
 
@@ -148,6 +214,9 @@ contextual-manager-passwords-edit-label =
     .label = Editar contrasinal
 contextual-manager-passwords-remove-label =
     .title = Eliminar contrasinal
+contextual-manager-passwords-origin-tooltip = Introduce o enderezo exacto onde iniciarás sesión neste sitio.
+contextual-manager-passwords-username-tooltip = Introduce o nome de usuario, o enderezo de correo electrónico ou o número de conta que utilizas para iniciar sesión.
+contextual-manager-passwords-password-tooltip = Introduce o contrasinal utilizado para iniciar sesión nesta conta.
 
 ## Password Card
 
@@ -168,12 +237,54 @@ contextual-manager-alert-icon =
 contextual-manager-origin-login-line =
     .aria-label = Visita { $url }
     .title = Visita { $url }
+# "(Warning)" indicates that a login's origin field has an alert icon.
+# Variables
+#   $url (string) - The url associated with the login
+contextual-manager-origin-login-line-with-alert =
+    .aria-label = Visitar { $url } (Advertencia)
+    .title = Visitar { $url } (Advertencia)
+# Variables
+#   $username (string) - The username associated with the login
+contextual-manager-username-login-line =
+    .aria-label = Copiar o nome de usuario { $username }
+    .title = Copiar o nome de usuario { $username }
+# "(Warning)" indicates that a login's username field has an alert icon.
+# Variables
+#   $username (string) - The username associated with the login
+contextual-manager-username-login-line-with-alert =
+    .aria-label = Copiar o nome de usuario { $username } (Aviso)
+    .title = Copiar o nome de usuario { $username } (Aviso)
+contextual-manager-password-login-line =
+    .aria-label = Copiar o contrasinal
+    .title = Copiar o contrasinal
+# "(Warning)" indicates that a login's password field has an alert icon.
+contextual-manager-password-login-line-with-alert =
+    .aria-label = Copiar contrasinal (aviso)
+    .title = Copiar contrasinal (aviso)
 contextual-manager-edit-login-button = Editar
     .tooltiptext = Editar contrasinal
 contextual-manager-view-alert-heading =
     .heading = Ver alerta
 contextual-manager-view-alert-button =
     .tooltiptext = Revisar alerta
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-heading-2 =
+    .heading =
+        { $count ->
+            [1] Ver alerta
+            [one] Ver alerta
+           *[other] Ver alertas
+        }
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-button-2 =
+    .tooltiptext =
+        { $count ->
+            [1] Revisar alerta
+            [one] Revisar alerta
+           *[other] Revisar alertas
+        }
 contextual-manager-show-password-button =
     .aria-label = Mostrar contrasinal
     .title = Mostrar contrasinal
@@ -206,3 +317,10 @@ contextual-manager-passwords-discard-changes-heading-and-message =
     .message = Os cambios non se gardarán.
 contextual-manager-passwords-discard-changes-close-button = Pechar
 contextual-manager-passwords-discard-changes-go-back-button = Retroceder
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-remove-all-passwords-checkbox =
+    { $total ->
+        [1] Si, eliminar contrasinal
+        [one] Si, eliminar contrasinal
+       *[other] Si, eliminar contrasinais
+    }

@@ -9,7 +9,7 @@ neterror-page-title = Problem pri učitavanju stranice
 certerror-page-title = Upozorenje: potencijalni sigurnosni rizik
 certerror-sts-page-title = Neuspjelo povezivanje: potencijalni sigurnosni problem
 neterror-blocked-by-policy-page-title = Blokirana stranica
-neterror-captive-portal-page-title = Prijava na mrežu
+neterror-captive-portal-page-title = Prijavi se na mrežu
 neterror-dns-not-found-title = Server nije pronađen
 neterror-malformed-uri-page-title = Neispravan URL
 general-body-title = Oprez. Nešto nije u redu.
@@ -46,7 +46,7 @@ neterror-load-error-firewall = Ako je tvoje računalo ili mreža zaštićena vat
 # This warning is only shown on macOS Sequoia and later (see bug 1929377)
 neterror-load-osx-permission = Ako pokušavaš učitati stranicu lokalne mreže, provjeri je li { -brand-short-name } dobio dozvole lokalne mreže u postavkama privatnosti i sigurnosti macOS-a.
 neterror-http-error-page = Provjeri jesi li ispravno upisao/la adresu web stranice.
-neterror-captive-portal = Za upotrebu interneta, moraš se najprije prijaviti na ovu mreži.
+neterror-captive-portal = Za pristup internetu se najprije moraš prijaviti na ovu mreži.
 # Variables:
 # $hostAndPath (String) - a suggested site (e.g. "www.example.com") that the user may have meant instead.
 neterror-dns-not-found-with-suggestion = Jesi li mislili ići na <a data-l10n-name="website">{ $hostAndPath }</a>?
@@ -54,15 +54,19 @@ neterror-dns-not-found-hint-header = <strong>Ako ste upisali ispravnu adresu, mo
 neterror-dns-not-found-hint-try-again = Pokušaj kasnije ponovo
 neterror-dns-not-found-hint-check-network = Provjeriti svoju internet vezu
 neterror-dns-not-found-hint-firewall = Provjeriti ima li { -brand-short-name } dozvolu za pristup webu (možda veza postoji, ali iza vatrozida)
+neterror-dns-not-found-offline-hint-header = <strong>Što možeš učiniti po tom pitanju?</strong>
+neterror-dns-not-found-offline-hint-different-device = Pokušaj se spojiti na jednom.drugom uređaju.
+neterror-dns-not-found-offline-hint-modem = Provjeri svoj modem ili ruter.
+neterror-dns-not-found-offline-hint-reconnect = Odspoji se te se ponovo spoji na Wi-Fi.
 
 ## TRR-only specific messages
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
 ##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
 
-neterror-dns-not-found-trr-only-reason = { -brand-short-name } ne može zaštititi tvoj zahtjev za adresom ove web stranice putem našeg pouzdanog DNS servera. Razlog:
+neterror-dns-not-found-trr-only-reason = { -brand-short-name } ne može zaštititi tvoj zahtjev za adresom ove web stranice putem našeg pouzdanog DNS pretvarača. Razlog:
 neterror-dns-not-found-trr-only-reason2 = { -brand-short-name } ne može zaštititi tvoj zahtjev za adresom ove web stranice putem našeg pouzdanog DNS razlučivača. Razlog:
-neterror-dns-not-found-trr-third-party-warning2 = Možeš nastaviti s tvojim standardnim DNS serverom. Međutim, treća strana bi mogla vidjeti web stranice koje posjećuješ.
+neterror-dns-not-found-trr-third-party-warning2 = Možeš nastaviti s tvojim standardnim DNS pretvaračem. Međutim, treća strana bi mogla vidjeti web stranice koje posjećuješ.
 neterror-dns-not-found-trr-only-could-not-connect = { -brand-short-name } se nije mogao povezati s { $trrDomain }.
 neterror-dns-not-found-trr-only-timeout = Povezivanje s { $trrDomain } je trajalo je duže od očekivanog.
 neterror-dns-not-found-trr-offline = Nisi povezan/a na internet.
@@ -76,7 +80,7 @@ neterror-dns-not-found-trr-unknown-problem = Neočekivani problem.
 ## Variables:
 ##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
 
-neterror-dns-not-found-native-fallback-reason = { -brand-short-name } ne može zaštititi tvoj zahtjev za adresom ove web stranice putem našeg pouzdanog DNS servera. Razlog:
+neterror-dns-not-found-native-fallback-reason = { -brand-short-name } ne može zaštititi tvoj zahtjev za adresom ove web stranice putem našeg pouzdanog DNS pretvarača. Razlog:
 neterror-dns-not-found-native-fallback-reason2 = { -brand-short-name } ne može zaštititi vaš zahtjev za adresom ove web lokacije putem našeg sigurnog DNS pružatelja. Evo zašto:
 neterror-dns-not-found-native-fallback-heuristic = DNS preko HTTPS-a je deaktiviran na tvojoj mreži.
 neterror-dns-not-found-native-fallback-not-confirmed2 = { -brand-short-name } se nije mogao povezati s { $trrDomain }.
@@ -101,6 +105,9 @@ neterror-proxy-connect-failure-settings = Provjeri proxy postavke i potvrdi da s
 neterror-proxy-connect-failure-contact-admin = Kontaktiraj administratora mreže i provjeri da proxy server radi.
 neterror-content-encoding-error = Kontaktiraj vlasnike web stranice i obavijesti ih o ovom problemu.
 neterror-unsafe-content-type = Kontaktiraj vlasnike web stranice i obavijesti ih o ovom problemu.
+# Variables:
+# $hostname (String) - Hostname of the website to which the user was trying to connect.
+neterror-basic-http-auth = { -brand-short-name } ne vjeruje stranici { $hostname } jer veza nije sigurna. Pokušaj promijeniti URL na HTTPS.
 neterror-nss-failure-not-verified = Stranicu koju pokušavaš vidjeti nije moguće prikazati, jer nije moguće provjeriti autentičnost primljenih podataka.
 neterror-nss-failure-contact-website = Kontaktiraj vlasnike web stranice i obavijesti ih o ovom problemu.
 # Variables:
@@ -142,7 +149,7 @@ certerror-unknown-issuer-what-can-you-do-about-it-contact-admin = Ukoliko se nal
 certerror-expired-cert-what-can-you-do-about-it-clock = Sat tvog računala postavljen je na { DATETIME($now, dateStyle: "medium") }. Provjeri datum, vrijeme i vremensku zonu u postavkama sustava i onda aktualiziraj <b>{ $hostname }</b>.
 certerror-expired-cert-what-can-you-do-about-it-contact-website = Ukoliko je tvoj sat već postavljen na ispravno vrijeme, web stranica je vjerojatno pogrešno konfigurirana i ne možeš ništa učiniti kako bi se riješio ovaj problem. Možeš obavijestiti administratora web stranice o ovom problemu.
 certerror-bad-cert-domain-what-can-you-do-about-it = Problem se najvjerojatnije nalazi u web stranici i ne možeš ništa učiniti, kako bi se problem riješio.. Možeš obavijestiti administratora web stranice o ovom problemu.
-certerror-mitm-what-can-you-do-about-it-antivirus = Ukoliko tvoj antivirusni program uključuje funkcije skeniranja sigurnih veza (koje se često zove “web skeniranje” ili “https skeniranje”), možeš isključiti ovu funkciju. Ukoliko to ne riješi problem, možeš ukloniti i ponovo instalirati antivirusni program.
+certerror-mitm-what-can-you-do-about-it-antivirus = Ukoliko tvoj antivirusni program uključuje funkciju skeniranja sigurnih veza (često zove „web skeniranje” ili „https skeniranje”), možeš isključiti ovu funkciju. Ukoliko to ne riješi problem, možeš ukloniti i ponovo instalirati antivirusni program.
 certerror-mitm-what-can-you-do-about-it-corporate = Ako se nalaziš u korporativnoj mreži, možeš kontaktirati svoj IT odjel.
 # Variables:
 # $mitm (String) - The name of the software intercepting communications between you and the website (or “man in the middle”)

@@ -363,6 +363,7 @@ quickactions-downloads2 = Дидани боргириҳо
 quickactions-cmd-downloads = боргириҳо
 # Opens about:addons page in the extensions section
 quickactions-extensions = Идоракунии васеъшавиҳо
+quickactions-cmd-extensions2 = васеъшавиҳо, ҷузъҳои иловагӣ, ҷузъи иловагӣ, extensions, addons, add-ons
 quickactions-cmd-extensions = васеъшавиҳо
 # Opens Firefox View
 quickactions-firefoxview = Кушодани «{ -firefoxview-brand-name }»
@@ -410,6 +411,10 @@ quickactions-cmd-settings2 = танзимот, хусусиятҳо, имкон�
 quickactions-cmd-settings = танзимот, хусусиятҳо, имконот
 # Opens about:addons page in the themes section
 quickactions-themes = Идоракунии мавзуъҳо
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-themes2 = мавзуъҳо, ҷузъҳои иловагӣ
 quickactions-cmd-themes = мавзуъҳо
 # Opens a SUMO article explaining how to update the browser
 quickactions-update = Навсозӣ кардани «{ -brand-short-name }»
@@ -611,6 +616,10 @@ urlbar-search-mode-indicator-close =
 # engine is unknown.
 urlbar-placeholder =
     .placeholder = Нишониеро ҷустуҷӯ кунед ё ворид намоед
+# This placeholder is used when not in search mode and searching in the urlbar
+# is disabled via the keyword.enabled pref.
+urlbar-placeholder-keyword-disabled =
+    .placeholder = Нишониеро ворид намоед
 # This placeholder is used in search mode with search engines that search the
 # entire web.
 # Variables
@@ -748,11 +757,32 @@ urlbar-result-action-calculator-result-decimal = = { NUMBER($result, maximumSign
 #   $temperature (number) - The temperature value
 #   $unit (String) - The unit for the temperature, either "C" or "F"
 #   $city (String) - The name of the city the weather data is for
-#   $region (String) - The name of the city's region. Depending on the user's
-#       location in relation to the city, this may be the name or abbreviation
-#       of one of the city's administrative divisions like a province or state,
-#       or it may be the name of the city's country.
+#   $region (String) - The name of the city's region or country. Depending on
+#       the user's location in relation to the city, this may be the name or
+#       abbreviation of one of the city's administrative divisions like a
+#       province or state, or it may be the name of the city's country.
 urlbar-result-weather-title = <strong>{ $temperature }°{ $unit }</strong> дар { $city }, { $region }
+# The title of a weather suggestion in the urlbar including a region and
+# country. The temperature and unit substring should be inside a <strong> tag.
+# If the temperature and unit are not adjacent in the localization, it's OK to
+# include only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+#   $region (String) - The name or abbreviation of one of the city's
+#       administrative divisions like a province or state.
+#   $country (String) - The name of the city's country.
+urlbar-result-weather-title-with-country = <strong>{ $temperature }°{ $unit }</strong> дар { $city }, { $region }, { $country }
+# The title of a weather suggestion in the urlbar only including the city. The
+# temperature and unit substring should be inside a <strong> tag. If the
+# temperature and unit are not adjacent in the localization, it's OK to include
+# only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</strong> дар { $city }
 # Shows the name of the provider of weather data in a weather suggestion in the
 # urlbar.
 # Variables:
@@ -786,6 +816,8 @@ urlbar-searchmode-actions =
     .label = Амалҳо
 urlbar-searchmode-exit-button =
     .tooltiptext = Пӯшидан
+urlbar-searchmode-default =
+    .tooltiptext = Низоми ҷустуҷӯии пешфарз
 # Label shown on the top of Searchmode Switcher popup. After this label, the
 # available search engines will be listed.
 urlbar-searchmode-popup-description = Ин дафъа бо зерин ҷустуҷӯ кунед:
@@ -1090,6 +1122,8 @@ navbar-accessible =
     .aria-label = Паймоиш
 navbar-downloads =
     .label = Боргириҳо
+navbar-overflow-2 =
+    .tooltiptext = Абзорҳои бештар
 navbar-overflow =
     .tooltiptext = Абзорҳои бештар…
 # Variables:
@@ -1283,5 +1317,6 @@ file-picker-crashed-show-in-folder =
 ## Onboarding Finish Setup checklist
 
 onboarding-checklist-button-label = Ба анҷом расонидани танзимот
-onboarding-finish-setup-button-label =
+onboarding-aw-finish-setup-button =
     .label = Ба анҷом расонидани танзимот
+    .tooltiptext = Ба анҷом расонидани танзимоти «{ -brand-short-name }»

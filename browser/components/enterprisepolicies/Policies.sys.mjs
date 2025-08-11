@@ -606,6 +606,7 @@ export var Policies = {
       }
       let interceptionPointPrefs = [
         ["Clipboard", "clipboard"],
+        ["Download", "download"],
         ["DragAndDrop", "drag_and_drop"],
         ["FileUpload", "file_upload"],
         ["Print", "print"],
@@ -1953,6 +1954,15 @@ export var Policies = {
           param.VirtualReality.Block
         );
         setDefaultPermission("xr", param.VirtualReality);
+      }
+
+      if ("ScreenShare" in param) {
+        addAllowDenyPermissions(
+          "screen",
+          param.ScreenShare.Allow,
+          param.ScreenShare.Block
+        );
+        setDefaultPermission("screen", param.ScreenShare);
       }
     },
   },

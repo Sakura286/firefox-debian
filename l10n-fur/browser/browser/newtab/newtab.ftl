@@ -8,6 +8,9 @@
 newtab-page-title = Gnove schede
 newtab-settings-button =
     .title = Personalize la pagjine de tô gnove schede
+newtab-customize-panel-icon-button =
+    .title = Personalize cheste pagjine
+newtab-customize-panel-icon-button-label = Personalize
 newtab-personalize-settings-icon-label =
     .title = Personalize Gnove schede
     .aria-label = Impostazions
@@ -119,7 +122,6 @@ newtab-menu-show-privacy-info = I nestris patrocinadôrs e la tô riservatece
 newtab-menu-about-fakespot = Informazions su { -fakespot-brand-name }
 # Report is a verb (i.e. report issue with the content).
 newtab-menu-report = Segnale
-newtab-menu-report-content = Segnale chest contignût
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Bloche
@@ -503,6 +505,9 @@ newtab-topic-selection-button-pick-interests = Sielç i tiei interès
 newtab-section-follow-button = Sta daûr
 newtab-section-following-button = Tu stâs daûr
 newtab-section-unfollow-button = Smet di sta daûr
+# A modal may appear next to the Follow button, directing users to try out the feature
+newtab-section-follow-highlight-title = Regole di fin il to feed
+newtab-section-follow-highlight-subtitle = Sta daûr dai argoments che ti interessin par scuvierzi di plui su ce che ti plâs.
 
 ## Button to block/unblock listed topics
 ## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
@@ -545,6 +550,11 @@ newtab-download-mobile-highlight-body-variant-c = Savevistu che tu puedis simpri
 newtab-download-mobile-highlight-image =
     .aria-label = Codiç QR par discjariâ { -brand-product-name } par dispositîfs mobii
 
+## Strings for shortcuts highlight
+
+newtab-shortcuts-highlight-title = I tiei preferîts a puartade di man
+newtab-shortcuts-highlight-subtitle = Zonte une scurte par mantignî i tiei sîts preferîts a puartade di clic.
+
 ## Strings for reporting ads and content
 
 newtab-report-content-why-reporting-this =
@@ -578,3 +588,5 @@ newtab-trending-searches-hide-trending =
     .title = Plate ricercjis di tindince
 newtab-trending-searches-learn-more = Plui informazions
 newtab-trending-searches-dismiss = Plate ricercjis di tindince
+# "Trending searches refers to popular searches from search engines
+newtab-trending-searches-title = Ricercjis di tindince

@@ -8,7 +8,7 @@ profile-window-body = Preserva tu labor e navigation personal, includite cosas c
 profile-window-checkbox-label-2 =
     .label = Eliger un profilo quando { -brand-short-name } se aperi
 # This subcopy appears below the checkbox when it is unchecked
-profile-window-checkbox-subcopy = { -brand-short-name } aperira tu profilo plus recentemente usate.
+profile-window-checkbox-subcopy = { -brand-short-name } se aperira con tu profilo le plus recentemente usate.
 profile-window-create-profile = Crear un profilo
 profile-card-edit-button =
     .title = Rediger le profilo
@@ -36,9 +36,15 @@ edit-profile-page-avatar-header-2 =
     .label = Avatar
 edit-profile-page-delete-button =
     .label = Deler
-edit-profile-page-avatar-selector-opener-link = Rediger
+edit-profile-page-avatar-selector-opener-link = Modificar
 avatar-selector-icon-tab = Icone
 avatar-selector-custom-tab = Personalisate
+avatar-selector-cancel-button =
+    .label = Cancellar
+avatar-selector-save-button =
+    .label = Salvar
+avatar-selector-upload-file = Incargar un file
+avatar-selector-drag-file = O traher un file ci
 edit-profile-page-no-name = Nomina iste profilo pro adjutar te a trovar lo plus tarde. Renomina lo quandocunque.
 edit-profile-page-duplicate-name = Nomine de profilo jam in uso. Tenta un nove nomine.
 edit-profile-page-profile-saved = Salvate
@@ -100,7 +106,7 @@ profiles-ocean-theme-2 = Blau oceano
 # This dark theme features warm oranges, dark mahogany browns, and earthy red/brown colors. The name evokes the earthy colors of brick masonry. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-terracotta-theme-2 = Rubie bricca
 # This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
-profiles-moss-theme-2 = Verde musco 
+profiles-moss-theme-2 = Verde musco
 
 ## Alternative text for default profile icons
 
@@ -116,6 +122,8 @@ shopping-avatar-alt =
     .alt = Carretta de compras
 star-avatar-alt =
     .alt = Stella
+custom-avatar-alt =
+    .alt = Avatar personalisate
 
 ## Labels for default avatar icons
 

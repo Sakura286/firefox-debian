@@ -6,9 +6,9 @@
 ## Generative AI (GenAI) Settings section
 
 genai-settings-chat-chatgpt-links = Seligente ChatGPT, tu accepta le <a data-l10n-name="link1">Conditiones de uso</a> e <a data-l10n-name="link2">Politica de confidentialitate</a> de OpenAI.
-genai-settings-chat-claude-links = Seligente Anthropic Claude, tu accepta le <a data-l10n-name="link1">Terminos de servicio de consumitor</a>, <a data-l10n-name="link2">Regulamento de uso</a>, e <a data-l10n-name="link3">Politica de confidentialitate</a> de Anthropic.
+genai-settings-chat-claude-links = Seligente Anthropic Claude, tu accepta le <a data-l10n-name="link1">Conditiones de servicio pro consumitores</a>, le <a data-l10n-name="link2">Politica de uso</a> e le <a data-l10n-name="link3">Politica de confidentialitate</a> de Anthropic.
 genai-settings-chat-copilot-links = Seligente Copilot, tu accepta le <a data-l10n-name="link1">Terminos de experientias de IA de Copilot</a> e le <a data-l10n-name="link2">Declaration de confidentialitate de Microsoft</a>.
-genai-settings-chat-gemini-links = Seligente Google Gemini, tu accepta le <a data-l10n-name="link1">Terminos de servicio de Google</a>, le <a data-l10n-name="link2">Regulamento de uso prohibite del IA generative</a>, e le <a data-l10n-name="link3">Aviso de confidentialitate de Gemini Apps</a>.
+genai-settings-chat-gemini-links = Seligente Google Gemini, tu accepta le <a data-l10n-name="link1">Conditiones de servicio de Google</a>, le <a data-l10n-name="link2">Politica sur le uso prohibite del IA generative</a>, e le <a data-l10n-name="link3">Aviso de confidentialitate de Gemini Apps</a>.
 genai-settings-chat-huggingchat-links = Seligente HuggingChat, tu accepta le <a data-l10n-name="link1">Aviso de confidentialitate de HuggingChat</a> e le <a data-l10n-name="link2">Politica de confidentialitate de Hugging Face</a>.
 genai-settings-chat-lechat-links = Seligente Le Chat Mistral, tu accepta le X<a data-l10n-name="link1">Terminos de servicio</a> del IA e le <a data-l10n-name="link2">Politica de confidentialitate</a> de Mistral.
 genai-settings-chat-localhost-links = Apporta tu proprie chatbot local private tal como <a data-l10n-name="link1">llamafile</a> del gruppo Innovation de { -vendor-short-name }.
@@ -51,11 +51,20 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Demandar a  { $provider }
+genai-menu-open-generic =
+    .label = Aperir chatbot IA
+# $provider (string) - name of the provider
+genai-menu-open-provider =
+    .label = Aperir { $provider }
 genai-menu-remove-generic =
     .label = Remover chatbot IA
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = Remover { $provider }
+genai-menu-remove-sidebar =
+    .label = Remover del barra lateral
+genai-menu-new-badge = Nove
+genai-menu-summarize-page = Summarisar pagina
 genai-input-ask-generic =
     .placeholder = Demandar a chatbot IA…
 # $provider (string) - name of the provider
@@ -82,6 +91,10 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Celar via breve pro chatbot
+genai-menu-no-provider =
+    .label = Demanda a un chatbot IA
+genai-menu-choose-chatbot =
+    .label = Elige un chatbot IA
 
 ## Chatbot header
 
@@ -93,7 +106,7 @@ genai-header-options-button =
 genai-header-close-button =
     .title = Clauder
 genai-provider-view-details =
-    .label = Vider detalios de chatbot
+    .label = Vider detalios del chatbot
 genai-options-reload-generic =
     .label = Recargar chatbot IA
 # $provider (string) - name of the provider
@@ -106,14 +119,18 @@ genai-options-hide-shortcut =
 genai-options-about-chatbot =
     .label = Re le chatbots IA in { -brand-short-name }
 
+## Chatbot footer
+
+genai-page-button-summarize = Summarisar pagina
+
 ## Chatbot onboarding
 
-genai-onboarding-header = Resume, liberemente expone ideas, e altero quando tu naviga
-genai-onboarding-choose-header = Seliger un robot confabulator IA a usar in le barra lateral de { -brand-short-name }
+genai-onboarding-header = Summarisa, genera ideas, e plus durante que tu naviga
+genai-onboarding-choose-header = Selige un chatbot IA a usar in le barra lateral de { -brand-short-name }
 # "Switch anytime" refers to allowing the user to switch to a different chatbot.
-genai-onboarding-description = Selige un chatbot IA a usar in le barra lateral de { -brand-short-name }. Nos monstrara detalios re cata chatbot quando tu lo seligera. Muta lo quandocunque tu vole. <a data-l10n-name="learn-more">Pro saper plus</a>
+genai-onboarding-description = Selige un chatbot IA a usar in le barra lateral de { -brand-short-name }. Nos monstrara detalios sur cata chatbot quando tu lo selige. Cambia de chatbot a tote momento. <a data-l10n-name="learn-more">Saper plus</a>
 # "Switch anytime" refers to allowing the user to switch to a different chatbot.
-genai-onboarding-choose-description = Muta lo quandocunque tu vole. Pro adjuta in eliger, <a data-l10n-name="learn-more">discoperi cata robot confabulator</a>
+genai-onboarding-choose-description = Cambia lo a tote momento. Pro adjutar te a eliger, <a data-l10n-name="learn-more">lege plus sur cata chatbot</a>
 genai-onboarding-primary = Continuar
 genai-onboarding-secondary = Clauder
 genai-onboarding-claude-tooltip =
@@ -134,12 +151,21 @@ genai-onboarding-huggingchat-learn = Saper plus re HuggingChat
 genai-onboarding-lechat-tooltip =
     .title = Le Chat Mistral
 genai-onboarding-lechat-learn = Saper plus re Le Chat
-genai-onboarding-select-header = Seliger texto pro vider suggestiones
-genai-onboarding-select-description = Quando tu selige texto, nos suggerera le suggestiones que tu potera inviar al chatbot. Tu alsi pote inscriber tu proprie suggestiones.
-genai-onboarding-select-primary = Initia a chattar
-genai-chatbot-contextual-title = Usa un robot confabulator IA sin mutar schedas
-genai-chatbot-contextual-subtitle = Chatta e naviga latere a latere addente un robot confabulator IA in le barra lateral de { -brand-short-name }.
-genai-chatbot-contextual-button = Elige un robot confabulator
+genai-onboarding-select-header = Selige texto pro vider suggestiones
+genai-onboarding-select-description = Quando tu selige texto, nos suggerera le consultas que tu pote inviar al chatbot. Tu pote etiam scriber tu proprie consultas.
+genai-onboarding-select-primary = Comenciar a conversar
+genai-chatbot-contextual-title = Usa un chatbot IA sin cambiar de scheda
+genai-chatbot-contextual-subtitle = Conversa e naviga latere a latere quando tu adde un chatbot IA in le barra lateral de { -brand-short-name }.
+genai-chatbot-contextual-button = Elige un chatbot
+genai-chatbot-summarize-title = Nove! Summarisar paginas in un clic
+genai-chatbot-summarize-button = Summarisar pagina
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-provider-subtitle = Clicca con le button dextre sur tu chatbot IA in le barra lateral e selige “Summarisar pagina”.
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-generic-subtitle = Clicca con le button dextre sur le button de scintillas in le barra lateral e selige “Summarisar pagina”. Le prime vice, tu alsi eligera un chatbot IA.
+# “Summarize page” should be consistent with the translation for the string genai-page-button-summarize
+genai-chatbot-summarize-footer-provider-subtitle = Aperi tu chatbot IA in le barra lateral e selige “Summarisar pagina” al fundo.
+genai-chatbot-summarize-footer-generic-subtitle = Adde un chatbot IA al barra lateral de { -brand-short-name } pro rapidemente summarisar paginas.
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.

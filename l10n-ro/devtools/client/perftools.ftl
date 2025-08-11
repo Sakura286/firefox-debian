@@ -8,40 +8,101 @@
 ### file that are used for the profiler popup.
 
 perftools-intro-title = Setări pentru profilator
+perftools-intro-description =
+    Înregistrările lansează profiler.firefox.com într-o filă nouă. Toate datele sunt stocate
+    local, dar poți alege să le încarci pentru partajare.
 
 ## All of the headings for the various sections.
 
+perftools-heading-settings = Setări complete
+perftools-heading-features = Funcționalități
+perftools-heading-features-default = Funcționalități (Recomandate ca activate implicit)
+perftools-heading-features-disabled = Funcționalități dezactivate
+perftools-heading-features-experimental = Experimentale
+perftools-heading-threads = Fire de execuție
+perftools-heading-threads-jvm = Fire de execuție JVM
 
 ##
 
+perftools-description-intro =
+    Înregistrările lansează <a>profiler.firefox.com</a> într-o filă nouă. Toate datele sunt stocate
+    local, dar poți alege să le încarci pentru partajare.
 
 ## The controls for the interval at which the profiler samples the code.
 
+perftools-range-interval-label = Interval de eșantionare:
+perftools-range-interval-milliseconds = { NUMBER($interval, maxFractionalUnits: 2) } ms
 
 ##
 
+perftools-custom-threads-label = Adaugă fire de execuție personalizate după nume:
+perftools-devtools-interval-label = Interval:
+perftools-devtools-threads-label = Fire de execuție:
 perftools-devtools-settings-label = Setări
 
 ## Various statuses that affect the current state of profiling, not typically displayed.
 
+perftools-status-recording-stopped-by-another-tool = Înregistrarea a fost oprită de un alt instrument.
+perftools-status-restart-required = Browserul trebuie repornit pentru activarea funcționalității.
 
 ## These are shown briefly when the user is waiting for the profiler to respond.
 
+perftools-request-to-stop-profiler = Se opreşte înregistrarea
+perftools-request-to-get-profile-and-stop-profiler = Se captează profilul
 
 ##
 
+perftools-button-start-recording = Începe înregistrarea
+perftools-button-capture-recording = Capturează înregistrarea
+perftools-button-cancel-recording = Anulează înregistrarea
+perftools-button-save-settings = Salvează setările și mergi înapoi
+perftools-button-restart = Repornește
+perftools-button-add-directory = Adaugă un director
+perftools-button-remove-directory = Şterge selecția
 perftools-button-edit-settings = Editează setările…
 
 ## More actions menu
 
+perftools-menu-more-actions-button =
+    .title = Mai multe acțiuni
+perftools-menu-more-actions-restart-with-profiling = Repornește { -brand-shorter-name } cu profilarea la pornire activată
+perftools-menu-more-actions-copy-for-startup = Copiază variabilele de mediu pentru profilare la pornire
+perftools-menu-more-actions-copy-for-perf-tests = Copiază parametrii pentru testele de performanță
 
 ## These messages are descriptions of the threads that can be enabled for the profiler.
 
+perftools-thread-gecko-main =
+    .title = Procesele principale, atât pentru procesul-părinte, cât și pentru procesele de conținut
 perftools-thread-renderer =
-    .title = Când WebRender este activat, firul care execută apelurile OpenGL
+    .title = Când este activat WebRender, firul care execută apelurile OpenGL
+perftools-thread-render-backend =
+    .title = Firul WebRender RenderBackend
+perftools-thread-timer =
+    .title = Firul care gestionează temporizatoarele (setTimeout, setInterval, nsITimer)
+perftools-thread-style-thread =
+    .title = Calculul stilului este împărțit în mai multe fire
+perftools-thread-socket-thread =
+    .title = Firul de execuție în care codul de rețea execută orice apeluri socket blocante
+perftools-thread-img-decoder =
+    .title = Fire de decodare a imaginilor
+perftools-thread-dns-resolver =
+    .title = Rezoluția DNS are loc pe acest fir
+perftools-thread-task-controller =
+    .title = Fire ale grupului de fire TaskController
+perftools-thread-jvm-gecko =
+    .title = Firul Gecko JVM principal
+perftools-thread-jvm-nimbus =
+    .title = Firele principale pentru SDK de experimente Nimbus
+perftools-thread-jvm-default-dispatcher =
+    .title = Expeditorul implicit pentru biblioteca de corutine Kotlin
+perftools-thread-jvm-glean =
+    .title = Firele principale pentru SDK telemetrie Glean
+perftools-thread-jvm-pool =
+    .title = Fire create într-un grup de fire fără nume
 
 ##
 
+perftools-record-all-registered-threads = Evită selecțiile de mai sus și înregistrează toate firele înregistrate
 
 ## Onboarding UI labels. These labels are displayed in the new performance panel UI, when
 ## devtools.performance.new-panel-onboarding preference is true.
@@ -60,6 +121,15 @@ perftools-onboarding-message = <b>Nou</b>: { -profiler-brand-name } este acum in
 # devtools/client/performance-new/shared/background.sys.mjs
 # The same labels and descriptions are also defined in appmenu.ftl.
 
-
-##
-
+perftools-presets-web-developer-description = Presetare recomandată pentru depanarea majorității aplicațiilor web, cu suprasarcină redusă.
+perftools-presets-firefox-label = { -brand-shorter-name }
+perftools-presets-firefox-description = Presetare recomandată pentru profilare { -brand-shorter-name }.
+perftools-presets-graphics-label = Grafică
+perftools-presets-graphics-description = Presetare pentru investigarea erorilor grafice în { -brand-shorter-name }.
+perftools-presets-media-label = Multimedia
+perftools-presets-media-description2 = Presetare pentru investigarea erorilor audio și video în { -brand-shorter-name }.
+perftools-presets-networking-label = Rețea
+perftools-presets-networking-description = Presetare pentru investigarea erorilor de rețea în { -brand-shorter-name }.
+# "Power" is used in the sense of energy (electricity used by the computer).
+perftools-presets-power-label = Putere
+perftools-presets-power-description = Presetare pentru investigarea erorilor legate de consumul de energie în { -brand-shorter-name }, cu o suprasarcină redusă.

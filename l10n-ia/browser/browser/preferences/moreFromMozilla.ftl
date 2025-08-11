@@ -39,3 +39,9 @@ more-from-moz-mozilla-monitor-button = Obtene { -monitor-brand-short-name }
 more-from-moz-solo-title = IA de { -solo-ai-brand-name }
 more-from-moz-solo-description = Crea tu sito web instantaneemente e connecte lo a tu proprie dominio personal gratuitemente.
 more-from-moz-solo-button = Essaya { -solo-ai-brand-name }
+
+## These strings are for the MDN card in about:preferences moreFromMozilla page
+
+more-from-moz-mdn-title = Documentation web de MDN
+more-from-moz-mdn-description = Apprende le disveloppamento del web con guidas e referentias gratuite e complete.
+more-from-moz-mdn-button = Apprende le disveloppamento del web

@@ -39,3 +39,9 @@ more-from-moz-mozilla-monitor-button = 使用 { -monitor-brand-short-name }
 more-from-moz-solo-title = { -solo-ai-brand-name } AI
 more-from-moz-solo-description = 弹指间创建自己的网站，还可使用自己的域名。无需付费。
 more-from-moz-solo-button = 试用 { -solo-ai-brand-name }
+
+## These strings are for the MDN card in about:preferences moreFromMozilla page
+
+more-from-moz-mdn-title = MDN Web 文档
+more-from-moz-mdn-description = 详尽且免费的指南和参考，助力学习 Web 开发。
+more-from-moz-mdn-button = 学习 Web 开发

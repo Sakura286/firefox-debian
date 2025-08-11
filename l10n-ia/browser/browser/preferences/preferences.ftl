@@ -230,7 +230,7 @@ containers-remove-cancel-button = Non remover iste contentor
 settings-tabs-show-image-in-preview =
     .label = Monstrar un vista preliminar del imagine quando tu passa le mus sur un scheda
     .accessKey = n
-browser-layout-header = Mappa de navigator
+browser-layout-header = Disposition del navigator
 browser-layout-horizontal-tabs =
     .label = Schedas horizontal
 browser-layout-horizontal-tabs-desc = Monstrar al summitate del navigator
@@ -264,7 +264,7 @@ preferences-web-appearance-choice-input-dark =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning3 =
-    .message = Tu configurationes del controlo de contrasto substitue illos del apparentia del sitos web.
+    .message = Tu parametros de controlo de contrasto substitue le apparentia de sitos web.
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = Tu selectiones color supplanta le apparentia del sito web.<a data-l10n-name="colors-link">Gere le colores</a>
@@ -278,7 +278,7 @@ preferences-web-appearance-footer = Gere le themas de { -brand-short-name } in <
 preferences-contrast-control-header = Controlo de contrasto
 preferences-contrast-control-description = Le sitos web ha plure colores de prime plano e de fundo. Configura { -brand-short-name } pro usar le mesme colores a transverso sitos web pro legibilitate meliorate.
 preferences-contrast-control-use-platform-settings =
-    .label = Automatic (usar parametros de systema)
+    .label = Automatic (usar le parametros del systema)
     .accesskey = A
 preferences-contrast-control-off =
     .label = Disactivar
@@ -519,7 +519,7 @@ performance-default-content-process-count =
 
 browsing-title = Navigation
 browsing-group-label =
-    .aria-label = Navigar
+    .aria-label = Navigation
 browsing-use-autoscroll =
     .label = Usar le rolamento automatic
     .accesskey = a
@@ -656,7 +656,7 @@ home-prefs-weather-description = Prevision hodierne a un colpo de oculos
 home-prefs-weather-learn-more-link = Pro saper plus
 home-prefs-trending-search-header =
     .label = Recercas popular
-home-prefs-trending-search-description = Themas popular e frequentemente recercate
+home-prefs-trending-search-description = Themas popular e frequentemente cercate
 # "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
 home-prefs-support-firefox-header =
     .label = Supporta { -brand-product-name }
@@ -731,8 +731,8 @@ search-add-engine =
     .label = Adder
     .accesskey = A
 search-edit-engine =
-    .label = Rediger
-    .accesskey = R
+    .label = Modificar
+    .accesskey = M
 search-find-more-link = Adder plus motores de recerca
 # This warning is displayed when the chosen keyword is already in use
 # ('Duplicate' is an adjective)
@@ -744,7 +744,7 @@ search-keyword-warning-bookmark = Tu ha eligite un parola clave que es actualmen
 # This warning is displayed when the chosen name is already in use.
 # Variables:
 #   $name (string) - Name of a search engine.
-edit-engine-name-warning-duplicate = Jam il ha un motor de recerca con le nomine “{ $name }”. Selige un altere nomine.
+edit-engine-name-warning-duplicate = Existe ja un motor de recerca con le nomine “{ $name }”. Elige un altere nomine.
 remove-engine-confirmation = Desira tu vermente remover iste motor de recerca?
 remove-engine-remove = Remover
 remove-addon-engine-alert = Pro remover iste motor de recerca, remove le additivo associate.
@@ -1166,7 +1166,7 @@ cookie-banner-blocker-checkbox-label =
 addressbar-header = Barra de adresse
 addressbar-suggest = Durante que tu usa le barra de adresse, suggerer
 # When Firefox Suggest is enabled, this replaces `addressbar-header`.
-addressbar-header-firefox-suggest = Barra del adresses — { -firefox-suggest-brand-name }
+addressbar-header-firefox-suggest = Barra de adresse — { -firefox-suggest-brand-name }
 # When Firefox Suggest is enabled, this replaces `addressbar-suggest`.
 addressbar-suggest-firefox-suggest = Elige le typo de suggestiones que appare in le barra de adresse.
 # When Firefox Suggest is enabled, a "Learn more" link appears at the end of
@@ -1206,10 +1206,10 @@ addressbar-locbar-showtrendingsuggestions-option =
     .accesskey = p
 # Nonsponsored suggestions refers to Firefox Suggest suggestions like Wikipedia.
 addressbar-locbar-suggest-nonsponsored-option =
-    .label = Suggestiones ab { -brand-short-name }
-addressbar-locbar-suggest-nonsponsored-desc = Recipe le suggestiones ab le web correlate a tu recerca.
+    .label = Suggestiones de { -brand-short-name }
+addressbar-locbar-suggest-nonsponsored-desc = Recipe le suggestiones del web relative a tu recerca.
 addressbar-locbar-suggest-sponsored-option =
-    .label = Suggestiones ab sponsores
+    .label = Suggestiones de sponsores
 addressbar-locbar-suggest-sponsored-desc = Supporta { -brand-short-name } con suggestiones sponsorisate occasional.
 addressbar-quickactions-learn-more = Pro saper plus
 addressbar-dismissed-suggestions-label = Suggestiones rejectate
@@ -1272,8 +1272,13 @@ content-blocking-etp-standard-tcp-rollout-description = Le protection total cont
 content-blocking-etp-standard-tcp-rollout-learn-more = Pro saper plus
 content-blocking-etp-standard-tcp-title = Include Protection total del cookies, nostre plus potente functionalitate de confidentialitate de unquam
 content-blocking-warning-title = Attention!
+content-blocking-and-isolating-etp-warning-description-3 = Iste configuration pote causar que alcun sitos web non monstra contento o non functiona correctemente. Nos forni exceptiones optional pro sitos web que nos sape pote esser afficite per tu configuration. Pro reducer le risco de sitos web corrupte, permitte le exceptiones de iste traciator. Si un sito appare corrupte, tu pote disactivar le protection de traciamento pro ille sito pro cargar tote le contento e reportar le problema assi nos pote adjutar a resolver lo pro totes.
 content-blocking-and-isolating-etp-warning-description-2 = Iste parametro pote causar alcun sitos web a non monstrar contento o non pote functionar correctemente. Si un sito pare corrupte, prova disactivar protection de traciamento pro ille sito pote cargar tote le contento.
 content-blocking-warning-learn-how = Apprende como
+content-blocking-baseline-exceptions =
+    .label = Permitter a { -brand-short-name } de automaticamente applicar le exceptiones necessari pro evitar le principal problemas de sito web.
+content-blocking-convenience-exceptions =
+    .label = Applicar exceptiones automaticamente, alsi solo necessari pro remediar minor problemas e render disponibile functiones utile.
 content-blocking-reload-description = Tu debera recargar tu schedas pro applicar iste cambios.
 content-blocking-reload-tabs-button =
     .label = Recargar tote le schedas

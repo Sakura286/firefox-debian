@@ -170,6 +170,9 @@ profiler-popup-capture-shortcut =
         [macos] ⌃⇧2
        *[other] Ctrl+Skift+2
     }
+profiler-button-dropmarker =
+    .label = Åbn profilerings-panelet
+    .tooltiptext = Åbn profilerings-panelet
 
 ## Profiler presets
 ## They are shown in the popup's select box.
@@ -196,6 +199,9 @@ profiler-popup-presets-graphics-label =
 profiler-popup-presets-media-description2 = Forhåndsindstilling for at undersøge lyd- og video-problemer i { -brand-shorter-name }.
 profiler-popup-presets-media-label =
     .label = Medieindhold
+profiler-popup-presets-ml-description = Forhåndsindstilling for at undersøge problemer med maskinlæring i { -brand-shorter-name }.
+profiler-popup-presets-ml-label =
+    .label = Maskinlæring
 profiler-popup-presets-networking-description = Forhåndsindstilling for at undersøge netværksproblemer i { -brand-shorter-name }.
 profiler-popup-presets-networking-label =
     .label = Netværk

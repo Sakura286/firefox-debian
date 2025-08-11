@@ -39,11 +39,17 @@ edit-profile-page-delete-button =
 edit-profile-page-avatar-selector-opener-link = Uredi
 avatar-selector-icon-tab = Ikona
 avatar-selector-custom-tab = Prilagođeno
+avatar-selector-cancel-button =
+    .label = Odustani
+avatar-selector-save-button =
+    .label = Spremi
+avatar-selector-upload-file = Prenesi datoteku
+avatar-selector-drag-file = Ili povuci datoteku ovamo
 edit-profile-page-no-name = Zadaj ime ovom profilu kako bi ga kasnije lakše pronašao/la. Preimenuj ga bilo kada.
 edit-profile-page-duplicate-name = Ime profila se već koristi. Pokušaj s novim imenom.
 edit-profile-page-profile-saved = Spremljeno
 new-profile-page-title = Novi profil
-new-profile-page-header = Prilagodi tvoj novi profil
+new-profile-page-header = Prilagodi svoj novi profil
 new-profile-page-header-description = Svaki profil čuva svoju jedinstvenu povijest pregledavanja i postavke odvojene od tvojih ostalih profila. Osim toga je jaka zaštita privatnosti { -brand-short-name(case: "gen") } standardno uključena.
 new-profile-page-learn-more = Saznaj više
 new-profile-page-input-placeholder =
@@ -116,6 +122,8 @@ shopping-avatar-alt =
     .alt = Kolica za kupnju
 star-avatar-alt =
     .alt = Zvijezda
+custom-avatar-alt =
+    .alt = Prilagođeni avatar
 
 ## Labels for default avatar icons
 

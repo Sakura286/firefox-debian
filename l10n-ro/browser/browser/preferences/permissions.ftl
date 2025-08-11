@@ -12,6 +12,9 @@ permissions-address = Adresa site-ului web
 permissions-block =
     .label = Blochează
     .accesskey = B
+permissions-disable-etp =
+    .label = Adaugă excepție
+    .accesskey = E
 permissions-session =
     .label = Permite pentru sesiune
     .accesskey = s
@@ -73,6 +76,7 @@ permissions-invalid-uri-label = Te rugăm să introduci un nume de gazdă valid
 permissions-exceptions-etp-window2 =
     .title = Excepții pentru protecția îmbunătățită împotriva urmăririi
     .style = { permissions-window2.style }
+permissions-exceptions-manage-etp-desc = Poți specifica site-urile web care au dezactivată Protecția îmbunătățită împotriva urmăririi. Introdu adresa exactă a site-ului pe care vrei să îl gestionezi, apoi dă clic pe Adaugă excepție.
 
 ## Exceptions - Cookies
 
@@ -87,6 +91,7 @@ permissions-exceptions-https-only-window2 =
     .title = Excepții - Mod numai HTTPS
     .style = { permissions-window2.style }
 permissions-exceptions-https-only-desc = Poți opri modul numai HTTPS pentru anumite site-uri web. { -brand-short-name } nu va încerca să actualizeze conexiunea la HTTPS securizat pentru aceste site-uri. Excepțiile nu se aplică ferestrelor private.
+permissions-exceptions-https-only-desc2 = Poți opri modul Numai HTTPS pentru anumite site-uri web. { -brand-short-name } nu va încerca să treacă conexiunea pe HTTPS securizat pentru site-urile respective.
 
 ## Exceptions - Pop-ups
 
@@ -104,6 +109,10 @@ permissions-exceptions-saved-logins-desc = Nu vor fi salvate date de autentifica
 
 ## Exceptions - Saved Passwords
 
+permissions-exceptions-saved-passwords-window =
+    .title = Excepții - parole salvate
+    .style = { permissions-window2.style }
+permissions-exceptions-saved-passwords-desc = { -brand-short-name } nu va salva parolele pentru site-urile listate aici.
 
 ## Exceptions - Add-ons
 
@@ -173,3 +182,24 @@ permissions-site-microphone-disable-desc = Acest lucru va împiedica orice site 
 ##
 ## "Speaker" refers to an audio output device.
 
+permissions-site-speaker-window =
+    .title = Setări - Permisiuni pentru boxe
+    .style = { permissions-window2.style }
+permissions-site-speaker-desc = Următoarele site-uri web au solicitat selectarea unui dispozitiv de ieșire audio. Poți specifica site-urile web cărora li se permite să selecteze un dispozitiv de ieșire audio.
+permissions-exceptions-doh-window =
+    .title = Excepții de site web pentru DNS prin HTTPS
+    .style = { permissions-window2.style }
+permissions-exceptions-manage-doh-desc = { -brand-short-name } nu va folosi DNS securizat pe aceste site-uri și subdomeniile lor.
+permissions-doh-entry-field = Introdu numele de domeniu al site-ului web
+    .accesskey = d
+permissions-doh-add-exception =
+    .label = Adaugă
+    .accesskey = A
+permissions-doh-col =
+    .label = Domeniu
+permissions-doh-remove =
+    .label = Elimină
+    .accesskey = R
+permissions-doh-remove-all =
+    .label = Elimină tot
+    .accesskey = e

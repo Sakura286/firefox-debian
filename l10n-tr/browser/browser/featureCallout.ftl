@@ -104,6 +104,14 @@ perplexity-callout-primary-label = Perplexity’ye sorun
 perplexity-callout-secondary-label-1 = Kapat
 perplexity-callout-secondary-label-2 = Anladım
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Parola kaydedildi. Şimdi onu yedekleyelim.
+fxa-adoption-passwords-subtitle = Parolalarınızı şifreleyip diğer cihazlarınızla eşitleyerek onları koruyabilirsiniz.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Kaydol
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Sekme başlıklarını kenar çubuğunda göster
@@ -124,6 +132,17 @@ vertical-tabs-callout-2-subtitle = Bu düzen, sekme listenize hızlıca göz atm
 sidebar-pins-callout-title = Önemli sekmelerinizi gözden kaçırıyor musunuz?
 sidebar-pins-callout-subtitle = Sekmeleri sabitleyerek onları listenin en başına alabilirsiniz. Sabitlemek istediğiniz sekmeye sağ tıklayıp “Sekmeyi sabitle”yi seçin.
 sidebar-pins-callout-cta-button = Sekmeyi sabitle
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Önemli sekmeleri elinizin altında tutun
+pin-tabs-callout-1-subtitle = Bir sekmeyi sabitlemek için sekme şeridinin başına sürükleyin veya sağ tıklayıp “Sekmeyi sabitle“yi seçin.
+pin-tabs-callout-cta-1-button = Bu sekmeyi sabitle
+pin-tabs-callout-2-title = En çok ziyaret ettiğiniz sekmeleri sabitleyin
+pin-tabs-callout-2-subtitle = Sabitlemek istediğiniz sekmeyi sekme şeridinin başına sürükleyin veya sağ tıklayıp “Sekmeyi sabitle“yi seçin.
+pin-tabs-callout-cta-2-button = Bu sekmeyi sabitle
+pin-tabs-callout-3-title = Önemli siteleri elinizin altında tutun
+pin-tabs-callout-4-title = En çok ziyaret ettiğiniz siteleri sabitleyin
 
 ## Sidebar Onboarding Strings
 

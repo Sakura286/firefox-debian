@@ -104,6 +104,14 @@ perplexity-callout-primary-label = Vraag het Perplexity
 perplexity-callout-secondary-label-1 = Sluiten
 perplexity-callout-secondary-label-2 = Begrepen
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Wachtwoord opgeslagen. Laten we een back-up maken.
+fxa-adoption-passwords-subtitle = Bescherm uw wachtwoorden door ze versleuteld met uw apparaten te synchroniseren.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Registreren
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Tabbladtitels in de zijbalk tonen
@@ -124,6 +132,17 @@ vertical-tabs-callout-2-subtitle = Deze indeling maakt het eenvoudig om snel uw 
 sidebar-pins-callout-title = Raakt u uw belangrijke tabbladen kwijt?
 sidebar-pins-callout-subtitle = Probeer ze vast te zetten, zodat ze bovenaan uw lijst met tabbladen blijven. Klik met de rechtermuisknop op een tabblad dat u wilt vastmaken en kies vervolgens Tabblad vastmaken.
 sidebar-pins-callout-cta-button = Tabblad vastmaken
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Houd belangrijke tabbladen binnen handbereik
+pin-tabs-callout-1-subtitle = Sleep een tabblad naar het begin van de tabbladstrook om het vast te zetten. Of klik met de rechtermuisknop en kies Tabblad vastmaken.
+pin-tabs-callout-cta-1-button = Dit tabblad vastmaken
+pin-tabs-callout-2-title = Meest bezochte tabbladen vastmaken
+pin-tabs-callout-2-subtitle = Sleep een tabblad naar het begin van de tabbladstrook om het vast te zetten. Of klik met de rechtermuisknop en kies Tabblad vastmaken.
+pin-tabs-callout-cta-2-button = Dit tabblad vastmaken
+pin-tabs-callout-3-title = Houd belangrijke websites binnen handbereik
+pin-tabs-callout-4-title = Websites die u het vaakst bezoekt vastmaken
 
 ## Sidebar Onboarding Strings
 

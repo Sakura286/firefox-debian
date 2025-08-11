@@ -8,6 +8,9 @@
 newtab-page-title = Új lap
 newtab-settings-button =
     .title = Az Új lap oldal személyre szabása
+newtab-customize-panel-icon-button =
+    .title = Oldal testreszabása
+newtab-customize-panel-icon-button-label = Testreszabás
 newtab-personalize-settings-icon-label =
     .title = Új lap testreszabása
     .aria-label = Beállítások
@@ -119,7 +122,6 @@ newtab-menu-show-privacy-info = Támogatóink és az Ön adatvédelme
 newtab-menu-about-fakespot = A { -fakespot-brand-name } névjegye
 # Report is a verb (i.e. report issue with the content).
 newtab-menu-report = Jelentés
-newtab-menu-report-content = Tartalom jelentése
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Tiltás
@@ -502,6 +504,9 @@ newtab-topic-selection-button-pick-interests = Válassza ki az érdeklődési k�
 newtab-section-follow-button = Követés
 newtab-section-following-button = Követés
 newtab-section-unfollow-button = Követés megszüntetése
+# A modal may appear next to the Follow button, directing users to try out the feature
+newtab-section-follow-highlight-title = Finomhangolja a hírfolyamát
+newtab-section-follow-highlight-subtitle = Kövesse az érdeklődési köreit, hogy többet lásson abból, amit kedvel.
 
 ## Button to block/unblock listed topics
 ## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
@@ -544,6 +549,11 @@ newtab-download-mobile-highlight-body-variant-c = Tudta, hogy magával viheti a 
 newtab-download-mobile-highlight-image =
     .aria-label = QR-kód a mobilos { -brand-product-name } letöltéséhez
 
+## Strings for shortcuts highlight
+
+newtab-shortcuts-highlight-title = A kedvencei egy karnyújtásnyira
+newtab-shortcuts-highlight-subtitle = Adjon hozzá egy indítót, hogy a kedvenc oldalai egy kattintásra legyenek.
+
 ## Strings for reporting ads and content
 
 newtab-report-content-why-reporting-this =
@@ -577,3 +587,5 @@ newtab-trending-searches-hide-trending =
     .title = Felkapott keresések elrejtése
 newtab-trending-searches-learn-more = További tudnivalók
 newtab-trending-searches-dismiss = Felkapott keresések elrejtése
+# "Trending searches refers to popular searches from search engines
+newtab-trending-searches-title = Felkapott keresések

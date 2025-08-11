@@ -160,6 +160,15 @@ main-context-menu-copy-phone =
 main-context-menu-copy-link-simple =
     .label = ᱞᱤᱝᱠ ᱱᱚᱠᱚᱞ ᱢᱮ
     .accesskey = ᱱ
+main-context-menu-preview-link =
+    .label = ᱞᱤᱝᱠ ᱧᱮᱞᱵᱤᱲᱟᱹᱣ ᱢᱮ
+    .accesskey = r
+# "Copy Clean Link" means that Firefox will remove things from the link you
+# copied, like items that identify you for advertising purposes, and other items
+# sites add into URLs to help them deliver a certain browsing experience.
+main-context-menu-copy-clean-link =
+    .label = ᱥᱟᱯᱷᱟ ᱞᱤᱝᱠ ᱱᱚᱠᱚᱞ ᱢᱮ
+    .accesskey = ᱥ
 # This command copies the link, removing additional
 # query parameters used to track users across sites.
 main-context-menu-strip-on-share-link =
@@ -315,6 +324,9 @@ main-context-menu-manage-passwords =
 main-context-menu-keyword =
     .label = ᱱᱚᱶᱟ ᱯᱟᱱᱛᱮ ᱞᱟᱹᱜᱤᱫ ᱢᱤᱫ ᱠᱟᱹᱴᱷᱤ ᱵᱚᱲ ᱥᱮᱞᱮᱫ ᱢᱮ …
     .accesskey = ᱱ
+main-context-menu-add-engine =
+    .label = ᱥᱮᱸᱫᱽᱨᱟ ᱤᱧᱡᱤᱱ ᱥᱮᱞᱮᱫ ᱢᱮ
+    .accesskey = ᱥ
 main-context-menu-link-send-to-device =
     .label = ᱞᱤᱝᱠ ᱥᱟᱫᱷᱚᱱ ᱛᱮ ᱵᱷᱮᱡᱟᱭ ᱢᱮ
     .accesskey = n

@@ -45,6 +45,8 @@ avatar-selector-save-button =
     .label = Guardar
 avatar-selector-upload-file = Subir un archivo
 avatar-selector-drag-file = O arrastrar un archivo acá
+avatar-selector-add-image = Agregar una imagen
+avatar-selector-crop = Recortar
 edit-profile-page-no-name = Póngale nombre a este perfil para encontrarlo más fácil en el futuro. Se puede renombrar en cualquier momento.
 edit-profile-page-duplicate-name = El nombre del perfil ya está en uso. Probá un nombre nuevo.
 edit-profile-page-profile-saved = Guardado
@@ -114,22 +116,109 @@ book-avatar-alt =
     .alt = Libro
 briefcase-avatar-alt =
     .alt = Maletín
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = Canvas
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-alt =
+    .alt = Artesanía
 flower-avatar-alt =
     .alt = Flor
+folder-avatar-alt =
+    .alt = Carpeta
+hammer-avatar-alt =
+    .alt = Martillo
 heart-avatar-alt =
     .alt = Corazón
+heart-rate-avatar-alt =
+    .alt = Frecuencia cardíaca
+history-avatar-alt =
+    .alt = Historial
+leaf-avatar-alt =
+    .alt = Hoja
+lightbulb-avatar-alt =
+    .alt = Lamparita
+makeup-avatar-alt =
+    .alt = Maquillaje
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = Mensaje
+musical-note-avatar-alt =
+    .alt = Nota musical
+palette-avatar-alt =
+    .alt = Paleta
+paw-print-avatar-alt =
+    .alt = Huella
+plane-avatar-alt =
+    .alt = Avión
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = Regalo
 shopping-avatar-alt =
     .alt = Carrito de compras
+soccer-avatar-alt =
+    .alt = Fútbol
+sparkle-single-avatar-alt =
+    .alt = Destello
 star-avatar-alt =
     .alt = Estrella
+video-game-controller-avatar-alt =
+    .alt = Controlador de videojuegos
 custom-avatar-alt =
     .alt = Avatar personalizado
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = Favicon predeterminado
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = Diamante
+barbell-avatar-alt =
+    .alt = Barra con pesas
+bike-avatar-alt =
+    .alt = Bicicleta
 
 ## Labels for default avatar icons
 
 book-avatar = Libro
 briefcase-avatar = Maletín
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = Canvas
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar = Artesanía
+custom-avatar = Avatar personalizado
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = Favicon predeterminado
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = Diamante
 flower-avatar = Flor
+folder-avatar = Carpeta
+hammer-avatar = Martillo
 heart-avatar = Corazón
+heart-rate-avatar = Frecuencia cardíaca
+history-avatar = Historial
+leaf-avatar = Hoja
+lightbulb-avatar = Lamparita
+makeup-avatar = Maquillaje
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = Mensaje
+musical-note-avatar = Nota musical
+palette-avatar = Paleta
+paw-print-avatar = Huella
+plane-avatar = Avión
+# Present refers to a gift box, not the current time period
+present-avatar = Regalo
 shopping-avatar = Carrito de compras
+soccer-avatar = Fútbol
+sparkle-single-avatar = Destello
 star-avatar = Estrella
+video-game-controller-avatar = Controlador de videojuegos
+custom-avatar-crop-back-button =
+    .aria-label = Atrás
+custom-avatar-crop-view =
+    .aria-label = Recortar la vista de la imagen
+custom-avatar-crop-area =
+    .aria-label = Ajustar área de recorte
+custom-avatar-drag-handle =
+    .aria-label = Redimensionar área de recorte
+barbell-avatar = Barra con pesas
+bike-avatar = Bicicleta

@@ -59,7 +59,7 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } brukere
     }
 
-## Firefox Accounts Message
+## Mozilla Account messages
 
 cfr-doorhanger-bookmark-fxa-header = Synkroniser bokmerkene dine overalt.
 cfr-doorhanger-bookmark-fxa-body = Bra funn! Mangler du bokmerket på dine mobile enheter. Få en { -fxaccount-brand-name }.
@@ -68,6 +68,11 @@ cfr-doorhanger-bookmark-fxa-link-text = Synkroniser bokmerker nå…
 cfr-doorhanger-bookmark-fxa-close-btn-tooltip =
     .aria-label = Lukk-knapp
     .title = Lukk
+fxa-adoption-addresses-backup-title = La oss sikkerhetskopiere de lagrede adressene dine
+fxa-adoption-addresses-backup-subtitle = Beskytt de lagrede adressene dine ved å synkronisere dem med enhetene dine med kryptering.
+fxa-adoption-credit-cards-backup-title = La oss sikkerhetskopiere betalingsmåtene dine
+fxa-adoption-credit-cards-backup-subtitle = Beskytt betalingsmåtene dine ved å synkronisere dem med enhetene dine med kryptering.
+fxa-adoption-primary-button-label = Registrer deg
 
 ## Protections panel
 
@@ -166,7 +171,7 @@ mr2022-background-update-toast-primary-button-label = Åpne { -brand-shorter-nam
 # Windows. Try to not exceed the width of the English text (compare it using a
 # variable font like Arial): the button can only fit 1-2 additional characters,
 # exceeding characters will be truncated.
-mr2022-background-update-toast-secondary-button-label = Påminn senere
+mr2022-background-update-toast-secondary-button-label = Minn meg på det senere
 
 ## Firefox View CFR
 
@@ -231,8 +236,8 @@ fxa-sync-cfr-header = Planlegger du å kjøpe en ny enhet i fremtiden?
 fxa-sync-cfr-body = Sørg for at de nyeste bokmerkene, passordene og fanene dine følger med deg hver gang du åpner en ny { -brand-product-name }-nettleser.
 fxa-sync-cfr-primary = Les mer
     .accesskey = L
-fxa-sync-cfr-secondary = Påminn senere
-    .accesskey = P
+fxa-sync-cfr-secondary = Minn meg på det senere
+    .accesskey = p
 
 ## Device Migration FxA Spotlight
 
@@ -342,3 +347,16 @@ multi-cta-fox-doodle-privacy-focused-subtitle =
        *[other] Ha din favorittnettleser med fokus på personvern bare ett klikk unna. Angi { -brand-short-name } som standardnettleser for å åpne lenker og fest den til oppgavelinjen.
     }
 multi-cta-fox-doodle-msix-privacy-focused-subtitle = Ha din favorittnettleser med fokus på personvern bare ett klikk unna. Angi { -brand-short-name } som standardnettleser for å åpne lenker, og fest den til oppgavelinjen og Start-menyen.
+
+## Windows 10 EoS Sync messages group 1 spotlight
+
+windows-10-eos-sync-spotlight-title = Skal du snart oppgradere fra Windows 10?
+windows-10-eos-sync-spotlight-subtitle = Ta sikkerhetskopi av passordene og bokmerkene dine, så du er klar til å ta spranget til hvilken som helst enhet.
+windows-10-eos-sync-spotlight-primary-label = Sikkerhetskopier din { -brand-short-name }
+
+## Windows 10 EoS Sync messages group 1 toast notification
+
+windows-10-eos-sync-toast-title = Oppgraderer du til Windows 11? Ikke mist bokmerker og passord.
+windows-10-eos-sync-toast-subtitle = Sikkerhetskopier dataene dine slik at { -brand-short-name } er klar til bruk når som helst, på denne PC-en eller den neste.
+windows-10-eos-sync-toast-primary-label = Kom i gang
+windows-10-eos-sync-toast-secondary-label = Minn meg på det senere

@@ -38,6 +38,7 @@ remove-search-engine-button = ОК
 ## Variables
 ## $newEngine (String) - the name of the new default search engine.
 
+reset-search-settings-message = Техникалық ақауға байланысты незігзі іздеу жүйеңіз қайтадан { $newEngine } болып өзгертілді. Негізгі іздеу жүйесін өзгерту үшін параметрлерге өтіңіз.
 reset-search-settings-button = ОК
 
 ## Infobar shown when user is prompted to install search engine.
@@ -69,6 +70,20 @@ add-engine-keyword-placeholder =
 
 ## The following strings are used as error messages.
 
+add-engine-no-name = Атын енгізіңіз.
+add-engine-no-url = URL енгізіңіз.
 
 ## The following strings are used as labels for the dialog's buttons.
 
+# buttonlabelextra1 is the label of a button to open the advanced section
+# of the dialog.
+add-engine-dialog2 =
+    .buttonlabelaccept = Іздеу жүйесін қосу
+    .buttonaccesskeyaccept = о
+    .buttonlabelextra1 = Кеңейтілген
+# buttonlabelextra1 is the label of a button to open the advanced section
+# of the dialog.
+edit-engine-dialog =
+    .buttonlabelaccept = Іздеу жүйесін сақтау
+    .buttonaccesskeyaccept = с
+    .buttonlabelextra1 = Кеңейтілген

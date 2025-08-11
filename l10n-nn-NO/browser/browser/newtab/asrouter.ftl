@@ -59,7 +59,7 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } brukarar
     }
 
-## Firefox Accounts Message
+## Mozilla Account messages
 
 cfr-doorhanger-bookmark-fxa-header = Synkroniser bokmerka dine overalt.
 cfr-doorhanger-bookmark-fxa-body = Bra funn! Manglar du bokmerket på dei mobile einingane dine. Kom i gang med ein { -fxaccount-brand-name }.
@@ -68,6 +68,11 @@ cfr-doorhanger-bookmark-fxa-link-text = Synkroniser bokmerke no…
 cfr-doorhanger-bookmark-fxa-close-btn-tooltip =
     .aria-label = Lat att-knapp
     .title = Lat att
+fxa-adoption-addresses-backup-title = La oss sikringskopiere dei lagra adressene dine
+fxa-adoption-addresses-backup-subtitle = Vern dei lagra adressene dine ved å synkronisere dei med einingane dine, med kryptering.
+fxa-adoption-credit-cards-backup-title = La oss sikringskopiere betalingsmåtane dine
+fxa-adoption-credit-cards-backup-subtitle = Vern betalingsmåtane dine ved å synkronisere dei med einingane dine, med kryptering.
+fxa-adoption-primary-button-label = Registrer deg
 
 ## Protections panel
 
@@ -342,3 +347,16 @@ multi-cta-fox-doodle-privacy-focused-subtitle =
        *[other] Hald favorittnettlesaren din med fokus på personvern berre eitt klikk unna. Still inn { -brand-short-name } som standard nettlesar for å opne lenker og fest han til oppgåvelinja.
     }
 multi-cta-fox-doodle-msix-privacy-focused-subtitle = Hald favorittnettlesaren din med fokus på personvern berre eitt klikk unna. Still inn { -brand-short-name } som standard nettlesar for å opne lenker og fest han til oppgåvelinja og Start-menyen.
+
+## Windows 10 EoS Sync messages group 1 spotlight
+
+windows-10-eos-sync-spotlight-title = Skal du snart oppgradere frå Windows 10?
+windows-10-eos-sync-spotlight-subtitle = Ta sikkerheitskopi av passorda og bokmerka dine, slik at du er klar for å ta spranget til kva eining som helst.
+windows-10-eos-sync-spotlight-primary-label = Sikkerheitskopier { -brand-short-name }
+
+## Windows 10 EoS Sync messages group 1 toast notification
+
+windows-10-eos-sync-toast-title = Oppgraderer du til Windows 11? Ikkje mist bokmerke og passord.
+windows-10-eos-sync-toast-subtitle = Sikringskopier dataa dine slik at { -brand-short-name } er klar til bruk når som helst, på denne PC-en eller den neste.
+windows-10-eos-sync-toast-primary-label = Kom i gang
+windows-10-eos-sync-toast-secondary-label = Minn meg på det seinare

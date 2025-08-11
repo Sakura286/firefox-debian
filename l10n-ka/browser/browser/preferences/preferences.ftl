@@ -768,7 +768,7 @@ containers-remove-button =
 ## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
 ## more discrete ("signed in" no longer means "and sync is connected").
 
-sync-signedout-caption = წაიყოლეთ თქვენი მონაცემები თან
+sync-signedout-caption = გაიყოლეთ თქვენი მონაცემები თან
 sync-signedout-description2 = დაასინქრონეთ თქვენი სანიშნები, ისტორია, ჩანართები, პაროლები, დამატებები და პარამეტრები ყველა მოწყობილობაზე.
 sync-signedout-account-signin3 =
     .label = სინქრონიზაციაში შესვლა
@@ -1333,6 +1333,14 @@ permissions-location = მდებარეობა
 permissions-location-settings =
     .label = პარამეტრები…
     .accesskey = პ
+permissions-localhost = მოწყობილობის პროგრამები და მომსახურებები
+permissions-localhost-settings =
+    .label = პარამეტრები…
+    .accesskey = ტ
+permissions-local-network = შიდა ქსელის მოწყობილობები
+permissions-local-network-settings =
+    .label = პარამეტრები…
+    .accesskey = ტ
 permissions-xr = წარმოსახვითი სინამდვილე
 permissions-xr-settings =
     .label = პარამეტრები…

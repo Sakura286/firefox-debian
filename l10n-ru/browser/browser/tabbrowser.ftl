@@ -246,7 +246,9 @@ tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Текущее окно
 
-## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. Defaults to the value
+##                          of tab-group-name-default.
 
 tab-group-editor-title-create = Создать группу вкладок
 tab-group-editor-title-edit = Управление группой вкладок
@@ -276,16 +278,14 @@ tab-group-editor-color-selector2-gray = Серый
     .title = Серый
 tab-group-editor-color-selector2-red = Красный
     .title = Красный
-# Variables:
-#  $tabGroupName (String): The name of the tab group. Defaults to the value
-#                          of tab-group-name-default.
 tab-group-description = { $tabGroupName } — Группа вкладок
+tab-group-label-tooltip-collapsed = { $tabGroupName } — свернута
+tab-group-label-tooltip-expanded = { $tabGroupName } — развернута
 tab-context-unnamed-group =
     .label = Безымянная группа
 tab-group-name-default = Безымянная группа
 
-## Variables:
-##  $tabCount (Number): the number of tabs that are affected by the action.
+##
 
 tab-context-move-tab-to-new-group =
     .label =
@@ -333,6 +333,17 @@ tab-context-ungroup-tab =
            *[many] Удалить из групп
         }
     .accesskey = к
+# When a tab group containing the active tab is collapsed, the active tab
+# remains visible. An indicator appears at the end of the group showing the
+# number of remaining tabs that are hidden by the collapsed group,
+# e.g. "+2" for a group with 3 total tabs.
+tab-group-overflow-count = +{ $tabCount }
+tab-group-overflow-count-tooltip =
+    { $tabCount ->
+        [one] Ещё { $tabCount } вкладка
+        [few] Ещё { $tabCount } вкладки
+       *[many] Ещё { $tabCount } вкладок
+    }
 
 ## Open/saved tab group context menu
 

@@ -168,6 +168,26 @@ permissions-site-camera-disable-label =
     .label = Nowe žadanja za přistupom na wašu kameru blokować
 permissions-site-camera-disable-desc = To budźe websydła, kotrež horjeka w lisćinje podate njejsu, při žadanju za přistupom k wašej kamerje haćić. Hdyž přistup k wašej kamerje blokujeće, móže so stać, zo někotre funkcije websydła njefunguja.
 
+## Site Permissions - Local host
+
+permissions-site-localhost-window =
+    .title = Nastajenja – Gratowe nałoženja a słužby
+    .style = { permissions-window2.style }
+permissions-site-localhost-desc = Tute websydła su wo přistup k nałoženjam a słužbam na tutym graće prosyli. Móžeće rozsudźić, hač sydłam dowoleće abo zakazujeće to činić.
+permissions-site-localhost-disable-label =
+    .label = Blokujće nowe naprašowanja za přistupom k nałoženjam a słužbam na tutym graće
+permissions-site-localhost-disable-desc = To tomu zadźěwa, zo websydła, kotrež horjeka nalistowane njejsu, wo přistup k nałoženjam a słužbam na tutym graće proša. Hdyž to činiće, někotre funkcije websydła snano hižo korektnje njefunguja.
+
+## Site Permissions - Local network
+
+permissions-site-local-network-window =
+    .title = Nastajenja – Graty lokalneje syće
+    .style = { permissions-window2.style }
+permissions-site-local-network-desc = Tute websydła su wo přistup k nałoženjam a słužbam na gratach prosyli, kotrež su z wašej lokalnej syću WLAN zwjazane. Móžeće rozsudźić, hač sydłam dowoleće abo zakazujeće to činić.
+permissions-site-local-network-disable-label =
+    .label = Blokujće nowe naprašowanja za přistupom k nałoženjam a słužbam na gratach, kotrež su z wašej lokalnej syću WLAN zwjazane.
+permissions-site-local-network-disable-desc = To tomu zadźěwa, zo websydła, kotrež horjeka nalistowane njejsu, wo přistup k nałoženjam a słužbam na gratach proša, kotrež su z gratami WLAN abo lokalnej syću zwjazane. Hdyž to činiće, někotre funkcije websydła snano hižo korektnje njefunguja.
+
 ## Site Permissions - Microphone
 
 permissions-site-microphone-window2 =

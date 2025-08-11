@@ -76,29 +76,44 @@ login-status-advisory-title = Сіз жүйеден шықтыңыз. Жүйег
 ## Bookmarks toolbar callout strings
 
 bookmarks-toolbar-callout-1-title = Бұл сайтты сіздің бетбелгілер панеліне қосу керек пе?
+bookmarks-toolbar-callout-1-subtitle = Жылдам қол жеткізу үшін бетбелгіңіз адрес жолағының астында сақталады.
 bookmarks-toolbar-callout-1-primary-button-label = Бетбелгіні қосу
 bookmarks-toolbar-callout-1-secondary-button-label = Жоқ, рахмет
 # Visible if user adds a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
 bookmarks-toolbar-callout-2a-title = Қосымша бетбелгілерді оңай қосыңыз
+bookmarks-toolbar-callout-2a-subtitle = Беттерді осында сүйреп апарып тастаңыз — сүйікті сайттарыңызды әрдайым қолжетімді етуге болады.
 bookmarks-toolbar-callout-2a-primary-button-label = Түсіндім
 # Reverts the bookmarks toolbar to the default setting
 bookmarks-toolbar-callout-2a-secondary-button-label = Құралдар панелін жасыру
+# Visible if user declines to add a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2b-title = Бетбелгілер панелін ашық ұстау керек пе?
+bookmarks-toolbar-callout-2b-subtitle = Жиі кіретін басқа сайттарды да қоса аласыз. Сүйікті веб-сайттарыңыз әрдайым қолжетімді болуы үшін беттерді осында сүйреп апарып тастаңыз.
 bookmarks-toolbar-callout-2b-primary-button-label = Ашық ұстау
 # Reverts the bookmarks toolbar to the default setting
 bookmarks-toolbar-callout-2b-secondary-button-label = Жоқ, рахмет
 
 ## Perplexity callout strings
 
+perplexity-callout-theme-1-title = Бірден дұрыс жауап керек пе?
 perplexity-callout-theme-2-title = Perplexity қолданып көріңіз: іздеудің жаңа әдісі
 perplexity-callout-theme-1-subtitle-1 = Perplexity қолданып көріңіз. Дереккөздері көрсетілген толық жауаптарды алғыңыз келсе, оны іздеу батырмасынан таңдаңыз.
+perplexity-callout-theme-1-subtitle-2 = Сұрақтар қойыңыз. Толық, дәлелді жауаптар алыңыз. Perplexity қолданып көру үшін оны іздеу батырмасынан таңдаңыз.
+perplexity-callout-theme-2-subtitle-1 = Perplexity сұраңыз. Толық жауаптар мен дереккөздері беріледі.
 perplexity-callout-primary-label = Perplexity сұрау
 perplexity-callout-secondary-label-1 = Елемеу
 perplexity-callout-secondary-label-2 = Түсіндім
 
 ## Account Adoption Passwords callout strings
 
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Пароль сақталды. Оның сақтық көшірмесін жасайық.
+fxa-adoption-passwords-subtitle = Парольдеріңізді құрылғыларыңызбен шифрленген түрде синхрондау арқылы қорғаңыз.
 # Opens Mozilla accounts sign-up page
 fxa-adoption-passwords-primary-button-label = Тіркелу
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-new-device-primary-label = Қазір синхрондау
 
 ## Sidebar Strings
 
@@ -113,20 +128,27 @@ vertical-tabs-callout-1-subtitle = Бетбелгілер тізімін жыл�
 vertical-tabs-callout-1-cta-button = Вертикалды беттерді қолданып көру
 vertical-tabs-callout-2-cta-button = Қазір қолданып көру
 vertical-tabs-callout-2-title = Көптеген беттерді ашық ұстау керек пе? Тік беттерді қолданып көріңіз.
+vertical-tabs-callout-2-subtitle = Бұл жайма беттер тізімін жылдам шолуға мүмкіндік береді. Сондай-ақ, бет атауларын көбірек не азырақ көру үшін енін реттеуге болады.
 
 ## Sidebar Vertical Tabs Pinning Strings
 
+sidebar-pins-callout-title = Маңызды беттеріңізден жаңылысып жүрсіз бе?
+sidebar-pins-callout-subtitle = Беттер тізімінің жоғарғы жағына қою үшін оларды бекітіп көріңіз. Бекіткіңіз келетін бетке тышқанның оң жақ пернесін басып, «Бетті бекіту» командасын таңдаңыз.
 sidebar-pins-callout-cta-button = Бетті бекіту
 
 ## Pinning Tabs Strings
 
+pin-tabs-callout-1-title = Маңызды беттерді қол жетімді жерде сақтаңыз
 pin-tabs-callout-cta-1-button = Бұл бетті бекіту
 pin-tabs-callout-2-title = Жиі кіретін беттерді бекітіңіз
 pin-tabs-callout-cta-2-button = Бұл бетті бекіту
 pin-tabs-callout-3-title = Маңызды сайттарды қол жетімді жерде сақтаңыз
+pin-tabs-callout-4-title = Жиі кіретін сайттарды бекітіңіз
 
 ## Sidebar Onboarding Strings
 
+sidebar-customization-callout-1-title = Бүйір панелі: құралдар мен беттерге арналған орын
+sidebar-customization-callout-1-subtitle = { -brand-product-name } бүйірлік панелі сізге шолу тарихына, басқа құрылғылардағы беттерге және ЖИ чатботқа негізгі терезеден шықпай-ақ жедел қол жеткізуге мүмкіндік береді.
 sidebar-customization-callout-callout-button = Бүйір панелін баптау
 sidebar-customization-callout-dismiss-button = Бүйір панельді жасыру
 

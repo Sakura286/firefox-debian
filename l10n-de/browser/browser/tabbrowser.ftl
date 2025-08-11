@@ -224,7 +224,9 @@ tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } - aktuelles Fenster
 
-## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. Defaults to the value
+##                          of tab-group-name-default.
 
 tab-group-editor-title-create = Tab-Gruppe erstellen
 tab-group-editor-title-edit = Tab-Gruppe verwalten
@@ -254,16 +256,14 @@ tab-group-editor-color-selector2-gray = Grau
     .title = Grau
 tab-group-editor-color-selector2-red = Rot
     .title = Rot
-# Variables:
-#  $tabGroupName (String): The name of the tab group. Defaults to the value
-#                          of tab-group-name-default.
 tab-group-description = { $tabGroupName } – Tab-Gruppe
+tab-group-label-tooltip-collapsed = { $tabGroupName } — Eingeklappt
+tab-group-label-tooltip-expanded = { $tabGroupName } — Ausgeklappt
 tab-context-unnamed-group =
     .label = Unbenannte Gruppe
 tab-group-name-default = Unbenannte Gruppe
 
-## Variables:
-##  $tabCount (Number): the number of tabs that are affected by the action.
+##
 
 tab-context-move-tab-to-new-group =
     .label =
@@ -305,6 +305,16 @@ tab-context-ungroup-tab =
            *[other] Aus Gruppen entfernen
         }
     .accesskey = e
+# When a tab group containing the active tab is collapsed, the active tab
+# remains visible. An indicator appears at the end of the group showing the
+# number of remaining tabs that are hidden by the collapsed group,
+# e.g. "+2" for a group with 3 total tabs.
+tab-group-overflow-count = +{ $tabCount }
+tab-group-overflow-count-tooltip =
+    { $tabCount ->
+        [one] { $tabCount } weiterer Tab
+       *[other] { $tabCount } weitere Tabs
+    }
 
 ## Open/saved tab group context menu
 

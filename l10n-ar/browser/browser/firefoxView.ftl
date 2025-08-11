@@ -43,6 +43,9 @@ firefoxview-tabpickup-adddevice-description = قم بتنزيل { -brand-product
 firefoxview-tabpickup-adddevice-learn-how = اطّلع على الطريقة
 firefoxview-tabpickup-adddevice-primarybutton = احصل على { -brand-product-name } للجوال
 firefoxview-syncedtabs-adddevice-header-2 = اسحب الألسنة من أي مكان
+firefoxview-syncedtabs-adddevice-description-2 = لِج إلى { -brand-product-name } على هاتفك أو على جهاز كمبيوتر آخر لرؤية الألسنة هنا. تعرَّف على كيفية <a data-l10n-name="url">ربط أجهزة إضافية</a>.
+firefoxview-syncedtabs-adddevice-header = لِج الدخول إلى { -brand-product-name } على أجهزتك الأخرى
+firefoxview-syncedtabs-adddevice-description = لرؤية ألسنتك من أي مكان تستخدم فيه { -brand-product-name }، لِج على جميع أجهزتك. تعرَّف على كيفية <a data-l10n-name="url">ربط أجهزة إضافية</a>.
 firefoxview-syncedtabs-adddevice-primarybutton = جرّب { -brand-product-name } للجوال
 firefoxview-tabpickup-synctabs-header = فعّل مزامنة اللسان
 firefoxview-tabpickup-synctabs-description = اسمح لـ{ -brand-short-name } بمشاركة الألسنة بين الأجهزة.
@@ -60,17 +63,26 @@ firefoxview-tabpickup-network-offline-header = تحقَّق من اتصالك ب
 firefoxview-tabpickup-network-offline-description = إذا كنت تستخدم جدار حماية أو وكيلًا، فتأكد من أن { -brand-short-name } لديه إذن للوصول إلى الوب.
 firefoxview-tabpickup-network-offline-primarybutton = حاول مجددًا
 firefoxview-tabpickup-sync-error-header = نواجه مشكلة في المزامنة
+firefoxview-tabpickup-generic-sync-error-description = لا يمكن لـ { -brand-short-name } الوصول إلى خدمة المزامنة الآن. حاول مرة أخرى بعد بضع لحظات.
 firefoxview-tabpickup-sync-error-primarybutton = حاول مجددًا
 firefoxview-tabpickup-sync-disconnected-header = فعل المزامنة للمتابعة
+firefoxview-tabpickup-sync-disconnected-description = للحصول على ألسنتك، ستحتاج إلى السماح بالمزامنة في { -brand-short-name }.
 firefoxview-tabpickup-sync-disconnected-primarybutton = شغّل المزامنة في الإعدادات
 firefoxview-tabpickup-password-locked-header = أدخل كلمة السر الرئيسية لعرض الألسنة
 firefoxview-tabpickup-password-locked-description = للحصول على ألسنتك، ستحتاج إلى إدخال كلمة السر الرئيسية لـ { -brand-short-name }.
 firefoxview-tabpickup-password-locked-link = اطّلع على المزيد
 firefoxview-tabpickup-password-locked-primarybutton = أدخل كلمة السر الرئيسية
 firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">اطّلع على المزيد</a>
+firefoxview-tabpickup-signed-out-header = لِج لإعادة الاتصال
+firefoxview-tabpickup-signed-out-description = لإعادة الاتصال والحصول على ألسنتك، لِج إلى { -fxaccount-brand-name }.
+firefoxview-tabpickup-signed-out-description2 = لإعادة الاتصال واسترجاع ألسنتك، لِج إلى حسابك.
 firefoxview-tabpickup-signed-out-primarybutton = لِج
+firefoxview-tabpickup-syncing = انتظر بينما تتزامن ألسنتك. سننتهي خلال لحظة.
+firefoxview-mobile-promo-header = خذ الألسنة من هاتفك أو جهازك اللوحي
+firefoxview-mobile-promo-description = لعرض أحدث ألسنة هاتفك، لِج إلى { -brand-product-name } في iOS أو Android.
 firefoxview-mobile-promo-primarybutton = نزّل { -brand-product-name } للجوال
 firefoxview-mobile-confirmation-header = جاهز! 🎉
+firefoxview-mobile-confirmation-description = بات بإمكانك الآن جلب ألسنة { -brand-product-name } من جهازك اللوحي أو هاتفك.
 firefoxview-closed-tabs-title = المُغلقة حديثًا
 firefoxview-closed-tabs-description2 = أعِد فتح الصفحات التي أغلقتها في هذه النافذة.
 firefoxview-closed-tabs-placeholder-header = لا ألسنةً مغلقةً حديثًا
@@ -86,6 +98,12 @@ firefoxview-pickup-tabs-badge = آخر نشاط
 #   $targetURI (string) - URL that will be opened in the new tab
 firefoxview-tabs-list-tab-button =
     .title = افتح { $targetURI } في لسان جديد
+firefoxview-try-colorways-button = جرِّب التلاوين
+firefoxview-change-colorway-button = غيّر التلاوين
+# Variables:
+#  $intensity (String): Colorway intensity
+#  $collection (String): Colorway Collection name
+firefoxview-colorway-description = { $intensity } · { $collection }
 firefoxview-synced-tabs-placeholder-header = لا شيء لرؤيته بعد
 firefoxview-collapse-button-show =
     .title = اعرض القائمة
@@ -155,6 +173,10 @@ firefoxview-search-text-box-opentabs =
 # Variables:
 #   $query (String) - The search query used for searching through browser history.
 firefoxview-search-results-header = نتائج البحث عن "{ $query }"
+# Message displayed when a search is performed and no matching results were found.
+# Variables:
+#   $query (String) - The search query.
+firefoxview-search-results-empty = لا توجد نتائج لـ "{ $query }"
 firefoxview-sort-history-by-date-label = رتّب حسب التاريخ
 firefoxview-sort-history-by-site-label = رتّب حسب الموقع
 firefoxview-sort-open-tabs-by-recency-label = رتّب حسب النشاط الأخير
@@ -196,8 +218,10 @@ firefoxview-choose-browser-button = أختر متصفح
 ## Message displayed in Firefox View when the user has chosen to never remember History
 
 firefoxview-dont-remember-history-empty-header = لا يوجد شيء لإظهاره
+firefoxview-dont-remember-history-empty-description = حماية خصوصيتك هي جوهر عملنا. ولذلك يمكنك التحكم في النشاط الذي يتذكره { -brand-short-name }.
 firefoxview-dont-remember-history-empty-description-two = بناءً على إعداداتك الحالية، لا يتذكر { -brand-short-name } نشاطك أثناء التصفح. لتغيير ذلك، <a data-l10n-name="history-settings-url-two">غيّر إعدادات التأريخ الخاص بك لتذكر تأريخك</a>.
 firefoxview-dont-remember-history-empty-header-2 = أنت تتحكم في ما يتذكره { -brand-short-name }
+firefoxview-dont-remember-history-empty-description-one = حاليًا، لا يتذكر { -brand-short-name } نشاط تصفحك. لتغيير ذلك، <a data-l10n-name="history-settings-url-two">حدّث إعدادات التأريخ</a>.
 
 ##
 

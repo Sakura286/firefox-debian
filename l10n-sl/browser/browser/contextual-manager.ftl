@@ -65,6 +65,12 @@ contextual-manager-passwords-import-success-heading =
 #   $added (number) - Number of added passwords
 #   $modified (number) - Number of modified passwords
 contextual-manager-passwords-import-success-message = Novih: { $added }, posodobljenih: { $modified }
+# Variables
+#   $added (number) - Number of added passwords
+#   $modified (number) - Number of modified passwords
+#   $no_change (number) - Number of duplicate passwords
+#   $error (number) - Number of invalid passwords
+contextual-manager-passwords-import-success-message-2 = Nova: { $added }, Posodobljena: { $modified }, Dvojniki: { $no_change }, Napake: { $error }
 contextual-manager-passwords-import-detailed-report = Prikaži podrobno poročilo
 contextual-manager-passwords-import-success-button = Končano
 contextual-manager-passwords-import-error-heading-and-message =
@@ -274,6 +280,16 @@ contextual-manager-view-alert-heading =
     .heading = Prikaži opozorilo
 contextual-manager-view-alert-button =
     .tooltiptext = Preglej opozorilo
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-heading-2 =
+    .heading =
+        { $count ->
+            [one] Prikaži opozorilo
+            [two] Prikaži opozorili
+            [few] Prikaži opozorila
+           *[other] Prikaži opozorila
+        }
 # Variables
 #   $count (number) - The number of active alerts associated with the login
 contextual-manager-view-alert-button-2 =

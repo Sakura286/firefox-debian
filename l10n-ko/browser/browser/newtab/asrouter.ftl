@@ -57,7 +57,7 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } 사용자
     }
 
-## Firefox Accounts Message
+## Mozilla Account messages
 
 cfr-doorhanger-bookmark-fxa-header = 어디서나 북마크 동기화
 cfr-doorhanger-bookmark-fxa-body = 멋진 발견! 이제 다른 휴대 기기에서도 이 북마크를 사용해 보세요. { -fxaccount-brand-name }로 시작해 보세요.
@@ -66,6 +66,11 @@ cfr-doorhanger-bookmark-fxa-link-text = 북마크 지금 동기화…
 cfr-doorhanger-bookmark-fxa-close-btn-tooltip =
     .aria-label = 닫기 버튼
     .title = 닫기
+fxa-adoption-addresses-backup-title = 저장된 주소를 백업합시다
+fxa-adoption-addresses-backup-subtitle = 암호화를 통해 저장된 주소를 기기에 동기화하여 보호하세요.
+fxa-adoption-credit-cards-backup-title = 결제 방법을 백업합시다
+fxa-adoption-credit-cards-backup-subtitle = 암호화를 통해 결제 방법을 기기에 동기화하여 보호하세요.
+fxa-adoption-primary-button-label = 가입
 
 ## Protections panel
 
@@ -340,3 +345,16 @@ multi-cta-fox-doodle-privacy-focused-subtitle =
        *[other] 개인 정보 보호에 중점을 두는 브라우저를 단 한 번의 클릭으로 사용하세요. 링크를 여는 기본 브라우저를 { -brand-short-name }로 설정하고 작업 표시줄에 고정하세요.
     }
 multi-cta-fox-doodle-msix-privacy-focused-subtitle = 개인 정보 보호에 중점을 두는 브라우저를 단 한 번의 클릭으로 사용하세요. 링크를 여는 기본 브라우저를 { -brand-short-name }로 설정하고 작업 표시줄과 시작 메뉴에 고정하세요.
+
+## Windows 10 EoS Sync messages group 1 spotlight
+
+windows-10-eos-sync-spotlight-title = 곧 Windows 10에서 업그레이드하시겠습니까?
+windows-10-eos-sync-spotlight-subtitle = 어떤 기기에서도 바로 사용할 수 있도록 비밀번호와 북마크를 백업하세요.
+windows-10-eos-sync-spotlight-primary-label = { -brand-short-name } 백업
+
+## Windows 10 EoS Sync messages group 1 toast notification
+
+windows-10-eos-sync-toast-title = Windows 11로 업그레이드하시겠습니까? 북마크와 비밀번호를 잃어버리지 마세요.
+windows-10-eos-sync-toast-subtitle = 이 PC나 다음 PC에서 언제든지 { -brand-short-name }를 사용할 수 있도록 데이터를 백업하세요.
+windows-10-eos-sync-toast-primary-label = 시작하기
+windows-10-eos-sync-toast-secondary-label = 나중에 알림

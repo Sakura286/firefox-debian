@@ -34,7 +34,7 @@ continuous-onboarding-firefox-view-tab-pickup-primary-button-label = დაი�
 ## PDF.js Feature Tour Strings
 
 callout-pdfjs-edit-title = ჩაასწორეთ PDF ჩვენი ახალი ხელსაწყოთი
-callout-pdfjs-edit-body-a = გამოიყენეთ { -brand-short-name } და შიგვე შეავსეთ კითხვარები, დაურთეთ შენიშვნები ან მოხაზეთ ნაწერი.
+callout-pdfjs-edit-body-a = გამოიყენეთ { -brand-short-name } და შიგნითვე შეავსეთ კითხვარები, დაურთეთ შენიშვნები ან მოხაზეთ ნაწერი.
 callout-pdfjs-edit-body-b = ნუღარ მოიძიებთ ინტერნეტში უფასოდ ჩასწორების საშუალებებს. გამოიყენეთ { -brand-short-name } და აქვე შეავსეთ კითხვარები, დაურთეთ შენიშვნები ან მოხაზეთ ნაწერი.
 callout-pdfjs-edit-button = შემდეგ
 callout-pdfjs-draw-title = მოაწერეთ ხელი დოკუმენტს ჩვენი ხაზვის ხელსაწყოთი.
@@ -111,6 +111,26 @@ fxa-adoption-passwords-title = პაროლი შენახულია. �
 fxa-adoption-passwords-subtitle = დაიცავით თქვენი პაროლები დაშიფრულად დასინქრონებით სხვადასხვა მოწყობილობაზე.
 # Opens Mozilla accounts sign-up page
 fxa-adoption-passwords-primary-button-label = ანგარიშის შექმნა
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = ნუ დაკარგავთ შენახულ მონაცემებს, როცა დააპირებთ დააყენოთ Windows 11.
+windows-10-eos-sync-urgency-subtitle-1 = დაასინქრონეთ ახლავე და { -brand-short-name } უსაფრთხოდ შეინარჩუნებს თქვენს სანიშნებს, პაროლებსა და პარამეტრებს ადვილად აღდგენისთვის.
+windows-10-eos-sync-urgency-title-2 = აპირებთ დატოვოთ Windows 10? დაიცავით თქვენი მონაცემები გადასვლისას.
+windows-10-eos-sync-urgency-subtitle-2 = მაშინაც კი, თუ ყოველდღიურობისთვის არ გესაჭიროებათ { -brand-short-name }, დასინქრონება გამოგადგებათ სანიშნებისა და პაროლების უსაფრთხოებისა და ხელმისაწვდომობისთვის.
+windows-10-eos-sync-new-device-title-1 = აირიდეთ ახალ მოწყობილობაზე ყველაფრის ხელახლა გამართვის საფრთხე.
+windows-10-eos-sync-new-device-subtitle-1 = დაასინქრონეთ ახლავე და { -brand-short-name } თან წამოიყოლებს თქვენს სანიშნებს, პაროლებსა და პარამეტრებს, როცა გადახვალთ.
+windows-10-eos-sync-new-device-title-2 = მოწყობილობის შეცვლას აპირებთ? ნუ დაკარგავთ მნიშვნელოვან მასალებს.
+windows-10-eos-sync-new-device-subtitle-2 = არ აქვს მნიშვნელობა, რამდენად ხშირად გადგებათ { -brand-short-name }, დასინქრონება დაიცავს თქვენს სანიშნებს, პაროლებსა და პარამეტრებს.
+windows-10-eos-sync-new-device-primary-label = დასინქრონება ახლავე
+windows-10-eos-sync-general-title-1 = შეინარჩუნეთ { -brand-short-name } თქვენებური
+windows-10-eos-sync-general-subtitle-1 = დაამარქაფეთ და დაასინქრონეთ თქვენი პაროლები, სანიშნები, პარამეტრები და სხვა მონაცემები, რომ შეინარჩუნოთ ის, რაც მნიშვნელოვანი და საიმედოა.
+windows-10-eos-sync-general-title-2 = კარგი დროა პაროლებისა და სანიშნების დასამარქაფებლად.
+windows-10-eos-sync-general-subtitle-2 = დაასინქრონეთ ახლავე, რომ დაიცვათ საიმედო მასალები, რომელთაც ინახავს { -brand-short-name } — და დაიბრუნეთ ნებისმიერ ადგილას, ნებისმიერ დროს.
+windows-10-eos-sync-tour-title-1 = ზედმეტად ბევრი ჩანართია? მოაწესრიგეთ ჩანართების დაჯგუფებით.
+windows-10-eos-sync-tour-subtitle-1 = ზემოდან გადაადეთ ერთი ჩანართი მეორეს ჯგუფის შესაქმნელად მოწესრიგებული ჩვენებისთვის.
+windows-10-eos-sync-tour-title-2 = მოემზადეთ, სანამ მოვა Windows 11.
+windows-10-eos-sync-tour-subtitle-2 = დაასინქრონეთ თქვენი სანიშნები, პაროლები და პარამეტრები დამარქაფებისთვის ახალ სისტემაზე გადასვლამდე.
 
 ## Sidebar Strings
 

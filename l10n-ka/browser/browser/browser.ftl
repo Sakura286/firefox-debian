@@ -141,6 +141,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = შეტყობინებების არე
 urlbar-geolocation-notification-anchor =
     .tooltiptext = მდებარეობის მოთხოვნის არე
+urlbar-localhost-notification-anchor =
+    .tooltiptext = ადგილობრივ მოწყობილობაზე წვდომის მართვა ამ საიტისთვის
+urlbar-local-network-notification-anchor =
+    .tooltiptext = საიტისთვის თქვენი შიდა ქსელის გაზიარების მართვა
 urlbar-xr-notification-anchor =
     .tooltiptext = წარმოსახვითი სინამდვილის ნებართვების არე
 urlbar-storage-access-anchor =
@@ -207,6 +211,9 @@ urlbar-result-menu-show-less-frequently =
     .label = იშვიათად ჩვენება
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = ამინდის შემოთავაზებების გარეშე
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = მენიუს გახსნა
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = გმადლობთ გამოხმაურებისთვის
@@ -238,6 +245,10 @@ urlbar-search-mode-actions = მოქმედებები
 
 urlbar-geolocation-blocked =
     .tooltiptext = ამ საიტისთვის თქვენს მდებარეობასთან წვდომა შეზღუდული გაქვთ.
+urlbar-localhost-blocked =
+    .tooltiptext = ამ საიტისთვის ადგილობრივ მოწყობილობასთან კავშირის უფლება შეზღუდული გაქვთ.
+urlbar-local-network-blocked =
+    .tooltiptext = ამ საიტისთვის შიდა ქსელთან კავშირის უფლება შეზღუდული გაქვთ.
 urlbar-xr-blocked =
     .tooltiptext = ამ საიტისთვის წარმოსახვითი სინამდვილის თქვენს მოწყობილობასთან წვდომა შეზღუდული გაქვთ.
 urlbar-web-notifications-blocked =
@@ -495,7 +506,7 @@ identity-https-only-info-turn-on3 = ჩართეთ HTTPS-გადაყვ�
 identity-https-only-info-turn-off3 = თუ გვერდს ხარვეზები ექნება, დაგჭირდებათ HTTPS-გადასვლის გამორთვა ამ საიტისთვის და გვერდის დაუცველი HTTP-ით ჩატვირთვა.
 identity-https-only-info-no-upgrade = ვერ გადადის HTTP დაშიფრულ არხზე.
 identity-permissions-storage-access-header = საიტთაშორისი ფუნთუშები
-identity-permissions-storage-access-hint = ამ მხარეებს შეუძლია გამოიყენოს საიტთაშორისი ფუნთუშები და მონაცემები, სანამ ამ საიტზე ხართ.
+identity-permissions-storage-access-hint = მოცემულ მხარეებს შეუძლია გამოიყენოს საიტთაშორისი ფუნთუშები და მონაცემები ამ საიტზე ყოფნისას
 identity-permissions-storage-access-learn-more = ვრცლად
 identity-permissions-reload-hint = ცვლილებების ასამოქმედებლად შესაძლოა, გვერდის ხელახლა ჩატვირთვა დაგჭირდეთ.
 identity-clear-site-data =
@@ -790,6 +801,29 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · დამკვეთისგან
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = მიიღეთ საფონდო ბირჟის მონაცემები პირდაპირ საძიებო ველში
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = ბაზრის სიახლეებსა და მსგავს ინფორმაციას იხილავთ ჩვენი მოკავშირეებისგან, როცა თქვენი ნებართვით საძიებო სიტყვებს გაეცნობა { -vendor-short-name }. <a data-l10n-name="learn-more-link">ვრცლად</a>
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = შემოთავაზებების ჩვენება
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = ახლა არა
+urlbar-result-realtime-opt-in-dismiss = აცილება
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = აღარ გამოჩნდეს ამგვარი შემოთავაზებები
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = აღარ გამოჩნდეს ბაზრის შემოთავაზებები
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = გმადლობთ გამოხმაურებისთვის. ბაზრის შესახებ შემოთავაზებებს აღარ იხილავთ.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = გმადლობთ გამოხმაურებისთვის. ამგვარ შემოთავაზებებს აღარ იხილავთ.
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -823,6 +857,8 @@ urlbar-searchmode-default =
 urlbar-searchmode-popup-description = ძიებისთვის ამჯერად გამოიყენეთ:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = ძიების პარამეტრები
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = სიახლე
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1150,6 +1186,10 @@ tabs-toolbar-list-all-tabs =
     .label = ყველა ჩანართის სია
     .tooltiptext = ყველა ჩანართის სია
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = ჩავლებით გადმოიტანეთ ჩანართი აქ მისამაგრებლად
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
@@ -1320,3 +1360,136 @@ onboarding-checklist-button-label = გამართვის დასრუ�
 onboarding-aw-finish-setup-button =
     .label = გამართვის დასრულება
     .tooltiptext = სრულადაა გამართული { -brand-short-name }
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = თვალთვალისგან გაძლიერებული დაცვა ჩართ.
+trustpanel-etp-label-disabled = თვალთვალისგან გაძლიერებული დაცვა გამორთ.
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = თვალთვალისგან გაძლიერებული დაცვა: ჩართ. { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = თვალთვალისგან გაძლიერებული დაცვა: გამორთ. { $host }
+trustpanel-etp-description-enabled = თუ საიტზე რამე გაუმართავად ჩანს, სინჯეთ გამორთვა.
+trustpanel-etp-description-disabled = { -brand-product-name } მიიჩნევს, რომ კომპანიები ნაკლებად უნდა გადევნებდნენ თვალს. ჩვენ ვზღუდავთ რაც შეიძლება მეტ მეთვალყურეს დაცვის ჩართვისას.
+trustpanel-connection-label-secure = კავშირი დაცულია
+trustpanel-connection-label-insecure = დაუცველი კავშირი
+trustpanel-header-enabled = { -brand-product-name } სადარაჯოზეა
+trustpanel-description-enabled = დაცული ხართ. თუ რამეს შევნიშნავთ, გეცნობებათ.
+trustpanel-header-disabled = გამორთული გაქვთ დაცვა
+trustpanel-description-disabled = { -brand-product-name } უქმადაა. გირჩევთ, კვლავ ჩართოთ დაცვა.
+trustpanel-clear-cookies-button = ფუნთუშებისა და საიტის მონაცემების გასუფთავება
+trustpanel-privacy-link = პირადულობის გამართვა
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = ფუნთუშებისა და საიტის მონაცემების გასუფთავება საიტისთვის { $host }
+trustpanel-clear-cookies-description = ფუნთუშებისა და საიტის მონაცემების წაშლით შეიძლება გამოხვიდეთ შესული ანგარიშებიდან და დაგიცარიელდეთ საყიდლების კალათები.
+trustpanel-clear-cookies-subview-button-clear = გასუფთავება
+trustpanel-clear-cookies-subview-button-cancel = გაუქმება
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = კავშირის უსაფრთხოება საიტთან { $host }
+trustpanel-connection-secure = თქვენ საიმედოდ ხართ დაკავშირებული ამ საიტთან.
+trustpanel-connection-not-secure = თქვენი კავშირი ამ საიტთან არაა დაცული.
+trustpanel-siteinformation-morelink = საიტის სხვა მონაცემები
+trustpanel-blocker-see-all = ყველას ნახვა
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = თვალთვალისგან დაცვა საიტისთვის { $host }
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header =
+    { $count ->
+        [one] <span>{ $count }</span> მეთვალყურე შეიზღუდა ამ საიტზე
+       *[other] <span>{ $count }</span> მეთვალყურე შეიზღუდა ამ საიტზე
+    }
+trustpanel-blocker-description = { -brand-product-name } მიიჩნევს, რომ კომპანიები ნაკლებად უნდა გადევნებდნენ თვალს. ასე რომ ჩვენ ვზღუდავთ რაც შეიძლება მეტ მათგანს.
+trustpanel-blocked-header = { -brand-product-name } თქვენთვის ზღუდავს შემდეგს:
+trustpanel-tracking-header = { -brand-product-name } საიტების გაუმართაობის ასარიდებლად არ ზღუდავს შემდეგს:
+trustpanel-tracking-description = მეთვალყურეების შეზღუდვით ზოგიერთმა ღილაკმა, კითხვარის შესავსებმა და ანგარიშზე შესვლის ველებმა შეიძლება ვერ იმუშაოს.
+trustpanel-insecure-section-header = თქვენი კავშირი დაუცველია
+trustpanel-insecure-description = ამ საიტზე შეყვანილი მონაცემები დაუშიფრავია. შეიძლება ვინმე სხვამ იხილოს, მიიტაცოს ან გადააკეთოს.
+trustpanel-list-label-tracking-cookies =
+    { $count ->
+        [one] { $count } საიტთაშორისი მეთვალყურე ფუნთუშა
+       *[other] { $count } საიტთაშორისი მეთვალყურე ფუნთუშა
+    }
+trustpanel-list-label-tracking-content = თვალის მდევნელი შიგთავსი
+trustpanel-list-label-fingerprinter =
+    { $count ->
+        [one] მომხმარებლის { $count } ამომცნობი
+       *[other] მომხმარებლის { $count } ამომცნობი
+    }
+trustpanel-list-label-social-tracking =
+    { $count ->
+        [one] სოცქსელის { $count } მეთვალყურე
+       *[other] სოცქსელის { $count } მეთვალყურე
+    }
+trustpanel-list-label-cryptominer =
+    { $count ->
+        [one] { $count } კრიპტოგამომმუშავებელი
+       *[other] { $count } კრიპტოგამომმუშავებელი
+    }
+trustpanel-social-tracking-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } ზღუდავს სოცქსელის { $count } მეთვალყურეს
+       *[other] { -brand-product-name } ზღუდავს სოცქსელის { $count } მეთვალყურეს
+    }
+trustpanel-social-tracking-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } ნებას რთავს სოცქსელის { $count } მეთვალყურეს
+       *[other] { -brand-product-name } ნებას რთავს სოცქსელის { $count } მეთვალყურეს
+    }
+trustpanel-social-tracking-tab-list-header = მოცემული საიტები ცდილობს თვალის დევნებას:
+trustpanel-tracking-cookies-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } ზღუდავს { $count } საიტთაშორის მეთვალყურეს
+       *[other] { -brand-product-name } ზღუდავს { $count } საიტთაშორის მეთვალყურეს
+    }
+trustpanel-tracking-cookies-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } ნებას რთავს { $count } საიტთაშორის მეთვალყურეს
+       *[other] { -brand-product-name } ნებას რთავს { $count } საიტთაშორის მეთვალყურეს
+    }
+trustpanel-tracking-cookies-tab-list-header = მოცემული საიტები ცდილობს თვალის დევნებას:
+trustpanel-tracking-content-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } ზღუდავს { $count } მეთვალყურეს
+       *[other] { -brand-product-name } ზღუდავს { $count } მეთვალყურეს
+    }
+trustpanel-tracking-content-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } ნებას რთავს { $count } მეთვალყურეს
+       *[other] { -brand-product-name } ნებას რთავს { $count } მეთვალყურეს
+    }
+trustpanel-tracking-content-tab-list-header = მოცემული საიტები ცდილობს თვალის დევნებას:
+trustpanel-fingerprinter-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } ზღუდავს მომხმარებლის { $count } ამომცნობს
+       *[other] { -brand-product-name } ზღუდავს მომხმარებლის { $count } ამომცნობს
+    }
+trustpanel-fingerprinter-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } ნებას რთავს მომხმარებლის { $count } ამომცნობს
+       *[other] { -brand-product-name } ნებას რთავს მომხმარებლის { $count } ამომცნობს
+    }
+trustpanel-fingerprinter-list-header = მოცემული საიტები ცდილობს, გამოგარჩიოთ სხვებისგან:
+trustpanel-cryptominer-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } ზღუდავს { $count } კრიპტოგამომმუშავებელს
+       *[other] { -brand-product-name } ზღუდავს { $count } კრიპტოგამომმუშავებელს
+    }
+trustpanel-cryptominer-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } ნებას რთავს { $count } კრიპტოგამომმუშავებელს
+       *[other] { -brand-product-name } ნებას რთავს { $count } კრიპტოგამომმუშავებელს
+    }
+trustpanel-cryptominer-tab-list-header = მოცემული საიტები ცდილობს კრიპტოგამომუშავებას:

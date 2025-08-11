@@ -168,6 +168,16 @@ permissions-site-camera-disable-label =
     .label = Zavrni nove zahteve, ki zahtevajo dostop do kamere
 permissions-site-camera-disable-desc = To bo preprečilo, da bi katero koli spletno mesto, ki ni navedeno zgoraj, zahtevalo dovoljenje za dostop do kamere. Blokiranje dostopa do kamere lahko povzroči nedelovanje nekaterih funkcij spletnega mesta.
 
+## Site Permissions - Local host
+
+permissions-site-localhost-window =
+    .title = Nastavitve – Aplikacije in storitve na napravi
+    .style = { permissions-window2.style }
+permissions-site-localhost-desc = Naslednja spletna mesta so zahtevala dostop do aplikacij in storitev na tej napravi. Lahko jim ga dovolite ali prepoveste.
+permissions-site-localhost-disable-label =
+    .label = Zavrni nove zahteve za dostop do aplikacij in storitev na tej napravi
+permissions-site-localhost-disable-desc = To bo preprečilo vsem spletnim mestom, ki niso navedena zgoraj, da bi zahtevala dostop do aplikacij in storitev na tej napravi. S tem lahko povzročite, da nekatera ne bodo pravilno delovala.
+
 ## Site Permissions - Microphone
 
 permissions-site-microphone-window2 =

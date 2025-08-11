@@ -51,3 +51,8 @@ experimental-features-link-previews-description-no-ai =
 experimental-features-newtab-sections-follow-block =
     .label = Aiheosiot ja seuraa/estä uusien välilehtien tarinoita
 experimental-features-newtab-sections-follow-block-description = Järjestä Uusi välilehti -sivun tarinat aihealueisiin (Urheilu, Ruoka, Viihde ja paljon muuta) jäsennellymmän ja helpommin selattavan käyttökokemuksen saamiseksi. Käytä uusia Seuraa- ja Estä-säätimiä mukauttaaksesi näkemääsi sisältöä. <a data-l10n-name="connect">Jaa palautetta</a>
+# Firefox Web Apps
+experimental-features-fx-web-apps =
+    .label = Lisää sivustoja tehtäväpalkkiin
+# “Add tab to taskbar” is found in the tooltip text of `-taskbar-tab-urlbar-button-open`.
+experimental-features-fx-web-apps-description = Avaa usein vierailemiasi sivustoja verkkosovelluksena tehtäväpalkista. Etsi osoiterivin oikealta puolelta Lisää välilehti tehtäväpalkkiin -kuvake, niin sivusto avautuu pelkistetyssä ikkunassa, jossa on kaikki { -brand-product-name }in suojaukset. <a data-l10n-name="connect">Jaa palautetta</a>

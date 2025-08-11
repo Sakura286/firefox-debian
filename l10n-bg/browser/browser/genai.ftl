@@ -58,6 +58,18 @@ genai-input-ask-provider =
     .placeholder = Попитайте { $provider }
 genai-shortcuts-hide =
     .label = Скриване на прекия път към чат-бота
+genai-menu-choose-chatbot =
+    .label = Изберете бот за разговори с ИИ
+genai-menu-ask-generic-2 =
+    .label = Питане на чатбота с ИИ
+    .accesskey = ч
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = Питане на { $provider }
+    .accesskey = П
+genai-menu-no-provider-2 =
+    .label = Питане на чатбот с ИИ
+    .accesskey = П
 
 ## Chatbot header
 
@@ -81,9 +93,6 @@ genai-options-hide-shortcut =
     .label = Скриване на пряк път при избиране на текст
 genai-options-about-chatbot =
     .label = Относно AI чатботовете в { -brand-short-name }
-
-## Chatbot footer
-
 
 ## Chatbot onboarding
 
@@ -126,9 +135,3 @@ genai-onboarding-gemini-price = Безплатни и платени опции;
 genai-onboarding-huggingchat-generate = Генериране на текст и код
 genai-onboarding-lechat-generate = Генериране на текст и код
 genai-onboarding-lechat-price = Безплатно е, но се изисква да имате профил
-
-## Model Optin Component
-
-
-## Link previews
-

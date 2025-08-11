@@ -586,6 +586,9 @@ home-prefs-snippets-description-new = Հուշումներ, նորություն
 home-prefs-weather-header =
     .label = Եղանակ
 home-prefs-weather-learn-more-link = Իմանալ ավելին
+home-prefs-trending-search-header =
+    .label = Թրենդային որոնումներ
+home-prefs-trending-search-description = Հանրաճանաչ և հաճախ որոնվող թեմաներ
 # "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
 home-prefs-support-firefox-header =
     .label = { -brand-product-name }-ի աջակցում
@@ -1052,9 +1055,6 @@ sitedata-cookies-exceptions =
     .label = Կառավարել բացառությունները...
     .accesskey = x
 
-## Privacy Section - Cookie Banner Handling
-
-
 ## Privacy Section - Cookie Banner Blocking
 
 cookie-banner-blocker-header = Թխուկների ազդերիզի արգելափակիչ
@@ -1098,6 +1098,8 @@ addressbar-suggestions-settings = Փոխել որոնիչների նախապատ
 addressbar-locbar-showrecentsearches-option =
     .label = Ցուցադրել վերջին որոնումները
     .accesskey = վ
+addressbar-locbar-suggest-sponsored-option =
+    .label = Առաջարկություններ հովանավորներից
 addressbar-quickactions-learn-more = Իմանալ ավելին
 addressbar-dismissed-suggestions-label = Մերժված առաջարկներ
 addressbar-restore-dismissed-suggestions-button =
@@ -1204,6 +1206,14 @@ permissions-location = Տեղադրություն
 permissions-location-settings =
     .label = Կարգավորումներ...
     .accesskey = t
+permissions-localhost = Սարքի հավելվածներ և ծառայություններ
+permissions-localhost-settings =
+    .label = Կարգավորումներ...
+    .accesskey = t
+permissions-local-network = Տեղական ցանցային սարքեր
+permissions-local-network-settings =
+    .label = Կարգավորումներ...
+    .accesskey = t
 permissions-xr = Թվացյալ իրականություն
 permissions-xr-settings =
     .label = Կարգավորումներ…
@@ -1256,6 +1266,7 @@ collection-header2 = { -brand-short-name }-ի տվյալների հավաքու�
     .searchkeywords = հեռաչափություն
 preferences-collection-description = Մենք փորձում ենք տրամադրել ձեզ ընտրություն և հավաքել նվազագույն տվյալներ, որոնք անհրաժեշտ են լավարկել { -brand-product-name }-ը բոլորի համար:
 preferences-collection-privacy-notice = Դիտեք Գաղտնիության ծանուցումը
+preferences-view-profiles = Դիտել բոլոր պրոֆիլները
 collection-description = Մենք փորձում ենք տրամադրել ձեզ ընտրություն և հավաքել միայն այն ժամանակ, երբ մեզ պետք է տրամադրել և լավարկել { -brand-short-name }-ը բոլորի համար: ՄԵնք միշտ հարցնում ենք թույլտվությյուն՝ մինչև անձնական տեղեկություններ ստանալը:
 collection-privacy-notice = Գաղտնիության ծանուցում
 collection-health-report-telemetry-disabled = Դուք այլևս թույլ չեք տալիս՝{ -vendor-short-name }֊ին գրավել տեխնիկական և միջազգային միջնորդության տվյալները։ Անցյալ բոլոր տվյալները կջնջվեն 30 օրվա ընթացքում։

@@ -59,7 +59,7 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } משתמשים
     }
 
-## Firefox Accounts Message
+## Mozilla Account messages
 
 cfr-doorhanger-bookmark-fxa-header = סנכרון הסימניות שלך לכל מקום.
 cfr-doorhanger-bookmark-fxa-body = מציאה מעולה! אל תישארו ללא הסימנייה הזו במכשירים הניידים שלכם. התחילו לעבוד עם { -fxaccount-brand-name(case: "the") }.
@@ -67,6 +67,11 @@ cfr-doorhanger-bookmark-fxa-link-text = סנכרון הסימניות כעת…
 cfr-doorhanger-bookmark-fxa-close-btn-tooltip =
     .aria-label = כפתור סגירה
     .title = סגירה
+fxa-adoption-addresses-backup-title = בואו נגבה את הכתובות השמורות שלך
+fxa-adoption-addresses-backup-subtitle = ניתן להגן על הכתובות השמורות שלך על־ידי סנכרונם למכשירים שלך באמצעות הצפנה.
+fxa-adoption-credit-cards-backup-title = בואו נגבה את אמצעי התשלום שלך
+fxa-adoption-credit-cards-backup-subtitle = ניתן להגן על אמצעי התשלום שלך על־ידי סנכרונם למכשירים שלך באמצעות הצפנה.
+fxa-adoption-primary-button-label = הרשמה
 
 ## Protections panel
 
@@ -336,3 +341,16 @@ multi-cta-fox-doodle-privacy-focused-subtitle =
        *[other] באפשרותך לשמור את הדפדפן ממוקד הפרטיות האהוב עליך במרחק לחיצה אחת בלבד. כדאי להגדיר את { -brand-short-name } כדפדפן ברירת המחדל שלך לפתיחת קישורים ולהצמיד אותו לשורת המשימות שלך.
     }
 multi-cta-fox-doodle-msix-privacy-focused-subtitle = באפשרותך לשמור את הדפדפן ממוקד הפרטיות האהוב עליך במרחק לחיצה אחת בלבד. כדאי להגדיר את { -brand-short-name } כדפדפן ברירת המחדל שלך לפתיחת קישורים ולהצמיד אותו לשורת המשימות ותפריט ההתחל שלך.
+
+## Windows 10 EoS Sync messages group 1 spotlight
+
+windows-10-eos-sync-spotlight-title = בכוונתך לשדרג מ־Windows 10 בקרוב?
+windows-10-eos-sync-spotlight-subtitle = כדאי לגבות את הססמאות והסימניות שלך כדי שתהיה מוכן לעשות את הקפיצה לכל מכשיר.
+windows-10-eos-sync-spotlight-primary-label = גיבוי ה־{ -brand-short-name } שלך
+
+## Windows 10 EoS Sync messages group 1 toast notification
+
+windows-10-eos-sync-toast-title = בכוונתך לשדרג ל־Windows 11? כדאי לגבות את הסימניות והססמאות שלך.
+windows-10-eos-sync-toast-subtitle = ניתן לגבות את הנתונים שלך כך ש־{ -brand-short-name } יהיה מוכן לעבודה בכל עת, במחשב זה או במחשב הבא.
+windows-10-eos-sync-toast-primary-label = תחילת עבודה
+windows-10-eos-sync-toast-secondary-label = להזכיר לי מאוחר יותר

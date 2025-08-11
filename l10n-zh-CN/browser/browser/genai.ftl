@@ -87,6 +87,16 @@ genai-menu-no-provider =
     .label = 询问 AI 聊天机器人
 genai-menu-choose-chatbot =
     .label = 选择 AI 聊天机器人
+genai-menu-ask-generic-2 =
+    .label = 询问 AI 聊天机器人
+    .accesskey = h
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = 询问 { $provider }
+    .accesskey = h
+genai-menu-no-provider-2 =
+    .label = 询问 AI 聊天机器人
+    .accesskey = h
 
 ## Chatbot header
 
@@ -172,7 +182,7 @@ genai-onboarding-copilot-generate = 生成文本、图像、代码
 genai-onboarding-copilot-analyze = 分析图像
 genai-onboarding-copilot-price = 提供免费和付费选项；处理部分任务需要登录账户
 genai-onboarding-gemini-generate = 生成文本、图像、代码
-genai-onboarding-gemini-analyze = 分析图像（免费）和文本（付费）
+genai-onboarding-gemini-analyze = 分析图像（免费）和文档（付费）
 genai-onboarding-gemini-price = 提供免费和付费选项；需要登录账户
 genai-onboarding-huggingchat-generate = 生成文本和代码
 genai-onboarding-huggingchat-switch = 可在多个开源模型间切换

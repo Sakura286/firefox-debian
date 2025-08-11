@@ -76,6 +76,7 @@ login-status-advisory-title = ਤੁਸੀਂ ਸਾਈਨ-ਆਉਟ ਹੋ। �
 ## Bookmarks toolbar callout strings
 
 bookmarks-toolbar-callout-1-title = ਇਸ ਸਾਈਟ ਨੂੰ ਆਪਣੀ ਬੁੱਕਮਾਰਕ ਟੂਲ-ਬਾਰ ਵਿੱਚ ਜੋੜਨਾ ਹੈ?
+bookmarks-toolbar-callout-1-subtitle = ਫ਼ੌਰੀ ਪਹੁੰਚ ਵਾਸਤੇ ਤੁਹਾਡੇ ਬੁੱਕਮਾਰਕ ਨੂੰ ਸਿਰਨਾਵਾਂ ਪੱਟੀ ਦੇ ਬਿਲਕੁਲ ਹੇਠਾਂ ਸੰਭਾਲਿਆ ਜਾਵੇਗਾ।
 bookmarks-toolbar-callout-1-primary-button-label = ਬੁੱਕਮਾਰਕ ਨੂੰ ਜੋੜੋ
 bookmarks-toolbar-callout-1-secondary-button-label = ਨਹੀਂ ਜੀ, ਧੰਨਵਾਦ
 # Visible if user adds a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
@@ -93,6 +94,8 @@ bookmarks-toolbar-callout-2b-secondary-button-label = ਨਹੀਂ ਜੀ, ਧ�
 
 perplexity-callout-theme-1-title = ਸਹੀ ਜਵਾਬ ਚਾਹੀਦਾ ਹੈ ਤੇ ਹੁਣੇ ਚਾਹੀਦਾ ਹੈ?
 perplexity-callout-theme-2-title = ਪਰਪਲਿਕਸਟੀ ਨੂੰ ਅਜ਼ਮਾਓ: ਲੱਭਣ ਦਾ ਨਵਾਂ ਢੰਗ
+perplexity-callout-theme-1-subtitle-1 = Perplexity ਨੂੰ ਅਜ਼ਮਾਓ। ਜਦੋਂ ਤੁਸੀਂ ਸਰੋਤਾਂ ਦੇ ਸਮੇਤ ਪੂਰੇ ਜਵਾਬ ਚਾਹੋ ਤਾਂ ਖੋਜ ਬਟਨ ਦੇ ਹੇਠਾਂ ਇਸ ਨੂੰ ਚੁਣੋ।
+perplexity-callout-theme-1-subtitle-2 = ਸਵਾਲ ਪੁੱਛੋ। ਪੂਰੇ, ਚੰਗੇ ਹਵਾਲਿਆਂ ਦੇ ਨਾਲ ਜਵਾਬ ਲਵੋ। Perplexity ਨੂੰ ਅਜ਼ਮਾਉਣ ਲਈ ਖੋਜ ਬਟਨ ਦੇ ਹੇਠਾਂ ਇਸ ਨੂੰ ਚੁਣੋ।
 perplexity-callout-theme-2-subtitle-1 = ਪਰਪਲਿਕਸਟੀ ਨੂੰ ਪੁੱਛੋ: ਤੁਹਾਨੂੰ ਪੂਰੇ ਜਵਾਬ ਮਿਲਣਗੇ, ਸਰੋਤ ਦੇ ਸਮੇਤ।
 perplexity-callout-theme-2-subtitle-2 = ਸਵਾਲ ਪੁੱਛੋ: ਪੂਰੇ, ਹਵਾਲਿਆਂ ਦੇ ਨਾਲ ਜਵਾਬ ਲਵੋ।
 perplexity-callout-primary-label = ਪਰਪਲਿਕਸਟੀ ਨੂੰ ਪੁੱਛੋ
@@ -103,8 +106,23 @@ perplexity-callout-secondary-label-2 = ਸਮਝੇ
 
 # Suggestion to backup passwords by signing up for Mozilla account and using sync
 fxa-adoption-passwords-title = ਪਾਸਵਰਡ ਸੰਭਾਲ ਲਿਆ। ਆਓ ਇਸ ਦਾ ਬੈਕਅੱਪ ਲੈ ਲਈਏ।
+fxa-adoption-passwords-subtitle = ਆਪਣੇ ਪਾਸਵਰਡਾਂ ਨੂੰ ਇੰਕ੍ਰਿਪਸ਼ਨ ਨਾਲ ਆਪਣੇ ਡਿਵਾਈਸਾਂ ਉੱਤੇ ਸਿੰਕ ਕਰਕੇ ਸੁਰੱਖਿਅਤ ਰੱਖੋ।
 # Opens Mozilla accounts sign-up page
 fxa-adoption-passwords-primary-button-label = ਸਾਈਟ ਅੱਪ
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = ਜਦੋਂ ਤੁਸੀਂ Windows 11 ਉੱਤੇ ਜਾਓ ਤਾਂ ਆਪਣੀਆਂ ਸੰਭਾਲੀਆਂ ਹੋਈਆਂ ਚੀਜ਼ਾਂ ਨੂੰ ਨਾ ਗੁਆਓ।
+windows-10-eos-sync-urgency-subtitle-1 = ਆਪਣੇ { -brand-short-name } ਬੁੱਕਮਾਰਕਾ, ਪਾਸਵਰਡਾਂ ਅਤੇ ਸੈਟਿੰਗਾਂ ਨੂੰ ਸੁਰੱਖਿਅ ਅਤੇ ਸੌਖੇ ਢੰਗ ਨਾਲ ਬਹਾਲ ਕਰਨ ਲਈ ਹੁਣੇ ਸਿੰਕ ਕਰੋ।
+windows-10-eos-sync-urgency-title-2 = Windows 10 ਨੂੰ ਅਲਵਿਦਾ ਕਹਿਣ ਦਾ ਸਮਾਂ ਹੈ? ਜਦੋਂ ਤੁਸੀਂ ਤਬਾਦਲਾ ਕਰੋ ਤਾਂ ਆਪਣੇ ਡਾਟੇ ਨੂੰ ਸੁਰੱਖਿਅਤ ਰੱਖੋ।
+windows-10-eos-sync-urgency-subtitle-2 = ਭਾਵੇਂ ਤੁਸੀਂ { -brand-short-name } ਨੂੰ ਰੋਜ਼ ਨਹੀਂ ਵਰਤਦੇ ਤਾਂ ਵੀ ਬੁੱਕਮਾਰਕਾਂ ਅਤੇ ਪਾਸਵਰਡਾਂ ਨੂੰ ਸੁਰੱਖਿਅਤ ਅਤੇ ਹੱਥ ਹੇਠ ਰੱਖਣ ਲਈ ਸਿੰਕ ਕਰੋ।
+windows-10-eos-sync-new-device-title-1 = ਆਪਣੇ ਅਗਲੇ ਡਿਵਾਈਸ ਨੂੰ ਮੁੱਢ ਤੋਂ ਸ਼ੁਰੂ ਕਰਨ ਦਾ ਖ਼ਤਰਾ ਨਾ ਸਹੇੜੋ।
+windows-10-eos-sync-new-device-title-2 = ਨਵੇਂ ਡਿਵਾਈਸ ਉੱਤੇ ਜਾ ਰਹੇ ਹੋ? ਜੋ ਜ਼ਰੂਰੀ ਹੈ, ਉਸ ਨੂੰ ਗੁਆ ਨਾ ਦਿਓ।
+windows-10-eos-sync-new-device-primary-label = ਹੁਣੇ ਸਿੰਕ ਕਰੋ
+windows-10-eos-sync-general-title-1 = ਆਪਣਾ ਬਣਾਏ { -brand-short-name } ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰੋ।
+windows-10-eos-sync-tour-title-1 = ਬਹੁਤੀਆਂ ਟੈਬਾਂ ਹੋ ਗਈਆਂ? ਉਹਨਾਂ ਨੂੰ ਟੈਬ ਗਰੁੱਪਾਂ ਵਿੱਚ ਵੰਡ ਲਵੋ।
+windows-10-eos-sync-tour-title-2 = Windows 11 ਲਈ ਇੰਤਜ਼ਾਮ ਕਰੋ।
+windows-10-eos-sync-tour-subtitle-2 = ਬਦਲਣ ਤੋਂ ਪਹਿਲਾਂ ਆਪਣੇ ਬੁੱਕਮਾਰਕਾਂ, ਪਾਸਵਰਡਾਂ ਅਤੇ ਸੈਟਿੰਗਾਂ ਦਾ ਬੈਕ ਅੱਪ ਲੈਣ ਲਈ ਸਿੰਕ ਕਰੋ।
 
 ## Sidebar Strings
 
@@ -126,8 +144,12 @@ sidebar-pins-callout-cta-button = ਟੈਬ ਨੂੰ ਟੰਗੋ
 
 ## Pinning Tabs Strings
 
+pin-tabs-callout-1-title = ਜ਼ਰੂਰੀ ਟੈਬਾਂ ਨੂੰ ਆਪਣੀ ਪਹੁੰਚ ਵਿੱਚ ਰੱਖੋ
 pin-tabs-callout-cta-1-button = ਇਸ ਟੈਬ ਨੂੰ ਟੰਗੋ
+pin-tabs-callout-2-title = ਸਭ ਤੋਂ ਵੱਧ ਖੋਲ੍ਹੀਆਂ ਜਾਣ ਵਾਲੀਆਂ ਟੈਬਾਂ ਨੂੰ ਟੰਗੋ
 pin-tabs-callout-cta-2-button = ਇਸ ਟੈਬ ਨੂੰ ਟੰਗੋ
+pin-tabs-callout-3-title = ਜ਼ਰੂਰੀ ਸਾਈਟਾਂ ਨੂੰ ਆਪਣੀ ਪਹੁੰਚ ਵਿੱਚ ਰੱਖੋ
+pin-tabs-callout-4-title = ਸਭ ਤੋਂ ਵੱਧ ਖੋਲ੍ਹੀਆਂ ਜਾਣ ਵਾਲੀਆਂ ਸਾਈਟਾਂ ਨੂੰ ਟੰਗੋ
 
 ## Sidebar Onboarding Strings
 

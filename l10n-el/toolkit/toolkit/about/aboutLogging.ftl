@@ -29,6 +29,7 @@ about-logging-no-log-modules = Καμία
 about-logging-no-log-file = Κανένα
 about-logging-logging-preset-selector-text = Προκαθορισμένη καταγραφή:
 about-logging-with-profiler-stacks-checkbox = Ενεργοποίηση ιχνών στοίβας για μηνύματα καταγραφής
+about-logging-with-javascript-tracing-checkbox = Ενεργοποίηση ιχνηλάτησης JavaScript
 about-logging-menu =
     .title = Σύνθετες επιλογές
 
@@ -52,6 +53,8 @@ about-logging-preset-webcodecs-label = WebCodecs
 about-logging-preset-webcodecs-description = Μονάδες καταγραφής για τη διάγνωση ζητημάτων των κωδικοποιητών και των αποκωδικοποιητών ήχου και βίντεο WebCodecs, καθώς και των αποκωδικοποιητών εικόνας
 about-logging-preset-ml-label = Μηχανική μάθηση
 about-logging-preset-ml-description = Μονάδες καταγραφής για τη διάγνωση προβλημάτων μηχανικής μάθησης
+about-logging-preset-web-compat-label = Συμβατότητα ιστού
+about-logging-preset-web-compat-description = Μονάδες καταγραφής για τη διάγνωση προβλημάτων συμβατότητας ιστού
 about-logging-preset-webgpu-label = WebGPU
 about-logging-preset-webgpu-description = Μονάδες καταγραφής για τη διάγνωση προβλημάτων WebGPU
 about-logging-preset-gfx-label = Γραφικά

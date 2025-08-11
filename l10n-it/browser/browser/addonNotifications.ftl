@@ -125,11 +125,13 @@ addon-install-error-corrupt-file = Impossibile installare il componente aggiunti
 addon-install-error-file-access = Impossibile installare { $addonName } in quanto { -brand-short-name } non è in grado di modificare il file richiesto.
 addon-install-error-not-signed = L’installazione di un componente aggiuntivo non verificato è stata bloccata da { -brand-short-name }.
 addon-install-error-invalid-domain = Impossibile installare il componente aggiuntivo { $addonName } da questo indirizzo.
+addon-install-error-no-addon-name-file-access = Impossibile installare questo componente aggiuntivo in quanto { -brand-short-name } non è in grado di modificare il file richiesto.
 addon-local-install-error-network-failure = Impossibile installare questo componente aggiuntivo in quanto si è verificato un errore nel filesystem.
 addon-local-install-error-incorrect-hash = Impossibile installare questo componente aggiuntivo in quanto non corrisponde al componente aggiuntivo previsto da { -brand-short-name }.
 addon-local-install-error-corrupt-file = Impossibile installare questo componente aggiuntivo in quanto risulta danneggiato.
 addon-local-install-error-file-access = Impossibile installare { $addonName } in quanto { -brand-short-name } non è in grado di modificare il file richiesto.
 addon-local-install-error-not-signed = Impossibile installare questo componente aggiuntivo in quanto non verificato.
+addon-local-install-no-addon-name-error-file-access = Impossibile installare questo componente aggiuntivo in quanto { -brand-short-name } non è in grado di modificare il file richiesto.
 # Variables:
 #   $appVersion (String): the application version.
 addon-install-error-incompatible = Impossibile installare { $addonName } in quanto non compatibile con { -brand-short-name } { $appVersion }.
@@ -138,3 +140,4 @@ addon-install-error-blocklisted = Impossibile installare { $addonName } in quant
 addon-install-error-soft-blocked = { $addonName } viola i criteri di Mozilla e non è possibile installarlo in { -brand-short-name }.
 # Enterprise policies is a feature aimed at system administrators who want to deploy custom settings for Firefox.
 addon-install-error-admin-install-only = Non è possibile installare { $addonName } come utente finale, può essere installato solo da un’organizzazione che utilizza criteri aziendali.
+

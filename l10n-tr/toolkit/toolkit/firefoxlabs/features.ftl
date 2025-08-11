@@ -51,3 +51,8 @@ experimental-features-link-previews-description-no-ai =
 experimental-features-newtab-sections-follow-block =
     .label = Yeni Sekme makaleleri için konu bölümleri ve takip etme/engelleme
 experimental-features-newtab-sections-follow-block-description = Daha yapılandırılmış ve göz atması kolay bir deneyim için Yeni Sekme sayfanızdaki makaleleri konulara (Spor, Yemek, Eğlence vb.) ayırın. Yeni “Takip et” ve “Engelle” düğmelerimizi kullanarak hangi içerikleri görmek istediğinizi özelleştirebilirsiniz. <a data-l10n-name="connect">Görüşlerinizi paylaşın</a>
+# Firefox Web Apps
+experimental-features-fx-web-apps =
+    .label = Siteleri görev çubuğunuza ekleyin
+# “Add tab to taskbar” is found in the tooltip text of `-taskbar-tab-urlbar-button-open`.
+experimental-features-fx-web-apps-description = Sık ziyaret ettiğiniz siteleri görev çubuğunuzdan web uygulaması olarak açabilirsiniz. Bir siteyi tüm { -brand-product-name } korumalarıyla birlikte daha sade bir pencerede açmak için adres çubuğunun sağındaki “Sekmeyi görev çubuğuna ekle” simgesine tıklayın. <a data-l10n-name="connect">Görüşlerinizi paylaşın</a>

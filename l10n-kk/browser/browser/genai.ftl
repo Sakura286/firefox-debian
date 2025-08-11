@@ -35,6 +35,10 @@ genai-prompts-quiz =
 genai-prompts-explain =
     .label = Мұны түсіндіру
     .value = Қарапайым сөздерді қолдана отырып, осы таңдаудағы негізгі ұғымдарды түсіндіріңіз. Сондай-ақ, мысалдарды қолданыңыз.
+# Prompt purpose: writing tool that helps users with spelling and grammar mistakes and produce a response that identifies errors and rewrites the inputted text correctly
+genai-prompts-proofread =
+    .label = Түзету
+    .value = Мәтінді емле және грамматикалық қателерге тексеріңіз. Қателерді анықтап, түзетілген нұсқасын ұсыныңыз. Мәтіннің мағынасы мен нақты мазмұны сақталуы тиіс. Алдымен ұсынылған түзетулер тізімін, содан кейін соңғы, түзетілген нұсқасын көрсетіңіз.
 # This prompt is added to the beginning of selection prompts sent to a chatbot.
 # $tabTitle (string) - title of the webpage
 # $selection (string) - selected text
@@ -68,6 +72,20 @@ genai-input-ask-provider =
     .placeholder = { $provider } сұрау…
 genai-shortcuts-hide =
     .label = Чат-бот жарлығын жасыру
+genai-menu-no-provider =
+    .label = ЖИ чат-ботын сұрау
+genai-menu-choose-chatbot =
+    .label = ЖИ чат-ботын таңдау
+genai-menu-ask-generic-2 =
+    .label = ЖИ чат-ботынан сұрау
+    .accesskey = ч
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = { $provider } сұрау
+    .accesskey = р
+genai-menu-no-provider-2 =
+    .label = ЖИ чат-ботын сұрау
+    .accesskey = ч
 
 ## Chatbot header
 
@@ -94,12 +112,16 @@ genai-options-about-chatbot =
 
 ## Chatbot footer
 
+genai-page-button-summarize = Бетті қорытындылау
 
 ## Chatbot onboarding
 
 genai-onboarding-header = Шолу кезінде қорытындылау, ми шабуылын жасау және т.б
+genai-onboarding-choose-header = { -brand-short-name } бүйір панелінде пайдалану үшін ЖИ чат-ботын таңдаңыз
 # "Switch anytime" refers to allowing the user to switch to a different chatbot.
 genai-onboarding-description = { -brand-short-name } бүйір панелінде пайдалану үшін ЖИ чат-ботын таңдаңыз. Сіз таңдаған кезде біз әрбір чат-бот туралы мәліметтерді көрсетеміз. Кез келген уақытта ауысуға болады. <a data-l10n-name="learn-more">Көбірек білу</a>
+# "Switch anytime" refers to allowing the user to switch to a different chatbot.
+genai-onboarding-choose-description = Кез келген уақытта ауысыңыз. Таңдау бойынша анықтама алу үшін <a data-l10n-name="learn-more">әр чат-бот туралы қосымша мәліметтер алыңыз</a>.
 genai-onboarding-primary = Жалғастыру
 genai-onboarding-secondary = Жабу
 genai-onboarding-claude-tooltip =
@@ -123,6 +145,7 @@ genai-onboarding-lechat-learn = Le Chat туралы көбірек білу
 genai-onboarding-select-header = Ұсыныстарды көру үшін мәтінді таңдаңыз
 genai-onboarding-select-description = Мәтінді таңдаған кезде чат-ботқа жіберуге болатын ескертулерді ұсынамыз. Сіз өзіңіздің сұрауларыңызды да жаза аласыз.
 genai-onboarding-select-primary = Чатты бастау
+genai-chatbot-contextual-title = ЖИ чат-ботын бетті ауыстырмай қолдану
 genai-chatbot-contextual-button = Чат-ботты таңдау
 genai-chatbot-summarize-title = Жаңа! Бір шерту арқылы беттерді қорытындылау
 genai-chatbot-summarize-button = Бетті қорытындылау
@@ -159,3 +182,15 @@ genai-model-optin-cancel =
 
 ## Link previews
 
+# ‘min’ is short for “minute”
+# ‘mins’ is short for “minutes”
+# An estimate for how long it takes to read an article,
+# expressed as a range covering both slow and fast readers.
+# Variables:
+#   $rangePlural (String): The plural category of the range, using the same set as for numbers.
+#   $range (String): The range of minutes as a localised string. Examples: "3-7", "~1".
+link-preview-reading-time =
+    { $rangePlural ->
+        [one] оқу уақыты { $range } минут
+       *[other] оқу уақыты { $range } минут
+    }

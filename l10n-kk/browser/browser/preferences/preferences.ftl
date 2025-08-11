@@ -263,6 +263,10 @@ preferences-web-appearance-choice-input-dark =
     .aria-description = { preferences-web-appearance-choice-tooltip-dark.title }
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
+preferences-web-appearance-override-warning3 =
+    .message = Сіздің контрастты басқару параметрлері веб-сайттың сыртқы көрінісін үстінен басады.
+# This can appear when using windows HCM or "Override colors: always" without
+# system colors.
 preferences-web-appearance-override-warning = Сіздің түс таңдауларыңыз веб-сайттың сыртқы көрінісін үстінен басады. <a data-l10n-name="colors-link">Түстерді басқару</a>
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
@@ -646,6 +650,9 @@ home-prefs-weather-header =
     .label = Ауа райы
 home-prefs-weather-description = Бүгінгі қысқаша болжам
 home-prefs-weather-learn-more-link = Көбірек білу
+home-prefs-trending-search-header =
+    .label = Трендтік іздеулер
+home-prefs-trending-search-description = Танымал және жиі ізделетін тақырыптар
 # "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
 home-prefs-support-firefox-header =
     .label = { -brand-product-name } қолдау
@@ -731,6 +738,7 @@ search-keyword-warning-engine = Сіз таңдаған қысқаша атау 
 search-keyword-warning-bookmark = Сіз таңдаған қысқаша атауды қазір бетбелгілердің біреуі қолданады. Басқасын таңдаңыз.
 remove-engine-confirmation = Бұл іздеу жүйесін өшіруді шынымен қалайсыз ба?
 remove-engine-remove = Өшіру
+remove-addon-engine-alert = Бұл іздеу жүйесін өшіру үшін онымен байланысты қосымшаны өшіріңіз.
 
 ## Containers Section
 
@@ -1252,8 +1260,11 @@ content-blocking-etp-standard-tcp-rollout-description = Cookie файлдары�
 content-blocking-etp-standard-tcp-rollout-learn-more = Көбірек білу
 content-blocking-etp-standard-tcp-title = Құрамында енді cookie файлдарынан Толық қорғаныс бар, біздің ең мықты жекелік мүмкіндігіміз
 content-blocking-warning-title = Ескерту!
+content-blocking-and-isolating-etp-warning-description-3 = Бұл баптау кейбір веб-сайттардың мазмұнын көрсетпеуіне немесе дұрыс жұмыс істемеуіне себеп болуы мүмкін. Конфигурацияңыздың әсер етуі мүмкін екенін білетін веб-сайттар үшін біз қосымша ережеден тыс жағдайларды ұсынамыз. Веб-сайттардың бұзылып шығу ықтималдығын азайту үшін осы трекерлерге қатысты ережеден тыс жағдайларға рұқсат беріңіз. Егер сайт бұзылып шықса, барлық мазмұнды жүктеу үшін сол сайт үшін бақылаудан қорғанысты өшіріп, бұл мәселе туралы бізге хабарлай аласыз — біз оны барлық үшін түзетуге тырысамыз.
 content-blocking-and-isolating-etp-warning-description-2 = Бұл баптау кейбір веб-сайттардың мазмұнын көрсетілмеуіне немесе дұрыс жұмыс жасамауына әкелуі мүмкін. Егер сайт сынған болып көрінсе, сайттың барлық мазмұның жүктеу үшін сол сайт үшін бақылаудан қорғанысты сөндіру керек болуы мүмкін.
 content-blocking-warning-learn-how = Көбірек білу
+content-blocking-baseline-exceptions =
+    .label = { -brand-short-name } веб-сайттардың елеулі бұзылуын болдырмау үшін қажет ережеден тыс жағдайларды автоматты түрде іске асыруына рұқсат беріңіз.
 content-blocking-reload-description = Бұл өзгерістер іске асуы үшін беттерді қайта жүктеу керек болады.
 content-blocking-reload-tabs-button =
     .label = Барлық беттерді қайта жүктеу
@@ -1358,16 +1369,21 @@ permissions-addon-exceptions =
 collection-header = { -brand-short-name } деректер жинауы және қолдануы
 collection-header2 = { -brand-short-name } деректер жинауы және қолдануы
     .searchkeywords = телеметрия
+preferences-collection-description = Біз сізге таңдау беруге және { -brand-product-name } өнімін барлығы үшін жақсарту мақсатында қажетті минималды деректерді ғана жинауға тырысамыз.
 preferences-collection-privacy-notice = Жекелік ескертуін қарау
 preferences-view-profiles = Барлық профильдерді қарау
 collection-description = Біз сізге таңдауды қолыңызға беріп, тек әркім үшін { -brand-short-name } өнімін ұсыну және жақсарту мақсатында керек деректерді жинаймыз. Жеке ақпаратты алу алдында біз әрқашан рұқсатты сұраймыз.
 collection-privacy-notice = Жекелік ескертуі
 collection-health-report-telemetry-disabled = Сіз { -vendor-short-name } үшін ешбір техникалық және әрекеттесу мәліметтерін жинауға енді рұқсат етпейсіз. Барлық бұрыңғы деректер 30 күннің ішінде өшірілетін болады.
 collection-health-report-telemetry-disabled-link = Көбірек білу
+collection-health-report2 =
+    .label = Техникалық және өзара әрекеттесу деректерін { -vendor-short-name } адресіне жіберу
+    .accesskey = р
 collection-health-report =
     .label = { -brand-short-name } үшін { -vendor-short-name } адресіне техникалық және әрекеттесу деректерін жіберуді рұқсат ету
     .accesskey = р
 collection-health-report-link = Көбірек білу
+collection-health-report-description = Бұл { -brand-product-name } мүмкіндіктерін, өнімділігін және тұрақтылығын жақсартуға көмектеседі.
 collection-studies2 =
     .label = Зерттеулерді орнату және жөнелту
 collection-studies-description = Мүмкіндіктер мен идеяларды барлығына шығарар алдында қолданып көріңіз.
@@ -1376,6 +1392,7 @@ collection-studies =
 collection-studies-link = { -brand-short-name } зерттеулерін қарау
 addon-recommendations2 =
     .label = Жекелендірілген кеңейу ұсыныстарына рұқсат ету
+addon-recommendations-description = Шолу тәжірибесін жақсарту үшін кеңейтулер ұсыныстарын алыңыз.
 # This message is displayed above disabled data sharing options in developer builds
 # or builds with no Telemetry support available.
 collection-health-report-disabled2 = Деректер есептемесін беру бұл жинақта сөндірілген.
@@ -1450,12 +1467,16 @@ space-alert-under-5gb-message2 = <strong>{ -brand-short-name } үшін бос �
 ## Privacy Section - HTTPS-Only
 
 httpsonly-header = Тек-HTTPS режимі
+httpsonly-learn-more2 = Тек-HTTPS режимі қалай жұмыс істейді
 httpsonly-description = HTTPS { -brand-short-name } және сіз кіретін веб-сайттар арасында қауіпсіз, шифрленген байланысты ұсынады. Веб-сайттардың көбі HTTPS қолдайды, тек-HTTPS режимі іске қосылған болса, { -brand-short-name } барлық байланыстарды HTTPS-ке дейін жаңартады.
 httpsonly-learn-more = Көбірек білу
 httpsonly-radio-enabled =
     .label = Барлық терезелерде тек-HTTPS режимін іске қосу
 httpsonly-radio-enabled-pbm =
     .label = Тек-HTTPS режимін тек жекелік терезелерде іске қосу
+httpsonly-radio-disabled3 =
+    .label = Тек-HTTPS режимін іске қоспау
+    .description = { -brand-short-name } кейбір қосылымдарды жаңарта алады
 httpsonly-radio-disabled =
     .label = Тек-HTTPS режимін іске қоспау
 

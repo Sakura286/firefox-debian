@@ -122,12 +122,6 @@ canvas-avatar-alt =
 # Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
 craft-avatar-alt =
     .alt = Artigianato
-# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
-default-favicon-avatar-alt =
-    .alt = Icona predefinita
-# Diamond refers to the precious stone, not the geometric shape
-diamond-avatar-alt =
-    .alt = Diamante
 flower-avatar-alt =
     .alt = Fiore
 folder-avatar-alt =
@@ -170,6 +164,14 @@ star-avatar-alt =
     .alt = Stella
 video-game-controller-avatar-alt =
     .alt = Controller per videogiochi
+custom-avatar-alt =
+    .alt = Icona personalizzata
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = Icona predefinita
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = Diamante
 barbell-avatar-alt =
     .alt = Bilanciere
 bike-avatar-alt =
@@ -210,5 +212,14 @@ soccer-avatar = Pallone da calcio
 sparkle-single-avatar = Scintilla
 star-avatar = Stella
 video-game-controller-avatar = Controller per videogiochi
+custom-avatar-crop-back-button =
+    .aria-label = Indietro
+custom-avatar-crop-view =
+    .aria-label = Visualizzazione ritaglio immagine
+custom-avatar-crop-area =
+    .aria-label = Regola l’area di ritaglio
+custom-avatar-drag-handle =
+    .aria-label = Ridimensiona l’area di ritaglio
 barbell-avatar = Bilanciere
 bike-avatar = Bici
+

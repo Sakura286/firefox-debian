@@ -59,7 +59,7 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } usatores
     }
 
-## Firefox Accounts Message
+## Mozilla Account messages
 
 cfr-doorhanger-bookmark-fxa-header = Synchronisa tu marcapaginas ubique.
 cfr-doorhanger-bookmark-fxa-body = Grande discoperta! Ora non resta sin iste marcapagina sur tu apparatos mobile. Comencia con un { -fxaccount-brand-name }.
@@ -68,6 +68,11 @@ cfr-doorhanger-bookmark-fxa-link-text = Synchronisar marcapaginas ora…
 cfr-doorhanger-bookmark-fxa-close-btn-tooltip =
     .aria-label = Button Clauder
     .title = Clauder
+fxa-adoption-addresses-backup-title = Preserva tu adresses salvate
+fxa-adoption-addresses-backup-subtitle = Protege tu adresses salvate synchronisante los, con cryptation, a tu apparatos.
+fxa-adoption-credit-cards-backup-title = Preserva tu methodos de pagamento
+fxa-adoption-credit-cards-backup-subtitle = Protege tu methodos de pagamento synchronisante los, con cryptation, a tu apparatos.
+fxa-adoption-primary-button-label = Inscriber se
 
 ## Protections panel
 
@@ -343,3 +348,16 @@ multi-cta-fox-doodle-privacy-focused-subtitle =
        *[other] Tene tu navigator preferite, e attente al confidentialitate, justo a portata de clic. Pone { -brand-short-name } como tu navigator predefinite pro aperir ligamines e fixa lo a tu barra de apps.
     }
 multi-cta-fox-doodle-msix-privacy-focused-subtitle = Tene a portata de clic tu navigator preferite, attente al confidentialitate. Pone { -brand-short-name } como navigator predefinite pro le apertura del ligamines, fixa lo al barra del apps.
+
+## Windows 10 EoS Sync messages group 1 spotlight
+
+windows-10-eos-sync-spotlight-title = Tosto promovente ab Windows 10?
+windows-10-eos-sync-spotlight-subtitle = Preserva tu contrasignos e marcapaginas assi que tu es preste a facer le salto a qualcunque apparato.
+windows-10-eos-sync-spotlight-primary-label = Preserva tu { -brand-short-name }
+
+## Windows 10 EoS Sync messages group 1 toast notification
+
+windows-10-eos-sync-toast-title = Va tu promover a Windows 11? Non perde marcapaginas e contrasignos.
+windows-10-eos-sync-toast-subtitle = Preserva tu datos assi que { -brand-short-name } es preste a continuar quandocunque, sur iste PC o sur le successive.
+windows-10-eos-sync-toast-primary-label = Comenciar
+windows-10-eos-sync-toast-secondary-label = Rememora me plus tarde

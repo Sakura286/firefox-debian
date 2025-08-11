@@ -56,6 +56,9 @@ newtab-topsites-add-shortcut-header = Ny genvej
 newtab-topsites-edit-topsites-header = Rediger mest besøgte webside
 newtab-topsites-edit-shortcut-header = Rediger genvej
 newtab-topsites-add-shortcut-label = Tilføj genvej
+newtab-topsites-add-shortcut-title =
+    .title = Tilføj genvej
+    .aria-label = Tilføj genvej
 newtab-topsites-title-label = Titel
 newtab-topsites-title-input =
     .placeholder = Indtast en titel
@@ -84,6 +87,14 @@ newtab-confirm-delete-history-p2 = Denne handling kan ikke fortrydes.
 ## Top Sites - Sponsored label
 
 newtab-topsite-sponsored = Sponsoreret
+
+## Label used by screen readers for pinned top sites
+
+# Variables:
+#   $title (string) - The label or hostname of the site.
+topsite-label-pinned =
+    .aria-label = { $title } (fastgjort)
+    .title = { $title }
 
 ## Context Menu - Action Tooltips.
 
@@ -539,6 +550,12 @@ newtab-custom-wallpaper-title = Nu kan du vælge din egen baggrund
 # 'Make firefox yours" means to customize or personalize
 newtab-custom-wallpaper-subtitle = Upload din egen baggrund eller vælg en farve for at gøre { -brand-product-name } til din egen.
 newtab-custom-wallpaper-cta = Prøv det
+
+## Strings for new user activation custom wallpaper highlight
+
+newtab-new-user-custom-wallpaper-title = Vælg en baggrund for at gøre { -brand-product-name } til din egen
+newtab-new-user-custom-wallpaper-subtitle = Føl dig hjemme på alle nye faneblade med tilpassede baggrunde og farver.
+newtab-new-user-custom-wallpaper-cta = Prøv det nu
 
 ## Strings for download mobile highlight
 

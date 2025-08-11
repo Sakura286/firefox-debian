@@ -63,7 +63,7 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } wužiwarjow
     }
 
-## Firefox Accounts Message
+## Mozilla Account messages
 
 cfr-doorhanger-bookmark-fxa-header = Synchronizujće swoje zapołožki wšudźe.
 cfr-doorhanger-bookmark-fxa-body = Wulkotna namakanka! Njewostawajće bjez tuteje zapołožki na swojich mobilnych gratach. Započńće z { -fxaccount-brand-name }.
@@ -72,6 +72,11 @@ cfr-doorhanger-bookmark-fxa-link-text = Synchronizujće nětko zapołožki…
 cfr-doorhanger-bookmark-fxa-close-btn-tooltip =
     .aria-label = Tłóčatko Začinić
     .title = Začinić
+fxa-adoption-addresses-backup-title = Zawěsćmy waše składowane adresy.
+fxa-adoption-addresses-backup-subtitle = Synchronizujće swoje hesła ze swojimi gratami ze zaklučowanjom, zo byšće swoje składowane adresy škitał.
+fxa-adoption-credit-cards-backup-title = Zawěsćmy waše płaćenske metody
+fxa-adoption-credit-cards-backup-subtitle = Synchronizujće swoje hesła ze swojimi gratami ze zaklučowanjom, zo byšće swoje płaćenske metody škitał.
+fxa-adoption-primary-button-label = Registrować
 
 ## Protections panel
 
@@ -349,3 +354,16 @@ multi-cta-fox-doodle-privacy-focused-subtitle =
        *[other] Dźeržće swój najlubši wobhladowak z fokusom na priwatnosć jenož jedne kliknjenje preč. Nastajće { -brand-short-name } jako swój standardny wobhladowak za wočinjenje wotkazow a připniće jón na swoju nadawkowu lajstu.
     }
 multi-cta-fox-doodle-msix-privacy-focused-subtitle = Dźeržće swój najlubši wobhladowak z fokusom na priwatnosć jenož jedne kliknjenje preč. Nastajće { -brand-short-name } jako swój standardny wobhladowak za wočinjenje wotkazow a připniće jón na swoju nadawkowu lajstu a startowy meni.
+
+## Windows 10 EoS Sync messages group 1 spotlight
+
+windows-10-eos-sync-spotlight-title = Z Windows 10 bórze aktualizować?
+windows-10-eos-sync-spotlight-subtitle = Zawěsćće swoje hesła a zapołožki, zo byšće hotowy był, na druhi grat přećahnyć.
+windows-10-eos-sync-spotlight-primary-label = Waš { -brand-short-name } zawěsćić
+
+## Windows 10 EoS Sync messages group 1 toast notification
+
+windows-10-eos-sync-toast-title = Na Windows 11 aktualizować? Njezhubjejće zapołožki a hesła.
+windows-10-eos-sync-toast-subtitle = Zawěsćće swoje daty, zo by { -brand-short-name } móhł je kóždy čas wužiwać, na tutym PC abo na přichodnym.
+windows-10-eos-sync-toast-primary-label = Prěnje kroki
+windows-10-eos-sync-toast-secondary-label = Pozdźišo dopomnić

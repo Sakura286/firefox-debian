@@ -141,12 +141,23 @@ contextual-manager-alert-icon =
 contextual-manager-password-login-line =
     .aria-label = Копиране на паролата
     .title = Копиране на паролата
+contextual-manager-view-alert-heading =
+    .heading = Преглед на известието
+contextual-manager-view-alert-button =
+    .tooltiptext = Преглед на известието
+contextual-manager-show-password-button =
+    .aria-label = Показване на паролата
+    .title = Показване на паролата
+contextual-manager-hide-password-button =
+    .aria-label = Скриване на паролата
+    .title = Скриване на паролата
+# The message displayed when the search text does not match any of the user's saved logins.
+contextual-manager-passwords-no-passwords-found-header =
+    .heading = Няма намерени пароли
 contextual-manager-passwords-no-passwords-found-message = Няма намерени пароли. Потърсете друга дума и опитайте отново.
-
-## When the user has no saved passwords, we display the following messages to inform the user they can save
-## their passwords safely and securely in Firefox:
-
 
 ## When the user cancels a login that's currently being edited, we display a message to confirm whether
 ## or not the user wants to discard their current edits to the login.
 
+contextual-manager-passwords-discard-changes-close-button = Затваряне
+contextual-manager-passwords-discard-changes-go-back-button = Връщане назад

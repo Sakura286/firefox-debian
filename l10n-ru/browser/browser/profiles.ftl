@@ -45,6 +45,8 @@ avatar-selector-save-button =
     .label = Сохранить
 avatar-selector-upload-file = Загрузить файл
 avatar-selector-drag-file = Или перетащите файл сюда
+avatar-selector-add-image = Добавить изображение
+avatar-selector-crop = Обрезать
 edit-profile-page-no-name = Дайте имя этому профилю, чтобы легче находить его позже. Изменяйте его имя в любое время.
 edit-profile-page-duplicate-name = Имя профиля уже используется. Попробуйте новое имя.
 edit-profile-page-profile-saved = Сохранено
@@ -114,22 +116,109 @@ book-avatar-alt =
     .alt = Книга
 briefcase-avatar-alt =
     .alt = Портфель
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = Canvas
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-alt =
+    .alt = Создание
 flower-avatar-alt =
     .alt = Цветок
+folder-avatar-alt =
+    .alt = Папка
+hammer-avatar-alt =
+    .alt = Молоток
 heart-avatar-alt =
     .alt = Сердце
+heart-rate-avatar-alt =
+    .alt = Пульс
+history-avatar-alt =
+    .alt = История
+leaf-avatar-alt =
+    .alt = Лист
+lightbulb-avatar-alt =
+    .alt = Лампочка
+makeup-avatar-alt =
+    .alt = Грим
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = Сообщение
+musical-note-avatar-alt =
+    .alt = Звуковая нота
+palette-avatar-alt =
+    .alt = Палитра
+paw-print-avatar-alt =
+    .alt = Отпечаток лапы
+plane-avatar-alt =
+    .alt = Самолет
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = Присутствие
 shopping-avatar-alt =
     .alt = Тележка покупателя
+soccer-avatar-alt =
+    .alt = Футбол
+sparkle-single-avatar-alt =
+    .alt = Искра
 star-avatar-alt =
     .alt = Звёздочка
+video-game-controller-avatar-alt =
+    .alt = Контроллер для видеоигр
 custom-avatar-alt =
     .alt = Свой аватар
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = Значок по умолчанию
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = Бриллиант
+barbell-avatar-alt =
+    .alt = Штанга
+bike-avatar-alt =
+    .alt = Велосипед
 
 ## Labels for default avatar icons
 
 book-avatar = Книга
 briefcase-avatar = Портфель
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = Canvas
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar = Создание
+custom-avatar = Свой аватар
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = Значок по умолчанию
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = Бриллиант
 flower-avatar = Цветок
+folder-avatar = Папка
+hammer-avatar = Молоток
 heart-avatar = Сердце
+heart-rate-avatar = Пульс
+history-avatar = История
+leaf-avatar = Лист
+lightbulb-avatar = Лампочка
+makeup-avatar = Грим
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = Сообщение
+musical-note-avatar = Звуковая нота
+palette-avatar = Палитра
+paw-print-avatar = Отпечаток лапы
+plane-avatar = Самолет
+# Present refers to a gift box, not the current time period
+present-avatar = Присутствие
 shopping-avatar = Тележка покупателя
+soccer-avatar = Футбол
+sparkle-single-avatar = Искра
 star-avatar = Звёздочка
+video-game-controller-avatar = Контроллер для видеоигр
+custom-avatar-crop-back-button =
+    .aria-label = Назад
+custom-avatar-crop-view =
+    .aria-label = Обрезать окно просмотра изображения
+custom-avatar-crop-area =
+    .aria-label = Настройка области кадрирования
+custom-avatar-drag-handle =
+    .aria-label = Изменить размер области кадрирования
+barbell-avatar = Штанга
+bike-avatar = Велосипед

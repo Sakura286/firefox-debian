@@ -141,6 +141,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = Mesaj panelini aç
 urlbar-geolocation-notification-anchor =
     .tooltiptext = Konum isteği panelini aç
+urlbar-localhost-notification-anchor =
+    .tooltiptext = Bu site için yerel cihaz erişimini yönet
+urlbar-local-network-notification-anchor =
+    .tooltiptext = Bu siteyle yerel ağ erişimini paylaşmayı yönet
 urlbar-xr-notification-anchor =
     .tooltiptext = Sanal gerçeklik izin panelini aç
 urlbar-storage-access-anchor =
@@ -207,6 +211,9 @@ urlbar-result-menu-show-less-frequently =
     .label = Daha az göster
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = Hava durumu önerilerini gösterme
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Menüyü aç
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Geri bildiriminiz için teşekkürler
@@ -238,6 +245,10 @@ urlbar-search-mode-actions = Eylemler
 
 urlbar-geolocation-blocked =
     .tooltiptext = Bu sitenin konumunuzu öğrenmesini engellediniz.
+urlbar-localhost-blocked =
+    .tooltiptext = Bu sitenin yerel cihaz bağlantılarını engellediniz.
+urlbar-local-network-blocked =
+    .tooltiptext = Bu sitenin yerel ağ bağlantılarını engellediniz.
 urlbar-xr-blocked =
     .tooltiptext = Bu sitenin sanal gerçeklik cihazlarına erişimini engellediniz.
 urlbar-web-notifications-blocked =
@@ -792,6 +803,29 @@ urlbar-result-weather-title-city-only = { $city } şu anda <strong>{ $temperatur
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · Sponsorlu
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = Borsa verilerine doğrudan arama çubuğunuzdan ulaşın
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = Borsa verilerini ve iş ortaklarımızdan gelen haberleri görmek için arama sorgusu verilerinizi { -vendor-short-name } ile paylaşabilirsiniz. <a data-l10n-name="learn-more-link">Daha fazla bilgi alın</a>
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Önerileri göster
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Şimdi değil
+urlbar-result-realtime-opt-in-dismiss = Kapat
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = Bu önerileri gösterme
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = Borsa önerilerini gösterme
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = Geri bildiriminiz için teşekkür ederiz. Artık borsa önerilerini görmeyeceksiniz.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = Geri bildiriminiz için teşekkür ederiz. Artık bu önerileri görmeyeceksiniz.
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -825,6 +859,8 @@ urlbar-searchmode-default =
 urlbar-searchmode-popup-description = Burada ara:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Arama ayarları
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Yeni
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1152,6 +1188,10 @@ tabs-toolbar-list-all-tabs =
     .label = Tüm sekmeleri listele
     .tooltiptext = Tüm sekmeleri listele
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = Sekmeyi sabitlemek için buraya bırakın
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
@@ -1324,3 +1364,136 @@ onboarding-checklist-button-label = Kurulumu tamamla
 onboarding-aw-finish-setup-button =
     .label = Kurulumu tamamla
     .tooltiptext = { -brand-short-name } kurulumunu tamamlayın
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = Gelişmiş izlenme koruması açık
+trustpanel-etp-label-disabled = Gelişmiş izlenme koruması kapalı
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = Gelişmiş izlenme koruması: { $host } için açık
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = Gelişmiş izlenme koruması: { $host } için kapalı
+trustpanel-etp-description-enabled = Site bozuk görünüyorsa korumaları kapatmayı deneyin.
+trustpanel-etp-description-disabled = { -brand-product-name } şirketlerin sizi daha az takip etmesi gerektiğini düşünüyor. Korumaları açtığınızda mümkün olduğunca çok sayıda takip kodunu engelliyoruz.
+trustpanel-connection-label-secure = Bağlantı güvenli
+trustpanel-connection-label-insecure = Bağlantı güvenli değil
+trustpanel-header-enabled = { -brand-product-name } sizi koruyor
+trustpanel-description-enabled = Koruma altındasınız. Bir şey tespit edersek size haber vereceğiz.
+trustpanel-header-disabled = Korumaları kapattınız
+trustpanel-description-disabled = { -brand-product-name } kapalı. Korumaları yeniden açmanızı öneririz.
+trustpanel-clear-cookies-button = Çerezleri ve site verilerini temizle
+trustpanel-privacy-link = Gizlilik ayarları
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = { $host } çerezlerini ve site verilerini temizle
+trustpanel-clear-cookies-description = Çerezleri ve site verilerini temizlerseniz sitelerdeki oturumlarınız kapanabilir ve alışveriş sepetleriniz boşalabilir.
+trustpanel-clear-cookies-subview-button-clear = Temizle
+trustpanel-clear-cookies-subview-button-cancel = Vazgeç
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = { $host } bağlantı korumaları
+trustpanel-connection-secure = Bu siteye güvenli bir şekilde bağlandınız.
+trustpanel-connection-not-secure = Bu siteye güvenli bir şekilde bağlanmadınız.
+trustpanel-siteinformation-morelink = Daha fazla site bilgisi
+trustpanel-blocker-see-all = Tümünü göster
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = { $host } izlenme korumaları
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header =
+    { $count ->
+        [one] Bu sitede <span>{ $count }</span> takip kodu engellendi
+       *[other] Bu sitede <span>{ $count }</span> takip kodu engellendi
+    }
+trustpanel-blocker-description = { -brand-product-name } şirketlerin sizi daha az takip etmesi gerektiğini düşünüyor. O yüzden mümkün olduğunca çok takip kodunu engelliyoruz.
+trustpanel-blocked-header = { -brand-product-name } sizin için aşağıdakileri engelledi:
+trustpanel-tracking-header = Sitelerin bozulmasını önlemek için { -brand-product-name } aşağıdakilere izin verdi:
+trustpanel-tracking-description = Takip kodları olmadan bazı düğmeler, formlar ve giriş alanları çalışmayabilir.
+trustpanel-insecure-section-header = Bağlantınız güvenli değil
+trustpanel-insecure-description = Bu siteye gönderdiğiniz veriler şifrelenmemiştir. Bu veriler görüntülenebilir, çalınabilir veya üzerinde değişiklik yapılabilir.
+trustpanel-list-label-tracking-cookies =
+    { $count ->
+        [one] { $count } siteler arası takip çerezi
+       *[other] { $count } siteler arası takip çerezi
+    }
+trustpanel-list-label-tracking-content = Takip amaçlı içerikler
+trustpanel-list-label-fingerprinter =
+    { $count ->
+        [one] { $count } parmak izi toplayıcı
+       *[other] { $count } parmak izi toplayıcı
+    }
+trustpanel-list-label-social-tracking =
+    { $count ->
+        [one] { $count } sosyal medya takip kodu
+       *[other] { $count } sosyal medya takip kodu
+    }
+trustpanel-list-label-cryptominer =
+    { $count ->
+        [one] { $count } kripto madencisi
+       *[other] { $count } kripto madencisi
+    }
+trustpanel-social-tracking-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } { $count } sosyal medya takip kodunu engelledi
+       *[other] { -brand-product-name } { $count } sosyal medya takip kodunu engelledi
+    }
+trustpanel-social-tracking-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } { $count } sosyal medya takip koduna izin verdi
+       *[other] { -brand-product-name } { $count } sosyal medya takip koduna izin verdi
+    }
+trustpanel-social-tracking-tab-list-header = Bu siteler sizi izlemeye çalışıyor:
+trustpanel-tracking-cookies-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } { $count } siteler arası takip çerezini engelledi
+       *[other] { -brand-product-name } { $count } siteler arası takip çerezini engelledi
+    }
+trustpanel-tracking-cookies-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } { $count } siteler arası takip çerezine izin verdi
+       *[other] { -brand-product-name } { $count } siteler arası takip çerezine izin verdi
+    }
+trustpanel-tracking-cookies-tab-list-header = Bu siteler sizi izlemeye çalışıyor:
+trustpanel-tracking-content-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } { $count } takip kodunu engelledi
+       *[other] { -brand-product-name } { $count } takip kodunu engelledi
+    }
+trustpanel-tracking-content-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } { $count } takip koduna izin verdi
+       *[other] { -brand-product-name } { $count } takip koduna izin verdi
+    }
+trustpanel-tracking-content-tab-list-header = Bu siteler sizi izlemeye çalışıyor:
+trustpanel-fingerprinter-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } { $count } parmak izi toplayıcıyı engelledi
+       *[other] { -brand-product-name } { $count } parmak izi toplayıcıyı engelledi
+    }
+trustpanel-fingerprinter-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } { $count } parmak izi toplayıcıya izin verdi
+       *[other] { -brand-product-name } { $count } parmak izi toplayıcıya izin verdi
+    }
+trustpanel-fingerprinter-list-header = Bu siteler parmak izinizi almaya çalışıyor:
+trustpanel-cryptominer-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } { $count } kripto madenciyi engelledi
+       *[other] { -brand-product-name } { $count } kripto madenciyi engelledi
+    }
+trustpanel-cryptominer-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } { $count } kripto madenciye izin verdi
+       *[other] { -brand-product-name } { $count } kripto madenciye izin verdi
+    }
+trustpanel-cryptominer-tab-list-header = Bu siteler kripto madenciliği yapmaya çalışıyor:

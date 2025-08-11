@@ -59,7 +59,7 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } utenti
     }
 
-## Firefox Accounts Message
+## Mozilla Account messages
 
 cfr-doorhanger-bookmark-fxa-header = Sincronizza ovunque i tuoi segnalibri
 cfr-doorhanger-bookmark-fxa-body = Ottima scoperta. Assicurati di non restare senza questo segnalibro sul tuo dispositivo mobile. Crea un { -fxaccount-brand-name }.
@@ -68,6 +68,11 @@ cfr-doorhanger-bookmark-fxa-link-text = Sincronizza subito i segnalibri…
 cfr-doorhanger-bookmark-fxa-close-btn-tooltip =
     .aria-label = Pulsante di chiusura
     .title = Chiudi
+fxa-adoption-addresses-backup-title = Fai il backup degli indirizzi salvati
+fxa-adoption-addresses-backup-subtitle = Proteggi gli indirizzi che hai salvato sincronizzandoli con i tuoi dispositivi usando la crittografia.
+fxa-adoption-credit-cards-backup-title = Fai il backup dei tuoi metodi di pagamento
+fxa-adoption-credit-cards-backup-subtitle = Proteggi i tuoi metodi di pagamento sincronizzandoli con i tuoi dispositivi usando la crittografia.
+fxa-adoption-primary-button-label = Registrati
 
 ## Protections panel
 
@@ -328,7 +333,7 @@ multi-cta-fox-doodle-pin-startmenu-checkbox = Aggiungi { -brand-short-name } al 
 multi-cta-fox-doodle-pin-checkbox =
     { PLATFORM() ->
         [macos] Mantieni { -brand-short-name } nel Dock
-       *[other] Aggiungi { -brand-short-name } al menu Start
+       *[other] Aggiungi { -brand-short-name } alla barra delle applicazioni
     }
 multi-cta-fox-doodle-start-browsing-primary-button-label = Inizia a navigare
 multi-cta-fox-doodle-main-browser-primary-button-label = Imposta { -brand-short-name } come browser principale
@@ -339,3 +344,17 @@ multi-cta-fox-doodle-privacy-focused-subtitle =
        *[other] Mantieni il tuo browser preferito incentrato sulla privacy sempre a portata di clic. Imposta { -brand-short-name } come browser predefinito per l’apertura dei link, aggiungilo alla barra delle applicazioni e al menu Start.
     }
 multi-cta-fox-doodle-msix-privacy-focused-subtitle = Mantieni il tuo browser preferito incentrato sulla privacy sempre a portata di clic. Imposta { -brand-short-name } come browser predefinito per l’apertura dei link, aggiungilo alla barra delle applicazioni.
+
+## Windows 10 EoS Sync messages group 1 spotlight
+
+windows-10-eos-sync-spotlight-title = Hai in programma di aggiornare a breve da Windows 10?
+windows-10-eos-sync-spotlight-subtitle = Salva password e segnalibri per prepararti al salto verso qualsiasi dispositivo.
+windows-10-eos-sync-spotlight-primary-label = Effettua il backup di { -brand-short-name }
+
+## Windows 10 EoS Sync messages group 1 toast notification
+
+windows-10-eos-sync-toast-title = Vuoi passare a Windows 11? Non perdere segnalibri e password.
+windows-10-eos-sync-toast-subtitle = Salva i tuoi dati in modo che { -brand-short-name } sia pronto per l’uso in qualsiasi momento, su questo computer o sul prossimo.
+windows-10-eos-sync-toast-primary-label = Inizia
+windows-10-eos-sync-toast-secondary-label = Ricordamelo più tardi
+

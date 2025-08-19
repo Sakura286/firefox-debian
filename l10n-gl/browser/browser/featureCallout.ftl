@@ -112,6 +112,26 @@ fxa-adoption-passwords-subtitle = Protexe os teus contrasinais sincronizándoos 
 # Opens Mozilla accounts sign-up page
 fxa-adoption-passwords-primary-button-label = Rexistrarse
 
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = Non perdas todo o que gardaches cando te movas a Windows 11.
+windows-10-eos-sync-urgency-subtitle-1 = Sincroniza agora para manter os teus marcadores, contrasinais e configuracións de { -brand-short-name } seguros e fáciles de restaurar.
+windows-10-eos-sync-urgency-title-2 = Dicíndolle adeus de Windows 10? Protexe os teus datos ao cambiar.
+windows-10-eos-sync-urgency-subtitle-2 = Aínda que non utilices { -brand-short-name } a diario, sincronízate para manter os marcadores e os contrasinais seguros e accesibles.
+windows-10-eos-sync-new-device-title-1 = Non te arrisques a comezar de novo no teu próximo dispositivo.
+windows-10-eos-sync-new-device-subtitle-1 = Sincroniza para levar contigo os teus marcadores, contrasinais e configuracións preferidas de { -brand-short-name } cando te movas.
+windows-10-eos-sync-new-device-title-2 = Movéndote a un dispositivo novo? Non perdas o que importa.
+windows-10-eos-sync-new-device-subtitle-2 = Non importa a frecuencia coa que uses { -brand-short-name }, a sincronización protexe os teus marcadores, contrasinais e configuración.
+windows-10-eos-sync-new-device-primary-label = Sincronizar agora
+windows-10-eos-sync-general-title-1 = Protexe o { -brand-short-name } que fixeches teu.
+windows-10-eos-sync-general-subtitle-1 = Fai unha copia de seguranza e sincroniza os teus contrasinais, marcadores, configuracións e outros datos para conservar o que importa.
+windows-10-eos-sync-general-title-2 = Agora é un bo momento para facer unha copia de seguranza dos teus contrasinais e marcadores.
+windows-10-eos-sync-general-subtitle-2 = Sincroniza agora para protexer as cousas nas que confía { -brand-short-name } e recupéraas en calquera lugar e en calquera momento.
+windows-10-eos-sync-tour-title-1 = Demasiadas pestanas? Ordénaas con grupos de pestanas.
+windows-10-eos-sync-tour-subtitle-1 = Arrastra unha pestana enriba doutra para crear un grupo e manter todo organizado.
+windows-10-eos-sync-tour-title-2 = Organízate para Windows 11.
+windows-10-eos-sync-tour-subtitle-2 = Sincroniza os teus marcadores, contrasinais e configuracións para facer unha copia de seguranza deles antes de cambiar.
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Mostra os títulos das lapelas na barra lateral

@@ -28,6 +28,15 @@ import-from-nothing =
 import-from-safari =
     .label = Safari
     .accesskey = S
+import-from-opera =
+    .label = Opera
+    .accesskey = O
+import-from-vivaldi =
+    .label = Vivaldi
+    .accesskey = V
+import-from-brave =
+    .label = Brave
+    .accesskey = r
 import-from-canary =
     .label = Chrome Canary
     .accesskey = n
@@ -49,10 +58,16 @@ import-from-firefox =
 import-from-360se =
     .label = 360 Secure Browser
     .accesskey = 3
+import-from-opera-gx =
+    .label = Opera GX
+    .accesskey = G
 no-migration-sources = Niciun program care conține date cu marcaje, istoric sau parole nu a putut fi găsit.
 import-source-page-title = Importă configurații și date
 import-items-page-title = Elemente pentru importare
 import-items-description = Selectează care elemente să se importe:
+import-permissions-page-title = Acordă permisiuni pentru { -brand-short-name }
+# Do not translate "Safari" (the name of the browser on Apple devices)
+import-safari-permissions-string = macOS are nevoie să permiți { -brand-short-name } în mod explicit să acceseze datele din Safari. Dă clic pe „Continuă”, selectează dosarul „Safari“ din fereastra de dialog de căutare și apoi dă clic pe „Deschide”.
 import-migrating-page-title = Se importă…
 import-migrating-description = Următoarele elemente se importă în prezent…
 import-select-profile-page-title = Selectează un profil
@@ -103,11 +118,11 @@ browser-data-formdata-label =
 # This string should use the same phrase for "logins and passwords" as the
 # label in the main hamburger menu that opens about:logins.
 browser-data-passwords-checkbox =
-    .label = Date de autentificare și parole salvate
+    .label = Credențiale și parole salvate
 # This string should use the same phrase for "logins and passwords" as the
 # label in the main hamburger menu that opens about:logins.
 browser-data-passwords-label =
-    .value = Date de autentificare și parole salvate
+    .value = Credențiale și parole salvate
 browser-data-bookmarks-checkbox =
     .label =
         { $browser ->

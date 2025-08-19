@@ -132,6 +132,50 @@ fxa-adoption-passwords-subtitle = Chraňte svá hesla synchronizací se zaříze
 # Opens Mozilla accounts sign-up page
 fxa-adoption-passwords-primary-button-label = Přihlásit se
 
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = Nepřijďe při přechodu na Windows 11 o vše, co jste si uložili,
+windows-10-eos-sync-urgency-subtitle-1 =
+    { -brand-short-name.case-status ->
+        [with-cases] Synchronizujte nyní záložky, hesla a nastavení { -brand-short-name(case: "gen") } v bezpečí a snadno je obnovte.
+       *[no-cases] Synchronizujte nyní záložky, hesla a nastavení aplikace { -brand-short-name } v bezpečí a snadno je obnovte.
+    }
+windows-10-eos-sync-urgency-title-2 = Loučíte se s Windows 10? Chraňte svá data při přechodu.
+windows-10-eos-sync-urgency-subtitle-2 =
+    { -brand-short-name.case-status ->
+        [with-cases] I když nepoužíváte { -brand-short-name(case: "acc") } denně, synchronizujte, abyste měli záložky a hesla v bezpečí a přístupné.
+       *[no-cases] I když nepoužíváte { -brand-short-name } denně, synchronizujte, abyste měli záložky a hesla v bezpečí a přístupné.
+    }
+windows-10-eos-sync-new-device-title-1 = Neriskujte, že budete v dalším zařízení začínat znovu.
+windows-10-eos-sync-new-device-subtitle-1 =
+    { -brand-short-name.case-status ->
+        [with-cases] Synchronizací si můžete vzít záložky, hesla a preferovaná nastavení { -brand-short-name(case: "acc") }  s sebou, když přecházíte.
+       *[no-cases] Synchronizací si můžete vzít záložky, hesla a preferovaná nastavení aplikace { -brand-short-name } s sebou, když přecházíte.
+    }
+windows-10-eos-sync-new-device-title-2 = Přecházíte na nové zařízení? Neztraťte to důležité.
+windows-10-eos-sync-new-device-subtitle-2 =
+    { -brand-short-name.case-status ->
+        [with-cases] Bez ohledu na to, jak často používáte { -brand-short-name(case: "acc") }, synchronizace chrání vaše záložky, hesla a nastavení.
+       *[no-cases] Bez ohledu na to, jak často používáte aplikaci { -brand-short-name }, synchronizace chrání vaše záložky, hesla a nastavení.
+    }
+windows-10-eos-sync-new-device-primary-label = Synchronizovat
+windows-10-eos-sync-general-title-1 =
+    { -brand-short-name.case-status ->
+        [with-cases] Chraňte { -brand-short-name(case: "acc") }, který jste si vytvořili.
+       *[no-cases] Chraňte aplikaci { -brand-short-name }, kterou jste si vytvořili.
+    }
+windows-10-eos-sync-general-subtitle-1 = Zálohujte a synchronizujte hesla, záložky, nastavení a další data, abyste si uchovali to, na co spoléháte.
+windows-10-eos-sync-general-title-2 = Nyní je vhodná doba na zálohování hesel a záložek.
+windows-10-eos-sync-general-subtitle-2 =
+    { -brand-short-name.case-status ->
+        [with-cases] Synchronizujte nyní a chraňte věci, které svěřujete { -brand-short-name(case: "gen") } — a získejte je kdykoli a kdekoli zpět.
+       *[no-cases] Synchronizujte nyní a chraňte věci, které svěřujete aplikaci { -brand-short-name } — a získejte je kdykoli a kdekoli zpět.
+    }
+windows-10-eos-sync-tour-title-1 = Příliš mnoho panelů? Udělejte si pořádek pomocí skupin panelů.
+windows-10-eos-sync-tour-subtitle-1 = Přetáhněte jeden panel na druhý pro vytvoření skupiny a mějte ve věcech pořádek.
+windows-10-eos-sync-tour-title-2 = Udělejte si pořádek pro Windows 11.
+windows-10-eos-sync-tour-subtitle-2 = Synchronizujte své záložky, hesla a nastavení a zálohujte je před přechodem.
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Zobrazovat názvy panelů v postranní liště

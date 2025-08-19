@@ -61,7 +61,7 @@ cfr-doorhanger-extension-total-users =
        *[many] { $total } карыстальнікаў
     }
 
-## Firefox Accounts Message
+## Mozilla Account messages
 
 cfr-doorhanger-bookmark-fxa-header = Сінхранізуйце свае закладкі ўсюды.
 cfr-doorhanger-bookmark-fxa-body = Выдатная знаходка! Цяпер не заставайцеся без гэтай закладкі на вашых мабільных прыладах. Пачніце працу з { -fxaccount-brand-name }.
@@ -70,6 +70,11 @@ cfr-doorhanger-bookmark-fxa-link-text = Сінхранізаваць закла�
 cfr-doorhanger-bookmark-fxa-close-btn-tooltip =
     .aria-label = Кнопка закрыцця
     .title = Закрыць
+fxa-adoption-addresses-backup-title = Давайце зробім рэзервовую копію вашых захаваных адрасоў
+fxa-adoption-addresses-backup-subtitle = Абараніце свае захаваныя адрасы, сінхранізуючы іх паміж прыладамі з дапамогай шыфравання.
+fxa-adoption-credit-cards-backup-title = Давайце зробім рэзервовую копію вашых спосабаў аплаты
+fxa-adoption-credit-cards-backup-subtitle = Абараніце свае спосабы аплаты, сінхранізуючы іх паміж прыладамі з дапамогай шыфравання.
+fxa-adoption-primary-button-label = Зарэгістравацца
 
 ## Protections panel
 
@@ -346,3 +351,16 @@ multi-cta-fox-doodle-privacy-focused-subtitle =
        *[other] Трымайце пад рукой свой любімы браўзер, арыентаваны на прыватнасць. Усталюйце { -brand-short-name } як ваш прадвызначаны браўзер для адкрыцця спасылак і замацуйце яго на панэлі заданняў.
     }
 multi-cta-fox-doodle-msix-privacy-focused-subtitle = Трымайце пад рукой свой любімы браўзер, арыентаваны на прыватнасць. Усталюйце { -brand-short-name } як ваш прадвызначаны браўзер для адкрыцця спасылак і замацуйце яго ў стартавым меню.
+
+## Windows 10 EoS Sync messages group 1 spotlight
+
+windows-10-eos-sync-spotlight-title = Хутка абновіце з Windows 10?
+windows-10-eos-sync-spotlight-subtitle = Зрабіце рэзервовую копію пароляў і закладак, каб быць гатовымі да выкарыстання на любой прыладзе.
+windows-10-eos-sync-spotlight-primary-label = Зрабіце рэзервовую копію свайго { -brand-short-name }
+
+## Windows 10 EoS Sync messages group 1 toast notification
+
+windows-10-eos-sync-toast-title = Абнаўляецеся да Windows 11? Не губляйце закладкі і паролі.
+windows-10-eos-sync-toast-subtitle = Зрабіце рэзервовую копію сваіх дадзеных, каб { -brand-short-name } быў гатовы да выкарыстання ў любы час, як на гэтым, так і на наступным камп'ютары.
+windows-10-eos-sync-toast-primary-label = Пачаць
+windows-10-eos-sync-toast-secondary-label = Нагадаць пазней

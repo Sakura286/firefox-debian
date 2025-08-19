@@ -141,6 +141,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = פתיחת חלונית הודעות
 urlbar-geolocation-notification-anchor =
     .tooltiptext = פתיחת חלונית בקשת מיקום
+urlbar-localhost-notification-anchor =
+    .tooltiptext = ניהול גישה למכשיר מקומי עבור אתר זה
+urlbar-local-network-notification-anchor =
+    .tooltiptext = ניהול שיתוף הגישה לרשת המקומית שלך עם אתר זה
 urlbar-xr-notification-anchor =
     .tooltiptext = פתיחת חלונית הרשאות למציאות מדומה
 urlbar-storage-access-anchor =
@@ -207,6 +211,9 @@ urlbar-result-menu-show-less-frequently =
     .label = להציג בתדירות נמוכה יותר
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = לא להציג הצעות מזג אוויר
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = פתיחת תפריט
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = תודה על המשוב שלך
@@ -238,6 +245,10 @@ urlbar-search-mode-actions = פעולות
 
 urlbar-geolocation-blocked =
     .tooltiptext = חסמת מפני האתר הזה לגשת לנתוני המיקום שלך.
+urlbar-localhost-blocked =
+    .tooltiptext = חסמת חיבורים למכשיר המקומי עבור אתר זה.
+urlbar-local-network-blocked =
+    .tooltiptext = חסמת חיבורים לרשת המקומית עבור אתר זה.
 urlbar-xr-blocked =
     .tooltiptext = חסמת גישה למכשיר מציאות מדומה עבור אתר זה.
 urlbar-web-notifications-blocked =
@@ -790,6 +801,29 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = ‏{ $provider } · ממומן
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = קבלת נתוני שוק המניות ישירות בשורת החיפוש שלך
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = הצגת עדכונים של שוק המניות ועוד מהשותפים שלנו בעת שיתוף נתוני שאילתות חיפוש עם { -vendor-short-name }. <a data-l10n-name="learn-more-link">מידע נוסף</a>
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = הצגת הצעות
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = לא כעת
+urlbar-result-realtime-opt-in-dismiss = סגירה
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = לא להציג הצעות אלו
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = לא להציג הצעות שוק מניות
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = תודה על המשוב שלך. לא יוצגו עוד הצעות לשוק מניות.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = תודה על המשוב שלך. לא יוצגו עוד הצעות אלו.
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -823,6 +857,8 @@ urlbar-searchmode-default =
 urlbar-searchmode-popup-description = הפעם לחפש באמצעות:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = הגדרות חיפוש
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = חדש
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1150,6 +1186,10 @@ tabs-toolbar-list-all-tabs =
     .label = רשימת כל הלשוניות
     .tooltiptext = רשימת כל הלשוניות
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = ניתן לשחרר לשונית כאן כדי לנעוץ אותה
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
@@ -1324,3 +1364,136 @@ onboarding-checklist-button-label = סיום ההגדרה
 onboarding-aw-finish-setup-button =
     .label = סיום ההגדרה
     .tooltiptext = סיום הגדרת { -brand-short-name }
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = הגנת מעקב מתקדמת פעילה
+trustpanel-etp-label-disabled = הגנת מעקב מתקדמת כבויה
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = הגנת מעקב מתקדמת: פעילה עבור { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = הגנת מעקב מתקדמת: כבויה עבור { $host }
+trustpanel-etp-description-enabled = אם משהו נראה שבור באתר הזה, ניתן לנסות לכבות את ההגנות.
+trustpanel-etp-description-disabled = ‏{ -brand-product-name } חושב שחברות צריכות לעקוב אחריך פחות. אנו חוסמים כמה שיותר רכיבי מעקב כשההגנות פעילות.
+trustpanel-connection-label-secure = החיבור מאובטח
+trustpanel-connection-label-insecure = החיבור אינו מאובטח
+trustpanel-header-enabled = ‏{ -brand-product-name } עומד על המשמר
+trustpanel-description-enabled = ההגנות פעילות. אם נזהה משהו חריג, נודיע לך
+trustpanel-header-disabled = כיבית את ההגנות
+trustpanel-description-disabled = ההגנות של { -brand-product-name } מושבתות כרגע. אנו מציעים להפעיל מחדש את ההגנות.
+trustpanel-clear-cookies-button = ניקוי עוגיות ונתוני אתרים
+trustpanel-privacy-link = הגדרות פרטיות
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = ניקוי עוגיות ונתוני אתר עבור { $host }
+trustpanel-clear-cookies-description = הסרת עוגיות ונתוני אתרים עשויה לנתק את החשבון שלך מאתרים ולרוקן עגלות קניות.
+trustpanel-clear-cookies-subview-button-clear = ניקוי
+trustpanel-clear-cookies-subview-button-cancel = ביטול
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = הגנות חיבור עבור { $host }
+trustpanel-connection-secure = התחברת לאתר זה באופן מאובטח.
+trustpanel-connection-not-secure = החיבור שלך לאתר זה אינו מאובטח.
+trustpanel-siteinformation-morelink = פרטי אתר נוספים
+trustpanel-blocker-see-all = צפייה בהכל
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = הגנות מעקב עבור { $host }
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header =
+    { $count ->
+        [one] רכיב מעקב <span>אחד</span> חסום באתר זה
+       *[other] <span>{ $count }</span> רכיבי מעקב חסומים באתר זה
+    }
+trustpanel-blocker-description = ‏{ -brand-product-name } חושב שחברות צריכות לעקוב אחריך פחות. אז אנחנו חוסמים כמה שניתן.
+trustpanel-blocked-header = ‏{ -brand-product-name } חסם את הפריטים הבאים עבורך:
+trustpanel-tracking-header = ‏{ -brand-product-name } איפשר את הפריטים הבאים כדי שהאתרים לא יישברו:
+trustpanel-tracking-description = ללא רכיבי מעקב, ייתכן שחלק מהכפתורים, הטפסים ושדות ההתחברות לא יפעלו.
+trustpanel-insecure-section-header = החיבור שלך אינו מאובטח
+trustpanel-insecure-description = הנתונים הנשלחים לאתר זה אינם מוצפנים. גורם מצד שלישי יכול לצפות, לגנוב או לשנות אותו בזמן שהוא מועבר ברשת.
+trustpanel-list-label-tracking-cookies =
+    { $count ->
+        [one] עוגיית מעקב אחת חוצה אתרים
+       *[other] { $count } עוגיות מעקב חוצות אתרים
+    }
+trustpanel-list-label-tracking-content = תוכן מעקב
+trustpanel-list-label-fingerprinter =
+    { $count ->
+        [one] רכיב זהות דיגיטלית אחד
+       *[other] { $count } רכיבי זהות דיגיטלית
+    }
+trustpanel-list-label-social-tracking =
+    { $count ->
+        [one] רכיב מעקב אחד של מדיה חברתית
+       *[other] { $count } רכיבי מעקב של מדיה חברתית
+    }
+trustpanel-list-label-cryptominer =
+    { $count ->
+        [one] כורה מטבעות דיגיטליים אחד
+       *[other] { $count } כורי מטבעות דיגיטליים
+    }
+trustpanel-social-tracking-blocking-tab-header =
+    { $count ->
+        [one] ‏{ -brand-product-name } חסם רכיב מעקב אחד של מדיה חברתית
+       *[other] ‏{ -brand-product-name } חסם { $count } רכיבי מעקב של מדיה חברתית
+    }
+trustpanel-social-tracking-not-blocking-tab-header =
+    { $count ->
+        [one] ‏{ -brand-product-name } איפשר רכיב מעקב אחד של מדיה חברתית
+       *[other] ‏{ -brand-product-name } איפשר { $count } רכיבי מעקב של מדיה חברתית
+    }
+trustpanel-social-tracking-tab-list-header = האתרים האלה מנסים לעקוב אחריך:
+trustpanel-tracking-cookies-blocking-tab-header =
+    { $count ->
+        [one] ‏{ -brand-product-name } חסם עוגיית מעקב אחת חוצה אתרים
+       *[other] ‏{ -brand-product-name } חסם { $count } עוגיות מעקב חוצות אתרים
+    }
+trustpanel-tracking-cookies-not-blocking-tab-header =
+    { $count ->
+        [one] ‏{ -brand-product-name } איפשר עוגיית מעקב אחת חוצה אתרים
+       *[other] ‏{ -brand-product-name } איפשר { $count } עוגיות מעקב חוצות אתרים
+    }
+trustpanel-tracking-cookies-tab-list-header = האתרים האלה מנסים לעקוב אחריך:
+trustpanel-tracking-content-blocking-tab-header =
+    { $count ->
+        [one] ‏{ -brand-product-name } חסם רכיב מעקב אחד
+       *[other] ‏{ -brand-product-name } חסם { $count } רכיבי מעקב
+    }
+trustpanel-tracking-content-not-blocking-tab-header =
+    { $count ->
+        [one] ‏{ -brand-product-name } איפשר רכיב מעקב אחד
+       *[other] ‏{ -brand-product-name } איפשר { $count } רכיבי מעקב
+    }
+trustpanel-tracking-content-tab-list-header = האתרים האלה מנסים לעקוב אחריך:
+trustpanel-fingerprinter-blocking-tab-header =
+    { $count ->
+        [one] ‏{ -brand-product-name } חסם רכיב זהות דיגיטלית אחד
+       *[other] ‏{ -brand-product-name } חסם { $count } רכיבי זהות דיגיטלית
+    }
+trustpanel-fingerprinter-not-blocking-tab-header =
+    { $count ->
+        [one] ‏{ -brand-product-name } איפשר רכיב זהות דיגיטלית אחד
+       *[other] ‏{ -brand-product-name } איפשר { $count } רכיבי זהות דיגיטלית
+    }
+trustpanel-fingerprinter-list-header = האתרים האלה מנסים לקחת את טביעת האצבע הדיגיטלית שלך:
+trustpanel-cryptominer-blocking-tab-header =
+    { $count ->
+        [one] ‏{ -brand-product-name } חסם כורה מטבעות דיגיטליים אחד
+       *[other] ‏{ -brand-product-name } חסם { $count } כורי מטבעות דיגיטליים
+    }
+trustpanel-cryptominer-not-blocking-tab-header =
+    { $count ->
+        [one] ‏{ -brand-product-name } איפשר כורה מטבעות דיגיטליים אחד
+       *[other] ‏{ -brand-product-name } איפשר { $count } כורי מטבעות דיגיטליים
+    }
+trustpanel-cryptominer-tab-list-header = האתרים האלה מנסים לכרות מטבעות דיגיטליים:

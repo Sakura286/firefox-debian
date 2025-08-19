@@ -141,6 +141,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = Abrir painel de mensagens
 urlbar-geolocation-notification-anchor =
     .tooltiptext = Abrir painel de requisição de localização
+urlbar-localhost-notification-anchor =
+    .tooltiptext = Gerenciar o acesso local deste site ao dispositivo
+urlbar-local-network-notification-anchor =
+    .tooltiptext = Gerenciar o compartilhamento do seu acesso à rede local com este site
 urlbar-xr-notification-anchor =
     .tooltiptext = Abrir painel de permissão de realidade virtual
 urlbar-storage-access-anchor =
@@ -207,6 +211,9 @@ urlbar-result-menu-show-less-frequently =
     .label = Mostrar com menos frequência
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = Não mostrar sugestões meteorológicas
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Abrir menu
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Obrigado por sua opinião
@@ -238,6 +245,10 @@ urlbar-search-mode-actions = Ações
 
 urlbar-geolocation-blocked =
     .tooltiptext = Você bloqueou informações de localização neste site.
+urlbar-localhost-blocked =
+    .tooltiptext = Você bloqueou conexões locais de dispositivos neste site.
+urlbar-local-network-blocked =
+    .tooltiptext = Você bloqueou conexões de rede local neste site.
 urlbar-xr-blocked =
     .tooltiptext = Você bloqueou o acesso do dispositivo de realidade virtual a este site.
 urlbar-web-notifications-blocked =
@@ -790,6 +801,29 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · Patrocinado
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = Obtenha dados do mercado de ações diretamente na barra de pesquisa
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = Mostrar novidades do mercado financeiro e muito mais de nossos parceiros ao compartilhar dados de consultas de pesquisa com a { -vendor-short-name }. <a data-l10n-name="learn-more-link">Saiba mais</a>
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Mostrar sugestões
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Agora não
+urlbar-result-realtime-opt-in-dismiss = Descartar
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = Não mostrar essas sugestões
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = Não mostrar sugestões do mercado financeiro
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = Obrigado por sua opinião. Não irá mais aparecer sugestões do mercado financeiro.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = Obrigado por sua opinião. Não irá mais aparecer essas sugestões.
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -823,6 +857,8 @@ urlbar-searchmode-default =
 urlbar-searchmode-popup-description = Desta vez, pesquisar com:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Configurações de pesquisa
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Novidade
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1150,6 +1186,10 @@ tabs-toolbar-list-all-tabs =
     .label = Listar todas as abas
     .tooltiptext = Listar todas as abas
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = Arraste e solte a aba aqui para fixar
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
@@ -1320,3 +1360,136 @@ onboarding-checklist-button-label = Concluir a configuração
 onboarding-aw-finish-setup-button =
     .label = Concluir configuração
     .tooltiptext = Concluir a configuração do { -brand-short-name }
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = A proteção aprimorada contra rastreamento está ativada
+trustpanel-etp-label-disabled = A proteção aprimorada contra rastreamento está desativada
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = Proteção aprimorada contra rastreamento: Ativada em { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = Proteção aprimorada contra rastreamento: Desativada em { $host }
+trustpanel-etp-description-enabled = Se algo parecer não funcionar neste site, experimente desativar proteções.
+trustpanel-etp-description-disabled = O { -brand-product-name } acha que as empresas devem te seguir menos. Bloqueamos o máximo possivel de rastreadores quando você ativa as proteções.
+trustpanel-connection-label-secure = Conexão segura
+trustpanel-connection-label-insecure = Conexão não segura
+trustpanel-header-enabled = O { -brand-product-name } está em guarda
+trustpanel-description-enabled = Você está protegido. Se detectarmos algo, te avisaremos.
+trustpanel-header-disabled = Você desativou proteções
+trustpanel-description-disabled = O { -brand-product-name } não está te protegendo. Sugerimos reativar as proteções.
+trustpanel-clear-cookies-button = Limpar cookies e dados do site
+trustpanel-privacy-link = Configurações de privacidade
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = Limpar cookies e dados de sites de { $host }
+trustpanel-clear-cookies-description = Remover cookies e dados de sites pode desconectar você de contas de sites e limpar carrinhos de compras.
+trustpanel-clear-cookies-subview-button-clear = Limpar
+trustpanel-clear-cookies-subview-button-cancel = Cancelar
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = Proteções de conexão de { $host }
+trustpanel-connection-secure = Você está conectado com segurança a este site.
+trustpanel-connection-not-secure = Você não está conectado com segurança a este site.
+trustpanel-siteinformation-morelink = Mais informações do site
+trustpanel-blocker-see-all = Ver tudo
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = Proteções contra rastreamento em { $host }
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header =
+    { $count ->
+        [one] <span>{ $count }</span> rastreador bloqueado neste site
+       *[other] <span>{ $count }</span> rastreadores bloqueados neste site
+    }
+trustpanel-blocker-description = O { -brand-product-name } acha que as empresas devem te seguir menos. Por isso, bloqueamos o máximo que podemos.
+trustpanel-blocked-header = O { -brand-product-name } bloqueou o seguinte para você:
+trustpanel-tracking-header = O { -brand-product-name } permite o seguinte para não atrapalhar sites:
+trustpanel-tracking-description = Sem rastreadores, alguns botões, formulários e campos de acesso a contas podem não funcionar.
+trustpanel-insecure-section-header = Sua conexão não é segura
+trustpanel-insecure-description = Os dados que você envia para este site não são criptografados. Podem ser vistos, roubados ou alterados.
+trustpanel-list-label-tracking-cookies =
+    { $count ->
+        [one] { $count } cookie de rastreamento entre sites
+       *[other] { $count } cookies de rastreamento entre sites
+    }
+trustpanel-list-label-tracking-content = Conteúdo com rastreamento
+trustpanel-list-label-fingerprinter =
+    { $count ->
+        [one] { $count } rastreador de identidade digital
+       *[other] { $count } rastreadores de identidade digital
+    }
+trustpanel-list-label-social-tracking =
+    { $count ->
+        [one] { $count } rastreador de mídias sociais
+       *[other] { $count } rastreadores de mídias sociais
+    }
+trustpanel-list-label-cryptominer =
+    { $count ->
+        [one] { $count } criptominerador
+       *[other] { $count } criptomineradores
+    }
+trustpanel-social-tracking-blocking-tab-header =
+    { $count ->
+        [one] O { -brand-product-name } bloqueou { $count } rastreador de mídias sociais
+       *[other] O { -brand-product-name } bloqueou { $count } rastreadores de mídias sociais
+    }
+trustpanel-social-tracking-not-blocking-tab-header =
+    { $count ->
+        [one] O { -brand-product-name } permitiu { $count } rastreador de mídias sociais
+       *[other] O { -brand-product-name } permitiu { $count } rastreadores de mídias sociais
+    }
+trustpanel-social-tracking-tab-list-header = Estes sites estão tentando rastrear você:
+trustpanel-tracking-cookies-blocking-tab-header =
+    { $count ->
+        [one] O { -brand-product-name } bloqueou { $count } cookie de rastreamento entre sites
+       *[other] O { -brand-product-name } bloqueou { $count } cookies de rastreamento entre sites
+    }
+trustpanel-tracking-cookies-not-blocking-tab-header =
+    { $count ->
+        [one] O { -brand-product-name } permitiu { $count } cookie de rastreamento entre sites
+       *[other] O { -brand-product-name } permitiu { $count } cookies de rastreamento entre sites
+    }
+trustpanel-tracking-cookies-tab-list-header = Estes sites estão tentando rastrear você:
+trustpanel-tracking-content-blocking-tab-header =
+    { $count ->
+        [one] O { -brand-product-name } bloqueou { $count } rastreador
+       *[other] O { -brand-product-name } bloqueou { $count } rastreadores
+    }
+trustpanel-tracking-content-not-blocking-tab-header =
+    { $count ->
+        [one] O { -brand-product-name } permitiu { $count } rastreador
+       *[other] O { -brand-product-name } permitiu { $count } rastreadores
+    }
+trustpanel-tracking-content-tab-list-header = Estes sites estão tentando rastrear você:
+trustpanel-fingerprinter-blocking-tab-header =
+    { $count ->
+        [one] O { -brand-product-name } bloqueou { $count } rastreador de identidade digital
+       *[other] O { -brand-product-name } bloqueou { $count } rastreadores de identidade digital
+    }
+trustpanel-fingerprinter-not-blocking-tab-header =
+    { $count ->
+        [one] O { -brand-product-name } permitiu { $count } rastreador de identidade digital
+       *[other] O { -brand-product-name } permitiu { $count } rastreadores de identidade digital
+    }
+trustpanel-fingerprinter-list-header = Estes sites estão tentando rastrear sua identidade digital:
+trustpanel-cryptominer-blocking-tab-header =
+    { $count ->
+        [one] O { -brand-product-name } bloqueou { $count } criptominerador
+       *[other] O { -brand-product-name } bloqueou { $count } criptomineradores
+    }
+trustpanel-cryptominer-not-blocking-tab-header =
+    { $count ->
+        [one] O { -brand-product-name } permitiu { $count } criptominerador
+       *[other] O { -brand-product-name } permitiu { $count } criptomineradores
+    }
+trustpanel-cryptominer-tab-list-header = Estes sites estão tentando criptominerar:

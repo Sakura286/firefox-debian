@@ -59,7 +59,7 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } usuarios
     }
 
-## Firefox Accounts Message
+## Mozilla Account messages
 
 cfr-doorhanger-bookmark-fxa-header = Sincroniza tus marcadores en cualquier lugar.
 cfr-doorhanger-bookmark-fxa-body = ¡Gran hallazgo! Ahora no se quedes sin este marcador en tus dispositivos móviles. Empieza con una { -fxaccount-brand-name }.
@@ -68,6 +68,10 @@ cfr-doorhanger-bookmark-fxa-link-text = Sincronizar marcadores ahora…
 cfr-doorhanger-bookmark-fxa-close-btn-tooltip =
     .aria-label = Botón de cierre
     .title = Cerrar
+fxa-adoption-addresses-backup-title = Hagamos una copia de seguridad de tus direcciones guardadas
+fxa-adoption-addresses-backup-subtitle = Protege tus direcciones guardadas sincronizándolas con tus dispositivos cifradas.
+fxa-adoption-credit-cards-backup-title = Respaldemos tus métodos de pago
+fxa-adoption-primary-button-label = Registrarse
 
 ## Protections panel
 
@@ -343,3 +347,16 @@ multi-cta-fox-doodle-privacy-focused-subtitle =
        *[other] Mantén tu navegador preferido centrado en la privacidad a un solo clic de distancia. Configura { -brand-short-name } como tu navegador predeterminado para abrir enlaces y fíjalo a tu barra de tareas.
     }
 multi-cta-fox-doodle-msix-privacy-focused-subtitle = Mantén tu navegador preferido centrado en la privacidad a un solo clic de distancia. Configura { -brand-short-name } como tu navegador predeterminado para abrir enlaces y fíjalo a tu menú inicio.
+
+## Windows 10 EoS Sync messages group 1 spotlight
+
+windows-10-eos-sync-spotlight-title = ¿Actualizarás desde Windows 10 pronto?
+windows-10-eos-sync-spotlight-subtitle = Haz una copia de seguridad de tus contraseñas y marcadores para tener todo listo y dar el salto a cualquier dispositivo.
+windows-10-eos-sync-spotlight-primary-label = Respalda tu { -brand-short-name }
+
+## Windows 10 EoS Sync messages group 1 toast notification
+
+windows-10-eos-sync-toast-title = ¿Actualizando a Windows 11? No pierdas tus marcadores ni contraseñas.
+windows-10-eos-sync-toast-subtitle = Haz una copia de seguridad de tus datos para que { -brand-short-name } esté listo para ser usado en cualquier momento, en este PC o en el siguiente.
+windows-10-eos-sync-toast-primary-label = Empezar
+windows-10-eos-sync-toast-secondary-label = Recordarme más tarde

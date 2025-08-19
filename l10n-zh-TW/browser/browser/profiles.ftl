@@ -45,6 +45,8 @@ avatar-selector-save-button =
     .label = 儲存
 avatar-selector-upload-file = 上傳檔案
 avatar-selector-drag-file = 或將檔案拖曳至此處
+avatar-selector-add-image = 新增圖片
+avatar-selector-crop = 裁切
 edit-profile-page-no-name = 為此設定檔命名，方便之後尋找，可以隨時再更名。
 edit-profile-page-duplicate-name = 已有這個名稱的設定檔，請改用其他名稱。
 edit-profile-page-profile-saved = 已儲存
@@ -114,22 +116,109 @@ book-avatar-alt =
     .alt = 書本
 briefcase-avatar-alt =
     .alt = 公事包
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = 畫布
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-alt =
+    .alt = 手作
 flower-avatar-alt =
     .alt = 花朵
+folder-avatar-alt =
+    .alt = 資料夾
+hammer-avatar-alt =
+    .alt = 榔頭
 heart-avatar-alt =
     .alt = 愛心
+heart-rate-avatar-alt =
+    .alt = 心律
+history-avatar-alt =
+    .alt = 歷史
+leaf-avatar-alt =
+    .alt = 葉子
+lightbulb-avatar-alt =
+    .alt = 燈泡
+makeup-avatar-alt =
+    .alt = 彩妝
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = 簡訊
+musical-note-avatar-alt =
+    .alt = 音符
+palette-avatar-alt =
+    .alt = 調色盤：
+paw-print-avatar-alt =
+    .alt = 掌印
+plane-avatar-alt =
+    .alt = 飛機
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = 禮物
 shopping-avatar-alt =
     .alt = 購物車
+soccer-avatar-alt =
+    .alt = 足球
+sparkle-single-avatar-alt =
+    .alt = 火花
 star-avatar-alt =
     .alt = 星星
+video-game-controller-avatar-alt =
+    .alt = 遊戲手把
 custom-avatar-alt =
     .alt = 自訂大頭照
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = 預設最愛圖示
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = 鑽石
+barbell-avatar-alt =
+    .alt = 槓鈴
+bike-avatar-alt =
+    .alt = 單車
 
 ## Labels for default avatar icons
 
 book-avatar = 書本
 briefcase-avatar = 公事包
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = 畫布
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar = 手作
+custom-avatar = 自訂大頭照
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = 預設最愛圖示
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = 鑽石
 flower-avatar = 花朵
+folder-avatar = 資料夾
+hammer-avatar = 榔頭
 heart-avatar = 愛心
+heart-rate-avatar = 心律
+history-avatar = 歷史
+leaf-avatar = 葉子
+lightbulb-avatar = 燈泡
+makeup-avatar = 彩妝
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = 簡訊
+musical-note-avatar = 音符
+palette-avatar = 調色盤
+paw-print-avatar = 掌印
+plane-avatar = 飛機
+# Present refers to a gift box, not the current time period
+present-avatar = 禮物
 shopping-avatar = 購物車
+soccer-avatar = 足球
+sparkle-single-avatar = 火花
 star-avatar = 星星
+video-game-controller-avatar = 遊戲手把
+custom-avatar-crop-back-button =
+    .aria-label = 上一頁
+custom-avatar-crop-view =
+    .aria-label = 裁切圖片畫面
+custom-avatar-crop-area =
+    .aria-label = 調整裁切區域
+custom-avatar-drag-handle =
+    .aria-label = 調整裁切大小
+barbell-avatar = 槓鈴
+bike-avatar = 單車

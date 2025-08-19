@@ -112,6 +112,26 @@ fxa-adoption-passwords-subtitle = Protege tus contraseñas sincronizándolas con
 # Opens Mozilla accounts sign-up page
 fxa-adoption-passwords-primary-button-label = Registrarse
 
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = No pierdas todo lo que hayas guardado al migrar a Windows 11.
+windows-10-eos-sync-urgency-subtitle-1 = Sincroniza ahora para mantener tus marcadores, contraseñas y ajustes de { -brand-short-name } seguros y fáciles de restaurar.
+windows-10-eos-sync-urgency-title-2 = ¿Te despides de Windows 10? Protege tus datos al cambiar.
+windows-10-eos-sync-urgency-subtitle-2 = Incluso si no usas { -brand-short-name } a diario, sincroniza para mantener los marcadores y las contraseñas seguros y accesibles.
+windows-10-eos-sync-new-device-title-1 = No te arriesgues a empezar de nuevo en tu próximo dispositivo.
+windows-10-eos-sync-new-device-subtitle-1 = Sincroniza para llevar contigo tus marcadores, contraseñas y configuraciones preferidas de { -brand-short-name } cuando te mudes.
+windows-10-eos-sync-new-device-title-2 = ¿Te cambias de dispositivo? No pierdas lo que importa.
+windows-10-eos-sync-new-device-subtitle-2 = No importa con qué frecuencia uses { -brand-short-name }, la sincronización protege tus marcadores, contraseñas y ajustes.
+windows-10-eos-sync-new-device-primary-label = Sincronizar ahora
+windows-10-eos-sync-general-title-1 = Protege el { -brand-short-name } que has hecho tuyo.
+windows-10-eos-sync-general-subtitle-1 = Realiza copias de seguridad y sincroniza tus contraseñas, marcadores, ajustes y otros datos para preservar aquello que valoras.
+windows-10-eos-sync-general-title-2 = Ahora es un buen momento para hacer una copia de seguridad de tus contraseñas y marcadores.
+windows-10-eos-sync-general-subtitle-2 = Sincroniza ahora para proteger las cosas que confías a { -brand-short-name } y recupéralas en cualquier lugar y momento.
+windows-10-eos-sync-tour-title-1 = ¿Demasiadas pestañas? Ordénalas con grupos de pestañas.
+windows-10-eos-sync-tour-subtitle-1 = Arrastra una pestaña sobre otra para crear un grupo y mantener las cosas organizadas.
+windows-10-eos-sync-tour-title-2 = Organízate para Windows 11.
+windows-10-eos-sync-tour-subtitle-2 = Sincroniza tus marcadores, contraseñas y ajustes para hacer una copia de seguridad de ellos antes de cambiar.
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Mostrar títulos de pestañas en la barra lateral

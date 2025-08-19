@@ -141,6 +141,8 @@ urlbar-default-notification-anchor =
     .tooltiptext = Buka panel pesan
 urlbar-geolocation-notification-anchor =
     .tooltiptext = Buka panel permintaan lokasi
+urlbar-localhost-notification-anchor =
+    .tooltiptext = Kelola akses perangkat lokal untuk situs ini
 urlbar-xr-notification-anchor =
     .tooltiptext = Buka panel perizinan realitas virtual
 urlbar-storage-access-anchor =
@@ -207,6 +209,9 @@ urlbar-result-menu-show-less-frequently =
     .label = Tampilkan lebih jarang
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = Jangan tampilkan saran cuaca
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Buka menu
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Terima kasih atas masukan Anda
@@ -238,6 +243,8 @@ urlbar-search-mode-actions = Aksi
 
 urlbar-geolocation-blocked =
     .tooltiptext = Anda telah memblokir informasi lokasi untuk situs web ini.
+urlbar-localhost-blocked =
+    .tooltiptext = Anda telah memblokir sambungan perangkat lokal untuk situs web ini.
 urlbar-xr-blocked =
     .tooltiptext = Anda telah memblokir akses perangkat realitas virtual untuk situs web ini.
 urlbar-web-notifications-blocked =
@@ -363,6 +370,7 @@ quickactions-downloads2 = Tampilkan unduhan
 quickactions-cmd-downloads = unduhan
 # Opens about:addons page in the extensions section
 quickactions-extensions = Kelola ekstensi
+quickactions-cmd-extensions2 = ekstensi, pengaya
 quickactions-cmd-extensions = ekstensi
 # Opens Firefox View
 quickactions-firefoxview = Buka { -firefoxview-brand-name }
@@ -387,6 +395,7 @@ quickactions-print2 = Cetak halaman
 quickactions-cmd-print = cetak
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Simpan laman sebagai PDF
+quickactions-cmd-savepdf2 = pdf, simpan halaman
 quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Buka jendela pribadi
@@ -403,9 +412,15 @@ quickactions-cmd-screenshot2 = tangkapan layar, ambil tangkapan layar
 quickactions-cmd-screenshot = tangkapan layar
 # Opens about:preferences
 quickactions-settings2 = Kelola pengaturan
+# "manage" should match the corresponding command, which is “Manage settings” in English.
+quickactions-cmd-settings2 = pengaturan, preferensi, opsi, kelola
 quickactions-cmd-settings = pengaturan, preferensi, pilihan
 # Opens about:addons page in the themes section
 quickactions-themes = Kelola tema
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-themes2 = tema, pengaya
 quickactions-cmd-themes = tema;themes;
 # Opens a SUMO article explaining how to update the browser
 quickactions-update = Perbarui { -brand-short-name }
@@ -603,6 +618,10 @@ urlbar-search-mode-indicator-close =
 # engine is unknown.
 urlbar-placeholder =
     .placeholder = Cari atau masukkan alamat
+# This placeholder is used when not in search mode and searching in the urlbar
+# is disabled via the keyword.enabled pref.
+urlbar-placeholder-keyword-disabled =
+    .placeholder = Masukkan alamat
 # This placeholder is used in search mode with search engines that search the
 # entire web.
 # Variables
@@ -682,6 +701,8 @@ urlbar-result-action-visit = Kunjungi
 # Variables
 # $container (String): the name of the target container
 urlbar-result-action-switch-tab-with-container = Pindah ke Tab · <span>{ $container }</span>
+# Used when the target tab is in a tab group that doesn't have a label.
+urlbar-result-action-tab-group-unnamed = Grup tanpa nama
 # Allows the user to visit a URL that was previously copied to the clipboard.
 urlbar-result-action-visit-from-clipboard = Kunjungi dari papan klip
 # Directs a user to press the Tab key to perform a search with the specified
@@ -730,6 +751,46 @@ urlbar-result-action-calculator-result-3 = = { NUMBER($result, useGrouping: "fal
 # Variables
 #  $result (String): the string representation for a formula result
 urlbar-result-action-calculator-result-decimal = = { NUMBER($result, maximumSignificantDigits: 9) }
+# The title of a weather suggestion in the urlbar. The temperature and unit
+# substring should be inside a <strong> tag. If the temperature and unit are not
+# adjacent in the localization, it's OK to include only the temperature in the
+# tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+#   $region (String) - The name of the city's region or country. Depending on
+#       the user's location in relation to the city, this may be the name or
+#       abbreviation of one of the city's administrative divisions like a
+#       province or state, or it may be the name of the city's country.
+urlbar-result-weather-title = <strong>{ $temperature }°{ $unit }</strong> di { $city }, { $region }
+# The title of a weather suggestion in the urlbar including a region and
+# country. The temperature and unit substring should be inside a <strong> tag.
+# If the temperature and unit are not adjacent in the localization, it's OK to
+# include only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+#   $region (String) - The name or abbreviation of one of the city's
+#       administrative divisions like a province or state.
+#   $country (String) - The name of the city's country.
+urlbar-result-weather-title-with-country = <strong>{ $temperature }°{ $unit }</strong> di { $city }, { $region }, { $country }
+# The title of a weather suggestion in the urlbar only including the city. The
+# temperature and unit substring should be inside a <strong> tag. If the
+# temperature and unit are not adjacent in the localization, it's OK to include
+# only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</strong> di { $city }
+# Shows the name of the provider of weather data in a weather suggestion in the
+# urlbar.
+# Variables:
+#   $provider (String) - The name of the weather-data provider. It will be the
+#       name of a company, organization, or service.
+urlbar-result-weather-provider-sponsored = { $provider } · Disponsori
 
 ## Strings used for buttons in the urlbar
 
@@ -757,11 +818,15 @@ urlbar-searchmode-actions =
     .label = Aksi
 urlbar-searchmode-exit-button =
     .tooltiptext = Tutup
+urlbar-searchmode-default =
+    .tooltiptext = Mesin pencari baku
 # Label shown on the top of Searchmode Switcher popup. After this label, the
 # available search engines will be listed.
 urlbar-searchmode-popup-description = Kali ini, cari dengan:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Setelan Pencarian
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Baru
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -812,6 +877,9 @@ urlbar-group-recent-searches =
 #  $engine (String): the name of the search engine providing the trending suggestions
 urlbar-group-trending =
     .label = Ngetren di { $engine }
+# Label shown above sponsored suggestions in the urlbar results.
+urlbar-group-sponsored =
+    .label = Disponsori
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = Jangan tampilkan penelusuran ngetren
@@ -1058,6 +1126,8 @@ navbar-accessible =
     .aria-label = Navigasi
 navbar-downloads =
     .label = Unduhan
+navbar-overflow-2 =
+    .tooltiptext = Alat lainnya
 navbar-overflow =
     .tooltiptext = Alat lainnya…
 # Variables:
@@ -1083,6 +1153,10 @@ tabs-toolbar-new-tab =
 tabs-toolbar-list-all-tabs =
     .label = Daftar tab
     .tooltiptext = Daftar tab
+
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = Jatuhkan tab di sini untuk menyematkan
 
 ## Infobar shown at startup to suggest session-restore
 
@@ -1186,6 +1260,10 @@ popup-notification-addon-install-unsigned =
     .value = (Belum Diverifikasi)
 popup-notification-xpinstall-prompt-learn-more = Pelajari lebih lanjut tentang memasang pengaya dengan aman
 popup-notification-xpinstall-prompt-block-url = Lihat detail
+# Note: Access key is set to p to match "private" in the corresponding localized label.
+popup-notification-addon-privatebrowsing-checkbox2 =
+    .label = Izinkan ekstensi berjalan di jendela pribadi
+    .accesskey = p
 
 ## Pop-up warning
 
@@ -1232,6 +1310,3 @@ file-picker-crashed-save-nowhere = Dialog berkas Windows mogok. Tidak ada folder
 file-picker-crashed-show-in-folder =
     .label = Tampilkan di Folder
     .accessKey = F
-
-## Onboarding Finish Setup checklist
-

@@ -29,6 +29,7 @@ about-logging-no-log-modules = არცერთი
 about-logging-no-log-file = არცერთი
 about-logging-logging-preset-selector-text = აღრიცხვის მზა პარამეტრები:
 about-logging-with-profiler-stacks-checkbox = წყების მონაცემების დართვა აღრიცხვის შეტყობინებებისთვის
+about-logging-with-javascript-tracing-checkbox = JavaScript-გამომვლენი
 about-logging-menu =
     .title = გაფართოებული პარამეტრები
 
@@ -52,6 +53,8 @@ about-logging-preset-webcodecs-label = WebCodecs
 about-logging-preset-webcodecs-description = აღრიცხვის მოდულები ხარვეზების გამოსავლენად, რომლითაც შეიძლება იყოს წარმოდგენილი WebCodecs ხმის/ვიდეოს გამშიფრავები და დამშიფრავები, აგრეთვე გამოსახულების გამშიფრავებიც.
 about-logging-preset-ml-label = მანქანური სწავლება
 about-logging-preset-ml-description = აღრიცხვის მოდულები მანქანური სწავლების ხარვეზების გამოსავლენად
+about-logging-preset-web-compat-label = ვებთავსებადობა
+about-logging-preset-web-compat-description = აღრიცხვის მოდულები ვებთავსებადობის ხარვეზების გამოსავლენად
 about-logging-preset-webgpu-label = WebGPU
 about-logging-preset-webgpu-description = მოდულების აღრიცხვა WebGPU-ის ხარვეზების გამოსავლენად
 about-logging-preset-gfx-label = გრაფიკა

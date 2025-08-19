@@ -397,6 +397,8 @@ onboarding-many-tabs-title = Сіздің беттеріңіз, сіздің ж�
 onboarding-many-tabs-subtitle = Көптеген беттерді ашық ұстап отырсыз ба? Оңтайлы көрініс үшін бүйір панелі беттерін қолданып көріңіз. Немесе оны жоғарғы жағындағы беттермен классикалық күйде сақтаңыз. Кез келген уақытта ауысыңыз.
 # Setup screen for vertical tabs - focused variation
 onboarding-focused-tabs-title = Беттер жаймасын таңдаңыз
+# Setup screen for vertical tabs - subtitle for focused variation
+onboarding-focused-tabs-subtitle = Назарды сақтауға көмектесетін ықшам көрініс үшін беттерді бүйірге орналастырып көріңіз. Немесе классикалық жоғарыдағы орналасуды таңдаңыз. Қалаған кезіңізде ауыстыруға болады.
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
 onboarding-new-vertical-tabs-label = Беттер бүйір жақта
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
@@ -443,19 +445,30 @@ onboarding-checklist-sign-up = Тіркеліңіз немесе тіркелг�
 
 ## Tab Groups feature onboarding strings
 
+tab-groups-onboarding-feature-callout-title = Артық шашыраңқылықты азайтып, зейінді арттыру үшін беттер топтарын қолданып көріңіз.
+tab-groups-onboarding-feature-callout-subtitle = Алғашқы беттер тобыңызды жасау үшін бір бетті екіншісінің үстіне сүйреп апарыңыз, осылайша ретпен ұйымдастыра аласыз.
+tab-groups-onboarding-create-group-no-alltabs-button-title = Топтарыңызды адрестік жолақтан іздеу арқылы табыңыз.
+tab-groups-onboarding-saved-groups-title-2 = Беттер тобын жапқан кезде, оны кез келген уақытта осы жерден қайта аша аласыз.
+tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Жабылған топтарыңызды адрестік жолақтан іздеу арқылы табыңыз.
 tab-groups-onboarding-session-restore-title = Беттер топтарын осы жерден кез келген уақытта қайта ашыңыз.
 tab-groups-onboarding-dismiss = ОК
 
 ## Multi Profiles feature onboarding messages
 
 multi-profile-spotlight-title = { -brand-product-name } профильдеріне сәлем айтыңыз
+multi-profile-spotlight-body = Жұмыс пен көңіл көтеру үшін шолу режимдерін оңай ауыстырыңыз. Профильдер іздеу тарихы мен пароль сияқты шолу деректеріңізді мүлде бөлек сақтайды, осылайша тәртіпті сақтай аласыз.
 multi-profile-spotlight-cta = Профиль жасау
 multi-profile-callout-title = Жұмыс және көңіл көтеру үшін әртүрлі профильдер жасау
+multi-profile-callout-subtitle = Профильдер іздеу тарихы мен парольдер сияқты шолу деректеріңізді мүлде бөлек сақтауға мүмкіндік береді.
 multi-profile-callout-cta = Профиль жасау
 
 ## Desktop to Mobile Adoption feature callout strings
 
 # If translating the headline is challenging, consider using a simplified alternative as a reference: 'Sync your browsing with Firefox for mobile.'
 desktop-to-mobile-headline = Жүктеп алыңыз, синхрондаңыз және алға жүріңіз!
+# The phrase, 'on the go', is used to describe when people are very busy and are traveling from place to place.
+desktop-to-mobile-subtitle = Мобильді құрылғыға { -brand-product-name } жүктеп алу үшін QR кодты сканерлеңіз. Жолда жүргенде парольдерге, бетбелгілерге және басқа да деректерге қол жеткізу үшін орнатылғаннан кейін "Мобильді құрылғымен синхрондау" командасын таңдаңыз.
 dismiss-button-label = Елемеу
 sync-to-mobile-button-label = Мобильді құрылғымен синхрондау
+desktop-to-mobile-qr-code-alt =
+    .aria-label = Мобильді { -brand-product-name } жүктеп алу үшін QR коды

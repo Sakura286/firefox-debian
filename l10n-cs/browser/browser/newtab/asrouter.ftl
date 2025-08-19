@@ -61,7 +61,7 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } uživatelů
     }
 
-## Firefox Accounts Message
+## Mozilla Account messages
 
 cfr-doorhanger-bookmark-fxa-header = Mějte své záložky všude s sebou.
 cfr-doorhanger-bookmark-fxa-body = Skvělý nález! Chcete mít tuto záložku i ve svém mobilním zařízení? Použijte { -fxaccount-brand-name(case: "acc", capitalization: "lower") }.
@@ -70,6 +70,11 @@ cfr-doorhanger-bookmark-fxa-link-text = Synchronizujte své záložky…
 cfr-doorhanger-bookmark-fxa-close-btn-tooltip =
     .aria-label = Zavírací tlačítko
     .title = Zavřít
+fxa-adoption-addresses-backup-title = Zazálohujte si uložené adresy
+fxa-adoption-addresses-backup-subtitle = Chraňte svá hesla synchronizací se zařízeními pomocí šifrování.
+fxa-adoption-credit-cards-backup-title = Pojďme si zazálohovat vaše platební metody
+fxa-adoption-credit-cards-backup-subtitle = Chraňte své platební metody tím, že je synchronizujete se svými zařízeními pomocí šifrování.
+fxa-adoption-primary-button-label = Zaregistrovat se
 
 ## Protections panel
 
@@ -94,19 +99,30 @@ cfr-whatsnew-release-notes-link-text = Přečtěte si poznámky k vydání
 #   $date (Datetime) - The date we began recording the count of blocked trackers
 cfr-doorhanger-milestone-heading2 =
     { -brand-short-name.gender ->
-        [masculine] { -brand-short-name } od { DATETIME($date, month: "long", year: "numeric") }
-        [feminine] { -brand-short-name } od { DATETIME($date, month: "long", year: "numeric") }
-        [neuter] { -brand-short-name } od { DATETIME($date, month: "long", year: "numeric") }
-       *[other] Aplikace { -brand-short-name } od { DATETIME($date, month: "long", year: "numeric") }
-    } { -brand-short-name.gender ->
-        [masculine] zablokoval více než
-        [feminine] zablokovala více než
-        [neuter] zablokovalo více než
-       *[other] zablokovala více než
-    } { $blockedCount ->
-        [one] jeden sledovací prvek.
-        [few] <b>{ $blockedCount }</b> sledovací prvky.
-       *[other] <b>{ $blockedCount }</b> sledovacích prvků.
+        [masculine]
+            { $blockedCount ->
+                [one] { -brand-short-name } od { DATETIME($date, month: "long", year: "numeric") } zablokoval více než jeden sledovací prvek.
+                [few] { -brand-short-name } od { DATETIME($date, month: "long", year: "numeric") } zablokoval více než <b>{ $blockedCount }</b> sledovací prvky.
+               *[other] { -brand-short-name } od { DATETIME($date, month: "long", year: "numeric") } zablokoval více než <b>{ $blockedCount }</b> sledovacích prvků.
+            }
+        [feminine]
+            { $blockedCount ->
+                [one] { -brand-short-name } od { DATETIME($date, month: "long", year: "numeric") } zablokovala více než jeden sledovací prvek.
+                [few] { -brand-short-name } od { DATETIME($date, month: "long", year: "numeric") } zablokovala více než <b>{ $blockedCount }</b> sledovací prvky.
+               *[other] { -brand-short-name } od { DATETIME($date, month: "long", year: "numeric") } zablokovala více než <b>{ $blockedCount }</b> sledovacích prvků.
+            }
+        [neuter]
+            { $blockedCount ->
+                [one] { -brand-short-name } od { DATETIME($date, month: "long", year: "numeric") } zablokovalo více než jeden sledovací prvek.
+                [few] { -brand-short-name } od { DATETIME($date, month: "long", year: "numeric") } zablokovalo více než <b>{ $blockedCount }</b> sledovací prvky.
+               *[other] { -brand-short-name } od { DATETIME($date, month: "long", year: "numeric") } zablokovalo více než <b>{ $blockedCount }</b> sledovacích prvků.
+            }
+       *[other]
+            { $blockedCount ->
+                [one] Aplikace { -brand-short-name } od { DATETIME($date, month: "long", year: "numeric") } zablokovala více než jeden sledovací prvek.
+                [few] Aplikace { -brand-short-name } od { DATETIME($date, month: "long", year: "numeric") } zablokovala více než <b>{ $blockedCount }</b> sledovací prvky.
+               *[other] Aplikace { -brand-short-name } od { DATETIME($date, month: "long", year: "numeric") } zablokovala více než <b>{ $blockedCount }</b> sledovacích prvků.
+            }
     }
 cfr-doorhanger-milestone-ok-button = Zobrazit vše
     .accesskey = v
@@ -130,12 +146,12 @@ cfr-doorhanger-video-support-body =
        *[no-cases] V této verzi aplikace { -brand-short-name } se videa na tomto serveru nemusí přehrávat správně. Pro plnou podporu videí aplikaci { -brand-short-name } aktualizujte.
     }
 cfr-doorhanger-video-support-header =
-    Pro přehrání videa aktualizujte { -brand-short-name.gender ->
-        [masculine] svůj { -brand-short-name(case: "acc") }
-        [feminine] svou { -brand-short-name(case: "acc") }
-        [neuter] své { -brand-short-name(case: "acc") }
-       *[other] svou aplikaci { -brand-short-name }
-    }.
+    { -brand-short-name.gender ->
+        [masculine] Pro přehrání videa aktualizujte svůj { -brand-short-name(case: "acc") }.
+        [feminine] Pro přehrání videa aktualizujte svou { -brand-short-name(case: "acc") }.
+        [neuter] Pro přehrání videa aktualizujte své { -brand-short-name(case: "acc") }.
+       *[other] Pro přehrání videa aktualizujte svou aplikaci { -brand-short-name }.
+    }
 cfr-doorhanger-video-support-primary-button = Aktualizovat
     .accesskey = A
 
@@ -486,3 +502,24 @@ multi-cta-fox-doodle-privacy-focused-subtitle =
             }
     }
 multi-cta-fox-doodle-msix-privacy-focused-subtitle = Svůj oblíbený prohlížeč zaměřený na ochranu soukromí můžete mít na dosah jediného klepnutí. Nastavte { -brand-short-name } jako výchozí prohlížeč pro otevírání odkazů a připněte jej na hlavní panel a do nabídky Start.
+
+## Windows 10 EoS Sync messages group 1 spotlight
+
+windows-10-eos-sync-spotlight-title = Budete brzy aktualizovat z Windows 10?
+windows-10-eos-sync-spotlight-subtitle = Zálohujte si svá hesla a záložky, abyste je mohli začít používat kdekoliv na svém zařízení.
+windows-10-eos-sync-spotlight-primary-label =
+    { -brand-short-name.case-status ->
+        [with-cases] Zálohujte si svůj { -brand-short-name(case: "acc") }
+       *[no-cases] Zálohujte si svou aplikaci { -brand-short-name }
+    }
+
+## Windows 10 EoS Sync messages group 1 toast notification
+
+windows-10-eos-sync-toast-title = Chcete aktualizovat na Windows 11? Neztraťte své záložky a hesla.
+windows-10-eos-sync-toast-subtitle =
+    { -brand-short-name.case-status ->
+        [with-cases] Zálohujte svá data, aby byl { -brand-short-name } kdykoli připraven k použití na tomto nebo tom příštím počítači.
+       *[no-cases] Zálohujte svá data, aby byla aplikace { -brand-short-name } kdykoli připravena k použití na tomto nebo tom příštím počítači.
+    }
+windows-10-eos-sync-toast-primary-label = Začít
+windows-10-eos-sync-toast-secondary-label = Upozornit mě později

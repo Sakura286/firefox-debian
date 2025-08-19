@@ -18,6 +18,7 @@ contextual-manager-passwords-command-import-from-browser = Імпартавац�
 contextual-manager-passwords-command-import = Імпартаваць з файла…
 contextual-manager-passwords-command-export = Экспартаваць паролі
 contextual-manager-passwords-command-remove-all = Выдаленне усіх пароляў
+contextual-manager-passwords-command-options = Налады
 contextual-manager-passwords-command-settings = Налады
 contextual-manager-passwords-command-help = Даведка
 contextual-manager-passwords-os-auth-dialog-caption = { -brand-full-name }
@@ -65,6 +66,12 @@ contextual-manager-passwords-import-success-heading =
 #   $added (number) - Number of added passwords
 #   $modified (number) - Number of modified passwords
 contextual-manager-passwords-import-success-message = Дададзена: { $added }, Абноўлена: { $modified }
+# Variables
+#   $added (number) - Number of added passwords
+#   $modified (number) - Number of modified passwords
+#   $no_change (number) - Number of duplicate passwords
+#   $error (number) - Number of invalid passwords
+contextual-manager-passwords-import-success-message-2 = Новае: { $added }, Абноўлена: { $modified }, Дублікаты: { $no_change }, Памылкі: { $error }
 contextual-manager-passwords-import-detailed-report = Паглядзець падрабязную справаздачу
 contextual-manager-passwords-import-success-button = Гатова
 contextual-manager-passwords-import-error-heading-and-message =
@@ -161,6 +168,10 @@ contextual-manager-passwords-password-already-exists-error-button = Перайс
 contextual-manager-passwords-update-password-success-heading =
     .heading = Пароль захаваны
 contextual-manager-passwords-update-password-success-button = Гатова
+contextual-manager-passwords-update-username-success-heading-2 =
+    .heading = Імя карыстальніка дададзена
+contextual-manager-passwords-update-username-success-heading =
+    .heading = Імя карыстальніка захавана
 # Message to confirm successful removal of a password/passwords.
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-delete-password-success-heading =
@@ -208,17 +219,21 @@ contextual-manager-passwords-no-username-heading-and-message =
     .heading = Дадайце імя карыстальніка
     .message = Дадайце імя карыстальніка, каб уваходзіць хутчэй.
 contextual-manager-passwords-add-username-button = Дадаць імя карыстальніка
+contextual-manager-passwords-title = Паролі
 
 ## Login Form
 
 contextual-manager-passwords-create-label =
     .label = Дадаць пароль
+contextual-manager-passwords-update-label =
+    .label = Абнавіць пароль
 contextual-manager-passwords-edit-label =
     .label = Змяніць пароль
 contextual-manager-passwords-remove-label =
     .title = Выдаліць пароль
 contextual-manager-passwords-origin-tooltip = Увядзіце дакладны адрас, дзе вы будзеце ўваходзіць на гэты сайт.
 contextual-manager-passwords-username-tooltip = Увядзіце імя карыстальніка, адрас электроннай пошты або нумар уліковага запісу, які вы выкарыстоўваеце для ўваходу.
+contextual-manager-passwords-password-tooltip-2 = Увядзіце пароль для ўваходу ў гэты ўліковы запіс.
 contextual-manager-passwords-password-tooltip = Увядзіце пароль, які выкарыстоўваецца для ўваходу ў гэты ўліковы запіс.
 
 ## Password Card
@@ -270,6 +285,26 @@ contextual-manager-view-alert-heading =
     .heading = Паглядзець папярэджанне
 contextual-manager-view-alert-button =
     .tooltiptext = Папярэджанне аб праверцы
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-heading-2 =
+    .heading =
+        { $count ->
+            [1] Паглядзець папярэджанне
+            [one] Паглядзець папярэджанне
+            [few] Паглядзець папярэджанні
+           *[many] Паглядзець папярэджанні
+        }
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-button-2 =
+    .tooltiptext =
+        { $count ->
+            [1] Пераглядзець папярэджанне
+            [one] Пераглядзець папярэджанне
+            [few] Пераглядзець папярэджанні
+           *[many] Пераглядзець папярэджанні
+        }
 contextual-manager-show-password-button =
     .aria-label = Паказаць пароль
     .title = Паказаць пароль
@@ -279,6 +314,7 @@ contextual-manager-hide-password-button =
 # The message displayed when the search text does not match any of the user's saved logins.
 contextual-manager-passwords-no-passwords-found-header =
     .heading = Паролі не знойдзены
+contextual-manager-passwords-no-passwords-found-message-2 = Паспрабуйце іншы тэрмін і пашукайце зноў.
 contextual-manager-passwords-no-passwords-found-message = Паролі не знойдзены. Увядзіце іншы запыт і паспрабуйце яшчэ раз.
 
 ## When the user has no saved passwords, we display the following messages to inform the user they can save
@@ -293,6 +329,8 @@ contextual-manager-passwords-no-passwords-message = Усе паролі зашы
 contextual-manager-passwords-no-passwords-get-started-message = Дадайце іх сюды, каб пачаць.
 # This string is displayed in a button. If the user clicks it, they will be taken to a form to create a new password.
 contextual-manager-passwords-add-manually = Дадаць уручную
+# This string encourages the user to save their passwords in Firefox (the "safe spot").
+contextual-manager-passwords-no-passwords-header-2 = Захоўвайце свае паролі ў бяспечным месцы
 
 ## When the user cancels a login that's currently being edited, we display a message to confirm whether
 ## or not the user wants to discard their current edits to the login.
@@ -310,3 +348,8 @@ contextual-manager-passwords-remove-all-passwords-checkbox =
         [few] Так, выдаліць паролі
        *[many] Так, выдаліць паролі
     }
+# This string informs the user they need to provide their primary password for FireFox to access their saved passwords in Firefox.
+contextual-manager-primary-password-reauth-header = Каб убачыць захаваныя паролі, увядзіце свой галоўны пароль.
+# This string informs the user their primary password is used to authenticate and access their passwords
+contextual-manager-primary-password-reauth-button = Увядзіце галоўны пароль
+contextual-manager-primary-password-learn-more-link = Падрабязней

@@ -42,6 +42,8 @@ avatar-selector-save-button =
     .label = Sekles
 avatar-selector-upload-file = Sali afaylu
 avatar-selector-drag-file = Neɣ zuɣer afaylu ɣer dagi
+avatar-selector-add-image = Rnu yiwet n tugna
+avatar-selector-crop = Flali
 edit-profile-page-duplicate-name = Isem n umaɣnu yettwaseqdac yakan. Ԑreḍ isem niḍen.
 edit-profile-page-profile-saved = Yettwasekles
 new-profile-page-title = Amaɣnu amaynut
@@ -90,22 +92,68 @@ book-avatar-alt =
     .alt = Adlis
 briefcase-avatar-alt =
     .alt = Aqrab
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = Abeckil
 flower-avatar-alt =
     .alt = Ijeǧǧigen
+folder-avatar-alt =
+    .alt = Akaram
+hammer-avatar-alt =
+    .alt = Afḍis
 heart-avatar-alt =
     .alt = Ul
+history-avatar-alt =
+    .alt = Azray
+leaf-avatar-alt =
+    .alt = Iferr
+lightbulb-avatar-alt =
+    .alt = Llamba
+makeup-avatar-alt =
+    .alt = Ḥmimuc
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = Izen
+palette-avatar-alt =
+    .alt = Agalis n yiniten
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = Yella
 shopping-avatar-alt =
     .alt = Taqecwalt n lqeḍyan
+sparkle-single-avatar-alt =
+    .alt = Acraraq
 star-avatar-alt =
     .alt = Itri
 custom-avatar-alt =
     .alt = Sagen avaṭar
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = Amkuẓ
 
 ## Labels for default avatar icons
 
 book-avatar = Adlis
 briefcase-avatar = Aqrab
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = Abeckil
+custom-avatar = Sagen avaṭar
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = Amkuẓ
 flower-avatar = Ijeǧǧigen
+folder-avatar = Akaram
+hammer-avatar = Afḍis
 heart-avatar = Ul
+history-avatar = Azray
+leaf-avatar = Iferr
+lightbulb-avatar = Llamba
+makeup-avatar = Ḥmimuc
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = Izen
+palette-avatar = Agalis n yiniten
+plane-avatar = Asafag
+# Present refers to a gift box, not the current time period
+present-avatar = Yella
 shopping-avatar = Taqecwalt n lqeḍyan
+sparkle-single-avatar = Acraraq
 star-avatar = Itri

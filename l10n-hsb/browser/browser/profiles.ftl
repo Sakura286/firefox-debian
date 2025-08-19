@@ -45,6 +45,8 @@ avatar-selector-save-button =
     .label = Składować
 avatar-selector-upload-file = Dataju nahrać
 avatar-selector-drag-file = Abo ćehńće dataju sem
+avatar-selector-add-image = Wobraz přidać
+avatar-selector-crop = Přitřihać
 edit-profile-page-no-name = Pomjenujće tutón profil, zo byšće jón pozdźišo zaso namakał. Přemjenujće jón kóždy čas.
 edit-profile-page-duplicate-name = Profilowe mjeno so hižo wužiwa. Spytajće nowe mjeno.
 edit-profile-page-profile-saved = Składowany
@@ -114,22 +116,109 @@ book-avatar-alt =
     .alt = Kniha
 briefcase-avatar-alt =
     .alt = Listowka
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = Canvas
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-alt =
+    .alt = Rjemjesło
 flower-avatar-alt =
     .alt = Kwětka
+folder-avatar-alt =
+    .alt = Rjadowak
+hammer-avatar-alt =
+    .alt = Hamor
 heart-avatar-alt =
     .alt = Wutroba
+heart-rate-avatar-alt =
+    .alt = Pukot wutroby
+history-avatar-alt =
+    .alt = Historija
+leaf-avatar-alt =
+    .alt = Łopjeno
+lightbulb-avatar-alt =
+    .alt = Žehlawka
+makeup-avatar-alt =
+    .alt = Makeup
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = Powěsć
+musical-note-avatar-alt =
+    .alt = Hudźbna nota
+palette-avatar-alt =
+    .alt = Paleta
+paw-print-avatar-alt =
+    .alt = Wotćišć pacy
+plane-avatar-alt =
+    .alt = Lětadło
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = Dar
 shopping-avatar-alt =
     .alt = Nakupowanski wozyčk
+soccer-avatar-alt =
+    .alt = Kopańca
+sparkle-single-avatar-alt =
+    .alt = Zybolenje
 star-avatar-alt =
     .alt = Hwězda
+video-game-controller-avatar-alt =
+    .alt = Kontroler za widejohry
 custom-avatar-alt =
     .alt = Swójski awatar
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = Standardny fawikon
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = Diamant
+barbell-avatar-alt =
+    .alt = Hantla
+bike-avatar-alt =
+    .alt = Koleso
 
 ## Labels for default avatar icons
 
 book-avatar = Kniha
 briefcase-avatar = Listowka
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = Canvas
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar = Rjemjesło
+custom-avatar = Swójski awatar
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = Standardny fawikon
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = Diamant
 flower-avatar = Kwětka
+folder-avatar = Rjadowak
+hammer-avatar = Hamor
 heart-avatar = Wutroba
+heart-rate-avatar = Pukot wutroby
+history-avatar = Historija
+leaf-avatar = Łopjeno
+lightbulb-avatar = Žehlawka
+makeup-avatar = Makeup
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = Powěsć
+musical-note-avatar = Hudźbna nota
+palette-avatar = Paleta
+paw-print-avatar = Wotćišć pacy
+plane-avatar = Lětadło
+# Present refers to a gift box, not the current time period
+present-avatar = Dar
 shopping-avatar = Nakupowanski wozyčk
+soccer-avatar = Kopańca
+sparkle-single-avatar = Zybolenje
 star-avatar = Hwězda
+video-game-controller-avatar = Kontroler za widejohry
+custom-avatar-crop-back-button =
+    .aria-label = Wróćo
+custom-avatar-crop-view =
+    .aria-label = Wobrazowy napohlad přitřihać
+custom-avatar-crop-area =
+    .aria-label = Přitřihanski wobłuk přiměrić
+custom-avatar-drag-handle =
+    .aria-label = Wulkosć přitřihanskeho wobłuka změnić
+barbell-avatar = Hantla
+bike-avatar = Koleso

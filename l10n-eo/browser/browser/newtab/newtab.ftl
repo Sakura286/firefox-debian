@@ -56,6 +56,9 @@ newtab-topsites-add-shortcut-header = Nova ŝparvojo
 newtab-topsites-edit-topsites-header = Redakti oftan retejon
 newtab-topsites-edit-shortcut-header = Redakti ŝparvojon
 newtab-topsites-add-shortcut-label = Aldoni ŝparvojon
+newtab-topsites-add-shortcut-title =
+    .title = Aldoni ŝparvojon
+    .aria-label = Aldoni ŝparvojon
 newtab-topsites-title-label = Titolo
 newtab-topsites-title-input =
     .placeholder = Tajpu titolon
@@ -85,6 +88,14 @@ newtab-confirm-delete-history-p2 = Tiu ĉi ago ne estas malfarebla.
 
 newtab-topsite-sponsored = Patronita
 
+## Label used by screen readers for pinned top sites
+
+# Variables:
+#   $title (string) - The label or hostname of the site.
+topsite-label-pinned =
+    .aria-label = { $title } (alpinglita)
+    .title = { $title }
+
 ## Context Menu - Action Tooltips.
 
 # General tooltip for context menus.
@@ -103,8 +114,8 @@ newtab-menu-content-tooltip =
     .aria-label = Malfermi kuntekstan menu por { $title }
 # Tooltip on an empty topsite box to open the New Top Site dialog.
 newtab-menu-topsites-placeholder-tooltip =
-    .title = Redakti ĉi tiun retejon
-    .aria-label = Redakti ĉi tiun retejon
+    .title = Modifi tiun ĉi retejon
+    .aria-label = Modifi tiun ĉi retejon
 
 ## Context Menu: These strings are displayed in a context menu and are meant as a call to action for a given page.
 
@@ -534,6 +545,12 @@ newtab-custom-wallpaper-title = Tie ĉi troviĝas personecigitaj ekranfonoj
 # 'Make firefox yours" means to customize or personalize
 newtab-custom-wallpaper-subtitle = Alŝutu vian propran ekranfonon aŭ elektu koloron por personecigi { -brand-product-name }.
 newtab-custom-wallpaper-cta = Provi
+
+## Strings for new user activation custom wallpaper highlight
+
+newtab-new-user-custom-wallpaper-title = Elekti ekranfonon por personecigi vian { -brand-product-name }
+newtab-new-user-custom-wallpaper-subtitle = Igu ĉiun novan langeton propra per personecigitaj ekranfonoj kaj koloroj.
+newtab-new-user-custom-wallpaper-cta = Provu nun
 
 ## Strings for download mobile highlight
 

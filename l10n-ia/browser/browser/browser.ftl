@@ -141,6 +141,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = Aperir le pannello de messages
 urlbar-geolocation-notification-anchor =
     .tooltiptext = Aperir le pannello de requesta de geolocalisation
+urlbar-localhost-notification-anchor =
+    .tooltiptext = Gerer accesso de apparatos local pro iste sito
+urlbar-local-network-notification-anchor =
+    .tooltiptext = Gerer compartimento del accesso a tu rete local pro iste sito
 urlbar-xr-notification-anchor =
     .tooltiptext = Aperir pannello de permissiones de realitate virtual
 urlbar-storage-access-anchor =
@@ -207,6 +211,9 @@ urlbar-result-menu-show-less-frequently =
     .label = Monstrar minus frequentemente
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = Non monstrar suggestiones meteorologic
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Aperir menu
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Gratias pro tu commentario.
@@ -238,6 +245,10 @@ urlbar-search-mode-actions = Actiones
 
 urlbar-geolocation-blocked =
     .tooltiptext = Tu ha blocate le accesso al geolocalisation pro iste sito web.
+urlbar-localhost-blocked =
+    .tooltiptext = Tu ha blocate le connexiones del apparato local pro iste sito web.
+urlbar-local-network-blocked =
+    .tooltiptext = Tu ha blocate le connexiones del rete local pro iste sito web.
 urlbar-xr-blocked =
     .tooltiptext = Tu ha blocate le accesso de apparatos de realitate virtual pro iste sito web.
 urlbar-web-notifications-blocked =
@@ -790,6 +801,29 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · Sponsorisate
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = Obtene datos re le bursa de valores sur tu barra de recerca
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = Monstra le actualisationes re le bursa e altero ab nostre partner quando tu comparti le datos re le terminos de recerca con { -vendor-short-name }. <a data-l10n-name="learn-more-link">Pro saper plus</a>
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Monstrar suggestiones
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Non ora
+urlbar-result-realtime-opt-in-dismiss = Dimitter
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = Non monstrar iste suggestiones
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = Non monstrar suggestiones de mercato
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = Gratias pro tu commentario. Tu non plus videra suggestiones de mercato.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = Gratias pro tu commentario. Tu non plus videra iste suggestiones.
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -823,6 +857,8 @@ urlbar-searchmode-default =
 urlbar-searchmode-popup-description = Iste vice cerca con:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Parametros de recerca
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Nove
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1150,6 +1186,10 @@ tabs-toolbar-list-all-tabs =
     .label = Listar tote le schedas
     .tooltiptext = Listar tote le schedas
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = Deponer scheda ci pro appunctar lo
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
@@ -1320,3 +1360,136 @@ onboarding-checklist-button-label = Completa le configuration
 onboarding-aw-finish-setup-button =
     .label = Finir configuration
     .tooltiptext = Fini configurar { -brand-short-name }
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = Le Protection antitraciamento reinfortiate
+trustpanel-etp-label-disabled = Protection antitraciamento reinfortiate es disactivate
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = Protection antitraciamento reinfortiate: Active pro { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = Protection contra-traciamento reinfortiate: disactivate pro { $host }
+trustpanel-etp-description-enabled = Si alco pare corrupte in iste sito, tenta disactivar protectiones.
+trustpanel-etp-description-disabled = { -brand-product-name } pensa que le companias deberea sequer te minus. Nos bloca quante plus traciatores como nos pote quando tu activa le protectiones.
+trustpanel-connection-label-secure = Connexion secur
+trustpanel-connection-label-insecure = Connexion non secur
+trustpanel-header-enabled = { -brand-product-name } es in alerta
+trustpanel-description-enabled = Tu es protegite. Si nos discoperi alco, lo facera saper vos
+trustpanel-header-disabled = Tu disactivava le protectiones
+trustpanel-description-disabled = { -brand-product-name } es foras de servicio. Nos consilia reactivar le protectiones.
+trustpanel-clear-cookies-button = Rader le cookies e le datos de sito
+trustpanel-privacy-link = Parametros del confidentialitate
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = Vacuar cookies e datos del sito pro { $host }
+trustpanel-clear-cookies-description = Remover cookies e datos de sito pote disconnecter te de sitos web e vacuar carrettos de compras.
+trustpanel-clear-cookies-subview-button-clear = Vacuar
+trustpanel-clear-cookies-subview-button-cancel = Cancellar
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = Protectiones de connexion pro { $host }
+trustpanel-connection-secure = Tu es connectite con securitate a iste sito.
+trustpanel-connection-not-secure = Tu non es connectite con securitate a iste sito.
+trustpanel-siteinformation-morelink = Plus de informationes del sito
+trustpanel-blocker-see-all = Vider toto
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = Protectiones de traciamento pro { $host }
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header =
+    { $count ->
+        [one] <span>{ $count }</span> Traciator blocate in iste sito
+       *[other] <span>{ $count }</span> Traciatores blocate in iste sito
+    }
+trustpanel-blocker-description = { -brand-product-name } pensa que le companias deberea sequer te minus.
+trustpanel-blocked-header = { -brand-product-name } blocava iste cosas pro te:
+trustpanel-tracking-header = { -brand-product-name } permitteva iste cosas assi que le sitos non se corrumpe:
+trustpanel-tracking-description = Sin traciatores, alcun buttones, formas, e campos pro accesso pote non functionar.
+trustpanel-insecure-section-header = Tu connexion non es secur
+trustpanel-insecure-description = Le datos que tu invia a iste sito non es cryptate. Illos poterea esser vidite, robate, o alterate.
+trustpanel-list-label-tracking-cookies =
+    { $count ->
+        [one] { $count } Cookie de traciamento inter sitos
+       *[other] { $count } Cookies de traciamento inter sitos
+    }
+trustpanel-list-label-tracking-content = Contento traciante
+trustpanel-list-label-fingerprinter =
+    { $count ->
+        [one] { $count } Dactylogrammator
+       *[other] { $count } Dactylogrammatores
+    }
+trustpanel-list-label-social-tracking =
+    { $count ->
+        [one] { $count } Traciator de medios social
+       *[other] { $count } Traciatores de medios social
+    }
+trustpanel-list-label-cryptominer =
+    { $count ->
+        [one] { $count }  cryptominator
+       *[other] { $count }  cryptominatores
+    }
+trustpanel-social-tracking-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } blocava { $count } traciator de medios social
+       *[other] { -brand-product-name } blocava { $count } traciatores de medios social
+    }
+trustpanel-social-tracking-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } permitteva { $count } traciator de medios social
+       *[other] { -brand-product-name } permitteva { $count } traciatores de medios social
+    }
+trustpanel-social-tracking-tab-list-header = Iste sitos cerca traciar te:
+trustpanel-tracking-cookies-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } blocava { $count } traciamento cookie inter-sito
+       *[other] { -brand-product-name } blocava { $count } cookies traciator inter-sitos
+    }
+trustpanel-tracking-cookies-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } permitteva { $count } cookie traciator inter-sitos
+       *[other] { -brand-product-name } permitteva { $count } cookies traciator inter-sitos
+    }
+trustpanel-tracking-cookies-tab-list-header = Iste sitos cerca traciar te:
+trustpanel-tracking-content-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } blocava { $count } traciator
+       *[other] { -brand-product-name } blocava { $count } traciatores
+    }
+trustpanel-tracking-content-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } permitteva { $count } traciator
+       *[other] { -brand-product-name } permitteva { $count } traciatores
+    }
+trustpanel-tracking-content-tab-list-header = Iste sitos tenta traciar te:
+trustpanel-fingerprinter-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } blocava { $count } dactylogrammator
+       *[other] { -brand-product-name } blocava { $count } dactylogrammatores
+    }
+trustpanel-fingerprinter-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } permitteva { $count } dactylogrammator
+       *[other] { -brand-product-name } permitteva { $count } dactylogrammatores
+    }
+trustpanel-fingerprinter-list-header = Iste sitos cerca dactylogrammar te:
+trustpanel-cryptominer-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } blocava { $count } cryptominator
+       *[other] { -brand-product-name } blocava { $count } cryptominatores
+    }
+trustpanel-cryptominer-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } permitteva { $count } cryptominator
+       *[other] { -brand-product-name } permitteva { $count } cryptominatores
+    }
+trustpanel-cryptominer-tab-list-header = Iste sitos tenta cryptominar:

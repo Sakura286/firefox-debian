@@ -45,6 +45,8 @@ avatar-selector-save-button =
     .label = שמירה
 avatar-selector-upload-file = העלאת קובץ
 avatar-selector-drag-file = או גרירת קובץ לכאן
+avatar-selector-add-image = הוספת תמונה
+avatar-selector-crop = חיתוך
 edit-profile-page-no-name = ניתן לתת שם לפרופיל זה כדי לסייע לך למצוא אותו מאוחר יותר. אפשר לשנות את השם שלו בכל עת.
 edit-profile-page-duplicate-name = שם הפרופיל כבר בשימוש. נא לנסות שם חדש.
 edit-profile-page-profile-saved = נשמר
@@ -114,22 +116,109 @@ book-avatar-alt =
     .alt = ספר
 briefcase-avatar-alt =
     .alt = מזוודה
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = משטח ציור
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-alt =
+    .alt = כפתור
 flower-avatar-alt =
     .alt = פרח
+folder-avatar-alt =
+    .alt = תיקייה
+hammer-avatar-alt =
+    .alt = פטיש
 heart-avatar-alt =
     .alt = לב
+heart-rate-avatar-alt =
+    .alt = לב
+history-avatar-alt =
+    .alt = היסטוריה
+leaf-avatar-alt =
+    .alt = עלה
+lightbulb-avatar-alt =
+    .alt = נורה
+makeup-avatar-alt =
+    .alt = איפור
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = הודעה
+musical-note-avatar-alt =
+    .alt = תו מוזיקלי
+palette-avatar-alt =
+    .alt = לוח צבעים
+paw-print-avatar-alt =
+    .alt = טביעת כפה
+plane-avatar-alt =
+    .alt = מטוס
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = מתנה
 shopping-avatar-alt =
     .alt = עגלת קניות
+soccer-avatar-alt =
+    .alt = כדורגל
+sparkle-single-avatar-alt =
+    .alt = ניצוץ
 star-avatar-alt =
     .alt = כוכב
+video-game-controller-avatar-alt =
+    .alt = בקר משחקי וידאו
 custom-avatar-alt =
     .alt = תמונה מייצגת מותאמת אישית
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = סמל ברירת מחדל
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = יהלום
+barbell-avatar-alt =
+    .alt = משקולת
+bike-avatar-alt =
+    .alt = אופניים
 
 ## Labels for default avatar icons
 
 book-avatar = ספר
 briefcase-avatar = מזוודה
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = משטח ציור
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar = כפתור
+custom-avatar = תמונה מייצגת מותאמת אישית
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = סמל ברירת מחדל
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = יהלום
 flower-avatar = פרח
+folder-avatar = תיקייה
+hammer-avatar = פטיש
 heart-avatar = לב
+heart-rate-avatar = לב
+history-avatar = היסטוריה
+leaf-avatar = עלה
+lightbulb-avatar = נורה
+makeup-avatar = איפור
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = הודעה
+musical-note-avatar = תו מוזיקלי
+palette-avatar = לוח צבעים
+paw-print-avatar = טביעת כפה
+plane-avatar = מטוס
+# Present refers to a gift box, not the current time period
+present-avatar = מתנה
 shopping-avatar = עגלת קניות
+soccer-avatar = כדורגל
+sparkle-single-avatar = ניצוץ
 star-avatar = כוכב
+video-game-controller-avatar = בקר משחקי וידאו
+custom-avatar-crop-back-button =
+    .aria-label = חזרה
+custom-avatar-crop-view =
+    .aria-label = חיתוך תצוגת התמונה
+custom-avatar-crop-area =
+    .aria-label = התאמת אזור החיתוך
+custom-avatar-drag-handle =
+    .aria-label = שינוי גודל אזור החיתוך
+barbell-avatar = משקולת
+bike-avatar = אופניים

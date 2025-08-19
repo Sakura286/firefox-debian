@@ -1049,7 +1049,7 @@ autofill-creditcard-os-auth-dialog-caption = { -brand-full-name }
 ## Privacy section - Autofill
 
 pane-privacy-autofill-header = Automatyczne wypełnianie
-autofill-addresses-checkbox = Zachowywanie i wypełnianie adresów
+autofill-addresses-checkbox = Zachowywanie i wypełnianie adresów.
     .accesskey = Z
 autofill-saved-addresses-button = Zachowane adresy
     .accesskey = c
@@ -1337,6 +1337,14 @@ permissions-location = Położenie
 permissions-location-settings =
     .label = Ustawienia…
     .accesskey = t
+permissions-localhost = Aplikacje i usługi na urządzeniu
+permissions-localhost-settings =
+    .label = Ustawienia…
+    .accesskey = U
+permissions-local-network = Urządzenia w sieci lokalnej
+permissions-local-network-settings =
+    .label = Ustawienia…
+    .accesskey = U
 permissions-xr = Rzeczywistość wirtualna
 permissions-xr-settings =
     .label = Ustawienia…

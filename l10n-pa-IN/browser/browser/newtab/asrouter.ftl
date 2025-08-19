@@ -59,7 +59,7 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } ਵਰਤੋਂਕਾਰ
     }
 
-## Firefox Accounts Message
+## Mozilla Account messages
 
 cfr-doorhanger-bookmark-fxa-header = ਆਪਣੇ ਬੁੱਕਮਾਰਕ ਹਰ ਥਾਂ ਉੱਤੇ ਸਿੰਕ ਕਰੋ।
 cfr-doorhanger-bookmark-fxa-body = ਵਧੀਆ ਲੱਭੋ! ਹੁਣ ਆਪਣੇ ਮੋਬਾਈਲ ਡਿਵਾਈਸਾਂ ਉੱਤੇ ਇਸ ਬੁੱਕਮਾਰਕ ਬਿਨਾਂ ਨਾ ਰਹੋ। { -fxaccount-brand-name } ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ।
@@ -68,6 +68,11 @@ cfr-doorhanger-bookmark-fxa-link-text = …ਬੁੱਕਮਾਰਕਾਂ ਨੂ
 cfr-doorhanger-bookmark-fxa-close-btn-tooltip =
     .aria-label = ਬੰਦ ਕਰੋ ਬਟਨ
     .title = ਬੰਦ ਕਰੋ
+fxa-adoption-addresses-backup-title = ਆਓ ਤੁਹਾਡੇ ਸੰਭਾਲੇ ਹੋਏ ਸਿਰਨਾਵਿਆਂ ਦਾ ਬੈਕਅੱਪ ਲਈਏ
+fxa-adoption-addresses-backup-subtitle = ਆਪਣੇ ਸੰਭਾਲੇ ਹੋਏ ਸਿਰਨਾਵਿਆਂ ਨੂੰ ਇੰਕ੍ਰਿਪਸ਼ਨ ਨਾਲ ਆਪਣੇ ਡਿਵਾਈਸਾਂ ਉੱਤੇ ਸਿੰਕ ਕਰਕੇ ਸੁਰੱਖਿਅਤ ਕਰੋ।
+fxa-adoption-credit-cards-backup-title = ਆਓ ਤੁਹਾਡੇ ਭੁਗਤਾਨ ਕਰਨ ਦੇ ਢੰਗਾਂ ਦਾ ਬੈਕਅੱਪ ਲਈਏ
+fxa-adoption-credit-cards-backup-subtitle = ਆਪਣੇ ਭੁਗਤਾਨ ਦੇ ਢੰਗਾਂ ਨੂੰ ਇੰਕ੍ਰਿਪਸ਼ਨ ਨਾਲ ਆਪਣੇ ਡਿਵਾਈਸਾਂ ਉੱਤੇ ਸਿੰਕ ਕਰਕੇ ਸੁਰੱਖਿਅਤ ਰੱਖੋ।
+fxa-adoption-primary-button-label = ਸਾਈਨ ਅੱਪ ਕਰੋ
 
 ## Protections panel
 
@@ -342,3 +347,16 @@ multi-cta-fox-doodle-privacy-focused-subtitle =
        *[other] ਆਪਣੇ ਮਨਪਸੰਦ ਪਰਦੇਦਾਰੀ ਨੂੰ ਪਹਿਲ ਦੇਣ ਵਾਲੇ ਬਰਾਊਜ਼ਰ ਨੂੰ ਇੱਕ ਕਲਿੱਕ ਦੀ ਪਹੁੰਚ ਵਿੱਚ ਰੱਖੋ। ਲਿੰਕਾਂ ਨੂੰ ਖੋਲ੍ਹਣ ਲਈ { -brand-short-name } ਨੂੰ ਆਪਣਾ ਮੂਲ ਬਰਾਊਜ਼ਰ ਬਣਾਓ ਅਤੇ ਇਸ ਨੂੰ ਆਪਣੀ ਟਾਸਕ-ਬਾਰ ਵਿੱਚ ਟੰਗੋ।
     }
 multi-cta-fox-doodle-msix-privacy-focused-subtitle = ਆਪਣੇ ਮਨਪਸੰਦ ਪਰਦੇਦਾਰੀ ਨੂੰ ਪਹਿਲ ਦੇਣ ਵਾਲੇ ਬਰਾਊਜ਼ਰ ਨੂੰ ਇੱਕ ਕਲਿੱਕ ਦੀ ਪਹੁੰਚ ਵਿੱਚ ਰੱਖੋ। ਲਿੰਕਾਂ ਨੂੰ ਖੋਲ੍ਹਣ ਲਈ { -brand-short-name } ਨੂੰ ਆਪਣਾ ਮੂਲ ਬਰਾਊਜ਼ਰ ਬਣਾਓ ਅਤੇ ਇਸ ਨੂੰ ਆਪਣੀ ਟਾਸਕ-ਬਾਰ ਤੇ ਸਟਾਰਟ ਮੇਨੂ ਵਿੱਚ ਟੰਗੋ।
+
+## Windows 10 EoS Sync messages group 1 spotlight
+
+windows-10-eos-sync-spotlight-title = ਛੇਤੀ ਹੀ Windows 10 ਤੋਂ ਅੱਪਗਰੇਡ ਕਰਨ ਜਾ ਰਹੇ ਹੋ?
+windows-10-eos-sync-spotlight-subtitle = ਕਿਸੇ ਵੀ ਹੋਰ ਡਿਵਾਈਸ ਉੱਤੇ ਜਾਣ ਲਈ ਤਿਆਰ ਵਾਸਤੇ ਆਪਣੇ ਪਾਸਵਰਡਾਂ ਅਤੇ ਬੁੱਕਮਾਰਕਾਂ ਦਾ ਬੈਕਅੱਪ ਲੈ ਲਿਓ।
+windows-10-eos-sync-spotlight-primary-label = ਆਪਣੇ { -brand-short-name } ਦਾ ਬੈਕਅੱਪ ਲਵੋ
+
+## Windows 10 EoS Sync messages group 1 toast notification
+
+windows-10-eos-sync-toast-title = Windows 11 ਲਈ ਅੱਪਗਰੇਡ ਕਰ ਰਹੇ ਹੋ? ਬੁੱਕਮਾਰਕ ਅਤੇ ਪਾਸਵਰਡਾਂ ਨੂੰ ਨਾ ਗੁਆਇਓ।
+windows-10-eos-sync-toast-subtitle = ਆਪਣੇ ਡਾਟਾ ਦੇ ਬੈਕਅੱਪ ਲੈ ਲਿਓ ਤਾਂ ਕਿ { -brand-short-name } ਕਿਸੇ ਵੀ ਵੇਲੇ ਤੁਹਾਡੇ ਇਸ ਕੰਪਿਊਟਰ ਅਤੇ ਨਵੇਂ ਉੱਤੇ ਬਦਲਣ ਲਈ ਤਿਆਰ ਹੋਵੇ।
+windows-10-eos-sync-toast-primary-label = ਸ਼ੁਰੂ ਕਰੀਏ
+windows-10-eos-sync-toast-secondary-label = ਮੈਨੂੰ ਬਾਅਦ ਵਿੱਚ ਚੇਤੇ ਕਰਵਾਓ

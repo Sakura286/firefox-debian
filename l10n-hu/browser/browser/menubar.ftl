@@ -3,18 +3,6 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-# NOTE: For English locales, strings in this file should be in APA-style Title Case.
-# See https://apastyle.apa.org/style-grammar-guidelines/capitalization/title-case
-#
-# NOTE: For Engineers, please don't re-use these strings outside of the menubar.
-
-
-# NOTE: For English locales, strings in this file should be in APA-style Title Case.
-# See https://apastyle.apa.org/style-grammar-guidelines/capitalization/title-case
-#
-# NOTE: For Engineers, please don't reuse these strings outside of the menubar.
-
-
 ## Application Menu (macOS only)
 
 menu-application-preferences =
@@ -247,7 +235,7 @@ menu-edit-bookmark =
 menu-bookmarks-search =
     .label = Könyvjelzők keresése
 menu-bookmarks-all-tabs =
-    .label = Minden lap egy könyvjelzőbe…
+    .label = Összes lap egy könyvjelzőbe…
 menu-bookmarks-toolbar =
     .label = Könyvjelző eszköztár
 menu-bookmarks-other =

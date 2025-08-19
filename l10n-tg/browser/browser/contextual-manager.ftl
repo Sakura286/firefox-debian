@@ -18,6 +18,7 @@ contextual-manager-passwords-command-import-from-browser = Аз браузери
 contextual-manager-passwords-command-import = Аз файл ворид кардан…
 contextual-manager-passwords-command-export = Содир кардани ниҳонвожаҳо
 contextual-manager-passwords-command-remove-all = Тоза кардани ҳамаи ниҳонвожаҳо
+contextual-manager-passwords-command-options = Имконот
 contextual-manager-passwords-command-settings = Танзимот
 contextual-manager-passwords-command-help = Кумак
 contextual-manager-passwords-os-auth-dialog-caption = { -brand-full-name }
@@ -65,6 +66,12 @@ contextual-manager-passwords-import-success-heading =
 #   $added (number) - Number of added passwords
 #   $modified (number) - Number of modified passwords
 contextual-manager-passwords-import-success-message = Нав: { $added }, ивазшуда: { $modified }
+# Variables
+#   $added (number) - Number of added passwords
+#   $modified (number) - Number of modified passwords
+#   $no_change (number) - Number of duplicate passwords
+#   $error (number) - Number of invalid passwords
+contextual-manager-passwords-import-success-message-2 = Нав: { $added }, Навшуда: { $modified }, Такрорҳо: { $no_change }, Хатоҳо: { $error }
 contextual-manager-passwords-import-detailed-report = Дидани гузориши ботафсил
 contextual-manager-passwords-import-success-button = Тайёр
 contextual-manager-passwords-import-error-heading-and-message =
@@ -151,6 +158,8 @@ contextual-manager-passwords-password-already-exists-error-button = Гузари
 contextual-manager-passwords-update-password-success-heading =
     .heading = Ниҳонвожа нигоҳ дошта шуд
 contextual-manager-passwords-update-password-success-button = Тайёр
+contextual-manager-passwords-update-username-success-heading-2 =
+    .heading = Номи корбар илова карда шуд
 contextual-manager-passwords-update-username-success-heading =
     .heading = Номи корбар нигоҳ дошта шуд
 # Message to confirm successful removal of a password/passwords.
@@ -204,12 +213,15 @@ contextual-manager-passwords-title = Ниҳонвожаҳо
 
 contextual-manager-passwords-create-label =
     .label = Илова кардани ниҳонвожа
+contextual-manager-passwords-update-label =
+    .label = Нав кардани ниҳонвожа
 contextual-manager-passwords-edit-label =
     .label = Таҳрир кардани ниҳонвожа
 contextual-manager-passwords-remove-label =
     .title = Тоза кардани ниҳонвожа
 contextual-manager-passwords-origin-tooltip = Нишонии дақиқеро, ки шумо аз он ба ин сомона ворид мешавед, ворид намоед.
 contextual-manager-passwords-username-tooltip = Номи корбар, нишонии почтаи электронӣ ё рақами ҳисоберо, ки шумо барои воридшавӣ истифода мебаред, ворид намоед.
+contextual-manager-passwords-password-tooltip-2 = Барои ворид шудан ба ин ҳисоб ниҳонвожаро ворид намоед.
 contextual-manager-passwords-password-tooltip = Ниҳонвожаеро, ки барои воридшавӣ ба ин ҳисоб истифода мешавад, ворид намоед.
 
 ## Password Card
@@ -286,6 +298,7 @@ contextual-manager-hide-password-button =
 # The message displayed when the search text does not match any of the user's saved logins.
 contextual-manager-passwords-no-passwords-found-header =
     .heading = Ягон ниҳонвожа ёфт нашуд
+contextual-manager-passwords-no-passwords-found-message-2 = Калидвожаи дигареро кӯшиш карда, аз нав ҷустуҷӯ кунед.
 contextual-manager-passwords-no-passwords-found-message = Ягон ниҳонвожа ёфт нашуд. Вожаи дигареро ҷустуҷӯ кунед ва аз нав кӯшиш намоед.
 
 ## When the user has no saved passwords, we display the following messages to inform the user they can save
@@ -300,6 +313,8 @@ contextual-manager-passwords-no-passwords-message = Ҳамаи ниҳонвож�
 contextual-manager-passwords-no-passwords-get-started-message = Барои оғози кор, онҳоро дар ин ҷой илова намоед.
 # This string is displayed in a button. If the user clicks it, they will be taken to a form to create a new password.
 contextual-manager-passwords-add-manually = Ба таври дастӣ илова кардан
+# This string encourages the user to save their passwords in Firefox (the "safe spot").
+contextual-manager-passwords-no-passwords-header-2 = Ниҳонвожаҳои худро дар ҷойи бехатар нигоҳ доред
 
 ## When the user cancels a login that's currently being edited, we display a message to confirm whether
 ## or not the user wants to discard their current edits to the login.
@@ -315,3 +330,8 @@ contextual-manager-passwords-remove-all-passwords-checkbox =
         [1] Ҳа, ниҳонвожаро тоза намоед
        *[other] Yes, remove passwords
     }
+# This string informs the user they need to provide their primary password for FireFox to access their saved passwords in Firefox.
+contextual-manager-primary-password-reauth-header = Барои дидани ниҳонвожаҳои нигоҳдошташудаи худ, ниҳонвожаи асосии худро ворид кунед.
+# This string informs the user their primary password is used to authenticate and access their passwords
+contextual-manager-primary-password-reauth-button = Ниҳонвожаи асосиро ворид кунед
+contextual-manager-primary-password-learn-more-link = Маълумоти бештар

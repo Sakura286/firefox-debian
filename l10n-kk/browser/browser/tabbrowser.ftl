@@ -224,7 +224,9 @@ tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Ағымдағы терезе
 
-## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. Defaults to the value
+##                          of tab-group-name-default.
 
 tab-group-editor-title-create = Беттер тобын жасау
 tab-group-editor-title-edit = Беттер тобын басқару
@@ -254,16 +256,14 @@ tab-group-editor-color-selector2-gray = Сұр
     .title = Сұр
 tab-group-editor-color-selector2-red = Қызыл
     .title = Қызыл
-# Variables:
-#  $tabGroupName (String): The name of the tab group. Defaults to the value
-#                          of tab-group-name-default.
 tab-group-description = { $tabGroupName } — топтар беті
+tab-group-label-tooltip-collapsed = { $tabGroupName } — Бүктелген
+tab-group-label-tooltip-expanded = { $tabGroupName } — Жазық етілген
 tab-context-unnamed-group =
     .label = Атаусыз топ
 tab-group-name-default = Атаусыз топ
 
-## Variables:
-##  $tabCount (Number): the number of tabs that are affected by the action.
+##
 
 tab-context-move-tab-to-new-group =
     .label =
@@ -281,6 +281,8 @@ tab-context-move-tab-to-group =
            *[other] Беттерді топқа қосу
         }
     .accesskey = б
+tab-context-move-tab-to-group-saved-groups =
+    .label = Жабық топтар
 tab-group-editor-action-new-tab =
     .label = Топтағы жаңа бет
 tab-group-editor-action-new-window =
@@ -306,6 +308,16 @@ tab-context-ungroup-tab =
            *[other] Топтардан өшіру
         }
     .accesskey = р
+# When a tab group containing the active tab is collapsed, the active tab
+# remains visible. An indicator appears at the end of the group showing the
+# number of remaining tabs that are hidden by the collapsed group,
+# e.g. "+2" for a group with 3 total tabs.
+tab-group-overflow-count = +{ $tabCount }
+tab-group-overflow-count-tooltip =
+    { $tabCount ->
+        [one] Тағы { $tabCount } бет
+       *[other] Тағы { $tabCount } бет
+    }
 
 ## Open/saved tab group context menu
 

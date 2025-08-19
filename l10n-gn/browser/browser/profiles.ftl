@@ -45,6 +45,8 @@ avatar-selector-save-button =
     .label = Ñongatu
 avatar-selector-upload-file = Ehupi marandurenda
 avatar-selector-drag-file = Térã emongu’e marandurenda ko’ápe
+avatar-selector-add-image = Embojuaju ta’ãnga
+avatar-selector-crop = Ñemitỹ
 edit-profile-page-no-name = Embohéra ko mba’ete ejuhu hag̃ua upéi. Embohéra ambuekuaa uperire.
 edit-profile-page-duplicate-name = Pe mba’ete réra ojeporúma. Eheka téra pyahu.
 edit-profile-page-profile-saved = Ñongatupyre
@@ -114,22 +116,100 @@ book-avatar-alt =
     .alt = Aranduka
 briefcase-avatar-alt =
     .alt = Kuatiaryru
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = Canvas
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-alt =
+    .alt = Mba’e’apokuaa
 flower-avatar-alt =
     .alt = Yvoty
+folder-avatar-alt =
+    .alt = Ñongatuha
+hammer-avatar-alt =
+    .alt = Mbotaha
 heart-avatar-alt =
     .alt = Korasõ
+heart-rate-avatar-alt =
+    .alt = Korasõ tytýi
+history-avatar-alt =
+    .alt = Tembiasakue
+leaf-avatar-alt =
+    .alt = Kuatia
+lightbulb-avatar-alt =
+    .alt = Myesakãha
+makeup-avatar-alt =
+    .alt = Moporãha
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = Ñe’ẽmondo
+musical-note-avatar-alt =
+    .alt = Purahéi nóta
+palette-avatar-alt =
+    .alt = Paléta
+paw-print-avatar-alt =
+    .alt = Pypore
+plane-avatar-alt =
+    .alt = Aviõ
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = Oĩva
 shopping-avatar-alt =
     .alt = Mba’yruguata’i jejoguaha
+soccer-avatar-alt =
+    .alt = Mangapykuaa
+sparkle-single-avatar-alt =
+    .alt = Mba’erendy
 star-avatar-alt =
     .alt = Mbyja
 custom-avatar-alt =
     .alt = Avatar mboavapyre
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = Favicon ypykuéva
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = Itavera
+barbell-avatar-alt =
+    .alt = Bárra mba’epohýi reheve
+bike-avatar-alt =
+    .alt = Vísi
 
 ## Labels for default avatar icons
 
 book-avatar = Aranduka
 briefcase-avatar = Kuatiaryru
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = Canvas
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar = Mba’e’apokuaa
+custom-avatar = Avatar mboavapyre
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = Favicon ypykuéva
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = Itavera
 flower-avatar = Yvoty
+folder-avatar = Ñongatuha
+hammer-avatar = Mbotaha
 heart-avatar = Korasõ
+heart-rate-avatar = Korasõ tytýi
+history-avatar = Tembiasakue
+leaf-avatar = Kuatia
+lightbulb-avatar = Myesakãha
+makeup-avatar = Moporãha
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = Ñe’ẽmondo
+musical-note-avatar = Purahéi nóta
+palette-avatar = Paléta
+paw-print-avatar = Pypore
+plane-avatar = Aviõ
+# Present refers to a gift box, not the current time period
+present-avatar = Oĩva
 shopping-avatar = Mba’yruguata’i jejoguaha
+soccer-avatar = Mangapykuaa
+sparkle-single-avatar = Mba’erendy
 star-avatar = Mbyja
+custom-avatar-crop-back-button =
+    .aria-label = Tapykue
+barbell-avatar = Bárra mba’epohýi reheve
+bike-avatar = Vísi

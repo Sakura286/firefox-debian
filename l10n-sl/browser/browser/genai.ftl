@@ -56,6 +56,9 @@ genai-menu-remove-generic =
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = Odstrani { $provider }
+genai-menu-remove-sidebar =
+    .label = Odstrani iz stranske vrstice
+genai-menu-new-badge = Novo
 genai-input-ask-generic =
     .placeholder = Vprašaj UI-klepetalnik …
 # $provider (string) - name of the provider
@@ -109,9 +112,6 @@ genai-options-hide-shortcut =
     .label = Skrij bližnjico pri izbiranju besedila
 genai-options-about-chatbot =
     .label = O UI-klepetalnikih v { -brand-short-name(sklon: "mestnik") }
-
-## Chatbot footer
-
 
 ## Chatbot onboarding
 

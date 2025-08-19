@@ -56,6 +56,9 @@ newtab-topsites-add-shortcut-header = Nová zkratka
 newtab-topsites-edit-topsites-header = Upravit top stránku
 newtab-topsites-edit-shortcut-header = Upravit zkratku
 newtab-topsites-add-shortcut-label = Přidat zkratku
+newtab-topsites-add-shortcut-title =
+    .title = Přidat zkratku
+    .aria-label = Přidat zkratku
 newtab-topsites-title-label = Název stránky
 newtab-topsites-title-input =
     .placeholder = Zadejte název
@@ -84,6 +87,14 @@ newtab-confirm-delete-history-p2 = Tuto akci nelze vzít zpět.
 ## Top Sites - Sponsored label
 
 newtab-topsite-sponsored = Sponzorováno
+
+## Label used by screen readers for pinned top sites
+
+# Variables:
+#   $title (string) - The label or hostname of the site.
+topsite-label-pinned =
+    .aria-label = { $title } (připnuta)
+    .title = { $title }
 
 ## Context Menu - Action Tooltips.
 
@@ -549,6 +560,16 @@ newtab-custom-wallpaper-subtitle =
        *[no-cases] Nahrajte si vlastní tapetu nebo si vyberte vlastní barvu, aby aplikace { -brand-product-name } byla podle vás.
     }
 newtab-custom-wallpaper-cta = Vyzkoušejte ho
+
+## Strings for new user activation custom wallpaper highlight
+
+newtab-new-user-custom-wallpaper-title =
+    { -brand-product-name.case-status ->
+        [with-cases] Vyberte si tapetu, kterou chcete, aby byl { -brand-product-name } podle vás
+       *[no-cases] Vyberte si tapetu, kterou chcete, aby byla aplikace { -brand-product-name } podle vás
+    }
+newtab-new-user-custom-wallpaper-subtitle = Zajistěte, aby se každý nový panel cítil jako doma pomocí vlastních tapet a barev.
+newtab-new-user-custom-wallpaper-cta = Vyzkoušejte nyní
 
 ## Strings for download mobile highlight
 

@@ -42,3 +42,6 @@ more-from-moz-solo-button = Паспрабаваць { -solo-ai-brand-name }
 
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
+more-from-moz-mdn-title = Вэб-дакументацыя MDN
+more-from-moz-mdn-description = Вывучайце вэб-распрацоўку з дапамогай бясплатных, падрабязных кіраўніцтваў і даведнікаў.
+more-from-moz-mdn-button = Вывучаць вэб-распрацоўку

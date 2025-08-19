@@ -56,6 +56,9 @@ newtab-topsites-add-shortcut-header = Nowy skrót
 newtab-topsites-edit-topsites-header = Edycja strony z sekcji Popularne
 newtab-topsites-edit-shortcut-header = Edycja skrótu
 newtab-topsites-add-shortcut-label = Dodaj skrót
+newtab-topsites-add-shortcut-title =
+    .title = Dodaj skrót
+    .aria-label = Dodaj skrót
 newtab-topsites-title-label = Tytuł
 newtab-topsites-title-input =
     .placeholder = Wpisz tytuł
@@ -84,6 +87,14 @@ newtab-confirm-delete-history-p2 = Tej czynności nie można cofnąć.
 ## Top Sites - Sponsored label
 
 newtab-topsite-sponsored = Sponsorowane
+
+## Label used by screen readers for pinned top sites
+
+# Variables:
+#   $title (string) - The label or hostname of the site.
+topsite-label-pinned =
+    .aria-label = { $title } (przypięte)
+    .title = { $title }
 
 ## Context Menu - Action Tooltips.
 
@@ -538,6 +549,12 @@ newtab-custom-wallpaper-title = Własne tapety już tu są
 # 'Make firefox yours" means to customize or personalize
 newtab-custom-wallpaper-subtitle = Ustaw własną tapetę lub wybierz dowolny kolor, aby { -brand-product-name } stał się Twój.
 newtab-custom-wallpaper-cta = Wypróbuj
+
+## Strings for new user activation custom wallpaper highlight
+
+newtab-new-user-custom-wallpaper-title = Wybierz tapetę, aby { -brand-product-name } stał się Twój
+newtab-new-user-custom-wallpaper-subtitle = Czuj się na każdej nowej karcie jak w domu dzięki własnej tapecie lub kolorowi.
+newtab-new-user-custom-wallpaper-cta = Wypróbuj teraz
 
 ## Strings for download mobile highlight
 

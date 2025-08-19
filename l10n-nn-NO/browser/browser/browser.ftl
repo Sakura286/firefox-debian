@@ -141,6 +141,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = Opne meldingspanel
 urlbar-geolocation-notification-anchor =
     .tooltiptext = Opne panel for plasseringsførespurnad
+urlbar-localhost-notification-anchor =
+    .tooltiptext = Behandle lokal einingstilgang for denne nettstaden
+urlbar-local-network-notification-anchor =
+    .tooltiptext = Behandle deling av lokal nettverkstilgang med denne nettstaden
 urlbar-xr-notification-anchor =
     .tooltiptext = Opne autoriseringspanelet for virtuell røyndom
 urlbar-storage-access-anchor =
@@ -207,6 +211,9 @@ urlbar-result-menu-show-less-frequently =
     .label = Vis sjeldnare
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = Ikkje vis vêrforslag
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Opne meny
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Takk for tilbakemeldinga di
@@ -238,6 +245,10 @@ urlbar-search-mode-actions = Handlingar
 
 urlbar-geolocation-blocked =
     .tooltiptext = Du har blokkert plasseringsinformasjon for denne nettstaden.
+urlbar-localhost-blocked =
+    .tooltiptext = Du har blokkert lokale einingstilkoplingar for denne nettstaden.
+urlbar-local-network-blocked =
+    .tooltiptext = Du har blokkert lokale nettverkstilkoplingar for denne nettstaden.
 urlbar-xr-blocked =
     .tooltiptext = Du har blokkert tilgang for virtuell røyndomseining for denne nettstaden.
 urlbar-web-notifications-blocked =
@@ -363,6 +374,7 @@ quickactions-downloads2 = Vis nedlastingar
 quickactions-cmd-downloads = nedlastingar
 # Opens about:addons page in the extensions section
 quickactions-extensions = Handsam utviding
+quickactions-cmd-extensions2 = utvidingar, tillegg
 quickactions-cmd-extensions = Utvidingar
 # Opens Firefox View
 quickactions-firefoxview = Opne { -firefoxview-brand-name }
@@ -789,6 +801,29 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · Sponsa
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = Få aksjemarknadsdata rett i søkjefeltet
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = Vis marknadsoppdateringar, og meir, frå partnarane våre når du deler søkjedatainformasjon med { -vendor-short-name }. <a data-l10n-name="learn-more-link">Les meir</a>
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Vis forslag
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Ikkje no
+urlbar-result-realtime-opt-in-dismiss = Ignorer
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = Ikkje vis desse forslaga
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = Ikkje vis marknadsforslag
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = Takk for tilbakemeldinga di. Du vil ikkje lenger sjå marknadsforslag.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = Takk for tilbakemeldinga di. Du vil ikkje lenger sjå desse forslaga.
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -822,6 +857,8 @@ urlbar-searchmode-default =
 urlbar-searchmode-popup-description = Søk denne gong med:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Søkjeinnstillingar
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Ny
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1149,6 +1186,10 @@ tabs-toolbar-list-all-tabs =
     .label = Vis liste over alle faner
     .tooltiptext = Vis liste over alle faner
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = Slepp fana her for å feste henne
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
@@ -1319,3 +1360,136 @@ onboarding-checklist-button-label = Fullfør oppsett
 onboarding-aw-finish-setup-button =
     .label = Fullfør oppsettet
     .tooltiptext = Fullfør oppsettet av { -brand-short-name }
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = Utvida sporingsvern er på
+trustpanel-etp-label-disabled = Utvida sporingsvern er av
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = Utvida sporingsvern: På for { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = Utvida sporingsvern: På for { $host }
+trustpanel-etp-description-enabled = Viss noko ser øydelagt ut på denne nettstaden, prøv å slå av vernet.
+trustpanel-etp-description-disabled = { -brand-product-name } meiner at selskap burde følgje deg mindre. Vi blokkerar så mange sporarar som mogleg når du slår på vern.
+trustpanel-connection-label-secure = Tilkoplinga er trygg
+trustpanel-connection-label-insecure = Tilkoplinga er ikkje trygg
+trustpanel-header-enabled = { -brand-product-name } er på vakt
+trustpanel-description-enabled = Du er verna. Om vi oppdagar noko seier vi ifrå
+trustpanel-header-disabled = Du har slått av vern
+trustpanel-description-disabled = { -brand-product-name } er deaktivert. Vi foreslår at du skrur på vernet igjen.
+trustpanel-clear-cookies-button = Slett infokapslar og nettstaddata
+trustpanel-privacy-link = Personverninnstillingar
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = Fjern infokapslar og nettstad-data for { $host }
+trustpanel-clear-cookies-description = Fjerning av infokapslar og nettstad-data kan logge deg ut av nettstadar og tøme handlekorger.
+trustpanel-clear-cookies-subview-button-clear = Tøm
+trustpanel-clear-cookies-subview-button-cancel = Avbryt
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = Tilkoplingsvern for { $host }
+trustpanel-connection-secure = Du er sikkert kopla til denne nettstaden.
+trustpanel-connection-not-secure = Du er ikkje sikkert kopla til denne nettstaden.
+trustpanel-siteinformation-morelink = Meir informasjon om nettstaden
+trustpanel-blocker-see-all = Vis alle
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = Sporingsvern for { $host }
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header =
+    { $count ->
+        [one] <span>{ $count }</span> sporar blokkert på denne nettstaden
+       *[other] <span>{ $count }</span> sporar blokkert på denne nettstaden
+    }
+trustpanel-blocker-description = { -brand-product-name } meinar at selskap burde følgje deg mindre. Så vi blokkerer så mange som råd er.
+trustpanel-blocked-header = { -brand-product-name } blokkerte desse tinga for deg:
+trustpanel-tracking-header = { -brand-product-name } tillét dette slik at nettstadar ikkje skulle slutte å fungere:
+trustpanel-tracking-description = Utan sporarar kan det hende at enkelte knappar, skjema og innloggingsfelt ikkje fungerer.
+trustpanel-insecure-section-header = Tilkoplinga di er ikkje trygg
+trustpanel-insecure-description = Dataa du sender til denne nettstaden er ikkje krypterte. Dei kan bli sett, stolne eller endra.
+trustpanel-list-label-tracking-cookies =
+    { $count ->
+        [one] { $count } sporingsinfokapsel på tvers av nettstadar
+       *[other] { $count } sporingsinfokapslar på tvers av nettstadar
+    }
+trustpanel-list-label-tracking-content = Sporingsinnhald
+trustpanel-list-label-fingerprinter =
+    { $count ->
+        [one] { $count } fingeravtrykkssporar
+       *[other] { $count } fingeravtrykkssporarar
+    }
+trustpanel-list-label-social-tracking =
+    { $count ->
+        [one] { $count } sporar via sosiale medium
+       *[other] { $count } sporarar via sosiale medium
+    }
+trustpanel-list-label-cryptominer =
+    { $count ->
+        [one] { $count } kryptoutvinnar
+       *[other] { $count } kryptoutvinnarar
+    }
+trustpanel-social-tracking-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } blokkerte { $count } sporar via sosiale medium
+       *[other] { -brand-product-name } blokkerte { $count } sporarar via sosiale medium
+    }
+trustpanel-social-tracking-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } tillét { $count } sporar via sosiale medium
+       *[other] { -brand-product-name } tillét { $count } sporarar via sosiale medium
+    }
+trustpanel-social-tracking-tab-list-header = Desse nettstadane prøver å spore deg:
+trustpanel-tracking-cookies-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } blokkerte { $count } sporingsinfokapsel på tvers av nettstadar
+       *[other] { -brand-product-name } blokkerte { $count } sporingsinfokapslar på tvers av nettstadar
+    }
+trustpanel-tracking-cookies-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } tillét { $count } sporingsinfokapsel på tvers av nettstadar
+       *[other] { -brand-product-name } tillét { $count } sporingsinfokapslar på tvers av nettstadar
+    }
+trustpanel-tracking-cookies-tab-list-header = Desse nettstadane prøver å spore deg:
+trustpanel-tracking-content-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } blokkerte { $count } sporar
+       *[other] { -brand-product-name } blokkerte { $count } sporarar
+    }
+trustpanel-tracking-content-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } tillét { $count } tracker
+       *[other] { -brand-product-name } tillèt { $count } sporarar
+    }
+trustpanel-tracking-content-tab-list-header = Desse nettstadane prøver å spore deg:
+trustpanel-fingerprinter-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } blokkerte { $count } fingeravtrykksporar
+       *[other] { -brand-product-name } blokkerte { $count } fingeravtrykksporarar
+    }
+trustpanel-fingerprinter-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } tillét { $count } fingeravtrykksporar
+       *[other] { -brand-product-name } tillét { $count } fingeravtrykksporarar
+    }
+trustpanel-fingerprinter-list-header = Desse nettstadane prøver å ta fingeravtrykk frå deg
+trustpanel-cryptominer-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } blokkerte { $count } kryptoutvinnar
+       *[other] { -brand-product-name } blokkerte { $count } kryptoutvinnarar
+    }
+trustpanel-cryptominer-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } tillét { $count } kryptoutvinnar
+       *[other] { -brand-product-name } tillét { $count } kryptoutvinnarar
+    }
+trustpanel-cryptominer-tab-list-header = Desse nettstadane prøvar å drive kryptomining:

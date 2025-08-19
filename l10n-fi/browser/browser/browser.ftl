@@ -141,6 +141,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = Avaa viestipaneeli
 urlbar-geolocation-notification-anchor =
     .tooltiptext = Avaa paikannustietojen pyyntöpaneeli
+urlbar-localhost-notification-anchor =
+    .tooltiptext = Hallinnoi paikallisten laitteiden pääsyä tälle sivustolle
+urlbar-local-network-notification-anchor =
+    .tooltiptext = Hallinnoi lähiverkon pääsyn jakamista tämän sivuston kanssa
 urlbar-xr-notification-anchor =
     .tooltiptext = Avaa virtuaalitodellisuuden käyttöoikeuspaneeli
 urlbar-storage-access-anchor =
@@ -207,6 +211,9 @@ urlbar-result-menu-show-less-frequently =
     .label = Näytä harvemmin
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = Älä näytä sääehdotuksia
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Avaa valikko
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Kiitos palautteestasi
@@ -238,6 +245,10 @@ urlbar-search-mode-actions = Toiminnot
 
 urlbar-geolocation-blocked =
     .tooltiptext = Olet estänyt sijaintitiedot tältä sivustolta.
+urlbar-localhost-blocked =
+    .tooltiptext = Olet estänyt paikallisten laitteiden yhteydet tälle verkkosivustolle.
+urlbar-local-network-blocked =
+    .tooltiptext = Olet estänyt paikallisverkon yhteydet tälle verkkosivustolle.
 urlbar-xr-blocked =
     .tooltiptext = Olet estänyt virtuaalitodellisuuslaitteen käytön tältä sivustolta.
 urlbar-web-notifications-blocked =
@@ -791,6 +802,29 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · Sponsoroitu
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = Hanki osakemarkkinatietoja suoraan hakupalkkiin
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = Näytä markkinapäivityksiä ja muuta kumppaneiltamme, kun jaat hakukyselytietoja toimijan { -vendor-short-name } kanssa. <a data-l10n-name="learn-more-link">Lisätietoja</a>
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Näytä ehdotukset
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Ei nyt
+urlbar-result-realtime-opt-in-dismiss = Hylkää
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = Älä näytä näitä ehdotuksia
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = Älä näytä osakemarkkinaehdotuksia
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = Kiitos palautteestasi. Et enää näe osakemarkkinaehdotuksia.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = Kiitos palautteestasi. Et enää näe näitä ehdotuksia.
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -824,6 +858,8 @@ urlbar-searchmode-default =
 urlbar-searchmode-popup-description = Tällä kertaa käytä hakuun:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Hakuasetukset
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Uusi
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1151,6 +1187,10 @@ tabs-toolbar-list-all-tabs =
     .label = Listaa kaikki välilehdet
     .tooltiptext = Listaa kaikki välilehdet
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = Pudota välilehti tähän kiinnittääksesi sen
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
@@ -1321,3 +1361,136 @@ onboarding-checklist-button-label = Viimeistele määritys
 onboarding-aw-finish-setup-button =
     .label = Viimeistele määritys
     .tooltiptext = Viimeistele { -brand-short-name }in määritys
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = Tehostettu seurannan suojaus on päällä
+trustpanel-etp-label-disabled = Tehostettu seurannan suojaus ei ole päällä
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = Tehostettu seurannan suojaus: Käytössä sivustolla { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = Tehostettu seurannan suojaus: Ei käytössä sivustolla { $host }
+trustpanel-etp-description-enabled = Jos jokin näyttää olevan rikki tällä sivustolla, yritä poistaa suojaukset käytöstä.
+trustpanel-etp-description-disabled = { -brand-product-name } on sitä mieltä, että yritysten tulisi seurata sinua vähemmän. Estämme niin monta seurainta kuin mahdollista, kun otat suojaukset käyttöön.
+trustpanel-connection-label-secure = Yhteys on suojattu
+trustpanel-connection-label-insecure = Yhteys ei ole suojattu
+trustpanel-header-enabled = { -brand-product-name } on valppaana
+trustpanel-description-enabled = Olet suojattu. Jos havaitsemme jotain, ilmoitamme sinulle
+trustpanel-header-disabled = Poistit suojaukset käytöstä
+trustpanel-description-disabled = { -brand-product-name } ei ole työvuorossa. Suosittelemme suojausten kytkemistä takaisin päälle.
+trustpanel-clear-cookies-button = Tyhjennä evästeet ja sivustotiedot
+trustpanel-privacy-link = Tietosuoja-asetukset
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = Tyhjennä evästeet ja sivustotiedot sivuston { $host } osalta
+trustpanel-clear-cookies-description = Evästeiden ja sivustotietojen poistaminen saattaa kirjata sinut ulos verkkosivustoilta ja tyhjentää ostoskorit.
+trustpanel-clear-cookies-subview-button-clear = Tyhjennä
+trustpanel-clear-cookies-subview-button-cancel = Peruuta
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = Yhteyden suojaukset sivustolle { $host }
+trustpanel-connection-secure = Yhteytesi tähän sivustoon on suojattu.
+trustpanel-connection-not-secure = Yhteytesi tähän sivustoon ei ole suojattu.
+trustpanel-siteinformation-morelink = Lisätietoja sivustosta
+trustpanel-blocker-see-all = Näytä kaikki
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = Seurantasuojaukset sivustolle { $host }
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header =
+    { $count ->
+        [one] <span>{ $count }</span> seurain estetty tällä sivustolla
+       *[other] <span>{ $count }</span> seurainta estetty tällä sivustolla
+    }
+trustpanel-blocker-description = { -brand-product-name } on sitä mieltä, että yritysten pitäisi seurata sinua vähemmän. Siksi estämme niin monta seurainta kuin pystymme.
+trustpanel-blocked-header = { -brand-product-name } esti nämä puolestasi:
+trustpanel-tracking-header = { -brand-product-name } salli nämä asiat, jotta sivustot eivät rikkoutuisi:
+trustpanel-tracking-description = Ilman seuraimia jotkin painikkeet, lomakkeet ja kirjautumiskentät eivät välttämättä toimi.
+trustpanel-insecure-section-header = Yhteys ei ole suojattu
+trustpanel-insecure-description = Tälle sivustolle lähettämiäsi tietoja ei salata. Niitä voidaan tarkastella, varastaa tai muuttaa.
+trustpanel-list-label-tracking-cookies =
+    { $count ->
+        [one] { $count } sivustorajat ylittävä seuraineväste
+       *[other] { $count } sivustorajat ylittävää seurainevästettä
+    }
+trustpanel-list-label-tracking-content = Seurantaan tarkoitettu sisältö
+trustpanel-list-label-fingerprinter =
+    { $count ->
+        [one] { $count } yksilöijä
+       *[other] { $count } yksilöijää
+    }
+trustpanel-list-label-social-tracking =
+    { $count ->
+        [one] { $count } sosiaalisen median seurain
+       *[other] { $count } sosiaalisen median seurainta
+    }
+trustpanel-list-label-cryptominer =
+    { $count ->
+        [one] { $count } kryptolouhija
+       *[other] { $count } kryptolouhijaa
+    }
+trustpanel-social-tracking-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } esti { $count } sosiaalisen median seuraimen
+       *[other] { -brand-product-name } esti { $count } sosiaalisen median seurainta
+    }
+trustpanel-social-tracking-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } salli { $count } sosiaalisen median seuraimen
+       *[other] { -brand-product-name } salli { $count } sosiaalisen median seurainta
+    }
+trustpanel-social-tracking-tab-list-header = Nämä sivustot yrittävät seurata sinua:
+trustpanel-tracking-cookies-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } esti { $count } sivustorajat ylittävän seurainevästeen
+       *[other] { -brand-product-name } esti { $count } sivustorajat ylittävää seurainevästettä
+    }
+trustpanel-tracking-cookies-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } salli { $count } sivustorajat ylittävän seurainevästeen
+       *[other] { -brand-product-name } salli { $count } sivustorajat ylittävää seurainevästettä
+    }
+trustpanel-tracking-cookies-tab-list-header = Nämä sivustot yrittävät seurata sinua:
+trustpanel-tracking-content-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } esti { $count } seuraimen
+       *[other] { -brand-product-name } esti { $count } seurainta
+    }
+trustpanel-tracking-content-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } salli { $count } seuraimen
+       *[other] { -brand-product-name } salli { $count } seurainta
+    }
+trustpanel-tracking-content-tab-list-header = Nämä sivustot yrittävät seurata sinua:
+trustpanel-fingerprinter-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } esti { $count } yksilöijän
+       *[other] { -brand-product-name } esti { $count } yksilöijää
+    }
+trustpanel-fingerprinter-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } salli { $count } yksilöijän
+       *[other] { -brand-product-name } salli { $count } yksilöijää
+    }
+trustpanel-fingerprinter-list-header = Nämä sivustot yrittävät yksilöidä sinut:
+trustpanel-cryptominer-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } esti { $count } kryptolouhijan
+       *[other] { -brand-product-name } esti { $count } kryptolouhijaa
+    }
+trustpanel-cryptominer-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } salli { $count } kryptolouhijan
+       *[other] { -brand-product-name } salli { $count } kryptolouhijaa
+    }
+trustpanel-cryptominer-tab-list-header = Nämä sivustot yrittävät louhia kryptovaluuttoja:

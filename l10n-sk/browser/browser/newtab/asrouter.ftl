@@ -61,7 +61,7 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } používateľov
     }
 
-## Firefox Accounts Message
+## Mozilla Account messages
 
 cfr-doorhanger-bookmark-fxa-header = Majte svoje záložky všade so sebou.
 cfr-doorhanger-bookmark-fxa-body = Skvelý nález! Chcete mať túto záložku aj vo svojom mobilnom zariadení? Použite { -fxaccount-brand-name(capitalization: "sentence") }.
@@ -70,6 +70,11 @@ cfr-doorhanger-bookmark-fxa-link-text = Synchronizujte svoje záložky…
 cfr-doorhanger-bookmark-fxa-close-btn-tooltip =
     .aria-label = Tlačidlo Zavrieť
     .title = Zavrieť
+fxa-adoption-addresses-backup-title = Poďme zálohovať vaše uložené adresy
+fxa-adoption-addresses-backup-subtitle = Chráňte svoje uložené adresy ich synchronizáciou so zariadeniami pomocou šifrovania.
+fxa-adoption-credit-cards-backup-title = Poďme zálohovať vaše platobné metódy
+fxa-adoption-credit-cards-backup-subtitle = Chráňte svoje platobné metódy ich synchronizáciou so zariadeniami pomocou šifrovania.
+fxa-adoption-primary-button-label = Zaregistrovať sa
 
 ## Protections panel
 
@@ -346,3 +351,16 @@ multi-cta-fox-doodle-privacy-focused-subtitle =
        *[other] Ponechajte si svoj obľúbený prehliadač zameraný na ochranu osobných údajov jediným kliknutím. Nastavte { -brand-short-name } ako predvolený prehliadač na otváranie odkazov a pripnite ho na panel úloh.
     }
 multi-cta-fox-doodle-msix-privacy-focused-subtitle = Ponechajte si svoj obľúbený prehliadač zameraný na ochranu súkromia jediným kliknutím. Nastavte { -brand-short-name } ako predvolený prehliadač na otváranie odkazov a pripnite ho na panel úloh a ponuku Štart.
+
+## Windows 10 EoS Sync messages group 1 spotlight
+
+windows-10-eos-sync-spotlight-title = Čaká vás upgrade z Windowsu 10?
+windows-10-eos-sync-spotlight-subtitle = Zálohujte si heslá a záložky, aby ste boli pripravení prejsť na akékoľvek zariadenie.
+windows-10-eos-sync-spotlight-primary-label = Zálohujte si svoj { -brand-short-name }
+
+## Windows 10 EoS Sync messages group 1 toast notification
+
+windows-10-eos-sync-toast-title = Inovujete na Windows 11? Nestraťte záložky a heslá.
+windows-10-eos-sync-toast-subtitle = Zálohujte si svoje dáta, aby bol { -brand-short-name } kedykoľvek pripravený na použitie, na tomto alebo ďalšom počítači.
+windows-10-eos-sync-toast-primary-label = Začať
+windows-10-eos-sync-toast-secondary-label = Pripomenúť neskôr

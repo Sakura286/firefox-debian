@@ -45,6 +45,8 @@ avatar-selector-save-button =
     .label = შენახვა
 avatar-selector-upload-file = ატვირთეთ ფაილი
 avatar-selector-drag-file = ან ჩავლებით გადმოტანეთ
+avatar-selector-add-image = სურათის დამატება
+avatar-selector-crop = მოჭრა
 edit-profile-page-no-name = დაარქვით რამე, მომავალში ადვილად რომ იპოვოთ. გადარქმევა ნებისმიერ დროს შეიძლება.
 edit-profile-page-duplicate-name = პროფილის სახელი უკვე გამოიყენება. სცადეთ ახალი სახელი.
 edit-profile-page-profile-saved = შენახულია
@@ -68,7 +70,7 @@ delete-profile-page-title = წაიშალოს { $profilename }
 # Variables
 #   $profilename (String) - The name of the profile.
 delete-profile-header = წაიშალოს { $profilename } პროფილი?
-delete-profile-description = { -brand-short-name } სამუდამოდ წაშლის მოწყობილობიდან მონაცემებს, როგორიცაა:
+delete-profile-description = { -brand-short-name } სამუდამოდ წაშლის მოწყობილობიდან მონაცემებს, მათ შორის:
 # Open is an adjective, as in "browser windows currently open".
 delete-profile-windows = გახსნილი ფანჯრები
 # Open is an adjective, as in "browser tabs currently open".
@@ -114,22 +116,109 @@ book-avatar-alt =
     .alt = წიგნი
 briefcase-avatar-alt =
     .alt = პორტფელი
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = გამოსახულება
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-alt =
+    .alt = ხელსაქმე
 flower-avatar-alt =
     .alt = ყვავილი
+folder-avatar-alt =
+    .alt = საქაღალდე
+hammer-avatar-alt =
+    .alt = ჩაქუჩი
 heart-avatar-alt =
     .alt = გული
+heart-rate-avatar-alt =
+    .alt = გულისცემა
+history-avatar-alt =
+    .alt = ისტორია
+leaf-avatar-alt =
+    .alt = ფოთოლი
+lightbulb-avatar-alt =
+    .alt = ნათურა
+makeup-avatar-alt =
+    .alt = საცხი
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = შეტყობინება
+musical-note-avatar-alt =
+    .alt = მუსიკალური ნოტი
+palette-avatar-alt =
+    .alt = საღებავების დაფა
+paw-print-avatar-alt =
+    .alt = თათის ნაკვალევი
+plane-avatar-alt =
+    .alt = თვითმფრინავი
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = საჩუქარი
 shopping-avatar-alt =
     .alt = საყიდლების კალათა
+soccer-avatar-alt =
+    .alt = ფეხბურთი
+sparkle-single-avatar-alt =
+    .alt = ნაპერწკალი
 star-avatar-alt =
     .alt = ვარსკვლავი
+video-game-controller-avatar-alt =
+    .alt = ვიდეოთამაშის სამართავი
 custom-avatar-alt =
     .alt = მორგებული გამოსახულება
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = ნაგულისხმევი ხატულა
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = ალმასი
+barbell-avatar-alt =
+    .alt = ორბირთულა
+bike-avatar-alt =
+    .alt = ველოსიპედი
 
 ## Labels for default avatar icons
 
 book-avatar = წიგნი
 briefcase-avatar = პორტფელი
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = გამოსახულება
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar = ხელსაქმე
+custom-avatar = მორგებული გამოსახულება
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = ნაგულისხმევი ხატულა
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = ალმასი
 flower-avatar = ყვავილი
+folder-avatar = საქაღალდე
+hammer-avatar = ჩაქუჩი
 heart-avatar = გული
+heart-rate-avatar = გულისცემა
+history-avatar = ისტორია
+leaf-avatar = ფოთოლი
+lightbulb-avatar = ნათურა
+makeup-avatar = საცხი
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = შეტყობინება
+musical-note-avatar = მუსიკალური ნოტი
+palette-avatar = საღებავების დაფა
+paw-print-avatar = თათის ნაკვალევი
+plane-avatar = თვითმფრინავი
+# Present refers to a gift box, not the current time period
+present-avatar = საჩუქარი
 shopping-avatar = საყიდლების კალათა
+soccer-avatar = ფეხბურთი
+sparkle-single-avatar = ნაპერწკალი
 star-avatar = ვარსკვლავი
+video-game-controller-avatar = ვიდეოთამაშის სამართავი
+custom-avatar-crop-back-button =
+    .aria-label = უკან
+custom-avatar-crop-view =
+    .aria-label = გამოსახულების ხედის ამოჭრა
+custom-avatar-crop-area =
+    .aria-label = ამოჭრის არეების მორგება
+custom-avatar-drag-handle =
+    .aria-label = ამოსაჭრელი ზომების შეცვლა
+barbell-avatar = ორბირთულა
+bike-avatar = ველოსიპედი

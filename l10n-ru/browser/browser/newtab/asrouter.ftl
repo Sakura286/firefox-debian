@@ -61,7 +61,7 @@ cfr-doorhanger-extension-total-users =
        *[many] { $total } пользователей
     }
 
-## Firefox Accounts Message
+## Mozilla Account messages
 
 cfr-doorhanger-bookmark-fxa-header = Синхронизируйте свои закладки, где бы вы ни находились.
 cfr-doorhanger-bookmark-fxa-body = Отличная находка! Не оставайтесь без этой закладки на своих мобильных устройствах. Создайте { -fxaccount-brand-name }.
@@ -70,6 +70,11 @@ cfr-doorhanger-bookmark-fxa-link-text = Синхронизировать зак�
 cfr-doorhanger-bookmark-fxa-close-btn-tooltip =
     .aria-label = Кнопка закрытия
     .title = Закрыть
+fxa-adoption-addresses-backup-title = Давайте сделаем резервную копию ваших сохранённых адресов
+fxa-adoption-addresses-backup-subtitle = Защитите сохранённые адреса, синхронизируя их между своими устройствами с шифрованием.
+fxa-adoption-credit-cards-backup-title = Давайте создадим резервную копию ваших способов оплаты
+fxa-adoption-credit-cards-backup-subtitle = Защитите свои способы оплаты, синхронизируя их между своими устройствами с шифрованием.
+fxa-adoption-primary-button-label = Зарегистрироваться
 
 ## Protections panel
 
@@ -346,3 +351,16 @@ multi-cta-fox-doodle-privacy-focused-subtitle =
        *[other] Держите под рукой свой любимый, ориентированный на приватность браузер. Установите { -brand-short-name } в качестве браузера по умолчанию для открытия ссылок и закрепите его на панели задач.
     }
 multi-cta-fox-doodle-msix-privacy-focused-subtitle = Держите под рукой свой любимый, ориентированный на приватность браузер. Установите { -brand-short-name } в качестве браузера по умолчанию для открытия ссылок и закрепите его на панели задач и в меню «Пуск».
+
+## Windows 10 EoS Sync messages group 1 spotlight
+
+windows-10-eos-sync-spotlight-title = Скоро обновитесь с Windows 10?
+windows-10-eos-sync-spotlight-subtitle = Сделайте резервную копию своих паролей и закладок, чтобы подготовиться к переходу на любое устройство.
+windows-10-eos-sync-spotlight-primary-label = Сделайте резервную копию своего { -brand-short-name }
+
+## Windows 10 EoS Sync messages group 1 toast notification
+
+windows-10-eos-sync-toast-title = Переходите на Windows 11? Не потеряйте закладки и пароли.
+windows-10-eos-sync-toast-subtitle = Сделайте резервную копию своих данных, чтобы { -brand-short-name } был готов к работе в любое время, на этом или следующем компьютере.
+windows-10-eos-sync-toast-primary-label = Начать
+windows-10-eos-sync-toast-secondary-label = Напомнить позже

@@ -57,7 +57,7 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } 使用者
     }
 
-## Firefox Accounts Message
+## Mozilla Account messages
 
 cfr-doorhanger-bookmark-fxa-header = 將您的書籤同步帶著走。
 cfr-doorhanger-bookmark-fxa-body = 找到好網站了！接下來也把這筆書籤同步進手機吧。試試使用 { -fxaccount-brand-name }。
@@ -66,6 +66,11 @@ cfr-doorhanger-bookmark-fxa-link-text = 立即同步書籤…
 cfr-doorhanger-bookmark-fxa-close-btn-tooltip =
     .aria-label = 關閉按鈕
     .title = 關閉
+fxa-adoption-addresses-backup-title = 一起備份儲存的網址吧！
+fxa-adoption-addresses-backup-subtitle = 加密後同步到其他裝置中，以保護您儲存的地址。
+fxa-adoption-credit-cards-backup-title = 一起備份您的付款資訊吧！
+fxa-adoption-credit-cards-backup-subtitle = 加密後同步到其他裝置中，以保護您的付款資訊。
+fxa-adoption-primary-button-label = 註冊
 
 ## Protections panel
 
@@ -340,3 +345,16 @@ multi-cta-fox-doodle-privacy-focused-subtitle =
        *[other] 把您最愛的隱私保護瀏覽器保留起來，點一下即可開啟。將 { -brand-short-name } 設定為您的預設瀏覽器，並釘選至工具列。
     }
 multi-cta-fox-doodle-msix-privacy-focused-subtitle = 把您最愛的隱私保護瀏覽器保留起來，點一下即可開啟。將 { -brand-short-name } 設定為您的預設瀏覽器，並釘選至工具列與開始選單。
+
+## Windows 10 EoS Sync messages group 1 spotlight
+
+windows-10-eos-sync-spotlight-title = 馬上要從 Windows 10 升級了嗎？
+windows-10-eos-sync-spotlight-subtitle = 備份您的密碼與書籤，讓您可以隨時轉換到任何其他裝置。
+windows-10-eos-sync-spotlight-primary-label = 備份您的 { -brand-short-name }
+
+## Windows 10 EoS Sync messages group 1 toast notification
+
+windows-10-eos-sync-toast-title = 準備要升級到 Windows 11 了嗎？別失去書籤與密碼。
+windows-10-eos-sync-toast-subtitle = 請備份您的資料，這樣 { -brand-short-name } 就可以隨時在這台電腦升級或帶到新電腦上。
+windows-10-eos-sync-toast-primary-label = 開始使用
+windows-10-eos-sync-toast-secondary-label = 待會提醒我

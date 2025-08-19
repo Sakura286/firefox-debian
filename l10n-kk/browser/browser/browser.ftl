@@ -207,6 +207,9 @@ urlbar-result-menu-show-less-frequently =
     .label = Сиректеу көрсету
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = Ауа райы ұсыныстарын көрсетпеу
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Мәзірді ашу
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Пікіріңізге рахмет
@@ -363,6 +366,7 @@ quickactions-downloads2 = Жүктемелерді қарау
 quickactions-cmd-downloads = жүктемелер
 # Opens about:addons page in the extensions section
 quickactions-extensions = Кеңейтулерді басқару
+quickactions-cmd-extensions2 = extensions, addons, add-ons, кеңейтулер, қосымшалар
 quickactions-cmd-extensions = кеңейтулер
 # Opens Firefox View
 quickactions-firefoxview = { -firefoxview-brand-name } ашу
@@ -410,6 +414,10 @@ quickactions-cmd-settings2 = settings, preferences, options, manage, бапта�
 quickactions-cmd-settings = баптаулар, қалаулар, опциялар
 # Opens about:addons page in the themes section
 quickactions-themes = Темаларды басқару
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-themes2 = themes, add-ons, addons, темалар, қосымшалар
 quickactions-cmd-themes = темалар
 # Opens a SUMO article explaining how to update the browser
 quickactions-update = { -brand-short-name } жаңарту
@@ -757,6 +765,27 @@ urlbar-result-action-calculator-result-decimal = = { NUMBER($result, maximumSign
 #       abbreviation of one of the city's administrative divisions like a
 #       province or state, or it may be the name of the city's country.
 urlbar-result-weather-title = { $city }, { $region } аймағында <strong>{ $temperature }°{ $unit }</strong>
+# The title of a weather suggestion in the urlbar including a region and
+# country. The temperature and unit substring should be inside a <strong> tag.
+# If the temperature and unit are not adjacent in the localization, it's OK to
+# include only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+#   $region (String) - The name or abbreviation of one of the city's
+#       administrative divisions like a province or state.
+#   $country (String) - The name of the city's country.
+urlbar-result-weather-title-with-country = { $city }, { $region }, { $country } жерінде <strong>{ $temperature }°{ $unit }</strong>
+# The title of a weather suggestion in the urlbar only including the city. The
+# temperature and unit substring should be inside a <strong> tag. If the
+# temperature and unit are not adjacent in the localization, it's OK to include
+# only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+urlbar-result-weather-title-city-only = { $city } жерінде <strong>{ $temperature }°{ $unit }</strong>
 # Shows the name of the provider of weather data in a weather suggestion in the
 # urlbar.
 # Variables:
@@ -797,6 +826,8 @@ urlbar-searchmode-default =
 urlbar-searchmode-popup-description = Осы рет, келесімен іздеу:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Іздеу баптаулары
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Жаңа
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1124,6 +1155,10 @@ tabs-toolbar-list-all-tabs =
     .label = Барлық беттерді тізіп шығу
     .tooltiptext = Барлық беттерді тізіп шығу
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = Бекіту үшін бетті осы жерге тастаңыз
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
@@ -1291,3 +1326,85 @@ file-picker-crashed-show-in-folder =
 ## Onboarding Finish Setup checklist
 
 onboarding-checklist-button-label = Орнатуды аяқтау
+onboarding-aw-finish-setup-button =
+    .label = Орнатуды аяқтау
+    .tooltiptext = { -brand-short-name } орнатуын аяқтау
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = Бақылаудан кеңейтілген қорғаныс іске қосулы
+trustpanel-etp-label-disabled = Бақылаудан кеңейтілген қорғаныс сөндірулі
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = Бақылаудан кеңейтілген қорғаныс: { $host } үшін іске қосылған
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = Бақылаудан кеңейтілген қорғаныс: { $host } үшін сөндірілген
+trustpanel-etp-description-enabled = Бұл сайтта бірдеңе бұзылған болып көрінсе, қорғанысты сөндіріп көріңіз.
+trustpanel-etp-description-disabled = { -brand-product-name } компаниялар сізді азырақ бақылауы керек деп есептейді. Қорғанысты іске қосқанда, біз мүмкіндігінше көп трекерлерді бұғаттаймыз.
+trustpanel-connection-label-secure = Байланыс қауіпсіз
+trustpanel-connection-label-insecure = Байланыс қауіпсіз емес
+trustpanel-description-enabled = Сіз қорғалғансыз. Бірдеңені байқасақ, сізге хабарлаймыз
+trustpanel-header-disabled = Сіз қорғаныстарды сөндірдіңіз
+trustpanel-description-disabled = { -brand-product-name } жұмыстан тыс. Біз қорғаныстарды қайта іске қосуды ұсынамыз.
+trustpanel-clear-cookies-button = Cookies файлдары және сайт деректерін тазарту
+trustpanel-privacy-link = Жекелік баптаулары
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = { $host } үшін cookie файлдары мен сайт деректерін өшіру
+trustpanel-clear-cookies-description = Cookie файлдары мен сайт деректерін өшіру сізді веб-сайттардан шығаруы және сауда қоржындарын тазалауы мүмкін.
+trustpanel-clear-cookies-subview-button-clear = Тазарту
+trustpanel-clear-cookies-subview-button-cancel = Бас тарту
+trustpanel-connection-secure = Бұл сайтқа қауіпсіз түрде байланысқансыз.
+trustpanel-connection-not-secure = Бұл сайтқа қауіпсіз түрде байланысқан емессіз.
+trustpanel-siteinformation-morelink = Сайт туралы қосымша ақпарат
+trustpanel-blocker-see-all = Барлығын қарау
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = { $host } үшін бақылаудан қорғаныстар
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-list-label-tracking-content = Бақылайтын мазмұн
+trustpanel-list-label-fingerprinter =
+    { $count ->
+        [one] { $count } цифрлық саусақ іздерін жинаушы
+       *[other] { $count } цифрлық саусақ іздерін жинаушы
+    }
+trustpanel-list-label-social-tracking =
+    { $count ->
+        [one] { $count } әлеуметтік желі медиа трекері
+       *[other] { $count } әлеуметтік желі медиа трекері
+    }
+trustpanel-list-label-cryptominer =
+    { $count ->
+        [one] { $count } криптомайнер
+       *[other] { $count } криптомайнер
+    }
+trustpanel-tracking-content-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } { $count } трекерді бұғаттады
+       *[other] { -brand-product-name } { $count } трекерді бұғаттады
+    }
+trustpanel-tracking-content-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } { $count } трекерді рұқсат етті
+       *[other] { -brand-product-name } { $count } трекерді рұқсат етті
+    }
+trustpanel-tracking-content-tab-list-header = Бұл сайттар сізді қадағалауға тырысуда:
+trustpanel-cryptominer-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } { $count } криптомайнерді бұғаттады
+       *[other] { -brand-product-name } { $count } криптомайнерді бұғаттады
+    }
+trustpanel-cryptominer-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } { $count } криптомайнерді рұқсат етті
+       *[other] { -brand-product-name } { $count } криптомайнерді рұқсат етті
+    }
+trustpanel-cryptominer-tab-list-header = Бұл сайттар криптомайнингпен айналасуға тырысуда:

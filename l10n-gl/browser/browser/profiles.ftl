@@ -45,6 +45,8 @@ avatar-selector-save-button =
     .label = Gardar
 avatar-selector-upload-file = Cargar un ficheiro
 avatar-selector-drag-file = Ou arrastra un ficheiro aquí
+avatar-selector-add-image = Engadir unha imaxe
+avatar-selector-crop = Recortar
 edit-profile-page-no-name = Ponlle un nome a este perfil para axudarche a atopalo máis tarde. Podes renomealo en calquera momento.
 edit-profile-page-duplicate-name = O nome do perfil xa está en uso. Proba cun nome novo.
 edit-profile-page-profile-saved = Gardado
@@ -114,22 +116,101 @@ book-avatar-alt =
     .alt = Libro
 briefcase-avatar-alt =
     .alt = Maletín
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = Lenzo
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-alt =
+    .alt = Artesanía
 flower-avatar-alt =
     .alt = Flor
+folder-avatar-alt =
+    .alt = Cartafol
+hammer-avatar-alt =
+    .alt = Martelo
 heart-avatar-alt =
     .alt = Corazón
+heart-rate-avatar-alt =
+    .alt = Frecuencia cardíaca
+history-avatar-alt =
+    .alt = Historial
+leaf-avatar-alt =
+    .alt = Folla
+lightbulb-avatar-alt =
+    .alt = Bombilla
+makeup-avatar-alt =
+    .alt = Maquillaxe
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = Mensaxe
+musical-note-avatar-alt =
+    .alt = Nota musical
+palette-avatar-alt =
+    .alt = Paleta
+paw-print-avatar-alt =
+    .alt = Pegada da pata
+plane-avatar-alt =
+    .alt = Avión
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = Agasallo
 shopping-avatar-alt =
     .alt = Carro da compra
+soccer-avatar-alt =
+    .alt = Fútbol
+sparkle-single-avatar-alt =
+    .alt = Brillo
 star-avatar-alt =
     .alt = Estrela
+video-game-controller-avatar-alt =
+    .alt = Controlador de videoxogos
 custom-avatar-alt =
     .alt = Avatar personalizado
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = Favicon predeterminado
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = Diamante
+barbell-avatar-alt =
+    .alt = Barra
+bike-avatar-alt =
+    .alt = Bicicleta
 
 ## Labels for default avatar icons
 
 book-avatar = Libro
 briefcase-avatar = Maletín
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = Lenzo
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar = Artesanía
+custom-avatar = Avatar personalizado
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = Favicon predeterminado
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = Diamante
 flower-avatar = Flor
+folder-avatar = Cartafol
+hammer-avatar = Martelo
 heart-avatar = Corazón
+heart-rate-avatar = Frecuencia cardíaca
+history-avatar = Historial
+leaf-avatar = Folla
+lightbulb-avatar = Bombilla
+makeup-avatar = Maquillaxe
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = Mensaxe
+musical-note-avatar = Nota musical
+palette-avatar = Paleta
+paw-print-avatar = Pegada da pata
+plane-avatar = Avión
+# Present refers to a gift box, not the current time period
+present-avatar = Agasallo
 shopping-avatar = Carro da compra
+soccer-avatar = Fútbol
+sparkle-single-avatar = Brillo
 star-avatar = Estrela
+video-game-controller-avatar = Controlador de videoxogos
+barbell-avatar = Barra
+bike-avatar = Bicicleta

@@ -95,6 +95,16 @@ genai-menu-no-provider =
     .label = Demanda a un chatbot IA
 genai-menu-choose-chatbot =
     .label = Elige un chatbot IA
+genai-menu-ask-generic-2 =
+    .label = Demandar a robot confabulator IA
+    .accesskey = f
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = Demandar a  { $provider }
+    .accesskey = d
+genai-menu-no-provider-2 =
+    .label = Demandar a un robot confabulator IA
+    .accesskey = f
 
 ## Chatbot header
 

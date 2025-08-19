@@ -141,6 +141,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = Otvoriť panel správ
 urlbar-geolocation-notification-anchor =
     .tooltiptext = Otvoriť panel so žiadosťou o polohu
+urlbar-localhost-notification-anchor =
+    .tooltiptext = Spravovať prístup k lokálnym zariadeniam pre túto stránku
+urlbar-local-network-notification-anchor =
+    .tooltiptext = Spravovať zdieľanie prístupu k lokálnej sieti s touto stránkou
 urlbar-xr-notification-anchor =
     .tooltiptext = Otvoriť panel povolení pre virtuálnu realitu
 urlbar-storage-access-anchor =
@@ -207,6 +211,9 @@ urlbar-result-menu-show-less-frequently =
     .label = Zobrazovať menej často
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = Nezobrazovať návrhy počasia
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Otvoriť ponuku
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Ďakujeme za vašu spätnú väzbu
@@ -238,6 +245,10 @@ urlbar-search-mode-actions = Akcie
 
 urlbar-geolocation-blocked =
     .tooltiptext = Tejto stránke ste zakázali zisťovať vašu polohu.
+urlbar-localhost-blocked =
+    .tooltiptext = Zablokovali ste pripojenia lokálnych zariadení pre túto webovú stránku.
+urlbar-local-network-blocked =
+    .tooltiptext = Zablokovali ste lokálne sieťové pripojenia pre túto webovú stránku.
 urlbar-xr-blocked =
     .tooltiptext = Tejto stránke ste zakázali prístup k zariadeniam pre virtuálnu realitu.
 urlbar-web-notifications-blocked =
@@ -797,6 +808,29 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature } °{ $unit }</st
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · Sponzorované
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = Získajte údaje o akciovom trhu priamo vo vyhľadávacom panel
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = Zobrazí novinky z trhu a ďalšie informácie od našich partnerov, ak zdieľate údaje o vyhľadávacích dopytoch so spoločnosťou { -vendor-short-name }. <a data-l10n-name="learn-more-link">Ďalšie informácie</a>
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Zobrazovať návrhy
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Teraz nie
+urlbar-result-realtime-opt-in-dismiss = Zavrieť
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = Nezobrazovať tieto návrhy
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = Nezobrazovať návrhy z akciových trhov
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = Ďakujeme za vašu spätnú väzbu. Návrhy z akciových trhov sa vám už nebudú zobrazovať.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = Ďakujeme za vašu spätnú väzbu. Tieto návrhy sa vám už nebudú zobrazovať.
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -830,6 +864,8 @@ urlbar-searchmode-default =
 urlbar-searchmode-popup-description = Tentoraz vyhľadať pomocou:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Nastavenia vyhľadávania
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Nové
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1157,6 +1193,10 @@ tabs-toolbar-list-all-tabs =
     .label = Zoznam všetkých kariet
     .tooltiptext = Zoznam všetkých kariet
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = Ak chcete kartu pripnúť, presuňte ju sem
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
@@ -1333,3 +1373,166 @@ onboarding-checklist-button-label = Dokončiť nastavenie
 onboarding-aw-finish-setup-button =
     .label = Dokončiť nastavenie
     .tooltiptext = Dokončiť nastavenie { -brand-short-name(case: "gen") }
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = Rozšírená ochrana pred sledovaním je zapnutá
+trustpanel-etp-label-disabled = Rozšírená ochrana pred sledovaním je vypnutá
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = Rozšírená ochrana pred sledovaním: zapnutá pre { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = Rozšírená ochrana pred sledovaním: vypnutá pre { $host }
+trustpanel-etp-description-enabled = Ak sa niečo na tejto stránke javí ako nefunkčné, skúste vypnúť ochranu.
+trustpanel-etp-description-disabled = { -brand-product-name } si myslí, že spoločnosti by vás mali menej sledovať. Keď zapnete ochranu, zablokujeme čo najviac sledovacích zariadení.
+trustpanel-connection-label-secure = Pripojenie je zabezpečené
+trustpanel-connection-label-insecure = Pripojenie nie je zabezpečené
+trustpanel-header-enabled = { -brand-product-name } je v strehu
+trustpanel-description-enabled = Ste chránení. Ak niečo zistíme, dáme vám vedieť
+trustpanel-header-disabled = Ochrana je vypnutá
+trustpanel-description-disabled = { -brand-product-name } nie je v strehu. Odporúčame vám znova zapnúť ochranu.
+trustpanel-clear-cookies-button = Vymazať cookies a údaje stránky
+trustpanel-privacy-link = Nastavenia ochrany súkromia
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = Vymazať súbory cookie a údaje stránok pre { $host }
+trustpanel-clear-cookies-description = Odstránenie súborov cookie a údajov stránok vás môže odhlásiť z webových stránok a vymazať nákupné košíky.
+trustpanel-clear-cookies-subview-button-clear = Vymazať
+trustpanel-clear-cookies-subview-button-cancel = Zrušiť
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = Ochrana pripojenia pre { $host }
+trustpanel-connection-secure = Pripojenie k tejto stránke je zabezpečené.
+trustpanel-connection-not-secure = Pripojenie k tejto stránke nie je zabezpečené.
+trustpanel-siteinformation-morelink = Ďalšie informácie o stránke
+trustpanel-blocker-see-all = Zobraziť všetko
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = Ochrana pred sledovaním pre { $host }
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header =
+    { $count ->
+        [one] Na tejto stránke bol zablokovaný <span>{ $count }</span> sledovací prvok
+        [few] Na tejto stránke boli zablokované <span>{ $count }</span> sledovacie prvky
+        [many] Na tejto stránke bolo zablokovaných <span>{ $count }</span> sledovacích prvkov
+       *[other] Na tejto stránke bolo zablokovaných <span>{ $count }</span> sledovacích prvkov
+    }
+trustpanel-blocker-description = { -brand-product-name } si myslí, že spoločnosti by vás mali sledovať menej. Preto blokujeme toľko, koľko sa dá.
+trustpanel-blocked-header = { -brand-product-name } pre vás zablokoval tieto veci:
+trustpanel-tracking-header = { -brand-product-name } povolil tieto veci, aby stránky fungovali správne:
+trustpanel-tracking-description = Bez sledovacích prvkov nemusia niektoré tlačidlá, formuláre a prihlasovacie polia fungovať správne.
+trustpanel-insecure-section-header = Vaše pripojenie nie je zabezpečené
+trustpanel-insecure-description = Údaje, ktoré odosielate na túto stránku, nie sú šifrované. Môžu byť zobrazené, ukradnuté alebo zmenené.
+trustpanel-list-label-tracking-cookies =
+    { $count ->
+        [one] { $count } sledovací súbor cookie tretích strán
+        [few] { $count } sledovacie súbory cookies tretích strán
+        [many] { $count } sledovacích súborov cookies tretích strán
+       *[other] { $count } sledovacích súborov cookies tretích strán
+    }
+trustpanel-list-label-tracking-content = Sledovací obsah
+trustpanel-list-label-fingerprinter =
+    { $count ->
+        [one] { $count } čítačka digitálnych odtlačkov
+        [few] { $count } čítačky digitálnych odtlačkov
+        [many] { $count } čítačiek digitálnych odtlačkov
+       *[other] { $count } čítačiek digitálnych odtlačkov
+    }
+trustpanel-list-label-social-tracking =
+    { $count ->
+        [one] { $count } sledovací prvok sociálnych médií
+        [few] { $count } sledovacie prvky sociálnych médií
+        [many] { $count } sledovacích prvkov sociálnych médií
+       *[other] { $count } sledovacích prvkov sociálnych médií
+    }
+trustpanel-list-label-cryptominer =
+    { $count ->
+        [one] { $count } ťažiar kryptomien
+        [few] { $count } ťažiari kryptomien
+        [many] { $count } ťažiarov kryptomien
+       *[other] { $count } ťažiarov kryptomien
+    }
+trustpanel-social-tracking-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } zablokoval { $count } sledovací prvok sociálnych médií
+        [few] { -brand-product-name } zablokoval { $count } sledovacie prvky sociálnych médií
+        [many] { -brand-product-name } zablokoval { $count } sledovacích prvkov sociálnych médií
+       *[other] { -brand-product-name } zablokoval { $count } sledovacích prvkov sociálnych médií
+    }
+trustpanel-social-tracking-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } povolil { $count } sledovací prvok sociálnych médií
+        [few] { -brand-product-name } povolil { $count } sledovacie prvky sociálnych médií
+        [many] { -brand-product-name } povolil { $count } sledovacích prvkov sociálnych médií
+       *[other] { -brand-product-name } povolil { $count } sledovacích prvkov sociálnych médií
+    }
+trustpanel-social-tracking-tab-list-header = Tieto stránky sa vás snažia sledovať:
+trustpanel-tracking-cookies-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } zablokoval { $count } sledovací súbor cookie tretích strán
+        [few] { -brand-product-name } zablokoval { $count } sledovacie súbory cookies tretích strán
+        [many] { -brand-product-name } zablokoval { $count } sledovacích súborov cookies tretích strán
+       *[other] { -brand-product-name } zablokoval { $count } sledovacích súborov cookies tretích strán
+    }
+trustpanel-tracking-cookies-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } povolil { $count } sledovací súbor cookie tretích strán
+        [few] { -brand-product-name } povolil { $count } sledovacie súbory cookies tretích strán
+        [many] { -brand-product-name } povolil { $count } sledovacích súborov cookies tretích strán
+       *[other] { -brand-product-name } povolil { $count } sledovacích súborov cookies tretích strán
+    }
+trustpanel-tracking-cookies-tab-list-header = Tieto stránky sa vás snažia sledovať:
+trustpanel-tracking-content-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } zablokoval { $count } sledovací prvok
+        [few] { -brand-product-name } zablokoval { $count } sledovacie prvky
+        [many] { -brand-product-name } zablokoval { $count } sledovacích prvkov
+       *[other] { -brand-product-name } zablokoval { $count } sledovacích prvkov
+    }
+trustpanel-tracking-content-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } povolil { $count } sledovací prvok
+        [few] { -brand-product-name } povolil { $count } sledovacie prvky
+        [many] { -brand-product-name } povolil { $count } sledovacích prvkov
+       *[other] { -brand-product-name } povolil { $count } sledovacích prvkov
+    }
+trustpanel-tracking-content-tab-list-header = Tieto stránky sa vás snažia sledovať:
+trustpanel-fingerprinter-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } zablokoval { $count } čítačku digitálnych odtlačkov
+        [few] { -brand-product-name } zablokoval { $count } čítačky digitálnych odtlačkov
+        [many] { -brand-product-name } zablokoval { $count } čítačiek digitálnych odtlačkov
+       *[other] { -brand-product-name } zablokoval { $count } čítačiek digitálnych odtlačkov
+    }
+trustpanel-fingerprinter-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } povolil { $count } čítačku digitálnych odtlačkov
+        [few] { -brand-product-name } povolil { $count } čítačky digitálnych odtlačkov
+        [many] { -brand-product-name } povolil { $count } čítačiek digitálnych odtlačkov
+       *[other] { -brand-product-name } povolil { $count } čítačiek digitálnych odtlačkov
+    }
+trustpanel-fingerprinter-list-header = Tieto stránky sa snažia odhaliť vaše digitálne odtlačky:
+trustpanel-cryptominer-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } zablokoval { $count } ťažiara kryptomien
+        [few] { -brand-product-name } zablokoval { $count } ťažiarov kryptomien
+        [many] { -brand-product-name } zablokoval { $count } ťažiarov kryptomien
+       *[other] { -brand-product-name } zablokoval { $count } ťažiarov kryptomien
+    }
+trustpanel-cryptominer-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } povolil { $count } ťažiara kryptomien
+        [few] { -brand-product-name } povolil { $count } ťažiarov kryptomien
+        [many] { -brand-product-name } povolil { $count } ťažiarov kryptomien
+       *[other] { -brand-product-name } povolil { $count } ťažiarov kryptomien
+    }
+trustpanel-cryptominer-tab-list-header = Tieto stránky sa snažia ťažiť kryptomeny:

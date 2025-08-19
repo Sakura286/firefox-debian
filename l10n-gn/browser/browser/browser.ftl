@@ -141,6 +141,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = Eike ñe’ẽmondo rupápe
 urlbar-geolocation-notification-anchor =
     .tooltiptext = Tendaite jerurepy rupa ijurujáva
+urlbar-localhost-notification-anchor =
+    .tooltiptext = Eñangareko mba’e’okápe jeike ko tendápe g̃uarã
+urlbar-local-network-notification-anchor =
+    .tooltiptext = Eñangareko ñandutípe jeike jeporu joja ko tenda ndive
 urlbar-xr-notification-anchor =
     .tooltiptext = Embojuruja ñemoneĩ rupa añetegua ñanduti rehegua
 urlbar-storage-access-anchor =
@@ -207,6 +211,9 @@ urlbar-result-menu-show-less-frequently =
     .label = Ehechauka sa’ive eikóvo
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = Ani ehechauka je’epy arapytu rehegua
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Eike poravorãme
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Aguyje nde jehaipyrére
@@ -238,6 +245,10 @@ urlbar-search-mode-actions = Ñemongu’e
 
 urlbar-geolocation-blocked =
     .tooltiptext = Ejokóma marandu ejuhukuaa hag̃ua ko ñanduti renda.
+urlbar-localhost-blocked =
+    .tooltiptext = Ejokóma umi mba’e’okápe jeikekuaa ñanduti roguépe g̃uarã.
+urlbar-local-network-blocked =
+    .tooltiptext = Ejokóma umi mba’e’okápe jeikekuaa ko ñandutípe g̃uarã.
 urlbar-xr-blocked =
     .tooltiptext = Ejokóma mba’e’okápe jeike añetegua ñanduti ko tendápe g̃uarã.
 urlbar-web-notifications-blocked =
@@ -793,6 +804,27 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · Ykekopyre
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = Eru mba’ekuaarã mba’erepy ñemuhaguasugua jehekahápe
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Ñemoñe’ẽ jehechauka
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Ani ko’ág̃a
+urlbar-result-realtime-opt-in-dismiss = Mboyke
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = Ani ehechauka ko’ã ñemoñe’ẽ
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = Ani ehechauka ñemoñe’ẽ ñemuhagua
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = Aguyje ne remiandúre. Nderehechamoʼãvéima je’epy ñemuhaguasugua.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = Aguyje ne remiandu rehe. Nderehechamoʼãvéima ko’ã temiandu.
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -826,6 +858,8 @@ urlbar-searchmode-default =
 urlbar-searchmode-popup-description = Ko’ág̃a eheka hendive:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Jehekaha ñemboheko
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Pyahu
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1153,6 +1187,10 @@ tabs-toolbar-list-all-tabs =
     .label = Opaite tendayke jehechauka
     .tooltiptext = Opaite tendayke jehechauka
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = Epoi ápe tendayke emboja hag̃ua
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
@@ -1321,3 +1359,65 @@ onboarding-checklist-button-label = Emohu’ã ñemboheko
 onboarding-aw-finish-setup-button =
     .label = Emohu’ã ñemboheko
     .tooltiptext = Emohu’ã ne ñemboheko { -brand-short-name }
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = Tapykueho mo’ãha iporãvéva hendýma
+trustpanel-etp-label-disabled = Tapykueho mo’ãha iporãvéva ojejoko
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = Jehapykueho mo’ãha oikóva: { $host }-pe g̃uarã
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = Jehapykueho mo’ãha oikóva: ogue { $host }-pe g̃uarã
+trustpanel-etp-description-enabled = Oĩrõ ndoikoporãiva ko tendápe g̃uarã, eñeha’ã eipe’a umi ñemo’ãha.
+trustpanel-connection-label-secure = Eike tekorosãme
+trustpanel-connection-label-insecure = Eike tekorosã’ỹme
+trustpanel-header-enabled = { -brand-product-name } oma’ẽmeme
+trustpanel-header-disabled = Emboguéma umi ñemo’ãha
+trustpanel-clear-cookies-button = Emboguete kookie ha mba’ekuaarã tendágui
+trustpanel-privacy-link = Ñemigua ñemboheko
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = Embogue kookie ha tenda mba’ekuaarã { $host }-pe g̃uarã
+trustpanel-clear-cookies-subview-button-clear = Mopotĩ
+trustpanel-clear-cookies-subview-button-cancel = Heja
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = Tapykuehoha jeikerã { $host }-pe g̃uarã
+trustpanel-connection-secure = Eikehína tekorosãme ko tendápe.
+trustpanel-connection-not-secure = Nde jeike ko tendapegua nahekorosãi.
+trustpanel-siteinformation-morelink = Maranduve tenda rehegua
+trustpanel-blocker-see-all = Hechapa
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = Tapykuehoha mo’ãha { $host }-pe g̃uarã
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocked-header = { -brand-product-name } ojoko ko’ã mba’e ndéve g̃uarã:
+trustpanel-insecure-section-header = Nde jeike nahekorosãihína
+trustpanel-list-label-tracking-content = Tetepy rapykuehoha
+trustpanel-list-label-fingerprinter =
+    { $count ->
+        [one] { $count } Kuã hũ
+       *[other] { $count } Kuã hũ
+    }
+trustpanel-list-label-social-tracking =
+    { $count ->
+        [one] { $count } Ava ñandutieta rapykuehoha
+       *[other] { $count } Ava ñandutieta rapykuehoha
+    }
+trustpanel-list-label-cryptominer =
+    { $count ->
+        [one] { $count } Criptominero
+       *[other] { $count } Criptominero
+    }
+trustpanel-social-tracking-tab-list-header = Ko’ã tenda ha’ete nderapykuehoséva:
+trustpanel-tracking-cookies-tab-list-header = Ko’ã tenda ha’ete nderapykuehoséva:

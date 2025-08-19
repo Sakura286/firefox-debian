@@ -141,6 +141,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = Wobłuk powěsćow wočinić
 urlbar-geolocation-notification-anchor =
     .tooltiptext = Wobłuk stejnišćoweho naprašowanja wočinić
+urlbar-localhost-notification-anchor =
+    .tooltiptext = Přistup lokalneho grata za tute sydło rjadować
+urlbar-local-network-notification-anchor =
+    .tooltiptext = Dźělenje přistupa wašeje lokalneje syće ze sydłom rjadować
 urlbar-xr-notification-anchor =
     .tooltiptext = Dialog za prawa wirtualneje reality wočinić
 urlbar-storage-access-anchor =
@@ -207,6 +211,9 @@ urlbar-result-menu-show-less-frequently =
     .label = Mjenje často pokazać
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = Wjedrowe daty njepokazać
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Meni wočinić
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Dźakujemy so za waš komentar
@@ -238,6 +245,10 @@ urlbar-search-mode-actions = Akcije
 
 urlbar-geolocation-blocked =
     .tooltiptext = Sće tutomu websydłu informacijie wo stejnišću zapowědźił.
+urlbar-localhost-blocked =
+    .tooltiptext = Sće zwiski lokalneho grata za tute websydło zablokował.
+urlbar-local-network-blocked =
+    .tooltiptext = Sće zwiski lokalneje syće za tute websydło zablokował.
 urlbar-xr-blocked =
     .tooltiptext = Sće přistup ke gratej wirtuelneje reality za tute websydło zablokował.
 urlbar-web-notifications-blocked =
@@ -801,6 +812,29 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · Sponserowany
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = Wobstarajće sej daty akcijowych wikow direktnje w pytanskim polu
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = Pokazajće aktualizacije wikow a wjace wot našich partnerow, hdyž daty pytanja z { -vendor-short-name } dźěliće. <a data-l10n-name="learn-more-link">Dalše informacije</a>
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Namjety pokazać
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Nic nětko
+urlbar-result-realtime-opt-in-dismiss = Zaćisnyć
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = Tute namjety njepokazać
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = Wične namjety njepokazać
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = Wulki dźak za waš komentar. Njebudźeće hižo wične namjety widźeć.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = Wulki dźak za waš komentar. Njebudźeće hižo tute namjety widźeć.
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -834,6 +868,8 @@ urlbar-searchmode-default =
 urlbar-searchmode-popup-description = Tónkróć pytać z:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Pytanske nastajenja
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Nowy
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1161,6 +1197,10 @@ tabs-toolbar-list-all-tabs =
     .label = Wšě rajtarki nalistować
     .tooltiptext = Wšě rajtarki nalistować
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = Pušćće tu, zo byšće připjał
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
@@ -1339,3 +1379,166 @@ onboarding-checklist-button-label = Konfiguraciju dokončić
 onboarding-aw-finish-setup-button =
     .label = Konfiguraciju dokónčić
     .tooltiptext = Konfiguraciju { -brand-short-name } dokónčić
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = Polěpšeny slědowanski škit je zmóžnjeny
+trustpanel-etp-label-disabled = Polěpšeny slědowanski škit je znjemóžnjeny
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = Polěpšeny slědowanski škit: Za { $host } zmóžnjeny
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = Polěpšeny slědowanski škit: Za { $host } znjemóžnjeny
+trustpanel-etp-description-enabled = Jeli něšto na tutym sydle wobškodźene wupada, spytajće škity znjemóžnić.
+trustpanel-etp-description-disabled = { -brand-product-name } měni, zo předewzaća měli wam mjenje slědować. Blokujemy tak wjele přesćěhowaki kaž móžemy, hdyž škit zmóžnjeće.
+trustpanel-connection-label-secure = Zwisk wěsty
+trustpanel-connection-label-insecure = Zwisk njewěsty
+trustpanel-header-enabled = { -brand-product-name } stražuje
+trustpanel-description-enabled = Sće škitany. Jeli něšto namakamy, zdźělimy wam to
+trustpanel-header-disabled = Sće škity znjemóžnił
+trustpanel-description-disabled = { -brand-product-name } njedźěła. Namjetujemy škity zaso zmóžnić.
+trustpanel-clear-cookies-button = Placki a sydłowe daty zhašeć
+trustpanel-privacy-link = Nastajenja priwatnosće
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = Placki a sydłowe daty za { $host } zhašeć
+trustpanel-clear-cookies-description = Hdyž placki a sydłowe daty wotstronjeće, wotzjewjeće so snano wot websydłow a wuprózdnjeće nakupowanski wozyk.
+trustpanel-clear-cookies-subview-button-clear = Zhašeć
+trustpanel-clear-cookies-subview-button-cancel = Přetorhnyć
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = Zwiskowy škit za { $host }
+trustpanel-connection-secure = Sće wěsće z tutym sydłom zwjazany.
+trustpanel-connection-not-secure = Njejsće wěsće z tutym sydłom zwjazany.
+trustpanel-siteinformation-morelink = Dalše sydłowe informacije
+trustpanel-blocker-see-all = Wšě pokazać
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = Slědowanski škit za { $host }
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header =
+    { $count ->
+        [one] <span>{ $count }</span> přesćěhowak je so na tutym sydle zablokował
+        [two] <span>{ $count }</span> přesćěhowakaj stej so na tutym sydle zablokowałoj
+        [few] <span>{ $count }</span> přesćěhowak su so na tutym sydle zablokowali
+       *[other] <span>{ $count }</span> přesćěhowakow je so na tutym sydle zablokowało
+    }
+trustpanel-blocker-description = { -brand-product-name } měni, zo předewzaća měli wam mjenje slědować. Tohodla blokujemy tak wjele kaž móžemy.
+trustpanel-blocked-header = { -brand-product-name } je tute wěcy za was zablokował:
+trustpanel-tracking-header = { -brand-product-name } je tute wěcy dowolił, zo bychu sydła korektnje fungowali:
+trustpanel-tracking-description = Někotre tłóčatka, formulary a přizjewjenske pola njemóhli bjez přesćěhowakow fungować.
+trustpanel-insecure-section-header = Waš zwisk wěsty njeje
+trustpanel-insecure-description = Daty, kotrež na tute sydło sćeleće, njejsu zaklučowane. Dadźa so wobhladać, kradnyć abo změnić.
+trustpanel-list-label-tracking-cookies =
+    { $count ->
+        [one] { $count } sydła přesahowacy slědowacy plack
+        [two] { $count } sydła přesahowacej slědowacej plackaj
+        [few] { $count } sydła přesahowace slědowace placki
+       *[other] { $count } sydła přesahowacych slědowacych plackow
+    }
+trustpanel-list-label-tracking-content = Slědowacy wobsah
+trustpanel-list-label-fingerprinter =
+    { $count ->
+        [one] { $count } zběrar porstowych wotćišćow
+        [two] { $count } zběrarjej porstowych wotćišćow
+        [few] { $count } zběrarjo porstowych wotćišćow
+       *[other] { $count } zběrarjow porstowych wotćišćow
+    }
+trustpanel-list-label-social-tracking =
+    { $count ->
+        [one] { $count } přesćěhowak socialnych medijow
+        [two] { $count } přesćěhowakaj socialnych medijow
+        [few] { $count } přesćěhowaki socialnych medijow
+       *[other] { $count } přesćěhowakow socialnych medijow
+    }
+trustpanel-list-label-cryptominer =
+    { $count ->
+        [one] { $count } kryptokopar
+        [two] { $count } kryptokoparjej
+        [few] { $count } kryptokoparjo
+       *[other] { $count } kryptokoparjow
+    }
+trustpanel-social-tracking-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } je { $count } přesćěhowak socialnych medijow zablokował
+        [two] { -brand-product-name } je { $count } přesćěhowakaj socialnych medijow zablokował
+        [few] { -brand-product-name } je { $count } přesćěhowaki socialnych medijow zablokował
+       *[other] { -brand-product-name } je { $count } přesćěhowakow socialnych medijow zablokował
+    }
+trustpanel-social-tracking-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } je { $count } přesćěhowak socialnych medijow dowolił
+        [two] { -brand-product-name } je { $count } přesćěhowakaj socialnych medijow dowolił
+        [few] { -brand-product-name } je { $count } přesćěhowaki socialnych medijow dowolił
+       *[other] { -brand-product-name } je { $count } přesćěhowakow socialnych medijow dowolił
+    }
+trustpanel-social-tracking-tab-list-header = Tute sydła pospytuja wam slědować:
+trustpanel-tracking-cookies-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } je { $count } sydła přesahowacy slědowacy plack zablokował
+        [two] { -brand-product-name } je { $count } sydła přesahowacej slědowacej plackaj zablokował
+        [few] { -brand-product-name } je { $count } sydła přesahowace slědowace placki zablokował
+       *[other] { -brand-product-name } je { $count } sydła přesahowacych slědowacych plackow zablokował
+    }
+trustpanel-tracking-cookies-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } je { $count } sydła přesahowacy slědowacy plack dowolił
+        [two] { -brand-product-name } je { $count } sydła přesahowacej slědowacej plackaj dowolił
+        [few] { -brand-product-name } je { $count } sydła přesahowace slědowace placki dowolił
+       *[other] { -brand-product-name } je { $count } sydła přesahowacych slědowacych plackow dowolił
+    }
+trustpanel-tracking-cookies-tab-list-header = Tute sydła pospytuja wam slědować:
+trustpanel-tracking-content-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } je { $count } přesćěhowak zablokował
+        [two] { -brand-product-name } je { $count } přesćěhowakaj zablokował
+        [few] { -brand-product-name } je { $count } přesćěhowaki zablokował
+       *[other] { -brand-product-name } je { $count } přesćěhowakow zablokował
+    }
+trustpanel-tracking-content-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } je { $count } přesćěhowak dowolił
+        [two] { -brand-product-name } je { $count } přesćěhowakaj dowolił
+        [few] { -brand-product-name } je { $count } přesćěhowaki dowolił
+       *[other] { -brand-product-name } je { $count } přesćěhowakow dowolił
+    }
+trustpanel-tracking-content-tab-list-header = Tute sydła pospytuja wam slědować:
+trustpanel-fingerprinter-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } je { $count } zběrarja porstowych wotćišćow zablokował
+        [two] { -brand-product-name } je { $count } zběrarjow porstowych wotćišćow zablokował
+        [few] { -brand-product-name } je { $count } zběrarjow porstowych wotćišćow zablokował
+       *[other] { -brand-product-name } je { $count } zběrarjow porstowych wotćišćow zablokował
+    }
+trustpanel-fingerprinter-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } je { $count } zběrarja porstowych wotćišćow dowolił
+        [two] { -brand-product-name } je { $count } zběrarjow porstowych wotćišćow dowolił
+        [few] { -brand-product-name } je { $count } zběrarjow porstowych wotćišćow dowolił
+       *[other] { -brand-product-name } je { $count } zběrarjow porstowych wotćišćow dowolił
+    }
+trustpanel-fingerprinter-list-header = Tute sydło pospytuje, porstowe wotćišće wot was wzać:
+trustpanel-cryptominer-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } je { $count } kryptokoparja zablokował
+        [two] { -brand-product-name } je { $count } kryptokoparjej zablokował
+        [few] { -brand-product-name } je { $count } kryptokoparjow zablokował
+       *[other] { -brand-product-name } je { $count } kryptokoparjow zablokował
+    }
+trustpanel-cryptominer-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } je { $count } kryptokoparja dowolił
+        [two] { -brand-product-name } je { $count } kryptokoparjej dowolił
+        [few] { -brand-product-name } je { $count } kryptokoparjow dowolił
+       *[other] { -brand-product-name } je { $count } kryptokoparjow dowolił
+    }
+trustpanel-cryptominer-tab-list-header = Tute sydła kryptokopanje pospytuja:

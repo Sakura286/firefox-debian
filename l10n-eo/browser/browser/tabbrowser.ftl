@@ -158,7 +158,7 @@ tabbrowser-confirm-open-multiple-tabs-checkbox = Averti min se malfermado de plu
 
 tabbrowser-confirm-caretbrowsing-title = Esplorado per montrilo
 tabbrowser-confirm-caretbrowsing-message = Premo de F7 ŝaltas aŭ malŝaltas la esploradon per montrilo. Tiu trajto metas moveblan montrilon en retpaĝojn, kiu permesas al vi elekti tekston per la klavaro. Ĉu vi volas ŝalti la esploradon per montrilo?
-tabbrowser-confirm-caretbrowsing-checkbox = Ne montri ĉi tiun dialogon denove.
+tabbrowser-confirm-caretbrowsing-checkbox = Ne montri tiun ĉi dialogon denove.
 
 ## Confirmation dialog for closing all duplicate tabs
 
@@ -222,7 +222,9 @@ tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Nuna fenestro
 
-## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. Defaults to the value
+##                          of tab-group-name-default.
 
 tab-group-editor-title-create = Krei grupon de langetoj
 tab-group-editor-title-edit = Administri grupon de langetoj
@@ -252,16 +254,14 @@ tab-group-editor-color-selector2-gray = Griza
     .title = Griza
 tab-group-editor-color-selector2-red = Ruĝa
     .title = Ruĝa
-# Variables:
-#  $tabGroupName (String): The name of the tab group. Defaults to the value
-#                          of tab-group-name-default.
 tab-group-description = { $tabGroupName } — Grupo de langetoj
+tab-group-label-tooltip-collapsed = { $tabGroupName } — Faldita
+tab-group-label-tooltip-expanded = { $tabGroupName } — Malfaldita
 tab-context-unnamed-group =
     .label = Grupo sen nomo
 tab-group-name-default = Grupo sen nomo
 
-## Variables:
-##  $tabCount (Number): the number of tabs that are affected by the action.
+##
 
 tab-context-move-tab-to-new-group =
     .label =
@@ -303,6 +303,16 @@ tab-context-ungroup-tab =
            *[other] Forigi el grupoj
         }
     .accesskey = F
+# When a tab group containing the active tab is collapsed, the active tab
+# remains visible. An indicator appears at the end of the group showing the
+# number of remaining tabs that are hidden by the collapsed group,
+# e.g. "+2" for a group with 3 total tabs.
+tab-group-overflow-count = +{ $tabCount }
+tab-group-overflow-count-tooltip =
+    { $tabCount ->
+        [one] alia langeto
+       *[other] { $tabCount } aliaj langetoj
+    }
 
 ## Open/saved tab group context menu
 

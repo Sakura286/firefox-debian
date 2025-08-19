@@ -112,6 +112,26 @@ fxa-adoption-passwords-subtitle = 将密码加密同步到您的其他设备，�
 # Opens Mozilla accounts sign-up page
 fxa-adoption-passwords-primary-button-label = 注册
 
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = 换用 Windows 11 前，别忘了带走珍贵的数据。
+windows-10-eos-sync-urgency-subtitle-1 = 立即同步，确保 { -brand-short-name } 书签、密码、设置安全无虞，方便以后轻松恢复。
+windows-10-eos-sync-urgency-title-2 = 要告别 Windows 10 了？数据也要安稳搬新家。
+windows-10-eos-sync-urgency-subtitle-2 = 即使您并不经常使用 { -brand-short-name }，也可通过同步来确保书签和密码安全无虞、随时可用。
+windows-10-eos-sync-new-device-title-1 = 从零开始的新设备生活可不好受。
+windows-10-eos-sync-new-device-subtitle-1 = 开启同步，以便日后将 { -brand-short-name } 书签、密码、偏好的设置带进新设备。
+windows-10-eos-sync-new-device-title-2 = 打算换用新设备？别忘了把重要数据带过去。
+windows-10-eos-sync-new-device-subtitle-2 = 无论您是否经常使用 { -brand-short-name }，都可通过同步来保护书签、密码、设置。
+windows-10-eos-sync-new-device-primary-label = 立即同步
+windows-10-eos-sync-general-title-1 = 保护已专属于您的 { -brand-short-name }。
+windows-10-eos-sync-general-subtitle-1 = 备份与同步密码、书签、设置等数据，保护您的珍贵数据。
+windows-10-eos-sync-general-title-2 = 备份密码和书签，时机正好。
+windows-10-eos-sync-general-subtitle-2 = 立即同步，保护 { -brand-short-name } 为您保管的数据，更方便随时随地取用。
+windows-10-eos-sync-tour-title-1 = 标签页太多了？用标签页群组收拾整齐。
+windows-10-eos-sync-tour-subtitle-1 = 将标签页拖放到另一个标签页之上即可创建群组，让标签页井井有条。
+windows-10-eos-sync-tour-title-2 = 做足准备换用 Windows 11。
+windows-10-eos-sync-tour-subtitle-2 = 在更换系统前，同步并备份书签、密码、设置。
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = 在侧栏中显示标签页标题

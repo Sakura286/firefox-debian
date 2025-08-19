@@ -45,6 +45,8 @@ avatar-selector-save-button =
     .label = Gem
 avatar-selector-upload-file = Upload en fil
 avatar-selector-drag-file = Eller træk en fil herhen.
+avatar-selector-add-image = Tilføj et billede
+avatar-selector-crop = Beskær
 edit-profile-page-no-name = Giv denne profil et navn for at hjælpe dig med at finde den senere. Omdøb den når som helst.
 edit-profile-page-duplicate-name = Profilnavnet er allerede i brug. Prøv et nyt navn.
 edit-profile-page-profile-saved = Gemt
@@ -113,23 +115,110 @@ profiles-moss-theme-2 = Mosgrøn
 book-avatar-alt =
     .alt = Bog
 briefcase-avatar-alt =
-    .alt = Mappe
+    .alt = Attachemappe
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = Lærred
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-alt =
+    .alt = Håndværk
 flower-avatar-alt =
     .alt = Blomst
+folder-avatar-alt =
+    .alt = Mappe
+hammer-avatar-alt =
+    .alt = Hammer
 heart-avatar-alt =
     .alt = Hjerte
+heart-rate-avatar-alt =
+    .alt = Hjerterytme
+history-avatar-alt =
+    .alt = Historie
+leaf-avatar-alt =
+    .alt = Blad
+lightbulb-avatar-alt =
+    .alt = Lyspære
+makeup-avatar-alt =
+    .alt = Makeup
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = Meddelelse
+musical-note-avatar-alt =
+    .alt = Node (musik)
+palette-avatar-alt =
+    .alt = Palet
+paw-print-avatar-alt =
+    .alt = Poteaftryk
+plane-avatar-alt =
+    .alt = Fly
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = Gave
 shopping-avatar-alt =
     .alt = Indkøbsvogn
+soccer-avatar-alt =
+    .alt = Fodbold
+sparkle-single-avatar-alt =
+    .alt = Glitter
 star-avatar-alt =
     .alt = Stjerne
+video-game-controller-avatar-alt =
+    .alt = Videospils-controller
 custom-avatar-alt =
     .alt = Tilpas avatar
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = Standard-favicon
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = Diamant
+barbell-avatar-alt =
+    .alt = Vægtstang
+bike-avatar-alt =
+    .alt = Cykel
 
 ## Labels for default avatar icons
 
 book-avatar = Bog
-briefcase-avatar = Mappe
+briefcase-avatar = Attachemappe
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = Lærred
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar = Håndværk
+custom-avatar = Tilpasset avatar
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = Standard-favicon
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = Diamant
 flower-avatar = Blomst
+folder-avatar = Mappe
+hammer-avatar = Hammer
 heart-avatar = Hjerte
+heart-rate-avatar = Hjerterytme
+history-avatar = Historik
+leaf-avatar = Blad
+lightbulb-avatar = Lyspære
+makeup-avatar = Makeup
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = Meddelelse
+musical-note-avatar = Node (musik)
+palette-avatar = Palet
+paw-print-avatar = Poteaftryk
+plane-avatar = Fly
+# Present refers to a gift box, not the current time period
+present-avatar = Gave
 shopping-avatar = Indkøbsvogn
+soccer-avatar = Fodbold
+sparkle-single-avatar = Glitter
 star-avatar = Stjerne
+video-game-controller-avatar = Videospils-controller
+custom-avatar-crop-back-button =
+    .aria-label = Tilbage
+custom-avatar-crop-view =
+    .aria-label = Beskær visning af billede
+custom-avatar-crop-area =
+    .aria-label = Tilpas område for beskæring
+custom-avatar-drag-handle =
+    .aria-label = Ændr størrelsen på beskæringsområdet
+barbell-avatar = Vægtstang
+bike-avatar = Cykel

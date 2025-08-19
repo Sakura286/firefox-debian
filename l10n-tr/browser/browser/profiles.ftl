@@ -45,6 +45,8 @@ avatar-selector-save-button =
     .label = Kaydet
 avatar-selector-upload-file = Dosya yükle
 avatar-selector-drag-file = Veya dosyayı buraya sürükle
+avatar-selector-add-image = Resim ekle
+avatar-selector-crop = Kırp
 edit-profile-page-no-name = Daha sonra bulmanıza yardımcı olması için bu profile bir ad verin. Daha sonra adını değiştirebilirsiniz.
 edit-profile-page-duplicate-name = Bu profil adı zaten kullanılıyor. Yeni bir ad deneyin.
 edit-profile-page-profile-saved = Kaydedildi
@@ -114,22 +116,109 @@ book-avatar-alt =
     .alt = Kitap
 briefcase-avatar-alt =
     .alt = Çanta
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = Kanvas
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-alt =
+    .alt = Zanaat
 flower-avatar-alt =
     .alt = Çiçek
+folder-avatar-alt =
+    .alt = Klasör
+hammer-avatar-alt =
+    .alt = Çekiç
 heart-avatar-alt =
     .alt = Kalp
+heart-rate-avatar-alt =
+    .alt = Nabız
+history-avatar-alt =
+    .alt = Tarih
+leaf-avatar-alt =
+    .alt = Yaprak
+lightbulb-avatar-alt =
+    .alt = Ampul
+makeup-avatar-alt =
+    .alt = Makyaj
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = Mesaj
+musical-note-avatar-alt =
+    .alt = Müzik notası
+palette-avatar-alt =
+    .alt = Palet
+paw-print-avatar-alt =
+    .alt = Pati izi
+plane-avatar-alt =
+    .alt = Uçak
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = Armağan
 shopping-avatar-alt =
     .alt = Alışveriş arabası
+soccer-avatar-alt =
+    .alt = Futbol
+sparkle-single-avatar-alt =
+    .alt = Parıltı
 star-avatar-alt =
     .alt = Yıldız
+video-game-controller-avatar-alt =
+    .alt = Video oyun kumandası
 custom-avatar-alt =
     .alt = Özel avatar
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = Varsayılan site simgesi
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = Elmas
+barbell-avatar-alt =
+    .alt = Halter
+bike-avatar-alt =
+    .alt = Bisiklet
 
 ## Labels for default avatar icons
 
 book-avatar = Kitap
 briefcase-avatar = Çanta
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = Tuval
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar = Zanaat
+custom-avatar = Özel avatar
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = Varsayılan site simgesi
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = Elmas
 flower-avatar = Çiçek
+folder-avatar = Klasör
+hammer-avatar = Çekiç
 heart-avatar = Kalp
+heart-rate-avatar = Nabız
+history-avatar = Tarih
+leaf-avatar = Yaprak
+lightbulb-avatar = Ampul
+makeup-avatar = Makyaj
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = Mesaj
+musical-note-avatar = Müzik notası
+palette-avatar = Palet
+paw-print-avatar = Pati izi
+plane-avatar = Uçak
+# Present refers to a gift box, not the current time period
+present-avatar = Armağan
 shopping-avatar = Alışveriş arabası
+soccer-avatar = Futbol
+sparkle-single-avatar = Parıltı
 star-avatar = Yıldız
+video-game-controller-avatar = Video oyun kumandası
+custom-avatar-crop-back-button =
+    .aria-label = Geri
+custom-avatar-crop-view =
+    .aria-label = Resim görünümü kırp
+custom-avatar-crop-area =
+    .aria-label = Kırpma alanını ayarla
+custom-avatar-drag-handle =
+    .aria-label = Kırpma alanını yeniden boyutlandır
+barbell-avatar = Halter
+bike-avatar = Bisiklet

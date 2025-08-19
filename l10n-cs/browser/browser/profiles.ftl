@@ -57,6 +57,8 @@ avatar-selector-save-button =
     .label = Uložit
 avatar-selector-upload-file = Nahrát soubor
 avatar-selector-drag-file = Nebo přetáhněte soubor sem
+avatar-selector-add-image = Přidat obrázek
+avatar-selector-crop = Oříznout
 edit-profile-page-no-name = Tento profil pojmenujte, abyste jej později mohli najít. Kdykoli jej můžete přejmenovat.
 edit-profile-page-duplicate-name = Tento název profilu již existuje. Zvolte jiné jméno.
 edit-profile-page-profile-saved = Uloženo
@@ -134,22 +136,109 @@ book-avatar-alt =
     .alt = Kniha
 briefcase-avatar-alt =
     .alt = Kufřík
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = Canvas
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-alt =
+    .alt = Řemeslo
 flower-avatar-alt =
     .alt = Květina
+folder-avatar-alt =
+    .alt = Složka
+hammer-avatar-alt =
+    .alt = Kladivo
 heart-avatar-alt =
     .alt = Srdce
+heart-rate-avatar-alt =
+    .alt = Srdeční frekvence
+history-avatar-alt =
+    .alt = Historie
+leaf-avatar-alt =
+    .alt = List
+lightbulb-avatar-alt =
+    .alt = Žárovka
+makeup-avatar-alt =
+    .alt = Líčení
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = Zpráva
+musical-note-avatar-alt =
+    .alt = Hudební nota
+palette-avatar-alt =
+    .alt = Paleta
+paw-print-avatar-alt =
+    .alt = Otisk tlapky
+plane-avatar-alt =
+    .alt = Letadlo
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = Dárek
 shopping-avatar-alt =
     .alt = Nákupní košík
+soccer-avatar-alt =
+    .alt = Fotbal
+sparkle-single-avatar-alt =
+    .alt = Sparkle
 star-avatar-alt =
     .alt = Hvězdička
+video-game-controller-avatar-alt =
+    .alt = Ovladač pro videohry
 custom-avatar-alt =
     .alt = Vlastní avatar
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = Výchozí ikona stránky
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = Diamant
+barbell-avatar-alt =
+    .alt = Činka
+bike-avatar-alt =
+    .alt = Kolo
 
 ## Labels for default avatar icons
 
 book-avatar = Kniha
 briefcase-avatar = Kufřík
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = Plátno
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar = Řemeslo
+custom-avatar = Vlastní avatar
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = Výchozí ikona stránky
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = Diamant
 flower-avatar = Květina
+folder-avatar = Složka
+hammer-avatar = Kladivo
 heart-avatar = Srdce
+heart-rate-avatar = Srdeční frekvence
+history-avatar = Historie
+leaf-avatar = List
+lightbulb-avatar = Žárovka
+makeup-avatar = Líčení
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = Zpráva
+musical-note-avatar = Hudební nota
+palette-avatar = Paleta
+paw-print-avatar = Otisk tlapky
+plane-avatar = Letadlo
+# Present refers to a gift box, not the current time period
+present-avatar = Dárek
 shopping-avatar = Nákupní košík
+soccer-avatar = Fotbal
+sparkle-single-avatar = Sparkle
 star-avatar = Hvězdička
+video-game-controller-avatar = Ovladač pro videohry
+custom-avatar-crop-back-button =
+    .aria-label = Zpět
+custom-avatar-crop-view =
+    .aria-label = Zobrazení oříznutého obrázku
+custom-avatar-crop-area =
+    .aria-label = Upravit oblast oříznutí
+custom-avatar-drag-handle =
+    .aria-label = Změnit velikost oblasti oříznutí
+barbell-avatar = Činka
+bike-avatar = Kolo

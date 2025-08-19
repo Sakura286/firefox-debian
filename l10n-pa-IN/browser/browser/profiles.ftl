@@ -45,6 +45,8 @@ avatar-selector-save-button =
     .label = ਸੰਭਾਲੋ
 avatar-selector-upload-file = ਫ਼ਾਇਲ ਨੂੰ ਅੱਪਲੋਡ ਕਰੋ
 avatar-selector-drag-file = ਜਾਂ ਫ਼ਾਇਲ ਨੂੰ ਇੱਥੇ ਲਿਆਓ
+avatar-selector-add-image = ਚਿੱਤਰ ਨੂੰ ਜੋੜੋ
+avatar-selector-crop = ਕਰੋਪ ਕਰੋ
 edit-profile-page-no-name = ਇਸ ਪਰੋਫਾਈਲ ਦਾ ਨਾਂ, ਜੋ ਤੁਹਾਨੂੰ ਇਸ ਨੂੰ ਲੱਭਣ ਲਈ ਸਹਾਇਕ ਹੋਵੇ। ਇਸ ਦਾ ਨਾਂ ਕਿਸੇ ਵੇਲੇ ਵੀ ਬਦਲ ਸਕਦੇ ਹੋ।
 edit-profile-page-duplicate-name = ਪਰੋਫਾਈਲ ਨਾਂ ਪਹਿਲਾਂ ਹੀ ਵਰਤਿਆ ਜਾ ਰਿਹਾ ਹੈ। ਵੱਖਰਾ ਨਾਂ ਅਜ਼ਮਾਓ।
 edit-profile-page-profile-saved = ਸੰਭਾਲਿਆ
@@ -114,22 +116,109 @@ book-avatar-alt =
     .alt = ਕਿਤਾਬ
 briefcase-avatar-alt =
     .alt = ਅਟੈਚੀ
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = ਕੈਨਵਸ
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-alt =
+    .alt = ਕਰਾਫਟ
 flower-avatar-alt =
     .alt = ਫੁੱਲ
+folder-avatar-alt =
+    .alt = ਫੋਲਡਰ
+hammer-avatar-alt =
+    .alt = ਹਥੌੜਾ
 heart-avatar-alt =
     .alt = ਦਿਲ
+heart-rate-avatar-alt =
+    .alt = ਦਿਲ ਦੀ ਧੜਕਨ
+history-avatar-alt =
+    .alt = ਅਤੀਤ
+leaf-avatar-alt =
+    .alt = ਪੱਤਾ
+lightbulb-avatar-alt =
+    .alt = ਲਾਈਟ-ਬਲੱਬ
+makeup-avatar-alt =
+    .alt = ਮੇਕਅੱਪ
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = ਸੁਨੇਹਾ
+musical-note-avatar-alt =
+    .alt = ਸੰਗੀਤ ਦਾ ਨੋਡ
+palette-avatar-alt =
+    .alt = ਰੰਗ-ਪੱਟੀ
+paw-print-avatar-alt =
+    .alt = ਪੰਜਾ
+plane-avatar-alt =
+    .alt = ਜਹਾਜ਼
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = ਤੋਹਫ਼ਾ
 shopping-avatar-alt =
     .alt = ਖਰੀਦਦਾਰੀ ਕਾਰਟ
+soccer-avatar-alt =
+    .alt = ਫੁੱਟਬਾਲ
+sparkle-single-avatar-alt =
+    .alt = ਚਮਕ
 star-avatar-alt =
     .alt = ਤਾਰਾ
+video-game-controller-avatar-alt =
+    .alt = ਵੀਡੀਓ ਗੇਮ ਕੰਟਰੋਲਰ
 custom-avatar-alt =
     .alt = ਪਸੰਦੀਦਾ ਅਵਤਾਰ
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = ਮੂਲ ਫੇਵੀਕੌਨ
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = ਹੀਰਾ
+barbell-avatar-alt =
+    .alt = ਬਾਰਬੈੱਲ
+bike-avatar-alt =
+    .alt = ਸਾਈਕਲ
 
 ## Labels for default avatar icons
 
 book-avatar = ਕਿਤਾਬ
 briefcase-avatar = ਅਟੈਚੀ
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = ਕੈਨਵਸ
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar = ਕਰਾਫਟ
+custom-avatar = ਪਸੰਦੀਦਾ ਅਵਤਾਰ
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = ਮੂਲ ਫੇਵੀਕੌਨ
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = ਹੀਰਾ
 flower-avatar = ਫੁੱਲ
+folder-avatar = ਫੋਲਡਰ
+hammer-avatar = ਹਥੌੜਾ
 heart-avatar = ਦਿਲ
+heart-rate-avatar = ਦਿਲ ਦੀ ਧੜਕਨ
+history-avatar = ਅਤੀਤ
+leaf-avatar = ਪੱਤਾ
+lightbulb-avatar = ਲਾਈਟ-ਬਲੱਬ
+makeup-avatar = ਮੇਕਅੱਪ
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = ਸੁਨੇਹਾ
+musical-note-avatar = ਸੰਗੀਤ ਦਾ ਨੋਡ
+palette-avatar = ਰੰਗ-ਪੱਟੀ
+paw-print-avatar = ਪੰਜਾ
+plane-avatar = ਜਹਾਜ਼
+# Present refers to a gift box, not the current time period
+present-avatar = ਤੋਹਫ਼ਾ
 shopping-avatar = ਖਰੀਦਦਾਰੀ ਕਾਰਟ
+soccer-avatar = ਫੁੱਟਬਾਲ
+sparkle-single-avatar = ਚਮਕ
 star-avatar = ਤਾਰਾ
+video-game-controller-avatar = ਵੀਡੀਓ ਗੇਮ ਕੰਟਰੋਲਰ
+custom-avatar-crop-back-button =
+    .aria-label = ਪਿੱਛੇ
+custom-avatar-crop-view =
+    .aria-label = ਚਿੱਤਰ ਝਲਕ ਨੂੰ ਕਰੋਪ ਕਰੋ
+custom-avatar-crop-area =
+    .aria-label = ਕਰੋਪ ਕਰਨ ਵਾਲੇ ਖੇਤਰ ਨੂੰ ਠੀਕ ਕਰੋ
+custom-avatar-drag-handle =
+    .aria-label = ਕਰੋਪ ਕਰਨ ਵਾਲੇ ਖੇਤਰ ਦਾ ਆਕਾਰ ਬਦਲੋ
+barbell-avatar = ਬਾਰਬੈੱਲ
+bike-avatar = ਸਾਈਕਲ

@@ -22,7 +22,7 @@ Build-Depends: debhelper-compat (= 12),
                libnspr4-dev (>= 2:@NSPR_VERSION@~),
 %endif
 %if USE_SYSTEM_NSS
-%define NSS_VERSION 3.113
+%define NSS_VERSION 3.114
                libnss3-dev (>= 2:@NSS_VERSION@~),
 %endif
 %if USE_SYSTEM_VPX

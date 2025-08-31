@@ -1,6 +1,8 @@
 #!/usr/bin/make -f
 TESTDIR = $(shell dh_testdir || echo no)
 ifeq (,$(TESTDIR))
+# Don't use LTO options, as they make the build too resource-intensive.
+export DEB_BUILD_MAINT_OPTIONS += optimize=-lto
 include debian/make.mk
 # Use dpkg-buildflags to get build flags, but exclude -g, that is dealt with
 # via configure options.

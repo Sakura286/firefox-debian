@@ -302,12 +302,12 @@ def main():
 
     if os.path.islink(args[0]):
         orig = os.path.realpath(args[0])
-        if not new_file:
+        if not options.new_file:
             new_file = args[0]
     else:
         orig = args[0]
         compression = file_extension(orig)
-        if not new_file:
+        if not options.new_file:
             new_file = options.package + "_" + options.upstream_version + ".orig.tar." + compression
             new_file = os.path.realpath(os.path.join(dirname(orig), new_file))
 

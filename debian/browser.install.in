@@ -45,6 +45,7 @@ usr/lib/@browser@/application.ini usr/lib/@browser@
 usr/lib/@browser@/browser/omni.ja usr/lib/@browser@/browser
 
 debian/@browser@.desktop usr/share/applications
+debian/@browser@.metainfo.xml usr/share/metainfo
 
 debian/@browser@.js etc/@browser@
 debian/vendor.js usr/share/@browser@/browser/defaults/preferences

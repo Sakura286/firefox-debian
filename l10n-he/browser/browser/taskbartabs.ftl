@@ -11,6 +11,8 @@ taskbar-tab-urlbar-button-open =
     .tooltiptext = הוספת לשונית לשורת המשימות
 taskbar-tab-urlbar-button-close =
     .tooltiptext = הסרת לשונית משורת המשימות
+taskbar-tab-urlbar-button-show = הצגת פעולת הדף ״יישומון רשת״
+taskbar-tab-urlbar-button-hide = הסתרת פעולת הדף ״יישומון רשת״
 # This string is used in the description of a Windows Start Menu
 # shortcut for a Taskbar Tab.
 # Variables:
@@ -25,3 +27,10 @@ taskbar-tab-shortcut-description = יישומון רשת של { $name }
 # use: '<' '>' ':' '"' '/' '\' '|' '?' '*' . All other characters
 # should be fine.)
 taskbar-tab-shortcut-folder = יישומוני רשת של { -brand-short-name }
+
+## These strings are used as the tooltip for the mute/unmute button.
+
+taskbar-tab-audio-mute =
+    .tooltiptext = השתקת לשונית
+taskbar-tab-audio-unmute =
+    .tooltiptext = ביטול השתקת לשונית

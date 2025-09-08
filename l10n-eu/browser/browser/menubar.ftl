@@ -133,8 +133,6 @@ menu-view-history-button =
     .label = Historia
 menu-view-synced-tabs-sidebar =
     .label = Sinkronizatutako fitxak
-menu-view-megalist-sidebar =
-    .label = Pasahitzak
 menu-view-full-zoom =
     .label = Zooma
     .accesskey = Z
@@ -250,6 +248,10 @@ menu-profiles-manage-profiles =
     .label = Kudeatu profilak
 menu-profiles-new-profile =
     .label = Profil berria
+# Variables:
+#  $profileName (String): the name of the users profile
+menu-profiles-current =
+    .label = { $profileName } (unekoa)
 
 ## Tools Menu
 

@@ -133,8 +133,6 @@ menu-view-history-button =
     .label = ਅਤੀਤ
 menu-view-synced-tabs-sidebar =
     .label = ਸਿੰਕ ਕੀਤੀਆਂ ਟੈਬਾਂ
-menu-view-megalist-sidebar =
-    .label = ਪਾਸਵਰਡ
 menu-view-full-zoom =
     .label = ਜ਼ੂਮ
     .accesskey = Z
@@ -232,7 +230,7 @@ menu-edit-bookmark =
     .label = …ਇਹ ਬੁੱਕਮਾਰਕ ਨੂੰ ਸੋਧੋ
 # "Search" is a verb, as in "Search in bookmarks"
 menu-bookmarks-search =
-    .label = ਬੁੱਕਮਾਰਕ ਖੋਜੋ
+    .label = ਬੁੱਕਮਾਰਕ ਵਿੱਚ ਖੋਜੋ
 menu-bookmarks-all-tabs =
     .label = …ਸਭ ਟੈਬਾਂ ਲਈ ਬੁੱਕਮਾਰਕ ਬਣਾਓ
 menu-bookmarks-toolbar =

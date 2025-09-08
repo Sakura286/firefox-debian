@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,19 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — Navigation private
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Navigation private
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — Navigation private
+       *[other] { -brand-full-name } Navigation private
+    }
+# This is only used on macOS; on other OSes we use the full private window
+# title (so including the brand name) as a suffix
+browser-main-private-suffix-for-content = Navigation private
 
 ##
 
@@ -401,7 +406,6 @@ quickactions-cmd-print = imprimer
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Salvar pagina como PDF
 quickactions-cmd-savepdf2 = pdf, salvar pagina
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Aperir fenestra private
 quickactions-cmd-private = navigation private
@@ -805,9 +809,9 @@ urlbar-result-weather-provider-sponsored = { $provider } · Sponsorisate
 ## Market refers to stocks, indexes, and funds.
 
 # This string is shown as title when Market suggestion are disabled.
-urlbar-result-market-opt-in-title = Obtene datos re le bursa de valores sur tu barra de recerca
+urlbar-result-market-opt-in-title = Obtene datos del mercato de valores directemente in tu barra de recerca
 # This string is shown as description when Market suggestion are disabled.
-urlbar-result-market-opt-in-description = Monstra le actualisationes re le bursa e altero ab nostre partner quando tu comparti le datos re le terminos de recerca con { -vendor-short-name }. <a data-l10n-name="learn-more-link">Pro saper plus</a>
+urlbar-result-market-opt-in-description = Monstra actualitates de mercato e plus ab nostre partners quando tu comparti le datos de tu consultas de recerca con { -vendor-short-name }. <a data-l10n-name="learn-more-link">Pro saper plus</a>
 # This string is shown as button to activate online when realtime suggestion are disabled.
 urlbar-result-realtime-opt-in-allow = Monstrar suggestiones
 # This string is shown in split button to dismiss activation the Realtime suggestion.
@@ -823,6 +827,49 @@ urlbar-result-dismissal-acknowledgment-market = Gratias pro tu commentario. Tu n
 # A message that replaces a result when the user dismisses all suggestions of a
 # particular type.
 urlbar-result-dismissal-acknowledgment-all = Gratias pro tu commentario. Tu non plus videra iste suggestiones.
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown =
+    { $daysUntilStart ->
+        [one] { $name } · In { $daysUntilStart } die
+       *[other] { $name } · In { $daysUntilStart } dies
+    }
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range =
+    { $daysUntilStart ->
+        [one] { $name } · initia in { $daysUntilStart } die
+       *[other] { $name } · initia in { $daysUntilStart } dies
+    }
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing =
+    { $daysUntilEnd ->
+        [one] { $name } · termina in { $daysUntilEnd } die
+       *[other] { $name } · termina in { $daysUntilEnd } dies
+    }
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · Hodie
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · Termina hodie
 
 ## Strings used for buttons in the urlbar
 
@@ -942,7 +989,7 @@ picture-in-picture-urlbar-button-close =
     .tooltiptext = Clauder Imagine annidate ({ $shortcut })
 picture-in-picture-panel-header = Imagine-in-imagine
 picture-in-picture-panel-headline = Iste sito web non recommenda Imagine annidate
-picture-in-picture-panel-body = Le videos poterea non apparer como lor disveloppator desirava dum Imagine annidate es activate.
+picture-in-picture-panel-body = Le videos poterea non apparer como lor disveloppator desirava durante que Imagine annidate es activate.
 picture-in-picture-enable-toggle =
     .label = Activar comocunque
 

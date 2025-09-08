@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -130,11 +127,27 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — Anonymní prohlížení
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Anonymní prohlížení
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos]
+            { -brand-full-name.case-status ->
+                [with-cases] { -brand-full-name } — Anonymní prohlížení
+               *[no-cases] { -brand-full-name } — Anonymní prohlížení
+            }
+       *[other]
+            { -brand-full-name.case-status ->
+                [with-cases] Anonymní prohlížení { -brand-full-name(case: "gen") }
+               *[no-cases] Anonymní prohlížení — { -brand-full-name }
+            }
+    }
+# This is only used on macOS; on other OSes we use the full private window
+# title (so including the brand name) as a suffix
+browser-main-private-suffix-for-content = Anonymní prohlížení
 
 ##
 
@@ -425,7 +438,6 @@ quickactions-cmd-print = tisk
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Uložit stránku jako PDF
 quickactions-cmd-savepdf2 = pdf, uložit stránku
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Otevřít anonymní okno
 quickactions-cmd-private = anonymní prohlížení
@@ -908,6 +920,55 @@ urlbar-result-dismissal-acknowledgment-market = Děkujeme za vaši zpětnou vazb
 # A message that replaces a result when the user dismisses all suggestions of a
 # particular type.
 urlbar-result-dismissal-acknowledgment-all = Děkujeme za vaši zpětnou vazbu. Tyto návrhy se vám už nebudou zobrazovat.
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown =
+    { $daysUntilStart ->
+        [one] { $name } · V { $daysUntilStart } dni
+        [few] { $name } · Ve { $daysUntilStart } dnech
+        [many] { $name } · V { $daysUntilStart } dnech
+       *[other] { $name } · V { $daysUntilStart } dnech
+    }
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range =
+    { $daysUntilStart ->
+        [one] { $name } · Začíná za { $daysUntilStart } den
+        [few] { $name } · Začíná za { $daysUntilStart } dny
+        [many] { $name } · Začíná za { $daysUntilStart } dní
+       *[other] { $name } · Začíná za { $daysUntilStart } dní
+    }
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing =
+    { $daysUntilEnd ->
+        [one] { $name } · Končí za { $daysUntilEnd } den
+        [few] { $name } · Končí za { $daysUntilEnd } dny
+        [many] { $name } · Končí za { $daysUntilEnd } dní
+       *[other] { $name } · Končí za { $daysUntilEnd } dní
+    }
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · Dnes
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · Končí dnes
 
 ## Strings used for buttons in the urlbar
 

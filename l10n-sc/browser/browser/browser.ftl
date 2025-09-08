@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,19 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — Navigatzione privada
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Navigatzione privada
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — Navigatzione privada
+       *[other] Navigatzione privada de { -brand-full-name }
+    }
+# This is only used on macOS; on other OSes we use the full private window
+# title (so including the brand name) as a suffix
+browser-main-private-suffix-for-content = Navigatzione privada
 
 ##
 
@@ -141,6 +146,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = Aberi pannellu de messàgios
 urlbar-geolocation-notification-anchor =
     .tooltiptext = Aberi su pannellu de rechesta de positzione
+urlbar-localhost-notification-anchor =
+    .tooltiptext = Gesti s’atzessu a is dispositivos locales pro custu situ
+urlbar-local-network-notification-anchor =
+    .tooltiptext = Gesti sa cumpartzidura de s’atzessu a sa rete locale cun custu situ
 urlbar-xr-notification-anchor =
     .tooltiptext = Aberi su pannellu de permissos de realidade virtuale
 urlbar-storage-access-anchor =
@@ -241,6 +250,10 @@ urlbar-search-mode-actions = Atziones
 
 urlbar-geolocation-blocked =
     .tooltiptext = As blocadu is informatziones de sa positzione pro custu situ.
+urlbar-localhost-blocked =
+    .tooltiptext = As blocadu is connessiones a dispositivos locales pro custu situ web.
+urlbar-local-network-blocked =
+    .tooltiptext = As blocadu is connessiones a sa rete locale pro custu situ web.
 urlbar-xr-blocked =
     .tooltiptext = As blocadu s'atzessu a is dispositivos de realidade virtuale pro custu situ.
 urlbar-web-notifications-blocked =
@@ -393,7 +406,6 @@ quickactions-cmd-print = imprenta
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Sarva sa pàgina comente PDF
 quickactions-cmd-savepdf2 = pdf, sarva pàgina
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Aberi una ventana privada
 quickactions-cmd-private = navigatzione privada
@@ -792,6 +804,72 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #   $provider (String) - The name of the weather-data provider. It will be the
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · Patrotzinadu
+
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = Otene datos de mercadu deretu in sa barra de chirca
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = Ammustra is atualizatziones de mercadu e àteras informatziones de is persones assotziadas cun nois cando cumpartzis datos de chirca cun { -vendor-short-name }. <a data-l10n-name="learn-more-link">Àteras informatziones</a>
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Ammustra cussìgios
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Immoe nono
+urlbar-result-realtime-opt-in-dismiss = Iscarta
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = No ammustres custos cussìgios
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = No ammustres cussìgios de mercados
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = Gràtzias de s’opinione tua. No as a bìdere prus cussìgios de is mercados.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = Gràtzias de s’opinione tua. No as a bìdere prus custos cussìgios.
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown =
+    { $daysUntilStart ->
+        [one] { $name } · Dae oe a { $daysUntilStart } die
+       *[other] { $name } · Dae oe a { $daysUntilStart } dies
+    }
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range =
+    { $daysUntilStart ->
+        [one] { $name } · Cumintzat dae oe a { $daysUntilStart } die
+       *[other] { $name } · Cumintzat dae oe a { $daysUntilStart } dies
+    }
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing =
+    { $daysUntilEnd ->
+        [one] { $name } · Acabbat dae oe a { $daysUntilEnd } die
+       *[other] { $name } · Acabbat dae oe a { $daysUntilEnd } dies
+    }
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · Oe
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · Acabbat oe
 
 ## Strings used for buttons in the urlbar
 
@@ -1342,6 +1420,8 @@ trustpanel-etp-toggle-on =
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-etp-toggle-off =
     .aria-label = Amparu megioradu contra sa sighidura: disativadu pro { $host }
+trustpanel-etp-description-enabled = Si ti paret chi custu situ no est funtzionende bene, proa a disativare is ainas de amparu.
+trustpanel-etp-description-disabled = { -brand-product-name } pensat chi is aziendas ti diant dèpere sighire prus pagu. Blocamus totu is sighiduras chi podimus cando tue ativas is protetziones.
 trustpanel-connection-label-secure = Connessione segura
 trustpanel-connection-label-insecure = Connessione non segura
 trustpanel-header-enabled = { -brand-product-name } est in alerta
@@ -1354,6 +1434,7 @@ trustpanel-privacy-link = Cunfiguratziones de riservadesa
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-clear-cookies-header =
     .title = Isbòida is testimòngios e is datos de is sitos pro { $host }
+trustpanel-clear-cookies-description = Bogare is testimòngios e is datos de su situ ti diat pòdere serrare is sessiones e boidare is carrellos de còmporas.
 trustpanel-clear-cookies-subview-button-clear = Isbòida
 trustpanel-clear-cookies-subview-button-cancel = Annulla
 # Variables
@@ -1420,3 +1501,42 @@ trustpanel-tracking-cookies-blocking-tab-header =
         [one] { -brand-product-name } at blocadu { $count } testimòngiu de sighidura intre sitos
        *[other] { -brand-product-name } at blocadu { $count } testimòngios de sighidura intre sitos
     }
+trustpanel-tracking-cookies-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } at permìtidu { $count } testimòngiu de sighidura intre sitos
+       *[other] { -brand-product-name } at permìtidu { $count } testimòngios de sighidura intre sitos
+    }
+trustpanel-tracking-cookies-tab-list-header = Custos sitos sunt chirchende de ti sighire:
+trustpanel-tracking-content-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } at blocadu { $count } sighidura
+       *[other] { -brand-product-name } at blocadu { $count } sighiduras
+    }
+trustpanel-tracking-content-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } at permìtidu { $count } sighidura
+       *[other] { -brand-product-name } at permìtidu { $count } sighiduras
+    }
+trustpanel-tracking-content-tab-list-header = Custos sitos sunt chirchende de ti sighire:
+trustpanel-fingerprinter-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } at blocadu { $count } generadore de imprentas digitales
+       *[other] { -brand-product-name } at blocadu { $count } generadores de imprentas digitales
+    }
+trustpanel-fingerprinter-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } at permìtidu { $count } generadore de imprentas digitales
+       *[other] { -brand-product-name } at permìtidu { $count } generadores de imprentas digitales
+    }
+trustpanel-fingerprinter-list-header = Custos sitos sunt chirchende de generare s’imprenta digitale tua:
+trustpanel-cryptominer-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } at blocadu { $count } cripto-minadore
+       *[other] { -brand-product-name } at blocadu { $count } cripto-minadores
+    }
+trustpanel-cryptominer-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } at permìtidu { $count } cripto-minadore
+       *[other] { -brand-product-name } at permìtidu { $count } cripto-minadores
+    }
+trustpanel-cryptominer-tab-list-header = Custos sitos sunt chirchende de minare cripto-monedas:

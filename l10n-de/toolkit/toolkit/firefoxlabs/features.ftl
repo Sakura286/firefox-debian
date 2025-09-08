@@ -25,6 +25,8 @@ experimental-features-group-webpage-display =
     .label = Anzeige von Webseiten
 experimental-features-group-customize-browsing =
     .label = Passen Sie Ihr Surfen an
+experimental-features-group-productivity =
+    .label = Produktivität
 # Contextual Password Manager in sidebar
 experimental-features-contextual-password-manager =
     .label = Passwörter in der Sidebar
@@ -55,4 +57,19 @@ experimental-features-newtab-sections-follow-block-description = Gliedern Sie di
 experimental-features-fx-web-apps =
     .label = Websites zur Taskleiste hinzufügen
 # “Add tab to taskbar” is found in the tooltip text of `-taskbar-tab-urlbar-button-open`.
-experimental-features-fx-web-apps-description = Öffnen Sie Websites, die Sie häufig besuchen, als Web-App aus Ihrer Taskleiste. Suchen Sie nach dem Symbol "Tab zur Taskleiste hinzufüge" rechts von der Adressleiste, um die Website in einem optimierten Fenster und mit allen Schutzmaßnahmen von { -brand-product-name } zu öffnen. <a data-l10n-name="connect">Sagen Sie uns Ihre Meinung</a>
+experimental-features-fx-web-apps-description = Öffnen Sie Websites, die Sie häufig besuchen, als Web-App aus Ihrer Taskleiste. Suchen Sie nach dem Symbol "Tab zur Taskleiste hinzufügen" rechts von der Adressleiste, um die Website in einem optimierten Fenster und mit allen Schutzmaßnahmen von { -brand-product-name } zu öffnen. <a data-l10n-name="connect">Sagen Sie uns Ihre Meinung</a>
+
+## New Tab Productivity Widgets
+
+# Lists Widget
+experimental-features-newtab-widget-lists =
+    .label = Listen auf { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-description = Behalten Sie Ihre Aufgabenliste im Auge, wenn Sie neue Tabs öffnen. Von Packlisten bis hin zu Einkaufslisten: Machen Sie ihre Pläne in { -brand-product-name }. <a data-l10n-name="connect">Sagen Sie uns Ihre Meinung</a>
+# Timer Widget
+experimental-features-newtab-widget-timer =
+    .label = Timer bei { -firefox-home-brand-name }
+experimental-features-newtab-widget-timer-description = Stellen Sie einen Timer ein, damit Sie konzentriert bleiben, auf Kurs bleiben oder daran erinnert werden, neue Energie zu tanken.<a data-l10n-name="connect">Sagen Sie uns Ihre Meinung</a>
+# Lists and Timer Widget (Combined)
+experimental-features-newtab-widget-lists-and-timer =
+    .label = Listen und Timer auf { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-and-timer-description = Behalten Sie Ihre Aufgabenliste im Blick, wenn Sie einen neuen Tab öffnen. Von Packlisten bis hin zu Einkaufslisten, planen Sie alles in { -brand-product-name }. Stellen Sie einen Timer ein, um konzentriert zu bleiben, sich selbst anzuspornen oder sich daran zu erinnern, neue Energie zu tanken. <a data-l10n-name="connect">Feedback teilen</a>

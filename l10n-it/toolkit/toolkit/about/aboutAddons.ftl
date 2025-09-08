@@ -469,7 +469,10 @@ available-updates-heading = Aggiornamenti disponibili
 recent-updates-heading = Aggiornamenti recenti
 release-notes-loading = Caricamento in corso…
 release-notes-error = Siamo spiacenti, si è verificato un errore durante il caricamento delle note di versione.
+addon-permissions-heading = Permessi
 addon-permissions-empty2 = Questa estensione non richiede alcun permesso.
+addon-permissions-required-label = Obbligatori:
+addon-permissions-optional-label = Facoltativi:
 addon-permissions-empty = Questa estensione non richiede alcun permesso
 addon-permissions-required = Permessi obbligatori per funzionalità principali:
 addon-permissions-optional = Permessi facoltativi per funzionalità aggiuntive:
@@ -528,8 +531,6 @@ details-notification-hard-blocked-other =
     .message = Questo componente aggiuntivo è bloccato in quanto viola i criteri di Mozilla ed è stato disattivato.
 details-notification-unsigned-link = Ulteriori informazioni
 details-notification-blocked = { $name } è stato disattivato in quanto comporta rischi per la stabilità o la sicurezza.
-details-notification-blocked2 =
-    .message = { $name } è stato disattivato in quanto comporta rischi per la stabilità o la sicurezza.
 details-notification-blocked-link2 = Mostra dettagli
 details-notification-soft-blocked-extension-disabled =
     .message = Questa estensione è soggetta a limitazioni in quanto viola i criteri di Mozilla ed è stata disattivata. È possibile attivarla, ma il suo utilizzo potrebbe comportare dei rischi.
@@ -542,8 +543,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Mostra dettagli
 details-notification-blocked-link = Ulteriori informazioni
 details-notification-softblocked = { $name } è riconosciuto come causa di problemi per la stabilità o la sicurezza.
-details-notification-softblocked2 =
-    .message = { $name } è riconosciuto come causa di problemi per la stabilità o la sicurezza.
 details-notification-softblocked-link = Ulteriori informazioni
 details-notification-gmp-pending = { $name } verrà installato tra qualche istante.
 details-notification-gmp-pending2 =
@@ -569,6 +568,10 @@ permissions-data-addon-button = Permessi e dati
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = Utilizzato dall’estensione { $extensionName }
+addon-permissions-data-collection-heading = Raccolta dati
+addon-permissions-data-collection-empty = Lo sviluppatore dichiara che questa estensione non richiede la raccolta di dati.
+addon-data-collection-provided = Informazioni fornite dallo sviluppatore dell’estensione
+addon-data-collection-learnmore = Ulteriori informazioni sulla raccolta dati
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 
@@ -595,3 +598,4 @@ mlmodel-addon-detail-used-by-label = Utilizzato da
 mlmodel-addon-detail-model-card = Scheda modello
 # This is a label for the Model Card link to Hugging face
 mlmodel-addon-detail-model-card-link-label = Visualizza su Hugging Face
+

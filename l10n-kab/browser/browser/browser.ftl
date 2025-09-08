@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,16 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — Tunigin tusligt
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Tunigin tusligt
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — Tunigin tusligt
+       *[other] { -brand-full-name } Tunigin tusligt
+    }
 
 ##
 
@@ -205,6 +207,9 @@ urlbar-result-menu-report-inaccurate-location =
     .label = Mmel adig ur nban ara
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = UR d-skanay ara isumar n liḥala n tegnawt
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Ldi umuɣ
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Tanemmirt ɣef tamawt-ik
@@ -387,7 +392,6 @@ quickactions-cmd-print = siggez
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Sekles asebter s PDF
 quickactions-cmd-savepdf2 = pdf, asebter n usekles
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Ldi asfaylu uslig
 quickactions-cmd-private = tunigin tusligt
@@ -785,6 +789,15 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #   $provider (String) - The name of the weather-data provider. It will be the
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } ⋅ S lmendad
+
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Sken isumar
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Mačči tura
+urlbar-result-realtime-opt-in-dismiss = Zgel
 
 ## Strings used for buttons in the urlbar
 
@@ -1306,6 +1319,7 @@ trustpanel-clear-cookies-button = Sfeḍ inagan n tuqna akked isefka n usmel
 trustpanel-privacy-link = Iɣewwaren n tbaḍnit
 trustpanel-clear-cookies-subview-button-clear = Sfeḍ
 trustpanel-clear-cookies-subview-button-cancel = Sefsex
+trustpanel-blocker-see-all = Wali akk
 
 ## Variables
 ##  $count (String): the number of trackers blocked.

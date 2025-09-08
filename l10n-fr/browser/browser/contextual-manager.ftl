@@ -66,6 +66,12 @@ contextual-manager-passwords-import-success-heading =
 #   $added (number) - Number of added passwords
 #   $modified (number) - Number of modified passwords
 contextual-manager-passwords-import-success-message = Nouveaux : { $added }, mis à jour : { $modified }
+# Variables
+#   $added (number) - Number of added passwords
+#   $modified (number) - Number of modified passwords
+#   $no_change (number) - Number of duplicate passwords
+#   $error (number) - Number of invalid passwords
+contextual-manager-passwords-import-success-message-2 = Nouveaux : { $added }, mis à jour : { $modified }, dupliqués : { $no_change }, en erreur : { $error }
 contextual-manager-passwords-import-detailed-report = Voir un rapport détaillé
 contextual-manager-passwords-import-success-button = Terminé
 contextual-manager-passwords-import-error-heading-and-message =
@@ -156,6 +162,8 @@ contextual-manager-passwords-password-already-exists-error-button = Aller au mot
 contextual-manager-passwords-update-password-success-heading =
     .heading = Mot de passe enregistré
 contextual-manager-passwords-update-password-success-button = Terminé
+contextual-manager-passwords-update-username-success-heading-3 =
+    .heading = Nom d’utilisateur enregistré
 contextual-manager-passwords-update-username-success-heading-2 =
     .heading = Nom d’utilisateur ajouté
 contextual-manager-passwords-update-username-success-heading =
@@ -212,6 +220,8 @@ contextual-manager-passwords-title = Mots de passe
 
 contextual-manager-passwords-create-label =
     .label = Ajouter un mot de passe
+contextual-manager-passwords-update-label =
+    .label = Mettre à jour le mot de passe
 contextual-manager-passwords-edit-label =
     .label = Modifier le mot de passe
 contextual-manager-passwords-remove-label =
@@ -295,6 +305,7 @@ contextual-manager-hide-password-button =
 # The message displayed when the search text does not match any of the user's saved logins.
 contextual-manager-passwords-no-passwords-found-header =
     .heading = Aucun mot de passe trouvé
+contextual-manager-passwords-no-passwords-found-message-2 = Essayez un terme différent et recherchez à nouveau.
 contextual-manager-passwords-no-passwords-found-message = Aucun mot de passe trouvé. Essayez une nouvelle recherche.
 
 ## When the user has no saved passwords, we display the following messages to inform the user they can save

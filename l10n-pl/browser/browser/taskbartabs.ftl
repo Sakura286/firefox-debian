@@ -11,6 +11,8 @@ taskbar-tab-urlbar-button-open =
     .tooltiptext = Dodaj kartę do paska zadań
 taskbar-tab-urlbar-button-close =
     .tooltiptext = Usuń kartę z paska zadań
+taskbar-tab-urlbar-button-show = Wyświetl interakcje strony aplikacji internetowej
+taskbar-tab-urlbar-button-hide = Ukryj interakcje strony aplikacji internetowej
 # This string is used in the description of a Windows Start Menu
 # shortcut for a Taskbar Tab.
 # Variables:
@@ -25,3 +27,10 @@ taskbar-tab-shortcut-description = Aplikacja internetowa { $name }
 # use: '<' '>' ':' '"' '/' '\' '|' '?' '*' . All other characters
 # should be fine.)
 taskbar-tab-shortcut-folder = Aplikacje internetowe { -brand-short-name(case: "gen") }
+
+## These strings are used as the tooltip for the mute/unmute button.
+
+taskbar-tab-audio-mute =
+    .tooltiptext = Wycisz kartę
+taskbar-tab-audio-unmute =
+    .tooltiptext = Włącz dźwięk

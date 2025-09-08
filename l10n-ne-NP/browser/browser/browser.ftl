@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -281,7 +278,6 @@ quickactions-print2 = पृष्ठ छाप्नुहोस्
 quickactions-cmd-print = छाप्नुहोस्
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = पृष्ठ PDF को रूपमा बचत गर्नुहोस्
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = निजी सञ्झ्याल खोल्नुहोस्
 quickactions-cmd-private = निजी ब्राउजिङ्ग

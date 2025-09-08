@@ -315,8 +315,11 @@ fxa-menu-message-close-button =
     .title = Fermi
     .aria-label = Fermi
 fxa-menu-message-sign-up-button = Krei konton
+fxa-menu-message-sign-in-button = Komenci seancon
+fxa-menu-message-sync-button = Komenci speguli
 fxa-menu-message-sync-devices-primary-text = Speguli ĉiujn viajn aparatojn
 fxa-menu-message-sync-devices-secondary-text = Tuj ricevi viajn informojn — kiel legosignojn kaj pasvortojn — ie ajn, kie vi uzas { -brand-short-name }.
+fxa-menu-message-sync-devices-secondary-text2 = Aliru tuj viajn legosignojn, pasvortojn kaj pli, el kie ajn vi komencis seancon de { -brand-short-name }.
 fxa-menu-message-sync-devices-collapsed-text = Speguli ĉiujn viajn aparatojn
 fxa-menu-message-backup-data-primary-text = Faru sekurkopion de viaj retumilaj datumoj
 fxa-menu-message-backup-data-secondary-text = Aŭtomate protekti legosignojn, pasvortojn kaj aliajn informojn en ĉiuj viaj aparatoj.
@@ -360,3 +363,43 @@ windows-10-eos-sync-toast-title = Ĉu vi planas ĝisdatigi al Windows 11? Ne per
 windows-10-eos-sync-toast-subtitle = Faru sekurkopion de viaj datumoj, tiel ke { -brand-short-name } estos preta por uzo, ĉu en tiu ĉi komputilo ĉu en la venonta.
 windows-10-eos-sync-toast-primary-label = Unuaj paŝoj
 windows-10-eos-sync-toast-secondary-label = Rememorigi poste
+
+## Windows 10 EoS sync messages group 2 feature callouts
+
+windows-10-eos-challenger-callout-title = { -brand-product-name } ne estas antaŭinstalita kiel aliaj retumiloj de gigantaj entreprenoj. Ĝuste pri tio temas.
+windows-10-eos-challenger-sync-callout-subtitle = Kiam vi faras sekurkopion de viaj legosignoj kaj pasvortoj de { -brand-product-name }, estos pli facile transmeti ion al via elektita retumilo en alia aparato.
+windows-10-eos-challenger-pin-callout-subtitle = Alpinglu { -brand-shorter-name } al via taska ilaro, tiel ke via elektita retumilo estos ĉiam ĉemane kiam vi ĝin bezonos.
+windows-10-eos-challenger-sync-primary-button = Fari sekurkopion de via { -brand-shorter-name }
+windows-10-eos-challenger-pin-primary-button = Alpingli { -brand-shorter-name }
+windows-10-eos-sync-callout-privacy-screen-1-title = { -brand-product-name } blokas minilojn de ĉifromono, sociretajn spurilojn kaj identigilojn de ciferecaj spuroj.
+windows-10-eos-sync-callout-privacy-screen-1-subtitle = Spurioj ne povas identigi vian aparaton aŭ sekvi vin tra la reto, ĉar ni ne permesas tion al ili.
+windows-10-eos-sync-callout-privacy-screen-2-title = Protektu viajn pasvortojn kaj legosignojn por via venonta aparato.
+windows-10-eos-sync-callout-privacy-screen-2-subtitle = Sekurkopio de { -brand-shorter-name } faciligas la taskon kunporti kun vi viajn datumojn kaj privatecajn agordojn.
+windows-10-eos-sync-callout-privacy-info-button = Montri blokataĵojn
+windows-10-eos-callout-addons-title = Provu aldonaĵojn: simplaj ĝisdatigoj, rimarkeblaj efikoj
+windows-10-eos-callout-addons-subtitle = Tiuj ĉi etendaĵoj estis elektitaj por helpi vin resti produktema, protektita kaj koncentrita.
+windows-10-eos-callout-addons-primary-button = Montri niajn elektojn
+windows-10-eos-sync-callout-addons-title = Vi ne perdos viajn aldonaĵojn kiam vi ĝisdatigos el Windows 10.
+windows-10-eos-sync-callout-addons-subtitle = Spegulu nun, tiel ke viaj aldonaĵoj de { -brand-product-name } estos ĉiam haveblaj, eĉ post ŝanĝo de aparato.
+windows-10-eos-sync-callout-next-button = Antaŭen
+windows-10-eos-sync-callout-get-started-button = Unuaj paŝoj
+
+## Windows 10 EoS Sync messages group 2 toast notification
+
+windows-10-eos-feature-toast-title = Alvenis vertikalaj langetoj kaj grupoj de langetoj!
+# In English, "dropped" is a colloquial form for released.
+windows-10-eos-feature-toast-subtitle = Pro populara peto, { -brand-product-name } ĵus aldonis novajn trajtojn por igi vian retumon simpla kaj sendistra.
+windows-10-eos-feature-toast-whats-new-button = Montri la novaĵojn
+windows-10-eos-feature-toast-dismiss-button = Ignori
+
+## ETP (Enhanced Tracking Protection) Strict exceptions infobar
+##
+## These strings are displayed in an infobar notification that appears when
+## Enhanced Tracking Protection's Strict mode is causing website functionality
+## issues. The infobar offers users the option to apply automatic exceptions
+## to fix common site breakage by unblocking essential elements.
+
+etp-strict-exceptions-infobar-message = <strong>Rigora protekto kontraŭ spurado povas misfunkciigi retejojn.</strong> Solvu oftajn problemojn per malblokado de nepraj elementoj, kiuj povus tamen enhavi spurilojn.
+etp-strict-exceptions-infobar-learn-more = Pli da informo
+etp-strict-exceptions-infobar-button = Apliki korektojn
+    .accesskey = A

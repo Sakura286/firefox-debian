@@ -169,11 +169,6 @@ main-context-menu-preview-link =
 main-context-menu-copy-clean-link =
     .label = Copiază linkul curat
     .accesskey = u
-# This command copies the link, removing additional
-# query parameters used to track users across sites.
-main-context-menu-strip-on-share-link =
-    .label = Copiază linkul fără urmărirea site-ului
-    .accesskey = u
 
 ## Media (video/audio) controls
 ##
@@ -356,7 +351,7 @@ main-context-menu-frame-save-as =
     .label = Salvează cadrul ca…
     .accesskey = F
 main-context-menu-frame-print =
-    .label = Tipărește cadrul…
+    .label = Listează cadrul…
     .accesskey = p
 main-context-menu-frame-view-source =
     .label = Vezi sursa cadrului
@@ -365,7 +360,7 @@ main-context-menu-frame-view-info =
     .label = Vezi informații despre cadru
     .accesskey = I
 main-context-menu-print-selection-2 =
-    .label = Tipărește selecția…
+    .label = Listează selecția…
     .accesskey = r
 main-context-menu-view-selection-source =
     .label = Vezi sursa selecției

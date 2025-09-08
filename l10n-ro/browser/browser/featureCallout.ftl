@@ -3,7 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 # Callout dialog primary button to advance to next screen
-callout-primary-advance-button-label = Următorul
+callout-primary-advance-button-label = Înainte
 # Callout dialog primary button to complete the feature tour
 callout-primary-complete-button-label = Am înțeles!
 
@@ -217,4 +217,4 @@ actions-callout-title = Finalizează sarcini obișnuite sau accesează setările
 # "print" - quickactions-cmd-print
 # "clear" - quickactions-cmd-clearrecenthistory
 # When localizing, ensure the translations match to ensure the action button appears as expected.
-actions-callout-subtitle = Încearcă să tastezi o acțiune precum „tipărește” ca să scoți la imprimantă o pagină sau „șterge” ca să ștergi istoricul.
+actions-callout-subtitle = Încearcă să tastezi o acțiune precum „listează” ca să scoți la imprimantă o pagină sau „șterge” ca să ștergi istoricul.

@@ -11,6 +11,8 @@ taskbar-tab-urlbar-button-open =
     .tooltiptext = Ajouter l’onglet à la barre des tâches
 taskbar-tab-urlbar-button-close =
     .tooltiptext = Retirer l’onglet de la barre des tâches
+taskbar-tab-urlbar-button-show = Afficher les actions de la page de l’application web
+taskbar-tab-urlbar-button-hide = Masquer les actions de la page de l’application web
 # This string is used in the description of a Windows Start Menu
 # shortcut for a Taskbar Tab.
 # Variables:
@@ -25,3 +27,10 @@ taskbar-tab-shortcut-description = Application web { $name }
 # use: '<' '>' ':' '"' '/' '\' '|' '?' '*' . All other characters
 # should be fine.)
 taskbar-tab-shortcut-folder = Applications web de { -brand-short-name }
+
+## These strings are used as the tooltip for the mute/unmute button.
+
+taskbar-tab-audio-mute =
+    .tooltiptext = Couper le son de l’onglet
+taskbar-tab-audio-unmute =
+    .tooltiptext = Réactiver le son de l’onglet

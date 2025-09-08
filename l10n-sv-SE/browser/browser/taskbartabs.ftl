@@ -11,6 +11,8 @@ taskbar-tab-urlbar-button-open =
     .tooltiptext = Lägg till flik i aktivitetsfältet
 taskbar-tab-urlbar-button-close =
     .tooltiptext = Ta bort flik från aktivitetsfältet
+taskbar-tab-urlbar-button-show = Visa sidåtgärd för webbappen
+taskbar-tab-urlbar-button-hide = Dölj sidåtgärd för webbappen
 # This string is used in the description of a Windows Start Menu
 # shortcut for a Taskbar Tab.
 # Variables:
@@ -25,3 +27,10 @@ taskbar-tab-shortcut-description = { $name } webbapp
 # use: '<' '>' ':' '"' '/' '\' '|' '?' '*' . All other characters
 # should be fine.)
 taskbar-tab-shortcut-folder = { -brand-short-name } webbappar
+
+## These strings are used as the tooltip for the mute/unmute button.
+
+taskbar-tab-audio-mute =
+    .tooltiptext = Ljud av för flik
+taskbar-tab-audio-unmute =
+    .tooltiptext = Ljud på för flik

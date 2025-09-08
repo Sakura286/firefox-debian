@@ -4,9 +4,6 @@
 
 do-not-track-description = Websydłam signal “Njeslědować” pósłać, zo nochceće, zo wone was slěduja
 do-not-track-removal = Hižo njepodpěrujemy signal „Njeslědować“
-do-not-track-description2 =
-    .label = Websydłam naprašowanje „Njeslědować“ pósłać
-    .accesskey = s
 do-not-track-learn-more = Dalše informacije
 do-not-track-option-default-content-blocking-known =
     .label = Jenož hdyž w { -brand-short-name } je blokowanje znatych přesćěhowakow  nastajene
@@ -16,6 +13,8 @@ global-privacy-control-description =
     .label = Websydłam zdźělić, zo nimaja moje daty předać abo dźělić
     .accesskey = d
 non-technical-privacy-header = Nastajenja priwatnosće websydła
+non-technical-privacy-label =
+    .aria-label = { non-technical-privacy-header }
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -71,6 +70,8 @@ focus-search =
     .key = f
 close-button =
     .aria-label = Začinić
+do-not-track-removal2 =
+    .label = Hižo njepodpěrujemy signal „Njeslědować“
 
 ## Browser Restart Dialog
 
@@ -274,10 +275,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = Waše barbowe wuběry napohlad websydła přepisuja. <a data-l10n-name="colors-link">Barby rjadować</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = Waše barbowe wuběry napohlad websydła přepisuja.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Drasty { -brand-short-name } w <a data-l10n-name="themes-link">Rozšěrjenja a drasty</a> rjadować
@@ -1267,11 +1264,11 @@ content-blocking-unvisited-cookies = Placki z njewopytanych sydłow
 content-blocking-all-windows-tracking-content = Slědowacy wobsah we wšěch woknach
 content-blocking-all-cross-site-cookies = Wšě sydła přesahowace placki
 content-blocking-cryptominers = Kryptokopanje
-content-blocking-fingerprinters = Porstowe wotćišće
+content-blocking-fingerprinters = Hromadźaki porstowych wotćišćow
 # The known fingerprinters are those that are known for collecting browser fingerprints from user devices. And
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
-content-blocking-known-and-suspected-fingerprinters = Znate a podhladne porstowe wotćišće
+content-blocking-known-and-suspected-fingerprinters = Znate a podhladne hromadźaki porstowych wotćišćow
 
 # The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
 
@@ -1281,12 +1278,27 @@ content-blocking-etp-standard-tcp-rollout-learn-more = Dalše informacije
 content-blocking-etp-standard-tcp-title = Wobsahuje dospołny škit před plackami, naša najmóčniša funkcija priwatnosće docyła
 content-blocking-warning-title = Kedźbu!
 content-blocking-and-isolating-etp-warning-description-3 = Tute nastajenje móhło zawinować, zo někotre websydła wobsah njepokazuja abo korektnje njefunguja. Skićimy opcionalne wuwzaća za websydła, wo kotrychž wěmy, zo hodźa so přez wašu konfiguraciju wobwliwować. Zo byšće skóncowane websydła redukował, zmóžńće tute wuwzaća za přesćěhowaki. Jeli so zda, zo sydło je skóncowane, móžeće škit přećiwo slědowanju za te sydło znjemóžnić, zo byšće wšón wobsah začitał a problem zdźělił, zo bychmy móhli pomhać, tón problem za wšěch rozrisać.
+content-blocking-warning-title-2 = Někotre sydła snano ze striktnym přesćěhowanskim škitom korektnje njefunguja
+# “Fix site issues” references the string content-blocking-exceptions-subheader
+content-blocking-and-isolating-etp-warning-description-4 = { -brand-short-name } poruča, nastajenja „Sydłowe problemy rozrisać“ wužiwać, zo byšće wobškodźene sydłowe funkcije a wobškodźeny sydłowy wobsah redukował. Jeli so zda, zo sydło je wobškodźene, spytajće přesćěhowanski škit za te sydło znjemóžnić, zo byšće wšón wobsah začitał.
 content-blocking-and-isolating-etp-warning-description-2 = Tute nastajenje móže zwinować, zo někotre websydła wobsah njepokazuja abo korektnje njefunguja. Jeli sydło zda so wobškodźene być, móžeće slědowanski škit za te sydło znjemóžnić, zo byšće cyły wobsah začitał.
 content-blocking-warning-learn-how = Zhońće kak
 content-blocking-baseline-exceptions =
     .label = Dowolće { -brand-short-name } wuwzaća awtomatisce nałožić, kotrež su trěbne, zo bychu so wulke problemy z websydłami wobešli.
+content-blocking-baseline-exceptions-2 =
+    .label = Zběhnje blokowanje jenož wažnych elementow, kotrež móhli přesćěhowaki wobsahować, zo by pomhało, sydła a funkcije začitać. Funguje za najhusćiše problemy.
 content-blocking-convenience-exceptions =
     .label = Nałožće tež wuwzaća awtomatisce, kotrež su trěbne, zo byšće mjeńše problemy rozrisał a wužitne funkcije k dispoziciji stajił.
+# This option to fix minor site issues must be used with the option to fix major site issues (string content-blocking-baseline-exceptions-2)
+content-blocking-convenience-exceptions-2 =
+    .label = Wobnowja wěcy kaž wideja w nastawku abo komentarowych wotrězkach, hdyž so elementy hižo njeblokuja, kotrež móhli přesćěhowaki wobsahować. To móže sydłowe problemy redukować, skići wšak mjenje škita. Dyrbi so z rozrisanjemi za wulke problemy wužiwać.
+content-blocking-baseline-label = Wulke sydłowe problemy rozrisać (doporučene)
+content-blocking-convenience-label = Snadne sydłowe problemy rozrisać
+content-blocking-exceptions-subheader = Sydłowe problemy rozrisać
+content-blocking-baseline-uncheck-warning-dialog-title = Chceće woprawdźe rozrisanja znjemóžnić?
+content-blocking-baseline-uncheck-warning-dialog-body = Tute nastajenje pomha, najhusćiše sydłowe problemy rozrisać. Jeli jo znjemóžnjeće, někotre sydła snano njefunguja, a { -brand-short-name } njemóže pomhać, te problemy rozrisać.
+content-blocking-baseline-uncheck-warning-dialog-ok-button = Rozrisanja znjemóžnić
+content-blocking-baseline-uncheck-warning-dialog-cancel-button = Rozrisanja zmóžnjene wostajić
 content-blocking-reload-description = Dyrbiće swoje rajtarki znowa začitać, zo byšće tute změny nałožił.
 content-blocking-reload-tabs-button =
     .label = Wšě rajtarki znowa začitać
@@ -1313,19 +1325,19 @@ content-blocking-cryptominers-label =
 # Browser fingerprinting is a method of tracking users by the configuration and settings information (their "digital fingerprint")
 # that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
 content-blocking-fingerprinters-label =
-    .label = Porstowe wotćišće
-    .accesskey = P
+    .label = Hromadźaki porstowych wotćišćow
+    .accesskey = H
 # Browser fingerprinting is a method of tracking users by the configuration and settings information (their "digital fingerprint")
 # that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
 #
 # The known fingerprinters are those that are known for collecting browser fingerprints from user devices.
 content-blocking-known-fingerprinters-label =
-    .label = Znate porstowe wotćišće
+    .label = Znate hromadźaki porstowych wotćišćow
     .accesskey = Z
 # The suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-suspected-fingerprinters-label =
-    .label = Podhladne porstowe wotćišće
+    .label = Podhladne hromadźaki porstowych wotćišćow
     .accesskey = P
 
 ## Privacy Section - Tracking
@@ -1403,7 +1415,7 @@ preferences-collection-description = Chcemy was z wuběrami wobstarać a jenož 
 preferences-collection-privacy-notice = Zdźělenku priwatnosće pokazać
 preferences-across-profiles = Tute nastajenja za kóždy profil { -brand-product-name } na tutym graće płaća.
 preferences-view-profiles = Wšě profile pokazać
-collection-description = Chcemy was z wuběrami wobstarać a jenož to zběrać, štož dyrbimy poskićić, zo bychmy { -brand-short-name } za kóždeho polěpšili. Prosymy přeco wo dowolnosć, prjedy hač wosobinske daty dóstanjemy.
+collection-description = Chcemy was z wuběrami wobstarać a jenož to hromadźić, štož dyrbimy poskićić, zo bychmy { -brand-short-name } za kóždeho polěpšili. Prosymy přeco wo dowolnosć, prjedy hač wosobinske daty dóstanjemy.
 collection-privacy-notice = Zdźělenka priwatnosće
 collection-health-report-telemetry-disabled = Sće { -vendor-short-name } dowolnosć zebrał, techniske a interakciske daty hromadźić. Wšě dotal zhromadźene daty so w běhu 30 dnjow zhašeja.
 collection-health-report-telemetry-disabled-link = Dalše informacije
@@ -1442,8 +1454,6 @@ addon-recommendations-link = Dalše informacije
 # or builds with no Telemetry support available.
 collection-health-report-disabled = Datowe rozprawjenje je znjemóžnjene za tutu programowu konfiguraciju
 collection-backlogged-crash-reports-with-link = { -brand-short-name } dowolić, zo by njepósłane spadowe rozprawy we wašim mjenje pósłał <a data-l10n-name="crash-reports-link">Dalše informacije</a>
-    .accesskey = d
-collection-backlogged-crash-reports = { -brand-short-name } dowolić, zo by njepósłane spadowe rozprawy we wašim mjenje pósłał
     .accesskey = d
 privacy-segmentation-section-header = Nowe funkcije, kotrež waše přehladowanje polěpšeja
 privacy-segmentation-section-description = Hdyž funkcije poskicámy, kotrež waše daty wužiwaja, zo bychmy wam bóle wosobinske dožiwjenje skićili:

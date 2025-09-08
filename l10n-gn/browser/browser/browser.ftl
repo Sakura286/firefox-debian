@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,19 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — Kundaha ñemi
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Kundaha ñemi
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — Kundaha ñemi
+       *[other] { -brand-full-name } Kundaha ñemi
+    }
+# This is only used on macOS; on other OSes we use the full private window
+# title (so including the brand name) as a suffix
+browser-main-private-suffix-for-content = Kundaha ñemi
 
 ##
 
@@ -401,7 +406,6 @@ quickactions-cmd-print = Mbokuatia
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Eñongatu kuatiarogue PDF ramo
 quickactions-cmd-savepdf2 = pdf, eñongatu kuatiarogue
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Embojuruja ovetã ñemi
 quickactions-cmd-private = Ñeikundaha ñemigua
@@ -824,6 +828,49 @@ urlbar-result-dismissal-acknowledgment-market = Aguyje ne remiandúre. Nderehech
 # A message that replaces a result when the user dismisses all suggestions of a
 # particular type.
 urlbar-result-dismissal-acknowledgment-all = Aguyje ne remiandu rehe. Nderehechamoʼãvéima ko’ã temiandu.
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown =
+    { $daysUntilStart ->
+        [one] { $name } · { $daysUntilStart } árape
+       *[other] { $name } · { $daysUntilStart } árape
+    }
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range =
+    { $daysUntilStart ->
+        [one] { $name } · Oñepyrũ { $daysUntilStart } árape
+       *[other] { $name } · Oñepyrũ { $daysUntilStart } árape
+    }
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing =
+    { $daysUntilEnd ->
+        [one] { $name } · Opáta { $daysUntilEnd } árape
+       *[other] { $name } · Opáta { $daysUntilEnd } árape
+    }
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · Ko ára
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · Opa ko árape
 
 ## Strings used for buttons in the urlbar
 
@@ -1376,13 +1423,16 @@ trustpanel-etp-description-enabled = Oĩrõ ndoikoporãiva ko tendápe g̃uarã,
 trustpanel-connection-label-secure = Eike tekorosãme
 trustpanel-connection-label-insecure = Eike tekorosã’ỹme
 trustpanel-header-enabled = { -brand-product-name } oma’ẽmeme
+trustpanel-description-enabled = Eñemo’ãma. Rohecháramo peteĩ mba’e, romombe’úta ndéve.
 trustpanel-header-disabled = Emboguéma umi ñemo’ãha
+trustpanel-description-disabled = { -brand-product-name } ndoikoihína ko’ag̃aite. Emyandy jey opaite ñemo’ãha.
 trustpanel-clear-cookies-button = Emboguete kookie ha mba’ekuaarã tendágui
 trustpanel-privacy-link = Ñemigua ñemboheko
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-clear-cookies-header =
     .title = Embogue kookie ha tenda mba’ekuaarã { $host }-pe g̃uarã
+trustpanel-clear-cookies-description = Embogue umi kookie ha tenda mba’ekuaarã ombotykuaa ne ñanduti rogue ha omonandi nde karro’i joguapygua.
 trustpanel-clear-cookies-subview-button-clear = Mopotĩ
 trustpanel-clear-cookies-subview-button-cancel = Heja
 # Variables
@@ -1401,8 +1451,19 @@ trustpanel-blocker-header =
 ## Variables
 ##  $count (String): the number of trackers blocked.
 
+trustpanel-blocker-section-header =
+    { $count ->
+        [one] <span>{ $count }</span> Tapykuehoha jokopyre ko tendápe g̃uarã
+       *[other] <span>{ $count }</span> Tapykuehohakuéra jokopyre ko tendápe g̃uarã
+    }
 trustpanel-blocked-header = { -brand-product-name } ojoko ko’ã mba’e ndéve g̃uarã:
+trustpanel-tracking-header = { -brand-product-name } omoneĩ ko’ã mba’e tendakuéra oikoite hag̃ua:
 trustpanel-insecure-section-header = Nde jeike nahekorosãihína
+trustpanel-list-label-tracking-cookies =
+    { $count ->
+        [one] { $count } Kookie rapykuehoha tenda pa’ũgua
+       *[other] { $count } Kookiekuéra rapykuehoha tenda pa’ũgua
+    }
 trustpanel-list-label-tracking-content = Tetepy rapykuehoha
 trustpanel-list-label-fingerprinter =
     { $count ->
@@ -1419,5 +1480,58 @@ trustpanel-list-label-cryptominer =
         [one] { $count } Criptominero
        *[other] { $count } Criptominero
     }
+trustpanel-social-tracking-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } ojoko { $count } rapykuehoha ava ñandutietagua
+       *[other] { -brand-product-name } ojoko { $count } rapykuehoha ava ñandutietagua
+    }
+trustpanel-social-tracking-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } omoneĩ { $count } rapykuehoha ava ñandutietagua
+       *[other] { -brand-product-name } omoneĩ { $count } rapykuehoha ava ñandutietagua
+    }
 trustpanel-social-tracking-tab-list-header = Ko’ã tenda ha’ete nderapykuehoséva:
+trustpanel-tracking-cookies-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } ojoko { $count } rapykuehoha kookie ava ñandutietagua
+       *[other] { -brand-product-name } ojoko { $count } rapykuehoha kookie ava ñandutietagua
+    }
+trustpanel-tracking-cookies-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } omoneĩ { $count } rapykuehoha kookie ava ñandutietagua
+       *[other] { -brand-product-name } omoneĩ { $count } rapykuehoha kookie ava ñandutietagua
+    }
 trustpanel-tracking-cookies-tab-list-header = Ko’ã tenda ha’ete nderapykuehoséva:
+trustpanel-tracking-content-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } ojoko { $count } rapykuehoha
+       *[other] { -brand-product-name } ojoko { $count } rapykuehohakuéra
+    }
+trustpanel-tracking-content-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } omoneĩ { $count } rapykuehoha
+       *[other] { -brand-product-name } omoneĩ { $count } rapykuehoha
+    }
+trustpanel-tracking-content-tab-list-header = Ko’ã tenda ha’ete nderapykuehoséva:
+trustpanel-fingerprinter-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } omoneĩ { $count } rapykuehoha
+       *[other] { -brand-product-name } omoneĩ { $count } rapykuehohakuéra
+    }
+trustpanel-fingerprinter-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } omoneĩ { $count } ñemokuãhu
+       *[other] { -brand-product-name } omoneĩ { $count } ñemokuãhuita
+    }
+trustpanel-fingerprinter-list-header = Ko’ã tenda ha’ete ojapyhyséva ne ñemokuãhu:
+trustpanel-cryptominer-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } ojoko { $count } criptominero
+       *[other] { -brand-product-name } ojoko { $count } criptominero
+    }
+trustpanel-cryptominer-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } omoneĩ { $count } criptominería
+       *[other] { -brand-product-name } omoneĩ { $count } criptominería
+    }
+trustpanel-cryptominer-tab-list-header = Ko’ã tenda ha’ete omonyhẽséva criptomoneda-gui:

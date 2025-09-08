@@ -315,8 +315,11 @@ fxa-menu-message-close-button =
     .title = Lat att
     .aria-label = Lat att
 fxa-menu-message-sign-up-button = Registrer deg
+fxa-menu-message-sign-in-button = Logg inn
+fxa-menu-message-sync-button = Start synkronisering
 fxa-menu-message-sync-devices-primary-text = Synkroniser alle einingane dine
 fxa-menu-message-sync-devices-secondary-text = Få informasjonen din omgåande — som bokmerke og passord — overalt der du brukar { -brand-short-name }.
+fxa-menu-message-sync-devices-secondary-text2 = Få tilgang til bokmerka, passorda og meir med ein gong – overalt der du er logga inn på { -brand-short-name }.
 fxa-menu-message-sync-devices-collapsed-text = Synkroniser alle einingane dine
 fxa-menu-message-backup-data-primary-text = Sikkerheitskopier nettlesardataa dine
 fxa-menu-message-backup-data-secondary-text = Vern bokmerke, passord og annan informasjon automatisk på alle einingane dine.
@@ -360,3 +363,43 @@ windows-10-eos-sync-toast-title = Oppgraderer du til Windows 11? Ikkje mist bokm
 windows-10-eos-sync-toast-subtitle = Sikringskopier dataa dine slik at { -brand-short-name } er klar til bruk når som helst, på denne PC-en eller den neste.
 windows-10-eos-sync-toast-primary-label = Kom i gang
 windows-10-eos-sync-toast-secondary-label = Minn meg på det seinare
+
+## Windows 10 EoS sync messages group 2 feature callouts
+
+windows-10-eos-challenger-callout-title = { -brand-product-name } er ikkje førehandsinstallert slik som andre nettlesarar frå dei store teknologigigantane. Det er poenget.
+windows-10-eos-challenger-sync-callout-subtitle = Når du sikringskopierer bokmerka og passorda dine frå { -brand-product-name }, er det enklare å ta med nettlesaren du valde til den neste eininga di.
+windows-10-eos-challenger-pin-callout-subtitle = Fest { -brand-shorter-name } til oppgåvelinja, slik at nettlesaren du valde alltid er der når du treng han.
+windows-10-eos-challenger-sync-primary-button = Sikringsskopier { -brand-shorter-name }
+windows-10-eos-challenger-pin-primary-button = Fest { -brand-shorter-name }
+windows-10-eos-sync-callout-privacy-screen-1-title = { -brand-product-name } blokkerer kryptoutvinnarar, sporarar for sosiale medium og fingeravtrykksporarar.
+windows-10-eos-sync-callout-privacy-screen-1-subtitle = Sporarar kan ikkje identifisere eininga di eller følgje deg på nettet — fordi vi ikkje lèt dei gjere det.
+windows-10-eos-sync-callout-privacy-screen-2-title = Sikre passorda og bokmerka dine for den neste eininga di.
+windows-10-eos-sync-callout-privacy-screen-2-subtitle = Sikkerheitskopiering av { -brand-shorter-name } gjer det enkelt å ta med seg dataa og personverninnstillingane dine.
+windows-10-eos-sync-callout-privacy-info-button = Sjå kva som er blokkert
+windows-10-eos-callout-addons-title = Prøv tillegg: enkle oppgraderingar, stor effekt
+windows-10-eos-callout-addons-subtitle = Desse utvidingane vart valde for å hjelpe deg med å halde deg produktiv, beskytta og distraksjonsfri.
+windows-10-eos-callout-addons-primary-button = Sjå vala våre
+windows-10-eos-sync-callout-addons-title = Ikkje mist tillegga dine når du oppgraderer frå Windows 10.
+windows-10-eos-sync-callout-addons-subtitle = Synkroniser no, slik at { -brand-product-name }-tillegga dine alltid er tilgjengelege, sjølv etter at du har bytt eining.
+windows-10-eos-sync-callout-next-button = Neste
+windows-10-eos-sync-callout-get-started-button = Kom i gang
+
+## Windows 10 EoS Sync messages group 2 toast notification
+
+windows-10-eos-feature-toast-title = Vertikale faner og fanegrupper er her!
+# In English, "dropped" is a colloquial form for released.
+windows-10-eos-feature-toast-subtitle = Etter mange førespurnadar frå folk, har { -brand-product-name } nettopp lansert nye funksjonar for å gjere nettlesinga di straumlinjeforma og fokusert.
+windows-10-eos-feature-toast-whats-new-button = Sjå kva som er nytt
+windows-10-eos-feature-toast-dismiss-button = Ignorer
+
+## ETP (Enhanced Tracking Protection) Strict exceptions infobar
+##
+## These strings are displayed in an infobar notification that appears when
+## Enhanced Tracking Protection's Strict mode is causing website functionality
+## issues. The infobar offers users the option to apply automatic exceptions
+## to fix common site breakage by unblocking essential elements.
+
+etp-strict-exceptions-infobar-message = <strong>Strengt sporingsvern kan føre til at nettstadar sluttar å verke.</strong> Løys vanlege problem ved å oppheve blokkeringa av nødvendige element som kan innehalde sporarar.
+etp-strict-exceptions-infobar-learn-more = Les meir
+etp-strict-exceptions-infobar-button = Bruk fiksar
+    .accesskey = B

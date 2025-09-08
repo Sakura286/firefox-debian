@@ -29,6 +29,8 @@ experimental-features-group-webpage-display =
     .label = Zobrazení webové stránky
 experimental-features-group-customize-browsing =
     .label = Přizpůsobte si své prohlížení
+experimental-features-group-productivity =
+    .label = Produktivita
 # Contextual Password Manager in sidebar
 experimental-features-contextual-password-manager =
     .label = Hesla v postranní liště
@@ -64,3 +66,22 @@ experimental-features-fx-web-apps-description =
         [with-cases] Otevřete často navštěvované weby jako webovou aplikaci z panelu úloh. Hledejte ikonu “Přidat panel na panel úloh” vpravo na adresním řádku, abyste daný web spustili ve zjednodušeném okně se všemi ochranami { -brand-product-name(case: "gen") }. <a data-l10n-name="connect">Sdílet zpětnou vazbu</a>
        *[no-cases] Otevřete často navštěvované weby jako webovou aplikaci z panelu úloh. Hledejte ikonu “Přidat panel na panel úloh” vpravo na adresním řádku, abyste daný web spustili ve zjednodušeném okně se všemi ochranami { -brand-product-name(case: "gen") }. <a data-l10n-name="connect">Sdílet zpětnou vazbu</a>
     }
+
+## New Tab Productivity Widgets
+
+# Lists Widget
+experimental-features-newtab-widget-lists =
+    .label = Seznamy na { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-description =
+    { -brand-product-name.case-status ->
+        [with-cases] Při otevření nového panelu mějte seznam úkolů vždy na očích. Od balicích seznamů až po nákupní seznamy - své plány si připravte ve { -brand-product-name(case: "gen") }. <a data-l10n-name="connect">Sdílet zpětnou vazbu</a>
+       *[no-cases] Při otevření nového panelu mějte seznam úkolů vždy na očích. Od balicích seznamů až po nákupní seznamy - své plány si připravte v aplikaci { -brand-product-name }. <a data-l10n-name="connect">Sdílet zpětnou vazbu</a>
+    }
+# Timer Widget
+experimental-features-newtab-widget-timer =
+    .label = Časovač na { -firefox-home-brand-name }
+experimental-features-newtab-widget-timer-description = Nastavte si časovač, který vás nakopne k udržení cíle, nebo vám připomene, abyste se soustředili. <a data-l10n-name="connect">Sdílet zpětnou vazbu</a>
+# Lists and Timer Widget (Combined)
+experimental-features-newtab-widget-lists-and-timer =
+    .label = Seznamy a časovač na { -firefox-home-brand-name(case: "loc") }
+experimental-features-newtab-widget-lists-and-timer-description = Mějte svůj seznam úkolů v první řadě při otevření nového panelu. V aplikaci { -brand-product-name } plánujte, ať už balicí seznam či nákupní seznam. Nastavte si časovač, který vás nakopne k udržení cíle, nebo vám připomene, abyste se soustředili. <a data-l10n-name="connect">Sdílet zpětnou vazbu</a>

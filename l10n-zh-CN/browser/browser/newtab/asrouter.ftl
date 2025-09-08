@@ -313,8 +313,11 @@ fxa-menu-message-close-button =
     .title = 关闭
     .aria-label = 关闭
 fxa-menu-message-sign-up-button = 注册
+fxa-menu-message-sign-in-button = 登录
+fxa-menu-message-sync-button = 开始同步
 fxa-menu-message-sync-devices-primary-text = 同步各设备
 fxa-menu-message-sync-devices-secondary-text = 顷刻间让书签、密码等数据在您使用 { -brand-short-name } 的各设备上触手可得。
+fxa-menu-message-sync-devices-secondary-text2 = 顷刻间让书签、密码等数据在您已登录 { -brand-short-name } 的各设备上触手可得。
 fxa-menu-message-sync-devices-collapsed-text = 同步各设备
 fxa-menu-message-backup-data-primary-text = 备份您的浏览器数据
 fxa-menu-message-backup-data-secondary-text = 自动保护所有设备上的书签、密码等信息。
@@ -358,3 +361,41 @@ windows-10-eos-sync-toast-title = 要升级到 Windows 11？别忘了带上书�
 windows-10-eos-sync-toast-subtitle = 备份您的数据，之后无论是升级系统还是换新电脑， { -brand-short-name } 都能随时准备好搬家。
 windows-10-eos-sync-toast-primary-label = 开始操作
 windows-10-eos-sync-toast-secondary-label = 稍后提醒
+
+## Windows 10 EoS sync messages group 2 feature callouts
+
+windows-10-eos-challenger-callout-title = { -brand-product-name } 不像其他科技巨头旗下浏览器那样是系统预装应用，这就是原因。
+windows-10-eos-challenger-sync-primary-button = 备份 { -brand-shorter-name }
+windows-10-eos-challenger-pin-primary-button = 固定 { -brand-shorter-name }
+windows-10-eos-sync-callout-privacy-screen-1-title = { -brand-product-name } 可拦截加密货币挖矿程序、社交媒体跟踪器、数字指纹跟踪程序。
+windows-10-eos-sync-callout-privacy-screen-1-subtitle = 有我们保护，跟踪器再也不能辨识您的设备，也无法在网络上跟踪您。
+windows-10-eos-sync-callout-privacy-screen-2-title = 保护好密码和书签，换用新设备更轻松。
+windows-10-eos-sync-callout-privacy-screen-2-subtitle = 备份 { -brand-shorter-name }，轻松让您的数据和隐私设置随身相伴。
+windows-10-eos-sync-callout-privacy-info-button = 查看拦截了什么
+windows-10-eos-callout-addons-title = 试用附加组件：小升级，大改变
+windows-10-eos-callout-addons-subtitle = 我们精选了一些扩展。它们可护您安全，或是助您专注浏览、效率满格。
+windows-10-eos-callout-addons-primary-button = 查看精选扩展
+windows-10-eos-sync-callout-addons-title = 从 Windows 10 升级前，要记得带上您珍藏的扩展。
+windows-10-eos-sync-callout-addons-subtitle = 立即同步。在更换设备后，也能继续使用原来的 { -brand-product-name } 附加组件。
+windows-10-eos-sync-callout-next-button = 下一步
+windows-10-eos-sync-callout-get-started-button = 开始使用
+
+## Windows 10 EoS Sync messages group 2 toast notification
+
+windows-10-eos-feature-toast-title = 垂直标签页和标签页群组现已推出！
+# In English, "dropped" is a colloquial form for released.
+windows-10-eos-feature-toast-subtitle = { -brand-product-name } 回应用户期盼，最近推出了一众新功能，助您浏览更专注、更高效。
+windows-10-eos-feature-toast-whats-new-button = 查看新功能
+windows-10-eos-feature-toast-dismiss-button = 知道了
+
+## ETP (Enhanced Tracking Protection) Strict exceptions infobar
+##
+## These strings are displayed in an infobar notification that appears when
+## Enhanced Tracking Protection's Strict mode is causing website functionality
+## issues. The infobar offers users the option to apply automatic exceptions
+## to fix common site breakage by unblocking essential elements.
+
+etp-strict-exceptions-infobar-message = <strong>严格级别跟踪保护可能导致网站异常。</strong>取消屏蔽可能包含跟踪器的必要元素，可以解决常见问题。
+etp-strict-exceptions-infobar-learn-more = 详细了解
+etp-strict-exceptions-infobar-button = 应用修复
+    .accesskey = A

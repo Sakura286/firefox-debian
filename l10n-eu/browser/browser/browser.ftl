@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,19 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — Nabigatze Pribatua
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Nabigatze Pribatua
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — Nabigatze Pribatua
+       *[other] { -brand-full-name } Nabigatze Pribatua
+    }
+# This is only used on macOS; on other OSes we use the full private window
+# title (so including the brand name) as a suffix
+browser-main-private-suffix-for-content = Nabigatze pribatua
 
 ##
 
@@ -200,6 +205,9 @@ urlbar-result-menu-show-less-frequently =
     .label = Erakutsi maiztasun txikiagoarekin
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = Ez erakutsi eguraldi gomendiorik
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Ireki menua
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Eskerrik asko zure iritziagatik!
@@ -356,6 +364,7 @@ quickactions-downloads2 = Ikusi deskargak
 quickactions-cmd-downloads = deskargak
 # Opens about:addons page in the extensions section
 quickactions-extensions = Kudeatu hedapenak
+quickactions-cmd-extensions2 = hedapenak, gehigarriak
 quickactions-cmd-extensions = hedapenak
 # Opens Firefox View
 quickactions-firefoxview = Ireki { -firefoxview-brand-name }
@@ -382,7 +391,6 @@ quickactions-cmd-print = inprimatu
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Gorde orria PDF gisa
 quickactions-cmd-savepdf2 = pdf, gorde orria
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Ireki leiho pribatua
 quickactions-cmd-private = nabigatze pribatua
@@ -403,6 +411,10 @@ quickactions-cmd-settings2 = ezarpenak, hobespenak, aukerak, kudeatu
 quickactions-cmd-settings = ezarpenak, hobespenak, aukerak
 # Opens about:addons page in the themes section
 quickactions-themes = Kudeatu itxurak
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-themes2 = itxurak, gehigarriak
 quickactions-cmd-themes = itxurak
 # Opens a SUMO article explaining how to update the browser
 quickactions-update = Eguneratu { -brand-short-name }
@@ -738,6 +750,38 @@ urlbar-result-action-calculator-result-3 = = { NUMBER($result, useGrouping: "fal
 #  $result (String): the string representation for a formula result
 urlbar-result-action-calculator-result-decimal = = { NUMBER($result, maximumSignificantDigits: 9) }
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Erakutsi gomendioak
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Une honetan ez
+urlbar-result-realtime-opt-in-dismiss = Baztertu
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = Ez erakutsi gomendio hauek
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = Ez erakutsi merkatuko gomendiorik
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = Eskerrik asko zure iritziagatik. Hemendik aurrera ez duzu merkatuko gomendiorik ikusiko.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = Eskerrik asko zure iritziagatik. Hemendik aurrera ez duzu horrelako gomendiorik ikusiko.
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · Gaur
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · Gaur amaitzen da
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -764,11 +808,15 @@ urlbar-searchmode-actions =
     .label = Ekintzak
 urlbar-searchmode-exit-button =
     .tooltiptext = Itxi
+urlbar-searchmode-default =
+    .tooltiptext = Bilaketa-motor lehenetsia
 # Label shown on the top of Searchmode Switcher popup. After this label, the
 # available search engines will be listed.
 urlbar-searchmode-popup-description = Oraingoan, bilatu honekin:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Bilaketa-ezarpenak
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Berria
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1096,6 +1144,10 @@ tabs-toolbar-list-all-tabs =
     .label = Zerrendatu fitxa guztiak
     .tooltiptext = Zerrendatu fitxa guztiak
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = Jaregin fitxa hemen ainguratzeko
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
@@ -1261,3 +1313,35 @@ onboarding-checklist-button-label = Amaitu konfigurazioa
 onboarding-aw-finish-setup-button =
     .label = Amaitu konfigurazioa
     .tooltiptext = Amaitu { -brand-short-name } konfiguratzen
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = Jarraipenaren babes hobetua aktibatuta dago
+trustpanel-etp-label-disabled = Jarraipenaren babes hobetua desaktibatuta dago
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = Jarraipenaren babes hobetua: aktibatuta { $host } ostalarirako
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = Jarraipenaren babes hobetua: desaktibatuta { $host } ostalarirako
+trustpanel-etp-description-enabled = Zerbaitek apurtuta badirudi gune honetan, saiatu babesak desaktibatzen.
+trustpanel-connection-label-secure = Konexio segurua
+trustpanel-connection-label-insecure = Konexio ez-segurua
+trustpanel-clear-cookies-button = Garbitu cookieak eta guneetako datuak
+trustpanel-privacy-link = Pribatutasun-ezarpenak
+trustpanel-clear-cookies-subview-button-clear = Garbitu
+trustpanel-clear-cookies-subview-button-cancel = Utzi
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = Konexioaren babesak { $host } ostalarirako
+trustpanel-connection-secure = Modu seguruan zaude konektatuta gune honetara.
+trustpanel-connection-not-secure = Ez zaude modu seguruan konektatuta gune honetara.
+trustpanel-siteinformation-morelink = Gunearen informazio gehiago
+trustpanel-blocker-see-all = Ikusi guztiak
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = Jarraipenaren babesak { $host } ostalarirako

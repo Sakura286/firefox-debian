@@ -460,7 +460,10 @@ available-updates-heading = Actualisationes disponibile
 recent-updates-heading = Actualisationes recente
 release-notes-loading = Cargamento…
 release-notes-error = Un error ha occurrite durante le cargamento del notas de version.
+addon-permissions-heading = Permissiones
 addon-permissions-empty2 = Iste extension non require alcun permission.
+addon-permissions-required-label = Necessari:
+addon-permissions-optional-label = Optional:
 addon-permissions-empty = Iste extension non require alcun permission
 addon-permissions-required = Permissiones necessari pro functionalitate essential:
 addon-permissions-optional = Permissiones facultative pro functionalitate additional:
@@ -519,8 +522,6 @@ details-notification-hard-blocked-other =
     .message = Iste additivo es blocate perque viola le directivas de Mozilla e ha essite disactivate.
 details-notification-unsigned-link = Plus de informationes
 details-notification-blocked = { $name } ha essite disactivate a causa de problemas de securitate o de stabilitate.
-details-notification-blocked2 =
-    .message = { $name } ha essite disactivate a causa de problemas de securitate o de stabilitate.
 details-notification-blocked-link2 = Vider detalios
 details-notification-soft-blocked-extension-disabled =
     .message = Iste extension es limitate perque viola le directivas de Mozilla e ha essite disactivate. Tu pote activar illo, ma isto pote esser riscose.
@@ -533,8 +534,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Vider detalios
 details-notification-blocked-link = Plus de informationes
 details-notification-softblocked = { $name } es cognoscite pro causar problemas de securitate o de stabilitate.
-details-notification-softblocked2 =
-    .message = { $name } es cognoscite pro causar problemas de securitate o de stabilitate.
 details-notification-softblocked-link = Plus de informationes
 details-notification-gmp-pending = { $name } essera installate tosto.
 details-notification-gmp-pending2 =
@@ -560,6 +559,10 @@ permissions-data-addon-button = Permissiones e datos
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = Usate per le extension { $extensionName }
+addon-permissions-data-collection-heading = Collection de datos
+addon-permissions-data-collection-empty = Le disveloppator dice que iste extension non require collection de datos.
+addon-data-collection-provided = Info fornite per le disveloppator del extension
+addon-data-collection-learnmore = Saper plus re le collection de datos
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 

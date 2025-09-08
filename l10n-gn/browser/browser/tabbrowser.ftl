@@ -162,8 +162,6 @@ tabbrowser-confirm-caretbrowsing-checkbox = Anive ehechaukajey ko ñomongeta.
 
 ## Confirmation dialog for closing all duplicate tabs
 
-tabbrowser-confirm-close-duplicate-tabs-title = Ema’ẽmi
-tabbrowser-confirm-close-duplicate-tabs-text = Rombojurujáta tendayke paha hendyhápe
 tabbrowser-confirm-close-all-duplicate-tabs-title = ¿Emboty tendayke ikõiva?
 tabbrowser-confirm-close-all-duplicate-tabs-text =
     Ñambotýta umi tendayke ikõiva ko ovetãme. Tendayke paha oikóva
@@ -257,6 +255,8 @@ tab-group-editor-color-selector2-gray = Hũngy
 tab-group-editor-color-selector2-red = Ñanduti
     .title = Ñanduti
 tab-group-description = { $tabGroupName } — Tendayke aty
+tab-group-label-tooltip-collapsed = { $tabGroupName } — Ho’apáva
+tab-group-label-tooltip-expanded = { $tabGroupName } — Tuichavéva
 tab-context-unnamed-group =
     .label = Aty hera’ỹva
 tab-group-name-default = Aty hera’ỹva
@@ -310,6 +310,11 @@ tab-context-ungroup-tab =
 # number of remaining tabs that are hidden by the collapsed group,
 # e.g. "+2" for a group with 3 total tabs.
 tab-group-overflow-count = +{ $tabCount }
+tab-group-overflow-count-tooltip =
+    { $tabCount ->
+        [one] { $tabCount } tendayke hetave
+       *[other] { $tabCount } tendaykekuéra hetave
+    }
 
 ## Open/saved tab group context menu
 

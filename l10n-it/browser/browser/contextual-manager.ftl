@@ -158,6 +158,8 @@ contextual-manager-passwords-password-already-exists-error-button = Vai alla pas
 contextual-manager-passwords-update-password-success-heading =
     .heading = Password salvata
 contextual-manager-passwords-update-password-success-button = Fatto
+contextual-manager-passwords-update-username-success-heading-3 =
+    .heading = Nome utente salvato
 contextual-manager-passwords-update-username-success-heading-2 =
     .heading = Nome utente aggiunto
 contextual-manager-passwords-update-username-success-heading =
@@ -335,4 +337,3 @@ contextual-manager-primary-password-reauth-header = Per visualizzare le password
 # This string informs the user their primary password is used to authenticate and access their passwords
 contextual-manager-primary-password-reauth-button = Inserisci la password principale
 contextual-manager-primary-password-learn-more-link = Ulteriori informazioni
-

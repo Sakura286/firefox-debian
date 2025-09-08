@@ -135,8 +135,6 @@ menu-view-history-button =
     .label = Історія
 menu-view-synced-tabs-sidebar =
     .label = Синхронізовані вкладки
-menu-view-megalist-sidebar =
-    .label = Паролі
 menu-view-full-zoom =
     .label = Масштаб
     .accesskey = ш
@@ -182,12 +180,12 @@ menu-view-full-screen =
 
 # This should match reader-view-enter-button in browser.ftl
 menu-view-enter-readerview =
-    .label = Перейти в режим читача
-    .accesskey = П
+    .label = Відкрити режим читання
+    .accesskey = ч
 # This should match reader-view-close-button in browser.ftl
 menu-view-close-readerview =
-    .label = Закрити режим читача
-    .accesskey = З
+    .label = Закрити режим читання
+    .accesskey = к
 
 ##
 

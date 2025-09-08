@@ -38,17 +38,53 @@ genai-prompt-prefix-selection = Estic a la pàgina «{ $tabTitle }» i he selecc
 ## Chatbot menu shortcuts
 
 genai-menu-ask-generic =
-    .label = Fes una pregunta al bot de conversa d'IA
+    .label = Pregunta al bot de conversa d’IA
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Fes una pregunta a { $provider }
+genai-menu-open-generic =
+    .label = Obre el bot de conversa d’IA
+genai-menu-remove-generic =
+    .label = Elimina el bot de conversa d’IA
+# $provider (string) - name of the provider
+genai-menu-remove-provider =
+    .label = Elimina { $provider }
+genai-menu-remove-sidebar =
+    .label = Elimina de la barra lateral
+genai-menu-new-badge = Nou
+genai-menu-summarize-page = Resumeix la pàgina
 genai-input-ask-generic =
-    .placeholder = Fes una pregunta al bot de conversa d'IA…
+    .placeholder = Pregunta al bot de conversa d’IA…
 # $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = Fes una pregunta a { $provider }…
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning-generic =
+    .heading = El bot de conversa d’IA no rebrà tota la vostra selecció
+    .message =
+        { $selectionLength ->
+           *[other] Heu seleccionat uns { $selectionLength } caràcters. Només es poden enviar uns { $maxLength } al bot de conversa d’IA.
+        }
+# $provider (string) - name of the provider
+# $selectionLength (number) - selected text length
+# $maxLength (number) - max length of what can be selected
+genai-shortcuts-selected-warning =
+    .heading = { $provider } no rebrà la selecció completa
+    .message =
+        { $selectionLength ->
+           *[other] Heu seleccionat uns { $selectionLength } caràcters. Només es poden enviar uns { $maxLength } a { $provider }.
+        }
 genai-shortcuts-hide =
     .label = Amaga la drecera del bot de conversa
+genai-menu-choose-chatbot =
+    .label = Trieu un bot de conversa d’IA
+genai-menu-ask-generic-2 =
+    .label = Pregunta al bot de conversa d’IA
+    .accesskey = P
+genai-menu-no-provider-2 =
+    .label = Pregunta a un bot de conversa d’IA
+    .accesskey = P
 
 ## Chatbot header
 
@@ -76,6 +112,7 @@ genai-options-about-chatbot =
 ## Chatbot onboarding
 
 genai-onboarding-header = Feu resums, pluges d'idees i molt més mentre navegueu
+genai-onboarding-choose-header = Trieu el bot de conversa d’IA que voleu utilitzar a la barra lateral del { -brand-short-name }
 # "Switch anytime" refers to allowing the user to switch to a different chatbot.
 genai-onboarding-description = Trieu el bot de conversa d'IA que voleu utilitzar a la barra lateral del { -brand-short-name }. Seleccioneu un bot de conversa per veure'n els detalls. Podeu canviar-los en qualsevol moment. <a data-l10n-name="learn-more">Més informació</a>
 genai-onboarding-primary = Continua
@@ -120,3 +157,21 @@ genai-onboarding-huggingchat-switch = Canvieu entre un ampli ventall de models o
 genai-onboarding-huggingchat-price-2 = Gratuït; cal un compte després d'un cert nombre de sol·licituds
 genai-onboarding-lechat-generate = Genera text i codi
 genai-onboarding-lechat-price = Gratuït; cal un compte
+
+## Model Optin Component
+
+genai-model-optin-optout =
+    .label = Cancel·la
+genai-model-optin-cancel =
+    .label = Cancel·la
+
+## Link previews
+
+# Text for the link to visit the original URL when in error state
+link-preview-visit-link = Visita l’enllaç
+# Error message when we can't generate key points (summary highlights or main ideas of page content) for a page
+link-preview-generation-error-missing-data = No podem generar els punts clau d’aquesta pàgina web.
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = Alguna cosa ha anat malament.
+# Text for the retry link when generation fails
+link-preview-generation-retry = Torna-ho a provar

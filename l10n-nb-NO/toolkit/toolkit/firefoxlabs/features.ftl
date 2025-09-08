@@ -25,6 +25,8 @@ experimental-features-group-webpage-display =
     .label = Visning av nettside
 experimental-features-group-customize-browsing =
     .label = Tilpass nettlesingen din
+experimental-features-group-productivity =
+    .label = Produktivitet
 # Contextual Password Manager in sidebar
 experimental-features-contextual-password-manager =
     .label = Passord i sidestolpen
@@ -56,3 +58,18 @@ experimental-features-fx-web-apps =
     .label = Legg til nettsteder på oppgavelinjen
 # “Add tab to taskbar” is found in the tooltip text of `-taskbar-tab-urlbar-button-open`.
 experimental-features-fx-web-apps-description = Åpne nettsteder du besøker ofte som en nettapp fra oppgavelinjen. Se etter ikonet «Legg til fane i oppgavelinjen» til høyre for adressefeltet for å starte nettstedet i et strømlinjeformet vindu med alle { -brand-product-name } sine beskyttelser. <a data-l10n-name="connect">Del tilbakemelding</a>
+
+## New Tab Productivity Widgets
+
+# Lists Widget
+experimental-features-newtab-widget-lists =
+    .label = Lister på { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-description = Ha gjøremålslisten din i tankene når du åpner en ny fane. Fra pakkelister til handlelister, lag planene dine i { -brand-product-name }. <a data-l10n-name="connect">Del tilbakemeldinger</a>
+# Timer Widget
+experimental-features-newtab-widget-timer =
+    .label = Nedtelling på { -firefox-home-brand-name }
+experimental-features-newtab-widget-timer-description = Sett en nedtelling for å holde fokus, minne deg på å holde deg på sporet eller minne deg på å lade opp. <a data-l10n-name="connect">Del tilbakemelding</a>
+# Lists and Timer Widget (Combined)
+experimental-features-newtab-widget-lists-and-timer =
+    .label = Lister og nedtelling på { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-and-timer-description = Hold huskelisten din lett tilgjengelig når du åpner en ny fane. Fra pakkelister til handlelister – lag planene dine i { -brand-product-name }. Sett en nedtelling for å holde fokus, minne deg på å holde deg på sporet eller ta en pause. <a data-l10n-name="connect">Del tilbakemelding</a>

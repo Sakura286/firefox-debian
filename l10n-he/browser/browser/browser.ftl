@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,19 @@ browser-main-window-titles-mac =
     .data-content-title-private = ‏{ $content-title } - גלישה פרטית
     .data-content-title-default-with-profile = ‏{ $content-title } - ‏{ $profile-name }
     .data-content-title-private-with-profile = ‏{ $content-title } - ‏{ $profile-name } - גלישה פרטית
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] ‏{ -brand-full-name } - גלישה פרטית
+       *[other] גלישה פרטית של { -brand-full-name }
+    }
+# This is only used on macOS; on other OSes we use the full private window
+# title (so including the brand name) as a suffix
+browser-main-private-suffix-for-content = גלישה פרטית
 
 ##
 
@@ -401,7 +406,6 @@ quickactions-cmd-print = הדפסה, הדפס, להדפיס
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = שמירת הדף בתור PDF
 quickactions-cmd-savepdf2 = pdf, שמירת הדף, שמירת דף, שמירת העמוד, שמירת עמוד, שמור את הדף, לשמור את הדף, שמור את העמוד, לשמור את העמוד
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = פתיחת חלון פרטי
 quickactions-cmd-private = גלישה פרטית, גלישה אנונימית
@@ -823,6 +827,52 @@ urlbar-result-dismissal-acknowledgment-market = תודה על המשוב שלך.
 # A message that replaces a result when the user dismisses all suggestions of a
 # particular type.
 urlbar-result-dismissal-acknowledgment-all = תודה על המשוב שלך. לא יוצגו עוד הצעות אלו.
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown =
+    { $daysUntilStart ->
+        [one] ‏{ $name } · בעוד יום אחד
+        [two] ‏{ $name } · בעוד יומיים
+       *[other] ‏{ $name } · בעוד { $daysUntilStart } ימים
+    }
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range =
+    { $daysUntilStart ->
+        [one] ‏{ $name } · מתחיל בעוד יום אחד
+        [two] ‏{ $name } · מתחיל בעוד יומיים
+       *[other] ‏{ $name } · מתחיל בעוד { $daysUntilStart } ימים
+    }
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing =
+    { $daysUntilEnd ->
+        [one] ‏{ $name } · מסתיים בעוד יום אחד
+        [two] ‏{ $name } · מסתיים בעוד יומיים
+       *[other] ‏{ $name } · מסתיים בעוד { $daysUntilEnd } ימים
+    }
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = ‏{ $name } · היום
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = ‏{ $name } · מסתיים היום
 
 ## Strings used for buttons in the urlbar
 

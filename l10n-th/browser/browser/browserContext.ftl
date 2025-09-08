@@ -169,11 +169,6 @@ main-context-menu-preview-link =
 main-context-menu-copy-clean-link =
     .label = คัดลอกลิงก์แบบสะอาด
     .accesskey = u
-# This command copies the link, removing additional
-# query parameters used to track users across sites.
-main-context-menu-strip-on-share-link =
-    .label = คัดลอกลิงก์โดยไม่ติดตามไซต์
-    .accesskey = ค
 
 ## Media (video/audio) controls
 ##
@@ -234,8 +229,8 @@ main-context-menu-media-video-leave-fullscreen =
 # This is used when right-clicking on a video in the
 # content area when the Picture-in-Picture feature is enabled.
 main-context-menu-media-watch-pip =
-    .label = ดูในแบบภาพที่เล่นควบคู่
-    .accesskey = ค
+    .label = ดูในแบบภาพซ้อนภาพ
+    .accesskey = พ
 main-context-menu-image-reload =
     .label = โหลดภาพใหม่
     .accesskey = ห
@@ -275,6 +270,10 @@ main-context-menu-image-info =
 main-context-menu-image-desc =
     .label = ดูคำอธิบาย
     .accesskey = ย
+# Variables
+#   $engine (String) - Name of the search engine that will perform the search.
+main-context-menu-visual-search =
+    .label = ค้นหาภาพด้วย { $engine }
 main-context-menu-video-save-as =
     .label = บันทึกวิดีโอเป็น…
     .accesskey = น
@@ -397,3 +396,5 @@ main-context-menu-open-link-in-container-tab =
 main-context-menu-reveal-password =
     .label = เผยรหัสผ่าน
     .accesskey = v
+# The label of a badge shown in menu items to call out new features.
+main-context-menu-new-feature-badge = ใหม่

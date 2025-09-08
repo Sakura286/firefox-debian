@@ -25,6 +25,8 @@ experimental-features-group-webpage-display =
     .label = Hiển thị trang web
 experimental-features-group-customize-browsing =
     .label = Tùy chỉnh trình duyệt của bạn
+experimental-features-group-productivity =
+    .label = Năng suất
 # Contextual Password Manager in sidebar
 experimental-features-contextual-password-manager =
     .label = Mật khẩu trong thanh lề
@@ -51,3 +53,23 @@ experimental-features-link-previews-description-no-ai =
 experimental-features-newtab-sections-follow-block =
     .label = Phần chủ đề và Theo dõi/Chặn cho Câu chuyện trên thẻ mới
 experimental-features-newtab-sections-follow-block-description = Sắp xếp các câu chuyện trên trang Thẻ mới của bạn thành các phần chủ đề (thể thao, thực phẩm, giải trí và nhiều hơn nữa) để có trải nghiệm có cấu trúc hơn và dễ quét hơn. Sử dụng các tuỳ chọn Theo dõi và Chặn của chúng tôi để tùy chỉnh nội dung bạn thấy. <a data-l10n-name="connect">Chia sẻ phản hồi</a>
+# Firefox Web Apps
+experimental-features-fx-web-apps =
+    .label = Thêm trang web vào thanh tác vụ của bạn
+# “Add tab to taskbar” is found in the tooltip text of `-taskbar-tab-urlbar-button-open`.
+experimental-features-fx-web-apps-description = Mở các trang web bạn thường xuyên truy cập dưới dạng ứng dụng web từ thanh tác vụ của bạn. Tìm kiếm biểu tượng “Thêm thẻ vào thanh tác vụ” bên phải thanh địa chỉ để khởi chạy trang web đó trong một cửa sổ được sắp xếp hợp lý với tất cả tính năng bảo vệ của { -brand-product-name }. <a data-l10n-name="connect">Chia sẻ phản hồi</a>
+
+## New Tab Productivity Widgets
+
+# Lists Widget
+experimental-features-newtab-widget-lists =
+    .label = Danh sách trên { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-description = Hãy luôn ghi nhớ danh sách việc cần làm khi bạn mở một thẻ mới. Từ danh sách đóng gói đến danh sách mua sắm, hãy lập kế hoạch trong { -brand-product-name }. <a data-l10n-name="connect">Chia sẻ phản hồi</a>
+# Timer Widget
+experimental-features-newtab-widget-timer =
+    .label = Bộ đếm giờ trên { -firefox-home-brand-name }
+experimental-features-newtab-widget-timer-description = Đặt bộ hẹn giờ để giúp bạn tập trung, thúc đẩy bạn đi đúng hướng hoặc nhắc nhở bạn nạp lại năng lượng. <a data-l10n-name="connect">Chia sẻ phản hồi</a>
+# Lists and Timer Widget (Combined)
+experimental-features-newtab-widget-lists-and-timer =
+    .label = Danh sách và bộ đếm giờ trên { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-and-timer-description = Hãy luôn ghi nhớ danh sách việc cần làm khi mở một tab mới. Từ danh sách đóng gói đến danh sách mua sắm, hãy lên kế hoạch trong { -brand-product-name }. Đặt hẹn giờ để giúp bạn tập trung, nhắc nhở bạn đi đúng hướng hoặc nạp lại năng lượng. <a data-l10n-name="connect">Chia sẻ phản hồi</a>

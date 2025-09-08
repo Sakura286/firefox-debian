@@ -11,6 +11,8 @@ taskbar-tab-urlbar-button-open =
     .tooltiptext = Aggiungi scheda alla barra delle applicazioni
 taskbar-tab-urlbar-button-close =
     .tooltiptext = Rimuovi scheda dalla barra delle applicazioni
+taskbar-tab-urlbar-button-show = Mostra azione pagina per web app
+taskbar-tab-urlbar-button-hide = Nascondi azione pagina per web app
 # This string is used in the description of a Windows Start Menu
 # shortcut for a Taskbar Tab.
 # Variables:
@@ -26,3 +28,9 @@ taskbar-tab-shortcut-description = App web { $name }
 # should be fine.)
 taskbar-tab-shortcut-folder = App web di { -brand-short-name }
 
+## These strings are used as the tooltip for the mute/unmute button.
+
+taskbar-tab-audio-mute =
+    .tooltiptext = Disattiva audio nella scheda
+taskbar-tab-audio-unmute =
+    .tooltiptext = Attiva audio nella scheda

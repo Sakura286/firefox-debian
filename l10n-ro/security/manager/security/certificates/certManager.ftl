@@ -95,14 +95,14 @@ exception-mgr-permanent =
 pk11-bad-password = Parola introdusă este incorectă.
 pkcs12-decode-err = Nu se poate decoda fișierul.  Fie acesta nu e în format PKCS #12, fie a fost corupt, fie parola pe care ați introdus-o e incorectă.
 pkcs12-unknown-err-restore = Nu s-a putut restaura fișierul de tip PKCS #12 din motive necunoscute.
-pkcs12-unknown-err-backup = Nu s-a putut copia de siguranță PKCS #12 din motive necunoscute.
+pkcs12-unknown-err-backup = Copia de siguranță PKCS #12 nu a putut fi creată din motive necunoscute.
 pkcs12-unknown-err = Operația PKCS #12 a eșuat din motive necunoscute.
 pkcs12-info-no-smartcard-backup = Nu este posibilă salvarea certificatelor de pe dispozitive hardware de securitate, cum ar fi cardurile inteligente.
 pkcs12-dup-data = Certificatul și cheia privată există deja în dispozitivul de securitate.
 
 ## PKCS#12 file dialogs
 
-choose-p12-backup-file-dialog = Denumire fișier de făcut copie de siguranță
+choose-p12-backup-file-dialog = Denumire fișier de copie de siguranță
 file-browse-pkcs12-spec = Fișiere PKCS12
 choose-p12-restore-file-dialog = Fișierul certificatului de importat
 
@@ -159,9 +159,9 @@ temporary-override = Temporară
 add-exception-branded-warning = Ești pe cale să schimbi modul în care { -brand-short-name } identifică acest site.
 add-exception-invalid-header = Acest site încearcă să se identifice cu informații nevalide.
 add-exception-domain-mismatch-short = Site greșit
-add-exception-domain-mismatch-long = Certificatul aparține unui alt site, ceea ce ar putea însemna că cineva încearcă să uzurpe identitatea acestui site.
+add-exception-domain-mismatch-long = Certificatul aparține unui alt site, ceea ce ar putea însemna că cineva încearcă să uzurpe identitatea site-ului.
 add-exception-expired-short = Informații depășite
-add-exception-expired-long = Certificatul nu este în prezent valid. Ar putea fi furat sau pierdut și ar putea fi folosit de cineva pentru a uzurpa identitatea acestui site.
+add-exception-expired-long = Certificatul nu este valid. Ar putea fi furat sau pierdut și ar putea fi folosit de cineva ca să uzurpe identitatea site-ului.
 add-exception-unverified-or-bad-signature-short = Identitate necunoscută
 add-exception-unverified-or-bad-signature-long = Certificatul nu prezintă încredere deoarece nu a fost verificat de către o autoritate recunoscută folosind o semnătură securizată.
 add-exception-valid-short = Certificat valid

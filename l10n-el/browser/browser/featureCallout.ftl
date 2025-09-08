@@ -183,7 +183,7 @@ sidebar-callout-survey-satisfied = Ικανοποιημένος/-η
 sidebar-callout-survey-neutral = Ουδέτερος/-η
 sidebar-callout-survey-dissatisfied-2 = Δυσαρεστημένος/-η
 sidebar-callout-survey-very-dissatisfied-2 = Πολύ δυσαρεστημένος/-η
-sidebar-callout-survey-dont-use-it = Δεν το χρησιμοποιώ
+sidebar-callout-survey-dont-use-it = Δεν τη χρησιμοποιώ
 sidebar-callout-survey-productive-question =
     Σε ποιο βαθμό συμφωνείτε ή διαφωνείτε με αυτήν τη δήλωση:<br/>
     «Η πλαϊνή γραμμή του { -brand-short-name } με βοηθά να γίνω πιο παραγωγικός/-ή»;
@@ -193,7 +193,7 @@ sidebar-callout-survey-disagree = Διαφωνώ
 sidebar-callout-survey-strongly-disagree = Διαφωνώ απόλυτα
 sidebar-callout-survey-features-question = Τα παρακάτω είναι πιθανές λειτουργίες της πλαϊνής γραμμής. Τι θα βελτίωνε περισσότερο την παραγωγικότητά σας στο { -brand-short-name };
 sidebar-callout-survey-split-view = Προβολή δύο οποιωνδήποτε ιστοτόπων ταυτόχρονα, σε διαιρεμένη προβολή δίπλα-δίπλα
-sidebar-callout-survey-keep-website-open = Διατηρήστε έναν ιστότοπο, όπως το email ή το ημερολόγιο, ανοικτό στην πλαϊνή γραμμή ενώ περιηγείστε
+sidebar-callout-survey-keep-website-open = Διατήρηση ενός ιστοτόπου, π.χ. με τα email ή τα ημερολόγιά σας, ανοικτού στην πλαϊνή γραμμή κατά την περιήγηση
 sidebar-callout-survey-saved-websites-2 = Γρήγορη πρόσβαση στους σελιδοδείκτες σας
 sidebar-callout-survey-none-of-above = Κανένα από τα παραπάνω
 sidebar-callout-survey-submit = Υποβολή

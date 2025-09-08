@@ -25,6 +25,8 @@ experimental-features-group-webpage-display =
     .label = Προβολή ιστοσελίδων
 experimental-features-group-customize-browsing =
     .label = Προσαρμόστε την περιήγησή σας
+experimental-features-group-productivity =
+    .label = Παραγωγικότητα
 # Contextual Password Manager in sidebar
 experimental-features-contextual-password-manager =
     .label = Κωδικοί πρόσβασης στην πλαϊνή γραμμή
@@ -51,3 +53,23 @@ experimental-features-link-previews-description-no-ai =
 experimental-features-newtab-sections-follow-block =
     .label = Θεματικές ενότητες και συνδρομές/αποκλεισμοί για τα άρθρα νέας καρτέλας
 experimental-features-newtab-sections-follow-block-description = Οργανώστε τα άρθρα της σελίδας νέας καρτέλας σε θεματικές ενότητες (Αθλήματα, Φαγητό, Ψυχαγωγία και άλλα) για μια πιο δομημένη και ευανάγνωστη εμπειρία. Χρησιμοποιήστε τα νέα στοιχεία ελέγχου συνδρομών και αποκλεισμών για να προσαρμόσετε το περιεχόμενο που θα βλέπετε. <a data-l10n-name="connect">Αποστολή σχολίων</a>
+# Firefox Web Apps
+experimental-features-fx-web-apps =
+    .label = Προσθήκη ιστοτόπων στη γραμμή εργασιών
+# “Add tab to taskbar” is found in the tooltip text of `-taskbar-tab-urlbar-button-open`.
+experimental-features-fx-web-apps-description = Ανοίξτε τους ιστοτόπους που επισκέπτεστε συχνά σε μορφή εφαρμογής ιστού από τη γραμμή εργασιών. Αναζητήστε το εικονίδιο «Προσθήκη καρτέλας στη γραμμή εργασιών» στα δεξιά της γραμμής διευθύνσεων για να εκκινήσετε τον ιστότοπο σε ένα απλοποιημένο παράθυρο, με όλες τις μεθόδους προστασίας του { -brand-product-name }. <a data-l10n-name="connect">Αποστολή σχολίων</a>
+
+## New Tab Productivity Widgets
+
+# Lists Widget
+experimental-features-newtab-widget-lists =
+    .label = Λίστες στην { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-description = Δείτε τις λίστες με τις υποχρεώσεις σας στη σελίδα νέας καρτέλας. Από λίστες αγορών μέχρι λίστες αποσκευών, οργανώστε τα σχέδιά σας στο { -brand-product-name }. <a data-l10n-name="connect">Αποστολή σχολίων</a>
+# Timer Widget
+experimental-features-newtab-widget-timer =
+    .label = Αντίστροφη μέτρηση στην { -firefox-home-brand-name }
+experimental-features-newtab-widget-timer-description = Ξεκινήστε μια αντίστροφη μέτρηση χρόνου για να παραμείνετε προσηλωμένοι στον στόχο σας ή να θυμηθείτε να κάνετε ένα διάλειμμα. <a data-l10n-name="connect">Αποστολή σχολίων</a>
+# Lists and Timer Widget (Combined)
+experimental-features-newtab-widget-lists-and-timer =
+    .label = Λίστες και αντίστροφη μέτρηση στην { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-and-timer-description = Κρατήστε τη λίστα με τις εκκρεμότητές σας πάντα σε πρώτο πλάνο όταν ανοίγετε μια νέα καρτέλα. Από λίστες αποσκευών μέχρι λίστες αγορών, οργανώστε τα σχέδιά σας στο { -brand-product-name }. Ρυθμίστε μια αντίστροφη μέτρηση για να παραμείνετε συγκεντρωμένοι ή να κάνετε ένα αναζωογονητικό διάλειμμα. <a data-l10n-name="connect">Αποστολή σχολίων</a>

@@ -28,11 +28,6 @@ text-action-copy-shortcut =
 text-action-copy-clean-link =
     .label = คัดลอกลิงก์แบบสะอาด
     .accesskey = ส
-# This command copies the link, removing additional
-# query parameters used to track users across sites.
-text-action-strip-on-share =
-    .label = คัดลอกโดยไม่ติดตามไซต์
-    .accesskey = n
 text-action-paste =
     .label = วาง
     .accesskey = ว
@@ -53,7 +48,7 @@ text-action-select-all =
 text-action-select-all-shortcut =
     .key = A
 text-action-spell-no-suggestions =
-    .label = ไม่มีข้อเสนอแนะการสะกดคำ
+    .label = ไม่มีคำแนะนำการสะกดคำ
 text-action-spell-add-to-dictionary =
     .label = เพิ่มไปยังพจนานุกรม
     .accesskey = ไ
@@ -82,6 +77,10 @@ text-action-copy-link-to-highlight =
 # and it strips trackers etc.
 text-action-copy-clean-link-to-highlight =
     .label = คัดลอกลิงก์แบบสะอาดลงในส่วนที่เน้นไว้
+# If the page has been loaded with a text fragment and text is
+# visibly highlighted, this removes any highlighted sections on the page.
+text-action-remove-highlight =
+    .label = เอาการเน้นสีออก
 # If the page has been loaded with a text fragment and text is
 # visibly highlighted, this removes any highlighted sections on the page.
 text-action-remove-all-highlights =

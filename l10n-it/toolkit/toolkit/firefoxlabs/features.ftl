@@ -25,6 +25,8 @@ experimental-features-group-webpage-display =
     .label = Visualizzazione pagine web
 experimental-features-group-customize-browsing =
     .label = Personalizza la tua navigazione
+experimental-features-group-productivity =
+    .label = Produttività
 # Contextual Password Manager in sidebar
 experimental-features-contextual-password-manager =
     .label = Password nella barra laterale
@@ -57,3 +59,17 @@ experimental-features-fx-web-apps =
 # “Add tab to taskbar” is found in the tooltip text of `-taskbar-tab-urlbar-button-open`.
 experimental-features-fx-web-apps-description = Apri i siti che visiti più spesso come app direttamente dalla barra delle applicazioni. Cerca l’icona “Aggiungi scheda alla barra delle applicazioni” alla destra della barra degli indirizzi per aprire il sito in una finestra ottimizzata con tutte le protezioni di { -brand-product-name }. <a data-l10n-name="connect">Condividi la tua opinione</a>
 
+## New Tab Productivity Widgets
+
+# Lists Widget
+experimental-features-newtab-widget-lists =
+    .label = Liste in { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-description = Tieni sempre la tua lista di cose da fare ben visibile ogni volta che apri una nuova scheda. Che si tratti di liste per la spesa o per preparare la valigia, organizza i tuoi piani in { -brand-product-name }. <a data-l10n-name="connect">Condividi la tua opinione</a>
+# Timer Widget
+experimental-features-newtab-widget-timer =
+    .label = Timer in { -firefox-home-brand-name }
+experimental-features-newtab-widget-timer-description = Imposta un timer per aiutarti a restare concentrato, evitare distrazioni o ricordarti di fare una pausa. <a data-l10n-name="connect">Condividi la tua opinione</a>
+# Lists and Timer Widget (Combined)
+experimental-features-newtab-widget-lists-and-timer =
+    .label = Liste e timer in { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-and-timer-description = Tieni sempre la tua lista di cose da fare ben visibile ogni volta che apri una nuova scheda. Che si tratti di una lista per la spesa o per preparare la valigia, organizza i tuoi piani in { -brand-product-name }. Imposta un timer per aiutarti a restare concentrato, darti una spinta a non perdere il ritmo o ricordarti di fare una pausa. <a data-l10n-name="connect">Condividi la tua opinione</a>

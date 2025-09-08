@@ -11,6 +11,8 @@ taskbar-tab-urlbar-button-open =
     .tooltiptext = Nadawkowej lajsće rajtark přidać
 taskbar-tab-urlbar-button-close =
     .tooltiptext = Rajtark z nadawkoweje lajsće wotstronić
+taskbar-tab-urlbar-button-show = Akciju strony webnałoženja pokazać
+taskbar-tab-urlbar-button-hide = Akciju strony webnałoženja schować
 # This string is used in the description of a Windows Start Menu
 # shortcut for a Taskbar Tab.
 # Variables:
@@ -25,3 +27,10 @@ taskbar-tab-shortcut-description = Webnałoženje { $name }
 # use: '<' '>' ':' '"' '/' '\' '|' '?' '*' . All other characters
 # should be fine.)
 taskbar-tab-shortcut-folder = Webnałoženja { -brand-short-name }
+
+## These strings are used as the tooltip for the mute/unmute button.
+
+taskbar-tab-audio-mute =
+    .tooltiptext = Rajtark zněmić
+taskbar-tab-audio-unmute =
+    .tooltiptext = Rajtark hižo njezněmić

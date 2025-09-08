@@ -28,11 +28,6 @@ text-action-copy-shortcut =
 text-action-copy-clean-link =
     .label = Tiszta hivatkozás másolása
     .accesskey = T
-# This command copies the link, removing additional
-# query parameters used to track users across sites.
-text-action-strip-on-share =
-    .label = Másolás oldalkövetés nélkül
-    .accesskey = n
 text-action-paste =
     .label = Beillesztés
     .accesskey = B
@@ -73,6 +68,9 @@ text-action-search-text-box-clear =
     .title = Törlés
 text-action-highlight-selection =
     .label = Kijelölés kiemelése
+# Comment is a verb. This adds a comment to selected text within the PDF viewer.
+text-action-comment-selection =
+    .label = Megjegyzés fűzése a kijelöléshez
 # "Copy Link to Highlight" creates a permanent 'Text Fragment' link
 # to the current selection, and copies it into the user's clipboard.
 text-action-copy-link-to-highlight =

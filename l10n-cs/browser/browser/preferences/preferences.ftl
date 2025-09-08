@@ -4,9 +4,6 @@
 
 do-not-track-description = Říci webovým stránkám pomocí signálu Do Not Track, že nechcete být sledováni
 do-not-track-removal = Funkce “Do Not Track” již není podporována
-do-not-track-description2 =
-    .label = Posílat stránkám žádost Do Not Track
-    .accesskey = D
 do-not-track-learn-more = Zjistit více
 do-not-track-option-default-content-blocking-known =
     .label = Jen pokud je zapnuto blokování nalezených sledovacích prvků
@@ -16,6 +13,8 @@ global-privacy-control-description =
     .label = Říkat stránkám, aby neprodávaly a nesdílely vaše data
     .accesskey = s
 non-technical-privacy-header = Předvolby ochrany soukromí na webových stránkách
+non-technical-privacy-label =
+    .aria-label = { non-technical-privacy-header }
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -83,6 +82,8 @@ focus-search =
     .key = f
 close-button =
     .aria-label = Zavřít
+do-not-track-removal2 =
+    .label = Funkce “Do Not Track” již není podporována
 
 ## Browser Restart Dialog
 
@@ -323,10 +324,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = Vaše nastavení upravuje vzhled stránky. <a data-l10n-name="colors-link">Nastavit barvy</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = Vaše nastavení upravuje vzhled stránky.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer =
@@ -1427,6 +1424,9 @@ content-blocking-etp-standard-tcp-rollout-learn-more = Zjistit více
 content-blocking-etp-standard-tcp-title = Zahrnuje úplnou ochranu před cookies, naši nejsilnější funkci zaměřenou na soukromí
 content-blocking-warning-title = Pozor!
 content-blocking-and-isolating-etp-warning-description-3 = Toto nastavení může způsobit, že některé webové stránky nezobrazí obsah nebo nebudou fungovat správně. Pro webové stránky, o kterých víme, že mohou být ovlivněny vaší konfigurací, poskytujeme volitelné výjimky. Chcete-li snížit pravděpodobnost nefunkčnosti webových stránek, povolte tyto výjimky pro sledování. Pokud se některý web jeví jako nefunkční, můžete pro něj vypnout ochranu proti sledování, aby se načetl veškerý obsah, a nahlásit problém, abychom jej mohli pomoci všem opravit.
+content-blocking-warning-title-2 = Některé stránky nemusí s přísnou ochranou před sledováním fungovat správně
+# “Fix site issues” references the string content-blocking-exceptions-subheader
+content-blocking-and-isolating-etp-warning-description-4 = { -brand-short-name } doporučuje použít nastavení “Opravit problémy webu”, aby se omezily nefunkční funkce a obsah webu. Pokud se web jeví jako nefunkční, zkuste pro něj vypnout ochranu sledování, aby se načetl veškerý obsah.
 content-blocking-and-isolating-etp-warning-description-2 = Toto nastavení může způsobit, že některé stránky nebudou fungovat správně. Pro řešení případných problémů můžete ochranu proti sledování na takových stránkách vypnout.
 content-blocking-warning-learn-how = Jak na to
 content-blocking-baseline-exceptions =
@@ -1435,8 +1435,20 @@ content-blocking-baseline-exceptions =
             [with-cases] Povolit { -brand-short-name(case: "gen") } automatické použití výjimek, které jsou nutné k zabránění větší nefunkčnosti webových stránek.
            *[no-cases] Povolit aplikaci { -brand-short-name } automatické použití výjimek, které jsou nutné k zabránění větší nefunkčnosti webových stránek.
         }
+content-blocking-baseline-exceptions-2 =
+    .label = Pomáhá načítat weby a funkce tím, že odblokovává pouze podstatné prvky, které mohou obsahovat sledovací prvky. Pokrývá většinu běžných problémů.
 content-blocking-convenience-exceptions =
     .label = Automaticky také aplikovat výjimky, které jsou potřeba jen k opravě menších problémů a zpřístupnění komfortních funkcí.
+# This option to fix minor site issues must be used with the option to fix major site issues (string content-blocking-baseline-exceptions-2)
+content-blocking-convenience-exceptions-2 =
+    .label = Obnoví například videa v článku nebo sekce komentářů odblokováním prvků, které mohou obsahovat sledovací prvky. To může omezit problémy s webem, ale nabízí menší ochranu. Musí být použita s opravami závažných problémů.
+content-blocking-baseline-label = Oprava velkých problémů se stránkami (doporučeno)
+content-blocking-convenience-label = Oprava menších problémů se stránkami
+content-blocking-exceptions-subheader = Oprava problémů se stránkami
+content-blocking-baseline-uncheck-warning-dialog-title = Opravdu chcete vypnout opravy?
+content-blocking-baseline-uncheck-warning-dialog-body = Toto nastavení pomáhá řešit nejčastější problémy s webem. Pokud jej vypnete, některé weby nemusí fungovat a { -brand-short-name } nebude moci pomoci s řešením těchto problémů.
+content-blocking-baseline-uncheck-warning-dialog-ok-button = Vypnout opravy
+content-blocking-baseline-uncheck-warning-dialog-cancel-button = Ponechat opravy zapnuté
 content-blocking-reload-description = Aby se změny projevily, načtěte znovu své panely.
 content-blocking-reload-tabs-button =
     .label = Znovu načíst všechny panely
@@ -1655,12 +1667,6 @@ collection-backlogged-crash-reports-with-link =
     { -brand-short-name.case-status ->
         [with-cases] Odesílat nevyřízená hlášení o pádech { -brand-short-name(case: "gen") } za vás <a data-l10n-name="crash-reports-link">Zjistit více</a>
        *[no-cases] Odesílat nevyřízená hlášení o pádech aplikace za vás <a data-l10n-name="crash-reports-link">Zjistit více</a>
-    }
-    .accesskey = c
-collection-backlogged-crash-reports =
-    { -brand-short-name.case-status ->
-        [with-cases] Odesílat nevyřízená hlášení o pádech { -brand-short-name(case: "gen") } za vás
-       *[no-cases] Odesílat nevyřízená hlášení o pádech aplikace za vás
     }
     .accesskey = c
 privacy-segmentation-section-header = Nové funkce, které zlepšují vaše prohlížení

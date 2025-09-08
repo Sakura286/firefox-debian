@@ -316,8 +316,11 @@ fxa-menu-message-close-button =
     .title = დახურვა
     .aria-label = დახურვა
 fxa-menu-message-sign-up-button = ანგარიშის შექმნა
+fxa-menu-message-sign-in-button = შესვლა
+fxa-menu-message-sync-button = დასინქ. დაწყება
 fxa-menu-message-sync-devices-primary-text = დასინქრონება ყველა მოწყობილობაზე
 fxa-menu-message-sync-devices-secondary-text = დაუყოვნებლივ მიიღეთ თქვენს მონაცემებთან წვდომა – მათ შორის სანიშნებსა და პაროლებთან ყველგან, სადაც გიყენიათ { -brand-short-name }
+fxa-menu-message-sync-devices-secondary-text2 = მყისიერად მიიღეთ თქვენი სანიშნები, პაროლები და სხვ. ანგარიშზე შესვლით ყველგან, სადაც გიყენიათ { -brand-short-name }.
 fxa-menu-message-sync-devices-collapsed-text = დასინქრონება ყველა მოწყობილობაზე
 fxa-menu-message-backup-data-primary-text = ბრაუზერის მონაცემების დამარქაფება
 fxa-menu-message-backup-data-secondary-text = სანიშნების, პაროლებისა და სხვა მონაცემების თავისთავადი დაცვა ყველა თქვენს მოწყობილობაზე.
@@ -361,3 +364,43 @@ windows-10-eos-sync-toast-title = გსურთ განახლებით
 windows-10-eos-sync-toast-subtitle = დაამარქაფეთ მონაცემები, რომ { -brand-short-name } მზად იყოს, ნებისმიერ დროს თან გამოგყვეთ ამ თუ სხვა კომპიუტერზე.
 windows-10-eos-sync-toast-primary-label = დაიწყეთ
 windows-10-eos-sync-toast-secondary-label = მოგვიანებით შეხსენება
+
+## Windows 10 EoS sync messages group 2 feature callouts
+
+windows-10-eos-challenger-callout-title = { -brand-product-name } არაა წინასწარვე ჩატვირთული, როგორც სხვა დიდ ტექკომპანიების ბრაუზერებში. ესაა მთავარი სხვაობა.
+windows-10-eos-challenger-sync-callout-subtitle = { -brand-product-name } თუ დამარქაფებული გექნებათ სანიშნებითა და პაროლებით, უფრო იოლი იქნება სასურველი ბრაუზერის სხვა მოწყობილობაზე გადატანა.
+windows-10-eos-challenger-pin-callout-subtitle = მიამაგრეთ { -brand-shorter-name } თქვენს ამოცანათა ზოლზე, რომ სასურველი ბრაუზერი მუდამ ახლოს გქონდეთ, როცა დაგჭირდებათ.
+windows-10-eos-challenger-sync-primary-button = დაამარქაფეთ { -brand-shorter-name }
+windows-10-eos-challenger-pin-primary-button = მიამაგრეთ { -brand-shorter-name }
+windows-10-eos-sync-callout-privacy-screen-1-title = { -brand-product-name } ზღუდავს კრიპტოგამომმუშავებლებს, სოცქსელის მეთვალყურეებსა და მომხმარებლის ამომცნობებს.
+windows-10-eos-sync-callout-privacy-screen-1-subtitle = მეთვალყურეები ვერ ამოიცნობენ თქვენს მოწყობილობას და ვერ დაგედევნებიან მთელ ვებსივრცეში — იმიტომ რომ ჩვენ არ მივცემთ ამის საშუალებას.
+windows-10-eos-sync-callout-privacy-screen-2-title = დაიცავით თქვენი პაროლები და სანიშნები მომავალი მოწყობილობისთვის.
+windows-10-eos-sync-callout-privacy-screen-2-subtitle = { -brand-shorter-name } თუ დამარქაფებული გექნებათ, უფრო იოლად შეძლებთ ყველგან თან გაიყოლოთ მონაცემები გამართული პირადულობით.
+windows-10-eos-sync-callout-privacy-info-button = იხილეთ, რა იზღუდება
+windows-10-eos-callout-addons-title = მოსინჯეთ დამატებები: იოლი განახლებებით, ფართო შესაძლებლობებით
+windows-10-eos-callout-addons-subtitle = ეს გაფართოებები შერჩეულია იმისთვის, რომ დაგეხმაროთ შედეგიანობაში, უსაფრთხოებასა და ყურადღების მოკრებაში.
+windows-10-eos-callout-addons-primary-button = იხილეთ ჩვენი შერჩეული
+windows-10-eos-sync-callout-addons-title = ნუ დაკარგავთ დამატებებს, როცა გადაწყვეტთ განაახლოთ Windows 10
+windows-10-eos-sync-callout-addons-subtitle = დაასინქრონეთ ახლავე და { -brand-product-name } თქვენს დამატებებს მუდმივად შეინარჩუნებს მოწყობილობის შეცვლის შემთხვევაშიც.
+windows-10-eos-sync-callout-next-button = შემდეგი
+windows-10-eos-sync-callout-get-started-button = დაიწყეთ
+
+## Windows 10 EoS Sync messages group 2 toast notification
+
+windows-10-eos-feature-toast-title = შვეული ჩანართები და ჩანართთა ჯგუფები უკვე ხელმისაწვდომია!
+# In English, "dropped" is a colloquial form for released.
+windows-10-eos-feature-toast-subtitle = ხალხის მოთხოვნით { -brand-product-name } ამატებს ახალ შესაძლებლობებს გვერდების იოლად მონახულებისა და მეტად შედეგიანად საქმიანობისთვის.
+windows-10-eos-feature-toast-whats-new-button = გაეცანით სიახლეებს
+windows-10-eos-feature-toast-dismiss-button = აცილება
+
+## ETP (Enhanced Tracking Protection) Strict exceptions infobar
+##
+## These strings are displayed in an infobar notification that appears when
+## Enhanced Tracking Protection's Strict mode is causing website functionality
+## issues. The infobar offers users the option to apply automatic exceptions
+## to fix common site breakage by unblocking essential elements.
+
+etp-strict-exceptions-infobar-message = <strong>თვალთვალისგან მკაცრმა დაცვამ შესაძლოა საიტების გაუმართაობა გამოიწვიოს.</strong> გამოასწორეთ გავრცელებული ხარვეზები მეთვალყურეთა შემცველ აუცილებელ ნაწილებზე შეზღუდვების მოხსნით.
+etp-strict-exceptions-infobar-learn-more = ვრცლად
+etp-strict-exceptions-infobar-button = გამოსწორება
+    .accesskey = წ

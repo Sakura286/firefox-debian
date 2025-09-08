@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,19 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — Priwatny modus
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Priwatny modus
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — Priwatny modus
+       *[other] Priwatny modus { -brand-full-name }
+    }
+# This is only used on macOS; on other OSes we use the full private window
+# title (so including the brand name) as a suffix
+browser-main-private-suffix-for-content = Priwatny modus
 
 ##
 
@@ -401,7 +406,6 @@ quickactions-cmd-print = ćišćeć
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Stronu jako PDF składować
 quickactions-cmd-savepdf2 = pdf, stronu składować
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Priwatne wokno wočinić
 quickactions-cmd-private = priwatny modus
@@ -834,6 +838,55 @@ urlbar-result-dismissal-acknowledgment-market = Wulki dźak za waš komentar. Nj
 # A message that replaces a result when the user dismisses all suggestions of a
 # particular type.
 urlbar-result-dismissal-acknowledgment-all = Wulki dźak za waš komentar. Njebudźeće hižo tute namjety widźeć.
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown =
+    { $daysUntilStart ->
+        [one] { $name } · Za { $daysUntilStart } dźeń
+        [two] { $name } · Za { $daysUntilStart } dnjej
+        [few] { $name } · Za { $daysUntilStart } dny
+       *[other] { $name } · Za { $daysUntilStart } dnjow
+    }
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range =
+    { $daysUntilStart ->
+        [one] { $name } · Započnje so za { $daysUntilStart } dźeń
+        [two] { $name } · Započnje so za { $daysUntilStart } dnjej
+        [few] { $name } · Započnje so za { $daysUntilStart } dny
+       *[other] { $name } · Započnje so za { $daysUntilStart } dnjow
+    }
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing =
+    { $daysUntilEnd ->
+        [one] { $name } · Skónči so za { $daysUntilEnd } dźeń
+        [two] { $name } · Skónči so za { $daysUntilEnd } dnjej
+        [few] { $name } · Skónči so za { $daysUntilEnd } dny
+       *[other] { $name } · Skónči so za { $daysUntilEnd } dnjow
+    }
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · Dźensa
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · Skónči so dźensa
 
 ## Strings used for buttons in the urlbar
 
@@ -1448,10 +1501,10 @@ trustpanel-list-label-tracking-cookies =
 trustpanel-list-label-tracking-content = Slědowacy wobsah
 trustpanel-list-label-fingerprinter =
     { $count ->
-        [one] { $count } zběrar porstowych wotćišćow
-        [two] { $count } zběrarjej porstowych wotćišćow
-        [few] { $count } zběrarjo porstowych wotćišćow
-       *[other] { $count } zběrarjow porstowych wotćišćow
+        [one] { $count } hromadźak porstowych wotćišćow
+        [two] { $count } hromadźakaj porstowych wotćišćow
+        [few] { $count } hromadźaki porstowych wotćišćow
+       *[other] { $count } hromadźakow porstowych wotćišćow
     }
 trustpanel-list-label-social-tracking =
     { $count ->
@@ -1514,17 +1567,17 @@ trustpanel-tracking-content-not-blocking-tab-header =
 trustpanel-tracking-content-tab-list-header = Tute sydła pospytuja wam slědować:
 trustpanel-fingerprinter-blocking-tab-header =
     { $count ->
-        [one] { -brand-product-name } je { $count } zběrarja porstowych wotćišćow zablokował
-        [two] { -brand-product-name } je { $count } zběrarjow porstowych wotćišćow zablokował
-        [few] { -brand-product-name } je { $count } zběrarjow porstowych wotćišćow zablokował
-       *[other] { -brand-product-name } je { $count } zběrarjow porstowych wotćišćow zablokował
+        [one] { -brand-product-name } je { $count } hromadźak porstowych wotćišćow zablokował
+        [two] { -brand-product-name } je { $count } hromadźakaj porstowych wotćišćow zablokował
+        [few] { -brand-product-name } je { $count } hromadźaki porstowych wotćišćow zablokował
+       *[other] { -brand-product-name } je { $count } hromadźakow porstowych wotćišćow zablokował
     }
 trustpanel-fingerprinter-not-blocking-tab-header =
     { $count ->
-        [one] { -brand-product-name } je { $count } zběrarja porstowych wotćišćow dowolił
-        [two] { -brand-product-name } je { $count } zběrarjow porstowych wotćišćow dowolił
-        [few] { -brand-product-name } je { $count } zběrarjow porstowych wotćišćow dowolił
-       *[other] { -brand-product-name } je { $count } zběrarjow porstowych wotćišćow dowolił
+        [one] { -brand-product-name } je { $count } hromadźak porstowych wotćišćow dowolił
+        [two] { -brand-product-name } je { $count } hromadźakaj porstowych wotćišćow dowolił
+        [few] { -brand-product-name } je { $count } hromadźaki porstowych wotćišćow dowolił
+       *[other] { -brand-product-name } je { $count } hromadźakow porstowych wotćišćow dowolił
     }
 trustpanel-fingerprinter-list-header = Tute sydło pospytuje, porstowe wotćišće wot was wzać:
 trustpanel-cryptominer-blocking-tab-header =

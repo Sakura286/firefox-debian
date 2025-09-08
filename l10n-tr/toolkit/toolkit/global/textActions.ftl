@@ -28,11 +28,6 @@ text-action-copy-shortcut =
 text-action-copy-clean-link =
     .label = Temiz bağlantıyı kopyala
     .accesskey = T
-# This command copies the link, removing additional
-# query parameters used to track users across sites.
-text-action-strip-on-share =
-    .label = Takip kodunu silerek kopyala
-    .accesskey = s
 text-action-paste =
     .label = Yapıştır
     .accesskey = a
@@ -73,6 +68,9 @@ text-action-search-text-box-clear =
     .title = Temizle
 text-action-highlight-selection =
     .label = Seçimi vurgula
+# Comment is a verb. This adds a comment to selected text within the PDF viewer.
+text-action-comment-selection =
+    .label = Seçime yorum ekle
 # "Copy Link to Highlight" creates a permanent 'Text Fragment' link
 # to the current selection, and copies it into the user's clipboard.
 text-action-copy-link-to-highlight =

@@ -25,6 +25,8 @@ experimental-features-group-webpage-display =
     .label = Dangos Tudalen We
 experimental-features-group-customize-browsing =
     .label = Cyfaddasu eich pori
+experimental-features-group-productivity =
+    .label = Cynhyrchedd
 # Contextual Password Manager in sidebar
 experimental-features-contextual-password-manager =
     .label = Cyfrineiriau yn y bar ochr
@@ -51,3 +53,23 @@ experimental-features-link-previews-description-no-ai =
 experimental-features-newtab-sections-follow-block =
     .label = Adrannau Pynciau a Dilyn/Bloc ar gyfer Straeon Tabiau Newydd
 experimental-features-newtab-sections-follow-block-description = Trefnwch y straeon ar eich tudalen Tab Newydd yn adrannau pwnc (Chwaraeon, Bwyd, Adloniant a mwy) i gael profiad mwy strwythuredig a hawdd ei sganio. Defnyddiwch ein rheolyddion Dilyn a Rhwystro newydd i gyfaddasu pa gynnwys rydych yn ei weld. <a data-l10n-name="connect">Rhannu adborth</a>
+# Firefox Web Apps
+experimental-features-fx-web-apps =
+    .label = Ychwanegu gwefannau at eich bar tasgau
+# “Add tab to taskbar” is found in the tooltip text of `-taskbar-tab-urlbar-button-open`.
+experimental-features-fx-web-apps-description = Agorwch wefannau rydych chi'n ymweld â nhw'n aml fel ap gwe o'ch bar tasgau. Chwiliwch am yr eicon “Ychwanegu tab at y bar tasgau” ar y dde, y bar cyfeiriad i agor y wefan honno mewn ffenestr symlach gyda holl ddiogelwch { -brand-product-name }. <a data-l10n-name="connect">Rhannu adborth</a>
+
+## New Tab Productivity Widgets
+
+# Lists Widget
+experimental-features-newtab-widget-lists =
+    .label = Rhestrau { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-description = Cadwch eich rhestr o bethau i'w gwneud o'ch blaen pan fyddwch chi'n agor tab newydd. O restrau pacio i restrau siopa, crëwch eich cynlluniau yn { -brand-product-name }. <a data-l10n-name="connect">Rhannu adborth</a>
+# Timer Widget
+experimental-features-newtab-widget-timer =
+    .label = Amserydd { -firefox-home-brand-name }
+experimental-features-newtab-widget-timer-description = Gosodwch yr amserydd i gadw'ch canolbwyntio, eich cadw i aros ar y trywydd iawn, neu eich atgoffa i orffwys. <a data-l10n-name="connect">Rhannu adborth</a>
+# Lists and Timer Widget (Combined)
+experimental-features-newtab-widget-lists-and-timer =
+    .label = Rhestrau ac amseryddion ar { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-and-timer-description = Cadwch eich rhestr tasgau ar flaen eich meddwl pan fyddwch chi'n agor tab newydd. O restrau pacio i restrau siopa, gwnewch eich cynlluniau yn { -brand-product-name }. Gosodwch amserydd er mwyn canolbwyntio, eich cadw ar y trywydd iawn, neu eich atgoffa i orffwys. <a data-l10n-name="connect">Rhannu adborth</a>

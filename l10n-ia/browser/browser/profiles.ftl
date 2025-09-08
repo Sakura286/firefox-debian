@@ -95,6 +95,8 @@ profiles-light-theme = Clar
 profiles-dark-theme = Obscur
 # The default system theme
 profiles-system-theme = Systema
+profiles-system-theme-title =
+    .title = Applicar thema del systema
 # This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-marigold-theme-2 = Jalne calendula
 # This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
@@ -109,6 +111,38 @@ profiles-ocean-theme-2 = Blau oceano
 profiles-terracotta-theme-2 = Rubie bricca
 # This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-moss-theme-2 = Verde musco
+profiles-gray-theme = Gris
+profiles-gray-theme-title =
+    .title = Applicar thema gris
+profiles-yellow-theme = Jalne
+profiles-yellow-theme-title =
+    .title = Applicar thema jalne
+profiles-orange-theme = Orange
+profiles-orange-theme-title =
+    .title = Applicar thema orange
+profiles-red-theme = Rubie
+profiles-red-theme-title =
+    .title = Applicar thema rubie
+profiles-pink-theme = Rosate
+profiles-pink-theme-title =
+    .title = Applicar thema rosate
+profiles-purple-theme = Purpuree
+profiles-purple-theme-title =
+    .title = Applicar thema purpuree
+profiles-violet-theme = Violette
+profiles-violet-theme-title =
+    .title = Applicar thema violette
+profiles-blue-theme = Blau
+profiles-blue-theme-title =
+    .title = Applicar thema blau
+profiles-green-theme = Verde
+profiles-green-theme-title =
+    .title = Applicar thema verde
+profiles-cyan-theme = Cyano
+profiles-cyan-theme-title =
+    .title = Applicar thema cyano
+profiles-custom-theme-title =
+    .title = Applicar thema personalisate
 
 ## Alternative text for default profile icons
 

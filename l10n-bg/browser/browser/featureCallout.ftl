@@ -68,6 +68,7 @@ split-dismiss-button-default-label =
 
 ## Bookmarks toolbar callout strings
 
+bookmarks-toolbar-callout-1-primary-button-label = Добавяне на отметка
 bookmarks-toolbar-callout-1-secondary-button-label = Не, благодаря
 # Visible if user adds a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
 bookmarks-toolbar-callout-2a-title = Лесно добавяне на повече отметки
@@ -105,7 +106,13 @@ fxa-adoption-passwords-primary-button-label = Регистриране
 ## Windows 10 EoS Sync messages group 1 callouts
 
 windows-10-eos-sync-urgency-title-1 = Не губете всичко запазено, когато преминете към Windows 11.
+windows-10-eos-sync-urgency-subtitle-1 = Синхронизирайте сега, за да запазите своите отметки, пароли и настройки в { -brand-short-name } безопасни и лесни за възстановяване.
 windows-10-eos-sync-urgency-title-2 = Сбогуване с Windows 10? Защитете данните си, когато го направите.
+windows-10-eos-sync-new-device-subtitle-1 = Синхронизирайте сега за да вземете вашите отметки, пароли и предпочитани настройки от { -brand-short-name } със себе си.
+windows-10-eos-sync-new-device-subtitle-2 = Без значение колко често използвате { -brand-short-name }, синхронизирането защитава вашите отметки, пароли и настройки.
+windows-10-eos-sync-new-device-primary-label = Синхронизиране
+windows-10-eos-sync-general-subtitle-1 = Архивирайте и синхронизирайте вашите пароли, отметки, настройки и други данни, за да запазите това, на което разчитате.
+windows-10-eos-sync-tour-subtitle-2 = Синхронизирайте вашите отметки, пароли и настройки, за да ги архивирате, преди да превключите.
 
 ## Sidebar Strings
 
@@ -168,6 +175,8 @@ sidebar-genai-survey-productive-question =
 unified-search-callout-title = Превключване между търсачките
 unified-search-callout-subtitle = Изберете най-доброто за вашето търсене.
 unified-search-callout-primary-label = Напред
+unified-search-callout-secondary-label = Прекратяване
+unified-search-engines-callout-primary-label = Разбрано
 # The user can type "print" and "clear" and a button will appear in the
 # search bar (e.g. Print page) the user can click to initiate the action.
 # These example text inputs correlate to the the following strings

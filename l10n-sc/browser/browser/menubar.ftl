@@ -134,8 +134,6 @@ menu-view-history-button =
     .label = Cronologia
 menu-view-synced-tabs-sidebar =
     .label = Ischedas sincronizadas
-menu-view-megalist-sidebar =
-    .label = Craes
 menu-view-full-zoom =
     .label = Ingrandimentu
     .accesskey = I
@@ -251,6 +249,10 @@ menu-profiles-manage-profiles =
     .label = Gesti is profilos
 menu-profiles-new-profile =
     .label = Profilu nou
+# Variables:
+#  $profileName (String): the name of the users profile
+menu-profiles-current =
+    .label = { $profileName } (atuale)
 
 ## Tools Menu
 

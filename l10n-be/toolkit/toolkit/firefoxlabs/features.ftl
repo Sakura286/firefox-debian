@@ -25,6 +25,8 @@ experimental-features-group-webpage-display =
     .label = Адлюстраванне вэб-старонкі
 experimental-features-group-customize-browsing =
     .label = Уладкуйце сваё агляданне
+experimental-features-group-productivity =
+    .label = Прадукцыйнасць
 # Contextual Password Manager in sidebar
 experimental-features-contextual-password-manager =
     .label = Паролі на бакавой панэлі
@@ -56,3 +58,18 @@ experimental-features-fx-web-apps =
     .label = Дадайце сайты на панэль задач
 # “Add tab to taskbar” is found in the tooltip text of `-taskbar-tab-urlbar-button-open`.
 experimental-features-fx-web-apps-description = Адкрывайце сайты, якія часта наведваеце, як вэб-праграмы з панэлі задач. Знайдзіце значок «Дадаць картку на панэль задач» справа ад адраснага радка, каб адкрыць сайт у спрошчаным акне з усімі абаронамі { -brand-product-name }. <a data-l10n-name="connect">Падзяліцца водгукам</a>
+
+## New Tab Productivity Widgets
+
+# Lists Widget
+experimental-features-newtab-widget-lists =
+    .label = Спісы ў { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-description = Трымайце свой спіс спраў як напамін, калі адкрываеце новую картку. Ад спісаў рэчаў да спісаў пакупак — складайце свае планы ў { -brand-product-name }. <a data-l10n-name="connect">Падзяліцца водгукам</a>
+# Timer Widget
+experimental-features-newtab-widget-timer =
+    .label = Таймер у { -firefox-home-brand-name }
+experimental-features-newtab-widget-timer-description = Пастаўце таймер, каб трымаць канцэнтрацыю, падштурхоўваць вас не збіцца з шляху, ці нагадаць пра неабходнасць падсілкавацца. <a data-l10n-name="connect">Падзяліцца водгукам</a>
+# Lists and Timer Widget (Combined)
+experimental-features-newtab-widget-lists-and-timer =
+    .label = Спісы і таймер у { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-and-timer-description = Трымайце свой спіс спраў як напамін, калі адкрываеце новую картку. Ад спісаў рэчаў да спісаў пакупак — складайце свае планы ў { -brand-product-name }. Пастаўце таймер, каб трымаць канцэнтрацыю, падштурхоўваць вас не збіцца з шляху, ці нагадаць пра падзарадку. <a data-l10n-name="connect">Падзяліцца водгукам</a>

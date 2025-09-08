@@ -468,7 +468,10 @@ available-updates-heading = K dispoziciji stejace aktualizacije
 recent-updates-heading = Najnowše aktualizacije
 release-notes-loading = Začituje so…
 release-notes-error = Při začitowanju wersijowych informacijow je bohužel zmylk wustupił.
+addon-permissions-heading = Prawa
 addon-permissions-empty2 = Tute rozšěrjenje sej prawa njewužaduje.
+addon-permissions-required-label = Trěbny:
+addon-permissions-optional-label = Na přeće:
 addon-permissions-empty = Tute rozšěrjenje sej prawa njewužaduje
 addon-permissions-required = Trěbne prawa za jadrowu funkcionalnosć:
 addon-permissions-optional = Opcionalne prawa za přidatu funkcionalnosć:
@@ -527,8 +530,6 @@ details-notification-hard-blocked-other =
     .message = Tutón přidatk je přeńdźenja přećiwo prawidłam Mozilla dla zablokowany a je so znjemóžnił.
 details-notification-unsigned-link = Dalše informacije
 details-notification-blocked = { $name } je so dla problemow wěstoty abo stabilnosće znjemóžnił.
-details-notification-blocked2 =
-    .message = { $name } je so dla problemow wěstoty abo stabilnosće znjemóžnił.
 details-notification-blocked-link2 = Hlejće podrobnosće
 details-notification-soft-blocked-extension-disabled =
     .message = Tute rozšěrjenje je přeńdźenja přećiwo prawidłam Mozilla dla wobmjezowane a je so znjemóžniło. Móžeće jo zmóžnić, ale to je snano riskantne.
@@ -541,8 +542,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Hlejće podrobnosće
 details-notification-blocked-link = Dalše informacije
 details-notification-softblocked = { $name } je za to znaty, zo problemy wěstoty abo stabilnosće zawinuje.
-details-notification-softblocked2 =
-    .message = { $name } je za to znaty, zo problemy wěstoty abo stabilnosće zawinuje.
 details-notification-softblocked-link = Dalše informacije
 details-notification-gmp-pending = { $name } budźe so bórze instalować.
 details-notification-gmp-pending2 =
@@ -568,6 +567,10 @@ permissions-data-addon-button = Prawa a daty
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = Přez rozšěrjenje { $extensionName } wužiwany
+addon-permissions-data-collection-heading = Hromadźenje datow
+addon-permissions-data-collection-empty = Wuwiwar praji, zo tute rozšěrjenje hromadźenje datow njetrjeba.
+addon-data-collection-provided = Wot wuwiwarja rozšěrjenja podate informacije
+addon-data-collection-learnmore = Zhońće wjace wo hromadźenju datow
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 

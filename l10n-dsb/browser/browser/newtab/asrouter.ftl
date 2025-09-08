@@ -322,8 +322,11 @@ fxa-menu-message-close-button =
     .title = Zacyniś
     .aria-label = Zacyniś
 fxa-menu-message-sign-up-button = Registrěrowaś
+fxa-menu-message-sign-in-button = Pśizjawiś
+fxa-menu-message-sync-button = Synchronizaciju zachopiś
 fxa-menu-message-sync-devices-primary-text = Synchronizěrujśo wšykne swóje rědy
 fxa-menu-message-sync-devices-secondary-text = Wobstarajśo se ned swóje informacije – na pśikład swóje cytańske znamjenja a gronidła – wšuźi, źož { -brand-short-name } wužywaśo.
+fxa-menu-message-sync-devices-secondary-text2 = Wobstarajśo se ned swóje cytańske znamjenja, gronidła a wěcej – wšuźi, źož sćo se pśizjawił pla { -brand-short-name }.
 fxa-menu-message-sync-devices-collapsed-text = Synchronizěrujśo wšykne swóje rědy
 fxa-menu-message-backup-data-primary-text = Zawěsććo swóje daty wobglědowaka
 fxa-menu-message-backup-data-secondary-text = Šćitajśo awtomatiski cytańske znamjenja, gronidła a druge informacije na wšych swójich rědach.
@@ -367,3 +370,43 @@ windows-10-eos-sync-toast-title = Na Windows 11 aktualizěrowaś? Njezgubujśo c
 windows-10-eos-sync-toast-subtitle = Zawěsććo swóje daty, aby { -brand-short-name } mógł je kuždy cas wužywaś, na toś tom PC abo na pśiducem.
 windows-10-eos-sync-toast-primary-label = Prědne kšace
 windows-10-eos-sync-toast-secondary-label = Pózdźej dopomnjeś
+
+## Windows 10 EoS sync messages group 2 feature callouts
+
+windows-10-eos-challenger-callout-title = { -brand-product-name } se do togo njezacytajo, na rozdźěl wót drugich wobglědowakow wjelikich technologijowych pśedewześow. To jo rozsudny dypk.
+windows-10-eos-challenger-sync-callout-subtitle = Gaž swóje cytańske znamjenja a gronidłahesła { -brand-product-name } zawěsćujośo, jo lažčej za was, wubrany wobglědowak do pśiducego rěda pśewześ.
+windows-10-eos-challenger-pin-callout-subtitle = Pśipijśo { -brand-shorter-name } k swójej nadawkowej rědce, aby wobglědowak, kótaryž sćo wubrał, jo pśecej tam, gaž jen trjebaśo.
+windows-10-eos-challenger-sync-primary-button = { -brand-shorter-name } zawěsćiś
+windows-10-eos-challenger-pin-primary-button = { -brand-shorter-name } pśipěś
+windows-10-eos-sync-callout-privacy-screen-1-title = { -brand-product-name } kryptokopaki, pśeslědowaki socialnych medijow a gromaźarje palcowych wótśišćow blokěrujo
+windows-10-eos-sync-callout-privacy-screen-1-subtitle = Pśeslědowaki njamógu waš rěd identificěrowaś abo wam pśez web slědowaś – dokulaž jim to njedowólujomy.
+windows-10-eos-sync-callout-privacy-screen-2-title = Zawěsććo swóje gronidła a cytańske znamjenja za swój pśiducy rěd.
+windows-10-eos-sync-callout-privacy-screen-2-subtitle = Zawěsćenje { -brand-shorter-name } wam wólažcujo, waše daty a nastajenja priwatnosći wšuźi sobu wześ.
+windows-10-eos-sync-callout-privacy-info-button = Glědajśo, což se blokěrujo
+windows-10-eos-callout-addons-title = Wopytajśo: jadnore aktualizacije, wjelike wustatkowanja
+windows-10-eos-callout-addons-subtitle = Toś te rozšyrjenja su se wubrali, aby wam pomagali, produktiwny, šćitany a bźez wótchylenja wóstaś.
+windows-10-eos-callout-addons-primary-button = Glejśo naše wuběrki
+windows-10-eos-sync-callout-addons-title = Njezgubujśo swóje dodanki, gaž wót Windows 10 aktualizěrujośo.
+windows-10-eos-sync-callout-addons-subtitle = Synchronizěrujśo něnto, aby waše dodanki { -brand-product-name } pśecek k dispoziciji byli, samo pó změnje rěda.
+windows-10-eos-sync-callout-next-button = Dalej
+windows-10-eos-sync-callout-get-started-button = Prědne kšace
+
+## Windows 10 EoS Sync messages group 2 toast notification
+
+windows-10-eos-feature-toast-title = Wertikalne rejtariki a kupki rejtarikow su how!
+# In English, "dropped" is a colloquial form for released.
+windows-10-eos-feature-toast-subtitle = Na wjelesere žycenje jo { -brand-product-name } rowno wózjawił nowe funkcije, aby waše pśeglědowanje optiměrowane a fokusěrowane źaržał.
+windows-10-eos-feature-toast-whats-new-button = Cytajśo, což jo nowe
+windows-10-eos-feature-toast-dismiss-button = Zachyśiś
+
+## ETP (Enhanced Tracking Protection) Strict exceptions infobar
+##
+## These strings are displayed in an infobar notification that appears when
+## Enhanced Tracking Protection's Strict mode is causing website functionality
+## issues. The infobar offers users the option to apply automatic exceptions
+## to fix common site breakage by unblocking essential elements.
+
+etp-strict-exceptions-infobar-message = <strong>Striktny pśeslědowański šćit móžo k tomu wjasć, až sedła wěcej njefunkcioněruju.</strong> Wótpórajśo blokěrowanje za wažne elementy, kótarež mógli pśeslědowaki wopśimowaś, aby ceste problemy rozwězał.
+etp-strict-exceptions-infobar-learn-more = Dalšne informacije
+etp-strict-exceptions-infobar-button = Rozwězanja nałožyś
+    .accesskey = R

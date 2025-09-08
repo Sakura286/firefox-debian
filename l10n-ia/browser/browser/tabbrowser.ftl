@@ -162,8 +162,6 @@ tabbrowser-confirm-caretbrowsing-checkbox = Non monstrar me plus iste fenestra d
 
 ## Confirmation dialog for closing all duplicate tabs
 
-tabbrowser-confirm-close-duplicate-tabs-title = Attention
-tabbrowser-confirm-close-duplicate-tabs-text = Nos mantenera aperte le ultime scheda active
 tabbrowser-confirm-close-all-duplicate-tabs-title = Clauder schedas duplicate?
 tabbrowser-confirm-close-all-duplicate-tabs-text = Nos claudera le schedas duple i iste fenestra. Le ultime scheda active restara aperte.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Clauder schedas
@@ -238,8 +236,8 @@ tab-group-editor-color-selector =
     .aria-label = Color del gruppo de schedas
 tab-group-editor-color-selector2-blue = Blau
     .title = Blau
-tab-group-editor-color-selector2-purple = Violette
-    .title = Violette
+tab-group-editor-color-selector2-purple = Purpuree
+    .title = Purpuree
 tab-group-editor-color-selector2-cyan = Cyano
     .title = Cyano
 tab-group-editor-color-selector2-orange = Orange

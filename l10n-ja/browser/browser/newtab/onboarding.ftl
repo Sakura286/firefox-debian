@@ -53,9 +53,6 @@ mr1-onboarding-import-primary-button-label-attribution = { $previous } からイ
 mr1-onboarding-theme-header = 自分らしく
 mr1-onboarding-theme-subtitle = テーマで { -brand-short-name } をパーソナライズできます。
 mr1-onboarding-theme-secondary-button-label = 後で
-newtab-wallpaper-onboarding-title = カラフルな壁紙を試しましょう
-newtab-wallpaper-onboarding-subtitle = 壁紙を選んで新しいタブをカラフルに彩りましょう。
-newtab-wallpaper-onboarding-primary-button-label = 壁紙を設定
 # System theme uses operating system color settings
 mr1-onboarding-theme-label-system = システムテーマ
 mr1-onboarding-theme-label-light = Light
@@ -432,10 +429,16 @@ onboarding-checklist-sign-up = アカウント登録またはログインする
 
 tab-groups-onboarding-feature-callout-title = タブをグループ化して整理しましょう
 tab-groups-onboarding-feature-callout-subtitle = タブを別のタブの上にドラッグすると最初のグループが作成できます。
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-create-group-title-3 = いつでも [タブを一覧表示] メニューからタブグループを見つけられます。
 tab-groups-onboarding-create-group-title-2 = タブグループはここで見つけられます。
 tab-groups-onboarding-create-group-no-alltabs-button-title = アドレスバーで検索するとグループを見つけられます。
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-saved-groups-title-3 = タブグループを閉じても、[タブを一覧表示] メニューからいつでも再び開けます。
 tab-groups-onboarding-saved-groups-title-2 = タブグループを閉じても、ここで開き直すことができます。
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = アドレスバーで検索すると閉じてしまったタブグループを見つけられます。
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-session-restore-title-2 = タブグループは [タブを一覧表示] メニューからいつでも再び開けます。
 tab-groups-onboarding-session-restore-title = タブグループはいつでもここで開き直せます。
 tab-groups-onboarding-dismiss = OK
 

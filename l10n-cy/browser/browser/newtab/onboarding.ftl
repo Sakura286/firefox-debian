@@ -55,9 +55,6 @@ mr1-onboarding-import-primary-button-label-attribution = Mewnforio o { $previous
 mr1-onboarding-theme-header = Ei wneud eich un chi
 mr1-onboarding-theme-subtitle = Personoli { -brand-short-name } gyda thema.
 mr1-onboarding-theme-secondary-button-label = Nid nawr
-newtab-wallpaper-onboarding-title = Ychwanegwch bach o liw
-newtab-wallpaper-onboarding-subtitle = Dewiswch bapur wal i roi golwg newydd i'ch Tab Newydd.
-newtab-wallpaper-onboarding-primary-button-label = Gosod y papur wal
 # System theme uses operating system color settings
 mr1-onboarding-theme-label-system = Thema'r system
 mr1-onboarding-theme-label-light = Golau
@@ -448,10 +445,16 @@ onboarding-checklist-sign-up = Cofrestrwch neu mewngofnodwch i'ch cyfrif
 
 tab-groups-onboarding-feature-callout-title = Rhowch gynnig ar grwpio tabiau am lai o flerwch, gwell trefn
 tab-groups-onboarding-feature-callout-subtitle = Byddwch yn drefnus trwy lusgo un tab ar ben un arall i greu eich grŵp cyntaf.
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-create-group-title-3 = Dewch o hyd i'ch grwpiau tabiau yn newislen Rhestr Pob Tab unrhyw bryd.
 tab-groups-onboarding-create-group-title-2 = Ailagor eich grwpiau tabiau yma unrhyw bryd.
 tab-groups-onboarding-create-group-no-alltabs-button-title = Dewch o hyd i'ch grwpiau trwy chwilio amdanyn nhw yn y bar cyfeiriad.
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-saved-groups-title-3 = Pan fyddwch yn cau grŵp tabiau, gallwch ei ailagor o'r ddewislen Rhestr Pob Tab unrhyw bryd.
 tab-groups-onboarding-saved-groups-title-2 = Pan fyddwch yn cau grŵp tabiau, gallwch ei ailagor yma unrhyw bryd.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Dewch o hyd i'ch grwpiau agored ar y bar tab neu drwy chwilio amdanyn nhw yn y bar cyfeiriad.
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-session-restore-title-2 = Ail agorwch eich grwpiau tab o ddewislen Rhestr Pob Tab unrhyw bryd.
 tab-groups-onboarding-session-restore-title = Ailagorwch eich grwpiau tab yma unrhyw bryd.
 tab-groups-onboarding-dismiss = Iawn
 

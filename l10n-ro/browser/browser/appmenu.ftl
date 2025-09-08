@@ -34,7 +34,7 @@ appmenuitem-extensions =
 appmenuitem-addons-and-themes =
     .label = Suplimente și teme
 appmenuitem-print =
-    .label = Tipărește…
+    .label = Listează…
 appmenuitem-find-in-page =
     .label = Caută în pagină…
 appmenuitem-translate =
@@ -251,7 +251,7 @@ appmenu-help-share-ideas =
     .label = Împărtășește idei și feedbackuri…
     .accesskey = S
 appmenu-help-switch-device =
-    .label = Comutarea pe un dispozitiv nou
+    .label = Trecerea la un dispozitiv nou
 
 ## appmenu-help-enter-troubleshoot-mode and appmenu-help-exit-troubleshoot-mode
 ## are mutually exclusive, so it's possible to use the same accesskey for both.
@@ -281,7 +281,7 @@ appmenu-developer-tools-subheader = Instrumente pentru browser
 appmenu-developer-tools-extensions =
     .label = Extensii pentru dezvoltatori
 appmenuitem-report-broken-site =
-    .label = Raportează site-ul nefuncțional
+    .label = Raportează site nefuncțional
 
 ## Panel for privacy and security products
 

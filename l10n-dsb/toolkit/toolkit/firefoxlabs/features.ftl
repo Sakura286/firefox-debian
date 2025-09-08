@@ -25,6 +25,8 @@ experimental-features-group-webpage-display =
     .label = Pokazanje webboka
 experimental-features-group-customize-browsing =
     .label = Pśiměŕśo swój pśeglědowanje
+experimental-features-group-productivity =
+    .label = Produktiwita
 # Contextual Password Manager in sidebar
 experimental-features-contextual-password-manager =
     .label = Gronidła w bocnicy
@@ -51,3 +53,23 @@ experimental-features-link-previews-description-no-ai =
 experimental-features-newtab-sections-follow-block =
     .label = Temowe wótrězki a Slědowaś/Blokěrowaś za tšojeńka boka Nowy rejtarik
 experimental-features-newtab-sections-follow-block-description = Organizěrujśo tšojeńka na wašom boku Nowy rejtarik w temowych wótrězkach (sport, caroba, rozwjaselenje a wěcej) za wěcej strukturěrowane dožywjenje, kótarež dajo se lažko scannowaś. Wužywajśo našej wóźeńskej elementa Slědowaś a Blokěrowaś, aby pśiměrił, kótare wopśimjeśe wiźiśo. <a data-l10n-name="connect">Měnjenje źěliś</a>
+# Firefox Web Apps
+experimental-features-fx-web-apps =
+    .label = Nadawkowej rědce sedła pśidaś
+# “Add tab to taskbar” is found in the tooltip text of `-taskbar-tab-urlbar-button-open`.
+experimental-features-fx-web-apps-description = Wócyńśo sedła, ku kótarymž cesto woglědujośo ako webnałoženje ze swójeje nadawkoweje rědki. Pytajśo za symbolom „Nadawkowej rědce rejtarik pśidaś“ napšawo pódla adresowego póla, aby to sedło w optiměrowanem woknje ze wšymi šćitami { -brand-product-name } startował. <a data-l10n-name="connect">Měnjenje źěliś</a>
+
+## New Tab Productivity Widgets
+
+# Lists Widget
+experimental-features-newtab-widget-lists =
+    .label = Lisćiny w { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-description = Wobchowajśo lisćinu swójich nadawkow we wócyma, gaž nowy rejtarik wócynjaśo. Wót zapakowańskich lisćinow do nakupowańskich lisćinow, cyńśo swóje plany w { -brand-product-name }. <a data-l10n-name="connect">Měnjenje k wěsći daś</a>
+# Timer Widget
+experimental-features-newtab-widget-timer =
+    .label = Casowe měritko w { -firefox-home-brand-name }
+experimental-features-newtab-widget-timer-description = Stajśo casowe měritko, aby koncentrěrowany wóstał, aby was tłusnuł, aby na droze wóstał abo zasej napołnił. <a data-l10n-name="connect">Měnjenje k wěsći daś</a>
+# Lists and Timer Widget (Combined)
+experimental-features-newtab-widget-lists-and-timer =
+    .label = Lisćiny a casowe měritko w { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-and-timer-description = Wobchowajśo lisćinu swójich nadawkow we wócyma, gaž nowy rejtarik wócynjaśo. Wót zapakowańskich lisćinow do nakupowańskich lisćinow, cyńśo swóje plany w { -brand-product-name }. Nastajśo casowe měritko, aby koncentrěrowany wóstał, tłusniśo se, aby na droze wóstał abo dopomnjejśo se, aby swóje mócy zasej natankował. <a data-l10n-name="connect">Měnjenje k wěsći daś</a>

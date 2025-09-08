@@ -479,7 +479,10 @@ available-updates-heading = Diweddariadau ar Gael
 recent-updates-heading = Diweddariadau Diweddar
 release-notes-loading = Yn llwytho…
 release-notes-error = Ymddiheuriadau ond bu gwall llwytho'r nodiadau ryddhau.
+addon-permissions-heading = Caniatâd
 addon-permissions-empty2 = Nid oes angen unrhyw ganiatâd ar gyfer yr estyniad hwn.
+addon-permissions-required-label = Angenrheidiol:
+addon-permissions-optional-label = Dewisol:
 addon-permissions-empty = Nid oes angen unrhyw ganiatâd ar yr estyniad hwn
 addon-permissions-required = Caniatâd angenrheidiol y swyddogaethau craidd:
 addon-permissions-optional = Caniatâd dewisol ar gyfer y swyddogaethau ychwanegol:
@@ -538,8 +541,6 @@ details-notification-hard-blocked-other =
     .message = Mae'r ychwanegyn hwn wedi'i rwystro am fynd yn groes i bolisïau Mozilla ac mae wedi'i analluogi.
 details-notification-unsigned-link = Rhagor o Wybodaeth
 details-notification-blocked = Mae { $name } wedi ei analluogi o ganlyniad i faterion diogelwch a sefydlogrwydd.
-details-notification-blocked2 =
-    .message = Mae { $name } wedi ei analluogi o ganlyniad i faterion diogelwch a sefydlogrwydd.
 details-notification-blocked-link2 = Gweld Manylion
 details-notification-soft-blocked-extension-disabled =
     .message = Mae'r estyniad hwn wedi'i gyfyngu am fynd yn groes i bolisïau Mozilla ac mae wedi'i analluogi. Gallwch ei alluogi, ond gall hyn fod yn beryglus.
@@ -552,8 +553,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Gweld Manylion
 details-notification-blocked-link = Rhagor o Wybodaeth
 details-notification-softblocked = Mae'n hysbys fod { $name } yn achosi anawsterau diogelwch a sefydlogrwydd.
-details-notification-softblocked2 =
-    .message = Mae'n hysbys fod { $name } yn achosi anawsterau diogelwch a sefydlogrwydd.
 details-notification-softblocked-link = Rhagor o Wybodaeth
 details-notification-gmp-pending = Bydd { $name } yn cael ei osod yn fuan.
 details-notification-gmp-pending2 =
@@ -579,6 +578,10 @@ permissions-data-addon-button = Caniatâd a data
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = Yn cael ei defnyddio gan yr estyniad { $extensionName }
+addon-permissions-data-collection-heading = Casglu Data
+addon-permissions-data-collection-empty = Mae'r datblygwr yn dweud nad oes angen casglu data ar yr estyniad hwn.
+addon-data-collection-provided = Gwybodaeth wedi'i darparu gan ddatblygwr yr estyniad
+addon-data-collection-learnmore = Darllen rhagor am gasglu data
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 

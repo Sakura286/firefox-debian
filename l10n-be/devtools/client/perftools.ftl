@@ -149,6 +149,8 @@ perftools-presets-graphics-label = Графіка
 perftools-presets-graphics-description = Папярэднія налады для даследавання хібаў графікі ў { -brand-shorter-name }.
 perftools-presets-media-label = Медыя
 perftools-presets-media-description2 = Папярэднія налады для даследавання хібаў гуку і відэа ў { -brand-shorter-name }.
+perftools-presets-ml-label = Машыннае навучанне
+perftools-presets-ml-description2 = Папярэднія налады для даследавання хібаў машыннага навучання ў { -brand-shorter-name }.
 perftools-presets-networking-label = Сетка
 perftools-presets-networking-description = Папярэднія налады для даследавання сеткавых хібаў у { -brand-shorter-name }.
 # "Power" is used in the sense of energy (electricity used by the computer).
@@ -157,6 +159,3 @@ perftools-presets-power-description = Папярэднія налады для �
 perftools-presets-debug-label = Адладка
 perftools-presets-debug-description = Папярэднія налады для адладкі ў { -brand-shorter-name }. Вялікія накладныя выдаткі, выкарыстоўвайце не для павышэння прадукцыйнасці, а для канцэнтрацыі ўвагі на разуменні паводзін браўзера.
 perftools-presets-custom-label = Адмысловыя
-
-##
-

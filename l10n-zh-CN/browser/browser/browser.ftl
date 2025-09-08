@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,16 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — 隐私浏览
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — 隐私浏览
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — 隐私浏览
+       *[other] { -brand-full-name } 隐私浏览
+    }
 
 ##
 
@@ -141,6 +143,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = 打开消息面板
 urlbar-geolocation-notification-anchor =
     .tooltiptext = 打开位置请求面板
+urlbar-localhost-notification-anchor =
+    .tooltiptext = 管理此网站的本地设备访问权限
+urlbar-local-network-notification-anchor =
+    .tooltiptext = 管理是否与此网站共享本地网络访问
 urlbar-xr-notification-anchor =
     .tooltiptext = 打开虚拟现实权限面板
 urlbar-storage-access-anchor =
@@ -207,6 +213,9 @@ urlbar-result-menu-show-less-frequently =
     .label = 减少显示
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = 不再显示天气建议
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = 打开菜单
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = 感谢反馈
@@ -238,6 +247,10 @@ urlbar-search-mode-actions = 操作
 
 urlbar-geolocation-blocked =
     .tooltiptext = 您已阻止此网站获取位置信息。
+urlbar-localhost-blocked =
+    .tooltiptext = 您已阻止此网站连接本地设备。
+urlbar-local-network-blocked =
+    .tooltiptext = 您已阻止此网站连接本地网络。
 urlbar-xr-blocked =
     .tooltiptext = 您已阻止此网站使用虚拟现实设备。
 urlbar-web-notifications-blocked =
@@ -390,7 +403,6 @@ quickactions-cmd-print = 打印, print
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = 另存页面为 PDF
 quickactions-cmd-savepdf2 = pdf, 保存页面, save page
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = 打开隐私窗口
 quickactions-cmd-private = 隐私浏览, private browsing
@@ -786,6 +798,60 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · 赞助
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = 直接通过搜索栏掌握股市数据
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = 与 { -vendor-short-name } 共享您的搜索查询数据，获取由我们的合作伙伴提供的市场资讯等信息。<a data-l10n-name="learn-more-link">详细了解</a>
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = 显示建议
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = 暂时不要
+urlbar-result-realtime-opt-in-dismiss = 知道了
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = 不再显示此类建议
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = 不再显示市场建议
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = 感谢反馈，市场建议将不再显示。
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = 感谢反馈，此类建议将不再显示。
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown = { $name } · { $daysUntilStart } 天后
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range = { $name } · { $daysUntilStart } 天后开始
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing = { $name } · { $daysUntilEnd } 天后结束
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · 今天
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · 今天结束
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -819,6 +885,8 @@ urlbar-searchmode-default =
 urlbar-searchmode-popup-description = 本次搜索使用：
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = 搜索设置
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = 新
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1146,6 +1214,10 @@ tabs-toolbar-list-all-tabs =
     .label = 列出所有标签页
     .tooltiptext = 列出所有标签页
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = 将标签页拖到此处以固定
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
@@ -1310,3 +1382,76 @@ onboarding-checklist-button-label = 完成设置
 onboarding-aw-finish-setup-button =
     .label = 完成设置
     .tooltiptext = 完成对 { -brand-short-name } 的设置
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = 增强型跟踪保护已开启
+trustpanel-etp-label-disabled = 增强型跟踪保护已关闭
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = 增强型跟踪保护：已对 { $host } 开启
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = 增强型跟踪保护：已对 { $host } 关闭
+trustpanel-etp-description-enabled = 若网站功能异常，请尝试关闭保护。
+trustpanel-etp-description-disabled = { -brand-product-name } 认为大公司应该减少对您的跟踪。开启保护功能后，我们将尽可能拦截跟踪器。
+trustpanel-connection-label-secure = 连接安全
+trustpanel-connection-label-insecure = 连接不安全
+trustpanel-header-enabled = { -brand-product-name } 正在防护
+trustpanel-description-enabled = 您已受保护，我们会在发现异常情况时告知您。
+trustpanel-header-disabled = 您已关闭保护
+trustpanel-description-disabled = { -brand-product-name } 已暂停保护，建议重新启用。
+trustpanel-clear-cookies-button = 清除 Cookie 和网站数据
+trustpanel-privacy-link = 隐私设置
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = 清除 { $host } 的 Cookie 和网站数据
+trustpanel-clear-cookies-description = 移除 Cookie 和网站数据可能会导致网站退出登录或清空购物车。
+trustpanel-clear-cookies-subview-button-clear = 清除
+trustpanel-clear-cookies-subview-button-cancel = 取消
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = 连接保护：{ $host }
+trustpanel-connection-secure = 您已安全地连接至此网站。
+trustpanel-connection-not-secure = 您并未安全地连接至此网站。
+trustpanel-siteinformation-morelink = 更多网站信息
+trustpanel-blocker-see-all = 查看全部
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = 跟踪保护：{ $host }
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header = 已在此网站上拦截 <span>{ $count }</span> 个跟踪器
+trustpanel-blocker-description = { -brand-product-name } 认为大公司应该减少对您的跟踪，所以我们会尽可能拦截跟踪项。
+trustpanel-blocked-header = { -brand-product-name } 为您拦截了以下项目：
+trustpanel-tracking-header = 为使网站正常运作，{ -brand-product-name } 已允许以下项目：
+trustpanel-tracking-description = 拦截跟踪器可能会使某些按钮、表单、登录信息栏无法正常工作。
+trustpanel-insecure-section-header = 您的连接不安全
+trustpanel-insecure-description = 您发送到此网站的数据未加密，其可被查看、窃取、改动。
+trustpanel-list-label-tracking-cookies = { $count } 个跨站跟踪性 Cookie
+trustpanel-list-label-tracking-content = 跟踪性内容
+trustpanel-list-label-fingerprinter = { $count } 个数字指纹跟踪程序
+trustpanel-list-label-social-tracking = { $count } 个社交媒体跟踪器
+trustpanel-list-label-cryptominer = { $count } 个加密货币挖矿程序
+trustpanel-social-tracking-blocking-tab-header = { -brand-product-name } 已拦截 { $count } 个社交媒体跟踪器
+trustpanel-social-tracking-not-blocking-tab-header = { -brand-product-name } 已允许 { $count } 个社交媒体跟踪器
+trustpanel-social-tracking-tab-list-header = 这些网站正试图跟踪您：
+trustpanel-tracking-cookies-blocking-tab-header = { -brand-product-name } 已拦截 { $count } 个跨站跟踪性 Cookie
+trustpanel-tracking-cookies-not-blocking-tab-header = { -brand-product-name } 已允许 { $count } 个跨站跟踪性 Cookie
+trustpanel-tracking-cookies-tab-list-header = 这些网站正试图跟踪您：
+trustpanel-tracking-content-blocking-tab-header = { -brand-product-name } 已拦截 { $count } 个跟踪器
+trustpanel-tracking-content-not-blocking-tab-header = { -brand-product-name } 已允许 { $count } 个跟踪器
+trustpanel-tracking-content-tab-list-header = 这些网站正试图跟踪您：
+trustpanel-fingerprinter-blocking-tab-header = { -brand-product-name } 已拦截 { $count } 个数字指纹跟踪程序
+trustpanel-fingerprinter-not-blocking-tab-header = { -brand-product-name } 已允许 { $count } 个数字指纹跟踪程序
+trustpanel-fingerprinter-list-header = 这些网站正试图跟踪您的数字指纹：
+trustpanel-cryptominer-blocking-tab-header = { -brand-product-name } 已拦截 { $count } 个加密货币挖矿程序
+trustpanel-cryptominer-not-blocking-tab-header = { -brand-product-name } 已允许 { $count } 个加密货币挖矿程序
+trustpanel-cryptominer-tab-list-header = 这些网站正试图挖掘加密货币：

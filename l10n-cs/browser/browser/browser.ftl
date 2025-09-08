@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -130,11 +127,27 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — Anonymní prohlížení
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Anonymní prohlížení
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos]
+            { -brand-full-name.case-status ->
+                [with-cases] { -brand-full-name } — Anonymní prohlížení
+               *[no-cases] { -brand-full-name } — Anonymní prohlížení
+            }
+       *[other]
+            { -brand-full-name.case-status ->
+                [with-cases] Anonymní prohlížení { -brand-full-name(case: "gen") }
+               *[no-cases] Anonymní prohlížení — { -brand-full-name }
+            }
+    }
+# This is only used on macOS; on other OSes we use the full private window
+# title (so including the brand name) as a suffix
+browser-main-private-suffix-for-content = Anonymní prohlížení
 
 ##
 
@@ -161,6 +174,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = Otevře panel zpráv
 urlbar-geolocation-notification-anchor =
     .tooltiptext = Otevře panel se žádostmi o polohu
+urlbar-localhost-notification-anchor =
+    .tooltiptext = Správa přístupu k místnímu zařízení pro tento web
+urlbar-local-network-notification-anchor =
+    .tooltiptext = Správa sdílení přístupu k místní síti pomocí tohoto webu
 urlbar-xr-notification-anchor =
     .tooltiptext = Otevře panel oprávnění pro virtuální realitu
 urlbar-storage-access-anchor =
@@ -227,6 +244,9 @@ urlbar-result-menu-show-less-frequently =
     .label = Zobrazit méně často
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = Nezobrazovat návrhy počasí
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Otevře nabídku
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Děkujeme za vaši zpětnou vazbu
@@ -258,6 +278,10 @@ urlbar-search-mode-actions = Akce
 
 urlbar-geolocation-blocked =
     .tooltiptext = Tomuto serveru jste zablokovali zjišťovat vaši polohu.
+urlbar-localhost-blocked =
+    .tooltiptext = Tomuto serveru jste zablokovali připojení k místním zařízením.
+urlbar-local-network-blocked =
+    .tooltiptext = Tomuto serveru jste zablokovali připojení k místní síti.
 urlbar-xr-blocked =
     .tooltiptext = Tomuto serveru jste zablokovali přístup k vašim zařízením pro virtuální realitu.
 urlbar-web-notifications-blocked =
@@ -414,7 +438,6 @@ quickactions-cmd-print = tisk
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Uložit stránku jako PDF
 quickactions-cmd-savepdf2 = pdf, uložit stránku
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Otevřít anonymní okno
 quickactions-cmd-private = anonymní prohlížení
@@ -875,6 +898,78 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · Sponzorované
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = Získejte data o akciových trzích přímo do vyhledávacího pole
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = Zobrazuje novinky z trhu a další informace od našich partnerů, pokud sdílíte údaje o vyhledávacích dotazech se společností { -vendor-short-name }. <a data-l10n-name="learn-more-link">Zjistit více</a>
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Povolit našeptávání
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Teď ne
+urlbar-result-realtime-opt-in-dismiss = Zavřít
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = Tyto návrhy nezobrazovat
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = Nezobrazovat návrhy z akciových trhů
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = Děkujeme za vaši zpětnou vazbu. Návrhy z akciových trhů se vám už nebudou zobrazovat.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = Děkujeme za vaši zpětnou vazbu. Tyto návrhy se vám už nebudou zobrazovat.
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown =
+    { $daysUntilStart ->
+        [one] { $name } · V { $daysUntilStart } dni
+        [few] { $name } · Ve { $daysUntilStart } dnech
+        [many] { $name } · V { $daysUntilStart } dnech
+       *[other] { $name } · V { $daysUntilStart } dnech
+    }
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range =
+    { $daysUntilStart ->
+        [one] { $name } · Začíná za { $daysUntilStart } den
+        [few] { $name } · Začíná za { $daysUntilStart } dny
+        [many] { $name } · Začíná za { $daysUntilStart } dní
+       *[other] { $name } · Začíná za { $daysUntilStart } dní
+    }
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing =
+    { $daysUntilEnd ->
+        [one] { $name } · Končí za { $daysUntilEnd } den
+        [few] { $name } · Končí za { $daysUntilEnd } dny
+        [many] { $name } · Končí za { $daysUntilEnd } dní
+       *[other] { $name } · Končí za { $daysUntilEnd } dní
+    }
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · Dnes
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · Končí dnes
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -908,6 +1003,8 @@ urlbar-searchmode-default =
 urlbar-searchmode-popup-description = Vyhledat pomocí:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Nastavení vyhledávání
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Nový
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1243,6 +1340,10 @@ tabs-toolbar-list-all-tabs =
     .label = Seznam všech panelů
     .tooltiptext = Seznam všech panelů
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = Přetažením panelu sem jej připnete
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
@@ -1481,3 +1582,178 @@ onboarding-checklist-button-label = Dokončit nastavení
 onboarding-aw-finish-setup-button =
     .label = Dokončit nastavení
     .tooltiptext = Dokončí nastavení { -brand-short-name(case: "gen") }
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = Rozšířená ochrana proti sledování je zapnuta
+trustpanel-etp-label-disabled = Rozšířená ochrana proti sledování je vypnuta
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = Rozšířená ochrana proti sledování: zapnuta pro { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = Rozšířená ochrana proti sledování: vypnuta na { $host }
+trustpanel-etp-description-enabled = Pokud na tomto webu něco vypadá nefunkčně, zkuste vypnout ochrany.
+trustpanel-etp-description-disabled =
+    { -brand-product-name.case-status ->
+        [with-cases] { -brand-product-name } si myslí, že by vás společnosti měly sledovat méně. Když si zapnete ochranu, blokujeme tolik sledovacích prvků, kolik jen můžeme.
+       *[no-cases] Aplikace { -brand-product-name } si myslí, že by vás společnosti měly sledovat méně. Když si zapnete ochranu, blokujeme tolik sledovacích prvků, kolik jen můžeme.
+    }
+trustpanel-connection-label-secure = Zabezpečené spojení
+trustpanel-connection-label-insecure = Spojení není zabezpečené
+trustpanel-header-enabled = { -brand-product-name } je ve střehu
+trustpanel-description-enabled = Jste chráněni. Pokud něco zjistíme, dáme vám vědět
+trustpanel-header-disabled = Vypnuli jste ochranu
+trustpanel-description-disabled = { -brand-product-name } není ve střehu. Doporučujeme vám znovu zapnout ochranu.
+trustpanel-clear-cookies-button = Vymazat cookies a uložená data
+trustpanel-privacy-link = Nastavení soukromí
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = Vymazat cookies a data stránek pro { $host }
+trustpanel-clear-cookies-description = Smazání cookies a dat stránek vás může odhlásit z některých stránek a vymazat nákupní košíky.
+trustpanel-clear-cookies-subview-button-clear = Vymazat
+trustpanel-clear-cookies-subview-button-cancel = Zrušit
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = Ochrana připojení pro { $host }
+trustpanel-connection-secure = Spojení s tímto serverem je zabezpečené.
+trustpanel-connection-not-secure = Spojení s tímto serverem není zabezpečené.
+trustpanel-siteinformation-morelink = Více informací o webu
+trustpanel-blocker-see-all = Zobrazit vše
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = Ochrana proti sledování pro { $host }
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header =
+    { $count ->
+        [one] Na této stránce byl zablokován <span>{ $count }</span> sledovací prvek
+        [few] Na této stránce byli zablokovány <span>{ $count }</span> sledovací prvky
+        [many] Na této stránce bylo zablokováno <span>{ $count }</span> sledovacích prvků
+       *[other] Na této stránce bylo zablokováno <span>{ $count }</span> sledovacích prvků
+    }
+trustpanel-blocker-description = { -brand-product-name } si myslí, že by vás společnosti měly sledovat méně. Proto jich blokujeme co nejvíce.
+trustpanel-blocked-header =
+    { -brand-product-name.case-status ->
+        [with-cases] { -brand-product-name } zablokoval tyto věci:
+       *[no-cases] Aplikace { -brand-product-name } zablokovala tyto věci:
+    }
+trustpanel-tracking-header =
+    { -brand-short-name.case-status ->
+        [with-cases] { -brand-product-name } povolil tyto věci, aby se stránky nerozbily:
+       *[no-cases] Aplikace { -brand-product-name } povolila tyto věci, aby se stránky nerozbily:
+    }
+trustpanel-tracking-description = Bez sledovacích prvků nemusí některá tlačítka, formuláře a přihlašovací údaje správně fungovat.
+trustpanel-insecure-section-header = Vaše připojení není zabezpečené
+trustpanel-insecure-description = Data, která posíláte na tento server, nejsou šifrována. Může být viděn, ukraden nebo pozměněn.
+trustpanel-list-label-tracking-cookies =
+    { $count ->
+        [one] { $count } sledovací cookie třetí stran
+        [few] { $count } sledovací cookies třetích stran
+        [many] { $count } sledovacích cookies třetích stran
+       *[other] { $count } sledovacích cookies třetích stran
+    }
+trustpanel-list-label-tracking-content = Sledující obsah
+trustpanel-list-label-fingerprinter =
+    { $count ->
+        [one] { $count } vytvoření otisku prohlížeče
+        [few] { $count } vytvoření otisků prohlížeče
+        [many] { $count } vytvoření otisků prohlížeče
+       *[other] { $count } vytvoření otisků prohlížeče
+    }
+trustpanel-list-label-social-tracking =
+    { $count ->
+        [one] { $count } sledovací prvek sociálních sítí
+        [few] { $count } sledovací prvky sociálních sítí
+        [many] { $count } sledovacích prvků sociálních sítí
+       *[other] { $count } sledovacích prvků sociálních sítí
+    }
+trustpanel-list-label-cryptominer =
+    { $count ->
+        [one] { $count } těžba kryptoměn
+        [few] { $count } těžby kryptoměn
+        [many] { $count } těžeb kryptoměn
+       *[other] { $count } těžeb kryptoměn
+    }
+trustpanel-social-tracking-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } zablokoval { $count } sledovací prvek sociálních sítí
+        [few] { -brand-product-name } zablokoval { $count } sledovací prvky sociálních sítí
+        [many] { -brand-product-name } zablokoval { $count } sledovacích prvků sociálních sítí
+       *[other] { -brand-product-name } zablokoval { $count } sledovacích prvků sociálních sítí
+    }
+trustpanel-social-tracking-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } povolil { $count } sledovací prvek sociálních sítí
+        [few] { -brand-product-name } povolil { $count } sledovací prvky sociálních sítí
+        [many] { -brand-product-name } povolil { $count } sledovacích prvků sociálních sítí
+       *[other] { -brand-product-name } povolil { $count } sledovacích prvků sociálních sítí
+    }
+trustpanel-social-tracking-tab-list-header = Tyto stránky se vás snaží sledovat:
+trustpanel-tracking-cookies-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } zablokoval { $count } sledovací cookie třetí strany
+        [few] { -brand-product-name } zablokoval { $count } sledovací cookies třetích stran
+        [many] { -brand-product-name } zablokoval { $count } sledovacích cookies třetích stran
+       *[other] { -brand-product-name } zablokoval { $count } sledovacích cookies třetích stran
+    }
+trustpanel-tracking-cookies-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } povolil { $count } sledovací cookie třetí strany
+        [few] { -brand-product-name } povolil { $count } sledovací cookies třetích stran
+        [many] { -brand-product-name } povolil { $count } sledovacích cookies třetích stran
+       *[other] { -brand-product-name } povolil { $count } sledovacích cookies třetích stran
+    }
+trustpanel-tracking-cookies-tab-list-header = Tyto stránky se vás snaží sledovat:
+trustpanel-tracking-content-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } zablokoval { $count } sledovací prvek
+        [few] { -brand-product-name } zablokoval { $count } sledovací prvky
+        [many] { -brand-product-name } zablokoval { $count } sledovacích prvků
+       *[other] { -brand-product-name } zablokoval { $count } sledovacích prvků
+    }
+trustpanel-tracking-content-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } povolil { $count } sledovací prvek
+        [few] { -brand-product-name } povolil { $count } sledovací prvky
+        [many] { -brand-product-name } povolil { $count } sledovacích prvků
+       *[other] { -brand-product-name } povolil { $count } sledovacích prvků
+    }
+trustpanel-tracking-content-tab-list-header = Tyto stránky se vás snaží sledovat:
+trustpanel-fingerprinter-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } zablokoval { $count } vytváření otisku prohlížeče
+        [few] { -brand-product-name } zablokoval { $count } vytváření otisků prohlížeče
+        [many] { -brand-product-name } zablokoval { $count } vytváření otisků prohlížeče
+       *[other] { -brand-product-name } zablokoval { $count } vytváření otisků prohlížeče
+    }
+trustpanel-fingerprinter-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } povolil { $count } vytváření otisku prohlížeče
+        [few] { -brand-product-name } povolil { $count } vytváření otisků prohlížeče
+        [many] { -brand-product-name } povolil { $count } vytváření otisků prohlížeče
+       *[other] { -brand-product-name } povolil { $count } vytváření otisků prohlížeče
+    }
+trustpanel-fingerprinter-list-header = Tyto stránky se snaží vytvářet otisky prohlížeče:
+trustpanel-cryptominer-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } zablokoval { $count } těžku kryptoměn
+        [few] { -brand-product-name } zablokoval { $count } těžby kryptoměn
+        [many] { -brand-product-name } zablokoval { $count } těžeb kryptoměn
+       *[other] { -brand-product-name } zablokoval { $count } těžeb kryptoměn
+    }
+trustpanel-cryptominer-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } povolil { $count } těžbu kryptoměn
+        [few] { -brand-product-name } povolil { $count } těžby kryptoměn
+        [many] { -brand-product-name } povolil { $count } těžeb kryptoměn
+       *[other] { -brand-product-name } povolil { $count } těžeb kryptoměn
+    }
+trustpanel-cryptominer-tab-list-header = Tyto stránky se pokouší o těžbu kryptoměn:

@@ -69,7 +69,7 @@ webext-perms-optional-perms-deny =
 webext-perms-host-description-all-urls = Atzèdere a is datos de totu is sitos web
 # Variables:
 #   $domain (String): will be replaced by the DNS domain for which a webextension is requesting access (e.g., mozilla.org)
-webext-perms-host-description-wildcard = Atzèdere a is datos web de su domìniu { $domain }
+webext-perms-host-description-wildcard = Atzèdere a is datos tuos pro sitos de su domìniu { $domain }
 # Variables:
 #   $domainCount (Number): Integer indicating the number of additional
 #     hosts for which this webextension is requesting permission.
@@ -120,6 +120,7 @@ webext-perms-description-data-some-optional = S’iscuadra de isvilupu narat chi
 # Variables:
 #   $extension (String): replaced with the localized name of the extension.
 webext-perms-update-text-with-data-collection = { $extension } rechedet s’atualizatzione de cunfiguratziones noas
+webext-perms-update-list-intro-with-data-collection = Annulla pro mantènnere sa versione e is cunfiguratziones atuales, o atualiza pro otènnere sa versione noa e aprovare is modìficas.
 
 ## Headers used in the webextension permissions dialog for synthetic add-ons.
 ## The part of the string describing what privileges the extension gives should be consistent

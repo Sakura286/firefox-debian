@@ -201,6 +201,10 @@ addon-updates-manual-updates-found = Қолжетімді жаңартулард
 
 addon-install-from-file = Файлдан қосымшаны орнату…
     .accesskey = Ф
+# Like `addon-install-from-file` but used when the `extensions.webextensions.prefer-update-over-install-for-existing-addon`
+# pref is set.
+addon-install-or-update-from-file = Файлдан қосымшаны орнату немесе жаңарту…
+    .accesskey = р
 addon-install-from-file-dialog-title = Орнату үшін кеңейтуді таңдаңыз
 addon-install-from-file-filter-name = Қосымшалар
 addon-open-about-debugging = Қосымшаларды жөндеу
@@ -432,7 +436,10 @@ available-updates-heading = Қолжетімді жаңартулар
 recent-updates-heading = Соңғы жаңартулар
 release-notes-loading = Жүктелуде…
 release-notes-error = Кешіріңіз, шығарылым ескертпесін жүктеп алу кезінде қате кетті.
+addon-permissions-heading = Рұқсаттар
 addon-permissions-empty2 = Бұл кеңейту ешқандай рұқсаттарды қажет етпейді.
+addon-permissions-required-label = Керек етілген:
+addon-permissions-optional-label = Қосымша:
 addon-permissions-empty = Бұл кеңейту ешқандай рұқсаттарды қажет етпейді
 addon-permissions-required = Негізгі мүмкіндіктері үшін керек рұқсаттар:
 addon-permissions-optional = Қосымша мүмкіндіктері үшін керек рұқсаттар:
@@ -491,8 +498,6 @@ details-notification-hard-blocked-other =
     .message = Бұл қосымша Mozilla саясаттарын бұзғаны үшін бұғатталған және сөндірілген.
 details-notification-unsigned-link = Көбірек ақпарат
 details-notification-blocked = { $name } қауіпсіздік не тұрақтылық мәселелер салдарынан сөндірілген.
-details-notification-blocked2 =
-    .message = { $name } қауіпсіздік не тұрақтылық мәселелер салдарынан сөндірілген.
 details-notification-blocked-link2 = Ақпаратын қарау
 details-notification-soft-blocked-extension-disabled =
     .message = Бұл кеңейту Mozilla саясаттарын бұзғаны үшін шектелген және сөндірілген. Оны іске қосуға болады, бірақ бұл қауіпті болуы мүмкін.
@@ -505,8 +510,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Ақпаратын қарау
 details-notification-blocked-link = Көбірек ақпарат
 details-notification-softblocked = { $name } қауіпсіздік не тұрақтылықпен мәселелер туғызатыны белгілі.
-details-notification-softblocked2 =
-    .message = { $name } қауіпсіздік не тұрақтылықпен мәселелер туғызатыны белгілі.
 details-notification-softblocked-link = Көбірек ақпарат
 details-notification-gmp-pending = { $name } жақында орнатылады.
 details-notification-gmp-pending2 =
@@ -525,15 +528,19 @@ plugins-widevine-description = Бұл плагин шифрленген меди
 ## feature is enabled.
 
 addon-permissions-required-data-collection = Міндетті деректерді жинау:
+addon-permissions-optional-data-collection = Қосымша деректер жинау:
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = Рұқсаттар мен деректер
 # This is a description for extension that use this AI model
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = { $extensionName } кеңейтуімен қолданылуда
+addon-permissions-data-collection-heading = Деректерді жинау
+addon-permissions-data-collection-empty = Әзірлеуші бұл кеңейту деректер жинауды қажет етпейтінін хабарлады.
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 
+mlmodel-smart-tab-topic-engine = { -brand-short-name } мұны беттер топтары үшін атауларды ұсыну үшін пайдаланады
 # AI Model will be downloaded on the users device and used locally
 addon-category-mlmodel = Құрылғыдағы ЖИ
 addon-category-mlmodel-title =

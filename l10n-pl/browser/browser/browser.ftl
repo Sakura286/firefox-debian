@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,19 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — tryb prywatny
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — tryb prywatny
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — tryb prywatny
+       *[other] { -brand-full-name } — tryb prywatny
+    }
+# This is only used on macOS; on other OSes we use the full private window
+# title (so including the brand name) as a suffix
+browser-main-private-suffix-for-content = Tryb prywatny
 
 ##
 
@@ -141,6 +146,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = Wyświetl powiadomienie
 urlbar-geolocation-notification-anchor =
     .tooltiptext = Wyświetl zapytanie o położenie
+urlbar-localhost-notification-anchor =
+    .tooltiptext = Zarządzaj dostępem do lokalnych urządzeń dla tej witryny
+urlbar-local-network-notification-anchor =
+    .tooltiptext = Zarządzaj udostępnianiem dostępu do sieci lokalnej tej witrynie
 urlbar-xr-notification-anchor =
     .tooltiptext = Zarządzaj uprawnieniami rzeczywistości wirtualnej
 urlbar-storage-access-anchor =
@@ -207,6 +216,9 @@ urlbar-result-menu-show-less-frequently =
     .label = Pokazuj rzadziej
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = Nie pokazuj podpowiedzi dotyczących pogody
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Otwórz menu
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Dziękujemy za opinię
@@ -238,6 +250,10 @@ urlbar-search-mode-actions = Działania
 
 urlbar-geolocation-blocked =
     .tooltiptext = Udostępnianie położenia tej witrynie zostało zablokowane
+urlbar-localhost-blocked =
+    .tooltiptext = Połączenia z lokalnymi urządzeniami dla tej witryny zostały zablokowane
+urlbar-local-network-blocked =
+    .tooltiptext = Połączenia z siecią lokalną dla tej witryny zostały zablokowane
 urlbar-xr-blocked =
     .tooltiptext = Dostęp do urządzenia rzeczywistości wirtualnej dla tej witryny został zablokowany
 urlbar-web-notifications-blocked =
@@ -255,7 +271,7 @@ urlbar-popup-blocked =
 urlbar-autoplay-media-blocked =
     .tooltiptext = Automatyczne odtwarzanie treści z dźwiękiem przez tę witrynę zostało zablokowane
 urlbar-canvas-blocked =
-    .tooltiptext = Odczytywanie danych canvas przez witrynę zostało zablokowane
+    .tooltiptext = Odczytywanie danych canvas przez tę witrynę zostało zablokowane
 urlbar-midi-blocked =
     .tooltiptext = Dostęp do urządzeń MIDI dla tej witryny został zablokowany
 urlbar-install-blocked =
@@ -390,7 +406,6 @@ quickactions-cmd-print = drukuj, wydrukuj
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Zapisz stronę jako PDF
 quickactions-cmd-savepdf2 = pdf, zapisz stronę
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Otwórz okno prywatne
 quickactions-cmd-private = tryb prywatny, przeglądanie prywatne, okno prywatne, incognito, tryb incognito
@@ -797,6 +812,75 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · Sponsorowane
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = Wyświetlaj dane giełdowe bezpośrednio na pasku adresu
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = Wyświetlaj dane giełdowe i nie tylko od naszych partnerów, kiedy udostępniasz { -vendor-short-name(case: "dat") } informacje o wyszukiwaniach. <a data-l10n-name="learn-more-link">Więcej informacji</a>
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Wyświetlaj podpowiedzi
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Nie teraz
+urlbar-result-realtime-opt-in-dismiss = Zamknij
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = Nie pokazuj tych podpowiedzi
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = Nie pokazuj danych giełdowych
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = Dziękujemy za opinię. Nie będziemy już pokazywać danych giełdowych.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = Dziękujemy za opinię. Nie będziemy już pokazywać tych podpowiedzi.
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown =
+    { $daysUntilStart ->
+        [one] { $name } · Za { $daysUntilStart } dzień
+        [few] { $name } · Za { $daysUntilStart } dni
+       *[many] { $name } · Za { $daysUntilStart } dni
+    }
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range =
+    { $daysUntilStart ->
+        [one] { $name } · Zaczyna się za { $daysUntilStart } dzień
+        [few] { $name } · Zaczyna się za { $daysUntilStart } dni
+       *[many] { $name } · Zaczyna się za { $daysUntilStart } dni
+    }
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing =
+    { $daysUntilEnd ->
+        [one] { $name } · Kończy się za { $daysUntilStart } dzień
+        [few] { $name } · Kończy się za { $daysUntilStart } dni
+       *[many] { $name } · Kończy się za { $daysUntilStart } dni
+    }
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · Dzisiaj
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · Kończy się dzisiaj
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -830,6 +914,8 @@ urlbar-searchmode-default =
 urlbar-searchmode-popup-description = Tym razem szukaj w:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Ustawienia wyszukiwania
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Nowe
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1157,6 +1243,10 @@ tabs-toolbar-list-all-tabs =
     .label = Pokaż wszystkie karty
     .tooltiptext = Pokaż wszystkie karty
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = Przeciągnij tu kartę, aby ją przypiąć
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
@@ -1333,3 +1423,151 @@ onboarding-checklist-button-label = Dokończ konfigurację
 onboarding-aw-finish-setup-button =
     .label = Dokończ konfigurację
     .tooltiptext = Dokończ konfigurowanie { -brand-short-name(case: "gen") }
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = Wzmocniona ochrona przed śledzeniem jest włączona
+trustpanel-etp-label-disabled = Wzmocniona ochrona przed śledzeniem jest wyłączona
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = Wzmocniona ochrona przed śledzeniem: włączona na witrynie { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = Wzmocniona ochrona przed śledzeniem: wyłączona na witrynie { $host }
+trustpanel-etp-description-enabled = Jeśli coś na tej witrynie nie działa, spróbuj wyłączyć ochronę.
+trustpanel-etp-description-disabled = { -brand-product-name } uważa, że firmy powinny mniej Cię śledzić. Kiedy włączysz ochronę, blokujemy jak najwięcej elementów śledzących.
+trustpanel-connection-label-secure = Zabezpieczone połączenie
+trustpanel-connection-label-insecure = Niezabezpieczone połączenie
+trustpanel-header-enabled = { -brand-product-name } jest na straży
+trustpanel-description-enabled = Ochrona jest włączona. Jeśli coś zauważymy, damy Ci znać.
+trustpanel-header-disabled = Wyłączono ochronę
+trustpanel-description-disabled = { -brand-product-name } jest po służbie. Zalecamy ponowne włączenie ochrony.
+trustpanel-clear-cookies-button = Wyczyść ciasteczka i dane witryny
+trustpanel-privacy-link = Ustawienia prywatności
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = Wyczyść ciasteczka i dane witryny { $host }
+trustpanel-clear-cookies-description = Usunięcie ciasteczek i danych witryny może spowodować wylogowanie ze strony lub opróżnienie koszyka w sklepie.
+trustpanel-clear-cookies-subview-button-clear = Wyczyść
+trustpanel-clear-cookies-subview-button-cancel = Anuluj
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = Ochrona połączenia z witryną { $host }
+trustpanel-connection-secure = Połączenie z tą witryną jest zabezpieczone.
+trustpanel-connection-not-secure = Połączenie z tą witryną nie jest zabezpieczone.
+trustpanel-siteinformation-morelink = Więcej informacji o witrynie
+trustpanel-blocker-see-all = Pokaż wszystko
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = Ochrona przed śledzeniem na witrynie { $host }
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header =
+    { $count ->
+        [one] <span>{ $count }</span> element śledzący zablokowany na tej witrynie
+        [few] <span>{ $count }</span> elementy śledzące zablokowane na tej witrynie
+       *[many] <span>{ $count }</span> elementów śledzących zablokowanych na tej witrynie
+    }
+trustpanel-blocker-description = { -brand-product-name } uważa, że firmy powinny mniej Cię śledzić. Dlatego blokujemy jak najwięcej.
+trustpanel-blocked-header = { -brand-product-name } zablokował dla Ciebie te rzeczy:
+trustpanel-tracking-header = { -brand-product-name } zezwolił na te rzeczy, aby witryny działały poprawnie:
+trustpanel-tracking-description = Bez elementów śledzących niektóre przyciski, formularze i pola logowania mogą nie działać.
+trustpanel-insecure-section-header = Połączenie nie jest zabezpieczone
+trustpanel-insecure-description = Dane wysyłane do tej witryny nie są zaszyfrowane. Ktoś może je podejrzeć, ukraść lub zmienić.
+trustpanel-list-label-tracking-cookies =
+    { $count ->
+        [one] { $count } ciasteczko śledzące między witrynami
+        [few] { $count } ciasteczka śledzące między witrynami
+       *[many] { $count } ciasteczek śledzących między witrynami
+    }
+trustpanel-list-label-tracking-content = Treści z elementami śledzącymi
+trustpanel-list-label-fingerprinter =
+    { $count ->
+        [one] { $count } element śledzący przez zbieranie informacji o konfiguracji
+        [few] { $count } elementy śledzące przez zbieranie informacji o konfiguracji
+       *[many] { $count } elementów śledzących przez zbieranie informacji o konfiguracji
+    }
+trustpanel-list-label-social-tracking =
+    { $count ->
+        [one] { $count } element śledzący serwisów społecznościowych
+        [few] { $count } elementy śledzące serwisów społecznościowych
+       *[many] { $count } elementów śledzących serwisów społecznościowych
+    }
+trustpanel-list-label-cryptominer =
+    { $count ->
+        [one] { $count } element używający komputera użytkownika do generowania kryptowalut
+        [few] { $count } elementy używające komputera użytkownika do generowania kryptowalut
+       *[many] { $count } elementów używających komputera użytkownika do generowania kryptowalut
+    }
+trustpanel-social-tracking-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } zablokował { $count } element śledzący serwisów społecznościowych
+        [few] { -brand-product-name } zablokował { $count } elementy śledzące serwisów społecznościowych
+       *[many] { -brand-product-name } zablokował { $count } elementów śledzących serwisów społecznościowych
+    }
+trustpanel-social-tracking-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } zezwolił na { $count } element śledzący serwisów społecznościowych
+        [few] { -brand-product-name } zezwolił na { $count } elementy śledzące serwisów społecznościowych
+       *[many] { -brand-product-name } zezwolił na { $count } elementów śledzących serwisów społecznościowych
+    }
+trustpanel-social-tracking-tab-list-header = Te witryny próbują Cię śledzić:
+trustpanel-tracking-cookies-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } zablokował { $count } ciasteczko śledzące między witrynami
+        [few] { -brand-product-name } zablokował { $count } ciasteczka śledzące między witrynami
+       *[many] { -brand-product-name } zablokował { $count } ciasteczek śledzących między witrynami
+    }
+trustpanel-tracking-cookies-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } zezwolił na { $count } ciasteczko śledzące między witrynami
+        [few] { -brand-product-name } zezwolił na { $count } ciasteczka śledzące między witrynami
+       *[many] { -brand-product-name } zezwolił na { $count } ciasteczek śledzących między witrynami
+    }
+trustpanel-tracking-cookies-tab-list-header = Te witryny próbują Cię śledzić:
+trustpanel-tracking-content-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } zablokował { $count } element śledzący
+        [few] { -brand-product-name } zablokował { $count } elementy śledzące
+       *[many] { -brand-product-name } zablokował { $count } elementów śledzących
+    }
+trustpanel-tracking-content-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } zezwolił na { $count } element śledzący
+        [few] { -brand-product-name } zezwolił na { $count } elementy śledzące
+       *[many] { -brand-product-name } zezwolił na { $count } elementów śledzących
+    }
+trustpanel-tracking-content-tab-list-header = Te witryny próbują Cię śledzić:
+trustpanel-fingerprinter-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } zablokował { $count } element śledzący przez zbieranie informacji o konfiguracji
+        [few] { -brand-product-name } zablokował { $count } elementy śledzące przez zbieranie informacji o konfiguracji
+       *[many] { -brand-product-name } zablokował { $count } elementów śledzących przez zbieranie informacji o konfiguracji
+    }
+trustpanel-fingerprinter-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } zezwolił na { $count } element śledzący przez zbieranie informacji o konfiguracji
+        [few] { -brand-product-name } zezwolił na { $count } elementy śledzące przez zbieranie informacji o konfiguracji
+       *[many] { -brand-product-name } zezwolił na { $count } elementów śledzących przez zbieranie informacji o konfiguracji
+    }
+trustpanel-fingerprinter-list-header = Te witryny próbują Cię śledzić przez zbieranie informacji o konfiguracji:
+trustpanel-cryptominer-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } zablokował { $count } element używający komputera użytkownika do generowania kryptowalut
+        [few] { -brand-product-name } zablokował { $count } elementy używające komputera użytkownika do generowania kryptowalut
+       *[many] { -brand-product-name } zablokował { $count } elementów używających komputera użytkownika do generowania kryptowalut
+    }
+trustpanel-cryptominer-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } zezwolił na { $count } element używający komputera użytkownika do generowania kryptowalut
+        [few] { -brand-product-name } zezwolił na { $count } elementy używające komputera użytkownika do generowania kryptowalut
+       *[many] { -brand-product-name } zezwolił na { $count } elementów używających komputera użytkownika do generowania kryptowalut
+    }
+trustpanel-cryptominer-tab-list-header = Te witryny próbują używać komputera użytkownika do generowania kryptowalut:

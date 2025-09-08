@@ -206,8 +206,6 @@ tabbrowser-confirm-caretbrowsing-checkbox = Peidio dangos y blwch deialog yma et
 
 ## Confirmation dialog for closing all duplicate tabs
 
-tabbrowser-confirm-close-duplicate-tabs-title = Rhybudd
-tabbrowser-confirm-close-duplicate-tabs-text = Byddwn yn cadw'r tab gweithredol olaf ar agor
 tabbrowser-confirm-close-all-duplicate-tabs-title = Cau tabiau dyblyg?
 tabbrowser-confirm-close-all-duplicate-tabs-text =
     Byddwn yn cau tabiau dyblyg yn y ffenestr hon. Bydd y tab
@@ -276,7 +274,9 @@ tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Y ffenestr gyfredol
 
-## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. Defaults to the value
+##                          of tab-group-name-default.
 
 tab-group-editor-title-create = Creu grŵp tabiau
 tab-group-editor-title-edit = Rheoli grŵp tabiau
@@ -306,16 +306,14 @@ tab-group-editor-color-selector2-gray = Llwyd
     .title = Llwyd
 tab-group-editor-color-selector2-red = Coch
     .title = Coch
-# Variables:
-#  $tabGroupName (String): The name of the tab group. Defaults to the value
-#                          of tab-group-name-default.
 tab-group-description = { $tabGroupName } — Grŵp Tab
+tab-group-label-tooltip-collapsed = { $tabGroupName } — Caewyd
+tab-group-label-tooltip-expanded = { $tabGroupName } — Ehangwyd
 tab-context-unnamed-group =
     .label = Grŵp heb ei enwi
 tab-group-name-default = Grŵp dienw
 
-## Variables:
-##  $tabCount (Number): the number of tabs that are affected by the action.
+##
 
 tab-context-move-tab-to-new-group =
     .label =
@@ -372,6 +370,20 @@ tab-context-ungroup-tab =
            *[other] Tynnu o'r Grwpiau
         }
     .accesskey = T
+# When a tab group containing the active tab is collapsed, the active tab
+# remains visible. An indicator appears at the end of the group showing the
+# number of remaining tabs that are hidden by the collapsed group,
+# e.g. "+2" for a group with 3 total tabs.
+tab-group-overflow-count = +{ $tabCount }
+tab-group-overflow-count-tooltip =
+    { $tabCount ->
+        [zero] { $tabCount } tab eraill
+        [one] { $tabCount } tab arall
+        [two] { $tabCount } dab arall
+        [few] { $tabCount } tab arall
+        [many] { $tabCount } thab arall
+       *[other] { $tabCount } tab arall
+    }
 
 ## Open/saved tab group context menu
 

@@ -4,9 +4,6 @@
 
 do-not-track-description = 傳送「Do Not Track」訊號，告訴網站您不想被追蹤
 do-not-track-removal = 我們不再支援「Do Not Track」訊號
-do-not-track-description2 =
-    .label = 告訴網站「不要追蹤我」
-    .accesskey = d
 do-not-track-learn-more = 了解更多
 do-not-track-option-default-content-blocking-known =
     .label = 僅在 { -brand-short-name } 設定為封鎖已知追蹤器時
@@ -16,6 +13,8 @@ global-privacy-control-description =
     .label = 告訴網站不要銷售或分享我的資料
     .accesskey = s
 non-technical-privacy-header = 網站隱私權偏好設定
+non-technical-privacy-label =
+    .aria-label = { non-technical-privacy-header }
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -71,6 +70,8 @@ focus-search =
     .key = f
 close-button =
     .aria-label = 關閉
+do-not-track-removal2 =
+    .label = 我們不再支援「Do Not Track」訊號
 
 ## Browser Restart Dialog
 
@@ -256,10 +257,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = 您選擇的配色會蓋過網站外觀的配色。<a data-l10n-name="colors-link">管理色彩</a>。
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = 您選擇的配色會蓋過網站外觀的配色。
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = 到<a data-l10n-name="themes-link">擴充套件與佈景主題</a>管理 { -brand-short-name } 的佈景主題
@@ -989,7 +986,7 @@ forms-primary-pw-use =
     .accesskey = U
 # This operation requires the user to authenticate with the operating system (device sign-in)
 forms-os-reauth =
-    .label = 需要裝置登入才能填寫與管理密碼
+    .label = 填寫與管理密碼時需進行裝置登入驗證
 forms-primary-pw-learn-more-link = 了解更多
 # This string uses the former name of the Primary Password feature
 # ("Master Password" in English) so that the preferences can be found
@@ -1025,8 +1022,8 @@ master-password-os-auth-dialog-caption = { -brand-full-name }
 # The macOS string is preceded by the operating system with "Firefox is trying to ".
 autofill-creditcard-os-dialog-message =
     { PLATFORM() ->
-        [macos] 更改付款方式的選項
-       *[other] { -brand-short-name } 正嘗試更改付款方式的選項，請使用您的裝置登入後允許此動作。
+        [macos] 更改付款方式設定
+       *[other] { -brand-short-name } 正嘗試更改付款方式設定，請進行裝置登入驗證。
     }
 autofill-creditcard-os-auth-dialog-caption = { -brand-full-name }
 
@@ -1044,7 +1041,7 @@ autofill-payment-methods-checkbox-submessage = 包含信用卡與 Debit Card
 autofill-saved-payment-methods-button = 儲存的付款方式
     .accesskey = v
 # This operation requires the user to authenticate with the operating system (device sign-in)
-autofill-reauth-payment-methods-checkbox = 需要裝置登入才能填寫與管理付款資訊
+autofill-reauth-payment-methods-checkbox = 填寫與管理付款資訊時需進行裝置登入驗證
     .accesskey = o
 
 ## Privacy Section - History
@@ -1260,13 +1257,28 @@ content-blocking-etp-standard-tcp-rollout-description = 全方位 Cookie 保護�
 content-blocking-etp-standard-tcp-rollout-learn-more = 了解更多
 content-blocking-etp-standard-tcp-title = 包含我們有史以來最強大的隱私保護功能 — 全方位 Cookie 保護
 content-blocking-warning-title = 注意！
-content-blocking-and-isolating-etp-warning-description-3 = 此設定可能會造成某些網站無法顯示內容或無法正常運作。我們會提供可能受您設定影響的例外規則。若要減少網站故障的機會，請將這些追蹤器列入例外規則放行。若某個網站看起來異常，您也可以針對該網站關閉追蹤保護功能，載入讓網站所有內容，並且回報給我們，為所有人修正問題。
+content-blocking-and-isolating-etp-warning-description-3 = 此設定可能會造成某些網站無法顯示內容或無法正常運作。我們會提供可能受您設定影響的例外規則。若要減少網站故障的機會，請放行此例外規則。若某個網站發生異常，您也可以針對該網站關閉追蹤保護功能，載入該網站所有內容，並且回報給我們，為所有人修正問題。
+content-blocking-warning-title-2 = 使用嚴格的追蹤保護功能時，某些網站可能會故障
+# “Fix site issues” references the string content-blocking-exceptions-subheader
+content-blocking-and-isolating-etp-warning-description-4 = { -brand-short-name } 建議使用「修正網站問題」選項，減少發生網站功能或內容故障的可能。若網站看來故障了，也可以針對該網站關閉追蹤保護，以載入所有內容。
 content-blocking-and-isolating-etp-warning-description-2 = 此設定可能會造成某些網站無法顯示內容或正常運作。若網站運作不正常，您可能會想要對該網站關掉追蹤保護功能，載入完整內容。
 content-blocking-warning-learn-how = 了解要怎麼做
 content-blocking-baseline-exceptions =
     .label = 允許 { -brand-short-name } 自動套用必要的例外規則，以避免主要網站故障。
+content-blocking-baseline-exceptions-2 =
+    .label = 不封鎖可能包含追蹤器的重要功能，以幫助載入網站內容與功能。能解決大多數常見問題。
 content-blocking-convenience-exceptions =
     .label = 也自動套用為了修正小問題、並提供各種方便功能所需的例外規則。
+# This option to fix minor site issues must be used with the option to fix major site issues (string content-blocking-baseline-exceptions-2)
+content-blocking-convenience-exceptions-2 =
+    .label = 不封鎖可能包含追蹤器的網頁元素，以恢復文章中的影片，或是留言區塊等功能。這個選項可更加減少網站問題，但同時也較無保護。必須用於修正網站的主要問題。
+content-blocking-baseline-label = 修正網站的主要問題（建議）
+content-blocking-convenience-label = 修正網站的小問題
+content-blocking-exceptions-subheader = 修正網站問題
+content-blocking-baseline-uncheck-warning-dialog-title = 您確定要關閉修正功能嗎？
+content-blocking-baseline-uncheck-warning-dialog-body = 此選項可幫助修正大部分常見的網站問題。若您關閉此選項，某些網站可能會無法正常運作，{ -brand-short-name } 也無法幫助排解這類問題。
+content-blocking-baseline-uncheck-warning-dialog-ok-button = 關閉修正
+content-blocking-baseline-uncheck-warning-dialog-cancel-button = 保持修正
 content-blocking-reload-description = 需要重新載入分頁才能套用變更。
 content-blocking-reload-tabs-button =
     .label = 重新載入所有分頁
@@ -1321,6 +1333,14 @@ permissions-location = 位置
 permissions-location-settings =
     .label = 設定…
     .accesskey = l
+permissions-localhost = 裝置應用程式與服務
+permissions-localhost-settings =
+    .label = 設定…
+    .accesskey = t
+permissions-local-network = 區域網路裝置
+permissions-local-network-settings =
+    .label = 設定…
+    .accesskey = t
 permissions-xr = 虛擬實境
 permissions-xr-settings =
     .label = 設定…
@@ -1414,8 +1434,6 @@ addon-recommendations-link = 了解更多
 # or builds with no Telemetry support available.
 collection-health-report-disabled = 進行編譯設定時，已停用了資料回報功能
 collection-backlogged-crash-reports-with-link = 允許 { -brand-short-name } 以您的身分自動回報錯誤報告<a data-l10n-name="crash-reports-link">了解更多資訊</a>
-    .accesskey = c
-collection-backlogged-crash-reports = 允許 { -brand-short-name } 以您的身分自動回報錯誤報告
     .accesskey = c
 privacy-segmentation-section-header = 能加強您上網體驗的新功能
 privacy-segmentation-section-description = 當我們推出會使用您的資料來提供更個人化的上網體驗的新功能時：

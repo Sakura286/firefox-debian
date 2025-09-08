@@ -59,7 +59,7 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } օգտվող
     }
 
-## Firefox Accounts Message
+## Mozilla Account messages
 
 cfr-doorhanger-bookmark-fxa-header = Համաժամեցրեք ձեր էջանիշերը ամեն տեղ:
 cfr-doorhanger-bookmark-fxa-body = Մեծ գտածո: Այժմ մի մնացեք առանց այս էջանիշի ձեր բջջային սարքերում: Խորհուրդ ենք տալիս սկսել { -fxaccount-brand-name }-ի հետ։
@@ -67,6 +67,7 @@ cfr-doorhanger-bookmark-fxa-link-text = Համաժամեցնել էջանիշե�
 cfr-doorhanger-bookmark-fxa-close-btn-tooltip =
     .aria-label = Փակելու կոճակ
     .title = Փակել
+fxa-adoption-primary-button-label = Գրանցվել
 
 ## Protections panel
 
@@ -172,9 +173,6 @@ firefoxview-spotlight-promo-subtitle = Ցանկանո՞ւմ եք բացել նե
 firefoxview-spotlight-promo-primarybutton = Տեսեք, թե ինչպես է այն աշխատում
 firefoxview-spotlight-promo-secondarybutton = Բաց թողնել
 
-## Colorways expiry reminder CFR
-
-
 ## Cookie Banner Handling CFR
 
 cfr-cbh-header = Թույլատրե՞լ { -brand-short-name }-ին մերժել թխուկների պաստառները:
@@ -265,6 +263,7 @@ fxa-menu-message-close-button =
     .title = Փակել
     .aria-label = Փակել
 fxa-menu-message-sign-up-button = Գրանցվել
+fxa-menu-message-sign-in-button = Մուտք գործել
 fxa-menu-message-sync-devices-primary-text = Համաժամացրեք ձեր բոլոր սարքերը
 fxa-menu-message-sync-devices-collapsed-text = Համաժամացրեք ձեր բոլոր սարքերը
 fxa-menu-message-backup-data-collapsed-text = Պահուստավորել դիտարկիչի տվյալները
@@ -279,3 +278,8 @@ multi-cta-fox-doodle-title = Բարի վերադարձ
 multi-cta-fox-doodle-set-default-checkbox = Կայել { -brand-short-name }-ը որպես սկզբնադիր
 multi-cta-fox-doodle-pin-startmenu-checkbox = Ամրացրեք { -brand-short-name }-ը Մեկնարկ ցանկին
 multi-cta-fox-doodle-start-browsing-primary-button-label = Սկսել դիտարկումը
+
+## Windows 10 EoS Sync messages group 1 toast notification
+
+windows-10-eos-sync-toast-primary-label = Սկսել
+windows-10-eos-sync-toast-secondary-label = Հիշեցնել ավելի ուշ

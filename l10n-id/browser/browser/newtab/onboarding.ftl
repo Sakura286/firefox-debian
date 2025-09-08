@@ -55,9 +55,6 @@ mr1-onboarding-import-primary-button-label-attribution = Impor dari { $previous 
 mr1-onboarding-theme-header = Jadikan milik Anda
 mr1-onboarding-theme-subtitle = Personalisasikan { -brand-short-name } dengan tema.
 mr1-onboarding-theme-secondary-button-label = Jangan sekarang
-newtab-wallpaper-onboarding-title = Coba berbagai ragam warna
-newtab-wallpaper-onboarding-subtitle = Pilih gambar latar untuk memberikan tampilan baru pada Tab Baru Anda.
-newtab-wallpaper-onboarding-primary-button-label = Tetapkan gambar latar
 # System theme uses operating system color settings
 mr1-onboarding-theme-label-system = Tema sistem
 mr1-onboarding-theme-label-light = Terang
@@ -456,11 +453,11 @@ tab-groups-onboarding-dismiss = Oke
 
 ## Multi Profiles feature onboarding messages
 
-multi-profile-spotlight-title = Kenali profil { -brand-product-name }
-multi-profile-spotlight-body = Beralih dengan mudah antara penjelajahan untuk bekerja dan bersenang-senang. Profil menjaga info penjelajahan Anda, termasuk riwayat pencarian dan kata sandi, benar-benar terpisah sehingga Anda dapat tetap teratur.
+multi-profile-spotlight-title = Mari berkenalan dengan profil { -brand-product-name }
+multi-profile-spotlight-body = Beralih dengan mudah antara penjelajahan untuk kerja dan penjelajahan untuk hiburan. Profil akan menjaga info penjelajahan, termasuk riwayat pencarian dan kata sandi, agar benar-benar terpisah sehingga Anda dapat fokus dan tertata.
 multi-profile-spotlight-cta = Buat profil
-multi-profile-callout-title = Buat profil berbeda untuk bekerja dan bersenang-senang
-multi-profile-callout-subtitle = Profil memungkinkan Anda menyimpan info penjelajahan Anda, seperti riwayat pencarian dan kata sandi, benar-benar terpisah.
+multi-profile-callout-title = Buat profil berbeda untuk bekerja dan hiburan
+multi-profile-callout-subtitle = Profil dapat digunakan untuk menyimpan info penjelajahan Anda, seperti riwayat pencarian dan kata sandi, agar benar-benar terpisah.
 multi-profile-callout-cta = Buat profil
 
 ## Desktop to Mobile Adoption feature callout strings

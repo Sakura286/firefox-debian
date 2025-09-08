@@ -177,8 +177,6 @@ tabbrowser-confirm-caretbrowsing-checkbox = Nu mai afișa această casetă de di
 
 ## Confirmation dialog for closing all duplicate tabs
 
-tabbrowser-confirm-close-duplicate-tabs-title = Atenție!
-tabbrowser-confirm-close-duplicate-tabs-text = Vom păstra deschisă ultima filă activă
 tabbrowser-confirm-close-all-duplicate-tabs-title = Închizi filele duplicate?
 tabbrowser-confirm-close-all-duplicate-tabs-text = Vom închide filele duplicate din această fereastră. Ultima filă activă va rămâne deschisă.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Închide filele
@@ -241,7 +239,9 @@ tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Fereastra actuală
 
-## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. Defaults to the value
+##                          of tab-group-name-default.
 
 tab-group-editor-title-create = Creează un grup de file
 tab-group-editor-title-edit = Gestionează grupul de file
@@ -271,16 +271,14 @@ tab-group-editor-color-selector2-gray = Gri
     .title = Gri
 tab-group-editor-color-selector2-red = Roșu
     .title = Roșu
-# Variables:
-#  $tabGroupName (String): The name of the tab group. Defaults to the value
-#                          of tab-group-name-default.
 tab-group-description = { $tabGroupName } — Grup de file
+tab-group-label-tooltip-collapsed = { $tabGroupName } — Restrâns
+tab-group-label-tooltip-expanded = { $tabGroupName } — Extins
 tab-context-unnamed-group =
     .label = Grup fără nume
 tab-group-name-default = Grup fără nume
 
-## Variables:
-##  $tabCount (Number): the number of tabs that are affected by the action.
+##
 
 tab-context-move-tab-to-new-group =
     .label =
@@ -322,6 +320,17 @@ tab-context-ungroup-tab =
            *[other] Elimină din grupuri
         }
     .accesskey = R
+# When a tab group containing the active tab is collapsed, the active tab
+# remains visible. An indicator appears at the end of the group showing the
+# number of remaining tabs that are hidden by the collapsed group,
+# e.g. "+2" for a group with 3 total tabs.
+tab-group-overflow-count = +{ $tabCount }
+tab-group-overflow-count-tooltip =
+    { $tabCount ->
+        [one] încă { $tabCount } filă
+        [few] încă { $tabCount } file
+       *[other] încă { $tabCount } de file
+    }
 
 ## Open/saved tab group context menu
 

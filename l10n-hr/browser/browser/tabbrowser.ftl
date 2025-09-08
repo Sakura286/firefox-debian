@@ -179,8 +179,6 @@ tabbrowser-confirm-caretbrowsing-checkbox = Ne prikazuj više ovaj dijaloški ok
 
 ## Confirmation dialog for closing all duplicate tabs
 
-tabbrowser-confirm-close-duplicate-tabs-title = Upozorenje!
-tabbrowser-confirm-close-duplicate-tabs-text = Zadnju aktivnu karticu zadržat ćemo otvorenom
 tabbrowser-confirm-close-all-duplicate-tabs-title = Zatvoriti duple kartice?
 tabbrowser-confirm-close-all-duplicate-tabs-text =
     Zatvorit ćemo duple kartice u ovom prozoru. Zadnja aktivna
@@ -246,7 +244,9 @@ tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } – Trenutačni prozor
 
-## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. Defaults to the value
+##                          of tab-group-name-default.
 
 tab-group-editor-title-create = Stvori grupu kartica
 tab-group-editor-title-edit = Upravljanj grupom kartica
@@ -276,16 +276,12 @@ tab-group-editor-color-selector2-gray = Siva
     .title = Siva
 tab-group-editor-color-selector2-red = Crvena
     .title = Crvena
-# Variables:
-#  $tabGroupName (String): The name of the tab group. Defaults to the value
-#                          of tab-group-name-default.
 tab-group-description = { $tabGroupName } – Grupa kartica
 tab-context-unnamed-group =
     .label = Neimenovana grupa
 tab-group-name-default = Neimenovana grupa
 
-## Variables:
-##  $tabCount (Number): the number of tabs that are affected by the action.
+##
 
 tab-context-move-tab-to-new-group =
     .label =

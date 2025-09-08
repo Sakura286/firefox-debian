@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,19 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — Прыватнае агляданне
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Прыватнае агляданне
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — Прыватнае агляданне
+       *[other] Прыватнае агляданне { -brand-full-name }
+    }
+# This is only used on macOS; on other OSes we use the full private window
+# title (so including the brand name) as a suffix
+browser-main-private-suffix-for-content = Прыватнае агляданне
 
 ##
 
@@ -141,6 +146,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = Адкрыць панэль паведамленняў
 urlbar-geolocation-notification-anchor =
     .tooltiptext = Адкрыць панэль запытаў месцазнаходжання
+urlbar-localhost-notification-anchor =
+    .tooltiptext = Кіраванне лакальным доступам да прылад для гэтага сайта
+urlbar-local-network-notification-anchor =
+    .tooltiptext = Кіраванне агульным доступам да лакальнай сеткі з гэтым сайтам
 urlbar-xr-notification-anchor =
     .tooltiptext = Адкрыць панэль дазволаў віртуальнай рэальнасці
 urlbar-storage-access-anchor =
@@ -207,6 +216,9 @@ urlbar-result-menu-show-less-frequently =
     .label = Паказваць радзей
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = Не паказваць прапановы надвор'я
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Адкрыць меню
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Дзякуй за ваш водгук
@@ -238,6 +250,10 @@ urlbar-search-mode-actions = Дзеянні
 
 urlbar-geolocation-blocked =
     .tooltiptext = Вы заблакавалі звесткі аб месцазнаходжанні для гэтага сайта.
+urlbar-localhost-blocked =
+    .tooltiptext = Вы заблакавалі падключэнні лакальных прылад для гэтага сайта.
+urlbar-local-network-blocked =
+    .tooltiptext = Вы заблакавалі падключэнні да лакальнай сеткі для гэтага сайта.
 urlbar-xr-blocked =
     .tooltiptext = Вы заблакавалі доступ да прылад віртуальнай рэальнасці для гэтага сайта.
 urlbar-web-notifications-blocked =
@@ -390,7 +406,6 @@ quickactions-cmd-print = друк
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Захаваць старонку як PDF
 quickactions-cmd-savepdf2 = pdf, захаваць старонку
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Адкрыць прыватнае акно
 quickactions-cmd-private = прыватнае агляданне
@@ -797,6 +812,75 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · Спонсар
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = Атрымлівайце звесткі фондавага рынку прама ў радку пошуку
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = Паказваць навіны рынку і іншую інфармацыю ад нашых партнёраў, калі вы дзеліцеся дадзенымі пошукавых запытаў з { -vendor-short-name }. <a data-l10n-name="learn-more-link">Даведацца больш</a>
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Паказваць прапановы
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Не зараз
+urlbar-result-realtime-opt-in-dismiss = Адхіліць
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = Не паказваць гэтыя прапановы
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = Не паказваць прапановы па рынку
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = Дзякуй за ваш водгук. Вы больш не будзеце бачыць прапановы па рынку.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = Дзякуй за ваш водгук. Вы больш не будзеце бачыць гэтыя прапановы.
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown =
+    { $daysUntilStart ->
+        [one] { $name } · Праз { $daysUntilStart } дзень
+        [few] { $name } · Праз { $daysUntilStart } дні
+       *[many] { $name } · Праз { $daysUntilStart } дзён
+    }
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range =
+    { $daysUntilStart ->
+        [one] { $name } · Пачынаецца праз { $daysUntilStart } дзень
+        [few] { $name } · Пачынаецца праз { $daysUntilStart } дні
+       *[many] { $name } · Пачынаецца праз { $daysUntilStart } дзён
+    }
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing =
+    { $daysUntilEnd ->
+        [one] { $name } · Канчаецца праз { $daysUntilEnd } дзень
+        [few] { $name } · Канчаецца праз { $daysUntilEnd } дні
+       *[many] { $name } · Канчаецца праз { $daysUntilEnd } дзён
+    }
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · Сёння
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · Канчаецца сёння
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -830,6 +914,8 @@ urlbar-searchmode-default =
 urlbar-searchmode-popup-description = Гэтым разам шукаць у:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Налады пошуку
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Стварыць
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1157,6 +1243,10 @@ tabs-toolbar-list-all-tabs =
     .label = Пералічыць усе карткі
     .tooltiptext = Пералічыць усе карткі
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = Перацягніце картку сюды, каб замацаваць
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
@@ -1333,3 +1423,151 @@ onboarding-checklist-button-label = Скончыць наладку
 onboarding-aw-finish-setup-button =
     .label = Скончыць наладку
     .tooltiptext = Завяршыць наладжванне { -brand-short-name }
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = Узмоцненая ахова ад сачэння ўключана
+trustpanel-etp-label-disabled = Узмоцненая ахова ад сачэння выключана
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = Узмоцненая ахова ад сачэння: Уключана для { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = Узмоцненая ахова ад сачэння: Выключана для { $host }
+trustpanel-etp-description-enabled = Калі на гэтым сайце нешта выглядае не так, паспрабуйце адключыць ахову.
+trustpanel-etp-description-disabled = { -brand-product-name } лічыць, што кампаніі павінны менш сачыць за вамі. Калі вы ўключаеце ахову, мы блакуем як мага больш трэкераў.
+trustpanel-connection-label-secure = Бяспечнае злучэнне
+trustpanel-connection-label-insecure = Злучэнне не бяспечнае
+trustpanel-header-enabled = { -brand-product-name } напагатове
+trustpanel-description-enabled = Вы абаронены. Калі мы што-небудзь заўважым, паведамім вам.
+trustpanel-header-disabled = Вы адключылі ахову
+trustpanel-description-disabled = { -brand-product-name } не на варце. Прапануем зноў уключыць ахову.
+trustpanel-clear-cookies-button = Выдаліць кукі і дадзеныя сайтаў
+trustpanel-privacy-link = Налады прыватнасці
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = Выдаліць кукі і дадзеныя сайта для { $host }
+trustpanel-clear-cookies-description = Выдаленне кукі і дадзеных сайтаў можа прывесці да выхаду з сайтаў і ачысткі кошыкаў.
+trustpanel-clear-cookies-subview-button-clear = Ачысціць
+trustpanel-clear-cookies-subview-button-cancel = Адмена
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = Ахова злучэння з { $host }
+trustpanel-connection-secure = Вы бяспечна злучаны з гэтым сайтам.
+trustpanel-connection-not-secure = Вы не злучаны бяспечна з гэтым сайтам.
+trustpanel-siteinformation-morelink = Больш інфармацыі пра сайт
+trustpanel-blocker-see-all = Глядзець усё
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = Ахова ад сачэння для { $host }
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header =
+    { $count ->
+        [one] <span>{ $count }</span> трэкер заблакаваны на гэтым сайце
+        [few] <span>{ $count }</span> трэкеры заблакаваны на гэтым сайце
+       *[many] <span>{ $count }</span> трэкераў заблакавана на гэтым сайце
+    }
+trustpanel-blocker-description = { -brand-product-name } лічыць, што кампаніі павінны менш сачыць за вамі. Таму мы блакуем столькі, колькі можам.
+trustpanel-blocked-header = { -brand-product-name } заблакаваў для вас наступнае:
+trustpanel-tracking-header = { -brand-product-name } дазволіў наступныя рэчы, каб сайты не зламаліся:
+trustpanel-tracking-description = Без трэкераў некаторыя кнопкі, формы і палі ўваходу могуць не працаваць.
+trustpanel-insecure-section-header = Ваша злучэнне не бяспечнае
+trustpanel-insecure-description = Дадзеныя, якія вы адпраўляеце на гэты сайт, не зашыфраваныя. Іх могуць паглядзець, украсці або змяніць.
+trustpanel-list-label-tracking-cookies =
+    { $count ->
+        [one] { $count } міжсайтавы кукі сачэння
+        [few] { $count } міжсайтавыя кукі сачэння
+       *[many] { $count } міжсайтавых кукі сачэння
+    }
+trustpanel-list-label-tracking-content = Элементы сачэння
+trustpanel-list-label-fingerprinter =
+    { $count ->
+        [one] { $count } збіральнік лічбавых адбіткаў
+        [few] { $count } збіральнікі лічбавых адбіткаў
+       *[many] { $count } збіральнікаў лічбавых адбіткаў
+    }
+trustpanel-list-label-social-tracking =
+    { $count ->
+        [one] { $count } трэкер сацыяльных сетак
+        [few] { $count } трэкеры сацыяльных сетак
+       *[many] { $count } трэкераў сацыяльных сетак
+    }
+trustpanel-list-label-cryptominer =
+    { $count ->
+        [one] { $count } крыптамайнер
+        [few] { $count } крыптамайнеры
+       *[many] { $count } крыптамайнераў
+    }
+trustpanel-social-tracking-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } заблакаваў { $count } трэкер сацыяльных сетак
+        [few] { -brand-product-name } заблакаваў { $count } трэкеры сацыяльных сетак
+       *[many] { -brand-product-name } заблакаваў { $count } трэкераў сацыяльных сетак
+    }
+trustpanel-social-tracking-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } дазволіў { $count } трэкер сацыяльных сетак
+        [few] { -brand-product-name } дазволіў { $count } трэкеры сацыяльных сетак
+       *[many] { -brand-product-name } дазволіў { $count } трэкераў сацыяльных сетак
+    }
+trustpanel-social-tracking-tab-list-header = Гэтыя сайты спрабуюць вас асачыць:
+trustpanel-tracking-cookies-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } заблакаваў { $count } міжсайтавы кукі сачэння
+        [few] { -brand-product-name } заблакаваў { $count } міжсайтавыя кукі сачэння
+       *[many] { -brand-product-name } заблакаваў { $count } міжсайтавых кукі сачэння
+    }
+trustpanel-tracking-cookies-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } дазволіў { $count } міжсайтавы кукі сачэння
+        [few] { -brand-product-name } дазволіў { $count } міжсайтавыя кукі сачэння
+       *[many] { -brand-product-name } дазволіў { $count } міжсайтавых кукі сачэння
+    }
+trustpanel-tracking-cookies-tab-list-header = Гэтыя сайты спрабуюць вас асачыць:
+trustpanel-tracking-content-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } заблакаваў { $count } трэкер
+        [few] { -brand-product-name } заблакаваў { $count } трэкеры
+       *[many] { -brand-product-name } заблакаваў { $count } трэкераў
+    }
+trustpanel-tracking-content-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } дазволіў { $count } трэкер
+        [few] { -brand-product-name } дазволіў { $count } трэкеры
+       *[many] { -brand-product-name } дазволіў { $count } трэкераў
+    }
+trustpanel-tracking-content-tab-list-header = Гэтыя сайты спрабуюць вас асачыць:
+trustpanel-fingerprinter-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } заблакаваў { $count } збіральнік лічбавых адбіткаў
+        [few] { -brand-product-name } заблакаваў { $count } збіральнікі лічбавых адбіткаў
+       *[many] { -brand-product-name } заблакаваў { $count } збіральнікаў лічбавых адбіткаў
+    }
+trustpanel-fingerprinter-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } дазволіў { $count } збіральнік лічбавых адбіткаў
+        [few] { -brand-product-name } дазволіў { $count } збіральнікі лічбавых адбіткаў
+       *[many] { -brand-product-name } дазволіў { $count } збіральнікаў лічбавых адбіткаў
+    }
+trustpanel-fingerprinter-list-header = Гэтыя сайты спрабуюць сабраць вашы лічбавыя адбіткі:
+trustpanel-cryptominer-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } заблакаваў { $count } крыптамайнер
+        [few] { -brand-product-name } заблакаваў { $count } крыптамайнеры
+       *[many] { -brand-product-name } заблакаваў { $count } крыптамайнераў
+    }
+trustpanel-cryptominer-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } дазволіў { $count } крыптамайнер
+        [few] { -brand-product-name } дазволіў { $count } крыптамайнеры
+       *[many] { -brand-product-name } дазволіў { $count } крыптамайнераў
+    }
+trustpanel-cryptominer-tab-list-header = Гэтыя сайты спрабуюць здабываць крыптавалюту:

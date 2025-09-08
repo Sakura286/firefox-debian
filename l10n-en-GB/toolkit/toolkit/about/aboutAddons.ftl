@@ -474,7 +474,10 @@ available-updates-heading = Available Updates
 recent-updates-heading = Recent Updates
 release-notes-loading = Loading…
 release-notes-error = Sorry, but there was an error loading the release notes.
+addon-permissions-heading = Permissions
 addon-permissions-empty2 = This extension doesn’t require any permissions.
+addon-permissions-required-label = Required:
+addon-permissions-optional-label = Optional:
 addon-permissions-empty = This extension doesn’t require any permissions
 addon-permissions-required = Required permissions for core functionality:
 addon-permissions-optional = Optional permissions for added functionality:
@@ -533,8 +536,6 @@ details-notification-hard-blocked-other =
     .message = This add-on is blocked for violating Mozilla’s policies and has been disabled.
 details-notification-unsigned-link = More Information
 details-notification-blocked = { $name } has been disabled due to security or stability issues.
-details-notification-blocked2 =
-    .message = { $name } has been disabled due to security or stability issues.
 details-notification-blocked-link2 = See Details
 details-notification-soft-blocked-extension-disabled =
     .message = This extension is restricted for violating Mozilla’s policies and has been disabled. You can enable it, but this may be risky.
@@ -547,8 +548,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = See Details
 details-notification-blocked-link = More Information
 details-notification-softblocked = { $name } is known to cause security or stability issues.
-details-notification-softblocked2 =
-    .message = { $name } is known to cause security or stability issues.
 details-notification-softblocked-link = More Information
 details-notification-gmp-pending = { $name } will be installed shortly.
 details-notification-gmp-pending2 =
@@ -574,6 +573,10 @@ permissions-data-addon-button = Permissions and data
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = Used by the extension { $extensionName }
+addon-permissions-data-collection-heading = Data Collection
+addon-permissions-data-collection-empty = The developer says this extension doesn’t require data collection.
+addon-data-collection-provided = Info provided by the extension developer
+addon-data-collection-learnmore = Learn more about data collection
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 

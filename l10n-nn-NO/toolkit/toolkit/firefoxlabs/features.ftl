@@ -25,6 +25,8 @@ experimental-features-group-webpage-display =
     .label = Vising av nettside
 experimental-features-group-customize-browsing =
     .label = Tilpass nettlesinga di
+experimental-features-group-productivity =
+    .label = Produktivitet
 # Contextual Password Manager in sidebar
 experimental-features-contextual-password-manager =
     .label = Passord i sidestolpen
@@ -51,3 +53,23 @@ experimental-features-link-previews-description-no-ai =
 experimental-features-newtab-sections-follow-block =
     .label = Emneseksjonar og følg/blokker for artiklar på ny fane-sida
 experimental-features-newtab-sections-follow-block-description = Organiser artiklane på ny fane-sida di i emneseksjonar (sport, mat, underhaldning og meir) for ei meir strukturert og brukarvennleg oppleving. Bruk dei nye følg- og blokker-kontrollene våre for å tilpasse kva innhald du ser. <a data-l10n-name="connect">Del tilbakemeldingar</a>
+# Firefox Web Apps
+experimental-features-fx-web-apps =
+    .label = Legg til nettstadar på oppgåvelinja
+# “Add tab to taskbar” is found in the tooltip text of `-taskbar-tab-urlbar-button-open`.
+experimental-features-fx-web-apps-description = Opne nettstadar du besøkjer ofte som ein nettapp frå oppgåvelinja. Sjå etter ikonet «Legg til fane i oppgåvelinja» til høgre for adressefeltet for å starte nettstaden i eit straumlinjeforma vindauge med alle { -brand-product-name } verna sine. <a data-l10n-name="connect">Del tilbakemelding</a>
+
+## New Tab Productivity Widgets
+
+# Lists Widget
+experimental-features-newtab-widget-lists =
+    .label = Lister på { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-description = Ha gjeremålslista di i tankane når du opnar ei ny fane. Frå pakkelister til handlelister, lag planane dine i { -brand-product-name }. <a data-l10n-name="connect">Del tilbakemeldingar</a>
+# Timer Widget
+experimental-features-newtab-widget-timer =
+    .label = Nedteljing på { -firefox-home-brand-name }
+experimental-features-newtab-widget-timer-description = Still inn ei nedteljing for å halde fokus, minne deg på å halde deg på sporet eller minne deg på å lade opp. <a data-l10n-name="connect">Del tilbakemelding</a>
+# Lists and Timer Widget (Combined)
+experimental-features-newtab-widget-lists-and-timer =
+    .label = Lister og nedteljing på { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-and-timer-description = Hald hugselista di lett tilgjengeleg når du opnar ei ny fane. Frå pakkelister til handlelister – lag planane dine i { -brand-product-name }. Set ei nedteljing for å halde fokus, minne deg på å halde deg på sporet eller ta ein pause. <a data-l10n-name="connect">Del tilbakemelding</a>

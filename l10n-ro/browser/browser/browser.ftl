@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,19 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — Navigare privată
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Navigare privată
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — Navigare privată
+       *[other] { -brand-full-name } Navigare privată
+    }
+# This is only used on macOS; on other OSes we use the full private window
+# title (so including the brand name) as a suffix
+browser-main-private-suffix-for-content = Navigare privată
 
 ##
 
@@ -141,6 +146,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = Deschide panoul de mesaje
 urlbar-geolocation-notification-anchor =
     .tooltiptext = Deschide panoul cu cereri de locație
+urlbar-localhost-notification-anchor =
+    .tooltiptext = Gestionează accesul dispozitivelor locale pentru acest site
+urlbar-local-network-notification-anchor =
+    .tooltiptext = Gestionează partajarea accesului la rețeaua locală cu acest site
 urlbar-xr-notification-anchor =
     .tooltiptext = Deschide panoul de permisiuni pentru realitate virtuală
 urlbar-storage-access-anchor =
@@ -207,6 +216,9 @@ urlbar-result-menu-show-less-frequently =
     .label = Arată mai rar
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = Nu afișa sugestii meteo
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Deschide meniul
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Îți mulțumim pentru feedback
@@ -238,6 +250,10 @@ urlbar-search-mode-actions = Acțiuni
 
 urlbar-geolocation-blocked =
     .tooltiptext = Ai blocat informațiile despre locație pentru acest site web.
+urlbar-localhost-blocked =
+    .tooltiptext = Ai blocat conexiunile la dispozitivele locale pentru acest site web.
+urlbar-local-network-blocked =
+    .tooltiptext = Ai blocat conexiunile la rețeaua locală pentru acest site web.
 urlbar-xr-blocked =
     .tooltiptext = Ai blocat accesarea dispozitivelor de realitate virtuală pentru acest site web.
 urlbar-web-notifications-blocked =
@@ -385,12 +401,11 @@ quickactions-cmd-logins = autentificări, parole
 quickactions-plugins = Gestionează pluginurile
 quickactions-cmd-plugins = pluginuri
 # Opens the print dialog
-quickactions-print2 = Imprimă pagina
-quickactions-cmd-print = tipărire
+quickactions-print2 = Listează pagina
+quickactions-cmd-print = listare
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Salvează pagina ca PDF
 quickactions-cmd-savepdf2 = pdf, salvează pagina
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Deschide o fereastră privată
 quickactions-cmd-private = navigare privată
@@ -480,7 +495,7 @@ identity-custom-root = Conexiune verificată de un emițător de certificate ner
 identity-passive-loaded = Unele părți din pagină nu sunt sigure (cum ar fi imaginile).
 identity-active-loaded = Ai dezactivat protecția pe această pagină.
 identity-weak-encryption = Această pagină folosește criptare slabă.
-identity-insecure-login-forms = Datele de autentificare introduse pe această pagină ar putea fi compromise.
+identity-insecure-login-forms = Credențialele introduse pe această pagină ar putea fi compromise.
 identity-https-only-connection-upgraded = (actualizat la HTTPS)
 identity-https-only-label = Mod numai HTTPS
 identity-https-only-label2 = Trece automat acest site la o conexiune securizată
@@ -509,7 +524,7 @@ identity-remove-cert-exception =
     .label = Elimină excepția
     .accesskey = R
 identity-description-insecure = Conexiunea la acest site nu este privată. Informațiile pe care le trimiți pot fi văzute de alții (cum ar fi parolele, mesajele, cardurile de credit, etc.).
-identity-description-insecure-login-forms = Informațiile de autentificare pe care le introduci pe această pagină nu sunt securizate și pot fi compromise.
+identity-description-insecure-login-forms = Credențialele pe care le introduci pe această pagină nu sunt securizate și pot fi compromise.
 identity-description-weak-cipher-intro = Conexiunea la acest site web folosește criptare slabă și nu este privată.
 identity-description-weak-cipher-risk = Alte persoane îți pot vedea informațiile sau pot modifica comportamentul site-ului web.
 identity-description-active-blocked2 = { -brand-short-name } a blocat părți ale acestei pagini care nu sunt sigure.
@@ -671,7 +686,7 @@ urlbar-remote-control-notification-anchor2 =
 urlbar-permissions-granted =
     .tooltiptext = Ai acordat permisiuni suplimentare acestui site web.
 urlbar-switch-to-tab =
-    .value = Comută pe filă:
+    .value = Treci pe fila:
 # Used to indicate that a selected autocomplete entry is provided by an extension.
 urlbar-extension =
     .value = Extensie:
@@ -699,7 +714,7 @@ urlbar-result-action-search-in-private = Caută într-o fereastră privată
 #  $engine (String): the name of a search engine
 urlbar-result-action-search-w-engine = Caută pe { $engine }
 urlbar-result-action-sponsored = Sponsorizat
-urlbar-result-action-switch-tab = Comută la filă
+urlbar-result-action-switch-tab = Treci la filă
 urlbar-result-action-visit = Vizitează
 # "Switch to tab with container" is used when the target tab is located in a
 # different container.
@@ -797,6 +812,75 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · Sponsorizat
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = Obține date de pe bursă direct din bara de căutare
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = Afișează actualizări de piață și multe altele de la partenerii noștri când partajezi date despre interogările de căutare cu { -vendor-short-name }. <a data-l10n-name="learn-more-link">Află mai multe</a>
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Arată sugestii
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Nu acum
+urlbar-result-realtime-opt-in-dismiss = Respinge
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = Nu mai arăta aceste sugestii
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = Nu mai arăta sugestii de pe piețe
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = Îți mulțumim pentru feedback. Nu vei mai vedea sugestii de pe piețe.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = Îți mulțumim pentru feedback. Nu vei mai vedea aceste sugestii.
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown =
+    { $daysUntilStart ->
+        [one] { $name } · În { $daysUntilStart } zi
+        [few] { $name } · În { $daysUntilStart } zile
+       *[other] { $name } · În { $daysUntilStart } de zile
+    }
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range =
+    { $daysUntilStart ->
+        [one] { $name } · Începe în { $daysUntilStart } zi
+        [few] { $name } · Începe în { $daysUntilStart } zile
+       *[other] { $name } · Începe în { $daysUntilStart } de zile
+    }
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing =
+    { $daysUntilEnd ->
+        [one] { $name } · Se termină în { $daysUntilEnd } zi
+        [few] { $name } · Se termină în { $daysUntilEnd } zile
+       *[other] { $name } · Se termină în { $daysUntilEnd } de zile
+    }
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · Azi
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · Se termină azi
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -830,6 +914,8 @@ urlbar-searchmode-default =
 urlbar-searchmode-popup-description = De data asta caută cu:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Setări de căutare
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Nou
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -850,7 +936,7 @@ urlbar-result-action-search-tabs = Caută file
 urlbar-result-action-search-actions = Acțiuni de căutare
 # Label for a quickaction result used to switch to an open tab group.
 #  $group (String): the name of the tab group to switch to
-urlbar-result-action-switch-to-tabgroup = Comută pe { $group }
+urlbar-result-action-switch-to-tabgroup = Treci pe { $group }
 # Label for a quickaction result used to re-opan a saved tab group.
 #  $group (String): the name of the tab group to re-open
 urlbar-result-action-open-saved-tabgroup = Deschide { $group }
@@ -1104,7 +1190,7 @@ edit-popup-settings =
     .label = Gestionează setările ferestrelor pop-up…
     .accesskey = M
 picture-in-picture-hide-toggle =
-    .label = Ascunde comutatorul Picture-in-Picture
+    .label = Ascunde butonul de imagine-în-imagine
     .accesskey = H
 
 ## Since the default position for PiP controls does not change for RTL layout,
@@ -1136,8 +1222,8 @@ navbar-overflow =
 # Variables:
 #   $shortcut (String): keyboard shortcut to print the page
 navbar-print =
-    .label = Tipărește
-    .tooltiptext = Tipărește pagina… ({ $shortcut })
+    .label = Listează
+    .tooltiptext = Listează pagina… ({ $shortcut })
 navbar-home =
     .label = Pagină de start
     .tooltiptext = Pagina de start { -brand-short-name }
@@ -1156,6 +1242,10 @@ tabs-toolbar-new-tab =
 tabs-toolbar-list-all-tabs =
     .label = Listează toate filele
     .tooltiptext = Listează toate filele
+
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = Plasează aici fila de fixat
 
 ## Infobar shown at startup to suggest session-restore
 
@@ -1268,7 +1358,7 @@ popup-notification-addon-privatebrowsing-checkbox2 =
 # This string is similar to `webext-perms-description-data-long-technicalAndInteraction`
 # but it is used in the install prompt, and it needs an access key.
 popup-notification-addon-technical-and-interaction-checkbox =
-    .label = Partajează date tehnice și de interacțiune cu dezvoltatorul extensiei
+    .label = Să partajeze date tehnice și de interacțiune cu dezvoltatorul extensiei
     .accesskey = S
 
 ## Pop-up warning
@@ -1332,3 +1422,151 @@ onboarding-checklist-button-label = Finalizează configurarea
 onboarding-aw-finish-setup-button =
     .label = Finalizează configurarea
     .tooltiptext = Finalizează configurarea { -brand-short-name }
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = Protecția îmbunătățită împotriva urmăririi este activată
+trustpanel-etp-label-disabled = Protecția îmbunătățită împotriva urmăririi este dezactivată
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = Protecție îmbunătățită împotriva urmăririi: activată pentru { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = Protecție îmbunătățită împotriva urmăririi: dezactivată pentru { $host }
+trustpanel-etp-description-enabled = Dacă ceva pare defect pe acest site, încearcă să dezactivezi protecțiile.
+trustpanel-etp-description-disabled = { -brand-product-name } consideră că firmele ar trebui să te urmărească mai puțin. Blocăm cât mai multe elemente de urmărire posibil când activezi protecțiile.
+trustpanel-connection-label-secure = Conexiune securizată
+trustpanel-connection-label-insecure = Conexiune nesecurizată
+trustpanel-header-enabled = { -brand-product-name } este în gardă
+trustpanel-description-enabled = Ești protejat(ă). Dacă observăm ceva, te vom anunța.
+trustpanel-header-disabled = Ai dezactivat protecțiile
+trustpanel-description-disabled = { -brand-product-name } nu este în gardă. Îți sugerăm să reactivezi protecțiile.
+trustpanel-clear-cookies-button = Șterge cookie-urile și datele site-urilor
+trustpanel-privacy-link = Setări de confidențialitate
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = Șterge cookie-urile și datele site-ului pentru { $host }
+trustpanel-clear-cookies-description = Eliminarea cookie-urilor și a datelor site-urilor te poate deconecta de pe site-uri web și poate goli coșurile de cumpărături.
+trustpanel-clear-cookies-subview-button-clear = Șterge
+trustpanel-clear-cookies-subview-button-cancel = Anulează
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = Protecții de conexiune pentru { $host }
+trustpanel-connection-secure = Ești conectat(ă) în mod securizat la acest site.
+trustpanel-connection-not-secure = Nu ești conectat(ă) în mod securizat la acest site.
+trustpanel-siteinformation-morelink = Mai multe informații despre site
+trustpanel-blocker-see-all = Afișează tot
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = Protecții împotriva urmăririi pentru { $host }
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header =
+    { $count ->
+        [one] <span>{ $count }</span> element de urmărire blocat pe acest site
+        [few] <span>{ $count }</span> elemente de urmărire blocate pe acest site
+       *[other] <span>{ $count }</span> de elemente de urmărire blocate pe acest site
+    }
+trustpanel-blocker-description = { -brand-product-name } consideră că firmele ar trebui să te urmărească mai puțin. Așa că blocăm cât mai mult posibil.
+trustpanel-blocked-header = { -brand-product-name } a blocat aceste elemente pentru tine:
+trustpanel-tracking-header = { -brand-product-name } a permis aceste elemente ca să nu se defecteze site-urile:
+trustpanel-tracking-description = Fără elemente de urmărire, este posibil ca unele butoane, formulare și câmpuri de autentificare să nu funcționeze.
+trustpanel-insecure-section-header = Conexiunea nu este securizată
+trustpanel-insecure-description = Datele pe care le transmiți acestui site nu sunt criptate. Ar putea fi văzute, furate sau alterate.
+trustpanel-list-label-tracking-cookies =
+    { $count ->
+        [one] { $count } cookie de urmărire intersite-uri
+        [few] { $count } cookie-uri de urmărire intersite-uri
+       *[other] { $count } de cookie-uri de urmărire intersite-uri
+    }
+trustpanel-list-label-tracking-content = Conținut de urmărire
+trustpanel-list-label-fingerprinter =
+    { $count ->
+        [one] { $count } detector de amprente digitale
+        [few] { $count } detectoare de amprente digitale
+       *[other] { $count } de detectoare de amprente digitale
+    }
+trustpanel-list-label-social-tracking =
+    { $count ->
+        [one] { $count } element de urmărire de rețele sociale
+        [few] { $count } elemente de urmărire de rețele sociale
+       *[other] { $count } de elemente de urmărire de rețele sociale
+    }
+trustpanel-list-label-cryptominer =
+    { $count ->
+        [one] { $count } criptominer
+        [few] { $count } criptomineri
+       *[other] { $count } de criptomineri
+    }
+trustpanel-social-tracking-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } a blocat { $count } element de urmărire de rețele sociale
+        [few] { -brand-product-name } a blocat { $count } elemente de urmărire de rețele sociale
+       *[other] { -brand-product-name } a blocat { $count } de elemente de urmărire de rețele sociale
+    }
+trustpanel-social-tracking-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } a permis { $count } element de urmărire de rețele sociale
+        [few] { -brand-product-name } a permis { $count } elemente de urmărire de rețele sociale
+       *[other] { -brand-product-name } a permis { $count } de elemente de urmărire de rețele sociale
+    }
+trustpanel-social-tracking-tab-list-header = Aceste site-uri încearcă să te urmărească:
+trustpanel-tracking-cookies-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } a blocat { $count } cookie de urmărire intersite-uri
+        [few] { -brand-product-name } a blocat { $count } cookie-uri de urmărire intersite-uri
+       *[other] { -brand-product-name } a blocat { $count } de cookie-uri de urmărire intersite-uri
+    }
+trustpanel-tracking-cookies-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } a permis { $count } cookie de urmărire intersite-uri
+        [few] { -brand-product-name } a permis { $count } cookie-uri de urmărire intersite-uri
+       *[other] { -brand-product-name } a permis { $count } de cookie-uri de urmărire intersite-uri
+    }
+trustpanel-tracking-cookies-tab-list-header = Aceste site-uri încearcă să te urmărească:
+trustpanel-tracking-content-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } a blocat { $count } element de urmărire
+        [few] { -brand-product-name } a blocat { $count } elemente de urmărire
+       *[other] { -brand-product-name } a blocat { $count } de elemente de urmărire
+    }
+trustpanel-tracking-content-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } a permis { $count } element de urmărire
+        [few] { -brand-product-name } a permis { $count } elemente de urmărire
+       *[other] { -brand-product-name } a permis { $count } de elemente de urmărire
+    }
+trustpanel-tracking-content-tab-list-header = Aceste site-uri încearcă să te urmărească:
+trustpanel-fingerprinter-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } a blocat { $count } detector de amprente digitale
+        [few] { -brand-product-name } a blocat { $count } detectoare de amprente digitale
+       *[other] { -brand-product-name } a blocat { $count } de detectoare de amprente digitale
+    }
+trustpanel-fingerprinter-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } a permis { $count } detector de amprente digitale
+        [few] { -brand-product-name } a permis { $count } detectoare de amprente digitale
+       *[other] { -brand-product-name } a permis { $count } de detectoare de amprente digitale
+    }
+trustpanel-fingerprinter-list-header = Aceste site-uri încearcă să îți detecteze amprentele digitale:
+trustpanel-cryptominer-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } a blocat { $count } criptominer
+        [few] { -brand-product-name } a blocat { $count } criptomineri
+       *[other] { -brand-product-name } a blocat { $count } de criptomineri
+    }
+trustpanel-cryptominer-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } a permis { $count } criptominer
+        [few] { -brand-product-name } a permis { $count } criptomineri
+       *[other] { -brand-product-name } a permis { $count } de criptomineri
+    }
+trustpanel-cryptominer-tab-list-header = Aceste site-uri încearcă să criptomineze:

@@ -168,6 +168,26 @@ permissions-site-camera-disable-label =
     .label = Блакаваць новыя запыты на доступ да вашай камеры
 permissions-site-camera-disable-desc = Гэта не дазволіць вэб-сайтам, акрамя пералічаных вышэй, запытваць дазвол на доступ да вашай камеры. Блакаванне доступу да вашай камеры можа парушыць некаторыя функцыі сайта.
 
+## Site Permissions - Local host
+
+permissions-site-localhost-window =
+    .title = Налады - Праграмы і службы прылады
+    .style = { permissions-window2.style }
+permissions-site-localhost-desc = Гэтыя сайты запыталі доступ да праграм і службаў на гэтай прыладзе. Вы можаце дазволіць або забараніць сайтам рабіць гэта.
+permissions-site-localhost-disable-label =
+    .label = Блакаваць новыя запыты на доступ да праграм і службаў на гэтай прыладзе
+permissions-site-localhost-disable-desc = Гэта перашкодзіць любым сайтам, не пералічаным вышэй, запытваць доступ да праграм і службаў на гэтай прыладзе. Гэта можа парушыць некаторыя функцыі сайтаў.
+
+## Site Permissions - Local network
+
+permissions-site-local-network-window =
+    .title = Налады - Прылады лакальнай сеткі
+    .style = { permissions-window2.style }
+permissions-site-local-network-desc = Гэтыя сайты запыталі доступ да праграм і службаў на прыладах, падлучаных да вашай лакальнай сеткі ці Wi-Fi. Вы можаце дазволіць або забараніць сайтам рабіць гэта.
+permissions-site-local-network-disable-label =
+    .label = Блакаваць новыя запыты на доступ да праграм і службаў на прыладах, падлучаных да вашай лакальнай сеткі або Wi-Fi.
+permissions-site-local-network-disable-desc = Гэта перашкодзіць любым сайтам, не пералічаным вышэй, запытваць доступ да праграм і службаў на прыладах, падлучаных да вашай сеткі Wi-Fi ці лакальнай сеткі. Гэта можа парушыць некаторыя функцыі сайтаў.
+
 ## Site Permissions - Microphone
 
 permissions-site-microphone-window2 =

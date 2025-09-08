@@ -118,8 +118,8 @@ addon-confirm-install-unsigned-message =
 #   $addonCount (Number): the number of add-ons being installed (at least 2)
 addon-confirm-install-some-unsigned-message =
     { $addonCount ->
-        [few] Atenție: Acest site dorește să instaleze { $addonCount } suplimente în { -brand-short-name }, dintre care unele sunt neverificate. Continuă pe riscul tău.
-       *[other] Atenție: Acest site dorește să instaleze { $addonCount } de suplimente în { -brand-short-name }, dintre care unele sunt neverificate. Continuă pe pe riscul tău.
+        [few] Atenție: Acest site vrea să instaleze { $addonCount } suplimente în { -brand-short-name }, dintre care unele sunt neverificate. Continuă pe riscul tău.
+       *[other] Atenție: Acest site vrea să instaleze { $addonCount } de suplimente în { -brand-short-name }, dintre care unele sunt neverificate. Continuă pe pe riscul tău.
     }
 
 ## Add-on install errors
@@ -132,11 +132,13 @@ addon-install-error-corrupt-file = Suplimentul descărcat de pe acest site nu a 
 addon-install-error-file-access = { $addonName } nu a putut fi instalat deoarece { -brand-short-name } nu poate modifica fișierul necesar.
 addon-install-error-not-signed = { -brand-short-name } a împiedicat acest site să instaleze un supliment neverificat.
 addon-install-error-invalid-domain = Suplimentul { $addonName } nu poate fi instalat din această locație.
+addon-install-error-no-addon-name-file-access = Suplimentul nu a putut fi instalat deoarece { -brand-short-name } nu poate modifica fișierul necesar.
 addon-local-install-error-network-failure = Acest supliment nu a putut fi instalat din cauza unei erori la sistemul de fișiere.
 addon-local-install-error-incorrect-hash = Acest supliment nu a putut fi instalat deoarece nu se potrivește cu suplimentul { -brand-short-name } așteptat.
 addon-local-install-error-corrupt-file = Acest supliment nu a putut fi instalat deoarece pare să fie corupt.
 addon-local-install-error-file-access = { $addonName } nu a putut fi instalat deoarece { -brand-short-name } nu poate modifica fișierul necesar.
 addon-local-install-error-not-signed = Acest supliment nu a putut fi instalat deoarece nu a fost verificat.
+addon-local-install-no-addon-name-error-file-access = Suplimentul nu a putut fi instalat deoarece { -brand-short-name } nu poate modifica fișierul necesar.
 # Variables:
 #   $appVersion (String): the application version.
 addon-install-error-incompatible = { $addonName } nu a putut fi instalat deoarece nu este compatibil cu { -brand-short-name } { $appVersion }.

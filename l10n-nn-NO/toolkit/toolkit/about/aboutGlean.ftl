@@ -21,6 +21,7 @@ about-glean-category-manual-testing = Manuell testing
 about-glean-category-adhoc-testing = Ad hoc-testing
 about-glean-category-profiler = Bruk av profileringsverktøyet
 about-glean-category-about-data = Om data
+about-glean-category-metrics-table = Tabell over målingar
 about-glean-upload-enabled = Dataopplasting er aktivert.
 about-glean-upload-disabled = Dataopplasting er deaktivert.
 about-glean-upload-enabled-local = Dataopplasting er berre aktivert for sending til ein lokal server.
@@ -99,7 +100,7 @@ about-glean-adhoc-explanation =
 about-glean-adhoc-explanation2 =
     For meir <i>ad hoc</i>-testing,
     kan du også bestemme gjeldande verdi for eit bestemt instrument
-    ved å opne ein konsoll i utviklerverktøyet her på <code>about:glean</code>
+    ved å opne ein konsoll i utviklarverktøyet her på <code>about:glean</code>
     og bruke <code>testGetValue()</code> API som
     <code>Glean.metricCategory.metricName.testGetValue()</code>
     for eit analyseresultat kalla <code>metric.category.metric_name</code>.
@@ -138,6 +139,36 @@ about-glean-about-data-list-item-debug-ping-viewer =
 about-glean-about-data-list-item-firefox-profiler =
     For å registrere ein ytingsprofil og sjå alle registrerte målingar, bruk
     <a data-l10n-name="about-glean-firefox-profiler">{ -profiler-brand-name }</a>.
+about-glean-metrics-table-header = Alle målingar
+# This message refers to the category in which a given metric is recorded.
+about-glean-metrics-table-header-category = Kategori
+# This message refers to the name of a given metric.
+about-glean-metrics-table-header-name = Namn
+# This message refers to a given metric's metric type.
+about-glean-metrics-table-header-type = Type
+# This message refers to the underlying value of a given metric.
+about-glean-metrics-table-header-value = Verdi
+# This message refers to the UI action buttons for a given metric.
+about-glean-metrics-table-header-actions = Handlingar
+# Label displayed near an input field that can be used to filter metrics
+about-glean-label-for-filter-metrics = Filter
+# This message sits alongside an input field, further describing its purpose.
+# Category refers to the category in which a given metric is recorded.
+# Name refers to the name of a given metric.
+# Type refers to a given metric's metric type.
+# Value refers to the underlying value of a given metric.
+# "Simple type" refers to a value type that does not have deeply-nested data, such as a boolean, number, string, or list of strings.
+about-glean-description-for-filter-metrics = Dette vil filtrere tabellen nedanfor basert på kategori, namn, type og verdi (viss verdien er ein enkel type).
+about-glean-button-load-all = Last inn alle verdiar
+about-glean-button-load-value = Last inn
+# "Docs" is shorthand for "documentation"
+about-glean-button-dictionary-link = Dokumentasjon
+about-glean-button-watch = Overvak
+# Meaning "to stop watching"
+about-glean-button-unwatch = Fjern overvaking
+# Do not translate strings between <code> </code> tags.
+about-glean-labeled-metric-warning = Merkte målingar blir ikkje støtta i <code>about:glean</code>-visinga enno.
+about-glean-unknown-metric-type-warning = Ukjend målingstype.
 about-glean-about-data-explanation =
     For å sjå gjennom lista over innsamla data, sjå
     <a data-l10n-name="glean-dictionary-link">{ -glean-brand-name }-ordbok</a>.

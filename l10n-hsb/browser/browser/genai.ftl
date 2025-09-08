@@ -95,10 +95,18 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Tastowu skrótšenku chatoweho bota schować
-genai-menu-no-provider =
-    .label = KI chatbot so prašeć
 genai-menu-choose-chatbot =
     .label = Wubjerće chatbot KI
+genai-menu-ask-generic-2 =
+    .label = Chatbot KI so prašeć
+    .accesskey = C
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = { $provider } so prašeć
+    .accesskey = r
+genai-menu-no-provider-2 =
+    .label = KI chatbot so prašeć
+    .accesskey = K
 
 ## Chatbot header
 
@@ -122,6 +130,11 @@ genai-options-hide-shortcut =
     .label = Tastowu skrótšenku schować, hdyž so tekst wuběra
 genai-options-about-chatbot =
     .label = Wo chatbotach w { -brand-short-name }
+
+## Chatbot message
+
+genai-page-warning =
+    .message = Dokelž strona je dołha, je to dźělne zjeće.
 
 ## Chatbot footer
 
@@ -217,3 +230,44 @@ link-preview-reading-time =
         [few] { $range } mjeńšiny čitanskeho časa
        *[other] { $range } mjeńšin čitanskeho časa
     }
+# Error message displayed when a link preview cannot be generated
+link-preview-error-message = Njemóžemy přehlad za tutón wotkaz pokazać
+# Text for the link to visit the original URL when in error state
+link-preview-visit-link = Wotkaz wopytać
+# Error message when we can't generate key points (summary highlights or main ideas of page content) for a page
+link-preview-generation-error-missing-data = Njemóžemy klučowe dypki za tutu webstronu generěrować.
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = Něšto je so nimokuliło.
+# Text for the retry link when generation fails
+link-preview-generation-retry = Hišće raz spytać
+# Button that opens the Link Preview settings
+link-preview-settings-button =
+    .title = Nastajenja wotkazoweho přehlada
+link-preview-settings-enable =
+    .label = Wotkazowe přehlady zmóžnić
+    .description = Titul strony, wopisanje a wjace pokazać, hdyž zwjazanje wužiwać wužiwaće abo z prawej tastu na wotkaz klikaće.
+link-preview-settings-key-points =
+    .label = KI dowolić, spočatk strony čitać a klučowe dypki generěrować
+link-preview-settings-long-press =
+    .label = Zwjazanje: Klikńće a dźeržće wotkaz za 1 sekundu (dołhe tłóčenje)
+# Title that appears when user is shown the opt-in flow for link previews
+link-preview-optin-title = Z KI wjace pokazać?
+# Message that appears when user is shown the opt-in flow for link previews
+link-preview-optin-message = { -brand-short-name } KI wužiwa, zo by spočatk strony čitał a někotre klučowe dypki generěrował. Zo by so waša priwatnosć priorizěrowała, so to na wašim graće stawa.
+# Onboarding card title for long press
+link-preview-onboarding-title-long-press = Nowy: Klikńće a dźeržće wotkaz za přehlad
+# Onboarding card description for long press
+link-preview-onboarding-description-long-press = Pokazajće krótke wopisanje, čitanski čas a wjace, zo byšće rozsudźił, hač so wupłaći, wotkaz wočinić. Steji tež z prawym klikom k dispoziciji.
+# Header for the key points section
+link-preview-key-points-header = Klučowe dypki
+# Disclaimer for AI-generated key points
+link-preview-key-points-disclaimer = Klučowe dypki so přez KI generěruja a móža zmylki měć.
+# Progress message for the first-time setup
+# $progress (number) - The percentage value 1-100 indicating the progress of the setup.
+link-preview-setup = Spočatna konfiguracija • <strong>{ $progress }%</strong>
+# Message indicating faster performance after initial setup
+link-preview-setup-faster-next-time = Budźeće klučowe dypki přichodny raz spěšnišo widźeć.
+# Onboarding card See a preview button
+link-preview-onboarding-button = Přehlad pokazać
+# Onboarding card Close button
+link-preview-onboarding-close = Začinić

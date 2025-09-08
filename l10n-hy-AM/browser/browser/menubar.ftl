@@ -126,7 +126,7 @@ menu-view-customize-toolbar2 =
     .label = Հարմարեցնել Գործիքագոտին…
     .accesskey = C
 menu-view-sidebar =
-    .label = Կողային վահանակ
+    .label = Կողագոտի
     .accesskey = վ
 menu-view-bookmarks =
     .label = Էջանիշեր
@@ -134,8 +134,6 @@ menu-view-history-button =
     .label = Պատմություն
 menu-view-synced-tabs-sidebar =
     .label = Համաժամեցված ներդիրներ
-menu-view-megalist-sidebar =
-    .label = Գաղտնաբառեր
 menu-view-full-zoom =
     .label = Դիտափոխում
     .accesskey = Մ
@@ -251,6 +249,10 @@ menu-profiles-manage-profiles =
     .label = Կառավարել պրոֆիլները
 menu-profiles-new-profile =
     .label = Նոր պրոֆիլ
+# Variables:
+#  $profileName (String): the name of the users profile
+menu-profiles-current =
+    .label = { $profileName } (ընթացիկ)
 
 ## Tools Menu
 

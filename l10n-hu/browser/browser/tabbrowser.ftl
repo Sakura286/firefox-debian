@@ -162,8 +162,6 @@ tabbrowser-confirm-caretbrowsing-checkbox = Ne jelenjen meg többet ez a párbes
 
 ## Confirmation dialog for closing all duplicate tabs
 
-tabbrowser-confirm-close-duplicate-tabs-title = Figyelem!
-tabbrowser-confirm-close-duplicate-tabs-text = Az utolsó aktív lap nyitva marad
 tabbrowser-confirm-close-all-duplicate-tabs-title = Bezárja az ismétlődő lapokat?
 tabbrowser-confirm-close-all-duplicate-tabs-text =
     Az ebben az ablakban ismétlődő lapok bezárásra kerülnek.
@@ -202,7 +200,7 @@ tabbrowser-tab-audio-playing-description = Hang lejátszása
 # Variables:
 #   $tabCount (Number): The number of tabs in the current browser window. It will always be 2 at least.
 tabbrowser-ctrl-tab-list-all-tabs =
-    .label = Minden lap ({ $tabCount }) felsorolása
+    .label = Összes lap ({ $tabCount }) felsorolása
 
 ## Tab manager menu buttons
 ## Variables:
@@ -224,7 +222,9 @@ tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } – Jelenlegi ablak
 
-## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. Defaults to the value
+##                          of tab-group-name-default.
 
 tab-group-editor-title-create = Lapcsoport létrehozása
 tab-group-editor-title-edit = Lapcsoport kezelése
@@ -254,16 +254,14 @@ tab-group-editor-color-selector2-gray = Szürke
     .title = Szürke
 tab-group-editor-color-selector2-red = Vörös
     .title = Vörös
-# Variables:
-#  $tabGroupName (String): The name of the tab group. Defaults to the value
-#                          of tab-group-name-default.
 tab-group-description = { $tabGroupName } – lapcsoport
+tab-group-label-tooltip-collapsed = { $tabGroupName } – összecsukva
+tab-group-label-tooltip-expanded = { $tabGroupName } – kibontva
 tab-context-unnamed-group =
     .label = Névtelen csoport
 tab-group-name-default = Névtelen csoport
 
-## Variables:
-##  $tabCount (Number): the number of tabs that are affected by the action.
+##
 
 tab-context-move-tab-to-new-group =
     .label =
@@ -282,7 +280,7 @@ tab-context-move-tab-to-group =
         }
     .accesskey = c
 tab-context-move-tab-to-group-saved-groups =
-    .label = Zárt csoportok
+    .label = Bezárt csoportok
 tab-group-editor-action-new-tab =
     .label = Új lap a csoportban
 tab-group-editor-action-new-window =
@@ -308,6 +306,16 @@ tab-context-ungroup-tab =
            *[other] Eltávolítás a csoportokból
         }
     .accesskey = E
+# When a tab group containing the active tab is collapsed, the active tab
+# remains visible. An indicator appears at the end of the group showing the
+# number of remaining tabs that are hidden by the collapsed group,
+# e.g. "+2" for a group with 3 total tabs.
+tab-group-overflow-count = +{ $tabCount }
+tab-group-overflow-count-tooltip =
+    { $tabCount ->
+        [one] { $tabCount } további lap
+       *[other] { $tabCount } további lap
+    }
 
 ## Open/saved tab group context menu
 

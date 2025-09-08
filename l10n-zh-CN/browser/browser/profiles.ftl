@@ -45,6 +45,8 @@ avatar-selector-save-button =
     .label = 保存
 avatar-selector-upload-file = 上传文件
 avatar-selector-drag-file = 或拖放文件到此处
+avatar-selector-add-image = 添加图像
+avatar-selector-crop = 裁剪
 edit-profile-page-no-name = 为此配置文件命名，方便以后查找。可随时重命名。
 edit-profile-page-duplicate-name = 配置文件名称已被占用，请尝试使用其他名称。
 edit-profile-page-profile-saved = 已保存
@@ -93,6 +95,8 @@ profiles-light-theme = 明亮
 profiles-dark-theme = 深邃
 # The default system theme
 profiles-system-theme = 系统
+profiles-system-theme-title =
+    .title = 应用系统主题
 # This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-marigold-theme-2 = 万寿菊黄
 # This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
@@ -107,6 +111,38 @@ profiles-ocean-theme-2 = 海蓝
 profiles-terracotta-theme-2 = 砖红
 # This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-moss-theme-2 = 苔绿
+profiles-gray-theme = 灰色
+profiles-gray-theme-title =
+    .title = 应用灰色主题
+profiles-yellow-theme = 黄色
+profiles-yellow-theme-title =
+    .title = 应用黄色主题
+profiles-orange-theme = 橙色
+profiles-orange-theme-title =
+    .title = 应用橙色主题
+profiles-red-theme = 红色
+profiles-red-theme-title =
+    .title = 应用红色主题
+profiles-pink-theme = 粉色
+profiles-pink-theme-title =
+    .title = 应用粉色主题
+profiles-purple-theme = 紫色
+profiles-purple-theme-title =
+    .title = 应用紫色主题
+profiles-violet-theme = 菫色
+profiles-violet-theme-title =
+    .title = 应用菫色主题
+profiles-blue-theme = 蓝色
+profiles-blue-theme-title =
+    .title = 应用蓝色主题
+profiles-green-theme = 绿色
+profiles-green-theme-title =
+    .title = 应用绿色主题
+profiles-cyan-theme = 青色
+profiles-cyan-theme-title =
+    .title = 应用青色主题
+profiles-custom-theme-title =
+    .title = 应用自定义主题
 
 ## Alternative text for default profile icons
 
@@ -114,22 +150,109 @@ book-avatar-alt =
     .alt = 书本
 briefcase-avatar-alt =
     .alt = 公文包
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = 画布
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-alt =
+    .alt = 手工
 flower-avatar-alt =
     .alt = 花朵
+folder-avatar-alt =
+    .alt = 文件夹
+hammer-avatar-alt =
+    .alt = 锤子
 heart-avatar-alt =
     .alt = 爱心
+heart-rate-avatar-alt =
+    .alt = 心率
+history-avatar-alt =
+    .alt = 历史记录
+leaf-avatar-alt =
+    .alt = 叶子
+lightbulb-avatar-alt =
+    .alt = 灯泡
+makeup-avatar-alt =
+    .alt = 化妆
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = 信息
+musical-note-avatar-alt =
+    .alt = 音符
+palette-avatar-alt =
+    .alt = 调色板
+paw-print-avatar-alt =
+    .alt = 爪印
+plane-avatar-alt =
+    .alt = 飞机
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = 礼物
 shopping-avatar-alt =
     .alt = 购物车
+soccer-avatar-alt =
+    .alt = 足球
+sparkle-single-avatar-alt =
+    .alt = 星芒
 star-avatar-alt =
     .alt = 星星
+video-game-controller-avatar-alt =
+    .alt = 视频游戏控制器
 custom-avatar-alt =
     .alt = 自定义头像
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = 默认网站图标
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = 钻石
+barbell-avatar-alt =
+    .alt = 杠铃
+bike-avatar-alt =
+    .alt = 自行车
 
 ## Labels for default avatar icons
 
 book-avatar = 书本
 briefcase-avatar = 公文包
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = 画布
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar = 手工
+custom-avatar = 自定义图标
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = 默认网站图标
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = 钻石
 flower-avatar = 花朵
+folder-avatar = 文件夹
+hammer-avatar = 锤子
 heart-avatar = 爱心
+heart-rate-avatar = 心率
+history-avatar = 历史记录
+leaf-avatar = 叶子
+lightbulb-avatar = 灯泡
+makeup-avatar = 化妆
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = 信息
+musical-note-avatar = 音符
+palette-avatar = 调色板
+paw-print-avatar = 爪印
+plane-avatar = 飞机
+# Present refers to a gift box, not the current time period
+present-avatar = 礼物
 shopping-avatar = 购物车
+soccer-avatar = 足球
+sparkle-single-avatar = 星芒
 star-avatar = 星星
+video-game-controller-avatar = 视频游戏控制器
+custom-avatar-crop-back-button =
+    .aria-label = 返回
+custom-avatar-crop-view =
+    .aria-label = 图像裁剪视图
+custom-avatar-crop-area =
+    .aria-label = 调整裁剪区域
+custom-avatar-drag-handle =
+    .aria-label = 调整裁剪区域大小
+barbell-avatar = 杠铃
+bike-avatar = 自行车

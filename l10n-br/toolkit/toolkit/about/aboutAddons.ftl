@@ -461,14 +461,10 @@ details-notification-unsigned2 =
     .message = N'haller ket gwiriekaat arver { $name } e { -brand-short-name }. Kendalc'hit gant evezh.
 details-notification-unsigned-link = Muioc'h a ditouroù
 details-notification-blocked = Diweredekaet eo bet { $name } en abeg da gudennoù a-fet diogelroez pe stabilded.
-details-notification-blocked2 =
-    .message = Diweredekaet eo bet { $name } en abeg da gudennoù a-fet diogelroez pe stabilded.
 details-notification-blocked-link2 = Gwelet ar munudoù
 details-notification-softblocked-link2 = Gwelet ar munudoù
 details-notification-blocked-link = Muioc'h a ditouroù
 details-notification-softblocked = Anavezet eo { $name } evit degas kudennoù e-keñver diogelroez pe stabilded.
-details-notification-softblocked2 =
-    .message = Anavezet eo { $name } evit degas kudennoù e-keñver diogelroez pe stabilded.
 details-notification-softblocked-link = Muioc'h a ditouroù
 details-notification-gmp-pending = Staliet e vo { $name } a-benn nebeut.
 details-notification-gmp-pending2 =
@@ -482,10 +478,3 @@ plugins-openh264-name = Enboneger-ezvoneger Video OpenH264 pourchaset gant Cisco
 plugins-openh264-description = Ent emgefreek eo staliet an enlugellad-mañ gant Mozilla evit heuliañ despizadur WebRTC hag evit aotreañ galvadennoù WebRTC gant trevnadoù a hegerz ar bonez video H.264. Gweladennit http://www.openh264.org/ evit gwelet boneg tarzh ar bonez hag evit deskiñ hiroc'h diwar-benn e c'heflouerañ.
 plugins-widevine-name = Widevine Content Decryption Module pourchaset gant Google Inc.
 plugins-widevine-description = An enlugellad-mañ a ro an tu da lenn media enrineget a zouj ouzh erspizadur an enlugelladoù media enrineget. Ar media enrineget a zo arveret gant lec'hiennoù evit en em wareziñ ouzh eiladur danvez media paeus. Gweladennit https://www.w3.org/TR/encrypted-media/ evit kaout muioc'h a ditouroù war an enlugelladoù media enrineget.
-
-## Headings for the Permissions tab in `about:addons` when the data collection
-## feature is enabled.
-
-
-## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
-

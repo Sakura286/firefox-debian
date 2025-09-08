@@ -48,9 +48,6 @@ download-cert-view-cert =
     .label = Cjale
 download-cert-view-text = Esamine certificât CA
 
-## Client Authorization Ask dialog
-
-
 ## Client Authentication Ask dialog
 
 client-auth-window =
@@ -92,8 +89,6 @@ client-auth-cert-remember-always =
     .label = Par simpri
 client-auth-cert-remember-temporarily =
     .label = Par cheste session
-client-auth-cert-remember-box =
-    .label = Visiti di cheste decision
 
 ## Set password (p12) dialog
 

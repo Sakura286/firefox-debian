@@ -4,9 +4,6 @@
 
 do-not-track-description = ウェブサイトに “Do Not Track” 信号を送り、追跡されたくないことを知らせます。
 do-not-track-removal = “Do Not Track” 信号のサポートを終了します
-do-not-track-description2 =
-    .label = ウェブサイトに “Do Not Track” 要求を送る
-    .accesskey = d
 do-not-track-learn-more = 詳細情報
 do-not-track-option-default-content-blocking-known =
     .label = 既知のトラッカーをブロックする設定時のみ
@@ -256,10 +253,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = 選択した配色でウェブサイトの外観を上書きします。<a data-l10n-name="colors-link">配色の管理</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = 選択した配色でウェブサイトの外観を上書きします。
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = <a data-l10n-name="themes-link">アドオンとテーマ</a> で { -brand-short-name } のテーマを管理する
@@ -1255,8 +1248,13 @@ content-blocking-etp-standard-tcp-rollout-description = 包括的 Cookie 保護�
 content-blocking-etp-standard-tcp-rollout-learn-more = 詳細情報
 content-blocking-etp-standard-tcp-title = 包括的 Cookie 保護機能が含まれます。これまでで最も強力なプライバシー保護機能です
 content-blocking-warning-title = 注意！
+content-blocking-and-isolating-etp-warning-description-3 = この設定では、一部のウェブサイトでコンテンツが表示されないか正しく機能しない可能性があります。この設定の影響を受けることが知られているウェブサイトでは任意の例外を提供しています。ウェブサイトでの問題発生を軽減するため、これらのトラッカーを例外として許可してください。サイトが動作しない場合は、そのサイトでトラッキング防止をオフにし、すべてのコンテンツを読み込んでみてください。また、問題を報告していただければ、解決に役立てることができます。
 content-blocking-and-isolating-etp-warning-description-2 = この設定では、一部のウェブサイトが表示されないか正しく動作しない可能性があります。サイトが動作しない場合は、トラッキング防止機能をオフにして再読み込みするとよいでしょう。
 content-blocking-warning-learn-how = 詳細情報
+content-blocking-baseline-exceptions =
+    .label = ウェブサイトの動作不具合を避けるため { -brand-short-name } が自動的に必要な例外を追加することを許可する
+content-blocking-convenience-exceptions =
+    .label = また、小さな問題を解決するのに必要な例外だけを自動的に適用して便利な機能が利用できるようにする
 content-blocking-reload-description = これらの変更を適用するには、タブを再読み込みする必要があります。
 content-blocking-reload-tabs-button =
     .label = すべてのタブを再読み込み
@@ -1309,6 +1307,14 @@ tracking-manage-exceptions =
 permissions-header = 許可設定
 permissions-location = 位置情報
 permissions-location-settings =
+    .label = 設定...
+    .accesskey = t
+permissions-localhost = 端末のアプリとサービス
+permissions-localhost-settings =
+    .label = 設定...
+    .accesskey = t
+permissions-local-network = ローカルネットワークの端末
+permissions-local-network-settings =
     .label = 設定...
     .accesskey = t
 permissions-xr = VR デバイス
@@ -1404,8 +1410,6 @@ addon-recommendations-link = 詳細情報
 # or builds with no Telemetry support available.
 collection-health-report-disabled = このビルド設定ではヘルスレポートが無効化されています
 collection-backlogged-crash-reports-with-link = { -brand-short-name } があなたに代わって未送信のクラッシュレポートを送信することを許可する <a data-l10n-name="crash-reports-link">詳細情報</a>
-    .accesskey = c
-collection-backlogged-crash-reports = { -brand-short-name } があなたに代わって未送信のクラッシュレポートを送信することを許可する
     .accesskey = c
 privacy-segmentation-section-header = ブラウジング体験を向上させる新機能
 privacy-segmentation-section-description = より良いユーザー体験のために、あなたのデータを使用する機能を提案されたとき:

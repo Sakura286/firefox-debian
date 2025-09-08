@@ -44,7 +44,7 @@ neterror-load-error-try-again = Le sito pote esser temporarimente indisponibile 
 neterror-load-error-connection = Si tu non pote cargar alcun pagina, verifica le connexion de tu computator al rete.
 neterror-load-error-firewall = Si tu computator o rete es protegite per un firewall o proxy, assecura te que { -brand-short-name } es autorisate a acceder al Web.
 # This warning is only shown on macOS Sequoia and later (see bug 1929377)
-neterror-load-osx-permission = Si tu tenta cargar un pagina de rete local, verifica que a { -brand-short-name } ha essite concedite le permissos de Rete local in le macOS Privacy e le Parametros de securitate.
+neterror-load-osx-permission = Si tu tenta cargar un pagina de rete local, verifica que { -brand-short-name } dispone del permissiones de Rete local in le parametros de Privatessa e Securitate de macOS.
 neterror-http-error-page = Verifica que tu ha scribite le adresse del sito web correctemente.
 neterror-captive-portal = Tu debe aperir session in iste rete ante que tu pote acceder a internet.
 # Variables:
@@ -81,7 +81,6 @@ neterror-dns-not-found-trr-unknown-problem = Problema inexpectate.
 ##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
 
 neterror-dns-not-found-native-fallback-reason = { -brand-short-name } non pote proteger tu requesta pro le adresse de iste sito per nostre resolutor de DNS digne de fide. Ecce perque:
-neterror-dns-not-found-native-fallback-reason2 = { -brand-short-name } non pote proteger tu requesta pro le adresse de iste sito per nostre fornitor secur de DNS. Ecce perque:
 neterror-dns-not-found-native-fallback-heuristic = DNS super HTTPS ha essite disactivate sur tu rete.
 neterror-dns-not-found-native-fallback-not-confirmed2 = { -brand-short-name } non poteva connecter se a { $trrDomain }.
 

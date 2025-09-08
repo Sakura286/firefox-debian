@@ -48,9 +48,6 @@ download-cert-view-cert =
     .label = Shfaqje
 download-cert-view-text = Shqyrtoni dëshmi AD-je
 
-## Client Authorization Ask dialog
-
-
 ## Client Authentication Ask dialog
 
 client-auth-window =
@@ -92,8 +89,6 @@ client-auth-cert-remember-always =
     .label = Në mënyrë permanente
 client-auth-cert-remember-temporarily =
     .label = Për këtë sesion
-client-auth-cert-remember-box =
-    .label = Mbaje mend këtë vendim
 
 ## Set password (p12) dialog
 

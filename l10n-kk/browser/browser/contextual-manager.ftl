@@ -18,6 +18,7 @@ contextual-manager-passwords-command-import-from-browser = Басқа брауз
 contextual-manager-passwords-command-import = Файлдан импорттау…
 contextual-manager-passwords-command-export = Парольдерді экспорттау
 contextual-manager-passwords-command-remove-all = Барлық парольдерді өшіру
+contextual-manager-passwords-command-options = Опциялар
 contextual-manager-passwords-command-settings = Баптаулар
 contextual-manager-passwords-command-help = Көмек
 contextual-manager-passwords-os-auth-dialog-caption = { -brand-full-name }
@@ -65,6 +66,12 @@ contextual-manager-passwords-import-success-heading =
 #   $added (number) - Number of added passwords
 #   $modified (number) - Number of modified passwords
 contextual-manager-passwords-import-success-message = Жаңа: { $added }, Жаңартылды: { $modified }
+# Variables
+#   $added (number) - Number of added passwords
+#   $modified (number) - Number of modified passwords
+#   $no_change (number) - Number of duplicate passwords
+#   $error (number) - Number of invalid passwords
+contextual-manager-passwords-import-success-message-2 = Жаңа: { $added }, Жаңартылған: { $modified }, Қайталанған: { $no_change }, Қате: { $error }
 contextual-manager-passwords-import-detailed-report = Толық есепті қарау
 contextual-manager-passwords-import-success-button = Дайын
 contextual-manager-passwords-import-error-heading-and-message =
@@ -152,6 +159,10 @@ contextual-manager-passwords-password-already-exists-error-button = Пароль
 contextual-manager-passwords-update-password-success-heading =
     .heading = Пароль сақталды
 contextual-manager-passwords-update-password-success-button = Дайын
+contextual-manager-passwords-update-username-success-heading-3 =
+    .heading = Пайдаланушы аты сақталды
+contextual-manager-passwords-update-username-success-heading-2 =
+    .heading = Пайдаланушы аты қосылды
 contextual-manager-passwords-update-username-success-heading =
     .heading = Пайдаланушы аты сақталды
 # Message to confirm successful removal of a password/passwords.
@@ -206,12 +217,15 @@ contextual-manager-passwords-title = Парольдер
 
 contextual-manager-passwords-create-label =
     .label = Парольді қосу
+contextual-manager-passwords-update-label =
+    .label = Парольді жаңарту
 contextual-manager-passwords-edit-label =
     .label = Парольді түзету
 contextual-manager-passwords-remove-label =
     .title = Парольді өшіру
 contextual-manager-passwords-origin-tooltip = Осы сайтқа кіретін нақты адресті енгізіңіз.
 contextual-manager-passwords-username-tooltip = Жүйеге кіру үшін пайдаланатын пайдаланушы атын, эл. пошта адресі немесе тіркелгі нөмірін енгізіңіз.
+contextual-manager-passwords-password-tooltip-2 = Осы тіркелгіге кіру үшін парольді енгізіңіз.
 contextual-manager-passwords-password-tooltip = Осы тіркелгіге кіру үшін пайдаланылатын парольді енгізіңіз.
 
 ## Password Card
@@ -288,6 +302,7 @@ contextual-manager-hide-password-button =
 # The message displayed when the search text does not match any of the user's saved logins.
 contextual-manager-passwords-no-passwords-found-header =
     .heading = Парольдер табылмады
+contextual-manager-passwords-no-passwords-found-message-2 = Басқа терминді қолданып қайта іздеңіз.
 contextual-manager-passwords-no-passwords-found-message = Парольдер табылмады. Басқа терминді іздеп, әрекетті қайталаңыз.
 
 ## When the user has no saved passwords, we display the following messages to inform the user they can save
@@ -302,6 +317,8 @@ contextual-manager-passwords-no-passwords-message = Барлық парольд�
 contextual-manager-passwords-no-passwords-get-started-message = Бастау үшін оларды осында қосыңыз.
 # This string is displayed in a button. If the user clicks it, they will be taken to a form to create a new password.
 contextual-manager-passwords-add-manually = Қолмен қосу
+# This string encourages the user to save their passwords in Firefox (the "safe spot").
+contextual-manager-passwords-no-passwords-header-2 = Парольдеріңізді қауіпсіз жерде сақтаңыз
 
 ## When the user cancels a login that's currently being edited, we display a message to confirm whether
 ## or not the user wants to discard their current edits to the login.
@@ -318,3 +335,8 @@ contextual-manager-passwords-remove-all-passwords-checkbox =
         [one] Иә, парольді өшіру
        *[other] Иә, парольдерді өшіру
     }
+# This string informs the user they need to provide their primary password for FireFox to access their saved passwords in Firefox.
+contextual-manager-primary-password-reauth-header = Сақталған парольдерді көру үшін басты парольді енгізіңіз.
+# This string informs the user their primary password is used to authenticate and access their passwords
+contextual-manager-primary-password-reauth-button = Басты парольді енгізіңіз
+contextual-manager-primary-password-learn-more-link = Көбірек білу

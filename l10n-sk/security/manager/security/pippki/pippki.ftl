@@ -48,9 +48,6 @@ download-cert-view-cert =
     .label = Zobraziť
 download-cert-view-text = Preskúmať certifikát certifikačnej agentúry
 
-## Client Authorization Ask dialog
-
-
 ## Client Authentication Ask dialog
 
 client-auth-window =
@@ -92,8 +89,6 @@ client-auth-cert-remember-always =
     .label = Natrvalo
 client-auth-cert-remember-temporarily =
     .label = Pre túto reláciu
-client-auth-cert-remember-box =
-    .label = Zapamätať si toto rozhodnutie
 
 ## Set password (p12) dialog
 

@@ -5,6 +5,10 @@
 
 ### "FOG", "Glean", and "Glean SDK" should remain in English.
 
+-fog-brand-name = FOG
+-glean-brand-name = Glean
+glean-sdk-brand-name = SDK { -glean-brand-name }
+glean-debug-ping-viewer-brand-name = Vizualizator pinguri de depanare { -glean-brand-name }
 about-glean-page-title2 = Despre { -glean-brand-name }
 about-glean-header = Despre { -glean-brand-name }
 about-glean-interface-description =
@@ -17,6 +21,7 @@ about-glean-category-manual-testing = Testare manuală
 about-glean-category-adhoc-testing = Testare ad-hoc
 about-glean-category-profiler = Utilizarea profilerului
 about-glean-category-about-data = Despre date
+about-glean-category-metrics-table = Tabel de metrici
 about-glean-upload-enabled = Încărcarea de date este activată.
 about-glean-upload-disabled = Încărcarea de date este dezactivată.
 about-glean-upload-enabled-local = Încărcarea de date este activată numai pentru trimiterea către un server local.
@@ -85,3 +90,89 @@ about-glean-li-for-visit-gdpv =
     <a data-l10n-name="gdpv-tagged-pings-link">Intră pe pagina { glean-debug-ping-viewer-brand-name } pentru pinguri cu eticheta ta</a>.
     Nu ar trebui să dureze mai mult de câteva secunde de la apăsarea butonului și până la sosirea pingului.
     Uneori este posibil să dureze câteva minute bune.
+# Do not translate strings between <code> </code> tags.
+about-glean-adhoc-explanation =
+    Pentru mai multe teste <i>ad hoc</i>,
+    poți determina și valoarea curentă a unui element anumit de instrumentație
+    deschizând o consolă de instrumente de depanare aici pe <code>about:glean</code>
+    și folosind un API <code>testGetValue()</code>, cum ar fi
+    <code>Glean.metricCategory.metricName.testGetValue()</code>.
+# Do not translate strings between <code> </code> tags.
+about-glean-adhoc-explanation2 =
+    Pentru mai multe teste <i>ad hoc</i>,
+    poți determina și valoarea curentă a unui element anumit de instrumentație
+    deschizând o consolă de instrumente de depanare aici pe <code>about:glean</code>
+    și folosind un API <code>testGetValue()</code>, cum ar fi
+    <code>Glean.metricCategory.metricName.testGetValue()</code>
+    pentru o metrică denumită <code>metric.category.metric_name</code>.
+# Do not translate strings between <code> </code> tags.
+about-glean-adhoc-note =
+    De reținut că folosești API-ul Glean JS când utilizezi consola de instrumente de depanare.
+    Înseamnă că denumirea metricii și categoria metricii sunt formatate în
+    API-uri <code>camelCase</code>, nu Rust și C++.
+about-glean-profiler-explanation =
+    Pentru o imagine completă a tuturor metricilor înregistrate, poți folosi { -profiler-brand-name }.
+    Mai întâi trebuie <a data-l10n-name="firefox-profiler-link">să captezi un profil de performanță</a>.
+    După ce ai captat profilul, selectează <q>Marker Chart</q> și vezi markerele din <q>Telemetrie</q>.
+about-glean-profiler-explanation-profiler =
+    În profilul de performanță, poți vedea toate metricile colectate, când au fost
+    colectate și ce valori au fost colectate mai exact. Treci cu mouse-ul peste markerele individuale
+    ca să verifici dacă a fost colectată valoarea corectă și dacă colectarea a avut loc la momentul potrivit.
+controls-button-label-verbose = Aplică setările și trimite pingul
+about-glean-feedback-settings-only =
+    .message = Setări aplicate!
+about-glean-feedback-settings-and-ping =
+    .message = Setări aplicate și ping trimis!
+about-glean-about-data-header = Despre date
+about-glean-about-data-description =
+    Sunt câteva instrumente diferite pe care le poți folosi ca să vezi datele, în funcție de
+    ce cauți.
+about-glean-about-data-description-list-intro =
+    Vezi lista de mai jos pentru cazuri specifice
+    de utilizare pentru fiecare instrument:
+about-glean-about-data-list-item-dictionary =
+    Ca să răsfoiești prin lista de date colectate cu { -glean-brand-name } per aplicație, vezi
+    <a data-l10n-name="glean-dictionary-link">{ -glean-brand-name } Dicționarul</a>.
+about-glean-about-data-list-item-about-telemetry =
+    Ca să răsfoiești datele colectate prin telemetrie moștenită, vezi
+    <a data-l10n-name="about-telemetry-link">about:telemetry</a>.
+about-glean-about-data-list-item-debug-ping-viewer =
+    Ca să răsfoiești tagurile de depanare, să vezi pingurile întregi, să vezi un eveniment live în flux sau pentru
+    vizualizări metrice, vezi
+    <a data-l10n-name="glean-debug-ping-viewer">{ glean-debug-ping-viewer-brand-name }</a>.
+about-glean-about-data-list-item-firefox-profiler =
+    Ca să înregistrezi un profil de performanță și să vezi toate metricile înregistrate, folosește
+    <a data-l10n-name="about-glean-firefox-profiler">{ -profiler-brand-name }</a>.
+about-glean-metrics-table-header = Toate metricile
+# This message refers to the category in which a given metric is recorded.
+about-glean-metrics-table-header-category = Categorie
+# This message refers to the name of a given metric.
+about-glean-metrics-table-header-name = Denumire
+# This message refers to a given metric's metric type.
+about-glean-metrics-table-header-type = Tip
+# This message refers to the underlying value of a given metric.
+about-glean-metrics-table-header-value = Valoare
+# This message refers to the UI action buttons for a given metric.
+about-glean-metrics-table-header-actions = Acțiuni
+# Label displayed near an input field that can be used to filter metrics
+about-glean-label-for-filter-metrics = Filtru
+# This message sits alongside an input field, further describing its purpose.
+# Category refers to the category in which a given metric is recorded.
+# Name refers to the name of a given metric.
+# Type refers to a given metric's metric type.
+# Value refers to the underlying value of a given metric.
+# "Simple type" refers to a value type that does not have deeply-nested data, such as a boolean, number, string, or list of strings.
+about-glean-description-for-filter-metrics = Va filtra tabelul de mai jos după categorie, denumire, tip și valoare (dacă valoarea este de un tip simplu).
+about-glean-button-load-all = Încarcă toate valorile
+about-glean-button-load-value = Încarcă
+# "Docs" is shorthand for "documentation"
+about-glean-button-dictionary-link = Documente
+about-glean-button-watch = Monitorizează
+# Meaning "to stop watching"
+about-glean-button-unwatch = Oprește monitorizarea
+# Do not translate strings between <code> </code> tags.
+about-glean-labeled-metric-warning = Metricile etichetate încă nu sunt acceptate în vizualizarea <code>about:glean</code>
+about-glean-unknown-metric-type-warning = Tip necunoscut de metrică.
+about-glean-about-data-explanation =
+    Ca să răsfoiești lista de date colectate, vezi
+    <a data-l10n-name="glean-dictionary-link">{ -glean-brand-name } Dicționarul</a>.

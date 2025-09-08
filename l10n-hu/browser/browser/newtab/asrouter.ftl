@@ -59,7 +59,7 @@ cfr-doorhanger-extension-total-users =
        *[other] { $total } felhasználó
     }
 
-## Firefox Accounts Message
+## Mozilla Account messages
 
 cfr-doorhanger-bookmark-fxa-header = Szinkronizálja a könyvjelzőit mindenhol.
 cfr-doorhanger-bookmark-fxa-body = Nagyszerű találat! Ne maradjon könyvjelzők nélkül a mobileszközein sem. Kezdjen egy { -fxaccount-brand-name }kal.
@@ -68,6 +68,11 @@ cfr-doorhanger-bookmark-fxa-link-text = Könyvjelzők szinkronizálása most…
 cfr-doorhanger-bookmark-fxa-close-btn-tooltip =
     .aria-label = Bezárás gomb
     .title = Bezárás
+fxa-adoption-addresses-backup-title = Készítsen biztonsági mentést a mentett címekről
+fxa-adoption-addresses-backup-subtitle = Védje meg a mentett címeit azáltal, hogy titkosítva szinkronizálja azokat az eszközeire.
+fxa-adoption-credit-cards-backup-title = Készítsen biztonsági mentést a fizetési módokról
+fxa-adoption-credit-cards-backup-subtitle = Védje meg a fizetési módjait azáltal, hogy titkosítva szinkronizálja azokat az eszközeire.
+fxa-adoption-primary-button-label = Regisztráció
 
 ## Protections panel
 
@@ -311,6 +316,8 @@ fxa-menu-message-close-button =
     .title = Bezárás
     .aria-label = Bezárás
 fxa-menu-message-sign-up-button = Regisztráció
+fxa-menu-message-sign-in-button = Bejelentkezés
+fxa-menu-message-sync-button = Szinkronizálás indítása
 fxa-menu-message-sync-devices-primary-text = Szinkronizálja az összes eszközét
 fxa-menu-message-sync-devices-secondary-text = Azonnal kapja meg az adatait – mint a könyvjelzők és a jelszavak – mindenhol, ahol a { -brand-short-name }ot használja.
 fxa-menu-message-sync-devices-collapsed-text = Szinkronizálja az összes eszközét
@@ -343,3 +350,50 @@ multi-cta-fox-doodle-privacy-focused-subtitle =
        *[other] Tartsa egyetlen kattintásra a kedvenc adatvédelmi fókuszú böngészőjét. Állítsa be a { -brand-short-name }ot alapértelmezett böngészőnek a hivatkozások megnyitásához, és rögzítse a tálcára.
     }
 multi-cta-fox-doodle-msix-privacy-focused-subtitle = Tartsa egyetlen kattintásra a kedvenc adatvédelmi fókuszú böngészőjét. Állítsa be a { -brand-short-name }ot alapértelmezett böngészőnek a hivatkozások megnyitásához, és rögzítse a tálcára és a Start menübe.
+
+## Windows 10 EoS Sync messages group 1 spotlight
+
+windows-10-eos-sync-spotlight-title = Hamarosan frissít a Windows 10-ről?
+windows-10-eos-sync-spotlight-subtitle = Készítsen biztonsági mentést a jelszavairól és könyvjelzőiről, hogy készen álljon az ugrásra, bármilyen eszközre.
+windows-10-eos-sync-spotlight-primary-label = Biztonsági mentés a { -brand-short-name }ról
+
+## Windows 10 EoS Sync messages group 1 toast notification
+
+windows-10-eos-sync-toast-title = Windows 11-re frissít? Ne veszítse el könyvjelzőit és jelszavait.
+windows-10-eos-sync-toast-subtitle = Készítsen biztonsági mentést az adatairól, hogy a { -brand-short-name } bármikor használatra készen álljon, ezen a számítógépen vagy a következőn.
+windows-10-eos-sync-toast-primary-label = Kezdő lépések
+windows-10-eos-sync-toast-secondary-label = Figyelmeztetés később
+
+## Windows 10 EoS sync messages group 2 feature callouts
+
+windows-10-eos-challenger-pin-callout-subtitle = Rögzítse a { -brand-shorter-name } böngészőt a tálcán, hogy mindig ott legyen, ha szüksége van rá.
+windows-10-eos-challenger-sync-primary-button = Mentse le a { -brand-shorter-name } adatait
+windows-10-eos-challenger-pin-primary-button = A { -brand-shorter-name } kitűzése
+windows-10-eos-sync-callout-privacy-screen-1-title = A { -brand-product-name } blokkolja a kriptobányászokat, a közösségi média nyomkövetőit és az ujjlenyomat-készítőket.
+windows-10-eos-sync-callout-privacy-screen-2-subtitle = A { -brand-shorter-name } biztonsági mentésével könnyen magával viheti az adatait és az adatvédelmi beállításait.
+windows-10-eos-sync-callout-privacy-info-button = Nézze meg, mi lett blokkolva
+windows-10-eos-callout-addons-title = Próbálja ki a kiegészítőket: egyszerű frissítések, nagy hatások
+windows-10-eos-callout-addons-primary-button = Lássa a választásainkat
+windows-10-eos-sync-callout-addons-title = Ne veszítse el kiegészítőit, amikor Windows 10-ről frissít.
+windows-10-eos-sync-callout-addons-subtitle = Szinkronizáljon most, hogy a { -brand-product-name } kiegészítői mindig elérhetőek legyenek, még eszközváltás után is.
+windows-10-eos-sync-callout-next-button = Tovább
+windows-10-eos-sync-callout-get-started-button = Kezdő lépések
+
+## Windows 10 EoS Sync messages group 2 toast notification
+
+windows-10-eos-feature-toast-title = Megérkeztek a függőleges lapok és lapcsoportok!
+# In English, "dropped" is a colloquial form for released.
+windows-10-eos-feature-toast-subtitle = Népszerű kérésre, a { -brand-product-name } új funkciókat szállít, hogy a böngészése gördülékenyebb és fókuszáltabb legyen.
+windows-10-eos-feature-toast-whats-new-button = Újdonságok
+windows-10-eos-feature-toast-dismiss-button = Eltüntetés
+
+## ETP (Enhanced Tracking Protection) Strict exceptions infobar
+##
+## These strings are displayed in an infobar notification that appears when
+## Enhanced Tracking Protection's Strict mode is causing website functionality
+## issues. The infobar offers users the option to apply automatic exceptions
+## to fix common site breakage by unblocking essential elements.
+
+etp-strict-exceptions-infobar-learn-more = További tudnivalók
+etp-strict-exceptions-infobar-button = Javítások alkalmazása
+    .accesskey = J

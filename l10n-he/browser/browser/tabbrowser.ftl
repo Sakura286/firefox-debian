@@ -162,8 +162,6 @@ tabbrowser-confirm-caretbrowsing-checkbox = לא להציג תיבת דו־שי�
 
 ## Confirmation dialog for closing all duplicate tabs
 
-tabbrowser-confirm-close-duplicate-tabs-title = לתשומת לבך
-tabbrowser-confirm-close-duplicate-tabs-text = אנחנו נשאיר את הלשונית הפעילה האחרונה פתוחה
 tabbrowser-confirm-close-all-duplicate-tabs-title = לסגור לשוניות כפולות?
 tabbrowser-confirm-close-all-duplicate-tabs-text = נסגור כרטיסיות כפולות בחלון זה. הלשונית הפעילה האחרונה תישאר פתוחה.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = סגירת לשוניות
@@ -222,7 +220,9 @@ tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = ‏{ $tabGroupName } - חלון נוכחי
 
-## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. Defaults to the value
+##                          of tab-group-name-default.
 
 tab-group-editor-title-create = יצירת קבוצת לשוניות
 tab-group-editor-title-edit = ניהול קבוצת לשוניות
@@ -252,16 +252,14 @@ tab-group-editor-color-selector2-gray = אפור
     .title = אפור
 tab-group-editor-color-selector2-red = אדום
     .title = אדום
-# Variables:
-#  $tabGroupName (String): The name of the tab group. Defaults to the value
-#                          of tab-group-name-default.
 tab-group-description = ‏{ $tabGroupName } - קבוצת לשוניות
+tab-group-label-tooltip-collapsed = ‏{ $tabGroupName } - מכווץ
+tab-group-label-tooltip-expanded = ‏{ $tabGroupName } - מורחב
 tab-context-unnamed-group =
     .label = קבוצה ללא שם
 tab-group-name-default = קבוצה ללא שם
 
-## Variables:
-##  $tabCount (Number): the number of tabs that are affected by the action.
+##
 
 tab-context-move-tab-to-new-group =
     .label =
@@ -303,6 +301,16 @@ tab-context-ungroup-tab =
            *[other] הסרה מהקבוצות
         }
     .accesskey = ה
+# When a tab group containing the active tab is collapsed, the active tab
+# remains visible. An indicator appears at the end of the group showing the
+# number of remaining tabs that are hidden by the collapsed group,
+# e.g. "+2" for a group with 3 total tabs.
+tab-group-overflow-count = +{ $tabCount }
+tab-group-overflow-count-tooltip =
+    { $tabCount ->
+        [one] עוד לשונית אחת
+       *[other] עוד { $tabCount } לשוניות
+    }
 
 ## Open/saved tab group context menu
 

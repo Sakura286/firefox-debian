@@ -454,7 +454,10 @@ available-updates-heading = Ñembohekopyahu eiporukuaáva
 recent-updates-heading = Mohekopyahu ramoveguáva
 release-notes-loading = Henyhẽhína…
 release-notes-error = Rombyasy, hákatu oiko jejavy henyhẽnguévo jehaipy rehegua.
+addon-permissions-heading = Ñemoneĩ
 addon-permissions-empty2 = Ko moĩmbaha noikotevẽi ñemoneĩre.
+addon-permissions-required-label = Tekotevẽva:
+addon-permissions-optional-label = Poravokuaáva:
 addon-permissions-empty = Ko jepysokue noikotevẽi ñemoneĩ
 addon-permissions-required = Ñemoneĩ tekotevẽva tembiapoite ha’etévape g̃uarã:
 addon-permissions-optional = Ñemoneĩ potapýva tembiapoite jopoiguápe g̃uarã:
@@ -513,8 +516,6 @@ details-notification-hard-blocked-other =
     .message = Ko moĩmbaha ojejokóma omomarã haguére Mozilla porureko ha upévare ojeipe’áma.
 details-notification-unsigned-link = Maranduve
 details-notification-blocked = { $name } oñemongéma oguereko rupi apañuái tekorosãrã térã tekopytápe.
-details-notification-blocked2 =
-    .message = { $name } oñemongéma oguereko rupi apañuái tekorosãrã térã tekopytápe.
 details-notification-blocked-link2 = Mba’emimi jehechauka
 details-notification-soft-blocked-extension-disabled =
     .message = Ko jepysokue ojejokóma omomarãre Mozilla porureko ha upévare ojeipe’áma. Ikatu emyandy jey, hákatu iñapañuaikuaa.
@@ -527,8 +528,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Mba’emimi jehechauka
 details-notification-blocked-link = Maranduve
 details-notification-softblocked = Ojeikuaa { $name } omoapañuaiha tekorosã térã tekoporã.
-details-notification-softblocked2 =
-    .message = Ojeikuaa { $name } omoapañuaiha tekorosã térã tekoporã.
 details-notification-softblocked-link = Maranduve
 details-notification-gmp-pending = { $name } oñemohendáta sapy’aitépe.
 details-notification-gmp-pending2 =
@@ -554,6 +553,10 @@ permissions-data-addon-button = Ñemoneĩ ha mba’ekuaarã
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = Oiporúva pe jepysokue { $extensionName }
+addon-permissions-data-collection-heading = Mba’ekuaarã ñembyaty
+addon-permissions-data-collection-empty = Pe mboguatahára he’i ko jepysokue noikotevẽiha mba’ekuaarã ñembyaty.
+addon-data-collection-provided = Marandu ome’ẽva jepysokue mboguatahára
+addon-data-collection-learnmore = Eikuaave mba’ekuaarã ñembyaty rehegua
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 

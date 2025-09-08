@@ -54,9 +54,6 @@ mr1-onboarding-import-primary-button-label-attribution = استورِد من { $
 mr1-onboarding-theme-header = طوّعه كما ترغب
 mr1-onboarding-theme-subtitle = خصّص { -brand-short-name } باستعمال سمة.
 mr1-onboarding-theme-secondary-button-label = ليس الآن
-newtab-wallpaper-onboarding-title = جرب دفقة من الألوان
-newtab-wallpaper-onboarding-subtitle = اختر خلفية الشاشة لإضفاء مظهر مُنعش على لسان جديد.
-newtab-wallpaper-onboarding-primary-button-label = عيّن خلفية
 # System theme uses operating system color settings
 mr1-onboarding-theme-label-system = سمة النظام
 mr1-onboarding-theme-label-light = فاتحة
@@ -337,6 +334,8 @@ onboarding-new-user-survey-familiarity-based-option-4 = لقد استخدمته 
 
 ## UI strings for the sidebar and vertical tabs
 
+# Setup screen for vertical tabs - "Switch it up" refers to switching between horizontal and vertical tabs.
+onboarding-new-tabs-subtitle = غيّرها متى شئت من إعدادات الشريط الجانبي.
 # Setup screen for vertical tabs - too many tabs variation
 onboarding-many-tabs-title = ألسنتك، بأسلوبك
 # Setup screen for vertical tabs - subtitle for too many tabs variation

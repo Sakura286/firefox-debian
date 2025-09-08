@@ -7,10 +7,6 @@ search-header =
     .placeholder = Szukej na addons.mozilla.org
     .searchbuttonlabel = Szukej
 
-## Variables
-##   $domain - Domain name where add-ons are available (e.g. addons.mozilla.org)
-
-
 ##
 
 list-empty-installed =
@@ -361,10 +357,6 @@ addon-detail-private-browsing-help = Jak dosz zgoda, to rozszyrzynie bydzie mie�
 addon-detail-private-browsing-allow = Przizwōl
 addon-detail-private-browsing-disallow = Niy zwolej
 
-## "sites with restrictions" (internally called "quarantined") are special domains
-## where add-ons are normally blocked for security reasons.
-
-
 ## This is the tooltip text for the recommended badges for an extension in about:addons. The
 ## badge is a small icon displayed next to an extension when it is recommended on AMO.
 
@@ -421,12 +413,8 @@ details-notification-unsigned2 =
     .message = Niy szło zweryfikować rozszyrzynio { $name } do użycio w aplikacyji { -brand-short-name }. Używej go pozornie.
 details-notification-unsigned-link = Wiyncyj informacyji
 details-notification-blocked = Rozszyrzynie { $name } je zastawiōne skuli problymōw z bezpieczyństwym abo stabilnościōm.
-details-notification-blocked2 =
-    .message = Rozszyrzynie { $name } je zastawiōne skuli problymōw z bezpieczyństwym abo stabilnościōm.
 details-notification-blocked-link = Wiyncyj informacyji
 details-notification-softblocked = Wiadōmo, iże skuli rozszyrzynio { $name } sōm problymy z bezpieczyństwym abo stabilnościōm.
-details-notification-softblocked2 =
-    .message = Wiadōmo, iże skuli rozszyrzynio { $name } sōm problymy z bezpieczyństwym abo stabilnościōm.
 details-notification-softblocked-link = Wiyncyj informacyji
 details-notification-gmp-pending = Rozszyrzynie { $name } chned bydzie zainstalowane.
 details-notification-gmp-pending2 =
@@ -440,10 +428,3 @@ plugins-openh264-name = OpenH264 Video Codec ôd Cisco Systems, Inc.
 plugins-openh264-description = Te rozszyrzynie je autōmatycznie insztalowane ôd Mozille, coby sie przipasować do specyfikacyje WebRTC i coby dać WebRTC łōnczyć sie z maszinami, co potrzebujōm video kodeka H.264. Nawiydź strōna https://www.openh264.org/, coby ôboczyć zdrzōdłowy kod kodeka i przewiedzieć sie wiyncyj ô tyj implemyntacyji.
 plugins-widevine-name = Widevine Content Decryption Module ôd Google Inc.
 plugins-widevine-description = Te rozszyrzynie dowo puszczać zaszyfrowane mydia we zgodzie ze specyfikacyjōm Encrypted Media Extensions. Zaszyfrowane mydia porzōnd sōm używane ôd strōn, coby sie brōnić przed kopiowaniym mydiowyj zawartości. Nawiydź stōna https://www.w3.org/TR/encrypted-media/, coby przewiedzieć sie wiyncyj ô Encrypted Media Extensions.
-
-## Headings for the Permissions tab in `about:addons` when the data collection
-## feature is enabled.
-
-
-## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
-

@@ -48,9 +48,6 @@ download-cert-view-cert =
     .label = Перегляд
 download-cert-view-text = Перевірити сертифікат центру
 
-## Client Authorization Ask dialog
-
-
 ## Client Authentication Ask dialog
 
 client-auth-window =
@@ -92,8 +89,6 @@ client-auth-cert-remember-always =
     .label = Постійно
 client-auth-cert-remember-temporarily =
     .label = Для цього сеансу
-client-auth-cert-remember-box =
-    .label = Запам'ятати це рішення
 
 ## Set password (p12) dialog
 

@@ -89,10 +89,18 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Пинҳон кардани миёнбури чат-бот
-genai-menu-no-provider =
-    .label = Аз чат-боти зеҳни сунъӣ «AI» пурсед
 genai-menu-choose-chatbot =
     .label = Интихоби чат-боти зеҳни сунъӣ «AI»
+genai-menu-ask-generic-2 =
+    .label = Аз чат-боти зеҳни сунъӣ «AI» пурсед
+    .accesskey = А
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = Аз «{ $provider }» пурсед
+    .accesskey = А
+genai-menu-no-provider-2 =
+    .label = Аз чат-боти зеҳни сунъӣ «AI» пурсед
+    .accesskey = А
 
 ## Chatbot header
 
@@ -116,6 +124,11 @@ genai-options-hide-shortcut =
     .label = Пинҳон кардани миёнбур ҳангоми интихоби матн
 genai-options-about-chatbot =
     .label = Дар бораи чат-ботҳои зеҳни сунъӣ «AI» дар «{ -brand-short-name }»
+
+## Chatbot message
+
+genai-page-warning =
+    .message = Азбаски саҳифа дароз аст, ин хулоса қисман бароварда шуд.
 
 ## Chatbot footer
 
@@ -209,3 +222,44 @@ link-preview-reading-time =
         [one] { $range } дақиқаи вақти хониш
        *[other] { $range } дақиқаи вақти хониш
     }
+# Error message displayed when a link preview cannot be generated
+link-preview-error-message = Мо ин пайвандро пешнамоиш карда наметавонем
+# Text for the link to visit the original URL when in error state
+link-preview-visit-link = Кушодани пайванд
+# Error message when we can't generate key points (summary highlights or main ideas of page content) for a page
+link-preview-generation-error-missing-data = Мо барои ин саҳифаи веб нуқтаҳои асосиро эҷод карда наметавонем.
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = Чизе нодуруст иҷро шуд.
+# Text for the retry link when generation fails
+link-preview-generation-retry = Аз нав кӯшиш кардан
+# Button that opens the Link Preview settings
+link-preview-settings-button =
+    .title = Танзимоти пешнамоиши пайванд
+link-preview-settings-enable =
+    .label = Фаъол кардани пешнамоиши пайвандҳо
+    .description = Вақте ки шумо аз миёнбур истифода мебаред ё ба пайванд бо тугмаи рости муш зер мекунед, шумо метавонед сарлавҳаи саҳифа, тавсиф ва маълумоти дигареро бинед.
+link-preview-settings-key-points =
+    .label = Ба зеҳни сунъӣ «AI» иҷозат диҳед, то тавнад матни аввали саҳифаро хонад ва нуқтаҳои асосиро эҷод кунад
+link-preview-settings-long-press =
+    .label = Миёнбур: Пайвандро ба муддати 1 сония зер карда, доред (пахши дароз)
+# Title that appears when user is shown the opt-in flow for link previews
+link-preview-optin-title = Ба воситаи зеҳни сунъӣ «AI» маълумоти боз ҳам бештарро мебинед?
+# Message that appears when user is shown the opt-in flow for link previews
+link-preview-optin-message = Браузери «{ -brand-short-name }» барои хондани матни аввали саҳифа ва эҷод кардани баъзе нуқтаҳои асосӣ аз зеҳни сунъӣ «AI» истифода мебарад. Барои ҳифз кардани махфияти шумо, ин амал дар ҳудуди дастгоҳи шумо иҷро карда мешавад.
+# Onboarding card title for long press
+link-preview-onboarding-title-long-press = Нав: Барои пешнамоиш кардани ҳар гуна пайванд, онро зер карда, доред
+# Onboarding card description for long press
+link-preview-onboarding-description-long-press = Тавсифи мухтасар, вақти хониш ва маълумоти иловагиро бинед ва пас худатон қарор диҳед, агар кушодани ин пайванд сазовори таваҷҷуҳ бошад. Инчунин, ин амал бо зер кардани тугмаи рости муш дастрас аст.
+# Header for the key points section
+link-preview-key-points-header = Нуқтаҳои асосӣ
+# Disclaimer for AI-generated key points
+link-preview-key-points-disclaimer = Нуқтаҳои асосӣ ба воситаи зеҳни сунъӣ «AI» эҷод карда шудаанд ва метавонанд хатоҳоро дар бар гиранд.
+# Progress message for the first-time setup
+# $progress (number) - The percentage value 1-100 indicating the progress of the setup.
+link-preview-setup = Танзими бори аввал • <strong>{ $progress }%</strong>
+# Message indicating faster performance after initial setup
+link-preview-setup-faster-next-time = Дафъаи оянда шумо метавонед нуктаҳои асосиро зудтар бинед.
+# Onboarding card See a preview button
+link-preview-onboarding-button = Дидани пешнамоиш
+# Onboarding card Close button
+link-preview-onboarding-close = Пӯшидан

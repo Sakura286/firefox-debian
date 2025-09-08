@@ -134,8 +134,6 @@ tabbrowser-confirm-caretbrowsing-checkbox = Không hiện lại hộp thoại n�
 
 ## Confirmation dialog for closing all duplicate tabs
 
-tabbrowser-confirm-close-duplicate-tabs-title = Hãy cân nhắc
-tabbrowser-confirm-close-duplicate-tabs-text = Chúng tôi sẽ giữ thẻ hoạt động lần cuối
 tabbrowser-confirm-close-all-duplicate-tabs-title = Đóng các thẻ trùng?
 tabbrowser-confirm-close-all-duplicate-tabs-text =
     Chúng tôi sẽ đóng các thẻ trùng lặp trong cửa sổ này.Thẻ hoạt động
@@ -196,7 +194,9 @@ tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Cửa sổ hiện tại
 
-## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. Defaults to the value
+##                          of tab-group-name-default.
 
 tab-group-editor-title-create = Tạo nhóm thẻ
 tab-group-editor-title-edit = Quản lý nhóm thẻ
@@ -226,16 +226,14 @@ tab-group-editor-color-selector2-gray = Xám
     .title = Xám
 tab-group-editor-color-selector2-red = Đỏ
     .title = Đỏ
-# Variables:
-#  $tabGroupName (String): The name of the tab group. Defaults to the value
-#                          of tab-group-name-default.
 tab-group-description = { $tabGroupName } — Nhóm thẻ
+tab-group-label-tooltip-collapsed = { $tabGroupName } — Đã thu gọn
+tab-group-label-tooltip-expanded = { $tabGroupName } — Đã mở rộng
 tab-context-unnamed-group =
     .label = Nhóm không tên
 tab-group-name-default = Nhóm chưa có tên
 
-## Variables:
-##  $tabCount (Number): the number of tabs that are affected by the action.
+##
 
 tab-context-move-tab-to-new-group =
     .label =
@@ -277,6 +275,12 @@ tab-context-ungroup-tab =
            *[other] Xoá khỏi các nhóm
         }
     .accesskey = R
+# When a tab group containing the active tab is collapsed, the active tab
+# remains visible. An indicator appears at the end of the group showing the
+# number of remaining tabs that are hidden by the collapsed group,
+# e.g. "+2" for a group with 3 total tabs.
+tab-group-overflow-count = +{ $tabCount }
+tab-group-overflow-count-tooltip = { $tabCount } thẻ khác
 
 ## Open/saved tab group context menu
 

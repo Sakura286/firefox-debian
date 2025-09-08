@@ -188,8 +188,6 @@ tabbrowser-confirm-caretbrowsing-checkbox = Tutón dialogowy kašćik wjace njep
 
 ## Confirmation dialog for closing all duplicate tabs
 
-tabbrowser-confirm-close-duplicate-tabs-title = Kedźbu
-tabbrowser-confirm-close-duplicate-tabs-text = Wostajimy posledni aktiwny rajtark wočinjeny
 tabbrowser-confirm-close-all-duplicate-tabs-title = Dwójne rajtarki začinić?
 tabbrowser-confirm-close-all-duplicate-tabs-text =
     Začinimy dwójne rajtarki w tutym woknje. Posledni aktiwny
@@ -256,7 +254,9 @@ tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } – Aktualne wokno
 
-## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. Defaults to the value
+##                          of tab-group-name-default.
 
 tab-group-editor-title-create = Skupinu rajtarkow wutworić
 tab-group-editor-title-edit = Skupinu rajtarkow rjadować
@@ -286,16 +286,14 @@ tab-group-editor-color-selector2-gray = Šěry
     .title = Šěry
 tab-group-editor-color-selector2-red = Čerwjeny
     .title = Čerwjeny
-# Variables:
-#  $tabGroupName (String): The name of the tab group. Defaults to the value
-#                          of tab-group-name-default.
 tab-group-description = { $tabGroupName } – skupina rajtarkow
+tab-group-label-tooltip-collapsed = { $tabGroupName } – schowany
+tab-group-label-tooltip-expanded = { $tabGroupName } – pokazany
 tab-context-unnamed-group =
     .label = Skupina bjez mjena
 tab-group-name-default = Skupina bjez mjena
 
-## Variables:
-##  $tabCount (Number): the number of tabs that are affected by the action.
+##
 
 tab-context-move-tab-to-new-group =
     .label =
@@ -346,6 +344,18 @@ tab-context-ungroup-tab =
            *[other] Z { $groupCount } skupinow wotstronić
         }
     .accesskey = t
+# When a tab group containing the active tab is collapsed, the active tab
+# remains visible. An indicator appears at the end of the group showing the
+# number of remaining tabs that are hidden by the collapsed group,
+# e.g. "+2" for a group with 3 total tabs.
+tab-group-overflow-count = +{ $tabCount }
+tab-group-overflow-count-tooltip =
+    { $tabCount ->
+        [one] { $tabCount } dalši rajtark
+        [two] { $tabCount } dalšej rajtarkaj
+        [few] { $tabCount } dalše rajtarki
+       *[other] { $tabCount } dalšich rajtarkow
+    }
 
 ## Open/saved tab group context menu
 

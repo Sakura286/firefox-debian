@@ -20,6 +20,7 @@ about-glean-category-manual-testing = Manuel test
 about-glean-category-adhoc-testing = Ad hoc test
 about-glean-category-profiler = Profilleyiciyi kullanma
 about-glean-category-about-data = Veriler hakkında
+about-glean-category-metrics-table = Ölçüm tablosu
 about-glean-upload-enabled = Veri yükleme etkin.
 about-glean-upload-disabled = Veri yükleme devre dışı.
 about-glean-upload-enabled-local = Veri yükleme yalnızca yerel bir sunucuya göndermek üzere etkin.
@@ -77,13 +78,15 @@ about-glean-label-for-log-pings =
 #   $debug-tag (String): The user-set value of the debug tag input on this page. Like "about-glean-kV"
 # An in-line button labeled "Apply settings and submit ping" precedes this string.
 about-glean-label-for-controls-submit =
-    Önceki düğmeye basarak tüm { -glean-brand-name } ping’lerini kendi etiketinizle işaretleyebilir ve seçili ping’i gönderebilirsiniz.
+    Yandaki düğmeye basarak tüm { -glean-brand-name } ping’lerini kendi etiketinizle işaretleyebilir ve seçili ping’i gönderebilirsiniz.
     (Bundan sonra uygulamayı yeniden başlatana kadar gönderilen tüm ping’ler <code>{ $debug-tag }</code> etiketiyle işaretlenecektir.)
 about-glean-li-for-visit-gdpv =
     <a data-l10n-name="gdpv-tagged-pings-link">Etiketinizle gönderilen ping’leri görmek için { glean-debug-ping-viewer-brand-name } sayfasını ziyaret edin</a>.
     Düğmeye bastıktan sonra ping’inizin ulaşması genellikle birkaç saniye sürer ama bazen birkaç dakikayı bulabilir.
 # Do not translate strings between <code> </code> tags.
 about-glean-adhoc-explanation = Daha fazla <i>ad hoc</i> test için <code>about:glean</code> sayfasında geliştirici araçları konsolunu açıp <code>testGetValue()</code> API’sini <code>Glean.metricCategory.metricName.testGetValue()</code> örneğindeki gibi kullanarak belirli bir enstrümantasyonun geçerli değerini de belirleyebilirsiniz.
+# Do not translate strings between <code> </code> tags.
+about-glean-adhoc-explanation2 = Daha fazla <i>ad hoc</i> test için <code>about:glean</code> sayfasında geliştirici araçları konsolunu açıp <code>testGetValue()</code> API’sini kullanarak belirli bir enstrümantasyonun geçerli değerini de belirleyebilirsiniz. Örneğin <code>metric.category.metric_name</code> adında bir metrik için <code>Glean.metricCategory.metricName.testGetValue()</code> şeklinde kullanabilirsiniz.
 # Do not translate strings between <code> </code> tags.
 about-glean-adhoc-note =
     Geliştirici araçları konsolunda Glean JS API’sinin çalıştığını unutmayın.
@@ -92,7 +95,7 @@ about-glean-adhoc-note =
 about-glean-profiler-explanation =
     Kaydedilen tüm ölçümlerin tam görünümünü görmek için { -profiler-brand-name }’ı kullanabilirsiniz.
     Öncelikle <a data-l10n-name="firefox-profiler-link">bir performans profili kaydetmeniz</a> gerekir.
-    Profili kaydettikten sonra <q>İşaret Grafiği’ni</q> seçip <q>Telemetri</q> altındaki işaretçilere bakın.
+    Profili kaydettikten sonra <q>İşaret Grafiği</q>ni seçip <q>Telemetri</q> altındaki işaretçilere bakın.
 about-glean-profiler-explanation-profiler =
     Performans profilinde, toplanan tüm ölçümleri, ne zaman toplandıklarını ve tam olarak
     hangi değerlerin toplandığını görebilirsiniz. Fareyle tek tek işaretçilerin üzerine gelerek doğru değerin
@@ -122,4 +125,34 @@ about-glean-about-data-list-item-debug-ping-viewer =
 about-glean-about-data-list-item-firefox-profiler =
     Performans profili kaydetmek ve kaydedilen tüm ölçümleri görmek için lütfen
     <a data-l10n-name="about-glean-firefox-profiler">{ -profiler-brand-name }</a>’ı kullanın.
+about-glean-metrics-table-header = Tüm ölçümler
+# This message refers to the category in which a given metric is recorded.
+about-glean-metrics-table-header-category = Kategori
+# This message refers to the name of a given metric.
+about-glean-metrics-table-header-name = Ad
+# This message refers to a given metric's metric type.
+about-glean-metrics-table-header-type = Tür
+# This message refers to the underlying value of a given metric.
+about-glean-metrics-table-header-value = Değer
+# This message refers to the UI action buttons for a given metric.
+about-glean-metrics-table-header-actions = Eylemler
+# Label displayed near an input field that can be used to filter metrics
+about-glean-label-for-filter-metrics = Filtrele
+# This message sits alongside an input field, further describing its purpose.
+# Category refers to the category in which a given metric is recorded.
+# Name refers to the name of a given metric.
+# Type refers to a given metric's metric type.
+# Value refers to the underlying value of a given metric.
+# "Simple type" refers to a value type that does not have deeply-nested data, such as a boolean, number, string, or list of strings.
+about-glean-description-for-filter-metrics = Bu, aşağıdaki tabloyu kategori, ad, tür ve değere göre (değer basit bir türse) filtreler.
+about-glean-button-load-all = Tüm değerleri yükle
+about-glean-button-load-value = Yükle
+# "Docs" is shorthand for "documentation"
+about-glean-button-dictionary-link = Belgeler
+about-glean-button-watch = İzle
+# Meaning "to stop watching"
+about-glean-button-unwatch = İzlemeyi bırak
+# Do not translate strings between <code> </code> tags.
+about-glean-labeled-metric-warning = Etiketli ölçümler henüz <code>about:glean</code> görünümünde desteklenmiyor.
+about-glean-unknown-metric-type-warning = Bilinmeyen ölçüm türü.
 about-glean-about-data-explanation = Toplanan verilerin listesine göz atmak için lütfen <a data-l10n-name="glean-dictionary-link">{ -glean-brand-name } Sözlüğü’nü inceleyin</a>.

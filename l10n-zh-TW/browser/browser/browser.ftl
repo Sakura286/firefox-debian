@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,19 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — 隱私瀏覽模式
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — 隱私瀏覽模式
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — 隱私瀏覽模式
+       *[other] { -brand-full-name } 隱私瀏覽模式
+    }
+# This is only used on macOS; on other OSes we use the full private window
+# title (so including the brand name) as a suffix
+browser-main-private-suffix-for-content = 隱私瀏覽模式
 
 ##
 
@@ -141,6 +146,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = 開啟訊息面板
 urlbar-geolocation-notification-anchor =
     .tooltiptext = 開啟位置請求面板
+urlbar-localhost-notification-anchor =
+    .tooltiptext = 管理此網站對本機裝置的存取權限
+urlbar-local-network-notification-anchor =
+    .tooltiptext = 管理您對此網站分享的區域網路存取權限
 urlbar-xr-notification-anchor =
     .tooltiptext = 開啟虛擬實境權限面板
 urlbar-storage-access-anchor =
@@ -207,6 +216,9 @@ urlbar-result-menu-show-less-frequently =
     .label = 減少顯示
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = 不要顯示天氣建議
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = 開啟選單
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = 感謝您的意見回饋！
@@ -238,6 +250,10 @@ urlbar-search-mode-actions = 動作
 
 urlbar-geolocation-blocked =
     .tooltiptext = 您已封鎖此網站取得您所在位置資訊的權限。
+urlbar-localhost-blocked =
+    .tooltiptext = 您已封鎖此網站對本機裝置的連線。
+urlbar-local-network-blocked =
+    .tooltiptext = 您已封鎖此網站對區域網路的連線。
 urlbar-xr-blocked =
     .tooltiptext = 您已封鎖此網站的虛擬實境裝置存取權限。
 urlbar-web-notifications-blocked =
@@ -390,7 +406,6 @@ quickactions-cmd-print = 列印, print
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = 儲存頁面為 PDF 檔
 quickactions-cmd-savepdf2 = PDF, 儲存頁面, 另存頁面, save page
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = 開啟隱私視窗
 quickactions-cmd-private = 隱私瀏覽, 無痕模式, private browsing
@@ -790,6 +805,72 @@ urlbar-result-weather-title-city-only = { $city } 氣溫 <strong>{ $temperature 
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider }∙贊助資訊
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = 直接從搜尋列中獲得股票市場資料
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = 與 { -vendor-short-name } 分享您的搜尋資料，獲得更多來自我們的夥伴的金融市場更新資訊。<a data-l10n-name="learn-more-link">更多資訊</a>
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = 顯示搜尋建議
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = 現在不要
+urlbar-result-realtime-opt-in-dismiss = 知道了！
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = 不要顯示這些建議
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = 不要顯示金融市場建議
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = 感謝您的意見回饋，不再會看到金融市場建議。
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = 感謝您的意見回饋，不再會看到建議資訊。
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown =
+    { $daysUntilStart ->
+        [one] { $name } · 明天
+       *[other] { $name } · { $daysUntilStart } 天後
+    }
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range =
+    { $daysUntilStart ->
+        [one] { $name } · 明天開始
+       *[other] { $name } · { $daysUntilStart } 天後開始
+    }
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing =
+    { $daysUntilEnd ->
+        [one] { $name } · 明天結束
+       *[other] { $name } · { $daysUntilEnd } 天後結束
+    }
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · 今天
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · 今天結束
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -823,6 +904,8 @@ urlbar-searchmode-default =
 urlbar-searchmode-popup-description = 這次使用下列搜尋引擎搜尋：
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = 搜尋設定
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = 新增
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1150,6 +1233,10 @@ tabs-toolbar-list-all-tabs =
     .label = 列出所有分頁
     .tooltiptext = 列出所有分頁
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = 將分頁放到此處即可釘選
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
@@ -1318,3 +1405,76 @@ onboarding-checklist-button-label = 完成設定
 onboarding-aw-finish-setup-button =
     .label = 完成設定
     .tooltiptext = 完成設定 { -brand-short-name }
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = 已開啟加強型追蹤保護
+trustpanel-etp-label-disabled = 已關閉加強型追蹤保護
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = 加強型追蹤保護：對 { $host } 開啟
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = 加強型追蹤保護：對 { $host } 關閉
+trustpanel-etp-description-enabled = 若此網站功能異常，可嘗試關閉保護。
+trustpanel-etp-description-disabled = { -brand-product-name } 認為大企業們應該少追蹤您一點。開啟保護後，我們會盡可能封鎖追蹤器。
+trustpanel-connection-label-secure = 連線安全
+trustpanel-connection-label-insecure = 連線不安全
+trustpanel-header-enabled = { -brand-product-name } 警戒中
+trustpanel-description-enabled = 您已受到保護，若我們發現某些不安全的地方會再通知您
+trustpanel-header-disabled = 您已關閉保護
+trustpanel-description-disabled = 已關閉 { -brand-product-name } 的追蹤保護，建議您重新開啟。
+trustpanel-clear-cookies-button = 清除 Cookie 與網站資料
+trustpanel-privacy-link = 隱私權設定
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = 清除 { $host } 的 Cookie 與網站資料
+trustpanel-clear-cookies-description = 清除 Cookie 與網站資料，可能會將您從某些網站登出，或清除購物車內容。
+trustpanel-clear-cookies-subview-button-clear = 清除
+trustpanel-clear-cookies-subview-button-cancel = 取消
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = { $host } 的連線保護
+trustpanel-connection-secure = 您正安全地連線至此網站。
+trustpanel-connection-not-secure = 您並未安全地連線至此網站。
+trustpanel-siteinformation-morelink = 更多網站資訊
+trustpanel-blocker-see-all = 檢視全部
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = { $host } 的追蹤保護
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header = 已封鎖此網站上的 <span>{ $count }</span> 組追蹤器
+trustpanel-blocker-description = { -brand-product-name } 認為大企業們應該少追蹤您一點，我們會盡可能封鎖追蹤器。
+trustpanel-blocked-header = { -brand-product-name } 為您封鎖了下列項目：
+trustpanel-tracking-header = { -brand-product-name } 放行了下列項目，讓網站不致於故障：
+trustpanel-tracking-description = 如果完全沒有追蹤器，某些按鈕、表單、登入欄位可能無法運作。
+trustpanel-insecure-section-header = 您的連線並不安全
+trustpanel-insecure-description = 您傳送到此網站的資料未經加密，可能會被其他人檢視、竊取、竄改。
+trustpanel-list-label-tracking-cookies = { $count } 個跨網站追蹤 Cookie
+trustpanel-list-label-tracking-content = 追蹤用內容
+trustpanel-list-label-fingerprinter = { $count } 個數位指紋追蹤程式
+trustpanel-list-label-social-tracking = { $count } 個社群網路追蹤器
+trustpanel-list-label-cryptominer = { $count } 個加密貨幣採礦程式
+trustpanel-social-tracking-blocking-tab-header = { -brand-product-name } 已封鎖 { $count } 個社群網路追蹤器
+trustpanel-social-tracking-not-blocking-tab-header = { -brand-product-name } 已放行 { $count } 個社群網路追蹤器
+trustpanel-social-tracking-tab-list-header = 下列網站嘗試追蹤您：
+trustpanel-tracking-cookies-blocking-tab-header = { -brand-product-name } 已封鎖 { $count } 個跨網站追蹤 Cookie
+trustpanel-tracking-cookies-not-blocking-tab-header = { -brand-product-name } 已放行 { $count } 個跨網站追蹤 Cookie
+trustpanel-tracking-cookies-tab-list-header = 下列網站嘗試追蹤您：
+trustpanel-tracking-content-blocking-tab-header = { -brand-product-name } 已封鎖 { $count } 組追蹤器
+trustpanel-tracking-content-not-blocking-tab-header = { -brand-product-name } 已放行 { $count } 組追蹤器
+trustpanel-tracking-content-tab-list-header = 下列網站嘗試追蹤您：
+trustpanel-fingerprinter-blocking-tab-header = { -brand-product-name } 已封鎖 { $count } 組數位指紋追蹤程式
+trustpanel-fingerprinter-not-blocking-tab-header = { -brand-product-name } 已放行 { $count } 組數位指紋追蹤程式
+trustpanel-fingerprinter-list-header = 下列網站嘗試對您建立數位指紋：
+trustpanel-cryptominer-blocking-tab-header = { -brand-product-name } 已封鎖 { $count } 組加密貨幣採礦程式
+trustpanel-cryptominer-not-blocking-tab-header = { -brand-product-name } 已放行 { $count } 組加密貨幣採礦程式
+trustpanel-cryptominer-tab-list-header = 下列網站嘗試挖礦：

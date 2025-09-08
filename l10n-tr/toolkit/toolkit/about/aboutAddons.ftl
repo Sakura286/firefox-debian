@@ -463,7 +463,10 @@ available-updates-heading = Mevcut güncellemeler
 recent-updates-heading = Son güncellenenler
 release-notes-loading = Yükleniyor…
 release-notes-error = Üzgünüz, sürüm notları yüklenirken bir hata meydana geldi.
+addon-permissions-heading = İzinler
 addon-permissions-empty2 = Bu uzantı herhangi bir izin gerektirmiyor.
+addon-permissions-required-label = Gerekli:
+addon-permissions-optional-label = İsteğe bağlı:
 addon-permissions-empty = Bu uzantı herhangi bir izin gerektirmiyor
 addon-permissions-required = Temel işlevler için gerekli izinler:
 addon-permissions-optional = Ek işlevler için isteğe bağlı izinler:
@@ -522,8 +525,6 @@ details-notification-hard-blocked-other =
     .message = Bu eklenti Mozilla politikalarını ihlal ettiği için engellendi ve devre dışı bırakıldı.
 details-notification-unsigned-link = Daha fazla bilgi
 details-notification-blocked = { $name } güvenlik veya kararlılık gerekçesiyle devre dışı bırakıldı.
-details-notification-blocked2 =
-    .message = { $name } güvenlik veya kararlılık gerekçesiyle devre dışı bırakıldı.
 details-notification-blocked-link2 = Ayrıntıları göster
 details-notification-soft-blocked-extension-disabled =
     .message = Bu uzantı Mozilla’nın politikalarını ihlal ettiği için kısıtlandı ve devre dışı bırakıldı. Uzantıyı etkinleştirebilirsiniz ama bu riskli olabilir.
@@ -536,8 +537,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Ayrıntıları göster
 details-notification-blocked-link = Daha fazla bilgi
 details-notification-softblocked = { $name } eklentisinin güvenlik veya kararlılık sorunlarına yol açtığı biliniyor.
-details-notification-softblocked2 =
-    .message = { $name } eklentisinin güvenlik veya kararlılık sorunlarına yol açtığı biliniyor.
 details-notification-softblocked-link = Daha fazla bilgi
 details-notification-gmp-pending = { $name } az sonra yüklenecektir.
 details-notification-gmp-pending2 =
@@ -563,6 +562,10 @@ permissions-data-addon-button = İzinler ve veriler
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = { $extensionName } uzantısı tarafından kullanılıyor
+addon-permissions-data-collection-heading = Veri toplama
+addon-permissions-data-collection-empty = Geliştirici, bu uzantının veri toplamaya gerek duymadığını söylüyor.
+addon-data-collection-provided = Bilgiler uzantı geliştiricisi tarafından sağlanır
+addon-data-collection-learnmore = Veri toplama hakkında daha fazla bilgi alın
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 

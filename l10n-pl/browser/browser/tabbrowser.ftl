@@ -179,8 +179,6 @@ tabbrowser-confirm-caretbrowsing-checkbox = Nie pytaj ponownie.
 
 ## Confirmation dialog for closing all duplicate tabs
 
-tabbrowser-confirm-close-duplicate-tabs-title = Uwaga
-tabbrowser-confirm-close-duplicate-tabs-text = Ostatnia aktywna karta nie zostanie zamknięta
 tabbrowser-confirm-close-all-duplicate-tabs-title = Czy zamknąć podwójne karty?
 tabbrowser-confirm-close-all-duplicate-tabs-text =
     Zamkniemy podwójne karty w tym oknie. Ostatnia aktywna
@@ -246,7 +244,9 @@ tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — bieżące okno
 
-## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. Defaults to the value
+##                          of tab-group-name-default.
 
 tab-group-editor-title-create = Utwórz grupę kart
 tab-group-editor-title-edit = Zarządzaj grupą kart
@@ -276,16 +276,14 @@ tab-group-editor-color-selector2-gray = Szary
     .title = Szary
 tab-group-editor-color-selector2-red = Czerwony
     .title = Czerwony
-# Variables:
-#  $tabGroupName (String): The name of the tab group. Defaults to the value
-#                          of tab-group-name-default.
 tab-group-description = { $tabGroupName } — grupa kart
+tab-group-label-tooltip-collapsed = { $tabGroupName } — zwinięte
+tab-group-label-tooltip-expanded = { $tabGroupName } — rozwinięte
 tab-context-unnamed-group =
     .label = Grupa bez nazwy
 tab-group-name-default = Grupa bez nazwy
 
-## Variables:
-##  $tabCount (Number): the number of tabs that are affected by the action.
+##
 
 tab-context-move-tab-to-new-group =
     .label =
@@ -327,6 +325,17 @@ tab-context-ungroup-tab =
            *[other] Usuń z grup
         }
     .accesskey = U
+# When a tab group containing the active tab is collapsed, the active tab
+# remains visible. An indicator appears at the end of the group showing the
+# number of remaining tabs that are hidden by the collapsed group,
+# e.g. "+2" for a group with 3 total tabs.
+tab-group-overflow-count = +{ $tabCount }
+tab-group-overflow-count-tooltip =
+    { $tabCount ->
+        [one] { $tabCount } karta więcej
+        [few] { $tabCount } karty więcej
+       *[many] { $tabCount } kart więcej
+    }
 
 ## Open/saved tab group context menu
 

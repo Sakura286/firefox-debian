@@ -45,6 +45,8 @@ avatar-selector-save-button =
     .label = Guardar
 avatar-selector-upload-file = Subir un archivo
 avatar-selector-drag-file = O arrastra un archivo aquí
+avatar-selector-add-image = Añadir una imagen
+avatar-selector-crop = Recortar
 edit-profile-page-no-name = Ponle un nombre a este perfil para que te resulte fácil encontrarlo más tarde. Cámbiale el nombre cuando quieras.
 edit-profile-page-duplicate-name = El nombre del perfil ya está en uso. Prueba con un nombre nuevo.
 edit-profile-page-profile-saved = Guardado
@@ -93,6 +95,8 @@ profiles-light-theme = Claro
 profiles-dark-theme = Oscuro
 # The default system theme
 profiles-system-theme = Sistema
+profiles-system-theme-title =
+    .title = Aplicar tema del sistema
 # This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-marigold-theme-2 = Amarillo caléndula
 # This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
@@ -107,6 +111,38 @@ profiles-ocean-theme-2 = Azul océano
 profiles-terracotta-theme-2 = Rojo ladrillo
 # This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-moss-theme-2 = Verde musgo
+profiles-gray-theme = Gris
+profiles-gray-theme-title =
+    .title = Aplicar tema gris
+profiles-yellow-theme = Amarillo
+profiles-yellow-theme-title =
+    .title = Aplicar tema amarillo
+profiles-orange-theme = Naranjo
+profiles-orange-theme-title =
+    .title = Aplicar tema naranja
+profiles-red-theme = Rojo
+profiles-red-theme-title =
+    .title = Aplicar tema rojo
+profiles-pink-theme = Rosa
+profiles-pink-theme-title =
+    .title = Aplicar tema rosado
+profiles-purple-theme = Púrpura
+profiles-purple-theme-title =
+    .title = Aplicar tema morado
+profiles-violet-theme = Violeta
+profiles-violet-theme-title =
+    .title = Aplicar tema violeta
+profiles-blue-theme = Azul
+profiles-blue-theme-title =
+    .title = Aplicar tema azul
+profiles-green-theme = Verde
+profiles-green-theme-title =
+    .title = Aplicar tema verde
+profiles-cyan-theme = Celeste
+profiles-cyan-theme-title =
+    .title = Aplicar tema celeste
+profiles-custom-theme-title =
+    .title = Aplicar tema personalizado
 
 ## Alternative text for default profile icons
 
@@ -114,22 +150,109 @@ book-avatar-alt =
     .alt = Libro
 briefcase-avatar-alt =
     .alt = Maletín
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = Canvas
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-alt =
+    .alt = Artesanía
 flower-avatar-alt =
     .alt = Flor
+folder-avatar-alt =
+    .alt = Carpeta
+hammer-avatar-alt =
+    .alt = Martillo
 heart-avatar-alt =
     .alt = Corazón
+heart-rate-avatar-alt =
+    .alt = Frecuencia cardíaca
+history-avatar-alt =
+    .alt = Historial
+leaf-avatar-alt =
+    .alt = Hoja
+lightbulb-avatar-alt =
+    .alt = Ampolleta
+makeup-avatar-alt =
+    .alt = Maquillaje
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = Mensaje
+musical-note-avatar-alt =
+    .alt = Nota musical
+palette-avatar-alt =
+    .alt = Paleta
+paw-print-avatar-alt =
+    .alt = Huella de pata
+plane-avatar-alt =
+    .alt = Avión
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = Regalo
 shopping-avatar-alt =
     .alt = Carrito de compras
+soccer-avatar-alt =
+    .alt = Fútbol
+sparkle-single-avatar-alt =
+    .alt = Destello
 star-avatar-alt =
     .alt = Estrella
+video-game-controller-avatar-alt =
+    .alt = Control de videojuegos
 custom-avatar-alt =
     .alt = Avatar personalizado
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = Favicon predeterminado
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = Diamante
+barbell-avatar-alt =
+    .alt = Barra con pesas
+bike-avatar-alt =
+    .alt = Bicicleta
 
 ## Labels for default avatar icons
 
 book-avatar = Libro
 briefcase-avatar = Maletín
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = Canvas
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar = Artesanía
+custom-avatar = Avatar personalizado
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = Favicon predeterminado
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = Diamante
 flower-avatar = Flor
+folder-avatar = Carpeta
+hammer-avatar = Martillo
 heart-avatar = Corazón
+heart-rate-avatar = Frecuencia cardíaca
+history-avatar = Historial
+leaf-avatar = Hoja
+lightbulb-avatar = Ampolleta
+makeup-avatar = Maquillaje
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = Mensaje
+musical-note-avatar = Nota musical
+palette-avatar = Paleta
+paw-print-avatar = Huella de pata
+plane-avatar = Avión
+# Present refers to a gift box, not the current time period
+present-avatar = Regalo
 shopping-avatar = Carrito de compras
+soccer-avatar = Fútbol
+sparkle-single-avatar = Destello
 star-avatar = Estrella
+video-game-controller-avatar = Control de videojuegos
+custom-avatar-crop-back-button =
+    .aria-label = Atrás
+custom-avatar-crop-view =
+    .aria-label = Recortar la vista de la imagen
+custom-avatar-crop-area =
+    .aria-label = Ajustar área de recorte
+custom-avatar-drag-handle =
+    .aria-label = Redimensionar área de recorte
+barbell-avatar = Barra con pesas
+bike-avatar = Bicicleta

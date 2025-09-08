@@ -76,16 +76,6 @@ about-reader-customtheme-tab = Swójski
 ## The .title element is used to make the editing functionality
 ## clear and give context for screen reader users.
 
-about-reader-custom-colors-foreground = Tekst
-    .title = Barwu wobźěłaś
-about-reader-custom-colors-background = Slězyna
-    .title = Barwu wobźěłaś
-about-reader-custom-colors-unvisited-links = Njewoglědane wótkaze
-    .title = Barwu wobźěłaś
-about-reader-custom-colors-visited-links = Woglědane wótkaze
-    .title = Barwu wobźěłaś
-about-reader-custom-colors-selection-highlight = Tekstowy marker za głosnje cytaś
-    .title = Barwu wobźěłaś
 about-reader-reset-button = Na standard slědk stajiś
 about-reader-custom-colors-foreground2 =
     .label = Tekst
@@ -109,7 +99,7 @@ about-reader-text-header = Tekst
 about-reader-text-size-label = Tekstowa wjelikosć
 about-reader-font-type-selector-label = Pismo
 about-reader-font-weight-selector-label = Pismowa waga
-about-reader-font-weight-light = Swětły
+about-reader-font-weight-light = Śańki
 about-reader-font-weight-regular = Normalny
 about-reader-font-weight-bold = Tucny
 about-reader-layout-header = Wugótowanje

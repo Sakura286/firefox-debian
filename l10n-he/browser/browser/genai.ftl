@@ -11,14 +11,7 @@ genai-settings-chat-copilot-links = בחירה ב־Copilot מהווה הסכמה
 genai-settings-chat-gemini-links = בחירה ב־Google Gemini מהווה הסכמה ל<a data-l10n-name="link1">תנאי השירות של Google</a>, <a data-l10n-name="link2">מדיניות השימוש האסור של AI גנרטיבי</a> ו<a data-l10n-name="link3">הצהרת הפרטיות של Gemini Apps</a>.
 genai-settings-chat-huggingchat-links = בחירה ב־HuggingChat מהווה הסכמה ל<a data-l10n-name="link1">הצהרת הפרטיות של HuggingChat</a> ול<a data-l10n-name="link2">מדיניות הפרטיות של Hugging Face</a>.
 genai-settings-chat-lechat-links = בחירה ב־Le Chat Mistral מהווה הסכמה ל<a data-l10n-name="link1">תנאי השירות</a> ול<a data-l10n-name="link2">מדיניות הפרטיות</a> של Mistral AI.
-genai-settings-chat-localhost-links = ניתן לספק צ’אט בוט מקומי פרטי משלך כמו למשל <a data-l10n-name="link1">llamafile</a> מקבוצת החדשנות של { -vendor-short-name }.
-
-## Chatbot prompts
-## Prompts are plain language ‘instructions’ sent to a chatbot.
-## These prompts have been made concise and direct in English because some chatbot providers
-## have character restrictions and being direct reduces the chance for misinterpretation.
-## When localizing, please be concise and direct, but not at the expense of losing meaning.
-
+genai-settings-chat-localhost-links = ניתן לספק צ’אטבוט מקומי פרטי משלך כמו למשל <a data-l10n-name="link1">llamafile</a> מקבוצת החדשנות של { -vendor-short-name }.
 
 ## Chatbot menu shortcuts
 
@@ -26,12 +19,12 @@ genai-settings-chat-localhost-links = ניתן לספק צ’אט בוט מקו�
 genai-menu-ask-provider =
     .label = לשאול את { $provider }
 genai-menu-open-generic =
-    .label = פתיחת צ’אט בוט AI
+    .label = פתיחת צ’אטבוט AI
 # $provider (string) - name of the provider
 genai-menu-open-provider =
     .label = פתיחת { $provider }
 genai-menu-remove-generic =
-    .label = הסרת צ’אט בוט AI
+    .label = הסרת צ’אטבוט AI
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = הסרת { $provider }
@@ -39,7 +32,7 @@ genai-menu-remove-sidebar =
     .label = הסרה מסרגל הצד
 genai-menu-new-badge = חדש
 genai-input-ask-generic =
-    .placeholder = לשאול צ’אט בוט AI…
+    .placeholder = לשאול צ’אטבוט AI…
 # $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = לשאול את { $provider }…
@@ -49,7 +42,7 @@ genai-shortcuts-selected-warning-generic =
     .heading = צ’אטבוט AI לא יקבל את הבחירה המלאה שלך
     .message =
         { $selectionLength ->
-           *[other] בחרת בכ־{ $selectionLength } תווים. מספר התווים שניתן לשלוח לצ’אט בוט AI הוא כ־{ $maxLength }.
+           *[other] בחרת בכ־{ $selectionLength } תווים. מספר התווים שניתן לשלוח לצ’אטבוט AI הוא כ־{ $maxLength }.
         }
 # $provider (string) - name of the provider
 # $selectionLength (number) - selected text length
@@ -61,23 +54,23 @@ genai-shortcuts-selected-warning =
            *[other] בחרת בכ־{ $selectionLength } תווים. מספר התווים שניתן לשלוח אל { $provider } הוא כ־{ $maxLength }.
         }
 genai-shortcuts-hide =
-    .label = הסתרת קיצור דרך לצ’אט בוט
+    .label = הסתרת קיצור דרך לצ’אטבוט
 genai-menu-choose-chatbot =
-    .label = בחירת צ’אט בוט AI
+    .label = בחירת צ’אטבוט AI
 
 ## Chatbot header
 
-genai-chatbot-title = צ’אט בוט AI
+genai-chatbot-title = צ’אטבוט AI
 genai-header-provider-menu =
-    .title = בחירת צ’אט בוט
+    .title = בחירת צ’אטבוט
 genai-header-options-button =
     .title = פתיחת תפריט
 genai-header-close-button =
     .title = סגירה
 genai-provider-view-details =
-    .label = הצגת פרטי צ’אט בוט
+    .label = הצגת פרטי צ’אטבוט
 genai-options-reload-generic =
-    .label = טעינה מחדש של צ’אט בוט AI
+    .label = טעינה מחדש של צ’אטבוט AI
 # $provider (string) - name of the provider
 genai-options-reload-provider =
     .label = טעינה מחדש של { $provider }
@@ -86,19 +79,25 @@ genai-options-show-shortcut =
 genai-options-hide-shortcut =
     .label = הסתרת קיצור דרך בעת בחירת טקסט
 genai-options-about-chatbot =
-    .label = על אודות צ’אט בוטים של AI ב־{ -brand-short-name }
+    .label = על אודות צ’אטבוטים של AI ב־{ -brand-short-name }
+
+## Chatbot message
+
+genai-page-warning =
+    .message = מכיוון שהעמוד ארוך, זהו סיכום חלקי.
 
 ## Chatbot footer
 
+genai-page-button-summarize = סיכום העמוד
 
 ## Chatbot onboarding
 
 genai-onboarding-header = סיכום טקסט, סיעור מוחות ועוד תוך כדי גלישה
-genai-onboarding-choose-header = בחירת צ’אט בוט AI לשימוש בסרגל הצד של { -brand-short-name }
+genai-onboarding-choose-header = בחירת צ’אטבוט AI לשימוש בסרגל הצד של { -brand-short-name }
 # "Switch anytime" refers to allowing the user to switch to a different chatbot.
-genai-onboarding-description = יש לבחור בצ’אט בוט AI לשימוש בסרגל הצד של { -brand-short-name }. אנו נציג פרטים על כל צ’אט בוט לאחר בחירה בו. ניתן להחליף בינהם בכל עת. <a data-l10n-name="learn-more">מידע נוסף</a>
+genai-onboarding-description = יש לבחור בצ’אטבוט AI לשימוש בסרגל הצד של { -brand-short-name }. אנו נציג פרטים על כל צ’אטבוט לאחר בחירה בו. ניתן להחליף בינהם בכל עת. <a data-l10n-name="learn-more">מידע נוסף</a>
 # "Switch anytime" refers to allowing the user to switch to a different chatbot.
-genai-onboarding-choose-description = אפשר להחליף בינהם בכל עת. לקבלת עזרה בבחירה, <a data-l10n-name="learn-more">אפשר לקבל כאן מידע נוסף על כל צ’אט בוט</a>.
+genai-onboarding-choose-description = אפשר להחליף בינהם בכל עת. לקבלת עזרה בבחירה, <a data-l10n-name="learn-more">אפשר לקבל כאן מידע נוסף על כל צ’אטבוט</a>.
 genai-onboarding-primary = המשך
 genai-onboarding-secondary = סגירה
 genai-onboarding-claude-tooltip =
@@ -123,7 +122,16 @@ genai-onboarding-select-header = יש לבחור בטקסט כדי לראות ה
 genai-onboarding-select-primary = התחלה בשיחוח
 genai-chatbot-contextual-title = שימוש בצ’אטבוט AI מבלי להחליף לשוניות
 genai-chatbot-contextual-subtitle = ניתן להתכתב עם AI ולגלוש בו זמנית, זה לצד זה, כאשר מוסיפים צ’אטבוט AI בסרגל הצד של { -brand-short-name }.
-genai-chatbot-contextual-button = בחירת צ’אט בוט
+genai-chatbot-contextual-button = בחירת צ’אטבוט
+genai-chatbot-summarize-title = חדש! סיכום עמודים בלחיצה אחת
+genai-chatbot-summarize-button = סיכום העמוד
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-provider-subtitle = יש ללחוץ לחיצה ימנית על הצ’אטבוט AI שלך בסרגל הכלים ולבחור באפשרות ״סיכום העמוד״.
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-generic-subtitle = יש ללחוץ לחיצה ימנית על כפתור הניצוצות בסרגל הכלים ולבחור באפשרות ״סיכום העמוד״. בפעם הראשונה, יהיה צורך לבחור בצ’אטבוט.
+# “Summarize page” should be consistent with the translation for the string genai-page-button-summarize
+genai-chatbot-summarize-footer-provider-subtitle = יש לפתוח את הצ’אטבוט AI שלך בסרגל הכלים ולבחור באפשרות ״סיכום העמוד״ שבתחתית.
+genai-chatbot-summarize-footer-generic-subtitle = ניתן להוסיף צ’אטבוט AI לסרגל הכלים של { -brand-short-name } כדי לסכם עמודים במהירות.
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -169,3 +177,44 @@ link-preview-reading-time =
         [one] זמן קריאה של דקה אחת
        *[other] זמן קריאה של { $range } דקות
     }
+# Error message displayed when a link preview cannot be generated
+link-preview-error-message = לא ניתן להציג תצוגה מקדימה לקישור זה
+# Text for the link to visit the original URL when in error state
+link-preview-visit-link = ביקור בקישור
+# Error message when we can't generate key points (summary highlights or main ideas of page content) for a page
+link-preview-generation-error-missing-data = לא ניתן ליצור נקודות מפתח עבור דף אינטרנט זה.
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = משהו השתבש.
+# Text for the retry link when generation fails
+link-preview-generation-retry = ניסיון חוזר
+# Button that opens the Link Preview settings
+link-preview-settings-button =
+    .title = הגדרות תצוגה מקדימה לקישורים
+link-preview-settings-enable =
+    .label = הפעלת תצוגה מקדימה לקישורים
+    .description = צפייה בכותרת העמוד, התיאור ועוד בעת שימוש בקיצור הדרך או בלחיצה ימנית על קישור.
+link-preview-settings-key-points =
+    .label = לאפשר לבינה מלאכותית לקרוא את תחילת העמוד וליצור נקודות מפתח
+link-preview-settings-long-press =
+    .label = קיצור דרך: לחיצה ממושכת על הקישור למשך שנייה אחת (לחיצה ארוכה)
+# Title that appears when user is shown the opt-in flow for link previews
+link-preview-optin-title = לראות עוד עם בינה מלאכותית?
+# Message that appears when user is shown the opt-in flow for link previews
+link-preview-optin-message = ‏{ -brand-short-name } משתמש בבינה מלאכותית כדי לקרוא את תחילת העמוד וליצור מספר נקודות מפתח. כדי לתעדף את הפרטיות שלך, כל זה קורה במכשיר שלך.
+# Onboarding card title for long press
+link-preview-onboarding-title-long-press = חדש: לחיצה ממושכת על כל קישור לקבלת תצוגה מקדימה
+# Onboarding card description for long press
+link-preview-onboarding-description-long-press = הצגת תיאור קצר, זמן קריאה ועוד כדי להחליט אם הקישור שווה פתיחה. זמין גם בלחיצה ימנית.
+# Header for the key points section
+link-preview-key-points-header = נקודות מפתח
+# Disclaimer for AI-generated key points
+link-preview-key-points-disclaimer = נקודות מפתח נוצרות על־ידי בינה מלאכותית וייתכן שיש בהן טעויות.
+# Progress message for the first-time setup
+# $progress (number) - The percentage value 1-100 indicating the progress of the setup.
+link-preview-setup = הגדרה ראשונית • <strong>{ $progress }%</strong>
+# Message indicating faster performance after initial setup
+link-preview-setup-faster-next-time = בפעם הבאה יוצגו נקודות מפתח מהר יותר.
+# Onboarding card See a preview button
+link-preview-onboarding-button = צפייה בתצוגה מקדימה
+# Onboarding card Close button
+link-preview-onboarding-close = סגירה

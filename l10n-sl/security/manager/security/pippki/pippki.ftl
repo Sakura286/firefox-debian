@@ -48,9 +48,6 @@ download-cert-view-cert =
     .label = Ogled
 download-cert-view-text = Preveri digitalno potrdilo overitelja
 
-## Client Authorization Ask dialog
-
-
 ## Client Authentication Ask dialog
 
 client-auth-window =
@@ -92,8 +89,6 @@ client-auth-cert-remember-always =
     .label = trajno
 client-auth-cert-remember-temporarily =
     .label = za to sejo
-client-auth-cert-remember-box =
-    .label = Zapomni si to odločitev
 
 ## Set password (p12) dialog
 

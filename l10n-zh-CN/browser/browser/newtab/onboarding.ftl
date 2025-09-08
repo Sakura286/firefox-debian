@@ -55,9 +55,6 @@ mr1-onboarding-import-primary-button-label-attribution = 从 { $previous } 导�
 mr1-onboarding-theme-header = 我有我的范儿
 mr1-onboarding-theme-subtitle = 换上主题，让 { -brand-short-name } 有您的个性。
 mr1-onboarding-theme-secondary-button-label = 暂时不要
-newtab-wallpaper-onboarding-title = 试用新色彩
-newtab-wallpaper-onboarding-subtitle = 选张壁纸，给新标签页加点新鲜感。
-newtab-wallpaper-onboarding-primary-button-label = 设置壁纸
 # System theme uses operating system color settings
 mr1-onboarding-theme-label-system = 系统主题
 mr1-onboarding-theme-label-light = 明亮
@@ -431,10 +428,16 @@ onboarding-checklist-sign-up = 注册或登录账户
 
 tab-groups-onboarding-feature-callout-title = 用标签页群组摆脱繁乱，专注浏览
 tab-groups-onboarding-feature-callout-subtitle = 将标签页拖放到另一个标签页之上，即可创建首个群组，让标签页井井有条。
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-create-group-title-3 = 随时可在“列出所有标签页”菜单找到标签页群组。
 tab-groups-onboarding-create-group-title-2 = 可随时在此找到您的标签页群组。
 tab-groups-onboarding-create-group-no-alltabs-button-title = 在地址栏搜索即可找到您的群组。
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-saved-groups-title-3 = 关闭标签页群组后，可随时从“列出所有标签页”菜单重新打开。
 tab-groups-onboarding-saved-groups-title-2 = 关闭的标签页群组可随时在此处重新打开。
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = 在地址栏中搜索即可查找已关闭的群组。
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-session-restore-title-2 = 随时可从“列出所有标签页”菜单重新打开标签页群组。
 tab-groups-onboarding-session-restore-title = 可随时在此重新打开您的标签页群组。
 tab-groups-onboarding-dismiss = 确定
 

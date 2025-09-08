@@ -48,9 +48,6 @@ download-cert-view-cert =
     .label = Mussar
 download-cert-view-text = Controllar il certificat CA
 
-## Client Authorization Ask dialog
-
-
 ## Client Authentication Ask dialog
 
 client-auth-window =
@@ -92,8 +89,6 @@ client-auth-cert-remember-always =
     .label = Permanentamain
 client-auth-cert-remember-temporarily =
     .label = Per questa sesida
-client-auth-cert-remember-box =
-    .label = Memorisar questa decisiun
 
 ## Set password (p12) dialog
 

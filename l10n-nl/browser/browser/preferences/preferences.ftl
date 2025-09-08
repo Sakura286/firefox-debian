@@ -4,9 +4,6 @@
 
 do-not-track-description = Websites een ‘Niet volgen’-signaal sturen om te laten weten dat u niet gevolgd wilt worden
 do-not-track-removal = We ondersteunen het ‘Niet volgen’-signaal niet meer
-do-not-track-description2 =
-    .label = Stuur websites een ‘Niet-volgen’-verzoek
-    .accesskey = v
 do-not-track-learn-more = Meer info
 do-not-track-option-default-content-blocking-known =
     .label = Alleen wanneer { -brand-short-name } is ingesteld om bekende trackers te blokkeren
@@ -16,6 +13,8 @@ global-privacy-control-description =
     .label = Websites vertellen mijn gegevens niet te verkopen of te delen
     .accesskey = s
 non-technical-privacy-header = Websiteprivacyvoorkeuren
+non-technical-privacy-label =
+    .aria-label = { non-technical-privacy-header }
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -71,6 +70,8 @@ focus-search =
     .key = f
 close-button =
     .aria-label = Sluiten
+do-not-track-removal2 =
+    .label = We ondersteunen het ‘Niet volgen’-signaal niet meer
 
 ## Browser Restart Dialog
 
@@ -268,10 +269,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = Uw kleurselecties hebben voorrang op het uiterlijk van de website. <a data-l10n-name="colors-link">Kleuren beheren</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = Uw kleurselecties hebben voorrang op het uiterlijk van de website.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = U kunt { -brand-short-name }-thema’s beheren in <a data-l10n-name="themes-link">Extensies en thema’s</a>
@@ -1273,12 +1270,27 @@ content-blocking-etp-standard-tcp-rollout-learn-more = Meer info
 content-blocking-etp-standard-tcp-title = Bevat Totale cookiebescherming, onze krachtigste privacyfunctie ooit
 content-blocking-warning-title = Let op!
 content-blocking-and-isolating-etp-warning-description-3 = Deze instelling kan ervoor zorgen dat sommige websites inhoud niet weergeven of niet goed functioneren. We bieden optionele uitzonderingen voor websites waarvan we weten dat deze kunnen worden beïnvloed door uw configuratie. Sta deze trackeruitzonderingen toe om de kans op defecte websites te verkleinen. Als een website niet lijkt te werken, kunt u bescherming tegen volgen voor die website uitschakelen om alle inhoud te laden en het probleem te melden, zodat we het voor iedereen kunnen helpen oplossen.
+content-blocking-warning-title-2 = Sommige websites werken mogelijk niet goed met strikte bescherming tegen volgen
+# “Fix site issues” references the string content-blocking-exceptions-subheader
+content-blocking-and-isolating-etp-warning-description-4 = { -brand-short-name } raadt het gebruik van de instellingen voor ‘Problemen met website oplossen’ aan om defecte websitefuncties en -inhoud te verminderen. Als een website niet lijkt te werken, probeer dan bescherming tegen volgen voor die website uit te schakelen om alle inhoud te laden.
 content-blocking-and-isolating-etp-warning-description-2 = Deze instelling kan ervoor zorgen dat sommige websites inhoud niet tonen of niet correct werken. Als een website niet lijkt te werken, dan kunt u bescherming tegen volgen voor die website uitschakelen om alle inhoud te laden.
 content-blocking-warning-learn-how = Meer info
 content-blocking-baseline-exceptions =
     .label = { -brand-short-name } toestaan om automatisch uitzonderingen toe te passen die nodig zijn om grote defecten van de website te voorkomen.
+content-blocking-baseline-exceptions-2 =
+    .label = Helpt websites en functies te laden door alleen essentiële elementen die trackers kunnen bevatten te deblokkeren. Dekt de meest voorkomende problemen.
 content-blocking-convenience-exceptions =
     .label = Ook automatisch uitzonderingen toepassen die alleen nodig zijn om kleine problemen op te lossen en gemaksfuncties beschikbaar te maken.
+# This option to fix minor site issues must be used with the option to fix major site issues (string content-blocking-baseline-exceptions-2)
+content-blocking-convenience-exceptions-2 =
+    .label = Herstelt zaken als video’s in een artikel of commentaarsecties door elementen die trackers kunnen bevatten te deblokkeren. Dit kan problemen met de website verminderen, maar biedt minder bescherming. Moet worden gebruikt met oplossingen voor grote problemen.
+content-blocking-baseline-label = Grote problemen met de website verhelpen (aanbevolen)
+content-blocking-convenience-label = Kleine problemen met de website oplossen
+content-blocking-exceptions-subheader = Problemen met website oplossen
+content-blocking-baseline-uncheck-warning-dialog-title = Weet u zeker dat u oplossingen wilt uitschakelen?
+content-blocking-baseline-uncheck-warning-dialog-body = Deze instelling helpt bij het oplossen van de meest voorkomende websiteproblemen. Als u de functie uitschakelt, werken sommige websites mogelijk niet, en kan { -brand-short-name } niet helpen bij het oplossen van die problemen.
+content-blocking-baseline-uncheck-warning-dialog-ok-button = Oplossingen uitschakelen
+content-blocking-baseline-uncheck-warning-dialog-cancel-button = Oplossingen ingeschakeld houden
 content-blocking-reload-description = U dient uw tabbladen te vernieuwen om deze wijzigingen toe te passen.
 content-blocking-reload-tabs-button =
     .label = Alle tabbladen vernieuwen
@@ -1331,6 +1343,14 @@ tracking-manage-exceptions =
 permissions-header = Toestemmingen
 permissions-location = Locatie
 permissions-location-settings =
+    .label = Instellingen…
+    .accesskey = t
+permissions-localhost = Apparaatapps en -services
+permissions-localhost-settings =
+    .label = Instellingen…
+    .accesskey = t
+permissions-local-network = Lokale netwerkapparaten
+permissions-local-network-settings =
     .label = Instellingen…
     .accesskey = t
 permissions-xr = Virtual Reality
@@ -1426,8 +1446,6 @@ addon-recommendations-link = Meer info
 # or builds with no Telemetry support available.
 collection-health-report-disabled = Gegevensrapportage is uitgeschakeld voor deze buildconfiguratie
 collection-backlogged-crash-reports-with-link = { -brand-short-name } toestaan om namens u achterstallige crashrapporten te verzenden. <a data-l10n-name="crash-reports-link">Meer info</a>
-    .accesskey = c
-collection-backlogged-crash-reports = { -brand-short-name } toestaan om namens u achterstallige crashrapporten te verzenden.
     .accesskey = c
 privacy-segmentation-section-header = Nieuwe functies die uw browsen verbeteren
 privacy-segmentation-section-description = Wanneer we functies aanbieden die uw gegevens gebruiken om u een meer persoonlijke ervaring te bieden:

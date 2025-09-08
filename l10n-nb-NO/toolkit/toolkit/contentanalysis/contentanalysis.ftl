@@ -37,8 +37,6 @@ contentanalysis-operationtype-print = skriv ut
 contentanalysis-upload-description = opplasting av «{ $filename }»
 #   $filename - The filename associated with the request, such as "aFile.txt"
 contentanalysis-download-description = nedlasting av «{ $filename }»
-#   $filename - The filename associated with the request, such as "aFile.txt"
-contentanalysis-customdisplaystring-description = opplasting av «{ $filename }»
 contentanalysis-warndialogtitle = Dette innholdet kan være usikkert
 # Variables:
 #   $content - Description of the content being warned about, such as "clipboard" or "aFile.txt"
@@ -56,7 +54,7 @@ contentanalysis-block-message = Organisasjonen din bruker programvare for å for
 # Variables:
 #   $agent - The name of the DLP agent doing the analysis
 #   $content - Localized text describing the content being blocked, such as "Paste denied."
-contentanalysis-unspecified-error-message-content = Det oppsto en feil under kommunikasjonen med { $agent }. { $content }
+contentanalysis-unspecified-error-message-content = Det oppstod en feil under kommunikasjonen med { $agent }. { $content }
 # Variables:
 #   $agent - The name of the DLP agent doing the analysis
 #   $content - Localized text describing the content being blocked, such as "Paste denied."

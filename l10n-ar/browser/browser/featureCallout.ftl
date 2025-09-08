@@ -94,6 +94,7 @@ perplexity-callout-secondary-label-2 = فهمت
 
 sidebar-button-callout-title = أظهِر عناوين الألسنة في الشريط الجانبي
 sidebar-button-callout-subtitle = استخدم زر الشريط الجانبي لتوسيع الشريط الجانبي حتى تتمكن من رؤية عناوين الألسنة.
+sidebar-button-callout-vertical-tabs = لإظهار ألسنتك، حدّد زر الشريط الجانبي في شريط الأدوات.
 
 ## Sidebar Vertical Tabs Strings
 
@@ -106,10 +107,16 @@ vertical-tabs-callout-2-title = هل تُبقي الكثير من الألسنة
 sidebar-pins-callout-title = هل فقدت مسار الألسنة المهمة لديك؟
 sidebar-pins-callout-cta-button = ثبّت اللسان
 
+## Pinning Tabs Strings
+
+pin-tabs-callout-cta-1-button = ثبّت هذا اللسان
+pin-tabs-callout-cta-2-button = ثبّت هذا اللسان
+
 ## Sidebar Onboarding Strings
 
 sidebar-customization-callout-callout-button = خصّص الشريط الجانبي
 sidebar-customization-callout-dismiss-button = أخفِ الشريط الجانبي
+sidebar-customization-callout-2-subtitle = أضف أدوات وأزلها. ضع ألسنتك في الشريط الجانبي. جرّب روبوت الدردشة بالذكاء الاصطناعي. تخصيص الشريط الجانبي يعود إليك.
 
 ## Sidebar Callout Survey Strings
 

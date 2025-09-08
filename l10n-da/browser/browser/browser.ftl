@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,19 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — Privat browsing
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Privat browsing
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — Privat browsing
+       *[other] { -brand-full-name } Privat browsing
+    }
+# This is only used on macOS; on other OSes we use the full private window
+# title (so including the brand name) as a suffix
+browser-main-private-suffix-for-content = Privat browsing
 
 ##
 
@@ -141,6 +146,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = Åbn panelet for beskeder
 urlbar-geolocation-notification-anchor =
     .tooltiptext = Åbn panelet for positions-forespørgsler
+urlbar-localhost-notification-anchor =
+    .tooltiptext = Administrer adgang til lokale enheder for dette websted
+urlbar-local-network-notification-anchor =
+    .tooltiptext = Administrer deling af adgang til dit lokale netværk med webstedet
 urlbar-xr-notification-anchor =
     .tooltiptext = Åbn panelet tilladelser for virtual reality
 urlbar-storage-access-anchor =
@@ -207,6 +216,9 @@ urlbar-result-menu-show-less-frequently =
     .label = Vis sjældnere
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = Vis ikke vejr-forslag
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Åben menu
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Tak for tilbagemeldingen
@@ -238,6 +250,10 @@ urlbar-search-mode-actions = Handlinger
 
 urlbar-geolocation-blocked =
     .tooltiptext = Du har blokeret dette websteds mulighed for at se din position.
+urlbar-localhost-blocked =
+    .tooltiptext = Du har blokeret forbindelser til lokale enheder for dette websted.
+urlbar-local-network-blocked =
+    .tooltiptext = Du har blokeret forbindelser til lokale netværk for dette websted.
 urlbar-xr-blocked =
     .tooltiptext = Du har blokeret dette websteds adgang til virtual reality-enheder
 urlbar-web-notifications-blocked =
@@ -390,7 +406,6 @@ quickactions-cmd-print = udskriv
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Gem side som PDF
 quickactions-cmd-savepdf2 = pdf, gem side
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Åbn privat vindue
 quickactions-cmd-private = privat browsing
@@ -793,6 +808,72 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · Sponsoreret
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = Få data fra aktiemarkedet direkte i søgefeltet
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = Vis markedsopdatering og mere fra vores partnere, når du deler data om søgeforespørgsler med { -vendor-short-name }. <a data-l10n-name="learn-more-link">Læs mere</a>
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Vis forslag
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Ikke nu
+urlbar-result-realtime-opt-in-dismiss = Afvis
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = Vis ikke disse forslag
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = Vis ikke markeds-forslag
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = Tak for tilbagemeldingen. Du vil ikke længere se markeds-forslag.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = Tak for tilbagemeldingen. Du vil ikke længere se disse forslag.
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown =
+    { $daysUntilStart ->
+        [one] { $name } · om { $daysUntilStart } dag
+       *[other] { $name } · om { $daysUntilStart } dage
+    }
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range =
+    { $daysUntilStart ->
+        [one] { $name } · Starter om { $daysUntilStart } dag
+       *[other] { $name } · Starter om { $daysUntilStart } dage
+    }
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing =
+    { $daysUntilEnd ->
+        [one] { $name } · Slutter om { $daysUntilEnd } dag
+       *[other] { $name } · Slutter om { $daysUntilEnd } dage
+    }
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · I dag
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · Slutter i dag
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -826,6 +907,8 @@ urlbar-searchmode-default =
 urlbar-searchmode-popup-description = Søg denne gang med:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Søgeindstillinger
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Ny
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1153,6 +1236,10 @@ tabs-toolbar-list-all-tabs =
     .label = List alle faneblade
     .tooltiptext = List alle faneblade
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = Slip fanebladet her for at fastgøre det
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
@@ -1323,3 +1410,136 @@ onboarding-checklist-button-label = Afslut opsætning
 onboarding-aw-finish-setup-button =
     .label = Afslut opsætning
     .tooltiptext = Afslut opsætningen af { -brand-short-name }
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = Udvidet beskyttelse mod sporing er slået til
+trustpanel-etp-label-disabled = Udvidet beskyttelse mod sporing er slået fra
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = Udvidet beskyttelse mod sporing: slået til for { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = Udvidet beskyttelse mod sporing: slået fra for { $host }
+trustpanel-etp-description-enabled = Hvis noget på webstedet ikke ser ud til at virke som det skal, så prøv at slå beskyttelse fra.
+trustpanel-etp-description-disabled = { -brand-product-name } mener, at virksomheder bør overvåge dig mindre. Vi blokerer så mange sporings-mekanismer som muligt, når du aktiverer beskyttelse.
+trustpanel-connection-label-secure = Forbindelsen er sikker
+trustpanel-connection-label-insecure = Forbindelsen er ikke sikker
+trustpanel-header-enabled = { -brand-product-name } beskytter dig
+trustpanel-description-enabled = Du er beskyttet. Vi giver dig besked, hvis vi opdager noget.
+trustpanel-header-disabled = Du har slået beskyttelse fra
+trustpanel-description-disabled = { -brand-product-name } er ikke aktiveret. Vi foreslår, at du slår beskyttelse til igen.
+trustpanel-clear-cookies-button = Ryd cookies og websteds-data
+trustpanel-privacy-link = Indstillinger for beskyttelse af dit privatliv
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = Ryd cookies og websteds-data for { $host }
+trustpanel-clear-cookies-description = Ved at fjerne cookies og webstedsdata kan du blive logget ud fra websteder, og indkøbskurve kan blive ryddet.
+trustpanel-clear-cookies-subview-button-clear = Ryd
+trustpanel-clear-cookies-subview-button-cancel = Annuller
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = Forbindelses-sikkerhed for { $host }
+trustpanel-connection-secure = Din forbindelse til dette websted er sikker.
+trustpanel-connection-not-secure = Din forbindelse til webstedet er ikke sikker.
+trustpanel-siteinformation-morelink = Mere information om webstedet
+trustpanel-blocker-see-all = Vis alle
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = Sporingsbeskyttelse for { $host }
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header =
+    { $count ->
+        [one] <span>{ $count }</span> sporings-mekanisme blokeret på dette websted
+       *[other] <span>{ $count }</span> sporings-mekanismer blokeret på dette websted
+    }
+trustpanel-blocker-description = { -brand-product-name } mener, at virksomheder bør overvåge dig mindre. Så vi blokerer så mange som muligt.
+trustpanel-blocked-header = { -brand-product-name } blokerede disse ting for dig:
+trustpanel-tracking-header = { -brand-product-name } tillod disse ting, så websteder ikke går i stykker:
+trustpanel-tracking-description = Uden sporings-mekanismer fungerer nogle knapper, formularer og loginfelter muligvis ikke.
+trustpanel-insecure-section-header = Din forbindelse er ikke sikker
+trustpanel-insecure-description = De data, du sender til dette websted, er ikke krypteret. De kan ses, stjæles eller ændres.
+trustpanel-list-label-tracking-cookies =
+    { $count ->
+        [one] { $count } sporings-cookie på tværs af websteder
+       *[other] { $count } sporings-cookies på tværs af websteder
+    }
+trustpanel-list-label-tracking-content = Sporings-indhold
+trustpanel-list-label-fingerprinter =
+    { $count ->
+        [one] { $count } fingerprinter
+       *[other] { $count } fingerprinters
+    }
+trustpanel-list-label-social-tracking =
+    { $count ->
+        [one] { $count } sporing via sociale medier
+       *[other] { $count } sporinger via sociale medier
+    }
+trustpanel-list-label-cryptominer =
+    { $count ->
+        [one] { $count } cryptominer
+       *[other] { $count } cryptominers
+    }
+trustpanel-social-tracking-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } blokerede { $count } sporing via sociale medier
+       *[other] { -brand-product-name } blokerede { $count } sporinger via sociale medier
+    }
+trustpanel-social-tracking-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } tillod { $count } sporing via sociale medier
+       *[other] { -brand-product-name } tillod { $count } sporinger via sociale medier
+    }
+trustpanel-social-tracking-tab-list-header = Disse websteder forsøger at spore dig:
+trustpanel-tracking-cookies-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } blokerede { $count } sporings-cookie på tværs af websteder
+       *[other] { -brand-product-name } blokerede { $count } sporings-cookies på tværs af websteder
+    }
+trustpanel-tracking-cookies-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } tillod { $count } sporings-cookie på tværs af websteder
+       *[other] { -brand-product-name } tillod { $count } sporings-cookies på tværs af websteder
+    }
+trustpanel-tracking-cookies-tab-list-header = Disse websteder forsøger at spore dig:
+trustpanel-tracking-content-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } blokerede { $count } sporings-mekanisme
+       *[other] { -brand-product-name } blokerede { $count } sporings-mekanismer
+    }
+trustpanel-tracking-content-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } tillod { $count } sporings-mekanisme
+       *[other] { -brand-product-name } tillod { $count } sporings-mekanismer
+    }
+trustpanel-tracking-content-tab-list-header = Disse websteder forsøger at spore dig:
+trustpanel-fingerprinter-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } blokerede { $count } fingerprinter
+       *[other] { -brand-product-name } blokerede { $count } fingerprinters
+    }
+trustpanel-fingerprinter-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } tillod { $count } fingerprinter
+       *[other] { -brand-product-name } tillod { $count } fingerprinters
+    }
+trustpanel-fingerprinter-list-header = Disse websteder forsøger at fingerprinte dig:
+trustpanel-cryptominer-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } blokerede { $count } cryptominer
+       *[other] { -brand-product-name } blokerede { $count } cryptominers
+    }
+trustpanel-cryptominer-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } tillod { $count } cryptominer
+       *[other] { -brand-product-name } tillod { $count } cryptominers
+    }
+trustpanel-cryptominer-tab-list-header = Disse websteder forsøger at lave cryptomining:

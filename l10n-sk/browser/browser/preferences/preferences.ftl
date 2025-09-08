@@ -4,9 +4,6 @@
 
 do-not-track-description = Požiadať webové stránky pomocou príznaku “Do Not Track”, aby vás nesledovali
 do-not-track-removal = Príznak “Nesledovať” (Do Not Track) už nie je podporovaný
-do-not-track-description2 =
-    .label = Odosielať webovým stránkam požiadavku “Nesledovať” (Do Not Track).
-    .accesskey = w
 do-not-track-learn-more = Ďalšie informácie
 do-not-track-option-default-content-blocking-known =
     .label = Len ak je zapnuté blokovanie známych sledovacích prvkov
@@ -16,6 +13,8 @@ global-privacy-control-description =
     .label = Požiadať webové stránky, aby nepredávali ani nezdieľali moje údaje
     .accesskey = i
 non-technical-privacy-header = Predvoľby ochrany súkromia na webových stránkach
+non-technical-privacy-label =
+    .aria-label = { non-technical-privacy-header }
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -71,6 +70,8 @@ focus-search =
     .key = f
 close-button =
     .aria-label = Zavrieť
+do-not-track-removal2 =
+    .label = Príznak “Nesledovať” (Do Not Track) už nie je podporovaný
 
 ## Browser Restart Dialog
 
@@ -271,10 +272,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = Váš výber farieb má prednosť pred vzhľadom webových stránok. <a data-l10n-name="colors-link">Spravovať farby</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = Váš výber farieb má prednosť pred vzhľadom webových stránok.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Témy vzhľadu { -brand-short-name(case: "gen") } môžete spravovať v okne <a data-l10n-name="themes-link">Správcu doplnkov</a>.
@@ -1277,12 +1274,27 @@ content-blocking-etp-standard-tcp-rollout-learn-more = Ďalšie informácie
 content-blocking-etp-standard-tcp-title = Zahŕňa Úplnú ochranu súborov cookie, našu najvýkonnejšiu funkciu ochrany súkromia vôbec
 content-blocking-warning-title = Pozor!
 content-blocking-and-isolating-etp-warning-description-3 = Toto nastavenie môže spôsobiť, že niektoré webové stránky nebudú zobrazovať obsah alebo nebudú správne fungovať. Pre webové stránky, o ktorých vieme, že ich môže vaša konfigurácia ovplyvniť, poskytujeme voliteľné výnimky. Ak chcete znížiť riziko nefunkčných webových stránok, povoľte tieto výnimky sledovania. Ak sa stránka javí ako nefunkčná, môžete pre túto stránku vypnúť ochranu sledovania, aby sa načítal všetok obsah a problém sa nahlásil, aby sme ho mohli pomôcť vyriešiť pre všetkých.
+content-blocking-warning-title-2 = Niektoré stránky nemusia fungovať správne s prísnou ochranou pred sledovaním
+# “Fix site issues” references the string content-blocking-exceptions-subheader
+content-blocking-and-isolating-etp-warning-description-4 = { -brand-short-name } odporúča použiť nastavenia v sekcii “Oprava problémov so stránkami” na zníženie počtu nefunkčných funkcií a obsahu stránok. Ak sa stránka zdá byť nefunkčná, skúste pre túto stránku vypnúť ochranu pred sledovaním, aby sa načítal všetok obsah.
 content-blocking-and-isolating-etp-warning-description-2 = Toto nastavenie môže ovplyvniť fungovanie niektorých stránok. Ak sa vám stránka zdá rozbitá, vypnutie ochrany pred sledovaním by vám mohlo pomôcť načítať všetok obsah.
 content-blocking-warning-learn-how = Ďalšie informácie
 content-blocking-baseline-exceptions =
     .label = Povoliť { -brand-short-name(case: "dat") } automaticky aplikovať výnimky potrebné na zabránenie závažným poruchám webových stránok.
+content-blocking-baseline-exceptions-2 =
+    .label = Pomáha načítavať stránky a funkcie odblokovaním iba základných prvkov, ktoré môžu obsahovať sledovacie programy. Zahŕňa najbežnejšie problémy.
 content-blocking-convenience-exceptions =
     .label = Automaticky tiež aplikovať výnimky, ktoré sú potrebné iba na opravu menších problémov či sprístupnenie funkcií na zvýšenie pohodlia.
+# This option to fix minor site issues must be used with the option to fix major site issues (string content-blocking-baseline-exceptions-2)
+content-blocking-convenience-exceptions-2 =
+    .label = Obnovuje veci ako videá v článku alebo sekcie komentárov odblokovaním prvkov, ktoré môžu obsahovať sledovacie prvky. Toto môže znížiť problémy so stránkou, ale ponúka menšiu ochranu. Musí sa použiť s opravami závažných problémov.
+content-blocking-baseline-label = Opraviť hlavné problémy so stránkami (odporúčané)
+content-blocking-convenience-label = Opraviť menšie problémy so stránkami
+content-blocking-exceptions-subheader = Oprava problémov so stránkami
+content-blocking-baseline-uncheck-warning-dialog-title = Naozaj chcete vypnúť opravy?
+content-blocking-baseline-uncheck-warning-dialog-body = Toto nastavenie pomáha riešiť najčastejšie problémy so stránkami. Ak ho vypnete, niektoré stránky nemusia fungovať a { -brand-short-name } vám nebude vedieť pomôcť s riešením týchto problémov.
+content-blocking-baseline-uncheck-warning-dialog-ok-button = Vypnúť opravy
+content-blocking-baseline-uncheck-warning-dialog-cancel-button = Ponechať opravy zapnuté
 content-blocking-reload-description = Aby sa zmeny prejavili, musíte obnoviť vaše karty.
 content-blocking-reload-tabs-button =
     .label = Obnoviť všetky karty
@@ -1337,6 +1349,14 @@ permissions-location = Poloha
 permissions-location-settings =
     .label = Nastavenia…
     .accesskey = e
+permissions-localhost = Aplikácie a služby v zariadení
+permissions-localhost-settings =
+    .label = Nastavenia…
+    .accesskey = t
+permissions-local-network = Zariadenia v lokálnej sieti
+permissions-local-network-settings =
+    .label = Nastavenia…
+    .accesskey = t
 permissions-xr = Virtuálna realita
 permissions-xr-settings =
     .label = Nastavenia…
@@ -1430,8 +1450,6 @@ addon-recommendations-link = Ďalšie informácie
 # or builds with no Telemetry support available.
 collection-health-report-disabled = Odosielanie údajov je v konfigurácii tohto zostavenia zakázané
 collection-backlogged-crash-reports-with-link = Povoliť { -brand-short-name(case: "dat") } odosielať vo vašom mene správy o zlyhaní <a data-l10n-name="crash-reports-link">Ďalšie informácie</a>
-    .accesskey = P
-collection-backlogged-crash-reports = Povoliť { -brand-short-name(case: "dat") } odosielať vo vašom mene správy o zlyhaní
     .accesskey = P
 privacy-segmentation-section-header = Nové funkcie, ktoré vylepšujú vaše prehliadanie
 privacy-segmentation-section-description = Keď ponúkame funkcie, ktoré využívajú vaše údaje, aby vám poskytli ešte lepšiu skúsenosť:

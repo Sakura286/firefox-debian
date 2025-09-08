@@ -166,11 +166,6 @@ main-context-menu-copy-link-simple =
 main-context-menu-copy-clean-link =
     .label = Պատճենել մաքուր հղումը
     .accesskey = u
-# This command copies the link, removing additional
-# query parameters used to track users across sites.
-main-context-menu-strip-on-share-link =
-    .label = Պատճենել առանց կայքի հետագծման
-    .accesskey = u
 
 ## Media (video/audio) controls
 ##
@@ -272,6 +267,10 @@ main-context-menu-image-info =
 main-context-menu-image-desc =
     .label = Դիտել նկարագրությունը
     .accesskey = ն
+# Variables
+#   $engine (String) - Name of the search engine that will perform the search.
+main-context-menu-visual-search =
+    .label = Որոնել պատկեր { $engine }-ով
 main-context-menu-video-save-as =
     .label = Պահպանել տեսանյութը որպես...
     .accesskey = լ
@@ -394,3 +393,5 @@ main-context-menu-open-link-in-container-tab =
 main-context-menu-reveal-password =
     .label = Բացահայտել գաղտնաբառը
     .accesskey = v
+# The label of a badge shown in menu items to call out new features.
+main-context-menu-new-feature-badge = Նոր

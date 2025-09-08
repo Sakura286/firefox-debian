@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,16 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — Merdeiñ prevez
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Merdeiñ prevez
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — Merdeiñ prevez
+       *[other] { -brand-full-name } Merdeiñ prevez
+    }
 
 ##
 
@@ -362,7 +364,6 @@ quickactions-cmd-print = moullañ
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Enrollañ ar bajenn evel PDF
 quickactions-cmd-savepdf2 = pdf, enrollañ ar bajenn
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Digeriñ ur prenestr prevez
 quickactions-cmd-private = Merdeiñ prevez
@@ -776,11 +777,15 @@ urlbar-searchmode-actions =
     .label = Oberoù
 urlbar-searchmode-exit-button =
     .tooltiptext = Serriñ
+urlbar-searchmode-default =
+    .tooltiptext = Lusker enklask dre ziouer
 # Label shown on the top of Searchmode Switcher popup. After this label, the
 # available search engines will be listed.
 urlbar-searchmode-popup-description = Ar wech-mañ, klask gant:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Arventennoù enklask
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Nevez
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1104,9 +1109,6 @@ tabs-toolbar-list-all-tabs =
 restore-session-startup-suggestion-message = <strong>Digeriñ an ivinelloù kent?</strong> Gallout a rit assav hoc'h estez kent adalek al lañser arload { -brand-short-name } <img data-l10n-name="icon"/>, dindan Roll istor
 restore-session-startup-suggestion-button = Diskouez din penaos ober
 
-## Infobar shown when the user tries to open a file picker and file pickers are blocked by enterprise policy
-
-
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
 
 data-reporting-notification-message = { -brand-short-name } a dreuzkas roadennoù ent emgefreek da { -vendor-short-name } evit gwellaat ho skiant-prenet.
@@ -1143,10 +1145,6 @@ unified-extensions-button-quarantined =
     .tooltiptext =
         Askouezhioù
         Ul lodenn eus an askouezhioù n'int ket aotreet
-
-## Unified extensions button when some extensions are disabled (e.g. through add-ons blocklist).
-## Note that the new line is intentionally part of the tooltip.
-
 
 ## Private browsing reset button
 
@@ -1245,5 +1243,10 @@ file-picker-crashed-show-in-folder =
     .label = Diskouez en teuliad
     .accessKey = t
 
-## Onboarding Finish Setup checklist
+## The urlbar trust panel
 
+trustpanel-clear-cookies-subview-button-clear = Skarzhañ
+trustpanel-clear-cookies-subview-button-cancel = Nullañ
+trustpanel-connection-not-secure = N’oc’h ket kennasket d’al lec’hienn-mañ en un doare sur.
+trustpanel-siteinformation-morelink = Muioc’h a ditouroù diwar-benn al lec’hienn
+trustpanel-blocker-see-all = Gwelet pep tra

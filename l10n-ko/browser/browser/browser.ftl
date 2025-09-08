@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,19 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — { $profile-name } — 사생활 보호 모드
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — 사생활 보호 모드
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — 사생활 보호 모드
+       *[other] { -brand-full-name } 사생활 보호 모드
+    }
+# This is only used on macOS; on other OSes we use the full private window
+# title (so including the brand name) as a suffix
+browser-main-private-suffix-for-content = 사생활 보호 모드
 
 ##
 
@@ -141,6 +146,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = 메시지 패널 열기
 urlbar-geolocation-notification-anchor =
     .tooltiptext = 위치 요청 패널 열기
+urlbar-localhost-notification-anchor =
+    .tooltiptext = 이 사이트에 대한 로컬 기기 접근 관리
+urlbar-local-network-notification-anchor =
+    .tooltiptext = 이 사이트에 대한 로컬 네트워크 접근 공유 관리
 urlbar-xr-notification-anchor =
     .tooltiptext = 가상 현실 권한 패널 열기
 urlbar-storage-access-anchor =
@@ -207,6 +216,9 @@ urlbar-result-menu-show-less-frequently =
     .label = 덜 자주 보기
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = 날씨 제안을 표시하지 않음
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = 메뉴 열기
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = 의견을 보내 주셔서 감사합니다
@@ -238,6 +250,10 @@ urlbar-search-mode-actions = 작업
 
 urlbar-geolocation-blocked =
     .tooltiptext = 이 사이트의 위치 정보 사용을 차단했습니다.
+urlbar-localhost-blocked =
+    .tooltiptext = 이 사이트의 로컬 기기 연결을 차단했습니다.
+urlbar-local-network-blocked =
+    .tooltiptext = 이 사이트의 로컬 네트워크 연결을 차단했습니다.
 urlbar-xr-blocked =
     .tooltiptext = 이 웹 사이트에 대한 가상 현실 기기 접근을 차단했습니다.
 urlbar-web-notifications-blocked =
@@ -390,7 +406,6 @@ quickactions-cmd-print = 인쇄, print
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = 페이지를 PDF로 저장
 quickactions-cmd-savepdf2 = pdf, save page, 페이지 저장
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = 사생활 보호 창 열기
 quickactions-cmd-private = 사생활 보호 모드, private browsing
@@ -786,6 +801,60 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · 스폰서
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = 검색 표시줄에서 바로 주식 시장 데이터를 확인하세요
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = { -vendor-short-name }와 검색 쿼리 데이터를 공유하면 파트너사로부터 시장 동향 및 추가 정보를 확인할 수 있습니다. <a data-l10n-name="learn-more-link">더 알아보기</a>
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = 제안 표시
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = 나중에
+urlbar-result-realtime-opt-in-dismiss = 닫기
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = 이 제안을 표시하지 않음
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = 시장 제안을 표시하지 않음
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = 의견을 보내 주셔서 감사합니다. 시장 제안이 더 이상 표시되지 않습니다.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = 의견을 보내 주셔서 감사합니다. 이 제안이 더 이상 표시되지 않습니다.
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown = { $name } · { $daysUntilStart }일 후
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range = { $name } · { $daysUntilStart }일 후 시작
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing = { $name } · { $daysUntilEnd }일 후 종료
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · 오늘
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · 오늘 종료
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -819,6 +888,8 @@ urlbar-searchmode-default =
 urlbar-searchmode-popup-description = 이번만 검색:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = 검색 설정
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = 신규
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1146,6 +1217,10 @@ tabs-toolbar-list-all-tabs =
     .label = 탭 전체 목록
     .tooltiptext = 탭 전체 목록
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = 탭을 고정하려면 여기에 놓으세요
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
@@ -1312,3 +1387,76 @@ onboarding-checklist-button-label = 설정 완료
 onboarding-aw-finish-setup-button =
     .label = 설정 완료
     .tooltiptext = { -brand-short-name } 설정 완료
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = 향상된 추적 방지 켜짐
+trustpanel-etp-label-disabled = 향상된 추적 방지 꺼짐
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = 향상된 추적 방지: { $host }에 대해 켜짐
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = 향상된 추적 방지: { $host }에 대해 꺼짐
+trustpanel-etp-description-enabled = 이 사이트에서 뭔가 손상된 것처럼 보이면 보호 기능을 꺼보세요.
+trustpanel-etp-description-disabled = { -brand-product-name }는 회사가 사용자를 덜 팔로우해야 한다고 생각합니다. 보호 기능을 켜면 가능한 많은 추적기를 차단합니다.
+trustpanel-connection-label-secure = 안전한 연결
+trustpanel-connection-label-insecure = 안전하지 않은 연결
+trustpanel-header-enabled = { -brand-product-name }가 감시 중
+trustpanel-description-enabled = 보호받고 있습니다. 뭔가를 발견하면 알려드리겠습니다
+trustpanel-header-disabled = 보호 기능을 사용 중지함
+trustpanel-description-disabled = { -brand-product-name }가 비번 상태입니다. 보호 기능을 다시 켜는 것이 좋습니다.
+trustpanel-clear-cookies-button = 쿠키 및 사이트 데이터 지우기
+trustpanel-privacy-link = 개인 정보 설정
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = { $host }에 대한 쿠키 및 사이트 데이터 지우기
+trustpanel-clear-cookies-description = 쿠키와 사이트 데이터를 제거하면 웹사이트에서 로그아웃되고 장바구니가 비워질 수 있습니다.
+trustpanel-clear-cookies-subview-button-clear = 지우기
+trustpanel-clear-cookies-subview-button-cancel = 취소
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = { $host }에 대한 연결 보호
+trustpanel-connection-secure = 이 사이트에 안전하게 연결되었습니다.
+trustpanel-connection-not-secure = 이 사이트에 안전하게 연결되어 있지 않습니다.
+trustpanel-siteinformation-morelink = 사이트 정보 더보기
+trustpanel-blocker-see-all = 모두 보기
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = { $host }에 대한 추적 보호
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header = 이 사이트에서 <span>{ $count }</span>개의 추적기가 차단됨
+trustpanel-blocker-description = { -brand-product-name }는 회사가 사용자를 덜 팔로우해야 한다고 생각합니다. 그래서 우리는 가능한 한 많이 차단합니다.
+trustpanel-blocked-header = { -brand-product-name }가 다음 항목을 차단했습니다:
+trustpanel-tracking-header = { -brand-product-name }가 사이트가 깨지지 않도록 다음 항목을 허용했습니다:
+trustpanel-tracking-description = 추적기가 없으면 일부 버튼, 양식 및 로그인 필드가 작동하지 않을 수 있습니다.
+trustpanel-insecure-section-header = 연결이 안전하지 않음
+trustpanel-insecure-description = 사용자가 이 사이트에 보내는 데이터는 암호화되지 않습니다. 이 데이터는 열람, 도난 또는 변조될 수 있습니다.
+trustpanel-list-label-tracking-cookies = { $count }개의 교차 사이트 추적 쿠키
+trustpanel-list-label-tracking-content = 추적 콘텐츠
+trustpanel-list-label-fingerprinter = { $count }개의 디지털 지문
+trustpanel-list-label-social-tracking = { $count }개의 소셜 미디어 추적기
+trustpanel-list-label-cryptominer = { $count }개의 암호화폐 채굴기
+trustpanel-social-tracking-blocking-tab-header = { -brand-product-name }가 소셜 미디어 추적기 { $count }개를 차단함
+trustpanel-social-tracking-not-blocking-tab-header = { -brand-product-name }가 소셜 미디어 추적기 { $count }개를 허용함
+trustpanel-social-tracking-tab-list-header = 다음 사이트가 사용자를 추적하고 있습니다:
+trustpanel-tracking-cookies-blocking-tab-header = { -brand-product-name }가 교차 사이트 추적 쿠키 { $count }개를 차단함
+trustpanel-tracking-cookies-not-blocking-tab-header = { -brand-product-name }가 교차 사이트 추적 쿠키 { $count }개를 허용함
+trustpanel-tracking-cookies-tab-list-header = 다음 사이트가 사용자를 추적하고 있습니다:
+trustpanel-tracking-content-blocking-tab-header = { -brand-product-name }가 추적기 { $count }개를 차단함
+trustpanel-tracking-content-not-blocking-tab-header = { -brand-product-name }가 추적기 { $count }개를 허용함
+trustpanel-tracking-content-tab-list-header = 다음 사이트가 사용자를 추적하고 있습니다:
+trustpanel-fingerprinter-blocking-tab-header = { -brand-product-name }가 디지털 지문 { $count }개를 차단함
+trustpanel-fingerprinter-not-blocking-tab-header = { -brand-product-name }가 디지털 지문 { $count }개를 허용함
+trustpanel-fingerprinter-list-header = 다음 사이트가 디지털 지문을 수집하려고 합니다:
+trustpanel-cryptominer-blocking-tab-header = { -brand-product-name }가 암호화폐 채굴기 { $count }개를 차단함
+trustpanel-cryptominer-not-blocking-tab-header = { -brand-product-name }가 암호화폐 채굴기 { $count }개를 허용함
+trustpanel-cryptominer-tab-list-header = 다음 사이트는 암호화폐 채굴을 시도합니다:

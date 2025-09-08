@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,19 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — Ιδιωτική περιήγηση
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Ιδιωτική περιήγηση
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — Ιδιωτική περιήγηση
+       *[other] Ιδιωτική περιήγηση { -brand-full-name }
+    }
+# This is only used on macOS; on other OSes we use the full private window
+# title (so including the brand name) as a suffix
+browser-main-private-suffix-for-content = Ιδιωτική περιήγηση
 
 ##
 
@@ -141,6 +146,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = Άνοιγμα πλαισίου μηνυμάτων
 urlbar-geolocation-notification-anchor =
     .tooltiptext = Άνοιγμα πίνακα αιτήματος τοποθεσίας
+urlbar-localhost-notification-anchor =
+    .tooltiptext = Διαχειριστείτε την πρόσβαση στις τοπικές συσκευές για αυτόν τον ιστότοπο
+urlbar-local-network-notification-anchor =
+    .tooltiptext = Διαχειριστείτε τον διαμοιρασμό της πρόσβασης στο τοπικό δίκτυό σας με αυτόν τον ιστότοπο
 urlbar-xr-notification-anchor =
     .tooltiptext = Άνοιγμα πίνακα δικαιωμάτων εικονικής πραγματικότητας
 urlbar-storage-access-anchor =
@@ -207,6 +216,9 @@ urlbar-result-menu-show-less-frequently =
     .label = Εμφάνιση σπανιότερα
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = Να μην εμφανίζονται προτάσεις καιρού
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Άνοιγμα μενού
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Ευχαριστούμε για τα σχόλιά σας
@@ -238,6 +250,10 @@ urlbar-search-mode-actions = Ενέργειες
 
 urlbar-geolocation-blocked =
     .tooltiptext = Έχετε αποκλείσει τις πληροφορίες τοποθεσίας σε αυτόν τον ιστότοπο.
+urlbar-localhost-blocked =
+    .tooltiptext = Έχετε αποκλείσει τις συνδέσεις με τις τοπικές συσκευές για αυτόν τον ιστότοπο.
+urlbar-local-network-blocked =
+    .tooltiptext = Έχετε αποκλείσει τις συνδέσεις με το τοπικό δίκτυο για αυτόν τον ιστότοπο.
 urlbar-xr-blocked =
     .tooltiptext = Έχετε αποκλείσει την πρόσβαση συσκευών εικονικής πραγματικότητας σε αυτόν τον ιστότοπο.
 urlbar-web-notifications-blocked =
@@ -390,7 +406,6 @@ quickactions-cmd-print = εκτύπωση
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Αποθήκευση σελίδας ως PDF
 quickactions-cmd-savepdf2 = pdf, αποθήκευση σελίδας
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Άνοιγμα ιδιωτικού παραθύρου
 quickactions-cmd-private = ιδιωτική περιήγηση, ανώνυμη περιήγηση
@@ -662,7 +677,7 @@ urlbar-placeholder-with-name =
 urlbar-remote-control-notification-anchor2 =
     .tooltiptext = Το πρόγραμμα περιήγησης ελέγχεται απομακρυσμένα (αιτία: { $component })
 urlbar-permissions-granted =
-    .tooltiptext = Έχετε χορηγήσει επιπλέον άδειες σε αυτόν τον ιστότοπο.
+    .tooltiptext = Έχετε χορηγήσει πρόσθετα δικαιώματα σε αυτόν τον ιστότοπο.
 urlbar-switch-to-tab =
     .value = Εναλλαγή σε καρτέλα:
 # Used to indicate that a selected autocomplete entry is provided by an extension.
@@ -790,6 +805,72 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · Χορηγία
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = Λάβετε δεδομένα χρηματιστηρίου στη γραμμή αναζήτησης
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = Να εμφανίζονται ενημερώσεις μετοχών και άλλες από τους συνεργάτες μας όταν κοινοποιούνται δεδομένα ερωτημάτων αναζήτησης στη { -vendor-short-name }. <a data-l10n-name="learn-more-link">Μάθετε περισσότερα</a>
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Εμφάνιση προτάσεων
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Όχι τώρα
+urlbar-result-realtime-opt-in-dismiss = Απόρριψη
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = Να μην εμφανίζονται αυτές οι προτάσεις
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = Να μην εμφανίζονται προτάσεις μετοχών
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = Ευχαριστούμε για τα σχόλιά σας. Δεν θα βλέπετε πλέον προτάσεις μετοχών.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = Ευχαριστούμε για τα σχόλιά σας. Δεν θα βλέπετε πλέον αυτές τις προτάσεις.
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown =
+    { $daysUntilStart ->
+        [one] { $name } · Σε { $daysUntilStart } ημέρα
+       *[other] { $name } · Σε { $daysUntilStart } ημέρες
+    }
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range =
+    { $daysUntilStart ->
+        [one] { $name } · Ξεκινά σε { $daysUntilStart } ημέρα
+       *[other] { $name } · Ξεκινά σε { $daysUntilStart } ημέρες
+    }
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing =
+    { $daysUntilEnd ->
+        [one] { $name } · Τελειώνει σε { $daysUntilEnd } ημέρα
+       *[other] { $name } · Τελειώνει σε { $daysUntilEnd } ημέρες
+    }
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · Σήμερα
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · Τελειώνει σήμερα
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -823,6 +904,8 @@ urlbar-searchmode-default =
 urlbar-searchmode-popup-description = Αυτήν τη φορά αναζήτηση με:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Ρυθμίσεις αναζήτησης
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Νέα
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1150,6 +1233,10 @@ tabs-toolbar-list-all-tabs =
     .label = Παράθεση όλων των καρτελών
     .tooltiptext = Παράθεση όλων των καρτελών
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = Αποθέστε εδώ την καρτέλα για καρφίτσωμα
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
@@ -1158,7 +1245,7 @@ restore-session-startup-suggestion-button = Εμφάνιση οδηγιών
 
 ## Infobar shown when the user tries to open a file picker and file pickers are blocked by enterprise policy
 
-filepicker-blocked-infobar = Η εταιρεία σας έχει αποκλείσει την πρόσβαση σε τοπικά αρχεία αυτού του υπολογιστή
+filepicker-blocked-infobar = Ο οργανισμός σας έχει αποκλείσει την πρόσβαση στα τοπικά αρχεία αυτού του υπολογιστή
 
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
 
@@ -1245,7 +1332,7 @@ refresh-blocked-allow =
 firefox-relay-offer-why-to-use-relay = Οι ασφαλείς και εύχρηστες μάσκες μας, προστατεύουν την ταυτότητά σας και αποτρέπουν τα ανεπιθύμητα μηνύματα κρύβοντας τη διεύθυνση email σας.
 # Variables:
 #  $useremail (String): user email that will receive messages
-firefox-relay-offer-what-relay-provides = Όλα τα email που αποστέλλονται στις μάσκες email σας θα προωθηθούν στη διεύθυνση <strong>{ $useremail }</strong> (εκτός εάν αποφασίσετε να τα αποκλείσετε).
+firefox-relay-offer-what-relay-provides = Όλα τα email που αποστέλλονται στις μάσκες email σας θα προωθούνται στο <strong>{ $useremail }</strong> (εκτός εάν αποφασίσετε να τα αποκλείσετε).
 firefox-relay-offer-legal-notice = Κάνοντας κλικ στο «Χρήση μάσκας email», συμφωνείτε με τους <label data-l10n-name="tos-url">Όρους υπηρεσίας</label> και τη <label data-l10n-name="privacy-url">Σημείωση απορρήτου </label>.
 
 ## Add-on Pop-up Notifications
@@ -1320,3 +1407,136 @@ onboarding-checklist-button-label = Ολοκλήρωση ρύθμισης
 onboarding-aw-finish-setup-button =
     .label = Ολοκλήρωση ρύθμισης
     .tooltiptext = Ολοκλήρωση της ρύθμισης του { -brand-short-name }
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = Η Ενισχυμένη προστασία από καταγραφή είναι ενεργή
+trustpanel-etp-label-disabled = Η Ενισχυμένη προστασία από καταγραφή είναι ανενεργή
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = Ενισχυμένη προστασία από καταγραφή: ενεργή στο { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = Ενισχυμένη προστασία από καταγραφή: ανενεργή στο { $host }
+trustpanel-etp-description-enabled = Εάν κάτι δεν λειτουργεί σωστά σε αυτόν τον ιστότοπο, δοκιμάστε να απενεργοποιήσετε την προστασία.
+trustpanel-etp-description-disabled = Το { -brand-product-name } θεωρεί ότι οι εταιρείες θα πρέπει να σας ακολουθούν λιγότερο. Αποκλείουμε όσο περισσότερους ιχνηλάτες μπορούμε όταν ενεργοποιείτε την προστασία.
+trustpanel-connection-label-secure = Ασφαλής σύνδεση
+trustpanel-connection-label-insecure = Μη ασφαλής σύνδεση
+trustpanel-header-enabled = Το { -brand-product-name } είναι σε επιφυλακή
+trustpanel-description-enabled = Προστατεύεστε. Αν εντοπίσουμε κάτι, θα σας ενημερώσουμε.
+trustpanel-header-disabled = Απενεργοποιήσατε την προστασία
+trustpanel-description-disabled = Το { -brand-product-name } είναι εκτός υπηρεσίας. Προτείνουμε να ενεργοποιήσετε ξανά την προστασία.
+trustpanel-clear-cookies-button = Απαλοιφή cookie και δεδομένων ιστοτόπου
+trustpanel-privacy-link = Ρυθμίσεις απορρήτου
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = Απαλοιφή cookie και δεδομένων ιστοτόπου για το { $host }
+trustpanel-clear-cookies-description = Η διαγραφή των cookie και των δεδομένων ιστοτόπων ενδέχεται να σας αποσυνδέσει από ιστοτόπους και να αδειάσει τα καλάθια αγορών.
+trustpanel-clear-cookies-subview-button-clear = Απαλοιφή
+trustpanel-clear-cookies-subview-button-cancel = Ακύρωση
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = Προστασία σύνδεσης για το { $host }
+trustpanel-connection-secure = Η σύνδεσή σας με αυτόν τον ιστότοπο είναι ασφαλής.
+trustpanel-connection-not-secure = Η σύνδεσή σας με αυτόν τον ιστότοπο δεν είναι ασφαλής.
+trustpanel-siteinformation-morelink = Περισσότερες πληροφορίες ιστοτόπου
+trustpanel-blocker-see-all = Προβολή όλων
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = Προστασία από καταγραφή για το { $host }
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header =
+    { $count ->
+        [one] <span>{ $count }</span> αποκλεισμένος ιχνηλάτης στον ιστότοπο
+       *[other] <span>{ $count }</span> αποκλεισμένοι ιχνηλάτες στον ιστότοπο
+    }
+trustpanel-blocker-description = Το { -brand-product-name } θεωρεί ότι οι εταιρείες πρέπει να σας ακολουθούν λιγότερο. Αποκλείουμε λοιπόν όσους περισσότερους μπορούμε.
+trustpanel-blocked-header = Το { -brand-product-name } απέκλεισε τα παρακάτω στοιχεία για εσάς:
+trustpanel-tracking-header = Το { -brand-product-name } επέτρεψε τα παρακάτω στοιχεία για την εύρυθμη λειτουργία των ιστοτόπων:
+trustpanel-tracking-description = Χωρίς τους ιχνηλάτες, ορισμένα κουμπιά, φόρμες και πεδία σύνδεσης ενδέχεται να μην λειτουργούν.
+trustpanel-insecure-section-header = Η σύνδεσή σας δεν είναι ασφαλής
+trustpanel-insecure-description = Τα δεδομένα που στέλνετε σε αυτόν τον ιστότοπο δεν είναι κρυπτογραφημένα. Μπορούν να προβληθούν, να υποκλαπούν ή να αλλοιωθούν.
+trustpanel-list-label-tracking-cookies =
+    { $count ->
+        [one] { $count } cookie καταγραφής μεταξύ ιστοτόπων
+       *[other] { $count } cookie καταγραφής μεταξύ ιστοτόπων
+    }
+trustpanel-list-label-tracking-content = Περιεχόμενο καταγραφής
+trustpanel-list-label-fingerprinter =
+    { $count ->
+        [one] { $count } fingerprinter
+       *[other] { $count } fingerprinter
+    }
+trustpanel-list-label-social-tracking =
+    { $count ->
+        [one] { $count } ιχνηλάτης κοινωνικών δικτύων
+       *[other] { $count } ιχνηλάτες κοινωνικών δικτύων
+    }
+trustpanel-list-label-cryptominer =
+    { $count ->
+        [one] { $count } cryptominer
+       *[other] { $count } cryptominer
+    }
+trustpanel-social-tracking-blocking-tab-header =
+    { $count ->
+        [one] Το { -brand-product-name } απέκλεισε { $count } ιχνηλάτη κοινωνικών δικτύων
+       *[other] Το { -brand-product-name } απέκλεισε { $count } ιχνηλάτες κοινωνικών δικτύων
+    }
+trustpanel-social-tracking-not-blocking-tab-header =
+    { $count ->
+        [one] Το { -brand-product-name } επέτρεψε { $count } ιχνηλάτη κοινωνικών δικτύων
+       *[other] Το { -brand-product-name } επέτρεψε { $count } ιχνηλάτες κοινωνικών δικτύων
+    }
+trustpanel-social-tracking-tab-list-header = Αυτοί οι ιστότοποι προσπαθούν να σας καταγράψουν:
+trustpanel-tracking-cookies-blocking-tab-header =
+    { $count ->
+        [one] Το { -brand-product-name } απέκλεισε { $count } cookie καταγραφής μεταξύ ιστοτόπων
+       *[other] Το { -brand-product-name } απέκλεισε { $count } cookie καταγραφής μεταξύ ιστοτόπων
+    }
+trustpanel-tracking-cookies-not-blocking-tab-header =
+    { $count ->
+        [one] Το { -brand-product-name } επέτρεψε { $count } cookie καταγραφής μεταξύ ιστοτόπων
+       *[other] Το { -brand-product-name } επέτρεψε { $count } cookie καταγραφής μεταξύ ιστοτόπων
+    }
+trustpanel-tracking-cookies-tab-list-header = Αυτοί οι ιστότοποι προσπαθούν να σας καταγράψουν:
+trustpanel-tracking-content-blocking-tab-header =
+    { $count ->
+        [one] Το { -brand-product-name } απέκλεισε { $count } ιχνηλάτη
+       *[other] Το { -brand-product-name } απέκλεισε { $count } ιχνηλάτες
+    }
+trustpanel-tracking-content-not-blocking-tab-header =
+    { $count ->
+        [one] Το { -brand-product-name } επέτρεψε { $count } ιχνηλάτη
+       *[other] Το { -brand-product-name } επέτρεψε { $count } ιχνηλάτες
+    }
+trustpanel-tracking-content-tab-list-header = Αυτοί οι ιστότοποι προσπαθούν να σας καταγράψουν:
+trustpanel-fingerprinter-blocking-tab-header =
+    { $count ->
+        [one] Το { -brand-product-name } απέκλεισε { $count } fingerprinter
+       *[other] Το { -brand-product-name } απέκλεισε { $count } fingerprinter
+    }
+trustpanel-fingerprinter-not-blocking-tab-header =
+    { $count ->
+        [one] Το { -brand-product-name } επέτρεψε { $count } fingerprinter
+       *[other] Το { -brand-product-name } επέτρεψε { $count } fingerprinter
+    }
+trustpanel-fingerprinter-list-header = Αυτοί οι ιστότοποι προσπαθούν να σας αναλύσουν το ψηφιακό σας αποτύπωμα:
+trustpanel-cryptominer-blocking-tab-header =
+    { $count ->
+        [one] Το { -brand-product-name } απέκλεισε { $count } cryptominer
+       *[other] Το { -brand-product-name } απέκλεισε { $count } cryptominer
+    }
+trustpanel-cryptominer-not-blocking-tab-header =
+    { $count ->
+        [one] Το { -brand-product-name } επέτρεψε { $count } cryptominer
+       *[other] Το { -brand-product-name } επέτρεψε { $count } cryptominer
+    }
+trustpanel-cryptominer-tab-list-header = Αυτοί οι ιστότοποι προσπαθούν να εξορύξουν κρυπτονομίσματα:

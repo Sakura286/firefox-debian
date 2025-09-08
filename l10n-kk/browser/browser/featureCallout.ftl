@@ -99,6 +99,7 @@ perplexity-callout-theme-2-title = Perplexity қолданып көріңіз: �
 perplexity-callout-theme-1-subtitle-1 = Perplexity қолданып көріңіз. Дереккөздері көрсетілген толық жауаптарды алғыңыз келсе, оны іздеу батырмасынан таңдаңыз.
 perplexity-callout-theme-1-subtitle-2 = Сұрақтар қойыңыз. Толық, дәлелді жауаптар алыңыз. Perplexity қолданып көру үшін оны іздеу батырмасынан таңдаңыз.
 perplexity-callout-theme-2-subtitle-1 = Perplexity сұраңыз. Толық жауаптар мен дереккөздері беріледі.
+perplexity-callout-theme-2-subtitle-2 = Сұрақтар қойыңыз. Толық, дәлелді жауаптар алыңыз.
 perplexity-callout-primary-label = Perplexity сұрау
 perplexity-callout-secondary-label-1 = Елемеу
 perplexity-callout-secondary-label-2 = Түсіндім
@@ -110,6 +111,12 @@ fxa-adoption-passwords-title = Пароль сақталды. Оның сақт�
 fxa-adoption-passwords-subtitle = Парольдеріңізді құрылғыларыңызбен шифрленген түрде синхрондау арқылы қорғаңыз.
 # Opens Mozilla accounts sign-up page
 fxa-adoption-passwords-primary-button-label = Тіркелу
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-new-device-primary-label = Қазір синхрондау
+windows-10-eos-sync-general-title-2 = Қазір парольдер бен бетбелгілеріңіздің көшірмесін жасап алу үшін қолайлы сәт.
+windows-10-eos-sync-tour-title-1 = Беттер тым көп пе? Беттерді топтарға біріктіріп ретке келтіріңіз.
 
 ## Sidebar Strings
 
@@ -134,10 +141,12 @@ sidebar-pins-callout-cta-button = Бетті бекіту
 
 ## Pinning Tabs Strings
 
+pin-tabs-callout-1-title = Маңызды беттерді қол жетімді жерде сақтаңыз
 pin-tabs-callout-cta-1-button = Бұл бетті бекіту
 pin-tabs-callout-2-title = Жиі кіретін беттерді бекітіңіз
 pin-tabs-callout-cta-2-button = Бұл бетті бекіту
 pin-tabs-callout-3-title = Маңызды сайттарды қол жетімді жерде сақтаңыз
+pin-tabs-callout-4-title = Жиі кіретін сайттарды бекітіңіз
 
 ## Sidebar Onboarding Strings
 

@@ -473,7 +473,10 @@ available-updates-heading = K dispozícii je aktualizácia
 recent-updates-heading = Naposledy aktualizované
 release-notes-loading = Načítava sa…
 release-notes-error = Pri načítaní poznámok k vydaniu sa vyskytla chyba.
+addon-permissions-heading = Oprávnenia
 addon-permissions-empty2 = Toto rozšírenie nevyžaduje žiadne povolenia.
+addon-permissions-required-label = Vyžadované:
+addon-permissions-optional-label = Voliteľné:
 addon-permissions-empty = Toto rozšírenie nevyžaduje žiadne povolenia
 addon-permissions-required = Nevyhnutné povolenia pre splnenie základných funkcií:
 addon-permissions-optional = Voliteľné povolenia pre splnenie prídavných funkcií:
@@ -532,8 +535,6 @@ details-notification-hard-blocked-other =
     .message = Tento doplnok je zablokovaný z dôvodu porušenia pravidiel Mozilly a bol preto zakázaný.
 details-notification-unsigned-link = Ďalšie informácie
 details-notification-blocked = Doplnok { $name } bol zablokovaný kvôli problémom so stabilitou alebo bezpečnosťou.
-details-notification-blocked2 =
-    .message = Doplnok { $name } bol zablokovaný kvôli problémom so stabilitou alebo bezpečnosťou.
 details-notification-blocked-link2 = Zobraziť podrobnosti
 details-notification-soft-blocked-extension-disabled =
     .message = Toto rozšírenie je obmedzené z dôvodu porušovania pravidiel Mozilly a bolo preto zakázané. Môžete ho povoliť, ale môže to byť riskantné.
@@ -546,8 +547,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Zobraziť podrobnosti
 details-notification-blocked-link = Ďalšie informácie
 details-notification-softblocked = Doplnok { $name } zapríčiňuje problémy so stabilitou alebo bezpečnosťou.
-details-notification-softblocked2 =
-    .message = Doplnok { $name } zapríčiňuje problémy so stabilitou alebo bezpečnosťou.
 details-notification-softblocked-link = Ďalšie informácie
 details-notification-gmp-pending = Doplnok { $name } bude čoskoro nainštalovaný.
 details-notification-gmp-pending2 =
@@ -573,6 +572,10 @@ permissions-data-addon-button = Povolenia a údaje
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = Používané rozšírením { $extensionName }
+addon-permissions-data-collection-heading = Zber údajov
+addon-permissions-data-collection-empty = Vývojár uvádza, že toto rozšírenie nevyžaduje zhromažďovanie údajov.
+addon-data-collection-provided = Informácie poskytnuté vývojárom rozšírenia
+addon-data-collection-learnmore = Ďalšie informácie o zbere údajov
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 

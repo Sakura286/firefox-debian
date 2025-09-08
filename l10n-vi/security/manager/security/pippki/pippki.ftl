@@ -48,9 +48,6 @@ download-cert-view-cert =
     .label = Xem
 download-cert-view-text = Kiểm định chứng chỉ của CA
 
-## Client Authorization Ask dialog
-
-
 ## Client Authentication Ask dialog
 
 client-auth-window =
@@ -92,8 +89,6 @@ client-auth-cert-remember-always =
     .label = Vĩnh viễn
 client-auth-cert-remember-temporarily =
     .label = Cho phiên này
-client-auth-cert-remember-box =
-    .label = Ghi nhớ quyết định này
 
 ## Set password (p12) dialog
 

@@ -169,11 +169,6 @@ main-context-menu-preview-link =
 main-context-menu-copy-clean-link =
     .label = Copiază linkul curat
     .accesskey = u
-# This command copies the link, removing additional
-# query parameters used to track users across sites.
-main-context-menu-strip-on-share-link =
-    .label = Copiază linkul fără urmărirea site-ului
-    .accesskey = u
 
 ## Media (video/audio) controls
 ##
@@ -275,6 +270,10 @@ main-context-menu-image-info =
 main-context-menu-image-desc =
     .label = Vezi descrierea
     .accesskey = D
+# Variables
+#   $engine (String) - Name of the search engine that will perform the search.
+main-context-menu-visual-search =
+    .label = Caută imaginea cu { $engine }
 main-context-menu-video-save-as =
     .label = Salvează videoclipul ca…
     .accesskey = v
@@ -300,7 +299,7 @@ main-context-menu-send-to-device =
 ##
 
 main-context-menu-use-saved-login =
-    .label = Folosește datele de autentificare salvate
+    .label = Folosește credențialele salvate
     .accesskey = o
 # Displayed when there are saved passwords and the user clicks inside a username or password field
 main-context-menu-use-saved-password =
@@ -316,7 +315,7 @@ main-context-menu-suggest-strong-password =
     .label = Sugerează o parolă puternică...
     .accesskey = S
 main-context-menu-manage-logins2 =
-    .label = Gestionează datele de autentificare
+    .label = Gestionează credențialele
     .accesskey = M
 main-context-menu-manage-passwords =
     .label = Gestionează parolele
@@ -352,7 +351,7 @@ main-context-menu-frame-save-as =
     .label = Salvează cadrul ca…
     .accesskey = F
 main-context-menu-frame-print =
-    .label = Tipărește cadrul…
+    .label = Listează cadrul…
     .accesskey = p
 main-context-menu-frame-view-source =
     .label = Vezi sursa cadrului
@@ -361,7 +360,7 @@ main-context-menu-frame-view-info =
     .label = Vezi informații despre cadru
     .accesskey = I
 main-context-menu-print-selection-2 =
-    .label = Tipărește selecția…
+    .label = Listează selecția…
     .accesskey = r
 main-context-menu-view-selection-source =
     .label = Vezi sursa selecției
@@ -397,3 +396,5 @@ main-context-menu-open-link-in-container-tab =
 main-context-menu-reveal-password =
     .label = Arată parola
     .accesskey = v
+# The label of a badge shown in menu items to call out new features.
+main-context-menu-new-feature-badge = Nou

@@ -48,9 +48,6 @@ download-cert-view-cert =
     .label = הצגה
 download-cert-view-text = בחן אישור של רשות אישורים
 
-## Client Authorization Ask dialog
-
-
 ## Client Authentication Ask dialog
 
 client-auth-window =
@@ -90,8 +87,6 @@ client-auth-cert-remember-always =
     .label = לצמיתות
 client-auth-cert-remember-temporarily =
     .label = להפעלה זו בלבד
-client-auth-cert-remember-box =
-    .label = שמירת הבחירה הזו
 
 ## Set password (p12) dialog
 

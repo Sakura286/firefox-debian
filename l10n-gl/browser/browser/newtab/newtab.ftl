@@ -56,6 +56,9 @@ newtab-topsites-add-shortcut-header = Novo atallo
 newtab-topsites-edit-topsites-header = Editar sitio favorito
 newtab-topsites-edit-shortcut-header = Editar o atallo
 newtab-topsites-add-shortcut-label = Engadir atallo
+newtab-topsites-add-shortcut-title =
+    .title = Engadir atallo
+    .aria-label = Engadir atallo
 newtab-topsites-title-label = Título
 newtab-topsites-title-input =
     .placeholder = Escribir un título
@@ -84,6 +87,14 @@ newtab-confirm-delete-history-p2 = Non é posíbel desfacer esta acción.
 ## Top Sites - Sponsored label
 
 newtab-topsite-sponsored = Patrocinado
+
+## Label used by screen readers for pinned top sites
+
+# Variables:
+#   $title (string) - The label or hostname of the site.
+topsite-label-pinned =
+    .aria-label = { $title } (fixado)
+    .title = { $title }
 
 ## Context Menu - Action Tooltips.
 
@@ -312,9 +323,6 @@ newtab-custom-pocket-sponsored = Historias patrocinadas
 newtab-custom-pocket-show-recent-saves = Mostrar o gardado recentemente
 newtab-custom-recent-title = Actividade recente
 newtab-custom-recent-subtitle = Unha selección de sitios e contido recentes
-newtab-custom-recent-toggle =
-    .label = Actividade recente
-    .description = Unha selección de sitios e contido recentes
 newtab-custom-weather-toggle =
     .label = Tempo
     .description = Predición de hoxe dunha ollada
@@ -438,7 +446,6 @@ newtab-weather-menu-change-location = Cambiar localización
 newtab-weather-change-location-search-input-placeholder =
     .placeholder = Busca localización
     .aria-label = Busca localización
-newtab-weather-change-location-search-input = Busca localización
 newtab-weather-menu-weather-display = Pantalla do tempo
 # Display options are:
 # - Simple: Displays a current weather condition icon and the current temperature
@@ -539,6 +546,12 @@ newtab-custom-wallpaper-title = Os fondos de pantalla personalizados están aqu�
 newtab-custom-wallpaper-subtitle = Carga o teu propio fondo de pantalla ou escolle unha cor personalizada para personalizar { -brand-product-name }.
 newtab-custom-wallpaper-cta = Téntao
 
+## Strings for new user activation custom wallpaper highlight
+
+newtab-new-user-custom-wallpaper-title = Escolle un fondo de pantalla para facer teu { -brand-product-name }
+newtab-new-user-custom-wallpaper-subtitle = Fai que cada nova pestana se sinta como na casa con fondos de pantalla e cores personalizados.
+newtab-new-user-custom-wallpaper-cta = Probar agora
+
 ## Strings for download mobile highlight
 
 newtab-download-mobile-highlight-title = Descargar { -brand-product-name } para móbil
@@ -579,8 +592,6 @@ newtab-toast-thanks-for-reporting =
 
 ## Strings for trending searches
 
-# "Trending on Google" refers to the trending topics coming from Google Search, usually seen when a user is focused on the search bar
-newtab-trending-searches-trending-on-google = Tendencias en Google
 newtab-trending-searches-show-trending =
     .title = Mostrar buscas en tendencia
 newtab-trending-searches-hide-trending =

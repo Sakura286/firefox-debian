@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,16 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — Tunigin tusligt
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Tunigin tusligt
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — Tunigin tusligt
+       *[other] { -brand-full-name } Tunigin tusligt
+    }
 
 ##
 
@@ -205,6 +207,9 @@ urlbar-result-menu-report-inaccurate-location =
     .label = Mmel adig ur nban ara
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = UR d-skanay ara isumar n liḥala n tegnawt
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Ldi umuɣ
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Tanemmirt ɣef tamawt-ik
@@ -387,7 +392,6 @@ quickactions-cmd-print = siggez
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Sekles asebter s PDF
 quickactions-cmd-savepdf2 = pdf, asebter n usekles
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Ldi asfaylu uslig
 quickactions-cmd-private = tunigin tusligt
@@ -695,6 +699,8 @@ urlbar-result-action-visit = Rzu
 # Variables
 # $container (String): the name of the target container
 urlbar-result-action-switch-tab-with-container = Uɣal ɣer yiccer · <span>{ $container }</span>
+# Used when the target tab is in a tab group that doesn't have a label.
+urlbar-result-action-tab-group-unnamed = Agraw arussin
 # Allows the user to visit a URL that was previously copied to the clipboard.
 urlbar-result-action-visit-from-clipboard = Rzu seg tecfawt
 # Directs a user to press the Tab key to perform a search with the specified
@@ -784,6 +790,15 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } ⋅ S lmendad
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Sken isumar
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Mačči tura
+urlbar-result-realtime-opt-in-dismiss = Zgel
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -810,11 +825,15 @@ urlbar-searchmode-actions =
     .label = Tigawin
 urlbar-searchmode-exit-button =
     .tooltiptext = Mdel
+urlbar-searchmode-default =
+    .tooltiptext = Amsedday n unadi amezwer
 # Label shown on the top of Searchmode Switcher popup. After this label, the
 # available search engines will be listed.
 urlbar-searchmode-popup-description = Tikkelt-a, nadi s:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Iɣewwaren n unadi
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Amaynut
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1225,9 +1244,6 @@ refresh-blocked-allow =
     .label = Sireg
     .accesskey = A
 
-## Firefox Relay integration
-
-
 ## Add-on Pop-up Notifications
 
 popup-notification-addon-install-unsigned =
@@ -1292,3 +1308,21 @@ onboarding-checklist-button-label = Fakk asbeddi
 onboarding-aw-finish-setup-button =
     .label = Fakk asbeddi
     .tooltiptext = Fakk asbeddi { -brand-short-name }
+
+## The urlbar trust panel
+
+trustpanel-etp-description-enabled = Ma yella wayen ur nteddu ara ɣef usmel-a, εreḍ ad tsenseḍ ammesten.
+trustpanel-connection-label-secure = Taɣellist n tuqqna
+trustpanel-connection-label-insecure = Tuqqna taraɣelsant
+trustpanel-header-disabled = Tsenseḍ ammesten
+trustpanel-clear-cookies-button = Sfeḍ inagan n tuqna akked isefka n usmel
+trustpanel-privacy-link = Iɣewwaren n tbaḍnit
+trustpanel-clear-cookies-subview-button-clear = Sfeḍ
+trustpanel-clear-cookies-subview-button-cancel = Sefsex
+trustpanel-blocker-see-all = Wali akk
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-insecure-section-header = Tuqqna-inek d taraɣellsant
+trustpanel-list-label-tracking-content = Agbur n uḍfaṛ

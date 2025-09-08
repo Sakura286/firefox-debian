@@ -45,6 +45,8 @@ avatar-selector-save-button =
     .label = Spremi
 avatar-selector-upload-file = Prenesi datoteku
 avatar-selector-drag-file = Ili povuci datoteku ovamo
+avatar-selector-add-image = Dodaj sliku
+avatar-selector-crop = Obreži
 edit-profile-page-no-name = Zadaj ime ovom profilu kako bi ga kasnije lakše pronašao/la. Preimenuj ga bilo kada.
 edit-profile-page-duplicate-name = Ime profila se već koristi. Pokušaj s novim imenom.
 edit-profile-page-profile-saved = Spremljeno
@@ -114,22 +116,83 @@ book-avatar-alt =
     .alt = Knjiga
 briefcase-avatar-alt =
     .alt = Aktovka
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = Platno
 flower-avatar-alt =
     .alt = Cvijet
+folder-avatar-alt =
+    .alt = Mapa
+hammer-avatar-alt =
+    .alt = Čekić
 heart-avatar-alt =
     .alt = Srce
+heart-rate-avatar-alt =
+    .alt = Otkucaji srca
+history-avatar-alt =
+    .alt = Povijest
+leaf-avatar-alt =
+    .alt = List
+lightbulb-avatar-alt =
+    .alt = Žarulja
+makeup-avatar-alt =
+    .alt = Šminka
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = Poruka
+musical-note-avatar-alt =
+    .alt = Nota
+palette-avatar-alt =
+    .alt = Paleta
+paw-print-avatar-alt =
+    .alt = Otisak šape
+plane-avatar-alt =
+    .alt = Avion
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = Poklon
 shopping-avatar-alt =
     .alt = Kolica za kupnju
+soccer-avatar-alt =
+    .alt = Nogomet
+sparkle-single-avatar-alt =
+    .alt = Iskra
 star-avatar-alt =
     .alt = Zvijezda
+video-game-controller-avatar-alt =
+    .alt = Kontroler za videoigre
 custom-avatar-alt =
     .alt = Prilagođeni avatar
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = Standardni favicon
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = Dijamant
+barbell-avatar-alt =
+    .alt = Šipka s utezima
+bike-avatar-alt =
+    .alt = Bicikl
 
 ## Labels for default avatar icons
 
 book-avatar = Knjiga
 briefcase-avatar = Aktovka
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = Platno
+custom-avatar = Prilagođeni avatar
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = Standardni favicon
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = Dijamant
 flower-avatar = Cvijet
+folder-avatar = Mapa
+hammer-avatar = Čekić
 heart-avatar = Srce
+heart-rate-avatar = Otkucaji srca
+history-avatar = Povijest
+leaf-avatar = List
+lightbulb-avatar = Žarulja
+makeup-avatar = Šminka
 shopping-avatar = Kolica za kupnju
 star-avatar = Zvijezda

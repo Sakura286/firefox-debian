@@ -25,6 +25,8 @@ experimental-features-group-webpage-display =
     .label = Pokazanje webstrony
 experimental-features-group-customize-browsing =
     .label = Přiměrće swoje přehladowanje
+experimental-features-group-productivity =
+    .label = Produktiwita
 # Contextual Password Manager in sidebar
 experimental-features-contextual-password-manager =
     .label = Hesła w bóčnicy
@@ -51,3 +53,23 @@ experimental-features-link-previews-description-no-ai =
 experimental-features-newtab-sections-follow-block =
     .label = Temowe wotrězki a Slědować/Blokować za stawiznički strony Nowy rajtark
 experimental-features-newtab-sections-follow-block-description = Organizujće stawiznički na wašej stronje Nowy rajtark w temowych wotrězkach (sport, cyroba, zabawa a wjace) za bóle strukturowane dožiwjenje, kotrež da so lochko skenować. Wužiwajće našej wodźenskej elementaj Slědować a Blokować, zo byšće přiměrił, kotry wobsah widźiće. <a data-l10n-name="connect">Měnjenje dźělić</a>
+# Firefox Web Apps
+experimental-features-fx-web-apps =
+    .label = Wašej nadawkowej lajsće sydła přidać
+# “Add tab to taskbar” is found in the tooltip text of `-taskbar-tab-urlbar-button-open`.
+experimental-features-fx-web-apps-description = Wočińće sydła, kotrež husto wopytujeće jako webnałoženje ze swojeje nadawkoweje lajsty. Pytajće za symbolom „Nadawkowej lajsće rajtark přidać“ naprawo pódla adresoweho pola, zo byšće te sydło w optimowanym woknje ze wšěmi škitami { -brand-product-name } startował. <a data-l10n-name="connect">Měnjenje dźělić</a>
+
+## New Tab Productivity Widgets
+
+# Lists Widget
+experimental-features-newtab-widget-lists =
+    .label = Lisćiny w { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-description = Wobchowajće lisćinu swojich nadawkow we wóčku, hdyž nowy rajtark wočinjeće. Wot zapakowanskich lisćinow do nakupowanskich lisćinow, čińće swoje plany w { -brand-product-name }. <a data-l10n-name="connect">Měnjenje zdźělić</a>
+# Timer Widget
+experimental-features-newtab-widget-timer =
+    .label = Časoměr w { -firefox-home-brand-name }
+experimental-features-newtab-widget-timer-description = Stajće časoměr, zo byšće koncentrowany wostał, zo by was storčił, zo byšće na puću wostał abo zaso nakładował. <a data-l10n-name="connect">Měnjenje zdźělić</a>
+# Lists and Timer Widget (Combined)
+experimental-features-newtab-widget-lists-and-timer =
+    .label = Lisćiny a časoměr w { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-and-timer-description = Wobchowajće swoju nadawkowu lisćinu we wóčku, hdyž nowy rajtark wočinjeće. Wot zapakowanskich lisćinow do nakupowanskich lisćinow, čińće swoje plany w { -brand-product-name }. Nastajće časoměr, zo byšće koncentrowany wostał, postorčće so, zo byšće w ćěri wostał abo dopomńće so, zo byšće swoje mocy zaso natankował. <a data-l10n-name="connect">Měnjenje zdźělić</a>

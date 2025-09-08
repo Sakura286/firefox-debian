@@ -462,7 +462,10 @@ available-updates-heading = Tillgängliga uppdateringar
 recent-updates-heading = Senaste uppdateringar
 release-notes-loading = Laddar…
 release-notes-error = Tyvärr, men det gick inte att läsa in versionsfakta.
+addon-permissions-heading = Behörigheter
 addon-permissions-empty2 = Detta tillägg kräver inga behörigheter.
+addon-permissions-required-label = Krävs:
+addon-permissions-optional-label = Valfri:
 addon-permissions-empty = Detta tillägg kräver inga behörigheter
 addon-permissions-required = Nödvändiga behörigheter för kärnfunktionalitet:
 addon-permissions-optional = Valfria behörigheter för extra funktionalitet:
@@ -521,8 +524,6 @@ details-notification-hard-blocked-other =
     .message = Det här tillägget är blockerat på grund av att det bryter mot Mozillas policyer och har inaktiverats.
 details-notification-unsigned-link = Mer information
 details-notification-blocked = { $name } har inaktiverats av säkerhets- eller stabilitetsskäl.
-details-notification-blocked2 =
-    .message = { $name } har inaktiverats av säkerhets- eller stabilitetsskäl.
 details-notification-blocked-link2 = Se detaljer
 details-notification-soft-blocked-extension-disabled =
     .message = Det här tillägget är begränsat på grund av att det bryter mot Mozillas policyer och har inaktiverats. Du kan aktivera det, men det kan vara riskabelt.
@@ -535,8 +536,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Se detaljer
 details-notification-blocked-link = Mer information
 details-notification-softblocked = { $name } har kända säkerhets- eller stabilitetsproblem.
-details-notification-softblocked2 =
-    .message = { $name } har kända säkerhets- eller stabilitetsproblem.
 details-notification-softblocked-link = Mer information
 details-notification-gmp-pending = { $name } kommer att installeras inom kort.
 details-notification-gmp-pending2 =
@@ -562,6 +561,10 @@ permissions-data-addon-button = Behörigheter och data
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = Används av tillägget { $extensionName }
+addon-permissions-data-collection-heading = Datainsamling
+addon-permissions-data-collection-empty = Utvecklaren säger att detta tillägg inte kräver datainsamling.
+addon-data-collection-provided = Information tillhandahållen av tilläggsutvecklaren
+addon-data-collection-learnmore = Lär dig mer om datainsamling
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 

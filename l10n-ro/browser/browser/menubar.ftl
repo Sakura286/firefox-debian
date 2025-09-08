@@ -91,7 +91,7 @@ menu-file-print-setup =
     .label = Aranjare în pagină…
     .accesskey = u
 menu-file-print =
-    .label = Tipărește…
+    .label = Listează…
     .accesskey = P
 menu-file-import-from-another-browser =
     .label = Importă dintr-un alt browser…
@@ -135,8 +135,6 @@ menu-view-history-button =
     .label = Istoric
 menu-view-synced-tabs-sidebar =
     .label = File sincronizate
-menu-view-megalist-sidebar =
-    .label = Parole
 menu-view-full-zoom =
     .label = Zoom
     .accesskey = Z
@@ -345,7 +343,7 @@ menu-help-exit-troubleshoot-mode =
     .label = Oprește modul de depanare
     .accesskey = M
 menu-help-switch-device =
-    .label = Comutarea pe un dispozitiv nou
+    .label = Trecere la un dispozitiv nou
     .accesskey = N
 # Label of the Help menu item. Either this or
 # menu-help-notdeceptive is shown.

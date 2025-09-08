@@ -48,9 +48,6 @@ download-cert-view-cert =
     .label = Voir
 download-cert-view-text = Examiner le certificat d’AC
 
-## Client Authorization Ask dialog
-
-
 ## Client Authentication Ask dialog
 
 client-auth-window =
@@ -92,8 +89,6 @@ client-auth-cert-remember-always =
     .label = De façon permanente
 client-auth-cert-remember-temporarily =
     .label = Pour cette session
-client-auth-cert-remember-box =
-    .label = Se souvenir de cette décision
 
 ## Set password (p12) dialog
 

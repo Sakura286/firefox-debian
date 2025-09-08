@@ -491,8 +491,6 @@ details-notification-hard-blocked-other =
     .message = حُظرت هذه الإضافة بسبب انتهاكه لسياسات Mozilla وعُطّلت.
 details-notification-unsigned-link = المزيد من المعلومات
 details-notification-blocked = عُطّلت { $name } لأسباب تتعلق بالأمن أو الثبات.
-details-notification-blocked2 =
-    .message = عُطّلت { $name } لأسباب تتعلق بالأمن أو الثبات.
 details-notification-blocked-link2 = اعرض التفاصيل
 details-notification-soft-blocked-extension-disabled =
     .message = حُظر هذا الامتداد بسبب انتهاكه لسياسات Mozilla وعُطّل. يمكنك تفعيله، ولكن هذا قد يكون محفوفًا بالمخاطر.
@@ -505,8 +503,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = اعرض التفاصيل
 details-notification-blocked-link = مزيد من المعلومات
 details-notification-softblocked = { $name } معروفة بتسببها لمشاكل في الأمن أو الثبات.
-details-notification-softblocked2 =
-    .message = { $name } معروفة بتسببها لمشاكل في الأمن أو الثبات.
 details-notification-softblocked-link = مزيد من المعلومات
 details-notification-gmp-pending = سينصّب { $name } حالًا.
 details-notification-gmp-pending2 =
@@ -520,10 +516,6 @@ plugins-openh264-name = مرماز الڤديو OpenH264 من سيسكو سيس�
 plugins-openh264-description = تنصّب Mozilla هذه الملحقة تلقائيا للتوافق مع معيار WebRTC و لتفعيل مكالمات WebRTC على الأجهزة التي تحتاج مرماز لڤديو H.264. انتقل إلى ‪http://www.openh264.org/‬ للاطلاع على المصدر البرمجي للمرماز و للاطلاع أكثر على التطبيق.
 plugins-widevine-name = وحدة Widevine لتعمية المحتوى من جوجل.
 plugins-widevine-description = تتيح هذه الملحقة تشغيل الوسائط المعمّاة لتتوافق ومواصفات امتدادات الوسائط المعمّاة. تستعمل المواقع عادةً الوسائط المعمّاة لتحميل محتواها الممتاز من النسخ. زُر https://www.w3.org/TR/encrypted-media/ لمزيد من المعلومات حول امتدادات الوسائط المعمّاة.
-
-## Headings for the Permissions tab in `about:addons` when the data collection
-## feature is enabled.
-
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 

@@ -45,6 +45,8 @@ avatar-selector-save-button =
     .label = Tallenna
 avatar-selector-upload-file = Lähetä tiedosto
 avatar-selector-drag-file = Tai vedä tiedosto tähän
+avatar-selector-add-image = Lisää kuva
+avatar-selector-crop = Rajaa
 edit-profile-page-no-name = Nimeä tämä profiili, jotta tunnistat sen myöhemmin. Nimeä se uudelleen milloin tahansa.
 edit-profile-page-duplicate-name = Profiilin nimi on jo käytössä. Kokeile toista nimeä.
 edit-profile-page-profile-saved = Tallennettu
@@ -93,6 +95,8 @@ profiles-light-theme = Vaalea
 profiles-dark-theme = Tumma
 # The default system theme
 profiles-system-theme = Järjestelmä
+profiles-system-theme-title =
+    .title = Käytä järjestelmän teemaa
 # This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-marigold-theme-2 = Kehäkukankeltainen
 # This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
@@ -107,6 +111,38 @@ profiles-ocean-theme-2 = Merensininen
 profiles-terracotta-theme-2 = Tiilenpunainen
 # This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-moss-theme-2 = Sammaleenvihreä
+profiles-gray-theme = Harmaa
+profiles-gray-theme-title =
+    .title = Käytä harmaata teemaa
+profiles-yellow-theme = Keltainen
+profiles-yellow-theme-title =
+    .title = Käytä keltaista teemaa
+profiles-orange-theme = Oranssi
+profiles-orange-theme-title =
+    .title = Käytä oranssia teemaa
+profiles-red-theme = Punainen
+profiles-red-theme-title =
+    .title = Käytä punaista teemaa
+profiles-pink-theme = Pinkki
+profiles-pink-theme-title =
+    .title = Käytä pinkkiä teemaa
+profiles-purple-theme = Liila
+profiles-purple-theme-title =
+    .title = Käytä liilaa teemaa
+profiles-violet-theme = Violetti
+profiles-violet-theme-title =
+    .title = Käytä violettia teemaa
+profiles-blue-theme = Sininen
+profiles-blue-theme-title =
+    .title = Käytä sinistä teemaa
+profiles-green-theme = Vihreä
+profiles-green-theme-title =
+    .title = Käytä vihreää teemaa
+profiles-cyan-theme = Syaani
+profiles-cyan-theme-title =
+    .title = Käytä syaania teemaa
+profiles-custom-theme-title =
+    .title = Käytä mukautettua teemaa
 
 ## Alternative text for default profile icons
 
@@ -114,22 +150,72 @@ book-avatar-alt =
     .alt = Kirja
 briefcase-avatar-alt =
     .alt = Salkku
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = Kangas
 flower-avatar-alt =
     .alt = Kukka
+folder-avatar-alt =
+    .alt = Kansio
+hammer-avatar-alt =
+    .alt = Vasara
 heart-avatar-alt =
     .alt = Sydän
+heart-rate-avatar-alt =
+    .alt = Syke
+leaf-avatar-alt =
+    .alt = Lehti
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = Viesti
+musical-note-avatar-alt =
+    .alt = Nuotti
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = Lahja
 shopping-avatar-alt =
     .alt = Ostoskärryt
 star-avatar-alt =
     .alt = Tähti
+video-game-controller-avatar-alt =
+    .alt = Peliohjain
 custom-avatar-alt =
     .alt = Mukautettu profiilikuva
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = Oletusarvoinen favicon
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = Timantti
 
 ## Labels for default avatar icons
 
 book-avatar = Kirja
 briefcase-avatar = Salkku
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = Kangas
+custom-avatar = Mukautettu profiilikuva
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = Oletusarvoinen favicon
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = Timantti
 flower-avatar = Kukka
+folder-avatar = Kansio
+hammer-avatar = Vasara
 heart-avatar = Sydän
+heart-rate-avatar = Syke
+leaf-avatar = Lehti
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = Viesti
+musical-note-avatar = Nuotti
+# Present refers to a gift box, not the current time period
+present-avatar = Lahja
 shopping-avatar = Ostoskärryt
 star-avatar = Tähti
+video-game-controller-avatar = Peliohjain
+custom-avatar-crop-view =
+    .aria-label = Rajaa kuvanäkymä
+custom-avatar-crop-area =
+    .aria-label = Säädä rajausaluetta
+custom-avatar-drag-handle =
+    .aria-label = Muuta rajausalueen kokoa

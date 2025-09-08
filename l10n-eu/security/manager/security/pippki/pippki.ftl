@@ -48,9 +48,6 @@ download-cert-view-cert =
     .label = Ikusi
 download-cert-view-text = Aztertu AZren ziurtagiriak
 
-## Client Authorization Ask dialog
-
-
 ## Client Authentication Ask dialog
 
 client-auth-window =
@@ -92,8 +89,6 @@ client-auth-cert-remember-always =
     .label = Modu iraunkorrean
 client-auth-cert-remember-temporarily =
     .label = Saio honetarako
-client-auth-cert-remember-box =
-    .label = Gogoratu erabaki hau
 
 ## Set password (p12) dialog
 

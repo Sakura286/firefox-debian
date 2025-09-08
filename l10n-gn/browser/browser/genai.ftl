@@ -90,10 +90,18 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Eñomi jeike pya’eha chatbot-pe
-genai-menu-no-provider =
-    .label = Eporandu chatbot IA reheguápe
 genai-menu-choose-chatbot =
     .label = Eiporavo IA Chatbot
+genai-menu-ask-generic-2 =
+    .label = Eporandu IA Chatbot-pe
+    .accesskey = h
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = Eporandu { $provider }-pe
+    .accesskey = h
+genai-menu-no-provider-2 =
+    .label = Eporandu IA Chatbot-pe
+    .accesskey = h
 
 ## Chatbot header
 
@@ -117,6 +125,11 @@ genai-options-hide-shortcut =
     .label = Eñomi jeike pya’eha eiporavóvo moñe’ẽrã
 genai-options-about-chatbot =
     .label = Umi AI chatbots in { -brand-short-name }
+
+## Chatbot message
+
+genai-page-warning =
+    .message = Kuatiarogue ipuku rupi, kóva peteĩ mombykypyre.
 
 ## Chatbot footer
 
@@ -210,3 +223,36 @@ link-preview-reading-time =
         [one] { $range } aravo amoñe’ẽha
        *[other] { $range } aravokuéra amoñe’ẽha
     }
+# Error message displayed when a link preview cannot be generated
+link-preview-error-message = Ndajarekói hecha ypy ko juajuha rehegua
+# Text for the link to visit the original URL when in error state
+link-preview-visit-link = Eike juajuhápe
+# Error message when we can't generate key points (summary highlights or main ideas of page content) for a page
+link-preview-generation-error-missing-data = Ndaikatúi jahecha mba’eporã ko ñanduti roguépe g̃uarã.
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = Oĩvaicha osẽvaíva.
+# Text for the retry link when generation fails
+link-preview-generation-retry = Eha’ãjey
+# Button that opens the Link Preview settings
+link-preview-settings-button =
+    .title = Emboheko juajuha rechaha ypy
+link-preview-settings-enable =
+    .label = Embojuruja juajuha hecha ypy
+    .description = Eikutu ápe emboguejy hag̃ua kuatiarogue reratee, hape ha hetave eiporúvo jeike pya’eha térã eikutu akatúa gotyo juajuhápe.
+# Title that appears when user is shown the opt-in flow for link previews
+link-preview-optin-title = ¿Ehechave IA ndive?
+# Onboarding card title for long press
+link-preview-onboarding-title-long-press = Ipyahu: Eikutu ha ejopy are juajuha hecha ypy ojekuaa hag̃ua
+# Header for the key points section
+link-preview-key-points-header = Kyta ha’etéva
+# Disclaimer for AI-generated key points
+link-preview-key-points-disclaimer = Umi kyta jarýi omoheñóiva IA ha orekokuaáva jejavy.
+# Progress message for the first-time setup
+# $progress (number) - The percentage value 1-100 indicating the progress of the setup.
+link-preview-setup = Ñemboheko ñepyrgua • <strong>{ $progress } %</strong>
+# Message indicating faster performance after initial setup
+link-preview-setup-faster-next-time = Ehecháta pyaʼeve umi kyta jarýi ambue oútavape.
+# Onboarding card See a preview button
+link-preview-onboarding-button = Ehecha hechaha ypy
+# Onboarding card Close button
+link-preview-onboarding-close = Emboty

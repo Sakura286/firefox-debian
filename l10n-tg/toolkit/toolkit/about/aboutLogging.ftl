@@ -31,6 +31,7 @@ about-logging-no-log-modules = Ҳеҷ
 about-logging-no-log-file = Ҳеҷ
 about-logging-logging-preset-selector-text = Сабти рӯйдодҳои пешфарз:
 about-logging-with-profiler-stacks-checkbox = Фаъол кардани пайгирии даста барои паёмҳои сабти рӯйдодҳо
+about-logging-with-javascript-tracing-checkbox = Фаъол кардани пайгирии «JavaScript»
 about-logging-menu =
     .title = Имконоти иловагӣ
 
@@ -54,6 +55,8 @@ about-logging-preset-webcodecs-label = WebCodecs
 about-logging-preset-webcodecs-description = Модулҳои сабти рӯйдодҳо барои ташхиси масъалаҳои марбут ба василаҳои рамзёбӣ ва рамзгузории аудио/видеои «WebCodecs» ва василаҳои рамзёбии тасвирҳо
 about-logging-preset-ml-label = Омӯзиши мошинӣ
 about-logging-preset-ml-description = Модулҳои сабти рӯйдодҳо барои ташхиси масъалаҳои омӯзиши мошинӣ
+about-logging-preset-web-compat-label = Мутобиқати веб
+about-logging-preset-web-compat-description = Модулҳои сабти рӯйдодҳо барои ташхиси масъалаҳои мутобиқати веб
 about-logging-preset-webgpu-label = WebGPU
 about-logging-preset-webgpu-description = Модулҳои сабти рӯйдодҳо барои ташхиси масъалаҳои «WebGPU»
 about-logging-preset-gfx-label = Графика

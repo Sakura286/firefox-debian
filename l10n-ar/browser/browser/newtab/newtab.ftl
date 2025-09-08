@@ -56,6 +56,9 @@ newtab-topsites-add-shortcut-header = اختصار جديد
 newtab-topsites-edit-topsites-header = حرّر الموقع الشائع
 newtab-topsites-edit-shortcut-header = حرّر الاختصار
 newtab-topsites-add-shortcut-label = أضِف اختصارًا
+newtab-topsites-add-shortcut-title =
+    .title = أضِف اختصارًا
+    .aria-label = أضِف اختصارًا
 newtab-topsites-title-label = العنوان
 newtab-topsites-title-input =
     .placeholder = أدخل عنوانًا
@@ -306,9 +309,14 @@ newtab-custom-pocket-sponsored = قصص مموّلة
 newtab-custom-pocket-show-recent-saves = أظهِر عمليات الحفظ الأخيرة
 newtab-custom-recent-title = أحدث الأنشطة
 newtab-custom-recent-subtitle = مختارات من المواقع والمحتويات الحديثة
-newtab-custom-recent-toggle =
-    .label = أحدث الأنشطة
-    .description = مختارات من المواقع والمحتويات الحديثة
+newtab-custom-widget-weather-toggle =
+    .label = الطقس
+newtab-custom-widget-trending-search-toggle =
+    .label = عمليات البحث المُتداولة
+newtab-custom-widget-lists-toggle =
+    .label = قوائم
+newtab-custom-widget-timer-toggle =
+    .label = المؤقت
 newtab-custom-close-button = أغلِق
 newtab-custom-settings = أدِر المزيد من الإعدادات
 
@@ -371,9 +379,6 @@ feature-highlight-wallpaper =
     .title = { -newtab-wallpaper-feature-highlight-header }
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
 
-## Celestial
-
-
 ## New Tab Weather
 
 # Variables:
@@ -393,6 +398,16 @@ newtab-weather-menu-learn-more = اطّلع على المزيد
 
 ## Topic Labels
 
+newtab-topic-label-education = تعليم
+newtab-topic-label-health = صحة
+newtab-topic-label-hobbies = الألعاب
+# ”Money” = “Personal Finance”, refers to articles and stories that help readers better manage
+# and understand their personal finances – from saving money to buying a home. See the
+# “Curated by our editors“ section at the top of https://getpocket.com/explore/personal-finance for more context
+newtab-topic-label-finance = مال
+newtab-topic-label-society-parenting = تربية الأبناء
+newtab-topic-label-government = سياسة
+newtab-topic-label-education-science = علوم
 
 ## Topic Selection Modal
 
@@ -404,6 +419,7 @@ newtab-topic-selection-button-maybe-later = ربما لاحقا
 ## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
 ## e.g. Following the travel section of stories.
 
+newtab-section-follow-button = تابع
 newtab-section-unfollow-button = ألغِ المتابعة
 
 ## Button to block/unblock listed topics
@@ -428,9 +444,6 @@ newtab-custom-wallpaper-cta = جربه
 # "Scan the code" refers to scanning the QR code that appears above the body text that leads to Firefox for mobile download.
 newtab-download-mobile-highlight-body-variant-a = افحص الرمز للتصفح بشكل آمن أثناء التنقل.
 
-## Strings for shortcuts highlight
-
-
 ## Strings for reporting ads and content
 
 newtab-report-content-why-reporting-this =
@@ -449,6 +462,3 @@ newtab-report-cancel = ألغِ
 newtab-report-submit = أرسِل
 newtab-toast-thanks-for-reporting =
     .message = شكرا لك على الإبلاغ عن هذا.
-
-## Strings for trending searches
-

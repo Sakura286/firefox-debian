@@ -95,6 +95,8 @@ profiles-light-theme = Chiaro
 profiles-dark-theme = Scuro
 # The default system theme
 profiles-system-theme = Sistema
+profiles-system-theme-title =
+    .title = Applica il tema di sistema
 # This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-marigold-theme-2 = Giallo calendula
 # This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
@@ -109,6 +111,38 @@ profiles-ocean-theme-2 = Blu oceano
 profiles-terracotta-theme-2 = Rosso mattone
 # This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-moss-theme-2 = Verde muschio
+profiles-gray-theme = Grigio
+profiles-gray-theme-title =
+    .title = Applica il tema grigio
+profiles-yellow-theme = Giallo
+profiles-yellow-theme-title =
+    .title = Applica il tema giallo
+profiles-orange-theme = Arancio
+profiles-orange-theme-title =
+    .title = Applica il tema arancione
+profiles-red-theme = Rosso
+profiles-red-theme-title =
+    .title = Applica il tema rosso
+profiles-pink-theme = Rosa
+profiles-pink-theme-title =
+    .title = Applica il tema rosa
+profiles-purple-theme = Viola
+profiles-purple-theme-title =
+    .title = Applica il tema viola
+profiles-violet-theme = Violetto
+profiles-violet-theme-title =
+    .title = Applica il tema violetto
+profiles-blue-theme = Blu
+profiles-blue-theme-title =
+    .title = Applica il tema blu
+profiles-green-theme = Verde
+profiles-green-theme-title =
+    .title = Applica il tema verde
+profiles-cyan-theme = Ciano
+profiles-cyan-theme-title =
+    .title = Applica il tema ciano
+profiles-custom-theme-title =
+    .title = Applica il tema personalizzato
 
 ## Alternative text for default profile icons
 
@@ -148,7 +182,7 @@ musical-note-avatar-alt =
 palette-avatar-alt =
     .alt = Tavolozza
 paw-print-avatar-alt =
-    .alt = Impronta di una zampa
+    .alt = Impronta di zampa
 plane-avatar-alt =
     .alt = Aereo
 # Present refers to a gift box, not the current time period
@@ -177,10 +211,11 @@ barbell-avatar-alt =
 bike-avatar-alt =
     .alt = Bici
 
-## Labels for default avatar icons
+## Tooltips for default avatar icons
 
 book-avatar = Libro
 briefcase-avatar = Valigetta
+clock-avatar = Orologio
 # Canvas refers to an artist's painting canvas, not the general material
 canvas-avatar = Tela
 # Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
@@ -192,6 +227,8 @@ default-favicon-avatar = Icona predefinita
 diamond-avatar = Diamante
 flower-avatar = Fiore
 folder-avatar = Cartella
+# Globe refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+globe-avatar = Globo
 hammer-avatar = Martello
 heart-avatar = Cuore
 heart-rate-avatar = Frequenza cardiaca
@@ -203,14 +240,87 @@ makeup-avatar = Trucco
 message-avatar = Messaggio
 musical-note-avatar = Nota musicale
 palette-avatar = Tavolozza
-paw-print-avatar = Impronta di una zampa
+paw-print-avatar = Impronta di zampa
+picture-avatar = Quadro
 plane-avatar = Aereo
 # Present refers to a gift box, not the current time period
 present-avatar = Regalo
 shopping-avatar = Carrello
+soccer-ball-avatar = Pallone da calcio
 soccer-avatar = Pallone da calcio
 sparkle-single-avatar = Scintilla
 star-avatar = Stella
 video-game-controller-avatar = Controller per videogiochi
+custom-avatar-crop-back-button =
+    .aria-label = Indietro
+custom-avatar-crop-view =
+    .aria-label = Visualizzazione ritaglio immagine
+custom-avatar-crop-area =
+    .aria-label = Regola l’area di ritaglio
+custom-avatar-drag-handle =
+    .aria-label = Ridimensiona l’area di ritaglio
 barbell-avatar = Bilanciere
 bike-avatar = Bici
+
+## Tooltips for default avatar icons
+
+barbell-avatar-tooltip =
+    .tooltiptext = Usa l’icona bilanciere
+bike-avatar-tooltip =
+    .tooltiptext = Usa l’icona bici
+book-avatar-tooltip =
+    .tooltiptext = Usa l’icona libro
+briefcase-avatar-tooltip =
+    .tooltiptext = Usa l’icona valigetta
+picture-avatar-tooltip =
+    .tooltiptext = Usa l’icona quadro
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-tooltip =
+    .tooltiptext = Usa l’icona artigianato
+# Globe refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+globe-avatar-tooltip =
+    .tooltiptext = Usa l’icona globo
+diamond-avatar-tooltip =
+    .tooltiptext = Usa l’icona diamante
+flower-avatar-tooltip =
+    .tooltiptext = Usa l’icona fiore
+folder-avatar-tooltip =
+    .tooltiptext = Usa l’icona cartella
+hammer-avatar-tooltip =
+    .tooltiptext = Usa l’icona martello
+heart-avatar-tooltip =
+    .tooltiptext = Usa l’icona cuore
+heart-rate-avatar-tooltip =
+    .tooltiptext = Usa l’icona frequenza cardiaca
+clock-avatar-tooltip =
+    .tooltiptext = Usa l’icona orologio
+leaf-avatar-tooltip =
+    .tooltiptext = Usa l’icona foglia
+lightbulb-avatar-tooltip =
+    .tooltiptext = Usa l’icona lampadina
+makeup-avatar-tooltip =
+    .tooltiptext = Usa l’icona trucco
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-tooltip =
+    .tooltiptext = Usa l’icona messaggio
+musical-note-avatar-tooltip =
+    .tooltiptext = Usa l’icona nota musicale
+palette-avatar-tooltip =
+    .tooltiptext = Usa l’icona tavolozza
+paw-print-avatar-tooltip =
+    .tooltiptext = Usa l’icona impronta di zampa
+plane-avatar-tooltip =
+    .tooltiptext = Usa l’icona aereo
+# Present refers to a gift box, not the current time period
+present-avatar-tooltip =
+    .tooltiptext = Usa l’icona regalo
+shopping-avatar-tooltip =
+    .tooltiptext = Usa l’icona carrello della spesa
+soccer-ball-avatar-tooltip =
+    .tooltiptext = Usa l’icona pallone da calcio
+sparkle-single-avatar-tooltip =
+    .tooltiptext = Usa l’icona scintilla
+star-avatar-tooltip =
+    .tooltiptext = Usa l’icona stella
+video-game-controller-avatar-tooltip =
+    .tooltiptext = Usa l’icona controller per videogiochi

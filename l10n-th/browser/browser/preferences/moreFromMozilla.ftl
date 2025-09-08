@@ -42,3 +42,6 @@ more-from-moz-solo-button = ลองใช้ { -solo-ai-brand-name }
 
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
+more-from-moz-mdn-title = MDN Web Docs
+more-from-moz-mdn-description = เรียนรู้การพัฒนาเว็บฟรีพร้อมคำแนะนำและเอกสารอ้างอิงแบบครบวงจร
+more-from-moz-mdn-button = เรียนรู้การพัฒนาเว็บ

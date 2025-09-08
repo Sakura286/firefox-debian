@@ -89,10 +89,18 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = ਚੈਟਬੋਟ ਸ਼ਾਰਟਕੱਟ ਨੂੰ ਓਹਲੇ ਕਰੋ
-genai-menu-no-provider =
-    .label = AI ਚੈਟ-ਬੋਟ ਨੂੰ ਪੁੱਛੋ
 genai-menu-choose-chatbot =
     .label = ਕਿਸੇ AI ਚੈਟ-ਬੋਟ ਨੂੰ ਚੁਣੋ
+genai-menu-ask-generic-2 =
+    .label = AI ਚੈਟ-ਬੋਟ ਨੂੰ ਪੁੱਛੋ
+    .accesskey = h
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = { $provider } ਨੂੰ ਪੁੱਛੋ
+    .accesskey = h
+genai-menu-no-provider-2 =
+    .label = ਕਿਸੇ AI ਚੈਟ-ਬੋਟ ਨੂੰ ਪੁੱਛੋ
+    .accesskey = h
 
 ## Chatbot header
 
@@ -116,6 +124,11 @@ genai-options-hide-shortcut =
     .label = ਜਦੋਂ ਲਿਖਤ ਚੁਣਨਾ ਹੋਵੇ ਤਾਂ ਸ਼ਾਰਟਕੱਟ ਨੂੰ ਓਹਲੇ ਕਰੋ
 genai-options-about-chatbot =
     .label = { -brand-short-name } ਵਿੱਚ AI ਚੈਟ-ਬੋਟ ਬਾਰੇ
+
+## Chatbot message
+
+genai-page-warning =
+    .message = ਸਫ਼ਾ ਲੋਡ ਹੋਣ ਲਈ ਲੰਮਾ ਸਮਾਂ ਲੱਗ ਰਿਹਾ ਹੈ, ਇਸਕਰਕੇ ਸਾਰ ਅਧੂਰਾ ਹੈ।
 
 ## Chatbot footer
 
@@ -157,6 +170,13 @@ genai-chatbot-contextual-subtitle = ਜਦੋਂ ਤੁਸੀਂ { -brand-short-
 genai-chatbot-contextual-button = ਕਿਸੇ ਚੈਟ-ਬੋਟ ਨੂੰ ਚੁਣੋ
 genai-chatbot-summarize-title = ਨਵਾਂ! ਇੱਕ ਕਲਿੱਕ ਨਾਲ ਸਫ਼ੇ ਦਾ ਸਾਰ ਲਵੋ
 genai-chatbot-summarize-button = ਸਫ਼ੇ ਦਾ ਸਾਰ
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-provider-subtitle = ਬਾਹੀ ਵਿੱਚ ਆਪਣੇ AI ਚੈਟ-ਬੋਟ ਉੱਤੇ ਸੱਜਾ ਕਲਿੱਕ ਕਰੋ ਅਤੇ "ਸਫ਼ੇ ਦਾ ਸਾਰ ਦਿਓ" ਨੂੰ ਚੁਣੋ।
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-generic-subtitle = ਬਾਹੀ ਵਿੱਚ ਚਮਕਦੇ ਬਟਨ ਉੱਤੇ ਸੱਜਾ ਕਲਿੱਕ ਕਰੋ ਅਤੇ "ਸਫ਼ੇ ਦਾ ਸਾਰ ਦਿਓ" ਨੂੰ ਚੁਣੋ। ਪਹਿਲੀ ਵਾਰ ਤੁਹਾਨੂੰ ਕਿਸੇ AI ਚੈਟ-ਬੋਟ ਵੀ ਨੂੰ ਚੁਣਨਾ ਪਵੇਗਾ।
+# “Summarize page” should be consistent with the translation for the string genai-page-button-summarize
+genai-chatbot-summarize-footer-provider-subtitle = ਬਾਹੀ ਵਿੱਚ ਆਪਣੇ AI ਚੈਟ-ਬੋਟ ਨੂਂ ਖੋਲ੍ਹੋ ਅਤੇ ਹੇਠਾਂ "ਸਫ਼ੇ ਦਾ ਸਾਰ ਦਿਓ" ਨੂੰ ਚੁਣੋ।
+genai-chatbot-summarize-footer-generic-subtitle = ਕਿਸੇ AI ਚੈਟ-ਬੋਟ ਨੂੰ { -brand-short-name } ਦੀ ਬਾਹੀ ਵਿੱਚ ਸਫ਼ਿਆਂ ਦਾ ਫੌਰੀ ਸਾਰ ਦੇਣ ਲਈ ਜੋੜੋ।
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -202,3 +222,40 @@ link-preview-reading-time =
         [one] { $range } ਮਿੰਟ ਪੜ੍ਹਨ ਸਮਾਂ
        *[other] { $range } ਮਿੰਟ ਪੜ੍ਹਨ ਸਮਾਂ
     }
+# Error message displayed when a link preview cannot be generated
+link-preview-error-message = ਅਸੀਂ ਇਸ ਲਿੰਕ ਦੀ ਝਲਕ ਨਹੀਂ ਵੇਖ ਸਕਦੇ ਹਾਂ
+# Text for the link to visit the original URL when in error state
+link-preview-visit-link = ਲਿੰਕ ਨੂੰ ਖੋਲ੍ਹੋ
+# Error message when we can't generate key points (summary highlights or main ideas of page content) for a page
+link-preview-generation-error-missing-data = ਅਸੀਂ ਇਸ ਵੈੱਬ-ਸਫ਼ੇ ਲਈ ਮੁੱਖ ਨੁਕਤੇ ਤਿਆਰ ਨਹੀਂ ਕਰ ਸਕਦੇ ਹਾਂ।
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = ਕੁਝ ਗਲਤ ਹੋਇਆ।
+# Text for the retry link when generation fails
+link-preview-generation-retry = ਫੇਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ
+# Button that opens the Link Preview settings
+link-preview-settings-button =
+    .title = ਲਿੰਕ ਝਲਕ ਲਈ ਸੈਟਿੰਗਾਂ
+link-preview-settings-enable =
+    .label = ਲਿੰਕ ਝਲਕਾਂ ਨੂੰ ਸਮਰੱਥ ਕਰੋ
+    .description = ਜਦੋਂ ਵੀ ਤੁਸੀਂ ਸ਼ਾਰਟਕੱਟ ਵਰਤਦੇ ਜਾਂ ਲਿੰਕ ਉੱਤੇ ਸੱਜਾ ਕਲਿੱਕ ਕਰਦੇ ਹੋ ਤਾਂ ਸਫ਼ਾ ਟਾਈਟਲ, ਵਰਣਨ ਅਤੇ ਹੋਰ ਚੀਜ਼ਾਂ ਨੂੰ ਵੇਖੋ।
+link-preview-settings-key-points =
+    .label = AI ਨੂੰ ਸਫ਼ੇ ਦੇ ਸ਼ੁਰੂ ਤੋਂ ਪੜ੍ਹਨ ਅਤੇ ਮੁੱਖ ਬਿੰਦੂ ਤਿਆਰ ਕਰਨ ਦੀ ਮਨਜ਼ੂਰੀ ਦਿਓ।
+link-preview-settings-long-press =
+    .label = ਸ਼ਾਰਟਕੱਟ: ਲਿੰਕ ਨੂੰ 1 ਸਕਿੰਟ ਲਈ ਕਲਿੱਕ ਕਰਕੇ ਰੱਖੋ (ਲਗਾਤਾਰ ਦਬਾਈ ਰੱਖੋ)
+# Title that appears when user is shown the opt-in flow for link previews
+link-preview-optin-title = AI ਨਾਲ ਹੋਰ ਵੇਖਣਾ ਹੈ?
+# Onboarding card title for long press
+link-preview-onboarding-title-long-press = ਨਵਾਂ: ਝਲਕ ਲਈ ਕਿਸੇ ਵੀ ਲਿੰਕ ਨੂੰ ਕਲਿੱਕ ਕਰਕੇ ਰੱਖੋ
+# Header for the key points section
+link-preview-key-points-header = ਮੁੱਖ ਬਿੰਦੂ
+# Disclaimer for AI-generated key points
+link-preview-key-points-disclaimer = ਮੁੱਖ ਬਿੰਦੂ AI ਨਾਲ ਤਿਆਰ ਕੀਤੇ ਗਏ ਹਨ ਅਤੇ ਗਲਤੀਆਂ ਦੀ ਸੰਭਾਵਨਾ ਹੈ।
+# Progress message for the first-time setup
+# $progress (number) - The percentage value 1-100 indicating the progress of the setup.
+link-preview-setup = ਪਹਿਲਾਂ ਪੜਾਅ ਸੈਟਅੱਪ • <strong>{ $progress }%</strong>
+# Message indicating faster performance after initial setup
+link-preview-setup-faster-next-time = ਤੁਸੀਂ ਮੁੱਖ ਬਿੰਦੂ ਅਗਲੀ ਵਾਰ ਵੱਧ ਤੇਜ਼ੀ ਨਾਲ ਵੇਖੋਗੇ।
+# Onboarding card See a preview button
+link-preview-onboarding-button = ਝਲਕ ਵੇਖੋ
+# Onboarding card Close button
+link-preview-onboarding-close = ਬੰਦ ਕਰੋ

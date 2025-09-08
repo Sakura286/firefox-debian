@@ -45,6 +45,8 @@ avatar-selector-save-button =
     .label = Shrani
 avatar-selector-upload-file = Naloži datoteko
 avatar-selector-drag-file = Ali povlecite datoteko sem
+avatar-selector-add-image = Dodaj sliko
+avatar-selector-crop = Obreži
 edit-profile-page-no-name = Nadenite profilu ime, s katerim ga boste lažje našli. Kadarkoli ga lahko preimenujete.
 edit-profile-page-duplicate-name = Ime profila se že uporablja. Poskusite z drugačnim imenom.
 edit-profile-page-profile-saved = Shranjeno
@@ -93,6 +95,8 @@ profiles-light-theme = Svetla
 profiles-dark-theme = Temna
 # The default system theme
 profiles-system-theme = Sistemska
+profiles-system-theme-title =
+    .title = Uveljavi sistemsko temo
 # This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-marigold-theme-2 = Sončno rumena
 # This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
@@ -107,6 +111,38 @@ profiles-ocean-theme-2 = Oceansko modra
 profiles-terracotta-theme-2 = Opečnato rdeča
 # This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-moss-theme-2 = Mahovnato zelena
+profiles-gray-theme = Siva
+profiles-gray-theme-title =
+    .title = Uveljavi sivo temo
+profiles-yellow-theme = Rumena
+profiles-yellow-theme-title =
+    .title = Uveljavi rumeno temo
+profiles-orange-theme = Oranžna
+profiles-orange-theme-title =
+    .title = Uveljavi oranžno temo
+profiles-red-theme = Rdeča
+profiles-red-theme-title =
+    .title = Uveljavi rdečo temo
+profiles-pink-theme = Rožnata
+profiles-pink-theme-title =
+    .title = Uveljavi rožnato temo
+profiles-purple-theme = Lila
+profiles-purple-theme-title =
+    .title = Uveljavi lila temo
+profiles-violet-theme = Vijolična
+profiles-violet-theme-title =
+    .title = Uveljavi vijolično temo
+profiles-blue-theme = Modra
+profiles-blue-theme-title =
+    .title = Uveljavi modro temo
+profiles-green-theme = Zelena
+profiles-green-theme-title =
+    .title = Uveljavi zeleno temo
+profiles-cyan-theme = Cian
+profiles-cyan-theme-title =
+    .title = Uveljavi cian temo
+profiles-custom-theme-title =
+    .title = Uveljavi temo po meri
 
 ## Alternative text for default profile icons
 
@@ -114,22 +150,109 @@ book-avatar-alt =
     .alt = Knjiga
 briefcase-avatar-alt =
     .alt = Aktovka
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = Platno
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-alt =
+    .alt = Ustvarjalno
 flower-avatar-alt =
     .alt = Cvet
+folder-avatar-alt =
+    .alt = Mapa
+hammer-avatar-alt =
+    .alt = Kladivo
 heart-avatar-alt =
     .alt = Srce
+heart-rate-avatar-alt =
+    .alt = Srčni utrip
+history-avatar-alt =
+    .alt = Zgodovina
+leaf-avatar-alt =
+    .alt = List
+lightbulb-avatar-alt =
+    .alt = Žarnica
+makeup-avatar-alt =
+    .alt = Ličila
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = Sporočilo
+musical-note-avatar-alt =
+    .alt = Nota
+palette-avatar-alt =
+    .alt = Paleta
+paw-print-avatar-alt =
+    .alt = Odtis tace
+plane-avatar-alt =
+    .alt = Letalo
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = Darilo
 shopping-avatar-alt =
     .alt = Nakupovalni voziček
+soccer-avatar-alt =
+    .alt = Nogomet
+sparkle-single-avatar-alt =
+    .alt = Iskra
 star-avatar-alt =
     .alt = Zvezdica
+video-game-controller-avatar-alt =
+    .alt = Krmilnik za videoigre
 custom-avatar-alt =
     .alt = Slika profila po meri
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = Privzeta ikona
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = Diamant
+barbell-avatar-alt =
+    .alt = Uteži
+bike-avatar-alt =
+    .alt = Kolo
 
 ## Labels for default avatar icons
 
 book-avatar = Knjiga
 briefcase-avatar = Aktovka
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = Platno
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar = Ustvarjalno
+custom-avatar = Slika po meri
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = Privzeta ikona
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = Diamant
 flower-avatar = Cvet
+folder-avatar = Mapa
+hammer-avatar = Kladivo
 heart-avatar = Srce
+heart-rate-avatar = Srčni utrip
+history-avatar = Zgodovina
+leaf-avatar = List
+lightbulb-avatar = Žarnica
+makeup-avatar = Ličila
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = Sporočilo
+musical-note-avatar = Nota
+palette-avatar = Paleta
+paw-print-avatar = Odtis tace
+plane-avatar = Letalo
+# Present refers to a gift box, not the current time period
+present-avatar = Darilo
 shopping-avatar = Nakupovalni voziček
+soccer-avatar = Nogomet
+sparkle-single-avatar = Iskra
 star-avatar = Zvezdica
+video-game-controller-avatar = Krmilnik za videoigre
+custom-avatar-crop-back-button =
+    .aria-label = Nazaj
+custom-avatar-crop-view =
+    .aria-label = Obreži pogled slike
+custom-avatar-crop-area =
+    .aria-label = Prilagodi območje obrezovanja
+custom-avatar-drag-handle =
+    .aria-label = Spremeni velikost območja obrezovanja
+barbell-avatar = Uteži
+bike-avatar = Kolo

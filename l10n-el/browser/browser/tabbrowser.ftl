@@ -162,8 +162,6 @@ tabbrowser-confirm-caretbrowsing-checkbox = Να μην εμφανιστεί α�
 
 ## Confirmation dialog for closing all duplicate tabs
 
-tabbrowser-confirm-close-duplicate-tabs-title = Προσοχή
-tabbrowser-confirm-close-duplicate-tabs-text = Θα παραμείνει ανοικτή η τελευταία ενεργή καρτέλα
 tabbrowser-confirm-close-all-duplicate-tabs-title = Κλείσιμο διπλών καρτελών;
 tabbrowser-confirm-close-all-duplicate-tabs-text =
     Θα κλείσουμε τις διπλές καρτέλες σε αυτό το παράθυρο. Η τελευταία ενεργή
@@ -224,7 +222,9 @@ tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Τρέχον παράθυρο
 
-## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. Defaults to the value
+##                          of tab-group-name-default.
 
 tab-group-editor-title-create = Δημιουργία ομάδας καρτελών
 tab-group-editor-title-edit = Διαχείριση ομάδας καρτελών
@@ -254,16 +254,14 @@ tab-group-editor-color-selector2-gray = Γκρι
     .title = Γκρι
 tab-group-editor-color-selector2-red = Κόκκινο
     .title = Κόκκινο
-# Variables:
-#  $tabGroupName (String): The name of the tab group. Defaults to the value
-#                          of tab-group-name-default.
 tab-group-description = { $tabGroupName } — Ομάδα καρτελών
+tab-group-label-tooltip-collapsed = { $tabGroupName } — Συμπτυγμένο
+tab-group-label-tooltip-expanded = { $tabGroupName } — Αναπτυγμένο
 tab-context-unnamed-group =
     .label = Ανώνυμη ομάδα
 tab-group-name-default = Ανώνυμη ομάδα
 
-## Variables:
-##  $tabCount (Number): the number of tabs that are affected by the action.
+##
 
 tab-context-move-tab-to-new-group =
     .label =
@@ -305,6 +303,16 @@ tab-context-ungroup-tab =
            *[other] Αφαίρεση από ομάδες
         }
     .accesskey = Α
+# When a tab group containing the active tab is collapsed, the active tab
+# remains visible. An indicator appears at the end of the group showing the
+# number of remaining tabs that are hidden by the collapsed group,
+# e.g. "+2" for a group with 3 total tabs.
+tab-group-overflow-count = +{ $tabCount }
+tab-group-overflow-count-tooltip =
+    { $tabCount ->
+        [one] { $tabCount } καρτέλα ακόμα
+       *[other] { $tabCount } καρτέλες ακόμα
+    }
 
 ## Open/saved tab group context menu
 

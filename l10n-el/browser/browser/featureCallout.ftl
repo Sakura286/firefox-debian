@@ -112,6 +112,26 @@ fxa-adoption-passwords-subtitle = Προστατέψτε τους κωδικού
 # Opens Mozilla accounts sign-up page
 fxa-adoption-passwords-primary-button-label = Εγγραφή
 
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = Μην χάσετε ό,τι έχετε αποθηκεύσει κατά τη μεταφορά στα Windows 11.
+windows-10-eos-sync-urgency-subtitle-1 = Κάντε συγχρονισμό τώρα για την προστασία και την εύκολη ανάκτηση των σελιδοδεικτών, των κωδικών πρόσβασης και των ρυθμίσεων του { -brand-short-name }.
+windows-10-eos-sync-urgency-title-2 = Αποχαιρετάτε τα Windows 10; Προστατέψτε τα δεδομένα σας κατά τη μετάβαση.
+windows-10-eos-sync-urgency-subtitle-2 = Ακόμα κι αν δεν χρησιμοποιείτε το { -brand-short-name } καθημερινά, κάντε συγχρονισμό για την προστασία και την εύκολη πρόσβαση στους σελιδοδείκτες και τους κωδικούς πρόσβασής σας.
+windows-10-eos-sync-new-device-title-1 = Μην ρισκάρετε να ξεκινήσετε από την αρχή στην επόμενη συσκευή σας.
+windows-10-eos-sync-new-device-subtitle-1 = Κάντε συγχρονισμό για να πάρετε μαζί σας τους σελιδοδείκτες, τους κωδικούς πρόσβασης και τις ρυθμίσεις του { -brand-short-name } όταν κάνετε τη μετάβαση.
+windows-10-eos-sync-new-device-title-2 = Κάνετε μετάβαση σε νέα συσκευή; Μην χάσετε ό,τι έχει σημασία.
+windows-10-eos-sync-new-device-subtitle-2 = Ανεξάρτητα από το πόσο συχνά χρησιμοποιείτε το { -brand-short-name }, ο συγχρονισμός προστατεύει τους σελιδοδείκτες, τους κωδικούς πρόσβασης και τις ρυθμίσεις σας.
+windows-10-eos-sync-new-device-primary-label = Συγχρονισμός τώρα
+windows-10-eos-sync-general-title-1 = Προστατέψτε το { -brand-short-name } που έχετε κάνει δικό σας.
+windows-10-eos-sync-general-subtitle-1 = Δημιουργήστε αντίγραφα ασφαλείας και συγχρονίστε τους κωδικούς πρόσβασης, τους σελιδοδείκτες, τις ρυθμίσεις και άλλα δεδομένα σας για να διατηρήσετε τα σημαντικά στοιχεία σας.
+windows-10-eos-sync-general-title-2 = Είναι η κατάλληλη στιγμή για να δημιουργήσετε αντίγραφα ασφαλείας των κωδικών πρόσβασης και των σελιδοδεικτών σας.
+windows-10-eos-sync-general-subtitle-2 = Κάντε συγχρονισμό για να προστατέψετε τα δεδομένα που αποθηκεύετε στο { -brand-short-name } και να τα ανακτήσετε οπουδήποτε, οποτεδήποτε.
+windows-10-eos-sync-tour-title-1 = Έχετε πάρα πολλές καρτέλες; Τακτοποιήστε τες με τις ομάδες καρτελών.
+windows-10-eos-sync-tour-subtitle-1 = Σύρετε τη μια καρτέλα πάνω στην άλλη για να δημιουργήσετε μια ομάδα και να οργανώσετε τις καρτέλες σας.
+windows-10-eos-sync-tour-title-2 = Οργανωθείτε για τα Windows 11.
+windows-10-eos-sync-tour-subtitle-2 = Συγχρονίστε τους σελιδοδείκτες, τους κωδικούς πρόσβασης και τις ρυθμίσεις σας για να δημιουργήσετε αντίγραφα ασφαλείας πριν από τη μετάβαση.
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Εμφάνιση τίτλων καρτελών στην πλαϊνή γραμμή
@@ -163,7 +183,7 @@ sidebar-callout-survey-satisfied = Ικανοποιημένος/-η
 sidebar-callout-survey-neutral = Ουδέτερος/-η
 sidebar-callout-survey-dissatisfied-2 = Δυσαρεστημένος/-η
 sidebar-callout-survey-very-dissatisfied-2 = Πολύ δυσαρεστημένος/-η
-sidebar-callout-survey-dont-use-it = Δεν το χρησιμοποιώ
+sidebar-callout-survey-dont-use-it = Δεν τη χρησιμοποιώ
 sidebar-callout-survey-productive-question =
     Σε ποιο βαθμό συμφωνείτε ή διαφωνείτε με αυτήν τη δήλωση:<br/>
     «Η πλαϊνή γραμμή του { -brand-short-name } με βοηθά να γίνω πιο παραγωγικός/-ή»;
@@ -173,7 +193,7 @@ sidebar-callout-survey-disagree = Διαφωνώ
 sidebar-callout-survey-strongly-disagree = Διαφωνώ απόλυτα
 sidebar-callout-survey-features-question = Τα παρακάτω είναι πιθανές λειτουργίες της πλαϊνής γραμμής. Τι θα βελτίωνε περισσότερο την παραγωγικότητά σας στο { -brand-short-name };
 sidebar-callout-survey-split-view = Προβολή δύο οποιωνδήποτε ιστοτόπων ταυτόχρονα, σε διαιρεμένη προβολή δίπλα-δίπλα
-sidebar-callout-survey-keep-website-open = Διατηρήστε έναν ιστότοπο, όπως το email ή το ημερολόγιο, ανοικτό στην πλαϊνή γραμμή ενώ περιηγείστε
+sidebar-callout-survey-keep-website-open = Διατήρηση ενός ιστοτόπου, π.χ. με τα email ή τα ημερολόγιά σας, ανοικτού στην πλαϊνή γραμμή κατά την περιήγηση
 sidebar-callout-survey-saved-websites-2 = Γρήγορη πρόσβαση στους σελιδοδείκτες σας
 sidebar-callout-survey-none-of-above = Κανένα από τα παραπάνω
 sidebar-callout-survey-submit = Υποβολή

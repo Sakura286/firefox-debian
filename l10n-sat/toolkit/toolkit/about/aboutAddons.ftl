@@ -490,12 +490,8 @@ details-notification-unsigned2 =
     .message = { $name } ᱫᱚ { -brand-short-name } ᱨᱮ ᱵᱮᱵᱷᱟᱨ ᱞᱟᱹᱜᱤᱫ ᱵᱟᱭ ᱯᱩᱥᱴᱟᱹᱣ ᱫᱟᱲᱮᱭᱟᱫᱼᱟ ᱾ ᱦᱩᱥᱤᱭᱟᱹᱨ ᱥᱟᱹᱦᱤᱡ ᱪᱟᱞᱟᱜ ᱢᱮ ᱾
 details-notification-unsigned-link = ᱵᱟᱹᱲᱛᱤ ᱞᱟᱹᱭ ᱥᱚᱫᱚᱨ
 details-notification-blocked = { $name } ᱫᱚ ᱡᱟᱹᱯᱛᱤ ᱟᱨ ᱵᱟᱝ ᱛᱤᱸᱜᱩ ᱛᱷᱤᱨ ᱠᱟᱛᱷᱟ ᱠᱚ ᱠᱟᱨᱚᱱ ᱛᱮ ᱵᱟᱝ ᱦᱩᱭ ᱦᱚᱪᱚ ᱟᱠᱟᱱᱟ
-details-notification-blocked2 =
-    .message = { $name } ᱫᱚ ᱡᱟᱹᱯᱛᱤ ᱟᱨ ᱵᱟᱝ ᱛᱤᱸᱜᱩ ᱛᱷᱤᱨ ᱠᱟᱛᱷᱟ ᱠᱚ ᱠᱟᱨᱚᱱ ᱛᱮ ᱵᱟᱝ ᱦᱩᱭ ᱦᱚᱪᱚ ᱟᱠᱟᱱᱟ
 details-notification-blocked-link = ᱰᱷᱮᱨ ᱞᱟᱹᱭ ᱥᱚᱫᱚᱨ
 details-notification-softblocked = { $name }ᱫᱚ ᱡᱟᱹᱯᱛᱤ ᱟᱨ ᱵᱟᱝ ᱛᱤᱸᱜᱩ ᱛᱷᱤᱨ ᱠᱟᱛᱷᱟ ᱠᱚ ᱠᱟᱨᱚᱱ ᱛᱮ ᱵᱟᱰᱟᱭᱟ ᱠᱟᱱᱟ᱾
-details-notification-softblocked2 =
-    .message = { $name }ᱫᱚ ᱡᱟᱹᱯᱛᱤ ᱟᱨ ᱵᱟᱝ ᱛᱤᱸᱜᱩ ᱛᱷᱤᱨ ᱠᱟᱛᱷᱟ ᱠᱚ ᱠᱟᱨᱚᱱ ᱛᱮ ᱵᱟᱰᱟᱭᱟ ᱠᱟᱱᱟ᱾
 details-notification-softblocked-link = ᱰᱷᱮᱨ ᱞᱟᱹᱭ ᱥᱚᱫᱚᱨ
 details-notification-gmp-pending = { $name } ᱫᱚ ᱠᱷᱟᱴᱚ ᱚᱠᱛᱚ ᱨᱮ ᱵᱚᱦᱟᱞᱚᱜᱼᱟ ᱾
 details-notification-gmp-pending2 =
@@ -509,10 +505,3 @@ plugins-openh264-name = ᱥᱤᱥᱠᱚ ᱥᱮᱥᱴᱮᱢ ,ᱤᱸᱠ ᱫᱟᱨ�
 plugins-openh264-description = WebRTC ᱵᱟᱛᱟᱣᱱᱤᱨᱫᱮᱥ ᱥᱟᱞᱟᱜ ᱢᱮᱞ ᱞᱟᱹᱜᱤᱫ ᱟᱨ WebRTC ᱠᱚᱞ ᱫᱚ ᱥᱟᱫᱷᱚᱱ ᱥᱟᱞᱟᱜ ᱮᱢ ᱦᱚᱪᱚ ᱡᱟᱦᱟᱸ H.264 ᱣᱤᱰᱤᱭᱚ ᱠᱳᱰᱮᱠ ᱞᱟᱹᱠᱛᱤ.ᱭᱟᱭ ᱱᱚᱶᱟ ᱯᱞᱚᱜᱤᱱ ᱫᱚ Mozilla ᱟᱡ ᱛᱮ ᱵᱚᱦᱟᱞᱟᱭ ᱾ ᱠᱳᱰᱮᱠ ᱥᱨᱚᱛ ᱵᱚᱵᱛ ᱵᱟᱲᱟᱭ ᱞᱟᱹᱜᱤᱫ https://www.openh264.org/ ᱪᱟᱞᱟᱜ ᱢᱮ ᱟᱨ ᱠᱟᱹᱢᱤᱦᱚᱨᱟ ᱵᱟᱵᱚᱛ ᱰᱷᱮᱨ ᱵᱟᱲᱟᱭ ᱢᱮ ᱾
 plugins-widevine-name = Google Inc ᱮᱢ ᱠᱟᱫ ᱣᱟᱭᱤᱰᱣᱟᱭᱤᱱ ᱠᱚᱱᱴᱮᱱᱴ ᱰᱤᱠᱨᱤᱯᱴ ᱢᱳᱰᱭᱩᱞ ᱾
 plugins-widevine-description = ᱱᱚᱶᱟ ᱯᱞᱚᱜᱤᱱ ᱫᱚ ᱮᱱᱠᱨᱤᱯᱴᱮᱰ ᱢᱤᱰᱤᱭᱟ ᱮᱢ ᱪᱷᱚᱭᱚᱭ ᱡᱟᱦᱟᱸ ᱫᱚ ᱮᱱᱠᱨᱤᱯᱴ ᱢᱮᱰᱤᱭᱟ ᱮᱠᱥᱴᱮᱱᱥᱚᱱ ᱥᱯᱮᱥᱤᱯᱷᱤᱠᱮᱥᱚᱱ ᱥᱟᱞᱟᱜ ᱡᱚᱲᱟᱣ ᱨᱮ ᱮᱢ ᱪᱷᱚᱭᱚᱭ ᱾ ᱮᱱᱠᱨᱤᱯᱴᱮᱰ ᱢᱤᱰᱤᱭᱟ ᱫᱚ ᱥᱟᱭᱤᱴᱠᱚ ᱯᱨᱤᱢᱤᱭᱚᱢ ᱢᱩᱱᱤᱥ ᱠᱚ ᱱᱚᱠᱚᱞ ᱠᱷᱚᱱ ᱨᱩᱠᱷᱤᱭᱟᱹ ᱮᱢᱟᱭ ᱾  ᱮᱱᱠᱨᱤᱯᱴ ᱢᱮᱰᱤᱭᱟ ᱮᱠᱥᱴᱮᱱᱥᱚᱱᱠᱚ ᱵᱮᱵᱚᱛ ᱰᱷᱮᱨ ᱵᱟᱲᱭ ᱞᱟᱹᱜᱤᱫ https://www.w3.org/TR/encrypted-media/ ᱴᱷᱮᱱ ᱪᱟᱞᱟᱜ ᱢᱮ ᱾
-
-## Headings for the Permissions tab in `about:addons` when the data collection
-## feature is enabled.
-
-
-## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
-

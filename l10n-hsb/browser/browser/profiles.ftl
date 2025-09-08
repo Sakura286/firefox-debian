@@ -45,6 +45,8 @@ avatar-selector-save-button =
     .label = Składować
 avatar-selector-upload-file = Dataju nahrać
 avatar-selector-drag-file = Abo ćehńće dataju sem
+avatar-selector-add-image = Wobraz přidać
+avatar-selector-crop = Přitřihać
 edit-profile-page-no-name = Pomjenujće tutón profil, zo byšće jón pozdźišo zaso namakał. Přemjenujće jón kóždy čas.
 edit-profile-page-duplicate-name = Profilowe mjeno so hižo wužiwa. Spytajće nowe mjeno.
 edit-profile-page-profile-saved = Składowany
@@ -93,6 +95,8 @@ profiles-light-theme = Swětły
 profiles-dark-theme = Ćmowy
 # The default system theme
 profiles-system-theme = System
+profiles-system-theme-title =
+    .title = Systemowu drastu nałožić
 # This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-marigold-theme-2 = Žołta smjerdnička
 # This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
@@ -107,6 +111,38 @@ profiles-ocean-theme-2 = Oceanowy módry
 profiles-terracotta-theme-2 = Cyhelčerwjeny
 # This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-moss-theme-2 = Mochzeleny
+profiles-gray-theme = Šěry
+profiles-gray-theme-title =
+    .title = Šěru drastu nałožić
+profiles-yellow-theme = Žołty
+profiles-yellow-theme-title =
+    .title = Žołtu drastu nałožić
+profiles-orange-theme = Oranžowy
+profiles-orange-theme-title =
+    .title = Oranžowu drastu nałožić
+profiles-red-theme = Čerwjeny
+profiles-red-theme-title =
+    .title = Čerwjenu drastu nałožić
+profiles-pink-theme = Pink
+profiles-pink-theme-title =
+    .title = Róžojtu drastu nałožić
+profiles-purple-theme = Purpurny
+profiles-purple-theme-title =
+    .title = Purpurowu drastu nałožić
+profiles-violet-theme = Wioletny
+profiles-violet-theme-title =
+    .title = Wioletnu drastu nałožić
+profiles-blue-theme = Módry
+profiles-blue-theme-title =
+    .title = Módru drastu nałožić
+profiles-green-theme = Zeleny
+profiles-green-theme-title =
+    .title = Zelenu drastu nałožić
+profiles-cyan-theme = Cyan
+profiles-cyan-theme-title =
+    .title = Cyanowu drastu nałožić
+profiles-custom-theme-title =
+    .title = Swójsku drastu nałožić
 
 ## Alternative text for default profile icons
 
@@ -114,22 +150,109 @@ book-avatar-alt =
     .alt = Kniha
 briefcase-avatar-alt =
     .alt = Listowka
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = Canvas
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-alt =
+    .alt = Rjemjesło
 flower-avatar-alt =
     .alt = Kwětka
+folder-avatar-alt =
+    .alt = Rjadowak
+hammer-avatar-alt =
+    .alt = Hamor
 heart-avatar-alt =
     .alt = Wutroba
+heart-rate-avatar-alt =
+    .alt = Pukot wutroby
+history-avatar-alt =
+    .alt = Historija
+leaf-avatar-alt =
+    .alt = Łopjeno
+lightbulb-avatar-alt =
+    .alt = Žehlawka
+makeup-avatar-alt =
+    .alt = Makeup
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = Powěsć
+musical-note-avatar-alt =
+    .alt = Hudźbna nota
+palette-avatar-alt =
+    .alt = Paleta
+paw-print-avatar-alt =
+    .alt = Wotćišć pacy
+plane-avatar-alt =
+    .alt = Lětadło
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = Dar
 shopping-avatar-alt =
     .alt = Nakupowanski wozyčk
+soccer-avatar-alt =
+    .alt = Kopańca
+sparkle-single-avatar-alt =
+    .alt = Zybolenje
 star-avatar-alt =
     .alt = Hwězda
+video-game-controller-avatar-alt =
+    .alt = Kontroler za widejohry
 custom-avatar-alt =
     .alt = Swójski awatar
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = Standardny fawikon
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = Diamant
+barbell-avatar-alt =
+    .alt = Hantla
+bike-avatar-alt =
+    .alt = Koleso
 
 ## Labels for default avatar icons
 
 book-avatar = Kniha
 briefcase-avatar = Listowka
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = Canvas
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar = Rjemjesło
+custom-avatar = Swójski awatar
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = Standardny fawikon
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = Diamant
 flower-avatar = Kwětka
+folder-avatar = Rjadowak
+hammer-avatar = Hamor
 heart-avatar = Wutroba
+heart-rate-avatar = Pukot wutroby
+history-avatar = Historija
+leaf-avatar = Łopjeno
+lightbulb-avatar = Žehlawka
+makeup-avatar = Makeup
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = Powěsć
+musical-note-avatar = Hudźbna nota
+palette-avatar = Paleta
+paw-print-avatar = Wotćišć pacy
+plane-avatar = Lětadło
+# Present refers to a gift box, not the current time period
+present-avatar = Dar
 shopping-avatar = Nakupowanski wozyčk
+soccer-avatar = Kopańca
+sparkle-single-avatar = Zybolenje
 star-avatar = Hwězda
+video-game-controller-avatar = Kontroler za widejohry
+custom-avatar-crop-back-button =
+    .aria-label = Wróćo
+custom-avatar-crop-view =
+    .aria-label = Wobrazowy napohlad přitřihać
+custom-avatar-crop-area =
+    .aria-label = Přitřihanski wobłuk přiměrić
+custom-avatar-drag-handle =
+    .aria-label = Wulkosć přitřihanskeho wobłuka změnić
+barbell-avatar = Hantla
+bike-avatar = Koleso

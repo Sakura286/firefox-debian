@@ -45,6 +45,8 @@ avatar-selector-save-button =
     .label = Salvar
 avatar-selector-upload-file = Incargar un file
 avatar-selector-drag-file = O traher un file ci
+avatar-selector-add-image = Adder un imagine
+avatar-selector-crop = Reducer
 edit-profile-page-no-name = Nomina iste profilo pro adjutar te a trovar lo plus tarde. Renomina lo quandocunque.
 edit-profile-page-duplicate-name = Nomine de profilo jam in uso. Tenta un nove nomine.
 edit-profile-page-profile-saved = Salvate
@@ -75,7 +77,7 @@ delete-profile-windows = Aperir fenestras
 delete-profile-tabs = Schedas aperte
 delete-profile-bookmarks = Marcapaginas
 delete-profile-history = Chronologia (paginas visitate, cookies, datos de sito)
-delete-profile-autofill = Datos de compilation automatic (adresses, methodos de pagamento)
+delete-profile-autofill = Datos de completamento automatic (adresses, methodos de pagamento)
 delete-profile-logins = Contrasignos
 
 ##
@@ -93,6 +95,8 @@ profiles-light-theme = Clar
 profiles-dark-theme = Obscur
 # The default system theme
 profiles-system-theme = Systema
+profiles-system-theme-title =
+    .title = Applicar thema del systema
 # This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-marigold-theme-2 = Jalne calendula
 # This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
@@ -107,6 +111,38 @@ profiles-ocean-theme-2 = Blau oceano
 profiles-terracotta-theme-2 = Rubie bricca
 # This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-moss-theme-2 = Verde musco
+profiles-gray-theme = Gris
+profiles-gray-theme-title =
+    .title = Applicar thema gris
+profiles-yellow-theme = Jalne
+profiles-yellow-theme-title =
+    .title = Applicar thema jalne
+profiles-orange-theme = Orange
+profiles-orange-theme-title =
+    .title = Applicar thema orange
+profiles-red-theme = Rubie
+profiles-red-theme-title =
+    .title = Applicar thema rubie
+profiles-pink-theme = Rosate
+profiles-pink-theme-title =
+    .title = Applicar thema rosate
+profiles-purple-theme = Purpuree
+profiles-purple-theme-title =
+    .title = Applicar thema purpuree
+profiles-violet-theme = Violette
+profiles-violet-theme-title =
+    .title = Applicar thema violette
+profiles-blue-theme = Blau
+profiles-blue-theme-title =
+    .title = Applicar thema blau
+profiles-green-theme = Verde
+profiles-green-theme-title =
+    .title = Applicar thema verde
+profiles-cyan-theme = Cyano
+profiles-cyan-theme-title =
+    .title = Applicar thema cyano
+profiles-custom-theme-title =
+    .title = Applicar thema personalisate
 
 ## Alternative text for default profile icons
 
@@ -114,22 +150,109 @@ book-avatar-alt =
     .alt = Libro
 briefcase-avatar-alt =
     .alt = Valise
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = Canevas
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-alt =
+    .alt = Artisaneria
 flower-avatar-alt =
     .alt = Flor
+folder-avatar-alt =
+    .alt = Plica
+hammer-avatar-alt =
+    .alt = Martello
 heart-avatar-alt =
     .alt = Corde
+heart-rate-avatar-alt =
+    .alt = Frequentia cardiac
+history-avatar-alt =
+    .alt = Chronologia
+leaf-avatar-alt =
+    .alt = Folio
+lightbulb-avatar-alt =
+    .alt = Lampa
+makeup-avatar-alt =
+    .alt = Make-up
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = Message
+musical-note-avatar-alt =
+    .alt = Nota musical
+palette-avatar-alt =
+    .alt = Paletta
+paw-print-avatar-alt =
+    .alt = Vestigio de pata
+plane-avatar-alt =
+    .alt = Avion
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = Presente
 shopping-avatar-alt =
     .alt = Carretta de compras
+soccer-avatar-alt =
+    .alt = Ballon de football
+sparkle-single-avatar-alt =
+    .alt = Scintillation
 star-avatar-alt =
     .alt = Stella
+video-game-controller-avatar-alt =
+    .alt = Controlator de video-joco
 custom-avatar-alt =
     .alt = Avatar personalisate
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = Icone predefinite
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = Diamante
+barbell-avatar-alt =
+    .alt = Barra con pesos
+bike-avatar-alt =
+    .alt = Bicyclo
 
 ## Labels for default avatar icons
 
 book-avatar = Libro
 briefcase-avatar = Valise
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = Canevas
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar = Artisaneria
+custom-avatar = Avatar personalisate
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = Icone predefinite
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = Diamante
 flower-avatar = Flor
+folder-avatar = Plica
+hammer-avatar = Martello
 heart-avatar = Corde
+heart-rate-avatar = Frequentia cardiac
+history-avatar = Chronologia
+leaf-avatar = Folio
+lightbulb-avatar = Lampa
+makeup-avatar = Make-up
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = Message
+musical-note-avatar = Nota musical
+palette-avatar = Paletta
+paw-print-avatar = Vestigio de pata
+plane-avatar = Avion
+# Present refers to a gift box, not the current time period
+present-avatar = Presente
 shopping-avatar = Carretta de compras
+soccer-avatar = Ballon de football
+sparkle-single-avatar = Scintillation
 star-avatar = Stella
+video-game-controller-avatar = Controlator de video-joco
+custom-avatar-crop-back-button =
+    .aria-label = Retro
+custom-avatar-crop-view =
+    .aria-label = Vista de retalio de imagine
+custom-avatar-crop-area =
+    .aria-label = Adjustar area de retalio
+custom-avatar-drag-handle =
+    .aria-label = Redimensionar area de retalio
+barbell-avatar = Barra con pesos
+bike-avatar = Bicyclo

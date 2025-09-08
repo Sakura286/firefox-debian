@@ -1232,6 +1232,13 @@
   value: false
   mirror: always
 
+# On Windows, whether to bring the foreground window to the front when printing
+# to avoid a DLP agent stealing focus and cancelling the print (bug 1980225)
+- name: browser.contentanalysis.print_set_foreground_window
+  type: bool
+  value: true
+  mirror: always
+
 # What content analysis should return if there is a problem communicating
 # with the agent. (see DefaultResponse enum in ContentAnalysis.h)
 # Make sure these stay in sync with the out-of-range check in Policies.sys.mjs.
@@ -2177,6 +2184,18 @@
 #---------------------------------------------------------------------------
 
 - name: content.cors.disable
+  type: bool
+  value: false
+  mirror: always
+
+# If true, we'll use the triggering principal rather than the loading principal
+# when doing CORS checks.  Doing so is generally not correct, but we shipped
+# with this behavior for a long time, so we're leaving it preffable in case
+# it's needed for testing or if we discover some edge case that requires it.
+#
+# TODO(dholbert): Remove this pref after the 'false' default-value has
+# successfully shipped for a release or two.
+- name: content.cors.use_triggering_principal
   type: bool
   value: false
   mirror: always
@@ -3625,6 +3644,12 @@
 - name: dom.noopener.newprocess.enabled
   type: bool
   value: true
+  mirror: always
+
+# Whether the codebase attribute in an <object> is used as the base URI.
+- name: dom.object_embed.codebase.enabled
+  type: bool
+  value: false
   mirror: always
 
 # Whether origin trials are enabled.

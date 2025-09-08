@@ -48,9 +48,6 @@ download-cert-view-cert =
     .label = ჩვენება
 download-cert-view-text = სააგენტოს სერტიფიკატის შემოწმება
 
-## Client Authorization Ask dialog
-
-
 ## Client Authentication Ask dialog
 
 client-auth-window =
@@ -92,8 +89,6 @@ client-auth-cert-remember-always =
     .label = მუდმივად
 client-auth-cert-remember-temporarily =
     .label = ამ სეანსისთვის
-client-auth-cert-remember-box =
-    .label = გადაწყვეტილების დამახსოვრება
 
 ## Set password (p12) dialog
 

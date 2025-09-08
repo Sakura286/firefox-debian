@@ -64,7 +64,7 @@ genai-menu-remove-provider =
 genai-menu-remove-sidebar =
     .label = Eltávolítás az oldalsávról
 genai-menu-new-badge = Új
-genai-menu-summarize-page = Összefoglaló oldal
+genai-menu-summarize-page = Oldal összegzése
 genai-input-ask-generic =
     .placeholder = Az MI csevegőbot megkérdezése…
 # $provider (string) - name of the provider
@@ -91,10 +91,18 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Csevegőbot gyorsindítójának elrejtése
-genai-menu-no-provider =
-    .label = MI csevegőbot megkérdezése
 genai-menu-choose-chatbot =
     .label = MI csevegőbot választása
+genai-menu-ask-generic-2 =
+    .label = MI csevegőbot megkérdezése
+    .accesskey = c
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = A(z) { $provider } megkérdezése
+    .accesskey = k
+genai-menu-no-provider-2 =
+    .label = MI csevegőbot megkérdezése
+    .accesskey = c
 
 ## Chatbot header
 
@@ -119,9 +127,14 @@ genai-options-hide-shortcut =
 genai-options-about-chatbot =
     .label = A { -brand-short-name } MI csevegőbotjainak névjegye
 
+## Chatbot message
+
+genai-page-warning =
+    .message = A weboldal hosszúsága miatt ez egy részleges összegzés.
+
 ## Chatbot footer
 
-genai-page-button-summarize = Összefoglaló oldal
+genai-page-button-summarize = Oldal összegzése
 
 ## Chatbot onboarding
 
@@ -157,8 +170,8 @@ genai-onboarding-select-primary = Kezdjen csevegni
 genai-chatbot-contextual-title = Használjon egy MI csevegőbotot lapváltás nélkül
 genai-chatbot-contextual-subtitle = Csevegjen és böngésszen egymás mellett, ha felvesz egy MI csevegőbotot a { -brand-short-name } oldalsávba.
 genai-chatbot-contextual-button = Válasszon csevegőbotot
-genai-chatbot-summarize-title = Új! Foglalja össze az oldalakat egyetlen kattintással.
-genai-chatbot-summarize-button = Összefoglaló oldal
+genai-chatbot-summarize-title = Új! Összegezze az oldalakat egyetlen kattintással.
+genai-chatbot-summarize-button = Oldal összegzése
 # “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
 genai-chatbot-summarize-sidebar-provider-subtitle = Kattintson jobb gombbal az MI csevegőbotjára az oldalsávban, és válassza az „Oldal összegzése” lehetőséget.
 # “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
@@ -211,3 +224,30 @@ link-preview-reading-time =
         [one] { $range } perc olvasási idő
        *[other] { $range } perc olvasási idő
     }
+# Error message displayed when a link preview cannot be generated
+link-preview-error-message = A hivatkozás előnézete nem jeleníthető meg
+# Text for the link to visit the original URL when in error state
+link-preview-visit-link = Hivatkozás meglátogatása
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = Valami hiba történt.
+# Text for the retry link when generation fails
+link-preview-generation-retry = Próbálja újra
+# Button that opens the Link Preview settings
+link-preview-settings-button =
+    .title = Hivatkozás-előnézeti beállítások
+link-preview-settings-enable =
+    .label = Hivatkozások előnézetének engedélyezése
+    .description = Az oldal címének, leírásának és egyéb információinak megjelenítése gyorsbillentyű vagy jobb kattintás használatával.
+# Header for the key points section
+link-preview-key-points-header = Kulcspontok
+# Disclaimer for AI-generated key points
+link-preview-key-points-disclaimer = A kulcspontokat MI állítja elő, lehetnek bennük hibák.
+# Progress message for the first-time setup
+# $progress (number) - The percentage value 1-100 indicating the progress of the setup.
+link-preview-setup = Első beállítás • <strong>{ $progress }%</strong>
+# Message indicating faster performance after initial setup
+link-preview-setup-faster-next-time = Legközelebb a kulcspontokat gyorsabban fogja látni.
+# Onboarding card See a preview button
+link-preview-onboarding-button = Előnézet megjelenítése
+# Onboarding card Close button
+link-preview-onboarding-close = Bezárás

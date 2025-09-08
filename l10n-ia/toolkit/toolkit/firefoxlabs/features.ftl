@@ -25,6 +25,8 @@ experimental-features-group-webpage-display =
     .label = Visualisation de pagina web
 experimental-features-group-customize-browsing =
     .label = Personalisa tu navigation
+experimental-features-group-productivity =
+    .label = Productivitate
 # Contextual Password Manager in sidebar
 experimental-features-contextual-password-manager =
     .label = Contrasignos in le barra lateral
@@ -51,3 +53,23 @@ experimental-features-link-previews-description-no-ai =
 experimental-features-newtab-sections-follow-block =
     .label = Sectiones de topico e Sequer/Blocar pro Historias sur nove scheda
 experimental-features-newtab-sections-follow-block-description = Organisa le historias sur tu pagina de nove scheda in sectiones thematic (Sports, Alimentos, Intertenimento e plus) pro un experientia plus structurate e legibile. Usa nostre nove controlos de Sequer e Blocar pro personalisar le contento que tu videra. <a data-l10n-name="connect">Dar tu opinion</a>
+# Firefox Web Apps
+experimental-features-fx-web-apps =
+    .label = Adde sitos a tu barra del applicationes
+# “Add tab to taskbar” is found in the tooltip text of `-taskbar-tab-urlbar-button-open`.
+experimental-features-fx-web-apps-description = Aperi le sitos que tu visita plus sovente como applicationes directemente ab le barra del applicationes. Cerca le icone “Adder scheda al barra del applicationes” al dextra del barra del adresses pro aperir le sito in un fenestra optimisate con tote le protectiones de { -brand-product-name }. <a data-l10n-name="connect">Comparti tu opinion</a>
+
+## New Tab Productivity Widgets
+
+# Lists Widget
+experimental-features-newtab-widget-lists =
+    .label = Listas in { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-description = Mantene tu agenda a tu maxime attention quando tu aperi un scheda nove. Ab le lista del pacchettos al lista del compras, face tu planos in { -brand-product-name }. <a data-l10n-name="connect">Comparti tu commentario</a>
+# Timer Widget
+experimental-features-newtab-widget-timer =
+    .label = Temporisator in { -firefox-home-brand-name }
+experimental-features-newtab-widget-timer-description = Regula un temporisator pro mantener te concentrate, stimular te a remaner in pista, o rememorar te de recargar. <a data-l10n-name="connect">Comparti tu commentario</a>
+# Lists and Timer Widget (Combined)
+experimental-features-newtab-widget-lists-and-timer =
+    .label = Listas e temporisator sur { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-and-timer-description = Mantene tu agenda a tu maxime attention quando tu aperi un scheda nove. Ab le lista del pacchettos al lista del compras, face tu planos in { -brand-product-name }. Regula un temporisator pro mantener te concentrate, stimular te a remaner in pista, o rememorar te de recargar. <a data-l10n-name="connect">Comparti tu commentario</a>

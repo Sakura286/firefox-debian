@@ -1,2 +1,2 @@
-20250811125930
-https://hg.mozilla.org/releases/mozilla-esr140/rev/a511f36cca85d35bd9989b4a3902556b664d9e13
+20250908182512
+https://hg.mozilla.org/releases/mozilla-esr140/rev/21285e5fdf030ee5df4e371b921ba4d985477aff

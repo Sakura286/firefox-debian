@@ -39,6 +39,14 @@ edit-profile-page-delete-button =
 edit-profile-page-avatar-selector-opener-link = แก้ไข
 avatar-selector-icon-tab = ไอคอน
 avatar-selector-custom-tab = กำหนดเอง
+avatar-selector-cancel-button =
+    .label = ยกเลิก
+avatar-selector-save-button =
+    .label = บันทึก
+avatar-selector-upload-file = อัปโหลดไฟล์
+avatar-selector-drag-file = หรือลากไฟล์มาที่นี่
+avatar-selector-add-image = เพิ่มภาพ
+avatar-selector-crop = ครอบตัด
 edit-profile-page-no-name = ตั้งชื่อให้กับโปรไฟล์นี้เพื่อช่วยให้คุณหาพบได้สะดวกขึ้น โดยสามารถเปลี่ยนชื่อได้ตลอดเวลา
 edit-profile-page-duplicate-name = ชื่อโปรไฟล์นี้ถูกใช้ไปแล้ว โปรดลองใช้ชื่อใหม่
 edit-profile-page-profile-saved = บันทึกแล้ว
@@ -87,6 +95,8 @@ profiles-light-theme = สว่าง
 profiles-dark-theme = มืด
 # The default system theme
 profiles-system-theme = ระบบ
+profiles-system-theme-title =
+    .title = ใช้ชุดตกแต่งระบบ
 # This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-marigold-theme-2 = เหลืองดอกดาวเรือง
 # This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
@@ -101,6 +111,16 @@ profiles-ocean-theme-2 = ฟ้าน้ำทะเล
 profiles-terracotta-theme-2 = แดงอิฐ
 # This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-moss-theme-2 = เขียวมอส
+profiles-gray-theme = เทา
+profiles-yellow-theme = เหลือง
+profiles-orange-theme = ส้ม
+profiles-red-theme = แดง
+profiles-pink-theme = ชมพู
+profiles-purple-theme = ม่วงเพอร์เพิล
+profiles-violet-theme = ม่วงไวโอเล็ต
+profiles-blue-theme = น้ำเงิน
+profiles-green-theme = เขียว
+profiles-cyan-theme = น้ำเงินเขียว
 
 ## Alternative text for default profile icons
 
@@ -108,20 +128,109 @@ book-avatar-alt =
     .alt = หนังสือ
 briefcase-avatar-alt =
     .alt = กระเป๋าเอกสาร
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = ผ้าใบ
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-alt =
+    .alt = งานฝีมือ
 flower-avatar-alt =
     .alt = ดอกไม้
+folder-avatar-alt =
+    .alt = โฟลเดอร์
+hammer-avatar-alt =
+    .alt = ค้อน
 heart-avatar-alt =
     .alt = หัวใจ
+heart-rate-avatar-alt =
+    .alt = คลื่นหัวใจ
+history-avatar-alt =
+    .alt = ประวัติศาสตร์
+leaf-avatar-alt =
+    .alt = ใบไม้
+lightbulb-avatar-alt =
+    .alt = หลอดไฟ
+makeup-avatar-alt =
+    .alt = เครื่องสำอาง
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = ข้อความ
+musical-note-avatar-alt =
+    .alt = โน้ตดนตรี
+palette-avatar-alt =
+    .alt = จานสี
+paw-print-avatar-alt =
+    .alt = รอยเท้า
+plane-avatar-alt =
+    .alt = เครื่องบิน
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = ของขวัญ
 shopping-avatar-alt =
     .alt = รถเข็นซื้อของ
+soccer-avatar-alt =
+    .alt = ฟุตบอล
+sparkle-single-avatar-alt =
+    .alt = ประกายดาว
 star-avatar-alt =
     .alt = ดาว
+video-game-controller-avatar-alt =
+    .alt = ตัวควบคุมวิดีโอเกม
+custom-avatar-alt =
+    .alt = อวตารกำหนดเอง
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = favicon เริ่มต้น
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = เพชร
+barbell-avatar-alt =
+    .alt = บาร์เบล
+bike-avatar-alt =
+    .alt = จักรยาน
 
 ## Labels for default avatar icons
 
 book-avatar = หนังสือ
 briefcase-avatar = กระเป๋าเอกสาร
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = ผ้าใบ
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar = งานฝีมือ
+custom-avatar = รูปประจำตัวกำหนดเอง
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = favicon เริ่มต้น
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = เพชร
 flower-avatar = ดอกไม้
+folder-avatar = โฟลเดอร์
+hammer-avatar = ค้อน
 heart-avatar = หัวใจ
+heart-rate-avatar = คลื่นหัวใจ
+history-avatar = ประวัติศาสตร์
+leaf-avatar = ใบไม้
+lightbulb-avatar = หลอดไฟ
+makeup-avatar = เครื่องสำอาง
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = ข้อความ
+musical-note-avatar = โน้ตดนตรี
+palette-avatar = จานสี
+paw-print-avatar = รอยเท้า
+plane-avatar = เครื่องบิน
+# Present refers to a gift box, not the current time period
+present-avatar = ของขวัญ
 shopping-avatar = รถเข็นซื้อของ
+soccer-avatar = ฟุตบอล
+sparkle-single-avatar = ประกายดาว
 star-avatar = ดาว
+video-game-controller-avatar = ตัวควบคุมวิดีโอเกม
+custom-avatar-crop-back-button =
+    .aria-label = กลับ
+custom-avatar-crop-view =
+    .aria-label = มุมมองครอบตัดภาพ
+custom-avatar-crop-area =
+    .aria-label = ปรับพื้นที่ครอบตัด
+custom-avatar-drag-handle =
+    .aria-label = ปรับขนาดพื้นที่ครอบตัด
+barbell-avatar = บาร์เบล
+bike-avatar = จักรยาน

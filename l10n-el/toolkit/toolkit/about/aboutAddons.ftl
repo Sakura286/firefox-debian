@@ -473,7 +473,10 @@ available-updates-heading = Διαθέσιμες ενημερώσεις
 recent-updates-heading = Πρόσφατες ενημερώσεις
 release-notes-loading = Φόρτωση…
 release-notes-error = Λυπούμαστε, αλλά προέκυψε σφάλμα φόρτωσης των σημειώσεων έκδοσης.
+addon-permissions-heading = Δικαιώματα
 addon-permissions-empty2 = Αυτή η επέκταση δεν απαιτεί κανένα δικαίωμα.
+addon-permissions-required-label = Απαιτούμενα:
+addon-permissions-optional-label = Προαιρετικά:
 addon-permissions-empty = Αυτή η επέκταση δεν απαιτεί δικαιώματα
 addon-permissions-required = Απαιτούμενα δικαιώματα για βασική λειτουργικότητα:
 addon-permissions-optional = Προαιρετικά δικαιώματα για επιπρόσθετη λειτουργικότητα:
@@ -532,8 +535,6 @@ details-notification-hard-blocked-other =
     .message = Αυτό το πρόσθετο έχει αποκλειστεί επειδή παραβιάζει τις πολιτικές της Mozilla και έχει απενεργοποιηθεί.
 details-notification-unsigned-link = Περισσότερες πληροφορίες
 details-notification-blocked = Το { $name } έχει απενεργοποιηθεί για λόγους ασφαλείας ή σταθερότητας.
-details-notification-blocked2 =
-    .message = Το { $name } έχει απενεργοποιηθεί για λόγους ασφαλείας ή σταθερότητας.
 details-notification-blocked-link2 = Προβολή λεπτομερειών
 details-notification-soft-blocked-extension-disabled =
     .message = Αυτή η επέκταση περιορίζεται επειδή παραβιάζει τις πολιτικές της Mozilla και έχει απενεργοποιηθεί. Μπορείτε να το ενεργοποιήσετε, αλλά αυτό ενδέχεται να είναι επικίνδυνο.
@@ -546,8 +547,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Προβολή λεπτομερειών
 details-notification-blocked-link = Περισσότερες πληροφορίες
 details-notification-softblocked = Το { $name } είναι γνωστό ότι προκαλεί προβλήματα ασφαλείας ή σταθερότητας.
-details-notification-softblocked2 =
-    .message = Το { $name } είναι γνωστό ότι προκαλεί προβλήματα ασφαλείας ή σταθερότητας.
 details-notification-softblocked-link = Περισσότερες πληροφορίες
 details-notification-gmp-pending = Το πρόσθετο { $name } θα εγκατασταθεί σύντομα.
 details-notification-gmp-pending2 =
@@ -573,6 +572,10 @@ permissions-data-addon-button = Δικαιώματα και δεδομένα
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = Χρησιμοποιείται από την επέκταση { $extensionName }
+addon-permissions-data-collection-heading = Συλλογή δεδομένων
+addon-permissions-data-collection-empty = Ο δημιουργός δηλώνει ότι αυτή η επέκταση δεν απαιτεί συλλογή δεδομένων.
+addon-data-collection-provided = Οι πληροφορίες παρέχονται από τον δημιουργό της επέκτασης
+addon-data-collection-learnmore = Μάθετε περισσότερα σχετικά με τη συλλογή δεδομένων
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 

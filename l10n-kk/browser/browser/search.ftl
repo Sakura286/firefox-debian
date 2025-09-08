@@ -38,6 +38,7 @@ remove-search-engine-button = ОК
 ## Variables
 ## $newEngine (String) - the name of the new default search engine.
 
+reset-search-settings-message = Техникалық ақауға байланысты незігзі іздеу жүйеңіз қайтадан { $newEngine } болып өзгертілді. Негізгі іздеу жүйесін өзгерту үшін параметрлерге өтіңіз.
 reset-search-settings-button = ОК
 
 ## Infobar shown when user is prompted to install search engine.
@@ -66,6 +67,11 @@ add-engine-url-placeholder =
     .placeholder = мыс., https://developer.mozilla.com/search?q=%s
 add-engine-keyword-placeholder =
     .placeholder = мыс., @mdn
+
+## The following strings are used as error messages.
+
+add-engine-no-name = Атын енгізіңіз.
+add-engine-no-url = URL енгізіңіз.
 
 ## The following strings are used as labels for the dialog's buttons.
 

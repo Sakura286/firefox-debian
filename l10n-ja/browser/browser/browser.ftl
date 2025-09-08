@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -115,6 +112,13 @@ browser-main-window-titles-mac =
 # This should match the `data-title-default` attribute in both
 # `browser-main-window` and `browser-main-window-mac`.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — プライベートブラウジング
+       *[other] { -brand-full-name } プライベートブラウジング
+    }
 
 ##
 
@@ -141,6 +145,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = メッセージパネルを開きます
 urlbar-geolocation-notification-anchor =
     .tooltiptext = 位置情報の要求パネルを開きます
+urlbar-localhost-notification-anchor =
+    .tooltiptext = このサイトのローカル端末へのアクセスを管理します
+urlbar-local-network-notification-anchor =
+    .tooltiptext = このサイトとローカルネットワークのアクセス共有を管理します
 urlbar-xr-notification-anchor =
     .tooltiptext = VR の許可設定パネルを開きます
 urlbar-storage-access-anchor =
@@ -207,6 +215,9 @@ urlbar-result-menu-show-less-frequently =
     .label = 表示頻度を減らす
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = 天気予報の提案を表示しない
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = メニューを開く
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = フィードバックありがとうございます
@@ -238,6 +249,10 @@ urlbar-search-mode-actions = アクション
 
 urlbar-geolocation-blocked =
     .tooltiptext = このウェブサイトでの位置情報の共有をブロックしました。
+urlbar-localhost-blocked =
+    .tooltiptext = このウェブサイトのローカル端末への接続をブロックしました。
+urlbar-local-network-blocked =
+    .tooltiptext = このウェブサイトのローカルネットワークへの接続をブロックしました。
 urlbar-xr-blocked =
     .tooltiptext = このウェブサイトの VR デバイスへのアクセスをブロックしました。
 urlbar-web-notifications-blocked =
@@ -363,6 +378,7 @@ quickactions-downloads2 = ダウンロードを表示
 quickactions-cmd-downloads = downloads
 # Opens about:addons page in the extensions section
 quickactions-extensions = 拡張機能を管理
+quickactions-cmd-extensions2 = extensions, addons, add-ons
 quickactions-cmd-extensions = extensions
 # Opens Firefox View
 quickactions-firefoxview = { -firefoxview-brand-name } を開く
@@ -389,7 +405,6 @@ quickactions-cmd-print = print
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = ページを PDF 形式で保存
 quickactions-cmd-savepdf2 = pdf, save page
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = プライベートウィンドウを開く
 quickactions-cmd-private = private browsing
@@ -789,6 +804,60 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · 広告
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = 株式市場のデータを検索バーで取得
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = 検索クエリーデータを { -vendor-short-name } と共有すると、市場の更新情報にパートナー企業からの情報を加えて表示します。<a data-l10n-name="learn-more-link">詳細情報</a>
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = 検索候補を表示する
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = 後で
+urlbar-result-realtime-opt-in-dismiss = 閉じる
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = これらの候補を表示しない
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = 市場データの候補を表示しない
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = フィードバックありがとうございます。今後は市場データの検索候補を表示しません。
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = フィードバックありがとうございます。今後はこれらの検索候補を表示しません。
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown = { $name } · あと { $daysUntilStart } 日
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range = { $name } · 開始まであと { $daysUntilStart } 日
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing = { $name } · あと { $daysUntilEnd } 日で終了
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · 今日
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · 今日まで
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -820,6 +889,8 @@ urlbar-searchmode-default =
 urlbar-searchmode-popup-description = 今回だけ使う検索エンジン:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = 検索設定
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = 新機能
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1144,8 +1215,12 @@ tabs-toolbar =
 tabs-toolbar-new-tab =
     .label = 新しいタブ
 tabs-toolbar-list-all-tabs =
-    .label = タブを一覧表示する
+    .label = タブを一覧表示
     .tooltiptext = タブを一覧表示します
+
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = タブをここにドロップしてピン留めします
 
 ## Infobar shown at startup to suggest session-restore
 
@@ -1258,7 +1333,7 @@ popup-notification-addon-privatebrowsing-checkbox2 =
 # This string is similar to `webext-perms-description-data-long-technicalAndInteraction`
 # but it is used in the install prompt, and it needs an access key.
 popup-notification-addon-technical-and-interaction-checkbox =
-    .label = 技術データと対話データを拡張機能の開発者に共有する
+    .label = 技術データと対話データを拡張機能の開発者と共有する
     .accesskey = S
 
 ## Pop-up warning
@@ -1320,3 +1395,76 @@ onboarding-checklist-button-label = セットアップを完了
 onboarding-aw-finish-setup-button =
     .label = セットアップ完了
     .tooltiptext = { -brand-short-name } のセットアップを完了します
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = 強化型トラッキング防止はオンです
+trustpanel-etp-label-disabled = 強化型トラッキング防止はオフです
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = 強化型トラッキング防止: { $host } でオン
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = 強化型トラッキング防止: { $host } でオフ
+trustpanel-etp-description-enabled = このサイトでの動作に問題があるときはトラッキング防止をオフにしてみてください。
+trustpanel-etp-description-disabled = { -brand-product-name } は企業によるユーザー追跡を減らします。トラッキング防止をオンにすると、できるだけ多くのトラッカーをブロックします。
+trustpanel-connection-label-secure = 接続は安全です
+trustpanel-connection-label-insecure = 接続は安全ではありません
+trustpanel-header-enabled = { -brand-product-name } が保護しています
+trustpanel-description-enabled = あなたは追跡から保護されています。何か見つけたらお知らせします。
+trustpanel-header-disabled = 保護がオフになっています
+trustpanel-description-disabled = { -brand-product-name } によるトラッキング防止が動作していません。オンに戻すことをおすすめします。
+trustpanel-clear-cookies-button = Cookie とサイトデータを消去
+trustpanel-privacy-link = プライバシー設定
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = { $host } の Cookie とサイトデータを消去します
+trustpanel-clear-cookies-description = Cookie とサイトデータを消去するとウェブサイトからログアウトし、買い物カゴが空になります。
+trustpanel-clear-cookies-subview-button-clear = 消去
+trustpanel-clear-cookies-subview-button-cancel = キャンセル
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = { $host } への接続の保護
+trustpanel-connection-secure = このサイトとの接続は安全です。
+trustpanel-connection-not-secure = このサイトとの接続は安全ではありません。
+trustpanel-siteinformation-morelink = サイトの詳細情報
+trustpanel-blocker-see-all = すべて表示
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = { $host } におけるトラッキング防止
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header = このサイトでは <span>{ $count }</span> 個のトラッカーがブロックされました
+trustpanel-blocker-description = { -brand-product-name } は企業によるユーザー追跡を減らします。トラッキング防止をオンにすると、できるだけ多くのトラッカーをブロックします。
+trustpanel-blocked-header = { -brand-product-name } が以下のトラッカーをブロックしています:
+trustpanel-tracking-header = { -brand-product-name } はサイトが動作するように以下のトラッカーを許可しています:
+trustpanel-tracking-description = トラッカーがブロックされると、一部のボタンやフォーム、ログインフィールドがうまく動作しない場合があります。
+trustpanel-insecure-section-header = 接続が安全ではありません
+trustpanel-insecure-description = このサイトに送信するデータは暗号化されません。第三者によるデータの盗聴や窃取、改竄のおそれがあります。
+trustpanel-list-label-tracking-cookies = { $count } 個のクロスサイトトラッキング Cookie
+trustpanel-list-label-tracking-content = トラッキングコンテンツ
+trustpanel-list-label-fingerprinter = { $count } 個のフィンガープリント採取
+trustpanel-list-label-social-tracking = { $count } 個のソーシャルメディアトラッカー
+trustpanel-list-label-cryptominer = { $count } 個の暗号通貨マイニング
+trustpanel-social-tracking-blocking-tab-header = { -brand-product-name } が { $count } 個のソーシャルメディアトラッカーをブロックしました
+trustpanel-social-tracking-not-blocking-tab-header = { -brand-product-name } が { $count } 個のソーシャルメディアトラッカーを許可しました
+trustpanel-social-tracking-tab-list-header = 以下のサイトがあなたを追跡しようとしています:
+trustpanel-tracking-cookies-blocking-tab-header = { -brand-product-name } が { $count } 個のクロスサイトトラッキング Cookie をブロックしました
+trustpanel-tracking-cookies-not-blocking-tab-header = { -brand-product-name } が { $count } 個のクロスサイトトラッキング Cookie を許可しました
+trustpanel-tracking-cookies-tab-list-header = 以下のサイトがあなたを追跡しようとしています:
+trustpanel-tracking-content-blocking-tab-header = { -brand-product-name } が { $count } 個のトラッカーをブロックしました
+trustpanel-tracking-content-not-blocking-tab-header = { -brand-product-name } が { $count } 個のトラッカーを許可しました
+trustpanel-tracking-content-tab-list-header = 以下のサイトがあなたを追跡しようとしています:
+trustpanel-fingerprinter-blocking-tab-header = { -brand-product-name } が { $count } 個のフィンガープリント採取をブロックしました
+trustpanel-fingerprinter-not-blocking-tab-header = { -brand-product-name } が { $count } 個のフィンガープリント採取を許可しました
+trustpanel-fingerprinter-list-header = 以下のサイトがあなたのフィンガープリントを採取しようとしています:
+trustpanel-cryptominer-blocking-tab-header = { -brand-product-name } が { $count } 個の暗号通貨マイニングをブロックしました
+trustpanel-cryptominer-not-blocking-tab-header = { -brand-product-name } が { $count } 個の暗号通貨マイニングを許可しました
+trustpanel-cryptominer-tab-list-header = 以下のサイトがあなたのコンピューターを暗号通貨マイニングに利用しようとしています:

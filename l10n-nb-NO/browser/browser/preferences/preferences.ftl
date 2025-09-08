@@ -4,9 +4,6 @@
 
 do-not-track-description = Send nettsteder et «Ikke spor»-signal om at du ikke vil bli sporet
 do-not-track-removal = Vi støtter ikke lenger «Ikke spor»-signalet
-do-not-track-description2 =
-    .label = Send nettsteder en «Ikke spor»-forespørsel
-    .accesskey = d
 do-not-track-learn-more = Les mer
 do-not-track-option-default-content-blocking-known =
     .label = Bare når { -brand-short-name } er satt til å blokkere kjente sporere
@@ -16,6 +13,8 @@ global-privacy-control-description =
     .label = Fortell nettsteder om ikke å selge eller dele mine data
     .accesskey = o
 non-technical-privacy-header = Nettstedets personverninnstillinger
+non-technical-privacy-label =
+    .aria-label = { non-technical-privacy-header }
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -71,6 +70,8 @@ focus-search =
     .key = f
 close-button =
     .aria-label = Lukk
+do-not-track-removal2 =
+    .label = Vi støtter ikke lenger «Ikke spor»-signalet
 
 ## Browser Restart Dialog
 
@@ -268,10 +269,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = Fargevalgene dine overstyrer nettstedets utseende. <a data-l10n-name="colors-link">Behandle farger</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = Fargevalgene dine overstyrer nettstedets utseende.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Behandle { -brand-short-name }-temaer i <a data-l10n-name="themes-link">Tillegg og temaer</a>
@@ -1273,12 +1270,27 @@ content-blocking-etp-standard-tcp-rollout-learn-more = Les mer
 content-blocking-etp-standard-tcp-title = Inkluderer total beskyttelse mot infokapsler, vår kraftigste personvernfunksjon noensinne
 content-blocking-warning-title = Se opp!
 content-blocking-and-isolating-etp-warning-description-3 = Denne innstillingen kan føre til at enkelte nettsteder ikke viser innhold eller fungerer som de skal. Vi tilbyr valgfrie unntak for nettsteder som vi vet kan bli påvirket av konfigurasjonen din. For å redusere sjansen for nettsteder som ikke fungerer, bør du tillate disse sporingsunntakene. Hvis et nettsted ser ut til å være ødelagt, kan du slå av sporingsbeskyttelse for det nettstedet for å laste inn alt innhold og rapportere problemet, slik at vi kan hjelpe med å fikse det for alle.
+content-blocking-warning-title-2 = Noen nettsteder kan slutte å fungere med streng sporingsbeskyttelse
+# “Fix site issues” references the string content-blocking-exceptions-subheader
+content-blocking-and-isolating-etp-warning-description-4 = { -brand-short-name } anbefaler å bruke innstillingene «Fiks nettstedsproblemer» for å redusere ødelagte funksjoner og innhold på nettsteder. Hvis et nettsted virker ødelagt, kan du prøve å slå av sporingsbeskyttelse for det nettstedet for å laste alt innhold.
 content-blocking-and-isolating-etp-warning-description-2 = Denne innstillingen kan føre til at enkelte nettsteder ikke viser innhold eller fungerer riktig. Hvis et nettsted virker ødelagt, kan det være lurt å slå av sporingsbeskyttelse for det nettstedet for å laste inn alt innholdet.
 content-blocking-warning-learn-how = Les hvordan
 content-blocking-baseline-exceptions =
     .label = Tillat at { -brand-short-name } automatisk bruker unntak som kreves for å unngå større nettstedsfeil.
+content-blocking-baseline-exceptions-2 =
+    .label = Hjelper med å laste inn nettsteder og funksjoner ved å oppheve blokkering av bare nødvendige elementer som kan inneholde sporere. Dekker de fleste vanlige problemer.
 content-blocking-convenience-exceptions =
     .label = Bruk også unntak automatisk som bare er nødvendige for å fikse mindre problemer og gjøre praktiske funksjoner tilgjengelige.
+# This option to fix minor site issues must be used with the option to fix major site issues (string content-blocking-baseline-exceptions-2)
+content-blocking-convenience-exceptions-2 =
+    .label = Gjenoppretter ting som videoer i en artikkel eller kommentarfelt ved å oppheve blokkering av elementer som kan inneholde sporere. Dette kan redusere problemer på nettsteder, men gir mindre beskyttelse. Må brukes sammen med fikser for større problemer.
+content-blocking-baseline-label = Fiks større nettstedsproblemer (anbefalt)
+content-blocking-convenience-label = Fiks mindre nettstedsproblemer
+content-blocking-exceptions-subheader = Fiks nettstedsproblemer
+content-blocking-baseline-uncheck-warning-dialog-title = Er du sikker på at du vil slå av fiksene?
+content-blocking-baseline-uncheck-warning-dialog-body = Denne innstillingen bidrar til å fikse de vanligste nettstedsproblemene. Hvis du slår den av, kan det hende at noen nettsteder ikke fungerer, og { -brand-short-name } vil ikke kunne hjelpe med å feilsøke disse problemene.
+content-blocking-baseline-uncheck-warning-dialog-ok-button = Slå av fiksene
+content-blocking-baseline-uncheck-warning-dialog-cancel-button = Behold fiksene på
 content-blocking-reload-description = Du må oppdatere fanene dine for å kunne bruke disse endringene.
 content-blocking-reload-tabs-button =
     .label = Last inn alle faner på nytt
@@ -1333,6 +1345,14 @@ permissions-location = Plassering
 permissions-location-settings =
     .label = Innstillinger…
     .accesskey = n
+permissions-localhost = Enhetsapper og -tjenester
+permissions-localhost-settings =
+    .label = Innstillinger …
+    .accesskey = t
+permissions-local-network = Lokale nettverksenheter
+permissions-local-network-settings =
+    .label = Innstillinger …
+    .accesskey = t
 permissions-xr = Virtuell virkelighet
 permissions-xr-settings =
     .label = Innstillinger…
@@ -1384,11 +1404,11 @@ collection-header = Datainnsamling og bruk for { -brand-short-name }
 collection-header2 = Datainnsamling og bruk for { -brand-short-name }
     .searchkeywords = telemetri
 preferences-collection-description = Vi streber etter å gi deg valg og samler bare inn minimalt med data som er nødvendig for å forbedre { -brand-product-name } for alle.
-preferences-collection-privacy-notice = Vis personvernbestemmelser
+preferences-collection-privacy-notice = Vis personvernerklæring
 preferences-across-profiles = Disse innstillingene gjelder for alle { -brand-product-name }-profiler på denne enheten.
 preferences-view-profiles = Vis alle profiler
 collection-description = Vi prøver alltid å gi deg valg og samler bare det vi trenger for å levere og forbedre { -brand-short-name } for alle. Vi ber alltid om tillatelse før vi aksepterer personopplysninger.
-collection-privacy-notice = Personvernbestemmelser
+collection-privacy-notice = Personvernerklæring
 collection-health-report-telemetry-disabled = Du tillater ikke lenger { -vendor-short-name } å samle inn teknisk data og data om bruk. Alle tidligere data vil bli slettet innen 30 dager.
 collection-health-report-telemetry-disabled-link = Les mer
 collection-usage-ping =
@@ -1427,8 +1447,6 @@ addon-recommendations-link = Les mer
 collection-health-report-disabled = Datarapportering er deaktivert for denne byggekonfigurasjonen
 collection-backlogged-crash-reports-with-link = Tillat { -brand-short-name } å sende etterslepne krasjrapporter på dine vegne <a data-l10n-name="crash-reports-link">Les mer</a>
     .accesskey = T
-collection-backlogged-crash-reports = Tillat { -brand-short-name } å sende etterslepne krasjrapporter på dine vegne
-    .accesskey = s
 privacy-segmentation-section-header = Nye funksjoner som forbedrer surfingen din
 privacy-segmentation-section-description = Når vi tilbyr funksjoner som bruker dine data for å gi deg en mer personlig opplevelse:
 privacy-segmentation-radio-off =

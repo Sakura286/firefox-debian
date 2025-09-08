@@ -91,10 +91,18 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Curtzadòrgiu pro cuare su chatbot
-genai-menu-no-provider =
-    .label = Pregunta a unu chatbot IA
 genai-menu-choose-chatbot =
     .label = Sèbera unu chatbot IA
+genai-menu-ask-generic-2 =
+    .label = Pregunta a su Chatbot IA
+    .accesskey = P
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = Pregunta a { $provider }
+    .accesskey = P
+genai-menu-no-provider-2 =
+    .label = Pregunta a unu chatbot IA
+    .accesskey = P
 
 ## Chatbot header
 
@@ -118,6 +126,11 @@ genai-options-hide-shortcut =
     .label = Cua su curtzadòrgiu cando seletzionas testu
 genai-options-about-chatbot =
     .label = Informatziones in pitzus de is chatbots de IA de { -brand-short-name }
+
+## Chatbot message
+
+genai-page-warning =
+    .message = Dae chi sa pàgina est longa, custu est unu resumu partziale.
 
 ## Chatbot footer
 
@@ -206,3 +219,22 @@ link-preview-reading-time =
         [one] Tempus de letura de { $range } minutu
        *[other] Tempus de letura de { $range } minutos
     }
+# Error message displayed when a link preview cannot be generated
+link-preview-error-message = Non faghet a ammustrare una previsualizatzione de custu ligòngiu
+# Text for the link to visit the original URL when in error state
+link-preview-visit-link = Bìsita su ligòngiu
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = Ddoe est istada una faddina.
+# Text for the retry link when generation fails
+link-preview-generation-retry = Torra a nche proare
+# Button that opens the Link Preview settings
+link-preview-settings-button =
+    .title = Cunfiguratzione de previsualizatzione de ligòngiu
+# Title that appears when user is shown the opt-in flow for link previews
+link-preview-optin-title = Nde boles bìdere de prus cun IA?
+# Header for the key points section
+link-preview-key-points-header = Puntos crae
+# Onboarding card See a preview button
+link-preview-onboarding-button = Ammustra una previsualizatzione
+# Onboarding card Close button
+link-preview-onboarding-close = Serra

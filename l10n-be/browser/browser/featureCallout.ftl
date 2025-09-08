@@ -112,6 +112,26 @@ fxa-adoption-passwords-subtitle = Абараніце свае паролі, сі
 # Opens Mozilla accounts sign-up page
 fxa-adoption-passwords-primary-button-label = Зарэгістравацца
 
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = Не страцьце ўсё, што вы захавалі, пры пераходзе на Windows 11.
+windows-10-eos-sync-urgency-subtitle-1 = Сінхранізуйце зараз, каб вашы закладкі, паролі і налады { -brand-short-name } былі ў бяспецы і іх было лёгка аднавіць.
+windows-10-eos-sync-urgency-title-2 = Развітваецеся з Windows 10? Абараніце свае дадзеныя пры пераходзе.
+windows-10-eos-sync-urgency-subtitle-2 = Нават калі вы не карыстаецеся { -brand-short-name } штодзень, сінхранізуйцеся, каб закладкі і паролі былі ў бяспецы і даступныя.
+windows-10-eos-sync-new-device-title-1 = Не рызыкуйце пачынаць усё спачатку на наступнай прыладзе.
+windows-10-eos-sync-new-device-subtitle-1 = Сінхранізуйце свае закладкі, паролі і пераважныя налады { -brand-short-name }, каб узяць іх з сабой пры пераездзе.
+windows-10-eos-sync-new-device-title-2 = Пераходзіце на новую прыладу? Не губляйце тое, што важна.
+windows-10-eos-sync-new-device-subtitle-2 = Незалежна ад таго, як часта вы карыстаецеся { -brand-short-name }, сінхранізацыя абараняе вашы закладкі, паролі і налады.
+windows-10-eos-sync-new-device-primary-label = Сінхранізаваць зараз
+windows-10-eos-sync-general-title-1 = Абараніце { -brand-short-name }, які вы зрабілі сваім.
+windows-10-eos-sync-general-subtitle-1 = Стварайце рэзервовыя копіі і сінхранізуйце паролі, закладкі, налады і іншыя звесткі, каб захаваць тое, што вам трэба.
+windows-10-eos-sync-general-title-2 = Зараз самы час зрабіць рэзервовую копію пароляў і закладак.
+windows-10-eos-sync-general-subtitle-2 = Сінхранізуйце зараз, каб абараніць рэчы, якія вы даверылі { -brand-short-name } — і атрымайце да іх доступ у любым месцы і ў любы час.
+windows-10-eos-sync-tour-title-1 = Занадта шмат картак? Навядзіце парадак з дапамогаю груп картак.
+windows-10-eos-sync-tour-subtitle-1 = Перацягніце адну картку на іншую, каб стварыць групу і падтрымаць парадак.
+windows-10-eos-sync-tour-title-2 = Будзьце арганізаванымі для Windows 11.
+windows-10-eos-sync-tour-subtitle-2 = Сінхранізуйце свае закладкі, паролі і налады, каб стварыць іх рэзервовую копію перад пераключэннем.
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Паказваць назвы картак у бакавой панэлі

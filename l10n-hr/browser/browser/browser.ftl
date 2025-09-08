@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,16 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } – privatno pregledavanje
     .data-content-title-default-with-profile = { $content-title } – { $profile-name }
     .data-content-title-private-with-profile = { $content-title } – { $profile-name } – privatno pregledavanje
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } – privatno pregledavanje
+       *[other] { -brand-full-name } privatno pregledavanje
+    }
 
 ##
 
@@ -207,6 +209,9 @@ urlbar-result-menu-show-less-frequently =
     .label = Prikaži rjeđe
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = Ne prikazuj prijedloge za vremensku prognozu
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Otvori izbornik
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Hvala ti povratnim informacijama
@@ -363,6 +368,7 @@ quickactions-downloads2 = Prikaži preuzimanja
 quickactions-cmd-downloads = preuzimanja
 # Opens about:addons page in the extensions section
 quickactions-extensions = Upravljaj proširenjima
+quickactions-cmd-extensions2 = proširenja, dodaci
 quickactions-cmd-extensions = proširenja
 # Opens Firefox View
 quickactions-firefoxview = Otvori { -firefoxview-brand-name }
@@ -389,7 +395,6 @@ quickactions-cmd-print = ispis
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Spremi stranicu kao PDF
 quickactions-cmd-savepdf2 = pdf, spremi stranicu
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Otvori privatni prozor
 quickactions-cmd-private = privatno pregledavanje
@@ -796,6 +801,71 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · Sponzorirano
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Prikaži prijedloge
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Ne sada
+urlbar-result-realtime-opt-in-dismiss = Odbaci
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = Ne prikazuj ove prijedloge
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = Ne prikazuj tržišne prijedloge
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = Hvala Vam na povratnim informacijama. Više nećete vidjeti tržišne prijedloge.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = Hvala Vam na povratnim informacijama. Više nećete vidjeti ove prijedloge.
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown =
+    { $daysUntilStart ->
+        [one] { $name } · Za { $daysUntilStart } dan
+        [few] { $name } · Za { $daysUntilStart } dana
+       *[other] { $name } · Za { $daysUntilStart } dana
+    }
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range =
+    { $daysUntilStart ->
+        [one] { $name } · Započinje za { $daysUntilStart } dan
+        [few] { $name } · Započinje za { $daysUntilStart } dana
+       *[other] { $name } · Započinje za { $daysUntilStart } dana
+    }
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing =
+    { $daysUntilEnd ->
+        [one] { $name } · Završava za { $daysUntilEnd } dan
+        [few] { $name } · Završava za { $daysUntilEnd } dana
+       *[other] { $name } · Završava za { $daysUntilEnd } dana
+    }
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · Danas
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · Završava danas
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -829,6 +899,8 @@ urlbar-searchmode-default =
 urlbar-searchmode-popup-description = Ovaj put traži pomoću:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Postavke pretrage
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Novo
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1156,6 +1228,10 @@ tabs-toolbar-list-all-tabs =
     .label = Popis svih kartica
     .tooltiptext = Popis svih kartica
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = Za prikvačivanje kartice ispusti karticu ovdje
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
@@ -1332,3 +1408,64 @@ onboarding-checklist-button-label = Dovrši postavljanje
 onboarding-aw-finish-setup-button =
     .label = Završi postavljanje
     .tooltiptext = Završi s postavljanjem { -brand-short-name }a
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = Poboljšana zaštita od praćenja je uključena
+trustpanel-etp-label-disabled = Poboljšana zaštita od praćenja je isključena
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = Poboljšana zaštita od praćenja: Uključena za { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = Poboljšana zaštita od praćenja: Isključena za { $host }
+trustpanel-etp-description-enabled = Ako nešto na ovoj stranici izgleda neispravno, pokušaj isključiti zaštite.
+trustpanel-etp-description-disabled = { -brand-product-name } smatra da bi te tvrtke trebale manje pratiti. Blokiramo što više programa za praćenje kad uključiš zaštite.
+trustpanel-connection-label-secure = Veza je sigurna
+trustpanel-connection-label-insecure = Veza nije sigurna
+trustpanel-clear-cookies-button = Izbriši kolačiće i podatke stranica
+trustpanel-privacy-link = Postavke privatnosti
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = Izbriši kolačiće i podatke stranica za { $host }
+trustpanel-clear-cookies-description = Uklanjanje kolačića i podataka web stranice će te možda odjaviti s web stranice i isprazniti košaricu.
+trustpanel-clear-cookies-subview-button-clear = Izbriši
+trustpanel-clear-cookies-subview-button-cancel = Odustani
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = Zaštite veze za { $host }
+trustpanel-connection-secure = Sigurno si povezan/a na ovu web stranicu.
+trustpanel-connection-not-secure = Nisi sigurno povezan/a na ovu web stranicu.
+trustpanel-siteinformation-morelink = Više informacija o web stranici
+trustpanel-blocker-see-all = Pogledaj sve
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = Zaštite od praćenja za { $host }
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header =
+    { $count ->
+        [one] <span>{ $count }</span> program za praćenje blokiran na ovoj web stranici
+        [few] <span>{ $count }</span> programa za praćenje blokirani na ovoj web stranici
+       *[other] <span>{ $count }</span> programa za praćenje blokirani na ovoj web stranici
+    }
+trustpanel-blocker-description = { -brand-product-name } smatra da bi te tvrtke trebale manje pratiti. Stoga blokiramo što više možemo.
+trustpanel-blocked-header = { -brand-product-name } je blokirao sljedeće stvari:
+trustpanel-tracking-header = { -brand-product-name } je dopustio sljedeće stvart kako bi web stranice ispravno radile:
+trustpanel-tracking-description = Neki gumbi, obrasci i polja za prijavu možda neće raditi bez programa za praćenje.
+trustpanel-insecure-section-header = Tvoja veza nije sigurna
+trustpanel-insecure-description = Podaci koje šalješ na ovu web stranicu nisu šifrirani. Mogu se pregledati, ukrasti ili promijeniti.
+trustpanel-list-label-tracking-cookies =
+    { $count ->
+        [one] { $count } međustranični kolačić za praćenje
+        [few] { $count } međustranična kolačića za praćenje
+       *[other] { $count } međustraničnih kolačića za praćenje
+    }
+trustpanel-list-label-tracking-content = Sadržaj praćenja

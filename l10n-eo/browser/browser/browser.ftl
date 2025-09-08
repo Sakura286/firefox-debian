@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,19 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — Privata retumo
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Privata retumo
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — Privata retumo
+       *[other] Privata retumo de { -brand-full-name }
+    }
+# This is only used on macOS; on other OSes we use the full private window
+# title (so including the brand name) as a suffix
+browser-main-private-suffix-for-content = Privata retumo
 
 ##
 
@@ -141,6 +146,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = Malfermi panelon de mesaĝoj
 urlbar-geolocation-notification-anchor =
     .tooltiptext = Malfermi panelon de peto de pozicio
+urlbar-localhost-notification-anchor =
+    .tooltiptext = Administri la aliron de tiu ĉi retejo al al la loka konservejo
+urlbar-local-network-notification-anchor =
+    .tooltiptext = Administri aliron de tiu ĉi retejo al via loka reto
 urlbar-xr-notification-anchor =
     .tooltiptext = Malfermi panelon de permesoj por virtuala realo
 urlbar-storage-access-anchor =
@@ -207,6 +216,9 @@ urlbar-result-menu-show-less-frequently =
     .label = Montri malpli ofte
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = Ne montri sugestojn pri veterprognozo
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Malfermi menuon
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Dankon pro via opinio
@@ -238,6 +250,10 @@ urlbar-search-mode-actions = Agoj
 
 urlbar-geolocation-blocked =
     .tooltiptext = Vi blokis informon pri via pozicio por tiu ĉi retejo.
+urlbar-localhost-blocked =
+    .tooltiptext = Vi blokis konektojn al aparatoj en la loka reto por tiu ĉi retejo.
+urlbar-local-network-blocked =
+    .tooltiptext = Vi blokis konektojn al la loka reto por tiu ĉi retejo.
 urlbar-xr-blocked =
     .tooltiptext = Vi blokis la aliron al aparatoj de virtuala realo por tiu ĉi retejo.
 urlbar-web-notifications-blocked =
@@ -390,7 +406,6 @@ quickactions-cmd-print = presi
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Konservi paĝon kiel PDF
 quickactions-cmd-savepdf2 = pdf, konservi paĝon
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Malfermi privatan fenestron
 quickactions-cmd-private = privata retumo
@@ -790,6 +805,72 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · Patronita
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = Ricevu informojn pri akciaj merkatoj rekte en via serĉa strio
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = Montri ĝisdatigojn el akciaj merkatoj kaj pli da informo de niaj asociitoj kiam vi dividas viajn serĉojn kun { -vendor-short-name }. <a data-l10n-name="learn-more-link">Pli da informo</a>
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Montri sugestojn
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Ne nun
+urlbar-result-realtime-opt-in-dismiss = Ignori
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = Ne montri tiun ĉi sugestojn
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = Ne montri sugestojn el akciaj merkatoj
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = Dankon pro via opinio. Vi ne plu vidos sugestojn el akciaj merkatoj.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = Dankon pro via opinio. Vi ne plu vidos tiajn ĉi sugestojn.
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown =
+    { $daysUntilStart ->
+        [one] { $name } · Post { $daysUntilStart } tago
+       *[other] { $name } · Post { $daysUntilStart } tagoj
+    }
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range =
+    { $daysUntilStart ->
+        [one] { $name } · Komenco post { $daysUntilStart } tago
+       *[other] { $name } · Komenco post { $daysUntilStart } tagoj
+    }
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing =
+    { $daysUntilEnd ->
+        [one] { $name } · Fino post { $daysUntilEnd } tago
+       *[other] { $name } · Fino post { $daysUntilEnd } tagoj
+    }
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · Hodiaŭ
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · Finiĝas hodiaŭ
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -823,6 +904,8 @@ urlbar-searchmode-default =
 urlbar-searchmode-popup-description = Ĉi foje serĉi per:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Agordoj de serĉo
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Nova
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1150,6 +1233,10 @@ tabs-toolbar-list-all-tabs =
     .label = Listigi ĉiujn langetojn
     .tooltiptext = Listigi ĉiujn langetojn
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = Faligu langetojn ĉi tien por alpingli
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
@@ -1320,3 +1407,136 @@ onboarding-checklist-button-label = Fini agordadon
 onboarding-aw-finish-setup-button =
     .label = Fini agordadon
     .tooltiptext = Fini agordadon de { -brand-short-name }
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = La plibonigita protekto kontraŭ spurado estas ŝaltita
+trustpanel-etp-label-disabled = La plibonigita protekto kontraŭ spurado estas malŝaltita
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = Plibonigita protekto kontraŭ spurado: ŝaltita por { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = Plibonigita protekto kontraŭ spurado: malŝaltita por { $host }
+trustpanel-etp-description-enabled = Se io misfunkcias en tiu ĉi retejo, provu malŝalti protektojn.
+trustpanel-etp-description-disabled = { -brand-product-name } konsideras ke entreprenoj devus malpli sekvi vin. Kiam vi ŝaltas protektojn ni blokas tiom da spuriloj, kiom ni povas.
+trustpanel-connection-label-secure = Sekura konekto
+trustpanel-connection-label-insecure = Nesekura konekto
+trustpanel-header-enabled = { -brand-product-name } staras garde
+trustpanel-description-enabled = Vi estas protektita. Se ni malkovras ion, ni sciigos vin
+trustpanel-header-disabled = Vi malŝaltis protektojn
+trustpanel-description-disabled = { -brand-product-name } ne deĵoras. Ni sugestas reaktivigi protektojn.
+trustpanel-clear-cookies-button = Viŝi kuketojn kaj retejajn datumojn
+trustpanel-privacy-link = Privatecaj agordoj
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = Viŝi kuketojn kaj retejajn datumojn por { $host }
+trustpanel-clear-cookies-description = La forigo de kuketoj kaj retejaj datumoj povus fini seancojn kaj malplenigi aĉetumĉarojn.
+trustpanel-clear-cookies-subview-button-clear = Viŝi
+trustpanel-clear-cookies-subview-button-cancel = Nuligi
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = Konektaj protektoj por { $host }
+trustpanel-connection-secure = Vi estas sekure konektita al tiu ĉi retejo.
+trustpanel-connection-not-secure = Vi ne estas sekure konektita al tiu ĉi retejo.
+trustpanel-siteinformation-morelink = Pli da informo pri la retejo
+trustpanel-blocker-see-all = Vidi ĉiujn
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = Protektoj kontraŭ spuriloj por { $host }
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header =
+    { $count ->
+        [one] <span>{ $count }</span> spurilo blokita en tiu ĉi retejo
+       *[other] <span>{ $count }</span> spuriloj blokitaj en tiu ĉi retejo
+    }
+trustpanel-blocker-description = { -brand-product-name } konsideras ke entreprenoj devus malpli sekvi vin. Do ni blokas tiom da spuriloj, kiom ni povas.
+trustpanel-blocked-header = { -brand-product-name } blokis por vi:
+trustpanel-tracking-header = { -brand-product-name } permesis tion ĉi por eviti misfunkcion de retejoj:
+trustpanel-tracking-description = Sen spuriloj, kelkaj butonoj, formularoj kaj kampoj por komenci seancon povus ne funkcii.
+trustpanel-insecure-section-header = Via konekto ne estas sekura
+trustpanel-insecure-description = La datumoj senditaj al tiu ĉi retejo ne estas ĉifritaj. Oni povus vidi, ŝteli aŭ modifi ilin.
+trustpanel-list-label-tracking-cookies =
+    { $count ->
+        [one] { $count } interreteja spurila kuketo
+       *[other] { $count } interretejaj spurilaj kuketoj
+    }
+trustpanel-list-label-tracking-content = Spurila enhavo
+trustpanel-list-label-fingerprinter =
+    { $count ->
+        [one] { $count } identigilo de ciferecaj spuroj
+       *[other] { $count } identigiloj de ciferecaj spuroj
+    }
+trustpanel-list-label-social-tracking =
+    { $count ->
+        [one] { $count } socireta spurilo
+       *[other] { $count } sociretaj spuriloj
+    }
+trustpanel-list-label-cryptominer =
+    { $count ->
+        [one] { $count } minilo de ĉifromono
+       *[other] { $count } miniloj de ĉifromono
+    }
+trustpanel-social-tracking-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } blokis { $count } sociretan spurilon
+       *[other] { -brand-product-name } blokis { $count } sociretajn spurilojn
+    }
+trustpanel-social-tracking-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } permesis { $count } sociretan spurilon
+       *[other] { -brand-product-name } permesis { $count } sociretajn spurilojn
+    }
+trustpanel-social-tracking-tab-list-header = Tiuj ĉi retejoj klopodas spuri vin:
+trustpanel-tracking-cookies-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } blokis { $count } interretejan spurilan kuketon
+       *[other] { -brand-product-name } blokis { $count } interretejajn spurilajn kuketojn
+    }
+trustpanel-tracking-cookies-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } permesis { $count } interretejan spurilan kuketon
+       *[other] { -brand-product-name } permesis { $count }  interretejajn spurilajn kuketojn
+    }
+trustpanel-tracking-cookies-tab-list-header = Tiuj ĉi retejoj klopodas spuri vin:
+trustpanel-tracking-content-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } blokis { $count } spurilon
+       *[other] { -brand-product-name } blokis { $count } spurilojn
+    }
+trustpanel-tracking-content-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } permesis { $count } spurilon
+       *[other] { -brand-product-name } permesis { $count } spurilojn
+    }
+trustpanel-tracking-content-tab-list-header = Tiuj ĉi retejoj klopodas spuri vin:
+trustpanel-fingerprinter-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } blokis { $count } identigilon de ciferecaj spuroj
+       *[other] { -brand-product-name } blokis { $count } identigilonj de ciferecaj spuroj
+    }
+trustpanel-fingerprinter-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } permesis { $count } identigilon de ciferecaj spuroj
+       *[other] { -brand-product-name } permesis { $count } identigilojn de ciferecaj spuroj
+    }
+trustpanel-fingerprinter-list-header = Tiuj ĉi retejoj klopodas identigi vian ciferecan spuron:
+trustpanel-cryptominer-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } blokis { $count } minilon de ĉifromono
+       *[other] { -brand-product-name } blokis { $count } minilojn de ĉifromono
+    }
+trustpanel-cryptominer-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } permesis { $count } minilon de ĉifromono
+       *[other] { -brand-product-name } permesis { $count } minilojn de ĉifromono
+    }
+trustpanel-cryptominer-tab-list-header = Tiuj ĉi retejoj klopodas mini ĉifromonon:

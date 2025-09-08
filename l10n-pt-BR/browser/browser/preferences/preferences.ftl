@@ -4,9 +4,6 @@
 
 do-not-track-description = Enviar aos sites um sinal de “Não rastrear” informando que você não quer ser rastreado
 do-not-track-removal = Não oferecemos mais suporte ao sinal “Não rastrear”
-do-not-track-description2 =
-    .label = Enviar aos sites uma solicitação de “Não rastrear”
-    .accesskey = N
 do-not-track-learn-more = Saiba mais
 do-not-track-option-default-content-blocking-known =
     .label = Somente quando o { -brand-short-name } está configurado para bloquear rastreadores conhecidos
@@ -16,6 +13,8 @@ global-privacy-control-description =
     .label = Dizer aos sites para não vender nem compartilhar meus dados
     .accesskey = s
 non-technical-privacy-header = Preferências de privacidade em sites
+non-technical-privacy-label =
+    .aria-label = { non-technical-privacy-header }
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -71,6 +70,8 @@ focus-search =
     .key = f
 close-button =
     .aria-label = Fechar
+do-not-track-removal2 =
+    .label = Não oferecemos mais suporte ao sinal “Não rastrear”
 
 ## Browser Restart Dialog
 
@@ -268,10 +269,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = Sua seleção de cores está sobrepondo a aparência de sites. <a data-l10n-name="colors-link">Gerenciar cores</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = Sua seleção de cores está sobrepondo a aparência de sites.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Gerencie temas do { -brand-short-name } em <a data-l10n-name="themes-link">Extensões e temas</a>
@@ -572,7 +569,7 @@ network-proxy-connection-settings =
 ## Home Section
 
 home-new-windows-tabs-header = Novas janelas e abas
-home-new-windows-tabs-description2 = Escolha o que aparece quando você abre sua página inicial, novas janelas e novas abas.
+home-new-windows-tabs-description2 = Escolha o que aparece ao abrir a página inicial, novas janelas e novas abas.
 
 ## Home Section - Home Page Customization
 
@@ -586,7 +583,7 @@ home-mode-choice-default-fx =
 home-mode-choice-custom =
     .label = Endereço personalizado…
 home-mode-choice-blank =
-    .label = Página em branco
+    .label = Página vazia
 home-homepage-custom-url =
     .placeholder = Cole uma URL...
 # This string has a special case for '1' and [other] (default). If necessary for
@@ -1091,7 +1088,7 @@ history-remember-search-option =
     .label = Memorizar histórico de pesquisa e formulários
     .accesskey = z
 history-clear-on-close-option =
-    .label = Limpar histórico quando o { -brand-short-name } fechar
+    .label = Limpar histórico ao fechar o { -brand-short-name }
     .accesskey = i
 history-clear-on-close-settings =
     .label = Configurações…
@@ -1273,12 +1270,27 @@ content-blocking-etp-standard-tcp-rollout-learn-more = Saiba mais
 content-blocking-etp-standard-tcp-title = Inclui a proteção total contra cookies, nosso recurso de privacidade mais poderoso já feito
 content-blocking-warning-title = Atenção!
 content-blocking-and-isolating-etp-warning-description-3 = Esta configuração pode fazer com que alguns sites não exibam conteúdo ou não funcionem corretamente. Fornecemos exceções opcionais para sites que sabemos que podem ser afetados por suas configurações. Para reduzir a chance de atrapalhar sites, permita essas exceções de rastreadores. Se um site parecer ter sido afetado, você pode desativar a proteção contra rastreamento no site para carregar todo o conteúdo e relatar o problema, para que possamos ajudar a corrigir para todo mundo.
+content-blocking-warning-title-2 = Alguns sites podem não funcionar corretamente com a proteção rigorosa contra rastreamento
+# “Fix site issues” references the string content-blocking-exceptions-subheader
+content-blocking-and-isolating-etp-warning-description-4 = O { -brand-short-name } recomenda usar a configuração “Corrigir problemas em sites” para reduzir funcionalidades e conteúdos com problemas em sites. Se um site parecer não funcionar corretamente, experimente desativar a proteção contra rastreamento no site para carregar todo o conteúdo.
 content-blocking-and-isolating-etp-warning-description-2 = Esta configuração pode fazer com que alguns sites não exibam conteúdo ou não funcionem corretamente. Se um site parece ter sido afetado, você pode desativar a proteção contra rastreamento nesse site para carregar todo o conteúdo.
 content-blocking-warning-learn-how = Saiba como
 content-blocking-baseline-exceptions =
     .label = Permitir que o { -brand-short-name } aplique automaticamente exceções necessárias para evitar os principais problemas em sites.
+content-blocking-baseline-exceptions-2 =
+    .label = Ajuda a carregar sites e recursos, desbloqueando apenas elementos essenciais que podem conter rastreadores. Abrange os problemas mais comuns.
 content-blocking-convenience-exceptions =
     .label = Aplicar automaticamente também exceções necessárias apenas para resolver problemas menores e disponibilizar recursos práticos.
+# This option to fix minor site issues must be used with the option to fix major site issues (string content-blocking-baseline-exceptions-2)
+content-blocking-convenience-exceptions-2 =
+    .label = Restaura coisas como vídeos em um artigo ou seções de comentários, ao desbloquear elementos que podem conter rastreadores. Isso pode reduzir problemas em sites, mas oferece menos proteção. Deve ser usado com correções de principais problemas.
+content-blocking-baseline-label = Corrigir principais problemas em sites (recomendado)
+content-blocking-convenience-label = Corrigir problemas menores em sites
+content-blocking-exceptions-subheader = Corrigir problemas em sites
+content-blocking-baseline-uncheck-warning-dialog-title = Tem certeza que quer desativar correções?
+content-blocking-baseline-uncheck-warning-dialog-body = Esta configuração ajuda a corrigir os problemas mais comuns em sites. Se você desativar, alguns sites podem não funcionar e o { -brand-short-name } não poderá ajudar a resolver esses problemas.
+content-blocking-baseline-uncheck-warning-dialog-ok-button = Desativar correções
+content-blocking-baseline-uncheck-warning-dialog-cancel-button = Manter correções ativadas
 content-blocking-reload-description = É preciso recarregar as abas para aplicar essas mudanças.
 content-blocking-reload-tabs-button =
     .label = Recarregar todas as abas
@@ -1331,6 +1343,14 @@ tracking-manage-exceptions =
 permissions-header = Permissões
 permissions-location = Localização
 permissions-location-settings =
+    .label = Configurações…
+    .accesskey = C
+permissions-localhost = Aplicativos e serviços do dispositivo
+permissions-localhost-settings =
+    .label = Configurações…
+    .accesskey = C
+permissions-local-network = Dispositivos de rede local
+permissions-local-network-settings =
     .label = Configurações…
     .accesskey = C
 permissions-xr = Realidade Virtual
@@ -1427,8 +1447,6 @@ addon-recommendations-link = Saiba mais
 collection-health-report-disabled = O relatório de dados está desativado nesta configuração
 collection-backlogged-crash-reports-with-link = Permitir que o { -brand-short-name } envie, em seu nome, relatórios acumulados de falhas <a data-l10n-name="crash-reports-link">Saiba mais</a>
     .accesskey = f
-collection-backlogged-crash-reports = Permitir que o { -brand-short-name } envie, em seu nome, relatórios acumulados de falhas
-    .accesskey = f
 privacy-segmentation-section-header = Novos recursos que aprimoram sua navegação
 privacy-segmentation-section-description = Quando oferecemos recursos que usam seus dados para oferecer uma experiência de uso mais pessoal:
 privacy-segmentation-radio-off =
@@ -1440,7 +1458,7 @@ privacy-segmentation-radio-on =
 
 website-advertising-header = Preferências de publicidade em sites
 website-advertising-private-attribution =
-    .label = Permitir que sites façam medição de publicidade respeitando sua privacidade
+    .label = Permitir que sites façam medição de anúncios com respeito à privacidade
     .accesskey = P
 website-advertising-private-attribution-description = Isso ajuda sites a entender o desempenho de seus anúncios sem coletar dados sobre você.
 

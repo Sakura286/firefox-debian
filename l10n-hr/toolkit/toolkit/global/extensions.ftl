@@ -10,7 +10,7 @@
 ## Variables:
 ##   $extension (String): replaced with the localized name of the extension.
 
-webext-perms-header = Dodati { $extension }?
+webext-perms-header = Dodaj { $extension }?
 webext-perms-header-with-perms = Dodati { $extension }? Ovo proširenje imat će dozvole za:
 webext-perms-header-unsigned = Dodati { $extension }? Ovo proširenje nije provjereno. Zlonamjerna proširenja mogu ukrati tvoje privatne podatke ili ugroziti računalo. Dodaj ga samo ako vjeruješ njegovom izvoru.
 webext-perms-header-unsigned-with-perms = Dodati { $extension }? Ovo proširenje nije provjereno. Zlonamjerna proširenja mogu ukrati tvoje privatne podatke ili ugroziti računalo. Dodaj ga samo ako vjeruješ njegovom izvoru. Ovo proširenje imat će dozvole za:
@@ -112,6 +112,25 @@ webext-perms-host-description-multiple-domains =
 ## Strings for data collection permissions in the permission prompt.
 
 webext-perms-description-data-none = Programer kaže da ovo proširenje ne zahtijeva prikupljanje podataka.
+# Variables:
+#    $permissions (String): a list of data collection permissions formatted with `Intl.ListFormat` using the "narrow" style.
+webext-perms-description-data-some = Programer kaže da ovo proširenje prikuplja podatke: { $permissions }
+# Variables:
+#    $permissions (String): a list of data collection permissions formatted with `Intl.ListFormat` using the "narrow" style.
+webext-perms-description-data-some-update = Programer kaže da će ovo proširenje prikupljati podatke: { $permissions }
+# Variables:
+#    $permissions (String): a list of data collection permissions formatted with `Intl.ListFormat` using the "narrow" style.
+webext-perms-description-data-some-optional = Programer kaže da ovo proširenje želi prikupljati podatke: { $permissions }
+# Variables:
+#   $extension (String): replaced with the localized name of the extension.
+webext-perms-update-text-with-data-collection = Za aktualiziranje proširenja, { $extension } zahtijeva nove postavke
+webext-perms-update-list-intro-with-data-collection = Prekini i zadrži trenutačnu verziju i postavke ili aktualiziraj za dobivanje nove verzije te odobravanje promjena.
+# Variables:
+#   $extension (String): replaced with the localized name of the extension.
+webext-perms-optional-text-with-data-collection = { $extension } zahtijeva dodatne postavke
+# Variables:
+#   $extension (String): replaced with the localized name of the extension.
+webext-perms-optional-text-with-data-collection-only = { $extension } zahtijeva dodatno prikupljanje podataka
 
 ## Headers used in the webextension permissions dialog for synthetic add-ons.
 ## The part of the string describing what privileges the extension gives should be consistent

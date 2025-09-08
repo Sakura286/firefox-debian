@@ -162,8 +162,6 @@ tabbrowser-confirm-caretbrowsing-checkbox = Anive ehechaukajey ko ñomongeta.
 
 ## Confirmation dialog for closing all duplicate tabs
 
-tabbrowser-confirm-close-duplicate-tabs-title = Ema’ẽmi
-tabbrowser-confirm-close-duplicate-tabs-text = Rombojurujáta tendayke paha hendyhápe
 tabbrowser-confirm-close-all-duplicate-tabs-title = ¿Emboty tendayke ikõiva?
 tabbrowser-confirm-close-all-duplicate-tabs-text =
     Ñambotýta umi tendayke ikõiva ko ovetãme. Tendayke paha oikóva
@@ -224,7 +222,9 @@ tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Ovetã ag̃agua
 
-## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. Defaults to the value
+##                          of tab-group-name-default.
 
 tab-group-editor-title-create = Emoheñói tendayke aty
 tab-group-editor-title-edit = Eñangareko tendayke aty
@@ -254,16 +254,14 @@ tab-group-editor-color-selector2-gray = Hũngy
     .title = Hũngy
 tab-group-editor-color-selector2-red = Ñanduti
     .title = Ñanduti
-# Variables:
-#  $tabGroupName (String): The name of the tab group. Defaults to the value
-#                          of tab-group-name-default.
 tab-group-description = { $tabGroupName } — Tendayke aty
+tab-group-label-tooltip-collapsed = { $tabGroupName } — Ho’apáva
+tab-group-label-tooltip-expanded = { $tabGroupName } — Tuichavéva
 tab-context-unnamed-group =
     .label = Aty hera’ỹva
 tab-group-name-default = Aty hera’ỹva
 
-## Variables:
-##  $tabCount (Number): the number of tabs that are affected by the action.
+##
 
 tab-context-move-tab-to-new-group =
     .label =
@@ -307,6 +305,16 @@ tab-context-ungroup-tab =
            *[other] Emboguete atykuéragui
         }
     .accesskey = R
+# When a tab group containing the active tab is collapsed, the active tab
+# remains visible. An indicator appears at the end of the group showing the
+# number of remaining tabs that are hidden by the collapsed group,
+# e.g. "+2" for a group with 3 total tabs.
+tab-group-overflow-count = +{ $tabCount }
+tab-group-overflow-count-tooltip =
+    { $tabCount ->
+        [one] { $tabCount } tendayke hetave
+       *[other] { $tabCount } tendaykekuéra hetave
+    }
 
 ## Open/saved tab group context menu
 

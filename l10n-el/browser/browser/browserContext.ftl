@@ -169,11 +169,6 @@ main-context-menu-preview-link =
 main-context-menu-copy-clean-link =
     .label = Αντιγραφή «καθαρού» συνδέσμου
     .accesskey = γ
-# This command copies the link, removing additional
-# query parameters used to track users across sites.
-main-context-menu-strip-on-share-link =
-    .label = Αντιγραφή συνδέσμου χωρίς καταγραφή ιστοτόπου
-    .accesskey = γ
 
 ## Media (video/audio) controls
 ##
@@ -275,6 +270,10 @@ main-context-menu-image-info =
 main-context-menu-image-desc =
     .label = Προβολή περιγραφής
     .accesskey = φ
+# Variables
+#   $engine (String) - Name of the search engine that will perform the search.
+main-context-menu-visual-search =
+    .label = Αναζήτηση εικόνας με { $engine }
 main-context-menu-video-save-as =
     .label = Αποθήκευση βίντεο ως…
     .accesskey = θ
@@ -397,3 +396,5 @@ main-context-menu-open-link-in-container-tab =
 main-context-menu-reveal-password =
     .label = Εμφάνιση κωδικού πρόσβασης
     .accesskey = φ
+# The label of a badge shown in menu items to call out new features.
+main-context-menu-new-feature-badge = Νέο

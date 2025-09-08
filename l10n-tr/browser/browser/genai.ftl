@@ -91,10 +91,18 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Sohbet botu kısayolunu gizle
-genai-menu-no-provider =
-    .label = Yapay zekâ sohbet botuna sor
 genai-menu-choose-chatbot =
     .label = Yapay zekâ sohbet botunuzu seçin
+genai-menu-ask-generic-2 =
+    .label = Yapay zekâ sohbet botuna sor
+    .accesskey = Y
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = { $provider } sohbet botuna sor
+    .accesskey = s
+genai-menu-no-provider-2 =
+    .label = Yapay zekâ sohbet botuna sor
+    .accesskey = Y
 
 ## Chatbot header
 
@@ -118,6 +126,11 @@ genai-options-hide-shortcut =
     .label = Metin seçerken kısayolu gizle
 genai-options-about-chatbot =
     .label = { -brand-short-name } YZ sohbet botları hakkında
+
+## Chatbot message
+
+genai-page-warning =
+    .message = Sayfa uzun olduğu için bu kısmi bir özettir.
 
 ## Chatbot footer
 
@@ -211,3 +224,44 @@ link-preview-reading-time =
         [one] Okuma süresi: { $range } dakika
        *[other] Okuma süresi: { $range } dakika
     }
+# Error message displayed when a link preview cannot be generated
+link-preview-error-message = Bu bağlantının ön izlemesini göremiyoruz
+# Text for the link to visit the original URL when in error state
+link-preview-visit-link = Bağlantıya git
+# Error message when we can't generate key points (summary highlights or main ideas of page content) for a page
+link-preview-generation-error-missing-data = Bu web sayfası için önemli noktaları oluşturamıyoruz.
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = Bir şeyler ters gitti.
+# Text for the retry link when generation fails
+link-preview-generation-retry = Yeniden dene
+# Button that opens the Link Preview settings
+link-preview-settings-button =
+    .title = Bağlantı ön izleme ayarları
+link-preview-settings-enable =
+    .label = Bağlantı ön izlemelerini etkinleştir
+    .description = Kısayolu kullandığınızda veya bir bağlantıya sağ tıkladığınızda sayfa başlığını, açıklamasını ve daha fazlasını görün.
+link-preview-settings-key-points =
+    .label = Yapay zekânın sayfanın başlangıcını okuyup önemli noktaları oluşturmasına izin ver
+link-preview-settings-long-press =
+    .label = Kısayol: Bağlantıya tıklayıp 1 saniye basılı tutun
+# Title that appears when user is shown the opt-in flow for link previews
+link-preview-optin-title = Yapay zekâyla daha fazlasını görmek ister misiniz?
+# Message that appears when user is shown the opt-in flow for link previews
+link-preview-optin-message = { -brand-short-name }, yapay zekâ kullanarak sayfanın başlangıcını okur ve birkaç önemli nokta oluşturur. Gizliliğinizi korumak amacıyla bu işlem cihazınızda gerçekleşir.
+# Onboarding card title for long press
+link-preview-onboarding-title-long-press = Yeni: Ön izlemesini görmek istediğiniz bağlantıya tıklayıp basılı tutun
+# Onboarding card description for long press
+link-preview-onboarding-description-long-press = Bağlantının kısa açıklamasına, okuma süresine ve diğer bilgilerine bakarak tıklamaya değip değmeyeceğine karar verebilirsiniz. Sağ tıklamayla da kullanılabilir.
+# Header for the key points section
+link-preview-key-points-header = Önemli noktalar
+# Disclaimer for AI-generated key points
+link-preview-key-points-disclaimer = Önemli noktalar yapay zekâ tarafından oluşturulur ve hata içerebilir.
+# Progress message for the first-time setup
+# $progress (number) - The percentage value 1-100 indicating the progress of the setup.
+link-preview-setup = İlk kurulum • <strong>%{ $progress }</strong>
+# Message indicating faster performance after initial setup
+link-preview-setup-faster-next-time = Bir dahaki sefere önemli noktaları daha hızlı göreceksiniz.
+# Onboarding card See a preview button
+link-preview-onboarding-button = Ön izlemeyi gör
+# Onboarding card Close button
+link-preview-onboarding-close = Kapat

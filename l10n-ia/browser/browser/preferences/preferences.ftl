@@ -4,9 +4,6 @@
 
 do-not-track-description = Inviar al sitos web un signal “Non traciar” indicante que tu non vole esser traciate
 do-not-track-removal = Le signal “Non me traciar” non es plus supportate
-do-not-track-description2 =
-    .label = Inviar requesta de “Non tracia" a sitos web
-    .accesskey = N
 do-not-track-learn-more = Saper plus
 do-not-track-option-default-content-blocking-known =
     .label = Solmente quando { -brand-short-name } es adjustate pro blocar traciatores cognoscite.
@@ -16,6 +13,8 @@ global-privacy-control-description =
     .label = Demandar al sitos web de non vender ni compartir mi datos
     .accesskey = v
 non-technical-privacy-header = Preferentias de confidentialitate del sito
+non-technical-privacy-label =
+    .aria-label = { non-technical-privacy-header }
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -71,6 +70,8 @@ focus-search =
     .key = f
 close-button =
     .aria-label = Clauder
+do-not-track-removal2 =
+    .label = Le signal “Non traciar me” non es plus supportate
 
 ## Browser Restart Dialog
 
@@ -268,10 +269,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = Tu selectiones color supplanta le apparentia del sito web.<a data-l10n-name="colors-link">Gere le colores</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = Tu selectiones color supplanta le apparentia del sito web.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Gere le themas de { -brand-short-name } in <a data-l10n-name="themes-link">Extensiones e themas</a>
@@ -991,7 +988,7 @@ forms-saved-logins =
     .accesskey = L
 # Checkbox which controls filling saved logins into fields automatically when they appear, in some cases without user interaction.
 forms-fill-usernames-and-passwords =
-    .label = Compilar nomines de usator e contrasignos automaticamente
+    .label = Completar automaticamente le nomines de usator e le contrasignos
     .accesskey = C
 forms-saved-passwords =
     .label = Contrasignos salvate
@@ -1001,7 +998,7 @@ forms-primary-pw-use =
     .accesskey = U
 # This operation requires the user to authenticate with the operating system (device sign-in)
 forms-os-reauth =
-    .label = Requirer accesso al apparato pro compilar e gerer le contrasignos
+    .label = Requirer apertura de session sur le apparato pro completar e gerer contrasignos
 forms-primary-pw-learn-more-link = Saper plus
 # This string uses the former name of the Primary Password feature
 # ("Master Password" in English) so that the preferences can be found
@@ -1044,19 +1041,19 @@ autofill-creditcard-os-auth-dialog-caption = { -brand-full-name }
 
 ## Privacy section - Autofill
 
-pane-privacy-autofill-header = Compilar automaticamente
-autofill-addresses-checkbox = Salvar e compilar automaticamente adresses
+pane-privacy-autofill-header = Completamento automatic
+autofill-addresses-checkbox = Salvar e completar adresses
     .accesskey = a
 autofill-saved-addresses-button = Adresses salvate
     .accesskey = s
-autofill-payment-methods-checkbox-message = Salvar e compilar methodos de pagamento automaticamente
+autofill-payment-methods-checkbox-message = Salvar e completar methodos de pagamento
     .accesskey = S
 autofill-payment-methods-checkbox-submessage = Include cartas de credito e debito
     .accesskey = i
 autofill-saved-payment-methods-button = Methodos de pagamento salvate
     .accesskey = v
 # This operation requires the user to authenticate with the operating system (device sign-in)
-autofill-reauth-payment-methods-checkbox = Requirer accesso al apparato pro compilar e gerer methodos de pagamento
+autofill-reauth-payment-methods-checkbox = Requirer apertura de session sur le apparato pro completar e gerer methodos de pagamento
     .accesskey = o
 
 ## Privacy Section - History
@@ -1273,12 +1270,27 @@ content-blocking-etp-standard-tcp-rollout-learn-more = Pro saper plus
 content-blocking-etp-standard-tcp-title = Include Protection total del cookies, nostre plus potente functionalitate de confidentialitate de unquam
 content-blocking-warning-title = Attention!
 content-blocking-and-isolating-etp-warning-description-3 = Iste configuration pote causar que alcun sitos web non monstra contento o non functiona correctemente. Nos forni exceptiones optional pro sitos web que nos sape pote esser afficite per tu configuration. Pro reducer le risco de sitos web corrupte, permitte le exceptiones de iste traciator. Si un sito appare corrupte, tu pote disactivar le protection de traciamento pro ille sito pro cargar tote le contento e reportar le problema assi nos pote adjutar a resolver lo pro totes.
+content-blocking-warning-title-2 = Alcun sitos pote non functionar con le protection stricte contra le traciamento
+# “Fix site issues” references the string content-blocking-exceptions-subheader
+content-blocking-and-isolating-etp-warning-description-4 = { -brand-short-name } recommenda usar le configurationes “Reparar problemas de sito” pro reducer functiones e contento de sito corrupte. Si un sito pare corrupte, tenta disactivar le protection de traciamento pro ille sito pro cargar tote le contento.
 content-blocking-and-isolating-etp-warning-description-2 = Iste parametro pote causar alcun sitos web a non monstrar contento o non pote functionar correctemente. Si un sito pare corrupte, prova disactivar protection de traciamento pro ille sito pote cargar tote le contento.
 content-blocking-warning-learn-how = Apprende como
 content-blocking-baseline-exceptions =
     .label = Permitter a { -brand-short-name } de automaticamente applicar le exceptiones necessari pro evitar le principal problemas de sito web.
+content-blocking-baseline-exceptions-2 =
+    .label = Adjuta cargar sitos e functiones disblocante solo elementos essential que pote continer traciatores. Coperi le major parte del problemas commun.
 content-blocking-convenience-exceptions =
     .label = Applicar exceptiones automaticamente, alsi solo necessari pro remediar minor problemas e render disponibile functiones utile.
+# This option to fix minor site issues must be used with the option to fix major site issues (string content-blocking-baseline-exceptions-2)
+content-blocking-convenience-exceptions-2 =
+    .label = Restaura cosas como videos in un articulo o commenta sectiones disblocante elementos que pote continer traciatores. Isto pote reducer le problemas de sito, ma offere minus protection. Debe esser usate con le correctiones pro le problemas major.
+content-blocking-baseline-label = Resolver problemas major de sitos (recommendate)
+content-blocking-convenience-label = Resolver problemas minor de sitos
+content-blocking-exceptions-subheader = Resolver problemas de sito
+content-blocking-baseline-uncheck-warning-dialog-title = Desira tu vermente disactivar le correctiones?
+content-blocking-baseline-uncheck-warning-dialog-body = Iste parametro adjuta a reparar le plus commun problemas de sito. Si tu lo disactiva, alcun sitos pote non functionar, e { -brand-short-name } non potera adjutar solver ille problemas.
+content-blocking-baseline-uncheck-warning-dialog-ok-button = Disactivar correctiones
+content-blocking-baseline-uncheck-warning-dialog-cancel-button = Mantener correctiones
 content-blocking-reload-description = Tu debera recargar tu schedas pro applicar iste cambios.
 content-blocking-reload-tabs-button =
     .label = Recargar tote le schedas
@@ -1331,6 +1343,14 @@ tracking-manage-exceptions =
 permissions-header = Permissiones
 permissions-location = Geolocalisation
 permissions-location-settings =
+    .label = Parametros…
+    .accesskey = t
+permissions-localhost = Applicationes e servicios de apparato
+permissions-localhost-settings =
+    .label = Parametros…
+    .accesskey = t
+permissions-local-network = Apparatos de rete local
+permissions-local-network-settings =
     .label = Parametros…
     .accesskey = t
 permissions-xr = Realitate virtual
@@ -1414,7 +1434,7 @@ addon-recommendations2 =
 addon-recommendations-description = Reciper recommendationes sur le extensiones pro meliorar tu experientia de navigation.
 # This message is displayed above disabled data sharing options in developer builds
 # or builds with no Telemetry support available.
-collection-health-report-disabled2 = Le reporto de datos es inactive pro iste configuration de compilation.
+collection-health-report-disabled2 = Le reportage de datos es disactivate pro iste configuration de compilation.
 collection-backlogged-crash-reports2 =
     .label = Automaticamente inviar reportos de crash
     .accesskey = c
@@ -1424,10 +1444,8 @@ addon-recommendations =
 addon-recommendations-link = Saper plus
 # This message is displayed above disabled data sharing options in developer builds
 # or builds with no Telemetry support available.
-collection-health-report-disabled = Le reporto de datos es inactive pro iste configuration de compilation
+collection-health-report-disabled = Le reportage de datos es disactivate pro iste configuration de compilation
 collection-backlogged-crash-reports-with-link = Permitter que { -brand-short-name } invia in tu nomine le reportos accumulate de crash <a data-l10n-name="crash-reports-link">saper plus</a>
-    .accesskey = P
-collection-backlogged-crash-reports = Permitter que { -brand-short-name } invia in tu nomine le reportos accumulate de crash
     .accesskey = P
 privacy-segmentation-section-header = Nove functiones que meliora tu navigation
 privacy-segmentation-section-description = Quando nos offere functiones que usa tu datos pro dar te un experientia plus personal:

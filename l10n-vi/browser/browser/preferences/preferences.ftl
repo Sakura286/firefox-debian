@@ -4,9 +4,6 @@
 
 do-not-track-description = Gửi tín hiệu “Không theo dõi” tới trang web để cho biết bạn không muốn bị theo dõi
 do-not-track-removal = Chúng tôi không còn hỗ trợ tín hiệu “Không theo dõi”
-do-not-track-description2 =
-    .label = Gửi yêu cầu “không theo dõi” đến trang web
-    .accesskey = d
 do-not-track-learn-more = Tìm hiểu thêm
 do-not-track-option-default-content-blocking-known =
     .label = Chỉ khi { -brand-short-name } được đặt để chặn trình theo dõi đã biết
@@ -16,6 +13,8 @@ global-privacy-control-description =
     .label = Yêu cầu trang web không bán hoặc chia sẻ dữ liệu của tôi
     .accesskey = s
 non-technical-privacy-header = Tùy chọn riêng tư trang web
+non-technical-privacy-label =
+    .aria-label = { non-technical-privacy-header }
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -71,6 +70,8 @@ focus-search =
     .key = f
 close-button =
     .aria-label = Đóng
+do-not-track-removal2 =
+    .label = Chúng tôi không còn hỗ trợ tín hiệu “Không theo dõi”
 
 ## Browser Restart Dialog
 
@@ -256,10 +257,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = Các lựa chọn màu sắc của bạn đang ghi đè diện mạo trang web. <a data-l10n-name="colors-link">Quản lý màu</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = Các lựa chọn màu sắc của bạn đang ghi đè diện mạo trang web.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Quản lý chủ đề { -brand-short-name } trong <a data-l10n-name="themes-link">Tiện ích mở rộng & chủ đề</a>
@@ -1242,7 +1239,7 @@ content-blocking-all-cookies = Tất cả cookie
 content-blocking-unvisited-cookies = Cookie từ các trang không mong muốn
 content-blocking-all-windows-tracking-content = Trình theo dõi nội dung trong tất cả cửa sổ
 content-blocking-all-cross-site-cookies = Tất cả cookie trên nhiều trang web
-content-blocking-cryptominers = Tiền điện tử
+content-blocking-cryptominers = Trình đào tiền điện tử
 content-blocking-fingerprinters = Dấu vết (Fingerprintng)
 # The known fingerprinters are those that are known for collecting browser fingerprints from user devices. And
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
@@ -1257,12 +1254,27 @@ content-blocking-etp-standard-tcp-rollout-learn-more = Tìm hiểu thêm
 content-blocking-etp-standard-tcp-title = Bao gồm Trình chống cookie chung, tính năng bảo mật mạnh mẽ nhất từ trước đến nay của chúng tôi
 content-blocking-warning-title = Hãy cân nhắc!
 content-blocking-and-isolating-etp-warning-description-3 = Cài đặt này có thể khiến một số trang web không hiển thị nội dung hoặc hoạt động không đúng. Chúng tôi cung cấp các ngoại lệ tùy chọn cho các trang web mà chúng tôi biết có thể bị ảnh hưởng bởi cấu hình của bạn. Để giảm khả năng trang web bị hỏng, hãy cho phép các ngoại lệ theo dõi này. Nếu một trang web có vẻ bị hỏng, bạn có thể tắt tính năng trình chống theo dõi cho trang web đó để tải toàn bộ nội dung và báo cáo sự cố để chúng tôi có thể giúp khắc phục sự cố cho mọi người.
+content-blocking-warning-title-2 = Một số trang web có thể bị phá vỡ bởi chế độ trình chống theo dõi nghiêm ngặt
+# “Fix site issues” references the string content-blocking-exceptions-subheader
+content-blocking-and-isolating-etp-warning-description-4 = { -brand-short-name } đề xuất sử dụng cài đặt "Khắc phục sự cố trang web" để giảm thiểu các tính năng và nội dung bị lỗi. Nếu một trang web có vẻ bị lỗi, hãy thử tắt trình chống theo dõi cho trang web đó để tải toàn bộ nội dung.
 content-blocking-and-isolating-etp-warning-description-2 = Cài đặt này có thể khiến một số trang web không hiển thị nội dung hoặc hoạt động không chính xác. Nếu trang web có vẻ bị hỏng, bạn có thể muốn tắt trình chống theo dõi để trang web đó tải tất cả nội dung.
 content-blocking-warning-learn-how = Tìm hiểu cách thức
 content-blocking-baseline-exceptions =
     .label = Cho phép { -brand-short-name } tự động áp dụng các ngoại lệ cần thiết để tránh gây ra lỗi nghiêm trọng cho trang web.
+content-blocking-baseline-exceptions-2 =
+    .label = Giúp tải trang web và tính năng bằng cách chỉ bỏ chặn các thành phần thiết yếu có thể chứa trình theo dõi. Xử lý hầu hết các sự cố thường gặp.
 content-blocking-convenience-exceptions =
     .label = Ngoài ra, tự động áp dụng các ngoại lệ chỉ cần thiết để khắc phục các sự cố nhỏ và cung cấp các tính năng tiện lợi.
+# This option to fix minor site issues must be used with the option to fix major site issues (string content-blocking-baseline-exceptions-2)
+content-blocking-convenience-exceptions-2 =
+    .label = Khôi phục những nội dung như video trong bài viết hoặc phần bình luận bằng cách bỏ chặn các thành phần có thể chứa trình theo dõi. Điều này có thể giảm thiểu sự cố trang web nhưng lại kém bảo vệ hơn. Phải được sử dụng cùng với các bản sửa lỗi cho các sự cố nghiêm trọng.
+content-blocking-baseline-label = Sửa các sự cố lớn của trang web (đề xuất)
+content-blocking-convenience-label = Sửa các sự cố nhỏ của trang web
+content-blocking-exceptions-subheader = Sửa lỗi trang web
+content-blocking-baseline-uncheck-warning-dialog-title = Bạn có chắc chắn muốn tắt tính năng sửa lỗi không?
+content-blocking-baseline-uncheck-warning-dialog-body = Cài đặt này giúp khắc phục những sự cố thường gặp nhất của trang web. Nếu bạn tắt cài đặt này, một số trang web có thể không hoạt động và { -brand-short-name } sẽ không thể hỗ trợ khắc phục những sự cố đó.
+content-blocking-baseline-uncheck-warning-dialog-ok-button = Tắt sửa lỗi
+content-blocking-baseline-uncheck-warning-dialog-cancel-button = Tiếp tục bật sửa lỗi
 content-blocking-reload-description = Bạn sẽ cần tải lại các thẻ của mình để áp dụng những thay đổi này.
 content-blocking-reload-tabs-button =
     .label = Tải lại tất cả các thẻ
@@ -1284,7 +1296,7 @@ content-blocking-expand-section =
     .tooltiptext = Thông tin chi tiết
 # Cryptomining refers to using scripts on websites that can use a computer’s resources to mine cryptocurrency without a user’s knowledge.
 content-blocking-cryptominers-label =
-    .label = Tiền điện tử
+    .label = Trình đào tiền điện tử
     .accesskey = y
 # Browser fingerprinting is a method of tracking users by the configuration and settings information (their "digital fingerprint")
 # that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
@@ -1315,6 +1327,14 @@ tracking-manage-exceptions =
 permissions-header = Quyền hạn
 permissions-location = Vị trí
 permissions-location-settings =
+    .label = Cài đặt…
+    .accesskey = t
+permissions-localhost = Ứng dụng và dịch vụ thiết bị
+permissions-localhost-settings =
+    .label = Cài đặt…
+    .accesskey = t
+permissions-local-network = Thiết bị mạng cục bộ
+permissions-local-network-settings =
     .label = Cài đặt…
     .accesskey = t
 permissions-xr = Thực tế ảo
@@ -1410,8 +1430,6 @@ addon-recommendations-link = Tìm hiểu thêm
 # or builds with no Telemetry support available.
 collection-health-report-disabled = Dữ liệu báo cáo bị vô hiệu hóa với cấu hình này
 collection-backlogged-crash-reports-with-link = Cho phép { -brand-short-name } thay mặt bạn gửi báo cáo sự cố tồn đọng <a data-l10n-name="crash-reports-link">Tìm hiểu thêm</a>
-    .accesskey = c
-collection-backlogged-crash-reports = Cho phép { -brand-short-name } thay mặt bạn gửi báo cáo sự cố tồn đọng
     .accesskey = c
 privacy-segmentation-section-header = Các tính năng mới nâng cao khả năng duyệt web của bạn
 privacy-segmentation-section-description = Khi chúng tôi cung cấp các tính năng sử dụng dữ liệu của bạn để mang lại cho bạn trải nghiệm cá nhân hơn:

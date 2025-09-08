@@ -3,18 +3,6 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-# NOTE: For English locales, strings in this file should be in APA-style Title Case.
-# See https://apastyle.apa.org/style-grammar-guidelines/capitalization/title-case
-#
-# NOTE: For Engineers, please don't re-use these strings outside of the menubar.
-
-
-# NOTE: For English locales, strings in this file should be in APA-style Title Case.
-# See https://apastyle.apa.org/style-grammar-guidelines/capitalization/title-case
-#
-# NOTE: For Engineers, please don't reuse these strings outside of the menubar.
-
-
 ## Application Menu (macOS only)
 
 menu-application-preferences =
@@ -145,8 +133,6 @@ menu-view-history-button =
     .label = ਅਤੀਤ
 menu-view-synced-tabs-sidebar =
     .label = ਸਿੰਕ ਕੀਤੀਆਂ ਟੈਬਾਂ
-menu-view-megalist-sidebar =
-    .label = ਪਾਸਵਰਡ
 menu-view-full-zoom =
     .label = ਜ਼ੂਮ
     .accesskey = Z
@@ -244,7 +230,7 @@ menu-edit-bookmark =
     .label = …ਇਹ ਬੁੱਕਮਾਰਕ ਨੂੰ ਸੋਧੋ
 # "Search" is a verb, as in "Search in bookmarks"
 menu-bookmarks-search =
-    .label = ਬੁੱਕਮਾਰਕ ਖੋਜੋ
+    .label = ਬੁੱਕਮਾਰਕ ਵਿੱਚ ਖੋਜੋ
 menu-bookmarks-all-tabs =
     .label = …ਸਭ ਟੈਬਾਂ ਲਈ ਬੁੱਕਮਾਰਕ ਬਣਾਓ
 menu-bookmarks-toolbar =

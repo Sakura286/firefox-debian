@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,19 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — Privat surfning
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Privat surfning
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — Privat surfning
+       *[other] { -brand-full-name } Privat surfning
+    }
+# This is only used on macOS; on other OSes we use the full private window
+# title (so including the brand name) as a suffix
+browser-main-private-suffix-for-content = Privat surfning
 
 ##
 
@@ -141,6 +146,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = Öppna meddelandepanel
 urlbar-geolocation-notification-anchor =
     .tooltiptext = Öppna platsbegäranspanel
+urlbar-localhost-notification-anchor =
+    .tooltiptext = Hantera lokal enhetsåtkomst för den här webbplatsen
+urlbar-local-network-notification-anchor =
+    .tooltiptext = Hantera delning av din lokala nätverksåtkomst med den här webbplatsen
 urlbar-xr-notification-anchor =
     .tooltiptext = Öppna behörighetspanelen för virtuell verklighet
 urlbar-storage-access-anchor =
@@ -207,6 +216,9 @@ urlbar-result-menu-show-less-frequently =
     .label = Visas mer sällan
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = Visa inte väderförslag
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Öppna meny
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Tack för din feedback
@@ -238,6 +250,10 @@ urlbar-search-mode-actions = Åtgärder
 
 urlbar-geolocation-blocked =
     .tooltiptext = Du har blockerat platsinformation för den här webbplatsen.
+urlbar-localhost-blocked =
+    .tooltiptext = Du har blockerat lokala enhetsanslutningar för den här webbplatsen.
+urlbar-local-network-blocked =
+    .tooltiptext = Du har blockerat lokala nätverksanslutningar för den här webbplatsen.
 urlbar-xr-blocked =
     .tooltiptext = Du har blockerat enheter för virtuell verklighet att få åtkomst till den här webbplatsen.
 urlbar-web-notifications-blocked =
@@ -390,7 +406,6 @@ quickactions-cmd-print = skriva ut
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Spara sida som PDF
 quickactions-cmd-savepdf2 = pdf, spara sida
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Öppna privat fönster
 quickactions-cmd-private = privat surfning
@@ -790,6 +805,72 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · Sponsrad
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = Få börsdata direkt i sökfältet
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = Visa marknadsuppdateringar och mer från våra partners när du delar sökfrågedata med { -vendor-short-name }. <a data-l10n-name="learn-more-link">Läs mer</a>
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Visa förslag
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Inte nu
+urlbar-result-realtime-opt-in-dismiss = Ignorera
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = Visa inte dessa förslag
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = Visa inte marknadsförslag
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = Tack för din feedback. Du ser inte marknadsförslag längre.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = Tack för din feedback. Du ser inte dessa förslag längre.
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown =
+    { $daysUntilStart ->
+        [one] { $name } · Om { $daysUntilStart } dag
+       *[other] { $name } · Om { $daysUntilStart } dagar
+    }
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range =
+    { $daysUntilStart ->
+        [one] { $name } · Startar om { $daysUntilStart } dag
+       *[other] { $name } · Startar om { $daysUntilStart } dagar
+    }
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing =
+    { $daysUntilEnd ->
+        [one] { $name } · Slutar om { $daysUntilEnd } dag
+       *[other] { $name } · Slutar om { $daysUntilEnd } dagar
+    }
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · Idag
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · Slutar idag
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -823,6 +904,8 @@ urlbar-searchmode-default =
 urlbar-searchmode-popup-description = Denna gång, sök med:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Sökinställningar
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Ny
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1150,6 +1233,10 @@ tabs-toolbar-list-all-tabs =
     .label = Lista alla flikar
     .tooltiptext = Lista alla flikar
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = Släpp flik här för att fästa
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
@@ -1320,3 +1407,136 @@ onboarding-checklist-button-label = Slutför installationen
 onboarding-aw-finish-setup-button =
     .label = Slutför konfigurationen
     .tooltiptext = Slutför konfigureringen av { -brand-short-name }
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = Förbättrat spårningsskydd är på
+trustpanel-etp-label-disabled = Förbättrat spårningsskydd är av
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = Förbättrat spårningsskydd: På för { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = Förbättrat spårningsskydd: Av för { $host }
+trustpanel-etp-description-enabled = Om något ser trasigt ut på den här webbplatsen, försök att stänga av skydden.
+trustpanel-etp-description-disabled = { -brand-product-name } tycker att företag borde följa dig mindre. Vi blockerar så många spårare vi kan när du slår på skydd.
+trustpanel-connection-label-secure = Anslutningen säker
+trustpanel-connection-label-insecure = Anslutningen är inte säker
+trustpanel-header-enabled = { -brand-product-name } är på vakt
+trustpanel-description-enabled = Du är skyddad. Om vi upptäcker något meddelar vi dig
+trustpanel-header-disabled = Du stängde av skydden
+trustpanel-description-disabled = { -brand-product-name } är inte i drift. Vi föreslår att du aktiverar skydden igen.
+trustpanel-clear-cookies-button = Rensa kakor och webbplatsdata
+trustpanel-privacy-link = Sekretessinställningar
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = Rensa kakor och webbplatsdata för { $host }
+trustpanel-clear-cookies-description = Att ta bort kakor och webbplatsdata kan logga ut dig från webbplatser och tömma kundvagnar.
+trustpanel-clear-cookies-subview-button-clear = Rensa
+trustpanel-clear-cookies-subview-button-cancel = Avbryt
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = Anslutningsskydd för { $host }
+trustpanel-connection-secure = Du är säkert ansluten till den här webbplatsen.
+trustpanel-connection-not-secure = Du är inte säkert ansluten till den här webbplatsen.
+trustpanel-siteinformation-morelink = Mer webbplatsinformation
+trustpanel-blocker-see-all = Visa alla
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = Spårningsskydd för { $host }
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header =
+    { $count ->
+        [one] <span>{ $count }</span> spårare blockerad på den här webbplatsen
+       *[other] <span>{ $count }</span> spårare blockerade på den här webbplatsen
+    }
+trustpanel-blocker-description = { -brand-product-name } tycker att företag borde följa dig mindre. Så vi blockerar så många vi kan.
+trustpanel-blocked-header = { -brand-product-name } blockerade dessa saker för dig:
+trustpanel-tracking-header = { -brand-product-name } tillät dessa saker så att webbplatser inte skulle sluta fungera:
+trustpanel-tracking-description = Utan spårare kanske vissa knappar, formulär och inloggningsfält inte fungerar.
+trustpanel-insecure-section-header = Din anslutning är inte säker
+trustpanel-insecure-description = Den data du skickar till den här webbplatsen är inte krypterad. Den kan visas, bli stulen eller ändrad.
+trustpanel-list-label-tracking-cookies =
+    { $count ->
+        [one] { $count } global spårningskaka
+       *[other] { $count } globala spårningskakor
+    }
+trustpanel-list-label-tracking-content = Spårningsinnehåll
+trustpanel-list-label-fingerprinter =
+    { $count ->
+        [one] { $count } fingeravtrycksspårare
+       *[other] { $count } fingeravtrycksspårare
+    }
+trustpanel-list-label-social-tracking =
+    { $count ->
+        [one] { $count } social mediespårare
+       *[other] { $count } sociala mediespårare
+    }
+trustpanel-list-label-cryptominer =
+    { $count ->
+        [one] { $count } kryptogrävare
+       *[other] { $count } kryptogrävare
+    }
+trustpanel-social-tracking-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } blockerade { $count } social mediespårare
+       *[other] { -brand-product-name } blockerade { $count } sociala mediespårare
+    }
+trustpanel-social-tracking-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } tillät { $count } social mediespårare
+       *[other] { -brand-product-name } tillät { $count } sociala mediespårare
+    }
+trustpanel-social-tracking-tab-list-header = Dessa webbplatser försöker spåra dig:
+trustpanel-tracking-cookies-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } blockerade { $count } global spårningskaka
+       *[other] { -brand-product-name } blockerade { $count } globala spårningskakor
+    }
+trustpanel-tracking-cookies-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } tillät { $count } global spårningskaka
+       *[other] { -brand-product-name } tillät { $count } globala spårningskakor
+    }
+trustpanel-tracking-cookies-tab-list-header = Dessa webbplatser försöker spåra dig:
+trustpanel-tracking-content-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } blockerade { $count } spårare
+       *[other] { -brand-product-name } blockerade { $count } spårare
+    }
+trustpanel-tracking-content-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } tillät { $count } spårare
+       *[other] { -brand-product-name } tillät { $count } spårare
+    }
+trustpanel-tracking-content-tab-list-header = Dessa webbplatser försöker spåra dig:
+trustpanel-fingerprinter-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } blockerade { $count } fingeravtrycksspårare
+       *[other] { -brand-product-name } blockerade { $count } fingeravtrycksspårare
+    }
+trustpanel-fingerprinter-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } tillät { $count } fingeravtrycksspårare
+       *[other] { -brand-product-name } tillät { $count } fingeravtrycksspårare
+    }
+trustpanel-fingerprinter-list-header = Dessa webbplatser försöker ta fingeravtryck från dig:
+trustpanel-cryptominer-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } blockerade { $count } kryptogrävare
+       *[other] { -brand-product-name } blockerade { $count } kryptogrävare
+    }
+trustpanel-cryptominer-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } tillät { $count } kryptogrävare
+       *[other] { -brand-product-name } tillät { $count } kryptogrävare
+    }
+trustpanel-cryptominer-tab-list-header = Dessa webbplatser försöker kryptominera:

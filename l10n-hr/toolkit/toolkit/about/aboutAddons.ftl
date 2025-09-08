@@ -304,6 +304,16 @@ find-more-themes = Pronađi više tema
 # used for screen readers.
 addon-options-button =
     .aria-label = Više mogućnosti
+# Explanatory introduction to the list of recommended add-ons. The action word
+# ("recommends") in the final sentence is a link to external documentation.
+# We hard code "Firefox" because we do not want to imply that a Firefox fork is
+# making this recommendation.
+discopane-intro3 =
+    Proširenja i teme ti omogućuju prilagoditi { -brand-product-name }. Mogu poboljšati privatnost,
+    povećati produktivnost, poboljšati medije, promijeniti izgled { -brand-product-name }a i
+    još više. Ove male softverske programe često razvija treća strana. Ovo je
+    odabir koji Firefox <a data-l10n-name="learn-more-trigger">preporučuje</a>
+    za iznimnu sigurnost, performansu i funkcionalnost.
 
 ## Add-on actions
 
@@ -518,8 +528,6 @@ details-notification-hard-blocked-other =
     .message = Ovaj dodatak je blokiran jer krši Mozillina pravila te je deaktiviran.
 details-notification-unsigned-link = Više informacija
 details-notification-blocked = Dodatak { $name } je blokiran zbog problema sa sigurnosti ili stabilnosti.
-details-notification-blocked2 =
-    .message = Dodatak { $name } je blokiran zbog problema sa sigurnosti ili stabilnosti.
 details-notification-blocked-link2 = Pogledaj detalje
 details-notification-soft-blocked-extension-disabled =
     .message = Ovo proširenje je ograničeno jer krši Mozillina pravila te je deaktivirano. Možeš ga aktivirati, ali to može biti riskantno.
@@ -532,8 +540,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Pogledaj detalje
 details-notification-blocked-link = Više informacija
 details-notification-softblocked = Dodatak { $name } je poznat po problemima sa sigurnosti ili stabilnosti.
-details-notification-softblocked2 =
-    .message = Dodatak { $name } je poznat po problemima sa sigurnosti ili stabilnosti.
 details-notification-softblocked-link = Više informacija
 details-notification-gmp-pending = { $name } će ubrzo biti instaliran.
 details-notification-gmp-pending2 =

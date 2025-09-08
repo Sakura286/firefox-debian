@@ -48,9 +48,6 @@ download-cert-view-cert =
     .label = Қарап шығу
 download-cert-view-text = CA сертификатын тексеру
 
-## Client Authorization Ask dialog
-
-
 ## Client Authentication Ask dialog
 
 client-auth-window =
@@ -92,8 +89,6 @@ client-auth-cert-remember-always =
     .label = Тұрақты
 client-auth-cert-remember-temporarily =
     .label = Бұл сессия үшін
-client-auth-cert-remember-box =
-    .label = Осы таңдауымды есте сақтау
 
 ## Set password (p12) dialog
 

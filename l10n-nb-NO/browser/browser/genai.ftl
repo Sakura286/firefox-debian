@@ -5,12 +5,12 @@
 
 ## Generative AI (GenAI) Settings section
 
-genai-settings-chat-chatgpt-links = Ved å velge ChatGPT samtykker du i OpenAIs <a data-l10n-name="link1">bruksvilkår</a> og <a data-l10n-name="link2">personvernsbestemmelser</a>.
-genai-settings-chat-claude-links = Ved å velge Anthropic Claude samtykker du i Anthropics <a data-l10n-name="link1">bruksvilkår for forbrukere</a>, <a data-l10n-name="link2">bruksbestemmelser</a> og <a data-l10n-name="link3">personvernsbestemmelser</a>.
+genai-settings-chat-chatgpt-links = Ved å velge ChatGPT samtykker du i OpenAIs <a data-l10n-name="link1">bruksvilkår</a> og <a data-l10n-name="link2">personvernpraksis</a>.
+genai-settings-chat-claude-links = Ved å velge Anthropic Claude godtar du Anthropics <a data-l10n-name="link1">bruksvilkår for forbrukere</a>, <a data-l10n-name="link2">bruksbestemmelser</a> og <a data-l10n-name="link3">personvernpraksis</a>.
 genai-settings-chat-copilot-links = Ved å velge Copilot godtar du <a data-l10n-name="link1">vilkårene for Copilot AI-opplevelser</a> og <a data-l10n-name="link2">Microsofts personvernerklæring</a>.
-genai-settings-chat-gemini-links = Ved å velge Google Gemini godtar du <a data-l10n-name="link1">Googles tjenestevilkår</a>, <a data-l10n-name="link2">retningslinjene for forbudt bruk av generativ AI</a> og <a data-l10n-name="link3">personvernerklæringen for Gemini-apper</a>.
-genai-settings-chat-huggingchat-links = Ved å velge HuggingChat godtar du <a data-l10n-name="link1">HuggingChats personvernerklæring</a> og <a data-l10n-name="link2">personvernerklæringen for Hugging Face</a>.
-genai-settings-chat-lechat-links = Ved å velge Le Chat Mistral godtar du Mistral AIs <a data-l10n-name="link1">tjenestevilkår</a> og <a data-l10n-name="link2">personvernerklæring</a>.
+genai-settings-chat-gemini-links = Ved å velge Google Gemini godtar du <a data-l10n-name="link1">Googles bruksvilkår</a>, <a data-l10n-name="link2">retningslinjene for forbudt bruk av generativ AI</a> og <a data-l10n-name="link3">personvernerklæringen for Gemini-apper</a>.
+genai-settings-chat-huggingchat-links = Ved å velge HuggingChat godtar du <a data-l10n-name="link1">HuggingChats personvernpraksis</a> og <a data-l10n-name="link2">personvernpraksisen for Hugging Face</a>.
+genai-settings-chat-lechat-links = Ved å velge Le Chat Mistral godtar du Mistral AIs <a data-l10n-name="link1">bruksvilkår</a> og <a data-l10n-name="link2">personvernpraksis</a>.
 genai-settings-chat-localhost-links = Ta med din egen private lokale samtalerobot som <a data-l10n-name="link1">llamafile</a> fra { -vendor-short-name }s innovasjonsgruppe.
 
 ## Chatbot prompts
@@ -89,10 +89,18 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Skjul chatbot-snarvei
-genai-menu-no-provider =
-    .label = Spør en AI-chatbot
 genai-menu-choose-chatbot =
     .label = Velg en AI-chatbot
+genai-menu-ask-generic-2 =
+    .label = Spør AI-chatbot
+    .accesskey = p
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = Spør { $provider }
+    .accesskey = p
+genai-menu-no-provider-2 =
+    .label = Spør en AI-chatbot
+    .accesskey = p
 
 ## Chatbot header
 
@@ -116,6 +124,11 @@ genai-options-hide-shortcut =
     .label = Skjul snarvei når du velger tekst
 genai-options-about-chatbot =
     .label = Om AI-chatboter i { -brand-short-name }
+
+## Chatbot message
+
+genai-page-warning =
+    .message = På grunn av at siden er lang, er dette et delvis sammendrag.
 
 ## Chatbot footer
 
@@ -209,3 +222,44 @@ link-preview-reading-time =
         [one] { $range } minutt lesetid
        *[other] { $range } minutter lesetid
     }
+# Error message displayed when a link preview cannot be generated
+link-preview-error-message = Vi kan ikke forhåndsvise denne lenken
+# Text for the link to visit the original URL when in error state
+link-preview-visit-link = Besøk lenke
+# Error message when we can't generate key points (summary highlights or main ideas of page content) for a page
+link-preview-generation-error-missing-data = Vi kan ikke generere hovedpunkter for denne nettsiden.
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = Noe gikk galt.
+# Text for the retry link when generation fails
+link-preview-generation-retry = Prøv igjen
+# Button that opens the Link Preview settings
+link-preview-settings-button =
+    .title = Innstillinger for forhåndsvisning av lenke
+link-preview-settings-enable =
+    .label = Aktiver forhåndsvisninger av lenker
+    .description = Se sidetittel, beskrivelse og mer når du bruker snarveien eller høyreklikker på en lenke.
+link-preview-settings-key-points =
+    .label = La AI lese begynnelsen av siden og generere hovedpunkter
+link-preview-settings-long-press =
+    .label = Snarvei: Klikk og hold inne lenken i 1 sekund (langt trykk)
+# Title that appears when user is shown the opt-in flow for link previews
+link-preview-optin-title = Se mer med AI?
+# Message that appears when user is shown the opt-in flow for link previews
+link-preview-optin-message = { -brand-short-name } bruker AI til å lese starten av siden og generere noen hovedpunkter. For å prioritere ditt personvern skjer dette på enheten din.
+# Onboarding card title for long press
+link-preview-onboarding-title-long-press = Nyhet: Klikk og hold inne en hvilken som helst lenke for en forhåndsvisning
+# Onboarding card description for long press
+link-preview-onboarding-description-long-press = Se en kort beskrivelse, lesetid og mer for å avgjøre om lenken er verdt å åpne. Også tilgjengelig ved høyreklikk.
+# Header for the key points section
+link-preview-key-points-header = Hovedpunkter
+# Disclaimer for AI-generated key points
+link-preview-key-points-disclaimer = Hovedpunkter er AI-generert og kan inneholde feil.
+# Progress message for the first-time setup
+# $progress (number) - The percentage value 1-100 indicating the progress of the setup.
+link-preview-setup = Førstegangsoppsett • <strong>{ $progress }%</strong>
+# Message indicating faster performance after initial setup
+link-preview-setup-faster-next-time = Du vil se hovedpunkter raskere neste gang.
+# Onboarding card See a preview button
+link-preview-onboarding-button = Se en forhåndsvisning
+# Onboarding card Close button
+link-preview-onboarding-close = Lukk

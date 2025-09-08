@@ -45,6 +45,8 @@ avatar-selector-save-button =
     .label = ਸੰਭਾਲੋ
 avatar-selector-upload-file = ਫ਼ਾਇਲ ਨੂੰ ਅੱਪਲੋਡ ਕਰੋ
 avatar-selector-drag-file = ਜਾਂ ਫ਼ਾਇਲ ਨੂੰ ਇੱਥੇ ਲਿਆਓ
+avatar-selector-add-image = ਚਿੱਤਰ ਨੂੰ ਜੋੜੋ
+avatar-selector-crop = ਕਰੋਪ ਕਰੋ
 edit-profile-page-no-name = ਇਸ ਪਰੋਫਾਈਲ ਦਾ ਨਾਂ, ਜੋ ਤੁਹਾਨੂੰ ਇਸ ਨੂੰ ਲੱਭਣ ਲਈ ਸਹਾਇਕ ਹੋਵੇ। ਇਸ ਦਾ ਨਾਂ ਕਿਸੇ ਵੇਲੇ ਵੀ ਬਦਲ ਸਕਦੇ ਹੋ।
 edit-profile-page-duplicate-name = ਪਰੋਫਾਈਲ ਨਾਂ ਪਹਿਲਾਂ ਹੀ ਵਰਤਿਆ ਜਾ ਰਿਹਾ ਹੈ। ਵੱਖਰਾ ਨਾਂ ਅਜ਼ਮਾਓ।
 edit-profile-page-profile-saved = ਸੰਭਾਲਿਆ
@@ -93,6 +95,8 @@ profiles-light-theme = ਹਲਕਾ
 profiles-dark-theme = ਗੂੜ੍ਹਾ
 # The default system theme
 profiles-system-theme = ਸਿਸਟਮ
+profiles-system-theme-title =
+    .title = ਸਿਸਟਮ ਥੀਮ ਨੂੰ ਲਾਗੂ ਕਰੋ
 # This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-marigold-theme-2 = ਗੇਂਦੇ ਰੰਗਾ ਪੀਲਾ
 # This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
@@ -107,6 +111,38 @@ profiles-ocean-theme-2 = ਸਮੁੰਦਰੀ ਨੀਲਾ
 profiles-terracotta-theme-2 = ਇੱਟ ਵਰਗਾ ਲਾਲ
 # This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-moss-theme-2 = ਕਾਈ ਵਾਲਾ ਹਰਾ
+profiles-gray-theme = ਸਲੇਟੀ
+profiles-gray-theme-title =
+    .title = ਸਲੇਟੀ ਥੀਮ ਨੂੰ ਲਾਗੂ ਕਰੋ
+profiles-yellow-theme = ਪੀਲਾ
+profiles-yellow-theme-title =
+    .title = ਪੀਲੇ ਥੀਮ ਨੂੰ ਲਾਗੂ ਕਰੋ
+profiles-orange-theme = ਸੰਤਰੀ
+profiles-orange-theme-title =
+    .title = ਸੰਤਰੀ ਥੀਮ ਨੂੰ ਲਾਗੂ ਕਰੋ
+profiles-red-theme = ਲਾਲ
+profiles-red-theme-title =
+    .title = ਲਾਲ ਥੀਮ ਨੂੰ ਲਾਗੂ ਕਰੋ
+profiles-pink-theme = ਗੁਲਾਬੀ
+profiles-pink-theme-title =
+    .title = ਗੁਲਾਬੀ ਥੀਮ ਨੂੰ ਲਾਗੂ ਕਰੋ
+profiles-purple-theme = ਜਾਮਨੀ
+profiles-purple-theme-title =
+    .title = ਜਾਮਨੀ ਥੀਮ ਨੂੰ ਲਾਗੂ ਕਰੋ
+profiles-violet-theme = ਵੈਂਗਣੀ
+profiles-violet-theme-title =
+    .title = ਵੈਂਗਣੀ ਥੀਮ ਨੂੰ ਲਾਗੂ ਕਰੋ
+profiles-blue-theme = ਨੀਲਾ
+profiles-blue-theme-title =
+    .title = ਨੀਲੇ ਥੀਮ ਨੂੰ ਲਾਗੂ ਕਰੋ
+profiles-green-theme = ਹਰਾ
+profiles-green-theme-title =
+    .title = ਹਰੇ ਥੀਮ ਨੂੰ ਲਾਗੂ ਕਰੋ
+profiles-cyan-theme = ਸਿਯਾਨ
+profiles-cyan-theme-title =
+    .title = ਸਿਯਾਨ ਥੀਮ ਨੂੰ ਲਾਗੂ ਕਰੋ
+profiles-custom-theme-title =
+    .title = ਪਸੰਦੀਦਾ ਥੀਮ ਨੂੰ ਲਾਗੂ ਕਰੋ
 
 ## Alternative text for default profile icons
 
@@ -114,22 +150,109 @@ book-avatar-alt =
     .alt = ਕਿਤਾਬ
 briefcase-avatar-alt =
     .alt = ਅਟੈਚੀ
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = ਕੈਨਵਸ
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-alt =
+    .alt = ਕਰਾਫਟ
 flower-avatar-alt =
     .alt = ਫੁੱਲ
+folder-avatar-alt =
+    .alt = ਫੋਲਡਰ
+hammer-avatar-alt =
+    .alt = ਹਥੌੜਾ
 heart-avatar-alt =
     .alt = ਦਿਲ
+heart-rate-avatar-alt =
+    .alt = ਦਿਲ ਦੀ ਧੜਕਨ
+history-avatar-alt =
+    .alt = ਅਤੀਤ
+leaf-avatar-alt =
+    .alt = ਪੱਤਾ
+lightbulb-avatar-alt =
+    .alt = ਲਾਈਟ-ਬਲੱਬ
+makeup-avatar-alt =
+    .alt = ਮੇਕਅੱਪ
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = ਸੁਨੇਹਾ
+musical-note-avatar-alt =
+    .alt = ਸੰਗੀਤ ਦਾ ਨੋਡ
+palette-avatar-alt =
+    .alt = ਰੰਗ-ਪੱਟੀ
+paw-print-avatar-alt =
+    .alt = ਪੰਜਾ
+plane-avatar-alt =
+    .alt = ਜਹਾਜ਼
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = ਤੋਹਫ਼ਾ
 shopping-avatar-alt =
     .alt = ਖਰੀਦਦਾਰੀ ਕਾਰਟ
+soccer-avatar-alt =
+    .alt = ਫੁੱਟਬਾਲ
+sparkle-single-avatar-alt =
+    .alt = ਚਮਕ
 star-avatar-alt =
     .alt = ਤਾਰਾ
+video-game-controller-avatar-alt =
+    .alt = ਵੀਡੀਓ ਗੇਮ ਕੰਟਰੋਲਰ
 custom-avatar-alt =
     .alt = ਪਸੰਦੀਦਾ ਅਵਤਾਰ
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = ਮੂਲ ਫੇਵੀਕੌਨ
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = ਹੀਰਾ
+barbell-avatar-alt =
+    .alt = ਬਾਰਬੈੱਲ
+bike-avatar-alt =
+    .alt = ਸਾਈਕਲ
 
 ## Labels for default avatar icons
 
 book-avatar = ਕਿਤਾਬ
 briefcase-avatar = ਅਟੈਚੀ
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = ਕੈਨਵਸ
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar = ਕਰਾਫਟ
+custom-avatar = ਪਸੰਦੀਦਾ ਅਵਤਾਰ
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = ਮੂਲ ਫੇਵੀਕੌਨ
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = ਹੀਰਾ
 flower-avatar = ਫੁੱਲ
+folder-avatar = ਫੋਲਡਰ
+hammer-avatar = ਹਥੌੜਾ
 heart-avatar = ਦਿਲ
+heart-rate-avatar = ਦਿਲ ਦੀ ਧੜਕਨ
+history-avatar = ਅਤੀਤ
+leaf-avatar = ਪੱਤਾ
+lightbulb-avatar = ਲਾਈਟ-ਬਲੱਬ
+makeup-avatar = ਮੇਕਅੱਪ
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = ਸੁਨੇਹਾ
+musical-note-avatar = ਸੰਗੀਤ ਦਾ ਨੋਡ
+palette-avatar = ਰੰਗ-ਪੱਟੀ
+paw-print-avatar = ਪੰਜਾ
+plane-avatar = ਜਹਾਜ਼
+# Present refers to a gift box, not the current time period
+present-avatar = ਤੋਹਫ਼ਾ
 shopping-avatar = ਖਰੀਦਦਾਰੀ ਕਾਰਟ
+soccer-avatar = ਫੁੱਟਬਾਲ
+sparkle-single-avatar = ਚਮਕ
 star-avatar = ਤਾਰਾ
+video-game-controller-avatar = ਵੀਡੀਓ ਗੇਮ ਕੰਟਰੋਲਰ
+custom-avatar-crop-back-button =
+    .aria-label = ਪਿੱਛੇ
+custom-avatar-crop-view =
+    .aria-label = ਚਿੱਤਰ ਝਲਕ ਨੂੰ ਕਰੋਪ ਕਰੋ
+custom-avatar-crop-area =
+    .aria-label = ਕਰੋਪ ਕਰਨ ਵਾਲੇ ਖੇਤਰ ਨੂੰ ਠੀਕ ਕਰੋ
+custom-avatar-drag-handle =
+    .aria-label = ਕਰੋਪ ਕਰਨ ਵਾਲੇ ਖੇਤਰ ਦਾ ਆਕਾਰ ਬਦਲੋ
+barbell-avatar = ਬਾਰਬੈੱਲ
+bike-avatar = ਸਾਈਕਲ

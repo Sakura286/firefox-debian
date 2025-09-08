@@ -83,10 +83,18 @@ genai-shortcuts-selected-warning =
     .message = 您选中了约 { $selectionLength } 个字符，我们最多可向 { $provider } 发送约 { $maxLength } 个字符。
 genai-shortcuts-hide =
     .label = 隐藏聊天机器人快捷方式
-genai-menu-no-provider =
-    .label = 询问 AI 聊天机器人
 genai-menu-choose-chatbot =
     .label = 选择 AI 聊天机器人
+genai-menu-ask-generic-2 =
+    .label = 询问 AI 聊天机器人
+    .accesskey = h
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = 询问 { $provider }
+    .accesskey = h
+genai-menu-no-provider-2 =
+    .label = 询问 AI 聊天机器人
+    .accesskey = h
 
 ## Chatbot header
 
@@ -110,6 +118,11 @@ genai-options-hide-shortcut =
     .label = 选中文本时隐藏快捷方式
 genai-options-about-chatbot =
     .label = 关于 { -brand-short-name } 中的 AI 聊天机器人
+
+## Chatbot message
+
+genai-page-warning =
+    .message = 由于页面篇幅较长，此处为部分内容摘要。
 
 ## Chatbot footer
 
@@ -172,7 +185,7 @@ genai-onboarding-copilot-generate = 生成文本、图像、代码
 genai-onboarding-copilot-analyze = 分析图像
 genai-onboarding-copilot-price = 提供免费和付费选项；处理部分任务需要登录账户
 genai-onboarding-gemini-generate = 生成文本、图像、代码
-genai-onboarding-gemini-analyze = 分析图像（免费）和文本（付费）
+genai-onboarding-gemini-analyze = 分析图像（免费）和文档（付费）
 genai-onboarding-gemini-price = 提供免费和付费选项；需要登录账户
 genai-onboarding-huggingchat-generate = 生成文本和代码
 genai-onboarding-huggingchat-switch = 可在多个开源模型间切换
@@ -199,3 +212,44 @@ genai-model-optin-cancel =
 #   $rangePlural (String): The plural category of the range, using the same set as for numbers.
 #   $range (String): The range of minutes as a localised string. Examples: "3-7", "~1".
 link-preview-reading-time = 阅读时间 { $range } 分钟
+# Error message displayed when a link preview cannot be generated
+link-preview-error-message = 无法预览此链接。
+# Text for the link to visit the original URL when in error state
+link-preview-visit-link = 访问链接
+# Error message when we can't generate key points (summary highlights or main ideas of page content) for a page
+link-preview-generation-error-missing-data = 我们无法为此网页生成要点。
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = 出了点问题。
+# Text for the retry link when generation fails
+link-preview-generation-retry = 重试
+# Button that opens the Link Preview settings
+link-preview-settings-button =
+    .title = 预览链接设置
+link-preview-settings-enable =
+    .label = 启用预览链接
+    .description = 使用快捷方式或右击链接，查看页面标题、描述等信息。
+link-preview-settings-key-points =
+    .label = 允许 AI 读取页面开头并生成要点
+link-preview-settings-long-press =
+    .label = 快捷方式：长按链接 1 秒
+# Title that appears when user is shown the opt-in flow for link previews
+link-preview-optin-title = 想用 AI 看到更多内容吗？
+# Message that appears when user is shown the opt-in flow for link previews
+link-preview-optin-message = { -brand-short-name } 使用 AI 读取页面开头部分，并生成若干要点。为优先保护隐私，处理过程会在您的设备上进行。
+# Onboarding card title for long press
+link-preview-onboarding-title-long-press = 新功能：长按任意链接即可预览
+# Onboarding card description for long press
+link-preview-onboarding-description-long-press = 查看简短描述、阅读时长等信息，帮助判断链接是否值得点开。也可通过右键点击使用。
+# Header for the key points section
+link-preview-key-points-header = 要点
+# Disclaimer for AI-generated key points
+link-preview-key-points-disclaimer = 要点由 AI 生成，可能存在错误。
+# Progress message for the first-time setup
+# $progress (number) - The percentage value 1-100 indicating the progress of the setup.
+link-preview-setup = 首次运行设置 • <strong>{ $progress }%</strong>
+# Message indicating faster performance after initial setup
+link-preview-setup-faster-next-time = 您下次就能更快看到要点。
+# Onboarding card See a preview button
+link-preview-onboarding-button = 查看预览
+# Onboarding card Close button
+link-preview-onboarding-close = 关闭

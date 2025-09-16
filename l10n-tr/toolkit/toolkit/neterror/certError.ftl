@@ -21,9 +21,6 @@ cert-error-trust-symantec = GeoTrust, RapidSSL, Symantec, Thawte ve VeriSign tar
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-trust-certificate-transparency = { -brand-short-name }, genel sertifika şeffaflığı gereksinimlerini karşıladığını kanıtlayamadığı için { $hostname } sitesine güvenmiyor.
-# Variables:
-#   $hostname (string) - Hostname of the website with cert error.
-cert-error-revoked = Web siteleri, kimliklerini kanıtlamak için sertifikaları kullanır. { -brand-short-name }, iptal edilmiş bir sertifika kullandığı için { $hostname } sitesine güvenmiyor.
 cert-error-untrusted-default = Sertifika güvenilir bir kaynaktan gelmiyor.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -167,6 +164,7 @@ redirectLoop-title = Sayfa doğru bir şekilde yönlendirilmiyor
 unknownSocketType-title = Sunucudan beklenmeyen yanıt
 nssFailure2-title = Güvenli bağlantı kurulamadı
 csp-xfo-error-title = { -brand-short-name } bu sayfayı açamıyor
+corruptedContentErrorv2-title = Hasarlı İçerik Hatası
 corruptedContentError-title = Hasarlı içerik hatası
 sslv3Used-title = Güvenli bağlantı kurulamadı
 inadequateSecurityError-title = Bağlantınız güvenli değil

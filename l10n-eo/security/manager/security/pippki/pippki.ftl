@@ -48,9 +48,6 @@ download-cert-view-cert =
     .label = Vidi
 download-cert-view-text = Ekzameni atestilon de CA
 
-## Client Authorization Ask dialog
-
-
 ## Client Authentication Ask dialog
 
 client-auth-window =
@@ -92,8 +89,6 @@ client-auth-cert-remember-always =
     .label = Ĉiam
 client-auth-cert-remember-temporarily =
     .label = Por tiu ĉi seanco
-client-auth-cert-remember-box =
-    .label = Memori tiun ĉi decidon
 
 ## Set password (p12) dialog
 

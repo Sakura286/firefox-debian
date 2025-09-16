@@ -55,9 +55,6 @@ mr1-onboarding-import-primary-button-label-attribution = ייבוא מ־{ $previ
 mr1-onboarding-theme-header = התאמה לטעם האישי שלך
 mr1-onboarding-theme-subtitle = התאמה אישית של { -brand-short-name } עם ערכת נושא.
 mr1-onboarding-theme-secondary-button-label = לא כעת
-newtab-wallpaper-onboarding-title = אולי איזה מגע של צבע
-newtab-wallpaper-onboarding-subtitle = ניתן לבחור בתמונת רקע כדי לתת ללשונית החדשה שלך מראה רענן.
-newtab-wallpaper-onboarding-primary-button-label = הגדרת תמונת רקע
 # System theme uses operating system color settings
 mr1-onboarding-theme-label-system = ערכת הנושא של המערכת
 mr1-onboarding-theme-label-light = בהירה
@@ -360,13 +357,13 @@ onboarding-new-vertical-tabs-label = לשוניות בצד
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
 onboarding-new-horizontal-tabs-label = לשוניות למעלה
 # Setup screen for vertical tabs for existing users
-onboarding-existing-tabs-title = לשוניות אנוכיות נמצאות כאן
+onboarding-existing-tabs-title = לשוניות אנכיות נמצאות כאן
 # Setup screen for vertical tabs for existing users
-onboarding-existing-tabs-title2 = היכרות עם לשוניות אנוכיות
+onboarding-existing-tabs-title2 = היכרות עם לשוניות אנכיות
 # Setup screen for vertical tabs for existing users - "Switch it up" refers to switching between horizontal and vertical tabs.
 onboarding-existing-tabs-subtitle = נסו את הלשוניות שלכם בצד. החליפו בין המצבים בכל עת בהגדרות סרגל הצד.
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
-onboarding-existing-vertical-tabs-label = נסו לשוניות אנוכיות
+onboarding-existing-vertical-tabs-label = נסו לשוניות אנכיות
 onboarding-flair-text = חדש!
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
 onboarding-existing-horizontal-tabs-label = להישאר עם לשוניות אופקיות
@@ -383,10 +380,10 @@ onboarding-horizontal-tabs-tooltip =
 onboarding-horizontal-tabs-description =
     .aria-description = חלון דפדפן המציג לשוניות בחלק העליון.
 # Additional setup card for setting up aichatbot in the sidebar
-onboarding-genai-sidebar-title = נסו צ’אט בוט AI בסרגל הצד
+onboarding-genai-sidebar-title = נסו צ’אטבוט AI בסרגל הצד
 # Setup card for setting up AI chatbot in the sidebar; "Providers" refers to AI chatbot providers (e.g. OpenAI, etc). "Switch anytime" refers to allowing the user to switch to a different chatbot.
 onboarding-genai-sidebar-subtitle = סיכום תוכן אינטרנט, סיעור מוחות, טיוטת הודעות - הכל תוך כדי גלישה. בחירה מתוך מספר ספקים. ניתן להחליף בינהם בכל עת. <a data-l10n-name="learn-more">מידע נוסף</a>
-onboarding-genai-sidebar-primary-button = בחירת צ’אט בוט
+onboarding-genai-sidebar-primary-button = בחירת צ’אטבוט
 onboarding-genai-sidebar-secondary-button = התחלת גלישה
 
 ## New user onboarding checklist
@@ -403,10 +400,16 @@ onboarding-checklist-sign-up = הרשמה או התחברות לחשבון של�
 
 tab-groups-onboarding-feature-callout-title = ניתן לנסות קבוצות לשוניות עבור עומס מופחת וקבלת מיקוד טוב יותר
 tab-groups-onboarding-feature-callout-subtitle = ניתן לעשות סדר בבלאגן על־ידי גרירת לשונית אחת על גבי לשונית אחרת כדי ליצור את הקבוצה הראשונה שלך.
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-create-group-title-3 = ניתן למצוא את קבוצות הלשוניות שלך בתפריט ״רשימת כל הלשוניות״ בכל עת.
 tab-groups-onboarding-create-group-title-2 = ניתן למצוא את קבוצות הלשוניות שלך כאן בכל עת.
 tab-groups-onboarding-create-group-no-alltabs-button-title = ניתן למצוא את הקבוצות שלך על־ידי חיפושן בשורת הכתובת.
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-saved-groups-title-3 = לאחר סגירת קבוצת לשוניות, ניתן לפתוח אותה מחדש בתפריט ״רשימת כל הלשוניות״ בכל עת.
 tab-groups-onboarding-saved-groups-title-2 = לאחר סגירת קבוצת לשוניות, באפשרותך לפתוח אותה מחדש כאן בכל עת.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = ניתן למצוא את הקבוצות הסגורות שלך על־ידי חיפושן בשורת הכתובת.
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-session-restore-title-2 = ניתן לפתוח מחדש את קבוצות הלשוניות שלך מהתפריט ״רשימת כל הלשוניות״ בכל עת.
 tab-groups-onboarding-session-restore-title = ניתן לפתוח את קבוצות הלשוניות שלך כאן בכל עת.
 tab-groups-onboarding-dismiss = אישור
 

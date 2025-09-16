@@ -66,6 +66,7 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Rozwijaj panel boczny po najechaniu kursorem
+sidebar-manage-extensions = Zarządzaj rozszerzeniami
 
 ## Labels for sidebar context menu items
 
@@ -99,6 +100,10 @@ sidebar-context-menu-customize-sidebar =
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Zamknij kartę na „{ $deviceName }”
+sidebar-context-menu-remove-extension2 =
+    .label = Usuń z { -brand-short-name(case: "gen") }
+sidebar-context-menu-unpin-extension =
+    .label = Usuń z panelu bocznego
 
 ## Labels for sidebar history context menu items
 
@@ -121,6 +126,8 @@ sidebar-menu-customize-label =
     .label = Dostosuj panel boczny
 sidebar-menu-contextual-password-manager-label =
     .label = Hasła
+sidebar-menu-more-tools-label =
+    .label = Więcej narzędzi
 
 ## Tooltips for sidebar menu items.
 
@@ -146,6 +153,8 @@ sidebar-menu-close-bookmarks-tooltip = Zamknij zakładki ({ $shortcut })
 ##   $shortcut (String) - The OS specific keyboard shortcut.
 ##   $provider (String) - The name of the AI chatbot provider (if available).
 
+sidebar-menu-open-ai-chatbot-provider-tooltip = Otwórz { $provider } ({ $shortcut })
+sidebar-menu-close-ai-chatbot-provider-tooltip = Zamknij { $provider } ({ $shortcut })
 
 ## Headings for sidebar menu panels.
 
@@ -200,3 +209,7 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .tooltiptext = Ukryj panel boczny ({ $shortcut })
     .label = Panele boczne
+# Promotional message displayed in the expanded sidebar state for Vertical Tabs
+# users who do not have any pinned tabs. Indicates that they can drop tabs in
+# this area to pin them.
+sidebar-pins-promo-text = Przeciągnij tu ważne karty, aby mieć je pod ręką

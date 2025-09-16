@@ -21,9 +21,6 @@ cert-error-trust-symantec = Certificates issued by GeoTrust, RapidSSL, Symantec,
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-trust-certificate-transparency = { -brand-short-name } doesn’t trust { $hostname } because it couldn’t prove it meets public certificate transparency requirements.
-# Variables:
-#   $hostname (string) - Hostname of the website with cert error.
-cert-error-revoked = Web sites prove their identity via certificates. { -brand-short-name } doesn’t trust { $hostname } because it uses a certificate that has been revoked.
 cert-error-untrusted-default = The certificate does not come from a trusted source.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -167,6 +164,7 @@ redirectLoop-title = The page isn’t redirecting properly
 unknownSocketType-title = Unexpected response from server
 nssFailure2-title = Secure Connection Failed
 csp-xfo-error-title = { -brand-short-name } Can’t Open This Page
+corruptedContentErrorv2-title = Corrupted Content Error
 corruptedContentError-title = Corrupted Content Error
 sslv3Used-title = Unable to Connect Securely
 inadequateSecurityError-title = Your connection is not secure

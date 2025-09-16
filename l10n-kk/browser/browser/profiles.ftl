@@ -39,6 +39,14 @@ edit-profile-page-delete-button =
 edit-profile-page-avatar-selector-opener-link = Түзету
 avatar-selector-icon-tab = Таңбаша
 avatar-selector-custom-tab = Таңдауыңызша
+avatar-selector-cancel-button =
+    .label = Бас тарту
+avatar-selector-save-button =
+    .label = Сақтау
+avatar-selector-upload-file = Файлды жүктеп салу
+avatar-selector-drag-file = Немесе файлды осы жерге тартып әкеліңіз
+avatar-selector-add-image = Суретті қосу
+avatar-selector-crop = Қию
 edit-profile-page-no-name = Бұл профильді кейін оңай табу үшін атаңыз. Кез келген уақытта атын өзгертуге болады.
 edit-profile-page-duplicate-name = Профиль атауы қолдануда болып тұр. Жаңа атауды қолданып көріңіз.
 edit-profile-page-profile-saved = Сақталды
@@ -87,6 +95,48 @@ profiles-light-theme = Ашық түсті
 profiles-dark-theme = Күңгірт түсті
 # The default system theme
 profiles-system-theme = Жүйелік
+profiles-system-theme-title =
+    .title = Жүйелік теманы іске асыру
+# This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-marigold-theme-2 = Сары қырмызыгүл
+# This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-lavender-theme-2 = Ақшыл лаванда
+# This light theme features very pale green tones. Its name evokes the color of pale green mint ice cream. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-lichen-theme-2 = Жалбызды жасыл
+# This light theme features various shades of pink ranging from pale to bold. Its name evokes the color of a pink magnolia flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-magnolia-theme-2 = Қызғылт магнолия
+# Ocean blue is a dark theme that features very dark blues and black. Its name evokes the color of the deep ocean water. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-ocean-theme-2 = Көгілдір мұхит
+# This dark theme features warm oranges, dark mahogany browns, and earthy red/brown colors. The name evokes the earthy colors of brick masonry. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-terracotta-theme-2 = Қызыл кірпіш
+# This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
+profiles-moss-theme-2 = Жасыл мүк
+profiles-gray-theme = Сұр
+profiles-gray-theme-title =
+    .title = Сұр теманы іске асыру
+profiles-yellow-theme = Сары
+profiles-yellow-theme-title =
+    .title = Сары теманы іске асыру
+profiles-orange-theme = Қызғылт сары
+profiles-orange-theme-title =
+    .title = Қызғылт сары теманы іске асыру
+profiles-red-theme = Қызыл
+profiles-red-theme-title =
+    .title = Қызыл теманы іске асыру
+profiles-pink-theme = Қызғылт
+profiles-purple-theme = Қызыл көк
+profiles-violet-theme = Күлгін
+profiles-blue-theme = Көк
+profiles-blue-theme-title =
+    .title = Көк теманы іске асыру
+profiles-green-theme = Жасыл
+profiles-green-theme-title =
+    .title = Жасыл теманы іске асыру
+profiles-cyan-theme = Көгілдір
+profiles-cyan-theme-title =
+    .title = Көгілдір теманы іске асыру
+profiles-custom-theme-title =
+    .title = Таңдауыңызша теманы іске асыру
 
 ## Alternative text for default profile icons
 
@@ -94,20 +144,103 @@ book-avatar-alt =
     .alt = Кітап
 briefcase-avatar-alt =
     .alt = Портфель
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = Кенеп
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-alt =
+    .alt = Қолөнер
 flower-avatar-alt =
     .alt = Гүл
+folder-avatar-alt =
+    .alt = Бума
+hammer-avatar-alt =
+    .alt = Балға
 heart-avatar-alt =
     .alt = Жүрек
+heart-rate-avatar-alt =
+    .alt = Жүрек соғу жиілігі
+history-avatar-alt =
+    .alt = Тарих
+leaf-avatar-alt =
+    .alt = Жапырақ
+lightbulb-avatar-alt =
+    .alt = Жарық шамы
+makeup-avatar-alt =
+    .alt = Косметика
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = Хабарлама
+musical-note-avatar-alt =
+    .alt = Музыкалық нота
+palette-avatar-alt =
+    .alt = Палитра
+paw-print-avatar-alt =
+    .alt = Табан ізі
+plane-avatar-alt =
+    .alt = Ұшақ
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = Сыйлық
 shopping-avatar-alt =
     .alt = Кәрзеңке
+soccer-avatar-alt =
+    .alt = Футбол
+sparkle-single-avatar-alt =
+    .alt = Шоқ
 star-avatar-alt =
     .alt = Жұлдызша
+video-game-controller-avatar-alt =
+    .alt = Видео ойын контроллері
+custom-avatar-alt =
+    .alt = Таңдауыңызша аватар
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = Бастапқы таңбаша
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = Бриллиант
+barbell-avatar-alt =
+    .alt = Штанга
+bike-avatar-alt =
+    .alt = Велосипед
 
 ## Labels for default avatar icons
 
 book-avatar = Кітап
 briefcase-avatar = Портфель
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = Кенеп
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar = Қолөнер
+custom-avatar = Таңдауыңызша аватар
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = Бастапқы таңбаша
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = Бриллиант
 flower-avatar = Гүл
+folder-avatar = Бума
+hammer-avatar = Балға
 heart-avatar = Жүрек
+heart-rate-avatar = Жүрек соғу жиілігі
+history-avatar = Тарих
+leaf-avatar = Жапырақ
+lightbulb-avatar = Жарық шамы
+makeup-avatar = Косметика
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = Хабарлама
+musical-note-avatar = Музыкалық нота
+palette-avatar = Палитра
+paw-print-avatar = Табан ізі
+plane-avatar = Ұшақ
+# Present refers to a gift box, not the current time period
+present-avatar = Сыйлық
 shopping-avatar = Кәрзеңке
+soccer-avatar = Футбол
+sparkle-single-avatar = Шоқ
 star-avatar = Жұлдызша
+video-game-controller-avatar = Видео ойын контроллері
+custom-avatar-crop-back-button =
+    .aria-label = Артқа
+barbell-avatar = Штанга
+bike-avatar = Велосипед

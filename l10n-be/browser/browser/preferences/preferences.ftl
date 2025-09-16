@@ -4,9 +4,6 @@
 
 do-not-track-description = Адсылаць вэб-сайтам сігнал “Не сачыць”
 do-not-track-removal = Мы больш не падтрымліваем сігнал «Не асочваць»
-do-not-track-description2 =
-    .label = Адпраўляць вэб-сайтам запыт «Не сачыць»
-    .accesskey = в
 do-not-track-learn-more = Даведацца больш
 do-not-track-option-default-content-blocking-known =
     .label = Толькі калі { -brand-short-name } настаўлены блакаваць вядомыя трэкеры
@@ -16,6 +13,8 @@ global-privacy-control-description =
     .label = Паведамляць сайтам, каб яны не прадавалі і не дзяліліся маімі звесткамі
     .accesskey = ы
 non-technical-privacy-header = Налады прыватнасці сайта
+non-technical-privacy-label =
+    .aria-label = { non-technical-privacy-header }
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -71,6 +70,8 @@ focus-search =
     .key = f
 close-button =
     .aria-label = Закрыць
+do-not-track-removal2 =
+    .label = Мы больш не падтрымліваем сігнал «Не асочваць»
 
 ## Browser Restart Dialog
 
@@ -271,10 +272,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = Ваш выбар колераў мае перавагу над знешнім выглядам вэб-сайта. <a data-l10n-name="colors-link">Кіраваць колерамі</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = Ваш выбар колераў мае перавагу над знешнім выглядам вэб-сайта.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Кіруйце тэмамі { -brand-short-name } у <a data-l10n-name="themes-link">пашырэннях і тэмах</a>
@@ -1276,8 +1273,28 @@ content-blocking-etp-standard-tcp-rollout-description = Поўная ахова 
 content-blocking-etp-standard-tcp-rollout-learn-more = Падрабязней
 content-blocking-etp-standard-tcp-title = Уключае поўную ахову ад кукаў, нашу наймагутнейшую функцыю прыватнасці
 content-blocking-warning-title = Увага!
+content-blocking-and-isolating-etp-warning-description-3 = Гэта налада можа прывесці да таго, што некаторыя сайты не будуць паказваць змесціва або працаваць няправільна. Мы прапануем неабавязковыя выключэнні для сайтаў, на якія, як мы ведаем, можа паўплываць ваша канфігурацыя. Каб паменшыць імавернасць пашкоджання сайтаў, дазвольце гэтыя выключэнні для трэкераў. Калі сайт выглядае зламаным, вы можаце адключыць ахову ад сачэння для гэтага сайта, каб загрузіць усё змесціва, і паведаміць аб праблеме, каб мы маглі дапамагчы выправіць яе для ўсіх.
+content-blocking-warning-title-2 = Некаторыя сайты могуць перастаць працаваць са строгай аховай ад сачэння
+# “Fix site issues” references the string content-blocking-exceptions-subheader
+content-blocking-and-isolating-etp-warning-description-4 = { -brand-short-name } рэкамендуе выкарыстоўваць налады «Выпраўленне праблем з сайтамі», каб паменшыць колькасць няспраўных функцый і змесціва сайтаў. Калі сайт здаецца няспраўным, паспрабуйце адключыць ахову ад сачэння для гэтага сайта, каб загрузіць усё змесціва.
 content-blocking-and-isolating-etp-warning-description-2 = Гэта налада можа прывесці да таго, што некаторыя вэб-сайты не будуць паказваць змесціва ці працаваць карэктна. Калі сайт здаецца няспраўным, вы можаце адключыць ахову ад сачэння на гэтым сайце, каб чытаць увесь змест.
 content-blocking-warning-learn-how = Даведацца, як
+content-blocking-baseline-exceptions =
+    .label = Дазволіць { -brand-short-name } аўтаматычна ўжываць выключэнні, неабходныя для прадухілення сур'ёзных паломак вэб-сайтаў.
+content-blocking-baseline-exceptions-2 =
+    .label = Дапамагае загружаць сайты і функцыі, разблакоўваючы толькі неабходныя элементы, якія могуць утрымліваць трэкеры. Ахоплівае найбольш распаўсюджаныя праблемы.
+content-blocking-convenience-exceptions =
+    .label = Таксама аўтаматычна ўжываць выключэнні, якія патрабуюцца толькі для выпраўлення нязначных праблем і даступнасці зручных функцый.
+# This option to fix minor site issues must be used with the option to fix major site issues (string content-blocking-baseline-exceptions-2)
+content-blocking-convenience-exceptions-2 =
+    .label = Аднаўляе такія рэчы, як відэа ў артыкуле або раздзелах каментарыяў, разблакоўваючы элементы, якія могуць утрымліваць трэкеры. Гэта можа паменшыць праблемы з сайтам, але забяспечвае меншую ахову. Неабходна выкарыстоўваць разам з выпраўленнямі сур'ёзных праблем.
+content-blocking-baseline-label = Выпраўляць сур'ёзныя праблемы з сайтамі (рэкамендуецца)
+content-blocking-convenience-label = Выпраўленне нязначных праблем з сайтамі
+content-blocking-exceptions-subheader = Выпраўленне праблем з сайтамі
+content-blocking-baseline-uncheck-warning-dialog-title = Вы ўпэўнены, што хочаце адключыць выпраўленні?
+content-blocking-baseline-uncheck-warning-dialog-body = Гэты параметр дапамагае выправіць найбольш распаўсюджаныя праблемы з сайтамі. Калі вы яго адключыце, некаторыя сайты могуць не працаваць, а { -brand-short-name } не зможа дапамагчы ў вырашэнні гэтых праблем.
+content-blocking-baseline-uncheck-warning-dialog-ok-button = Выключыць выпраўленні
+content-blocking-baseline-uncheck-warning-dialog-cancel-button = Пакінуць выпраўленні ўключанымі
 content-blocking-reload-description = Вам трэба будзе перазагрузіць свае карткі, каб прымяніць гэтыя змены.
 content-blocking-reload-tabs-button =
     .label = Перачытаць усе карткі
@@ -1332,6 +1349,14 @@ permissions-location = Месцазнаходжанне
 permissions-location-settings =
     .label = Налады…
     .accesskey = а
+permissions-localhost = Праграмы і службы прылад
+permissions-localhost-settings =
+    .label = Налады…
+    .accesskey = Н
+permissions-local-network = Прылады лакальнай сеткі
+permissions-local-network-settings =
+    .label = Налады…
+    .accesskey = Н
 permissions-xr = Віртуальная рэчаіснасць
 permissions-xr-settings =
     .label = Налады…
@@ -1425,8 +1450,6 @@ addon-recommendations-link = Падрабязней
 # or builds with no Telemetry support available.
 collection-health-report-disabled = Адпраўка дадзеных адключана для гэтай канфігурацыі зборкі
 collection-backlogged-crash-reports-with-link = Дазволіць { -brand-short-name } адсылаць запісаныя справаздачы аб збоях ад вашага імя <a data-l10n-name="crash-reports-link">Падрабязней</a>
-    .accesskey = с
-collection-backlogged-crash-reports = Дазволіць { -brand-short-name } адсылаць запісаныя справаздачы аб збоях ад вашага імя
     .accesskey = с
 privacy-segmentation-section-header = Новыя функцыі, якія паляпшаюць ваша агляданне
 privacy-segmentation-section-description = Калі мы прапануем функцыі, якія выкарыстоўваюць вашы дадзеныя, каб даць вам больш персаналізаваны досвед:

@@ -407,7 +407,7 @@ addon-badge-private-browsing-allowed3 =
 addon-badge-private-browsing-allowed2 =
     .title = W priwatnych woknach dowólony
     .aria-label = { addon-badge-private-browsing-allowed2.title }
-addon-detail-private-browsing-help = Jolic maśo pšawo, ma rozšyrjenje pśistup na waše aktiwity online w priwatnem modusu. <a data-l10n-name="learn-more">Dalšne informacije</a>
+addon-detail-private-browsing-help = Jolic maśo pšawo, ma rozšyrjenje pśistup k wašym aktiwitam online w priwatnem modusu. <a data-l10n-name="learn-more">Dalšne informacije</a>
 addon-detail-private-browsing-allow = Dowóliś
 addon-detail-private-browsing-disallow = Njedowóliś
 # aria-label associated to the private browsing row to help screen readers to announce the group
@@ -468,7 +468,10 @@ available-updates-heading = K dispoziciji stojece aktualizacije
 recent-updates-heading = Nejnowše aktualizacije
 release-notes-loading = Zacytujo se…
 release-notes-error = Pśi zacytowanju wersijowych informacijow jo bóžko zmólka nastała.
+addon-permissions-heading = Pšawa
 addon-permissions-empty2 = Toś to rozšyrjenje se pšawa njepomina.
+addon-permissions-required-label = Trjebny:
+addon-permissions-optional-label = Na žycenje:
 addon-permissions-empty = Toś to rozšyrjenje se pšawa njepomina
 addon-permissions-required = Trjebne pšawa za jědrowu funkcionalnosć:
 addon-permissions-optional = Opcionalne pšawa za pśidanu funkcionalnosć:
@@ -527,8 +530,6 @@ details-notification-hard-blocked-other =
     .message = Toś ten dodank jo dla pśejźenja pśeśiwo pšawidłam Mozilla blokěrowany a jo se znjemóžnił.
 details-notification-unsigned-link = Dalšne informacije
 details-notification-blocked = { $name } jo se dla problemow wěstoty abo stabilnosći znjemóžnił.
-details-notification-blocked2 =
-    .message = { $name } jo se dla problemow wěstoty abo stabilnosći znjemóžnił.
 details-notification-blocked-link2 = Glejśo drobnostki
 details-notification-soft-blocked-extension-disabled =
     .message = Toś to rozšyrjenje jo dla pśejźenja pśeśiwo pšawidłam Mozilla wobgranicowane a jo se znjemóžniło. Móžośo jo zmóžniś, ale to jo snaź riskantne.
@@ -541,8 +542,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Glejśo drobnostki
 details-notification-blocked-link = Dalšne informacije
 details-notification-softblocked = { $name } jo za to znaty, až zawinujo problemy wěstoty abo stabilnosći.
-details-notification-softblocked2 =
-    .message = { $name } jo za to znaty, až zawinujo problemy wěstoty abo stabilnosći.
 details-notification-softblocked-link = Dalšne informacije
 details-notification-gmp-pending = { $name } buźo se skóro instalěrowaś.
 details-notification-gmp-pending2 =
@@ -568,6 +567,10 @@ permissions-data-addon-button = Pšawa a daty
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = Pśez rozšyrjenje { $extensionName } wužyty
+addon-permissions-data-collection-heading = Gromaźenje datow
+addon-permissions-data-collection-empty = Wuwijaŕ groni, až toś to rozšyrjenje gromaźenje datow njetrjeba.
+addon-data-collection-provided = Wót wuwijarja rozšyrjenja pódane informacije
+addon-data-collection-learnmore = Zgóńśo wěcej wó gromaźenju datow
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 

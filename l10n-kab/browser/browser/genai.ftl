@@ -3,16 +3,6 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## Generative AI (GenAI) Settings section
-
-
-## Chatbot prompts
-## Prompts are plain language ‘instructions’ sent to a chatbot.
-## These prompts have been made concise and direct in English because some chatbot providers
-## have character restrictions and being direct reduces the chance for misinterpretation.
-## When localizing, please be concise and direct, but not at the expense of losing meaning.
-
-
 ## Chatbot menu shortcuts
 
 genai-menu-ask-generic =
@@ -20,11 +10,17 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Ssuter { $provider }
+# $provider (string) - name of the provider
+genai-menu-open-provider =
+    .label = Ldi { $provider }
 genai-menu-remove-generic =
     .label = Kkes AI chatbot
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = Kkes { $provider }
+genai-menu-remove-sidebar =
+    .label = Kkes seg ufeggag n yifecka
+genai-menu-new-badge = Amaynut
 genai-input-ask-generic =
     .placeholder = Ssuter deg AI chatbot…
 # $provider (string) - name of the provider
@@ -32,6 +28,10 @@ genai-input-ask-provider =
     .placeholder = Ssuter { $provider }…
 genai-shortcuts-hide =
     .label = Ffer anegzum n chatbot
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = Ssuter { $provider }
+    .accesskey = h
 
 ## Chatbot header
 
@@ -110,6 +110,3 @@ genai-model-optin-optout =
     .label = Sefsex
 genai-model-optin-cancel =
     .label = Sefsex
-
-## Link previews
-

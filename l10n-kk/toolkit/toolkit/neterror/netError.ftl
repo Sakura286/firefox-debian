@@ -12,6 +12,8 @@ neterror-blocked-by-policy-page-title = Бұғатталған бет
 neterror-captive-portal-page-title = Желіге кіру
 neterror-dns-not-found-title = Сервер табылмады
 neterror-malformed-uri-page-title = Жарамсыз URL
+general-body-title = Сақ болыңыз. Бірдеңе дұрыс емес сияқты.
+problem-with-this-site-title = Бұл сайтта мәселе бар сияқты
 
 ## Error page actions
 
@@ -51,6 +53,9 @@ neterror-dns-not-found-hint-header = <strong>Дұрыс адресті енгі�
 neterror-dns-not-found-hint-try-again = Әрекетті кейінірек қайталаңыз
 neterror-dns-not-found-hint-check-network = Желі байланысын тексеріңіз
 neterror-dns-not-found-hint-firewall = { -brand-short-name } үшін интернетке кіруге рұқсаты бар екенін тексеріңіз (сіз байланысқан, бірақ файрволл артында болуыңыз мүмкін)
+neterror-dns-not-found-offline-hint-different-device = Басқа құрылғыда қосылып көріңіз.
+neterror-dns-not-found-offline-hint-modem = Модемді немесе роутерді тексеріңіз.
+neterror-dns-not-found-offline-hint-reconnect = Wi-Fi желісінен ажырап, қайта қосылыңыз.
 
 ## TRR-only specific messages
 ## Variables:
@@ -74,7 +79,6 @@ neterror-dns-not-found-trr-unknown-problem = Күтпеген мәселе.
 ##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
 
 neterror-dns-not-found-native-fallback-reason = { -brand-short-name } біздің сенімді DNS шешушісі арқылы осы сайт адресіне қатысты сұрауыңызды қорғай алмайды. Себебі:
-neterror-dns-not-found-native-fallback-reason2 = { -brand-short-name } біздің қауіпсіз DNS ұсынушысы арқылы осы сайт адресіне қатысты сұрауыңызды қорғай алмайды. Себебі:
 neterror-dns-not-found-native-fallback-heuristic = HTTPS арқылы DNS сіздің желіңізде сөндірілген.
 neterror-dns-not-found-native-fallback-not-confirmed2 = { -brand-short-name } { $trrDomain } доменіне қосыла алмады.
 

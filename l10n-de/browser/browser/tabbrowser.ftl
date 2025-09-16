@@ -162,8 +162,6 @@ tabbrowser-confirm-caretbrowsing-checkbox = Dieses Dialogfenster nicht mehr anze
 
 ## Confirmation dialog for closing all duplicate tabs
 
-tabbrowser-confirm-close-duplicate-tabs-title = Achtung
-tabbrowser-confirm-close-duplicate-tabs-text = Wir lassen den letzten aktiven Tab offen
 tabbrowser-confirm-close-all-duplicate-tabs-title = Doppelte Tabs schließen?
 tabbrowser-confirm-close-all-duplicate-tabs-text =
     Wir schließen doppelte Tabs in diesem Fenster. Der letzte aktive
@@ -224,7 +222,9 @@ tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } - aktuelles Fenster
 
-## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. Defaults to the value
+##                          of tab-group-name-default.
 
 tab-group-editor-title-create = Tab-Gruppe erstellen
 tab-group-editor-title-edit = Tab-Gruppe verwalten
@@ -254,16 +254,14 @@ tab-group-editor-color-selector2-gray = Grau
     .title = Grau
 tab-group-editor-color-selector2-red = Rot
     .title = Rot
-# Variables:
-#  $tabGroupName (String): The name of the tab group. Defaults to the value
-#                          of tab-group-name-default.
 tab-group-description = { $tabGroupName } – Tab-Gruppe
+tab-group-label-tooltip-collapsed = { $tabGroupName } — Eingeklappt
+tab-group-label-tooltip-expanded = { $tabGroupName } — Ausgeklappt
 tab-context-unnamed-group =
     .label = Unbenannte Gruppe
 tab-group-name-default = Unbenannte Gruppe
 
-## Variables:
-##  $tabCount (Number): the number of tabs that are affected by the action.
+##
 
 tab-context-move-tab-to-new-group =
     .label =
@@ -279,6 +277,8 @@ tab-context-move-tab-to-group =
            *[other] Tabs zu Gruppe hinzufügen
         }
     .accesskey = G
+tab-context-move-tab-to-group-saved-groups =
+    .label = Geschlossene Gruppen
 tab-group-editor-action-new-tab =
     .label = Neuer Tab in Gruppe
 tab-group-editor-action-new-window =
@@ -303,6 +303,16 @@ tab-context-ungroup-tab =
            *[other] Aus Gruppen entfernen
         }
     .accesskey = e
+# When a tab group containing the active tab is collapsed, the active tab
+# remains visible. An indicator appears at the end of the group showing the
+# number of remaining tabs that are hidden by the collapsed group,
+# e.g. "+2" for a group with 3 total tabs.
+tab-group-overflow-count = +{ $tabCount }
+tab-group-overflow-count-tooltip =
+    { $tabCount ->
+        [one] { $tabCount } weiterer Tab
+       *[other] { $tabCount } weitere Tabs
+    }
 
 ## Open/saved tab group context menu
 

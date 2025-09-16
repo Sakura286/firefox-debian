@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = Chatbot AI
-menu-view-review-checker =
-    .label = Trình kiểm tra đánh giá
 menu-view-contextual-password-manager =
     .label = Mật khẩu
 sidebar-options-menu-button =
@@ -23,6 +21,11 @@ sidebar-history-date-this-month =
     .heading = { DATETIME($date, dateStyle: "full") }
 sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+sidebar-history-site-localhost =
+    .heading = (tập tin trong máy)
 sidebar-history-delete =
     .title = Xóa khỏi lịch sử
 sidebar-history-clear =
@@ -65,6 +68,7 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Mở rộng thanh lề khi di chuột tới nó
+sidebar-manage-extensions = Quản lý tiện ích
 
 ## Labels for sidebar context menu items
 
@@ -98,6 +102,10 @@ sidebar-context-menu-customize-sidebar =
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Đóng thẻ trên { $deviceName }
+sidebar-context-menu-remove-extension2 =
+    .label = Xoá khỏi { -brand-short-name }
+sidebar-context-menu-unpin-extension =
+    .label = Gỡ khỏi thanh lề
 
 ## Labels for sidebar history context menu items
 
@@ -120,10 +128,10 @@ sidebar-menu-bookmarks-label =
     .label = Dấu trang
 sidebar-menu-customize-label =
     .label = Tùy biến thanh lề
-sidebar-menu-review-checker-label =
-    .label = Trình kiểm tra đánh giá
 sidebar-menu-contextual-password-manager-label =
     .label = Mật khẩu
+sidebar-menu-more-tools-label =
+    .label = Công cụ khác
 
 ## Tooltips for sidebar menu items.
 
@@ -207,3 +215,7 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .tooltiptext = Ẩn thanh lề ({ $shortcut })
     .label = Thanh lề
+# Promotional message displayed in the expanded sidebar state for Vertical Tabs
+# users who do not have any pinned tabs. Indicates that they can drop tabs in
+# this area to pin them.
+sidebar-pins-promo-text = Kéo các tab quan trọng vào đây để giữ chúng trong tầm tay

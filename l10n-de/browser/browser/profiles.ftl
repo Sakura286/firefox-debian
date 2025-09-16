@@ -39,6 +39,14 @@ edit-profile-page-delete-button =
 edit-profile-page-avatar-selector-opener-link = Bearbeiten
 avatar-selector-icon-tab = Symbol
 avatar-selector-custom-tab = Benutzerdefiniert
+avatar-selector-cancel-button =
+    .label = Abbrechen
+avatar-selector-save-button =
+    .label = Speichern
+avatar-selector-upload-file = Datei hochladen
+avatar-selector-drag-file = Oder eine Datei hierher ziehen
+avatar-selector-add-image = Ein Bild hinzufügen
+avatar-selector-crop = Zuschneiden
 edit-profile-page-no-name = Benennen Sie dieses Profil, damit Sie es später leichter finden. Benennen Sie es jederzeit um.
 edit-profile-page-duplicate-name = Profilname wird bereits verwendet. Probieren Sie einen neuen Namen aus.
 edit-profile-page-profile-saved = Gespeichert
@@ -87,6 +95,8 @@ profiles-light-theme = Hell
 profiles-dark-theme = Dunkel
 # The default system theme
 profiles-system-theme = System
+profiles-system-theme-title =
+    .title = System-Theme anwenden
 # This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-marigold-theme-2 = Ringelblumengelb
 # This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
@@ -101,6 +111,38 @@ profiles-ocean-theme-2 = Ozeanblau
 profiles-terracotta-theme-2 = Ziegelrot
 # This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-moss-theme-2 = Moosgrün
+profiles-gray-theme = Grau
+profiles-gray-theme-title =
+    .title = Graues Theme anwenden
+profiles-yellow-theme = Gelb
+profiles-yellow-theme-title =
+    .title = Gelbes Theme anwenden
+profiles-orange-theme = Orange
+profiles-orange-theme-title =
+    .title = Oranges Theme anwenden
+profiles-red-theme = Rot
+profiles-red-theme-title =
+    .title = Rotes Theme anwenden
+profiles-pink-theme = Pink
+profiles-pink-theme-title =
+    .title = Pinkes Theme anwenden
+profiles-purple-theme = Lila
+profiles-purple-theme-title =
+    .title = Lila Theme anwenden
+profiles-violet-theme = Violett
+profiles-violet-theme-title =
+    .title = Violettes Theme anwenden
+profiles-blue-theme = Blau
+profiles-blue-theme-title =
+    .title = Blaues Theme anwenden
+profiles-green-theme = Grün
+profiles-green-theme-title =
+    .title = Grünes Theme anwenden
+profiles-cyan-theme = Cyan
+profiles-cyan-theme-title =
+    .title = Cyan-Theme anwenden
+profiles-custom-theme-title =
+    .title = Benutzerdefiniertes Theme anwenden
 
 ## Alternative text for default profile icons
 
@@ -108,20 +150,109 @@ book-avatar-alt =
     .alt = Buch
 briefcase-avatar-alt =
     .alt = Aktenkoffer
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = Canvas
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-alt =
+    .alt = Handwerk
 flower-avatar-alt =
     .alt = Blume
+folder-avatar-alt =
+    .alt = Ordner
+hammer-avatar-alt =
+    .alt = Hammer
 heart-avatar-alt =
     .alt = Herz
+heart-rate-avatar-alt =
+    .alt = Herzfrequenz
+history-avatar-alt =
+    .alt = Chronik
+leaf-avatar-alt =
+    .alt = Blatt
+lightbulb-avatar-alt =
+    .alt = Glühbirne
+makeup-avatar-alt =
+    .alt = Make-up
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = Nachricht
+musical-note-avatar-alt =
+    .alt = Musiknote
+palette-avatar-alt =
+    .alt = Palette
+paw-print-avatar-alt =
+    .alt = Tatzenabdruck
+plane-avatar-alt =
+    .alt = Flugzeug
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = Geschenk
 shopping-avatar-alt =
     .alt = Einkaufswagen
+soccer-avatar-alt =
+    .alt = Fußball
+sparkle-single-avatar-alt =
+    .alt = Funkeln
 star-avatar-alt =
     .alt = Stern
+video-game-controller-avatar-alt =
+    .alt = Videospiel-Controller
+custom-avatar-alt =
+    .alt = Benutzerdefinierter Avatar
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = Standard-Favicon
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = Diamant
+barbell-avatar-alt =
+    .alt = Hantel
+bike-avatar-alt =
+    .alt = Fahrrad
 
 ## Labels for default avatar icons
 
 book-avatar = Buch
 briefcase-avatar = Aktenkoffer
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = Canvas
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar = Handwerk
+custom-avatar = Benutzerdefinierter Avatar
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = Standard-Favicon
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = Diamant
 flower-avatar = Blume
+folder-avatar = Ordner
+hammer-avatar = Hammer
 heart-avatar = Herz
+heart-rate-avatar = Herzfrequenz
+history-avatar = Chronik
+leaf-avatar = Blatt
+lightbulb-avatar = Glühbirne
+makeup-avatar = Make-up
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = Nachricht
+musical-note-avatar = Musiknote
+palette-avatar = Palette
+paw-print-avatar = Tatzenabdruck
+plane-avatar = Flugzeug
+# Present refers to a gift box, not the current time period
+present-avatar = Geschenk
 shopping-avatar = Einkaufswagen
+soccer-avatar = Fußball
+sparkle-single-avatar = Funkeln
 star-avatar = Stern
+video-game-controller-avatar = Videospiel-Controller
+custom-avatar-crop-back-button =
+    .aria-label = Zurück
+custom-avatar-crop-view =
+    .aria-label = Ansicht zum Zuschneiden der Grafik
+custom-avatar-crop-area =
+    .aria-label = Zuschneidebereich anpassen
+custom-avatar-drag-handle =
+    .aria-label = Größe des Zuschneidebereiches anpassen
+barbell-avatar = Hantel
+bike-avatar = Fahrrad

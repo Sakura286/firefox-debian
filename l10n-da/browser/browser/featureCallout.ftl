@@ -104,6 +104,34 @@ perplexity-callout-primary-label = Spørg Perplexity
 perplexity-callout-secondary-label-1 = Afvis
 perplexity-callout-secondary-label-2 = Forstået
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Adgangskode gemt. Lad os lave en sikkerhedskopi af den.
+fxa-adoption-passwords-subtitle = Beskyt dine adgangskoder ved at kryptere og synkronisere dem med dine andre enheder.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Tilmeld dig
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = Mist ikke alt, hvad du har gemt, når du skifter til Windows 11.
+windows-10-eos-sync-urgency-subtitle-1 = Synkroniser nu for at gøre dine bogmærker, adgangskoder og indstillinger fra { -brand-short-name }  sikre og nemme at gendanne.
+windows-10-eos-sync-urgency-title-2 = Er det på tide at sige farvel til Windows 10? Beskyt dine data, når du skifter.
+windows-10-eos-sync-urgency-subtitle-2 = Selv hvis du ikke bruger { -brand-short-name } dagligt, bør du synkronisere for at gøre dine bogmærker og adgangskoder sikre og tilgængelige.
+windows-10-eos-sync-new-device-title-1 = Undgå at skulle starte forfra på din næste enhed.
+windows-10-eos-sync-new-device-subtitle-1 = Synkroniser for at tage dine bogmærker, adgangskoder og foretrukne indstillinger fra { -brand-short-name } med dig, når du flytter.
+windows-10-eos-sync-new-device-title-2 = Skifter du til en ny enhed? Behold de vigtige ting.
+windows-10-eos-sync-new-device-subtitle-2 = Uanset hvor ofte du bruger { -brand-short-name }, beskytter synkronisering dine bogmærker, adgangskoder og indstillinger.
+windows-10-eos-sync-new-device-primary-label = Synkroniser nu
+windows-10-eos-sync-general-title-1 = Beskyt din tilpassede version af { -brand-short-name }.
+windows-10-eos-sync-general-subtitle-1 = Sikkerhedskopier og synkroniser dine adgangskoder, bogmærker, indstillinger og andre data for at bevare de ting, du behøver.
+windows-10-eos-sync-general-title-2 = Nu er et godt tidspunkt at sikkerhedskopiere dine adgangskoder og bogmærker.
+windows-10-eos-sync-general-subtitle-2 = Synkroniser nu for at beskytte de ting, du har gemt i { -brand-short-name } – og få dem tilbage hvor som helst og når som helst.
+windows-10-eos-sync-tour-title-1 = For mange faneblade? Ryd op med fanebladsgrupper.
+windows-10-eos-sync-tour-subtitle-1 = Træk et faneblade oven på et andet for at oprette en gruppe og holde tingene organiseret.
+windows-10-eos-sync-tour-title-2 = Forbered dig til Windows 11.
+windows-10-eos-sync-tour-subtitle-2 = Synkroniser dine bogmærker, adgangskoder og indstillinger for at sikkerhedskopiere dem, før du skifter.
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Vis titler på faneblade i sidepanelet
@@ -113,7 +141,7 @@ sidebar-button-callout-vertical-tabs = For at se dine faneblade skal du klikke p
 ## Sidebar Vertical Tabs Strings
 
 vertical-tabs-callout-1-title = Har du for mange åbne faneblade?
-vertical-tabs-callout-1-subtitle = Prøv de nye lodrette faneblade for at få et bedre overblik. Folk som har testet funktionen siger, at den har gjort det nemmere for dem at holde styr på sine faneblade.  Skift når som helst.
+vertical-tabs-callout-1-subtitle = Prøv de nye lodrette faneblade for at få et bedre overblik. Folk som har testet funktionen siger, at den har gjort det nemmere for dem at holde styr på deres faneblade.  Skift når som helst.
 vertical-tabs-callout-1-cta-button = Prøv lodrette faneblade
 vertical-tabs-callout-2-cta-button = Prøv nu
 vertical-tabs-callout-2-title = Har du mange åbne faneblade? Prøv lodrette faneblade.
@@ -124,6 +152,17 @@ vertical-tabs-callout-2-subtitle = Denne måde at vise faneblade på gør det ne
 sidebar-pins-callout-title = Har du mistet overblikket over dine vigtigste faneblade?
 sidebar-pins-callout-subtitle = Prøv at fastgøre dem. Så bliver de i toppen af din liste med faneblade. Højreklik på et faneblad, du vil fastgøre, og klik så på Fastgør faneblad.
 sidebar-pins-callout-cta-button = Fastgør faneblad
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Hav vigtige faneblade inden for rækkevidde
+pin-tabs-callout-1-subtitle = Træk et faneblad til starten af fanebladslisten for at fastgøre det. Eller højreklik og vælg Fastgør faneblad.
+pin-tabs-callout-cta-1-button = Fastgør dette faneblad
+pin-tabs-callout-2-title = Fastgør de faneblade, du bruger mest
+pin-tabs-callout-2-subtitle = For at fastgøre et faneblad skal du trække det til starten af fanebladslisten. Eller højreklik og vælg Fastgør faneblad.
+pin-tabs-callout-cta-2-button = Fastgør dette faneblad
+pin-tabs-callout-3-title = Hav vigtige websteder inden for rækkevidde
+pin-tabs-callout-4-title = Fastgør de faneblade, du bruger mest
 
 ## Sidebar Onboarding Strings
 

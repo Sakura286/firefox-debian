@@ -48,9 +48,6 @@ download-cert-view-cert =
     .label = Napohlad
 download-cert-view-text = Certifikat certifikatoweje awtority přepruwować
 
-## Client Authorization Ask dialog
-
-
 ## Client Authentication Ask dialog
 
 client-auth-window =
@@ -92,8 +89,6 @@ client-auth-cert-remember-always =
     .label = Stajnje
 client-auth-cert-remember-temporarily =
     .label = Za tute posedźenje
-client-auth-cert-remember-box =
-    .label = Tutón rozsud sej spomjatkować
 
 ## Set password (p12) dialog
 

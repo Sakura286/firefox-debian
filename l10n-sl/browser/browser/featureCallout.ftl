@@ -104,6 +104,34 @@ perplexity-callout-primary-label = Vprašaj Perplexity
 perplexity-callout-secondary-label-1 = Skrij
 perplexity-callout-secondary-label-2 = Razumem
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Geslo shranjeno. Bi ga varnostno kopirali?
+fxa-adoption-passwords-subtitle = Zaščitite svoja gesla, tako da jih šifrirana sinhronizirate s svojimi drugimi napravami.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Registracija
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = Ne izgubite vsega, kar ste shranili, ko preidete na Windows 11.
+windows-10-eos-sync-urgency-subtitle-1 = Sinhronizirajte zdaj, da bodo vaši zaznamki, gesla in nastavitve v { -brand-short-name(sklon: "dajalnik") } varni in jih boste lahko enostavno obnovili.
+windows-10-eos-sync-urgency-title-2 = Se poslavljate od Windows 10? Obdržite svoje podatke tudi po selitvi.
+windows-10-eos-sync-urgency-subtitle-2 = Tudi če { -brand-short-name(sklon: "rodilnik") } ne uporabljate vsak dan, sinhronizirajte podatke, da bodo zaznamki in gesla varni in vedno dostopni.
+windows-10-eos-sync-new-device-title-1 = Naj vam na novi napravi ne bo treba začeti znova.
+windows-10-eos-sync-new-device-subtitle-1 = Sinhronizirajte, da boste svoje zaznamke, gesla in nastavitve v { -brand-short-name(sklon: "dajalnik") } lahko vzeli s seboj, ko boste prešli na drugo napravo.
+windows-10-eos-sync-new-device-title-2 = Prehajate na novo napravo? Ne izgubite tistega, kar je pomembno.
+windows-10-eos-sync-new-device-subtitle-2 = Ne glede na to, kako pogosto uporabljate { -brand-short-name }, sinhronizacija ščiti vaše zaznamke, gesla in nastavitve.
+windows-10-eos-sync-new-device-primary-label = Sinhroniziraj zdaj
+windows-10-eos-sync-general-title-1 = Zaščitite { -brand-short-name }, ki ste si ga prilastili.
+windows-10-eos-sync-general-subtitle-1 = Varnostno kopirajte in sinhronizirajte gesla, zaznamke, nastavitve in druge podatke, da ohranite tisto, na kar se zanašate.
+windows-10-eos-sync-general-title-2 = Zdaj je pravi čas, da varnostno kopirate gesla in zaznamke.
+windows-10-eos-sync-general-subtitle-2 = Sinhronizirajte zdaj, da zaščitite stvari, ki jih zaupate { -brand-short-name(sklon: "rodilnik") } – in jih pridobite nazaj kjerkoli in kadarkoli.
+windows-10-eos-sync-tour-title-1 = Preveč zavihkov? Uredite jih s skupinami zavihkov.
+windows-10-eos-sync-tour-subtitle-1 = Povlecite en zavihek na drugega, da ustvarite skupino in ohranite red.
+windows-10-eos-sync-tour-title-2 = Bodite organizirani za Windows 11.
+windows-10-eos-sync-tour-subtitle-2 = Sinhronizirajte zaznamke, gesla in nastavitve, da jih varnostno kopirate pred prehodom.
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = V stranski vrstici prikaži naslove zavihkov
@@ -124,6 +152,17 @@ vertical-tabs-callout-2-subtitle = Ta postavitev olajša hitro pregledovanje sez
 sidebar-pins-callout-title = Izgubljate pregled nad pomembnimi zavihki?
 sidebar-pins-callout-subtitle = Poskusite jih pripeti na začetek seznama zavihkov. Z desno miškino tipko kliknite zavihek, ki ga želite pripeti, in izberite Pripni zavihek.
 sidebar-pins-callout-cta-button = Pripni zavihek
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Imejte pomembne zavihke na dosegu roke
+pin-tabs-callout-1-subtitle = Povlecite zavihek na začetek vrstice z zavihki, da ga pripnete. Lahko ga tudi kliknete z desno miškino tipko in izberete Pripni zavihek.
+pin-tabs-callout-cta-1-button = Pripni ta zavihek
+pin-tabs-callout-2-title = Pripnite zavihke, ki jih največ obiskujete
+pin-tabs-callout-2-subtitle = Katerikoli zavihek lahko pripnete tako, da ga povlečete na začetek vrstice z zavihki. Lahko ga tudi kliknete z desno miškino tipko in izberete Pripni zavihek.
+pin-tabs-callout-cta-2-button = Pripni ta zavihek
+pin-tabs-callout-3-title = Imejte pomembne strani na dosegu roke
+pin-tabs-callout-4-title = Pripnite strani, ki jih največ obiskujete
 
 ## Sidebar Onboarding Strings
 

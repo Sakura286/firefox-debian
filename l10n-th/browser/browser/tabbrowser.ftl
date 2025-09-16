@@ -134,8 +134,6 @@ tabbrowser-confirm-caretbrowsing-checkbox = ไม่ต้องแสดงก
 
 ## Confirmation dialog for closing all duplicate tabs
 
-tabbrowser-confirm-close-duplicate-tabs-title = ระวัง
-tabbrowser-confirm-close-duplicate-tabs-text = เราจะยังคงเปิดแท็บที่ใช้งานล่าสุดทิ้งไว้
 tabbrowser-confirm-close-all-duplicate-tabs-title = ปิดแท็บที่ซ้ำกันหรือไม่?
 tabbrowser-confirm-close-all-duplicate-tabs-text =
     เราจะปิดแท็บที่ซ้ำกันในหน้าต่างนี้ แท็บที่ใช้งานล่าสุด
@@ -196,7 +194,9 @@ tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — หน้าต่างปัจจุบัน
 
-## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. Defaults to the value
+##                          of tab-group-name-default.
 
 tab-group-editor-title-create = สร้างกลุ่มแท็บ
 tab-group-editor-title-edit = จัดการกลุ่มแท็บ
@@ -226,16 +226,14 @@ tab-group-editor-color-selector2-gray = สีเทา
     .title = สีเทา
 tab-group-editor-color-selector2-red = สีแดง
     .title = สีแดง
-# Variables:
-#  $tabGroupName (String): The name of the tab group. Defaults to the value
-#                          of tab-group-name-default.
 tab-group-description = { $tabGroupName } — กลุ่มแท็บ
+tab-group-label-tooltip-collapsed = { $tabGroupName } — ยุบอยู่
+tab-group-label-tooltip-expanded = { $tabGroupName } — ขยายอยู่
 tab-context-unnamed-group =
     .label = กลุ่มที่ไม่มีชื่อ
 tab-group-name-default = กลุ่มที่ไม่มีชื่อ
 
-## Variables:
-##  $tabCount (Number): the number of tabs that are affected by the action.
+##
 
 tab-context-move-tab-to-new-group =
     .label =
@@ -251,6 +249,8 @@ tab-context-move-tab-to-group =
            *[other] เพิ่มแท็บไปยังกลุ่ม
         }
     .accesskey = ก
+tab-context-move-tab-to-group-saved-groups =
+    .label = กลุ่มที่ปิดแล้ว
 tab-group-editor-action-new-tab =
     .label = แท็บใหม่ในกลุ่ม
 tab-group-editor-action-new-window =
@@ -275,6 +275,16 @@ tab-context-ungroup-tab =
            *[other] เอาออกจากกลุ่ม
         }
     .accesskey = อ
+# When a tab group containing the active tab is collapsed, the active tab
+# remains visible. An indicator appears at the end of the group showing the
+# number of remaining tabs that are hidden by the collapsed group,
+# e.g. "+2" for a group with 3 total tabs.
+tab-group-overflow-count = +{ $tabCount }
+tab-group-overflow-count-tooltip =
+    { $tabCount ->
+        [one] อีก { $tabCount } แท็บ
+       *[other] อีก { $tabCount } แท็บ
+    }
 
 ## Open/saved tab group context menu
 

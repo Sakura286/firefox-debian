@@ -21,9 +21,6 @@ cert-error-trust-symantec = Les certificats émis par GeoTrust, RapidSSL, Symant
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-trust-certificate-transparency = { -brand-short-name } ne fait pas confiance à { $hostname }, car il n’a pas pu prouver qu’il répond aux exigences de transparence des certificats publics.
-# Variables:
-#   $hostname (string) - Hostname of the website with cert error.
-cert-error-revoked = Les sites web justifient leur identité par des certificats. { -brand-short-name } ne fait pas confiance à { $hostname }, car il utilise un certificat qui a été révoqué.
 cert-error-untrusted-default = Le certificat ne provient pas d’une source sûre.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -167,6 +164,7 @@ redirectLoop-title = La page n’est pas redirigée correctement
 unknownSocketType-title = Réponse inattendue du serveur
 nssFailure2-title = Échec de la connexion sécurisée
 csp-xfo-error-title = { -brand-short-name } ne peut pas ouvrir cette page
+corruptedContentErrorv2-title = Erreur due à un contenu corrompu
 corruptedContentError-title = Erreur due à un contenu corrompu
 sslv3Used-title = Impossible d’établir une connexion sécurisée
 inadequateSecurityError-title = La connexion n’est pas sécurisée

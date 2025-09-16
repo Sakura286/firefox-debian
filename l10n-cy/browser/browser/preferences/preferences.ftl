@@ -4,9 +4,6 @@
 
 do-not-track-description = Anfon neges “Dim Tracio” at wefannau nad ydych am gael eich tracio
 do-not-track-removal = Nid ydym bellach yn cefnogi'r signal “Peidiwch â Thracio”.
-do-not-track-description2 =
-    .label = Anfon  cais “Peidio Tracio” i wefannau
-    .accesskey = P
 do-not-track-learn-more = Darllen rhagor
 do-not-track-option-default-content-blocking-known =
     .label = Dim ond pan mae { -brand-short-name } wedi ei osod i rwystro tracwyr hysbys.
@@ -16,6 +13,8 @@ global-privacy-control-description =
     .label = Dweud wrth wefannau i beidio â gwerthu neu rannu fy nata
     .accesskey = g
 non-technical-privacy-header = Dewisiadau Preifatrwydd Gwefan
+non-technical-privacy-label =
+    .aria-label = { non-technical-privacy-header }
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -71,6 +70,8 @@ focus-search =
     .key = f
 close-button =
     .aria-label = Cau
+do-not-track-removal2 =
+    .label = Dydyn ni ddim bellach yn cefnogi'r signal “Peidiwch â Thracio”.
 
 ## Browser Restart Dialog
 
@@ -280,10 +281,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = Mae eich dewisiadau lliw yn drech nag gwedd gwefan. <a data-l10n-name="colors-link">Rheoli lliwiau</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = Mae eich dewisiadau lliw yn drech nag gwedd gwefan.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Rheoli themâu { -brand-short-name } yn <a data-l10n-name="themes-link">Estyniadau a Themâu</a>
@@ -1288,8 +1285,28 @@ content-blocking-etp-standard-tcp-rollout-description = Mae Diogelwch Cwcis Llwy
 content-blocking-etp-standard-tcp-rollout-learn-more = Darllen rhagor
 content-blocking-etp-standard-tcp-title = Yn cynnwys Diogelwch Cwcis Llwyr, ein nodwedd preifatrwydd mwyaf pwerus erioed
 content-blocking-warning-title = Rhybudd!
+content-blocking-and-isolating-etp-warning-description-3 = Gall y gosodiad hwn achosi i rai gwefannau beidio â dangos cynnwys neu swyddogaeth yn gywir. Rydym yn darparu eithriadau dewisol ar gyfer gwefannau rydym yn gwybod y gall eich ffurfweddid effeithio arnyn nhw. Er mwyn lleihau'r siawns o wefannau sydd wedi torri, caniatewch yr eithriadau i'r tracwyr hyn. Os yw gwefan yn ymddangos ei fod wedi torri, gallwch ddiffodd y diogelu rhag tracio'r wefan honno i lwytho'r holl gynnwys ac adrodd am y mater fel y gallwn helpu i'w drwsio i bawb.
+content-blocking-warning-title-2 = Efallai y bydd rhai gwefannau'n torri diogelwch tracio llym
+# “Fix site issues” references the string content-blocking-exceptions-subheader
+content-blocking-and-isolating-etp-warning-description-4 = Mae { -brand-short-name } yn argymell defnyddio'r gosodiadau “Datrys problemau gwefan” i leihau nodweddion a chynnwys gwefan sydd wedi torri. Os yw gwefan yn ymddangos ei fod wedi torri, ceisiwch ddiffodd diogelwch rhag tracio er mwyn i'r wefan honno lwytho'r holl gynnwys.
 content-blocking-and-isolating-etp-warning-description-2 = Gall y gosodiad hwn beri i rai gwefannau beidio a dangos cynnwys na gweithio'n iawn. Os yw gwefan yn ymddangos wedi torri, efallai yr hoffech chi ddiffodd diogelu rhag tracio i'r wefan honno lwytho'r holl gynnwys.
 content-blocking-warning-learn-how = Sut mae gwneud
+content-blocking-baseline-exceptions =
+    .label = Caniatáu i { -brand-short-name } osod yn awtomatig yr eithriadau sydd eu hangen er mwyn osgoi chwaliadau mawr i'r wefan.
+content-blocking-baseline-exceptions-2 =
+    .label = Yn helpu i lwytho gwefannau a nodweddion trwy ddadrwystro dim ond elfennau hanfodol sy'n gallu cynnwys tracwyr. Mae'n datrys y problemau mwyaf cyffredin.
+content-blocking-convenience-exceptions =
+    .label = Hefyd, gosod eithriadau'n awtomatig sydd dim ond eu hangen i drwsio mân faterion a sicrhau bod nodweddion cyfleustra ar gael.
+# This option to fix minor site issues must be used with the option to fix major site issues (string content-blocking-baseline-exceptions-2)
+content-blocking-convenience-exceptions-2 =
+    .label = Mae'n adfer pethau fel fideos mewn erthygl neu adrannau sylwadau trwy ddadrwystro elfennau sy'n gallu cynnwys tracwyr. Gall hyn leihau problemau gwefan ond mae'n cynnig llai o ddiogelwch. Rhaid ei ddefnyddio gyda datrysiadau ar gyfer materion mawr.
+content-blocking-baseline-label = Datrys problemau mawr gwefan (argymell)
+content-blocking-convenience-label = Datrys problemau bach gwefan (argymell)
+content-blocking-exceptions-subheader = Datrys problemau gwefan
+content-blocking-baseline-uncheck-warning-dialog-title = Ydych chi'n siŵr eich bod am ddiffodd datrysiadau?
+content-blocking-baseline-uncheck-warning-dialog-body = Mae'r gosodiad hwn yn helpu i ddatrys y problemau gwefannau mwyaf cyffredin. Os byddwch yn ei ddiffodd, efallai na fydd rhai gwefannau'n gweithio, ac ni fydd { -brand-short-name } yn gallu helpu i ddatrys y problemau hynny.
+content-blocking-baseline-uncheck-warning-dialog-ok-button = Diffodd datrysiadau
+content-blocking-baseline-uncheck-warning-dialog-cancel-button = Cadw datrysiadau ymlaen
 content-blocking-reload-description = Bydd angen ail lwytho'ch tabiau i osod y newidiadau hyn.
 content-blocking-reload-tabs-button =
     .label = Ail lwytho Pob Tab
@@ -1344,6 +1361,14 @@ permissions-location = Lleoliad
 permissions-location-settings =
     .label = Gosodiadau…
     .accesskey = d
+permissions-localhost = Apiau a gwasanaethau dyfais
+permissions-localhost-settings =
+    .label = Gosodiadau…
+    .accesskey = G
+permissions-local-network = Dyfeisiau Rhwydwaith Lleol
+permissions-local-network-settings =
+    .label = Gosodiadau…
+    .accesskey = G
 permissions-xr = Rhithrealaeth
 permissions-xr-settings =
     .label = Gosodiadau…
@@ -1437,8 +1462,6 @@ addon-recommendations-link = Darllen rhagor
 # or builds with no Telemetry support available.
 collection-health-report-disabled = Mae adrodd ar ddata wedi ei analluogi ar gyfer ffurfweddiad yr adeiledd hwn
 collection-backlogged-crash-reports-with-link = Caniatáu i { -brand-short-name } anfon adroddiadau chwalu sydd wedi'u crynhoi ar eich rhan <a data-l10n-name="crash-reports-link">Darllen rhagor</a>
-    .accesskey = C
-collection-backlogged-crash-reports = Caniatáu i { -brand-short-name } anfon adroddiadau chwalu sydd wedi'u crynhoi ar eich rhan
     .accesskey = C
 privacy-segmentation-section-header = Nodweddion newydd sy'n gwella eich pori
 privacy-segmentation-section-description = Pan fyddwn yn cynnig nodweddion sy'n defnyddio'ch data i roi profiad mwy personol i chi:

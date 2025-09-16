@@ -21,9 +21,6 @@ cert-error-trust-symantec = Sikkerhedscertifikater udstedt af GeoTrust, RapidSSL
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-trust-certificate-transparency = { -brand-short-name } stoler ikke på { $hostname }, fordi den ikke kan bevise at den overholder kravene til gennemsigtighed for offentlige certifikater.
-# Variables:
-#   $hostname (string) - Hostname of the website with cert error.
-cert-error-revoked = Websteder bekræfter deres identitet ved hjælp af sikkerhedscertifikater. { -brand-short-name } stoler ikke på { $hostname }, fordi webstedet bruger et certifikat, der er blevet tilbagekaldt.
 cert-error-untrusted-default = Certifikatet stammer ikke fra en kilde, der er tillid til.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -167,6 +164,7 @@ redirectLoop-title = Denne side viderestiller ikke forespørgslen korrekt
 unknownSocketType-title = Uventet svar fra server
 nssFailure2-title = Sikker forbindelse mislykkedes
 csp-xfo-error-title = { -brand-short-name } kan ikke åbne denne side
+corruptedContentErrorv2-title = Fejlbehæftet indhold
 corruptedContentError-title = Fejlbehæftet indhold
 sslv3Used-title = Kan ikke oprette sikker forbindelse
 inadequateSecurityError-title = Din forbindelse er ikke sikker

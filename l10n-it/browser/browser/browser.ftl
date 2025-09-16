@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,19 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — Navigazione anonima
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Navigazione anonima
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — Navigazione anonima
+       *[other] { -brand-full-name } Navigazione anonima
+    }
+# This is only used on macOS; on other OSes we use the full private window
+# title (so including the brand name) as a suffix
+browser-main-private-suffix-for-content = Navigazione anonima
 
 ##
 
@@ -141,6 +146,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = Apri il pannello dei messaggi
 urlbar-geolocation-notification-anchor =
     .tooltiptext = Apri il pannello con l’indirizzo della richiesta
+urlbar-localhost-notification-anchor =
+    .tooltiptext = Gestisci l’accesso ai dispositivi locali per questo sito
+urlbar-local-network-notification-anchor =
+    .tooltiptext = Gestisci la condivisione dell’accesso alla rete locale con questo sito
 urlbar-xr-notification-anchor =
     .tooltiptext = Apri il pannello dei permessi per la realtà virtuale
 urlbar-storage-access-anchor =
@@ -207,6 +216,9 @@ urlbar-result-menu-show-less-frequently =
     .label = Mostra meno frequentemente
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = Non mostrare suggerimenti sul meteo
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Apri menu
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Grazie per il tuo feedback
@@ -238,6 +250,10 @@ urlbar-search-mode-actions = Azioni
 
 urlbar-geolocation-blocked =
     .tooltiptext = Il rilevamento della posizione è bloccato per questo sito web.
+urlbar-localhost-blocked =
+    .tooltiptext = Le connessioni ai dispositivi locali sono bloccate per questo sito web.
+urlbar-local-network-blocked =
+    .tooltiptext = Le connessioni alla rete locale sono bloccate per questo sito web.
 urlbar-xr-blocked =
     .tooltiptext = L’accesso ai dispositivi per realtà virtuale è bloccato per questo sito web.
 urlbar-web-notifications-blocked =
@@ -251,15 +267,15 @@ urlbar-screen-blocked =
 urlbar-persistent-storage-blocked =
     .tooltiptext = Il salvataggio dati nell’archivio permanente è bloccato per questo sito web.
 urlbar-popup-blocked =
-    .tooltiptext = Sono state bloccate delle finestre pop-up per questo sito web web.
+    .tooltiptext = Le finestre pop-up sono bloccate per questo sito web.
 urlbar-autoplay-media-blocked =
-    .tooltiptext = È stata bloccata la riproduzione automatica di contenuti sonori per questo sito web.
+    .tooltiptext = La riproduzione automatica di contenuti sonori è bloccata per questo sito web.
 urlbar-canvas-blocked =
-    .tooltiptext = È stato bloccato l’accesso ai dati dei canvas per questo sito web.
+    .tooltiptext = L’accesso ai dati dei canvas è bloccato per questo sito web.
 urlbar-midi-blocked =
-    .tooltiptext = È stato bloccato l’accesso alle funzioni MIDI per questo sito web.
+    .tooltiptext = L’accesso alle funzioni MIDI è bloccato per questo sito web.
 urlbar-install-blocked =
-    .tooltiptext = È stata bloccata l’installazione di componenti aggiuntivi per questo sito.
+    .tooltiptext = L’installazione di componenti aggiuntivi è bloccata per questo sito.
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the edit bookmark command.
 urlbar-star-edit-bookmark =
@@ -363,6 +379,7 @@ quickactions-downloads2 = Mostra download
 quickactions-cmd-downloads = download
 # Opens about:addons page in the extensions section
 quickactions-extensions = Gestisci estensioni
+quickactions-cmd-extensions2 = estensioni, componenti aggiuntivi
 quickactions-cmd-extensions = estensioni
 # Opens Firefox View
 quickactions-firefoxview = Apri { -firefoxview-brand-name }
@@ -389,7 +406,6 @@ quickactions-cmd-print = stampa
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Salva pagina come PDF
 quickactions-cmd-savepdf2 = pdf, salva pagina
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Apri finestra anonima
 quickactions-cmd-private = navigazione anonima, incognito
@@ -410,6 +426,10 @@ quickactions-cmd-settings2 = impostazioni, preferenze, opzioni, gestisci
 quickactions-cmd-settings = impostazioni, preferenze, opzioni
 # Opens about:addons page in the themes section
 quickactions-themes = Gestisci temi
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-themes2 = temi, componenti aggiuntivi
 quickactions-cmd-themes = temi
 # Opens a SUMO article explaining how to update the browser
 quickactions-update = Aggiorna { -brand-short-name }
@@ -611,6 +631,10 @@ urlbar-search-mode-indicator-close =
 # engine is unknown.
 urlbar-placeholder =
     .placeholder = Cerca o inserisci un indirizzo
+# This placeholder is used when not in search mode and searching in the urlbar
+# is disabled via the keyword.enabled pref.
+urlbar-placeholder-keyword-disabled =
+    .placeholder = Inserisci un indirizzo
 # This placeholder is used in search mode with search engines that search the
 # entire web.
 # Variables
@@ -781,6 +805,72 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · Sponsorizzato
 
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = Ottieni informazioni sui mercati azionari direttamente nella barra di ricerca
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = Mostra gli aggiornamenti sui mercati e altro ancora dai nostri partner quando condividi i dati relativi ai termini di ricerca con { -vendor-short-name }. <a data-l10n-name="learn-more-link">Ulteriori informazioni</a>
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Mostra suggerimenti
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Non adesso
+urlbar-result-realtime-opt-in-dismiss = Chiudi
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = Non mostrare questi suggerimenti
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = Non mostrare suggerimenti sui mercati
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = Grazie per il tuo feedback. I suggerimenti sui mercati non verranno più visualizzati.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = Grazie per il tuo feedback. Questi suggerimenti non verranno più visualizzati.
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown =
+    { $daysUntilStart ->
+        [one] { $name } · Tra { $daysUntilStart } giorno
+       *[other] { $name } · Tra { $daysUntilStart } giorni
+    }
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range =
+    { $daysUntilStart ->
+        [one] { $name } · Inizia tra { $daysUntilStart } giorno
+       *[other] { $name } · Inizia tra { $daysUntilStart } giorni
+    }
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing =
+    { $daysUntilEnd ->
+        [one] { $name } · Termina tra { $daysUntilEnd } giorno
+       *[other] { $name } · Termina tra { $daysUntilEnd } giorni
+    }
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · Oggi
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · Termina oggi
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -807,11 +897,15 @@ urlbar-searchmode-actions =
     .label = Azioni
 urlbar-searchmode-exit-button =
     .tooltiptext = Chiudi
+urlbar-searchmode-default =
+    .tooltiptext = Motore di ricerca predefinito
 # Label shown on the top of Searchmode Switcher popup. After this label, the
 # available search engines will be listed.
 urlbar-searchmode-popup-description = Adesso cerca con:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Impostazioni ricerca
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Novità
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1139,6 +1233,10 @@ tabs-toolbar-list-all-tabs =
     .label = Elenco di tutte le schede
     .tooltiptext = Elenco di tutte le schede
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = Trascina qui una scheda per appuntarla
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
@@ -1236,6 +1334,7 @@ firefox-relay-offer-why-to-use-relay = I nostri alias di posta elettronica, sicu
 #  $useremail (String): user email that will receive messages
 firefox-relay-offer-what-relay-provides = Tutte le email inviate al tuo alias verranno inoltrate a <strong>{ $useremail }</strong> (a meno che tu non decida di bloccarle).
 firefox-relay-offer-legal-notice = Facendo clic su “Utilizza alias di posta elettronica” accetti le <label data-l10n-name="tos-url">condizioni di utilizzo del servizio</label> e l’<label data-l10n-name="privacy-url">informativa sulla privacy</label>.
+firefox-relay-offer-legal-notice-1 = Registrandoti e creando un alias di posta elettronica accetti le <label data-l10n-name="tos-url">condizioni di utilizzo del servizio</label> e l’<label data-l10n-name="privacy-url">informativa sulla privacy</label>.
 
 ## Add-on Pop-up Notifications
 
@@ -1306,5 +1405,115 @@ file-picker-crashed-show-in-folder =
 ## Onboarding Finish Setup checklist
 
 onboarding-checklist-button-label = Completa la configurazione
-onboarding-finish-setup-button-label =
-    .label = Completa la configurazione
+onboarding-aw-finish-setup-button =
+    .label = Completa configurazione
+    .tooltiptext = Completa la configurazione di { -brand-short-name }
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = La protezione antitracciamento avanzata è attiva
+trustpanel-etp-label-disabled = La protezione antitracciamento avanzata è disattivata
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = Protezione antitracciamento avanzata: attiva per { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = Protezione antitracciamento avanzata: disattivata per { $host }
+trustpanel-etp-description-enabled = Se qualcosa non funziona su questo sito, prova a disattivare le protezioni.
+trustpanel-etp-description-disabled = { -brand-product-name } ritiene che le aziende dovrebbero seguirti di meno. Blocchiamo il maggior numero possibile di elementi traccianti quando attivi le protezioni.
+trustpanel-connection-label-secure = Connessione sicura
+trustpanel-connection-label-insecure = Connessione non sicura
+trustpanel-header-enabled = { -brand-product-name } è in allerta
+trustpanel-description-enabled = Sei protetto. Se rileviamo qualcosa, te lo faremo sapere
+trustpanel-header-disabled = Hai disattivato le protezioni
+trustpanel-description-disabled = { -brand-product-name } è fuori servizio. Ti consigliamo di riattivare le protezioni.
+trustpanel-clear-cookies-button = Elimina cookie e dati dei siti web
+trustpanel-privacy-link = Impostazioni per la privacy
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = Elimina cookie e dati dei siti web per { $host }
+trustpanel-clear-cookies-description = La rimozione di cookie e dati dei siti web potrebbe disconnetterti dai siti o svuotare eventuali carrelli in sospeso.
+trustpanel-clear-cookies-subview-button-clear = Elimina
+trustpanel-clear-cookies-subview-button-cancel = Annulla
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = Protezioni per la connessione a { $host }
+trustpanel-connection-secure = La connessione con questo sito è sicura.
+trustpanel-connection-not-secure = La connessione con questo sito non è sicura.
+trustpanel-siteinformation-morelink = Ulteriori informazioni sul sito
+trustpanel-blocker-see-all = Mostra tutti
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = Protezioni antitracciamento per { $host }
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header =
+    { $count ->
+        [one] <span>{ $count }</span> elemento tracciante bloccato su questo sito
+       *[other] <span>{ $count }</span> elementi traccianti bloccati su questo sito
+    }
+trustpanel-blocker-description = { -brand-product-name } ritiene che le aziende dovrebbero seguirti di meno. Per questo motivo ne blocchiamo il maggior numero possibile.
+trustpanel-blocked-header = { -brand-product-name } ha bloccato questi elementi per proteggerti:
+trustpanel-tracking-header = { -brand-product-name } ha consentito questi elementi per evitare malfunzionamenti nei siti:
+trustpanel-tracking-description = Senza elementi traccianti, alcuni pulsanti, moduli e campi di accesso potrebbero non funzionare.
+trustpanel-insecure-section-header = La connessione non è sicura
+trustpanel-insecure-description = I dati che stai inviando a questo sito non sono crittati. Potrebbero venire visualizzati, rubati o alterati.
+trustpanel-list-label-tracking-cookies =
+    { $count ->
+        [one] { $count } cookie tracciante intersito
+       *[other] { $count } cookie traccianti intersito
+    }
+trustpanel-list-label-tracking-content = Contenuti traccianti
+trustpanel-list-label-fingerprinter = { $count } fingerprinter
+trustpanel-list-label-social-tracking =
+    { $count ->
+        [one] { $count } tracciante dei social media
+       *[other] { $count } traccianti dei social media
+    }
+trustpanel-list-label-cryptominer = { $count } cryptominer
+trustpanel-social-tracking-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } ha bloccato { $count } tracciante dei social media
+       *[other] { -brand-product-name } ha bloccato { $count } traccianti dei social media
+    }
+trustpanel-social-tracking-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } ha consentito { $count } tracciante dei social media
+       *[other] { -brand-product-name } ha consentito { $count } traccianti dei social media
+    }
+trustpanel-social-tracking-tab-list-header = Questi siti stanno cercando di tracciarti:
+trustpanel-tracking-cookies-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } ha bloccato { $count } cookie tracciante intersito
+       *[other] { -brand-product-name } ha bloccato { $count } cookie traccianti intersito
+    }
+trustpanel-tracking-cookies-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } ha consentito { $count } cookie tracciante intersito
+       *[other] { -brand-product-name } ha consentito { $count } cookie traccianti intersito
+    }
+trustpanel-tracking-cookies-tab-list-header = Questi siti stanno cercando di tracciarti:
+trustpanel-tracking-content-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } ha bloccato { $count } elemento tracciante
+       *[other] { -brand-product-name } ha bloccato { $count } elementi traccianti
+    }
+trustpanel-tracking-content-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } ha consentito { $count } elemento tracciante
+       *[other] { -brand-product-name } ha consentito { $count } elementi traccianti
+    }
+trustpanel-tracking-content-tab-list-header = Questi siti stanno cercando di tracciarti:
+trustpanel-fingerprinter-blocking-tab-header = { -brand-product-name } ha bloccato { $count } fingerprinter
+trustpanel-fingerprinter-not-blocking-tab-header = { -brand-product-name } ha consentito { $count } fingerprinter
+trustpanel-fingerprinter-list-header = Questi siti stanno cercando di acquisire il fingerprint:
+trustpanel-cryptominer-blocking-tab-header = { -brand-product-name } ha bloccato { $count } cryptominer
+trustpanel-cryptominer-not-blocking-tab-header = { -brand-product-name } ha consentito { $count } cryptominer
+trustpanel-cryptominer-tab-list-header = Questi siti stanno tentando di effettuare cryptomining:

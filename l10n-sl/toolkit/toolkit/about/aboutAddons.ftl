@@ -473,7 +473,10 @@ available-updates-heading = Razpoložljive posodobitve
 recent-updates-heading = Nedavne posodobitve
 release-notes-loading = Nalaganje …
 release-notes-error = Pri nalaganju opomb k izdaji je prišlo do napake.
+addon-permissions-heading = Dovoljenja
 addon-permissions-empty2 = Ta razširitev ne zahteva nobenih dovoljenj.
+addon-permissions-required-label = Zahtevana:
+addon-permissions-optional-label = Izbirna:
 addon-permissions-empty = Ta razširitev ne zahteva nobenih dovoljenj
 addon-permissions-required = Zahtevana dovoljenja za osnovno delovanje:
 addon-permissions-optional = Izbirna dovoljenja za dodatno delovanje:
@@ -532,8 +535,6 @@ details-notification-hard-blocked-other =
     .message = Ta dodatek je blokiran zaradi kršenja Mozillinih pravilnikov, zato je bil onemogočen.
 details-notification-unsigned-link = Več informacij
 details-notification-blocked = Dodatek { $name } je onemogočen zaradi večje varnosti in zanesljivosti.
-details-notification-blocked2 =
-    .message = Dodatek { $name } je onemogočen zaradi večje varnosti in zanesljivosti.
 details-notification-blocked-link2 = Podrobnosti
 details-notification-soft-blocked-extension-disabled =
     .message = Ta razširitev je omejena zaradi kršenja Mozillinih pravilnikov, zato je bila onemogočena. Lahko jo omogočite, vendar je to morda nevarno.
@@ -546,8 +547,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Podrobnosti
 details-notification-blocked-link = Več informacij
 details-notification-softblocked = Dodatek { $name } lahko ogroža varno in zanesljivo delovanje.
-details-notification-softblocked2 =
-    .message = Dodatek { $name } lahko ogroža varno in zanesljivo delovanje.
 details-notification-softblocked-link = Več informacij
 details-notification-gmp-pending = { $name } bo kmalu nameščen.
 details-notification-gmp-pending2 =
@@ -573,6 +572,10 @@ permissions-data-addon-button = Dovoljenja in podatki
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = Uporablja razširitev { $extensionName }
+addon-permissions-data-collection-heading = Zbiranje podatkov
+addon-permissions-data-collection-empty = Razvijalec pravi, da ta razširitev ne zahteva zbiranja podatkov.
+addon-data-collection-provided = Navedel razvijalec razširitve
+addon-data-collection-learnmore = Več o zbiranju podatkov
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 

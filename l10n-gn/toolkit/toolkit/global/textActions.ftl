@@ -28,11 +28,6 @@ text-action-copy-shortcut =
 text-action-copy-clean-link =
     .label = Emonguatia juajuha ipotĩva
     .accesskey = n
-# This command copies the link, removing additional
-# query parameters used to track users across sites.
-text-action-strip-on-share =
-    .label = Emonguatia tenda rapykuehoha’ỹre
-    .accesskey = n
 text-action-paste =
     .label = Mboja
     .accesskey = P
@@ -73,6 +68,9 @@ text-action-search-text-box-clear =
     .title = Mopotĩ
 text-action-highlight-selection =
     .label = Embosa’y jeporavopy
+# Comment is a verb. This adds a comment to selected text within the PDF viewer.
+text-action-comment-selection =
+    .label = Je’epyre poravopy
 # "Copy Link to Highlight" creates a permanent 'Text Fragment' link
 # to the current selection, and copies it into the user's clipboard.
 text-action-copy-link-to-highlight =
@@ -82,6 +80,10 @@ text-action-copy-link-to-highlight =
 # and it strips trackers etc.
 text-action-copy-clean-link-to-highlight =
     .label = Emonguatia juajuha potĩ ehechauka hag̃ua
+# If the page has been loaded with a text fragment and text is
+# visibly highlighted, this removes any highlighted sections on the page.
+text-action-remove-highlight =
+    .label = Eipe’a jehechaukaha
 # If the page has been loaded with a text fragment and text is
 # visibly highlighted, this removes any highlighted sections on the page.
 text-action-remove-all-highlights =

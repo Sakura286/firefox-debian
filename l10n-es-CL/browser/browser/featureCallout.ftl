@@ -104,6 +104,34 @@ perplexity-callout-primary-label = Pregúntale a Perplexity
 perplexity-callout-secondary-label-1 = Ocultar
 perplexity-callout-secondary-label-2 = Entendido
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Contraseña guardada. Ahora hagamos una copia de seguridad.
+fxa-adoption-passwords-subtitle = Protege tus contraseñas sincronizándolas con tus dispositivos cifradas.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Registrarse
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = No pierdas todo lo que hayas guardado al migrar a Windows 11.
+windows-10-eos-sync-urgency-subtitle-1 = Sincroniza ahora para mantener tus marcadores, contraseñas y ajustes de { -brand-short-name } seguros y fáciles de restaurar.
+windows-10-eos-sync-urgency-title-2 = ¿Te despides de Windows 10? Protege tus datos al cambiar.
+windows-10-eos-sync-urgency-subtitle-2 = Incluso si no usas { -brand-short-name } a diario, sincroniza para mantener los marcadores y las contraseñas seguros y accesibles.
+windows-10-eos-sync-new-device-title-1 = No te arriesgues a empezar de nuevo en tu próximo dispositivo.
+windows-10-eos-sync-new-device-subtitle-1 = Sincroniza para llevar contigo tus marcadores, contraseñas y configuraciones preferidas de { -brand-short-name } cuando te mudes.
+windows-10-eos-sync-new-device-title-2 = ¿Te cambias de dispositivo? No pierdas lo que importa.
+windows-10-eos-sync-new-device-subtitle-2 = No importa con qué frecuencia uses { -brand-short-name }, la sincronización protege tus marcadores, contraseñas y ajustes.
+windows-10-eos-sync-new-device-primary-label = Sincronizar ahora
+windows-10-eos-sync-general-title-1 = Protege el { -brand-short-name } que has hecho tuyo.
+windows-10-eos-sync-general-subtitle-1 = Realiza copias de seguridad y sincroniza tus contraseñas, marcadores, ajustes y otros datos para preservar aquello que valoras.
+windows-10-eos-sync-general-title-2 = Ahora es un buen momento para hacer una copia de seguridad de tus contraseñas y marcadores.
+windows-10-eos-sync-general-subtitle-2 = Sincroniza ahora para proteger las cosas que confías a { -brand-short-name } y recupéralas en cualquier lugar y momento.
+windows-10-eos-sync-tour-title-1 = ¿Demasiadas pestañas? Ordénalas con grupos de pestañas.
+windows-10-eos-sync-tour-subtitle-1 = Arrastra una pestaña sobre otra para crear un grupo y mantener las cosas organizadas.
+windows-10-eos-sync-tour-title-2 = Organízate para Windows 11.
+windows-10-eos-sync-tour-subtitle-2 = Sincroniza tus marcadores, contraseñas y ajustes para hacer una copia de seguridad de ellos antes de cambiar.
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Mostrar títulos de pestañas en la barra lateral
@@ -124,6 +152,17 @@ vertical-tabs-callout-2-subtitle = Este diseño hace que sea fácil escanear tu 
 sidebar-pins-callout-title = ¿Le estás perdiendo el rastro a tus pestañas importantes?
 sidebar-pins-callout-subtitle = Intenta fijarlas para que se mantengan en la parte superior de la lista de pestañas. Haz clic derecho en la pestaña que desees fijar y luego selecciona Fijar pestaña.
 sidebar-pins-callout-cta-button = Fijar pestaña
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Mantén las pestañas importantes a tu alcance
+pin-tabs-callout-1-subtitle = Arrastra una pestaña al inicio de la barra de pestañas para fijarla. O haz clic derecho y selecciona "Fijar pestaña".
+pin-tabs-callout-cta-1-button = Fijar esta pestaña
+pin-tabs-callout-2-title = Fija las pestañas que visitas con más frecuencia
+pin-tabs-callout-2-subtitle = Para fijar una pestaña, arrástrala al inicio de la barra de pestañas. O haz clic derecho y selecciona "Fijar pestaña".
+pin-tabs-callout-cta-2-button = Fijar esta pestaña
+pin-tabs-callout-3-title = Mantén los sitios importantes a tu alcance
+pin-tabs-callout-4-title = Fija los sitios que visitas con más frecuencia
 
 ## Sidebar Onboarding Strings
 

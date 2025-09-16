@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,16 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — Tunigin tusligt
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Tunigin tusligt
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — Tunigin tusligt
+       *[other] { -brand-full-name } Tunigin tusligt
+    }
 
 ##
 
@@ -205,6 +207,9 @@ urlbar-result-menu-report-inaccurate-location =
     .label = Mmel adig ur nban ara
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = UR d-skanay ara isumar n liḥala n tegnawt
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Ldi umuɣ
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Tanemmirt ɣef tamawt-ik
@@ -387,7 +392,6 @@ quickactions-cmd-print = siggez
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Sekles asebter s PDF
 quickactions-cmd-savepdf2 = pdf, asebter n usekles
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Ldi asfaylu uslig
 quickactions-cmd-private = tunigin tusligt
@@ -612,6 +616,10 @@ urlbar-search-mode-indicator-close =
 # engine is unknown.
 urlbar-placeholder =
     .placeholder = Nadi neɣ sekcem tansa
+# This placeholder is used when not in search mode and searching in the urlbar
+# is disabled via the keyword.enabled pref.
+urlbar-placeholder-keyword-disabled =
+    .placeholder = Sekcem Tansa
 # This placeholder is used in search mode with search engines that search the
 # entire web.
 # Variables
@@ -691,6 +699,8 @@ urlbar-result-action-visit = Rzu
 # Variables
 # $container (String): the name of the target container
 urlbar-result-action-switch-tab-with-container = Uɣal ɣer yiccer · <span>{ $container }</span>
+# Used when the target tab is in a tab group that doesn't have a label.
+urlbar-result-action-tab-group-unnamed = Agraw arussin
 # Allows the user to visit a URL that was previously copied to the clipboard.
 urlbar-result-action-visit-from-clipboard = Rzu seg tecfawt
 # Directs a user to press the Tab key to perform a search with the specified
@@ -720,6 +730,8 @@ urlbar-result-action-copy-to-clipboard = Nɣel
 # Variables
 #  $result (String): the string representation for a formula result
 urlbar-result-action-calculator-result = = { $result }
+# The string returned for an undefined calculator result such as when dividing by 0
+urlbar-result-action-undefined-calculator-result = d arbadu
 # Shows the result of a formula expression being calculated, in scientific notation.
 # The last = sign will be shown as part of the result (e.g. "= 1.0e17").
 # Variables
@@ -737,6 +749,55 @@ urlbar-result-action-calculator-result-3 = = { NUMBER($result, useGrouping: "fal
 # Variables
 #  $result (String): the string representation for a formula result
 urlbar-result-action-calculator-result-decimal = = { NUMBER($result, maximumSignificantDigits: 9) }
+# The title of a weather suggestion in the urlbar. The temperature and unit
+# substring should be inside a <strong> tag. If the temperature and unit are not
+# adjacent in the localization, it's OK to include only the temperature in the
+# tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+#   $region (String) - The name of the city's region or country. Depending on
+#       the user's location in relation to the city, this may be the name or
+#       abbreviation of one of the city's administrative divisions like a
+#       province or state, or it may be the name of the city's country.
+urlbar-result-weather-title = <strong>{ $temperature }°{ $unit }</strong> deg { $city }, { $region }
+# The title of a weather suggestion in the urlbar including a region and
+# country. The temperature and unit substring should be inside a <strong> tag.
+# If the temperature and unit are not adjacent in the localization, it's OK to
+# include only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+#   $region (String) - The name or abbreviation of one of the city's
+#       administrative divisions like a province or state.
+#   $country (String) - The name of the city's country.
+urlbar-result-weather-title-with-country = <strong>{ $temperature }°{ $unit }</strong> deg { $city }, { $region }, { $country }
+# The title of a weather suggestion in the urlbar only including the city. The
+# temperature and unit substring should be inside a <strong> tag. If the
+# temperature and unit are not adjacent in the localization, it's OK to include
+# only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</strong> deg { $city }
+# Shows the name of the provider of weather data in a weather suggestion in the
+# urlbar.
+# Variables:
+#   $provider (String) - The name of the weather-data provider. It will be the
+#       name of a company, organization, or service.
+urlbar-result-weather-provider-sponsored = { $provider } ⋅ S lmendad
+
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Sken isumar
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Mačči tura
+urlbar-result-realtime-opt-in-dismiss = Zgel
 
 ## Strings used for buttons in the urlbar
 
@@ -764,11 +825,15 @@ urlbar-searchmode-actions =
     .label = Tigawin
 urlbar-searchmode-exit-button =
     .tooltiptext = Mdel
+urlbar-searchmode-default =
+    .tooltiptext = Amsedday n unadi amezwer
 # Label shown on the top of Searchmode Switcher popup. After this label, the
 # available search engines will be listed.
 urlbar-searchmode-popup-description = Tikkelt-a, nadi s:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Iɣewwaren n unadi
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Amaynut
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1067,6 +1132,8 @@ navbar-accessible =
     .aria-label = Tunigin
 navbar-downloads =
     .label = Isadaren
+navbar-overflow-2 =
+    .tooltiptext = Ugar n yifecka
 navbar-overflow =
     .tooltiptext = Ugar n yifecka…
 # Variables:
@@ -1177,9 +1244,6 @@ refresh-blocked-allow =
     .label = Sireg
     .accesskey = A
 
-## Firefox Relay integration
-
-
 ## Add-on Pop-up Notifications
 
 popup-notification-addon-install-unsigned =
@@ -1190,6 +1254,11 @@ popup-notification-xpinstall-prompt-block-url = Wali talqayt
 popup-notification-addon-privatebrowsing-checkbox2 =
     .label = Sireg asiɣzef ad yeddu deg usfaylu uslig
     .accesskey = S
+# This string is similar to `webext-perms-description-data-long-technicalAndInteraction`
+# but it is used in the install prompt, and it needs an access key.
+popup-notification-addon-technical-and-interaction-checkbox =
+    .label = Bḍu isefka itiknikanen d yimyigawen s usiɣzef n uneflay
+    .accesskey = B
 
 ## Pop-up warning
 
@@ -1236,3 +1305,24 @@ file-picker-crashed-show-in-folder =
 ## Onboarding Finish Setup checklist
 
 onboarding-checklist-button-label = Fakk asbeddi
+onboarding-aw-finish-setup-button =
+    .label = Fakk asbeddi
+    .tooltiptext = Fakk asbeddi { -brand-short-name }
+
+## The urlbar trust panel
+
+trustpanel-etp-description-enabled = Ma yella wayen ur nteddu ara ɣef usmel-a, εreḍ ad tsenseḍ ammesten.
+trustpanel-connection-label-secure = Taɣellist n tuqqna
+trustpanel-connection-label-insecure = Tuqqna taraɣelsant
+trustpanel-header-disabled = Tsenseḍ ammesten
+trustpanel-clear-cookies-button = Sfeḍ inagan n tuqna akked isefka n usmel
+trustpanel-privacy-link = Iɣewwaren n tbaḍnit
+trustpanel-clear-cookies-subview-button-clear = Sfeḍ
+trustpanel-clear-cookies-subview-button-cancel = Sefsex
+trustpanel-blocker-see-all = Wali akk
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-insecure-section-header = Tuqqna-inek d taraɣellsant
+trustpanel-list-label-tracking-content = Agbur n uḍfaṛ

@@ -233,7 +233,7 @@ shortcuts-modifier-mac = Συμπεριλάβετε Ctrl, Alt, ή ⌘
 shortcuts-modifier-other = Συμπεριλάβετε Ctrl ή Alt
 shortcuts-invalid = Άκυρος συνδυασμός
 shortcuts-letter = Πληκτρολογήστε ένα γράμμα
-shortcuts-system = Αδυναμία αντικατάστασης συντόμευσης του { -brand-short-name }
+shortcuts-system = Δεν είναι δυνατή η αντικατάσταση μιας συντόμευσης του { -brand-short-name }
 # String displayed in warning label when there is a duplicate shortcut
 shortcuts-duplicate = Διπλή συντόμευση
 # String displayed when a keyboard shortcut is already assigned to more than one add-on
@@ -325,7 +325,7 @@ discopane-intro3 =
 report-addon-button = Αναφορά
 remove-addon-button = Αφαίρεση
 # The link will always be shown after the other text.
-remove-addon-disabled-button = Δεν μπορεί να αφαιρεθεί <a data-l10n-name="link">Γιατί;</a>
+remove-addon-disabled-button = Δεν είναι δυνατή η αφαίρεση. <a data-l10n-name="link">Γιατί;</a>
 disable-addon-button = Απενεργοποίηση
 enable-addon-button = Ενεργοποίηση
 # This is used for the toggle on the extension card, it's a checkbox and this
@@ -473,7 +473,10 @@ available-updates-heading = Διαθέσιμες ενημερώσεις
 recent-updates-heading = Πρόσφατες ενημερώσεις
 release-notes-loading = Φόρτωση…
 release-notes-error = Λυπούμαστε, αλλά προέκυψε σφάλμα φόρτωσης των σημειώσεων έκδοσης.
+addon-permissions-heading = Δικαιώματα
 addon-permissions-empty2 = Αυτή η επέκταση δεν απαιτεί κανένα δικαίωμα.
+addon-permissions-required-label = Απαιτούμενα:
+addon-permissions-optional-label = Προαιρετικά:
 addon-permissions-empty = Αυτή η επέκταση δεν απαιτεί δικαιώματα
 addon-permissions-required = Απαιτούμενα δικαιώματα για βασική λειτουργικότητα:
 addon-permissions-optional = Προαιρετικά δικαιώματα για επιπρόσθετη λειτουργικότητα:
@@ -532,8 +535,6 @@ details-notification-hard-blocked-other =
     .message = Αυτό το πρόσθετο έχει αποκλειστεί επειδή παραβιάζει τις πολιτικές της Mozilla και έχει απενεργοποιηθεί.
 details-notification-unsigned-link = Περισσότερες πληροφορίες
 details-notification-blocked = Το { $name } έχει απενεργοποιηθεί για λόγους ασφαλείας ή σταθερότητας.
-details-notification-blocked2 =
-    .message = Το { $name } έχει απενεργοποιηθεί για λόγους ασφαλείας ή σταθερότητας.
 details-notification-blocked-link2 = Προβολή λεπτομερειών
 details-notification-soft-blocked-extension-disabled =
     .message = Αυτή η επέκταση περιορίζεται επειδή παραβιάζει τις πολιτικές της Mozilla και έχει απενεργοποιηθεί. Μπορείτε να το ενεργοποιήσετε, αλλά αυτό ενδέχεται να είναι επικίνδυνο.
@@ -546,8 +547,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Προβολή λεπτομερειών
 details-notification-blocked-link = Περισσότερες πληροφορίες
 details-notification-softblocked = Το { $name } είναι γνωστό ότι προκαλεί προβλήματα ασφαλείας ή σταθερότητας.
-details-notification-softblocked2 =
-    .message = Το { $name } είναι γνωστό ότι προκαλεί προβλήματα ασφαλείας ή σταθερότητας.
 details-notification-softblocked-link = Περισσότερες πληροφορίες
 details-notification-gmp-pending = Το πρόσθετο { $name } θα εγκατασταθεί σύντομα.
 details-notification-gmp-pending2 =
@@ -573,6 +572,10 @@ permissions-data-addon-button = Δικαιώματα και δεδομένα
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = Χρησιμοποιείται από την επέκταση { $extensionName }
+addon-permissions-data-collection-heading = Συλλογή δεδομένων
+addon-permissions-data-collection-empty = Ο δημιουργός δηλώνει ότι αυτή η επέκταση δεν απαιτεί συλλογή δεδομένων.
+addon-data-collection-provided = Οι πληροφορίες παρέχονται από τον δημιουργό της επέκτασης
+addon-data-collection-learnmore = Μάθετε περισσότερα σχετικά με τη συλλογή δεδομένων
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 
@@ -582,10 +585,10 @@ mlmodel-pdfjs = Χρησιμοποιείται από το { -brand-short-name }
 mlmodel-smart-tab-topic-engine = Χρησιμοποιείται από το { -brand-short-name } για την πρόταση ονομάτων για τις ομάδες καρτελών σας
 mlmodel-smart-tab-embedding-engine = Χρησιμοποιείται από το { -brand-short-name } για την πρόταση καρτελών για τις ομάδες καρτελών σας
 # AI Model will be downloaded on the users device and used locally
-addon-category-mlmodel = ΤΝ συσκευής
+addon-category-mlmodel = Τοπική ΤΝ
 addon-category-mlmodel-title =
-    .title = ΤΝ συσκευής
-mlmodel-heading = Διαχείριση μοντέλων ΤΝ συσκευής
+    .title = Τοπική ΤΝ
+mlmodel-heading = Διαχείριση τοπικών μοντέλων τεχνητής νοημοσύνης
 mlmodel-description = Ορισμένες δυνατότητες και επεκτάσεις του { -brand-short-name } βασίζονται σε μοντέλα τεχνητής νοημοσύνης, τα οποία λειτουργούν τοπικά στη συσκευή σας. Αυτή η προσέγγιση προστατεύει το απόρρητό σας και, σε πολλές περιπτώσεις, βελτιώνει τις επιδόσεις. <a data-l10n-name="learn-more">Μάθετε περισσότερα</a>
 # Label for button that when clicked removed local model
 mlmodel-remove-addon-button =

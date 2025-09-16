@@ -48,9 +48,6 @@ download-cert-view-cert =
     .label = 檢視
 download-cert-view-text = 檢查憑證機構的憑證
 
-## Client Authorization Ask dialog
-
-
 ## Client Authentication Ask dialog
 
 client-auth-window =
@@ -92,8 +89,6 @@ client-auth-cert-remember-always =
     .label = 永久
 client-auth-cert-remember-temporarily =
     .label = 只有本次瀏覽階段
-client-auth-cert-remember-box =
-    .label = 記住此決定
 
 ## Set password (p12) dialog
 

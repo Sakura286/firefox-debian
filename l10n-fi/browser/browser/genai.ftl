@@ -51,11 +51,20 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Kysy palvelulta { $provider }
+genai-menu-open-generic =
+    .label = Avaa AI-chatbotti
+# $provider (string) - name of the provider
+genai-menu-open-provider =
+    .label = Avaa { $provider }
 genai-menu-remove-generic =
     .label = Poista AI-chatbotti
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = Poista { $provider }
+genai-menu-remove-sidebar =
+    .label = Poista sivupalkista
+genai-menu-new-badge = Uusi
+genai-menu-summarize-page = Tee yhteenveto sivusta
 genai-input-ask-generic =
     .placeholder = Kysy AI-chatbotilta…
 # $provider (string) - name of the provider
@@ -80,6 +89,18 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Piilota chatbotin oikotie
+genai-menu-choose-chatbot =
+    .label = Valitse chatbotti
+genai-menu-ask-generic-2 =
+    .label = Kysy AI-chatbotilta
+    .accesskey = h
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = Kysy chatbotilta { $provider }
+    .accesskey = h
+genai-menu-no-provider-2 =
+    .label = Kysy AI-chatbotilta
+    .accesskey = h
 
 ## Chatbot header
 
@@ -103,6 +124,15 @@ genai-options-hide-shortcut =
     .label = Piilota oikotie tekstiä valittaessa
 genai-options-about-chatbot =
     .label = Tietoja { -brand-short-name }in AI-chatboteista
+
+## Chatbot message
+
+genai-page-warning =
+    .message = Koska sivu on pitkä, tämä on osittainen yhteenveto.
+
+## Chatbot footer
+
+genai-page-button-summarize = Tee yhteenveto sivusta
 
 ## Chatbot onboarding
 
@@ -138,6 +168,15 @@ genai-onboarding-select-primary = Aloita keskustelu
 genai-chatbot-contextual-title = Käytä AI-chatbottia vaihtamatta välilehtiä
 genai-chatbot-contextual-subtitle = Keskustele ja selaa rinnakkain lisäämällä AI-chatbotti { -brand-short-name }in sivupalkkiin.
 genai-chatbot-contextual-button = Valitse chatbotti
+genai-chatbot-summarize-title = Uutta! Tee yhteenveto sivuista yhdellä napsautuksella
+genai-chatbot-summarize-button = Tee yhteenveto sivusta
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-provider-subtitle = Napsauta hiiren kakkospainikkeella AI-chatbottia sivupalkissa ja valitse ”Tee yhteenveto sivusta”.
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-generic-subtitle = Napsauta hiiren oikealla painikkeella kimalluspainiketta sivupalkissa ja valitse ”Tee yhteenveto sivusta”. Ensimmäisellä kerralla valitset myös tekoälychatbotin.
+# “Summarize page” should be consistent with the translation for the string genai-page-button-summarize
+genai-chatbot-summarize-footer-provider-subtitle = Avaa tekoälychatbotti sivupalkista ja valitse alareunasta ”Tee yhteenveto sivusta”.
+genai-chatbot-summarize-footer-generic-subtitle = Lisää tekoälychatbot { -brand-short-name }in sivupalkkiin, jotta voit muodostaa yhteenvetoja sivujen sisällöstä.
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -183,3 +222,44 @@ link-preview-reading-time =
         [one] { $range } minuutin lukuaika
        *[other] { $range } minuutin lukuaika
     }
+# Error message displayed when a link preview cannot be generated
+link-preview-error-message = Emme voi esikatsella tätä linkkiä
+# Text for the link to visit the original URL when in error state
+link-preview-visit-link = Käy linkin osoitteessa
+# Error message when we can't generate key points (summary highlights or main ideas of page content) for a page
+link-preview-generation-error-missing-data = Emme voi luoda pääkohtia tälle verkkosivulle.
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = Jokin meni pieleen.
+# Text for the retry link when generation fails
+link-preview-generation-retry = Yritä uudelleen
+# Button that opens the Link Preview settings
+link-preview-settings-button =
+    .title = Linkin esikatselun asetukset
+link-preview-settings-enable =
+    .label = Ota linkkien esikatselut käyttöön
+    .description = Näe sivun otsikko, kuvaus ja muuta, kun käytät oikotietä tai hiiren oikean napsautusta linkin päällä.
+link-preview-settings-key-points =
+    .label = Anna tekoälyn lukea sivun alku ja luoda pääkohdat
+link-preview-settings-long-press =
+    .label = Oikotie: Napsauta linkkiä ja pidä sitä painettuna 1 sekunnin ajan (pitkä painallus)
+# Title that appears when user is shown the opt-in flow for link previews
+link-preview-optin-title = Enemmän näköä tekoälyn avulla?
+# Message that appears when user is shown the opt-in flow for link previews
+link-preview-optin-message = { -brand-short-name } käyttää tekoälyä sivun alun lukemiseen ja muutaman keskeisen kohdan luomiseen. Tietosuojasi takaamiseksi tämä tapahtuu laitteellasi.
+# Onboarding card title for long press
+link-preview-onboarding-title-long-press = Uutta: Esikatselua varten napsauta ja pidä mitä tahansa linkkiä painettuna
+# Onboarding card description for long press
+link-preview-onboarding-description-long-press = Näe lyhyt kuvaus, lukuaika ja muita tietoja päättääksesi, kannattaako linkki avata. Saatavilla myös hiiren kakkospainikkeella.
+# Header for the key points section
+link-preview-key-points-header = Pääkohdat
+# Disclaimer for AI-generated key points
+link-preview-key-points-disclaimer = Pääkohdat ovat tekoälyn luomia ja niissä voi olla virheitä.
+# Progress message for the first-time setup
+# $progress (number) - The percentage value 1-100 indicating the progress of the setup.
+link-preview-setup = Käyttöönoton määritys • <strong>{ $progress } %</strong>
+# Message indicating faster performance after initial setup
+link-preview-setup-faster-next-time = Näet pääkohdat nopeammin ensi kerralla.
+# Onboarding card See a preview button
+link-preview-onboarding-button = Näe esikatselu
+# Onboarding card Close button
+link-preview-onboarding-close = Sulje

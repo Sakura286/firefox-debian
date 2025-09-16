@@ -4,9 +4,6 @@
 
 do-not-track-description = Enviar a los sitios web una señal de “No rastrear” que significa que no quiere ser rastreado
 do-not-track-removal = Ya no soportamos la señal “No rastrear”
-do-not-track-description2 =
-    .label = Enviar a los sitios web un pedido de “No rastrear”
-    .accesskey = d
 do-not-track-learn-more = Conocer más
 do-not-track-option-default-content-blocking-known =
     .label = Solo cuando { -brand-short-name } está configurado para bloquear los rastreadores conocidos
@@ -16,6 +13,8 @@ global-privacy-control-description =
     .label = Decirle a los sitios web que no vendan ni compartan mis datos
     .accesskey = s
 non-technical-privacy-header = Preferencias de privacidad del sitio web
+non-technical-privacy-label =
+    .aria-label = { non-technical-privacy-header }
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -71,6 +70,8 @@ focus-search =
     .key = f
 close-button =
     .aria-label = Cerrar
+do-not-track-removal2 =
+    .label = Ya no soportamos la señal “No rastrear”
 
 ## Browser Restart Dialog
 
@@ -268,10 +269,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = La selección de colores cambia la apariencia del sitio web. <a data-l10n-name="colors-link">Administrar colores</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = La selección de colores cambia la apariencia del sitio web.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Administrar temas de { -brand-short-name } en <a data-l10n-name="themes-link">Extensiones y temas</a>
@@ -1272,8 +1269,28 @@ content-blocking-etp-standard-tcp-rollout-description = La protección total de 
 content-blocking-etp-standard-tcp-rollout-learn-more = Conocer más
 content-blocking-etp-standard-tcp-title = Incluye Total Cookie Protection, nuestra función de privacidad más poderosa hasta ahora
 content-blocking-warning-title = ¡Atención!
+content-blocking-and-isolating-etp-warning-description-3 = Esta configuración puede causar que algunos sitios web no muestren contenido o no funcionen correctamente. Proporcionamos excepciones opcionales para los sitios web que sabemos que pueden verse afectados por la configuración. Para reducir la posibilidad de sitios web rotos, habilite estas excepciones de rastreador. Si un sitio parece roto, se puede desactivar la protección contra rastreo para que ese sitio cargue todo el contenido e informar el problema para que podamos ayudar a solucionarlo para todos.
+content-blocking-warning-title-2 = Algunos sitios se pueden romper con la protección de rastreo estricta
+# “Fix site issues” references the string content-blocking-exceptions-subheader
+content-blocking-and-isolating-etp-warning-description-4 = { -brand-short-name } recomienda usar la configuración “Corregir problemas del sitio” para reducir las funciones y el contenido rotos del sitio. Si un sitio parece roto, intente desactivar la protección contra rastreo para que ese sitio cargue todo el contenido.
 content-blocking-and-isolating-etp-warning-description-2 = Esta configuración puede hacer que algunos sitios web no muestren contenido o no funcionen correctamente. Si un sitio parece roto, puede que quieras desactivar la protección contra rastreo para que ese sitio cargue todo el contenido.
 content-blocking-warning-learn-how = Aprender como
+content-blocking-baseline-exceptions =
+    .label = Permitir que { -brand-short-name } aplique automáticamente las excepciones requeridas para evitar roturas importantes del sitio web.
+content-blocking-baseline-exceptions-2 =
+    .label = Ayuda a cargar sitios y funciones desbloqueando solo elementos esenciales que pueden contener rastreadores. Cubre los problemas más comunes.
+content-blocking-convenience-exceptions =
+    .label = También aplicar excepciones automáticamente que solo sean necesarias para solucionar problemas menores y hacer que las funciones de conveniencia estén disponibles.
+# This option to fix minor site issues must be used with the option to fix major site issues (string content-blocking-baseline-exceptions-2)
+content-blocking-convenience-exceptions-2 =
+    .label = Restaura cosas como videos en un artículo o secciones de comentarios desbloqueando elementos que pueden contener rastreadores. Esto puede reducir los problemas del sitio pero ofrece menos protección. Debe usarse con correcciones para problemas importantes.
+content-blocking-baseline-label = Corregir problemas importantes del sitio (recomendado)
+content-blocking-convenience-label = Corregir problemas menores del sitio
+content-blocking-exceptions-subheader = Corregir problemas del sitio
+content-blocking-baseline-uncheck-warning-dialog-title = ¿Está seguro de querer desactivar las correcciones?
+content-blocking-baseline-uncheck-warning-dialog-body = Esta configuración ayuda a solucionar los problemas más comunes del sitio. Si se desactiva, es posible que algunos sitios no funcionen y { -brand-short-name } no podrá ayudar a solucionar esos problemas.
+content-blocking-baseline-uncheck-warning-dialog-ok-button = Desactivar correcciones
+content-blocking-baseline-uncheck-warning-dialog-cancel-button = Mantener las correcciones activadas
 content-blocking-reload-description = Tendrá que volver a cargar las pestañas para aplicar estos cambios.
 content-blocking-reload-tabs-button =
     .label = Recargar todas las pestañas
@@ -1328,6 +1345,14 @@ permissions-location = Ubicación
 permissions-location-settings =
     .label = Configuración…
     .accesskey = U
+permissions-localhost = Aplicaciones y servicios del dispositivo
+permissions-localhost-settings =
+    .label = Configuración…
+    .accesskey = g
+permissions-local-network = Dispositivos de red local
+permissions-local-network-settings =
+    .label = Configuración…
+    .accesskey = g
 permissions-xr = Realidad virtual
 permissions-xr-settings =
     .label = Opciones…
@@ -1421,8 +1446,6 @@ addon-recommendations-link = Conocer más
 # or builds with no Telemetry support available.
 collection-health-report-disabled = La información de datos está deshabilitado para esta configuración de compilación
 collection-backlogged-crash-reports-with-link = Permitir que { -brand-short-name } envíe informes de fallos acumulados en su nombre <a data-l10n-name="crash-reports-link">Conocer más</a>
-    .accesskey = c
-collection-backlogged-crash-reports = Permitir que { -brand-short-name } envíe informes de fallos acumulados en su nombre
     .accesskey = c
 privacy-segmentation-section-header = Nuevas características que mejoran su navegación
 privacy-segmentation-section-description = Cuando ofrecemos funciones que usan sus datos para brindarle una experiencia más personal:

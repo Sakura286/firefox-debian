@@ -104,6 +104,34 @@ perplexity-callout-primary-label = Pergunte ao Perplexity
 perplexity-callout-secondary-label-1 = Descartar
 perplexity-callout-secondary-label-2 = Entendi
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Senha salva. Vamos fazer uma cópia de segurança.
+fxa-adoption-passwords-subtitle = Proteja suas senhas, sincronizando com seus dispositivos usando criptografia.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Criar uma conta
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = Não perca tudo que você salvou ao mudar para o Windows 11.
+windows-10-eos-sync-urgency-subtitle-1 = Sincronize agora para manter seus favoritos, senhas e configurações do { -brand-short-name } seguros e fáceis de restaurar.
+windows-10-eos-sync-urgency-title-2 = Se despedindo do Windows 10? Proteja seus dados ao mudar.
+windows-10-eos-sync-urgency-subtitle-2 = Mesmo que você não use o { -brand-short-name } diariamente, sincronize para manter favoritos e senhas seguros e acessíveis.
+windows-10-eos-sync-new-device-title-1 = Não corra o risco de começar novamente no seu próximo dispositivo.
+windows-10-eos-sync-new-device-subtitle-1 = Sincronize para levar seus favoritos, senhas e configurações preferidos do { -brand-short-name } com você ao mudar.
+windows-10-eos-sync-new-device-title-2 = Vai mudar para um novo dispositivo? Não perca o que importa.
+windows-10-eos-sync-new-device-subtitle-2 = Não importa com que frequência você usa o { -brand-short-name }, a sincronização protege seus favoritos, senhas e configurações.
+windows-10-eos-sync-new-device-primary-label = Sincronizar agora
+windows-10-eos-sync-general-title-1 = Proteja o { -brand-short-name } que você deixou do seu jeito.
+windows-10-eos-sync-general-subtitle-1 = Faça backup e sincronize suas senhas, favoritos, configurações e outros dados para preservar o que é importante para você.
+windows-10-eos-sync-general-title-2 = Agora é um bom momento para fazer backup de suas senhas e favoritos.
+windows-10-eos-sync-general-subtitle-2 = Sincronize agora para proteger as coisas em que você confia no { -brand-short-name } e recupere em qualquer lugar, quando quiser.
+windows-10-eos-sync-tour-title-1 = Muitas abas? Organize com grupos de abas.
+windows-10-eos-sync-tour-subtitle-1 = Arraste uma aba sobre outra para criar um grupo e manter as coisas organizadas.
+windows-10-eos-sync-tour-title-2 = Prepare-se para o Windows 11.
+windows-10-eos-sync-tour-subtitle-2 = Sincronize seus favoritos, senhas e configurações para ter cópia de segurança antes de mudar.
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Mostrar títulos de abas no painel lateral
@@ -124,6 +152,17 @@ vertical-tabs-callout-2-subtitle = Esse layout facilita examinar rapidamente a l
 sidebar-pins-callout-title = Está difícil encontrar suas abas mais importantes?
 sidebar-pins-callout-subtitle = Experimente fixar, mantendo no topo da lista de abas. Clique com o botão direito em uma aba e escolha Fixar aba.
 sidebar-pins-callout-cta-button = Fixar aba
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Tenha acesso rápido a abas importantes
+pin-tabs-callout-1-subtitle = Arraste uma aba para o início da barra de abas para fixar. Ou clique com o botão direito e escolha 'Fixar aba'.
+pin-tabs-callout-cta-1-button = Fixar esta aba
+pin-tabs-callout-2-title = Fixe abas que você mais visita
+pin-tabs-callout-2-subtitle = Para fixar qualquer aba, arraste para o início da barra de abas. Ou clique com o botão direito e escolha  'Fixar aba'.
+pin-tabs-callout-cta-2-button = Fixar esta aba
+pin-tabs-callout-3-title = Tenha acesso rápido a sites importantes
+pin-tabs-callout-4-title = Fixe os sites que você mais visita
 
 ## Sidebar Onboarding Strings
 

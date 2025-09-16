@@ -21,9 +21,6 @@ cert-error-trust-symantec = Chứng nhận do GeoTrust, RapidSSL, Symantec, Thaw
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-trust-certificate-transparency = { -brand-short-name } không tin tưởng { $hostname } bởi vì nó không thể chứng minh nó đáp ứng các yêu cầu về tính minh bạch của chứng chỉ công khai.
-# Variables:
-#   $hostname (string) - Hostname of the website with cert error.
-cert-error-revoked = Các trang web chứng minh danh tính của họ thông qua chứng nhận. { -brand-short-name } không tin tưởng { $hostname } bởi vì nó sử dụng một chứng nhận đã bị thu hồi.
 cert-error-untrusted-default = Chứng nhận không thuộc về một nguồn đáng tin cậy.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -167,6 +164,7 @@ redirectLoop-title = Trang này không chuyển hướng đúng cách
 unknownSocketType-title = Nhận được phản hồi lạ từ máy chủ
 nssFailure2-title = Không thể kết nối an toàn
 csp-xfo-error-title = { -brand-short-name } không thể mở trang này
+corruptedContentErrorv2-title = Lỗi nội dung không toàn vẹn
 corruptedContentError-title = Lỗi nội dung bị hỏng
 sslv3Used-title = Không thể kết nối một cách an toàn
 inadequateSecurityError-title = Kết nối của bạn không an toàn

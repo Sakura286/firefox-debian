@@ -169,11 +169,6 @@ main-context-menu-preview-link =
 main-context-menu-copy-clean-link =
     .label = Saubere Link-Adresse kopieren
     .accesskey = u
-# This command copies the link, removing additional
-# query parameters used to track users across sites.
-main-context-menu-strip-on-share-link =
-    .label = Link ohne Website-Tracking kopieren
-    .accesskey = y
 
 ## Media (video/audio) controls
 ##
@@ -275,6 +270,10 @@ main-context-menu-image-info =
 main-context-menu-image-desc =
     .label = Beschreibung anzeigen
     .accesskey = B
+# Variables
+#   $engine (String) - Name of the search engine that will perform the search.
+main-context-menu-visual-search =
+    .label = Grafik mit { $engine } suchen
 main-context-menu-video-save-as =
     .label = Video speichern unter…
     .accesskey = u
@@ -397,3 +396,5 @@ main-context-menu-open-link-in-container-tab =
 main-context-menu-reveal-password =
     .label = Passwort anzeigen
     .accesskey = o
+# The label of a badge shown in menu items to call out new features.
+main-context-menu-new-feature-badge = Neu

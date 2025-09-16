@@ -65,9 +65,6 @@ split-dismiss-button-manage-settings-option =
 split-dismiss-button-default-label =
     .title = Dibarzhioù ouzhpenn
 
-## Login Status Advisory Callout (points to the account icon)
-
-
 ## Bookmarks toolbar callout strings
 
 bookmarks-toolbar-callout-1-primary-button-label = Ouzhpennañ ur sined
@@ -75,22 +72,33 @@ bookmarks-toolbar-callout-1-secondary-button-label = Ket, trugarez
 bookmarks-toolbar-callout-2a-primary-button-label = Komprenet am eus
 # Reverts the bookmarks toolbar to the default setting
 bookmarks-toolbar-callout-2a-secondary-button-label = Kuzhat ar varrenn ostilhoù
+bookmarks-toolbar-callout-2b-primary-button-label = Derc’hel digor
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2b-secondary-button-label = Ket, trugarez
 
 ## Perplexity callout strings
 
 perplexity-callout-secondary-label-1 = Argas
 perplexity-callout-secondary-label-2 = Komprenet am eus
 
-## Sidebar Strings
+## Account Adoption Passwords callout strings
 
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Krouiñ ur gont
 
 ## Sidebar Vertical Tabs Strings
 
 vertical-tabs-callout-1-cta-button = Esaeit an ivinelloù a-serzh
+vertical-tabs-callout-2-cta-button = Esaeañ bremañ
 
 ## Sidebar Vertical Tabs Pinning Strings
 
 sidebar-pins-callout-cta-button = Spilhennañ an ivinell-mañ
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-cta-1-button = Spilhennañ an ivinell-mañ
+pin-tabs-callout-cta-2-button = Spilhennañ an ivinell-mañ
 
 ## Sidebar Onboarding Strings
 

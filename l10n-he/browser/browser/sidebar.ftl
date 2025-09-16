@@ -3,9 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 menu-view-genai-chat =
-    .label = צ’אט בוט AI
-menu-view-review-checker =
-    .label = בודק הסקירות
+    .label = צ’אטבוט AI
 menu-view-contextual-password-manager =
     .label = ססמאות
 sidebar-options-menu-button =
@@ -23,6 +21,11 @@ sidebar-history-date-this-month =
     .heading = { DATETIME($date, dateStyle: "full") }
 sidebar-history-date-prev-month =
     .heading = { DATETIME($date, month: "long", year: "numeric") }
+# When history is sorted by site, this heading is used in place of a domain, in
+# order to group sites that do not come from an outside host.
+# For example, this would be the heading for all file:/// URLs in history.
+sidebar-history-site-localhost =
+    .heading = (קבצים מקומיים)
 sidebar-history-delete =
     .title = מחיקה מההיסטוריה
 sidebar-history-clear =
@@ -52,7 +55,7 @@ sidebar-customize-firefox-tools-header =
     .label = כלים של { -brand-product-name }
 sidebar-customize-firefox-settings = ניהול הגדרות { -brand-short-name }
 sidebar-vertical-tabs =
-    .label = לשוניות אנוכיות
+    .label = לשוניות אנכיות
 sidebar-settings =
     .label = הגדרות סרגל הצד
 sidebar-hide-tabs-and-sidebar =
@@ -65,6 +68,7 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = הרחבת סרגל הצד בעת ריחוף העכבר עליו
+sidebar-manage-extensions = ניהול הרחבות
 
 ## Labels for sidebar context menu items
 
@@ -91,13 +95,17 @@ sidebar-context-menu-copy-link =
 sidebar-context-menu-hide-sidebar =
     .label = הסתרת סרגל הצד
 sidebar-context-menu-enable-vertical-tabs =
-    .label = הפעלת לשוניות אנוכיות
+    .label = הפעלת לשוניות אנכיות
 sidebar-context-menu-customize-sidebar =
     .label = התאמה אישית של סרגל הצד
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = סגירת לשונית ב־{ $deviceName }
+sidebar-context-menu-remove-extension2 =
+    .label = הסרה מ־{ -brand-short-name }
+sidebar-context-menu-unpin-extension =
+    .label = הסרה מסרגל הצד
 
 ## Labels for sidebar history context menu items
 
@@ -111,7 +119,7 @@ sidebar-history-context-menu-delete-pages =
 ## Labels for sidebar menu items.
 
 sidebar-menu-genai-chat-label =
-    .label = צ’אט בוט AI
+    .label = צ’אטבוט AI
 sidebar-menu-history-label =
     .label = היסטוריה
 sidebar-menu-synced-tabs-label =
@@ -120,10 +128,10 @@ sidebar-menu-bookmarks-label =
     .label = סימניות
 sidebar-menu-customize-label =
     .label = התאמה אישית של סרגל הצד
-sidebar-menu-review-checker-label =
-    .label = בודק הסקירות
 sidebar-menu-contextual-password-manager-label =
     .label = ססמאות
+sidebar-menu-more-tools-label =
+    .label = כלים נוספים
 
 ## Tooltips for sidebar menu items.
 
@@ -149,9 +157,9 @@ sidebar-menu-close-bookmarks-tooltip = סגירת סימניות ({ $shortcut })
 ##   $shortcut (String) - The OS specific keyboard shortcut.
 ##   $provider (String) - The name of the AI chatbot provider (if available).
 
-sidebar-menu-open-ai-chatbot-tooltip-generic = פתיחת צ’אט בוט AI (‏{ $shortcut })
+sidebar-menu-open-ai-chatbot-tooltip-generic = פתיחת צ’אטבוט AI (‏{ $shortcut })
 sidebar-menu-open-ai-chatbot-provider-tooltip = פתיחת { $provider } (‏{ $shortcut })
-sidebar-menu-close-ai-chatbot-tooltip-generic = סגירת צ’אט בוט AI (‏{ $shortcut })
+sidebar-menu-close-ai-chatbot-tooltip-generic = סגירת צ’אטבוט AI (‏{ $shortcut })
 sidebar-menu-close-ai-chatbot-provider-tooltip = סגירת { $provider } (‏{ $shortcut })
 
 ## Headings for sidebar menu panels.
@@ -207,3 +215,7 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .tooltiptext = הסתרת סרגל הצד ({ $shortcut })
     .label = סרגלי צד
+# Promotional message displayed in the expanded sidebar state for Vertical Tabs
+# users who do not have any pinned tabs. Indicates that they can drop tabs in
+# this area to pin them.
+sidebar-pins-promo-text = ניתן לגרור לשוניות חשובות לכאן כדי לשמור אותן בהישג יד

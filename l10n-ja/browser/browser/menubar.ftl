@@ -144,9 +144,7 @@ menu-view-bookmarks =
 menu-view-history-button =
     .label = 履歴
 menu-view-synced-tabs-sidebar =
-    .label = 同期タブ
-menu-view-megalist-sidebar =
-    .label = パスワード
+    .label = 同期したタブ
 menu-view-full-zoom =
     .label = ズーム
     .accesskey = Z
@@ -262,6 +260,10 @@ menu-profiles-manage-profiles =
     .label = プロファイルを管理
 menu-profiles-new-profile =
     .label = 新しいプロファイル
+# Variables:
+#  $profileName (String): the name of the users profile
+menu-profiles-current =
+    .label = { $profileName } (使用中)
 
 ## Tools Menu
 

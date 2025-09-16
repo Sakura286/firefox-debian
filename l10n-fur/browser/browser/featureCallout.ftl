@@ -104,6 +104,14 @@ perplexity-callout-primary-label = Domande a Perplexity
 perplexity-callout-secondary-label-1 = Siere
 perplexity-callout-secondary-label-2 = Capît
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Password salvade. Fasìnji un backup.
+fxa-adoption-passwords-subtitle = Protêç lis tôs passwords sincronizantlis cui tiei dispositîfs doprant la cifradure.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Regjistriti
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Mostre i titui des schedis te sbare laterâl
@@ -124,6 +132,17 @@ vertical-tabs-callout-2-subtitle = Cheste disposizion ti permet di esaminâ intu
 sidebar-pins-callout-title = Pierdistu il segn des schedis plui impuartantis?
 sidebar-pins-callout-subtitle = Prove a fissâlis, in chest mût tu lis tegnis simpri insom de liste des schedis. Fâs clic cul boton diestri dal mouse suntune schede, duncje sielç Fisse schede.
 sidebar-pins-callout-cta-button = Fisse schede
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Ten lis schedis plui impuartantis sot man
+pin-tabs-callout-1-subtitle = Strissine une schede al inizi des schedis par fissâle. Opûr fâs clic cul boton diestri dal mouse e sielç Fisse schede.
+pin-tabs-callout-cta-1-button = Fisse cheste schede
+pin-tabs-callout-2-title = Fisse lis schedis che tu visitis di plui
+pin-tabs-callout-2-subtitle = Par fissâ une schede, strissinile al inizi de sbare des schedis. Opûr fâs clic cul boton diestri dal mouse e sielç Fisse schede.
+pin-tabs-callout-cta-2-button = Fisse cheste schede
+pin-tabs-callout-3-title = Ten sot man i sîts plui impuartants
+pin-tabs-callout-4-title = Fisse i sîts che tu visitis di plui
 
 ## Sidebar Onboarding Strings
 

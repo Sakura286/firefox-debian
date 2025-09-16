@@ -130,3 +130,10 @@ tab-context-send-tabs-to-device =
            *[other] Send { $tabCount } faner til enhet
         }
     .accesskey = n
+tab-context-unload-n-tabs =
+    .label =
+        { $tabCount ->
+            [1] Frigjør fane
+           *[other] Frigjør { $tabCount } faner
+        }
+    .accesskey = F

@@ -4,9 +4,6 @@
 
 do-not-track-description = Web stranicama šalji “Ne prati” signal da ne želite biti praćeni
 do-not-track-removal = Više ne podržavamo signal “Ne prati”.
-do-not-track-description2 =
-    .label = Pošaljite web lokacijama zahtjev “Ne prati”.
-    .accesskey = d
 do-not-track-learn-more = Saznajte više
 do-not-track-option-default-content-blocking-known =
     .label = Samo kada je { -brand-short-name } postavljen da blokira poznate tragače
@@ -271,10 +268,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = Vaši odabiri boja nadjačavaju izgled web stranice. <a data-l10n-name="colors-link">Upravljaj bojama</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = Vaši odabiri boja nadjačavaju izgled web stranice.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Upravljajte temama { -brand-short-name }a u <a data-l10n-name="themes-link">Proširenja i teme</a>
@@ -364,6 +357,9 @@ download-choose-folder =
 download-always-ask-where =
     .label = Uvijek vas pitati gdje želite spasiti fajl
     .accesskey = a
+download-private-browsing-delete =
+    .label = Izbriši datoteke preuzete u privatnom pregledavanju kada su svi privatni prozori zatvoreni
+    .accesskey = D
 applications-header = Aplikacije
 applications-description = Izaberite kako { -brand-short-name } upravlja fajlovima koje preuzmete sa weba ili aplikacijama koje koristite za vrijeme surfanja.
 applications-filter =
@@ -518,6 +514,8 @@ performance-default-content-process-count =
 ## General Section - Browsing
 
 browsing-title = Surfanje
+browsing-group-label =
+    .aria-label = Pregledavanje
 browsing-use-autoscroll =
     .label = Koristi autoscrolling
     .accesskey = a
@@ -652,6 +650,12 @@ home-prefs-weather-header =
     .label = Vrijeme
 home-prefs-weather-description = Današnja prognoza ukratko
 home-prefs-weather-learn-more-link = Saznajte više
+home-prefs-trending-search-header =
+    .label = Popularne pretrage
+home-prefs-trending-search-description = Popularne i često tražene teme
+# "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
+home-prefs-support-firefox-header =
+    .label = Podržite { -brand-product-name }
 home-prefs-mission-message = Naši sponzori podržavaju našu misiju izgradnje bolje web stranice
 home-prefs-mission-message-learn-more-link = Saznajte kako
 # Variables:
@@ -723,6 +727,9 @@ search-remove-engine =
 search-add-engine =
     .label = Dodaj
     .accesskey = A
+search-edit-engine =
+    .label = Uredi
+    .accesskey = E
 search-find-more-link = Pronađi još pretraživača
 # This warning is displayed when the chosen keyword is already in use
 # ('Duplicate' is an adjective)
@@ -731,6 +738,10 @@ search-keyword-warning-title = Duplicirana ključna riječ
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Izabrali ste ključnu riječ koju trenutno koristi "{ $name }". Molimo izaberite drugu.
 search-keyword-warning-bookmark = Izabrali ste ključnu riječ koju trenutno koristi zabilješka. Molimo izaberite drugu.
+# This warning is displayed when the chosen name is already in use.
+# Variables:
+#   $name (string) - Name of a search engine.
+edit-engine-name-warning-duplicate = Već postoji pretraživač s nazivom “{ $name }”. Molimo odaberite drugi naziv.
 remove-engine-confirmation = Jeste li sigurni da želite ukloniti ovaj pretraživač?
 remove-engine-remove = Ukloni
 remove-addon-engine-alert = Da biste uklonili ovu tražilicu, uklonite povezani dodatak.
@@ -1258,8 +1269,13 @@ content-blocking-etp-standard-tcp-rollout-description = Totalna zaštita kolači
 content-blocking-etp-standard-tcp-rollout-learn-more = Saznajte više
 content-blocking-etp-standard-tcp-title = Uključuje potpunu zaštitu od kolačića, našu najmoćniju funkciju privatnosti ikada
 content-blocking-warning-title = Oprez!
+content-blocking-and-isolating-etp-warning-description-3 = Ova postavka može uzrokovati da neke web stranice ne prikazuju sadržaj ili ne funkcionišu ispravno. Pružamo opcionalne izuzetke za web stranice za koje znamo da mogu biti pogođene vašom konfiguracijom. Da biste smanjili mogućnost neispravnih web stranica, omogućite ove izuzetke za praćenje. Ako se čini da stranica ne radi, možete isključiti zaštitu od praćenja za tu stranicu kako biste učitali sav sadržaj i prijavili problem kako bismo mogli pomoći u rješavanju problema za sve.
 content-blocking-and-isolating-etp-warning-description-2 = Ova postavka može uzrokovati da neke web stranice ne prikazuju sadržaj ili ne rade ispravno. Ako se čini da je web stranica pokvarena, možda ćete htjeti da isključite zaštitu od praćenja za tu web stranicu da učita sav sadržaj.
 content-blocking-warning-learn-how = Saznajte kako
+content-blocking-baseline-exceptions =
+    .label = Dozvoli { -brand-short-name }u da automatski primjenjuje izuzetke potrebne za izbjegavanje većih kvarova na web stranici.
+content-blocking-convenience-exceptions =
+    .label = Također automatski primijenite izuzetke koji su potrebni samo za rješavanje manjih problema i omogućavanje praktičnih funkcija.
 content-blocking-reload-description = Morat ćete ponovo učitati svoje tabove da primijenite ove promjene.
 content-blocking-reload-tabs-button =
     .label = Obnovi sve tabove
@@ -1407,8 +1423,6 @@ addon-recommendations-link = Saznajte više
 # or builds with no Telemetry support available.
 collection-health-report-disabled = Izvještaji s podacima su onemogućeni za ovu konfiguraciju
 collection-backlogged-crash-reports-with-link = Dozvolite { -brand-short-name } da u vaše ime šalje izvještaje o zaostalim rušenjima <a data-l10n-name="crash-reports-link">Saznajte više</a>
-    .accesskey = c
-collection-backlogged-crash-reports = Dozvoli { -brand-short-name }u da šalje pohranjene izvještaje o rušenju u vaše ime
     .accesskey = c
 privacy-segmentation-section-header = Nove funkcije koje poboljšavaju vaše pretraživanje
 privacy-segmentation-section-description = Kada nudimo funkcije koje koriste vaše podatke kako bi vam pružile ličnije iskustvo:

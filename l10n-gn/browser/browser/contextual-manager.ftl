@@ -18,6 +18,7 @@ contextual-manager-passwords-command-import-from-browser = Egueru ambue kundahá
 contextual-manager-passwords-command-import = Marandurendágui jegueru…
 contextual-manager-passwords-command-export = Ñe’ẽñemi guerahauka
 contextual-manager-passwords-command-remove-all = Emboguepa opaite ñe’ẽñemi
+contextual-manager-passwords-command-options = Jeporavorã
 contextual-manager-passwords-command-settings = Ñemboheko
 contextual-manager-passwords-command-help = Pytyvõ
 contextual-manager-passwords-os-auth-dialog-caption = { -brand-full-name }
@@ -156,6 +157,12 @@ contextual-manager-passwords-password-already-exists-error-button = Eho ñe’�
 contextual-manager-passwords-update-password-success-heading =
     .heading = Ñe’ẽñemi ñongatupyre
 contextual-manager-passwords-update-password-success-button = Apopyre
+contextual-manager-passwords-update-username-success-heading-3 =
+    .heading = Poruhára réra ñongatupyre
+contextual-manager-passwords-update-username-success-heading-2 =
+    .heading = Poruhára réra juajupyre
+contextual-manager-passwords-update-username-success-heading =
+    .heading = Poruhára réra ñongatupyre
 # Message to confirm successful removal of a password/passwords.
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-delete-password-success-heading =
@@ -202,17 +209,21 @@ contextual-manager-passwords-no-username-heading-and-message =
     .heading = Embojuaju poruhára réra
     .message = Embojuaju peteĩ eike hag̃ua pya’e.
 contextual-manager-passwords-add-username-button = Embojuaju poruhára réra
+contextual-manager-passwords-title = Ñe’ẽñemi
 
 ## Login Form
 
 contextual-manager-passwords-create-label =
     .label = Embojuaju ñe’ẽñemi
+contextual-manager-passwords-update-label =
+    .label = Embopyahu ñe’ẽñemi
 contextual-manager-passwords-edit-label =
     .label = Embosako’i ñe’ẽñemi
 contextual-manager-passwords-remove-label =
     .title = Emboguete ñe’ẽñemi
 contextual-manager-passwords-origin-tooltip = Ehai kundaharape emoñepyrũtaha tembiapo ko tendápe.
 contextual-manager-passwords-username-tooltip = Ehai poruhára réra, ñanduti veve kundaharape térã mba’ete papapy eike hag̃ua.
+contextual-manager-passwords-password-tooltip-2 = Ehai ñe’ẽñemi eiporúva eike hag̃ua ko mba’etépe.
 contextual-manager-passwords-password-tooltip = Ehai ñe’ẽñemi eiporúva eike hag̃ua ko mba’etépe.
 
 ## Password Card
@@ -264,6 +275,24 @@ contextual-manager-view-alert-heading =
     .heading = Ehecha kyhyjerã
 contextual-manager-view-alert-button =
     .tooltiptext = Ehechajey kyhyjerã
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-heading-2 =
+    .heading =
+        { $count ->
+            [1] Ehecha kyhyjerã
+            [one] Ehecha kyhyjerã
+           *[other] Ehecha kyhyjerãkuéra
+        }
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-button-2 =
+    .tooltiptext =
+        { $count ->
+            [1] Ehecha jey kyhyjerã
+            [one] Ehecha jey kyhyjerã
+           *[other] Ehecha jey kyhyjerãkuéra
+        }
 contextual-manager-show-password-button =
     .aria-label = Ehechauka Ñe’ẽñemi
     .title = Ehechauka Ñe’ẽñemi
@@ -273,6 +302,7 @@ contextual-manager-hide-password-button =
 # The message displayed when the search text does not match any of the user's saved logins.
 contextual-manager-passwords-no-passwords-found-header =
     .heading = Ndojejuhúi ñe’ẽñemi ñongatupyre
+contextual-manager-passwords-no-passwords-found-message-2 = Eiporu ambue ñe’ẽ ha eheka pyahu jey.
 contextual-manager-passwords-no-passwords-found-message = Ndojejuhúi ñe’ẽñeminguéra. Eheka ñe’ẽ ambuéva ha eha’ãjey.
 
 ## When the user has no saved passwords, we display the following messages to inform the user they can save
@@ -287,6 +317,8 @@ contextual-manager-passwords-no-passwords-message = Opaite ñe’ẽñemi oñemb
 contextual-manager-passwords-no-passwords-get-started-message = Embojuaju ápe eñepyrũ hag̃ua.
 # This string is displayed in a button. If the user clicks it, they will be taken to a form to create a new password.
 contextual-manager-passwords-add-manually = Embojuaju nde pópe
+# This string encourages the user to save their passwords in Firefox (the "safe spot").
+contextual-manager-passwords-no-passwords-header-2 = Eñongatu ñe’ẽñemi tenda hekorosãvape
 
 ## When the user cancels a login that's currently being edited, we display a message to confirm whether
 ## or not the user wants to discard their current edits to the login.
@@ -303,3 +335,8 @@ contextual-manager-passwords-remove-all-passwords-checkbox =
         [one] Héẽ, emboguete ñe’ẽñeminguéra
        *[other] Héẽ, emboguete ñe’ẽñeminguéra
     }
+# This string informs the user they need to provide their primary password for FireFox to access their saved passwords in Firefox.
+contextual-manager-primary-password-reauth-header = Ehecha hag̃ua ne ñe’ẽñemi ñongatupye, emoinge ñe’ẽñemi eiporúva.
+# This string informs the user their primary password is used to authenticate and access their passwords
+contextual-manager-primary-password-reauth-button = Ehai ñe’ẽñemi ha’etéva
+contextual-manager-primary-password-learn-more-link = Eikuaave

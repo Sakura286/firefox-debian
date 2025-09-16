@@ -51,11 +51,20 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Pedir ao { $provider }
+genai-menu-open-generic =
+    .label = Abrir o Chatbot de IA
+# $provider (string) - name of the provider
+genai-menu-open-provider =
+    .label = Abrir { $provider }
 genai-menu-remove-generic =
     .label = Remover chatbot de IA
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = Remover { $provider }
+genai-menu-remove-sidebar =
+    .label = Remover da barra lateral
+genai-menu-new-badge = Novo
+genai-menu-summarize-page = Resumir página
 genai-input-ask-generic =
     .placeholder = Perguntar ao chatbot de IA…
 # $provider (string) - name of the provider
@@ -82,6 +91,8 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Ocultar atalho do chatbot
+genai-menu-choose-chatbot =
+    .label = Escolher um Chatbot de IA
 
 ## Chatbot header
 
@@ -105,6 +116,10 @@ genai-options-hide-shortcut =
     .label = Ocultar atalho ao selecionar texto
 genai-options-about-chatbot =
     .label = Sobre os chatbots de IA no { -brand-short-name }
+
+## Chatbot footer
+
+genai-page-button-summarize = Resumir página
 
 ## Chatbot onboarding
 
@@ -140,6 +155,15 @@ genai-onboarding-select-primary = Começar a conversar
 genai-chatbot-contextual-title = Utilize um robô de conversação de IA sem mudar de separadores
 genai-chatbot-contextual-subtitle = Converse e navegue, lado a lado, quando adiciona um chatbot com IA à barra lateral do { -brand-short-name }.
 genai-chatbot-contextual-button = Escolha um chatbot
+genai-chatbot-summarize-title = Novo! Resumir páginas com um clique
+genai-chatbot-summarize-button = Resumir página
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-provider-subtitle = Clique com o botão direito no seu chatbot de IA na barra lateral e escolha “Resumir página”.
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-generic-subtitle = Clique com o botão direito no botão de brilhos na barra lateral e escolha “Resumir página”. Na primeira vez, também irá escolher um chatbot de IA.
+# “Summarize page” should be consistent with the translation for the string genai-page-button-summarize
+genai-chatbot-summarize-footer-provider-subtitle = Abra o seu chatbot de IA na barra lateral e escolha “Resumir página” no final.
+genai-chatbot-summarize-footer-generic-subtitle = Adicione um chatbot de IA à barra lateral do { -brand-short-name } para resumir rapidamente as páginas.
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.

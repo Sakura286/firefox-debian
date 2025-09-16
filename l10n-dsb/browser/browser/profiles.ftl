@@ -39,6 +39,14 @@ edit-profile-page-delete-button =
 edit-profile-page-avatar-selector-opener-link = Wobźěłaś
 avatar-selector-icon-tab = Symbol
 avatar-selector-custom-tab = Swójski
+avatar-selector-cancel-button =
+    .label = Pśetergnuś
+avatar-selector-save-button =
+    .label = Składowaś
+avatar-selector-upload-file = Dataju nagraś
+avatar-selector-drag-file = Abo śěgniśo dataju sem
+avatar-selector-add-image = Wobraz pśidaś
+avatar-selector-crop = Pśirězaś
 edit-profile-page-no-name = Pómjeńśo toś ten profil, aby jen pózdźej zasej namakał. Pśemjeńśo jen kuždy cas.
 edit-profile-page-duplicate-name = Profilowe mě se južo wužywa. Wopytajśo nowe mě.
 edit-profile-page-profile-saved = Skłaźony
@@ -87,6 +95,8 @@ profiles-light-theme = Swětły
 profiles-dark-theme = Śamny
 # The default system theme
 profiles-system-theme = System
+profiles-system-theme-title =
+    .title = Systemowu drastwu nałožyś
 # This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-marigold-theme-2 = Žołta knochanka
 # This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
@@ -101,6 +111,38 @@ profiles-ocean-theme-2 = Oceaniski módry
 profiles-terracotta-theme-2 = Cyglojty
 # This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-moss-theme-2 = Mechzeleny
+profiles-gray-theme = Šery
+profiles-gray-theme-title =
+    .title = Šeru drastwu nałožyś
+profiles-yellow-theme = Žołty
+profiles-yellow-theme-title =
+    .title = Žołtu drastwu nałožyś
+profiles-orange-theme = Oranžowy
+profiles-orange-theme-title =
+    .title = Oranžowu drastwu nałožyś
+profiles-red-theme = Cerwjeny
+profiles-red-theme-title =
+    .title = Cerwjenu drastwu nałožyś
+profiles-pink-theme = Pink
+profiles-pink-theme-title =
+    .title = Rožojtu drastwu nałožyś
+profiles-purple-theme = Purpurowy
+profiles-purple-theme-title =
+    .title = Purpurowu drastwu nałožyś
+profiles-violet-theme = Wioletny
+profiles-violet-theme-title =
+    .title = Wioletnu drastwu nałožyś
+profiles-blue-theme = Módry
+profiles-blue-theme-title =
+    .title = Módru drastwu nałožyś
+profiles-green-theme = Zeleny
+profiles-green-theme-title =
+    .title = Zelenu drastwu nałožyś
+profiles-cyan-theme = Cyan
+profiles-cyan-theme-title =
+    .title = Cyanowu drastwu nałožyś
+profiles-custom-theme-title =
+    .title = Swójsku drastwu nałožyś
 
 ## Alternative text for default profile icons
 
@@ -108,20 +150,109 @@ book-avatar-alt =
     .alt = Knigły
 briefcase-avatar-alt =
     .alt = Listowka
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = Canvas
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-alt =
+    .alt = Rucnikaŕstwo
 flower-avatar-alt =
     .alt = Kwětk
+folder-avatar-alt =
+    .alt = Zarědnik
+hammer-avatar-alt =
+    .alt = Klapac
 heart-avatar-alt =
     .alt = Wutšoba
+heart-rate-avatar-alt =
+    .alt = Dybot wutšoby
+history-avatar-alt =
+    .alt = Historija
+leaf-avatar-alt =
+    .alt = Łopjeno
+lightbulb-avatar-alt =
+    .alt = Žaglawka
+makeup-avatar-alt =
+    .alt = Makeup
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = Powěsć
+musical-note-avatar-alt =
+    .alt = Muzikowa nota
+palette-avatar-alt =
+    .alt = Paleta
+paw-print-avatar-alt =
+    .alt = Wótśišć pace
+plane-avatar-alt =
+    .alt = Lětadło
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = Dar
 shopping-avatar-alt =
     .alt = Nakupowański wózyk
+soccer-avatar-alt =
+    .alt = Kopańca
+sparkle-single-avatar-alt =
+    .alt = Błyskanje
 star-avatar-alt =
     .alt = Gwězda
+video-game-controller-avatar-alt =
+    .alt = Kontroler za wideograśa
+custom-avatar-alt =
+    .alt = Swójski awatar
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = Standardny fawikon
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = Diamant
+barbell-avatar-alt =
+    .alt = Hantla
+bike-avatar-alt =
+    .alt = Kólaso
 
 ## Labels for default avatar icons
 
 book-avatar = Knigły
 briefcase-avatar = Listowka
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = Canvas
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar = Rucnikaŕstwo
+custom-avatar = Swójski awatar
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = Standardny fawikon
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = Diamant
 flower-avatar = Kwětk
+folder-avatar = Zarědnik
+hammer-avatar = Klapac
 heart-avatar = Wutšoba
+heart-rate-avatar = Dybot wutšoby
+history-avatar = Historija
+leaf-avatar = Łopjeno
+lightbulb-avatar = Žaglawka
+makeup-avatar = Makeup
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = Powěsć
+musical-note-avatar = Muzikowa nota
+palette-avatar = Paleta
+paw-print-avatar = Wótśišć pace
+plane-avatar = Lětadło
+# Present refers to a gift box, not the current time period
+present-avatar = Dar
 shopping-avatar = Nakupowański wózyk
+soccer-avatar = Kopańca
+sparkle-single-avatar = Błyskanje
 star-avatar = Gwězda
+video-game-controller-avatar = Kontroler za wideograśa
+custom-avatar-crop-back-button =
+    .aria-label = Slědk
+custom-avatar-crop-view =
+    .aria-label = Wobrazowy naglěd pśirězaś
+custom-avatar-crop-area =
+    .aria-label = Pśirězowański wobceŕk pśiměriś
+custom-avatar-drag-handle =
+    .aria-label = Wjelikosć pśirězowańskego wobceŕka změniś
+barbell-avatar = Hantla
+bike-avatar = Kólaso

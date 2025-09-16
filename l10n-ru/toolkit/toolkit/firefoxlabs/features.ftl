@@ -25,6 +25,8 @@ experimental-features-group-webpage-display =
     .label = Отображение веб-страницы
 experimental-features-group-customize-browsing =
     .label = Настройте свой просмотр
+experimental-features-group-productivity =
+    .label = Продуктивность
 # Contextual Password Manager in sidebar
 experimental-features-contextual-password-manager =
     .label = Пароли на боковой панели
@@ -51,3 +53,23 @@ experimental-features-link-previews-description-no-ai =
 experimental-features-newtab-sections-follow-block =
     .label = Тематические разделы и Отслеживать/Блокировать для Историй Новой вкладки
 experimental-features-newtab-sections-follow-block-description = Организуйте статьи на странице Новая вкладка в тематические разделы (Спорт, Еда, Развлечения и другие) для более структурированного и удобного просмотра. Используйте новые элементы управления Отслеживать и Блокировать, чтобы настроить, какой контент вы видите. <a data-l10n-name="connect">Поделитесь отзывом</a>
+# Firefox Web Apps
+experimental-features-fx-web-apps =
+    .label = Добавьте сайты на панель задач
+# “Add tab to taskbar” is found in the tooltip text of `-taskbar-tab-urlbar-button-open`.
+experimental-features-fx-web-apps-description = Открывайте сайты, которые вы часто посещаете как веб-приложение, с панели задач. Найдите значок «Добавить вкладку на панель задач» справа от адресной строки, чтобы запустить сайт в упрощённом окне со всеми защитами { -brand-product-name }. <a data-l10n-name="connect">Поделитесь отзывом</a>
+
+## New Tab Productivity Widgets
+
+# Lists Widget
+experimental-features-newtab-widget-lists =
+    .label = Списки в { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-description = Всегда помните о своем списке дел, когда будете открывать новую вкладку. От упаковочных листов до списков покупок, составляйте свои планы в { -brand-product-name }. <a data-l10n-name="connect">Поделитесь отзывом</a>
+# Timer Widget
+experimental-features-newtab-widget-timer =
+    .label = Таймер в { -firefox-home-brand-name }
+experimental-features-newtab-widget-timer-description = Установите таймер, чтобы не отвлекаться, подталкивайте себя, чтобы не сходит с пути, или напоминайте о необходимости подзарядиться. <a data-l10n-name="connect">Поделитесь отзывом</a>
+# Lists and Timer Widget (Combined)
+experimental-features-newtab-widget-lists-and-timer =
+    .label = Списки и таймер в { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-and-timer-description = Держите список дел в фокусе внимания, когда открываете новую вкладку. От списков упаковки до списков покупок, составляйте свои планы в { -brand-product-name }. Установите таймер, чтобы не отвлекаться, подталкивайте себя, чтобы не сходить с пути, или напоминайте о необходимости подзарядиться. <a data-l10n-name="connect">Поделитесь отзывом</a>

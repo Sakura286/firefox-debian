@@ -169,11 +169,6 @@ main-context-menu-preview-link =
 main-context-menu-copy-clean-link =
     .label = Čisty wotkaz kopěrować
     .accesskey = t
-# This command copies the link, removing additional
-# query parameters used to track users across sites.
-main-context-menu-strip-on-share-link =
-    .label = Wotkaz bjez slědowanja sydła kopěrować
-    .accesskey = b
 
 ## Media (video/audio) controls
 ##
@@ -275,6 +270,10 @@ main-context-menu-image-info =
 main-context-menu-image-desc =
     .label = Wopisanje pokazać
     .accesskey = o
+# Variables
+#   $engine (String) - Name of the search engine that will perform the search.
+main-context-menu-visual-search =
+    .label = Wobraz z { $engine } pytać
 main-context-menu-video-save-as =
     .label = Widejo składować jako…
     .accesskey = d
@@ -397,3 +396,5 @@ main-context-menu-open-link-in-container-tab =
 main-context-menu-reveal-password =
     .label = Hesło pokazać
     .accesskey = s
+# The label of a badge shown in menu items to call out new features.
+main-context-menu-new-feature-badge = Nowy

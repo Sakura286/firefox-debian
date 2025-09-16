@@ -18,6 +18,7 @@ contextual-manager-passwords-command-import-from-browser = Enporti el alia retum
 contextual-manager-passwords-command-import = Enporti el dosiero …
 contextual-manager-passwords-command-export = Elporti pasvortojn…
 contextual-manager-passwords-command-remove-all = Forviŝi ĉiujn pasvortojn
+contextual-manager-passwords-command-options = Elektebloj
 contextual-manager-passwords-command-settings = Agordoj
 contextual-manager-passwords-command-help = Helpo
 contextual-manager-passwords-os-auth-dialog-caption = { -brand-full-name }
@@ -65,6 +66,12 @@ contextual-manager-passwords-import-success-heading =
 #   $added (number) - Number of added passwords
 #   $modified (number) - Number of modified passwords
 contextual-manager-passwords-import-success-message = Novaj: { $added }, ĝisdatigitaj: { $modified }
+# Variables
+#   $added (number) - Number of added passwords
+#   $modified (number) - Number of modified passwords
+#   $no_change (number) - Number of duplicate passwords
+#   $error (number) - Number of invalid passwords
+contextual-manager-passwords-import-success-message-2 = Novaj: { $added }, ĝisdatigitaj: { $modified }, duobligitaj: { $no_change }, nevalidaj: { $error }
 contextual-manager-passwords-import-detailed-report = Montri detalan raporton
 contextual-manager-passwords-import-success-button = Farita
 contextual-manager-passwords-import-error-heading-and-message =
@@ -152,6 +159,12 @@ contextual-manager-passwords-password-already-exists-error-button = Iri al pasvo
 contextual-manager-passwords-update-password-success-heading =
     .heading = Pasvorto konservita
 contextual-manager-passwords-update-password-success-button = Farita
+contextual-manager-passwords-update-username-success-heading-3 =
+    .heading = Nomo de uzanto konservita
+contextual-manager-passwords-update-username-success-heading-2 =
+    .heading = Nomo de uzanto aldonita
+contextual-manager-passwords-update-username-success-heading =
+    .heading = Nomo de uzanto konservita
 # Message to confirm successful removal of a password/passwords.
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-delete-password-success-heading =
@@ -197,17 +210,21 @@ contextual-manager-passwords-no-username-heading-and-message =
     .heading = Aldoni nomon de uzanto
     .message = Aldoni nomon de uzanto por pli rapide komenci seancon.
 contextual-manager-passwords-add-username-button = Aldoni nomon de uzanto
+contextual-manager-passwords-title = Pasvortoj
 
 ## Login Form
 
 contextual-manager-passwords-create-label =
     .label = Aldoni pasvorton
+contextual-manager-passwords-update-label =
+    .label = Pasvorto ĝisdatigita
 contextual-manager-passwords-edit-label =
     .label = Modifi pasvorton
 contextual-manager-passwords-remove-label =
     .title = Forigi pasvorton
 contextual-manager-passwords-origin-tooltip = Tajpu la ekzaktan adreson, kie vi komencos seancon en tiu ĉi retejo.
 contextual-manager-passwords-username-tooltip = Tajpu la nomon de uzanto, retpoŝtan adreson, aŭ numeron de konto, kiun vi uzos por komenci seancon.
+contextual-manager-passwords-password-tooltip-2 = Tajpu la pasvorton por komenci seancon per tiu ĉi konto.
 contextual-manager-passwords-password-tooltip = Tajpu la pasvorton, kiun vi uzas por komenci seancon per tiu ĉi konto.
 
 ## Password Card
@@ -259,6 +276,22 @@ contextual-manager-view-alert-heading =
     .heading = Montri atentigon
 contextual-manager-view-alert-button =
     .tooltiptext = Revizii atentigon
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-heading-2 =
+    .heading =
+        { $count ->
+            [1] Vidi atentigon
+           *[other] Vidi atentigojn
+        }
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-button-2 =
+    .tooltiptext =
+        { $count ->
+            [1] Revizii atentigon
+           *[other] Revizii atentigojn
+        }
 contextual-manager-show-password-button =
     .aria-label = Montri pasvorton
     .title = Montri pasvorton
@@ -268,6 +301,7 @@ contextual-manager-hide-password-button =
 # The message displayed when the search text does not match any of the user's saved logins.
 contextual-manager-passwords-no-passwords-found-header =
     .heading = Neniu pasvorto trovita
+contextual-manager-passwords-no-passwords-found-message-2 = Provu alian tekston kaj serĉu denove.
 contextual-manager-passwords-no-passwords-found-message = Neniu pasvorto trovita. Provu serĉi ion alian.
 
 ## When the user has no saved passwords, we display the following messages to inform the user they can save
@@ -282,6 +316,8 @@ contextual-manager-passwords-no-passwords-message = Ĉiuj pasvortoj estas ĉifri
 contextual-manager-passwords-no-passwords-get-started-message = Aldoni ilin ĉi tie por komenci.
 # This string is displayed in a button. If the user clicks it, they will be taken to a form to create a new password.
 contextual-manager-passwords-add-manually = Aldoni permane
+# This string encourages the user to save their passwords in Firefox (the "safe spot").
+contextual-manager-passwords-no-passwords-header-2 = Konservi pasvorton en sekura ejo
 
 ## When the user cancels a login that's currently being edited, we display a message to confirm whether
 ## or not the user wants to discard their current edits to the login.
@@ -297,3 +333,8 @@ contextual-manager-passwords-remove-all-passwords-checkbox =
         [1] Jes, forigi pasvorton
        *[other] Yes, remove passwords
     }
+# This string informs the user they need to provide their primary password for FireFox to access their saved passwords in Firefox.
+contextual-manager-primary-password-reauth-header = Tajpu vian ĉefan pasvorton por vidi konservitajn pasvortojn.
+# This string informs the user their primary password is used to authenticate and access their passwords
+contextual-manager-primary-password-reauth-button = Tajpu la ĉefan pasvorton
+contextual-manager-primary-password-learn-more-link = Pli da informo

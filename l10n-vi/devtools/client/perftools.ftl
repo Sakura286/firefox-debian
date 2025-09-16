@@ -98,9 +98,6 @@ perftools-thread-jvm-nimbus =
 perftools-thread-jvm-glean =
     .title = Luồng chính cho Glean telemetry SDK
 
-##
-
-
 ## Onboarding UI labels. These labels are displayed in the new performance panel UI, when
 ## devtools.performance.new-panel-onboarding preference is true.
 
@@ -128,6 +125,8 @@ perftools-presets-graphics-label = Đồ họa
 perftools-presets-graphics-description = Giá trị đặt trước để điều tra lỗi đồ họa trong { -brand-shorter-name }.
 perftools-presets-media-label = Đa phương tiện
 perftools-presets-media-description2 = Giá trị đặt trước để điều tra lỗi âm thanh và video trong { -brand-shorter-name }.
+perftools-presets-ml-label = Học máy (Machine Learning)
+perftools-presets-ml-description2 = Cài đặt trước để điều tra lỗi học máy (machine learning) trong { -brand-shorter-name }.
 perftools-presets-networking-label = Kết nối mạng
 perftools-presets-networking-description = Giá trị đặt trước để điều tra lỗi mạng trong { -brand-shorter-name }.
 # "Power" is used in the sense of energy (electricity used by the computer).
@@ -136,6 +135,3 @@ perftools-presets-power-description = Giá trị đặt trước để điều t
 perftools-presets-debug-label = Gỡ lỗi
 perftools-presets-debug-description = Giá trị đặt trước để gỡ lỗi trong { -brand-shorter-name }. Tải thêm cao, không sử dụng cho công việc về hiệu suất mà sử dụng để tập trung vào việc tìm hiểu hành vi của trình duyệt.
 perftools-presets-custom-label = Tùy chọn
-
-##
-

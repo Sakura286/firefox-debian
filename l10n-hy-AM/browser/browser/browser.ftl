@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,16 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — Գաղտնի դիտարկում
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Գաղտնի դիտարկում
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — Գաղտնի դիտարկում
+       *[other] { -brand-full-name } գաղտնի դիտարկում
+    }
 
 ##
 
@@ -141,6 +143,8 @@ urlbar-default-notification-anchor =
     .tooltiptext = Բացել հաղորդագրության վահանակը
 urlbar-geolocation-notification-anchor =
     .tooltiptext = Բացել տեղադրության հարցման վահանակը
+urlbar-localhost-notification-anchor =
+    .tooltiptext = Կառավարեք այս կայքի տեղական սարքերի մուտքը
 urlbar-xr-notification-anchor =
     .tooltiptext = Բացեք թվացյալ իրականության թույլտվության վահանակը
 urlbar-storage-access-anchor =
@@ -196,13 +200,26 @@ urlbar-result-menu-learn-more-about-firefox-suggest =
 urlbar-result-menu-manage-firefox-suggest =
     .label = Կառավարել { -firefox-suggest-brand-name }-ը
     .accesskey = M
+# Some urlbar suggestions show the user's approximate location as automatically
+# detected by Firefox (e.g., weather suggestions), and this menu item lets the
+# user tell Firefox that the location is not accurate. Typically the location
+# will be a city name, or a city name combined with the name of its parent
+# administrative division (e.g., a province, prefecture, or state).
+urlbar-result-menu-report-inaccurate-location =
+    .label = Հաղորդել անճշտ գտնվելու վայրի մասին
 urlbar-result-menu-show-less-frequently =
     .label = Ցուցադրել հազվադեպ
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = Չցուցադրել եղանակի առաջարկներ
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Բացել ցանկը
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Շնորհակալություն Ձեր արձագանքի համար:
+# A message shown in the urlbar when the user dismisses weather suggestions.
+# Weather suggestions won't be shown at all anymore.
+urlbar-dismissal-acknowledgment-weather = Շնորհակալություն արձագանքի համար: Դուք այլևս չեք տեսնի թրենդային որոնումներ:
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
@@ -228,6 +245,10 @@ urlbar-search-mode-actions = Գործողություններ
 
 urlbar-geolocation-blocked =
     .tooltiptext = Դուք արգելափակել եք տեղադրության տեղեկությունը այս կայքի համար:
+urlbar-localhost-blocked =
+    .tooltiptext = Դուք արգելափակել եք ծանուցումները այս կայքի համար:
+urlbar-local-network-blocked =
+    .tooltiptext = Դուք արգելափակել եք ծանուցումները այս կայքի համար:
 urlbar-xr-blocked =
     .tooltiptext = Դուք արգելափակել եք թվացյալ իրականության սարքի մատչումը այս կայքի համար։
 urlbar-web-notifications-blocked =
@@ -353,6 +374,7 @@ quickactions-downloads2 = Ցուցադրել ներբեռնումները
 quickactions-cmd-downloads = ներբեռնումներ
 # Opens about:addons page in the extensions section
 quickactions-extensions = Կառավարել ընդլայնումները
+quickactions-cmd-extensions2 = ընդլայնումներ, հավելումներ
 quickactions-cmd-extensions = ընդլայնումներ
 # Opens Firefox View
 quickactions-firefoxview = Բացել { -firefoxview-brand-name }ը
@@ -379,7 +401,6 @@ quickactions-cmd-print = տպել
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Պահել էջը որպես PDF
 quickactions-cmd-savepdf2 = pdf, պահպանել էջը
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Բացել գաղտնի պատուհան
 quickactions-cmd-private = գաղտնի դիտարկում
@@ -391,12 +412,19 @@ quickactions-restart = Վերամեկնարկել { -brand-short-name }-ը
 quickactions-cmd-restart = վերամեկնարկել
 # Opens the screenshot tool
 quickactions-screenshot3 = Ստանալ էկրանի հանույթը
+quickactions-cmd-screenshot2 = էկրանի նկար, էկրանի նկար անել
 quickactions-cmd-screenshot = էկրանի հանույթ
 # Opens about:preferences
 quickactions-settings2 = Կառավարել կարգավորումները
+# "manage" should match the corresponding command, which is “Manage settings” in English.
+quickactions-cmd-settings2 = կարգավորումներ, նախապատվություններ, ընտրանքներ, կառավարել
 quickactions-cmd-settings = կարգավորումներ, նախապատվություններ, ընտրանքներ
 # Opens about:addons page in the themes section
 quickactions-themes = Կառավարեք ոճերը
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-themes2 = ոճեր, հավելումներ
 quickactions-cmd-themes = Ոճեր
 # Opens a SUMO article explaining how to update the browser
 quickactions-update = Թարմացնել { -brand-short-name }­-ը
@@ -587,9 +615,6 @@ sharing-warning-proceed-to-tab =
 sharing-warning-disable-for-session =
     .label = Անջ. պաշտպանությունը ա/շրջանի համար
 
-## DevTools F12 popup
-
-
 ## URL Bar
 
 # This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
@@ -599,6 +624,10 @@ urlbar-search-mode-indicator-close =
 # engine is unknown.
 urlbar-placeholder =
     .placeholder = Որոնեք կամ մուտքագրեք հասցե
+# This placeholder is used when not in search mode and searching in the urlbar
+# is disabled via the keyword.enabled pref.
+urlbar-placeholder-keyword-disabled =
+    .placeholder = Խմբագրել էլ. փոստը
 # This placeholder is used in search mode with search engines that search the
 # entire web.
 # Variables
@@ -651,6 +680,8 @@ urlbar-go-button =
     .tooltiptext = Գնալ Հասցեի Տողում նշված հասցեով
 urlbar-page-action-button =
     .tooltiptext = Էջի գործույթները
+urlbar-revert-button =
+    .tooltiptext = Ցուցադրել հասցեն տեղորոշման վահանակում
 
 ## Action text shown in urlbar results, usually appended after the search
 ## string or the url, like "result value - action text".
@@ -676,6 +707,8 @@ urlbar-result-action-visit = Այցելել
 # Variables
 # $container (String): the name of the target container
 urlbar-result-action-switch-tab-with-container = Փոխարկել ներդիրին · <span>{ $container }</span>
+# Used when the target tab is in a tab group that doesn't have a label.
+urlbar-result-action-tab-group-unnamed = Անանուն խումբ
 # Allows the user to visit a URL that was previously copied to the clipboard.
 urlbar-result-action-visit-from-clipboard = Այցելություն սեղմնատախտակից
 # Directs a user to press the Tab key to perform a search with the specified
@@ -724,6 +757,55 @@ urlbar-result-action-calculator-result-3 = = { NUMBER($result, useGrouping: "fal
 # Variables
 #  $result (String): the string representation for a formula result
 urlbar-result-action-calculator-result-decimal = = { NUMBER($result, maximumSignificantDigits: 9) }
+# The title of a weather suggestion in the urlbar. The temperature and unit
+# substring should be inside a <strong> tag. If the temperature and unit are not
+# adjacent in the localization, it's OK to include only the temperature in the
+# tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+#   $region (String) - The name of the city's region or country. Depending on
+#       the user's location in relation to the city, this may be the name or
+#       abbreviation of one of the city's administrative divisions like a
+#       province or state, or it may be the name of the city's country.
+urlbar-result-weather-title = <strong>{ $temperature }°{ $unit }</strong> { $city }, { $region }-ում
+# The title of a weather suggestion in the urlbar only including the city. The
+# temperature and unit substring should be inside a <strong> tag. If the
+# temperature and unit are not adjacent in the localization, it's OK to include
+# only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</strong>  { $city }-ում
+# Shows the name of the provider of weather data in a weather suggestion in the
+# urlbar.
+# Variables:
+#   $provider (String) - The name of the weather-data provider. It will be the
+#       name of a company, organization, or service.
+urlbar-result-weather-provider-sponsored = { $provider } ∙ Հովանավորվում է
+
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = Ստացեք ֆոնդային շուկայի տվյալները անմիջապես որոնման դաշտում
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Ցուցադրել առաջարկներ
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Ոչ հիմա
+urlbar-result-realtime-opt-in-dismiss = Բաց թողնել
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = Չցուցադրել այս առաջարկները
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = Չցուցադրել այս առաջարկները
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = Շնորհակալություն արձագանքի համար: Դուք այլևս չեք տեսնի թրենդային որոնումներ:
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = Շնորհակալություն արձագանքի համար: Դուք այլևս չեք տեսնի թրենդային որոնումներ:
 
 ## Strings used for buttons in the urlbar
 
@@ -751,11 +833,15 @@ urlbar-searchmode-actions =
     .label = Գործողություններ
 urlbar-searchmode-exit-button =
     .tooltiptext = Փակել
+urlbar-searchmode-default =
+    .tooltiptext = Սկզբնադիր որոնիչ
 # Label shown on the top of Searchmode Switcher popup. After this label, the
 # available search engines will be listed.
 urlbar-searchmode-popup-description = Այս անգամ որոնել հետևյալով՝
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Որոնման կարգավորումներ
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Նոր
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1055,6 +1141,8 @@ navbar-accessible =
     .aria-label = Ուղղորդում
 navbar-downloads =
     .label = Ներբեռնումներ
+navbar-overflow-2 =
+    .tooltiptext = Լրացուցիչ գործիքներ
 navbar-overflow =
     .tooltiptext = Լր. գործիքներ...
 # Variables:
@@ -1080,6 +1168,10 @@ tabs-toolbar-new-tab =
 tabs-toolbar-list-all-tabs =
     .label = Ցուցադրել բոլոր էջերը
     .tooltiptext = Ցուցադրել բոլոր էջերը
+
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = Տեղադրեք ներդիրը այստեղ՝ ամրացնելու համար
 
 ## Infobar shown at startup to suggest session-restore
 
@@ -1179,6 +1271,10 @@ popup-notification-addon-install-unsigned =
     .value = (Չստուգված)
 popup-notification-xpinstall-prompt-learn-more = Իմացեք ավելին հավելումների ապահով տեղակայման մասին
 popup-notification-xpinstall-prompt-block-url = Դիտել մանրամասները
+# Note: Access key is set to p to match "private" in the corresponding localized label.
+popup-notification-addon-privatebrowsing-checkbox2 =
+    .label = Թույլատրել ընդլայնման աշխատանքը գաղտնի դիտարկմամբ
+    .accesskey = p
 
 ## Pop-up warning
 
@@ -1225,3 +1321,58 @@ file-picker-crashed-show-in-folder =
 ## Onboarding Finish Setup checklist
 
 onboarding-checklist-button-label = Ավարտել կարգավորումը
+onboarding-aw-finish-setup-button =
+    .label = Ավարտել տեղակայումը
+    .tooltiptext = Ավարտել { -brand-short-name }-ի տեղակայումը
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = Ուժեղացված հետագծման պաշտպանությունը միացված է
+trustpanel-etp-label-disabled = Ուժեղացված հետագծման պաշտպանությունը անջատված է
+trustpanel-connection-label-secure = Կապակցումն ապահով է
+trustpanel-connection-label-insecure = Կապակցումն անվտանգ չէ
+trustpanel-header-enabled = { -brand-product-name }--ը պաշտպանված է
+trustpanel-header-disabled = Դուք անջատեցիք պաշտպանությունը
+trustpanel-clear-cookies-button = Մաքրել թխուկները և կայքի տվյալները
+trustpanel-privacy-link = Գաղտնիության կարգավորումներ
+trustpanel-clear-cookies-subview-button-clear = Մաքրել
+trustpanel-clear-cookies-subview-button-cancel = Չեղարկել
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = Միացման անվտանգություն { $host }-ի համար
+trustpanel-connection-secure = Դուք անվտանգ կապակցվել եք այս կայքի հետ։
+trustpanel-connection-not-secure = Այս կայքի հետ դուք կապակցված եք անապահով կերպով։
+trustpanel-siteinformation-morelink = Մանրամասն տեղեկություններ
+trustpanel-blocker-see-all = Տեսնել բոլորը
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = Հետևողականության պաշտպանություն { $host }-ի համար
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header =
+    { $count ->
+        [one] <span>{ $count } </span> Հետագծիչ արգելափակված է այս կայքում
+       *[other] <span>{ $count } </span> Հետագծիչներ արգելափակված են այս կայքում
+    }
+trustpanel-list-label-tracking-content = Հետագծվող բովանդակություն
+trustpanel-list-label-fingerprinter =
+    { $count ->
+        [one] { $count } մատնահետք
+       *[other] { $count } մատնահետքեր
+    }
+trustpanel-list-label-social-tracking =
+    { $count ->
+        [one] { $count } սոցիալական մեդիա հետագծիչ
+       *[other] { $count } սոցիալական մեդիա հետագծիչներ
+    }
+trustpanel-list-label-cryptominer =
+    { $count ->
+        [one] { $count } Կրիպտոմայներ
+       *[other] { $count } Կրիպտոմայներներ
+    }
+trustpanel-tracking-cookies-tab-list-header = Հետևյալ կայքերը փորձում են հետագծել ձեզ՝
+trustpanel-tracking-content-tab-list-header = Հետևյալ կայքերը փորձում են հետևել ձեզ՝

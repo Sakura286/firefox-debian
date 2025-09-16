@@ -39,11 +39,20 @@ edit-profile-page-delete-button =
 edit-profile-page-avatar-selector-opener-link = Mbosako’i
 avatar-selector-icon-tab = Ta’ãngachu’i
 avatar-selector-custom-tab = Mboavapyre
+avatar-selector-cancel-button =
+    .label = Heja
+avatar-selector-save-button =
+    .label = Ñongatu
+avatar-selector-upload-file = Ehupi marandurenda
+avatar-selector-drag-file = Térã emongu’e marandurenda ko’ápe
+avatar-selector-add-image = Embojuaju ta’ãnga
+avatar-selector-crop = Ñemitỹ
 edit-profile-page-no-name = Embohéra ko mba’ete ejuhu hag̃ua upéi. Embohéra ambuekuaa uperire.
 edit-profile-page-duplicate-name = Pe mba’ete réra ojeporúma. Eheka téra pyahu.
 edit-profile-page-profile-saved = Ñongatupyre
 new-profile-page-title = Mba’ete pyahu
 new-profile-page-header = Emboava pe mba’ete pyahu
+new-profile-page-header-description = Peteĩteĩva mba’ete ha’eño, upévare ne ñeikundaha rembiasakue ha ñemboheko oñeñongatu peteĩteĩ mba’etépe. Avei, { -brand-short-name } oñangareko nde rekoñemíre ñepyrũha guive.
 new-profile-page-learn-more = Eikuaave
 new-profile-page-input-placeholder =
     .placeholder = Eiporavo téra “Mba’apo” térã “Tapichaite”
@@ -86,6 +95,8 @@ profiles-light-theme = Tesakã
 profiles-dark-theme = Ypytũ
 # The default system theme
 profiles-system-theme = Apopyvusu
+profiles-system-theme-title =
+    .title = Emoĩ téma apopyvusugua
 # This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-marigold-theme-2 = Sa’yju narã overáva
 # This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
@@ -100,6 +111,38 @@ profiles-ocean-theme-2 = Hovy mbarete
 profiles-terracotta-theme-2 = Pytã ladríllo
 # This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-moss-theme-2 = Ehecha ygáu
+profiles-gray-theme = Hũngy
+profiles-gray-theme-title =
+    .title = Emoĩ téma hũngýva
+profiles-yellow-theme = Sa’yju
+profiles-yellow-theme-title =
+    .title = Emoĩ téma sa’yjúva
+profiles-orange-theme = Narãha
+profiles-orange-theme-title =
+    .title = Emoĩ téma narãva
+profiles-red-theme = Ñanduti
+profiles-red-theme-title =
+    .title = Emoĩ téma pytãva
+profiles-pink-theme = Pytãngy
+profiles-pink-theme-title =
+    .title = Emoĩ téma pytãngýva
+profiles-purple-theme = Pytãũ
+profiles-purple-theme-title =
+    .title = Emoĩ téma pytãũva
+profiles-violet-theme = Líla
+profiles-violet-theme-title =
+    .title = Emoĩ téma lilaũva
+profiles-blue-theme = Hovy
+profiles-blue-theme-title =
+    .title = Emoĩ téma hovýva
+profiles-green-theme = Vérde
+profiles-green-theme-title =
+    .title = Emoĩ téma hovýũva
+profiles-cyan-theme = Hovyũ
+profiles-cyan-theme-title =
+    .title = Emoĩ téma siánva
+profiles-custom-theme-title =
+    .title = Emoĩ téma nemba’etéva
 
 ## Alternative text for default profile icons
 
@@ -107,20 +150,109 @@ book-avatar-alt =
     .alt = Aranduka
 briefcase-avatar-alt =
     .alt = Kuatiaryru
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = Canvas
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-alt =
+    .alt = Mba’e’apokuaa
 flower-avatar-alt =
     .alt = Yvoty
+folder-avatar-alt =
+    .alt = Ñongatuha
+hammer-avatar-alt =
+    .alt = Mbotaha
 heart-avatar-alt =
     .alt = Korasõ
+heart-rate-avatar-alt =
+    .alt = Korasõ tytýi
+history-avatar-alt =
+    .alt = Tembiasakue
+leaf-avatar-alt =
+    .alt = Kuatia
+lightbulb-avatar-alt =
+    .alt = Myesakãha
+makeup-avatar-alt =
+    .alt = Moporãha
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = Ñe’ẽmondo
+musical-note-avatar-alt =
+    .alt = Purahéi nóta
+palette-avatar-alt =
+    .alt = Paléta
+paw-print-avatar-alt =
+    .alt = Pypore
+plane-avatar-alt =
+    .alt = Aviõ
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = Oĩva
 shopping-avatar-alt =
     .alt = Mba’yruguata’i jejoguaha
+soccer-avatar-alt =
+    .alt = Mangapykuaa
+sparkle-single-avatar-alt =
+    .alt = Mba’erendy
 star-avatar-alt =
     .alt = Mbyja
+video-game-controller-avatar-alt =
+    .alt = Videojuego rechaha
+custom-avatar-alt =
+    .alt = Avatar mboavapyre
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = Favicon ypykuéva
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = Itavera
+barbell-avatar-alt =
+    .alt = Bárra mba’epohýi reheve
+bike-avatar-alt =
+    .alt = Vísi
 
 ## Labels for default avatar icons
 
 book-avatar = Aranduka
 briefcase-avatar = Kuatiaryru
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = Canvas
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar = Mba’e’apokuaa
+custom-avatar = Avatar mboavapyre
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = Favicon ypykuéva
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = Itavera
 flower-avatar = Yvoty
+folder-avatar = Ñongatuha
+hammer-avatar = Mbotaha
 heart-avatar = Korasõ
+heart-rate-avatar = Korasõ tytýi
+history-avatar = Tembiasakue
+leaf-avatar = Kuatia
+lightbulb-avatar = Myesakãha
+makeup-avatar = Moporãha
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = Ñe’ẽmondo
+musical-note-avatar = Purahéi nóta
+palette-avatar = Paléta
+paw-print-avatar = Pypore
+plane-avatar = Aviõ
+# Present refers to a gift box, not the current time period
+present-avatar = Oĩva
 shopping-avatar = Mba’yruguata’i jejoguaha
+soccer-avatar = Mangapykuaa
+sparkle-single-avatar = Mba’erendy
 star-avatar = Mbyja
+video-game-controller-avatar = Videojuego rechaha
+custom-avatar-crop-back-button =
+    .aria-label = Tapykue
+custom-avatar-crop-view =
+    .aria-label = Ta’ãnga rechaha michĩva
+custom-avatar-crop-area =
+    .aria-label = Emoĩporã ñekytirã
+custom-avatar-drag-handle =
+    .aria-label = Emoambue ñekytirã tuichakue
+barbell-avatar = Bárra mba’epohýi reheve
+bike-avatar = Vísi

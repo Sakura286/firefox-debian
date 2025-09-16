@@ -217,7 +217,7 @@ shortcuts-input =
     .placeholder = Մուտքագրեք դյուրացնում
 shortcuts-browserAction2 = Ակտիվացնել գործիքագոտու կոճակը
 shortcuts-pageAction = Ակտիվացրեք էջի գործողությունը
-shortcuts-sidebarAction = Բացել/Փակել կողային վահանակը
+shortcuts-sidebarAction = Բացել/Փակել կողագոտին
 shortcuts-modifier-mac = Ներառել Ctrl, Alt, կամ ⌘
 shortcuts-modifier-other = Ներառեք Ctrl  կամ  Alt
 shortcuts-invalid = Անվավեր համադրություն
@@ -474,12 +474,8 @@ details-notification-unsigned2 =
     .message = { $name }-ը չէր կարող վավերացվել { -brand-short-name }-ում օգտագործման համար։ Կատարվել է նախազգուշացմամբ։
 details-notification-unsigned-link = Ավելի շատ տեղեկություն
 details-notification-blocked = { $name }-ը անջատվել է` անվտանգություն կամ կայունություն ապահովելու նպատակով:
-details-notification-blocked2 =
-    .message = { $name }-ը անջատվել է` անվտանգություն կամ կայունություն ապահովելու նպատակով:
 details-notification-blocked-link = Ավելի շատ տեղեկություն
 details-notification-softblocked = Հայտնի է, որ { $name }-ը պատճառում է ապահովության կամ կայունության խնդիրներ:
-details-notification-softblocked2 =
-    .message = Հայտնի է, որ { $name }-ը պատճառում է ապահովության կամ կայունության խնդիրներ:
 details-notification-softblocked-link = Ավելի շատ տեղեկություն
 details-notification-gmp-pending = { $name }-ը շուտով կտեղադրվի:
 details-notification-gmp-pending2 =
@@ -493,10 +489,3 @@ plugins-openh264-name = OpenH264 Video Codec, որը մատակարարում է
 plugins-openh264-description = Այս բաղադրիչը ինքնաբար տեղադրված է Mozilla-ի կողմից և համապատասխանում է WebRTC բնութագրին և WebRTC-ը միացնելու համար կանչում է սարքեր, որոնք պահանջում են H.264 տեսանյութի կոդեկ: Այցելեք http://www.openh264.org/ կայք՝ դիտելու համար կոդեկի բնագիրը:
 plugins-widevine-name = Widevine Content Decryption Module՝ Google Inc.-ի կողմից
 plugins-widevine-description = Այս բաղադրիչը հնարավորություն է տալիս նվագարկել գաղտնագրված մեդիան՝ գաղտնագրված մեդիայի ընդարձակման հատկորոշման համաձայն: Գաղտնագրված մեդիան սովորաբար օգտագործվում է կայքերի կողմից պրեմիում մեդիա բովանդակությունը պատճենելուց պաշտպանվելու համար: Այցելեք https://www.w3.org/TR/encrypted-media/՝ գաղտնագրված մեդիայի ընդարձակման վերաբերյալ լրացուցիչ տեղեկություններ ստանալու համար:
-
-## Headings for the Permissions tab in `about:addons` when the data collection
-## feature is enabled.
-
-
-## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
-

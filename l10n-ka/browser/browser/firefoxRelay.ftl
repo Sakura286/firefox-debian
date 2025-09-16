@@ -23,6 +23,7 @@ firefox-relay-opt-in-title-1 = დაიცავით საკუთარი
 # This is preceded by firefox-relay-opt-in-title-1 (on a different line), which
 # ends with a colon. You might need to adapt the capitalization of this string.
 firefox-relay-opt-in-subtitle-1 = გამოიყენეთ { -relay-brand-name } ელფოსტის შესანიღბად
+firefox-relay-use-mask-title-1 = გამოიყენეთ ელფოსტის ნიღაბი
 firefox-relay-use-mask-title = გამოიყენეთ { -relay-brand-name } ელფოსტის შესანიღბად
 # This is followed, on a new line, by firefox-relay-opt-in-subtitle-a
 firefox-relay-opt-in-title-a = აირიდეთ ჯართი ელფოსტის უფასო შენიღბვით.
@@ -71,7 +72,8 @@ firefox-relay-and-fxa-opt-in-confirmation-enable-button-basic-info =
 ## The "with-domain" variation of the Relay offer popup
 
 firefox-relay-and-fxa-popup-notification-header-with-domain = მიიღეთ უფასო ნიღაბი
-firefox-relay-and-fxa-popup-notification-first-sentence-with-domain = დაიცავით საფოსტო ყუთი <label data-l10n-name="firefox-relay-learn-more-url">ელფოსტის უფასო ნიღბით</label>, რომელიც დაფარავს ნამდვილ მისამართს. წერილები <label data-l10n-name="firefox-fxa-and-relay-offer-domain">ამ საიტიდან</label> ჩვეულებრივ მოგივათ, მაგრამ თქვენი მისამართი შეინიღბება.
+firefox-relay-and-fxa-popup-notification-first-sentence-with-domain = დაიცავით საფოსტო ყუთი უსარგებლო წერილებისგან <label data-l10n-name="firefox-relay-learn-more-url">ელფოსტის უფასო ნიღბით</label>, რომელიც დაფარავს ნამდვილ მისამართს. წერილები <label data-l10n-name="firefox-fxa-and-relay-offer-domain">ამ საიტიდან</label> ჩვეულებრივ მოგივათ, მაგრამ თქვენი მისამართი შენიღბული იქნება.
+firefox-relay-and-fxa-popup-notification-first-sentence = დაიცავით საფოსტო ყუთი უსარგებლო წერილებისგან <label data-l10n-name="firefox-relay-learn-more-url">ელფოსტის უფასო ნიღბით, რომელსაც { -relay-brand-name }</label> გთავაზობთ და რომელიც დაფარავს ნამდვილ მისამართს. წერილები <label data-l10n-name="firefox-fxa-and-relay-offer-domain">ამ საიტიდან</label> ჩვეულებრივ მოგივათ, მაგრამ თქვენი მისამართი შენიღბული იქნება.
 firefox-relay-and-fxa-popup-notification-second-sentence-with-domain = ჯერ შექმენით ანგარიში ან შედით, რომ გამოიყენოთ ელფოსტის ნიღაბი
 firefox-relay-and-fxa-opt-in-confirmation-enable-button-with-domain =
     .label = ანგარიშის შექმნა

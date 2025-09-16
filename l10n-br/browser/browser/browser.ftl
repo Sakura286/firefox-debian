@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,16 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — Merdeiñ prevez
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Merdeiñ prevez
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — Merdeiñ prevez
+       *[other] { -brand-full-name } Merdeiñ prevez
+    }
 
 ##
 
@@ -362,7 +364,6 @@ quickactions-cmd-print = moullañ
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Enrollañ ar bajenn evel PDF
 quickactions-cmd-savepdf2 = pdf, enrollañ ar bajenn
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Digeriñ ur prenestr prevez
 quickactions-cmd-private = Merdeiñ prevez
@@ -591,6 +592,10 @@ urlbar-search-mode-indicator-close =
 # engine is unknown.
 urlbar-placeholder =
     .placeholder = Bizskrivit un termen da glask pe ur chomlec'h
+# This placeholder is used when not in search mode and searching in the urlbar
+# is disabled via the keyword.enabled pref.
+urlbar-placeholder-keyword-disabled =
+    .placeholder = Skrivañ ar chomlec’h
 # This placeholder is used in search mode with search engines that search the
 # entire web.
 # Variables
@@ -670,6 +675,8 @@ urlbar-result-action-visit = Gweladenniñ
 # Variables
 # $container (String): the name of the target container
 urlbar-result-action-switch-tab-with-container = Mont d’an ivinell · <span>{ $container }</span>
+# Used when the target tab is in a tab group that doesn't have a label.
+urlbar-result-action-tab-group-unnamed = Strollad dizanv
 # Allows the user to visit a URL that was previously copied to the clipboard.
 urlbar-result-action-visit-from-clipboard = Gweladenniñ adalek ho kolver
 # Directs a user to press the Tab key to perform a search with the specified
@@ -716,6 +723,33 @@ urlbar-result-action-calculator-result-3 = = { NUMBER($result, useGrouping: "fal
 # Variables
 #  $result (String): the string representation for a formula result
 urlbar-result-action-calculator-result-decimal = = { NUMBER($result, maximumSignificantDigits: 9) }
+# The title of a weather suggestion in the urlbar including a region and
+# country. The temperature and unit substring should be inside a <strong> tag.
+# If the temperature and unit are not adjacent in the localization, it's OK to
+# include only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+#   $region (String) - The name or abbreviation of one of the city's
+#       administrative divisions like a province or state.
+#   $country (String) - The name of the city's country.
+urlbar-result-weather-title-with-country = <strong>{ $temperature }°{ $unit }</strong> e { $city }, { $region }, { $country }
+# The title of a weather suggestion in the urlbar only including the city. The
+# temperature and unit substring should be inside a <strong> tag. If the
+# temperature and unit are not adjacent in the localization, it's OK to include
+# only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</strong> e { $city }
+# Shows the name of the provider of weather data in a weather suggestion in the
+# urlbar.
+# Variables:
+#   $provider (String) - The name of the weather-data provider. It will be the
+#       name of a company, organization, or service.
+urlbar-result-weather-provider-sponsored = { $provider } · Paeroniet
 
 ## Strings used for buttons in the urlbar
 
@@ -743,11 +777,15 @@ urlbar-searchmode-actions =
     .label = Oberoù
 urlbar-searchmode-exit-button =
     .tooltiptext = Serriñ
+urlbar-searchmode-default =
+    .tooltiptext = Lusker enklask dre ziouer
 # Label shown on the top of Searchmode Switcher popup. After this label, the
 # available search engines will be listed.
 urlbar-searchmode-popup-description = Ar wech-mañ, klask gant:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Arventennoù enklask
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Nevez
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -795,6 +833,9 @@ urlbar-group-recent-searches =
 #  $engine (String): the name of the search engine providing the trending suggestions
 urlbar-group-trending =
     .label = Diouzh ar c’hiz war { $engine }
+# Label shown above sponsored suggestions in the urlbar results.
+urlbar-group-sponsored =
+    .label = Paeroniet
 urlbar-result-menu-trending-why =
     .label = Perak e welan kement-mañ?
     .accesskey = P
@@ -1034,6 +1075,8 @@ navbar-accessible =
     .aria-label = Merdeiñ
 navbar-downloads =
     .label = Pellgargadurioù
+navbar-overflow-2 =
+    .tooltiptext = Muioc'h a ostilhoù
 navbar-overflow =
     .tooltiptext = Muioc'h a ostilhoù…
 # Variables:
@@ -1065,9 +1108,6 @@ tabs-toolbar-list-all-tabs =
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
 restore-session-startup-suggestion-message = <strong>Digeriñ an ivinelloù kent?</strong> Gallout a rit assav hoc'h estez kent adalek al lañser arload { -brand-short-name } <img data-l10n-name="icon"/>, dindan Roll istor
 restore-session-startup-suggestion-button = Diskouez din penaos ober
-
-## Infobar shown when the user tries to open a file picker and file pickers are blocked by enterprise policy
-
 
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
 
@@ -1105,10 +1145,6 @@ unified-extensions-button-quarantined =
     .tooltiptext =
         Askouezhioù
         Ul lodenn eus an askouezhioù n'int ket aotreet
-
-## Unified extensions button when some extensions are disabled (e.g. through add-ons blocklist).
-## Note that the new line is intentionally part of the tooltip.
-
 
 ## Private browsing reset button
 
@@ -1207,5 +1243,10 @@ file-picker-crashed-show-in-folder =
     .label = Diskouez en teuliad
     .accessKey = t
 
-## Onboarding Finish Setup checklist
+## The urlbar trust panel
 
+trustpanel-clear-cookies-subview-button-clear = Skarzhañ
+trustpanel-clear-cookies-subview-button-cancel = Nullañ
+trustpanel-connection-not-secure = N’oc’h ket kennasket d’al lec’hienn-mañ en un doare sur.
+trustpanel-siteinformation-morelink = Muioc’h a ditouroù diwar-benn al lec’hienn
+trustpanel-blocker-see-all = Gwelet pep tra

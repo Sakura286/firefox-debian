@@ -562,6 +562,12 @@ void RunTestsContent(SandboxTestingChild* child) {
     // this sandbox it should be blocked (ENOSYS).
     return ioctl(0, _IOW('b', 0, uint64_t), nullptr);
   });
+
+  child->ErrnoValueTest("send_with_flag"_ns, ENOSYS, [] {
+    char c = 0;
+    return send(0, &c, 1, MSG_CONFIRM);
+  });
+
 #  endif  // XP_LINUX
 
 #  ifdef XP_MACOSX
@@ -720,6 +726,11 @@ void RunTestsSocket(SandboxTestingChild* child) {
                "recvmmsg should return -1 with EAGAIN given that no datagrams "
                "are available");
     return 0;
+  });
+
+  child->ErrnoValueTest("send_with_flag"_ns, ENOSYS, [] {
+    char c = 0;
+    return send(0, &c, 1, MSG_OOB);
   });
 
   child->ErrnoValueTest("ioctl_dma_buf"_ns, ENOSYS, [] {

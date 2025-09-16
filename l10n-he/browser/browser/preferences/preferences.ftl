@@ -4,9 +4,6 @@
 
 do-not-track-description = שליחת חיווי ”נא לא לעקוב” לאתרים שאין ברצונך שיעקבו אחריך
 do-not-track-removal = איננו תומכים עוד בחיווי ”נא לא לעקוב”
-do-not-track-description2 =
-    .label = שליחת בקשה של ״נא לא לעקוב״ לאתרים
-    .accesskey = נ
 do-not-track-learn-more = מידע נוסף
 do-not-track-option-default-content-blocking-known =
     .label = רק כאשר { -brand-short-name } מוגדר לחסום רכיבי מעקב מוכרים
@@ -16,6 +13,8 @@ global-privacy-control-description =
     .label = להורות לאתרים לא למכור או לשתף את הנתונים שלי
     .accesskey = מ
 non-technical-privacy-header = העדפות פרטיות של אתרים
+non-technical-privacy-label =
+    .aria-label = { non-technical-privacy-header }
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -235,7 +234,7 @@ browser-layout-horizontal-tabs =
     .label = לשוניות אופקיות
 browser-layout-horizontal-tabs-desc = להציג בחלק העליון של הדפדפן
 browser-layout-vertical-tabs =
-    .label = לשוניות אנוכיות
+    .label = לשוניות אנכיות
 browser-layout-vertical-tabs-desc = להציג בצד, בסרגל הכלים
 browser-layout-show-sidebar =
     .label = הצגת סרגל צד
@@ -268,10 +267,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = בחירות הצבעים שלך דורסות את מראה האתר. <a data-l10n-name="colors-link">ניהול צבעים</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = בחירות הצבעים שלך דורסות את מראה האתר.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = ניהול ערכות נושא של { -brand-short-name } ב<a data-l10n-name="themes-link">הרחבות וערכות נושא</a>
@@ -361,6 +356,9 @@ download-choose-folder =
 download-always-ask-where =
     .label = לשאול תמיד היכן לשמור קבצים
     .accesskey = ק
+download-private-browsing-delete =
+    .label = מחיקת קבצים שהורדו בגלישה פרטית כאשר כל החלונות הפרטיים נסגרים
+    .accesskey = מ
 applications-header = יישומים
 applications-description = בחירה כיצד { -brand-short-name } יטפל בקבצים שהורדו מהרשת או ביישומים שיהיו בשימוש במהלך הגלישה.
 applications-filter =
@@ -651,6 +649,9 @@ home-prefs-weather-header =
     .label = מזג אוויר
 home-prefs-weather-description = תחזית היום במבט חטוף
 home-prefs-weather-learn-more-link = מידע נוסף
+home-prefs-trending-search-header =
+    .label = חיפושים פופולריים
+home-prefs-trending-search-description = נושאים פופולריים שאנשים מחפשים לעתים קרובות
 # "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
 home-prefs-support-firefox-header =
     .label = תמיכה ב־{ -brand-product-name }
@@ -1012,6 +1013,8 @@ forms-primary-pw-change =
 forms-primary-pw-former-name = { "" }
 forms-primary-pw-fips-title = מצבך כרגע הוא FIPS. ‏FIPS דורש ססמה ראשית לא־ריקה.
 forms-master-pw-fips-desc = שינוי הססמה נכשל
+forms-windows-sso =
+    .label = לאפשר SSO של Windows עבור חשבונות של Microsoft, עבודה או לימודים
 forms-windows-sso-learn-more-link = מידע נוסף
 windows-passkey-settings-label = ניהול passkeys בהגדרות המערכת
 
@@ -1263,8 +1266,23 @@ content-blocking-etp-standard-tcp-rollout-description = הגנת עוגיות מ
 content-blocking-etp-standard-tcp-rollout-learn-more = מידע נוסף
 content-blocking-etp-standard-tcp-title = כולל הגנת עוגיות מלאה, תכונת הפרטיות העוצמתית ביותר שלנו אי פעם
 content-blocking-warning-title = לתשומת לבך!
+content-blocking-and-isolating-etp-warning-description-3 = הגדרה זו עלולה לגרום לאתרים מסוימים לא להציג תוכן או לתפקד כראוי. אנו מספקים חריגות אופציונליות עבור אתרים שאנו יודעים שעשויים להיות מושפעים מהתצורה שלך. כדי להפחית את הסיכוי לאתרים שבורים, יש לאפשר את החריגות האלו. אם אתר נראה שבור, ניתן לכבות את הגנת המעקב עבור אותו אתר כדי לטעון את כל התוכן ולדווח על הבעיה כדי שנוכל לסייע לתקן אותה עבור כולם.
 content-blocking-and-isolating-etp-warning-description-2 = הגדרה זו עלולה לגרום לאתרים מסויימים שלא להציג תוכן או שלא לעבוד כראוי. אם נראה שאתר מסויים שבור, באפשרותך לכבות את הגנת המעקב עבור אותו אתר כדי לטעון את כל התוכן.
 content-blocking-warning-learn-how = מידע נוסף
+content-blocking-baseline-exceptions =
+    .label = לאפשר ל־{ -brand-short-name } להחיל באופן אוטומטי חריגות הנדרשות כדי להימנע משבירה של אתרים.
+content-blocking-convenience-exceptions =
+    .label = להחיל באופן אוטומטי גם חריגות הנדרשות לתקן בעיות קלות ולהפוך תכונות נוחיות לזמינות.
+# This option to fix minor site issues must be used with the option to fix major site issues (string content-blocking-baseline-exceptions-2)
+content-blocking-convenience-exceptions-2 =
+    .label = משחזר דברים כמו סרטונים במאמר או מקטעי תגובות על־ידי ביטול חסימה של אלמנטים שעשויים להכיל רכיבי מעקב. פעולה זו יכולה להפחית בעיות באתרים אך מציעה הגנה פחותה יותר. יש להשתמש בו עם תיקונים לבעיות משמעותיות.
+content-blocking-baseline-label = תיקון בעיות משמעותיות באתרים (מומלץ)
+content-blocking-convenience-label = תיקון בעיות קלות באתרים
+content-blocking-exceptions-subheader = תיקון בעיות באתרים
+content-blocking-baseline-uncheck-warning-dialog-title = האם ברצונך לכבות את התיקונים?
+content-blocking-baseline-uncheck-warning-dialog-body = הגדרה זו מסייעת לתקן את בעיות האתרים הנפוצות ביותר. אם הגדרה זו תכובה, ייתכן שחלק מהאתרים לא יפעלו, ו־{ -brand-short-name } לא יוכל לסייע בפתרון בעיות אלו.
+content-blocking-baseline-uncheck-warning-dialog-ok-button = כיבוי התיקונים
+content-blocking-baseline-uncheck-warning-dialog-cancel-button = להשאיר את התיקונים פעילים
 content-blocking-reload-description = יהיה עליך לטעון מחדש את הלשוניות שלך כדי להחיל שינויים אלו.
 content-blocking-reload-tabs-button =
     .label = טעינת כל הלשוניות מחדש
@@ -1317,6 +1335,14 @@ tracking-manage-exceptions =
 permissions-header = הרשאות
 permissions-location = מיקום
 permissions-location-settings =
+    .label = הגדרות…
+    .accesskey = ה
+permissions-localhost = יישומים ושירותים של מכשירים
+permissions-localhost-settings =
+    .label = הגדרות…
+    .accesskey = ה
+permissions-local-network = מכשירים ברשת המקומית
+permissions-local-network-settings =
     .label = הגדרות…
     .accesskey = ה
 permissions-xr = מציאות מדומה
@@ -1411,8 +1437,6 @@ addon-recommendations-link = מידע נוסף
 # or builds with no Telemetry support available.
 collection-health-report-disabled = דיווח נתונים מנוטרל עבור תצורת בנייה זו
 collection-backlogged-crash-reports-with-link = לאפשר ל־{ -brand-short-name } לשלוח דיווחי קריסה שנצטברו בשמך <a data-l10n-name="crash-reports-link">מידע נוסף</a>
-    .accesskey = ק
-collection-backlogged-crash-reports = לאפשר ל־{ -brand-short-name } לשלוח דיווחי קריסה שנצטברו בשמך
     .accesskey = ק
 privacy-segmentation-section-header = תכונות חדשות שמשפרות את הגלישה שלך
 privacy-segmentation-section-description = כשאנחנו מציעים תכונות המשתמשות בנתונים שלך כדי להעניק לך חוויה אישית יותר:

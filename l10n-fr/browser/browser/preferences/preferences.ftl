@@ -4,9 +4,6 @@
 
 do-not-track-description = Envoyer aux sites web un signal « Ne pas me pister » indiquant que vous ne souhaitez pas être pisté·e
 do-not-track-removal = Le signal « Ne pas me pister » n’est plus pris en charge
-do-not-track-description2 =
-    .label = Demander aux sites web de « Ne pas me pister »
-    .accesskey = e
 do-not-track-learn-more = En savoir plus
 do-not-track-option-default-content-blocking-known =
     .label = Seulement quand { -brand-short-name } est paramétré pour bloquer les traqueurs connus
@@ -16,6 +13,8 @@ global-privacy-control-description =
     .label = Demander aux sites web de ne pas vendre ni partager mes données
     .accesskey = D
 non-technical-privacy-header = Préférences de confidentialité des sites web
+non-technical-privacy-label =
+    .aria-label = { non-technical-privacy-header }
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -30,7 +29,7 @@ settings-page-title = Paramètres
 # is the name of the CSS property. It is intended only to adjust the element's width.
 # Do not translate.
 search-input-box2 =
-    .style = width: 19em
+    .style = width: 19.5em
     .placeholder = Rechercher dans les paramètres
 managed-notice = Votre navigateur est géré par votre organisation.
 managed-notice-info-icon =
@@ -71,6 +70,8 @@ focus-search =
     .key = f
 close-button =
     .aria-label = Fermer
+do-not-track-removal2 =
+    .label = Le signal « Ne pas me pister » n’est plus pris en charge
 
 ## Browser Restart Dialog
 
@@ -268,10 +269,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = Vos sélections de couleurs changent l’apparence des sites web. <a data-l10n-name="colors-link">Gérer les couleurs</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = Vos sélections de couleurs changent l’apparence des sites web.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Gérez les thèmes de { -brand-short-name } depuis la section <a data-l10n-name="themes-link">Extensions et thèmes</a>
@@ -659,7 +656,7 @@ home-prefs-trending-search-header =
 home-prefs-trending-search-description = Sujets populaires et fréquemment recherchés
 # "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
 home-prefs-support-firefox-header =
-    .label = Apportez votre soutien à { -brand-product-name }
+    .label = Soutenir { -brand-product-name }
 home-prefs-mission-message = Nos sponsors soutiennent notre mission de créer un meilleur Web
 home-prefs-mission-message-learn-more-link = Découvrir comment
 # Variables:
@@ -1272,8 +1269,28 @@ content-blocking-etp-standard-tcp-rollout-description = La protection totale con
 content-blocking-etp-standard-tcp-rollout-learn-more = En savoir plus
 content-blocking-etp-standard-tcp-title = Inclut la protection totale contre les cookies, notre fonctionnalité de protection de la vie privée la plus puissante
 content-blocking-warning-title = Attention !
+content-blocking-and-isolating-etp-warning-description-3 = Ce paramètre peut empêcher certains sites web d’afficher du contenu ou de fonctionner correctement. Nous proposons des exceptions facultatives pour les sites web que nous savons susceptibles d’être affectés par vos paramètres. Afin de diminuer le risque de dysfonctionnement des sites, il est conseillé d’autoriser ces exceptions pour les traqueurs. Si un site semble cassé, vous pouvez désactiver la protection contre le pistage pour ce site, charger l’ensemble du contenu et signaler le problème afin que nous puissions le résoudre pour tout le monde.
+content-blocking-warning-title-2 = Il se peut que certains sites ne fonctionnent pas correctement lorsque la protection stricte contre le pistage est activée
+# “Fix site issues” references the string content-blocking-exceptions-subheader
+content-blocking-and-isolating-etp-warning-description-4 = { -brand-short-name } recommande d’utiliser les paramètres « Résoudre les problèmes des sites » pour réduire le nombre de fonctionnalités et de contenus défectueux. Si un site semble cassé, essayez de désactiver la protection contre le pistage pour ce site afin de charger tout le contenu.
 content-blocking-and-isolating-etp-warning-description-2 = Ce paramètre peut empêcher certains sites web d’afficher du contenu ou de fonctionner correctement. Si un site semble cassé, vous pouvez désactiver la protection contre le pistage pour que ce site puisse charger tout le contenu.
 content-blocking-warning-learn-how = Me montrer comment faire
+content-blocking-baseline-exceptions =
+    .label = Autoriser { -brand-short-name } à appliquer automatiquement les exceptions nécessaires pour éviter tout dysfonctionnement majeur des sites web.
+content-blocking-baseline-exceptions-2 =
+    .label = Aide à charger les sites et les fonctionnalités en débloquant uniquement les éléments essentiels pouvant contenir des traqueurs. Corrige les problèmes les plus courants.
+content-blocking-convenience-exceptions =
+    .label = Appliquer également de manière automatique les exceptions qui sont uniquement nécessaires pour corriger des problèmes mineurs et pour rendre accessibles des fonctionnalités pratiques.
+# This option to fix minor site issues must be used with the option to fix major site issues (string content-blocking-baseline-exceptions-2)
+content-blocking-convenience-exceptions-2 =
+    .label = Restaure des éléments tels que des vidéos dans un article ou des sections de commentaires en débloquant des éléments qui peuvent contenir des traqueurs. Cela peut réduire les problèmes des sites, mais offre une moins bonne protection. Doit être utilisé avec les correctifs pour les problèmes majeurs.
+content-blocking-baseline-label = Résoudre les problèmes majeurs des sites (recommandé)
+content-blocking-convenience-label = Résoudre les problèmes mineurs des sites
+content-blocking-exceptions-subheader = Résoudre les problèmes des sites
+content-blocking-baseline-uncheck-warning-dialog-title = Voulez-vous vraiment désactiver les correctifs ?
+content-blocking-baseline-uncheck-warning-dialog-body = Ce paramètre permet de résoudre les problèmes les plus courants sur les sites. Si vous le désactivez, certains sites peuvent ne pas fonctionner et { -brand-short-name } ne sera pas en mesure de vous aider à résoudre ces problèmes.
+content-blocking-baseline-uncheck-warning-dialog-ok-button = Désactiver les correctifs
+content-blocking-baseline-uncheck-warning-dialog-cancel-button = Conserver les correctifs
 content-blocking-reload-description = Vous devrez actualiser vos onglets pour appliquer ces modifications.
 content-blocking-reload-tabs-button =
     .label = Actualiser tous les onglets
@@ -1328,10 +1345,18 @@ permissions-location = Localisation
 permissions-location-settings =
     .label = Paramètres…
     .accesskey = a
+permissions-localhost = Applications et services de l’appareil
+permissions-localhost-settings =
+    .label = Paramètres…
+    .accesskey = a
+permissions-local-network = Appareils du réseau local
+permissions-local-network-settings =
+    .label = Paramètres…
+    .accesskey = a
 permissions-xr = Réalité virtuelle
 permissions-xr-settings =
     .label = Paramètres…
-    .accesskey = t
+    .accesskey = a
 permissions-camera = Caméra
 permissions-camera-settings =
     .label = Paramètres…
@@ -1344,7 +1369,7 @@ permissions-microphone-settings =
 permissions-speaker = Sélection du haut-parleur
 permissions-speaker-settings =
     .label = Paramètres…
-    .accesskey = t
+    .accesskey = a
 permissions-notification = Notifications
 permissions-notification-settings =
     .label = Paramètres…
@@ -1421,8 +1446,6 @@ addon-recommendations-link = En savoir plus
 # or builds with no Telemetry support available.
 collection-health-report-disabled = L’envoi de données est désactivé pour cette configuration de compilation
 collection-backlogged-crash-reports-with-link = Autoriser { -brand-short-name } à envoyer des rapports de plantage en attente en votre nom <a data-l10n-name="crash-reports-link">En savoir plus</a>
-    .accesskey = v
-collection-backlogged-crash-reports = Autoriser { -brand-short-name } à envoyer des rapports de plantage en attente en votre nom
     .accesskey = v
 privacy-segmentation-section-header = De nouvelles fonctionnalités qui améliorent votre navigation
 privacy-segmentation-section-description = Lorsque nous proposons des fonctionnalités qui utilisent vos données pour vous offrir une expérience plus personnelle :

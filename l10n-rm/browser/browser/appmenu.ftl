@@ -170,6 +170,9 @@ profiler-popup-capture-shortcut =
         [macos] ⌃⇧2
        *[other] Ctrl+Shift+2
     }
+profiler-button-dropmarker =
+    .label = Avrir la panela dal profiler
+    .tooltiptext = Avrir la panela dal profiler
 
 ## Profiler presets
 ## They are shown in the popup's select box.
@@ -196,6 +199,9 @@ profiler-popup-presets-graphics-label =
 profiler-popup-presets-media-description2 = Preselecziun per examinar sbagls dad audio e video en { -brand-shorter-name }.
 profiler-popup-presets-media-label =
     .label = Multimedia
+profiler-popup-presets-ml-description = Preselecziun per la diagnosa da problems en connex cun l’emprender maschinal en { -brand-shorter-name }.
+profiler-popup-presets-ml-label =
+    .label = Emprender maschinal
 profiler-popup-presets-networking-description = Preselecziun per examinar sbagls da rait en { -brand-shorter-name }.
 profiler-popup-presets-networking-label =
     .label = Rait

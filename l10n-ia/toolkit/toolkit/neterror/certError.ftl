@@ -21,9 +21,6 @@ cert-error-trust-symantec = Le certificatos emittite per GeoTrust, RapidSSL, Sym
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-trust-certificate-transparency = { -brand-short-name } non confide in { $hostname } perque illo non poteva provar que illo satisface le public requisitos de transparentia del certificato.
-# Variables:
-#   $hostname (string) - Hostname of the website with cert error.
-cert-error-revoked = Le sitos web prova lor identitate via certificatos. { -brand-short-name } non se fide de { $hostname } perque illo usa un certificato que ha essite revocate.
 cert-error-untrusted-default = Le certificato non proveni de un fonte digne de fide.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -57,7 +54,7 @@ cert-error-code-prefix-link = Codice de error: <a data-l10n-name="error-code-lin
 # Variables:
 #   $hostname (string) - Hostname of the website with SSL error.
 #   $errorMessage (string) - Error message corresponding to the type of error we are experiencing.
-cert-error-ssl-connection-error = Un error occurreva durante un connexion a { $hostname }. { $errorMessage }
+cert-error-ssl-connection-error = Un error ha occurrite durante un connexion a { $hostname }. { $errorMessage }
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-symantec-distrust-description = Le sitos web garanti lor identitate per certificatos, le quales es emittite per autoritates de certification. Le major parte del navigatores non confide plus in le certificatos emittite per GeoTrust, RapidSSL, Symantec, Thawte e VeriSign. { $hostname } usa un certificato de un de iste autoritates. Consequentemente, le identitate del sito web non pote esser garantite.
@@ -117,22 +114,22 @@ fp-learn-more-about-time-related-errors = Saper plus sur le resolution de proble
 ## Variables:
 ##   $hostname (string) - Hostname of the website with cert error.
 
-cert-error-revoked-certificate = { -brand-short-name } blocava tu visita a iste sito perque le certificato fornite pro { $hostname } ha essite revocate e non plus es de confidentia.
-cert-error-bad-signature = { -brand-short-name } blocava tu visita a iste sito perque le firma sur le certificato fornite pro { $hostname } non es valide.
-cert-error-key-pinning-failure = { -brand-short-name } blocava tu visita a iste sito perque le certificato fornite pro { $hostname } usa un clave public differente que expectate.
-cert-error-bad-der = { -brand-short-name } blocava tu visita a iste sito perque le certificato fornite pro { $hostname } non es correctemente codificate.
-cert-error-cert-not-in-name-space = { -brand-short-name } blocava tu visita a iste sito perque le certificato fornite pro { $hostname } non seque le limitationes de nomine de un certificato que lo publicava.
-cert-error-inadequate-cert-type = { -brand-short-name } blocava tu visita a iste sito perque le certificato fornite pro { $hostname } non es permittite esser usate per un servitor de web.
-cert-error-path-len-constraint-invalid = { -brand-short-name } blocava tu visita a iste sito perque le certificato fornite pro { $hostname } ha troppe certificatos intermedie in le route al certificato radice.
-cert-error-invalid-key = { -brand-short-name } blocava tu visita a iste sito perque le certificato fornite pro { $hostname } ha un clave que es non valide. Multo probabilemente, illo es troppo micre pro esser secur.
-cert-error-unknown-critical-extension = { -brand-short-name } blocava tu visita a iste sito perque le certificato fornite pro { $hostname } contine un extension critic non supportate.
-cert-error-extension-value-invalid = { -brand-short-name } blocava tu visita a iste sito perque le certificato fornite pro { $hostname } contine un extension non valide.
-cert-error-untrusted-issuer = { -brand-short-name } blocava tu visita a iste sito perque le certificato fornite pro { $hostname } era publicate per un autoritate de certification que non plus es de confidentia.
-cert-error-untrusted-cert = { -brand-short-name } blocava tu visita a iste sito perque le certificato fornite pro { $hostname } es marcate como non de confidentia.
-cert-error-invalid-integer-encoding = { -brand-short-name } blocava tu visita a iste sito perque le certificato fornite pro { $hostname } contine un codification de un numero integre non valide. I.a. le numeros serial negative, le modulos RSA negative, e le codificationes plus longe que necessari es causas commun.
-cert-error-unsupported-keyalg = { -brand-short-name } blocava tu visita a iste sito perque le certificato fornite pro { $hostname } ha un typo de clave non supportate.
-cert-error-issuer-no-longer-trusted = { -brand-short-name } blocava tu visita a iste sito perque le autoritate de certification que emitteva le certificato fornite pro { $hostname } non plus es de confidentia.
-cert-error-signature-algorithm-mismatch = { -brand-short-name } blocava tu visita a iste sito perque le algorithmo de firma del certificato fornite pro { $hostname } non concorda con su campo de algorithmo de firma.
+cert-error-revoked-certificate = { -brand-short-name } ha blocate tu visita a iste sito perque le certificato fornite pro { $hostname } ha essite revocate e non es plus digne de fide.
+cert-error-bad-signature = { -brand-short-name } ha blocate tu visita a iste sito perque le signatura sur le certificato fornite pro { $hostname } non es valide.
+cert-error-key-pinning-failure = { -brand-short-name } ha blocate tu visita a iste sito perque le certificato fornite pro { $hostname } usa un clave public altere que le clave expectate.
+cert-error-bad-der = { -brand-short-name } ha blocate tu visita a iste sito perque le certificato fornite pro { $hostname } non es correctemente codificate.
+cert-error-cert-not-in-name-space = { -brand-short-name } ha blocate tu visita a iste sito perque le certificato fornite pro { $hostname } non seque le limitationes de nomine imponite per un certificato que lo ha emittite.
+cert-error-inadequate-cert-type = { -brand-short-name } ha blocate tu visita a iste sito perque le certificato fornite pro { $hostname } non es autorisate a esser usate per un servitor web.
+cert-error-path-len-constraint-invalid = { -brand-short-name } ha blocate tu visita a iste sito perque le certificato fornite pro { $hostname } ha troppo de certificatos intermedie in le percurso al certificato radice.
+cert-error-invalid-key = { -brand-short-name } ha blocate tu visita a iste sito perque le certificato fornite pro { $hostname } ha un clave que es non valide. Multo probabilemente, illo es troppo micre pro esser secur.
+cert-error-unknown-critical-extension = { -brand-short-name } ha blocate tu visita a iste sito perque le certificato fornite pro { $hostname } contine un extension critic non supportate.
+cert-error-extension-value-invalid = { -brand-short-name } ha blocate tu visita a iste sito perque le certificato fornite pro { $hostname } contine un extension non valide.
+cert-error-untrusted-issuer = { -brand-short-name } ha blocate tu visita a iste sito perque le certificato fornite pro { $hostname } ha essite publicate per un autoritate de certification que non es plus digne de fide.
+cert-error-untrusted-cert = { -brand-short-name } ha blocate tu visita a iste sito perque le certificato fornite pro { $hostname } es marcate como non digne de fide.
+cert-error-invalid-integer-encoding = { -brand-short-name } ha blocate tu visita a iste sito perque le certificato fornite pro { $hostname } contine un codification de un numero integre non valide. Le causas le plus commun es numeros de serie negative, modulos RSA negative, e codificationes plus longe que necessari.
+cert-error-unsupported-keyalg = { -brand-short-name } ha blocate tu visita a iste sito perque le certificato fornite pro { $hostname } ha un typo de clave non supportate.
+cert-error-issuer-no-longer-trusted = { -brand-short-name } ha blocate tu visita a iste sito perque le autoritate de certification que ha emittite le certificato fornite pro { $hostname } non es plus digne de fide.
+cert-error-signature-algorithm-mismatch = { -brand-short-name } ha blocate tu visita a iste sito perque le algorithmo de signatura del certificato fornite pro { $hostname } non concorda con su campo de algorithmo de signatura.
 
 ## Messages used for certificate error titles
 
@@ -141,7 +138,7 @@ deniedPortAccess-title = Iste adresse es restringite
 # "Hmm" is a sound made when considering or puzzling over something.
 # You don't have to include it in your translation if your language does not have a written word like this.
 dnsNotFound-title = Hmm. Nos ha problemas a trovar iste sito.
-internet-connection-offline-title = Il pare que il ha un problema con tu connexion internet.
+internet-connection-offline-title = Il pare haber un problema con tu connexion a internet.
 dns-not-found-trr-only-title2 = Possible risco de securitate cercante iste dominio
 dns-not-found-native-fallback-title2 = Possibile risco de securitate cercante in iste dominio
 fileNotFound-title = File non trovate
@@ -167,6 +164,7 @@ redirectLoop-title = Le pagina non redirige correctemente
 unknownSocketType-title = Responsa inexpectate del servitor
 nssFailure2-title = Connexion secur fallite
 csp-xfo-error-title = { -brand-short-name } non pote aperir iste pagina
+corruptedContentErrorv2-title = Error de contento corrupte
 corruptedContentError-title = Error de contento corrumpite
 sslv3Used-title = Incapace de connecter se securmente
 inadequateSecurityError-title = Tu connexion non es secur

@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = Chatbot IA
-menu-view-review-checker =
-    .label = Verificadore de retzensiones
 menu-view-contextual-password-manager =
     .label = Craes
 sidebar-options-menu-button =
@@ -84,9 +82,6 @@ sidebar-context-menu-customize-sidebar =
 sidebar-context-menu-close-remote-tab =
     .label = Serra s’ischeda in { $deviceName }
 
-## Labels for sidebar history context menu items
-
-
 ## Labels for sidebar menu items.
 
 sidebar-menu-genai-chat-label =
@@ -99,8 +94,6 @@ sidebar-menu-bookmarks-label =
     .label = Sinnalibros
 sidebar-menu-customize-label =
     .label = Personaliza sa barra laterale
-sidebar-menu-review-checker-label =
-    .label = Verificadore de retzensiones
 sidebar-menu-contextual-password-manager-label =
     .label = Craes
 

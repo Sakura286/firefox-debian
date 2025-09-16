@@ -51,11 +51,20 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Preguntar a { $provider }
+genai-menu-open-generic =
+    .label = Abrir chatbot IA
+# $provider (string) - name of the provider
+genai-menu-open-provider =
+    .label = Abrir { $provider }
 genai-menu-remove-generic =
     .label = Eliminar chatbot IA
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = Eliminar { $provider }
+genai-menu-remove-sidebar =
+    .label = Eliminar de la barra lateral
+genai-menu-new-badge = Nuevo
+genai-menu-summarize-page = Resumir página
 genai-input-ask-generic =
     .placeholder = Preguntar al chatbot IA…
 # $provider (string) - name of the provider
@@ -82,6 +91,18 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Ocultar acceso directo del chatbot
+genai-menu-choose-chatbot =
+    .label = Seleccionar un chatbot IA
+genai-menu-ask-generic-2 =
+    .label = Preguntar al chatbot IA
+    .accesskey = h
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = Preguntar a { $provider }
+    .accesskey = g
+genai-menu-no-provider-2 =
+    .label = Preguntar a un chatbot IA
+    .accesskey = h
 
 ## Chatbot header
 
@@ -105,6 +126,15 @@ genai-options-hide-shortcut =
     .label = Ocultar acceso directo al seleccionar texto
 genai-options-about-chatbot =
     .label = Acerca de chatbots IA en { -brand-short-name }
+
+## Chatbot message
+
+genai-page-warning =
+    .message = Esto es solo un resumen parcial dado que la página es bastante extensa.
+
+## Chatbot footer
+
+genai-page-button-summarize = Resumir página
 
 ## Chatbot onboarding
 
@@ -140,6 +170,15 @@ genai-onboarding-select-primary = Empezar a chatear
 genai-chatbot-contextual-title = Usar un chatbot de IA sin cambiar de pestaña
 genai-chatbot-contextual-subtitle = Chatee y navegue simultáneamente al añadir un chatbot de IA en la barra lateral de { -brand-short-name }.
 genai-chatbot-contextual-button = Seleccionar un chatbot
+genai-chatbot-summarize-title = ¡Nuevo! Resumir páginas con un solo clic
+genai-chatbot-summarize-button = Resumir página
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-provider-subtitle = Haga clic derecho en el chatbot IA en la barra lateral y seleccione “Resumir página”.
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-generic-subtitle = Haga clic derecho en el botón de destellos en la barra lateral y elija “Resumir página”. La primera vez, también elegirá un chatbot IA.
+# “Summarize page” should be consistent with the translation for the string genai-page-button-summarize
+genai-chatbot-summarize-footer-provider-subtitle = Abra el chatbot IA en la barra lateral y seleccione “Resumir página” en la parte inferior.
+genai-chatbot-summarize-footer-generic-subtitle = Agregue un chatbot IA a la barra lateral de { -brand-short-name } para resumir rápidamente las páginas.
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -185,3 +224,44 @@ link-preview-reading-time =
         [one] { $range } min de tiempo de lectura
        *[other] { $range } mins de tiempo de lectura
     }
+# Error message displayed when a link preview cannot be generated
+link-preview-error-message = No hay disponible una vista previa de este enlace.
+# Text for the link to visit the original URL when in error state
+link-preview-visit-link = Visitar enlace
+# Error message when we can't generate key points (summary highlights or main ideas of page content) for a page
+link-preview-generation-error-missing-data = No podemos generar los puntos clave de esta página web.
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = Se produjo un error.
+# Text for the retry link when generation fails
+link-preview-generation-retry = Vuelva a intentarlo
+# Button that opens the Link Preview settings
+link-preview-settings-button =
+    .title = Configuración de la vista previa del enlace
+link-preview-settings-enable =
+    .label = Habilitar vistas previas de enlaces
+    .description = Use el atajo o haga clic derecho sobre el enlace para ver el título, una descripción y más información de la página.
+link-preview-settings-key-points =
+    .label = Permitir que el motor de IA lea el comienzo de la página y genere puntos clave
+link-preview-settings-long-press =
+    .label = Atajo. Haga clic en el enlace durante 1 segundo (mantenga presionado el botón)
+# Title that appears when user is shown the opt-in flow for link previews
+link-preview-optin-title = ¿Desea ver más información generada con IA?
+# Message that appears when user is shown the opt-in flow for link previews
+link-preview-optin-message = { -brand-short-name } utiliza IA para leer el comiendo de la página y generar puntos clave. Para proteger su privacidad, esto solo ocurre en su dispositivo.
+# Onboarding card title for long press
+link-preview-onboarding-title-long-press = Novedad. Mantenga presionado el enlace para obtener una vista previa
+# Onboarding card description for long press
+link-preview-onboarding-description-long-press = Obtenga una descripción breve, conozca cuánto tiempo le tomará leer la página y más información para decidir si vale la pena abrir el enlace. Esta opción también está disponible si hace clic derecho en el enlace.
+# Header for the key points section
+link-preview-key-points-header = Puntos clave
+# Disclaimer for AI-generated key points
+link-preview-key-points-disclaimer = Los puntos clave se generan con IA y podrían contener errores.
+# Progress message for the first-time setup
+# $progress (number) - The percentage value 1-100 indicating the progress of the setup.
+link-preview-setup = Configuración inicial • <strong>{ $progress } %</strong>
+# Message indicating faster performance after initial setup
+link-preview-setup-faster-next-time = La próxima vez, la generación de puntos clave demorará menos tiempo.
+# Onboarding card See a preview button
+link-preview-onboarding-button = Obtener vista previa
+# Onboarding card Close button
+link-preview-onboarding-close = Cerrar

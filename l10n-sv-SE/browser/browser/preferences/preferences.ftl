@@ -4,9 +4,6 @@
 
 do-not-track-description = Skicka webbplatser en “Spåra inte”-signal att du inte vill bli spårad
 do-not-track-removal = Vi stöder inte längre signalen "Spåra inte".
-do-not-track-description2 =
-    .label = Skicka en "Spåra inte"-begäran till webbplatser
-    .accesskey = S
 do-not-track-learn-more = Läs mer
 do-not-track-option-default-content-blocking-known =
     .label = Endast när { -brand-short-name } är inställt för att blockera kända spårare
@@ -16,6 +13,8 @@ global-privacy-control-description =
     .label = Säg till webbplatser att inte sälja eller dela mina data
     .accesskey = S
 non-technical-privacy-header = Sekretessinställningar för webbplatsen
+non-technical-privacy-label =
+    .aria-label = { non-technical-privacy-header }
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -71,6 +70,8 @@ focus-search =
     .key = f
 close-button =
     .aria-label = Stäng
+do-not-track-removal2 =
+    .label = Vi stöder inte längre signalen "Spåra inte".
 
 ## Browser Restart Dialog
 
@@ -268,10 +269,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = Dina färgval åsidosätter webbplatsens utseende. <a data-l10n-name="colors-link">Hantera färger</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = Dina färgval åsidosätter webbplatsens utseende.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Hantera { -brand-short-name } teman i <a data-l10n-name="themes-link">Tillägg och teman</a>
@@ -1272,8 +1269,28 @@ content-blocking-etp-standard-tcp-rollout-description = Totalt skydd mot kakor i
 content-blocking-etp-standard-tcp-rollout-learn-more = Lär dig mer
 content-blocking-etp-standard-tcp-title = Inkluderar totalt skydd mot kakor, vår mest kraftfulla integritetsfunktion någonsin
 content-blocking-warning-title = Se upp!
+content-blocking-and-isolating-etp-warning-description-3 = Den här inställningen kan göra att vissa webbplatser inte visar innehåll eller fungerar korrekt. Vi tillhandahåller valfria undantag för webbplatser som vi vet kan påverkas av din konfiguration. För att minska risken för trasiga webbplatser, tillåt dessa spårningsundantag. Om en webbplats verkar trasig kan du stänga av spårningsskydd för den webbplatsen för att läsa in allt innehåll och rapportera problemet så att vi kan hjälpa till att åtgärda det för alla.
+content-blocking-warning-title-2 = Vissa webbplatser kan sluta fungera med det strikta spårningsskyddet
+# “Fix site issues” references the string content-blocking-exceptions-subheader
+content-blocking-and-isolating-etp-warning-description-4 = { -brand-short-name } rekommenderar att du använder inställningarna för "Åtgärda webbplatsproblem" för att minska skadade webbplatsfunktioner och innehåll. Om en webbplats verkar trasig kan du prova att stänga av spårningsskydd för den webbplatsen för att ladda allt innehåll.
 content-blocking-and-isolating-etp-warning-description-2 = Denna inställning kan göra att vissa webbplatser inte visar innehåll eller fungerar korrekt. Om en webbplats verkar trasig kanske du vill inaktivera spårningsskydd för den webbplatsen för att ladda allt innehåll.
 content-blocking-warning-learn-how = Lär dig hur
+content-blocking-baseline-exceptions =
+    .label = Tillåt { -brand-short-name } att automatiskt tillämpa undantag som krävs för att undvika större webbplatsfel.
+content-blocking-baseline-exceptions-2 =
+    .label = Hjälper till att ladda webbplatser och funktioner genom att endast avblockera viktiga element som kan innehålla spårare. Täcker de vanligaste problemen.
+content-blocking-convenience-exceptions =
+    .label = Tillämpa även undantag automatiskt som bara krävs för att åtgärda mindre problem och göra bekvämlighetsfunktioner tillgängliga.
+# This option to fix minor site issues must be used with the option to fix major site issues (string content-blocking-baseline-exceptions-2)
+content-blocking-convenience-exceptions-2 =
+    .label = Återställer saker som videor i en artikel eller kommentarsfält genom att avblockera element som kan innehålla spårare. Detta kan minska webbplatsproblem men erbjuder mindre skydd. Måste användas med korrigeringar för större problem.
+content-blocking-baseline-label = Åtgärda större webbplatsproblem (rekommenderas)
+content-blocking-convenience-label = Åtgärda mindre webbplatsproblem
+content-blocking-exceptions-subheader = Åtgärda webbplatsproblem
+content-blocking-baseline-uncheck-warning-dialog-title = Är du säker på att du vill inaktivera korrigeringar?
+content-blocking-baseline-uncheck-warning-dialog-body = Den här inställningen hjälper till att åtgärda de vanligaste webbplatsproblemen. Om du inaktiverar den kanske vissa webbplatser inte fungerar, och { -brand-short-name } kommer inte att kunna hjälpa till att felsöka dessa problem.
+content-blocking-baseline-uncheck-warning-dialog-ok-button = Stäng av korrigeringar
+content-blocking-baseline-uncheck-warning-dialog-cancel-button = Behåll korrigeringar på
 content-blocking-reload-description = Du måste ladda om dina flikar för att kunna tillämpa ändringarna.
 content-blocking-reload-tabs-button =
     .label = Ladda om alla flikar
@@ -1328,6 +1345,14 @@ permissions-location = Plats
 permissions-location-settings =
     .label = Inställningar…
     .accesskey = t
+permissions-localhost = Enhetens appar och tjänster
+permissions-localhost-settings =
+    .label = Inställningar…
+    .accesskey = n
+permissions-local-network = Lokala nätverksenheter
+permissions-local-network-settings =
+    .label = Inställningar…
+    .accesskey = n
 permissions-xr = Virtuell verklighet
 permissions-xr-settings =
     .label = Inställningar…
@@ -1421,8 +1446,6 @@ addon-recommendations-link = Läs mer
 # or builds with no Telemetry support available.
 collection-health-report-disabled = Datarapportering är inaktiverad för den här byggkonfigurationen
 collection-backlogged-crash-reports-with-link = Tillåt { -brand-short-name } att skicka eftersläpande felrapporter för din räkning <a data-l10n-name="crash-reports-link">Läs mer</a>
-    .accesskey = f
-collection-backlogged-crash-reports = Tillåt { -brand-short-name } att skicka eftersläpande felrapporter för din räkning
     .accesskey = f
 privacy-segmentation-section-header = Nya funktioner som förbättrar din surfning
 privacy-segmentation-section-description = När vi erbjuder funktioner som använder din data för att ge dig en mer personlig upplevelse:

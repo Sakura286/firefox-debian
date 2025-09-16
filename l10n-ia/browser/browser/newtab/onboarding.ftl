@@ -55,9 +55,6 @@ mr1-onboarding-import-primary-button-label-attribution = Importar de { $previous
 mr1-onboarding-theme-header = Personalisa lo
 mr1-onboarding-theme-subtitle = Personalisa { -brand-short-name } con un thema.
 mr1-onboarding-theme-secondary-button-label = Non ora
-newtab-wallpaper-onboarding-title = Prova un tocco de color
-newtab-wallpaper-onboarding-subtitle = Eliger un fundo pro dar a tu Nove scheda un apparentia fresc.
-newtab-wallpaper-onboarding-primary-button-label = Fixar un fundo de schermo
 # System theme uses operating system color settings
 mr1-onboarding-theme-label-system = Thema del systema
 mr1-onboarding-theme-label-light = Clar
@@ -206,7 +203,7 @@ mr2022-onboarding-existing-pin-header = Gratias pro amar { -brand-product-name }
 mr2022-onboarding-existing-pin-subtitle = Lancea un internet plus san de ubique con un sol clic. Nostre ultime actualisation es plen de nove cosas que nos pensa tu adorara.
 # Subtitle will be used on the welcome screen for existing users
 # when they already have Firefox pinned but not set as default
-mr2022-onboarding-existing-set-default-only-subtitle = Usa un navigator que defende tu confidentialitate dum tu ambula circum le web. Nostre ultime actualisation es plen de cosas que tu adora.
+mr2022-onboarding-existing-set-default-only-subtitle = Usa un navigator que defende tu confidentialitate durante que tu naviga per le web. Nostre ultime actualisation es plen de cosas que tu adora.
 mr2022-onboarding-existing-pin-checkbox-label = Adde equalmente le navigation private de { -brand-short-name }
 
 ## MR2022 New User Set Default screen strings
@@ -329,8 +326,6 @@ mr2022-onboarding-privacy-segmentation-image-alt =
     .aria-label = Manos de pelle clar e de pelle obscur que se da le cinque
 mr2022-onboarding-gratitude-image-alt =
     .aria-label = Vision de un sol ponente per un fenestra con un vulpe e un planta de interno sur un appoio del fenestra
-mr2022-onboarding-colorways-image-alt =
-    .aria-label = Un mano pinge con pulverisator un collage multicolor de un oculo verde, un scarpa orange, un ballon corbe rubie, bonettos auricular purpuree,corde blau e corona jalne
 
 ## Device migration onboarding
 
@@ -355,7 +350,7 @@ amo-picker-collection-link = Discoperi altere additivos
 onboarding-easy-setup-security-and-privacy-title = A nos place mantener te secur
 onboarding-easy-setup-security-and-privacy-subtitle = Nostre navigator supportate per un organisation sin fin d lucro adjuta stoppar le companias de sequer secretemente tu movimentos circum le web.
 # Mobile download screen
-onboarding-mobile-download-security-and-privacy-title = Resta cryptate dum tu passa inter tu apparatos
+onboarding-mobile-download-security-and-privacy-title = Resta cryptate quando tu passa inter apparatos
 onboarding-mobile-download-security-and-privacy-subtitle = Quando tu es synchronisate, { -brand-short-name } crypta tu contrasignos, marcapaginas, e altero. In addition tu pote recuperar le schedas de tu altere apparatos.
 # Gratitude screen
 onboarding-gratitude-security-and-privacy-title = { -brand-short-name } es tu supporto
@@ -447,10 +442,16 @@ onboarding-checklist-sign-up = Registrate o accede a tu conto
 
 tab-groups-onboarding-feature-callout-title = Prova le gruppos de schedas pro minus disordine, plus concentration
 tab-groups-onboarding-feature-callout-subtitle = Organisa te trahente un scheda al summitate de un altere pro crear tu prime gruppo.
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-create-group-title-3 = Trova quandocunque tu gruppos de schedas in le menu Listar tote le schedas.
 tab-groups-onboarding-create-group-title-2 = Trova hic tu gruppos de schedas in omne momento.
 tab-groups-onboarding-create-group-no-alltabs-button-title = Pro trovar tu gruppos, cerca los in le barra de adresse.
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-saved-groups-title-3 = Si tu claudeva un gruppo de schedas, reaperi lo quandocunque per le menu Listar tote le schedas.
 tab-groups-onboarding-saved-groups-title-2 = Quando tu claude un gruppo de schedas, tu pote reaperir lo hic in omne momento.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Pro trovar tu gruppos claudite, cerca los in le barra de adresse.
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-session-restore-title-2 = Reaperi tu gruppos de schedas quandocunque per le menu Listar tote le schedas.
 tab-groups-onboarding-session-restore-title = Reaperi tu gruppos de schedas hic in omne momento.
 tab-groups-onboarding-dismiss = OK
 

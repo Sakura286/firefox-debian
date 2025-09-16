@@ -149,6 +149,8 @@ perftools-presets-graphics-label = Graphics
 perftools-presets-graphics-description = Preset for investigating graphics bugs in { -brand-shorter-name }.
 perftools-presets-media-label = Media
 perftools-presets-media-description2 = Preset for investigating audio and video bugs in { -brand-shorter-name }.
+perftools-presets-ml-label = Maskinlæring
+perftools-presets-ml-description2 = Førehandsinnstilling for å undersøkje maskinlæringsfeil i { -brand-shorter-name }.
 perftools-presets-networking-label = Networking
 perftools-presets-networking-description = Preset for investigating networking bugs in { -brand-shorter-name }.
 # "Power" is used in the sense of energy (electricity used by the computer).
@@ -157,6 +159,3 @@ perftools-presets-power-description = Preset for investigating power use bugs in
 perftools-presets-debug-label = Debug
 perftools-presets-debug-description = Preset for debugging in { -brand-shorter-name }. High overhead, do not use for performance work but use for focusing on understanding browser behavior.
 perftools-presets-custom-label = Custom
-
-##
-

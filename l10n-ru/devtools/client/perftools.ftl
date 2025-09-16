@@ -149,6 +149,8 @@ perftools-presets-graphics-label = Графика
 perftools-presets-graphics-description = Настройки для выявления ошибок графики в { -brand-shorter-name }.
 perftools-presets-media-label = Медиа
 perftools-presets-media-description2 = Настройки для выявления ошибок аудио и видео в { -brand-shorter-name }.
+perftools-presets-ml-label = Машинное обучение
+perftools-presets-ml-description2 = Настройки для выявления ошибок машинного обучения в { -brand-shorter-name }.
 perftools-presets-networking-label = Сеть
 perftools-presets-networking-description = Настройки для выявления сетевых ошибок в { -brand-shorter-name }.
 # "Power" is used in the sense of energy (electricity used by the computer).
@@ -157,6 +159,3 @@ perftools-presets-power-description = Настройки для выявлени
 perftools-presets-debug-label = Отладка
 perftools-presets-debug-description = Предустановка для отладки в { -brand-shorter-name }. Большие накладные расходы, не используйте для работы с производительностью, а используйте для понимания поведения браузера.
 perftools-presets-custom-label = Персональный
-
-##
-

@@ -104,6 +104,34 @@ perplexity-callout-primary-label = Gofynnwch i Perplexity
 perplexity-callout-secondary-label-1 = Cau
 perplexity-callout-secondary-label-2 = Iawn
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Cyfrinair wedi'i gadw. Gadewch i ni wneud copi wrth gefn
+fxa-adoption-passwords-subtitle = Diogelwch eich cyfrineiriau trwy eu cydweddu â'ch dyfeisiau gydag amgryptio.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Ymuno
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = Peidiwch colli popeth rydych chi wedi'u cadw pan fyddwch chi'n symud i Windows 11.
+windows-10-eos-sync-urgency-subtitle-1 = Cydweddwch nawr i gadw'ch nodau tudalen, cyfrineiriau a gosodiadau { -brand-short-name } yn ddiogel ac yn hawdd i'w hadfer.
+windows-10-eos-sync-urgency-title-2 = Yn dweud ffarwel i Windows 10? Cadwch eich data'n ddiogel pan fyddwch yn newid drosodd.
+windows-10-eos-sync-urgency-subtitle-2 = Hyd yn oed os nad ydych yn defnyddio { -brand-short-name } bob dydd, cydweddwch i gadw'ch nodau tudalen a chyfrineiriau yn ddiogel ac yn hygyrch.
+windows-10-eos-sync-new-device-title-1 = Peidiwch â mentro cychwyn eto ar eich dyfais nesaf.
+windows-10-eos-sync-new-device-subtitle-1 = Cydweddwch i gymryd eich nodau tudalen, cyfrineiriau a gosodiadau dewisol { -brand-short-name } gyda chi pan fyddwch yn symud drosodd.
+windows-10-eos-sync-new-device-title-2 = Yn symud i ddyfais newydd? Peidiwch â cholli'r hyn sy'n bwysig.
+windows-10-eos-sync-new-device-subtitle-2 = Faint bynnag rydych yn defnyddio { -brand-short-name }, mae cydweddu'n diogelu eich nodau tudalen, cyfrineiriau a'ch gosodiadau.
+windows-10-eos-sync-new-device-primary-label = Cydweddu nawr
+windows-10-eos-sync-general-title-1 = Diogelwch y { -brand-short-name } rydych chi wedi'i wneud eich un chi.
+windows-10-eos-sync-general-subtitle-1 = Gwnewch gopi wrth gefn a chydweddu'ch cyfrineiriau, nodau tudalen, gosodiadau, a data arall i gadw'r hyn rydych chi'n dibynnu arno.
+windows-10-eos-sync-general-title-2 = Mae nawr yn amser da i wneud copi wrth gefn o'ch cyfrineiriau a'ch nodau tudalen.
+windows-10-eos-sync-general-subtitle-2 = Cydweddwch nawr i ddiogelu'r pethau rydych chi'n ymddiried { -brand-short-name } iddyn nhw — a'i gael yn ôl unrhyw le, unrhyw bryd.
+windows-10-eos-sync-tour-title-1 = Gormod o dabiau? Tacluswch gyda grwpiau tab.
+windows-10-eos-sync-tour-subtitle-1 = Llusgwch un tab ar ben y llall i greu grŵp a chadw pethau'n drefnus.
+windows-10-eos-sync-tour-title-2 = Byddwch yn drefnus ar gyfer Windows 11.
+windows-10-eos-sync-tour-subtitle-2 = Cydweddwch eich nodau tudalen, cyfrineiriau a gosodiadau i wneud copïau wrth gefn ohonyn nhw cyn i chi newid.
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Dangos teitlau tabiau yn y bar ochr
@@ -124,6 +152,17 @@ vertical-tabs-callout-2-subtitle = Mae'r cynllun hwn yn ei gwneud hi'n hawdd sga
 sidebar-pins-callout-title = Colli golwg ar eich tabiau pwysig?
 sidebar-pins-callout-subtitle = Ceisiwch eu pinio, sy'n eu cadw ar frig eich rhestr o dabiau. De-gliciwch ar dab i'w binio, yna dewis Pinio Tab.
 sidebar-pins-callout-cta-button = Pinio Tab
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Cadwch dabiau pwysig o fewn cyrraedd
+pin-tabs-callout-1-subtitle = Llusgwch dab i ddechrau'r stribed tab i'w binio. Neu de-gliciwch a dewis Pinio Tab.
+pin-tabs-callout-cta-1-button = Pinio'r tab hwn
+pin-tabs-callout-2-title = Pinio'r tabiau rydych chi'n ymweld â nhw fwyaf
+pin-tabs-callout-2-subtitle = I binio unrhyw dab, llusgwch ef i ddechrau'r stribed tab. Neu de-gliciwch a dewis Pinio Tab.
+pin-tabs-callout-cta-2-button = Pinio'r tab hwn
+pin-tabs-callout-3-title = Cadw gwefannau pwysig o fewn cyrraedd
+pin-tabs-callout-4-title = Pinio'r tabiau rydych chi'n ymweld â nhw fwyaf
 
 ## Sidebar Onboarding Strings
 

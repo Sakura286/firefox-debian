@@ -48,9 +48,6 @@ download-cert-view-cert =
     .label = Weergeven
 download-cert-view-text = CA-certificaat bestuderen
 
-## Client Authorization Ask dialog
-
-
 ## Client Authentication Ask dialog
 
 client-auth-window =
@@ -92,8 +89,6 @@ client-auth-cert-remember-always =
     .label = Blijvend
 client-auth-cert-remember-temporarily =
     .label = Voor deze sessie
-client-auth-cert-remember-box =
-    .label = Deze beslissing onthouden
 
 ## Set password (p12) dialog
 

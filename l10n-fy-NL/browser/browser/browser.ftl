@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,16 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — Priveenavigaasje
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Priveenavigaasje
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — Priveenavigaasje
+       *[other] { -brand-full-name }-priveenavigaasje
+    }
 
 ##
 
@@ -141,6 +143,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = Berjochtpaniel iepenje
 urlbar-geolocation-notification-anchor =
     .tooltiptext = Lokaasjefersyk-paniel iepenje
+urlbar-localhost-notification-anchor =
+    .tooltiptext = Lokale apparaattagong foar dizze website beheare
+urlbar-local-network-notification-anchor =
+    .tooltiptext = Dielen fan jo lokale netwurktagong mei dizze website beheare
 urlbar-xr-notification-anchor =
     .tooltiptext = Machtigingsfinster foar virtual reality iepenje
 urlbar-storage-access-anchor =
@@ -207,6 +213,9 @@ urlbar-result-menu-show-less-frequently =
     .label = Minder faaks toane
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = Gjin waarsuggestjes toane
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Menu iepenje
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Tank foar jo kommentaar
@@ -238,6 +247,10 @@ urlbar-search-mode-actions = Aksjes
 
 urlbar-geolocation-blocked =
     .tooltiptext = Jo hawwe jo lokaasjeynformaasje foar dizze website blokkearre.
+urlbar-localhost-blocked =
+    .tooltiptext = Jo hawwe lokale apparaatferbiningen foar dizze website blokkearre.
+urlbar-local-network-blocked =
+    .tooltiptext = Jo hawwe lokale netwurkferbiningen foar dizze website blokkearre.
 urlbar-xr-blocked =
     .tooltiptext = Jo hawwe tagong ta virtual-reality-apparaten foar dizze website blokkearre.
 urlbar-web-notifications-blocked =
@@ -363,6 +376,7 @@ quickactions-downloads2 = Downloads besjen
 quickactions-cmd-downloads = downloads
 # Opens about:addons page in the extensions section
 quickactions-extensions = Utwreidingen beheare
+quickactions-cmd-extensions2 = útwreidingen, add-ons
 quickactions-cmd-extensions = útwreidingen
 # Opens Firefox View
 quickactions-firefoxview = { -firefoxview-brand-name } iepenje
@@ -389,7 +403,6 @@ quickactions-cmd-print = ôfdrukke
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Side bewarje as PDF
 quickactions-cmd-savepdf2 = pdf, side bewarje
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Priveefinster iepenje
 quickactions-cmd-private = priveenavigaasje
@@ -410,6 +423,10 @@ quickactions-cmd-settings2 = ynstellingen, foarkarren, opsjes, beheare
 quickactions-cmd-settings = ynstellingen, foarkarren, opsjes
 # Opens about:addons page in the themes section
 quickactions-themes = Tema’s beheare
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-themes2 = tema’s, add-ons
 quickactions-cmd-themes = tema’s
 # Opens a SUMO article explaining how to update the browser
 quickactions-update = { -brand-short-name } bywurkje
@@ -614,6 +631,10 @@ urlbar-search-mode-indicator-close =
 # engine is unknown.
 urlbar-placeholder =
     .placeholder = Fier in sykterm of adres yn
+# This placeholder is used when not in search mode and searching in the urlbar
+# is disabled via the keyword.enabled pref.
+urlbar-placeholder-keyword-disabled =
+    .placeholder = Fier adres yn
 # This placeholder is used in search mode with search engines that search the
 # entire web.
 # Variables
@@ -751,17 +772,104 @@ urlbar-result-action-calculator-result-decimal = = { NUMBER($result, maximumSign
 #   $temperature (number) - The temperature value
 #   $unit (String) - The unit for the temperature, either "C" or "F"
 #   $city (String) - The name of the city the weather data is for
-#   $region (String) - The name of the city's region. Depending on the user's
-#       location in relation to the city, this may be the name or abbreviation
-#       of one of the city's administrative divisions like a province or state,
-#       or it may be the name of the city's country.
+#   $region (String) - The name of the city's region or country. Depending on
+#       the user's location in relation to the city, this may be the name or
+#       abbreviation of one of the city's administrative divisions like a
+#       province or state, or it may be the name of the city's country.
 urlbar-result-weather-title = <strong>{ $temperature }°{ $unit }</strong> yn { $city }, { $region }
+# The title of a weather suggestion in the urlbar including a region and
+# country. The temperature and unit substring should be inside a <strong> tag.
+# If the temperature and unit are not adjacent in the localization, it's OK to
+# include only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+#   $region (String) - The name or abbreviation of one of the city's
+#       administrative divisions like a province or state.
+#   $country (String) - The name of the city's country.
+urlbar-result-weather-title-with-country = <strong>{ $temperature }°{ $unit }</strong> yn { $city }, { $region }, { $country }
+# The title of a weather suggestion in the urlbar only including the city. The
+# temperature and unit substring should be inside a <strong> tag. If the
+# temperature and unit are not adjacent in the localization, it's OK to include
+# only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</strong> yn { $city }
 # Shows the name of the provider of weather data in a weather suggestion in the
 # urlbar.
 # Variables:
 #   $provider (String) - The name of the weather-data provider. It will be the
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · Sponsore
+
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = Untfang beursgegevens streekrjocht yn jo sykbalke
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = Toan beursupdates en mear fan ús partners wannear’t jo sykopdrachtgegevens diele mei { -vendor-short-name }. <a data-l10n-name="learn-more-link">Mear ynfo</a>
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Foarstellen toane
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = No net
+urlbar-result-realtime-opt-in-dismiss = Slute
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = Dizze foarstellen net toane
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = Gjin beurssuggestjes toane
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = Tank foar jo kommentaar. Jo sjogge gjin beurssuggestjes mear.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = Tank foar jo kommentaar. Jo sjogge dizze suggestjes net mear.
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown =
+    { $daysUntilStart ->
+        [one] { $name } · Oer { $daysUntilStart } dei
+       *[other] { $name } · Oer { $daysUntilStart } dagen
+    }
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range =
+    { $daysUntilStart ->
+        [one] { $name } · Begjint oer { $daysUntilStart } dei
+       *[other] { $name } · Begjint oer { $daysUntilStart } dagen
+    }
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing =
+    { $daysUntilEnd ->
+        [one] { $name } · Einiget oer { $daysUntilEnd } dei
+       *[other] { $name } · Einiget oer { $daysUntilEnd } dagen
+    }
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · Hjoed
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · Einiget hjoed
 
 ## Strings used for buttons in the urlbar
 
@@ -789,11 +897,15 @@ urlbar-searchmode-actions =
     .label = Aksjes
 urlbar-searchmode-exit-button =
     .tooltiptext = Slute
+urlbar-searchmode-default =
+    .tooltiptext = Standertsykmasine
 # Label shown on the top of Searchmode Switcher popup. After this label, the
 # available search engines will be listed.
 urlbar-searchmode-popup-description = Diskear sykje mei:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Sykynstellingen
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Nij
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1093,6 +1205,8 @@ navbar-accessible =
     .aria-label = Navigaasje
 navbar-downloads =
     .label = Downloads
+navbar-overflow-2 =
+    .tooltiptext = Mear ark
 navbar-overflow =
     .tooltiptext = Mear ark…
 # Variables:
@@ -1118,6 +1232,10 @@ tabs-toolbar-new-tab =
 tabs-toolbar-list-all-tabs =
     .label = Alle ljepblêdtitels werjaan
     .tooltiptext = Alle ljepblêdtitels werjaan
+
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = Sleep it ljepblêd hjirhinne om it fêst te setten
 
 ## Infobar shown at startup to suggest session-restore
 
@@ -1286,5 +1404,139 @@ file-picker-crashed-show-in-folder =
 ## Onboarding Finish Setup checklist
 
 onboarding-checklist-button-label = Ynstellen foltôgje
-onboarding-finish-setup-button-label =
+onboarding-aw-finish-setup-button =
     .label = Ynstellen foltôgje
+    .tooltiptext = Ynstellen { -brand-short-name } foltôgje
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = Ferbettere beskerming tsjin folgjen is ynskeakele
+trustpanel-etp-label-disabled = Ferbettere beskerming tsjin folgjen is útskeakele
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = Ferbettere beskerming tsjin folgjen: oan foar { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = Ferbettere beskerming tsjin folgjen: út foar { $host }
+trustpanel-etp-description-enabled = As der wat op dizze website net wurket, probearje dan beskermingen út te skeakeljen.
+trustpanel-etp-description-disabled = { -brand-product-name } fynt dat bedriuwen jo minder folgje moatte. As jo beskerming ynskeakelje, blokkearje wy safolle mooglik trackers.
+trustpanel-connection-label-secure = Ferbining befeilige
+trustpanel-connection-label-insecure = Ferbining net befeilige
+trustpanel-header-enabled = { -brand-product-name } stiet op wacht
+trustpanel-description-enabled = Jo binne beskerme. As wy wat fine, litte wy jo dat witte
+trustpanel-header-disabled = Jo hawwe beskermingen útskeakele
+trustpanel-description-disabled = { -brand-product-name } hat gjin tsjinst. Wy riede jo oan beskermingen wer yn te skeakeljen.
+trustpanel-clear-cookies-button = Cookies en websitegegevens wiskje
+trustpanel-privacy-link = Privacyynstellingen
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = Cookies en websitegegevens wiskje foar { $host }
+trustpanel-clear-cookies-description = It fuortsmiten fan cookies en websitegegevens kin jo by websites ôfmelde en winkelweinen wiskje.
+trustpanel-clear-cookies-subview-button-clear = Wiskje
+trustpanel-clear-cookies-subview-button-cancel = Annulearje
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = Ferbiningsbeskerming foar { $host }
+trustpanel-connection-secure = Jo hawwe in befeilige ferbining mei dizze website.
+trustpanel-connection-not-secure = Jo hawwe in ûnbefeilige ferbining mei dizze website.
+trustpanel-siteinformation-morelink = Mear website-ynformaasje
+trustpanel-blocker-see-all = Alles besjen
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = Beskerming tsjin folgjen foar { $host }
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header =
+    { $count ->
+        [one] <span>{ $count }</span> tracker blokkearre op dizze website
+       *[other] <span>{ $count }</span> trackers blokkearre op dizze website
+    }
+trustpanel-blocker-description = { -brand-product-name } fynt dat bedriuwen jo minder folgje moatte. Dus blokkearje wy der safolle as wy kinne.
+trustpanel-blocked-header = { -brand-product-name } hat it folgjende foar jo blokkearre:
+trustpanel-tracking-header = { -brand-product-name } stiet it folgjende ta, sadat websites wurkje bliuwe:
+trustpanel-tracking-description = Sûnder trackers wurkje guon knoppen, formulieren en oanmeldfjilden mooglik net.
+trustpanel-insecure-section-header = Jo ferbining is net befeilige
+trustpanel-insecure-description = De gegevens dy’t jo nei dizze side ferstjoere, binne net fersifere. Se kinne besjoen, stellen of wizige wurde.
+trustpanel-list-label-tracking-cookies =
+    { $count ->
+        [one] { $count } cross-site-trackingcookie
+       *[other] { $count } cross-site-trackingcookies
+    }
+trustpanel-list-label-tracking-content = Folchynhâld
+trustpanel-list-label-fingerprinter =
+    { $count ->
+        [one] { $count } fingerprinter
+       *[other] { $count } fingerprinters
+    }
+trustpanel-list-label-social-tracking =
+    { $count ->
+        [one] { $count } sosjale-mediatracker
+       *[other] { $count } sosjale-mediatrackers
+    }
+trustpanel-list-label-cryptominer =
+    { $count ->
+        [one] { $count } cryptominer
+       *[other] { $count } cryptominers
+    }
+trustpanel-social-tracking-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } hat { $count } sosjale-mediatracker blokkearre
+       *[other] { -brand-product-name } hat { $count } sosjale-mediatrackers blokkearre
+    }
+trustpanel-social-tracking-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } hat { $count } sosjale-mediatracker tastien
+       *[other] { -brand-product-name } hat { $count } sosjale-mediatrackers tastien
+    }
+trustpanel-social-tracking-tab-list-header = Dizze websites probearje jo te folgjen:
+trustpanel-tracking-cookies-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } hat { $count } cross-site-trackingcookie blokkearre
+       *[other] { -brand-product-name } hat { $count } cross-site-trackingcookies blokkearre
+    }
+trustpanel-tracking-cookies-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } hat { $count } cross-site-trackingcookie tastien
+       *[other] { -brand-product-name } hat { $count } cross-site-trackingcookies tastien
+    }
+trustpanel-tracking-cookies-tab-list-header = Dizze websites probearje jo te folgjen:
+trustpanel-tracking-content-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } hat { $count } tracker blokkearre
+       *[other] { -brand-product-name } hat { $count } trackers blokkearre
+    }
+trustpanel-tracking-content-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } hat { $count } tracker tastien
+       *[other] { -brand-product-name } hat { $count } trackers tastien
+    }
+trustpanel-tracking-content-tab-list-header = Dizze websites probearje jo te folgjen:
+trustpanel-fingerprinter-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } hat { $count } fingerprinter blokkearre
+       *[other] { -brand-product-name } hat { $count } fingerprinters blokkearre
+    }
+trustpanel-fingerprinter-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } hat { $count } fingerprinter tastien
+       *[other] { -brand-product-name } hat { $count } fingerprinters tastien
+    }
+trustpanel-fingerprinter-list-header = Dizze websites probearje in fingerôfdruk fan jo te meitsjen:
+trustpanel-cryptominer-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } hat { $count } cryptominer blokkearre
+       *[other] { -brand-product-name } hat { $count } cryptominers blokkearre
+    }
+trustpanel-cryptominer-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } hat { $count } cryptominer tastien
+       *[other] { -brand-product-name } hat { $count } cryptominers tastien
+    }
+trustpanel-cryptominer-tab-list-header = Dizze websites probearje te cryptominen:

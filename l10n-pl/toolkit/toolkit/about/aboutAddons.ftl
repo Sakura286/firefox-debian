@@ -465,7 +465,10 @@ available-updates-heading = Dostępne aktualizacje
 recent-updates-heading = Ostatnie aktualizacje
 release-notes-loading = Wczytywanie…
 release-notes-error = Przepraszamy, podczas pobierania informacji o wydaniu wystąpił błąd.
+addon-permissions-heading = Uprawnienia
 addon-permissions-empty2 = To rozszerzenie nie wymaga żadnych uprawnień.
+addon-permissions-required-label = Wymagane:
+addon-permissions-optional-label = Opcjonalne:
 addon-permissions-empty = To rozszerzenie nie wymaga żadnych uprawnień
 addon-permissions-required = Uprawnienia wymagane do działania podstawowych funkcji:
 addon-permissions-optional = Opcjonalne uprawnienia do działania dodatkowych funkcji:
@@ -524,8 +527,6 @@ details-notification-hard-blocked-other =
     .message = Ten dodatek jest zablokowany z powodu naruszenia zasad Mozilli i został wyłączony.
 details-notification-unsigned-link = Więcej informacji
 details-notification-blocked = Dodatek „{ $name }” został wyłączony z powodu problemów z bezpieczeństwem lub stabilnością.
-details-notification-blocked2 =
-    .message = Dodatek „{ $name }” został wyłączony z powodu problemów z bezpieczeństwem lub stabilnością.
 details-notification-blocked-link2 = Szczegóły
 details-notification-soft-blocked-extension-disabled =
     .message = To rozszerzenie jest ograniczone z powodu naruszania zasad Mozilli i zostało wyłączone. Można je włączyć, ale może to być ryzykowne.
@@ -538,8 +539,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Szczegóły
 details-notification-blocked-link = Więcej informacji
 details-notification-softblocked = Dodatek „{ $name }” został zgłoszony jako powodujący problemy z bezpieczeństwem lub stabilnością.
-details-notification-softblocked2 =
-    .message = Dodatek „{ $name }” został zgłoszony jako powodujący problemy z bezpieczeństwem lub stabilnością.
 details-notification-softblocked-link = Więcej informacji
 details-notification-gmp-pending = Dodatek „{ $name }” zostanie wkrótce zainstalowany.
 details-notification-gmp-pending2 =
@@ -565,6 +564,10 @@ permissions-data-addon-button = Uprawnienia i dane
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = Używane przez rozszerzenie { $extensionName }
+addon-permissions-data-collection-heading = Zbieranie danych
+addon-permissions-data-collection-empty = Autorzy tego rozszerzenia twierdzą, że nie wymaga ono zbierania danych.
+addon-data-collection-provided = Informacje podane przez autorów rozszerzenia
+addon-data-collection-learnmore = Więcej informacji o zbieraniu danych
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 
@@ -572,12 +575,12 @@ mlmodel-about-inference = { -brand-short-name } używa tego na about:inference
 mlmodel-link-preview = { -brand-short-name } używa tego do generowania punktów kluczowych podczas podglądu odnośników
 mlmodel-pdfjs = { -brand-short-name } używa tego do tworzenia tekstu alternatywnego dla obrazów dodawanych do plików PDF
 mlmodel-smart-tab-topic-engine = { -brand-short-name } używa tego do podpowiadania nazw grup kart
-mlmodel-smart-tab-embedding-engine = { -brand-short-name } używa tego do podpowiadania kart grup kart
+mlmodel-smart-tab-embedding-engine = { -brand-short-name } używa tego do proponowania organizacji kart w grupach kart
 # AI Model will be downloaded on the users device and used locally
 addon-category-mlmodel = Sztuczna inteligencja na urządzeniu
 addon-category-mlmodel-title =
     .title = Sztuczna inteligencja na urządzeniu
-mlmodel-heading = Zarządzaj modelami sztucznej inteligencji na urządzeniu
+mlmodel-heading = Zarządzanie modelami sztucznej inteligencji na urządzeniu
 mlmodel-description = Niektóre funkcje i rozszerzenia { -brand-short-name(case: "gen") } korzystają z modeli sztucznej inteligencji działających lokalnie na Twoim urządzeniu. Takie podejście chroni Twoją prywatność i w wielu przypadkach przyspiesza działanie. <a data-l10n-name="learn-more">Więcej informacji</a>
 # Label for button that when clicked removed local model
 mlmodel-remove-addon-button =

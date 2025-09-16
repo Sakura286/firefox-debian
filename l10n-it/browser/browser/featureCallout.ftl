@@ -104,6 +104,34 @@ perplexity-callout-primary-label = Chiedi a Perplexity
 perplexity-callout-secondary-label-1 = Chiudi
 perplexity-callout-secondary-label-2 = OK
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Password salvata. Facciamo un backup.
+fxa-adoption-passwords-subtitle = Proteggi le tue password sincronizzandole con i tuoi dispositivi usando la crittografia.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Registrati
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = Non perdere tutto ciò che hai salvato quando passi a Windows 11.
+windows-10-eos-sync-urgency-subtitle-1 = Sincronizza subito per assicurarti che i tuoi segnalibri, password e impostazioni di { -brand-short-name } rimangano al sicuro e siano semplici da ripristinare.
+windows-10-eos-sync-urgency-title-2 = Sei pronto per dire addio a Windows 10? Assicurati di proteggere i tuoi dati quando cambi.
+windows-10-eos-sync-urgency-subtitle-2 = Anche se non utilizzi { -brand-short-name } ogni giorno, utilizza la sincronizzazione per mantenere segnalibri e password al sicuro e sempre accessibili.
+windows-10-eos-sync-new-device-title-1 = Non correre il rischio di dover ricominciare tutto da capo sul tuo nuovo dispositivo.
+windows-10-eos-sync-new-device-subtitle-1 = Sincronizza per avere sempre con te i segnalibri, le password e le impostazioni preferite di { -brand-short-name } quando cambi.
+windows-10-eos-sync-new-device-title-2 = Vuoi passare a un nuovo dispositivo? Non perdere ciò che è importante.
+windows-10-eos-sync-new-device-subtitle-2 = Non importa quanto spesso utilizzi { -brand-short-name }, la sincronizzazione protegge i tuoi segnalibri, password e impostazioni.
+windows-10-eos-sync-new-device-primary-label = Sincronizza adesso
+windows-10-eos-sync-general-title-1 = Proteggi l’esperienza personalizzata che hai creato per { -brand-short-name }.
+windows-10-eos-sync-general-subtitle-1 = Salva e sincronizza password, segnalibri, impostazioni e altri dati per proteggere ciò su cui fai affidamento.
+windows-10-eos-sync-general-title-2 = È il momento giusto per eseguire il backup di password e segnalibri.
+windows-10-eos-sync-general-subtitle-2 = Sincronizza ora per proteggere i dati che affidi a { -brand-short-name }, e per recuperarli in qualsiasi luogo e momento.
+windows-10-eos-sync-tour-title-1 = Troppe schede? Fai un po’ di ordine con i gruppi di schede.
+windows-10-eos-sync-tour-subtitle-1 = Trascina una scheda sopra l’altra per creare un gruppo e mantenere tutto in ordine.
+windows-10-eos-sync-tour-title-2 = Preparati per Windows 11.
+windows-10-eos-sync-tour-subtitle-2 = Sincronizza i tuoi segnalibri, password e impostazioni per effettuarne il backup prima di cambiare.
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Mostra i titoli delle schede nella barra laterale
@@ -124,6 +152,17 @@ vertical-tabs-callout-2-subtitle = Questo layout ti permette di esaminare più v
 sidebar-pins-callout-title = Perdi traccia delle schede più importanti?
 sidebar-pins-callout-subtitle = Prova ad appuntarle, in questo modo rimarranno sempre in cima all’elenco delle schede. Fai clic con il pulsante destro del mouse su una scheda, quindi scegli Appunta scheda.
 sidebar-pins-callout-cta-button = Appunta scheda
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Tieni le schede più importanti a portata di mano
+pin-tabs-callout-1-subtitle = Trascina una scheda all’inizio della barra delle schede per appuntarla. Oppure fai clic con il pulsante destro del mouse e scegli Appunta scheda.
+pin-tabs-callout-cta-1-button = Appunta questa scheda
+pin-tabs-callout-2-title = Appunta le schede che visiti di più
+pin-tabs-callout-2-subtitle = Per appuntare una scheda, trascinala all’inizio della barra delle schede. Oppure fai clic con il pulsante destro del mouse e scegli Appunta scheda.
+pin-tabs-callout-cta-2-button = Appunta questa scheda
+pin-tabs-callout-3-title = Tieni i siti più importanti a portata di mano
+pin-tabs-callout-4-title = Appunta i siti che visiti di più
 
 ## Sidebar Onboarding Strings
 

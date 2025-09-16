@@ -92,8 +92,33 @@ bookmarks-toolbar-callout-2b-primary-button-label = Zostaw otwarty
 # Reverts the bookmarks toolbar to the default setting
 bookmarks-toolbar-callout-2b-secondary-button-label = Nie, dziękuję
 
-## Perplexity callout strings
+## Account Adoption Passwords callout strings
 
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Zachowano hasło. Zróbmy teraz jego kopię zapasową.
+fxa-adoption-passwords-subtitle = Chroń swoje hasła, synchronizując je ze swoimi urządzeniami za pomocą szyfrowania.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Utwórz konto
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = Nie strać wszystkich zachowanych danych po przejściu na system Windows 11.
+windows-10-eos-sync-urgency-subtitle-1 = Synchronizuj już teraz, aby zakładki, hasła i ustawienia { -brand-short-name(case: "gen") } były zawsze bezpieczne i łatwe do przywrócenia.
+windows-10-eos-sync-urgency-title-2 = Żegnasz się z systemem Windows 10? Chroń swoje dane podczas przejścia na nowy system.
+windows-10-eos-sync-urgency-subtitle-2 = Nawet jeśli nie korzystasz z { -brand-short-name(case: "gen") } codziennie, synchronizuj zakładki i hasła, aby były zawsze bezpieczne i dostępne.
+windows-10-eos-sync-new-device-title-1 = Nie ryzykuj, że na nowym urządzeniu będziesz musieć zaczynać od zera.
+windows-10-eos-sync-new-device-subtitle-1 = Synchronizuj, aby zabrać zakładki, hasła i preferowane ustawienia { -brand-short-name(case: "gen") } ze sobą podczas przenosin.
+windows-10-eos-sync-new-device-title-2 = Przenosisz się na nowe urządzenie? Nie strać tego, co ważne.
+windows-10-eos-sync-new-device-subtitle-2 = Bez względu na to, jak często korzystasz z { -brand-short-name(case: "gen") }, synchronizacja chroni Twoje zakładki, hasła i ustawienia.
+windows-10-eos-sync-new-device-primary-label = Zacznij synchronizować
+windows-10-eos-sync-general-title-1 = Chroń { -brand-short-name(case: "acc") }, który stał się Twój.
+windows-10-eos-sync-general-subtitle-1 = Utwórz kopię zapasową i synchronizuj hasła, zakładki, ustawienia i pozostałe dane, aby nie stracić tego, na czym Ci zależy.
+windows-10-eos-sync-general-title-2 = To dobra chwila, aby utworzyć kopię zapasową haseł i zakładek.
+windows-10-eos-sync-general-subtitle-2 = Synchronizuj już teraz, aby chronić rzeczy powierzone { -brand-short-name(case: "dat") } — i móc odzyskać je gdzie chcesz, kiedy chcesz.
+windows-10-eos-sync-tour-title-1 = Za dużo kart? Uporządkuj je za pomocą grup kart.
+windows-10-eos-sync-tour-subtitle-1 = Przeciągnij jedną kartę na drugą, aby utworzyć grupę i zachować porządek.
+windows-10-eos-sync-tour-title-2 = Przygotuj się na przejście na system Windows 11.
+windows-10-eos-sync-tour-subtitle-2 = Synchronizuj zakładki, hasła i ustawienia, aby mieć ich kopię zapasową przed przejściem.
 
 ## Sidebar Strings
 
@@ -115,6 +140,17 @@ vertical-tabs-callout-2-subtitle = Ten układ ułatwia szybkie przejrzenie listy
 sidebar-pins-callout-title = Gubisz ważne karty?
 sidebar-pins-callout-subtitle = Spróbuj je przypiąć, dzięki czemu będą na górze listy kart. Kliknij wybraną kartę prawym przyciskiem myszy, a następnie wybierz „Przypnij kartę”.
 sidebar-pins-callout-cta-button = Przypnij kartę
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Trzymaj ważne karty w zasięgu ręki
+pin-tabs-callout-1-subtitle = Przeciągnij kartę na początek paska kart, aby ją przypiąć. Albo kliknij prawym przyciskiem myszy i wybierz „Przypnij kartę”.
+pin-tabs-callout-cta-1-button = Przypnij tę kartę
+pin-tabs-callout-2-title = Przypnij karty, które odwiedzasz najczęściej
+pin-tabs-callout-2-subtitle = Aby przypiąć dowolną kartę, przeciągnij ją na początek paska kart. Albo kliknij prawym przyciskiem myszy i wybierz „Przypnij kartę”.
+pin-tabs-callout-cta-2-button = Przypnij tę kartę
+pin-tabs-callout-3-title = Trzymaj ważne witryny w zasięgu ręki
+pin-tabs-callout-4-title = Przypnij witryny, które odwiedzasz najczęściej
 
 ## Sidebar Onboarding Strings
 

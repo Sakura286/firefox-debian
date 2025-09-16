@@ -16,6 +16,7 @@ about-logging-set-log-modules = Définir des modules de journalisation
 about-logging-start-logging = Lancer la journalisation
 about-logging-stop-logging = Arrêter la journalisation
 about-logging-copy-as-url = Copier les paramètres actuels comme URL
+about-logging-url-copied = Les paramètres de journalisation ont été copiés dans le presse-papiers en tant qu’URL prédéfinie
 about-logging-buttons-disabled = La journalisation est configurée par les variables d’environnement, la configuration dynamique n’est pas disponible.
 about-logging-some-elements-disabled = La journalisation est configurée par URL, certaines options de configuration ne sont pas disponibles
 about-logging-info = Informations :
@@ -28,6 +29,7 @@ about-logging-no-log-modules = Aucun
 about-logging-no-log-file = Aucun
 about-logging-logging-preset-selector-text = Réglage de journalisation :
 about-logging-with-profiler-stacks-checkbox = Activer les traces d’appels pour les messages du journal.
+about-logging-with-javascript-tracing-checkbox = Activer le traçage du JavaScript
 about-logging-menu =
     .title = Options avancées
 
@@ -49,6 +51,10 @@ about-logging-preset-webrtc-label = WebRTC
 about-logging-preset-webrtc-description = Modules de journalisation pour diagnostiquer les appels WebRTC
 about-logging-preset-webcodecs-label = WebCodecs
 about-logging-preset-webcodecs-description = Modules de journalisation pour diagnostiquer les problèmes des décodeurs et encodeurs audio ou vidéo WebCodecs ainsi que des décodeurs d’images
+about-logging-preset-ml-label = Apprentissage automatique
+about-logging-preset-ml-description = Modules de journalisation pour diagnostiquer les problèmes d’apprentissage automatique
+about-logging-preset-web-compat-label = Compatibilité web
+about-logging-preset-web-compat-description = Modules de journalisation pour diagnostiquer les problèmes de compatibilité web
 about-logging-preset-webgpu-label = WebGPU
 about-logging-preset-webgpu-description = Modules de journalisation pour diagnostiquer les problèmes de WebGPU
 about-logging-preset-gfx-label = Accélération graphique
@@ -95,4 +101,4 @@ about-logging-share-uploaded-url = <img data-l10n-name="share-image"/> Partager 
 about-logging-upload-error = Une erreur s’est produite lors de l’envoi du profil : { $errorText }
 # Variables:
 #   $errorText (string) - The received error message, inserted as is.
-about-logging-save-error = Une erreur s’est produite lors de l’enregistrement du fichier : { $errorText }
+about-logging-save-error = Une erreur s’est produite lors de l’enregistrement du fichier : { $errorText }

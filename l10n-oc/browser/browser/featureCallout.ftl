@@ -56,27 +56,6 @@ fx-view-discoverability-secondary-button-label = Ignorar
 split-dismiss-button-manage-settings-option =
     .label = Gerir los paramètres
 
-## Login Status Advisory Callout (points to the account icon)
-
-
-## Bookmarks toolbar callout strings
-
-
-## Perplexity callout strings
-
-
-## Sidebar Strings
-
-
-## Sidebar Vertical Tabs Strings
-
-
-## Sidebar Vertical Tabs Pinning Strings
-
-
-## Sidebar Onboarding Strings
-
-
 ## Sidebar Callout Survey Strings
 
 sidebar-callout-survey-title = Ajudatz a melhorar { -brand-short-name }

@@ -21,9 +21,6 @@ cert-error-trust-symantec = Τα πιστοποιητικά που εκδίδο�
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-trust-certificate-transparency = Το { -brand-short-name } δεν εμπιστεύεται το { $hostname }, επειδή δεν μπόρεσε να αποδείξει ότι πληροί τις απαιτήσεις διαφάνειας του δημόσιου πιστοποιητικού.
-# Variables:
-#   $hostname (string) - Hostname of the website with cert error.
-cert-error-revoked = Οι ιστότοποι αποδεικνύουν την ταυτότητά τους μέσω των πιστοποιητικών. Το { -brand-short-name } δεν εμπιστεύεται το { $hostname } επειδή χρησιμοποιεί ένα πιστοποιητικό που έχει ανακληθεί.
 cert-error-untrusted-default = Το πιστοποιητικό δεν προέρχεται από έμπιστη πηγή.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -57,7 +54,7 @@ cert-error-code-prefix-link = Κωδικός σφάλματος: <a data-l10n-na
 # Variables:
 #   $hostname (string) - Hostname of the website with SSL error.
 #   $errorMessage (string) - Error message corresponding to the type of error we are experiencing.
-cert-error-ssl-connection-error = Προέκυψε σφάλμα κατά την σύνδεση στο { $hostname }. { $errorMessage }
+cert-error-ssl-connection-error = Προέκυψε σφάλμα κατά τη σύνδεση στο { $hostname }. { $errorMessage }
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-symantec-distrust-description = Οι ιστότοποι αποδεικνύουν την ταυτότητά τους μέσω πιστοποιητικών, τα οποία εκδίδονται από αρχές πιστοποιητικών. Τα περισσότερα προγράμματα περιήγησης δεν εμπιστεύονται πλέον πιστοποιητικά από τις GeoTrust, RapidSSL, Symantec, Thawte και VeriSign. Το { $hostname } χρησιμοποιεί ένα πιστοποιητικό από μία από αυτές τις αρχές και για τον λόγο αυτό, η ταυτότητα του ιστοτόπου δεν μπορεί να αποδειχθεί.
@@ -136,7 +133,7 @@ cert-error-signature-algorithm-mismatch = Το { -brand-short-name } απέκλ�
 
 ## Messages used for certificate error titles
 
-connectionFailure-title = Αδυναμία σύνδεσης
+connectionFailure-title = Δεν είναι δυνατή η σύνδεση
 deniedPortAccess-title = Αυτή η διεύθυνση είναι περιορισμένη
 # "Hmm" is a sound made when considering or puzzling over something.
 # You don't have to include it in your translation if your language does not have a written word like this.
@@ -167,8 +164,9 @@ redirectLoop-title = Η σελίδα δεν ανακατευθύνει σωστ�
 unknownSocketType-title = Απρόσμενη απάντηση από τον διακομιστή
 nssFailure2-title = Αποτυχία ασφαλούς σύνδεσης
 csp-xfo-error-title = Το { -brand-short-name } δεν μπορεί να ανοίξει τη σελίδα
+corruptedContentErrorv2-title = Σφάλμα κατεστραμμένου περιεχομένου
 corruptedContentError-title = Σφάλμα κατεστραμμένου περιεχομένου
-sslv3Used-title = Αδυναμία ασφαλούς σύνδεσης
+sslv3Used-title = Δεν είναι δυνατή η ασφαλής σύνδεση
 inadequateSecurityError-title = Η σύνδεσή σας δεν είναι ασφαλής
 blockedByPolicy-title = Αποκλεισμένη σελίδα
 clockSkewError-title = Το ρολόι του υπολογιστή σας είναι λάθος

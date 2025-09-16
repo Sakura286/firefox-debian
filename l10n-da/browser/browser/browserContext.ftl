@@ -169,11 +169,6 @@ main-context-menu-preview-link =
 main-context-menu-copy-clean-link =
     .label = Kopier rent link
     .accesskey = r
-# This command copies the link, removing additional
-# query parameters used to track users across sites.
-main-context-menu-strip-on-share-link =
-    .label = Kopier link uden websteds-sporing
-    .accesskey = u
 
 ## Media (video/audio) controls
 ##
@@ -275,6 +270,10 @@ main-context-menu-image-info =
 main-context-menu-image-desc =
     .label = Vis beskrivelse
     .accesskey = b
+# Variables
+#   $engine (String) - Name of the search engine that will perform the search.
+main-context-menu-visual-search =
+    .label = Søg efter billede med { $engine }
 main-context-menu-video-save-as =
     .label = Gem video som…
     .accesskey = m
@@ -295,7 +294,7 @@ main-context-menu-save-to-pocket =
     .accesskey = o
 main-context-menu-send-to-device =
     .label = Send side til enhed
-    .accesskey = h
+    .accesskey = d
 
 ##
 
@@ -397,3 +396,5 @@ main-context-menu-open-link-in-container-tab =
 main-context-menu-reveal-password =
     .label = Vis adgangskode
     .accesskey = a
+# The label of a badge shown in menu items to call out new features.
+main-context-menu-new-feature-badge = Nyt

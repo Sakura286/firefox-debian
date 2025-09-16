@@ -51,11 +51,20 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Gofyn i { $provider }
+genai-menu-open-generic =
+    .label = Agor Sgwrsfot AI
+# $provider (string) - name of the provider
+genai-menu-open-provider =
+    .label = Agor { $provider }
 genai-menu-remove-generic =
     .label = Tynnu'r sgwrsfot AI
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = Tynnu { $provider }
+genai-menu-remove-sidebar =
+    .label = Tynnu o'r Bar Ochr
+genai-menu-new-badge = Newydd
+genai-menu-summarize-page = Crynhoi Tudalen
 genai-input-ask-generic =
     .placeholder = Gofyn i'r sgwrsfot AI…
 # $provider (string) - name of the provider
@@ -90,6 +99,18 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Cuddio llwybr byr sgwrsfot
+genai-menu-choose-chatbot =
+    .label = Dewis Sgwrsfot
+genai-menu-ask-generic-2 =
+    .label = Gofynnwch i'r Sgwrsfot AI
+    .accesskey = G
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = Gofynnwch i { $provider }
+    .accesskey = G
+genai-menu-no-provider-2 =
+    .label = Gofynnwch i Sgwrsfot AI
+    .accesskey = G
 
 ## Chatbot header
 
@@ -113,6 +134,15 @@ genai-options-hide-shortcut =
     .label = Cuddio llwybr byr wrth ddewis testun
 genai-options-about-chatbot =
     .label = Ynghylch y sgyrsfotiau AI yn { -brand-short-name }
+
+## Chatbot message
+
+genai-page-warning =
+    .message = Gan fod y dudalen yn hir, mae hwn yn grynodeb rhannol.
+
+## Chatbot footer
+
+genai-page-button-summarize = Crynhoi Tudalen
 
 ## Chatbot onboarding
 
@@ -148,6 +178,15 @@ genai-onboarding-select-primary = Dechrau sgwrsio
 genai-chatbot-contextual-title = Defnyddiwch sgwrsfot AI heb newid tabiau
 genai-chatbot-contextual-subtitle = Sgwrsio a phori ochr yn ochr pan fyddwch chi'n ychwanegu sgwrsfot AI ym mar ochr { -brand-short-name }.
 genai-chatbot-contextual-button = Dewiswch sgwrsfot
+genai-chatbot-summarize-title = Newydd! Crynhoi tudalennau gydag un clic
+genai-chatbot-summarize-button = Crynhoi tudalen
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-provider-subtitle = De-glicio ar eich sgwrsfot AI yn y bar ochr a dewis “Crynhoi Tudalen”.
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-generic-subtitle = De-glicio ar y botwm pefriog yn y bar ochr a dewis “Crynhoi Tudalen”. Y tro cyntaf, byddwch hefyd yn dewis sgwrsfot AI.
+# “Summarize page” should be consistent with the translation for the string genai-page-button-summarize
+genai-chatbot-summarize-footer-provider-subtitle = Agor eich sgwrsfot AI yn y bar ochr a dewis “Crynhoi Tudalen” ar y gwaelod.
+genai-chatbot-summarize-footer-generic-subtitle = Ychwanegu sgwrsfot AI at y bar ochr { -brand-short-name } i grynhoi tudalennau'n gyflym.
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -197,3 +236,44 @@ link-preview-reading-time =
         [many] { $range } munud o amser darllen
        *[other] { $range } munud o amser darllen
     }
+# Error message displayed when a link preview cannot be generated
+link-preview-error-message = Dydyn ni ddim yn gallu rhagweld y ddolen hon
+# Text for the link to visit the original URL when in error state
+link-preview-visit-link = Ewch i'r ddolen
+# Error message when we can't generate key points (summary highlights or main ideas of page content) for a page
+link-preview-generation-error-missing-data = Dydyn ni ddim yn gallu cynhyrchu pwyntiau allweddol ar gyfer y dudalen we hon.
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = Aeth rhywbeth o'i le.
+# Text for the retry link when generation fails
+link-preview-generation-retry = Ceisiwch eto
+# Button that opens the Link Preview settings
+link-preview-settings-button =
+    .title = Gosodiadau Rhagolwg Dolen
+link-preview-settings-enable =
+    .label = Galluogi rhagolygon dolenni
+    .description = Gweld teitl y dudalen, disgrifiad a rhagor pan fyddwch chi'n defnyddio llwybr byr neu roi clic de i ddolen.
+link-preview-settings-key-points =
+    .label = Caniatáu i AI ddarllen dechrau'r dudalen a chynhyrchu pwyntiau allweddol
+link-preview-settings-long-press =
+    .label = Llwybr byr: Cliciwch a dal y ddolen am 1 eiliad (pwyso'n hir)
+# Title that appears when user is shown the opt-in flow for link previews
+link-preview-optin-title = Gweld rhagor gydag AI?
+# Message that appears when user is shown the opt-in flow for link previews
+link-preview-optin-message = Mae { -brand-short-name } yn defnyddio AI i ddarllen dechrau'r dudalen a chynhyrchu ychydig o bwyntiau allweddol. Er mwyn blaenoriaethu eich preifatrwydd, mae hyn yn digwydd ar eich dyfais.
+# Onboarding card title for long press
+link-preview-onboarding-title-long-press = Newydd: Cliciwch a dal unrhyw ddolen i gael rhagolwg
+# Onboarding card description for long press
+link-preview-onboarding-description-long-press = Cewch weld disgrifiad byr, yr amser darllen, a rhagor i benderfynu a yw'r ddolen yn werth ei hagor. Ar gael hefyd wrth roi clic de.
+# Header for the key points section
+link-preview-key-points-header = Prif bwyntiau
+# Disclaimer for AI-generated key points
+link-preview-key-points-disclaimer = Mae'r prif bwyntiau'n cael eu cynhyrchu gan AI ac efallai bod nhw'n cynnwys camgymeriadau.
+# Progress message for the first-time setup
+# $progress (number) - The percentage value 1-100 indicating the progress of the setup.
+link-preview-setup = Gosodiadau'r tro cyntaf • <strong>{ $progress }%</strong>
+# Message indicating faster performance after initial setup
+link-preview-setup-faster-next-time = Byddwch yn gweld y prif bwyntiau'n gyflymach y tro nesaf.
+# Onboarding card See a preview button
+link-preview-onboarding-button = Gweld rhagolwg
+# Onboarding card Close button
+link-preview-onboarding-close = Cau

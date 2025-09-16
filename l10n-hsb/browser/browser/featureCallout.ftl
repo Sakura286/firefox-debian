@@ -104,6 +104,34 @@ perplexity-callout-primary-label = Perplexity so prašeć
 perplexity-callout-secondary-label-1 = Zaćisnyć
 perplexity-callout-secondary-label-2 = Sym zrozumił
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Hesło je so składowało. Zawěsćmy jo.
+fxa-adoption-passwords-subtitle = Synchronizujće swoje hesła ze swojimi gratami ze zaklučowanjom, zo byšće swoje hesła škitał.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Registrować
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = Njezhubjejće ničo, štož sće składował, hdyž do Windows 11 přećahaće.
+windows-10-eos-sync-urgency-subtitle-1 = Synchronizujće nětko, zo bychu waše zapołožki, hesła a nastajenja { -brand-short-name } wěste a lochko wobnowjomne wostali.
+windows-10-eos-sync-urgency-title-2 = Chceće so wot Windows 10 rozžohnować? Škitajće swoje daty, hdyž přeměnjeće.
+windows-10-eos-sync-urgency-subtitle-2 = Samo hdyž { -brand-short-name } kóždy dźeń njewužiwaće, synchronizujće, zo bychu zapołožki a hesła wěste a přistupne wostali.
+windows-10-eos-sync-new-device-title-1 = Njeriskěrujće na swojim přichodnym graće wot spočatka započeć.
+windows-10-eos-sync-new-device-subtitle-1 = Synchronizujće, zo byšće swoje zapołožki, hesła a preferowane nastajenja { -brand-short-name } sobu wzał, hdyž přećahujeće.
+windows-10-eos-sync-new-device-title-2 = Přećahaće do druheho grata? Njezhubjejće, štož je wažne.
+windows-10-eos-sync-new-device-subtitle-2 = Wšojedne kak husto { -brand-short-name } wužiwaće, synchronizowanje waše zapołožki, hesła a nastajenja škita.
+windows-10-eos-sync-new-device-primary-label = Nětko synchronizować
+windows-10-eos-sync-general-title-1 = Škitajće { -brand-short-name }, kotryž sće sej přiswojił.
+windows-10-eos-sync-general-subtitle-1 = Zawěsćće a synchronizujće swoje hesła, zapołožki, nastajenja a druhe daty, zo byšće wobchował, na čož so spušćeće.
+windows-10-eos-sync-general-title-2 = Nětko je dobry čas, waše hesła a zapołožki zawěsćić.
+windows-10-eos-sync-general-subtitle-2 = Synchronizujće nětko, zo byšće maćiznu škitał, kotruž { -brand-short-name } dowěrjeće – a wobstarajće sej ju zaso, wšudźe a přeco.
+windows-10-eos-sync-tour-title-1 = Přewjele rajtarkow? Čińće porjad ze skupinami rajtarkow.
+windows-10-eos-sync-tour-subtitle-1 = Ćehńće jedyn rajtark na druhi, zo byšće skupinu wutworił a dźeržće wšitko w porjadku.
+windows-10-eos-sync-tour-title-2 = Budźće za Windows 11 přihotowany.
+windows-10-eos-sync-tour-subtitle-2 = Synchronizujće swoje zapołožki, hesła a nastajenja, zo byšće je zawěsćił, prjedy hač přećahujeće.
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Titule rajtarkow w bóčnicy pokazać
@@ -124,6 +152,17 @@ vertical-tabs-callout-2-subtitle = Tute wuhotowanje wam spěšne skenowanje waš
 sidebar-pins-callout-title = Zhubjeće čaru swojich wažnych rajtarkow?
 sidebar-pins-callout-subtitle = Spytajśo je připjeć, štož je horjeka we wašej lisćinje rajtarkow wostaji. Klikńće z prawej tastu na rajtark, kotryž chceće připjeć a wubjerće potom Rajtark připjeć.
 sidebar-pins-callout-cta-button = Rajtark připinyć
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Dźeržće wažne rajtarki k ruce
+pin-tabs-callout-1-subtitle = Ćehńće rajtark k spočatkej lajsty rajtarkow, zo byšće jón připjał. Abo klikńće z prawej tastu a wubjerće Rajtark připjeć.
+pin-tabs-callout-cta-1-button = Tutón rajtark připjeć
+pin-tabs-callout-2-title = Připniće rajtarki, kotrež najhusćišo wopytujeće
+pin-tabs-callout-2-subtitle = Zo byšće rajtark připjał, ćehńće rajtark k spočatkej lajsty rajtarkow. Abo klikńće z prawej tastu a wubjerće Rajtark připjeć.
+pin-tabs-callout-cta-2-button = Tutón rajtark připjeć
+pin-tabs-callout-3-title = Dźeržće wažne sydła k ruce
+pin-tabs-callout-4-title = Připniće sydła, kotrež najhusćišo wopytujeće
 
 ## Sidebar Onboarding Strings
 

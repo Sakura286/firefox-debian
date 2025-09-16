@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,19 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — Kundaha ñemi
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — Kundaha ñemi
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — Kundaha ñemi
+       *[other] { -brand-full-name } Kundaha ñemi
+    }
+# This is only used on macOS; on other OSes we use the full private window
+# title (so including the brand name) as a suffix
+browser-main-private-suffix-for-content = Kundaha ñemi
 
 ##
 
@@ -141,6 +146,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = Eike ñe’ẽmondo rupápe
 urlbar-geolocation-notification-anchor =
     .tooltiptext = Tendaite jerurepy rupa ijurujáva
+urlbar-localhost-notification-anchor =
+    .tooltiptext = Eñangareko mba’e’okápe jeike ko tendápe g̃uarã
+urlbar-local-network-notification-anchor =
+    .tooltiptext = Eñangareko ñandutípe jeike jeporu joja ko tenda ndive
 urlbar-xr-notification-anchor =
     .tooltiptext = Embojuruja ñemoneĩ rupa añetegua ñanduti rehegua
 urlbar-storage-access-anchor =
@@ -207,6 +216,9 @@ urlbar-result-menu-show-less-frequently =
     .label = Ehechauka sa’ive eikóvo
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = Ani ehechauka je’epy arapytu rehegua
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Eike poravorãme
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Aguyje nde jehaipyrére
@@ -238,6 +250,10 @@ urlbar-search-mode-actions = Ñemongu’e
 
 urlbar-geolocation-blocked =
     .tooltiptext = Ejokóma marandu ejuhukuaa hag̃ua ko ñanduti renda.
+urlbar-localhost-blocked =
+    .tooltiptext = Ejokóma umi mba’e’okápe jeikekuaa ñanduti roguépe g̃uarã.
+urlbar-local-network-blocked =
+    .tooltiptext = Ejokóma umi mba’e’okápe jeikekuaa ko ñandutípe g̃uarã.
 urlbar-xr-blocked =
     .tooltiptext = Ejokóma mba’e’okápe jeike añetegua ñanduti ko tendápe g̃uarã.
 urlbar-web-notifications-blocked =
@@ -363,6 +379,7 @@ quickactions-downloads2 = Ehecha ñemboguejy
 quickactions-cmd-downloads = ñemboguejy
 # Opens about:addons page in the extensions section
 quickactions-extensions = Eñangareko jepysokuére
+quickactions-cmd-extensions2 = jepysokue, moĩmbaha, moĩmbahakuéra
 quickactions-cmd-extensions = jepysokue
 # Opens Firefox View
 quickactions-firefoxview = Embojuruja { -firefoxview-brand-name }
@@ -389,7 +406,6 @@ quickactions-cmd-print = Mbokuatia
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Eñongatu kuatiarogue PDF ramo
 quickactions-cmd-savepdf2 = pdf, eñongatu kuatiarogue
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Embojuruja ovetã ñemi
 quickactions-cmd-private = Ñeikundaha ñemigua
@@ -410,6 +426,10 @@ quickactions-cmd-settings2 = ñemboheko, guerohory, poravorã, ñangareko
 quickactions-cmd-settings = moĩporã, guerohoryvéva, poravorã
 # Opens about:addons page in the themes section
 quickactions-themes = Eñangareko témare
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-themes2 = téma, moĩmbaha, mbojuaju
 quickactions-cmd-themes = Téma
 # Opens a SUMO article explaining how to update the browser
 quickactions-update = Embohekopyahu { -brand-short-name }
@@ -614,6 +634,10 @@ urlbar-search-mode-indicator-close =
 # engine is unknown.
 urlbar-placeholder =
     .placeholder = Ñe’ẽreka ýrõ kundaharape
+# This placeholder is used when not in search mode and searching in the urlbar
+# is disabled via the keyword.enabled pref.
+urlbar-placeholder-keyword-disabled =
+    .placeholder = Ehai kundaharape
 # This placeholder is used in search mode with search engines that search the
 # entire web.
 # Variables
@@ -751,17 +775,102 @@ urlbar-result-action-calculator-result-decimal = = { NUMBER($result, maximumSign
 #   $temperature (number) - The temperature value
 #   $unit (String) - The unit for the temperature, either "C" or "F"
 #   $city (String) - The name of the city the weather data is for
-#   $region (String) - The name of the city's region. Depending on the user's
-#       location in relation to the city, this may be the name or abbreviation
-#       of one of the city's administrative divisions like a province or state,
-#       or it may be the name of the city's country.
+#   $region (String) - The name of the city's region or country. Depending on
+#       the user's location in relation to the city, this may be the name or
+#       abbreviation of one of the city's administrative divisions like a
+#       province or state, or it may be the name of the city's country.
 urlbar-result-weather-title = <strong>{ $temperature }°{ $unit }</strong> { $city }, { $region }-pe
+# The title of a weather suggestion in the urlbar including a region and
+# country. The temperature and unit substring should be inside a <strong> tag.
+# If the temperature and unit are not adjacent in the localization, it's OK to
+# include only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+#   $region (String) - The name or abbreviation of one of the city's
+#       administrative divisions like a province or state.
+#   $country (String) - The name of the city's country.
+urlbar-result-weather-title-with-country = <strong>{ $temperature }°{ $unit }</strong> { $city }, { $region }, { $country }-pe
+# The title of a weather suggestion in the urlbar only including the city. The
+# temperature and unit substring should be inside a <strong> tag. If the
+# temperature and unit are not adjacent in the localization, it's OK to include
+# only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</strong> { $city }-pe
 # Shows the name of the provider of weather data in a weather suggestion in the
 # urlbar.
 # Variables:
 #   $provider (String) - The name of the weather-data provider. It will be the
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · Ykekopyre
+
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = Eru mba’ekuaarã mba’erepy ñemuhaguasugua jehekahápe
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Ñemoñe’ẽ jehechauka
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Ani ko’ág̃a
+urlbar-result-realtime-opt-in-dismiss = Mboyke
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = Ani ehechauka ko’ã ñemoñe’ẽ
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = Ani ehechauka ñemoñe’ẽ ñemuhagua
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = Aguyje ne remiandúre. Nderehechamoʼãvéima je’epy ñemuhaguasugua.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = Aguyje ne remiandu rehe. Nderehechamoʼãvéima ko’ã temiandu.
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown =
+    { $daysUntilStart ->
+        [one] { $name } · { $daysUntilStart } árape
+       *[other] { $name } · { $daysUntilStart } árape
+    }
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range =
+    { $daysUntilStart ->
+        [one] { $name } · Oñepyrũ { $daysUntilStart } árape
+       *[other] { $name } · Oñepyrũ { $daysUntilStart } árape
+    }
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing =
+    { $daysUntilEnd ->
+        [one] { $name } · Opáta { $daysUntilEnd } árape
+       *[other] { $name } · Opáta { $daysUntilEnd } árape
+    }
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · Ko ára
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · Opa ko árape
 
 ## Strings used for buttons in the urlbar
 
@@ -789,11 +898,15 @@ urlbar-searchmode-actions =
     .label = Ñemongu’e
 urlbar-searchmode-exit-button =
     .tooltiptext = Mboty
+urlbar-searchmode-default =
+    .tooltiptext = Hekaha mongu’eha ypygua
 # Label shown on the top of Searchmode Switcher popup. After this label, the
 # available search engines will be listed.
 urlbar-searchmode-popup-description = Ko’ág̃a eheka hendive:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Jehekaha ñemboheko
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Pyahu
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1093,6 +1206,8 @@ navbar-accessible =
     .aria-label = Ñeikundaha
 navbar-downloads =
     .label = Ñemboguejy
+navbar-overflow-2 =
+    .tooltiptext = Heta tembiporu
 navbar-overflow =
     .tooltiptext = Tembiporuve…
 # Variables:
@@ -1118,6 +1233,10 @@ tabs-toolbar-new-tab =
 tabs-toolbar-list-all-tabs =
     .label = Opaite tendayke jehechauka
     .tooltiptext = Opaite tendayke jehechauka
+
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = Epoi ápe tendayke emboja hag̃ua
 
 ## Infobar shown at startup to suggest session-restore
 
@@ -1284,5 +1403,135 @@ file-picker-crashed-show-in-folder =
 ## Onboarding Finish Setup checklist
 
 onboarding-checklist-button-label = Emohu’ã ñemboheko
-onboarding-finish-setup-button-label =
+onboarding-aw-finish-setup-button =
     .label = Emohu’ã ñemboheko
+    .tooltiptext = Emohu’ã ne ñemboheko { -brand-short-name }
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = Tapykueho mo’ãha iporãvéva hendýma
+trustpanel-etp-label-disabled = Tapykueho mo’ãha iporãvéva ojejoko
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = Jehapykueho mo’ãha oikóva: { $host }-pe g̃uarã
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = Jehapykueho mo’ãha oikóva: ogue { $host }-pe g̃uarã
+trustpanel-etp-description-enabled = Oĩrõ ndoikoporãiva ko tendápe g̃uarã, eñeha’ã eipe’a umi ñemo’ãha.
+trustpanel-connection-label-secure = Eike tekorosãme
+trustpanel-connection-label-insecure = Eike tekorosã’ỹme
+trustpanel-header-enabled = { -brand-product-name } oma’ẽmeme
+trustpanel-description-enabled = Eñemo’ãma. Rohecháramo peteĩ mba’e, romombe’úta ndéve.
+trustpanel-header-disabled = Emboguéma umi ñemo’ãha
+trustpanel-description-disabled = { -brand-product-name } ndoikoihína ko’ag̃aite. Emyandy jey opaite ñemo’ãha.
+trustpanel-clear-cookies-button = Emboguete kookie ha mba’ekuaarã tendágui
+trustpanel-privacy-link = Ñemigua ñemboheko
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = Embogue kookie ha tenda mba’ekuaarã { $host }-pe g̃uarã
+trustpanel-clear-cookies-description = Embogue umi kookie ha tenda mba’ekuaarã ombotykuaa ne ñanduti rogue ha omonandi nde karro’i joguapygua.
+trustpanel-clear-cookies-subview-button-clear = Mopotĩ
+trustpanel-clear-cookies-subview-button-cancel = Heja
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = Tapykuehoha jeikerã { $host }-pe g̃uarã
+trustpanel-connection-secure = Eikehína tekorosãme ko tendápe.
+trustpanel-connection-not-secure = Nde jeike ko tendapegua nahekorosãi.
+trustpanel-siteinformation-morelink = Maranduve tenda rehegua
+trustpanel-blocker-see-all = Hechapa
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = Tapykuehoha mo’ãha { $host }-pe g̃uarã
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header =
+    { $count ->
+        [one] <span>{ $count }</span> Tapykuehoha jokopyre ko tendápe g̃uarã
+       *[other] <span>{ $count }</span> Tapykuehohakuéra jokopyre ko tendápe g̃uarã
+    }
+trustpanel-blocked-header = { -brand-product-name } ojoko ko’ã mba’e ndéve g̃uarã:
+trustpanel-tracking-header = { -brand-product-name } omoneĩ ko’ã mba’e tendakuéra oikoite hag̃ua:
+trustpanel-insecure-section-header = Nde jeike nahekorosãihína
+trustpanel-list-label-tracking-cookies =
+    { $count ->
+        [one] { $count } Kookie rapykuehoha tenda pa’ũgua
+       *[other] { $count } Kookiekuéra rapykuehoha tenda pa’ũgua
+    }
+trustpanel-list-label-tracking-content = Tetepy rapykuehoha
+trustpanel-list-label-fingerprinter =
+    { $count ->
+        [one] { $count } Kuã hũ
+       *[other] { $count } Kuã hũ
+    }
+trustpanel-list-label-social-tracking =
+    { $count ->
+        [one] { $count } Ava ñandutieta rapykuehoha
+       *[other] { $count } Ava ñandutieta rapykuehoha
+    }
+trustpanel-list-label-cryptominer =
+    { $count ->
+        [one] { $count } Criptominero
+       *[other] { $count } Criptominero
+    }
+trustpanel-social-tracking-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } ojoko { $count } rapykuehoha ava ñandutietagua
+       *[other] { -brand-product-name } ojoko { $count } rapykuehoha ava ñandutietagua
+    }
+trustpanel-social-tracking-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } omoneĩ { $count } rapykuehoha ava ñandutietagua
+       *[other] { -brand-product-name } omoneĩ { $count } rapykuehoha ava ñandutietagua
+    }
+trustpanel-social-tracking-tab-list-header = Ko’ã tenda ha’ete nderapykuehoséva:
+trustpanel-tracking-cookies-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } ojoko { $count } rapykuehoha kookie ava ñandutietagua
+       *[other] { -brand-product-name } ojoko { $count } rapykuehoha kookie ava ñandutietagua
+    }
+trustpanel-tracking-cookies-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } omoneĩ { $count } rapykuehoha kookie ava ñandutietagua
+       *[other] { -brand-product-name } omoneĩ { $count } rapykuehoha kookie ava ñandutietagua
+    }
+trustpanel-tracking-cookies-tab-list-header = Ko’ã tenda ha’ete nderapykuehoséva:
+trustpanel-tracking-content-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } ojoko { $count } rapykuehoha
+       *[other] { -brand-product-name } ojoko { $count } rapykuehohakuéra
+    }
+trustpanel-tracking-content-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } omoneĩ { $count } rapykuehoha
+       *[other] { -brand-product-name } omoneĩ { $count } rapykuehoha
+    }
+trustpanel-tracking-content-tab-list-header = Ko’ã tenda ha’ete nderapykuehoséva:
+trustpanel-fingerprinter-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } omoneĩ { $count } rapykuehoha
+       *[other] { -brand-product-name } omoneĩ { $count } rapykuehohakuéra
+    }
+trustpanel-fingerprinter-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } omoneĩ { $count } ñemokuãhu
+       *[other] { -brand-product-name } omoneĩ { $count } ñemokuãhuita
+    }
+trustpanel-fingerprinter-list-header = Ko’ã tenda ha’ete ojapyhyséva ne ñemokuãhu:
+trustpanel-cryptominer-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } ojoko { $count } criptominero
+       *[other] { -brand-product-name } ojoko { $count } criptominero
+    }
+trustpanel-cryptominer-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } omoneĩ { $count } criptominería
+       *[other] { -brand-product-name } omoneĩ { $count } criptominería
+    }
+trustpanel-cryptominer-tab-list-header = Ko’ã tenda ha’ete omonyhẽséva criptomoneda-gui:

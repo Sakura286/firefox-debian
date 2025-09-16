@@ -18,6 +18,7 @@ contextual-manager-passwords-command-import-from-browser = Z druheho wobhladowak
 contextual-manager-passwords-command-import = Z dataje importować…
 contextual-manager-passwords-command-export = Hesła eksportować
 contextual-manager-passwords-command-remove-all = Wšě hesła wotstronić
+contextual-manager-passwords-command-options = Nastajenja
 contextual-manager-passwords-command-settings = Nastajenja
 contextual-manager-passwords-command-help = Pomoc
 contextual-manager-passwords-os-auth-dialog-caption = { -brand-full-name }
@@ -65,6 +66,12 @@ contextual-manager-passwords-import-success-heading =
 #   $added (number) - Number of added passwords
 #   $modified (number) - Number of modified passwords
 contextual-manager-passwords-import-success-message = Nowy: { $added }, zaktualizowany: { $modified }
+# Variables
+#   $added (number) - Number of added passwords
+#   $modified (number) - Number of modified passwords
+#   $no_change (number) - Number of duplicate passwords
+#   $error (number) - Number of invalid passwords
+contextual-manager-passwords-import-success-message-2 = Nowe: { $added }, zaktualizowane: { $modified }, dwójne: { $no_change }, zmylki: { $error }
 contextual-manager-passwords-import-detailed-report = Podrobnu rozprawu pokazać
 contextual-manager-passwords-import-success-button = Dokónčene
 contextual-manager-passwords-import-error-heading-and-message =
@@ -166,6 +173,12 @@ contextual-manager-passwords-password-already-exists-error-button = K hesle
 contextual-manager-passwords-update-password-success-heading =
     .heading = Hesło je so składowało
 contextual-manager-passwords-update-password-success-button = Dokónčene
+contextual-manager-passwords-update-username-success-heading-3 =
+    .heading = Wužiwarske mjeno je so składowało
+contextual-manager-passwords-update-username-success-heading-2 =
+    .heading = Wužiwarske mjeno je so přidało
+contextual-manager-passwords-update-username-success-heading =
+    .heading = Wužiwarske mjeno je so składowało
 # Message to confirm successful removal of a password/passwords.
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-delete-password-success-heading =
@@ -214,17 +227,21 @@ contextual-manager-passwords-no-username-heading-and-message =
     .heading = Přidajće wužiwarske mjeno
     .message = Přidajće jo, zo byšće so spěšnišo přizjewił
 contextual-manager-passwords-add-username-button = Wužiwarske mjeno přidać
+contextual-manager-passwords-title = Hesła
 
 ## Login Form
 
 contextual-manager-passwords-create-label =
     .label = Hesło přidać
+contextual-manager-passwords-update-label =
+    .label = Hesło aktualizować
 contextual-manager-passwords-edit-label =
     .label = Hesło wobdźěłać
 contextual-manager-passwords-remove-label =
     .title = Hesło wotstronić
 contextual-manager-passwords-origin-tooltip = Zapodajće eksaktnu adresu, hdźež so pola tutoho sydła přizjewjeće.
 contextual-manager-passwords-username-tooltip = Zapodajće wužiwarske mjeno, e-mejlowu adresu abo kontowe čisło, kotrež wužiwaće, zo byšće so přizjewił.
+contextual-manager-passwords-password-tooltip-2 = Zapodajće hesło, zo byšće so pola tutoho konta přizjewił.
 contextual-manager-passwords-password-tooltip = Zapodajće hesło, kotrež so wužiwa, zo byšće so pola tutoho konta přizjewił.
 
 ## Password Card
@@ -276,6 +293,28 @@ contextual-manager-view-alert-heading =
     .heading = Warnowanje pokazać
 contextual-manager-view-alert-button =
     .tooltiptext = Warnowanje přepruwować
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-heading-2 =
+    .heading =
+        { $count ->
+            [1] Warnowanje pokazać
+            [one] { $count } warnowanje pokazać
+            [two] { $count } warnowani pokazać
+            [few] { $count } warnowanja pokazać
+           *[other] { $count } warnowanjow pokazać
+        }
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-button-2 =
+    .tooltiptext =
+        { $count ->
+            [1] Warnowanje přepruwować
+            [one] { $count } warnowanje přepruwować
+            [two] { $count } warnowani přepruwować
+            [few] { $count } warnowanja přepruwować
+           *[other] { $count } warnowanjow přepruwować
+        }
 contextual-manager-show-password-button =
     .aria-label = Hesło pokazać
     .title = Hesło pokazać
@@ -285,6 +324,7 @@ contextual-manager-hide-password-button =
 # The message displayed when the search text does not match any of the user's saved logins.
 contextual-manager-passwords-no-passwords-found-header =
     .heading = Žane hesła namakane
+contextual-manager-passwords-no-passwords-found-message-2 = Spytajće druhi wuraz a pytajće hišće raz.
 contextual-manager-passwords-no-passwords-found-message = Žane hesła namakane. Pytajće za druhim wurazom a spytajće hišće raz.
 
 ## When the user has no saved passwords, we display the following messages to inform the user they can save
@@ -299,6 +339,8 @@ contextual-manager-passwords-no-passwords-message = Wšě hesła su zaklučowane
 contextual-manager-passwords-no-passwords-get-started-message = Přidajće je tu, zo byšće započał.
 # This string is displayed in a button. If the user clicks it, they will be taken to a form to create a new password.
 contextual-manager-passwords-add-manually = Manuelnje přidać
+# This string encourages the user to save their passwords in Firefox (the "safe spot").
+contextual-manager-passwords-no-passwords-header-2 = Składujće swoje hesła na wěstym městnje
 
 ## When the user cancels a login that's currently being edited, we display a message to confirm whether
 ## or not the user wants to discard their current edits to the login.
@@ -317,3 +359,8 @@ contextual-manager-passwords-remove-all-passwords-checkbox =
         [few] Haj, { $total } hesła wotstronić
        *[other] Haj, { $total } hesłow wotstronić
     }
+# This string informs the user they need to provide their primary password for FireFox to access their saved passwords in Firefox.
+contextual-manager-primary-password-reauth-header = Zo byšće swoje składowane hesła widźał, zapodajće swoje hłowne hesło.
+# This string informs the user their primary password is used to authenticate and access their passwords
+contextual-manager-primary-password-reauth-button = Zapodajće hłowne hesło
+contextual-manager-primary-password-learn-more-link = Dalše informacije

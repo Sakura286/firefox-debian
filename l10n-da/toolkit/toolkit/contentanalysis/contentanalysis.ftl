@@ -34,7 +34,9 @@ contentanalysis-operationtype-clipboard = udklipsholder
 contentanalysis-operationtype-dropped-text = sluppet tekst
 contentanalysis-operationtype-print = udskrift
 #   $filename - The filename associated with the request, such as "aFile.txt"
-contentanalysis-customdisplaystring-description = upload af "{ $filename }"
+contentanalysis-upload-description = upload af "{ $filename }"
+#   $filename - The filename associated with the request, such as "aFile.txt"
+contentanalysis-download-description = hentning af "{ $filename }"
 contentanalysis-warndialogtitle = Dette indhold kan være usikkert
 # Variables:
 #   $content - Description of the content being warned about, such as "clipboard" or "aFile.txt"
@@ -48,7 +50,7 @@ contentanalysis-notification-title = Indholdsanalyse
 contentanalysis-genericresponse-message = Indholdsanalyse svarede med { $response } for ressourcen { $content }
 # Variables:
 #   $content - Description of the content being blocked, such as "clipboard" or "aFile.txt"
-contentanalysis-block-message = Din organisation bruger værktøj til forhindring af datatab, hvilket har blokeret indholdet { $content }.
+contentanalysis-block-message = Din organisation bruger software til at forhindre tab af data. Softwaren har blokeret dette indhold: { $content }.
 # Variables:
 #   $agent - The name of the DLP agent doing the analysis
 #   $content - Localized text describing the content being blocked, such as "Paste denied."
@@ -76,6 +78,12 @@ contentanalysis-block-dialog-title-upload-file = Du har ikke tilladelse til at u
 #   $filename - Name of the file that was blocked, such as "aFile.txt"
 contentanalysis-block-dialog-body-upload-file =
     Din organisations politik for databeskyttelse tillader ikke, at du uploader filen "{ $filename }".
+    Kontakt din administrator for at få mere at vide.
+contentanalysis-block-dialog-title-download-file = Du har ikke tilladelse til at hente denne fil
+# Variables:
+#   $filename - Name of the file that was blocked, such as "aFile.txt"
+contentanalysis-block-dialog-body-download-file =
+    Din organisations politik for databeskyttelse tillader ikke, at du henter filen "{ $filename }".
     Kontakt din administrator for at få mere at vide.
 contentanalysis-block-dialog-title-clipboard = Du har ikke tilladelse til at indsætte dette indhold.
 contentanalysis-block-dialog-body-clipboard = Din organisations politik for databeskyttelse tillader ikke, at du indsætter dette indhold. Kontakt din administrator for at få mere at vide.

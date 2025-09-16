@@ -4,9 +4,6 @@
 
 do-not-track-description = Mande ai sîts web un segnâl “Do Not Track” che al indiche che no tu vuelis vignî spiât
 do-not-track-removal = No supuartìn plui il segnâl “Do Not Track”
-do-not-track-description2 =
-    .label = Mande ai sîts web une richieste “Do Not Track” (no sta spiâ)
-    .accesskey = d
 do-not-track-learn-more = Plui informazions
 do-not-track-option-default-content-blocking-known =
     .label = Dome cuant che { -brand-short-name } al è configurât par blocâ lis spiis (trackers) cognossudis
@@ -268,10 +265,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = L'aspiet dal sît web al è stât sostituît de tô selezion di colôrs. <a data-l10n-name="colors-link"> Gjestìs i colôrs</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = L'aspiet dal sît web al è stât sostituît de tô selezion di colôrs.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Gjestìs i temis di { -brand-short-name } in <a data-l10n-name="themes-link">Estensions e temis</a>
@@ -1272,8 +1265,13 @@ content-blocking-etp-standard-tcp-rollout-description = Protezion totâl dai coo
 content-blocking-etp-standard-tcp-rollout-learn-more = Plui informazions
 content-blocking-etp-standard-tcp-title = Al inclût Protezion Totâl dai Cookies, la nestre miôr funzionalitât pal massim de riservatece
 content-blocking-warning-title = Atenzion!
+content-blocking-and-isolating-etp-warning-description-3 = Cheste impostazion e podarès impedî la juste visualizazion dai contignûts o il just funzionament di cualchi sît web. O din ecezions facoltativis pai sîts web che o savìn che a mostrin incompatibilitâts cun cheste configurazion. Par diminuî la pussibilitât di malfunzionaments, permet chestis ecezions pes spiis. Se un sît nol funzione ben, tu puedis disativâ la protezion da lis spiis par cjariâ ducj i contignûts e segnalâ il probleme, judantnus a risolvilu par ducj i utents.
 content-blocking-and-isolating-etp-warning-description-2 = In cualchi sît cheste impostazion e podarès impedî la visualizazion dai contignûts o di lavorâ ben. Se un sît al somee vuast, tu puedis disativâ la protezion da lis spiis par chel sît e cjariâ ducj i contignûts.
 content-blocking-warning-learn-how = Impare cemût
+content-blocking-baseline-exceptions =
+    .label = Permet a { -brand-short-name } di aplicâ in automatic lis ecezions necessariis par evitâ i problemis plui impuartants cui sîts web.
+content-blocking-convenience-exceptions =
+    .label = Apliche in automatic ancje lis ecezions che a coventin nome par risolvi i problemis plui piçui e rindi disponibilis funzions utilis.
 content-blocking-reload-description = Tu varâs di tornâ a cjariâ lis tôs schedis par aplicâ chestis modifichis.
 content-blocking-reload-tabs-button =
     .label = Torne cjarie dutis lis schedis
@@ -1378,11 +1376,11 @@ permissions-addon-exceptions =
 collection-header = Racuelte e ûs dai dâts di { -brand-short-name }
 collection-header2 = Racuelte e utilizazion dâts di { -brand-short-name }
     .searchkeywords = telemetrie
-preferences-collection-description = O combatìn par dâti la pussibilitât di sielzi e i tirìn dongje dome i minims dâts necessaris par miorâ { -brand-product-name } par ducj.
+preferences-collection-description = O combatìn par dâti la pussibilitât di sielzi e i tirìn sù dome i minims dâts necessaris par miorâ { -brand-product-name } par ducj.
 preferences-collection-privacy-notice = Viôt la informative su la riservatece
 preferences-across-profiles = Chestis impostazions a vegnin aplicadis a ducj i profîi di { -brand-product-name } su chest dispositîf.
 preferences-view-profiles = Viôt ducj i profîi
-collection-description = O cirìn di dâ ai utents la pussibilitât si sielzi e tirâ dongje dome i dâts necessaris par realizâ e miorâ { -brand-short-name } par ducj. O domandìn simpri il permès prime di ricevi informazions personâls.
+collection-description = O cirìn di dâ ai utents la pussibilitât si sielzi e tirâ sù dome i dâts necessaris par realizâ e miorâ { -brand-short-name } par ducj. O domandìn simpri il permès prime di ricevi informazions personâls.
 collection-privacy-notice = Informative su la riservatece
 collection-health-report-telemetry-disabled = No tu stâs plui permetint a { -vendor-short-name } di caturâ dâts tecnics e di interazion. Ducj i dâts esistents a vignaran eliminâts chi di 30 dîs.
 collection-health-report-telemetry-disabled-link = Plui informazions
@@ -1422,8 +1420,6 @@ addon-recommendations-link = Plui informazions
 collection-health-report-disabled = La segnalazion di dâts e je stade disativade te configurazion di cheste compilazion
 collection-backlogged-crash-reports-with-link = Permet a { -brand-short-name } di inviâ a to non segnalazions di colàs regjistradis in precedence <a data-l10n-name="crash-reports-link">Plui informazions</a>
     .accesskey = c
-collection-backlogged-crash-reports = Permet a { -brand-short-name } di inviâ a to non segnalazions di colàs regjistradis in precedence
-    .accesskey = c
 privacy-segmentation-section-header = Gnovis funzionalitâts che a miorin la navigazion
 privacy-segmentation-section-description = Cuant che us ufrìn funzionalitâts che a doprin i vuestris dâts par dâus esperience plui personâl:
 privacy-segmentation-radio-off =
@@ -1437,7 +1433,7 @@ website-advertising-header = Impostazions pes publicitâts tai sîts web
 website-advertising-private-attribution =
     .label = Permet ai sîts web di fâ misurazions publicitariis tal rispiet de riservatece
     .accesskey = a
-website-advertising-private-attribution-description = Chest al permet ai sîts di valutâ lis prestazions dai lôr anuncis cence tirâ dongje dâts personâi.
+website-advertising-private-attribution-description = Chest al permet ai sîts di valutâ lis prestazions dai lôr anuncis cence tirâ sù dâts personâi.
 
 ## Privacy Section - Security
 ##

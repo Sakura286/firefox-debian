@@ -56,7 +56,7 @@ places-by-day-and-site =
     .label = 按日期和网站
     .accesskey = t
 places-history-search =
-    .placeholder = 在历史记录中搜索
+    .placeholder = 搜索历史记录
 places-history =
     .aria-label = 历史
 places-bookmarks-search =
@@ -124,8 +124,8 @@ places-delete-bookmark =
 places-create-bookmark =
     .label =
         { $count ->
-            [1] 将页面加入书签…
-           *[other] 将页面加入书签…
+            [1] 为页面添加书签…
+           *[other] 为页面添加书签…
         }
     .accesskey = B
 places-untag-bookmark =

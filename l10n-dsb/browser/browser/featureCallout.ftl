@@ -104,6 +104,34 @@ perplexity-callout-primary-label = Perplexity se pšašaś
 perplexity-callout-secondary-label-1 = Zachyśiś
 perplexity-callout-secondary-label-2 = Som zrozměł
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Gronidło jo se składło. Zawěsćmy jo.
+fxa-adoption-passwords-subtitle = Synchronizěrujśo swóje gronidła ze swójimi rědami ze skoděrowanim, aby swóje gronidła šćitał.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Registrěrowaś
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = Njezgubujśo nic, což sćo składował, gaž do Windows 11 pśeśěgujośo.
+windows-10-eos-sync-urgency-subtitle-1 = Synchronizěrujśo něnto, aby waše cytańske znamjenja, gronjenja a nastajenja { -brand-short-name } wěste wóstali a dali se lažko wobnowiś.
+windows-10-eos-sync-urgency-title-2 = Cośo se z Windows 10 rozžognowaś? Šćitajśo swóje daty, gaž pśeměnjaśo.
+windows-10-eos-sync-urgency-subtitle-2 = Samo gaby { -brand-short-name } kuždy źeń njewužywał, synchronizěrujśo, aby cytańske znamjenja a gronidła wěste a pśistupne wóstali.
+windows-10-eos-sync-new-device-title-1 = Njeriskěrujśo na swójom pśiducem rěźe wót zachopjeńka zachopiś.
+windows-10-eos-sync-new-device-subtitle-1 = Synchronizěrujśo, aby swóje cytańske znamjenja, gronidła a preferěrowane nastajenja { -brand-short-name } sobu wzeł, gaž pśeśěgujośo.
+windows-10-eos-sync-new-device-title-2 = Pśeśěgujośo do drugego rěda? Njezgubujśo, což jo wažne.
+windows-10-eos-sync-new-device-subtitle-2 = Wšojadno kak cesto { -brand-short-name } wužywaśo, synchronizěrowanje waše cytańske znamjenja, gronidła a nastajenja šćita.
+windows-10-eos-sync-new-device-primary-label = Něnto synchronizěrowaś
+windows-10-eos-sync-general-title-1 = Šćitajśo { -brand-short-name }, kótaryž sćo se pśiswójł.
+windows-10-eos-sync-general-subtitle-1 = Zawěsććo a synchronizěrujśo swóje gronidła, cytańske znamjenja, nastajenja a druge daty, aby wobchował, na což se spušćaśo.
+windows-10-eos-sync-general-title-2 = Něnto jo dobry cas, waše gronidła a cytańske znamjenja zawěsćiś.
+windows-10-eos-sync-general-subtitle-2 = Synchronizěrujśo něnto, aby material šćitał, kótaryž { -brand-short-name } dowěriśo – a wobstarajśo se ju zasej, wšuźi a pśecej.
+windows-10-eos-sync-tour-title-1 = Pśewjele rejtarikow? Zrumujśo z kupkami rejtarikow.
+windows-10-eos-sync-tour-subtitle-1 = Śěgniśo jaden rejtarik na drugi, aby kupku napórał a źaržćo wšykno w rěchu.
+windows-10-eos-sync-tour-title-2 = Buźćo za Windows 11 pśigótowany.
+windows-10-eos-sync-tour-subtitle-2 = Synchronizěrujśo swóje cytańske znamjenja, gronidła a nastajenja, aby je zawěsćił, nježli až pśeśěgujośo.
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Titele rejtarikow w bocnicy pokazaś
@@ -124,6 +152,17 @@ vertical-tabs-callout-2-subtitle = Toś to wugótowanje wam malsne scannowanje w
 sidebar-pins-callout-title = Zgubujośo ceru swójich wažnych rejtarikow?
 sidebar-pins-callout-subtitle = Wopytajśo je pśipněś, což je górjejce w swójej lisćinje rejtarikow wóstajijo. Klikniśo z pšaweju tastu na rejtarik, kótaryž cośo pśipněś a wubjeŕśo pón Rejtarik pśipněś.
 sidebar-pins-callout-cta-button = Rejtarik pśipěś
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Źaržćo wažne rejtariki k ruce
+pin-tabs-callout-1-subtitle = Śěgniśo rejtarik k zachopjeńkoju rědki rejtarikow, aby jen pśipěł. Abo klikniśo z pšaweju tastu a wubjeŕśo Rejtarik pśipěś.
+pin-tabs-callout-cta-1-button = Toś ten rejtarik pśipěś
+pin-tabs-callout-2-title = Pśipniśo rejtariki, kótarež se nejcesćej woglědujośo
+pin-tabs-callout-2-subtitle = Aby rejtarik pśipěł, śěgniśo rejtarik k zachopjeńkoju rědki rejtarikow. Abo klikniśo z pšaweju tastu a wubjeŕśo Rejtarik pśipěś.
+pin-tabs-callout-cta-2-button = Toś ten rejtarik pśipěś
+pin-tabs-callout-3-title = Źaržćo wažne sedła k ruce
+pin-tabs-callout-4-title = Pśipniśo sedła, kótarež se nejcesćej woglědujośo
 
 ## Sidebar Onboarding Strings
 

@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = Chatbot de IA
-menu-view-review-checker =
-    .label = Verificador de Reseñas
 menu-view-contextual-password-manager =
     .label = Contraseñas
 sidebar-options-menu-button =
@@ -84,9 +82,6 @@ sidebar-context-menu-customize-sidebar =
 sidebar-context-menu-close-remote-tab =
     .label = Cerrar pestaña en { $deviceName }
 
-## Labels for sidebar history context menu items
-
-
 ## Labels for sidebar menu items.
 
 sidebar-menu-genai-chat-label =
@@ -99,8 +94,6 @@ sidebar-menu-bookmarks-label =
     .label = Marcadores
 sidebar-menu-customize-label =
     .label = Personalizar barra lateral
-sidebar-menu-review-checker-label =
-    .label = Verificador de Reseñas
 sidebar-menu-contextual-password-manager-label =
     .label = Contraseñas
 

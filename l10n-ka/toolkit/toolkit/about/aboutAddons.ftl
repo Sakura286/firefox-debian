@@ -316,8 +316,8 @@ addon-options-button =
 # making this recommendation.
 discopane-intro3 =
     გაფართოებებითა და გაფორმებებით შეგიძლიათ მეტად მოირგოთ { -brand-product-name }. მათი მეშვეობით შეძლებთ გაიუმჯობესოთ პირადულობა,
-    შედეგიანობა, მასალებით სარგებლობა, შეამკოთ { -brand-product-name } სურვილისამებრ და გააკეთოთ სხვა უამრავი რამ. ეს მცირე პროგრამები უმეტესად უცხო ხალხის შექმნილია. იხილეთ მათგან საუკეთესო, რომელთაც  <a data-l10n-name="learn-more-trigger">გთავაზობთ</a> Firefox
-    მათი გამორჩეულობის გამო, უსაფრთხოების, წარმადობისა და შესაძლებლობების კუთხით.
+    შედეგიანობა, მასალებით სარგებლობა, შეამკოთ { -brand-product-name } სურვილისამებრ და გააკეთოთ სხვა უამრავი რამ. ეს მცირე პროგრამები უმეტესად რიგითი, უცხო ხალხის შექმნილია. იხილეთ მათგან საუკეთესო, რომელთაც  <a data-l10n-name="learn-more-trigger">გთავაზობთ</a> Firefox
+    მათი გამორჩეულობიდან გამომდინარე უსაფრთხოების, წარმადობისა და შესაძლებლობების კუთხით.
 
 ## Add-on actions
 
@@ -472,7 +472,10 @@ available-updates-heading = ხელმისწვდომი განახ
 recent-updates-heading = ბოლო განახლებები
 release-notes-loading = იტვირთება...
 release-notes-error = სამწუხაროდ, ვერსიის მონაცემების ჩვენებისას მოხდა შეცდომა.
+addon-permissions-heading = ნებართვები
 addon-permissions-empty2 = გაფართოება არ ითხოვს რამე ნებართვას.
+addon-permissions-required-label = აუცილებელი:
+addon-permissions-optional-label = არააუცილებელი:
 addon-permissions-empty = გაფართოება არ ითხოვს რამე ნებართვას
 addon-permissions-required = მოთხოვნილი ნებართვები ძირითადი შესაძლებლობებისთვის:
 addon-permissions-optional = მოთხოვნილი ნებართვები დამატებითი შესაძლებლობებისთვის:
@@ -531,8 +534,6 @@ details-notification-hard-blocked-other =
     .message = დამატება შეიზღუდა Mozilla-ს დებულებების დარღვევის გამო და ამორთულია.
 details-notification-unsigned-link = ვრცლად
 details-notification-blocked = { $name } გამორთულია უსაფრთხოების მიზნით ან არამდგრადობის გამო.
-details-notification-blocked2 =
-    .message = { $name } გამორთულია უსაფრთხოების მიზნით ან არამდგრადობის გამო.
 details-notification-blocked-link2 = ვრცლად
 details-notification-soft-blocked-extension-disabled =
     .message = გაფართოება შეიზღუდა Mozilla-ს დებულებების დარღვევის გამო და ამორთულია. შეგიძლიათ ჩართოთ, მაგრამ სახიფათოა.
@@ -545,8 +546,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = ვრცლად
 details-notification-blocked-link = ვრცლად
 details-notification-softblocked = { $name } მიჩნეულია არამდგრადად და საფრთხის შემცველად.
-details-notification-softblocked2 =
-    .message = { $name } მიჩნეულია არამდგრადად და საფრთხის შემცველად.
 details-notification-softblocked-link = ვრცლად
 details-notification-gmp-pending = { $name } მალე ჩაიდგმება.
 details-notification-gmp-pending2 =
@@ -557,14 +556,14 @@ details-notification-gmp-pending2 =
 plugins-gmp-license-info = ლიცენზიის შესახებ
 plugins-gmp-privacy-info = პირადი მონაცემების დაცვის დებულება
 plugins-openh264-name = OpenH264-ვიდეომშიფრავი, უზრუნველყოფს Cisco Systems, Inc.
-plugins-openh264-description = ეს მოდული ავტომატურად ჩადგა Mozilla-მ WebRTC-თან სამუშაოდ და WebRTC-ზარების ასამოქმედებლად იმ მოწყობილობებზე, რომლებიც საჭიროებს H.264-სახის ვიდეომშიფრავს. ვრცლად, მათ შორის ამ მშიფრავის წყაროს შესახებ, იხილავთ http://www.openh264.org/ ბმულზე.
+plugins-openh264-description = ამ მოდულს Mozilla თავადვე ამატებს WebRTC-მოთხოვნების დასაკმაყოფილებლად და WebRTC-ზარების ასამოქმედებლად იმ მოწყობილობებზე, რომელთაც ესაჭიროება ვიდეომშიფრავი H.264. ვრცლად იხილეთ https://www.openh264.org/ დანიშულებისა და მშიფრავის წყაროს შესახებ.
 plugins-widevine-name = Widevine შიგთავსის გამშიფრავი მოდული. მომწოდებელი: Google Inc.
 plugins-widevine-description = ეს მოდული დაშიფრული ფაილების გაშვების საშუალებას იძლევა, რომელთა მოთხოვნებსაც განსაზღვრავს Encrypted Media Extensions. ჩვეულებრივ, დაშიფრულ ფაილებს საიტები იყენებენ ძვირადღირებული მასალების უნებართვო მოპარვისა და გავრცელებისგან დასაცავად. ინახულეთ https://www.w3.org/TR/encrypted-media/ და იხილეთ ვრცლად Encrypted Media Extensions.
 
 ## Headings for the Permissions tab in `about:addons` when the data collection
 ## feature is enabled.
 
-addon-permissions-required-data-collection = მნიშვნელოვან მონაცემთა აღრიცხვა:
+addon-permissions-required-data-collection = აუცილებელ მონაცემთა აღრიცხვა:
 addon-permissions-optional-data-collection = უმნიშვნელო მონაცემთა აღრიცხვა:
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = ნებართვები და მონაცემები
@@ -572,6 +571,10 @@ permissions-data-addon-button = ნებართვები და მონ�
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = იყენებს გაფართოება { $extensionName }
+addon-permissions-data-collection-heading = მონაცემთა აღრიცხვა
+addon-permissions-data-collection-empty = შემქმნელის თქმით ეს გაფართოება არ საჭიროებს მონაცემთა აღრიცხვას.
+addon-data-collection-provided = ინფორმაცია გაფართოების შემმუშავებლისგანაა
+addon-data-collection-learnmore = ვრცლად მონაცემთა აღრიცხვის შესახებ
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 
@@ -585,7 +588,7 @@ addon-category-mlmodel = მოწყობილობაზე გაშვე
 addon-category-mlmodel-title =
     .title = მოწყობილობაზე გაშვებული AI
 mlmodel-heading = მოწყობილობაზე გაშვებული AI-მოდელების მართვა
-mlmodel-description = { -brand-short-name } ზოგიერთი შესაძლებლობისა თუ გაფართოების მუშაობისთვის იყენებს ხელოვნური ინტელექტის მოდელებს, რომლებიც ადგილობრივადაა განთავსებული თქვენს მოწყობილობაზე. ამგვარი მიდგომა უზრუნველყოფს პირადულობის დაცვას და ხშირ შემთხვევაში ზრდის კიდეც წარმადობას. <a data-l10n-name="learn-more">ვრცლად</a>
+mlmodel-description = { -brand-short-name } ზოგიერთი შესაძლებლობისა თუ გაფართოების მუშაობისთვის იყენებს ხელოვნური გონის მოდელებს, რომლებიც ადგილობრივადაა განთავსებული თქვენს მოწყობილობაზე. ამგვარი მიდგომა უზრუნველყოფს პირადულობის დაცვას და ხშირ შემთხვევაში წარმადობასაც კი ზრდის. <a data-l10n-name="learn-more">ვრცლად</a>
 # Label for button that when clicked removed local model
 mlmodel-remove-addon-button =
     .aria-label = მოცილება

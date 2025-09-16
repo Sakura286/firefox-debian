@@ -162,8 +162,6 @@ tabbrowser-confirm-caretbrowsing-checkbox = Mos ma shfaq më këtë kuti dialogu
 
 ## Confirmation dialog for closing all duplicate tabs
 
-tabbrowser-confirm-close-duplicate-tabs-title = Kujdes
-tabbrowser-confirm-close-duplicate-tabs-text = Do të mbajmë të hapur skedën e fundit aktive
 tabbrowser-confirm-close-all-duplicate-tabs-title = Të mbyllen skeda të përsëdytura?
 tabbrowser-confirm-close-all-duplicate-tabs-text = Do të mbyllim skeda të përsëdytura në këtë dritare. Skeda e fundit aktive do të mbesë hapur.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Mbylli skedat
@@ -222,7 +220,9 @@ tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Dritarja e tanishme
 
-## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. Defaults to the value
+##                          of tab-group-name-default.
 
 tab-group-editor-title-create = Krijoni grup skedash
 tab-group-editor-title-edit = Administroni grup skedash
@@ -250,16 +250,12 @@ tab-group-editor-color-selector2-gray = Gri
     .title = Gri
 tab-group-editor-color-selector2-red = E kuqe
     .title = E kuqe
-# Variables:
-#  $tabGroupName (String): The name of the tab group. Defaults to the value
-#                          of tab-group-name-default.
 tab-group-description = { $tabGroupName } — Grup Skedash
 tab-context-unnamed-group =
     .label = Grup i paemër
 tab-group-name-default = Grup i Paemër
 
-## Variables:
-##  $tabCount (Number): the number of tabs that are affected by the action.
+##
 
 tab-context-move-tab-to-new-group =
     .label =

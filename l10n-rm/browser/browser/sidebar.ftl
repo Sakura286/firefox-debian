@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = Chatbot IA
-menu-view-review-checker =
-    .label = Verificaziun da recensiuns
 menu-view-contextual-password-manager =
     .label = Pleds-clav
 sidebar-options-menu-button =
@@ -93,9 +91,6 @@ sidebar-context-menu-customize-sidebar =
 sidebar-context-menu-close-remote-tab =
     .label = Serrar il tab sin { $deviceName }
 
-## Labels for sidebar history context menu items
-
-
 ## Labels for sidebar menu items.
 
 sidebar-menu-genai-chat-label =
@@ -108,8 +103,6 @@ sidebar-menu-bookmarks-label =
     .label = Segnapaginas
 sidebar-menu-customize-label =
     .label = Persunalisar la trav laterala
-sidebar-menu-review-checker-label =
-    .label = Verificaziun da recensiuns
 sidebar-menu-contextual-password-manager-label =
     .label = Pleds-clav
 

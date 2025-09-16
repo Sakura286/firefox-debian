@@ -48,9 +48,6 @@ download-cert-view-cert =
     .label = Намоиш додан
 download-cert-view-text = Тафтиш кардани гувоҳномаи маркази иҷозатномадиҳӣ
 
-## Client Authorization Ask dialog
-
-
 ## Client Authentication Ask dialog
 
 client-auth-window =
@@ -92,8 +89,6 @@ client-auth-cert-remember-always =
     .label = Ба таври доимӣ
 client-auth-cert-remember-temporarily =
     .label = Барои ин ҷаласа
-client-auth-cert-remember-box =
-    .label = Ин қарор дар хотир нигоҳ дошта шавад
 
 ## Set password (p12) dialog
 

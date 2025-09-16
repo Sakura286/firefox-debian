@@ -146,6 +146,8 @@ perftools-presets-graphics-label = Accélération graphique
 perftools-presets-graphics-description = Réglage conçu pour examiner les bugs graphiques dans { -brand-shorter-name }.
 perftools-presets-media-label = Multimédia
 perftools-presets-media-description2 = Réglage conçu pour examiner les bugs audio et vidéo dans { -brand-shorter-name }.
+perftools-presets-ml-label = Apprentissage automatique
+perftools-presets-ml-description2 = Réglage conçu pour examiner les bugs d’apprentissage automatique dans { -brand-shorter-name }.
 perftools-presets-networking-label = Réseau
 perftools-presets-networking-description = Réglage conçu pour examiner les bugs réseau dans { -brand-shorter-name }.
 # "Power" is used in the sense of energy (electricity used by the computer).
@@ -154,6 +156,3 @@ perftools-presets-power-description = Réglage conçu pour examiner les bugs li�
 perftools-presets-debug-label = Débogage
 perftools-presets-debug-description = Réglage conçu pour le débogage dans { -brand-shorter-name }. Sa surcharge est importante, à utiliser non pour étudier les performances, mais pour comprendre le comportement du navigateur.
 perftools-presets-custom-label = Personnalisé
-
-##
-

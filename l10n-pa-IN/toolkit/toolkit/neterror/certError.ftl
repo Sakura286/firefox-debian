@@ -21,9 +21,6 @@ cert-error-trust-symantec = GeoTrust, RapidSSL, Symantec, Thawte, ਅਤੇ Veri
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-trust-certificate-transparency = { -brand-short-name } { $hostname } ਉੱਤੇ ਭਰੋਸਾ ਨਹੀਂ ਕਰਦਾ ਹੈ, ਕਿਉਂਕਿ ਇਹ ਪਬਲਿਕ ਸਰਟੀਫਿਕੇਟ ਪਾਰਦਰਸ਼ਤਾ ਲੋੜਾਂ ਉੱਤੇ ਖ਼ਰਾ ਨਹੀਂ ਉੱਤਰਨ ਨੂੰ ਸਿੱਧ ਨਹੀਂ ਕਰ ਸਕਦਾ ਹੈ।
-# Variables:
-#   $hostname (string) - Hostname of the website with cert error.
-cert-error-revoked = ਵੈੱਬਸਾਈਟਾਂ ਸਰਟੀਫਿਕੇਟਾਂ ਰਾਹੀਂ ਆਪਣੀ ਪਛਾਣ ਸਾਬਤ ਕਰਦੀਆਂ ਹਨ। { $hostname } ਵਲੋਂ ਮਨਸੂਖ ਕੀਤੇ ਸਰਟੀਫਿਕੇਟ ਨੂੰ ਵਰਤੇ ਜਾਣ ਕਰਕੇ { -brand-short-name } ਇਸ ਉੱਤੇ ਭਰੋਸਾ ਨਹੀਂ ਕਰਦਾ ਹੈ।
 cert-error-untrusted-default = ਸਰਟੀਫਿਕੇਟ ਇੱਕ ਭਰੋਸੇਯੋਗ ਸਰੋਤ ਨਹੀਂ ਆਇਆ ਹੈ।
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -93,10 +90,6 @@ fp-learn-more-about-secure-connection-failures = ਸੁਰੱਖਿਅਤ ਕਨ
 fp-learn-more-about-cert-issues = ਇਸ ਕਿਸਮ ਦੇ ਸਰਟੀਫਿਕੇਟ ਮਸਲਿਆਂ ਬਾਰੇ ਹੋਰ ਜਾਣੋ
 fp-learn-more-about-time-related-errors = ਸਮੇਂ ਨਾਲ ਸੰਬੰਧਿਤ ਗ਼ਲਤੀਆਂ ਬਾਰੇ ਸਮੱਸਿਆ ਹੱਲ਼ ਕਰਨ ਬਾਰੇ ਹੋਰ ਜਾਣੋ
 
-## Variables:
-##   $hostname (string) - Hostname of the website with cert error.
-
-
 ## Messages used for certificate error titles
 
 connectionFailure-title = ਕਨੈਕਟ ਕਰਨ ਲਈ ਅਸਮਰੱਥ
@@ -104,6 +97,7 @@ deniedPortAccess-title = ਇਹ ਐਡਰੈੱਸ ਪਾਬੰਦੀਸ਼ੁਦ�
 # "Hmm" is a sound made when considering or puzzling over something.
 # You don't have to include it in your translation if your language does not have a written word like this.
 dnsNotFound-title = ਓਹ ਹੋ। ਸਾਨੂੰ ਉਹ ਸਾਈਟ ਲੱਭਣ ਲਈ ਸਮੱਸਿਆ ਆ ਰਹੀ ਹੈ।
+internet-connection-offline-title = ਤੁਹਾਡੇ ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਨਾਲ ਸਮੱਸਿਆ ਜਾਪਦੀ ਹੈ।
 dns-not-found-trr-only-title2 = ਇਹ ਡੋਮੇਨ ਖੋਜਣ ਲਈ ਸੰਭਾਵਿਤ ਸੁਰੱਖਿਆ ਖ਼ਤਰਾ ਹੈ
 dns-not-found-native-fallback-title2 = ਇਹ ਡੋਮੇਨ ਖੋਜਣ ਲਈ ਸੰਭਾਵਿਤ ਸੁਰੱਖਿਆ ਖ਼ਤਰਾ ਹੈ
 fileNotFound-title = ਫਾਈਲ ਨਹੀਂ ਲੱਭੀ
@@ -129,6 +123,7 @@ redirectLoop-title = ਸਫ਼ਾ ਢੁੱਕਵੇਂ ਰੂਪ ਵਿੱਚ �
 unknownSocketType-title = ਸਰਵਰ ਤੋਂ ਗ਼ੈਰ-ਲੋੜੀਦਾ ਜਵਾਬ
 nssFailure2-title = ਸੁਰੱਖਿਅਤ ਕਨੈਕਸ਼ਨ ਫੇਲ੍ਹ ਹੋਇਆ
 csp-xfo-error-title = { -brand-short-name } ਇਸ ਸਫ਼ੇ ਨੂੰ ਖੋਲ੍ਹ ਨਹੀਂ ਸਕਦਾ ਹੈ
+corruptedContentErrorv2-title = ਨਿਕਾਰਾ ਹੋਈ ਸਮੱਗਰੀ ਗਲਤੀ
 corruptedContentError-title = ਨਿਕਾਰਾ ਹੋਈ ਸਮੱਗਰੀ ਗਲਤੀ
 sslv3Used-title = ਸੁਰੱਖਿਅਤ ਢੰਗ ਨਾਲ ਕਨੈਕਟ ਕਰਨ ਲਈ ਅਸਮਰੱਥ
 inadequateSecurityError-title = ਤੁਹਾਡਾ ਕਨੈਕਸ਼ਨ ਸੁਰੱਖਿਅਤ ਨਹੀਂ ਹੈ

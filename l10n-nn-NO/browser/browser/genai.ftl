@@ -51,11 +51,20 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Spør { $provider }
+genai-menu-open-generic =
+    .label = Opne AI Chatbot
+# $provider (string) - name of the provider
+genai-menu-open-provider =
+    .label = Opne { $provider }
 genai-menu-remove-generic =
     .label = Fjern AI chatbot
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = Fjern { $provider }
+genai-menu-remove-sidebar =
+    .label = Fjern frå sidestolpe
+genai-menu-new-badge = Ny
+genai-menu-summarize-page = Samanfatt side
 genai-input-ask-generic =
     .placeholder = Spør AI chatbot…
 # $provider (string) - name of the provider
@@ -77,6 +86,18 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Skjul samtalerobot-snarveg
+genai-menu-choose-chatbot =
+    .label = Vel ein AI Chatbot
+genai-menu-ask-generic-2 =
+    .label = Spør AI-chatbot
+    .accesskey = S
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = Spør { $provider }
+    .accesskey = p
+genai-menu-no-provider-2 =
+    .label = Spør en AI-chatbot
+    .accesskey = p
 
 ## Chatbot header
 
@@ -100,6 +121,15 @@ genai-options-hide-shortcut =
     .label = Skjul snarveg når du vel tekst
 genai-options-about-chatbot =
     .label = Om AI-samtalerobotar i { -brand-short-name }
+
+## Chatbot message
+
+genai-page-warning =
+    .message = På grunn av at sida er lang, er dette eit delvis samandrag.
+
+## Chatbot footer
+
+genai-page-button-summarize = Samanfatt side
 
 ## Chatbot onboarding
 
@@ -132,7 +162,18 @@ genai-onboarding-lechat-learn = Les meir om Le Chat
 genai-onboarding-select-header = Marker tekst for å sjå forslag
 genai-onboarding-select-description = Når du vel tekst føreslår vi spørsmål du kan sende til samtaleroboten. Du kan òg skrive eigne spørsmål.
 genai-onboarding-select-primary = Begynn å chatte
+genai-chatbot-contextual-title = Bruk ein AI-chatbot utan å byte faner
+genai-chatbot-contextual-subtitle = Chat og surf side om side når du legg til ein AI-chatbot i { -brand-short-name }-sidestolpen.
 genai-chatbot-contextual-button = Vel ein samtalerobot
+genai-chatbot-summarize-title = Nyheit! Samanfatt sider med eitt klikk
+genai-chatbot-summarize-button = Samanfatt side
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-provider-subtitle = Høgreklikk på AI-chatboten din i sidestolpen og vel «Samanfatt side».
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-generic-subtitle = Høgreklikk på sparkles-knappen i sidestolpen og vel «Samanfatt side». Første gong vel du også ein AI-chatbot.
+# “Summarize page” should be consistent with the translation for the string genai-page-button-summarize
+genai-chatbot-summarize-footer-provider-subtitle = Opne AI-chatboten din i sidestolpen og vel «Samanfatt side» nedst.
+genai-chatbot-summarize-footer-generic-subtitle = Legg til ein AI-chatbot i { -brand-short-name }-sidestolpen for å raskt samanfatte sider.
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -166,3 +207,56 @@ genai-model-optin-cancel =
 
 ## Link previews
 
+# ‘min’ is short for “minute”
+# ‘mins’ is short for “minutes”
+# An estimate for how long it takes to read an article,
+# expressed as a range covering both slow and fast readers.
+# Variables:
+#   $rangePlural (String): The plural category of the range, using the same set as for numbers.
+#   $range (String): The range of minutes as a localised string. Examples: "3-7", "~1".
+link-preview-reading-time =
+    { $rangePlural ->
+        [one] { $range } minutt lesetid
+       *[other] { $range } minutt lesetid
+    }
+# Error message displayed when a link preview cannot be generated
+link-preview-error-message = Vi kan ikkje førehandsvise denne lenka
+# Text for the link to visit the original URL when in error state
+link-preview-visit-link = Besøk lenke
+# Error message when we can't generate key points (summary highlights or main ideas of page content) for a page
+link-preview-generation-error-missing-data = Vi kan ikkje generere hovudpunkt for denne nettsida.
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = Noko gjekk gale
+# Text for the retry link when generation fails
+link-preview-generation-retry = Prøv igjen
+# Button that opens the Link Preview settings
+link-preview-settings-button =
+    .title = Innstillingar for førehandsvising av lenke
+link-preview-settings-enable =
+    .label = Aktiver førehandsvisingar av lenker
+    .description = Sjå sidetittel, beskriving og meir når du brukar snarvegen eller høgreklikkar på ei lenke.
+link-preview-settings-key-points =
+    .label = La AI lese byrjinga av sida og generere hovudpunkt
+link-preview-settings-long-press =
+    .label = Snarveg: Klikk og hald inne lenka i 1 sekund (langt trykk)
+# Title that appears when user is shown the opt-in flow for link previews
+link-preview-optin-title = Sjå meir med AI?
+# Message that appears when user is shown the opt-in flow for link previews
+link-preview-optin-message = { -brand-short-name } brukar kunstig intelligens til å lese byrjinga av sida og generere nokre viktige punkt. For å prioritere personvernet ditt, skjer dette på eininga di.
+# Onboarding card title for long press
+link-preview-onboarding-title-long-press = Nyheit: Klikk og hald inne kva lenkje som helst for ei førehandsvising
+# Onboarding card description for long press
+link-preview-onboarding-description-long-press = Sjå ei kort beskriving, lesetid og meir for å avgjere om lenka er verd å opne. Også tilgjengeleg med høgreklikk.
+# Header for the key points section
+link-preview-key-points-header = Hovudpunkt
+# Disclaimer for AI-generated key points
+link-preview-key-points-disclaimer = Hovudpunkt er AI-generert og kan innehalde feil.
+# Progress message for the first-time setup
+# $progress (number) - The percentage value 1-100 indicating the progress of the setup.
+link-preview-setup = Førstegongsoppsett • <strong>{ $progress }%</strong>
+# Message indicating faster performance after initial setup
+link-preview-setup-faster-next-time = Du vil sjå hovudpunkt raskare neste gong.
+# Onboarding card See a preview button
+link-preview-onboarding-button = Sjå ei førehandsvisning
+# Onboarding card Close button
+link-preview-onboarding-close = Lat att

@@ -315,7 +315,13 @@ discopane-notice-learn-more = Zjistit více
 # Notice for the colorway theme removal
 colorway-removal-notice-message =
     .heading = Vaše palety barev byly odstraněny.
-    .message = { -brand-product-name } aktualizoval svoji kolekci palet barev. Odstranili jsme staré verze z vašeho listu „Uložené motivy“. Získejte nové verze na stránce doplňků.
+    .message =
+        { -brand-product-name.gender ->
+            [masculine] { -brand-product-name } aktualizoval svoji kolekci palet barev. Odstranili jsme staré verze z vašeho listu „Uložené motivy“. Získejte nové verze na stránce doplňků.
+            [feminine] { -brand-product-name } aktualizovala svoji kolekci palet barev. Odstranili jsme staré verze z vašeho listu „Uložené motivy“. Získejte nové verze na stránce doplňků.
+            [neuter] { -brand-product-name } aktualizovalo svoji kolekci palet barev. Odstranili jsme staré verze z vašeho listu „Uložené motivy“. Získejte nové verze na stránce doplňků.
+           *[other] Aplikace { -brand-product-name } aktualizovala svoji kolekci palet barev. Odstranili jsme staré verze z vašeho listu „Uložené motivy“. Získejte nové verze na stránce doplňků.
+        }
 colorway-removal-notice-learn-more = Zjistit více
 colorway-removal-notice-button = Získejte aktualizované palety barev
 privacy-policy = Zásady ochrany osobních údajů
@@ -528,7 +534,10 @@ available-updates-heading = Dostupné aktualizace
 recent-updates-heading = Aktualizováno
 release-notes-loading = Načítání…
 release-notes-error = Omlouváme se, ale při načítání poznámek k vydání nastala chyba.
+addon-permissions-heading = Oprávnění
 addon-permissions-empty2 = Toto rozšíření nevyžaduje žádná oprávnění.
+addon-permissions-required-label = Vyžadováno:
+addon-permissions-optional-label = Volitelné:
 addon-permissions-empty = Toto rozšíření nevyžaduje žádná oprávnění.
 addon-permissions-required = Vyžadovaná oprávnění pro základní funkce:
 addon-permissions-optional = Volitelná oprávnění pro dodatečné funkce:
@@ -615,8 +624,6 @@ details-notification-hard-blocked-other =
     .message = Toto rozšíření bylo zablokováno z důvodu porušování pravidel Mozilly a bylo zakázáno.
 details-notification-unsigned-link = Více informací
 details-notification-blocked = Doplněk { $name } byl zakázán kvůli problémům se zabezpečením nebo stabilitou.
-details-notification-blocked2 =
-    .message = Doplněk { $name } byl zakázán kvůli problémům se zabezpečením nebo stabilitou.
 details-notification-blocked-link2 = Zobrazit podrobnosti
 details-notification-soft-blocked-extension-disabled =
     .message = Toto rozšíření porušuje pravidla Mozilly a bylo proto zakázáno. Můžete jej povolit, ale může to být riskantní.
@@ -629,8 +636,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Zobrazit podrobnosti
 details-notification-blocked-link = Více informací
 details-notification-softblocked = Doplněk { $name } způsobuje bezpečnostní a výkonnostní problémy.
-details-notification-softblocked2 =
-    .message = Doplněk { $name } způsobuje bezpečnostní a výkonnostní problémy.
 details-notification-softblocked-link = Více informací
 details-notification-gmp-pending = { $name } bude brzy nainstalován.
 details-notification-gmp-pending2 =
@@ -656,6 +661,10 @@ permissions-data-addon-button = Oprávnění a data
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = Používáno rozšířením { $extensionName }
+addon-permissions-data-collection-heading = Sběr dat
+addon-permissions-data-collection-empty = Vývojář uvádí, že toto rozšíření nevyžaduje sběr dat.
+addon-data-collection-provided = Informace poskytnuté vývojářem rozšíření
+addon-data-collection-learnmore = Zjistit více o sběru dat
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 

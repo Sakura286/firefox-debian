@@ -104,6 +104,34 @@ perplexity-callout-primary-label = 詢問 Perplexity
 perplexity-callout-secondary-label-1 = 知道了！
 perplexity-callout-secondary-label-2 = 知道了！
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = 已儲存密碼，一起來備份它。
+fxa-adoption-passwords-subtitle = 加密後同步到其他裝置中，以保護您的密碼。
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = 註冊
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = 別在您升級到 Windows 11 之後遺失所有儲存的資料。
+windows-10-eos-sync-urgency-subtitle-1 = 立即同步，即可確保您 { -brand-short-name } 書籤、密碼與設定資料的安全，並且簡單還原。
+windows-10-eos-sync-urgency-title-2 = 要跟 Windows 10 說再見了嗎？在升級系統前先保護您的資料。
+windows-10-eos-sync-urgency-subtitle-2 = 就算您沒有天天使用 { -brand-short-name }，同步起來也可以確保書籤與密碼安全，可隨時使用。
+windows-10-eos-sync-new-device-title-1 = 不用再冒險於下一台電腦要從頭開始建立設定檔。
+windows-10-eos-sync-new-device-subtitle-1 = 立即同步，即可將您的 { -brand-short-name } 書籤、密碼與偏好設定資料隨身帶著走。
+windows-10-eos-sync-new-device-title-2 = 要換新電腦了？別搞丟重要的東西。
+windows-10-eos-sync-new-device-subtitle-2 = 不論您多常使用 { -brand-short-name }，同步功能皆可保護您的書籤、密碼與設定。
+windows-10-eos-sync-new-device-primary-label = 立刻同步
+windows-10-eos-sync-general-title-1 = 保護您自己打造出來的 { -brand-short-name }。
+windows-10-eos-sync-general-subtitle-1 = 進行備份並同步，以保留您的密碼、書籤、設定與其他資料。
+windows-10-eos-sync-general-title-2 = 現在是個開始備份密碼與書籤的好時機。
+windows-10-eos-sync-general-subtitle-2 = 立即同步，即可保護您信任的 { -brand-short-name } 資料，並且隨時隨地均可取回。
+windows-10-eos-sync-tour-title-1 = 有太多分頁了？使用分頁群組整理起來。
+windows-10-eos-sync-tour-subtitle-1 = 將一個分頁拖曳到另一個分頁上，即可建立群組。
+windows-10-eos-sync-tour-title-2 = 讓 Windows 11 更有條理。
+windows-10-eos-sync-tour-subtitle-2 = 在您升級之前先同步書籤、密碼、設定。
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = 在側邊欄顯示分頁標題
@@ -124,6 +152,17 @@ vertical-tabs-callout-2-subtitle = 此版面設計讓您可以只需一眼就輕
 sidebar-pins-callout-title = 覺得不容易管理重要分頁嗎？
 sidebar-pins-callout-subtitle = 可以對分頁按右鍵，選擇「釘選分頁」，讓這些重要分頁保留在清單頂部。
 sidebar-pins-callout-cta-button = 釘選分頁
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = 讓重要分頁觸手可及
+pin-tabs-callout-1-subtitle = 將分頁拖曳到分頁列開頭，或按右鍵選擇「釘選分頁」即可釘選起來。
+pin-tabs-callout-cta-1-button = 釘選此分頁
+pin-tabs-callout-2-title = 釘選您最常造訪的分頁
+pin-tabs-callout-2-subtitle = 若要釘選任何分頁，將分頁拖曳到分頁列開頭，或按右鍵選擇「釘選分頁」即可釘選起來。
+pin-tabs-callout-cta-2-button = 釘選此分頁
+pin-tabs-callout-3-title = 讓重要網站觸手可及
+pin-tabs-callout-4-title = 釘選您最常造訪的網站
 
 ## Sidebar Onboarding Strings
 

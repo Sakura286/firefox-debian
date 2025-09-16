@@ -25,6 +25,8 @@ experimental-features-group-webpage-display =
     .label = Ñanduti rogue jehecha
 experimental-features-group-customize-browsing =
     .label = Embohéra neñeikundaha
+experimental-features-group-productivity =
+    .label = Mba’eapopya’e
 # Contextual Password Manager in sidebar
 experimental-features-contextual-password-manager =
     .label = Ñe’ẽñemi tenda yképe
@@ -38,3 +40,18 @@ experimental-features-link-previews =
 # New Tab Sections with follow and block
 experimental-features-newtab-sections-follow-block =
     .label = Téma rendakuéra ha Tapykueho/Joko tembiasakue pyahurã
+# Firefox Web Apps
+experimental-features-fx-web-apps =
+    .label = Embojuaju tenda ne rembiaporãre
+
+## New Tab Productivity Widgets
+
+# Lists Widget
+experimental-features-newtab-widget-lists =
+    .label = { -firefox-home-brand-name } rysýipe
+# Timer Widget
+experimental-features-newtab-widget-timer =
+    .label = Aravopapaha { -firefox-home-brand-name }-pe
+# Lists and Timer Widget (Combined)
+experimental-features-newtab-widget-lists-and-timer =
+    .label = Tysýi ha aravopapaha { -firefox-home-brand-name }-pe

@@ -34,16 +34,6 @@ removed-search-engine-message = <strong>Cheñchet eo bet ho lusker enklask dre z
 removed-search-engine-message2 = <strong>Cheñchet eo bet ho lusker enklask dre ziouer.</strong>{ $oldEngine } n'eo ket hegerz ken evel lusker enklask dre ziouer gant { -brand-short-name }. Diwar-vremañ eo { $newEngine } ho lusker enklask dre-ziouer. Evit cheñch ho lusker enklask dre ziouer, mont d'an arventennoù.
 remove-search-engine-button = Mat eo
 
-## Infobar shown when default search engine is reset due to an issue reading the settings file.
-## Variables
-## $newEngine (String) - the name of the new default search engine.
-
-
-## Infobar shown when user is prompted to install search engine.
-## Variables
-## $engineName (String) - the name of the search engine to install.
-
-
 ## The following strings are used as input labels.
 
 add-engine-window =
@@ -51,17 +41,7 @@ add-engine-window =
     .style = min-width: 32em;
 add-engine-button = Ouzhpennañ ul lusker personelaet
 add-engine-name = Anv ar c'heflusker enklask
-add-engine-url = URL al lusker, implijit %s e-lec'h an termen da glask
-add-engine-dialog =
-    .buttonlabelaccept = Ouzhpennañ ul lusker
-    .buttonaccesskeyaccept = O
-engine-name-exists = Ul lusker gant an anv-se ez eus anezhañ endeo
-
-## The following placeholders are shown in the inputs when adding a new engine.
-
 
 ## The following strings are used as error messages.
 
-
-## The following strings are used as labels for the dialog's buttons.
-
+add-engine-no-name = Ouzhpennit un anv mar plij.

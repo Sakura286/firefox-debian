@@ -8,6 +8,19 @@ tabbrowser-menuitem-close-tab =
     .label = Serra s'ischeda
 tabbrowser-menuitem-close =
     .label = Serra
+# Displayed within the tooltip on tabs inside of a tab group.
+# Variables:
+#   $tabGroupName (String): the user-defined name of the current tab group.
+tabbrowser-tab-tooltip-tab-group = { $tabGroupName }
+# Displayed within the tooltip on tabs in a container.
+# Variables:
+#   $containerName (String): the name of the current container.
+tabbrowser-tab-tooltip-container = { $containerName }
+# Displayed within the tooltip on tabs inside of a tab group if the tab is also in a container.
+# Variables:
+#   $tabGroupName (String): the user-defined name of the current tab group.
+#   $containerName (String): the name of the current container.
+tabbrowser-tab-tooltip-tab-group-container = { $tabGroupName } — { $containerName }
 # Displayed as a tooltip on container tabs
 # Variables:
 #   $title (String): the title of the current tab.
@@ -149,8 +162,6 @@ tabbrowser-confirm-caretbrowsing-checkbox = No m'ammustres prus custu diàlogu.
 
 ## Confirmation dialog for closing all duplicate tabs
 
-tabbrowser-confirm-close-duplicate-tabs-title = Atentzione
-tabbrowser-confirm-close-duplicate-tabs-text = Amus a lassare aberta s'ùrtima ischeda ativa
 tabbrowser-confirm-close-all-duplicate-tabs-title = Boles serrare is ischedas duplicadas?
 tabbrowser-confirm-close-all-duplicate-tabs-text =
     Amus a serrare is ischedas duplicadas in custa ventana. S'ùrtima ischeda
@@ -211,7 +222,9 @@ tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Ventana atuale
 
-## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. Defaults to the value
+##                          of tab-group-name-default.
 
 tab-group-editor-title-create = Crea unu grupu de ischedas
 tab-group-editor-title-edit = Gesti su grupu de ischedas
@@ -241,16 +254,12 @@ tab-group-editor-color-selector2-gray = Chinisu
     .title = Chinisu
 tab-group-editor-color-selector2-red = Ruju
     .title = Ruju
-# Variables:
-#  $tabGroupName (String): The name of the tab group. Defaults to the value
-#                          of tab-group-name-default.
 tab-group-description = { $tabGroupName } — Grupu de ischedas
 tab-context-unnamed-group =
     .label = Grupu chene nòmine
 tab-group-name-default = Grupu chene nòmine
 
-## Variables:
-##  $tabCount (Number): the number of tabs that are affected by the action.
+##
 
 tab-context-move-tab-to-new-group =
     .label =

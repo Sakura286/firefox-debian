@@ -4,9 +4,6 @@
 
 do-not-track-description = Ба сомонаҳо сигнали «Пайгирӣ карда нашавад»-ро фиристонед, то ки шуморо пайгирӣ накунанд
 do-not-track-removal = Мо дигар сигнали «Пайгирӣ карда нашавад»-ро дастгирӣ намекунем
-do-not-track-description2 =
-    .label = Фиристодани ба сомонаҳо дархости «Пайгирӣ карда нашавад»
-    .accesskey = Ф
 do-not-track-learn-more = Маълумоти бештар
 do-not-track-option-default-content-blocking-known =
     .label = Танҳо вақте ки «{ -brand-short-name }» барои манъ кардани васоити пайгирии маълум танзим шудааст
@@ -16,6 +13,8 @@ global-privacy-control-description =
     .label = Ба сомонаҳо хабар диҳед, то онҳо маълумоти маро нафурӯшанд ва ошкор накунанд
     .accesskey = Б
 non-technical-privacy-header = Хусусиятҳои махфияти сомона
+non-technical-privacy-label =
+    .aria-label = { non-technical-privacy-header }
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -71,6 +70,8 @@ focus-search =
     .key = f
 close-button =
     .aria-label = Пӯшидан
+do-not-track-removal2 =
+    .label = Мо дигар сигнали «Пайгирӣ карда нашавад»-ро дастгирӣ намекунем
 
 ## Browser Restart Dialog
 
@@ -268,10 +269,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = Интихоби нақшаи ранги шумо ба намуди зоҳирии сомонаҳо татбиқ мешавад. <a data-l10n-name="colors-link">Рангҳоро идора кунед</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = Интихоби нақшаи ранги шумо ба намуди зоҳирии сомонаҳо татбиқ мешавад.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Мавзуъҳои «{ -brand-short-name }»-ро дар бахши <a data-l10n-name="themes-link">Васеъшавиҳо ва мавзуъҳо</a> идора кунед
@@ -1243,7 +1240,7 @@ enhanced-tracking-protection-setting-custom =
 
 ##
 
-content-blocking-etp-standard-desc = Барои муҳофизат ва кори самаранок мутаносиб мебошад. Саҳифаҳо ба таври одӣ бор карда мешаванд.
+content-blocking-etp-standard-desc = Барои муҳофизат ва кори самаранок мутаносиб мебошад. Саҳифаҳо ба таври оддӣ бор карда мешаванд.
 content-blocking-etp-strict-desc = Муҳофизати қавитар, аммо метавонад боиси вайрон шудани баъзеи сомонаҳо ё муҳтаво гардад.
 content-blocking-etp-custom-desc = Интихоб кунед, ки кадом васоити пайгирӣ ва скриптҳо бояд баста шаванд.
 content-blocking-etp-blocking-desc = «{ -brand-short-name }» зеринро манъ мекунад:
@@ -1271,8 +1268,28 @@ content-blocking-etp-standard-tcp-rollout-description = «Муҳофизати �
 content-blocking-etp-standard-tcp-rollout-learn-more = Маълумоти бештар
 content-blocking-etp-standard-tcp-title = «Муҳофизати пурра аз кукиҳо»-ро дар бар мегирад, ки хусусияти пурқувваттарини мо барои махфияти шумо мебошад
 content-blocking-warning-title = Диққат!
+content-blocking-and-isolating-etp-warning-description-3 = Ин танзим метавонад боиси он гардад, ки баъзе сомонаҳо метавонанд муҳтаво ё кори дурустро намоиш надиҳанд. Мо истисноҳои ихтиёриеро барои сомонаҳое пешниҳод мекунем, ки мо медонем, ки танзимоти шумо метавонад ба онҳо таъсир расонанд. Барои кам кардани эҳтимолияти войронкунии намоиши сомонаҳо, ба ин истисноҳои васоити пайгирӣ иҷозат диҳед. Агар намоиши сомона вайрон шавад, шумо метавонед имкони «муҳофизат аз пайгирӣ»-ро ғайрифаъол созед, то сомона тавонад тамоми муҳтаворо ба таври дуруст бор кунад ва дар бораи ин мушкилӣ ба мо хабар диҳад, то мо метавонем чунин мушкилиҳоро барои ҳамаи корбарони браузери мо ислоҳ намоем.
+content-blocking-warning-title-2 = Ҳангоми истифодаи муҳофизати ҷиддӣ аз пайгирӣ баъзе сомонаҳо метавонанд дуруст кор накунанд
+# “Fix site issues” references the string content-blocking-exceptions-subheader
+content-blocking-and-isolating-etp-warning-description-4 = Браузери «{ -brand-short-name }» барои кам кардани хусусиятҳо ва муҳтавои вайроншудаи сомона тавсия медиҳад, ки шумо аз «Ислоҳ кардани нуқсонҳои сомона» истифода баред. Агар ба назар расад, ки сомона ба таври дуруст кор намекунад, кӯшиш кунед, ки барои ин сомона «Муҳофизат аз пайгирӣ»-ро ғайрифаъол созед.то муҳтаво он ба таври комил бор карда шавад.
 content-blocking-and-isolating-etp-warning-description-2 = Ин танзим метавонад боиси он гардад, ки баъзеи сомонаҳо метавонанд муҳтаворо намоиш надиҳанд ё дуруст кор накунанд. Агар сомона ҳамчун вайроншуда ба назар расад, барои намоиш додани тамоми мавод шумо метавонед «муҳофизат аз пайгирӣ»-ро ғайрифаъол кунед.
 content-blocking-warning-learn-how = Бифаҳмед, ки чӣ тавр
+content-blocking-baseline-exceptions =
+    .label = Ба «{ -brand-short-name }» иҷозат диҳед, ки истисноҳои заруриро ба таври худкор татбиқ кунад ва вайроншавии асосии сомонаро пешгирӣ намояд.
+content-blocking-baseline-exceptions-2 =
+    .label = Барои бор кардани сомонаҳо ва хусусиятҳо тавассути кушодани танҳо унсурҳои муҳимме, ки метавонанд васоити пайгириро дар бар гиранд, кумак мекунад. Мушкилиҳои асосиро фаро мегирад.
+content-blocking-convenience-exceptions =
+    .label = Инчунин, истисноҳоеро ба таври худкор татбиқ кунед, ки танҳо барои ислоҳ кардани мушкилиҳои хурд ва дастрас кардани хусусиятҳои қулай заруранд.
+# This option to fix minor site issues must be used with the option to fix major site issues (string content-blocking-baseline-exceptions-2)
+content-blocking-convenience-exceptions-2 =
+    .label = Маводҳоро, ба монанди видеоҳо дар мақола ё қисмҳои шарҳ, тавассути кушодани унсурҳое, ки метавонанд васоити пайгириро дар бар гиранд, барқарор мекунад. Ин метавонад мушкилиҳои сомонаро кам кунад, аммо сатҳи муҳофизатро коҳиш медиҳад. Он бояд бо ислоҳи нуқсонҳои асосӣ истифода шавад.
+content-blocking-baseline-label = Ислоҳ кардани нуқсонҳои асосии сомона (тавсия дода мешавад)
+content-blocking-convenience-label = Ислоҳ кардани нуқсонҳои хурди сомона
+content-blocking-exceptions-subheader = Ислоҳ кардани нуқсонҳои сомона
+content-blocking-baseline-uncheck-warning-dialog-title = Шумо мутмаин ҳастед, ки мехоҳед ислоҳи нуқсонҳоро хомӯш кунед?
+content-blocking-baseline-uncheck-warning-dialog-body = Ин танзим барои ислоҳи мушкилиҳои асосии сомона кумак мекунад. Агар онро ғайрифаъол кунед, баъзе сомонаҳо метавонанд дуруст кор накунанд ва «{ -brand-short-name }» наметавонад дар ҳалли он мушкилиҳо ёрӣ расонад.
+content-blocking-baseline-uncheck-warning-dialog-ok-button = Хомӯш кардани ислоҳи нуқсонҳо
+content-blocking-baseline-uncheck-warning-dialog-cancel-button = Фаъол кардани ислоҳи нуқсонҳо
 content-blocking-reload-description = Барои татбиқ кардани ин тағйирот шумо бояд варақаҳои худро аз нав бор кунед.
 content-blocking-reload-tabs-button =
     .label = Аз нав бор кардани ҳамаи варақаҳо
@@ -1325,6 +1342,14 @@ tracking-manage-exceptions =
 permissions-header = Иҷозатҳо
 permissions-location = Ҷойгиршавӣ
 permissions-location-settings =
+    .label = Танзимот…
+    .accesskey = Т
+permissions-localhost = Барномаҳо ва хизматҳои дастгоҳ
+permissions-localhost-settings =
+    .label = Танзимот…
+    .accesskey = Т
+permissions-local-network = Дастгоҳҳои шабакаи маҳаллӣ
+permissions-local-network-settings =
     .label = Танзимот…
     .accesskey = Т
 permissions-xr = Ҳақиқати виртуалӣ
@@ -1421,8 +1446,6 @@ addon-recommendations-link = Маълумоти бештар
 collection-health-report-disabled = Гузоришдиҳии маълумот барои ин танзими сохт ғайрифаъол карда шуд
 collection-backlogged-crash-reports-with-link = Иҷозат додан ба «{ -brand-short-name }» барои фиристодани аз номи шумо гузоришҳо бо сабтҳои вайроншавӣ ва корҳои иҷронашуда <a data-l10n-name="crash-reports-link">Маълумоти бештар</a>
     .accesskey = И
-collection-backlogged-crash-reports = Иҷозат додан ба «{ -brand-short-name }» барои фиристодани аз номи шумо гузоришҳо бо сабтҳои вайроншавӣ ва корҳои иҷронашуда
-    .accesskey = И
 privacy-segmentation-section-header = Хусусиятҳои нав, ки таҷрибаи тамошобинии шуморо беҳтар мекунанд
 privacy-segmentation-section-description = Вақте ки мо хусусиятҳоеро пешниҳод мекунем, ки барои таъмини таҷрибаи хусусии беҳтар аз маълумоти шумо истифода мебаранд:
 privacy-segmentation-radio-off =
@@ -1453,7 +1476,7 @@ security-block-downloads =
     .label = Манъ кардани боргириҳои зараровар
     .accesskey = М
 security-block-uncommon-software =
-    .label = Огоҳ кардан дар бораи нармафзори номатлуб ва ғайриодӣ
+    .label = Огоҳ кардан дар бораи нармафзори номатлуб ва ғайриоддӣ
     .accesskey = О
 
 ## Privacy Section - Certificates

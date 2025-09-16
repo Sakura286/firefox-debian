@@ -55,9 +55,6 @@ mr1-onboarding-import-primary-button-label-attribution = Importa dae { $previous
 mr1-onboarding-theme-header = Personaliza·ddu
 mr1-onboarding-theme-subtitle = Personaliza { -brand-short-name } cun unu tema.
 mr1-onboarding-theme-secondary-button-label = Immoe nono
-newtab-wallpaper-onboarding-title = Proa un’istrichiddu de colore
-newtab-wallpaper-onboarding-subtitle = Sèbera un'isfundu pro donare a s'ischeda noa unu tonu friscu.
-newtab-wallpaper-onboarding-primary-button-label = Cunfigura isfundu
 # System theme uses operating system color settings
 mr1-onboarding-theme-label-system = Tema de sistema
 mr1-onboarding-theme-label-light = Craru
@@ -359,6 +356,8 @@ onboarding-mobile-download-security-and-privacy-subtitle = Cando cumpletas sa si
 # Gratitude screen
 onboarding-gratitude-security-and-privacy-title = { -brand-short-name } est acanta a tie
 onboarding-gratitude-security-and-privacy-subtitle = Gràtzias de impreare { -brand-short-name }, isvilupadu dae Mozilla Foundation. Cun su suportu tuo, traballamus pro fàghere Internet prus seguru e prus atzessìbile a totus.
+# Sign up or Sign in screen
+onboarding-sign-up-title = Sincroniza is datos intre dispositivos
 onboarding-sign-up-button = Registra·ti o identìfica·ti
 onboarding-sign-up-secondary-button = Cumintza a navigare
 
@@ -433,6 +432,15 @@ onboarding-checklist-sign-up = Registra·ti o identìfica·ti cun su profilu tuo
 
 ## Tab Groups feature onboarding strings
 
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-create-group-title-3 = Agata is grupos de ischedas in cale si siat momentu dae su menù Elenca totu is ischedas
+tab-groups-onboarding-create-group-title-2 = Agata is grupos de ischedas inoghe cando ti serbant.
+tab-groups-onboarding-create-group-no-alltabs-button-title = Agata is grupos chirchende·ddos in sa barra de indiritzos.
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-saved-groups-title-3 = Cando as a serrare unu grupu de ischedas, dd’as a pòdere torrare a abèrrere in cale si siat momentu dae su menù Elenca totu is ischedas.
+tab-groups-onboarding-saved-groups-title-2 = Cando as a serrare unu grupu de ischedas, dd’as a pòdere torrare a abèrrere dae inoghe in cale si siat momentu.
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-session-restore-title-2 = Torra a abèrrere is grupos de ischedas in cale si siat momentu dae su menù Elenca totu is ischedas
 tab-groups-onboarding-session-restore-title = Torra a abèrrere grupos de ischedas inoghe cando ti serbat.
 tab-groups-onboarding-dismiss = Andat bene
 

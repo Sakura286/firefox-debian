@@ -104,6 +104,34 @@ perplexity-callout-primary-label = Perplexity に尋ねる
 perplexity-callout-secondary-label-1 = 閉じる
 perplexity-callout-secondary-label-2 = 了解
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = パスワードを保存しました。バックアップしておきましょう。
+fxa-adoption-passwords-subtitle = 端末上の暗号化されたパスワードを同期して保護しましょう。
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = アカウント登録
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = Windows 11 への移行時に保存していたものを何も失わないようにします。
+windows-10-eos-sync-urgency-subtitle-1 = 今すぐ同期して { -brand-short-name } のブックマーク、パスワード、設定を安全に保管し、簡単に復元しましょう。
+windows-10-eos-sync-urgency-title-2 = Windows 10 にさようなら？ 切り替え時にデータを保護します。
+windows-10-eos-sync-urgency-subtitle-2 = 普段 { -brand-short-name } を使用していなくても、同期することでブックマークとパスワードを安全に保管してアクセスできます。
+windows-10-eos-sync-new-device-title-1 = 次に使う端末でも、設定しなおす必要はありません。
+windows-10-eos-sync-new-device-subtitle-1 = 同期して { -brand-short-name } のブックマーク、パスワード、お気に入りの設定を持ち歩きましょう。
+windows-10-eos-sync-new-device-title-2 = 新しい端末に移行しますか？ 大切なものは何も失われません。
+windows-10-eos-sync-new-device-subtitle-2 = { -brand-short-name } をどの程度使用しているかに関わらず、ブックマークとパスワード、設定を同期して保護しましょう。
+windows-10-eos-sync-new-device-primary-label = 今すぐ同期
+windows-10-eos-sync-general-title-1 = あなたの { -brand-short-name } を保護します。
+windows-10-eos-sync-general-subtitle-1 = パスワードおよびブックマーク、設定、その他設定などの大切なデータを守るため、バックアップして同期しましょう。
+windows-10-eos-sync-general-title-2 = パスワードとブックマークをバックアップする良い機会です。
+windows-10-eos-sync-general-subtitle-2 = 今すぐ同期して { -brand-short-name } の大切なデータを保護しましょう。いつでも、どこでも取り戻せます。
+windows-10-eos-sync-tour-title-1 = あなたのタブ、多すぎませんか？ タブグループ機能で整理できます。
+windows-10-eos-sync-tour-subtitle-1 = タブを別のタブの上にドラッグしてグループ化し、散らかったタブを整理しましょう。
+windows-10-eos-sync-tour-title-2 = Windows 11 への移行前に整理整頓。
+windows-10-eos-sync-tour-subtitle-2 = 切り替え前に、ブックマーク、パスワード、設定を同期してバックアップしましょう。
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = タブのタイトルをサイドバーに表示する
@@ -124,6 +152,17 @@ vertical-tabs-callout-2-subtitle = このレイアウトはタブのリストか
 sidebar-pins-callout-title = 重要なタブを見失っていませんか？
 sidebar-pins-callout-subtitle = タブのピン留めをお試しください。これはタブをリストの上部にピン留めします。ピン留めしたいタブを右クリックして、[タブをピン留め] を選んでください。
 sidebar-pins-callout-cta-button = タブをピン留め
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = 大切なタブを手の届くところに
+pin-tabs-callout-1-subtitle = タブをタブバー左端にドラッグしてピン留めします。またはタブを右クリックして [タブをピン留め] を選択します。
+pin-tabs-callout-cta-1-button = このタブをピン留め
+pin-tabs-callout-2-title = よく訪れるタブをピン留め
+pin-tabs-callout-2-subtitle = タブをピン留めするには、タブバー左端にドラッグします。またはタブを右クリックして [タブをピン留め] を選択します。
+pin-tabs-callout-cta-2-button = このタブをピン留め
+pin-tabs-callout-3-title = 大切なウェブサイトを手の届くところに
+pin-tabs-callout-4-title = よく訪れるウェブサイトをピン留め
 
 ## Sidebar Onboarding Strings
 

@@ -145,7 +145,7 @@ addon-category-sitepermission-title =
 # String displayed in about:addons in the Site Permissions section
 # Variables:
 #  $host (string) - DNS host name for which the webextension enables permissions
-addon-sitepermission-host = Permissos de sito pro { $host }
+addon-sitepermission-host = Permissiones de sito pro { $host }
 
 ## These are global warnings
 
@@ -203,7 +203,7 @@ addon-install-from-file = Installar additivo ab un file…
     .accesskey = I
 # Like `addon-install-from-file` but used when the `extensions.webextensions.prefer-update-over-install-for-existing-addon`
 # pref is set.
-addon-install-or-update-from-file = Installar o promover additivos ab le file…
+addon-install-or-update-from-file = Installar o actualisar additivos desde un file…
     .accesskey = I
 addon-install-from-file-dialog-title = Selige le additivo a installar
 addon-install-from-file-filter-name = Additivos
@@ -269,11 +269,11 @@ discopane-notice-recommendations2 =
 discopane-notice-learn-more = Saper plus
 # Notice for the colorway theme removal
 colorway-removal-notice-message =
-    .heading = Tu thema(s) de combination de colores era removite.
+    .heading = Tu thema(s) de combination de colores ha essite removite.
     .message =
-        	{ -brand-product-name } actualisava su collection de combinationes de colores. Nos removeva
-        
-        le version(es) vetere del tu lista de “Themas salvate”. Obtene nove versiones sur le sito del additivos.
+        { -brand-product-name } ha actualisate su collection de combinationes de colores.
+        Nos ha removite le version(es) ancian de tu lista de “Themas salvate”.
+        Obtene nove versiones sur le sito de additivos.
 colorway-removal-notice-learn-more = Pro saper plus
 colorway-removal-notice-button = Obtene themas de combination de colores actualisate
 privacy-policy = Politica de confidentialitate
@@ -460,7 +460,10 @@ available-updates-heading = Actualisationes disponibile
 recent-updates-heading = Actualisationes recente
 release-notes-loading = Cargamento…
 release-notes-error = Un error ha occurrite durante le cargamento del notas de version.
-addon-permissions-empty2 = Iste extension non require alcun permissos.
+addon-permissions-heading = Permissiones
+addon-permissions-empty2 = Iste extension non require alcun permission.
+addon-permissions-required-label = Necessari:
+addon-permissions-optional-label = Optional:
 addon-permissions-empty = Iste extension non require alcun permission
 addon-permissions-required = Permissiones necessari pro functionalitate essential:
 addon-permissions-optional = Permissiones facultative pro functionalitate additional:
@@ -519,8 +522,6 @@ details-notification-hard-blocked-other =
     .message = Iste additivo es blocate perque viola le directivas de Mozilla e ha essite disactivate.
 details-notification-unsigned-link = Plus de informationes
 details-notification-blocked = { $name } ha essite disactivate a causa de problemas de securitate o de stabilitate.
-details-notification-blocked2 =
-    .message = { $name } ha essite disactivate a causa de problemas de securitate o de stabilitate.
 details-notification-blocked-link2 = Vider detalios
 details-notification-soft-blocked-extension-disabled =
     .message = Iste extension es limitate perque viola le directivas de Mozilla e ha essite disactivate. Tu pote activar illo, ma isto pote esser riscose.
@@ -533,8 +534,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Vider detalios
 details-notification-blocked-link = Plus de informationes
 details-notification-softblocked = { $name } es cognoscite pro causar problemas de securitate o de stabilitate.
-details-notification-softblocked2 =
-    .message = { $name } es cognoscite pro causar problemas de securitate o de stabilitate.
 details-notification-softblocked-link = Plus de informationes
 details-notification-gmp-pending = { $name } essera installate tosto.
 details-notification-gmp-pending2 =
@@ -555,16 +554,20 @@ plugins-widevine-description = Iste plugin permitte le lectura de multimedia cry
 addon-permissions-required-data-collection = Collection de datos necessari:
 addon-permissions-optional-data-collection = Collection de datos optional:
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
-permissions-data-addon-button = Permissos e datos
+permissions-data-addon-button = Permissiones e datos
 # This is a description for extension that use this AI model
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = Usate per le extension { $extensionName }
+addon-permissions-data-collection-heading = Collection de datos
+addon-permissions-data-collection-empty = Le disveloppator dice que iste extension non require collection de datos.
+addon-data-collection-provided = Info fornite per le disveloppator del extension
+addon-data-collection-learnmore = Saper plus re le collection de datos
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 
 mlmodel-about-inference = { -brand-short-name } usa isto in about:inference
-mlmodel-link-preview = { -brand-short-name } usa isto pro generar punctos clave quando tu vide preliminarmente ligamines
+mlmodel-link-preview = { -brand-short-name } usa isto pro generar punctos clave quando tu previsualisa ligamines
 mlmodel-pdfjs = { -brand-short-name } usa isto pro crear texto alternative pro imagines addite a files PDF
 mlmodel-smart-tab-topic-engine = { -brand-short-name } usa isto pro suggerer nomines pro tu gruppos de schedas
 mlmodel-smart-tab-embedding-engine = { -brand-short-name } usa isto pro suggerer schedas pro tu gruppos de schedas
@@ -579,10 +582,10 @@ mlmodel-remove-addon-button =
     .aria-label = Remover
 # Label for the aggregated value of all files for a model
 mlmodel-addon-detail-totalsize-label = Dimension de file
-mlmodel-addon-detail-last-used-label = Ultimemente usate
+mlmodel-addon-detail-last-used-label = Ultime uso
 # This is a section label to describe what extensions or features use a specific local AI model
 mlmodel-addon-detail-used-by-label = Usate per
 # This is a section label to describe the link to the model card on the Hugging Face website
-mlmodel-addon-detail-model-card = Scheda modello
+mlmodel-addon-detail-model-card = Carta de modello
 # This is a label for the Model Card link to Hugging face
 mlmodel-addon-detail-model-card-link-label = Vider sur Hugging Face

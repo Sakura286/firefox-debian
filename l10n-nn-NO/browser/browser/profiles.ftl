@@ -39,6 +39,14 @@ edit-profile-page-delete-button =
 edit-profile-page-avatar-selector-opener-link = Rediger
 avatar-selector-icon-tab = Ikon
 avatar-selector-custom-tab = Tilpassa
+avatar-selector-cancel-button =
+    .label = Avbryt
+avatar-selector-save-button =
+    .label = Lagre
+avatar-selector-upload-file = Last opp ei fil
+avatar-selector-drag-file = Eller drag ei fil hit
+avatar-selector-add-image = Legg til eit bilde
+avatar-selector-crop = Sker til
 edit-profile-page-no-name = Gi denne profilen eit namn for å hjelpe deg med å finne han seinare. Byt namn når som helst.
 edit-profile-page-duplicate-name = Profilnamnet er allereie i bruk.
 edit-profile-page-profile-saved = Lagra
@@ -87,6 +95,8 @@ profiles-light-theme = Lyst
 profiles-dark-theme = Mørkt
 # The default system theme
 profiles-system-theme = System
+profiles-system-theme-title =
+    .title = Bruk systemtema
 # This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-marigold-theme-2 = Gul ringblom
 # This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
@@ -101,6 +111,38 @@ profiles-ocean-theme-2 = Havblå
 profiles-terracotta-theme-2 = Mursteinsraud
 # This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-moss-theme-2 = Mosegrøn
+profiles-gray-theme = Grå
+profiles-gray-theme-title =
+    .title = Bruk grått tema
+profiles-yellow-theme = Gul
+profiles-yellow-theme-title =
+    .title = Bruk gult tema
+profiles-orange-theme = Oransje
+profiles-orange-theme-title =
+    .title = Bruk oransje tema
+profiles-red-theme = Raud
+profiles-red-theme-title =
+    .title = Bruk raudt tema
+profiles-pink-theme = Rosa
+profiles-pink-theme-title =
+    .title = Bruk rosa tema
+profiles-purple-theme = Lilla
+profiles-purple-theme-title =
+    .title = Bruk lilla tema
+profiles-violet-theme = Fiolett
+profiles-violet-theme-title =
+    .title = Bruk fiolett tema
+profiles-blue-theme = Blå
+profiles-blue-theme-title =
+    .title = Bruk blått tema
+profiles-green-theme = Grøn
+profiles-green-theme-title =
+    .title = Bruk grønt tema
+profiles-cyan-theme = Cyan
+profiles-cyan-theme-title =
+    .title = Bruk cyan-tema
+profiles-custom-theme-title =
+    .title = Bruk eit tilpassa tema
 
 ## Alternative text for default profile icons
 
@@ -108,20 +150,109 @@ book-avatar-alt =
     .alt = Bok
 briefcase-avatar-alt =
     .alt = Dokumentmappe
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = Lerret
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-alt =
+    .alt = Handverk
 flower-avatar-alt =
     .alt = Blomster
+folder-avatar-alt =
+    .alt = Mappe
+hammer-avatar-alt =
+    .alt = Hammar
 heart-avatar-alt =
     .alt = Hjarte
+heart-rate-avatar-alt =
+    .alt = Hjartefrekvens
+history-avatar-alt =
+    .alt = Historie
+leaf-avatar-alt =
+    .alt = Blad
+lightbulb-avatar-alt =
+    .alt = Lyspære
+makeup-avatar-alt =
+    .alt = Sminke
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = Melding
+musical-note-avatar-alt =
+    .alt = Musikknote
+palette-avatar-alt =
+    .alt = Palett
+paw-print-avatar-alt =
+    .alt = Poteavtrykk
+plane-avatar-alt =
+    .alt = Fly
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = Gåve
 shopping-avatar-alt =
     .alt = Handlevogn
+soccer-avatar-alt =
+    .alt = Fotball
+sparkle-single-avatar-alt =
+    .alt = Gnistre
 star-avatar-alt =
     .alt = Stjerne
+video-game-controller-avatar-alt =
+    .alt = Videospelkontrollar
+custom-avatar-alt =
+    .alt = Tilpass avatar
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = Standard favikon
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = Diamant
+barbell-avatar-alt =
+    .alt = Vektstong
+bike-avatar-alt =
+    .alt = Sykkel
 
 ## Labels for default avatar icons
 
 book-avatar = Bok
 briefcase-avatar = Dokumentmappe
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = Lerret
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar = Handverk
+custom-avatar = Tilpass avatar
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = Standard favikon
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = Diamant
 flower-avatar = Blomster
+folder-avatar = Mappe
+hammer-avatar = Hammar
 heart-avatar = Hjarte
+heart-rate-avatar = Hjartefrekvens
+history-avatar = Historikk
+leaf-avatar = Blad
+lightbulb-avatar = Lyspære
+makeup-avatar = Sminke
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = Melding
+musical-note-avatar = Musikknote
+palette-avatar = Palett
+paw-print-avatar = Poteavtrykk
+plane-avatar = Fly
+# Present refers to a gift box, not the current time period
+present-avatar = Gåve
 shopping-avatar = Handlevogn
+soccer-avatar = Fotball
+sparkle-single-avatar = Gnistre
 star-avatar = Stjerne
+video-game-controller-avatar = Videospelkontrollar
+custom-avatar-crop-back-button =
+    .aria-label = Tilbake
+custom-avatar-crop-view =
+    .aria-label = Skjer til bildevising
+custom-avatar-crop-area =
+    .aria-label = Juster skjer til-området
+custom-avatar-drag-handle =
+    .aria-label = Endre storleiken på skjer til-området
+barbell-avatar = Vektstong
+bike-avatar = Sykkel

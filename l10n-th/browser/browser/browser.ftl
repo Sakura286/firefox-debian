@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,19 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — การเรียกดูแบบส่วนตัว
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — การเรียกดูแบบส่วนตัว
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — การเรียกดูแบบส่วนตัว
+       *[other] การเรียกดูแบบส่วนตัวใน { -brand-full-name }
+    }
+# This is only used on macOS; on other OSes we use the full private window
+# title (so including the brand name) as a suffix
+browser-main-private-suffix-for-content = การท่องเว็บแบบส่วนตัว
 
 ##
 
@@ -141,10 +146,14 @@ urlbar-default-notification-anchor =
     .tooltiptext = เปิดแผงข้อความ
 urlbar-geolocation-notification-anchor =
     .tooltiptext = เปิดแผงคำขอตำแหน่งที่ตั้ง
+urlbar-localhost-notification-anchor =
+    .tooltiptext = จัดการการเข้าถึงอุปกรณ์เฉพาะที่สำหรับไซต์นี้
+urlbar-local-network-notification-anchor =
+    .tooltiptext = จัดการการแบ่งปันการเข้าถึงเครือข่ายเฉพาะที่ของคุณกับไซต์นี้
 urlbar-xr-notification-anchor =
-    .tooltiptext = เปิดแผงสิทธิอนุญาตความจริงเสมือน
+    .tooltiptext = เปิดแผงการกำหนดสิทธิ์ความเป็นจริงเสมือน
 urlbar-storage-access-anchor =
-    .tooltiptext = เปิดแผงสิทธิอนุญาตกิจกรรมการเรียกดู
+    .tooltiptext = เปิดแผงการกำหนดสิทธิ์กิจกรรมการเรียกดู
 urlbar-web-rtc-share-screen-notification-anchor =
     .tooltiptext = จัดการการแบ่งปันหน้าต่างหรือหน้าจอของคุณกับไซต์
 urlbar-indexed-db-notification-anchor =
@@ -176,7 +185,7 @@ urlbar-tip-icon-description =
     .alt = เคล็ดลับ:
 urlbar-result-menu-button =
     .title = เปิดเมนู
-urlbar-result-menu-button-feedback = ข้อคิดเห็น
+urlbar-result-menu-button-feedback = ข้อเสนอแนะ
     .title = เปิดเมนู
 urlbar-result-menu-learn-more =
     .label = เรียนรู้เพิ่มเติม
@@ -188,7 +197,7 @@ urlbar-result-menu-tip-get-help =
     .label = รับความช่วยเหลือ
     .accesskey = ช
 urlbar-result-menu-dismiss-suggestion =
-    .label = เพิกเฉยข้อเสนอแนะนี้
+    .label = เพิกเฉยคำแนะนำนี้
     .accesskey = พ
 urlbar-result-menu-learn-more-about-firefox-suggest =
     .label = เรียนรู้เพิ่มเติมเกี่ยวกับ { -firefox-suggest-brand-name }
@@ -207,20 +216,23 @@ urlbar-result-menu-show-less-frequently =
     .label = แสดงน้อยลง
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = ไม่ต้องแสดงคำแนะนำเกี่ยวกับสภาพอากาศ
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = เปิดเมนู
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
-urlbar-feedback-acknowledgment = ขอบคุณสำหรับข้อคิดเห็นของคุณ
+urlbar-feedback-acknowledgment = ขอบคุณสำหรับข้อเสนอแนะของคุณ
 # A message shown in the urlbar when the user dismisses weather suggestions.
 # Weather suggestions won't be shown at all anymore.
-urlbar-dismissal-acknowledgment-weather = ขอบคุณสำหรับข้อคิดเห็นของคุณ คุณจะไม่เห็นคำแนะนำเกี่ยวกับสภาพอากาศอีกต่อไป
+urlbar-dismissal-acknowledgment-weather = ขอบคุณสำหรับข้อเสนอแนะของคุณ คุณจะไม่เห็นคำแนะนำเกี่ยวกับสภาพอากาศอีกต่อไป
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
 ## Variables:
 ##  $engineName (String): The name of the user's default search engine. e.g. "Google" or "DuckDuckGo".
 
-urlbar-search-tips-onboard = พิมพ์น้อยลง ค้นหามากขึ้น: ค้นหา { $engineName } โดยตรงจากแถบที่อยู่ของคุณ
-urlbar-search-tips-redirect-2 = เริ่มการค้นหาของคุณในแถบที่อยู่เพื่อดูข้อเสนอแนะจาก { $engineName } และประวัติการเรียกดูของคุณ
+urlbar-search-tips-onboard = พิมพ์น้อยลง ค้นหาได้มากขึ้น: ค้นหา { $engineName } โดยตรงจากแถบที่อยู่ของคุณ
+urlbar-search-tips-redirect-2 = เริ่มการค้นหาของคุณในแถบที่อยู่เพื่อดูคำแนะนำจาก { $engineName } และประวัติการเรียกดูของคุณ
 # Make sure to match the name of the Search panel in settings.
 urlbar-search-tips-persist = ตอนนี้การค้นหาทำได้ง่ายขึ้นแล้ว ลองทำให้การค้นหาของคุณเจาะจงขึ้นที่นี่ในแถบที่อยู่ เมื่อต้องการแสดง URL แทน ให้ไปที่ การค้นหา ในการตั้งค่า
 # Prompts users to use the Urlbar when they are typing in the domain of a
@@ -238,6 +250,10 @@ urlbar-search-mode-actions = การกระทำ
 
 urlbar-geolocation-blocked =
     .tooltiptext = คุณได้ปิดกั้นข้อมูลตำแหน่งที่ตั้งสำหรับเว็บไซต์นี้
+urlbar-localhost-blocked =
+    .tooltiptext = คุณได้ปิดกั้นการเชื่อมต่ออุปกรณ์เฉพาะที่สำหรับเว็บไซต์นี้
+urlbar-local-network-blocked =
+    .tooltiptext = คุณได้ปิดกั้นการเชื่อมต่อเครือข่ายเฉพาะที่สำหรับเว็บไซต์นี้
 urlbar-xr-blocked =
     .tooltiptext = คุณได้ปิดกั้นการเข้าถึงอุปกรณ์ความจริงเสมือนสำหรับเว็บไซต์นี้
 urlbar-web-notifications-blocked =
@@ -363,6 +379,7 @@ quickactions-downloads2 = ดูการดาวน์โหลด
 quickactions-cmd-downloads = ดาวน์โหลด
 # Opens about:addons page in the extensions section
 quickactions-extensions = จัดการส่วนขยาย
+quickactions-cmd-extensions2 = ส่วนขยาย, ส่วนเสริม
 quickactions-cmd-extensions = ส่วนขยาย
 # Opens Firefox View
 quickactions-firefoxview = เปิด { -firefoxview-brand-name }
@@ -389,7 +406,6 @@ quickactions-cmd-print = พิมพ์
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = บันทึกหน้าเป็น PDF
 quickactions-cmd-savepdf2 = pdf, บันทึกหน้า
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = เปิดหน้าต่างส่วนตัว
 quickactions-cmd-private = การเรียกดูแบบส่วนตัว
@@ -410,6 +426,10 @@ quickactions-cmd-settings2 = การตั้งค่า, ค่าปรั�
 quickactions-cmd-settings = การตั้งค่า, ค่าปรับแต่ง, ตัวเลือก
 # Opens about:addons page in the themes section
 quickactions-themes = จัดการชุดตกแต่ง
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-themes2 = ชุดตกแต่ง, ส่วนเสริม
 quickactions-cmd-themes = ชุดตกแต่ง
 # Opens a SUMO article explaining how to update the browser
 quickactions-update = อัปเดต { -brand-short-name }
@@ -491,8 +511,8 @@ identity-permissions-storage-access-learn-more = เรียนรู้เพ�
 identity-permissions-reload-hint = คุณอาจจำเป็นต้องโหลดหน้าใหม่เพื่อให้การเปลี่ยนแปลงมีผล
 identity-clear-site-data =
     .label = ล้างคุกกี้และข้อมูลไซต์…
-identity-connection-not-secure-security-view = คุณไม่ได้เชื่อมต่ออย่างปลอดภัยไปยังไซต์นี้
-identity-connection-verified = คุณได้เชื่อมต่ออย่างปลอดภัยไปยังไซต์นี้
+identity-connection-not-secure-security-view = คุณไม่ได้เชื่อมต่อกับไซต์นี้อย่างปลอดภัย
+identity-connection-verified = คุณได้เชื่อมต่อกับไซต์นี้อย่างปลอดภัย
 identity-ev-owner-label = ออกใบรับรองให้กับ:
 identity-description-custom-root2 = Mozilla ไม่รู้จักผู้ออกใบรับรองนี้ ซึ่งอาจถูกเพิ่มจากระบบปฏิบัติการของคุณหรือโดยผู้ดูแลระบบ
 identity-remove-cert-exception =
@@ -537,7 +557,7 @@ browser-tab-audio-muted2 = ปิดเสียงอยู่
 # This label should be written in all capital letters if your locale supports them.
 browser-tab-audio-blocked = การเล่นอัตโนมัติถูกปิดกั้น
 # This label should be written in all capital letters if your locale supports them.
-browser-tab-audio-pip = ภาพที่เล่นควบคู่
+browser-tab-audio-pip = ภาพซ้อนภาพ
 
 ## These labels should be written in all capital letters if your locale supports them.
 ## Variables:
@@ -607,6 +627,10 @@ urlbar-search-mode-indicator-close =
 # engine is unknown.
 urlbar-placeholder =
     .placeholder = ค้นหาหรือป้อนที่อยู่
+# This placeholder is used when not in search mode and searching in the urlbar
+# is disabled via the keyword.enabled pref.
+urlbar-placeholder-keyword-disabled =
+    .placeholder = ป้อนที่อยู่
 # This placeholder is used in search mode with search engines that search the
 # entire web.
 # Variables
@@ -686,6 +710,8 @@ urlbar-result-action-visit = เยี่ยมชม
 # Variables
 # $container (String): the name of the target container
 urlbar-result-action-switch-tab-with-container = สลับไปยังแท็บ · <span>{ $container }</span>
+# Used when the target tab is in a tab group that doesn't have a label.
+urlbar-result-action-tab-group-unnamed = กลุ่มที่ไม่มีชื่อ
 # Allows the user to visit a URL that was previously copied to the clipboard.
 urlbar-result-action-visit-from-clipboard = เยี่ยมชมจากคลิปบอร์ด
 # Directs a user to press the Tab key to perform a search with the specified
@@ -734,6 +760,104 @@ urlbar-result-action-calculator-result-3 = = { NUMBER($result, useGrouping: "fal
 # Variables
 #  $result (String): the string representation for a formula result
 urlbar-result-action-calculator-result-decimal = = { NUMBER($result, maximumSignificantDigits: 9) }
+# The title of a weather suggestion in the urlbar. The temperature and unit
+# substring should be inside a <strong> tag. If the temperature and unit are not
+# adjacent in the localization, it's OK to include only the temperature in the
+# tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+#   $region (String) - The name of the city's region or country. Depending on
+#       the user's location in relation to the city, this may be the name or
+#       abbreviation of one of the city's administrative divisions like a
+#       province or state, or it may be the name of the city's country.
+urlbar-result-weather-title = <strong>{ $temperature }°{ $unit }</strong> ใน { $city } { $region }
+# The title of a weather suggestion in the urlbar including a region and
+# country. The temperature and unit substring should be inside a <strong> tag.
+# If the temperature and unit are not adjacent in the localization, it's OK to
+# include only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+#   $region (String) - The name or abbreviation of one of the city's
+#       administrative divisions like a province or state.
+#   $country (String) - The name of the city's country.
+urlbar-result-weather-title-with-country = <strong>{ $temperature }°{ $unit }</strong> ใน { $city } { $region } { $country }
+# The title of a weather suggestion in the urlbar only including the city. The
+# temperature and unit substring should be inside a <strong> tag. If the
+# temperature and unit are not adjacent in the localization, it's OK to include
+# only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</strong> ใน { $city }
+# Shows the name of the provider of weather data in a weather suggestion in the
+# urlbar.
+# Variables:
+#   $provider (String) - The name of the weather-data provider. It will be the
+#       name of a company, organization, or service.
+urlbar-result-weather-provider-sponsored = { $provider } · ได้รับการสนับสนุน
+
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = รับข้อมูลตลาดหุ้นโดยตรงในแถบค้นหาของคุณ
+# This string is shown as description when Market suggestion are disabled.
+urlbar-result-market-opt-in-description = แสดงข่าวสารตลาดหุ้นและข่าวสารเพิ่มเติมจากพันธมิตรของเราเมื่อคุณแบ่งปันข้อมูลคำค้นหากับ { -vendor-short-name } <a data-l10n-name="learn-more-link">เรียนรู้เพิ่มเติม</a>
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = แสดงคำแนะนำ
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = ยังไม่ทำตอนนี้
+urlbar-result-realtime-opt-in-dismiss = ปิด
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = ไม่ต้องแสดงคำแนะนำเหล่านี้
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = ไม่ต้องแสดงคำแนะนำเกี่ยวกับตลาดหุ้น
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = ขอบคุณสำหรับข้อเสนอแนะของคุณ คุณจะไม่เห็นคำแนะนำเกี่ยวกับตลาดหุ้นอีกต่อไป
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = ขอบคุณสำหรับข้อเสนอแนะของคุณ คุณจะไม่เห็นคำแนะนำเหล่านี้อีกต่อไป
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown =
+    { $daysUntilStart ->
+        [one] { $name } · ใน { $daysUntilStart } วัน
+       *[other] { $name } · ใน { $daysUntilStart } วัน
+    }
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range = { $name } · จะเริ่มใน { $daysUntilStart } วัน
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing = { $name } · จะสิ้นสุดใน { $daysUntilEnd } วัน
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · วันนี้
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · จะสิ้นสุดวันนี้
 
 ## Strings used for buttons in the urlbar
 
@@ -761,11 +885,15 @@ urlbar-searchmode-actions =
     .label = การกระทำ
 urlbar-searchmode-exit-button =
     .tooltiptext = ปิด
+urlbar-searchmode-default =
+    .tooltiptext = เครื่องมือค้นหาเริ่มต้น
 # Label shown on the top of Searchmode Switcher popup. After this label, the
 # available search engines will be listed.
 urlbar-searchmode-popup-description = ครั้งนี้ค้นหาด้วย:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = การตั้งค่าการค้นหา
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = ใหม่
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -802,7 +930,7 @@ urlbar-group-firefox-suggest =
 # Variables
 #  $engine (String): the name of the search engine providing the suggestions
 urlbar-group-search-suggestions =
-    .label = ข้อเสนอแนะ { $engine }
+    .label = คำแนะนำ { $engine }
 # A label shown above Quick Actions in the urlbar results.
 urlbar-group-quickactions =
     .label = คำสั่งด่วน
@@ -828,7 +956,7 @@ urlbar-result-menu-trending-why =
     .accesskey = ท
 # A message that replaces a result when the user dismisses all suggestions of a
 # particular type.
-urlbar-trending-dismissal-acknowledgment = ขอบคุณสำหรับความคิดเห็นของคุณ คุณจะไม่เห็นการค้นหาที่กำลังมาแรงอีกต่อไป
+urlbar-trending-dismissal-acknowledgment = ขอบคุณสำหรับข้อเสนอแนะของคุณ คุณจะไม่เห็นการค้นหาที่กำลังมาแรงอีกต่อไป
 
 ## Reader View toolbar buttons
 
@@ -847,8 +975,8 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = เปิดการแสดงภาพซ้อนภาพ ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = ปิดการแสดงภาพซ้อนภาพ ({ $shortcut })
-picture-in-picture-panel-header = ภาพที่เล่นควบคู่
-picture-in-picture-panel-headline = เว็บไซต์นี้ไม่แนะนำภาพที่เล่นควบคู่
+picture-in-picture-panel-header = ภาพซ้อนภาพ
+picture-in-picture-panel-headline = เว็บไซต์นี้ไม่แนะนำภาพซ้อนภาพ
 picture-in-picture-panel-body = วิดีโออาจไม่แสดงตามที่นักพัฒนาคาดไว้ในขณะที่เปิดใช้งานการแสดงภาพซ้อนภาพ
 picture-in-picture-enable-toggle =
     .label = เปิดใช้งานต่อไป
@@ -1040,18 +1168,18 @@ edit-popup-settings =
     .label = จัดการการตั้งค่าป๊อปอัป…
     .accesskey = จ
 picture-in-picture-hide-toggle =
-    .label = ซ่อนสลับภาพที่เล่นควบคู่
+    .label = ซ่อนสลับภาพซ้อนภาพ
     .accesskey = อ
 
 ## Since the default position for PiP controls does not change for RTL layout,
 ## right-to-left languages should use "Left" and "Right" as in the English strings,
 
 picture-in-picture-move-toggle-right =
-    .label = เลื่อนภาพที่เล่นควบคู่สลับไปทางด้านขวา
-    .accesskey = R
+    .label = เลื่อนภาพซ้อนภาพสลับไปทางด้านขวา
+    .accesskey = ว
 picture-in-picture-move-toggle-left =
-    .label = เลื่อนภาพที่เล่นควบคู่สลับไปทางด้านซ้าย
-    .accesskey = L
+    .label = เลื่อนภาพซ้อนภาพสลับไปทางด้านซ้าย
+    .accesskey = ย
 
 ##
 
@@ -1065,6 +1193,8 @@ navbar-accessible =
     .aria-label = การนำทาง
 navbar-downloads =
     .label = การดาวน์โหลด
+navbar-overflow-2 =
+    .tooltiptext = เครื่องมือเพิ่มเติม
 navbar-overflow =
     .tooltiptext = เครื่องมือเพิ่มเติม…
 # Variables:
@@ -1090,6 +1220,10 @@ tabs-toolbar-new-tab =
 tabs-toolbar-list-all-tabs =
     .label = แสดงรายการแท็บทั้งหมด
     .tooltiptext = แสดงรายการแท็บทั้งหมด
+
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = ปล่อยแท็บที่นี่เพื่อปักหมุด
 
 ## Infobar shown at startup to suggest session-restore
 
@@ -1254,3 +1388,79 @@ file-picker-crashed-show-in-folder =
 ## Onboarding Finish Setup checklist
 
 onboarding-checklist-button-label = ตั้งค่าให้เสร็จสิ้น
+onboarding-aw-finish-setup-button =
+    .label = ตั้งค่าให้เสร็จสิ้น
+    .tooltiptext = ตั้งค่า { -brand-short-name } ให้เสร็จสิ้น
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = การป้องกันการติดตามแบบพิเศษเปิดอยู่
+trustpanel-etp-label-disabled = การป้องกันการติดตามแบบพิเศษปิดอยู่
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = การป้องกันการติดตามแบบพิเศษ: เปิดสำหรับ { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = การป้องกันการติดตามแบบพิเศษ: ปิดสำหรับ { $host }
+trustpanel-etp-description-enabled = ถ้ามีบางอย่างดูเสียหายบนไซต์นี้ ให้ลองปิดการป้องกัน
+trustpanel-etp-description-disabled = { -brand-product-name } คิดว่าบริษัทต่าง ๆ ควรติดตามคุณให้น้อยลง เราจะปิดกั้นตัวติดตามให้ได้มากที่สุดเท่าที่จะทำได้เมื่อคุณเปิดการป้องกัน
+trustpanel-connection-label-secure = การเชื่อมต่อปลอดภัย
+trustpanel-connection-label-insecure = การเชื่อมต่อไม่ปลอดภัย
+trustpanel-header-enabled = { -brand-product-name } กำลังป้องกันอยู่
+trustpanel-description-enabled = คุณได้รับการปกป้องแล้ว ถ้าเราพบสิ่งใด เราจะแจ้งให้คุณทราบ
+trustpanel-header-disabled = คุณปิดการป้องกันแล้ว
+trustpanel-description-disabled = { -brand-product-name } ไม่ได้ทำงานอยู่ เราขอแนะนำให้เปิดการป้องกันอีกครั้ง
+trustpanel-clear-cookies-button = ล้างคุกกี้และข้อมูลไซต์
+trustpanel-privacy-link = การตั้งค่าความเป็นส่วนตัว
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = ล้างคุกกี้และข้อมูลไซต์สำหรับ { $host }
+trustpanel-clear-cookies-description = การเอาคุกกี้และข้อมูลไซต์ออกอาจทำให้คุณออกจากระบบเว็บไซต์และล้างตะกร้าสินค้า
+trustpanel-clear-cookies-subview-button-clear = ล้าง
+trustpanel-clear-cookies-subview-button-cancel = ยกเลิก
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = การป้องกันการเชื่อมต่อสำหรับ { $host }
+trustpanel-connection-secure = คุณได้เชื่อมต่อกับไซต์นี้อย่างปลอดภัย
+trustpanel-connection-not-secure = คุณไม่ได้เชื่อมต่อกับไซต์นี้อย่างปลอดภัย
+trustpanel-siteinformation-morelink = ข้อมูลไซต์เพิ่มเติม
+trustpanel-blocker-see-all = ดูทั้งหมด
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = การป้องกันการติดตามสำหรับ { $host }
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header = <span>{ $count }</span> ตัวติดตามถูกปิดกั้นบนไซต์นี้
+trustpanel-blocker-description = { -brand-product-name } คิดว่าบริษัทต่าง ๆ ควรติดตามคุณให้น้อยลง ดังนั้นเราจึงปิดกั้นให้มากที่สุดเท่าที่จะทำได้
+trustpanel-blocked-header = { -brand-product-name } ปิดกั้นสิ่งเหล่านี้สำหรับคุณ:
+trustpanel-tracking-header = { -brand-product-name } อนุญาตสิ่งเหล่านี้เพื่อไม่ให้ไซต์เสียหาย:
+trustpanel-tracking-description = ถ้าไม่มีตัวติดตาม ปุ่ม แบบฟอร์ม และช่องข้อมูลเข้าสู่ระบบบางส่วนอาจไม่ทำงาน
+trustpanel-insecure-section-header = การเชื่อมต่อของคุณไม่ปลอดภัย
+trustpanel-insecure-description = ข้อมูลที่คุณส่งมายังไซต์นี้ไม่ได้เข้ารหัสลับ ข้อมูลนั้นอาจถูกดู ขโมย หรือแก้ไขได้
+trustpanel-list-label-tracking-cookies = { $count } คุกกี้ติดตามข้ามไซต์
+trustpanel-list-label-tracking-content = เนื้อหาติดตาม
+trustpanel-list-label-fingerprinter = { $count } ลายนิ้วมือดิจิทัล
+trustpanel-list-label-social-tracking = { $count } ตัวติดตามสื่อสังคมออนไลน์
+trustpanel-list-label-cryptominer = { $count } ตัวขุดเหรียญดิจิทัล
+trustpanel-social-tracking-blocking-tab-header = { -brand-product-name } ปิดกั้น { $count } ตัวติดตามสื่อสังคมออนไลน์
+trustpanel-social-tracking-not-blocking-tab-header = { -brand-product-name } อนุญาต { $count } ตัวติดตามสื่อสังคมออนไลน์
+trustpanel-social-tracking-tab-list-header = ไซต์เหล่านี้กำลังพยายามติดตามคุณ:
+trustpanel-tracking-cookies-blocking-tab-header = { -brand-product-name } ปิดกั้น { $count } คุกกี้ติดตามข้ามไซต์
+trustpanel-tracking-cookies-not-blocking-tab-header = { -brand-product-name } อนุญาต { $count } คุกกี้ติดตามข้ามไซต์
+trustpanel-tracking-cookies-tab-list-header = ไซต์เหล่านี้กำลังพยายามติดตามคุณ:
+trustpanel-tracking-content-blocking-tab-header = { -brand-product-name } ปิดกั้น { $count } ตัวติดตาม
+trustpanel-tracking-content-not-blocking-tab-header = { -brand-product-name } อนุญาต { $count } ตัวติดตาม
+trustpanel-tracking-content-tab-list-header = ไซต์เหล่านี้กำลังพยายามติดตามคุณ:
+trustpanel-fingerprinter-blocking-tab-header = { -brand-product-name } ปิดกั้น { $count } ลายนิ้วมือดิจิทัล
+trustpanel-fingerprinter-not-blocking-tab-header = { -brand-product-name } อนุญาต { $count } ลายนิ้วมือดิจิทัล
+trustpanel-fingerprinter-list-header = ไซต์เหล่านี้กำลังพยายามสร้างลายนิ้วมือจากตัวคุณ:
+trustpanel-cryptominer-blocking-tab-header = { -brand-product-name } ปิดกั้น { $count } ตัวขุดเหรียญดิจิทัล
+trustpanel-cryptominer-not-blocking-tab-header = { -brand-product-name } อนุญาต { $count } ตัวขุดเหรียญดิจิทัล
+trustpanel-cryptominer-tab-list-header = ไซต์เหล่านี้กำลังพยายามขุดเหรียญดิจิทัล:

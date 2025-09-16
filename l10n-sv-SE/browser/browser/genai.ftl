@@ -51,11 +51,20 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Fråga { $provider }
+genai-menu-open-generic =
+    .label = Öppna AI Chatbot
+# $provider (string) - name of the provider
+genai-menu-open-provider =
+    .label = Öppna { $provider }
 genai-menu-remove-generic =
     .label = Ta bort AI chatbot
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = Ta bort { $provider }
+genai-menu-remove-sidebar =
+    .label = Ta bort från sidofält
+genai-menu-new-badge = Ny
+genai-menu-summarize-page = Sammanfatta sida
 genai-input-ask-generic =
     .placeholder = Fråga AI chatbot…
 # $provider (string) - name of the provider
@@ -80,6 +89,18 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Dölj chatbot-genväg
+genai-menu-choose-chatbot =
+    .label = Välj en AI Chatbot
+genai-menu-ask-generic-2 =
+    .label = Fråga AI Chatbot
+    .accesskey = F
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = Fråga { $provider }
+    .accesskey = F
+genai-menu-no-provider-2 =
+    .label = Fråga en AI Chatbot
+    .accesskey = F
 
 ## Chatbot header
 
@@ -103,6 +124,15 @@ genai-options-hide-shortcut =
     .label = Dölj genväg vid textmarkering
 genai-options-about-chatbot =
     .label = Om AI chatbots i { -brand-short-name }
+
+## Chatbot message
+
+genai-page-warning =
+    .message = Eftersom sidan är lång är detta en partiell sammanfattning.
+
+## Chatbot footer
+
+genai-page-button-summarize = Sammanfatta sida
 
 ## Chatbot onboarding
 
@@ -138,6 +168,15 @@ genai-onboarding-select-primary = Börja chatta
 genai-chatbot-contextual-title = Använd en AI chatbot utan att byta flikar
 genai-chatbot-contextual-subtitle = Chatta och surfa sida vid sida när du lägger till en AI-chatbot i sidofältet { -brand-short-name }.
 genai-chatbot-contextual-button = Välj en chatbot
+genai-chatbot-summarize-title = Nyhet! Sammanfatta sidor med ett klick
+genai-chatbot-summarize-button = Sammanfatta sida
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-provider-subtitle = Högerklicka på din AI chatbot i sidofältet och välj "Sammanfatta sida".
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-generic-subtitle = Högerklicka på gnistor-knappen i sidofältet och välj "Sammanfatta sida". Första gången väljer du också en AI-chatbot.
+# “Summarize page” should be consistent with the translation for the string genai-page-button-summarize
+genai-chatbot-summarize-footer-provider-subtitle = Öppna din AI-chatbot i sidofältet och välj "Sammanfatta sida" längst ner.
+genai-chatbot-summarize-footer-generic-subtitle = Lägg till en AI-chatbot i sidofältet i { -brand-short-name } för att snabbt sammanfatta sidor.
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -183,3 +222,44 @@ link-preview-reading-time =
         [one] { $range } minuts lästid
        *[other] { $range } minuters lästid
     }
+# Error message displayed when a link preview cannot be generated
+link-preview-error-message = Vi kan inte förhandsgranska den här länken
+# Text for the link to visit the original URL when in error state
+link-preview-visit-link = Besök länk
+# Error message when we can't generate key points (summary highlights or main ideas of page content) for a page
+link-preview-generation-error-missing-data = Vi kan inte skapa nyckelpunkter för den här webbsidan.
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = Något gick fel.
+# Text for the retry link when generation fails
+link-preview-generation-retry = Försök igen
+# Button that opens the Link Preview settings
+link-preview-settings-button =
+    .title = Inställningar för förhandsgranskning av länk
+link-preview-settings-enable =
+    .label = Aktivera förhandsgranskningar av länk
+    .description = Se sidtitel, beskrivning och mer när du använder genvägen eller högerklickar på en länk.
+link-preview-settings-key-points =
+    .label = Låt AI läsa början av sidan och generera nyckelpunkter
+link-preview-settings-long-press =
+    .label = Genväg: Klicka och håll ner länken i 1 sekund (långt tryck)
+# Title that appears when user is shown the opt-in flow for link previews
+link-preview-optin-title = Se mer med AI?
+# Message that appears when user is shown the opt-in flow for link previews
+link-preview-optin-message = { -brand-short-name } använder AI för att läsa början av sidan och generera några viktiga punkter. För att prioritera din integritet sker detta på din enhet.
+# Onboarding card title for long press
+link-preview-onboarding-title-long-press = Nytt: Klicka och håll ned en länk för en förhandsgranskning
+# Onboarding card description for long press
+link-preview-onboarding-description-long-press = Se en kort beskrivning, lästid och mer för att avgöra om länken är värd att öppna. Finns även genom högerklick.
+# Header for the key points section
+link-preview-key-points-header = Nyckelpunkter
+# Disclaimer for AI-generated key points
+link-preview-key-points-disclaimer = Nyckelpunkter är AI-genererade och kan innehålla fel.
+# Progress message for the first-time setup
+# $progress (number) - The percentage value 1-100 indicating the progress of the setup.
+link-preview-setup = Förstagångsinstallation • <strong>{ $progress }%</strong>
+# Message indicating faster performance after initial setup
+link-preview-setup-faster-next-time = Du ser nyckelpunkter snabbare nästa gång.
+# Onboarding card See a preview button
+link-preview-onboarding-button = Visa en förhandsgranskning
+# Onboarding card Close button
+link-preview-onboarding-close = Stäng

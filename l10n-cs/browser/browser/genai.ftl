@@ -55,11 +55,20 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Zeptat se { $provider }
+genai-menu-open-generic =
+    .label = Otevřít AI chatbota
+# $provider (string) - name of the provider
+genai-menu-open-provider =
+    .label = Otevřít { $provider }
 genai-menu-remove-generic =
     .label = Odebrat AI chatbota
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = Odebrat { $provider }
+genai-menu-remove-sidebar =
+    .label = Odebrat z postranní lišty
+genai-menu-new-badge = Nové
+genai-menu-summarize-page = Shrnutí stránky
 genai-input-ask-generic =
     .placeholder = Zeptat se AI chatbota…
 # $provider (string) - name of the provider
@@ -90,6 +99,18 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Skrýt zkratku chatbota
+genai-menu-choose-chatbot =
+    .label = Vyberte si AI chatbota
+genai-menu-ask-generic-2 =
+    .label = Zeptat se AI chatbota
+    .accesskey = Z
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = Zeptat se { $provider }
+    .accesskey = Z
+genai-menu-no-provider-2 =
+    .label = Zeptat se AI chatbota.
+    .accesskey = Z
 
 ## Chatbot header
 
@@ -117,6 +138,15 @@ genai-options-about-chatbot =
             [with-cases] O AI chatbotech ve { -brand-short-name(case: "loc") }
            *[no-cases] O AI chatbotech v aplikaci { -brand-short-name }
         }
+
+## Chatbot message
+
+genai-page-warning =
+    .message = Vzhledem k tomu, že stránka je dlouhá, jedná se o částečné shrnutí.
+
+## Chatbot footer
+
+genai-page-button-summarize = Shrnutí stránky
 
 ## Chatbot onboarding
 
@@ -164,6 +194,19 @@ genai-chatbot-contextual-subtitle =
        *[no-cases] Můžete chatovat a prohlížet si stránky vedle sebe, když si přidáte AI chatbota do postranní lišty aplikace { -brand-short-name }.
     }
 genai-chatbot-contextual-button = Vyberte si chatbota
+genai-chatbot-summarize-title = Novinka: Shrnutí stránek na jedno klepnutí
+genai-chatbot-summarize-button = Shrnutí stránky
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-provider-subtitle = Klepněte pravým tlačítkem myši na chatbota s umělou inteligencí na postranním panelu a vyberte možnost "Shrnutí stránky".
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-generic-subtitle = Klepněte pravým tlačítkem myši na tlačítko s jiskrami v postranní liště a zvolte „Shrnutí stránky“. Poprvé si také vyberete AI chatbota.
+# “Summarize page” should be consistent with the translation for the string genai-page-button-summarize
+genai-chatbot-summarize-footer-provider-subtitle = Otevřete chatbota s umělou inteligencí v postranním panelu a dole vyberte možnost "Shrnutí stránky".
+genai-chatbot-summarize-footer-generic-subtitle =
+    { -brand-short-name.case-status ->
+        [with-cases] Přidejte si AI chatbota do postranní lišty { -brand-short-name(case: "gen") } a nechte si rychle zobrazit shrnutí stránek.
+       *[no-cases] Přidejte si AI chatbota do postranní lišty aplikace { -brand-short-name } a nechte si rychle zobrazit shrnutí stránek.
+    }
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -211,3 +254,48 @@ link-preview-reading-time =
         [many] Doba čtení: { $range } minut
        *[other] Doba čtení: { $range } minut
     }
+# Error message displayed when a link preview cannot be generated
+link-preview-error-message = Náhled tohoto odkazu nelze zobrazit
+# Text for the link to visit the original URL when in error state
+link-preview-visit-link = Navštívit odkaz
+# Error message when we can't generate key points (summary highlights or main ideas of page content) for a page
+link-preview-generation-error-missing-data = Pro tuto stránku nemůžeme generovat klíčové body.
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = Nastala chyba.
+# Text for the retry link when generation fails
+link-preview-generation-retry = Zkusit znovu
+# Button that opens the Link Preview settings
+link-preview-settings-button =
+    .title = Nastavení náhledu odkazů
+link-preview-settings-enable =
+    .label = Povolit náhledy odkazů
+    .description = Při použití zástupce nebo klepnutí pravým tlačítkem myši na odkaz se zobrazí název stránky, popis a další informace.
+link-preview-settings-key-points =
+    .label = Umožnit umělé inteligenci přečíst začátek stránky a vygenerovat klíčové body.
+link-preview-settings-long-press =
+    .label = Zkratka: Klepněte na odkaz a podržte jej 1 sekundu (dlouhý stisk).
+# Title that appears when user is shown the opt-in flow for link previews
+link-preview-optin-title = Chcete vidět víc s pomocí umělé inteligence?
+# Message that appears when user is shown the opt-in flow for link previews
+link-preview-optin-message =
+    { -brand-short-name.case-status ->
+        [with-cases] { -brand-short-name } používá umělou inteligenci k přečtení začátku stránky a vygenerování několika klíčových bodů. Aby bylo upřednostněno vaše soukromí, děje se tak na vašem zařízení.
+       *[no-cases] Aplikace { -brand-short-name } používá umělou inteligenci k přečtení začátku stránky a vygenerování několika klíčových bodů. Aby bylo upřednostněno vaše soukromí, děje se tak na vašem zařízení.
+    }
+# Onboarding card title for long press
+link-preview-onboarding-title-long-press = Novinka: Klepněte a podržte prst na libovolném odkazu pro náhled
+# Onboarding card description for long press
+link-preview-onboarding-description-long-press = Podívejte se na krátký popis, čas čtení a další informace, abyste se mohli rozhodnout, zda vám odkaz stojí za to otevřít. Dostupné také po klepnutí pravým tlačítkem myši.
+# Header for the key points section
+link-preview-key-points-header = Klíčové body
+# Disclaimer for AI-generated key points
+link-preview-key-points-disclaimer = Klíčové body jsou vygenerované umělou inteligencí a mohou obsahovat chyby.
+# Progress message for the first-time setup
+# $progress (number) - The percentage value 1-100 indicating the progress of the setup.
+link-preview-setup = První nastavení • <strong>{ $progress }%</strong>
+# Message indicating faster performance after initial setup
+link-preview-setup-faster-next-time = Příště uvidíte klíčové body rychleji.
+# Onboarding card See a preview button
+link-preview-onboarding-button = Zobrazit náhled
+# Onboarding card Close button
+link-preview-onboarding-close = Zavřít

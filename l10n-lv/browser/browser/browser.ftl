@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -281,7 +278,6 @@ quickactions-print2 = Drukāt lapu
 quickactions-cmd-print = drukāt
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Saglabāt lapu kā PDF
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Atvērt privāto logu
 quickactions-cmd-private = privātā pārlūkošana
@@ -975,10 +971,6 @@ unified-extensions-button-quarantined =
         Paplašinājumi
         Daži paplašinājumi nav atļauti
 
-## Unified extensions button when some extensions are disabled (e.g. through add-ons blocklist).
-## Note that the new line is intentionally part of the tooltip.
-
-
 ## Private browsing reset button
 
 reset-pbm-toolbar-button =
@@ -1074,6 +1066,3 @@ file-picker-crashed-save-nowhere = Nevarēja atvērt Windows datņu dialoglodzi�
 file-picker-crashed-show-in-folder =
     .label = Rādīt mapē
     .accessKey = m
-
-## Onboarding Finish Setup checklist
-

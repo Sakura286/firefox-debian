@@ -34,16 +34,6 @@ removed-search-engine-message = <strong>Vaikeotsingumootorit on muudetud</strong
 removed-search-engine-message2 = <strong>Vaikeotsingumootorit on muudetud</strong>. Otsingumootor { $oldEngine } ei ole enam { -brand-short-name }is vaikeotsingumootorina saadaval. Sinu uueks vaikeotsingumootoriks on { $newEngine }. Teisele vaikeotsingumootorile vahetamiseks ava sätted.
 remove-search-engine-button = Sobib
 
-## Infobar shown when default search engine is reset due to an issue reading the settings file.
-## Variables
-## $newEngine (String) - the name of the new default search engine.
-
-
-## Infobar shown when user is prompted to install search engine.
-## Variables
-## $engineName (String) - the name of the search engine to install.
-
-
 ## The following strings are used as input labels.
 
 add-engine-window =
@@ -51,17 +41,3 @@ add-engine-window =
     .style = min-width: 32em;
 add-engine-button = Lisa kohandatud otsingumootor
 add-engine-name = Otsingumootori nimi
-add-engine-url = Sisesta URK, kasutades otsingufraasi asukoha tähistamiseks %s
-add-engine-dialog =
-    .buttonlabelaccept = Lisa otsingumootor
-    .buttonaccesskeyaccept = L
-engine-name-exists = Sellise nimega otsingumootor on juba olemas
-
-## The following placeholders are shown in the inputs when adding a new engine.
-
-
-## The following strings are used as error messages.
-
-
-## The following strings are used as labels for the dialog's buttons.
-

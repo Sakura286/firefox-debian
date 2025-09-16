@@ -36,7 +36,9 @@ contentanalysis-operationtype-clipboard = schránka
 contentanalysis-operationtype-dropped-text = pretiahnutý text
 contentanalysis-operationtype-print = tlač
 #   $filename - The filename associated with the request, such as "aFile.txt"
-contentanalysis-customdisplaystring-description = odovzdanie súboru “{ $filename }”
+contentanalysis-upload-description = odovzdanie súboru “{ $filename }”
+#   $filename - The filename associated with the request, such as "aFile.txt"
+contentanalysis-download-description = stiahnutie súboru “{ $filename }”
 contentanalysis-warndialogtitle = Tento obsah môže byť nebezpečný
 # Variables:
 #   $content - Description of the content being warned about, such as "clipboard" or "aFile.txt"
@@ -77,6 +79,10 @@ contentanalysis-block-dialog-title-upload-file = Nemáte oprávnenie nahrať ten
 # Variables:
 #   $filename - Name of the file that was blocked, such as "aFile.txt"
 contentanalysis-block-dialog-body-upload-file = Podľa pravidiel ochrany údajov vašej organizácie nie je povolené nahrať súbor “{ $filename }”. Ďalšie informácie získate od svojho správcu.
+contentanalysis-block-dialog-title-download-file = Nemáte oprávnenie stiahnuť tento súbor
+# Variables:
+#   $filename - Name of the file that was blocked, such as "aFile.txt"
+contentanalysis-block-dialog-body-download-file = Podľa pravidiel ochrany údajov vašej organizácie nie je povolené stiahnuť súbor “{ $filename }”. Ďalšie informácie získate od svojho správcu.
 contentanalysis-block-dialog-title-clipboard = Nemáte oprávnenie prilepiť tento obsah
 contentanalysis-block-dialog-body-clipboard = Podľa pravidiel ochrany údajov vašej organizácie nemáte povolené prilepiť tento obsah. Ďalšie informácie získate od svojho správcu.
 contentanalysis-block-dialog-title-dropped-text = Nemáte oprávnenie pretiahnuť tento obsah

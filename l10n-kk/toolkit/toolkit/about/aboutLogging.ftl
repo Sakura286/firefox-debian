@@ -15,6 +15,7 @@ about-logging-set-log-file = Журналдау файлын орнату
 about-logging-set-log-modules = Журналдау модульдерін орнату
 about-logging-start-logging = Журналдауды бастау
 about-logging-stop-logging = Журналдауды аяқтау
+about-logging-copy-as-url = Ағымдағы параметрлерді URL ретінде көшіру
 about-logging-buttons-disabled = Журналдау қоршам айнымалылары арқылы бапталған, динамикалық конфигурация қолжетімсіз.
 about-logging-some-elements-disabled = Журналдау URL арқылы бапталған, кейбір конфигурация опциялары қолжетімді емес
 about-logging-info = Ақпарат:
@@ -27,6 +28,8 @@ about-logging-no-log-modules = Ешнәрсе
 about-logging-no-log-file = Ешнәрсе
 about-logging-logging-preset-selector-text = Журналдаудың алдын ала орнатуы:
 about-logging-with-profiler-stacks-checkbox = Журнал хабарламалары үшін стек трассировкасын іске қосу
+about-logging-menu =
+    .title = Қосымша опциялар
 
 ## Logging presets
 
@@ -45,6 +48,7 @@ about-logging-preset-media-playback-description = Медиа ойнату мәс
 about-logging-preset-webrtc-label = WebRTC
 about-logging-preset-webrtc-description = WebRTC қоңырауларын диагностикалау үшін журналдау модульдері
 about-logging-preset-webcodecs-label = WebCodecs
+about-logging-preset-ml-label = Машиналық оқыту
 about-logging-preset-webgpu-label = WebGPU
 about-logging-preset-webgpu-description = WebGPU мәселелерін диагностикалау үшін журналдау модульдері
 about-logging-preset-gfx-label = Графика

@@ -65,9 +65,6 @@ split-dismiss-button-manage-settings-option =
 split-dismiss-button-default-label =
     .title = Ugar n yiɣewwaren
 
-## Login Status Advisory Callout (points to the account icon)
-
-
 ## Bookmarks toolbar callout strings
 
 bookmarks-toolbar-callout-1-primary-button-label = Rnu tacreṭ n usebter
@@ -84,6 +81,15 @@ bookmarks-toolbar-callout-2b-secondary-button-label = Ala, tanemmirt
 perplexity-callout-secondary-label-1 = Zgel
 perplexity-callout-secondary-label-2 = Awi-t
 
+## Account Adoption Passwords callout strings
+
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Kcem
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-new-device-primary-label = Mtawi tura
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Sken izwal n waccaren deg ufeggag adisan
@@ -96,6 +102,11 @@ vertical-tabs-callout-2-cta-button = Ԑreḍ tura
 ## Sidebar Vertical Tabs Pinning Strings
 
 sidebar-pins-callout-cta-button = Rzi iccer
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-cta-1-button = Senṭeḍ iccer-a
+pin-tabs-callout-cta-2-button = Senṭeḍ iccer-a
 
 ## Sidebar Onboarding Strings
 

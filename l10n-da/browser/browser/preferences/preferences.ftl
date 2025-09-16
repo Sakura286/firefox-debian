@@ -4,9 +4,6 @@
 
 do-not-track-description = Send websteder signalet 'Spor mig ikke' ('Do not track') for at fortælle, at du ikke vil spores
 do-not-track-removal = Vi understøtter ikke længere "Spor mig ikke"-signalet
-do-not-track-description2 =
-    .label = Send websteder en "Spor mig ikke"-forespørgsel
-    .accesskey = d
 do-not-track-learn-more = Læs mere
 do-not-track-option-default-content-blocking-known =
     .label = Kun når { -brand-short-name } er indstillet til at blokere kendte sporings-teknologier
@@ -16,6 +13,8 @@ global-privacy-control-description =
     .label = Fortæl websteder, at de ikke skal sælge eller dele mine data
     .accesskey = s
 non-technical-privacy-header = Privatlivsindstillinger for websted
+non-technical-privacy-label =
+    .aria-label = { non-technical-privacy-header }
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -71,6 +70,8 @@ focus-search =
     .key = f
 close-button =
     .aria-label = Luk
+do-not-track-removal2 =
+    .label = Vi understøtter ikke længere "Spor mig ikke"-signalet
 
 ## Browser Restart Dialog
 
@@ -268,10 +269,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = Dine farvevalg tilsidesætter webstedets udseende. <a data-l10n-name="colors-link">Håndter farver</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = Dine farvevalg tilsidesætter webstedets udseende.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Håndter { -brand-short-name }-temaer i <a data-l10n-name="themes-link">Udvidelser og temaer</a>
@@ -675,7 +672,7 @@ home-prefs-sections-rows-option =
 
 search-bar-header = Søgefelt
 search-bar-hidden =
-    .label = Brug adressefeltet til søgning og navigation
+    .label = Brug adressefeltet til søgning og navigering
 search-bar-shown =
     .label = Tilføj søgefeltet til værktøjslinjen
 search-engine-default-header = Standard-søgetjeneste
@@ -901,7 +898,7 @@ sync-engine-payment-methods2 =
     .accesskey = e
 sync-engine-addons =
     .label = Tilføjelser
-    .tooltiptext = Tilføjelser og temaer til Firefox til computer
+    .tooltiptext = Udvidelser og temaer til Firefox til computer
     .accesskey = T
 sync-engine-settings =
     .label = Indstillinger
@@ -1272,8 +1269,28 @@ content-blocking-etp-standard-tcp-rollout-description = Komplet Cookiebeskyttels
 content-blocking-etp-standard-tcp-rollout-learn-more = Læs mere
 content-blocking-etp-standard-tcp-title = Inkluderer Komplet Cookiebeskyttelse - vores hidtil stærkeste privatlivs-beskyttelse
 content-blocking-warning-title = Vigtigt!
+content-blocking-and-isolating-etp-warning-description-3 = Denne indstilling kan medføre, at nogle websteder ikke viser indhold eller fungerer korrekt. Du kan tilføje undtagelser for websteder, som vi ved bliver påvirket af dine indstillinger. For at reducere risikoen for at websteder ikke fungerer korrekt, kan du tillade disse undtagelser for beskyttelse mod sporing. Hvis et websted ikke ser rigtigt ud, kan du slå beskyttelse mod sporing fra for webstedet. Dette indlæser alt indhold på webstedet - og du må meget gerne rapportere problemet, så vi kan løse det for andre brugere også.
+content-blocking-warning-title-2 = Nogle websteder fungerer muligvis ikke som de skal, når striks beskyttelse mod sporing er slået til
+# “Fix site issues” references the string content-blocking-exceptions-subheader
+content-blocking-and-isolating-etp-warning-description-4 = { -brand-short-name } anbefaler, at du bruger indstillingerne "Løs problemer med websted" for at reducere problemer med websteder, der ikke virker som de skal. Hvis et websted ikke virker som forventet, så prøv at slå beskyttelse mod sporing fra for webstedet for at indlæse alt indhold.
 content-blocking-and-isolating-etp-warning-description-2 = Denne indstilling kan medføre, at nogle websteder ikke viser indhold eller ikke fungerer som de skal. Hvis et websted ikke ser ud til at fungere korrekt, så prøv at slå beskyttelse mod sporing fra for webstedet for at indlæse alt indhold.
 content-blocking-warning-learn-how = Læs hvordan
+content-blocking-baseline-exceptions =
+    .label = Tillad at { -brand-short-name } automatisk anvender undtagelser, som er nødvendige for at undgå alvorlige problemer med indlæsning af websteder.
+content-blocking-baseline-exceptions-2 =
+    .label = Hjælper med at indlæse websteder og funktioner ved at ophæve blokeringen af vigtige elementer, der kan indeholde sporings-mekanismer. Kan løse de mest almindelige problemer.
+content-blocking-convenience-exceptions =
+    .label = Anvend også automatisk undtagelser, der kun er nødvendige for at løse mindre problemer og gøre ikke-essentielle funktioner tilgængelige.
+# This option to fix minor site issues must be used with the option to fix major site issues (string content-blocking-baseline-exceptions-2)
+content-blocking-convenience-exceptions-2 =
+    .label = Gendanner elementer som videoer i en artikel eller kommentar-sektioner ved at fjerne blokering af elementer, der kan indeholde sporings-mekanismer. Dette kan reducere problemer med websteder, men giver dårligere beskyttelse. Skal anvendes samme med rettelser, når det handler om store problemer.
+content-blocking-baseline-label = Løs store problemer med websted (anbefalet)
+content-blocking-convenience-label = Løs mindre problemer med websted
+content-blocking-exceptions-subheader = Løs problemer med websted
+content-blocking-baseline-uncheck-warning-dialog-title = Er du sikker på, at du vil slå løsninger af problemer fra?
+content-blocking-baseline-uncheck-warning-dialog-body = Denne indstilling løser de mest almindelige websteds-problemer. Hvis du slår den fra vil nogle websteder måske ikke fungere som de skal, og { -brand-short-name } kan ikke hjælpe med at fejlsøge problemerne.
+content-blocking-baseline-uncheck-warning-dialog-ok-button = Slå løsning af problemer fra
+content-blocking-baseline-uncheck-warning-dialog-cancel-button = Behold løsning af problemer slået til
 content-blocking-reload-description = Du skal genindlæse dine faneblade, før ændringerne slår igennem.
 content-blocking-reload-tabs-button =
     .label = Genindlæs alle faneblade
@@ -1326,6 +1343,14 @@ tracking-manage-exceptions =
 permissions-header = Tilladelser
 permissions-location = Position
 permissions-location-settings =
+    .label = Indstillinger…
+    .accesskey = I
+permissions-localhost = Enheds-apps og -tjenester
+permissions-localhost-settings =
+    .label = Indstillinger…
+    .accesskey = I
+permissions-local-network = Lokale netværks-enheder
+permissions-local-network-settings =
     .label = Indstillinger…
     .accesskey = I
 permissions-xr = Virtual reality
@@ -1421,8 +1446,6 @@ addon-recommendations-link = Læs mere
 # or builds with no Telemetry support available.
 collection-health-report-disabled = Data-rapportering er deaktiveret for denne build-konfiguration
 collection-backlogged-crash-reports-with-link = Tillad at { -brand-short-name } sender ophobede fejlrapporter på dine vegne <a data-l10n-name="crash-reports-link">Læs mere</a>
-    .accesskey = o
-collection-backlogged-crash-reports = Tillad at { -brand-short-name } sender ophobede fejlrapporter på dine vegne
     .accesskey = o
 privacy-segmentation-section-header = Nye funktioner, der forbedrer din browsing
 privacy-segmentation-section-description = Når vi tilbyder funktioner, der brugere dine data til at give dig en mere personlig oplevelse:

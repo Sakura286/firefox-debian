@@ -108,7 +108,7 @@ disabled-unsigned-heading =
     .value = 몇몇 부가 기능이 비활성화 됨
 disabled-unsigned-description = 다음 부가 기능은 { -brand-short-name }에서의 사용이 확인되지 않았습니다. <label data-l10n-name="find-addons">대체제를 검색</label>하거나 개발자가 확인을 받도록 요청할 수 있습니다.
 disabled-unsigned-learn-more = 사용자가 온라인에서 안전할 수 있게 노력하는 내용에 대해서 더 알아보세요.
-disabled-unsigned-devinfo = 부가 기능을 확인하는데 관심이 있는 개발자는 <label data-l10n-name="learn-more">메뉴얼</label>을 읽어보세요.
+disabled-unsigned-devinfo = 부가 기능을 확인하는 데 관심이 있는 개발자는 <label data-l10n-name="learn-more">메뉴얼</label>을 읽어보세요.
 plugin-deprecation-description = 빠진게 있습니까? 어떤 플러그인은 { -brand-short-name }에서 더 이상 지원하지 않습니다. <label data-l10n-name="learn-more">더 알아보기.</label>
 legacy-warning-show-legacy = 레거시 확장 기능 보기
 legacy-extensions =
@@ -462,7 +462,10 @@ available-updates-heading = 업데이트 있음
 recent-updates-heading = 최근 업데이트
 release-notes-loading = 로드 중…
 release-notes-error = 죄송합니다. 출시 정보를 로드하는 중에 오류가 발생했습니다.
+addon-permissions-heading = 권한
 addon-permissions-empty2 = 이 확장 기능은 권한이 필요하지 않습니다.
+addon-permissions-required-label = 필수 항목:
+addon-permissions-optional-label = 선택 항목:
 addon-permissions-empty = 이 확장 기능은 권한이 필요하지 않습니다.
 addon-permissions-required = 핵심 기능에 필요한 필수 권한:
 addon-permissions-optional = 추가 기능에 필요한 선택 권한:
@@ -521,8 +524,6 @@ details-notification-hard-blocked-other =
     .message = 이 부가 기능은 Mozilla 정책 위반으로 차단되어 비활성화되었습니다.
 details-notification-unsigned-link = 추가 정보
 details-notification-blocked = { $name }는 보안이나 안정성 문제로 인해 사용 중지됩니다.
-details-notification-blocked2 =
-    .message = { $name }는 보안이나 안정성 문제로 인해 사용 중지됩니다.
 details-notification-blocked-link2 = 상세 보기
 details-notification-soft-blocked-extension-disabled =
     .message = 이 확장 기능은 Mozilla 정책 위반으로 제한되어 비활성화되었습니다. 활성화할 수 있지만 위험할 수 있습니다.
@@ -535,8 +536,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = 상세 보기
 details-notification-blocked-link = 추가 정보
 details-notification-softblocked = { $name }는 보안이나 안정성 문제를 일으킬 수 있습니다.
-details-notification-softblocked2 =
-    .message = { $name }는 보안이나 안정성 문제를 일으킬 수 있습니다.
 details-notification-softblocked-link = 추가 정보
 details-notification-gmp-pending = { $name } 부가 기능이 곧 설치됩니다.
 details-notification-gmp-pending2 =
@@ -562,14 +561,18 @@ permissions-data-addon-button = 권한 및 데이터
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = { $extensionName } 확장 기능에서 사용됨
+addon-permissions-data-collection-heading = 데이터 수집
+addon-permissions-data-collection-empty = 개발자가 이 확장 기능은 데이터 수집이 필요하지 않다고 말합니다.
+addon-data-collection-provided = 확장 기능 개발자가 제공한 정보
+addon-data-collection-learnmore = 데이터 수집에 대해 더 알아보기
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 
 mlmodel-about-inference = { -brand-short-name }가 about:inference에 이것을 사용함
 mlmodel-link-preview = { -brand-short-name }는 사용자가 링크를 미리 볼 때 요점을 생성하기 위해 이것을 사용함
 mlmodel-pdfjs = { -brand-short-name }는 사용자가 PDF에 추가하는 이미지에 대한 대체 텍스트를 생성하기 위해 이것을 사용함
-mlmodel-smart-tab-topic-engine = { -brand-short-name }는 탭 그룹의 이름을 제안하는데 이것을 사용함
-mlmodel-smart-tab-embedding-engine = { -brand-short-name }는 탭 그룹에 탭을 제안하는데 이것을 사용함
+mlmodel-smart-tab-topic-engine = { -brand-short-name }는 탭 그룹의 이름을 제안하는 데 이것을 사용함
+mlmodel-smart-tab-embedding-engine = { -brand-short-name }는 탭 그룹에 탭을 제안하는 데 이것을 사용함
 # AI Model will be downloaded on the users device and used locally
 addon-category-mlmodel = 온디바이스 AI
 addon-category-mlmodel-title =

@@ -51,11 +51,20 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = { $provider } freegje
+genai-menu-open-generic =
+    .label = AI-chatbot iepenje
+# $provider (string) - name of the provider
+genai-menu-open-provider =
+    .label = { $provider } iepenje
 genai-menu-remove-generic =
     .label = AI-chatbot fuortsmite
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = { $provider } fuortsmite
+genai-menu-remove-sidebar =
+    .label = Fuortsmite út sydbalke
+genai-menu-new-badge = Nij
+genai-menu-summarize-page = Side gearfetsje
 genai-input-ask-generic =
     .placeholder = AI-chatbot freegje…
 # $provider (string) - name of the provider
@@ -80,6 +89,18 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Chatbot-fluchkeppeling ferstopje
+genai-menu-choose-chatbot =
+    .label = Kies in AI-chatbot
+genai-menu-ask-generic-2 =
+    .label = AI-chatbot freegje
+    .accesskey = h
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = { $provider } freegje
+    .accesskey = f
+genai-menu-no-provider-2 =
+    .label = In AI-chatbot freegje
+    .accesskey = c
 
 ## Chatbot header
 
@@ -103,6 +124,10 @@ genai-options-hide-shortcut =
     .label = Fluchkeppeling ferstopje by selektearjen fan tekst
 genai-options-about-chatbot =
     .label = Oer AI-chatbots yn { -brand-short-name }
+
+## Chatbot footer
+
+genai-page-button-summarize = Side gearfetsje
 
 ## Chatbot onboarding
 
@@ -138,6 +163,15 @@ genai-onboarding-select-primary = Begjinne mei chatte
 genai-chatbot-contextual-title = Brûk in AI-chatbot sûnder fan ljepblêd te wikseljen
 genai-chatbot-contextual-subtitle = Chat en sneup njonken inoar as jo in AI-chatbot tafoegje yn de sydbalke fan { -brand-short-name }.
 genai-chatbot-contextual-button = Kies in chatbot
+genai-chatbot-summarize-title = Nij! Siden yn ien klik gearfetsje
+genai-chatbot-summarize-button = Side gearfetsje
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-provider-subtitle = Klik mei de rjochtermûsknop op jo AI-chatbot yn de sydbalke en kies ‘Side gearfetsje’.
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-generic-subtitle = Klik mei de rjochtermûsknop op de glitterknop yn de sydbalke en kies ‘Side gearfetsje’. De earste kear kieze jo ek in AI-chatbot.
+# “Summarize page” should be consistent with the translation for the string genai-page-button-summarize
+genai-chatbot-summarize-footer-provider-subtitle = Iepenje jo AI-chatbot yn de sydbalke en kies ûnderoan ‘Side gearfetsje’.
+genai-chatbot-summarize-footer-generic-subtitle = Foegje in AI-chatbot ta oan de  { -brand-short-name }-sydbalke om fluch siden gear te fetsjen.
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.

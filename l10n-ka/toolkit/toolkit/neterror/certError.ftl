@@ -21,9 +21,6 @@ cert-error-trust-symantec = სერტიფიკატები, რომ�
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-trust-certificate-transparency = { -brand-short-name } არ ენდობა { $hostname }-ს, რადგანაც ვერ ადასტურებს, რომ აკმაყოფილებს საჯარო სერტიფიკატის გამჭვირვალობის მოთხოვნებს.
-# Variables:
-#   $hostname (string) - Hostname of the website with cert error.
-cert-error-revoked = ვებსაიტები საკუთარ ნამდვილობას სერტიფიკატებით ადასტურებენ. { -brand-short-name } მიიჩნევს, რომ არასანდოა { $hostname }, რადგან იყენებს სერტიფიკატს, რომელიც გაუქმებულია.
 cert-error-untrusted-default = სერტიფიკატის წყარო სანდო არაა.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -167,6 +164,7 @@ redirectLoop-title = გვერდი არამართებულად 
 unknownSocketType-title = გაუთვალისწინებელი პასუხი სერვერიდან
 nssFailure2-title = უსაფრთხო დაკავშირება ვერ მოხერხდა
 csp-xfo-error-title = { -brand-short-name } ვერ ხსნის ამ გვერდს
+corruptedContentErrorv2-title = დაზიანებული შიგთავსის შეცდომა
 corruptedContentError-title = დაზიანებული შიგთავსის შეცდომა
 sslv3Used-title = უსაფრთხო კავშირი ვერ ხერხდება
 inadequateSecurityError-title = კავშირი დაუცველია

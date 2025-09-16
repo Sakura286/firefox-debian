@@ -21,9 +21,6 @@ cert-error-trust-symantec = Certifikati koje izdaju GeoTrust, RapidSSL, Symantec
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-trust-certificate-transparency = { -brand-short-name } ne vjeruje računalu { $hostname } jer nije mogao dokazati da ispunjava zahtjeve transparentnosti javnih certifikata.
-# Variables:
-#   $hostname (string) - Hostname of the website with cert error.
-cert-error-revoked = Web stranice dokazuju svoj identitet putem certifikata. { -brand-short-name } ne vjeruje računalu { $hostname } jer koristi certifikat koji je opozvan.
 cert-error-untrusted-default = Certifikat ne dolazi iz pouzdanog izvora.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -98,10 +95,6 @@ fp-learn-more-about-secure-connection-failures = Saznaj više o kvarovima sigurn
 fp-learn-more-about-cert-issues = Saznaj više o ovim vrstama problema sa certifikatima
 fp-learn-more-about-time-related-errors = Saznaj više o rješavanju grešaka u vezi s vremenom
 
-## Variables:
-##   $hostname (string) - Hostname of the website with cert error.
-
-
 ## Messages used for certificate error titles
 
 connectionFailure-title = Povezivanje nije moguće
@@ -115,7 +108,7 @@ dns-not-found-native-fallback-title2 = Mogući sigurnosni rizik pri pretraživan
 fileNotFound-title = Datoteka nije pronađena
 fileAccessDenied-title = Pristup datoteci je odbijen
 generic-title = Ups.
-captivePortal-title = Prijava na mrežu
+captivePortal-title = Prijavi se na mrežu
 # "Hmm" is a sound made when considering or puzzling over something.
 # You don't have to include it in your translation if your language does not have a written word like this.
 malformedURI-title = Hmm. Ta adresa ne izgleda dobro.

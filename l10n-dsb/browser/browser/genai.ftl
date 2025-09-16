@@ -51,11 +51,20 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = { $provider } se pšašaś
+genai-menu-open-generic =
+    .label = Chatbot KI wócyniś
+# $provider (string) - name of the provider
+genai-menu-open-provider =
+    .label = { $provider } wócyniś
 genai-menu-remove-generic =
     .label = Chatbot KI wótwónoźeś
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = { $provider } wótwónoźeś
+genai-menu-remove-sidebar =
+    .label = Z bocnice wótwónoźeś
+genai-menu-new-badge = Nowy
+genai-menu-summarize-page = Bok zespominaś
 genai-input-ask-generic =
     .placeholder = Pšašajśo se AI chatbot
 # $provider (string) - name of the provider
@@ -86,6 +95,18 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Tastowu skrotconku chatowego bota schowaś
+genai-menu-choose-chatbot =
+    .label = Wubjeŕśo chatbot KI
+genai-menu-ask-generic-2 =
+    .label = Chatbot KI se pšašaś
+    .accesskey = K
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = { $provider } se pšašaś
+    .accesskey = a
+genai-menu-no-provider-2 =
+    .label = Chatbot KI se pšašaś
+    .accesskey = C
 
 ## Chatbot header
 
@@ -109,6 +130,15 @@ genai-options-hide-shortcut =
     .label = Tastowu skrotconku schowaś, gaž se tekst wuběra
 genai-options-about-chatbot =
     .label = Wó chatowych botach w { -brand-short-name }
+
+## Chatbot message
+
+genai-page-warning =
+    .message = Dokulaž bok jo dłujki, jo to źělne zespominanje.
+
+## Chatbot footer
+
+genai-page-button-summarize = Bok zespominaś
 
 ## Chatbot onboarding
 
@@ -144,6 +174,15 @@ genai-onboarding-select-primary = Chattowaś zachopiś
 genai-chatbot-contextual-title = Wužywajśo chatbot KI bźez togo, aby rejtariki pśešaltował
 genai-chatbot-contextual-subtitle = Chattujśo a pśeglědujśo bok pó boku, gaž chatbox KI w bocnicy { -brand-short-name } pśidawaśo.
 genai-chatbot-contextual-button = Wubjeŕśo chatbot
+genai-chatbot-summarize-title = Nowy! Zespominajśo boki z jadnym kliknjenim
+genai-chatbot-summarize-button = Bok zespominaś
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-provider-subtitle = Klikniśo z pšaweju tastu na swój chatbot KI w bocnicy a wubjeŕśo „Bok zespominaś“.
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-generic-subtitle = Klikniśo z pšaweju tastu na tłocašk błyskanja w bocnicy a wubjeŕśo „Bok zespominaś“. Prědny raz teke chatbot KI wuběraśo.
+# “Summarize page” should be consistent with the translation for the string genai-page-button-summarize
+genai-chatbot-summarize-footer-provider-subtitle = Wócyńśo swój chatbot KI w bocnicy a wubjeŕśo dołojce „Bok zespominaś“.
+genai-chatbot-summarize-footer-generic-subtitle = Pśidajśo bocnicy { -brand-short-name } chatbot KI, aby malsnje boki zespominał.
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -191,3 +230,44 @@ link-preview-reading-time =
         [few] { $range } minuty cytańskego casa
        *[other] { $range } minutow cytańskego casa
     }
+# Error message displayed when a link preview cannot be generated
+link-preview-error-message = Njamóžomy pśeglěd za toś ten wótkaz pokazaś
+# Text for the link to visit the original URL when in error state
+link-preview-visit-link = K wótkazoju se woglědaś
+# Error message when we can't generate key points (summary highlights or main ideas of page content) for a page
+link-preview-generation-error-missing-data = Njamóžomy klucowe dypki za toś ten webbok generěrowaś.
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = Něco njejo se raźiło.
+# Text for the retry link when generation fails
+link-preview-generation-retry = Hyšći raz wopytaś
+# Button that opens the Link Preview settings
+link-preview-settings-button =
+    .title = Nastajenja pśeglěda wótkaza
+link-preview-settings-enable =
+    .label = Pśeglědy wótkazow zmóžniś
+    .description = Pokažćo titel boka, wopisanje a wěcej, gaž zwězanje wužywaśo abo na wótkaz klikaśo.
+link-preview-settings-key-points =
+    .label = KI dowóliś, zachopjeńk boka cytaś a klucowe dypki generěrowaś
+link-preview-settings-long-press =
+    .label = Zwězanje: Klikniśo a źaržćo wótkaz za 1 sekundu (dłujke tłocenje)
+# Title that appears when user is shown the opt-in flow for link previews
+link-preview-optin-title = Z KI wěcej pokazaś?
+# Message that appears when user is shown the opt-in flow for link previews
+link-preview-optin-message = { -brand-short-name } KI wužywa, aby zachopjeńk boka cytał a někotare klucowe dypki generěrował. Aby se waša priwatnosć priorizěrowała, se to na wašom rěźe stawa.
+# Onboarding card title for long press
+link-preview-onboarding-title-long-press = Nowy: Klikniśo a źaržćo wótkaz za pśeglěd
+# Onboarding card description for long press
+link-preview-onboarding-description-long-press = Pokažćo krotke wopisanje, cytański cas a wěcej, aby rozsuźił, lěc se wupłaśijo, wótkaz wócyniś. Stoj teke z pšawym kliknjenim k dispoziciji.
+# Header for the key points section
+link-preview-key-points-header = Klucowe dypki
+# Disclaimer for AI-generated key points
+link-preview-key-points-disclaimer = Klucowe dypki se pśez KI generěruju a mógu zmólki měś.
+# Progress message for the first-time setup
+# $progress (number) - The percentage value 1-100 indicating the progress of the setup.
+link-preview-setup = Zachopna konfiguracija • <strong>{ $progress }%</strong>
+# Message indicating faster performance after initial setup
+link-preview-setup-faster-next-time = Buźośo klucowe dypki pśiducy raz malsnjej wiźeś.
+# Onboarding card See a preview button
+link-preview-onboarding-button = Pśeglěd pokazaś
+# Onboarding card Close button
+link-preview-onboarding-close = Zacyniś

@@ -104,6 +104,34 @@ perplexity-callout-primary-label = Opýtajte sa Perplexity
 perplexity-callout-secondary-label-1 = Zavrieť
 perplexity-callout-secondary-label-2 = Rozumiem
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Heslo uložené. Poďme ho zálohovať.
+fxa-adoption-passwords-subtitle = Chráňte svoje heslá synchronizáciou so zariadeniami pomocou šifrovania.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Zaregistrovať sa
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = Nestraťte všetko, čo ste si uložili, keď prejdete na Windows 11.
+windows-10-eos-sync-urgency-subtitle-1 = Synchronizujte teraz, aby vaše záložky, heslá a nastavenia { -brand-short-name(case: "gen") } zostali v bezpečí a aby sa dali jednoducho obnoviť.
+windows-10-eos-sync-urgency-title-2 = Lúčite sa s Windowsom 10? Chráňte svoje dáta pri prechode.
+windows-10-eos-sync-urgency-subtitle-2 = Aj keď { -brand-short-name } nepoužívate denne, synchronizujte ho, aby boli záložky a heslá v bezpečí a dostupné.
+windows-10-eos-sync-new-device-title-1 = Neriskujte, že budete musieť začať odznova na ďalšom zariadení.
+windows-10-eos-sync-new-device-subtitle-1 = Synchronizujte si záložky, heslá a preferované nastavenia { -brand-short-name(case: "gen") } a vezmite ich so sebou pri prechode.
+windows-10-eos-sync-new-device-title-2 = Prechádzate na nové zariadenie? Nestraťte to dôležité.
+windows-10-eos-sync-new-device-subtitle-2 = Bez ohľadu na to, ako často používate { -brand-short-name }, synchronizácia chráni vaše záložky, heslá a nastavenia.
+windows-10-eos-sync-new-device-primary-label = Synchronizovať
+windows-10-eos-sync-general-title-1 = Chráňte si { -brand-short-name }, ktorý ste si prispôsobili pre seba.
+windows-10-eos-sync-general-subtitle-1 = Zálohujte a synchronizujte svoje heslá, záložky, nastavenia a ďalšie údaje, aby ste si zachovali to, na čom vám záleží.
+windows-10-eos-sync-general-title-2 = Teraz je vhodný čas na zálohovanie hesiel a záložiek.
+windows-10-eos-sync-general-subtitle-2 = Synchronizujte teraz, aby ste ochránili veci, na ktorých vám záleží vo { -brand-short-name(case: "loc") } – a získajte ich späť kdekoľvek a kedykoľvek.
+windows-10-eos-sync-tour-title-1 = Príliš veľa kariet? Urobte si poriadok pomocou skupín kariet.
+windows-10-eos-sync-tour-subtitle-1 = Potiahnutím jednej karty na druhú vytvoríte skupinu a udržíte veci usporiadané.
+windows-10-eos-sync-tour-title-2 = Urobte si poriadok pre Windows 11.
+windows-10-eos-sync-tour-subtitle-2 = Synchronizujte si záložky, heslá a nastavenia, aby ste si ich pred prechodom zálohovali.
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Zobrazovať názvy kariet na bočnom paneli
@@ -124,6 +152,17 @@ vertical-tabs-callout-2-subtitle = Toto rozloženie uľahčuje rýchle skenovani
 sidebar-pins-callout-title = Strácate prehľad o svojich dôležitých kartách?
 sidebar-pins-callout-subtitle = Skúste ich pripnúť, vďaka čomu budú na začiatku zoznamu kariet. Kliknite pravým tlačidlom myši na kartu, ktorú chcete pripnúť, a potom vyberte položku Pripnúť kartu.
 sidebar-pins-callout-cta-button = Pripnúť kartu
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Majte dôležité karty na dosah ruky
+pin-tabs-callout-1-subtitle = Ak chcete pripnúť ľubovoľnú kartu, potiahnite ju na začiatok panela kariet. Alebo kliknite pravým tlačidlom myši a vyberte možnosť Pripnúť kartu.
+pin-tabs-callout-cta-1-button = Pripnúť túto kartu
+pin-tabs-callout-2-title = Pripnite si najčastejšie navštevované karty
+pin-tabs-callout-2-subtitle = Ak chcete pripnúť ľubovoľnú kartu, potiahnite ju na začiatok panela kariet. Alebo kliknite pravým tlačidlom myši a vyberte možnosť Pripnúť kartu.
+pin-tabs-callout-cta-2-button = Pripnúť túto kartu
+pin-tabs-callout-3-title = Majte dôležité stránky na dosah ruky
+pin-tabs-callout-4-title = Pripnite si stránky, ktoré navštevujete najčastejšie
 
 ## Sidebar Onboarding Strings
 

@@ -21,9 +21,6 @@ cert-error-trust-symantec = GeoTrust, RapidSSL, Symantec, Thawte eta VeriSign-ek
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-trust-certificate-transparency = { -brand-short-name } ez da { $hostname } ostalariaz fidatzen ezin duelako frogatu ziurtagiri publikoen gardentasun-eskakizunak betetzen dituela.
-# Variables:
-#   $hostname (string) - Hostname of the website with cert error.
-cert-error-revoked = Webguneek ziurtagirien bidez frogatzen duten euren identitatea. { -brand-short-name } ez da { $hostname } ostalariaz fio baliogabetua izan den ziurtagiri bat darabilelako.
 cert-error-untrusted-default = Ziurtagiria ez dator jatorri fidagarri batetatik.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -117,6 +114,22 @@ fp-learn-more-about-time-related-errors = Denborarekin erlazionatutako erroreen 
 ## Variables:
 ##   $hostname (string) - Hostname of the website with cert error.
 
+cert-error-revoked-certificate = { -brand-short-name }(e)k gune hau bisitatzea blokeatu du { $hostname } ostalariko ziurtagiria baliogabetu egin delako eta ez delako gehiago fidatzeko modukoa.
+cert-error-bad-signature = { -brand-short-name }(e)k gune hau bisitatzea blokeatu du { $hostname } ostalariko ziurtagiriak hornitzen duen sinadura ez delako baliozkoa.
+cert-error-key-pinning-failure = { -brand-short-name }(e)k gune hau bisitatzea blokeatu du { $hostname } ostalariko ziurtagiriak esperotakoa ez den gako publikoa darabilelako.
+cert-error-bad-der = { -brand-short-name }(e)k gune hau bisitatzea blokeatu du { $hostname } ostalariko ziurtagiria ez dagoelako ondo kodetuta.
+cert-error-cert-not-in-name-space = { -brand-short-name }(e)k gune hau bisitatzea blokeatu du { $hostname } ostalariko ziurtagiriak ez dituelako jaulkitzailearen izenen murriztapenak jarraitzen.
+cert-error-inadequate-cert-type = { -brand-short-name }(e)k gune hau bisitatzea blokeatu du { $hostname } ostalariko ziurtagiria ez delako onartzen web zerbitzari batean erabiltzeko.
+cert-error-path-len-constraint-invalid = { -brand-short-name }(e)k gune hau bisitatzea blokeatu du { $hostname } ostalariko ziurtagiriak erro ziurtagirirako bidean tarteko ziurtagiri gehiegi dituelako.
+cert-error-invalid-key = { -brand-short-name }(e)k gune hau bisitatzea blokeatu du { $hostname } ostalariko ziurtagiriak baliozkoa ez den gako bat duelako. Ziurrenik txikiegia da segurua izateko.
+cert-error-unknown-critical-extension = { -brand-short-name }(e)k gune hau bisitatzea blokeatu du { $hostname } ostalariko ziurtagiriak onartzen ez den hedapen kritiko bat duelako.
+cert-error-extension-value-invalid = { -brand-short-name }(e)k gune hau bisitatzea blokeatu du { $hostname } ostalariko ziurtagiriak hedapen baliogabe bat duelako.
+cert-error-untrusted-issuer = { -brand-short-name }(e)k gune hau bisitatzea blokeatu du { $hostname } ostalariko ziurtagiria gehiago fidatzekoa ez den ziurtagiri-autoritate batek jaulki duelako.
+cert-error-untrusted-cert = { -brand-short-name }(e)k gune hau bisitatzea blokeatu du { $hostname } ostalariko ziurtagiria ez fidatzeko gisa markatuta dagoelako.
+cert-error-invalid-integer-encoding = { -brand-short-name }(e)k gune hau bisitatzea blokeatu du { $hostname } ostalariko ziurtagiriak osoko zenbaki baten kodetze baliogabea duelako. Ohiko arrazoien barne daude serie-zenbaki negatiboak, RSA modulu negatiboak eta gehiago behar ez diren kodeketak.
+cert-error-unsupported-keyalg = { -brand-short-name }(e)k gune hau bisitatzea blokeatu du { $hostname } ostalariko ziurtagiriak onartzen ez den gako mota bat duelako.
+cert-error-issuer-no-longer-trusted = { -brand-short-name }(e)k gune hau bisitatzea blokeatu du { $hostname } ostalariko ziurtagiria jaulki duen ziurtagiri-autoritatea ez delako fidatzeko modukoa.
+cert-error-signature-algorithm-mismatch = { -brand-short-name }(e)k gune hau bisitatzea blokeatu du { $hostname } ostalariko ziurtagiriaren sinadura-algoritmoa ez datorrelako bat bere sinadura-algoritmoaren eremuarekin.
 
 ## Messages used for certificate error titles
 
@@ -151,6 +164,7 @@ redirectLoop-title = Orriak ez du birbideraketa ondo egiten
 unknownSocketType-title = Zerbitzariaren erantzuna ez zen espero
 nssFailure2-title = Konexio seguruak huts egin du
 csp-xfo-error-title = { -brand-short-name }(e)k ezin du orri hau ireki
+corruptedContentErrorv2-title = Hondatutako edukien errorea
 corruptedContentError-title = Hondatutako edukien errorea
 sslv3Used-title = Ezin da modu seguruan konektatu
 inadequateSecurityError-title = Zure konexioa ez da segurua

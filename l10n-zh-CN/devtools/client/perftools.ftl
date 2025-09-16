@@ -142,6 +142,8 @@ perftools-presets-graphics-label = 图形
 perftools-presets-graphics-description = 排查 { -brand-shorter-name } 图形（显卡、显示）Bug 时使用。
 perftools-presets-media-label = 媒体
 perftools-presets-media-description2 = 排查 { -brand-shorter-name } 音视频 Bug 时使用。
+perftools-presets-ml-label = 机器学习
+perftools-presets-ml-description2 = 排查 { -brand-shorter-name } 机器学习 Bug 时使用。
 perftools-presets-networking-label = 网络
 perftools-presets-networking-description = 排查 { -brand-shorter-name } 网络 Bug 时使用。
 # "Power" is used in the sense of energy (electricity used by the computer).
@@ -150,6 +152,3 @@ perftools-presets-power-description = 排查 { -brand-shorter-name } 功耗 Bug 
 perftools-presets-debug-label = 调试
 perftools-presets-debug-description = 在 { -brand-shorter-name } 中调试时使用。开销较高，请勿用于性能用途，仅应用于了解浏览器行为。
 perftools-presets-custom-label = 自定义
-
-##
-

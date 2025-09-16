@@ -21,9 +21,6 @@ cert-error-trust-symantec = Dëshmitë e lëshuara nga GeoTrust, RapidSSL, Syman
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-trust-certificate-transparency = { -brand-short-name } s’i zë besë { $hostname }, ngaqë s’provoi dot se plotëson domosdoshmëri transparence dëshmish.
-# Variables:
-#   $hostname (string) - Hostname of the website with cert error.
-cert-error-revoked = Sajtet e dëshmojnë identitetin e tyre përmes dëshmish. { -brand-short-name }-i nuk i zë besë { $hostname }, ngaqë përdor një dëshmi që është shfuqizuar.
 cert-error-untrusted-default = Dëshmia nuk vjen nga një burim i besuar.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -113,10 +110,6 @@ fp-datetime = { DATETIME($datetime, month: "short", year: "numeric", day: "numer
 fp-learn-more-about-secure-connection-failures = Mësoni më tepër rreth dështimesh lidhjeje të siguruar
 fp-learn-more-about-cert-issues = Mësoni më tepër rreth këtyre llojesh problemesh dëshmish
 fp-learn-more-about-time-related-errors = Mësoni më tepër rreth diagnostikimit dhe zgjidhjes së gabimeve që lidhjen me kohën
-
-## Variables:
-##   $hostname (string) - Hostname of the website with cert error.
-
 
 ## Messages used for certificate error titles
 

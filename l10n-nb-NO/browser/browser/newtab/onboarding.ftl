@@ -55,9 +55,6 @@ mr1-onboarding-import-primary-button-label-attribution = Importer fra { $previou
 mr1-onboarding-theme-header = Gjør den til din egen
 mr1-onboarding-theme-subtitle = Tilpass { -brand-short-name } med et tema.
 mr1-onboarding-theme-secondary-button-label = Ikke nå
-newtab-wallpaper-onboarding-title = Prøv en fargeklatt
-newtab-wallpaper-onboarding-subtitle = Velg et bakgrunnsbilde for å gi Ny fane-siden et friskt utseende.
-newtab-wallpaper-onboarding-primary-button-label = Velg bakgrunnsbilde
 # System theme uses operating system color settings
 mr1-onboarding-theme-label-system = Systemtema
 mr1-onboarding-theme-label-light = Lyst
@@ -362,6 +359,7 @@ onboarding-gratitude-security-and-privacy-title = { -brand-short-name } passer p
 onboarding-gratitude-security-and-privacy-subtitle = Takk for at du bruker { -brand-short-name }, støttet av Mozilla Foundation. Med din støtte jobber vi for å gjøre internett tryggere og mer tilgjengelig for alle.
 # Sign up or Sign in screen
 onboarding-sign-up-title = Synkroniser dine data på tvers av enheter
+onboarding-sign-up-description = Registrer en konto, så lagres all viktig informasjon — passord, bokmerker og mer — sikkert og er tilgjengelig når du logger deg på en hvilken som helst enhet.
 onboarding-sign-up-button = Registrer deg eller logg inn
 onboarding-sign-up-secondary-button = Begynn å surfe
 
@@ -392,6 +390,8 @@ onboarding-new-tabs-title = Fortell oss hvor du vil ha fanene dine
 onboarding-new-tabs-subtitle = Slå den opp når du vil i sidestolpeinnstillingene.
 # Setup screen for vertical tabs - too many tabs variation
 onboarding-many-tabs-title = Dine faner, på din måte
+# Setup screen for vertical tabs - subtitle for too many tabs variation
+onboarding-many-tabs-subtitle = Har du mange faner åpne? Prøv fanene på siden for en mer strømlinjeformet visning. Eller hold på det klassiske med faner øverst. Bytt når som helst.
 # Setup screen for vertical tabs - focused variation
 onboarding-focused-tabs-title = Velg faneoppsett
 # Setup screen for vertical tabs - subtitle for focused variation
@@ -411,11 +411,29 @@ onboarding-existing-vertical-tabs-label = Prøv vertikale faner
 onboarding-flair-text = Nyhet!
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
 onboarding-existing-horizontal-tabs-label = Behold horisontale faner
+# Tooltip displayed on hover for vertical tabs image
+onboarding-vertical-tabs-tooltip =
+    .title = Et nettleservindu som viser faner langs siden av skjermen som en del av { -brand-shorter-name }-sidestolpen.
+# Description for vertical tabs image
+onboarding-vertical-tabs-description =
+    .aria-description = Et nettleservindu som viser faner langs siden av skjermen som en del av { -brand-shorter-name }-sidestolpen.
+# Tooltip displayed on hover for horizontal tabs image
+onboarding-horizontal-tabs-tooltip =
+    .title = Et nettleservindu som viser faner øverst.
+# Description for horizontal tabs image
+onboarding-horizontal-tabs-description =
+    .aria-description = Et nettleservindu som viser faner øverst.
+# Additional setup card for setting up aichatbot in the sidebar
+onboarding-genai-sidebar-title = Prøv en AI-chatbot i sidestolpen
+# Setup card for setting up AI chatbot in the sidebar; "Providers" refers to AI chatbot providers (e.g. OpenAI, etc). "Switch anytime" refers to allowing the user to switch to a different chatbot.
+onboarding-genai-sidebar-subtitle = Oppsummer innhold på nettet, ha en idédugnad, lag utkast til meldinger — alt mens du surfer. Velg mellom flere leverandører. Bytt når som helst. <a data-l10n-name="learn-more">Les mer</a>
 onboarding-genai-sidebar-primary-button = Velg en samtalerobot
 onboarding-genai-sidebar-secondary-button = Begynn å surfe
 
 ## New user onboarding checklist
 
+onboarding-checklist-title = Fullfør oppsettet av { -brand-short-name }
+onboarding-checklist-subtitle = Fullfør disse trinnene for å få mest mulig ut av nettleseropplevelsen din.
 onboarding-checklist-set-default = Gjør { -brand-short-name } til standardnettleser
 onboarding-checklist-pin = Fest { -brand-short-name } til oppgavelinjen
 onboarding-checklist-import = Importer fra tidligere nettleser
@@ -426,10 +444,16 @@ onboarding-checklist-sign-up = Registrer deg eller logg inn på kontoen din
 
 tab-groups-onboarding-feature-callout-title = Prøv fanegrupper for mindre rot, mer fokus
 tab-groups-onboarding-feature-callout-subtitle = Organiser fanene dine ved å dra én fane oppå en annen for å opprette den første gruppen.
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-create-group-title-3 = Finn fanegruppene dine når som helst i List opp alle faner-menyen.
 tab-groups-onboarding-create-group-title-2 = Finn fanegruppene dine her når som helst.
 tab-groups-onboarding-create-group-no-alltabs-button-title = Finn gruppene dine ved å søke etter dem i adresselinjen.
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-saved-groups-title-3 = Når du lukker en fanegruppe, kan du når som helst åpne den på nytt fra List opp alle faner-menyen.
 tab-groups-onboarding-saved-groups-title-2 = Når du lukker en fanegruppe, kan du åpne den på nytt her når som helst.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Finn dine lukkede grupper ved å søke etter dem i adressefeltet.
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-session-restore-title-2 = Åpne fanegruppene dine på nytt fra List opp alle faner-menyen når som helst.
 tab-groups-onboarding-session-restore-title = Gjenåpne fanegruppene dine her når som helst.
 tab-groups-onboarding-dismiss = OK
 

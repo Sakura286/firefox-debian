@@ -4,9 +4,6 @@
 
 do-not-track-description = Enviar um sinal de “Não Monitorizar” para os sites da Internet com a indicação que não deseja ser monitorizado
 do-not-track-removal = Nós já não suportamos o sinal “Do Not Track”
-do-not-track-description2 =
-    .label = Enviar aos sites um pedido de “Não monitorizar”
-    .accesskey = d
 do-not-track-learn-more = Saber mais
 do-not-track-option-default-content-blocking-known =
     .label = Apenas quando o { -brand-short-name } está definido para bloquear os rastreadores conhecidos
@@ -268,10 +265,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = As suas seleções de cores estão a substituir o aspeto do website. <a data-l10n-name="colors-link">Gerir cores</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = As suas seleções de cores estão a substituir o aspeto do website.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Gerir temas do { -brand-short-name } em <a data-l10n-name="themes-link">Extensões e Temas</a>
@@ -1272,8 +1265,13 @@ content-blocking-etp-standard-tcp-rollout-description = A Proteção total de co
 content-blocking-etp-standard-tcp-rollout-learn-more = Saber mais
 content-blocking-etp-standard-tcp-title = Inclui a Proteção Total de Cookies, a nossa funcionalidade de privacidade mais poderosa de sempre
 content-blocking-warning-title = Atenção!
+content-blocking-and-isolating-etp-warning-description-3 = Esta definição pode fazer com que alguns sites Web não apresentem o conteúdo corretamente ou não funcionem bem. Fornecemos exceções opcionais para os sites Web que nós sabemos que podem ser afetados pela sua configuração. Para reduzir a probabilidade de ter sites Web com problemas, permita estas exceções de rastreadores. Se um site parecer ter problemas, poderá desativar a proteção de rastreamento para que esse site carregue todo o conteúdo e reporte o problema para que nós possamos ajudar a corrigir o mesmo para todos.
 content-blocking-and-isolating-etp-warning-description-2 = Esta definição pode fazer com que alguns sites não mostrem o conteúdo ou que não funcionem corretamente. Se um site parecer com problemas, pode querer desativar a proteção contra a monitorização para esse site para carregar todo o conteúdo.
 content-blocking-warning-learn-how = Saiba como
+content-blocking-baseline-exceptions =
+    .label = Permitir que o { -brand-short-name } aplique as exceções necessárias automaticamente para evitar falhas importantes no site Web.
+content-blocking-convenience-exceptions =
+    .label = Aplicar também automaticamente as exceções que são apenas necessárias para corrigir problemas menores e disponibilizar funcionalidades de conveniência.
 content-blocking-reload-description = Irá precisar de recarregar os seus separadores para aplicar estas alterações.
 content-blocking-reload-tabs-button =
     .label = Recarregar todos os separadores
@@ -1421,8 +1419,6 @@ addon-recommendations-link = Saber mais
 # or builds with no Telemetry support available.
 collection-health-report-disabled = A comunicação de dados está desativada para esta configuração da compilação
 collection-backlogged-crash-reports-with-link = Permitir que o { -brand-short-name } envie relatórios de falhas acumuladas em seu nome. <a data-l10n-name="crash-reports-link">Saber mais</a>
-    .accesskey = f
-collection-backlogged-crash-reports = Permitir que o { -brand-short-name } envie relatórios de falhas acumuladas em seu nome.
     .accesskey = f
 privacy-segmentation-section-header = Novas funcionalidades que melhoram a sua navegação
 privacy-segmentation-section-description = Quando oferecemos funcionalidades que utilizam os seus dados para fornecer uma experiência mais pessoal:

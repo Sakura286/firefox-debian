@@ -54,6 +54,10 @@ neterror-dns-not-found-hint-header = <strong>Om du har skrive inn rett adresse, 
 neterror-dns-not-found-hint-try-again = Prøv på nytt seinare
 neterror-dns-not-found-hint-check-network = Kontrollere nettverkstilkoplinga di
 neterror-dns-not-found-hint-firewall = Kontrollere at { -brand-short-name } har løyve til å kople til nettet (du kan vere tilkopla, men bak ein brannvegg)
+neterror-dns-not-found-offline-hint-header = <strong>Kva kan du gjere med det?</strong>
+neterror-dns-not-found-offline-hint-different-device = Prøv å kople til på ei anna eining.
+neterror-dns-not-found-offline-hint-modem = Sjekk modemet eller ruteren din.
+neterror-dns-not-found-offline-hint-reconnect = Kople frå og kople til Wi-Fi på nytt.
 
 ## TRR-only specific messages
 ## Variables:
@@ -77,7 +81,6 @@ neterror-dns-not-found-trr-unknown-problem = Uventa problem.
 ##   $trrDomain (String) - Hostname of the DNS over HTTPS server that is currently in use.
 
 neterror-dns-not-found-native-fallback-reason = { -brand-short-name } kan ikkje beskytte førespurnaden din om adressa til denne nettstaden, gjennom den pålitelege DNS-løysaren vår. Årsak:
-neterror-dns-not-found-native-fallback-reason2 = { -brand-short-name } kan ikkje beskytte førespurnaden din om adressa til denne nettstaden gjennom vår sikre DNS-leverandør. Årsak:
 neterror-dns-not-found-native-fallback-heuristic = DNS-over-HTTPS er deaktivert på nettverket ditt.
 neterror-dns-not-found-native-fallback-not-confirmed2 = { -brand-short-name } klarte ikkje å kople til { $trrDomain }.
 

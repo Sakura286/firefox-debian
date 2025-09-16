@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = Чат-бот ШІ
-menu-view-review-checker =
-    .label = Праверка водгукаў
 menu-view-contextual-password-manager =
     .label = Паролі
 sidebar-options-menu-button =
@@ -70,6 +68,7 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Разгарнуць бакавую панэль пры навядзенні
+sidebar-manage-extensions = Кіраваць пашырэннямі
 
 ## Labels for sidebar context menu items
 
@@ -103,6 +102,10 @@ sidebar-context-menu-customize-sidebar =
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Закрыць картку на { $deviceName }
+sidebar-context-menu-remove-extension2 =
+    .label = Выдаліць з { -brand-short-name }
+sidebar-context-menu-unpin-extension =
+    .label = Выдаліць з бакавой панэлі
 
 ## Labels for sidebar history context menu items
 
@@ -125,10 +128,10 @@ sidebar-menu-bookmarks-label =
     .label = Закладкі
 sidebar-menu-customize-label =
     .label = Уладкаванне бакавой панэлі
-sidebar-menu-review-checker-label =
-    .label = Праверка водгукаў
 sidebar-menu-contextual-password-manager-label =
     .label = Паролі
+sidebar-menu-more-tools-label =
+    .label = Іншыя інструменты
 
 ## Tooltips for sidebar menu items.
 
@@ -212,3 +215,7 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .tooltiptext = Схаваць бакавую панэль ({ $shortcut })
     .label = Бакавыя панэлі
+# Promotional message displayed in the expanded sidebar state for Vertical Tabs
+# users who do not have any pinned tabs. Indicates that they can drop tabs in
+# this area to pin them.
+sidebar-pins-promo-text = Перацягніце важныя карткі сюды, каб трымаць іх пад рукой

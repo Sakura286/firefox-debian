@@ -104,6 +104,34 @@ perplexity-callout-primary-label = Vraag het Perplexity
 perplexity-callout-secondary-label-1 = Sluiten
 perplexity-callout-secondary-label-2 = Begrepen
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Wachtwoord opgeslagen. Laten we een back-up maken.
+fxa-adoption-passwords-subtitle = Bescherm uw wachtwoorden door ze versleuteld met uw apparaten te synchroniseren.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Registreren
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = Verlies niet alles wat u hebt opgeslagen als u overstapt naar Windows 11.
+windows-10-eos-sync-urgency-subtitle-1 = Synchroniseer nu om uw { -brand-short-name }-bladwijzers, -wachtwoorden en -instellingen veilig en eenvoudig te herstellen.
+windows-10-eos-sync-urgency-title-2 = Neemt u afscheid van Windows 10? Bescherm uw gegevens wanneer u overstapt.
+windows-10-eos-sync-urgency-subtitle-2 = Synchroniseer om bladwijzers en wachtwoorden veilig en toegankelijk te houden, zelfs als u { -brand-short-name } niet dagelijks gebruikt.
+windows-10-eos-sync-new-device-title-1 = Loop niet het risico om op uw volgende apparaat opnieuw te beginnen.
+windows-10-eos-sync-new-device-subtitle-1 = Synchroniseer om uw { -brand-short-name }-bladwijzers, -wachtwoorden en -voorkeursinstellingen mee te nemen wanneer u verhuist.
+windows-10-eos-sync-new-device-title-2 = Verhuist u naar een nieuw apparaat? Verlies niet wat belangrijk is.
+windows-10-eos-sync-new-device-subtitle-2 = Hoe vaak u { -brand-short-name } ook gebruikt, synchronisatie beschermt uw bladwijzers, wachtwoorden en instellingen.
+windows-10-eos-sync-new-device-primary-label = Nu synchroniseren
+windows-10-eos-sync-general-title-1 = Bescherm de { -brand-short-name } die u van u hebt gemaakt.
+windows-10-eos-sync-general-subtitle-1 = Maak een reservekopie en synchroniseer uw wachtwoorden, bladwijzers, instellingen en andere gegevens om te behouden waar u op rekent.
+windows-10-eos-sync-general-title-2 = Dit is een goed moment om een reservekopie te maken van uw wachtwoorden en bladwijzers.
+windows-10-eos-sync-general-subtitle-2 = Synchroniseer nu om de dingen die u { -brand-short-name } toevertrouwt te beschermen – en krijg het altijd en overal terug.
+windows-10-eos-sync-tour-title-1 = Te veel tabbladen? Ruim op met tabbladgroepen.
+windows-10-eos-sync-tour-subtitle-1 = Sleep het ene tabblad op het andere om een groep aan te maken en dingen geordend te houden.
+windows-10-eos-sync-tour-title-2 = Ordenen voor Windows 11.
+windows-10-eos-sync-tour-subtitle-2 = Synchroniseer uw bladwijzers, wachtwoorden en instellingen om er een reservekopie van te maken voordat u overschakelt.
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Tabbladtitels in de zijbalk tonen
@@ -124,6 +152,17 @@ vertical-tabs-callout-2-subtitle = Deze indeling maakt het eenvoudig om snel uw 
 sidebar-pins-callout-title = Raakt u uw belangrijke tabbladen kwijt?
 sidebar-pins-callout-subtitle = Probeer ze vast te zetten, zodat ze bovenaan uw lijst met tabbladen blijven. Klik met de rechtermuisknop op een tabblad dat u wilt vastmaken en kies vervolgens Tabblad vastmaken.
 sidebar-pins-callout-cta-button = Tabblad vastmaken
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Houd belangrijke tabbladen binnen handbereik
+pin-tabs-callout-1-subtitle = Sleep een tabblad naar het begin van de tabbladstrook om het vast te zetten. Of klik met de rechtermuisknop en kies Tabblad vastmaken.
+pin-tabs-callout-cta-1-button = Dit tabblad vastmaken
+pin-tabs-callout-2-title = Meest bezochte tabbladen vastmaken
+pin-tabs-callout-2-subtitle = Sleep een tabblad naar het begin van de tabbladstrook om het vast te zetten. Of klik met de rechtermuisknop en kies Tabblad vastmaken.
+pin-tabs-callout-cta-2-button = Dit tabblad vastmaken
+pin-tabs-callout-3-title = Houd belangrijke websites binnen handbereik
+pin-tabs-callout-4-title = Websites die u het vaakst bezoekt vastmaken
 
 ## Sidebar Onboarding Strings
 

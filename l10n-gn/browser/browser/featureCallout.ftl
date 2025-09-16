@@ -104,6 +104,23 @@ perplexity-callout-primary-label = Eporandu Perplexity-pe
 perplexity-callout-secondary-label-1 = Mboyke
 perplexity-callout-secondary-label-2 = Aikũmby
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Ñe’ẽñemi ñongatupyre. Ñañogatu jey ambue hendápe.
+fxa-adoption-passwords-subtitle = Emo’ã ne ñe’ẽñeminguéra embojuehévo umi ne mba’e’oka ipapapýva ndive.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Eñemboheraguapy
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-new-device-title-1 = Aníke eñepyrũ jey tembiapo mba’e’oka oútavape.
+windows-10-eos-sync-new-device-title-2 = ¿Emoambuese ne mba’e’oka? Ani eheja pe emomba’éva.
+windows-10-eos-sync-new-device-primary-label = Embojuehe ko’ág̃a
+windows-10-eos-sync-general-title-1 = Emo’ã pe { -brand-short-name } eñemoba’ehague.
+windows-10-eos-sync-tour-title-1 = ¿Heta tendayke? Emohenda tendayke aty ndive.
+windows-10-eos-sync-tour-title-2 = Emohenda Windows 11-pe g̃uarã.
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Ehechauka tendayke reratee tenda yképe
@@ -113,18 +130,33 @@ sidebar-button-callout-vertical-tabs = Ehechauka hag̃ua ne rendayke, eiporavo v
 ## Sidebar Vertical Tabs Strings
 
 vertical-tabs-callout-1-title = ¿Chemokañy hetaiterei tendayke?
+vertical-tabs-callout-1-subtitle = Eiporu ore rendayke pyahu oñembo’ýva emoha’ãnga hag̃ua ne rendayke rysýi. Umi porúhára ñepyrũgua omombe’u kóva oipytyvõha oñeñandúvo tekoporãme. Emoambue upéi.
 vertical-tabs-callout-1-cta-button = Eiporu tendayke oñembo’ýva
 vertical-tabs-callout-2-cta-button = Eiporu ko’ág̃a
 vertical-tabs-callout-2-title = ¿Ereko heta tendayke ijurujáva? Eiporu tendayke oñembo’ýva.
+vertical-tabs-callout-2-subtitle = Ko diseño rupi ndahasýi ojehecha pya’e hag̃ua tendayke rysýi. Ikatu avei emohenda ipekue ehecha hag̃ua heta térã sa’ive tendayke reratee.
 
 ## Sidebar Vertical Tabs Pinning Strings
 
 sidebar-pins-callout-title = ¿Okañy tendayke ojeporuvéva rapykuere?
+sidebar-pins-callout-subtitle = Eñeha’ã emboja opytameme hag̃ua yvateve tendayke rysýipe. Eikutu votõ akatuagua tendayke embojaséva ha, upéi, eiporavo Tendayke Mboja.
 sidebar-pins-callout-cta-button = Emboja tendayke
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Ereko umi tendayke nde ykete rehe
+pin-tabs-callout-1-subtitle = Emomýi tendayke oñepyrũhápe tendayke rupa emboja hag̃ua. Térã eikutu akatúa gotyo ha eiporavo Tendayke mboja.
+pin-tabs-callout-cta-1-button = Emboja ko tendayke
+pin-tabs-callout-2-title = Emboja tendayke ojeikevehague
+pin-tabs-callout-2-subtitle = Ombojuaju hag̃ua tendayke, emomýi oñepyrũhápe tendayle rupa. Térã eikutu akatúa gotyo ha eiporavo Tendayke mbojuaju.
+pin-tabs-callout-cta-2-button = Emboja ko tendayke
+pin-tabs-callout-3-title = Ereko umi tenda nde ykete rehe
+pin-tabs-callout-4-title = Emboja umi tenda ojeikevehague
 
 ## Sidebar Onboarding Strings
 
 sidebar-customization-callout-1-title = Tenda yke: tembiporu ha tendayke renda
+sidebar-customization-callout-1-subtitle = Pe { -brand-product-name } renda yke ome’ẽ jeike pya’e kundahára rembiasakue, tendayke ambue mba’e’okaygua ha IA chatbot-pe, ejapokuaáva esẽ’ỹre jehechaha guasúgui.
 sidebar-customization-callout-callout-button = Embohéra ta’ãngarupa ykegua
 sidebar-customization-callout-dismiss-button = Eñomi tenda yke
 sidebar-customization-callout-2-title = Eñemomba’e tenda yke { -brand-product-name } mba’évare

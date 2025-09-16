@@ -31,6 +31,7 @@ certificate-viewer-organization = Организация
 certificate-viewer-policy = Политика
 certificate-viewer-protocol = Протокол
 certificate-viewer-purposes = Цели
+certificate-viewer-unsupported = &lt;неподдържано&gt;
 certificate-viewer-state-province = Щат/провинция
 certificate-viewer-sha-1 = SHA-1
 certificate-viewer-sha-256 = SHA-256
@@ -65,9 +66,6 @@ certificate-viewer-download-pem-chain = PEM (верига)
 # The title attribute for Critical Extension icon
 certificate-viewer-critical-extension =
     .title = Това разширение е отбелязано като критично, което означава, че клиентите трябва да отхвърлят сертификата, ако не го разбират.
-
-##
-
 
 ## Labels for tabs displayed in stand-alone about:certificate page
 

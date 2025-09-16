@@ -21,9 +21,6 @@ cert-error-trust-symantec = אישורים שהונפקו על־ידי GeoTrust,
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-trust-certificate-transparency = ‏{ -brand-short-name } לא נותן אמון ב־{ $hostname } מכיוון שהוא לא הוכיח שהוא עומד בדרישות השקיפות של אישורים ציבוריים.
-# Variables:
-#   $hostname (string) - Hostname of the website with cert error.
-cert-error-revoked = אתרים מוכיחים את זהותם באמצעות אישורי אבטחה. { -brand-short-name } לא נותן אמון ב־{ $hostname } מכיוון שהוא משתמש באישור אבטחה שבוטל.
 cert-error-untrusted-default = האישור לא מגיע ממקור מהימן.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -167,6 +164,7 @@ redirectLoop-title = הדף מבצע העברה לא תקינה
 unknownSocketType-title = תגובה לא צפויה מהשרת
 nssFailure2-title = חיבור מאובטח נכשל
 csp-xfo-error-title = ‏{ -brand-short-name } לא יכול לפתוח דף זה
+corruptedContentErrorv2-title = שגיאת תוכן פגום
 corruptedContentError-title = שגיאת תוכן פגום
 sslv3Used-title = לא ניתן להתחבר באופן מאובטח
 inadequateSecurityError-title = החיבור שלך אינו מאובטח

@@ -4,9 +4,6 @@
 
 do-not-track-description = Imbia a is sitos web su sinnale "Non mi sigas" pro ddi nàrrere chi non boles a ti sighire
 do-not-track-removal = Non suportamus prus su sinnale "non mi sigas"
-do-not-track-description2 =
-    .label = Imbia a is sitos web rechestas de “non sighidura”
-    .accesskey = I
 do-not-track-learn-more = Àteras informatziones
 do-not-track-option-default-content-blocking-known =
     .label = Isceti cando { -brand-short-name } est cunfiguradu pro blocare is sighidores connotos
@@ -16,6 +13,8 @@ global-privacy-control-description =
     .label = Nara a is sitos web de non bèndere nen cumpartzire is datos mios
     .accesskey = N
 non-technical-privacy-header = Preferèntzias de riservadesa de su situ
+non-technical-privacy-label =
+    .aria-label = { non-technical-privacy-header }
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -71,6 +70,8 @@ focus-search =
     .key = f
 close-button =
     .aria-label = Serra
+do-not-track-removal2 =
+    .label = Non suportamus prus su sinnale “non mi sigas”
 
 ## Browser Restart Dialog
 
@@ -264,10 +265,6 @@ preferences-web-appearance-choice-input-dark =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = Is seletziones de colore tuas sunt sostituende s'aspetu de su situ web. <a data-l10n-name="colors-link">Gesti is colores</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = Is seletziones de colore tuas sunt sostituende s'aspetu de su situ web.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Gesti is temas de { -brand-short-name } in <a data-l10n-name="themes-link">Estensiones e temas</a>
@@ -511,6 +508,8 @@ performance-default-content-process-count =
 ## General Section - Browsing
 
 browsing-title = Navigatzione
+browsing-group-label =
+    .aria-label = Navigatzione
 browsing-use-autoscroll =
     .label = Imprea iscurrimentu in automàticu
     .accesskey = a
@@ -646,6 +645,14 @@ home-prefs-weather-header =
     .label = Tempus
 home-prefs-weather-description = Sa previsione de oe
 home-prefs-weather-learn-more-link = Àteras informatziones
+home-prefs-trending-search-header =
+    .label = Chircas populares
+home-prefs-trending-search-description = Argumentos populares e chircados a s’ispissu
+# "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
+home-prefs-support-firefox-header =
+    .label = Agiuda a { -brand-product-name }
+home-prefs-mission-message = Is patrotzinadores nostros nos agiudant in sa missione nostra de istantargiare unu web mègius
+home-prefs-mission-message-learn-more-link = Iscoberi comente
 # Variables:
 #   $num (number) - Number of rows displayed
 home-prefs-sections-rows-option =
@@ -713,7 +720,10 @@ search-remove-engine =
     .accesskey = B
 search-add-engine =
     .label = Agiunghe
-    .accesskey = A
+    .accesskey = u
+search-edit-engine =
+    .label = Modìfica
+    .accesskey = M
 search-find-more-link = Agata àteros motores de chirca
 # This warning is displayed when the chosen keyword is already in use
 # ('Duplicate' is an adjective)
@@ -722,6 +732,13 @@ search-keyword-warning-title = Su faeddu crae esistit giai
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = As seberadu unu faeddu crae chi est giai imperadu dae “{ $name }”. Sèbera·nde un'àteru.
 search-keyword-warning-bookmark = As seberadu unu faeddu crae chi est giai imperadu dae unu sinnalibru. Sèbera·nde un'àteru.
+# This warning is displayed when the chosen name is already in use.
+# Variables:
+#   $name (string) - Name of a search engine.
+edit-engine-name-warning-duplicate = Esistit giai unu motore de chirca cun su nòmine “{ $name }”. Sèbera unu nòmine diferente.
+remove-engine-confirmation = Seguru chi boles cantzellare custu motore de chirca?
+remove-engine-remove = Boga
+remove-addon-engine-alert = Pro cantzellare custu motore de chirca, cantzella puru su cumplementu assotziadu.
 
 ## Containers Section
 
@@ -1184,7 +1201,7 @@ addressbar-locbar-suggest-nonsponsored-option =
 addressbar-locbar-suggest-nonsponsored-desc = Otene cussìgios de sa rete acapiados a sa chirca tua.
 addressbar-locbar-suggest-sponsored-option =
     .label = Cussìgios dae is ispònsors
-addressbar-locbar-suggest-sponsored-desc = Sustene { -brand-short-name } cun propostas isponsorizadas in manera ocasionale.
+addressbar-locbar-suggest-sponsored-desc = Sustene { -brand-short-name } cun propostas patrotzinadas in manera ocasionale.
 addressbar-quickactions-learn-more = Àteras informatziones
 addressbar-dismissed-suggestions-label = Cussìgios iscartados
 addressbar-restore-dismissed-suggestions-description = Ripristina is cussìgios iscartados dae is patrotzinadores e { -brand-short-name }.
@@ -1354,6 +1371,7 @@ collection-header2 = Impreu e collida de datos dae { -brand-short-name }
     .searchkeywords = telemetria
 preferences-collection-description = Nos impinnamus a ti donare sa possibilidade de seberare e regollimus isceti is datos mìnimos pro megiorare { -brand-product-name } pro totus.
 preferences-collection-privacy-notice = Bide s'avisu de riservadesa
+preferences-across-profiles = Custas cunfiguratziones sunt aplicadas a totu is profilos de { -brand-product-name } de custu dispositivu.
 preferences-view-profiles = Ammustra totu is profilos
 collection-description = Chircamus de ti garantire sèberos e de regòllere isceti su chi nos serbit pro sa frunidura e su megioru de { -brand-short-name } pro chie chi siat. Pedimus semper su permissu in antis de retzire informatziones personales.
 collection-privacy-notice = Avisu de riservadesa
@@ -1394,8 +1412,6 @@ addon-recommendations-link = Àteras informatziones
 # or builds with no Telemetry support available.
 collection-health-report-disabled = S'informe de datos est disativadu in sa cunfiguratzione de custa versione
 collection-backlogged-crash-reports-with-link = Permite a { -brand-short-name } de t'imbiare informes de faddina in suspesu <a data-l10n-name="crash-reports-link">Àteras informatziones</a>
-    .accesskey = i
-collection-backlogged-crash-reports = Permite a { -brand-short-name } de t'imbiare informes de faddina in suspesu
     .accesskey = i
 privacy-segmentation-section-header = Caraterìsticas noas pro megiorare sa navigatzione
 privacy-segmentation-section-description = Cando oferimus caraterìsticas chi impreant is datos tuos pro ti donare un'esperièntzia prus personale:

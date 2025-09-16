@@ -170,6 +170,9 @@ profiler-popup-capture-shortcut =
         [macos] ⌃⇧2
        *[other] Ctrl+Shift+2
     }
+profiler-button-dropmarker =
+    .label = Profilleyici panelini aç
+    .tooltiptext = Profilleyici panelini aç
 
 ## Profiler presets
 ## They are shown in the popup's select box.
@@ -196,6 +199,9 @@ profiler-popup-presets-graphics-label =
 profiler-popup-presets-media-description2 = { -brand-shorter-name } tarayıcısında ses ve video hatalarını araştırma ayarı.
 profiler-popup-presets-media-label =
     .label = Ortam
+profiler-popup-presets-ml-description = { -brand-shorter-name } tarayıcısında makine öğrenimi hatalarını araştırma ayarı.
+profiler-popup-presets-ml-label =
+    .label = Makine öğrenimi
 profiler-popup-presets-networking-description = { -brand-shorter-name } tarayıcısında ağ hatalarını araştırma ayarı.
 profiler-popup-presets-networking-label =
     .label = Ağ

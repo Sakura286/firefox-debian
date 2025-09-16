@@ -29,6 +29,7 @@ about-logging-no-log-modules = Ingen
 about-logging-no-log-file = Ingen
 about-logging-logging-preset-selector-text = Forhåndsvalg for logging:
 about-logging-with-profiler-stacks-checkbox = Aktiver stack-sporing for loggmeldinger
+about-logging-with-javascript-tracing-checkbox = Aktiver JavaScript-sporing
 about-logging-menu =
     .title = Avanserte innstillinger
 
@@ -50,6 +51,10 @@ about-logging-preset-webrtc-label = WebRTC
 about-logging-preset-webrtc-description = Loggmoduler for å diagnostisere WebRTC-anrop
 about-logging-preset-webcodecs-label = WebCodecs
 about-logging-preset-webcodecs-description = Loggmoduler for å diagnostisere problemer med WebCodecs lyd-/videodekodere og -kodere, og bildedekodere
+about-logging-preset-ml-label = Maskinlæring
+about-logging-preset-ml-description = Loggmoduler for å diagnostisere problemer med maskinlæring
+about-logging-preset-web-compat-label = Webbkompatibilitet
+about-logging-preset-web-compat-description = Loggmoduler for å diagnostisere problemer med webbkompatibilitet
 about-logging-preset-webgpu-label = WebGPU
 about-logging-preset-webgpu-description = Loggmoduler for å diagnostisere WebGPU-problemer
 about-logging-preset-gfx-label = Grafikk
@@ -72,7 +77,7 @@ about-logging-configuration-url-ignored = Konfigurasjons-URL ignorert
 about-logging-file-and-profiler-override = Kan ikke tvinge utdata for fil og overstyre innstillinger for profilering samtidig
 # Variables:
 #   $errorText (string) - The received error message, inserted as is.
-about-logging-unknown-error = Det oppsto en feil: { $errorText }
+about-logging-unknown-error = Det oppstod en feil: { $errorText }
 about-logging-configured-via-url = Alternativ satt opp via URL
 
 ## The upload interface is shown only with the preference toolkit.aboutLogging.uploadProfileToCloud
@@ -93,7 +98,7 @@ about-logging-uploaded = Lastet opp til <a data-l10n-name="uploaded-message-url"
 about-logging-share-uploaded-url = <img data-l10n-name="share-image"/> Del URL
 # Variables:
 #   $errorText (string) - The received error message, inserted as is.
-about-logging-upload-error = Det oppsto en feil under opplasting av profilen: { $errorText }
+about-logging-upload-error = Det oppstod en feil under opplasting av profilen: { $errorText }
 # Variables:
 #   $errorText (string) - The received error message, inserted as is.
-about-logging-save-error = Det oppsto en feil under lagring av filen: { $errorText }
+about-logging-save-error = Det oppstod en feil under lagring av filen: { $errorText }

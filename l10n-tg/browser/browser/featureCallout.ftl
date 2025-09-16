@@ -104,6 +104,34 @@ perplexity-callout-primary-label = Аз «Perplexity» пурсед
 perplexity-callout-secondary-label-1 = Нодида гузарондан
 perplexity-callout-secondary-label-2 = Фаҳмидам
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Ниҳонвожа нигоҳ дошта шуд. Биёед нусхаи эҳтиётии онро созем.
+fxa-adoption-passwords-subtitle = Ниҳонвожаҳои худро тавассути ҳамоҳангсозии онҳо бо дастгоҳҳои худ ва истифода аз рамзгузорӣ муҳофизат намоед.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Бақайдгирӣ
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = Ҳангоми гузариши ҳамвор ба низоми амалкунандаи «Windows 11» ҳамаи чизҳои нигоҳдошташудаи худро аз даст надиҳед.
+windows-10-eos-sync-urgency-subtitle-1 = Ҳозир ҳамоҳанг созед, то тавонед хатбаракҳо, ниҳонвожаҳо ва танзимоти браузери «{ -brand-short-name }»-и худро барои барқарорсозии бехатар ва осон нигоҳ доред.
+windows-10-eos-sync-urgency-title-2 = Мехоҳед, ки бо «Windows 10» видоъ кунед? Ҳангоми гузариш ба низоми дигар маълумоти худро ҳифз намоед.
+windows-10-eos-sync-urgency-subtitle-2 = Ҳатто агар шумо ҳар рӯз аз «{ -brand-short-name }» истифода набаред, онро ҳамоҳанг созед, то тавонед хатбаракҳо ва ниҳонвожаҳоро ба таври бехатар ва қобили дастрас нигоҳ доред.
+windows-10-eos-sync-new-device-title-1 = Бо таваккал кореро дар дастгоҳи дигари худ оғоз накунед.
+windows-10-eos-sync-new-device-subtitle-1 = Ҳозир ҳамоҳанг созед, то тавонед хатбаракҳо, ниҳонвожаҳо ва танзимоти пазируфтаи браузери «{ -brand-short-name }»-и худро ҳангоми гузариш ба низоми дигар интиқол диҳед.
+windows-10-eos-sync-new-device-title-2 = Мехоҳед, ки ба дастгоҳи нав гузаред? Чизҳои муҳимро аз даст надиҳед.
+windows-10-eos-sync-new-device-subtitle-2 = Новобаста аз он, ки шумо чӣ қадар зиёд аз «{ -brand-short-name }» истифода мебаред, амали ҳамоҳангсозӣ хатбаракҳо, ниҳонвожаҳо ва танзимоти шуморо муҳофизат мекунад.
+windows-10-eos-sync-new-device-primary-label = Ҳозир ҳамоҳанг кунед
+windows-10-eos-sync-general-title-1 = Браузери «{ -brand-short-name }»-ро, ки шумо ҳамчун браузери худ истифода мебаред, ҳифз намоед.
+windows-10-eos-sync-general-subtitle-1 = Барои нигоҳ доштани чизҳое, ки ба шумо муҳим мебошанд, яъне ниҳонвожаҳо, хатбаракҳо, танзимот ва маълумоти дигари худро ҳамоҳанг созед ва нусхаи эҳтиётии онҳоро таҳия намоед.
+windows-10-eos-sync-general-title-2 = Акнун барои таҳия кардани нусхаи эҳтиётии ниҳонвожаҳо ва хатбаракҳои шумо вақти мувофиқ расидааст.
+windows-10-eos-sync-general-subtitle-2 = Ҳозир ҳамоҳанг созед, то тавонед он чизҳоеро, ки шумо ба «{ -brand-short-name }» бовар карда месупоред, ҳифз намоед ва дар вақти қулай ва ҷойи дилхоҳ ба онҳо дастрасӣ пайдо намоед.
+windows-10-eos-sync-tour-title-1 = Варақаҳо аз ҳад зиёд кушода шудаанд? Онҳоро ба воситаи гурӯҳҳои варақаҳо ба тартиб дароред.
+windows-10-eos-sync-tour-subtitle-1 = Варақаи дилхоҳро ба болои варақаи дигар кашида, гурӯҳеро эҷод кунед ва маводи худро ба тартиб дароред.
+windows-10-eos-sync-tour-title-2 = Муҳити мусоидро барои «Windows 11» ба тартиб дароред.
+windows-10-eos-sync-tour-subtitle-2 = Пеш аз гузариш ба низоми нав, лутфан, хатбаракҳо, ниҳонвожаҳо ва танзимоти худро ҳамоҳанг карда, нусхаи эҳтиётиро омода созед.
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Нишон додани сарлавҳаҳои варақаҳо дар навори ҷонибӣ
@@ -124,6 +152,17 @@ vertical-tabs-callout-2-subtitle = Ин тарҳбандӣ ҷустуҷӯи зу
 sidebar-pins-callout-title = Варақаҳои муҳим ё лозимаи худро доим гум мекунед?
 sidebar-pins-callout-subtitle = Кӯшиш кунед, ки онҳоро васл намоед, то онҳо дар ин ҳолат дар болои рӯйхати варақаҳои шумо ҷойи аввал гиранд. Ба варақае, ки мехоҳед васл кунед, бо тугмаи рости муш зер намоед, баъд имкони «Васл кардани варақа»-ро интихоб намоед.
 sidebar-pins-callout-cta-button = Васл кардани варақа
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Варақаҳои муҳимро ба таври дастрас нигоҳ доред
+pin-tabs-callout-1-subtitle = Варақаро ба оғози навори варақаҳо кашида баред, то он васл шавад. Ё бо зер кардани тугмаи рости муш дар болои варақа, имкони «Васл кардани варақа»-ро интихоб намоед.
+pin-tabs-callout-cta-1-button = Васл кардани ин варақа
+pin-tabs-callout-2-title = Варақаҳоеро, ки шумо аз ҳама бештар дидан мекунед, васл намоед
+pin-tabs-callout-2-subtitle = Барои васл кардани варақаи дилҳол, онро ба оғози навори варақаҳо кашида баред. Ё бо зер кардани тугмаи рости муш дар болои варақа, имкони «Васл кардани варақа»-ро интихоб намоед.
+pin-tabs-callout-cta-2-button = Васл кардани ин варақа
+pin-tabs-callout-3-title = Сомонаҳои муҳимро ба таври дастрас нигоҳ доред
+pin-tabs-callout-4-title = Сомонаҳоеро, ки шумо аз ҳама бештар дидан мекунед, васл намоед
 
 ## Sidebar Onboarding Strings
 

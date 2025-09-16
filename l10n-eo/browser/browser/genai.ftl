@@ -51,11 +51,20 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Demandi al { $provider }
+genai-menu-open-generic =
+    .label = Malfermi dialoganton A.I.
+# $provider (string) - name of the provider
+genai-menu-open-provider =
+    .label = Malfermi { $provider }
 genai-menu-remove-generic =
     .label = Forigi dialoganton A.I.
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = Forigi { $provider }
+genai-menu-remove-sidebar =
+    .label = Forigi el la flanka strio
+genai-menu-new-badge = Nova
+genai-menu-summarize-page = Resumi paĝon
 genai-input-ask-generic =
     .placeholder = Demandi al dialoganto A.I. …
 # $provider (string) - name of the provider
@@ -80,6 +89,18 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Kaŝi ŝparvojon al dialoganto
+genai-menu-choose-chatbot =
+    .label = Elekti dialoganton A.I.
+genai-menu-ask-generic-2 =
+    .label = Demandi al dialoganto A.I.
+    .accesskey = D
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = Demandi al { $provider }
+    .accesskey = d
+genai-menu-no-provider-2 =
+    .label = Demandi al dialoganto A.I.
+    .accesskey = d
 
 ## Chatbot header
 
@@ -103,6 +124,15 @@ genai-options-hide-shortcut =
     .label = Kaŝi ŝparvojon dum elekto de teksto
 genai-options-about-chatbot =
     .label = Informoj pri A.I. dialogantoj en { -brand-short-name }
+
+## Chatbot message
+
+genai-page-warning =
+    .message = Pro tio ke la paĝo estas longa, tiu ĉi estas parta resumo.
+
+## Chatbot footer
+
+genai-page-button-summarize = Resumi paĝon
 
 ## Chatbot onboarding
 
@@ -138,6 +168,15 @@ genai-onboarding-select-primary = Komenci dialogi
 genai-chatbot-contextual-title = Uzi A.I. dialoganton sen ŝanĝi langeton
 genai-chatbot-contextual-subtitle = Dialogu kaj retumu, unu apud la alia, per aldono de A.I. dialoganto en la flanka strio de { -brand-short-name }.
 genai-chatbot-contextual-button = Elekti dialoganton
+genai-chatbot-summarize-title = Nova! Resumi paĝojn per unu alklako
+genai-chatbot-summarize-button = Resumi paĝon
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-provider-subtitle = Alkalku per la dekstra butono sur via dialoganto A.I. en la flanka strio kaj elektu “Resumi paĝon”.
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-generic-subtitle = Alkalku per la dekstra butono la steligitan butonon en la flanka strio kaj kaj elektu “Resumi paĝon”. Se vi faras tion unuafoje vi ankaŭ devos elekti dialoganton A.I.
+# “Summarize page” should be consistent with the translation for the string genai-page-button-summarize
+genai-chatbot-summarize-footer-provider-subtitle = Malerfmu vian dialoganton A.I. en la flanka strio kaj elektu “Resumi paĝon” ĉe la malsupra parto.
+genai-chatbot-summarize-footer-generic-subtitle = Aldoni dialoganton A.I. al la flanka strion de { -brand-short-name } por rapide resumi paĝojn.
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -183,3 +222,44 @@ link-preview-reading-time =
         [one] { $range } minuto de legado
        *[other] { $range } minutoj de legado
     }
+# Error message displayed when a link preview cannot be generated
+link-preview-error-message = Ni ne povas antaŭmontri tiun ĉi ligilon
+# Text for the link to visit the original URL when in error state
+link-preview-visit-link = Viziti ligilon
+# Error message when we can't generate key points (summary highlights or main ideas of page content) for a page
+link-preview-generation-error-missing-data = Ni ne povas eltiri ĉefajn punktojn el tiu ĉi retpaĝo.
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = Io ne bone funkciis.
+# Text for the retry link when generation fails
+link-preview-generation-retry = Provu denove
+# Button that opens the Link Preview settings
+link-preview-settings-button =
+    .title = Agordoj por antaŭmontrado de ligiloj
+link-preview-settings-enable =
+    .label = Aktivigi la antaŭmontradon de ligiloj
+    .description = Montri la titolon de la paĝo, priskribon, kaj pli da informo kiam vi uzas la ŝparvojon aŭ alklakas ligilon per la dekstra butono.
+link-preview-settings-key-points =
+    .label = Permesi al AI legi la komencon de la paĝo kaj eltiri ĉefajn punktojn
+link-preview-settings-long-press =
+    .label = Ŝparvojo: alklaku la ligilon dum unu sekundo (longa premo)
+# Title that appears when user is shown the opt-in flow for link previews
+link-preview-optin-title = Ĉu pli da informo pere de AI?
+# Message that appears when user is shown the opt-in flow for link previews
+link-preview-optin-message = { -brand-short-name } uzas AI por legi la komencon de la paĝo kaj eltiri kelkajn ĉefajn punktojn. Por protekti vian privatecon, tiuj agoj okazas surloke, en via aparato.
+# Onboarding card title for long press
+link-preview-onboarding-title-long-press = Nova: longe alklaku ligilon por havi antaŭvidon
+# Onboarding card description for long press
+link-preview-onboarding-description-long-press = Vidu mallonga priskribon, taksitan tempon de legado, kaj aliajn aferojn por decidi ĉu indas viziti la ligilon. Tio atingeblas ankaŭ per dekstra alklako.
+# Header for the key points section
+link-preview-key-points-header = Ĉefaj punktoj
+# Disclaimer for AI-generated key points
+link-preview-key-points-disclaimer = Ĉefaj punktoj estas eltiritaj de AI kaj povas enhavi erarojn.
+# Progress message for the first-time setup
+# $progress (number) - The percentage value 1-100 indicating the progress of the setup.
+link-preview-setup = Agordo antaŭ unua uzo • <strong>{ $progress }%</strong>
+# Message indicating faster performance after initial setup
+link-preview-setup-faster-next-time = Venontfoje vi vidos ĉefajn punktojn pli rapide.
+# Onboarding card See a preview button
+link-preview-onboarding-button = Montri antaŭvidon
+# Onboarding card Close button
+link-preview-onboarding-close = Fermi

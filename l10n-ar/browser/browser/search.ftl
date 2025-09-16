@@ -32,11 +32,6 @@ searchbar-icon =
 
 remove-search-engine-button = حسنًا
 
-## Infobar shown when default search engine is reset due to an issue reading the settings file.
-## Variables
-## $newEngine (String) - the name of the new default search engine.
-
-
 ## Infobar shown when user is prompted to install search engine.
 ## Variables
 ## $engineName (String) - the name of the search engine to install.
@@ -52,17 +47,3 @@ add-engine-window =
     .style = min-width: 32em;
 add-engine-button = أضِف محركًا مخصصًا
 add-engine-name = اسم محرك البحث
-add-engine-url = مسار المحرّك، استعمل ”‎%s“ مكان عبارة البحث
-add-engine-dialog =
-    .buttonlabelaccept = أضِف محركًا
-    .buttonaccesskeyaccept = ض
-engine-name-exists = يوجد بالفعل محرك بهذا الاسم
-
-## The following placeholders are shown in the inputs when adding a new engine.
-
-
-## The following strings are used as error messages.
-
-
-## The following strings are used as labels for the dialog's buttons.
-

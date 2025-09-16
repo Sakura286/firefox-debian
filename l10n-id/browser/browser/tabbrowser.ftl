@@ -121,8 +121,6 @@ tabbrowser-confirm-caretbrowsing-checkbox = Jangan tampilkan kotak dialog ini la
 
 ## Confirmation dialog for closing all duplicate tabs
 
-tabbrowser-confirm-close-duplicate-tabs-title = Perhatian
-tabbrowser-confirm-close-duplicate-tabs-text = Tab terakhir akan tetap terbuka.
 tabbrowser-confirm-close-all-duplicate-tabs-title = Tutup tab berganda?
 tabbrowser-confirm-close-all-duplicate-tabs-text = Kami akan menutup tab berganda di jendela ini. Tab terakhir akan tetap terbuka.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Tutup Tab
@@ -181,7 +179,9 @@ tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Jendela kini
 
-## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. Defaults to the value
+##                          of tab-group-name-default.
 
 tab-group-editor-title-create = Buat grup tab
 tab-group-editor-title-edit = Kelola grup tab
@@ -211,16 +211,12 @@ tab-group-editor-color-selector2-gray = Kelabu
     .title = Kelabu
 tab-group-editor-color-selector2-red = Merah
     .title = Merah
-# Variables:
-#  $tabGroupName (String): The name of the tab group. Defaults to the value
-#                          of tab-group-name-default.
 tab-group-description = { $tabGroupName } — Grup Tab
 tab-context-unnamed-group =
     .label = Grup tanpa nama
 tab-group-name-default = Grup Tanpa Nama
 
-## Variables:
-##  $tabCount (Number): the number of tabs that are affected by the action.
+##
 
 tab-context-move-tab-to-new-group =
     .label =

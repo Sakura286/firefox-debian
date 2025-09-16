@@ -55,9 +55,6 @@ mr1-onboarding-import-primary-button-label-attribution = 從 { $previous } 匯�
 mr1-onboarding-theme-header = 有您的風格
 mr1-onboarding-theme-subtitle = 使用佈景主題，讓 { -brand-short-name } 有您的風格
 mr1-onboarding-theme-secondary-button-label = 現在不要
-newtab-wallpaper-onboarding-title = 試用新色彩
-newtab-wallpaper-onboarding-subtitle = 挑選一套背景圖，讓您的新分頁有新風貌
-newtab-wallpaper-onboarding-primary-button-label = 設定背景圖
 # System theme uses operating system color settings
 mr1-onboarding-theme-label-system = 系統佈景主題
 mr1-onboarding-theme-label-light = 亮色
@@ -435,10 +432,16 @@ onboarding-checklist-sign-up = 註冊或登入帳號
 
 tab-groups-onboarding-feature-callout-title = 試用分頁群組，減少雜亂、更能專注
 tab-groups-onboarding-feature-callout-subtitle = 將一個分頁拖曳到另一個分頁，即可建立第一個分頁群組。
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-create-group-title-3 = 隨時使用「列出所有分頁」選單來尋找您的分頁群組。
 tab-groups-onboarding-create-group-title-2 = 可隨時在此處尋找您的分頁群組。
 tab-groups-onboarding-create-group-no-alltabs-button-title = 可以在網址列搜尋分頁群組。
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-saved-groups-title-3 = 關閉分頁群組後，可隨時到「列出所有分頁」選單重新開啟。
 tab-groups-onboarding-saved-groups-title-2 = 關閉分頁群組後，可以隨時在此處重新開啟。
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = 可以在網址列搜尋關閉的分頁群組。
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-session-restore-title-2 = 隨時從「列出所有分頁」選單重新開啟分頁群組。
 tab-groups-onboarding-session-restore-title = 可隨時在此處重新開啟您的分頁群組。
 tab-groups-onboarding-dismiss = 確定
 

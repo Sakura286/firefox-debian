@@ -162,8 +162,6 @@ tabbrowser-confirm-caretbrowsing-checkbox = Non visualizzare questo avviso in fu
 
 ## Confirmation dialog for closing all duplicate tabs
 
-tabbrowser-confirm-close-duplicate-tabs-title = Attenzione
-tabbrowser-confirm-close-duplicate-tabs-text = La scheda con attività più recente rimarrà aperta
 tabbrowser-confirm-close-all-duplicate-tabs-title = Chiudere le schede duplicate?
 tabbrowser-confirm-close-all-duplicate-tabs-text = Le schede duplicate in questa finestra verranno chiuse. La scheda con attività più recente rimarrà aperta.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Chiudi schede
@@ -222,7 +220,9 @@ tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Finestra corrente
 
-## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. Defaults to the value
+##                          of tab-group-name-default.
 
 tab-group-editor-title-create = Crea nuovo gruppo di schede
 tab-group-editor-title-edit = Gestisci gruppo di schede
@@ -252,16 +252,14 @@ tab-group-editor-color-selector2-gray = Grigio
     .title = Grigio
 tab-group-editor-color-selector2-red = Rosso
     .title = Rosso
-# Variables:
-#  $tabGroupName (String): The name of the tab group. Defaults to the value
-#                          of tab-group-name-default.
 tab-group-description = { $tabGroupName } — Gruppo di schede
+tab-group-label-tooltip-collapsed = { $tabGroupName } — Compresso
+tab-group-label-tooltip-expanded = { $tabGroupName } — Espanso
 tab-context-unnamed-group =
     .label = Gruppo senza nome
 tab-group-name-default = Gruppo senza nome
 
-## Variables:
-##  $tabCount (Number): the number of tabs that are affected by the action.
+##
 
 tab-context-move-tab-to-new-group =
     .label =
@@ -277,6 +275,8 @@ tab-context-move-tab-to-group =
            *[other] Aggiungi schede a un gruppo
         }
     .accesskey = u
+tab-context-move-tab-to-group-saved-groups =
+    .label = Gruppi chiusi
 tab-group-editor-action-new-tab =
     .label = Nuova scheda nel gruppo
 tab-group-editor-action-new-window =
@@ -301,6 +301,16 @@ tab-context-ungroup-tab =
            *[other] Rimuovi dai gruppi
         }
     .accesskey = R
+# When a tab group containing the active tab is collapsed, the active tab
+# remains visible. An indicator appears at the end of the group showing the
+# number of remaining tabs that are hidden by the collapsed group,
+# e.g. "+2" for a group with 3 total tabs.
+tab-group-overflow-count = +{ $tabCount }
+tab-group-overflow-count-tooltip =
+    { $tabCount ->
+        [one] Un’altra scheda
+       *[other] Altre { $tabCount } schede
+    }
 
 ## Open/saved tab group context menu
 

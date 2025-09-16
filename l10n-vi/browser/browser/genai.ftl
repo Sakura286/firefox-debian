@@ -51,11 +51,20 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Hỏi { $provider }
+genai-menu-open-generic =
+    .label = Mở chatbot AI
+# $provider (string) - name of the provider
+genai-menu-open-provider =
+    .label = Mở { $provider }
 genai-menu-remove-generic =
     .label = Xoá chatbot AI
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = Xoá { $provider }
+genai-menu-remove-sidebar =
+    .label = Gỡ khỏi thanh lề
+genai-menu-new-badge = Mới
+genai-menu-summarize-page = Tóm tắt trang
 genai-input-ask-generic =
     .placeholder = Hỏi chatbot AI…
 # $provider (string) - name of the provider
@@ -80,6 +89,18 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Ẩn lối tắt chatbot
+genai-menu-choose-chatbot =
+    .label = Chọn một chatbot AI
+genai-menu-ask-generic-2 =
+    .label = Hỏi chatbot AI
+    .accesskey = h
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = Hỏi { $provider }
+    .accesskey = h
+genai-menu-no-provider-2 =
+    .label = Hỏi một chatbot AI
+    .accesskey = h
 
 ## Chatbot header
 
@@ -103,6 +124,15 @@ genai-options-hide-shortcut =
     .label = Ẩn lối tắt khi chọn văn bản
 genai-options-about-chatbot =
     .label = Về chatbot AI trong { -brand-short-name }
+
+## Chatbot message
+
+genai-page-warning =
+    .message = Vì trang này khá dài nên đây chỉ là bản tóm tắt một phần.
+
+## Chatbot footer
+
+genai-page-button-summarize = Tóm tắt trang
 
 ## Chatbot onboarding
 
@@ -138,6 +168,15 @@ genai-onboarding-select-primary = Bắt đầu chat
 genai-chatbot-contextual-title = Sử dụng chatbot AI mà không cần chuyển đổi thẻ
 genai-chatbot-contextual-subtitle = Trò chuyện và duyệt song song khi bạn thêm chatbot AI trong thanh lề của { -brand-short-name }.
 genai-chatbot-contextual-button = Chọn một chatbot
+genai-chatbot-summarize-title = Mới! Tóm tắt trang chỉ bằng một cú nhấp chuột
+genai-chatbot-summarize-button = Tóm tắt trang
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-provider-subtitle = Nhấp chuột phải vào chatbot AI của bạn trong thanh lề và chọn “Tóm tắt trang”.
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-generic-subtitle = Nhấp chuột phải vào nút lấp lánh trong lề và chọn “Tóm tắt trang”. Trong lần đầu tiên, bạn cũng sẽ chọn một chatbot AI.
+# “Summarize page” should be consistent with the translation for the string genai-page-button-summarize
+genai-chatbot-summarize-footer-provider-subtitle = Mở chatbot AI của bạn trong thanh lề và chọn “Tóm tắt trang” ở cuối.
+genai-chatbot-summarize-footer-generic-subtitle = Thêm chatbot AI vào thanh lề { -brand-short-name } để tóm tắt nhanh trang.
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -179,3 +218,44 @@ genai-model-optin-cancel =
 #   $rangePlural (String): The plural category of the range, using the same set as for numbers.
 #   $range (String): The range of minutes as a localised string. Examples: "3-7", "~1".
 link-preview-reading-time = { $range } phút để đọc
+# Error message displayed when a link preview cannot be generated
+link-preview-error-message = Chúng tôi không thể xem trước liên kết này
+# Text for the link to visit the original URL when in error state
+link-preview-visit-link = Truy cập liên kết
+# Error message when we can't generate key points (summary highlights or main ideas of page content) for a page
+link-preview-generation-error-missing-data = Chúng tôi không thể tạo ra nội dung chính cho trang web này.
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = Có gì đó không ổn.
+# Text for the retry link when generation fails
+link-preview-generation-retry = Thử lại
+# Button that opens the Link Preview settings
+link-preview-settings-button =
+    .title = Cài đặt xem trước liên kết
+link-preview-settings-enable =
+    .label = Bật xem trước liên kết
+    .description = Xem tiêu đề trang, mô tả và nhiều thông tin khác khi bạn sử dụng phím tắt hoặc nhấp chuột phải vào liên kết.
+link-preview-settings-key-points =
+    .label = Cho phép AI đọc phần đầu của trang và tạo ra nội dung chính
+link-preview-settings-long-press =
+    .label = Phím tắt: Nhấp và giữ liên kết trong 1 giây (nhấn và giữ)
+# Title that appears when user is shown the opt-in flow for link previews
+link-preview-optin-title = Xem thêm với AI?
+# Message that appears when user is shown the opt-in flow for link previews
+link-preview-optin-message = { -brand-short-name } sử dụng AI để đọc phần đầu trang và tạo ra một vài nội dung chính. Để ưu tiên quyền riêng tư của bạn, việc này sẽ diễn ra trên thiết bị của bạn.
+# Onboarding card title for long press
+link-preview-onboarding-title-long-press = Mới: Nhấp và giữ bất kỳ liên kết nào để xem trước
+# Onboarding card description for long press
+link-preview-onboarding-description-long-press = Xem mô tả ngắn, thời gian đọc và nhiều thông tin khác để quyết định xem liên kết có đáng mở hay không. Bạn cũng có thể nhấp chuột phải để xem.
+# Header for the key points section
+link-preview-key-points-header = Nội dung chính
+# Disclaimer for AI-generated key points
+link-preview-key-points-disclaimer = Nội dung chính được tạo ra bởi AI và có thể có sai sót.
+# Progress message for the first-time setup
+# $progress (number) - The percentage value 1-100 indicating the progress of the setup.
+link-preview-setup = Thiết lập ban đầu • <strong>{ $progress }%</strong>
+# Message indicating faster performance after initial setup
+link-preview-setup-faster-next-time = Lần sau bạn sẽ thấy nội dung chính nhanh hơn.
+# Onboarding card See a preview button
+link-preview-onboarding-button = Xem bản xem trước
+# Onboarding card Close button
+link-preview-onboarding-close = Đóng

@@ -503,8 +503,6 @@ details-notification-hard-blocked-other =
     .message = Azegrir-a yettusewḥel acku yetεedda ɣef tsertit n Mozilla ɣef waya yensa.
 details-notification-unsigned-link = Ugar n telɣut
 details-notification-blocked = { $name } yensa imi d-imuger uguren n tɣellist neɣ n urkad.
-details-notification-blocked2 =
-    .message = { $name } yensa imi d-imuger uguren n tɣellist neɣ n urkad.
 details-notification-blocked-link2 = Wali talqayt
 details-notification-soft-blocked-extension-disabled =
     .message = Asiɣzef-a yesεa tilas, ur iquder ara tasertit n Mozilla, yettwakkes. Tzemreḍ ad t-tremdeḍ, d acu yezmer ad tesεḍ uguren.
@@ -517,8 +515,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Wali talqayt
 details-notification-blocked-link = Ugar n telɣut
 details-notification-softblocked = { $name } iţwassen dakken iggar-d uguren n tɣellist neɣ n urkad.
-details-notification-softblocked2 =
-    .message = { $name } iţwassen dakken iggar-d uguren n tɣellist neɣ n urkad.
 details-notification-softblocked-link = Ugar n telɣut
 details-notification-gmp-pending = { $name } ad iţwasebded si sya ɣer da.
 details-notification-gmp-pending2 =
@@ -540,6 +536,3 @@ addon-permissions-required-data-collection = Yesra alqaḍ n yisefka:
 addon-permissions-optional-data-collection = Alqaḍ n yisefka axetṛan:
 # Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
 permissions-data-addon-button = Tisirag akked yisefka
-
-## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
-

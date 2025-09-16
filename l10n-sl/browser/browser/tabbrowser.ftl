@@ -188,8 +188,6 @@ tabbrowser-confirm-caretbrowsing-checkbox = Tega pogovornega okna ne prikazuj ve
 
 ## Confirmation dialog for closing all duplicate tabs
 
-tabbrowser-confirm-close-duplicate-tabs-title = Pozor
-tabbrowser-confirm-close-duplicate-tabs-text = Obdržali bomo zadnji aktivni zavihek
 tabbrowser-confirm-close-all-duplicate-tabs-title = Zaprem podvojene zavihke?
 tabbrowser-confirm-close-all-duplicate-tabs-text =
     V tem oknu bomo zaprli podvojene zavihke. Zadnji dejavni
@@ -256,7 +254,9 @@ tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } – Trenutno okno
 
-## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. Defaults to the value
+##                          of tab-group-name-default.
 
 tab-group-editor-title-create = Ustvari skupino zavihkov
 tab-group-editor-title-edit = Upravljanje skupine zavihkov
@@ -286,16 +286,14 @@ tab-group-editor-color-selector2-gray = Siva
     .title = Siva
 tab-group-editor-color-selector2-red = Rdeča
     .title = Rdeča
-# Variables:
-#  $tabGroupName (String): The name of the tab group. Defaults to the value
-#                          of tab-group-name-default.
 tab-group-description = { $tabGroupName } – Skupina zavihkov
+tab-group-label-tooltip-collapsed = { $tabGroupName } – strnjena
+tab-group-label-tooltip-expanded = { $tabGroupName } – razširjena
 tab-context-unnamed-group =
     .label = Neimenovana skupina
 tab-group-name-default = Neimenovana skupina
 
-## Variables:
-##  $tabCount (Number): the number of tabs that are affected by the action.
+##
 
 tab-context-move-tab-to-new-group =
     .label =
@@ -315,6 +313,8 @@ tab-context-move-tab-to-group =
            *[other] Dodaj zavihke k skupini
         }
     .accesskey = s
+tab-context-move-tab-to-group-saved-groups =
+    .label = Zaprte skupine
 tab-group-editor-action-new-tab =
     .label = Nov zavihek v skupini
 tab-group-editor-action-new-window =
@@ -341,6 +341,18 @@ tab-context-ungroup-tab =
            *[other] Odstrani iz skupin
         }
     .accesskey = O
+# When a tab group containing the active tab is collapsed, the active tab
+# remains visible. An indicator appears at the end of the group showing the
+# number of remaining tabs that are hidden by the collapsed group,
+# e.g. "+2" for a group with 3 total tabs.
+tab-group-overflow-count = + { $tabCount }
+tab-group-overflow-count-tooltip =
+    { $tabCount ->
+        [one] Še { $tabCount } zavihek
+        [two] Še { $tabCount } zavihka
+        [few] Še { $tabCount } zavihki
+       *[other] Še { $tabCount } zavihkov
+    }
 
 ## Open/saved tab group context menu
 

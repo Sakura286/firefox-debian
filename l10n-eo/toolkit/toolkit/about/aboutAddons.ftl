@@ -452,7 +452,10 @@ available-updates-heading = Haveblaj ĝisdatigoj
 recent-updates-heading = Ĵusaj ĝisdatigoj
 release-notes-loading = Ŝargado…
 release-notes-error = Bedaŭrinde okazis eraro dum la ŝargado de la notoj pri liverado.
+addon-permissions-heading = Permesoj
 addon-permissions-empty2 = Tiu ĉi etendaĵo ne postulas iun ajn permeson.
+addon-permissions-required-label = Postulataj:
+addon-permissions-optional-label = Nedevigaj:
 addon-permissions-empty = Tiu ĉi etendaĵo postulas neniun permeson
 addon-permissions-required = Postulataj permesoj por kernaj funkcioj:
 addon-permissions-optional = Elekteblaj permesoj por aldonaj funkcioj:
@@ -511,8 +514,6 @@ details-notification-hard-blocked-other =
     .message = Tiu ĉi aldonaĵo estis blokita pro malobservo de la politikoj de Mozilla kaj ĝi estis do malaktivigita.
 details-notification-unsigned-link = Pli da informo
 details-notification-blocked = { $name } estis blokita pro sekurecaj kaj stabilecaj problemoj.
-details-notification-blocked2 =
-    .message = { $name } estis blokita pro sekurecaj kaj stabilecaj problemoj.
 details-notification-blocked-link2 = Montri detalojn
 details-notification-soft-blocked-extension-disabled =
     .message = Tiu ĉi etendaĵo estis blokita pro malobservo de la politikoj de Mozilla kaj ĝi estis do malaktivigita. Vi povas reaktivigi ĝin, sed tio povus esti riska.
@@ -525,8 +526,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Montri detalojn
 details-notification-blocked-link = Plia informo
 details-notification-softblocked = Estas konata fakto ke { $name } povas okazigi sekurecajn kaj stabilecajn problemojn.
-details-notification-softblocked2 =
-    .message = Estas konata fakto ke { $name } povas okazigi sekurecajn kaj stabilecajn problemojn.
 details-notification-softblocked-link = Plia informo
 details-notification-gmp-pending = { $name } estos baldaŭ instalita.
 details-notification-gmp-pending2 =
@@ -552,6 +551,10 @@ permissions-data-addon-button = Permesoj kaj datumoj
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = Uzita de la etendaĵo { $extensionName }
+addon-permissions-data-collection-heading = Kolektado de datumoj
+addon-permissions-data-collection-empty = La programisto indikas ke tiu ĉi etendaĵo ne postulas kolekton de datumoj.
+addon-data-collection-provided = Informoj provizitaj de la programisto de la etendaĵo
+addon-data-collection-learnmore = Pli da informo pri kolektado de datumoj
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 

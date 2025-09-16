@@ -55,9 +55,6 @@ mr1-onboarding-import-primary-button-label-attribution = Emba’egueru { $previo
 mr1-onboarding-theme-header = Eñemomba’e hese
 mr1-onboarding-theme-subtitle = Eñemomba’e { -brand-short-name } peteĩ téma ndive
 mr1-onboarding-theme-secondary-button-label = Ani ko’ág̃a
-newtab-wallpaper-onboarding-title = Eiporukuaa sa’y sa’imi
-newtab-wallpaper-onboarding-subtitle = Eiporavo mba’erechaha rugua emoporãve hag̃ua tendayke pyahu
-newtab-wallpaper-onboarding-primary-button-label = Emoĩ mba’erechaha rugua
 # System theme uses operating system color settings
 mr1-onboarding-theme-label-system = Téma apopyvusu
 mr1-onboarding-theme-label-light = Tesakã
@@ -363,6 +360,7 @@ onboarding-gratitude-security-and-privacy-title = { -brand-short-name } oĩ tapi
 onboarding-gratitude-security-and-privacy-subtitle = Aguyje eiporu haguére { -brand-short-name }, oykekóva Fundación Mozilla. Nepytyvõ rupive, romba’apo Ñanduti hekorosã ha ijuruja hag̃ua opavavetépe g̃uarã.
 # Sign up or Sign in screen
 onboarding-sign-up-title = Embojuehe opavave mba’e’oka ndive
+onboarding-sign-up-description = Eñemboheraguapy ereko hag̃ua mba’ete ha opaite marandu guasu — ñe’ẽñemi, techaukaha ha hetave — oñeñongatúta tekorosãme ha erekóta eike vove oimeraẽ mba’e’okápe.
 onboarding-sign-up-button = Emoinge térã eñemboheraguapy
 onboarding-sign-up-secondary-button = Eñepyrũ eikundaha
 
@@ -397,6 +395,8 @@ onboarding-many-tabs-title = Ne rendayke, ha’eháicha
 onboarding-many-tabs-subtitle = ¿Ereko heta tendayke jurujápe? Ehecha emohenda yke gotyo ehecha hag̃ua hasy’ỹ hag̃uáicha. Térã emantene ymaveguaréicha tendayke ndive. Emoambue ejapose vove.
 # Setup screen for vertical tabs - focused variation
 onboarding-focused-tabs-title = Eiporavo tendayke ra’ãngarã
+# Setup screen for vertical tabs - subtitle for focused variation
+onboarding-focused-tabs-subtitle = Jehechauka nepytyvõva epáy hag̃ua, eiporu umi tendayke ykegua. Térã eiporavo ojeporumeméva tendayke oĩva yvate gotyo. Emoambue ejapose vove.
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
 onboarding-new-vertical-tabs-label = Tendayke yke gotyo
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
@@ -445,16 +445,23 @@ onboarding-checklist-sign-up = Eike térã eñemboheraguapy ne mba’etépe
 
 tab-groups-onboarding-feature-callout-title = Eiporu tendayke aty eime porãve ha epayve hag̃ua
 tab-groups-onboarding-feature-callout-subtitle = Eñeorganisa emoĩvo peteĩ tendayke ambuéva ári emoheñói hag̃ua aty peteĩha.
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-create-group-title-3 = Ejuhu aty rendayke poravoha Tysýi opaite tendayképe ejapose vove.
 tab-groups-onboarding-create-group-title-2 = Ag̃aite ejuhukuaátama ne rendayke aty ko’ápe.
 tab-groups-onboarding-create-group-no-alltabs-button-title = Ejuhu nde atykuéra ehekávo ñeikundaha rupápe.
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-saved-groups-title-3 = Embotývo tendayke aty, embojuruja jey poravoha Tysýi guive opaite tendayke ejapose vove.
 tab-groups-onboarding-saved-groups-title-2 = Emboty vove tendayke aty, embojurujakuaa jey ko’ápe ejapose vove.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Ejuhu nde atykuéra oñembotýva ehekávo ñeikundaha rupápe.
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-session-restore-title-2 = Embojuruja jey tendayke aty poravoha Tysýi opaite tendayképe ejapose vove.
 tab-groups-onboarding-session-restore-title = Embojuruja jey ne rendayke aty ápe ejapose vove.
 tab-groups-onboarding-dismiss = MONEĨ
 
 ## Multi Profiles feature onboarding messages
 
 multi-profile-spotlight-title = Emomaitei { -brand-product-name } mba’etekuéra
+multi-profile-spotlight-body = Eva pya’e ñeikundaha tembiapo ha ñembosaraigua. Umi mba’ete oñongatumem marandu ñeikundahagua, oikehápe jeheka rembiasakue ha ñe’ẽñemi, mombyrymbyry oĩ hag̃uáicha hekopete.
 multi-profile-spotlight-cta = Emoheñói mba’ete
 multi-profile-callout-title = Emoheñói heta mba’ete emba’apo ha ñembosarairã
 multi-profile-callout-subtitle = Umi mba’ete omoneĩ eikuaavévo marandu ñeikundaha rehegua, ikatúva jeheka rembiasakue ha ñe’ẽñemi, oñondive’ỹva.

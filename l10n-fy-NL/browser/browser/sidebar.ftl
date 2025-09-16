@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = AI-chatbot
-menu-view-review-checker =
-    .label = Beoardielingskontrôle
 menu-view-contextual-password-manager =
     .label = Wachtwurden
 sidebar-options-menu-button =
@@ -70,6 +68,7 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Sydbalke by oanwizen útklappe
+sidebar-manage-extensions = Utwreidingen beheare
 
 ## Labels for sidebar context menu items
 
@@ -103,6 +102,10 @@ sidebar-context-menu-customize-sidebar =
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Ljepblêd op { $deviceName } slute
+sidebar-context-menu-remove-extension2 =
+    .label = Fuortsmite út { -brand-short-name }
+sidebar-context-menu-unpin-extension =
+    .label = Fuortsmite út sydbalke
 
 ## Labels for sidebar history context menu items
 
@@ -125,10 +128,10 @@ sidebar-menu-bookmarks-label =
     .label = Blêdwizers
 sidebar-menu-customize-label =
     .label = Sidebalke oanpasse
-sidebar-menu-review-checker-label =
-    .label = Beoardielingskontrôle
 sidebar-menu-contextual-password-manager-label =
     .label = Wachtwurden
+sidebar-menu-more-tools-label =
+    .label = Mear ark
 
 ## Tooltips for sidebar menu items.
 
@@ -212,3 +215,7 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .tooltiptext = Sidebalke ferstopje ({ $shortcut })
     .label = Sidebalken
+# Promotional message displayed in the expanded sidebar state for Vertical Tabs
+# users who do not have any pinned tabs. Indicates that they can drop tabs in
+# this area to pin them.
+sidebar-pins-promo-text = Sleep wichtige ljepblêden hjirhinne om se foar de hân te hâlden

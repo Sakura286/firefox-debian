@@ -471,7 +471,10 @@ available-updates-heading = Elérhető frissítések
 recent-updates-heading = Legutóbbi frissítések
 release-notes-loading = Betöltés…
 release-notes-error = Sajnáljuk, de hiba történt a kiadási megjegyzések betöltésekor.
+addon-permissions-heading = Jogosultságok
 addon-permissions-empty2 = Ez a kiegészítő nem igényel semmilyen engedélyt.
+addon-permissions-required-label = Kötelező:
+addon-permissions-optional-label = Nem kötelező:
 addon-permissions-empty = Ez a kiegészítő nem igényel semmilyen engedélyt
 addon-permissions-required = Az alapvető funkciókhoz szükséges engedélyek:
 addon-permissions-optional = A további funkciókhoz szükséges engedélyek:
@@ -530,8 +533,6 @@ details-notification-hard-blocked-other =
     .message = Ez a kiegészítő a Mozilla irányelveinek megsértése miatt blokkolva lett, és le lett tiltva.
 details-notification-unsigned-link = További információ
 details-notification-blocked = A(z) { $name } le lett tiltva biztonsági vagy stabilitási problémák miatt.
-details-notification-blocked2 =
-    .message = A(z) { $name } le lett tiltva biztonsági vagy stabilitási problémák miatt.
 details-notification-blocked-link2 = Részletek megtekintése
 details-notification-soft-blocked-extension-disabled =
     .message = Ez a kiegészítő a Mozilla irányelveinek megsértése miatt korlátozva lett, és le lett tiltva. Engedélyezheti, de ez kockázatos lehet.
@@ -544,8 +545,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Részletek megtekintése
 details-notification-blocked-link = További információ
 details-notification-softblocked = A(z) { $name } biztonsági vagy stabilitási problémát okoz.
-details-notification-softblocked2 =
-    .message = A(z) { $name } biztonsági vagy stabilitási problémát okoz.
 details-notification-softblocked-link = További információ
 details-notification-gmp-pending = { $name } hamarosan telepítésre kerül.
 details-notification-gmp-pending2 =
@@ -571,6 +570,10 @@ permissions-data-addon-button = Engedélyek és adatok
 # Variables:
 #   $extensionName (String) - Name of the extension
 mlmodel-extension-label = A(z) { $extensionName } kiegészítő használja
+addon-permissions-data-collection-heading = Adatgyűjtés
+addon-permissions-data-collection-empty = A fejlesztő szerint ez a kiegészítő nem igényel adatgyűjtést.
+addon-data-collection-provided = A kiegészítő fejlesztője által megadott információ
+addon-data-collection-learnmore = Tudjon meg többet az adatgyűjtésről
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 

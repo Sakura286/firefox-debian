@@ -4,9 +4,6 @@
 
 do-not-track-description = Передавати вебсайтам сигнал “Не стежити”
 do-not-track-removal = Ми більше не підтримуємо сигнал “Не відстежувати”
-do-not-track-description2 =
-    .label = Надсилати вебсайтам запит “Не стежити”
-    .accesskey = ж
 do-not-track-learn-more = Докладніше
 do-not-track-option-default-content-blocking-known =
     .label = Лише якщо { -brand-short-name } налаштовано блокувати відомі елементи стеження
@@ -15,7 +12,7 @@ do-not-track-option-always =
 global-privacy-control-description =
     .label = Вказувати вебсайтам не продавати мої дані та не ділитися ними
     .accesskey = к
-non-technical-privacy-header = Налаштування приватності вебсайту
+non-technical-privacy-header = Налаштування приватності вебсайтів
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -186,7 +183,7 @@ warn-on-open-many-tabs =
     .label = Попереджати, коли відкриття великої кількості вкладок може сповільнити роботу { -brand-short-name }
     .accesskey = л
 switch-to-new-tabs =
-    .label = При відкритті посилання, зображення чи медіа в новій вкладці, одразу ж перемикатись на неї
+    .label = Відкриваючи посилання, зображення чи медіа в новій вкладці, одразу ж перемикатись на неї
     .accesskey = й
 show-tabs-in-taskbar =
     .label = Показувати нариси вкладок у панелі завдань Windows
@@ -247,7 +244,7 @@ browser-layout-show-sidebar-desc = Швидкий доступ до заклад
 ## General Section - Language & Appearance
 
 language-and-appearance-header = Мова і зовнішній вигляд
-preferences-web-appearance-header = Зовнішній вигляд сайту
+preferences-web-appearance-header = Зовнішній вигляд сайтів
 preferences-web-appearance-description = Деякі вебсайти адаптують свою колірну схему відповідно до ваших уподобань. Виберіть, яку колірну схему ви хочете використовувати для цих сайтів.
 preferences-web-appearance-choice-auto = Автоматично
 preferences-web-appearance-choice-light = Світла
@@ -271,15 +268,11 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = Вибрані кольори мають перевагу над зовнішнім виглядом вебсайту. <a data-l10n-name="colors-link">Керувати кольорами</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = Вибрані кольори мають перевагу над зовнішнім виглядом вебсайту.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Керуйте темами { -brand-short-name } у розділі <a data-l10n-name="themes-link">Розширення й теми</a>
 preferences-contrast-control-header = Керування контрастом
-preferences-contrast-control-description = Вебсайти мають різні кольори переднього і заднього плану. Налаштуйте { -brand-short-name } на використання однакових кольорів на вебсайтах для кращої читабельності.
+preferences-contrast-control-description = Вебсайти мають різні кольори переднього і заднього плану. Налаштуйте використання однакових кольорів у { -brand-short-name } на різних вебсайтах для кращого сприйняття.
 preferences-contrast-control-use-platform-settings =
     .label = Автоматично (налаштування системи)
     .accesskey = А
@@ -364,6 +357,9 @@ download-choose-folder =
 download-always-ask-where =
     .label = Завжди запитувати де зберегти файли
     .accesskey = ж
+download-private-browsing-delete =
+    .label = Видаляти файли, завантажені в режимі приватного перегляду, після закриття всіх приватних вікон
+    .accesskey = я
 applications-header = Програми
 applications-description = Оберіть, як { -brand-short-name } оброблятиме файли, які ви завантажуєте з Інтернету, або програми, якими ви користуєтесь під час перегляду.
 applications-filter =
@@ -572,7 +568,7 @@ network-proxy-connection-settings =
 ## Home Section
 
 home-new-windows-tabs-header = Нові вікна і вкладки
-home-new-windows-tabs-description2 = Оберіть, що ви бачите при відкритті домівки, нових вікон та вкладок.
+home-new-windows-tabs-description2 = Оберіть, що ви хочете бачити, відкриваючи домівку, нові вікна і вкладки.
 
 ## Home Section - Home Page Customization
 
@@ -654,6 +650,12 @@ home-prefs-weather-header =
     .label = Погода
 home-prefs-weather-description = Точний прогноз погоди на сьогодні
 home-prefs-weather-learn-more-link = Докладніше
+home-prefs-trending-search-header =
+    .label = Популярні пошукові запити
+home-prefs-trending-search-description = Популярні пошукові запити
+# "Support" here means to help sustain or contribute to something, especially through funding or sponsorship.
+home-prefs-support-firefox-header =
+    .label = Підтримка { -brand-product-name }
 home-prefs-mission-message = Наші спонсори підтримують нашу місію зі створення кращого інтернету
 home-prefs-mission-message-learn-more-link = Дізнайтеся як
 # Variables:
@@ -711,7 +713,7 @@ search-show-suggestions-private-windows =
 suggestions-addressbar-settings-generic2 = Змінити налаштування для інших пропозицій панелі адреси
 search-suggestions-cant-show = Пошукові пропозиції не будуть показуватись в панелі адреси, тому що ви налаштували { -brand-short-name } ніколи не запам'ятовувати історію.
 search-one-click-header2 = Пошукові скорочення
-search-one-click-desc = Оберіть альтернативні пошукові системи, що з'являються під рядками адреси і пошуку, коли ви починаєте вводити ключове слово.
+search-one-click-desc = Оберіть альтернативні пошукові системи, що з'являються під панелями адреси і пошуку, коли ви починаєте вводити ключове слово.
 search-choose-engine-column =
     .label = Пошукова система
 search-choose-keyword-column =
@@ -725,6 +727,9 @@ search-remove-engine =
 search-add-engine =
     .label = Додати
     .accesskey = т
+search-edit-engine =
+    .label = Редагувати
+    .accesskey = г
 search-find-more-link = Знайти інші пошукові системи
 # This warning is displayed when the chosen keyword is already in use
 # ('Duplicate' is an adjective)
@@ -733,6 +738,10 @@ search-keyword-warning-title = Ключове слово вже використ
 #   $name (string) - Name of a search engine.
 search-keyword-warning-engine = Ви вибрали ключове слово, яке вже використовується для “{ $name }”. Вкажіть інше.
 search-keyword-warning-bookmark = Ви вибрали ключове слово, яке вже використовується для закладки. Вкажіть інше.
+# This warning is displayed when the chosen name is already in use.
+# Variables:
+#   $name (string) - Name of a search engine.
+edit-engine-name-warning-duplicate = Вже є пошукова система з назвою "{ $name }". Вкажіть іншу назву.
 remove-engine-confirmation = Ви дійсно хочете вилучити цю пошукову систему?
 remove-engine-remove = Вилучити
 remove-addon-engine-alert = Щоб вилучити цю пошукову систему, видаліть пов'язаний з нею додаток.
@@ -1049,7 +1058,7 @@ autofill-reauth-payment-methods-checkbox = Вимагати входу на пр
 
 ## Privacy Section - History
 
-history-header = Історія відвідувань
+history-header = Історія
 # This label is followed, on the same line, by a dropdown list of options
 # (Remember history, etc.).
 # In English it visually creates a full sentence, e.g.
@@ -1208,7 +1217,7 @@ addressbar-restore-dismissed-suggestions-button =
 ## Privacy Section - Content Blocking
 
 content-blocking-enhanced-tracking-protection = Розширений захист від стеження
-content-blocking-section-top-level-description = Елементи стеження переслідують вас в мережі з метою збору інформації про ваші звички та інтереси. { -brand-short-name } блокує багато такого стеження, а також інші підозрілі скрипти.
+content-blocking-section-top-level-description = Елементи стеження переслідують вас в інтернеті з метою збору інформації про ваші звички та інтереси. { -brand-short-name } блокує багато такого стеження, а також інші зловмисні скрипти.
 content-blocking-learn-more = Докладніше
 content-blocking-fpi-incompatibility-warning = Ви використовуєте First Party Isolation (FPI), що замінює деякі налаштування файлів cookie { -brand-short-name }.
 # There is no need to translate "Resist Fingerprinting (RFP)". This is a
@@ -1260,8 +1269,13 @@ content-blocking-etp-standard-tcp-rollout-description = Функція Total Coo
 content-blocking-etp-standard-tcp-rollout-learn-more = Докладніше
 content-blocking-etp-standard-tcp-title = Включає Total Cookie Protection – нашу найпотужнішу функцію приватності
 content-blocking-warning-title = Увага!
+content-blocking-and-isolating-etp-warning-description-3 = Цей параметр може вплинути на належну роботу вебсайтів та їх вмісту. Ми забезпечуємо необов'язкові винятки для вебсайтів, на які може вплинути ваша конфігурація. Щоб зменшити ймовірність пошкодження вебсайтів, дозвольте ці винятки відстеження. Якщо сайт виглядає пошкодженим, ви можете вимкнути захист від стеження для нього, щоб завантажити весь вміст і повідомити про проблему, щоб ми могли виправити її для всіх користувачів.
 content-blocking-and-isolating-etp-warning-description-2 = Цей параметр може спричиняти неправильну роботу деяких вебсайтів. Якщо сайт здається пошкодженим, ви можете вимкнути захист від стеження для такого сайту, щоб завантажити весь вміст.
 content-blocking-warning-learn-how = Навчитися
+content-blocking-baseline-exceptions =
+    .label = Дозволити { -brand-short-name } автоматично застосовувати винятки для запобігання збоям у роботі вебсайтів.
+content-blocking-convenience-exceptions =
+    .label = Також автоматично застосовувати винятки, необхідні для виправлення лише незначних проблем і забезпечення доступності зручних функцій.
 content-blocking-reload-description = Вам необхідно перезавантажити вкладки для застосування змін.
 content-blocking-reload-tabs-button =
     .label = Перезавантажити всі вкладки
@@ -1355,7 +1369,7 @@ permissions-block-popups-exceptions-button =
     .accesskey = В
     .searchkeywords = popups
 permissions-addon-install-warning =
-    .label = Попереджати при спробі вебсайтів встановити додаток
+    .label = Попереджати про спроби вебсайтів встановити додатки
     .accesskey = ж
 permissions-addon-exceptions =
     .label = Винятки…
@@ -1409,8 +1423,6 @@ addon-recommendations-link = Докладніше
 # or builds with no Telemetry support available.
 collection-health-report-disabled = Відправлення даних вимкнено для цієї конфігурації збірки
 collection-backlogged-crash-reports-with-link = Дозволити { -brand-short-name } надсилати звіти про збої від вашого імені <a data-l10n-name="crash-reports-link">Докладніше</a>
-    .accesskey = м
-collection-backlogged-crash-reports = Дозволити { -brand-short-name } надсилати звіти про збої від вашого імені
     .accesskey = м
 privacy-segmentation-section-header = Нові функції, які покращують ваш перегляд
 privacy-segmentation-section-description = Коли ми пропонуємо функції, які використовують ваші дані для кращої персоналізації браузера:
@@ -1510,7 +1522,7 @@ preferences-doh-expand-section =
 preferences-doh-setting-default =
     .label = Типовий захист
     .accesskey = Т
-preferences-doh-default-desc = { -brand-short-name } вирішує, коли використовувати захищену DNS для захисту вашої приватності.
+preferences-doh-default-desc = { -brand-short-name } вирішує, коли використовувати захищену DNS для вашої приватності.
 preferences-doh-default-detailed-desc-1 = Використовувати захищену DNS у регіонах, де вона доступна
 preferences-doh-default-detailed-desc-2 = Використовувати ваш типовий DNS-перетворювач у разі проблем із провайдером захищеної DNS
 preferences-doh-default-detailed-desc-3 = Використовувати локального провайдера, якщо це можливо

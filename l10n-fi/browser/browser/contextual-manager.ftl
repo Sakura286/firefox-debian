@@ -18,6 +18,7 @@ contextual-manager-passwords-command-import-from-browser = Tuo toisesta selaimes
 contextual-manager-passwords-command-import = Tuo tiedostosta…
 contextual-manager-passwords-command-export = Vie salasanat
 contextual-manager-passwords-command-remove-all = Poista kaikki salasanat
+contextual-manager-passwords-command-options = Asetukset
 contextual-manager-passwords-command-settings = Asetukset
 contextual-manager-passwords-command-help = Ohje
 contextual-manager-passwords-os-auth-dialog-caption = { -brand-full-name }
@@ -65,6 +66,12 @@ contextual-manager-passwords-import-success-heading =
 #   $added (number) - Number of added passwords
 #   $modified (number) - Number of modified passwords
 contextual-manager-passwords-import-success-message = Uudet: { $added }, Päivitetty: { $modified }
+# Variables
+#   $added (number) - Number of added passwords
+#   $modified (number) - Number of modified passwords
+#   $no_change (number) - Number of duplicate passwords
+#   $error (number) - Number of invalid passwords
+contextual-manager-passwords-import-success-message-2 = Uudet: { $added }, Päivitetty: { $modified }, Kaksoiskappaleet: { $no_change }, Virheet: { $error }
 contextual-manager-passwords-import-detailed-report = Näytä yksityiskohtainen raportti
 contextual-manager-passwords-import-success-button = Valmis
 contextual-manager-passwords-import-error-heading-and-message =
@@ -154,6 +161,12 @@ contextual-manager-passwords-password-already-exists-error-button = Siirry salas
 contextual-manager-passwords-update-password-success-heading =
     .heading = Salasana tallennettu
 contextual-manager-passwords-update-password-success-button = Valmis
+contextual-manager-passwords-update-username-success-heading-3 =
+    .heading = Käyttäjätunnus tallennettu
+contextual-manager-passwords-update-username-success-heading-2 =
+    .heading = Käyttäjätunnus lisätty
+contextual-manager-passwords-update-username-success-heading =
+    .heading = Käyttäjätunnus tallennettu
 # Message to confirm successful removal of a password/passwords.
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-delete-password-success-heading =
@@ -200,17 +213,21 @@ contextual-manager-passwords-no-username-heading-and-message =
     .heading = Lisää käyttäjätunnus
     .message = Lisää käyttäjätunnus kirjautuaksesi nopeammin.
 contextual-manager-passwords-add-username-button = Lisää käyttäjätunnus
+contextual-manager-passwords-title = Salasanat
 
 ## Login Form
 
 contextual-manager-passwords-create-label =
     .label = Lisää salasana
+contextual-manager-passwords-update-label =
+    .label = Päivitä salasana
 contextual-manager-passwords-edit-label =
     .label = Muokkaa salasanaa
 contextual-manager-passwords-remove-label =
     .title = Poista salasana
 contextual-manager-passwords-origin-tooltip = Anna tarkka osoite, jossa kirjaudut tälle sivustolle.
 contextual-manager-passwords-username-tooltip = Anna käyttäjätunnus, sähköpostiosoite tai tilin numero, jota käytät kirjautumiseen.
+contextual-manager-passwords-password-tooltip-2 = Kirjoita salasana kirjautuaksesi tälle tilille.
 contextual-manager-passwords-password-tooltip = Anna salasana, jolla kirjaudut sisään tälle tilille.
 
 ## Password Card
@@ -262,6 +279,24 @@ contextual-manager-view-alert-heading =
     .heading = Näytä hälytys
 contextual-manager-view-alert-button =
     .tooltiptext = Katselmoi hälytys
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-heading-2 =
+    .heading =
+        { $count ->
+            [1] Näytä hälytys
+            [one] Näytä hälytys
+           *[other] Näytä hälytykset
+        }
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-button-2 =
+    .tooltiptext =
+        { $count ->
+            [1] Katselmoi hälytys
+            [one] Katselmoi hälytys
+           *[other] Katselmoi hälytykset
+        }
 contextual-manager-show-password-button =
     .aria-label = Näytä salasana
     .title = Näytä salasana
@@ -271,6 +306,7 @@ contextual-manager-hide-password-button =
 # The message displayed when the search text does not match any of the user's saved logins.
 contextual-manager-passwords-no-passwords-found-header =
     .heading = Salasanoja ei löytynyt
+contextual-manager-passwords-no-passwords-found-message-2 = Kokeile eri hakusanaa ja hae uudelleen.
 contextual-manager-passwords-no-passwords-found-message = Salasanoja ei löytynyt. Hae eri hakuehdoilla ja yritä uudelleen.
 
 ## When the user has no saved passwords, we display the following messages to inform the user they can save
@@ -285,6 +321,8 @@ contextual-manager-passwords-no-passwords-message = Kaikki salasanat ovat salatt
 contextual-manager-passwords-no-passwords-get-started-message = Aloita lisäämällä salasanat tänne.
 # This string is displayed in a button. If the user clicks it, they will be taken to a form to create a new password.
 contextual-manager-passwords-add-manually = Lisää manuaalisesti
+# This string encourages the user to save their passwords in Firefox (the "safe spot").
+contextual-manager-passwords-no-passwords-header-2 = Tallenna salasanasi turvalliseen paikkaan
 
 ## When the user cancels a login that's currently being edited, we display a message to confirm whether
 ## or not the user wants to discard their current edits to the login.
@@ -301,3 +339,8 @@ contextual-manager-passwords-remove-all-passwords-checkbox =
         [one] Kyllä, poista salasana
        *[other] Kyllä, poista salasanat
     }
+# This string informs the user they need to provide their primary password for FireFox to access their saved passwords in Firefox.
+contextual-manager-primary-password-reauth-header = Näet tallennetut salasanasi kirjoittamalla pääsalasanasi.
+# This string informs the user their primary password is used to authenticate and access their passwords
+contextual-manager-primary-password-reauth-button = Kirjoita pääsalasana
+contextual-manager-primary-password-learn-more-link = Lue lisää

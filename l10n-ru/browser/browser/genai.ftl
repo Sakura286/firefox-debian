@@ -51,11 +51,20 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Спросить у { $provider }
+genai-menu-open-generic =
+    .label = Открыть ИИ-чат-бот
+# $provider (string) - name of the provider
+genai-menu-open-provider =
+    .label = Открыть { $provider }
 genai-menu-remove-generic =
     .label = Удалить ИИ-чат-бот
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = Удалить { $provider }
+genai-menu-remove-sidebar =
+    .label = Удалить с боковой панели
+genai-menu-new-badge = Новый
+genai-menu-summarize-page = Резюме по странице
 genai-input-ask-generic =
     .placeholder = Спросить у ИИ-чат-бота…
 # $provider (string) - name of the provider
@@ -84,6 +93,18 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Скрыть ярлык чат-бота
+genai-menu-choose-chatbot =
+    .label = Выберите ИИ-чат-бот
+genai-menu-ask-generic-2 =
+    .label = Спросить ИИ-чат-бота
+    .accesskey = h
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = Спросить { $provider }
+    .accesskey = h
+genai-menu-no-provider-2 =
+    .label = Спросить ИИ-чат-бота
+    .accesskey = h
 
 ## Chatbot header
 
@@ -107,6 +128,15 @@ genai-options-hide-shortcut =
     .label = Скрывать ярлык при выделении текста
 genai-options-about-chatbot =
     .label = Об ИИ-чат-ботах в { -brand-short-name }
+
+## Chatbot message
+
+genai-page-warning =
+    .message = Так как страница длинная, это частичное описание.
+
+## Chatbot footer
+
+genai-page-button-summarize = Резюме по странице
 
 ## Chatbot onboarding
 
@@ -142,6 +172,15 @@ genai-onboarding-select-primary = Начать чат
 genai-chatbot-contextual-title = Используйте ИИ-чат-бот без переключения вкладок
 genai-chatbot-contextual-subtitle = Общайтесь и сёрфите одновременно, добавив ИИ-чат-бот на боковую панель { -brand-short-name }.
 genai-chatbot-contextual-button = Выберите чат-бот
+genai-chatbot-summarize-title = Новинка! Получайте резюме страниц одним щелчком
+genai-chatbot-summarize-button = Резюме по странице
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-provider-subtitle = Щёлкните правой кнопкой мыши по вашему ИИ-чат-боту на боковой панели и выберите «Резюме по странице».
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-generic-subtitle = Щёлкните правой кнопкой мыши по кнопке с блестками в боковой панели и выберите «Резюме по странице». В первый раз вы также выберете ИИ-чат-бот.
+# “Summarize page” should be consistent with the translation for the string genai-page-button-summarize
+genai-chatbot-summarize-footer-provider-subtitle = Откройте свой ИИ-чат-бот на боковой панели и выберите внизу «Резюме по странице».
+genai-chatbot-summarize-footer-generic-subtitle = Добавьте ИИ-чат-бот на боковую панель { -brand-short-name }, чтобы быстро получать резюме по страницам.
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -188,3 +227,44 @@ link-preview-reading-time =
         [few] { $range } минуты чтения
        *[many] { $range } минут чтения
     }
+# Error message displayed when a link preview cannot be generated
+link-preview-error-message = Мы не можем предпросмотреть эту ссылку
+# Text for the link to visit the original URL when in error state
+link-preview-visit-link = Перейти по ссылке
+# Error message when we can't generate key points (summary highlights or main ideas of page content) for a page
+link-preview-generation-error-missing-data = Мы не можем сгенерировать ключевые точки для этой веб-страницы.
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = Что-то пошло не так.
+# Text for the retry link when generation fails
+link-preview-generation-retry = Попробовать снова
+# Button that opens the Link Preview settings
+link-preview-settings-button =
+    .title = Настройки предпросмотра ссылок
+link-preview-settings-enable =
+    .label = Включить предпросмотр ссылок
+    .description = Чтобы увидеть заголовок страницы, описание и т.д., воспользуйтесь сочетанием клавиш или щёлкните правой кнопкой мыши на ссылке.
+link-preview-settings-key-points =
+    .label = Разрешить ИИ читать начало страницы и генерировать ключевые точки
+link-preview-settings-long-press =
+    .label = Быстрый доступ: Нажмите и удерживайте ссылку в течение 1 секунды (длительное нажатие)
+# Title that appears when user is shown the opt-in flow for link previews
+link-preview-optin-title = Увидеть больше с ИИ?
+# Message that appears when user is shown the opt-in flow for link previews
+link-preview-optin-message = { -brand-short-name } использует ИИ для чтения начала страницы и генерации нескольких ключевых точек. Чтобы обеспечить приоритет вашей приватности, это происходит на вашем устройстве.
+# Onboarding card title for long press
+link-preview-onboarding-title-long-press = Новинка: Нажмите и удерживайте любую ссылку для предпросмотра
+# Onboarding card description for long press
+link-preview-onboarding-description-long-press = Посмотрите краткое описание, время чтения и другие параметры, чтобы решить, стоит ли открывать ссылку. Также доступно по щелчку правой кнопкой мыши.
+# Header for the key points section
+link-preview-key-points-header = Ключевые точки
+# Disclaimer for AI-generated key points
+link-preview-key-points-disclaimer = Ключевые точки сгенерированы ИИ и могут содержать ошибки.
+# Progress message for the first-time setup
+# $progress (number) - The percentage value 1-100 indicating the progress of the setup.
+link-preview-setup = Первая настройка • <strong>{ $progress }%</strong>
+# Message indicating faster performance after initial setup
+link-preview-setup-faster-next-time = В следующий раз вы увидите ключевые точки быстрее.
+# Onboarding card See a preview button
+link-preview-onboarding-button = Смотреть предпросмотр
+# Onboarding card Close button
+link-preview-onboarding-close = Закрыть

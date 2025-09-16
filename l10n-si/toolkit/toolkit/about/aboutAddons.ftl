@@ -433,12 +433,8 @@ details-notification-unsigned2 =
     .message = { -brand-short-name } හි භාවිතයට { $name } සත්‍යාපනය කළ නොහැකිය. ප්‍රවේශම්ව ඉදිරියට යන්න.
 details-notification-unsigned-link = වැඩිදුර තොරතුරු
 details-notification-blocked = ආරක්‍ෂණ හෝ ස්ථායිතා දෝෂ නිසා { $name } අබල කර ඇත.
-details-notification-blocked2 =
-    .message = ආරක්‍ෂණ හෝ ස්ථායිතා දෝෂ නිසා { $name } අබල කර ඇත.
 details-notification-blocked-link = වැඩිදුර තොරතුරු
 details-notification-softblocked = { $name } හි ආරක්‍ෂණ හෝ ස්ථායිතා දෝෂ තිබේ.
-details-notification-softblocked2 =
-    .message = { $name } හි ආරක්‍ෂණ හෝ ස්ථායිතා දෝෂ තිබේ.
 details-notification-softblocked-link = වැඩිදුර තොරතුරු
 details-notification-gmp-pending = { $name } මොහොතකින් ස්ථාපනය වනු ඇත.
 details-notification-gmp-pending2 =
@@ -448,10 +444,3 @@ details-notification-gmp-pending2 =
 
 plugins-gmp-license-info = බලපත්‍ර තොරතුරු
 plugins-gmp-privacy-info = පෞද්ගලිකත්‍ව තොරතුරු
-
-## Headings for the Permissions tab in `about:addons` when the data collection
-## feature is enabled.
-
-
-## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
-

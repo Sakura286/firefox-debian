@@ -104,6 +104,34 @@ perplexity-callout-primary-label = Спросить Perplexity
 perplexity-callout-secondary-label-1 = Скрыть
 perplexity-callout-secondary-label-2 = Понятно
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Пароль сохранён. Давайте сделаем резервную копию.
+fxa-adoption-passwords-subtitle = Защитите свои пароли, синхронизируя их с устройствами с использованием шифрования.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Зарегистрироваться
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = Не потеряйте всё, что вы сохранили, при переходе на Windows 11.
+windows-10-eos-sync-urgency-subtitle-1 = Выполните синхронизацию сейчас, чтобы обезопасить и легко восстановить ваши закладки, пароли и настройки { -brand-short-name }.
+windows-10-eos-sync-urgency-title-2 = Прощаемся с Windows 10? Защитите свои данные при переходе.
+windows-10-eos-sync-urgency-subtitle-2 = Даже если вы не используете { -brand-short-name } каждый день, используйте синхронизацию, чтобы хранить закладки и пароли в безопасном и доступном месте.
+windows-10-eos-sync-new-device-title-1 = Не рискуйте начать сначала на следующем устройстве.
+windows-10-eos-sync-new-device-subtitle-1 = Проводите синхронизацию, чтобы перенести свои закладки, пароли и предпочитаемые настройки на { -brand-short-name } при переходе.
+windows-10-eos-sync-new-device-title-2 = Переходите на новое устройство? Не потеряйте то, что важно.
+windows-10-eos-sync-new-device-subtitle-2 = Независимо от того, как часто вы используете { -brand-short-name }, синхронизация защищает ваши закладки, пароли и настройки.
+windows-10-eos-sync-new-device-primary-label = Синхронизировать
+windows-10-eos-sync-general-title-1 = Защитите { -brand-short-name }, который вы сделали своим.
+windows-10-eos-sync-general-subtitle-1 = Делайте резервные копии и синхронизируйте свои пароли, закладки, настройки и другие данные, чтобы сохранить то, на что вы рассчитываете.
+windows-10-eos-sync-general-title-2 = Пришло время создать резервную копию ваших паролей и закладок.
+windows-10-eos-sync-general-subtitle-2 = Проведите синхронизацию сейчас, чтобы защитить свои данные, которые вы доверяете { -brand-short-name }, и получите к ним доступ в любом месте, в любое время.
+windows-10-eos-sync-tour-title-1 = Слишком много вкладок? Наведите порядок с помощью групп вкладок.
+windows-10-eos-sync-tour-subtitle-1 = Перетащите одну вкладку поверх другой, чтобы создать группу и держать всё в порядке.
+windows-10-eos-sync-tour-title-2 = Будьте организованы для Windows 11.
+windows-10-eos-sync-tour-subtitle-2 = Синхронизируйте свои закладки, пароли и настройки, чтобы сохранить их перед переходом.
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Показывать заголовки вкладок на боковой панели
@@ -124,6 +152,17 @@ vertical-tabs-callout-2-subtitle = Этот макет позволяет лег
 sidebar-pins-callout-title = Потеряли важные вкладки?
 sidebar-pins-callout-subtitle = Попробуйте закрепить их, что удержит их наверху вашего списка вкладок. Нажмите правой кнопкой мыши на вкладке, которую хотите закрепить, и выберите «Закрепить вкладку».
 sidebar-pins-callout-cta-button = Закрепить вкладку
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Держите важные вкладки под рукой
+pin-tabs-callout-1-subtitle = Перетащите вкладку в начало панели вкладок, чтобы закрепить её. Или щёлкните правой кнопкой мыши и выберите Закрепить вкладку.
+pin-tabs-callout-cta-1-button = Закрепить эту вкладку
+pin-tabs-callout-2-title = Закрепляйте вкладки, которые вы посещаете чаще всего
+pin-tabs-callout-2-subtitle = Чтобы закрепить любую вкладку, перетащите её в начало панели вкладок. Или щёлкните правой кнопкой мыши и выберите Закрепить вкладку.
+pin-tabs-callout-cta-2-button = Закрепить эту вкладку
+pin-tabs-callout-3-title = Держите важные сайты под рукой
+pin-tabs-callout-4-title = Закрепляйте сайты, которые вы посещаете чаще всего
 
 ## Sidebar Onboarding Strings
 

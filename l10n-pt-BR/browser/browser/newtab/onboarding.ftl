@@ -55,9 +55,6 @@ mr1-onboarding-import-primary-button-label-attribution = Importar do { $previous
 mr1-onboarding-theme-header = Deixe do seu jeito
 mr1-onboarding-theme-subtitle = Personalize o { -brand-short-name } com um tema.
 mr1-onboarding-theme-secondary-button-label = Agora não
-newtab-wallpaper-onboarding-title = Experimente um toque de cores
-newtab-wallpaper-onboarding-subtitle = Escolha uma imagem de fundo para dar um novo visual à página de nova aba.
-newtab-wallpaper-onboarding-primary-button-label = Definir imagem de fundo
 # System theme uses operating system color settings
 mr1-onboarding-theme-label-system = Tema do sistema
 mr1-onboarding-theme-label-light = Claro
@@ -243,7 +240,7 @@ mr2022-onboarding-import-primary-button-label-no-attribution = Importar do naveg
 mr2022-onboarding-colorway-title = Escolha uma cor que te inspira
 mr2022-onboarding-colorway-subtitle = Vozes independentes podem mudar a cultura.
 mr2022-onboarding-colorway-primary-button-label-continue = Definir e continuar
-mr2022-onboarding-existing-colorway-checkbox-label = Torne a { -firefox-home-brand-name } sua tela inicial colorida
+mr2022-onboarding-existing-colorway-checkbox-label = Torne a { -firefox-home-brand-name } sua página inicial colorida
 mr2022-onboarding-colorway-label-default = Padrão
 mr2022-onboarding-colorway-tooltip-default2 =
     .title = Cores atuais do { -brand-short-name }
@@ -447,10 +444,16 @@ onboarding-checklist-sign-up = Entre na sua conta ou crie uma
 
 tab-groups-onboarding-feature-callout-title = Experimente grupos de abas para reduzir a desordem e aumentar a concentração.
 tab-groups-onboarding-feature-callout-subtitle = Organize-se arrastando uma aba sobre outra para criar seu primeiro grupo.
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-create-group-title-3 = Encontre seus grupos de abas quando quiser no menu de listar todas as abas.
 tab-groups-onboarding-create-group-title-2 = Encontre aqui seus grupos de abas quando quiser.
 tab-groups-onboarding-create-group-no-alltabs-button-title = Encontre seus grupos procurando na barra de endereços.
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-saved-groups-title-3 = Após fechar um grupo de abas, reabra quando quiser a partir do menu de listar todas as abas.
 tab-groups-onboarding-saved-groups-title-2 = Grupos de abas fechados podem ser reabertos aqui sempre que precisar.
 tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = Encontre grupos fechados, procurando na barra de endereços.
+# The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
+tab-groups-onboarding-session-restore-title-2 = Reabra quando quiser seus grupos de abas a partir do menu de listar todas as abas.
 tab-groups-onboarding-session-restore-title = Reabra aqui seus grupos de abas quando quiser.
 tab-groups-onboarding-dismiss = OK
 

@@ -25,12 +25,14 @@ contentanalysis-slow-agent-dialog-body-clipboard = { $agent } 正在审核您粘
 contentanalysis-slow-agent-dialog-body-dropped-text = { $agent } 正在审核您拖放的文本是否符合您组织的数据策略，这可能需要一些时间。
 # Variables:
 #   $agent - The name of the DLP agent doing the analysis
-contentanalysis-slow-agent-dialog-body-print = “{ $agent }”正在审核您打印的内容是否符合您组织的数据政策。这可能需要一些时间。
+contentanalysis-slow-agent-dialog-body-print = “{ $agent }”正在审核您打印的内容是否符合您组织的数据策略。这可能需要一些时间。
 contentanalysis-operationtype-clipboard = 剪贴板
 contentanalysis-operationtype-dropped-text = 拖放的文本
 contentanalysis-operationtype-print = 打印
 #   $filename - The filename associated with the request, such as "aFile.txt"
-contentanalysis-customdisplaystring-description = 上传“{ $filename }”
+contentanalysis-upload-description = 上传“{ $filename }”
+#   $filename - The filename associated with the request, such as "aFile.txt"
+contentanalysis-download-description = 下载“{ $filename }”
 contentanalysis-warndialogtitle = 此内容可能不安全
 # Variables:
 #   $content - Description of the content being warned about, such as "clipboard" or "aFile.txt"
@@ -70,13 +72,17 @@ contentanalysis-timeout-block-error-message-content = 与 { $agent } 的连接�
 contentanalysis-block-dialog-title-upload-file = 您无权上传此文件
 # Variables:
 #   $filename - Name of the file that was blocked, such as "aFile.txt"
-contentanalysis-block-dialog-body-upload-file = 根据您组织的数据保护政策，您无权上传文件“{ $filename }”。请联系您的管理员了解更多信息。
+contentanalysis-block-dialog-body-upload-file = 根据您组织的数据保护策略，您无权上传文件“{ $filename }”。请联系您的管理员了解更多信息。
+contentanalysis-block-dialog-title-download-file = 您无权下载此文件
+# Variables:
+#   $filename - Name of the file that was blocked, such as "aFile.txt"
+contentanalysis-block-dialog-body-download-file = 根据您组织的数据保护策略，您无权下载文件“{ $filename }”。请联系您的管理员了解更多信息。
 contentanalysis-block-dialog-title-clipboard = 您无权粘贴此内容
-contentanalysis-block-dialog-body-clipboard = 根据您组织的数据保护政策，您不无权粘贴此内容。请联系您的管理员了解更多信息。
+contentanalysis-block-dialog-body-clipboard = 根据您组织的数据保护策略，您不无权粘贴此内容。请联系您的管理员了解更多信息。
 contentanalysis-block-dialog-title-dropped-text = 您无权放置此内容
-contentanalysis-block-dialog-body-dropped-text = 根据您组织的数据保护政策，您不被允许拖放此内容。请联系您的管理员了解更多信息。
+contentanalysis-block-dialog-body-dropped-text = 根据您组织的数据保护策略，您不被允许拖放此内容。请联系您的管理员了解更多信息。
 contentanalysis-block-dialog-title-print = 您无权打印此文档
-contentanalysis-block-dialog-body-print = 根据您组织的数据保护政策，您无权打印此文档。请联系您的管理员了解更多信息。
+contentanalysis-block-dialog-body-print = 根据您组织的数据保护策略，您无权打印此文档。请联系您的管理员了解更多信息。
 contentanalysis-inprogress-quit-title = 确定退出 { -brand-shorter-name } 吗？
 contentanalysis-inprogress-quit-message = 有几项操作正在进行。若退出 { -brand-shorter-name }，这些操作将无法完成。
 contentanalysis-inprogress-quit-yesbutton = 是，退出

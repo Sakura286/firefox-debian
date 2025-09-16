@@ -9,8 +9,6 @@ crashreporter-plea = เพื่อช่วยเราวินิจฉั�
 crashreporter-information = แอปพลิเคชันนี้จะทำงานหลังจากเกิดข้อขัดข้องเพื่อรายงานปัญหาไปยัง { -vendor-short-name } แอปพลิเคชันไม่ควรถูกเรียกใช้โดยตรง
 crashreporter-error = { -brand-short-name } มีปัญหาและขัดข้อง โชคไม่ดีที่เครื่องมือรายงานข้อขัดข้องไม่สามารถส่งรายงานข้อขัดข้องนี้ได้
 crashreporter-error-details-header = รายละเอียด:
-# $details (String) - the reason that a crash report cannot be submitted
-crashreporter-error-details = รายละเอียด: { $details }
 crashreporter-no-run-message = แอปพลิเคชันนี้จะทำงานหลังจากเกิดข้อขัดข้องเพื่อรายงานปัญหาไปยังผู้จำหน่ายแอปพลิเคชัน  แอปพลิเคชันไม่ควรถูกเรียกใช้โดยตรง
 crashreporter-button-details = รายละเอียด…
 crashreporter-loading-details = กำลังโหลด…
@@ -20,8 +18,6 @@ crashreporter-report-info = รายงานนี้ยังมีข้อ�
 crashreporter-checkbox-test-hardware = ตรวจสอบปัญหาเกี่ยวกับฮาร์ดแวร์และการกำหนดค่าบนอุปกรณ์ของฉัน
 crashreporter-checkbox-send-report = แจ้ง { -vendor-short-name } เกี่ยวกับข้อขัดข้องนี้เพื่อให้พวกเขาสามารถแก้ไขปัญหาได้
 crashreporter-checkbox-include-url = รวมที่อยู่ของหน้าที่ฉันเข้าชมอยู่
-crashreporter-send-report = แจ้ง { -vendor-short-name } เกี่ยวกับข้อขัดข้องนี้เพื่อให้พวกเขาสามารถแก้ไขปัญหาได้
-crashreporter-include-url = รวมที่อยู่ของหน้าที่ฉันเข้าชมอยู่
 crashreporter-submit-status = จะส่งรายงานข้อขัดข้องของคุณก่อนที่คุณจะออกหรือเริ่มการทำงานใหม่
 crashreporter-submit-waiting-hardware-tests = กำลังตรวจสอบปัญหาเกี่ยวกับฮาร์ดแวร์และการกำหนดค่า…
 crashreporter-submit-in-progress = กำลังส่งรายงานของคุณ…
@@ -39,7 +35,6 @@ crashreporter-crash-details = คุณสามารถดูรายละ�
 
 # Error strings
 
-crashreporter-error-minidump-analyzer = ไม่สามารถเรียกใช้ minidump-analyzer
 # $path (String) - the file path
 crashreporter-error-opening-file = ไม่สามารถเปิดไฟล์ ({ $path })
 # $path (String) - the file path
@@ -51,3 +46,4 @@ crashreporter-error-no-home-dir = ไดเรกทอรีบ้านหา�
 # $to (String) - the destination path
 crashreporter-error-moving-path = ไม่สามารถย้าย { $from } ไปยัง { $to }
 crashreporter-error-version-eol = รุ่นนี้สิ้นอายุการใช้งาน: ไม่รับรายงานข้อขัดข้องอีกต่อไปแล้ว
+crashreporter-error-failed-to-generate-minidump = แอปพลิเคชันไม่สามารถสร้างข้อมูลข้อขัดข้องได้

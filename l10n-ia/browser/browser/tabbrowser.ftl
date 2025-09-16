@@ -162,8 +162,6 @@ tabbrowser-confirm-caretbrowsing-checkbox = Non monstrar me plus iste fenestra d
 
 ## Confirmation dialog for closing all duplicate tabs
 
-tabbrowser-confirm-close-duplicate-tabs-title = Attention
-tabbrowser-confirm-close-duplicate-tabs-text = Nos mantenera aperte le ultime scheda active
 tabbrowser-confirm-close-all-duplicate-tabs-title = Clauder schedas duplicate?
 tabbrowser-confirm-close-all-duplicate-tabs-text = Nos claudera le schedas duple i iste fenestra. Le ultime scheda active restara aperte.
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Clauder schedas
@@ -222,7 +220,9 @@ tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Fenestra actual
 
-## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. Defaults to the value
+##                          of tab-group-name-default.
 
 tab-group-editor-title-create = Crear gruppo de schedas
 tab-group-editor-title-edit = Gerer gruppo de schedas
@@ -236,8 +236,8 @@ tab-group-editor-color-selector =
     .aria-label = Color del gruppo de schedas
 tab-group-editor-color-selector2-blue = Blau
     .title = Blau
-tab-group-editor-color-selector2-purple = Violette
-    .title = Violette
+tab-group-editor-color-selector2-purple = Purpuree
+    .title = Purpuree
 tab-group-editor-color-selector2-cyan = Cyano
     .title = Cyano
 tab-group-editor-color-selector2-orange = Orange
@@ -252,16 +252,14 @@ tab-group-editor-color-selector2-gray = Gris
     .title = Gris
 tab-group-editor-color-selector2-red = Rubie
     .title = Rubie
-# Variables:
-#  $tabGroupName (String): The name of the tab group. Defaults to the value
-#                          of tab-group-name-default.
 tab-group-description = { $tabGroupName } — Gruppo de schedas
+tab-group-label-tooltip-collapsed = { $tabGroupName } — Collabeva
+tab-group-label-tooltip-expanded = { $tabGroupName } — Expandeva
 tab-context-unnamed-group =
     .label = Gruppo sin nomine
 tab-group-name-default = Gruppo sin nomine
 
-## Variables:
-##  $tabCount (Number): the number of tabs that are affected by the action.
+##
 
 tab-context-move-tab-to-new-group =
     .label =
@@ -277,6 +275,8 @@ tab-context-move-tab-to-group =
            *[other] Adder schedas gruppo
         }
     .accesskey = g
+tab-context-move-tab-to-group-saved-groups =
+    .label = Gruppos claudite
 tab-group-editor-action-new-tab =
     .label = Nove scheda in gruppo
 tab-group-editor-action-new-window =
@@ -302,6 +302,16 @@ tab-context-ungroup-tab =
            *[other] Remover del gruppos
         }
     .accesskey = R
+# When a tab group containing the active tab is collapsed, the active tab
+# remains visible. An indicator appears at the end of the group showing the
+# number of remaining tabs that are hidden by the collapsed group,
+# e.g. "+2" for a group with 3 total tabs.
+tab-group-overflow-count = +{ $tabCount }
+tab-group-overflow-count-tooltip =
+    { $tabCount ->
+        [one] { $tabCount } altere scheda
+       *[other] { $tabCount } altere schedas
+    }
 
 ## Open/saved tab group context menu
 

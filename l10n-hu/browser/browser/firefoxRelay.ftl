@@ -23,6 +23,7 @@ firefox-relay-opt-in-title-1 = Védje meg az e-mail-címét:
 # This is preceded by firefox-relay-opt-in-title-1 (on a different line), which
 # ends with a colon. You might need to adapt the capitalization of this string.
 firefox-relay-opt-in-subtitle-1 = Használjon { -relay-brand-name } e-mail-maszkot
+firefox-relay-use-mask-title-1 = Használjon e-mail-maszkot
 firefox-relay-use-mask-title = Használjon { -relay-brand-name } e-mail-maszkot
 # This is followed, on a new line, by firefox-relay-opt-in-subtitle-a
 firefox-relay-opt-in-title-a = Akadályozza meg a kéretlen leveleket egy ingyenes e-mail-maszkkal
@@ -72,6 +73,7 @@ firefox-relay-and-fxa-opt-in-confirmation-enable-button-basic-info =
 
 firefox-relay-and-fxa-popup-notification-header-with-domain = Szerezzen egy ingyenes e-mail-maszkot
 firefox-relay-and-fxa-popup-notification-first-sentence-with-domain = Védje meg a postaládáját a levélszeméttől egy ingyenes <label data-l10n-name="firefox-relay-learn-more-url">e-mail-maszk</label> használatával, amellyel elrejti a valódi címét. Az <label data-l10n-name="firefox-fxa-and-relay-offer-domain">erről a webhelyről</label> érkezett levelek továbbra is a postaládájába érkeznek, de az e-mail-címe rejtve marad.
+firefox-relay-and-fxa-popup-notification-first-sentence = Védje meg a postaládáját a levélszeméttől egy ingyenes <label data-l10n-name="firefox-relay-learn-more-url">{ -relay-brand-name } e-mail-maszk</label> használatával, amellyel elrejti a valódi címét. Az <label data-l10n-name="firefox-fxa-and-relay-offer-domain">erről a webhelyről</label> érkezett levelek továbbra is a postaládájába érkeznek, de az e-mail-címe rejtve marad.
 firefox-relay-and-fxa-popup-notification-second-sentence-with-domain = Először regisztráljon vagy jelentkezzen be a fiókjába, hogy e-mail-maszkot használjon
 firefox-relay-and-fxa-opt-in-confirmation-enable-button-with-domain =
     .label = Regisztráció

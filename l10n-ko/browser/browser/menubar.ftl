@@ -3,18 +3,6 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-# NOTE: For English locales, strings in this file should be in APA-style Title Case.
-# See https://apastyle.apa.org/style-grammar-guidelines/capitalization/title-case
-#
-# NOTE: For Engineers, please don't re-use these strings outside of the menubar.
-
-
-# NOTE: For English locales, strings in this file should be in APA-style Title Case.
-# See https://apastyle.apa.org/style-grammar-guidelines/capitalization/title-case
-#
-# NOTE: For Engineers, please don't reuse these strings outside of the menubar.
-
-
 ## Application Menu (macOS only)
 
 menu-application-preferences =
@@ -145,8 +133,6 @@ menu-view-history-button =
     .label = 기록
 menu-view-synced-tabs-sidebar =
     .label = 동기화된 탭
-menu-view-megalist-sidebar =
-    .label = 비밀번호
 menu-view-full-zoom =
     .label = 확대/축소
     .accesskey = Z
@@ -262,6 +248,10 @@ menu-profiles-manage-profiles =
     .label = 프로필 관리
 menu-profiles-new-profile =
     .label = 새 프로필
+# Variables:
+#  $profileName (String): the name of the users profile
+menu-profiles-current =
+    .label = { $profileName } (현재)
 
 ## Tools Menu
 

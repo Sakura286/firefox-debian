@@ -104,6 +104,24 @@ perplexity-callout-primary-label = Preguntar a Perplexity
 perplexity-callout-secondary-label-1 = Descartar
 perplexity-callout-secondary-label-2 = Entendido
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Contraseña guardada. Hagamos una copia de seguridad.
+fxa-adoption-passwords-subtitle = Proteja sus contraseñas sincronizándolas a sus dispositivos con cifrado.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Registrarse
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-2 = ¿Diciéndole adiós a Windows 10? Proteja sus datos al cambiar.
+windows-10-eos-sync-urgency-subtitle-2 = Incluso si no usa { -brand-short-name } a diario, use la sincronización para mantener los marcadores y contraseñas seguros y accesibles.
+windows-10-eos-sync-new-device-title-1 = No se arriesgue a empezar de nuevo en su próximo dispositivo.
+windows-10-eos-sync-new-device-subtitle-1 = Sincronice para llevar sus marcadores, contraseñas y configuraciones preferidas de { -brand-short-name } cuando cambie de dispositivo.
+windows-10-eos-sync-new-device-title-2 = ¿Cambia de dispositivo? No pierda lo importante.
+windows-10-eos-sync-new-device-subtitle-2 = No importa la frecuencia con la que use { -brand-short-name }, la sincronización protege sus marcadores, contraseñas y configuración.
+windows-10-eos-sync-new-device-primary-label = Sincronizar ahora
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Mostrar títulos de pestañas en la barra lateral
@@ -124,6 +142,17 @@ vertical-tabs-callout-2-subtitle = Este diseño facilita la explorar rápidament
 sidebar-pins-callout-title = ¿Está perdiendo el rastro de las pestañas importantes?
 sidebar-pins-callout-subtitle = Prueba a fijarlas para que se mantengan en la parte superior de la lista de pestañas. Haga clic con el botón derecho en la pestaña que desee fijar y, a continuación, seleccione Fijar pestaña.
 sidebar-pins-callout-cta-button = Fijar pestaña
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Mantenga las pestañas importantes a su alcance
+pin-tabs-callout-1-subtitle = Arrastre una pestaña al comienzo de la barra de pestañas para fijarla. O haga clic con el botón derecho y elija Fijar pestaña.
+pin-tabs-callout-cta-1-button = Fijar esta pestaña
+pin-tabs-callout-2-title = Fijar las pestañas más visitadas
+pin-tabs-callout-2-subtitle = Para fijar cualquier pestaña, arrástrela al comienzo de la barra de pestañas. O haga clic con el botón derecho y elija Fijar pestaña.
+pin-tabs-callout-cta-2-button = Fijar esta pestaña
+pin-tabs-callout-3-title = Mantenga los sitios importantes a su alcance
+pin-tabs-callout-4-title = Fijar los sitios más visitados
 
 ## Sidebar Onboarding Strings
 

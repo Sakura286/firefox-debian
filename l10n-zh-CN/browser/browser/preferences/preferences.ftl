@@ -4,9 +4,6 @@
 
 do-not-track-description = 向网站发出“请勿跟踪”信号，示明您不想被跟踪
 do-not-track-removal = 我们已停止支持“请勿跟踪”信号
-do-not-track-description2 =
-    .label = 向网站发出“请勿跟踪”请求
-    .accesskey = d
 do-not-track-learn-more = 详细了解
 do-not-track-option-default-content-blocking-known =
     .label = 仅当 { -brand-short-name } 设置为拦截已知跟踪器时
@@ -16,6 +13,8 @@ global-privacy-control-description =
     .label = 要求网站不许出售或共享我的数据
     .accesskey = s
 non-technical-privacy-header = 网站隐私首选项
+non-technical-privacy-label =
+    .aria-label = { non-technical-privacy-header }
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -71,6 +70,8 @@ focus-search =
     .key = f
 close-button =
     .aria-label = 关闭
+do-not-track-removal2 =
+    .label = 我们不再支持“请勿跟踪”信号
 
 ## Browser Restart Dialog
 
@@ -264,10 +265,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = 您的颜色选择将覆盖网站外观。<a data-l10n-name="colors-link">管理颜色</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = 您的颜色选择将覆盖网站外观。
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = 到<a data-l10n-name="themes-link">扩展和主题</a>管理 { -brand-short-name } 主题
@@ -277,7 +274,7 @@ preferences-contrast-control-use-platform-settings =
     .label = 自动（使用系统设置）
     .accesskey = A
 preferences-contrast-control-off =
-    .label = 关
+    .label = 关闭
     .accesskey = O
 preferences-contrast-control-custom =
     .label = 自定义
@@ -1264,8 +1261,27 @@ content-blocking-etp-standard-tcp-rollout-description = “全方位 Cookie 保�
 content-blocking-etp-standard-tcp-rollout-learn-more = 详细了解
 content-blocking-etp-standard-tcp-title = 包含我们迄今最强大的隐私保护功能 — 全方位 Cookie 保护
 content-blocking-warning-title = 注意！
+content-blocking-and-isolating-etp-warning-description-3 = 此设置可能导致部分网站无法正常使用或显示内容。对于已知可能受您的配置影响的网站，我们提供了可选的例外处理方式。若要尽量避免网站出现问题，请允许对这部分跟踪器进行例外处理。若网站似乎出现问题，您可为其关闭跟踪保护，以加载所有内容；并反馈相关问题，以便我们为全体用户修复。
+content-blocking-warning-title-2 = 严格级别跟踪保护可能导致某些网站异常
+# “Fix site issues” references the string content-blocking-exceptions-subheader
+content-blocking-and-isolating-etp-warning-description-4 = { -brand-short-name } 建议使用“修复网站问题”设置，以避免网站功能和内容出现异常。若网站异常，可尝试为其关闭跟踪保护，以加载所有内容。
 content-blocking-and-isolating-etp-warning-description-2 = 此设置可能会导致某些网站无法显示内容或正常工作。若网站异常，则可能需要关闭该网站的跟踪保护功能，以加载全部内容。
 content-blocking-warning-learn-how = 了解要如何做
+content-blocking-baseline-exceptions =
+    .label = 必要情况下，允许 { -brand-short-name } 自动进行例外处理，以避免网站发生严重故障。
+content-blocking-baseline-exceptions-2 =
+    .label = 仅取消屏蔽可能包含跟踪器的必要元素，有助于加载网站和功能。可解决大多数常见问题。
+content-blocking-convenience-exceptions =
+    .label = 同时进行仅为修复轻微问题及恢复便利功能的例外处理。
+# This option to fix minor site issues must be used with the option to fix major site issues (string content-blocking-baseline-exceptions-2)
+content-blocking-convenience-exceptions-2 =
+    .label = 取消屏蔽可能包含跟踪器的元素，以恢复文章内视频和评论区等内容。此操作可避免网站出现问题，但会降低保护效果。需配合修复严重问题功能使用。
+content-blocking-baseline-label = 修复严重网站问题（推荐）
+content-blocking-convenience-label = 修复轻微网站问题
+content-blocking-exceptions-subheader = 修复网站问题
+content-blocking-baseline-uncheck-warning-dialog-title = 您确定要关闭修复吗？
+content-blocking-baseline-uncheck-warning-dialog-ok-button = 关闭修复
+content-blocking-baseline-uncheck-warning-dialog-cancel-button = 保持修复
 content-blocking-reload-description = 需要重新加载标签页才能应用变更。
 content-blocking-reload-tabs-button =
     .label = 重新加载所有标签页
@@ -1320,6 +1336,14 @@ permissions-location = 位置
 permissions-location-settings =
     .label = 设置…
     .accesskey = l
+permissions-localhost = 设备应用和服务
+permissions-localhost-settings =
+    .label = 设置…
+    .accesskey = t
+permissions-local-network = 本地网络设备
+permissions-local-network-settings =
+    .label = 设置…
+    .accesskey = t
 permissions-xr = 虚拟现实
 permissions-xr-settings =
     .label = 设置…
@@ -1413,8 +1437,6 @@ addon-recommendations-link = 详细了解
 # or builds with no Telemetry support available.
 collection-health-report-disabled = 在此构建配置下数据反馈被禁用
 collection-backlogged-crash-reports-with-link = 允许 { -brand-short-name } 代您发送积压的崩溃报告 <a data-l10n-name="crash-reports-link">详细了解</a>
-    .accesskey = c
-collection-backlogged-crash-reports = 允许 { -brand-short-name } 代您发送积压的崩溃报告
     .accesskey = c
 privacy-segmentation-section-header = 增强浏览体验的新功能
 privacy-segmentation-section-description = 当我们推出需使用您数据以提供更个性化的上网体验的新功能时：

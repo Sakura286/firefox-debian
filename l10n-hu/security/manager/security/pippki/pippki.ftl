@@ -48,9 +48,6 @@ download-cert-view-cert =
     .label = Megjelenítés
 download-cert-view-text = A CA tanúsítványának megvizsgálása
 
-## Client Authorization Ask dialog
-
-
 ## Client Authentication Ask dialog
 
 client-auth-window =
@@ -92,8 +89,6 @@ client-auth-cert-remember-always =
     .label = Véglegesen
 client-auth-cert-remember-temporarily =
     .label = Ebben a munkamenetben
-client-auth-cert-remember-box =
-    .label = A döntés megjegyzése
 
 ## Set password (p12) dialog
 

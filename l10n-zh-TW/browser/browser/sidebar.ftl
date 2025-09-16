@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = AI 聊天機器人
-menu-view-review-checker =
-    .label = 商品評論檢查器
 menu-view-contextual-password-manager =
     .label = 密碼
 sidebar-options-menu-button =
@@ -70,6 +68,7 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = 在滑鼠移到上方時展開
+sidebar-manage-extensions = 管理擴充套件
 
 ## Labels for sidebar context menu items
 
@@ -103,6 +102,10 @@ sidebar-context-menu-customize-sidebar =
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = 關閉 { $deviceName } 上的分頁
+sidebar-context-menu-remove-extension2 =
+    .label = 從 { -brand-short-name } 移除
+sidebar-context-menu-unpin-extension =
+    .label = 從側邊欄移除
 
 ## Labels for sidebar history context menu items
 
@@ -125,10 +128,10 @@ sidebar-menu-bookmarks-label =
     .label = 書籤
 sidebar-menu-customize-label =
     .label = 自訂側邊欄
-sidebar-menu-review-checker-label =
-    .label = 商品評論檢查器
 sidebar-menu-contextual-password-manager-label =
     .label = 密碼
+sidebar-menu-more-tools-label =
+    .label = 更多工具
 
 ## Tooltips for sidebar menu items.
 
@@ -212,3 +215,7 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .tooltiptext = 隱藏側邊欄 ({ $shortcut })
     .label = 側邊欄
+# Promotional message displayed in the expanded sidebar state for Vertical Tabs
+# users who do not have any pinned tabs. Indicates that they can drop tabs in
+# this area to pin them.
+sidebar-pins-promo-text = 將重要的分頁標籤拖曳至此處，確保分頁隨手可得

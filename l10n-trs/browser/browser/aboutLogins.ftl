@@ -10,6 +10,11 @@ about-logins-login-filter =
 create-new-login-button =
     .title = Giri 'ngo riña gayi'ì sesiûn nakàa
 about-logins-page-title-name = Da'nga' huìi
+about-logins-login-filter2 =
+    .placeholder = Nānà’huì’ nej da’nga’ huìi
+    .key = F
+create-login-button =
+    .title = Gūnutà’ a’ngô da’ga’ huìi
 fxaccounts-sign-in-text = Giri da'ngā huìi da' garasunt riña a'ngo aga'aj
 fxaccounts-sign-in-sync-button = Gāyi’ì sesión da’ nāgi’iaj gūñānt
 fxaccounts-avatar-button =
@@ -24,6 +29,8 @@ about-logins-menu-menuitem-import-from-another-browser = Asìj riña a'ngô nabe
 about-logins-menu-menuitem-import-from-a-file = Gūxūn gā’naj āsìj riña ‘ngō archivo…
 about-logins-menu-menuitem-export-logins = Dūguachîn nej riña gayì’ìt sēsiûn…
 about-logins-menu-menuitem-remove-all-logins = Nādure\’ daran\’ chre riña gayi\’ìt sēsiûn…
+about-logins-menu-menuitem-export-logins2 = Gā’nïnj gan’ānj nej da’nga’ huìi…
+about-logins-menu-menuitem-remove-all-logins2 = Nādure’ daran’ nej da’nga’ huìi…
 menu-menuitem-preferences =
     { PLATFORM() ->
         [windows] Nej sa huaa
@@ -50,6 +57,21 @@ login-list-filtered-count =
         [one] { $count } si'hiaj { $total } gayi'ì man sesiûn
        *[other] { $count } si'hiaj { $total } gayi'ì nej  man sesiûn
     }
+# Variables
+#   $count (number) - Number of logins
+login-list-count2 =
+    { $count ->
+        [one] { $count } da'nga' huìi
+       *[other] { $count } nej da'nga' huìi
+    }
+# Variables
+#   $count (number) - Number of filtered logins
+#   $total (number) - Total number of logins
+login-list-filtered-count2 =
+    { $total ->
+        [one] { $count } riña { $total } da'nga' huìi
+       *[other] { $count } riña { $total } nej da'nga' huìi
+    }
 login-list-sort-label-text = Nagi'aj chre' da':
 login-list-name-option = Si yugui (A-Z)
 login-list-name-reverse-option = Si yugui (Z-A)
@@ -59,11 +81,14 @@ about-logins-login-list-alerts-option = Gā gūdadû
 login-list-last-changed-option = Sa nagi'iât ne' rukù ni'inj
 login-list-last-used-option = Sa garajsun rukù nï't
 login-list-intro-title = Nu nari'ij riña gayi'ī sesiôn
+login-list-intro-title2 = Nu na’nïn sà’aj nej da’nga’ huìi
 login-list-intro-description = Ngà na'ní sa't da'ngā' huìi { -brand-product-name }, ni ñuna gahui ma ni'iajt.
 about-logins-login-list-empty-search-title = Nu nari'ij riña gayi'ì sesiôn
+about-logins-login-list-empty-search-title2 = Nu nārì’ij à’ngō da’nga’ huìi
 about-logins-login-list-empty-search-description = Nitaj nuguan' nikaj dugui' ngà sa nana'uî't 'na'.
 login-list-item-title-new-login = Gayi'ì sesiûn nakàa
 login-list-item-subtitle-new-login = Gacrun dánt riña gayi'ìt sesiûn
+login-list-item-title-new-login2 = Gūnutà’ a’ngô da’nga’ huìi
 login-list-item-subtitle-missing-username = (nitaj si yugui usuario hua)
 about-logins-list-item-breach-icon =
     .title = Gi'iaj yi'ì si riña sitiô nan
@@ -309,16 +334,3 @@ about-logins-import-dialog-error-cancel = Dūyichin\'
 # Variables:
 #  $number (number) - The number of the row
 about-logins-import-report-row-index = Dukuáan { $number }
-
-##
-## Variables:
-##  $field (String) - The name of the field from the CSV file for example url, username or password
-
-
-##
-## Variables:
-##  $count (number) - The number of affected elements
-
-
-## Logins import report page
-

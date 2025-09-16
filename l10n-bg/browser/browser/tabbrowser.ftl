@@ -72,9 +72,6 @@ tabbrowser-unblock-tab-audio-tooltip =
            *[other] Включване звука на { $tabCount } раздела
         }
 
-## Tooltips for tab audio control
-
-
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
 
@@ -150,8 +147,6 @@ tabbrowser-confirm-caretbrowsing-checkbox = Да не се показва тоз
 
 ## Confirmation dialog for closing all duplicate tabs
 
-tabbrowser-confirm-close-duplicate-tabs-title = Внимание!
-tabbrowser-confirm-close-duplicate-tabs-text = Ще държим отворен последния активен раздел
 tabbrowser-confirm-close-all-duplicate-tabs-title = Да бъдат ли затворени дублиращите се раздели?
 tabbrowser-confirm-close-all-duplicate-tabs-text = Дублиращите се раздели в прозореца ще бъдат затворени. Ще бъде оставен последният използван раздел
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Затваряне на разделите
@@ -202,7 +197,9 @@ tabbrowser-manager-unmute-tab =
 tabbrowser-manager-close-tab =
     .tooltiptext = Затваряне на раздела
 
-## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. Defaults to the value
+##                          of tab-group-name-default.
 
 tab-group-editor-title-create = Създаване на група от раздели
 tab-group-editor-title-edit = Управление на група от раздели
@@ -215,8 +212,7 @@ tab-group-editor-cancel =
 tab-context-unnamed-group =
     .label = Неименувана група
 
-## Variables:
-##  $tabCount (Number): the number of tabs that are affected by the action.
+##
 
 tab-context-move-tab-to-new-group =
     .label =
@@ -256,6 +252,3 @@ tab-context-ungroup-tab =
            *[other] Премахване от групи
         }
     .accesskey = г
-
-## Open/saved tab group context menu
-

@@ -104,6 +104,34 @@ perplexity-callout-primary-label = Demandu al Perplexity
 perplexity-callout-secondary-label-1 = Ignori
 perplexity-callout-secondary-label-2 = Mi komprenis
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Pasvorto konservita. Ni faru sekurkopion.
+fxa-adoption-passwords-subtitle = Protektu viajn pasvortojn per ĉifrado kaj konservado en viaj aparatoj.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Registriĝi
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = Ne perdu viajn konservitajn aferojn kiam vi iras al Windows 11.
+windows-10-eos-sync-urgency-subtitle-1 = Spegulu nun por havi vian legosignojn, pasvortojn kaj agordojn de { -brand-short-name } en sekura ejo kaj pretaj por reuzo.
+windows-10-eos-sync-urgency-title-2 = Ĉu vi adiaŭas Windows 10? Protektu viajn datumojn dum transiro.
+windows-10-eos-sync-urgency-subtitle-2 = Eĉ se vi ne uzas { -brand-short-name } ĉiutage, spegulu por havi legosignojn kaj pasvortojn sekuraj kaj alireblaj.
+windows-10-eos-sync-new-device-title-1 = Ne risku komenci el nul en via venonta aparato.
+windows-10-eos-sync-new-device-subtitle-1 = Spegulu, por porti viajn legosignojn, pasvortojn kaj preferatajn agordojn de { -brand-short-name } kun vi, kiam vi transiros al nova aparato.
+windows-10-eos-sync-new-device-title-2 = Ĉu vi transiras al nova aparato? Ne perdu gravajn aferojn.
+windows-10-eos-sync-new-device-subtitle-2 = Ne gravas kiel ofte vi uzas { -brand-short-name }, spegulado protektas viajn legosignojn, pasvortojn kaj agordojn.
+windows-10-eos-sync-new-device-primary-label = Speguli nun
+windows-10-eos-sync-general-title-1 = Konservu vian personecigon de { -brand-short-name }
+windows-10-eos-sync-general-subtitle-1 = Faru sekurkopion kaj spegulu viajn pasvortojn, legosignojn, agordojn, kaj aliajn datumojn por plu havi la aferojn, kiuj estas gravaj por vi.
+windows-10-eos-sync-general-title-2 = Nun estas bona momento fari sekurkopion de viaj pasvortoj kaj legosignoj.
+windows-10-eos-sync-general-subtitle-2 = Spegulu nun por protekti la datumojn, kiujn vi fidis al { -brand-short-name }, kaj por rehavi ilin iam ajn, ie ajn.
+windows-10-eos-sync-tour-title-1 = Ĉu tro multe da langetoj? Aranĝu ilin per grupoj de langetoj.
+windows-10-eos-sync-tour-subtitle-1 = Trenu langeton sur alia por krei grupon kaj organizi aferojn.
+windows-10-eos-sync-tour-title-2 = Prepariĝu por Windows 11.
+windows-10-eos-sync-tour-subtitle-2 = Spegulu viajn legosignojn, pasvortojn kaj agordojn por havi sekurkopion antaŭ ol vi transiras al la nova sistemo.
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Montri titolojn de langetoj en la flanka strio
@@ -124,6 +152,17 @@ vertical-tabs-callout-2-subtitle = Tiu aranĝo permesas rapidan trarigardon de v
 sidebar-pins-callout-title = Ĉu vi ne plu facile retrovas viajn gravajn langetojn?
 sidebar-pins-callout-subtitle = Provu alplingli ilin, kio tenas ilin ĉe la komenco de via listo de langetoj. Alklaku per la deksta butono la alpinglotan langeton kaj poste elektu Alpingli langeton.
 sidebar-pins-callout-cta-button = Alpingli langeton
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Tenu gravajn langetojn ĉemane
+pin-tabs-callout-1-subtitle = Trenu langeon al la komenco de la langeta strio por alpingli ĝin. Aŭ alklaku ĝin per la dekstra butono kaj elektu Alpingli langeton.
+pin-tabs-callout-cta-1-button = Alpingli tiun ĉi langeton
+pin-tabs-callout-2-title = Alpingli viajn plej ofte vizititajn langetojn
+pin-tabs-callout-2-subtitle = Por alpingli iun ajn langeton, trenu ĝin al la komeno de la langeta strio. Aŭ alklaku ĝin per la dekstra butono kaj elektu Alpingli langeton.
+pin-tabs-callout-cta-2-button = Alpingli tiun ĉi langeton
+pin-tabs-callout-3-title = Tenu gravajn retejojn ĉemane
+pin-tabs-callout-4-title = Alpingli viajn plej ofte vizititajn retejojn
 
 ## Sidebar Onboarding Strings
 

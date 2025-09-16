@@ -85,9 +85,44 @@ bookmarks-toolbar-callout-2a-subtitle = Ti pos trair e deponer qua tabs per avai
 bookmarks-toolbar-callout-2a-primary-button-label = Jau hai chapì
 # Reverts the bookmarks toolbar to the default setting
 bookmarks-toolbar-callout-2a-secondary-button-label = Zuppentar la trav da simbols
+# Visible if user declines to add a bookmark in callout 1, bookmarks toolbar is set to always show when this message renders
+bookmarks-toolbar-callout-2b-title = Laschar averta tia trav d’utensils dals segnapaginas?
+bookmarks-toolbar-callout-2b-subtitle = Ti pos agiuntar ulteriuras websites che ti visitas savens. Tira e depona simplamain qua ils tabs per che ti hajas tias websites preferidas adina per mauns.
+bookmarks-toolbar-callout-2b-primary-button-label = Laschar averta
+# Reverts the bookmarks toolbar to the default setting
+bookmarks-toolbar-callout-2b-secondary-button-label = Na, grazia
 
 ## Perplexity callout strings
 
+perplexity-callout-theme-1-title = Dovras subit la dretga resposta?
+perplexity-callout-theme-2-title = Emprova Perplexity: ina nova moda e maniera da tschertgar
+perplexity-callout-theme-1-subtitle-1 = Emprova Perplexity. Tscherna la maschina via il buttun da tschertgar sche ti giavischas respostas cumplettas che includan funtaunas.
+perplexity-callout-theme-1-subtitle-2 = Fa dumondas. Retschaiva respostas cumplettas cun indicaziun da las funtaunas. Per empruvar Perplexity, tscherna la maschina via il buttun da tschertgar.
+perplexity-callout-theme-2-subtitle-1 = Dumonda Perplexity. Ti retschaivas respostas cumplettas cun funtaunas.
+perplexity-callout-theme-2-subtitle-2 = Fa dumondas. Retschaiva respostas cumplettas cun funtaunas bain documentadas.
+perplexity-callout-primary-label = Dumonda Perplexity
+perplexity-callout-secondary-label-1 = Serrar
+perplexity-callout-secondary-label-2 = Jau hai chapì
+
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Memorisà il pled-clav. Faschain ina copia da segirezza.
+fxa-adoption-passwords-subtitle = Protegia tes pleds-clav ed als sincronisescha a moda criptada cun tes apparats.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Sa registrar
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = Betg perda cun la midada a Windows 11 tut quai che ti has memorisà.
+windows-10-eos-sync-urgency-subtitle-1 = Sincronisescha ussa per che tes segnapaginas, pleds-clav e parameters da { -brand-short-name } restian segirs e possian vegnir restaurads a moda simpla.
+windows-10-eos-sync-urgency-title-2 = Ti dis adia a Windows 10? Protegia tias datas cura che ti midas.
+windows-10-eos-sync-urgency-subtitle-2 = Era sche ti n’utiliseschas betg mintga di { -brand-short-name }, fa diever da la sincronisaziun per che tes segnapaginas e tes pleds-clav restian segirads ed accessibels.
+windows-10-eos-sync-new-device-title-1 = Betg ristga da stuair cumenzar a l’entschatta sin il nov apparat.
+windows-10-eos-sync-new-device-subtitle-1 = Activescha la sincronisaziun per prender cun tai tes segnapaginas, pleds-clav e parameters preferids da { -brand-short-name } cura che ti fas la midada.
+windows-10-eos-sync-new-device-title-2 = Ti midas ad in nov apparat? Guarda da betg perder quai ch’è impurtant.
+windows-10-eos-sync-new-device-subtitle-2 = Tuttina quant savens che ti dovras { -brand-short-name }, la sincronisaziun protegia tes segnapaginas, pleds-clav e parameters.
+windows-10-eos-sync-new-device-primary-label = Sincronisar ussa
 
 ## Sidebar Strings
 
@@ -109,6 +144,17 @@ vertical-tabs-callout-2-subtitle = Questa disposiziun renda simpel dad avair ina
 sidebar-pins-callout-title = Perdas ord vista tes tabs impurtants?
 sidebar-pins-callout-subtitle = Emprova d’als fixar; quai als tegna sisum sin la glista da tes tabs. Clicca cun la tasta dretga da la mieur sin in tab che ti vuls fixar e tscherna lura «Fixar il tab».
 sidebar-pins-callout-cta-button = Fixar il tab
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Tegna ils tabs impurtants per mauns
+pin-tabs-callout-1-subtitle = Tira in tab a l’entschatta da la trav da tabs per al fixar. U clicca cun la tasta dretga da la mieur e tscherna «Fixar il tab».
+pin-tabs-callout-cta-1-button = Fixar quest tab
+pin-tabs-callout-2-title = Fixescha ils tabs che ti visitas il pli savens
+pin-tabs-callout-2-subtitle = Per fixar x-in tab, al tira a l’entschatta da la trav da tabs. U clicca cun la tasta dretga da la mieur e tscherna «Fixar il tab».
+pin-tabs-callout-cta-2-button = Fixar quest tab
+pin-tabs-callout-3-title = Tegna websites impurtantas per mauns
+pin-tabs-callout-4-title = Fixescha las websites che ti visitas il pli savens
 
 ## Sidebar Onboarding Strings
 

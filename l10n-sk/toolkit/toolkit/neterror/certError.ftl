@@ -21,9 +21,6 @@ cert-error-trust-symantec = Kvôli bezpečnostným previneniam spoločností Geo
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-trust-certificate-transparency = { -brand-short-name } nedôveruje serveru { $hostname }, pretože nevie dokázať, že spĺňa požiadavky na transparentnosť verejných certifikátov.
-# Variables:
-#   $hostname (string) - Hostname of the website with cert error.
-cert-error-revoked = Webové stránky preukazujú svoju identitu prostredníctvom certifikátov. { -brand-short-name } nedôveruje serveru { $hostname }, pretože používa certifikát, ktorý bol odvolaný.
 cert-error-untrusted-default = Certifikát nepochádza z dôveryhodného zdroja.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -167,6 +164,7 @@ redirectLoop-title = Stránku sa nepodarilo správne presmerovať
 unknownSocketType-title = Neočakávaná odpoveď servera
 nssFailure2-title = Zabezpečené pripojenie zlyhalo
 csp-xfo-error-title = { -brand-short-name } nedokáže otvoriť túto stránku
+corruptedContentErrorv2-title = Poškodený obsah stránky
 corruptedContentError-title = Poškodený obsah stránky
 sslv3Used-title = Nie je možné sa pripojiť zabezpečene
 inadequateSecurityError-title = Vaše pripojenie nie je zabezpečené

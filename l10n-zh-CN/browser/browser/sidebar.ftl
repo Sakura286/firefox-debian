@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = AI 聊天机器人
-menu-view-review-checker =
-    .label = 核查评价
 menu-view-contextual-password-manager =
     .label = 密码
 sidebar-options-menu-button =
@@ -70,6 +68,7 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = 悬停时展开侧栏
+sidebar-manage-extensions = 管理扩展
 
 ## Labels for sidebar context menu items
 
@@ -90,7 +89,7 @@ sidebar-context-menu-open-in-private-window =
 sidebar-context-menu-forget-site =
     .label = 清除网站的所有数据…
 sidebar-context-menu-bookmark-tab =
-    .label = 将标签页加入书签…
+    .label = 为标签页添加书签…
 sidebar-context-menu-copy-link =
     .label = 复制链接
 sidebar-context-menu-hide-sidebar =
@@ -103,13 +102,17 @@ sidebar-context-menu-customize-sidebar =
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = 关闭 { $deviceName } 中的标签页
+sidebar-context-menu-remove-extension2 =
+    .label = 从 { -brand-short-name } 移除
+sidebar-context-menu-unpin-extension =
+    .label = 从侧栏移除
 
 ## Labels for sidebar history context menu items
 
 sidebar-history-context-menu-delete-page-2 =
     .label = 从历史记录中删除页面
 sidebar-history-context-menu-bookmark-page =
-    .label = 将页面加入书签…
+    .label = 为页面添加书签…
 sidebar-history-context-menu-delete-pages =
     .label = 从历史记录中删除页面
 
@@ -120,15 +123,15 @@ sidebar-menu-genai-chat-label =
 sidebar-menu-history-label =
     .label = 历史记录
 sidebar-menu-synced-tabs-label =
-    .label = 其他设备标签页
+    .label = 其他设备上的标签页
 sidebar-menu-bookmarks-label =
     .label = 书签
 sidebar-menu-customize-label =
     .label = 定制侧栏
-sidebar-menu-review-checker-label =
-    .label = 核查评价
 sidebar-menu-contextual-password-manager-label =
     .label = 密码
+sidebar-menu-more-tools-label =
+    .label = 更多工具
 
 ## Tooltips for sidebar menu items.
 
@@ -176,7 +179,7 @@ sidebar-panel-header-close-button =
 
 sidebar-customize-title = 定制侧栏
 sidebar-history-title = 历史记录
-sidebar-syncedtabs-title = 其他设备标签页
+sidebar-syncedtabs-title = 其他设备上的标签页
 
 ## Context for closing synced tabs when hovering over the items
 
@@ -212,3 +215,7 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .tooltiptext = 隐藏侧栏 ({ $shortcut })
     .label = 侧栏
+# Promotional message displayed in the expanded sidebar state for Vertical Tabs
+# users who do not have any pinned tabs. Indicates that they can drop tabs in
+# this area to pin them.
+sidebar-pins-promo-text = 将重要标签页拖放到此处，使其触手可及

@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = AI Chatbot
-menu-view-review-checker =
-    .label = Review Checker
 menu-view-contextual-password-manager =
     .label = Passwords
 sidebar-options-menu-button =
@@ -70,6 +68,7 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Expand sidebar on hover
+sidebar-manage-extensions = Manage Extensions
 
 ## Labels for sidebar context menu items
 
@@ -103,6 +102,10 @@ sidebar-context-menu-customize-sidebar =
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Close tab on { $deviceName }
+sidebar-context-menu-remove-extension2 =
+    .label = Remove from { -brand-short-name }
+sidebar-context-menu-unpin-extension =
+    .label = Remove from Sidebar
 
 ## Labels for sidebar history context menu items
 
@@ -125,10 +128,10 @@ sidebar-menu-bookmarks-label =
     .label = Bookmarks
 sidebar-menu-customize-label =
     .label = Customise sidebar
-sidebar-menu-review-checker-label =
-    .label = Review Checker
 sidebar-menu-contextual-password-manager-label =
     .label = Passwords
+sidebar-menu-more-tools-label =
+    .label = More tools
 
 ## Tooltips for sidebar menu items.
 
@@ -212,3 +215,7 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .tooltiptext = Hide sidebar ({ $shortcut })
     .label = Sidebars
+# Promotional message displayed in the expanded sidebar state for Vertical Tabs
+# users who do not have any pinned tabs. Indicates that they can drop tabs in
+# this area to pin them.
+sidebar-pins-promo-text = Drag important tabs here to keep them within reach

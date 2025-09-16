@@ -166,6 +166,9 @@ profiler-popup-capture-shortcut =
         [macos] ⌃⇧2
        *[other] Ctrl+Shift+2
     }
+profiler-button-dropmarker =
+    .label = プロファイラーパネルを開く
+    .tooltiptext = プロファイラーパネルを開きます
 
 ## Profiler presets
 ## They are shown in the popup's select box.
@@ -192,6 +195,9 @@ profiler-popup-presets-graphics-label =
 profiler-popup-presets-media-description2 = { -brand-shorter-name } の音声と動画のバグを調査するための推奨プリセットです。
 profiler-popup-presets-media-label =
     .label = メディア
+profiler-popup-presets-ml-description = { -brand-shorter-name } の機械学習のバグを調査するための推奨プリセットです。
+profiler-popup-presets-ml-label =
+    .label = 機械学習
 profiler-popup-presets-networking-description = { -brand-shorter-name } のネットワークバグを調査するための推奨プリセットです。
 profiler-popup-presets-networking-label =
     .label = ネットワーク

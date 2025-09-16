@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = Bot Obrolan AI
-menu-view-review-checker =
-    .label = Pemeriksa Ulasan
 menu-view-contextual-password-manager =
     .label = Sandi
 sidebar-options-menu-button =
@@ -84,9 +82,6 @@ sidebar-context-menu-customize-sidebar =
 sidebar-context-menu-close-remote-tab =
     .label = Tutup tab di { $deviceName }
 
-## Labels for sidebar history context menu items
-
-
 ## Labels for sidebar menu items.
 
 sidebar-menu-genai-chat-label =
@@ -99,8 +94,6 @@ sidebar-menu-bookmarks-label =
     .label = Markah
 sidebar-menu-customize-label =
     .label = Sesuaikan bilah sisi
-sidebar-menu-review-checker-label =
-    .label = Pemeriksa Ulasan
 sidebar-menu-contextual-password-manager-label =
     .label = Sandi
 

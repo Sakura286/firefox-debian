@@ -21,9 +21,6 @@ cert-error-trust-symantec = Certifikaty, kótarež GeoTrust, RapidSSL, Symantec,
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-trust-certificate-transparency = { -brand-short-name } { $hostname } njedowěrja, dokulaž njejo mógał dopokazaś, až pominanja transparence za zjawne certifikaty docynja.
-# Variables:
-#   $hostname (string) - Hostname of the website with cert error.
-cert-error-revoked = Websedła swóju identitu pśez certifikaty dopokazuju. { -brand-short-name } { $hostname } njedowěri, dokulaž certifikat wužywa, kótaryž jo se wótwołał.
 cert-error-untrusted-default = Certifikat njepóchada z dowěry gódnego žrědła.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -167,6 +164,7 @@ redirectLoop-title = Bok pšawje njepósrědnja
 unknownSocketType-title = Njewótčakane wótegrono ze serwera
 nssFailure2-title = Wěsty zwisk njejo móžny
 csp-xfo-error-title = { -brand-short-name } njamóžo toś ten bok wócyniś
+corruptedContentErrorv2-title = Zmólka - wobškóźone wopśimjeśe
 corruptedContentError-title = Zmólka - wobškóźone wopśimjeśe
 sslv3Used-title = Wěsty zwisk njejo móžny
 inadequateSecurityError-title = Waš zwisk njejo wěsty

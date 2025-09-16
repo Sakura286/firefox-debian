@@ -55,8 +55,8 @@ tabbrowser-close-tabs-tooltip =
 tabbrowser-mute-tab-audio-tooltip =
     .label =
         { $tabCount ->
-            [one] タブをミュートします ({ $shortcut })
-           *[other] { $tabCount } 個のタブをミュートします ({ $shortcut })
+            [one] タブをミュートにします ({ $shortcut })
+           *[other] { $tabCount } 個のタブをミュートにします ({ $shortcut })
         }
 # Variables:
 #   $shortcut (String): The keyboard shortcut for "Unmute tab".
@@ -69,8 +69,8 @@ tabbrowser-unmute-tab-audio-tooltip =
 tabbrowser-mute-tab-audio-background-tooltip =
     .label =
         { $tabCount ->
-            [one] タブをミュートします
-           *[other] { $tabCount } 個のタブをミュートします
+            [one] タブをミュートにします
+           *[other] { $tabCount } 個のタブをミュートにします
         }
 tabbrowser-unmute-tab-audio-background-tooltip =
     .label =
@@ -160,8 +160,6 @@ tabbrowser-confirm-caretbrowsing-checkbox = 次回からはこのダイアログ
 
 ## Confirmation dialog for closing all duplicate tabs
 
-tabbrowser-confirm-close-duplicate-tabs-title = お知らせ
-tabbrowser-confirm-close-duplicate-tabs-text = 最後に表示していたタブは閉じずに残します
 tabbrowser-confirm-close-all-duplicate-tabs-title = 重複タブを閉じますか？
 tabbrowser-confirm-close-all-duplicate-tabs-text = このウィンドウ内の重複タブを閉じます。最後に表示していたタブは閉じずに残します。
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = タブを閉じる
@@ -220,7 +218,9 @@ tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — 現在のウィンドウ
 
-## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. Defaults to the value
+##                          of tab-group-name-default.
 
 tab-group-editor-title-create = タブグループを作成
 tab-group-editor-title-edit = タブグループの管理
@@ -250,16 +250,14 @@ tab-group-editor-color-selector2-gray = グレー
     .title = グレー
 tab-group-editor-color-selector2-red = 赤
     .title = 赤
-# Variables:
-#  $tabGroupName (String): The name of the tab group. Defaults to the value
-#                          of tab-group-name-default.
 tab-group-description = { $tabGroupName } — タブグループ
+tab-group-label-tooltip-collapsed = { $tabGroupName } — 折りたたみ
+tab-group-label-tooltip-expanded = { $tabGroupName } — 展開
 tab-context-unnamed-group =
     .label = 無名のグループ
 tab-group-name-default = 無名のグループ
 
-## Variables:
-##  $tabCount (Number): the number of tabs that are affected by the action.
+##
 
 tab-context-move-tab-to-new-group =
     .label =
@@ -275,6 +273,8 @@ tab-context-move-tab-to-group =
            *[other] 選択したタブをグループに追加
         }
     .accesskey = G
+tab-context-move-tab-to-group-saved-groups =
+    .label = 閉じたグループ
 tab-group-editor-action-new-tab =
     .label = グルーブ内に新しいタブを開く
 tab-group-editor-action-new-window =
@@ -299,6 +299,12 @@ tab-context-ungroup-tab =
            *[other] 選択したタブを各グループから除外
         }
     .accesskey = R
+# When a tab group containing the active tab is collapsed, the active tab
+# remains visible. An indicator appears at the end of the group showing the
+# number of remaining tabs that are hidden by the collapsed group,
+# e.g. "+2" for a group with 3 total tabs.
+tab-group-overflow-count = +{ $tabCount }
+tab-group-overflow-count-tooltip = 他 { $tabCount } 個のタブ
 
 ## Open/saved tab group context menu
 

@@ -38,6 +38,7 @@ remove-search-engine-button = MONEĨ
 ## Variables
 ## $newEngine (String) - the name of the new default search engine.
 
+reset-search-settings-message = Oguereko rupi peteĩ apañuái, pe jehekaha ypyguáva iñambue jey { $newEngine }-pe. Emoambue hag̃ua pe jehekaha ypyguáva, eike moĩporãhápe.
 reset-search-settings-button = MONEĨ
 
 ## Infobar shown when user is prompted to install search engine.
@@ -63,13 +64,6 @@ add-engine-keyword2 = Ñe’ẽ karaku (eipotárõ)
 # POST and GET refer to the HTTP methods.
 add-engine-post-data = POST mba’ekuaarã %s ndive hekaha porurekorãngue (eheja nandi GET-pe)
 add-engine-suggest-url = URL ñemoñe’ẽ %s ndive hekaha porurekorãngue (eipotáramo)
-add-engine-keyword = Ñe’ẽñemi
-add-engine-url = Hekaha URL, eiporu %s ayvureko ehekaséva rendápe
-add-engine-dialog =
-    .buttonlabelaccept = Embojuaju Jehekaha
-    .buttonaccesskeyaccept = A
-engine-name-exists = Oĩma jehekaha ko térape jehaipyre
-engine-keyword-exists = Oĩma jehekaha hérava ko ñe’ẽñemícha
 
 ## The following placeholders are shown in the inputs when adding a new engine.
 

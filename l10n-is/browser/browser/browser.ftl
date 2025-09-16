@@ -2,9 +2,6 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-
-## The main browser window's title
-
 # These are the default window titles everywhere except macOS.
 # .data-title-default and .data-title-private are used when the web content
 # opened has no title:
@@ -110,11 +107,16 @@ browser-main-window-titles-mac =
     .data-content-title-private = { $content-title } — huliðsvafur
     .data-content-title-default-with-profile = { $content-title } — { $profile-name }
     .data-content-title-private-with-profile = { $content-title } — { $profile-name } — huliðsvafur
-# This gets set as the initial title, and is overridden as soon as we start
-# updating the titlebar based on loaded tabs or private browsing state.
-# This should match the `data-title-default` attribute in both
-# `browser-main-window` and `browser-main-window-mac`.
+# This is the initial default title for the browser window.
+# It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
+# Note: only on macOS do we use a `-` separator between the brand name and the
+# "Private Browsing" suffix.
+browser-main-private-window-title =
+    { PLATFORM() ->
+        [macos] { -brand-full-name } — huliðsvafur
+       *[other] { -brand-full-name } huliðsvafur
+    }
 
 ##
 
@@ -141,6 +143,10 @@ urlbar-default-notification-anchor =
     .tooltiptext = Opna skilaboðaflipa
 urlbar-geolocation-notification-anchor =
     .tooltiptext = Opna staðsetningarbeiðnaflipa
+urlbar-localhost-notification-anchor =
+    .tooltiptext = Stýrðu aðgangi staðbundinna tækja að þessu vefsvæði
+urlbar-local-network-notification-anchor =
+    .tooltiptext = Stýrðu deilingu á aðgangi að staðarneti þínu með þessu vefsvæði
 urlbar-xr-notification-anchor =
     .tooltiptext = Opnaðu heimildaspjald fyrir sýndarveruleika
 urlbar-storage-access-anchor =
@@ -207,6 +213,9 @@ urlbar-result-menu-show-less-frequently =
     .label = Sýna sjaldnar
 urlbar-result-menu-dont-show-weather-suggestions =
     .label = Ekki sýna tillögur um veður
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Opna valmynd
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Takk fyrir álit þitt
@@ -238,6 +247,10 @@ urlbar-search-mode-actions = Aðgerðir
 
 urlbar-geolocation-blocked =
     .tooltiptext = Þú hefur lokað fyrir staðsetningarupplýsingar á þessu vefsvæði.
+urlbar-localhost-blocked =
+    .tooltiptext = Þú hefur lokað fyrir tengingar staðbundinna tækja á þessu vefsvæði.
+urlbar-local-network-blocked =
+    .tooltiptext = Þú hefur lokað fyrir tengingar staðbundins nets á þessu vefsvæði.
 urlbar-xr-blocked =
     .tooltiptext = Þú hefur lokað fyrir aðgang sýndarveruleikatækja á þessu vefsvæði.
 urlbar-web-notifications-blocked =
@@ -363,6 +376,7 @@ quickactions-downloads2 = Skoða sóttar skrár
 quickactions-cmd-downloads = sóttar skrár
 # Opens about:addons page in the extensions section
 quickactions-extensions = Sýsla með forritsauka
+quickactions-cmd-extensions2 = forritsaukar, viðbætur
 quickactions-cmd-extensions = forritsaukar
 # Opens Firefox View
 quickactions-firefoxview = Opna { -firefoxview-brand-name }
@@ -389,7 +403,6 @@ quickactions-cmd-print = prenta
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Vista síðu sem PDF
 quickactions-cmd-savepdf2 = pdf, vista síðu
-quickactions-cmd-savepdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Opna huliðsglugga
 quickactions-cmd-private = huliðsvafur
@@ -410,6 +423,10 @@ quickactions-cmd-settings2 = stillingar, kjörstillingar, valkostir, sýsla með
 quickactions-cmd-settings = stillingar, kjörstillingar, valkostir
 # Opens about:addons page in the themes section
 quickactions-themes = Sýsla með þemu
+# In English we provide multiple spellings for "add-ons". If that's not
+# applicable to your language, only use the correct spelling (don't repeat the
+# same word).
+quickactions-cmd-themes2 = þemu, forritsaukar, viðbætur
 quickactions-cmd-themes = þemu
 # Opens a SUMO article explaining how to update the browser
 quickactions-update = Uppfæra { -brand-short-name }
@@ -614,6 +631,10 @@ urlbar-search-mode-indicator-close =
 # engine is unknown.
 urlbar-placeholder =
     .placeholder = Leitaðu eða settu inn vistfang
+# This placeholder is used when not in search mode and searching in the urlbar
+# is disabled via the keyword.enabled pref.
+urlbar-placeholder-keyword-disabled =
+    .placeholder = Settu inn vistfang
 # This placeholder is used in search mode with search engines that search the
 # entire web.
 # Variables
@@ -693,6 +714,8 @@ urlbar-result-action-visit = Heimsækja
 # Variables
 # $container (String): the name of the target container
 urlbar-result-action-switch-tab-with-container = Skipta á flipann · <span>{ $container }</span>
+# Used when the target tab is in a tab group that doesn't have a label.
+urlbar-result-action-tab-group-unnamed = Ónefndur hópur
 # Allows the user to visit a URL that was previously copied to the clipboard.
 urlbar-result-action-visit-from-clipboard = Heimsækja af klippispjaldinu
 # Directs a user to press the Tab key to perform a search with the specified
@@ -741,6 +764,110 @@ urlbar-result-action-calculator-result-3 = = { NUMBER($result, useGrouping: "fal
 # Variables
 #  $result (String): the string representation for a formula result
 urlbar-result-action-calculator-result-decimal = = { NUMBER($result, maximumSignificantDigits: 9) }
+# The title of a weather suggestion in the urlbar. The temperature and unit
+# substring should be inside a <strong> tag. If the temperature and unit are not
+# adjacent in the localization, it's OK to include only the temperature in the
+# tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+#   $region (String) - The name of the city's region or country. Depending on
+#       the user's location in relation to the city, this may be the name or
+#       abbreviation of one of the city's administrative divisions like a
+#       province or state, or it may be the name of the city's country.
+urlbar-result-weather-title = <strong>{ $temperature }°{ $unit }</strong> í { $city }, { $region }
+# The title of a weather suggestion in the urlbar including a region and
+# country. The temperature and unit substring should be inside a <strong> tag.
+# If the temperature and unit are not adjacent in the localization, it's OK to
+# include only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+#   $region (String) - The name or abbreviation of one of the city's
+#       administrative divisions like a province or state.
+#   $country (String) - The name of the city's country.
+urlbar-result-weather-title-with-country = <strong>{ $temperature }°{ $unit }</strong> í { $city }, { $region }, { $country }
+# The title of a weather suggestion in the urlbar only including the city. The
+# temperature and unit substring should be inside a <strong> tag. If the
+# temperature and unit are not adjacent in the localization, it's OK to include
+# only the temperature in the tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</strong> í { $city }
+# Shows the name of the provider of weather data in a weather suggestion in the
+# urlbar.
+# Variables:
+#   $provider (String) - The name of the weather-data provider. It will be the
+#       name of a company, organization, or service.
+urlbar-result-weather-provider-sponsored = { $provider }∙Kostað
+
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as title when Market suggestion are disabled.
+urlbar-result-market-opt-in-title = Fáðu upplýsingar um hlutabréfamarkaðinn beint í leitarstikuna þína
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Sýna tillögur
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Ekki núna
+urlbar-result-realtime-opt-in-dismiss = Afgreiða
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = Ekki sýna þessar tillögur
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-market =
+    .label = Ekki sýna tillögur um fjármálamarkaði
+# A message that replaces a result when the user dismisses Market suggestions.
+urlbar-result-dismissal-acknowledgment-market = Takk fyrir álit þitt. Þú munt ekki lengur sjá tillögur um fjármálamarkaði.
+# A message that replaces a result when the user dismisses all suggestions of a
+# particular type.
+urlbar-result-dismissal-acknowledgment-all = Takk fyrir álit þitt. Þú munt ekki lengur sjá þessar tillögur.
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown =
+    { $daysUntilStart ->
+        [one] { $name } · Eftir { $daysUntilStart } dag
+       *[other] { $name } · Eftir { $daysUntilStart } daga
+    }
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range =
+    { $daysUntilStart ->
+        [one] { $name } · Byrjar eftir { $daysUntilStart } dag
+       *[other] { $name } · Byrjar eftir { $daysUntilStart } daga
+    }
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing =
+    { $daysUntilEnd ->
+        [one] { $name } · Lýkur eftir { $daysUntilEnd } dag
+       *[other] { $name } · Lýkur eftir { $daysUntilEnd } daga
+    }
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · Í dag
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · Lýkur í dag
 
 ## Strings used for buttons in the urlbar
 
@@ -768,11 +895,15 @@ urlbar-searchmode-actions =
     .label = Aðgerðir
 urlbar-searchmode-exit-button =
     .tooltiptext = Loka
+urlbar-searchmode-default =
+    .tooltiptext = Sjálfgefin leitarvél
 # Label shown on the top of Searchmode Switcher popup. After this label, the
 # available search engines will be listed.
 urlbar-searchmode-popup-description = Að þessu sinni leita með:
 urlbar-searchmode-popup-search-settings-menuitem =
     .label = Leitarstillingar
+# Label shown next to a new search engine in the Searchmode Switcher popup to promote it.
+urlbar-searchmode-new = Nýtt
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
@@ -1072,6 +1203,8 @@ navbar-accessible =
     .aria-label = Flakk
 navbar-downloads =
     .label = Niðurhal
+navbar-overflow-2 =
+    .tooltiptext = Fleiri verkfæri
 navbar-overflow =
     .tooltiptext = Fleiri verkfæri…
 # Variables:
@@ -1097,6 +1230,10 @@ tabs-toolbar-new-tab =
 tabs-toolbar-list-all-tabs =
     .label = Sýna alla flipa
     .tooltiptext = Sýna alla flipa
+
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+pinned-tabs-drop-indicator = Slepptu flipanum hér til að festa hann
 
 ## Infobar shown at startup to suggest session-restore
 
@@ -1265,3 +1402,139 @@ file-picker-crashed-show-in-folder =
 ## Onboarding Finish Setup checklist
 
 onboarding-checklist-button-label = Ljúka uppsetningu
+onboarding-aw-finish-setup-button =
+    .label = Ljúka uppsetningu
+    .tooltiptext = Ljúka uppsetningu á { -brand-short-name }
+
+## The urlbar trust panel
+
+trustpanel-etp-label-enabled = Aukin rakningarvörn er virk
+trustpanel-etp-label-disabled = Aukin rakningarvörn er óvirk
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-on =
+    .aria-label = Aukin rakningarvörn: Virk fyrir { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-etp-toggle-off =
+    .aria-label = Aukin rakningarvörn: Óvirk fyrir { $host }
+trustpanel-etp-description-enabled = Ef eitthvað virðist bilað á þessu vefsvæði, skaltu prófa að slökkva á vörnum.
+trustpanel-etp-description-disabled = { -brand-product-name } telur að fyrirtæki ættu að fylgjast minna með þér. Við lokum á eins mörg rakningarforrit ogauðið er þegar þú kveikir á vörnum.
+trustpanel-connection-label-secure = Tenging er örugg
+trustpanel-connection-label-insecure = Tenging er ekki örugg
+trustpanel-header-enabled = { -brand-product-name } er á verði
+trustpanel-description-enabled = Þú ert varin/n. Ef við komum auga á eitthvað látum við þig vita
+trustpanel-header-disabled = Þú slökktir á vörnum
+trustpanel-description-disabled = { -brand-product-name } er ekki á vakt. Við mælum með að kveikja aftur á vörnum.
+trustpanel-clear-cookies-button = Hreinsa vefkökur og gögn vefsvæðis
+trustpanel-privacy-link = Persónuverndarstillingar
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header =
+    .title = Hreinsa vefkökur og vefgögn fyrir { $host }
+trustpanel-clear-cookies-description = Ef þú fjarlægir vefkökur og vefgögn gætirðu skráðst út af vefsvæðum og hreinsað innkaupakörfur.
+trustpanel-clear-cookies-subview-button-clear = Hreinsa
+trustpanel-clear-cookies-subview-button-cancel = Hætta við
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-site-information-header =
+    .title = Tengivarnir fyrir { $host }
+trustpanel-connection-secure = Þú ert með örugga tengingu við þetta vefsvæði.
+trustpanel-connection-not-secure = Þú ert ekki með örugga tengingu við þetta vefsvæði.
+trustpanel-siteinformation-morelink = Meiri upplýsingar um vefsvæði
+trustpanel-blocker-see-all = Sjá allt
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-blocker-header =
+    .title = Rakningarvarnir fyrir { $host }
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header =
+    { $count ->
+        [one] Lokað á <span>{ $count }</span> rekjara á þessu vefsvæði
+       *[other] Lokað á <span>{ $count }</span> rekjara á þessu vefsvæði
+    }
+trustpanel-blocker-description = { -brand-product-name } telur að fyrirtæki ættu að fylgjast minna með þér. Þess vegna lokum við á eins marga og auðið er.
+trustpanel-blocked-header = { -brand-product-name } lokaði á þetta fyrir þig:
+trustpanel-tracking-header = { -brand-product-name } leyfði þetta svo vefsvæði birtist rétt:
+trustpanel-tracking-description = Án rekjara gætu sumir hnappar, innfyllingaform og innskráningarreitir ekki virkað rétt.
+trustpanel-insecure-section-header = Tengingin þín er ekki örugg
+trustpanel-insecure-description = Gögnin sem þú sendir á þetta vefsvæði eru ekki dulrituð. Þau gætu verið skoðuð af óviðkomandi, þeim stolið eða breytt.
+trustpanel-list-label-tracking-cookies =
+    { $count ->
+        [one] { $count } vefaka til rakningar á milli vefsvæða
+       *[other] { $count } vefökur til rakningar á milli vefsvæða
+    }
+trustpanel-list-label-tracking-content = Rakning efnis
+trustpanel-list-label-fingerprinter =
+    { $count ->
+        [one] { $count } fingrafarasöfnun
+       *[other] { $count } fingrafarasöfnun
+    }
+trustpanel-list-label-social-tracking =
+    { $count ->
+        [one] { $count } rekjari fyrir samfélagsmiðla
+       *[other] { $count } rekjarar fyrir samfélagsmiðla
+    }
+trustpanel-list-label-cryptominer =
+    { $count ->
+        [one] { $count } rafmyntagrafari
+       *[other] { $count } rafmyntagrafarar
+    }
+trustpanel-social-tracking-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } lokaði á { $count } samfélagsmiðlarekjara
+       *[other] { -brand-product-name } lokaði á { $count } samfélagsmiðlarekjara
+    }
+trustpanel-social-tracking-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } leyfði { $count } samfélagsmiðlarekjara
+       *[other] { -brand-product-name } leyfði { $count } samfélagsmiðlarekjara
+    }
+trustpanel-social-tracking-tab-list-header = Þessi vefsvæði eru að reyna að rekja ferðir þínar:
+trustpanel-tracking-cookies-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } lokaði á { $count } rekjara þvert á vefsvæði
+       *[other] { -brand-product-name } lokaði á { $count } rekjara þvert á vefsvæði
+    }
+trustpanel-tracking-cookies-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } leyfði { $count } rekjara þvert á vefsvæði
+       *[other] { -brand-product-name } leyfði { $count } rekjara þvert á vefsvæði
+    }
+trustpanel-tracking-cookies-tab-list-header = Þessi vefsvæði eru að reyna að rekja ferðir þínar:
+trustpanel-tracking-content-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } lokaði á { $count } rekjara
+       *[other] { -brand-product-name } lokaði á { $count } rekjara
+    }
+trustpanel-tracking-content-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } leyfði { $count } rekjara
+       *[other] { -brand-product-name } leyfði { $count } rekjara
+    }
+trustpanel-tracking-content-tab-list-header = Þessi vefsvæði eru að reyna að rekja ferðir þínar:
+trustpanel-fingerprinter-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } lokaði á { $count } fingrafarasafnara
+       *[other] { -brand-product-name } lokaði á { $count } fingrafarasafnara
+    }
+trustpanel-fingerprinter-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } leyfði { $count } fingrafarasafnara
+       *[other] { -brand-product-name } leyfði { $count } fingrafarasafnara
+    }
+trustpanel-fingerprinter-list-header = Þessi vefsvæði eru að reyna að gera fingrafar af þér:
+trustpanel-cryptominer-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } lokaði á { $count } rafmyntagrafara
+       *[other] { -brand-product-name } lokaði á { $count } rafmyntagrafara
+    }
+trustpanel-cryptominer-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } leyfði { $count } rafmyntagrafara
+       *[other] { -brand-product-name } leyfði { $count } rafmyntagrafara
+    }
+trustpanel-cryptominer-tab-list-header = Þessi vefsvæði eru að reyna að grafa eftir rafmyntum hjá þér:

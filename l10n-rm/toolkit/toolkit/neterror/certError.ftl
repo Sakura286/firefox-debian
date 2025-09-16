@@ -21,9 +21,6 @@ cert-error-trust-symantec = Certificats emess da GeoTrust, RapidSSL, Symantec, T
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-trust-certificate-transparency = { -brand-short-name } na sa fida betg da { $hostname } perquai ch’il server n’ha betg pudì cumprovar ch’el satisfa a las exigenzas concernent la transparenza da certificats publics.
-# Variables:
-#   $hostname (string) - Hostname of the website with cert error.
-cert-error-revoked = Websites cumprovan lur identitad cun agid da certificats. { -brand-short-name } na sa fida betg da { $hostname } perquai ch’ella utilisescha in certificat ch’è vegnì revocà.
 cert-error-untrusted-default = Il certificat na deriva betg d'ina funtauna degna da confidenza.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -113,10 +110,6 @@ fp-datetime = { DATETIME($datetime, month: "short", year: "numeric", day: "numer
 fp-learn-more-about-secure-connection-failures = Ve a savair dapli davart errurs en connex cun connexiuns segiradas
 fp-learn-more-about-cert-issues = Ve a savair dapli davart tals problems cun certificats
 fp-learn-more-about-time-related-errors = Ve a savair dapli davart la soluziun da problems en connex cun l’ura
-
-## Variables:
-##   $hostname (string) - Hostname of the website with cert error.
-
 
 ## Messages used for certificate error titles
 

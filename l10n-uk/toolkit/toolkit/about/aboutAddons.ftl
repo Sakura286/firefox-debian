@@ -500,6 +500,9 @@ shortcuts-heading = Керувати комбінаціями клавіш ро�
 default-heading-search-label = Знайти більше додатків
 addons-heading-search-input =
     .placeholder = Пошук на addons.mozilla.org
+addons-heading-search-button =
+    .title = Пошук на addons.mozilla.org
+    .aria-label = Пошук на addons.mozilla.org
 addon-page-options-button =
     .title = Інструменти для всіх додатків
 
@@ -528,8 +531,6 @@ details-notification-hard-blocked-other =
     .message = Цей додаток заблоковано за порушення політик Mozilla, тому його було вимкнено.
 details-notification-unsigned-link = Докладніше
 details-notification-blocked = { $name } було вимкнено, у зв'язку з проблемами безпеки чи стабільності.
-details-notification-blocked2 =
-    .message = { $name } було вимкнено, у зв'язку з проблемами безпеки чи стабільності.
 details-notification-blocked-link2 = Переглянути подробиці
 details-notification-soft-blocked-extension-disabled =
     .message = Це розширення обмежено через порушення політик Mozilla, тому його було вимкнено. Ви можете ввімкнути його, розуміючи можливі наслідки ризику.
@@ -542,8 +543,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Переглянути подробиці
 details-notification-blocked-link = Докладніше
 details-notification-softblocked = В { $name } є відомі проблеми з безпекою та стабільністю.
-details-notification-softblocked2 =
-    .message = В { $name } є відомі проблеми з безпекою та стабільністю.
 details-notification-softblocked-link = Докладніше
 details-notification-gmp-pending = { $name } незабаром буде встановлено.
 details-notification-gmp-pending2 =
@@ -577,3 +576,21 @@ mlmodel-link-preview = { -brand-short-name } використовує це дл�
 mlmodel-pdfjs = { -brand-short-name } використовує це для створення альтернативного тексту зображень, які ви додаєте до PDF-файлів
 mlmodel-smart-tab-topic-engine = { -brand-short-name } використовує це, щоб пропонувати назви для ваших груп вкладок
 mlmodel-smart-tab-embedding-engine = { -brand-short-name } використовує це, щоб пропонувати вкладки для ваших груп вкладок
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = ШІ на пристрої
+addon-category-mlmodel-title =
+    .title = ШІ на пристрої
+mlmodel-heading = Керування моделями ШІ на пристрої
+mlmodel-description = Деякі функції та розширення в { -brand-short-name } працюють на основі моделей штучного інтелекту, локально на вашому пристрої. Такий підхід захищає вашу приватність і в багатьох випадках вдосконалює продуктивність. <a data-l10n-name="learn-more">Докладніше</a>
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = Вилучити
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = Розмір файлу
+mlmodel-addon-detail-last-used-label = Востаннє використано
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = Використовується
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = Картка моделі
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = Переглянути на Hugging Face

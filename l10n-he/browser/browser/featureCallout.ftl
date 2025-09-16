@@ -89,6 +89,34 @@ perplexity-callout-primary-label = לשאול את Perplexity
 perplexity-callout-secondary-label-1 = סגירה
 perplexity-callout-secondary-label-2 = הבנתי
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = הססמה נשמרה. בואו נגבה אותה.
+fxa-adoption-passwords-subtitle = ניתן להגן על הססמאות שלך על־ידי סנכרונם למכשירים שלך באמצעות הצפנה.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = הרשמה
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = לא לאבד את כל מה ששמרת בעת המעבר ל־Windows 11.
+windows-10-eos-sync-urgency-subtitle-1 = ניתן לסנכרן עכשיו כדי לשמור על הסימניות, הססמאות וההגדרות שלך ב־{ -brand-short-name } בטוחות וקלות לשחזור.
+windows-10-eos-sync-urgency-title-2 = בכוונתך להיפרד מ־Windows 10? ניתן להגן על הנתונים שלך בעת המעבר למערכת החדשה.
+windows-10-eos-sync-urgency-subtitle-2 = גם אם אין לך שימוש יום יומי ב־{ -brand-short-name }, כדאי לסנכרן כדי לשמור על הסימניות והססמאות שלך בטוחות ונגישות.
+windows-10-eos-sync-new-device-title-1 = לא להסתכן בהתחלה חדשה במכשיר הבא שלך.
+windows-10-eos-sync-new-device-subtitle-1 = ניתן לסנכרן כדי לקחת את הסימניות, הססמאות וההגדרות המועדפות עליך ב־{ -brand-short-name } יחד איתך בעת המעבר.
+windows-10-eos-sync-new-device-title-2 = עוברים למכשיר חדש? לא כדאי לאבד את מה שחשוב.
+windows-10-eos-sync-new-device-subtitle-2 = לא משנה באיזו תדירות יש לך שימוש ב־{ -brand-short-name }, הסנכרון מגן על הסימניות, הססמאות וההגדרות שלך.
+windows-10-eos-sync-new-device-primary-label = סנכרון כעת
+windows-10-eos-sync-general-title-1 = הגנה על ה־{ -brand-short-name } שהפכת לשלך.
+windows-10-eos-sync-general-subtitle-1 = כדאי לגבות ולסנכרן את הססמאות, הסימניות, ההגדרות ושאר הנתונים כדי לשמור על מה שחשוב לך.
+windows-10-eos-sync-general-title-2 = עכשיו זה זמן טוב לגבות את הססמאות והסימניות שלך.
+windows-10-eos-sync-general-subtitle-2 = כדאי לסנכרן עכשיו כדי להגן על הדברים החשובים לך ב־{ -brand-short-name } - ולקבל אותם בחזרה מכל מקום, בכל עת.
+windows-10-eos-sync-tour-title-1 = יש לך יותר מדי לשוניות? אפשר לעשות קצת סדר בעזרת קבוצות לשוניות.
+windows-10-eos-sync-tour-subtitle-1 = ניתן לגרור לשונית אחת על גבי לשונית אחרת כדי ליצור קבוצה ולשמור על הדברים מסודרים.
+windows-10-eos-sync-tour-title-2 = להתכונן למעבר ל־Windows 11.
+windows-10-eos-sync-tour-subtitle-2 = כדאי לסנכרן את הסימניות, הססמאות וההגדרות שלך כדי לגבות אותן לפני המעבר.
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = הצגת כותרות של לשוניות בסרגל הצד
@@ -99,9 +127,9 @@ sidebar-button-callout-vertical-tabs = כדי לצפות בלשוניות שלך
 
 vertical-tabs-callout-1-title = התחלת ללכת לאיבוד מרוב לשוניות?
 vertical-tabs-callout-1-subtitle = ניתן לנסות את פריסת הלשוניות האנכיות החדשה שלנו כדי לסרוק במהירות את רשימת הלשוניות שלך. נסיינים מוקדמים מדווחים שהפריסה הזו עוזרת להם להרגיש מאורגנים יותר. ניתן להחזיר בחזרה לפריסה הקודמת בכל עת.
-vertical-tabs-callout-1-cta-button = נסו לשוניות אנוכיות
+vertical-tabs-callout-1-cta-button = נסו לשוניות אנכיות
 vertical-tabs-callout-2-cta-button = לנסות כעת
-vertical-tabs-callout-2-title = יש לך הרבה לשוניות פתוחות? אולי כדאי לנסות לשוניות אנוכיות.
+vertical-tabs-callout-2-title = יש לך הרבה לשוניות פתוחות? אולי כדאי לנסות לשוניות אנכיות.
 vertical-tabs-callout-2-subtitle = פריסה זו מקלה על סריקה מהירה של רשימת הלשוניות שלך. בנוסף, באפשרותך להתאים את הרוחב כדי לראות יותר או פחות מכותרות הלשוניות שלך.
 
 ## Sidebar Vertical Tabs Pinning Strings
@@ -109,6 +137,17 @@ vertical-tabs-callout-2-subtitle = פריסה זו מקלה על סריקה מה
 sidebar-pins-callout-title = התחלת לאבד מעקב אחרי הלשוניות החשובות שלך?
 sidebar-pins-callout-subtitle = ניתן לנסות לנעוץ אותם, מה שמשאיר אותם בראש רשימת הלשוניות שלך. עושים זאת על־ידי לחיצה על לחצן העכבר הימני על לשונית שברצונך להצמיד, ולאחר מכן בחירה באפשרות ״נעיצת לשונית״.
 sidebar-pins-callout-cta-button = נעיצת לשונית
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = לשמור על לשוניות חשובות בהישג יד
+pin-tabs-callout-1-subtitle = ניתן לגרור לשונית לתחילת רצועת הלשוניות כדי לנעוץ אותה. או ללחוץ לחיצה ימנית ולבחור באפשרות ״נעיצת לשונית״.
+pin-tabs-callout-cta-1-button = נעיצת לשונית זו
+pin-tabs-callout-2-title = נעיצת לשוניות שבהן מבקרים הכי הרבה
+pin-tabs-callout-2-subtitle = כדי לנעוץ כל לשונית, יש לגרור אותה לתחילת רצועת הלשוניות. או ללחוץ לחיצה ימנית ולבחור באפשרות ״נעיצת לשונית״.
+pin-tabs-callout-cta-2-button = נעיצת לשונית זו
+pin-tabs-callout-3-title = לשמור על אתרים חשובים בהישג יד
+pin-tabs-callout-4-title = נעיצת אתרים שבהם מבקרים הכי הרבה
 
 ## Sidebar Onboarding Strings
 
@@ -144,10 +183,10 @@ sidebar-callout-survey-saved-websites-2 = גישה מהירה לסימניות �
 sidebar-callout-survey-none-of-above = אף אחד מהאמור לעיל
 sidebar-callout-survey-submit = שליחה
 sidebar-callout-survey-thank-you = אנו מודים לך על המשוב שלך!
-sidebar-genai-survey-satisfaction-question = עד כמה הינך מרוצה מכך שיש לך גישה לצ’אט בוט AI בסרגל הצד?
+sidebar-genai-survey-satisfaction-question = עד כמה הינך מרוצה מכך שיש לך גישה לצ’אטבוט AI בסרגל הצד?
 sidebar-genai-survey-productive-question =
     באיזו מידה היית נוטה להסכים או לא להסכים עם הצהרה זו:<br/>
-    ״צ’אט בוט AI בסרגל הצד מסייע לי להיות יותר פרודקטיבי״?
+    ״צ’אטבוט AI בסרגל הצד מסייע לי להיות יותר פרודקטיבי״?
 unified-search-callout-title = מעבר בין מנועי חיפוש
 unified-search-callout-subtitle = באפשרותך לבחור במה שהכי מתאים לחיפוש הספציפי שלך.
 unified-search-callout-primary-label = הבא

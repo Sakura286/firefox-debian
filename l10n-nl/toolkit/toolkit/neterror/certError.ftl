@@ -21,9 +21,6 @@ cert-error-trust-symantec = Certificaten die door GeoTrust, RapidSSL, Symantec, 
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-trust-certificate-transparency = { -brand-short-name } vertrouwt { $hostname } niet, omdat het niet kan bewijzen dat het aan de transparantievereisten voor openbare certificaten voldoet.
-# Variables:
-#   $hostname (string) - Hostname of the website with cert error.
-cert-error-revoked = Websites bewijzen hun identiteit via certificaten. { -brand-short-name } vertrouwt { $hostname } niet, omdat het een certificaat gebruikt dat is ingetrokken.
 cert-error-untrusted-default = Het certificaat komt niet van een vertrouwde bron.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -167,6 +164,7 @@ redirectLoop-title = De pagina verwijst niet op een juiste manier door
 unknownSocketType-title = Onverwacht antwoord van server
 nssFailure2-title = Beveiligde verbinding mislukt
 csp-xfo-error-title = { -brand-short-name } kan deze pagina niet openen
+corruptedContentErrorv2-title = Beschadigde-inhoudsfout
 corruptedContentError-title = Beschadigde-inhoudsfout
 sslv3Used-title = Kan geen beveiligde verbinding maken
 inadequateSecurityError-title = Uw verbinding is niet beveiligd

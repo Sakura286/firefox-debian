@@ -160,17 +160,15 @@ main-context-menu-copy-phone =
 main-context-menu-copy-link-simple =
     .label = Copiar ligazón
     .accesskey = C
+main-context-menu-preview-link =
+    .label = Ligazón de vista previa
+    .accesskey = L
 # "Copy Clean Link" means that Firefox will remove things from the link you
 # copied, like items that identify you for advertising purposes, and other items
 # sites add into URLs to help them deliver a certain browsing experience.
 main-context-menu-copy-clean-link =
     .label = Copiar ligazón limpa
     .accesskey = l
-# This command copies the link, removing additional
-# query parameters used to track users across sites.
-main-context-menu-strip-on-share-link =
-    .label = Copiar ligazón sen seguimento do sitio
-    .accesskey = C
 
 ## Media (video/audio) controls
 ##

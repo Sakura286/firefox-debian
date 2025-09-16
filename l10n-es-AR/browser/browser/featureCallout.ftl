@@ -104,6 +104,34 @@ perplexity-callout-primary-label = Preguntar a Perplexity
 perplexity-callout-secondary-label-1 = Descartar
 perplexity-callout-secondary-label-2 = Entendido
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Contraseña guardada. Hagamos una copia de seguridad.
+fxa-adoption-passwords-subtitle = Proteja sus contraseñas sincronizándolas a sus dispositivos con cifrado.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Registrarse
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = No pierda todo lo que guardó cuando se mude a Windows 11.
+windows-10-eos-sync-urgency-subtitle-1 = Sincronice ahora para mantener los marcadores, contraseñas y configuraciones de { -brand-short-name } seguros y fáciles de restaurar.
+windows-10-eos-sync-urgency-title-2 = ¿Diciéndole adiós a Windows 10? Proteja sus datos al cambiar.
+windows-10-eos-sync-urgency-subtitle-2 = Incluso si no usa { -brand-short-name } a diario, sincronice para mantener los marcadores y contraseñas seguros y accesibles.
+windows-10-eos-sync-new-device-title-1 = No se arriesgue a empezar de nuevo en un próximo dispositivo.
+windows-10-eos-sync-new-device-subtitle-1 = Sincronice para llevar sus marcadores, contraseñas y configuraciones preferidas de { -brand-short-name } cuando se mude.
+windows-10-eos-sync-new-device-title-2 = ¿Mudándose a un nuevo dispositivo? No pierda lo importante.
+windows-10-eos-sync-new-device-subtitle-2 = No importa la frecuencia con la que use { -brand-short-name }, la sincronización protege sus marcadores, contraseñas y configuración.
+windows-10-eos-sync-new-device-primary-label = Sincronizar ahora
+windows-10-eos-sync-general-title-1 = Proteja el { -brand-short-name } que hizo suyo.
+windows-10-eos-sync-general-subtitle-1 = Haga una copia de seguridad y sincronice sus contraseñas, marcadores, configuraciones y otros datos para preservar aquello con lo que cuenta.
+windows-10-eos-sync-general-title-2 = Ahora es un buen momento para hacer una copia de seguridad de sus contraseñas y marcadores.
+windows-10-eos-sync-general-subtitle-2 = Sincronice ahora para proteger las cosas en las que confía { -brand-short-name } y recupérelas en cualquier lugar y en cualquier momento.
+windows-10-eos-sync-tour-title-1 = ¿Demasiadas pestañas? Ordenalas con grupos de pestañas.
+windows-10-eos-sync-tour-subtitle-1 = Arrastre una pestaña sobre otra para crear un grupo y mantener todo organizado.
+windows-10-eos-sync-tour-title-2 = Organícese para Windows 11.
+windows-10-eos-sync-tour-subtitle-2 = Sincronice sus marcadores, contraseñas y configuraciones para hacer una copia de seguridad antes de cambiarse.
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Mostrar los títulos de las pestañas en la barra lateral
@@ -124,6 +152,17 @@ vertical-tabs-callout-2-subtitle = Este diseño facilita escanear rápidamente s
 sidebar-pins-callout-title = ¿Perdiendo el rastro de las pestañas importantes?
 sidebar-pins-callout-subtitle = Pruebe pegarlas, lo que las mantendrá en la parte superior de la lista de pestañas. Haga clic con el botón derecho en la pestaña que quiera pegar y seleccione Pegar pestaña.
 sidebar-pins-callout-cta-button = Pegar pestaña
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Mantenga las pestañas importantes a su alcance
+pin-tabs-callout-1-subtitle = Arrastre una pestaña al comienzo de la barra de pestañas para pegarla. O haga clic con el botón derecho y elija Pegar pestaña.
+pin-tabs-callout-cta-1-button = Pegar esta pestaña
+pin-tabs-callout-2-title = Pegar las pestañas más visitadas
+pin-tabs-callout-2-subtitle = Para pegar cualquier pestaña, arrastrela al comienzo de la barra de pestañas. O haga clic con el botón derecho y elija Pegar pestaña.
+pin-tabs-callout-cta-2-button = Pegar esta pestaña
+pin-tabs-callout-3-title = Mantenga los sitios importantes a su alcance
+pin-tabs-callout-4-title = Pegar los sitios más visitados
 
 ## Sidebar Onboarding Strings
 

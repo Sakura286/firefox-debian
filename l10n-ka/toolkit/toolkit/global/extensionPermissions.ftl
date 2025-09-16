@@ -20,7 +20,7 @@ webext-perms-description-downloads-open = თქვენს კომპიუ�
 webext-perms-description-find = ტექსტის წაკითხვა ყველა გახსნილი ჩანართიდან
 webext-perms-description-geolocation = მდებარეობის მონაცემებთან წვდომა
 webext-perms-description-history = მონახულებული გვერდების ისტორიასთან წვდომა
-webext-perms-description-management = გაფართოების მოხმარების შესახებ მონაცემების შეგროვება და თემების მართვა
+webext-perms-description-management = გაფართოების მოხმარების აღრიცხვა და თემების მართვა
 webext-perms-description-nativeMessaging = შეტყობინებებს გაუცვლის სხვა პროგრამებიც, არამხოლოდ { -brand-short-name }
 webext-perms-description-notifications = შეტყობინებების ჩვენება
 webext-perms-description-pkcs11 = ანგარიშზე დაშიფრულად შესვლის მომსახურებების გამოყენება
@@ -30,7 +30,7 @@ webext-perms-description-sessions = ბოლოს დახურულ ჩა
 webext-perms-description-tabs = ბრაუზერის ჩანართებთან წვდომა
 webext-perms-description-tabHide = ბრაუზერის ჩანართების დამალვა და გამოჩენა
 webext-perms-description-topSites = მონახულებული გვერდების ისტორიასთან წვდომა
-webext-perms-description-trialML = ხელოვნური ინტელექტის მოდელების მოწყობილობაზე ჩამოტვირთვა და გაშვება
+webext-perms-description-trialML = ხელოვნური გონის მოდელების მოწყობილობაზე ჩამოტვირთვა და გაშვება
 webext-perms-description-userScripts = დაუმოწმებელი გარეშე მხარის სკრიპტებისთვის თქვენს მონაცემებთან წვდომის ნებართვა
 webext-perms-description-webNavigation = გვერდებზე გადაადგილებისას ბრაუზერის მოქმედებებთან წვდომა
 

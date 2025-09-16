@@ -460,7 +460,10 @@ available-updates-heading = Eguneraketa erabilgarriak
 recent-updates-heading = Azken eguneraketak
 release-notes-loading = Kargatzen…
 release-notes-error = Errorea gertatu da bertsio-oharrak kargatzean.
+addon-permissions-heading = Baimenak
 addon-permissions-empty2 = Hedapen honek ez du baimenik behar.
+addon-permissions-required-label = Beharrezkoa:
+addon-permissions-optional-label = Aukerakoa:
 addon-permissions-empty = Hedapen honek ez du baimenik behar
 addon-permissions-required = Oinarrizko funtzionaltasunerako beharrezko baimenak:
 addon-permissions-optional = Funtzionaltasun gehigarrirako aukerazko baimenak:
@@ -488,6 +491,9 @@ shortcuts-heading = Kudeatu hedapenen lasterbideak
 default-heading-search-label = Bilatu gehigarri gehiago
 addons-heading-search-input =
     .placeholder = Bilatu addons.mozilla.org gunean
+addons-heading-search-button =
+    .title = Bilatu addons.mozilla.org gunean
+    .aria-label = Bilatu addons.mozilla.org gunean
 addon-page-options-button =
     .title = Tresnak gehigarri guztientzat
 
@@ -516,8 +522,6 @@ details-notification-hard-blocked-other =
     .message = Gehigarri hau blokeatuta dago Mozillaren politikak bortxatzeagatik eta desgaitu egin da.
 details-notification-unsigned-link = Informazio gehiago
 details-notification-blocked = { $name } desgaitu egin da segurtasun- edo egonkortasun-arazoengatik.
-details-notification-blocked2 =
-    .message = { $name } desgaitu egin da segurtasun- edo egonkortasun-arazoengatik.
 details-notification-blocked-link2 = Ikusi xehetasunak
 details-notification-soft-blocked-extension-disabled =
     .message = Hedapen hau mugatuta dago Mozillaren politikak bortxatzeagatik eta desgaitu egin da. Gaitzeko aukera daukazu baina arriskutsua izan liteke.
@@ -530,8 +534,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Ikusi xehetasunak
 details-notification-blocked-link = Informazio gehiago
 details-notification-softblocked = { $name } gehigarriak segurtasun- edo egonkortasun-arazoak eragiten dituela jakina da.
-details-notification-softblocked2 =
-    .message = { $name } gehigarriak segurtasun- edo egonkortasun-arazoak eragiten dituela jakina da.
 details-notification-softblocked-link = Informazio gehiago
 details-notification-gmp-pending = { $name } laster instalatuko da.
 details-notification-gmp-pending2 =
@@ -549,6 +551,41 @@ plugins-widevine-description = Plugin honek zifratutako multimediaren erreproduk
 ## Headings for the Permissions tab in `about:addons` when the data collection
 ## feature is enabled.
 
+addon-permissions-required-data-collection = Beharrezko datu-bilketa:
+addon-permissions-optional-data-collection = Aukerazko datu-bilketa:
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = Baimenak eta datuak
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = { $extensionName } hedapenak erabilia
+addon-permissions-data-collection-heading = Datu-bilketa
+addon-permissions-data-collection-empty = Garatzaileak dio hedapen honek ez duela daturik biltzen.
+addon-data-collection-provided = Hedapenaren garatzaileak hornitutako informazioa
+addon-data-collection-learnmore = Datu-bilketari buruzko argibide gehiago
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 
+mlmodel-about-inference = { -brand-short-name }(e)k hau darabil about:inference orrian
+mlmodel-link-preview = { -brand-short-name }(e)k hau darabil loturen aurrebistetako puntu nagusiak sortzeko
+mlmodel-pdfjs = { -brand-short-name }(e)k hau darabil PDFetan gehitutako irudietako testu alternatiboa sortzeko
+mlmodel-smart-tab-topic-engine = { -brand-short-name }(e)k hau darabil fitxa multzoen izenak gomendatzeko
+mlmodel-smart-tab-embedding-engine = { -brand-short-name }(e)k hau darabil fitxa multzoetarako fitxak gomendatzeko
+# AI Model will be downloaded on the users device and used locally
+addon-category-mlmodel = Gailuko AA
+addon-category-mlmodel-title =
+    .title = Gailuko AA
+mlmodel-heading = Kudeatu gailuko AA modeloak
+mlmodel-description = { -brand-short-name }(e)n hainbat eginbide eta hedapen zure gailuan modu lokalean lan egiten duen AA modeloen bidez hornituta daude. Metodo honek zure pribatutasuna babesten du eta, hainbat kasutan, errendimendua ere hobetzen du. <a data-l10n-name="learn-more">Argibide gehiago</a>
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = Kendu
+# Label for the aggregated value of all files for a model
+mlmodel-addon-detail-totalsize-label = Fitxategiaren tamaina
+mlmodel-addon-detail-last-used-label = Azkenekoz erabilia
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = Nork erabilia
+# This is a section label to describe the link to the model card on the Hugging Face website
+mlmodel-addon-detail-model-card = Modeloaren txartela
+# This is a label for the Model Card link to Hugging face
+mlmodel-addon-detail-model-card-link-label = Ikusi Hugging Face webgunean

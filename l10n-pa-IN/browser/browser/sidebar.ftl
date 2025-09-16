@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = AI ਚੈਟਬੋਟ
-menu-view-review-checker =
-    .label = ਰੀਵਿਊ ਚੈਕਰ
 menu-view-contextual-password-manager =
     .label = ਪਾਸਵਰਡ
 sidebar-options-menu-button =
@@ -70,6 +68,7 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = ਮਾਊਸ ਕੋਲ ਲੈ ਜਾਣ ਉੱਤੇ ਬਾਹੀ ਨੂੰ ਫੈਲਾਓ
+sidebar-manage-extensions = ਇਕਸਟੈਨਸ਼ਨਾਂ ਦਾ ਇੰਤਜ਼ਾਮ
 
 ## Labels for sidebar context menu items
 
@@ -103,6 +102,10 @@ sidebar-context-menu-customize-sidebar =
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = { $deviceName } ਉੱਤੇ ਟੈਬ ਨੂੰ ਬੰਦ ਕਰੋ
+sidebar-context-menu-remove-extension2 =
+    .label = { -brand-short-name } ਤੋਂ ਹਟਾਓ
+sidebar-context-menu-unpin-extension =
+    .label = ਬਾਹੀ ਵਿੱਚੋਂ ਹਟਾਓ
 
 ## Labels for sidebar history context menu items
 
@@ -125,10 +128,10 @@ sidebar-menu-bookmarks-label =
     .label = ਬੁੱਕਮਾਰਕ
 sidebar-menu-customize-label =
     .label = ਬਾਹੀ ਨੂੰ ਕਸਟਮਾਈਜ਼ ਕਰੋ
-sidebar-menu-review-checker-label =
-    .label = ਰੀਵਿਊ ਚੈਕਰ
 sidebar-menu-contextual-password-manager-label =
     .label = ਪਾਸਵਰਡ
+sidebar-menu-more-tools-label =
+    .label = ਹੋਰ ਟੂਲ
 
 ## Tooltips for sidebar menu items.
 
@@ -212,3 +215,7 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .tooltiptext = ਬਾਹੀ ਨੂੰ ਓਹਲੇ ਕਰੋ ({ $shortcut })
     .label = ਬਾਹੀ
+# Promotional message displayed in the expanded sidebar state for Vertical Tabs
+# users who do not have any pinned tabs. Indicates that they can drop tabs in
+# this area to pin them.
+sidebar-pins-promo-text = ਜ਼ਰੂਰੀ ਟੈਬਾਂ ਨੂੰ ਆਪਣੀ ਪਹੁੰਚ ਵਿੱਚ ਰੱਖਣ ਵਾਸਤੇ ਉਹਨਾਂ ਨੂੰ ਇੱਥੇ ਰੱਖੋ

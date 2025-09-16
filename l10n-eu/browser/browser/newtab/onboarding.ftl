@@ -53,8 +53,6 @@ mr1-onboarding-import-primary-button-label-attribution = Inportatu { $previous }
 mr1-onboarding-theme-header = Moldatu zure erara
 mr1-onboarding-theme-subtitle = Pertsonalizatu { -brand-short-name } itxura batekin.
 mr1-onboarding-theme-secondary-button-label = Une honetan ez
-newtab-wallpaper-onboarding-title = Probatu kolore ukitu bat
-newtab-wallpaper-onboarding-primary-button-label = Ezarri horma-papera
 # System theme uses operating system color settings
 mr1-onboarding-theme-label-system = Sistemaren itxura
 mr1-onboarding-theme-label-light = Argia
@@ -399,6 +397,7 @@ onboarding-checklist-extension = Gehitu hedapen bat
 
 ## Tab Groups feature onboarding strings
 
+tab-groups-onboarding-dismiss = Ados
 
 ## Multi Profiles feature onboarding messages
 
@@ -407,3 +406,7 @@ multi-profile-callout-cta = Sortu profil bat
 
 ## Desktop to Mobile Adoption feature callout strings
 
+dismiss-button-label = Baztertu
+sync-to-mobile-button-label = Sinkronizatu mugikorrarekin
+desktop-to-mobile-qr-code-alt =
+    .aria-label = Mugikorrerako { -brand-product-name } deskargatzeko QR kodea

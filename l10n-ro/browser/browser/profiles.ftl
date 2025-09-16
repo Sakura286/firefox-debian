@@ -7,6 +7,8 @@ profile-window-body = Păstrează separat munca și navigarea, inclusiv lucruri 
 # This checkbox appears in the Choose profile window that appears when the browser is opened. "Show this" refers to this window, which is displayed when the checkbox is enabled.
 profile-window-checkbox-label-2 =
     .label = Alege un profil când se deschide { -brand-short-name }
+# This subcopy appears below the checkbox when it is unchecked
+profile-window-checkbox-subcopy = { -brand-short-name } se va deschide cu profilul tău utilizat cel mai recent.
 profile-window-create-profile = Creează un profil
 profile-card-edit-button =
     .title = Editează profilul
@@ -34,8 +36,20 @@ edit-profile-page-avatar-header-2 =
     .label = Avatar
 edit-profile-page-delete-button =
     .label = Șterge
+edit-profile-page-avatar-selector-opener-link = Editează
+avatar-selector-icon-tab = Pictogramă
+avatar-selector-custom-tab = Personalizat
+avatar-selector-cancel-button =
+    .label = Anulează
+avatar-selector-save-button =
+    .label = Salvează
+avatar-selector-upload-file = Încarcă un fișier
+avatar-selector-drag-file = Sau trage un fișier aici
+avatar-selector-add-image = Adaugă o imagine
+avatar-selector-crop = Decupează
 edit-profile-page-no-name = Dă un nume acestui profil pentru a te ajuta să îl găsești mai târziu. Redenumește-l oricând.
 edit-profile-page-duplicate-name = Numele profilului este deja în uz. Încearcă un nume nou.
+edit-profile-page-profile-saved = Salvat
 new-profile-page-title = Profil nou
 new-profile-page-header = Personalizează-ți noul profil
 new-profile-page-header-description = Fiecare profil își păstrează istoricul de navigare și setările unice separat de celelalte profiluri ale tale. În plus, protecțiile puternice de confidențialitate ale lui { -brand-short-name } sunt activate în mod implicit.
@@ -81,6 +95,8 @@ profiles-light-theme = Deschisă
 profiles-dark-theme = Întunecată
 # The default system theme
 profiles-system-theme = Sistem
+profiles-system-theme-title =
+    .title = Aplică tema sistemului
 # This light theme features sunny colors such as goldenrod and pale yellow. Its name evokes the color of a marigold flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-marigold-theme-2 = Gălbenele galbene
 # This light theme features various shades of soft, muted purples. Its name evokes the color of a lavender flower. This name can be translated directly if it's easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
@@ -95,6 +111,38 @@ profiles-ocean-theme-2 = Albastru ocean
 profiles-terracotta-theme-2 = Roșu cărămidă
 # This dark theme features forest green, dusky green with a gray undertone, and a muted sage green. Its name evokes the rich color of green moss in the forest. This name can be translated directly if its easily understood in your language, or adapted to a more natural sounding name that fits the color scheme.
 profiles-moss-theme-2 = Verde mușchi
+profiles-gray-theme = Gri
+profiles-gray-theme-title =
+    .title = Aplică tema gri
+profiles-yellow-theme = Galben
+profiles-yellow-theme-title =
+    .title = Aplică tema galbenă
+profiles-orange-theme = Portocaliu
+profiles-orange-theme-title =
+    .title = Aplică tema portocalie
+profiles-red-theme = Roșu
+profiles-red-theme-title =
+    .title = Aplică tema roșie
+profiles-pink-theme = Roz
+profiles-pink-theme-title =
+    .title = Aplică tema roz
+profiles-purple-theme = Mov
+profiles-purple-theme-title =
+    .title = Aplică tema mov
+profiles-violet-theme = Violet
+profiles-violet-theme-title =
+    .title = Aplică tema violet
+profiles-blue-theme = Albastru
+profiles-blue-theme-title =
+    .title = Aplică tema albastră
+profiles-green-theme = Verde
+profiles-green-theme-title =
+    .title = Aplică tema verde
+profiles-cyan-theme = Cyan
+profiles-cyan-theme-title =
+    .title = Aplică tema cyan
+profiles-custom-theme-title =
+    .title = Aplică o temă personalizată
 
 ## Alternative text for default profile icons
 
@@ -102,20 +150,109 @@ book-avatar-alt =
     .alt = Carte
 briefcase-avatar-alt =
     .alt = Valiză
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar-alt =
+    .alt = Pânză
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar-alt =
+    .alt = Meșteșug
 flower-avatar-alt =
     .alt = Floare
+folder-avatar-alt =
+    .alt = Dosar
+hammer-avatar-alt =
+    .alt = Ciocan
 heart-avatar-alt =
     .alt = Inimă
+heart-rate-avatar-alt =
+    .alt = Frecvență cardiacă
+history-avatar-alt =
+    .alt = Istorie
+leaf-avatar-alt =
+    .alt = Frunză
+lightbulb-avatar-alt =
+    .alt = Bec
+makeup-avatar-alt =
+    .alt = Machiaj
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar-alt =
+    .alt = Mesaj
+musical-note-avatar-alt =
+    .alt = Notă muzicală
+palette-avatar-alt =
+    .alt = Paletă
+paw-print-avatar-alt =
+    .alt = Amprentă de labă
+plane-avatar-alt =
+    .alt = Avion
+# Present refers to a gift box, not the current time period
+present-avatar-alt =
+    .alt = Cadou
 shopping-avatar-alt =
     .alt = Coș de cumpărături
+soccer-avatar-alt =
+    .alt = Fotbal
+sparkle-single-avatar-alt =
+    .alt = Scânteie
 star-avatar-alt =
     .alt = Stea
+video-game-controller-avatar-alt =
+    .alt = Controler de jocuri video
+custom-avatar-alt =
+    .alt = Avatar personalizat
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar-alt =
+    .alt = Pictogramă favorită implicită
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar-alt =
+    .alt = Diamant
+barbell-avatar-alt =
+    .alt = Gantere
+bike-avatar-alt =
+    .alt = Bicicletă
 
 ## Labels for default avatar icons
 
 book-avatar = Carte
 briefcase-avatar = Valiză
+# Canvas refers to an artist's painting canvas, not the general material
+canvas-avatar = Pânză
+# Craft refers to hobby arts and crafts, represented by a button/fastener commonly found on clothing like shirts
+craft-avatar = Meșteșug
+custom-avatar = Avatar personalizat
+# Default favicon refers to the generic globe/world icon that appears in browser tabs when a website doesn't have its own favicon.
+default-favicon-avatar = Pictogramă favorită implicită
+# Diamond refers to the precious stone, not the geometric shape
+diamond-avatar = Diamant
 flower-avatar = Floare
+folder-avatar = Dosar
+hammer-avatar = Ciocan
 heart-avatar = Inimă
+heart-rate-avatar = Frecvență cardiacă
+history-avatar = Istorie
+leaf-avatar = Frunză
+lightbulb-avatar = Bec
+makeup-avatar = Machiaj
+# Message refers to a text message, not a traditional letter/envelope message
+message-avatar = Mesaj
+musical-note-avatar = Notă muzicală
+palette-avatar = Paletă
+paw-print-avatar = Amprentă de labă
+plane-avatar = Avion
+# Present refers to a gift box, not the current time period
+present-avatar = Cadou
 shopping-avatar = Coș de cumpărături
+soccer-avatar = Fotbal
+sparkle-single-avatar = Scânteie
 star-avatar = Stea
+video-game-controller-avatar = Controler de jocuri video
+custom-avatar-crop-back-button =
+    .aria-label = Înapoi
+custom-avatar-crop-view =
+    .aria-label = Vizualizare imagine decupată
+custom-avatar-crop-area =
+    .aria-label = Ajustează zona de decupare
+custom-avatar-drag-handle =
+    .aria-label = Redimensionează zona de decupare
+barbell-avatar = Halteră
+bike-avatar = Bicicletă

@@ -51,11 +51,20 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = Pitaj { $provider }
+genai-menu-open-generic =
+    .label = Otvori UI chatbot
+# $provider (string) - name of the provider
+genai-menu-open-provider =
+    .label = Otvori { $provider }
 genai-menu-remove-generic =
     .label = Ukloni UI chatbot
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = Ukloni { $provider }
+genai-menu-remove-sidebar =
+    .label = Ukloni iz bočne trake
+genai-menu-new-badge = Novi
+genai-menu-summarize-page = Sažmi stranicu
 genai-input-ask-generic =
     .placeholder = Pitaj UI chatbota …
 # $provider (string) - name of the provider
@@ -84,6 +93,8 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = Sakrij prečac chatbota
+genai-menu-choose-chatbot =
+    .label = Odaberi UI chatbot
 
 ## Chatbot header
 
@@ -107,6 +118,10 @@ genai-options-hide-shortcut =
     .label = Sakrij prečac kada označiš tekst
 genai-options-about-chatbot =
     .label = O UI chatbotovima u { -brand-short-name(case: "loc") }
+
+## Chatbot footer
+
+genai-page-button-summarize = Sažmi stranicu
 
 ## Chatbot onboarding
 
@@ -142,6 +157,15 @@ genai-onboarding-select-primary = Započni chat
 genai-chatbot-contextual-title = Koristi UI chatbot bez mijenjanja kartica
 genai-chatbot-contextual-subtitle = Razgovaraj i pregledavaj istovremeno kada dodaš UI chatbot u bočnu traku { -brand-short-name }a.
 genai-chatbot-contextual-button = Odaberi chatbot
+genai-chatbot-summarize-title = Novo! Sažmi stranice jednim klikom
+genai-chatbot-summarize-button = Sažmi stranicu
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-provider-subtitle = Desnom tipkom miša klikni na svoj UI chatbot u bočnoj traci i odaberi „Sažmi stranicu”.
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-generic-subtitle = Desnom tipkom miša klikni svjetlucajući gumb u bočnoj traci i odaberi „Sažmi stranicu”. Prvi put ćeš također odabrati UI chatbot.
+# “Summarize page” should be consistent with the translation for the string genai-page-button-summarize
+genai-chatbot-summarize-footer-provider-subtitle = Odaberi svoj UI chatbot u bočnoj traci i na dnu odaberi „Sažmi stranicu”.
+genai-chatbot-summarize-footer-generic-subtitle = Dodaj UI chatbot u bočnu traku { -brand-short-name } za brzo sažimanje stranica.
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.

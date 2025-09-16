@@ -38,6 +38,8 @@ remove-search-engine-button = Oke
 ## Variables
 ## $newEngine (String) - the name of the new default search engine.
 
+reset-search-settings-message = Karena masalah teknis, mesin pencari baku Anda telah diubah kembali menjadi { $newEngine }. Untuk mengubah mesin pencari baku, buka pengaturan.
+reset-search-settings-button = OKE
 
 ## Infobar shown when user is prompted to install search engine.
 ## Variables
@@ -54,19 +56,3 @@ add-engine-window =
     .style = min-width: 32em;
 add-engine-button = Tambahkan Mesin Khusus
 add-engine-name = Nama mesin pencari
-add-engine-keyword = Kata Kunci
-add-engine-url = URL mesin, gunakan %s sebagai pengganti istilah pencarian
-add-engine-dialog =
-    .buttonlabelaccept = Tambahkan Mesin
-    .buttonaccesskeyaccept = a
-engine-name-exists = Mesin dengan nama tersebut sudah ada
-engine-keyword-exists = Mesin dengan kata kunci tersebut sudah ada
-
-## The following placeholders are shown in the inputs when adding a new engine.
-
-
-## The following strings are used as error messages.
-
-
-## The following strings are used as labels for the dialog's buttons.
-

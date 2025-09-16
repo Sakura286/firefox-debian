@@ -4,9 +4,6 @@
 
 do-not-track-description = Spletnim stranem pošiljajte signal “Brez sledenja”, torej da vam naj ne sledijo
 do-not-track-removal = Signala "Brez sledenja" ne podpiramo več
-do-not-track-description2 =
-    .label = Spletnim mestom pošiljaj zahtevo "brez sledenja"
-    .accesskey = d
 do-not-track-learn-more = Več o tem
 do-not-track-option-default-content-blocking-known =
     .label = Samo, ko je { -brand-short-name } nastavljen na zavračanje znanih sledilcev
@@ -16,6 +13,8 @@ global-privacy-control-description =
     .label = Spletnim mestom sporočaj, naj ne prodajajo ali delijo mojih podatkov
     .accesskey = n
 non-technical-privacy-header = Nastavitve zasebnosti spletnih mest
+non-technical-privacy-label =
+    .aria-label = { non-technical-privacy-header }
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -71,6 +70,8 @@ focus-search =
     .key = f
 close-button =
     .aria-label = Zapri
+do-not-track-removal2 =
+    .label = Signala "Brez sledenja" ne podpiramo več
 
 ## Browser Restart Dialog
 
@@ -274,10 +275,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = Vaše izbire barv so nastavljene, da preglasijo videz spletnih strani. <a data-l10n-name="colors-link">Upravljanje barv</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = Vaše izbire barv so nastavljene, da preglasijo videz spletnih strani.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Upravljajte teme { -brand-short-name(sklon: "rodilnik") } na strani <a data-l10n-name="themes-link">Razširitve in teme</a>
@@ -588,7 +585,7 @@ home-restore-defaults =
     .label = Obnovi privzeto
     .accesskey = O
 home-mode-choice-default-fx =
-    .label = { -firefox-home-brand-name } (privzeta)
+    .label = { -firefox-home-brand-name(zacetnica: "velika") } (privzeta)
 home-mode-choice-custom =
     .label = Spletne strani po meri ...
 home-mode-choice-blank =
@@ -1280,8 +1277,21 @@ content-blocking-etp-standard-tcp-rollout-description = Popolna zaščita pred p
 content-blocking-etp-standard-tcp-rollout-learn-more = Več o tem
 content-blocking-etp-standard-tcp-title = Vključuje popolno zaščito pred piškotki, našo najzmogljivejšo možnost zasebnosti doslej
 content-blocking-warning-title = Opozorilo!
+content-blocking-and-isolating-etp-warning-description-3 = Ta nastavitev lahko povzroči, da nekatere strani ne bodo prikazovale vsebine ali delovale pravilno. Za spletna mesta, za katera nam je znano, da jih vaša nastavitev lahko prizadene, ponujamo izbirne izjeme. Da zmanjšate možnosti kvarjenja spletnih strani, dovolite te izjeme sledilcev. Če se stran zdi pokvarjena, lahko zanjo izklopite zaščito pred sledenjem, naložite vso vsebino in nam prijavite težavo, da jo bomo lahko odpravili za vse uporabnike.
+content-blocking-warning-title-2 = Nekatere strani lahko s strogo zaščito pred sledenjem ne delujejo pravilno
 content-blocking-and-isolating-etp-warning-description-2 = Ta nastavitev lahko povzroči, da nekatera spletna mesta ne delujejo pravilno ali da se vsebina ne prikaže. Če se vam zdi spletno mesto pokvarjeno, lahko za nalaganje vse vsebine izklopite zaščito pred sledenjem.
 content-blocking-warning-learn-how = Naučite se, kako
+content-blocking-baseline-exceptions =
+    .label = Dovoli { -brand-short-name(sklon: "dajalnik") } samodejno uveljavljanje izjem, potrebnih za izogibanje popolnemu nedelovanju spletnih strani.
+content-blocking-convenience-exceptions =
+    .label = Samodejno uveljavljaj tudi izjeme, potrebne le za odpravljanje manjših težav in omogočanje praktičnih funkcij.
+content-blocking-baseline-label = Popravljaj večje težave s stranmi (priporočeno)
+content-blocking-convenience-label = Popravljaj manjše težave s stranmi
+content-blocking-exceptions-subheader = Popravljaj težave s stranmi
+content-blocking-baseline-uncheck-warning-dialog-title = Ali ste prepričani, da želite izklopiti popravke?
+content-blocking-baseline-uncheck-warning-dialog-body = Ta nastavitev pomaga odpraviti najpogostejše težave s stranmi. Če jo boste izklopili, nekatere strani morda ne bodo delovale, { -brand-short-name } pa pri odpravljanju teh težav ne bo mogel pomagati.
+content-blocking-baseline-uncheck-warning-dialog-ok-button = Izklopi popravke
+content-blocking-baseline-uncheck-warning-dialog-cancel-button = Ohrani popravke vklopljene
 content-blocking-reload-description = Za uveljavitev sprememb boste morali znova naložiti zavihke.
 content-blocking-reload-tabs-button =
     .label = Znova naloži vse zavihke
@@ -1334,6 +1344,14 @@ tracking-manage-exceptions =
 permissions-header = Dovoljenja
 permissions-location = Lokacija
 permissions-location-settings =
+    .label = Nastavitve …
+    .accesskey = t
+permissions-localhost = Aplikacije in storitve na napravi
+permissions-localhost-settings =
+    .label = Nastavitve …
+    .accesskey = t
+permissions-local-network = Naprave lokalnega omrežja
+permissions-local-network-settings =
     .label = Nastavitve …
     .accesskey = t
 permissions-xr = Navidezna resničnost
@@ -1429,8 +1447,6 @@ addon-recommendations-link = Več o tem
 # or builds with no Telemetry support available.
 collection-health-report-disabled = Pošiljanje podatkov je onemogočeno za to nastavitev graditve
 collection-backlogged-crash-reports-with-link = { -brand-short-name(sklon: "dajalnik") } dovoli, da v vašem imenu pošilja poročila o sesutjih iz zaloge <a data-l10n-name="crash-reports-link">Več o tem</a>
-    .accesskey = z
-collection-backlogged-crash-reports = { -brand-short-name(sklon: "dajalnik") } dovoli, da v vašem imenu pošilja poročila o sesutjih iz zaloge
     .accesskey = z
 privacy-segmentation-section-header = Nove zmožnosti, ki izboljšajo vaše brskanje
 privacy-segmentation-section-description = Ko ponujamo zmogljivosti, ki uporabljajo vaše podatke, da vam omogočijo bolj osebno izkušnjo:

@@ -21,10 +21,4 @@ about-logging-new-log-modules = وحدات سجل جديدة:
 
 ## Logging presets
 
-
-##
-
-
-## The upload interface is shown only with the preference toolkit.aboutLogging.uploadProfileToCloud
-## set to true. It is false by default, except on Android.
-
+about-logging-preset-custom-label = مخصّص

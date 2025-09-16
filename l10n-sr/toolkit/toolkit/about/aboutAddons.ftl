@@ -481,8 +481,6 @@ details-notification-hard-blocked-other =
     .message = Овај додатак је блокиран и онемогућен због кршења Mozilla-иних смерница.
 details-notification-unsigned-link = Више информација
 details-notification-blocked = { $name } је онемогућен због проблема са безбедношћу или стабилношћу.
-details-notification-blocked2 =
-    .message = { $name } је онемогућен због проблема са безбедношћу или стабилношћу.
 details-notification-blocked-link2 = Прикажи детаље
 details-notification-soft-blocked-extension-disabled =
     .message = Овај додатак је ограничен и онемогућен због кршења Mozilla-иних смерница. Можете га омогућити, али то може да буде ризично.
@@ -495,8 +493,6 @@ details-notification-soft-blocked-other-enabled =
 details-notification-softblocked-link2 = Прикажи детаље
 details-notification-blocked-link = Више информација
 details-notification-softblocked = Познато је да { $name } проузрокује проблеме са безбедношћу или стабилношћу.
-details-notification-softblocked2 =
-    .message = Познато је да { $name } проузрокује проблеме са безбедношћу или стабилношћу.
 details-notification-softblocked-link = Више информација
 details-notification-gmp-pending = { $name } ће ускоро бити инсталиран.
 details-notification-gmp-pending2 =
@@ -510,10 +506,3 @@ plugins-openh264-name = Видео-кодек OpenH264 који пружа Cisco
 plugins-openh264-description = Mozilla испоручује ову додатну компоненту како би се ускладила са спецификацијом WebRTC и омогућила WebRTC позиве са уређајима којима је потребан кодек H.264. Погледајте изворни кôд кодека и сазнајте више о примени на адреси http://www.openh264.org.
 plugins-widevine-name = Модул за дешифровање садржаја Widevine који пружа Google Inc.
 plugins-widevine-description = Ова додатна компонента омогућава репродукцију шифрованих медија спецификацијом Encrypted Media Extensions. Сајтови користе шифровање ради заштите од неовлашћеног копирања медијског садржаја. За више информација о овој спецификацији посетите https://www.w3.org/TR/encrypted-media.
-
-## Headings for the Permissions tab in `about:addons` when the data collection
-## feature is enabled.
-
-
-## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
-

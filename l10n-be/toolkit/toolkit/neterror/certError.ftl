@@ -21,9 +21,6 @@ cert-error-trust-symantec = Сертыфікаты, выдадзеныя GeoTrus
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-trust-certificate-transparency = { -brand-short-name } не давярае { $hostname }, бо ён не змог даказаць, што адпавядае патрабаванням празрыстасці публічных сертыфікатаў.
-# Variables:
-#   $hostname (string) - Hostname of the website with cert error.
-cert-error-revoked = Вэб-сайты пацвярджаюць сваю ідэнтычнасць з дапамогаю сертыфікатаў. { -brand-short-name } не давярае { $hostname }, таму што ён выкарыстоўвае сертыфікат, які быў адкліканы.
 cert-error-untrusted-default = Сертыфікат прыйшоў з крыніцы, якой нельга давяраць.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -167,6 +164,7 @@ redirectLoop-title = Старонка няправільна перанакір�
 unknownSocketType-title = Нечаканы адказ сервера
 nssFailure2-title = Няўдача бяспечнага злучэння
 csp-xfo-error-title = { -brand-short-name } не можа адкрыць гэту старонку
+corruptedContentErrorv2-title = Памылка пашкоджанага змесціва
 corruptedContentError-title = Памылка пашкоджанага змесціва
 sslv3Used-title = Немагчыма злучыцца бяспечна
 inadequateSecurityError-title = Ваша злучэнне не бяспечнае

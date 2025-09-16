@@ -21,9 +21,6 @@ cert-error-trust-symantec = Atestiloj eldonitaj de RapidSSL, RapidSSL, Symantec,
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-trust-certificate-transparency = { -brand-short-name } ne fidas { $hostname } ĉar ĝi ne povis pruvi ĝian observon de la publikaj postuloj pri atestila travideblo.
-# Variables:
-#   $hostname (string) - Hostname of the website with cert error.
-cert-error-revoked = Retejoj pruvas sian identecon per atestiloj. { -brand-short-name } ne fidas { $hostname } ĉar ĝi uzas atestilon, kiu estis senvalidigita.
 cert-error-untrusted-default = La atestilo ne venas el fidata origino.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -167,6 +164,7 @@ redirectLoop-title = La paĝo ne redirektiĝas bone
 unknownSocketType-title = Neatendita respondo el servilo
 nssFailure2-title = Malsukcesa sekura konekto
 csp-xfo-error-title = { -brand-short-name } ne povas malfermi tiun ĉi paĝon
+corruptedContentErrorv2-title = Eraro pro difektita enhavo
 corruptedContentError-title = Eraro pro difektita enhavo
 sslv3Used-title = Ne eblas sekure konektiĝi
 inadequateSecurityError-title = Via konekto ne estas sekura

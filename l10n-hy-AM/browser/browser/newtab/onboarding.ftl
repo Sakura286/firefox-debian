@@ -54,9 +54,6 @@ mr1-onboarding-import-primary-button-label-attribution = Ներմուծել { $p
 mr1-onboarding-theme-header = Դարձրեք այն ձերը
 mr1-onboarding-theme-subtitle = Անհատականացրեք { -brand-short-name }-ը ոճով:
 mr1-onboarding-theme-secondary-button-label = Ոչ հիմա
-newtab-wallpaper-onboarding-title = Փորձեք շաղ տված գույներ
-newtab-wallpaper-onboarding-subtitle = Ընտրեք պաստառ՝ ձեր նոր ներդիրին թարմ տեսք հաղորդելու համար:
-newtab-wallpaper-onboarding-primary-button-label = Կայել պաստառ
 # System theme uses operating system color settings
 mr1-onboarding-theme-label-system = Համակարգային
 mr1-onboarding-theme-label-light = Լուսավոր
@@ -246,6 +243,9 @@ mr2022-onboarding-colorway-label-playmaker = Փլեյմեյքեր
 mr2022-onboarding-colorway-tooltip-playmaker2 =
     .title = Փլեյմեյքեր (կարմիր)
 mr2022-onboarding-colorway-description-playmaker = <b>Դուք փլեյմեյքեր եք:</b> Դուք հնարավորություններ եք ստեղծում հաղթելու և օգնում եք ձեր շրջապատի բոլորին բարձրացնել իրենց խաղը:
+mr2022-onboarding-colorway-label-expressionist = Էքսպրեսիոնիստ
+mr2022-onboarding-colorway-tooltip-expressionist2 =
+    .title = Էքսպրեսիոնիստ (դեղին)
 mr2022-onboarding-colorway-label-visionary = Տեսլական
 mr2022-onboarding-colorway-tooltip-visionary2 =
     .title = Տեսողական (կանաչ)
@@ -278,6 +278,7 @@ mr2022-upgrade-onboarding-pin-private-window-primary-button-label =
 
 ## MR2022 Privacy Segmentation screen strings
 
+mr2022-onboarding-privacy-segmentation-title = Մենք միշտ հարգում ենք ձեր գաղտնիությունը
 mr2022-onboarding-privacy-segmentation-button-primary-label = Օգտվել { -brand-product-name }-ի խորհուրդներից
 mr2022-onboarding-privacy-segmentation-button-secondary-label = Ցուցադրել մանրամասն տեղեկություն
 
@@ -291,10 +292,6 @@ mr2022-onboarding-gratitude-secondary-button-label = Սկսեք զննարկել
 ## Onboarding spotlight for infrequent users
 
 onboarding-infrequent-import-primary-button = Ներմուծել { -brand-short-name }
-
-## MR2022 Illustration alt tags
-## Descriptive tags for illustrations used by screen readers and other assistive tech
-
 
 ## Device migration onboarding
 
@@ -341,6 +338,8 @@ onboarding-new-user-survey-familiarity-based-option-4 = Օգտագործել ե�
 onboarding-new-tabs-title = Ասեք մեզ, թե որտեղ եք ցանկանում ձեր ներդիրները
 # Setup screen for vertical tabs - "Switch it up" refers to switching between horizontal and vertical tabs.
 onboarding-new-tabs-subtitle = Միացրեք այն, երբ ցանկանում եք, կողագոտու կարգավորումներում:
+# Setup screen for vertical tabs - too many tabs variation
+onboarding-many-tabs-title = Ձեր ներդիրները՝ ձեր ձևով
 # Setup screen for vertical tabs - focused variation
 onboarding-focused-tabs-title = Ընտրեք ձեր ներդիրի դասավորությունը
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
@@ -358,7 +357,7 @@ onboarding-flair-text = Նոր
 onboarding-existing-horizontal-tabs-label = Պահել հորիզոնական ներդիրները
 # Additional setup card for setting up aichatbot in the sidebar
 onboarding-genai-sidebar-title = Փորձեք ԱԲ չաթբոտը Կողագոտում
-onboarding-genai-sidebar-primary-button = Ընտրեք չաթ բոտ
+onboarding-genai-sidebar-primary-button = Ընտրեք չաթբոտ
 onboarding-genai-sidebar-secondary-button = Սկսել դիտարկումը
 
 ## New user onboarding checklist
@@ -380,6 +379,7 @@ tab-groups-onboarding-dismiss = Լավ
 
 ## Multi Profiles feature onboarding messages
 
+multi-profile-spotlight-title = Ասեք ողջույն { -brand-product-name }-ին
 multi-profile-callout-cta = Ստեղծել պրոֆիլ
 
 ## Desktop to Mobile Adoption feature callout strings

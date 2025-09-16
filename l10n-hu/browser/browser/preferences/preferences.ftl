@@ -4,9 +4,6 @@
 
 do-not-track-description = „Ne kövessenek” jelzés küldése a webhelyeknek, jelezve, hogy nem szeretné, hogy kövessék
 do-not-track-removal = Már nem támogatjuk a „Do Not Track” jelzést
-do-not-track-description2 =
-    .label = „Ne kövessenek” kérés küldése a webhelyeknek
-    .accesskey = N
 do-not-track-learn-more = További információk
 do-not-track-option-default-content-blocking-known =
     .label = Csak akkor, ha a { -brand-short-name } az ismert követők blokkolására van állítva
@@ -16,6 +13,8 @@ global-privacy-control-description =
     .label = Megmondás a webhelyeknek, hogy ne adják el vagy osszák meg az adatait
     .accesskey = M
 non-technical-privacy-header = Webhely adatvédelmi beállításai
+non-technical-privacy-label =
+    .aria-label = { non-technical-privacy-header }
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -71,6 +70,8 @@ focus-search =
     .key = f
 close-button =
     .aria-label = Bezárás
+do-not-track-removal2 =
+    .label = Már nem támogatjuk a „Do Not Track” jelzést
 
 ## Browser Restart Dialog
 
@@ -268,10 +269,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = Az Ön színválasztásai felülírják a webhely megjelenését. <a data-l10n-name="colors-link">Színek kezelése</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = Az Ön színválasztásai felülírják a webhely megjelenését.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Kezelje a { -brand-short-name } témáit a <a data-l10n-name="themes-link">Kiegészítők és témák</a> lapon
@@ -1272,8 +1269,23 @@ content-blocking-etp-standard-tcp-rollout-description = A Teljes sütivédelem a
 content-blocking-etp-standard-tcp-rollout-learn-more = További tudnivalók
 content-blocking-etp-standard-tcp-title = Tartalmazza a Teljes sütivédelmet, a valaha volt leghatékonyabb adatvédelmi funkciónkat
 content-blocking-warning-title = Figyelem!
+content-blocking-and-isolating-etp-warning-description-3 = Ez a beállítás azt okozhatja, hogy egyes webhelyek nem jelennek meg vagy működnek megfelelően. Nem kötelező kivételeket biztosítunk azon webhelyek számára, amelyekről tudjuk, hogy érinthetik a beállításai. A hibás weboldalak esélyének csökkentése érdekében engedélyezze ezeket a követési kivételeket. Ha egy webhely hibásnak tűnik, kikapcsolhatja azon a követésvédelmet, hogy betöltse az összes tartalmat, majd jelentheti a problémát, hogy mindenki számára segíthessünk a javításban.
+content-blocking-warning-title-2 = Egyes oldalak meghibásodhatnak a szigorú védelemmel
+# “Fix site issues” references the string content-blocking-exceptions-subheader
+content-blocking-and-isolating-etp-warning-description-4 = A { -brand-short-name } a „Webhelyek javítása” beállítás használatát javasolja, hogy csökkentse a hibás funkciók és tartalmak számát. Ha egy webhely hibásnak tűnik, próbálja meg kikapcsolni a követésvédelmet azon az oldalon, hogy betöltse az összes tartalmat.
 content-blocking-and-isolating-etp-warning-description-2 = A beállítás azt eredményezheti, hogy egyes webhelyek nem megfelelően jelennek meg vagy működnek. Ha egy oldal hibásnak tűnik, akkor az összes tartalom betöltéséhez kikapcsolhatja a követés elleni védelmet.
 content-blocking-warning-learn-how = Tudja meg, hogyan
+content-blocking-baseline-exceptions =
+    .label = Engedélyezés, hogy a { -brand-short-name } automatikusan alkalmazza a nagyobb webhelyhibák elkerüléséhez szükséges kivételeket.
+content-blocking-convenience-exceptions =
+    .label = A csak az apró hibák megoldásához és a kényelmi funkciók elérhetőségéhez szükséges kivételek automatikus alkalmazása.
+content-blocking-baseline-label = Nagy oldalhibák javítása (ajánlott)
+content-blocking-convenience-label = Kisebb oldalhibák javítása
+content-blocking-exceptions-subheader = Oldalhibák javítása
+content-blocking-baseline-uncheck-warning-dialog-title = Biztos, hogy kikapcsolja a javításokat?
+content-blocking-baseline-uncheck-warning-dialog-body = Ez a beállítás segít megoldani a leggyakoribb webhely-problémákat. Ha kikapcsolja, előfordulhat, hogy egyes webhelyek nem fognak működni, és a { -brand-short-name } nem fog tudni segíteni a hibaelhárításban.
+content-blocking-baseline-uncheck-warning-dialog-ok-button = Javítások kikapcsolása
+content-blocking-baseline-uncheck-warning-dialog-cancel-button = Javítások bekapcsolva tartása
 content-blocking-reload-description = A módosítások alkalmazásához frissítenie kell a lapokat.
 content-blocking-reload-tabs-button =
     .label = Összes lap frissítése
@@ -1326,6 +1338,14 @@ tracking-manage-exceptions =
 permissions-header = Engedélyek
 permissions-location = Hely
 permissions-location-settings =
+    .label = Beállítások…
+    .accesskey = B
+permissions-localhost = Eszközalkalmazások és -szolgáltatások
+permissions-localhost-settings =
+    .label = Beállítások…
+    .accesskey = B
+permissions-local-network = Helyi hálózati eszközök
+permissions-local-network-settings =
     .label = Beállítások…
     .accesskey = B
 permissions-xr = Virtuális valóság
@@ -1421,8 +1441,6 @@ addon-recommendations-link = További tudnivalók
 # or builds with no Telemetry support available.
 collection-health-report-disabled = Az adatjelentés le van tiltva ennél az összeállítási konfigurációnál
 collection-backlogged-crash-reports-with-link = Engedélyezés, hogy a { -brand-short-name } elküldje az elmaradt összeomlás-jelentéseket az Ön nevében <a data-l10n-name="crash-reports-link">További tudnivalók</a>
-    .accesskey = o
-collection-backlogged-crash-reports = Engedélyezés, hogy a { -brand-short-name } elküldje az elmaradt összeomlás-jelentéseket az Ön nevében
     .accesskey = o
 privacy-segmentation-section-header = Új funkciók, amelyek még jobbá teszik a böngészést
 privacy-segmentation-section-description = Amikor olyan funkciókat kínálunk, amelyek az Ön adatait használja, akkor a személyesebb élmény biztosítására használjuk fel:

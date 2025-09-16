@@ -21,9 +21,6 @@ cert-error-trust-symantec = Sertifikat yang diterbitkan oleh GeoTrust, RapidSSL,
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-trust-certificate-transparency = { -brand-short-name } tidak mempercayai { $hostname } karena tidak dapat membuktikan bahwa itu memenuhi persyaratan transparansi sertifikat publik.
-# Variables:
-#   $hostname (string) - Hostname of the website with cert error.
-cert-error-revoked = Situs web membuktikan identitas mereka melalui sertifikat. { -brand-short-name } tidak mempercayai { $hostname } karena menggunakan sertifikat yang telah dicabut.
 cert-error-untrusted-default = Sertifikat tidak didapat dari sumber yang terpercaya.
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -113,10 +110,6 @@ fp-datetime = { DATETIME($datetime, day: "numeric", month: "short", year: "numer
 fp-learn-more-about-secure-connection-failures = Pelajari lebih lanjut tentang kegagalan sambungan aman
 fp-learn-more-about-cert-issues = Pelajari lebih lanjut tentang jenis masalah sertifikat ini
 fp-learn-more-about-time-related-errors = Pelajari lebih lanjut tentang pemecahan masalah kesalahan terkait waktu
-
-## Variables:
-##   $hostname (string) - Hostname of the website with cert error.
-
 
 ## Messages used for certificate error titles
 

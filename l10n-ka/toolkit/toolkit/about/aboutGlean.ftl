@@ -13,7 +13,7 @@ about-glean-page-title2 = { -glean-brand-name }-ის შესახებ
 about-glean-header = { -glean-brand-name }-ის შესახებ
 about-glean-interface-description =
     <a data-l10n-name="glean-sdk-doc-link">{ glean-sdk-brand-name }</a>
-    მონაცემთა აღმრიცხველი ბიბლიოთეკაა { -vendor-short-name }-პროექტებში.
+    მონაცემთა აღმრიცხველი ბიბლიოთეკაა, რომელიც გამოიყენება { -vendor-short-name }-პროექტებში.
     ეს გვერდი შემმუშავებლებისა და შემმოწმებლებისთვისაა სხვადასხვა
     <a data-l10n-name="fog-link">ხელსაწყოს ხელით გამოსაცდელად</a>.
 about-glean-category-about-glean = { -glean-brand-name } – შესახებ
@@ -21,6 +21,7 @@ about-glean-category-manual-testing = ხელით შემოწმებ�
 about-glean-category-adhoc-testing = საგანგებო შემოწმება
 about-glean-category-profiler = დაიხმარეთ Profilier
 about-glean-category-about-data = მონაცემთა შესახებ
+about-glean-category-metrics-table = აზოვმების ცხრილი
 about-glean-upload-enabled = მონაცემთა ატვირთვა ჩართულია.
 about-glean-upload-disabled = მონაცემთა ატვირთვა გამორთულია.
 about-glean-upload-enabled-local = მონაცემთა ატვირთვა ჩართულია მხოლოდ ადგილობრივ სერვერზე გასაგზავნად.
@@ -63,12 +64,12 @@ about-glean-no-ping-label = (არ გაიგზავნოს არცე�
 # An in-line text input field precedes this string.
 about-glean-label-for-tag-pings = წინამდებარე ველში მიუთითეთ გამართვის ადვილად დასახსომი ჭდე, მოგვიანებით რომ შეძლოთ თქვენი კრებულების ამოცნობა.
 # An in-line text input field precedes this string.
-about-glean-label-for-tag-pings-with-requirements = მიუთითეთ დასამახსოვრებელი ჭდე გამართვისთვის <span>(არაუმეტეს 20 სიმბოლო, ასოციფრული და - მხოლოდ),</span> რათა მოგვიანებით შეძლოთ თქვენი კრებულების ამოცნობა.
+about-glean-label-for-tag-pings-with-requirements = მიუთითეთ დასამახსოვრებელი ჭდე გამართვისთვის <span>(არაუმეტეს 20 სიმბოლო, მხოლოდ ასოციფრული ან - ),</span> რათა მოგვიანებით შეძლოთ თქვენი კრებულების ამოცნობა.
 # An in-line drop down list precedes this string.
 # Do not translate strings between <code> </code> tags.
 about-glean-label-for-ping-names =
     წინამდებარე სიიდან აირჩიეთ კრებული, თქვენს ხელსაწყოებს რომ მოიცავდეს.
-    თუ <a data-l10n-name="custom-ping-link">მორგებული კრებული</a> მოიცავს, ეგ აირჩიეთ.
+    თუ <a data-l10n-name="custom-ping-link">მორგებული კრებულია</a> გამოსადეგი, ეგ აირჩიეთ.
     თუ არადა, <code>event</code>-აზომვებისთვის ნაგულისხმევი
     იქნება კრებული <code>events</code>,
     სხვა დანარჩენი აზომვებისთვის კი
@@ -91,22 +92,22 @@ about-glean-li-for-visit-gdpv =
 # Do not translate strings between <code> </code> tags.
 about-glean-adhoc-explanation =
     დამატებითი <i>საგანგებო</i> შემოწმებისთვის
-    ასევე შეგიძლიათ გაარკვიოთ ცალკეული მახასიათებლების მიმდინარე მნიშვნელობა
-    შემმუშავებელთა ხელსაწყოების გახსნით <code>about:glean</code>
-    გვერდზე და <code>testGetValue()</code> API-ის მეშვეობით, მაგალითად
+    ასევე შეგიძლიათ გაარკვიოთ ცალკეული მახასიათებლების მიმდინარე მნიშვნელობა,
+    რისთვისაც უნდა გახსნათ შემუშავების ხელსაწყოთა არე <code>about:glean</code>
+    გვერდზე და გამოიყენოთ <code>testGetValue()</code> API, თუნდაც ამგვარად
     <code>Glean.metricCategory.metricName.testGetValue()</code>.
 # Do not translate strings between <code> </code> tags.
 about-glean-adhoc-explanation2 =
     დამატებითი <i>საგანგებო</i> შემოწმებისთვის
-    ასევე შეგიძლიათ გაარკვიოთ ცალკეული მახასიათებლების მიმდინარე მნიშვნელობა
-    შემმუშავებელთა ხელსაწყოების გახსნით <code>about:glean</code>
-    გვერდზე და <code>testGetValue()</code> API-ის მეშვეობით, მაგალითად
+    ასევე შეგიძლიათ გაარკვიოთ ცალკეული მახასიათებლების მიმდინარე მნიშვნელობა,
+    რისთვისაც უნდა გახსნათ შემუშავების ხელსაწყოთა არე <code>about:glean</code>
+    გვერდზე და გამოიყენოთ <code>testGetValue()</code> API, თუნდაც ამგვარად
     <code>Glean.metricCategory.metricName.testGetValue()</code>
     გაზომვის დასახელებისთვის <code>metric.category.metric_name</code>.
 # Do not translate strings between <code> </code> tags.
 about-glean-adhoc-note =
-    გაითვალისწინეთ, რომ Glean JS API გამოყენება devtools-ის ბრძანებებისას.
-    ეს ნიშნავს, რომ აზომვების ჯგუფისა და აზომვების დასახელების გაფორმებაა
+    გაითვალისწინეთ, რომ Glean JS API გამოყენება ხელსაწყოთა ველის ბრძანებებში.
+    ეს ნიშნავს, რომ აზომვების ჯგუფისა და აზომვების დასახელების გაფორმებისთვის გამოიყენება
     <code>camelCase</code> განსხვავებით Rust და C++ API-ებისგან.
 about-glean-profiler-explanation =
     ყველა ჩაწერილი მაჩვენებლის სრულად სანახავად შეგიძლიათ გამოიყენოთ { -profiler-brand-name }.
@@ -129,18 +130,48 @@ about-glean-about-data-description-list-intro =
     გთხოვთ გაითვალისწინოთ ქვემოთ სია, რომელი ცალკეული
     შემთხვევისთვისაა შესაბამისი ხელსაწყო:
 about-glean-about-data-list-item-dictionary =
-    სიის სანახავად მონაცემებისა, რომელთაც { -glean-brand-name } აგროვებს ცალკეული პროგრამაში, დაიხმარეთ
+    სიის სანახავად მონაცემებისა, რომელთაც { -glean-brand-name } აგროვებს ცალკეულ პროგრამაში, დაიხმარეთ
     <a data-l10n-name="glean-dictionary-link">{ -glean-brand-name }-ცნობარი</a>.
 about-glean-about-data-list-item-about-telemetry =
     მოძველებული აზომვების შედეგად აღრიცხული მონაცემებისთვის გთხოვთ იხილოთ
     <a data-l10n-name="about-telemetry-link">about:telemetry</a>.
 about-glean-about-data-list-item-debug-ping-viewer =
-    გამართვის ჭდეების, სრული კრებულის, პირდაპირი ღონისძიებების ნაკადის ან აზომვების გამოსახულების
+    გამართვის ჭდეების, სრული კრებულების, პირდაპირი ეთერების ან აზომვების გამოსახულების
     სანახავად გამოგადგებათ
     <a data-l10n-name="glean-debug-ping-viewer">{ glean-debug-ping-viewer-brand-name }</a>.
 about-glean-about-data-list-item-firefox-profiler =
     წარმადობის პროფილის ჩასაწერად და ყველა ჩაწერილი ანაზომის სანახავად, გთხოვთ გამოიყენოთ
     <a data-l10n-name="about-glean-firefox-profiler">{ -profiler-brand-name }</a>.
+about-glean-metrics-table-header = სრული აზომვები
+# This message refers to the category in which a given metric is recorded.
+about-glean-metrics-table-header-category = ჯგუფი
+# This message refers to the name of a given metric.
+about-glean-metrics-table-header-name = დასახელება
+# This message refers to a given metric's metric type.
+about-glean-metrics-table-header-type = სახეობა
+# This message refers to the underlying value of a given metric.
+about-glean-metrics-table-header-value = მნიშვნელობა
+# This message refers to the UI action buttons for a given metric.
+about-glean-metrics-table-header-actions = მოქმედებები
+# Label displayed near an input field that can be used to filter metrics
+about-glean-label-for-filter-metrics = დახარისხება
+# This message sits alongside an input field, further describing its purpose.
+# Category refers to the category in which a given metric is recorded.
+# Name refers to the name of a given metric.
+# Type refers to a given metric's metric type.
+# Value refers to the underlying value of a given metric.
+# "Simple type" refers to a value type that does not have deeply-nested data, such as a boolean, number, string, or list of strings.
+about-glean-description-for-filter-metrics = ამით შესაძლებელია ცხრილში გამორჩევა ჯგუფის, დასახელების, სახეობისა და მნიშვნელობის მიხედვით (თუ მნიშვნელობა მარტივი სახეობისაა)
+about-glean-button-load-all = ყველა მნიშვნელობის ჩატვირთვა
+about-glean-button-load-value = ჩატვირთვა
+# "Docs" is shorthand for "documentation"
+about-glean-button-dictionary-link = ცნობარი
+about-glean-button-watch = მიდევნება
+# Meaning "to stop watching"
+about-glean-button-unwatch = მიტოვება
+# Do not translate strings between <code> </code> tags.
+about-glean-labeled-metric-warning = მონიშნული აზომვები ჯერ არაა მხარდაჭერილი და ვერ გამოაჩენს <code>about:glean</code>.
+about-glean-unknown-metric-type-warning = აზომვის უცნობი სახეობა.
 about-glean-about-data-explanation =
     შეგროვებულ მონაცემთა ჩამონათვალის სანახავად დაიხმარეთ
     <a data-l10n-name="glean-dictionary-link">{ -glean-brand-name }-ცნობარი</a>.

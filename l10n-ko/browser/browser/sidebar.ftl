@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = AI 챗봇
-menu-view-review-checker =
-    .label = 리뷰 검사기
 menu-view-contextual-password-manager =
     .label = 비밀번호
 sidebar-options-menu-button =
@@ -70,6 +68,7 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = 마우스를 올려서 사이드바 펼치기
+sidebar-manage-extensions = 확장 기능 관리
 
 ## Labels for sidebar context menu items
 
@@ -103,6 +102,10 @@ sidebar-context-menu-customize-sidebar =
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = { $deviceName }의 탭 닫기
+sidebar-context-menu-remove-extension2 =
+    .label = { -brand-short-name }에서 제거
+sidebar-context-menu-unpin-extension =
+    .label = 사이드바에서 제거
 
 ## Labels for sidebar history context menu items
 
@@ -125,10 +128,10 @@ sidebar-menu-bookmarks-label =
     .label = 북마크
 sidebar-menu-customize-label =
     .label = 사이드바 사용자 지정
-sidebar-menu-review-checker-label =
-    .label = 리뷰 검사기
 sidebar-menu-contextual-password-manager-label =
     .label = 비밀번호
+sidebar-menu-more-tools-label =
+    .label = 도구 더보기
 
 ## Tooltips for sidebar menu items.
 
@@ -212,3 +215,7 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .tooltiptext = 사이드바 숨기기 ({ $shortcut })
     .label = 사이드바
+# Promotional message displayed in the expanded sidebar state for Vertical Tabs
+# users who do not have any pinned tabs. Indicates that they can drop tabs in
+# this area to pin them.
+sidebar-pins-promo-text = 중요한 탭을 가까운 곳에 두려면 여기로 드래그 하세요

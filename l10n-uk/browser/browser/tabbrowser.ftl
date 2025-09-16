@@ -179,8 +179,6 @@ tabbrowser-confirm-caretbrowsing-checkbox = Більше не показуват
 
 ## Confirmation dialog for closing all duplicate tabs
 
-tabbrowser-confirm-close-duplicate-tabs-title = Увага
-tabbrowser-confirm-close-duplicate-tabs-text = Ми залишимо відкритою останню активну вкладку
 tabbrowser-confirm-close-all-duplicate-tabs-title = Закрити дублікати вкладок?
 tabbrowser-confirm-close-all-duplicate-tabs-text =
     Ми закриємо дублікати вкладок у цьому вікні. Остання активна
@@ -246,7 +244,9 @@ tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } – поточне вікно
 
-## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. Defaults to the value
+##                          of tab-group-name-default.
 
 tab-group-editor-title-create = Створити групу вкладок
 tab-group-editor-title-edit = Керувати групою вкладок
@@ -276,16 +276,12 @@ tab-group-editor-color-selector2-gray = Сірий
     .title = Сірий
 tab-group-editor-color-selector2-red = Червоний
     .title = Червоний
-# Variables:
-#  $tabGroupName (String): The name of the tab group. Defaults to the value
-#                          of tab-group-name-default.
 tab-group-description = { $tabGroupName } – група вкладок
 tab-context-unnamed-group =
     .label = Група без назви
 tab-group-name-default = Група без назви
 
-## Variables:
-##  $tabCount (Number): the number of tabs that are affected by the action.
+##
 
 tab-context-move-tab-to-new-group =
     .label =
@@ -301,6 +297,8 @@ tab-context-move-tab-to-group =
            *[other] Додати вкладки до групи
         }
     .accesskey = т
+tab-context-move-tab-to-group-saved-groups =
+    .label = Закриті групи
 tab-group-editor-action-new-tab =
     .label = Нова вкладка в групі
 tab-group-editor-action-new-window =

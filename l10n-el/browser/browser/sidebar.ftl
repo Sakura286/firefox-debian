@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = Chatbot ΤΝ
-menu-view-review-checker =
-    .label = Έλεγχος κριτικών
 menu-view-contextual-password-manager =
     .label = Κωδικοί πρόσβασης
 sidebar-options-menu-button =
@@ -70,6 +68,7 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Ανάπτυξη πλαϊνής γραμμής με το πέρασμα του κέρσορα
+sidebar-manage-extensions = Διαχείριση επεκτάσεων
 
 ## Labels for sidebar context menu items
 
@@ -103,6 +102,10 @@ sidebar-context-menu-customize-sidebar =
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Κλείσιμο καρτέλας στο «{ $deviceName }»
+sidebar-context-menu-remove-extension2 =
+    .label = Αφαίρεση από το { -brand-short-name }
+sidebar-context-menu-unpin-extension =
+    .label = Αφαίρεση από την πλαϊνή γραμμή
 
 ## Labels for sidebar history context menu items
 
@@ -125,10 +128,10 @@ sidebar-menu-bookmarks-label =
     .label = Σελιδοδείκτες
 sidebar-menu-customize-label =
     .label = Προσαρμογή πλαϊνής γραμμής
-sidebar-menu-review-checker-label =
-    .label = Έλεγχος κριτικών
 sidebar-menu-contextual-password-manager-label =
     .label = Κωδικοί πρόσβασης
+sidebar-menu-more-tools-label =
+    .label = Περισσότερα εργαλεία
 
 ## Tooltips for sidebar menu items.
 
@@ -212,3 +215,7 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .tooltiptext = Απόκρυψη πλαϊνής γραμμής ({ $shortcut })
     .label = Πλαϊνές γραμμές
+# Promotional message displayed in the expanded sidebar state for Vertical Tabs
+# users who do not have any pinned tabs. Indicates that they can drop tabs in
+# this area to pin them.
+sidebar-pins-promo-text = Σύρετε τις σημαντικές καρτέλες εδώ για να τις έχετε κοντά σας

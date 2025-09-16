@@ -21,9 +21,6 @@ cert-error-trust-symantec = GeoTrust および RapidSSL、Symantec、Thawte、Ve
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
 cert-error-trust-certificate-transparency = { -brand-short-name } は { $hostname } が公的証明書の透明性に必須の要件を満たしているかどうかを検証できないため信頼しません。
-# Variables:
-#   $hostname (string) - Hostname of the website with cert error.
-cert-error-revoked = ウェブサイトは証明書で同一性を証明します。失効した証明書を使用しているため、{ -brand-short-name } は { $hostname } を信頼しません。
 cert-error-untrusted-default = この証明書は信頼されている提供元から得られたものではありません。
 # Variables:
 #   $hostname (string) - Hostname of the website with cert error.
@@ -167,6 +164,7 @@ redirectLoop-title = ページの自動転送設定が正しくありません
 unknownSocketType-title = サーバーの応答が不正です
 nssFailure2-title = 安全な接続ができませんでした
 csp-xfo-error-title = { -brand-short-name } はこのページを開けません
+corruptedContentErrorv2-title = コンテンツデータ破損エラー
 corruptedContentError-title = コンテンツデータ破損エラー
 sslv3Used-title = 安全な接続を確保できません
 inadequateSecurityError-title = 接続が安全ではありません

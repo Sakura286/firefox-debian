@@ -51,11 +51,20 @@ genai-menu-ask-generic =
 # $provider (string) - name of the provider
 genai-menu-ask-provider =
     .label = გიპასუხებთ { $provider }
+genai-menu-open-generic =
+    .label = AI-თანამოსაუბრის გახსნა
+# $provider (string) - name of the provider
+genai-menu-open-provider =
+    .label = გაიხსნას { $provider }
 genai-menu-remove-generic =
     .label = AI-თანამოსაუბრის მოცილება
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = მოცილდეს { $provider }
+genai-menu-remove-sidebar =
+    .label = მოცილება გვერდითი ზოლიდან
+genai-menu-new-badge = სიახლე
+genai-menu-summarize-page = გვერდის შეჯამება
 genai-input-ask-generic =
     .placeholder = ჰკითხეთ AI-თანამოსაუბრეს…
 # $provider (string) - name of the provider
@@ -82,6 +91,18 @@ genai-shortcuts-selected-warning =
         }
 genai-shortcuts-hide =
     .label = თანამოსაუბრის მალსახმობის დამალვა
+genai-menu-choose-chatbot =
+    .label = AI-თანამოსაუბრის არჩევა
+genai-menu-ask-generic-2 =
+    .label = ჰკითხეთ AI-თანამოსაუბრეს
+    .accesskey = ი
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = გიპასუხებთ { $provider }
+    .accesskey = ი
+genai-menu-no-provider-2 =
+    .label = ჰკითხეთ AI-თანამოსაუბრეს
+    .accesskey = ი
 
 ## Chatbot header
 
@@ -105,6 +126,15 @@ genai-options-hide-shortcut =
     .label = მალსახმობის დამალვა ტექსტის მონიშვნისას
 genai-options-about-chatbot =
     .label = გაეცნით, რომელ AI-თანამოსაბრეს გთავაზობთ { -brand-short-name }
+
+## Chatbot message
+
+genai-page-warning =
+    .message = ვინაიდან ვრცელი გვერდია, შეჯამება ნაწილობრივია.
+
+## Chatbot footer
+
+genai-page-button-summarize = გვერდის შეჯამება
 
 ## Chatbot onboarding
 
@@ -140,6 +170,15 @@ genai-onboarding-select-primary = მიმოწერის დაწყებ
 genai-chatbot-contextual-title = გამოიყენეთ AI-თანამოსაუბრე ჩანართების გადაურთველად.
 genai-chatbot-contextual-subtitle = ისაუბრეთ და ინახულეთ გვერდები ერთდროულად, { -brand-short-name } საშუალებას გაძლევთ, AI-თანამოსაუბრე გვერდით ზოლზე განათავსოთ.
 genai-chatbot-contextual-button = აირჩიეთ თანამოსაუბრე
+genai-chatbot-summarize-title = სიახლე! შეაჯამეთ გვერდის შიგთავსი ერთი დაწკაპებით
+genai-chatbot-summarize-button = გვერდის შეჯამება
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-provider-subtitle = მარჯვენა წკაპით გვერდით ზოლში თქვენს AI-თანამოსაუბრეზე აირჩიეთ „გვერდის შეჯამება“.
+# “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
+genai-chatbot-summarize-sidebar-generic-subtitle = მარჯვენა წკაპით გვერდით ზოლში ნაპერწკლების ღილაკზე აირჩიეთ „გვერდის შეჯამება”. ჯერ აირჩიეთ თავად AI-თანამოსაუბრე.
+# “Summarize page” should be consistent with the translation for the string genai-page-button-summarize
+genai-chatbot-summarize-footer-provider-subtitle = გახსენით გვერდითი ზოლიდან თქვენი AI-თანამოსაუბრე და აირჩიეთ „გვერდის შეჯამება“ ქვემოთ.
+genai-chatbot-summarize-footer-generic-subtitle = გვერდის შინაარსის სწრაფად შესაჯამებლად დაამატეთ AI-თანამოსაუბრე, რომელსაც განათავსებს { -brand-short-name } გვერდით ზოლზე.
 
 ## Chatbot onboarding choices
 ## These describe features/capabilities of chatbot providers. These are not buttons/actions.
@@ -185,3 +224,44 @@ link-preview-reading-time =
         [one] { $range } წთ კითხვის დრო
        *[other] { $range } წთ კითხვის დრო
     }
+# Error message displayed when a link preview cannot be generated
+link-preview-error-message = ამ ბმულის შეთვალიერება ვერ ხერხდება
+# Text for the link to visit the original URL when in error state
+link-preview-visit-link = ეწვიეთ ბმულს
+# Error message when we can't generate key points (summary highlights or main ideas of page content) for a page
+link-preview-generation-error-missing-data = ვერ ხერხდება საკვანძო საკითხების გამოკვეთა ამ ვებგვერდიდან.
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = რაღაც ხარვეზი წარმოიქმნა.
+# Text for the retry link when generation fails
+link-preview-generation-retry = ხელახლა ცდა
+# Button that opens the Link Preview settings
+link-preview-settings-button =
+    .title = ბმულის შეთვალიერების პარამეტრები
+link-preview-settings-enable =
+    .label = ბმულის შეთვალიერების ჩართვა
+    .description = იხილეთ გვერდის სათაური, აღწერილობა და სხვ. მალსახმობის გამოყენებისას ან ბმულზე მარჯვენა წკაპით.
+link-preview-settings-key-points =
+    .label = ნებართვა, რომ ხელგონი წაიკითხავს გვერდის დასაწყისს და გამოკვეთს საკვანძო საკითხებს
+link-preview-settings-long-press =
+    .label = მალსახმობი: დაწკაპეთ და დააყოვნეთ ბმულზე 1 წამი (ხანგრძლივი დაჭერა)
+# Title that appears when user is shown the opt-in flow for link previews
+link-preview-optin-title = გსურთ, უფრო ვრცლად იხილოთ ხელგონით?
+# Message that appears when user is shown the opt-in flow for link previews
+link-preview-optin-message = { -brand-short-name } იყენებს ხელგონს გვერდის დასაწყისის წასაკითხად და რამდენიმე საკვანძო საკითხის გამოსაკვეთად. თქვენი პირადულობის უზრუნველსაყოფად ეს ყველაფერი მოწყობილობაზევე შესრულდება.
+# Onboarding card title for long press
+link-preview-onboarding-title-long-press = სიახლე: დაწკაპეთ და დააყოვნეთ ბმულზე მის შესათვალიერებლად
+# Onboarding card description for long press
+link-preview-onboarding-description-long-press = იხილეთ მოკლე აღწერა, წაკითხვის დრო და ა. შ. რომ გადაწყვიტოთ, ღირს თუ არა ბმულის გახსნა. ხელმისაწვდომია მარჯვენა წკაპითაც.
+# Header for the key points section
+link-preview-key-points-header = საკვანძო საკითხები
+# Disclaimer for AI-generated key points
+link-preview-key-points-disclaimer = საკვანძო პუნქტები ხელგონის მიერაა შედგენილი და შესაძლოა შეცდომები ახლდეს.
+# Progress message for the first-time setup
+# $progress (number) - The percentage value 1-100 indicating the progress of the setup.
+link-preview-setup = პირველადი გამართვა • <strong>{ $progress }%</strong>
+# Message indicating faster performance after initial setup
+link-preview-setup-faster-next-time = საკვანძო საკითხებს უფრო მალე იხილავთ შემდეგ ჯერზე.
+# Onboarding card See a preview button
+link-preview-onboarding-button = შეათვალიერეთ
+# Onboarding card Close button
+link-preview-onboarding-close = დახურვა

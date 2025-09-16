@@ -25,6 +25,8 @@ experimental-features-group-webpage-display =
     .label = Visning av webbsida
 experimental-features-group-customize-browsing =
     .label = Anpassa din surfning
+experimental-features-group-productivity =
+    .label = Produktivitet
 # Contextual Password Manager in sidebar
 experimental-features-contextual-password-manager =
     .label = Lösenord i sidofältet
@@ -51,3 +53,23 @@ experimental-features-link-previews-description-no-ai =
 experimental-features-newtab-sections-follow-block =
     .label = Ämnesektioner och följ/blockera för berättelser på nya flikar
 experimental-features-newtab-sections-follow-block-description = Organisera berättelser på sidan Ny flik i ämnesavsnitt (Sport, Mat, Underhållning med mera) för en mer strukturerad och lättläst upplevelse. Använd våra nya kontroller för att följa och blockera för att anpassa vilket innehåll du ser. <a data-l10n-name="connect">Dela feedback</a>
+# Firefox Web Apps
+experimental-features-fx-web-apps =
+    .label = Lägg till webbplatser i aktivitetsfältet
+# “Add tab to taskbar” is found in the tooltip text of `-taskbar-tab-urlbar-button-open`.
+experimental-features-fx-web-apps-description = Öppna webbplatser du ofta besöker som en webbapp från aktivitetsfältet. Leta efter ikonen "Lägg till flik i aktivitetsfältet" till höger i adressfältet för att starta webbplatsen i ett strömlinjeformat fönster med alla { -brand-product-name }:s skydd. <a data-l10n-name="connect">Dela feedback</a>
+
+## New Tab Productivity Widgets
+
+# Lists Widget
+experimental-features-newtab-widget-lists =
+    .label = Listor på { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-description = Ha din att-göra-lista i åtanke när du öppnar en ny flik. Från packlistor till shoppinglistor, gör dina planer i { -brand-product-name }. <a data-l10n-name="connect">Dela feedback</a>
+# Timer Widget
+experimental-features-newtab-widget-timer =
+    .label = Timer på { -firefox-home-brand-name }
+experimental-features-newtab-widget-timer-description = Ställ in en timer för att hålla dig fokuserad, peppa dig att hålla dig på rätt spår eller påminna dig om att ladda batterierna. <a data-l10n-name="connect">Dela feedback</a>
+# Lists and Timer Widget (Combined)
+experimental-features-newtab-widget-lists-and-timer =
+    .label = Listor och timer på { -firefox-home-brand-name }
+experimental-features-newtab-widget-lists-and-timer-description = Ha din att-göra-lista i åtanke när du öppnar en ny flik. Från packlistor till shoppinglistor, gör dina planer i { -brand-product-name }. Ställ in en timer för att hålla dig fokuserad, peppa dig att hålla dig på rätt spår eller påminna dig om att ladda batterierna. <a data-l10n-name="connect">Dela feedback</a>

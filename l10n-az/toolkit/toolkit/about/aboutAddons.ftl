@@ -7,10 +7,6 @@ search-header =
     .placeholder = addons.mozilla.org saytında axtar
     .searchbuttonlabel = Axtar
 
-## Variables
-##   $domain - Domain name where add-ons are available (e.g. addons.mozilla.org)
-
-
 ##
 
 list-empty-installed =
@@ -201,28 +197,11 @@ shortcuts-card-collapse-button = Daha az göstər
 header-back-button =
     .title = Geri get
 
-## Recommended add-ons page
-
-
 ## Add-on actions
 
 remove-addon-button = Sil
 disable-addon-button = Söndür
 enable-addon-button = Aktiv et
-
-## Pending uninstall message bar
-
-
-## "sites with restrictions" (internally called "quarantined") are special domains
-## where add-ons are normally blocked for security reasons.
-
-
-## This is the tooltip text for the recommended badges for an extension in about:addons. The
-## badge is a small icon displayed next to an extension when it is recommended on AMO.
-
-
-##
-
 
 ## Page headings
 
@@ -258,12 +237,8 @@ details-notification-unsigned2 =
     .message = { $name } { -brand-short-name } üzərində işlədilmək üçün təsdiqlənə bilmədi. Ehtiyyatla davam edin.
 details-notification-unsigned-link = Ətraflı Məlumat
 details-notification-blocked = { $name } təhlükəsizlik və sabitlik səbəbi ilə söndürüldü.
-details-notification-blocked2 =
-    .message = { $name } təhlükəsizlik və sabitlik səbəbi ilə söndürüldü.
 details-notification-blocked-link = Daha çox məlumati
 details-notification-softblocked = { $name } əlavəsinin təhlükəsizlik və ya sabitlik problemlərinə səbəb olduğu məlumdur.
-details-notification-softblocked2 =
-    .message = { $name } əlavəsinin təhlükəsizlik və ya sabitlik problemlərinə səbəb olduğu məlumdur.
 details-notification-softblocked-link = Daha çox məlumati
 details-notification-gmp-pending = { $name } qısa müddətdə quraşdırılacaq.
 details-notification-gmp-pending2 =
@@ -277,10 +252,3 @@ plugins-openh264-name = OpenH264 Video Codec, Cisco Systems, Inc. tərəfindən 
 plugins-openh264-description = Bu qoşma WebRTC şərtlərinə uyğunluq göstərmək və H.264 video kodekə ehtiyac olan cihazlarda WebRTC görüşmələri edə bilmək məqsədilə Mozilla tərəfindən avtomatik yüklənir. Kodekin qaynaq kodlarını görmək və ətraflı məlumat almaq üçün http://www.openh264.org/ keçidini ziyarət edin.
 plugins-widevine-name = Widevine Məzmun Deşifrə Etmə Modulu (Google Inc. tərəfindən)
 plugins-widevine-description = Bu qoşma şifrələnmiş mediaların Encrypted Media Extensions (EME) spesifikasiyasına əsasən oxutmağı mümkün edir. Şifrələnmiş media əsasən saytlar tərəfindən premium media məzmunların köçürülməsinin qarşısını almaq üçün işlədilir. Encrypted Media Extensions haqqında daha ətraflı məlumat üçün https://www.w3.org/TR/encrypted-media/ ünvanını ziyarət edin.
-
-## Headings for the Permissions tab in `about:addons` when the data collection
-## feature is enabled.
-
-
-## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
-

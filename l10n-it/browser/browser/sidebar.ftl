@@ -4,8 +4,6 @@
 
 menu-view-genai-chat =
     .label = Chatbot IA
-menu-view-review-checker =
-    .label = Verifica recensioni
 menu-view-contextual-password-manager =
     .label = Password
 sidebar-options-menu-button =
@@ -70,6 +68,7 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Espandi la barra laterale al passaggio del mouse
+sidebar-manage-extensions = Gestisci estensioni
 
 ## Labels for sidebar context menu items
 
@@ -103,6 +102,10 @@ sidebar-context-menu-customize-sidebar =
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = Chiudi scheda su { $deviceName }
+sidebar-context-menu-remove-extension2 =
+    .label = Rimuovi da { -brand-short-name }
+sidebar-context-menu-unpin-extension =
+    .label = Rimuovi dalla barra laterale
 
 ## Labels for sidebar history context menu items
 
@@ -125,8 +128,6 @@ sidebar-menu-bookmarks-label =
     .label = Segnalibri
 sidebar-menu-customize-label =
     .label = Personalizza barra laterale
-sidebar-menu-review-checker-label =
-    .label = Verifica recensioni
 sidebar-menu-contextual-password-manager-label =
     .label = Password
 sidebar-menu-more-tools-label =
@@ -214,3 +215,7 @@ sidebar-widget-show-sidebar2 =
 sidebar-widget-hide-sidebar2 =
     .tooltiptext = Nascondi la barra laterale ({ $shortcut })
     .label = Barre laterali
+# Promotional message displayed in the expanded sidebar state for Vertical Tabs
+# users who do not have any pinned tabs. Indicates that they can drop tabs in
+# this area to pin them.
+sidebar-pins-promo-text = Trascina qui le schede più importanti per averle sempre a portata di mano

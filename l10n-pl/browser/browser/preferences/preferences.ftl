@@ -4,9 +4,6 @@
 
 do-not-track-description = Informowanie witryn o preferencjach względem śledzenia (wysyłanie nagłówka „Do Not Track”):
 do-not-track-removal = Nagłówek „Do Not Track” (prośba o nieśledzenie) nie jest już obsługiwany
-do-not-track-description2 =
-    .label = Wysyłanie witrynom prośby o nieśledzenie (nagłówka „Do Not Track”).
-    .accesskey = D
 do-not-track-learn-more = Więcej informacji
 do-not-track-option-default-content-blocking-known =
     .label = gdy { -brand-short-name } blokuje znane elementy śledzące
@@ -16,6 +13,8 @@ global-privacy-control-description =
     .label = Informowanie witryn, że mają nie sprzedawać ani nie udostępniać moich danych.
     .accesskey = n
 non-technical-privacy-header = Preferencje dotyczące prywatności na witrynach
+non-technical-privacy-label =
+    .aria-label = { non-technical-privacy-header }
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -71,6 +70,8 @@ focus-search =
     .key = f
 close-button =
     .aria-label = Zamknij
+do-not-track-removal2 =
+    .label = Nagłówek „Do Not Track” (prośba o nieśledzenie) nie jest już obsługiwany
 
 ## Browser Restart Dialog
 
@@ -271,10 +272,6 @@ preferences-web-appearance-override-warning3 =
 # This can appear when using windows HCM or "Override colors: always" without
 # system colors.
 preferences-web-appearance-override-warning = Wybrane kolory mają pierwszeństwo przed ustawieniami wyglądu witryn. <a data-l10n-name="colors-link">Zarządzaj kolorami</a>
-# This can appear when using windows HCM or "Override colors: always" without
-# system colors.
-preferences-web-appearance-override-warning2 =
-    .message = Wybrane kolory mają pierwszeństwo przed ustawieniami wyglądu witryn.
 # This message contains one link. It can be moved within the sentence as needed
 # to adapt to your language, but should not be changed.
 preferences-web-appearance-footer = Zarządzaj motywami { -brand-short-name(case: "gen") } w <a data-l10n-name="themes-link">Rozszerzenia i motywy</a>
@@ -1049,7 +1046,7 @@ autofill-creditcard-os-auth-dialog-caption = { -brand-full-name }
 ## Privacy section - Autofill
 
 pane-privacy-autofill-header = Automatyczne wypełnianie
-autofill-addresses-checkbox = Zachowywanie i wypełnianie adresów
+autofill-addresses-checkbox = Zachowywanie i wypełnianie adresów.
     .accesskey = Z
 autofill-saved-addresses-button = Zachowane adresy
     .accesskey = c
@@ -1276,8 +1273,28 @@ content-blocking-etp-standard-tcp-rollout-description = Całkowita ochrona ciast
 content-blocking-etp-standard-tcp-rollout-learn-more = Więcej informacji
 content-blocking-etp-standard-tcp-title = Zawiera całkowitą ochronę ciasteczek, naszą najpotężniejszą funkcję ochrony prywatności w historii
 content-blocking-warning-title = Ostrzeżenie
+content-blocking-and-isolating-etp-warning-description-3 = To ustawienie może spowodować, że część witryn nie będzie wyświetlać treści lub poprawnie działać. Zapewniamy opcjonalne wyjątki dla witryn, o których wiemy, że używana konfiguracja może mieć na nie wpływ. Aby zmniejszyć ryzyko błędnie działających witryn, zezwól na te wyjątki. Jeśli witryna wydaje się błędnie działać, można wyłączyć dla niej ochronę przed śledzeniem, aby wczytać całą treść i zgłosić problem, abyśmy mogli pomóc rozwiązać go dla wszystkich.
+content-blocking-warning-title-2 = Ścisła ochrona przed śledzeniem może powodować niepoprawne działanie niektórych stron
+# “Fix site issues” references the string content-blocking-exceptions-subheader
+content-blocking-and-isolating-etp-warning-description-4 = { -brand-short-name } zaleca korzystanie z ustawień „Naprawianie problemów ze stronami”, aby ograniczyć liczbę niedziałających funkcji i treści stron. Jeśli strona wydaje się niepoprawnie działać, spróbuj wyłączyć na niej ochronę przed śledzeniem, aby wczytać całą treść.
 content-blocking-and-isolating-etp-warning-description-2 = To ustawienie może spowodować niepoprawne działanie lub wyświetlanie niektórych stron. Jeśli dana strona wydaje się niewłaściwie działać, możesz wyłączyć dla niej ochronę przed śledzeniem, aby wczytać ją w całości.
 content-blocking-warning-learn-how = Więcej informacji
+content-blocking-baseline-exceptions =
+    .label = { -brand-short-name } może automatycznie stosować wyjątki wymagane, aby uniknąć poważnych problemów z działaniem witryny.
+content-blocking-baseline-exceptions-2 =
+    .label = Pomaga wczytywać strony i funkcje przez odblokowanie tylko niezbędnych rzeczy, które mogą zawierać elementy śledzące. Rozwiązuje najczęstsze problemy.
+content-blocking-convenience-exceptions =
+    .label = Automatyczne stosowanie także wyjątków wymaganych tylko do rozwiązania pomniejszych problemów i zapewnienia dostępu do funkcji ułatwiających korzystanie z witryny.
+# This option to fix minor site issues must be used with the option to fix major site issues (string content-blocking-baseline-exceptions-2)
+content-blocking-convenience-exceptions-2 =
+    .label = Przywraca między innymi filmy w artykułach czy sekcje komentarzy przez odblokowanie rzeczy, które mogą zawierać elementy śledzące. Może to ograniczyć problemy ze stronami, ale zmniejsza poziom ochrony. Wymaga włączenia opcji naprawiania poważnych problemów.
+content-blocking-baseline-label = Naprawianie poważnych problemów ze stronami (zalecane)
+content-blocking-convenience-label = Naprawianie drobnych problemów ze stronami
+content-blocking-exceptions-subheader = Naprawianie problemów ze stronami
+content-blocking-baseline-uncheck-warning-dialog-title = Czy na pewno wyłączyć naprawianie?
+content-blocking-baseline-uncheck-warning-dialog-body = To ustawienie pomaga naprawiać najczęstsze problemy ze stronami. Wyłączenie może spowodować niepoprawne działanie niektórych stron, a { -brand-short-name } nie będzie mógł pomagać w rozwiązywaniu tych problemów.
+content-blocking-baseline-uncheck-warning-dialog-ok-button = Wyłącz naprawianie
+content-blocking-baseline-uncheck-warning-dialog-cancel-button = Nie wyłączaj naprawiania
 content-blocking-reload-description = Zastosowanie tych zmian wymaga odświeżenia kart.
 content-blocking-reload-tabs-button =
     .label = Odśwież wszystkie karty
@@ -1332,6 +1349,14 @@ permissions-location = Położenie
 permissions-location-settings =
     .label = Ustawienia…
     .accesskey = t
+permissions-localhost = Aplikacje i usługi na urządzeniu
+permissions-localhost-settings =
+    .label = Ustawienia…
+    .accesskey = U
+permissions-local-network = Urządzenia w sieci lokalnej
+permissions-local-network-settings =
+    .label = Ustawienia…
+    .accesskey = U
 permissions-xr = Rzeczywistość wirtualna
 permissions-xr-settings =
     .label = Ustawienia…
@@ -1425,8 +1450,6 @@ addon-recommendations-link = Więcej informacji
 # or builds with no Telemetry support available.
 collection-health-report-disabled = Przesyłanie danych jest wyłączone przy tej konfiguracji programu
 collection-backlogged-crash-reports-with-link = Wysyłanie zgromadzonych zgłoszeń awarii przeglądarki { -brand-short-name }. <a data-l10n-name="crash-reports-link">Więcej informacji</a>
-    .accesskey = o
-collection-backlogged-crash-reports = Wysyłanie zgromadzonych zgłoszeń awarii przeglądarki { -brand-short-name }.
     .accesskey = o
 privacy-segmentation-section-header = Nowe funkcje usprawniające przeglądanie
 privacy-segmentation-section-description = Kiedy oferujemy funkcje wykorzystujące Twoje dane do zapewniania bardziej spersonalizowanej przeglądarki:

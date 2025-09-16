@@ -104,6 +104,34 @@ perplexity-callout-primary-label = Kysy Perplexityltä
 perplexity-callout-secondary-label-1 = Hylkää
 perplexity-callout-secondary-label-2 = Selvä
 
+## Account Adoption Passwords callout strings
+
+# Suggestion to backup passwords by signing up for Mozilla account and using sync
+fxa-adoption-passwords-title = Salasana tallennettu. Varmuuskopioidaan se.
+fxa-adoption-passwords-subtitle = Suojaa salasanasi synkronoimalla ne laitteillesi salattuna.
+# Opens Mozilla accounts sign-up page
+fxa-adoption-passwords-primary-button-label = Rekisteröidy
+
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-urgency-title-1 = Älä menetä kaikkea tallentamaasi, kun siirryt Windows 11:een.
+windows-10-eos-sync-urgency-subtitle-1 = Synkronoi nyt pitääksesi { -brand-short-name }-kirjanmerkkisi, -salasanasi ja -asetuksesi turvassa ja helposti palautettavissa.
+windows-10-eos-sync-urgency-title-2 = Oletko jättämässä hyvästit Windows 10:lle? Suojaa tietosi vaihdon yhteydessä.
+windows-10-eos-sync-urgency-subtitle-2 = Vaikka et käyttäisi { -brand-short-name }ia päivittäin, synkronoi se pitääksesi kirjanmerkit ja salasanat turvassa sekä saatavilla.
+windows-10-eos-sync-new-device-title-1 = Älä ota riskiä aloittaaksesi tyhjästä seuraavalla laitteellasi.
+windows-10-eos-sync-new-device-subtitle-1 = Synkronoi ottaaksesi { -brand-short-name }-kirjanmerkkisi, -salasanasi ja haluamasi asetukset mukaasi ulkoillessasi.
+windows-10-eos-sync-new-device-title-2 = Vaihtamassa uuteen laitteeseen? Älä menetä tärkeitä asioita.
+windows-10-eos-sync-new-device-subtitle-2 = Riippumatta siitä, kuinka usein käytät { -brand-short-name }ia, synkronointi suojaa kirjanmerkkisi, salasanasi ja asetuksesi.
+windows-10-eos-sync-new-device-primary-label = Synkronoi nyt
+windows-10-eos-sync-general-title-1 = Suojaa itsellesi sovittamaasi { -brand-short-name }ia.
+windows-10-eos-sync-general-subtitle-1 = Varmuuskopioi ja synkronoi salasanasi, kirjanmerkkisi, asetuksesi ja muut tietosi säilyttääksesi sinulle tärkeät asiat.
+windows-10-eos-sync-general-title-2 = Nyt on hyvä aika varmuuskopioida salasanasi ja kirjanmerkkisi.
+windows-10-eos-sync-general-subtitle-2 = Synkronoi nyt suojataksesi { -brand-short-name }ille uskomasi asiat – ja saat ne takaisin missä ja milloin tahansa.
+windows-10-eos-sync-tour-title-1 = Liikaa välilehtiä? Järjestä ne välilehtiryhmillä.
+windows-10-eos-sync-tour-subtitle-1 = Vedä yksi välilehti toisen päälle luodaksesi ryhmän ja pitääksesi asiat järjestyksessä.
+windows-10-eos-sync-tour-title-2 = Järjestäydy Windows 11:tä varten.
+windows-10-eos-sync-tour-subtitle-2 = Synkronoi kirjanmerkit, salasanat ja asetukset varmuuskopioidaksesi ne ennen vaihtamista.
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Näytä välilehtien otsikot sivupalkissa
@@ -124,6 +152,17 @@ vertical-tabs-callout-2-subtitle = Tämän asettelun avulla välilehtiluettelosi
 sidebar-pins-callout-title = Ovatko tärkeät välilehdet kateissa?
 sidebar-pins-callout-subtitle = Kokeile kiinnittää välilehdet, jolloin ne pysyvät välilehtiluettelosi kärjessä. Napsauta hiiren oikealla painikkeella välilehteä, jonka haluat kiinnittää, ja valitse sitten Kiinnitä välilehti.
 sidebar-pins-callout-cta-button = Kiinnitä välilehti
+
+## Pinning Tabs Strings
+
+pin-tabs-callout-1-title = Pidä tärkeät välilehdet käden ulottuvilla
+pin-tabs-callout-1-subtitle = Vedä välilehti välilehtirivin alkuun kiinnittääksesi sen. Tai napsauta hiiren oikealla painikkeella ja valitse Kiinnitä välilehti.
+pin-tabs-callout-cta-1-button = Kiinnitä tämä välilehti
+pin-tabs-callout-2-title = Kiinnitä useimmin käyttämäsi välilehdet
+pin-tabs-callout-2-subtitle = Voit kiinnittää minkä tahansa välilehden vetämällä sen välilehtirivin alkuun. Tai napsauta hiiren oikealla painikkeella ja valitse Kiinnitä välilehti.
+pin-tabs-callout-cta-2-button = Kiinnitä tämä välilehti
+pin-tabs-callout-3-title = Pidä tärkeät sivustot käden ulottuvilla
+pin-tabs-callout-4-title = Kiinnitä useimmin vierailemasi sivustot
 
 ## Sidebar Onboarding Strings
 
